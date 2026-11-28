@@ -5,6 +5,10 @@ Each Lean file imports only Mathlib.
 ----------------------------------
 INFORMAL PROOFS (not formalized yet)
 
+<!-- manin-laurent-feasibility-20261128:start -->
+- [Manin bilinear arithmetic and Laurent feasibility](ManinLaurentFeasibility/README.md) — exact observational classification, support thresholds, and finite Whitehead realizations.
+<!-- manin-laurent-feasibility-20261128:end -->
+
 <!-- kalai-lp-crossovers-20261128:start -->
 - [Linear programming crossovers](KalaiLinearProgrammingCrossovers/README.md) — polytope metrics in character schemes, simplex extensions, bounded noise, tensor rank and tropical feasibility.
 <!-- kalai-lp-crossovers-20261128:end -->

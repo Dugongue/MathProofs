@@ -1,0 +1,101 @@
+# Alternating tensors of minimum border partition rank
+
+Let \(K\) be any field, \(V\) a finite-dimensional \(K\)-vector space, and \(d=2k\ge4\). For an alternating bilinear form \(\omega\), write \(\omega^{[j]}\) for the alternating \(2j\)-form obtained by evaluating the Pfaffian of its Gram matrix. This is the divided exterior power, defined integrally by the signed matching formula. In characteristic zero it equals \(\omega^{\wedge j}/j!\).
+
+The partition rank of a multilinear form is the least number of products of multilinear factors on complementary nonempty sets of argument slots whose sum is the form. Its geometric border partition rank is the least \(r\) for which the form belongs to the Zariski closure of the locus of partition rank at most \(r\) over an algebraic closure.
+
+**Theorem.** For every nonzero \(\alpha\in\bigwedge^{2k} V^*\), both ranks are at least \(2k-1\).
+
+1. The ordinary partition rank is \(2k-1\) exactly when \(\alpha=c\omega^{[k]}\) for some alternating bilinear form \(\omega\) over \(K\) and some \(c\in K^\times\). Every minimum decomposition is a Pfaffian expansion along a common slot, up to rescaling the factors and choosing their order.
+2. The geometric border partition rank is \(2k-1\) exactly when \(V=A\oplus B\) and \(\alpha=\nu\wedge\eta^{[k-a]}\), where \(\dim A=2a\), \(0\le a<k\), \(\nu\) is a nonzero volume form on \(A\), and \(\eta\) is an alternating bilinear form on \(B\) of rank at least \(2(k-a)\). All the data can be taken over \(K\). Each form on a summand is extended using the corresponding projection.
+3. Put \(D(\alpha)=\{\ell\in V^*: \ell\wedge\alpha=0\}\). Within the minimum border rank locus, the possibilities are \(\dim D(\alpha)=0\), \(\dim D(\alpha)=2k\), or \(\dim D(\alpha)=2a\) with \(0<a<k\). In the first two cases the ordinary partition rank is \(2k-1\). In the third it is exactly \(2k\).
+
+Consequently the closed minimum border rank locus in the space of alternating \(2k\)-forms is the closure of the divided-power locus, including zero. Taking the closure inside the whole tensor space before intersecting with alternating tensors gives the same set as restricting to alternating tensors first.
+
+## Determinant input
+
+We use the following even-determinant statement. For the alternating volume tensor of a \(d\)-dimensional space, the geometric border partition rank is \(d-1\). In any degeneration with \(d-1\) terms the fixed unordered splits have two-slot sides \(\{1,j\}\) for \(2\le j\le d\), after a slot permutation. When \(d=4\), the same three unordered splits allow any slot to be chosen as the common one. The calculation below uses the complete flag Chow ring and specializes cycles supported on the vanishing locus of the tensor. The upper bound is the Pfaffian expansion of an invertible alternating form. This use of the determinant result concerns generic layouts, allowing their coefficients to have poles.
+
+The ordinary determinant rank and Pfaffian construction are due to [Krishnan and Moshkovitz](https://github.com/sigact-stoc/stoc2027/releases/download/papers-1/631.pdf). [Baily and Danelon](https://arxiv.org/abs/2610.28792) establish nonclosedness of bounded partition-rank loci in general. The restriction here to alternating tensors and classification of the first possible nonzero border-rank locus are additional assertions.
+
+## Proof over an algebraic closure
+
+Write \(K_0\) for an algebraic closure. Restricting a tensor in all slots to a subspace respects partition and border partition rank bounds. Since \(\alpha\ne0\), some \(d\)-dimensional subspace has a nonzero restriction, necessarily a scalar volume tensor. The determinant result gives the two lower bounds.
+
+Suppose the border rank is \(d-1\). There are finitely many layouts. For a layout whose coefficient map has \(\alpha\) in its image closure, there is a family \(T\) with integral coefficients over a discrete valuation ring \(R\) with residue field \(K_0\), specializing to \(\alpha\), whose generic fiber has that layout. Indeed, the image is constructible. Choose and normalize a curve through \(\alpha\) with generic point in the dense open part of the image, then normalize in a finite field extension over which the generic coefficient fiber has a point. The local ring at a point above \(\alpha\) gives \(R\). The image case also permits a constant family. Restricting this family to a \(d\)-plane where \(\alpha\) is nonzero shows that its layout must be the determinant's star layout. We may write the generic identity as
+
+\[
+ T_L(v_1,\ldots,v_d)=\sum_{j=2}^{d} F_j(v_1,v_j)G_j(v_2,\ldots,\widehat{v_j},\ldots,v_d),\qquad L=\operatorname{Frac}(R).
+\]
+
+Each \(F_j\) is nonzero, since deletion of a zero term would violate the lower bound. Scale each \(F_j\) to have integral coefficients and a nonzero reduction \(f_j\), and absorb the inverse scale in \(G_j\).
+
+**The limiting bilinear factors.** Fix a \(d\)-plane \(W\subset V_{K_0}\) on which \(\alpha\) and every \(f_j\) restrict nontrivially. Such planes are dense and open in the Grassmannian, since each polynomial nonvanishing condition alone holds on a nonempty open set. For a general \(u\in W\), all the covectors \(f_j(u,-)|_W\) are nonzero. Give \(W\) and its vectors the constant lifts over \(R\). Any \(v_j\) in the kernel of the reduced covector lifts to a vector in the kernel of \(F_j(u,-)|_{W_R}\), since a covector coefficient is a unit. Each term of the generic identity now vanishes. Reduction yields
+
+\[
+ \alpha(u,v_2,\ldots,v_d)=0\quad\text{for all}\quad v_j\in\ker(f_j(u,-)|_W).
+\]
+
+Take their images in \(W/K_0u\). Each image has dimension at least \(d-2\). If their sum is all of \(W/K_0u\), they admit \(d-1\) independent representatives. The linear transversal criterion applies because every proper subcollection has size at most \(d-2\) and its sum has dimension at least \(d-2\). The criterion follows by induction: a proper subcollection achieving equality can be solved first and divided out, and if all proper inequalities are strict, one may choose any nonzero first representative and divide out its line. Independent representatives would make the displayed value of \(\alpha\) nonzero. The images are therefore all one common hyperplane. Each original kernel must contain \(u\) and be the inverse image of this hyperplane. In particular, the \(f_j|_W\) are alternating and for fixed \(u\) their covectors are pairwise proportional. The zero diagonal and the vanishing of the two-by-two minors expressing proportionality extend from general \(u\) to all \(u\) by polynomiality. Varying \(W\), or equivalently using the dense open set of frames for these \(d\)-planes, gives the identities on all of \(V_{K_0}\).
+
+Thus the \(f_j\) are nonzero alternating forms and \(f_j(u,-)\) and \(f_2(u,-)\) are dependent for all \(u\). A nonzero alternating form has rank at least two. In general, if two linear maps \(P,Q\) are pointwise dependent and \(P\) has rank at least two, then \(Q\) is a scalar multiple of \(P\). For any input with nonzero image, compare it with an input having an independent image and with their sum. This makes the scalar constant on all inputs with nonzero image. For an input in \(\ker P\), add two inputs having independent images in turn to see that its image under \(Q\) lies on both corresponding lines and hence vanishes. We conclude that each \(f_j\) is a nonzero scalar multiple of one alternating form \(\omega=f_2\).
+
+On all of \(V_{K_0}\) the same unit-coefficient lifting now gives the vanishing property
+
+\[
+ \alpha(u,v_2,\ldots,v_d)=0 \quad\text{if}\quad
+ \omega(u,-)\ne0\quad\text{and}\quad \omega(u,v_j)=0\text{ for every }j\ge2.\tag{1}
+\]
+
+**Consequences of the vanishing property.** Choose symplectic pairs \((e_i,f_i)\) for \(1\le i\le r\), with \(\operatorname{rank}\omega=2r\), and add a basis of the radical \(B_0=\ker\omega\). A coefficient of \(\alpha\) on distinct basis vectors vanishes if it contains exactly one member of a symplectic pair. Use that member as \(u\) in (1). A coefficient with a radical vector and an omitted pair also vanishes. Use \(u=z+t e_i\) for the radical vector \(z\) and an omitted pair \((e_i,f_i)\), then specialize from \(t\ne0\) to \(t=0\).
+
+If \(r\ge k\), a surviving coefficient must therefore use exactly \(k\) whole pairs. If \(i,j\) are distinct and \(S\) consists of \(k-1\) other pairs, take \(u=e_i+e_j\), \(v_2=f_i-f_j\), and use the pairs in \(S\) in the remaining slots. In (1) the two mixed terms vanish by the unpaired rule. This equates the coefficients on the pair index sets \(S\cup\{i\}\) and \(S\cup\{j\}\). Any two \(k\)-element index sets are connected by exchanges, so all coefficients agree. In the symplectic basis that is precisely \(\alpha=c\omega^{[k]}\). This proof also works in characteristic two.
+
+If \(r<k\), every surviving coefficient must contain all \(r\) whole pairs and \(d-2r\) radical vectors. Thus \(\alpha=\nu_0\wedge\beta\), where \(\nu_0\) is the volume form of the span \(A_0\) of the pairs, and \(\beta\) is a nonzero alternating \((d-2r)\)-form on \(B_0\). If \(d-2r=2\), \(\beta\) is already the required last bilinear form. For \(d-2r\ge4\), we can lower the arity of the degeneration. Fix \(2r\) of the leaf slots to a basis \((a_j)\) of \(A_0\). The \(2r\) covectors \(F_j(-,a_j)|_{A_0\otimes R}\) yield an invertible matrix over \(R\), since their reductions are nonzero multiples of the symplectically dual basis. There is consequently an \(R\)-linear lift in the center slot taking \(b\in B_0\otimes R\) to \(b+x(b)\), where \(x(b)\in A_0\otimes R\) is the unique solution of all the fixed-leaf equations \(F_j(b+x(b),a_j)=0\). This lift reduces to the inclusion of \(B_0\) as the reduced covectors vanish on \(B_0\). Put the other leaf variables in \(B_0\otimes R\). The resulting tensor specializes to \(\beta\) up to sign and has a generic partition decomposition of length at most \((d-2r)-1\), with the fixed-leaf terms zero. Induction classifies \(\beta\) at its minimum border rank. Combining its volume block with \(\nu_0\) gives the claimed form for \(\alpha\). The induction starts at \(d=4\), where the sole smaller arity reached in this manner is two.
+
+**Converses and ordinary rigidity.** Given \(\nu\wedge\eta^{[k-a]}\), choose an alternating \(\omega_A\) on \(A\) whose divided top power is a nonzero scalar multiple of \(\nu\). This is possible by specifying its symplectic pairs, with the zeroth divided power taken as 1 when \(a=0\). Multiply the family
+
+\[
+ t^{-(k-a)}(\omega_A+t\eta)^{[k]}
+\]
+
+by the inverse scalar. The resulting family has coefficients in \(K[t]\) and its reduction at \(t=0\) is the stated form. The expansion into divided powers over the two summands has its least exponent at the term containing \(a\) copies from \(A\). Over \(K(t)\), the Pfaffian row expansion has \(d-1\) valid terms. This proves minimum border rank. When \(a=0\), the constant Pfaffian row expansion proves minimum ordinary rank.
+
+For any ordinary minimum decomposition, apply the preceding factor argument to the constant family. In addition to (1), the original decomposition immediately implies \(\alpha(u,-,\ldots,-)=0\) for \(u\in\ker\omega\). The case \(r<k\) would then force \(\alpha=0\). Thus \(\alpha=c\omega^{[k]}\). The pair factors are proportional to \(\omega\), so it remains to determine their complementary factors. For a dense open set of leaf tuples the covectors \(\omega(-,v_j)\) are independent, since \(\operatorname{rank}\omega\ge d\). Comparing coefficients as a linear function of the center vector shows each complementary factor is the corresponding Pfaffian of the complementary Gram matrix, with the row sign and the stated scalars. This holds as a polynomial identity. When the original decomposition is defined over \(K\), use \(\omega=f_2\) from that decomposition, which is over \(K\), and read off all scalars from nonzero coefficients. This proves ordinary rigidity over the original field.
+
+## Exterior divisors and field descent
+
+For a pure power \(\gamma=c\omega^{[b]}\ne0\), its exterior-divisor space is the \(2b\)-dimensional span of its linear factors if \(\operatorname{rank}\omega=2b\), and zero if \(\operatorname{rank}\omega>2b\). In the latter case, to test a coordinate of a candidate exterior divisor, choose \(b\) symplectic pairs omitting the pair of that coordinate, or choose any \(b\) pairs if the coordinate is in the radical. In the coefficient consisting of that coordinate and those pairs, only that coordinate of the candidate can contribute. Since the indicated coefficient of the pure power is nonzero, the coordinate of the candidate must vanish. In particular, if \(\alpha=\nu\wedge\eta^{[k-a]}\), either it is itself decomposable or its exterior-divisor space is the copy of \(A^*\) in \(V^*\). A genuine mixed form has \(0<\dim D(\alpha)<d\). It has ordinary rank exceeding \(d-1\) by ordinary rigidity. Factoring out any nonzero \(\ell\in D(\alpha)\) writes \(\alpha=\ell\wedge\tau\), whose exterior expansion has \(d\) partition summands by placing \(\ell\) in each slot. This gives ordinary rank exactly \(d\).
+
+Here are the field descent details, including imperfect fields. For a nondecomposable pure power \(\gamma=c\omega^{[b]}\), the radical of \(\gamma\) as a multilinear form equals that of \(\omega\), as is seen by choosing any nonradical vector to belong to a symplectic basis. For each nonradical \(u\), \(\iota_u\gamma\) has exterior-divisor space exactly the line of \(\omega(u,-)\). Indeed, begin a symplectic basis with \(u\) and its partner. The contraction is that covector wedged with a divided power of degree \(2(b-1)\) on the remaining pairs. The residual divided power has no linear exterior divisors by the preceding coordinate test. For \(b=1\) this residual divided power is the scalar 1, so the claim also holds.
+
+If \(\gamma\) is defined over \(K\), so is its radical. Choose a \(K\)-basis \(u_1,\ldots,u_m\) of a complement to the radical. The lines determined by \(\iota_{u_i}\gamma\) are defined by linear equations over \(K\), so choose nonzero \(K\)-covectors \(\ell_i\) on them. They are independent. Write \(\omega(u_i,-)=c_i\ell_i\) over \(K_0\). The line determined by \(\iota_{u_1+u_i}\gamma\) is also over \(K\), forcing \(c_i/c_1\in K\). Hence the scaled alternating form \(\omega/c_1\) is over \(K\), and so is the coefficient relating its divided power to \(\gamma\). If \(\gamma\) is decomposable, its exterior-factor space is the \(K\)-defined \(D(\gamma)\), and the power can instead be written using a symplectic form on the corresponding quotient.
+
+For a genuine mixed \(\alpha\), choose a \(K\)-basis of \(D(\alpha)\) and any \(K\)-complement in \(V^*\). Dividing by the exterior product of the chosen basis gives a nondecomposable pure power on the complement after base change. The residual form is intrinsically defined up to scalar on the quotient \(V^*/D(\alpha)\), so changing the complement does not change its pure-power property. Apply the pure-power descent above and take duals of these two summands to obtain \(A\) and \(B\). This completes the proof over all fields.
+
+## Application to cup products
+
+Let \(M\) be a closed, connected, oriented \(2k\)-manifold. If the top cup product on \(H^1(M;K)\) is a nonzero alternating form, the theorem classifies exactly when its ordinary and geometric border partition ranks are minimal. This always gives an alternating form in characteristic different from two. For characteristic two, alternation also holds when \(H^1(M;K)\) is generated by the base changes of integral degree-one classes. Indeed an integral degree-one class pulls back a class from \(S^1\) and has square zero. In characteristic two the square of a sum of such classes is also zero by graded commutativity.
+
+For every \(a\ge1\) and \(g\ge2\), the top cup-product tensor of \(T^{2a}\times\Sigma_g\) has ordinary partition rank \(2a+2\) and geometric border partition rank \(2a+1\) over every field. The Künneth formula gives the volume form of the torus times the symplectic intersection pairing of the genus-\(g\) surface. This is a genuine mixed normal form with exterior-divisor dimension \(2a\). Taking the torus to be a product of elliptic curves gives smooth complex projective examples in every even real dimension at least four. In the first dimension the tensor can be written as \(x_1\wedge x_2\wedge(x_3\wedge x_4+x_5\wedge x_6)\).
+
+## Proof of the determinant input
+
+Let \(T\) specialize to the determinant over a discrete valuation ring \(R\), as above, and suppose the generic fiber has a decomposition of length \(q\) with chosen sides \(I_1,\ldots,I_q\). On \(X_R=(\mathbb P^{d-1}_R)^d\), let \(E_R\) be the direct sum over \(j\) of the tensor products of the bundles \(\mathcal O_i(1)\) for \(i\in I_j\). On the generic fiber minus the vanishing locus of \(T\), the tuple of chosen factors is a nowhere-zero section. Hence the top Chern class of \(E_R\) is zero there. Chow localization represents its generic class by cycles supported on \(V(T)\) in the generic fiber. Chow specialization sends these classes to classes supported on the corresponding special vanishing locus, by taking closures of the cycles and their special fibers. It commutes with the Chern classes of the bundles pulled back from the projective-space factors. Therefore the same top Chern class vanishes on the special determinant complement \(U\). [Fulton, Intersection Theory, §20.3](https://link.springer.com/book/10.1007/978-1-4612-1700-8).
+
+The map from ordered independent lines in \(U\) to their flag of successive spans is a tower of affine bundles, choosing each new line as a lift of the corresponding flag quotient line. The flag Chow ring presentation now gives
+
+\[
+ \prod_{j=1}^{q}\left(\sum_{i\in I_j} x_i\right)=0
+ \quad\text{in}\quad \mathbb Z[x_1,\ldots,x_d]/(e_1,\ldots,e_d),
+\]
+
+where \(x_i\) is the first Chern class of the dual of the \(i\)-th line and \(e_i\) are elementary symmetric polynomials. Assign the \(d\)-th complex roots of unity \(\zeta_i\) bijectively to the labels and substitute \(x_i\mapsto t\zeta_i\) into \(\mathbb C[t]/(t^d)\). The elementary symmetric polynomials vanish. For \(q<d\), every assignment must give a zero root-sum for at least one \(I_j\).
+
+For a uniformly random assignment, a singleton or its complement never has zero sum. A subset of size \(s\) with \(2\le s\le d-2\) has zero-sum probability at most \(2/(s(d-s)+2)\le1/(d-1)\). To see the first bound, consider the graph of \(s\)-subsets connected by swaps. From each zero-sum subset all \(s(d-s)\) swaps leave its zero-sum locus. From each nonzero-sum subset a swap back requires two roots with prescribed nonzero difference, which gives at most two ordered solutions by intersecting two circles. Double counting the edges between the two loci proves the bound. Thus fewer than \(d-1\) subsets cannot cover all assignments. For exactly \(d-1\) subsets equality forces \(s=2\) or \(s=d-2\) and pairwise disjoint zero-sum events. Taking complements if needed, each event now prescribes opposite roots on a pair of slots. Repeated or disjoint pairs allow simultaneous events, so all pairs are distinct and meet one another. Such a family is a star or a triangle: two pairs with common center force any pair avoiding the center to join their other endpoints. For \(d\ge6\) the triangle has too few edges. For \(d=4\) the triangle and star give the same three unordered splits by taking complements. This proves the required determinant lower bound and layout assertion in all characteristics, since the Chow ring test is over the integers.
+
+## Verification status
+
+This is an informal proof. The determinant degeneration input is proved above. Exact finite calculations checked 66,544 Pfaffian initial coefficients and 200 exterior-divisor dimensions over \(\mathbb F_2,\mathbb F_3,\mathbb F_5,\mathbb F_7\). No formal verification is claimed.
+
+The geometry of complete skew forms studies resolutions of simultaneous Pfaffian maps. The result here identifies the intersection of the alternating subspace with the minimum tensor border partition rank locus. [Massarenti, complete skew forms](https://doi.org/10.1016/j.jalgebra.2019.10.047).
