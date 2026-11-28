@@ -1,0 +1,12 @@
+# Linear programming crossovers
+
+[Source and fallout review](Sources.md) covers the November 24 linear programming and polytope results, the tropical and game-theoretic implications, and the scope of the separate sunflower preprint. The proof manuscripts below are informal. Related prior work is credited and publication priority remains provisional.
+
+- [Character schemes and polytope face distance](Topology.md) reconstructs the labelled face lattice and face-move distances using real stabilizers in a clopen hyperbolic \(\mathrm{SL}_3\) character chart. It gives polynomial-bit generic perturbations that preserve those distances and four-square rational and integral lifts. The superpolynomial lower bound transferred from the Hirsch examples depends on the preprint.
+- [Controlled circuit cancellation and simplex](Algebra.md) builds exact linear extensions with explicit short pivot paths and an acyclic unique-sink orientation on the associated policy cube. For cut polynomials and Pfaffians it gives a forced tradeoff between distinct repeated-exponent variables and distinct cancelled squarefree monomials.
+- [Smoothed simplex under bounded noise](Analysis.md) gives a polynomial expected pivot bound for uniform row noise in arbitrary convex bodies and a Gaussian-order fixed-shadow bound for compact projected-sphere noise.
+- [Linear sections of alternating tensor rank](RankAndLP.md) realizes affine schemes across a forced ordinary versus border rank difference. It gives one fixed linear template with undecidable integral rank-constrained feasibility, and bounded slices with exponential exact linear extension complexity.
+- [The tropical rank-one boundary](TropicalRankBoundary.md) makes the standard max-plus constraints NP-complete by adding a rank-one matrix condition, even when the original constraints alone are always feasible. The same system is realized in valued alternating tensors.
+- [A feasibility trichotomy for Laurent matrices](TropicalFeasibilityTrichotomy.md) gives an unconditional P, NP-complete, or computably enumerable complete classification starting with valuation difference constraints. The undecidable branch needs rank one and exact integral evaluation, and it holds for a fixed template with all valuations zero.
+
+The last two manuscripts use the companion proofs of [minimum alternating border rank](AlternatingBorderRank.md) and its [exact Plücker-coordinate charts](AlternatingBorderRankGeometry.md).

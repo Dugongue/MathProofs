@@ -5,6 +5,10 @@ Each Lean file imports only Mathlib.
 ----------------------------------
 INFORMAL PROOFS (not formalized yet)
 
+<!-- kalai-lp-crossovers-20261128:start -->
+- [Linear programming crossovers](KalaiLinearProgrammingCrossovers/README.md) — polytope metrics in character schemes, simplex extensions, bounded noise, tensor rank and tropical feasibility.
+<!-- kalai-lp-crossovers-20261128:end -->
+
 <!-- top50-crossovers-20261128:start -->
 - [Top 50 crossovers](Top50Crossovers/README.md) — alternating tensor rank, integral trace families, spherical Hanner deficits, and finite-cover character descent.
 <!-- top50-crossovers-20261128:end -->
