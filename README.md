@@ -5,6 +5,10 @@ Each Lean file imports only Mathlib.
 ----------------------------------
 INFORMAL PROOFS (not formalized yet)
 
+<!-- top50-crossovers-20261128:start -->
+- [Top 50 crossovers](Top50Crossovers/README.md) — alternating tensor rank, integral trace families, spherical Hanner deficits, and finite-cover character descent.
+<!-- top50-crossovers-20261128:end -->
+
 <!-- kapovich-millson-cusp-and-germs-20261128:start -->
 - [Peripheral obstructions and character-germ realizations](KapovichMillsonCuspAndGerms/README.md) — twisted-cubic obstruction, one-cusp sharpness, and exact compact charts.
 <!-- kapovich-millson-cusp-and-germs-20261128:end -->
