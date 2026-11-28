@@ -5,6 +5,10 @@ Each Lean file imports only Mathlib.
 ----------------------------------
 INFORMAL PROOFS (not formalized yet)
 
+<!-- open-problem-answers-november28-2026:start -->
+- [Ising, Turk’s head knots, and two earlier open questions](OpenProblemAnswersNovember28/README.md) — Ising matchings modulo four, Turk’s head character varieties, the signed 3-Engel pentagon, and Simay’s composition identity.
+<!-- open-problem-answers-november28-2026:end -->
+
 <!-- named-research-targets-20261128:start -->
 - [Named research targets](NamedResearchTargets/README.md) — answers in low-dimensional topology, quantum measurements, probability, bideterminant straightening and plethysm.
 <!-- named-research-targets-20261128:end -->
