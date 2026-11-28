@@ -5,6 +5,10 @@ Each Lean file imports only Mathlib.
 ----------------------------------
 INFORMAL PROOFS (not formalized yet)
 
+<!-- open-problem-answers-lean-november28-2026:start -->
+- [Lean proofs for the November 28 open-problem answers](OpenProblemAnswersLeanNovember28/README.md) — Standalone Lean proofs for Gerling, graph-polynomial exponents, Chen’s counterexample, signed Laplacians, positive moments and Schatten prefixes at p = 4.
+<!-- open-problem-answers-lean-november28-2026:end -->
+
 <!-- further-open-problem-answers-november28-2026:start -->
 - [Seven open-problem answers in graph polynomials, permanents and analysis](FurtherOpenProblemAnswersNovember28/README.md) — Graph-polynomial exponents, Gerling’s converse, Chen’s congruences, signed Laplacians, inverse moments and sharp Schatten prefixes.
 <!-- further-open-problem-answers-november28-2026:end -->
