@@ -5,6 +5,10 @@ Each Lean file imports only Mathlib.
 ----------------------------------
 INFORMAL PROOFS (not formalized yet)
 
+<!-- schatten-prefix-ordering-lean-20261128:start -->
+- [Full Schatten prefix-ordering theorem in Lean](SchattenPrefixOrderingLean/README.md) — One ordering for all prefixes and every real p at least one on arbitrary complex Hilbert spaces.
+<!-- schatten-prefix-ordering-lean-20261128:end -->
+
 <!-- open-problem-answers-lean-november28-2026:start -->
 - [Lean proofs for the November 28 open-problem answers](OpenProblemAnswersLeanNovember28/README.md) — Standalone Lean proofs for Gerling, graph-polynomial exponents, Chen’s counterexample, signed Laplacians, positive moments and Schatten prefixes at p = 4.
 <!-- open-problem-answers-lean-november28-2026:end -->
