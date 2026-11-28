@@ -5,6 +5,10 @@ Each Lean file imports only Mathlib.
 ----------------------------------
 INFORMAL PROOFS (not formalized yet)
 
+<!-- further-open-problem-answers-november28-2026:start -->
+- [Seven open-problem answers in graph polynomials, permanents and analysis](FurtherOpenProblemAnswersNovember28/README.md) — Graph-polynomial exponents, Gerling’s converse, Chen’s congruences, signed Laplacians, inverse moments and sharp Schatten prefixes.
+<!-- further-open-problem-answers-november28-2026:end -->
+
 <!-- open-problem-answers-november28-2026:start -->
 - [Ising, Turk’s head knots, and two earlier open questions](OpenProblemAnswersNovember28/README.md) — Ising matchings modulo four, Turk’s head character varieties, the signed 3-Engel pentagon, and Simay’s composition identity.
 <!-- open-problem-answers-november28-2026:end -->
