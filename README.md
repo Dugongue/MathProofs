@@ -5,6 +5,10 @@ Each Lean file imports only Mathlib.
 ----------------------------------
 INFORMAL PROOFS (not formalized yet)
 
+<!-- kapovich-millson-cusp-and-germs-20261128:start -->
+- [Peripheral obstructions and character-germ realizations](KapovichMillsonCuspAndGerms/README.md) — twisted-cubic obstruction, one-cusp sharpness, and exact compact charts.
+<!-- kapovich-millson-cusp-and-germs-20261128:end -->
+
 <!-- kapovich-millson-frontier-20261128:start -->
 - [The Kapovich–Millson character-singularity frontier](KapovichMillsonFrontier/README.md) — orientation-cover fixed loci, sharp critical sections, and peripheral transfer.
 <!-- kapovich-millson-frontier-20261128:end -->

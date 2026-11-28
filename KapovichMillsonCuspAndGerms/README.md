@@ -1,0 +1,14 @@
+# Four directions from the Kapovich–Millson character theorem
+
+The twist in the cusp question is that the best algebraic section need not occur as a peripheral trace. The constructions below supply geometric sharpness for a different class, while the obstruction explains why the twisted cubic cannot be the first example.
+
+| Direction | Result |
+| --- | --- |
+| [Twisted cubic and primary obstructions](TwistedCubic.md) | The twisted cubic cone, even with smooth factors, cannot occur at an irreducible character of an orientable three-manifold with one torus boundary. Both central and noncentral peripheral holonomy are covered. A rational normal cone of embedding dimension \(r\ge4\) requires at least \(r\) cusps when every peripheral image is noncentral. |
+| [Actual one-cusp character germs](RamifiedMeridians.md) | Hyperbolic knots in \(S^3\) have dense-unitary natural germs with \(2^{m-1}\) reduced complete-intersection branches for every \(m\ge2\). One cusp is the exact minimum. Infinitely many closed fillings of these examples have thick transverse Artinian complete intersections with explicit Hilbert series. |
+| [All nilpotence and peripheral ramification orders](AmbientCritical.md) | Every finite product of fat points of prescribed orders occurs up to a smooth factor at a dense-unitary character of a closed orientable hyperbolic rational homology sphere. A primitive slope on a one-cusped manifold can have trace \(1+z^m\) on a smooth natural character germ, for any \(m\ge2\). Annular sums give the exact reduced curve germs \(z_i^{m_i}=t\). |
+| [Exact compact charts and monomial ideals](CompactExact.md) | Compact quaternion word equations give exact Zariski product charts at dense \(\mathrm{SU}_2\) points for explicit affine curves of unbounded genus, their arbitrary-order thickenings, and affine monomial germs. |
+
+The proof for the twisted cubic uses a stronger constraint than the existence of one algebraic critical section. When the primary boundary obstruction vanishes, Poincaré–Lefschetz duality forces the quadratic equations of the full germ to be directional derivatives of a single cubic, taken along the kernel of boundary restriction. For a one-torus central boundary, the commuting-pair locus and the Lagrangian boundary image force this same vanishing. The twisted cubic fails the resulting mixed-derivative equations. Actual ramified trace maps nevertheless give sharpness for the reduced complete intersections above.
+
+For a rational normal cone with all peripheral images noncentral, the differential of boundary restriction must detect all normal tangent directions. The existence of such a germ with several cusps remains open. Exact Zariski-open universality at dense \(\mathrm{SU}_2\) points for arbitrary affine inputs also remains open. The proofs in this package are informal and await external review.
