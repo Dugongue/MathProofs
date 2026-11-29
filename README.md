@@ -15,6 +15,10 @@ Each Lean file imports only Mathlib.
 ----------------------------------
 INFORMAL PROOFS (not formalized yet)
 
+<!-- rooted-graphon-local-limits-2026:start -->
+- **[Local limits of rooted graph densities](RootedGraphonLimits/README.md)** - Continuity at each base graphon, exact local oscillation, and a joint conditional limit law for decorated rooted patterns.
+<!-- rooted-graphon-local-limits-2026:end -->
+
 <!-- mixed-alternating-odd-blocks-2026:start -->
 - **[Mixed alternating matrices and odd blocks](MixedAlternatingAndOddBlocks/README.md)** - Lean proofs of the determinant criterion, odd-block rank theorem, paired-matching rank, and rank-preserving completion of series cliques.
 <!-- mixed-alternating-odd-blocks-2026:end -->
