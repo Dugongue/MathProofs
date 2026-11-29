@@ -15,6 +15,10 @@ Each Lean file imports only Mathlib.
 ----------------------------------
 INFORMAL PROOFS (not formalized yet)
 
+<!-- even-polygon-area-value:start -->
+- [Area of the largest small even polygon](EvenPolygonArea/README.md) derives an exact area formula and quantitative upper bounds from the finite-order preprint by Dawid Trela. Informal proof.
+<!-- even-polygon-area-value:end -->
+
 <!-- finite-field-linear-tensor-pc:start -->
 - [Finite-field tensor isomorphism in Polynomial Calculus](FiniteFieldTensorPC/README.md) gives linear degree for almost every source against all targets, a quadratic-extension equivalence for the worst case, and linear bounds for matrix algebras over primary principal rings. The universal bound is open.
 <!-- finite-field-linear-tensor-pc:end -->
