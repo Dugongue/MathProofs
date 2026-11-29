@@ -15,6 +15,10 @@ Each Lean file imports only Mathlib.
 ----------------------------------
 INFORMAL PROOFS (not formalized yet)
 
+<!-- rooted-graphon-uniform-2026:start -->
+- **[Uniform oscillation of rooted graph densities](RootedGraphonUniform/README.md)** - Exact local cut-to-\(L^\infty\) oscillation via root profiles. Informal proof.
+<!-- rooted-graphon-uniform-2026:end -->
+
 <!-- rooted-graphon-local-limits-2026:start -->
 - **[Local limits of rooted graph densities](RootedGraphonLimits/README.md)** - Continuity at each base graphon, exact local oscillation, and a joint conditional limit law for decorated rooted patterns.
 <!-- rooted-graphon-local-limits-2026:end -->
