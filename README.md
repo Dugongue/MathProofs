@@ -2277,3 +2277,8 @@ Pending formalizations:
 <!-- virtually-nilpotent-extension:start -->
 - [The extension cutoff for finite virtually nilpotent spaces](VirtuallyNilpotentExtension/README.md) - a written classification by a finite nilpotent cover, with a finite-probe solver and uniform halting reductions.
 <!-- virtually-nilpotent-extension:end -->
+
+
+<!-- constrained-lifting:start -->
+- [Constrained lifting, smooth immersibility, and the antipodal index](ConstrainedLifting/README.md). Written proofs of codimension-two smooth immersion undecidability in dimensions 6 and 7, the arithmetic classification of the absolute antipodal index in dimension 4, and an effective one-stage lifting theorem.
+<!-- constrained-lifting:end -->
