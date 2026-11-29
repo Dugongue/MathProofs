@@ -2358,3 +2358,8 @@ Pending formalizations:
 <!-- transfers-beyond-multilinearity:start -->
 - [Transfers beyond multilinear operations](TransfersBeyondMultilinearity/README.md). Informal proofs of a scalar Presburger-piecewise-polynomial trichotomy, its exact linear-observation invariant, a degree-four Postnikov criterion, and a torsion obstruction to gate recovery.
 <!-- transfers-beyond-multilinearity:end -->
+
+
+<!-- complexity-lens-transfers:start -->
+- [The Complexity Lens — four transfer theorems](ComplexityLensTransfers/README.md). Informal proofs for fixed-group and fixed-dimensional linear systems, relative lifting over a base, counting lifts of finite-group quotients, and grammar-defined tensor signatures.
+<!-- complexity-lens-transfers:end -->
