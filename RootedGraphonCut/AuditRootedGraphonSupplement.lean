@@ -1,0 +1,4 @@
+import RootedGraphonSupplement
+
+#print axioms RootedGraphonSupplement.rooted_Lone_bound
+#print axioms RootedFixedPoint.rooted_k2_discontinuity

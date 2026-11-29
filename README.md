@@ -15,6 +15,11 @@ Each Lean file imports only Mathlib.
 ----------------------------------
 INFORMAL PROOFS (not formalized yet)
 
+<!-- rooted-graphon-and-jacobi-lean-2026:start -->
+- **[Cut continuity of two-root homomorphism densities](RootedGraphonCut/README.md)** - Lean proof of the signed rectangular cut estimate.
+- **[Elementary proof of the A372394 Jacobi determinant theorem](JacobiSymbolDeterminants/README.md)** - Lean proof of both clauses using the Dickson polynomial identity.
+<!-- rooted-graphon-and-jacobi-lean-2026:end -->
+
 <!-- paired-matching-induction-2026:start -->
 - **[Sharp diagonal completion over every field](PairedMatchingInduction/README.md)** - Lean-checked universal bound and exact worst-case examples at every feasible cut rank.
 <!-- paired-matching-induction-2026:end -->
