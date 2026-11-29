@@ -15,6 +15,10 @@ Each Lean file imports only Mathlib.
 ----------------------------------
 INFORMAL PROOFS (not formalized yet)
 
+<!-- grochow-dedekind-transfers:start -->
+The [determinant and norm results](GrochowDedekindTransfers/DeterminantTransporters.md) give a rational special-linear-to-ordinary tensor reduction for cyclic étale multiplication isotopes and explicit local-global counterexamples. The [unmarked Frobenius tests](GrochowDedekindTransfers/UnmarkedPrimeTests.md) give effective arithmetic-equivalence and isomorphism criteria under Axiom's stated literature inputs. The determinant elimination lemma passed Lean and a transitive axiom audit.
+<!-- grochow-dedekind-transfers:end -->
+
 <!-- axiom-erh-consequences:start -->
 The [Dedekind ERH dependency audit](AxiomERHConsequences/Literature.md) identifies 1,263 published exact-rank certificates whose analytic hypothesis is supplied by the announced totally real theorem. The [integral matrix walks](AxiomERHConsequences/PrimeIndexWalks.md), [tensor isomorphism protocols](AxiomERHConsequences/FrobeniusTensorPromises.md), [marked prime tests](AxiomERHConsequences/MarkedFieldPrimeTest.md) and [optimal Frobenius tests](AxiomERHConsequences/OptimalPrimeTests.md) have written proofs with their external inputs stated. The ordered-set and orientation-character lemmas have independent Lean audits.
 <!-- axiom-erh-consequences:end -->
