@@ -1,0 +1,6 @@
+import NontrivialOddSeries
+
+#print axioms MatchingRank.principal_det_ne_zero_insert_constant_leaf
+#print axioms MatchingRank.principal_rank_drop_of_constant_leaf
+#print axioms MatchingRank.series_class_card_ge_two_of_mark_or_leaf_cover
+#print axioms MatchingRank.exists_nontrivial_odd_series_class_of_mark_or_leaf_cover

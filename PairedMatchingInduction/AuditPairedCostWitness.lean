@@ -1,0 +1,7 @@
+import PairedDeficientCostLift
+
+#print axioms MatchingRank.pairedPartitionCost_equiv_comp
+#print axioms MatchingRank.pairedCostWitness_of_matchingCount_zero
+#print axioms MatchingRank.pairedCostWitness_of_row_factor
+#print axioms MatchingRank.pairedCostWitness_of_exact_constant_summand
+#print axioms MatchingRank.pairedCostWitness_of_delete_rank_bad_pairs

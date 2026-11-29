@@ -15,6 +15,10 @@ Each Lean file imports only Mathlib.
 ----------------------------------
 INFORMAL PROOFS (not formalized yet)
 
+<!-- paired-matching-induction-2026:start -->
+- **[Paired matching induction and diagonal certificates](PairedMatchingInduction/README.md)** - Lean-checked induction, odd-class specialization, and certificate extraction with one reduced rank-split premise.
+<!-- paired-matching-induction-2026:end -->
+
 <!-- bipartite-mixed-splits-2026:start -->
 - **[Bipartition-preserving rank splits](BipartiteMixedSplits/README.md)** - Checked base-field correction, split preserving the bipartition, and the bound transferring a paired decomposition to a diagonal certificate.
 <!-- bipartite-mixed-splits-2026:end -->

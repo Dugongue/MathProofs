@@ -1,0 +1,6 @@
+import PairedCostToDiagonal
+
+#print axioms MatchingRank.pairedCostWitness_of_reduced_split
+#print axioms DiagonalRank.rank_pairClassMatrix_eq_selectedPairColumns
+#print axioms DiagonalRank.hasMatchingCertificate_of_pairedCostWitness
+#print axioms DiagonalRank.diagonal_completion_upper_of_pairedCostWitness

@@ -1,0 +1,4 @@
+import PairedOddBlockCost
+
+#print axioms MatchingRank.pairedMatchingCount_le_half_rank
+#print axioms MatchingRank.pairedMatchingCount_eq_half_rank_of_odd_row_support

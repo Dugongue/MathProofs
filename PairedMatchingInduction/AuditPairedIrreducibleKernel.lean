@@ -1,0 +1,4 @@
+import PairedIrreducibleKernel
+
+#print axioms MatchingRank.paired_kernelRowNondegenerate_of_irreducible
+#print axioms MatchingRank.paired_no_coloop_of_irreducible_nonzero_columns
