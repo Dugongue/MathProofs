@@ -2348,3 +2348,8 @@ Pending formalizations:
 <!-- extension-lifting-examples:start -->
 - [Three examples for the Extension and Lifting Project](ExtensionLiftingExamples/README.md). Informal proofs of a dimension-six smooth lifting cutoff, a dimension-eight NP-complete sign-twisted problem, and fixed relative smooth embedding hardness.
 <!-- extension-lifting-examples:end -->
+
+
+<!-- multilinear-extension-transfer:start -->
+- [Multilinear operations in group equations and topological extension](MultilinearExtensionTransfer/README.md). Informal bidirectional reductions, recovery of the interaction and its exact coefficient-quotient classification.
+<!-- multilinear-extension-transfer:end -->
