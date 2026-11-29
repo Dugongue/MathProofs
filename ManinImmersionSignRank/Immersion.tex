@@ -1,0 +1,255 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[margin=1in]{geometry}
+\usepackage[hidelinks]{hyperref}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\R}{\mathbb R}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\triv}{\varepsilon}
+
+\title{A Sharp Decidability Cutoff for Smooth Immersions in Codimension Two}
+\author{}
+\date{Draft}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+For each fixed dimension \(m\), consider the problem of deciding whether a closed simply connected spin smooth \(m\)-manifold with torsion-free integral cohomology admits a smooth immersion in \(\R^{m+2}\).
+We prove that the problem is decidable for \(m\leq 5\) and computably enumerable complete for \(m\geq 6\).
+This settles the pairs \((6,8)\) and \((7,9)\) in the even-codimension range left open by Manin and Weinberger.
+In these two dimensions, a rank-two normal complement exists exactly when the negative first Pontryagin class is four times an integral cup square.
+We realize arbitrary systems of integral quadratic equations as this one cohomological equation, using Wall's classification of spin six-manifolds and Crowley--Nordstr\"om's realization theorem for spin seven-manifolds.
+The reduction computes a smooth triangulation in the input model of Manin and Weinberger.
+\end{abstract}
+
+\section{Introduction}
+
+For a smooth \(m\)-manifold \(M\), the Hirsch--Smale theorem expresses immersibility into \(\R^n\) as the existence of a complementary bundle to \(TM\) of rank \(n-m\) in a trivial \(n\)-plane bundle \cite{hirsch}.
+Manin and Weinberger used this relationship to study the decision problem for finite smooth inputs.
+For even \(n-m\), their undecidability theorem applies in the range \(5m\geq 4n\), with closed smooth manifolds allowed.
+Their Theorem~3.1 leaves open some pairs with even codimension.
+These include the codimension-two pairs \((m,n)=(6,8)\) and \((7,9)\) considered here \cite[\S\ 3]{mw}.
+
+\begin{theorem}\label{thm:main}
+Fix \(m\) and use the rational piecewise-polynomial \(C^1\) triangulation model of \cite[\S\ 2.2]{mw}.
+On the class of closed simply connected spin smooth \(m\)-manifolds with torsion-free integral cohomology, the immersion decision problem for \(\R^{m+2}\) is decidable if \(m\leq 5\).
+It is computably enumerable complete under computable many-one reductions if \(m\geq 6\).
+\end{theorem}
+
+The class of inputs in Theorem~\ref{thm:main} is a promise.
+Every output of the hardness reduction lies in this class and the reduction terminates on every input polynomial.
+We first prove the exact normal-bundle condition in dimensions at most seven.
+We then realize systems of quadratic equations in the cup products of smooth six- and seven-manifolds and show that these realizations are effective.
+
+\section{The rank-two normal-bundle equation}\label{sec:normal}
+
+\begin{lemma}\label{lem:normal}
+Let \(M\) be a closed simply connected spin smooth \(m\)-manifold with \(m\leq 7\) and with \(H^4(M;\Z)\) torsion-free. Then \(M\) immerses in \(\R^{m+2}\) if and only if there is \(z\in H^2(M;\Z)\) such that
+\begin{equation}\label{eq:square}
+4z\smile z=-p_1(TM).
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+By Hirsch--Smale, such an immersion exists if and only if there is a bundle monomorphism \(TM\to M\times\R^{m+2}\).
+Its complementary two-plane bundle \(L\) is orientable because \(TM\) is oriented.
+Since \(w_2(TM)=0\), the Whitney sum formula gives \(w_2(L)=0\).
+For an oriented real two-plane bundle \(L\), the Euler class \(e(L)\) reduces to \(w_2(L)\) modulo \(2\) and satisfies \(p_1(L)=e(L)^2\).
+The coefficient exact sequence gives \(e(L)=2z\) for some integral class \(z\).
+Triviality of \(TM\oplus L\) and additivity of \(p_1\) give \eqref{eq:square}.
+
+Conversely, given \(z\) satisfying \eqref{eq:square}, take the oriented two-plane bundle with Euler class \(2z\), using \(BSO(2)=\mathbb{CP}^{\infty}\).
+The bundle \(TM\oplus L\) is spin and has \(p_1=0\).
+The stable class \(q_1\in H^4(B\mathrm{Spin};\Z)\) satisfies \(2q_1=p_1\), and a quaternionic Hopf line over \(S^4\) shows that \(q_1\) induces an isomorphism on \(\pi_4\).
+Bott periodicity gives \(\pi_i(B\mathrm{Spin})=0\) for \(1\leq i\leq 7\), \(i\ne 4\).
+It follows that the classifying map \(B\mathrm{Spin}\to K(\Z,4)\) given by \(q_1\) is \(8\)-connected and classifies stable spin bundles over \(M\).
+The identity \(2q_1=0\) and the torsion hypothesis imply \(q_1=0\).
+Thus \(TM\oplus L\) is stably trivial.
+
+The stabilization \(BSO(r)\to BSO\) is \(r\)-connected.
+Indeed, the successive maps \(BSO(s)\to BSO(s+1)\) have fiber \(S^s\).
+Consequently a stably trivial oriented rank-\(r\) bundle over a CW complex of dimension less than \(r\) is trivial.
+Apply this with \(r=m+2\) to conclude that \(TM\oplus L\cong\triv^{m+2}\).
+This gives the required monomorphism and hence a smooth immersion.
+\end{proof}
+
+\section{Quadratic systems and their realization}\label{sec:realize}
+
+\begin{lemma}\label{lem:arith}
+Given an integer polynomial \(P\), one can compute finite-rank free abelian groups \(A,B\), a symmetric integral bilinear map \(\mu\colon A\times A\to B\), and \(b\in B\) such that \(P\) has an integral zero if and only if
+\begin{equation}\label{eq:bilinear}
+\mu(a,a)=b
+\end{equation}
+has a solution \(a\in A\).
+\end{lemma}
+
+\begin{proof}
+Introduce a variable for each register in an arithmetic circuit for \(P\).
+The gate relations and the zero-output condition have degree at most two.
+Homogenize each relation to degree two using one common variable \(t\), and add \(t^2=1\).
+Dehomogenizing by \(t\) gives an integral solution of the original gate equations because \(t=\pm1\).
+Every integral solution of the original equations becomes a homogeneous solution with \(t=1\).
+
+Multiply the homogeneous relations by two so that their mixed quadratic coefficients are even.
+Each quadratic form is then the diagonal of a symmetric integral bilinear form, obtained by placing half its mixed coefficients off the diagonal.
+Stack the forms into a single map \(\mu\), using one basis vector of \(B\) per equation, and put the right-hand side of the row \(t^2=1\) into \(b\).
+All these transformations are effective.
+\end{proof}
+
+\subsection{Six-manifolds}
+
+Fix a system \eqref{eq:bilinear}.
+Write \(B=\Z^s\) and let \(\mu_j\) and \(b_j\) denote the \(j\)-th coordinates of \(\mu\) and \(b\).
+Let \(U\) be free with basis \(u_1,\ldots,u_s\).
+Put \(H=A\oplus U\).
+Give \(H\) the symmetric trilinear form \(C\) defined, up to permutations of the arguments, by
+\[
+C(a,a',u_j)=6\mu_j(a,a')
+\quad (a,a'\in A),
+\]
+with \(C\) zero on triples with no argument in \(U\) or at least two arguments in \(U\).
+Define \(p\in H^*\) by \(p|_A=0\) and \(p(u_j)=-24b_j\).
+
+Wall's realization theorem \cite[Theorem~5]{wall} produces a closed simply connected spin six-manifold \(M\) with torsion-free integral cohomology, \(H^2(M;\Z)\cong H\), \(H^3(M;\Z)=0\), and
+\[
+C(v,w,x)=\langle v\smile w\smile x,[M]\rangle,
+\qquad
+p(v)=\langle p_1(TM)\smile v,[M]\rangle.
+\]
+The required parity condition \(C(v,v,w)\equiv C(v,w,w)\pmod 2\) holds because \(C\) is even.
+The required characteristic congruence \(p(v)\equiv 4C(v,v,v)\pmod{24}\) holds because the two sides are divisible by \(24\).
+
+Using the direct sum \(A\oplus U\), write a candidate for Lemma~\ref{lem:normal} as \(z=a+u\).
+Pairing \eqref{eq:square} with \(u_j\) yields
+\[
+24\mu_j(a,a)=4C(z,z,u_j)=-p(u_j)=24b_j.
+\]
+Thus an immersion gives a solution to \eqref{eq:bilinear}.
+If \(a\) solves \eqref{eq:bilinear}, put \(z=a+0\).
+Then \eqref{eq:square} holds after pairing with every \(u_j\).
+It also holds after pairing with every class in \(A\), because \(C\) vanishes on \(A^3\) and \(p|_A=0\).
+Integral Poincar\'e duality gives a perfect pairing of \(H^4(M;\Z)\) with \(H^2(M;\Z)\), so the equality holds in cohomology.
+This yields the converse by Lemma~\ref{lem:normal}.
+
+\subsection{Seven-manifolds}
+
+Use the truncated cohomology ring with \(H^0=\Z\), \(H^2=A\), \(H^4=B\), and multiplication \(A\otimes A\to B\) given by \(\mu\).
+Its degree-four torsion subgroup is zero.
+In the linking model of Crowley and Nordstr\"om, choose the zero linking form on this subgroup and the zero Bianchi--Massey tensor.
+These choices satisfy the compatibility condition, since the induced form on the torsion subgroup is zero.
+The spin characteristic class \(-2b\) belongs to \(2B\), as required by \cite[Proposition~5.6]{cn}.
+That proposition gives a closed simply connected spin seven-manifold \(M\) with the prescribed cup products, spin class \(q_1(TM)=-2b\), and torsion-free \(H^3(M;\Z)\).
+All integral cohomology is torsion-free: this is part of the choice in degrees \(2,3,4\), and integral duality and the universal coefficient theorem give it in the other degrees.
+The identity \(p_1(TM)=-4b\) turns \eqref{eq:square} into \(4\mu(z,z)=4b\).
+Since \(B\) is free, this equation is equivalent to \eqref{eq:bilinear}.
+
+For example, choose \(A=\Z^2\), \(B=\Z\), and \(\mu(a,a)=a_1^2+a_2^2\).
+The prescribed spin class \(-2b\) gives an immersible realization for \(b=2\), witnessed by \((1,1)\).
+For \(b=3\), the sum-of-two-squares obstruction modulo \(4\) gives a nonimmersible realization.
+The construction below produces smooth input codes for both realizations.
+
+\section{Producing an input manifold effectively}\label{sec:effective}
+
+For the many-one reductions, the algorithm must output a finite description of an actual smooth manifold.
+For \(m=6,7\), the realization arguments give a prescribed finite list of invariants that can be recognized directly on a smooth triangulation.
+We search for a smooth triangulation with those invariants.
+
+Manin and Weinberger describe an effective enumeration of the rational piecewise-polynomial \(C^1\) triangulations of closed smooth manifolds, containing a representative of every smooth diffeomorphism type \cite[\S\ 2.2.1]{mw}.
+Their construction also computes the tangent classifying map to a finite Grassmannian and its rational Pontryagin classes \cite[\S\ 2.2.2]{mw}.
+On each candidate triangulation, integral simplicial cochains and Smith normal form compute the cohomology groups and cup products.
+In particular torsion-freeness is decidable.
+Orientation can be chosen by a generator of top homology.
+
+For the spin test, enlarge the ambient Euclidean dimension so the ambient codimension of the tangent planes is at least three.
+When \(m\geq 3\) and this codimension is at least three, \(H^2\) of the oriented real Grassmannian with \(\Z/2\)-coefficients has one nonzero element.
+It is the tautological \(w_2\).
+Indeed, the homotopy sequence of
+\[
+SO(m)\times SO(N-m)\longrightarrow SO(N)\longrightarrow
+\operatorname{Gr}^+_m(\R^N)
+\]
+identifies \(\pi_2\) of the Grassmannian with the diagonal subgroup in
+\(\pi_1(SO(m)\times SO(N-m))=(\Z/2)^2\), and identifies \(\pi_1\) of the Grassmannian with zero.
+The class \(w_2\) is nonzero on that diagonal generator, by the projection to the first orthogonal group.
+Thus one computes \(w_2(TM)\) by pulling back the unique nonzero mod-two class along the tangent map.
+
+Dovetail over candidate manifolds, orientation choices, null-word witnesses for every generator of the finite presentation of the fundamental group, and integral basis identifications for the relevant cohomology groups.
+Triviality of the fundamental group is witnessed by a finite list of products of conjugates of relators expressing those generators.
+In dimension six, compare the trilinear form and the Pontryagin functional in the candidate basis of \(H^2\), using the candidate fundamental class for evaluation.
+In dimension seven, compare the cup-product table and the coordinates of \(p_1\) in the candidate bases of \(H^2,H^4\).
+The comparison can use rational \(p_1\), because the integral group in degree four is torsion-free.
+Every check on an individual candidate and its witnesses terminates.
+
+Wall's theorem and the Crowley--Nordstr\"om proposition guarantee a marked manifold for every system, regardless of solvability.
+Therefore the search outputs a code satisfying the promise after finitely many steps.
+Sections~\ref{sec:normal}--\ref{sec:realize} give the equivalence of its immersibility with the original polynomial's having an integral zero.
+The Davis--Putnam--Robinson--Matiyasevich theorem gives a computable many-one reduction from halting to integral polynomial solvability \cite{mat}.
+This proves hardness for the fixed pairs \((6,8)\) and \((7,9)\).
+
+\section{The sharp cutoff}
+
+For \(m\leq 3\) the degree-four group vanishes and Lemma~\ref{lem:normal} gives immersibility.
+For \(m=4\), the group \(H^4(M;\Z)\) is isomorphic to \(\Z\).
+In any integral basis of \(H^2(M;\Z)\), the one equation \eqref{eq:square} becomes one integral quadratic equation, with coefficients computed from the triangulation.
+The algorithm of Grunewald and Segal decides its solvability \cite{gs}.
+For \(m=5\), Poincar\'e duality gives \(H^4(M;\Z)\cong H_1(M;\Z)=0\), so Lemma~\ref{lem:normal} again gives immersibility.
+
+For fixed \(m\geq 8\), replace a six-dimensional input \(M\) by \(M\times S^{m-6}\).
+The sphere is simply connected and stably parallelizable, and the stable tangent bundle of the product is pulled back from \(M\).
+A rank-two stable normal complement therefore passes to the product by pullback and passes back to \(M\) by restriction to \(M\times\{s\}\).
+The cancellation argument of Lemma~\ref{lem:normal} applies to the resulting actual tangent-plus-complement bundle in both dimensions, so the product immerses in \(\R^{m+2}\) exactly when \(M\) immerses in \(\R^8\).
+The product is spin with torsion-free cohomology by the Whitney sum and K\"unneth formulas.
+For each fixed \(m\), fix a code for the standard smooth sphere \(S^{m-6}\) in the input model.
+Subdividing each product of simplices gives a triangulation of the required kind, using the product of the rational piecewise-polynomial embeddings.
+This proves hardness for every fixed \(m\geq 8\).
+
+For completeness, immersibility is computably enumerable on the promised input class in every dimension.
+Given the encoded embedding in some \(\R^N\), enumerate rational polynomial maps \(\R^N\to\R^{m+2}\) and use real quantifier elimination to check that the restriction has injective derivative on every tangent plane.
+In the input model the check uses the derivative along each top-dimensional simplex, including its boundary, and the chain rule.
+If an immersion exists, its coordinate functions are \(C^1\) on the encoded \(C^1\) submanifold. Extend them locally using the \(C^1\) graph charts and glue the extensions by smooth ambient cutoff functions to obtain a \(C^1\) map across a compact cube.
+Approximation in \(C^1\) on that cube by rational-coefficient polynomials, together with openness of the immersion condition on compact \(M\), gives a successful test.
+A successful test gives a \(C^1\) immersion. Approximation in the compatible smooth structure gives a smooth immersion, since injectivity of the derivative is open on compact \(M\). This establishes computable enumerability and completes the proof of Theorem~\ref{thm:main}.
+
+\begin{thebibliography}{99}
+\bibitem{cn}
+D. Crowley and J. Nordstr\"om,
+\emph{The rational homotopy type of \((n-1)\)-connected manifolds of dimension up to \(5n-3\)},
+J. Topol. \textbf{13} (2020), 539--575.
+\href{https://arxiv.org/abs/1505.04184}{arXiv:1505.04184}.
+
+\bibitem{gs}
+F. Grunewald and D. Segal,
+\emph{How to solve a quadratic equation in integers},
+Math. Proc. Cambridge Philos. Soc. \textbf{89} (1981), 1--5.
+\href{https://doi.org/10.1017/S030500410005787X}{doi:10.1017/S030500410005787X}.
+
+\bibitem{hirsch}
+M. W. Hirsch,
+\emph{Immersions of manifolds},
+Trans. Amer. Math. Soc. \textbf{93} (1959), 242--276.
+\href{https://doi.org/10.2307/1993453}{doi:10.2307/1993453}.
+
+\bibitem{mw}
+F. Manin and S. Weinberger,
+\emph{Algorithmic aspects of immersibility and embeddability},
+Int. Math. Res. Not. IMRN (2024), no.~17, 12433--12454.
+\href{https://doi.org/10.1093/imrn/rnae170}{doi:10.1093/imrn/rnae170}.
+
+\bibitem{mat}
+Y. V. Matiyasevich,
+\emph{Enumerable sets are Diophantine},
+Soviet Math. Dokl. \textbf{11} (1970), 354--358.
+
+\bibitem{wall}
+C. T. C. Wall,
+\emph{Classification problems in differential topology. V. On certain \(6\)-manifolds},
+Invent. Math. \textbf{1} (1966), 355--374.
+\href{https://doi.org/10.1007/BF01389738}{doi:10.1007/BF01389738}.
+\end{thebibliography}
+
+\end{document}

@@ -2286,3 +2286,8 @@ Pending formalizations:
 <!-- constrained-lifting:start -->
 - [Constrained lifting, smooth immersibility, and the antipodal index](ConstrainedLifting/README.md). Written proofs of codimension-two smooth immersion undecidability in dimensions 6 and 7, the arithmetic classification of the absolute antipodal index in dimension 4, and an effective one-stage lifting theorem.
 <!-- constrained-lifting:end -->
+
+
+<!-- manin-immersion-sign-rank:start -->
+- [Codimension-two immersion and the topological sign-rank bound](ManinImmersionSignRank/README.md). Standalone immersion preprint and a sharp partial-matrix index threshold at sign-rank four and five specified signs per row.
+<!-- manin-immersion-sign-rank:end -->
