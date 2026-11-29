@@ -15,6 +15,10 @@ Each Lean file imports only Mathlib.
 ----------------------------------
 INFORMAL PROOFS (not formalized yet)
 
+<!-- adjacency-spectrum-2026:start -->
+- **[Three adjacency-spectrum constructions](AdjacencySpectrum/README.md)** - Spectrum-preserving regularization, Laplacian separation after cospectral switching, and an exact outgoing walk-count criterion.
+<!-- adjacency-spectrum-2026:end -->
+
 <!-- marked-edges-and-denominator-density-2026:start -->
 - **[Marked-edge reconstruction, diagonal completion, and denominator density](MarkedEdgesAndDenominatorDensity/README.md)** - Reconstruction from a near-spanning tree, alternating-rank formalization, and a density disproof for OEIS A097324.
 <!-- marked-edges-and-denominator-density-2026:end -->
