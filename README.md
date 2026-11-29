@@ -15,6 +15,10 @@ Each Lean file imports only Mathlib.
 ----------------------------------
 INFORMAL PROOFS (not formalized yet)
 
+<!-- bipartite-mixed-splits-2026:start -->
+- **[Bipartition-preserving rank splits](BipartiteMixedSplits/README.md)** - Checked base-field correction, split preserving the bipartition, and the bound transferring a paired decomposition to a diagonal certificate.
+<!-- bipartite-mixed-splits-2026:end -->
+
 <!-- rooted-graphon-uniform-2026:start -->
 - **[Uniform oscillation of rooted graph densities](RootedGraphonUniform/README.md)** - Exact local cut-to-\(L^\infty\) oscillation via root profiles. Informal proof.
 <!-- rooted-graphon-uniform-2026:end -->

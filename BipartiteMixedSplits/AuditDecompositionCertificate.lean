@@ -1,0 +1,4 @@
+import DecompositionCertificate
+
+#print axioms DiagonalRank.quotient_certificate_of_matrix_decomposition
+#print axioms DiagonalRank.quotient_certificate_of_generic_rank_decomposition

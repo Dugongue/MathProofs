@@ -1,0 +1,3 @@
+import TwoEndpointRankDefect
+
+#print axioms MatchingRank.det_edge_of_rank_defect_two
