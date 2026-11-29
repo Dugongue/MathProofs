@@ -2235,3 +2235,8 @@ Pending formalizations:
 <!-- geometric-completion-classifier:start -->
 - [Geometric completion, cup products and computability](GeometricCompletionClassifier/README.md) - a uniform classifier for marked cup polynomials and a universal plane-bundle realization problem on one spin six-manifold.
 <!-- geometric-completion-classifier:end -->
+
+
+<!-- uniform-target-compiler:start -->
+- [Uniform target compiler for extension problems](UniformTargetCompiler/README.md) - a written uniform solver-or-halting-reduction construction, with an executable dichotomy for every finite simply connected target of dimension at most two.
+<!-- uniform-target-compiler:end -->
