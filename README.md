@@ -2192,3 +2192,8 @@ Pending formalizations:
 <!-- boolean-arithmetic-transfer6-20261128:start -->
 - [Optional layer transfers, canonical cuts, and finite-domain proof search](BooleanArithmeticTransfer6/README.md) — Layer skips, unconditional matching-block discovery, sparse exact corrections, and explicit finite-domain refutations.
 <!-- boolean-arithmetic-transfer6-20261128:end -->
+
+
+<!-- robust-rank-verification:start -->
+- [Robust rank loss and leading-mode collisions](RobustRankVerification/README.md) — exact two-by-two and directional calibration tests, fixed-shape rank hardness, and a quantitative leading-eigenvalue collision theorem. Written proofs and a rational winding certificate.
+<!-- robust-rank-verification:end -->
