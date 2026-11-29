@@ -2206,3 +2206,8 @@ Pending formalizations:
 <!-- manin-geometry-and-constraints:start -->
 - [Geometric extension, robust spectra, and integer constraints](ManinGeometryAndConstraints/README.md) — twisted sections, exact covariance tests on boxes, finite-resolution error bounds and bilinear language classifications.
 <!-- manin-geometry-and-constraints:end -->
+
+
+<!-- geometric-completion-classifier:start -->
+- [Geometric completion, cup products and computability](GeometricCompletionClassifier/README.md) - a uniform classifier for marked cup polynomials and a universal plane-bundle realization problem on one spin six-manifold.
+<!-- geometric-completion-classifier:end -->
