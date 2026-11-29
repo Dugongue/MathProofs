@@ -1,0 +1,50 @@
+# Finite quotients detect extension in the rationally split range
+
+Let \(Y\) be finite and connected, let \(\Gamma=\pi_1Y\), and suppose \(A_0\triangleleft\Gamma\) is a finite-index free abelian subgroup, possibly zero. Let \(Y_0\) be its cover. Fix \(d\ge1\), and suppose that for \(2\le i\le d\), \(\pi_i(Y)\) is finitely generated, \(A_0\) acts trivially on \(\pi_i(Y)\otimes\mathbb Q\), and evaluation on spheres maps \(H^i(Y_0;\mathbb Q)\) onto \(\operatorname{Hom}(\pi_i(Y),\mathbb Q)\). Then extension to \(Y\) on finite pairs of dimension at most \(d+1\) is uniformly decidable. The same algorithm works throughout this promised class, with no choice of cover required in its input. In particular the hypotheses hold if \(P_dY_0\) is nilpotent of finite type and rationally a product of a degree-one Eilenberg–Mac Lane space and higher Eilenberg–Mac Lane spaces.
+
+## 1. A linear comparison that retains the fundamental group
+
+Write \(G=\Gamma/A_0\) and \(L_i=\pi_i(Y)/\operatorname{Tor}\). The action on \(L_i\) factors through \(G\). By the assumed evaluation surjection, choose a rational cohomology class on \(Y_0\) with coefficients \(L_i\otimes\mathbb Q\) evaluating as the identity on \(L_i\otimes\mathbb Q\). This condition is invariant under the action which acts simultaneously on source and coefficients. Average over \(G\). Transfer, equivalently descent of invariant rational cochains on the finite regular cover, gives the resulting class in \(H^i(Y;L_i\otimes\mathbb Q)\). Clear its rational denominator to lift it to integral twisted cohomology. Cohomology in this degree with these local coefficients is unchanged by passage to \(P_dY\).
+
+The classes specify a map over \(B\Gamma\)
+\[
+ v:P_dY\longrightarrow E=E\Gamma\times_\Gamma\prod_{i=2}^d K(L_i,i).
+\]
+It induces the identity on \(\pi_1\) and rational isomorphisms on higher homotopy through \(d\). The homotopy fiber \(F\) is therefore connected with finitely many nonzero homotopy groups, all finite. We call such a space \(\pi\)-finite. Use a fibration replacement for \(v\).
+
+For an integer \(N\ge1\) set
+\[
+ E_N=E(\Gamma/NA_0)\times_{\Gamma/NA_0}\prod_{i=2}^d K(L_i/NL_i,i).
+\]
+Here \(NA_0\) denotes the subgroup of \(N\)-multiples, and is normal in \(\Gamma\). Each \(E_N\) is \(\pi\)-finite. Both \(E\) and the \(E_N\) have simplicial models in which a map from a source is a flat edge labeling in the relevant fundamental group and a list of cocycles with the induced local coefficients. Equivalently these models are the usual twisted products formed using normalized cocycles on simplices. The quotient maps \(E\to E_N\) and \(E_M\to E_N\) for \(N\mid M\) are Kan fibrations. Indeed the nerve of the surjective group quotient has horn lifting, and over a simplex the cocycle part is the ordinary Eilenberg–Mac Lane fibration for a surjective map of coefficients. In particular the fiber of \(E\to E_N\) is
+\[
+ K(NA_0,1)\times\prod_{i=2}^{d}K(NL_i,i).
+\]
+To see the product directly, edge labels in the fiber belong to \(NA_0\), act trivially on all the coefficient modules, and the cocycles have values in \(NL_i\). Increasing \(N\) to a multiple \(M\) gives, after identifying the lattice factors with fixed copies, multiplication by \(M/N\) on the fiber factors.
+
+## 2. A fibration with finite fiber descends to a finite quotient
+
+For any finite local coefficient system \(\mathcal M\) on \(E\), its monodromy factors through \(\Gamma/NA_0\) for all sufficiently divisible \(N\). The finite-coefficient comparison is
+\[
+ \mathop{\mathrm{colim}}_N H^j(E_N;\mathcal M)
+       \ \cong\ H^j(E;\mathcal M),
+\]
+where the colimit is over multiples of such an \(N\). To prove it, use the cohomological Serre spectral sequences of \(E\to E_N\) with their pulled back coefficients. The coefficients restrict trivially on the fiber. Each positive-degree fiber cohomology group with these coefficients is finite. Multiplication by a sufficiently divisible integer kills a given positive-degree group, by the multiplication lemma for finite-type H-spaces. A common multiple works for all the elements in the finitely many rows affecting a fixed total degree. Naturality and exactness of filtered colimits leave only the bottom row, which is the displayed comparison. The abutment is the constant cohomology of \(E\), and its filtration is finite in each total degree. [Manin, Lemma 3.3](https://arxiv.org/html/2007.10632#S3)
+
+Every map from \(E\) to a \(\pi\)-finite space factors up to homotopy through some \(E_N\). The map on fundamental groups factors first because its target is finite. For a Postnikov step, a lift obstruction pulls back to zero on \(E\). Injectivity of the colimit comparison kills it at a later quotient. The cohomology action on the set of lifts at this step lets one adjust the chosen lift to agree with the given lift on \(E\), using surjectivity of the comparison. The Postnikov tower of the target is finite, so the induction ends.
+
+Apply this to the classifying map \(E\to B\operatorname{haut}(F)\) of \(v\), where \(\operatorname{haut}(F)\) is the monoid of homotopy self-equivalences of \(F\). This classifying space is \(\pi\)-finite. A truncated \(\pi\)-finite \(F\) has a degreewise finite Kan model. Mapping from it into itself has finite homotopy groups in each degree, since each map or relative homotopy class into the fixed truncated target is represented using finitely many simplices of the source. The mapping space is itself truncated, and its self-equivalence components form a finite group on \(\pi_0\). Delooping gives the claim. It follows that for some \(N\) there is a \(\pi\)-finite fibration \(Q_N\to E_N\) and a homotopy equivalence over \(E\)
+\[
+ P_dY\simeq E\times_{E_N}Q_N .
+\]
+Here the pullback models the homotopy pullback by the fibration models above. For every multiple \(M\) of \(N\), the pullback \(Q_M=E_M\times_{E_N}Q_N\) is \(\pi\)-finite, and comes with a map from \(P_dY\). [May, classifying fibrations](https://www.math.uchicago.edu/~may/BOOKS/Classifying.pdf) · [Barnea–Harpaz–Horel, Lemma 7.2.4](https://geoffroy.horel.org/Pro-categories.pdf)
+
+## 3. A single finite quotient detects a negative instance
+
+Take a finite pair \(K\subseteq X\) and a prescribed map \(f:K\to Y\). Use compatible simplicial models for the composite to the displayed pullback. Work component by component, allowing the boundary within each source component to be disconnected. There are finitely many relative homotopy classes of extensions of its \(Q_N\)-component, since \(Q_N\) is \(\pi\)-finite and the source is finite. If none exist, \(Q_N\) itself detects nonextension. Otherwise fix a representative \(\beta:X\to Q_N\) of each class, and put \(t\) equal to its composite into \(E_N\). The conjugation action of \(G\) on \(A_0\) is well defined because \(A_0\) is abelian. The \(G\)-edge labels of \(t\) fix the induced local systems for both the base and higher cocycles.
+
+For the base part of a lift \(t\to E\), choose a lift to \(\Gamma\) of each \(\Gamma/NA_0\) edge label, keeping the prescribed boundary labels. Triangle defects lie in \(NA_0\). Associativity gives the relative twisted 2-cocycle identity, and changing the lifts by a relative 1-cochain changes this cocycle by its coboundary. Thus the class in \(H^2(X,K;NA_0)\) vanishes exactly when flat lifts exist. In degree \(i\ge2\), choose a lift of the prescribed mod-\(N\) cocycle to an integral cochain, keeping the boundary. Its differential gives the relative class in \(H^{i+1}(X,K;NL_i)\), with the \(G\)-local system fixed above. Its vanishing is exactly the existence of a cocycle lift. These tests are independent once the \(G\)-labels are fixed. They preserve the entire specified boundary without any choice of paths between its components.
+
+If \(\beta\) admits no compatible lift, at least one of these classes is nonzero. For a lift from \(E_N\) to \(E_M\), all classes are reduced modulo \(M/N\) in their respective coefficient lattices. For any class in one of the indicated cohomology groups, the kernel of this reduction is exactly the subgroup of \((M/N)\)-multiples by the long exact sequence of the coefficient lattices. The groups are finitely generated abelian because \((X,K)\) is finite. Thus a nonzero class stays nonzero for a suitable \(M/N\). A common multiple for all the finitely many \(\beta\) separates their obstructions simultaneously. Liftability is invariant under relative homotopy of \(\beta\), by homotopy lifting for \(Q_M\to Q_N\). Hence, if there is no integral extension, the induced boundary map to this one \(Q_M\) has no extension.
+
+The map \(Y\to P_dY\) has \(d\)-connected homotopy fiber, so an extension to \(P_dY\) on a source of dimension at most \(d+1\) lifts relative to the given boundary. Together with the previous paragraph this proves completeness of finite probes. The resulting algorithm enumerates positive simplicial subdivision witnesses in parallel with finite negative probes. For the latter, enumerate finite Kan tables through degree \(D+1\), where \(D=\dim X\), and take the corresponding coskeleton \(Z\). Kan conditions need only the finitely many horns through degree \(D+2\). Use the face-poset subdivisions so that \(\operatorname{sd}f\) is a simplicial-set map even if the original vertex map did not respect a chosen order. Enumerate maps \(h: \operatorname{sd}Y\to Z\) and test whether \(h\circ\operatorname{sd}f\) extends over \(\operatorname{sd}X\), taking a common iterated subdivision when needed. The Kan restriction fibration identifies existence of such a simplicial map with extension up to boundary homotopy. Replacing a negative \(\pi\)-finite probe by its \(D\)-stage preserves the negative answer, since the projection has \(D\)-connected homotopy fiber and relative lifts exist in dimension \(D\). This stage has the required finite table. Therefore one search terminates on every promised instance. This gives effectivity without computing the comparison map, the finite quotient used in the existence proof, or the fibration classification.

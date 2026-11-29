@@ -2272,3 +2272,8 @@ Pending formalizations:
 <!-- uniform-target-pure-proof:start -->
 - [A pure mathematical proof of the uniform extension dichotomy](UniformTargetPureProof/README.md) - the exact dimension threshold for every finite simply connected target, with an unconditional finite bound for the arithmetic search.
 <!-- uniform-target-pure-proof:end -->
+
+
+<!-- virtually-nilpotent-extension:start -->
+- [The extension cutoff for finite virtually nilpotent spaces](VirtuallyNilpotentExtension/README.md) - a written classification by a finite nilpotent cover, with a finite-probe solver and uniform halting reductions.
+<!-- virtually-nilpotent-extension:end -->
