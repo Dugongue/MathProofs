@@ -15,6 +15,9 @@ Each Lean file imports only Mathlib.
 ----------------------------------
 INFORMAL PROOFS (not formalized yet)
 
+- **[Unbounded generating degree of ideal intersections](UnboundedIdealIntersections/README.md)** - A uniform written counterexample over every field with input generators of degree at most two.
+- **[Sharp recurrences for bracelet characteristic polynomials](BraceletGraphRecurrences/README.md)** - A written proof of the rank-sensitive recurrence bound and an extremal family.
+
 <!-- hypothetical-p-bqp-crossovers:start -->
 - [Consequences of hypothetical P = BQP](HypotheticalPBQPCrossovers/README.md) — tensor extension spectra, rational equilibrium search, and circuit-specified entanglement.
 <!-- hypothetical-p-bqp-crossovers:end -->
