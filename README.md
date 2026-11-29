@@ -2338,3 +2338,8 @@ Pending formalizations:
 <!-- manin-immersion-sign-rank:start -->
 - [Codimension-two immersion and the topological sign-rank bound](ManinImmersionSignRank/README.md). Standalone immersion preprint and a sharp partial-matrix index threshold at sign-rank four and five specified signs per row.
 <!-- manin-immersion-sign-rank:end -->
+
+
+<!-- smooth-immersion-cutoff:start -->
+- [Sharp smooth immersion cutoff for closed simply connected manifolds](SmoothImmersionCutoff/README.md). In every even codimension c, the decision problem is decidable through dimension 2c + 1 and halting-complete in a fixed homotopy type in every dimension from 2c + 2. Written proof for independent review.
+<!-- smooth-immersion-cutoff:end -->
