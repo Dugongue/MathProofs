@@ -15,6 +15,10 @@ Each Lean file imports only Mathlib.
 ----------------------------------
 INFORMAL PROOFS (not formalized yet)
 
+<!-- staircase-and-cross-polytope-2026:start -->
+- **[Staircase determinants and cross-polytope colorings](StaircaseAndCrossPolytope/README.md)** - An exterior-algebra proof of Byun’s identity and coefficient formulas that correct the OEIS sign.
+<!-- staircase-and-cross-polytope-2026:end -->
+
 <!-- minor-orders-and-staircase-2026:start -->
 - **[Absolute minor orderings and a staircase determinant identity](AllMinorOrdersAndStaircase/README.md)** - Includes the full classification and four kernel-checked Lean files.
 <!-- minor-orders-and-staircase-2026:end -->
