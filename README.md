@@ -15,6 +15,10 @@ Each Lean file imports only Mathlib.
 ----------------------------------
 INFORMAL PROOFS (not formalized yet)
 
+<!-- gluck-handlebody:start -->
+- [Gluck surgery in a four-dimensional handlebody](GluckHandlebody/README.md) gives an informal relative surgery formula and an even-parity sufficient condition. The general Gluck twist problem remains open.
+<!-- gluck-handlebody:end -->
+
 <!-- serre-cyclic-reduction:start -->
 - [Large torsion obstructions to cyclic reduction](SerreCyclicReduction/README.md) gives an informal unconditional large-torsion bound for a fixed non-CM elliptic curve and a sufficient 5/6 zero-free criterion for the exact cyclic reduction density. The general unconditional density remains open.
 <!-- serre-cyclic-reduction:end -->
