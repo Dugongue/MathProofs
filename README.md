@@ -15,6 +15,10 @@ Each Lean file imports only Mathlib.
 ----------------------------------
 INFORMAL PROOFS (not formalized yet)
 
+<!-- uniform-stacked-matrix-rank-2026:start -->
+- **[Exact rank criterion for stacked matrix products](StackedMatrixRank/README.md)** - Informal proof of the necessary and sufficient condition uniform over full-spark matrices over infinite fields.
+<!-- uniform-stacked-matrix-rank-2026:end -->
+
 <!-- rooted-graphon-and-jacobi-lean-2026:start -->
 - **[Cut continuity of two-root homomorphism densities](RootedGraphonCut/README.md)** - Lean proof of the signed rectangular cut estimate.
 - **[Elementary proof of the A372394 Jacobi determinant theorem](JacobiSymbolDeterminants/README.md)** - Lean proof of both clauses using the Dickson polynomial identity.
