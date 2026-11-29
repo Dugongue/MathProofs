@@ -15,6 +15,10 @@ Each Lean file imports only Mathlib.
 ----------------------------------
 INFORMAL PROOFS (not formalized yet)
 
+<!-- sierksma-sphere:start -->
+- [Sierksma's conjecture and Tverberg partitions on a sphere](SierksmaSphere/README.md) gives an informal exact lifting formula reducing the conjecture to ordinary convex hulls of inscribed configurations in higher dimension. The universal lower bound remains open.
+<!-- sierksma-sphere:end -->
+
 <!-- gluck-handlebody:start -->
 - [Gluck surgery in a four-dimensional handlebody](GluckHandlebody/README.md) gives an informal relative surgery formula and an even-parity sufficient condition. The general Gluck twist problem remains open.
 <!-- gluck-handlebody:end -->
