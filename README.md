@@ -15,6 +15,10 @@ Each Lean file imports only Mathlib.
 ----------------------------------
 INFORMAL PROOFS (not formalized yet)
 
+<!-- diagonal-sharpness-and-tutte-interpolation-2026:start -->
+- **[Diagonal completion and Tutte interpolation](DiagonalCompletionAndTutteInterpolation/README.md)** - Lean-checked sharp examples and certificate implication, plus interpolation and shifted-root proofs.
+<!-- diagonal-sharpness-and-tutte-interpolation-2026:end -->
+
 <!-- disjoint-minors-walk-counts-and-affine-descent-2026:start -->
 - **[Disjoint minors, adjacency powers, and affine descent](DisjointMinorsWalkCountsAndAffineDescent/README.md)** - Three complete proofs answering MathOverflow questions in linear algebra, graph theory, and field theory.
 <!-- disjoint-minors-walk-counts-and-affine-descent-2026:end -->

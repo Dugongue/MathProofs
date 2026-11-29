@@ -1,0 +1,8 @@
+# Diagonal-completion rank and graph polynomial interpolation
+
+- [Sharp diagonal examples](DiagonalSharpness.lean) constructs a matrix over every field at every positive order and feasible cut rank that attains the sharp diagonal-completion bound.
+- [Diagonal rank and balanced cuts](DiagonalCuts.lean) proves the row-sum completion bound and preservation of disjoint minors. [Certificate construction](DiagonalCertificate.lean) proves the factor-two bound from a quotient-and-partition certificate. [Matching and assembly](DiagonalMatching.lean) identifies the paired-column matching invariant with disjoint-submatrix rank, then derives the balanced-cut bound from an explicit matching certificate. Certificate existence is the remaining formal step and is supplied in the informal proof by the Lovász min–max theorem, as stated in Geelen and Iwata, Theorem 4.4. [Primary source](https://www.math.uwaterloo.ca/~jfgeelen/Publications/iwata.pdf)
+- [Tutte interpolation](TutteHyperbolaInterpolation.md) gives a uniqueness criterion and a family of support-preserving nonunique interpolants. The polynomial statements have been independently verified in Lean. The square-chain identification uses the usual Tutte rules and is proved in prose. [MathOverflow question](https://mathoverflow.net/questions/173259)
+- [Shifted chromatic roots](ShiftedChromaticRootDensity.md) proves dense attainment of every fixed complex level for finite connected graphs. This is an informal proof using Sokal’s chromatic-root density theorem. [MathOverflow question](https://mathoverflow.net/questions/167928)
+
+The four Lean files form a local import chain in the order listed. An independent Lean 4.33.1 audit of their public results found only propext, Classical.choice, and Quot.sound.
