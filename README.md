@@ -2137,3 +2137,8 @@ Pending formalizations:
 <!-- left-to-solve-crossovers-20261128:start -->
 - [Left to Solve crossovers](LeftToSolveCrossovers/README.md) — Seven written proof developments on rank-two completion, cellular automata, tensor isomorphism and binary circulants, with Lean checks for selected lemmas and an explicit Fourier hypothesis for the XOR bound.
 <!-- left-to-solve-crossovers-20261128:end -->
+
+
+<!-- left-to-solve-second-batch-20261128:start -->
+- [Left to Solve crossovers, second batch](LeftToSolveFusion2/README.md) — Rank-two completion, unitary tensor isomorphism, bounded-class solution groups, and conditional circulant lower bounds.
+<!-- left-to-solve-second-batch-20261128:end -->
