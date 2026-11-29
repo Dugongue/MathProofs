@@ -2372,3 +2372,8 @@ Pending formalizations:
 <!-- complexity-lens-closures:start -->
 - [The Complexity Lens — open-problem applications](ComplexityLensClosures/README.md). Informal proofs on finite-group homomorphisms, symmetric tensors, symplectic bundles, sphere mapping counts, and graph incidence groups.
 <!-- complexity-lens-closures:end -->
+
+
+<!-- complexity-lens-group-consequences:start -->
+- [The Complexity Lens — finite-group consequences](ComplexityLensGroupConsequences/README.md). An audit and informal proofs for noncentral images, epimorphism testing, and surjective Dijkgraaf–Witten sectors.
+<!-- complexity-lens-group-consequences:end -->
