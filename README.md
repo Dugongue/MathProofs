@@ -2152,3 +2152,8 @@ Pending formalizations:
 <!-- boolean-arithmetic-transfer-20261128:start -->
 - [From arithmetic lower bounds to Boolean decision circuits](BooleanArithmeticTransfer/README.md) — A direct Hamiltonicity transfer, structured arithmetic compilers, and exact aggregation results with explicit scope.
 <!-- boolean-arithmetic-transfer-20261128:end -->
+
+
+<!-- boolean-arithmetic-transfer2-20261128:start -->
+- [Exact arithmetic representations for Hamiltonicity and proof search](BooleanArithmeticTransfer2/README.md) — Determinant and trace compilers, hidden cut rank and orbit aggregation, and exact algebraic proof-search results.
+<!-- boolean-arithmetic-transfer2-20261128:end -->
