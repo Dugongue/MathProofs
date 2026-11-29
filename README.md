@@ -15,6 +15,10 @@ Each Lean file imports only Mathlib.
 ----------------------------------
 INFORMAL PROOFS (not formalized yet)
 
+<!-- serre-cyclic-reduction:start -->
+- [Large torsion obstructions to cyclic reduction](SerreCyclicReduction/README.md) gives an informal unconditional large-torsion bound for a fixed non-CM elliptic curve and a sufficient 5/6 zero-free criterion for the exact cyclic reduction density. The general unconditional density remains open.
+<!-- serre-cyclic-reduction:end -->
+
 <!-- markus-affine-fibrations:start -->
 - [Parallel volume and completeness under affine fibrations](MarkusAffineFibrations/README.md) gives informal proofs of parallel volume descent, completeness for affine fibrations with complete factors, and completeness for globally semialgebraic developing maps. The general Markus conjecture remains open.
 <!-- markus-affine-fibrations:end -->
