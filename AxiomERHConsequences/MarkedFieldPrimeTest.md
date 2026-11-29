@@ -1,0 +1,30 @@
+# A logarithmic-square prime test for multiplication tensors of normal totally real and CM fields
+
+Let $A,B$ be finite products of number fields given by rational multiplication tables. Assume each constituent field is normal over the rationals and either totally real or CM. Choose full-rank orders $\mathcal O_A,\mathcal O_B$, and let $B_0$ be any positive integer multiple of $|\operatorname{disc}(\mathcal O_A)\operatorname{disc}(\mathcal O_B)|$. Each primitive rational field factor retains its own label across the reductions. Record its degree and, at each prime $p\nmid B_0$ through $C\log^2(2B_0)$, one bit saying whether it splits completely.
+
+**Theorem.** An effective absolute constant $C$ suffices: the two multisets of these records agree if and only if the rational multiplication tensors are GL-isomorphic. The bound has no separate dependence on the number or degrees of the factors. It uses the November ERH for the indicated fields, with the external theorems declared in Axiom's release. Rational component decomposition, computing Frobenius on reductions, and comparing the records give a deterministic bit-polynomial test in the input and the supplied order and modulus sizes. This is a direct discharge of the previous portfolio theorem for this class of fields. The persistent factor labels are part of the test. [Prior conditional tensor theorem, Part 2](https://github.com/Dugongue/MathProofs/blob/main/AlpogeGrochowFurtherTransfers/NonabelianFrobeniusTensors.md) · [Axiom ERH proof and inputs](https://github.com/AxiomMath/erh-totally-real)
+
+**Proof.** Embed the normal factors in an algebraic closure. Every rational embedding of a normal field has the same image, so two such fields are isomorphic precisely when their images coincide. Consider distinct normal fields $E,F$ of equal degree $m$. Put $s=\deg(E\cap F)$ and $J=EF$. Then $s\le m/2$ and $\deg J=m^2/s$. Complex conjugation on the Galois field $J$ is central: its restrictions to each normal totally real field are trivial and its restrictions to each normal CM field are the canonical central involutions. The restriction map to the product of the two Galois groups is injective. If conjugation is trivial, normality makes $J$ totally real. Otherwise it has no real embedding, and the fixed field of this central involution is totally real because all of its conjugate embeddings are real. Thus $J$ is CM. Axiom's zeta ERH applies to $E,F,J$ (for the CM case use its trivial norm-composed character and the zeta identification).
+
+For $L$ among these fields write $\chi_L$ for the permutation character on its embeddings. At any prime unramified in $J$, $\chi_L(\mathrm{Frob}_p)$ counts the degree-one factors of $p$ in $L$. Normality means it is $\deg L$ for complete splitting and zero otherwise. The identity of class functions
+$$
+ (\chi_E-\chi_F)^2=m\chi_E+m\chi_F-2s\chi_J
+$$
+follows by considering the two normal kernels and their intersection. Its group average is $\kappa=2(m-s)\ge m$ since each action is transitive. For discriminants, the tensor product order $\mathcal O_E\otimes\mathcal O_F$ of the two maximal orders lies in $E\otimes F\cong J^s$. The trace Gram determinant is $|\Delta_E\Delta_F|^m$. The index-square formula gives $s\log|\Delta_J|\le m(\log|\Delta_E|+\log|\Delta_F|)$.
+
+Fix a nonnegative smooth bump $w$ supported in $(1/2,1)$ with integral $I>0$. For a degree-$d$ field $L$ with ERH the smoothed degree-one prime estimate of the earlier proof reads
+$$
+ \sum_{p\nmid B_0}\chi_L(\mathrm{Frob}_p)\log p\,w(p/x)
+ = I x+O_w\bigl(\sqrt x(\log|\Delta_L|+d)+d\log(2B_0)\bigr).
+$$
+All primes ramified in $J$ divide $B_0$: unramified extensions of a local field remain unramified under compositum. In the explicit formula the critical-line zero sum is $O_w(\sqrt x(\log|\Delta_L|+d))$ by rapid decay of the Mellin transform and the unit-interval zero count. The terms from rational prime powers of exponent at least two cost $O_w(d\sqrt{x})$, since each has weight at most $d\log p$. Removing degree-one terms above the primes dividing $B_0$ costs at most $d\|w\|_\infty\sum_{p\mid B_0}\log p\le d\|w\|_\infty\log B_0$. This last estimate also bounds deletion of arbitrarily many extra admissibility exclusions already represented in $B_0$. [Grenié–Molteni, smoothed prime ideal theorems](https://arxiv.org/abs/1312.4465)
+
+Apply the estimate with coefficients $m,m,-2s$. The weighted sum of absolute log discriminants is at most $3m(\log|\Delta_E|+\log|\Delta_F|)$; the weighted sum of degrees is $4m^2$. After dividing by $\kappa\ge m$ the main term is $Ix$ and the total error is at most
+$$
+ O_w\bigl(\sqrt x(\log(2B_0)+m)+m\log(2B_0)\bigr).
+$$
+The discriminants of both fields divide $B_0$ by the index-square formula for each input order. Minkowski's discriminant bound gives $m\ll\log(2B_0)$ with an absolute constant. Consequently $x=C\log^2(2B_0)$ makes the main term strictly exceed the error for a sufficiently large effective absolute $C$. Positivity supplies a good prime at which exactly one of $E,F$ splits completely. Hence the full list of bits distinguishes every unequal same-degree pair among all factors, even when some isomorphism types repeat.
+
+Each full input order has prime-to-$p$ index in the maximal product order for $p\nmid B_0$, so reduction there preserves the rational factor labels and yields the indicated étale reductions. On a reduced labeled factor complete splitting amounts to the Frobenius endomorphism being the identity, checked by linear algebra and modular powering. The rational étale decomposition is deterministic polynomial time. Multiset equality is equivalent to rational algebra isomorphism. Finally a multiplication-tensor isotopy preserves a unital algebra isomorphism after correcting by its two unit values, which proves the stated equivalence. [Lenstra–Silverberg](https://arxiv.org/abs/1509.08843)
+
+This sharp-cutoff consequence is written mathematics, with no end-to-end Lean replay. Its analytic improvement over an all-field fixed strip concerns the exponent in the prime size; polynomial time at a larger cutoff was already attainable from that strip.
