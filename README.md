@@ -15,6 +15,10 @@ Each Lean file imports only Mathlib.
 ----------------------------------
 INFORMAL PROOFS (not formalized yet)
 
+<!-- hypothetical-p-bqp-crossovers:start -->
+- [Consequences of hypothetical P = BQP](HypotheticalPBQPCrossovers/README.md) — tensor extension spectra, rational equilibrium search, and circuit-specified entanglement.
+<!-- hypothetical-p-bqp-crossovers:end -->
+
 <!-- eccc-crossovers-20261128:start -->
 - [ECCC crossovers with the MathProof top 30](ECCC2026Crossovers/README.md) presents ten written theorems from the October–November 2026 reports, including exact determinant border partition rank, an abundance of optimal binary three-query locally correctable codes, and approximate binary rank-two completion with exact pins. Includes source attribution, proof scopes and provisional portfolio placements.
 <!-- eccc-crossovers-20261128:end -->
