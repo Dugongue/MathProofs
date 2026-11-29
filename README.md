@@ -15,6 +15,10 @@ Each Lean file imports only Mathlib.
 ----------------------------------
 INFORMAL PROOFS (not formalized yet)
 
+<!-- graph-counting-rooted-and-edge-2026:start -->
+- **[Two graph-counting proofs](GraphCounting/README.md)** - Sharp cut-norm continuity for rooted graphon densities and an edge-coloring recurrence over matchings.
+<!-- graph-counting-rooted-and-edge-2026:end -->
+
 <!-- commuting-distance-base-change-2026:start -->
 - **[Commuting distance and polynomial factorization](CommutingDistance/README.md)** - Exact distance under field extension, a local–global counterexample, and the components of the scheme of intermediate matrices.
 <!-- commuting-distance-base-change-2026:end -->
