@@ -15,6 +15,10 @@ Each Lean file imports only Mathlib.
 ----------------------------------
 INFORMAL PROOFS (not formalized yet)
 
+<!-- sl-tensor-frontier:start -->
+The [finite-field proof](SLTensorFrontier/FiniteFields.md) recovers all three transporter determinants with adaptive ordinary tensor isomorphism queries in time singly exponential in the smallest mode dimension for each fixed field. The [rational algebra proof](SLTensorFrontier/RationalAlgebras.md) gives deterministic many-one reductions for isotopes of products of central simple rational algebras and for products of normal number fields. Both manuscripts are informal.
+<!-- sl-tensor-frontier:end -->
+
 <!-- grochow-dedekind-transfers:start -->
 The [determinant and norm results](GrochowDedekindTransfers/DeterminantTransporters.md) give a rational special-linear-to-ordinary tensor reduction for cyclic étale multiplication isotopes and explicit local-global counterexamples. The [unmarked Frobenius tests](GrochowDedekindTransfers/UnmarkedPrimeTests.md) give effective arithmetic-equivalence and isomorphism criteria under Axiom's stated literature inputs. The determinant elimination lemma passed Lean and a transitive axiom audit.
 <!-- grochow-dedekind-transfers:end -->
