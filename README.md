@@ -2132,3 +2132,8 @@ Pending formalizations:
 <!-- constructive-tensor-isomorphism:start -->
 - [Constructive tensor isomorphism and sparse refutations](ConstructiveTensorIsomorphism/README.md) — explicit bounded-mode and spectral transporters under the factoring premise where specified, unconditional sparse Polynomial Calculus bounds on a recognized class, and exact finite-local-ring lifting.
 <!-- constructive-tensor-isomorphism:end -->
+
+
+<!-- left-to-solve-crossovers-20261128:start -->
+- [Left to Solve crossovers](LeftToSolveCrossovers/README.md) — Seven written proof developments on rank-two completion, cellular automata, tensor isomorphism and binary circulants, with Lean checks for selected lemmas and an explicit Fourier hypothesis for the XOR bound.
+<!-- left-to-solve-crossovers-20261128:end -->
