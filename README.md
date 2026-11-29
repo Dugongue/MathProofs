@@ -15,6 +15,10 @@ Each Lean file imports only Mathlib.
 ----------------------------------
 INFORMAL PROOFS (not formalized yet)
 
+<!-- eccc-crossovers-20261128:start -->
+- [ECCC crossovers with the MathProof top 30](ECCC2026Crossovers/README.md) presents ten written theorems from the October–November 2026 reports, including exact determinant border partition rank, an abundance of optimal binary three-query locally correctable codes, and approximate binary rank-two completion with exact pins. Includes source attribution, proof scopes and provisional portfolio placements.
+<!-- eccc-crossovers-20261128:end -->
+
 - **[Prime-power congruences for Lucas V sequences](LucasPrimePowers/README.md)** - Deductive Lean proof of Ross, Shen and Cai, Corollary 2.4(c).
 - [Matching products, adaptive walk memory, and IPS minimization](BooleanArithmeticTransfer4/README.md) — Exact noncrossing-block compilation, reusable walk markers, adaptive matching decompositions, and proof minimization hardness.
 - [Exact symbolic compilers for Hamiltonian cycles and minimum IPS proofs](BooleanArithmeticTransfer3/README.md) — Edge-additive determinant filters, rooted walk compilers, and exact gate minimization for parity refutations.
