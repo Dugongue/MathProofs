@@ -2244,3 +2244,8 @@ Pending formalizations:
 <!-- uniform-target-compiler:start -->
 - [Uniform target compiler for extension problems](UniformTargetCompiler/README.md) - a written uniform solver-or-halting-reduction construction, with an executable dichotomy for every finite simply connected target of dimension at most two.
 <!-- uniform-target-compiler:end -->
+
+
+<!-- uniform-target-compiler-cp2:start -->
+- [Uniform target compiler with projective-plane reductions](UniformTargetCompilerCP2/README.md) - a written uniform solver-or-halting-reduction construction, with direct rational H-space solvers, six-dimensional halting reductions for CP2, and finite geometry extraction for the general hard branch.
+<!-- uniform-target-compiler-cp2:end -->
