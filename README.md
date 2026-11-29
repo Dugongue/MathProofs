@@ -2142,3 +2142,8 @@ Pending formalizations:
 <!-- left-to-solve-second-batch-20261128:start -->
 - [Left to Solve crossovers, second batch](LeftToSolveFusion2/README.md) — Rank-two completion, unitary tensor isomorphism, bounded-class solution groups, and conditional circulant lower bounds.
 <!-- left-to-solve-second-batch-20261128:end -->
+
+
+<!-- boolean-arithmetic-transfer-20261128:start -->
+- [From arithmetic lower bounds to Boolean decision circuits](BooleanArithmeticTransfer/README.md) — A direct Hamiltonicity transfer, structured arithmetic compilers, and exact aggregation results with explicit scope.
+<!-- boolean-arithmetic-transfer-20261128:end -->
