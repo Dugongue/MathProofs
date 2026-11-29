@@ -2343,3 +2343,8 @@ Pending formalizations:
 <!-- smooth-immersion-cutoff:start -->
 - [Sharp smooth immersion cutoff for closed simply connected manifolds](SmoothImmersionCutoff/README.md). In every even codimension c, the decision problem is decidable through dimension 2c + 1 and halting-complete in a fixed homotopy type in every dimension from 2c + 2. Written proof for independent review.
 <!-- smooth-immersion-cutoff:end -->
+
+
+<!-- extension-lifting-examples:start -->
+- [Three examples for the Extension and Lifting Project](ExtensionLiftingExamples/README.md). Informal proofs of a dimension-six smooth lifting cutoff, a dimension-eight NP-complete sign-twisted problem, and fixed relative smooth embedding hardness.
+<!-- extension-lifting-examples:end -->
