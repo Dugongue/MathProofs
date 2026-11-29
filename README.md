@@ -15,6 +15,10 @@ Each Lean file imports only Mathlib.
 ----------------------------------
 INFORMAL PROOFS (not formalized yet)
 
+<!-- markus-affine-fibrations:start -->
+- [Parallel volume and completeness under affine fibrations](MarkusAffineFibrations/README.md) gives informal proofs of parallel volume descent, completeness for affine fibrations with complete factors, and completeness for globally semialgebraic developing maps. The general Markus conjecture remains open.
+<!-- markus-affine-fibrations:end -->
+
 <!-- four-three-piercing:start -->
 - [Three-point piercing in the plane](FourThreePiercing/README.md) gives informal proofs of the sharp bound for six through nine sets and a separator criterion for arbitrary finite families. The general (4,3) problem remains open.
 <!-- four-three-piercing:end -->
