@@ -15,6 +15,10 @@ Each Lean file imports only Mathlib.
 ----------------------------------
 INFORMAL PROOFS (not formalized yet)
 
+<!-- marked-edges-and-denominator-density-2026:start -->
+- **[Marked-edge reconstruction, diagonal completion, and denominator density](MarkedEdgesAndDenominatorDensity/README.md)** - Reconstruction from a near-spanning tree, alternating-rank formalization, and a density disproof for OEIS A097324.
+<!-- marked-edges-and-denominator-density-2026:end -->
+
 <!-- diagonal-sharpness-and-tutte-interpolation-2026:start -->
 - **[Diagonal completion and Tutte interpolation](DiagonalCompletionAndTutteInterpolation/README.md)** - Lean-checked sharp examples and certificate implication, plus interpolation and shifted-root proofs.
 <!-- diagonal-sharpness-and-tutte-interpolation-2026:end -->
