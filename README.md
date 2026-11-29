@@ -2,6 +2,11 @@ Lean proofs obtained and formalized with use of AI models, namely some combinati
 I've tried to assert the novelty of these proofs: all are pending comprehensive human validation and formal writeups.
 Each Lean file imports only Mathlib.
 
+<!-- maximal-minor-ordering-2026:start -->
+- **[Prescribing the absolute order of maximal minors](MaximalMinorOrdering/README.md)** - Full classification and Lean proofs for the 2x4 realization and 2x5 obstruction.
+<!-- maximal-minor-ordering-2026:end -->
+
+
 <!-- turks-head-character-varieties-lean-2026:start -->
 - **[Odd Turk's head character varieties in Lean](TurksHeadCharacterVarietiesLean/README.md)** - The complex character variety has dimension at least two for odd coprime parameters at least three.
 <!-- turks-head-character-varieties-lean-2026:end -->
