@@ -1,0 +1,134 @@
+{
+  "target": {
+    "vertices": 249,
+    "maximal_facets": 3107,
+    "residue": "Q(cuberoot(2))",
+    "sha256": "169304d25c72c44e281cc1fface69ceb928880bc407b96311f91d6df4234f028"
+  },
+  "packed": [
+    {
+      "index": 0,
+      "register_history": true,
+      "bytes": 579703,
+      "sha256": "cb1082e961cd9492da17db7799fe3d6e5fdedef5ec48058966b960f0f78040db",
+      "certificate": {
+        "method": "direct verified rank one over Q",
+        "polynomial": [
+          1,
+          0,
+          0,
+          4
+        ],
+        "curve_roots": [
+          0,
+          -5,
+          5
+        ],
+        "base_point": [
+          "-4",
+          "6"
+        ],
+        "rational_reduction_counts": [
+          [
+            3,
+            3,
+            4
+          ],
+          [
+            7,
+            7,
+            8
+          ]
+        ],
+        "selmer_upper_dimension": 3,
+        "selmer_survivors": 8,
+        "norm_degree": 6,
+        "torsion_exponent": 4
+      }
+    },
+    {
+      "index": 11,
+      "register_history": true,
+      "bytes": 32686640,
+      "sha256": "2c0f8fdd40c644a8dcb25d0056daf5298740decbecd427ec15591addbfcc12bf",
+      "certificate": {
+        "method": "direct verified rank one over Q",
+        "polynomial": [
+          1,
+          0,
+          0,
+          4
+        ],
+        "curve_roots": [
+          0,
+          -5,
+          5
+        ],
+        "base_point": [
+          "-4",
+          "6"
+        ],
+        "rational_reduction_counts": [
+          [
+            3,
+            3,
+            4
+          ],
+          [
+            7,
+            7,
+            8
+          ]
+        ],
+        "selmer_upper_dimension": 3,
+        "selmer_survivors": 8,
+        "norm_degree": 6,
+        "torsion_exponent": 4
+      }
+    }
+  ],
+  "explicit": [
+    {
+      "index": 7,
+      "facets_by_dimension": [
+        0,
+        0,
+        0,
+        399132,
+        8933018
+      ],
+      "boundary_facets": 58968,
+      "boundary_vertices": 12636,
+      "bytes": 331263751,
+      "sha256": "b1af4a1de115492c444c283f5996fa3cf10e871db48f3ff8b9da68601e432a16",
+      "boundary_map_and_inclusion_checked": true,
+      "extension_by_proof": true,
+      "equivalent_circuit": true
+    },
+    {
+      "index": 11,
+      "facets_by_dimension": [
+        0,
+        0,
+        0,
+        399132,
+        8933018
+      ],
+      "boundary_facets": 58968,
+      "boundary_vertices": 12636,
+      "bytes": 331263751,
+      "sha256": "86f52fdcb476077d5a18c05ca3adc6bef46126ef6ffd7304e4a39cb4049cb92a",
+      "boundary_map_and_inclusion_checked": true,
+      "extension_by_proof": false,
+      "equivalent_circuit": true
+    }
+  ],
+  "full_index_0_arithmetic": {
+    "halting_index": 0,
+    "free_wires": 639400,
+    "gates": 6776387,
+    "zero_constraints": 687336,
+    "cubic_pairing_rows": 14879511,
+    "elapsed_seconds": 13.754
+  }
+}

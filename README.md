@@ -2253,3 +2253,8 @@ Pending formalizations:
 <!-- uniform-target-compiler-cp2:start -->
 - [Uniform target compiler with projective-plane reductions](UniformTargetCompilerCP2/README.md) - a written uniform solver-or-halting-reduction construction, with direct rational H-space solvers, six-dimensional halting reductions for CP2, and finite geometry extraction for the general hard branch.
 <!-- uniform-target-compiler-cp2:end -->
+
+
+<!-- uniform-target-compiler-number-fields:start -->
+- [Uniform target compiler with certified number-field arithmetic](UniformTargetCompilerNumberFields/README.md) - a written extension dichotomy, certified rank-stability search and circuit descent, with a tested cubic-residue halting reduction.
+<!-- uniform-target-compiler-number-fields:end -->
