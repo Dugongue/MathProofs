@@ -15,6 +15,10 @@ Each Lean file imports only Mathlib.
 ----------------------------------
 INFORMAL PROOFS (not formalized yet)
 
+<!-- minor-orders-and-staircase-2026:start -->
+- **[Absolute minor orderings and a staircase determinant identity](AllMinorOrdersAndStaircase/README.md)** - Includes the full classification and four kernel-checked Lean files.
+<!-- minor-orders-and-staircase-2026:end -->
+
 <!-- braid-and-determinant-proofs-2026:start -->
 - **[Braid lifts and determinant identities](BraidAndDeterminantProofs/README.md)** - Includes two kernel-checked Lean results and full proofs of the remaining identities.
 <!-- braid-and-determinant-proofs-2026:end -->
