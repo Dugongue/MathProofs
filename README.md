@@ -2363,3 +2363,8 @@ Pending formalizations:
 <!-- complexity-lens-transfers:start -->
 - [The Complexity Lens — four transfer theorems](ComplexityLensTransfers/README.md). Informal proofs for fixed-group and fixed-dimensional linear systems, relative lifting over a base, counting lifts of finite-group quotients, and grammar-defined tensor signatures.
 <!-- complexity-lens-transfers:end -->
+
+
+<!-- complexity-lens-closures:start -->
+- [The Complexity Lens — open-problem applications](ComplexityLensClosures/README.md). Informal proofs on finite-group homomorphisms, symmetric tensors, symplectic bundles, sphere mapping counts, and graph incidence groups.
+<!-- complexity-lens-closures:end -->
