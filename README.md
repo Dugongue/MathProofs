@@ -15,6 +15,10 @@ Each Lean file imports only Mathlib.
 ----------------------------------
 INFORMAL PROOFS (not formalized yet)
 
+- **[Prime-power congruences for Lucas V sequences](LucasPrimePowers/README.md)** - Deductive Lean proof of Ross, Shen and Cai, Corollary 2.4(c).
+- [Matching products, adaptive walk memory, and IPS minimization](BooleanArithmeticTransfer4/README.md) — Exact noncrossing-block compilation, reusable walk markers, adaptive matching decompositions, and proof minimization hardness.
+- [Exact symbolic compilers for Hamiltonian cycles and minimum IPS proofs](BooleanArithmeticTransfer3/README.md) — Edge-additive determinant filters, rooted walk compilers, and exact gate minimization for parity refutations.
+
 <!-- uniform-stacked-matrix-rank-2026:start -->
 - **[Exact rank criterion for stacked matrix products](StackedMatrixRank/README.md)** - Informal proof of the necessary and sufficient condition uniform over full-spark matrices over infinite fields.
 <!-- uniform-stacked-matrix-rank-2026:end -->

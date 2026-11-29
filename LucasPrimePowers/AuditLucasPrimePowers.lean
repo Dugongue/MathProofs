@@ -1,0 +1,3 @@
+import LucasPrimePowers
+
+#print axioms LucasFrobenius.lucasV_prime_power_index_congr

@@ -1,0 +1,10 @@
+# Matching products, adaptive walk memory, and IPS minimization
+
+The uniform Boolean P versus NP question remains open. This pass gives sufficient exact arithmetic constructions that go beyond the earlier sum of determinant filters and fixed-marker and fixed-tree compilers.
+
+- [Noncrossing matching products](NoncrossingMatchingProducts.md) factor the formal directed Hamiltonian-cycle polynomial when the two matching layers admit compatible independent blocks. An explicit family with \(2^m\) Hamiltonian monomials has a linear-size product formula and has exact minimum total algebra dimension \(2^m\) in the earlier determinant-filter sum model. The [Lean file](MatchingProduct.lean) independently verifies the weighted expansion and equality-matrix rank. The [finite checks](check_matching_products.py) cover nested noncrossing partitions, switch pairings, and formal monomials.
+- [Reusable walk markers](AdaptiveWalkCompiler.md) give an exact symbolic compiler for rooted schedules with state-dependent retained sets. Its example needs at least \(n/6\) fixed markers and at most five reusable bits. It also gives output-sensitive synthesis from the number of distinct continuation sets.
+- [Adaptive matching compilation](AdaptiveMatchingCompiler.md) uses separate variable trees for different residual functions. An explicit matching family has linear-size multilinear and first-layer circuits even though every global variable tree has an exponentially high-rank cut.
+- [Approximating minimum IPS gate count](MinimumIPSMonotone.md) transfers the Dinur–Safra approximation gap to sparse width-three CNFs with supplied valid refutations. For supplied-proof instances over \(\mathbb F_2\), exact polynomial-time minimization is equivalent to P = NP in the specified circuit model.
+
+The graph and proof-complexity theorems are written proofs. Lean checks the two stated algebraic facts used in the matching product example. The missing transfer is from a polynomial-time Boolean decision procedure for unrestricted directed Hamiltonicity to polynomial-size formal arithmetic circuits for its first accepting layer.
