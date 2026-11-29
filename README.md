@@ -15,6 +15,10 @@ Each Lean file imports only Mathlib.
 ----------------------------------
 INFORMAL PROOFS (not formalized yet)
 
+<!-- disjoint-minors-walk-counts-and-affine-descent-2026:start -->
+- **[Disjoint minors, adjacency powers, and affine descent](DisjointMinorsWalkCountsAndAffineDescent/README.md)** - Three complete proofs answering MathOverflow questions in linear algebra, graph theory, and field theory.
+<!-- disjoint-minors-walk-counts-and-affine-descent-2026:end -->
+
 <!-- staircase-and-cross-polytope-2026:start -->
 - **[Staircase determinants and cross-polytope colorings](StaircaseAndCrossPolytope/README.md)** - An exterior-algebra proof of Byun’s identity and coefficient formulas that correct the OEIS sign.
 <!-- staircase-and-cross-polytope-2026:end -->
