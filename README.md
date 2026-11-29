@@ -15,6 +15,10 @@ Each Lean file imports only Mathlib.
 ----------------------------------
 INFORMAL PROOFS (not formalized yet)
 
+<!-- dyadic-polygon-perimeter:start -->
+- [Perimeter of small polygons of power-of-two order](DyadicPolygonPerimeter/README.md) gives informal proofs of saturation for dyadic orders at least 32, a superpolynomial perimeter-gap bound, and a relative-error formula over signs. The exact general maximum remains open.
+<!-- dyadic-polygon-perimeter:end -->
+
 <!-- even-polygon-area-value:start -->
 - [Area of the largest small even polygon](EvenPolygonArea/README.md) derives an exact area formula and quantitative upper bounds from the finite-order preprint by Dawid Trela. Informal proof.
 <!-- even-polygon-area-value:end -->
