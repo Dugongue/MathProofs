@@ -2258,3 +2258,8 @@ Pending formalizations:
 <!-- uniform-target-compiler-number-fields:start -->
 - [Uniform target compiler with certified number-field arithmetic](UniformTargetCompilerNumberFields/README.md) - a written extension dichotomy, certified rank-stability search and circuit descent, with a tested cubic-residue halting reduction.
 <!-- uniform-target-compiler-number-fields:end -->
+
+
+<!-- uniform-target-pure-proof:start -->
+- [A pure mathematical proof of the uniform extension dichotomy](UniformTargetPureProof/README.md) - the exact dimension threshold for every finite simply connected target, with an unconditional finite bound for the arithmetic search.
+<!-- uniform-target-pure-proof:end -->
