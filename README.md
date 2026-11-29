@@ -2197,3 +2197,8 @@ Pending formalizations:
 <!-- robust-rank-verification:start -->
 - [Robust rank loss and leading-mode collisions](RobustRankVerification/README.md) — exact two-by-two and directional calibration tests, fixed-shape rank hardness, and a quantitative leading-eigenvalue collision theorem. Written proofs and a rational winding certificate.
 <!-- robust-rank-verification:end -->
+
+
+<!-- manin-geometry-and-constraints:start -->
+- [Geometric extension, robust spectra, and integer constraints](ManinGeometryAndConstraints/README.md) — twisted sections, exact covariance tests on boxes, finite-resolution error bounds and bilinear language classifications.
+<!-- manin-geometry-and-constraints:end -->
