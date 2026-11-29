@@ -15,6 +15,10 @@ Each Lean file imports only Mathlib.
 ----------------------------------
 INFORMAL PROOFS (not formalized yet)
 
+<!-- commuting-distance-base-change-2026:start -->
+- **[Commuting distance and polynomial factorization](CommutingDistance/README.md)** - Exact distance under field extension, a local–global counterexample, and the components of the scheme of intermediate matrices.
+<!-- commuting-distance-base-change-2026:end -->
+
 <!-- adjacency-spectrum-2026:start -->
 - **[Three adjacency-spectrum constructions](AdjacencySpectrum/README.md)** - Spectrum-preserving regularization, Laplacian separation after cospectral switching, and an exact outgoing walk-count criterion.
 <!-- adjacency-spectrum-2026:end -->
