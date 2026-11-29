@@ -1,0 +1,8 @@
+import PairedMatchingMinMax
+
+#print axioms MatchingRank.pairedCostBlockSplit_of_corrected_odd_class
+#print axioms MatchingRank.pairedCostBlockSplit_of_reduced
+#print axioms MatchingRank.exists_pairedCostWitness
+#print axioms DiagonalRank.exists_hasMatchingCertificate
+#print axioms DiagonalRank.exists_sharp_diagonal_completion
+#print axioms DiagonalRank.diagonal_completion_optimal_worst_case

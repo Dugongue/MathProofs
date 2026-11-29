@@ -1,0 +1,8 @@
+import PairedNormalization
+
+#print axioms MatchingRank.rank_row_mul_eq_of_det_ne_zero
+#print axioms MatchingRank.selectedPairRank_row_mul_eq
+#print axioms MatchingRank.pairedMatchingCount_row_mul_eq
+#print axioms MatchingRank.paired_irreducible_row_mul
+#print axioms MatchingRank.pairedCostBlockSplit_of_invertible_row_mul
+#print axioms MatchingRank.paired_nonzero_columns_of_full_pair_ranks

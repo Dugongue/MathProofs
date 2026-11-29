@@ -1,12 +1,12 @@
-# Paired matching induction and diagonal certificates
+# Sharp diagonal completion over every field
 
-The Lean strong induction derives the cost witness from one reduced-case splitting statement. The reduced matrix has full row rank, positive matching count, rank two on every pair, and no positive-rank constant summand accounting exactly for its rank in the matching count. The step asks for a nonempty set of pairs whose half-rank plus the matching count of its complement is at most the full matching count.
+For an N by N matrix over any field, suppose every submatrix with disjoint row and column index sets has rank at most r. Some choice of diagonal entries gives rank at most min(N - 1, 2r). In every positive dimension and for every feasible r with 2r at most N, the bound is attained by a matrix whose largest disjoint-cut rank is exactly r. The Lean upper bound also covers N = 0.
 
-The modules prove the zero-count base, deficient-pair deletion, row compression, and assembly of the cost witness across a constant summand or a complementary pair block. The quotient construction extracts the matching certificate and gives the bound min(N - 1, 2r) from cut ranks at most r when the witness exists.
+The formalization proves that the diagonal matching certificate exists for every matrix. Its main argument completes the paired rank-cost induction, constructs a nontrivial odd series class of a saturated mixed alternating matrix, descends the correction to the base field, and specializes the added marks to zero while preserving the two ranks. The two sides then correspond to complementary sets of original pairs, yielding the rank-cost decomposition. This formalizes the matroid-parity route of [Geelen and Iwata, section 4](https://www.math.uwaterloo.ca/~jfgeelen/Publications/iwata.pdf) through the Lovasz min-max decomposition. The separate path-matrix construction supplies the sharp examples.
 
-The modules prove absence of coordinate coloops for irreducible inputs with nonzero columns, existence of a nontrivial saturated odd class, and preservation of the corrected-block ranks when extra marks are deleted at unchanged total rank. The Lean proof still needs to convert that odd split into the required nonempty partition of the original pairs. The approach follows [Geelen and Iwata, section 4](https://www.math.uwaterloo.ca/~jfgeelen/Publications/iwata.pdf).
+The top-level declarations in **PairedMatchingMinMax.lean** include **exists_pairedCostWitness**, **exists_hasMatchingCertificate**, **exists_sharp_diagonal_completion**, and **diagonal_completion_optimal_worst_case**. The independent audit uses only propext, Classical.choice, and Quot.sound. The pinned toolchain is Lean 4.33.1 with Mathlib revision 0df444a360eaa60ab8c11dca51a86af692955474.
 
-Lean 4.33.1, Mathlib revision 0df444a360eaa60ab8c11dca51a86af692955474. The independent audits list only propext, Classical.choice, and Quot.sound. Put this folder and the two earlier mixed-matrix folders on the Lean module path and compile in the order below.
+Put this folder and the two earlier mixed-matrix folders on the Lean module path and compile in the order below.
 
 - [SkewPrincipal.lean](../MixedAlternatingAndOddBlocks/SkewPrincipal.lean)
 - [AlternatingPencil.lean](../MixedAlternatingAndOddBlocks/AlternatingPencil.lean)
@@ -85,3 +85,25 @@ Lean 4.33.1, Mathlib revision 0df444a360eaa60ab8c11dca51a86af692955474. The inde
 - [AuditPairedOddBlockCost.lean](AuditPairedOddBlockCost.lean)
 - [AuditUnorderedMarkSpecialization.lean](AuditUnorderedMarkSpecialization.lean)
 - [AuditMixedMarkSpecialization.lean](AuditMixedMarkSpecialization.lean)
+- [MixedVertexRestriction.lean](MixedVertexRestriction.lean)
+- [PairedSupportedRank.lean](PairedSupportedRank.lean)
+- [PairedBlockCostFinish.lean](PairedBlockCostFinish.lean)
+- [PairedNormalization.lean](PairedNormalization.lean)
+- [PairedOddSeriesSetup.lean](PairedOddSeriesSetup.lean)
+- [MixedCorrectionBlocks.lean](MixedCorrectionBlocks.lean)
+- [MixedCorrectionMasks.lean](MixedCorrectionMasks.lean)
+- [MixedCorrectionMaskRanks.lean](MixedCorrectionMaskRanks.lean)
+- [MixedLoopMarks.lean](MixedLoopMarks.lean)
+- [PairedSplitKernelSupport.lean](PairedSplitKernelSupport.lean)
+- [PairedMaskGeometry.lean](PairedMaskGeometry.lean)
+- [PairedCorrectedOddBlock.lean](PairedCorrectedOddBlock.lean)
+- [PairedOddClassToCost.lean](PairedOddClassToCost.lean)
+- [PairedMatchingMinMax.lean](PairedMatchingMinMax.lean)
+- [AuditPairedMatchingMinMax.lean](AuditPairedMatchingMinMax.lean)
+- [AuditPairedCorrectedOddBlock.lean](AuditPairedCorrectedOddBlock.lean)
+- [AuditMixedCorrectionBlocks.lean](AuditMixedCorrectionBlocks.lean)
+- [AuditMixedCorrectionMasks.lean](AuditMixedCorrectionMasks.lean)
+- [AuditPairedSupportedRank.lean](AuditPairedSupportedRank.lean)
+- [AuditMixedLoopMarks.lean](AuditMixedLoopMarks.lean)
+- [AuditPairedBlockCostFinish.lean](AuditPairedBlockCostFinish.lean)
+- [AuditPairedNormalization.lean](AuditPairedNormalization.lean)

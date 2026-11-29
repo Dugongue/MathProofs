@@ -16,7 +16,7 @@ Each Lean file imports only Mathlib.
 INFORMAL PROOFS (not formalized yet)
 
 <!-- paired-matching-induction-2026:start -->
-- **[Paired matching induction and diagonal certificates](PairedMatchingInduction/README.md)** - Lean-checked induction, odd-class specialization, and certificate extraction with one reduced rank-split premise.
+- **[Sharp diagonal completion over every field](PairedMatchingInduction/README.md)** - Lean-checked universal bound and exact worst-case examples at every feasible cut rank.
 <!-- paired-matching-induction-2026:end -->
 
 <!-- bipartite-mixed-splits-2026:start -->
