@@ -1,0 +1,7 @@
+import CompleteSeries
+
+#print axioms MatchingRank.principal_rank_eq_full_iff_column_rank_eq_full
+#print axioms MatchingRank.kernelCoordinate_eq_zero_iff_column_deletion_rank_lt
+#print axioms MatchingRank.kernel_coordinates_proportional_iff_principal_drop
+#print axioms MatchingRank.kernelSeriesSetoid
+#print axioms MatchingRank.exists_complete_series_mark_extension

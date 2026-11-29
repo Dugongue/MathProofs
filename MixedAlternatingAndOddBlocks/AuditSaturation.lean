@@ -1,0 +1,9 @@
+import SaturatedMarks
+
+#print axioms MatchingRank.mixed_fraction_det_iff_edgeDeletion
+#print axioms MatchingRank.mixed_fraction_rank_cons_edge
+#print axioms MatchingRank.mixed_principal_det_mono_of_edge_mem
+#print axioms MatchingRank.mixed_fraction_rank_mono_of_edge_mem
+#print axioms MatchingRank.mixed_fraction_rank_eq_of_edge_mem_iff
+#print axioms MatchingRank.exists_rank_saturated_edges
+#print axioms MatchingRank.preserves_principal_avoidance_of_rank_preserving_mark_extension

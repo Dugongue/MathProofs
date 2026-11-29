@@ -15,6 +15,10 @@ Each Lean file imports only Mathlib.
 ----------------------------------
 INFORMAL PROOFS (not formalized yet)
 
+<!-- mixed-alternating-odd-blocks-2026:start -->
+- **[Mixed alternating matrices and odd blocks](MixedAlternatingAndOddBlocks/README.md)** - Lean proofs of the determinant criterion, odd-block rank theorem, paired-matching rank, and rank-preserving completion of series cliques.
+<!-- mixed-alternating-odd-blocks-2026:end -->
+
 <!-- graph-counting-rooted-and-edge-2026:start -->
 - **[Two graph-counting proofs](GraphCounting/README.md)** - Sharp cut-norm continuity for rooted graphon densities and an edge-coloring recurrence over matchings.
 <!-- graph-counting-rooted-and-edge-2026:end -->
