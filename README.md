@@ -2179,3 +2179,8 @@ Pending formalizations:
 <!-- boolean-arithmetic-transfer5-20261128:start -->
 - [Crossing matching cuts, cyclic layers, and exact proof search](BooleanArithmeticTransfer5/README.md) — Directed boundary compression, cyclic layer circuits, adaptive communication, and optimal affine IPS proofs.
 <!-- boolean-arithmetic-transfer5-20261128:end -->
+
+
+<!-- boolean-arithmetic-transfer6-20261128:start -->
+- [Optional layer transfers, canonical cuts, and finite-domain proof search](BooleanArithmeticTransfer6/README.md) — Layer skips, unconditional matching-block discovery, sparse exact corrections, and explicit finite-domain refutations.
+<!-- boolean-arithmetic-transfer6-20261128:end -->
