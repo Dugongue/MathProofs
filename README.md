@@ -2381,3 +2381,8 @@ Pending formalizations:
 <!-- complexity-lens-group-consequences:start -->
 - [The Complexity Lens — finite-group consequences](ComplexityLensGroupConsequences/README.md). An audit and informal proofs for noncentral images, epimorphism testing, and surjective Dijkgraaf–Witten sectors.
 <!-- complexity-lens-group-consequences:end -->
+
+
+<!-- complexity-lens-erh:start -->
+- [The Complexity Lens — ERH and Frobenius transfers](ComplexityLensERH/README.md). Informal proofs for prime-index walks, exact local complexity profiles, universal coverage, and local-to-global extension.
+<!-- complexity-lens-erh:end -->
