@@ -15,6 +15,10 @@ Each Lean file imports only Mathlib.
 ----------------------------------
 INFORMAL PROOFS (not formalized yet)
 
+<!-- minimal-border-rank-pc:start -->
+- [Polynomial Calculus at minimal tensor border rank](MinimalBorderRankPC/README.md) — an informal equivalence for the general linear-degree conjecture and linear upper bounds on structured classes.
+<!-- minimal-border-rank-pc:end -->
+
 - **[Unbounded generating degree of ideal intersections](UnboundedIdealIntersections/README.md)** - A uniform written counterexample over every field with input generators of degree at most two.
 - **[Sharp recurrences for bracelet characteristic polynomials](BraceletGraphRecurrences/README.md)** - A written proof of the rank-sensitive recurrence bound and an extremal family.
 
