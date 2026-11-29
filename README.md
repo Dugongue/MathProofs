@@ -2353,3 +2353,8 @@ Pending formalizations:
 <!-- multilinear-extension-transfer:start -->
 - [Multilinear operations in group equations and topological extension](MultilinearExtensionTransfer/README.md). Informal bidirectional reductions, recovery of the interaction and its exact coefficient-quotient classification.
 <!-- multilinear-extension-transfer:end -->
+
+
+<!-- transfers-beyond-multilinearity:start -->
+- [Transfers beyond multilinear operations](TransfersBeyondMultilinearity/README.md). Informal proofs of a scalar Presburger-piecewise-polynomial trichotomy, its exact linear-observation invariant, a degree-four Postnikov criterion, and a torsion obstruction to gate recovery.
+<!-- transfers-beyond-multilinearity:end -->
