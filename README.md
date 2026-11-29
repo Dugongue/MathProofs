@@ -15,6 +15,10 @@ Each Lean file imports only Mathlib.
 ----------------------------------
 INFORMAL PROOFS (not formalized yet)
 
+<!-- four-three-piercing:start -->
+- [Three-point piercing in the plane](FourThreePiercing/README.md) gives informal proofs of the sharp bound for six through nine sets and a separator criterion for arbitrary finite families. The general (4,3) problem remains open.
+<!-- four-three-piercing:end -->
+
 <!-- dyadic-polygon-perimeter:start -->
 - [Perimeter of small polygons of power-of-two order](DyadicPolygonPerimeter/README.md) gives informal proofs of saturation for dyadic orders at least 32, a superpolynomial perimeter-gap bound, and a relative-error formula over signs. The exact general maximum remains open.
 <!-- dyadic-polygon-perimeter:end -->
