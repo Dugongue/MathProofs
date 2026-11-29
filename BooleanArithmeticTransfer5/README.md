@@ -1,0 +1,10 @@
+# Crossing matching cuts, cyclic layers, and exact proof search
+
+The uniform Boolean P versus NP question remains open. This pass gives sufficient exact arithmetic constructions for directed Hamiltonicity and a structural condition for optimal IPS proof search.
+
+- [Crossing matching cuts](CrossingMatchingCuts.md) extend the noncrossing block method to a binary decomposition of crossing runs. Root-deleted cofactors preserve weighted completions with at most \(4^w\) features at a cut with \(w\) entering links. The resulting circuit is linear on a family where the noncrossing method must use one block containing every position, even after changing the reference cover. The [Lean file](RootedDifference.lean) verifies the underlying root-deleted injectivity criterion, and the [finite controls](check_crossing_matching.py) test contraction, splicing, and weighted basis replacement.
+- [Cyclic layer matching](LayerMatchingCompiler.md) gives a division-free \(O(m8^t)\) Hamiltonian-cycle compiler for \(m\) cyclic layers of width \(t\) over every field. It includes a width-two family with a linear arithmetic circuit and exponential chronological state requirements.
+- [Adaptive communication compilation](AdaptiveCommunicationCompiler.md) builds exact multilinear and witness polynomials using different variable splits in different residual problems. Under P = NP it finds the decomposition under the stated polynomial bounds. The explicit first-layer family has exponential cut rank on every global variable tree.
+- [Optimal affine IPS at bounded branchwidth](OptimalIPSBranchwidth.md) gives fixed-parameter exact optimization over \(\mathbb F_2\), returns a satisfying assignment or a proof minimizing both gates and depth, and counts minimum contradiction supports.
+
+The compiler and IPS theorems are written proofs. Lean independently checks the root-deleted difference criterion. The missing implication is from a polynomial-time Boolean decider for unrestricted directed Hamiltonicity to small formal arithmetic circuits.

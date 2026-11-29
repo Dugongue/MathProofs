@@ -2174,3 +2174,8 @@ Pending formalizations:
 <!-- boolean-arithmetic-transfer2-20261128:start -->
 - [Exact arithmetic representations for Hamiltonicity and proof search](BooleanArithmeticTransfer2/README.md) — Determinant and trace compilers, hidden cut rank and orbit aggregation, and exact algebraic proof-search results.
 <!-- boolean-arithmetic-transfer2-20261128:end -->
+
+
+<!-- boolean-arithmetic-transfer5-20261128:start -->
+- [Crossing matching cuts, cyclic layers, and exact proof search](BooleanArithmeticTransfer5/README.md) — Directed boundary compression, cyclic layer circuits, adaptive communication, and optimal affine IPS proofs.
+<!-- boolean-arithmetic-transfer5-20261128:end -->
