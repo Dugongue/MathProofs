@@ -15,6 +15,10 @@ Each Lean file imports only Mathlib.
 ----------------------------------
 INFORMAL PROOFS (not formalized yet)
 
+<!-- grochow-question-proofs:start -->
+- [Proofs and scoped answers to Grochow questions](GrochowQuestionProofs/README.md) — finite-field IPS descent, circuit degrees of smooth prime ideals, Geometric IPS and Tseitin, split subset sum, group pebble games, and graph invariants. Informal proofs with exact scopes and sources.
+<!-- grochow-question-proofs:end -->
+
 <!-- sl-tensor-frontier:start -->
 The [finite-field proof](SLTensorFrontier/FiniteFields.md) recovers all three transporter determinants with adaptive ordinary tensor isomorphism queries in time singly exponential in the smallest mode dimension for each fixed field. The [rational algebra proof](SLTensorFrontier/RationalAlgebras.md) gives deterministic many-one reductions for isotopes of products of central simple rational algebras and for products of normal number fields. Both manuscripts are informal.
 <!-- sl-tensor-frontier:end -->
