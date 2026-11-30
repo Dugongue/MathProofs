@@ -2517,3 +2517,10 @@ Pending formalizations:
 
 [Written proofs and scope](ComplexityLensGlueAlgorithms/README.md) give polynomial-time canonization for graph families exposed by sparse binary pivots, exact algorithms for structured code glue, and two constructions where GI-hard lattice pairs agree on the full configuration of short vectors up to a growing bound.
 <!-- complexity-lens-glue-algorithms:end -->
+
+
+<!-- complexity-lens-canonical-graph-glue:start -->
+### Exposing structured graph glue from the input
+
+[Proofs and scope](ComplexityLensCanonicalGraphGlue/README.md) give polynomial-time graph-isomorphism algorithms from short glue words, sparse symplectic corrections, hidden low-rank perturbations, and selective binary primary partitions. The conditions are stated separately for each family.
+<!-- complexity-lens-canonical-graph-glue:end -->
