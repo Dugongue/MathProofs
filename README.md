@@ -2458,3 +2458,8 @@ Pending formalizations:
 <!-- lens-next-four-problems:start -->
 - [Graph-incidence minors, border rank, central-radical epimorphisms, and intersective polynomials](LensNextFour/README.md). Written proofs for review, including an exact factor count in degree $15q$ for sufficiently large primes and a Lean-checked divisibility lemma.
 <!-- lens-next-four-problems:end -->
+
+
+<!-- lens-push-four:start -->
+- [Four Complexity Lens advances](LensPush/README.md). Sparse code containment, lamplighter systems, graph-incidence minors, and linear Polynomial Calculus bounds for geometric tensor families.
+<!-- lens-push-four:end -->
