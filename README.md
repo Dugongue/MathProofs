@@ -2399,3 +2399,8 @@ Pending formalizations:
 <!-- theorem-t-coherent-extension:start -->
 - [Coherent extension and the Complexity Lens](TheoremTCoherentExtension/README.md). Written proofs on finite diagrams, quadratic transitions, and the virtually nilpotent extension thresholds.
 <!-- theorem-t-coherent-extension:end -->
+
+
+<!-- complexity-lens-tier-collapse:start -->
+- [Complexity Lens tier collapses](ComplexityLensTierCollapse/README.md). Translation atlas, exact quadratic-diagram shape test, finite equivariant cutoff, finite-quotient equations, and bounded-real-fibre SAT transfer.
+<!-- complexity-lens-tier-collapse:end -->
