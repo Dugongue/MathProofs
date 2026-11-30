@@ -2622,3 +2622,10 @@ Pending formalizations:
 <!-- complexity-lens-sharp-crossover:start -->
 - [Sharp complexity thresholds and exact transport](ComplexityLensSharpCrossover/README.md) gives ten written crossover results, including the sharp dimension-five threshold for closed smooth manifold extension to the two-sphere, the P / NP-complete / Halting-complete integer matrix-completion rank trichotomy, and exact lattice, tensor, and group transporter theorems.
 <!-- complexity-lens-sharp-crossover:end -->
+
+
+<!-- complexity-lens-crossovers:start -->
+### Ten Complexity Lens crossovers
+
+[Proofs and verification](ComplexityLensCrossovers/README.md) include rational determinant-one tensors that encode Graph Isomorphism while becoming equivalent at every completion, GI-hard lattice pairs with identical embedded short configurations through any fixed power below one of the rank, and a c.e.-complete nilmanifold retraction problem that splits after one suspension. Further results give exact Galois profiles, pivot classification, and subgroup detection for torsors and coherent actions. The main theorems have written proofs. Three supporting lemmas passed independent Lean kernel and axiom checks.
+<!-- complexity-lens-crossovers:end -->

@@ -1,0 +1,41 @@
+{
+  "status": "VERIFIED_SUPPORTING_LEMMAS",
+  "lean_version": "4.33.0",
+  "mathlib_revision": "v4.33.0",
+  "scope": "Independent source replay and transitive axiom collection for the named declarations. The broader mathematical theorems are written proofs.",
+  "files": [
+    {
+      "file": "ComplexityLensFramedDisagreement20261130.lean",
+      "sha256": "48862f546a5a7c249e7216b4ec2aadded70c003df09b5c89b1383bf8980ddb8c",
+      "theorems": [
+        {
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ],
+          "theorem": "ComplexityLens.framedWord_mem_range_iff"
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "theorem": "ComplexityLens.cost_ge_twice_active_sites"
+        }
+      ]
+    },
+    {
+      "file": "ComplexityLensTransvection20261130.lean",
+      "sha256": "3041cd01068f9052c0904333d18429d2aa19064f75cee32eaa3ea2e7afe63162",
+      "theorems": [
+        {
+          "axioms": [
+            "propext"
+          ],
+          "theorem": "ComplexityLens.locally_trivial_transvection_cocycle_iff"
+        }
+      ]
+    }
+  ]
+}
