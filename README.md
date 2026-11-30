@@ -19,6 +19,10 @@ Each Lean file imports only Mathlib.
 ----------------------------------
 INFORMAL PROOFS (not formalized yet)
 
+<!-- grochow-further-pure-crossovers:start -->
+- [Further pure mathematical crossovers in the Grochow portfolio](GrochowFurtherPureCrossovers/README.md) — ten written results on Adams reconstruction, Pfaffian rigidity, determinant-one stabilization and nonmaximal integral genera.
+<!-- grochow-further-pure-crossovers:end -->
+
 <!-- grochow-pure-crossovers:start -->
 - [Pure mathematical crossovers in the Grochow portfolio](GrochowPureCrossovers/README.md) — eleven written results on representation rings, epimorphisms, integral genera, determinant orientation and lattice contact spectra.
 <!-- grochow-pure-crossovers:end -->
