@@ -19,6 +19,12 @@ Each Lean file imports only Mathlib.
 ----------------------------------
 INFORMAL PROOFS (not formalized yet)
 
+<!-- designolle-extensions:start -->
+### Higher-order unbiased measurements and sharp compatibility regions
+
+[Proof package](DesignolleExtensions/README.md) — all-order spectral–algebraic equivalence, Bell certification, Hadamard completions and deformations, and exact incompatibility regions. Includes written proofs awaiting full Lean formalization and the earlier independently replayable sharp four-outcome triple certificate.
+<!-- designolle-extensions:end -->
+
 <!-- grochow-further-pure-crossovers:start -->
 - [Further pure mathematical crossovers in the Grochow portfolio](GrochowFurtherPureCrossovers/README.md) — ten written results on Adams reconstruction, Pfaffian rigidity, determinant-one stabilization and nonmaximal integral genera.
 <!-- grochow-further-pure-crossovers:end -->

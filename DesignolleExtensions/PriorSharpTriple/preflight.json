@@ -1,0 +1,8 @@
+{
+  "file_count_before_manifest": 15,
+  "maximum_absolute_path_length": 83,
+  "maximum_file_bytes": 742421,
+  "certificate_sha256": "789a7f0a30510e6cfdaeb0920a0969f9507dc8f1f9467196baa33544acd6df9f",
+  "all_three_replay_checks": "PASS",
+  "no_lean_formalization": true
+}
