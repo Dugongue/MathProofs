@@ -19,6 +19,10 @@ Each Lean file imports only Mathlib.
 ----------------------------------
 INFORMAL PROOFS (not formalized yet)
 
+<!-- designolle-lean-certification:start -->
+[Lean proof checks and verification status](DesignolleExtensions/LeanCertification/README.md) for the spectral converse, optimal parent and Bell certification.
+<!-- designolle-lean-certification:end -->
+
 <!-- manin-research-four-directions-2026:start -->
 - [Four directions in Fedor Manin's research](ManinResearchFourDirections/README.md) — Twelve written results on Morse and CW complexity, fixed-target Hopf and Whitehead factorization, prime completions, finite Postnikov tests, and persistence. Includes the four-dimensional CW case and compact-dual-invisible Morse classes, with a Lean-checked supporting identity.
 <!-- manin-research-four-directions-2026:end -->
