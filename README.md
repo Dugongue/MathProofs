@@ -2573,3 +2573,10 @@ Pending formalizations:
 
 [Research audit and proofs](CentroidSignRoutes/README.md) give eight main sufficient results for the determinant-sign problem over F3, including seven one-query reductions and one polynomial-query witness algorithm. They include raw cube-zero families with large radical layers. The unrestricted centroid problem remains open.
 <!-- centroid-sign-routes:end -->
+
+
+<!-- centroid-sign-normal-form:start -->
+### Centroid determinant signs and a level-algebra normal form
+
+[Research proofs](CentroidSignNormalForm/README.md) reduce arbitrary scalar-residue cube-zero signed comparisons over F3 to a two-dimensional-socle normal form and give exact algorithms under additional hypotheses. The unrestricted ordinary-TI reduction remains open.
+<!-- centroid-sign-normal-form:end -->
