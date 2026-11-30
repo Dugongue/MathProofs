@@ -2531,3 +2531,10 @@ Pending formalizations:
 
 [Proofs and scope](ComplexityLensHighDistanceGI/README.md) give deterministic reductions from arbitrary graph isomorphism to modularly prime graphs with no glue words below any fixed sublinear power of the graph order. The same inputs can evade the earlier fixed-parameter partition criteria simultaneously.
 <!-- complexity-lens-high-distance-gi:end -->
+
+
+<!-- complexity-lens-further-hexagon-transfers:start -->
+### Further Hexagon transfers for the Complexity Lens
+
+[Proofs and scope](ComplexityLensHexagonTransfers/README.md) give exact isomorphism transfers for voltage covers, algorithms for two binary chart families and high-distance circulants, quotient counts for synchronous products, and determinant-constrained quiver and small-mode tensor algorithms.
+<!-- complexity-lens-further-hexagon-transfers:end -->
