@@ -19,6 +19,10 @@ Each Lean file imports only Mathlib.
 ----------------------------------
 INFORMAL PROOFS (not formalized yet)
 
+<!-- manin-lens-fallout:start -->
+- [Twelve consequences of the Manin–Lens extension program](ManinLensFallout/README.md). Bundle isomorphism and twistor lifting, mapping-space algorithms, equivariant and manifold complexity, and exact robustness on fixed domains. Written proofs and a primary-literature comparison.
+<!-- manin-lens-fallout:end -->
+
 <!-- manin-practical-tools:start -->
 - [Practical tools from the Manin extension project](ManinPracticalTools/README.md). Offline calibration, rotary fixture planning, and scan-orientation audits with exact calculations, examples, and software tests. Written proofs specify the guarantees and model assumptions.
 <!-- manin-practical-tools:end -->

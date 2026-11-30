@@ -1,0 +1,16 @@
+{
+  "toolchain": "Lean 4.33.0",
+  "status": "VERIFIED",
+  "sha256": "8576dd65c382ea890842e8ce4ffd1b67dfd7a9dd9da8175180d3b9cacdd5bda6",
+  "theorem": "ManinFallout.malcev_forks_generate",
+  "axioms": [
+    "propext",
+    "Quot.sound"
+  ],
+  "frozen_statement_bridge": "ResearchRouteFixedTarget.ManinFallout.malcev_forks_generate",
+  "bridge_axioms": [
+    "propext",
+    "Quot.sound"
+  ],
+  "scope": "Independent kernel and transitive-axiom check of the algebraic prefix-generation step. The topological and complexity statements have separate written proofs."
+}
