@@ -2475,3 +2475,10 @@ Pending formalizations:
 
 [Proofs and verification](ComplexityLensSynthesis/README.md) gives a fixed nilmanifold with a computably enumerable complete retraction problem that splits in two fixed covers of coprime degrees, coNP-completeness of intersectivity from a dense monic polynomial, exact ordinary and special-linear transporter counts on monomial cube-zero multiplication tensors, and a coherent-action theorem for tensor Postnikov spaces. Four written proofs with a Lean-checked determinant identity.
 <!-- complexity-lens-synthesis:end -->
+
+
+<!-- complexity-lens-hexagon:start -->
+### Eight Complexity Lens theorems from recent Hexagon papers
+
+[Proofs and source map](ComplexityLensHexagon/README.md) gives written results on generic extension ambiguity, unramified prime spectra, dihedral equations and quotients, congruence-indistinguishable quiver mutation, and tensor factorization, rank additivity, and Galois descent. Each result uses a specified Hexagon theorem. The packet includes a Lean-checked supporting descent identity.
+<!-- complexity-lens-hexagon:end -->
