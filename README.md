@@ -2,6 +2,10 @@ Lean proofs obtained and formalized with use of AI models, namely some combinati
 I've tried to assert the novelty of these proofs: all are pending comprehensive human validation and formal writeups.
 Each Lean file imports only Mathlib.
 
+<!-- cross-project-synthesis-2026:start -->
+- **[Eleven cross-project theorems](CrossProjectSynthesis/README.md)** — Written proofs linking tensor isomorphism, finite-group counting, quantum measurements, graph limits, routing, and algebraic proof complexity. Includes an independently Lean-checked finite-algebra lifting lemma.
+<!-- cross-project-synthesis-2026:end -->
+
 <!-- maximal-minor-ordering-2026:start -->
 - **[Prescribing the absolute order of maximal minors](MaximalMinorOrdering/README.md)** - Full classification and Lean proofs for the 2x4 realization and 2x5 obstruction.
 <!-- maximal-minor-ordering-2026:end -->
