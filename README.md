@@ -2613,3 +2613,8 @@ Pending formalizations:
 <!-- complexity-lens-narrow-lattice-transfers:start -->
 - [Eight lattice transfers under narrower algorithmic guarantees](ComplexityLensNarrowLatticeTransfers/README.md) gives informal proofs for exact projected flags, compact glue and orientation counts, sparse primal–dual canonization, visible theta terms, and exact local cyclotomic module enumeration under explicit endpoint promises.
 <!-- complexity-lens-narrow-lattice-transfers:end -->
+
+
+<!-- complexity-lens-sharp-crossover:start -->
+- [Sharp complexity thresholds and exact transport](ComplexityLensSharpCrossover/README.md) gives ten written crossover results, including the sharp dimension-five threshold for closed smooth manifold extension to the two-sphere, the P / NP-complete / Halting-complete integer matrix-completion rank trichotomy, and exact lattice, tensor, and group transporter theorems.
+<!-- complexity-lens-sharp-crossover:end -->
