@@ -15,6 +15,10 @@ Each Lean file imports only Mathlib.
 ----------------------------------
 INFORMAL PROOFS (not formalized yet)
 
+<!-- grochow-pure-crossovers:start -->
+- [Pure mathematical crossovers in the Grochow portfolio](GrochowPureCrossovers/README.md) — eleven written results on representation rings, epimorphisms, integral genera, determinant orientation and lattice contact spectra.
+<!-- grochow-pure-crossovers:end -->
+
 <!-- grochow-restricted-lattice-transfers:start -->
 - [Eleven Grochow transfers from restricted lattice algorithms](GrochowRestrictedLatticeTransfers/README.md) â€” conditional proofs for norm-one frames, short shells, glue codes, cyclotomic module transporters and group reconstruction.
 <!-- grochow-restricted-lattice-transfers:end -->
