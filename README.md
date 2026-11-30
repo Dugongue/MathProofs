@@ -2538,3 +2538,10 @@ Pending formalizations:
 
 [Proofs and scope](ComplexityLensHexagonTransfers/README.md) give exact isomorphism transfers for voltage covers, algorithms for two binary chart families and high-distance circulants, quotient counts for synchronous products, and determinant-constrained quiver and small-mode tensor algorithms.
 <!-- complexity-lens-further-hexagon-transfers:end -->
+
+
+<!-- ternary-tensor-slice-transport:start -->
+### Signed ternary transport with ordinary TI queries
+
+[Proofs and scope](TernaryTensorSliceTransport/README.md) recover signed slice maps and exact determinant counts from ordinary TI decisions on intrinsic flagged families. A separate odd-multiplicity core construction gives a one-query reduction on a concise TI-complete family.
+<!-- ternary-tensor-slice-transport:end -->
