@@ -1,0 +1,56 @@
+{
+  "title": "Inspection fixture sweep (simulated)",
+  "home_turns": "0",
+  "travel_turns": [
+    "-3/4",
+    "3/4"
+  ],
+  "reserve_turns": "1/20",
+  "stations": {
+    "North": "0",
+    "East": "1/4",
+    "South": "1/2",
+    "West": "3/4"
+  },
+  "transitions": [
+    {
+      "id": "North to East",
+      "from": "North",
+      "to": "East",
+      "turns": "1/4",
+      "handoff": {
+        "center": "1/2",
+        "half_width": "1/10",
+        "cost": 1
+      }
+    },
+    {
+      "id": "East to South",
+      "from": "East",
+      "to": "South",
+      "turns": "1/4",
+      "handoff": {
+        "center": "1/2",
+        "half_width": "1/10",
+        "cost": 9
+      }
+    },
+    {
+      "id": "South to West",
+      "from": "South",
+      "to": "West",
+      "turns": "1/4",
+      "handoff": {
+        "center": "1/2",
+        "half_width": "1/10",
+        "cost": 2
+      }
+    },
+    {
+      "id": "West to North",
+      "from": "West",
+      "to": "North",
+      "turns": "1/4"
+    }
+  ]
+}

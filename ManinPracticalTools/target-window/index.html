@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Target Window</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="certifier.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main>
+    <header class="masthead">
+      <div class="mark" aria-hidden="true"><span></span></div>
+      <div>
+        <h1>Target Window</h1>
+        <p>Check whether two settings can reach two measured targets despite model error.</p>
+      </div>
+    </header>
+
+    <div class="workspace">
+      <section class="panel controls" aria-labelledby="inputs-title">
+        <h2 id="inputs-title">Inputs</h2>
+        <form id="query">
+          <label for="example">Response model</label>
+          <select id="example">
+            <option value="handbook">NIST wafer deposition model</option>
+            <option value="folded">Folded two-control example</option>
+            <option value="custom" disabled>Imported model</option>
+          </select>
+          <label id="first-label" for="first">First target</label>
+          <input id="first" inputmode="decimal" required>
+          <label id="second-label" for="second">Second target</label>
+          <input id="second" inputmode="decimal" required>
+          <label for="allowance">Uniform error allowance</label>
+          <input id="allowance" inputmode="decimal" aria-describedby="error-help" required>
+          <p id="error-help" class="hint"></p>
+          <div class="quick-actions" id="quick-actions">
+            <button class="subtle" type="button" data-error="0.05">Try 0.05</button>
+            <button class="subtle" type="button" data-error="0.10">Try 0.10</button>
+          </div>
+          <button class="primary" type="submit">Check target</button>
+        </form>
+        <details>
+          <summary>Use your own quadratic model</summary>
+          <p>Import a JSON file with two control ranges, two output scales, and two fitted equations.</p>
+          <button class="subtle" type="button" id="download">Download model template</button>
+          <label for="upload">Import model</label>
+          <input id="upload" type="file" accept=".json,application/json">
+        </details>
+      </section>
+
+      <section class="panel results" aria-labelledby="result-title">
+        <h2 id="result-title">Result</h2>
+        <div id="verdict" class="verdict" aria-live="polite" aria-atomic="true">
+          <h3 id="decision">Checking targets</h3>
+          <p id="meaning"></p>
+        </div>
+        <p id="message" class="error" role="alert" hidden></p>
+        <dl class="metrics" id="metrics">
+          <div><dt>Certified allowance limit</dt><dd id="margin">—</dd></div>
+          <div><dt>Requested allowance</dt><dd id="selected">—</dd></div>
+          <div><dt id="mesh-label">Grid error on window boundary</dt><dd id="mesh-error">—</dd></div>
+        </dl>
+        <div id="window-summary"></div>
+        <div class="charts">
+          <figure>
+            <figcaption>Response map</figcaption>
+            <canvas id="responses" width="500" height="315" role="img" aria-label="Response model chart. The text result provides the exact certificate."></canvas>
+            <p class="legend"><span class="trace"></span> Window boundary <span class="target"></span> Target and allowance</p>
+          </figure>
+          <figure>
+            <figcaption>Control settings</figcaption>
+            <canvas id="settings" width="360" height="315" role="img" aria-label="Control window chart. The text result lists the control ranges."></canvas>
+            <p class="legend"><span class="fill"></span> Candidate window <span class="nominal"></span> Fitted point</p>
+          </figure>
+        </div>
+        <p class="model-note" id="model-note"></p>
+        <button class="subtle report" id="report" type="button" disabled>Download result</button>
+      </section>
+    </div>
+
+    <footer>Runs locally. Model files stay on this device. <a href="README.md">Method and verification</a></footer>
+  </main>
+</body>
+</html>

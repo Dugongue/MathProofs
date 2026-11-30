@@ -19,6 +19,10 @@ Each Lean file imports only Mathlib.
 ----------------------------------
 INFORMAL PROOFS (not formalized yet)
 
+<!-- manin-practical-tools:start -->
+- [Practical tools from the Manin extension project](ManinPracticalTools/README.md). Offline calibration, rotary fixture planning, and scan-orientation audits with exact calculations, examples, and software tests. Written proofs specify the guarantees and model assumptions.
+<!-- manin-practical-tools:end -->
+
 <!-- manin-extension-reach:start -->
 - [Extensions of the first-unstable classification](ManinExtensionReach/README.md). Polynomial-time exceptional-sphere extension and odd-sphere homotopy, robust polynomial and shallow ReLU systems on a fixed cube, and equivariant index hardness with point-cloud and fixed-start planning applications. Written proofs with five independently audited Lean companion lemmas.
 <!-- manin-extension-reach:end -->
