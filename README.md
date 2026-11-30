@@ -2545,3 +2545,10 @@ Pending formalizations:
 
 [Proofs and scope](TernaryTensorSliceTransport/README.md) recover signed slice maps and exact determinant counts from ordinary TI decisions on intrinsic flagged families. A separate odd-multiplicity core construction gives a one-query reduction on a concise TI-complete family.
 <!-- ternary-tensor-slice-transport:end -->
+
+
+<!-- ternary-tensor-reduction-theorems:start -->
+### Reduction theorems for ternary determinant-one tensor isomorphism
+
+[Proofs and scope](TernaryTensorReductionTheorems/README.md) give an exact witness-free decomposition of the general reduction, a constructive centralizer criterion, one-query aggregation theorems, and sharp dimension bounds with matching constructions for uniform determinant attachments.
+<!-- ternary-tensor-reduction-theorems:end -->

@@ -1,0 +1,12 @@
+# What would close ternary special-linear tensor isomorphism?
+
+The target is the unrestricted same-field polynomial many-one reduction from \(\mathrm{TI}_{\mathrm{SL}}(\mathbb F_3)\) to ordinary \(\mathrm{TI}(\mathbb F_3)\), with three independent mode determinants. The reverse direction follows by unused-line padding. The results here identify sufficient interfaces and, for some models, exact equivalences.
+
+| Result | What it settles |
+| --- | --- |
+| [Sign-rigid crossing](SignRigidCrossing.md) | The unrestricted reduction holds exactly when ordinary TI can absorb two positive comparisons on explicit cube-zero algebras: existence of an odd self-automorphism, and even relative isomorphism on promised ordinary-positive pairs with only even self-automorphisms. No witness or complement premise is needed. Covariant endpoint labels and odd-index markings give additional sufficient interfaces. |
+| [Centralizer descent](CentralizerDescent.md) | Polynomial ordinary-TI oracle search and exact counts follow from a small observable action on endomorphisms when its invisible kernel lifts through a strict commutant. A multiplicity-free semisimple strict projection gives a raw criterion. A bounded number of simple factors gives an oracle-free polynomial algorithm. |
+| [One-query aggregation](QueryAggregation.md) | Polynomial-size binary monotone span programs on ordinary TI answers compile into a single ordinary TI input. The switch construction has exactly this expressive power. Complement closure additionally suffices to collapse parity-logspace truth-table reductions and logarithmically many adaptive queries into one query. |
+| [Sharp size of uniform determinant gadgets](UniformAttachments.md) | Fixed order-three orientation attachments have optimal auxiliary dimension \(\Theta(\binom{n}{\lceil n/3\rceil})\) in the split-lift and stated kernel models. The proof gives a matching balanced exterior construction. This theorem scopes the fixed attachment model and leaves other reductions eligible. |
+
+The [character carrier](CharacterCarrier.md) reproduces the previous exact signed algebra encoding used by the sign-rigid theorem. The broad results have informal written proofs. [KernelLift.lean](KernelLift.lean) independently passed a Lean kernel and transitive axiom audit for the group factorization used in centralizer descent. The general reduction in [Grochow and collaborators, Open Question 1.9](https://arxiv.org/html/2306.03135v2#S1.SS5) remains open. Publication priority for the combined results is unverified.
