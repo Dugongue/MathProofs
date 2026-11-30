@@ -15,6 +15,10 @@ Each Lean file imports only Mathlib.
 ----------------------------------
 INFORMAL PROOFS (not formalized yet)
 
+<!-- grochow-further-questions:start -->
+- [Further answers to questions in the Grochow literature](GrochowFurtherQuestions/README.md) — Cartan separation, integral simplex decompositions, proof-degree tradeoffs, rational and noncommutative IPS, monotone VNP, coprime group extensions, and graph separating modules. Informal proofs.
+<!-- grochow-further-questions:end -->
+
 <!-- grochow-66-fallout:start -->
 - [Ten consequences of Grochow’s Question 6.6](Grochow66Fallout/README.md) — principal finite-field counterexamples, scalar-extension profiles, Geometric IPS, projective and invariant ideals, and circuit-degree spectra. Informal proofs.
 <!-- grochow-66-fallout:end -->
