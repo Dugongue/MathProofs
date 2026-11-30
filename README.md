@@ -2390,3 +2390,8 @@ Pending formalizations:
 <!-- complexity-lens-erh:start -->
 - [The Complexity Lens — ERH and Frobenius transfers](ComplexityLensERH/README.md). Informal proofs for prime-index walks, exact local complexity profiles, universal coverage, and local-to-global extension.
 <!-- complexity-lens-erh:end -->
+
+
+<!-- theorem-t-coherent-extension:start -->
+- [Coherent extension and the Complexity Lens](TheoremTCoherentExtension/README.md). Written proofs on finite diagrams, quadratic transitions, and the virtually nilpotent extension thresholds.
+<!-- theorem-t-coherent-extension:end -->
