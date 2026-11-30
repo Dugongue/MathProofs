@@ -2580,3 +2580,8 @@ Pending formalizations:
 
 [Research proofs](CentroidSignNormalForm/README.md) reduce arbitrary scalar-residue cube-zero signed comparisons over F3 to a two-dimensional-socle normal form and give exact algorithms under additional hypotheses. The unrestricted ordinary-TI reduction remains open.
 <!-- centroid-sign-normal-form:end -->
+
+
+<!-- grochow-open-question-answers:start -->
+- [Answers to questions around Grochow's isomorphism program](GrochowOpenQuestionAnswers/README.md) gives six answers at the stated scopes, including the 243-vertex counterexample to Grochow–Urisman's multiplicity question and a polynomial-space algorithm for maximum free-group solution rank. The notes also give torsion-free 3-manifold counting results and a tractability theorem for nilpotent targets. Written proofs with a replayed verifier for the small-graph minimum.
+<!-- grochow-open-question-answers:end -->
