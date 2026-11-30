@@ -2422,3 +2422,8 @@ Pending formalizations:
 <!-- complexity-lens-tensor-crossovers:start -->
 - [The Complexity Lens and tensor isomorphism](ComplexityLensTensorCrossovers/README.md). Exact Postnikov and group transporters, rational determinant reductions, local arithmetic profiles, and spectral orbit algorithms.
 <!-- complexity-lens-tensor-crossovers:end -->
+
+
+<!-- tensor-local-slice-transport:start -->
+- [Determinant-one tensor isomorphism on a TI-complete family](TensorLocalSliceTransport/DoubleRepetition.md). Two successive multiplicity tests give a same-field many-one reduction for raw tensors. A companion proof computes determinant cosets using graph isomorphism on another class. Both results are informal, with two supporting Lean lemmas.
+<!-- tensor-local-slice-transport:end -->
