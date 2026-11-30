@@ -19,6 +19,10 @@ Each Lean file imports only Mathlib.
 ----------------------------------
 INFORMAL PROOFS (not formalized yet)
 
+<!-- manin-extension-complexity:start -->
+- [Manin's extension complexity](ManinExtensionComplexity/README.md). A first-unstable trichotomy, independently prescribed dimension thresholds, an exact cup-power classification, and computable congruence tables. Written proofs and seven independently audited Lean companion lemmas.
+<!-- manin-extension-complexity:end -->
+
 <!-- manin-extension-program:start -->
 - [Manin extension and mapping-space program](ManinExtensionProgram/README.md). Finite congruence certificates below the first rational obstruction, fixed smooth boundary hardness, a sharp six-dimensional threshold for marked sphere retractions, and effective bounded Lipschitz windows. Written proofs with seven independently audited Lean companion lemmas.
 <!-- manin-extension-program:end -->

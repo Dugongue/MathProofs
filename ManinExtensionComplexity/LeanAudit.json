@@ -1,0 +1,79 @@
+{
+  "toolchain": "Lean 4.33.0",
+  "scope": "Independent kernel and transitive-axiom checks of the companion lemmas listed here. The main topological and complexity theorems have written proofs.",
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "sources": [
+    {
+      "file": "TwoDimensionThresholds.lean",
+      "sha256": "078517761de5f077f14c1e4c9018c8d997bebf517c568f0036080955bc0460b4",
+      "theorems": [
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "theorem": "TwoDimensionThresholds.pairing_agreement"
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "theorem": "TwoDimensionThresholds.relation_iff_gate"
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "theorem": "TwoDimensionThresholds.split_constraints_iff"
+        }
+      ]
+    },
+    {
+      "file": "PrimitivePostnikovArithmetic.lean",
+      "sha256": "37873682c5bdd509496da25bf294486a1e41de03b91fc38c2ebf31d3ace6dd70",
+      "theorems": [
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "theorem": "PrimitivePostnikov.power_pair_booleanization"
+        },
+        {
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ],
+          "theorem": "PrimitivePostnikov.exact_one_clause"
+        }
+      ]
+    },
+    {
+      "file": "EffectiveRefinement.lean",
+      "sha256": "569896c955ff09bc26ae2f3585ad425c11bf747c9d27f3ec80b2cb440393f9e1",
+      "theorems": [
+        {
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ],
+          "theorem": "EffectiveCongruence.refinement_kills_edge_kernel"
+        },
+        {
+          "axioms": [],
+          "theorem": "EffectiveCongruence.refinement_lifts_from_edge"
+        }
+      ]
+    }
+  ]
+}
