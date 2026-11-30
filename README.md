@@ -2408,3 +2408,8 @@ Pending formalizations:
 <!-- complexity-lens-tier-collapse:start -->
 - [Complexity Lens tier collapses](ComplexityLensTierCollapse/README.md). Translation atlas, exact quadratic-diagram shape test, finite equivariant cutoff, finite-quotient equations, and bounded-real-fibre SAT transfer.
 <!-- complexity-lens-tier-collapse:end -->
+
+
+<!-- complexity-lens-further-collapses:start -->
+- [Further Complexity Lens tier collapses](ComplexityLensFurtherCollapses/README.md). Independent nilpotent equations, weighted quadratic diagrams, specified-base lifting, and graph and real-algebraic reductions for tensor orbits.
+<!-- complexity-lens-further-collapses:end -->
