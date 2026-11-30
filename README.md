@@ -19,6 +19,11 @@ Each Lean file imports only Mathlib.
 ----------------------------------
 INFORMAL PROOFS (not formalized yet)
 
+<!-- manin-ten-audited-2026:start -->
+- [Ten results for Fedor Manin, with proof audits](ManinTenAudited/README.md) — Ranked statements on extension, Morse complexity, free-loop persistence, mapping degrees and local homotopy tests.
+<!-- manin-ten-audited-2026:end -->
+
+
 <!-- designolle-lean-certification:start -->
 [Lean proof checks and verification status](DesignolleExtensions/LeanCertification/README.md) for the spectral converse, optimal parent and Bell certification.
 <!-- designolle-lean-certification:end -->
