@@ -2413,3 +2413,8 @@ Pending formalizations:
 <!-- complexity-lens-further-collapses:start -->
 - [Further Complexity Lens tier collapses](ComplexityLensFurtherCollapses/README.md). Independent nilpotent equations, weighted quadratic diagrams, specified-base lifting, and graph and real-algebraic reductions for tensor orbits.
 <!-- complexity-lens-further-collapses:end -->
+
+
+<!-- complexity-lens-tensor-crossovers:start -->
+- [The Complexity Lens and tensor isomorphism](ComplexityLensTensorCrossovers/README.md). Exact Postnikov and group transporters, rational determinant reductions, local arithmetic profiles, and spectral orbit algorithms.
+<!-- complexity-lens-tensor-crossovers:end -->
