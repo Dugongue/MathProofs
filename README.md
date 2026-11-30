@@ -15,6 +15,10 @@ Each Lean file imports only Mathlib.
 ----------------------------------
 INFORMAL PROOFS (not formalized yet)
 
+<!-- grochow-additional-answers:start -->
+- [Eight additional answers in the Grochow literature](GrochowAdditionalAnswers/README.md) — Polynomial-time cylinders and cardinal arithmetic, counterexamples and resolutions for pseudo-ASLs, and group isomorphism with explicitly listed radical automorphisms. Informal proofs.
+<!-- grochow-additional-answers:end -->
+
 <!-- grochow-further-closures:start -->
 - [Eight further answers to published Grochow questions](GrochowFurtherClosures/README.md) — Determinant-equivalence complexity, Golay graph multiplicities, and polynomial-time cardinality and choice. Includes exact transversal hardness criteria, a cycle-cover polytope projection, and randomized finite-ring unit generation. Informal proofs.
 <!-- grochow-further-closures:end -->
