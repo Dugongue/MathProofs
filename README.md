@@ -15,6 +15,10 @@ Each Lean file imports only Mathlib.
 ----------------------------------
 INFORMAL PROOFS (not formalized yet)
 
+<!-- grochow-lattice-fallout:start -->
+- [Eight Grochow consequences of a quasipolynomial quantum lattice algorithm](GrochowLatticeFallout/README.md) — conditional transfers to tensors, codes, central quotients, stabilizer codes and Lie algebras, with a Lean slice-congruence companion.
+<!-- grochow-lattice-fallout:end -->
+
 <!-- lattice-break-consequences:start -->
 - [Consequences of a quantum break of lattice encryption](LatticeBreakConsequences/README.md) — twelve scoped implications for worst-case lattice geometry, Delone witnesses, quantum tests and commuting networks. Written proofs with an audited scalar companion.
 <!-- lattice-break-consequences:end -->
