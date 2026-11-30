@@ -1,0 +1,31 @@
+# The first rational obstruction to extension
+
+This program asks how the first nonzero differential in a target's minimal Sullivan model changes the complexity and geometry of relative extension. It builds on the project’s first-relation dichotomy and fixed-pair arithmetic construction. The new results give certificates on the decidable side, smooth geometric models on the undecidable side, and quantitative approximations to mapping spaces on both sides. [Manin, *Rational homotopy type and computability*](https://arxiv.org/html/2007.10632v3) · [Earlier extension dichotomy and fixed pairs](https://github.com/Dugongue/MathProofs/blob/55df4ae7a8146e5f8bdf21c7699cf1b743b7b52f/PortfolioTop30/ManinExtensions.md)
+
+## 1. Finite certificates below the first relation
+
+For a fixed target and a fixed range of source dimensions, a rationally split Postnikov section leads to one fixed modulus and one fixed finite set of simplex labels. Extension is equivalent to assigning compatible labels and solving an integral linear system in the prescribed residue classes. In particular it is in NP. The proof works with nontrivial finite deck action when a regular nilpotent cover has the required rational splitting. The theorem specifies finite tables for fixed target data by existence. [Proof](FiniteCongruenceModel.md)
+
+For a simply connected finite target with first rational relation in degree $r$, the finite test applies in every fixed source dimension below $r$. At $r$, the earlier arithmetic reduction gives undecidability. For rational H-space targets the finite test applies in every fixed source dimension. This refines the decidable side of the first-relation dichotomy from termination to a certificate structure. [Earlier arithmetic reduction](https://github.com/Dugongue/MathProofs/blob/55df4ae7a8146e5f8bdf21c7699cf1b743b7b52f/UniformTargetCompiler/Geometry.md)
+
+## 2. Fixed smooth sources at and beyond the threshold
+
+For every fixed simply connected finite target with first relation in degree $r$, there is a fixed smooth parallelizable $(2r-2)$-manifold with connected simply connected entire boundary. Varying just two degree prescriptions on that boundary realizes a universal computably enumerable relation. A second fixed pair permits both localized extensions, after inverting 2 or 3, to be supplied on every input. The geometric transfer applies to any marked sphere system on a simply connected spine of dimension at most $r-2$. The dimension estimate concerns this construction. [Proof](FixedSmoothBoundary.md)
+
+For a separate problem, retraction onto a marked embedded $S^2$ in a closed simply connected smooth manifold, dimension six is sharp. Each finite system of homogeneous integral quadrics has a six-manifold realization through square-zero classes and marked degrees. For one fixed manifold, varying only the mark encodes the halting problem. The degree spectrum is either all integers or all integers except $-1$ and $1$. Every mark splits locally and after every prime completion. One common map splits them all after one suspension, and their suspended marked homotopy types agree. Both integral retraction and integral cohomology-ring section are decidable in dimensions at most five. This uses the spherical-class criterion of Li, Pan, and Wu. [Proof](SharpSixRetractions.md) · [Spherical-class criterion, Proposition 4.4](https://doi.org/10.1112/tlm3.70010)
+
+## 3. Computing mapping spaces at a bounded scale
+
+For finite piecewise Euclidean pairs and targets, with a prescribed simplicial boundary map, a compact semialgebraic model approximates every bounded Lipschitz window. The comparison is compatible with filtration inclusions up to a fixed multiplicative factor and provides computable bounds on persistent ranks. In any hard extension family, there is no computable bound in terms of input length on the first nonempty Lipschitz window of extendible instances. This applies in particular to the fixed smooth boundary families above, using fixed triangulations. [Proof](MappingSpaceWindows.md)
+
+For compact length sources and compact locally CAT($K$) targets, relative inclusions across any positive additive gap factor up to homotopy through a finite complex. The cone-barycenter proof repairs the interpolation step in the arXiv v2 proof of Block–Manin–Weinberger’s q-tameness result. The counterexamples in the note address both that interpolation step and finite generation over arbitrary coefficient rings. The finite-generation conclusion holds over Noetherian rings and the factorization itself works with any coefficients. [Proof and counterexamples](RelativeQTameness.md) · [Block–Manin–Weinberger, §2.4](https://arxiv.org/html/2505.16907v2#S2.SS4)
+
+## 4. Nilmanifold mapping-space persistence
+
+For every finite connected piecewise Euclidean source and compact nilmanifold target, a computable conjugacy-orbit filtration models bounded windows component by component. If the nilpotence class is $c$, the two comparisons are linear and $c$-th power in $1+\mathrm{Lip}$, respectively. Once a component has a representative at scale $s$, its full homology is represented by scale $O(s^c)$ in every degree. For target dimension $n$, transient classes die by a uniform polynomial whose exponent is $c^{c+1}(1+(n+1)^2)$. The proof gives a dimension-dependent quantitative result in the direction of Block–Manin–Weinberger’s Question 1.4. [Proof](NilmanifoldOrbitWindows.md) · [Question 1.4](https://arxiv.org/html/2505.16907v2#S1.SS3)
+
+## Verification and the next theorem
+
+The six manuscripts give written proofs using the cited inputs. The Lean companions check specified ingredients of the congruence test, relative extension transport, and the six-manifold degree arithmetic. [Declaration-level audit](LeanAudit.json)
+
+The next target is a complexity classification for the finite certificates in Section 1. Start with simply connected targets with only two nonzero homotopy groups through degree $D-1$ and a torsion Postnikov invariant. Compute explicit congruence tables for that class and determine which lead to polynomial-time extension and which realize NP-complete constraints. This would replace an existence theorem for the tables with a checkable classification in a class where extensions can already fail despite passing the rational test.

@@ -1,0 +1,75 @@
+{
+  "toolchain": "Lean 4.33.0",
+  "scope": "Independent checks of the listed companion lemmas. The manuscripts provide written proofs of the main theorems.",
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "sources": [
+    {
+      "file": "ManinCongruence.lean",
+      "sha256": "f236349e429eeac200e4c5c37574c0bf75c619b38ba5f506779af4a774c52380",
+      "theorems": [
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "theorem": "ManinCongruence.integral_congruence_system"
+        },
+        {
+          "axioms": [
+            "propext"
+          ],
+          "theorem": "ManinCongruence.successive_comparisons_kill_middle"
+        }
+      ]
+    },
+    {
+      "file": "RelativeExtensionTransport.lean",
+      "sha256": "058838a3a2e2c113c0bc2c61d0e146b5204808341622105a668ddac84a69f13c",
+      "theorems": [
+        {
+          "axioms": [],
+          "theorem": "FixedSmoothBoundary.exact_extension_transport"
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "theorem": "FixedSmoothBoundary.relative_homotopy_transport"
+        }
+      ]
+    },
+    {
+      "file": "SharpSixRetractionArithmetic.lean",
+      "sha256": "12bfac206581bab4d79ca1a5ff7ab85ec684de56a5ea8a965fb404a8f7620287",
+      "theorems": [
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "theorem": "SharpSixRetraction.augmented_unit_marking"
+        },
+        {
+          "axioms": [
+            "propext"
+          ],
+          "theorem": "SharpSixRetraction.scaled_marked_degree"
+        },
+        {
+          "axioms": [
+            "propext"
+          ],
+          "theorem": "SharpSixRetraction.four_witness_common_degree"
+        }
+      ]
+    }
+  ]
+}
