@@ -2503,3 +2503,10 @@ Pending formalizations:
 
 [Proofs and scope](ComplexityLensIsomorphism/README.md) give a GI-complete finite-field tensor family inside one geometric orbit per input order, even with constructive isomorphisms over both quadratic and cubic extensions. The packet gives two structural GI regimes for tensors, exact witness and determinant formulas, and exponential graph-size lower bounds for full tensor witness recovery.
 <!-- complexity-lens-isomorphism:end -->
+
+
+<!-- complexity-lens-four-new-areas:start -->
+### Four new areas for the Complexity Lens
+
+[Written proofs and scope](ComplexityLensFourNewAreas/README.md) give GI-hardness for even unimodular lattices with identical roots and for distance-eight doubly even codes, polynomial interleaving on bivariate rectangle forests, finite-quotient criteria and Halting-hardness for three-process task synthesis, and a polynomial-to-NP-complete contrast for exact reflection assembly.
+<!-- complexity-lens-four-new-areas:end -->
