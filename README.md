@@ -15,6 +15,10 @@ Each Lean file imports only Mathlib.
 ----------------------------------
 INFORMAL PROOFS (not formalized yet)
 
+<!-- lattice-break-consequences:start -->
+- [Consequences of a quantum break of lattice encryption](LatticeBreakConsequences/README.md) — twelve scoped implications for worst-case lattice geometry, Delone witnesses, quantum tests and commuting networks. Written proofs with an audited scalar companion.
+<!-- lattice-break-consequences:end -->
+
 <!-- lattice-predictor-consequences:start -->
 - [Eight consequences of a quantum predictor for Regev encryption](LatticePredictorConsequences/README.md) — worst-case lattice algorithms, Delone certificates, a conditional test of quantumness and a commuting tensor-network encoding. Eight written proofs with a Lean arithmetic companion.
 <!-- lattice-predictor-consequences:end -->
