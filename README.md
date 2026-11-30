@@ -2440,3 +2440,8 @@ Pending formalizations:
 <!-- segre-relation-orientation:start -->
 - [Ternary orientation after adjoining Segre quadrics](SegreRelationOrientation/README.md). Informal normal form for the residual determinant, two single-instance reductions, and a Lean-checked exponent identity.
 <!-- segre-relation-orientation:end -->
+
+
+<!-- lens-four-problems:start -->
+- [Four problems for the Complexity Lens](LensFourProblems/README.md). Informal proofs on closed 5-manifold immersions and fixed nilpotent retracts, two algorithmic extensions, and a Lean-checked arithmetic lemma.
+<!-- lens-four-problems:end -->
