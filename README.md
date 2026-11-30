@@ -2427,3 +2427,8 @@ Pending formalizations:
 <!-- tensor-local-slice-transport:start -->
 - [Determinant-one tensor isomorphism on a TI-complete family](TensorLocalSliceTransport/DoubleRepetition.md). Two successive multiplicity tests give a same-field many-one reduction for raw tensors. A companion proof computes determinant cosets using graph isomorphism on another class. Both results are informal, with two supporting Lean lemmas.
 <!-- tensor-local-slice-transport:end -->
+
+
+<!-- segre-relation-orientation:start -->
+- [Ternary orientation after adjoining Segre quadrics](SegreRelationOrientation/README.md). Informal normal form for the residual determinant, two single-instance reductions, and a Lean-checked exponent identity.
+<!-- segre-relation-orientation:end -->
