@@ -15,6 +15,10 @@ Each Lean file imports only Mathlib.
 ----------------------------------
 INFORMAL PROOFS (not formalized yet)
 
+<!-- grochow-further-closures:start -->
+- [Eight further answers to published Grochow questions](GrochowFurtherClosures/README.md) — Determinant-equivalence complexity, Golay graph multiplicities, and polynomial-time cardinality and choice. Includes exact transversal hardness criteria, a cycle-cover polytope projection, and randomized finite-ring unit generation. Informal proofs.
+<!-- grochow-further-closures:end -->
+
 <!-- grochow-further-questions:start -->
 - [Further answers to questions in the Grochow literature](GrochowFurtherQuestions/README.md) — Cartan separation, integral simplex decompositions, proof-degree tradeoffs, rational and noncommutative IPS, monotone VNP, coprime group extensions, and graph separating modules. Informal proofs.
 <!-- grochow-further-questions:end -->
