@@ -19,6 +19,10 @@ Each Lean file imports only Mathlib.
 ----------------------------------
 INFORMAL PROOFS (not formalized yet)
 
+<!-- mo-314229-oblong-partial:start -->
+- [Tiling squares with oblongs (MO 314229) — partial construction](OblongTilingsMO314229/README.md). Two disjoint square tilings use 17 of the first 38 oblongs. The other 21 oblongs remain to be tiled. Also gives a scalable family of single-square tilings. Informal proofs with a Python checker.
+<!-- mo-314229-oblong-partial:end -->
+
 <!-- manin-lens-fallout:start -->
 - [Twelve consequences of the Manin–Lens extension program](ManinLensFallout/README.md). Bundle isomorphism and twistor lifting, mapping-space algorithms, equivariant and manifold complexity, and exact robustness on fixed domains. Written proofs and a primary-literature comparison.
 <!-- manin-lens-fallout:end -->
