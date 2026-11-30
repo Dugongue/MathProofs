@@ -2463,3 +2463,8 @@ Pending formalizations:
 <!-- lens-push-four:start -->
 - [Four Complexity Lens advances](LensPush/README.md). Sparse code containment, lamplighter systems, graph-incidence minors, and linear Polynomial Calculus bounds for geometric tensor families.
 <!-- lens-push-four:end -->
+
+
+<!-- left-to-solve-sixteen:start -->
+- [Sixteen informal solutions to Left to Solve problems](LTS16/README.md). Proofs in operator theory, algebra, topology, number theory, and combinatorics, with sources and a separately audited factorial lemma.
+<!-- left-to-solve-sixteen:end -->
