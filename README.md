@@ -15,6 +15,10 @@ Each Lean file imports only Mathlib.
 ----------------------------------
 INFORMAL PROOFS (not formalized yet)
 
+<!-- lattice-predictor-consequences:start -->
+- [Eight consequences of a quantum predictor for Regev encryption](LatticePredictorConsequences/README.md) — worst-case lattice algorithms, Delone certificates, a conditional test of quantumness and a commuting tensor-network encoding. Eight written proofs with a Lean arithmetic companion.
+<!-- lattice-predictor-consequences:end -->
+
 <!-- grochow-additional-answers:start -->
 - [Eight additional answers in the Grochow literature](GrochowAdditionalAnswers/README.md) — Polynomial-time cylinders and cardinal arithmetic, counterexamples and resolutions for pseudo-ASLs, and group isomorphism with explicitly listed radical automorphisms. Informal proofs.
 <!-- grochow-additional-answers:end -->
