@@ -2566,3 +2566,10 @@ Pending formalizations:
 
 [Proofs and scope](CentroidRingOrientation/README.md) give exact ordinary tensor-isomorphism reductions on several raw local-ring classes, including all even-length graded complete intersections and the stated Gorenstein and principal-ideal families. The unrestricted centroid sign tests remain open.
 <!-- centroid-ring-orientation:end -->
+
+
+<!-- centroid-sign-routes:start -->
+### Twenty routes to ordinary tensor isomorphism for centroid signs
+
+[Research audit and proofs](CentroidSignRoutes/README.md) give eight main sufficient results for the determinant-sign problem over F3, including seven one-query reductions and one polynomial-query witness algorithm. They include raw cube-zero families with large radical layers. The unrestricted centroid problem remains open.
+<!-- centroid-sign-routes:end -->
