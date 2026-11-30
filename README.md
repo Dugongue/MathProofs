@@ -15,6 +15,10 @@ Each Lean file imports only Mathlib.
 ----------------------------------
 INFORMAL PROOFS (not formalized yet)
 
+<!-- grochow-restricted-lattice-transfers:start -->
+- [Eleven Grochow transfers from restricted lattice algorithms](GrochowRestrictedLatticeTransfers/README.md) â€” conditional proofs for norm-one frames, short shells, glue codes, cyclotomic module transporters and group reconstruction.
+<!-- grochow-restricted-lattice-transfers:end -->
+
 <!-- grochow-lattice-fallout:start -->
 - [Eight Grochow consequences of a quasipolynomial quantum lattice algorithm](GrochowLatticeFallout/README.md) — conditional transfers to tensors, codes, central quotients, stabilizer codes and Lie algebras, with a Lean slice-congruence companion.
 <!-- grochow-lattice-fallout:end -->
