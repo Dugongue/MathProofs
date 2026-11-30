@@ -2559,3 +2559,10 @@ Pending formalizations:
 
 [Proofs and scope](TernaryAlgebraSignTests/README.md) give single ordinary TI queries for determinant signs on structured cube-zero algebras, exact raw centroid and relation tests, and algebras whose least-order odd automorphism has linear order.
 <!-- ternary-algebra-sign-tests:end -->
+
+
+<!-- centroid-ring-orientation:start -->
+### Determinant signs of local centroid-ring isomorphisms over F3
+
+[Proofs and scope](CentroidRingOrientation/README.md) give exact ordinary tensor-isomorphism reductions on several raw local-ring classes, including all even-length graded complete intersections and the stated Gorenstein and principal-ideal families. The unrestricted centroid sign tests remain open.
+<!-- centroid-ring-orientation:end -->
