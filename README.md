@@ -2482,3 +2482,10 @@ Pending formalizations:
 
 [Proofs and source map](ComplexityLensHexagon/README.md) gives written results on generic extension ambiguity, unramified prime spectra, dihedral equations and quotients, congruence-indistinguishable quiver mutation, and tensor factorization, rank additivity, and Galois descent. Each result uses a specified Hexagon theorem. The packet includes a Lean-checked supporting descent identity.
 <!-- complexity-lens-hexagon:end -->
+
+
+<!-- complexity-lens-exact-transfer:start -->
+### Exact transfer in the Complexity Lens
+
+[Written proofs and verification scope](ComplexityLensExactTransfer/README.md) give exact tests for preservation of answers, witness classes, and counts. The cases include quiver mutation, nilpotent equations, tensor factorization and transport, finite graph interfaces, and cohomological lifting. The packet includes a Lean-checked additive lifting lemma.
+<!-- complexity-lens-exact-transfer:end -->
