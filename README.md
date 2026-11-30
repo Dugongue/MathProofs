@@ -2468,3 +2468,10 @@ Pending formalizations:
 <!-- left-to-solve-sixteen:start -->
 - [Sixteen informal solutions to Left to Solve problems](LTS16/README.md). Proofs in operator theory, algebra, topology, number theory, and combinatorics, with sources and a separately audited factorial lemma.
 <!-- left-to-solve-sixteen:end -->
+
+
+<!-- complexity-lens-synthesis:start -->
+### Four consequences of the Complexity Lens
+
+[Proofs and verification](ComplexityLensSynthesis/README.md) gives a fixed nilmanifold with a computably enumerable complete retraction problem that splits in two fixed covers of coprime degrees, coNP-completeness of intersectivity from a dense monic polynomial, exact ordinary and special-linear transporter counts on monomial cube-zero multiplication tensors, and a coherent-action theorem for tensor Postnikov spaces. Four written proofs with a Lean-checked determinant identity.
+<!-- complexity-lens-synthesis:end -->
