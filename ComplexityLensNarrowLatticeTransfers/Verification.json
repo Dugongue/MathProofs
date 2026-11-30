@@ -1,0 +1,14 @@
+{
+  "scope": "Unambiguous residue sign when two is a unit.",
+  "checker": "Lean 4.33.0 with Mathlib and independent transitive axiom audit",
+  "source": "SignComparison.lean",
+  "sha256": "cb994f03cf0a1109770708a0b837e5674d430fa0ed9d135c07dddf9ced2f9b7e",
+  "theorems": [
+    {
+      "axioms": [
+        "propext"
+      ],
+      "theorem": "NarrowLatticeLens.odd_modulus_sign_unique"
+    }
+  ]
+}

@@ -2604,3 +2604,8 @@ Pending formalizations:
 <!-- complexity-lens-quantum-lattice-transfers:start -->
 - [Eight conditional lattice algorithm transfers for the Complexity Lens](ComplexityLensQuantumLatticeTransfers/README.md) gives exact witness and count transfer theorems for directed integral lattice marks, graph glue, cyclotomic Hermitian modules, and shortest and closest vectors, under explicitly separated algorithmic contracts. The eight main proofs are written mathematical proofs.
 <!-- complexity-lens-quantum-lattice-transfers:end -->
+
+
+<!-- complexity-lens-narrow-lattice-transfers:start -->
+- [Eight lattice transfers under narrower algorithmic guarantees](ComplexityLensNarrowLatticeTransfers/README.md) gives informal proofs for exact projected flags, compact glue and orientation counts, sparse primal–dual canonization, visible theta terms, and exact local cyclotomic module enumeration under explicit endpoint promises.
+<!-- complexity-lens-narrow-lattice-transfers:end -->
