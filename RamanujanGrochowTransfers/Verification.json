@@ -1,0 +1,16 @@
+{
+  "scope": "One supporting combinatorial identity. The nine main theorems have written mathematical proofs.",
+  "checker": "Lean 4.33.0 with Mathlib and independent transitive axiom audit",
+  "source": "BinomialError.lean",
+  "sha256": "17fba17a8d96d64f9f7cc4ac10fc43a7e90a3f96f415f6c58908ca21ccfb3b35",
+  "theorems": [
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "theorem": "RamanujanGrochowTransfer.binomial_error_sum"
+    }
+  ]
+}

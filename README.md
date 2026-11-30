@@ -2585,3 +2585,8 @@ Pending formalizations:
 <!-- grochow-open-question-answers:start -->
 - [Answers to questions around Grochow's isomorphism program](GrochowOpenQuestionAnswers/README.md) gives six answers at the stated scopes, including the 243-vertex counterexample to Grochow–Urisman's multiplicity question and a polynomial-space algorithm for maximum free-group solution rank. The notes also give torsion-free 3-manifold counting results and a tractability theorem for nilpotent targets. Written proofs with a replayed verifier for the small-graph minimum.
 <!-- grochow-open-question-answers:end -->
+
+
+<!-- ramanujan-grochow-transfers:start -->
+- [Nine Ramanujan–Petersson transfers to the Grochow isomorphism program](RamanujanGrochowTransfers/README.md) applies Axiom's coefficient bound and Frobenius trace comparison to exact graph witnesses, projective conjugacy, framed and unitary tensors, and finite-field transporter counts. The main arguments are written proofs. Lean independently checks one supporting binomial identity.
+<!-- ramanujan-grochow-transfers:end -->
