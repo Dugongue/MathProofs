@@ -2453,3 +2453,8 @@ Pending formalizations:
 <!-- lens-four-problems:start -->
 - [Four problems for the Complexity Lens](LensFourProblems/README.md). Informal proofs on closed 5-manifold immersions and fixed nilpotent retracts, two algorithmic extensions, and a Lean-checked arithmetic lemma.
 <!-- lens-four-problems:end -->
+
+
+<!-- lens-next-four-problems:start -->
+- [Graph-incidence minors, border rank, central-radical epimorphisms, and intersective polynomials](LensNextFour/README.md). Written proofs for review, including an exact factor count in degree $15q$ for sufficiently large primes and a Lean-checked divisibility lemma.
+<!-- lens-next-four-problems:end -->
