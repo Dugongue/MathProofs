@@ -19,6 +19,10 @@ Each Lean file imports only Mathlib.
 ----------------------------------
 INFORMAL PROOFS (not formalized yet)
 
+<!-- portfolio-top-ten-audit:start -->
+[Top-ten proof audit and Lean certificates](PortfolioTopTenAudit/README.md) summarizes the November 30 audit, proof repairs and standard-axiom certificates.
+<!-- portfolio-top-ten-audit:end -->
+
 <!-- manin-ten-audited-2026:start -->
 - [Ten results for Fedor Manin, with proof audits](ManinTenAudited/README.md) — Ranked statements on extension, Morse complexity, free-loop persistence, mapping degrees and local homotopy tests.
 <!-- manin-ten-audited-2026:end -->

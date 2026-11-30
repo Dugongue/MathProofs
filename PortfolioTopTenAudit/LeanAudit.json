@@ -1,0 +1,336 @@
+{
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "verified_sources": [
+    {
+      "file": "ExactSmoothingFibers.lean",
+      "sha256": "9ee8192f8f4db2c64b2321773f2c417aab4133df0ec1e74e289486b934f4f26d",
+      "theorems": [
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "theorem": "ExactSmoothingFibers.clearedValue_zero"
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "theorem": "ExactSmoothingFibers.clearedValue_factor"
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "theorem": "ExactSmoothingFibers.clearedValue_eq_zero_iff"
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "theorem": "ExactSmoothingFibers.clearedPolynomial_eval"
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "theorem": "ExactSmoothingFibers.fiberPolynomial_eval"
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "theorem": "ExactSmoothingFibers.clearedPolynomial_eq_comp"
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "theorem": "ExactSmoothingFibers.clearedPolynomial_derivative_eval"
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "theorem": "ExactSmoothingFibers.clearedPolynomial_simple_root_iff"
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "theorem": "ExactSmoothingFibers.pullback_unique_witness"
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "theorem": "ExactSmoothingFibers.norm_compression_zero_iff"
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "theorem": "ExactSmoothingFibers.artinSchreier_derivative"
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "theorem": "ExactSmoothingFibers.localSelector_no_rat_root"
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "theorem": "ExactSmoothingFibers.rationalSelector_forces_zero"
+        }
+      ]
+    },
+    {
+      "file": "PortfolioTopologyAudit.lean",
+      "sha256": "655aacd1455b0d2c26c48b86fd3465e321841eb420e695974fd07e6b5b4a7daa",
+      "theorems": [
+        {
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ],
+          "theorem": "PortfolioTopologyAudit.anchored_preserves_det"
+        },
+        {
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ],
+          "theorem": "PortfolioTopologyAudit.anchored_left_inverse"
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "theorem": "PortfolioTopologyAudit.coefficient_fiber_iff"
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "theorem": "PortfolioTopologyAudit.outer_product_eq_sign"
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "theorem": "PortfolioTopologyAudit.six_dvd_of_six_dvd_square"
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "theorem": "PortfolioTopologyAudit.int_selector_iff"
+        },
+        {
+          "axioms": [
+            "propext"
+          ],
+          "theorem": "PortfolioTopologyAudit.local_selector"
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "theorem": "PortfolioTopologyAudit.integral_unit_marking"
+        }
+      ]
+    },
+    {
+      "file": "AlternatingTensorChecks.lean",
+      "sha256": "25abd0dfeb35a6f965b9edb8f16d55eccb9d0751ad07b39cc4f4bfc31bb8bc25",
+      "theorems": [
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "theorem": "PortfolioAlternatingAudit.common_vertex_of_intersecting_pairs"
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "theorem": "PortfolioAlternatingAudit.compression_increases_dimension_potential"
+        }
+      ]
+    },
+    {
+      "file": "SpectralDeterminantChecks.lean",
+      "sha256": "674552ec9fe1858b06f80f0716d2518cb527384f091f4550b12f8365c1661d7c",
+      "theorems": [
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "theorem": "PortfolioSpectralAudit.determinant_of_scaled_schur"
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "theorem": "PortfolioSpectralAudit.ambient_defect_determinant"
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "theorem": "PortfolioSpectralAudit.ambient_resolvent_right_inverse"
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "theorem": "PortfolioSpectralAudit.marginal_score_at_least_uniform"
+        }
+      ]
+    },
+    {
+      "file": "CompatibleScoreInterval.lean",
+      "sha256": "f6a317388f66816ce332a5a6dce914104387ede89a8ff7d4cb04a72fd6600dea",
+      "theorems": [
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "theorem": "PortfolioSpectralAudit.exact_uniform_compatible_visibility"
+        }
+      ]
+    },
+    {
+      "file": "PortfolioAnalysisAudit.lean",
+      "sha256": "f74e6123935d413981661ec50720fb199f19a827ee2f8fc3d3634610604729c0",
+      "theorems": [
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "theorem": "PortfolioAnalysisAudit.angular_balance"
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "theorem": "PortfolioAnalysisAudit.angular_balance_off_diagonal"
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "theorem": "PortfolioAnalysisAudit.off_diagonal_entry"
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "theorem": "PortfolioAnalysisAudit.diagonal_entry"
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "theorem": "PortfolioAnalysisAudit.reciprocal_triangle_bound"
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "theorem": "PortfolioAnalysisAudit.two_edges_dominate"
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "theorem": "PortfolioAnalysisAudit.bilinear_row_compilation"
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "theorem": "PortfolioAnalysisAudit.linear_complexity_from_degree_image"
+        },
+        {
+          "axioms": [
+            "propext"
+          ],
+          "theorem": "PortfolioAnalysisAudit.exact_stable_correction"
+        }
+      ]
+    }
+  ]
+}

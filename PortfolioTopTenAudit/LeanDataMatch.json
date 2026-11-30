@@ -1,0 +1,9 @@
+{
+  "certificate_sha256": "789a7f0a30510e6cfdaeb0920a0969f9507dc8f1f9467196baa33544acd6df9f",
+  "lean_gram_data_sha256": "7f10adca9def02006f303a03fc937cef05420ac818e4d1a56178453d4c87af95",
+  "matching_entries": {
+    "parent_gram": 81,
+    "marginal_free_principal": 11236,
+    "contact_basis": 18020
+  }
+}
