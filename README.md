@@ -2510,3 +2510,10 @@ Pending formalizations:
 
 [Written proofs and scope](ComplexityLensFourNewAreas/README.md) give GI-hardness for even unimodular lattices with identical roots and for distance-eight doubly even codes, polynomial interleaving on bivariate rectangle forests, finite-quotient criteria and Halting-hardness for three-process task synthesis, and a polynomial-to-NP-complete contrast for exact reflection assembly.
 <!-- complexity-lens-four-new-areas:end -->
+
+
+<!-- complexity-lens-glue-algorithms:start -->
+### Graph and lattice algorithms from glue
+
+[Written proofs and scope](ComplexityLensGlueAlgorithms/README.md) give polynomial-time canonization for graph families exposed by sparse binary pivots, exact algorithms for structured code glue, and two constructions where GI-hard lattice pairs agree on the full configuration of short vectors up to a growing bound.
+<!-- complexity-lens-glue-algorithms:end -->
