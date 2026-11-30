@@ -19,6 +19,10 @@ Each Lean file imports only Mathlib.
 ----------------------------------
 INFORMAL PROOFS (not formalized yet)
 
+<!-- lattice-proof-transfers:start -->
+- [Lattice-proof transfers into the MathProof portfolio](LatticeProofTransfers/README.md) â€” written results on tensor stabilizers, quiver representation schemes, smooth integral extension and exact rank-two completion counting, with Lean checks of selected identities.
+<!-- lattice-proof-transfers:end -->
+
 <!-- mo-314229-oblong-partial:start -->
 - [Tiling squares with oblongs (MO 314229) — partial construction](OblongTilingsMO314229/README.md). Two disjoint square tilings use 17 of the first 38 oblongs. The other 21 oblongs remain to be tiled. Also gives a scalable family of single-square tilings. Informal proofs with a Python checker.
 <!-- mo-314229-oblong-partial:end -->
