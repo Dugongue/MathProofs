@@ -2552,3 +2552,10 @@ Pending formalizations:
 
 [Proofs and scope](TernaryTensorReductionTheorems/README.md) give an exact witness-free decomposition of the general reduction, a constructive centralizer criterion, one-query aggregation theorems, and sharp dimension bounds with matching constructions for uniform determinant attachments.
 <!-- ternary-tensor-reduction-theorems:end -->
+
+
+<!-- ternary-algebra-sign-tests:start -->
+### Odd automorphisms and relative orientation over F3
+
+[Proofs and scope](TernaryAlgebraSignTests/README.md) give single ordinary TI queries for determinant signs on structured cube-zero algebras, exact raw centroid and relation tests, and algebras whose least-order odd automorphism has linear order.
+<!-- ternary-algebra-sign-tests:end -->
