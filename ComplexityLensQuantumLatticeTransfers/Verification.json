@@ -1,0 +1,16 @@
+{
+  "scope": "Modular sign alignment only.",
+  "checker": "Lean 4.33.0 with Mathlib and independent transitive axiom audit",
+  "source": "MarkSigns.lean",
+  "sha256": "a69aec2c5a4a14d40c10443216f2395b585da760de20176fc06ebd9cdeab8bdb",
+  "theorems": [
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "theorem": "QuantumLatticeLens.aligned_signs"
+    }
+  ]
+}

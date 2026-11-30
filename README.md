@@ -2599,3 +2599,8 @@ Pending formalizations:
 <!-- complexity-lens-frobenius-transfers:start -->
 - [Nine Ramanujan–Petersson transfers for the Complexity Lens](ComplexityLensFrobeniusTransfers/README.md) gives an exact finite-field witness-count certificate, a cyclic local-to-generic classification, an exact-versus-approximate complexity contrast for marked unitary tensors, a determinant quotient, and exact graph and projective group transport theorems. The nine main proofs are written mathematical proofs.
 <!-- complexity-lens-frobenius-transfers:end -->
+
+
+<!-- complexity-lens-quantum-lattice-transfers:start -->
+- [Eight conditional lattice algorithm transfers for the Complexity Lens](ComplexityLensQuantumLatticeTransfers/README.md) gives exact witness and count transfer theorems for directed integral lattice marks, graph glue, cyclotomic Hermitian modules, and shortest and closest vectors, under explicitly separated algorithmic contracts. The eight main proofs are written mathematical proofs.
+<!-- complexity-lens-quantum-lattice-transfers:end -->
