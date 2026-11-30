@@ -19,6 +19,10 @@ Each Lean file imports only Mathlib.
 ----------------------------------
 INFORMAL PROOFS (not formalized yet)
 
+<!-- manin-extension-reach:start -->
+- [Extensions of the first-unstable classification](ManinExtensionReach/README.md). Polynomial-time exceptional-sphere extension and odd-sphere homotopy, robust polynomial and shallow ReLU systems on a fixed cube, and equivariant index hardness with point-cloud and fixed-start planning applications. Written proofs with five independently audited Lean companion lemmas.
+<!-- manin-extension-reach:end -->
+
 <!-- manin-extension-complexity:start -->
 - [Manin's extension complexity](ManinExtensionComplexity/README.md). A first-unstable trichotomy, independently prescribed dimension thresholds, an exact cup-power classification, and computable congruence tables. Written proofs and seven independently audited Lean companion lemmas.
 <!-- manin-extension-complexity:end -->

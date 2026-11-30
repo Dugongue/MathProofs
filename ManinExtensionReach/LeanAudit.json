@@ -1,0 +1,63 @@
+{
+  "toolchain": "Lean 4.33.0",
+  "scope": "Independent kernel and transitive-axiom checks of the named metric gap and signed distance lemmas. The main theorems have written proofs.",
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "sources": [
+    {
+      "file": "PolynomialRobustRoots.lean",
+      "sha256": "d90bec28730b50decb034227ef93fa18a7dc8d74f324aec16cdf3a7d63d39968",
+      "theorems": [
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "theorem": "PolynomialRobustRoots.robust_after_approximation"
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "theorem": "PolynomialRobustRoots.root_free_after_approximation"
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "theorem": "PolynomialRobustRoots.half_radius_preserves_gap"
+        }
+      ]
+    },
+    {
+      "file": "ManinRipsGap.lean",
+      "sha256": "c910691f47c06421c1d89d9cc350478989dd6d3371b4731bdc5ab3ff31acbf7f",
+      "theorems": [
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "theorem": "ManinRips.square_error_bound"
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "theorem": "ManinRips.signed_distance_separation"
+        }
+      ]
+    }
+  ]
+}
