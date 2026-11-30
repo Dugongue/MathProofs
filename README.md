@@ -2524,3 +2524,10 @@ Pending formalizations:
 
 [Proofs and scope](ComplexityLensCanonicalGraphGlue/README.md) give polynomial-time graph-isomorphism algorithms from short glue words, sparse symplectic corrections, hidden low-rank perturbations, and selective binary primary partitions. The conditions are stated separately for each family.
 <!-- complexity-lens-canonical-graph-glue:end -->
+
+
+<!-- complexity-lens-high-distance-gi:start -->
+### Graph isomorphism on high-distance glue
+
+[Proofs and scope](ComplexityLensHighDistanceGI/README.md) give deterministic reductions from arbitrary graph isomorphism to modularly prime graphs with no glue words below any fixed sublinear power of the graph order. The same inputs can evade the earlier fixed-parameter partition criteria simultaneously.
+<!-- complexity-lens-high-distance-gi:end -->
