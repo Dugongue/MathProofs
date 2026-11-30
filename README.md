@@ -2655,3 +2655,8 @@ Pending formalizations:
 <!-- portfolio-threshold-crossovers:start -->
 - [Sphere thresholds, tensor growth, and arithmetic witness transfer](PortfolioThresholdCrossovers/README.md) gives twelve written crossover theorems on sharp even-sphere extension thresholds, asymptotic alternating slice rank, exact primitive-line supports and residue lifts, and smooth locally soluble affine point reductions.
 <!-- portfolio-threshold-crossovers:end -->
+
+
+<!-- bent-function-codes-and-designs:start -->
+[Bent-function codes and designs](BentFunctionCodesAndDesigns/README.md) — Written proofs on Ding–Munemasa–Tonchev codes, including a complete classification and count of the 2-transitive classes, a factorial lower bound for minimum-weight designs, vanishing-flat reconstruction for every output dimension, and two explicit answers to follow-on equivalence questions. Includes a Lean certificate for the five-variable permutation counterexample and cites the earlier Lean proof of Conjecture 17.
+<!-- bent-function-codes-and-designs:end -->
