@@ -2489,3 +2489,10 @@ Pending formalizations:
 
 [Written proofs and verification scope](ComplexityLensExactTransfer/README.md) give exact tests for preservation of answers, witness classes, and counts. The cases include quiver mutation, nilpotent equations, tensor factorization and transport, finite graph interfaces, and cohomological lifting. The packet includes a Lean-checked additive lifting lemma.
 <!-- complexity-lens-exact-transfer:end -->
+
+
+<!-- complexity-lens-quadratic-collapse:start -->
+### Complexity Lens quadratic reductions
+
+[Proofs and scope](ComplexityLensQuadraticCollapse/README.md) give witness-preserving reductions that exclude a Halting-complete tier for Heisenberg equation systems of low residual quadratic rank and four-dimensional sphere extensions of low cup-product rank. A finite-congruence Heisenberg branch is NP-complete, with exact #P-complete residue-class counts. The packet also gives polynomial-time bounded-width tensor division with exact marked counts.
+<!-- complexity-lens-quadratic-collapse:end -->
