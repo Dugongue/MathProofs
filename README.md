@@ -2496,3 +2496,10 @@ Pending formalizations:
 
 [Proofs and scope](ComplexityLensQuadraticCollapse/README.md) give witness-preserving reductions that exclude a Halting-complete tier for Heisenberg equation systems of low residual quadratic rank and four-dimensional sphere extensions of low cup-product rank. A finite-congruence Heisenberg branch is NP-complete, with exact #P-complete residue-class counts. The packet also gives polynomial-time bounded-width tensor division with exact marked counts.
 <!-- complexity-lens-quadratic-collapse:end -->
+
+
+<!-- complexity-lens-isomorphism:start -->
+### Graph and tensor isomorphism through the Complexity Lens
+
+[Proofs and scope](ComplexityLensIsomorphism/README.md) give a GI-complete finite-field tensor family inside one geometric orbit per input order, even with constructive isomorphisms over both quadratic and cubic extensions. The packet gives two structural GI regimes for tensors, exact witness and determinant formulas, and exponential graph-size lower bounds for full tensor witness recovery.
+<!-- complexity-lens-isomorphism:end -->
