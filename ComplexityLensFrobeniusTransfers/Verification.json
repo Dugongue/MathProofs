@@ -1,0 +1,16 @@
+{
+  "scope": "The explicit rank-eight example only. Checks all four fixed-point counts and that no point is fixed by all four actions.",
+  "checker": "Lean 4.33.0 with Mathlib and independent transitive axiom audit",
+  "source": "CyclicEight.lean",
+  "sha256": "537678b0b041a4edc8919f39ebe45b56982076ed9e0e4272459c5b8785fa674d",
+  "theorems": [
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "theorem": "RamanujanLensPhase.local_witnesses_without_common_witness"
+    }
+  ]
+}

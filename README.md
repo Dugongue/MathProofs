@@ -2590,3 +2590,8 @@ Pending formalizations:
 <!-- ramanujan-grochow-transfers:start -->
 - [Nine Ramanujan–Petersson transfers to the Grochow isomorphism program](RamanujanGrochowTransfers/README.md) applies Axiom's coefficient bound and Frobenius trace comparison to exact graph witnesses, projective conjugacy, framed and unitary tensors, and finite-field transporter counts. The main arguments are written proofs. Lean independently checks one supporting binomial identity.
 <!-- ramanujan-grochow-transfers:end -->
+
+
+<!-- complexity-lens-frobenius-transfers:start -->
+- [Nine Ramanujan–Petersson transfers for the Complexity Lens](ComplexityLensFrobeniusTransfers/README.md) gives an exact finite-field witness-count certificate, a cyclic local-to-generic classification, an exact-versus-approximate complexity contrast for marked unitary tensors, a determinant quotient, and exact graph and projective group transport theorems. The nine main proofs are written mathematical proofs.
+<!-- complexity-lens-frobenius-transfers:end -->
