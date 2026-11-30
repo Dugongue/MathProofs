@@ -2640,3 +2640,8 @@ Pending formalizations:
 
 [Ten results and proofs](ComplexityLensIntegralLocalGlobal/README.md) include a fixed simply connected eight-manifold with exact sphere-restriction degree spectra, unmarked integral tensors whose graph data depend on the coefficient ring, and GI-hard oriented six-manifold equivalence with matching local cohomology rings. Further results give exact subgroup detection counts, uniform-root lattices, and connected bipartite pivot reductions. The main results have written proofs, with three independently checked Lean lemmas.
 <!-- complexity-lens-integral-local-global:end -->
+
+
+<!-- portfolio-threshold-crossovers:start -->
+- [Sphere thresholds, tensor growth, and arithmetic witness transfer](PortfolioThresholdCrossovers/README.md) gives twelve written crossover theorems on sharp even-sphere extension thresholds, asymptotic alternating slice rank, exact primitive-line supports and residue lifts, and smooth locally soluble affine point reductions.
+<!-- portfolio-threshold-crossovers:end -->
