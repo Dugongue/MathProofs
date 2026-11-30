@@ -1,0 +1,26 @@
+# Complexity Lens: integral and local crossovers
+
+Ten ranked results from the second Lens pass. The ranking weighs exactness, the reach of the crossover, and the extension over the current project.
+
+| Rank | Result | Exact scope |
+| --- | --- | --- |
+| 1 | [One closed manifold has a complete retraction problem and a two-case degree spectrum](Topology.md) | A fixed closed simply connected stably parallelizable eight-manifold has smooth sphere markings indexed by a computably enumerable complete problem. The degrees of restrictions to the marking are all of \(\mathbb Z\) on positive inputs and exactly \(\mathbb Z\setminus\{-1,1\}\) on negative inputs. |
+| 2 | [One unmarked integral tensor stores graphs at three arithmetic levels](Arithmetic.md) | All same-order outputs are determinant-one equivalent over \(\widehat{\mathbb Z}\). Over \(\mathbb Q\), ordinary and determinant-one transport recover exactly the first graph. Over \(\mathbb Z\), they recover simultaneous isomorphisms of both graphs. The tensors are absolutely indecomposable and the integral fibers are explicit. |
+| 3 | [GI-hard six-manifolds inside one arithmetic cohomology class](LatticeManifolds.md#5-gi-hard-equivalent-tests-on-six-manifolds-with-identical-local-cohomology-rings) | Oriented diffeomorphism, oriented homotopy equivalence, and degree-one mapping are each GI-hard on explicit triangulated closed simply connected smooth six-manifolds. At each input order all outputs have the same rational homotopy type and matching oriented cohomology rings over every \(\mathbb Z_{(p)}\). |
+| 4 | [Class-two extensions split over every proper quotient subgroup](Coherence.md#4-class-two-group-extensions-with-identical-local-splitting-counts) | Explicit exponent-\(p\) groups have exactly \(p\) marked extension classes that split over every proper subgroup, with an exact count of the local sections. Split and nonsplit middle groups are abstractly distinguishable by their centers. The full-rank code variant gives arbitrary counts \(p^k\). |
+| 5 | [Every proper subgroup can miss exactly \(p^k\) coherent actions](Coherence.md#3-exactly-pm-coherent-lifts-indistinguishable-on-all-proper-subgroups) | At every elementary abelian rank at least six, for every prime \(p\ge7\), one prescribed action on the homotopy groups of a split Postnikov space has exactly \(p^k\) coherent lifts agreeing with the strict lift on all proper subgroups. |
+| 6 | [Uniform-root even unimodular lattices hide GI through long common shells](LatticeManifolds.md#2-uniform-roots-and-exact-first-shell-disagreement) | The root system has one type \(D_m\). For every fixed \(0<\alpha<1\), full embedded shells through squared norm \(N^\alpha\) agree, where \(N\) is the rank. The proof gives exact first-disagreement norms and determinant-resolved witness factors. |
+| 7 | [GI reduces to edge pivot equivalence on connected bipartite charts](LatticeManifolds.md#3-gi-hard-edge-pivot-equivalence-on-connected-bipartite-graphs) | Systematic charts of unmarked binary self-dual codes give connected bipartite graphs. Pivot equivalence and relabeling recover the original graph isomorphism problem, and edge pivots suffice through connected bipartite intermediates. |
+| 8 | [Integral cubic GI inside one class at every prime](LatticeManifolds.md#4-one-arithmetic-class-and-exact-integral-symmetric-cubic-transport) | Unmarked integral cubic equivalence, including determinant-one equivalence, is GI-hard with a common rational orbit and a common orbit over every \(\mathbb Z_{(p)}\). The same input transfers to three-leg integral spin-factor tensors. |
+| 9 | [Suspended markings all agree despite the integral obstruction](Topology.md#equivalence-of-all-suspended-markings) | In the hard sphere family one map retracts every suspension up to homotopy, and all suspended marked pairs are homotopy equivalent. The original restriction still has a compatible family of ring sections modulo every integer, while the integral ring-section problem remains complete. |
+| 10 | [Exact modular restriction counts and compact coefficient modules](Coherence.md#2-exact-detection-ranks-and-class-counts) | A rank-metric block construction gives the exact joint detection count for testing ranks at least five, with an exact separate-degree count from that degree onward. The full-rank code case attains its coefficient dimension bound. |
+
+## Verification
+
+The ten results have independently reviewed written proofs. Lean 4.33.0 independently checked and audited three supporting statements.
+
+- [Integral marking rigidity](ComplexityLensSphereMarking20261130.lean) proves that degree one forces the homogenizing coordinate to be one and the parameter to equal the index.
+- [Tetrads and diagonal shears](ComplexityLensUniformRoots20261130.lean) checks pair recovery from tetrad membership and rigidity of zero-diagonal graph charts.
+- [Exact source hashes and axiom audits](Verification.json) record the scope of these checks.
+
+The comparison uses the current project snapshot and targeted local sources. Priority beyond the inspected project material remains unassessed. [Pinned project snapshot](https://github.com/Dugongue/MathProofs/tree/f3a4a45de00d931eaa44dacf868eeb8b39df19af)

@@ -2633,3 +2633,10 @@ Pending formalizations:
 
 [Proofs and verification](ComplexityLensCrossovers/README.md) include rational determinant-one tensors that encode Graph Isomorphism while becoming equivalent at every completion, GI-hard lattice pairs with identical embedded short configurations through any fixed power below one of the rank, and a c.e.-complete nilmanifold retraction problem that splits after one suspension. Further results give exact Galois profiles, pivot classification, and subgroup detection for torsors and coherent actions. The main theorems have written proofs. Three supporting lemmas passed independent Lean kernel and axiom checks.
 <!-- complexity-lens-crossovers:end -->
+
+
+<!-- complexity-lens-integral-local-global:start -->
+### Integral and local Complexity Lens crossovers
+
+[Ten results and proofs](ComplexityLensIntegralLocalGlobal/README.md) include a fixed simply connected eight-manifold with exact sphere-restriction degree spectra, unmarked integral tensors whose graph data depend on the coefficient ring, and GI-hard oriented six-manifold equivalence with matching local cohomology rings. Further results give exact subgroup detection counts, uniform-root lattices, and connected bipartite pivot reductions. The main results have written proofs, with three independently checked Lean lemmas.
+<!-- complexity-lens-integral-local-global:end -->

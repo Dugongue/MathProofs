@@ -1,0 +1,44 @@
+{
+  "status": "VERIFIED_SUPPORTING_LEMMAS",
+  "lean_version": "4.33.0",
+  "mathlib_revision": "v4.33.0",
+  "scope": "Independent replay and transitive axiom audit of the named Lean declarations. The broader results are written proofs.",
+  "files": [
+    {
+      "file": "ComplexityLensSphereMarking20261130.lean",
+      "sha256": "3af86bd45e9e9869a45d5d7db897738995f66a566dcfc018e40d9ca1eae0a3e8",
+      "theorems": [
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "theorem": "ComplexityLens.integral_marking_rigid"
+        }
+      ]
+    },
+    {
+      "file": "ComplexityLensUniformRoots20261130.lean",
+      "sha256": "3a5fc12020f6141c5f6cc1e6361ef905fdd009c54260df54741857911d7160ca",
+      "theorems": [
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "theorem": "ComplexityLens.UniformRoots.tetrad_incidence_iff"
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "theorem": "ComplexityLens.UniformRoots.zero_diagonal_shear_rigid"
+        }
+      ]
+    }
+  ]
+}
