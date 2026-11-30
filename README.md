@@ -15,6 +15,10 @@ Each Lean file imports only Mathlib.
 ----------------------------------
 INFORMAL PROOFS (not formalized yet)
 
+<!-- grochow-66-fallout:start -->
+- [Ten consequences of Grochow’s Question 6.6](Grochow66Fallout/README.md) — principal finite-field counterexamples, scalar-extension profiles, Geometric IPS, projective and invariant ideals, and circuit-degree spectra. Informal proofs.
+<!-- grochow-66-fallout:end -->
+
 <!-- grochow-question-proofs:start -->
 - [Proofs and scoped answers to Grochow questions](GrochowQuestionProofs/README.md) — finite-field IPS descent, circuit degrees of smooth prime ideals, Geometric IPS and Tseitin, split subset sum, group pebble games, and graph invariants. Informal proofs with exact scopes and sources.
 <!-- grochow-question-proofs:end -->
