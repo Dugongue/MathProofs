@@ -1,0 +1,16 @@
+{
+  "status": "VERIFIED",
+  "source": "Core.lean",
+  "theorems": [
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "theorem": "TropicalTesting.opposite_axis"
+    }
+  ],
+  "lean": "4.33.0",
+  "sha256": "625f9ef7bb1cbdfb760e10e2e05b493cbdfccd99cc2813efd3902ed9a6404622"
+}

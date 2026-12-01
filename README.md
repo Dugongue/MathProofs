@@ -44,6 +44,10 @@ Each Lean file imports only Mathlib.
 ----------------------------------
 INFORMAL PROOFS (not formalized yet)
 
+<!-- open-problem-transfers:start -->
+- **[Open-problem transfers](OpenProblemTransfers/README.md)** — Written proofs on identical-days temporal fair division, linear-time planar triangulation coloring, tropical trinomial testing, stellar inclination and surface recovery, and minimal line tensegrities. Includes an audited Lean lemma for the tropical testing set.
+<!-- open-problem-transfers:end -->
+
 <!-- frontier-proof-transfers:start -->
 - **[Frontier proof transfers](FrontierProofTransfers/README.md)** — Written proofs on fixed-query word reconstruction, higher-order crystal packing, exact Voronoi distances, two-token reconfiguration, and stationary Markov inference. Includes an exact reconstruction check and a Lean audit of the geometric-sum identity.
 <!-- frontier-proof-transfers:end -->
