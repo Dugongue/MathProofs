@@ -19,6 +19,10 @@ Each Lean file imports only Mathlib.
 ----------------------------------
 INFORMAL PROOFS (not formalized yet)
 
+<!-- scalar-ordered-transport-reduction:start -->
+- [Reduction to scalar ordered endomorphisms](ScalarOrderedTransportReduction/README.md) â€” a polynomial triangular construction preserving all eight ternary transporter sign tests on concise pairs, with reduction of general inputs by support compression.
+<!-- scalar-ordered-transport-reduction:end -->
+
 <!-- radical-transport-signs:start -->
 - [Determinant signs from the ordered radical](RadicalTransportSigns/README.md) â€” two computable vertex signs and an exact one-query ternary reduction on a recognizable class.
 <!-- radical-transport-signs:end -->
