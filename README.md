@@ -34,6 +34,10 @@ Each Lean file imports only Mathlib.
 ----------------------------------
 INFORMAL PROOFS (not formalized yet)
 
+<!-- unusual-proof-transfers:start -->
+- **[Proof transfers into four applied domains](UnusualProofTransfers/README.md)** — Written proofs on modal tomography, closed queueing networks, passive one-port network identification, and unlabelled robot calibration. The included Lean audit verifies a supporting population bound.
+<!-- unusual-proof-transfers:end -->
+
 <!-- overall-proof-crossovers:start -->
 - **[Overall proof crossovers](OverallProofCrossovers/README.md)** — Thirteen written theorems on exact arithmetic at geodesic boundaries, simultaneously prescribed rational point sets, border rank across permutation-supported polynomials, and dimension-free Hanner stability. Three supporting identities independently audited in Lean.
 <!-- overall-proof-crossovers:end -->

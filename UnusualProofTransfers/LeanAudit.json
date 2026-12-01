@@ -1,0 +1,15 @@
+{
+  "status": "VERIFIED",
+  "lean": "4.33.0",
+  "source": "Core.lean",
+  "sha256": "7644ad857f9f696837cf3ebd31f55ad580d6ed5cd7f54c9d7db87c80710628b7",
+  "theorems": [
+    {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "theorem": "UnusualTransfers.population_bound"
+    }
+  ]
+}
