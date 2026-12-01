@@ -1,0 +1,36 @@
+{
+  "status": "VERIFIED",
+  "lean": "4.33.0",
+  "source": "Core.lean",
+  "sha256": "b7b5c5e124a27f79bd4df16ab2afe154b3a97c436999e16913faaf1c2a5ff2ba",
+  "theorems": [
+    {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "theorem": "EffectiveGIT.determinant_geometric_factor"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "theorem": "EffectiveGIT.determinant_product_residual"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "theorem": "EffectiveGIT.clear_determinant_certificate"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "theorem": "EffectiveGIT.raw_orbit_certificate_identity"
+    }
+  ]
+}

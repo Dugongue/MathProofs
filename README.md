@@ -34,6 +34,10 @@ Each Lean file imports only Mathlib.
 ----------------------------------
 INFORMAL PROOFS (not formalized yet)
 
+<!-- constructive-git-slice-actions:start -->
+- **[Constructive GIT for fixed-dimensional slice actions](ConstructiveGITSliceActions/README.md)** — Raw Laurent tensor degenerations for endpoint-closed targets, directed and projective separator circuits, raw IPS refutations, and symmetric Hermitian graph invariants. Thirteen written theorems with audited supporting identities.
+<!-- constructive-git-slice-actions:end -->
+
 <!-- finite-tensor-orbits-and-graph-families:start -->
 - [Exact finite-field tensor orbits and graph recognition](FiniteTensorOrbitsAndGraphFamilies/README.md) - geometric exact orbit decisions and transporter charts, directional membership, full-group modular separating circuits and additional symmetry-characterized graph families. Written proofs with a Lean-checked weighted-rank identity.
 <!-- finite-tensor-orbits-and-graph-families:end -->
