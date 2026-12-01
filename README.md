@@ -34,6 +34,10 @@ Each Lean file imports only Mathlib.
 ----------------------------------
 INFORMAL PROOFS (not formalized yet)
 
+<!-- fixed-slice-closure-crossovers:start -->
+- [Consequences of deterministic fixed-slice orbit-closure intersection](FixedSliceClosureCrossovers/README.md) - fixed finite characteristic, quiver quotients and degeneration transfers, transporter charts, and arithmetic specialization. Written proofs with Lean-checked refinement lemmas.
+<!-- fixed-slice-closure-crossovers:end -->
+
 <!-- slice-map-agreement:start -->
 - [Slice map recovery from partial agreement](SliceMapAgreement/README.md) - ordinary decision queries recover the full transporter on typical square sources given a logarithmic-rank approximation of the slice map. Written proof and Lean-checked scale uniqueness.
 <!-- slice-map-agreement:end -->
