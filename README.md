@@ -2,6 +2,11 @@ Lean proofs obtained and formalized with use of AI models, namely some combinati
 I've tried to assert the novelty of these proofs: all are pending comprehensive human validation and formal writeups.
 Each Lean file imports only Mathlib.
 
+<!-- manin-ai-quantitative:start -->
+**Quantitative bilinear results for AI and robotics.** Finite-field softmax attention has sharp head-width and value-memory extrema. A six-output, three-tap convolution has an exact product count over every finite commutative ring. One fixed integer completion mask realizes rank 3 versus 4 and dimension-three training loss 0 versus 1 with two supplied rational witnesses. Modular chained-form robots admit exact shortest steering and growth polynomials. Written proofs, exact replays, and Lean-checked arithmetic components. [Proofs and scope](ManinAIQuantitative/README.md)
+<!-- manin-ai-quantitative:end -->
+
+
 <!-- evolution-algebra-conjecture-8-lean:start -->
 - **[Perfect evolution algebra counts over finite fields](HigherOrderMeasurementsAndAlgebra/PerfectEvolutionAlgebrasPORC.lean)** — Single-file Lean proof of Conjecture 8 for every dimension and every finite field. For each dimension, the number of isomorphism classes is polynomial in the field size on each residue class. Checked with Lean 4.33.0 and independently replayed by the kernel.
 <!-- evolution-algebra-conjecture-8-lean:end -->
