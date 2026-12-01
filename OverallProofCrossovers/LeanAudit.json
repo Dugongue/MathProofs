@@ -1,0 +1,31 @@
+{
+  "status": "VERIFIED",
+  "lean": "4.33.0",
+  "source": "Core.lean",
+  "sha256": "bb9a7d1770f047043d258122f441557a0f3f7ab84032cb7ad73d3d154f48f817",
+  "theorems": [
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "theorem": "OverallCrossover.additive_frobenius_power"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "theorem": "OverallCrossover.subtractive_frobenius_power"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "theorem": "OverallCrossover.matrix_factorization_step"
+    }
+  ]
+}

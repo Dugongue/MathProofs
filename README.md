@@ -34,6 +34,10 @@ Each Lean file imports only Mathlib.
 ----------------------------------
 INFORMAL PROOFS (not formalized yet)
 
+<!-- overall-proof-crossovers:start -->
+- **[Overall proof crossovers](OverallProofCrossovers/README.md)** — Thirteen written theorems on exact arithmetic at geodesic boundaries, simultaneously prescribed rational point sets, border rank across permutation-supported polynomials, and dimension-free Hanner stability. Three supporting identities independently audited in Lean.
+<!-- overall-proof-crossovers:end -->
+
 <!-- constructive-git-slice-actions:start -->
 - **[Constructive GIT for fixed-dimensional slice actions](ConstructiveGITSliceActions/README.md)** — Raw Laurent tensor degenerations for endpoint-closed targets, directed and projective separator circuits, raw IPS refutations, and symmetric Hermitian graph invariants. Thirteen written theorems with audited supporting identities.
 <!-- constructive-git-slice-actions:end -->
