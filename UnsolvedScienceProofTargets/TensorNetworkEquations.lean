@@ -42,6 +42,32 @@ import Mathlib.RingTheory.GradedAlgebra.Homogeneous.Ideal
 import Mathlib.RingTheory.MvPolynomial.Ideal
 import Mathlib.RingTheory.Regular.Category
 import Mathlib.RingTheory.Regular.LinearMap
+import Mathlib.LinearAlgebra.Matrix.Adjugate
+import Mathlib.LinearAlgebra.Matrix.Charpoly.Basic
+import Mathlib.Data.Nat.Find
+import Mathlib.Algebra.BigOperators.Fin
+import Mathlib.Algebra.DirectSum.Module
+import Mathlib.Algebra.Polynomial.RingDivision
+import Mathlib.Analysis.Complex.Polynomial.Basic
+import Mathlib.Data.Fintype.BigOperators
+import Mathlib.Data.Nat.ModEq
+import Mathlib.Data.Matrix.Block
+import Mathlib.LinearAlgebra.Dimension.Constructions
+import Mathlib.LinearAlgebra.Eigenspace.Pi
+import Mathlib.LinearAlgebra.Eigenspace.Triangularizable
+import Mathlib.Tactic.Tauto
+import Mathlib.LinearAlgebra.Dimension.OrzechProperty
+import Mathlib.Data.Matrix.ColumnRowPartitioned
+import Mathlib.RingTheory.AdjoinRoot
+import Mathlib.LinearAlgebra.Matrix.Charpoly.Minpoly
+import Mathlib.Data.Fin.Rev
+import Mathlib.Order.WithBot
+import Mathlib.Data.Fintype.WithTopBot
+import Mathlib.Data.Fintype.Card
+import Mathlib.LinearAlgebra.Matrix.Nonsingular
+import Mathlib.LinearAlgebra.Basis.Prod
+import Mathlib.LinearAlgebra.Prod
+import Mathlib.RingTheory.PowerSeries.Basic
 
 /-!
 The equal-outer-bond, two-slice triangle tensor network.
@@ -51,8 +77,9 @@ from polynomial substitution. The flattening and binary-divisor constraints are
 proved on the whole closure. The binary-divisor locus has homogeneous Macaulay
 equations at the stated effective degree. The flattening and divisor criterion
 is an equivalence when the outer bond dimension is one or two, or the middle
-bond dimension is one. The critical-pencil converse in the general dimensions
-remains open in Lean.
+bond dimension is one. The theorems `network_iff_flattening_ranks_and_binary_divisor`
+and `network_iff_exact_equations` give the criterion and its effective equations
+in all positive bond dimensions, including singular pencils.
 -/
 
 /-
@@ -4920,3 +4947,7331 @@ theorem network_outer_two_iff_exact_equations {b : ℕ} (hb : 0 < b) (P : Pencil
 end VerifiedNetworkEndpoints
 
 end TriangleTensorNetwork
+
+section
+
+namespace TriangleTensorNetwork
+
+open Matrix Polynomial
+
+section RegularAdjugate
+
+variable {𝕜 : Type*} [Field 𝕜]
+
+/-- Affine chart with the second binary coordinate equal to one. -/
+noncomputable def affineBinary : BinaryPolynomial 𝕜 →+* Polynomial 𝕜 :=
+  MvPolynomial.eval₂Hom Polynomial.C (fun i : Fin 2 => if i = 0 then Polynomial.X else 1)
+
+private theorem binaryPencil_affine_charmatrix {n : ℕ} (P : Pencil (Fin n) (Fin n) 𝕜)
+    (h0 : P 0 = 1) : (binaryPencil P).map affineBinary = (-P 1).charmatrix := by
+  ext1 i j
+  by_cases h : i = j
+  · subst j
+    simp [binaryPencil, h0, affineBinary, Matrix.charmatrix_apply_eq, smul_eq_mul]
+  · simp [binaryPencil, h0, affineBinary, Matrix.one_apply_ne h, h, smul_eq_mul]
+
+private theorem binary_det_ne_zero {n : ℕ} (P : Pencil (Fin n) (Fin n) 𝕜) (h0 : P 0 = 1) :
+    (binaryPencil P).det ≠ 0 := by
+  intro h
+  have hmap := congrArg (affineBinary (𝕜 := 𝕜)) h
+  rw [RingHom.map_det, RingHom.mapMatrix_apply, binaryPencil_affine_charmatrix P h0, map_zero] at hmap
+  exact (Matrix.charpoly_monic (-P 1)).ne_zero hmap
+
+private theorem homogeneous_eq_constant_mul_of_dvd {A B : BinaryPolynomial 𝕜} {d : ℕ}
+    (hA : A ≠ 0) (hB : B ≠ 0) (hAd : A.IsHomogeneous d) (hBd : B.IsHomogeneous d)
+    (hd : A ∣ B) : ∃ c : 𝕜, B = MvPolynomial.C c * A := by
+  obtain ⟨V, hV⟩ := hd
+  have hV0 : V ≠ 0 := fun h => hB (by rw [hV, h, mul_zero])
+  have hDegree : B.totalDegree = A.totalDegree + V.totalDegree := by
+    rw [hV, MvPolynomial.totalDegree_mul_of_isDomain hA hV0]
+  rw [hAd.totalDegree hA, hBd.totalDegree hB] at hDegree
+  have hv : V.totalDegree = 0 := by omega
+  refine ⟨V.coeff 0, hV.trans ?_⟩
+  rw [mul_comm]
+  exact congrArg (fun f => f * A) (MvPolynomial.totalDegree_eq_zero_iff_eq_C.mp hv)
+
+private theorem dvd_adjugate_of_all_minors {R : Type*} [CommRing R] {n : ℕ}
+    (A : Matrix (Fin (n+1)) (Fin (n+1)) R) (p : R)
+    (h : ∀ i j : Fin n → Fin (n+1), p ∣ (A.submatrix i j).det) :
+    ∀ i j, p ∣ A.adjugate i j := by
+  intro i j
+  rw [Matrix.adjugate_fin_succ_eq_det_submatrix]
+  exact dvd_mul_of_dvd_right (h j.succAbove i.succAbove) _
+
+private theorem normalize_monic_power {p : Polynomial 𝕜} {c : 𝕜} {b a n : ℕ}
+    (hp : p ≠ 0) (hb : 0 < b) (hn : n = a*b) (T : Matrix (Fin n) (Fin n) 𝕜)
+    (he : T.charpoly = Polynomial.C c * p^b) :
+    ∃ q : Polynomial 𝕜, q.Monic ∧ q.natDegree = a ∧ T.charpoly = q^b ∧ q = Polynomial.C p.leadingCoeff⁻¹ * p := by
+  let l := p.leadingCoeff
+  have hl : l ≠ 0 := Polynomial.leadingCoeff_ne_zero.mpr hp
+  have hc : c ≠ 0 := fun h => (Matrix.charpoly_monic T).ne_zero (by simp [he, h])
+  have hd := congrArg Polynomial.natDegree he
+  rw [Matrix.charpoly_natDegree_eq_dim, Fintype.card_fin, Polynomial.natDegree_C_mul hc,
+    Polynomial.natDegree_pow] at hd
+  have hdeg : p.natDegree = a := by
+    apply Nat.eq_of_mul_eq_mul_right hb
+    simpa [Nat.mul_comm, hn] using hd.symm
+  have hlead := congrArg Polynomial.leadingCoeff he
+  rw [(Matrix.charpoly_monic T).leadingCoeff, Polynomial.leadingCoeff_mul, Polynomial.leadingCoeff_C,
+    Polynomial.leadingCoeff_pow] at hlead
+  let q := Polynomial.C l⁻¹ * p
+  have hq : q.Monic := by
+    change q.leadingCoeff = 1
+    simp [q, l, hl]
+  refine ⟨q, hq, (Polynomial.natDegree_C_mul (inv_ne_zero hl)).trans hdeg, ?_, rfl⟩
+  have hsc : l⁻¹ ^ b = c := by
+    apply mul_right_cancel₀ (pow_ne_zero b hl)
+    rw [← mul_pow, inv_mul_cancel₀ hl, one_pow]
+    exact hlead
+  rw [he, show q = Polynomial.C l⁻¹ * p from rfl, mul_pow, ← Polynomial.C_pow, hsc]
+
+private theorem annihilation_of_characteristic_matrix_factor {n : ℕ}
+    (T : Matrix (Fin n) (Fin n) 𝕜) (p : Polynomial 𝕜)
+    (B : Matrix (Fin n) (Fin n) (Polynomial 𝕜))
+    (h : p • (1 : Matrix (Fin n) (Fin n) (Polynomial 𝕜)) = B * T.charmatrix) :
+    Polynomial.aeval T p = 0 := by
+  apply_fun matPolyEquiv at h
+  simp only [map_mul, Matrix.matPolyEquiv_charmatrix] at h
+  apply_fun fun q => Polynomial.eval T q at h
+  rw [Polynomial.eval_mul_X_sub_C, matPolyEquiv_smul_one, Polynomial.eval_map] at h
+  exact h
+
+/-- On the normalized regular chart the exact minor powers produce a monic annihilating
+polynomial of degree `a` whose `b`-th power is the characteristic polynomial. -/
+theorem regular_divisor_monic_annihilator {a b : ℕ} (ha : 0 < a) (hb : 1 < b)
+    (P : Pencil (Fin (a*b)) (Fin (a*b)) 𝕜) (h0 : P 0 = 1) (hP : HasBinaryDivisor a b P) :
+    ∃ q : Polynomial 𝕜, q.Monic ∧ q.natDegree = a ∧ (-P 1).charpoly = q^b ∧
+      Polynomial.aeval (-P 1) q = 0 := by
+  classical
+  obtain ⟨Q, hQ, hQh, hminor⟩ := hP
+  have hab : b ≤ a*b := Nat.le_mul_of_pos_left b ha
+  let T := -P 1
+  let C₀ := binaryPencil P
+  have hsq : a*b-b+b = a*b := Nat.sub_add_cancel hab
+  let eb := finCongr hsq
+  have hdet : Q^b ∣ C₀.det := by
+    simpa only [Matrix.det_submatrix_equiv_self] using hminor b (by omega) le_rfl eb eb
+  have hQpow : (Q ^ b).IsHomogeneous (a*b) := by simpa [Nat.mul_comm] using hQh.pow b
+  obtain ⟨c, hcharBinary⟩ := homogeneous_eq_constant_mul_of_dvd (pow_ne_zero _ hQ)
+    (binary_det_ne_zero P h0) hQpow (homogeneous_binaryPencil_det P) hdet
+  let p := affineBinary Q
+  have hchar : T.charpoly = Polynomial.C c * p^b := by
+    have H := congrArg (affineBinary (𝕜 := 𝕜)) hcharBinary
+    change affineBinary C₀.det = _ at H
+    rw [RingHom.map_det, RingHom.mapMatrix_apply, binaryPencil_affine_charmatrix P h0,
+      map_mul, map_pow] at H
+    simpa [affineBinary, p, T, Matrix.charpoly] using H
+  have hp : p ≠ 0 := fun h => (Matrix.charpoly_monic T).ne_zero (by simp [hchar, h, ne_of_gt (lt_trans Nat.zero_lt_one hb)])
+  have hdivMin (i j : Fin (a*b-1) → Fin (a*b)) :
+      p^(b-1) ∣ (T.charmatrix.submatrix i j).det := by
+    have hSize : a*b-b+(b-1) = a*b-1 := by omega
+    let e := finCongr hSize
+    have H := hminor (b-1) (by omega) (by omega) (i ∘ e) (j ∘ e)
+    change Q^(b-1) ∣ (((binaryPencil P).submatrix i j).submatrix e e).det at H
+    rw [Matrix.det_submatrix_equiv_self] at H
+    have H' := map_dvd (affineBinary (𝕜 := 𝕜)) H
+    rw [map_pow, RingHom.map_det, RingHom.mapMatrix_apply, ← Matrix.submatrix_map,
+      binaryPencil_affine_charmatrix P h0] at H'
+    exact H'
+  have hadj : ∀ i j, p^(b-1) ∣ T.charmatrix.adjugate i j := by
+    have hPositive : 0 < a*b := Nat.mul_pos ha (by omega)
+    let n := a*b-1
+    have he : a*b = n+1 := by omega
+    let e := finCongr he
+    let A := T.charmatrix.submatrix e.symm e.symm
+    have hm (i j : Fin n → Fin (n+1)) : p^(b-1) ∣ (A.submatrix i j).det :=
+      hdivMin (e.symm ∘ i) (e.symm ∘ j)
+    have hs := dvd_adjugate_of_all_minors A (p^(b-1)) hm
+    intro i j
+    have H := hs (e i) (e j)
+    change p^(b-1) ∣ (T.charmatrix.submatrix e.symm e.symm).adjugate (e i) (e j) at H
+    rwa [Matrix.adjugate_submatrix_equiv_self e.symm, Matrix.submatrix_apply,
+      e.symm_apply_apply, e.symm_apply_apply] at H
+  choose f hf using hadj
+  let B : Matrix (Fin (a*b)) (Fin (a*b)) (Polynomial 𝕜) := Matrix.of f
+  have hB : T.charmatrix.adjugate = p^(b-1) • B := by
+    ext1 i j
+    exact hf i j
+  have hfactor : (Polynomial.C c * p) • (1 : Matrix (Fin (a*b)) (Fin (a*b)) (Polynomial 𝕜)) = B * T.charmatrix := by
+    have hpower : p^b = p^(b-1) * p := by
+      conv_lhs => rw [show b = (b-1)+1 by omega]
+      exact pow_succ p (b-1)
+    have hside : T.charpoly = p^(b-1) * (Polynomial.C c * p) := by
+      rw [hchar, hpower]
+      ring
+    have H := Matrix.adjugate_mul T.charmatrix
+    rw [hB, Matrix.smul_mul, ← Matrix.charpoly, hside, ← smul_smul] at H
+    ext1 i j
+    have H' := congrArg (fun M : Matrix (Fin (a*b)) (Fin (a*b)) (Polynomial 𝕜) => M i j) H
+    exact (mul_left_cancel₀ (pow_ne_zero _ hp) H').symm
+  have hvan := annihilation_of_characteristic_matrix_factor T (Polynomial.C c * p) B hfactor
+  have hpvan : Polynomial.aeval T p = 0 := by
+    have hc : c ≠ 0 := fun h => (Matrix.charpoly_monic T).ne_zero (by simp [hchar, h])
+    rw [map_mul, Polynomial.aeval_C, ← Algebra.smul_def] at hvan
+    exact (smul_eq_zero.mp hvan).resolve_left hc
+  obtain ⟨q, hqm, hqd, hqt, hq⟩ := normalize_monic_power hp (by omega) rfl T hchar
+  refine ⟨q, hqm, hqd, hqt, ?_⟩
+  change Polynomial.aeval T q = 0
+  rw [hq, map_mul, hpvan, mul_zero]
+
+end RegularAdjugate
+
+end TriangleTensorNetwork
+
+end
+
+section
+
+namespace TriangleTensorNetwork
+
+open Matrix MvPolynomial
+
+section RegularNormalization
+
+variable {𝕜 : Type*} [Field 𝕜]
+
+private theorem mixBinary_mul_apply (A B : Matrix (Fin 2) (Fin 2) 𝕜) (q : BinaryPolynomial 𝕜) :
+    mixBinary A (mixBinary B q) = mixBinary (A * B) q := by
+  have h : (mixBinary A).comp (mixBinary B) = mixBinary (A * B) := by
+    apply MvPolynomial.algHom_ext
+    intro t
+    simp only [AlgHom.comp_apply, mixBinary, bind₁_X_right, bind₁_C_right, map_add, map_mul,
+      Fin.sum_univ_two, Matrix.mul_apply]
+    ring_nf
+  exact DFunLike.congr_fun h q
+
+private theorem mixBinary_one_apply (q : BinaryPolynomial 𝕜) :
+    mixBinary (1 : Matrix (Fin 2) (Fin 2) 𝕜) q = q := by
+  have h : mixBinary (1 : Matrix (Fin 2) (Fin 2) 𝕜) = AlgHom.id 𝕜 (BinaryPolynomial 𝕜) := by
+    apply MvPolynomial.algHom_ext
+    intro i
+    fin_cases i <;> simp [mixBinary, Matrix.one_apply]
+  exact DFunLike.congr_fun h q
+
+private theorem mixBinary_preserves_homogeneous (M : Matrix (Fin 2) (Fin 2) 𝕜) {a : ℕ}
+    {q : BinaryPolynomial 𝕜} (h : q.IsHomogeneous a) : (mixBinary M q).IsHomogeneous a := by
+  let f (i : Fin 2) : BinaryPolynomial 𝕜 := ∑ j, C (M j i) * X j
+  have hf (i : Fin 2) : (f i).IsHomogeneous 1 := by
+    apply IsHomogeneous.sum
+    intro j _
+    exact isHomogeneous_C_mul_X _ _
+  change (bind₁ f q).IsHomogeneous a
+  rw [q.as_sum, map_sum]
+  apply IsHomogeneous.sum
+  intro m hm
+  rw [bind₁_monomial]
+  have hg : (∏ i ∈ m.support, f i ^ m i).IsHomogeneous (∑ i ∈ m.support, m i) := by
+    exact IsHomogeneous.prod m.support (fun i => f i ^ m i) (fun i => m i)
+      (fun i _ => by simpa using (hf i).pow (m i))
+  have ha : m.degree = a := by rw [Finsupp.degree_eq_weight_one]; exact h (mem_support_iff.mp hm)
+  simpa only [← Finsupp.degree_apply, ha] using hg.C_mul (coeff m q)
+
+/-- Invertible changes of binary coordinates preserve the whole simultaneous divisor test. -/
+theorem mixSlices_hasBinaryDivisor {u v : Type*} {a b : ℕ} (M : (Matrix (Fin 2) (Fin 2) 𝕜)ˣ)
+    {P : Pencil u v 𝕜} (hP : HasBinaryDivisor a b P) : HasBinaryDivisor a b (mixSlices M.val P) := by
+  obtain ⟨q, hq, hqm, hd⟩ := hP
+  refine ⟨mixBinary M.val q, ?_, mixBinary_preserves_homogeneous M.val hqm, mixSlices_pencilDivisor M.val hd⟩
+  intro hz
+  have H := congrArg (mixBinary M.inv) hz
+  rw [mixBinary_mul_apply, M.inv_val, mixBinary_one_apply, map_zero] at H
+  exact hq H
+
+theorem exists_slice_basis_first_row (l : Fin 2 → 𝕜) (hl : l ≠ 0) :
+    ∃ M : (Matrix (Fin 2) (Fin 2) 𝕜)ˣ, ∀ i, M.val 0 i = l i := by
+  classical
+  by_cases h : l 0 = 0
+  · have h₁ : l 1 ≠ 0 := by
+      intro hh
+      apply hl
+      funext i
+      fin_cases i <;> simp [h, hh]
+    let A : Matrix (Fin 2) (Fin 2) 𝕜 := !![0,l 1; -(l 1)⁻¹,0]
+    have hA : A.det = 1 := by rw [Matrix.det_fin_two]; simp [A, h₁]
+    obtain ⟨M, hM⟩ := (Matrix.isUnit_iff_isUnit_det A).mpr (by simp [hA])
+    refine ⟨M, fun i => ?_⟩
+    rw [hM]
+    fin_cases i <;> simp [A, h]
+  · let A : Matrix (Fin 2) (Fin 2) 𝕜 := !![l 0,l 1;0,(l 0)⁻¹]
+    have hA : A.det = 1 := by rw [Matrix.det_fin_two]; simp [A, h]
+    obtain ⟨M, hM⟩ := (Matrix.isUnit_iff_isUnit_det A).mpr (by simp [hA])
+    refine ⟨M, fun i => ?_⟩
+    rw [hM]
+    fin_cases i <;> simp [A]
+
+theorem eval_binaryPencil_as_matrix {u v : Type*} (P : Pencil u v 𝕜) (l : Fin 2 → 𝕜) :
+    (binaryPencil P).map (MvPolynomial.eval l) = evaluatePencil l P := by
+  ext1 i j
+  simp [binaryPencil, evaluatePencil, smul_eq_mul]
+
+/-- Every regular square pencil may be put in a first-slice-identity chart while preserving
+the binary minor witness and network membership. -/
+theorem exists_regular_identity_chart [Infinite 𝕜] {a b n : ℕ} (hn : 0 < n)
+    (P : Pencil (Fin n) (Fin n) 𝕜) (hdet : (binaryPencil P).det ≠ 0) (hdiv : HasBinaryDivisor a b P) :
+    ∃ P' : Pencil (Fin n) (Fin n) 𝕜,
+      P' 0 = 1 ∧ HasBinaryDivisor a b P' ∧ (P' ∈ network a b ↔ P ∈ network a b) := by
+  classical
+  obtain ⟨l, hl⟩ : ∃ l : Fin 2 → 𝕜, (evaluatePencil l P).det ≠ 0 := by
+    by_contra! H
+    apply hdet
+    apply MvPolynomial.funext
+    intro l
+    rw [map_zero, RingHom.map_det, RingHom.mapMatrix_apply, eval_binaryPencil_as_matrix P l, H]
+  have hl₀ : l ≠ 0 := by
+    intro h
+    have : Nonempty (Fin n) := ⟨⟨0, hn⟩⟩
+    apply hl
+    simp [h, evaluatePencil]
+  obtain ⟨M, hM⟩ := exists_slice_basis_first_row l hl₀
+  let S := mixSlices M.val P
+  have hS : S 0 = evaluatePencil l P := by
+    change (∑ i, M.val 0 i • P i) = _
+    simp [hM, Fin.sum_univ_two, evaluatePencil]
+  have hu : IsUnit (S 0).det := isUnit_iff_ne_zero.mpr (by rw [hS]; exact hl)
+  let P' := sandwich (S 0)⁻¹ (1 : Matrix (Fin n) (Fin n) 𝕜) S
+  have hP' : P' 0 = 1 := by
+    change (S 0)⁻¹ * S 0 * 1 = 1
+    rw [mul_one, Matrix.nonsing_inv_mul _ hu]
+  have he : sandwich (S 0) (1 : Matrix (Fin n) (Fin n) 𝕜) P' = S := by
+    funext i
+    change S 0 * ((S 0)⁻¹ * S i * 1) * 1 = S i
+    simp only [mul_one, ← mul_assoc, Matrix.mul_nonsing_inv _ hu, one_mul]
+  refine ⟨P', hP', sandwich_hasBinaryDivisor _ _ (mixSlices_hasBinaryDivisor M hdiv), ⟨?_, ?_⟩⟩
+  · intro h
+    apply (mixSlices_unit_iff M).mp
+    change S ∈ network a b
+    rw [← he]
+    exact sandwich_mem_network _ _ h
+  · intro h
+    exact sandwich_mem_network _ _ (mixSlices_mem_network M.val h)
+
+end RegularNormalization
+
+end TriangleTensorNetwork
+
+end
+
+section
+
+namespace TriangleTensorNetwork
+
+open Matrix MvPolynomial
+
+section MaximalMinorChart
+
+variable {𝕜 : Type*} [Field 𝕜]
+variable {u v : Type*} [Fintype u] [Fintype v]
+
+/-- Choose a nonzero projective coordinate of maximal evaluation rank. -/
+theorem exists_maximal_pencilEvaluation (P : Pencil u v 𝕜) :
+    ∃ l : Fin 2 → 𝕜, l ≠ 0 ∧ ∀ z : Fin 2 → 𝕜, (evaluatePencil z P).rank ≤ (evaluatePencil l P).rank := by
+  classical
+  let pr (r : ℕ) := ∃ l : Fin 2 → 𝕜, (evaluatePencil l P).rank = r
+  let top := Nat.findGreatest pr (Fintype.card u)
+  have htop : pr top := Nat.findGreatest_spec (Matrix.rank_le_card_height (evaluatePencil (0 : Fin 2 → 𝕜) P))
+    (show pr (evaluatePencil (0 : Fin 2 → 𝕜) P).rank from ⟨0, rfl⟩)
+  have hmax (z : Fin 2 → 𝕜) : (evaluatePencil z P).rank ≤ top :=
+    Nat.le_findGreatest (Matrix.rank_le_card_height _) (show pr (evaluatePencil z P).rank from ⟨z, rfl⟩)
+  obtain ⟨l, hl⟩ := htop
+  by_cases h : l = 0
+  · have htop0 : top = 0 := by simpa [h, evaluatePencil] using hl.symm
+    let p : Fin 2 → 𝕜 := Pi.single 0 1
+    have hp : p ≠ 0 := by
+      intro hx
+      have he := congrFun hx 0
+      simp [p] at he
+    refine ⟨p, hp, fun z => ?_⟩
+    have hz := hmax z
+    rw [htop0] at hz
+    exact hz.trans (Nat.zero_le _)
+  · exact ⟨l, h, fun z => by rw [hl]; exact hmax z⟩
+
+omit [Fintype u] [Fintype v] in
+private theorem evaluatePencil_mixSlices (P : Pencil u v 𝕜) (M : Matrix (Fin 2) (Fin 2) 𝕜) (l : Fin 2 → 𝕜) :
+    evaluatePencil l (mixSlices M P) = evaluatePencil (fun i => ∑ j, l j * M j i) P := by
+  simp only [evaluatePencil, mixSlices, Fin.sum_univ_two, smul_add, add_smul, smul_smul]
+  abel
+
+/-- Moving a point of maximal rank to the first slice makes every oversized minor
+vanish identically on the binary pencil. -/
+theorem exists_maximal_first_slice_chart [Infinite 𝕜] (P : Pencil u v 𝕜) :
+    ∃ M : (Matrix (Fin 2) (Fin 2) 𝕜)ˣ,
+      let S := mixSlices M.val P
+      ∀ r : ℕ, (S 0).rank < r →
+        ∀ (i : Fin r → u) (j : Fin r → v), ((binaryPencil S).submatrix i j).det = 0 := by
+  classical
+  obtain ⟨l, hl, hmax⟩ := exists_maximal_pencilEvaluation P
+  obtain ⟨M, hM⟩ := exists_slice_basis_first_row l hl
+  let S := mixSlices M.val P
+  have hS : S 0 = evaluatePencil l P := by
+    change (∑ k, M.val 0 k • P k) = _
+    simp [hM, Fin.sum_univ_two, evaluatePencil]
+  refine ⟨M, fun r hr i j => ?_⟩
+  change ((binaryPencil S).submatrix i j).det = 0
+  apply MvPolynomial.funext
+  intro x
+  change (S 0).rank < r at hr
+  rw [hS] at hr
+  rw [map_zero, RingHom.map_det, RingHom.mapMatrix_apply, ← Matrix.submatrix_map,
+    eval_binaryPencil_as_matrix, evaluatePencil_mixSlices]
+  exact det_submatrix_eq_zero_of_rank_lt _ ((hmax _).trans_lt hr) i j
+
+end MaximalMinorChart
+
+section FirstSliceNormalization
+
+variable {𝕜 : Type*} [Field 𝕜]
+
+/-- Dehomogenization at the chart in which the first slice is the constant term. -/
+noncomputable def firstSliceAffine : BinaryPolynomial 𝕜 →+* Polynomial 𝕜 :=
+  MvPolynomial.eval₂Hom Polynomial.C (fun i : Fin 2 => if i = 0 then 1 else Polynomial.X)
+
+private theorem binaryPencil_map_sandwich {u v i j : Type*} [Fintype u] [Fintype v]
+    (P : Pencil u v 𝕜) (L : Matrix i u 𝕜) (R : Matrix v j 𝕜) :
+    binaryPencil (sandwich L R P) = L.map C * binaryPencil P * R.map C := by
+  unfold binaryPencil
+  simp only [Matrix.mul_add, Matrix.add_mul, Matrix.mul_smul, Matrix.smul_mul, ← Matrix.map_mul, sandwich]
+
+private theorem inverse_sandwich_units {n : ℕ} (L R : (Matrix (Fin n) (Fin n) 𝕜)ˣ)
+    (P : Pencil (Fin n) (Fin n) 𝕜) : sandwich L.inv R.inv (sandwich L.val R.val P) = P := by
+  funext s
+  change L.inv * (L.val * P s * R.val) * R.inv = P s
+  calc
+    _ = (L.inv * L.val) * P s * (R.val * R.inv) := by simp only [mul_assoc]
+    _ = P s := by rw [L.inv_val, R.val_inv, one_mul, mul_one]
+
+/-- A square pencil has a maximal-rank constant chart `diag(Iᵣ,0)`. Every oversized
+affine minor is then identically zero, and the chart preserves network membership. -/
+theorem exists_firstSlice_normalized_maximal_chart [Infinite 𝕜] {a b n : ℕ}
+    (P : Pencil (Fin n) (Fin n) 𝕜) :
+    ∃ r ≤ n, ∃ Q : Pencil (Fin r ⊕ Fin (n-r)) (Fin r ⊕ Fin (n-r)) 𝕜,
+      Q 0 = fromBlocks 1 0 0 0 ∧
+      (Q ∈ network a b ↔ P ∈ network a b) ∧
+      (HasBinaryDivisor a b P → HasBinaryDivisor a b Q) ∧
+      ∀ (i j : Fin (r+1) → Fin r ⊕ Fin (n-r)),
+        (((binaryPencil Q).map (firstSliceAffine (𝕜 := 𝕜))).submatrix i j).det = 0 := by
+  classical
+  obtain ⟨M, hM⟩ := exists_maximal_first_slice_chart P
+  let S := mixSlices M.val P
+  let r := (S 0).rank
+  have hr : r ≤ n := by simpa [r] using Matrix.rank_le_card_height (S 0)
+  have hz (i j : Fin (r+1) → Fin n) : ((binaryPencil S).submatrix i j).det = 0 :=
+    hM (r+1) (Nat.lt_succ_self r) i j
+  obtain ⟨L, R, e₀, hL, hR, he⟩ := Matrix.exists_rank_normal_form (S 0)
+  obtain ⟨l, rfl⟩ := hL
+  obtain ⟨v, rfl⟩ := hR
+  let e : Fin n ≃ Fin r ⊕ Fin (n-r) := e₀.trans
+    ((Equiv.refl _).sumCongr (finCongr (by rw [Fintype.card_fin])))
+  let T := sandwich l.val v.val S
+  let Q : Pencil (Fin r ⊕ Fin (n-r)) (Fin r ⊕ Fin (n-r)) 𝕜 := fun s => (T s).submatrix e.symm e.symm
+  have hQ0 : Q 0 = fromBlocks 1 0 0 0 := by
+    change (l.val * S 0 * v.val).submatrix e.symm e.symm = _
+    rw [he]
+    ext i j
+    rcases i with i|i <;> rcases j with j|j <;> simp [e, Matrix.submatrix, Matrix.fromBlocks]
+  have hT : (fun s => (Q s).submatrix e e) = T := by
+    funext s
+    ext i j
+    simp [Q, Matrix.submatrix]
+  have hSback := inverse_sandwich_units l v S
+  have hn : Q ∈ network a b ↔ P ∈ network a b := by
+    constructor
+    · intro h
+      have H := submatrix_mem_network e e h
+      rw [hT] at H
+      apply (mixSlices_unit_iff M).mp
+      change S ∈ network a b
+      rw [← hSback]
+      exact sandwich_mem_network _ _ H
+    · intro h
+      exact submatrix_mem_network e.symm e.symm (sandwich_mem_network l.val v.val (mixSlices_mem_network _ h))
+  have hdiv (h : HasBinaryDivisor a b P) : HasBinaryDivisor a b Q := by
+    obtain ⟨D, hD, hDh, hP⟩ := mixSlices_hasBinaryDivisor M h
+    exact ⟨D, hD, hDh, submatrix_pencilDivisor e.symm e.symm (sandwich_pencilDivisor l.val v.val hP)⟩
+  refine ⟨r, hr, Q, hQ0, hn, hdiv, fun i j => ?_⟩
+  have hbin (i j : Fin (r+1) → Fin n) : ((binaryPencil T).submatrix i j).det = 0 := by
+    change ((binaryPencil (sandwich l.val v.val S)).submatrix i j).det = 0
+    rw [binaryPencil_map_sandwich]
+    apply zero_dvd_iff.mp
+    exact minor_dvd_mul_right 0 _ (v.val.map C)
+      (minor_dvd_mul_left 0 (binaryPencil S) (l.val.map C) (fun i j => zero_dvd_iff.mpr (hz i j))) i j
+  have hsub : (binaryPencil Q).submatrix i j = (binaryPencil T).submatrix (e.symm ∘ i) (e.symm ∘ j) := by
+    ext1 x y
+    rfl
+  have H := congrArg (firstSliceAffine (𝕜 := 𝕜)) (hbin (e.symm ∘ i) (e.symm ∘ j))
+  rw [RingHom.map_det, RingHom.mapMatrix_apply, ← hsub, ← Matrix.submatrix_map, map_zero] at H
+  exact H
+
+end FirstSliceNormalization
+
+end TriangleTensorNetwork
+
+end
+
+section
+
+namespace TriangleTensorNetwork
+
+section ColoredJordanCurve
+
+open Matrix
+open scoped Polynomial
+
+variable {𝕜 : Type*} [Field 𝕜]
+
+/-- A Jordan shift with a freely specified diagonal on one chain. -/
+def chainMatrix {R : Type*} [Zero R] [One R] {n : ℕ} (d : Fin n → R) :
+    Matrix (Fin n) (Fin n) R :=
+  Matrix.of fun i j => if i = j then d i else if i.val = j.val + 1 then 1 else 0
+
+private theorem map_chainMatrix {R S : Type*} [CommSemiring R] [CommSemiring S]
+    (g : R →+* S) {n : ℕ} (d : Fin n → R) :
+    (chainMatrix d).map g = chainMatrix (g ∘ d) := by
+  ext i j
+  by_cases hij : i = j <;> by_cases hs : i.val = j.val + 1 <;>
+    simp [chainMatrix, Matrix.map_apply, hij, hs]
+
+theorem chainMatrix_charpoly {n : ℕ} (d : Fin n → 𝕜) :
+    (chainMatrix d).charpoly = ∏ i, (Polynomial.X - Polynomial.C (d i)) := by
+  have hT : (chainMatrix d)ᵀ.IsUpperTriangular := by
+    intro i j h
+    have hij : j ≠ i := by exact ne_of_lt h
+    have hs : j.val ≠ i.val + 1 := by have hn : j.val < i.val := h; omega
+    simp [chainMatrix, hij, hs]
+  rw [← Matrix.charpoly_transpose, Matrix.charpoly_of_isUpperTriangular _ hT]
+  simp [chainMatrix]
+
+private theorem chainMatrix_similar_diagonal {n : ℕ} (d : Fin n → 𝕜)
+    (hd : Function.Injective d) :
+    ∃ L R : Matrix (Fin n) (Fin n) 𝕜, L * R = 1 ∧ L * diagonal d * R = chainMatrix d := by
+  apply similarity_of_distinct_charpoly_roots _ d hd
+  intro j
+  rw [chainMatrix_charpoly, Polynomial.isRoot_prod]
+  exact ⟨j, Finset.mem_univ _, by simp [Polynomial.IsRoot]⟩
+
+/-- The critical pencil with first slice the identity and a specified second slice. -/
+def identityFirstPencil {R n : Type*} [Zero R] [One R] [DecidableEq n]
+    (T : Matrix n n R) : Pencil n n R := fun s => if s = 0 then 1 else T
+
+private theorem map_identityFirstPencil {R S n : Type*} [CommSemiring R] [CommSemiring S]
+    [DecidableEq n] (g : R →+* S) (T : Matrix n n R) :
+    (fun s => (identityFirstPencil T s).map g) = identityFirstPencil (T.map g) := by
+  funext s
+  by_cases hs : s = 0
+  · simp [identityFirstPencil, hs, Matrix.map_one _ (map_zero _) (map_one _)]
+  · simp [identityFirstPencil, hs]
+
+private theorem sandwich_mem_exactNetwork {u u' v v' : Type*}
+    [Fintype u] [Fintype u'] [Fintype v] [Fintype v']
+    {a b : ℕ} (U : Matrix u' u 𝕜) (V : Matrix v v' 𝕜)
+    {P : Pencil u v 𝕜} (hP : P ∈ exactNetwork a b) : sandwich U V P ∈ exactNetwork a b := by
+  obtain ⟨L, R, K, rfl⟩ := hP
+  refine ⟨U * L, R * V, K, ?_⟩
+  funext s
+  simp [sandwich, contract, Matrix.mul_assoc]
+
+private theorem exactNetwork_of_repeated_diagonal {a b : ℕ} {n : Type*} [Fintype n]
+    [DecidableEq n] (e : n ≃ Fin a × Fin b) (d : Fin a → 𝕜) :
+    identityFirstPencil (diagonal fun i => d (e i).1) ∈ exactNetwork a b := by
+  classical
+  let Q : Pencil (Fin a × Fin b) (Fin a × Fin b) 𝕜 :=
+    identityFirstPencil (repeatedBlock (diagonal d))
+  have hQ : Q ∈ exactNetwork a b := by
+    refine ⟨1, 1, identityFirstPencil (diagonal d), ?_⟩
+    funext s
+    by_cases hs : s = 0 <;> simp [contract, Q, identityFirstPencil, hs]
+  have H := sandwich_mem_exactNetwork (selectionMatrix e) (selectionMatrix e)ᵀ hQ
+  rw [selection_sandwich] at H
+  convert H using 1
+  funext s
+  by_cases hs : s = 0
+  · simp [Q, identityFirstPencil, hs, Matrix.submatrix_one_equiv e]
+  · simp only [Q, identityFirstPencil, hs, if_false]
+    ext i j
+    by_cases hij : i = j
+    · subst j; simp [repeatedBlock]
+    · rw [Matrix.diagonal_apply_ne _ hij]
+      have heq : e i ≠ e j := fun h => hij (e.injective h)
+      by_cases hb' : (e i).2 = (e j).2
+      · have ha' : (e i).1 ≠ (e j).1 := fun hh => heq (Prod.ext hh hb')
+        simp [repeatedBlock, hb', Matrix.diagonal_apply_ne _ ha']
+      · simp [repeatedBlock, hb']
+
+/-- An arbitrary block Jordan pencil belongs to the critical triangle variety if
+each of the `a` colors occurs `b` times, the color determines the eigenvalue,
+and two positions in the same chain have different colors. -/
+theorem coloredJordanPencil_mem_network [CharZero 𝕜] {a b k : ℕ}
+    (sz : Fin k → ℕ) (eigenBlock : Fin k → 𝕜) (eigenColor : Fin a → 𝕜)
+    (e : (Σ j : Fin k, Fin (sz j)) ≃ Fin a × Fin b)
+    (heig : ∀ j i, eigenColor (e ⟨j,i⟩).1 = eigenBlock j)
+    (hInjective : ∀ j : Fin k, Function.Injective fun i : Fin (sz j) => (e ⟨j,i⟩).1) :
+    identityFirstPencil (blockDiagonal' fun j => chainMatrix (fun _ : Fin (sz j) => eigenBlock j)) ∈
+      network a b := by
+  classical
+  let n := Σ j : Fin k, Fin (sz j)
+  let d (t : 𝕜) (c : Fin a) := eigenColor c + t * (c.val : 𝕜)
+  let δ (j : Fin k) (i : Fin (sz j)) : Polynomial 𝕜 :=
+    Polynomial.C (eigenBlock j) + Polynomial.X * Polynomial.C (((e ⟨j,i⟩).1).val : 𝕜)
+  let J (t : 𝕜) : Matrix n n 𝕜 :=
+    blockDiagonal' fun j => chainMatrix (fun i : Fin (sz j) => d t (e ⟨j,i⟩).1)
+  let γ : Pencil n n (Polynomial 𝕜) := identityFirstPencil (blockDiagonal' fun j => chainMatrix (δ j))
+  have hγ (t : 𝕜) : (fun s => (γ s).map (Polynomial.evalRingHom t)) = identityFirstPencil (J t) := by
+    change (fun s => (identityFirstPencil (blockDiagonal' fun j => chainMatrix (δ j)) s).map
+        (Polynomial.evalRingHom t)) = _
+    rw [map_identityFirstPencil, Matrix.blockDiagonal'_map _ _ (map_zero _)]
+    simp only [map_chainMatrix]
+    congr 2
+    funext j i l
+    simp [δ, d, heig, chainMatrix]
+  have hzero : J 0 = blockDiagonal' (fun j => chainMatrix (fun _ : Fin (sz j) => eigenBlock j)) := by
+    simp [J, d, heig]
+  have hExact (t : 𝕜) (ht : t ≠ 0) : identityFirstPencil (J t) ∈ exactNetwork a b := by
+    let w (j : Fin k) (i : Fin (sz j)) := d t (e ⟨j,i⟩).1
+    have hinj (j : Fin k) : Function.Injective (w j) := by
+      intro x y h
+      apply hInjective j
+      have H : t * (((e ⟨j,x⟩).1).val : 𝕜) = t * (((e ⟨j,y⟩).1).val : 𝕜) :=
+        add_left_cancel (a := eigenBlock j) (by simpa [w, d, heig] using h)
+      exact Fin.ext (Nat.cast_injective (mul_left_cancel₀ ht H))
+    choose L R hLR hD using fun j => chainMatrix_similar_diagonal (w j) (hinj j)
+    let U : Matrix n n 𝕜 := blockDiagonal' L
+    let V : Matrix n n 𝕜 := blockDiagonal' R
+    let D : Matrix n n 𝕜 := diagonal fun i => d t (e i).1
+    have hId : U * V = 1 := by
+      rw [show U = blockDiagonal' L from rfl, show V = blockDiagonal' R from rfl,
+        ← Matrix.blockDiagonal'_mul]
+      simp only [hLR]; exact Matrix.blockDiagonal'_one
+    have hBlock : blockDiagonal' (fun j => diagonal (w j)) = D := by
+      ext ⟨i,x⟩ ⟨j,y⟩ : 1
+      by_cases h : i = j
+      · subst j
+        rw [Matrix.blockDiagonal'_apply_eq]
+        by_cases hc : x = y
+        · subst y; simp [D, w]
+        · have hs : (⟨i,x⟩ : n) ≠ ⟨i,y⟩ := fun h => hc (eq_of_heq (Sigma.mk.inj h).2)
+          simp [Matrix.diagonal_apply_ne _ hc, Matrix.diagonal_apply_ne _ hs, D]
+      · have hs : (⟨i,x⟩ : n) ≠ ⟨j,y⟩ := fun hh => h (congrArg Sigma.fst hh)
+        simp [Matrix.blockDiagonal'_apply_ne _ _ _ h, Matrix.diagonal_apply_ne _ hs, D]
+    have hDiag : U * D * V = J t := by
+      change blockDiagonal' L * D * blockDiagonal' R = _
+      rw [← hBlock, ← Matrix.blockDiagonal'_mul, ← Matrix.blockDiagonal'_mul]
+      simp [hD, J, w]
+    have hS : sandwich U V (identityFirstPencil D) = identityFirstPencil (J t) := by
+      funext s
+      by_cases hs : s = 0 <;> simp [sandwich, identityFirstPencil, hs, hId, hDiag]
+    rw [← hS]
+    exact sandwich_mem_exactNetwork U V (exactNetwork_of_repeated_diagonal e (d t))
+  let : Infinite 𝕜 := Infinite.of_injective (fun x : ℕ => (x : 𝕜)) Nat.cast_injective
+  have H := pencilCurve_mem_zariskiClosure γ Polynomial.X Polynomial.X_ne_zero
+    (exactNetwork a b) (fun t ht => by rw [hγ]; exact hExact t (by simpa using ht)) 0
+  rw [hγ, hzero] at H
+  exact H
+
+end ColoredJordanCurve
+
+end TriangleTensorNetwork
+
+namespace TriangleTensorNetwork
+
+section JordanColoring
+
+/-- Enumerate chain slots in consecutive intervals and take their residue modulo `k`.
+When each chain has length at most `k`, the color is injective on that chain. -/
+theorem exists_balanced_chain_coloring {J : Type*} [Fintype J] {k b : ℕ}
+    (sz : J → ℕ) (htot : ∑ j, sz j = b * k) (hcap : ∀ j, sz j ≤ k) :
+    ∃ e : (Σ j : J, Fin (sz j)) ≃ Fin k × Fin b,
+      ∀ j : J, Function.Injective fun i : Fin (sz j) => (e ⟨j,i⟩).1 := by
+  classical
+  let eJ := Fintype.equivFin J
+  let sz' (j : Fin (Fintype.card J)) := sz (eJ.symm j)
+  let eSigma : (Σ j : J, Fin (sz j)) ≃ Σ j : Fin (Fintype.card J), Fin (sz' j) :=
+    Equiv.sigmaCongr eJ (fun j => finCongr (congrArg sz (eJ.symm_apply_apply j).symm))
+  have hcard : ∑ j, sz' j = b * k := by
+    have hc := Fintype.card_congr eSigma
+    simpa only [Fintype.card_sigma, Fintype.card_fin, htot, eq_comm] using hc
+  let e := eSigma.trans (finSigmaFinEquiv.trans ((finCongr hcard).trans
+    ((@finProdFinEquiv b k).symm.trans (Equiv.prodComm _ _))))
+  refine ⟨e, ?_⟩
+  intro j x y h
+  let off := ∑ i : Fin (eJ j).val, sz' (Fin.castLE (eJ j).isLt.le i)
+  have hval (i : Fin (sz j)) : (e ⟨j,i⟩).1.val = (off + i.val) % k := by
+    change (finSigmaFinEquiv (eSigma ⟨j,i⟩)).val % k = _
+    rw [finSigmaFinEquiv_apply]
+    rfl
+  have hm : Nat.ModEq k (off + x.val) (off + y.val) := by
+    show (off + x.val) % k = (off + y.val) % k
+    rw [← hval, ← hval]
+    exact congrArg Fin.val h
+  have H := Nat.ModEq.add_left_cancel' off hm
+  apply Fin.ext
+  change x.val % k = y.val % k at H
+  rwa [Nat.mod_eq_of_lt (x.isLt.trans_le (hcap j)), Nat.mod_eq_of_lt (y.isLt.trans_le (hcap j))] at H
+
+/-- Simultaneously color all chains, grouping them by a label and using a fixed
+number `b` of copies of each color. -/
+theorem exists_grouped_balanced_chain_coloring
+    {J M : Type*} [Fintype J] [Fintype M] [DecidableEq M] {a b : ℕ}
+    (label : J → M) (sz : J → ℕ) (k : M → ℕ)
+    (htot : ∀ m, ∑ j : {j : J // label j = m}, sz j.1 = b * k m)
+    (hcap : ∀ j, sz j ≤ k (label j)) (hcard : ∑ m, k m = a) :
+    ∃ (e : (Σ j : J, Fin (sz j)) ≃ Fin a × Fin b) (colorLabel : Fin a → M),
+      (∀ j i, colorLabel (e ⟨j,i⟩).1 = label j) ∧
+      ∀ j : J, Function.Injective fun i : Fin (sz j) => (e ⟨j,i⟩).1 := by
+  classical
+  have fibers (m : M) := exists_balanced_chain_coloring
+    (fun j : {j : J // label j = m} => sz j.1) (htot m)
+    (fun j => by simpa only [j.prop] using hcap j.1)
+  choose fiber hfiber using fibers
+  let G : (Σ j : J, Fin (sz j)) ≃ Σ m : M, Σ j : {j : J // label j = m}, Fin (sz j.1) :=
+    { toFun := fun p => ⟨label p.1, ⟨⟨p.1,rfl⟩,p.2⟩⟩
+      invFun := fun p => ⟨p.2.1.1,p.2.2⟩
+      left_inv := fun _ => rfl
+      right_inv := by rintro ⟨m, ⟨⟨j,hj⟩,i⟩⟩; subst m; rfl }
+  let P : (Σ m : M, Fin (k m) × Fin b) ≃ (Σ m : M, Fin (k m)) × Fin b :=
+    { toFun := fun p => (⟨p.1,p.2.1⟩,p.2.2)
+      invFun := fun p => ⟨p.1.1,(p.1.2,p.2)⟩
+      left_inv := fun _ => rfl
+      right_inv := fun _ => rfl }
+  let C : (Σ m : M, Fin (k m)) ≃ Fin a := Fintype.equivFinOfCardEq (by simpa using hcard)
+  let E := G.trans ((Equiv.sigmaCongrRight fiber).trans (P.trans (Equiv.prodCongr C (Equiv.refl _))))
+  have hE (p : Σ j : J, Fin (sz j)) : (E p).1 =
+      C ⟨label p.1, (fiber (label p.1) ⟨⟨p.1,rfl⟩,p.2⟩).1⟩ := rfl
+  refine ⟨E, fun c => (C.symm c).1, ?_, ?_⟩
+  · intro j i
+    change (C.symm (E ⟨j,i⟩).1).1 = label j
+    rw [hE, C.symm_apply_apply]
+  · intro j x y h
+    change (E ⟨j,x⟩).1 = (E ⟨j,y⟩).1 at h
+    rw [hE, hE] at h
+    have hx := congrArg (fun p : Σ m : M, Fin (k m) => p.2.val) (C.injective h)
+    exact hfiber (label j) ⟨j,rfl⟩ (Fin.ext hx)
+
+end JordanColoring
+
+end TriangleTensorNetwork
+
+namespace TriangleTensorNetwork
+
+section JordanMultiplicity
+
+open Matrix Polynomial
+
+variable {𝕜 : Type*} [Field 𝕜]
+
+private theorem chain_shift_apply {n : ℕ} (i j : Fin n) :
+    chainMatrix (fun _ : Fin n => (0 : 𝕜)) i j = if i.val = j.val + 1 then 1 else 0 := by
+  by_cases h : i = j
+  · subst j
+    simp [chainMatrix]
+  · simp [chainMatrix, h]
+
+private theorem chain_shift_pow_apply {n : ℕ} (m : ℕ) (i j : Fin n) :
+    (chainMatrix (fun _ : Fin n => (0 : 𝕜)) ^ m) i j =
+      if i.val = j.val + m then 1 else 0 := by
+  induction m generalizing j with
+  | zero =>
+    simp [Fin.ext_iff, Matrix.one_apply]
+  | succ m ih =>
+    rw [pow_succ, Matrix.mul_apply]
+    simp only [chain_shift_apply, ih]
+    by_cases hj : j.val + 1 < n
+    · let k : Fin n := ⟨j.val + 1,hj⟩
+      rw [Finset.sum_eq_single k]
+      · have he : (j.val + 1) + m = j.val + (m + 1) := by omega
+        simp [k, he]
+      · intro l hl hne
+        have hq : l.val ≠ j.val + 1 := fun h => hne (Fin.ext h)
+        simp [hq]
+      · simp
+    · have hq (l : Fin n) : l.val ≠ j.val + 1 := by
+        have := l.isLt
+        omega
+      have hi : i.val ≠ j.val + (m + 1) := by
+        have := i.isLt
+        omega
+      simp [hq, hi]
+
+private theorem chainMatrix_eq_shift_add {n : ℕ} (z : 𝕜) :
+    chainMatrix (fun _ : Fin n => z) =
+      chainMatrix (fun _ : Fin n => (0 : 𝕜)) + algebraMap 𝕜 (Matrix (Fin n) (Fin n) 𝕜) z := by
+  ext i j
+  by_cases h : i = j
+  · subst j
+    simp [chainMatrix, Matrix.algebraMap_eq_diagonal]
+  · simp [chainMatrix, Matrix.algebraMap_eq_diagonal, h]
+
+/-- A polynomial annihilating one Jordan block vanishes at its eigenvalue
+to order at least the size of the block. -/
+theorem chainMatrix_le_rootMultiplicity {n : ℕ} (z : 𝕜) (q : 𝕜[X]) (hq : q ≠ 0)
+    (h : Polynomial.aeval (chainMatrix (fun _ : Fin n => z)) q = 0) :
+    n ≤ q.rootMultiplicity z := by
+  rw [Polynomial.le_rootMultiplicity_iff hq]
+  let N := chainMatrix (fun _ : Fin n => (0 : 𝕜))
+  let p := q.comp (X + C z)
+  have ha : Polynomial.aeval N p = 0 := by
+    rw [show p = q.comp (X + C z) from rfl, Polynomial.aeval_comp]
+    simpa only [map_add, aeval_X, aeval_C, N, ← chainMatrix_eq_shift_add] using h
+  have hc : (X : 𝕜[X]) ^ n ∣ p := by
+    rw [Polynomial.X_pow_dvd_iff]
+    intro l hl
+    let i : Fin n := ⟨l,hl⟩
+    let j : Fin n := ⟨0,by omega⟩
+    have H (f : 𝕜[X]) : (Polynomial.aeval N f) i j = f.coeff l := by
+      induction f using Polynomial.induction_on' with
+      | add f g hf hg =>
+        simp [map_add, coeff_add, hf, hg]
+      | monomial m r =>
+        rw [Polynomial.aeval_monomial, Matrix.algebraMap_eq_diagonal,
+          Matrix.diagonal_mul, chain_shift_pow_apply, Polynomial.coeff_monomial]
+        simp [i, j, eq_comm]
+    rw [← H p, ha, Matrix.zero_apply]
+  have hp := map_dvd (Polynomial.compRingHom (X - C z)) hc
+  simpa only [Polynomial.coe_compRingHom_apply, Polynomial.pow_comp, Polynomial.X_comp, p,
+    Polynomial.comp_assoc, Polynomial.add_comp, Polynomial.C_comp, sub_add_cancel,
+    Polynomial.comp_X] using hp
+
+private def blockDiagonalAlgHom {ι : Type*} [Fintype ι] [DecidableEq ι] (sz : ι → ℕ) :
+    (∀ i : ι, Matrix (Fin (sz i)) (Fin (sz i)) 𝕜) →ₐ[𝕜]
+      Matrix (Σ i : ι, Fin (sz i)) (Σ i : ι, Fin (sz i)) 𝕜 where
+  __ := Matrix.blockDiagonal'RingHom (fun i : ι => Fin (sz i)) 𝕜
+  commutes' r := by
+    ext ⟨i,x⟩ ⟨j,y⟩ : 1
+    change blockDiagonal' (fun i => algebraMap 𝕜 (Matrix (Fin (sz i)) (Fin (sz i)) 𝕜) r)
+      ⟨i,x⟩ ⟨j,y⟩ = _
+    by_cases hij : i = j
+    · subst j
+      rw [Matrix.blockDiagonal'_apply_eq]
+      by_cases hxy : x = y
+      · subst y; simp [Matrix.algebraMap_eq_diagonal]
+      · have hs : (⟨i,x⟩ : Σ i : ι, Fin (sz i)) ≠ ⟨i,y⟩ :=
+          fun h => hxy (eq_of_heq (Sigma.mk.inj h).2)
+        simp [Matrix.algebraMap_eq_diagonal, Matrix.diagonal_apply_ne _ hxy,
+          Matrix.diagonal_apply_ne _ hs]
+    · have hs : (⟨i,x⟩ : Σ i : ι, Fin (sz i)) ≠ ⟨j,y⟩ :=
+        fun h => hij (congrArg Sigma.fst h)
+      simp [Matrix.blockDiagonal'_apply_ne _ _ _ hij, Matrix.algebraMap_eq_diagonal,
+        Matrix.diagonal_apply_ne _ hs]
+
+theorem aeval_blockDiagonal'_eq {ι : Type*} [Fintype ι] [DecidableEq ι] (sz : ι → ℕ)
+    (A : ∀ j : ι, Matrix (Fin (sz j)) (Fin (sz j)) 𝕜) (q : 𝕜[X]) :
+    Polynomial.aeval (blockDiagonal' A) q =
+      blockDiagonal' (fun j => Polynomial.aeval (A j) q) := by
+  let f := blockDiagonalAlgHom (𝕜 := 𝕜) sz
+  have H (j : ι) : (Polynomial.aeval A q) j = Polynomial.aeval (A j) q := by
+    exact (Polynomial.aeval_algHom_apply (Pi.evalAlgHom 𝕜 (fun i => Matrix (Fin (sz i)) (Fin (sz i)) 𝕜) j) A q).symm
+  have hf (B : ∀ j : ι, Matrix (Fin (sz j)) (Fin (sz j)) 𝕜) : f B = blockDiagonal' B := rfl
+  rw [← hf A, ← hf]
+  rw [Polynomial.aeval_algHom_apply f]
+  congr 1
+  exact funext H
+
+private theorem det_dependentBlockDiagonal {R : Type*} [CommRing R] {ι : Type*} [Fintype ι] [DecidableEq ι] (sz : ι → ℕ)
+    (A : ∀ j : ι, Matrix (Fin (sz j)) (Fin (sz j)) R) :
+    (blockDiagonal' A).det = ∏ j, (A j).det := by
+  let e := Fintype.equivFin ι
+  let : LinearOrder ι := LinearOrder.lift' e e.injective
+  let J := Σ j : ι, Fin (sz j)
+  let label : J → ι := Sigma.fst
+  have hb : (blockDiagonal' A).BlockTriangular label := by
+    intro p q h
+    exact Matrix.blockDiagonal'_apply_ne _ _ _ (ne_of_gt h)
+  rw [hb.det_fintype]
+  apply Finset.prod_congr rfl
+  intro j _
+  let e : Fin (sz j) ≃ {p : J // label p = j} :=
+    { toFun := fun x => ⟨⟨j,x⟩,rfl⟩
+      invFun := fun p => Fin.cast (congrArg sz p.prop) p.1.2
+      left_inv := fun _ => rfl
+      right_inv := by
+        rintro ⟨⟨l,x⟩,h⟩
+        change l = j at h
+        subst l
+        rfl }
+  rw [← Matrix.det_submatrix_equiv_self e]
+  apply congrArg Matrix.det
+  ext x y : 1
+  change blockDiagonal' A ⟨j,x⟩ ⟨j,y⟩ = A j x y
+  exact Matrix.blockDiagonal'_apply_eq A j x y
+
+theorem charpoly_blockDiagonal'_eq {ι : Type*} [Fintype ι] [DecidableEq ι] (sz : ι → ℕ)
+    (A : ∀ j : ι, Matrix (Fin (sz j)) (Fin (sz j)) 𝕜) :
+    (blockDiagonal' A).charpoly = ∏ j, (A j).charpoly := by
+  unfold Matrix.charpoly Matrix.charmatrix
+  change ((diagonal fun _ => (X : 𝕜[X])) - (blockDiagonal' A).map C).det =
+    ∏ j, ((diagonal fun _ => (X : 𝕜[X])) - (A j).map C).det
+  have hD : blockDiagonal' (fun i : ι => diagonal (fun _ : Fin (sz i) => (X : 𝕜[X]))) =
+      diagonal (fun _ => (X : 𝕜[X])) := Matrix.blockDiagonal'_diagonal _
+  rw [Matrix.blockDiagonal'_map _ _ (map_zero _), ← hD,
+    ← Matrix.blockDiagonal'_sub, det_dependentBlockDiagonal]
+  rfl
+
+end JordanMultiplicity
+
+end TriangleTensorNetwork
+
+namespace TriangleTensorNetwork
+
+section JordanRootGroups
+
+open Matrix Polynomial
+
+variable {𝕜 : Type*} [Field 𝕜]
+
+/-- Characteristic root multiplicities of a Jordan matrix count the lengths of
+the chains at the relevant eigenvalue. -/
+theorem jordanBlockMultiplicity {k : ℕ} (sz : Fin k → ℕ) (eig : Fin k → 𝕜)
+    (z : 𝕜) :
+    letI := Classical.decEq 𝕜
+    (blockDiagonal' fun j => chainMatrix (fun _ : Fin (sz j) => eig j)).charpoly.roots.count z =
+      ∑ j ∈ Finset.univ.filter (fun j => eig j = z), sz j := by
+  classical
+  rw [charpoly_blockDiagonal'_eq]
+  have hb (j : Fin k) :
+      (chainMatrix (fun _ : Fin (sz j) => eig j)).charpoly = (X - C (eig j)) ^ sz j := by
+    rw [chainMatrix_charpoly]
+    simp
+  simp_rw [hb]
+  have hnz : (∏ j, (X - C (eig j)) ^ sz j) ≠ 0 :=
+    Finset.prod_ne_zero_iff.mpr fun j _ => pow_ne_zero _ (Polynomial.X_sub_C_ne_zero _)
+  rw [Polynomial.roots_prod _ _ hnz, Multiset.count_bind]
+  change (∑ j, (((X - C (eig j)) ^ sz j).roots.count z)) =
+    ∑ j ∈ Finset.univ.filter (fun j => eig j = z), sz j
+  rw [Finset.sum_filter]
+  simp only [Polynomial.roots_pow, Polynomial.roots_X_sub_C, Multiset.count_nsmul,
+    Multiset.count_singleton]
+  congr 1
+  funext j
+  by_cases hj : eig j = z
+  · simp [hj]
+  · simp [hj, Ne.symm hj]
+
+/-- A Jordan matrix whose characteristic polynomial is the `b`-th power of
+an annihilator of degree `a` yields a point in the critical tensor variety. -/
+theorem jordan_mem_network_of_charpoly_and_aeval [CharZero 𝕜] [IsAlgClosed 𝕜]
+    {a b k : ℕ} (sz : Fin k → ℕ) (eig : Fin k → 𝕜) (hpos : ∀ j, 0 < sz j)
+    (q : 𝕜[X]) (hq : q ≠ 0) (hdeg : q.natDegree = a)
+    (hchar : (blockDiagonal' fun j => chainMatrix (fun _ : Fin (sz j) => eig j)).charpoly = q ^ b)
+    (ha : Polynomial.aeval (blockDiagonal' fun j => chainMatrix (fun _ : Fin (sz j) => eig j)) q = 0) :
+    identityFirstPencil (blockDiagonal' fun j => chainMatrix (fun _ : Fin (sz j) => eig j)) ∈
+      network a b := by
+  classical
+  have ha' (j : Fin k) : Polynomial.aeval (chainMatrix (fun _ : Fin (sz j) => eig j)) q = 0 := by
+    rw [aeval_blockDiagonal'_eq] at ha
+    ext i l : 1
+    have H := congrArg (fun M : Matrix _ _ 𝕜 => M ⟨j,i⟩ ⟨j,l⟩) ha
+    simpa only [Matrix.blockDiagonal'_apply_eq, Matrix.zero_apply] using H
+  have hcap (j : Fin k) : sz j ≤ q.rootMultiplicity (eig j) :=
+    chainMatrix_le_rootMultiplicity _ _ hq (ha' j)
+  let M := {z : 𝕜 // z ∈ q.roots.toFinset}
+  let label (j : Fin k) : M := ⟨eig j, by
+    rw [Multiset.mem_toFinset, ← Multiset.count_pos, Polynomial.count_roots]
+    exact lt_of_lt_of_le (hpos j) (hcap j)⟩
+  let size (m : M) := q.rootMultiplicity m.1
+  have hcount : ∑ m : M, size m = a := by
+    rw [← hdeg, ← Polynomial.splits_iff_card_roots.mp (IsAlgClosed.splits q)]
+    simp only [M, size, ← Polynomial.count_roots]
+    rw [← Multiset.toFinset_sum_count_eq q.roots]
+    exact (Finset.sum_subtype (p := fun z => z ∈ q.roots.toFinset) q.roots.toFinset
+      (fun _ => Iff.rfl) (fun z => q.roots.count z)).symm
+  have hs (m : M) : ∑ j : {j : Fin k // label j = m}, sz j.1 = b * size m := by
+    have H := jordanBlockMultiplicity sz eig m.1
+    rw [hchar, Polynomial.roots_pow, Multiset.count_nsmul, Polynomial.count_roots] at H
+    change (∑ j : {j : Fin k // label j = m}, sz j.1) = b * q.rootMultiplicity m.1
+    rw [H]
+    exact (Finset.sum_subtype (p := fun j => label j = m) _ (fun j => by
+      simp only [Finset.mem_filter, Finset.mem_univ, true_and]
+      change (label j).1 = m.1 ↔ label j = m
+      exact ⟨fun h => Subtype.ext h, fun h => congrArg Subtype.val h⟩) sz).symm
+  obtain ⟨e, lab, he, hi⟩ :=
+    exists_grouped_balanced_chain_coloring label sz size hs (fun j => hcap j) hcount
+  exact coloredJordanPencil_mem_network sz eig (fun c => (lab c).1) e
+    (fun j i => congrArg Subtype.val (he j i)) hi
+
+end JordanRootGroups
+
+end TriangleTensorNetwork
+
+/-
+The following HefferonLinAlg Jordan-form port derives from FormalPedia,
+https://github.com/prove2me/formalpedia (Apache License, Version 2.0).
+The submitted proof fragments are credited in place. For this port, module
+imports were consolidated and the accepted theorem bodies were named.
+
+Apache License
+                           Version 2.0, January 2004
+                        http://www.apache.org/licenses/
+
+   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION
+
+   1. Definitions.
+
+      "License" shall mean the terms and conditions for use, reproduction,
+      and distribution as defined by Sections 1 through 9 of this document.
+
+      "Licensor" shall mean the copyright owner or entity authorized by
+      the copyright owner that is granting the License.
+
+      "Legal Entity" shall mean the union of the acting entity and all
+      other entities that control, are controlled by, or are under common
+      control with that entity. For the purposes of this definition,
+      "control" means (i) the power, direct or indirect, to cause the
+      direction or management of such entity, whether by contract or
+      otherwise, or (ii) ownership of fifty percent (50%) or more of the
+      outstanding shares, or (iii) beneficial ownership of such entity.
+
+      "You" (or "Your") shall mean an individual or Legal Entity
+      exercising permissions granted by this License.
+
+      "Source" form shall mean the preferred form for making modifications,
+      including but not limited to software source code, documentation
+      source, and configuration files.
+
+      "Object" form shall mean any form resulting from mechanical
+      transformation or translation of a Source form, including but
+      not limited to compiled object code, generated documentation,
+      and conversions to other media types.
+
+      "Work" shall mean the work of authorship, whether in Source or
+      Object form, made available under the License, as indicated by a
+      copyright notice that is included in or attached to the work
+      (an example is provided in the Appendix below).
+
+      "Derivative Works" shall mean any work, whether in Source or Object
+      form, that is based on (or derived from) the Work and for which the
+      editorial revisions, annotations, elaborations, or other modifications
+      represent, as a whole, an original work of authorship. For the purposes
+      of this License, Derivative Works shall not include works that remain
+      separable from, or merely link (or bind by name) to the interfaces of,
+      the Work and Derivative Works thereof.
+
+      "Contribution" shall mean any work of authorship, including
+      the original version of the Work and any modifications or additions
+      to that Work or Derivative Works thereof, that is intentionally
+      submitted to Licensor for inclusion in the Work by the copyright owner
+      or by an individual or Legal Entity authorized to submit on behalf of
+      the copyright owner. For the purposes of this definition, "submitted"
+      means any form of electronic, verbal, or written communication sent
+      to the Licensor or its representatives, including but not limited to
+      communication on electronic mailing lists, source code control systems,
+      and issue tracking systems that are managed by, or on behalf of, the
+      Licensor for the purpose of discussing and improving the Work, but
+      excluding communication that is conspicuously marked or otherwise
+      designated in writing by the copyright owner as "Not a Contribution."
+
+      "Contributor" shall mean Licensor and any individual or Legal Entity
+      on behalf of whom a Contribution has been received by Licensor and
+      subsequently incorporated within the Work.
+
+   2. Grant of Copyright License. Subject to the terms and conditions of
+      this License, each Contributor hereby grants to You a perpetual,
+      worldwide, non-exclusive, no-charge, royalty-free, irrevocable
+      copyright license to reproduce, prepare Derivative Works of,
+      publicly display, publicly perform, sublicense, and distribute the
+      Work and such Derivative Works in Source or Object form.
+
+   3. Grant of Patent License. Subject to the terms and conditions of
+      this License, each Contributor hereby grants to You a perpetual,
+      worldwide, non-exclusive, no-charge, royalty-free, irrevocable
+      (except as stated in this section) patent license to make, have made,
+      use, offer to sell, sell, import, and otherwise transfer the Work,
+      where such license applies only to those patent claims licensable
+      by such Contributor that are necessarily infringed by their
+      Contribution(s) alone or by combination of their Contribution(s)
+      with the Work to which such Contribution(s) was submitted. If You
+      institute patent litigation against any entity (including a
+      cross-claim or counterclaim in a lawsuit) alleging that the Work
+      or a Contribution incorporated within the Work constitutes direct
+      or contributory patent infringement, then any patent licenses
+      granted to You under this License for that Work shall terminate
+      as of the date such litigation is filed.
+
+   4. Redistribution. You may reproduce and distribute copies of the
+      Work or Derivative Works thereof in any medium, with or without
+      modifications, and in Source or Object form, provided that You
+      meet the following conditions:
+
+      (a) You must give any other recipients of the Work or
+          Derivative Works a copy of this License; and
+
+      (b) You must cause any modified files to carry prominent notices
+          stating that You changed the files; and
+
+      (c) You must retain, in the Source form of any Derivative Works
+          that You distribute, all copyright, patent, trademark, and
+          attribution notices from the Source form of the Work,
+          excluding those notices that do not pertain to any part of
+          the Derivative Works; and
+
+      (d) If the Work includes a "NOTICE" text file as part of its
+          distribution, then any Derivative Works that You distribute must
+          include a readable copy of the attribution notices contained
+          within such NOTICE file, excluding those notices that do not
+          pertain to any part of the Derivative Works, in at least one
+          of the following places: within a NOTICE text file distributed
+          as part of the Derivative Works; within the Source form or
+          documentation, if provided along with the Derivative Works; or,
+          within a display generated by the Derivative Works, if and
+          wherever such third-party notices normally appear. The contents
+          of the NOTICE file are for informational purposes only and
+          do not modify the License. You may add Your own attribution
+          notices within Derivative Works that You distribute, alongside
+          or as an addendum to the NOTICE text from the Work, provided
+          that such additional attribution notices cannot be construed
+          as modifying the License.
+
+      You may add Your own copyright statement to Your modifications and
+      may provide additional or different license terms and conditions
+      for use, reproduction, or distribution of Your modifications, or
+      for any such Derivative Works as a whole, provided Your use,
+      reproduction, and distribution of the Work otherwise complies with
+      the conditions stated in this License.
+
+   5. Submission of Contributions. Unless You explicitly state otherwise,
+      any Contribution intentionally submitted for inclusion in the Work
+      by You to the Licensor shall be under the terms and conditions of
+      this License, without any additional terms or conditions.
+      Notwithstanding the above, nothing herein shall supersede or modify
+      the terms of any separate license agreement you may have executed
+      with Licensor regarding such Contributions.
+
+   6. Trademarks. This License does not grant permission to use the trade
+      names, trademarks, service marks, or product names of the Licensor,
+      except as required for reasonable and customary use in describing the
+      origin of the Work and reproducing the content of the NOTICE file.
+
+   7. Disclaimer of Warranty. Unless required by applicable law or
+      agreed to in writing, Licensor provides the Work (and each
+      Contributor provides its Contributions) on an "AS IS" BASIS,
+      WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or
+      implied, including, without limitation, any warranties or conditions
+      of TITLE, NON-INFRINGEMENT, MERCHANTABILITY, or FITNESS FOR A
+      PARTICULAR PURPOSE. You are solely responsible for determining the
+      appropriateness of using or redistributing the Work and assume any
+      risks associated with Your exercise of permissions under this License.
+
+   8. Limitation of Liability. In no event and under no legal theory,
+      whether in tort (including negligence), contract, or otherwise,
+      unless required by applicable law (such as deliberate and grossly
+      negligent acts) or agreed to in writing, shall any Contributor be
+      liable to You for damages, including any direct, indirect, special,
+      incidental, or consequential damages of any character arising as a
+      result of this License or out of the use or inability to use the
+      Work (including but not limited to damages for loss of goodwill,
+      work stoppage, computer failure or malfunction, or any and all
+      other commercial damages or losses), even if such Contributor
+      has been advised of the possibility of such damages.
+
+   9. Accepting Warranty or Additional Liability. While redistributing
+      the Work or Derivative Works thereof, You may choose to offer,
+      and charge a fee for, acceptance of support, warranty, indemnity,
+      or other liability obligations and/or rights consistent with this
+      License. However, in accepting such obligations, You may act only
+      on Your own behalf and on Your sole responsibility, not on behalf
+      of any other Contributor, and only if You agree to indemnify,
+      defend, and hold each Contributor harmless for any liability
+      incurred by, or claims asserted against, such Contributor by reason
+      of your accepting any such warranty or additional liability.
+
+   END OF TERMS AND CONDITIONS
+
+   APPENDIX: How to apply the Apache License to your work.
+
+      To apply the Apache License to your work, attach the following
+      boilerplate notice, with the fields enclosed by brackets "[]"
+      replaced with your own identifying information. (Don't include
+      the brackets!)  The text should be enclosed in the appropriate
+      comment syntax for the file format. We also recommend that a
+      file or class name and description of purpose be included on the
+      same "printed page" as the copyright notice for easier
+      identification within third-party archives.
+
+   Copyright [yyyy] [name of copyright owner]
+
+   Licensed under the Apache License, Version 2.0 (the "License");
+   you may not use this file except in compliance with the License.
+   You may obtain a copy of the License at
+
+       http://www.apache.org/licenses/LICENSE-2.0
+
+   Unless required by applicable law or agreed to in writing, software
+   distributed under the License is distributed on an "AS IS" BASIS,
+   WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   See the License for the specific language governing permissions and
+   limitations under the License.
+-/
+
+section FormalPediaJordanPort
+
+/- Jordan form and its proof adapted from FormalPedia (Apache-2.0).
+Source and author credits appear with the included fragments. -/
+
+-- Prove2me | Definitions.hex_cc.hex_fd.Def_HefferonLinAlg_jordan
+-- name    : HefferonLinAlg_jordan
+-- status  : Definition
+-- author  : @tianyipeng
+-- created : 2026-08-07T03:56:45.148005+00:00
+-- url     : https://prove2.me/theorems/ccfdda51-f5b1-4be1-bf01-d8ccfd233dcc
+-- title:
+--   Matrix similarity, Jordan blocks, and Jordan matrices
+-- statement:
+--   The vocabulary of Hefferon's Chapter Five, Section IV.2, stated over an arbitrary commutative ring and an arbitrary finite index type so that later work can reuse it: only the theorems need $\mathbb{C}$. **Similarity** is factored out as its own definition ($B = P^{-1}AP$ for some $P$ of unit determinant), so statements about similarity alone can be phrased against it. A **Jordan block** of size $m$ with eigenvalue $\lambda$ is the $m \times m$ matrix carrying $\lambda$ down the diagonal and $1$ on the subdiagonal; Hefferon places the ones *below* the diagonal, matching his convention that a nilpotent map carries each string basis vector to the next. A **Jordan matrix** is assembled from finitely many such blocks: given a block count $k$, sizes $sz : \mathrm{Fin}\,k \to \mathbb{N}$ and eigenvalues $\lambda : \mathrm{Fin}\,k \to \mathbb{C}$, it is indexed by $\Sigma\, i,\ \mathrm{Fin}(sz\,i)$ and is the block diagonal of those blocks. The block data is a **Jordan form of** $A$ when every block is nonempty and, after a reindexing of the coordinates, some change of basis carries $A$ to that Jordan matrix; $A$ **has a Jordan form** when such data exists. Nonemptiness is what makes the data an invariant -- without it one could pad any Jordan form with empty blocks carrying arbitrary eigenvalues. Finally `jordanBlocks` is the multiset of $(\text{size}, \text{eigenvalue})$ pairs, which is what discards the ordering of the blocks.
+-- source:
+--   Jim Hefferon, *Linear Algebra*, Saint Michael's College, 2020 printing, Chapter Five, Section IV.2, printed pp. 448-463 (PDF pp. 458-473)
+
+
+namespace HefferonLinAlg
+
+open Matrix
+
+variable {R : Type*}
+
+/-- Two square matrices are **similar** when a change of basis carries one to the
+other: `B = P⁻¹ A P` for some `P` with unit determinant.  Kept separate from the
+Jordan-form vocabulary below so that any statement about matrix similarity — that
+it is an equivalence relation, that it preserves the determinant, trace, rank or
+characteristic polynomial — can be phrased against it. -/
+def IsSimilar [CommRing R] {ι : Type*} [Fintype ι] [DecidableEq ι]
+    (A B : Matrix ι ι R) : Prop :=
+  ∃ P : Matrix ι ι R, IsUnit P.det ∧ P⁻¹ * A * P = B
+
+/-- The `m × m` **Jordan block** with eigenvalue `lam`: `lam` down the diagonal and
+`1` on the subdiagonal.  Hefferon puts the ones *below* the diagonal (Five.IV.2),
+matching the book's convention that a nilpotent map carries each string basis
+vector to the next one.  Stated over an arbitrary scalar type so that the same
+block is available for real, rational or general-field Jordan theory. -/
+def jordanBlock [Zero R] [One R] (m : ℕ) (lam : R) : Matrix (Fin m) (Fin m) R :=
+  Matrix.of fun i j => if i = j then lam else if (i : ℕ) = (j : ℕ) + 1 then 1 else 0
+
+@[simp] theorem jordanBlock_apply [Zero R] [One R] {m : ℕ} (lam : R) (i j : Fin m) :
+    jordanBlock m lam i j =
+      if i = j then lam else if (i : ℕ) = (j : ℕ) + 1 then 1 else 0 :=
+  rfl
+
+/-- The index type of a Jordan matrix with `k` blocks of sizes `sz`. -/
+abbrev jordanIndex {k : ℕ} (sz : Fin k → ℕ) : Type := Σ i : Fin k, Fin (sz i)
+
+/-- The block-diagonal **Jordan matrix** with `k` blocks, the `i`-th of size `sz i`
+and eigenvalue `lam i`. -/
+def jordanMatrix [Zero R] [One R] {k : ℕ} (sz : Fin k → ℕ) (lam : Fin k → R) :
+    Matrix (jordanIndex sz) (jordanIndex sz) R :=
+  Matrix.blockDiagonal' fun i => jordanBlock (sz i) (lam i)
+
+@[simp] theorem jordanMatrix_apply_same [Zero R] [One R] {k : ℕ}
+    (sz : Fin k → ℕ) (lam : Fin k → R) (i : Fin k) (a b : Fin (sz i)) :
+    jordanMatrix sz lam ⟨i, a⟩ ⟨i, b⟩ = jordanBlock (sz i) (lam i) a b := by
+  simp [jordanMatrix, Matrix.blockDiagonal'_apply_eq]
+
+@[simp] theorem jordanMatrix_apply_ne [Zero R] [One R] {k : ℕ}
+    (sz : Fin k → ℕ) (lam : Fin k → R) {i j : Fin k}
+    (a : Fin (sz i)) (b : Fin (sz j)) (h : i ≠ j) :
+    jordanMatrix sz lam ⟨i, a⟩ ⟨j, b⟩ = 0 := by
+  simp [jordanMatrix, Matrix.blockDiagonal'_apply_ne _ _ _ h]
+
+/-- The block data `(sz, lam)` **is a Jordan form of** `A`: every block is nonempty,
+and after reindexing the coordinates by `e`, `A` is similar to the corresponding
+block-diagonal Jordan matrix.
+
+Nonemptiness (`0 < sz i`) is what makes the block data an invariant: without it one
+could pad any Jordan form with empty blocks carrying arbitrary eigenvalues, and no
+uniqueness statement could hold. -/
+def IsJordanFormOf [CommRing R] {ι : Type*} [Fintype ι] [DecidableEq ι] {k : ℕ}
+    (A : Matrix ι ι R) (sz : Fin k → ℕ) (lam : Fin k → R) : Prop :=
+  (∀ i, 0 < sz i) ∧
+    ∃ e : ι ≃ jordanIndex sz,
+      IsSimilar A (Matrix.reindex e.symm e.symm (jordanMatrix sz lam))
+
+/-- `A` **has a Jordan form**: it is similar to a block-diagonal Jordan matrix.
+Note this says `A` is *similar to* a Jordan matrix, not that `A` is one. -/
+def HasJordanForm [CommRing R] {ι : Type*} [Fintype ι] [DecidableEq ι]
+    (A : Matrix ι ι R) : Prop :=
+  ∃ (k : ℕ) (sz : Fin k → ℕ) (lam : Fin k → R), IsJordanFormOf A sz lam
+
+/-- The multiset of `(block size, eigenvalue)` pairs of a Jordan form. Passing to a
+multiset is exactly what discards the ordering of the blocks, which is the sense in
+which Jordan form is unique (Hefferon, Five.IV.2, Remark 2.9). -/
+def jordanBlocks {k : ℕ} (sz : Fin k → ℕ) (lam : Fin k → R) : Multiset (ℕ × R) :=
+  (Finset.univ : Finset (Fin k)).val.map fun i => (sz i, lam i)
+
+/-- The dimension of the kernel of `(A - lam)^r`.  As `r` grows these dimensions
+determine how many Jordan blocks of each size carry the eigenvalue `lam`, so they
+are the invariant behind uniqueness of the Jordan form; they are also the standard
+way to read block structure off a matrix in practice. -/
+noncomputable def kerDim {K : Type*} [Field K] {n : ℕ}
+    (A : Matrix (Fin n) (Fin n) K) (lam : K) (r : ℕ) : ℕ :=
+  Module.finrank K (LinearMap.ker (Matrix.toLin' ((A - lam • 1) ^ r)))
+
+end HefferonLinAlg
+
+
+
+-- Prove2me | solution 1 for HefferonLinAlg.nilpotent_string_basis
+-- status  : ACCEPTED   (prove)
+-- author  : @tianyipeng
+-- created : 2026-08-07T15:27:42.277945+00:00
+-- url     : https://prove2.me/submissions/556e2ffb-1f9d-494a-bac8-e8a09ca1ebbb
+
+
+open Module
+
+universe u
+
+/-- The vector family of the extended string basis: each old string gains a new top vector,
+and each complementary kernel vector becomes a string of length one. -/
+private def stringVec {V : Type u} {ι' τ : Type u} (sz' : ι' → ℕ) (top : ι' → V) (mid : ∀ i, Fin (sz' i) → V) (ext : τ → V) :
+    (Σ i : ι' ⊕ τ, Fin (Sum.elim (fun i => sz' i + 1) (fun _ => 1) i)) → V
+  | ⟨Sum.inl i, a⟩ =>
+      if h : (a : ℕ) = 0 then top i else mid i ⟨(a : ℕ) - 1, by have := a.isLt; simp at this; omega⟩
+  | ⟨Sum.inr s, _⟩ => ext s
+
+private theorem stringVec_inl {V : Type u} {ι' τ : Type u} (sz' : ι' → ℕ) (top : ι' → V) (mid : ∀ i, Fin (sz' i) → V) (ext : τ → V)
+    (i : ι') (a : Fin (sz' i + 1)) :
+    stringVec sz' top mid ext ⟨Sum.inl i, a⟩ =
+      if h : (a : ℕ) = 0 then top i
+      else mid i ⟨(a : ℕ) - 1, by have := a.isLt; omega⟩ := rfl
+
+private theorem stringVec_inr {V : Type u} {ι' τ : Type u} (sz' : ι' → ℕ) (top : ι' → V) (mid : ∀ i, Fin (sz' i) → V) (ext : τ → V)
+    (s : τ) (a : Fin 1) :
+    stringVec sz' top mid ext ⟨Sum.inr s, a⟩ = ext s := rfl
+
+private theorem stringVec_inl' {V : Type u} {ι' τ : Type u} (sz' : ι' → ℕ) (top : ι' → V) (mid : ∀ i, Fin (sz' i) → V) (ext : τ → V)
+    (i : ι') (a : Fin (Sum.elim (fun i => sz' i + 1) (fun _ => 1) (Sum.inl i))) :
+    stringVec sz' top mid ext ⟨Sum.inl i, a⟩ =
+      if h : (a : ℕ) = 0 then top i
+      else mid i ⟨(a : ℕ) - 1, by have := a.isLt; simp at this; omega⟩ := rfl
+
+private theorem stringVec_inr' {V : Type u} {ι' τ : Type u} (sz' : ι' → ℕ) (top : ι' → V) (mid : ∀ i, Fin (sz' i) → V) (ext : τ → V)
+    (s : τ) (a : Fin (Sum.elim (fun i => sz' i + 1) (fun _ => 1) (Sum.inr s))) :
+    stringVec sz' top mid ext ⟨Sum.inr s, a⟩ = ext s := rfl
+
+private theorem hasStringBasis_aux (K : Type*) [Field K] (n : ℕ) :
+    ∀ {V : Type u} [AddCommGroup V] [Module K V] [FiniteDimensional K V]
+      (f : Module.End K V), Module.finrank K V = n → IsNilpotent f →
+    ∃ (ι : Type u) (_ : Fintype ι) (sz : ι → ℕ)
+      (b : Module.Basis (Σ i : ι, Fin (sz i)) K V),
+      (∀ i, 0 < sz i) ∧
+        ∀ (i : ι) (a : Fin (sz i)),
+          f (b ⟨i, a⟩) = if h : (a : ℕ) + 1 < sz i then b ⟨i, ⟨(a : ℕ) + 1, h⟩⟩ else 0 := by
+  induction n using Nat.strong_induction_on with
+  | _ n ih =>
+  intro V _ _ _ f hdim hnil
+  classical
+  by_cases hV : Module.finrank K V = 0
+  · refine ⟨PEmpty.{u+1}, inferInstance, fun i => i.elim, ?_, fun i => i.elim, fun i => i.elim⟩
+    refine Module.Basis.mk (v := fun p => p.1.elim) ?_ ?_
+    · exact linearIndependent_empty_type
+    · have : (⊤ : Submodule K V) = ⊥ := by
+        rw [← Submodule.finrank_eq_zero (S := (⊤ : Submodule K V))]
+        simpa using hV
+      simp [this]
+  have hWmaps : Set.MapsTo f ↑(LinearMap.range f) ↑(LinearMap.range f) := by
+    intro x _
+    exact LinearMap.mem_range_self f x
+  set W := LinearMap.range f with hW
+  set g : Module.End K W := f.restrict hWmaps with hg
+  have hpow : ∀ (j : ℕ) (y : W), ((g ^ j) y : V) = ((f ^ j) (y : V)) := by
+    intro j
+    induction j with
+    | zero => intro y; simp
+    | succ j ihj =>
+        intro y
+        rw [pow_succ, pow_succ, Module.End.mul_apply, Module.End.mul_apply, ihj (g y)]
+        rfl
+  have hgnil : IsNilpotent g := by
+    obtain ⟨m, hm⟩ := hnil
+    refine ⟨m, ?_⟩
+    apply LinearMap.ext
+    intro x
+    apply Subtype.ext
+    rw [hpow m x, hm]
+    simp
+  have hWlt : W ≠ ⊤ := by
+    intro htop
+    obtain ⟨m, hm⟩ := hnil
+    have hr : ∀ j : ℕ, LinearMap.range (f ^ j) = ⊤ := by
+      intro j
+      induction j with
+      | zero => simp [Module.End.one_eq_id]
+      | succ j ihj =>
+          rw [pow_succ, Module.End.mul_eq_comp, LinearMap.range_comp, ← hW, htop,
+            Submodule.map_top]
+          exact ihj
+    have h0 := hr m
+    rw [hm, LinearMap.range_zero] at h0
+    apply hV
+    rw [← finrank_top K V, ← h0, finrank_bot]
+  have hWdim : Module.finrank K W < n := by
+    rw [← hdim]
+    exact Submodule.finrank_lt hWlt
+  obtain ⟨ι', instι', sz', b', hpos', hstr'⟩ := ih _ hWdim g rfl hgnil
+  letI : Fintype ι' := instι'
+  -- preimages of the string tops
+  have htops : ∀ i : ι', ∃ x : V, f x = ((b' ⟨i, ⟨0, hpos' i⟩⟩ : W) : V) := by
+    intro i
+    exact (b' ⟨i, ⟨0, hpos' i⟩⟩).2
+  choose u hu using htops
+  have hlast : ∀ i : ι', sz' i - 1 < sz' i := fun i => Nat.sub_lt (hpos' i) one_pos
+  -- the middle vectors of the new strings are the old basis vectors
+  set mid : ∀ i : ι', Fin (sz' i) → V := fun i c => ((b' ⟨i, c⟩ : W) : V) with hmid
+  have hfmid : ∀ (i : ι') (c : Fin (sz' i)),
+      f (mid i c) = if h : (c : ℕ) + 1 < sz' i then mid i ⟨(c : ℕ) + 1, h⟩ else 0 := by
+    intro i c
+    have h1 := hstr' i c
+    have h2 : f (mid i c) = ((g (b' ⟨i, c⟩) : W) : V) := rfl
+    rw [h1] at h2
+    rw [h2]
+    by_cases h : (c : ℕ) + 1 < sz' i
+    · rw [dif_pos h, dif_pos h]
+    · rw [dif_neg h, dif_neg h]
+      simp
+  have hfbot : ∀ i : ι', f (mid i ⟨sz' i - 1, hlast i⟩) = 0 := by
+    intro i
+    rw [hfmid i ⟨sz' i - 1, hlast i⟩, dif_neg]
+    have := hpos' i
+    simp
+    omega
+  set N := LinearMap.ker f with hN
+  set Bot : ι' → N := fun i => ⟨mid i ⟨sz' i - 1, hlast i⟩, hfbot i⟩ with hBot
+  have hBotLI : LinearIndependent K Bot := by
+    apply LinearIndependent.of_comp N.subtype
+    have h1 : LinearIndependent K (fun i : ι' => b' ⟨i, ⟨sz' i - 1, hlast i⟩⟩) :=
+      b'.linearIndependent.comp
+        (fun i : ι' => (⟨i, ⟨sz' i - 1, hlast i⟩⟩ : Σ i : ι', Fin (sz' i)))
+        (fun p q hpq => by simpa using congrArg Sigma.fst hpq)
+    exact h1.map' W.subtype (Submodule.ker_subtype W)
+  set P : Submodule K N := Submodule.span K (Set.range Bot) with hP
+  obtain ⟨C, hC⟩ := Submodule.exists_isCompl P
+  set τ := Module.Basis.ofVectorSpaceIndex K (C : Type u) with hτ
+  set cB : Module.Basis τ K C := Module.Basis.ofVectorSpace K C with hcB
+  letI : Fintype τ := FiniteDimensional.fintypeBasisIndex cB
+  set ext : τ → V := fun s => (((cB s : C) : N) : V) with hext
+  have hfext : ∀ s : τ, f (ext s) = 0 := by
+    intro s
+    exact ((cB s : C) : N).2
+  set vv := stringVec sz' u mid ext with hvv
+  have hfvv2 : ∀ (i : ι') (a : Fin (sz' i + 1)),
+      f (vv ⟨Sum.inl i, a⟩) = if h : (a : ℕ) < sz' i then mid i ⟨(a : ℕ), h⟩ else 0 := by
+    intro i a
+    have ha := a.isLt
+    have hp := hpos' i
+    rw [hvv, stringVec_inl]
+    by_cases h0 : (a : ℕ) = 0
+    · rw [dif_pos h0, hu i, dif_pos (by omega)]
+      exact congrArg (fun cc : Fin (sz' i) => ((b' ⟨i, cc⟩ : W) : V)) (Fin.ext (by simp [h0]))
+    · rw [dif_neg h0, hfmid]
+      by_cases h1 : (a : ℕ) - 1 + 1 < sz' i
+      · rw [dif_pos h1, dif_pos (by omega)]
+        exact congrArg (fun cc : Fin (sz' i) => ((b' ⟨i, cc⟩ : W) : V)) (Fin.ext (by simp; omega))
+      · rw [dif_neg h1, dif_neg (by omega)]
+  have hvvlast : ∀ i : ι', vv ⟨Sum.inl i, Fin.last (sz' i)⟩ = ((Bot i : N) : V) := by
+    intro i
+    rw [hvv, stringVec_inl, dif_neg (by simp; exact (hpos' i).ne')]
+    rfl
+  have hLI : LinearIndependent K vv := by
+    rw [Fintype.linearIndependent_iff]
+    intro c hc
+    have happ : ∑ p, c p • f (vv p) = 0 := by
+      have h := congrArg (fun x => f x) hc
+      simp only [map_sum, map_smul, map_zero] at h
+      exact h
+    rw [Fintype.sum_sigma, Fintype.sum_sum_type] at happ
+    have hA : ∀ i : ι', ∑ a : Fin (sz' i + 1), c ⟨Sum.inl i, a⟩ • f (vv ⟨Sum.inl i, a⟩)
+        = ∑ a : Fin (sz' i), c ⟨Sum.inl i, a.castSucc⟩ • mid i a := by
+      intro i
+      rw [Fin.sum_univ_castSucc]
+      have hl : f (vv ⟨Sum.inl i, Fin.last (sz' i)⟩) = 0 := by
+        rw [hfvv2, dif_neg]; simp
+      rw [hl, smul_zero, add_zero]
+      refine Finset.sum_congr rfl (fun a _ => ?_)
+      rw [hfvv2, dif_pos (by simpa using a.isLt)]
+      exact congrArg _ (congrArg (fun cc : Fin (sz' i) => mid i cc) (Fin.ext (by simp)))
+    have hB : ∀ s : τ, ∑ a : Fin 1, c ⟨Sum.inr s, a⟩ • f (vv ⟨Sum.inr s, a⟩) = 0 := by
+      intro s
+      refine Finset.sum_eq_zero (fun a _ => ?_)
+      rw [hvv, stringVec_inr, hfext, smul_zero]
+    have happ2 : (∑ i : ι', ∑ a : Fin (sz' i + 1), c ⟨Sum.inl i, a⟩ • f (vv ⟨Sum.inl i, a⟩))
+        + (∑ s : τ, ∑ a : Fin 1, c ⟨Sum.inr s, a⟩ • f (vv ⟨Sum.inr s, a⟩)) = 0 := happ
+    simp only [hA, hB, Finset.sum_const_zero, add_zero] at happ2
+    have hW0 : ∑ q : (Σ i : ι', Fin (sz' i)), c ⟨Sum.inl q.1, q.2.castSucc⟩ • b' q = 0 := by
+      apply Submodule.injective_subtype W
+      rw [map_sum, map_zero]
+      simp only [map_smul, Submodule.subtype_apply]
+      rw [Fintype.sum_sigma]
+      exact happ2
+    have hc1 : ∀ (i : ι') (a : Fin (sz' i)), c ⟨Sum.inl i, a.castSucc⟩ = 0 := by
+      have h := (Fintype.linearIndependent_iff.mp b'.linearIndependent)
+        (fun q => c ⟨Sum.inl q.1, q.2.castSucc⟩) hW0
+      intro i a
+      exact h ⟨i, a⟩
+    rw [Fintype.sum_sigma, Fintype.sum_sum_type] at hc
+    have hA2 : ∀ i : ι', ∑ a : Fin (sz' i + 1), c ⟨Sum.inl i, a⟩ • vv ⟨Sum.inl i, a⟩
+        = c ⟨Sum.inl i, Fin.last (sz' i)⟩ • ((Bot i : N) : V) := by
+      intro i
+      rw [Fin.sum_univ_castSucc, hvvlast,
+        Finset.sum_eq_zero (fun a _ => by rw [hc1 i a, zero_smul]), zero_add]
+    have hB2 : ∀ s : τ, ∑ a : Fin 1, c ⟨Sum.inr s, a⟩ • vv ⟨Sum.inr s, a⟩
+        = c ⟨Sum.inr s, (0 : Fin 1)⟩ • (((cB s : C) : N) : V) := by
+      intro s
+      rw [Fin.sum_univ_one, hvv, stringVec_inr, hext]
+    have hc' : (∑ i : ι', ∑ a : Fin (sz' i + 1), c ⟨Sum.inl i, a⟩ • vv ⟨Sum.inl i, a⟩)
+        + (∑ s : τ, ∑ a : Fin 1, c ⟨Sum.inr s, a⟩ • vv ⟨Sum.inr s, a⟩) = 0 := hc
+    simp only [hA2, hB2] at hc'
+    set x : N := ∑ i : ι', c ⟨Sum.inl i, Fin.last (sz' i)⟩ • Bot i with hx
+    set y : C := ∑ s : τ, c ⟨Sum.inr s, (0 : Fin 1)⟩ • cB s with hy
+    have hxy : x + (C.subtype y : N) = 0 := by
+      apply Submodule.injective_subtype N
+      rw [map_zero, map_add, hx, hy]
+      simp only [map_sum, map_smul, Submodule.subtype_apply]
+      exact hc'
+    have hxP : x ∈ P := by
+      rw [hx]
+      exact Submodule.sum_mem _ (fun i _ =>
+        Submodule.smul_mem _ _ (Submodule.subset_span ⟨i, rfl⟩))
+    have hzC : (C.subtype y : N) ∈ C := y.2
+    have hx0 : x = 0 := by
+      have hxC : x ∈ C := by
+        have hxe : x = -(C.subtype y : N) := by
+          rw [eq_neg_iff_add_eq_zero]; exact hxy
+        rw [hxe]
+        exact Submodule.neg_mem _ hzC
+      exact (Submodule.disjoint_def.mp hC.disjoint) x hxP hxC
+    have hy0 : y = 0 := by
+      apply Submodule.injective_subtype C
+      rw [map_zero]
+      have := hxy
+      rw [hx0, zero_add] at this
+      exact this
+    have hcLast : ∀ i : ι', c ⟨Sum.inl i, Fin.last (sz' i)⟩ = 0 :=
+      (Fintype.linearIndependent_iff.mp hBotLI) _ (by rw [← hx]; exact hx0)
+    have hcExt : ∀ (s : τ) (a : Fin 1), c ⟨Sum.inr s, a⟩ = 0 := by
+      intro s a
+      rw [Subsingleton.elim a (0 : Fin 1)]
+      exact (Fintype.linearIndependent_iff.mp cB.linearIndependent) _
+        (by rw [← hy]; exact hy0) s
+    rintro ⟨(i | s), a⟩
+    · refine Fin.lastCases ?_ ?_ a
+      · exact hcLast i
+      · intro d; exact hc1 i d
+    · exact hcExt s a
+  have hcard : Fintype.card
+      (Σ i : ι' ⊕ τ, Fin (Sum.elim (fun i => sz' i + 1) (fun _ => 1) i))
+      = Module.finrank K V := by
+    have h1 : Module.finrank K (W : Type u) = ∑ i : ι', sz' i := by
+      rw [Module.finrank_eq_card_basis b', Fintype.card_sigma]
+      simp
+    have h2 : Module.finrank K (N : Type u) = Fintype.card ι' + Fintype.card τ := by
+      rw [← Submodule.finrank_add_eq_of_isCompl hC, hP, finrank_span_eq_card hBotLI,
+        Module.finrank_eq_card_basis cB]
+    have h3 := LinearMap.finrank_range_add_finrank_ker f
+    rw [← hW, ← hN] at h3
+    have hsum : (∑ _i : ι', Fintype.card (Fin (sz' _i + 1)))
+        + (∑ _s : τ, Fintype.card (Fin 1)) = Module.finrank K V := by
+      simp only [Fintype.card_fin]
+      rw [Finset.sum_add_distrib]
+      simp only [Finset.sum_const, Finset.card_univ, smul_eq_mul, mul_one]
+      omega
+    rw [Fintype.card_sigma, Fintype.sum_sum_type]
+    exact hsum
+  refine ⟨ι' ⊕ τ, inferInstance, Sum.elim (fun i => sz' i + 1) (fun _ => 1),
+    basisOfLinearIndependentOfCardEqFinrank' vv hLI hcard, ?_, ?_⟩
+  · rintro (i | s) <;> simp [hpos']
+  · rintro (i | s) a
+    · rw [coe_basisOfLinearIndependentOfCardEqFinrank', hvv, stringVec_inl']
+      by_cases h0 : (a : ℕ) = 0
+      · rw [dif_pos h0, hu i, dif_pos (by simp; have := hpos' i; omega), stringVec_inl',
+          dif_neg (by simp)]
+        exact congrArg (fun c : Fin (sz' i) => ((b' ⟨i, c⟩ : W) : V)) (Fin.ext (by simp [h0]))
+      · rw [dif_neg h0, hfmid]
+        by_cases h1 : (a : ℕ) - 1 + 1 < sz' i
+        · rw [dif_pos h1, dif_pos (by simp; omega), stringVec_inl', dif_neg (by simp)]
+          exact congrArg (fun c : Fin (sz' i) => ((b' ⟨i, c⟩ : W) : V)) (Fin.ext (by simp; omega))
+        · rw [dif_neg h1, dif_neg (by simp; omega)]
+    · rw [coe_basisOfLinearIndependentOfCardEqFinrank', hvv, stringVec_inr', hfext,
+        dif_neg (by simp)]
+
+theorem HefferonLinAlg.nilpotent_string_basis {K : Type*} [Field K] {V : Type*} [AddCommGroup V] [Module K V]
+    [FiniteDimensional K V] (f : Module.End K V) (hf : IsNilpotent f) :
+    ∃ (k : ℕ) (sz : Fin k → ℕ) (b : Module.Basis (Σ i : Fin k, Fin (sz i)) K V),
+      (∀ i, 0 < sz i) ∧
+        ∀ (i : Fin k) (a : Fin (sz i)),
+          f (b ⟨i, a⟩) =
+            if h : (a : ℕ) + 1 < sz i then b ⟨i, ⟨(a : ℕ) + 1, h⟩⟩ else 0 := by
+  classical
+  obtain ⟨ι, instι, sz, b, hpos, hstr⟩ := hasStringBasis_aux K (Module.finrank K V) f rfl hf
+  letI : Fintype ι := instι
+  set e := Fintype.equivFin ι with he
+  refine ⟨Fintype.card ι, fun j => sz (e.symm j), ?_⟩
+  set E := Equiv.sigmaCongrLeft (β := fun i : ι => Fin (sz i)) e.symm with hE
+  refine ⟨b.reindex E.symm, fun j => hpos _, ?_⟩
+  intro j a
+  rw [Module.Basis.reindex_apply, Equiv.symm_symm]
+  have hEa : E ⟨j, a⟩ = ⟨e.symm j, a⟩ := rfl
+  rw [hEa, hstr]
+  by_cases h : (a : ℕ) + 1 < sz (e.symm j)
+  · rw [dif_pos h, dif_pos h, Module.Basis.reindex_apply, Equiv.symm_symm]
+    rfl
+  · rw [dif_neg h, dif_neg h]
+
+-- Prove2me | solution 1 for HefferonLinAlg.jordan_string_basis
+-- status  : ACCEPTED   (prove)
+-- author  : @tianyipeng
+-- created : 2026-08-07T15:13:18.777987+00:00
+-- url     : https://prove2.me/submissions/39e0cffc-4fb5-451d-9ffb-d2e5b3823417
+
+
+open Module
+
+theorem HefferonLinAlg.jordan_string_basis {V : Type*} [AddCommGroup V] [Module ℂ V] [FiniteDimensional ℂ V]
+    (f : Module.End ℂ V) :
+    ∃ (k : ℕ) (sz : Fin k → ℕ) (lam : Fin k → ℂ)
+      (b : Module.Basis (Σ i : Fin k, Fin (sz i)) ℂ V),
+      (∀ i, 0 < sz i) ∧
+        ∀ (i : Fin k) (a : Fin (sz i)),
+          f (b ⟨i, a⟩) =
+            lam i • b ⟨i, a⟩ +
+              (if h : (a : ℕ) + 1 < sz i then b ⟨i, ⟨(a : ℕ) + 1, h⟩⟩ else 0) := by
+  classical
+  have hint : DirectSum.IsInternal (fun μ : ℂ => f.maxGenEigenspace μ) := by
+    rw [DirectSum.isInternal_submodule_iff_iSupIndep_and_iSup_eq_top]
+    exact ⟨f.independent_maxGenEigenspace, f.iSup_maxGenEigenspace_eq_top⟩
+  have hmaps : ∀ μ : ℂ, Set.MapsTo (f - algebraMap ℂ (Module.End ℂ V) μ)
+      ↑(f.maxGenEigenspace μ) ↑(f.maxGenEigenspace μ) := fun μ =>
+    Module.End.mapsTo_maxGenEigenspace_of_comm (Algebra.mul_sub_algebraMap_commutes f μ) μ
+  have hnil : ∀ μ : ℂ,
+      IsNilpotent ((f - algebraMap ℂ (Module.End ℂ V) μ).restrict (hmaps μ)) := fun μ =>
+    Module.End.isNilpotent_restrict_maxGenEigenspace_sub_algebraMap f μ
+  choose kk ss bb hpos0 hstr0 using fun μ : ℂ =>
+    HefferonLinAlg.nilpotent_string_basis _ (hnil μ)
+  set B := hint.collectedBasis bb with hB
+  letI : Fintype (Σ μ : ℂ, Σ i : Fin (kk μ), Fin (ss μ i)) :=
+    FiniteDimensional.fintypeBasisIndex B
+  letI : Fintype (Σ μ : ℂ, Fin (kk μ)) :=
+    Fintype.ofInjective
+      (fun p : Σ μ : ℂ, Fin (kk μ) =>
+        (⟨p.1, ⟨p.2, ⟨0, hpos0 p.1 p.2⟩⟩⟩ : Σ μ : ℂ, Σ i : Fin (kk μ), Fin (ss μ i)))
+      (by
+        rintro ⟨μ, i⟩ ⟨ν, j⟩ h
+        simp only [Sigma.mk.injEq] at h
+        obtain ⟨rfl, h2⟩ := h
+        simp only [heq_eq_eq, Sigma.mk.injEq] at h2
+        obtain ⟨rfl, -⟩ := h2
+        rfl)
+  set eS := Fintype.equivFin (Σ μ : ℂ, Fin (kk μ)) with heS
+  refine ⟨Fintype.card (Σ μ : ℂ, Fin (kk μ)),
+    fun j => ss (eS.symm j).1 (eS.symm j).2, fun j => (eS.symm j).1, ?_⟩
+  set E := (Equiv.sigmaCongrLeft
+      (β := fun p : (Σ μ : ℂ, Fin (kk μ)) => Fin (ss p.1 p.2)) eS.symm).trans
+      (Equiv.sigmaAssoc (fun (μ : ℂ) (i : Fin (kk μ)) => Fin (ss μ i))) with hE
+  refine ⟨B.reindex E.symm, fun j => hpos0 _ _, ?_⟩
+  intro j a
+  have hcoe : ∀ (c : Fin (Fintype.card (Σ μ : ℂ, Fin (kk μ))))
+      (d : Fin (ss (eS.symm c).1 (eS.symm c).2)),
+      (B.reindex E.symm) ⟨c, d⟩ = ((bb (eS.symm c).1 ⟨(eS.symm c).2, d⟩ : _) : V) := by
+    intro c d
+    rw [Module.Basis.reindex_apply, Equiv.symm_symm, hB,
+      DirectSum.IsInternal.collectedBasis_coe]
+    rfl
+  rw [hcoe]
+  have hs := hstr0 (eS.symm j).1 (eS.symm j).2 a
+  have key : ∀ w : f.maxGenEigenspace (eS.symm j).1,
+      (((f - algebraMap ℂ (Module.End ℂ V) (eS.symm j).1).restrict (hmaps _) w : _) : V)
+        = f (w : V) - (eS.symm j).1 • (w : V) := fun w => rfl
+  by_cases h : (a : ℕ) + 1 < ss (eS.symm j).1 (eS.symm j).2
+  · rw [dif_pos h] at hs
+    have := congrArg Subtype.val hs
+    rw [key] at this
+    rw [dif_pos h, hcoe, ← this]
+    abel
+  · rw [dif_neg h] at hs
+    have := congrArg Subtype.val hs
+    rw [key] at this
+    rw [dif_neg h, add_zero, ← sub_eq_zero]
+    exact this
+
+-- Prove2me | solution 1 for HefferonLinAlg.change_of_basis_gives_similar_matrices
+-- status  : ACCEPTED   (prove)
+-- author  : @Harry_Xu
+-- created : 2026-08-05T15:45:23.931521+00:00
+-- url     : https://prove2.me/submissions/b87ce30e-0382-4e3e-9618-631025c219d4
+
+
+open Matrix
+
+theorem HefferonLinAlg.change_of_basis_gives_similar_matrices
+    {K : Type*} [Field K] {n : ℕ} {V : Type*} [AddCommGroup V] [Module K V]
+    (B C : Module.Basis (Fin n) K V) (t : V →ₗ[K] V) :
+    ∃ P : Matrix (Fin n) (Fin n) K, IsUnit P.det ∧
+      LinearMap.toMatrix C C t = P⁻¹ * LinearMap.toMatrix B B t * P := by
+  classical
+  refine ⟨B.toMatrix C, ?_, ?_⟩
+  · exact Matrix.isUnit_det_of_left_inverse
+      (Module.Basis.toMatrix_mul_toMatrix_flip C B)
+  · rw [Matrix.inv_eq_left_inv (Module.Basis.toMatrix_mul_toMatrix_flip C B)]
+    exact (basis_toMatrix_mul_linearMap_toMatrix_mul_basis_toMatrix C B C B t).symm
+
+-- Prove2me | solution 1 for HefferonLinAlg.jordan_form_exists
+-- status  : ACCEPTED   (prove)
+-- author  : @tianyipeng
+-- created : 2026-08-07T15:08:21.660363+00:00
+-- url     : https://prove2.me/submissions/44d5d463-2d23-47f4-925f-099af167ce5d
+
+
+open Matrix
+open HefferonLinAlg
+
+private theorem toMatrix_reindex_basis {K : Type*} [Field K] {n : ℕ}
+    {J : Type*} [Fintype J] [DecidableEq J] {V : Type*} [AddCommGroup V] [Module K V]
+    (b : Module.Basis J K V) (e : Fin n ≃ J) (g : V →ₗ[K] V) :
+    LinearMap.toMatrix (b.reindex e.symm) (b.reindex e.symm) g
+      = Matrix.reindex e.symm e.symm (LinearMap.toMatrix b b g) := by
+  ext i j
+  simp [LinearMap.toMatrix_apply, Module.Basis.reindex_apply,
+    Matrix.reindex_apply, Matrix.submatrix_apply]
+
+private theorem jsigma_eq_iff {k : ℕ} {sz : Fin k → ℕ} (i j : Fin k)
+    (x : Fin (sz i)) (y : Fin (sz j)) :
+    ((⟨i, x⟩ : Σ i : Fin k, Fin (sz i)) = ⟨j, y⟩) ↔ (i = j ∧ (x : ℕ) = (y : ℕ)) := by
+  rw [Sigma.mk.injEq]
+  constructor
+  · rintro ⟨rfl, h⟩
+    exact ⟨rfl, congrArg Fin.val (eq_of_heq h)⟩
+  · rintro ⟨rfl, h⟩
+    exact ⟨rfl, heq_of_eq (Fin.ext h)⟩
+
+theorem HefferonLinAlg.jordan_form_exists {n : ℕ} (A : Matrix (Fin n) (Fin n) ℂ) : HasJordanForm A := by
+  classical
+  obtain ⟨k, sz, lam, b, hpos, hstr⟩ :=
+    HefferonLinAlg.jordan_string_basis (Matrix.toLinAlgEquiv' A)
+  refine ⟨k, sz, lam, hpos, ?_⟩
+  have hcard : Fintype.card (jordanIndex sz) = n := by
+    have h := Module.finrank_eq_card_basis b
+    rw [Module.finrank_pi, Fintype.card_fin] at h
+    exact h.symm
+  refine ⟨(Fintype.equivFinOfCardEq hcard).symm, ?_⟩
+  set e : Fin n ≃ jordanIndex sz := (Fintype.equivFinOfCardEq hcard).symm with he
+  obtain ⟨P, hP, hPeq⟩ := HefferonLinAlg.change_of_basis_gives_similar_matrices
+      (Pi.basisFun ℂ (Fin n)) (b.reindex e.symm) (Matrix.toLinAlgEquiv' A)
+  refine ⟨P, hP, ?_⟩
+  have hBA : LinearMap.toMatrix (Pi.basisFun ℂ (Fin n)) (Pi.basisFun ℂ (Fin n))
+      (Matrix.toLinAlgEquiv' A) = A := by
+    rw [LinearMap.toMatrix_eq_toMatrix']
+    exact LinearMap.toMatrix'_toLin' A
+  rw [hBA] at hPeq
+  rw [← hPeq, toMatrix_reindex_basis]
+  congr 1
+  ext p q
+  obtain ⟨i, x⟩ := p
+  obtain ⟨j, y⟩ := q
+  rw [LinearMap.toMatrix_apply, hstr]
+  by_cases hij : i = j
+  · subst hij
+    rw [jordanMatrix_apply_same, jordanBlock_apply]
+    by_cases hy : (y : ℕ) + 1 < sz i
+    · rw [dif_pos hy]
+      simp only [map_add, Finsupp.add_apply, map_smul, Finsupp.smul_apply,
+        Module.Basis.repr_self, Finsupp.single_apply, smul_eq_mul, jsigma_eq_iff,
+        Fin.ext_iff, true_and, and_true, eq_self_iff_true]
+      split_ifs with h1 h2 h3 <;> first
+        | (exfalso; omega)
+        | simp
+        | ring
+    · rw [dif_neg hy, add_zero]
+      have hx : ¬ ((x : ℕ) = (y : ℕ) + 1) := by
+        have := x.2
+        omega
+      simp only [map_add, Finsupp.add_apply, map_smul, Finsupp.smul_apply,
+        Module.Basis.repr_self, Finsupp.single_apply, smul_eq_mul, jsigma_eq_iff,
+        Fin.ext_iff, true_and, Finsupp.coe_zero, Pi.zero_apply, add_zero]
+      split_ifs with h1 h2 <;> first
+        | (exfalso; omega)
+        | simp
+        | ring
+  · rw [jordanMatrix_apply_ne _ _ _ _ hij]
+    by_cases hy : (y : ℕ) + 1 < sz j
+    · rw [dif_pos hy]
+      simp only [map_add, Finsupp.add_apply, map_smul, Finsupp.smul_apply,
+        Module.Basis.repr_self, Finsupp.single_apply, smul_eq_mul, jsigma_eq_iff]
+      rw [if_neg (by tauto), if_neg (by tauto)]
+      ring
+    · rw [dif_neg hy, add_zero]
+      simp only [map_add, Finsupp.add_apply, map_smul, Finsupp.smul_apply,
+        Module.Basis.repr_self, Finsupp.single_apply, smul_eq_mul, jsigma_eq_iff,
+        Finsupp.coe_zero, Pi.zero_apply, add_zero]
+      rw [if_neg (by tauto)]
+      ring
+
+end FormalPediaJordanPort
+
+namespace TriangleTensorNetwork
+
+section RegularEndpoint
+
+open Matrix Polynomial
+
+private def basisConjugationAlgHom {n : ℕ}
+    (V U : Matrix (Fin n) (Fin n) ℂ) (hVU : V * U = 1) (hUV : U * V = 1) :
+    Matrix (Fin n) (Fin n) ℂ →ₐ[ℂ] Matrix (Fin n) (Fin n) ℂ where
+  toFun T := U * T * V
+  map_one' := by simpa using hUV
+  map_mul' T S := by
+    calc
+      U * (T * S) * V = U * T * (V * U) * S * V := by
+        rw [hVU, Matrix.mul_one, Matrix.mul_assoc U T S]
+      _ = (U * T * V) * (U * S * V) := by simp only [Matrix.mul_assoc]
+  map_zero' := by simp
+  map_add' T S := by simp [Matrix.mul_add, Matrix.add_mul]
+  commutes' c := by
+    rw [← Algebra.commutes c U, Matrix.mul_assoc, hUV, Matrix.mul_one]
+
+/-- A regular pencil in identity chart belongs to the triangle tensor variety
+when its characteristic polynomial is a power of a degree-`a` annihilator. -/
+theorem identityFirstPencil_mem_network_of_charpoly_and_aeval {n a b : ℕ}
+    (T : Matrix (Fin n) (Fin n) ℂ) (q : ℂ[X]) (hq : q ≠ 0) (hdeg : q.natDegree = a)
+    (hchar : T.charpoly = q ^ b) (ha : Polynomial.aeval T q = 0) :
+    identityFirstPencil T ∈ network a b := by
+  classical
+  obtain ⟨k, sz, eig, hpos, e, V, hV, hconj⟩ := HefferonLinAlg.jordan_form_exists T
+  let J := blockDiagonal' (fun j => chainMatrix (fun _ : Fin (sz j) => eig j))
+  let E := Matrix.reindexAlgEquiv ℂ ℂ e.symm
+  have hr : V⁻¹ * T * V = E J := hconj
+  have hVU : V * V⁻¹ = 1 := Matrix.mul_nonsing_inv _ hV
+  have hUV : V⁻¹ * V = 1 := Matrix.nonsing_inv_mul _ hV
+  have hJchar : J.charpoly = q ^ b := by
+    calc
+      J.charpoly = (E J).charpoly := (Matrix.charpoly_reindex e.symm J).symm
+      _ = q ^ b := by
+        rw [← hr, Matrix.charpoly_mul_comm (V⁻¹ * T) V, ← Matrix.mul_assoc,
+          hVU, Matrix.one_mul, hchar]
+  have hJa : Polynomial.aeval J q = 0 := by
+    apply E.injective
+    rw [map_zero, ← Polynomial.aeval_algHom_apply E, ← hr]
+    let F := basisConjugationAlgHom V V⁻¹ hVU hUV
+    change Polynomial.aeval (F T) q = 0
+    rw [Polynomial.aeval_algHom_apply F, ha, map_zero]
+  have hJ := jordan_mem_network_of_charpoly_and_aeval sz eig hpos q hq hdeg hJchar hJa
+  have hE : (fun s => (identityFirstPencil J s).submatrix e e) =
+      identityFirstPencil (E J) := by
+    funext s
+    by_cases hs : s = 0
+    · simp [identityFirstPencil, hs, Matrix.submatrix_one_equiv e]
+    · simp only [identityFirstPencil, hs, if_false]
+      rfl
+  have hE' := submatrix_mem_network e e hJ
+  rw [hE] at hE'
+  have hS : sandwich V V⁻¹ (identityFirstPencil (E J)) = identityFirstPencil T := by
+    funext s
+    by_cases hs : s = 0
+    · simp [identityFirstPencil, sandwich, hs, hVU]
+    · simp only [identityFirstPencil, sandwich, hs, if_false]
+      rw [← hr]
+      calc
+        V * (V⁻¹ * T * V) * V⁻¹ = (V * V⁻¹) * T * (V * V⁻¹) := by
+          simp only [Matrix.mul_assoc]
+        _ = T := by simp [hVU]
+  rw [← hS]
+  exact sandwich_mem_network V V⁻¹ hE'
+
+/-- The normalized regular divisor criterion over the complex numbers. -/
+theorem normalized_regular_divisor_mem_network {a b : ℕ} (ha : 0 < a) (hb : 1 < b)
+    (P : Pencil (Fin (a*b)) (Fin (a*b)) ℂ) (hP : P 0 = 1)
+    (hDiv : HasBinaryDivisor a b P) : P ∈ network a b := by
+  classical
+  obtain ⟨q, hq, hdeg, hchar, hann⟩ := regular_divisor_monic_annihilator ha hb P hP hDiv
+  have hT := identityFirstPencil_mem_network_of_charpoly_and_aeval (-P 1) q
+    hq.ne_zero hdeg hchar hann
+  have h := mixSlices_mem_network (Matrix.diagonal (![1,-1] : Fin 2 → ℂ)) hT
+  have he : mixSlices (Matrix.diagonal (![1,-1] : Fin 2 → ℂ))
+      (identityFirstPencil (-P 1)) = P := by
+    funext s
+    fin_cases s
+    · simp [mixSlices, identityFirstPencil, Fin.sum_univ_two, hP]
+    · simp [mixSlices, identityFirstPencil, Fin.sum_univ_two]
+  rwa [he] at h
+
+end RegularEndpoint
+
+end TriangleTensorNetwork
+
+end
+
+section
+
+namespace TriangleTensorNetwork
+
+open Matrix
+
+/-- The stated divisor test suffices for every regular critical square pencil over ℂ. -/
+theorem critical_regular_divisor_mem_network {a b : ℕ} (ha : 0 < a) (hb : 0 < b)
+    (P : Pencil (Fin (a*b)) (Fin (a*b)) ℂ) (hreg : (binaryPencil P).det ≠ 0)
+    (hdiv : HasBinaryDivisor a b P) : P ∈ network a b := by
+  by_cases h : b = 1
+  · subst b
+    apply (network_middle_one_iff_flattening_ranks).mpr
+    exact ⟨by simpa using Matrix.rank_le_card_height (horizontal P),
+      by simpa using Matrix.rank_le_card_width (vertical P)⟩
+  · obtain ⟨Q, hQ0, hQd, hN⟩ := exists_regular_identity_chart (Nat.mul_pos ha hb) P hreg hdiv
+    exact hN.mp (normalized_regular_divisor_mem_network ha (by omega) Q hQ0 hQd)
+
+/-- In critical size with a nonzero determinant, the stated effective Macaulay
+equations characterize the entire network. The flattening bounds hold by size. -/
+theorem critical_regular_iff_exact_equations {a b : ℕ} (ha : 0 < a) (hb : 0 < b)
+    (P : Pencil (Fin (a*b)) (Fin (a*b)) ℂ) (hreg : (binaryPencil P).det ≠ 0) :
+    P ∈ network a b ↔ ∀ r c, MvPolynomial.eval (coordinates P)
+      (macaulayEquation (divisorEquationDegree a b) (divisorEliminationDegree a b)
+        (divisorEquation a b) r c) = 0 := by
+  constructor
+  · intro h
+    exact (network_satisfies_exact_equations ha hb h).2.2
+  · intro h
+    exact critical_regular_divisor_mem_network ha hb P hreg
+      ((hasBinaryDivisor_iff_exact_macaulay_equations ha hb P).mpr h)
+
+end TriangleTensorNetwork
+
+end
+
+section
+
+namespace TriangleTensorNetwork
+
+open Matrix
+open scoped Polynomial
+
+variable {𝕜 : Type*} [Field 𝕜]
+
+section SingularPair
+
+/-- A subdiagonal shift sends the j-th coordinate vector to the (j+1)-st. -/
+def chainShift (n : ℕ) : Matrix (Fin n) (Fin n) 𝕜 :=
+  Matrix.of fun i j => if i.val = j.val + 1 then 1 else 0
+
+/-- The singular pair of a left chain of length `u` and a right chain of length `v`,
+on their common square size `u+v+1`. Row and column `u` are the two unpaired coordinates. -/
+def markedSingularPair (u v : ℕ) : Pencil (Fin (u+v+1)) (Fin (u+v+1)) 𝕜 :=
+  fun s => if s = 0 then diagonal (fun i => if i.val = u then 0 else 1) else chainShift _
+
+/-- The normalized regular staircase pencil with feedback `F`. -/
+def staircasePencil {n : ℕ} (F : Matrix (Fin n) (Fin n) 𝕜) : Pencil (Fin n) (Fin n) 𝕜 :=
+  fun s => if s = 0 then 1 else chainShift n + F
+
+/-- `F` has feedback from the marked coordinate onward to that coordinate or earlier. -/
+def IsStaircaseFeedback {n : ℕ} (u : ℕ) (F : Matrix (Fin n) (Fin n) 𝕜) : Prop :=
+  ∀ i j, F i j ≠ 0 → i.val ≤ u ∧ u ≤ j.val
+
+private def staircaseLeft {n : ℕ} (u : ℕ) (t : 𝕜) : Matrix (Fin n) (Fin n) 𝕜 :=
+  diagonal (fun i => if i.val ≤ u then t else 1)
+
+private def staircaseRight {n : ℕ} (u : ℕ) (t : 𝕜) : Matrix (Fin n) (Fin n) 𝕜 :=
+  diagonal (fun j => if j.val < u then t⁻¹ else 1)
+
+private theorem staircaseLeft_isUnit {n u : ℕ} {t : 𝕜} (ht : t ≠ 0) :
+    IsUnit (staircaseLeft (n := n) u t) := by
+  classical
+  rw [staircaseLeft, Matrix.isUnit_iff_isUnit_det, Matrix.det_diagonal, isUnit_iff_ne_zero]
+  apply Finset.prod_ne_zero_iff.mpr
+  intro i _
+  by_cases h : i.val ≤ u <;> simp [h, ht]
+
+private theorem staircaseRight_isUnit {n u : ℕ} {t : 𝕜} (ht : t ≠ 0) :
+    IsUnit (staircaseRight (n := n) u t) := by
+  classical
+  rw [staircaseRight, Matrix.isUnit_iff_isUnit_det, Matrix.det_diagonal, isUnit_iff_ne_zero]
+  apply Finset.prod_ne_zero_iff.mpr
+  intro i _
+  by_cases h : i.val < u <;> simp [h, ht]
+
+private noncomputable def staircaseCurve {n : ℕ} (u : ℕ) (F : Matrix (Fin n) (Fin n) 𝕜) :
+    Pencil (Fin n) (Fin n) (Polynomial 𝕜) :=
+  fun s => if s = 0 then diagonal (fun i => if i.val = u then Polynomial.X else 1)
+    else (chainShift n : Matrix (Fin n) (Fin n) 𝕜).map Polynomial.C +
+      (Polynomial.X : Polynomial 𝕜) • F.map Polynomial.C
+
+private theorem staircaseCurve_eval {n u : ℕ} (F : Matrix (Fin n) (Fin n) 𝕜) (t : 𝕜) :
+    (fun s => (staircaseCurve u F s).map (Polynomial.evalRingHom t)) =
+      fun s => if s = 0 then diagonal (fun i => if i.val = u then t else 1)
+        else chainShift n + t • F := by
+  funext s
+  by_cases hs : s = 0
+  · ext i j : 1
+    by_cases hij : i = j
+    · subst j
+      by_cases hi : i.val = u <;> simp [staircaseCurve, hs, Matrix.map_apply, hi]
+    · simp [staircaseCurve, hs, Matrix.map_apply, hij]
+  · ext i j : 1
+    simp [staircaseCurve, hs, Matrix.map_apply, smul_eq_mul]
+    exact mul_comm _ _
+
+private theorem staircaseCurve_sandwich {n u : ℕ} (F : Matrix (Fin n) (Fin n) 𝕜)
+    (hF : IsStaircaseFeedback u F) (t : 𝕜) (ht : t ≠ 0) :
+    (fun s => (staircaseCurve u F s).map (Polynomial.evalRingHom t)) =
+      sandwich (staircaseLeft u t) (staircaseRight u t) (staircasePencil F) := by
+  rw [staircaseCurve_eval]
+  funext s
+  by_cases hs : s = 0
+  · simp only [hs, if_pos, sandwich, staircaseLeft, staircaseRight, staircasePencil,
+      Matrix.mul_one, Matrix.diagonal_mul_diagonal]
+    congr 1
+    funext i
+    by_cases h₁ : i.val = u
+    · simp [h₁]
+    · by_cases h₂ : i.val < u
+      · have h₃ : i.val ≤ u := by omega
+        simp [h₁,h₂,h₃, ht]
+      · have h₃ : ¬ i.val ≤ u := by omega
+        simp [h₁,h₂,h₃]
+  · ext i j : 1
+    simp only [hs, if_false, sandwich, staircaseLeft, staircaseRight, staircasePencil,
+      Matrix.diagonal_mul, Matrix.mul_diagonal, Matrix.add_apply, Matrix.smul_apply,
+      mul_add, add_mul, smul_eq_mul]
+    have hshift : (if i.val ≤ u then t else 1) * chainShift n i j *
+        (if j.val < u then t⁻¹ else 1) = chainShift n i j := by
+      by_cases h : i.val = j.val+1
+      · by_cases hj : j.val < u
+        · simp [chainShift,h,hj,ht]
+        · simp [chainShift,h,hj]
+      · simp [chainShift,h]
+    have hfeedback : (if i.val ≤ u then t else 1) * F i j *
+        (if j.val < u then t⁻¹ else 1) = t * F i j := by
+      by_cases h : F i j = 0
+      · simp [h]
+      · obtain ⟨hi,hj⟩ := hF i j h
+        simp [hi, Nat.not_lt.mpr hj]
+    rw [hshift,hfeedback]
+
+/-- One singular-chain pair is a specialization of strict sandwiches of the same
+regular staircase pencil. This proof uses a single polynomial curve. -/
+theorem markedSingularPair_mem_staircase_orbit_closure [Infinite 𝕜] (u v : ℕ)
+    (F : Matrix (Fin (u+v+1)) (Fin (u+v+1)) 𝕜) (hF : IsStaircaseFeedback u F) :
+    markedSingularPair u v ∈ zariskiClosure
+      { P | ∃ L R : (Matrix (Fin (u+v+1)) (Fin (u+v+1)) 𝕜)ˣ,
+          sandwich L.val R.val (staircasePencil F) = P } := by
+  let S : Set (Pencil (Fin (u+v+1)) (Fin (u+v+1)) 𝕜) :=
+    { P | ∃ L R : (Matrix (Fin (u+v+1)) (Fin (u+v+1)) 𝕜)ˣ,
+        sandwich L.val R.val (staircasePencil F) = P }
+  have hcurve := pencilCurve_mem_zariskiClosure (staircaseCurve u F)
+    (Polynomial.X : Polynomial 𝕜) Polynomial.X_ne_zero S ?_ 0
+  · rw [staircaseCurve_eval] at hcurve
+    change markedSingularPair u v ∈ zariskiClosure S
+    unfold markedSingularPair
+    simpa only [zero_smul, add_zero] using hcurve
+  · intro t ht
+    have ht' : t ≠ 0 := by simpa using ht
+    rw [staircaseCurve_sandwich F hF t ht']
+    obtain ⟨L,hL⟩ := staircaseLeft_isUnit (n := u+v+1) (u := u) ht'
+    obtain ⟨R,hR⟩ := staircaseRight_isUnit (n := u+v+1) (u := u) ht'
+    exact ⟨L,R,by rw [hL,hR]⟩
+
+end SingularPair
+
+
+end TriangleTensorNetwork
+
+
+namespace TriangleTensorNetwork
+
+open Matrix
+open scoped BigOperators
+
+variable {𝕜 V : Type*} [Field 𝕜] [AddCommGroup V] [Module 𝕜 V]
+
+private def staircaseHorner (u n : ℕ) (w : ℕ → V) (c : ℕ → 𝕜) (j : ℕ) : V :=
+  w j - ∑ k ∈ Finset.Ico u j, c (n - j + k) • w k
+
+private theorem staircaseHorner_le {u n j : ℕ} (w : ℕ → V) (c : ℕ → 𝕜) (hj : j ≤ u) :
+    staircaseHorner u n w c j = w j := by
+  simp [staircaseHorner, Finset.Ico_eq_empty_of_le hj]
+
+private theorem map_staircaseHorner {u n j : ℕ} (f : Module.End 𝕜 V) (w : ℕ → V)
+    (c : ℕ → 𝕜) (hw : ∀ i, f (w i) = w (i + 1)) (hu : u ≤ j) (hj : j + 1 ≤ n) :
+    f (staircaseHorner u n w c j) = staircaseHorner u n w c (j+1) +
+      c (n - (j+1) + u) • w u := by
+  have hreindex : (∑ k ∈ Finset.Ico u j, c (n-j+k) • w (k+1)) =
+      ∑ k ∈ Finset.Ico (u+1) (j+1), c (n-(j+1)+k) • w k := by
+    rw [← Finset.sum_Ico_add' (fun k => c (n-(j+1)+k) • w k) u j 1]
+    apply Finset.sum_congr rfl
+    intro k _
+    congr 2
+    omega
+  simp only [staircaseHorner, map_sub, map_sum, map_smul, hw]
+  rw [hreindex, Finset.sum_eq_sum_Ico_succ_bot (by omega : u < j+1)]
+  abel
+
+private theorem staircaseHorner_last {u n : ℕ} (w : ℕ → V) (c : ℕ → 𝕜)
+    (hu : u < n) (hw : w n = ∑ k ∈ Finset.range n, c k • w k) :
+    staircaseHorner u n w c n = ∑ k ∈ Finset.range u, c k • w k := by
+  have hsplit := Finset.sum_range_add (fun k => c k • w k) u (n-u)
+  rw [Nat.add_sub_of_le hu.le] at hsplit
+  have htail : (∑ x ∈ Finset.range (n-u), c (u+x) • w (u+x)) =
+      ∑ x ∈ Finset.Ico u n, c x • w x := by
+    simpa only [zero_add, Nat.sub_add_cancel hu.le, Nat.Ico_zero_eq_range] using
+      (Finset.sum_Ico_add (fun k => c k • w k) 0 (n-u) u)
+  -- Split the original coordinate expansion at the marked position.
+  simp only [staircaseHorner, Nat.sub_self, zero_add]
+  rw [hw,hsplit,htail]
+  abel
+
+/-- A cyclic endomorphism admits a basis in which only the specified feedback
+rectangle can differ from the subdiagonal shift. -/
+theorem exists_staircase_cyclic_basis (u v : ℕ) (f : Module.End 𝕜 V) (z : V)
+    (B : Module.Basis (Fin (u+v+1)) 𝕜 V)
+    (hB : ∀ i, B i = (f ^ (i : ℕ)) z) :
+    ∃ B' : Module.Basis (Fin (u+v+1)) 𝕜 V,
+      IsStaircaseFeedback u (LinearMap.toMatrix B' B' f - chainShift (u+v+1)) := by
+  classical
+  let n := u+v+1
+  let w : ℕ → V := fun j => (f ^ j) z
+  let c : ℕ → 𝕜 := fun k => if hk : k < n then B.repr (w n) ⟨k,hk⟩ else 0
+  let e : ℕ → V := staircaseHorner u n w c
+  have hgu : u < n := by dsimp [n]; omega
+  have hshift (i : ℕ) : f (w i) = w (i+1) := by simp [w,pow_succ']
+  have hexpand : w n = ∑ k ∈ Finset.range n, c k • w k := by
+    rw [← Fin.sum_univ_eq_sum_range]
+    rw [← B.sum_repr (w n)]
+    apply Finset.sum_congr rfl
+    intro i _
+    rw [hB i]
+    simp [c,w]
+  let W := Submodule.span 𝕜 (Set.range fun i : Fin n => e i.val)
+  have hemem (j : ℕ) (hj : j < n) : e j ∈ W :=
+    Submodule.subset_span ⟨⟨j,hj⟩,rfl⟩
+  have hwmem : ∀ j < n, w j ∈ W := by
+    intro j
+    induction j using Nat.strong_induction_on with
+    | h j ih =>
+      intro hn
+      have hsum : (∑ k ∈ Finset.Ico u j, c (n-j+k) • w k) ∈ W := by
+        apply Submodule.sum_mem
+        intro k hk
+        have hkj := (Finset.mem_Ico.mp hk).2
+        exact W.smul_mem _ (ih k hkj (hkj.trans hn))
+      convert W.add_mem (hemem j hn) hsum using 1
+      dsimp [e,staircaseHorner]
+      abel
+  have hspan : ⊤ ≤ W := by
+    rw [← B.span_eq]
+    apply Submodule.span_le.mpr
+    rintro _ ⟨i, rfl⟩
+    rw [hB i]
+    exact hwmem i.val i.isLt
+  let B' : Module.Basis (Fin n) 𝕜 V := basisOfTopLeSpanOfCardEqFinrank
+     (fun i : Fin n => e i.val) hspan (Module.finrank_eq_card_basis B).symm
+  have hB' (i : Fin n) : B' i = e i.val := by
+    exact congrFun (coe_basisOfTopLeSpanOfCardEqFinrank _ _ _) i
+  refine ⟨B',?_⟩
+  intro i j hij
+  by_contra! h
+  apply hij
+  rw [Matrix.sub_apply, sub_eq_zero, LinearMap.toMatrix_apply, chainShift, Matrix.of_apply, hB']
+  by_cases hj : j.val + 1 < n
+  · let j' : Fin n := ⟨j.val+1,hj⟩
+    have hji : i.val = j.val+1 ↔ j' = i := by
+      constructor
+      · intro he; exact Fin.ext he.symm
+      · intro he; exact (congrArg Fin.val he).symm
+    rw [if_congr hji rfl rfl]
+    by_cases hjle : j.val < u
+    · have he : f (e j.val) = e (j.val+1) := by
+        dsimp only [e]
+        rw [staircaseHorner_le w c hjle.le, hshift, staircaseHorner_le w c (by omega)]
+      rw [he, ← hB' j', Module.Basis.repr_self, Finsupp.single_apply]
+    · have hi : u < i.val := by omega
+      have hback := map_staircaseHorner f w c hshift (show u ≤ j.val by omega) hj.le
+      let u' : Fin n := ⟨u,hgu⟩
+      have hu' : u' ≠ i := by exact fun he => hi.ne (congrArg Fin.val he)
+      have hwu : w u = B' u' := by rw [hB']; exact (staircaseHorner_le w c le_rfl).symm
+      change f (e j.val) = e (j.val+1) + _ at hback
+      rw [hback, ← hB' j', hwu, map_add, Finsupp.add_apply, map_smul,
+        Finsupp.smul_apply, Module.Basis.repr_self, Module.Basis.repr_self, Finsupp.single_apply,
+        Finsupp.single_eq_of_ne' hu', smul_zero, add_zero]
+  · have hj' : j.val + 1 = n := by have := j.isLt; omega
+    have hi : u < i.val := by have := j.isLt; omega
+    have hfalse : i.val ≠ j.val+1 := by have := i.isLt; omega
+    rw [if_neg hfalse]
+    have hback := map_staircaseHorner f w c hshift (show u ≤ j.val by omega) (show j.val+1 ≤ n by omega)
+    change f (e j.val) = e (j.val+1) + _ at hback
+    rw [hback,hj']
+    have helast : e n = ∑ k ∈ Finset.range u, c k • w k :=
+      staircaseHorner_last w c hgu hexpand
+    rw [helast,map_add,Finsupp.add_apply]
+    have hwrepr (k : ℕ) (hk : k ≤ u) : B'.repr (w k) i = 0 := by
+      let k' : Fin n := ⟨k,hk.trans_lt hgu⟩
+      have hki : k' ≠ i := by
+        intro he
+        have heq : k = i.val := congrArg Fin.val he
+        omega
+      have hwk : w k = B' k' := by rw [hB']; exact (staircaseHorner_le w c hk).symm
+      rw [hwk, Module.Basis.repr_self, Finsupp.single_eq_of_ne' hki]
+    rw [map_smul,Finsupp.smul_apply,hwrepr u le_rfl,smul_zero,add_zero,map_sum]
+    rw [Finsupp.finsetSum_apply]
+    exact Finset.sum_eq_zero fun k hk => by
+      rw [map_smul,Finsupp.smul_apply,hwrepr k (Finset.mem_range.mp hk).le,smul_zero]
+
+
+end TriangleTensorNetwork
+
+
+namespace TriangleTensorNetwork
+
+open Matrix
+
+variable {𝕜 i j r s k l : Type*} [Field 𝕜]
+
+/-- Two pencils are strictly equivalent if one is obtained from the other by
+invertible constant operations on the row and column spaces. -/
+def strictOrbit [Fintype i] [Fintype j] [DecidableEq i] [DecidableEq j]
+    (P : Pencil i j 𝕜) : Set (Pencil i j 𝕜) :=
+  { Q | ∃ L : (Matrix i i 𝕜)ˣ, ∃ R : (Matrix j j 𝕜)ˣ, sandwich L.val R.val P = Q }
+
+theorem zariskiClosure_mono {S T : Set (Pencil i j 𝕜)} (h : S ⊆ T) :
+    zariskiClosure S ⊆ zariskiClosure T := by
+  intro P hP f hf
+  exact hP f fun Q hQ => hf Q (h hQ)
+
+theorem zariskiClosure_of_subset_closed {S T : Set (Pencil i j 𝕜)}
+    (h : S ⊆ zariskiClosure T) : zariskiClosure S ⊆ zariskiClosure T := by
+  intro P hP f hf
+  exact hP f fun Q hQ => h hQ f hf
+
+/-- Polynomial substitutions of pencil coordinates respect closure. -/
+theorem pencilSubstitution_mem_zariskiClosure (φ : Pencil i j 𝕜 → Pencil r s 𝕜)
+    (lift : Coordinate r s → MvPolynomial (Coordinate i j) 𝕜)
+    (hlift : ∀ P x, MvPolynomial.eval (coordinates P) (lift x) = coordinates (φ P) x)
+    {S : Set (Pencil i j 𝕜)} {T : Set (Pencil r s 𝕜)}
+    (hST : ∀ P ∈ S, φ P ∈ T) {P : Pencil i j 𝕜} (hP : P ∈ zariskiClosure S) :
+    φ P ∈ zariskiClosure T := by
+  intro f hf
+  have heval (Q : Pencil i j 𝕜) :
+      MvPolynomial.eval (coordinates Q) (MvPolynomial.bind₁ lift f) =
+        MvPolynomial.eval (coordinates (φ Q)) f := by
+    change MvPolynomial.aeval (coordinates Q) (MvPolynomial.bind₁ lift f) =
+      MvPolynomial.aeval (coordinates (φ Q)) f
+    rw [MvPolynomial.aeval_bind₁, show (fun x => MvPolynomial.aeval (coordinates Q) (lift x)) =
+      coordinates (φ Q) from funext (hlift Q)]
+  exact (heval P).symm.trans (hP _ fun Q hQ => (heval Q).trans (hf _ (hST Q hQ)))
+
+/-- Constant row and column operations preserve closure whenever they preserve
+the source set. -/
+theorem sandwich_mem_zariskiClosure [Fintype i] [Fintype j]
+    (L : Matrix r i 𝕜) (R : Matrix j s 𝕜)
+    {S : Set (Pencil i j 𝕜)} {T : Set (Pencil r s 𝕜)}
+    (hST : ∀ P ∈ S, sandwich L R P ∈ T)
+    {P : Pencil i j 𝕜} (hP : P ∈ zariskiClosure S) :
+    sandwich L R P ∈ zariskiClosure T := by
+  let lift (x : Coordinate r s) : MvPolynomial (Coordinate i j) 𝕜 :=
+    (L.map MvPolynomial.C * Matrix.of (fun (i₀ : i) (j₀ : j) => MvPolynomial.X (x.1, i₀, j₀)) *
+      R.map MvPolynomial.C : Matrix r s (MvPolynomial (Coordinate i j) 𝕜)) x.2.1 x.2.2
+  refine pencilSubstitution_mem_zariskiClosure (sandwich L R) lift ?_ hST hP
+  intro Q x
+  let f := MvPolynomial.eval (coordinates Q)
+  change ((L.map MvPolynomial.C * Matrix.of (fun (i₀ : i) (j₀ : j) =>
+    MvPolynomial.X (x.1, i₀, j₀)) * R.map MvPolynomial.C).map f) x.2.1 x.2.2 = _
+  rw [Matrix.map_mul, Matrix.map_mul]
+  have hL : (L.map MvPolynomial.C).map f = L := by ext; simp [f]
+  have hR : (R.map MvPolynomial.C).map f = R := by ext; simp [f]
+  have hQ : (Matrix.of (fun (i₀ : i) (j₀ : j) => MvPolynomial.X (x.1, i₀, j₀))).map f = Q x.1 := by
+    ext
+    simp [f, coordinates]
+  rw [hL,hR,hQ]
+  rfl
+
+theorem strictOrbit_subset_of_mem [Fintype i] [Fintype j] [DecidableEq i] [DecidableEq j]
+    {P Q : Pencil i j 𝕜} (h : Q ∈ strictOrbit P) : strictOrbit Q ⊆ strictOrbit P := by
+  obtain ⟨A,B,rfl⟩ := h
+  rintro T ⟨L,R,rfl⟩
+  refine ⟨L*A,B*R,?_⟩
+  funext x
+  simp [sandwich, Matrix.mul_assoc]
+
+theorem strictOrbit_mem_symm [Fintype i] [Fintype j] [DecidableEq i] [DecidableEq j]
+    {P Q : Pencil i j 𝕜} (h : Q ∈ strictOrbit P) : P ∈ strictOrbit Q := by
+  obtain ⟨L,R,rfl⟩ := h
+  refine ⟨L⁻¹,R⁻¹,?_⟩
+  funext x
+  change L.inv * (L.val * P x * R.val) * R.inv = P x
+  rw [← Matrix.mul_assoc L.inv (L.val * P x) R.val,
+    ← Matrix.mul_assoc L.inv L.val (P x), L.inv_val, Matrix.one_mul,
+    Matrix.mul_assoc, R.val_inv, Matrix.mul_one]
+
+theorem strictOrbitClosure_trans [Fintype i] [Fintype j] [DecidableEq i] [DecidableEq j]
+    {P Q T : Pencil i j 𝕜} (hT : T ∈ zariskiClosure (strictOrbit Q))
+    (hQ : Q ∈ zariskiClosure (strictOrbit P)) : T ∈ zariskiClosure (strictOrbit P) := by
+  apply zariskiClosure_of_subset_closed _ hT
+  rintro W ⟨L,R,rfl⟩
+  exact sandwich_mem_zariskiClosure L.val R.val
+    (fun A hA => strictOrbit_subset_of_mem hA ⟨L,R,rfl⟩) hQ
+
+/-- Block direct sum of pencils, keeping the two matrix coordinates separate. -/
+def directSumPencil (P : Pencil i j 𝕜) (W : Pencil k l 𝕜) : Pencil (i ⊕ k) (j ⊕ l) 𝕜 :=
+  fun x => Matrix.fromBlocks (P x) 0 0 (W x)
+
+theorem directSum_mem_zariskiClosure (W : Pencil k l 𝕜)
+    {S : Set (Pencil i j 𝕜)} {T : Set (Pencil (i ⊕ k) (j ⊕ l) 𝕜)}
+    (hST : ∀ P ∈ S, directSumPencil P W ∈ T)
+    {P : Pencil i j 𝕜} (hP : P ∈ zariskiClosure S) :
+    directSumPencil P W ∈ zariskiClosure T := by
+  let lift (x : Coordinate (i ⊕ k) (j ⊕ l)) : MvPolynomial (Coordinate i j) 𝕜 :=
+    match x.2.1, x.2.2 with
+    | .inl a, .inl b => MvPolynomial.X (x.1,a,b)
+    | .inr a, .inr b => MvPolynomial.C (W x.1 a b)
+    | _, _ => 0
+  refine pencilSubstitution_mem_zariskiClosure (fun P => directSumPencil P W) lift ?_ hST hP
+  rintro Q ⟨x,a,b⟩
+  cases a <;> cases b <;> simp [lift, coordinates, directSumPencil]
+
+private def extendBlockUnit [Fintype i] [Fintype k] [DecidableEq i] [DecidableEq k]
+    (U : (Matrix i i 𝕜)ˣ) : (Matrix (i ⊕ k) (i ⊕ k) 𝕜)ˣ where
+  val := Matrix.fromBlocks U.val 0 0 1
+  inv := Matrix.fromBlocks U.inv 0 0 1
+  val_inv := by
+    simp [fromBlocks_multiply]
+  inv_val := by
+    simp [fromBlocks_multiply]
+
+theorem directSum_strictOrbitClosure [Fintype i] [Fintype j] [Fintype k] [Fintype l]
+    [DecidableEq i] [DecidableEq j] [DecidableEq k] [DecidableEq l]
+    (W : Pencil k l 𝕜) {P Q : Pencil i j 𝕜} (h : Q ∈ zariskiClosure (strictOrbit P)) :
+    directSumPencil Q W ∈ zariskiClosure (strictOrbit (directSumPencil P W)) := by
+  apply directSum_mem_zariskiClosure W _ h
+  rintro A ⟨L,R,rfl⟩
+  refine ⟨extendBlockUnit L,extendBlockUnit R,?_⟩
+  funext x
+  simp [extendBlockUnit,directSumPencil,sandwich,fromBlocks_multiply]
+
+theorem strictOrbitClosure_mem_network [Fintype i] [Fintype j] [DecidableEq i] [DecidableEq j]
+    {P Q : Pencil i j 𝕜} {a b : ℕ} (hQ : Q ∈ zariskiClosure (strictOrbit P))
+    (hP : P ∈ network a b) : Q ∈ network a b := by
+  apply zariskiClosure_of_subset_closed _ hQ
+  rintro T ⟨L,R,rfl⟩
+  exact sandwich_mem_network L.val R.val hP
+
+
+end TriangleTensorNetwork
+
+
+namespace TriangleTensorNetwork
+
+variable {𝕜 V i : Type*} [Field 𝕜] [AddCommGroup V] [Module 𝕜 V]
+
+/-- Slice matrices of the normalized pencil for an endomorphism. -/
+noncomputable def endPencil [Fintype i] [DecidableEq i]
+    (B : Module.Basis i 𝕜 V) (f : Module.End 𝕜 V) : Pencil i i 𝕜 :=
+  fun s => if s = 0 then 1 else LinearMap.toMatrix B B f
+
+theorem endPencil_mem_strictOrbit_of_basis [Fintype i] [DecidableEq i]
+    (B B' : Module.Basis i 𝕜 V) (f : Module.End 𝕜 V) :
+    endPencil B' f ∈ strictOrbit (endPencil B f) := by
+  let L : (Matrix i i 𝕜)ˣ :=
+    ⟨B'.toMatrix B, B.toMatrix B', B'.toMatrix_mul_toMatrix_flip B, B.toMatrix_mul_toMatrix_flip B'⟩
+  refine ⟨L,L⁻¹,?_⟩
+  funext s
+  by_cases hs : s = 0
+  · simp only [endPencil, sandwich, hs, if_pos, Matrix.mul_one]
+    change L.val * L.inv = 1
+    exact L.val_inv
+  · simp [endPencil, sandwich, hs,L]
+
+/-- A regular cyclic pencil degenerates to any singular pair of the same total size. -/
+theorem markedSingularPair_mem_cyclic_orbit_closure [Infinite 𝕜]
+    (u v : ℕ) (B : Module.Basis (Fin (u+v+1)) 𝕜 V) (f : Module.End 𝕜 V)
+    (z : V) (Bcyc : Module.Basis (Fin (u+v+1)) 𝕜 V)
+    (hcyc : ∀ i, Bcyc i = (f ^ (i : ℕ)) z) :
+    markedSingularPair u v ∈ zariskiClosure (strictOrbit (endPencil B f)) := by
+  obtain ⟨D,hD⟩ := exists_staircase_cyclic_basis u v f z Bcyc hcyc
+  let F := LinearMap.toMatrix D D f - chainShift (u+v+1)
+  have heq : staircasePencil F = endPencil D f := by
+    funext s
+    by_cases hs : s = 0
+    · simp [staircasePencil,endPencil,hs]
+    · simp [staircasePencil,endPencil,hs,F]
+  have h := markedSingularPair_mem_staircase_orbit_closure u v F hD
+  change markedSingularPair u v ∈ zariskiClosure (strictOrbit (staircasePencil F)) at h
+  rw [heq] at h
+  exact zariskiClosure_mono (strictOrbit_subset_of_mem (endPencil_mem_strictOrbit_of_basis B D f)) h
+
+
+end TriangleTensorNetwork
+
+
+namespace TriangleTensorNetwork
+
+open Matrix
+
+variable {𝕜 i j r s : Type*} [Field 𝕜]
+
+/-- Relabel the row and column coordinates of both pencil slices. -/
+def reindexPencil (er : r ≃ i) (ec : s ≃ j) (P : Pencil i j 𝕜) : Pencil r s 𝕜 :=
+  fun t => (P t).submatrix er ec
+
+theorem reindexPencil_mem_zariskiClosure (er : r ≃ i) (ec : s ≃ j)
+    {S : Set (Pencil i j 𝕜)} {T : Set (Pencil r s 𝕜)}
+    (hST : ∀ P ∈ S, reindexPencil er ec P ∈ T)
+    {P : Pencil i j 𝕜} (hP : P ∈ zariskiClosure S) :
+    reindexPencil er ec P ∈ zariskiClosure T := by
+  apply pencilSubstitution_mem_zariskiClosure (reindexPencil er ec)
+    (fun x => MvPolynomial.X (x.1,er x.2.1,ec x.2.2)) _ hST hP
+  intro P x
+  simp [coordinates, reindexPencil]
+
+theorem reindexPencil_strictOrbit [Fintype i] [Fintype j] [Fintype r] [Fintype s]
+    [DecidableEq i] [DecidableEq j] [DecidableEq r] [DecidableEq s]
+    (er : r ≃ i) (ec : s ≃ j) {P Q : Pencil i j 𝕜} (hQ : Q ∈ strictOrbit P) :
+    reindexPencil er ec Q ∈ strictOrbit (reindexPencil er ec P) := by
+  obtain ⟨L,R,rfl⟩ := hQ
+  refine ⟨Units.map (Matrix.reindexAlgEquiv 𝕜 𝕜 er.symm).toMonoidHom L,
+    Units.map (Matrix.reindexAlgEquiv 𝕜 𝕜 ec.symm).toMonoidHom R,?_⟩
+  funext t
+  change L.val.submatrix er er * (P t).submatrix er ec * R.val.submatrix ec ec =
+    (L.val * P t * R.val).submatrix er ec
+  rw [Matrix.submatrix_mul_equiv,Matrix.submatrix_mul_equiv]
+
+theorem reindexPencil_strictOrbitClosure [Fintype i] [Fintype j] [Fintype r] [Fintype s]
+    [DecidableEq i] [DecidableEq j] [DecidableEq r] [DecidableEq s]
+    (er : r ≃ i) (ec : s ≃ j) {P Q : Pencil i j 𝕜} (hQ : Q ∈ zariskiClosure (strictOrbit P)) :
+    reindexPencil er ec Q ∈ zariskiClosure (strictOrbit (reindexPencil er ec P)) :=
+  reindexPencil_mem_zariskiClosure er ec (fun _ h => reindexPencil_strictOrbit er ec h) hQ
+
+/-- Applying transpose to both slices swaps the row and column roles. -/
+def transposePencil (P : Pencil i j 𝕜) : Pencil j i 𝕜 := fun t => (P t)ᵀ
+
+private def transposeUnit (u : Type*) [Fintype u] [DecidableEq u] (U : (Matrix u u 𝕜)ˣ) :
+    (Matrix u u 𝕜)ˣ := ⟨U.valᵀ, U.invᵀ,
+      by rw [← Matrix.transpose_mul, U.inv_val, Matrix.transpose_one],
+      by rw [← Matrix.transpose_mul, U.val_inv, Matrix.transpose_one]⟩
+
+theorem transposePencil_strictOrbit [Fintype i] [Fintype j] [DecidableEq i] [DecidableEq j]
+    {P Q : Pencil i j 𝕜} (hQ : Q ∈ strictOrbit P) :
+    transposePencil Q ∈ strictOrbit (transposePencil P) := by
+  obtain ⟨L,R,rfl⟩ := hQ
+  refine ⟨transposeUnit j R,transposeUnit i L,?_⟩
+  funext t
+  simp [transposeUnit, transposePencil, sandwich, Matrix.transpose_mul, Matrix.mul_assoc]
+
+theorem transposePencil_strictOrbitClosure [Fintype i] [Fintype j] [DecidableEq i] [DecidableEq j]
+    {P Q : Pencil i j 𝕜} (hQ : Q ∈ zariskiClosure (strictOrbit P)) :
+    transposePencil Q ∈ zariskiClosure (strictOrbit (transposePencil P)) := by
+  apply pencilSubstitution_mem_zariskiClosure transposePencil
+    (fun x => MvPolynomial.X (x.1,x.2.2,x.2.1)) _
+    (fun _ h => transposePencil_strictOrbit h) hQ
+  intro P x
+  simp [coordinates, transposePencil]
+
+
+end TriangleTensorNetwork
+
+
+namespace TriangleTensorNetwork
+
+open Matrix
+
+variable {𝕜 i j p q : Type*} [Field 𝕜] [Infinite 𝕜]
+  [Fintype i] [Fintype j] [Fintype p] [Fintype q]
+  [DecidableEq i] [DecidableEq j] [DecidableEq p] [DecidableEq q]
+
+/-- A lower block coupling joins two pencils while retaining their diagonal blocks. -/
+def lowerCoupledPencil (A : Pencil i j 𝕜) (B : Pencil p q 𝕜) (C : Pencil p j 𝕜) :
+    Pencil (i ⊕ p) (j ⊕ q) 𝕜 := fun x => fromBlocks (A x) 0 (C x) (B x)
+
+private def scalarMatrixUnit (ι : Type*) [Fintype ι] [DecidableEq ι] (t : 𝕜) (ht : t ≠ 0) :
+    (Matrix ι ι 𝕜)ˣ where
+  val := t • 1
+  inv := t⁻¹ • 1
+  val_inv := by rw [Matrix.smul_mul, Matrix.mul_smul, Matrix.one_mul, smul_smul,
+    mul_inv_cancel₀ ht, one_smul]
+  inv_val := by rw [Matrix.smul_mul, Matrix.mul_smul, Matrix.one_mul, smul_smul,
+    inv_mul_cancel₀ ht, one_smul]
+
+private def lowerScale (ι κ : Type*) [Fintype ι] [Fintype κ] [DecidableEq ι] [DecidableEq κ]
+    (t : 𝕜) (ht : t ≠ 0) : (Matrix (ι ⊕ κ) (ι ⊕ κ) 𝕜)ˣ where
+  val := fromBlocks 1 0 0 (scalarMatrixUnit κ t ht).val
+  inv := fromBlocks 1 0 0 (scalarMatrixUnit κ t ht).inv
+  val_inv := by simp [fromBlocks_multiply]
+  inv_val := by simp [fromBlocks_multiply]
+
+/-- Scaling the off-diagonal block gives a degeneration from any coupled pencil
+to the direct sum of its diagonal blocks. -/
+theorem directSum_mem_lowerCoupled_orbit_closure (A : Pencil i j 𝕜) (B : Pencil p q 𝕜)
+    (C : Pencil p j 𝕜) :
+    directSumPencil A B ∈ zariskiClosure (strictOrbit (lowerCoupledPencil A B C)) := by
+  let γ : Pencil (i ⊕ p) (j ⊕ q) (Polynomial 𝕜) := fun x =>
+    fromBlocks ((A x).map Polynomial.C) 0 ((Polynomial.X : Polynomial 𝕜) • (C x).map Polynomial.C)
+      ((B x).map Polynomial.C)
+  have heval (t : 𝕜) : (fun x => (γ x).map (Polynomial.evalRingHom t)) =
+      lowerCoupledPencil A B (fun x => t • C x) := by
+    funext x
+    ext a b : 1
+    cases a <;> cases b <;> simp [γ, lowerCoupledPencil, Matrix.map_apply, smul_eq_mul]
+    exact mul_comm _ _
+  have h := pencilCurve_mem_zariskiClosure γ (Polynomial.X : Polynomial 𝕜) Polynomial.X_ne_zero
+    (strictOrbit (lowerCoupledPencil A B C)) ?_ 0
+  · rw [heval] at h
+    change lowerCoupledPencil A B (fun _ => 0) ∈ _
+    simpa only [zero_smul] using h
+  · intro t ht
+    have ht' : t ≠ 0 := by simpa using ht
+    rw [heval]
+    refine ⟨lowerScale i p t ht', lowerScale j q (t⁻¹) (inv_ne_zero ht'),?_⟩
+    funext x
+    simp [sandwich,lowerCoupledPencil,lowerScale,scalarMatrixUnit,fromBlocks_multiply,
+      Matrix.smul_mul,Matrix.mul_smul,smul_smul,inv_mul_cancel₀ ht']
+
+
+end TriangleTensorNetwork
+
+
+namespace TriangleTensorNetwork
+
+variable {𝕜 : Type*} [Field 𝕜]
+
+/-- Prefix of length v and a suffix of length n+1. -/
+abbrev ErosionOldStates (v n : ℕ) := Fin v ⊕ Fin (n+1)
+
+/-- After transferring one state from the suffix to the prefix. -/
+abbrev ErosionNewStates (v n : ℕ) := Fin (v+1) ⊕ Fin n
+
+noncomputable def erodeStd (ι : Type*) [Fintype ι] (i : ι) : ι → 𝕜 :=
+  Pi.basisFun 𝕜 ι i
+
+noncomputable def oldShort (v n j : ℕ) : ErosionOldStates v n → 𝕜 :=
+  if h : j < v then erodeStd _ (.inl ⟨j,h⟩) else 0
+
+noncomputable def oldLong (v n j : ℕ) : ErosionOldStates v n → 𝕜 :=
+  if h : j < n+1 then erodeStd _ (.inr ⟨j,h⟩) else 0
+
+noncomputable def newShort (v n j : ℕ) : ErosionOldStates v n → 𝕜 :=
+  if j = v then oldLong v n n else oldShort v n j
+
+private noncomputable def newLong (v n j : ℕ) : ErosionOldStates v n → 𝕜 :=
+  oldLong v n j - if n ≤ v+j then oldShort v n (v+j-n) else 0
+
+private noncomputable def colState (v n : ℕ) : (ErosionOldStates v n → 𝕜) →ₗ[𝕜]
+    (Option (ErosionOldStates v n) → 𝕜) :=
+  (Pi.basisFun 𝕜 _).constr 𝕜 (fun i => erodeStd _ (some i))
+
+noncomputable def erodeA (v n : ℕ) : (Option (ErosionOldStates v n) → 𝕜) →ₗ[𝕜]
+    (ErosionOldStates v n → 𝕜) :=
+  (Pi.basisFun 𝕜 _).constr 𝕜 (fun
+    | none => 0
+    | some i => erodeStd _ i)
+
+noncomputable def erodeB (v n : ℕ) : (Option (ErosionOldStates v n) → 𝕜) →ₗ[𝕜]
+    (ErosionOldStates v n → 𝕜) :=
+  (Pi.basisFun 𝕜 _).constr 𝕜 (fun
+    | none => newShort v n 0
+    | some (.inl j) => newShort v n (j.val+1)
+    | some (.inr j) => oldLong v n (j.val+1))
+
+private theorem erodeA_state (v n : ℕ) (x : ErosionOldStates v n → 𝕜) :
+    erodeA v n (colState v n x) = x := by
+  change ((erodeA v n).comp (colState v n)) x = (LinearMap.id (R := 𝕜)) x
+  congr 1
+  apply (Pi.basisFun 𝕜 _).ext
+  intro i
+  simp [erodeA,colState,erodeStd]
+
+private theorem erodeA_input (v n : ℕ) :
+    erodeA v n (erodeStd _ none) = (0 : ErosionOldStates v n → 𝕜) := by
+  simp [erodeA,erodeStd]
+
+private theorem erodeB_input (v n : ℕ) :
+    erodeB v n (erodeStd _ none) = (newShort v n 0 : ErosionOldStates v n → 𝕜) := by
+  simp [erodeB,erodeStd]
+
+private theorem erodeB_short (v n j : ℕ) (hj : j < v) :
+    erodeB v n (colState v n (oldShort v n j)) = (newShort v n (j+1) : ErosionOldStates v n → 𝕜) := by
+  simp [oldShort,hj,erodeB,colState,erodeStd]
+
+private theorem erodeB_long (v n j : ℕ) (hj : j < n+1) :
+    erodeB v n (colState v n (oldLong v n j)) = (oldLong v n (j+1) : ErosionOldStates v n → 𝕜) := by
+  simp [oldLong,hj,erodeB,colState,erodeStd]
+
+private noncomputable def erodeRowFamily (v n : ℕ) (i : ErosionNewStates v n) :
+    ErosionOldStates v n → 𝕜 := match i with
+  | .inl j => newShort v n j.val
+  | .inr j => newLong v n j.val
+
+private noncomputable def erodeColFamily (v n : ℕ) (i : Option (ErosionNewStates v n)) :
+    Option (ErosionOldStates v n) → 𝕜 := match i with
+  | none => erodeStd _ none
+  | some (.inl j) => colState v n (newShort v n j.val)
+  | some (.inr j) => colState v n (newLong v n j.val) -
+    if v+j.val+1 = n then erodeStd _ none else 0
+
+def erodeSuccessor (v n : ℕ) : Option (ErosionNewStates v n) →
+    Option (ErosionNewStates v n)
+  | none => some (.inl ⟨0,Nat.zero_lt_succ _⟩)
+  | some (.inl j) => if h : j.val+1 < v+1 then some (.inl ⟨j.val+1,h⟩) else none
+  | some (.inr j) => if h : j.val+1 < n then some (.inr ⟨j.val+1,h⟩) else none
+
+private theorem erodeA_colFamily (v n : ℕ) (j : Option (ErosionNewStates v n)) :
+    erodeA v n (erodeColFamily v n j) =
+      j.elim (0 : ErosionOldStates v n → 𝕜) (erodeRowFamily v n) := by
+  match j with
+  | none => exact erodeA_input v n
+  | some (.inl j) => exact erodeA_state _ _ _
+  | some (.inr j) =>
+    simp only [erodeColFamily,erodeRowFamily,Option.elim, map_sub,erodeA_state]
+    split_ifs <;> simp [erodeA_input]
+
+private theorem erodeB_colFamily_short (v n : ℕ) (j : Fin (v+1)) :
+    erodeB v n (erodeColFamily v n (some (.inl j))) =
+      (erodeSuccessor v n (some (.inl j))).elim (0 : ErosionOldStates v n → 𝕜) (erodeRowFamily v n) := by
+  have hj := j.isLt
+  by_cases h : j.val < v
+  · have hsucc : j.val+1 < v+1 := by omega
+    have hne : j.val ≠ v := by omega
+    simpa only [erodeColFamily, newShort, if_neg hne, erodeSuccessor, dif_pos hsucc,
+      Option.elim, erodeRowFamily] using (erodeB_short (𝕜 := 𝕜) v n j.val h)
+  · have heq : j.val = v := by omega
+    have hsucc : ¬ j.val+1 < v+1 := by omega
+    change erodeB v n (colState v n (newShort v n j.val)) = _
+    rw [heq, newShort, if_pos rfl, erodeB_long _ _ _ (Nat.lt_succ_self _)]
+    simp [erodeSuccessor, hsucc, oldLong]
+
+private theorem erodeB_colFamily_long (v n : ℕ) (j : Fin n) :
+    erodeB v n (erodeColFamily v n (some (.inr j))) =
+      (erodeSuccessor v n (some (.inr j))).elim (0 : ErosionOldStates v n → 𝕜) (erodeRowFamily v n) := by
+  have hj := j.isLt
+  simp only [erodeColFamily, newLong, map_sub, erodeB_long _ _ _ (by omega : j.val < n+1),
+    erodeSuccessor]
+  by_cases h : n ≤ v+j.val
+  · have hnot : v+j.val+1 ≠ n := by omega
+    have hs : v+j.val-n < v := by omega
+    have hsucc : n ≤ v+(j.val+1) := by omega
+    have hindex : v+j.val-n+1 = v+(j.val+1)-n := by omega
+    simp only [h,if_true,if_neg hnot,map_zero,sub_zero,erodeB_short _ _ _ hs,hindex]
+    by_cases hj' : j.val+1 < n
+    · have hne : v+(j.val+1)-n ≠ v := by omega
+      simp [hj',erodeRowFamily,newLong,hsucc,newShort,hne]
+    · have heq : j.val+1 = n := by omega
+      simp [heq,newShort]
+  · simp only [h,if_false,map_zero,sub_zero]
+    by_cases hcross : v+j.val+1 = n
+    · simp only [hcross,if_true,erodeB_input]
+      by_cases hj' : j.val+1 < n
+      · have hv : v ≠ 0 := by omega
+        have heq : v+(j.val+1)-n = 0 := by omega
+        have hsucc : n ≤ v+(j.val+1) := by omega
+        simp [hj',erodeRowFamily,newLong,newShort,Ne.symm hv,heq,hsucc]
+      · have heq : j.val+1 = n := by omega
+        have hv : v = 0 := by omega
+        simp [heq,hv,newShort]
+    · have hsucc : ¬ n ≤ v+(j.val+1) := by omega
+      have hj' : j.val+1 < n := by omega
+      simp [hcross,hj',erodeRowFamily,newLong,hsucc]
+
+private theorem erodeB_colFamily (v n : ℕ) (j : Option (ErosionNewStates v n)) :
+    erodeB v n (erodeColFamily v n j) =
+      (erodeSuccessor v n j).elim (0 : ErosionOldStates v n → 𝕜) (erodeRowFamily v n) := by
+  match j with
+  | none => exact erodeB_input v n
+  | some (.inl j) => exact erodeB_colFamily_short v n j
+  | some (.inr j) => exact erodeB_colFamily_long v n j
+
+private theorem erodeRowFamily_spans (v n : ℕ) :
+    ⊤ ≤ Submodule.span 𝕜 (Set.range (erodeRowFamily (𝕜 := 𝕜) v n)) := by
+  let W := Submodule.span 𝕜 (Set.range (erodeRowFamily (𝕜 := 𝕜) v n))
+  have hmem (i : ErosionNewStates v n) : erodeRowFamily v n i ∈ W :=
+    Submodule.subset_span ⟨i,rfl⟩
+  have hshort (j : ℕ) : oldShort v n j ∈ W := by
+    by_cases hj : j < v
+    · have hj' : j < v+1 := by omega
+      have hne : j ≠ v := by omega
+      simpa only [erodeRowFamily,newShort,if_neg hne] using hmem (.inl ⟨j,hj'⟩)
+    · simp [oldShort,hj,W]
+  change ⊤ ≤ W
+  rw [← (Pi.basisFun 𝕜 (ErosionOldStates v n)).span_eq]
+  apply Submodule.span_le.mpr
+  rintro x ⟨i,rfl⟩
+  change (Pi.basisFun 𝕜 _ i) ∈ W
+  cases i with
+  | inl j =>
+    simpa only [oldShort, dif_pos j.isLt, erodeStd,Fin.eta] using hshort j.val
+  | inr j =>
+    by_cases hj : j.val < n
+    · have hminus : (if n ≤ v+j.val then oldShort v n (v+j.val-n) else 0) ∈ W := by
+        split_ifs
+        · apply hshort
+        · exact W.zero_mem
+      have hsum := W.add_mem (hmem (.inr ⟨j.val,hj⟩)) hminus
+      simpa only [erodeRowFamily,newLong,sub_add_cancel,oldLong,dif_pos j.isLt,
+        erodeStd,Fin.eta] using hsum
+    · have hj' := j.isLt
+      have heq : (⟨n,Nat.lt_succ_self _⟩ : Fin (n+1)) = j := Fin.ext (show n = j.val by omega)
+      have hlast := hmem (.inl ⟨v,Nat.lt_succ_self v⟩)
+      change newShort v n v ∈ W at hlast
+      rw [newShort,if_pos rfl,oldLong,dif_pos (Nat.lt_succ_self n),heq] at hlast
+      exact hlast
+
+private theorem erodeColFamily_spans (v n : ℕ) :
+    ⊤ ≤ Submodule.span 𝕜 (Set.range (erodeColFamily (𝕜 := 𝕜) v n)) := by
+  let W := Submodule.span 𝕜 (Set.range (erodeColFamily (𝕜 := 𝕜) v n))
+  have hmem (i : Option (ErosionNewStates v n)) : erodeColFamily v n i ∈ W :=
+    Submodule.subset_span ⟨i,rfl⟩
+  have hinput : erodeStd _ none ∈ W := hmem none
+  have hrow (i : ErosionNewStates v n) : colState v n (erodeRowFamily v n i) ∈ W := by
+    cases i with
+    | inl j => exact hmem (some (.inl j))
+    | inr j =>
+      have hminus : (if v+j.val+1=n then erodeStd _ none else 0) ∈ W := by
+        split_ifs
+        · exact hinput
+        · exact W.zero_mem
+      simpa only [erodeColFamily,erodeRowFamily,sub_add_cancel] using
+        W.add_mem (hmem (some (.inr j))) hminus
+  have hstates : Submodule.span 𝕜 (Set.range (erodeRowFamily (𝕜 := 𝕜) v n)) ≤
+      W.comap (colState v n) := by
+    apply Submodule.span_le.mpr
+    rintro _ ⟨i,rfl⟩
+    exact hrow i
+  change ⊤ ≤ W
+  rw [← (Pi.basisFun 𝕜 (Option (ErosionOldStates v n))).span_eq]
+  apply Submodule.span_le.mpr
+  rintro x ⟨i,rfl⟩
+  change (Pi.basisFun 𝕜 _ i) ∈ W
+  cases i with
+  | none => exact hinput
+  | some i =>
+    have hi : erodeStd (ErosionOldStates v n) i ∈ (⊤ : Submodule 𝕜 (ErosionOldStates v n → 𝕜)) :=
+      Submodule.mem_top
+    have h := hstates (erodeRowFamily_spans v n hi)
+    change colState v n (erodeStd _ i) ∈ W at h
+    simpa only [colState,erodeStd,Module.Basis.constr_basis] using h
+
+/-- Splitting the rank-normalized coupled two-chain system into a right chain
+one longer and a regular nilpotent chain one shorter. -/
+theorem erosion_exists_chain_bases (v n : ℕ) :
+    ∃ (R : Module.Basis (ErosionNewStates v n) 𝕜 (ErosionOldStates v n → 𝕜))
+      (C : Module.Basis (Option (ErosionNewStates v n)) 𝕜 (Option (ErosionOldStates v n) → 𝕜)),
+      (∀ j, erodeA v n (C j) = j.elim 0 R) ∧
+      (∀ j, erodeB v n (C j) = (erodeSuccessor v n j).elim 0 R) ∧
+      (∀ h : v < n, R (.inr ⟨0, Nat.zero_lt_of_lt h⟩) = oldLong v n 0) := by
+  have hcard : Fintype.card (ErosionNewStates v n) = Fintype.card (ErosionOldStates v n) := by
+    simp [ErosionNewStates,ErosionOldStates]
+    omega
+  have hcardR := hcard.trans (Module.finrank_fintype_fun_eq_card 𝕜).symm
+  have hcardC : Fintype.card (Option (ErosionNewStates v n)) =
+      Module.finrank 𝕜 (Option (ErosionOldStates v n) → 𝕜) := by
+    simp [Module.finrank_fintype_fun_eq_card,hcard]
+  let R := basisOfTopLeSpanOfCardEqFinrank (erodeRowFamily v n) (erodeRowFamily_spans v n) hcardR
+  let C := basisOfTopLeSpanOfCardEqFinrank (erodeColFamily v n) (erodeColFamily_spans v n) hcardC
+  refine ⟨R,C,?_,?_,?_⟩
+  · simpa only [R,C,coe_basisOfTopLeSpanOfCardEqFinrank] using erodeA_colFamily (𝕜 := 𝕜) v n
+  · simpa only [R,C,coe_basisOfTopLeSpanOfCardEqFinrank] using erodeB_colFamily (𝕜 := 𝕜) v n
+  · intro h
+    have hne : ¬ n ≤ v := Nat.not_le.mpr h
+    simp [R,erodeRowFamily,newLong,hne]
+
+
+end TriangleTensorNetwork
+
+
+namespace TriangleTensorNetwork
+
+open Matrix
+
+variable {𝕜 : Type*} [Field 𝕜]
+
+/-- A right singular chain in its forward state-and-input presentation. -/
+def controlRightChain (v : ℕ) : Pencil (Fin v) (Option (Fin v)) 𝕜 := fun s =>
+  Matrix.of fun i j => if s = 0 then (if j = some i then 1 else 0)
+    else match j with
+    | none => if i.val = 0 then 1 else 0
+    | some j => if i.val = j.val + 1 then 1 else 0
+
+/-- A regular nilpotent chain normalized to the identity in its first slice. -/
+def nilpotentChain (n : ℕ) : Pencil (Fin n) (Fin n) 𝕜 :=
+  fun s => if s = 0 then 1 else chainShift n
+
+private def erodeLink (v n : ℕ) : Pencil (Fin (n+1)) (Option (Fin v)) 𝕜 := fun s =>
+  Matrix.of fun i j => if s = 0 then 0 else
+    match j with
+    | none => if i.val = n ∧ v = 0 then 1 else 0
+    | some j => if i.val = n ∧ j.val + 1 = v then 1 else 0
+
+/-- Put the input coordinate into the right-chain summand. -/
+def erodeColPartition (v n : ℕ) : (Option (Fin v) ⊕ Fin n) ≃ Option (Fin v ⊕ Fin n) where
+  toFun
+    | .inl none => none
+    | .inl (some i) => some (.inl i)
+    | .inr i => some (.inr i)
+  invFun
+    | none => .inl none
+    | some (.inl i) => .inl (some i)
+    | some (.inr i) => .inr i
+  left_inv := by
+    intro x
+    rcases x with (x|x)
+    · cases x <;> rfl
+    · rfl
+  right_inv := by
+    intro x
+    cases x with
+    | none => rfl
+    | some x => cases x <;> rfl
+
+private noncomputable def linearPencil {i j U V : Type*} [Finite i] [Fintype j]
+    [DecidableEq j] [AddCommGroup U]
+    [Module 𝕜 U] [AddCommGroup V] [Module 𝕜 V] (C : Module.Basis j 𝕜 U)
+    (R : Module.Basis i 𝕜 V) (A B : U →ₗ[𝕜] V) : Pencil i j 𝕜 :=
+  fun s => LinearMap.toMatrix C R (if s = 0 then A else B)
+
+private theorem linearPencil_mem_strictOrbit_of_basis {i j U V : Type*} [Fintype i] [Fintype j]
+    [DecidableEq i] [DecidableEq j] [AddCommGroup U] [Module 𝕜 U] [AddCommGroup V] [Module 𝕜 V]
+    (C C' : Module.Basis j 𝕜 U) (R R' : Module.Basis i 𝕜 V) (A B : U →ₗ[𝕜] V) :
+    linearPencil C' R' A B ∈ strictOrbit (linearPencil C R A B) := by
+  let LU : (Matrix i i 𝕜)ˣ :=
+    ⟨R'.toMatrix R, R.toMatrix R', R'.toMatrix_mul_toMatrix_flip R, R.toMatrix_mul_toMatrix_flip R'⟩
+  let RU : (Matrix j j 𝕜)ˣ :=
+    ⟨C.toMatrix C', C'.toMatrix C, C.toMatrix_mul_toMatrix_flip C', C'.toMatrix_mul_toMatrix_flip C⟩
+  refine ⟨LU,RU,?_⟩
+  funext s
+  change R'.toMatrix R * LinearMap.toMatrix C R (if s = 0 then A else B) * C.toMatrix C' =
+    LinearMap.toMatrix C' R' (if s = 0 then A else B)
+  rw [basis_toMatrix_mul_linearMap_toMatrix_mul_basis_toMatrix]
+
+private theorem reindexPencil_linearPencil {i j i' j' U V : Type*} [Finite i] [Finite i']
+    [Fintype j] [Fintype j'] [DecidableEq j] [DecidableEq j']
+    [AddCommGroup U] [Module 𝕜 U] [AddCommGroup V] [Module 𝕜 V]
+    (er : i' ≃ i) (ec : j' ≃ j) (C : Module.Basis j 𝕜 U) (R : Module.Basis i 𝕜 V)
+    (A B : U →ₗ[𝕜] V) :
+    reindexPencil er ec (linearPencil C R A B) = linearPencil (C.reindex ec.symm) (R.reindex er.symm) A B := by
+  funext s
+  ext i j : 1
+  simp [reindexPencil,linearPencil,LinearMap.toMatrix_apply,Module.Basis.repr_reindex]
+
+omit [Field 𝕜] in
+private theorem reindexPencil_reindexPencil {i j r s u w : Type*} (a : r ≃ i) (b : s ≃ j)
+    (c : u ≃ r) (d : w ≃ s) (P : Pencil i j 𝕜) :
+    reindexPencil c d (reindexPencil a b P) = reindexPencil (c.trans a) (d.trans b) P := rfl
+
+private theorem erodeA_repr (v n : ℕ) {i : ErosionOldStates v n}
+    (j : Option (ErosionOldStates v n)) :
+    (LinearMap.toMatrix (Pi.basisFun 𝕜 _) (Pi.basisFun 𝕜 _) (erodeA v n)) i j =
+      if j = some i then 1 else 0 := by
+  cases j <;> simp [erodeA, erodeStd, LinearMap.toMatrix_apply, Pi.single_apply, eq_comm]
+
+private theorem erodeOld_is_coupled (v n : ℕ) :
+    reindexPencil (.refl _) (erodeColPartition v (n+1))
+      (linearPencil (Pi.basisFun 𝕜 _) (Pi.basisFun 𝕜 _) (erodeA v n) (erodeB v n)) =
+      lowerCoupledPencil (controlRightChain v) (nilpotentChain (n+1)) (erodeLink v n) := by
+  funext s
+  ext i j : 1
+  by_cases hs : s = 0
+  · cases i <;> rcases j with (_|_)
+    all_goals try cases ‹Option (Fin v)›
+    all_goals simp [hs,linearPencil,reindexPencil,erodeColPartition,erodeA_repr,lowerCoupledPencil,
+      controlRightChain,nilpotentChain,erodeLink,Matrix.one_apply,eq_comm]
+  · cases i with
+    | inl i =>
+      rcases j with (j|j)
+      · cases j with
+        | none =>
+          by_cases hv : v = 0
+          · have := i.isLt; omega
+          · have hv' : 0 < v := Nat.zero_lt_of_ne_zero hv
+            have he (a b : Fin v) : a = b ↔ a.val = b.val := ⟨fun e => congrArg Fin.val e,Fin.ext⟩
+            simp [hs,linearPencil,reindexPencil,erodeColPartition,lowerCoupledPencil,controlRightChain,
+              LinearMap.toMatrix_apply,erodeB,erodeStd,newShort,oldShort,hv,Ne.symm hv,hv',Pi.single_apply,he]
+        | some j =>
+          by_cases hj : j.val+1 = v
+          · have hi := i.isLt
+            have hne : i.val ≠ v := by omega
+            simp [hs,linearPencil,reindexPencil,erodeColPartition,lowerCoupledPencil,controlRightChain,
+              LinearMap.toMatrix_apply,erodeB,erodeStd,newShort,oldLong,hj,hne]
+          · have hlt : j.val+1 < v := by have := j.isLt; omega
+            have he (a b : Fin v) : a = b ↔ a.val = b.val := ⟨fun e => congrArg Fin.val e,Fin.ext⟩
+            simp [hs,linearPencil,reindexPencil,erodeColPartition,lowerCoupledPencil,controlRightChain,
+              LinearMap.toMatrix_apply,erodeB,erodeStd,newShort,oldShort,hj,Ne.symm hj,hlt,he,Pi.single_apply]
+      · by_cases hj : j.val < n <;>
+          simp [hs,linearPencil,reindexPencil,erodeColPartition,lowerCoupledPencil,
+            LinearMap.toMatrix_apply,erodeB,erodeStd,oldLong,hj,Pi.single_apply]
+    | inr i =>
+      rcases j with (j|j)
+      · cases j with
+        | none =>
+          by_cases hv : v = 0
+          · have he (a b : Fin (n+1)) : a = b ↔ a.val = b.val := ⟨fun e => congrArg Fin.val e,Fin.ext⟩
+            simp [hs,linearPencil,reindexPencil,erodeColPartition,lowerCoupledPencil,erodeLink,
+              LinearMap.toMatrix_apply,erodeB,erodeStd,newShort,oldLong,hv,he,Pi.single_apply]
+          · have hv' : 0 < v := Nat.zero_lt_of_ne_zero hv
+            simp [hs,linearPencil,reindexPencil,erodeColPartition,lowerCoupledPencil,erodeLink,
+              LinearMap.toMatrix_apply,erodeB,erodeStd,newShort,oldShort,hv,Ne.symm hv,hv',Pi.single_apply]
+        | some j =>
+          by_cases hj : j.val+1 = v
+          · have he (a b : Fin (n+1)) : a = b ↔ a.val = b.val := ⟨fun e => congrArg Fin.val e,Fin.ext⟩
+            simp [hs,linearPencil,reindexPencil,erodeColPartition,lowerCoupledPencil,erodeLink,
+              LinearMap.toMatrix_apply,erodeB,erodeStd,newShort,oldLong,hj,he,Pi.single_apply]
+          · by_cases hlt : j.val+1 < v <;>
+              simp [hs,linearPencil,reindexPencil,erodeColPartition,lowerCoupledPencil,erodeLink,
+                LinearMap.toMatrix_apply,erodeB,erodeStd,newShort,oldShort,hj,hlt]
+      · by_cases hj : j.val < n
+        · have he (a b : Fin (n+1)) : a = b ↔ a.val = b.val := ⟨fun e => congrArg Fin.val e,Fin.ext⟩
+          simp [hs,linearPencil,reindexPencil,erodeColPartition,lowerCoupledPencil,nilpotentChain,chainShift,
+            LinearMap.toMatrix_apply,erodeB,erodeStd,oldLong,hj,he,Pi.single_apply]
+        · have hi := i.isLt
+          have hne : i.val ≠ j.val+1 := by omega
+          simp [hs,linearPencil,reindexPencil,erodeColPartition,lowerCoupledPencil,nilpotentChain,chainShift,
+            LinearMap.toMatrix_apply,erodeB,erodeStd,oldLong,hj,hne]
+
+
+private def stateProjectionPencil {i : Type*} [DecidableEq i] (σ : Option i → Option i) :
+    Pencil i (Option i) 𝕜 :=
+  fun s => Matrix.of fun i j => if (if s = 0 then j else σ j) = some i then 1 else 0
+
+private theorem erodeNew_is_projection (v n : ℕ) (R : Module.Basis (ErosionNewStates v n) 𝕜
+      (ErosionOldStates v n → 𝕜))
+    (C : Module.Basis (Option (ErosionNewStates v n)) 𝕜 (Option (ErosionOldStates v n) → 𝕜))
+    (hA : ∀ j, erodeA v n (C j) = j.elim 0 R)
+    (hB : ∀ j, erodeB v n (C j) = (erodeSuccessor v n j).elim 0 R) :
+    linearPencil C R (erodeA v n) (erodeB v n) = stateProjectionPencil (erodeSuccessor v n) := by
+  funext s
+  ext i j : 1
+  by_cases hs : s = 0
+  · simp only [linearPencil,hs,if_pos,LinearMap.toMatrix_apply,hA,stateProjectionPencil,Matrix.of_apply]
+    cases j <;> simp [Finsupp.single_apply]
+  · simp only [linearPencil,hs,if_false,LinearMap.toMatrix_apply,hB,stateProjectionPencil,Matrix.of_apply]
+    cases erodeSuccessor v n j <;> simp [Finsupp.single_apply]
+
+private theorem erodeProjection_is_directSum (v n : ℕ) :
+    reindexPencil (.refl _) (erodeColPartition (v+1) n)
+      (stateProjectionPencil (𝕜 := 𝕜) (erodeSuccessor v n)) =
+      directSumPencil (controlRightChain (v+1)) (nilpotentChain n) := by
+  funext s
+  ext i j : 1
+  cases i <;> rcases j with (_|_)
+  all_goals try cases ‹Option (Fin (v+1))›
+  all_goals by_cases hs : s = 0
+  all_goals simp [hs, reindexPencil, erodeColPartition, stateProjectionPencil, directSumPencil,
+    controlRightChain, nilpotentChain, erodeSuccessor, chainShift, Matrix.one_apply]
+  all_goals
+    split_ifs <;> try rfl
+    all_goals simp only [Fin.ext_iff, Fin.val_zero, Fin.val_mk, exists_prop] at *
+    all_goals omega
+
+private noncomputable def erodeStateEquiv (v n : ℕ) : ErosionOldStates v n ≃ ErosionNewStates v n :=
+  Fintype.equivOfCardEq (by simp [ErosionOldStates,ErosionNewStates]; omega)
+
+private noncomputable def erodeColumnEquiv (v n : ℕ) :
+    (Option (Fin v) ⊕ Fin (n+1)) ≃ (Option (Fin (v+1)) ⊕ Fin n) :=
+  (erodeColPartition v (n+1)).trans
+    ((Equiv.optionCongr (erodeStateEquiv v n)).trans (erodeColPartition (v+1) n).symm)
+
+/-- Move a single state from the regular nilpotent chain to the right singular chain.
+The displayed direct sum is a degeneration of the resulting two blocks. -/
+theorem nilpotent_erosion_orbit_closure [Infinite 𝕜] (v n : ℕ) :
+    directSumPencil (controlRightChain (𝕜 := 𝕜) v) (nilpotentChain (n+1)) ∈ zariskiClosure (strictOrbit
+      (reindexPencil (erodeStateEquiv v n) (erodeColumnEquiv v n)
+        (directSumPencil (controlRightChain (v+1)) (nilpotentChain n)))) := by
+  obtain ⟨R,C,hA,hB,_⟩ := erosion_exists_chain_bases (𝕜 := 𝕜) v n
+  let er := erodeStateEquiv v n
+  let ec := Equiv.optionCongr er
+  let D := (Pi.basisFun 𝕜 (Option (ErosionOldStates v n)))
+  let E := (Pi.basisFun 𝕜 (ErosionOldStates v n))
+  have h := linearPencil_mem_strictOrbit_of_basis D (C.reindex ec.symm) E (R.reindex er.symm)
+    (erodeA v n) (erodeB v n)
+  rw [← reindexPencil_linearPencil er ec, erodeNew_is_projection v n R C hA hB] at h
+  have h' := reindexPencil_strictOrbit (.refl _) (erodeColPartition v (n+1)) h
+  rw [erodeOld_is_coupled] at h'
+  have hidx : reindexPencil (.refl _) (erodeColPartition v (n+1))
+      (reindexPencil er ec (stateProjectionPencil (𝕜 := 𝕜) (erodeSuccessor v n))) =
+      reindexPencil er (erodeColumnEquiv v n) (directSumPencil (controlRightChain (v+1)) (nilpotentChain n)) := by
+    rw [← erodeProjection_is_directSum, reindexPencil_reindexPencil, reindexPencil_reindexPencil]
+    have hec : (erodeColPartition v (n+1)).trans ec =
+        (erodeColumnEquiv v n).trans (erodeColPartition (v+1) n) := by
+      ext x : 1
+      simp [erodeColumnEquiv, ec, er]
+    rw [hec]
+    rfl
+  rw [hidx] at h'
+  exact zariskiClosure_mono (strictOrbit_subset_of_mem (strictOrbit_mem_symm h'))
+    (directSum_mem_lowerCoupled_orbit_closure _ _ _)
+
+
+/-- Supply an extra input whose first slice vanishes and whose second slice
+is the first coordinate of the longer chain. -/
+private noncomputable def balanceInput (v n : ℕ) (s : Fin 2) : ErosionOldStates v n → 𝕜 :=
+  if s = 0 then 0 else oldLong v n 0
+
+private noncomputable def appendLinearInput {i j U V : Type*} [Finite i] [Fintype j]
+    [DecidableEq j] [AddCommGroup U] [Module 𝕜 U] [AddCommGroup V] [Module 𝕜 V]
+    (C : Module.Basis j 𝕜 U) (R : Module.Basis i 𝕜 V) (A B : U →ₗ[𝕜] V) (y : Fin 2 → V) :
+    Pencil i (j ⊕ Unit) 𝕜 :=
+  fun s => Matrix.fromCols (linearPencil C R A B s) (R.toMatrix (fun _ => y s))
+
+private theorem appendLinearInput_mem_strictOrbit_of_basis {i j U V : Type*}
+    [Fintype i] [Fintype j] [DecidableEq i] [DecidableEq j]
+    [AddCommGroup U] [Module 𝕜 U] [AddCommGroup V] [Module 𝕜 V]
+    (C C' : Module.Basis j 𝕜 U) (R R' : Module.Basis i 𝕜 V) (A B : U →ₗ[𝕜] V)
+    (y : Fin 2 → V) :
+    appendLinearInput C' R' A B y ∈ strictOrbit (appendLinearInput C R A B y) := by
+  let L : (Matrix i i 𝕜)ˣ :=
+    ⟨R'.toMatrix R, R.toMatrix R', R'.toMatrix_mul_toMatrix_flip R, R.toMatrix_mul_toMatrix_flip R'⟩
+  let U : (Matrix (j ⊕ Unit) (j ⊕ Unit) 𝕜)ˣ :=
+    ⟨Matrix.fromBlocks (C.toMatrix C') 0 0 1, Matrix.fromBlocks (C'.toMatrix C) 0 0 1,
+      by simp [Matrix.fromBlocks_multiply], by simp [Matrix.fromBlocks_multiply]⟩
+  refine ⟨L,U,?_⟩
+  funext s
+  change R'.toMatrix R * Matrix.fromCols (linearPencil C R A B s) (R.toMatrix (fun _ : Unit => y s)) *
+    Matrix.fromBlocks (C.toMatrix C') 0 0 (1 : Matrix Unit Unit 𝕜) =
+    Matrix.fromCols (linearPencil C' R' A B s) (R'.toMatrix (fun _ : Unit => y s))
+  rw [Matrix.mul_fromCols, Matrix.fromCols_mul_fromBlocks]
+  simp only [Matrix.mul_zero, zero_add, add_zero, Matrix.mul_one,
+    Module.Basis.toMatrix_mul_toMatrix]
+  unfold linearPencil
+  rw [basis_toMatrix_mul_linearMap_toMatrix_mul_basis_toMatrix]
+
+private theorem reindexPencil_appendLinearInput {i j i' j' U V : Type*} [Finite i] [Finite i']
+    [Fintype j] [Fintype j'] [DecidableEq j] [DecidableEq j']
+    [AddCommGroup U] [Module 𝕜 U] [AddCommGroup V] [Module 𝕜 V]
+    (er : i' ≃ i) (ec : j' ≃ j) (C : Module.Basis j 𝕜 U) (R : Module.Basis i 𝕜 V)
+    (A B : U →ₗ[𝕜] V) (y : Fin 2 → V) :
+    reindexPencil er (ec.sumCongr (.refl Unit)) (appendLinearInput C R A B y) =
+      appendLinearInput (C.reindex ec.symm) (R.reindex er.symm) A B y := by
+  have h := reindexPencil_linearPencil er ec C R A B
+  funext s
+  ext i j : 1
+  cases j with
+  | inl j => exact congrArg (fun P : Pencil i' j' 𝕜 => P s i j) h
+  | inr j => simp [reindexPencil,appendLinearInput,Module.Basis.toMatrix_apply,Module.Basis.repr_reindex]
+
+private def balanceColPartition (v n : ℕ) :
+    (Option (Fin v) ⊕ Option (Fin n)) ≃ (Option (Fin v ⊕ Fin n) ⊕ Unit) where
+  toFun
+    | .inl j => .inl (erodeColPartition v n (.inl j))
+    | .inr none => .inr ()
+    | .inr (some j) => .inl (some (.inr j))
+  invFun
+    | .inl none => .inl none
+    | .inl (some (.inl j)) => .inl (some j)
+    | .inl (some (.inr j)) => .inr (some j)
+    | .inr _ => .inr none
+  left_inv := by
+    intro x
+    rcases x with (x|x) <;> cases x <;> rfl
+  right_inv := by
+    intro x
+    rcases x with (x|x)
+    · cases x with
+      | none => rfl
+      | some x => cases x <;> rfl
+    · cases x
+      rfl
+
+private def balanceLink (v n : ℕ) : Pencil (Fin (n+1)) (Option (Fin v)) 𝕜 := erodeLink v n
+
+private theorem balanceOld_is_coupled (v n : ℕ) :
+    reindexPencil (.refl _) (balanceColPartition v (n+1))
+      (appendLinearInput (Pi.basisFun 𝕜 _) (Pi.basisFun 𝕜 _) (erodeA v n) (erodeB v n) (balanceInput v n)) =
+      lowerCoupledPencil (controlRightChain v) (controlRightChain (n+1)) (balanceLink v n) := by
+  have h := erodeOld_is_coupled (𝕜 := 𝕜) v n
+  funext s
+  ext i j : 1
+  cases j with
+  | inl j =>
+    have hh := congrArg (fun P : Pencil (Fin v ⊕ Fin (n+1)) (Option (Fin v) ⊕ Fin (n+1)) 𝕜 => P s i (.inl j)) h
+    cases i <;> simpa [reindexPencil,appendLinearInput,balanceColPartition,lowerCoupledPencil,balanceLink] using hh
+  | inr j =>
+    cases j with
+    | some j =>
+      have hh := congrArg (fun P : Pencil (Fin v ⊕ Fin (n+1)) (Option (Fin v) ⊕ Fin (n+1)) 𝕜 => P s i (.inr j)) h
+      cases i with
+      | inl i => simpa [reindexPencil,appendLinearInput,balanceColPartition,lowerCoupledPencil,erodeColPartition] using hh
+      | inr i =>
+        by_cases hs : s = 0
+        · simpa [reindexPencil,appendLinearInput,balanceColPartition,lowerCoupledPencil,erodeColPartition,
+            hs,controlRightChain,nilpotentChain,Matrix.one_apply,eq_comm] using hh
+        · simpa [reindexPencil,appendLinearInput,balanceColPartition,lowerCoupledPencil,erodeColPartition,
+            hs,controlRightChain,nilpotentChain,chainShift] using hh
+    | none =>
+      cases i with
+      | inl i =>
+        by_cases hs : s = 0 <;>
+          simp [reindexPencil,appendLinearInput,balanceColPartition,lowerCoupledPencil,balanceInput,
+            hs,oldLong,erodeStd,Module.Basis.toMatrix_apply,Pi.single_apply]
+      | inr i =>
+        by_cases hs : s = 0
+        · simp [reindexPencil,appendLinearInput,balanceColPartition,lowerCoupledPencil,balanceInput,
+            hs,controlRightChain,Module.Basis.toMatrix_apply]
+        · have he : i = (⟨0,Nat.zero_lt_succ n⟩ : Fin (n+1)) ↔ i.val = 0 :=
+            ⟨fun e => congrArg Fin.val e,fun e => Fin.ext e⟩
+          simp [reindexPencil,appendLinearInput,balanceColPartition,lowerCoupledPencil,balanceInput,
+            hs,controlRightChain,oldLong,erodeStd,Module.Basis.toMatrix_apply,Pi.single_apply,he]
+
+private theorem balanceNew_is_directSum (v n : ℕ) (hv : v < n)
+    (R : Module.Basis (ErosionNewStates v n) 𝕜 (ErosionOldStates v n → 𝕜))
+    (C : Module.Basis (Option (ErosionNewStates v n)) 𝕜 (Option (ErosionOldStates v n) → 𝕜))
+    (hA : ∀ j, erodeA v n (C j) = j.elim 0 R)
+    (hB : ∀ j, erodeB v n (C j) = (erodeSuccessor v n j).elim 0 R)
+    (h0 : R (.inr ⟨0, Nat.zero_lt_of_lt hv⟩) = oldLong v n 0) :
+    reindexPencil (.refl _) (balanceColPartition (v+1) n)
+      (appendLinearInput C R (erodeA v n) (erodeB v n) (balanceInput v n)) =
+      directSumPencil (controlRightChain (v+1)) (controlRightChain n) := by
+  have h := erodeNew_is_projection v n R C hA hB
+  have hp := erodeProjection_is_directSum (𝕜 := 𝕜) v n
+  rw [← h] at hp
+  funext s
+  ext i j : 1
+  cases j with
+  | inl j =>
+    have hh := congrArg (fun P : Pencil (Fin (v+1) ⊕ Fin n) (Option (Fin (v+1)) ⊕ Fin n) 𝕜 => P s i (.inl j)) hp
+    cases i <;> simpa [reindexPencil,appendLinearInput,balanceColPartition,directSumPencil] using hh
+  | inr j =>
+    cases j with
+    | some j =>
+      have hh := congrArg (fun P : Pencil (Fin (v+1) ⊕ Fin n) (Option (Fin (v+1)) ⊕ Fin n) 𝕜 => P s i (.inr j)) hp
+      cases i with
+      | inl i => simpa [reindexPencil,appendLinearInput,balanceColPartition,directSumPencil,erodeColPartition] using hh
+      | inr i =>
+        by_cases hs : s = 0
+        · simpa [reindexPencil,appendLinearInput,balanceColPartition,directSumPencil,erodeColPartition,
+            hs,controlRightChain,nilpotentChain,Matrix.one_apply,eq_comm] using hh
+        · simpa [reindexPencil,appendLinearInput,balanceColPartition,directSumPencil,erodeColPartition,
+            hs,controlRightChain,nilpotentChain,chainShift] using hh
+    | none =>
+      cases i with
+      | inl i =>
+        by_cases hs : s = 0 <;>
+          simp [reindexPencil,appendLinearInput,balanceColPartition,directSumPencil,balanceInput,
+            hs,← h0,Module.Basis.toMatrix_apply,Finsupp.single_apply]
+      | inr i =>
+        by_cases hs : s = 0
+        · simp [reindexPencil,appendLinearInput,balanceColPartition,directSumPencil,balanceInput,
+            hs,controlRightChain,Module.Basis.toMatrix_apply]
+        · have he : (⟨0,Nat.zero_lt_of_lt hv⟩ : Fin n) = i ↔ i.val = 0 :=
+            ⟨fun e => (congrArg Fin.val e).symm,fun e => Fin.ext e.symm⟩
+          simp [reindexPencil,appendLinearInput,balanceColPartition,directSumPencil,balanceInput,
+            hs,controlRightChain,← h0,Module.Basis.toMatrix_apply,Finsupp.single_apply,he]
+
+private noncomputable def balanceColumnEquiv (v n : ℕ) :
+    (Option (Fin v) ⊕ Option (Fin (n+1))) ≃ (Option (Fin (v+1)) ⊕ Option (Fin n)) :=
+  (balanceColPartition v (n+1)).trans
+    (((Equiv.optionCongr (erodeStateEquiv v n)).sumCongr (.refl Unit)).trans (balanceColPartition (v+1) n).symm)
+
+/-- Two right singular chains whose lengths differ by at least two are limits of
+the two chains obtained by transferring one state from the longer to the shorter. -/
+theorem right_chain_balance_orbit_closure [Infinite 𝕜] (v n : ℕ) (hv : v < n) :
+    directSumPencil (controlRightChain (𝕜 := 𝕜) v) (controlRightChain (n+1)) ∈ zariskiClosure (strictOrbit
+      (reindexPencil (erodeStateEquiv v n) (balanceColumnEquiv v n)
+        (directSumPencil (controlRightChain (v+1)) (controlRightChain n)))) := by
+  obtain ⟨R,C,hA,hB,h0⟩ := erosion_exists_chain_bases (𝕜 := 𝕜) v n
+  let er := erodeStateEquiv v n
+  let ec := Equiv.optionCongr er
+  let D := (Pi.basisFun 𝕜 (Option (ErosionOldStates v n)))
+  let E := (Pi.basisFun 𝕜 (ErosionOldStates v n))
+  have h := appendLinearInput_mem_strictOrbit_of_basis D (C.reindex ec.symm) E (R.reindex er.symm)
+    (erodeA v n) (erodeB v n) (balanceInput v n)
+  rw [← reindexPencil_appendLinearInput er ec] at h
+  have h' := reindexPencil_strictOrbit (.refl _) (balanceColPartition v (n+1)) h
+  rw [balanceOld_is_coupled] at h'
+  have hidx : reindexPencil (.refl _) (balanceColPartition v (n+1))
+      (reindexPencil er (ec.sumCongr (.refl Unit))
+        (appendLinearInput C R (erodeA v n) (erodeB v n) (balanceInput v n))) =
+      reindexPencil er (balanceColumnEquiv v n) (directSumPencil (controlRightChain (v+1)) (controlRightChain n)) := by
+    rw [← balanceNew_is_directSum v n hv R C hA hB (h0 hv),
+      reindexPencil_reindexPencil, reindexPencil_reindexPencil]
+    have hec : (balanceColPartition v (n+1)).trans (ec.sumCongr (.refl Unit)) =
+        (balanceColumnEquiv v n).trans (balanceColPartition (v+1) n) := by
+      ext x : 1
+      simp [balanceColumnEquiv, ec, er]
+    rw [hec]
+    rfl
+  rw [hidx] at h'
+  exact zariskiClosure_mono (strictOrbit_subset_of_mem (strictOrbit_mem_symm h'))
+    (directSum_mem_lowerCoupled_orbit_closure _ _ _)
+
+
+end TriangleTensorNetwork
+
+
+namespace TriangleTensorNetwork
+
+open Matrix
+
+variable {𝕜 i j r s u w : Type*} [Field 𝕜]
+  [Fintype i] [Fintype j] [Fintype r] [Fintype s] [Fintype u] [Fintype w]
+  [DecidableEq i] [DecidableEq j] [DecidableEq r] [DecidableEq s] [DecidableEq u] [DecidableEq w]
+
+/-- An orbit-closure relation allowing relabeling of row and column types. -/
+def ReindexedOrbitClosure (P : Pencil i j 𝕜) (Q : Pencil r s 𝕜) : Prop :=
+  ∃ e : i ≃ r, ∃ f : j ≃ s, P ∈ zariskiClosure (strictOrbit (reindexPencil e f Q))
+
+theorem reindexedOrbitClosure_refl (P : Pencil i j 𝕜) : ReindexedOrbitClosure P P := by
+  refine ⟨.refl _,.refl _,?_⟩
+  intro f hf
+  exact hf P ⟨1,1,by funext s; simp [sandwich]; rfl⟩
+
+omit [Fintype u] [Fintype w] [DecidableEq u] [DecidableEq w] in
+theorem reindexedOrbitClosure_trans {P : Pencil i j 𝕜} {Q : Pencil r s 𝕜} {T : Pencil u w 𝕜}
+    (hPQ : ReindexedOrbitClosure P Q) (hQT : ReindexedOrbitClosure Q T) :
+    ReindexedOrbitClosure P T := by
+  obtain ⟨e,f,hP⟩ := hPQ
+  obtain ⟨g,k,hQ⟩ := hQT
+  refine ⟨e.trans g,f.trans k,?_⟩
+  have h := reindexPencil_strictOrbitClosure e f hQ
+  rw [show reindexPencil e f (reindexPencil g k T) = reindexPencil (e.trans g) (f.trans k) T from rfl] at h
+  exact strictOrbitClosure_trans hP h
+
+theorem reindexedOrbitClosure_of_strictOrbit {P Q : Pencil i j 𝕜} (h : P ∈ strictOrbit Q) :
+    ReindexedOrbitClosure P Q := by
+  refine ⟨.refl _, .refl _, ?_⟩
+  intro f hf
+  exact hf P h
+
+omit [Fintype r] [Fintype s] [DecidableEq r] [DecidableEq s] in
+theorem reindexedOrbitClosure_directSum (W : Pencil u w 𝕜) {P : Pencil i j 𝕜} {Q : Pencil r s 𝕜}
+    (h : ReindexedOrbitClosure P Q) : ReindexedOrbitClosure (directSumPencil P W) (directSumPencil Q W) := by
+  obtain ⟨e,f,hP⟩ := h
+  refine ⟨e.sumCongr (.refl _),f.sumCongr (.refl _),?_⟩
+  have H := directSum_strictOrbitClosure W hP
+  have heq : reindexPencil (e.sumCongr (.refl u)) (f.sumCongr (.refl w)) (directSumPencil Q W) =
+        directSumPencil (reindexPencil e f Q) W := by
+    funext x
+    ext a b : 1
+    cases a <;> cases b <;> rfl
+  rw [heq]
+  exact H
+
+omit [Fintype r] [Fintype s] [DecidableEq r] [DecidableEq s] in
+theorem reindexedOrbitClosure_transpose {P : Pencil i j 𝕜} {Q : Pencil r s 𝕜}
+    (h : ReindexedOrbitClosure P Q) : ReindexedOrbitClosure (transposePencil P) (transposePencil Q) := by
+  obtain ⟨e,f,hP⟩ := h
+  exact ⟨f,e,transposePencil_strictOrbitClosure hP⟩
+
+omit [DecidableEq r] [DecidableEq s] in
+theorem reindexedOrbitClosure_mem_network {P : Pencil i j 𝕜} {Q : Pencil r s 𝕜} {a b : ℕ}
+    (hPQ : ReindexedOrbitClosure P Q) (hQ : Q ∈ network a b) : P ∈ network a b := by
+  obtain ⟨e,f,hP⟩ := hPQ
+  exact strictOrbitClosure_mem_network hP (submatrix_mem_network e f hQ)
+
+/-- Erode any prescribed number of states from one nilpotent regular block into
+one right singular chain. -/
+theorem nilpotent_trim_orbit_closure [Infinite 𝕜] (v n k : ℕ) (hk : k ≤ n) :
+    ReindexedOrbitClosure (directSumPencil (controlRightChain (𝕜 := 𝕜) v) (nilpotentChain n))
+      (directSumPencil (controlRightChain (v+k)) (nilpotentChain (n-k))) := by
+  induction k generalizing v n with
+  | zero =>
+    simp only [Nat.add_zero, Nat.sub_zero]
+    exact reindexedOrbitClosure_refl _
+  | succ k ih =>
+    cases n with
+    | zero => omega
+    | succ n =>
+      have hone : ReindexedOrbitClosure
+          (directSumPencil (controlRightChain (𝕜 := 𝕜) v) (nilpotentChain (n+1)))
+          (directSumPencil (controlRightChain (v+1)) (nilpotentChain n)) :=
+        ⟨_,_,nilpotent_erosion_orbit_closure v n⟩
+      have h := reindexedOrbitClosure_trans hone (ih (v+1) n (by omega))
+      have hnum : v+1+k = v+(k+1) := by omega
+      have hsub : n+1-(k+1) = n-k := by omega
+      let result (l m : ℕ) := ReindexedOrbitClosure
+        (directSumPencil (controlRightChain (𝕜 := 𝕜) v) (nilpotentChain (n+1)))
+        (directSumPencil (controlRightChain l) (nilpotentChain m))
+      change result (v+(k+1)) (n+1-(k+1))
+      rw [← hnum,hsub]
+      exact h
+
+/-- Add a scalar multiple of the first slice to the second slice. -/
+def shearPencil (c : 𝕜) (P : Pencil i j 𝕜) : Pencil i j 𝕜 := fun x =>
+  if x = 0 then P x else P x + c • P 0
+
+theorem shearPencil_strictOrbitClosure (c : 𝕜) {P Q : Pencil i j 𝕜}
+    (h : P ∈ zariskiClosure (strictOrbit Q)) :
+    shearPencil c P ∈ zariskiClosure (strictOrbit (shearPencil c Q)) := by
+  let lift (x : Coordinate i j) : MvPolynomial (Coordinate i j) 𝕜 :=
+    if x.1 = 0 then MvPolynomial.X x
+    else MvPolynomial.X x + MvPolynomial.C c * MvPolynomial.X (0,x.2.1,x.2.2)
+  refine pencilSubstitution_mem_zariskiClosure (shearPencil c) lift ?_ ?_ h
+  · intro R x
+    by_cases hx : x.1 = 0 <;> simp [lift,coordinates,shearPencil,hx,smul_eq_mul]
+  · rintro T ⟨L,R,rfl⟩
+    refine ⟨L,R,?_⟩
+    funext x
+    by_cases hx : x = 0 <;> simp [shearPencil,sandwich,hx,Matrix.mul_add,Matrix.add_mul,
+      Matrix.mul_smul,Matrix.smul_mul]
+
+omit [Fintype r] [Fintype s] [DecidableEq r] [DecidableEq s] in
+theorem reindexedOrbitClosure_shear (c : 𝕜) {P : Pencil i j 𝕜} {Q : Pencil r s 𝕜}
+    (h : ReindexedOrbitClosure P Q) : ReindexedOrbitClosure (shearPencil c P) (shearPencil c Q) := by
+  obtain ⟨e,f,hP⟩ := h
+  refine ⟨e,f,?_⟩
+  have heq : shearPencil c (reindexPencil e f Q) = reindexPencil e f (shearPencil c Q) := by
+    funext x
+    ext a b : 1
+    by_cases hx : x = 0 <;> simp [shearPencil,reindexPencil,hx]
+  exact heq ▸ shearPencil_strictOrbitClosure c hP
+
+omit [Fintype i] [Fintype j] [Fintype r] [Fintype s]
+  [DecidableEq i] [DecidableEq j] [DecidableEq r] [DecidableEq s] in
+theorem shearPencil_directSum (c : 𝕜) (P : Pencil i j 𝕜) (Q : Pencil r s 𝕜) :
+    shearPencil c (directSumPencil P Q) = directSumPencil (shearPencil c P) (shearPencil c Q) := by
+  funext x
+  ext a b : 1
+  cases a <;> cases b <;> by_cases hx : x = 0 <;> simp [directSumPencil,shearPencil,hx]
+
+/-- The regular Jordan pencil with eigenvalue c in the normalized chart. -/
+def shiftedNilpotentChain (c : 𝕜) (n : ℕ) : Pencil (Fin n) (Fin n) 𝕜 :=
+  shearPencil c (nilpotentChain n)
+
+theorem shifted_trim_orbit_closure_of_right_shear [Infinite 𝕜] (c : 𝕜)
+    (hS : ∀ v : ℕ, shearPencil c (controlRightChain v) ∈ strictOrbit (controlRightChain v))
+    (v n k : ℕ) (hk : k ≤ n) : ReindexedOrbitClosure
+      (directSumPencil (controlRightChain v) (shiftedNilpotentChain c n))
+      (directSumPencil (controlRightChain (v+k)) (shiftedNilpotentChain c (n-k))) := by
+  have hfirst := reindexedOrbitClosure_directSum (shiftedNilpotentChain c n)
+    (reindexedOrbitClosure_of_strictOrbit (strictOrbit_mem_symm (hS v)))
+  rw [shiftedNilpotentChain, ← shearPencil_directSum] at hfirst
+  have hlast := reindexedOrbitClosure_directSum (shiftedNilpotentChain c (n-k))
+    (reindexedOrbitClosure_of_strictOrbit (hS (v+k)))
+  rw [shiftedNilpotentChain, ← shearPencil_directSum] at hlast
+  exact reindexedOrbitClosure_trans hfirst (reindexedOrbitClosure_trans
+    (reindexedOrbitClosure_shear c (nilpotent_trim_orbit_closure v n k hk)) hlast)
+
+
+end TriangleTensorNetwork
+
+
+namespace TriangleTensorNetwork
+
+open Polynomial
+
+variable {𝕜 : Type*} [Field 𝕜]
+
+/-- The companion matrix obtained from multiplication by the residue class of X. -/
+noncomputable def monicCompanion (p : Polynomial 𝕜) (hp : p.Monic) :
+    Matrix (Fin p.natDegree) (Fin p.natDegree) 𝕜 :=
+  Algebra.leftMulMatrix (AdjoinRoot.powerBasis hp.ne_zero).basis (AdjoinRoot.powerBasis hp.ne_zero).gen
+
+theorem monicCompanion_charpoly (p : Polynomial 𝕜) (hp : p.Monic) :
+    (monicCompanion p hp).charpoly = p := by
+  exact (charpoly_leftMulMatrix (AdjoinRoot.powerBasis hp.ne_zero)).trans
+    (AdjoinRoot.minpoly_powerBasis_gen_of_monic hp)
+
+theorem monicCompanion_aeval_eq_zero (p : Polynomial 𝕜) (hp : p.Monic) {q : Polynomial 𝕜}
+    (hq : p ∣ q) : aeval (monicCompanion p hp) q = 0 := by
+  obtain ⟨s,rfl⟩ := hq
+  have hz : aeval (monicCompanion p hp) p = 0 :=
+    congrArg (aeval (monicCompanion p hp)) (monicCompanion_charpoly p hp).symm |>.trans
+      (Matrix.aeval_self_charpoly _)
+  rw [map_mul, hz, zero_mul]
+
+/-- Specialize the companion pencil of any prescribed monic polynomial to a
+singular pair of the same size. -/
+theorem markedSingularPair_mem_companion_orbit_closure [Infinite 𝕜] (u v : ℕ)
+    (p : Polynomial 𝕜) (hp : p.Monic) (hdeg : p.natDegree = u+v+1) :
+    markedSingularPair (𝕜 := 𝕜) u v ∈ zariskiClosure (strictOrbit
+      (reindexPencil (finCongr hdeg.symm) (finCongr hdeg.symm)
+        (fun s : Fin 2 => if s = 0 then 1 else monicCompanion p hp))) := by
+  let D := AdjoinRoot.powerBasis hp.ne_zero
+  let e : Fin D.dim ≃ Fin (u+v+1) := finCongr hdeg
+  let B : Module.Basis (Fin (u+v+1)) 𝕜 (AdjoinRoot p) := D.basis.reindex e
+  let f := Algebra.lmul 𝕜 (AdjoinRoot p) D.gen
+  have hfpow (j : ℕ) : (f ^ j) 1 = D.gen ^ j := by
+    induction j with
+    | zero => simp
+    | succ j ih =>
+      rw [pow_succ',Module.End.mul_apply, ih]
+      change D.gen * D.gen^j = D.gen^(j+1)
+      exact (pow_succ' _ _).symm
+  have hcyc (i : Fin (u+v+1)) : B i = (f ^ (i : ℕ)) 1 := by
+    rw [hfpow, show B i = D.basis (e.symm i) from Module.Basis.reindex_apply _ _ _]
+    exact D.basis_eq_pow (e.symm i)
+  have h := markedSingularPair_mem_cyclic_orbit_closure u v B f 1 B hcyc
+  convert h using 3
+  funext s
+  ext i j : 1
+  by_cases hs : s = 0
+  · simp [reindexPencil, endPencil, hs, Matrix.one_apply]
+  · simp only [reindexPencil, Matrix.submatrix_apply, endPencil]
+    rw [if_neg hs, if_neg hs]
+    change (LinearMap.toMatrix D.basis D.basis f) (e.symm i) (e.symm j) =
+      (LinearMap.toMatrix B B f) i j
+    simp only [LinearMap.toMatrix_apply,B,Module.Basis.reindex_apply,Module.Basis.repr_reindex_apply]
+
+
+end TriangleTensorNetwork
+
+
+namespace TriangleTensorNetwork
+
+open Matrix
+
+variable {𝕜 : Type*} [Field 𝕜]
+
+private def pairingRows (u v : ℕ) : (Option (Fin u) ⊕ Fin v) ≃ Fin (u+v+1) :=
+  (((Equiv.optionCongr Fin.revPerm).trans (finSuccEquiv' (Fin.last u)).symm).sumCongr (.refl _)).trans
+    (finSumFinEquiv.trans (finCongr (by omega)))
+
+private def pairingCols (u v : ℕ) : (Fin u ⊕ Option (Fin v)) ≃ Fin (u+v+1) :=
+  (Equiv.sumCongr (Fin.revPerm : Fin u ≃ Fin u) (finSuccEquiv v).symm).trans
+    (finSumFinEquiv.trans (finCongr (show u+(v+1) = u+v+1 by omega)))
+
+private theorem pairingRows_none (u v : ℕ) : (pairingRows u v (.inl none)).val = u := by
+  simp [pairingRows,finSumFinEquiv_apply_left]
+
+private theorem pairingRows_some (u v : ℕ) (i : Fin u) :
+    (pairingRows u v (.inl (some i))).val = u-(i.val+1) := by
+  simp [pairingRows,finSumFinEquiv_apply_left,Fin.rev]
+
+private theorem pairingRows_right (u v : ℕ) (i : Fin v) :
+    (pairingRows u v (.inr i)).val = u+1+i.val := by
+  simp [pairingRows,finSumFinEquiv_apply_right]
+
+private theorem pairingCols_left (u v : ℕ) (i : Fin u) :
+    (pairingCols u v (.inl i)).val = u-(i.val+1) := by
+  simp [pairingCols,finSumFinEquiv_apply_left,Fin.rev]
+
+private theorem pairingCols_none (u v : ℕ) : (pairingCols u v (.inr none)).val = u := by
+  simp [pairingCols,finSumFinEquiv_apply_right]
+
+private theorem pairingCols_some (u v : ℕ) (i : Fin v) :
+    (pairingCols u v (.inr (some i))).val = u+(i.val+1) := by
+  simp [pairingCols,finSumFinEquiv_apply_right]
+
+private theorem markedSingularPair_is_directSum (u v : ℕ) :
+    reindexPencil (pairingRows u v) (pairingCols u v) (markedSingularPair (𝕜 := 𝕜) u v) =
+      directSumPencil (transposePencil (controlRightChain u)) (controlRightChain v) := by
+  funext s
+  ext i j : 1
+  cases i <;> cases j
+  all_goals try cases ‹Option (Fin u)›
+  all_goals try cases ‹Option (Fin v)›
+  all_goals by_cases hs : s = 0
+  all_goals
+    simp only [reindexPencil, Matrix.submatrix_apply, markedSingularPair, hs, if_pos, if_neg,
+      Matrix.diagonal_apply, chainShift, Matrix.of_apply, directSumPencil, transposePencil,
+      Matrix.transpose_apply, controlRightChain, Matrix.fromBlocks_apply₁₁, Matrix.fromBlocks_apply₁₂,
+      Matrix.fromBlocks_apply₂₁, Matrix.fromBlocks_apply₂₂, Matrix.zero_apply]
+  all_goals
+    simp only [hs, ite_true, ite_false, Matrix.of_apply, Option.some.injEq, reduceCtorEq,
+      not_false_eq_true, Fin.ext_iff, pairingRows_none, pairingRows_some, pairingRows_right,
+      pairingCols_left, pairingCols_none, pairingCols_some]
+  all_goals
+    try split_ifs <;> try rfl
+    all_goals omega
+
+/-- A companion pencil of arbitrary prescribed monic characteristic polynomial
+degenerates to the left and right singular chains of the same total size. -/
+theorem singularPair_mem_companion_orbit_closure [Infinite 𝕜] (u v : ℕ)
+    (p : Polynomial 𝕜) (hp : p.Monic) (hdeg : p.natDegree = u+v+1) :
+    ReindexedOrbitClosure (directSumPencil (transposePencil (controlRightChain u)) (controlRightChain v))
+      (fun s : Fin 2 => if s = 0 then 1 else monicCompanion p hp) := by
+  have h := markedSingularPair_mem_companion_orbit_closure u v p hp hdeg
+  have h' := reindexPencil_strictOrbitClosure (pairingRows u v) (pairingCols u v) h
+  rw [markedSingularPair_is_directSum] at h'
+  exact ⟨(pairingRows u v).trans (finCongr hdeg.symm), (pairingCols u v).trans (finCongr hdeg.symm), h'⟩
+
+
+end TriangleTensorNetwork
+
+end
+
+section
+
+open scoped BigOperators
+
+namespace TriangleTensorNetwork
+
+variable {𝕜 σ : Type*} [Field 𝕜]
+
+private theorem tangent_monomial_coeff (d : σ →₀ ℕ) (z : 𝕜) (v : σ → 𝕜)
+    (w : σ → Polynomial 𝕜) (m : ℕ) :
+    (MvPolynomial.eval₂Hom Polynomial.C (fun i => Polynomial.X * (Polynomial.C (v i) +
+      Polynomial.X * w i)) (MvPolynomial.monomial d z)).coeff m =
+    if d.degree = m then MvPolynomial.eval v (MvPolynomial.monomial d z)
+    else if m < d.degree then 0 else
+      (MvPolynomial.eval₂Hom Polynomial.C (fun i => Polynomial.X * (Polynomial.C (v i) +
+        Polynomial.X * w i)) (MvPolynomial.monomial d z)).coeff m := by
+  classical
+  have hh : (MvPolynomial.eval₂Hom Polynomial.C (fun i => Polynomial.X *
+      (Polynomial.C (v i) + Polynomial.X * w i)) (MvPolynomial.monomial d z)) =
+      Polynomial.X ^ d.degree * (Polynomial.C z * d.prod fun i n =>
+        (Polynomial.C (v i) + Polynomial.X * w i) ^ n) := by
+    simp only [MvPolynomial.eval₂Hom_monomial, mul_pow, Finsupp.prod,
+      Finset.prod_mul_distrib, Finset.prod_pow_eq_pow_sum, Finsupp.degree_apply]
+    ring
+  by_cases hm : d.degree = m
+  · subst m
+    rw [if_pos rfl, hh, Polynomial.coeff_X_pow_mul', if_pos le_rfl, Nat.sub_self,
+      Polynomial.coeff_zero_eq_eval_zero, MvPolynomial.eval_monomial]
+    change (Polynomial.evalRingHom 0) (Polynomial.C z * d.prod fun i n =>
+      (Polynomial.C (v i) + Polynomial.X * w i) ^ n) = z * d.prod fun i n => v i ^ n
+    simp only [Finsupp.prod, map_mul, map_prod, map_pow, map_add, Polynomial.coe_evalRingHom,
+      Polynomial.eval_X, Polynomial.eval_C, zero_mul, add_zero]
+  · rw [if_neg hm]
+    split_ifs with h
+    · rw [hh, Polynomial.coeff_X_pow_mul', if_neg (not_le.mpr h)]
+    · rfl
+
+/-- A polynomial vanishing on a family of curves through a fixed point is zero if
+each direction occurs as the linear term of one of the curves. -/
+theorem eq_zero_of_surjective_polynomial_tangents [Infinite 𝕜] (f : MvPolynomial σ 𝕜) (p : σ → 𝕜)
+    (h : ∀ v : σ → 𝕜, ∃ w : σ → Polynomial 𝕜,
+      MvPolynomial.eval₂Hom Polynomial.C (fun i => Polynomial.C (p i) +
+        Polynomial.X * (Polynomial.C (v i) + Polynomial.X * w i)) f = 0) : f = 0 := by
+  classical
+  let g := MvPolynomial.bind₁ (fun i => MvPolynomial.C (p i) + MvPolynomial.X i) f
+  have hg (v : σ → 𝕜) : ∃ w : σ → Polynomial 𝕜,
+      MvPolynomial.eval₂Hom Polynomial.C (fun i => Polynomial.X * (Polynomial.C (v i) +
+        Polynomial.X * w i)) g = 0 := by
+    obtain ⟨w, hw⟩ := h v
+    refine ⟨w, ?_⟩
+    change MvPolynomial.aeval _ (MvPolynomial.bind₁ _ f) = 0
+    rw [MvPolynomial.aeval_bind₁]
+    have hh : (fun i => MvPolynomial.aeval (fun j => Polynomial.X * (Polynomial.C (v j) +
+        Polynomial.X * w j)) (MvPolynomial.C (p i) + MvPolynomial.X i)) =
+        fun i => Polynomial.C (p i) + Polynomial.X * (Polynomial.C (v i) + Polynomial.X * w i) := by
+      funext i
+      simp only [map_add, MvPolynomial.aeval_C, MvPolynomial.aeval_X, Polynomial.algebraMap_eq]
+    rw [show _ = _ from hh]
+    exact hw
+  have hg0 : g = 0 := by
+    by_contra hne
+    have hex : ∃ m, MvPolynomial.homogeneousComponent m g ≠ 0 := by
+      by_contra! hh
+      apply hne
+      rw [← MvPolynomial.sum_homogeneousComponent (φ := g)]
+      simp [hh]
+    let m := Nat.find hex
+    have hm : MvPolynomial.homogeneousComponent m g ≠ 0 := Nat.find_spec hex
+    apply hm
+    apply MvPolynomial.funext
+    intro v
+    obtain ⟨w, hw⟩ := hg v
+    have hcoeff := congrArg (fun z : Polynomial 𝕜 => z.coeff m) hw
+    simp only [Polynomial.coeff_zero] at hcoeff
+    rw [map_zero]
+    refine Eq.trans ?_ hcoeff
+    rw [MvPolynomial.homogeneousComponent_apply, map_sum, Finset.sum_filter]
+    conv_rhs => arg 1; arg 2; rw [g.as_sum]
+    simp only [map_sum, Polynomial.finsetSum_coeff]
+    apply Finset.sum_congr rfl
+    intro d hd
+    rw [tangent_monomial_coeff]
+    by_cases he : d.degree = m
+    · simp [he]
+    · rcases lt_or_gt_of_ne he with hlt | hgt
+      · have hsmall : MvPolynomial.homogeneousComponent d.degree g = 0 := by
+          exact not_not.mp (Nat.find_min hex hlt)
+        have hs := congrArg (MvPolynomial.coeff d) hsmall
+        simp [MvPolynomial.coeff_homogeneousComponent] at hs
+        exact (MvPolynomial.mem_support_iff.mp hd hs).elim
+      · simp [he, hgt]
+  apply MvPolynomial.funext
+  intro z
+  have hzero := congrArg (MvPolynomial.eval (fun i => z i - p i)) hg0
+  change MvPolynomial.aeval (fun i => z i - p i) (MvPolynomial.bind₁ _ f) = _ at hzero
+  rw [MvPolynomial.aeval_bind₁] at hzero
+  have hh : (fun i => MvPolynomial.aeval (fun j => z j - p j)
+      (MvPolynomial.C (p i) + MvPolynomial.X i)) = z := by
+    funext i
+    simp only [map_add, MvPolynomial.aeval_C, MvPolynomial.aeval_X,
+      Algebra.algebraMap_self, RingHom.id_apply]
+    abel
+  rw [show _ = _ from hh] at hzero
+  exact hzero
+
+open Matrix
+
+set_option maxHeartbeats 3000000 in
+/-- Surjectivity of the infinitesimal row-column action implies density of the
+strict orbit over any infinite field. -/
+theorem zariskiClosure_eq_univ_of_surjective_strict_tangent [Infinite 𝕜]
+    {i j : Type*} [Fintype i] [Fintype j] [DecidableEq i] [DecidableEq j]
+    (P : Pencil i j 𝕜) (S : Set (Pencil i j 𝕜))
+    (horbit : ∀ L : (Matrix i i 𝕜)ˣ, ∀ R : (Matrix j j 𝕜)ˣ, sandwich L.val R.val P ∈ S)
+    (htangent : ∀ V : Pencil i j 𝕜, ∃ (L : Matrix i i 𝕜) (R : Matrix j j 𝕜),
+      ∀ s, L * P s + P s * R = V s) : zariskiClosure S = Set.univ := by
+  classical
+  apply Set.eq_univ_of_forall
+  intro Q f hf
+  suffices f = 0 by simp [this]
+  apply eq_zero_of_surjective_polynomial_tangents f (coordinates P)
+  intro v
+  let V : Pencil i j 𝕜 := fun s => Matrix.of fun a b => v (s, a, b)
+  obtain ⟨L, R, hLR⟩ := htangent V
+  let Lp : Matrix i i (Polynomial 𝕜) := 1 + (Polynomial.X : Polynomial 𝕜) • L.map Polynomial.C
+  let Rp : Matrix j j (Polynomial 𝕜) := 1 + (Polynomial.X : Polynomial 𝕜) • R.map Polynomial.C
+  let d : Polynomial 𝕜 := Lp.det * Rp.det
+  let γ : Pencil i j (Polynomial 𝕜) := fun s => Lp * (P s).map Polynomial.C * Rp
+  have hle (t : 𝕜) : Lp.map (Polynomial.evalRingHom t) = 1 + t • L := by
+    ext a b : 1
+    by_cases hab : a = b <;> simp [Lp, Matrix.map_apply, hab, smul_eq_mul] <;> exact mul_comm _ _
+  have hre (t : 𝕜) : Rp.map (Polynomial.evalRingHom t) = 1 + t • R := by
+    ext a b : 1
+    by_cases hab : a = b <;> simp [Rp, Matrix.map_apply, hab, smul_eq_mul] <;> exact mul_comm _ _
+  have hd : d ≠ 0 := by
+    intro hz
+    have H : (Polynomial.evalRingHom (0 : 𝕜)) d ≠ 0 := by
+      change (Polynomial.evalRingHom 0) (Lp.det * Rp.det) ≠ 0
+      rw [map_mul, RingHom.map_det, RingHom.map_det, RingHom.mapMatrix_apply,
+        RingHom.mapMatrix_apply, hle, hre]
+      simp
+    rw [hz, map_zero] at H
+    exact H rfl
+  have hγt (t : 𝕜) (ht : d.eval t ≠ 0) : (fun s => (γ s).map (Polynomial.evalRingHom t)) ∈ S := by
+    change (Polynomial.evalRingHom t) (Lp.det * Rp.det) ≠ 0 at ht
+    rw [map_mul, RingHom.map_det, RingHom.map_det, RingHom.mapMatrix_apply,
+      RingHom.mapMatrix_apply, hle, hre, mul_ne_zero_iff] at ht
+    have hl : IsUnit (1 + t • L) := (Matrix.isUnit_iff_isUnit_det _).mpr (isUnit_iff_ne_zero.mpr ht.1)
+    have hr : IsUnit (1 + t • R) := (Matrix.isUnit_iff_isUnit_det _).mpr (isUnit_iff_ne_zero.mpr ht.2)
+    convert horbit hl.unit hr.unit using 1
+    funext s
+    have hPe : ((P s).map Polynomial.C).map (Polynomial.evalRingHom t) = P s := by
+      ext a b : 1
+      simp [Matrix.map_apply]
+    simp only [γ, sandwich, Matrix.map_mul, hle, hPe, hre, IsUnit.unit_spec]
+  have hz : MvPolynomial.eval₂Hom Polynomial.C (coordinates γ) f = 0 := by
+    apply Polynomial.funext
+    intro t
+    have h := pencilCurve_mem_zariskiClosure γ d hd S hγt t f hf
+    change (Polynomial.evalRingHom t) (MvPolynomial.eval₂Hom Polynomial.C (coordinates γ) f) = _
+    rw [MvPolynomial.map_eval₂Hom]
+    have H : (Polynomial.evalRingHom t).comp Polynomial.C = RingHom.id 𝕜 := by ext c <;> simp
+    rw [H]
+    have hs : (fun x => (Polynomial.evalRingHom t) (coordinates γ x)) =
+        coordinates (fun s => (γ s).map (Polynomial.evalRingHom t)) := by
+      funext ⟨s,a,b⟩
+      rfl
+    rw [hs, Polynomial.eval_zero]
+    exact h
+  let w : Coordinate i j → Polynomial 𝕜 := fun x => Polynomial.C ((L * P x.1 * R) x.2.1 x.2.2)
+  refine ⟨w, ?_⟩
+  have he : (fun x => Polynomial.C (coordinates P x) + Polynomial.X *
+      (Polynomial.C (v x) + Polynomial.X * w x)) = coordinates γ := by
+    funext ⟨s, a, b⟩
+    change Polynomial.C (P s a b) + Polynomial.X * (Polynomial.C (v (s,a,b)) +
+      Polynomial.X * Polynomial.C ((L * P s * R) a b)) = (Lp * (P s).map Polynomial.C * Rp) a b
+    have hv : v (s,a,b) = (L * P s + P s * R) a b :=
+      (congrArg (fun M : Matrix i j 𝕜 => M a b) (hLR s)).symm
+    rw [hv, Matrix.add_apply, map_add]
+    simp only [Lp, Rp, Matrix.add_mul, Matrix.mul_add, Matrix.one_mul, Matrix.mul_one,
+      Matrix.smul_mul, Matrix.mul_smul, ← Matrix.map_mul, Matrix.add_apply,
+      Matrix.smul_apply, Matrix.map_apply, smul_eq_mul]
+    ring
+  rw [he]
+  exact hz
+
+end TriangleTensorNetwork
+
+end
+
+section
+
+namespace TriangleTensorNetwork
+
+open Matrix
+
+variable {𝕜 : Type*} [Field 𝕜]
+
+private def diagonalFromLeft (D : ℕ → ℕ → 𝕜) (r : ℕ) : ℕ → 𝕜
+  | 0 => D r 0
+  | c+1 => D r (c+1) + diagonalFromLeft D (r-1) c
+
+private def diagonalFromRight (D : ℕ → ℕ → 𝕜) (m r : ℕ) : ℕ → 𝕜
+  | 0 => 0
+  | d+1 => diagonalFromRight D m (r+1) d - D (r+1) (m-d)
+
+private def tangentDiagonal (D : ℕ → ℕ → 𝕜) (m r c : ℕ) : 𝕜 :=
+  if c < r then diagonalFromLeft D r c else diagonalFromRight D m r (m-c)
+
+private theorem tangentDiagonal_step (D : ℕ → ℕ → 𝕜) (m r c : ℕ)
+    (hr : r+1 ≤ m) (hc : c ≤ m) :
+    (if c < m then tangentDiagonal D m (r+1) c else 0) -
+      (if 0 < c then tangentDiagonal D m r (c-1) else 0) = D (r+1) c := by
+  by_cases hl : c < r+1
+  · have hcm : c < m := by omega
+    rw [if_pos hcm, tangentDiagonal, if_pos hl]
+    cases c with
+    | zero => simp [diagonalFromLeft]
+    | succ c =>
+      have hcr : c < r := by omega
+      rw [if_pos (Nat.zero_lt_succ _)]
+      simp [tangentDiagonal, hcr, diagonalFromLeft]
+  · have hcp : 0 < c := by omega
+    have hcr : ¬ c-1 < r := by omega
+    rw [if_pos hcp, show tangentDiagonal D m r (c-1) = diagonalFromRight D m r (m-(c-1)) by
+      simp only [tangentDiagonal, if_neg hcr]]
+    by_cases hcm : c < m
+    · rw [if_pos hcm, tangentDiagonal, if_neg hl,
+        show m-(c-1) = (m-c)+1 by omega, diagonalFromRight, show m-(m-c) = c by omega]
+      abel
+    · have he : c = m := by omega
+      subst c
+      rw [if_neg (Nat.lt_irrefl m), show m-(m-1) = 1 by omega, diagonalFromRight]
+      simp [diagonalFromRight]
+
+/-- Block diagonal sum of right singular chains, in consecutive column coordinates. -/
+def consecutiveRightChains {ι : Type*} [DecidableEq ι] (n : ι → ℕ) :
+    Pencil (Σ i, Fin (n i)) (Σ i, Fin (n i + 1)) 𝕜 :=
+  fun s => Matrix.of fun i j =>
+    if i.1 = j.1 ∧ j.2.val = i.2.val + (if s = 0 then 0 else 1) then 1 else 0
+
+set_option maxHeartbeats 4000000 in
+/-- The row-column action at a right-chain pencil has surjective differential
+when the lengths differ by at most one. -/
+theorem consecutiveRightChains_tangent {ι : Type*} [Fintype ι] [DecidableEq ι]
+    (n : ι → ℕ) (hbal : ∀ i j, n i ≤ n j+1)
+    (V : Pencil (Σ i, Fin (n i)) (Σ i, Fin (n i+1)) 𝕜) :
+    ∃ (L : Matrix (Σ i, Fin (n i)) (Σ i, Fin (n i)) 𝕜)
+      (R : Matrix (Σ i, Fin (n i+1)) (Σ i, Fin (n i+1)) 𝕜),
+      ∀ s, L * consecutiveRightChains n s + consecutiveRightChains n s * R = V s := by
+  classical
+  let ext (s : Fin 2) (i j : ι) (r c : ℕ) : 𝕜 :=
+    if hr : r < n i then if hc : c < n j+1 then V s ⟨i, ⟨r, hr⟩⟩ ⟨j, ⟨c, hc⟩⟩ else 0 else 0
+  let D (i j : ι) (r c : ℕ) := ext 0 i j r c - ext 1 i j (r-1) c
+  let ell (i j : ι) (r c : ℕ) := tangentDiagonal (D i j) (n j) r c
+  let L : Matrix (Σ i, Fin (n i)) (Σ i, Fin (n i)) 𝕜 :=
+    Matrix.of fun r c => ell r.1 c.1 r.2.val c.2.val
+  let R : Matrix (Σ i, Fin (n i+1)) (Σ i, Fin (n i+1)) 𝕜 := Matrix.of fun r c =>
+    if r.2.val < n r.1 then ext 0 r.1 c.1 r.2.val c.2.val -
+      (if c.2.val < n c.1 then ell r.1 c.1 r.2.val c.2.val else 0)
+    else ext 1 r.1 c.1 (r.2.val-1) c.2.val -
+      (if 0 < c.2.val then ell r.1 c.1 (r.2.val-1) (c.2.val-1) else 0)
+  have hcast (s : Fin 2) (i j : ι) (r : Fin (n i)) (c : Fin (n j+1)) :
+      ext s i j r.val c.val = V s ⟨i,r⟩ ⟨j,c⟩ := by
+    simp only [ext, dif_pos r.isLt, dif_pos c.isLt, Fin.eta]
+  have hleft (s : Fin 2) (i j : ι) (r : Fin (n i)) (c : Fin (n j+1)) :
+      (L * consecutiveRightChains (𝕜 := 𝕜) n s : Matrix _ _ 𝕜) ⟨i,r⟩ ⟨j,c⟩ =
+        if s = 0 then (if c.val < n j then ell i j r.val c.val else 0)
+        else if 0 < c.val then ell i j r.val (c.val-1) else 0 := by
+    let k : ℕ := if s = 0 then 0 else 1
+    change (∑ x, L ⟨i,r⟩ x * (if x.1 = j ∧ c.val = x.2.val+k then 1 else 0)) = _
+    by_cases h : k ≤ c.val ∧ c.val-k < n j
+    · let x : Σ j, Fin (n j) := ⟨j, ⟨c.val-k, h.2⟩⟩
+      rw [Finset.sum_eq_single x]
+      · have hv : c.val = c.val-k+k := by omega
+        simp only [x, true_and, if_pos rfl, if_pos hv, mul_one]
+        by_cases hs : s = 0
+        · have hc : c.val < n j := by simpa [k, hs] using h.2
+          simp [hs, hc, L, k]
+        · have hc : 0 < c.val := by
+            have he : 1 ≤ c.val := by simpa [k, hs] using h.1
+            omega
+          simp [hs, hc, L, k]
+      · rintro ⟨x, a⟩ _ hne
+        by_cases he : x = j ∧ c.val = a.val+k
+        · obtain ⟨rfl, he⟩ := he
+          exfalso
+          apply hne
+          congr 1
+          exact Fin.ext (by simp [x]; omega)
+        · simp [he]
+      · simp
+    · rw [Finset.sum_eq_zero]
+      · by_cases hs : s = 0
+        · have hc : ¬ c.val < n j := by simpa [k, hs] using h
+          simp [hs, hc]
+        · have hc : ¬ 0 < c.val := by
+            intro hp
+            apply h
+            constructor <;> simp [k, hs] <;> omega
+          simp [hs, hc]
+      · rintro ⟨x, a⟩ _
+        by_cases he : x = j ∧ c.val = a.val+k
+        · obtain ⟨rfl, he⟩ := he
+          exact (h ⟨by omega, by have := a.isLt; omega⟩).elim
+        · simp [he]
+  have hright (s : Fin 2) (i j : ι) (r : Fin (n i)) (c : Fin (n j+1)) :
+      (consecutiveRightChains (𝕜 := 𝕜) n s * R : Matrix _ _ 𝕜) ⟨i,r⟩ ⟨j,c⟩ =
+        R ⟨i, ⟨r.val + (if s = 0 then 0 else 1), by split <;> omega⟩⟩ ⟨j,c⟩ := by
+    let x : Σ i, Fin (n i+1) := ⟨i, ⟨r.val + (if s = 0 then 0 else 1), by split <;> omega⟩⟩
+    change (∑ y, (if i = y.1 ∧ y.2.val = r.val + (if s = 0 then 0 else 1) then 1 else 0) *
+        R y ⟨j,c⟩) = R x ⟨j,c⟩
+    rw [Finset.sum_eq_single x]
+    · simp [x]
+    · rintro ⟨y,a⟩ _ hne
+      by_cases h : i = y ∧ a.val = r.val + (if s = 0 then 0 else 1)
+      · obtain ⟨rfl, ha⟩ := h
+        exact (hne (by congr 1; exact Fin.ext ha)).elim
+      · simp [h]
+    · simp
+  refine ⟨L, R, fun s => ?_⟩
+  ext ⟨i,r⟩ ⟨j,c⟩ : 1
+  rw [Matrix.add_apply, hleft, hright]
+  by_cases hs : s = 0
+  · subst s
+    simp only [if_pos rfl, add_zero, R, Matrix.of_apply, r.isLt, if_true, hcast]
+    abel
+  · have h₁ : s = 1 := by fin_cases s <;> simp_all
+    subst s
+    have h10 : (1 : Fin 2) ≠ 0 := by decide
+    simp only [if_neg h10, R, Matrix.of_apply, Nat.add_sub_cancel]
+    rw [← hcast 1 i j r c]
+    by_cases hi : r.val+1 < n i
+    · rw [if_pos hi]
+      have H := tangentDiagonal_step (D i j) (n j) r.val c.val (by have := hbal i j; omega)
+        (by have := c.isLt; omega)
+      change (if c.val < n j then ell i j (r.val+1) c.val else 0) -
+        (if 0 < c.val then ell i j r.val (c.val-1) else 0) = _ at H
+      change _ = ext 0 i j (r.val+1) c.val - ext 1 i j (r.val+1-1) c.val at H
+      rw [Nat.add_sub_cancel] at H
+      linear_combination -H
+    · rw [if_neg hi]
+      abel
+
+end TriangleTensorNetwork
+
+end
+
+section
+
+namespace TriangleTensorNetwork
+
+open Matrix
+
+variable {𝕜 : Type*} [Field 𝕜]
+
+def controlChainRowEquiv (n : ℕ) : Fin n ≃ Fin n := Fin.revPerm
+
+def controlChainColEquiv (n : ℕ) : Fin (n+1) ≃ Option (Fin n) :=
+  Fin.revPerm.trans (finSuccEquiv n)
+
+theorem controlChainColEquiv_eq_none_iff (n : ℕ) (c : Fin (n+1)) :
+    controlChainColEquiv n c = none ↔ c.val = n := by
+  rw [controlChainColEquiv, Equiv.trans_apply, finSuccEquiv_eq_none]
+  constructor
+  · intro h
+    have H := congrArg Fin.val h
+    simp only [Fin.revPerm_apply, Fin.val_rev, Fin.val_zero] at H
+    omega
+  · intro h
+    apply Fin.ext
+    simp [h]
+
+theorem controlChainColEquiv_eq_some_iff (n : ℕ) (c : Fin (n+1)) (a : Fin n) :
+    controlChainColEquiv n c = some a ↔ c.val + a.val + 1 = n := by
+  unfold controlChainColEquiv
+  rw [Equiv.trans_apply]
+  constructor
+  · intro h
+    have H : Fin.revPerm c = a.succ := by
+      apply (finSuccEquiv n).injective
+      simpa using h
+    have H' := congrArg Fin.val H
+    simp only [Fin.revPerm_apply, Fin.val_rev, Fin.val_succ] at H'
+    omega
+  · intro h
+    have H : Fin.revPerm c = a.succ := by
+      apply Fin.ext
+      simp only [Fin.revPerm_apply, Fin.val_rev, Fin.val_succ]
+      omega
+    simp [H]
+
+theorem controlRightChain_reversed_coordinates (n : ℕ) (s : Fin 2) (r : Fin n) (c : Fin (n+1)) :
+    (controlRightChain n s : Matrix _ _ 𝕜) (controlChainRowEquiv n r) (controlChainColEquiv n c) =
+      if c.val = r.val + (if s = 0 then 0 else 1) then 1 else 0 := by
+  have hr := r.isLt
+  have hrow : (controlChainRowEquiv n r).val = n-1-r.val := by
+    simp [controlChainRowEquiv]
+    omega
+  by_cases hs : s = 0
+  · have he : controlChainColEquiv n c = some (controlChainRowEquiv n r) ↔ c.val = r.val := by
+      rw [controlChainColEquiv_eq_some_iff, hrow]
+      omega
+    simp [controlRightChain, hs, he]
+  · cases h : controlChainColEquiv n c with
+    | none =>
+      have H := (controlChainColEquiv_eq_none_iff n c).mp h
+      have he : (controlChainRowEquiv n r).val = 0 ↔ c.val = r.val+1 := by rw [hrow]; omega
+      simp [controlRightChain, hs, h, he]
+    | some a =>
+      have H := (controlChainColEquiv_eq_some_iff n c a).mp h
+      have he : (controlChainRowEquiv n r).val = a.val+1 ↔ c.val = r.val+1 := by rw [hrow]; omega
+      simp [controlRightChain, hs, h, he]
+
+def sumControlRightChains {ι : Type*} [DecidableEq ι] (n : ι → ℕ) :
+    Pencil (Σ i, Fin (n i)) (Σ i, Option (Fin (n i))) 𝕜 :=
+  fun s => Matrix.of fun r c => if h : c.1 = r.1 then
+    controlRightChain (n r.1) s r.2 (h ▸ c.2) else 0
+
+theorem reindex_sumControlRightChains {ι : Type*} [DecidableEq ι] (n : ι → ℕ) :
+    reindexPencil (Equiv.sigmaCongrRight fun i => controlChainRowEquiv (n i))
+      (Equiv.sigmaCongrRight fun i => controlChainColEquiv (n i))
+      (sumControlRightChains n : Pencil _ _ 𝕜) = consecutiveRightChains n := by
+  funext s
+  ext ⟨i,r⟩ ⟨j,c⟩ : 1
+  by_cases h : j = i
+  · subst j
+    simp [reindexPencil, sumControlRightChains, consecutiveRightChains, controlRightChain_reversed_coordinates]
+  · simp [reindexPencil, sumControlRightChains, consecutiveRightChains, h, Ne.symm h]
+
+/-- For balanced lengths every equally sized right pencil is a degeneration of the chain sum. -/
+theorem sumControlRightChains_dense [Infinite 𝕜] {ι : Type*} [Fintype ι] [DecidableEq ι]
+    (n : ι → ℕ) (hbal : ∀ i j, n i ≤ n j+1)
+    (Q : Pencil (Σ i, Fin (n i)) (Σ i, Option (Fin (n i))) 𝕜) :
+    Q ∈ zariskiClosure (strictOrbit (sumControlRightChains n)) := by
+  classical
+  let er := Equiv.sigmaCongrRight fun i => controlChainRowEquiv (n i)
+  let ec := Equiv.sigmaCongrRight fun i => controlChainColEquiv (n i)
+  have hd := zariskiClosure_eq_univ_of_surjective_strict_tangent (consecutiveRightChains n)
+    (strictOrbit (consecutiveRightChains n)) (fun L R => ⟨L,R,rfl⟩) (consecutiveRightChains_tangent n hbal :
+      ∀ V : Pencil _ _ 𝕜, _)
+  have H : reindexPencil er ec Q ∈ zariskiClosure (strictOrbit (consecutiveRightChains n)) :=
+    hd.symm ▸ Set.mem_univ _
+  have hr : reindexPencil er ec (sumControlRightChains n : Pencil _ _ 𝕜) = consecutiveRightChains n :=
+    reindex_sumControlRightChains n
+  rw [← hr] at H
+  have H' := reindexPencil_strictOrbitClosure er.symm ec.symm H
+  have hinv (T : Pencil (Σ i, Fin (n i)) (Σ i, Option (Fin (n i))) 𝕜) :
+      reindexPencil er.symm ec.symm (reindexPencil er ec T) = T := by
+    funext s
+    ext i j : 1
+    simp [reindexPencil]
+  rwa [hinv, hinv] at H'
+
+end TriangleTensorNetwork
+
+end
+
+section
+
+namespace TriangleTensorNetwork
+
+open Matrix
+
+variable {𝕜 : Type*} [Field 𝕜]
+
+theorem reindexedOrbitClosure_reindex {i j r s : Type*}
+    [Fintype i] [Fintype j] [Fintype r] [Fintype s]
+    [DecidableEq i] [DecidableEq j] [DecidableEq r] [DecidableEq s]
+    (e : r ≃ i) (f : s ≃ j) (P : Pencil i j 𝕜) :
+    ReindexedOrbitClosure (reindexPencil e f P) P := by
+  exact ⟨e,f, fun g hg => hg _ ⟨1,1,by funext t; simp [sandwich]⟩⟩
+
+theorem reindexedOrbitClosure_unreindex {i j r s : Type*}
+    [Fintype i] [Fintype j] [Fintype r] [Fintype s]
+    [DecidableEq i] [DecidableEq j] [DecidableEq r] [DecidableEq s]
+    (e : r ≃ i) (f : s ≃ j) (P : Pencil i j 𝕜) :
+    ReindexedOrbitClosure P (reindexPencil e f P) := by
+  have H := reindexedOrbitClosure_reindex e.symm f.symm (reindexPencil e f P)
+  have he : reindexPencil e.symm f.symm (reindexPencil e f P) = P := by
+    funext t
+    ext a b : 1
+    simp [reindexPencil]
+  rwa [he] at H
+
+private theorem reindex_directSumPencil_swap {i j k l : Type*} (P : Pencil i j 𝕜) (Q : Pencil k l 𝕜) :
+    reindexPencil (Equiv.sumComm k i) (Equiv.sumComm l j) (directSumPencil P Q) =
+      directSumPencil Q P := by
+  funext t
+  ext a b : 1
+  cases a <;> cases b <;> rfl
+
+theorem reindexedOrbitClosure_directSum_both {i j r s k l u v : Type*}
+    [Fintype i] [Fintype j] [Fintype r] [Fintype s] [Fintype k] [Fintype l] [Fintype u] [Fintype v]
+    [DecidableEq i] [DecidableEq j] [DecidableEq r] [DecidableEq s]
+    [DecidableEq k] [DecidableEq l] [DecidableEq u] [DecidableEq v]
+    {P : Pencil i j 𝕜} {Q : Pencil r s 𝕜} {W : Pencil k l 𝕜} {Z : Pencil u v 𝕜}
+    (h₁ : ReindexedOrbitClosure P Q) (h₂ : ReindexedOrbitClosure W Z) :
+    ReindexedOrbitClosure (directSumPencil P W) (directSumPencil Q Z) := by
+  have H₁ := reindexedOrbitClosure_directSum W h₁
+  have H₂ := reindexedOrbitClosure_directSum Q h₂
+  have hW := reindexedOrbitClosure_reindex (Equiv.sumComm r k) (Equiv.sumComm s l) (directSumPencil W Q)
+  have hZ := reindexedOrbitClosure_unreindex (Equiv.sumComm r u) (Equiv.sumComm s v) (directSumPencil Z Q)
+  rw [reindex_directSumPencil_swap] at hW hZ
+  exact reindexedOrbitClosure_trans H₁ (reindexedOrbitClosure_trans hW (reindexedOrbitClosure_trans H₂ hZ))
+
+/-- Assemble a finite family of rectangular pencils along their diagonal blocks. -/
+def familyBlockPencil {I : Type*} [DecidableEq I] {ι κ : I → Type*}
+    (blocks : ∀ t, Pencil (ι t) (κ t) 𝕜) : Pencil (Σ t, ι t) (Σ t, κ t) 𝕜 :=
+  fun s => Matrix.of fun a b => if h : b.1 = a.1 then blocks a.1 s a.2 (h ▸ b.2) else 0
+
+def splitSigmaFinSucc {n : ℕ} (X : Fin (n+1) → Type*) :
+    (X 0 ⊕ (Σ j : Fin n, X j.succ)) ≃ (Σ j, X j) where
+  toFun
+    | .inl x => ⟨0,x⟩
+    | .inr ⟨j,x⟩ => ⟨j.succ,x⟩
+  invFun x := Fin.cases (motive := fun j => X j → _) Sum.inl (fun j y => Sum.inr ⟨j,y⟩) x.1 x.2
+  left_inv := by rintro (x|⟨i,x⟩) <;> simp
+  right_inv := by
+    rintro ⟨i,x⟩
+    induction i using Fin.cases <;> simp
+
+theorem reindex_familyBlockPencil_finSucc {n : ℕ} {ι κ : Fin (n+1) → Type*}
+    (blocks : ∀ t, Pencil (ι t) (κ t) 𝕜) :
+    reindexPencil (splitSigmaFinSucc ι) (splitSigmaFinSucc κ) (familyBlockPencil blocks) =
+      directSumPencil (blocks 0) (familyBlockPencil fun j : Fin n => blocks j.succ) := by
+  funext t
+  ext a b : 1
+  rcases a with a|⟨a,x⟩ <;> rcases b with b|⟨b,y⟩
+  · simp [reindexPencil, splitSigmaFinSucc, familyBlockPencil, directSumPencil]
+  · simp [reindexPencil, splitSigmaFinSucc, familyBlockPencil, directSumPencil]
+  · simp [reindexPencil, splitSigmaFinSucc, familyBlockPencil, directSumPencil, Ne.symm (Fin.succ_ne_zero a)]
+  · by_cases he : b = a
+    · subst b
+      simp [reindexPencil, splitSigmaFinSucc, familyBlockPencil, directSumPencil]
+    · simp [reindexPencil, splitSigmaFinSucc, familyBlockPencil, directSumPencil, he]
+
+set_option maxHeartbeats 4000000 in
+/-- Reindexed orbit closure is compatible with finite block-diagonal sums. -/
+theorem reindexedOrbitClosure_familyBlockPencil {n : ℕ} {ι κ ι' κ' : Fin n → Type*}
+    [∀ t, Fintype (ι t)] [∀ t, Fintype (κ t)] [∀ t, Fintype (ι' t)] [∀ t, Fintype (κ' t)]
+    [∀ t, DecidableEq (ι t)] [∀ t, DecidableEq (κ t)] [∀ t, DecidableEq (ι' t)] [∀ t, DecidableEq (κ' t)]
+    (P : ∀ t, Pencil (ι t) (κ t) 𝕜) (Q : ∀ t, Pencil (ι' t) (κ' t) 𝕜)
+    (h : ∀ t, ReindexedOrbitClosure (P t) (Q t)) :
+    ReindexedOrbitClosure (familyBlockPencil P) (familyBlockPencil Q) := by
+  induction n with
+  | zero =>
+    let e : (Σ t, ι t) ≃ (Σ t, ι' t) := Equiv.equivOfIsEmpty _ _
+    let f : (Σ t, κ t) ≃ (Σ t, κ' t) := Equiv.equivOfIsEmpty _ _
+    have he : familyBlockPencil P = reindexPencil e f (familyBlockPencil Q) := by
+      funext t
+      ext a : 1
+      exact a.1.elim0
+    rw [he]
+    exact reindexedOrbitClosure_reindex e f _
+  | succ n ih =>
+    have H := reindexedOrbitClosure_directSum_both (h 0)
+      (ih (fun t => P t.succ) (fun t => Q t.succ) fun t => h t.succ)
+    have hP := reindexedOrbitClosure_unreindex (splitSigmaFinSucc ι) (splitSigmaFinSucc κ) (familyBlockPencil P)
+    have hQ := reindexedOrbitClosure_reindex (splitSigmaFinSucc ι') (splitSigmaFinSucc κ') (familyBlockPencil Q)
+    rw [reindex_familyBlockPencil_finSucc] at hP hQ
+    exact reindexedOrbitClosure_trans hP (reindexedOrbitClosure_trans H hQ)
+
+end TriangleTensorNetwork
+
+end
+
+section
+
+namespace TriangleTensorNetwork
+
+open Matrix
+
+variable {𝕜 : Type*} [Field 𝕜]
+
+theorem balancedRightChains_dominate [Infinite 𝕜] {h : ℕ} {i j : Type*}
+    [Fintype i] [Fintype j] [DecidableEq i] [DecidableEq j]
+    (n : Fin h → ℕ) (hbal : ∀ t u, n t ≤ n u+1)
+    (Q : Pencil i j 𝕜) (hi : Fintype.card i = ∑ t, n t) (hj : Fintype.card j = (∑ t, n t) + h) :
+    ReindexedOrbitClosure Q (sumControlRightChains n) := by
+  classical
+  let er : i ≃ (Σ t, Fin (n t)) := Fintype.equivOfCardEq (by simpa [Fintype.card_sigma] using hi)
+  let ec : j ≃ (Σ t, Option (Fin (n t))) := Fintype.equivOfCardEq (by
+    simpa [Fintype.card_sigma, Finset.sum_add_distrib] using hj)
+  have H := sumControlRightChains_dense n hbal (reindexPencil er.symm ec.symm Q)
+  have H' := reindexPencil_strictOrbitClosure er ec H
+  have hQ : reindexPencil er ec (reindexPencil er.symm ec.symm Q) = Q := by
+    funext s
+    ext a b : 1
+    simp [reindexPencil]
+  exact ⟨er,ec,hQ ▸ H'⟩
+
+theorem balancedLeftChains_dominate [Infinite 𝕜] {h : ℕ} {i j : Type*}
+    [Fintype i] [Fintype j] [DecidableEq i] [DecidableEq j]
+    (n : Fin h → ℕ) (hbal : ∀ t u, n t ≤ n u+1)
+    (Q : Pencil i j 𝕜) (hi : Fintype.card i = (∑ t, n t) + h) (hj : Fintype.card j = ∑ t, n t) :
+    ReindexedOrbitClosure Q (transposePencil (sumControlRightChains n)) := by
+  have H := reindexedOrbitClosure_transpose (balancedRightChains_dominate n hbal (transposePencil Q) hj hi)
+  exact H
+
+theorem familyBlockPencil_transpose {I : Type*} [DecidableEq I] {ι κ : I → Type*}
+    (P : ∀ t, Pencil (ι t) (κ t) 𝕜) :
+    familyBlockPencil (fun t => transposePencil (P t)) = transposePencil (familyBlockPencil P) := by
+  funext s
+  ext ⟨a,x⟩ ⟨b,y⟩ : 1
+  by_cases h : b = a
+  · subst b
+    simp [familyBlockPencil, transposePencil]
+  · simp [familyBlockPencil, transposePencil, h, Ne.symm h]
+
+theorem reindex_familyBlockPencil_directSum {I : Type*} [DecidableEq I] {ι κ ι' κ' : I → Type*}
+    (P : ∀ t, Pencil (ι t) (κ t) 𝕜) (Q : ∀ t, Pencil (ι' t) (κ' t) 𝕜) :
+    reindexPencil (Equiv.sigmaSumDistrib ι ι') (Equiv.sigmaSumDistrib κ κ')
+      (directSumPencil (familyBlockPencil P) (familyBlockPencil Q)) =
+      familyBlockPencil (fun i => directSumPencil (P i) (Q i)) := by
+  funext s
+  ext ⟨i,a⟩ ⟨j,b⟩ : 1
+  by_cases h : j = i
+  · subst j
+    cases a <;> cases b <;>
+      simp [reindexPencil, familyBlockPencil, directSumPencil, Equiv.sigmaSumDistrib]
+  · cases a <;> cases b <;>
+      simp [reindexPencil, familyBlockPencil, directSumPencil, Equiv.sigmaSumDistrib, h]
+
+theorem familyBlockPencil_square {I : Type*} [DecidableEq I] {ι : I → Type*}
+    (P : ∀ t, Pencil (ι t) (ι t) 𝕜) :
+    familyBlockPencil P = fun s => Matrix.blockDiagonal' fun t => P t s := by
+  funext s
+  ext ⟨i,a⟩ ⟨j,b⟩ : 1
+  by_cases h : j = i
+  · subst j
+    simp [familyBlockPencil, Matrix.blockDiagonal'_apply_eq]
+  · simp [familyBlockPencil, h, Matrix.blockDiagonal'_apply_ne _ _ _ (Ne.symm h)]
+
+theorem reindex_familyBlockPencil_sumIndex {I J : Type*} [DecidableEq I] [DecidableEq J]
+    {ι κ : I ⊕ J → Type*} (P : ∀ t, Pencil (ι t) (κ t) 𝕜) :
+    reindexPencil (Equiv.sumSigmaDistrib ι).symm (Equiv.sumSigmaDistrib κ).symm (familyBlockPencil P) =
+      directSumPencil (familyBlockPencil fun t => P (.inl t)) (familyBlockPencil fun t => P (.inr t)) := by
+  funext s
+  ext a b : 1
+  rcases a with ⟨i,a⟩|⟨i,a⟩ <;> rcases b with ⟨j,b⟩|⟨j,b⟩
+  · by_cases h : j = i
+    · subst j
+      simp [reindexPencil, familyBlockPencil, directSumPencil, Equiv.sumSigmaDistrib]
+    · simp [reindexPencil, familyBlockPencil, directSumPencil, Equiv.sumSigmaDistrib, h]
+  · simp [reindexPencil, familyBlockPencil, directSumPencil, Equiv.sumSigmaDistrib]
+  · simp [reindexPencil, familyBlockPencil, directSumPencil, Equiv.sumSigmaDistrib]
+  · by_cases h : j = i
+    · subst j
+      simp [reindexPencil, familyBlockPencil, directSumPencil, Equiv.sumSigmaDistrib]
+    · simp [reindexPencil, familyBlockPencil, directSumPencil, Equiv.sumSigmaDistrib, h]
+
+set_option maxHeartbeats 4000000 in
+/-- Simultaneously replace all paired singular chains by companion pencils. -/
+theorem pairedChains_mem_companionFamily_orbit [Infinite 𝕜] {h : ℕ}
+    (u v : Fin h → ℕ) (f : Fin h → Polynomial 𝕜) (hf : ∀ t, (f t).Monic)
+    (hdeg : ∀ t, (f t).natDegree = u t + v t + 1) :
+    ReindexedOrbitClosure (directSumPencil (transposePencil (sumControlRightChains u)) (sumControlRightChains v))
+      (familyBlockPencil fun t => fun s : Fin 2 => if s = 0 then 1 else monicCompanion (f t) (hf t)) := by
+  let L := fun t => transposePencil (controlRightChain (u t) : Pencil _ _ 𝕜)
+  let R := fun t => (controlRightChain (v t) : Pencil _ _ 𝕜)
+  have H := reindexedOrbitClosure_familyBlockPencil (fun t => directSumPencil (L t) (R t))
+      (fun t => fun s => if s = 0 then 1 else monicCompanion (f t) (hf t))
+      (fun t => singularPair_mem_companion_orbit_closure (u t) (v t) (f t) (hf t) (hdeg t))
+  rw [← reindex_familyBlockPencil_directSum] at H
+  have hR := reindexedOrbitClosure_unreindex (Equiv.sigmaSumDistrib _ _) (Equiv.sigmaSumDistrib _ _)
+    (directSumPencil (familyBlockPencil L) (familyBlockPencil R))
+  have H' := reindexedOrbitClosure_trans hR H
+  rw [show familyBlockPencil L = transposePencil (sumControlRightChains u) from familyBlockPencil_transpose _] at H'
+  exact H'
+
+end TriangleTensorNetwork
+
+end
+
+section
+
+namespace TriangleTensorNetwork
+
+variable {𝕜 : Type*} [Field 𝕜]
+
+private def swapMiddleOfLeftAssociatedSum (a b c : Type*) : (a ⊕ c) ⊕ b ≃ (a ⊕ b) ⊕ c :=
+  (Equiv.sumAssoc a c b).trans (((Equiv.refl a).sumCongr (Equiv.sumComm c b)).trans (Equiv.sumAssoc a b c).symm)
+
+theorem directSumPencil_middleSwap {i j k l m n : Type*}
+    (P : Pencil i j 𝕜) (Q : Pencil k l 𝕜) (S : Pencil m n 𝕜) :
+    reindexPencil (swapMiddleOfLeftAssociatedSum i k m) (swapMiddleOfLeftAssociatedSum j l n)
+      (directSumPencil (directSumPencil P Q) S) = directSumPencil (directSumPencil P S) Q := by
+  funext t
+  ext a b : 1
+  rcases a with (a|a)|a <;> rcases b with (b|b)|b <;> rfl
+
+theorem reindexedOrbitClosure_middleSwap {i j k l m n : Type*}
+    [Fintype i] [Fintype j] [Fintype k] [Fintype l] [Fintype m] [Fintype n]
+    [DecidableEq i] [DecidableEq j] [DecidableEq k] [DecidableEq l] [DecidableEq m] [DecidableEq n]
+    (P : Pencil i j 𝕜) (Q : Pencil k l 𝕜) (S : Pencil m n 𝕜) :
+    ReindexedOrbitClosure (directSumPencil (directSumPencil P Q) S) (directSumPencil (directSumPencil P S) Q) := by
+  have h := reindexedOrbitClosure_unreindex (swapMiddleOfLeftAssociatedSum i k m)
+    (swapMiddleOfLeftAssociatedSum j l n) (directSumPencil (directSumPencil P Q) S)
+  rwa [directSumPencil_middleSwap] at h
+
+set_option maxHeartbeats 4000000 in
+/-- Carry out a sequence of regular-chain erosions on one right chain, then replace
+the enlarged right group by any balanced source of the same rectangular size. -/
+theorem right_pencil_and_regular_erosion [Infinite 𝕜] {h p E : ℕ}
+    {i j k l : Type*} [Fintype i] [Fintype j] [Fintype k] [Fintype l]
+    [DecidableEq i] [DecidableEq j] [DecidableEq k] [DecidableEq l]
+    (R : Pencil (Fin p) (Fin p ⊕ Fin (h+1)) 𝕜) (J : Pencil i j 𝕜) (J' : Pencil k l 𝕜)
+    (w v : Fin (h+1) → ℕ) (hw : ∀ t u, w t ≤ w u+1) (hv : ∀ t u, v t ≤ v u+1)
+    (hs : ∑ t, w t = p) (hs' : ∑ t, v t = p+E)
+    (he : ReindexedOrbitClosure (directSumPencil (controlRightChain (w 0)) J)
+      (directSumPencil (controlRightChain (w 0+E)) J')) :
+    ReindexedOrbitClosure (directSumPencil R J) (directSumPencil (sumControlRightChains v) J') := by
+  classical
+  let W (t : Fin (h+1)) := (controlRightChain (w t) : Pencil _ _ 𝕜)
+  let T := familyBlockPencil fun t : Fin h => W t.succ
+  let R' := directSumPencil (controlRightChain (w 0+E)) T
+  have hR := balancedRightChains_dominate w hw R (by simp [hs]) (by simp [hs])
+  have ha : ReindexedOrbitClosure (sumControlRightChains w) (directSumPencil (W 0) T) := by
+    change ReindexedOrbitClosure (familyBlockPencil W) _
+    have H := reindexedOrbitClosure_unreindex (splitSigmaFinSucc _) (splitSigmaFinSucc _) (familyBlockPencil W)
+    rwa [reindex_familyBlockPencil_finSucc] at H
+  have hcard : w 0 + (∑ t : Fin h, w t.succ) = p := by rw [← Fin.sum_univ_succ, hs]
+  have hi : Fintype.card (Fin (w 0+E) ⊕ (Σ t : Fin h, Fin (w t.succ))) = ∑ t, v t := by
+    simp only [Fintype.card_sum, Fintype.card_sigma, Fintype.card_fin, hs']
+    omega
+  have hj : Fintype.card (Option (Fin (w 0+E)) ⊕ (Σ t : Fin h, Option (Fin (w t.succ)))) =
+      (∑ t, v t) + (h+1) := by
+    simp [Fintype.card_sigma, hs', Finset.sum_add_distrib]
+    omega
+  have hfinish := balancedRightChains_dominate v hv R' hi hj
+  exact reindexedOrbitClosure_trans (reindexedOrbitClosure_directSum J (reindexedOrbitClosure_trans hR ha))
+    (reindexedOrbitClosure_trans (reindexedOrbitClosure_middleSwap (W 0) T J)
+      (reindexedOrbitClosure_trans (reindexedOrbitClosure_directSum T he)
+        (reindexedOrbitClosure_trans (reindexedOrbitClosure_middleSwap (controlRightChain (w 0+E)) J' T)
+          (reindexedOrbitClosure_directSum J' hfinish))))
+
+end TriangleTensorNetwork
+
+end
+
+section
+
+namespace TriangleTensorNetwork
+
+section CyclicAllocation
+
+private theorem residueIndex_lt_iff {N h i q : ℕ} (hh : 0 < h) (hi : i < h) :
+    q*h+i < N ↔ q < N/h + (if i<N%h then 1 else 0) := by
+  have hN : N/h*h+N%h = N := by simpa [mul_comm, add_comm] using Nat.mod_add_div N h
+  have hr := Nat.mod_lt N hh
+  have below (hq : q < N/h) : q*h+i < N := by
+    have hmul := Nat.mul_le_mul_right h (Nat.succ_le_of_lt hq)
+    rw [Nat.succ_eq_add_one, Nat.add_mul, one_mul] at hmul
+    omega
+  have above (hq : N/h < q) : N ≤ q*h+i := by
+    have hmul := Nat.mul_le_mul_right h (Nat.succ_le_of_lt hq)
+    rw [Nat.succ_eq_add_one, Nat.add_mul, one_mul] at hmul
+    omega
+  rcases lt_trichotomy q (N/h) with hq | he | hg
+  · simp [below hq, hq.trans_le (Nat.le_add_right _ _)]
+  · subst q
+    by_cases hir : i < N%h <;> simp [hir] <;> omega
+  · have hzero : ¬ q*h+i < N := by omega
+    have hlarge : ¬q < N/h + (if i<N%h then 1 else 0) := by split <;> omega
+    simp [hzero, hlarge]
+
+private theorem card_residue_fiber (N h : ℕ) (hh : 0 < h) (i : Fin h) :
+    Fintype.card {t : Fin N // t.val % h = i.val} = N/h + (if i.val < N%h then 1 else 0) := by
+  let m := N/h + (if i.val < N%h then 1 else 0)
+  let e : {t : Fin N // t.val % h = i.val} ≃ Fin m :=
+    { toFun := fun t => ⟨t.1.val/h, (residueIndex_lt_iff hh i.isLt).mp (by
+        have ht := Nat.mod_add_div t.1.val h
+        rw [t.2] at ht
+        rw [mul_comm (t.1.val/h), add_comm, ht]
+        exact t.1.isLt)⟩
+      invFun := fun j => ⟨⟨j.val*h+i.val, (residueIndex_lt_iff hh i.isLt).mpr j.isLt⟩, by
+        change (j.val*h+i.val) % h = i.val
+        rw [Nat.add_mod]
+        simp [Nat.mod_eq_of_lt i.isLt]⟩
+      left_inv := by
+        intro t
+        apply Subtype.ext
+        apply Fin.ext
+        change t.1.val/h*h+i.val = t.1.val
+        simpa [mul_comm, add_comm, t.2] using Nat.mod_add_div t.1.val h
+      right_inv := by
+        intro j
+        apply Fin.ext
+        change (j.val*h+i.val)/h = j.val
+        rw [add_comm, mul_comm j.val h, Nat.add_mul_div_left _ _ hh, Nat.div_eq_of_lt i.isLt, zero_add] }
+  exact (Fintype.card_congr e).trans (Fintype.card_fin m)
+
+/-- Allocating consecutive blocks of slots cyclically gives the desired column sums,
+balanced row sums, and per-column capacities. -/
+theorem exists_balanced_cyclic_allocation {n h : ℕ} (hh : 0 < h) (δ cap : Fin n → ℕ)
+    (hcap : ∀ j, δ j ≤ h * cap j) :
+    ∃ X : Fin h → Fin n → ℕ,
+      (∀ j, ∑ i, X i j = δ j) ∧ (∀ i j, X i j ≤ cap j) ∧
+      ∀ i, ∑ j, X i j = (∑ j, δ j)/h + (if i.val < (∑ j, δ j)%h then 1 else 0) := by
+  classical
+  let F (j : Fin n) (t : Fin (δ j)) : Fin h := ⟨(finSigmaFinEquiv ⟨j,t⟩).val % h, Nat.mod_lt _ hh⟩
+  let X (i : Fin h) (j : Fin n) := Fintype.card {t : Fin (δ j) // F j t = i}
+  refine ⟨X, ?_, ?_, ?_⟩
+  · intro j
+    change (∑ i : Fin h, Fintype.card {t : Fin (δ j) // F j t = i}) = δ j
+    rw [← Fintype.card_sigma, Fintype.card_congr (Equiv.sigmaFiberEquiv (F j)), Fintype.card_fin]
+  · intro i j
+    let g (t : {t : Fin (δ j) // F j t = i}) : Fin (cap j) := ⟨t.1.val / h, by
+      apply Nat.div_lt_of_lt_mul
+      exact t.1.isLt.trans_le (by simpa [mul_comm] using hcap j)⟩
+    have hg : Function.Injective g := by
+      intro t u he
+      apply Subtype.ext
+      apply Fin.ext
+      have hq : t.1.val / h = u.1.val / h := congrArg Fin.val he
+      have hr : (finSigmaFinEquiv ⟨j,t.1⟩).val % h = (finSigmaFinEquiv ⟨j,u.1⟩).val % h :=
+        congrArg Fin.val (t.2.trans u.2.symm)
+      simp only [finSigmaFinEquiv_apply] at hr
+      have hr' : t.1.val % h = u.1.val % h := Nat.ModEq.add_left_cancel' _ hr
+      have ht := Nat.mod_add_div t.1.val h
+      have hu := Nat.mod_add_div u.1.val h
+      rw [hq, hr'] at ht
+      exact ht.symm.trans hu
+    simpa [X] using Fintype.card_le_of_injective g hg
+  · intro i
+    change (∑ j : Fin n, Fintype.card {t : Fin (δ j) // F j t = i}) = _
+    rw [← Fintype.card_sigma]
+    let e : (Σ j, {t : Fin (δ j) // F j t = i}) ≃
+        {s : Σ j, Fin (δ j) // F s.1 s.2 = i} :=
+      { toFun := fun z => ⟨⟨z.1, z.2.1⟩, z.2.2⟩
+        invFun := fun z => ⟨z.1.1, ⟨z.1.2, z.2⟩⟩
+        left_inv := fun _ => rfl
+        right_inv := fun _ => rfl }
+    rw [Fintype.card_congr e]
+    let e' : {s : Σ j, Fin (δ j) // F s.1 s.2 = i} ≃
+        {t : Fin (∑ j, δ j) // t.val % h = i.val} :=
+      Equiv.subtypeEquiv finSigmaFinEquiv (fun s => ⟨congrArg Fin.val, fun h => Fin.ext (by exact h)⟩)
+    rw [Fintype.card_congr e', card_residue_fiber _ _ hh i]
+
+private def cyclicIntervalCount (h start len : ℕ) (i : Fin h) : ℕ :=
+  ∑ t : Fin len, if (start+t.val) % h = i.val then 1 else 0
+
+private theorem cyclicIntervalCount_sum {h start len : ℕ} (hh : 0 < h) :
+    (∑ i, cyclicIntervalCount h start len i) = len := by
+  unfold cyclicIntervalCount
+  rw [Finset.sum_comm]
+  trans ∑ _t : Fin len, 1
+  · apply Finset.sum_congr rfl
+    intro t _
+    let j : Fin h := ⟨(start+t.val)%h, Nat.mod_lt _ hh⟩
+    have he (i : Fin h) : (start+t.val)%h = i.val ↔ j = i :=
+      ⟨fun H => Fin.ext (show j.val = i.val from H), congrArg Fin.val⟩
+    simp_rw [he]
+    simp
+  · simp
+
+private theorem cyclicIntervalCount_zero_start {h len : ℕ} (hh : 0 < h) (i : Fin h) :
+    cyclicIntervalCount h 0 len i = len/h + (if i.val < len%h then 1 else 0) := by
+  rw [← card_residue_fiber len h hh i]
+  unfold cyclicIntervalCount
+  simp only [zero_add]
+  rw [← Finset.sum_filter, Finset.sum_const, smul_eq_mul, mul_one]
+  symm
+  apply Fintype.card_of_subtype
+  simp
+
+private theorem cyclicIntervalCount_balance {h start len : ℕ} (hh : 0 < h) (i j : Fin h) :
+    cyclicIntervalCount h start len i ≤ cyclicIntervalCount h start len j + 1 := by
+  have formula (x : Fin h) : ∃ y : Fin h, cyclicIntervalCount h start len x = cyclicIntervalCount h 0 len y := by
+    let y : Fin h := ⟨(x.val+h-start%h)%h, Nat.mod_lt _ hh⟩
+    have hx : (start+y.val)%h = x.val := by
+      change (start+(x.val+h-start%h)%h)%h = x.val
+      have ha : start%h ≤ x.val+h := (Nat.mod_lt _ hh).le.trans (Nat.le_add_left _ _)
+      rw [Nat.add_mod_mod, ← Nat.mod_add_mod start h, Nat.add_comm (start%h),
+        Nat.sub_add_cancel ha, Nat.add_mod_right, Nat.mod_eq_of_lt x.isLt]
+    refine ⟨y, ?_⟩
+    unfold cyclicIntervalCount
+    apply Finset.sum_congr rfl
+    intro t _
+    have he : (start+t.val)%h = x.val ↔ (0+t.val)%h = y.val := by
+      rw [zero_add]
+      constructor
+      · intro ht
+        have H : start+t.val ≡ start+y.val [MOD h] := ht.trans hx.symm
+        exact (Nat.ModEq.add_left_cancel' start H).trans (Nat.mod_eq_of_lt y.isLt)
+      · intro ht
+        have H : t.val ≡ y.val [MOD h] := ht.trans (Nat.mod_eq_of_lt y.isLt).symm
+        have ht' := Nat.ModEq.add_left start H
+        change (start + t.val)%h = (start + y.val)%h at ht'
+        exact ht'.trans hx
+    simp only [he]
+  obtain ⟨x, hx⟩ := formula i
+  obtain ⟨y, hy⟩ := formula j
+  rw [hx, hy, cyclicIntervalCount_zero_start hh, cyclicIntervalCount_zero_start hh]
+  split <;> split <;> omega
+
+/-- Choose balanced left and right lengths whose paired total lengths agree pointwise
+with the cyclic allocation of a total budget of `l+r+h`. -/
+theorem exists_paired_balanced_lengths {h : ℕ} (hh : 0 < h) (l r : ℕ) :
+    ∃ u v : Fin h → ℕ, (∑ i, u i) = l ∧ (∑ i, v i) = r ∧
+      (∀ i j, u i ≤ u j+1) ∧ (∀ i j, v i ≤ v j+1) ∧
+      ∀ i, u i + v i + 1 = (l+r+h)/h + (if i.val < (l+r+h)%h then 1 else 0) := by
+  refine ⟨cyclicIntervalCount h 0 l, cyclicIntervalCount h l r,
+    cyclicIntervalCount_sum hh, cyclicIntervalCount_sum hh,
+    cyclicIntervalCount_balance hh, cyclicIntervalCount_balance hh, fun i => ?_⟩
+  have hsplit : cyclicIntervalCount h 0 l i + cyclicIntervalCount h l r i = cyclicIntervalCount h 0 (l+r) i := by
+    unfold cyclicIntervalCount
+    rw [Fin.sum_univ_add]
+    simp
+  rw [hsplit, cyclicIntervalCount_zero_start hh, Nat.add_mod_right, Nat.add_div_right _ hh]
+  omega
+
+end CyclicAllocation
+
+end TriangleTensorNetwork
+
+end
+
+section
+
+namespace TriangleTensorNetwork
+
+private theorem fin_exists_sum_eq_bounded {n : ℕ} (cap : Fin n → ℕ)
+    (m : ℕ) (hm : m ≤ ∑ j, cap j) :
+    ∃ k : Fin n → ℕ, (∀ j, k j ≤ cap j) ∧ ∑ j, k j = m := by
+  induction n generalizing m with
+  | zero =>
+    have h0 : m = 0 := by simpa using hm
+    exact ⟨fun _ => 0, fun j => j.elim0, by simp [h0]⟩
+  | succ n ih =>
+    rw [Fin.sum_univ_succ] at hm
+    obtain ⟨k, hk, hsum⟩ := ih (fun j => cap j.succ) (m-cap 0) (by omega)
+    refine ⟨Fin.cons (min m (cap 0)) k, ?_, ?_⟩
+    · intro j
+      refine Fin.cases ?_ (fun j => ?_) j
+      · simp
+      · simpa using hk j
+    · rw [Fin.sum_univ_succ]
+      simp only [Fin.cons_zero, Fin.cons_succ, hsum]
+      omega
+
+/-- Truncate the Jordan chains at each designated root to the largest length
+allowed by its multiplicity budget. The missing multiplicities are bounded by
+the number of singular pairs times the root multiplicity. -/
+theorem exists_jordan_trim {n d b h : ℕ} (k : Fin d → ℕ) (len : Fin n → ℕ)
+    (root : Fin n → Option (Fin d))
+    (hw : ∀ p, k p * (b-h) ≤ ∑ j, if root j = some p then min (len j) (k p) else 0) :
+    ∃ trim : Fin n → ℕ, ∃ deficit : Fin d → ℕ,
+      (∀ j, trim j ≤ len j) ∧
+      (∀ j, ∀ p, root j = some p → trim j ≤ k p) ∧
+      (∀ j, root j = none → trim j = 0) ∧
+      (∀ p, (∑ j, if root j = some p then trim j else 0) + deficit p = b*k p) ∧
+      (∀ p, deficit p ≤ h*k p) := by
+  classical
+  let cap (p : Fin d) (j : Fin n) := if root j = some p then min (len j) (k p) else 0
+  let taken (p : Fin d) := min (∑ j, cap p j) (b*k p)
+  have hex (p : Fin d) := fin_exists_sum_eq_bounded (cap p) (taken p) (min_le_left _ _)
+  choose chooseLen hle hsum using hex
+  let trim (j : Fin n) := (root j).elim 0 fun p => chooseLen p j
+  let deficit (p : Fin d) := b*k p - taken p
+  have htrim (p : Fin d) (j : Fin n) : (if root j = some p then trim j else 0) = chooseLen p j := by
+    by_cases hr : root j = some p
+    · simp [hr, trim]
+    · have hz : chooseLen p j = 0 := Nat.le_zero.mp (by simpa [cap, hr] using hle p j)
+      simp [hr, hz]
+  refine ⟨trim, deficit, ?_, ?_, ?_, ?_, ?_⟩
+  · intro j
+    cases hr : root j with
+    | none => simp [trim, hr]
+    | some p =>
+      have hp : chooseLen p j ≤ min (len j) (k p) := by simpa [cap, hr] using hle p j
+      simpa only [trim, hr, Option.elim_some] using hp.trans (min_le_left _ _)
+  · intro j p hr
+    have hp : chooseLen p j ≤ min (len j) (k p) := by simpa [cap, hr] using hle p j
+    simpa only [trim, hr, Option.elim_some] using hp.trans (min_le_right _ _)
+  · intro j hr
+    simp [trim, hr]
+  · intro p
+    simp_rw [htrim, hsum]
+    have hf : taken p ≤ b*k p := min_le_right _ _
+    dsimp [deficit]
+    omega
+  · intro p
+    have hw' : k p * (b-h) ≤ ∑ j, cap p j := hw p
+    by_cases hb : b ≤ h
+    · exact (Nat.sub_le _ _).trans (Nat.mul_le_mul_right _ hb)
+    · have he : b * k p = (b-h)*k p + h*k p := by
+        rw [← Nat.add_mul, Nat.sub_add_cancel (Nat.le_of_not_ge hb)]
+      have hk0 : k p * (b-h) ≤ b*k p := by
+        rw [mul_comm (k p)]
+        exact Nat.mul_le_mul_right _ (Nat.sub_le _ _)
+      have ht : k p * (b-h) ≤ taken p := le_min hw' hk0
+      rw [mul_comm (k p)] at ht
+      dsimp [deficit]
+      omega
+
+end TriangleTensorNetwork
+
+end
+
+section
+
+namespace TriangleTensorNetwork
+
+open Matrix Polynomial
+
+section SelectedBlockMinors
+
+variable {ι : Type*} [Fintype ι] [LinearOrder ι]
+variable {row col : ι → Type*}
+
+/-- The product of specified minors of independent blocks is itself a minor of the
+combined rectangular block-diagonal matrix. -/
+theorem blockDiagonal_selected_minor_dvd {R : Type*} [CommRing R]
+    (A : ∀ i, Matrix (row i) (col i) R) (sz : ι → ℕ) (d : R) {n : ℕ}
+    (hr : ∀ i, Fin (sz i) → row i) (hc : ∀ i, Fin (sz i) → col i)
+    (hsz : ∑ i, sz i = n)
+    (h : ∀ r : Fin n → (Σ i, row i), ∀ c : Fin n → (Σ i, col i),
+      d ∣ ((Matrix.blockDiagonal' A).submatrix r c).det) :
+    d ∣ ∏ i, ((A i).submatrix (hr i) (hc i)).det := by
+  classical
+  let sr (x : Σ i, Fin (sz i)) : Σ i, row i := ⟨x.1, hr x.1 x.2⟩
+  let sc (x : Σ i, Fin (sz i)) : Σ i, col i := ⟨x.1, hc x.1 x.2⟩
+  let e : Fin n ≃ (Σ i, Fin (sz i)) := Fintype.equivOfCardEq (by
+    simp [Fintype.card_sigma, hsz])
+  have he : (Matrix.blockDiagonal' A).submatrix sr sc =
+      Matrix.blockDiagonal' (fun i => (A i).submatrix (hr i) (hc i)) := by
+    ext ⟨i, x⟩ ⟨j, y⟩
+    by_cases h : i = j
+    · subst j
+      simp [Matrix.blockDiagonal', Matrix.submatrix, sr, sc]
+    · simp [Matrix.blockDiagonal', Matrix.submatrix, sr, sc, h]
+  have H := h (sr ∘ e) (sc ∘ e)
+  change d ∣ (((Matrix.blockDiagonal' A).submatrix sr sc).submatrix e e).det at H
+  rw [Matrix.det_submatrix_equiv_self, he] at H
+  let blocks (i : ι) := (A i).submatrix (hr i) (hc i)
+  have hBlock : (Matrix.blockDiagonal' blocks).det = ∏ i, (blocks i).det := by
+    rw [(Matrix.blockTriangular_blockDiagonal' blocks).det_fintype]
+    apply Finset.prod_congr rfl
+    intro i _
+    let f : Fin (sz i) ≃ {x : Σ j, Fin (sz j) // x.1 = i} :=
+      { toFun := fun x => ⟨⟨i, x⟩, rfl⟩
+        invFun := fun x => cast (congrArg (fun j => Fin (sz j)) x.2) x.1.2
+        left_inv := fun _ => rfl
+        right_inv := by rintro ⟨⟨j, x⟩, h⟩; change j = i at h; subst j; rfl }
+    rw [← Matrix.det_submatrix_equiv_self f]
+    congr 1
+    ext x y
+    simp [Matrix.toSquareBlock, Matrix.toSquareBlockProp, Matrix.submatrix, Matrix.blockDiagonal', f]
+  rwa [hBlock] at H
+
+variable {𝕜 : Type*} [Field 𝕜]
+
+private theorem rootMultiplicity_prod_of_ne_zero (x : 𝕜) (f : ι → Polynomial 𝕜)
+    (hf : ∀ i, f i ≠ 0) : (∏ i, f i).rootMultiplicity x = ∑ i, (f i).rootMultiplicity x := by
+  classical
+  suffices ∀ t : Finset ι, (∏ i ∈ t, f i).rootMultiplicity x = ∑ i ∈ t, (f i).rootMultiplicity x by
+    exact this Finset.univ
+  intro t
+  induction t using Finset.induction_on with
+  | empty => simp
+  | @insert i t h it =>
+      rw [Finset.prod_insert h, Finset.sum_insert h, Polynomial.rootMultiplicity_mul
+        (mul_ne_zero (hf i) (Finset.prod_ne_zero_iff.mpr fun i _ => hf i)), it]
+
+/-- A single selected minor at each root gives the required truncated Weyr bound. The
+available full-rank minors contribute `exponent i` to the root multiplicity. Blocks
+with larger exponent are replaced by codimension-one minors of multiplicity zero. -/
+theorem truncated_exponent_bound_of_selected_minors
+    (A : ∀ i, Matrix (row i) (col i) (Polynomial 𝕜)) (p : Polynomial 𝕜)
+    (x : 𝕜) (rankSize exponent : ι → ℕ) {m b defect k : ℕ}
+    (hb : b ≤ m) (hsum : ∑ i, rankSize i = m-defect) (hdef : defect ≤ m)
+    (hk : (X - C x)^k ∣ p) (hpos : ∀ i, k < exponent i → 0 < rankSize i)
+    (hr : ∀ i, Fin (rankSize i - if k < exponent i then 1 else 0) → row i)
+    (hc : ∀ i, Fin (rankSize i - if k < exponent i then 1 else 0) → col i)
+    (hdet : ∀ i, ((A i).submatrix (hr i) (hc i)).det ≠ 0)
+    (hval : ∀ i, (((A i).submatrix (hr i) (hc i)).det).rootMultiplicity x =
+      if k < exponent i then 0 else exponent i)
+    (hdiv : ∀ s : ℕ, 1 ≤ s → s ≤ b →
+      ∀ r : Fin (m-b+s) → (Σ i, row i), ∀ c : Fin (m-b+s) → (Σ i, col i),
+        p^s ∣ ((Matrix.blockDiagonal' A).submatrix r c).det) :
+    k*(b-defect) ≤ ∑ i, min (exponent i) k := by
+  classical
+  let t := (Finset.univ.filter fun i => k < exponent i).card
+  let low := ∑ i, if k < exponent i then 0 else exponent i
+  have ht : ∑ i, (if k < exponent i then 1 else 0) = t := by
+    rw [← Finset.sum_filter]
+    simp [t]
+  have htotal : ∑ i, min (exponent i) k = k*t + low := by
+    have hterm (i : ι) : min (exponent i) k =
+        (if k < exponent i then k else 0) + (if k < exponent i then 0 else exponent i) := by
+      by_cases hi : k < exponent i
+      · simp [hi, min_eq_right hi.le]
+      · simp [hi, min_eq_left (Nat.le_of_not_gt hi)]
+    simp_rw [hterm, Finset.sum_add_distrib]
+    congr 1
+    rw [← Finset.sum_filter, Finset.sum_const, nsmul_eq_mul, mul_comm]
+    rfl
+  rw [htotal]
+  by_cases htbig : b-defect ≤ t
+  · exact (Nat.mul_le_mul_left _ htbig).trans (Nat.le_add_right _ _)
+  · let s := b-defect-t
+    have hs : 1 ≤ s := by omega
+    have hsb : s ≤ b := by omega
+    have hcount (i : ι) : rankSize i =
+        (rankSize i - if k < exponent i then 1 else 0) + (if k < exponent i then 1 else 0) := by
+      by_cases hi : k < exponent i
+      · simpa [hi] using (Nat.sub_add_cancel (hpos i hi)).symm
+      · simp [hi]
+    have hrank := congrArg (fun f : ι → ℕ => ∑ i, f i) (funext hcount)
+    simp only [Finset.sum_add_distrib] at hrank
+    rw [hsum, ht] at hrank
+    have hsz : (∑ i, (rankSize i - (if k < exponent i then 1 else 0))) = m-b+s := by omega
+    let f (i : ι) := ((A i).submatrix (hr i) (hc i)).det
+    have hprod : p^s ∣ ∏ i, f i :=
+      blockDiagonal_selected_minor_dvd A _ _ hr hc hsz (hdiv s hs hsb)
+    have hp : (X-C x)^(k*s) ∣ ∏ i, f i := by
+      rw [pow_mul]
+      exact (pow_dvd_pow_of_dvd hk _).trans hprod
+    have hprod0 : (∏ i, f i) ≠ 0 := Finset.prod_ne_zero_iff.mpr fun i _ => hdet i
+    have H := (Polynomial.le_rootMultiplicity_iff hprod0).2 hp
+    rw [rootMultiplicity_prod_of_ne_zero x f hdet] at H
+    have hlow : ∑ i, (f i).rootMultiplicity x = low := Finset.sum_congr rfl fun i _ => hval i
+    rw [hlow] at H
+    have hc' : b-defect = t+s := by omega
+    rw [hc', Nat.mul_add]
+    exact Nat.add_le_add_left H _
+
+end SelectedBlockMinors
+
+end TriangleTensorNetwork
+
+end
+
+section
+
+namespace TriangleTensorNetwork
+
+variable {𝕜 : Type*} [Field 𝕜]
+
+private def oneChainEquiv (α : Type*) : α ≃ (Σ _ : Unit, α) where
+  toFun x := ⟨(),x⟩
+  invFun x := x.2
+  left_inv _ := rfl
+  right_inv := by rintro ⟨⟨⟩,x⟩; rfl
+
+theorem controlRightChain_dense [Infinite 𝕜] (v : ℕ) (P : Pencil (Fin v) (Option (Fin v)) 𝕜) :
+    P ∈ zariskiClosure (strictOrbit (controlRightChain v)) := by
+  let er := oneChainEquiv (Fin v)
+  let ec := oneChainEquiv (Option (Fin v))
+  have h := sumControlRightChains_dense (fun _ : Unit => v) (by omega)
+    (reindexPencil er.symm ec.symm P)
+  have h' := reindexPencil_strictOrbitClosure er ec h
+  have hP : reindexPencil er ec (reindexPencil er.symm ec.symm P) = P := by
+    funext s
+    ext i j : 1
+    simp [reindexPencil,er,ec]
+  have hR : reindexPencil er ec (sumControlRightChains (fun _ : Unit => v) : Pencil _ _ 𝕜) = controlRightChain v := by
+    funext s
+    ext i j : 1
+    simp [reindexPencil,sumControlRightChains,oneChainEquiv,er,ec]
+  rwa [hP,hR] at h'
+
+private theorem shearPencil_neg_cancel {i j : Type*} (c : 𝕜) (P : Pencil i j 𝕜) :
+    shearPencil c (shearPencil (-c) P) = P := by
+  funext s
+  by_cases hs : s = 0
+  · simp [shearPencil,hs]
+  · simp [shearPencil,hs]
+
+/-- The right-chain orbit closure is unchanged by adding a multiple of the
+first slice to the second. -/
+theorem controlRightChain_reindexedOrbitClosure_shear [Infinite 𝕜] (c : 𝕜) (v : ℕ) :
+    ReindexedOrbitClosure (shearPencil c (controlRightChain v : Pencil _ _ 𝕜)) (controlRightChain v) ∧
+      ReindexedOrbitClosure (controlRightChain v : Pencil _ _ 𝕜) (shearPencil c (controlRightChain v)) := by
+  have h := controlRightChain_dense (𝕜 := 𝕜) v (shearPencil (-c) (controlRightChain v))
+  have h' := shearPencil_strictOrbitClosure c h
+  rw [shearPencil_neg_cancel] at h'
+  exact ⟨⟨.refl _,.refl _,controlRightChain_dense v _⟩,⟨.refl _,.refl _,h'⟩⟩
+
+/-- Move any number of states from a Jordan block at eigenvalue c to one right
+singular chain. -/
+theorem shifted_trim_orbit_closure_of_dense [Infinite 𝕜] (c : 𝕜) (v n k : ℕ) (hk : k ≤ n) :
+    ReindexedOrbitClosure (directSumPencil (controlRightChain v) (shiftedNilpotentChain c n))
+      (directSumPencil (controlRightChain (v+k)) (shiftedNilpotentChain c (n-k))) := by
+  have hfirst := reindexedOrbitClosure_directSum (shiftedNilpotentChain c n)
+    (controlRightChain_reindexedOrbitClosure_shear c v).2
+  rw [shiftedNilpotentChain, ← shearPencil_directSum] at hfirst
+  have hlast := reindexedOrbitClosure_directSum (shiftedNilpotentChain c (n-k))
+    (controlRightChain_reindexedOrbitClosure_shear c (v+k)).1
+  rw [shiftedNilpotentChain, ← shearPencil_directSum] at hlast
+  exact reindexedOrbitClosure_trans hfirst (reindexedOrbitClosure_trans
+    (reindexedOrbitClosure_shear c (nilpotent_trim_orbit_closure v n k hk)) hlast)
+
+
+end TriangleTensorNetwork
+
+end
+
+section
+
+namespace TriangleTensorNetwork
+
+open Matrix
+open scoped BigOperators
+
+variable {𝕜 : Type*} [Field 𝕜]
+
+private def exchangeLastSummands (i j k : Type*) : ((i ⊕ k) ⊕ j) ≃ ((i ⊕ j) ⊕ k) :=
+  (Equiv.sumAssoc i k j).trans (((Equiv.refl i).sumCongr (Equiv.sumComm k j)).trans (Equiv.sumAssoc i j k).symm)
+
+private theorem reindexPencil_directSum_assoc {i j l r s u : Type*}
+    (A : Pencil i r 𝕜) (B : Pencil j s 𝕜) (C : Pencil l u 𝕜) :
+    reindexPencil (Equiv.sumAssoc i j l) (Equiv.sumAssoc r s u)
+      (directSumPencil A (directSumPencil B C)) = directSumPencil (directSumPencil A B) C := by
+  funext t
+  ext a b : 1
+  rcases a with ((a|a)|a) <;> rcases b with ((b|b)|b) <;> rfl
+
+private theorem reindexPencil_directSum_exchange {i j l r s u : Type*}
+    (A : Pencil i r 𝕜) (B : Pencil j s 𝕜) (C : Pencil l u 𝕜) :
+    reindexPencil (exchangeLastSummands i j l) (exchangeLastSummands r s u)
+      (directSumPencil (directSumPencil A B) C) = directSumPencil (directSumPencil A C) B := by
+  funext t
+  ext a b : 1
+  rcases a with ((a|a)|a) <;> rcases b with ((b|b)|b) <;> rfl
+
+private theorem orbitClosure_directSum_assoc {i j l r s u : Type*}
+    [Fintype i] [Fintype j] [Fintype l] [Fintype r] [Fintype s] [Fintype u]
+    [DecidableEq i] [DecidableEq j] [DecidableEq l] [DecidableEq r] [DecidableEq s] [DecidableEq u]
+    (A : Pencil i r 𝕜) (B : Pencil j s 𝕜) (C : Pencil l u 𝕜) :
+    ReindexedOrbitClosure (directSumPencil (directSumPencil A B) C) (directSumPencil A (directSumPencil B C)) := by
+  rw [← reindexPencil_directSum_assoc]
+  exact reindexedOrbitClosure_reindex _ _ _
+
+private theorem orbitClosure_directSum_unassoc {i j l r s u : Type*}
+    [Fintype i] [Fintype j] [Fintype l] [Fintype r] [Fintype s] [Fintype u]
+    [DecidableEq i] [DecidableEq j] [DecidableEq l] [DecidableEq r] [DecidableEq s] [DecidableEq u]
+    (A : Pencil i r 𝕜) (B : Pencil j s 𝕜) (C : Pencil l u 𝕜) :
+    ReindexedOrbitClosure (directSumPencil A (directSumPencil B C)) (directSumPencil (directSumPencil A B) C) := by
+  rw [← reindexPencil_directSum_assoc]
+  exact reindexedOrbitClosure_unreindex _ _ _
+
+private theorem orbitClosure_directSum_exchange {i j l r s u : Type*}
+    [Fintype i] [Fintype j] [Fintype l] [Fintype r] [Fintype s] [Fintype u]
+    [DecidableEq i] [DecidableEq j] [DecidableEq l] [DecidableEq r] [DecidableEq s] [DecidableEq u]
+    (A : Pencil i r 𝕜) (B : Pencil j s 𝕜) (C : Pencil l u 𝕜) :
+    ReindexedOrbitClosure (directSumPencil (directSumPencil A B) C) (directSumPencil (directSumPencil A C) B) := by
+  have h := reindexedOrbitClosure_unreindex (exchangeLastSummands i j l) (exchangeLastSummands r s u)
+    (directSumPencil (directSumPencil A B) C)
+  rwa [reindexPencil_directSum_exchange A B C] at h
+
+/-- A family of regular Jordan blocks in the normalized chart. -/
+def shiftedChainFamily {n : ℕ} (len : Fin n → ℕ) (roots : Fin n → 𝕜) :
+    Pencil (Σ i, Fin (len i)) (Σ i, Fin (len i)) 𝕜 :=
+  familyBlockPencil fun i => shiftedNilpotentChain (roots i) (len i)
+
+private theorem rightAndFamily_split {n : ℕ} (v : ℕ) (len : Fin (n+1) → ℕ) (roots : Fin (n+1) → 𝕜) :
+    ReindexedOrbitClosure
+      (directSumPencil (controlRightChain v) (shiftedChainFamily len roots))
+      (directSumPencil (directSumPencil (controlRightChain v) (shiftedNilpotentChain (roots 0) (len 0)))
+        (shiftedChainFamily (fun i : Fin n => len i.succ) fun i => roots i.succ)) := by
+  have h := reindexedOrbitClosure_unreindex (splitSigmaFinSucc (fun i => Fin (len i)))
+    (splitSigmaFinSucc (fun i => Fin (len i))) (shiftedChainFamily len roots)
+  unfold shiftedChainFamily at h
+  rw [reindex_familyBlockPencil_finSucc] at h
+  exact reindexedOrbitClosure_trans (reindexedOrbitClosure_directSum_both (reindexedOrbitClosure_refl _) h)
+    (orbitClosure_directSum_unassoc _ _ _)
+
+private theorem rightAndFamily_merge {n : ℕ} (v : ℕ) (len : Fin (n+1) → ℕ) (roots : Fin (n+1) → 𝕜) :
+    ReindexedOrbitClosure
+      (directSumPencil (directSumPencil (controlRightChain v) (shiftedNilpotentChain (roots 0) (len 0)))
+        (shiftedChainFamily (fun i : Fin n => len i.succ) fun i => roots i.succ))
+      (directSumPencil (controlRightChain v) (shiftedChainFamily len roots)) := by
+  have h := reindexedOrbitClosure_reindex (splitSigmaFinSucc (fun i => Fin (len i)))
+    (splitSigmaFinSucc (fun i => Fin (len i))) (shiftedChainFamily len roots)
+  unfold shiftedChainFamily at h
+  rw [reindex_familyBlockPencil_finSucc] at h
+  exact reindexedOrbitClosure_trans (orbitClosure_directSum_assoc _ _ _)
+    (reindexedOrbitClosure_directSum_both (reindexedOrbitClosure_refl _) h)
+
+set_option maxHeartbeats 2000000 in
+/-- Move the indicated portions of a finite family of regular blocks into a
+single right singular chain. -/
+theorem shiftedFamily_trim_orbit_closure [Infinite 𝕜] {n : ℕ}
+    (v : ℕ) (len cut : Fin n → ℕ) (roots : Fin n → 𝕜)
+    (hcut : ∀ i, cut i ≤ len i) :
+    ReindexedOrbitClosure (directSumPencil (controlRightChain v) (shiftedChainFamily len roots))
+      (directSumPencil (controlRightChain (v + ∑ i, cut i)) (shiftedChainFamily (fun i => len i-cut i) roots)) := by
+  induction n generalizing v with
+  | zero =>
+    have hlen : (fun i => len i-cut i) = len := by funext i; exact i.elim0
+    let result (m : ℕ) (lengths : Fin 0 → ℕ) := ReindexedOrbitClosure
+      (directSumPencil (controlRightChain v) (shiftedChainFamily len roots))
+      (directSumPencil (controlRightChain m) (shiftedChainFamily lengths roots))
+    change result (v+∑ i, cut i) (fun i => len i-cut i)
+    rw [hlen]
+    simp only [Fin.sum_univ_zero, Nat.add_zero]
+    exact reindexedOrbitClosure_refl _
+  | succ n ih =>
+    let short := v+cut 0
+    let restLen := fun i : Fin n => len i.succ
+    let restCut := fun i : Fin n => cut i.succ
+    let restRoots := fun i : Fin n => roots i.succ
+    let remainLen := fun i : Fin (n+1) => len i-cut i
+    let trimHead := shiftedNilpotentChain (roots 0) (remainLen 0)
+    let tail := shiftedChainFamily restLen restRoots
+    let tailTrimmed := shiftedChainFamily (fun i => restLen i-restCut i) restRoots
+    let finalLength := short+∑ i, restCut i
+    have hstart := rightAndFamily_split v len roots
+    have hstep := reindexedOrbitClosure_directSum tail (shifted_trim_orbit_closure_of_dense
+      (roots 0) v (len 0) (cut 0) (hcut 0))
+    have hswap := orbitClosure_directSum_exchange (controlRightChain short) trimHead tail
+    have hrun := reindexedOrbitClosure_directSum trimHead
+      (ih short restLen restCut restRoots fun i => hcut i.succ)
+    have hunswap := orbitClosure_directSum_exchange (controlRightChain finalLength) tailTrimmed trimHead
+    have hfinish := rightAndFamily_merge finalLength remainLen roots
+    have h := reindexedOrbitClosure_trans hstart (reindexedOrbitClosure_trans hstep
+      (reindexedOrbitClosure_trans hswap (reindexedOrbitClosure_trans hrun
+        (reindexedOrbitClosure_trans hunswap hfinish))))
+    have hlen : finalLength = v + ∑ i, cut i := by
+      rw [Fin.sum_univ_succ]
+      exact Nat.add_assoc _ _ _
+    let finish (l : ℕ) := ReindexedOrbitClosure
+      (directSumPencil (controlRightChain v) (shiftedChainFamily len roots))
+      (directSumPencil (controlRightChain l) (shiftedChainFamily remainLen roots))
+    change finish (v+∑ i, cut i)
+    rw [← hlen]
+    exact h
+
+
+end TriangleTensorNetwork
+
+end
+
+section
+
+namespace TriangleTensorNetwork
+
+section NormalizedMoments
+
+open Matrix
+open scoped PowerSeries
+
+variable {𝕜 n ι ο : Type*} [Field 𝕜] [Fintype n] [DecidableEq n]
+
+private noncomputable def matrixSeries (A : Matrix n n 𝕜) : Matrix n n (PowerSeries 𝕜) :=
+  fun i j => PowerSeries.mk (fun k => (A ^ k) i j)
+
+private theorem coeff_matrixSeries (A : Matrix n n 𝕜) (k : ℕ) :
+    (matrixSeries A).map (PowerSeries.coeff k) = A ^ k := by
+  ext i j : 1
+  exact PowerSeries.coeff_mk (R := 𝕜) k (fun d => (A ^ d) i j)
+
+private theorem coeff_constant_mul_series {i j k : Type*} [Fintype j]
+    (A : Matrix i j 𝕜) (S : Matrix j k (PowerSeries 𝕜)) (d : ℕ) :
+    (A.map (PowerSeries.C (R := 𝕜)) * S).map (PowerSeries.coeff d) = A * S.map (PowerSeries.coeff d) := by
+  ext i k : 1
+  simp only [Matrix.map_apply, Matrix.mul_apply, map_sum, PowerSeries.coeff_C_mul]
+
+private theorem coeff_series_mul_constant {i j k : Type*} [Fintype j]
+    (S : Matrix i j (PowerSeries 𝕜)) (A : Matrix j k 𝕜) (d : ℕ) :
+    (S * A.map (PowerSeries.C (R := 𝕜))).map (PowerSeries.coeff d) = S.map (PowerSeries.coeff d) * A := by
+  ext i k : 1
+  simp only [Matrix.map_apply, Matrix.mul_apply, map_sum, PowerSeries.coeff_mul_C]
+
+private theorem coeff_X_mul_succ (k : ℕ) (f : PowerSeries 𝕜) :
+    PowerSeries.coeff (k + 1) (PowerSeries.X * f) = PowerSeries.coeff k f := by
+  simpa only [pow_one] using PowerSeries.coeff_X_pow_mul f 1 k
+
+omit [Fintype n] in
+private theorem coeff_matrix_one_zero (i j : n) :
+    PowerSeries.coeff 0 ((1 : Matrix n n (PowerSeries 𝕜)) i j) = (1 : Matrix n n 𝕜) i j := by
+  by_cases hij : i = j <;> simp [Matrix.one_apply, hij]
+
+omit [Fintype n] in
+private theorem coeff_matrix_one_succ (k : ℕ) (i j : n) :
+    PowerSeries.coeff (k + 1) ((1 : Matrix n n (PowerSeries 𝕜)) i j) = 0 := by
+  by_cases hij : i = j <;> simp [Matrix.one_apply, PowerSeries.coeff_one, hij]
+
+private theorem one_sub_X_mul_matrixSeries (A : Matrix n n 𝕜) :
+    (1 - (PowerSeries.X : PowerSeries 𝕜) • A.map PowerSeries.C) * matrixSeries A = 1 := by
+  rw [Matrix.sub_mul, Matrix.one_mul, Matrix.smul_mul]
+  ext i j : 1
+  apply PowerSeries.ext
+  intro k
+  cases k with
+  | zero =>
+    rw [Matrix.sub_apply, map_sub, Matrix.smul_apply, smul_eq_mul,
+      PowerSeries.coeff_zero_X_mul, sub_zero, coeff_matrix_one_zero]
+    simpa using congrArg (fun M : Matrix n n 𝕜 => M i j) (coeff_matrixSeries A 0)
+  | succ k =>
+    rw [Matrix.sub_apply, map_sub, Matrix.smul_apply, smul_eq_mul,
+      coeff_X_mul_succ, coeff_matrix_one_succ]
+    have hA := congrArg (fun M : Matrix n n 𝕜 => M i j)
+      ((coeff_constant_mul_series A (matrixSeries A) k).trans (by rw [coeff_matrixSeries, ← pow_succ']))
+    have hS := congrArg (fun M : Matrix n n 𝕜 => M i j) (coeff_matrixSeries A (k + 1))
+    exact sub_eq_zero.mpr (hS.trans hA.symm)
+
+private theorem matrixSeries_mul_one_sub_X (A : Matrix n n 𝕜) :
+    matrixSeries A * (1 - (PowerSeries.X : PowerSeries 𝕜) • A.map PowerSeries.C) = 1 := by
+  rw [Matrix.mul_sub, Matrix.mul_one, Matrix.mul_smul]
+  ext i j : 1
+  apply PowerSeries.ext
+  intro k
+  cases k with
+  | zero =>
+    rw [Matrix.sub_apply, map_sub, Matrix.smul_apply, smul_eq_mul,
+      PowerSeries.coeff_zero_X_mul, sub_zero, coeff_matrix_one_zero]
+    simpa using congrArg (fun M : Matrix n n 𝕜 => M i j) (coeff_matrixSeries A 0)
+  | succ k =>
+    rw [Matrix.sub_apply, map_sub, Matrix.smul_apply, smul_eq_mul,
+      coeff_X_mul_succ, coeff_matrix_one_succ]
+    have hA := congrArg (fun M : Matrix n n 𝕜 => M i j)
+      ((coeff_series_mul_constant (matrixSeries A) A k).trans (by rw [coeff_matrixSeries, ← pow_succ]))
+    have hS := congrArg (fun M : Matrix n n 𝕜 => M i j) (coeff_matrixSeries A (k + 1))
+    exact sub_eq_zero.mpr (hS.trans hA.symm)
+
+/-- The bordered matrix consists of all state rows and columns and one selected output row
+and input column of the rank-normalized pencil. -/
+noncomputable def normalizedPencilBorder {R : Type*} [CommRing R] (c : 𝕜 →+* R) (x : R)
+    (A : Matrix n n 𝕜) (B : Matrix n ι 𝕜) (C : Matrix ο n 𝕜) (D : Matrix ο ι 𝕜)
+    (i : ο) (j : ι) : Matrix (n ⊕ Fin 1) (n ⊕ Fin 1) R :=
+  Matrix.fromBlocks (1 - x • A.map c)
+    (x • (B.submatrix id (fun _ : Fin 1 => j)).map c)
+    (x • (C.submatrix (fun _ : Fin 1 => i) id).map c)
+    (x • (D.submatrix (fun _ : Fin 1 => i) (fun _ : Fin 1 => j)).map c)
+
+omit [Fintype n] in
+private theorem map_normalizedPencilBorder {R S : Type*} [CommRing R] [CommRing S]
+    (c : 𝕜 →+* R) (f : R →+* S) (x : R) (A : Matrix n n 𝕜) (B : Matrix n ι 𝕜)
+    (C : Matrix ο n 𝕜) (D : Matrix ο ι 𝕜) (i : ο) (j : ι) :
+    (normalizedPencilBorder c x A B C D i j).map f =
+      normalizedPencilBorder (f.comp c) (f x) A B C D i j := by
+  ext (p | p) (q | q) <;> simp [normalizedPencilBorder, Matrix.map_apply, Matrix.smul_apply,
+    smul_eq_mul, Matrix.one_apply]
+
+private theorem normalizedPencilBorder_series_moments (A : Matrix n n 𝕜) (B : Matrix n ι 𝕜)
+    (C : Matrix ο n 𝕜) (D : Matrix ο ι 𝕜)
+    (h : ∀ (i : ο) (j : ι),
+      (normalizedPencilBorder PowerSeries.C PowerSeries.X A B C D i j).det = 0) :
+    D = 0 ∧ ∀ k : ℕ, C * A ^ k * B = 0 := by
+  let T := 1 - (PowerSeries.X : PowerSeries 𝕜) • A.map PowerSeries.C
+  let : Invertible T := ⟨matrixSeries A, matrixSeries_mul_one_sub_X A, one_sub_X_mul_matrixSeries A⟩
+  have hinv : ⅟T = matrixSeries A := rfl
+  have hT : IsUnit T.det := (Matrix.isUnit_iff_isUnit_det T).mp (isUnit_of_invertible T)
+  have H (i : ο) (j : ι) : PowerSeries.C (D i j) = PowerSeries.X *
+      (C.map PowerSeries.C * matrixSeries A * B.map PowerSeries.C) i j := by
+    let B' := (B.submatrix id (fun _ : Fin 1 => j)).map PowerSeries.C
+    let C' := (C.submatrix (fun _ : Fin 1 => i) id).map PowerSeries.C
+    let D' := (D.submatrix (fun _ : Fin 1 => i) (fun _ : Fin 1 => j)).map PowerSeries.C
+    have hh := h i j
+    change (Matrix.fromBlocks T (PowerSeries.X • B') (PowerSeries.X • C') (PowerSeries.X • D')).det = 0 at hh
+    rw [Matrix.det_fromBlocks₁₁, Matrix.det_fin_one, hinv] at hh
+    let X : PowerSeries 𝕜 := PowerSeries.X
+    have hz : ((X • D' - (X • C') * matrixSeries A * (X • B')) : Matrix (Fin 1) (Fin 1) (PowerSeries 𝕜)) 0 0 = 0 := by
+      apply hT.mul_left_cancel
+      rw [mul_zero]
+      exact hh
+    apply PowerSeries.X_pow_mul_cancel (k := 1)
+    rw [pow_one]
+    have he : (C' * matrixSeries A * B') 0 0 =
+        (C.map PowerSeries.C * matrixSeries A * B.map PowerSeries.C) i j := by
+      simp [C', B', Matrix.mul_apply, Matrix.submatrix_apply, Matrix.map_apply]
+    have hD : D' 0 0 = PowerSeries.C (D i j) := rfl
+    have hmul : (X • C') * matrixSeries A * (X • B') = X • (X • (C' * matrixSeries A * B')) := by
+      rw [Matrix.smul_mul, Matrix.smul_mul, Matrix.mul_smul]
+    change (X • D') 0 0 - ((X • C') * matrixSeries A * (X • B')) 0 0 = 0 at hz
+    rw [hmul] at hz
+    simpa only [X, Matrix.smul_apply, smul_eq_mul, he, hD] using sub_eq_zero.mp hz
+  constructor
+  · ext i j
+    have hz := congrArg (PowerSeries.coeff 0) (H i j)
+    simpa only [Matrix.zero_apply, PowerSeries.coeff_zero_C, PowerSeries.coeff_zero_X_mul] using hz
+  · intro k
+    ext i j
+    have hz := congrArg (PowerSeries.coeff (k + 1)) (H i j)
+    rw [PowerSeries.coeff_C_of_ne_zero (by omega), coeff_X_mul_succ] at hz
+    have hmap := (coeff_series_mul_constant
+      (C.map PowerSeries.C * matrixSeries A) B k).trans (by rw [coeff_constant_mul_series, coeff_matrixSeries])
+    exact (congrArg (fun M : Matrix ο ι 𝕜 => M i j) hmap).symm.trans hz.symm
+
+/-- If the state's constant block is the identity and all bordered determinants vanish
+as polynomials, the input-to-output transfer is zero in every degree. In particular the
+opposite-slice corner is zero and the reachable state is unobservable. -/
+theorem normalizedPencilBorder_moments (A : Matrix n n 𝕜) (B : Matrix n ι 𝕜)
+    (C : Matrix ο n 𝕜) (D : Matrix ο ι 𝕜)
+    (h : ∀ (i : ο) (j : ι),
+      (normalizedPencilBorder Polynomial.C Polynomial.X A B C D i j).det = 0) :
+    D = 0 ∧ ∀ k : ℕ, C * A ^ k * B = 0 := by
+  apply normalizedPencilBorder_series_moments A B C D
+  intro i j
+  let f : Polynomial 𝕜 →+* PowerSeries 𝕜 := Polynomial.coeToPowerSeries.ringHom
+  have hh := congrArg f (h i j)
+  rw [map_zero, RingHom.map_det, RingHom.mapMatrix_apply, map_normalizedPencilBorder] at hh
+  have hC : f.comp Polynomial.C = PowerSeries.C := by ext x : 1; exact Polynomial.coe_C x
+  rwa [hC, show f Polynomial.X = PowerSeries.X from Polynomial.coe_X] at hh
+
+/-- Polynomial affine chart of a pencil with constant rank-normal form `diag(I,0)`. -/
+noncomputable def rankChartAffinePencil (A : Matrix n n 𝕜) (B : Matrix n ι 𝕜)
+    (C : Matrix ο n 𝕜) (D : Matrix ο ι 𝕜) : Matrix (n ⊕ ο) (n ⊕ ι) (Polynomial 𝕜) :=
+  let x : Polynomial 𝕜 := Polynomial.X
+  Matrix.fromBlocks (1 - x • A.map Polynomial.C)
+    (x • B.map Polynomial.C) (x • C.map Polynomial.C) (x • D.map Polynomial.C)
+
+theorem rankChartAffinePencil_moments (A : Matrix n n 𝕜) (B : Matrix n ι 𝕜)
+    (C : Matrix ο n 𝕜) (D : Matrix ο ι 𝕜)
+    (h : ∀ (r : Fin (Fintype.card n + 1) → n ⊕ ο) (c : Fin (Fintype.card n + 1) → n ⊕ ι),
+      ((rankChartAffinePencil A B C D).submatrix r c).det = 0) :
+    D = 0 ∧ ∀ k : ℕ, C * A ^ k * B = 0 := by
+  apply normalizedPencilBorder_moments A B C D
+  intro i j
+  let e : Fin (Fintype.card n + 1) ≃ n ⊕ Fin 1 :=
+    (Fintype.equivFinOfCardEq (by simp)).symm
+  let r : n ⊕ Fin 1 → n ⊕ ο := Sum.elim Sum.inl (fun _ => Sum.inr i)
+  let c : n ⊕ Fin 1 → n ⊕ ι := Sum.elim Sum.inl (fun _ => Sum.inr j)
+  have heq : (rankChartAffinePencil A B C D).submatrix r c =
+      normalizedPencilBorder Polynomial.C Polynomial.X A B C D i j := by
+    ext (p | p) (q | q) : 1 <;> rfl
+  have H := h (r ∘ e) (c ∘ e)
+  rw [← Matrix.submatrix_submatrix, Matrix.det_submatrix_equiv_self, heq] at H
+  exact H
+
+end NormalizedMoments
+
+end TriangleTensorNetwork
+
+namespace TriangleTensorNetwork
+
+section Reachability
+
+variable {𝕜 U V W Y : Type*} [Field 𝕜]
+variable [AddCommGroup U] [Module 𝕜 U] [AddCommGroup V] [Module 𝕜 V]
+variable [AddCommGroup W] [Module 𝕜 W] [AddCommGroup Y] [Module 𝕜 Y]
+
+/-- The least invariant subspace containing the images of every input. -/
+def reachableStates (A : Module.End 𝕜 W) (B : U →ₗ[𝕜] W) : Submodule 𝕜 W :=
+  ⨆ k : ℕ, LinearMap.range ((A ^ k).comp B)
+
+/-- States annihilated by the observation map at every iterate. -/
+def unobservableStates (A : Module.End 𝕜 W) (C : W →ₗ[𝕜] Y) : Submodule 𝕜 W :=
+  ⨅ k : ℕ, LinearMap.ker (C.comp (A ^ k))
+
+theorem range_le_reachableStates (A : Module.End 𝕜 W) (B : U →ₗ[𝕜] W) :
+    LinearMap.range B ≤ reachableStates A B := by
+  have h := le_iSup (fun k : ℕ => LinearMap.range ((A ^ k).comp B)) 0
+  simpa [reachableStates, Module.End.one_eq_id] using h
+
+theorem unobservableStates_le_ker (A : Module.End 𝕜 W) (C : W →ₗ[𝕜] Y) :
+    unobservableStates A C ≤ LinearMap.ker C := by
+  have h := iInf_le (fun k : ℕ => LinearMap.ker (C.comp (A ^ k))) 0
+  simpa [unobservableStates, Module.End.one_eq_id] using h
+
+theorem reachableStates_invariant (A : Module.End 𝕜 W) (B : U →ₗ[𝕜] W) :
+    (reachableStates A B).map A ≤ reachableStates A B := by
+  unfold reachableStates
+  rw [Submodule.map_iSup]
+  apply iSup_le
+  intro k _ hz
+  rcases Submodule.mem_map.mp hz with ⟨_, ⟨u, rfl⟩, rfl⟩
+  apply (le_iSup (fun k : ℕ => LinearMap.range ((A ^ k).comp B)) (k + 1))
+  exact ⟨u, by simp [pow_succ', Module.End.mul_apply]⟩
+
+theorem unobservableStates_invariant (A : Module.End 𝕜 W) (C : W →ₗ[𝕜] Y) :
+    (unobservableStates A C).map A ≤ unobservableStates A C := by
+  rintro _ ⟨x, hx, rfl⟩
+  apply (Submodule.mem_iInf _).mpr
+  intro k
+  have H := (Submodule.mem_iInf (fun k : ℕ => LinearMap.ker (C.comp (A ^ k)))).mp hx (k + 1)
+  simpa [LinearMap.mem_ker, pow_succ, Module.End.mul_apply] using H
+
+theorem reachableStates_le_unobservableStates (A : Module.End 𝕜 W) (B : U →ₗ[𝕜] W)
+    (C : W →ₗ[𝕜] Y) (h : ∀ k : ℕ, (C.comp (A ^ k)).comp B = 0) :
+    reachableStates A B ≤ unobservableStates A C := by
+  apply iSup_le
+  intro i
+  apply le_iInf
+  intro j _ hx
+  obtain ⟨u, rfl⟩ := hx
+  exact LinearMap.mem_ker.mpr (by
+    change C ((A ^ j) ((A ^ i) (B u))) = 0
+    simpa [pow_add, Module.End.mul_apply] using LinearMap.congr_fun (h (j + i)) u)
+
+private def couplingMap (A : Module.End 𝕜 W) (B : U →ₗ[𝕜] W) (D : Module.End 𝕜 V) :
+    ((V →ₗ[𝕜] W) × (V →ₗ[𝕜] U)) →ₗ[𝕜] (V →ₗ[𝕜] W) where
+  toFun c := A.comp c.1 - c.1.comp D + B.comp c.2
+  map_add' p q := by
+    apply LinearMap.ext
+    intro x
+    simp [add_sub_add_comm, add_assoc, add_left_comm, add_comm]
+  map_smul' c p := by
+    apply LinearMap.ext
+    intro x
+    simp [smul_sub, smul_add]
+
+private theorem pow_input_comp_mem_couplingMap_range (A : Module.End 𝕜 W) (B : U →ₗ[𝕜] W)
+    (D : Module.End 𝕜 V) (k : ℕ) (F : V →ₗ[𝕜] U) :
+    (A ^ k).comp (B.comp F) ∈ LinearMap.range (couplingMap A B D) := by
+  induction k generalizing F with
+  | zero =>
+    refine ⟨(0, F), ?_⟩
+    apply LinearMap.ext
+    intro x
+    simp [couplingMap, Module.End.one_apply]
+  | succ k ih =>
+    let X := (A ^ k).comp (B.comp F)
+    have h₀ : A.comp X - X.comp D ∈ LinearMap.range (couplingMap A B D) := by
+      refine ⟨(X, 0), ?_⟩
+      apply LinearMap.ext
+      intro x
+      simp [couplingMap]
+    have h₁ : X.comp D ∈ LinearMap.range (couplingMap A B D) := ih (F.comp D)
+    have h₂ := Submodule.add_mem (LinearMap.range (couplingMap A B D)) h₀ h₁
+    rw [sub_add_cancel] at h₂
+    simpa [X, pow_succ', Module.End.mul_eq_comp, LinearMap.comp_assoc] using h₂
+
+private def rankOneRight (f : V →ₗ[𝕜] 𝕜) : W →ₗ[𝕜] (V →ₗ[𝕜] W) where
+  toFun x := f.smulRight x
+  map_add' x y := by
+    apply LinearMap.ext
+    intro v
+    simp [smul_add]
+  map_smul' c x := by
+    apply LinearMap.ext
+    intro v
+    simp [smul_smul, mul_comm]
+
+private theorem reachable_rankOne_mem_couplingMap_range (A : Module.End 𝕜 W) (B : U →ₗ[𝕜] W)
+    (D : Module.End 𝕜 V) (f : V →ₗ[𝕜] 𝕜) {x : W} (hx : x ∈ reachableStates A B) :
+    f.smulRight x ∈ LinearMap.range (couplingMap A B D) := by
+  have hle : (reachableStates A B).map (rankOneRight f) ≤ LinearMap.range (couplingMap A B D) := by
+    unfold reachableStates
+    rw [Submodule.map_iSup]
+    apply iSup_le
+    intro k _ hz
+    rcases Submodule.mem_map.mp hz with ⟨_, ⟨u, rfl⟩, rfl⟩
+    have hEq : rankOneRight f (((A ^ k).comp B) u) = (A ^ k).comp (B.comp (f.smulRight u)) := by
+      apply LinearMap.ext
+      intro v
+      simp [rankOneRight]
+    rw [hEq]
+    exact pow_input_comp_mem_couplingMap_range A B D k (f.smulRight u)
+  exact hle (Submodule.mem_map_of_mem hx)
+
+/-- If `(A,B)` is reachable, every coupling into the state space can be removed
+by a state-basis change and input feedback, independently of the quotient dynamics `D`. -/
+theorem reachable_coupling_surjective [Module.Finite 𝕜 V] (A : Module.End 𝕜 W)
+    (B : U →ₗ[𝕜] W) (D : Module.End 𝕜 V) (h : reachableStates A B = ⊤)
+    (T : V →ₗ[𝕜] W) :
+    ∃ (X : V →ₗ[𝕜] W) (F : V →ₗ[𝕜] U), A.comp X - X.comp D + B.comp F = T := by
+  classical
+  let e := Module.finBasis 𝕜 V
+  have hT : T = ∑ i, (e.coord i).smulRight (T (e i)) := by
+    apply LinearMap.ext
+    intro v
+    simp only [LinearMap.sum_apply, LinearMap.smulRight_apply, Module.Basis.coord_apply]
+    calc
+      T v = T (∑ i, e.repr v i • e i) := congrArg T (e.sum_repr v).symm
+      _ = ∑ i, e.repr v i • T (e i) := by rw [map_sum]; simp only [map_smul]
+  have hx (i) : T (e i) ∈ reachableStates A B := by rw [h]; trivial
+  have hmem : T ∈ LinearMap.range (couplingMap A B D) := by
+    rw [hT]
+    apply Submodule.sum_mem
+    intro i _
+    exact reachable_rankOne_mem_couplingMap_range A B D (e.coord i) (hx i)
+  rcases hmem with ⟨⟨X, F⟩, hXF⟩
+  exact ⟨X, F, hXF⟩
+
+end Reachability
+
+end TriangleTensorNetwork
+
+
+namespace TriangleTensorNetwork
+
+section StrictReachableSplit
+
+open Matrix
+
+variable {𝕜 r q ι ο : Type*} [Field 𝕜]
+variable [Fintype r] [Fintype q] [Fintype ι] [Fintype ο]
+variable [DecidableEq r] [DecidableEq q] [DecidableEq ι] [DecidableEq ο]
+
+private theorem reachable_matrix_coupling (A : Matrix r r 𝕜) (B : Matrix r ι 𝕜)
+    (D : Matrix q q 𝕜) (H : reachableStates A.toLin' B.toLin' = ⊤) (T : Matrix r q 𝕜) :
+    ∃ (X : Matrix r q 𝕜) (F : Matrix ι q 𝕜), A * X - X * D + B * F = T := by
+  obtain ⟨X₀, F₀, h⟩ := reachable_coupling_surjective A.toLin' B.toLin' D.toLin' H T.toLin'
+  let X := LinearMap.toMatrix' X₀
+  let F := LinearMap.toMatrix' F₀
+  refine ⟨X, F, ?_⟩
+  apply Matrix.toLin'.injective
+  rw [map_add, map_sub, Matrix.toLin'_mul, Matrix.toLin'_mul, Matrix.toLin'_mul]
+  simpa [X, F] using h
+
+/-- The constant slice of a normalized rectangular pencil. -/
+def normalizedConstantSlice (r q ι ο : Type*) [DecidableEq r] [DecidableEq q] :
+    Matrix ((r ⊕ q) ⊕ ο) ((r ⊕ q) ⊕ ι) 𝕜 :=
+  fromBlocks 1 0 0 0
+
+/-- The variable slice of a normalized pencil in an adapted reachable basis. -/
+def reachableCoupledSlice (A : Matrix r r 𝕜) (T : Matrix r q 𝕜) (D : Matrix q q 𝕜)
+    (B : Matrix r ι 𝕜) (C : Matrix ο q 𝕜) : Matrix ((r ⊕ q) ⊕ ο) ((r ⊕ q) ⊕ ι) 𝕜 :=
+  fromBlocks (fromBlocks A T 0 D) (fromRows B 0) (fromCols 0 C) 0
+
+/-- A reachable state block separates from its quotient by constant invertible row and
+column operations. The same operations fix the normalized constant slice. -/
+theorem reachableCoupledSlice_strict_split (A : Matrix r r 𝕜) (T : Matrix r q 𝕜)
+    (D : Matrix q q 𝕜) (B : Matrix r ι 𝕜) (C : Matrix ο q 𝕜)
+    (H : reachableStates A.toLin' B.toLin' = ⊤) :
+    ∃ (L : Matrix ((r ⊕ q) ⊕ ο) ((r ⊕ q) ⊕ ο) 𝕜)
+      (R : Matrix ((r ⊕ q) ⊕ ι) ((r ⊕ q) ⊕ ι) 𝕜),
+      IsUnit L ∧ IsUnit R ∧
+      L * normalizedConstantSlice (𝕜 := 𝕜) r q ι ο * R = normalizedConstantSlice r q ι ο ∧
+      L * reachableCoupledSlice A T D B C * R = reachableCoupledSlice A 0 D B C := by
+  obtain ⟨X, F, h⟩ := reachable_matrix_coupling A B D H (-T)
+  let U : Matrix (r ⊕ q) (r ⊕ q) 𝕜 := fromBlocks 1 X 0 1
+  let U₀ : Matrix (r ⊕ q) (r ⊕ q) 𝕜 := fromBlocks 1 (-X) 0 1
+  let F₀ : Matrix ι (r ⊕ q) 𝕜 := fromCols 0 F
+  let L : Matrix ((r ⊕ q) ⊕ ο) ((r ⊕ q) ⊕ ο) 𝕜 := fromBlocks U₀ 0 0 1
+  let R : Matrix ((r ⊕ q) ⊕ ι) ((r ⊕ q) ⊕ ι) 𝕜 := fromBlocks U 0 F₀ 1
+  have hU₀U : U₀ * U = 1 := by
+    simp [U₀, U, Matrix.fromBlocks_multiply, Matrix.fromBlocks_one]
+  have hL : IsUnit L := by
+    apply (Matrix.isUnit_iff_isUnit_det L).mpr
+    simp [L, U₀]
+  have hR : IsUnit R := by
+    apply (Matrix.isUnit_iff_isUnit_det R).mpr
+    simp [R, U]
+  refine ⟨L, R, hL, hR, ?_, ?_⟩
+  · simp [normalizedConstantSlice, L, R, Matrix.fromBlocks_multiply, hU₀U]
+  · let B₀ : Matrix (r ⊕ q) ι 𝕜 := fromRows B 0
+    let C₀ : Matrix ο (r ⊕ q) 𝕜 := fromCols 0 C
+    have hBF : B₀ * F₀ = fromBlocks 0 (B * F) 0 0 := by
+      ext (i | i) (j | j) : 1 <;>
+        simp [B₀, F₀, Matrix.mul_apply]
+    have hUB : U₀ * B₀ = B₀ := by
+      ext (i | i) j : 1 <;>
+        simp [U₀, B₀, Matrix.mul_apply, Fintype.sum_sum_type, Matrix.one_apply]
+    have hCU : C₀ * U = C₀ := by
+      ext i (j | j) : 1 <;>
+        simp [U, C₀, Matrix.mul_apply, Fintype.sum_sum_type, Matrix.one_apply]
+    have hK : A * X + T + (-X) * D + B * F = 0 := by
+      calc
+        A * X + T + (-X) * D + B * F = (A * X - X * D + B * F) + T := by
+          rw [Matrix.neg_mul, sub_eq_add_neg]
+          abel
+        _ = 0 := by rw [h, neg_add_cancel]
+    have hTop : U₀ * fromBlocks A T 0 D * U + U₀ * B₀ * F₀ = fromBlocks A 0 0 D := by
+      rw [hUB, hBF]
+      simp only [U₀, U, fromBlocks_multiply, Matrix.one_mul, Matrix.mul_one,
+        Matrix.zero_mul, Matrix.mul_zero, add_zero, zero_add, Matrix.fromBlocks_add]
+      congr 1
+      simpa [add_assoc, add_left_comm, add_comm] using hK
+    change L * fromBlocks (fromBlocks A T 0 D) B₀ C₀ 0 * R = fromBlocks (fromBlocks A 0 0 D) B₀ C₀ 0
+    rw [hUB] at hTop
+    simp [L, R, Matrix.fromBlocks_multiply, hUB, hCU, hTop]
+
+end StrictReachableSplit
+
+end TriangleTensorNetwork
+
+
+namespace TriangleTensorNetwork
+
+section ReachabilityTransport
+
+variable {𝕜 U U' W W' : Type*} [Field 𝕜]
+variable [AddCommGroup U] [Module 𝕜 U] [AddCommGroup U'] [Module 𝕜 U']
+variable [AddCommGroup W] [Module 𝕜 W] [AddCommGroup W'] [Module 𝕜 W']
+
+/-- Reachability commutes with an intertwining state map and surjective input map. -/
+theorem reachableStates_map_intertwining (A : Module.End 𝕜 W) (B : U →ₗ[𝕜] W)
+    (A' : Module.End 𝕜 W') (B' : U' →ₗ[𝕜] W') (e : W →ₗ[𝕜] W') (d : U' →ₗ[𝕜] U)
+    (hd : Function.Surjective d) (hA : e.comp A = A'.comp e) (hB : B' = (e.comp B).comp d) :
+    (reachableStates A B).map e = reachableStates A' B' := by
+  have hp (k : ℕ) (x : W) : e ((A ^ k) x) = (A' ^ k) (e x) := by
+    induction k with
+    | zero => rfl
+    | succ k ih =>
+      simp only [pow_succ', Module.End.mul_apply]
+      exact (LinearMap.congr_fun hA ((A ^ k) x)).trans (congrArg A' ih)
+  unfold reachableStates
+  rw [Submodule.map_iSup]
+  congr 1
+  funext k
+  ext x
+  constructor
+  · rintro ⟨_, ⟨u, rfl⟩, rfl⟩
+    obtain ⟨v, rfl⟩ := hd u
+    exact ⟨v, by simp [hB, hp]⟩
+  · rintro ⟨u, rfl⟩
+    refine ⟨(A ^ k) (B (d u)), ⟨d u, rfl⟩, ?_⟩
+    simp [hB, hp]
+
+/-- The input system on the reachable subspace is reachable in that whole subspace. -/
+theorem reachableStates_restrict_top (A : Module.End 𝕜 W) (B : U →ₗ[𝕜] W)
+    (hA : ∀ x ∈ reachableStates A B, A x ∈ reachableStates A B)
+    (hB : ∀ u, B u ∈ reachableStates A B) :
+    reachableStates (A.restrict hA) (B.codRestrict (reachableStates A B) hB) = ⊤ := by
+  let S := reachableStates A B
+  let E : Module.End 𝕜 S := A.restrict hA
+  let F : U →ₗ[𝕜] S := B.codRestrict S hB
+  apply Submodule.map_injective_of_injective (Submodule.injective_subtype S)
+  rw [Submodule.map_top, Submodule.range_subtype]
+  change (reachableStates E F).map S.subtype = reachableStates A B
+  apply reachableStates_map_intertwining E F A B S.subtype (LinearMap.id : U →ₗ[𝕜] U) (fun u => ⟨u, rfl⟩)
+  · rfl
+  · rfl
+
+theorem reachableStates_le_of_invariant (A : Module.End 𝕜 W) (B : U →ₗ[𝕜] W)
+    (S : Submodule 𝕜 W) (hA : ∀ x ∈ S, A x ∈ S) (hB : ∀ u, B u ∈ S) :
+    reachableStates A B ≤ S := by
+  apply iSup_le
+  intro n _ hx
+  obtain ⟨u, rfl⟩ := hx
+  induction n with
+  | zero => exact hB u
+  | succ k ih =>
+    simpa only [pow_succ', Module.End.mul_apply, LinearMap.comp_apply] using hA _ ih
+
+/-- The lower compression of a reachable system is reachable with the upper state
+as its new input space. This is the dimension-decreasing step for the chain split. -/
+theorem reachableStates_lowerCompression_top (A : Module.End 𝕜 (W × W'))
+    (B : U →ₗ[𝕜] W × W') (hB : ∀ u, (B u).2 = 0) (H : reachableStates A B = ⊤) :
+    reachableStates ((LinearMap.snd 𝕜 W W').comp (A.comp (LinearMap.inr 𝕜 W W')))
+      ((LinearMap.snd 𝕜 W W').comp (A.comp (LinearMap.inl 𝕜 W W'))) = ⊤ := by
+  let D : Module.End 𝕜 W' := (LinearMap.snd 𝕜 W W').comp (A.comp (LinearMap.inr 𝕜 W W'))
+  let E : W →ₗ[𝕜] W' := (LinearMap.snd 𝕜 W W').comp (A.comp (LinearMap.inl 𝕜 W W'))
+  let Z := reachableStates D E
+  let S := (⊤ : Submodule 𝕜 W).prod Z
+  have hS₁ (x : W × W') (hx : x ∈ S) : A x ∈ S := by
+    refine ⟨Submodule.mem_top, ?_⟩
+    have Hx : x = (x.1, 0) + (0, x.2) := by ext <;> simp
+    have hLow : (A x).2 = E x.1 + D x.2 := by
+      calc
+        (A x).2 = (A ((x.1, 0) + (0, x.2))).2 := congrArg (fun z => (A z).2) Hx
+        _ = E x.1 + D x.2 := by rw [map_add]; rfl
+    rw [hLow]
+    exact Z.add_mem (range_le_reachableStates D E (LinearMap.mem_range_self E x.1))
+      (reachableStates_invariant D E (Submodule.mem_map_of_mem hx.2))
+  have hS₂ (u : U) : B u ∈ S := by
+    refine ⟨Submodule.mem_top, ?_⟩
+    rw [hB u]
+    exact Z.zero_mem
+  have H' := reachableStates_le_of_invariant A B S hS₁ hS₂
+  rw [H] at H'
+  apply top_unique
+  intro y _
+  exact (H' (show (0, y) ∈ (⊤ : Submodule 𝕜 (W × W')) from Submodule.mem_top)).2
+
+end ReachabilityTransport
+
+end TriangleTensorNetwork
+
+
+namespace TriangleTensorNetwork
+
+section ReachableAdaptedChart
+
+open Matrix
+
+variable {𝕜 n ι ο : Type*} [Field 𝕜]
+variable [Fintype n] [Fintype ι] [Fintype ο]
+variable [DecidableEq n] [DecidableEq ι] [DecidableEq ο]
+
+omit [DecidableEq ο] in
+/-- Zero transfer moments put the reachable states in the observation kernel.
+A state basis adapted to those states therefore gives exactly the block pattern
+to which the constant strict splitting theorem applies. -/
+theorem exists_reachableAdaptedChart (A : Matrix n n 𝕜) (B : Matrix n ι 𝕜) (C : Matrix ο n 𝕜)
+    (H : ∀ k : ℕ, C * A ^ k * B = 0) :
+    ∃ (p q : ℕ) (e : Module.Basis (Fin p ⊕ Fin q) 𝕜 (n → 𝕜))
+      (A₀ : Matrix (Fin p) (Fin p) 𝕜) (T : Matrix (Fin p) (Fin q) 𝕜) (D : Matrix (Fin q) (Fin q) 𝕜)
+      (B₀ : Matrix (Fin p) ι 𝕜) (C₀ : Matrix ο (Fin q) 𝕜),
+      Fintype.card n = p + q ∧ LinearMap.toMatrix e e A.toLin' = fromBlocks A₀ T 0 D ∧
+      LinearMap.toMatrix (Pi.basisFun 𝕜 ι) e B.toLin' = fromRows B₀ 0 ∧
+      LinearMap.toMatrix e (Pi.basisFun 𝕜 ο) C.toLin' = fromCols 0 C₀ ∧
+      reachableStates A₀.toLin' B₀.toLin' = ⊤ := by
+  classical
+  let a := A.toLin'
+  let b := B.toLin'
+  let c := C.toLin'
+  let S := reachableStates a b
+  have hm (k : ℕ) : (c.comp (a ^ k)).comp b = 0 := by
+    simpa [a, b, c, Matrix.toLin'_mul, Matrix.toLin'_pow] using
+      congrArg (fun M : Matrix ο ι 𝕜 => M.toLin') (H k)
+  have ha (x : n → 𝕜) (hx : x ∈ S) : a x ∈ S :=
+    reachableStates_invariant a b (Submodule.mem_map_of_mem hx)
+  have hb (u : ι → 𝕜) : b u ∈ S := range_le_reachableStates a b (LinearMap.mem_range_self b u)
+  have hc (x : n → 𝕜) (hx : x ∈ S) : c x = 0 :=
+    LinearMap.mem_ker.mp (unobservableStates_le_ker a c (reachableStates_le_unobservableStates a b c hm hx))
+  obtain ⟨W, hW⟩ := S.exists_isCompl
+  let p := Module.finrank 𝕜 S
+  let q := Module.finrank 𝕜 W
+  let e₀ : Module.Basis (Fin p) 𝕜 S := Module.finBasis 𝕜 S
+  let e₁ : Module.Basis (Fin q) 𝕜 W := Module.finBasis 𝕜 W
+  let iso := S.prodEquivOfIsCompl W hW
+  let e := (e₀.prod e₁).map iso
+  let au : Module.End 𝕜 S := a.restrict ha
+  let bu : (ι → 𝕜) →ₗ[𝕜] S := b.codRestrict S hb
+  let A₀ := LinearMap.toMatrix e₀ e₀ au
+  let B₀ := LinearMap.toMatrix (Pi.basisFun 𝕜 ι) e₀ bu
+  let M := LinearMap.toMatrix e e a
+  let N := LinearMap.toMatrix (Pi.basisFun 𝕜 ι) e b
+  let K := LinearMap.toMatrix e (Pi.basisFun 𝕜 ο) c
+  have hei (i : Fin p) : e (Sum.inl i) = (e₀ i : n → 𝕜) := by
+    simp [e, iso, Submodule.coe_prodEquivOfIsCompl']
+  have hreL (x : S) (i : Fin p) : e.repr (x : n → 𝕜) (Sum.inl i) = e₀.repr x i := by
+    change (e₀.prod e₁).repr (iso.symm (x : n → 𝕜)) (Sum.inl i) = _
+    rw [show iso.symm (x : n → 𝕜) = (x, 0) from Submodule.prodEquivOfIsCompl_symm_apply_left _ _ _ _]
+    rfl
+  have hreR (x : S) (i : Fin q) : e.repr (x : n → 𝕜) (Sum.inr i) = 0 := by
+    change (e₀.prod e₁).repr (iso.symm (x : n → 𝕜)) (Sum.inr i) = _
+    rw [show iso.symm (x : n → 𝕜) = (x, 0) from Submodule.prodEquivOfIsCompl_symm_apply_left _ _ _ _]
+    simp
+  have hM11 : M.toBlocks₁₁ = A₀ := by
+    ext i j : 1
+    change M (Sum.inl i) (Sum.inl j) = A₀ i j
+    dsimp only [M, A₀]
+    simp only [LinearMap.toMatrix_apply, hei]
+    exact hreL (au (e₀ j)) i
+  have hM21 : M.toBlocks₂₁ = 0 := by
+    ext i j : 1
+    change M (Sum.inr i) (Sum.inl j) = 0
+    dsimp only [M]
+    rw [LinearMap.toMatrix_apply, hei]
+    exact hreR (au (e₀ j)) i
+  have hN : N = fromRows B₀ 0 := by
+    ext (i | i) j : 1
+    · simp only [fromRows_apply_inl, N, B₀, LinearMap.toMatrix_apply]
+      exact hreL (bu ((Pi.basisFun 𝕜 ι) j)) i
+    · simp only [fromRows_apply_inr, N, LinearMap.toMatrix_apply, Matrix.zero_apply]
+      exact hreR (bu ((Pi.basisFun 𝕜 ι) j)) i
+  have hK : K = fromCols 0 K.toCols₂ := by
+    ext i (j | j) : 1
+    · simp only [fromCols_apply_inl, K, LinearMap.toMatrix_apply, Matrix.zero_apply, hei]
+      rw [hc _ (e₀ j).2, map_zero, Finsupp.zero_apply]
+    · rfl
+  have hCard : Fintype.card n = p + q := by
+    simpa only [Module.finrank_fintype_fun_eq_card, Fintype.card_sum, Fintype.card_fin] using
+      Module.finrank_eq_card_basis e
+  refine ⟨p, q, e, A₀, M.toBlocks₁₂, M.toBlocks₂₂, B₀, K.toCols₂, hCard, ?_, hN, hK, ?_⟩
+  · change M = _
+    exact (Matrix.fromBlocks_toBlocks M).symm.trans (by rw [hM11, hM21])
+  · have hau : e₀.equivFun.toLinearMap.comp au = A₀.toLin'.comp e₀.equivFun.toLinearMap := by
+      apply LinearMap.ext
+      intro x
+      exact (LinearMap.toMatrix_mulVec_repr e₀ e₀ au x).symm
+    let idI : (ι → 𝕜) →ₗ[𝕜] (ι → 𝕜) := LinearMap.id
+    have hbu : B₀.toLin' = (e₀.equivFun.toLinearMap.comp bu).comp idI := by
+      apply LinearMap.ext
+      intro x
+      have eh := LinearMap.toMatrix_mulVec_repr (Pi.basisFun 𝕜 ι) e₀ bu x
+      have hr : (⇑((Pi.basisFun 𝕜 ι).repr x) : ι → 𝕜) = x := funext (Pi.basisFun_repr 𝕜 ι x)
+      rw [hr] at eh
+      simpa [B₀, Matrix.toLin'_apply, Module.Basis.equivFun_apply, idI] using eh
+    rw [← reachableStates_map_intertwining au bu A₀.toLin' B₀.toLin' e₀.equivFun.toLinearMap idI
+      Function.surjective_id hau hbu, reachableStates_restrict_top a b ha hb,
+      Submodule.map_top, LinearEquiv.range]
+
+end ReachableAdaptedChart
+
+end TriangleTensorNetwork
+
+
+namespace TriangleTensorNetwork
+
+section BrunovskyFeedbackLift
+
+open Matrix
+
+variable {𝕜 r q ι : Type*} [Field 𝕜]
+variable [Fintype r] [Fintype q] [Fintype ι]
+variable [DecidableEq r] [DecidableEq q]
+
+omit [Fintype r] [Fintype q] [DecidableEq r] [DecidableEq q] in
+/-- Surjectivity of the first input block allows feedback to clear the entire
+upper state row. -/
+theorem clear_reachable_upper_row (A : Matrix (r ⊕ q) (r ⊕ q) 𝕜)
+    (B : Matrix r ι 𝕜) (hB : Function.Surjective B.mulVec) :
+    ∃ F : Matrix ι (r ⊕ q) 𝕜,
+      A + fromRows B 0 * F = fromBlocks 0 0 A.toBlocks₂₁ A.toBlocks₂₂ := by
+  classical
+  have hf (j : r ⊕ q) : ∃ x : ι → 𝕜, B *ᵥ x = -(A.toRows₁).col j := hB _
+  choose f h using hf
+  let F : Matrix ι (r ⊕ q) 𝕜 := fun i j => f j i
+  have hBF : B * F = -A.toRows₁ := by
+    ext i j : 1
+    change (∑ t, B i t * f j t) = -(A.toRows₁ i j)
+    exact congrArg (fun x : r → 𝕜 => x i) (h j)
+  refine ⟨F, ?_⟩
+  ext (i | i) (j | j) : 1
+  · have H := congrArg (fun M : Matrix r (r ⊕ q) 𝕜 => M i (Sum.inl j)) hBF
+    simpa only [Matrix.add_apply, Matrix.mul_apply, fromRows_apply_inl, Matrix.neg_apply,
+      toRows₁_apply, fromBlocks_apply₁₁, Matrix.zero_apply, add_neg_cancel] using
+      congrArg (fun x : 𝕜 => A (Sum.inl i) (Sum.inl j) + x) H
+  · have H := congrArg (fun M : Matrix r (r ⊕ q) 𝕜 => M i (Sum.inr j)) hBF
+    simpa only [Matrix.add_apply, Matrix.mul_apply, fromRows_apply_inl, Matrix.neg_apply,
+      toRows₁_apply, fromBlocks_apply₁₂, Matrix.zero_apply, add_neg_cancel] using
+      congrArg (fun x : 𝕜 => A (Sum.inl i) (Sum.inr j) + x) H
+  · simp [Matrix.toBlocks₂₁]
+  · simp [Matrix.toBlocks₂₂]
+
+/-- State feedback for the lower compression lifts to a change of complement
+and feedback for the original reachable system. -/
+theorem lower_compression_feedback_lifts [DecidableEq ι] (E : Matrix q r 𝕜) (D : Matrix q q 𝕜)
+    (B : Matrix r ι 𝕜) (X : Matrix r q 𝕜) (hB : Function.Surjective B.mulVec) :
+    ∃ (S Si : Matrix (r ⊕ q) (r ⊕ q) 𝕜) (F : Matrix ι (r ⊕ q) 𝕜),
+      S * Si = 1 ∧ Si * S = 1 ∧ Si * fromRows B 0 = fromRows B 0 ∧
+      Si * (fromBlocks 0 0 E D * S + fromRows B 0 * F) = fromBlocks 0 0 E (D + E * X) := by
+  classical
+  let S : Matrix (r ⊕ q) (r ⊕ q) 𝕜 := fromBlocks 1 X 0 1
+  let Si : Matrix (r ⊕ q) (r ⊕ q) 𝕜 := fromBlocks 1 (-X) 0 1
+  let G := Si * fromBlocks 0 0 E D * S
+  have hu : Si * (fromRows B 0 : Matrix (r ⊕ q) ι 𝕜) = fromRows B 0 := by
+    ext (i | i) j : 1 <;> simp [Si, Matrix.mul_apply, Fintype.sum_sum_type, Matrix.one_apply]
+  have hg : G = fromBlocks ((-X) * E) ((-X) * D + ((-X) * E) * X) E (D + E * X) := by
+    simp [G, S, Si, Matrix.fromBlocks_multiply, add_comm]
+  obtain ⟨F, hF⟩ := clear_reachable_upper_row G B hB
+  refine ⟨S, Si, F, ?_, ?_, hu, ?_⟩
+  · simp [S, Si, Matrix.fromBlocks_multiply, Matrix.fromBlocks_one]
+  · simp [S, Si, Matrix.fromBlocks_multiply, Matrix.fromBlocks_one]
+  · rw [Matrix.mul_add, ← Matrix.mul_assoc, ← Matrix.mul_assoc, hu]
+    change G + fromRows B 0 * F = _
+    rw [hF, hg, Matrix.toBlocks_fromBlocks₂₁, Matrix.toBlocks_fromBlocks₂₂]
+
+end BrunovskyFeedbackLift
+
+end TriangleTensorNetwork
+
+namespace TriangleTensorNetwork
+
+section ChartStrict
+
+open Matrix
+
+variable {𝕜 n ι ο : Type*} [Field 𝕜]
+variable [Fintype n] [Fintype ι] [Fintype ο]
+variable [DecidableEq n] [DecidableEq ι] [DecidableEq ο]
+
+/-- Strict separation of the full reachable part of a normalized pencil.
+The two coordinate changes are supplied with rectangular inverses because
+the target state basis is indexed by the sum of the two block index sets. -/
+theorem normalizedPencil_strict_reachable_split (A : Matrix n n 𝕜)
+    (B : Matrix n ι 𝕜) (C : Matrix ο n 𝕜) (H : ∀ k : ℕ, C * A ^ k * B = 0) :
+    ∃ (p q : ℕ) (A₀ : Matrix (Fin p) (Fin p) 𝕜) (D : Matrix (Fin q) (Fin q) 𝕜)
+      (B₀ : Matrix (Fin p) ι 𝕜) (C₀ : Matrix ο (Fin q) 𝕜)
+      (L : Matrix ((Fin p ⊕ Fin q) ⊕ ο) (n ⊕ ο) 𝕜)
+      (L' : Matrix (n ⊕ ο) ((Fin p ⊕ Fin q) ⊕ ο) 𝕜)
+      (R : Matrix (n ⊕ ι) ((Fin p ⊕ Fin q) ⊕ ι) 𝕜)
+      (R' : Matrix ((Fin p ⊕ Fin q) ⊕ ι) (n ⊕ ι) 𝕜),
+      L * L' = 1 ∧ L' * L = 1 ∧ R * R' = 1 ∧ R' * R = 1 ∧
+      L * fromBlocks (1 : Matrix n n 𝕜) 0 0 0 * R = normalizedConstantSlice (𝕜 := 𝕜) (Fin p) (Fin q) ι ο ∧
+      L * fromBlocks A B C 0 * R = reachableCoupledSlice A₀ 0 D B₀ C₀ ∧
+      reachableStates A₀.toLin' B₀.toLin' = ⊤ := by
+  classical
+  obtain ⟨p, q, e, A₀, T, D, B₀, C₀, _, hA, hB, hC, H₀⟩ := exists_reachableAdaptedChart A B C H
+  obtain ⟨J, K, hJ, hK, hConst, hOther⟩ := reachableCoupledSlice_strict_split A₀ T D B₀ C₀ H₀
+  let b := Pi.basisFun 𝕜 n
+  let U := (LinearMap.id : (n → 𝕜) →ₗ[𝕜] (n → 𝕜)).toMatrix e b
+  let Ui := (LinearMap.id : (n → 𝕜) →ₗ[𝕜] (n → 𝕜)).toMatrix b e
+  have hUU : U * Ui = 1 := by
+    simp only [U, Ui, ← LinearMap.toMatrix_comp b e b, LinearMap.id_comp, LinearMap.toMatrix_id]
+  have hUiU : Ui * U = 1 := by
+    simp only [U, Ui, ← LinearMap.toMatrix_comp e b e, LinearMap.id_comp, LinearMap.toMatrix_id]
+  have Aeq : Ui * A * U = fromBlocks A₀ T 0 D := by
+    rw [← hA]
+    conv_lhs => rw [show A = LinearMap.toMatrix b b A.toLin' by simp [b, LinearMap.toMatrix_eq_toMatrix']]
+    simp only [U, Ui, ← LinearMap.toMatrix_comp b b e, ← LinearMap.toMatrix_comp e b e,
+      LinearMap.id_comp, LinearMap.comp_id]
+  have Beq : Ui * B = fromRows B₀ 0 := by
+    rw [← hB]
+    conv_lhs => rw [show B = LinearMap.toMatrix (Pi.basisFun 𝕜 ι) b B.toLin' by
+      ext i j : 1
+      simp [b, LinearMap.toMatrix_apply, Matrix.toLin'_apply]]
+    simp only [Ui, ← LinearMap.toMatrix_comp (Pi.basisFun 𝕜 ι) b e, LinearMap.id_comp]
+  have Ceq : C * U = fromCols 0 C₀ := by
+    rw [← hC]
+    conv_lhs => rw [show C = LinearMap.toMatrix b (Pi.basisFun 𝕜 ο) C.toLin' by
+      ext i j : 1
+      simp [b, LinearMap.toMatrix_apply, Matrix.toLin'_apply]]
+    simp only [U, ← LinearMap.toMatrix_comp e b (Pi.basisFun 𝕜 ο), LinearMap.comp_id]
+  let L₀ : Matrix ((Fin p ⊕ Fin q) ⊕ ο) (n ⊕ ο) 𝕜 := fromBlocks Ui 0 0 1
+  let L₀' : Matrix (n ⊕ ο) ((Fin p ⊕ Fin q) ⊕ ο) 𝕜 := fromBlocks U 0 0 1
+  let R₀ : Matrix (n ⊕ ι) ((Fin p ⊕ Fin q) ⊕ ι) 𝕜 := fromBlocks U 0 0 1
+  let R₀' : Matrix ((Fin p ⊕ Fin q) ⊕ ι) (n ⊕ ι) 𝕜 := fromBlocks Ui 0 0 1
+  have hL₀ : L₀ * L₀' = 1 := by simp [L₀, L₀', fromBlocks_multiply, hUiU, fromBlocks_one]
+  have hL₀' : L₀' * L₀ = 1 := by simp [L₀, L₀', fromBlocks_multiply, hUU, fromBlocks_one]
+  have hR₀ : R₀ * R₀' = 1 := by simp [R₀, R₀', fromBlocks_multiply, hUU, fromBlocks_one]
+  have hR₀' : R₀' * R₀ = 1 := by simp [R₀, R₀', fromBlocks_multiply, hUiU, fromBlocks_one]
+  have hn : L₀ * fromBlocks (1 : Matrix n n 𝕜) 0 0 0 * R₀ =
+      normalizedConstantSlice (𝕜 := 𝕜) (Fin p) (Fin q) ι ο := by
+    simp [L₀, R₀, fromBlocks_multiply, hUiU, normalizedConstantSlice]
+  have hs : L₀ * fromBlocks A B C 0 * R₀ = reachableCoupledSlice A₀ T D B₀ C₀ := by
+    simp [L₀, R₀, fromBlocks_multiply, Aeq, Beq, Ceq, reachableCoupledSlice]
+  obtain ⟨j, rfl⟩ := hJ
+  obtain ⟨k, rfl⟩ := hK
+  refine ⟨p, q, A₀, D, B₀, C₀, j.val * L₀, L₀' * j.inv, R₀ * k.val, k.inv * R₀',
+    ?_, ?_, ?_, ?_, ?_, ?_, H₀⟩
+  · rw [Matrix.mul_assoc, ← Matrix.mul_assoc L₀ L₀', hL₀, Matrix.one_mul, j.val_inv]
+  · rw [Matrix.mul_assoc, ← Matrix.mul_assoc j.inv j.val, j.inv_val, Matrix.one_mul, hL₀']
+  · rw [Matrix.mul_assoc, ← Matrix.mul_assoc k.val k.inv, k.val_inv, Matrix.one_mul, hR₀]
+  · rw [Matrix.mul_assoc, ← Matrix.mul_assoc R₀' R₀, hR₀', Matrix.one_mul, k.inv_val]
+  · let M₀ : Matrix (n ⊕ ο) (n ⊕ ι) 𝕜 := fromBlocks 1 0 0 0
+    have h : j.val * (L₀ * M₀ * R₀) * k.val =
+        normalizedConstantSlice (𝕜 := 𝕜) (Fin p) (Fin q) ι ο := by
+      rw [show L₀ * M₀ * R₀ = _ from hn, hConst]
+    simpa only [M₀, Matrix.mul_assoc] using h
+  · have h : j.val * (L₀ * fromBlocks A B C 0 * R₀) * k.val = reachableCoupledSlice A₀ 0 D B₀ C₀ := by
+      rw [hs, hOther]
+    simpa only [Matrix.mul_assoc] using h
+
+end ChartStrict
+
+end TriangleTensorNetwork
+
+namespace TriangleTensorNetwork
+
+section OneSidedSplit
+
+open Matrix
+
+variable {𝕜 n ι ο : Type*} [Field 𝕜]
+variable [Fintype n] [Fintype ι] [Fintype ο]
+variable [DecidableEq n] [DecidableEq ι] [DecidableEq ο]
+
+/-- A state and input pencil separates into a reachable right pencil and a
+regular pencil with identity constant coefficient. -/
+theorem normalizedRightPencil_strict_split (A : Matrix n n 𝕜) (B : Matrix n ι 𝕜) :
+    ∃ (p q : ℕ) (A₀ : Matrix (Fin p) (Fin p) 𝕜) (D : Matrix (Fin q) (Fin q) 𝕜)
+      (B₀ : Matrix (Fin p) ι 𝕜)
+      (L : Matrix (Fin p ⊕ Fin q) n 𝕜) (L' : Matrix n (Fin p ⊕ Fin q) 𝕜)
+      (R : Matrix (n ⊕ ι) ((Fin p ⊕ Fin q) ⊕ ι) 𝕜)
+      (R' : Matrix ((Fin p ⊕ Fin q) ⊕ ι) (n ⊕ ι) 𝕜),
+      L * L' = 1 ∧ L' * L = 1 ∧ R * R' = 1 ∧ R' * R = 1 ∧
+      L * fromCols (1 : Matrix n n 𝕜) 0 * R = fromCols 1 0 ∧
+      L * fromCols A B * R = fromCols (fromBlocks A₀ 0 0 D) (fromRows B₀ 0) ∧
+      reachableStates A₀.toLin' B₀.toLin' = ⊤ := by
+  classical
+  let C : Matrix (Fin 0) n 𝕜 := 0
+  obtain ⟨p, q, A₀, D, B₀, C₀, L, L', R, R', hLL', hL'L, hRR', hR'R, hConst, hLinear, hReach⟩ :=
+    normalizedPencil_strict_reachable_split A B C (by intro k; simp [C])
+  let newRows := (Equiv.sumEmpty (Fin p ⊕ Fin q) (Fin 0)).symm
+  let oldRows := (Equiv.sumEmpty n (Fin 0)).symm
+  refine ⟨p, q, A₀, D, B₀, L.submatrix newRows oldRows, L'.submatrix oldRows newRows, R, R',
+    ?_, ?_, hRR', hR'R, ?_, ?_, hReach⟩
+  · rw [submatrix_mul_equiv, hLL', submatrix_one_equiv]
+  · rw [submatrix_mul_equiv, hL'L, submatrix_one_equiv]
+  · have h := congrArg (fun M : Matrix ((Fin p ⊕ Fin q) ⊕ Fin 0) ((Fin p ⊕ Fin q) ⊕ ι) 𝕜 =>
+      M.submatrix newRows (Equiv.refl _)) hConst
+    rw [← submatrix_mul_equiv _ _ newRows (Equiv.refl _) (Equiv.refl _),
+      ← submatrix_mul_equiv _ _ newRows oldRows (Equiv.refl _)] at h
+    exact h
+  · have h := congrArg (fun M : Matrix ((Fin p ⊕ Fin q) ⊕ Fin 0) ((Fin p ⊕ Fin q) ⊕ ι) 𝕜 =>
+      M.submatrix newRows (Equiv.refl _)) hLinear
+    rw [← submatrix_mul_equiv _ _ newRows (Equiv.refl _) (Equiv.refl _),
+      ← submatrix_mul_equiv _ _ newRows oldRows (Equiv.refl _)] at h
+    exact h
+
+/-- Transpose the reachable strict split to separate the left pencil from the
+remaining regular pencil. -/
+theorem normalizedLeftPencil_strict_split (A : Matrix n n 𝕜) (C : Matrix ο n 𝕜) :
+    ∃ (p q : ℕ) (A₀ : Matrix (Fin p) (Fin p) 𝕜) (D : Matrix (Fin q) (Fin q) 𝕜)
+      (C₀ : Matrix ο (Fin p) 𝕜)
+      (L : Matrix ((Fin p ⊕ Fin q) ⊕ ο) (n ⊕ ο) 𝕜)
+      (L' : Matrix (n ⊕ ο) ((Fin p ⊕ Fin q) ⊕ ο) 𝕜)
+      (R : Matrix n (Fin p ⊕ Fin q) 𝕜) (R' : Matrix (Fin p ⊕ Fin q) n 𝕜),
+      L * L' = 1 ∧ L' * L = 1 ∧ R * R' = 1 ∧ R' * R = 1 ∧
+      L * fromRows (1 : Matrix n n 𝕜) 0 * R = fromRows 1 0 ∧
+      L * fromRows A C * R = fromRows (fromBlocks A₀ 0 0 D) (fromCols C₀ 0) ∧
+      reachableStates A₀ᵀ.toLin' C₀ᵀ.toLin' = ⊤ := by
+  obtain ⟨p, q, A₀, D, B₀, L, L', R, R', hLL', hL'L, hRR', hR'R, hConst, hLinear, hReach⟩ :=
+    normalizedRightPencil_strict_split Aᵀ Cᵀ
+  refine ⟨p, q, A₀ᵀ, Dᵀ, B₀ᵀ, Rᵀ, R'ᵀ, Lᵀ, L'ᵀ, ?_, ?_, ?_, ?_, ?_, ?_, ?_⟩
+  · simpa using congrArg Matrix.transpose hR'R
+  · simpa using congrArg Matrix.transpose hRR'
+  · simpa using congrArg Matrix.transpose hL'L
+  · simpa using congrArg Matrix.transpose hLL'
+  · simpa only [transpose_mul, transpose_fromCols, transpose_one, transpose_zero, ← Matrix.mul_assoc]
+      using congrArg Matrix.transpose hConst
+  · simpa only [transpose_mul, transpose_fromCols, transpose_fromRows, fromBlocks_transpose,
+      transpose_zero, transpose_transpose, ← Matrix.mul_assoc] using congrArg Matrix.transpose hLinear
+  · simpa using hReach
+
+end OneSidedSplit
+
+end TriangleTensorNetwork
+
+namespace TriangleTensorNetwork
+
+section ThreeWay
+
+open Matrix
+
+variable {𝕜 n ι ο : Type*} [Field 𝕜]
+variable [Fintype n] [Fintype ι] [Fintype ο]
+variable [DecidableEq n] [DecidableEq ι] [DecidableEq ο]
+
+private theorem blockStrictSandwich
+    {i j i' j' : Type*} [Fintype i] [Fintype j]
+    {k l : Type*} [Fintype k] [Fintype l] [DecidableEq k] [DecidableEq l]
+    (L : Matrix i' i 𝕜) (M : Matrix i j 𝕜) (R : Matrix j j' 𝕜) (N : Matrix k l 𝕜) :
+    fromBlocks (1 : Matrix k k 𝕜) 0 0 L * fromBlocks N 0 0 M *
+      fromBlocks (1 : Matrix l l 𝕜) 0 0 R = fromBlocks N 0 0 (L * M * R) := by
+  simp [fromBlocks_multiply]
+
+private theorem blockStrictInverse
+    {i i' k : Type*} [Fintype i] [Fintype k] [DecidableEq i'] [DecidableEq k]
+    {L : Matrix i' i 𝕜} {L' : Matrix i i' 𝕜} (h : L * L' = 1) :
+    fromBlocks (1 : Matrix k k 𝕜) 0 0 L * fromBlocks (1 : Matrix k k 𝕜) 0 0 L' = 1 := by
+  simp [fromBlocks_multiply, h, fromBlocks_one]
+
+/-- Strict right/left/regular decomposition of a normalized pencil with zero
+transfer. The two singular summands are respectively reachable and dual
+reachable. The last summand is regular with identity constant slice. -/
+theorem normalizedPencil_strict_three_way_split (A : Matrix n n 𝕜)
+    (B : Matrix n ι 𝕜) (C : Matrix ο n 𝕜) (H : ∀ k : ℕ, C * A ^ k * B = 0) :
+    ∃ (p q r : ℕ) (Aᵣ : Matrix (Fin p) (Fin p) 𝕜)
+      (Aₗ : Matrix (Fin q) (Fin q) 𝕜) (D : Matrix (Fin r) (Fin r) 𝕜)
+      (Bᵣ : Matrix (Fin p) ι 𝕜) (Cₗ : Matrix ο (Fin q) 𝕜)
+      (L : Matrix (Fin p ⊕ ((Fin q ⊕ Fin r) ⊕ ο)) (n ⊕ ο) 𝕜)
+      (L' : Matrix (n ⊕ ο) (Fin p ⊕ ((Fin q ⊕ Fin r) ⊕ ο)) 𝕜)
+      (R : Matrix (n ⊕ ι) ((Fin p ⊕ ι) ⊕ (Fin q ⊕ Fin r)) 𝕜)
+      (R' : Matrix ((Fin p ⊕ ι) ⊕ (Fin q ⊕ Fin r)) (n ⊕ ι) 𝕜),
+      L * L' = 1 ∧ L' * L = 1 ∧ R * R' = 1 ∧ R' * R = 1 ∧
+      L * fromBlocks (1 : Matrix n n 𝕜) 0 0 0 * R =
+        fromBlocks (fromCols 1 0) 0 0 (fromRows 1 0) ∧
+      L * fromBlocks A B C 0 * R =
+        fromBlocks (fromCols Aᵣ Bᵣ) 0 0 (fromRows (fromBlocks Aₗ 0 0 D) (fromCols Cₗ 0)) ∧
+      reachableStates Aᵣ.toLin' Bᵣ.toLin' = ⊤ ∧
+      reachableStates Aₗᵀ.toLin' Cₗᵀ.toLin' = ⊤ := by
+  obtain ⟨p, s, Aᵣ, D₀, Bᵣ, C₀, L₁, L₁', R₁, R₁', hL₁, hL₁', hR₁, hR₁', hC₁, hV₁, hRe⟩ :=
+    normalizedPencil_strict_reachable_split A B C H
+  obtain ⟨q, r, Aₗ, D, Cₗ, J, J', K, K', hJ, hJ', hK, hK', hC₂, hV₂, hOb⟩ :=
+    normalizedLeftPencil_strict_split D₀ C₀
+  let eL := (Equiv.sumAssoc (Fin p) (Fin s) ο).symm
+  let eR := (Equiv.sumAssoc (Fin p) ι (Fin s)).trans
+    ((Equiv.refl (Fin p)).sumCongr (Equiv.sumComm ι (Fin s))) |>.trans (Equiv.sumAssoc (Fin p) (Fin s) ι).symm
+  let L₀ := L₁.submatrix eL (Equiv.refl (n ⊕ ο))
+  let L₀' := L₁'.submatrix (Equiv.refl (n ⊕ ο)) eL
+  let R₀ := R₁.submatrix (Equiv.refl (n ⊕ ι)) eR
+  let R₀' := R₁'.submatrix eR (Equiv.refl (n ⊕ ι))
+  have eL₀ : L₀ * L₀' = 1 := by
+    dsimp only [L₀, L₀']
+    rw [submatrix_mul_equiv, hL₁, submatrix_one_equiv]
+  have eL₀' : L₀' * L₀ = 1 := by
+    dsimp only [L₀, L₀']
+    rw [submatrix_mul_equiv, hL₁', submatrix_one_equiv]
+  have eR₀ : R₀ * R₀' = 1 := by
+    dsimp only [R₀, R₀']
+    rw [submatrix_mul_equiv, hR₁, submatrix_one_equiv]
+  have eR₀' : R₀' * R₀ = 1 := by
+    dsimp only [R₀, R₀']
+    rw [submatrix_mul_equiv, hR₁', submatrix_one_equiv]
+  let M₀ : Matrix (n ⊕ ο) (n ⊕ ι) 𝕜 := fromBlocks 1 0 0 0
+  let M₁ := fromBlocks A B C 0
+  have hM₀ : L₀ * M₀ * R₀ =
+      fromBlocks (fromCols (1 : Matrix (Fin p) (Fin p) 𝕜) 0) 0 0 (fromRows (1 : Matrix (Fin s) (Fin s) 𝕜) 0) := by
+    have h := congrArg (fun M => M.submatrix eL eR) hC₁
+    rw [← submatrix_mul_equiv _ _ eL (Equiv.refl (n ⊕ ι)) eR,
+      ← submatrix_mul_equiv _ _ eL (Equiv.refl (n ⊕ ο)) (Equiv.refl (n ⊕ ι))] at h
+    rw [show L₀ * M₀ * R₀ = _ from h]
+    ext (i | (i | i)) ((j | j) | j) : 1 <;>
+      simp [eL, eR, Matrix.one_apply, normalizedConstantSlice]
+  have hM₁ : L₀ * M₁ * R₀ = fromBlocks (fromCols Aᵣ Bᵣ) 0 0 (fromRows D₀ C₀) := by
+    have h := congrArg (fun M => M.submatrix eL eR) hV₁
+    rw [← submatrix_mul_equiv _ _ eL (Equiv.refl (n ⊕ ι)) eR,
+      ← submatrix_mul_equiv _ _ eL (Equiv.refl (n ⊕ ο)) (Equiv.refl (n ⊕ ι))] at h
+    rw [show L₀ * M₁ * R₀ = _ from h]
+    ext (i | (i | i)) ((j | j) | j) : 1 <;> rfl
+  let L₂ : Matrix (Fin p ⊕ ((Fin q ⊕ Fin r) ⊕ ο)) (Fin p ⊕ (Fin s ⊕ ο)) 𝕜 := fromBlocks 1 0 0 J
+  let L₂' : Matrix (Fin p ⊕ (Fin s ⊕ ο)) (Fin p ⊕ ((Fin q ⊕ Fin r) ⊕ ο)) 𝕜 := fromBlocks 1 0 0 J'
+  let R₂ : Matrix ((Fin p ⊕ ι) ⊕ Fin s) ((Fin p ⊕ ι) ⊕ (Fin q ⊕ Fin r)) 𝕜 := fromBlocks 1 0 0 K
+  let R₂' : Matrix ((Fin p ⊕ ι) ⊕ (Fin q ⊕ Fin r)) ((Fin p ⊕ ι) ⊕ Fin s) 𝕜 := fromBlocks 1 0 0 K'
+  have eL₂ : L₂ * L₂' = 1 := blockStrictInverse hJ
+  have eL₂' : L₂' * L₂ = 1 := blockStrictInverse hJ'
+  have eR₂ : R₂ * R₂' = 1 := blockStrictInverse hK
+  have eR₂' : R₂' * R₂ = 1 := blockStrictInverse hK'
+  refine ⟨p, q, r, Aᵣ, Aₗ, D, Bᵣ, Cₗ, L₂ * L₀, L₀' * L₂', R₀ * R₂, R₂' * R₀', ?_, ?_, ?_, ?_, ?_, ?_, hRe, hOb⟩
+  · rw [Matrix.mul_assoc, ← Matrix.mul_assoc L₀ L₀', eL₀, Matrix.one_mul, eL₂]
+  · rw [Matrix.mul_assoc, ← Matrix.mul_assoc L₂' L₂, eL₂', Matrix.one_mul, eL₀']
+  · rw [Matrix.mul_assoc, ← Matrix.mul_assoc R₂ R₂', eR₂, Matrix.one_mul, eR₀]
+  · rw [Matrix.mul_assoc, ← Matrix.mul_assoc R₀' R₀, eR₀', Matrix.one_mul, eR₂']
+  · have h : L₂ * (L₀ * M₀ * R₀) * R₂ =
+        fromBlocks (fromCols (1 : Matrix (Fin p) (Fin p) 𝕜) 0) 0 0 (fromRows 1 0) := by
+      dsimp only [L₂, R₂]
+      rw [hM₀, blockStrictSandwich, hC₂]
+    simpa only [M₀, Matrix.mul_assoc] using h
+  · have h : L₂ * (L₀ * M₁ * R₀) * R₂ =
+        fromBlocks (fromCols Aᵣ Bᵣ) 0 0 (fromRows (fromBlocks Aₗ 0 0 D) (fromCols Cₗ 0)) := by
+      dsimp only [L₂, R₂]
+      rw [hM₁, blockStrictSandwich, hV₂]
+    simpa only [M₁, Matrix.mul_assoc] using h
+
+end ThreeWay
+
+end TriangleTensorNetwork
+
+namespace TriangleTensorNetwork
+
+section ReachableSelectedMinor
+
+open Matrix
+
+variable {𝕜 n ι ο : Type*} [Field 𝕜]
+variable [Fintype n] [Fintype ι] [Fintype ο]
+variable [DecidableEq n] [DecidableEq ι] [DecidableEq ο]
+
+/-- At any finite point the evaluated right pencil of a reachable pair is
+surjective. Its image contains the inputs and is invariant under the state map. -/
+theorem reachable_range_rightPencil (A : Matrix n n 𝕜) (B : Matrix n ι 𝕜)
+    (H : reachableStates A.toLin' B.toLin' = ⊤) (x : 𝕜) :
+    LinearMap.range (fromCols (1 - x • A) (x • B)).toLin' = ⊤ := by
+  let M := fromCols (1 - x • A) (x • B)
+  let S := LinearMap.range M.toLin'
+  have hs (v : n → 𝕜) : v - x • (A.toLin' v) ∈ S := by
+    refine ⟨Sum.elim v 0, ?_⟩
+    simp [M, Matrix.toLin'_apply, Matrix.sub_mulVec, Matrix.smul_mulVec]
+  have hb (v : ι → 𝕜) : x • (B.toLin' v) ∈ S := by
+    refine ⟨Sum.elim 0 v, ?_⟩
+    simp [M, Matrix.toLin'_apply, Matrix.smul_mulVec]
+  change S = ⊤
+  by_cases hx : x = 0
+  · apply eq_top_iff.mpr
+    intro v _
+    simpa [hx] using hs v
+  · have hdiv (v : n → 𝕜) (hv : x • v ∈ S) : v ∈ S := by
+      simpa [smul_smul, hx] using S.smul_mem x⁻¹ hv
+    apply eq_top_iff.mpr
+    rw [← H]
+    exact reachableStates_le_of_invariant A.toLin' B.toLin' S
+      (fun v hv => hdiv _ (by simpa only [sub_sub_cancel] using S.sub_mem hv (hs v)))
+      (fun v => hdiv _ (hb v))
+
+/-- A surjective rectangular matrix has an invertible full-row-size
+submatrix, obtained by selecting a basis from its columns. -/
+theorem exists_selected_minor_ne_zero_of_range_eq_top (M : Matrix n ι 𝕜)
+    (hM : LinearMap.range M.toLin' = ⊤) :
+    ∃ c : n → ι, Function.Injective c ∧ (M.submatrix id c).det ≠ 0 := by
+  classical
+  obtain ⟨κ, a, ha, hs, hl⟩ := exists_linearIndependent' 𝕜 M.col
+  let : Fintype κ := Fintype.ofInjective a ha
+  have hsp : Submodule.span 𝕜 (Set.range (M.col ∘ a)) = ⊤ :=
+    hs.trans ((Matrix.range_toLin' M).symm.trans hM)
+  let b : Module.Basis κ 𝕜 (n → 𝕜) := Module.Basis.mk hl hsp.ge
+  have hCard : Fintype.card n = Fintype.card κ := by
+    simpa only [Module.finrank_fintype_fun_eq_card] using Module.finrank_eq_card_basis b
+  let e : n ≃ κ := Fintype.equivOfCardEq hCard
+  refine ⟨a ∘ e, ha.comp e.injective, ?_⟩
+  apply Matrix.nonsingular_iff_det_ne_zero.mp
+  apply Matrix.Nonsingular.of_linearIndependent_col
+  exact hl.comp e e.injective
+
+/-- The polynomial matrix of the normalized right reachable summand. -/
+noncomputable def rightReachableAffinePencil (A : Matrix n n 𝕜) (B : Matrix n ι 𝕜) :
+    Matrix n (n ⊕ ι) (Polynomial 𝕜) :=
+  let x : Polynomial 𝕜 := Polynomial.X
+  fromCols (1 - x • A.map Polynomial.C) (x • B.map Polynomial.C)
+
+/-- A right reachable summand contributes a maximal minor which is a unit
+at each chosen finite point. -/
+theorem exists_rightReachableAffinePencil_minor_eval_ne_zero (A : Matrix n n 𝕜)
+    (B : Matrix n ι 𝕜) (H : reachableStates A.toLin' B.toLin' = ⊤) (x : 𝕜) :
+    ∃ c : n → n ⊕ ι, Function.Injective c ∧
+      Polynomial.eval x (((rightReachableAffinePencil A B).submatrix id c).det) ≠ 0 := by
+  obtain ⟨c, hc, hd⟩ := exists_selected_minor_ne_zero_of_range_eq_top _ (reachable_range_rightPencil A B H x)
+  refine ⟨c, hc, ?_⟩
+  rw [← Polynomial.coe_evalRingHom, RingHom.map_det]
+  convert hd using 2
+  ext i j : 1
+  rcases h : c j with a | b
+  · by_cases hi : i = a <;> simp [rightReachableAffinePencil, Matrix.submatrix_apply, h, hi,
+      RingHom.mapMatrix_apply] <;> ring
+  · simp [rightReachableAffinePencil, Matrix.submatrix_apply, h, RingHom.mapMatrix_apply]
+    ring
+
+/-- The polynomial matrix of the normalized left reachable summand. -/
+noncomputable def leftReachableAffinePencil (A : Matrix n n 𝕜) (C : Matrix ο n 𝕜) :
+    Matrix (n ⊕ ο) n (Polynomial 𝕜) :=
+  let x : Polynomial 𝕜 := Polynomial.X
+  fromRows (1 - x • A.map Polynomial.C) (x • C.map Polynomial.C)
+
+/-- The row-minor version for a dual-reachable summand. -/
+theorem exists_leftReachableAffinePencil_minor_eval_ne_zero (A : Matrix n n 𝕜)
+    (C : Matrix ο n 𝕜) (H : reachableStates Aᵀ.toLin' Cᵀ.toLin' = ⊤) (x : 𝕜) :
+    ∃ r : n → n ⊕ ο, Function.Injective r ∧
+      Polynomial.eval x (((leftReachableAffinePencil A C).submatrix r id).det) ≠ 0 := by
+  obtain ⟨r, hr, hd⟩ := exists_rightReachableAffinePencil_minor_eval_ne_zero Aᵀ Cᵀ H x
+  refine ⟨r, hr, ?_⟩
+  have ht : (leftReachableAffinePencil A C)ᵀ = rightReachableAffinePencil Aᵀ Cᵀ := by
+    simp only [leftReachableAffinePencil, rightReachableAffinePencil, transpose_fromRows,
+      transpose_sub, transpose_one, transpose_smul, transpose_map]
+  rwa [← ht, ← transpose_submatrix, det_transpose] at hd
+
+/-- Monic affine presentation for a pencil whose constant-rank slice is the
+coefficient of the affine variable. -/
+noncomputable def rightReachableMonicPencil (A : Matrix n n 𝕜) (B : Matrix n ι 𝕜) :
+    Matrix n (n ⊕ ι) (Polynomial 𝕜) :=
+  let x : Polynomial 𝕜 := Polynomial.X
+  fromCols (x • (1 : Matrix n n (Polynomial 𝕜)) + A.map Polynomial.C) (B.map Polynomial.C)
+
+noncomputable def leftReachableMonicPencil (A : Matrix n n 𝕜) (C : Matrix ο n 𝕜) :
+    Matrix (n ⊕ ο) n (Polynomial 𝕜) :=
+  let x : Polynomial 𝕜 := Polynomial.X
+  fromRows (x • (1 : Matrix n n (Polynomial 𝕜)) + A.map Polynomial.C) (C.map Polynomial.C)
+
+/-- The evaluated monic pencil is onto by the invariant-image criterion. -/
+theorem reachable_range_rightMonicPencil (A : Matrix n n 𝕜) (B : Matrix n ι 𝕜)
+    (H : reachableStates A.toLin' B.toLin' = ⊤) (x : 𝕜) :
+    LinearMap.range (fromCols (x • (1 : Matrix n n 𝕜) + A) B).toLin' = ⊤ := by
+  let M := fromCols (x • (1 : Matrix n n 𝕜) + A) B
+  let S := LinearMap.range M.toLin'
+  have hs (v : n → 𝕜) : x • v + A.toLin' v ∈ S := by
+    refine ⟨Sum.elim v 0, ?_⟩
+    simp [M, Matrix.toLin'_apply, Matrix.add_mulVec, Matrix.smul_mulVec]
+  have hb (v : ι → 𝕜) : B.toLin' v ∈ S := by
+    refine ⟨Sum.elim 0 v, ?_⟩
+    simp [M, Matrix.toLin'_apply]
+  change S = ⊤
+  apply eq_top_iff.mpr
+  rw [← H]
+  exact reachableStates_le_of_invariant A.toLin' B.toLin' S
+    (fun v hv => by simpa only [add_sub_cancel_left] using S.sub_mem (hs v) (S.smul_mem x hv)) hb
+
+theorem exists_rightReachableMonicPencil_minor_eval_ne_zero (A : Matrix n n 𝕜)
+    (B : Matrix n ι 𝕜) (H : reachableStates A.toLin' B.toLin' = ⊤) (x : 𝕜) :
+    ∃ c : n → n ⊕ ι, Function.Injective c ∧
+      Polynomial.eval x (((rightReachableMonicPencil A B).submatrix id c).det) ≠ 0 := by
+  obtain ⟨c, hc, hd⟩ := exists_selected_minor_ne_zero_of_range_eq_top _ (reachable_range_rightMonicPencil A B H x)
+  refine ⟨c, hc, ?_⟩
+  rw [← Polynomial.coe_evalRingHom, RingHom.map_det]
+  convert hd using 2
+  ext i j : 1
+  rcases h : c j with a | b
+  · by_cases hi : i = a <;> simp [rightReachableMonicPencil, Matrix.submatrix_apply, h, hi,
+      RingHom.mapMatrix_apply]
+  · simp [rightReachableMonicPencil, Matrix.submatrix_apply, h, RingHom.mapMatrix_apply]
+
+theorem exists_leftReachableMonicPencil_minor_eval_ne_zero (A : Matrix n n 𝕜)
+    (C : Matrix ο n 𝕜) (H : reachableStates Aᵀ.toLin' Cᵀ.toLin' = ⊤) (x : 𝕜) :
+    ∃ r : n → n ⊕ ο, Function.Injective r ∧
+      Polynomial.eval x (((leftReachableMonicPencil A C).submatrix r id).det) ≠ 0 := by
+  obtain ⟨r, hr, hd⟩ := exists_rightReachableMonicPencil_minor_eval_ne_zero Aᵀ Cᵀ H x
+  refine ⟨r, hr, ?_⟩
+  have ht : (leftReachableMonicPencil A C)ᵀ = rightReachableMonicPencil Aᵀ Cᵀ := by
+    simp only [leftReachableMonicPencil, rightReachableMonicPencil, transpose_fromRows,
+      transpose_add, transpose_one, transpose_smul, transpose_map]
+  rwa [← ht, ← transpose_submatrix, det_transpose] at hd
+
+end ReachableSelectedMinor
+
+end TriangleTensorNetwork
+
+end
+
+section
+
+namespace TriangleTensorNetwork
+
+open Matrix MvPolynomial
+
+section WitnessChart
+
+variable {𝕜 : Type*} [Field 𝕜]
+
+private def firstBinaryPoint (𝕜 : Type*) [Field 𝕜] : Fin 2 → 𝕜 := fun i => if i = 0 then 1 else 0
+
+private theorem binary_degree_two (d : Fin 2 →₀ ℕ) : d.degree = d 0 + d 1 := by
+  rw [Finsupp.degree_eq_sum, Fin.sum_univ_two]
+
+private theorem affineBinary_coeff_sum (W : BinaryPolynomial 𝕜) (n : ℕ) :
+    (affineBinary W).coeff n = ∑ d ∈ W.support, if d 0 = n then W.coeff d else 0 := by
+  conv_lhs => rw [W.as_sum]
+  rw [map_sum, Polynomial.finsetSum_coeff]
+  apply Finset.sum_congr rfl
+  intro d _
+  rw [affineBinary, eval₂Hom_monomial, d.prod_fintype _ (fun _ => pow_zero _), Fin.prod_univ_two]
+  simp [Polynomial.C_mul_X_pow_eq_monomial, Polynomial.coeff_monomial]
+
+private theorem eval_firstBinaryPoint_sum (W : BinaryPolynomial 𝕜) :
+    eval (firstBinaryPoint 𝕜) W = ∑ d ∈ W.support, if d 1 = 0 then W.coeff d else 0 := by
+  conv_lhs => rw [W.as_sum]
+  rw [map_sum]
+  apply Finset.sum_congr rfl
+  intro d _
+  rw [eval_monomial, d.prod_fintype _ (fun _ => pow_zero _), Fin.prod_univ_two]
+  by_cases hd : d 1 = 0
+  · simp [firstBinaryPoint, hd]
+  · simp [firstBinaryPoint, hd, zero_pow hd]
+
+/-- For a homogeneous binary form, the leading candidate in the second-coordinate
+affine chart is its value at the first projective coordinate. -/
+theorem affineBinary_coeff_degree_of_homogeneous {a : ℕ} {W : BinaryPolynomial 𝕜}
+    (hW : W.IsHomogeneous a) : (affineBinary W).coeff a = eval (firstBinaryPoint 𝕜) W := by
+  rw [affineBinary_coeff_sum, eval_firstBinaryPoint_sum]
+  apply Finset.sum_congr rfl
+  intro d hd
+  have hdeg : d 0 + d 1 = a := by
+    rw [← binary_degree_two d, Finsupp.degree_eq_weight_one]
+    exact hW (mem_support_iff.mp hd)
+  have hiff : d 0 = a ↔ d 1 = 0 := by omega
+  simp only [hiff]
+
+theorem affineBinary_natDegree_eq_of_eval_first_ne_zero {a : ℕ} {W : BinaryPolynomial 𝕜}
+    (hW : W.IsHomogeneous a) (h : eval (firstBinaryPoint 𝕜) W ≠ 0) : (affineBinary W).natDegree = a := by
+  apply Polynomial.natDegree_eq_of_le_of_coeff_ne_zero
+  · apply Polynomial.natDegree_le_iff_coeff_eq_zero.mpr
+    intro n hn
+    rw [affineBinary_coeff_sum]
+    apply Finset.sum_eq_zero
+    intro d hd
+    have hdeg : d 0 + d 1 = a := by
+      rw [← binary_degree_two d, Finsupp.degree_eq_weight_one]
+      exact hW (mem_support_iff.mp hd)
+    rw [if_neg (by omega)]
+  · rwa [affineBinary_coeff_degree_of_homogeneous hW]
+
+private theorem eval_mixBinary_first (M : Matrix (Fin 2) (Fin 2) 𝕜) (W : BinaryPolynomial 𝕜) :
+    eval (firstBinaryPoint 𝕜) (mixBinary M W) = eval (M.row 0) W := by
+  change MvPolynomial.aeval (firstBinaryPoint 𝕜) (bind₁ _ W) = MvPolynomial.aeval (M.row 0) W
+  rw [aeval_bind₁]
+  apply congrArg (fun g : Fin 2 → 𝕜 => MvPolynomial.aeval g W)
+  funext i
+  change eval (firstBinaryPoint 𝕜) (∑ j, C (M j i) * X j) = _
+  simp [firstBinaryPoint, Fin.sum_univ_two, Matrix.row]
+
+private theorem eq_rank_has_minor {u v : Type*} [Fintype u] [Fintype v] (A : Matrix u v 𝕜) :
+    ∃ r : Fin A.rank → u, ∃ c : Fin A.rank → v, (A.submatrix r c).det ≠ 0 := by
+  generalize hr : A.rank = n
+  cases n with
+  | zero => exact ⟨Fin.elim0, Fin.elim0, by simp [Matrix.det_isEmpty]⟩
+  | succ n =>
+    by_contra! h
+    have hlt := (rank_le_iff_all_minors_eq_zero A n).mpr h
+    omega
+
+private theorem witnessChart_eval_minor {u v : Type*} (P : Pencil u v 𝕜) (l : Fin 2 → 𝕜)
+    {n : ℕ} (i : Fin n → u) (j : Fin n → v) :
+    eval l (((binaryPencil P).submatrix i j).det) = ((evaluatePencil l P).submatrix i j).det := by
+  rw [RingHom.map_det, RingHom.mapMatrix_apply, ← Matrix.submatrix_map, eval_binaryPencil_as_matrix]
+
+/-- The maximal-rank first direction can be chosen off the vanishing locus
+of a prescribed nonzero homogeneous divisor. -/
+theorem exists_maximal_pencilEvaluation_off_divisor [Infinite 𝕜] {u v : Type*} [Fintype u] [Fintype v]
+    {a : ℕ} (P : Pencil u v 𝕜) (W : BinaryPolynomial 𝕜) (ha : 0 < a)
+    (hW : W ≠ 0) (hWh : W.IsHomogeneous a) :
+    ∃ l : Fin 2 → 𝕜, l ≠ 0 ∧ eval l W ≠ 0 ∧
+      ∀ z : Fin 2 → 𝕜, (evaluatePencil z P).rank ≤ (evaluatePencil l P).rank := by
+  classical
+  obtain ⟨l₀, _, hMax⟩ := exists_maximal_pencilEvaluation P
+  obtain ⟨i, j, hminor⟩ := eq_rank_has_minor (evaluatePencil l₀ P)
+  let V := ((binaryPencil P).submatrix i j).det
+  have hV : V ≠ 0 := by
+    intro h
+    exact hminor ((witnessChart_eval_minor P l₀ i j).symm.trans (by simp [V, h]))
+  obtain ⟨l, hl⟩ : ∃ l : Fin 2 → 𝕜, eval l (W * V) ≠ 0 := by
+    by_contra! h
+    apply mul_ne_zero hW hV
+    apply MvPolynomial.funext
+    simpa using h
+  rw [map_mul] at hl
+  have hlW := left_ne_zero_of_mul hl
+  have hlV := right_ne_zero_of_mul hl
+  refine ⟨l, ?_, hlW, fun z => (hMax z).trans ?_⟩
+  · intro hz
+    apply hlW
+    have hzCoeff := hWh.coeff_eq_zero (d := (0 : Fin 2 →₀ ℕ)) (by simpa using ha.ne)
+    simpa [hz, MvPolynomial.eval_zero, MvPolynomial.constantCoeff_eq] using hzCoeff
+  · by_contra! hr
+    apply hlV
+    exact (witnessChart_eval_minor P l i j).trans (det_submatrix_eq_zero_of_rank_lt _ hr i j)
+
+private theorem mixBinary_witness_homogeneous (M : Matrix (Fin 2) (Fin 2) 𝕜) {a : ℕ}
+    {q : BinaryPolynomial 𝕜} (h : q.IsHomogeneous a) : (mixBinary M q).IsHomogeneous a := by
+  let f (i : Fin 2) : BinaryPolynomial 𝕜 := ∑ j, C (M j i) * X j
+  have hf (i : Fin 2) : (f i).IsHomogeneous 1 := by
+    apply IsHomogeneous.sum
+    intro j _
+    exact isHomogeneous_C_mul_X _ _
+  change (bind₁ f q).IsHomogeneous a
+  rw [q.as_sum, map_sum]
+  apply IsHomogeneous.sum
+  intro m hm
+  rw [bind₁_monomial]
+  have hg : (∏ i ∈ m.support, f i ^ m i).IsHomogeneous (∑ i ∈ m.support, m i) := by
+    exact IsHomogeneous.prod m.support (fun i => f i ^ m i) (fun i => m i)
+      (fun i _ => by simpa using (hf i).pow (m i))
+  have ha : m.degree = a := by rw [Finsupp.degree_eq_weight_one]; exact h (mem_support_iff.mp hm)
+  simpa only [← Finsupp.degree_apply, ha] using hg.C_mul (coeff m q)
+
+private theorem eval_sliceMix_witness {u v : Type*} (P : Pencil u v 𝕜)
+    (M : Matrix (Fin 2) (Fin 2) 𝕜) (l : Fin 2 → 𝕜) :
+    evaluatePencil l (mixSlices M P) = evaluatePencil (fun i => ∑ j, l j * M j i) P := by
+  simp only [evaluatePencil, mixSlices, Fin.sum_univ_two, smul_add, add_smul, smul_smul]
+  abel
+
+private theorem witnessChart_rank_lt_card_of_det_zero {n : ℕ} (A : Matrix (Fin n) (Fin n) 𝕜)
+    (hA : A.det = 0) : A.rank < n := by
+  suffices h : A.rank < Fintype.card (Fin n) by simpa only [Fintype.card_fin] using h
+  apply (rank_lt_card_width_iff_all_fullColumnMinors_zero A).mpr
+  intro r
+  by_cases hr : Function.Injective r
+  · let e : Equiv.Perm (Fin n) := Equiv.ofBijective r ⟨hr, Finite.surjective_of_injective hr⟩
+    change (A.submatrix e id).det = 0
+    rw [Matrix.det_permute, hA, mul_zero]
+  · simp only [Function.Injective, not_forall] at hr
+    obtain ⟨i, j, hij, hne⟩ := hr
+    exact Matrix.det_zero_of_row_eq hne (by funext k; simp [Matrix.submatrix_apply, hij])
+
+/-- Normalize a maximal first slice while carrying a divisor whose monic-chart
+dehomogenization has the full degree. -/
+theorem exists_witness_preserving_maximal_chart [Infinite 𝕜] {a b n : ℕ}
+    (P : Pencil (Fin n) (Fin n) 𝕜) (ha : 0 < a) (hP : HasBinaryDivisor a b P) :
+    ∃ r ≤ n, ∃ (Q : Pencil (Fin r ⊕ Fin (n-r)) (Fin r ⊕ Fin (n-r)) 𝕜)
+      (W : BinaryPolynomial 𝕜),
+      Q 0 = fromBlocks 1 0 0 0 ∧ (Q ∈ network a b ↔ P ∈ network a b) ∧
+      PencilDivisor a b W Q ∧ W.IsHomogeneous a ∧ affineBinary W ≠ 0 ∧ (affineBinary W).natDegree = a ∧
+      (∀ (i j : Fin (r+1) → Fin r ⊕ Fin (n-r)),
+        (((binaryPencil Q).map (firstSliceAffine (𝕜 := 𝕜))).submatrix i j).det = 0) ∧
+      ((binaryPencil P).det = 0 → 0 < n-r) := by
+  classical
+  obtain ⟨W₀, hW₀, hWh₀, hD₀⟩ := hP
+  obtain ⟨l, hl, hlW, hmax⟩ := exists_maximal_pencilEvaluation_off_divisor P W₀ ha hW₀ hWh₀
+  obtain ⟨M, hM⟩ := exists_slice_basis_first_row l hl
+  let S := mixSlices M.val P
+  let r := (S 0).rank
+  have hSlice : S 0 = evaluatePencil l P := by
+    change (∑ k, M.val 0 k • P k) = _
+    simp [hM, Fin.sum_univ_two, evaluatePencil]
+  have hr : r ≤ n := by simpa [r] using Matrix.rank_le_card_height (S 0)
+  have hz (i j : Fin (r+1) → Fin n) : ((binaryPencil S).submatrix i j).det = 0 := by
+    apply MvPolynomial.funext
+    intro x
+    rw [map_zero, witnessChart_eval_minor, show S = mixSlices M.val P from rfl, eval_sliceMix_witness]
+    apply det_submatrix_eq_zero_of_rank_lt
+    exact (hmax _).trans_lt (by rw [← hSlice]; exact Nat.lt_succ_self r)
+  obtain ⟨L, R, e₀, hL, hR, he⟩ := Matrix.exists_rank_normal_form (S 0)
+  obtain ⟨l', rfl⟩ := hL
+  obtain ⟨v', rfl⟩ := hR
+  let e : Fin n ≃ Fin r ⊕ Fin (n-r) := e₀.trans
+    ((Equiv.refl _).sumCongr (finCongr (by rw [Fintype.card_fin])))
+  let T := sandwich l'.val v'.val S
+  let Q : Pencil (Fin r ⊕ Fin (n-r)) (Fin r ⊕ Fin (n-r)) 𝕜 := fun s => (T s).submatrix e.symm e.symm
+  have hQ0 : Q 0 = fromBlocks 1 0 0 0 := by
+    change (l'.val * S 0 * v'.val).submatrix e.symm e.symm = _
+    rw [he]
+    ext i j
+    rcases i with i|i <;> rcases j with j|j <;> simp [e, Matrix.submatrix, Matrix.fromBlocks]
+  have hT : (fun s => (Q s).submatrix e e) = T := by
+    funext s
+    ext i j
+    simp [Q, Matrix.submatrix]
+  have hSback : sandwich l'.inv v'.inv T = S := by
+    funext s
+    change l'.inv * (l'.val * S s * v'.val) * v'.inv = S s
+    calc
+      _ = (l'.inv * l'.val) * S s * (v'.val * v'.inv) := by simp only [Matrix.mul_assoc]
+      _ = _ := by rw [l'.inv_val, v'.val_inv, Matrix.one_mul, Matrix.mul_one]
+  have hn : Q ∈ network a b ↔ P ∈ network a b := by
+    constructor
+    · intro h
+      have H := submatrix_mem_network e e h
+      rw [hT] at H
+      apply (mixSlices_unit_iff M).mp
+      change S ∈ network a b
+      rw [← hSback]
+      exact sandwich_mem_network _ _ H
+    · intro h
+      exact submatrix_mem_network e.symm e.symm (sandwich_mem_network l'.val v'.val (mixSlices_mem_network _ h))
+  let W := mixBinary M.val W₀
+  have hWh := mixBinary_witness_homogeneous M.val hWh₀
+  have hWv : eval (firstBinaryPoint 𝕜) W ≠ 0 := by
+    rw [show W = mixBinary M.val W₀ from rfl, eval_mixBinary_first,
+      show M.val.row 0 = l from funext hM]
+    exact hlW
+  have hWA : affineBinary W ≠ 0 := by
+    intro H
+    apply hWv
+    rw [← affineBinary_coeff_degree_of_homogeneous hWh, H, Polynomial.coeff_zero]
+  have hdiv : PencilDivisor a b W Q :=
+    submatrix_pencilDivisor e.symm e.symm
+      (sandwich_pencilDivisor l'.val v'.val (mixSlices_pencilDivisor M.val hD₀))
+  have hDefect (hs : (binaryPencil P).det = 0) : 0 < n-r := by
+    have H := congrArg (eval l) hs
+    rw [RingHom.map_det, RingHom.mapMatrix_apply, eval_binaryPencil_as_matrix, map_zero] at H
+    have hEval := witnessChart_rank_lt_card_of_det_zero _ H
+    rw [← hSlice] at hEval
+    exact Nat.sub_pos_of_lt hEval
+  refine ⟨r, hr, Q, W, hQ0, hn, hdiv, hWh, hWA, affineBinary_natDegree_eq_of_eval_first_ne_zero hWh hWv,
+    fun i j => ?_, hDefect⟩
+  have hbin (i j : Fin (r+1) → Fin n) : ((binaryPencil T).submatrix i j).det = 0 := by
+    have hm : binaryPencil T = l'.val.map C * binaryPencil S * v'.val.map C := by
+      unfold binaryPencil
+      simp only [Matrix.mul_add, Matrix.add_mul, Matrix.mul_smul, Matrix.smul_mul, ← Matrix.map_mul, sandwich, T]
+    rw [hm]
+    apply zero_dvd_iff.mp
+    exact minor_dvd_mul_right 0 _ (v'.val.map C)
+      (minor_dvd_mul_left 0 (binaryPencil S) (l'.val.map C) (fun i j => zero_dvd_iff.mpr (hz i j))) i j
+  have hsub : (binaryPencil Q).submatrix i j = (binaryPencil T).submatrix (e.symm ∘ i) (e.symm ∘ j) := by
+    ext1 x y
+    rfl
+  have H := congrArg (firstSliceAffine (𝕜 := 𝕜)) (hbin (e.symm ∘ i) (e.symm ∘ j))
+  rw [RingHom.map_det, RingHom.mapMatrix_apply, ← hsub, ← Matrix.submatrix_map, map_zero] at H
+  exact H
+
+private theorem rankFirstChart_moments {r h : ℕ}
+    (Q : Pencil (Fin r ⊕ Fin h) (Fin r ⊕ Fin h) 𝕜) (hQ : Q 0 = fromBlocks 1 0 0 0)
+    (hminor : ∀ (i j : Fin (r+1) → Fin r ⊕ Fin h),
+      (((binaryPencil Q).map (firstSliceAffine (𝕜 := 𝕜))).submatrix i j).det = 0) :
+    (Q 1).toBlocks₂₂ = 0 ∧ ∀ k : ℕ, (Q 1).toBlocks₂₁ * (Q 1).toBlocks₁₁ ^ k * (Q 1).toBlocks₁₂ = 0 := by
+  let A := (Q 1).toBlocks₁₁
+  let B := (Q 1).toBlocks₁₂
+  let C₀ := (Q 1).toBlocks₂₁
+  let D := (Q 1).toBlocks₂₂
+  have hA : (binaryPencil Q).map (firstSliceAffine (𝕜 := 𝕜)) = rankChartAffinePencil (-A) B C₀ D := by
+    ext (i | i) (j | j) : 1 <;>
+      simp [binaryPencil, firstSliceAffine, rankChartAffinePencil, hQ, A, B, C₀, D,
+        Matrix.one_apply, Matrix.toBlocks₁₁, Matrix.toBlocks₁₂, Matrix.toBlocks₂₁, Matrix.toBlocks₂₂,
+        Matrix.map_apply, smul_eq_mul, apply_ite]
+  have H : ∀ (i j : Fin (Fintype.card (Fin r) + 1) → Fin r ⊕ Fin h),
+      ((rankChartAffinePencil (-A) B C₀ D).submatrix i j).det = 0 := by
+    rw [← hA, Fintype.card_fin]
+    exact hminor
+  obtain ⟨hD, hm⟩ := rankChartAffinePencil_moments (-A) B C₀ D H
+  refine ⟨hD, fun k => ?_⟩
+  have hn : (-(1 : Matrix (Fin r) (Fin r) 𝕜)) ^ k = ((-1 : 𝕜) ^ k) • 1 := by
+    rw [← neg_one_smul 𝕜 (1 : Matrix (Fin r) (Fin r) 𝕜), smul_pow, one_pow]
+  have hk := hm k
+  rw [neg_pow, hn, Matrix.smul_mul, Matrix.one_mul, Matrix.mul_smul, Matrix.smul_mul] at hk
+  exact (smul_eq_zero.mp hk).resolve_left (pow_ne_zero k (neg_ne_zero.mpr one_ne_zero))
+
+private theorem card_eq_of_rectangular_inverse {i j : Type*} [Fintype i] [Fintype j]
+    [DecidableEq i] [DecidableEq j] (L : Matrix i j 𝕜) (R : Matrix j i 𝕜)
+    (hL : L * R = 1) (hR : R * L = 1) : Fintype.card i = Fintype.card j := by
+  let f := L.toLin'
+  let g := R.toLin'
+  have hfg : f.comp g = LinearMap.id := by
+    simpa only [f, g, Matrix.toLin'_mul, Matrix.toLin'_one] using congrArg (fun M : Matrix i i 𝕜 => M.toLin') hL
+  have hgf : g.comp f = LinearMap.id := by
+    simpa only [f, g, Matrix.toLin'_mul, Matrix.toLin'_one] using congrArg (fun M : Matrix j j 𝕜 => M.toLin') hR
+  let e : (j → 𝕜) ≃ₗ[𝕜] (i → 𝕜) := LinearEquiv.ofLinearMap f g hfg hgf
+  simpa only [Module.finrank_fintype_fun_eq_card] using e.finrank_eq.symm
+
+/-- In a critical square pencil with a binary divisor, move a maximal-rank
+direction off the roots of that divisor and separate the two singular summands.
+Both network membership and the divisor survive the coordinate changes. -/
+theorem exists_witness_preserving_three_way_chart [Infinite 𝕜] {a b n : ℕ}
+    (P : Pencil (Fin n) (Fin n) 𝕜) (ha : 0 < a) (hP : HasBinaryDivisor a b P) :
+    ∃ (p q d h : ℕ) (Aᵣ : Matrix (Fin p) (Fin p) 𝕜) (Aₗ : Matrix (Fin q) (Fin q) 𝕜)
+      (D : Matrix (Fin d) (Fin d) 𝕜) (Bᵣ : Matrix (Fin p) (Fin h) 𝕜) (Cₗ : Matrix (Fin h) (Fin q) 𝕜)
+      (T : Pencil (Fin p ⊕ ((Fin q ⊕ Fin d) ⊕ Fin h)) ((Fin p ⊕ Fin h) ⊕ (Fin q ⊕ Fin d)) 𝕜)
+      (W : BinaryPolynomial 𝕜),
+      p + q + d + h = n ∧
+      T 0 = fromBlocks (fromCols 1 0) 0 0 (fromRows 1 0) ∧
+      T 1 = fromBlocks (fromCols Aᵣ Bᵣ) 0 0 (fromRows (fromBlocks Aₗ 0 0 D) (fromCols Cₗ 0)) ∧
+      reachableStates Aᵣ.toLin' Bᵣ.toLin' = ⊤ ∧ reachableStates Aₗᵀ.toLin' Cₗᵀ.toLin' = ⊤ ∧
+      (T ∈ network a b ↔ P ∈ network a b) ∧ PencilDivisor a b W T ∧
+      W.IsHomogeneous a ∧ affineBinary W ≠ 0 ∧ (affineBinary W).natDegree = a ∧
+      ((binaryPencil P).det = 0 → 0 < h) := by
+  obtain ⟨r, hr, Q, W, hQ0, hNet, hDiv, hWh, hWne, hWd, hminor, hDefect⟩ :=
+    exists_witness_preserving_maximal_chart P ha hP
+  obtain ⟨hCorner, hm⟩ := rankFirstChart_moments Q hQ0 hminor
+  obtain ⟨p, q, d, Aᵣ, Aₗ, D, Bᵣ, Cₗ, L, L', R, R', hLL', hL'L, hRR', hR'R, hL0, hL1, hRe, hOb⟩ :=
+    normalizedPencil_strict_three_way_split (Q 1).toBlocks₁₁ (Q 1).toBlocks₁₂ (Q 1).toBlocks₂₁ hm
+  have hQ1 : Q 1 = fromBlocks (Q 1).toBlocks₁₁ (Q 1).toBlocks₁₂ (Q 1).toBlocks₂₁ 0 := by
+    nth_rw 1 [← Matrix.fromBlocks_toBlocks (Q 1)]
+    rw [hCorner]
+  let T := sandwich L R Q
+  have hSback : sandwich L' R' T = Q := by
+    funext s
+    change L' * (L * Q s * R) * R' = Q s
+    calc
+      _ = (L' * L) * Q s * (R * R') := by simp only [Matrix.mul_assoc]
+      _ = _ := by rw [hL'L, hRR', Matrix.one_mul, Matrix.mul_one]
+  have hFull : p + q + d + (n-r) = n := by
+    have h := card_eq_of_rectangular_inverse L L' hLL' hL'L
+    simp only [Fintype.card_sum, Fintype.card_fin] at h
+    omega
+  refine ⟨p, q, d, n-r, Aᵣ, Aₗ, D, Bᵣ, Cₗ, T, W, hFull, ?_, ?_, hRe, hOb,
+    ?_, sandwich_pencilDivisor L R hDiv, hWh, hWne, hWd, hDefect⟩
+  · change L * Q 0 * R = _
+    rw [hQ0, hL0]
+  · change L * Q 1 * R = _
+    exact congrArg (fun M => L * M * R) hQ1 |>.trans hL1
+  · apply Iff.trans _ hNet
+    exact ⟨fun h => hSback ▸ sandwich_mem_network L' R' h, sandwich_mem_network L R⟩
+
+/-- Rescale the binary witness by an invertible scalar so its monic affine
+representative has leading coefficient one. -/
+theorem exists_monic_affineBinary_witness {u v : Type*} {a b : ℕ} {P : Pencil u v 𝕜}
+    {W : BinaryPolynomial 𝕜} (hDiv : PencilDivisor a b W P) (hWh : W.IsHomogeneous a)
+    (hWne : affineBinary W ≠ 0) (hWd : (affineBinary W).natDegree = a) :
+    ∃ W' : BinaryPolynomial 𝕜, PencilDivisor a b W' P ∧ W'.IsHomogeneous a ∧
+      (affineBinary W').Monic ∧ (affineBinary W').natDegree = a := by
+  let c := (affineBinary W).leadingCoeff
+  have hc : c ≠ 0 := Polynomial.leadingCoeff_ne_zero.mpr hWne
+  let W' : BinaryPolynomial 𝕜 := MvPolynomial.C c⁻¹ * W
+  have hWW' : W' ∣ W := by
+    refine ⟨MvPolynomial.C c, ?_⟩
+    change W = (MvPolynomial.C c⁻¹ * W) * MvPolynomial.C c
+    calc
+      _ = MvPolynomial.C (c⁻¹ * c) * W := by rw [inv_mul_cancel₀ hc, map_one, one_mul]
+      _ = _ := by rw [map_mul]; ac_rfl
+  have hAff : affineBinary W' = Polynomial.C c⁻¹ * affineBinary W := by
+    simp [W', affineBinary]
+  refine ⟨W', ?_, hWh.C_mul c⁻¹, ?_, ?_⟩
+  · intro s hs hb i j
+    exact (pow_dvd_pow_of_dvd hWW' s).trans (hDiv s hs hb i j)
+  · change (affineBinary W').leadingCoeff = 1
+    rw [hAff, Polynomial.leadingCoeff_mul, Polynomial.leadingCoeff_C]
+    exact inv_mul_cancel₀ hc
+  · rw [hAff, Polynomial.natDegree_C_mul (inv_ne_zero hc), hWd]
+
+/-- Remove the leading coefficient of a nonzero polynomial over an algebraically
+closed field and list its distinct linear factors with positive multiplicities. -/
+theorem exists_monic_root_factor_list [IsAlgClosed 𝕜] (f : Polynomial 𝕜)
+    (hf : f ≠ 0) :
+    ∃ (q : Polynomial 𝕜) (roots : Finset 𝕜) (multiplicity : 𝕜 → ℕ),
+      q.Monic ∧ q.natDegree = f.natDegree ∧ q ∣ f ∧
+      q = ∏ z ∈ roots, (Polynomial.X - Polynomial.C z) ^ multiplicity z ∧
+      (∑ z ∈ roots, multiplicity z) = f.natDegree ∧
+      ∀ z ∈ roots, 0 < multiplicity z ∧ (Polynomial.X - Polynomial.C z) ^ multiplicity z ∣ f := by
+  classical
+  let c := f.leadingCoeff
+  have hc : c ≠ 0 := Polynomial.leadingCoeff_ne_zero.mpr hf
+  let q := Polynomial.C c⁻¹ * f
+  have hMonic : q.Monic := by
+    change q.leadingCoeff = 1
+    rw [show q = Polynomial.C c⁻¹ * f from rfl, Polynomial.leadingCoeff_mul, Polynomial.leadingCoeff_C]
+    exact inv_mul_cancel₀ hc
+  have hDeg : q.natDegree = f.natDegree := Polynomial.natDegree_C_mul (inv_ne_zero hc)
+  have hqDvd : q ∣ f := by
+    refine ⟨Polynomial.C c, ?_⟩
+    change f = (Polynomial.C c⁻¹ * f) * Polynomial.C c
+    calc
+      _ = Polynomial.C (c⁻¹ * c) * f := by rw [inv_mul_cancel₀ hc, map_one, one_mul]
+      _ = _ := by rw [map_mul]; ac_rfl
+  let S := q.roots.toFinset
+  let k (z : 𝕜) := q.roots.count z
+  have hsplit := IsAlgClosed.splits q
+  refine ⟨q, S, k, hMonic, hDeg, hqDvd, ?_, ?_, ?_⟩
+  · exact (hsplit.eq_prod_roots_of_monic hMonic).trans
+      (Finset.prod_multiset_map_count q.roots (fun z => Polynomial.X - Polynomial.C z))
+  · exact (Multiset.toFinset_sum_count_eq q.roots).trans (hsplit.natDegree_eq_card_roots.symm.trans hDeg)
+  · intro z hz
+    have hz' : z ∈ q.roots := Multiset.mem_toFinset.mp hz
+    refine ⟨Multiset.count_pos.mpr hz', ?_⟩
+    exact ((Polynomial.count_roots q).symm ▸ Polynomial.pow_rootMultiplicity_dvd q z).trans hqDvd
+
+/-- The same distinct factors indexed by a finite interval. -/
+theorem exists_monic_root_factor_fin [IsAlgClosed 𝕜] (f : Polynomial 𝕜) (hf : f ≠ 0) :
+    ∃ (q : Polynomial 𝕜) (n : ℕ) (root : Fin n → 𝕜) (multiplicity : Fin n → ℕ),
+      q.Monic ∧ q.natDegree = f.natDegree ∧ q ∣ f ∧ Function.Injective root ∧
+      q = ∏ j, (Polynomial.X - Polynomial.C (root j)) ^ multiplicity j ∧
+      (∑ j, multiplicity j) = f.natDegree ∧
+      ∀ j, 0 < multiplicity j ∧ (Polynomial.X - Polynomial.C (root j)) ^ multiplicity j ∣ f := by
+  classical
+  obtain ⟨q, S, k, hMon, hDeg, hDvd, hProd, hSum, hRoot⟩ := exists_monic_root_factor_list f hf
+  let n := Fintype.card ↥S
+  let e : Fin n ≃ ↥S := (Fintype.equivFin ↥S).symm
+  let root (j : Fin n) := (e j).val
+  let multiplicity (j : Fin n) := k (root j)
+  refine ⟨q, n, root, multiplicity, hMon, hDeg, hDvd, Subtype.val_injective.comp e.injective, ?_, ?_, ?_⟩
+  · rw [hProd, ← Finset.prod_coe_sort]
+    exact (Fintype.prod_equiv e (fun j => (Polynomial.X - Polynomial.C (root j)) ^ multiplicity j)
+      (fun z : ↥S => (Polynomial.X - Polynomial.C z.val) ^ k z.val) (fun _ => rfl)).symm
+  · calc
+      _ = ∑ z : ↥S, k z.val := Fintype.sum_equiv e multiplicity (fun z : ↥S => k z.val) (fun _ => rfl)
+      _ = ∑ z ∈ S, k z := Finset.sum_coe_sort S k
+      _ = _ := hSum
+  · exact fun j => hRoot (e j).val (e j).property
+
+end WitnessChart
+
+end TriangleTensorNetwork
+
+end
+
+section
+
+namespace TriangleTensorNetwork
+
+section CanonicalMinorWitness
+
+open Matrix Polynomial
+
+variable {𝕜 : Type*} [Field 𝕜]
+
+/-- The projective affine chart y = 1 of a pencil, expressed entrywise. -/
+theorem affine_binaryPencil_apply {u v : Type*} (P : Pencil u v 𝕜) (i : u) (j : v) :
+    ((binaryPencil P).map affineBinary) i j =
+      X * C (P 0 i j) + C (P 1 i j) := by
+  simp [binaryPencil, affineBinary, smul_eq_mul]
+
+/-- Affine dehomogenization preserves divisibilities between selected minors. -/
+theorem affine_binaryPencil_minor_dvd {u v : Type*} (P : Pencil u v 𝕜)
+    {n : ℕ} (r : Fin n → u) (c : Fin n → v) (q : BinaryPolynomial 𝕜)
+    (h : q ∣ ((binaryPencil P).submatrix r c).det) :
+    affineBinary q ∣ (((binaryPencil P).map affineBinary).submatrix r c).det := by
+  have H := map_dvd affineBinary h
+  rw [RingHom.map_det, RingHom.mapMatrix_apply] at H
+  exact H
+
+/-- Affine dehomogenization commutes with dependent block-diagonal assembly. -/
+theorem affine_binaryPencil_blockDiagonal' {ι : Type*} [DecidableEq ι] {r c : ι → Type*}
+    (P : ∀ i, Pencil (r i) (c i) 𝕜) :
+    (binaryPencil (fun s => Matrix.blockDiagonal' (fun i => P i s))).map affineBinary =
+      Matrix.blockDiagonal' (fun i => (binaryPencil (P i)).map affineBinary) := by
+  ext ⟨i,a⟩ ⟨j,b⟩ : 1
+  rw [affine_binaryPencil_apply]
+  by_cases h : i = j
+  · subst j
+    simp only [Matrix.blockDiagonal'_apply_eq, affine_binaryPencil_apply]
+  · simp [Matrix.blockDiagonal'_apply_ne _ _ _ h]
+
+/-- The determinant of a Jordan shift with variable diagonal is the product
+of that diagonal. -/
+theorem chainMatrix_det_eq_prod {R : Type*} [CommRing R] {n : ℕ} (d : Fin n → R) :
+    (chainMatrix d).det = ∏ i, d i := by
+  have ht : (chainMatrix d)ᵀ.IsUpperTriangular := by
+    intro i j h
+    have hij : j ≠ i := ne_of_lt h
+    have hs : j.val ≠ i.val + 1 := by have hh : j.val < i.val := h; omega
+    simp [chainMatrix, hij, hs]
+  rw [← Matrix.det_transpose, Matrix.det_of_isUpperTriangular ht]
+  simp [chainMatrix]
+
+/-- Selecting the last rows and first columns of a Jordan shift produces the
+unit upper-triangular minor one slot below the main diagonal. -/
+theorem chainMatrix_subdiag_minor_det {R : Type*} [CommRing R] {n : ℕ}
+    (d : Fin (n+1) → R) :
+    ((chainMatrix d).submatrix Fin.succ Fin.castSucc).det = 1 := by
+  have ht : ((chainMatrix d).submatrix Fin.succ Fin.castSucc).IsUpperTriangular := by
+    intro i j h
+    have hn : j.val < i.val := h
+    have h1 : i.succ ≠ j.castSucc := by
+      intro he
+      have he' := congrArg Fin.val he
+      simp at he'
+      omega
+    have h2 : i.val ≠ j.val := by omega
+    simp [chainMatrix, Matrix.submatrix_apply, h1, h2]
+  rw [Matrix.det_of_isUpperTriangular ht]
+  have hdiag (i : Fin n) : i.succ ≠ i.castSucc := by
+    intro h
+    have H := congrArg Fin.val h
+    simp at H
+  simp [chainMatrix, Matrix.submatrix_apply, hdiag]
+
+/-- The affine Jordan pencil with projective root z. -/
+def rootJordanPencil (n : ℕ) (z : 𝕜) : Pencil (Fin n) (Fin n) 𝕜 :=
+  identityFirstPencil (chainMatrix fun _ => -z)
+
+theorem affine_rootJordanPencil {n : ℕ} (z : 𝕜) :
+    (binaryPencil (rootJordanPencil n z)).map affineBinary =
+      chainMatrix (fun _ : Fin n => X - C z) := by
+  ext i j : 1
+  rw [affine_binaryPencil_apply]
+  by_cases hij : i = j
+  · subst j
+    simp [rootJordanPencil, chainMatrix, identityFirstPencil, sub_eq_add_neg]
+  · simp [rootJordanPencil, chainMatrix, identityFirstPencil, Matrix.one_apply_ne hij, hij]
+
+theorem affine_rootJordan_det {n : ℕ} (z : 𝕜) :
+    ((binaryPencil (rootJordanPencil n z)).map affineBinary).det = (X - C z) ^ n := by
+  rw [affine_rootJordanPencil, chainMatrix_det_eq_prod]
+  simp
+
+theorem affine_rootJordan_subdiag_det {n : ℕ} (z : 𝕜) :
+    (((binaryPencil (rootJordanPencil (n+1) z)).map affineBinary).submatrix
+      Fin.succ Fin.castSucc).det = 1 := by
+  rw [affine_rootJordanPencil, chainMatrix_subdiag_minor_det]
+
+theorem affine_markedSingularPair (u v : ℕ) :
+    (binaryPencil (markedSingularPair (𝕜 := 𝕜) u v)).map affineBinary =
+      chainMatrix (fun i : Fin (u+v+1) => if i.val = u then 0 else X) := by
+  ext i j : 1
+  rw [affine_binaryPencil_apply]
+  by_cases hij : i = j
+  · subst j
+    simp [markedSingularPair, chainShift, chainMatrix]
+  · simp [markedSingularPair, chainShift, chainMatrix, hij]
+
+/-- A canonical singular pair has vanishing determinant. -/
+theorem affine_markedSingularPair_det (u v : ℕ) :
+    ((binaryPencil (markedSingularPair (𝕜 := 𝕜) u v)).map affineBinary).det = 0 := by
+  rw [affine_markedSingularPair, chainMatrix_det_eq_prod]
+  exact Finset.prod_eq_zero (Finset.mem_univ (⟨u,by omega⟩ : Fin (u+v+1))) (by simp)
+
+/-- A canonical singular pair has a unit minor of its normal-rank size. -/
+theorem affine_markedSingularPair_subdiag_det (u v : ℕ) :
+    (((binaryPencil (markedSingularPair (𝕜 := 𝕜) u v)).map affineBinary).submatrix
+      Fin.succ Fin.castSucc).det = 1 := by
+  rw [affine_markedSingularPair, chainMatrix_subdiag_minor_det]
+
+/-- For a nonempty Jordan block, the minor selected for the truncated root
+multiplicity argument is either the full determinant or its unit subdiagonal minor. -/
+theorem affine_rootJordan_selected_minor [DecidableEq 𝕜] (n k : ℕ) (z x : 𝕜) :
+    let e := if x = z then n+1 else 0
+    let A := (binaryPencil (rootJordanPencil (n+1) z)).map affineBinary
+    ∃ (r c : Fin (n+1 - if k < e then 1 else 0) → Fin (n+1)),
+      (A.submatrix r c).det ≠ 0 ∧
+      (A.submatrix r c).det.rootMultiplicity x = if k < e then 0 else e := by
+  dsimp only
+  let e := if x = z then n+1 else 0
+  let A := (binaryPencil (rootJordanPencil (n+1) z)).map affineBinary
+  suffices ∃ s : ℕ, s = n+1 - (if k < e then 1 else 0) ∧
+      ∃ (r c : Fin s → Fin (n+1)),
+        (A.submatrix r c).det ≠ 0 ∧
+        (A.submatrix r c).det.rootMultiplicity x = if k < e then 0 else e by
+    obtain ⟨s, hs, r, c, hdet, hval⟩ := this
+    subst s
+    exact ⟨r,c,hdet,hval⟩
+  by_cases h : k < e
+  · refine ⟨n, by simp [h], Fin.succ, Fin.castSucc, ?_, ?_⟩
+    · rw [affine_rootJordan_subdiag_det]; exact one_ne_zero
+    · rw [affine_rootJordan_subdiag_det]; simp [h]
+  · refine ⟨n+1, by simp [h], id,id, ?_, ?_⟩
+    · rw [Matrix.submatrix_id_id, affine_rootJordan_det]
+      exact pow_ne_zero _ (X_sub_C_ne_zero _)
+    · rw [Matrix.submatrix_id_id, affine_rootJordan_det]
+      rw [if_neg h]
+      by_cases he : x = z
+      · subst x
+        simp [e, Polynomial.rootMultiplicity_X_sub_C_pow]
+      · simp only [e, if_neg he]
+        apply Polynomial.rootMultiplicity_eq_zero
+        simp [Polynomial.IsRoot, sub_ne_zero.mpr he]
+
+end CanonicalMinorWitness
+
+end TriangleTensorNetwork
+
+end
+
+section
+
+namespace TriangleTensorNetwork
+
+section WeyrThreeWay
+
+open Matrix Polynomial
+
+variable {𝕜 : Type*} [Field 𝕜]
+
+def rightReachablePencil {n ι : Type*} [DecidableEq n] (A : Matrix n n 𝕜)
+    (B : Matrix n ι 𝕜) : Pencil n (n ⊕ ι) 𝕜 :=
+  fun t => if t = 0 then fromCols 1 0 else fromCols A B
+
+def leftReachablePencil {n ο : Type*} [DecidableEq n] (A : Matrix n n 𝕜)
+    (C : Matrix ο n 𝕜) : Pencil (n ⊕ ο) n 𝕜 :=
+  fun t => if t = 0 then fromRows 1 0 else fromRows A C
+
+theorem affine_rightReachablePencil {n ι : Type*} [DecidableEq n]
+    (A : Matrix n n 𝕜) (B : Matrix n ι 𝕜) :
+    (binaryPencil (rightReachablePencil A B)).map affineBinary =
+      rightReachableMonicPencil A B := by
+  ext i (j|j) : 1
+  all_goals rw [affine_binaryPencil_apply]
+  · by_cases hij : i = j <;>
+      simp [rightReachablePencil, rightReachableMonicPencil, hij, smul_eq_mul]
+  · simp [rightReachablePencil, rightReachableMonicPencil]
+
+theorem affine_leftReachablePencil {n ο : Type*} [DecidableEq n]
+    (A : Matrix n n 𝕜) (C : Matrix ο n 𝕜) :
+    (binaryPencil (leftReachablePencil A C)).map affineBinary =
+      leftReachableMonicPencil A C := by
+  ext (i|i) j : 1
+  all_goals rw [affine_binaryPencil_apply]
+  · by_cases hij : i = j <;>
+      simp [leftReachablePencil, leftReachableMonicPencil, hij, smul_eq_mul]
+  · simp [leftReachablePencil, leftReachableMonicPencil]
+
+/-- The two bottom indices are the rectangular control blocks, followed by
+the regular Jordan blocks. -/
+abbrev WeyrSplitIndex (d : ℕ) := Option (Option (Fin d))
+
+def weyrSplitRows (p q : ℕ) (ο : Type) {d : ℕ} (sz : Fin d → ℕ) :
+    WeyrSplitIndex d → Type
+  | none => Fin p
+  | some none => Fin q ⊕ ο
+  | some (some i) => Fin (sz i)
+
+def weyrSplitCols (p q : ℕ) (ι : Type) {d : ℕ} (sz : Fin d → ℕ) :
+    WeyrSplitIndex d → Type
+  | none => Fin p ⊕ ι
+  | some none => Fin q
+  | some (some i) => Fin (sz i)
+
+def weyrSplitBlock {p q d : ℕ} {ι ο : Type} (sz : Fin d → ℕ) (root : Fin d → 𝕜)
+    (Aᵣ : Matrix (Fin p) (Fin p) 𝕜) (Bᵣ : Matrix (Fin p) ι 𝕜)
+    (Aₗ : Matrix (Fin q) (Fin q) 𝕜) (Cₗ : Matrix ο (Fin q) 𝕜) :
+    ∀ j, Pencil (weyrSplitRows p q ο sz j) (weyrSplitCols p q ι sz j) 𝕜
+  | none => rightReachablePencil (n := Fin p) Aᵣ Bᵣ
+  | some none => leftReachablePencil (n := Fin q) Aₗ Cₗ
+  | some (some i) => rootJordanPencil (sz i) (root i)
+
+/-- The dependent block diagonal of the two control summands and the regular
+Jordan blocks. -/
+def weyrSplitPencil {p q d : ℕ} {ι ο : Type} (sz : Fin d → ℕ) (root : Fin d → 𝕜)
+    (Aᵣ : Matrix (Fin p) (Fin p) 𝕜) (Bᵣ : Matrix (Fin p) ι 𝕜)
+    (Aₗ : Matrix (Fin q) (Fin q) 𝕜) (Cₗ : Matrix ο (Fin q) 𝕜) :
+    Pencil (Σ j, weyrSplitRows p q ο sz j) (Σ j, weyrSplitCols p q ι sz j) 𝕜 :=
+  fun t => blockDiagonal' fun j => weyrSplitBlock sz root Aᵣ Bᵣ Aₗ Cₗ j t
+
+private def weyrSplitRank (p q : ℕ) {d : ℕ} (sz : Fin d → ℕ) : WeyrSplitIndex d → ℕ
+  | none => p
+  | some none => q
+  | some (some i) => sz i
+
+private def weyrSplitExponent [DecidableEq 𝕜] {d : ℕ} (sz : Fin d → ℕ)
+    (root : Fin d → 𝕜) (x : 𝕜) : WeyrSplitIndex d → ℕ
+  | none => 0
+  | some none => 0
+  | some (some i) => if x = root i then sz i else 0
+
+private theorem sum_weyrSplitIndex {d : ℕ} (f : WeyrSplitIndex d → ℕ) :
+    ∑ j, f j = f none + f (some none) + ∑ i, f (some (some i)) := by
+  simp only [Fintype.sum_option, add_assoc]
+
+private theorem rootMultiplicity_of_eval_ne_zero {x : 𝕜} {f : 𝕜[X]}
+    (h : f.eval x ≠ 0) : f ≠ 0 ∧ f.rootMultiplicity x = 0 := by
+  exact ⟨fun he => h (by simp [he]), Polynomial.rootMultiplicity_eq_zero h⟩
+
+private theorem transport_weyr_minor {u v : Type*} {n n' : ℕ} (h : n = n')
+    (A : Matrix u v 𝕜[X]) {x : 𝕜} {val : ℕ}
+    (H : ∃ (r : Fin n' → u) (c : Fin n' → v),
+      (A.submatrix r c).det ≠ 0 ∧ (A.submatrix r c).det.rootMultiplicity x = val) :
+    ∃ (r : Fin n → u) (c : Fin n → v),
+      (A.submatrix r c).det ≠ 0 ∧ (A.submatrix r c).det.rootMultiplicity x = val := by
+  subst n'
+  exact H
+
+/-- A right reachable block, a dual-reachable left block, and the Jordan
+decomposition of the regular block give the truncated Weyr lower bound for
+every root of a homogeneous divisor of the combined pencil. -/
+theorem weyr_bound_of_reachable_split {a b p q d defect k : ℕ} {ι ο : Type}
+    [Fintype ι] [Fintype ο] [DecidableEq ι] [DecidableEq ο] [DecidableEq 𝕜]
+    (sz : Fin d → ℕ) (root : Fin d → 𝕜) (hpos : ∀ j, 0 < sz j)
+    (Aᵣ : Matrix (Fin p) (Fin p) 𝕜) (Bᵣ : Matrix (Fin p) ι 𝕜)
+    (Aₗ : Matrix (Fin q) (Fin q) 𝕜) (Cₗ : Matrix ο (Fin q) 𝕜)
+    (hR : reachableStates Aᵣ.toLin' Bᵣ.toLin' = ⊤)
+    (hL : reachableStates Aₗᵀ.toLin' Cₗᵀ.toLin' = ⊤)
+    (hb : b ≤ a*b) (hdef : defect ≤ a*b) (hsize : p+q+(∑ i, sz i) = a*b-defect)
+    (Q : BinaryPolynomial 𝕜) (hQ : PencilDivisor a b Q (weyrSplitPencil sz root Aᵣ Bᵣ Aₗ Cₗ))
+    (x : 𝕜) (hx : (X-C x)^k ∣ affineBinary Q) :
+    k * (b-defect) ≤ ∑ i, if x = root i then min (sz i) k else 0 := by
+  let : LinearOrder (WeyrSplitIndex d) :=
+    inferInstanceAs (LinearOrder (WithBot (WithBot (Fin d))))
+  let rk := weyrSplitRank p q sz
+  let ex := weyrSplitExponent sz root x
+  let P := weyrSplitBlock sz root Aᵣ Bᵣ Aₗ Cₗ
+  let A j := (binaryPencil (P j)).map affineBinary
+  have hsum : ∑ j, rk j = a*b-defect := by
+    rw [sum_weyrSplitIndex]
+    exact hsize
+  have hrank (j : WeyrSplitIndex d) : k < ex j → 0 < rk j := by
+    rcases j with _ | (_ | j)
+    · simp [ex, weyrSplitExponent]
+    · simp [ex, weyrSplitExponent]
+    · intro _
+      exact hpos j
+  have hminor (j : WeyrSplitIndex d) :
+      ∃ (r : Fin (rk j - if k < ex j then 1 else 0) → weyrSplitRows p q ο sz j)
+        (c : Fin (rk j - if k < ex j then 1 else 0) → weyrSplitCols p q ι sz j),
+        ((A j).submatrix r c).det ≠ 0 ∧
+        ((A j).submatrix r c).det.rootMultiplicity x = if k < ex j then 0 else ex j := by
+    rcases j with _ | (_ | j)
+    · obtain ⟨c, -, hc⟩ := exists_rightReachableMonicPencil_minor_eval_ne_zero Aᵣ Bᵣ hR x
+      have H := rootMultiplicity_of_eval_ne_zero hc
+      have hlen : (p - if k < (0:ℕ) then 1 else 0) = p := by simp
+      have hw : ∃ (r : Fin p → Fin p) (c : Fin p → Fin p ⊕ ι),
+          (((binaryPencil (rightReachablePencil Aᵣ Bᵣ)).map affineBinary).submatrix r c).det ≠ 0 ∧
+          (((binaryPencil (rightReachablePencil Aᵣ Bᵣ)).map affineBinary).submatrix r c).det.rootMultiplicity x = 0 := by
+        rw [affine_rightReachablePencil]
+        exact ⟨id,c,H⟩
+      change ∃ (r : Fin (p - if k < 0 then 1 else 0) → Fin p)
+        (c : Fin (p - if k < 0 then 1 else 0) → Fin p ⊕ ι), _ at ⊢
+      simp only [ex, weyrSplitExponent, Nat.not_lt_zero, if_false]
+      exact transport_weyr_minor hlen _ hw
+    · obtain ⟨r, -, hr⟩ := exists_leftReachableMonicPencil_minor_eval_ne_zero Aₗ Cₗ hL x
+      have H := rootMultiplicity_of_eval_ne_zero hr
+      have hlen : (q - if k < (0:ℕ) then 1 else 0) = q := by simp
+      have hw : ∃ (r : Fin q → Fin q ⊕ ο) (c : Fin q → Fin q),
+          (((binaryPencil (leftReachablePencil Aₗ Cₗ)).map affineBinary).submatrix r c).det ≠ 0 ∧
+          (((binaryPencil (leftReachablePencil Aₗ Cₗ)).map affineBinary).submatrix r c).det.rootMultiplicity x = 0 := by
+        rw [affine_leftReachablePencil]
+        exact ⟨r,id,H⟩
+      change ∃ (r : Fin (q - if k < 0 then 1 else 0) → Fin q ⊕ ο)
+        (c : Fin (q - if k < 0 then 1 else 0) → Fin q), _ at ⊢
+      simp only [ex, weyrSplitExponent, Nat.not_lt_zero, if_false]
+      exact transport_weyr_minor hlen _ hw
+    · obtain ⟨n, hn⟩ := Nat.exists_eq_succ_of_ne_zero (Nat.ne_of_gt (hpos j))
+      change ∃ (r c : Fin (sz j - if k < (if x = root j then sz j else 0) then 1 else 0) → Fin (sz j)),
+        (((binaryPencil (rootJordanPencil (sz j) (root j))).map affineBinary).submatrix r c).det ≠ 0 ∧
+        (((binaryPencil (rootJordanPencil (sz j) (root j))).map affineBinary).submatrix r c).det.rootMultiplicity x =
+          if k < (if x = root j then sz j else 0) then 0 else if x = root j then sz j else 0
+      rw [hn]
+      exact affine_rootJordan_selected_minor n k (root j) x
+  choose r c hdet hval using hminor
+  have H := truncated_exponent_bound_of_selected_minors A (affineBinary Q) x rk ex
+    hb hsum hdef hx hrank r c hdet hval
+  have H' : k*(b-defect) ≤ ∑ j, min (ex j) k := H (by
+    intro s hs hsb rs cs
+    have hp := affine_binaryPencil_minor_dvd _ rs cs (Q^s) (hQ s hs hsb rs cs)
+    change affineBinary (Q^s) ∣
+      (((binaryPencil (fun t => blockDiagonal' fun j => P j t)).map affineBinary).submatrix rs cs).det at hp
+    rw [map_pow, affine_binaryPencil_blockDiagonal'] at hp
+    exact hp)
+  rw [sum_weyrSplitIndex] at H'
+  simpa only [ex, weyrSplitExponent, Nat.zero_min, zero_add, apply_ite (fun t => min t k)] using H'
+
+end WeyrThreeWay
+
+end TriangleTensorNetwork
+
+end
+
+section
+
+namespace TriangleTensorNetwork
+
+section WeyrThreeWayReindex
+
+open Matrix
+
+variable {𝕜 : Type*} [Field 𝕜]
+
+def weyrSplitRowsEquiv {p q d : ℕ} {ο : Type} (sz : Fin d → ℕ) :
+    (Σ j, weyrSplitRows p q ο sz j) ≃ Fin p ⊕ ((Fin q ⊕ (Σ j, Fin (sz j))) ⊕ ο) where
+  toFun
+    | ⟨none, x⟩ => .inl x
+    | ⟨some none, .inl x⟩ => .inr (.inl (.inl x))
+    | ⟨some none, .inr x⟩ => .inr (.inr x)
+    | ⟨some (some j), x⟩ => .inr (.inl (.inr ⟨j,x⟩))
+  invFun
+    | .inl x => ⟨none,x⟩
+    | .inr (.inl (.inl x)) => ⟨some none,.inl x⟩
+    | .inr (.inr x) => ⟨some none,.inr x⟩
+    | .inr (.inl (.inr ⟨j,x⟩)) => ⟨some (some j),x⟩
+  left_inv := by
+    rintro ⟨_ | (_ | j),x⟩
+    · rfl
+    · cases x <;> rfl
+    · rfl
+  right_inv := by rintro (x | ((x | ⟨j,x⟩) | x)) <;> rfl
+
+def weyrSplitColsEquiv {p q d : ℕ} {ι : Type} (sz : Fin d → ℕ) :
+    (Σ j, weyrSplitCols p q ι sz j) ≃ (Fin p ⊕ ι) ⊕ (Fin q ⊕ (Σ j, Fin (sz j))) where
+  toFun
+    | ⟨none, x⟩ => .inl x
+    | ⟨some none, x⟩ => .inr (.inl x)
+    | ⟨some (some j), x⟩ => .inr (.inr ⟨j,x⟩)
+  invFun
+    | .inl x => ⟨none,x⟩
+    | .inr (.inl x) => ⟨some none,x⟩
+    | .inr (.inr ⟨j,x⟩) => ⟨some (some j),x⟩
+  left_inv := by rintro ⟨_ | (_ | j),x⟩ <;> rfl
+  right_inv := by rintro (x | (x | ⟨j,x⟩)) <;> rfl
+
+/-- The three-way split in the nested matrix blocks of the strict splitting theorem,
+with the regular summand already expressed in Jordan coordinates. -/
+def weyrNestedPencil {p q d : ℕ} {ι ο : Type} (sz : Fin d → ℕ) (root : Fin d → 𝕜)
+    (Aᵣ : Matrix (Fin p) (Fin p) 𝕜) (Bᵣ : Matrix (Fin p) ι 𝕜)
+    (Aₗ : Matrix (Fin q) (Fin q) 𝕜) (Cₗ : Matrix ο (Fin q) 𝕜) :
+    Pencil (Fin p ⊕ ((Fin q ⊕ (Σ j, Fin (sz j))) ⊕ ο))
+      ((Fin p ⊕ ι) ⊕ (Fin q ⊕ (Σ j, Fin (sz j)))) 𝕜 :=
+  fun s => if s = 0 then fromBlocks (fromCols 1 0) 0 0 (fromRows 1 0)
+    else fromBlocks (fromCols Aᵣ Bᵣ) 0 0
+      (fromRows (fromBlocks Aₗ 0 0 (blockDiagonal' fun i => chainMatrix fun _ : Fin (sz i) => -(root i)))
+        (fromCols Cₗ 0))
+
+theorem weyrSplitPencil_reindex_nested {p q d : ℕ} {ι ο : Type}
+    (sz : Fin d → ℕ) (root : Fin d → 𝕜)
+    (Aᵣ : Matrix (Fin p) (Fin p) 𝕜) (Bᵣ : Matrix (Fin p) ι 𝕜)
+    (Aₗ : Matrix (Fin q) (Fin q) 𝕜) (Cₗ : Matrix ο (Fin q) 𝕜) :
+    weyrSplitPencil sz root Aᵣ Bᵣ Aₗ Cₗ =
+      fun s => (weyrNestedPencil sz root Aᵣ Bᵣ Aₗ Cₗ s).submatrix
+        (weyrSplitRowsEquiv sz) (weyrSplitColsEquiv sz) := by
+  funext s
+  ext ⟨i,x⟩ ⟨j,y⟩ : 1
+  change blockDiagonal' (fun j => weyrSplitBlock sz root Aᵣ Bᵣ Aₗ Cₗ j s) ⟨i,x⟩ ⟨j,y⟩ =
+    weyrNestedPencil sz root Aᵣ Bᵣ Aₗ Cₗ s (weyrSplitRowsEquiv sz ⟨i,x⟩) (weyrSplitColsEquiv sz ⟨j,y⟩)
+  by_cases h : i = j
+  · subst j
+    rw [Matrix.blockDiagonal'_apply_eq]
+    rcases i with _ | (_ | i)
+    · change Fin p at x
+      change Fin p ⊕ ι at y
+      by_cases hs : s = 0 <;> simp [weyrSplitBlock, weyrNestedPencil, rightReachablePencil,
+        weyrSplitRowsEquiv, weyrSplitColsEquiv, hs]
+    · change Fin q ⊕ ο at x
+      change Fin q at y
+      rcases x with x | x <;> by_cases hs : s = 0 <;>
+        simp [weyrSplitBlock, weyrNestedPencil, leftReachablePencil, weyrSplitRowsEquiv,
+          weyrSplitColsEquiv, Matrix.one_apply, hs]
+    · change Fin (sz i) at x y
+      by_cases hs : s = 0 <;>
+        simp [weyrSplitBlock, weyrNestedPencil, rootJordanPencil, identityFirstPencil, weyrSplitRowsEquiv,
+          weyrSplitColsEquiv, Matrix.one_apply, Matrix.blockDiagonal'_apply_eq, Sigma.mk.injEq, hs]
+  · rw [Matrix.blockDiagonal'_apply_ne _ _ _ h]
+    rcases i with _ | (_ | i) <;> rcases j with _ | (_ | j)
+    all_goals try contradiction
+    all_goals try (change Fin q ⊕ ο at x; rcases x with x | x)
+    all_goals try (change Fin p at x)
+    all_goals try (change Fin p ⊕ ι at y)
+    all_goals try (change Fin q at y)
+    all_goals try (change Fin (sz i) at x)
+    all_goals try (change Fin (sz j) at y)
+    all_goals by_cases hs : s = 0
+    all_goals
+      simp [weyrNestedPencil, weyrSplitRowsEquiv, weyrSplitColsEquiv, Matrix.one_apply,
+        Sigma.mk.injEq, hs] at h ⊢
+    all_goals try simp [Matrix.blockDiagonal'_apply_ne _ _ _ h, h]
+
+/-- The Weyr bound applies in the strict split's nested matrix coordinates. -/
+theorem weyr_bound_of_reachable_nested_split {a b p q d defect k : ℕ} {ι ο : Type}
+    [Fintype ι] [Fintype ο] [DecidableEq ι] [DecidableEq ο] [DecidableEq 𝕜]
+    (sz : Fin d → ℕ) (root : Fin d → 𝕜) (hpos : ∀ j, 0 < sz j)
+    (Aᵣ : Matrix (Fin p) (Fin p) 𝕜) (Bᵣ : Matrix (Fin p) ι 𝕜)
+    (Aₗ : Matrix (Fin q) (Fin q) 𝕜) (Cₗ : Matrix ο (Fin q) 𝕜)
+    (hR : reachableStates Aᵣ.toLin' Bᵣ.toLin' = ⊤)
+    (hL : reachableStates Aₗᵀ.toLin' Cₗᵀ.toLin' = ⊤)
+    (hb : b ≤ a*b) (hdef : defect ≤ a*b) (hsize : p+q+(∑ i, sz i) = a*b-defect)
+    (Q : BinaryPolynomial 𝕜)
+    (hQ : PencilDivisor a b Q (weyrNestedPencil sz root Aᵣ Bᵣ Aₗ Cₗ))
+    (x : 𝕜) (hx : (Polynomial.X-Polynomial.C x)^k ∣ affineBinary Q) :
+    k * (b-defect) ≤ ∑ i, if x = root i then min (sz i) k else 0 := by
+  apply weyr_bound_of_reachable_split sz root hpos Aᵣ Bᵣ Aₗ Cₗ hR hL hb hdef hsize Q _ x hx
+  rw [weyrSplitPencil_reindex_nested]
+  exact submatrix_pencilDivisor (weyrSplitRowsEquiv sz) (weyrSplitColsEquiv sz) hQ
+
+end WeyrThreeWayReindex
+
+end TriangleTensorNetwork
+
+end
+
+section
+
+namespace TriangleTensorNetwork
+
+section RegularSourceCertificate
+
+open Matrix Polynomial
+
+/-- Convert the normalized regular membership theorem from standard numeric
+coordinates to any finite index type. -/
+theorem identityFirstPencil_mem_network_of_charpoly_and_aeval_fintype
+    {n : Type*} [Fintype n] [DecidableEq n] {a b : ℕ}
+    (T : Matrix n n ℂ) (q : ℂ[X]) (hq : q ≠ 0) (hdeg : q.natDegree = a)
+    (hchar : T.charpoly = q ^ b) (ha : Polynomial.aeval T q = 0) :
+    identityFirstPencil T ∈ network a b := by
+  let e := Fintype.equivFin n
+  let F := Matrix.reindexAlgEquiv ℂ ℂ e
+  have hc : (F T).charpoly = q^b := (Matrix.charpoly_reindex e T).trans hchar
+  have hA : Polynomial.aeval (F T) q = 0 := by
+    rw [Polynomial.aeval_algHom_apply F, ha, map_zero]
+  have H := identityFirstPencil_mem_network_of_charpoly_and_aeval (F T) q hq hdeg hc hA
+  have he : (fun s => (identityFirstPencil (F T) s).submatrix e e) = identityFirstPencil T := by
+    funext s
+    by_cases hs : s = 0
+    · simp [identityFirstPencil, hs, Matrix.submatrix_one_equiv]
+    · simp only [identityFirstPencil, hs, if_false]
+      ext i j : 1
+      change T (e.symm (e i)) (e.symm (e j)) = T i j
+      simp
+  rw [← he]
+  exact submatrix_mem_network e e H
+
+/-- Product of the scalar root factors assigned to a block. -/
+noncomputable def regularSourceFactor {d : ℕ} (roots : Fin d → ℂ) (exponent : Fin d → ℕ) :
+    ℂ[X] := ∏ j, (X - C (roots j)) ^ exponent j
+
+theorem regularSourceFactor_monic {d : ℕ} (roots : Fin d → ℂ) (exponent : Fin d → ℕ) :
+    (regularSourceFactor roots exponent).Monic := by
+  apply Polynomial.monic_prod_of_monic
+  exact fun j _ => (Polynomial.monic_X_sub_C (roots j)).pow (exponent j)
+
+theorem regularSourceFactor_natDegree {d : ℕ} (roots : Fin d → ℂ) (exponent : Fin d → ℕ) :
+    (regularSourceFactor roots exponent).natDegree = ∑ j, exponent j := by
+  unfold regularSourceFactor
+  rw [Polynomial.natDegree_prod_of_monic Finset.univ _ (fun j _ => (Polynomial.monic_X_sub_C (roots j)).pow _)]
+  simp [Polynomial.natDegree_pow]
+
+/-- If the root factors in each block divide one common polynomial and their
+total multiplicities are exactly the required b copies, the assembled constant-
+identity pencil is in the triangle tensor network. The root counts also certify
+the full critical size. -/
+theorem regularSource_blockDiagonal_mem_network {a b d : ℕ} {t : Type*} [Fintype t] [DecidableEq t]
+    (roots : Fin d → ℂ) (multiplicity : Fin d → ℕ)
+    (q : ℂ[X]) (hq : q.Monic) (hdeg : q.natDegree = a)
+    (hfactor : q = regularSourceFactor roots multiplicity)
+    (sz : t → ℕ) (exponent : t → Fin d → ℕ)
+    (hcap : ∀ i j, exponent i j ≤ multiplicity j)
+    (htotal : ∀ j, ∑ i, exponent i j = b * multiplicity j)
+    (T : ∀ i : t, Matrix (Fin (sz i)) (Fin (sz i)) ℂ)
+    (hchar : ∀ i, (T i).charpoly = regularSourceFactor roots (exponent i))
+    (han : ∀ i, Polynomial.aeval (T i) (regularSourceFactor roots (exponent i)) = 0) :
+    (∑ i, sz i = a*b) ∧ identityFirstPencil (blockDiagonal' T) ∈ network a b := by
+  let f (i : t) := regularSourceFactor roots (exponent i)
+  have hprod : (∏ i, f i) = q^b := by
+    calc
+      (∏ i, f i) = ∏ j, ∏ i, (X - C (roots j)) ^ exponent i j := Finset.prod_comm
+      _ = ∏ j, ((X - C (roots j)) ^ multiplicity j)^b := by
+        apply Finset.prod_congr rfl
+        intro j _
+        rw [Finset.prod_pow_eq_pow_sum, htotal, Nat.mul_comm b, pow_mul]
+      _ = q^b := by rw [Finset.prod_pow, hfactor]; rfl
+  have hdvd (i : t) : f i ∣ q := by
+    rw [hfactor]
+    exact Finset.prod_dvd_prod_of_dvd _ _ fun j _ => pow_dvd_pow _ (hcap i j)
+  have ha' (i : t) : Polynomial.aeval (T i) q = 0 := by
+    obtain ⟨g,hg⟩ := hdvd i
+    rw [hg, map_mul, han i, zero_mul]
+  have hc : (blockDiagonal' T).charpoly = q^b := by
+    rw [charpoly_blockDiagonal'_eq]
+    simpa only [hchar] using hprod
+  have ha : Polynomial.aeval (blockDiagonal' T) q = 0 := by
+    rw [aeval_blockDiagonal'_eq]
+    have hZ : (fun i => Polynomial.aeval (T i) q) =
+        (0 : ∀ i : t, Matrix (Fin (sz i)) (Fin (sz i)) ℂ) := funext ha'
+    rw [hZ, Matrix.blockDiagonal'_zero]
+  have hsize := congrArg Polynomial.natDegree hc
+  rw [Matrix.charpoly_natDegree_eq_dim, Polynomial.natDegree_pow, hdeg] at hsize
+  refine ⟨by simpa [Fintype.card_sigma, Nat.mul_comm] using hsize, ?_⟩
+  exact identityFirstPencil_mem_network_of_charpoly_and_aeval_fintype _ q hq.ne_zero hdeg hc ha
+
+/-- The same certificate with the common annihilator formed from the prescribed
+roots and multiplicities. -/
+theorem regularSource_blockDiagonal_mem_network_of_roots {a b d : ℕ} {t : Type*} [Fintype t] [DecidableEq t]
+    (roots : Fin d → ℂ) (multiplicity : Fin d → ℕ) (hdeg : ∑ j, multiplicity j = a)
+    (sz : t → ℕ) (exponent : t → Fin d → ℕ)
+    (hcap : ∀ i j, exponent i j ≤ multiplicity j)
+    (htotal : ∀ j, ∑ i, exponent i j = b * multiplicity j)
+    (T : ∀ i : t, Matrix (Fin (sz i)) (Fin (sz i)) ℂ)
+    (hchar : ∀ i, (T i).charpoly = regularSourceFactor roots (exponent i))
+    (han : ∀ i, Polynomial.aeval (T i) (regularSourceFactor roots (exponent i)) = 0) :
+    (∑ i, sz i = a*b) ∧ identityFirstPencil (blockDiagonal' T) ∈ network a b := by
+  apply regularSource_blockDiagonal_mem_network roots multiplicity
+    (regularSourceFactor roots multiplicity) (regularSourceFactor_monic _ _) _ rfl
+    sz exponent hcap htotal T hchar han
+  exact (regularSourceFactor_natDegree _ _).trans hdeg
+
+end RegularSourceCertificate
+
+end TriangleTensorNetwork
+
+end
+
+section
+
+namespace TriangleTensorNetwork
+
+section RootJordanSource
+
+open Matrix Polynomial
+
+variable {𝕜 : Type*} [Field 𝕜]
+
+/-- The eigenvalue of the second slice of the Jordan pencil with affine root x
+is -x. -/
+theorem rootJordanPencil_slice_one_charpoly (n : ℕ) (x : 𝕜) :
+    (rootJordanPencil n x 1).charpoly = (X - C (-x)) ^ n := by
+  rw [show rootJordanPencil n x 1 = chainMatrix (fun _ : Fin n => -x) by
+    simp [rootJordanPencil, identityFirstPencil]]
+  rw [chainMatrix_charpoly]
+  simp
+
+theorem rootJordanPencil_slice_one_aeval (n : ℕ) (x : 𝕜) :
+    Polynomial.aeval (rootJordanPencil n x 1) ((X - C (-x)) ^ n) = 0 := by
+  rw [← rootJordanPencil_slice_one_charpoly]
+  exact Matrix.aeval_self_charpoly _
+
+end RootJordanSource
+
+end TriangleTensorNetwork
+
+end
+
+section
+
+namespace TriangleTensorNetwork
+
+section JordanTransport
+
+open Matrix HefferonLinAlg
+
+variable {p q d : ℕ} {ι ο : Type} [Fintype ι] [Fintype ο]
+
+/-- Put the regular summand of a three-way split into Jordan coordinates by
+constant invertible row and column changes. The two singular summands retain
+their matrices, and the same binary divisor works in the new coordinates. -/
+theorem nested_three_way_chart_jordan {a b : ℕ}
+    (Aᵣ : Matrix (Fin p) (Fin p) ℂ) (Bᵣ : Matrix (Fin p) ι ℂ)
+    (Aₗ : Matrix (Fin q) (Fin q) ℂ) (Cₗ : Matrix ο (Fin q) ℂ) (D : Matrix (Fin d) (Fin d) ℂ)
+    (T : Pencil (Fin p ⊕ ((Fin q ⊕ Fin d) ⊕ ο)) ((Fin p ⊕ ι) ⊕ (Fin q ⊕ Fin d)) ℂ)
+    (hT0 : T 0 = fromBlocks (fromCols 1 0) 0 0 (fromRows 1 0))
+    (hT1 : T 1 = fromBlocks (fromCols Aᵣ Bᵣ) 0 0 (fromRows (fromBlocks Aₗ 0 0 D) (fromCols Cₗ 0)))
+    (W : BinaryPolynomial ℂ) (hDiv : PencilDivisor a b W T) :
+    ∃ (k : ℕ) (sz : Fin k → ℕ) (root : Fin k → ℂ),
+      (∀ j, 0 < sz j) ∧ (∑ j, sz j) = d ∧
+      (weyrNestedPencil sz root Aᵣ Bᵣ Aₗ Cₗ ∈ network a b ↔ T ∈ network a b) ∧
+      PencilDivisor a b W (weyrNestedPencil sz root Aᵣ Bᵣ Aₗ Cₗ) := by
+  classical
+  obtain ⟨k, sz, eig, hpos, e, V, hV, hconj⟩ := HefferonLinAlg.jordan_form_exists D
+  let root (j : Fin k) := -eig j
+  let J := blockDiagonal' (fun j => chainMatrix (fun _ : Fin (sz j) => -(root j)))
+  let U₀ : Matrix (jordanIndex sz) (Fin d) ℂ := V⁻¹.submatrix e.symm (Equiv.refl _)
+  let V₀ : Matrix (Fin d) (jordanIndex sz) ℂ := V.submatrix (Equiv.refl _) e.symm
+  have hUV : U₀ * V₀ = 1 := by
+    dsimp only [U₀, V₀]
+    rw [submatrix_mul_equiv, Matrix.nonsing_inv_mul _ hV, Matrix.submatrix_one_equiv]
+  have hVU : V₀ * U₀ = 1 := by
+    dsimp only [U₀, V₀]
+    rw [submatrix_mul_equiv, Matrix.mul_nonsing_inv _ hV, Matrix.submatrix_one_equiv]
+  have hUDV : U₀ * D * V₀ = J := by
+    change V⁻¹.submatrix e.symm (Equiv.refl _) * D.submatrix (Equiv.refl _) (Equiv.refl _) *
+      V.submatrix (Equiv.refl _) e.symm = J
+    rw [submatrix_mul_equiv, submatrix_mul_equiv, hconj]
+    have hJ : jordanMatrix sz eig = J := by
+      simp only [J, root, neg_neg]
+      rfl
+    rw [hJ]
+    ext i j : 1
+    simp [Matrix.reindex_apply, Matrix.submatrix]
+  let L₀ : Matrix (Fin q ⊕ jordanIndex sz) (Fin q ⊕ Fin d) ℂ := fromBlocks 1 0 0 U₀
+  let R₀ : Matrix (Fin q ⊕ Fin d) (Fin q ⊕ jordanIndex sz) ℂ := fromBlocks 1 0 0 V₀
+  let L : Matrix (Fin p ⊕ ((Fin q ⊕ jordanIndex sz) ⊕ ο))
+      (Fin p ⊕ ((Fin q ⊕ Fin d) ⊕ ο)) ℂ := fromBlocks 1 0 0 (fromBlocks L₀ 0 0 1)
+  let L' : Matrix (Fin p ⊕ ((Fin q ⊕ Fin d) ⊕ ο))
+      (Fin p ⊕ ((Fin q ⊕ jordanIndex sz) ⊕ ο)) ℂ := fromBlocks 1 0 0 (fromBlocks R₀ 0 0 1)
+  let R : Matrix ((Fin p ⊕ ι) ⊕ (Fin q ⊕ Fin d)) ((Fin p ⊕ ι) ⊕ (Fin q ⊕ jordanIndex sz)) ℂ :=
+    fromBlocks 1 0 0 R₀
+  let R' : Matrix ((Fin p ⊕ ι) ⊕ (Fin q ⊕ jordanIndex sz)) ((Fin p ⊕ ι) ⊕ (Fin q ⊕ Fin d)) ℂ :=
+    fromBlocks 1 0 0 L₀
+  have hL : L' * L = 1 := by
+    simp [L', L, L₀, R₀, fromBlocks_multiply, fromBlocks_one, hVU]
+  have hR : R * R' = 1 := by
+    simp [R, R', L₀, R₀, fromBlocks_multiply, fromBlocks_one, hVU]
+  have hJp : sandwich L R T = weyrNestedPencil sz root Aᵣ Bᵣ Aₗ Cₗ := by
+    funext s
+    by_cases hs : s = 0
+    · subst s
+      simp [sandwich, weyrNestedPencil, hT0, L, R, L₀, R₀, fromBlocks_multiply,
+        fromBlocks_mul_fromRows, fromBlocks_one, hUV]
+    · have hs1 : s = 1 := by omega
+      subst s
+      simp [sandwich, weyrNestedPencil, hT1, L, R, L₀, R₀, fromBlocks_multiply,
+        fromBlocks_mul_fromRows, fromCols_mul_fromBlocks, hUDV, J]
+  have hBack : sandwich L' R' (sandwich L R T) = T := by
+    funext s
+    change L' * (L * T s * R) * R' = _
+    calc
+      _ = (L' * L) * T s * (R * R') := by simp only [Matrix.mul_assoc]
+      _ = _ := by rw [hL, hR, Matrix.one_mul, Matrix.mul_one]
+  have hSize : ∑ j, sz j = d := by
+    simpa only [jordanIndex, Fintype.card_fin, Fintype.card_sigma] using (Fintype.card_congr e).symm
+  refine ⟨k, sz, root, hpos, hSize, ?_, ?_⟩
+  · rw [← hJp]
+    exact ⟨fun h => hBack ▸ sandwich_mem_network L' R' h, sandwich_mem_network L R⟩
+  · rw [← hJp]
+    exact sandwich_pencilDivisor L R hDiv
+
+/-- A singular square pencil carrying the simultaneous divisor test admits a
+three-way chart with positive defect, normalized affine divisor degree, and a
+regular summand already in Jordan form. -/
+theorem exists_singular_jordan_three_way_chart {a b n : ℕ}
+    (P : Pencil (Fin n) (Fin n) ℂ) (ha : 0 < a) (hP : HasBinaryDivisor a b P)
+    (hSing : (binaryPencil P).det = 0) :
+    ∃ (p q h k : ℕ) (sz : Fin k → ℕ) (root : Fin k → ℂ)
+      (Aᵣ : Matrix (Fin p) (Fin p) ℂ) (Bᵣ : Matrix (Fin p) (Fin h) ℂ)
+      (Aₗ : Matrix (Fin q) (Fin q) ℂ) (Cₗ : Matrix (Fin h) (Fin q) ℂ)
+      (W : BinaryPolynomial ℂ),
+      0 < h ∧ p + q + (∑ j, sz j) + h = n ∧ (∀ j, 0 < sz j) ∧
+      reachableStates Aᵣ.toLin' Bᵣ.toLin' = ⊤ ∧ reachableStates Aₗᵀ.toLin' Cₗᵀ.toLin' = ⊤ ∧
+      (weyrNestedPencil sz root Aᵣ Bᵣ Aₗ Cₗ ∈ network a b ↔ P ∈ network a b) ∧
+      PencilDivisor a b W (weyrNestedPencil sz root Aᵣ Bᵣ Aₗ Cₗ) ∧
+      W.IsHomogeneous a ∧ affineBinary W ≠ 0 ∧ (affineBinary W).natDegree = a := by
+  obtain ⟨p, q, d, h, Aᵣ, Aₗ, D, Bᵣ, Cₗ, T, W, hSize, hT0, hT1, hRe, hOb, hNet,
+    hDiv, hWh, hWne, hWd, hDefect⟩ := exists_witness_preserving_three_way_chart P ha hP
+  obtain ⟨k, sz, root, hPos, hJordanSize, hJordanNet, hJordanDiv⟩ :=
+    nested_three_way_chart_jordan Aᵣ Bᵣ Aₗ Cₗ D T hT0 hT1 W hDiv
+  exact ⟨p, q, h, k, sz, root, Aᵣ, Bᵣ, Aₗ, Cₗ, W, hDefect hSing,
+    hJordanSize.symm ▸ hSize, hPos, hRe, hOb, hJordanNet.trans hNet, hJordanDiv, hWh, hWne, hWd⟩
+
+end JordanTransport
+
+end TriangleTensorNetwork
+
+end
+
+section
+
+namespace TriangleTensorNetwork
+
+section NestedFromOrbit
+
+open Matrix
+
+variable {𝕜 : Type*} [Field 𝕜]
+
+private def nestedOrbitRows (p q j ο : Type) : p ⊕ ((q ⊕ j) ⊕ ο) ≃ (q ⊕ ο) ⊕ (p ⊕ j) where
+  toFun
+    | .inl x => .inr (.inl x)
+    | .inr (.inl (.inl x)) => .inl (.inl x)
+    | .inr (.inl (.inr x)) => .inr (.inr x)
+    | .inr (.inr x) => .inl (.inr x)
+  invFun
+    | .inr (.inl x) => .inl x
+    | .inl (.inl x) => .inr (.inl (.inl x))
+    | .inr (.inr x) => .inr (.inl (.inr x))
+    | .inl (.inr x) => .inr (.inr x)
+  left_inv := by rintro (x | ((x | x) | x)) <;> rfl
+  right_inv := by rintro ((x | x) | (x | x)) <;> rfl
+
+private def nestedOrbitCols (p q j ι : Type) : (p ⊕ ι) ⊕ (q ⊕ j) ≃ q ⊕ ((p ⊕ ι) ⊕ j) where
+  toFun
+    | .inl x => .inr (.inl x)
+    | .inr (.inl x) => .inl x
+    | .inr (.inr x) => .inr (.inr x)
+  invFun
+    | .inr (.inl x) => .inl x
+    | .inl x => .inr (.inl x)
+    | .inr (.inr x) => .inr (.inr x)
+  left_inv := by rintro (x | (x | x)) <;> rfl
+  right_inv := by rintro (x | (x | x)) <;> rfl
+
+private theorem shiftedChainFamily_first {d : ℕ} (sz : Fin d → ℕ) (root : Fin d → 𝕜) :
+    shiftedChainFamily sz (fun i => -root i) 0 = 1 := by
+  unfold shiftedChainFamily
+  rw [familyBlockPencil_square]
+  simp only [shiftedNilpotentChain, shearPencil, nilpotentChain]
+  exact Matrix.blockDiagonal'_one
+
+private theorem shiftedChainFamily_second {d : ℕ} (sz : Fin d → ℕ) (root : Fin d → 𝕜) :
+    shiftedChainFamily sz (fun i => -root i) 1 =
+      blockDiagonal' (fun j => chainMatrix (fun _ : Fin (sz j) => -root j)) := by
+  unfold shiftedChainFamily
+  rw [familyBlockPencil_square]
+  apply congrArg Matrix.blockDiagonal'
+  funext j
+  ext i k : 1
+  by_cases hi : i = k
+  · subst k
+    simp [shiftedNilpotentChain, shearPencil, nilpotentChain, chainShift, chainMatrix]
+  · simp [shiftedNilpotentChain, shearPencil, nilpotentChain, chainShift, chainMatrix, hi]
+
+/-- The nested Jordan chart is the orbit construction's direct sum after a
+constant reordering of its row and column coordinates. -/
+theorem nestedPencil_mem_network_of_directSum {a b p q d : ℕ} {ι ο : Type}
+    [Fintype ι] [Fintype ο] (sz : Fin d → ℕ) (root : Fin d → 𝕜)
+    (Aᵣ : Matrix (Fin p) (Fin p) 𝕜) (Bᵣ : Matrix (Fin p) ι 𝕜)
+    (Aₗ : Matrix (Fin q) (Fin q) 𝕜) (Cₗ : Matrix ο (Fin q) 𝕜)
+    (h : directSumPencil (leftReachablePencil Aₗ Cₗ)
+      (directSumPencil (rightReachablePencil Aᵣ Bᵣ) (shiftedChainFamily sz (fun i => -root i))) ∈ network a b) :
+    weyrNestedPencil sz root Aᵣ Bᵣ Aₗ Cₗ ∈ network a b := by
+  let J := Σ i, Fin (sz i)
+  let e := nestedOrbitRows (Fin p) (Fin q) J ο
+  let f := nestedOrbitCols (Fin p) (Fin q) J ι
+  let S := directSumPencil (leftReachablePencil Aₗ Cₗ)
+    (directSumPencil (rightReachablePencil Aᵣ Bᵣ) (shiftedChainFamily sz (fun i => -root i)))
+  have he : (fun s => (S s).submatrix e f) = weyrNestedPencil sz root Aᵣ Bᵣ Aₗ Cₗ := by
+    funext s
+    by_cases hs : s = 0
+    · subst s
+      ext (i | ((i | i) | i)) ((j | j) | (j | j)) : 1 <;>
+        simp [S, e, f, nestedOrbitRows, nestedOrbitCols, Matrix.submatrix_apply, Matrix.one_apply,
+          directSumPencil, leftReachablePencil, rightReachablePencil, weyrNestedPencil, shiftedChainFamily_first]
+    · have hs1 : s = 1 := by omega
+      subst s
+      ext (i | ((i | i) | i)) ((j | j) | (j | j)) : 1 <;>
+        simp [S, e, f, nestedOrbitRows, nestedOrbitCols, Matrix.submatrix_apply, directSumPencil,
+          leftReachablePencil, rightReachablePencil, weyrNestedPencil, shiftedChainFamily_second]
+  rw [← he]
+  exact submatrix_mem_network e f h
+
+end NestedFromOrbit
+
+end TriangleTensorNetwork
+
+end
+
+section
+
+namespace TriangleTensorNetwork
+
+open Matrix
+
+private theorem shiftedNilpotentChain_eq_rootJordanPencil (n : ℕ) (z : ℂ) :
+    shiftedNilpotentChain (-z) n = rootJordanPencil n z := by
+  funext s
+  by_cases hs : s = 0
+  · simp [shiftedNilpotentChain, shearPencil, nilpotentChain, rootJordanPencil, identityFirstPencil, hs]
+  · ext i j : 1
+    simp only [shiftedNilpotentChain, shearPencil, nilpotentChain, rootJordanPencil,
+      identityFirstPencil, if_neg hs, Matrix.add_apply, Matrix.smul_apply, smul_eq_mul,
+      chainMatrix, chainShift, Matrix.of_apply]
+    by_cases he : i = j
+    · subst j
+      simp
+    · simp [he]
+
+private theorem familyBlockPencil_identity {I : Type*} [DecidableEq I] {ι : I → Type*}
+    [∀ i, DecidableEq (ι i)] (A : ∀ t, Matrix (ι t) (ι t) ℂ) :
+    familyBlockPencil (fun t => identityFirstPencil (A t)) = identityFirstPencil (blockDiagonal' A) := by
+  rw [familyBlockPencil_square]
+  funext s
+  by_cases hs : s = 0 <;> simp [identityFirstPencil, hs]
+  exact Matrix.blockDiagonal'_one
+
+private theorem reindexedOrbitClosure_assoc {i j k l m n : Type*}
+    [Fintype i] [Fintype j] [Fintype k] [Fintype l] [Fintype m] [Fintype n]
+    [DecidableEq i] [DecidableEq j] [DecidableEq k] [DecidableEq l] [DecidableEq m] [DecidableEq n]
+    (P : Pencil i j ℂ) (Q : Pencil k l ℂ) (S : Pencil m n ℂ) :
+    ReindexedOrbitClosure (directSumPencil P (directSumPencil Q S)) (directSumPencil (directSumPencil P Q) S) := by
+  have H := reindexedOrbitClosure_unreindex (Equiv.sumAssoc i k m) (Equiv.sumAssoc j l n)
+    (directSumPencil P (directSumPencil Q S))
+  have hE : reindexPencil (Equiv.sumAssoc i k m) (Equiv.sumAssoc j l n)
+      (directSumPencil P (directSumPencil Q S)) = directSumPencil (directSumPencil P Q) S := by
+    funext s
+    ext a b : 1
+    rcases a with (a|a)|a <;> rcases b with (b|b)|b <;> rfl
+  rwa [hE] at H
+
+private noncomputable def matchSpectralRoot {n d : ℕ} (roots : Fin d → ℂ) (z : Fin n → ℂ) (i : Fin n) : Option (Fin d) := by
+  classical
+  exact if h : ∃ p, roots p = z i then some (Classical.choose h) else none
+
+private theorem matchSpectralRoot_eq_some {n d : ℕ} (roots : Fin d → ℂ) (hroot : Function.Injective roots)
+    (z : Fin n → ℂ) (i : Fin n) (p : Fin d) : matchSpectralRoot roots z i = some p ↔ roots p = z i := by
+  classical
+  unfold matchSpectralRoot
+  split_ifs with h
+  · simp only [Option.some.injEq]
+    exact ⟨fun e => e ▸ Classical.choose_spec h, fun e => hroot ((Classical.choose_spec h).trans e.symm)⟩
+  · simp only [false_iff]
+    exact fun e => h ⟨p,e⟩
+
+set_option maxHeartbeats 12000000 in
+/-- A left block, right block, and regular Jordan family belong to the prescribed
+network when the root multiplicity inequalities hold. -/
+theorem singular_split_mem_network_of_weyr {a b p q n h d : ℕ} (hh : 0 < h)
+    (R : Pencil (Fin p) (Fin p ⊕ Fin h) ℂ) (L : Pencil (Fin q ⊕ Fin h) (Fin q) ℂ)
+    (len : Fin n → ℕ) (z : Fin n → ℂ) (roots : Fin d → ℂ) (hinj : Function.Injective roots) (k : Fin d → ℕ)
+    (hks : ∑ j, k j = a) (hsize : p+q+(∑ i, len i)+h = a*b)
+    (hw : ∀ j, k j * (b-h) ≤ ∑ i, if roots j = z i then min (len i) (k j) else 0) :
+    directSumPencil L (directSumPencil R (shiftedChainFamily len fun i => -z i)) ∈ network a b := by
+  classical
+  obtain ⟨h, rfl⟩ := Nat.exists_eq_succ_of_ne_zero (Nat.ne_of_gt hh)
+  let root := matchSpectralRoot roots z
+  have hroot (i : Fin n) (j : Fin d) : root i = some j ↔ roots j = z i := matchSpectralRoot_eq_some roots hinj z i j
+  obtain ⟨trim, deficit, htl, htk, htn, hcount, hdcap⟩ :=
+    exists_jordan_trim k len root (by simpa only [hroot] using hw)
+  let cut (i : Fin n) := len i - trim i
+  let E := ∑ i, cut i
+  have hcut (i : Fin n) : cut i ≤ len i := Nat.sub_le _ _
+  have hlen (i : Fin n) : len i-cut i = trim i := by dsimp [cut]; have := htl i; omega
+  have hE : E + (∑ i, trim i) = ∑ i, len i := by
+    rw [← Finset.sum_add_distrib]
+    exact Finset.sum_congr rfl fun i _ => Nat.sub_add_cancel (htl i)
+  have hsumtrim : (∑ j, ∑ i, if root i = some j then trim i else 0) = ∑ i, trim i := by
+    rw [Finset.sum_comm]
+    apply Finset.sum_congr rfl
+    intro i _
+    cases hri : root i with
+    | none => simp [hri, htn i hri]
+    | some j => simp [hri]
+  have hsumdef : (∑ j, deficit j) = q+(p+E)+(h+1) := by
+    have H : (∑ j, ((∑ i, if root i = some j then trim i else 0) + deficit j)) = ∑ j, b*k j :=
+      Finset.sum_congr rfl fun j _ => hcount j
+    rw [Finset.sum_add_distrib, hsumtrim, ← Finset.mul_sum, hks, Nat.mul_comm b] at H
+    omega
+  obtain ⟨X,hXtot,hXcap,hXrow⟩ := exists_balanced_cyclic_allocation hh deficit k hdcap
+  obtain ⟨u,v,hu,hv,hubal,hvbal,hpair⟩ := exists_paired_balanced_lengths hh q (p+E)
+  obtain ⟨_,w,_,hwsize,_,hwbal,_⟩ := exists_paired_balanced_lengths hh 0 p
+  let eig (j : Fin d) := -roots j
+  let f (t : Fin (h+1)) := regularSourceFactor eig (X t)
+  have hf (t : Fin (h+1)) : (f t).Monic := regularSourceFactor_monic _ _
+  have hfd (t : Fin (h+1)) : (f t).natDegree = u t+v t+1 := by
+    rw [regularSourceFactor_natDegree, hXrow, hsumdef, hpair]
+  let actualLen : Fin (h+1) ⊕ Fin n → ℕ := Sum.elim (fun t => (f t).natDegree) trim
+  let expo : (Fin (h+1) ⊕ Fin n) → Fin d → ℕ := Sum.elim X (fun i j => if root i = some j then trim i else 0)
+  let A : (t : Fin (h+1) ⊕ Fin n) → Matrix (Fin (actualLen t)) (Fin (actualLen t)) ℂ
+    | .inl t => monicCompanion (f t) (hf t)
+    | .inr i => chainMatrix fun _ => -z i
+  have hcap (t : Fin (h+1) ⊕ Fin n) (j : Fin d) : expo t j ≤ k j := by
+    rcases t with t|i
+    · exact hXcap t j
+    · change (if root i = some j then trim i else 0) ≤ k j
+      split_ifs with H
+      · exact htk i j H
+      · omega
+  have ht (j : Fin d) : ∑ t, expo t j = b*k j := by
+    rw [Fintype.sum_sum_type]
+    change (∑ t, X t j) + (∑ i, if root i = some j then trim i else 0) = _
+    rw [hXtot, add_comm, hcount]
+  have hc (t : Fin (h+1) ⊕ Fin n) : (A t).charpoly = regularSourceFactor eig (expo t) := by
+    rcases t with t|i
+    · exact monicCompanion_charpoly (f t) (hf t)
+    · change (chainMatrix fun _ : Fin (trim i) => -z i).charpoly =
+        regularSourceFactor eig (fun j => if root i = some j then trim i else 0)
+      rw [chainMatrix_charpoly]
+      classical
+      cases hri : root i with
+      | none => simp [hri, htn i hri, regularSourceFactor]
+      | some j =>
+        have hr := (hroot i j).mp hri
+        simp [regularSourceFactor, hri, ← hr, eig, Finset.prod_ite_eq]
+  have ha (t : Fin (h+1) ⊕ Fin n) : Polynomial.aeval (A t) (regularSourceFactor eig (expo t)) = 0 := by
+    rw [← hc]
+    exact Matrix.aeval_self_charpoly _
+  have hsource := (regularSource_blockDiagonal_mem_network_of_roots eig k hks actualLen expo hcap ht A hc ha).2
+  have hsource' : familyBlockPencil (fun t => identityFirstPencil (A t)) ∈ network a b := by
+    simpa only [familyBlockPencil_identity] using hsource
+  let J := shiftedChainFamily len (fun i => -z i)
+  let Jt := shiftedChainFamily trim (fun i => -z i)
+  let moveTo (size : Fin n → ℕ) := ReindexedOrbitClosure (directSumPencil (controlRightChain (w 0)) J)
+    (directSumPencil (controlRightChain (w 0+E)) (shiftedChainFamily size fun i => -z i))
+  have hmove : moveTo (fun i => len i-cut i) := shiftedFamily_trim_orbit_closure (w 0) len cut (fun i => -z i) hcut
+  have hm : (fun i => len i-cut i) = trim := funext hlen
+  have hmove' : moveTo trim := hm ▸ hmove
+  have hright : ReindexedOrbitClosure (directSumPencil R J) (directSumPencil (sumControlRightChains v) Jt) :=
+    right_pencil_and_regular_erosion R J Jt w v hwbal hvbal hwsize hv hmove'
+  have hleft := balancedLeftChains_dominate u hubal L (by simp [hu]) (by simp [hu])
+  have hboth := reindexedOrbitClosure_directSum_both hleft hright
+  have hunassoc := reindexedOrbitClosure_assoc (transposePencil (sumControlRightChains u)) (sumControlRightChains v) Jt
+  have hpairing := reindexedOrbitClosure_directSum Jt (pairedChains_mem_companionFamily_orbit u v f hf hfd)
+  have hsplit := reindexedOrbitClosure_reindex (Equiv.sumSigmaDistrib (fun t => Fin (actualLen t))).symm
+    (Equiv.sumSigmaDistrib (fun t => Fin (actualLen t))).symm (familyBlockPencil fun t => identityFirstPencil (A t))
+  rw [reindex_familyBlockPencil_sumIndex] at hsplit
+  have hj : Jt = familyBlockPencil (fun t : Fin n => identityFirstPencil (A (.inr t))) := by
+    unfold Jt shiftedChainFamily
+    congr 1
+    funext i
+    exact shiftedNilpotentChain_eq_rootJordanPencil (trim i) (z i)
+  rw [← hj] at hsplit
+  exact reindexedOrbitClosure_mem_network (reindexedOrbitClosure_trans hboth
+    (reindexedOrbitClosure_trans hunassoc (reindexedOrbitClosure_trans hpairing hsplit))) hsource'
+
+end TriangleTensorNetwork
+
+end
+
+section
+
+namespace TriangleTensorNetwork
+
+open Matrix
+
+/-- The stated simultaneous divisor criterion suffices on singular critical pencils. -/
+theorem critical_singular_divisor_mem_network {a b : ℕ} (ha : 0 < a) (hb : 0 < b)
+    (P : Pencil (Fin (a*b)) (Fin (a*b)) ℂ) (hsing : (binaryPencil P).det = 0)
+    (hdiv : HasBinaryDivisor a b P) : P ∈ network a b := by
+  classical
+  obtain ⟨p, q, h, n, len, z, Aᵣ, Bᵣ, Aₗ, Cₗ, W, hh, hsize, hlen, hR, hL,
+    hnet, hD, _, hWne, hWdeg⟩ := exists_singular_jordan_three_way_chart P ha hdiv hsing
+  obtain ⟨F, d, roots, k, _, _, _, hinj, _, hsum, hpow⟩ := exists_monic_root_factor_fin (affineBinary W) hWne
+  have hsize' : p+q+(∑ i, len i) = a*b-h := by omega
+  have hb' : b ≤ a*b := by simpa using Nat.mul_le_mul_right b (Nat.succ_le_of_lt ha)
+  have hw (i : Fin d) : k i * (b-h) ≤ ∑ j, if roots i = z j then min (len j) (k i) else 0 :=
+    weyr_bound_of_reachable_nested_split len z hlen Aᵣ Bᵣ Aₗ Cₗ hR hL hb' (by omega) hsize' W hD
+      (roots i) (hpow i).2
+  have hsource := singular_split_mem_network_of_weyr hh (rightReachablePencil Aᵣ Bᵣ)
+    (leftReachablePencil Aₗ Cₗ) len z roots hinj k (hsum.trans hWdeg) hsize hw
+  exact hnet.mp (nestedPencil_mem_network_of_directSum len z Aᵣ Bᵣ Aₗ Cₗ hsource)
+
+/-- The exact divisor criterion, including all singular and regular critical pencils. -/
+theorem critical_network_iff_binary_divisor {a b : ℕ} (ha : 0 < a) (hb : 0 < b)
+    (P : Pencil (Fin (a*b)) (Fin (a*b)) ℂ) : P ∈ network a b ↔ HasBinaryDivisor a b P := by
+  constructor
+  · exact network_hasBinaryDivisor ha
+  · intro h
+    by_cases hsing : (binaryPencil P).det = 0
+    · exact critical_singular_divisor_mem_network ha hb P hsing h
+    · exact critical_regular_divisor_mem_network ha hb P hsing h
+
+section FullCriterion
+
+variable {u v : Type*} [Fintype u] [Fintype v]
+
+/-- The divisor condition and the two flattening ranks characterize the complex
+triangle tensor network with both outer bonds equal and a two-dimensional slice. -/
+theorem network_iff_flattening_ranks_and_binary_divisor {a b : ℕ} (ha : 0 < a) (hb : 0 < b)
+    (P : Pencil u v ℂ) : P ∈ network a b ↔
+      (horizontal P).rank ≤ a*b ∧ (vertical P).rank ≤ a*b ∧ HasBinaryDivisor a b P :=
+  network_iff_of_critical_iff (critical_network_iff_binary_divisor ha hb) P
+
+/-- The flattening minors and the explicit degree-cutoff Macaulay minors define
+the network set-theoretically in all positive block sizes. -/
+theorem network_iff_exact_equations {a b : ℕ} (ha : 0 < a) (hb : 0 < b)
+    (P : Pencil u v ℂ) : P ∈ network a b ↔
+      (∀ (r : Fin (a*b + 1) → u) (c : Fin (a*b + 1) → Fin 2 × v),
+        MvPolynomial.eval (coordinates P) (horizontalEquation r c) = 0) ∧
+      (∀ (r : Fin (a*b + 1) → Fin 2 × u) (c : Fin (a*b + 1) → v),
+        MvPolynomial.eval (coordinates P) (verticalEquation r c) = 0) ∧
+      (∀ r c, MvPolynomial.eval (coordinates P)
+        (macaulayEquation (divisorEquationDegree a b) (divisorEliminationDegree a b) (divisorEquation a b) r c) = 0) := by
+  constructor
+  · exact network_satisfies_exact_equations ha hb
+  · rintro ⟨hh, hv, hm⟩
+    apply (network_iff_flattening_ranks_and_binary_divisor ha hb P).mpr
+    exact ⟨(rank_le_iff_all_minors_eq_zero _ _).mpr (fun r c => (eval_horizontalEquation r c P).symm.trans (hh r c)),
+      (rank_le_iff_all_minors_eq_zero _ _).mpr (fun r c => (eval_verticalEquation r c P).symm.trans (hv r c)),
+      (hasBinaryDivisor_iff_exact_macaulay_equations ha hb P).mpr hm⟩
+
+end FullCriterion
+
+end TriangleTensorNetwork
+
+end
