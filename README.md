@@ -2,6 +2,11 @@ Lean proofs obtained and formalized with use of AI models, namely some combinati
 I've tried to assert the novelty of these proofs: all are pending comprehensive human validation and formal writeups.
 Each Lean file imports only Mathlib.
 
+<!-- rank-two-completion-fallout:start -->
+**Fallout of integer rank-two completion.** Sharp lattice-area, skew and anchored PSD complexity thresholds, integer factoring through a local-solvable four-by-three mask, exact chromatic rank profiles, and constant gaps for quantized training. Eleven written proofs with exact replays and Lean-audited arithmetic components. [Proofs and scope](RankTwoCompletionFallout/README.md)
+<!-- rank-two-completion-fallout:end -->
+
+
 <!-- manin-ai-frontiers:start -->
 **Exact frontiers in integer completion, attention, convolution and steering.** Rank-two integer entry completion is NP-complete, so rank three is the first undecidable budget. Scalar softmax attention has a sharp finite-token rank law, with an exact leading constant for zero-logit causal masks. The eight-output binary three-tap tile takes exactly 15 products. Finite chained steering admits sharp parallel horizons and sequential ball-volume bounds. Written proofs, exact replays and Lean-audited arithmetic. [Proofs and scope](ManinAIFrontiers/README.md)
 <!-- manin-ai-frontiers:end -->
