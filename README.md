@@ -2897,3 +2897,8 @@ All four Lean files were checked with Lean 4.33.0 and Mathlib, including indepen
 <!-- rational-pencil-orientation:start -->
 - **[Polynomial radicals and coupled determinant readouts](RationalPencilOrientation/README.md)**. Ordinary TI reductions using two cyclic calibrations, long field blocks with short anchors, and the overlap of two algebra relations. Written proofs. The unrestricted ternary question remains open.
 <!-- rational-pencil-orientation:end -->
+
+
+<!-- cyclic-congruence-orientation:start -->
+- **[Quadratic slices and exact determinant characters](CyclicCongruenceOrientation/README.md)**. Hand proofs of ordinary TI reductions over F₃ using quadratic slices, ordered congruence, matrix multiplication slice algebras, intrinsic quotient factors, square-zero actions, and intersections of relations. The unrestricted reduction remains open.
+<!-- cyclic-congruence-orientation:end -->
