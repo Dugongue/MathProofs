@@ -34,6 +34,10 @@ Each Lean file imports only Mathlib.
 ----------------------------------
 INFORMAL PROOFS (not formalized yet)
 
+<!-- finite-tensor-orbits-and-graph-families:start -->
+- [Exact finite-field tensor orbits and graph recognition](FiniteTensorOrbitsAndGraphFamilies/README.md) - geometric exact orbit decisions and transporter charts, directional membership, full-group modular separating circuits and additional symmetry-characterized graph families. Written proofs with a Lean-checked weighted-rank identity.
+<!-- finite-tensor-orbits-and-graph-families:end -->
+
 <!-- grochow-directional-and-graph-closures:start -->
 - [Geometric orbit algorithms and graph recognition](GrochowDirectionalAndGraphClosures/README.md) - uniform finite-field fixed-slice orbit closure, complex directional membership and separating invariants, and raw recognition for two symmetry-characterized graph families. Written proofs with Lean-checked supporting identities.
 <!-- grochow-directional-and-graph-closures:end -->
