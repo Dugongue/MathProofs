@@ -2,6 +2,11 @@ Lean proofs obtained and formalized with use of AI models, namely some combinati
 I've tried to assert the novelty of these proofs: all are pending comprehensive human validation and formal writeups.
 Each Lean file imports only Mathlib.
 
+<!-- evolution-algebra-conjecture-8-lean:start -->
+- **[Perfect evolution algebra counts over finite fields](HigherOrderMeasurementsAndAlgebra/PerfectEvolutionAlgebrasPORC.lean)** — Single-file Lean proof of Conjecture 8 for every dimension and every finite field. For each dimension, the number of isomorphism classes is polynomial in the field size on each residue class. Checked with Lean 4.33.0 and independently replayed by the kernel.
+<!-- evolution-algebra-conjecture-8-lean:end -->
+
+
 <!-- dinov-problem-4-8-lean:start -->
 - **[Spectral characterization of symplectic and antisymplectic maps](SymplecticSpectrumPreservers/DinovProblem48.lean)** — Single-file Lean formalization of Dinov Problem 4.8 using Mathlib, including the positive symplectic eigenvalues and the scaled characterization.
 <!-- dinov-problem-4-8-lean:end -->
