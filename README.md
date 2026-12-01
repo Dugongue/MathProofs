@@ -2840,3 +2840,8 @@ All four Lean files were checked with Lean 4.33.0 and Mathlib, including indepen
 <!-- coupled-tensor-determinants:start -->
 - **[Coupled determinant classes for tensor isomorphism](CoupledTensorDeterminants/README.md)**. Exact orbit splitting for rectangular multiplication, a field-independent determinant correction, and a one-query reduction for a split local algebra class. Written proofs and an independently audited Lean identity.
 <!-- coupled-tensor-determinants:end -->
+
+
+<!-- primary-tensor-comparisons:start -->
+- **[Prime-power comparisons for special-linear tensor isomorphism](PrimaryTensorComparisons/README.md)**. All-input localization over each fixed finite field, with seven comparisons over the ternary field, an explicit cubic construction, and a sufficient ordinary-TI test for multiplication algebras. The unrestricted equality remains open.
+<!-- primary-tensor-comparisons:end -->

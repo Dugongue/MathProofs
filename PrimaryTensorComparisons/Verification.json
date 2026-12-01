@@ -1,0 +1,16 @@
+{
+  "source": "BinaryProbe.lean",
+  "sha256": "821fc3cf9ef4b856a49024a4b92d1ee70c35b9a3d59fb86378ec894a8aabbeac",
+  "lean": "4.33.0",
+  "theorems": [
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "theorem": "rectangular_binary_kernel"
+    }
+  ],
+  "scope": "Lean checks binary rectangular determinant images. Coset separation, cubic localization and the sufficient ordinary-TI test have written proofs. The unrestricted comparison remains open."
+}
