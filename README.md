@@ -34,6 +34,10 @@ Each Lean file imports only Mathlib.
 ----------------------------------
 INFORMAL PROOFS (not formalized yet)
 
+<!-- graph-and-group-symmetry-frontiers:start -->
+- [Graph and group symmetry frontiers](GraphAndGroupSymmetryFrontiers/README.md) - prime-square multiplicity rigidity, polynomial epimorphism counting with bounded derived center, and new WL and generation regimes. Written proofs and a Lean-checked equal-fiber identity.
+<!-- graph-and-group-symmetry-frontiers:end -->
+
 <!-- tensor-isomorphism-frontiers:start -->
 - [Tensor isomorphism and orbit-closure frontiers](TensorIsomorphismFrontiers/README.md) - a deterministic fixed-slice orbit-closure algorithm, real congruence certificates, and scoped dyadic and Frobenius reductions. Written proofs and a Lean-checked Gram identity.
 <!-- tensor-isomorphism-frontiers:end -->
