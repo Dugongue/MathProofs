@@ -2869,3 +2869,8 @@ All four Lean files were checked with Lean 4.33.0 and Mathlib, including indepen
 <!-- jordan-and-sparse-tensor-orientation:start -->
 - **[Jordan quotients and sparse kernels in signed tensor isomorphism](JordanAndSparseTensorOrientation/README.md)**. A one-instance ordinary TI reduction for cyclic pairings with small odd Jordan multiplicities and a graph-isomorphism reduction for sparse contraction kernels. Written proofs. The unrestricted ternary question remains open.
 <!-- jordan-and-sparse-tensor-orientation:end -->
+
+
+<!-- rational-pencil-orientation:start -->
+- **[Polynomial radicals and coupled determinant readouts](RationalPencilOrientation/README.md)**. Ordinary TI reductions using two cyclic calibrations, long field blocks with short anchors, and the overlap of two algebra relations. Written proofs. The unrestricted ternary question remains open.
+<!-- rational-pencil-orientation:end -->
