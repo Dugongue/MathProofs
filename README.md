@@ -29,6 +29,10 @@ Each Lean file imports only Mathlib.
 ----------------------------------
 INFORMAL PROOFS (not formalized yet)
 
+<!-- tensor-path-product-signs:start -->
+- [Tensor signs from radical products](TensorPathProductSigns/README.md) - exact polynomial sign algorithms for raw tensors with flag-shaped relations and a ternary multiplication class and a short quiver construction for arbitrary sign characters. Partial result with a written proof and a Lean-checked descent lemma.
+<!-- tensor-path-product-signs:end -->
+
 <!-- matching-evaluation-rank-loci:start -->
 - [Determinant signs with an unknown label map](MatchingEvaluationAndRankLoci/README.md) â€” a Pfaffian measurement for the product of three signs, with polynomial algorithms for norm forms, low-rank label loci and recovered field subpencils.
 <!-- matching-evaluation-rank-loci:end -->
