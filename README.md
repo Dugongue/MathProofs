@@ -2855,3 +2855,8 @@ All four Lean files were checked with Lean 4.33.0 and Mathlib, including indepen
 <!-- cyclic-pairing-orientation:start -->
 - **[Reading tensor orientation from three coupled pairings](CyclicPairingOrientation/README.md)**. A deterministic one-instance reduction to ordinary TI on a recognizable large-mode family over the ternary field. Written proof checked by hand. The unrestricted question remains open.
 <!-- cyclic-pairing-orientation:end -->
+
+
+<!-- intrinsic-tensor-orientation:start -->
+- **[An intrinsic paired form for special-linear tensor isomorphism](IntrinsicTensorOrientation/README.md)**. A sign-preserving normal form for every ternary three-tensor and an exact signed algorithm for bounded Frobenius-orbit counts. Written proofs. The unrestricted reduction to ordinary TI remains open.
+<!-- intrinsic-tensor-orientation:end -->
