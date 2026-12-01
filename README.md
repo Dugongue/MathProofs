@@ -19,6 +19,10 @@ Each Lean file imports only Mathlib.
 ----------------------------------
 INFORMAL PROOFS (not formalized yet)
 
+<!-- matched-transport-rank-probes:start -->
+- [Matched rank probes for determinant-constrained tensor transport](MatchedTransportRankProbes/README.md) â€” a polynomial-size covariant probe family with exact rank separation and a fixed target multiplicity algebra.
+<!-- matched-transport-rank-probes:end -->
+
 <!-- neutral-transport-compression:start -->
 - [Two-sided compression of determinant-one transport](NeutralTransportCompression/README.md) — a full-profile algorithm for small neutral codimension, constructive rank tests on failed transvections, and an ordered-orbit dichotomy.
 <!-- neutral-transport-compression:end -->
