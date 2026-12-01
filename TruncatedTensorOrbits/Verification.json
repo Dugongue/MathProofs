@@ -1,0 +1,31 @@
+{
+  "lean": "4.33.0",
+  "scope": "Structural factorization and the degree-two determinant identity. The orbit classification and raw-input recognition have written proofs.",
+  "checked": {
+    "Factor.lean": {
+      "sha256": "b061897cc572d3717d938ba8f04597dda97166d012bbb639188f56f23044ed3f",
+      "theorems": [
+        {
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ],
+          "theorem": "multiplication_isotopy_iff"
+        }
+      ]
+    },
+    "DegreeTwo.lean": {
+      "sha256": "0544e875d756feae71fa2358d78e8b52514879a25eebbe4059082f9a47501c3a",
+      "theorems": [
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "theorem": "TruncatedOrientation.linear_and_quadratic_determinant"
+        }
+      ]
+    }
+  }
+}

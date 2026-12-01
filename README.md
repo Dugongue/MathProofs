@@ -2826,3 +2826,8 @@ All four Lean files were checked with Lean 4.33.0 and Mathlib, including indepen
 <!-- grochow-four-fronts:start -->
 - **[Twelve follow-up theorems on symmetry and equivalence](GrochowFourFronts/README.md)** — Geometric quiver orbit algorithms, Polynomial Calculus transfers over coefficient algebras, cycle-index and subgraph-census reconstruction, and sharp residual tensor stabilizer asymptotics. Written proofs with independently audited Lean identities.
 <!-- grochow-four-fronts:end -->
+
+
+<!-- truncated-tensor-orbits:start -->
+- **[Special-linear orbits of truncated polynomial multiplication](TruncatedTensorOrbits/README.md)**. Exact orbit counts and a polynomial-time decision test over finite fields. Written classification, with two independently audited Lean theorems and exhaustive small-field checks.
+<!-- truncated-tensor-orbits:end -->
