@@ -2,6 +2,11 @@ Lean proofs obtained and formalized with use of AI models, namely some combinati
 I've tried to assert the novelty of these proofs: all are pending comprehensive human validation and formal writeups.
 Each Lean file imports only Mathlib.
 
+<!-- simons-215-steepest-descent-lean-2026:start -->
+- **[Binary64 steepest-descent residual cycle](GrochowEightFourth/SimonsProblem215.lean)** — A single-file Lean formalization of the zero-initial-iterate example for Simons Workshop Problem 2.15, with attribution to an earlier related IEEE formalization.
+<!-- simons-215-steepest-descent-lean-2026:end -->
+
+
 <!-- cross-project-synthesis-2026:start -->
 - **[Eleven cross-project theorems](CrossProjectSynthesis/README.md)** — Written proofs linking tensor isomorphism, finite-group counting, quantum measurements, graph limits, routing, and algebraic proof complexity. Includes an independently Lean-checked finite-algebra lifting lemma.
 <!-- cross-project-synthesis-2026:end -->
