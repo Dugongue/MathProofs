@@ -34,6 +34,10 @@ Each Lean file imports only Mathlib.
 ----------------------------------
 INFORMAL PROOFS (not formalized yet)
 
+<!-- grochow-directional-and-graph-closures:start -->
+- [Geometric orbit algorithms and graph recognition](GrochowDirectionalAndGraphClosures/README.md) - uniform finite-field fixed-slice orbit closure, complex directional membership and separating invariants, and raw recognition for two symmetry-characterized graph families. Written proofs with Lean-checked supporting identities.
+<!-- grochow-directional-and-graph-closures:end -->
+
 <!-- fixed-slice-closure-crossovers:start -->
 - [Consequences of deterministic fixed-slice orbit-closure intersection](FixedSliceClosureCrossovers/README.md) - fixed finite characteristic, quiver quotients and degeneration transfers, transporter charts, and arithmetic specialization. Written proofs with Lean-checked refinement lemmas.
 <!-- fixed-slice-closure-crossovers:end -->
