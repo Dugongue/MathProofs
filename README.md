@@ -19,6 +19,10 @@ Each Lean file imports only Mathlib.
 ----------------------------------
 INFORMAL PROOFS (not formalized yet)
 
+<!-- worst-case-special-linear-tensor-iso:start -->
+- [Worst-case special-linear tensor isomorphism over finite fields](WorstCaseSpecialLinearTensorIso/README.md) â€” exact reductions on Koszul and centroid families, prime-degree descent, and sharp Ã©tale extension-profile results.
+<!-- worst-case-special-linear-tensor-iso:end -->
+
 <!-- average-special-linear-tensor-iso:start -->
 - [Average-case special-linear tensor isomorphism](AverageSpecialLinearTensorIso/README.md) â€” a one-query square-tensor result over large fields, a fixed-field square-root algorithm, and polynomial-time recovery for logarithmic third dimension.
 <!-- average-special-linear-tensor-iso:end -->
