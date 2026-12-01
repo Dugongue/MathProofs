@@ -19,6 +19,10 @@ Each Lean file imports only Mathlib.
 ----------------------------------
 INFORMAL PROOFS (not formalized yet)
 
+<!-- frobenius-pencil-flags:start -->
+- [Determinant-one tensor isomorphism from Frobenius orbits of pencil factors](FrobeniusPencilFlags/README.md) — a deterministic ordinary-TI reduction for square pencils with a bounded quotient dimension at each step of a rational filtration.
+<!-- frobenius-pencil-flags:end -->
+
 <!-- frobenius-transport-weights:start -->
 - [Frobenius weights of determinant-constrained transporters](FrobeniusTransportWeights/README.md) â€” a geometric cover, exact composition laws, single-extension descent, and an unbounded norm-versus-absolute orientation gap.
 <!-- frobenius-transport-weights:end -->
