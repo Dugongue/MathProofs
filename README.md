@@ -29,6 +29,10 @@ Each Lean file imports only Mathlib.
 ----------------------------------
 INFORMAL PROOFS (not formalized yet)
 
+<!-- classical-tensor-open-questions:start -->
+- [Classical tensor isomorphism and code equivalence](ClassicalTensorOpenQuestions/README.md) - rational real monomial code equivalence is GI-complete, finite unitary comparisons reduce across quadratic fields, and mixed or nonsymmetric forms admit explicit hardness and tractability conditions. Written proofs and a Lean-checked cycle identity.
+<!-- classical-tensor-open-questions:end -->
+
 <!-- tensor-path-product-signs:start -->
 - [Tensor signs from radical products](TensorPathProductSigns/README.md) - exact polynomial sign algorithms for raw tensors with flag-shaped relations and a ternary multiplication class and a short quiver construction for arbitrary sign characters. Partial result with a written proof and a Lean-checked descent lemma.
 <!-- tensor-path-product-signs:end -->
