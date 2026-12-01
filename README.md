@@ -34,6 +34,10 @@ Each Lean file imports only Mathlib.
 ----------------------------------
 INFORMAL PROOFS (not formalized yet)
 
+<!-- slice-map-agreement:start -->
+- [Slice map recovery from partial agreement](SliceMapAgreement/README.md) - ordinary decision queries recover the full transporter on typical square sources given a logarithmic-rank approximation of the slice map. Written proof and Lean-checked scale uniqueness.
+<!-- slice-map-agreement:end -->
+
 <!-- average-signed-tensor-stabilizers:start -->
 - [Determinant classes of random square tensors](AverageSignedTensorStabilizers/README.md) - one ordinary decision query and expected square-root enumeration on a density-one class of fixed-field cube sources, with polynomial-time marked-covector and normal-syndrome recovery. Written proofs and a Lean-checked second-moment lemma.
 <!-- average-signed-tensor-stabilizers:end -->
