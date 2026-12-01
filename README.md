@@ -19,6 +19,10 @@ Each Lean file imports only Mathlib.
 ----------------------------------
 INFORMAL PROOFS (not formalized yet)
 
+<!-- average-special-linear-tensor-iso:start -->
+- [Average-case special-linear tensor isomorphism](AverageSpecialLinearTensorIso/README.md) â€” a one-query square-tensor result over large fields, a fixed-field square-root algorithm, and polynomial-time recovery for logarithmic third dimension.
+<!-- average-special-linear-tensor-iso:end -->
+
 <!-- grochow-lattice-top-ten:start -->
 - [Four Grochow crossovers from lattice-proof methods](GrochowLatticeTopTen/README.md) â€” written proofs of almost-all symplectic tensor isomorphism, arithmetic tensor orbit tests, three-slice quiver orbit closures, and Polynomial Calculus bounds for matrix pencils.
 <!-- grochow-lattice-top-ten:end -->
