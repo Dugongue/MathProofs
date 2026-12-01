@@ -19,6 +19,10 @@ Each Lean file imports only Mathlib.
 ----------------------------------
 INFORMAL PROOFS (not formalized yet)
 
+<!-- neutral-transport-compression:start -->
+- [Two-sided compression of determinant-one transport](NeutralTransportCompression/README.md) — a full-profile algorithm for small neutral codimension, constructive rank tests on failed transvections, and an ordered-orbit dichotomy.
+<!-- neutral-transport-compression:end -->
+
 <!-- overlap-determinant-profiles:start -->
 - [Gluing determinant profiles across overlapping label spaces](OverlapDeterminantProfiles/README.md) — one ordinary TI comparison for small effective block dimensions, and an oracle-free algorithm at bounded boundary dimension.
 <!-- overlap-determinant-profiles:end -->
