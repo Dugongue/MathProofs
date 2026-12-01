@@ -19,6 +19,10 @@ Each Lean file imports only Mathlib.
 ----------------------------------
 INFORMAL PROOFS (not formalized yet)
 
+<!-- frobenius-transport-weights:start -->
+- [Frobenius weights of determinant-constrained transporters](FrobeniusTransportWeights/README.md) â€” a geometric cover, exact composition laws, single-extension descent, and an unbounded norm-versus-absolute orientation gap.
+<!-- frobenius-transport-weights:end -->
+
 <!-- worst-case-special-linear-tensor-iso:start -->
 - [Worst-case special-linear tensor isomorphism over finite fields](WorstCaseSpecialLinearTensorIso/README.md) â€” exact reductions on Koszul and centroid families, prime-degree descent, and sharp Ã©tale extension-profile results.
 <!-- worst-case-special-linear-tensor-iso:end -->
