@@ -2792,5 +2792,12 @@ Pending formalizations:
 
 
 <!-- unsolved-science-proof-targets-1-4:start -->
-- **[Four informal proofs for Unsolved Science](UnsolvedScienceProofTargets/)** — Set-theoretic equations for two-slice triangle tensor networks with equal adjacent bonds. A rank criterion for complex evolution-algebra idempotents and an abstract special-linear-group obstruction. A sharp GMRES iteration bound for a nonsymmetric upwind model.
+### Four Unsolved Science proof targets
+
+- Gesmundo Problem 19, two-slice triangle tensor networks. The [informal proof](UnsolvedScienceProofTargets/01-tensor-network.md) covers equal outer bonds. [Lean](UnsolvedScienceProofTargets/TensorNetworkEquations.lean) checks the full characterization for middle bond dimension one and general flattening obstructions. The higher-bond orbit-closure equivalence and effective Macaulay bound remain open in Lean.
+- Evolution algebras, Question 10 on nonzero idempotents. The [informal proof](UnsolvedScienceProofTargets/02-evolution-idempotents.md) gives an explicit finite rank test. [Lean](UnsolvedScienceProofTargets/EvolutionIdempotents.lean) checks the exact rank criterion with an input-dependent cutoff. The universal degree bound remains open in Lean.
+- Simons Workshop Problem 2.13 on GMRES. The [informal proof](UnsolvedScienceProofTargets/03-simons-gmres.md) constructs a nonsymmetric model with a sharp worst-case iteration count. [Lean](UnsolvedScienceProofTargets/SimonsGMRES.lean) checks that the number of clusters equals the exact worst-case step count for halving the residual. The PDE consistency, Jordan-block length and forward-error estimates remain open in Lean.
+- Evolution algebras, Question 31 on abstract automorphism groups. The [informal proof](UnsolvedScienceProofTargets/04-evolution-automorphism-groups.md) excludes the full special linear group in every rank at least two. [Lean](UnsolvedScienceProofTargets/EvolutionAutomorphismGroups.lean) checks the full exclusion by a direct group-theoretic proof.
+
+All four Lean files were checked with Lean 4.33.0 and Mathlib, including independent kernel replay and axiom audits.
 <!-- unsolved-science-proof-targets-1-4:end -->
