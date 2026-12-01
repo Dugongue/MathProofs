@@ -19,6 +19,10 @@ Each Lean file imports only Mathlib.
 ----------------------------------
 INFORMAL PROOFS (not formalized yet)
 
+<!-- radical-transport-signs:start -->
+- [Determinant signs from the ordered radical](RadicalTransportSigns/README.md) â€” two computable vertex signs and an exact one-query ternary reduction on a recognizable class.
+<!-- radical-transport-signs:end -->
+
 <!-- matched-transport-rank-probes:start -->
 - [Matched rank probes for determinant-constrained tensor transport](MatchedTransportRankProbes/README.md) â€” a polynomial-size covariant probe family with exact rank separation and a fixed target multiplicity algebra.
 <!-- matched-transport-rank-probes:end -->
