@@ -1,0 +1,16 @@
+{
+  "status": "VERIFIED",
+  "lean": "4.33.0",
+  "source": "Core.lean",
+  "sha256": "8d96acce9a7530bcb7eabe7a5ef32d398e870d3f11d232f200e85d3f7e99b5c1",
+  "theorems": [
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "theorem": "WordReconstruction.geometric_numerator"
+    }
+  ]
+}

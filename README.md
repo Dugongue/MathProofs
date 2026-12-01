@@ -39,6 +39,10 @@ Each Lean file imports only Mathlib.
 ----------------------------------
 INFORMAL PROOFS (not formalized yet)
 
+<!-- frontier-proof-transfers:start -->
+- **[Frontier proof transfers](FrontierProofTransfers/README.md)** — Written proofs on fixed-query word reconstruction, higher-order crystal packing, exact Voronoi distances, two-token reconfiguration, and stationary Markov inference. Includes an exact reconstruction check and a Lean audit of the geometric-sum identity.
+<!-- frontier-proof-transfers:end -->
+
 <!-- open-questions-across-fields:start -->
 - **[Open questions across four fields](OpenQuestionsAcrossFields/README.md)** — Written proofs on deletion-channel entropy, sorted projections, locally flat-foldable origami, and generalized monocular calibration. Includes exact finite checkers and a Lean audit of the binary compression step.
 <!-- open-questions-across-fields:end -->
