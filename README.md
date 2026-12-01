@@ -2,6 +2,11 @@ Lean proofs obtained and formalized with use of AI models, namely some combinati
 I've tried to assert the novelty of these proofs: all are pending comprehensive human validation and formal writeups.
 Each Lean file imports only Mathlib.
 
+<!-- dinov-problem-4-8-lean:start -->
+- **[Spectral characterization of symplectic and antisymplectic maps](SymplecticSpectrumPreservers/DinovProblem48.lean)** — Single-file Lean formalization of Dinov Problem 4.8 using Mathlib, including the positive symplectic eigenvalues and the scaled characterization.
+<!-- dinov-problem-4-8-lean:end -->
+
+
 <!-- simons-215-steepest-descent-lean-2026:start -->
 - **[Binary64 steepest-descent residual cycle](GrochowEightFourth/SimonsProblem215.lean)** — A single-file Lean formalization of the zero-initial-iterate example for Simons Workshop Problem 2.15, with attribution to an earlier related IEEE formalization.
 <!-- simons-215-steepest-descent-lean-2026:end -->
