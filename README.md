@@ -2864,3 +2864,8 @@ All four Lean files were checked with Lean 4.33.0 and Mathlib, including indepen
 <!-- intrinsic-tensor-orientation:start -->
 - **[An intrinsic paired form for special-linear tensor isomorphism](IntrinsicTensorOrientation/README.md)**. A sign-preserving normal form for every ternary three-tensor and an exact signed algorithm for bounded Frobenius-orbit counts. Written proofs. The unrestricted reduction to ordinary TI remains open.
 <!-- intrinsic-tensor-orientation:end -->
+
+
+<!-- jordan-and-sparse-tensor-orientation:start -->
+- **[Jordan quotients and sparse kernels in signed tensor isomorphism](JordanAndSparseTensorOrientation/README.md)**. A one-instance ordinary TI reduction for cyclic pairings with small odd Jordan multiplicities and a graph-isomorphism reduction for sparse contraction kernels. Written proofs. The unrestricted ternary question remains open.
+<!-- jordan-and-sparse-tensor-orientation:end -->
