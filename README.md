@@ -1664,6 +1664,10 @@ RESOLUTIONS VIA PRIOR WORK (not claimed as our discoveries)
 -------------------------------------------
 MISC PROOFS (RESULTS THAT SEEM SIGNIFICANT BUT DO NOT CLOSE AN EXPLICIT OPEN PROBLEM/CONJECTURE)
 
+<!-- portfolio-audit-extensions:start -->
+- **[Thirteen extensions of tensor and quiver isomorphism results](PortfolioAuditExtensions/README.md)** — Audit of ten earlier claims and written proofs on cyclic quiver quotients, determinant-one transport, sharp stabilizer and graph laws, and exact one-sided Polynomial Calculus degrees. Includes one Lean-checked auxiliary identity.
+<!-- portfolio-audit-extensions:end -->
+
 <!-- fixed-field-ordinary-four-ti:start -->
 - **Ordinary Four-Tensor Isomorphism at Fixed Field Size** ([informal proof](FixedFieldOrdinaryFourTI/PROOF.md), [exact checks](FixedFieldOrdinaryFourTI/check_examples.py)). Answers LLQTW arXiv v2 Problem 1.7 affirmatively. Deterministic polynomial-time recognition over each fixed finite field covers a fraction tending to $1-c(q)^3$ of uniform first inputs, with exact decisions against every second tensor. Handles singular kernel forms and repeated spectra, and gives an $O(n^{4/3})$-dimension objectwise ordinary 3TI reduction on recognized inputs. The all-invertible sector remains open.
 <!-- fixed-field-ordinary-four-ti:end -->
