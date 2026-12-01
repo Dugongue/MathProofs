@@ -2835,3 +2835,8 @@ All four Lean files were checked with Lean 4.33.0 and Mathlib, including indepen
 <!-- truncated-tensor-orbits:start -->
 - **[Special-linear orbits of truncated polynomial multiplication](TruncatedTensorOrbits/README.md)**. Exact orbit counts and a polynomial-time decision test over finite fields. Written classification, with two independently audited Lean theorems and exhaustive small-field checks.
 <!-- truncated-tensor-orbits:end -->
+
+
+<!-- coupled-tensor-determinants:start -->
+- **[Coupled determinant classes for tensor isomorphism](CoupledTensorDeterminants/README.md)**. Exact orbit splitting for rectangular multiplication, a field-independent determinant correction, and a one-query reduction for a split local algebra class. Written proofs and an independently audited Lean identity.
+<!-- coupled-tensor-determinants:end -->

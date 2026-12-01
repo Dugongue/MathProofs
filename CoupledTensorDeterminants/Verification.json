@@ -1,0 +1,15 @@
+{
+  "lean": "4.33.0",
+  "source": "RectangularCharacters.lean",
+  "sha256": "188cdb8e355d7d60c67f809d98daa3098cf4081b2198ef8a5ae931f8317db460",
+  "theorems": [
+    {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "theorem": "rectangular_pair_determinants_surjective"
+    }
+  ],
+  "scope": "Lean certifies the group right inverse. The stabilizer, orbit counts, and reduction have written proofs."
+}
