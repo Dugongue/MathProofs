@@ -2781,3 +2781,8 @@ Pending formalizations:
 <!-- bent-function-codes-and-designs:start -->
 [Bent-function codes and designs](BentFunctionCodesAndDesigns/README.md) — Written proofs on Ding–Munemasa–Tonchev codes, including a complete classification and count of the 2-transitive classes, a factorial lower bound for minimum-weight designs, vanishing-flat reconstruction for every output dimension, and two explicit answers to follow-on equivalence questions. Includes a Lean certificate for the five-variable permutation counterexample and cites the earlier Lean proof of Conjecture 17.
 <!-- bent-function-codes-and-designs:end -->
+
+
+<!-- unsolved-science-proof-targets-1-4:start -->
+- **[Four informal proofs for Unsolved Science](UnsolvedScienceProofTargets/)** — Set-theoretic equations for two-slice triangle tensor networks with equal adjacent bonds. A rank criterion for complex evolution-algebra idempotents and an abstract special-linear-group obstruction. A sharp GMRES iteration bound for a nonsymmetric upwind model.
+<!-- unsolved-science-proof-targets-1-4:end -->
