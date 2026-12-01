@@ -34,6 +34,10 @@ Each Lean file imports only Mathlib.
 ----------------------------------
 INFORMAL PROOFS (not formalized yet)
 
+<!-- tensor-isomorphism-frontiers:start -->
+- [Tensor isomorphism and orbit-closure frontiers](TensorIsomorphismFrontiers/README.md) - a deterministic fixed-slice orbit-closure algorithm, real congruence certificates, and scoped dyadic and Frobenius reductions. Written proofs and a Lean-checked Gram identity.
+<!-- tensor-isomorphism-frontiers:end -->
+
 <!-- classical-tensor-open-questions:start -->
 - [Classical tensor isomorphism and code equivalence](ClassicalTensorOpenQuestions/README.md) - rational real monomial code equivalence is GI-complete, finite unitary comparisons reduce across quadratic fields, and mixed or nonsymmetric forms admit explicit hardness and tractability conditions. Written proofs and a Lean-checked cycle identity.
 <!-- classical-tensor-open-questions:end -->
