@@ -19,6 +19,10 @@ Each Lean file imports only Mathlib.
 ----------------------------------
 INFORMAL PROOFS (not formalized yet)
 
+<!-- overlap-determinant-profiles:start -->
+- [Gluing determinant profiles across overlapping label spaces](OverlapDeterminantProfiles/README.md) — one ordinary TI comparison for small effective block dimensions, and an oracle-free algorithm at bounded boundary dimension.
+<!-- overlap-determinant-profiles:end -->
+
 <!-- frobenius-pencil-flags:start -->
 - [Determinant-one tensor isomorphism from Frobenius orbits of pencil factors](FrobeniusPencilFlags/README.md) — a deterministic ordinary-TI reduction for square pencils with a bounded quotient dimension at each step of a rational filtration.
 <!-- frobenius-pencil-flags:end -->
