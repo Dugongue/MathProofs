@@ -1,0 +1,16 @@
+{
+  "status": "VERIFIED",
+  "lean": "4.33.0",
+  "source": "Core.lean",
+  "sha256": "4134bb9edaa5554ca8d780f1cfc83a7f28152e2e6e88a2f43d23ee2214306554",
+  "theorems": [
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "theorem": "SampledIdentifiability.weighted_gap"
+    }
+  ]
+}

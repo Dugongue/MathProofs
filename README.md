@@ -49,6 +49,10 @@ Each Lean file imports only Mathlib.
 ----------------------------------
 INFORMAL PROOFS (not formalized yet)
 
+<!-- memory-invariant-transfers:start -->
+- **[Invariants from conditional responses](MemoryInvariantTransfers/README.md)** — Written proofs on prescribed-time ODE identifiability, sharp local inversion of entropic transport costs, admissible periods of three-move subtraction games, and quantum-walk mixing on paths. Includes an independently audited Lean lemma for the arithmetic gap.
+<!-- memory-invariant-transfers:end -->
+
 <!-- invariant-conjectures:start -->
 - **[Recovering hidden structure from multiple observations](InvariantConjectures/README.md)** — Written proofs on exact physical quantum Markov reconstruction, higher-dimensional symmetry-aware persistence, infinitely many coprime square-free decimations, and irregular optical phase retrieval. Includes an independently audited Lean lemma for the quantum reconstruction invariant.
 <!-- invariant-conjectures:end -->
