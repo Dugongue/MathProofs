@@ -44,6 +44,10 @@ Each Lean file imports only Mathlib.
 ----------------------------------
 INFORMAL PROOFS (not formalized yet)
 
+<!-- invariant-conjectures:start -->
+- **[Recovering hidden structure from multiple observations](InvariantConjectures/README.md)** — Written proofs on exact physical quantum Markov reconstruction, higher-dimensional symmetry-aware persistence, infinitely many coprime square-free decimations, and irregular optical phase retrieval. Includes an independently audited Lean lemma for the quantum reconstruction invariant.
+<!-- invariant-conjectures:end -->
+
 <!-- open-problem-transfers:start -->
 - **[Open-problem transfers](OpenProblemTransfers/README.md)** — Written proofs on identical-days temporal fair division, linear-time planar triangulation coloring, tropical trinomial testing, stellar inclination and surface recovery, and minimal line tensegrities. Includes an audited Lean lemma for the tropical testing set.
 <!-- open-problem-transfers:end -->

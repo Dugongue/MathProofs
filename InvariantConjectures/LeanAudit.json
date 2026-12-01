@@ -1,0 +1,16 @@
+{
+  "status": "VERIFIED",
+  "lean": "4.33.0",
+  "source": "Core.lean",
+  "sha256": "efb76589c9bf7add76ecbcb6511b5c1f015288f145ba26d5bddac0babf5af987",
+  "theorems": [
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "theorem": "QuantumMemory.common_slot_recovers_left_multiplication"
+    }
+  ]
+}
