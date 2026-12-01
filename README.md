@@ -2845,3 +2845,8 @@ All four Lean files were checked with Lean 4.33.0 and Mathlib, including indepen
 <!-- primary-tensor-comparisons:start -->
 - **[Prime-power comparisons for special-linear tensor isomorphism](PrimaryTensorComparisons/README.md)**. All-input localization over each fixed finite field, with seven comparisons over the ternary field, an explicit cubic construction, and a sufficient ordinary-TI test for multiplication algebras. The unrestricted equality remains open.
 <!-- primary-tensor-comparisons:end -->
+
+
+<!-- cyclic-pairing-orientation:start -->
+- **[Reading tensor orientation from three coupled pairings](CyclicPairingOrientation/README.md)**. A deterministic one-instance reduction to ordinary TI on a recognizable large-mode family over the ternary field. Written proof checked by hand. The unrestricted question remains open.
+<!-- cyclic-pairing-orientation:end -->
