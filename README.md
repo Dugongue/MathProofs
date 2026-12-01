@@ -34,6 +34,10 @@ Each Lean file imports only Mathlib.
 ----------------------------------
 INFORMAL PROOFS (not formalized yet)
 
+<!-- fixed-slice-special-linear-ti:start -->
+- [Exact fixed-slice special-linear tensor isomorphism](FixedSliceSpecialLinearTI/README.md) - deterministic polynomial bit-time exact orbit equality over the complex numbers for a fixed number of rectangular slices, including singular and nonclosed orbits. Written proof and two Lean-checked arithmetic lemmas.
+<!-- fixed-slice-special-linear-ti:end -->
+
 <!-- graph-and-group-symmetry-frontiers:start -->
 - [Graph and group symmetry frontiers](GraphAndGroupSymmetryFrontiers/README.md) - prime-square multiplicity rigidity, polynomial epimorphism counting with bounded derived center, and new WL and generation regimes. Written proofs and a Lean-checked equal-fiber identity.
 <!-- graph-and-group-symmetry-frontiers:end -->
