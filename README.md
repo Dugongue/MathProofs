@@ -19,6 +19,10 @@ Each Lean file imports only Mathlib.
 ----------------------------------
 INFORMAL PROOFS (not formalized yet)
 
+<!-- grochow-lattice-top-ten:start -->
+- [Four Grochow crossovers from lattice-proof methods](GrochowLatticeTopTen/README.md) â€” written proofs of almost-all symplectic tensor isomorphism, arithmetic tensor orbit tests, three-slice quiver orbit closures, and Polynomial Calculus bounds for matrix pencils.
+<!-- grochow-lattice-top-ten:end -->
+
 <!-- lattice-proof-transfers:start -->
 - [Lattice-proof transfers into the MathProof portfolio](LatticeProofTransfers/README.md) â€” written results on tensor stabilizers, quiver representation schemes, smooth integral extension and exact rank-two completion counting, with Lean checks of selected identities.
 <!-- lattice-proof-transfers:end -->
