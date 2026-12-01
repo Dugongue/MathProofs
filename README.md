@@ -34,6 +34,10 @@ Each Lean file imports only Mathlib.
 ----------------------------------
 INFORMAL PROOFS (not formalized yet)
 
+<!-- average-signed-tensor-stabilizers:start -->
+- [Determinant classes of random square tensors](AverageSignedTensorStabilizers/README.md) - one ordinary decision query and expected square-root enumeration on a density-one class of fixed-field cube sources, with polynomial-time marked-covector and normal-syndrome recovery. Written proofs and a Lean-checked second-moment lemma.
+<!-- average-signed-tensor-stabilizers:end -->
+
 <!-- fixed-slice-special-linear-ti:start -->
 - [Exact fixed-slice special-linear tensor isomorphism](FixedSliceSpecialLinearTI/README.md) - deterministic polynomial bit-time exact orbit equality over the complex numbers for a fixed number of rectangular slices, including singular and nonclosed orbits. Written proof and two Lean-checked arithmetic lemmas.
 <!-- fixed-slice-special-linear-ti:end -->
