@@ -1,0 +1,51 @@
+# Rank-two integer completion is NP-complete for binary-encoded integers
+
+**Theorem.** For partial matrices with arbitrary binary-encoded integer observations, both deciding whether an integer completion has rank at most two and deciding whether one has rank exactly two are NP-complete. The unobserved entries are unrestricted independent integers, and rank is measured over \(\mathbb Q\). The decision version of minimizing integer squared loss at latent dimension two is also NP-complete.
+
+The [base proof](PROOF.md) gives the NP-hardness even on planar binary observations, along with the integer factorization, content reduction, and signed double-coset classification. The new argument gives NP membership at unrestricted label magnitudes by retaining only edge parameters in the group equations.
+
+## 1. Eliminate group-valued vertex variables
+
+Take the width-two integer factorization in the base proof, rotate the column factors, set inactive vertices zero, and guess positive contents on active vertices. Check that the contents divide the observed determinants and normalize to primitive vectors. Write \(G=\mathrm{SL}_2(\mathbb Z)\) and \(T=\begin{pmatrix}1&1\\0&1\end{pmatrix}\). For each observed edge in the remaining bipartite graph, use the double-coset classification to guess its representative \(A_e\in G\). A nonzero normalized determinant uses a residue modulo its absolute value and a representative constructed by extended Euclid. A zero determinant uses one of \(I,-I\). These guesses and matrices have polynomial bit length.
+
+Orient each edge from row to column, and assign it the group expression
+
+\[
+X_e=T^{p_e}A_eT^{q_e},\qquad p_e,q_e\in\mathbb Z.
+\]
+
+Traversal in the reverse direction uses \(X_e^{-1}\). Feasibility asks for group labels \(g_v\) at the vertices such that \(g_u^{-1}g_v=X_e\) on each oriented edge. Pick a spanning tree in each connected component. Set the root's label to the identity and define each vertex label as the product of its signed edge transfers along the tree path from the root. This is permissible because simultaneous left multiplication of all vertex labels in a component leaves every relative transfer unchanged. Every tree edge is satisfied by definition. For a non-tree edge \(e:u\to v\), the requirement is the identity equation for the loop following the tree path from the root to \(u\), taking \(e\), and returning to the root along the reverse of its path to \(v\). There are linearly many such loops, each of linear length in the number of vertices. The converse follows by using the tree-defined labels whenever all loop equations hold. Each primitive factor is the first column of its vertex label.
+
+After expanding edge transfers, the loop equations have fixed group elements interleaved with powers of \(T\) and \(T^{-1}\). The exponents can repeat across and within equations. Convert every signed exponent into a difference of two nonnegative exponents, consistently reusing the same pair of variables for every occurrence. Each inverse edge reverses order and inverts all factors.
+
+## 2. One compressed exponent equation
+
+Let the resulting loop words be \(W_1,\ldots,W_k\), viewed as expressions in \(G\). Work in the fixed free product \(K=G*\langle z\rangle\) and impose
+
+\[
+zW_1zW_2\cdots zW_kz^{-k}=1.
+\]
+
+If all loop words evaluate to the identity, the combined word does too. Otherwise delete the identity loop words. Between any two remaining nonidentity \(G\)-syllables lies a positive power of \(z\). The reduced free-product word therefore retains every such syllable and cannot be the identity. This argument also works when there is just one nonidentity loop word. A forest has no loop conditions and can be accepted directly once the content and residue choices are valid.
+
+The group \(G\) has the presentation \(C_4*_{C_2}C_6\), so \(K\) is the fundamental group of a finite graph of finite groups and is virtually free. A finitely generated virtually free group is virtually special because a finite-index free subgroup is a right-angled Artin group on an edgeless graph. [Diekert and Elder, Section 15](https://arxiv.org/pdf/1701.03297)
+
+The constants \(A_e\) and their inverses have straight-line word programs of polynomial size in their binary matrix entries. For example, use the fixed generators \(T\) and \(S=\begin{pmatrix}0&-1\\1&0\end{pmatrix}\). Apply the Euclidean algorithm to a matrix's first column by left multiplying by powers of \(T\) and by \(S\). Choose each shear to leave a remainder of absolute value at most half the divisor. The rotation brings that remainder into the bottom coordinate, so the number of steps is logarithmic. When the first column becomes \((\pm1,0)^{\mathsf T}\), the remaining matrix is \(\pm T^t\). The quotients have polynomial bit length, and the final exponent does too because the second column undergoes only this logarithmic number of shears and rotations. Record each long power by repeated squaring in a straight-line program and reverse the row operations. This also follows from the power representation in Diekert and Elder, Proposition 15.6. Concatenating the finitely many fixed words with the variable powers gives a compressed exponent equation over \(K\) of polynomial size. [Diekert and Elder, Proposition 15.6](https://arxiv.org/pdf/1701.03297)
+
+Lohrey and Zetzsche's Theorem 18 puts solvability of compressed exponent equations over every fixed virtually special group in NP. Their definition in Section 3 permits repeated exponent variables. Applying it to the combined word proves NP membership from the polynomial guesses of contents and representatives. [Lohrey and Zetzsche, Section 3 and Theorem 18](https://arxiv.org/pdf/1509.05957)
+
+There are even polynomial-bit integer factor witnesses in the original coordinates. The small-exponent bound in Lohrey and Zetzsche's proof of Theorem 15 gives polynomial-bit exponents in a fixed free group for a solvable compressed equation. For the transfer to the fixed group \(K\), take a fixed normal finite-index free subgroup \(N\). Fix \(M=|K/N|\). For each exponent variable, take its residue modulo \(M\) in any solution and write the exponent as \(r+My\). Only the constants and the residues affect the running quotient in \(K/N\). Reidemeister–Schreier rewriting using that quotient turns the given equation into a polynomial-size compressed exponent equation over \(N\) with the same remaining variables \(y\). At each variable power the base lies in \(N\) and is conjugated by a fixed representative of the current coset. For constant factors the fixed quotient transducer computes the rewritten words on straight-line programs, as in Lohrey and Zetzsche's Lemma 19. The rewritten equation has a solution and the small-exponent bound supplies polynomial-bit values of \(y\). Recovering each original exponent \(r+My\) preserves the bit bound. Each vertex label can then be computed as a product of polynomially many binary-sized matrices \(A_e\) and unipotent powers, whose entries are linear in their exponents. The product has polynomial bit size. Its first column, scaled by the guessed content and rotated back on the column side, provides the stated ordinary factor certificate. [Lohrey and Zetzsche, Theorems 15 and 17 and Lemma 19](https://arxiv.org/pdf/1509.05957)
+
+## 3. Exact rank two by elementary completion tests
+
+Use the polynomial-time rank-at-most-one algorithm in the [base proof](PROOF.md). If it reports no completion, the rank-at-most-two test already enforces rank exactly two. Otherwise construct some rank-at-most-one completion \(X\). The following cases determine whether an exact-rank-two completion exists.
+
+If \(X=0\), every prescribed entry is zero. The unobserved positions must contain a matching of size two between distinct rows and distinct columns. This is necessary because a nonzero \(2\times2\) minor of a rank-two completion has a nonzero product on at least one of its diagonals. It is sufficient by placing ones at two matched positions and zeros elsewhere.
+
+If \(X=ab^{\mathsf T}\ne0\), check whether a blank position \((i,j)\) has both \(a\) linearly independent of \(e_i\) and \(b\) linearly independent of \(e_j\). If so, adding \(e_i e_j^{\mathsf T}\) gives rank two, since the two factors on each side are linearly independent. Suppose no such blank exists. If both supports have size at least two, there are no blanks, so \(X\) is the unique completion. If just one support is a singleton, all blanks lie in the single supported row or column, and every other entry is prescribed zero. Every completion then has rank at most one. If both supports are singletons \(\{i_0\},\{j_0\}\), all blanks lie in the union of that row and column. Rank two exists exactly when there is a blank in the row outside the column and another blank in the column outside the row. Setting those two entries to one gives a \(2\times2\) minor of determinant \(-1\), while all other nonzero entries lie in the same row and column. If one arm has no blank, the entries on that arm are prescribed zero and all completions have rank at most one. These tests and witness constructions use polynomial time. The hard instances already have an identity anchor, so they give the exact-rank NP-hardness too.
+
+## 4. Exact squared loss at latent dimension two
+
+A certificate for squared loss at most an integer input bound \(B\ge0\) first gives a predicted integer for every observed location. Each prediction differs from its target by at most \(\lfloor\sqrt{B}\rfloor\), so the predictions have polynomial bit length. The squared loss can be computed from them. The rank-at-most-two decision just proved verifies that the predicted entries have a joint integer factorization. For NP-hardness, set \(B=0\) on a hard completion instance. Binary search using this decision test computes the optimal loss with polynomially many NP oracle calls, since the loss at zero factors gives an upper bound of polynomial bit length.
+
+The companion `check_binary.py` reconstructs 250 group-transfer systems, checks 729 separator controls, replays power words for two 257-bit determinant constants, and compares the exact-rank alternatives with exhaustive completions on 1,296 rank-one controls. The complexity proof applies the cited compressed exponent-equation theorem.

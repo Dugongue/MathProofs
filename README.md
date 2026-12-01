@@ -2,6 +2,11 @@ Lean proofs obtained and formalized with use of AI models, namely some combinati
 I've tried to assert the novelty of these proofs: all are pending comprehensive human validation and formal writeups.
 Each Lean file imports only Mathlib.
 
+<!-- manin-ai-frontiers:start -->
+**Exact frontiers in integer completion, attention, convolution and steering.** Rank-two integer entry completion is NP-complete, so rank three is the first undecidable budget. Scalar softmax attention has a sharp finite-token rank law, with an exact leading constant for zero-logit causal masks. The eight-output binary three-tap tile takes exactly 15 products. Finite chained steering admits sharp parallel horizons and sequential ball-volume bounds. Written proofs, exact replays and Lean-audited arithmetic. [Proofs and scope](ManinAIFrontiers/README.md)
+<!-- manin-ai-frontiers:end -->
+
+
 <!-- manin-ai-quantitative:start -->
 **Quantitative bilinear results for AI and robotics.** Finite-field softmax attention has sharp head-width and value-memory extrema. A six-output, three-tap convolution has an exact product count over every finite commutative ring. One fixed integer completion mask realizes rank 3 versus 4 and dimension-three training loss 0 versus 1 with two supplied rational witnesses. Modular chained-form robots admit exact shortest steering and growth polynomials. Written proofs, exact replays, and Lean-checked arithmetic components. [Proofs and scope](ManinAIQuantitative/README.md)
 <!-- manin-ai-quantitative:end -->
