@@ -24,6 +24,10 @@ Each Lean file imports only Mathlib.
 ----------------------------------
 INFORMAL PROOFS (not formalized yet)
 
+<!-- matching-evaluation-rank-loci:start -->
+- [Determinant signs with an unknown label map](MatchingEvaluationAndRankLoci/README.md) â€” a Pfaffian measurement for the product of three signs, with polynomial algorithms for norm forms, low-rank label loci and recovered field subpencils.
+<!-- matching-evaluation-rank-loci:end -->
+
 <!-- scalar-ordered-transport-reduction:start -->
 - [Reduction to scalar ordered endomorphisms](ScalarOrderedTransportReduction/README.md) â€” a polynomial triangular construction preserving all eight ternary transporter sign tests on concise pairs, with reduction of general inputs by support compression.
 <!-- scalar-ordered-transport-reduction:end -->
