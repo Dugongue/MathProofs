@@ -34,6 +34,10 @@ Each Lean file imports only Mathlib.
 ----------------------------------
 INFORMAL PROOFS (not formalized yet)
 
+<!-- open-questions-across-fields:start -->
+- **[Open questions across four fields](OpenQuestionsAcrossFields/README.md)** — Written proofs on deletion-channel entropy, sorted projections, locally flat-foldable origami, and generalized monocular calibration. Includes exact finite checkers and a Lean audit of the binary compression step.
+<!-- open-questions-across-fields:end -->
+
 <!-- unusual-proof-transfers:start -->
 - **[Proof transfers into four applied domains](UnusualProofTransfers/README.md)** — Written proofs on modal tomography, closed queueing networks, passive one-port network identification, and unlabelled robot calibration. The included Lean audit verifies a supporting population bound.
 <!-- unusual-proof-transfers:end -->

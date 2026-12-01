@@ -1,0 +1,24 @@
+{
+  "status": "VERIFIED",
+  "lean": "4.33.0",
+  "source": "Core.lean",
+  "sha256": "c725928eb881af24757d8bd09ae704d3a5e26f064d0dd06bed6c1fee5777d181",
+  "theorems": [
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "theorem": "DeletionEntropy.compression_pair"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "theorem": "DeletionEntropy.entropy_compression_pair"
+    }
+  ]
+}
