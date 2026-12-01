@@ -1,0 +1,64 @@
+{
+  "main_proofs": {
+    "status": "written mathematical proofs",
+    "count": 12
+  },
+  "lean": {
+    "toolchain": "leanprover/lean4:v4.33.0",
+    "scope": "supporting identities",
+    "sources": [
+      {
+        "file": "PCCertificates.lean",
+        "sha256": "c92ce09e3ca106f94d6f5c32942236a4cf67fe25aeaec7f65580eda95e97a4e4",
+        "theorems": [
+          {
+            "axioms": [
+              "propext"
+            ],
+            "theorem": "grochow_marker_commutator_certificate"
+          },
+          {
+            "axioms": [
+              "propext"
+            ],
+            "theorem": "grochow_marked_adjoint_certificate"
+          },
+          {
+            "axioms": [
+              "propext"
+            ],
+            "theorem": "grochow_reverse_transport_certificate"
+          }
+        ]
+      },
+      {
+        "file": "TensorCore.lean",
+        "sha256": "16f9be1eebc72fad46cb4bd772a98843ce55188d0050450afee21463d1b24c85",
+        "theorems": [
+          {
+            "axioms": [
+              "propext"
+            ],
+            "theorem": "TensorResidualStabilizers.squareZeroPairFix_iff"
+          }
+        ]
+      }
+    ]
+  },
+  "controls": {
+    "orbit": [
+      "1014 binary chart cases",
+      "64 binary row arrays and 20 coefficient fibers",
+      "a small-characteristic trace collision"
+    ],
+    "graphs": [
+      "17 transitive cograph classes compared against 208 graph classes",
+      "11664 wreath-product fixed-tuple comparisons",
+      "30 anchor edge-square moment checks"
+    ],
+    "tensors": [
+      "10560 primitive 2-by-2 annihilator matrices over Z/4, Z/8 and Z/9"
+    ]
+  },
+  "publication_priority": "unverified"
+}

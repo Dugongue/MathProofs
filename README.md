@@ -2813,3 +2813,8 @@ Pending formalizations:
 
 All four Lean files were checked with Lean 4.33.0 and Mathlib, including independent kernel replay and axiom audits.
 <!-- unsolved-science-proof-targets-1-4:end -->
+
+
+<!-- grochow-four-fronts:start -->
+- **[Twelve follow-up theorems on symmetry and equivalence](GrochowFourFronts/README.md)** — Geometric quiver orbit algorithms, Polynomial Calculus transfers over coefficient algebras, cycle-index and subgraph-census reconstruction, and sharp residual tensor stabilizer asymptotics. Written proofs with independently audited Lean identities.
+<!-- grochow-four-fronts:end -->
