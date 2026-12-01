@@ -2,6 +2,11 @@ Lean proofs obtained and formalized with use of AI models, namely some combinati
 I've tried to assert the novelty of these proofs: all are pending comprehensive human validation and formal writeups.
 Each Lean file imports only Mathlib.
 
+<!-- top-ten-proof-crossovers:start -->
+**Crossovers from the MathProofs top ten.** Undecidability with six fixed nonunit lattice-area measurements, fixed-dimensional Hamiltonian identifiability, polynomial exact recognition of saturated tensor networks, and sharp phase-learning bounds. Written proofs with exact replays and independently Lean-checked Hamiltonian arithmetic. [Proofs and scope](TopTenProofCrossovers/README.md)
+<!-- top-ten-proof-crossovers:end -->
+
+
 <!-- rank-two-completion-fallout:start -->
 **Fallout of integer rank-two completion.** Sharp lattice-area, skew and anchored PSD complexity thresholds, integer factoring through a local-solvable four-by-three mask, exact chromatic rank profiles, and constant gaps for quantized training. Eleven written proofs with exact replays and Lean-audited arithmetic components. [Proofs and scope](RankTwoCompletionFallout/README.md)
 <!-- rank-two-completion-fallout:end -->
