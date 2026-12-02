@@ -79,6 +79,10 @@ Each Lean file imports only Mathlib.
 ----------------------------------
 INFORMAL PROOFS (not formalized yet)
 
+<!-- matrix-multiplication-border-rank:start -->
+- [Exact deletion tests for 3x3 matrix multiplication](MatrixMultiplicationBorderRank/README.md) prove that Smirnov's coordinate supports require twenty terms with arbitrary coefficients and repeated support patterns. The notes also give exact one-mode refit obstructions and a length-seventeen Borel-fixed classification. The unrestricted complex border rank remains open.
+<!-- matrix-multiplication-border-rank:end -->
+
 <!-- rank-three-separator-circuits:start -->
 - [Rank-three determinantal circuits across separators](RankThreeSeparatorCircuits/README.md) gives exact separator rank and circuit formulas, a graph algorithm for fixed treewidth, sharp Hall circuit families, and a complete-anchor-stripe contraction to the tensor-product matroid. Written proofs with exact finite-field controls.
 <!-- rank-three-separator-circuits:end -->
