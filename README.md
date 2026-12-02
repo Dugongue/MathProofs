@@ -2,6 +2,11 @@ Lean proofs obtained and formalized with use of AI models, namely some combinati
 I've tried to assert the novelty of these proofs: all are pending comprehensive human validation and formal writeups.
 Each Lean file imports only Mathlib.
 
+<!-- buffered-ritz-guarantees:start -->
+**Simons Problem 3.4: sharp buffered Ritz-value guarantees.** Sharp arbitrary-buffer rates for defective and reducing targets, exact unitary-attained peripheral disk radii, and a quadratic-versus-linear criterion for boundary eigenvalues. Written spectral proofs with three independent Lean checks of supporting identities. [Proofs and scope](BufferedRitzGuarantees/README.md)
+<!-- buffered-ritz-guarantees:end -->
+
+
 <!-- four-dimensional-pl-surfaces:start -->
 **Integral rank completion and PL surfaces in four dimensions.** Fixed-obstacle disk extension is undecidable with nonrecursive subdivision complexity. Ordinary pinned blocks admit an exact network-balance criterion, and free class-two nilpotent complements admit an exact minimum-genus algorithm by alternating rank completion. [Proofs and scope](FourDimensionalPLSurfaces/README.md)
 <!-- four-dimensional-pl-surfaces:end -->
