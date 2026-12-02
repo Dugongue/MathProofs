@@ -3076,3 +3076,8 @@ All four Lean files were checked with Lean 4.33.0 and Mathlib, including indepen
 <!-- tensor-extension-group-factors-20261202:start -->
 - [Tensor extension degrees and group factor algorithms](TensorExtensionAndGroupFactors/README.md). Deterministic polynomial-time ordinary tensor isomorphism over binary-specified finite extensions at every fixed slice count, with new modular tensor-factor and group epimorphism theorems. Written proofs, exact finite controls and two Lean-checked group identities.
 <!-- tensor-extension-group-factors-20261202:end -->
+
+
+<!-- determinant-code-tensor-routes-20261202:start -->
+- [Determinant recovery, code lattices, and tensor flattenings](DeterminantCodeAndTensorRoutes/README.md). Deterministic affine determinant recovery with formal PIT in every fixed characteristic, uniform code-to-lattice reductions, a sharp even-dimensional Koszul ceiling, and modular semisimple Lie graph encodings. Written proofs, exact finite controls and Lean coefficient identities.
+<!-- determinant-code-tensor-routes-20261202:end -->
