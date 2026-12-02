@@ -2,6 +2,11 @@ Lean proofs obtained and formalized with use of AI models, namely some combinati
 I've tried to assert the novelty of these proofs: all are pending comprehensive human validation and formal writeups.
 Each Lean file imports only Mathlib.
 
+<!-- four-dimensional-pl-surfaces:start -->
+**Integral rank completion and PL surfaces in four dimensions.** Fixed-obstacle disk extension is undecidable with nonrecursive subdivision complexity. Ordinary pinned blocks admit an exact network-balance criterion, and free class-two nilpotent complements admit an exact minimum-genus algorithm by alternating rank completion. [Proofs and scope](FourDimensionalPLSurfaces/README.md)
+<!-- four-dimensional-pl-surfaces:end -->
+
+
 <!-- four-dimensional-embedding-connectors:start -->
 **Arithmetic and connectors for PL two-complexes in four dimensions.** A genus-two cap gives a local Heisenberg complement and exact period-sum surfaces. The resulting connector-relaxed decision problem is recursively enumerable complete. Ordinary PL embedding still requires simultaneous disjoint attachments. [Proofs and scope](FourDimensionalEmbeddingConnectors/README.md)
 <!-- four-dimensional-embedding-connectors:end -->
