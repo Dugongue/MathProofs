@@ -3061,3 +3061,8 @@ All four Lean files were checked with Lean 4.33.0 and Mathlib, including indepen
 <!-- left-to-solve-proof-crossovers-20261201:start -->
 - [Left to Solve proof crossovers](LeftToSolveProofCrossovers20261201/README.md) — Nine written proofs on virtually nilpotent extension, exact proof degree, nilpotent generator unranking, isoentangled bases, and product-code repair, with Lean-checked algebraic results for the repair theorems.
 <!-- left-to-solve-proof-crossovers-20261201:end -->
+
+
+<!-- grochow-four-frontier-20261202:start -->
+- [Four Grochow research proofs](GrochowFourFrontier/README.md). Complete real strict degeneration criteria across positive normal-rank drops and exact distinctness ranks at order p plus three in every odd characteristic, with sufficient criteria for quartic partition decompositions and uniform sparse finite-field pencil refutations. Written proofs and exact finite replays.
+<!-- grochow-four-frontier-20261202:end -->
