@@ -2,6 +2,11 @@ Lean proofs obtained and formalized with use of AI models, namely some combinati
 I've tried to assert the novelty of these proofs: all are pending comprehensive human validation and formal writeups.
 Each Lean file imports only Mathlib.
 
+<!-- four-dimensional-embedding-connectors:start -->
+**Arithmetic and connectors for PL two-complexes in four dimensions.** A genus-two cap gives a local Heisenberg complement and exact period-sum surfaces. The resulting connector-relaxed decision problem is recursively enumerable complete. Ordinary PL embedding still requires simultaneous disjoint attachments. [Proofs and scope](FourDimensionalEmbeddingConnectors/README.md)
+<!-- four-dimensional-embedding-connectors:end -->
+
+
 <!-- four-dimensional-complex-embeddings:start -->
 **PL embedding of two-complexes in four dimensions.** Exact reduction to three triangles per edge, chordal graph classification, forest gluing, and embedded multiplication at a forced odd linking scale. Written proofs with two independently Lean-checked arithmetic lemmas. [Proofs and scope](FourDimensionalComplexEmbeddings/README.md)
 <!-- four-dimensional-complex-embeddings:end -->
