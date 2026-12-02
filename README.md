@@ -3086,3 +3086,8 @@ All four Lean files were checked with Lean 4.33.0 and Mathlib, including indepen
 <!-- sparse-conjugacy-combinatorial-bounds-20261202:start -->
 - [Sparse conjugacy, determinant cuts, polar decoding, and matching projections](SparseConjugacyAndCombinatorialBounds/README.md). Near-quartic dense conjugacy cases, a complete optimal det5 partition decomposition classification, improved ternary polar graph decoding, and lower bounds for repeated-label Boolean matching projections. Written proofs, exact finite controls and Lean identities.
 <!-- sparse-conjugacy-combinatorial-bounds-20261202:end -->
+
+
+<!-- determinant-strength-recognition-20261202:start -->
+- [Determinant strength, proof degree, and recognition algorithms](DeterminantStrengthAndRecognition/README.md). A determinant strength lower bound, linear-degree refutations for orthogonal multiplication blocks, logspace membership for unbounded nuclear towers with summable log sizes, and one-sided recognition of affine nets. Written proofs, finite controls and Lean identities.
+<!-- determinant-strength-recognition-20261202:end -->
