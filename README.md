@@ -2992,3 +2992,8 @@ All four Lean files were checked with Lean 4.33.0 and Mathlib, including indepen
 <!-- priority-proof-extensions:start -->
 - [Extensions to the MathProofs priority proofs](PriorityProofExtensions/README.md) — cup-polynomial extension, rank-two completion over imaginary quadratic orders, rational hardness at (4,7) and (5,7), the conditional reverse reduction, and larger Hanner exponent intervals.
 <!-- priority-proof-extensions:end -->
+
+
+<!-- rademacher-hanner-moment-bounds:start -->
+- **[Rademacher Hanner inequalities from sharp Khintchine bounds](RademacherHannerMomentBounds/)** — The unrestricted comparison for every finite length at p ≥ 2.587, lower-range cancellation and integer amplitude cones, binary–ternary equal merges, and a wider five-sign certificate. Exact rational replays and auxiliary Lean audits are included.
+<!-- rademacher-hanner-moment-bounds:end -->
