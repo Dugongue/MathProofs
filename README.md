@@ -3046,3 +3046,8 @@ All four Lean files were checked with Lean 4.33.0 and Mathlib, including indepen
 <!-- grochow-universe-fourth-round:start -->
 [Grochow research proofs, fourth round](GrochowUniverseFourthRound/README.md) covers constructive real pencil and formed orbit degenerations, deterministic arithmetic IPS certificate construction, robust affine polar graph decoding and sharp binary thresholds, and exact ranks of complete triples and higher-order distinctness tensors. Written proofs with Lean-checked contraction arithmetic.
 <!-- grochow-universe-fourth-round:end -->
+
+
+<!-- grochow-universe-fifth-round:start -->
+[Grochow research proofs, fifth round](GrochowUniverseFifthRound/README.md) covers exact real and rational pencil degenerations at fixed normal rank, rank drops for split spectra, prescribed-determinant circuit IPS, binary affine polar decoding with balanced erasures, and stabilized distinctness tensor ranks in positive characteristic. Written proofs with Lean-checked supporting identities.
+<!-- grochow-universe-fifth-round:end -->
