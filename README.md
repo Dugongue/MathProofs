@@ -64,6 +64,11 @@ Each Lean file imports only Mathlib.
 ----------------------------------
 INFORMAL PROOFS (not formalized yet)
 
+<!-- chen-zhao-6-1-counterexample:start -->
+* [Counterexample to equality of homogeneous strength and partition rank](StrengthPartitionRank/Counterexample/Counterexample.md) — Negative answer to Chen–Zhao Question 6.1. Over every field an explicit six-block multilinear form has homogeneous strength 3 and partition rank 4. The proof is written, with [Lean checks for the determinant identity](StrengthPartitionRank/Counterexample/DeterminantPfaffian.lean) and [the finite cut counts](StrengthPartitionRank/Counterexample/CutMasks.lean).
+<!-- chen-zhao-6-1-counterexample:end -->
+
+
 <!-- strength-two-four-block-quartics:start -->
 * [Strength two for four-block and five-block forms](StrengthPartitionRank/StrengthTwoMultilinearForms.md) — AI-assisted algebraic proof that homogeneous strength and partition rank agree at strength at most two over every field for four and five blocks. Includes the all-order two-quadratic-factor case and formal one-parameter limits for quartics. [Lean checks for determinant identities](StrengthPartitionRank/DeterminantIdentities.lean).
 <!-- strength-two-four-block-quartics:end -->
