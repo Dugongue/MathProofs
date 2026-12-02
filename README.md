@@ -2,6 +2,11 @@ Lean proofs obtained and formalized with use of AI models, namely some combinati
 I've tried to assert the novelty of these proofs: all are pending comprehensive human validation and formal writeups.
 Each Lean file imports only Mathlib.
 
+<!-- unsolved-science-crossovers-ii-2026:start -->
+**Eighteen further Unsolved Science crossovers.** Full bridge ideals and blockwise tensor network equations, finite tensor bootstrap, exact affine-net measurement compatibility, matching and signed spectra, and exact unlinked regression. Written proofs with exact replays and a Lean-audited regression lemma. [Proofs and scope](UnsolvedScienceCrossoversII/README.md)
+<!-- unsolved-science-crossovers-ii-2026:end -->
+
+
 <!-- unsolved-science-crossovers-2026:start -->
 **Eight Unsolved Science crossovers.** Written proofs on inequivalent matrix multiplication schemes, exact quantum-code distances, weighted Aztec Smith forms, optimal star mixing, and split-quadric sheaf moduli. The packet includes exact replay inputs and states the verification scope of each theorem. [Proofs and scope](UnsolvedScienceCrossovers/README.md)
 <!-- unsolved-science-crossovers-2026:end -->
