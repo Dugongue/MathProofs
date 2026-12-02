@@ -3105,3 +3105,8 @@ All four Lean files were checked with Lean 4.33.0 and Mathlib, including indepen
 <!-- matrix-trace-identities:start -->
 - [Trace identities for pairs of idempotent matrices](MatrixTraceIdentities/IdempotentTraceIdentities.lean) and [bounded integer combinations with prescribed traces](MatrixTraceIdentities/TraceResponses.lean).
 <!-- matrix-trace-identities:end -->
+
+
+<!-- grochow-milestones-2124-20261202:start -->
+- [Grochow problems 21–24](GrochowMilestones2124/README.md). Polynomial-size expanded sparse refutations for geometric fixed-slice tensor nonisomorphism in characteristic zero and large characteristic, with scoped results on whole-path projections, integral matrix multiplication lifts, and polynomial-cardinal cancellation. Written proofs, exact checks, and two audited Lean lemmas.
+<!-- grochow-milestones-2124-20261202:end -->
