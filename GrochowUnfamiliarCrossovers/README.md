@@ -1,0 +1,14 @@
+# Four crossovers for tensor isomorphism and graph recognition
+
+Four written proofs connect questions about tensor isomorphism, tensor restrictions, and graph recognition to real algebra, additive combinatorics, inverse matrix completion, and nonarchimedean integration.
+
+| Proof | Result |
+| --- | --- |
+| [One-square real pencil certificates](Dynamics.md) | Every nonisomorphic pair of real two-slice tensors has a polynomial-size static Sum of Squares refutation of the literal tensor-isomorphism equations with two-sided named inverses. At most one square is required, involving only the eight slice and inverse-slice entries. Every geometrically negative characteristic-zero pair also has a polynomial-size ordinary static Nullstellensatz refutation, constructible in polynomial bit time on rational input. |
+| [Sharp recovery of affine polar graphs](Probability.md) | When edges are retained with probability \(\rho\) and retained signs have bias \(\delta\), the maximum-likelihood threshold on \(N\) vertices is \(\rho\delta^2N=4\log N\), with fixed slack and \(\rho N/\log N\to\infty\). Below threshold, under uniform hidden relabeling, even weak adjacency prediction fails. The proof includes a sharp entropy law for correlated permutations and a polynomial-time decoder at a stronger signal. |
+| [Exact restrictions of the matrix-multiplication tensor](Control.md) | Inverse matrix completion gives an exact test over any field for square two-slice targets with an invertible member. A separate criterion covers all rectangular and singular targets when \(a=2\) in the bond pattern \((a,b,a)\). The proofs give sharp complex uniform coverage and explicit singular targets in the border image outside the exact image. |
+| [Local profiles of closed tensor orbits](Arithmetic.md) | For each \(k\) there are \(2^k\) tensors of format \((k+1)\times(3k+4)\times(3k+4)\) in distinct closed geometric special-linear orbits in characteristic outside \(\{2,3,5\}\). Over every finite quotient of every compact discrete valuation ring, the complete Smith-form contraction distributions agree in all three modes. There is a polynomial-bit-time rational recognition and transporter algorithm for this family. |
+
+A [companion written proof](Cycle.md) gives a polynomial-time exact membership test for fixed-bond cycle tensor networks on saturated two-edge cuts. For two-dimensional bonds the combined change of basis is represented by a split quadric with ordered rulings.
+
+The [arithmetic companion](Arithmetic.Companion.lean) and the [pencil identities](Identities.lean) passed independent Lean kernel and axiom checks, covering five supporting lemmas. The four headline results have written proofs. Exact replays cover [local profiles](Arithmetic.verify.py), [restriction branches](Control.check.py), [real certificates](Dynamics.Verify.py), and [graph overlap identities](Probability.Check.py).

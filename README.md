@@ -3119,3 +3119,8 @@ All four Lean files were checked with Lean 4.33.0 and Mathlib, including indepen
 <!-- invariant-subspace-crossovers-ii:start -->
 [Invariant-subspace crossovers, round two](InvariantSubspaceCrossoversII/README.md) proves simultaneous transitivity across inequivalent AF representations, projective-scheme universality for nearby similar nilpotents, exact DVR certificate precision and quadratic three-slice ramification, and sharp square-root tracial moment certification. Written proofs with Lean-checked supporting identities.
 <!-- invariant-subspace-crossovers-ii:end -->
+
+
+<!-- grochow-unfamiliar-crossovers:start -->
+[Four Grochow proof crossovers](GrochowUnfamiliarCrossovers/README.md) prove one-square certificates for all real matrix-pencil negatives, a sharp noise threshold for affine polar graphs, exact two-slice matrix-multiplication restrictions in the stated regimes, and exponential collisions of local contraction profiles on closed tensor orbits. Written proofs with supporting Lean checks.
+<!-- grochow-unfamiliar-crossovers:end -->
