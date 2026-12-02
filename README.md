@@ -2,6 +2,11 @@ Lean proofs obtained and formalized with use of AI models, namely some combinati
 I've tried to assert the novelty of these proofs: all are pending comprehensive human validation and formal writeups.
 Each Lean file imports only Mathlib.
 
+<!-- unsolved-science-crossovers-2026:start -->
+**Eight Unsolved Science crossovers.** Written proofs on inequivalent matrix multiplication schemes, exact quantum-code distances, weighted Aztec Smith forms, optimal star mixing, and split-quadric sheaf moduli. The packet includes exact replay inputs and states the verification scope of each theorem. [Proofs and scope](UnsolvedScienceCrossovers/README.md)
+<!-- unsolved-science-crossovers-2026:end -->
+
+
 <!-- symplectic-statistical-rigidity:start -->
 **Statistical tests for symplectic rigidity.** An answer to Dinov Problem 4.11 with an optimal three-probe capacity test, global Gaussian affine rigidity, and exact tomographic identification criteria. The package also proves an impossibility theorem for Problem 3.19. Written proofs with independent Lean checks of three supporting identities. [Proofs and scope](SymplecticStatisticalRigidity/README.md)
 <!-- symplectic-statistical-rigidity:end -->
