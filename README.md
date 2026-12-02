@@ -3051,3 +3051,8 @@ All four Lean files were checked with Lean 4.33.0 and Mathlib, including indepen
 <!-- grochow-universe-fifth-round:start -->
 [Grochow research proofs, fifth round](GrochowUniverseFifthRound/README.md) covers exact real and rational pencil degenerations at fixed normal rank, rank drops for split spectra, prescribed-determinant circuit IPS, binary affine polar decoding with balanced erasures, and stabilized distinctness tensor ranks in positive characteristic. Written proofs with Lean-checked supporting identities.
 <!-- grochow-universe-fifth-round:end -->
+
+
+<!-- toric-jet-determinants:start -->
+- [Toric jet determinants and finite Weil transforms](ToricJetDeterminants/README.md). Exact Smith factors, Hermite prime-power determinants and one-sided ERH/finite-order Hecke GRH criteria, plus an integral finite Weil comparison. Lean verifies the arithmetic-function recovery identities.
+<!-- toric-jet-determinants:end -->

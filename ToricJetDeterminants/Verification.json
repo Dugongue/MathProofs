@@ -1,0 +1,82 @@
+{
+  "status": "VERIFIED",
+  "lean": "4.33.0",
+  "mathlib_revision": "db584cd6d46c92f209a44c0f1c829460d327499d",
+  "scope": "Nine arithmetic-function and finite-difference theorems. The geometric and analytic theorems are proved in the accompanying prose.",
+  "artifact": "ToricJetRecovery.lean",
+  "source_sha256": "3cfb5f1016c255e814c0eb31e8cf314d64f6142cdf6dce1a6aeba7b41efb7531",
+  "theorems": [
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "theorem": "ToricJetRecovery.partialSum_succ"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "theorem": "ToricJetRecovery.difference_partialSum"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "theorem": "ToricJetRecovery.second_difference_cumulative"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "theorem": "ToricJetRecovery.hermiteProfile_secondDifference"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "theorem": "ToricJetRecovery.profile_secondDifference"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "theorem": "ToricJetRecovery.recover_prime_power_weights"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "theorem": "ToricJetRecovery.factorialProfile_injective"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "theorem": "ToricJetRecovery.factorialProfile_secondDifference_apply"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "theorem": "ToricJetRecovery.hermiteProfile_from_factorialProfile"
+    }
+  ]
+}
