@@ -3124,3 +3124,8 @@ All four Lean files were checked with Lean 4.33.0 and Mathlib, including indepen
 <!-- grochow-unfamiliar-crossovers:start -->
 [Four Grochow proof crossovers](GrochowUnfamiliarCrossovers/README.md) prove one-square certificates for all real matrix-pencil negatives, a sharp noise threshold for affine polar graphs, exact two-slice matrix-multiplication restrictions in the stated regimes, and exponential collisions of local contraction profiles on closed tensor orbits. Written proofs with supporting Lean checks.
 <!-- grochow-unfamiliar-crossovers:end -->
+
+
+<!-- grochow-milestones-2528-20261202:start -->
+- [Grochow problems 25–28](GrochowMilestones2528/README.md). Uniform NC disjoint-support and scoped abstract group decompositions, a deterministic approximation scheme for raw-table semigroup generation, direct biclique counting hardness on connected bipartite hosts, and conductor formulas for characteristic-three cubic systems. Written proofs, exact finite checks, and an audited Lean lemma.
+<!-- grochow-milestones-2528-20261202:end -->
