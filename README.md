@@ -3139,3 +3139,8 @@ All four Lean files were checked with Lean 4.33.0 and Mathlib, including indepen
 <!-- four-outcome-triple-lean:start -->
 - [Sharp visibility of three four-outcome measurements in Lean](FourOutcomeTripleCompatibility/Lean/Mathproof/Quantum/FourOutcomeMain.lean). Every triple of four-outcome POVMs on a finite-dimensional complex Hilbert space has generalized compatibility visibility at least $(1+\cos(\pi/9))/3$. The dimension-eight example of Designolle and Farkas attains the bound. The Lean proof includes the degree-three sum-of-squares certificate and uses one native decision for the marginal identity, which also has an [independent arithmetic check](FourOutcomeTripleCompatibility/README.txt). To build the proof with its pinned Mathlib revision, run `lake +leanprover/lean4:v4.33.0 build` from `FourOutcomeTripleCompatibility/Lean`.
 <!-- four-outcome-triple-lean:end -->
+
+
+<!-- tensor-square-transfer:start -->
+- [Square tensor transfers and restriction kernels](TensorSquareTransfer/TensorSquareTransfer.lean). Over any ordered field, an equivariant linear restriction kills a vector exactly when the restriction of its tensor-square orbit transfer vanishes.
+<!-- tensor-square-transfer:end -->
