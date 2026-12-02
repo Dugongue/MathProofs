@@ -3091,3 +3091,8 @@ All four Lean files were checked with Lean 4.33.0 and Mathlib, including indepen
 <!-- determinant-strength-recognition-20261202:start -->
 - [Determinant strength, proof degree, and recognition algorithms](DeterminantStrengthAndRecognition/README.md). A determinant strength lower bound, linear-degree refutations for orthogonal multiplication blocks, logspace membership for unbounded nuclear towers with summable log sizes, and one-sided recognition of affine nets. Written proofs, finite controls and Lean identities.
 <!-- determinant-strength-recognition-20261202:end -->
+
+
+<!-- invariant-subspace-crossovers:start -->
+[Invariant-subspace crossovers](InvariantSubspaceCrossovers/README.md) proves density of transitive quasinilpotent generators in simple AF algebras, projective-scheme universality near diagonal operator pairs, tracial moment and visibility extensions, and exact rational block-degeneration results. Written proofs with independently Lean-checked finite algebra lemmas.
+<!-- invariant-subspace-crossovers:end -->
