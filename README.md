@@ -3110,3 +3110,8 @@ All four Lean files were checked with Lean 4.33.0 and Mathlib, including indepen
 <!-- grochow-milestones-2124-20261202:start -->
 - [Grochow problems 21–24](GrochowMilestones2124/README.md). Polynomial-size expanded sparse refutations for geometric fixed-slice tensor nonisomorphism in characteristic zero and large characteristic, with scoped results on whole-path projections, integral matrix multiplication lifts, and polynomial-cardinal cancellation. Written proofs, exact checks, and two audited Lean lemmas.
 <!-- grochow-milestones-2124-20261202:end -->
+
+
+<!-- invariant-subspace-crossovers-ii:start -->
+[Invariant-subspace crossovers, round two](InvariantSubspaceCrossoversII/README.md) proves simultaneous transitivity across inequivalent AF representations, projective-scheme universality for nearby similar nilpotents, exact DVR certificate precision and quadratic three-slice ramification, and sharp square-root tracial moment certification. Written proofs with Lean-checked supporting identities.
+<!-- invariant-subspace-crossovers-ii:end -->
