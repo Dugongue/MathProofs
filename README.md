@@ -59,6 +59,10 @@ Each Lean file imports only Mathlib.
 ----------------------------------
 INFORMAL PROOFS (not formalized yet)
 
+<!-- rational-tensor-transporters:start -->
+- [Tensor isomorphism over number fields](RationalTensorTransporters/Results.md) follows from Sarkisyan's unconditional Galois cohomology algorithm. The companion notes give a finite arithmetic test and explicit rational tensors that are equivalent over every completion and inequivalent over the rationals. Informal arithmetic proofs, a Lean-checked descent lemma, and an exact example checker.
+<!-- rational-tensor-transporters:end -->
+
 <!-- memory-invariant-transfers:start -->
 - **[Invariants from conditional responses](MemoryInvariantTransfers/README.md)** — Written proofs on prescribed-time ODE identifiability, sharp local inversion of entropic transport costs, admissible periods of three-move subtraction games, and quantum-walk mixing on paths. Includes an independently audited Lean lemma for the arithmetic gap.
 <!-- memory-invariant-transfers:end -->
