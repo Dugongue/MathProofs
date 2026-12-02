@@ -3016,3 +3016,8 @@ All four Lean files were checked with Lean 4.33.0 and Mathlib, including indepen
 <!-- product-lipschitz-persistence:start -->
 - **[Uniform Lipschitz persistence on products](ProductLipschitzPersistence/)** — Written linear filling bounds in every homological degree, uniform across mapping components. The results cover non-scalable homogeneous targets under explicit conditions and the nine-dimensional product with a nonzero rational Whitehead product. An auxiliary Lean check covers minimal-model degree and cocycle coordinates.
 <!-- product-lipschitz-persistence:end -->
+
+
+<!-- grochow-universe-advances:start -->
+- **[Tensor ranks, isomorphism, and algebraic proof complexity](GrochowUniverseAdvances/)** — Two rank-comparison questions, exact four-block border gaps, form-preserving fixed-slice algorithms, sparse pencil refutations, and graph separation and reconstruction. Written proofs with supporting Lean identities and exact graph controls.
+<!-- grochow-universe-advances:end -->
