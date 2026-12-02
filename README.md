@@ -2,6 +2,11 @@ Lean proofs obtained and formalized with use of AI models, namely some combinati
 I've tried to assert the novelty of these proofs: all are pending comprehensive human validation and formal writeups.
 Each Lean file imports only Mathlib.
 
+<!-- four-dimensional-complex-embeddings:start -->
+**PL embedding of two-complexes in four dimensions.** Exact reduction to three triangles per edge, chordal graph classification, forest gluing, and embedded multiplication at a forced odd linking scale. Written proofs with two independently Lean-checked arithmetic lemmas. [Proofs and scope](FourDimensionalComplexEmbeddings/README.md)
+<!-- four-dimensional-complex-embeddings:end -->
+
+
 <!-- one-value-integral-pairings:start -->
 **One prescribed value of an integral pairing.** Scalar rank gives P, NP-completeness, and computably enumerable completeness at ranks at most one, two, and at least three. For two simultaneous outputs, normal rank at least nine suffices for computably enumerable completeness. Written proofs, exact controls, and four Lean-checked arithmetic lemmas. [Proofs and scope](OneValueIntegralPairings/README.md)
 <!-- one-value-integral-pairings:end -->
