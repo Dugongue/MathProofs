@@ -3056,3 +3056,8 @@ All four Lean files were checked with Lean 4.33.0 and Mathlib, including indepen
 <!-- toric-jet-determinants:start -->
 - [Toric jet determinants and finite Weil transforms](ToricJetDeterminants/README.md). Exact Smith factors, Hermite prime-power determinants and one-sided ERH/finite-order Hecke GRH criteria, plus an integral finite Weil comparison. Lean verifies the arithmetic-function recovery identities.
 <!-- toric-jet-determinants:end -->
+
+
+<!-- left-to-solve-proof-crossovers-20261201:start -->
+- [Left to Solve proof crossovers](LeftToSolveProofCrossovers20261201/README.md) — Nine written proofs on virtually nilpotent extension, exact proof degree, nilpotent generator unranking, isoentangled bases, and product-code repair, with Lean-checked algebraic results for the repair theorems.
+<!-- left-to-solve-proof-crossovers-20261201:end -->
