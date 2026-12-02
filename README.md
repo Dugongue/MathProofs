@@ -3071,3 +3071,8 @@ All four Lean files were checked with Lean 4.33.0 and Mathlib, including indepen
 <!-- grochow-quartics-pencils-20261202:start -->
 - [Four-block quartics and arithmetic matrix pencils](GrochowQuarticsAndPencils/README.md). Two sufficient criteria for ordinary quartic partition rank and a linear characteristic bound for expanded sparse refutations of negative two-slice instances. Written proofs, exact finite controls and a Lean-checked graph lemma.
 <!-- grochow-quartics-pencils-20261202:end -->
+
+
+<!-- tensor-extension-group-factors-20261202:start -->
+- [Tensor extension degrees and group factor algorithms](TensorExtensionAndGroupFactors/README.md). Deterministic polynomial-time ordinary tensor isomorphism over binary-specified finite extensions at every fixed slice count, with new modular tensor-factor and group epimorphism theorems. Written proofs, exact finite controls and two Lean-checked group identities.
+<!-- tensor-extension-group-factors-20261202:end -->
