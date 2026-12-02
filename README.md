@@ -3066,3 +3066,8 @@ All four Lean files were checked with Lean 4.33.0 and Mathlib, including indepen
 <!-- grochow-four-frontier-20261202:start -->
 - [Four Grochow research proofs](GrochowFourFrontier/README.md). Complete real strict degeneration criteria across positive normal-rank drops and exact distinctness ranks at order p plus three in every odd characteristic, with sufficient criteria for quartic partition decompositions and uniform sparse finite-field pencil refutations. Written proofs and exact finite replays.
 <!-- grochow-four-frontier-20261202:end -->
+
+
+<!-- grochow-quartics-pencils-20261202:start -->
+- [Four-block quartics and arithmetic matrix pencils](GrochowQuarticsAndPencils/README.md). Two sufficient criteria for ordinary quartic partition rank and a linear characteristic bound for expanded sparse refutations of negative two-slice instances. Written proofs, exact finite controls and a Lean-checked graph lemma.
+<!-- grochow-quartics-pencils-20261202:end -->
