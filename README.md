@@ -2,6 +2,11 @@ Lean proofs obtained and formalized with use of AI models, namely some combinati
 I've tried to assert the novelty of these proofs: all are pending comprehensive human validation and formal writeups.
 Each Lean file imports only Mathlib.
 
+<!-- symplectic-statistical-rigidity:start -->
+**Statistical tests for symplectic rigidity.** An answer to Dinov Problem 4.11 with an optimal three-probe capacity test, global Gaussian affine rigidity, and exact tomographic identification criteria. The package also proves an impossibility theorem for Problem 3.19. Written proofs with independent Lean checks of three supporting identities. [Proofs and scope](SymplecticStatisticalRigidity/README.md)
+<!-- symplectic-statistical-rigidity:end -->
+
+
 <!-- buffered-ritz-guarantees:start -->
 **Simons Problem 3.4: sharp buffered Ritz-value guarantees.** Sharp arbitrary-buffer rates for defective and reducing targets, exact unitary-attained peripheral disk radii, and a quadratic-versus-linear criterion for boundary eigenvalues. Written spectral proofs with three independent Lean checks of supporting identities. [Proofs and scope](BufferedRitzGuarantees/README.md)
 <!-- buffered-ritz-guarantees:end -->
