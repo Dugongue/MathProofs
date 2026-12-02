@@ -3011,3 +3011,8 @@ All four Lean files were checked with Lean 4.33.0 and Mathlib, including indepen
 <!-- priority-proofs-second-round:start -->
 - [Priority proofs, second round](PriorityProofsSecondRound/README.md) — codimension-two embedding hardness, mixed cup-polynomial extension, projective rational points, quadratic-order completion, rational separability, and five- and six-sign Hanner bounds.
 <!-- priority-proofs-second-round:end -->
+
+
+<!-- product-lipschitz-persistence:start -->
+- **[Uniform Lipschitz persistence on products](ProductLipschitzPersistence/)** — Written linear filling bounds in every homological degree, uniform across mapping components. The results cover non-scalable homogeneous targets under explicit conditions and the nine-dimensional product with a nonzero rational Whitehead product. An auxiliary Lean check covers minimal-model degree and cocycle coordinates.
+<!-- product-lipschitz-persistence:end -->
