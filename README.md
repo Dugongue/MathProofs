@@ -2925,3 +2925,8 @@ All four Lean files were checked with Lean 4.33.0 and Mathlib, including indepen
 <!-- cyclic-congruence-orientation:start -->
 - **[Quadratic slices and exact determinant characters](CyclicCongruenceOrientation/README.md)**. Hand proofs of ordinary TI reductions over F₃ using quadratic slices, ordered congruence, matrix multiplication slice algebras, intrinsic quotient factors, square-zero actions, and intersections of relations. The unrestricted reduction remains open.
 <!-- cyclic-congruence-orientation:end -->
+
+
+<!-- rademacher-hanner-four:start -->
+- **[Rademacher Hanner inequality for four functions](RademacherHannerFour/)** — Proof for both missing exponent ranges, with two exact polynomial certificate checkers, the equality cases, and a Lean audit of two algebraic lemmas.
+<!-- rademacher-hanner-four:end -->
