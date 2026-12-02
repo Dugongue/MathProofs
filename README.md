@@ -3129,3 +3129,8 @@ All four Lean files were checked with Lean 4.33.0 and Mathlib, including indepen
 <!-- grochow-milestones-2528-20261202:start -->
 - [Grochow problems 25–28](GrochowMilestones2528/README.md). Uniform NC disjoint-support and scoped abstract group decompositions, a deterministic approximation scheme for raw-table semigroup generation, direct biclique counting hardness on connected bipartite hosts, and conductor formulas for characteristic-three cubic systems. Written proofs, exact finite checks, and an audited Lean lemma.
 <!-- grochow-milestones-2528-20261202:end -->
+
+
+<!-- diagonal-conjugacy-certificates:start -->
+- [Polynomial certificates for conjugacy against a diagonal matrix](DiagonalConjugacyCertificates/DiagonalConjugacyCertificates.lean). The Lean proofs give a row identity, its factored-polynomial construction and a rational example.
+<!-- diagonal-conjugacy-certificates:end -->
