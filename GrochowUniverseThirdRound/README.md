@@ -1,0 +1,12 @@
+# Grochow research proofs, third round
+
+| Problem | Result |
+| --- | --- |
+| Directed real orbit-closure membership | Deterministic polynomial bit time for endpoint-closed targets and fixed-dimensional real slice parameters. The theorem permits fixed noncompact special-linear groups and has a corollary for arbitrary nonsingular forms on exceptional vertices of bounded total dimension. [Directed comparison](DirectedRealClosedTarget.md) |
+| Arithmetic matrix-pencil refutations | Sparse PC+INV with field equations on only the four original forward slice entries has size polynomial in the characteristic, the dimensions and the logarithm of the field order. The characteristic factor is unnecessary in the stated spectral cases and after a suitable rational slice-basis choice. [Arithmetic proofs](ArithmeticPencils.md) |
+| Robust recognition of binary affine polar graphs | For both form types, reconstruction and unique affine isometry extension hold after \(r\) deletions and at most \(e\) incident flips per survivor when \(r+8e<2^{d-1}\). Half of the vertices can already conceal the form type when there are no flips. [Affine polar decoding](AffinePolarDecoding.md) |
+| Low-degree graph modules on bounded twin-width hosts | Given width-\(w\) contraction sequences, determine exact multiplicities and directional module separation in \(2^{O(D\log(D+w+2))}n^{O(1)}\) bit time. The algorithm returns a compact orbit-sum generator. [Twin-width algorithm](TwinWidthGraphModules.md) |
+| Equations forcing simultaneous rank drop | Exactly \(qm\) equations of degrees prime to \(p\) suffice and are necessary for \(m\) generic \((q+1)\times q\) matrices, where \(q\) is a power of an odd prime \(p\). An integral formula gives the ambient Chow image for simultaneous rectangular rank loci at arbitrary sizes. [Cofactor theorem](PrimePowerCofactors.md) |
+| Strength and partition rank of quadratically paired quartics | A blockwise minimum computes both ranks for multilinear quartics with sufficiently high-rank independent pairings, with no change after allowing mixed-block homogeneous decompositions. [Quartic equality](QuarticPairedEquality.md) |
+
+The results are written proofs. Lean independently checked three supporting arithmetic lemmas in [PrimePowerIncidence.lean](PrimePowerIncidence.lean). The [graph controls](check_round3_graphs.py) and [sparse power controls](check_sparse_power.js) are finite checks of the indicated constructions and identities.

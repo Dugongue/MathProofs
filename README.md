@@ -3026,3 +3026,8 @@ All four Lean files were checked with Lean 4.33.0 and Mathlib, including indepen
 <!-- grochow-universe-second-round:start -->
 [Grochow research proofs, second round](GrochowUniverseSecondRound/README.md) covers polynomial sparse PC+INV for all geometric matrix pencils, real orbit-closure intersection with fixed noncompact shared slices, exact strength of the five-block determinant examples, invariant separation on monotone host classes, and decoding binary quadratic graphs. Written proofs with Lean-checked incidence arithmetic.
 <!-- grochow-universe-second-round:end -->
+
+
+<!-- grochow-universe-third-round:start -->
+[Grochow research proofs, third round](GrochowUniverseThirdRound/README.md) covers directed real orbit-closure membership, arithmetic matrix-pencil refutations, affine polar graph decoding, low-degree graph modules on twin-width hosts, simultaneous rank-drop equations, and an exact rank formula for quadratically paired quartics. Written proofs with Lean-checked incidence arithmetic.
+<!-- grochow-universe-third-round:end -->
