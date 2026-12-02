@@ -2987,3 +2987,8 @@ All four Lean files were checked with Lean 4.33.0 and Mathlib, including indepen
 <!-- rademacher-hanner-uniform:start -->
 - **[Rademacher Hanner bounds uniform in the number of signs](RademacherHannerUniform/)** — An unrestricted absolute interval below p = 3, explicit sufficient amplitude cones in both missing ranges, and Lean-checked integer inequalities for the rational margins.
 <!-- rademacher-hanner-uniform:end -->
+
+
+<!-- priority-proof-extensions:start -->
+- [Extensions to the MathProofs priority proofs](PriorityProofExtensions/README.md) — cup-polynomial extension, rank-two completion over imaginary quadratic orders, rational hardness at (4,7) and (5,7), the conditional reverse reduction, and larger Hanner exponent intervals.
+<!-- priority-proof-extensions:end -->
