@@ -3036,3 +3036,8 @@ All four Lean files were checked with Lean 4.33.0 and Mathlib, including indepen
 <!-- grochow-universe-third-round:start -->
 [Grochow research proofs, third round](GrochowUniverseThirdRound/README.md) covers directed real orbit-closure membership, arithmetic matrix-pencil refutations, affine polar graph decoding, low-degree graph modules on twin-width hosts, simultaneous rank-drop equations, and an exact rank formula for quadratically paired quartics. Written proofs with Lean-checked incidence arithmetic.
 <!-- grochow-universe-third-round:end -->
+
+
+<!-- grochow-universe-fourth-round:start -->
+[Grochow research proofs, fourth round](GrochowUniverseFourthRound/README.md) covers constructive real pencil and formed orbit degenerations, deterministic arithmetic IPS certificate construction, robust affine polar graph decoding and sharp binary thresholds, and exact ranks of complete triples and higher-order distinctness tensors. Written proofs with Lean-checked contraction arithmetic.
+<!-- grochow-universe-fourth-round:end -->
