@@ -2954,3 +2954,8 @@ All four Lean files were checked with Lean 4.33.0 and Mathlib, including indepen
 <!-- rademacher-hanner-four:start -->
 - **[Rademacher Hanner inequality for four functions](RademacherHannerFour/)** — Proof for both missing exponent ranges, with two exact polynomial certificate checkers, the equality cases, and a Lean audit of two algebraic lemmas.
 <!-- rademacher-hanner-four:end -->
+
+
+<!-- rademacher-hanner-extensions:start -->
+- **[Rademacher Hanner inequalities for five and more signs](RademacherHannerExtensions/)** — Unrestricted five-sign comparison for p ≥ 23/8, an explicit exponent interval for each finite length, and exact five-sign coefficient certificates in both missing ranges. Includes analytic proofs and a Lean audit of the tangent integration step.
+<!-- rademacher-hanner-extensions:end -->
