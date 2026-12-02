@@ -74,6 +74,10 @@ Each Lean file imports only Mathlib.
 ----------------------------------
 INFORMAL PROOFS (not formalized yet)
 
+<!-- rank-three-separator-circuits:start -->
+- [Rank-three determinantal circuits across separators](RankThreeSeparatorCircuits/README.md) gives exact separator rank and circuit formulas, a graph algorithm for fixed treewidth, sharp Hall circuit families, and a complete-anchor-stripe contraction to the tensor-product matroid. Written proofs with exact finite-field controls.
+<!-- rank-three-separator-circuits:end -->
+
 <!-- rational-tensor-formalization:start -->
 - [Lean formalization of rational tensor isomorphism descent](RationalTensorFormalization/README.md) verifies the orbit equations, exact rational witness search, and finite Galois cocycle criterion. The general arithmetic decision theorem remains an informal input.
 <!-- rational-tensor-formalization:end -->
