@@ -3100,3 +3100,8 @@ All four Lean files were checked with Lean 4.33.0 and Mathlib, including indepen
 <!-- invariant-subspace-crossovers:start -->
 [Invariant-subspace crossovers](InvariantSubspaceCrossovers/README.md) proves density of transitive quasinilpotent generators in simple AF algebras, projective-scheme universality near diagonal operator pairs, tracial moment and visibility extensions, and exact rational block-degeneration results. Written proofs with independently Lean-checked finite algebra lemmas.
 <!-- invariant-subspace-crossovers:end -->
+
+
+<!-- matrix-trace-identities:start -->
+- [Trace identities for pairs of idempotent matrices](MatrixTraceIdentities/IdempotentTraceIdentities.lean) and [bounded integer combinations with prescribed traces](MatrixTraceIdentities/TraceResponses.lean).
+<!-- matrix-trace-identities:end -->
