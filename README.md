@@ -3006,3 +3006,8 @@ All four Lean files were checked with Lean 4.33.0 and Mathlib, including indepen
 <!-- rademacher-hanner-moment-bounds:start -->
 - **[Rademacher Hanner inequalities from sharp Khintchine bounds](RademacherHannerMomentBounds/)** — The unrestricted comparison for every finite length at p ≥ 2.587, lower-range cancellation and integer amplitude cones, binary–ternary equal merges, and a wider five-sign certificate. Exact rational replays and auxiliary Lean audits are included.
 <!-- rademacher-hanner-moment-bounds:end -->
+
+
+<!-- priority-proofs-second-round:start -->
+- [Priority proofs, second round](PriorityProofsSecondRound/README.md) — codimension-two embedding hardness, mixed cup-polynomial extension, projective rational points, quadratic-order completion, rational separability, and five- and six-sign Hanner bounds.
+<!-- priority-proofs-second-round:end -->
