@@ -2,6 +2,11 @@ Lean proofs obtained and formalized with use of AI models, namely some combinati
 I've tried to assert the novelty of these proofs: all are pending comprehensive human validation and formal writeups.
 Each Lean file imports only Mathlib.
 
+<!-- one-value-integral-pairings:start -->
+**One prescribed value of an integral pairing.** Scalar rank gives P, NP-completeness, and computably enumerable completeness at ranks at most one, two, and at least three. For two simultaneous outputs, normal rank at least nine suffices for computably enumerable completeness. Written proofs, exact controls, and four Lean-checked arithmetic lemmas. [Proofs and scope](OneValueIntegralPairings/README.md)
+<!-- one-value-integral-pairings:end -->
+
+
 <!-- top-ten-proof-crossovers:start -->
 **Crossovers from the MathProofs top ten.** Undecidability with six fixed nonunit lattice-area measurements, fixed-dimensional Hamiltonian identifiability, polynomial exact recognition of saturated tensor networks, and sharp phase-learning bounds. Written proofs with exact replays and independently Lean-checked Hamiltonian arithmetic. [Proofs and scope](TopTenProofCrossovers/README.md)
 <!-- top-ten-proof-crossovers:end -->
