@@ -69,6 +69,10 @@ Each Lean file imports only Mathlib.
 ----------------------------------
 INFORMAL PROOFS (not formalized yet)
 
+<!-- rational-tensor-formalization:start -->
+- [Lean formalization of rational tensor isomorphism descent](RationalTensorFormalization/README.md) verifies the orbit equations, exact rational witness search, and finite Galois cocycle criterion. The general arithmetic decision theorem remains an informal input.
+<!-- rational-tensor-formalization:end -->
+
 <!-- chen-zhao-6-1-counterexample:start -->
 * [Counterexample to equality of homogeneous strength and partition rank](StrengthPartitionRank/Counterexample/Counterexample.md) — Negative answer to Chen–Zhao Question 6.1. Over every field an explicit six-block multilinear form has homogeneous strength 3 and partition rank 4. The proof is written, with [Lean checks for the determinant identity](StrengthPartitionRank/Counterexample/DeterminantPfaffian.lean) and [the finite cut counts](StrengthPartitionRank/Counterexample/CutMasks.lean).
 <!-- chen-zhao-6-1-counterexample:end -->

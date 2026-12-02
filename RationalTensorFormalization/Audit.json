@@ -1,0 +1,274 @@
+{
+  "integration_axiom_audit": "TIMED_OUT",
+  "mode": "Independent source and imported-declaration audits",
+  "audit_driver_sha256": "e7cf9d459d3757c3c1257e70a1270c26a041c1b0410d5409b7e606f235bd15b9",
+  "sources": [
+    {
+      "file": "Search.lean",
+      "sha256": "a61e2b7ccb0dea18520af6bb4c79d2e03f1ad53139b3abb09227d9ef00a0206e",
+      "olean_sha256": "578bf25d0414f2f33aaf61da40156dca2d0d4b3ba2be8292ca3ddf7431301ff6"
+    },
+    {
+      "file": "RationalCode.lean",
+      "sha256": "360e989e4bc7ebf960b4c34cada7c45e164b9c6db9cd53870adb03de61416f8f",
+      "olean_sha256": "ddf425b8c41d7f0cefe44a277afc0e2a119008735343d5767d677ec6913d4d1e"
+    },
+    {
+      "file": "TensorEncoding.lean",
+      "sha256": "3c03efec9a507b21f2815f8c9b31dd7cfe01718d00816d8340867aa32a6b4e13",
+      "olean_sha256": "98a39cd1b9becee03a94af10b260496b6ee0d20375012c2520e73b191ed2e1c5"
+    },
+    {
+      "file": "RawTensorSearch.lean",
+      "sha256": "22fb171fda7d90f36ef0f29f94e79edde5cec7743682fcb73347b8dc69951627",
+      "olean_sha256": "76b0c7fc0b932086c71a55e66d6bca725524e093ee0a1974e646901028e0df2b"
+    },
+    {
+      "file": "Geometry.lean",
+      "sha256": "52d84920681ae2608a689fdfbb04fa7a1215db2bbd9fee56c767354c88507097",
+      "olean_sha256": "d897d39e87ffecfcd8cf674f09ca7c4750eb3042d1fb5eb86ec5474292cc5ce8"
+    },
+    {
+      "file": "GeometryComputability.lean",
+      "sha256": "f4ad4b1ccef188aa1c9f3a9aef3ef963eff7573ed6d14a1f4c28cfb9a198c59c",
+      "olean_sha256": "a8507d53ceda7537dbb3681ebc5178f8f5ae7fb8b16870b4c89819a1cfcca524"
+    },
+    {
+      "file": "GeometryComputabilitySearch.lean",
+      "sha256": "617d65fa27459d790e1c9566b10a2b0b11af430ca82c5752fc4a8f650362ff58",
+      "olean_sha256": "c2340b552e47f70d218de0a6a35f32b9469d199351b7ff128a11741dc12f0929"
+    },
+    {
+      "file": "GaloisTransport.lean",
+      "sha256": "6f96b1f325c733ff33b15318c55f00146486c8b5719a24d7e61dfb5eb6f291f9",
+      "olean_sha256": "bf85a0c73c6634dd9102c7145c8688dc1f0d026ce6acc156f435d3c3b85f3582"
+    },
+    {
+      "file": "Assembly.lean",
+      "sha256": "ddf8a0c95e1af2702f8d2dadc65fbd4b825f6945728c42c7cea31f233f0fa723",
+      "olean_sha256": "5ff55725605a799637a40a478da113ae79cb9dadc667cf2fcaf9185eecf804a9"
+    },
+    {
+      "file": "GeometryCompiler.lean",
+      "sha256": "e7cf9d459d3757c3c1257e70a1270c26a041c1b0410d5409b7e606f235bd15b9",
+      "olean_sha256": "07a864130836527d11592ff20431a03180fc23438c26c43462b5456fbdd633bb"
+    },
+    {
+      "file": "ArithmeticSpecial.lean",
+      "sha256": "73d7333846ea5e4dfdfe6999105b7d910a3d3d42a713eab608358a4734204965"
+    },
+    {
+      "file": "FinitePresentation.lean",
+      "sha256": "6c8caeea5072d98c2f685ca59e3c54ecf3e8466770b325c3bcf1fb9b4b9c2640"
+    }
+  ],
+  "lean_version": "4.33.0",
+  "mathlib_commit": "db584cd6d46c92f209a44c0f1c829460d327499d",
+  "theorems": [
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "theorem": "RationalTensorTI.map_action"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "theorem": "RationalTensorTI.isomorphic_iff_unit_matrices"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "theorem": "RationalTensorTI.exists_equations_solution_iff"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "theorem": "RationalTensorTI.rational_equations_solution_iff"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "theorem": "RationalTensorTI.equationExpr_eq"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "theorem": "RationalTensorTI.eval_equationExpr"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "theorem": "RationalTensorTI.exists_assignment_iff"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "theorem": "RationalTensorTI.Arithmetic.finiteQuotientCheck_iff"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "theorem": "RationalTensorTI.Arithmetic.additive_cocycle_trivial"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "theorem": "RationalTensorTI.Arithmetic.split_torus_cocycle_trivial"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "theorem": "RationalTensorTI.Arithmetic.general_linear_cocycle_trivial"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "theorem": "RationalTensorTI.Arithmetic.finiteQuotientCheck_splitLinearKernel_iff"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "theorem": "RationalTensorGeometry.geometric_certificate_dichotomy"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "theorem": "RationalTensorGeometry.Sparse.equal_iff"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "theorem": "RationalTensorGeometry.Sparse.interpret_multiply"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "theorem": "RationalTensorGeometry.Sparse.geometricSolvable_iff_exists_checkPositive"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "theorem": "RationalTensorGeometry.Sparse.not_geometricSolvable_iff_exists_checkNegative"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "theorem": "RationalTensorPresentation.prim_productVector"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "theorem": "RationalTensorPresentation.prim_applyVector"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "theorem": "RationalTensorPresentation.prim_checkFieldMap"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "theorem": "RationalTensorPresentation.checkFieldMap_iff"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "theorem": "RationalTensorPresentation.exists_fieldMap_code"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "theorem": "RationalTensorPresentation.exists_basis_tables"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "theorem": "RationalTensorPresentation.prim_checkFieldInverse"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "theorem": "RationalTensorPresentation.exists_fieldInverse_code_iff"
+    }
+  ],
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ]
+}
