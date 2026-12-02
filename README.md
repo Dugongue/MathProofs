@@ -94,6 +94,10 @@ Each Lean file imports only Mathlib.
 ----------------------------------
 INFORMAL PROOFS (not formalized yet)
 
+<!-- further-hilbert-grochow:start -->
+- [Further Hilbert-space crossovers in the Grochow portfolio](FurtherHilbertGrochow/README.md) — a common invariant lattice for every analytic germ, unitary equivalence of UHF generators, transitive tensor components, optimal partial-transpose measurements, and literal binary nilpotent-power observations. Written proofs with finite Lean identities.
+<!-- further-hilbert-grochow:end -->
+
 <!-- hilbert-grochow-crossovers:start -->
 - [Hilbert-space crossovers in the Grochow portfolio](HilbertGrochowCrossovers/README.md) — tensor transitivity and optimal probes, fixed-spectrum complexity, nilpotent-power observations, and real arithmetic towers. Written proofs with Lean-checked finite identities.
 <!-- hilbert-grochow-crossovers:end -->
