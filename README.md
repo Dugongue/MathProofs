@@ -3081,3 +3081,8 @@ All four Lean files were checked with Lean 4.33.0 and Mathlib, including indepen
 <!-- determinant-code-tensor-routes-20261202:start -->
 - [Determinant recovery, code lattices, and tensor flattenings](DeterminantCodeAndTensorRoutes/README.md). Deterministic affine determinant recovery with formal PIT in every fixed characteristic, uniform code-to-lattice reductions, a sharp even-dimensional Koszul ceiling, and modular semisimple Lie graph encodings. Written proofs, exact finite controls and Lean coefficient identities.
 <!-- determinant-code-tensor-routes-20261202:end -->
+
+
+<!-- sparse-conjugacy-combinatorial-bounds-20261202:start -->
+- [Sparse conjugacy, determinant cuts, polar decoding, and matching projections](SparseConjugacyAndCombinatorialBounds/README.md). Near-quartic dense conjugacy cases, a complete optimal det5 partition decomposition classification, improved ternary polar graph decoding, and lower bounds for repeated-label Boolean matching projections. Written proofs, exact finite controls and Lean identities.
+<!-- sparse-conjugacy-combinatorial-bounds-20261202:end -->
