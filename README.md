@@ -3021,3 +3021,8 @@ All four Lean files were checked with Lean 4.33.0 and Mathlib, including indepen
 <!-- grochow-universe-advances:start -->
 - **[Tensor ranks, isomorphism, and algebraic proof complexity](GrochowUniverseAdvances/)** — Two rank-comparison questions, exact four-block border gaps, form-preserving fixed-slice algorithms, sparse pencil refutations, and graph separation and reconstruction. Written proofs with supporting Lean identities and exact graph controls.
 <!-- grochow-universe-advances:end -->
+
+
+<!-- grochow-universe-second-round:start -->
+[Grochow research proofs, second round](GrochowUniverseSecondRound/README.md) covers polynomial sparse PC+INV for all geometric matrix pencils, real orbit-closure intersection with fixed noncompact shared slices, exact strength of the five-block determinant examples, invariant separation on monotone host classes, and decoding binary quadratic graphs. Written proofs with Lean-checked incidence arithmetic.
+<!-- grochow-universe-second-round:end -->
