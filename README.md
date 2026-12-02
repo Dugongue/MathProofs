@@ -2968,3 +2968,8 @@ All four Lean files were checked with Lean 4.33.0 and Mathlib, including indepen
 <!-- rational-diophantine-pl-embedding:start -->
 - [Rational Diophantine hardness of PL embeddability](RationalDiophantinePLEmbedding/README.md) — a polynomial-time hardness reduction in the stated range and a signed-quadratic special case in dimension seven.
 <!-- rational-diophantine-pl-embedding:end -->
+
+
+<!-- rademacher-hanner-uniform:start -->
+- **[Rademacher Hanner bounds uniform in the number of signs](RademacherHannerUniform/)** — An unrestricted absolute interval below p = 3, explicit sufficient amplitude cones in both missing ranges, and Lean-checked integer inequalities for the rational margins.
+<!-- rademacher-hanner-uniform:end -->
