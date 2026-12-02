@@ -1,0 +1,67 @@
+{
+  "lean_version": "4.33.0",
+  "scope": "Finite companion identities. The written main theorems are separate.",
+  "sources": [
+    {
+      "file": "RealCompanion.lean",
+      "sha256": "cd81b0929d45e8c3e4ec13238eba92b87d6cb17409626ce4e482b4e24ab2d946",
+      "axioms": {
+        "HilbertGrochow.conjugatePairBlock_annihilates": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "HilbertGrochow.orderedAction_annihilates": []
+      }
+    },
+    {
+      "file": "TensorReach.lean",
+      "sha256": "01051c8365ee1658b043e808a8ef32ebe781b72a53516699671e64a16ff87edb",
+      "axioms": {
+        "TensorReach.lowest_component_mul": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "TensorReach.exists_low_product_coeff": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "TensorReach.exists_product_coeff_in_box": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "TensorReach.exists_tensor_reach_shift": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "tensor_reach_independent_restatement": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "file": "CyclicWrap.lean",
+      "sha256": "369db8ad2721f98630036bb384565626702ffe4cd61abed353abb23c9862e8ed",
+      "axioms": {
+        "NilpotentPowerCompletion.wrap_square": [
+          "propext",
+          "Quot.sound"
+        ],
+        "NilpotentPowerCompletion.wrap_even_power": [
+          "propext",
+          "Quot.sound"
+        ],
+        "NilpotentPowerCompletion.wrap_nilpotent": [
+          "propext",
+          "Quot.sound"
+        ]
+      }
+    }
+  ]
+}

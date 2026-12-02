@@ -94,6 +94,10 @@ Each Lean file imports only Mathlib.
 ----------------------------------
 INFORMAL PROOFS (not formalized yet)
 
+<!-- hilbert-grochow-crossovers:start -->
+- [Hilbert-space crossovers in the Grochow portfolio](HilbertGrochowCrossovers/README.md) — tensor transitivity and optimal probes, fixed-spectrum complexity, nilpotent-power observations, and real arithmetic towers. Written proofs with Lean-checked finite identities.
+<!-- hilbert-grochow-crossovers:end -->
+
 <!-- matrix-multiplication-border-rank:start -->
 - [Exact deletion tests for 3x3 matrix multiplication](MatrixMultiplicationBorderRank/README.md) prove that Smirnov's coordinate supports require twenty terms with arbitrary coefficients and repeated support patterns. The notes also give exact one-mode refit obstructions and a length-seventeen Borel-fixed classification. The unrestricted complex border rank remains open.
 <!-- matrix-multiplication-border-rank:end -->
