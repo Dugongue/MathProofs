@@ -2963,3 +2963,8 @@ All four Lean files were checked with Lean 4.33.0 and Mathlib, including indepen
 <!-- rademacher-hanner-extensions:start -->
 - **[Rademacher Hanner inequalities for five and more signs](RademacherHannerExtensions/)** — Unrestricted five-sign comparison for p ≥ 23/8, an explicit exponent interval for each finite length, and exact five-sign coefficient certificates in both missing ranges. Includes analytic proofs and a Lean audit of the tangent integration step.
 <!-- rademacher-hanner-extensions:end -->
+
+
+<!-- rational-diophantine-pl-embedding:start -->
+- [Rational Diophantine hardness of PL embeddability](RationalDiophantinePLEmbedding/README.md) — a polynomial-time hardness reduction in the stated range and a signed-quadratic special case in dimension seven.
+<!-- rational-diophantine-pl-embedding:end -->
