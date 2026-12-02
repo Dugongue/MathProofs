@@ -59,6 +59,11 @@ Each Lean file imports only Mathlib.
 ----------------------------------
 INFORMAL PROOFS (not formalized yet)
 
+<!-- strength-two-four-block-quartics:start -->
+* [Strength two for four-block and five-block forms](StrengthPartitionRank/StrengthTwoMultilinearForms.md) — AI-assisted algebraic proof that homogeneous strength and partition rank agree at strength at most two over every field for four and five blocks. Includes the all-order two-quadratic-factor case and formal one-parameter limits for quartics. [Lean checks for determinant identities](StrengthPartitionRank/DeterminantIdentities.lean).
+<!-- strength-two-four-block-quartics:end -->
+
+
 <!-- rational-tensor-transporters:start -->
 - [Tensor isomorphism over number fields](RationalTensorTransporters/Results.md) follows from Sarkisyan's unconditional Galois cohomology algorithm. The companion notes give a finite arithmetic test and explicit rational tensors that are equivalent over every completion and inequivalent over the rationals. Informal arithmetic proofs, a Lean-checked descent lemma, and an exact example checker.
 <!-- rational-tensor-transporters:end -->
