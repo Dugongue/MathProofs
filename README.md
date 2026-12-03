@@ -3471,3 +3471,8 @@ If the selected prime set varies while $H$ stays fixed, the least prime $p<g$ on
 
 </details>
 <!-- grochow-observation-geometry:end -->
+
+
+<!-- observation-precision-crossovers:start -->
+- [Observation precision in algebras, topology, and graphs](ObservationPrecisionCrossovers/ObservationCrossover.lean). Quadratic modular precision is necessary and sufficient up to constants for reconstructing two-step algebras. Normalized modular comparison is polynomial-time at bounded product-space dimension. Relative homotopy counts in dimension three recover tensor-isomorphism-complete algebra data. Further theorems classify modular lift counts and realize arbitrary finitely supported graph prime-power thresholds. Lean checks the polynomial and arithmetic identities used in the reconstructions.
+<!-- observation-precision-crossovers:end -->
