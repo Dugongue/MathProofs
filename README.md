@@ -3189,3 +3189,8 @@ Lean checks the Boolean extraction and final relation test. The geometry and com
 
 [Mathematical proofs and Lean certificate](LensMetaTheorems/LensObstructionAlgebra.lean)
 <!-- lens-obstruction-meta-theorems:end -->
+
+
+<!-- rank-two-update:start -->
+- [Rank-two updates](RankTwoUpdate/RankTwoUpdate.lean). The Lean theorem characterizes the fixed vectors of a two-covector update that acts by a common scalar on its spanning vectors.
+<!-- rank-two-update:end -->
