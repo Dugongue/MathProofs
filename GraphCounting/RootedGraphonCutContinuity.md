@@ -1,5 +1,7 @@
 # Cut-norm continuity of rooted homomorphism densities
 
+See also: [RootedGraphonCut](../RootedGraphonCut/README.md) treats the same cut-continuity question for two-root densities, with Lean files.
+
 Let $F=(V,E)$ be a finite simple graph, let $R\subseteq V$ be its set of labelled vertices, and put $m=|E|$. For a symmetric measurable kernel $W:[0,1]^2\to[-1,1]$ define the rooted function
 \[
 T_R(F,W)(x_R)=\int_{[0,1]^{V\setminus R}}\prod_{ij\in E} W(x_i,x_j)\,dx_{V\setminus R}.

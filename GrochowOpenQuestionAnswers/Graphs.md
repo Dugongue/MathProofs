@@ -1,5 +1,7 @@
 # Equal multiplicities for two symmetry-characterized graphs
 
+See also: [GrochowFurtherClosures/Graphs.md](../GrochowFurtherClosures/Graphs.md) answers the same Grochow–Urisman Question 1.8, with Golay graph pairs and modulo complementation.
+
 ## Grochow–Urisman Question 1.8
 
 Both parts of [Question 1.8, version 2](https://arxiv.org/html/2606.26244v2#S1.SS3) have negative answers. The 243-vertex Berlekamp–van Lint–Seidel graph and its Delsarte dual are symmetry-characterized and have identical full multiplicity data in the sense of [Theorem 6.5](https://arxiv.org/html/2606.26244v2#S6.SS3). The two graphs remain nonisomorphic when either may be complemented.

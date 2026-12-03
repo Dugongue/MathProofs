@@ -1,5 +1,7 @@
 # Prescribing the absolute order of maximal minors
 
+See also: [AllMinorOrdersAndStaircase](../AllMinorOrdersAndStaircase/README.md) treats the same ordering question for all minors, not only maximal ones.
+
 Every strict order of the absolute maximal minors of a real \(r\times n\) matrix occurs exactly when \(\min(r,n-r)\le 1\) or \((r,n)=(2,4)\), with \(1\le r\le n\).
 
 [The complete informal proof](MaximalMinorOrdering.md) gives the classification in all ranks. Two Mathlib-only Lean files cover the key low-dimensional cases.

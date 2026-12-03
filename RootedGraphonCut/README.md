@@ -1,5 +1,7 @@
 # Cut continuity of two-root homomorphism densities
 
+See also: [GraphCounting/RootedGraphonCutContinuity.md](../GraphCounting/RootedGraphonCutContinuity.md) treats the same cut-continuity question for rooted densities.
+
 Let F be a finite simple graph with two labeled roots. For symmetric measurable kernels U and W on the unit interval taking values in [-1, 1], the rectangular cut norm of the difference of their rooted densities is at most 4 times the number of edges of F times the rectangular cut norm of U-W. Both norms are in common coordinates.
 
 The proof telescopes by replacing one edge factor at a time. Conditioning on every coordinate except the endpoints of the current edge factors the other weights into one function of each endpoint. The signed testing estimate then bounds that term. Fubini converts the resulting weighted estimate into the rooted rectangle estimate. The proof includes a product-box estimate for any finite root set. [MathOverflow question](https://mathoverflow.net/questions/407316)

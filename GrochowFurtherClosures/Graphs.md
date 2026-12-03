@@ -1,5 +1,7 @@
 # Graph multiplicities fail even modulo complementation
 
+See also: [GrochowOpenQuestionAnswers/Graphs.md](../GrochowOpenQuestionAnswers/Graphs.md) gives an earlier negative answer to the same Question 1.8.
+
 **Theorem.** Grochow–Urisman Open Question 1.8 has a negative answer in both formulations, even when a graph is compared only with graphs outside its isomorphism and complementation class. There are explicit pairs on 243 and 2048 vertices such that both graphs are characterized by their symmetries and the pair has no representation-theoretic multiplicity obstruction. This is an informal proof. [Grochow–Urisman, Theorem 1.5 and Open Question 1.8](https://arxiv.org/html/2606.26244v2#S1.SS3).
 
 ## An affine cycle-index identity
