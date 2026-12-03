@@ -34,7 +34,7 @@ Order parameter: cup square e^2 = p_{c/2} (quadratic). b_1 counts the number of 
  38        P     dec/N    ?     ?     U     U         U     U
  58        P     dec/N    ?     U     U     U         U     U
 ```
-- d = 1: linear Diophantine systems in P (Smith normal form). KNOWN.
+- d = 1: over Z, linear Diophantine systems are in P (Smith normal form). Over N this column is integer programming, which is NP-complete. KNOWN. (Correction: the table's d = 1 column is the Z answer.)
 - d = 2: decidable (Siegel 1972; Grunewald–Segal for one equation), NP-hard already for a x^2 + b y = c (Manders–Adleman 1978). KNOWN. NP membership of one general quadratic in many variables: OPEN (same gap as our D1 b_1=1).
 - d = 3: decidability OPEN for every n >= 2 (n = 2 is a question on cubic curves; general n open).
 - d = 4: U with 58 variables (Jones 1982 table (recall): (4,58),(8,38),(12,32),(16,29),(20,28),(24,26),(28,25),(36,24),(96,21),(2668,19),(2e5,14),(6.6e43,13),(1.3e44,12),(4.6e44,11),(8.6e44,10),(1.6e45,9)). Over Z: 11 unknowns (Sun 2021). 

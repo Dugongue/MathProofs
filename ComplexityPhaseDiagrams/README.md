@@ -8,6 +8,7 @@
 
 | File | Contents |
 |---|---|
+| [demo.html](demo.html) | Interactive visual demo: six diagrams (immersion, hard-core model, one-weight counting, (2+p)-SAT, the Diophantine staircase, the immanant dial) and the laws. Download and open in a browser. |
 | [FrameworkAndLaws.md](FrameworkAndLaws.md) | Definitions; the universal laws (convexity, Lipschitz boundaries, WQO finiteness, realisability, join law, cone propagation); which physics analogies fail |
 | [Atlas.md](Atlas.md) | 14 multi-parameter diagrams drawn from known theorems and from [ImmersionCutoffExtensions](../ImmersionCutoffExtensions/README.md); empirical cross-diagram laws |
 | [ProblemsAsDials.md](ProblemsAsDials.md) | Algebraic dials: #CSP/Holant signature space, holographic symmetry, spin systems, immanants and the q-permanent |
