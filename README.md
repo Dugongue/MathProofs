@@ -3530,3 +3530,12 @@ For a primary factor $m=\ell^a$ of $q-1$, the unit $z=1+t$ in $\mathbb F_\ell[t]
 <!-- lens-four-constructions:start -->
 - [Four constructions for lifting problems](LensFourConstructions/LensFourConstructions20261203.lean). Written arguments eliminate an auxiliary Postnikov class, recover a finite homotopy type from its free loop space with a power operator, compute rational and prime-to-monodromy modular gluing ranks, and give a randomized approximation scheme for unmarked bilinear lift counts under a rank-spread promise. Lean verifies the equivalence of strict solution fibres under translation.
 <!-- lens-four-constructions:end -->
+
+
+<!-- tensor-orientation-periods:start -->
+### Determinant shifts and rational tensor orbits
+
+A coloring of a finite group has trivial right-translation stabilizer exactly when every shift of prime order changes some color. The [Lean proofs](TensorOrientationPeriods/OrientationPeriods.lean) verify this equivalence and the surjectivity of the abelian group map sending three sandwich parameters to their determinant exponents.
+
+For ordered tensors over a fixed finite field, translating incomplete isomorphism comparisons by every determinant triple separates the special-linear classes exactly when their common coloring detects every prime-order shift in the quotient by the ordinary stabilizer determinant image. In a written application, the direct sum of the matrix multiplication tensors of types (t, t, t) and (t, t, 2t) has determinant image equal to three independent copies of the subgroup of t-th powers. Taking t = q − 1 gives the maximum possible number of rational orientations. After extension of degree k, the number of distinct classes among the original orientations is ((q − 1) / gcd(q − 1, k))³. The tensor applications have written proofs. The unrestricted polynomial reduction remains open.
+<!-- tensor-orientation-periods:end -->
