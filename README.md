@@ -3549,3 +3549,8 @@ For ordered tensors over a fixed finite field, translating incomplete isomorphis
 <!-- lens-infinite-tests:start -->
 - [Infinite families of tests](LensInfiniteTests/LensInfiniteTests20261203.lean). The written proofs recover odd-order finite homotopy types from unweighted counts, give uniform approximation bounds for bilinear rank tests, compile signed integral difference systems to a common finite precision, and classify the homomorphism problems of functional digraphs by their finite orbit lengths. Lean verifies the minimal-divisor criterion used in the classification.
 <!-- lens-infinite-tests:end -->
+
+
+<!-- lens-uniform-tensor-covers:start -->
+- [Uniform covers for special-linear tensor isomorphism](LensUniformTensorCovers/Proof.md). Finite separating subfamilies, an exact determinant cutoff for products of finite fields, and a polynomial comparison for mixtures with small residual blocks.
+<!-- lens-uniform-tensor-covers:end -->
