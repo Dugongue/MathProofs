@@ -3171,3 +3171,8 @@ A prime quotient of any nonzero obstruction group yields an exact nearest-codewo
 
 [Lean verification and mathematical proofs](TopSimplexDeletion/TopSimplexDeletion.lean)
 <!-- top-simplex-deletion-classification:end -->
+
+
+<!-- quadratic-cone-recognition:start -->
+- [Quadratic cone rigidity](QuadraticConeRecognition/QuadraticConeRecognition.lean). In a hyperbolic splitting, a quadratic expression vanishing on the singular cone is proportional to the original expression if the residual singular cone spans the residual space, or if the residual form is anisotropic and the field has at least three nonzero elements.
+<!-- quadratic-cone-recognition:end -->
