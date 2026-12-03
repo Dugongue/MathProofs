@@ -2686,6 +2686,11 @@ Pending formalizations:
 <!-- smooth-immersion-cutoff:end -->
 
 
+<!-- immersion-cutoff-extensions:start -->
+- [Extensions of the sharp smooth immersion cutoff](ImmersionCutoffExtensions/README.md). For any fundamental group the even-codimension cutoff drops to 2c / 2c + 1; embeddability with boundary is halting-complete from dimension 3c + 3; locally flat PL codimension two is halting-complete from dimension 5; polynomial time below 2c and NP-hardness at the first row with fundamental group Z; the two-row case is equivalent to pairs of integral quadratic equations. Written proofs for independent review.
+<!-- immersion-cutoff-extensions:end -->
+
+
 <!-- extension-lifting-examples:start -->
 - [Three examples for the Extension and Lifting Project](ExtensionLiftingExamples/README.md). Informal proofs of a dimension-six smooth lifting cutoff, a dimension-eight NP-complete sign-twisted problem, and fixed relative smooth embedding hardness.
 <!-- extension-lifting-examples:end -->
