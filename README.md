@@ -3539,3 +3539,8 @@ A coloring of a finite group has trivial right-translation stabilizer exactly wh
 
 For ordered tensors over a fixed finite field, translating incomplete isomorphism comparisons by every determinant triple separates the special-linear classes exactly when their common coloring detects every prime-order shift in the quotient by the ordinary stabilizer determinant image. In a written application, the direct sum of the matrix multiplication tensors of types (t, t, t) and (t, t, 2t) has determinant image equal to three independent copies of the subgroup of t-th powers. Taking t = q − 1 gives the maximum possible number of rational orientations. After extension of degree k, the number of distinct classes among the original orientations is ((q − 1) / gcd(q − 1, k))³. The tensor applications have written proofs. The unrestricted polynomial reduction remains open.
 <!-- tensor-orientation-periods:end -->
+
+
+<!-- lens-four-frontiers:start -->
+- [Lifting cutoffs, free-loop reconstruction, gluing tests and bilinear counts](LensFourFrontiers/LensFourFrontiers20261203.lean). The written proofs classify homogeneous first-Bockstein lifting over a point with a common even generator degree, establish free-loop cancellation for specified finite homotopy types, bound the size of complete gluing tests, and separate full from left-punctured bilinear approximation under a common minimum-rank promise. Lean verifies the finite interpolation identity used in the gluing proof.
+<!-- lens-four-frontiers:end -->
