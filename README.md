@@ -3394,3 +3394,15 @@ If an $E$-linear $D_i$ conjugates this block to $\lambda(\Phi+bI)$, its equation
 
 These results have written mathematical proofs only. No formal verification or claim of novelty is made.
 <!-- tensor-determinant-characters-regular-pencils:end -->
+
+
+<!-- github-lean-proof-crossovers:start -->
+### Crossovers with published Lean proofs
+
+- [Exact cap sizes on rank-one tensor cones](GitHubProofCrossovers/Algebra.md). A field-multiplication map attains the ruling bound on the entire affine and projective Segre variety. The proof includes exact variants for bounded occupancy on a line and for prescribing the origin. The same note gives a Lean-checked multiplicity bound for high-degree vertices in majority levels of cubic bent functions.
+- [Boundary-preserving cochain repair](GitHubProofCrossovers/Relative.md). Bounded-degree coboundary expansion gives uniform repair with fixed values on a positive fraction of disjoint marked top faces. Lean checks the additive repair step.
+- [Planar distances in bent Cayley graphs](GitHubProofCrossovers/Geometry.md). After keeping any positive fraction of vertices and changing fewer than half the retained adjacencies per vertex, almost every pin still determines \(N^{1-o(1)}\) incident lengths in every injective planar placement.
+- [Graph invariant profiles and spectral canonization](GitHubProofCrossovers/Graph.md). Cycles and thetas determine low-degree invariant profiles on regular high-girth graphs. On promised Cartesian products of cycles the adjacency spectrum determines a canonical labeled graph, and the first differing factor length is the exact invariant-separation degree.
+
+The notes state the scope of each proof and distinguish written arguments from the audited Lean components.
+<!-- github-lean-proof-crossovers:end -->
