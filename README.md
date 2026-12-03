@@ -3411,3 +3411,8 @@ The notes state the scope of each proof and distinguish written arguments from t
 <!-- cup-polynomial-lifting:start -->
 - [Sharp dimension cutoff for relative lifting with a cup-polynomial invariant](CupPolynomialLifting/CupPolynomialLifting.lean). For a single even integral first-stage generator, torsion nonlinear coefficients give decidability in all dimensions of the two-stage target. An infinite-order nonlinear coefficient gives computable-enumerability completeness at the obstruction degree, even with a fixed marking. The file contains the written topological proof and a Lean proof of the finite residue test.
 <!-- cup-polynomial-lifting:end -->
+
+
+<!-- fixed-map-threshold:start -->
+- [The first undecidable dimension of relative lifting through a fixed map](FixedMapThreshold/FixedMapThreshold.lean). For finite simply connected total space and base with simply connected homotopy fibre, the first rational Moore-Postnikov stage without a fibrewise Mal'cev operation determines the exact undecidability threshold. The file includes the written classification and a Lean proof of the cancellation calculation.
+<!-- fixed-map-threshold:end -->
