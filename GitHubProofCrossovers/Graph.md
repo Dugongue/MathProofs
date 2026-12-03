@@ -85,7 +85,7 @@ In the switched graph they are \(34,3\,10,57,58,78\), where \(3\,10\) denotes \(
 
 ## Converting a complete invariant into a canonical toroidal grid
 
-For connected graphs promised to be Cartesian products of cycles \(C_\ell\) with \(\ell\ge3\), the adjacency characteristic polynomial is a complete invariant. A deterministic polynomial-time algorithm takes that polynomial alone and outputs a canonical labeled representative. This gives a concrete spectral inversion on a length-preserving graph class for the complete-invariant question in the December 2 portfolio's entry #4. [Fortnow–Grochow, Question 5.10](https://arxiv.org/html/0907.4775v2#S5)
+For connected graphs promised to be Cartesian products of cycles \(C_\ell\) with \(\ell\ge3\), the adjacency characteristic polynomial is a complete invariant. A deterministic polynomial-time algorithm takes that polynomial alone and outputs a canonical labeled representative. This gives a concrete spectral inversion on a length-preserving graph class for the complete-invariant question. [Fortnow–Grochow, Question 5.10](https://arxiv.org/html/0907.4775v2#S5)
 
 Write \(N=|V(G)|\), and let \(r\) be the number of cycle factors. The polynomial gives \(N\) and normalized moments \(\mu_k(G)=\operatorname{tr}(A_G^k)/N\) by Newton identities. In this class \(\mu_2=2r\). Put
 \[

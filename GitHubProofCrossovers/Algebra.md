@@ -1,14 +1,14 @@
 # High-degree vertices in the majority levels of cubic bent functions
 
-The December 2 portfolio ranks bent-function codes and designs at #24. The December portfolio references here follow reports/MathProofs-proof-ranking-2026-12-02.html. Combining its exact Walsh formula for the cubic Maiorana–McFarland family with Huang's hypercube theorem gives a quantitative statement about the geometry of every affine tilt.
+This note builds on [bent-function codes and designs](../BentFunctionCodesAndDesigns/README.md). Combining the exact Walsh formula there for the cubic Maiorana–McFarland family with Huang's hypercube theorem gives a quantitative statement about the geometry of every affine tilt.
 
-Let the cube have dimension 2r with r = 3t + s ≥ 1. Let f be the portfolio's explicit cubic family, let l be any linear functional on its input, and identify the input set with the cube by any bijection. The larger level of f + l contains at least 2^(r − 1) distinct vertices that each have at least ceil(sqrt(2r)) neighbors in that level. The statement includes every choice of a linear basis. A constant tilt only renames the levels.
+Let the cube have dimension 2r with r = 3t + s ≥ 1. Let f be that explicit cubic family, let l be any linear functional on its input, and identify the input set with the cube by any bijection. The larger level of f + l contains at least 2^(r − 1) distinct vertices that each have at least ceil(sqrt(2r)) neighbors in that level. The statement includes every choice of a linear basis. A constant tilt only renames the levels.
 
 ## Proof
 
 For a subset H of the d-cube, let B contain the vertices of H having degree at least sqrt(d) within H. If H minus B had more than half the cube, Huang's theorem applied there would give a vertex with degree at least sqrt(d) even after its deleted neighbors were removed. The vertex would belong to B. Hence |B| ≥ |H| − 2^(d − 1).
 
-For the portfolio's f, the Walsh coefficient at l is 2^r times the sign of the dual bent function at l. Adding the dual value as a constant selects the dense zero level. Its size is exactly 2^(2r − 1) + 2^(r − 1), since the difference of the two level sizes is 2^r. Inserting this size into the first inequality proves the claim. After deletion of u vertices, the same argument still gives at least 2^(r − 1) − u such vertices with their degrees measured after deletion.
+For this f, the Walsh coefficient at l is 2^r times the sign of the dual bent function at l. Adding the dual value as a constant selects the dense zero level. Its size is exactly 2^(2r − 1) + 2^(r − 1), since the difference of the two level sizes is 2^r. Inserting this size into the first inequality proves the claim. After deletion of u vertices, the same argument still gives at least 2^(r − 1) − u such vertices with their degrees measured after deletion.
 
 The multiplicity argument applies to any Boolean function once its imbalance is known. For genuine linear cube coordinates, bent-function autocorrelation can give stronger degree information. This statement also permits arbitrary bijections and arbitrary deletions. No originality claim is made.
 
@@ -24,7 +24,7 @@ Let k ≥ 1, let n₁,…,nₖ be nonnegative integers, put M = max nᵢ, and le
 
 P = { (1,x₁) ⊗ ⋯ ⊗ (1,xₖ) }.
 
-The maximum size of a progression-free subset of P is **exactly 3^(Σ nᵢ − M) a(M)**. This connects the lowest bond-dimension case of portfolio #22 with the independently formalized ternary cap-set bound.
+The maximum size of a progression-free subset of P is **exactly 3^(Σ nᵢ − M) a(M)**. This connects the lowest bond-dimension case of [explicit equations for tensor network varieties](../UnsolvedScienceProofTargets/01-tensor-network-unrestricted.md) with the independently formalized ternary cap-set bound.
 
 To see why, suppose three points of P sum to zero. Read a tensor coordinate involving a single unnormalized factor. The three parameters in mode i have the form xᵢ, xᵢ + dᵢ, xᵢ − dᵢ. Reading coordinates involving modes i and j gives 2 dᵢ ⊗ dⱼ = 0. A tensor product of two nonzero vectors over a field is nonzero, so at most one dᵢ is nonzero. Conversely, a progression confined to one mode maps to a progression by multilinearity. The parametrization is injective by its single-mode coordinates.
 
@@ -38,7 +38,7 @@ For every finite field F_q with q > 2 and positive dimensions d₁,…,dₖ, let
 
 N = ∏_{i ≠ h} ((q^(dᵢ) − 1)/(q − 1)).
 
-Write A_q(M) for the largest number of points in F_q^M with no three distinct collinear points. Then **the largest affine cap contained in R has exactly N A_q(M) points**. For q = 3 these are precisely the subsets free of nonconstant three-term progressions. This concerns the full affine cone of bond-dimension-one tensor networks in the December portfolio ranking, entry #22.
+Write A_q(M) for the largest number of points in F_q^M with no three distinct collinear points. Then **the largest affine cap contained in R has exactly N A_q(M) points**. For q = 3 these are precisely the subsets free of nonconstant three-term progressions. This concerns the full affine cone of bond-dimension-one tensor networks.
 
 The nonzero part of the cone splits into N disjoint punctured M-dimensional vector spaces. Index them by a choice of one projective point in every mode except h, then fix representatives in those modes and vary the h-th vector. This partition is unique since the factor lines of a nonzero pure tensor are recovered from its one-mode flattenings. Each vector space contains at most A_q(M) points of any cap. If the cap contains zero, the sum of these bounds overcounts zero N − 1 times.
 
@@ -56,7 +56,7 @@ For q = 3, the pinned cap-set theorem therefore gives the explicit upper bound 3
 
 The same linear map gives an exact projective version, valid for every prime power q. Write P_q(M) for the cap number of PG(M − 1,q). The projective Segre variety of the factors contains a maximum projective cap of size **N P_q(M)**. Each largest-mode projective ruling is a disjoint copy of PG(M − 1,q), giving the upper bound. The map induced by Φ is defined everywhere on the Segre variety, maps each ruling injectively, and maps each largest-mode ruling bijectively onto PG(M − 1,q). Pulling back a maximum projective cap attains the bound because three collinear Segre points belong to a single ruling.
 
-Equivalently, N P_q(M) is the maximum number of projectively distinct nonzero rank-one columns in a parity-check matrix such that any three or fewer columns are independent. For a nonzero associated linear code this means minimum distance at least four. No full row-rank assumption on the ambient tensor coordinates is needed. This supplies the connection to December 2 entry #24 on coding. The exact affine and projective formulas are written proofs. Their priority has not been established. Prior finite-geometry papers study caps on Segre varieties. [Classical Varieties and Caps](https://combinatorialpress.com/article/ars/Volume%20063/volume-63-paper-9.pdf)
+Equivalently, N P_q(M) is the maximum number of projectively distinct nonzero rank-one columns in a parity-check matrix such that any three or fewer columns are independent. For a nonzero associated linear code this means minimum distance at least four. No full row-rank assumption on the ambient tensor coordinates is needed. This supplies the connection to the coding results in [bent-function codes and designs](../BentFunctionCodesAndDesigns/README.md). The exact affine and projective formulas are written proofs. Their priority has not been established. Prior finite-geometry papers study caps on Segre varieties. [Classical Varieties and Caps](https://combinatorialpress.com/article/ars/Volume%20063/volume-63-paper-9.pdf)
 
 ## Bounded occupancy on affine lines
 

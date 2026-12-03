@@ -477,7 +477,7 @@ end
 
 section
 
-namespace Mathproof.LibraryBridges.Claude.GroebnerNormalForms_20260908
+namespace UnrestrictedTensorNetworkEquations.GroebnerNormalForms
 
 section
 universe u v
@@ -504,7 +504,7 @@ def IsBasisFor (I : Ideal (MvPolynomial σ K)) (G : Set (MvPolynomial σ K)) : P
 
 end
 
-end Mathproof.LibraryBridges.Claude.GroebnerNormalForms_20260908
+end UnrestrictedTensorNetworkEquations.GroebnerNormalForms
 
 /-!
 # A controlled Dickson tree for uniform completion bounds
@@ -522,7 +522,7 @@ histories of arbitrarily large length.
 
 namespace Mathproof.Meta.Problem18BoundedControlledDickson20260930
 
-open Mathproof.LibraryBridges.Claude.GroebnerNormalForms_20260908
+open UnrestrictedTensorNetworkEquations.GroebnerNormalForms
 
 universe u v
 
@@ -680,7 +680,7 @@ or a history at or beyond the computed first empty level.
 
 namespace Mathproof.Meta.Problem18BoundedControlledDicksonEnumeration20260930
 
-open Mathproof.LibraryBridges.Claude.GroebnerNormalForms_20260908
+open UnrestrictedTensorNetworkEquations.GroebnerNormalForms
 open Mathproof.Meta.Problem18BoundedControlledDickson20260930
 
 abbrev FinExponent (N : Nat) := Finsupp (Fin N) Nat
@@ -1333,7 +1333,7 @@ open scoped BigOperators
 namespace Mathproof.Problem18GeneralBuchberger20260930
 open MvPolynomial
 open Mathproof.Problem18BuchbergerRepresentation20260930
-open Mathproof.LibraryBridges.Claude.GroebnerNormalForms_20260908
+open UnrestrictedTensorNetworkEquations.GroebnerNormalForms
 
 theorem monomial_correction_lt {σ K ι : Type*} [Field K]
     (m : MonomialOrder σ) (b : ι → MvPolynomial σ K)
@@ -1513,7 +1513,7 @@ open scoped BigOperators
 noncomputable section
 namespace TensorNetworkHomogeneousElimination
 open MvPolynomial MonomialOrder
-open Mathproof.LibraryBridges.Claude.GroebnerNormalForms_20260908
+open UnrestrictedTensorNetworkEquations.GroebnerNormalForms
 open Mathproof.Problem18GeneralBuchberger20260930
 open Mathproof.Meta.Problem18BoundedControlledDickson20260930
 open Mathproof.Meta.Problem18BoundedControlledDicksonEnumeration20260930
@@ -1793,7 +1793,7 @@ noncomputable section
 namespace TensorNetworkLexElimination
 
 open MvPolynomial MonomialOrder
-open Mathproof.LibraryBridges.Claude.GroebnerNormalForms_20260908
+open UnrestrictedTensorNetworkEquations.GroebnerNormalForms
 variable {N : Nat} {K : Type*} [Field K]
 
 /-- Every variable used by the polynomial lies outside the first p indices. -/
@@ -2113,7 +2113,7 @@ section EffectiveBound
 variable {K : Type*} [Field K] {p m : ℕ}
 
 open Mathproof.Meta.Problem18BoundedControlledDicksonEnumeration20260930
-open Mathproof.LibraryBridges.Claude.GroebnerNormalForms_20260908
+open UnrestrictedTensorNetworkEquations.GroebnerNormalForms
 open TensorNetworkHomogeneousElimination TensorNetworkLexElimination
 
 /-- Effective cutoff from finite enumeration of degree-controlled monomial histories. -/
