@@ -3421,3 +3421,8 @@ The notes state the scope of each proof and distinguish written arguments from t
 <!-- lifting-complexity-cutoff:start -->
 - [The complexity classification of relative lifting through a fixed map](LiftingComplexityCutoff/LiftingComplexityCutoff.lean). The integral and rational fibrewise Mal'cev conditions give the polynomial-time, NP-complete and halting-complete ranges for fixed maps of finite simply connected complexes with simply connected homotopy fibre. The file includes the written proofs, a separate finite-stage constraint satisfaction argument and two Lean lemmas for the cyclic operation.
 <!-- lifting-complexity-cutoff:end -->
+
+
+<!-- lifting-counting-cutoff:start -->
+- [The exact counting cutoff for relative homotopy lifts](LiftingCountingCutoff/LiftingCountingCutoff.lean). For a fixed map with finite fibre homotopy groups through the source dimension, the truncated fibrewise free-loop fibration determines the polynomial-time versus counting-complete boundary. The file includes the written proof, twisted cup-polynomial examples, and a Lean proof of the equal-cardinality identity.
+<!-- lifting-counting-cutoff:end -->
