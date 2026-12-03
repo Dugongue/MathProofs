@@ -2696,6 +2696,11 @@ Pending formalizations:
 <!-- complexity-phase-diagrams:end -->
 
 
+<!-- defect-order-law:start -->
+- [The defect-order law](DefectOrderLaw/README.md). Inserting δ defects into a determinant: a unified n^{O(δ)} algorithm (defect = junta degree = b(λ) in Fourier space), the q-adic and 2-adic dials unified, ⊕W[1]-hardness of the q-permanent mod (q+1)^K, six natural FPT counterexamples to the naive law, and a corrected law governed by a free rank (pinned vs summed, one-body vs interacting). Informal, for review.
+<!-- defect-order-law:end -->
+
+
 <!-- extension-lifting-examples:start -->
 - [Three examples for the Extension and Lifting Project](ExtensionLiftingExamples/README.md). Informal proofs of a dimension-six smooth lifting cutoff, a dimension-eight NP-complete sign-twisted problem, and fixed relative smooth embedding hardness.
 <!-- extension-lifting-examples:end -->
