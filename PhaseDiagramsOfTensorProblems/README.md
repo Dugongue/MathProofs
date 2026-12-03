@@ -2,57 +2,55 @@
 
 **The idea.** [Complexity phase diagrams](../ComplexityPhaseDiagrams/README.md) treat a family of problems as a point in a parameter space, coloured by complexity class. Here the framework is applied to tensor isomorphism, group isomorphism, tensor rank and orbit problems. The knobs are the acting group, the field, the format, the class and exponent of a group, the rank bound, and exact vs approximate. In the other direction, tensor structure tests the general laws: it confirms some, refines others, and kills a few.
 
-**Status.** Written proofs, not independently audited. Confidence ratings are the authors' own. Several results are conditional on stated hypotheses, such as TI-ETH-type lower bounds or P ≠ NP-type separations; each file states them. Literature cited from memory is marked **[mem]**.
+**Status.** Written proofs. The top results were **independently audited** after first publication. The audit corrected two false claims, refuted one sub-claim, and added the missing credits; each file ends with audit notes. Several results are conditional on stated hypotheses (TI-ETH-type lower bounds, TI ∉ P); each file states them. Literature cited from memory is marked **[mem]**.
 
 ## Files
 
 | File | Contents |
 |---|---|
-| [IsomorphismGroupDiagram.md](IsomorphismGroupDiagram.md) | Tensor isomorphism under a group G, as (G, field, format) varies; classical "charge sheets", the three open corners SL, Ω and SU; Levi sections as the hardness criterion; triple junctions |
-| [IsomorphismDials.md](IsomorphismDials.md) | Degree and balance as the order parameter (linear / forms / bilinear phases), Galois signatures, the class dial via Lazard, GI → TI dials, Holant indistinguishability by arity, ultrametrics |
-| [RankAndDegenerationDiagrams.md](RankAndDegenerationDiagrams.md) | Rank, border rank and asymptotic rank as diagrams over (order, rank bound, field); the 2×2×2 field ladder; Galois blindness of the asymptotic spectrum; equivariant slice theorem; Landau law |
-| [TensorAtlas.md](TensorAtlas.md) | Min-leg theorem; one universal band shared by seven tensor and isomorphism families; realisability of every countable decidable poset; the (class, exponent, p) atlas of p-groups |
+| [IsomorphismGroupDiagram.md](IsomorphismGroupDiagram.md) | Tensor isomorphism under a group G, as (G, field, format) varies; classical "charge sheets" with open corners SL, Ω, SU; spinor marker arity; Levi sections as the hardness criterion; triple junctions |
+| [IsomorphismDials.md](IsomorphismDials.md) | Linear / forms / bilinear phases for orbit problems, the degree-2 Galois wall, Galois signatures, the class dial via Lazard, GI → TI dials, Holant indistinguishability by arity |
+| [RankAndDegenerationDiagrams.md](RankAndDegenerationDiagrams.md) | Rank, border rank and asymptotic rank as diagrams over (order, rank bound, field); the 2×2×2 field ladder; explicit costs for Galois blindness; decidability of border rank over finite fields |
+| [TensorAtlas.md](TensorAtlas.md) | Min-leg theorem; a universal band of intermediate degrees; realisability of every countable decidable poset; the (class, exponent, p) atlas of p-groups |
 
-## Main results
+## Main results (audit verdicts)
 
-| # | Statement | Status |
+| # | Statement | Audit |
 |---|---|---|
-| 1 | **Universal band.** Seven natural families share one diagram: 3-tensors by smallest leg, class-2 exponent-p groups, 2-step nilpotent Lie algebras, quadratic maps, J³ = 0 algebras, parabolic Levi blocks, coclass. The diagram is P, then an intermediate band, then TI-complete. Inside the band, block size 2^{(log N)^t} gives a strict order-embedding of (0,1) into the degrees | proof assuming TI has no 2^{k^{o(1)}} algorithm, 85% |
-| 2 | **Min-leg theorem.** The degree of 3-TI on a format depends only on its smallest leg μ: time q^{μ²}·poly(N); P for μ ≲ √(log N / log q), TI-complete for μ ≥ N^ε | proof, 90% |
-| 3 | **Three phases for orbit problems of products of GL's.** Degree ≤ 2 and balanced: module isomorphism, in P. Degree 2 and unbalanced: isometry, in P in odd characteristic. Any degree-3 summand: TI. The stabiliser component groups are trivial, (Z/2)^r and S_n | proof, 85% |
-| 4 | **Galois blindness.** Degeneration over K̄ implies asymptotic restriction over K at polylog cost. So the asymptotic spectrum cannot separate K-forms, and asymptotic methods cannot decide tensor isomorphism over non-closed fields | proof, 85% |
-| 5 | **Classical charge sheets.** Over F_q, the groups between [G₀,G₀] and G₀ for G₀ ∈ {GL, O, U, Sp} are all TI-hard. Each sheet collapses to TI iff its top does, leaving exactly three open corners: SL, Ω and SU. The spinor charge costs marker arity ≥ m(q−1)/2 (exactly 6 and 12 at q = 3, 5) | proof, 85% |
-| 6 | **Realisability.** Every countable poset with decidable order embeds into the degrees of pure format restrictions of TI, strictly between P and TI-complete | proof under an almost-everywhere TI-ETH, 75% |
-| 7 | **Levi sections decide hardness.** On parabolic, wreath and classical families, TI-hard ⟺ a GL_{n^{Ω(1)}} Levi section. Marker arity is only a one-sided ceiling | 80% |
-| 8 | **2×2×2 field ladder.** The square class of Cayley's hyperdeterminant gives three cuts: exact rank 2 iff it is a nonzero square; border rank 2 iff it is a square; asymptotic rank always 2. Exact orbit counts over F_q were confirmed by computer for q ≤ 5 | proof, 92% |
-| 9 | **Holant indistinguishability.** Deterministic P when every arity is ≤ 2, for any edge function; TOCI-hard from arity 3 | P side 90%, hard side 80% |
-| 10 | **p-group atlas.** Over (class, exponent, p), there is exactly one TI-hard corner per prime: class 2, exponent p (exponent 4 at p = 2), and every fixed class 2 ≤ c < p. The open cells are exponent ≥ p² and class ≥ p, exactly where the Baer and Lazard correspondences stop | 85% |
+| 1 | **Universal band.** Five natural families, plus two more assuming algorithms not yet independently audited, share one diagram: P, then an intermediate band, then TI-complete. The five are 3-tensors by smallest leg, class-2 exponent-p groups, 2-step nilpotent Lie algebras, quadratic maps and J³ = 0 algebras; the two are parabolic and coclass. Inside the band the degrees form a dense chain, an order-embedding of ℚ ∩ (0,1). This assumes TI has no 2^{k^{o(1)}} algorithm; for the four non-tensor families it needs the randomized form of that assumption | PASS WITH FIX ("continuum" corrected to "dense chain"; randomized slab for those four families) |
+| 2 | **Min-leg theorem.** The degree of 3-TI depends only on the smallest leg μ: time q^{μ²}·poly(N) (Grochow–Qiao §3.1); P for μ ≲ √(log N / log q), TI-complete for μ ≥ N^ε | PASS WITH FIX (credit), 92% |
+| 3 | **Orbit problems of products of GL's.** Degree ≤ 2 and balanced: module isomorphism, in P. Degree 2 and unbalanced: randomized polynomial time for tuples of (skew-)symmetric forms over F_q, q odd. Standard degree-3 types: TI-complete. Over F_q, isomorphism agrees with isomorphism over F̄_q exactly in balanced degree-2 systems without Λ² loops; Λ²-only systems can also split (counterexample found in the audit) | PASS WITH FIX; sub-claim 2(c) refuted |
+| 4 | **Realisability.** Every countable poset with decidable order embeds into the degrees of pure format restrictions of TI, strictly between P and TI-complete, assuming an almost-everywhere TI-ETH | PASS WITH FIX, 80% |
+| 5 | **Classical charge sheets.** Within the four sheets between [G₀,G₀] and G₀ (G₀ ∈ {GL, O, U, Sp}, same group on every mode), the open points are generated by three corners: SL, Ω and SU. Ω is new. The spinor charge costs tensor-marker arity ≥ m(q−1)/2, exactly 6 at q = 3 and 12 at q = 5 (recomputed independently), > 14 at q = 7 | PASS WITH FIX, 85% |
+| 6 | **Galois blindness, with explicit cost.** Degeneration over K̄ gives asymptotic restriction over K with cost O(n) (infinite K), O(n log² n) (finite K), or ⟨d²⟩ for a degree-d twist. The qualitative statement follows from Strassen 1988 | PASS WITH FIX (credit), 90% |
+| 7 | **2×2×2 field ladder.** The square class of Cayley's hyperdeterminant gives three cuts: exact rank 2 iff it is a nonzero square; border rank 2 iff it is a square (all characteristics); asymptotic rank always 2. Exact F_q orbit counts were confirmed by two independent programs for q ≤ 9 | PASS WITH FIX, 95% |
+| 8 | **Border rank over finite fields is decidable**, via Anscombe–Fehm; it differs from border rank over F̄_q | corrected from a conditional claim |
+| 9 | **Levi sections decide hardness.** On parabolic, wreath and classical families, TI-hard ⟺ a GL_{n^{Ω(1)}} Levi section. Marker arity is only a one-sided ceiling | PASS WITH FIX (section ≠ subgroup), 75% |
+| 10 | **p-group atlas.** Assuming TI ∉ P, the TI-hard region is exactly the upward closure of (class 2, minimal exponent) for each prime. For odd p, the open cells are the non-abelian cells of exponent ≥ p² and the cells of class ≥ p | PASS WITH FIX, 75% |
+| 11 | **Holant indistinguishability.** Deterministic P at arity ≤ 2 for any edge function. TOCI-complete from arity 3 for equality or symplectic edge functions (Cai–Young 2025; Lysikov–Walter 2024). A rank-one edge function keeps every arity in P | P side PASS; hard side known; "edge-independent wall" refuted |
 
 ## Laws tested
 
 - **Confirmed.**
-  - There are no NP-complete points in any isomorphism diagram unless PH collapses; TI is the ceiling.
-  - The discrete Landau law: finitely-valued invariants such as rank, border rank, degeneration depth and quantum functionals have no critical points. A critical point needs an infinitely-valued invariant such as asymptotic rank.
+  - No NP-complete points in isomorphism diagrams whose problems lie in NP ∩ coAM, unless PH collapses. Over finite fields TI is the ceiling.
+  - No standard tensor invariant varies continuously: rank, border rank, degeneration depth, quantum functionals, and asymptotic rank and subrank (countably valued; Blatter–Draisma–Rupniewski). So none gives a critical endpoint.
 - **Refined.**
-  - Boundaries in isomorphism diagrams are bands with infinitely many natural intermediate degrees, not hypersurfaces (under TI-ETH-type hypotheses).
+  - Under TI-ETH-type hypotheses, boundaries in isomorphism diagrams are bands with dense chains of natural intermediate degrees.
   - Triple points are smeared into the band corner.
-  - An equivariant version of the slice theorem needs k − 1 slices for k-dimensional semi-invariant spaces, and zero for the hyperdeterminant and Strassen's degree-9 equation.
+  - An equivariant slice theorem needs k − 1 slices for k-dimensional semi-invariant spaces.
 - **Killed.**
   - Subgroup inclusion is not a monotone axis: {1} ⊂ S_n ⊂ GL_n gives P, GI-complete, P.
   - The finite-basis theorem fails on profile axes, since the hard phase has no minimal element.
-  - The W[1] clause of the defect-order law fails for isomorphism and for the rank dial.
-  - Tame/wild is not the complexity boundary.
+  - The W[1] clause of the defect-order law fails for isomorphism with polynomial parameter dependence, unless PH collapses; general W[1]-hardness is not excluded. It also fails on the rank dial, which is FPT in r.
+  - Tame/wild is not the complexity boundary (well known).
   - Cohen–Lenstra counts do not detect the phase.
-
-## Notes for readers
-
-- Results 2 and 3 overlap with the format-dichotomy statements in IsomorphismGroupDiagram.md and IsomorphismDials.md, which give independent proofs of the same thresholds.
-- The border-rank decidability statement over F_q in RankAndDegenerationDiagrams.md (the "approximation inverts computability" item) may be superseded by known bounds on the approximation degree (Lehmkuhl–Lickteig and related work) if those extend to finite fields. That has not been checked.
 
 ## Open questions
 
-- Is TI_SL (or TI_Ω, TI_SU) reducible to TI?
+- Is TI_SL, TI_Ω or TI_SU reducible to TI?
+- Is ar_T(Ω₄⁺(q)) = 3(q−1)?
 - Is Thin_μ solvable in q^{O(μ)}·poly(N)?
-- Is the set of decidable rank bounds over Q finite, i.e. is there a fixed r with rank ≤ r undecidable over Q?
-- Does asymptotic rank take finitely many values on each format? A negative answer is the only route to a critical point.
-- Exponent-p groups of class ≥ p; class-2 exponent-p² groups.
+- Is there a fixed r with rank ≤ r undecidable over Q?
+- Is asymptotic rank finitely valued on each format? Countability is known.
+- Which Λ²-only systems split over F_q?
+- Exponent-p groups of class ≥ p; class-2 exponent-p² groups; an explicit error-degree bound for border rank over F_q.

@@ -12,28 +12,32 @@ Notation. G = GL(V_1) x ... x GL(V_r) acts on a rational representation R. OE = 
 
 **Variance graph.** For R with summands of degree at most 2, build a signed graph on the groups: V_i ⊗ V_j^* (including End V_i) is a negative edge; V_i ⊗ V_j or V_i^* ⊗ V_j^* (i ≠ j) is a positive edge; a summand of V_i ⊗ V_i or V_i^* ⊗ V_i^* is a positive loop. The graph is *balanced* if it has no positive loop and every cycle has an even number of positive edges, equivalently if some choice of dualisations makes every edge negative.
 
-**Theorem 1 (PROVED, using cited algorithms; 85%).**
+**Theorem 1 (PROVED, using cited algorithms; 85%).** Throughout, every summand of R is assumed to be a direct summand of a mixed tensor space ⊗_i V_i^{⊗a_i} ⊗ V_i^{*⊗b_i}. This is automatic in characteristic 0. It can fail in characteristic p > 2 when p divides dim V_i, because psl(V_i) is then only a subquotient of V_i ⊗ V_i^*.
 1. *Linear phase.* Degree ≤ 2 and balanced: OE is isomorphism of modules over a path algebra with a one-dimensional frame vertex. It is in randomised polynomial time over every field and in deterministic polynomial time over finite fields and number fields (Chistov–Ivanyos–Karpinski 1997; Brooksbank–Luks 2008; recall). All stabilisers are connected rational varieties.
-2. *Forms phase.* Degree ≤ 2 and unbalanced: OE is isometry of self-dual representations of a quiver with involution. For tuples of bilinear forms over F_q with q odd it is in P (Ivanyos–Qiao 2019; Brooksbank–Wilson 2012; recall). For mixed systems this is plausible by the same method. In characteristic 2 it is open.
+2. *Forms phase.* Degree ≤ 2 and unbalanced: OE is isometry of self-dual representations of a quiver with involution. For tuples of symmetric, or of skew-symmetric, forms over F_q with q odd (and over ℝ and ℂ) it is in randomized polynomial time (Ivanyos–Qiao, SIAM J. Comput. 2019, arXiv:1708.03495; isometry groups: Brooksbank–Wilson 2012). For mixed systems this is plausible by the same method. In characteristic 2 it is open.
 3. *Bilinear phase.* If R has a summand of degree ≥ 3 of one of the standard types (V_1⊗V_2⊗V_3, V^{⊗3}, Sym^3 V with char ≠ 2,3, Λ^3 V, Sym^2 V ⊗ W, Λ^2 V ⊗ W, V⊗V⊗V^*), with dimensions ≥ n^ε, then OE is TI-hard (Grochow–Qiao; Futorny–Grochow–Sergeichuk; Grochow–Qiao–Tang; recall).
-4. *Ceiling.* Every bounded-degree OE problem (characteristic 0 or larger than the degree) reduces to TI (Grochow–Qiao; recall).
+4. *Ceiling.* Every bounded-degree OE problem (under the standing hypothesis above, e.g. characteristic 0) reduces to TI (Grochow–Qiao; recall).
 
 *Proof.* (1) Dualise so that every degree-2 summand is Hom(V_j, V_i), an arrow of a quiver Q. Add a one-dimensional frame vertex f with arrows for the degree-1 summands. An isomorphism φ of framed modules has φ_f = c ≠ 0, and c^{-1}φ is an isomorphism that is the identity on f, so OE is module isomorphism. The space H = Hom(M_x, M_y) is computed by linear algebra, and M_x ≅ M_y iff the determinant restricted to H is not identically zero. Over a small field, pass to an extension; by the Noether–Deuring theorem (recall), isomorphism over the extension implies isomorphism over the base. Schwartz–Zippel finishes it. The stabiliser {u ∈ End(M_x)^* : u_f = 1} is a non-empty open subset of the affine space 1 + I, I = ker(End(M_x) → k), hence connected.
 (2) Put N = ⊕(V_i ⊕ V_i^*) with its canonical duality. The data become maps of a self-dual representation, and G is exactly the group of automorphisms of N commuting with the duality. Its automorphism group is the unitary group of the endomorphism *-algebra, and the cited algorithms solve the norm equation.
 (3) For a summand W, x ~ y in W iff (x,0) ~ (y,0) in R. (4) is cited. ∎
 
-**No-go: wildness is not the order parameter.** Pairs of matrices under simultaneous conjugation, and 3-Kronecker modules, are wild in the sense of representation theory, yet they lie in the linear phase and are in P. The complexity wall sits one degree above the tame/wild wall.
+**No-go: wildness is not the order parameter.** Pairs of matrices under simultaneous conjugation, and 3-Kronecker modules, are wild in the sense of representation theory, yet they lie in the linear phase and are in P. The complexity wall sits one degree above the tame/wild wall. This observation is well known: module isomorphism for wild quivers has long been known to be in P (Chistov–Ivanyos–Karpinski; Brooksbank–Luks).
 
 ## 2. The degree-2 wall is a frustration (Galois) wall
 
-**Theorem 2 (PROVED; 85%).** Degree ≤ 2, char ≠ 2.
+**Theorem 2 ((a), (b) PROVED; 90%).** Degree ≤ 2, char ≠ 2.
 (a) Balanced: all stabilisers are connected; over F_q each rational geometric orbit is a single F_q-orbit; and equivalence over an extension field implies equivalence over the base field.
 (b) A positive loop of type Sym^2 or V⊗V, or a cycle with an odd number of positive edges: for every q there are instances that are equivalent over F_{q^2} but not over F_q, and some stabiliser is disconnected.
-(c) If the only obstruction is loops of type Λ^2 (alternating forms), the stabilisers are still connected over the algebraic closure (the adjoint *-algebra has only symplectic and exchange components; recall).
+(c) Loops of type Λ^2 (alternating forms) behave differently. A single alternating form has a connected stabiliser, but Λ^2 loops can still split in combination with other summands.
+- *Example, any odd q.* Let V = W ⊗ U with dim W = dim U = 2, R = Λ^2V^* ⊕ End V ⊕ End V, and x = (J⊗I, E_12⊗I, E_21⊗I). Then Stab_x = 1 ⊗ O(U) ≅ O_2, which is disconnected. With ν a non-square, x′ = (J⊗diag(1,ν), E_12⊗I, E_21⊗I) is equivalent to x over F_{q^2} but not over F_q, since an equivalence would need det(h)^2 = ν.
+- *Pure alternating systems behave the same way.* Let a_1, a_2, a_3 be generic alternating forms on F_q^8, whose adjoint algebra is the scalars. Then (a_i ⊗ I_2)_{i ≤ 3} has stabiliser O_2 and splits in the same way.
+- Both examples were checked by computer over F_3.
+- Which graphs whose only obstruction is Λ^2 loops split is open.
 
 *Proof of (b).* Loop: for x(a) = a e_1⊗e_1, any g with g x(a) = x(a') fixes the line of e_1 (a rank-one tensor determines its factors up to scalars), so a' = λ²a and a mod squares is invariant. Odd cycle: place one entry a_e on each cycle edge using e_1 and e_1^*, zero elsewhere. As above, any equivalence acts on each e_1-line by a scalar λ_i, consistently on the dual line. A positive edge scales by λ_iλ_j and a negative one by λ_iλ_j^{-1}. The signed product of the a_e around the cycle then scales by λ_v^2 for a single vertex v, so it is an invariant mod squares that takes both values. ∎
 
-The wall between linear and forms is the balance of a signed graph: a frustrated ±1 plaquette.
+The wall between linear and forms is the balance of a signed graph: a frustrated ±1 plaquette. Λ^2 loops are the exception: they may or may not split, see (c).
 
 ## 3. Galois signatures of the three phases
 
@@ -41,7 +45,7 @@ Over F_q, with smooth stabilisers, the F_q-orbits in the rational points of one 
 
 **Theorem 3 (PROVED for finite fields and for the linear phase over Q; 80%).**
 1. *Linear phase:* π_0 = 1, one F_q-form. Over Q, H^1(Q, Stab) = 1 by Hilbert 90 for units of algebras, so the Hasse principle holds and every genus has one class.
-2. *Forms phase:* π_0 is an elementary abelian 2-group (products of O, Sp and GL factors, times a unipotent part; recall). Rank n is attained: for (I, diag(λ_1,...,λ_n)) with distinct λ_i ∈ F_q the stabiliser is {diag(±1)} = (Z/2)^n, and there are 2^n F_q-forms.
+2. *Forms phase:* π_0 is an elementary abelian 2-group (products of O, Sp and GL factors, times a unipotent part; recall). With degree-1 summands, the frame condition removes one exchange-type GL_1 factor, which splits off the semisimple quotient, so the conclusion is unchanged. Rank n is attained whenever n ≤ q: for (I, diag(λ_1,...,λ_n)) with distinct λ_i ∈ F_q the stabiliser is {diag(±1)} = (Z/2)^n, and there are 2^n F_q-forms.
 3. *Bilinear phase:* π_0 can be non-abelian. For the unit tensor ⟨n⟩ = Σ e_i⊗e_i⊗e_i, the component group of its GL^3-stabiliser is S_n, acting diagonally; the identity component is the torus {D_1D_2D_3 = 1} (recall). So there are exactly p(n) F_q-forms: the structure tensors of the étale algebras F_{q^{l_1}} × ... × F_{q^{l_s}}, for l a partition of n.
 4. Over Q, TI fails the Hasse principle (a norm torus with non-trivial Sha^1 occurs as a stabiliser; assuming the informal norm-torus construction for Q(√13, √17)). In the forms phase H^1 ≠ 1, but Sha^1 = 1 whenever the adjoint algebra is commutative or split (Hasse–Minkowski, Landherr). That the forms phase satisfies the Hasse principle in general is plausible, not proved.
 
@@ -49,7 +53,7 @@ Over F_q, with smooth stabilisers, the F_q-orbits in the rational points of one 
 
 **Consequences.**
 - The number of forms is not the order parameter: 2^n in the forms phase exceeds p(n) in the bilinear phase. The invariant is the *group*: trivial, abelian of exponent 2, or non-abelian.
-- This explains why "extend scalars and test a polynomial identity" stops exactly at TI. Extending scalars loses nothing in the linear phase. In the forms phase it loses finitely many square classes. In the bilinear phase it loses a non-abelian invariant.
+- *Heuristic.* This suggests why "extend scalars and test a polynomial identity" stops exactly at TI. Extending scalars loses nothing in the linear phase. In the forms phase it loses finitely many square classes. In the bilinear phase it loses a non-abelian invariant.
 
 ## 4. The class dial for groups (Lazard)
 
@@ -91,7 +95,7 @@ Hence, assuming TI needs time 2^{m^{Ω(1)}}, the boundary between the GI-type ph
 ## 6. The slice-dimension dial
 
 **Theorem 6 (PROVED, using cited algorithms; 90%).** Let TI_{n,n,m} be tensor isomorphism for F^n ⊗ F^n ⊗ F^m.
-- Over F_q it is solvable in time q^{m^2} poly(n, log q): enumerate GL_m(F_q), then test isomorphism of m-Kronecker modules (Brooksbank–Luks; recall).
+- Over F_q it is solvable in time q^{m^2} poly(n, log q): enumerate GL_m(F_q), then test isomorphism of m-Kronecker modules (Brooksbank–Luks; recall). This bound is already stated in Grochow–Qiao, arXiv:1907.00309, §3.1.
 - m = 1 is the rank and m = 2 is pencils, both in P (randomised over F_q for m = 2).
 - m ≥ n^ε gives TI-completeness, by zero-padding.
 - Exchange rate: a polynomial-time reduction from TI_m to slice dimension m′ over a fixed F_q forces m′ ≥ (log_q T_TI(m) − O(log m))^{1/2}, where T_TI is the true complexity of TI. In particular TI reduces to bounded slice dimension only if TI over a fixed field is in P.
@@ -102,13 +106,13 @@ This dial approaches TI from P, never passing through GI-hardness at m ≤ 2. Se
 
 ## 7. No parameterised-hardness clause for isomorphism
 
-**Theorem 7 (PROVED; 95%).** Let {Π_δ} be orbit problems that lie in NP ∩ coAM uniformly, with δ part of the input. This holds for every orbit problem of an algebraic group over F_q, through the Goldwasser–Sipser lower bound on {(z, h) : z ∈ Gx ∪ Gy, h ∈ Stab z}. If p-Clique fpt-reduces to {Π_δ} with polynomial parameter dependence, then PH = Σ_2^p.
+**Theorem 7 (PROVED; 95%).** Let {Π_δ} be orbit problems that lie in NP ∩ coAM uniformly, with δ part of the input. This holds for every orbit problem of a finite group G(F_q) whose order is computable in polynomial time and whose membership is testable in polynomial time (for example products of classical groups over F_q, and TI_G for such G), through the Goldwasser–Sipser lower bound on {(z, h) : z ∈ Gx ∪ Gy, h ∈ Stab z}. If p-Clique fpt-reduces to {Π_δ} with polynomial parameter dependence, then PH = Σ_2^p.
 
 *Proof.* The reduction becomes a polynomial-time reduction from Clique, so NP ⊆ coAM. Then Boppana–Håstad–Zachos gives the collapse (recall). ∎
 
 **Consequences.**
-- The "W[1]-hard in the defect number" clause of the defect-order law cannot hold for isomorphism dials.
-- Isomorphism diagrams over finite fields have no NP-hard phase unless PH collapses: their ceiling is TI. Defect costs can be certified only by fine-grained or algebraic (degree) arguments.
+- The "W[1]-hard in the defect number" clause of the defect-order law cannot hold for isomorphism dials in NP ∩ coAM *with polynomially bounded parameter dependence*, unless PH collapses. This argument does not exclude W[1]-hardness under general fpt reductions, where f may be super-polynomial.
+- Isomorphism diagrams whose problems lie in NP ∩ coAM have no NP-hard phase unless PH collapses. Over finite fields their ceiling is TI. With polynomial parameter dependence, defect costs can be certified only by fine-grained or algebraic (degree) arguments.
 
 ## 8. An invariant-degree ultrametric between isomorphism problems
 
@@ -151,9 +155,14 @@ This is the domain-n form of holographic GL_2 symmetry breaking.
 
 **Theorem 9.**
 1. *(PROVED; 90%.)* If every signature has arity ≤ 2, HI_E is in deterministic polynomial time over Q, over number fields and over finite fields, for every edge function E.
-2. *(PROVED, using classical invariant theory; 85%.)* In characteristic 0, with E as in the dictionary, HI_E holds iff the Isom(E)-orbit closures meet. This uses the first fundamental theorems for O_n, Sp_n and GL_n, and the fact that invariants separate closed orbits (recall). For real signatures and E = "=_2", it is equivalence under the real orthogonal group (Young 2025; Kempf–Ness; recall).
-3. *(PROVED, assuming the informal results that orbit-closure intersection for O(W) and for Sp(W) on W^{⊗3} is TOCI-complete; 80%.)* If some signature has arity ≥ 3 and E is "=_2" or symplectic, HI_E is TOCI-hard. For real signatures with E = "=_2" it is TOCI-complete.
-4. *(PROVED, assuming the informal closure barrier.)* No continuous kernel reduction maps TI to HI_E.
+2. *(KNOWN; 90%.)* In characteristic 0, with E as in the dictionary, HI_E holds iff the Isom(E)-orbit closures meet. This uses the first fundamental theorems for O_n, Sp_n and GL_n, and the fact that invariants separate closed orbits (recall). For real signatures and E = "=_2", it is equivalence under the real orthogonal group (Young 2025; Kempf–Ness; recall). This is Cai–Young, arXiv:2509.10991 (Theorem 3.5 for the bipartite GL case; Proposition 2.1 for "=_2"). The real case is Young, arXiv:2409.06911.
+3. *(PROVED, using Lysikov–Walter; 90%.)* Work in characteristic 0 with bounded arity, and allow arity-3 signatures (two of them, or one of arity 7). If E is "=_2" or symplectic, HI_E is TOCI-complete.
+   - By item 2, HI_E is OCI for O(V) or Sp(V) on the signature tuple.
+   - OCI((V^{⊗3})^{⊕2}; O(V)) and OCI((V^{⊗3})^{⊕2}; Sp(V)) are TOCI-complete, and TOCI_O = TOCI_Sp = TOCI (Lysikov–Walter, arXiv:2411.04639, Corollary I.3).
+   - In particular HI_E is TOCI-complete on rational, hence real, signatures with E = "=_2".
+   - Cai–Young (Corollary 6.7) already give a TOCI-complete Holant indistinguishability problem.
+   - With a single arity-3 signature, hardness assumes the informal result that OCI(W^{⊗3}; O(W)) is TOCI-complete.
+4. *(PROVED, assuming the informal closure barrier.)* No continuous kernel reduction maps TI to HI_E. The argument works for every edge function, since HI_E is the fibre relation of the continuous map sending a tuple to all its network values.
 
 *Proof of 1.* A network of maximum degree 2 is a disjoint union of cycles and paths, and its value is the product of the component values.
 - A cycle contributes tr(w) for a word w in the matrices A, A^T (one pair per arity-2 signature) interleaved with E or E^T.
@@ -161,11 +170,13 @@ This is the domain-n form of holographic GL_2 symmetry breaking.
 - The two series Σ_w tr(w)·w and Σ_w (u^T w v)·w are recognised by weighted automata of dimension n^2 and n.
 - Equality of the values on all networks is therefore equivalence of weighted automata, which linear algebra decides in polynomial time (Schützenberger; Tzeng 1992; recall). ∎
 
-*Proof of 3.* Setting every other signature to zero restricts HI_E to OCI(W^{⊗3}; O or Sp). ∎
+*Proof of 3.* Setting every other signature to zero restricts HI_E to OCI((W^{⊗3})^{⊕2}; O or Sp). Then apply Lysikov–Walter. ∎
 
 *Reading.*
 - The order parameter is the maximum degree of the network. Degree 2 means transfer matrices (the linear phase); degree 3 is the first branching contraction (the bilinear phase).
-- The wall does not depend on the edge function, so the holographic symmetry cannot move a problem across it.
+- The easy side of the wall holds for every edge function.
+- The hard side is proved only for nondegenerate symmetric or alternating E, and for the bipartite GL setting with a binary signature (Cai–Young).
+- For degenerate E the wall moves. If E = u⊗u has rank one, every network value is ∏_v f_v(u,…,u), so HI_E is in P at every arity.
 
 *Open:*
 - the bipartite GL case with one signature in V^{⊗3} and one in V^{*⊗3};
@@ -218,10 +229,14 @@ Characteristic is the dial that splits or merges symmetry types, as it is for th
   - Krull–Remak–Schmidt cancellation;
   - the Lazard correspondence and its algorithmic version (Cicalò–de Graaf–Vaughan-Lee).
 - *Invariant theory:* the first fundamental theorems for O_n, Sp_n and GL_n.
-- *Complexity:* Goldwasser–Sipser; Boppana–Håstad–Zachos.
+- *Complexity:*
+  - Goldwasser–Sipser; Boppana–Håstad–Zachos;
+  - Lysikov–Walter (TOCI; arXiv:2411.04639);
+  - Cai–Young (arXiv:2509.10991);
+  - Young (arXiv:2409.06911);
+  - Grochow–Qiao (arXiv:1907.00309).
 - *Informal inputs assumed:*
-  - TOCI-completeness of orbit-closure intersection for O(W) and Sp(W) on W^{⊗3};
-  - TOCI-completeness of real orthogonal tensor equivalence;
+  - TOCI-completeness of OCI(W^{⊗3}; O(W)) for a single 3-tensor (needed only for the one-signature refinement in Section 9);
   - the closure barrier against continuous reductions from TI;
   - the norm-torus Hasse failure for TI over Q;
   - the n^{O(p)} reductions between TI over F_p and over F_q.
@@ -230,7 +245,7 @@ Characteristic is the dial that splits or merges symmetry types, as it is for th
 
 - Group inclusion as a restriction axis (Section 10).
 - Tame/wild as the complexity boundary (Section 1).
-- The W[1] clause of the defect-order law for isomorphism (Section 7).
+- The W[1] clause of the defect-order law for isomorphism, with polynomial parameter dependence (Section 7).
 - The number of forms as an order parameter (Section 3).
 - Per-instance PORC automorphism counts (Section 12).
 - Cohen–Lenstra-weighted counts as a phase detector (Section 12).
@@ -242,7 +257,22 @@ Characteristic is the dial that splits or merges symmetry types, as it is for th
 2. Does characteristic-2 isometry of tuples of forms have the complexity of the forms phase?
 3. Is monomial tensor isomorphism over fields of size 2^{n^ε} quasi-polynomial?
 4. What is the complexity of TI_{n,n,3} over F_q with q given in binary?
-5. What is the complexity of OCI for V^{⊗3} ⊕ V^{*⊗3} under GL(V), i.e. the bipartite arity-3 Holant cell?
+5. What is the complexity of OCI for V^{⊗3} ⊕ V^{*⊗3} under GL(V), i.e. the bipartite arity-3 Holant cell? Compare the three cases that Lysikov–Walter leave open (single balanced mixed tensors such as V^{⊗3} ⊗ V^{*⊗3}).
 6. Is the TI_H phase locally constant in the invariant-degree ultrametric at any radius?
 7. Above the Lazard line, does isomorphism of exponent-p groups of class c ≥ p reduce to TI?
 8. In the forms phase over Q, can skew-hermitian quaternionic components make Sha^1 non-trivial?
+
+## Audit notes
+
+An independent check of Sections 1, 2, 3, 7 and 9 led to these changes:
+- **Section 2(c).** The earlier claim that Λ^2 loops alone never split was false. It is replaced by explicit counterexamples, checked by computer over F_3.
+- **Section 1.**
+  - The forms-phase algorithm is randomized and covers tuples of symmetric or skew-symmetric forms, as stated in the cited paper.
+  - A standing hypothesis (summands are direct summands of tensor spaces) was added, because "characteristic larger than the degree" is not enough for mixed variance.
+- **Section 7.** The conclusion is now limited to fpt reductions with polynomial parameter dependence, and to groups whose order and membership are efficiently computable.
+- **Section 9.**
+  - Items 2 and 3 are now credited to Cai–Young and Lysikov–Walter. This removes an informal assumption from item 3.
+  - The claim that the wall is independent of the edge function was corrected: degenerate edge functions can make every arity easy.
+- **Minor.**
+  - Section 3: the range of n for the 2^n example was stated, and the consequence bullet is now marked as a heuristic.
+  - Section 6: the q^{m^2} bound is credited to Grochow–Qiao.

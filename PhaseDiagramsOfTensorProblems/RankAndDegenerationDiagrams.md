@@ -12,9 +12,9 @@ We then apply the general laws of complexity phase diagrams to this space: monot
 - Asymptotic rank is independent of the field.
 - More strongly, the asymptotic restriction preorder over K cannot see anything that becomes trivial over the algebraic closure. Every Galois twist is invisible to the asymptotic spectrum.
 - An equivariant version of the slice theorem shows that some rank boundaries are fixed by symmetry alone. Examples are Cayley's hyperdeterminant and Strassen's degree-9 equation for 3×3×3 border rank 4.
-- Over a finite field, border rank inverts the usual ordering: it is computably enumerable, and decidable iff a computable bound on the approximation degree exists, while exact rank is a finite search.
+- Over a finite field, border rank is decidable (Anscombe–Fehm), and the error degree is computably bounded; no explicit bound is known.
 
-**Status.** Written proofs, not independently audited. References marked † are cited from memory and were not re-checked against the source.
+**Status.** Written proofs. Results 4, 5, 6, 10 and 11 were independently re-checked and corrected (see Audit notes at the end). References marked † are cited from memory and were not re-checked against the source, except where the Audit notes say otherwise.
 
 ## Conventions
 
@@ -84,6 +84,8 @@ Let char K ≠ 2 and let T be a concise 2×2×2 tensor over K.
 
 1. R_K(T) = 2 if Det(T) is a nonzero square in K, and R_K(T) = 3 otherwise. The maximal rank of 2×2×2 tensors is 3 over every field.
 2. R̲_K(T) = 2 if Det(T) ∈ K² (zero included), and R̲_K(T) = 3 otherwise.
+
+   2′. (Any characteristic.) For any field K and any concise 2×2×2 tensor T, if R̲_K(T) ≤ 2 then the det form q_T(x,y) = det(xT₁ + yT₂) has a K-rational root in ℙ¹. Hence a nonsplit tensor (q_T irreducible over K) has R̲_K = 3 in every characteristic.
 3. R̃_K(T) = 2.
 4. The concise orbits over K are:
    - W (Det = 0);
@@ -109,6 +111,7 @@ Let char K ≠ 2 and let T be a concise 2×2×2 tensor over K.
 - **Part 2.**
   - *Det ∈ K².* W has border rank 2 via ((e₁+εe₂)^{⊗3} − e₁^{⊗3})/ε, and square Det gives rank 2.
   - *Det ∉ K².* Suppose an approximation of length 2 over K[ε] equals ε^hT + O(ε^{h+1}). Its Det is ε^{4h}(Det T + O(ε)), and by the key identity it is a square. So Det T + O(ε) is a square in K[[ε]]. Hence Det T is a square in K.
+- **Part 2′.** Let Σ_{i≤2} a_i⊗b_i⊗c_i = ε^hT + O(ε^{h+1}) over K[ε]. Then U = ε^{−h}Σ has rank ≤ 2 over K((ε)), integral entries, and U ≡ T mod ε. U is concise, because flattening ranks can only drop under reduction. So U ≅ ⟨2⟩ over K((ε)), and q_U has a root in ℙ¹(K((ε))). Normalise the root to a primitive pair in K[[ε]] and reduce mod ε. This gives a root of q_T in ℙ¹(K).
 - **Part 3.** Over K̄ the tensor is ⟨2⟩ or W, both of asymptotic rank 2. Result 5 transfers this to K, and the flattening bound gives ≥ 2.
 - **Part 5.** Orbit–stabiliser. The stabiliser orders are q²(q−1)³ for W, 2(q−1)⁴ for the split orbit, and 2(q²−1)² for the nonsplit orbit.
 - **Part 6.** Rational decompositions are dense in real ones. ∎
@@ -116,9 +119,11 @@ Let char K ≠ 2 and let T be a concise 2×2×2 tensor over K.
 **Reading.**
 - One order parameter, the square class of Det, gives three different cuts.
 - The density of rank 3 is 0 over ℂ, 1 − π/4 over ℝ for Gaussian entries (Bergqvist†), and tends to 1/2 over F_q.
-- Exact and algebraic border rank are invariant under automorphisms of K. Euclidean real rank is not:
+- Exact and algebraic border rank over K are invariant under automorphisms of K. For a tensor over a real number field F ⊂ ℝ, however, the real rank is not invariant under the Galois conjugates (other real embeddings) of F:
   - with slices I and [[0,1],[c,0]] we get Det = 4c;
-  - so c = √2 gives real rank 2, while its Galois conjugate c = −√2 gives real rank 3.
+  - so c = √2 gives real rank 2, while its conjugate c = −√2 gives real rank 3;
+  - the rank over F itself is 3 in both cases.
+- The count formulas in part 5 were confirmed independently for q = 2, 3, 4, 5, 7, 8, 9. The orbit classification over F_q is likely classical in finite geometry; its literature status was not checked.
 
 ### 5. Asymptotic rank does not depend on the field (PROVED, confidence 92%)
 
@@ -136,7 +141,7 @@ Let char K ≠ 2 and let T be a concise 2×2×2 tensor over K.
   - algebraic border rank still detects square classes;
   - Euclidean border rank detects only whether the field is real or complex;
   - asymptotic rank depends only on the algebraic closure.
-- The argument is Schönhage's proof that ω depends only on the characteristic†, applied to an arbitrary tensor. The statement is likely folklore.
+- The argument is Schönhage's proof that ω depends only on the characteristic†, applied to an arbitrary tensor. The statement is Bürgisser–Clausen–Shokrollahi, Prop. 15.17; the proof above is the standard one.
 
 ### 6. Galois blindness of the asymptotic preorder (PROVED, confidence 85%)
 
@@ -156,6 +161,8 @@ Hence every point of the asymptotic spectrum of K-tensors is constant on K̄-iso
 - Spectral points are monotone, multiplicative and normalised, so f(S) ≤ f(T). ∎
 
 **What it rules out.** No invariant derived from the asymptotic spectrum can separate tensors that become isomorphic over a finite extension. This covers asymptotic rank and subrank, the quantum functionals, and the support functionals. For example, the split and nonsplit 2×2×2 tensors are asymptotically equivalent, although they have different rank and border rank. Asymptotic methods therefore cannot decide tensor isomorphism over non-closed fields beyond the geometry over K̄. Exact and ε-adic (border) invariants are not blind in this way (Result 4).
+
+**Credit.** The qualitative statement follows from two facts: every point of the asymptotic spectrum over K extends uniquely to any field extension (Strassen 1988, Thm 3.10), and spectral points are monotone under degeneration over K̄. What is added here is the explicit restriction S^{⊗n} ≤_K ⟨N_n⟩ ⊠ T^{⊗n}, with N_n = O(n) for infinite K and O(n log² n) for finite K, together with the constant ⟨d²⟩ for a degree-d twist.
 
 ### 7. Equivariant slice theorem: symmetry fixes rank boundaries (PROVED, confidence 88%; examples use cited invariant theory)
 
@@ -191,41 +198,52 @@ Hence every point of the asymptotic spectrum of K-tensors is constant on K̄-iso
 
 ### 10. A Landau law for tensor invariants (PROVED, confidence 85%; one cited input)
 
-(a) Let ψ take finitely many values on a disk, and suppose its discontinuity set is an arc ending at the centre. The slit disk is connected and ψ is locally constant on it, so the two sides of the arc carry the same value. Hence no liquid–gas-type endpoint can occur between two open phases. This applies to rank, border rank, degeneration depth and orbit type on any real two-parameter family of tensors.
+(a) Let ψ take finitely many values on a disk, and suppose its discontinuity set is an arc ending at the centre. The slit disk is connected and ψ is locally constant on it, so the two sides of the arc carry the same value. Hence no liquid–gas-type endpoint can occur between two open phases. The argument needs only countably many values: a continuous map from a connected set into a countable subset of ℝ is constant. It therefore applies on any real two-parameter family of tensors to:
+- rank, border rank and degeneration depth;
+- orbit type on finite-type formats;
+- asymptotic rank and asymptotic subrank over ℂ, which take only countably many values (Blatter–Draisma–Rupniewski).
 
 (b) A format has only finitely many moment polytopes of orbit closures (Walter–Doran–Gross–Christandl†). The quantum functionals depend only on the moment polytope, so they take finitely many values on each format. Hence the quantum-functional diagram of a format has no critical points.
 
-(c) A critical endpoint therefore needs a degeneration-monotone invariant that takes infinitely many values on one format. The candidates are asymptotic rank and asymptotic subrank. Assuming ω > 2, these are not determined by the quantum functionals: every quantum functional gives n² on ⟨n,n,n⟩, while its asymptotic rank is n^ω. Whether asymptotic rank takes finitely many values on 3×3×3 tensors is open.
+(c) A critical endpoint needs a degeneration-monotone invariant that varies continuously along a family of boundary orbits.
+- Asymptotic rank and asymptotic subrank do not qualify. Over ℂ they take countably many values (Blatter–Draisma–Rupniewski).
+- Asymptotic rank also has Zariski-closed sublevel sets and well-ordered values (Christandl–Hoeberechts–Nieuwboer–Vrana–Zuiddam).
+- So no standard asymptotic invariant produces a critical endpoint.
+- Assuming ω > 2, the asymptotic spectrum is strictly larger than the quantum functionals: F^θ(⟨n,n,n⟩) = n², while R̃(⟨n,n,n⟩) = n^ω. This does not create continuous variation.
+- Whether asymptotic rank takes finitely many values on each format is open.
 
-### 11. Over finite fields, approximation inverts computability (PROVED, confidence 90%; one conditional clause)
+### 11. Border rank over finite fields is decidable (PROVED, confidence 90%)
 
 Over F_q, with r part of the input:
-- exact rank is decidable, indeed in NP, and NP-complete for order 3 (Håstad†);
-- algebraic border rank ≤ r is computably enumerable;
-- it is decidable iff the least approximation (error) degree is computably bounded in (q, r);
-- it differs from border rank over F̄_q: the nonsplit 2×2×2 tensor has border rank 3 over F_q (Result 4).
+- exact rank is decidable, indeed in NP, and NP-complete for order 3 (Håstad);
+- algebraic border rank ≤ r is decidable. It is equivalent to an existential sentence over the valued field F_q((t)): there exist a_i, b_i, c_i with v(Σ a_i⊗b_i⊗c_i − T) > 0 coordinatewise. The existential theory of F_q((t)) in the language of valued fields, with no constant for t, is decidable (Anscombe–Fehm, Cor. 7.5);
+- consequently the least approximation (error) degree is bounded by a computable function H(q, r). To compute it, take the maximum, over the finitely many cores in F_q^{r×r×r} with border rank ≤ r, of the least error degree, each found by finite search. No explicit bound is known;
+- border rank over F_q differs from border rank over F̄_q: the nonsplit 2×2×2 tensor has border rank 3 over F_q in every characteristic (Result 4, part 2′).
 
-*Proof.* Compress to a core of side r. For a fixed error degree h, only coefficients up to degree h matter, so the search is finite. The union over h is computably enumerable. Conversely, a decision procedure lets one compute the maximal least degree over the finitely many cores. ∎
+*Proof.*
+- **Equivalence.** An F_q[ε]-approximation of order h gives U = ε^{−h}Σ, of rank ≤ r over F_q((ε)), with U ≡ T mod ε. Conversely, given such a U, clear denominators by t^{3N} and truncate at degree 3N; coefficients above that degree do not affect ε^0, …, ε^{3N}.
+- **Language.** The scaling ε^{−h} is absorbed into the quantified vectors, so no constant for t is needed. The F_q-entries of T can be named through an existentially quantified generator of F_q. Border rank is invariant under Frobenius, so the choice of conjugate is irrelevant.
+- **Error degree.** Cores have side ≤ r because border rank is at least every flattening rank. For each core with border rank ≤ r, the search for the least error degree terminates. ∎
 
-**Conditional decidability.** Assuming the existential theory of F_q((ε)), with ε as a constant, is decidable, border rank over F_q is decidable. That decidability is known assuming resolution of singularities in characteristic p (Denef–Schoutens†).
+Bounds of Lehmkuhl–Lickteig type on the approximation order concern algebraically closed fields. They do not by themselves bound approximations with coefficients in F_q[ε].
 
-**Reading.** Over ℂ, approximation lowers complexity: border rank is a closed condition decided by elimination, while exact rank is NP-hard. Over F_q, approximation raises it: exact rank is a finite search, while border rank is not known to be decidable.
+**Reading.** Approximation does not change decidability over F_q. What remains open is the size of H(q, r).
 
 ## Dependencies
 
-- Results 1, 3, 4(1, 2, 4–6), 9(a) and 11 are self-contained.
+- Results 1, 3, 4(1, 2, 2′, 4–6) and 9(a) are self-contained.
 - Result 2 uses Chevalley, Tarski–Seidenberg and cited hardness results.
 - Results 5 and 6 use the Nullstellensatz, Fekete's lemma, Strassen's spectral theorem, and the curve realisation of degenerations over algebraically closed fields†.
 - Result 7 uses cited invariant rings.
-- Result 10 uses finiteness of entanglement polytopes†. Its conditional clause assumes ω > 2.
-- The conditional clause of Result 11 assumes decidability of the existential theory of F_q((ε)) with a constant for ε.
+- Result 10 uses finiteness of entanglement polytopes†, countability of asymptotic-rank values (Blatter–Draisma–Rupniewski) and Zariski-closedness of their sublevel sets (Christandl–Hoeberechts–Nieuwboer–Vrana–Zuiddam). Its conditional clause assumes ω > 2.
+- Result 11 uses decidability of the existential theory of F_q((t)) (Anscombe–Fehm) and Result 4, part 2′.
 
 ## No-gos
 
-- **Degeneration depth has no critical points.** It is integer-valued and strictly monotone (Result 10). The same holds for any finitely-valued orbit invariant.
+- **Degeneration depth has no critical points.** It is integer-valued and strictly monotone (Result 10). The same holds for any countably-valued invariant, including asymptotic rank and asymptotic subrank over ℂ.
 - **Finite bases fail beyond finite type.** Over a fixed format, finite-basis certification of orbit diagrams fails exactly when there are infinitely many orbits (Result 9).
 - **Generic line slices miss complex border rank.** They cannot recover complex border-rank boundaries of codimension ≥ 2 (Result 8).
-- **Asymptotic invariants cannot separate Galois twists** (Result 6).
+- **Asymptotic invariants cannot separate Galois twists** (Result 6; in substance Strassen 1988, Thm 3.10).
 - **Unbounded-degree extensions** have no uniform trace constant. They are handled only by fixing the tensor power first (Result 5).
 - **Rank-universality reductions with straight-line coefficients** give no undecidability at a fixed rank bound over ℚ or ℤ (Result 2(e)).
 - **The defect-order heuristic does not apply to the rank dial** (Result 2).
@@ -237,7 +255,19 @@ Over F_q, with r part of the input:
 2. What is the least a for which rank of a×n×n tensors, with r in the input, is NP-hard? Pencils (a = 2) are in P†. By Dickson's lemma this is the only corner of the format diagram.
 3. Is R̲(T ⊕ ⟨1⟩) = R̲(T) + 1?
 4. Is restriction on tensors over a finite field a well-quasi-order?
-5. Does asymptotic rank, or asymptotic subrank, take finitely many values on each format? A negative answer is the only route to a critical point.
-6. Is there a computable bound on the error degree for border rank over F_q?
+5. Does asymptotic rank take finitely many values on each format? Countability is known. Finiteness would follow from irreducibility of its sublevel sets.
+6. Is there an explicit bound (for example primitive recursive, or polynomial in r) on the error degree for border rank over F_q? A computable bound exists (Result 11).
 7. For each format, is the number of tensors of rank ≤ r over F_q a polynomial in q? For 2×2×2 it is, with the same polynomials in odd and even characteristic.
-8. Is asymptotic subrank over K equal to asymptotic subrank over K̄?
+
+## Audit notes
+
+An independent check of Results 4, 5, 6, 10 and 11 led to these changes.
+- **Result 11 (corrected).** The earlier version said border rank over F_q was only computably enumerable, and decidable only conditionally (via Denef–Schoutens, which needs a constant for t). That was wrong. The problem is an existential sentence of the valued field F_q((t)) without such a constant, and Anscombe–Fehm (Algebra & Number Theory 10, 2016; arXiv 1501.04522) prove that theory decidable unconditionally. The "approximation inverts computability" reading is withdrawn. Former open question 6 is answered (a computable bound exists) and now asks for an explicit bound.
+- **Result 4.** Added part 2′, a proof valid in every characteristic. Part 2 had been proved only for characteristic ≠ 2, while Result 11 needs it for even q. Reworded the Galois remark, since ℝ has no nontrivial automorphisms. The F_q count formulas were re-confirmed by an independent exhaustive computation for q = 2, 3, 4, 5, 7, 8, 9.
+- **Result 5.** Credited as Bürgisser–Clausen–Shokrollahi, Prop. 15.17, instead of "likely folklore".
+- **Result 6.** Credited to Strassen 1988, Thm 3.10, for the qualitative statement. The explicit restriction cost is what is added here.
+- **Result 10.**
+  - Part (a) now needs only countably many values, and orbit type is restricted to finite-type formats (Result 9 shows it is infinitely valued otherwise).
+  - Part (c) no longer names asymptotic rank and subrank as candidates for critical points, since they take countably many values over ℂ (Blatter–Draisma–Rupniewski, arXiv 2212.12219; see also Christandl–Hoeberechts–Nieuwboer–Vrana–Zuiddam, arXiv 2411.15789).
+  - Open question 5 was revised accordingly.
+- **Former open question 8** (asymptotic subrank over K versus K̄) was removed. Equality is Strassen 1988, Thm 3.10. It also follows from Result 6 with Strassen duality.

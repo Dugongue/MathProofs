@@ -6,7 +6,7 @@
 - Lie algebras, associative algebras and polynomial maps by length and layer dimension.
 
 Main findings:
-- **Universal band.** Seven natural families share one diagram along a single "block knob" μ, the dimension of the layer on which a full general linear group acts. The diagram reads: polynomial time for μ ≲ √log N, TI-complete for μ ≥ N^ε, and in between a band. Assuming only that TI has no 2^{k^{o(1)}}-time algorithm, the band contains a **continuum of pairwise distinct polynomial-time degrees**: the degree is an order-embedding of the real interval (0,1).
+- **Universal band.** Natural families share one diagram along a single "block knob" μ, the dimension of the layer on which a full general linear group acts: five families unconditionally, and two (parabolic, coclass) assuming algorithms for those cases that have not been independently audited. The diagram reads: polynomial time for μ ≲ √log N, TI-complete for μ ≥ N^ε, and in between a band. Assuming only that TI has no 2^{k^{o(1)}}-time algorithm (randomized algorithms excluded too, for the families whose block algorithm is randomized), the band contains a **dense chain of pairwise distinct polynomial-time degrees**: the degree is an order-embedding of the rationals in (0,1).
 - **Realisability.** Under an almost-everywhere version of the same hypothesis, every countable decidable poset embeds into the degrees of pure *format restrictions* of TI. So the order-theoretic laws of phase diagrams are complete even inside one natural problem.
 - **Atlas skeleton.**
   - The degree of 3-TI on a format depends only on its smallest leg.
@@ -26,12 +26,12 @@ The field is a fixed finite field F_q, of odd characteristic wherever an isometr
 **Hypotheses.** None of them is the classical exponential-time hypothesis.
 - **(TI-ETH_δ), for 0 < δ ≤ 1.** TI(k) is not solvable in time 2^{k^δ}.
   - Values δ > 1 would contradict the q^{O(n)} algorithm of the Qiao–Zhang preprint (2026), if that algorithm is correct.
-- **(H_sub).** TI-ETH_δ holds for some δ > 0. Equivalently, TI is not solvable in time 2^{k^{o(1)}}.
+- **(H_sub).** TI-ETH_δ holds for some δ > 0. It implies that TI is not solvable in time 2^{k^{o(1)}}; the proofs use only this weaker consequence.
 - **(H_ae).** The almost-everywhere form of H_sub: every algorithm exceeds 2^{k^δ} steps on some size-k input, for all large k.
 
 **Known inputs** ([mem] unless stated):
 - **Module isomorphism.** Matrix-tuple equivalence under GL_N × GL_N is in deterministic polynomial time over finite fields (Chistov–Ivanyos–Karpinski 1997; Brooksbank–Luks 2008).
-- **Isometry.** Isometry of tuples of alternating or symmetric forms is in polynomial time in odd characteristic (Ivanyos–Qiao 2019).
+- **Isometry.** Isometry of tuples of alternating or symmetric forms is in randomized polynomial time over F_q, q odd (Ivanyos–Qiao 2019).
 - **FGS.** Bounded-arity multi-sorted linear structures reduce to TI (Futorny–Grochow–Sergeichuk).
 - **Grochow–Qiao (arXiv 1907.00309).**
   - TI reduces to alternating matrix space isometry with a quadratic dimension blow-up.
@@ -45,7 +45,7 @@ The field is a fixed finite field F_q, of odd characteristic wherever an isometr
 
 **Theorem 1.** Order the legs n₁ ≥ n₂ ≥ n₃, put N = n₁, and let Thin_μ be TI on formats whose smallest leg is ≤ μ(N).
 - **(a) Compression.** TI on (n₁, n₂, n₃) is polynomial-time equivalent to TI on (r, n₂, n₃), with r ≤ min(n₁, n₂n₃).
-- **(b) Upper bound.** Thin_μ is solvable in time q^{μ²}·poly(N).
+- **(b) Upper bound.** Thin_μ is solvable in time q^{μ²}·poly(N). This bound is stated in Grochow–Qiao arXiv 1907.00309 §3.1.
 - **(c) Padding.** TI(k) ≤ Thin_μ whenever k ≤ μ(N).
 - **(d) Phases.** Thin_μ is in P when μ ≤ c·√(log N / log q), and TI-complete when μ ≥ N^ε. In the coarse picture, the degree of a format depends only on its smallest leg.
 
@@ -57,7 +57,7 @@ The field is a fixed finite field F_q, of odd characteristic wherever an isometr
 
 Two natural guesses fail.
 - Two thin legs do not create a new phase, by (a).
-- Thin_μ is not equivalent to padded TI(μ): orbit counting gives about q^{N²μ} orbits against about q^{μ³}.
+- Heuristic only: Thin_μ has about q^{N²μ} orbits against q^{μ³}. This does not rule out a polynomial-time equivalence with padded TI(μ).
 
 ---
 
@@ -75,20 +75,20 @@ Two natural guesses fail.
   - if μ = (log N)^s with s > r/δ, then X_μ ∉ P;
   - if log μ / log N → 0, then X_μ is not TI-complete, even under Turing reductions.
 - **(iv)** Assuming H_sub: let μ_t = 2^{(log N)^t}. Then t ↦ deg(X_{μ_t}) is a strict order-embedding of the rational points of (0,1) into the polynomial-time degrees strictly between P and TI.
-- **(v)** Assuming TI-ETH_δ: for s' > 2rs/δ, the problems X_{(log N)^s} and X_{(log N)^{s'}} have distinct degrees.
+- **(v)** Assuming TI-ETH_δ: for s' > max(2s, 1)·r/δ, the problems X_{(log N)^s} and X_{(log N)^{s'}} have distinct degrees.
 
 **Proof.**
 - **(i)** q^{aμ²} = N^{O(1)}.
 - **(ii)** Pad TI(k) to size poly(k), large enough that μ ≥ c·k^r.
 - **(iii), not in P.** Embedding TI(k) at the least size N_k = 2^{(ck^r)^{1/s}} turns a polynomial algorithm into one running in time 2^{O(k^{r/s})}.
-- **(iii), not complete.** A reduction with output size ≤ k^C, followed by (A), solves TI(k) in time q^{O(μ(k^C)²)} = 2^{k^{o(1)}}.
+- **(iii), not complete.** A reduction with output size ≤ k^C, followed by (A), solves TI(k) in time q^{O(m²)} = 2^{k^{o(1)}}, where m = max_{M≤k^C} μ(M).
 - **(iv), order.** For t < t', inclusion gives X_{μ_t} ≤ X_{μ_{t'}}.
 - **(iv), strictness.** Suppose X_{μ_{t'}} ≤ X_{μ_t}.
   - Embed TI(k) at N_k = 2^{(log(ck^r))^{1/t'}}.
   - Reduce to size ≤ N_k^C and solve by (A) in time 2^{O(2^{2C^t (log(ck^r))^{t/t'}})}.
   - Since t/t' < 1, this is 2^{k^{o(1)}}, which contradicts H_sub.
 - **(iv), position.** Each X_{μ_t} is neither in P nor TI-complete, by (iii).
-- **(v)** A reduction X_{(log N)^{s'}} ≤ X_{(log N)^{s}} solves TI(k) in time 2^{O(k^{2rs/s'})}. ∎
+- **(v)** A reduction X_{(log N)^{s'}} ≤ X_{(log N)^{s}} solves TI(k) in time 2^{O(k^{2rs/s'})}, and embedding at N_k costs 2^{O(k^{r/s'})}. Both exponents are below δ under the stated condition. (The condition s' > 1·r/δ is needed: for r = δ = 1, s = 0.1, s' = 0.3 both profiles are in P by (i).) ∎
 
 **Comment.** The mechanism is the familiar one: padding a problem that is hard under an exponential-time hypothesis yields intermediate problems. What is new is that the padding is a *natural coordinate* of the diagram. The intermediate problems are exactly the cells of the "open band" that appears in these atlases.
 
@@ -97,19 +97,21 @@ Two natural guesses fail.
 | family | knob μ | (A) | (B), r | (C) |
 |---|---|---|---|---|
 | 3-tensors, by format | smallest leg | Thm 1(b) | zero padding, r = 1 | trivial |
-| class-2 exponent-p p-groups, p odd, matrix/pc model | log_p \|G′\| | enumerate GL(G′), then alternating isometry | Grochow–Qiao, r = 2; pad G ↦ G × C_p^N (Remak–Krull–Schmidt) | FGS |
+| class-2 exponent-p p-groups, p odd, Baer bilinear-map / consistent pc-presentation model, p fixed | log_p \|G′\| | enumerate GL(G′), then alternating isometry | Grochow–Qiao, r = 2; pad G ↦ G × C_p^N (Remak–Krull–Schmidt) | FGS |
 | 2-step nilpotent Lie algebras, odd char | dim [g,g] | same | r = 2; pad by an abelian direct summand | FGS |
-| quadratic maps F^n → F^μ, odd char | number of forms | enumerate GL_μ, then symmetric isometry | TI-completeness of symmetric pseudo-isometry [mem]; pad by unused variables | FGS |
+| quadratic maps F^n → F^μ, odd char | number of forms | enumerate GL_μ, then symmetric isometry | TI-completeness of symmetric pseudo-isometry (Grochow–Qiao Cor 7.4); pad by unused variables | FGS |
 | local commutative algebras with J³ = 0, odd char | dim J² | same | the algebra is determined by J/J² × J/J² → J² | FGS |
 | parabolic subgroup TI | largest Levi block | assuming a q^{O(b²)} block-triangular transporter algorithm | Levi-section hardness, r = 1 | markers |
 | nilpotent Lie algebras | coclass | assuming the q^{O((r+1)²)} coclass algorithm | assuming coclass-n^ε hardness | FGS |
+
+**Randomized rows.** For rows 2–5 axiom (A) is randomized. There the polynomial-time slab is a BPP slab, and Theorem 2(iii) (not complete) and (iv) require H_sub for randomized algorithms. Row 1 is deterministic. For groups in the Cayley-table model, the polynomial-time slab is Ivanyos–Qiao's application (2): order p^k with |G′| = p^{O(√k)}.
 
 **The padding lemma used in rows 2–5.** A bilinear map b with radical R splits as b̄ ⊕ 0_R, with b̄ radical-free. Two such maps are pseudo-isometric iff their radical-free parts are and their radicals have equal dimension.
 
 **Shape shared by all rows:**
 
 ```
-P (μ ≲ √log N) | unknown (√log N … polylog) | intermediate continuum (… N^{o(1)}, under H_sub) | TI-complete (N^ε)
+P (μ ≲ √log N) | unknown (√log N … polylog) | dense chain of intermediate degrees (… N^{o(1)}, under H_sub) | TI-complete (N^ε)
 ```
 
 **Corollary (time hierarchies vs degree hierarchies).**
@@ -128,6 +130,7 @@ P (μ ≲ √log N) | unknown (√log N … polylog) | intermediate continuum (�
 - **Types.** A computable map τ: ℕ → Q hits every element infinitely often.
 - **Sizes.** Fix rationals 0 < t₁ < t₂ < 1, and set big = 2^{(log N)^{t₂}} and small = 2^{(log N)^{t₁}}.
 - **Profiles.** On B_i, μ_x = big if τ(i) ≤ x, and small otherwise.
+- **Computability.** μ_x is computable in polynomial time. By Cenzer–Remmel we may assume the order on Q is decidable in polynomial time; otherwise delay τ, which changes μ_x on only finitely many inputs.
 
 **Proof.**
 - **If x ≤ y.** Then μ_x ≤ μ_y pointwise, so Thin_{μ_x} ≤ Thin_{μ_y} by inclusion.
@@ -143,7 +146,7 @@ P (μ ≲ √log N) | unknown (√log N … polylog) | intermediate continuum (�
 - **Strictly between P and TI-complete.** Membership in P would give quasi-polynomial TI on the same infinite set of k. Completeness is excluded because μ_x = N^{o(1)}. ∎
 
 **Meaning.** The general realisability law for phase diagrams says every order-consistent layout occurs in some family. It holds *within format restrictions of TI alone*, with no diagonalisation, only a hardness hypothesis:
-- smooth monotone profiles give chains, including a continuum;
+- smooth monotone profiles give chains, including dense chains;
 - oscillating tower profiles give arbitrary countable posets.
 
 **Profile order (upper half proved).**
@@ -155,7 +158,7 @@ P (μ ≲ √log N) | unknown (√log N … polylog) | intermediate continuum (�
 
 ## 4. Theorem A fails naturally on profile axes (proved, unconditional half, 90%)
 
-- **The complete phase has no minimal element.** Along any knob satisfying (A)–(C), the TI-complete phase contains every profile N^ε. Under H_sub it consists exactly of these. This up-set has no minimal element.
+- **The complete phase has no minimal element.** Along any knob satisfying (A)–(C), the TI-complete phase contains every profile N^ε. Under H_sub it consists exactly of these, among profiles with log μ / log N convergent. This up-set has no minimal element.
 - **The profile preorder is not well-quasi-ordered.** The profiles 2^{(log N)^{1/j}} form an infinite descending chain.
 - So a finite list of hard corners cannot certify the complete phase; the certificate is one open condition, "the knob is polynomial".
 - **Contrast.** The (class, exponent) axes of §6 are well-quasi-ordered and have one corner.
@@ -182,7 +185,7 @@ P (μ ≲ √log N) | unknown (√log N … polylog) | intermediate continuum (�
 
 ## 6. The (class, exponent, prime) group atlas (proved by assembly, 85%)
 
-**Monotonicity.** In the succinct model with fixed p, restricting to "class ≤ c and exponent dividing p^e" is honest. So the diagram over (c, e) ∈ ℕ² is monotone, and by Dickson's lemma it has finitely many corners.
+**Monotonicity.** In the succinct model with fixed p, restricting to "class ≤ c and exponent dividing p^e" is a promise restriction (class is computable from a pc-presentation; for exponent this is not established), so the diagram over (c, e) ∈ ℕ² is monotone, and by Dickson's lemma it has finitely many corners.
 
 | cell | phase |
 |---|---|
@@ -190,10 +193,10 @@ P (μ ≲ √log N) | unknown (√log N … polylog) | intermediate continuum (�
 | class 2, exponent p, p odd | TI-complete (Grochow–Qiao + FGS) |
 | 2 ≤ c < p, exponent p | TI-complete (Lazard reduction + monotonicity) |
 | p = 2, exponent 2 | P (exponent 2 forces commutativity) |
-| p = 2, class 2, exponent 4, Φ(G) ≤ Z(G) | TI-hard (Proposition 6), ≤ TI via FGS with a symmetric-square marker (sketch) |
-| class ≥ p, or exponent ≥ p² | TI-hard by monotonicity; ≤ TI open in this model |
+| p = 2, class 2, exponent 4 | TI-hard (Proposition 6), ≤ TI via FGS with a symmetric-square marker (sketch) |
+| class ≥ 2 and exponent ≥ p² (odd p); class ≥ p with exponent p (odd p); class ≥ 3 or exponent ≥ 8 (p = 2) | TI-hard by monotonicity; ≤ TI open in this model |
 
-**Proposition 6 (p = 2 corner; probably known).** TI reduces to isomorphism of class-2 exponent-4 2-groups with Φ(G) = Z(G).
+**Proposition 6 (p = 2 corner; probably known).** TI reduces to isomorphism of class-2 exponent-4 2-groups. (The groups built below satisfy Φ(G) = Z(G); the inclusion Φ(G) ≤ Z(G) is automatic for class 2 and exponent 4.) Related work: Ivanyos–Grochow–Qiao–Sun, arXiv 2610.00874.
 
 **Proof.**
 - **Start.** Take an alternating map b: V × V → W over F₂ from the reduction of TI to alternating isometry [mem: valid over every field]. Make b radical-free by the padding lemma of §2.1, and make its image span W.
@@ -206,9 +209,10 @@ P (μ ≲ √log N) | unknown (√log N … polylog) | intermediate continuum (�
   - Z(G) = U, because b is radical-free.
   - So U is characteristic, and G_Q ≅ G_{Q'} iff Q ≅ Q'. ∎
 
-**Theorem 6.** The TI-hard cut of the atlas is exactly ↑(class 2, exponent p^{e_min}), with e_min = 1 for odd p and e_min = 2 for p = 2. The shift at p = 2 is forced, since exponent 2 implies commutativity.
+**Theorem 6.** Assuming TI ∉ P, the TI-hard cut of the atlas is exactly ↑(class 2, exponent p^{e_min}), with e_min = 1 for odd p and e_min = 2 for p = 2. The shift at p = 2 is forced, since exponent 2 implies commutativity.
 - The cut "≤ TI" is also finitely many corners by Dickson's lemma, but its corners are unknown.
-- Its open cells are exactly "exponent ≥ p²" and "class ≥ p". These are the two places where the Baer and Lazard Lie-ring correspondences stop. **Law (plausible):** the "≤ TI" boundary of group isomorphism is the edge of the Lie-ring correspondences.
+- For odd p, the open cells are exactly the non-abelian cells of exponent ≥ p² and the cells of class ≥ p. For p = 2, they are class ≥ 3 or exponent ≥ 8, plus (class 2, exponent 4) if the ≤ TI sketch fails.
+- For odd p, these are the two places where the Baer and Lazard Lie-ring correspondences stop. **Law (plausible, odd p):** the "≤ TI" boundary of group isomorphism is the edge of the Lie-ring correspondences.
 
 ---
 
@@ -239,15 +243,15 @@ This is the tensor-world form of the "linear vs quadratic" order parameter:
 - Below ℓ₀ the plane is P.
 - At ℓ₀:
   - P lies inside the fibre λ = 0;
-  - every λ ∈ (0,1) is its own intermediate phase (Theorem 2(iv));
+  - every rational λ ∈ (0,1) is its own intermediate phase (Theorem 2(iv));
   - polynomial μ is TI-complete.
 - In the coarser coordinate t = log μ / log N, all of this sits at the single point (ℓ₀, t = 0).
 
-**Theorem 8.** Assuming H_sub, the point (ℓ₀, 0) of the coarse diagram is where P, TI-complete and a continuum of intermediate phases meet. Refining the coordinate unfolds it into a band with no internal boundaries.
+**Theorem 8.** Assuming H_sub, the point (ℓ₀, 0) of the coarse diagram is where P, TI-complete and a dense chain of intermediate phases meet. Refining the coordinate unfolds it into a band with no internal boundaries.
 
 **Readings.**
-- **Triple points.** An empirical law for worst-case diagrams says an open problem sits where three phases would meet. Here that open cell is, conditionally, a *compressed continuum of phases*. It remains open unconditionally only because its intermediacy is equivalent to a lower bound for TI.
-- **Continuous degrees.** Complexity degrees are usually discrete labels, with no critical points along restriction axes. Along a natural tensor knob, however, the degree itself behaves like a continuous order parameter.
+- **Triple points.** An empirical law for worst-case diagrams says an open problem sits where three phases would meet. Here that open cell is, conditionally, a *compressed dense chain of phases*. It remains open unconditionally only because its intermediacy is equivalent to a lower bound for TI.
+- **Dense degrees.** Complexity degrees are usually discrete labels, with no critical points along restriction axes. Along a natural tensor knob, however, the degree itself behaves like a densely ordered parameter (a dense countable chain, not a continuum).
 - **Boundary shape.** The P boundary is the capacity curve log|GL_μ(F_q)| ≈ μ² log q = Θ(log N). It is a hyperbola-type frontier in which the capacity is the log-order of the block group.
 
 **Field-size exchange rate.**
@@ -266,7 +270,7 @@ This is the tensor-world form of the "linear vs quadratic" order parameter:
 ## No-gos
 
 - **Unconditional intermediacy in the band is impossible here.** Any unconditional separation inside it separates P from TI.
-- **Thin_μ is not equivalent to padded TI(μ)** (orbit counting).
+- **Thin_μ and padded TI(μ) have very different orbit counts** (heuristic only; not a separation of degrees).
 - **Format beyond the smallest leg is irrelevant** in the coarse picture (compression).
 - **Width hierarchies at polynomial widths are not degree hierarchies** (Corollary to §2.1).
 - **Finite-corner certificates do not exist on profile axes** (§4).
@@ -279,3 +283,14 @@ This is the tensor-world form of the "linear vs quadratic" order parameter:
 3. **Smooth profiles.** Are the degrees of eventually monotone (Hardy-field) profiles linearly ordered, i.e. are there no natural antichains?
 4. **Infinite fields.** Over ℚ and ℂ there is no brute-force slab. What is the complexity of Thin_2 (pencils up to GL₂) and of Thin_3 over ℚ?
 5. **Beyond Baer and Lazard.** Does class-2 exponent-p² group isomorphism (succinct) reduce to TI over F_p?
+
+## Audit notes
+
+An independent check of this file made the following corrections:
+- The band contains a dense countable chain of degrees (indexed by rational t), not a continuum. Only countably many polynomial-time computable profiles exist.
+- Theorem 2(v) needed the extra condition s' > r/δ.
+- The isometry algorithm used for the group, Lie-algebra, quadratic-map and J³ = 0 rows is randomized. Those rows therefore give a BPP slab, and their band statements need hardness against randomized algorithms.
+- Theorem 1(b) is credited to Grochow–Qiao §3.1. The orbit-counting remark is now marked as a heuristic only.
+- The parabolic and coclass rows are conditional on algorithms that have not been independently audited.
+- §6: the open cells are restated per prime. Monotonicity is now a promise restriction. Theorem 6 assumes TI ∉ P.
+- Small-scale computer checks over F₂ agreed with the compression and padding steps of Theorem 1.
