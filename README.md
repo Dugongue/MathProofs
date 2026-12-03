@@ -3593,3 +3593,8 @@ The algorithmic and geometric proofs are written in the Lean source comments. Le
 <!-- cohen-lenstra-tensor-curve-crossovers:start -->
 - [Integral matrix multiplication genera and class-group point counts](CohenLenstraTensorAndCurveCrossovers/IntegralMatrixMultiplicationGenera.md). The written proofs classify ordinary, special-linear and free-module tensor genera and realize quadratic class-group torsion by point counts on smooth curves and binary rank-two matrix completions. The [counting reduction](CohenLenstraTensorAndCurveCrossovers/CountingRankTwoCompletions.md) preserves Boolean solution counts in the stated characteristics and proves counting completeness for a fixed bounded-integer model. The asymptotic transfers use the stated arithmetic inputs.
 <!-- cohen-lenstra-tensor-curve-crossovers:end -->
+
+
+<!-- lens-loop-cancellation:start -->
+- [Free-loop cancellation at every prime for twisted infinite loop targets](LensLoopCancellation/Proof.md). Equivalent free loop spaces force equivalent targets for finite unions of torsors under bundles of infinite loop spaces over finite classifying spaces, at every prime including 2, by a real growth argument on torus mapping counts. The unrestricted case is reduced to an open expolynomiality question. Written proof, not independently audited.
+<!-- lens-loop-cancellation:end -->
