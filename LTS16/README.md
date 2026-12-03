@@ -5,7 +5,7 @@ The two constructions to read first are the spectral approximation theorem and t
 | Entry | Conclusion | Proof |
 |---|---|---|
 | MO 431810 | Periodic spectra converge in Hausdorff distance for tridiagonal Laurent operators with any fixed finite diagonal perturbation. The limiting eigenvalue distribution is also determined. | [Operators](Algebra.md) |
-| MO 491022 | A proper subring of the reals has exactly countably many images under all nondegenerate real affine maps. | [Topology](Topology.md) |
+| MO 491022 | There exists a proper subring of the reals (pulled back from a p-adic unit ball) with exactly countably many images under all nondegenerate real affine maps. | [Topology](Topology.md) |
 | MO 507195 | A single real three-dimensional unipotent representation of each closed oriented surface group of genus at least two detects every essential simple closed curve by nondiagonalizability. The source credits Will Sawin for the nilpotent approach. | [Topology](Topology.md) |
 | A194558 | For Hanna's generating function the proposed factorial clears every denominator. An order-of-vanishing condition gives a generalization. | [Sequences](Sequences.md) |
 | A398064 | The truncated binomial sum converges to Hadamard's gamma function at every complex argument. | [Sequences](Sequences.md) |

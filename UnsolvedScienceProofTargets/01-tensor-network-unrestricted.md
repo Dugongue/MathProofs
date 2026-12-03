@@ -1,6 +1,6 @@
 # Equations for arbitrary tensor network varieties
 
-For every finite graph and every assignment of positive bond and local dimensions, a finite family of integer-coefficient determinants cuts out its complex tensor network variety. The matrices and the degree cutoff are specified below in terms of the graph and the dimensions. A second explicit degree bound gives generators of the entire vanishing ideal. This answers the unrestricted equations question in Gesmundo’s Problem 19 by effective implicitization. [Problem 19](https://arxiv.org/html/2304.10570v1#Thmproblem19)
+For every finite graph and every assignment of positive bond and local dimensions, a finite family of integer-coefficient determinants cuts out its complex tensor network variety. The matrices and the degree cutoff are specified below in terms of the graph and the dimensions. A second explicit degree bound gives generators of the entire vanishing ideal. This general part follows from standard effective implicitization; the substantive new contribution to Gesmundo’s Problem 19 is the two-slice triangle case in [01-tensor-network.md](01-tensor-network.md). [Problem 19](https://arxiv.org/html/2304.10570v1#Thmproblem19)
 
 ## Coordinates and equations
 
