@@ -1,5 +1,7 @@
 # Eleven Grochow transfers from restricted lattice algorithms
 
+> **Conditional:** depends on an unpublished lattice result known only from public announcements; not independently verified.
+
 The reported title is “Quasi-polynomial quantum algorithms for integral lattices and module lattices of small rank over power-of-two cyclotomic rings”. For anticipating its consequences, the interfaces to watch first are unit-vector search on integral lattices and short-vector search at small cyclotomic module rank. Restricted pairwise isometry and slightly larger short shells are further possibilities. The title supplies none of these exact input and output contracts. The eleven statements below are sufficient implications proved for explicit contracts. Each can be checked independently when the theorem becomes public. [Reported title](https://www.theblock.co/news/ecosystems/2026-11-30-cryptographer-says-forthcoming-anthropic-result-does-not-appear-to-affect-bitcoin-or-ethereum-448079) · [Earlier lattice results from Anthropic](https://www.anthropic.com/research/discovering-cryptographic-weaknesses)
 
 The transferred time is bounded-error quantum quasipolynomial in the binary input length when the stated oracle has that bound, including coefficient bit lengths. Amplify oracle calls against the explicit query budget. Integer bases, integer Gram matrices, and rational presentations are distinguished below. A fixed-determinant promise is significant because congruence restrictions typically change the determinant.

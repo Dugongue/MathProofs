@@ -1,5 +1,7 @@
 # Eight lattice transfers under narrower algorithmic guarantees
 
+> **Conditional:** depends on an unpublished lattice result known only from public announcements; not independently verified.
+
 The linked title points to integral lattices and small-rank modules over power-of-two cyclotomic rings. It specifies neither the problem nor its guarantee. The working forecast here is an approximate or promise-based witness algorithm, with the restricted module setting as a separate route. A width-limited sampler is another possible interface. These are hypotheses to check against the manuscript. The results use the previous Lens work on exact witness transport, intrinsic short shells, and determinant fibers. [Linked title](https://x.com/_mixy1/status/2127374724791697629) · [Previous Lens lattice proofs](https://github.com/Dugongue/MathProofs/tree/main/ComplexityLensQuantumLatticeTransfers)
 
 ## Approximation can expose exact structure

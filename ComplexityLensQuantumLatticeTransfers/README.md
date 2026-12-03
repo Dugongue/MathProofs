@@ -1,5 +1,7 @@
 # Eight conditional lattice algorithm transfers for the Complexity Lens
 
+> **Conditional:** depends on an unpublished lattice result known only from public announcements; not independently verified.
+
 The linked title gives a quantum time scale and two lattice families. The precise problem, input model and approximation factor still matter. This note assumes the forthcoming theorem is valid at its actual scope. Each proof states the upstream contract that would activate its algorithmic conclusion. The reductions and witness analogues themselves have written proofs. [Title and exact contracts](Contracts.md) · [Previous Lens graph-glue work](https://github.com/Dugongue/MathProofs/tree/main/ComplexityLensGlueAlgorithms)
 
 ## Integral isometry and graph glue

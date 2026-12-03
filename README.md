@@ -2774,7 +2774,7 @@ Pending formalizations:
 <!-- complexity-lens-synthesis:start -->
 ### Four consequences of the Complexity Lens
 
-[Proofs and verification](ComplexityLensSynthesis/README.md) gives a fixed nilmanifold with a computably enumerable complete retraction problem that splits in two fixed covers of coprime degrees, coNP-completeness of intersectivity from a dense monic polynomial, exact ordinary and special-linear transporter counts on monomial cube-zero multiplication tensors, and a coherent-action theorem for tensor Postnikov spaces. Four written proofs with a Lean-checked determinant identity.
+[Proofs and verification](ComplexityLensSynthesis/README.md) gives a fixed nilmanifold with a computably enumerable complete retraction problem that splits in two fixed covers of coprime degrees, coNP-completeness of intersectivity from a dense monic polynomial (the coNP upper bound depends on the Cureton–Thorner zero-free strip for Dedekind zeta functions), exact ordinary and special-linear transporter counts on monomial cube-zero multiplication tensors, and a coherent-action theorem for tensor Postnikov spaces. Four written proofs with a Lean-checked determinant identity.
 <!-- complexity-lens-synthesis:end -->
 
 

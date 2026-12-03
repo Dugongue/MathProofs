@@ -1,5 +1,7 @@
 # What a quantum break of lattice encryption would imply
 
+> **Conditional:** depends on an unpublished lattice result known only from public announcements; not independently verified.
+
 As of November 29, 2026, the public record does not establish an Anthropic quantum polynomial-time algorithm for lattice encryption, ordinary Learning With Errors (LWE), or Module-LWE. The MIT workshop’s version history records a panel about Anthropic results without giving its theorem. Scott Aaronson describes a forthcoming theoretical cryptanalysis result. The Cryptography Incident Review Group’s linked statement remains unpublished. Anthropic’s public HAWK result is a faster exponential-time attack on a proposed lattice signature. [Workshop revision](https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3) · [Aaronson, November 27](https://scottaaronson.blog/?p=10387) · [Review group](https://cirg.org/statements/1/) · [Anthropic on HAWK](https://www.anthropic.com/research/discovering-cryptographic-weaknesses)
 
 ## Hypotheses used below
