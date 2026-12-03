@@ -1,6 +1,6 @@
 # Tractable regions of a problem class
 
-**Status:** written proofs, not independently audited. No Lean formalization. The complexity dichotomy used in Section 3 is the theorem of Dyer and Richerby; what is added here is its translation into the coordinates of [Proof.md](Proof.md), and the consequences of that translation. Priority of the translation has not been checked. The homotopy statement in Section 5 is partial and its converse is open.
+**Status:** written proofs, not independently audited. No Lean formalization. The complexity dichotomy used in Section 3 is the theorem of Dyer and Richerby; what is added here is its translation into the coordinates of [Proof.md](Proof.md), and the consequences of that translation. Priority of the translation has not been checked. Section 5 proves that for connected finite homotopy types the face is exactly the H-spaces; its link to tractability rests on a cited classification and covers only the absolute simply connected case.
 
 Notation as in [Proof.md](Proof.md). A class has probes 𝒟, targets 𝒯 and coordinates h(X,A); the problem P_A is the point (h(X,A))_X. The **tractable region** is the set of targets A for which P_A is computable in polynomial time. The question is what this region looks like in the coordinates.
 
@@ -86,15 +86,51 @@ the integral over (a,b,c,d) ∈ Map(S,Y)² × Map(T,Y)² with respect to homotop
 
 **Theorem 8.** D_X(Y) ≥ 0 for every π-finite Y and every doubly marked complex X, with equality if and only if N_X is block-rank-one on π₀Map(S,Y) × π₀Map(T,Y).
 
-**Proposition 2.** Infinite loop targets lie on the face. If Y = Ω^∞E then the restriction map is a map of infinite loop spaces. Its nonempty fibres are all equivalent to the fibre over zero, and the set of components it hits is a subgroup K of [S,Y] × [T,Y]. So N_X is a constant times the indicator of K, and (a,b), (a,d), (c,b) ∈ K gives (c,d) = (c,b) − (a,b) + (a,d) ∈ K.
+A **Mal'cev operation** on Y is a map t : Y³ → Y with t(x,x,y) ≃ y and t(x,y,y) ≃ x as maps Y² → Y. An **H-structure** is a map m : Y × Y → Y whose restrictions to the two axes Y × ∗ and ∗ × Y are freely homotopic to the identity.
+
+**Theorem 9 (the face for connected homotopy types).** Let Y be connected and π-finite with π_i(Y) = 0 for i ≥ D. Give Y a cell structure with finite skeleta, let X_Y = (Y × Y)^{(D)} be the D-skeleton of the product, marked by S = Y^{(D)} × ∗ and T = ∗ × Y^{(D)}. The following are equivalent.
+
+1. Y is an H-space.
+2. Y has a Mal'cev operation.
+3. D_X(Y) = 0 for every doubly marked finite complex X.
+4. D_X(Y) = 0 for the single probe X = X_Y, which has dimension D.
+
+So for a connected target the face is cut out by one linear equation in three coordinates, on a probe built from the target itself, and probes of dimension at most D already decide it.
+
+Proof.
+
+*Preliminaries.* (i) An H-structure in the sense above can be normalised to a strict two-sided unit: by homotopy extension make m the identity on Y × ∗; then φ = m|∗ × Y is a pointed map freely homotopic to the identity, hence a pointed homotopy equivalence, and m ∘ (id × φ⁻¹) restricts to the fold map on Y ∨ Y up to pointed homotopy. (ii) For connected Y with an H-structure the shear map (x,y) ↦ (m(x,y), y) is an equivalence, since on each homotopy group it is (α,β) ↦ (α + β, β). (iii) Because π_i(Y) = 0 for i ≥ D, restriction [W,Y] → [W^{(D)},Y] is a bijection for every complex W: the obstructions to extending maps and homotopies lie in cohomology with coefficients π_i(Y), i ≥ D.
+
+*1 ⇔ 2.* Given m, let x/y be the first component of the inverse shear and put t(x,y,z) = m(x/y, z). Then t(x,y,y) ≃ x by definition of the division, and x/x ≃ ∗ because the shear sends (∗,x) to (x,x), so t(x,x,z) ≃ z. Given t, the map m(x,z) = t(x,∗,z) is an H-structure.
+
+*2 ⇒ 3.* Fix (X;S,T) and let r : Map(X,Y) → Map(S,Y) × Map(T,Y) be restriction, K ⊆ [S,Y] × [T,Y] the set of components it hits. The operations m and t act pointwise on mapping spaces and commute with r.
+
+Rectangularity: if g₁, g₂, g₃ restrict to (a,b), (a,d), (c,b), then t(g₃,g₁,g₂) restricts to (t(c,a,a), t(b,b,d)) ≃ (c,d). So K contains (c,d).
+
+Equal fibres: by (ii) applied pointwise, right multiplication R_f by any f ∈ Map(X,Y) is a self-equivalence of Map(X,Y), and it covers the self-equivalence R_{r(f)} of the base. So the homotopy fibres of r over p and over p·r(f) are equivalent. Given g₁, g₂ ∈ Map(X,Y), the shear equivalence gives f with g₁·f ≃ g₂, so any two points of K are related in this way. Hence all nonempty fibres have the same homotopy cardinality.
+
+So N_X is a positive constant times the indicator of a rectangular set, which is block-rank-one, and D_X(Y) = 0 by Theorem 8.
+
+*3 ⇒ 4* is trivial.
+
+*4 ⇒ 1.* Let i : Y^{(D)} → Y be the inclusion and c the constant map. The restrictions to X_Y of the constant map and of the two projections Y × Y → Y show that (c,c), (i,c) and (c,i) lie in K. By block-rank-one, N(c,c) N(i,i) = N(i,c) N(c,i) > 0, so (i,i) ∈ K: there is a map (Y × Y)^{(D)} → Y restricting to i on both marked axes up to homotopy. By (iii) it extends to m : Y × Y → Y, and m restricted to each axis agrees with the identity on the D-skeleton, hence is homotopic to the identity. So Y is an H-space by (i).
+
+**Corollaries.**
+- *Classifying spaces.* For Y = BG the face is exactly the abelian groups: the coordinates h(X,BG) = |Hom(π₁X,G)|/|G| satisfy all the equations D_X = 0 if and only if G is abelian.
+- *Infinite loop targets* lie on the face, and so do all H-spaces that are not infinite loop spaces. The face is strictly larger than the linear (stable) targets.
+- *Primality without exceptions.* Y × Y′ is an H-space if and only if both factors are (each is a retract of the product and a retract of a Mal'cev space is Mal'cev). Since homotopy cardinalities never vanish, the exceptional case of Theorem 7 does not occur: a product of connected targets is on the face exactly when both factors are.
+- *Contrast with relational structures.* There a Mal'cev operation is necessary and not sufficient for the face. For connected homotopy types it is sufficient, because connectivity turns the Mal'cev operation into a multiplication whose translations are equivalences, and that is what equalises the fibres.
+
+**Relation to the counting cutoff.** In the absolute simply connected case, the [classification of homotopy lift counting](../LiftingCountingCutoff/LiftingCountingCutoff.lean) says: counting homotopy classes of maps from complexes of dimension at most D into W is in FP if the truncation V_D = P_{D−1}(LW) of the free loop space has a Mal'cev operation, and #P-complete otherwise. V_D is connected with vanishing homotopy from degree D on, so Theorem 9 applies with the same D: the criterion of that theorem is the single equation D_X(V_D) = 0 for X = X_{V_D}. Given that classification, which is cited and not re-audited here, the boundary between FP and #P-complete for homotopy class counting is again the face of the cone, as for relational structures.
 
 With one marked point per side the condition is empty for connected Y, so higher-dimensional markings are needed, in agreement with the fact that hardness of homotopy counting appears only at a positive dimension cutoff.
 
-**Open.** In the simply connected range the existing [classification of homotopy lift counting](../LiftingCountingCutoff/LiftingCountingCutoff.lean) is by a fibrewise Mal'cev operation on a truncation of the free loop fibration. The expected statement is that this criterion, the vanishing of all D_X, and tractability coincide. Only the inclusion of infinite loop targets is proved here. For relational structures a Mal'cev operation is necessary and not sufficient for strong balance, so the coincidence is not automatic.
+**Open.** (a) The relative case: for lifts over a base B the cutoff criterion is a fibrewise Mal'cev operation, and the fibrewise form of Theorem 9 is not written. (b) Disconnected targets, where a Mal'cev operation need not equalise fibres. (c) Targets with nontrivial fundamental group: Theorem 9 identifies the face, but no dichotomy is cited for them here, so "on the face" is not yet known to mean tractable outside the simply connected range. (d) Theorem 9 uses probes of dimension D for a target with homotopy below D; whether lower-dimensional probes can already detect a failure is the dimension cutoff question and is not addressed by the face.
 
 ## 6. What is and is not established
 
-- Established (written): Proposition 1; Theorem 5 (the universal inequalities and their equality case); Theorem 7; Theorem 8 and Proposition 2.
+- Established (written): Proposition 1; Theorem 5 (the universal inequalities and their equality case); Theorem 7; Theorem 8; Theorem 9 (for connected finite homotopy types the face is exactly the H-spaces, detected by one probe) and its corollaries.
 - Established given the cited dichotomy: Theorem 6, the tractable region of an unweighted relational class is the face D_X = 0.
-- Not established: the face description for homotopy types; a bound on how many probes X are needed for a given target; any complexity meaning of the size of D_X.
+- Established given the cited counting cutoff: in the absolute simply connected case the FP region of homotopy class counting is the face.
+- Not established: the relative, disconnected and non-simply-connected cases listed in Section 5; for relational structures, a bound on how many probes X are needed for a given target; any complexity meaning of the size of D_X.
 - Not new: the dichotomies themselves, and the block-rank-one condition. The new content is that the condition is a family of three-term linear relations among the coordinates of the problem, satisfied as inequalities by every problem of the class, and the primality statement of Section 4.
