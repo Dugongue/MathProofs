@@ -78,7 +78,7 @@ perm mod 2^k therefore needs only T_0,…,T_{k−1}, and costs n^{4k+O(1)}.
 - **Sign factor.** For fixed edges F and any completion M', the parity of cr(F, M') equals the parity of the number of free vertices inside the arcs of F. This depends only on F, so the Laplace sign is completion-independent.
 - C(cr, j) pins ≤ 2j edges, i.e. ≤ 4j vertices. So Haf_q mod (q+1)^K and **hafnian mod 2^k** both take n^{O(k)}. This is plausibly KNOWN for the hafnian (Björklund et al., recall), but here it comes from the same one-line proof.
 
-**(b) Expansion at q = 0 (PROVED, XP).** Per_q mod q^K = Σ_{inv σ < K} m_σ. A permutation with j inversions moves ≤ 2j points, so direct enumeration takes n^{O(K)}. Here the base point is the diagonal (trivial) rather than det. Hardness in K is OPEN and has been passed to the lower-bound note and the dial survey.
+**(b) Expansion at q = 0 (PROVED, XP).** Per_q mod q^K = Σ_{inv σ < K} m_σ. A permutation with j inversions moves ≤ 2j points, so direct enumeration takes n^{O(K)}. Here the base point is the diagonal (trivial) rather than det. It is in fact **FPT** in K, in O(n·K²·K!): see [PerqCountingHardness.md](PerqCountingHardness.md), Lemma A.
 
 **(c) Partial-permanent ("δ permanental rows") (PROVED).** Take w(σ) = sgn(σ)·g(σ|_D) with |D| = δ. This has defect ≤ δ by definition, so it runs in n^{O(δ)}.
 

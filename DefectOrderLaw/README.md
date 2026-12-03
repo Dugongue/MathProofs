@@ -33,6 +33,7 @@ The starting examples were:
 | [LowerBound.md](LowerBound.md) | Literature check, ⊕W[1]-hardness of Per_q mod (q+1)^K, padding to #P/VNP-hardness, FPT permanental row blocks, and why the 2-adic and character filtrations differ |
 | [DialSurvey.md](DialSurvey.md) | 15 dials classified (XP-tight, FPT, partial, or not a dial); the p-adic q-line; compression of mixed discriminants |
 | [OrderParameter.md](OrderParameter.md) | Refutation of local-vs-global; the free rank ρ_Γ; the interaction degree ι; the corrected law |
+| [PerqCountingHardness.md](PerqCountingHardness.md) | Toward #W[1]-hardness of the integer jets: bounded inversions are FPT (Lemma A), the four base points of the q-line, why averaging and pattern grouping fail, the routes still open |
 
 ## Main results
 
@@ -65,7 +66,8 @@ The same Taylor argument gives the hafnian mod 2^K in n^{O(K)}, using the crossi
 
 | Dial | Status |
 |---|---|
-| Per_q mod (q+1)^K | **⊕W[1]-hard in K (new, proved):** combine §2 with Curticapean–Xia, FOCS'15 ([arXiv:1511.02321](https://arxiv.org/abs/1511.02321)), Thm 1.3. #W[1]-hardness with integer outputs: open. |
+| Per_q mod (q+1)^K | **⊕W[1]-hard in K (new, proved):** combine §2 with Curticapean–Xia, FOCS'15 ([arXiv:1511.02321](https://arxiv.org/abs/1511.02321)), Thm 1.3. #W[1]-hardness with integer outputs: open; the obvious routes are closed in [PerqCountingHardness.md](PerqCountingHardness.md). |
+| Per_q mod q^K (jet at q = 0 or ∞) | **FPT in K (new, proved):** a permutation with ≤ K inversions splits into blocks of size ≤ K + 1, giving O(n·K²·K!). |
 | Per_q mod (q+1)^K, K = n^ε | **#P- and VNP-hard (proved).** Padding with an identity block adds no inversions. |
 | Permanent mod 2^k | ⊕W[1]-hard in k, even on O(k)-apex bipartite graphs (Curticapean–Xia, known). Parity class, not #W[1]. |
 | Immanants, fixed family | **Not W[1]-hard in general.** The original conjecture was wrong here: Curticapean notes that Imm(log) is FPT. |
@@ -110,7 +112,7 @@ The order parameter is the free rank ρ_Γ: the number of scaled determinants (m
 - character degree b alone (cancellation, §3).
 
 ## Open questions
-1. **#W[1]-hardness of Per_q mod (q+1)^K with integer outputs.** One route is to run Curticapean–Xia's k-apex reduction inside the (q+1)-adic ring, keeping inversions near the apices O(k).
+1. **#W[1]-hardness of Per_q mod (q+1)^K with integer outputs.** [PerqCountingHardness.md](PerqCountingHardness.md) shows that a proof must use permutations with unboundedly many inversions whose high-inversion contributions cancel. Bounded-inversion supports are FPT, reorder-averaging needs n^{Ω(j)} calls, and 2-adic amplification gives only parity information. The live route is Curticapean–Xia's k-apex reduction run inside the (q+1)-adic ring, using an inversion-rigid planar part.
 2. **W[1]-hardness of Per_i mod 2^k and Per_{ζ₆} mod (1−ω)^K.** This would give a second fully XP-tight algebraic family.
 3. **Colour constraints.** Is counting perfect matchings of a planar or bipartite graph with prescribed counts of r edge colours #W[1]-hard in r? It is n^{O(r)}. A yes would show that joint one-body charges are a second source of XP-tightness.
 4. **An unconditional det-rank lower bound.** Show ρ(χ_{λ'}) ≥ n^{Ω(b)} in the "sum of Hadamard-scaled determinants" model. Every 2-way flattening has rank 1, so any proof must use genuinely multi-way structure.
