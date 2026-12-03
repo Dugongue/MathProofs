@@ -3568,3 +3568,8 @@ The algorithmic and geometric proofs are written in the Lean source comments. Le
 <!-- lens-test-closures:start -->
 - [Four results on infinite families of tests](LensTestClosures/LensTestClosures20261203.lean). Written proofs give the common-modulus arity cutoff for bounded-coefficient integer systems, the one-to-two generator transition for connected permutation targets, free-loop cancellation for specified mixed-order homotopy types, and exact bilinear counting under slice and separator bounds. Lean verifies the divisibility step that recovers low-precision Smith coordinates.
 <!-- lens-test-closures:end -->
+
+
+<!-- alternating-tensor-orientation:start -->
+- [Alternating forms and tensor orientation](AlternatingTensorOrientation/Proof.md). Over the field of three elements, seven single-map orientation comparisons of concise alternating trilinear forms with scalar centroid suffice for unrestricted special-linear tensor isomorphism. The same-field reduction to ordinary tensor isomorphism remains open.
+<!-- alternating-tensor-orientation:end -->
