@@ -3204,3 +3204,14 @@ Lean checks the Boolean extraction and final relation test. The geometry and com
 <!-- character-descent-finite-galois:start -->
 - [Descent of a Galois eigenvector](CharacterDescent/CharacterDescent.lean). A nonzero eigenvector in a finite Galois extension belongs to an intermediate field exactly when its scalar multiplier is trivial on the subgroup fixing that field.
 <!-- character-descent-finite-galois:end -->
+
+
+<!-- lens-homotopy-counting:start -->
+### Counting homotopy classes for finite target invariants
+
+For two-dimensional source pairs marked in every component, finite fundamental group $G$ and finite second homotopy group $M$ give a count equal to $|M|^{\chi(X,A)}$ times the count for the semidirect product $M\rtimes G$. This gives polynomial-time counting for abelian semidirect products and #P-completeness under Turing reductions otherwise. For free counting, a cubic Postnikov invariant can give hardness even with trivial action.
+
+The written proofs give sharp higher-dimensional thresholds for square Postnikov invariants, a finite-state algorithm at bounded source treewidth, polynomial algorithms on surfaces and pure two-complexes of edge incidence at most two, hardness at incidence three, and a count-preserving transfer to closed PL manifolds and finite covers. They also give stronger parsimonious and modular classifications for group families. The Lean theorem checks the arithmetic recovering based counts from one free count.
+
+[Lean theorem and written proofs](LensHomotopyCounting/OrbitRecovery.lean)
+<!-- lens-homotopy-counting:end -->
