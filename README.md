@@ -3194,3 +3194,8 @@ Lean checks the Boolean extraction and final relation test. The geometry and com
 <!-- rank-two-update:start -->
 - [Rank-two updates](RankTwoUpdate/RankTwoUpdate.lean). The Lean theorem characterizes the fixed vectors of a two-covector update that acts by a common scalar on its spanning vectors.
 <!-- rank-two-update:end -->
+
+
+<!-- leading-prime-power:start -->
+- [Exact leading power in an integer sum](LeadingPrimePower/LeadingPrimePower.lean). If one summand has an indivisible leading coefficient and all other terms are divisible by the next power, the Lean theorem identifies exactly which power divides the sum.
+<!-- leading-prime-power:end -->
