@@ -1,6 +1,6 @@
 # Tractable regions of a problem class
 
-**Status:** written proofs, not independently audited. No Lean formalization. The complexity dichotomy used in Section 3 is the theorem of Dyer and Richerby; what is added here is its translation into the coordinates of [Proof.md](Proof.md), and the consequences of that translation. Priority of the translation has not been checked. Section 5 proves that for connected finite homotopy types the face is exactly the H-spaces; Section 6 proves the fibrewise version (the face is the fibrewise Mal'cev fibrations). Section 8 proves that every problem off the face is #P-hard with no hypothesis on fundamental groups, using the Bulatov–Grohe dichotomy. Section 9 proves that on the face every absolute problem is in FP, using the Bulatov–Dalmau algorithm and the primitivity of k-invariants of H-spaces; together these give a complete dichotomy for counting maps into any finite homotopy type. The fibrewise algorithm outside the simply connected range is not proved; there the note relies on a cited classification, not re-audited here.
+**Status:** written proofs, not independently audited. No Lean formalization. The complexity dichotomy used in Section 3 is the theorem of Dyer and Richerby; what is added here is its translation into the coordinates of [Proof.md](Proof.md), and the consequences of that translation. Priority of the translation has not been checked. Section 5 proves that for connected finite homotopy types the face is exactly the H-spaces; Section 6 proves the fibrewise version (the face is the fibrewise Mal'cev fibrations). Section 8 proves that every problem off the face is #P-hard with no hypothesis on fundamental groups, using the Bulatov–Grohe dichotomy. Section 9 proves that on the face every absolute problem is in FP, using the Bulatov–Dalmau algorithm and the primitivity of k-invariants of H-spaces; together these give a complete dichotomy for counting maps into any finite homotopy type. Section 10 proves the fibrewise algorithm from the Mal'cev operation alone, giving the dichotomy over any finite base with no hypothesis on fundamental groups. The whole chain is unaudited and depends on the cited Bulatov–Grohe and Bulatov–Dalmau theorems.
 
 Notation as in [Proof.md](Proof.md). A class has probes 𝒟, targets 𝒯 and coordinates h(X,A); the problem P_A is the point (h(X,A))_X. The **tractable region** is the set of targets A for which P_A is computable in polynomial time. The question is what this region looks like in the coordinates.
 
@@ -297,15 +297,55 @@ A minimal Kan complex with finite homotopy groups vanishing from degree D has fi
 This proves Theorem 13. The algorithm uses the multiplication only to know that the count is a product of orders of images of homomorphisms; the computation itself sees only the Mal'cev operation.
 
 **Remarks.**
-- The same proof should give the fibrewise statement (a fibrewise Mal'cev operation implies FP over any finite base), which would extend the cited cutoff beyond simply connected spaces. Over a base without a section there is no multiplication, and the structural part has to be redone with the Mal'cev operation alone. That is not done here.
+- The fibrewise statement is Section 10. Over a base without a section there is no multiplication, and the structural part is redone there with the Mal'cev operation alone.
 - Consistency check with Section 8: for a 2-type the formula reduces to the one in Corollary 3, since δ₂ vanishes on the discrete space ΩZ(1) = A and o₁ = 0.
 
-## 10. What is and is not established
+## 10. The fibrewise algorithm and the full dichotomy
+
+**Theorem 14.** Let B be a finite simplicial complex and V → B a fibration whose fibres have finitely many components, each with finite homotopy groups vanishing from degree D on. If V has a fibrewise Mal'cev operation, then for finite simplicial pairs (T,A) over B with a prescribed lift on A, the homotopy cardinality of the space Map_B^A(T,V) of lifts extending the prescription, and the number of its components, are computable in polynomial time. No hypothesis on fundamental groups, on the dimension of T, or on the existence of a section.
+
+**Corollary (the dichotomy over a base).** For every such V → B, the problem (X,g) ↦ h Map_B(X,V) is in FP if V has a fibrewise Mal'cev operation and #P-hard otherwise. The FP problems of the class over B are exactly the points on the face D_X = 0. For ordinary counting of vertical homotopy classes of lifts to W → B the same holds with the fibrewise free loop space L_B W in place of V.
+
+This is Theorems 11, 12 and 14. It contains the cited counting cutoff for truncated targets and removes its simple connectivity hypotheses.
+
+Proof of Theorem 14.
+
+*Reductions.* By Section 7, pass to the covering C of fibrewise components; a connected T has boundedly many lifts to C. So let the fibres F be connected. Then F is an H-space, hence simple, and the fibrewise Postnikov stages V(n) → V(n−1) are principal for a local system 𝓛_n of groups π_n(F) pulled back from B, with classes k_n. Write Γ_n = Map_B^A(T,V(n)) and S_n = π₀Γ_n.
+
+*A strict operation.* Take a minimal Kan fibration M → B modelling V. It has finitely many simplices in each dimension and is determined over B by its simplices of dimension at most D; its fibrewise Postnikov quotients M(n) have the same properties. Claim: the Mal'cev operation can be chosen simplicial with t(x,x,y) = y and t(x,y,y) = x exactly. First use fibrewise homotopy extension on the partial diagonal {(x,x,y)} to make the first identity exact. A homotopy H from t(x,y,y) to x then restricts on the full diagonal to a loop γ at the identity in Map_B(V,V). Composing H with the reverse of the loop (x,y) ↦ γ(x) at the projection makes its restriction to the diagonal null relative to its ends, and a further homotopy extension makes it constant there. Now the constant homotopy on the first partial diagonal and H on the second agree on their intersection, and homotopy extension from their union gives the exact operation. It descends to every M(n), and it fixes any prescribed lift on A because t(s,s,s) = s.
+
+*Structure from the Mal'cev operation alone.* The operation acts pointwise on Γ_n, compatibly with the projections p_n.
+
+(a) For lifts a, b the map τ = t(−,a,b) is a self-equivalence of Γ_n with τ(a) ≃ b: on the absolute lift space this is the argument of Theorem 10, and the relative space is the fibre over the fixed point s_A of the restriction to A. Hence all components of Γ_n are equivalent, and τ is a bijection of S_n.
+
+(b) The induced map on π_n of the fibres, π_n(F)³ → π_n(F), is a homomorphism φ with φ(u,u,w) = w and φ(u,w,w) = u. Such a homomorphism is φ(u,v,w) = u − v + w, and its existence on a group forces the group to be abelian.
+
+(c) By naturality of the fibrewise k-invariants under the map t and (b), the obstruction o_n : S_{n−1} → H^{n+1}(T,A;𝓛_n) satisfies o_n(t(a,b,c)) = o_n(a) − o_n(b) + o_n(c). So its image is empty or a coset of a subgroup I_n, and by (a) all its nonempty fibres have the same size. The image of p_n is o_n⁻¹(0).
+
+(d) H^n(T,A;𝓛_n) acts on S_n with orbits the fibres of p_n. By (a), applied compatibly at stages n and n−1, all nonempty fibres of p_n have the same size, namely |H^n(T,A;𝓛_n)| / |J_n|, where J_n is the image of the homomorphism δ_n : π₁(Γ_{n−1}, s) → H^n(T,A;𝓛_n) at a reference lift s.
+
+(e) π₁(Γ_{n−1}, s) is the set of classes of lifts of the pair (T × S¹, T × pt ∪ A × S¹) extending s, and π_i(Γ, s) likewise with Sⁱ. Pointwise t induces on π₁(Γ_{n−1}, s) a homomorphism as in (b), so this group is abelian and t acts on it as u − v + w.
+
+Therefore, with S₀ a point,
+
+  |S_n| = |S_{n−1}| · |H^n(T,A;𝓛_n)| / ( |I_n| · |J_n| )  if 0 ∈ im o_n, and |S_n| = 0 otherwise,
+
+and h Map_B^A(T,V) = |S_{D−1}| · ∏_{i ≥ 1} |π_i(Γ, s)|^{(−1)^i}, where each |π_i(Γ,s)| is a number of components of the same kind for the pair built from T × Sⁱ, with i ≤ D.
+
+*Computation.* Simplicial lifts T → M(n) over B extending the prescription are the solutions of a constraint satisfaction instance over a fixed finite template: one variable for each simplex of T of dimension at most D, with domain the simplices of M(n) over its image in B, binary constraints for the face relations, and singleton constraints on A. The exact operation t preserves all of these. The algorithm of [Bulatov and Dalmau](https://doi.org/10.1137/050628957) decides solvability and returns a polynomial-size set of solutions generating all solutions under t; since M(n) → B is a Kan fibration, their classes generate S_n under t. With a fixed cocycle representing k_n, the value of o_n on a solution is the class of the pulled back cocycle, and the value of δ_n on a lift of T × S¹ is the relative obstruction class under H^{n+1}(T × S¹, T × pt ∪ A × S¹) ≅ H^n(T,A). By (c) and (e) the coset im o_n and the subgroup J_n are generated by the values on the generators, and their orders, the test 0 ∈ im o_n, and the orders of the twisted cohomology groups are computed by Smith normal forms. A reference lift s at each stage is one of the solutions returned; if there is none the count is zero.
+
+**Remarks.**
+- Theorem 13 is the case B = pt, and (b) to (e) replace the appeal to primitivity of k-invariants of H-spaces by naturality of k-invariants under t.
+- The exact operation is obtained here by three homotopy extensions; the adjoint equivalence used in Section 9 is not needed.
+- For non-truncated targets and sources of bounded dimension one truncates first, as in the cited cutoff; the interaction of the truncation degree with the dimension bound is treated there and not here.
+
+## 11. What is and is not established
 
 - Established (written): Proposition 1; Theorem 5 (the universal inequalities and their equality case); Theorem 7; Theorem 8; Theorem 9 (for connected finite homotopy types the face is exactly the H-spaces, detected by one probe) and its corollaries; Theorem 10 (over a base, the face is exactly the fibrations with a fibrewise Mal'cev operation, detected by one probe); Theorem 11 (the same with disconnected fibres; in the absolute case the face is the spaces all of whose components are H-spaces).
 - Established given the cited dichotomy: Theorem 6, the tractable region of an unweighted relational class is the face D_X = 0.
 - Established given the cited counting cutoff: the FP region of homotopy lift counting over a base is the face, in the generality of that theorem (simply connected base, total space and fibre).
 - Established given the Bulatov–Grohe dichotomy: Theorem 12, every problem off the face is #P-hard, for all fibrations with π-finite truncated fibres and no hypothesis on fundamental groups; the complete dichotomies for finite groupoids and for connected 2-types.
 - Established given Bulatov–Grohe, the Bulatov–Dalmau algorithm and primitivity of the k-invariants of H-spaces: Theorem 13 and the absolute dichotomy. For every π-finite Y, weighted counting into Y is in FP if every component is an H-space and #P-hard otherwise; ordinary counting of homotopy classes likewise with LY in place of Y.
-- Not established: the fibrewise form of Theorem 13 outside the range of the cited cutoff; the converse of primality over a base without a section; for relational structures, a bound on how many probes X are needed for a given target; any complexity meaning of the size of D_X.
+- Established given Bulatov–Grohe and the Bulatov–Dalmau algorithm: Theorem 14 and the dichotomy over a base, with no hypothesis on fundamental groups and no section: FP exactly on the face (fibrewise Mal'cev), #P-hard off it.
+- Not established: the converse of primality over a base without a section; for relational structures, a bound on how many probes X are needed for a given target; any complexity meaning of the size of D_X.
 - Not new: the dichotomies themselves, and the block-rank-one condition. The new content is that the condition is a family of three-term linear relations among the coordinates of the problem, satisfied as inequalities by every problem of the class, and the primality statement of Section 4.
