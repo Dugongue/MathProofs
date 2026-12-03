@@ -1,5 +1,7 @@
 # Uniform target compiler for the extension problem
 
+**Credit.** For each fixed target, the extension dichotomy and the solver are due to F. Manin ([*Rational homotopy type and computability*](https://arxiv.org/abs/2007.10632)). This folder repackages that dichotomy as a single compiler that is uniform in the target.
+
 Given a finite simply connected target $Y$, which maps $f:A\to Y$ on a subcomplex $A\subseteq X$ extend to all of $X$? The input promise concerns $Y$ alone. The pair $(X,A)$ is arbitrary and finite.
 
 The [written theorem and construction](Compiler.md) specializes one algorithm to $Y$. Free rational cohomology on its indecomposable generators gives a terminating integral extension solver. A first relation in degree $r$ gives a computable many-one reduction from diagonal halting with output dimension at most $r$. Integral extension below $r$ is decidable. The [arithmetic construction](Arithmetic.md) extracts an integer interpretation uniformly from the bilinear tensor's coefficient order. The [geometric construction](Geometry.md) converts the resulting equations to finite simplicial instances. The full composition has a written proof. It has no end-to-end Lean certificate.

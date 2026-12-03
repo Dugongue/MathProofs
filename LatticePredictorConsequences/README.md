@@ -1,5 +1,7 @@
 # Eight consequences of a quantum predictor for Regev encryption
 
+**Credit.** The worst-case lattice consequences rest on Regev's quantum reduction from worst-case lattice problems to learning with errors ([Regev, *On lattices, learning with errors, random linear codes, and cryptography*, STOC 2005; J. ACM 2009](https://doi.org/10.1145/1568318.1568324)). Most implications below are known consequences of that work, made explicit here.
+
 A quantum algorithm that predicts an honestly encrypted random bit with inverse-polynomial advantage would already have worst-case geometric consequences for Regev’s original encryption family. Among them is a shortest-vector decision algorithm with gap $O(n^{3/2}(\log n)^{3/2})$. Two further consequences connect the predictor to a fixed commuting tensor network. Its advantage determines both the entanglement of a plaintext-conditioned average state and the number of copies required to identify the plaintext from that state.
 
 ## The hypothesis

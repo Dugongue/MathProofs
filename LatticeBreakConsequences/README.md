@@ -2,6 +2,8 @@
 
 > **Conditional:** depends on an unpublished lattice result known only from public announcements; not independently verified.
 
+**Credit.** The worst-case lattice consequences rest on Regev's quantum reduction from worst-case lattice problems to learning with errors ([Regev, *On lattices, learning with errors, random linear codes, and cryptography*, STOC 2005; J. ACM 2009](https://doi.org/10.1145/1568318.1568324)). Most implications below are known consequences of that work, made explicit here.
+
 As of November 29, 2026, the public record does not establish an Anthropic quantum polynomial-time algorithm for lattice encryption, ordinary Learning With Errors (LWE), or Module-LWE. The MIT workshop’s version history records a panel about Anthropic results without giving its theorem. Scott Aaronson describes a forthcoming theoretical cryptanalysis result. The Cryptography Incident Review Group’s linked statement remains unpublished. Anthropic’s public HAWK result is a faster exponential-time attack on a proposed lattice signature. [Workshop revision](https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3) · [Aaronson, November 27](https://scottaaronson.blog/?p=10387) · [Review group](https://cirg.org/statements/1/) · [Anthropic on HAWK](https://www.anthropic.com/research/discovering-cryptographic-weaknesses)
 
 ## Hypotheses used below

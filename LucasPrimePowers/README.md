@@ -1,5 +1,7 @@
 # Prime-power congruences for Lucas V sequences
 
+**Credit.** Congruences of this form are classical: \(V_n=\alpha^n+\beta^n\) is the power-sum sequence of the roots of \(x^2-Px+Q\), and such sequences satisfy the Gauss congruences. The contribution here is the Lean proof.
+
 Let \(V_0(P,Q)=2\), \(V_1(P,Q)=P\) and \(V_{r+2}=P V_{r+1}-Q V_r\). For every \(P,Q\in\mathbb Z\), prime \(p\) and \(k,n\geq 0\), one has
 \[
 V_{p^{k+1}n}(P,Q)\equiv V_{p^kn}(P,Q)\pmod {p^{k+1}}.

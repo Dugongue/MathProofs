@@ -1,5 +1,7 @@
 # The uniform extension dichotomy for finite simply connected targets
 
+**Credit.** For each fixed target, the extension dichotomy and the solver are due to F. Manin ([*Rational homotopy type and computability*](https://arxiv.org/abs/2007.10632)). The theorem here repackages that dichotomy uniformly in the target.
+
 **Theorem.** There is a single algorithm which, given a nonempty simply connected finite simplicial complex \(Y\), returns one of these two programs.
 
 - A terminating solver for extension of arbitrary simplicial \(f:A\to Y\) across a finite simplicial pair \(A\subseteq X\).

@@ -1,5 +1,7 @@
 # The perimeter gap for small polygons of power-of-two order
 
+**Credit.** Part of this may already follow from Bingane's construction ([Bingane, arXiv:2106.11831v2](https://arxiv.org/abs/2106.11831v2)); no priority is claimed for statements that follow from it.
+
 Let $M_n$ be the largest perimeter among convex $n$-gons of diameter one, $U_n=2n\sin(\pi/(2n))$, and $D_n=U_n-M_n$. No general exact value for $M_{2^k}$ was located. The octagon is known. Guo and Luo's revised preprint expressly claims computer-assisted global proofs and uniqueness for $n=16,32,64$. Mulansky and Potschka give a numerical candidate at $128$. The following deductions are informal. No numerical search or verification of the published certificates was used. [Guo and Luo, v2](https://arxiv.org/abs/2608.08001v2) · [Mulansky and Potschka](https://doi.org/10.1007/s10107-025-02244-x)
 
 Three results follow.

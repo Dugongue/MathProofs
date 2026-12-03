@@ -1,5 +1,7 @@
 # Rational Diophantine hardness of PL embeddability
 
+**Credit and comparison.** The reduction follows Filakovský, Wagner and Zhechev. Combined with the Diophantine definition of \(\mathbb Z\) in \(\mathbb Q\) of [Bhargava–Burungale](https://arxiv.org/abs/2611.16130), their published hardness already yields results at least as strong in the overlapping range; the contribution here is the alternative relative embedding proof and the parity gadget.
+
 For fixed \(d\ge 8\) and \(\lceil(2d-1)/3\rceil\le k\le d\), Hilbert's tenth problem over \(\mathbb Q\) reduces in polynomial time to PL embeddability of finite simplicial \(k\)-complexes in \(\mathbb R^d\). This is a written argument following the reduction of Filakovský, Wagner and Zhechev, with a new proof of the relative embedding step and a parity gadget that realizes any prescribed odd degree. The [relative embedding theorem](RelativeEmbedding.md) supplies the geometric completeness step. The conclusion here is a one-way hardness reduction. Recursively enumerable completeness additionally follows from a Diophantine definition of \(\mathbb Z\) in \(\mathbb Q\), such as the one claimed by Bhargava and Burungale. [Bhargava–Burungale](https://arxiv.org/abs/2611.16130)
 
 ## The parity gadget
