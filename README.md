@@ -3563,3 +3563,8 @@ Four polynomial-time criteria replace infinite test families by computable finit
 
 The algorithmic and geometric proofs are written in the Lean source comments. Lean checks the finite word cutoff, selected-state closure, orthogonal cross terms, the multiplicative Bézout step, and the additive rule criterion.
 <!-- lens-effective-closure:end -->
+
+
+<!-- lens-test-closures:start -->
+- [Four results on infinite families of tests](LensTestClosures/LensTestClosures20261203.lean). Written proofs give the common-modulus arity cutoff for bounded-coefficient integer systems, the one-to-two generator transition for connected permutation targets, free-loop cancellation for specified mixed-order homotopy types, and exact bilinear counting under slice and separator bounds. Lean verifies the divisibility step that recovers low-precision Smith coordinates.
+<!-- lens-test-closures:end -->
