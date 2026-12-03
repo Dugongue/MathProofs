@@ -125,7 +125,7 @@ So N_X is a positive constant times the indicator of a rectangular set, which is
 
 With one marked point per side the condition is empty for connected Y, so higher-dimensional markings are needed, in agreement with the fact that hardness of homotopy counting appears only at a positive dimension cutoff.
 
-**Open.** (a) The relative case is treated in Section 6. (b) Disconnected targets, where a Mal'cev operation need not equalise fibres. (c) Targets with nontrivial fundamental group: Theorem 9 identifies the face, but no dichotomy is cited for them here, so "on the face" is not yet known to mean tractable outside the simply connected range. (d) Theorem 9 uses probes of dimension D for a target with homotopy below D; whether lower-dimensional probes can already detect a failure is the dimension cutoff question and is not addressed by the face.
+**Open.** (a) The relative case is treated in Section 6. (b) Disconnected targets are treated in Section 7. (c) Targets with nontrivial fundamental group: Theorem 9 identifies the face, but no dichotomy is cited for them here, so "on the face" is not yet known to mean tractable outside the simply connected range. (d) Theorem 9 uses probes of dimension D for a target with homotopy below D; whether lower-dimensional probes can already detect a failure is the dimension cutoff question and is not addressed by the face.
 
 ## 6. The fibrewise version
 
@@ -181,10 +181,42 @@ among three coordinates of the problem attached to V_D, on probes of dimension D
 
 **Primality over B.** V ×_B V′ has a fibrewise Mal'cev operation if both factors do. The converse needs a retraction of the fibre product onto a factor over B, which exists when the other factor has a section; without a section it is not claimed.
 
-## 7. What is and is not established
+## 7. Disconnected fibres
 
-- Established (written): Proposition 1; Theorem 5 (the universal inequalities and their equality case); Theorem 7; Theorem 8; Theorem 9 (for connected finite homotopy types the face is exactly the H-spaces, detected by one probe) and its corollaries; Theorem 10 (over a base, the face is exactly the fibrations with a fibrewise Mal'cev operation, detected by one probe).
+Let q : V → B be a fibration over a finite complex whose fibres have finitely many components, each with finite homotopy groups that vanish from degree D ≥ 1 on. Let C = π₀^B(V) be the finite covering of B whose fibre over b is the set of components of q⁻¹(b). Then V → C has connected fibres and is in the setting of Section 6.
+
+**Theorem 11.** The following are equivalent.
+
+1. V has a fibrewise Mal'cev operation over B.
+2. D_X(V) = 0 for every doubly marked probe X over B.
+3. D_X(V) = 0 for the single probe X_V = (V ×_B V ×_B V)^{(D)} marked by its partial diagonals.
+4. V has a fibrewise Mal'cev operation over C.
+
+So connectivity of the fibres is not needed in Theorem 10, and the disconnected part of a target never obstructs tractability structure: only the fibrewise components matter.
+
+Proof.
+
+*2 ⇒ 3* is trivial. *3 ⇒ 1* is the argument of Theorem 10, which used only the three projections and the vanishing of π_i of the fibres, at every base point, for i ≥ D ≥ 1.
+
+*1 ⇔ 4.* Since C → B is a covering, the triple fibre product C ×_B C ×_B C is the disjoint union of open and closed pieces according to which of the three coordinates coincide, and V ×_B V ×_B V decomposes accordingly. The piece where all three coincide is V ×_C V ×_C V. Given t over B, its restriction to this piece lands in the same fibrewise component, because each fibre F_i³ is connected and t(x,x,x) ≃ x; so it is a Mal'cev operation over C. Given t_C over C, define t over B piecewise: t = t_C where c₁ = c₂ = c₃; t(x,y,z) = z where c₁ = c₂ ≠ c₃; t(x,y,z) = x on the remaining pieces. The identities t(x,x,y) ≃ y and t(x,y,y) ≃ x hold on each piece.
+
+*4 ⇒ 2.* A lift of g : X → B to V is a lift c to C followed by a lift of c to V, so
+
+  Map_B(X,V) = ⊔_c Map_C((X,c), V),
+
+the union over the finitely many lifts c of g. For a disjoint union of probes N_X is the Kronecker product of the matrices of the pieces, and a Kronecker product of block-rank-one matrices is block-rank-one, so let X be connected. If S or T is empty, N_X is a single row or column. Otherwise a lift c is determined by its restriction to S, and also by its restriction to T, because lifts to a covering of a connected complex are determined at one point. Rows of N^B_X are indexed by lifts on S, which are grouped by their underlying lift c_S to C, and columns likewise. The matrix is therefore block diagonal: the block of c is N^C_{(X,c)}, placed at (c|S, c|T), and distinct c occupy distinct row groups and distinct column groups. Each block is block-rank-one by Theorem 10 applied over C. So N^B_X is block-rank-one and D_X(V) = 0.
+
+**Corollaries.**
+- *Absolute case.* A π-finite space Y lies on the face if and only if every component of Y is an H-space, if and only if Y has a Mal'cev operation. For a finite groupoid this says every vertex group is abelian.
+- *Coverings.* Every finite covering of B lies on the face; an equivariant Mal'cev operation on a set with a group action is t(x,y,z) = z if x = y and x otherwise.
+- *Contrast with relational structures.* For finite sets with relations a Mal'cev operation does not imply the face. For fibrations it always does: the part of the target that looks like a set is a covering, lifts to a covering are unique once fixed at a point, and that uniqueness is what a relational structure lacks.
+
+**Tractability.** By the displayed decomposition, and since the count is multiplicative over the components of X and a connected probe has at most |π₀F| lifts to C, the counting problem of V over B reduces in polynomial time to that of V over C. So tractability over C implies tractability over B. The converse, extracting a single summand c from the sum, is a separation statement of the kind of Theorem 3 of Proof.md over the covering and is not proved here.
+
+## 8. What is and is not established
+
+- Established (written): Proposition 1; Theorem 5 (the universal inequalities and their equality case); Theorem 7; Theorem 8; Theorem 9 (for connected finite homotopy types the face is exactly the H-spaces, detected by one probe) and its corollaries; Theorem 10 (over a base, the face is exactly the fibrations with a fibrewise Mal'cev operation, detected by one probe); Theorem 11 (the same with disconnected fibres; in the absolute case the face is the spaces all of whose components are H-spaces).
 - Established given the cited dichotomy: Theorem 6, the tractable region of an unweighted relational class is the face D_X = 0.
 - Established given the cited counting cutoff: the FP region of homotopy lift counting over a base is the face, in the generality of that theorem (simply connected base, total space and fibre).
-- Not established: disconnected fibres; a dichotomy for targets with nontrivial fundamental group; the converse of primality over a base without a section; for relational structures, a bound on how many probes X are needed for a given target; any complexity meaning of the size of D_X.
+- Not established: for disconnected fibres, that hardness over the covering C passes down to B; a dichotomy for targets with nontrivial fundamental group; the converse of primality over a base without a section; for relational structures, a bound on how many probes X are needed for a given target; any complexity meaning of the size of D_X.
 - Not new: the dichotomies themselves, and the block-rank-one condition. The new content is that the condition is a family of three-term linear relations among the coordinates of the problem, satisfied as inequalities by every problem of the class, and the primality statement of Section 4.
