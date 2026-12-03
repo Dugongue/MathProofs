@@ -1,6 +1,6 @@
 # Tractable regions of a problem class
 
-**Status:** written proofs, not independently audited. No Lean formalization. The complexity dichotomy used in Section 3 is the theorem of Dyer and Richerby; what is added here is its translation into the coordinates of [Proof.md](Proof.md), and the consequences of that translation. Priority of the translation has not been checked. Section 5 proves that for connected finite homotopy types the face is exactly the H-spaces; its link to tractability rests on a cited classification and covers only the absolute simply connected case.
+**Status:** written proofs, not independently audited. No Lean formalization. The complexity dichotomy used in Section 3 is the theorem of Dyer and Richerby; what is added here is its translation into the coordinates of [Proof.md](Proof.md), and the consequences of that translation. Priority of the translation has not been checked. Section 5 proves that for connected finite homotopy types the face is exactly the H-spaces; Section 6 proves the fibrewise version (the face is the fibrewise Mal'cev fibrations). The link from the face to tractability rests on a cited classification of lift counting, which is not re-audited here.
 
 Notation as in [Proof.md](Proof.md). A class has probes 𝒟, targets 𝒯 and coordinates h(X,A); the problem P_A is the point (h(X,A))_X. The **tractable region** is the set of targets A for which P_A is computable in polynomial time. The question is what this region looks like in the coordinates.
 
@@ -125,12 +125,66 @@ So N_X is a positive constant times the indicator of a rectangular set, which is
 
 With one marked point per side the condition is empty for connected Y, so higher-dimensional markings are needed, in agreement with the fact that hardness of homotopy counting appears only at a positive dimension cutoff.
 
-**Open.** (a) The relative case: for lifts over a base B the cutoff criterion is a fibrewise Mal'cev operation, and the fibrewise form of Theorem 9 is not written. (b) Disconnected targets, where a Mal'cev operation need not equalise fibres. (c) Targets with nontrivial fundamental group: Theorem 9 identifies the face, but no dichotomy is cited for them here, so "on the face" is not yet known to mean tractable outside the simply connected range. (d) Theorem 9 uses probes of dimension D for a target with homotopy below D; whether lower-dimensional probes can already detect a failure is the dimension cutoff question and is not addressed by the face.
+**Open.** (a) The relative case is treated in Section 6. (b) Disconnected targets, where a Mal'cev operation need not equalise fibres. (c) Targets with nontrivial fundamental group: Theorem 9 identifies the face, but no dichotomy is cited for them here, so "on the face" is not yet known to mean tractable outside the simply connected range. (d) Theorem 9 uses probes of dimension D for a target with homotopy below D; whether lower-dimensional probes can already detect a failure is the dimension cutoff question and is not addressed by the face.
 
-## 6. What is and is not established
+## 6. The fibrewise version
 
-- Established (written): Proposition 1; Theorem 5 (the universal inequalities and their equality case); Theorem 7; Theorem 8; Theorem 9 (for connected finite homotopy types the face is exactly the H-spaces, detected by one probe) and its corollaries.
+Fix a finite complex B. The class over B has as probes the finite complexes over B, (X, g : X → B), under disjoint union; as targets the fibrations q : V → B whose fibres are connected with finite homotopy groups, zero from degree D on; and as coordinates
+
+  h((X,g), V) = homotopy cardinality of the space Map_B(X,V) of lifts of g.
+
+This is a counting class, and fibre products over B are its products. A doubly marked probe is (X; S, T) over B. The gadgets Γ_{ijkl}(X) are glued as before and map to B through g, the matrix N_X is the homotopy cardinality of the fibres of
+
+  r : Map_B(X,V) → Map_B(S,V) × Map_B(T,V),
+
+and Theorem 8 holds over B with the same proof: D_X(V) ≥ 0, with equality if and only if N_X is block-rank-one.
+
+A **fibrewise Mal'cev operation** is a map t : V ×_B V ×_B V → V over B with t(x,x,y) ≃ y and t(x,y,y) ≃ x by homotopies over B. No section of q is assumed, so there is no fibrewise H-structure to speak of; the Mal'cev operation is the right notion.
+
+Choose a simplicial model of V with finite skeleta, and let
+
+  X_V = (V ×_B V ×_B V)^{(D)},  S = {(x,x,y)}^{(D)},  T = {(x,y,y)}^{(D)},
+
+a probe over B of dimension D, marked by the D-skeleta of the two partial diagonals. The marks overlap in the full diagonal, which the gadget of Section 2 allows.
+
+**Theorem 10 (the face over a base).** For V → B as above the following are equivalent.
+
+1. V has a fibrewise Mal'cev operation.
+2. D_X(V) = 0 for every doubly marked probe X over B.
+3. D_X(V) = 0 for the single probe X = X_V.
+
+Proof.
+
+*1 ⇒ 2.* The operation t acts pointwise on spaces of lifts and commutes with r. Rectangularity of the image K of r on components is as in Theorem 9: if g₁, g₂, g₃ restrict to (a,b), (a,d), (c,b) then t(g₃,g₁,g₂) restricts to (c,d).
+
+Equal fibres. Let g₁, g₂ be lifts of g and define τ(γ) = t(γ, g₁, g₂) on Map_B(X,V). It is induced by the map of fibrations over X
+
+  g*V → g*V,  v ↦ t(v, g₁(x), g₂(x)).
+
+On the fibre over x this is v ↦ t(v, y, z) with y, z in one fibre F of q. Since F is connected, a path from z to y deforms it to v ↦ t(v, z, z) ≃ v, so it is an equivalence. A map of fibrations that is an equivalence on fibres induces an equivalence on spaces of sections, so τ is a self-equivalence. The same formula with the restrictions of g₁, g₂ defines a self-equivalence τ′ of the target of r, and r τ = τ′ r. Hence the homotopy fibres of r over p and over τ′(p) are equivalent. For p = r(g₁) one has τ′(p) = t(r g₁, r g₁, r g₂) ≃ r(g₂). So any two points of K have equivalent fibres, N_X is a positive constant times the indicator of a rectangular set, and D_X(V) = 0.
+
+*2 ⇒ 3* is trivial.
+
+*3 ⇒ 1.* Let p₁, p₂, p₃ : X_V → V be the three projections; they are lifts. Write, for the classes of lifts on the marks,
+
+  on S: a = [(x,x,y) ↦ x], c = [(x,x,y) ↦ y];  on T: b = [(x,y,y) ↦ y], d = [(x,y,y) ↦ x].
+
+Then r(p₂) = (a,b), r(p₁) = (a,d) and r(p₃) = (c,b). Block-rank-one gives N(a,b) N(c,d) = N(a,d) N(c,b) > 0, so (c,d) lies in K: there is a lift t₀ : X_V → V whose restrictions to S and T are homotopic over B to (x,x,y) ↦ y and (x,y,y) ↦ x. Because the fibres of q have no homotopy from degree D on, restriction to the D-skeleton is a bijection on classes of lifts over B for every complex over B (the obstructions lie in cohomology with local coefficients π_i(F), i ≥ D). So t₀ extends to t : V ×_B V ×_B V → V over B, and its restrictions to the two partial diagonals agree with the projections on D-skeleta, hence are homotopic to them over B. This t is a fibrewise Mal'cev operation.
+
+The step 3 ⇒ 1 is the homotopy form of the classical fact that a variety has a Mal'cev term exactly when the relation generated by (x,x), (x,y), (y,y) in the free algebra is rectangular. Taking B a point gives a second proof of Theorem 9 that does not pass through H-spaces.
+
+**Corollary (the counting cutoff is a face).** In the [classification of homotopy lift counting](../LiftingCountingCutoff/LiftingCountingCutoff.lean), for a map p : E → B of finite simply connected complexes with simply connected fibre, exact counting of lifts from sources of dimension at most D is in FP if V_D = P_{D−1}(L_B P_D(p)) has a fibrewise Mal'cev operation and #P-complete otherwise. The fibres of V_D → B are connected with no homotopy from degree D on, so by Theorem 10 the criterion is the single linear equation
+
+  h(Γ_{3211}X) + h(Γ_{1033}X) = 2 h(Γ_{2122}X),  X = X_{V_D},
+
+among three coordinates of the problem attached to V_D, on probes of dimension D. Given that classification, which is cited and not re-audited here, the FP region of the lift-counting class over B is the face of the cone, in the full generality of that theorem.
+
+**Primality over B.** V ×_B V′ has a fibrewise Mal'cev operation if both factors do. The converse needs a retraction of the fibre product onto a factor over B, which exists when the other factor has a section; without a section it is not claimed.
+
+## 7. What is and is not established
+
+- Established (written): Proposition 1; Theorem 5 (the universal inequalities and their equality case); Theorem 7; Theorem 8; Theorem 9 (for connected finite homotopy types the face is exactly the H-spaces, detected by one probe) and its corollaries; Theorem 10 (over a base, the face is exactly the fibrations with a fibrewise Mal'cev operation, detected by one probe).
 - Established given the cited dichotomy: Theorem 6, the tractable region of an unweighted relational class is the face D_X = 0.
-- Established given the cited counting cutoff: in the absolute simply connected case the FP region of homotopy class counting is the face.
-- Not established: the relative, disconnected and non-simply-connected cases listed in Section 5; for relational structures, a bound on how many probes X are needed for a given target; any complexity meaning of the size of D_X.
+- Established given the cited counting cutoff: the FP region of homotopy lift counting over a base is the face, in the generality of that theorem (simply connected base, total space and fibre).
+- Not established: disconnected fibres; a dichotomy for targets with nontrivial fundamental group; the converse of primality over a base without a section; for relational structures, a bound on how many probes X are needed for a given target; any complexity meaning of the size of D_X.
 - Not new: the dichotomies themselves, and the block-rank-one condition. The new content is that the condition is a family of three-term linear relations among the coordinates of the problem, satisfied as inequalities by every problem of the class, and the primality statement of Section 4.
