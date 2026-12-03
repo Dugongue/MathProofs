@@ -1,5 +1,7 @@
 # Extensions to the MathProofs priority proofs
 
+> **Status of the Rademacher Hanner results in this repository.** Four functions, all \(p\): complete, in [RademacherHannerFour](../RademacherHannerFour/README.md). Every finite length: \(p\ge2.587\), in [RademacherHannerMomentBounds](../RademacherHannerMomentBounds/README.md). Five signs: \(p\ge49/20\); six signs: \(p\ge5/2\), in [PriorityProofsSecondRound](../PriorityProofsSecondRound/HannerFiveSix.md). The Hanner note here (five signs at \(p\ge8/3\), per-length widening below \(3\)) is superseded by the results above.
+
 - [Cup-polynomial extension](CupPolynomialExtension.md) classifies the relative extension problem at the first obstruction for homogeneous cup polynomials over \(\mathbb Z/m\). Formal additivity gives polynomial time. Every nonadditive polynomial in the stated family gives NP-completeness.
 - [Imaginary quadratic completion](ImaginaryQuadraticCompletion.md) proves NP-completeness at rank two for every fixed imaginary quadratic order, with polynomial-bit witnesses. Rank three is the first undecidable rank.
 - [The reverse embeddability reduction](EmbeddingReverse.md) uses the Diophantine definition of \(\mathbb Z\) in \(\mathbb Q\) stated by Bhargava and Burungale. It gives a fixed quartic encoding and, in the previously proved forward range, conditional polynomial-time equivalence.

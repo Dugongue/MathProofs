@@ -1,5 +1,7 @@
 # Priority proofs, second round
 
+> **Status of the Rademacher Hanner results in this repository.** Four functions, all \(p\): complete, in [RademacherHannerFour](../RademacherHannerFour/README.md). Every finite length: \(p\ge2.587\), in [RademacherHannerMomentBounds](../RademacherHannerMomentBounds/README.md). Five signs: \(p\ge49/20\); six signs: \(p\ge5/2\), in [PriorityProofsSecondRound](../PriorityProofsSecondRound/HannerFiveSix.md). The five- and six-sign bounds in this folder are the current ones for those lengths.
+
 - [Codimension-two PL embedding](CodimensionTwoEmbedding.md) gives unconditional rational Diophantine hardness in all pairs \((d-2,d)\) for \(d\ge5\), including \((3,5)\) and \((4,6)\), on bounded-incidence flag complexes. Only the fixed anchor contains simplices above dimension two.
 - [Mixed cup-polynomial extension](MixedCupExtension.md) gives a P versus NP-complete dichotomy for common-profile cup polynomials in simultaneous even-degree Postnikov invariants, and a leading-profile hardness criterion more generally.
 - [Projective rational points](ProjectiveFamily.md) gives a single smooth projective output for rational solvability over each fixed number field with a real place. Over \(\mathbb Q\), the Bhargava–Burungale arithmetic hypothesis gives polynomial-time computably enumerable completeness on the fibers of one fixed smooth projective family.

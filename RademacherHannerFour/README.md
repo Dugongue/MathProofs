@@ -1,5 +1,7 @@
 # Rademacher Hanner inequality for four functions
 
+> **Status of the Rademacher Hanner results in this repository.** Four functions, all \(p\): complete, in [RademacherHannerFour](../RademacherHannerFour/README.md). Every finite length: \(p\ge2.587\), in [RademacherHannerMomentBounds](../RademacherHannerMomentBounds/README.md). Five signs: \(p\ge49/20\); six signs: \(p\ge5/2\), in [PriorityProofsSecondRound](../PriorityProofsSecondRound/HannerFiveSix.md). This folder holds the complete four-function case.
+
 Let $f_1,\ldots,f_4$ be real, complex, or Hilbert-valued $L^p$ functions on
 a measure space, and let $\varepsilon_1,\ldots,\varepsilon_4$ be independent
 uniform signs. Then

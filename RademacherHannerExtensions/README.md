@@ -1,5 +1,7 @@
 # Rademacher Hanner inequalities for five and more signs
 
+> **Status of the Rademacher Hanner results in this repository.** Four functions, all \(p\): complete, in [RademacherHannerFour](../RademacherHannerFour/README.md). Every finite length: \(p\ge2.587\), in [RademacherHannerMomentBounds](../RademacherHannerMomentBounds/README.md). Five signs: \(p\ge49/20\); six signs: \(p\ge5/2\), in [PriorityProofsSecondRound](../PriorityProofsSecondRound/HannerFiveSix.md). The five-sign bound \(p\ge23/8\) and the per-length bounds \(p\ge3-2^{-n}/n\) below are superseded by the results above; the coefficient-region certificates are not.
+
 For independent uniform signs and real \(L^p\) functions, the comparison is
 $$
 \mathbb E\left\|\sum_i\varepsilon_i f_i\right\|_p^p

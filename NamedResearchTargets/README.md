@@ -13,4 +13,6 @@
 
 The general reverse implication from spectral to algebraic unbiasedness for five or more measurements, straightening hardness, polynomial-delay enumeration of the least common multiples and a relative asymptotic equivalent for the unrestricted plethysm maximum remain outside the proved statements. The bideterminant report also records a counterexample to a published preprint algorithm and an earlier theorem that answers a separate reconstruction question.
 
+**Update:** the reverse implication for five or more measurements is now proved: spectral and algebraic \(k\)-fold unbiasedness coincide for every \(k\), in [HigherOrderUnbiasedMeasurements.md](../HigherOrderMeasurementsAndAlgebra/HigherOrderUnbiasedMeasurements.md) and [DesignolleExtensions](../DesignolleExtensions/README.md).
+
 These are informal proofs. The four-setting quantum converse uses the portfolio's previously Lean-checked rigidity theorem. The new proofs have yet to undergo external review, and priority claims are provisional.

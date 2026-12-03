@@ -1,5 +1,7 @@
 # Rademacher Hanner bounds uniform in the number of signs
 
+> **Status of the Rademacher Hanner results in this repository.** Four functions, all \(p\): complete, in [RademacherHannerFour](../RademacherHannerFour/README.md). Every finite length: \(p\ge2.587\), in [RademacherHannerMomentBounds](../RademacherHannerMomentBounds/README.md). Five signs: \(p\ge49/20\); six signs: \(p\ge5/2\), in [PriorityProofsSecondRound](../PriorityProofsSecondRound/HannerFiveSix.md). The exponent interval \(p\ge3-4^{-248}\) below is superseded by \(p\ge2.587\); the amplitude-cone results are not superseded.
+
 Let \(n\) be any finite length and let \(\varepsilon_i\) be independent
 uniform signs. The Rademacher Hanner comparison for \(f_i\in L^p\) is
 $$

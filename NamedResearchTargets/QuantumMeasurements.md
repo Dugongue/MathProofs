@@ -103,3 +103,5 @@ For \(m=4\), spectral unbiasedness gives \(\|S_{\vec\jmath}\|=\lambda_{4,n}\) fo
 ## Scope
 
 This answers the maximal-eigenspace parent question for every **algebraic** tuple. It also gives the whole algebraic-to-spectral implication and the full equivalence for four settings. Whether a general spectral tuple of five or more settings automatically has spectral proper subtuples remains outside this proof. The argument is conditional on the existence of a tuple meeting its hypotheses; it supplies no new nonbinary higher-order example. The universal optimization question over all projective tuples is separate. These new arguments are informal. The four-setting converse imports the earlier formal rigidity theorem.
+
+**Update:** the reverse implication for five or more measurements is now proved: spectral and algebraic \(k\)-fold unbiasedness coincide for every \(k\), in [HigherOrderUnbiasedMeasurements.md](../HigherOrderMeasurementsAndAlgebra/HigherOrderUnbiasedMeasurements.md) and [DesignolleExtensions](../DesignolleExtensions/README.md).

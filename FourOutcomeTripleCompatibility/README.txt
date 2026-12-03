@@ -8,7 +8,7 @@ Every triple of four-outcome POVMs in every finite complex dimension admits a no
 The bound is sharp: the previously published dimension-8, rank-2 Hadamard–Clifford triple attains equality. The universal SOS hierarchy already attains the exact value at level 3.
 
 STATUS
-Computer-assisted informal proof. Exact rational algebra in Q(c), c = cos(π/9), verifies all polynomial identities. Rigorous outward-rounded interval arithmetic verifies positive Gram matrices. Independent workers checked the full uncollapsed identity and a separate rational-congruence/Gershgorin positivity certificate. No Lean formalization or external human peer review is claimed.
+Computer-assisted informal proof. Exact rational algebra in Q(c), c = cos(π/9), verifies all polynomial identities. Rigorous outward-rounded interval arithmetic verifies positive Gram matrices. Independent checks covered the full uncollapsed identity and a separate rational-congruence/Gershgorin positivity certificate. A Lean proof is included in Lean/ (build with lake from that folder); it uses one native_decide for the marginal identity. No external human peer review is claimed.
 
 READ
 PROOF.txt gives the readable proof assembly; proof.tex contains the theorem, explicit parent construction, proof of universal marginal domination, common POVM dilation, sharpness and attribution. FourOutcomeTriple_UniversalSOSCertificate.json is the exact finite witness. Its matrices are part of the proof, not numerical solver output.

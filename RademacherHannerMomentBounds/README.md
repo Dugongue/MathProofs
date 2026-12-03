@@ -1,5 +1,7 @@
 # Rademacher Hanner inequalities from sharp Khintchine bounds
 
+> **Status of the Rademacher Hanner results in this repository.** Four functions, all \(p\): complete, in [RademacherHannerFour](../RademacherHannerFour/README.md). Every finite length: \(p\ge2.587\), in [RademacherHannerMomentBounds](../RademacherHannerMomentBounds/README.md). Five signs: \(p\ge49/20\); six signs: \(p\ge5/2\), in [PriorityProofsSecondRound](../PriorityProofsSecondRound/HannerFiveSix.md). This folder holds the current all-length bound.
+
 Let \(\varepsilon_i\) be independent uniform signs. The Rademacher
 Hanner comparison for finite lists of \(L^p\) functions asserts
 $$

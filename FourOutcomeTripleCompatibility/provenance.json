@@ -25,7 +25,7 @@
     }
   ],
   "new_result": "Exact universal degree-6 parent and marginal Gram certificate; covers all finite dimensions and arbitrary POVMs without unbiasedness hypotheses",
-  "proof_type": "Computer-assisted informal proof; exact rational identities and rigorous interval positivity; not Lean formalized",
+  "proof_type": "Computer-assisted proof; exact rational identities and rigorous interval positivity; Lean proof in Lean/ using one native_decide for the marginal identity",
   "priority": "Targeted literature search did not locate an exact independent solution; exhaustive priority not established",
   "certificate_file": "FourOutcomeTriple_UniversalSOSCertificate.json",
   "certificate_sha256": "789a7f0a30510e6cfdaeb0920a0969f9507dc8f1f9467196baa33544acd6df9f"
