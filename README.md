@@ -3199,3 +3199,8 @@ Lean checks the Boolean extraction and final relation test. The geometry and com
 <!-- leading-prime-power:start -->
 - [Exact leading power in an integer sum](LeadingPrimePower/LeadingPrimePower.lean). If one summand has an indivisible leading coefficient and all other terms are divisible by the next power, the Lean theorem identifies exactly which power divides the sum.
 <!-- leading-prime-power:end -->
+
+
+<!-- character-descent-finite-galois:start -->
+- [Descent of a Galois eigenvector](CharacterDescent/CharacterDescent.lean). A nonzero eigenvector in a finite Galois extension belongs to an intermediate field exactly when its scalar multiplier is trivial on the subgroup fixing that field.
+<!-- character-descent-finite-galois:end -->
