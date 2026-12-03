@@ -3169,7 +3169,7 @@ Fix a finite $(k-1)$-connected target and allow deletion only of the interiors o
 
 A prime quotient of any nonzero obstruction group yields an exact nearest-codeword reduction. Every fixed approximation factor is NP-hard on feasible instances with positive optimum. The written proofs also classify fixed budgets and give a polynomial-time test for the target invariants at fixed dimension. Lean verifies the exact prime-slack equivalence for every chosen subsystem.
 
-[Lean verification and mathematical proofs](TopSimplexDeletion/TopSimplexDeletion.lean)
+[Mathematical proofs, with a Lean check of the prime-slack subsystem lemma](TopSimplexDeletion/TopSimplexDeletion.lean)
 <!-- top-simplex-deletion-classification:end -->
 
 
