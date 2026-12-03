@@ -3613,3 +3613,8 @@ The algorithmic and geometric proofs are written in the Lean source comments. Le
 <!-- airr-crossovers:start -->
 - [Crossovers with the AIRR archive](AIRRCrossovers/README.md). 49 records from the AIRR archive were checked by hand and crossed with recent results. Small Coppersmith–Winograd tensors have asymptotic rank strictly above q+1 for every q ≥ 2, assuming the rectangular matrix-multiplication exponent. Deciding whether a structure is an abelian heap is NP-complete, which answers a question of Bodirsky–Weiß. Also: the 3-dimensional permanent and the hyperdeterminant over every field, monotone counting circuits for Hamiltonian cycle, and where Dedekind GRH enters Koiran's AM argument (sketch). Written proofs, not independently audited.
 <!-- airr-crossovers:end -->
+
+
+<!-- problem-classes-common-domain:start -->
+- [Problem classes over a common domain](ProblemClassesOverACommonDomain/Proof.md). Problems sharing their inputs are characters of the probe monoid, told apart by their values. Mixtures decompose for an exact observer, comparison is target isomorphism, and restricting the domain is an adjoint change of variable. Counting homotopy classes of maps is equivalent to weighted counting into the free loop components. Written proofs, not independently audited; the general theorems are classical arguments.
+<!-- problem-classes-common-domain:end -->
