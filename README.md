@@ -3525,3 +3525,8 @@ For a primary factor $m=\ell^a$ of $q-1$, the unit $z=1+t$ in $\mathbb F_\ell[t]
 
 </details>
 <!-- tisl-character-observations:end -->
+
+
+<!-- lens-four-constructions:start -->
+- [Four constructions for lifting problems](LensFourConstructions/LensFourConstructions20261203.lean). Written arguments eliminate an auxiliary Postnikov class, recover a finite homotopy type from its free loop space with a power operator, compute rational and prime-to-monodromy modular gluing ranks, and give a randomized approximation scheme for unmarked bilinear lift counts under a rank-spread promise. Lean verifies the equivalence of strict solution fibres under translation.
+<!-- lens-four-constructions:end -->
