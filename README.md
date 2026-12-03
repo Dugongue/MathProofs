@@ -3608,3 +3608,8 @@ The algorithmic and geometric proofs are written in the Lean source comments. Le
 <!-- lens-loop-cancellation:start -->
 - [Free-loop cancellation at every prime for twisted infinite loop targets](LensLoopCancellation/Proof.md). Equivalent free loop spaces force equivalent targets for finite unions of torsors under bundles of infinite loop spaces over finite classifying spaces, at every prime including 2, by a real growth argument on torus mapping counts. The unrestricted case is reduced to an open expolynomiality question. Written proof, not independently audited.
 <!-- lens-loop-cancellation:end -->
+
+
+<!-- airr-crossovers:start -->
+- [Crossovers with the AIRR archive](AIRRCrossovers/README.md). 49 records from the AIRR archive were checked by hand and crossed with recent results. Small Coppersmith–Winograd tensors have asymptotic rank strictly above q+1 for every q ≥ 2, assuming the rectangular matrix-multiplication exponent. Deciding whether a structure is an abelian heap is NP-complete, which answers a question of Bodirsky–Weiß. Also: the 3-dimensional permanent and the hyperdeterminant over every field, monotone counting circuits for Hamiltonian cycle, and where Dedekind GRH enters Koiran's AM argument (sketch). Written proofs, not independently audited.
+<!-- airr-crossovers:end -->
