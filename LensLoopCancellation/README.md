@@ -5,5 +5,6 @@ If two finite homotopy types have equivalent free loop spaces, are they equivale
 **Status:** written proof, not independently audited. No Lean formalization. Priority has not been systematically checked.
 
 - [Proof.md](Proof.md)
+- [ExpolynomialityAttack.md](ExpolynomialityAttack.md): partial results on the general question. A new unstable expolynomial example at the prime 2, exact data for the first open case, and the two-primary congruence method extended to every height below 136279841, with its limit expressed through binary digit sums of multiples of primes. The general question remains open.
 
 Credit: the extrapolation of torus counts to homotopy cardinality is due to Lior Yanovski. Weighted reconstruction of finite homotopy types is related to work of Reutter and Schommer-Pries ([arXiv:2206.10031](https://arxiv.org/abs/2206.10031)).
