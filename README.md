@@ -3307,3 +3307,10 @@ The last factor is absolutely irreducible: its gradient has no projective zero, 
 
 These are informal mathematical proofs. The growing balanced family and the bounded-degree conditions give uniform algorithms on their stated domains. A uniform polynomial-time extraction or ordinary-TI reduction for arbitrary growing pencils with four transporter labels remains open, as does the general reverse reduction.
 <!-- four-point-trace-extraction:end -->
+
+
+<!-- tensor-action-cryptography-notes:start -->
+### Tensor-action cryptography and mutually unbiased measurements
+
+[Four informal proof notes](TensorActionCryptoNotes/README.md) cover a plaintext invariant of public orthogonal chaining, exact GL–SL one-pair distribution transfers and a two-sample bilinear invariant, affine parabolic transporter fibers, and the measurement quantities fixed by mutual unbiasedness.
+<!-- tensor-action-cryptography-notes:end -->

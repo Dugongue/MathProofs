@@ -1,0 +1,29 @@
+# Tensor-action games on rank strata
+
+## Exact transfer between GL and SL
+
+Let $K=\mathbb F_q$ and $n\ge 1$. The mode support of a tensor is the image of its flattening into that factor, obtained by contracting against covectors in the other factors. Let $C$ be the tensors of mode ranks $(n,n,n)$ in $(K^n)^{\otimes3}$ and let $S$ be the tensors of those same mode ranks in $(K^{2n})^{\otimes3}$. The respective acting groups are $G=\operatorname{GL}_n(K)^3$ and $H=\operatorname{SL}_{2n}(K)^3$.
+
+For each action on $X\in\{C,S\}$, define a real pair by sampling $x$ uniformly in $X$, sampling $g$ uniformly in the acting group, and returning $(x,gx)$. An ideal pair consists of independent uniform points of $X$. The search experiment on a real pair asks for any transporter between its points. This is the one-pair formulation used below. [Ji, Qiao, Song and Yun, General Linear Group Action on Tensors](https://arxiv.org/abs/1906.04330)
+
+**Theorem.** There are exact distribution-preserving reductions in both directions for the real and ideal experiments. Transporters also transfer in both directions on each embedded or restricted pair. The reductions use expected polynomial time in $n$ and $\log q$ under an explicit finite-field representation and exact uniform sampling.
+
+**Proof.** The mode supports are intrinsic and covariant under invertible changes of coordinates. Choosing an ordered frame for each $n$-dimensional support identifies a tensor in $S$ with a core in $C$. An ambient transporter restricts to a core transporter. Conversely, any isomorphism between the source and target supports extends to an ambient invertible map by choosing complementary bases. Scaling one target complementary direction adjusts the determinant to $1$ and leaves the support map unchanged. Thus each $G$-orbit $O$ of cores corresponds to one $H$-orbit $\widehat O$ in $S$. For any support triple, an arbitrary frame identifies precisely $|O|$ tensors in $\widehat O$ with that support triple.
+
+For the forward reduction independently embed each input into three uniform ordered $n$-frames of $K^{2n}$. A uniform frame has uniform support because every support admits the same number of frames. Conditional on the support, the frame is uniform among its bases, so a fixed input in $O$ maps uniformly onto $\widehat O$. Also, the fraction of all tensors lying in $O$ is the same as the fraction in $\widehat O$, since each support triple contributes $|O|$ out of $|C|$ possibilities. A real input pair therefore becomes a pair uniform and independent within its common output orbit, conditional on the orbit. That is exactly the real output law because uniform group elements send a point uniformly around its orbit. Independent uniform input points produce independent uniform output points.
+
+In reverse, choose bases of the supports by a deterministic rule and take the two cores. Regardless of the selected bases, each core in $O$ has one preimage per support triple in $\widehat O$. Uniform distributions, including the conditional distributions just described, transfer in reverse as well. For search, retain the frames when embedding and restrict a returned transporter using those frames. To convert a core transporter back to the ambient problem, use the extension with determinant correction above.
+
+Uniform frames can be sampled by drawing entries uniformly and rejecting matrices of deficient column rank. The probability of acceptance is $\prod_{j=0}^{n-1}(1-q^{j-2n})$, which is at least $1-\sum_{j=0}^{n-1}q^{j-2n}\ge 1/2$. Support extraction, frame changes and determinant corrections use finite-field linear algebra. $\square$
+
+**Corollary.** The same one-pair distinguishing advantage and the same transporter-search success probability transfer between the two ensembles. Thus an assumed one-pair property on concise GL inputs gives the corresponding property on the specified SL rank stratum. Every tensor on that stratum lies in the algebraic SL null cone. In support coordinates in the first factor the determinant-one matrix $\operatorname{diag}(t I_n,t^{-1}I_n)$ scales the tensor by $t$. Over the algebraic closure the curve extends to the zero tensor at $t=0$. Homogeneous polynomial invariants of positive degree for the algebraic group consequently vanish there. The game on the larger ambient space samples this fixed rank stratum.
+
+## A separate two-sample consequence of preserving a bilinear form
+
+Let $V$ be $D$-dimensional over $K$, with a nondegenerate bilinear form $B$, and suppose a group acts by isometries of $B$. Compare two independent uniform points and their images under the **same** isometry with two independent input points and two independent uniform output points.
+
+**Proposition.** The event that the input pairing equals the output pairing has probability $1$ in the shared-isometry distribution and $q^{-1}+(1-q^{-1})q^{-2D}$ in the independent distribution.
+
+**Proof.** Form preservation gives probability $1$. For independent uniform $u,v$, conditioning on $u=0$ yields pairing zero. Each nonzero $u$ gives a surjective linear functional $B(u,-)$, so otherwise the pairing is uniform. Writing $a=q^{-D}$, the law is $a\delta_0+(1-a)U_K$. Two independent draws agree with probability $a^2+(1-a^2)/q$. $\square$
+
+Tensor products of nondegenerate forms are nondegenerate. In particular, applying a symplectic action in each tensor factor preserves the tensor product of the symplectic forms, so the proposition applies to that action in every characteristic. The two-sample experiment here has a different transcript from the GL–SL one-pair transfer above. Related multi-sample consequences of finite-dimensional linear representations are developed by D'Alconzo and Di Scala. [Representations of Group Actions and their Applications in Cryptography](https://eprint.iacr.org/2023/1247)
