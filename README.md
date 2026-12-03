@@ -3578,3 +3578,8 @@ The algorithmic and geometric proofs are written in the Lean source comments. Le
 <!-- cubic-tensor-transport:start -->
 - [Cubic paths and tensor orientation](CubicTensorTransport/Proof.md). A fixed polynomial-path criterion tests determinant-one transport in all dimensions. Compatible groups of bounded-degree paths are classified by invariant flags. The same-field reduction to ordinary tensor isomorphism remains open.
 <!-- cubic-tensor-transport:end -->
+
+
+<!-- pair-transporter-signs:start -->
+- [Which transporter signs survive linearization?](PairTransporterSigns/Proof.md) Signed slice counts distinguish all 14 special-linear orbits within the 8 ordinary orbits of ternary two-by-two-by-two tensors. The general affine-span formula and an even matrix multiplication example describe the scope in larger formats. Includes an [exhaustive check](PairTransporterSigns/Enumeration.md). The unrestricted reduction remains open.
+<!-- pair-transporter-signs:end -->

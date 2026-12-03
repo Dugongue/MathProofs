@@ -1,0 +1,92 @@
+# Which transporter signs survive linearization?
+
+Let \(k=\mathbb F_3\). For ordered explicit tensors \(T,S\), three signed counts of their matrix slices, together with ordinary isomorphism, decide special-linear isomorphism throughout format \(2\times2\times2\). In arbitrary dimensions we give a polynomial-time sufficient test for replacing the special-linear comparison by one ordinary comparison. We determine exactly which signs survive passage to the affine span of all true transporters. Matrix multiplication exhibits a sign that escapes both this span and the slice counts simultaneously. The unrestricted reduction remains open. The target here is the fixed-field deterministic many-one version of Chen, Grochow, Qiao, Tang and Zhang’s question. [Open Question 1.9](https://arxiv.org/html/2306.03135v2#S1.SS5)
+
+## One transporter and eight signs
+
+Write \(G=\prod_i GL(V_i)\), and write the three determinants as a bit vector \(\delta(g)\in D=\mathbb F_2^3\), where \(1\in k^\times\) gives bit zero. Let \(H_T=\delta(\operatorname{Aut}(T))\). If \(gT=S\), all attainable signs form \(C(T,S)=\delta(g)+H_T\). If the ordinary tensors are inequivalent, this set is empty. Special-linear equivalence means \(0\in C(T,S)\). These identities follow by composing a fixed transporter with every source automorphism. Throughout, bases are the ones specified by the input. Their orientations are data.
+
+Suppose a computation from the pair produces a set \(U\supseteq C(T,S)\) and explicit source automorphisms whose signs generate \(K\). Then \(0\notin U\) certifies a negative answer. If \(U\subseteq K\), ordinary isomorphism is equivalent to special-linear isomorphism. Indeed, given any transporter, its sign belongs to \(K\), so some product of the certified automorphisms cancels it. There is no need to recover either product during the reduction. On the union of these two recognizable cases, the reduction outputs a fixed ordinary no-instance in the first case and the original pair in the second. A fixed no-instance is the zero tensor paired with a nonzero tensor of format \(1\times1\times1\). This argument is unchanged if several upper bounds are intersected. Both sides of the test concern the same set of transporters.
+
+## Signed counts from the tensor itself
+
+If contracting leg \(i\) gives square matrices, let \(A_T(\lambda)\) be that matrix for \(\lambda\in V_i^*\). Put \(\chi(0)=0,\chi(1)=1,\chi(-1)=-1\), with integer values, and set
+\[
+ B_i(T)=\sum_{\lambda\in V_i^*}\chi(\det A_T(\lambda)).
+\]
+The count is the number of positive nonsingular slices minus the number of negative nonsingular slices. Write \(j,k\) for the other legs. For any ordinary transporter \(g\),
+\[
+ B_i(gT)=(-1)^{\delta_j(g)+\delta_k(g)}B_i(T).
+\]
+Indeed the change on leg \(i\) permutes all covectors and the other changes multiply each slice determinant by \(\det g_j\det g_k\). Thus unequal magnitudes rule out ordinary isomorphism. A nonzero value determines one parity of the unknown transporter directly. Equality of the three signed counts is necessary for special-linear isomorphism wherever they are defined. Contracting against opposite covectors explains why odd matrix size always gives zero.
+
+For input length \(N\), enumeration takes polynomial time if \(\dim V_i\le c\log_3 N\) for a fixed \(c\). There is also a deterministic polynomial algorithm for arbitrary contraction dimension when the matrices are \(2\times2\). Diagonalize the quadratic form \(Q(\lambda)=\det A_T(\lambda)\) over \(k\). Starting with counts \((1,0,0)\), for each diagonal coefficient \(a\) replace \(c_s\) by \(c_s+2c_{s-a}\), using the old counts and subscripts modulo 3. A zero diagonal coefficient multiplies all counts by 3. The answer is \(c_1-c_2\). This includes singular forms. The integers have \(O(\dim V_i)\) bits. The polynomial claim for arbitrary square matrix size uses the logarithmic contraction bound above.
+
+## An exact small-format test
+
+**Theorem.** For all \(T,S\in k^2\otimes k^2\otimes k^2\), special-linear equivalence holds exactly when ordinary equivalence holds and \(B_i(T)=B_i(S)\) for all three legs.
+
+Here is the finite proof. Enumerate the 48 invertible \(2\times2\) matrices. For each least unseen tensor, apply their \(48^3=110{,}592\) ordered triples, marking its entire orbit. For each triple fixing the representative, record its three determinant bits. Encode an array with entries \(t_{abc}\in\{0,1,2\}\) by \(\sum t_{abc}3^{a+2b+4c}\). The column \(h\) counts attainable stabilizer signs, and \(\widehat h\) counts signs among invertible triples in the exact affine span of the stabilizer. The last three columns are signed counts.
+
+| Representative | Orbit size | Stabilizer order | \(h\) | \(\widehat h\) | \(B_1\) | \(B_2\) | \(B_3\) |
+|---:|---:|---:|---:|---:|---:|---:|---:|
+| 0 | 1 | 110592 | 8 | 8 | 0 | 0 | 0 |
+| 1 | 128 | 864 | 8 | 8 | 0 | 0 | 0 |
+| 12 | 192 | 576 | 4 | 8 | 0 | 0 | −6 |
+| 84 | 192 | 576 | 4 | 8 | 0 | −6 | 0 |
+| 90 | 192 | 576 | 4 | 8 | −6 | 0 | 0 |
+| 93 | 1536 | 72 | 2 | 8 | −6 | −6 | −6 |
+| 108 | 3456 | 32 | 8 | 8 | 0 | 0 | 0 |
+| 1001 | 864 | 128 | 8 | 8 | 0 | 0 | 0 |
+
+Independent generator traversals found 8 ordinary orbits and 14 special-linear orbits. Partitioning by the ordinary orbit and the three signed counts gives exactly those same 14 classes. The orbit sizes sum to \(3^8=6561\). In each row the common kernel of the nonzero signed counts has order \(h\). The transformation law already puts the actual sign subgroup inside this kernel, so equality follows. If an ordinary transporter preserves the three counts, its sign lies in that subgroup and can be cancelled. This also supplies a single ordinary TI instance by comparing the counts first. The exhaustive check verifies orbit–stabilizer in each row and the transformation formula for every group element applied to every representative.
+
+For example, representative 93 has one nonzero coefficient at each of the three positions with exactly one index equal to 1. Its only stabilizer sign vectors are \(000,111\). A reflection in just the first leg flips the last two counts and leaves the first fixed. Ordinary TI accepts this pair. The signed counts reject it. The exact affine span admits all eight signs.
+
+## A polynomial upper bound in all formats
+
+Fix an integer \(d\ge3\). For each ordered endpoint pair \(X,Y\) among \(T,S\), use the raw polynomial equations \(gX=Y\) on the three matrix variables and add matrices of inverse variables with equations \(g_i h_i=h_i g_i=I\). Include \(x^3=x\) for every variable. The transporter equation here means the tensor-product action, of total degree three. Take the span of all monomial multiples of the defining equations of total degree at most \(d\). Intersect this span with the affine-linear polynomials in the entries of \(g\) alone. Homogenize their constant terms with a coordinate \(a\), and let \(L_{YX}\) be the annihilator of these linear equations on \((g_1,g_2,g_3,a)\). Every actual map gives a point with \(a=1\). Gaussian elimination costs \(N^{O(d)}\). At unbounded degree the construction recovers all affine relations, since quotienting by the field equations gives the ring of all functions on a finite set and the generated ideal consists exactly of functions vanishing on the common zero set. No uniform bound on the degree of this recovery is assumed.
+
+Form a unital algebra \(A\) inside \(\prod_{i=0}^3\mathrm{End}(V_i^T\oplus V_i^S)\), where \(V_0^X=k\) carries \(a\). Insert each \(L_{YX}\) as a block from endpoint \(X\) to endpoint \(Y\), with the same endpoints in every role. Adjoin the complementary source and target projections \(e,f\). Close under linear combinations and multiplication. Its dimension is bounded by that of the displayed ambient algebra. A corner isomorphism is a pair \(x\in fAe,y\in eAf\) with \(yx=e,xy=f\). Ordinary transporters and their inverses embed in these corners. Retain the corner isomorphisms acting as 1 on the added one-dimensional role. Their sign triples form an upper bound \(U_d(T,S)\) on \(C(T,S)\).
+
+**Computation.** Let \(J\) be the Jacobson radical. Compute the simple matrix blocks of \(A/J\). The corners are isomorphic precisely when the source and target projections have equal rank in every block. If so, a change of bases conjugates their images, and any lift \(u\) of that change is a unit. With \(e'=ueu^{-1}\), the element \(z=fe'+(1-f)(1-e')\) is 1 modulo \(J\) and satisfies \(ze'=fz\). Thus \(fzue\) supplies one corner isomorphism. Every other one differs by a unit of \(eAe\). On any source role a unit’s determinant is the product of those on its simple composition factors. On a simple module for \(M_r(k')\) that determinant is the norm to \(k\) of the determinant over \(k'\). These norms surject, independently for each simple block, and the radical contributes determinant 1. Hence a simple block contributes one sign column consisting of its composition multiplicities modulo 2 on the four roles. These multiplicities can be computed by ranks of lifted central block idempotents divided by the \(k\)-dimension of the associated simple module. Such ranks add along a composition series. Add the four signs of the base isomorphism, intersect the resulting affine space with scalar-role sign zero, and drop that coordinate. Over \(\mathbb F_3\) this forces the scalar itself to be 1. All steps have deterministic polynomial cost for fixed \(d\) and fixed field. [Finite algebra algorithms, Appendix A](https://www.microsoft.com/en-us/research/wp-content/uploads/2011/01/smalldet.pdf)
+
+This gives an executable-in-principle sufficient reduction on a recognizable domain without a hidden transporter oracle. Compute \(U_d\), intersect with all affordable signed-count constraints, and compute \(K\) from explicitly available source automorphisms. Even just the scalar stabilizers or the identity are valid choices. Apply the first section’s two tests. The census used the exact affine spans to test the greatest possible power of linearization. It did not implement the general finite-algebra algorithm or assume that a low-degree truncation gives those spans.
+
+## The exact criterion for loss under affine span
+
+Suppose an ordinary transporter exists and take the exact spans of the tuples \((g_1,g_2,g_3,1)\) at every endpoint. Put \(P=\mathrm{Aut}(T)\). For every nontrivial simple \(kP\)-module \(M\) occurring in a leg, set
+\[
+ v_M=([V_1:M],[V_2:M],[V_3:M])\pmod2.
+\]
+Then the signs of invertible tuples in the exact affine stabilizer span form \(\widehat H_T=\langle v_M\rangle\). The exact affine transporter span carries \(\delta(g)+\widehat H_T\). Consequently it gives the true coset exactly if and only if \(H_T=\langle v_M\rangle\).
+
+To see this, composition of actual arrows already stays among actual arrows, so the homogeneous source span is the image of the group algebra \(kP\) on \(k\oplus V_1\oplus V_2\oplus V_3\). Its units are exactly its ambient invertible elements, by Cayley–Hamilton. Apply the composition-factor determinant calculation above. The trivial simple is the scalar role, and its unit must be 1, so its column is omitted. Multiplying by an actual transporter identifies the source span with the cross span. This proves both assertions, including in defining characteristic. For example, if all nontrivial simples occur with even multiplicity on each leg, every actual automorphism has sign zero and the exact affine transporter span has a single sign. This assertion alone does not compute that span.
+
+## A simultaneous test in dimension four
+
+Let \(T\) be multiplication in \(M_2(k)\), viewed as an ordered bilinear map or equivalently its tensor with the input spaces dualized. Dualization preserves determinant signs over \(k\). Every autotopism satisfies \(\gamma(XY)=\alpha(X)\beta(Y)\). Evaluating at \(I\) shows that \(a=\alpha(I)\) and \(b=\beta(I)\) are invertible, and that \(a^{-1}\alpha(X)=\beta(X)b^{-1}=a^{-1}\gamma(X)b^{-1}\) is a unital algebra automorphism. Such automorphisms of a full matrix algebra are inner. Left or right multiplication on \(M_2\) has determinant a square. Hence \(H_T=\{000\}\).
+
+In contrast, the exact affine span admits every sign. The stabilizer contains the triples induced by \(X\mapsto aXb^{-1},Y\mapsto bYc^{-1},Z\mapsto aZc^{-1}\), for independently invertible \(a,b,c\). Each four-dimensional role is absolutely simple for this subgroup. In each acting factor the transvections and identity generate all matrix units in the natural representation. The left and right factors therefore generate the full endomorphism algebra of that role. The three roles have distinct central characters under the three scalar signs and are pairwise nonisomorphic. The multiplicity formula applied to this subgroup already gives three independent sign columns.
+
+Reflect all three legs to obtain \(S\). The ordinary pair is isomorphic and every actual transporter has sign \(111\), so the special-linear answer is no. All three signed counts agree, since each sees a product of two signs. The exact affine span admits zero. This supplies an ordinary tensor pair on which the two methods together give the wrong answer if their upper bound is treated as exact. Earlier matrix-corner methods were designed to see this type of multiplication tensor. The example gives a concrete test for any proposed replacement for those methods.
+
+
+The same construction works at every even matrix size \(t\ge2\), so the three tensor legs can all grow. The determinant of left multiplication by \(a\) is \((\det a)^t\), and similarly on the right. Thus the true stabilizer signs are still trivial. The transvection and central-character proof still gives three independent signs in the affine span, and the three slice counts still cannot distinguish a simultaneous reflection. For precisely these multiplication tensors, including changes of presentation, the earlier ordinary-TI construction recovers orientation using intrinsic matrix corners of even repetition. Together these facts show why a reduction which chooses its observation from the input has more power than either of the two uniform observations tested here. [Earlier matrix-corner construction](https://github.com/Dugongue/MathProofs/blob/51b66801640117167baa55767d675ec117f51c18/AlternatingTensorOrientation/Proof.md)
+
+## How this uses the previous work
+
+The determinant-correction work supplies efficiently realized subgroups of \(H_T\) from algebra units. Period descent says exactly when several observations distinguish all classes in a fixed ordinary orbit, including observations translated by determinant twists. The affine algebra above supplies the opposite side of the comparison, a computable *upper* bound for the signs that any transporter can have. The slice count supplies an actual character value on a pair. These three kinds of information can be used simultaneously. [Determinant correction](https://github.com/Dugongue/MathProofs/tree/51b66801640117167baa55767d675ec117f51c18/DeterminantOneCorrection) · [Uniform covers](https://github.com/Dugongue/MathProofs/blob/51b66801640117167baa55767d675ec117f51c18/LensUniformTensorCovers/Proof.md)
+
+The alternating-form argument concentrates unrestricted TI_SL into seven one-map comparisons. Its output still involves orientation. The congruence-lift method changes the encoding ring, while the cubic-path method gives an all-dimensional same-field incidence condition for the very same transporter. A test of an ordinary TI relation and a separate test of an unrelated path would lose that coupling. Comparing a signed count of the raw pair avoids this problem because its transformation law holds for *every* transporter between that pair. [Alternating forms](https://github.com/Dugongue/MathProofs/blob/51b66801640117167baa55767d675ec117f51c18/AlternatingTensorOrientation/Proof.md) · [Cubic paths](https://github.com/Dugongue/MathProofs/blob/51b66801640117167baa55767d675ec117f51c18/CubicTensorTransport/Proof.md)
+
+## Consequence for uniform families
+
+A reduction may inspect the raw pair, branch on polynomial-time properties, and discard most witnesses. An infinite family works if one polynomial-time procedure can select and execute a correct branch with an input-independent polynomial bound, and there is a proof the branches cover every pair. Here the sign group has only eight elements in every dimension. The unbounded parameter is the cost of exhibiting information that separates an unattainable sign from the true coset. The rank and nonvanishing of the slice observations measure how many sign characters this particular computation recovers. Their number can increase while a common reflection remains invisible.
+
+The suggested standalone determinant lock asks every element of \(SL_n(k)\) to lift. In odd dimension even a single unmarked three-tensor admits the simultaneous scalar \((-I,-I,I)\), which acts as a reflection in determinant on a designated odd leg. The earlier typed-system lower-bound argument extends the obstacle asymptotically to polynomial-size fixed bounded-arity systems with auxiliary sorts when all special-linear actions must lift and reflections must be excluded. This latter statement is from a prior informal proof and its audit. It concerns a stricter construction model than a polynomial-time reduction. Also \(\det(g\oplus g^{-1})=1\) for every invertible \(g\), including a reflection. The prior cubic certificate instead tests an endpoint \(g\oplus I\) and requires a common transporting witness. The signed-count construction illustrates a way to avoid asking every witness to extend.
+
+The remaining unrestricted mathematical question is whether polynomial-cost pair information can separate each false sign coset, including the common reflection on balanced, concise inputs with no recognized multiplication or flag structure. The small census proves complete coverage in one format. The simultaneous counterexample prevents extrapolating that result to arbitrary formats. No percentage of the unrestricted problem follows from the census.
+
+The general arguments above are mathematical proofs on paper. The small-format table is exhaustively machine-checked. The elementary group-theoretic correction step was separately checked in Lean with an axiom audit. The full reduction and the general algebra and counting arguments have no Lean verification here.
+
