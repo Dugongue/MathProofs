@@ -3144,3 +3144,8 @@ All four Lean files were checked with Lean 4.33.0 and Mathlib, including indepen
 <!-- tensor-square-transfer:start -->
 - [Square tensor transfers and restriction kernels](TensorSquareTransfer/TensorSquareTransfer.lean). Over any ordered field, an equivariant linear restriction kills a vector exactly when the restriction of its tensor-square orbit transfer vanishes.
 <!-- tensor-square-transfer:end -->
+
+
+<!-- addition-chain-transport:start -->
+- [Addition-chain transport equations](AdditionChainTransport/AdditionChainTransport.lean). The Lean proofs eliminate acyclic unit equations in any commutative group and reduce the closing relation to an exact power equation.
+<!-- addition-chain-transport:end -->
