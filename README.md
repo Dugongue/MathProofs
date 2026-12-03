@@ -3583,3 +3583,8 @@ The algorithmic and geometric proofs are written in the Lean source comments. Le
 <!-- pair-transporter-signs:start -->
 - [Which transporter signs survive linearization?](PairTransporterSigns/Proof.md) Signed slice counts distinguish all 14 special-linear orbits within the 8 ordinary orbits of ternary two-by-two-by-two tensors. The general affine-span formula and an even matrix multiplication example describe the scope in larger formats. Includes an [exhaustive check](PairTransporterSigns/Enumeration.md). The unrestricted reduction remains open.
 <!-- pair-transporter-signs:end -->
+
+
+<!-- cohen-lenstra-tensor-curve-crossovers:start -->
+- [Integral matrix multiplication genera and class-group point counts](CohenLenstraTensorAndCurveCrossovers/IntegralMatrixMultiplicationGenera.md). The written proofs classify ordinary, special-linear and free-module tensor genera and realize quadratic class-group torsion by point counts on smooth curves and binary rank-two matrix completions. The [counting reduction](CohenLenstraTensorAndCurveCrossovers/CountingRankTwoCompletions.md) preserves Boolean solution counts in the stated characteristics and proves counting completeness for a fixed bounded-integer model. The asymptotic transfers use the stated arithmetic inputs.
+<!-- cohen-lenstra-tensor-curve-crossovers:end -->
