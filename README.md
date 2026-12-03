@@ -3149,3 +3149,14 @@ All four Lean files were checked with Lean 4.33.0 and Mathlib, including indepen
 <!-- addition-chain-transport:start -->
 - [Addition-chain transport equations](AdditionChainTransport/AdditionChainTransport.lean). The Lean proofs eliminate acyclic unit equations in any commutative group and reduce the closing relation to an exact power equation.
 <!-- addition-chain-transport:end -->
+
+
+<!-- unique-games-whitehead:start -->
+### Unique Games, Whitehead products, and surface localization
+
+A marked sphere extension problem into a fixed $S^2$ preserves every satisfiable constraint subset and the exact minimum violation count of an arbitrary Unique Games instance. The same result holds for a separate fixed finite target whose first Whitehead pairing has order two. For a zero-pairing target, ordinary four-dimensional extension can be polynomial-time while minimum simplex deletion inherits all fixed-factor Min-UnCut hardness. Lean checks the integer subset equivalence and the binary Whitehead gate equations. The topological arguments are written proofs.
+
+The surface reductions preserve minimum section loss for arbitrary permutations and recover unweighted 1-homology localization for finite abelian coefficients. They recover Grochow and Tucker-Foltz's two numbered surface results, originally answered by Borradaile, Maxwell, and Nayyeri. For the related group-action question, the minimum orbit size gives an exact criterion for when an action family inherits all Unique Games gaps.
+
+[Lean statements and full written proofs](UniqueGamesWhitehead/UniqueGamesWhitehead.lean)
+<!-- unique-games-whitehead:end -->
