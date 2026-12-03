@@ -3544,3 +3544,8 @@ For ordered tensors over a fixed finite field, translating incomplete isomorphis
 <!-- lens-four-frontiers:start -->
 - [Lifting cutoffs, free-loop reconstruction, gluing tests and bilinear counts](LensFourFrontiers/LensFourFrontiers20261203.lean). The written proofs classify homogeneous first-Bockstein lifting over a point with a common even generator degree, establish free-loop cancellation for specified finite homotopy types, bound the size of complete gluing tests, and separate full from left-punctured bilinear approximation under a common minimum-rank promise. Lean verifies the finite interpolation identity used in the gluing proof.
 <!-- lens-four-frontiers:end -->
+
+
+<!-- lens-infinite-tests:start -->
+- [Infinite families of tests](LensInfiniteTests/LensInfiniteTests20261203.lean). The written proofs recover odd-order finite homotopy types from unweighted counts, give uniform approximation bounds for bilinear rank tests, compile signed integral difference systems to a common finite precision, and classify the homomorphism problems of functional digraphs by their finite orbit lengths. Lean verifies the minimal-divisor criterion used in the classification.
+<!-- lens-infinite-tests:end -->
