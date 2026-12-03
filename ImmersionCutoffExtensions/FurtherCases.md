@@ -29,7 +29,7 @@ For m ≥ 2c+2, take products with spheres.
 
 Hardness uses M minus a ball, since Hirsch–Smale applies to compact manifolds with boundary in positive codimension. Decidability holds because H^{2c}(M; Q) = 0 for a connected 2c-manifold with nonempty boundary, which leaves only finite obstructions.
 
-**Simply connected, m = 2c+1 (open).** H^{2c}(N; Q) ≅ H_1(N, ∂N; Q) can be nonzero, so test classes exist. The surgery step fails, however:
+**Simply connected, m = 2c+1 (open in general; decidable with at most two boundary components, see [SimplyConnectedBoundary.md](SimplyConnectedBoundary.md)).** H^{2c}(N; Q) ≅ H_1(N, ∂N; Q) can be nonzero, so test classes exist. The surgery step fails, however:
 - a row sphere in a boundary-parallel slice is homologous into ∂N;
 - it pairs to zero with every absolute (c+1)-class;
 - so its meridian survives and adds a free Euler variable, which relaxes the system.
@@ -73,9 +73,8 @@ Q_M(u) = P(x),  where  P(x) = Σ_j C(k+1, j)·⟨x^{2j} ∪ p_{c/2−j}(ν_M), [
 
 Here u is the Euler variable in H^c and x ranges over H² in a coset. P has degree c in b_2 variables.
 - Indefinite Q_M of large rank is decidable.
-- Small or definite Q_M is open.
-
-The first test case is 8-manifolds in CP⁶, where P is quartic.
+- Taking H^c = 0 removes Q_M entirely. For even c ≥ 10 this plausibly gives c.e.-completeness; see [ComplexProjectiveTargets.md](ComplexProjectiveTargets.md).
+- c = 4 and c = 8 are open. The first test case is 8-manifolds in CP⁶, where P is quartic.
 
 ## 5. Structures with only linear data: decidable
 
@@ -104,7 +103,7 @@ The relations between Chern and Pontryagin classes look quadratic but are triang
 
 - **Odd codimension, any π1:** decidable (Manin–Weinberger, Thm 3.1(i); for targets, Epelbaum, [arXiv:2406.07788](https://arxiv.org/abs/2406.07788)).
 - **PL immersion in codimension ≥ 3:** decidable (Manin–Weinberger). The smooth and PL problems therefore differ by more than torsion.
-- **Topological immersion.** For 2n ≥ 6, e² ≠ p_n in H*(BTop(2n); Q) (Galatius–Randal-Williams, [arXiv:2208.11507](https://arxiv.org/abs/2208.11507)). The hardness mechanism is unavailable for c ≥ 6, and the question is open.
-- **Closed embeddings.** A closed embedded oriented submanifold has normal Euler class zero, so immersion-theoretic hardness does not apply.
+- **Topological immersion.** Decidable for even c ≥ 6 and m ≤ 5c/2 − 5; see [TopologicalImmersion.md](TopologicalImmersion.md).
+- **Closed embeddings.** A closed embedded oriented submanifold has normal Euler class zero, so immersion-theoretic hardness does not apply; see [ClosedEmbeddings.md](ClosedEmbeddings.md).
 - **Normal bundles with sections** reduce to immersions in lower codimension.
 - **Spin, spin^c and string structures** are cohomological conditions.
