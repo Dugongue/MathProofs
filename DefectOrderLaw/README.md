@@ -20,7 +20,7 @@ The starting examples were:
   These two distinctions are captured by a free rank ρ_Γ.
 - **New results along the way:**
   - the q-adic dial and the 2-adic dial are one dial;
-  - Per_q mod (q+1)^K is ⊕W[1]-hard in K, and its integer jets are **#W[1]-hard** (K = k² + 1, even on 0/1 matrices), by dividing out Spearman's footrule;
+  - Per_q mod (q+1)^K is ⊕W[1]-hard in K, and its integer jets are **#W[1]-hard** (K = k² + 1 from k-matchings, even on 0/1 matrices; K = 2k + 1, linear, from homomorphisms of 4-regular graphs), by dividing out Spearman’s footrule;
   - the jets are FPT exactly at q = 0 and q = ∞;
   - hardness of immanants can cancel in sums.
 
@@ -68,7 +68,7 @@ The same Taylor argument gives the hafnian mod 2^K in n^{O(K)}, using the crossi
 | Dial | Status |
 |---|---|
 | Per_q mod (q+1)^K | **⊕W[1]-hard in K (new, proved):** combine §2 with Curticapean–Xia, FOCS'15 ([arXiv:1511.02321](https://arxiv.org/abs/1511.02321)), Thm 1.3. |
-| Per_q jets at q = −1, integer outputs | **#W[1]-hard in K (new, proved, audited):** bipartite #k-matching reduces with K = k² + 1, even on 0/1 matrices. inv − Σ\|σ(i)−i\| depends only on the pattern, so the footrule is divided out with a weight y^{\|i−j\|} and y = 1/q, which is a unit at q = −1. See [PerqCountingHardness.md](PerqCountingHardness.md). |
+| Per_q jets at q = −1, integer outputs | **#W[1]-hard in K (new, proved, audited):** bipartite #k-matching reduces with K = k² + 1, even on 0/1 matrices. inv − Σ\|σ(i)−i\| depends only on the pattern, so the footrule is divided out with a weight y^{\|i−j\|} and y = 1/q, which is a unit at q = −1. **Linear parameter:** #Hom(F → G) for 4-regular F on k vertices reduces with K = 2k + 1. Two moved points per block keep the pattern statistic within width 2k. See [PerqCountingHardness.md](PerqCountingHardness.md). |
 | Per_q mod q^K (jet at q = 0 or ∞) | **FPT in K (new, proved):** a permutation with ≤ K inversions splits into blocks of size ≤ K + 1, giving O(n·K²·K!). |
 | Per_q mod (q+1)^K, K = n^ε | **#P- and VNP-hard (proved).** Padding with an identity block adds no inversions. |
 | Permanent mod 2^k | ⊕W[1]-hard in k, even on O(k)-apex bipartite graphs (Curticapean–Xia, known). Parity class, not #W[1]. |
@@ -114,7 +114,7 @@ The order parameter is the free rank ρ_Γ: the number of scaled determinants (m
 - character degree b alone (cancellation, §3).
 
 ## Open questions
-1. **Linear parameter for the q-permanent jets.** #W[1]-hardness is now proved with K = k² + 1. Can K = O(k) be reached? Re-weighting entries alone cannot do it (crossing-cube lemma). The candidate route is footrule division inside Curticapean–Xia's grid-tiling encoding with a sparse source. Also open: a many-one reduction, and hardness of the single top jet.
+1. **The q-permanent jets: tight constants and many-one reductions.** #W[1]-hardness is proved with K = 2k + 1 (linear). Open: whether the constant 2 can be lowered, a many-one reduction, hardness of the single top jet, and an end-to-end machine check of the 0/1 version.
 2. **W[1]-hardness of Per_i mod 2^k and Per_{ζ₆} mod (1−ω)^K.** This would give a second fully XP-tight algebraic family.
 3. **Colour constraints.** Is counting perfect matchings of a planar or bipartite graph with prescribed counts of r edge colours #W[1]-hard in r? It is n^{O(r)}. A yes would show that joint one-body charges are a second source of XP-tightness.
 4. **An unconditional det-rank lower bound.** Show ρ(χ_{λ'}) ≥ n^{Ω(b)} in the "sum of Hadamard-scaled determinants" model. Every 2-way flattening has rank 1, so any proof must use genuinely multi-way structure.
