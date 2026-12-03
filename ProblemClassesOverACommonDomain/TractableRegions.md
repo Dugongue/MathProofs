@@ -1,6 +1,6 @@
 # Tractable regions of a problem class
 
-**Status:** written proofs, not independently audited. No Lean formalization. The complexity dichotomy used in Section 3 is the theorem of Dyer and Richerby; what is added here is its translation into the coordinates of [Proof.md](Proof.md), and the consequences of that translation. Priority of the translation has not been checked. Section 5 proves that for connected finite homotopy types the face is exactly the H-spaces; Section 6 proves the fibrewise version (the face is the fibrewise Mal'cev fibrations). The link from the face to tractability rests on a cited classification of lift counting, which is not re-audited here.
+**Status:** written proofs, not independently audited. No Lean formalization. The complexity dichotomy used in Section 3 is the theorem of Dyer and Richerby; what is added here is its translation into the coordinates of [Proof.md](Proof.md), and the consequences of that translation. Priority of the translation has not been checked. Section 5 proves that for connected finite homotopy types the face is exactly the H-spaces; Section 6 proves the fibrewise version (the face is the fibrewise Mal'cev fibrations). Section 8 proves that every problem off the face is #P-hard with no hypothesis on fundamental groups, using the Bulatov–Grohe dichotomy. Tractability on the face rests on a cited classification of lift counting in the simply connected case, not re-audited here, and is proved directly only for 1-types and 2-types.
 
 Notation as in [Proof.md](Proof.md). A class has probes 𝒟, targets 𝒯 and coordinates h(X,A); the problem P_A is the point (h(X,A))_X. The **tractable region** is the set of targets A for which P_A is computable in polynomial time. The question is what this region looks like in the coordinates.
 
@@ -125,7 +125,7 @@ So N_X is a positive constant times the indicator of a rectangular set, which is
 
 With one marked point per side the condition is empty for connected Y, so higher-dimensional markings are needed, in agreement with the fact that hardness of homotopy counting appears only at a positive dimension cutoff.
 
-**Open.** (a) The relative case is treated in Section 6. (b) Disconnected targets are treated in Section 7. (c) Targets with nontrivial fundamental group: Theorem 9 identifies the face, but no dichotomy is cited for them here, so "on the face" is not yet known to mean tractable outside the simply connected range. (d) Theorem 9 uses probes of dimension D for a target with homotopy below D; whether lower-dimensional probes can already detect a failure is the dimension cutoff question and is not addressed by the face.
+**Open.** (a) The relative case is treated in Section 6. (b) Disconnected targets are treated in Section 7. (c) Targets with nontrivial fundamental group are treated in Section 8: off the face is always #P-hard, and on the face tractability is proved for 1-types and 2-types. (d) Theorem 9 uses probes of dimension D for a target with homotopy below D; whether lower-dimensional probes can already detect a failure is the dimension cutoff question and is not addressed by the face.
 
 ## 6. The fibrewise version
 
@@ -213,10 +213,53 @@ the union over the finitely many lifts c of g. For a disjoint union of probes N_
 
 **Tractability.** By the displayed decomposition, and since the count is multiplicative over the components of X and a connected probe has at most |π₀F| lifts to C, the counting problem of V over B reduces in polynomial time to that of V over C. So tractability over C implies tractability over B. The converse, extracting a single summand c from the sum, is a separation statement of the kind of Theorem 3 of Proof.md over the covering and is not proved here.
 
-## 8. What is and is not established
+## 8. Off the face every problem is #P-hard, with no connectivity hypothesis
+
+The cited counting cutoff needs the base, the total space and the fibre to be simply connected. The hardness half does not need any of this, and follows directly from the deficiency.
+
+**Disjoint marks.** Replacing X by X ∪ S × [0,1] ∪ T × [0,1], with marks S × 1 and T × 1, does not change N_X and makes the marks disjoint. Assume this below.
+
+**Lemma (cancelling the vertex weights).** Let M be a space with π-finite components and a ∈ M. Then the loop space Ω_a M has homotopy cardinality 1/h(M_a), where M_a is the component of a. Consequently, for a probe S over B, the fibre over a of the restriction Map_B(S × S¹, V) → Map_B(S, V) to S × pt has homotopy cardinality 1/h(Map_B(S,V)_a).
+
+Proof. Ω_a M is the fibre of the path fibration over the connected space M_a with contractible total space. The fibre in the second statement is Ω_a Map_B(S,V).
+
+**Theorem 12.** Let V → B be as in Section 7 (in particular any π-finite space Y with homotopy below degree D, when B is a point). If D_X(V) > 0 for some doubly marked probe X, then computing h Map_B(−,V) is #P-hard under polynomial-time Turing reductions, already on probes of dimension at most max(dim X, dim S + 1, dim T + 1).
+
+Proof. Let N = N_X, a matrix with non-negative rational entries, rows indexed by π₀Map_B(S,V) and columns by π₀Map_B(T,V), not block-rank-one by Theorem 8. Let G be a bipartite multigraph with sides L and R. Build a probe X_G over B: one copy S_u of S for each u ∈ L, one copy T_v of T for each v ∈ R, one copy of X for each edge uv glued along its marks to S_u and T_v, and one copy of S × S¹ (respectively T × S¹) glued along S × pt to each S_u (respectively T_v). Restriction to the nodes is a fibration
+
+  Map_B(X_G, V) → ∏_u Map_B(S,V) × ∏_v Map_B(T,V)
+
+whose fibre over a point is the product of the fibres of the pieces. Integrating homotopy cardinality over the base, the factor h(Map_B(S,V)_a) of each node is cancelled by the lemma, and
+
+  h Map_B(X_G, V) = Σ_{σ} ∏_{uv ∈ E(G)} N(σ(u), σ(v)),
+
+the sum over all assignments σ of row indices to L and column indices to R. This is the partition function of G for the edge-weight matrix N with no vertex weights. Let A be the symmetric matrix with blocks 0, N, Nᵀ, 0. For a connected bipartite graph, Z_A is the sum of the two values obtained from the two choices of sides; for a connected non-bipartite graph Z_A = 0; and Z_A is multiplicative over components. So Z_A is computable in polynomial time from h Map_B(−,V). The components of A are bipartite and correspond to the blocks of N, and N is not block-rank-one, so by the theorem of [Bulatov and Grohe](https://doi.org/10.1016/j.tcs.2005.09.011) computing Z_A is #P-hard.
+
+Combined with Theorems 9 to 11:
+
+**Corollary 1 (hardness is exactly the complement of the face).** For every fibration V → B as in Section 7, with no assumption on fundamental groups: if V has no fibrewise Mal'cev operation, then h Map_B(−,V) is #P-hard on probes of dimension at most D + 1. In the absolute case: if some component of Y is not an H-space, weighted counting of maps into Y is #P-hard.
+
+The bound D + 1 comes from the witness X_V of dimension D with marks of dimension D. This also settles the point left open in Section 7: hardness does not have to be transported from the covering C to B.
+
+**Corollary 2 (complete dichotomy for 1-types).** Let 𝒢 be a finite groupoid. Weighted counting of maps into B𝒢 is in FP if every vertex group is abelian and #P-hard otherwise. For a finite group G: computing |Hom(π₁X, G)| for finite 2-complexes X is in FP if G is abelian and #P-hard if not.
+
+Proof. Hardness is Corollary 1 together with Theorem 9 (BG is an H-space only for abelian G); the witness has D = 2, and probes can be cut down to their 2-skeleta without changing π₁. For abelian G, |Hom(π₁X,G)| = |Hom(H₁(X),G)| is computed from a Smith normal form.
+
+**Corollary 3 (complete dichotomy for connected 2-types).** Let Y be connected with π₁ = A, π₂ = M finite and no higher homotopy. Weighted counting into Y is in FP if Y is an H-space and #P-hard otherwise.
+
+Proof. Hardness is Corollary 1. If Y is an H-space, A is abelian and acts trivially on M, and the k-invariant k ∈ H³(K(A,1);M) is primitive, so α ↦ k_*(α) is a homomorphism H¹(X;A) → H³(X;M). The stage K(M,2) → Y → K(A,1) is principal, so for connected X
+
+  h Map(X,Y) = #{α : k_*α = 0} · |H²(X;M)| · |M| / (|A| · |H¹(X;M)|).
+
+The number of zeros is |H¹(X;A)| divided by the order of the subgroup generated by the values of k_* on a generating set of H¹(X;A). Each value is the pullback of a fixed cocycle along a simplicial classifying map, and all the orders are computed by Smith normal forms.
+
+**What remains for a full dichotomy.** Only the algorithmic half in higher stages: for a connected H-space Y with nontrivial fundamental group and homotopy in three or more degrees, that h Map(−,Y) is in FP. For H-spaces all components of Map(X,Y) are equivalent and every k-invariant induces a homomorphism of loops [X,P_{n−1}Y] → H^{n+1}(X;π_n), so the count is a product of orders of kernels and images of such homomorphisms; what is missing is a polynomial-time generating set for the loops [X,P_nY], which in the simply connected case is supplied by the compact representations used in the cited classification. This is expected to go through and is not proved here.
+
+## 9. What is and is not established
 
 - Established (written): Proposition 1; Theorem 5 (the universal inequalities and their equality case); Theorem 7; Theorem 8; Theorem 9 (for connected finite homotopy types the face is exactly the H-spaces, detected by one probe) and its corollaries; Theorem 10 (over a base, the face is exactly the fibrations with a fibrewise Mal'cev operation, detected by one probe); Theorem 11 (the same with disconnected fibres; in the absolute case the face is the spaces all of whose components are H-spaces).
 - Established given the cited dichotomy: Theorem 6, the tractable region of an unweighted relational class is the face D_X = 0.
 - Established given the cited counting cutoff: the FP region of homotopy lift counting over a base is the face, in the generality of that theorem (simply connected base, total space and fibre).
-- Not established: for disconnected fibres, that hardness over the covering C passes down to B; a dichotomy for targets with nontrivial fundamental group; the converse of primality over a base without a section; for relational structures, a bound on how many probes X are needed for a given target; any complexity meaning of the size of D_X.
+- Established given the Bulatov–Grohe dichotomy: Theorem 12, every problem off the face is #P-hard, for all fibrations with π-finite truncated fibres and no hypothesis on fundamental groups; the complete dichotomies for finite groupoids and for connected 2-types.
+- Not established: tractability on the face for H-spaces with nontrivial fundamental group and homotopy in three or more degrees; the converse of primality over a base without a section; for relational structures, a bound on how many probes X are needed for a given target; any complexity meaning of the size of D_X.
 - Not new: the dichotomies themselves, and the block-rank-one condition. The new content is that the condition is a family of three-term linear relations among the coordinates of the problem, satisfied as inequalities by every problem of the class, and the primality statement of Section 4.
