@@ -5,5 +5,6 @@ Problems that share their inputs, such as counting maps from a probe into a fixe
 **Status:** written proofs, not independently audited. No Lean formalization. The independence and separation theorems are classical arguments in a general form; the homotopy instances and the free-loop change of domain are the new content.
 
 - [Proof.md](Proof.md)
+- [TractableRegions.md](TractableRegions.md): where the tractable problems sit in the coordinates. Every problem of a relational class satisfies a family of three-term linear inequalities among its homomorphism counts, one for each doubly marked probe, and by the dichotomy of Dyer and Richerby the tractable problems are exactly those on the face where all of them are equalities. A product is easy only if the factors are easy or one factor receives no hardness witness of the other. The inequalities also hold for finite homotopy types, where infinite loop targets lie on the face; the converse there is open. Written proofs, not independently audited; the dichotomies are cited, not reproved.
 
 Credit: homomorphism vectors and their independence are due to László Lovász; the component interpolation for graph targets is due to Dyer and Greenhill; exponent cancellation for graphs is studied by Richard Hammack.
