@@ -2691,6 +2691,11 @@ Pending formalizations:
 <!-- immersion-cutoff-extensions:end -->
 
 
+<!-- complexity-phase-diagrams:start -->
+- [Complexity phase diagrams](ComplexityPhaseDiagrams/README.md). Multi-parameter families of problems viewed as phase diagrams: the universal laws (convex phases, Lipschitz boundaries that never end, no Gibbs rule), a finite-certificate theorem for well-quasi-ordered parameters, a single-formula criterion via finitely presented symmetries, algebraic versus analytic diagrams for exact and approximate counting, distances between problems, and an atlas of 14 diagrams. Informal, for review.
+<!-- complexity-phase-diagrams:end -->
+
+
 <!-- extension-lifting-examples:start -->
 - [Three examples for the Extension and Lifting Project](ExtensionLiftingExamples/README.md). Informal proofs of a dimension-six smooth lifting cutoff, a dimension-eight NP-complete sign-twisted problem, and fixed relative smooth embedding hardness.
 <!-- extension-lifting-examples:end -->
