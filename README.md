@@ -3623,3 +3623,8 @@ The algorithmic and geometric proofs are written in the Lean source comments. Le
 <!-- phase-diagrams-of-tensor-problems:start -->
 - [Phase diagrams of tensor and isomorphism problems](PhaseDiagramsOfTensorProblems/README.md). Complexity phase diagrams applied to tensor isomorphism, group isomorphism, tensor rank and orbit problems. Seven natural families share one universal band of intermediate degrees (conditional). The degree of 3-TI depends only on the smallest leg. Orbit problems split into linear, forms and bilinear phases. The asymptotic spectrum is blind to Galois twists. Classical groups leave three open corners (SL, Ω, SU). Top results independently audited; corrections applied.
 <!-- phase-diagrams-of-tensor-problems:end -->
+
+
+<!-- lens-literature-closures:start -->
+- [Open problems from the literature, attacked with complexity lenses](LensLiteratureClosures/README.md). The extension dichotomy, complexity lenses, counting cutoffs, the face description and phase diagrams, aimed at problems posed by other authors. Results: a counterexample to Rowell's Conjecture 3.2(b), assuming FP ≠ #P (link groups into D8 or Q8 are #P-hard); a dichotomy for counting surjections onto finite groups; partial answers to questions of Vokřínek, Chen–Larose, Bodirsky–Weiß and Kuperberg–Samperton; problems found already solved elsewhere are listed. Written proofs, not independently audited.
+<!-- lens-literature-closures:end -->
