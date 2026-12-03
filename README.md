@@ -3618,3 +3618,8 @@ The algorithmic and geometric proofs are written in the Lean source comments. Le
 <!-- problem-classes-common-domain:start -->
 - [Problem classes over a common domain](ProblemClassesOverACommonDomain/Proof.md). Problems sharing their inputs are characters of the probe monoid, told apart by their values. Mixtures decompose for an exact observer, comparison is target isomorphism, and restricting the domain is an adjoint change of variable. Counting homotopy classes of maps is equivalent to weighted counting into the free loop components. Written proofs, not independently audited; the general theorems are classical arguments. [Tractable regions](ProblemClassesOverACommonDomain/TractableRegions.md): the tractable problems of a relational class are the points on one face of a cone of linear inequalities among homomorphism counts (given the Dyer–Richerby dichotomy), and hardness is prime for products.
 <!-- problem-classes-common-domain:end -->
+
+
+<!-- phase-diagrams-of-tensor-problems:start -->
+- [Phase diagrams of tensor and isomorphism problems](PhaseDiagramsOfTensorProblems/README.md). Complexity phase diagrams applied to tensor isomorphism, group isomorphism, tensor rank and orbit problems. Seven natural families share one universal band of intermediate degrees (conditional). The degree of 3-TI depends only on the smallest leg. Orbit problems split into linear, forms and bilinear phases. The asymptotic spectrum is blind to Galois twists. Classical groups leave three open corners (SL, Ω, SU). Written proofs, not independently audited.
+<!-- phase-diagrams-of-tensor-problems:end -->
