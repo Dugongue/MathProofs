@@ -3444,3 +3444,8 @@ If the selected prime set varies while $H$ stays fixed, the least prime $p<g$ on
 <!-- lifting-approximation-cutoff:start -->
 - [Approximation thresholds for relative homotopy lift counts](LiftingApproximationCutoff/LiftingApproximationCutoff.lean). The written proofs give an approximation-preserving constraint equivalence, sharp classifications for cup-polynomial maps and the first Whitehead dimension, and Ising examples with three approximation behaviours. Lean verifies the Boolean gate score.
 <!-- lifting-approximation-cutoff:end -->
+
+
+<!-- manin-observation-spectrum:start -->
+- [Exact distinguishing dimensions for marked extensions](ManinObservationSpectrum/ManinObservationSpectrum.lean). A single finite simply connected target realizes any finite set of first distinguishing dimensions above a shared NP threshold, with selectable undecidability thresholds. The written proofs also give independent extension tests on one marked sphere and first distinguishing dimensions for finite relative homotopy counts. Lean verifies the abstract first-distinction and truncation lemmas.
+<!-- manin-observation-spectrum:end -->
