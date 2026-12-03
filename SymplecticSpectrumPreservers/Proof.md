@@ -1,4 +1,4 @@
-# A finite-probe symplectic-preserver theorem: a CEOC 2.0 application
+# A finite-probe symplectic-preserver theorem
 
 **Research date:** November 11, 2026
 
@@ -125,7 +125,7 @@ Next, the \(i\)-th synchronization probe gives
 
 Since both signs are \(\pm1\), this forces \(\epsilon_i=\epsilon_1\) for every \(i\). Hence \(K=\epsilon_1 J\), finishing the proof. The case \(n=1\) has no synchronization probes and is included. The scaled case substitutes \(c\epsilon_i\) throughout. QED.
 
-## 5. CEOC 2.0: exact character loss and synchronized repairs
+## 5. Exact character loss and synchronized repairs
 
 The preceding proof is more than an application of a generic spectrum identity. It explicitly instantiates the *synchronized-character* idea of Character-Exact Orbit Calculus 2.0.
 
@@ -149,7 +149,7 @@ The common kernel is exactly
 
 \[\bigcap_{i=2}^n\ker\chi_i=K_{\mathrm{global}}.\]
 
-Thus the "parallel character checks" are applied to the **same matrix \(S\)**, their kernels intersect, and their joint erasure is precisely the allowed global sign. In CEOC terms, this is a *realized* (not hypothetical) synchronization protocol. We do **not** claim it supplies a new ordinary-tensor-isomorphism reduction.
+Thus the "parallel character checks" are applied to the **same matrix \(S\)**, their kernels intersect, and their joint erasure is precisely the allowed global sign. This is a *realized* (not hypothetical) synchronization protocol. We do **not** claim it supplies a new ordinary-tensor-isomorphism reduction.
 
 **Sharp obstruction:** For \(n\ge2\), take \(S=\operatorname{diag}(I_n,D)\) with \(D=\operatorname{diag}(\epsilon_i)\) of mixed signs. Every entry probe passes, yet the synchronization probe connecting oppositely signed blocks fails. Independent two-plane tests therefore genuinely lose up to \(2^{n-1}\) sign classes.
 
@@ -163,13 +163,13 @@ The corresponding symplectic-eigenvalue scale factor is \(c=|\mu|\). Thus the ex
 
 \[\boxed{(\mu,\det S,c)=(\mu,\mu^n,|\mu|).}\]
 
-In particular, when \(n\) is even, the determinant does not distinguish symplectic from antisymplectic transformations. CEOC-style character bookkeeping shows exactly why a determinant-only test is insufficient, and the synchronization probes provide the missing information.
+In particular, when \(n\) is even, the determinant does not distinguish symplectic from antisymplectic transformations. Character bookkeeping shows exactly why a determinant-only test is insufficient, and the synchronization probes provide the missing information.
 
 ## 7. Verification and scope
 
 An accompanying exact-arithmetic Python/SymPy checker constructs the finite probe family, evaluates the quadratic trace statistic, exhaustively checks all local sign patterns for small \(n\), and tests a nonorthogonal symplectic shear. These computations are not used as proof of the general theorem.
 
-**What is proved:** The full linear-algebraic converse as explicitly posed in Problem 4.8, a stronger single-scalar characterization, a finite \(4n^2-1\)-probe certificate, and a precise connection to CEOC synchronized characters.
+**What is proved:** The full linear-algebraic converse as explicitly posed in Problem 4.8, a stronger single-scalar characterization, a finite \(4n^2-1\)-probe certificate, and a precise connection to synchronized character checks.
 
 **What is not proved:** Full nonlinear statistical identifiability, the remaining Problems 4.9–4.11 in all of their formulations, peer-reviewed priority, or any new TI-versus-TI_SL reduction.
 
@@ -179,4 +179,3 @@ An accompanying exact-arithmetic Python/SymPy checker constructs the finite prob
 
 - Ivo D. Dinov, *Kime-Representation Formulations of Three Open Problems in the Foundations of Classical Mechanics: Uncertainty, Invariant Entropy, and Directional Degrees of Freedom*, arXiv:2607.07851v1 (2026), Problem 4.8. https://arxiv.org/html/2607.07851v1
 - Williamson's theorem and the characterization of symplectic eigenvalues via eigenvalues of \(J\Sigma\). See the cited preprint, Proposition 4.7 and the references therein.
-- CEOC v2 internal research note (November 11, 2026), `CEOC_v2_Correspondence_and_Synchronization_2026-11-11.md` (the synchronization-defect and common-kernel calculus).

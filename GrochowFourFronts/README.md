@@ -1,6 +1,6 @@
 # Twelve follow-up theorems on symmetry and equivalence
 
-The useful part of Google's assessment is its choice of interfaces: small quotient data, Polynomial Calculus certificates, cycle indices, and the exceptional locus of tensor stabilizers. The four independent lines below turn those ideas into twelve scoped theorems. The strongest new statements allow growing mixing groups on scalar quiver data and give a sharp asymptotic for exceptions among random tensors with full flattenings.
+The starting point is a choice of interfaces: small quotient data, Polynomial Calculus certificates, cycle indices, and the exceptional locus of tensor stabilizers. The four independent lines below turn those ideas into twelve scoped theorems. The strongest new statements allow growing mixing groups on scalar quiver data and give a sharp asymptotic for exceptions among random tensors with full flattenings.
 
 ## Assessment of the five starting results
 

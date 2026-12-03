@@ -1,6 +1,6 @@
-# Crossovers from the MathProofs top ten
+# Crossovers from earlier results in this repository
 
-The new results make three of the highest-ranked methods more precise. Integer arithmetic survives with unsigned unit triangle measurements outside a fixed frame. Prescribed-time identifiability remains undecidable for uniformly locally identifiable Hamiltonian systems. Tensor-network equations and exact representability can be studied locally on graph components and on pairs of sites.
+The new results make three earlier methods in this repository more precise. Integer arithmetic survives with unsigned unit triangle measurements outside a fixed frame. Prescribed-time identifiability remains undecidable for uniformly locally identifiable Hamiltonian systems. Tensor-network equations and exact representability can be studied locally on graph components and on pairs of sites.
 
 ## Lead results
 

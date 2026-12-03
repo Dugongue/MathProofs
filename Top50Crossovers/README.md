@@ -1,4 +1,4 @@
-# Top 50 crossovers
+# Crossovers among earlier results
 
 These manuscripts develop connections among character schemes, arithmetic, tensor complexity, topology, and analysis. The proofs are informal. Publication priority remains provisional.
 

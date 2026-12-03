@@ -62,4 +62,4 @@ In particular the set of attainable transporter determinant triples is unchanged
 
 A separate argument gives an exact signed comparison algorithm for two slice determinant pencils whose factor lines have bounded Frobenius orbit count. See [the second proof](FrobeniusPencils.md).
 
-The proof is by hand. The geometric construction, shear argument, and determinant equations were checked independently during the four-worker search. No computational experiments or Lean runs were used.
+The proof is by hand. The geometric construction, shear argument, and determinant equations were checked independently. No computational experiments or Lean runs were used.

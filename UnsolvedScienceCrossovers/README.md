@@ -1,6 +1,6 @@
 # Unsolved Science crossovers
 
-Four research lanes combined concrete records from the December 1 snapshot of Unsolved Science with methods from the MathProofs portfolio. Each row states a proved outcome. The proofs are written arguments. The replay scripts independently check finite algebra, integer matrices, or code witnesses where indicated. [Pinned Unsolved Science repository](https://github.com/Okidoki9903/unsolved-science/tree/3924a870f2e90afc335a10e943d37cfaca94fcdc)
+This note combines concrete records from the December 1 snapshot of Unsolved Science with methods from this repository. Each row states a proved outcome. The proofs are written arguments. The replay scripts independently check finite algebra, integer matrices, or code witnesses where indicated. [Pinned Unsolved Science repository](https://github.com/Okidoki9903/unsolved-science/tree/3924a870f2e90afc335a10e943d37cfaca94fcdc)
 
 | Result | Scope and verification |
 | --- | --- |

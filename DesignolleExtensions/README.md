@@ -36,7 +36,7 @@ Research package responding to open directions in [Designolle and Farkas, *k-fol
 
 ## Scope and verification
 
-The new full theorems are written mathematical proofs reviewed within this research run. They await external review and end-to-end Lean formalization. The earlier four-setting bound and rigidity are Lean-verified. The prior sharp triple certificate has exact machine replay and is outside the count of new results. A separate arithmetic check reproduces 960 exact dyadic weighted-resolvent identities and 504 exact rational calibration identities. These are regression checks. [Reproduce](check_primal_identities.py)
+The new full theorems are written mathematical proofs. They await external review and end-to-end Lean formalization. The earlier four-setting bound and rigidity are Lean-verified. The prior sharp triple certificate has exact machine replay and is outside the count of new results. A separate arithmetic check reproduces 960 exact dyadic weighted-resolvent identities and 504 exact rational calibration identities. These are regression checks. [Reproduce](check_primal_identities.py)
 
 The arbitrary-rank selected-sum question for unrestricted $k\ge5$, the general hierarchy convergence of Conjecture 10, and existence of a genuinely nonbinary full $k$-UM for $k\ge4$ remain open here.
 

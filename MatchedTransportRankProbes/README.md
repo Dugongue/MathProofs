@@ -1,6 +1,6 @@
 # Matched rank probes for determinant-constrained tensor transport
 
-**Step 4 theorem.** Over any fixed finite field, there is a deterministic polynomial-time construction on a raw pair of three-tensors that replaces the list of source-coordinate indecomposable rank tests by one composition pairing. It has the following properties.
+**Theorem.** Over any fixed finite field, there is a deterministic polynomial-time construction on a raw pair of three-tensors that replaces the list of source-coordinate indecomposable rank tests by one composition pairing. It has the following properties.
 
 1. Every failed neutral elementary relabeling causes a strict rank drop from the diagonal value of the source pairing.
 2. Both inputs have a fixed diagonal probe, including its kernel, image and cokernel, computable separately from their coefficients. Every ordinary transporter of the given pair induces an isomorphism of these probes. The map is specified by that very transporter, commutes with composition, and needs no choice of a summand correspondence.

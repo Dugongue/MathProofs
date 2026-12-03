@@ -1,6 +1,6 @@
 # November 30 top-ten proof audit
 
-The ranking stays in the same order. The four-worker audit supplied missing proof steps in the arithmetic compiler, the fixed-three-manifold construction, the maximal-eigenspace parent, and the immersion cutoff. It independently checked 37 new Lean declarations with standard axioms.
+This audit supplied missing proof steps in the arithmetic compiler, the fixed-three-manifold construction, the maximal-eigenspace parent, and the immersion cutoff. It independently checked 37 new Lean declarations with standard axioms.
 
 ## Ranked review
 

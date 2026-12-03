@@ -1,6 +1,6 @@
 # Constrained lifting, smooth immersibility, and the antipodal index
 
-These are informal mathematical proofs. The topological arguments have been independently checked within the research team.
+These are informal mathematical proofs. The topological arguments have been checked independently but have not had external review.
 
 - [Smooth immersibility](SmoothImmersion.md). For each of the fixed pairs \((m,n)=(7,9),(6,8)\), deciding whether a closed simply connected spin smooth \(m\)-manifold with torsion-free integral cohomology immerses in \(\mathbb R^n\) is computably enumerable complete. These cases give the sharp domain-dimension cutoff \(m=6\) in this class by taking products with spheres for \(m\ge8\). The input is a rational piecewise-polynomial \(C^1\) triangulation as in Manin–Weinberger.
 - [Antipodal index](AntipodalIndex.md). On finite free \(\mathbb Z/2\)-complexes of dimension at most \(4\), existence of an equivariant map to the antipodal \(S^2\) is computably many-one equivalent to \(\mathrm{H10}(\mathbb Q)\). The lower reduction has simply connected sources. Dimension at most \(3\) is decidable. The equivalence uses classical arithmetic. Many-one completeness in dimension \(4\) follows by invoking Bhargava and Burungale's November 2026 preprint on the Diophantine definition of \(\mathbb Z\) in \(\mathbb Q\). The lower reduction and exact dimension cutoff extend to every fixed positive even sphere dimension.

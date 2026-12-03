@@ -1,6 +1,6 @@
 # ECCC crossovers with the MathProof top 30
 
-Four research agents screened the 69 first releases in the ECCC archive from October 29 through November 28, 2026, and read the theorem statements and relevant proof sections for the selected crossovers. The comparison uses the [MathProof top 30](https://github.com/Dugongue/MathProofs/tree/main/PortfolioTop30) and its underlying [November snapshot](https://github.com/Dugongue/MathProofs/tree/97cab48ab2ca92c0ba830a5573041cde985fef27). The [report register](Reports.md) records all 69 first releases.
+We screened the 69 first releases in the ECCC archive from October 29 through November 28, 2026, and read the theorem statements and relevant proof sections for the selected crossovers. The comparison is with the results in this repository as of commit 97cab48ab2ca92c0ba830a5573041cde985fef27. The [report register](Reports.md) records all 69 first releases.
 
 The batch has ten written theorems. The two independent derivations of approximate rank-two completion count as one theorem. Each proof identifies its imported results and the new argument. Priority and portfolio placement are provisional. The ten roots have no Lean kernel or axiom audit. Claims that use recent preprints inherit the cited results as dependencies. The two runtime claims invoking Mazor–Pass are explicitly attributed to their counting theorem.
 

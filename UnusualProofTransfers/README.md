@@ -14,6 +14,6 @@ Four groups of written proofs take a different sort of witness from earlier work
 - [One-port identification of passive networks](PassiveSystems.md)
 - [Exact unlabelled hand–eye calibration](Robotics.md)
 
-The four manuscripts contain ten main theorem statements and refinements, with informal proofs. The queueing replay verifies exact rational examples. The modal and one-port lanes used numerical controls on simulated systems, and the robotics lane checked the sharp example and finite algebraic cases. [Core.lean](Core.lean) and its [audit receipt](LeanAudit.json) cover the integer population budget inequality only.
+The four manuscripts contain ten main theorem statements and refinements, with informal proofs. The queueing replay verifies exact rational examples. The modal and one-port analyses used numerical controls on simulated systems, and the robotics analysis checked the sharp example and finite algebraic cases. [Core.lean](Core.lean) and its [audit receipt](LeanAudit.json) cover the integer population budget inequality only.
 
 The measurement models deliberately specify which controls are available. The modal protocol uses coordinated rank-one loads and all poles, including decay rates in the damped case. The queueing and calibration algorithms assume exact inputs. The passive protocols require calibrated access to shunts. The results establish the stated mathematical guarantees. Experimental readiness and publication priority remain open.

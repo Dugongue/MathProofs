@@ -1,6 +1,6 @@
 # Sphere thresholds, tensor growth, and arithmetic witness transfer
 
-This package contains twelve hand-proof results from four research routes. The audit used the full tree inventory of the pinned repository, targeted GitHub proof and local Lean source reads, and read-only DAG queries. Novelty comparisons are to the inspected portfolio. [Pinned MathProofs snapshot](https://github.com/Dugongue/MathProofs/tree/a5bbaad81c50355d78cf34408ab97bb4e411aaa0) · [Top-30 benchmark](https://github.com/Dugongue/MathProofs/blob/a5bbaad81c50355d78cf34408ab97bb4e411aaa0/PortfolioTop30/README.md)
+This note contains twelve hand-proof results. Novelty comparisons are with the results in this repository as of commit a5bbaad81c50355d78cf34408ab97bb4e411aaa0.
 
 ## Sphere extension
 

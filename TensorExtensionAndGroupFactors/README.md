@@ -1,6 +1,6 @@
 # Tensor extension degrees and group factor algorithms
 
-This packet records the results of working on problems 5 through 8 of the Grochow research list.
+This note records results on problems 5 through 8 of the Grochow research list.
 
 ## 5. Tensor factors of modular group algebras
 
