@@ -3498,3 +3498,8 @@ If the selected prime set varies while $H$ stays fixed, the least prime $p<g$ on
 
 </details>
 <!-- grochow-probe-degrees:end -->
+
+
+<!-- homotopy-binding-laws:start -->
+- [Homotopy reconstruction and counting laws](HomotopyBindingLaws/HomotopyBinding.lean). The written proofs give a unique modular reduction of prime-to-p finite homotopy types, finite-dimensional reconstruction in marked slices, a gluing law with sharp quadratic precision for marked three-types, and exact decision and approximation cutoffs for multivariable cup-polynomial lifting. Lean verifies the interpolation and divisibility identities used in the counting arguments.
+<!-- homotopy-binding-laws:end -->
