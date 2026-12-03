@@ -3160,3 +3160,14 @@ The surface reductions preserve minimum section loss for arbitrary permutations 
 
 [Lean statements and full written proofs](UniqueGamesWhitehead/UniqueGamesWhitehead.lean)
 <!-- unique-games-whitehead:end -->
+
+
+<!-- top-simplex-deletion-classification:start -->
+### Classifying top-simplex deletion before extension
+
+Fix a finite $(k-1)$-connected target and allow deletion only of the interiors of eligible $d$-simplices through dimension $2k$. For a variable budget the problem is polynomial-time when $\pi_{d-1}$ vanishes and computably enumerable complete when the first Whitehead pairing has a nontorsion value at dimension $2k$. With a nonzero obstruction group, it is NP-complete below dimension $2k$ and at dimension $2k$ when the first Whitehead pairing is rationally zero.
+
+A prime quotient of any nonzero obstruction group yields an exact nearest-codeword reduction. Every fixed approximation factor is NP-hard on feasible instances with positive optimum. The written proofs also classify fixed budgets and give a polynomial-time test for the target invariants at fixed dimension. Lean verifies the exact prime-slack equivalence for every chosen subsystem.
+
+[Lean verification and mathematical proofs](TopSimplexDeletion/TopSimplexDeletion.lean)
+<!-- top-simplex-deletion-classification:end -->
