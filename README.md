@@ -201,19 +201,19 @@ INFORMAL PROOFS (not formalized yet)
 <!-- tensor-path-product-signs:end -->
 
 <!-- matching-evaluation-rank-loci:start -->
-- [Determinant signs with an unknown label map](MatchingEvaluationAndRankLoci/README.md) â€” a Pfaffian measurement for the product of three signs, with polynomial algorithms for norm forms, low-rank label loci and recovered field subpencils.
+- [Determinant signs with an unknown label map](MatchingEvaluationAndRankLoci/README.md) — a Pfaffian measurement for the product of three signs, with polynomial algorithms for norm forms, low-rank label loci and recovered field subpencils.
 <!-- matching-evaluation-rank-loci:end -->
 
 <!-- scalar-ordered-transport-reduction:start -->
-- [Reduction to scalar ordered endomorphisms](ScalarOrderedTransportReduction/README.md) â€” a polynomial triangular construction preserving all eight ternary transporter sign tests on concise pairs, with reduction of general inputs by support compression.
+- [Reduction to scalar ordered endomorphisms](ScalarOrderedTransportReduction/README.md) — a polynomial triangular construction preserving all eight ternary transporter sign tests on concise pairs, with reduction of general inputs by support compression.
 <!-- scalar-ordered-transport-reduction:end -->
 
 <!-- radical-transport-signs:start -->
-- [Determinant signs from the ordered radical](RadicalTransportSigns/README.md) â€” two computable vertex signs and an exact one-query ternary reduction on a recognizable class.
+- [Determinant signs from the ordered radical](RadicalTransportSigns/README.md) — two computable vertex signs and an exact one-query ternary reduction on a recognizable class.
 <!-- radical-transport-signs:end -->
 
 <!-- matched-transport-rank-probes:start -->
-- [Matched rank probes for determinant-constrained tensor transport](MatchedTransportRankProbes/README.md) â€” a polynomial-size covariant probe family with exact rank separation and a fixed target multiplicity algebra.
+- [Matched rank probes for determinant-constrained tensor transport](MatchedTransportRankProbes/README.md) — a polynomial-size covariant probe family with exact rank separation and a fixed target multiplicity algebra.
 <!-- matched-transport-rank-probes:end -->
 
 <!-- neutral-transport-compression:start -->
@@ -229,23 +229,23 @@ INFORMAL PROOFS (not formalized yet)
 <!-- frobenius-pencil-flags:end -->
 
 <!-- frobenius-transport-weights:start -->
-- [Frobenius weights of determinant-constrained transporters](FrobeniusTransportWeights/README.md) â€” a geometric cover, exact composition laws, single-extension descent, and an unbounded norm-versus-absolute orientation gap.
+- [Frobenius weights of determinant-constrained transporters](FrobeniusTransportWeights/README.md) — a geometric cover, exact composition laws, single-extension descent, and an unbounded norm-versus-absolute orientation gap.
 <!-- frobenius-transport-weights:end -->
 
 <!-- worst-case-special-linear-tensor-iso:start -->
-- [Worst-case special-linear tensor isomorphism over finite fields](WorstCaseSpecialLinearTensorIso/README.md) â€” exact reductions on Koszul and centroid families, prime-degree descent, and sharp Ã©tale extension-profile results.
+- [Worst-case special-linear tensor isomorphism over finite fields](WorstCaseSpecialLinearTensorIso/README.md) — exact reductions on Koszul and centroid families, prime-degree descent, and sharp Ã©tale extension-profile results.
 <!-- worst-case-special-linear-tensor-iso:end -->
 
 <!-- average-special-linear-tensor-iso:start -->
-- [Average-case special-linear tensor isomorphism](AverageSpecialLinearTensorIso/README.md) â€” a one-query square-tensor result over large fields, a fixed-field square-root algorithm, and polynomial-time recovery for logarithmic third dimension.
+- [Average-case special-linear tensor isomorphism](AverageSpecialLinearTensorIso/README.md) — a one-query square-tensor result over large fields, a fixed-field square-root algorithm, and polynomial-time recovery for logarithmic third dimension.
 <!-- average-special-linear-tensor-iso:end -->
 
 <!-- grochow-lattice-top-ten:start -->
-- [Four Grochow crossovers from lattice-proof methods](GrochowLatticeTopTen/README.md) â€” written proofs of almost-all symplectic tensor isomorphism, arithmetic tensor orbit tests, three-slice quiver orbit closures, and Polynomial Calculus bounds for matrix pencils.
+- [Four Grochow crossovers from lattice-proof methods](GrochowLatticeTopTen/README.md) — written proofs of almost-all symplectic tensor isomorphism, arithmetic tensor orbit tests, three-slice quiver orbit closures, and Polynomial Calculus bounds for matrix pencils.
 <!-- grochow-lattice-top-ten:end -->
 
 <!-- lattice-proof-transfers:start -->
-- [Lattice-proof transfers into the MathProof portfolio](LatticeProofTransfers/README.md) â€” written results on tensor stabilizers, quiver representation schemes, smooth integral extension and exact rank-two completion counting, with Lean checks of selected identities.
+- [Lattice-proof transfers into the MathProof portfolio](LatticeProofTransfers/README.md) — written results on tensor stabilizers, quiver representation schemes, smooth integral extension and exact rank-two completion counting, with Lean checks of selected identities.
 <!-- lattice-proof-transfers:end -->
 
 <!-- mo-314229-oblong-partial:start -->
@@ -305,7 +305,7 @@ INFORMAL PROOFS (not formalized yet)
 <!-- grochow-pure-crossovers:end -->
 
 <!-- grochow-restricted-lattice-transfers:start -->
-- [Eleven Grochow transfers from restricted lattice algorithms](GrochowRestrictedLatticeTransfers/README.md) â€” conditional proofs for norm-one frames, short shells, glue codes, cyclotomic module transporters and group reconstruction.
+- [Eleven Grochow transfers from restricted lattice algorithms](GrochowRestrictedLatticeTransfers/README.md) — conditional proofs for norm-one frames, short shells, glue codes, cyclotomic module transporters and group reconstruction.
 <!-- grochow-restricted-lattice-transfers:end -->
 
 <!-- grochow-lattice-fallout:start -->
@@ -695,7 +695,7 @@ The [Dedekind ERH dependency audit](AxiomERHConsequences/Literature.md) identifi
 <!-- rank-condenser-four:end -->
 
 <!-- exact-matrix-proof-degrees:start -->
-[Exact proof degree for matrix conjugacy](ExactMatrixProofDegrees/RESULTS.md) gives an instance-wise formula over every field for the conjugacy-degree part of Galesi, Grochow, Pitassi and Sheâ€™s Open Question 7.3. Companion results include sharp Rank Principle bounds, bounded-mode tensor IPS certificates, and shortest joint prime tests for abelian number fields using Dirichlet GRH. The general results have written proofs. Lean verifies two finite-sum lemmas for the prime tests.
+[Exact proof degree for matrix conjugacy](ExactMatrixProofDegrees/RESULTS.md) gives an instance-wise formula over every field for the conjugacy-degree part of Galesi, Grochow, Pitassi and She’s Open Question 7.3. Companion results include sharp Rank Principle bounds, bounded-mode tensor IPS certificates, and shortest joint prime tests for abelian number fields using Dirichlet GRH. The general results have written proofs. Lean verifies two finite-sum lemmas for the prime tests.
 <!-- exact-matrix-proof-degrees:end -->
 
 <!-- tisl-unusual-eight:start -->
