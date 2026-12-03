@@ -118,7 +118,7 @@ Torsion charges (N = O(1)) make rank-r interactions FPT. Positional or Z-valued 
 
 **Theorem 2 (PROVED, given CX Thm 1.3). Per_q mod (q+1)^K is ⊕W[1]-hard parameterized by K** (randomized fpt-reductions).
 - Proof: For integer A, Per_q = Σ_k (q+1)^k T_k with T_k = Σ_σ (−1)^{inv σ − k} C(inv σ, k) m_σ ∈ Z. At q = 1, perm(A) ≡ Σ_{k<K} 2^k T_k (mod 2^K). So (T_0, …, T_{K−1}) determines perm mod 2^K, with the same n and the same parameter. Apply CX Thm 1.3. ∎
-- This upgrades the original conjecture's q-dial from "XP, hardness unknown" to XP-tight. The analogous statement for Haf_q follows from the dial survey row 9. The #W[1] (exact counting) version is OPEN and is the lower-bound note's territory.
+- This upgrades the original conjecture's q-dial from "XP, hardness unknown" to XP-tight. The analogous statement for Haf_q follows from the dial survey row 9. The #W[1] (exact counting) version is now also proved, with K = k² + 1 ([PerqCountingHardness.md](PerqCountingHardness.md)).
 
 **Remaining tension (OPEN): rank-type defects with Z-valued charges.**
 - Case (H) with N ~ n also gives n^r. Examples: Barvinok's rank-r permanent (occupation numbers), and counting perfect matchings of a planar or bipartite graph with prescribed counts of r edge colours.

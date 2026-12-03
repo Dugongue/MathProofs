@@ -73,7 +73,7 @@ Slogan: **the (q+1)-adic dial specialises to the 2-adic dial at q = 1.** So dial
 - perm mod 2^{n^ε} #P-hard: **PROVED** (padding).
 - Per_q mod (q+1)^K ⊕W[1]-hard in K: **PROVED** (Thm A; new).
 - Per_q mod (q+1)^K #P/VNP-hard at K = n^ε: **PROVED** (Thm B).
-- Per_q mod (q+1)^K #W[1]-hard (integer outputs): **OPEN**. The local-symmetrization route is KILLED (Thm C).
+- Per_q mod (q+1)^K #W[1]-hard (integer outputs): **now PROVED, by footrule division, with K = k² + 1; see [PerqCountingHardness.md](PerqCountingHardness.md).** The local-symmetrization route is KILLED (Thm C).
 - A single reduction covering all three dials: **PARTIAL**.
   - C–X covers dials 2 and 3 through q = 1.
   - Immanants need Curticapean's separate #Match reduction.
@@ -81,7 +81,7 @@ Slogan: **the (q+1)-adic dial specialises to the 2-adic dial at q = 1.** So dial
 - Common template: an edge or cell gadget whose active state costs O(1) defect units (a tetromino, a factor 2, a factor t). **PLAUSIBLE** as the shared mechanism. It is not yet a theorem.
 
 ## 4. Next thread
-- Make Per_q integer-#W[1]-hard by running C–X Thm 1.2, the #W[1]-hardness of the permanent on k-apex graphs, inside the (q+1)-adic ring.
+- (Done another way, by footrule division: see PerqCountingHardness.md. The apex plan below is kept for the K = O(k) question.) Make Per_q integer-#W[1]-hard by running C–X Thm 1.2, the #W[1]-hardness of the permanent on k-apex graphs, inside the (q+1)-adic ring.
 - The two places that need checking:
   - Do their planar matchgates keep q-inversion weights local?
   - Can the apex rows and columns be placed so that inversions involving them are controlled to O(k)?
