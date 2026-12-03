@@ -3554,3 +3554,12 @@ For ordered tensors over a fixed finite field, translating incomplete isomorphis
 <!-- lens-uniform-tensor-covers:start -->
 - [Uniform covers for special-linear tensor isomorphism](LensUniformTensorCovers/Proof.md). Finite separating subfamilies, an exact determinant cutoff for products of finite fields, and a polynomial comparison for mixtures with small residual blocks.
 <!-- lens-uniform-tensor-covers:end -->
+
+
+<!-- lens-effective-closure:start -->
+### Effective closure in the Complexity Lens
+
+Four polynomial-time criteria replace infinite test families by computable finite data. [Framed tensor observations](LensEffectiveClosure/LensEffectiveObservers20261203.lean) recover the two unknown changes of basis by linear span. [Unmarked centroid blocks](LensEffectiveClosure/LensCentroidDecomposition20261203.lean) give exact classification and recovery with a cyclic mode over a truncated-polynomial centroid, with bounded comparison for the remaining small blocks. [Intrinsic tensor lines](LensEffectiveClosure/LensScalarCover20261203.lean) give Smith-form tests, descent along coprime extension degrees, and an explicit family with extension period two. [Weighted gluing](LensEffectiveClosure/LensWeightedGluing20261203.lean) recovers all boundary signature classes, and hence connection-matrix rank for gluing-closed families, from a polynomial-time computation.
+
+The algorithmic and geometric proofs are written in the Lean source comments. Lean checks the finite word cutoff, selected-state closure, orthogonal cross terms, the multiplicative Bézout step, and the additive rule criterion.
+<!-- lens-effective-closure:end -->
