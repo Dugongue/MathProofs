@@ -3416,3 +3416,8 @@ The notes state the scope of each proof and distinguish written arguments from t
 <!-- fixed-map-threshold:start -->
 - [The first undecidable dimension of relative lifting through a fixed map](FixedMapThreshold/FixedMapThreshold.lean). For finite simply connected total space and base with simply connected homotopy fibre, the first rational Moore-Postnikov stage without a fibrewise Mal'cev operation determines the exact undecidability threshold. The file includes the written classification and a Lean proof of the cancellation calculation.
 <!-- fixed-map-threshold:end -->
+
+
+<!-- lifting-complexity-cutoff:start -->
+- [The complexity classification of relative lifting through a fixed map](LiftingComplexityCutoff/LiftingComplexityCutoff.lean). The integral and rational fibrewise Mal'cev conditions give the polynomial-time, NP-complete and halting-complete ranges for fixed maps of finite simply connected complexes with simply connected homotopy fibre. The file includes the written proofs, a separate finite-stage constraint satisfaction argument and two Lean lemmas for the cyclic operation.
+<!-- lifting-complexity-cutoff:end -->
