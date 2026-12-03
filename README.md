@@ -3176,3 +3176,16 @@ A prime quotient of any nonzero obstruction group yields an exact nearest-codewo
 <!-- quadratic-cone-recognition:start -->
 - [Quadratic cone rigidity](QuadraticConeRecognition/QuadraticConeRecognition.lean). In a hyperbolic splitting, a quadratic expression vanishing on the singular cone is proportional to the original expression if the residual singular cone spans the residual space, or if the residual form is anisotropic and the field has at least three nonzero elements.
 <!-- quadratic-cone-recognition:end -->
+
+
+<!-- lens-obstruction-meta-theorems:start -->
+### Lens theorems for obstruction spectra, exact constraints, and geometry
+
+In dimension $2k$, every boundary-obstruction spectrum is empty or affine exactly when the integral first Whitehead pairing vanishes. Every nonzero pairing admits an exact weighted realization of arbitrary finite constraint systems, through an adjoint ring and one primitive central idempotent. Finite-image pairings also give a parsimonious finite-quotient realization of partition polynomials, including the permanent.
+
+For primary top obstructions, two incident top cells per editable facet allow a polynomial-time graph algorithm. Three suffice for exact nearest-codeword hardness, including nowhere-zero sections of pullbacks of one tangent bundle in every fixed even dimension. The proofs also cover manifold localization and permutation covers, two-dimensional group equations, spatial localization of perturbed zeros, free equivariant maps, and relative homotopies.
+
+Lean checks the Boolean extraction and final relation test. The geometry and complexity proofs appear in the same file.
+
+[Mathematical proofs and Lean certificate](LensMetaTheorems/LensObstructionAlgebra.lean)
+<!-- lens-obstruction-meta-theorems:end -->
