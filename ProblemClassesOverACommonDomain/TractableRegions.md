@@ -243,6 +243,8 @@ The bound D + 1 comes from the witness X_V of dimension D with marks of dimensio
 
 **Corollary 2 (complete dichotomy for 1-types).** Let 𝒢 be a finite groupoid. Weighted counting of maps into B𝒢 is in FP if every vertex group is abelian and #P-hard otherwise. For a finite group G: computing |Hom(π₁X, G)| for finite 2-complexes X is in FP if G is abelian and #P-hard if not.
 
+The statement for a finite group is not new: it is the theorem of [Samperton and Weiß](https://arxiv.org/abs/2602.02885), who also relate it to obstruction theory. It is recovered here as the 1-type case of the general statement; the extension to groupoids is immediate.
+
 Proof. Hardness is Corollary 1 together with Theorem 9 (BG is an H-space only for abelian G); the witness has D = 2, and probes can be cut down to their 2-skeleta without changing π₁. For abelian G, |Hom(π₁X,G)| = |Hom(H₁(X),G)| is computed from a Smith normal form.
 
 **Corollary 3 (complete dichotomy for connected 2-types).** Let Y be connected with π₁ = A, π₂ = M finite and no higher homotopy. Weighted counting into Y is in FP if Y is an H-space and #P-hard otherwise.
