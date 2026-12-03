@@ -3439,3 +3439,8 @@ If the selected prime set varies while $H$ stays fixed, the least prime $p<g$ on
 
 [Lean proof of the odd closed-walk spectrum](OddWalkSpectrum/OddWalkSpectrum.lean). The complexity classifications and distinguishing-size formula have written proofs. Lean verifies the odd-length tail lemma for arbitrary symmetric relations. General complexity universality for infinite templates and prime-cycle divisibility have prior constructions in [Bodirsky and Grohe](https://www.lix.polytechnique.fr/page/index.php?path=publications%2Fnodich.pdf&username=bodirsky) and [the homomorphism order of directed cycles](https://iti.mff.cuni.cz/series/2017/664.pdf).
 <!-- odd-closed-walk-spectrum:end -->
+
+
+<!-- lifting-approximation-cutoff:start -->
+- [Approximation thresholds for relative homotopy lift counts](LiftingApproximationCutoff/LiftingApproximationCutoff.lean). The written proofs give an approximation-preserving constraint equivalence, sharp classifications for cup-polynomial maps and the first Whitehead dimension, and Ising examples with three approximation behaviours. Lean verifies the Boolean gate score.
+<!-- lifting-approximation-cutoff:end -->
