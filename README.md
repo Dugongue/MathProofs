@@ -3406,3 +3406,8 @@ These results have written mathematical proofs only. No formal verification or c
 
 The notes state the scope of each proof and distinguish written arguments from the audited Lean components.
 <!-- github-lean-proof-crossovers:end -->
+
+
+<!-- cup-polynomial-lifting:start -->
+- [Sharp dimension cutoff for relative lifting with a cup-polynomial invariant](CupPolynomialLifting/CupPolynomialLifting.lean). For a single even integral first-stage generator, torsion nonlinear coefficients give decidability in all dimensions of the two-stage target. An infinite-order nonlinear coefficient gives computable-enumerability completeness at the obstruction degree, even with a fixed marking. The file contains the written topological proof and a Lean proof of the finite residue test.
+<!-- cup-polynomial-lifting:end -->
