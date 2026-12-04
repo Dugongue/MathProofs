@@ -3672,3 +3672,8 @@ The algorithmic and geometric proofs are written in the Lean source comments. Le
 <!-- hypoworlds-revival:start -->
 - [HypoWorlds revival](HypoWorldsRevival/README.md). A source-checked atlas of conditional complexity consequences, historical theorem attributions, and separate total-language, promise, and sampling worlds.
 <!-- hypoworlds-revival:end -->
+
+
+<!-- tensor-determinant-powers:start -->
+- [Synchronized scalar determinant corrections](TensorDeterminantPowers/DeterminantPowers.lean). The Lean theorem characterizes when individual power equations in a commutative group admit simultaneous solutions whose product is one, and proves the Bézout correction.
+<!-- tensor-determinant-powers:end -->
