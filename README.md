@@ -3628,3 +3628,8 @@ The algorithmic and geometric proofs are written in the Lean source comments. Le
 <!-- lens-literature-closures:start -->
 - [Open problems from the literature, attacked with complexity lenses](LensLiteratureClosures/README.md). The extension dichotomy, complexity lenses, counting cutoffs, the face description and phase diagrams, aimed at problems posed by other authors. Results: a counterexample to Rowell's Conjecture 3.2(b), assuming FP ≠ #P (link groups into D8 or Q8 are #P-hard); a dichotomy for counting surjections onto finite groups; partial answers to questions of Vokřínek, Chen–Larose, Bodirsky–Weiß and Kuperberg–Samperton; problems found already solved elsewhere are listed. Written proofs, not independently audited.
 <!-- lens-literature-closures:end -->
+
+
+<!-- top-thirty-extensions:start -->
+- [Extensions of four Top-30 results](TopThirtyExtensions/README.md). A Noetherian-chain frame lemma and a self-contained proof of Manin's Conjecture 7.2, with a correction to the application of Manin's Theorem 8.1 (right sides must lie in the image lattice). The complex Hanner (Steinhaus) inequality for 0 < p < 1, its exact equality cases, rotation-invariant variables, and minimality of Steinhaus sequences. Nondeterministic canonical forms: Ker(FP) ⊆ CF(NPSVt) iff NP = coNP, relative to every oracle (balance threshold: sketch). A selected-sum bound for tuples whose proper subtuples are unbiased (unconditional trace inequality: open). Written proofs, not independently audited.
+<!-- top-thirty-extensions:end -->
