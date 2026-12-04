@@ -4,6 +4,11 @@
 
 **Relation to this repository.** The same trichotomy, for every (k−1)-connected target and source dimension 2k, is already proved in [ManinExtensionComplexity/FirstUnstableTrichotomy.md](../ManinExtensionComplexity/FirstUnstableTrichotomy.md), by a different route (James construction for P, Boolean equations in the adjoint ring for NP-hardness, a finite congruence theorem for NP membership). The case k = 2 below is a second, independent proof. What it adds: an explicit cochain formula for the first k-invariant with torsion in π₂ (§3), a direct certificate argument for NP membership, a CSP/Siggers proof of hardness for general Y, an elementary MQ(F₂) reduction for π₂ = Z, and the explicit family S² ∪_{mη} e⁴.
 
+**Duplicates (not new).** Three general statements obtained alongside this file are earlier repository results and are not claimed here:
+- **C_k** (the same trichotomy in source dimension 2k) and its S^k corollaries (odd k ∉ {1,3,7} NP-complete; S³, S⁷ in P): [ManinExtensionComplexity/FirstUnstableTrichotomy.md](../ManinExtensionComplexity/FirstUnstableTrichotomy.md) is the original, for all k; for S³ and S⁷ in every dimension see also [ManinExtensionReach/ExceptionalSpheresAllDimensions.md](../ManinExtensionReach/ExceptionalSpheresAllDimensions.md).
+- **NP-M** (a target that is a rational H-space through degree d gives extension in NP at dimension d + 1): [ManinExtensionProgram/FiniteCongruenceModel.md](../ManinExtensionProgram/FiniteCongruenceModel.md) and [ManinExtensionProgram/README.md §1](../ManinExtensionProgram/README.md).
+- **Gap corollary** (each fixed-target, fixed-dimension slice is either in NP or c.e.-complete): the same two files.
+
 ## Statement
 
 Let Y be a fixed simply connected finite simplicial complex. Put G = π₂Y and π = π₃Y, Q(x) = x∘η (a quadratic map G → π), and β(x,y) = [x,y] (the Whitehead product, symmetric bilinear in degrees (2,2)). Define
@@ -113,7 +118,7 @@ If β ≡ 0, the cross term vanishes and o(z₀ + δ) = o(z₀) + Θ(δ), with �
 - Krčál, PhD thesis (Charles University, 2013), Theorem 2.1.2: NP-hardness of deciding nontrivial X → Y with X and Y both input, via infinite-order Whitehead products; polynomial time for dim X ≤ 2d + 1. It has no fixed-target result, no finite-order products, no NP membership and no P result at dimension 2d + 2.
 - Čadek–Krčál–Vokřínek (arXiv:1307.6444) and Vokřínek (arXiv:1401.3758) give decidability results only.
 - Credit: Krčál and CKMVW for the Whitehead-product encoding of quadratic systems and the polynomial constructions; Whitehead and Pontryagin for k₃ and 𝔓; Bulatov–Jeavons–Krokhin, Siggers and Kearnes–Marković–McKenzie for CSP hardness.
-- Within this repository the theorem itself first appears in [ManinExtensionComplexity](../ManinExtensionComplexity/README.md); see the note at the top.
+- Within this repository the theorem itself first appears in [ManinExtensionComplexity](../ManinExtensionComplexity/FirstUnstableTrichotomy.md), which is the original; this file is a second proof. See the notes at the top.
 
 ## Open
 

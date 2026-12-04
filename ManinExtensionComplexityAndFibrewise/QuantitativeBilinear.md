@@ -4,6 +4,10 @@
 
 Base result: Manin's Conjecture 7.2 ([BilinearDiophantineUndecidability/PROOF.md](../BilinearDiophantineUndecidability/PROOF.md), [TopThirtyExtensions/Manin.md](../TopThirtyExtensions/Manin.md)).
 
+**Related repository work.**
+- [Top100InformalProofs/36](../Top100InformalProofs/36/single-equations-class-two.md) gives the dictionary between single equations in torsion-free class-two nilpotent groups and the image of the commutator map, a bilinear map (Theorems A and C there), and [its companion file](../Top100InformalProofs/36/single-equations-free-class-two.md) proves single equations decidable in free class-two nilpotent groups. These are the group-theoretic counterparts of "one pair = image" (§1) and of the recursive-image results in §3.
+- A1, the one-parameter template (one fixed coefficient array, right sides c₀ + t·c₁, undecidable in t), is [PortfolioTop30/ManinExtensions.md §4](../PortfolioTop30/ManinExtensions.md) and is not new here.
+
 ## Conventions
 
 B: U = Z^m × V = Z^n → W = Z^p is nonzero. Q-BLIN_r(B) is Q-BLIN(B) with r unknown pairs (u_1..u_r, v_1..v_r); rows are Σ_ij a^q_ij B(u_i,v_j) = c_q.

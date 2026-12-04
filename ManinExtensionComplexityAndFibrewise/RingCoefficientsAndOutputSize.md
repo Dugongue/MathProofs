@@ -4,6 +4,8 @@
 
 Base result: the finite-image dichotomy over finitely generated commutative rings, [PortfolioTop30/ManinExtensions.md §1](../PortfolioTop30/ManinExtensions.md), in which equations Σ a_k B(x_k,y_k) = c have coefficients a_k in the base ring R. Theorem 1 over Z (Manin's Conjecture 7.2) is in [BilinearDiophantineUndecidability/PROOF.md](../BilinearDiophantineUndecidability/PROOF.md) and [TopThirtyExtensions/Manin.md](../TopThirtyExtensions/Manin.md).
 
+**What is new.** Theorem Z is a strengthening of the base result, not a new dichotomy: the base file proves it with coefficients in R, and over Z the restriction to coefficients ±1 is already available there (§3), so the new content of Theorem Z is the case R ≠ Z. The remark on the literal reading of Manin's Remark 7.10(1) (§2) and Proposition EXP (§3 below) are new.
+
 ## 1. Theorem Z: ring coefficients are dispensable
 
 **Setting.** R is a finitely generated commutative ring; U, V, W are finitely generated R-modules; B: U × V → W is R-bilinear; I = ⟨B(U,V)⟩_R. Q-BLIN_Z(B): given rows Σ_k a_k B(x_k,y_k) = c with a_k ∈ Z and c ∈ W, decide solvability with x_k ∈ U, y_k ∈ V. Q-BLIN_{±1}(B): the same with a_k ∈ {±1}.
@@ -67,4 +69,4 @@ So the output list of Manin's §6.4 algorithm has exponential size for a fixed t
 
 ## Not included
 
-The structure of [X,Y]_f in the critical dimension (fibre formula, rational derivative formula, computability of each fibre) was also worked out; it is superseded by the finite computable description in [ManinTop20/ManinOpenQuestions.md §2](../ManinTop20/ManinOpenQuestions.md) and is not repeated.
+The structure of [X,Y]_f in the critical dimension (fibre formula, rational derivative formula, computability of each fibre) was also worked out; it is superseded by the finite computable description in [ManinTop20/ManinOpenQuestions.md §2](../ManinTop20/ManinOpenQuestions.md) and is not repeated. The periodicity of the relation columns along orbits is also proved there ("A finite specification of all relation columns"), so it is not an open conjecture.

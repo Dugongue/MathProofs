@@ -4,7 +4,14 @@
 
 **Source question.** F. Manin, *Rational homotopy type and computability*, Found. Comput. Math. 23 (2023), [arXiv:2007.10632, §1.4](https://arxiv.org/html/2007.10632#S1.SS4): is lifting-extension through a fibration decidable when the fibration is a rational fibrewise H-space, and is the threshold "one more than the first failure"?
 
-**Relation to this repository.** [ManinTop20/ManinOpenQuestions.md §6](../ManinTop20/ManinOpenQuestions.md) already proves decidability when p has a section and the fibrewise rational Postnikov truncation has a fibrewise multiplication, using the power map. [CupPolynomialLifting](../CupPolynomialLifting/CupPolynomialLifting.lean) treats one two-stage family without a section. The new content here is the hard side (Props F, F′, E2, Lemma R, Theorems F and F′), the affine (torsor, no section) case of the decidable side with an inductive orbit algorithm (Theorem D), the identification of fibrewise H-spaces with homogeneous-linear relative models (Prop H), and an erratum to Manin's Lemmas 3.4 and 3.6(ii).
+**Relation to this repository.** [ManinTop20/ManinOpenQuestions.md §6](../ManinTop20/ManinOpenQuestions.md) already proves decidability when p has a section and the fibrewise rational Postnikov truncation has a fibrewise multiplication, using the power map. [CupPolynomialLifting](../CupPolynomialLifting/CupPolynomialLifting.lean) treats one two-stage family without a section.
+
+**What is and is not new.**
+- **Theorem D** is an independent derivation; the result is not new — see Epelbaum ([arXiv:2406.07788](https://arxiv.org/abs/2406.07788), *Immersibility of manifolds is decidable in odd codimension*) for the precedent. The case with a section is ManinOpenQuestions §6 above. The inductive orbit algorithm is a different proof, not a new result.
+- **Theorem F overlaps prior work.** Its untwisted hard side (D(V^{<d}) ⊂ ΛW gives undecidability at cd = d + 1) is not claimed as new; CupPolynomialLifting already treats a two-stage family. Theorem F′ (right sides on the base) and the affine form of (F1) are refinements.
+- **Prop H** (⇒ direction) uses the same power-map eigenvalue argument as ManinOpenQuestions §6.
+- **New here:** Props F and F′, E2 (cup products of degree-3 classes), Lemma R in its relative form, and the erratum to Manin's Lemmas 3.4 and 3.6(ii).
+- **Retraction.** An earlier version of this file asserted Manin's guess r_f = d_f + 1 on the hard side and said no lower-twisting obstruction to it was known. That is withdrawn: the naive fibrewise threshold fails in general. A fibration with d_f = 11 whose lifting-extension problem is decidable on all inputs exists; its write-up is not yet in this repository. See §8.
 
 ## 1. Conventions and the invariant d_f
 
@@ -88,7 +95,7 @@ Hypothesis (F1): D(V^{<d}) ⊂ ΛW.
 
 *Proof.* Build Φ cell by cell over the cells σ_S of T with S ∩ {1,2} ≠ ∅, by increasing dimension, starting from any partial lift. The obstruction o_S ∈ π_mF has m = dim σ_S − 1 ≤ d − 2. Apply Lemma R to the S-subproduct: by (F1) there are no V-terms (the hypothesis holds vacuously), and the D₀-term vanishes because h̄ restricted to the S-subproduct factors through the projection to Π_{S∩{≥3}}. So o_S is torsion **for every partial lift**, and pinch-multiplying slot 1 (if 1 ∈ S) or slot 2 by |Tors π_mF| kills it. The pinch on slot 1 or 2 preserves "lift of h̄" because h̄ ignores those coordinates; fixed slots are never rescaled. So r₁, r₂ are products of torsion orders. ∎
 
-(The same argument repairs the corresponding step of Manin's own Lemma 8.4, where "maintaining a rational homotopy to the scaled rational lift" would need (u,v)-dependent scaling. For B = pt and Y a rational H-space through d − 1, D(V^{<d}) = 0 and the argument applies verbatim.)
+(The same argument repairs the corresponding step of Manin's own Lemma 8.4, where "maintaining a rational homotopy to the scaled rational lift" would need (u,v)-dependent scaling. For B = pt and Y a rational H-space through d − 1, D(V^{<d}) = 0 and the argument applies verbatim. An independent uniform route to the same step, by lifting a multiplication map, is in [ManinTop20/ManinOpenQuestions.md §1](../ManinTop20/ManinOpenQuestions.md), lines 36–46.)
 
 **Theorem F.** Assume (F1), (F3) and:
 - (F2) some v ∈ V^d has Dv containing a monomial μ = (fixed-slot factors)·x·y′ (x, y′ ∈ V) of P-degree κ, κ the minimum P-degree over V-containing monomials of D(V^d); W-factors of μ in fixed slots must be nonzero in W/(im λ + decomposables), where λ is the W-linear part of D (dual to ∂: π_{*+1}B → π_*F);
@@ -140,6 +147,8 @@ Let π′_n := π_nF/tors. A Maurer–Cartan twisting is β = (β_nj)_{j<n}, β_
 
 ### 7.4 Theorem D and the inductive orbit algorithm
 
+*Prior work.* Theorem D is an independent derivation of a known result; see Epelbaum, [arXiv:2406.07788](https://arxiv.org/abs/2406.07788), for the precedent, and [ManinTop20/ManinOpenQuestions.md §6](../ManinTop20/ManinOpenQuestions.md) for the case with a section.
+
 **Theorem D.** Let p: Y → B with B finite and simply connected and F simply connected, and suppose D(V^{≤d}) is affine-linear. Then lifting-extension through p is decidable for cd(X,A) ≤ d + 1, and [X,P_d]^f_g is computed as a finite union of Γ_{g,d}-orbits with finite stabilisers. In particular lifting-extension is decidable for cd ≤ d_f.
 
 *The inductive orbit algorithm (IOA).* Stage 1: [X,P₁]_g = {g}. Given a finite list O_n of orbit representatives at stage n with stabilisers:
@@ -158,12 +167,12 @@ Let π′_n := π_nF/tors. A Maurer–Cartan twisting is β = (β_nj)_{j<n}, β_
 ## 8. Threshold status
 
 - **Decidable side (every p, B finite).** Lifting-extension is decidable for cd(X,A) ≤ d_f (Theorem D with d = d_f − 1).
-- **Hard side.** It is c.e.-complete at cd = d_f + 1 whenever the first non-affine degree d = d_f satisfies (F1)–(F4), or Theorem F′'s A = ∅ condition holds.
-- So Manin's guess r_f = d_f + 1 holds on the decidable side verbatim, with "rational fibrewise H-space through d" read as affine-linear (Prop H identifies the homogeneous case), and on the hard side for (F1)–(F4).
+- **Hard side.** It is c.e.-complete at cd = d_f + 1 whenever the first non-affine degree d = d_f satisfies (F1)–(F4) (untwisted below d), or Theorem F′'s A = ∅ condition holds. Nothing is claimed beyond these hypotheses.
+- **Retraction.** An earlier version stated that Manin's guess r_f = d_f + 1 holds in general on the hard side and that no counterexample with lower twisting was known. That is withdrawn. The naive fibrewise threshold fails in general: a fibration with d_f = 11 that is decidable on all inputs exists (its write-up is not yet in this repository). So d_f + 1 is a hardness threshold only under (F1)–(F4), and the correct general invariant is open.
 
 **OPEN.**
 - (F3) can fail when κ ≥ 4 and fixed slots interact in a base that is not an H-space, e.g. two S⁴ slots over S⁴ with Dw₇ = w₄² (no S⁴ × S⁴ → S⁴ extends (1,1)). A proposed fix replaces Π_{≥3} by any finite complex with a nonzero product class, which needs Lemma R for a non-formal source.
-- Lower twisting where neither h̄*b = 0 nor removability applies. No instance is known: in every attempt the offending monomial was exact (e.g. if w₄ = Dz₃ then w₄xy = D(z₃xy)).
+- The correct threshold invariant when there is lower twisting (where neither h̄*b = 0 nor removability applies); see the retraction above.
 - Theorem F′ with A = ∅ when im ∂ does not cover im Θ.
 - Bases with effective homology but not finite (e.g. Eilenberg–MacLane bases).
 

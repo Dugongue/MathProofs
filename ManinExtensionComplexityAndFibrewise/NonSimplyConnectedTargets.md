@@ -2,15 +2,20 @@
 
 **Status.** Written, audit pending. These proofs have been written and partly cross-checked, but the independent re-derivation of E2, E3′, Theorem H, Theorem V2 and Corollary N3 is not complete. Do not treat them as checked results. E1 is known (credited below).
 
-**Relation to this repository.** [ManinTop20/ManinOpenQuestions.md §1](../ManinTop20/ManinOpenQuestions.md) already proves the decidable/c.e.-complete dichotomy for finite nilpotent targets (decidable iff Y_Q is a product of rational Eilenberg–MacLane spaces), using the same two mechanisms as E2 and E3 below. This file adds the **dimension** at which hardness starts (Theorem H, Corollary N3), targets with virtually abelian but non-nilpotent π₁ (general E2, E3′, V2 and a dim-3 case split), and an example whose threshold lies below that of its universal cover (E5).
+**Relation to this repository: most of this file duplicates earlier results.** [VirtuallyNilpotentExtension/README.md](../VirtuallyNilpotentExtension/README.md) already states and proves the full threshold theorem for finite virtually nilpotent targets as one theorem: decidable below the first rational relation r, c.e.-complete at r, uniformly in the target (§§1–2 dimension two, §4 unipotent monodromy, §5 mixed Postnikov invariant, §6 examples including a cover-sensitive example over T⁴). [ManinExtensionProgram/FiniteCongruenceModel.md](../ManinExtensionProgram/FiniteCongruenceModel.md) gives the decidable side (in NP) for targets with a finite regular nilpotent cover whose Postnikov section is rationally split, and [ManinTop20/ManinOpenQuestions.md §1](../ManinTop20/ManinOpenQuestions.md) proves the decidable/c.e.-complete dichotomy for finite nilpotent targets by the same mechanisms as E2 and E3. Accordingly:
+- **E1, E2 (nilpotent case), E3′, E4, Theorem H, Theorem V2 and Corollary N3 are duplicates or second proofs** of those results. Credit VirtuallyNilpotentExtension (the strongest and the original statement of the nilpotent threshold), FiniteCongruenceModel and ManinOpenQuestions §1. E3′'s integral form of the k-invariant pairing and the looping-lemma route to Theorem H are the only differences in method.
+- **New here:** the general virtually abelian (non-nilpotent) version of E2 with the unipotence gadget, and the dimension-3 case analysis for virtually abelian π₁ (cases 1–4 below).
+- E5 (a threshold below that of the universal cover) is of the same kind as the T⁴ example in VirtuallyNilpotentExtension §6.
 
 Conventions: Y is a finite connected complex, G = π₁Y, pairs (X,A) are finite. "Hard at dim m" means some reduction Halt ≤ Ext_Y on pairs with dim X = cd(X,A) = m; Ext_Y is c.e., so hard means c.e.-complete. Theorem 1 is Manin's Conjecture 7.2 ([BilinearDiophantineUndecidability/PROOF.md](../BilinearDiophantineUndecidability/PROOF.md)).
 
-## E1 (dimension 2 = equations in π₁; known)
+## E1 (dimension 2 = equations in π₁; known, duplicate of VirtuallyNilpotentExtension §2)
 
 Extension on 2-dimensional pairs is many-one equivalent to the solvability of systems of equations with constants in G (1-cells are group elements, 2-cells are word equations, constants are loops in A). If G is finitely generated nilpotent and not virtually abelian, this is c.e.-complete: Garreta–Miasnikov–Ovchinnikov ([arXiv:1805.04085](https://arxiv.org/abs/1805.04085), Thm 4.6: a ring of integers O is e-interpretable in G) plus Koymans–Pagano (Thm 1.2: Z is Diophantine in O_K); the group statement is Catli–Myasnikov ([arXiv:2610.22719](https://arxiv.org/abs/2610.22719), Thm 1 and Cor. 2). If G is virtually abelian, dimension ≤ 2 is decidable (Ershov 1972; GMO Lemma 4.1).
 
 ## E2 (dimension 3 via the action on π₂)
+
+*Prior work.* For nilpotent Y this is a duplicate: the same construction (spheres constrained by (U_i − 1)(U_j − 1)w = 0 and the bilinear map B(u, w) = Σ u_i(U_i − 1)w) is [VirtuallyNilpotentExtension/README.md §4](../VirtuallyNilpotentExtension/README.md) and [ManinTop20/ManinOpenQuestions.md §1](../ManinTop20/ManinOpenQuestions.md) ("Nontrivial rational action"). Only the general virtually abelian case below is new.
 
 **Theorem E2.** Suppose G is virtually abelian, π₂Y is finitely generated, and some g ∈ G acts on V := π₂ ⊗ Q unipotently and nontrivially. Then Ext_Y is decidable for dim X ≤ 2 and c.e.-complete for dim X = 3.
 
@@ -24,7 +29,9 @@ An earlier write-up claimed that Z(G) has finite index and acts unipotently. Tha
 
 The same proof gives hardness at dim n + 1 if some element acts on π_n ⊗ Q unipotently and nontrivially (Proposition E2′).
 
-## E3′ (dimension 3 via the first k-invariant)
+## E3′ (dimension 3 via the first k-invariant; duplicate)
+
+*Prior work.* Hardness from a nonzero first rational Postnikov invariant is [ManinTop20/ManinOpenQuestions.md §1](../ManinTop20/ManinOpenQuestions.md) ("A nonzero rational Postnikov invariant", circle factors allowed) and [VirtuallyNilpotentExtension/README.md §5](../VirtuallyNilpotentExtension/README.md). The integral form of κ below is a minor addition.
 
 **Theorem E3′.** Suppose G is virtually abelian, π₂ is f.g., G acts on π₂ ⊗ Q through a finite group, and the rational first k-invariant k_Q ∈ H³(G; π₂ ⊗ Q) is nonzero (for nilpotent Y with dV¹ = 0: the Λ³V¹ component of dV²). Then Ext_Y is decidable at dim ≤ 2 and c.e.-complete at dim 3.
 
@@ -32,7 +39,9 @@ The same proof gives hardness at dim n + 1 if some element acts on π_n ⊗ Q un
 
 (Only rational triviality of the action does not make the obstruction lift-independent; the integral choice of Γ₀, or the factor θ, is needed.)
 
-## E4 (nilpotent, d₀ ≤ 2)
+## E4 (nilpotent, d₀ ≤ 2; duplicate)
+
+A special case of the threshold theorem in [VirtuallyNilpotentExtension/README.md](../VirtuallyNilpotentExtension/README.md).
 
 For finite nilpotent Y with minimal model (ΛV, d), V¹ allowed, and d₀ the least degree with d|V^{d₀} ≠ 0: if d₀ ∈ {1, 2}, extension is decidable for dim X ≤ d₀ and c.e.-complete at dim d₀ + 1. In degree 3 the decomposables are Λ³V¹ ⊕ V¹V², which are the cases E3 and E2.
 
@@ -40,7 +49,9 @@ For finite nilpotent Y with minimal model (ΛV, d), V¹ allowed, and d₀ the le
 
 Y = (S¹ ∨ S²) ∪_{(t−1)²ι} e³ has π₁ = Z and π₂ = Z[t^±]/(t−1)² ≅ Z² with unipotent nontrivial action; B(k,(a,b)) = (0, k·a), rank one, so MRDP suffices. Extension into Y is decidable at dim 2 and c.e.-complete at dim 3, while its universal cover is ≃ S² ∨ S², whose threshold is 4. Here k = 0 (H³(Z) = 0), so "k_Q = 0 implies decidable at dim 3" fails without a finiteness hypothesis on the action.
 
-## Theorem H (nilpotent targets, every d₀)
+## Theorem H (nilpotent targets, every d₀; second proof)
+
+*Prior work.* This is a second proof, by looping, of the hard side of the threshold theorem in [VirtuallyNilpotentExtension/README.md](../VirtuallyNilpotentExtension/README.md) (§§4–5, which cover finite virtually nilpotent Y, including mixed invariants at the first failed stage); see also [ManinTop20/ManinOpenQuestions.md §1](../ManinTop20/ManinOpenQuestions.md).
 
 **Theorem H.** Let Y be finite nilpotent with 1 ≤ d₀ < ∞. Then Ext_Y is c.e.-complete on pairs with dim X = cd = d₀ + 1.
 
@@ -54,7 +65,9 @@ Y = (S¹ ∨ S²) ∪_{(t−1)²ι} e³ has π₁ = Z and π₂ = Z[t^±]/(t−1
 
 Inputs taken from the literature without re-checking: Sullivan models of free-loop components for nilpotent targets (Vigué-Poirrier–Sullivan; Brown–Szczarba; Buijs–Murillo) and Andrews–Arkowitz as used in Manin's Lemma 8.5.
 
-## Theorem V2 and Corollary N3 (decidable side through dimension 3)
+## Theorem V2 and Corollary N3 (decidable side through dimension 3; duplicates)
+
+*Prior work.* Under these hypotheses Y has a finite nilpotent cover with split second Postnikov stage, so [ManinExtensionProgram/FiniteCongruenceModel.md](../ManinExtensionProgram/FiniteCongruenceModel.md) (decidable, in fact in NP) and [VirtuallyNilpotentExtension/README.md](../VirtuallyNilpotentExtension/README.md) §1 already give V2 and N3, and more: the decidable side for every d₀.
 
 **Theorem V2.** Suppose G is virtually abelian, π₂ is f.g., G acts on π₂ ⊗ Q through a finite group, and k_Q = 0. Then Ext_Y is decidable for dim X ≤ 3.
 
@@ -69,13 +82,15 @@ With K the unipotent-acting subgroup as in E2:
 2. The action is rationally finite and k_Q ≠ 0: c.e.-complete (E3′).
 3. The action is rationally finite and k_Q = 0: decidable (V2).
 4. **OPEN:** K acts trivially but some element has an eigenvalue on π₂ ⊗ Q that is not a root of unity, e.g. S¹ ∨ S² ∪_{t²−3t+1} e³. Dim-3 extension then asks for solutions of Σ_j P_qj(A^{k_1},…,A^{k_r}) a_j = c_q with k_i ∈ Z, a Skolem-type exponential problem.
+   - This case is related to, but not identified with, Problem 1.11 of Garreta–Miasnikov–Ovchinnikov ([arXiv:1805.04085](https://arxiv.org/abs/1805.04085)). Their problem concerns O⁺ ⋊ O^× for a real-quadratic ring of integers O, with the full unit group. A target such as S¹ ∨ S² ∪_{m(t)} e³ (m the minimal polynomial of a unit ε) leads to a group of the form Z[ε] ⋊ ⟨ε⟩, which in general is not that group, and decidability of the Diophantine problem is not known to pass between such groups and finite-index subgroups or overgroups. For hyperbolic Z² ⋊_T Z the Diophantine problem is stated as open by Gray–Levine ([arXiv:2512.07690](https://arxiv.org/abs/2512.07690), §1).
 
 Nilpotent targets always fall in cases 1–3.
 
 ## OPEN
 
-- Nilpotent targets with d₀ ≥ 4, decidable side: equivalent to an equivariant form of Manin's Theorem A for finite groups acting freely, with simply connected rational-H-space fibre.
 - Case 4 above.
 - Virtually abelian, non-nilpotent targets beyond dimension 3.
+
+**Not open.** The decidable side for nilpotent targets with d₀ ≥ 4 (listed as open in an earlier version of this file) is already proved in this repository: [ManinExtensionProgram/FiniteCongruenceModel.md](../ManinExtensionProgram/FiniteCongruenceModel.md) and [VirtuallyNilpotentExtension/README.md](../VirtuallyNilpotentExtension/README.md), which states the whole nilpotent threshold (decidable below r = d₀ + 1, c.e.-complete at r) as a single theorem.
 
 Manin's only remark on nilpotent targets is footnote 2 of arXiv:2007.10632 ("plausibly extended to nilpotent spaces").
