@@ -1,4 +1,4 @@
-# Manin's Conjecture 7.2: a frame lemma, a re-derived proof, and a correction to the use of Theorem 8.1
+# Manin's Conjecture 7.2: a frame lemma, a re-derived proof, and the sharp extension threshold
 
 **Status.** Written proofs, not independently audited.
 
@@ -6,7 +6,7 @@ The base result, a proof of Manin's Conjecture 7.2, is already in this repositor
 
 1. A second proof of the frame-normalisation lemma. It uses a Noetherian chain in a Hom-module instead of the determinant estimate of the existing proof.
 2. A self-contained re-derivation of Conjecture 7.2 built on that lemma.
-3. A correction to how Manin's Theorem 8.1 is applied. As stated, it needs a homotopy class with prescribed pairings, and the pairing map need not be onto. The correction gives the sharp topological threshold without that assumption.
+3. The sharp topological threshold, obtained by combining Manin's Theorem 8.1 with the proof of Conjecture 7.2. (An earlier version of this file described a "correction" to Theorem 8.1. That was mistaken: Manin's choice of the dual basis in Lemma 8.5 already makes the pairing map onto. See the remark below.)
 
 An audit note on the existing finite-image dichotomy over finitely generated rings is at the end.
 
@@ -86,21 +86,21 @@ By Koymans–Pagano Theorem 1.1, Hilbert's tenth problem over C is undecidable. 
 
 **Remark.** If some residue field of C ⊗ Q is Q itself, then the Matiyasevich–Robinson–Davis–Putnam theorem is enough in place of Koymans–Pagano. The deep input is needed only when every residue field is a proper extension of Q, which is the case of Manin's Remark 7.11.
 
-## Theorem 2 (sharp threshold, with a correction to the application of Theorem 8.1)
+## Theorem 2 (sharp threshold)
 
 Let Y be a simply connected finite complex.
 - If Y is rationally an H-space, extension of maps into Y is decidable (Manin, Theorem A).
-- Otherwise, let r be the degree of the first relation among indecomposables in H*(Y; Q). Then extension into Y is decidable on pairs (X, A) with relative cohomological dimension at most r − 1, by Manin's Theorem A. It is c.e.-complete on pairs with dim X = cd = r, by Manin's Theorem 8.1 and Theorem 1, with the correction below.
+- Otherwise, let r be the degree of the first relation among indecomposables in H*(Y; Q). Then extension into Y is decidable on pairs (X, A) with relative cohomological dimension at most r − 1, by Manin's Theorem A. It is c.e.-complete on pairs with dim X = cd = r, by Manin's Theorem 8.1 and Theorem 1.
 
 **Identification of r.** Let d₀ be the least degree with ∂V^{d₀} ≠ 0 in the minimal model. Then r = d₀ + 1. In degrees ≤ d₀ the cohomology is free on V^{<d₀} ⊕ ker(∂|V^{d₀}). The image ∂V^{d₀} consists of decomposable elements, and these give the first relations, in degree d₀ + 1.
 
-**The correction.** Manin's Theorem 8.1 reduces Q-BLIN(B_Y) to extension into Y, for a nonzero bilinear B_Y determined by Y. The construction of the pair for an equation needs a class in π_d(Y) whose pairings equal the prescribed right side c_q. The pairing map π_d(Y) → Z^p need not be onto, so as stated the reduction does not apply to every instance. The repair has three parts.
+**Remark on Theorem 8.1 (retraction of an earlier claim).** An earlier version of this file said Theorem 8.1 needs repair because the pairing map π_d(Y) → Z^p might not be onto. That is wrong. In Lemma 8.5 Manin takes the basis of V^d dual to a basis of π_d(Y)/torsion. Integrality of B_Y requires that same choice, and with it the map is onto. Theorem 8.1 therefore applies as stated, and combined with Theorem 1 it gives c.e.-completeness of extension into Y at dimension r. ∎
 
-1. Let Λ = ⟨B_Y(U, V)⟩, which is the Z-span of the c_ij = B_Y(e_i, f_j) by bilinearity. Any solvable instance has every right side in Λ. Membership of a vector in Λ is decidable by integer linear algebra (Hermite normal form). So every instance with some right side outside Λ is unsolvable, and this can be decided.
-2. The hard instances from Theorem 1 have every right side in Λ. The frame rows have right side c_ij, the constant rows of Step 2 have right sides Σ k_i c_ij, and all other rows have right side 0. So Q-BLIN(B_Y) restricted to right sides in Λ is still c.e.-complete.
-3. Each c_ij is realised by an element of a nonempty Whitehead set (Manin, Lemma 8.4). The pairing is additive in the class, so integer combinations of these elements realise every vector of Λ. On the restricted instances, the construction of Theorem 8.1 therefore goes through.
+Two minor reading notes on Theorem 8.1. Both are cosmetic and affect nothing above.
+- When ρ₁π_{d₁}(Y) has torsion, "Z-basis" should be read on the torsion-free quotient.
+- The condition "H_n(X, A) = 0 for n > d" should read n > d + 1.
 
-Together, these give c.e.-completeness of extension into Y at dimension r. ∎
+**Prior work to credit.** The interpretation of the center ring (Step 3) is in substance Garreta–Miasnikov–Ovchinnikov (arXiv:1805.02573, Thm 3.6, Thm 3.10, Lemma 4.1), which works in a language with constants. The first-order version goes back to Myasnikov (1990). Catli–Myasnikov (arXiv:2610.22719) state the combination with Koymans–Pagano for nilpotent groups. What is new here is the frame lemma, which reduces to Manin's constant-free, linear-free syntax. Duchin–Liang–Shapiro (arXiv:1401.2471, Thm 4) use frame-like rows with group constants. For B equal to multiplication on O_K, the center is O_K itself, so Conjecture 7.2 is equivalent to the Denef–Lipshitz conjecture (via Manin Prop. 7.5). The deep input from Koymans–Pagano, or independently Alpöge–Bhargava–Ho–Shnidman, is therefore genuinely needed.
 
 ## Audit note: the finite-image dichotomy over finitely generated rings
 
