@@ -19,7 +19,7 @@ F. Manin, *Rational homotopy type and computability*, Found. Comput. Math. (2023
 Manin proves the case p = 1, and the case where some functional L∘B has rank 1 (Prop. 7.7, Thm 7.9, Rem. 7.10). In his Introduction he describes undecidability of the extension problem just above the threshold of his Theorem A as a "conjectural converse".
 
 **Credit.**
-- The arithmetic input is Koymans–Pagano, [arXiv:2412.01768](https://arxiv.org/abs/2412.01768), Invent. Math. 2025, Theorem 1.1: Hilbert's tenth problem has a negative answer for every infinite finitely generated commutative ring. Alpøge–Bhargava–Ho–Shnidman proved the same independently.
+- The arithmetic input is Koymans–Pagano, [arXiv:2412.01768](https://arxiv.org/abs/2412.01768), J. Amer. Math. Soc. 40 (2027), 195–234 (online 2026), Theorem 1.1: Hilbert's tenth problem has a negative answer for every infinite finitely generated commutative ring. Alpöge–Bhargava–Ho–Shnidman (Invent. Math. 243, 2026) proved the case of rings of integers independently.
 - Garreta–Miasnikov–Ovchinnikov, [arXiv:1805.02573](https://arxiv.org/abs/1805.02573), Theorem 3.10, already e-interpret a ring of scalars in the multisorted structure of a bilinear map. Together with Koymans–Pagano, that gives undecidability in a richer language, one that allows constants in every sort and additive equations among the unknowns.
 - Manin's equations (Q-BLIN) allow neither of these. The frame lemma below removes that gap. It is the only ingredient not already in those sources.
 
