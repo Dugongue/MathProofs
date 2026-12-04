@@ -3652,3 +3652,8 @@ The algorithmic and geometric proofs are written in the Lean source comments. Le
 <!-- fourier-square-spectra:start -->
 **Berezin spectra of deformed Fourier squares.** Exact generic isospectral fiber sizes, their quotient by Hadamard equivalence, and all maximum-defect parameters for odd prime Fourier factors. [Written proofs](FourierSquareSpectra/README.md)
 <!-- fourier-square-spectra:end -->
+
+
+<!-- pbqp-fallout:start -->
+- [Consequences of P = BQP](PBQPFallout/README.md). Radical-circuit minimal polynomials, conditional deterministic matching and stabilizer recovery, distributed Bell sampling, and precision results for normalized Turaev–Viro invariants with Lean-checked rounding inequalities.
+<!-- pbqp-fallout:end -->
