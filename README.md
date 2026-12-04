@@ -3657,3 +3657,8 @@ The algorithmic and geometric proofs are written in the Lean source comments. Le
 <!-- pbqp-fallout:start -->
 - [Consequences of P = BQP](PBQPFallout/README.md). Radical-circuit minimal polynomials, conditional deterministic matching and stabilizer recovery, distributed Bell sampling, and precision results for normalized Turaev–Viro invariants with Lean-checked rounding inequalities.
 <!-- pbqp-fallout:end -->
+
+
+<!-- pbqp-readout-and-compilation:start -->
+- [Two-copy quantum readout and exact reconstruction](PBQPReadoutAndCompilation/README.md). The written proofs give a polynomial decoder with #P-complete mean ambiguity, a bounded real-root reconstruction theorem, optimal Clifford support, and advice and verification results. The local readout algebra is checked in Lean.
+<!-- pbqp-readout-and-compilation:end -->
