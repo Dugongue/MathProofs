@@ -395,6 +395,10 @@ The [Dedekind ERH dependency audit](AxiomERHConsequences/Literature.md) identifi
 - [Consequences of hypothetical P = BQP](HypotheticalPBQPCrossovers/README.md) — tensor extension spectra, rational equilibrium search, and circuit-specified entanglement.
 <!-- hypothetical-p-bqp-crossovers:end -->
 
+<!-- hypothetical-p-bqp-top-thirty:start -->
+- [Hypothetical P = BQP across the top-thirty results](HypotheticalPBQPTopThirty/README.md). A follow-up to the earlier P = BQP package, keeping P = BQP for languages, its promise version and classical sampling apart. The hypothesis barely moves the portfolio: exact versions are C=P-type, normalised 1/poly versions collapse under the promise version, and operator-norm versions are QMA-type and survive. Results: an elementary reduction showing that counting homomorphisms from closed 3-manifold groups into nonabelian class-2 groups is #P-hard already on torsion-free homology, with an exact 8-state Potts identity for D8 that gives #BIS-hardness of approximation (headline known from Galindo); rational semisimple tensor isomorphism has polynomial decision while its search is the open explicit isomorphism problem; a DQC1 / coQMA / C=P precision ladder for certifying unbiased measurements; quantum invisibility of GCT padded-permanent windows; LU-equivalence of circuit states across access models; and the explicit constant and maximisers of the two-row plethysm maximum (known in substance from Melczer–Panova–Pemantle). Two items independently audited; the others are written proofs, not independently audited.
+<!-- hypothetical-p-bqp-top-thirty:end -->
+
 <!-- eccc-crossovers-20261128:start -->
 - [ECCC crossovers with the MathProof top 30](ECCC2026Crossovers/README.md) presents ten written theorems from the October–November 2026 reports, including exact determinant border partition rank, an abundance of optimal binary three-query locally correctable codes, and approximate binary rank-two completion with exact pins. Includes source attribution, proof scopes and provisional portfolio placements.
 <!-- eccc-crossovers-20261128:end -->
