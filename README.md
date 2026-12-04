@@ -3647,3 +3647,8 @@ The algorithmic and geometric proofs are written in the Lean source comments. Le
 <!-- sol-group-exponent-windows:start -->
 - [Exponent windows for equations in the Sol lattice](SolGroupExponentWindows/README.md). Multiplication on exponents is definable by equations in the Sol lattice exactly when one definable "exponential window" exists, and Lucas and Fibonacci residues are definable. Linear boundedness, which would rule such a window out, is left open, as is the Gray–Levine question itself. Informal proofs, not independently audited.
 <!-- sol-group-exponent-windows:end -->
+
+
+<!-- fourier-square-spectra:start -->
+**Berezin spectra of deformed Fourier squares.** Exact generic isospectral fiber sizes, their quotient by Hadamard equivalence, and all maximum-defect parameters for odd prime Fourier factors. [Written proofs](FourierSquareSpectra/README.md)
+<!-- fourier-square-spectra:end -->
