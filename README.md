@@ -3667,3 +3667,8 @@ The algorithmic and geometric proofs are written in the Lean source comments. Le
 <!-- p-bqp-conditional-report:start -->
 - [Consequences of P = BQP](PBQPConsequences/Report.md). An expository report proving conditional results for total decision problems, factoring, and discrete logarithms, with the scope of the promise, sampling, and hierarchy implications.
 <!-- p-bqp-conditional-report:end -->
+
+
+<!-- hypoworlds-revival:start -->
+- [HypoWorlds revival](HypoWorldsRevival/README.md). A source-checked atlas of conditional complexity consequences, historical theorem attributions, and separate total-language, promise, and sampling worlds.
+<!-- hypoworlds-revival:end -->
