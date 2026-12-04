@@ -3662,3 +3662,8 @@ The algorithmic and geometric proofs are written in the Lean source comments. Le
 <!-- pbqp-readout-and-compilation:start -->
 - [Two-copy quantum readout and exact reconstruction](PBQPReadoutAndCompilation/README.md). The written proofs give a polynomial decoder with #P-complete mean ambiguity, a bounded real-root reconstruction theorem, optimal Clifford support, and advice and verification results. The local readout algebra is checked in Lean.
 <!-- pbqp-readout-and-compilation:end -->
+
+
+<!-- p-bqp-conditional-report:start -->
+- [Consequences of P = BQP](PBQPConsequences/Report.md). An expository report proving conditional results for total decision problems, factoring, and discrete logarithms, with the scope of the promise, sampling, and hierarchy implications.
+<!-- p-bqp-conditional-report:end -->
