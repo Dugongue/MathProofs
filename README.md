@@ -3724,3 +3724,8 @@ Complete written proofs with references to the results they extend.
 - [Spherical sums with fixed fourth moment](ArxivExtensions20261204/SphericalFourthMomentExtremizers.md). Sharp maxima and minima for all even moments of order at least six, in every spherical dimension.
 - [Character dimensions for 3-manifolds](ArxivExtensions20261204/NonorientableCharacterDimensions.md). Higher-rank component dimension bounds under closed peripheral constraints, including mixed torus and Klein-bottle boundaries.
 <!-- arxiv-extensions-20261204:end -->
+
+
+<!-- manin-lens-combinatorial-transfers:start -->
+- **[Combinatorial transfers to Manin and the Complexity Lens](ManinLensCombinatorialTransfers/README.md)**. Exact surgery costs from slice rank, relative extension counts from rank-two completion and affine schemes, sharp dimension-four separation of marked counts, and quantitative stability of the tractable face. Written proofs with Lean component checks.
+<!-- manin-lens-combinatorial-transfers:end -->
