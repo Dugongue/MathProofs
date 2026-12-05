@@ -3839,3 +3839,11 @@ Written proofs with the exact statements and references to their source results.
 - [Rational cosets and multiplication orbits](FrontierTheorems20261204/RationalFibers.md). Sufficient conditions for subsequential equidistribution, including arbitrarily sparse digit masks. Written proof.
 - [Helicity bound for the Hopf pullback](FrontierTheorems20261204/HopfPullbackHelicity.md). Signed-volume bound under a bounded-primitive hypothesis on a base area form. Written proof.
 <!-- frontier-theorems-20261204:end -->
+
+
+<!-- finite-math-notes-20261204:start -->
+- [Local motion planning on finite circles](FiniteMathNotes20261204/LocalMotionPlanners.md) characterizes admissible open domains and computes the minimum number of domains when every rule must be constant on the diagonal.
+- [Restricted multisets and necklaces](FiniteMathNotes20261204/NecklaceCounts.md) gives the exact count difference by weight and residue and classifies equality for prime lengths and for odd lengths with an odd prime alphabet.
+- [Odd subtraction games with one pass](FiniteMathNotes20261204/OddSubtractionPass.md) gives the Grundy values and sharp thresholds for both pass conventions. [Wall–sink duality](FiniteMathNotes20261204/WallSinkDuality.md) proves the reflection identity for all additive three-move rulesets.
+- [Generalized pancake cycles](FiniteMathNotes20261204/PancakeCycles.md) determines the odd girth of the undirected graphs and the short directed cycle lengths for two pancakes. [Directed odd girth](FiniteMathNotes20261204/DirectedOddGirth.md) gives the corresponding exact classification for directed graphs.
+<!-- finite-math-notes-20261204:end -->
