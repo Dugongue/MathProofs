@@ -4251,3 +4251,8 @@ A deterministic polynomial-time many-one reduction sends special-linear three-te
 <!-- matrix-square-budgets:start -->
 - [Exact width and product budgets for two-by-two multiplication](MatrixSquareBudgets/Budgets.md). The minimal budget pairs are seven products with three registers and eight products with two. A bound on the split quadrics in an optimal square span gives a rectangular lower bound and an exact first nonempty census of eight over the integers and rationals. Includes the classification-based proof, exact minor calculations, and Lean checks of the finite line count and the integer program.
 <!-- matrix-square-budgets:end -->
+
+
+<!-- matrix-census-three:start -->
+- [Ordinary matrix multiplication at excess three](MatrixCensusThree/Census.md). Product lower bounds exclude all inner dimensions above two and all outer dimensions above three on the new layer. A three-register integer program gives forty certified cumulative tuples. Seventeen entries remain undecided.
+<!-- matrix-census-three:end -->
