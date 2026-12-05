@@ -4081,3 +4081,8 @@ A deterministic polynomial-time many-one reduction sends special-linear three-te
 - [Lovász theta of alternating-forms graph powers](HexagonMathematicalCrossovers/AlternatingFormsTheta.md). The optimized ratio and Delsarte bounds agree at every rank distance, with an explicit optimal polynomial. In odd dimension the zero-error bound is attained, and a pair of complementary channels gives an exact one-shot gain of $q$.
 - [Illumination of capped cubes](HexagonMathematicalCrossovers/CappedCubeIllumination.md). Exact fractional illumination across the cap range, a covering-array identity and a linear-to-superlinear transition in ordinary illumination.
 <!-- hexagon-mathematical-crossovers:end -->
+
+
+<!-- fixed-slice-tensor-algorithms:start -->
+- [Fixed-slice tensor isomorphism and integral pencil algorithms](ConditionalTensorAlgorithms/PROOFS.md). Written proofs of randomized polynomial-time fixed-slice tensor isomorphism at binary-specified extension degree, and deterministic consequences under the total-language equality P = BQP.
+<!-- fixed-slice-tensor-algorithms:end -->
