@@ -4068,3 +4068,8 @@ A deterministic polynomial-time many-one reduction sends special-linear three-te
 <!-- matrix-readout-splitting:start -->
 - [Splitting matrix multiplication output coordinates](MatrixReadout/MatrixReadout.lean). The Lean theorem proves that selecting private monomial coefficients gives a right inverse to the output coefficient matrix and splits the live register module.
 <!-- matrix-readout-splitting:end -->
+
+
+<!-- matrix-product-primitive-rows:start -->
+- [Primitive multiplication rows](MatrixProductPrimitiveRows/Normalization.md). Integer and rational matrix multiplication programs admit primitive integral affine rows before every paid product at the original product and register budgets. The note proves the program transformation and includes the Lean proof of rational row factorization.
+<!-- matrix-product-primitive-rows:end -->
