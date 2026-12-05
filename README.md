@@ -3629,6 +3629,13 @@ The algorithmic and geometric proofs are written in the Lean source comments. Le
 
 <!-- problem-classes-common-domain:start -->
 - [Problem classes over a common domain](ProblemClassesOverACommonDomain/Proof.md). Problems sharing their inputs are characters of the probe monoid, told apart by their values. Mixtures decompose for an exact observer, comparison is target isomorphism, and restricting the domain is an adjoint change of variable. Counting homotopy classes of maps is equivalent to weighted counting into the free loop components. Written proofs, not independently audited; the general theorems are classical arguments. [Tractable regions](ProblemClassesOverACommonDomain/TractableRegions.md): the tractable problems of a relational class are the points on one face of a cone of linear inequalities among homomorphism counts (given the Dyer–Richerby dichotomy), and hardness is prime for products.
+- [Problem classes: four further laws](ProblemClassesFurtherLaws/README.md). Four laws, crossed with the defect-order, Fourier-square, high-girth Weak ETH and regular-graph folders:
+  - cycle-weighted permanents form a counting class, with a dichotomy (FP iff a rescaled determinant), a face cut out by linear deficiencies, and no hardness cancellation in fixed finite mixtures;
+  - an integrality law for local Smith counts, which separates them from the tractable face (S₃ cosets give the ratio 3/2);
+  - an exact unconditional phase diagram min(θ, 1−γ) for the high-girth SAT family, with counting, and a near-unanimity backdoor exchange rate;
+  - the coordinate ring of homomorphism counts on d-regular inputs, plus the law that polynomial relations on sum-closed target sets are linear.
+
+  Written proofs, not independently audited. The dichotomy's hardness at cycle weight −2 reduces to the open Mertens–Moore conjecture on the fermionant, so that corner is ⊕P-hard only.
 <!-- problem-classes-common-domain:end -->
 
 
