@@ -3993,3 +3993,16 @@ The written proofs and formal component lemmas establish restricted algorithmic 
 <!-- six-row-permanent-exact:start -->
 - [The six-row permanent has Segre border rank 32](RankAndBorderRank/SixRowPermanentExact.md). Geometric border rank with one factor per row equals 32 in characteristic zero, in characteristic two, and outside a finite set of odd primes. The written proof includes a reproducible finite-field rank certificate.
 <!-- six-row-permanent-exact:end -->
+
+
+<!-- lens-literature-crossovers:start -->
+### Literature crossovers for Lens obstruction repair
+
+These proofs connect exact Lens deletion costs to geometric lifting, decoding, regular zero counts, finite valued constraints, and local coefficient cohomology. Weighted Hopf repair is polynomially equivalent to minimum unsatisfied integer linear equations. Weighted twistor repair is equivalent to minimum unsatisfied quadratic integer equations, and agrees with Hopf repair on 2-connected sources.
+
+Branched simplicial CSS complexes realize binary nearest-codeword cost in a supplied logical coset even at zero syndrome, while ordinary binary syndrome decoding stays polynomial on the same family. Minimum regular-zero counts realize a different exact integer objective, with a sharp two-versus-three face-incidence threshold. Finite abelian coset relations and finite Postnikov face data also admit exact geometric or valued-constraint translations.
+
+The accompanying literature comparison identifies the arXiv and Hexagon sources used in the proofs and separates the objectives they treat. Lean checks the private integer slack identity and the shear identity for local transport.
+
+[Mathematical proofs and Lean certificate](LensLiteratureCrossovers/ObstructionTranslations.lean)
+<!-- lens-literature-crossovers:end -->
