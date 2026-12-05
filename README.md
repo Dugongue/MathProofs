@@ -3806,3 +3806,8 @@ Written proofs with the exact statements and references to their source results.
 <!-- portfolio-crossover-theorems-iii:start -->
 - [Crossover theorems III](PortfolioCrossoverTheoremsIII/README.md). Exact local-ring and finite-field determinant counts, sparse rank-three universality, Dehn-filling extensions, quantum interval and qubit entanglement, coercive Hamiltonian identifiability, characteristic profiles of proof degree, and Clifford sixth moments.
 <!-- portfolio-crossover-theorems-iii:end -->
+
+
+<!-- manin-lens-coherent-extensions:start -->
+- **[Coherent extension on periodic spaces](ManinLensCoherentExtensions/CoherentExtensions.md)**. A fixed sphere probe realizes every computable pruning rank. Extension on fixed cyclic covers and integral rank-three Gram completion are lightface analytic-complete even when every finite window extends. The full integral matrix and Heisenberg solution spaces realize the branches of any recursive tree times Baire space. Written proofs and three Lean-checked component theorems.
+<!-- manin-lens-coherent-extensions:end -->
