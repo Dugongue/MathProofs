@@ -3893,3 +3893,19 @@ The global statements have written proofs. The Lean companions check supporting 
 - [Supplied Gaussian observations](IsingFactorExtensions20261204/PlantedPosteriors.md). Exact posterior sampling at the signed critical coupling for planted fields, including adaptive observation transcripts.
 The probabilistic and computability theorems have written proofs.
 <!-- ising-factor-extensions-20261204:end -->
+
+
+<!-- mathematical-crossovers-iii:start -->
+## Mathematical crossovers III
+
+- [Protected matrix-field repair](MathematicalCrossoversIII/ProtectedMatrixRepair.lean) gives an inclusive criterion for invertible perturbations of prescribed determinant sign and an exact criterion for variable multiples of a partial isometry.
+- [Spherical repair costs](MathematicalCrossoversIII/SphericalRepairCost.lean) identifies the exact distance to the obstructed orientation for scaled radial projectors.
+- [Clone-free normalized quartics](MathematicalCrossoversIII/CloneFreeQuartic.lean) computes the exact sphere minimum from the clique number and gives a positivity reduction in dimension twice the number of graph vertices.
+- [Full-support determinant subgroups](MathematicalCrossoversIII/FullSupportDeterminants.lean) gives explicit tensors for the four missing lines over F₄ and extends the many-one ordering to all 28 determinant subgroups.
+- [Skew tableaux in logspace](MathematicalCrossoversIII/SkewTableauxLogspace.lean) allows inner Durfee rank up to 2^{O(√log N)} via modular small determinants.
+- [Weighted graph recovery](MathematicalCrossoversIII/WeightedBoundedDegree.lean) gives a finite-alphabet criterion from bounded-degree homomorphism sums, with near-matching examples.
+- [Commuting path counts](MathematicalCrossoversIII/CommutingPathCounts.lean) recover factorization types, including multiplicities, and give a rational zeta product and an arithmetic-equivalence criterion.
+- [Sublinear Frobenius pinning](MathematicalCrossoversIII/SublinearFrobeniusPinning.lean) restricts semilinear code equivalences to a prescribed Galois coset with sublinear additive dimensions and an exact witness-extension count.
+
+The main results have written proofs. The Lean companions check supporting statements.
+<!-- mathematical-crossovers-iii:end -->

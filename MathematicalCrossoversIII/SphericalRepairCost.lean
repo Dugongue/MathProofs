@@ -1,0 +1,9 @@
+/-!
+# Exact orientation cost for a scaled spherical projector
+
+Let t be any nonnegative continuous semialgebraic function on S^{2a}, with a≥1, and let F(x)=t(x)xxᵀ in real ambient dimension 2a+1. The distance of this field to continuous negative-determinant fields is exactly min t. If min t>0, no negative repair attains that error. Positive repairs exist at every positive error.
+
+Indeed if 0<ε≤min t then all points are protected by the inclusive angular criterion. A negative repair would force a negative automorphism of TS^{2a}, impossible because its Euler number is 2. If ε>min t then A={t≥ε} is a proper closed subset. Choose p outside A. On the contractible punctured sphere S^{2a}∖{p}, take a continuous unit tangent vector, and reflect through its orthogonal hyperplane in the ambient Euclidean space. The resulting negative orthogonal map fixes the radial line and acts by a negative isometry on its tangent complement. Because its domain is contractible, its restriction to A is homotopic to a constant map into the negative component of O(2a+1). The homotopy extension property holds for the compact semialgebraic pair. The variable-multiple repair theorem therefore constructs a negative repair at error at most ε. Adding a positive scalar identity gives arbitrarily close positive repairs.
+
+More generally let m≥1 and F(x)=t(x)x e₁ᵀ on S^m with the same hypotheses on t. For a parallelizable sphere both signs can be repaired at arbitrarily small error by adding a small signed complementary bundle identification. On every nonparallelizable sphere the distance to either sign is min t, with no repair at the threshold if that minimum is positive. For subthreshold ε the entire sphere is protected and an isomorphism between the trivial kernel and the tangent cokernel would be a framing. Above the threshold, a framing on the punctured sphere gives the same nullhomotopic orthogonal completion, of either sign, and hence gives the repair.
+-/
