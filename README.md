@@ -4104,3 +4104,8 @@ A deterministic polynomial-time many-one reduction sends special-linear three-te
 <!-- fixed-slice-transporter-transfers:start -->
 - [Deterministic fixed-slice tensor isomorphism](FixedSliceTransporterTransfers/DETERMINISTIC.md), including binary extension degrees. [Descent and sparse certificates](FixedSliceTransporterTransfers/DESCENT-AND-CERTIFICATES.md), [group and quiver applications](FixedSliceTransporterTransfers/APPLICATIONS.md), [extension and approximation thresholds](FixedSliceTransporterTransfers/THRESHOLDS.md), and [further restricted cases](FixedSliceTransporterTransfers/FURTHER.md).
 <!-- fixed-slice-transporter-transfers:end -->
+
+
+<!-- quantum-memory-observation-horizon:start -->
+- [Observation horizons for stationary quantum memory](QuantumMemoryHorizon/README.md). Written proofs give leading constant one for primitive sources and binary irreducible sources, the exact qubit horizon, and quantitative phase discrimination bounds.
+<!-- quantum-memory-observation-horizon:end -->
