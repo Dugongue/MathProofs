@@ -4361,3 +4361,8 @@ These written proofs give eight results for bilinear equations, sphere-map exten
 
 The headline arguments are written proofs. Companion Lean files give the stated discrete and algebraic identities.
 <!-- manin-lens-exact-realizations:end -->
+
+
+<!-- seven-row-permanent-simultaneous-poles:start -->
+- [Simultaneous poles for the seven-row permanent](RankAndBorderRank/SevenRowSimultaneousPoles.md). Five marked summands admit pole-depth and common-factor tests that exclude some length-63 degenerations. With three shared grouped factors the exclusion handles arbitrary orders and arbitrary cancellations. The unrestricted equality remains open.
+<!-- seven-row-permanent-simultaneous-poles:end -->
