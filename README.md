@@ -3959,3 +3959,8 @@ These written proofs give witness-preserving reductions from arithmetic and geom
 - [Determinant and permanent border rank extensions](BorderPartitionRankFrontiers/GroupedMinors.md). Written proofs give exact grouped-minor and three-slot mixed-discriminant ranks, optimal quartic permanent layouts, exact homogeneous border strength for modular distinctness forms and degree-restricted prime-power determinants, and sharp weighted two-cut and three-cut identity-tensor exponents using Euclidean tensor prices.
   [Permanent layouts](BorderPartitionRankFrontiers/PermanentRigidity.md) · [Distinctness strength](BorderPartitionRankFrontiers/DistinctnessStrength.md) · [Determinant strength](BorderPartitionRankFrontiers/DeterminantStrength.md) · [Restricted crossings](BorderPartitionRankFrontiers/RestrictedCrossings.md)
 <!-- border-partition-rank-frontiers:end -->
+
+
+<!-- all-modulus-hyperbolic-congruence:start -->
+**All-modulus congruence of closed hyperbolic three-manifolds.** A written proof derives orientation-preserving isometry from all-modulus weak congruence, using the 2026 profinite rigidity preprints. Twisted Dijkgraaf–Witten invariants recover the oriented completion, and the note proves the exact surgery modulus for each finite gauge theory. [Proofs and scope](HyperbolicCongruence/FunarCongruence.md)
+<!-- all-modulus-hyperbolic-congruence:end -->
