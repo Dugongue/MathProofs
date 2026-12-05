@@ -3811,3 +3811,8 @@ Written proofs with the exact statements and references to their source results.
 <!-- manin-lens-coherent-extensions:start -->
 - **[Coherent extension on periodic spaces](ManinLensCoherentExtensions/CoherentExtensions.md)**. A fixed sphere probe realizes every computable pruning rank. Extension on fixed cyclic covers and integral rank-three Gram completion are lightface analytic-complete even when every finite window extends. The full integral matrix and Heisenberg solution spaces realize the branches of any recursive tree times Baire space. Written proofs and three Lean-checked component theorems.
 <!-- manin-lens-coherent-extensions:end -->
+
+
+<!-- manin-lens-exact-branch-spaces:start -->
+- **[Exact branch spaces and the affine threshold](ManinLensExactBranchSpaces/ExactBranchSpaces.md)**. One affine relation per phase has split lattice fibers. Two stationary affine alternatives realize every effectively closed Baire-space witness set exactly. Applications give a unique integral rank-three Gram completion of halting-set degree, exact relative classes into the sphere, and a sharp Smith invariant for the number of hidden coordinates. Written proofs and six Lean-checked component theorems.
+<!-- manin-lens-exact-branch-spaces:end -->
