@@ -1,0 +1,61 @@
+# Geographic counting and the fixed-power SAT threshold
+
+The algorithmic target is deterministic worst-case 3-SAT in time \(2^{O(n^{1-\varepsilon})}\operatorname{poly}(L)\) for an absolute \(\varepsilon>0\), where \(n\) counts variables and \(L\) is the input length. This note proves a coefficient-counting theorem for an explicitly supplied representation, an obstruction for the binary robust information retrieval interface, and an integer-linear \(q\)-ary alternative. A compiler for general bounded-occurrence 3-SAT remains open. [Brunner et al., Lemma 2.2 and Theorem 2.4](https://arxiv.org/abs/2611.02650)
+
+## Exact counting from marked local terms
+
+Let \(x\in\{0,1\}^N\). The input representation supplies an additive integer hint
+\[
+h(x)=\sum_{v=1}^N h_v(x_v),
+\qquad
+0\le h_j(x)\le H_j.
+\]
+Each contribution is coordinatewise nonnegative. The hint's containing box has \(\prod_j(H_j+1)\le 2^\beta\) points. It also supplies \(u\) partitions of the variables, with at most \(B\) variables in any bucket. For any candidate hint \(\eta\), each Boolean constraint indicator at a consistent input \(h(x)=\eta\) is represented by a sum
+\[
+F_i(x,\eta)=\sum_{\ell=1}^{A_i} f_{i,\ell}(x,\eta),\qquad A_i\le A.
+\]
+The terms are integer-valued, have polynomial bit size, and are evaluable in polynomial time from \(\eta\) and their at most \(K\) declared variables. Include polynomial-size descriptions of the partitions, supports and evaluations as part of the representation. For each constraint \(i\) and partition \(a\), designate a bucket. An atom is bad in mode \(a\) if it uses any variable outside that bucket. Each atom is bad in at most \(t\) modes. Set \(e=\lfloor mt/u\rfloor\), where \(m\) is the number of factors.
+
+**Counting theorem.** The representation determines the exact satisfying-assignment count in deterministic time
+\[
+2^{O(B+\beta+Ke+(e+u+1)\log(mA+2))}\operatorname{poly}(L'),
+\]
+where \(L'\) is the length of the represented input. Hint contributions can mix arbitrary buckets. No locality assumption is needed for the support of a bad atom beyond \(K\).
+
+To prove this, fix \(\eta\) and replace each atom by that atom times \(\prod_{a\text{ bad}}z_a\). A product term chooses one atom per factor, so the sum of its \(z\)-degrees is at most \(mt\). Charge its contribution to the **first** coordinate with degree at most \(e\). For a fixed coordinate \(a\), enumerate at most \(e\) distinct exceptional factors together with one bad atom per exceptional factor. The number of choices is bounded by \((1+mA)^{e+1}\). Fix values of the at most \(Ke\) variables in those chosen atoms' supports. Evaluate their now constant weights and markers. For each remaining factor discard its bad atoms in coordinate \(a\). All terms of that factor now use the same bucket. Sum over the assignments within each bucket, including the hint monomial \(\prod_j y_j^{\sum_{v\text{ in bucket}}h_v(x_v)_j}\). Each fixed variable contributes to the hint only in its own bucket. Multiply the bucket sums and the exceptional weights. Select \(y^\eta\) and keep only \(z\)-degree vectors whose first small coordinate is \(a\). This enforces the hint and charges each product term exactly once, including when different product terms contribute with opposite signs to the same coefficient.
+
+Each bucket enumeration costs \(2^B\) assignments. The coefficient array has at most \((m+1)^u2^\beta\) slots. Naive convolution squares this size and suffices. Coefficient bit lengths remain polynomial in the input description and in \(N,m,\log A\), by the bound on the total number and sizes of signed summands. Enumerating all \(\eta\), coordinates, and exceptional selections gives the stated time. The same coefficient argument applies to rational atoms that admit a single polynomial-bit common scaling per factor. This generalizes the relevant counting mechanism of the binary GIR method by carrying additive advice in the coefficient array. [Mazor and Pass, §§2 and 4](https://eccc.weizmann.ac.il/report/2026/347/download/)
+
+**Fixed-power consequence.** For \(m=O(N)\), it suffices to supply such a representation with \(K=O(1)\), \(A=N^{O(1)}\), \(B,\beta,u=O(N^{1-\kappa})\) and \(t/u=O(N^{-\kappa})\) for one \(\kappa>0\). The evaluator then costs \(2^{O(N^{1-\kappa}\log N)}\operatorname{poly}(L')\). A uniform compiler within the same bound on every occurrence-at-most-three 3-CNF would refute Weak ETH. In fact, apply quantitative sparsification to the original input with parameter \(n^{-\gamma}\). It produces at most \(2^{n^{1-\gamma}}\) formulas with at most \(n^{1+C\gamma}\) clauses for a fixed \(C\), up to harmless constant factors. Replace each variable occurrence by its own copy and add a cycle of directed implications between the copies. The cycle forces equality and every copy now occurs at most three times. It costs \(O(n+m)\) variables and clauses on each branch. Choose \(\gamma>0\) so that \((1+C\gamma)(1-\kappa/2)<1\), absorbing the logarithm into \(N^{\kappa/2}\). The overhead of all branches still has a fixed power saving. This is a sufficient target on a specified graph and formula class. Its hypothesis requires an explicit uniform compiler. [Brunner et al., Lemma 2.2](https://arxiv.org/abs/2611.02650) [Mazor and Pass, Lemma 10](https://eccc.weizmann.ac.il/report/2026/347/download/)
+
+## A block-local CNF with dense parity couplings
+
+A concrete positive case of additive locality is a block-local CNF with global XOR checks. To state it precisely, partition the input variables into blocks of size at most \(B\). Every OR clause lies in one block, while the XOR system \(Hx=b\) can use variables from every block. Reduce the system to independent rows by Gaussian elimination, or return zero if it is inconsistent. Let \(r\) be its rank. For each block \(j\), enumerate its satisfying assignments and tabulate the number \(f_j(s)\) producing syndrome \(s=H_jx_j\in\mathbb F_2^r\). The required count is the entry at \(b\) of the XOR convolution of these tables. The Walsh–Hadamard transform diagonalizes convolution and uses \(O(r2^r)\) additions per table. Taking products of transforms and applying the inverse gives a deterministic \(2^{O(\max(B,r))}\operatorname{poly}(L)\)-time exact count. The integer transform and product bit lengths are polynomial in the number of input variables. This case allows dense cross-block interactions. It also gives ordinary 3-CNF examples when supplied with a gate decomposition of the parity layer, since the standard width-three XOR gate encoding has a unique extension. The decomposition is part of the input to this algorithm. [Esmer et al., generalized convolution](https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.IPEC.2022.12) [Gwynne and Kullmann, XOR constraints in CNF](https://arxiv.org/abs/1309.3060)
+
+## Why the binary robust retrieval interface requires large blocks
+
+In the binary robust information retrieval component, receiver \(\sigma(i)\in\{0,1\}^u\) may read entry \(j\) directly only if their addresses differ in at least \((1-\delta)u\) coordinates. Connect every pair meeting that condition, forming a graph on \(M\) entries. Any odd cycle of length \(\ell\) must have at least one equality edge in each coordinate. Every edge contributes at most \(\delta u\) equal coordinates, so \(\ell\ge 1/\delta\).
+
+For \(0<\delta\le 1/8\), let \(R=\lfloor1/(4\delta)\rfloor\). Every radius-\(R\) ball in every induced subgraph is bipartite. Otherwise some edge joins vertices at the same parity level of a BFS tree and gives an odd cycle of length at most \(2R+1<1/\delta\). At each step choose a vertex in the remaining graph and examine its nested balls \(B_0,\ldots,B_R\). There is an \(i<R\) with \(|B_{i+1}|\le M^{1/R}|B_i|\) by multiplying the successive ratios. Keep \(B_i\) and remove \(B_{i+1}\) from the remaining graph. No two kept balls are adjacent. Thus at least \(M^{1-1/R}\) vertices belong to an induced union of bipartite graphs. Choosing their larger color classes gives an independent set of size at least \(M^{1-1/R}/2\).
+
+Fix all database bits outside that independent set to zero. Each receiver in the set sees fixed zero side data, so the hint must distinguish all assignments on the independent set. Any exact fixed-length hint therefore costs at least \(M^{1-1/R}/2\) bits, including nonlinear hints. The independent-set step is the standard index-coding lower bound. Applied to far binary addresses, it implies a hint of \(\delta M\) bits needs \(\log M\ge R\log(1/(2\delta))\). Consequently polynomial-size blocks with \(\delta=N^{-\varepsilon}\), for any fixed \(\varepsilon>0\), cannot attain the same binary retrieval contract regardless of address dimension. This conclusion uses independently specifiable database bits and leaves correlated or graph-dependent replacement interfaces separate. [Bar-Yossef et al., Index Coding with Side Information](https://webee.technion.ac.il/people/zivby/papers/indexing/indexing.full.pdf) [Mazor and Pass, Definitions 5 and 7](https://eccc.weizmann.ac.il/report/2026/347/download/)
+
+## An integer-linear \(q\)-ary alternative
+
+On \(\mathbb F_q^u\), for prime-power \(q\ge u\), fix \(u\) distinct evaluation points. Let \(C\) consist of the evaluation vectors of polynomials of degree at most \(t<u\). Distinct vectors in one coset of \(C\) agree in at most \(t\) coordinates since a nonzero polynomial of degree at most \(t\) has at most \(t\) roots. Broadcast the integer sum of the \(q^{t+1}\) data bits in each coset. A receiver subtracts the other entries in its coset to recover its bit. This is the classical index-coding clique-cover construction with Reed–Solomon cosets. It uses at most
+\[
+q^{u-t-1}\left\lceil\log_2(q^{t+1}+1)\right\rceil
+\]
+advice bits for \(q^u\) data bits. The hint is additive over the integers and can be used directly by the counting theorem if a locality assignment is supplied. For fixed \(u\) and \(t=0\), taking \(q\) on the scale \(\delta^{-1}\log(1/\delta)\) gives polynomial-size blocks whose advice fraction is at most \(\delta\). Constant words give the \(t=0\) code. In a \(q\times q\) grid, its cosets are shifted diagonals. The related row/column formula
+\[
+D_{ij}=\mathrm{row}_i+\mathrm{col}_j-\mathrm{total}
+       +\sum_{r\ne i,\ s\ne j}D_{rs}
+\]
+also works over the integers, with more side reads. The parameters here concern a different address alphabet and a different far-neighbor relation. [Haviv, minrank and clique cover](https://arxiv.org/abs/1806.00638) [Reed and Solomon, polynomial evaluation construction](https://doi.org/10.1137/0108018)
+
+The simplest symmetric lift has a precise limitation. For a coset with at least three active occurrences, let \(a_i\) be the variable's bucket word and \(b_i\) the predicate's bucket word. If for every ordered pair \(i\ne j\) we require \(d_H(a_j,b_i)\le r\), then \(d_H(a_i,b_i)\le3r\). Indeed, choose distinct \(j,k\) different from \(i\) and use \(a_i,b_j,a_k,b_i\). If all occurrences lie in such cosets, averaging yields a coordinate with at most \(3rm/u\) original crossings. Branch on the variables of those crossing occurrences and evaluate the resulting separate buckets by enumeration. This already costs \(2^{O(B+rm/u)}\operatorname{poly}(L)\) without the hints. To make the \(q\)-ary route useful beyond this existing locality, the side reads must have asymmetric supports or exploit correlations explicitly. The marked-term theorem permits either provided the compiled atoms and their individual bad-mode counts meet its bounds.
+
+## Finite checks
+
+Exhaustive integer reconstructions for all binary-valued grids of side \(2,3,4\) checked \(1\,053\,248\) target cells against both the row/column and shifted-diagonal formulas. On 64 four-variable controls formed from six supported XOR predicates, direct counts for each total Hamming-weight hint matched the marked-coefficient counts with the first-small-coordinate assignment. On \(65\,536\) parity-coupled four-variable controls, all four output syndrome counts agreed between enumeration and the block convolution. These controls compare identities on finite instances. The general proofs above use the algebraic argument, the odd-cycle count, and the ball decomposition.
+

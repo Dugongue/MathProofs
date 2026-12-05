@@ -3685,3 +3685,8 @@ The algorithmic and geometric proofs are written in the Lean source comments. Le
 <!-- tensor-determinant-powers:start -->
 - [Synchronized scalar determinant corrections](TensorDeterminantPowers/DeterminantPowers.lean). The Lean theorem characterizes when individual power equations in a commutative group admit simultaneous solutions whose product is one, and proves the Bézout correction.
 <!-- tensor-determinant-powers:end -->
+
+
+<!-- weak-eth-high-girth:start -->
+- [A high-girth target equivalent to refuting Weak ETH](WeakETHHighGirth/README.md). A quantitative reduction in both directions, an independent Lean check of Boolean implication projection, and conditional counting, machine-simulation and lower-bound routes.
+<!-- weak-eth-high-girth:end -->
