@@ -4125,3 +4125,8 @@ A deterministic polynomial-time many-one reduction sends special-linear three-te
 <!-- matrix-multiplication-budgets:start -->
 - [Standard multiplication and register budgets for matrix multiplication](MatrixMultiplicationBudgets/Budgets.md). Every fixed budget admits a finite test on matrix dimensions. For a length-d dot product in the stated straight-line model, the simultaneous minima are d nonscalar multiplications and min(d,2) temporary registers.
 <!-- matrix-multiplication-budgets:end -->
+
+
+<!-- shortlex-predicate-boundary:start -->
+- [Shortlex canonization under local predicates](ShortlexPredicateBoundary/README.md). Written proofs classify all 256 individual ternary Boolean predicates at read two, all finite symmetric libraries at read two, and the binary arity/read boundary. Seven supporting lemmas are checked in Lean.
+<!-- shortlex-predicate-boundary:end -->
