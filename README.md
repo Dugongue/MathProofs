@@ -3852,3 +3852,18 @@ Written proofs with the exact statements and references to their source results.
 <!-- finite-math-lean-20261204:start -->
 - [Odd subtraction games with one pass](FiniteMathLean20261204/OddSubtractionPass.lean) formalizes the formulas and boundary conditions when the pass is available precisely at heaps admitting a subtraction. [Generalized pancake graphs](FiniteMathLean20261204/PancakeNineCycle.lean) formalizes the nine-cycle construction, the parity transfer, and two-pancake consequences.
 <!-- finite-math-lean-20261204:end -->
+
+
+<!-- mathematical-crossovers:start -->
+## Mathematical crossovers
+
+- [Fourier holonomy and maximum defect](MathematicalCrossovers/FourierHolonomy.lean) gives a tight frame and an exact phase-group classification. The Fourier square on a 9-element vector space has 3²⁸ normalized maximum-defect parameters.
+- [Determinant-one quiver equivalence](MathematicalCrossovers/QuiverDeterminants.lean) gives exact orbit splits and extension periods, with polynomial extension-degree bounds for full special-linear equivalence of two-slice tensors.
+- [Fractional biclique covers](MathematicalCrossovers/FractionalCover.lean) gives sharp-order compression below fractional cover cost four.
+- [Cauchy permanents](MathematicalCrossovers/CauchyPermanent.lean) gives a leading congruence from sorted p-adic input orders and exact valuation criteria.
+- [Fair reflected channels](MathematicalCrossovers/FairReflectedChannels.lean) gives an exact cone criterion, matching proper-coordinate marginals, and a [sharp synchronization distance](MathematicalCrossovers/RotatedTriangle.lean).
+- [Bounded-head lifts](MathematicalCrossovers/BoundedHeadLifts.lean) counts and constructs anchored epimorphic lifts in polynomial Cayley-table time for bounded simple head multiplicity.
+- [Signed Schatten moments](MathematicalCrossovers/SchattenMoments.lean) gives one ordering with sharp fourth-moment prefix bounds for equal-norm matrices.
+
+The files include written proofs and Lean companions for the cyclic multiplier, determinant correction, weighted antichains, integer permanent congruences, fair reflection, sharp three-spin distance, and uniform subset deletion.
+<!-- mathematical-crossovers:end -->
