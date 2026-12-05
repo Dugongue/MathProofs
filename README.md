@@ -4322,3 +4322,8 @@ A deterministic polynomial-time many-one reduction sends special-linear three-te
 <!-- falling-factorial-mixed-discriminant:start -->
 - [Falling-factorial maps and mixed discriminants](FallingFactorialMixedDiscriminant/FallingFactorialMixedDiscriminant.lean). The mixed discriminant scales by the product of two weighted Vandermonde determinants. All mixed discriminants vanish under the map exactly when either list of nodes contains zero or a repeated node. The proofs import [PaperLib at its pinned revision](https://github.com/google-deepmind/formal-papers/tree/642cfe616ff9cac7357068d0bb3f4043ef4a7be6).
 <!-- falling-factorial-mixed-discriminant:end -->
+
+
+<!-- seven-row-permanent-criteria:start -->
+- [Lower-bound criteria for the seven-row permanent](RankAndBorderRank/SevenRowPermanentCriteria.md). A six-row tree of projected summand spans of dimension at most 22 forces geometric Segre border rank 64 in the restricted degeneration class in characteristics zero and two. An integral cluster of five marked terms gives another sufficient condition. The unrestricted equality remains open.
+<!-- seven-row-permanent-criteria:end -->
