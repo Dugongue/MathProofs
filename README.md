@@ -4317,3 +4317,8 @@ A deterministic polynomial-time many-one reduction sends special-linear three-te
 <!-- permanent-multiple-exterior-groups:start -->
 - [Multiple exterior groups for the row permanent](RankAndBorderRank/PermanentExteriorGroups.md). A disjoint block construction has an exact convolution rank formula. Shared diagonal groups admit a Fourier pairing formula. A rectangular polynomial pencil gives an unconditional binomial rank bound in characteristics zero and two. The unrestricted exponent question remains open.
 <!-- permanent-multiple-exterior-groups:end -->
+
+
+<!-- falling-factorial-mixed-discriminant:start -->
+- [Falling-factorial maps and mixed discriminants](FallingFactorialMixedDiscriminant/FallingFactorialMixedDiscriminant.lean). The mixed discriminant scales by the product of two weighted Vandermonde determinants. All mixed discriminants vanish under the map exactly when either list of nodes contains zero or a repeated node. The proofs import [PaperLib at its pinned revision](https://github.com/google-deepmind/formal-papers/tree/642cfe616ff9cac7357068d0bb3f4043ef4a7be6).
+<!-- falling-factorial-mixed-discriminant:end -->
