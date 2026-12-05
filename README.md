@@ -4063,3 +4063,8 @@ A deterministic polynomial-time many-one reduction sends special-linear three-te
 <!-- product-schedule-complexity:start -->
 - [Implementation cutoffs for matrix multiplication](ProductScheduleComplexity/ProductSchedules.md). Requiring zero, one or two outer-product terms to follow a guarded schedule gives graph reachability, NP-completeness and Halting-completeness on fixed two-by-two operands. The note proves the complexity reductions and includes a Lean proof of the coefficient criterion.
 <!-- product-schedule-complexity:end -->
+
+
+<!-- matrix-readout-splitting:start -->
+- [Splitting matrix multiplication output coordinates](MatrixReadout/MatrixReadout.lean). The Lean theorem proves that selecting private monomial coefficients gives a right inverse to the output coefficient matrix and splits the live register module.
+<!-- matrix-readout-splitting:end -->
