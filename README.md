@@ -4246,3 +4246,8 @@ A deterministic polynomial-time many-one reduction sends special-linear three-te
 - [Quadratic deviations for external permanent powers](RankAndBorderRank/NearBooleanQuadraticDeviations.md). Even inclusion-minimal punctual apolar schemes exponentially close in relative length to the Boolean scheme can force an exponential weighted rank sum for every compatible chart and choice of quadratic deviations. A row-determinant image criterion gives a sufficient repair on additional classes.
   [Exact punctual example](RankAndBorderRank/PunctualQuadraticCounterexample.md) · [Quadratic lift](RankAndBorderRank/QuadraticLifts.md) · [Row determinants](RankAndBorderRank/RowDeterminantContractions.md) · [Lean lemmas](RankAndBorderRank/QuadraticIsolationProof.md)
 <!-- permanent-quadratic-deviations:end -->
+
+
+<!-- matrix-square-budgets:start -->
+- [Exact width and product budgets for two-by-two multiplication](MatrixSquareBudgets/Budgets.md). The minimal budget pairs are seven products with three registers and eight products with two. A bound on the split quadrics in an optimal square span gives a rectangular lower bound and an exact first nonempty census of eight over the integers and rationals. Includes the classification-based proof, exact minor calculations, and Lean checks of the finite line count and the integer program.
+<!-- matrix-square-budgets:end -->
