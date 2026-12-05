@@ -3821,3 +3821,8 @@ Written proofs with the exact statements and references to their source results.
 <!-- weak-bsd-known-consequences:start -->
 - **[Weak BSD over Q: consequences of known theorems, and dead routes](WeakBSDKnownConsequences/README.md)**. The conjecture remains open and no case of analytic rank at least 2 is proved. Recorded: rank is at most the analytic rank whenever one Selmer corank is at most 3, hence for more than 99.19% of curves by height; the shape of any counterexample; the exact missing inputs of the Iwasawa route; the logical form of each half; and the routes tried, with the reason each fails. Written proofs, one internal hostile read, likely folklore.
 <!-- weak-bsd-known-consequences:end -->
+
+
+<!-- manin-lens-observation-faces:start -->
+- **[Which phase diagrams can a closed witness relation have?](ManinLensObservationFaces/ManinLensObservationFaces.lean)** Two propagation laws classify every finite diagram of closed, nonclosed F-sigma and non-F-sigma analytic projections on binary, integer-tagged binary and Baire tracks. The phase changes determine the least track types. All admissible diagrams can occur on the same joint solution space, and all proper determinant-coordinate views can hide the entire diagram. Written proofs with five Lean-checked component theorems.
+<!-- manin-lens-observation-faces:end -->
