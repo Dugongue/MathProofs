@@ -4073,3 +4073,11 @@ A deterministic polynomial-time many-one reduction sends special-linear three-te
 <!-- matrix-product-primitive-rows:start -->
 - [Primitive multiplication rows](MatrixProductPrimitiveRows/Normalization.md). Integer and rational matrix multiplication programs admit primitive integral affine rows before every paid product at the original product and register budgets. The note proves the program transformation and includes the Lean proof of rational row factorization.
 <!-- matrix-product-primitive-rows:end -->
+
+
+<!-- hexagon-mathematical-crossovers:start -->
+- [Newton strata of Fourier–Hadamard matrices](HexagonMathematicalCrossovers/NewtonStrata.md). A moment criterion for the lowest Newton polygon, exact inversion-stratum counts, and exponentially many distinct polygons realized by abelian varieties over the same prime field.
+- [Undecidable forecast maximization](HexagonMathematicalCrossovers/Forecast.md). A fixed reversible 1-dependent source with exact finite-order independence has a computable forecast supremum whose strict threshold and finite attainment are computably enumerable complete.
+- [Lovász theta of alternating-forms graph powers](HexagonMathematicalCrossovers/AlternatingFormsTheta.md). The optimized ratio and Delsarte bounds agree at every rank distance, with an explicit optimal polynomial. In odd dimension the zero-error bound is attained, and a pair of complementary channels gives an exact one-shot gain of $q$.
+- [Illumination of capped cubes](HexagonMathematicalCrossovers/CappedCubeIllumination.md). Exact fractional illumination across the cap range, a covering-array identity and a linear-to-superlinear transition in ordinary illumination.
+<!-- hexagon-mathematical-crossovers:end -->
