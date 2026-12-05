@@ -4155,3 +4155,9 @@ A deterministic polynomial-time many-one reduction sends special-linear three-te
 <!-- complementary-delta-matroids-shortlex:start -->
 - [Complementary delta-matroids and the arbitrary-arity shortlex dichotomy](ComplementaryDeltaMatroids/README.md). Two delta-matroid output fibers are always coverable. Written proofs extend two verified six-dimensional conditions to every arity and complete the read-two shortlex dichotomy.
 <!-- complementary-delta-matroids-shortlex:end -->
+
+
+<!-- permanent-laurent-weights:start -->
+- [Laurent weights in permanent degenerations](RankAndBorderRank/ExceptionalWeights.md). Sufficient conditions for the sharp all-size lower bound allow curved rows and arbitrarily large poles. The companion proofs give a determinant test, finite evaluation algebra, explicit polar examples, and integrality at length four for coalescent three-row arcs.
+  [Valuation cycles](RankAndBorderRank/ValuationCycles.md) · [Evaluation pairing](RankAndBorderRank/LaurentEvaluationPairing.md) · [Repeated-row moments](RankAndBorderRank/RepeatedRowMoments.md) · [Three rows](RankAndBorderRank/MinimalThreeRows.md)
+<!-- permanent-laurent-weights:end -->
