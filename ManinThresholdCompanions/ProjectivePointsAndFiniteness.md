@@ -42,7 +42,7 @@ $$\text{(E1)}\quad F(a,1-2z^2)=0,\qquad\text{(E2)}\quad \textstyle\sum_i a_i^2+z
 
 **Remarks.**
 - The compact case is Theorem A of [Top30InformalProofs/18/rational-separability.md](https://github.com/Dugongue/MathProofs/blob/main/Top30InformalProofs/18/rational-separability.md), which uses the same $\sqrt2$ device and records as open whether properness of the projective closure separates the projective problem from $\mathrm{HTP}(\mathbb Q)$. Lemma 1.1 answers that question: it does not.
-- Lemma 1.1 is short and is probably folklore among specialists in Hilbert's tenth problem. No priority is claimed for it. The theorems below do not depend on its novelty.
+- **Lemma 1.1 is not new.** B. Poonen, *Existence of rational points on smooth projective varieties*, J. Eur. Math. Soc. 11 (2009), arXiv:0712.1782, proves the stronger statement, for every number field, that deciding rational points on smooth projective geometrically integral varieties suffices for arbitrary varieties. In this repository, [HeadlineResearchProofs/ArithmeticProjectiveHypersurfaceFamily.md](https://github.com/Dugongue/MathProofs/blob/main/HeadlineResearchProofs/ArithmeticProjectiveHypersurfaceFamily.md), §1, already gives a many-one reduction over every global field of characteristic $\neq2$. Lemma 1.1 is an elementary alternative over $\mathbb Q$ using only Lagrange's theorem. The theorems below do not depend on its novelty.
 - The same proof works over a number field $K$ with a real place, with a prime $c$, $\sqrt c\notin K$, in place of $2$ and Siegel's four-square theorem for totally positive elements in place of Lagrange. This is used in [HomogeneousBilinear.md](HomogeneousBilinear.md), Theorem 3.
 
 ---

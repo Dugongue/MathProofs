@@ -62,9 +62,9 @@ In particular $\mathrm{HB}(I_1)\equiv_m\mathrm{HTP}(\mathbb Q)$; $\mathrm{HB}(B_
 **Theorem 3.** Let $K$ be a number field.
 1. $\mathrm{PB}(B_K)\equiv_m\mathrm{QPROJ}_\mathbb Z(K)\equiv_m\mathrm{PROJ}_\mathbb Z(K)$.
 2. If $K$ has a real place, these are $\equiv_m\mathrm{HTP}_\mathbb Z(K)$. In particular $\mathrm{PB}(I_1)\equiv_m\mathrm{HTP}(\mathbb Q)$.
-3. If $K$ is totally imaginary, only $\mathrm{PROJ}_\mathbb Z(K)\le_m\mathrm{HTP}_\mathbb Z(K)$ is known. The reverse direction is open.
+3. If $K$ is totally imaginary, the same equivalence holds, by a different device that is not proved here.
 
-**Status.** (1) and (2) proved; (2) uses Siegel's four-square theorem for totally positive elements when $K\neq\mathbb Q$ (not reread in the source). (3) open.
+**Status.** (1) and (2) proved; (2) uses Siegel's four-square theorem for totally positive elements when $K\neq\mathbb Q$ (not reread in the source). (3) by citation: [HeadlineResearchProofs/ArithmeticProjectiveHypersurfaceFamily.md](https://github.com/Dugongue/MathProofs/blob/main/HeadlineResearchProofs/ArithmeticProjectiveHypersurfaceFamily.md), §1 (every global field of characteristic $\neq2$), and Poonen, J. Eur. Math. Soc. 11 (2009); not rechecked here. An earlier version of this file listed (3) as open; that was an oversight.
 
 *Proof of $\mathrm{QPROJ}_\mathbb Z(K)\le_m\mathrm{PB}(B_K)$.* Let $Q_1,\dots,Q_s$ be quadratic forms in $X_0,\dots,X_N$. Take left unknowns $x_0,\dots,x_N$ and right unknowns $y_0,\dots,y_N$ in $\mathcal O_K$, with rows
 - proportionality: $x_\alpha y_\beta-x_\beta y_\alpha=0$ for all $\alpha<\beta$ (two terms, $\pm1$);
@@ -84,7 +84,7 @@ $\mathrm{PROJ}_\mathbb Z(K)\equiv_m\mathrm{QPROJ}_\mathbb Z(K)$ follows from Lem
 - Conversely let $f(x)=0$ with $x\in K^n$. Choose a rational $z$ near $1/\sqrt c$ with $z^2<3/4$ and $0<|b|<(2\max_\sigma|\sigma(x)|+1)^{-1}$, $\sigma$ running over the real embeddings, and put $a=bx$. Then $1-\sum a_i^2-z^2$ is totally positive, hence a sum of four squares in $K$ by Siegel's theorem (Siegel 1921, the Hilbert–Landau problem; not reread in the source). So the $s_k$ exist.
 - Homogenise with $X_0$. If $X_0=0$, (E2) gives $\sum a^2+z^2+\sum s^2=0$ in $K$, which at a real embedding forces every coordinate to be $0$. So the nontrivial zeros of the homogenised pair are exactly $V(K)$ up to scaling. This is the only use of the real place.
 
-*(3).* Over a totally imaginary $K$ every quadratic form in at least $5$ variables is isotropic: there is no real place, and $p$-adic forms in at least $5$ variables are isotropic (Hasse–Minkowski). So the bounding-quadric device has no anisotropic form to use. Whether $\mathrm{HTP}_\mathbb Z(K)\le_m\mathrm{PROJ}_\mathbb Z(K)$ holds for these $K$ is open. $\square$
+*(3).* Over a totally imaginary $K$ every quadratic form in at least $5$ variables is isotropic: there is no real place, and $p$-adic forms in at least $5$ variables are isotropic (Hasse–Minkowski). So the bounding-quadric device of (2) has no globally anisotropic form to use. The cited reduction instead uses a quaternary form anisotropic at one chosen place together with a denominator kept small at finitely many places. $\square$
 
 *Tests* ($\mathrm{PB}(I_1)$, quadric encoding of (1)).
 - $x^2+y^2=0$: rows $x_0y_1-x_1y_0=0$, $x_0y_0+x_1y_1=0$. Then $y=\mu x$ and $\mu(x_0^2+x_1^2)=0$, forcing $x=0$. Unsolvable, correctly.
