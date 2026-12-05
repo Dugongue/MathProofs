@@ -4161,3 +4161,8 @@ A deterministic polynomial-time many-one reduction sends special-linear three-te
 - [Laurent weights in permanent degenerations](RankAndBorderRank/ExceptionalWeights.md). Sufficient conditions for the sharp all-size lower bound allow curved rows and arbitrarily large poles. The companion proofs give a determinant test, finite evaluation algebra, explicit polar examples, and integrality at length four for coalescent three-row arcs.
   [Valuation cycles](RankAndBorderRank/ValuationCycles.md) · [Evaluation pairing](RankAndBorderRank/LaurentEvaluationPairing.md) · [Repeated-row moments](RankAndBorderRank/RepeatedRowMoments.md) · [Three rows](RankAndBorderRank/MinimalThreeRows.md)
 <!-- permanent-laurent-weights:end -->
+
+
+<!-- local-exchange-complementary-covers:start -->
+- [A local exchange proof for complementary delta-matroid covers](LocalExchangeCoverProof/README.md). A structural bridge proof and symbolic local exchange cases replace a census of six-input predicates. Lean checks the local-to-global argument and the normalized clause contradictions.
+<!-- local-exchange-complementary-covers:end -->
