@@ -4053,3 +4053,8 @@ A deterministic polynomial-time many-one reduction sends special-linear three-te
 <!-- pleccative-numbers:start -->
 - [Pleccative numbers](PleccativeNumbers/PleccativeNumbers.lean). A three-ray arithmetic containing the real line, with two additive inverses per nonzero number. The proofs classify associativity, the real-compatible sign product, distributivity, and division by a pleccative number.
 <!-- pleccative-numbers:end -->
+
+
+<!-- portfolio-crossover-theorems:start -->
+- [Crossover theorems](PortfolioCrossoverTheorems/README.md). The collection includes exact border partition ranks for the permanent and rectangular order-three tensors, exact rank-two arithmetic realization, all-field proof-degree bounds, determinant-constrained pencil counts, stationary entanglement undecidability, robust Bell identities, and arithmetic and topological count theorems.
+<!-- portfolio-crossover-theorems:end -->
