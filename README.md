@@ -3939,3 +3939,17 @@ These written proofs give dimension and source-class cutoffs, a modular decision
 <!-- nil-extension-one-circle:start -->
 **Undecidable Nil extension from one marked circle.** One fixed marked circle in a family of hyperbolic Dehn fillings gives a computably enumerable complete extension problem on every arithmetic progression. Every test target with finite first and second homotopy groups admits extension, and finite quantum and group observations cannot distinguish the answers. Written proof with published geometric and cohomological inputs. [Proof and literature](NilDehnFilling/NilExtensionOneCircle.md)
 <!-- nil-extension-one-circle:end -->
+
+
+<!-- stabilized-extension-reductions:start -->
+### Reductions to stabilized projective extension
+
+- [Exact reductions from finite-ring equations](StabilizedExtensionReductions/ArithmeticCupRealization.md).
+- [Counting primary classes in stabilized extension](StabilizedExtensionReductions/CountingProjectiveExtensions.md).
+- [Sharp parameter bounds for binary top obstructions](StabilizedExtensionReductions/ObstructionRank.md).
+- [Integer polynomial equations as manifold extension problems](StabilizedExtensionReductions/ManifoldPolynomialCompiler.md).
+- [Stabilized projective-bundle sections](StabilizedExtensionReductions/ProjectiveBundleSections.md).
+- [The rank-four line-subbundle dimension cutoff](StabilizedExtensionReductions/ClosedRankFourCutoff.md).
+
+These written proofs give witness-preserving reductions from arithmetic and geometric problems, a counting threshold, and sharp parameter bounds.
+<!-- stabilized-extension-reductions:end -->
