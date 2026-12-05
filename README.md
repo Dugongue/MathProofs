@@ -3707,3 +3707,20 @@ The algorithmic and geometric proofs are written in the Lean source comments. Le
 <!-- combinatorial-proof-transfers:start -->
 - **[Combinatorial proof transfers](CombinatorialProofTransfers/README.md)**. Exact isolation of a subgraph count in connected regular graphs, characteristic-dependent slice-rank rates for affine lines and fixed-union sunflowers, linear edit stability from Turán moments, and parsimonious binary rank-two matrix completion. Written proofs with Lean component checks.
 <!-- combinatorial-proof-transfers:end -->
+
+
+<!-- arxiv-extensions-20261204:start -->
+### Extensions of recent arXiv results
+
+Complete written proofs with references to the results they extend.
+
+- [Single equations in Baumslag–Gersten groups](ArxivExtensions20261204/BaumslagGerstenSingleEquation.md). Fixed-template computably enumerable completeness for every parameter d ≥ 2, and a fixed smooth homology 4-sphere extension problem.
+- [Temporal homomorphism counting](ArxivExtensions20261204/TemporalHomomorphismDichotomy.md). A parameterized dichotomy for loopless multigraph pattern classes with arbitrary temporal orders, and fixed-parameter tractable stars of unbounded toadwidth.
+- [Contraction of the asymptotic tensor spectrum](ArxivExtensions20261204/SpectrumContraction.md). A strong deformation to every singleton flattening rank, natural for characteristic-zero field embeddings.
+- [The flagged tetrahedral SIC](ArxivExtensions20261204/FlaggedTetrahedralSIC.md). The exact depolarizing visibility for projective simulation in every dimension, with a transition at dimension 49.
+- [Two-qubit anticorrelations](ArxivExtensions20261204/TwoQubitAnticorrelations.md). A matrix characterization and pure-strategy rigidity, with exact certification of each pure entangled two-qubit state from three outcomes per party.
+- [Weighted theta networks](ArxivExtensions20261204/ThetaCircuitComplexity.md). Exact division-free circuit complexity up to a graph-dependent factor, with matching matrix-multiplication specializations.
+- [Two-terminal circuit composition](ArxivExtensions20261204/TwoTerminalCircuitComposition.md). A sharp division-free composition bound for arbitrary branches with generic transfer matrices, with an integral cut certificate.
+- [Spherical sums with fixed fourth moment](ArxivExtensions20261204/SphericalFourthMomentExtremizers.md). Sharp maxima and minima for all even moments of order at least six, in every spherical dimension.
+- [Character dimensions for 3-manifolds](ArxivExtensions20261204/NonorientableCharacterDimensions.md). Higher-rank component dimension bounds under closed peripheral constraints, including mixed torus and Klein-bottle boundaries.
+<!-- arxiv-extensions-20261204:end -->
