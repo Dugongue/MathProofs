@@ -4203,3 +4203,9 @@ A deterministic polynomial-time many-one reduction sends special-linear three-te
 <!-- matrix-census-onset:start -->
 - [First nonempty matrix multiplication census](MatrixCensusOnset/Onset.md). The excess census over the integers or rationals first becomes positive at two. A Lean-checked three-register program gives eight feasible entries. The note also proves restriction lower bounds and periodicity for column-wise budget families.
 <!-- matrix-census-onset:end -->
+
+
+<!-- permanent-weight-face:start -->
+- [Weight faces of external permanent powers](RankAndBorderRank/FunctionalSelection.md). Explicit apolar schemes force the full weight face under chart and evaluator changes. A parity construction and grouped support reductions give subexponential replacement under stated hypotheses. Every optimal cactus scheme for a three-row external power is diagonal in each copy.
+  [Chart rigidity](RankAndBorderRank/ChartRigidity.md) · [Forced faces](RankAndBorderRank/ForcedWeightFaces.md) · [Parity reduction](RankAndBorderRank/ParityReduction.md) · [Grouped weight faces](RankAndBorderRank/GroupedWeightFaces.md)
+<!-- permanent-weight-face:end -->
