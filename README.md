@@ -4371,3 +4371,19 @@ The headline arguments are written proofs. Companion Lean files give the stated 
 <!-- paperlib-crossover-theorems:start -->
 - [PaperLib crossover theorems](PaperLibCrossovers/PaperLibCrossovers.lean) collects 100 Lean theorems. The results include a coefficient-perturbation bound for Taylor polynomials evaluated at the amplitude of a cubic normal form, a dyadic decomposition of a Slepian–Bangs information entry, and a signed-permanent formula for the change of oriented four-dimensional volume under a Kasteleyn-signed matrix. The proofs were checked with Lean 4.33.0, [Mathlib at its pinned revision](https://github.com/leanprover-community/mathlib4/tree/db584cd6d46c92f209a44c0f1c829460d327499d), and the imported files from [PaperLib at its pinned source revision](https://github.com/google-deepmind/formal-papers/tree/642cfe616ff9cac7357068d0bb3f4043ef4a7be6).
 <!-- paperlib-crossover-theorems:end -->
+
+
+<!-- manin-lens-sharp-thresholds:start -->
+### Manin and Lens exact realizations and sharp thresholds
+
+- [Universal incidence on one rational curve](ManinLensSharpThresholds/UniversalCurveIncidence.md). One fixed smooth projective variety for each arity at least three realizes every computably enumerable relation by an embedded rational curve of fixed degree, using the cited rational integrality theorem. All marked tuples admit such curves locally.
+- [Commuting automorphism reachability](ManinLensSharpThresholds/CommutingRankThreshold.md). Rank-one nilpotent displacements give decidability. Rank two gives a fixed hard action on an abelian variety whose projected orbit passes every finite congruence test on the marked targets.
+- [One solid torus marked in a hyperbolic source](ManinLensSharpThresholds/SingleSolidTorusNilSpectra.md). Central winding spectra for extension into a Nil circle bundle, with a sharp surface and three-manifold cutoff.
+- [Even-sphere manifold cutoff](ManinLensSharpThresholds/EvenSphereManifoldCutoff.md). Extension to the actual even sphere of dimension d is decidable through source dimension 2d, and c.e.-complete on a fixed closed (d−1)-connected source in dimension 2d+1.
+- [Planar area-preserving recurrence](ManinLensSharpThresholds/PlanarConservativeFibers.md). One rational piecewise-affine square map realizes exact effective G-delta recurrence sections on two literal Cantor axes. Dimension two is minimal.
+- [Small-kernel exterior quotients](ManinLensSharpThresholds/SmallKernelExteriorDecidability.md). Integral lifting with input congruences is decidable in arbitrary dimension when the kernel dimension is at most three. The five-dimensional nonzero curve-fiber case with kernel dimension four includes elliptic quintics.
+- [One-register analytic fibers](ManinLensSharpThresholds/ScalarAnalyticFibers.md). One scalar and one unbounded affine load suffice for exact analytic fibers on a fixed-width computably coded binary carrier.
+- [Pfaffian localization spectra](ManinLensSharpThresholds/PfaffianLocalizationSpectra.md). An exact unit-class test yields arbitrary finite monotone conditions on which prime progressions are inverted, and a fixed-pencil undecidability result.
+
+The eight headline proofs are written. The companion Lean files verify the stated algebraic and arithmetic identities.
+<!-- manin-lens-sharp-thresholds:end -->
