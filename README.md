@@ -3690,3 +3690,8 @@ The algorithmic and geometric proofs are written in the Lean source comments. Le
 <!-- weak-eth-high-girth:start -->
 - [A high-girth target equivalent to refuting Weak ETH](WeakETHHighGirth/README.md). A quantitative reduction in both directions, an independent Lean check of Boolean implication projection, and conditional counting, machine-simulation and lower-bound routes.
 <!-- weak-eth-high-girth:end -->
+
+
+<!-- fixed-slice-rank-identities:start -->
+- [Transporter rank and period identities](FixedSliceTransporterTransfers/TransporterRankCertificates.lean). Lean proofs for the weighted corner dimension criterion and Frobenius period comparison.
+<!-- fixed-slice-rank-identities:end -->
