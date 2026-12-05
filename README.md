@@ -4187,3 +4187,8 @@ A deterministic polynomial-time many-one reduction sends special-linear three-te
 <!-- sharp-four-local-delta-exchange:start -->
 - [Sharp distance-four exchange for complementary Boolean fibers](SharpFourLocalExchange/README.md). Lean proves even exchange and three-face reachability in both fibers from exchange through distance four and verifies one four-cube counterexample to both conclusions at distance three.
 <!-- sharp-four-local-delta-exchange:end -->
+
+
+<!-- matrix-product-excess-census:start -->
+- [Uniform enumeration at bounded excess in matrix multiplication](MatrixProductExcessCensus/UniformEnumeration.md). A degree-six bound on the number of candidate tuples gives a logarithmic advice bound and forces exponential numerical excess for any many-one encoding of universal halting. The finite-enumeration stopping lemma includes a Lean proof.
+<!-- matrix-product-excess-census:end -->
