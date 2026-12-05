@@ -3953,3 +3953,9 @@ These written proofs give dimension and source-class cutoffs, a modular decision
 
 These written proofs give witness-preserving reductions from arithmetic and geometric problems, a counting threshold, and sharp parameter bounds.
 <!-- stabilized-extension-reductions:end -->
+
+
+<!-- border-partition-rank-frontiers:start -->
+- [Determinant and permanent border rank extensions](BorderPartitionRankFrontiers/GroupedMinors.md). Written proofs give exact grouped-minor and three-slot mixed-discriminant ranks, optimal quartic permanent layouts, exact homogeneous border strength for modular distinctness forms and degree-restricted prime-power determinants, and sharp weighted two-cut and three-cut identity-tensor exponents using Euclidean tensor prices.
+  [Permanent layouts](BorderPartitionRankFrontiers/PermanentRigidity.md) · [Distinctness strength](BorderPartitionRankFrontiers/DistinctnessStrength.md) · [Determinant strength](BorderPartitionRankFrontiers/DeterminantStrength.md) · [Restricted crossings](BorderPartitionRankFrontiers/RestrictedCrossings.md)
+<!-- border-partition-rank-frontiers:end -->
