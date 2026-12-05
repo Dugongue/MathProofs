@@ -4099,3 +4099,8 @@ A deterministic polynomial-time many-one reduction sends special-linear three-te
 - [Subquadratic stopping time for the two-factor binary-polynomial Collatz map](HexagonCrossoverProofs/SubquadraticCollatz.md). A periodic coefficient congruence gives a universal bound of order $n^{3/2}$ for degree $n$.
 - [Congruence surgeries](HexagonCrossoverProofs/CongruenceSurgeries.md) and [independent hyperbolic knots](HexagonCrossoverProofs/Concordance.md). The surgery families preserve the marked exponent-bounded quotient and all modular invariants of bounded twist order. The second family remains independent in smooth concordance and in branched-cover homology cobordism.
 <!-- hexagon-crossover-proofs:end -->
+
+
+<!-- fixed-slice-transporter-transfers:start -->
+- [Deterministic fixed-slice tensor isomorphism](FixedSliceTransporterTransfers/DETERMINISTIC.md), including binary extension degrees. [Descent and sparse certificates](FixedSliceTransporterTransfers/DESCENT-AND-CERTIFICATES.md), [group and quiver applications](FixedSliceTransporterTransfers/APPLICATIONS.md), [extension and approximation thresholds](FixedSliceTransporterTransfers/THRESHOLDS.md), and [further restricted cases](FixedSliceTransporterTransfers/FURTHER.md).
+<!-- fixed-slice-transporter-transfers:end -->
