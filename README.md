@@ -3766,3 +3766,19 @@ Complete written proofs with references to the results they extend.
 - [Bell certificate degrees](HexagonGeometryAndProofs/ConstantRelativeBellGap.md) gives exact degree regimes at constant relative quantum–classical gap and a linear-degree family throughout a fixed fraction of that gap. [Polar graph certificates](HexagonGeometryAndProofs/PolarGraphSoSDegree.md) gives linear degree bounds in the stated congruence classes.
 - [Coupled matrix certificates](HexagonGeometryAndProofs/CoupledMatrixCertificates.md) gives linear certificate-degree lower bounds for explicit irreducible spectrahedral pencils. [Directed path certificates](HexagonGeometryAndProofs/PathCertificates.md) computes exact Nullstellensatz degree and source-multiplier support for acyclic path systems.
 <!-- hexagon-geometry-and-proofs:end -->
+
+
+<!-- arxiv-extensions-20261204-second:start -->
+### Further extensions of recent arXiv results
+
+Written proofs with the exact statements and references to their source results.
+
+- [Finite nonabelian lamps](ArxivExtensions20261204Second/FiniteDihedralLampUndecidability.md). Fixed-template Diophantine undecidability for finite lamps including S₃, D₈ and Q₈, with only one free height over the integers.
+- [Finite-field algebra canonization](ArxivExtensions20261204Second/FiniteFieldAlgebraCanonization.md). A canonical basis on a deterministically recognizable family of uniform positive density in every finite field and dimension at least four.
+- [Fisher information on unitary orbits](ArxivExtensions20261204Second/OptimalOrbitFisher.md). The exact optimal worst-direction Fisher ratio for every nontrivial spectrum, attained by Haar readout and approached by finite basis mixtures.
+- [Solvable shifts for finite abelian lamps](ArxivExtensions20261204Second/AffineRankOneLamplighter.md). An effective description of all solvable translation parameters on an affine integer line for finite abelian lamps of squarefree exponent.
+- [Strict temporal multigraph counting](ArxivExtensions20261204Second/StrictTemporalMultigraphDichotomy.md). A dichotomy for injective total edge orders, via recovery of time-equality profiles from strict counts.
+- [Even-order projective designs](ArxivExtensions20261204Second/EvenDesignFisherBounds.md). Strictly improved universal Fisher-information bounds in every dimension and every even order of at least four.
+- [Iterated Ferrers products](ArxivExtensions20261204Second/FerrersProductGeometry.md). Exact geometric rank, point-count polynomials and maximal components for products of nested-support matrix spaces.
+- [Abelian Cayley table certificates](ArxivExtensions20261204Second/AbelianCayleyCertificates.md). Sharp square-root certificate complexity and depth-two upper bounds on valid group tables.
+<!-- arxiv-extensions-20261204-second:end -->
