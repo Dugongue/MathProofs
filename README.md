@@ -4140,3 +4140,8 @@ A deterministic polynomial-time many-one reduction sends special-linear three-te
 <!-- integral-rational-matrix-budgets:start -->
 - [Arithmetic budgets over the integers and rationals](IntegralRationalMatrixBudgets/ArithmeticBudgets.md). Feasible exponents for fixed tensor-power multiplication budgets are ultimately periodic. Pure square-size power budgets are infeasible below the rank exponent and eventually feasible above it. The unrestricted binary-input decision problem is left unresolved.
 <!-- integral-rational-matrix-budgets:end -->
+
+
+<!-- mixed-ternary-read-two-shortlex:start -->
+- [Mixed shortlex canonization at read two](MixedTernaryShortlex/README.md). Written proofs give a dichotomy for mixed ternary predicate libraries, including exactly 3,888 minimal hard pairs and 5,760 minimal hard triples. Lean checks the ternary profile census, the obstruction counts and the shared local projection.
+<!-- mixed-ternary-read-two-shortlex:end -->
