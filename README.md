@@ -4192,3 +4192,9 @@ A deterministic polynomial-time many-one reduction sends special-linear three-te
 <!-- matrix-product-excess-census:start -->
 - [Uniform enumeration at bounded excess in matrix multiplication](MatrixProductExcessCensus/UniformEnumeration.md). A degree-six bound on the number of candidate tuples gives a logarithmic advice bound and forces exponential numerical excess for any many-one encoding of universal halting. The finite-enumeration stopping lemma includes a Lean proof.
 <!-- matrix-product-excess-census:end -->
+
+
+<!-- permanent-torus-reduction:start -->
+- [Torus reduction for external permanent powers](RankAndBorderRank/WeightFace.md). Subexponential replacement follows for a low-dimensional weight face or sublinear transverse defects. Explicit apolar schemes close to the Boolean length lose apolarity at every torus-fixed flat orbit limit.
+  [Flat limits](RankAndBorderRank/NearBooleanOrbit.md) · [Weight extraction](RankAndBorderRank/WeightExtraction.md) · [Transverse defects](RankAndBorderRank/DiagonalDefects.md) · [Finite diagonal symmetry](RankAndBorderRank/FiniteDiagonalSymmetry.md)
+<!-- permanent-torus-reduction:end -->
