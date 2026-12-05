@@ -4198,3 +4198,8 @@ A deterministic polynomial-time many-one reduction sends special-linear three-te
 - [Torus reduction for external permanent powers](RankAndBorderRank/WeightFace.md). Subexponential replacement follows for a low-dimensional weight face or sublinear transverse defects. Explicit apolar schemes close to the Boolean length lose apolarity at every torus-fixed flat orbit limit.
   [Flat limits](RankAndBorderRank/NearBooleanOrbit.md) · [Weight extraction](RankAndBorderRank/WeightExtraction.md) · [Transverse defects](RankAndBorderRank/DiagonalDefects.md) · [Finite diagonal symmetry](RankAndBorderRank/FiniteDiagonalSymmetry.md)
 <!-- permanent-torus-reduction:end -->
+
+
+<!-- matrix-census-onset:start -->
+- [First nonempty matrix multiplication census](MatrixCensusOnset/Onset.md). The excess census over the integers or rationals first becomes positive at two. A Lean-checked three-register program gives eight feasible entries. The note also proves restriction lower bounds and periodicity for column-wise budget families.
+<!-- matrix-census-onset:end -->
