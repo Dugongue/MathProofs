@@ -4387,3 +4387,15 @@ The headline arguments are written proofs. Companion Lean files give the stated 
 
 The eight headline proofs are written. The companion Lean files verify the stated algebraic and arithmetic identities.
 <!-- manin-lens-sharp-thresholds:end -->
+
+
+<!-- universal-manin-r-equivalence:start -->
+### Universal Manin R-equivalence
+
+- [Unconditional universality over number fields](UniversalManinREquivalence/UnconditionalUniversalREquivalence.md). For any two distinct odd primes, one fixed smooth projective canonically polarized variety realizes every computably enumerable equivalence relation over all number fields with degrees coprime to their product. The shortest global rational chains have no computable bound in the marked indices. Four projective lines suffice at every completion, and the marked elliptic curve has zero pushforward on degree-zero Chow groups over every extension.
+- [Stable maps and étale Brauer–Manin](UniversalManinREquivalence/UniversalRChains.md). The Bhargava–Burungale arithmetic input gives universality on the rational points of one fixed degree-four two-point evaluation family. All marked evaluation fibres in degrees at least four have étale Brauer–Manin adelic points and zero-cycles of degree one. A counter-machine version gives unconditional universality for the existence of a rational stable map in some degree.
+- [Isolated Albanese fibre](UniversalManinREquivalence/ExactAlbaneseEnvelope.md). A general projective realization theorem places the graph inside the unique positive-dimensional fibre of the Albanese map of a smooth canonically polarized resolution. The target can have one singularity and the resolution can have free abelian complex fundamental group.
+- [Direct conics](UniversalManinREquivalence/DirectConicGraphDistance.md), [witness heights](UniversalManinREquivalence/ChainMetricAndWitnessHeight.md), and [adelic neighborhoods](UniversalManinREquivalence/DenseInseparableREquivalence.md). Exact graph distance on one marked elliptic curve, a single class with eventually dominating four-line witness height, and universal effectively inseparable classes in every marked adelic neighborhood.
+
+The headline results are written proofs.
+<!-- universal-manin-r-equivalence:end -->
