@@ -4267,3 +4267,8 @@ A deterministic polynomial-time many-one reduction sends special-linear three-te
 <!-- bridge-obstruction-minimum-nine:start -->
 - [Dimension nine is the first bridge obstruction above seven](BridgeObstructionMinimumNine/README.md). The eight-dimensional exclusion includes the complete length-18 census, a shortest-path bound, and verified clausal certificates.
 <!-- bridge-obstruction-minimum-nine:end -->
+
+
+<!-- nine-face-minimal-lean:start -->
+- [Lean proof of the face-minimal nine-coordinate witness](NineFaceMinimalLean/README.md). The Lean theorem checks every proper face. The package also gives a SAT-free geometric proof of the dimension-eight exclusion.
+<!-- nine-face-minimal-lean:end -->

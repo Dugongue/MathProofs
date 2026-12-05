@@ -1,0 +1,11 @@
+# Lean verification of the nine-coordinate face-minimal witness
+
+The Lean theorem `ObstructionNine.nine_face_minimal` verifies that both fibers of the explicit nine-coordinate coloring obey ordinary exchange through distance three, every proper coordinate face satisfies the three-face bridge property in both fibers, and the blue fiber fails the property in the full cube. The statement recomputes components after each pinning and requires a short path inside that same restricted face. [Standalone Lean source](FormalProof.md)
+
+The proper-face proof reduces a blue even-neighbor trace to a trace between red parents. If the parents produce no local short move, they differ in four coordinates. The checker classifies each possible pair of such parents and the incident directions. It produces either a helper in the parent span, a helper whose absence exposes a separator, or a separator along every allowable pinned direction. There are 22 undirected parent–facet separators. Lean checks their directed versions by ordinary kernel computation, including the red-support membership test and closure of each separator under every red neighbor in the facet. A second proof transfers their conclusions to any smaller face. [Verified separator construction](SeparatorProof.md)
+
+The eight-dimensional exclusion now has a SAT-free geometric replay. The independent-hole case reduces to the one-parity proof using the smaller-dimensional classification. The mixed-phase proof gives direct contradictions for five opposite-edge configurations and checks a finite set of reduced center paths for the other three. The lower bound is established by those proofs and their executable replays outside Lean. [One-parity proof](OddProof.md) · [Opposite-edge geometry](MixedGeometry.md)
+
+The one-parity replay sources are [the path enumerator](OddPathSource.md), [its independent replay](OddReplaySource.md), [the direct implication verifier](OddDirectSource.md), and [the 32-shape check](OddShapesSource.md).
+
+For the last three opposite-edge cases, save the code and rules beside one another as CoreTileReplayQW.js and CoreTileRulesQW.json. Run node CoreTileReplayQW.js. [Mixed-phase replay](MixedReplay.md) · [Its local rules](MixedRules.md)
