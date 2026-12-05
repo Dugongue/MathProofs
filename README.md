@@ -4171,3 +4171,9 @@ A deterministic polynomial-time many-one reduction sends special-linear three-te
 <!-- delta-matroid-covers-direct-proof:start -->
 - [Direct proof of complementary delta-matroid covers](DirectDeltaMatroidCovers/README.md). Cut synchronization and four structural boundary-exchange cases give a proof for arbitrary arity. The Lean theorem starts from the exchange axioms of the two fibers and proves the component covers and the three-face bridge for both.
 <!-- delta-matroid-covers-direct-proof:end -->
+
+
+<!-- external-permanent-powers:start -->
+- [Cactus rank of external permanent powers](RankAndBorderRank/GroupedExterior.md). A multiplicative exterior flattening gives an unconditional base of order at least two to the number of rows divided by its fourth root. The sharp three-row base is four. Companion proofs treat homogeneous punctual reduction, copy gradings, projection algebras, and torus-invariant schemes.
+  [Punctual schemes](RankAndBorderRank/PunctualAndProjection.md) · [Copy gradings](RankAndBorderRank/BlockGrading.md) · [Projection algebras](RankAndBorderRank/ProjectionAlgebras.md) · [Invariant schemes](RankAndBorderRank/TorusProjection.md)
+<!-- external-permanent-powers:end -->
