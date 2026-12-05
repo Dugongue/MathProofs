@@ -4272,3 +4272,8 @@ A deterministic polynomial-time many-one reduction sends special-linear three-te
 <!-- nine-face-minimal-lean:start -->
 - [Lean proof of the face-minimal nine-coordinate witness](NineFaceMinimalLean/README.md). The Lean theorem checks every proper face. The package also gives a SAT-free geometric proof of the dimension-eight exclusion.
 <!-- nine-face-minimal-lean:end -->
+
+
+<!-- matrix-fourteen:start -->
+- [Fourteen products for three-by-two by two-by-three matrix multiplication](MatrixFourteen/Fourteen.md). A linear-space argument on the zero set excludes thirteen products over the reals, and an integer schedule attains fourteen. A cubic rank certificate rules out two-register realizations of the displayed ten-product rectangular decomposition. The excess-three census reduces to one decision up to transposition.
+<!-- matrix-fourteen:end -->
