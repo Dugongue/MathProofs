@@ -3983,3 +3983,8 @@ These written proofs give witness-preserving reductions from arithmetic and geom
 
 The written proofs and formal component lemmas establish restricted algorithmic thresholds and counting reductions. P versus NP remains open.
 <!-- p-vs-np-proof-research:end -->
+
+
+<!-- stationary-quantum-memory-complexity:start -->
+- [Decision complexity of stationary quantum memory](QuantumMemoryComplexity/README.md). Written proofs classify output equality, support comparison, Kraus spans, and bounded realization, and determine the minimum CPTP memory for pure-ancilla sources. The clock normalization identity is checked in Lean.
+<!-- stationary-quantum-memory-complexity:end -->
