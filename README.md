@@ -4086,3 +4086,8 @@ A deterministic polynomial-time many-one reduction sends special-linear three-te
 <!-- fixed-slice-tensor-algorithms:start -->
 - [Fixed-slice tensor isomorphism and integral pencil algorithms](ConditionalTensorAlgorithms/PROOFS.md). Written proofs of randomized polynomial-time fixed-slice tensor isomorphism at binary-specified extension degree, and deterministic consequences under the total-language equality P = BQP.
 <!-- fixed-slice-tensor-algorithms:end -->
+
+
+<!-- sharp-universal-three-four:start -->
+- [Sharp universal incompatibility of three four-outcome quantum measurements](SharpUniversalIncompatibility/SharpUniversalIncompatibility.md). The first exact sum-of-squares level is three. The equality proof characterizes minimizers by a reducing three-fold unbiased summand and shows that dimension eight is minimal.
+<!-- sharp-universal-three-four:end -->
