@@ -3964,3 +3964,22 @@ These written proofs give witness-preserving reductions from arithmetic and geom
 <!-- all-modulus-hyperbolic-congruence:start -->
 **All-modulus congruence of closed hyperbolic three-manifolds.** A written proof derives orientation-preserving isometry from all-modulus weak congruence, using the 2026 profinite rigidity preprints. Twisted Dijkgraaf–Witten invariants recover the oriented completion, and the note proves the exact surgery modulus for each finite gauge theory. [Proofs and scope](HyperbolicCongruence/FunarCongruence.md)
 <!-- all-modulus-hyperbolic-congruence:end -->
+
+
+<!-- p-vs-np-proof-research:start -->
+### Local canonization, Boolean quadratic systems, and exact counting
+
+- [Results and conjectures](PvsNPProofResearch/RESULTS.md).
+- [Exact locality thresholds for canonization](PvsNPProofResearch/LocalCanonization.md).
+- [Affine sections for Boolean quadratic systems](PvsNPProofResearch/QuadraticSections.md).
+- [Radical elimination and algebraic refutations](PvsNPProofResearch/RadicalElimination.md).
+- [Affine covers of projected quadratic systems](PvsNPProofResearch/AffineCoverEquivalence.md).
+- [Transfer to sparse decomposable circuits](PvsNPProofResearch/SparseDeterministicDecomposableTransfer.md).
+- [One-query unweighted counting on sparse bipartite graphs](PvsNPProofResearch/UnweightedHighGirthCounting.md).
+- [Modular counting on sparse bipartite graphs](PvsNPProofResearch/UnweightedModularHighGirthCounting.md).
+- [Compilation across shared-variable boundaries](PvsNPProofResearch/BoundaryWidthCompilation.md).
+- [Conjectures for sparse counting and compilation](PvsNPProofResearch/SparseCountingConjectures.md).
+- [Lean proofs of the missing-output and path-signature lemmas](PvsNPProofResearch/FormalComponents.md).
+
+The written proofs and formal component lemmas establish restricted algorithmic thresholds and counting reductions. P versus NP remains open.
+<!-- p-vs-np-proof-research:end -->
