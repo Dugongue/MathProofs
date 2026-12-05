@@ -4006,3 +4006,14 @@ The accompanying literature comparison identifies the arXiv and Hexagon sources 
 
 [Mathematical proofs and Lean certificate](LensLiteratureCrossovers/ObstructionTranslations.lean)
 <!-- lens-literature-crossovers:end -->
+
+
+<!-- lens-group-and-manifold:start -->
+### Exact translations for group words, balanced forests, and manifold lifts
+
+Every fixed finite nonabelian group realizes arbitrary weighted finite constraint systems by two-dimensional top-simplex deletion, with one selectable triangle per constraint. A central commutator construction works for finitely generated nonabelian nilpotent groups. For a fixed target with fundamental group $S_3$ and vanishing $\pi_2$, a separate compiler preserves the exact count of relative homotopy classes.
+
+Minimum-support graph syndromes over abelian groups are exactly minimum-cost balanced forests. For pinned twistor lifting on triangulated four-manifolds, dual components give independent quadratic or mod-two tests and an exact minimum deletion formula.
+
+[Lean algebra and written proofs](LensGroupAndManifold/GroupWordInterfaces.lean)
+<!-- lens-group-and-manifold:end -->
