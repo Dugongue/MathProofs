@@ -4302,3 +4302,8 @@ A deterministic polynomial-time many-one reduction sends special-linear three-te
 <!-- galois-ranks-and-phase-moments:start -->
 - [Covers of a four-tensor support](GaloisRanksAndPhaseMoments/TensorCover.lean), [additive-shattering threshold arithmetic](GaloisRanksAndPhaseMoments/ShatteringThreshold.lean), and [Clifford phase-sum identities](GaloisRanksAndPhaseMoments/CliffordSpectrum.lean). The Lean files prove the minimum cover sizes 3 and 4, the arity-17 numerical inequality, and the algebraic square and spectral identities used in the written mathematics.
 <!-- galois-ranks-and-phase-moments:end -->
+
+
+<!-- formal-papers-follow-ons:start -->
+- [Informal proofs following Google DeepMind’s Formal Papers](FormalPapersFollowOns/README.md). Includes sharp heat-flow entropy cutoffs, exact Gaussian-hull and grid-nullspace criteria, and stronger quasi-kernel and intersecting-family bounds.
+<!-- formal-papers-follow-ons:end -->
