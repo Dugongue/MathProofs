@@ -4115,3 +4115,8 @@ A deterministic polynomial-time many-one reduction sends special-linear three-te
 - [Rank and border rank of the balanced permanent](RankAndBorderRank/BalancedPermanent.md). The quartic permanent has balanced partition rank six and geometric border rank five in characteristic different from two. Companion proofs give a six-row Segre border rank lower bound of thirty-one, exact diagonal layouts for compatible cuts, and determinant strength under a column projection rule at prime-power size.
   [Six-row permanent](RankAndBorderRank/SixRowPermanent.md) · [Compatible layouts](RankAndBorderRank/CompatibleCutLayouts.md) · [Prime-power determinants](RankAndBorderRank/DeterminantProjectionStrength.md)
 <!-- rank-and-border-rank:end -->
+
+
+<!-- separable-column-interpolation:start -->
+- [Exact complexity cutoffs for eliminating a column in matrix multiplication](SeparableColumnInterpolation/Interpolation.md). With nonnegative integer interpolation factors, zero, one and two scaling passes give polynomial-time, NP-complete and Halting-complete synthesis. The two-pass classification holds even when only one entry of the left operand varies.
+<!-- separable-column-interpolation:end -->
