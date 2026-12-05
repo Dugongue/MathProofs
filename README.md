@@ -4214,3 +4214,8 @@ A deterministic polynomial-time many-one reduction sends special-linear three-te
 <!-- matrix-local-census:start -->
 - [Local tests for the matrix multiplication census](MatrixLocalCensus/LocalCensus.md). A single computable modulus captures all finite congruence obstructions per table. Testing the real and all rational p-adic completions gives a rational upper count. A Lean lemma proves the finite common-modulus principle.
 <!-- matrix-local-census:end -->
+
+
+<!-- distance-three-component-obstructions:start -->
+- [Distance-three exchange obstructions](DistanceThreeObstructions/README.md). Four-face localization for even exchange in arbitrary dimension, and the exact bridge obstruction classes through dimension seven.
+<!-- distance-three-component-obstructions:end -->
