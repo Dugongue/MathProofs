@@ -3746,3 +3746,8 @@ Complete written proofs with references to the results they extend.
 
 [A balanced embedding](BalancedTensorDeterminantReductions/BalancedEmbedding.md) preserves arbitrary determinant-character comparisons while producing nonlinear rank divisors and large uncancelled transpose blocks. [Quadratic and transpose gluing](BalancedTensorDeterminantReductions/QuadraticTransposeGluing.md) gives a new one-instance reduction on a balanced family with trivial strict determinant corrections. The [factor-field](BalancedTensorDeterminantReductions/RankDivisorBeyond.md), [centralizer](BalancedTensorDeterminantReductions/TransposeBeyond.md), and [Frobenius](BalancedTensorDeterminantReductions/ArithmeticBalanced.md) proofs establish further exact algorithms on their stated families.
 <!-- balanced-tensor-determinant-reductions:end -->
+
+
+<!-- portfolio-crossover-theorems-ii:start -->
+- [Crossover theorems II](PortfolioCrossoverTheoremsII/README.md). The collection proves an exact quadratic phase delay in quantum memory, one-unknown and uniformly mixing identifiability results, marked Nil universality, genuine multipartite entanglement undecidability, coherent congruence transport with special-linear Hasse failure and exact finite-field transporter counts, and logarithmic-space generator-lift counts.
+<!-- portfolio-crossover-theorems-ii:end -->
