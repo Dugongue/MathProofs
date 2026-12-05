@@ -3695,3 +3695,10 @@ The algorithmic and geometric proofs are written in the Lean source comments. Le
 <!-- fixed-slice-rank-identities:start -->
 - [Transporter rank and period identities](FixedSliceTransporterTransfers/TransporterRankCertificates.lean). Lean proofs for the weighted corner dimension criterion and Frobenius period comparison.
 <!-- fixed-slice-rank-identities:end -->
+
+
+<!-- spinor-moment-stability:start -->
+### Spinor moment stability
+
+[Sharp stability for the four-doublet spinor moment](SpinorMomentStability/Proof.md) gives optimal exponents of 1/4 at ranks two and three and 1/2 at rank four. The [rank-four tail estimate](SpinorMomentStability/RankFourTail.md) is uniform in the last-factor dimension. The companion [orbit distance formula](SpinorMomentStability/FixedModeOrbitDistance.md) computes the exact orthogonal or unitary squared distance in polynomial bit time when the first two dimensions are fixed.
+<!-- spinor-moment-stability:end -->
