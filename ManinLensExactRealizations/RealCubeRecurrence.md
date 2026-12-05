@@ -1,0 +1,48 @@
+# Effective recurrence on literal real cubes
+
+Fix positive integers \(a,b\). There exist a dimension \(d\), a smooth Lebesgue-preserving diffeomorphism \(F:[0,1]^d\to[0,1]^d\) equal to the identity near the boundary, and one rational open slab \(O\) with this property. The initial mark \(m_e(x,y)\), for \(x\in[0,1]^a\) and \(y\in[0,1]^b\), has \(x,y\) as separate blocks of literal real coordinates up to fixed affine scalings. One rational coordinate varies with the finite program index \(e\), and all other coordinates are fixed. The recurrent relations
+\[
+ \{(x,y):F^k(m_e(x,y))\in O\text{ for infinitely many }k\}
+\]
+are exactly the effective \(G_\delta\) subsets of \([0,1]^a\times[0,1]^b\), uniformly by program. All real input coordinates are invariant along the marked trajectories. The precise recurrent start section is affinely identified with the prescribed relation, and the complete orbit is recovered from the start. In particular an entire connected compact real witness fiber can occur with its own Euclidean topology and its Lebesgue measure.
+
+## A finite-hit enumeration of each open test
+
+Write the prescribed relation as \(\bigcap_i U_i\) using uniformly effective opens. Replace these by the nested opens \(V_n=\bigcap_{i\le n}U_i\), enumerating rational open boxes in the ambient real coordinate space whose intersections with the marked cube form \(V_n\). The marked cube is allowed some rational ambient padding. We use an exhaustion in the padded region, so points on the boundary of the marked cube can still be in ordinary ambient open boxes.
+
+For each \(n,m\), take the boxes enumerated in the first \(m\) computational steps for \(V_n\), shrink their endpoints inwards by \(2^{-m}\), discard degenerate boxes, and let \(K_{n,m}\) be the finite union of the resulting closed boxes. Let \(A_{n,m}\) be the union of the interiors of those individual boxes. These definitions give \(K_{n,m}\subseteq A_{n,m+1}\) and \(\bigcup_m A_{n,m}=V_n\) when restricted to the marked cube. With negative indices interpreted as empty, set
+\[
+ E_{n,m}=A_{n,m}\setminus K_{n,m-2}.
+\]
+Each \(E_{n,m}\) is given by a computable finite family of rational open boxes. In fact the complement of a closed axis-aligned box is the union of its coordinate exterior half spaces, and distributing the finite intersections produces the required boxes. All boxes may be intersected with the fixed open padded region.
+
+For any point in \(V_n\), the first \(m\) with membership in \(A_{n,m}\) gives membership in \(E_{n,m}\), since \(K_{n,m-2}\subseteq A_{n,m-1}\). The point only lies in finitely many \(E_{n,m}\), since it eventually stays in \(K_{n,m-2}\). For any point outside \(V_n\), there are no such memberships. Dovetail all pairs \((n,m)\), each once, and announce the finitely many boxes for that pair one at a time. If a point belongs to every \(V_n\), it belongs to infinitely many of the announced tests. If it fails some \(V_N\), there are no hits for \(n\ge N\) and only finitely many hits for each remaining \(n\), so the point has finitely many hits in total. This finite-hit property is needed because an ordinary open enumeration could keep testing an already passed open condition indefinitely.
+
+## Fixed scheduler and literal geometric tests
+
+A fixed deterministic tape machine with program index \(e\) runs the schedule. Whenever it announces a box it first writes a self-delimiting finite binary code for its rational endpoints as a prefix of a designated one-sided stack, then visits a checkpoint control state for exactly one microstep. The schedule runs on the discrete tapes alone. It never reads, changes, or encodes \(x,y\). The program stack starts with one finite index and a fixed zero continuation, so its initial ternary Cantor coordinate is rational. All other symbolic initial coordinates are fixed.
+
+Split every tape at its head into two Cantor stacks and log every transition identifier on an extra history stack. As in the recurrent cube construction, this makes a finite table of reversible product-prefix changes with disjoint source and range rectangles. Extend it to a bijection by subdividing and pairing the two complementary clopen regions. Use ternary Cantor coordinates for its branches. Each finite descriptor prefix is then an isolated clopen subset of the descriptor Cantor coordinate, realized by an explicit rational open interval around its ternary bounding interval. There is also a rational open interval isolating the checkpoint on the control coordinate. Consequently a single open ambient set \(G\) can deliver every test. Its defining union is over the finite codes for all rational boxes. The term for box \(B\) requires the checkpoint interval, the interval for the code of \(B\), and that the literal real coordinate block belong to \(B\). Self-delimiting codes are prefix free, so on a checkpoint the test is exactly membership in the announced box. The set \(G\) is fixed independently of \(e\), and can be confined to a fixed padded interior region containing the relevant carrier.
+
+For the ambient scheduler, enlarge the symbolic source and target boxes by the same spectator box in the real coordinates and two new gate coordinates \(q,r\). Require the branch maps to be the identity on that spectator box. As before, one extra symbolic-correction coordinate at \(1/2\), scaled by the reciprocal branch determinant, makes each prescribed full box map determinant one. The smooth shrink, translate and expand construction extends these finitely many box maps to a preliminary diffeomorphism equal to the identity near the boundary. Its determinant equals one near all source boxes. The compact-support prescribed-Jacobian correction on their connected complement makes it globally volume preserving. Thus the resulting fixed map \(T\) acts as the symbolic schedule on the Cantor carrier and fixes the full spectator block there, including \(q,r\) on a fixed neighborhood of \((1/2,1/2)\). [Box extension and conservative correction](ConditionalRecurrenceProbabilities.md#universal-binary-verifier) · [PaperLib Dacorogna–Moser](https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/Analysis/Calculus/DacorognaMoser.lean)
+
+## Convert every test to the same rational slab
+
+Write \(u\) for all coordinates except \(q,r\). Choose a fixed nonnegative smooth \(g(u)\) supported in the cube interior, positive exactly on \(G\), with arbitrarily small supremum. For example, enumerate rational boxes with closures in \(G\), choose smooth bumps positive on them, and sum the bumps with coefficients small enough that their derivatives of order at most \(j\) are bounded by \(2^{-j}\) at the \(j\)-th summand. This gives convergence in all derivative orders. The set \(G\) is confined to a padded interior region, so \(g\) is compactly supported there. The starting control differs from the checkpoint, so \(g\) vanishes at the starting section.
+
+Let \(\rho(q,r)\) be a smooth interior bump equal to one near \((1/2,1/2)\). In the two gate coordinates use the compactly supported smooth vector field
+\[
+ \dot q=\partial_r L,\qquad \dot r=-\partial_q L,\qquad
+ L(u,q,r)=g(u)(r-1/2)\rho(q,r),\qquad \dot u=0 .
+\]
+The divergence is zero because the mixed gate derivatives commute, and the field vanishes near the cube boundary. Its time-one map \(H\) is therefore a volume-preserving diffeomorphism equal to the identity near the boundary. Choose the supremum of \(g\) small enough that the path from \(q=1/2\) to \(q=1/2+g(u)\), at \(r=1/2\), lies in \(\rho=1\). On that path the vector field is exactly \((\dot q,\dot r)=(g(u),0)\). Consequently
+\[
+ H(u,1/2,1/2)=(u,1/2+g(u),1/2).
+\]
+Set \(F=HTH^{-1}\) and choose the one fixed rational open slab \(O=\{q>1/2\}\). The starting section is fixed by \(H\). Every iterate of the \(F\)-orbit is the \(H\)-image of the corresponding scheduler iterate at gates \((1/2,1/2)\). It belongs to \(O\) exactly when \(g(u)>0\), hence exactly when the current announced box contains the point. The finite-hit argument proves precisely the desired recurrent relation. Both \(T\) and \(H\) fix the real coordinate block on the relevant orbits. Conversely, for any \(e\), the time-\(k\) return condition is either empty or a fixed rational open box in the real parameters, found from the first \(k\) discrete scheduler steps. Infinite return is uniformly effective \(G_\delta\).
+
+## Scope and applications
+
+The relative interior and effective enumeration of rational boxes handle dyadic endpoints and all other boundary points of the marked cube. Every effective closed relation on the real cubes is one special case. For a single real witness, a weak-upper-cut function \(f\) as in the [conditional probability theorem](ConditionalRecurrenceProbabilities.md) can be realized by the literal interval fiber \([0,f(x)]\); its conditional return probability under ordinary normalized real Lebesgue measure is exactly \(f(x)\). The proof here does not transform that interval into a symbolic code or add another witness coordinate. Higher-dimensional domains admit arbitrary prescribed effective \(G_\delta\) witness topology.
+
+The closest earlier mechanism is smooth conservative realization of a generalized shift on a Cantor set. Here the tape schedule is combined with an exact real test at a fixed slab, and the finite-hit decomposition makes the fixed dynamics universal for recurrence on full real cubes. The relative prescribed-Jacobian theorem is the upstream input. The proof is written in prose. [Cardona et al., Constructing Turing complete Euler flows in dimension 3](https://doi.org/10.1073/pnas.2026818118)

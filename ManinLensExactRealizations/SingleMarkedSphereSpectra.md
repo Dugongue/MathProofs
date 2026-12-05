@@ -1,0 +1,70 @@
+# Exact degree spectra for a single marked sphere in dimension five
+
+Let \(P=S^2\times D^3\) be a smooth codimension-zero marking in a closed smooth five-manifold \(M\). Let \(D(M,P)\) be the positive integers \(t\) for which the degree-\(t\) map on the core sphere, pulled back along the projection from \(P\), extends to \(M\to S^2\).
+
+**Theorem.** The spectra \(D(M,P)\) that contain all nonsquarefree positive integers are exactly
+\[
+\{t\ge1:t\text{ is nonsquarefree}\}\ \cup\ E,
+\]
+where \(E\) is a computably enumerable subset of the positive squarefree integers, closed under taking squarefree multiples. Every such spectrum is realized by a closed connected smooth orientable five-manifold and one marking \(P=S^2\times D^3\), effectively from an enumeration index for \(E\). It is also realized on a closed smooth simply connected five-manifold if the marking is allowed finitely many additional pieces \(D^2\times S^3\) with fixed constant maps. Dimension five is optimal for undecidability into \(S^2\) with codimension-zero manifold markings.
+
+The simply connected construction uses one varying sphere degree and additional designated constant pieces. The construction with a single product marking allows a nontrivial fundamental group. The upper bound in the first sentence follows from effective relative simplicial approximation and composition with maps of \(S^2\) of arbitrary positive degree. Homotopy extension changes the composite on the tube to the prescribed representative of the resulting degree.
+
+## An exact homogeneous integer system with one designated degree
+
+Fix an enumeration index for \(E\). Use Diophantine representation over the integers for the signed predicate \(|n|\in E\), and compile the representing polynomial into a quadratic gate system with input coordinate \(a\). Homogenize every addition, multiplication and constant gate using coordinate \(U\), so dividing all coordinates by a nonzero \(U\) recovers the original gates. For uniformity one can start with one Diophantine representation of the relation in the index and \(n\), and pin a new index coordinate \(I\) by \(U(I-eU)=0\). Four-square substitutions allow unrestricted integer witnesses. [Matiyasevich, Diophantine representation of enumerable predicates](https://www.mathnet.ru/php/archive.phtml?jrnid=im&option_lang=eng&paperid=1910&wshow=paper)
+
+In the first gadget adjoin
+\[
+UT=a^2,\qquad T^2=UZ,\qquad X_i^2=UZ_i
+\]
+where \(X_i\) ranges over the remaining original gate coordinates. Consider a positive squarefree \(a\). If \(e_p=v_p(|U|)\), the first two equations give \(3e_p\le4v_p(a)\) for every prime \(p\). Hence \(|U|\) is a squarefree divisor of \(a\). The divisibility equations give \(U\mid X_i\) because \(|U|\) is squarefree. Thus dividing the original gates by \(U^2\) gives an integral witness at \(a/U\). The prescribed signed predicate and upward closure on squarefree integers imply \(a\in E\). Conversely if \(a\in E\), take the witnesses of that predicate, \(U=1\), \(T=a^2\), \(Z=a^4\), and \(Z_i=X_i^2\). The gadget allows the all-zero assignment, with output \(a=0\).
+
+In the second gadget use disjoint variables and equations
+\[
+bZ'=X^2,\qquad XR=b^2,\qquad b^2=2X^2+w_1^2+w_2^2+w_3^2+w_4^2 .
+\]
+For nonzero squarefree \(b\), the first equation forces \(b\mid X\), whereas the remaining two give \(0<|X|<|b|\). This is impossible. For any \(p^2\mid b\) with \(p\) prime, take \(X=b/p\), \(Z'=b/p^2\), and \(R=bp\). The remaining nonnegative integer \(b^2-2X^2\) is a sum of four squares. Again the all-zero assignment provides output zero.
+
+With \(t\) the only designated coordinate, join these gadgets by
+\[
+t(a+b-t)=0,\qquad ab=0 .
+\]
+For \(t>0\) exactly one output is \(t\) and the other is zero. A squarefree \(t\) is therefore accepted exactly when \(t\in E\), while every nonsquarefree \(t\) is accepted by the second gadget. All equations are homogeneous quadratics in the degree variables. At \(t=0\) the all-zero assignment suffices. Simultaneous sign reversal gives the same answer at \(t\) and \(-t\).
+
+## Realizing the system by cup squares
+
+We construct a closed connected smooth oriented \(M_0^5\) and a protected core sphere \(S^2\) with a product tube. For a prescribed finite list of integer homogeneous quadratics \(Q_i(x)\), the classes \(u\in H^2(M_0;\mathbb Z)\) are indexed by the free degree coordinates \(x\), evaluation on the protected core is \(t\), and \(u^2=0\) is equivalent to \(Q_i(x)=0\) for every row \(i\).
+
+Start with the connected sum of oriented \(S^1\times S^2\times S^2\) blocks. Use one block per signed occurrence of an unordered monomial, repeating for the absolute coefficient and reversing orientation for a negative sign. Assign the circle the row label, and the two core spheres the two variable labels, allowing the same label for both. Include an \(S^1\times S^4\) block for each row and an \(S^2\times S^3\) block for each variable, in particular the protected copy for \(t\). The two extra block types contribute zero to the tested products. The products of classes in different connected-sum blocks vanish in the degrees used here. On a product block, if the circle coefficient is \(a_i\) and the sphere coefficients are \(x_j,x_k\), the evaluation of the circle class times the square is \(2a_ix_jx_k\), with the chosen orientation sign.
+
+For each label identify the core classes with that label by surgeries on differences between each ordinary core and its label's designated core. Use separate framed parallel copies for all occurrences. For the circle stage, band-sum product circles with reversed orientations as appropriate. Choose all bands in the complement of the core copies, of the protected tube, and of a small free ball. For degree-two cores take framed band sums of product spheres and disjoint parallel copies. Bands and spheres can be made pairwise disjoint: the relevant sphere dimensions sum to at most four in dimension five, and the specified product core copies are disjoint. The normal rank-three bundles of the band sums are trivial by the framed connected sum construction. The circle framings can be chosen compatibly with an ambient orientation. Surgery on the circles first leaves the chosen degree-two spheres and their normal bundles untouched.
+
+The circle surgery trace has relative 2-handles from the incoming side and relative 4-handles from the outgoing side. Its attaching classes are independent primitive differences in \(H_1\). Thus \(H_1\) becomes the free group on row labels in homology and \(H_2\) is unchanged. In this assertion about \(H_2\), the incoming exact sequence uses injectivity of the relative handle boundary to \(H_1\), and the outgoing exact sequence uses absence of relative groups in dimensions two and three. The degree-two surgeries have 3-handles from either side. From the incoming side \(H_2\) becomes the free quotient by the primitive variable differences. This is exactly the outgoing \(H_2\) as well. To see it, the possible added summand is the image of the reverse relative group \(H_3(W,M_{\rm out})\). Poincaré–Lefschetz duality for the trace identifies the map
+\[
+H_3(M_{\rm in})\longrightarrow H_3(W)\longrightarrow H_3(W,M_{\rm out})
+\]
+with the evaluations of \(H^2(M_{\rm in})\) on the incoming attaching spheres. This follows by expressing the boundary of the Poincaré dual via the cohomology connecting map; evaluation on a forward relative core gives its boundary attaching sphere. Evaluations onto the dual of the primitive difference subgroup are surjective. The reverse exact sequence now gives the claim. These surgeries leave \(H_1\) unchanged. The protected degree-two sphere survives.
+
+The new circle classes and degree-two classes extend over each trace. On the initial manifold they have constant coefficients on equal-labelled cores by the exact sequences just used. Evaluation on the two boundary fundamental classes agrees for any product of extending classes. On the resulting \(M_0\) we consequently have
+\[
+\langle a_i u^2,[M_0]\rangle=2Q_i(x).
+\]
+Poincaré duality and the freeness of \(H_1(M_0;\mathbb Z)\) show that these row evaluations detect all of \(H^4(M_0;\mathbb Z)\).
+
+The construction is effective on triangulated pairs. Use product triangulations of the blocks and the reserved tubes, choose disjoint bands along finite subdivided PL arcs in their indicated complements, and triangulate each standard framed handle product before gluing. The arcs and product framings admit smooth representatives with the same surgery and marking up to homeomorphism. The difference circles may be chosen to represent \(g_jg_0^{-1}\) for chosen generators of the free group of the connected sum. The trace kills exactly these relations on fundamental groups; reverse handles of index at least three preserve the fundamental group. The degree-two surgeries preserve it as well. It follows that \(\pi_1(M_0)\) is the free group on the row circles. [Wall, surgery traces and duality](https://math.uchicago.edu/~shmuel/tom-readings/Wall%2C%20Surgery%20on%20Compact%20Manifolds.pdf)
+## Extension to the actual sphere
+
+Remove the interior of the free ball, obtaining \(V\) with unmarked boundary \(S^4\). The restriction is an isomorphism on \(H^2\) and \(H^4\): in degree four the oriented comparison map \(H^5(M_0,V;\mathbb Z)\to H^5(M_0;\mathbb Z)\) is an isomorphism. On \(V\) mark only the protected tube \(P=S^2\times D^3\). The third Postnikov section of \(S^2\) is the homotopy fibre of the cup-square map \(K(\mathbb Z,2)\to K(\mathbb Z,4)\). With primary class \(u\) of the given degree on the marking, its relative obstruction is detected by \(u^2\) since \(H^4(V,P;\mathbb Z)\to H^4(V;\mathbb Z)\) is an isomorphism. The next and only remaining obstruction to a map to \(S^2\) lies in \(H^5(V,P;\pi_4(S^2))=0\), by duality on the oriented punctured manifold and because \(P\) has the homotopy type of \(S^2\). These arguments use the prescribed actual boundary lift throughout. Homotopy extension gives the exact prescribed product map. [PaperLib relative obstruction model](https://github.com/google-deepmind/formal-papers/blob/642cfe616ff9cac7357068d0bb3f4043ef4a7be6/PaperLib/AlgebraicTopology/Homotopy/RelativePairObstruction.lean)
+
+Double \(V\) along the free \(S^4\) and keep the marking on one half. A map extends on the double if and only if it extends on the half, by restriction and folding. This proves the single-mark assertion for a closed smooth source.
+
+For the simply connected assertion, before doubling reserve disjoint product tubes \(S^1\times D^4\) in \(V\) on a free basis of \(\pi_1\), away from \(P\) and the free boundary. Mark them by the constant at the sphere basepoint. An extension on \(V\) can be homotoped, keeping the protected tube fixed, to agree with these additions because each tube retracts to a circle and \(S^2\) is simply connected. Do framed circle surgery entirely within each added tube, marking each replacement \(D^2\times S^3\) constantly. The unchanged unmarked exterior with the identically fixed maps on its boundary has exactly the same extension problem. The surgeries kill the fundamental group by the handle description. Doubling along the still unmarked \(S^4\) produces the closed simply connected marked pair.
+
+To see dimension optimality, cut any marked four-manifold along the boundary of its codimension-zero marking. On each exterior connected component \(C\), first solve the linear primary problem with fixed boundary map into \(K(\mathbb Z,2)\), then vary a chosen solution \(u_0\) by \(v\in H^2(C,\partial C;\mathbb Z)\). The relative obstruction differs from its value at \(u_0\) by \(2u_0v+v^2\). One can derive this identity by lifting the ordinary cup-square polarization to the pair \((K(\mathbb Z,2)^2,K(\mathbb Z,2)\times *)\), for which restriction from the product is split by projection, so the absolute polarization has a unique relative class. The fixed boundary lift cancels in the difference. The obstructing group is \(\mathbb Z\) for an orientable connected exterior and \(\mathbb Z/2\) for a nonorientable one, by duality. A single integral quadratic equation is decidable, and a quadratic equation in a finite residue module is decidable by enumeration. The obstruction is the last one in dimension four. Below dimension four the primary linear problem suffices. An obstruction on the chosen primary extension is computable by extending over successive cells and expressing its last boundary maps in the fixed homotopy group \(\pi_3(S^2)=\mathbb Z\) by Hopf invariants. [Grunewald–Segal, decision for one integer quadratic](https://www.cambridge.org/core/journals/mathematical-proceedings-of-the-cambridge-philosophical-society/article/abs/how-to-solve-a-quadratic-equation-in-integers/8A32C96D9C99FD9389B240556129893C)
+
+## Uniform spectrum consequences
+
+For an enumeration index \(e\), let \(E_e\) consist of the squarefree integers divisible by a prime with index in \(W_e\). Realize the resulting spectra uniformly by the theorem. The positive spectrum has a missing prime \(p_i\) precisely when \(i\notin W_e\). Hence inclusion and equality of spectra on this promised family are \(\Pi^0_2\)-complete, and cofiniteness is \(\Sigma^0_3\)-complete. For cofiniteness the missing positives are exactly the products of distinct missing primes, including the empty product. The upper bounds also follow directly from uniform computable enumerability. In particular, a single fixed pair has a c.e.-complete degree spectrum, even when the varying degree is promised prime.
+
+The nearest earlier project results are the anchor-pinned actual \(S^2\) construction, the cyclic boundary family for a specially constructed projective-plane target, and absolute mapping-degree spectra into a product of spheres. Here the marked degree is a single genuine primary coordinate for the actual sphere, with no degree-one anchor. The homogeneous arithmetic guard and the cup-square realization together give the full claimed spectrum, including every nonsquarefree input. The verification is a written proof.

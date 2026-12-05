@@ -4345,3 +4345,19 @@ These written proofs give eight results for bilinear equations, sphere-map exten
 - [Prescribed bounded-degree points](ManinLensFrontiers/BoundedDegreePoints.md). Exact point sets over all number fields of bounded degree, with points over all completions.
 <!-- /manin-lens-frontiers -->
 <!-- manin-lens-frontiers:end -->
+
+
+<!-- manin-lens-exact-realizations:start -->
+### Eight Manin and Lens decision and realization theorems
+
+- [Universal R-equivalence](ManinLensExactRealizations/UniversalREquivalence.md). One smooth projective variety over the rationals realizes every computably enumerable equivalence relation, with local equivalence at every place for all marked pairs. The arithmetic universality uses the cited existential definition of the integers in the rationals.
+- [Rank-three bilinear pencils](ManinLensExactRealizations/SemiPrimitiveRankThreePencils.md). Integral image membership with input congruences is decidable for every semi-primitive rank-three pencil with at least four essential outputs. The [primitive orientations](ManinLensExactRealizations/PrimitiveRankThreePencils.md) include all quotients of the four-dimensional exterior product.
+- [Mixed odd-sphere manifold extension](ManinLensExactRealizations/MixedWedgeManifoldCutoff.md). For odd sphere dimensions \(3\le p\le q\), the sharp closed-manifold cutoff is \(p+q+1\), with one fixed simply connected source in the hard dimension.
+- [Exact finite étale descent data](ManinLensExactRealizations/PrescribedEtaleDescent.md). Arbitrary finite torsor-fiber lists and simultaneous preservation of twist and subgroup-quotient points over fields of bounded degree.
+- [Generic rank at most two](ManinLensExactRealizations/BoundedRankTwoPencils.md). Uniform integral image membership with input cosets and unrestricted dimensions of the arguments and output.
+- [Conditional recurrence probabilities and category](ManinLensExactRealizations/ConditionalRecurrenceProbabilities.md). Exact classification on literal witness sections of one conservative cube diffeomorphism. [Connected real witness cubes](ManinLensExactRealizations/RealCubeRecurrence.md) provide a companion realization.
+- [Single-mark sphere degree spectra](ManinLensExactRealizations/SingleMarkedSphereSpectra.md). Arbitrary computably enumerable squarefree upsets together with all nonsquarefree degrees on one closed smooth five-manifold with one sphere tube marked.
+- [Scalar binary strips](ManinLensExactRealizations/ScalarBinaryStrip.md). Complete exact observation classification and sharp alphabet and timing thresholds for aperiodicity.
+
+The headline arguments are written proofs. Companion Lean files give the stated discrete and algebraic identities.
+<!-- manin-lens-exact-realizations:end -->
