@@ -4297,3 +4297,8 @@ A deterministic polynomial-time many-one reduction sends special-linear three-te
 <!-- permanent-shifted-exterior-ranks:start -->
 - [Exterior lower bounds for the row permanent](RankAndBorderRank/PermanentExteriorBounds.md). The unrestricted geometric Segre border rank exceeds 0.5761 times 2^n / n^(1/4) for all sufficiently large row counts in every characteristic. The optimized diagonal exterior construction has this order. Rectangular exterior matrices give lower bounds of 113, 208, 385 at eight, nine and ten rows respectively in characteristics zero and two. The note includes written proofs, the finite certificates and a Lean binomial identity.
 <!-- permanent-shifted-exterior-ranks:end -->
+
+
+<!-- galois-ranks-and-phase-moments:start -->
+- [Covers of a four-tensor support](GaloisRanksAndPhaseMoments/TensorCover.lean), [additive-shattering threshold arithmetic](GaloisRanksAndPhaseMoments/ShatteringThreshold.lean), and [Clifford phase-sum identities](GaloisRanksAndPhaseMoments/CliffordSpectrum.lean). The Lean files prove the minimum cover sizes 3 and 4, the arity-17 numerical inequality, and the algebraic square and spectral identities used in the written mathematics.
+<!-- galois-ranks-and-phase-moments:end -->
