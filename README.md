@@ -4419,3 +4419,12 @@ These are written mathematical proofs.
 
 The headline results have written proofs. Five auxiliary identities are formalised in Lean.
 <!-- arithmetic-from-rational-chains:end -->
+
+
+<!-- eight-manin-class-theorems:start -->
+### Eight theorems on a single Manin class
+
+[Theorems and proofs](EightManinClassTheorems/EightManinClassTheorems.md). One rational-chain class yields a complete coanalytic common theory over characteristic-zero fields, exact degrees for local-field theories and finite quantifier fragments, and a smooth family realizing every computably enumerable set. The proofs distinguish the complex and real quantifier hierarchies and give a fixed motivic diagram, a complete analytic real-closure test and every sufficiently large finite cyclic ring in good reduction under conic chains.
+
+The eight results have written proofs. Three auxiliary integer identities were checked in Lean.
+<!-- eight-manin-class-theorems:end -->
