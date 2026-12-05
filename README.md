@@ -3816,3 +3816,8 @@ Written proofs with the exact statements and references to their source results.
 <!-- manin-lens-exact-branch-spaces:start -->
 - **[Exact branch spaces and the affine threshold](ManinLensExactBranchSpaces/ExactBranchSpaces.md)**. One affine relation per phase has split lattice fibers. Two stationary affine alternatives realize every effectively closed Baire-space witness set exactly. Applications give a unique integral rank-three Gram completion of halting-set degree, exact relative classes into the sphere, and a sharp Smith invariant for the number of hidden coordinates. Written proofs and six Lean-checked component theorems.
 <!-- manin-lens-exact-branch-spaces:end -->
+
+
+<!-- weak-bsd-known-consequences:start -->
+- **[Weak BSD over Q: consequences of known theorems, and dead routes](WeakBSDKnownConsequences/README.md)**. The conjecture remains open and no case of analytic rank at least 2 is proved. Recorded: rank is at most the analytic rank whenever one Selmer corank is at most 3, hence for more than 99.19% of curves by height; the shape of any counterexample; the exact missing inputs of the Iwasawa route; the logical form of each half; and the routes tried, with the reason each fails. Written proofs, one internal hostile read, likely folklore.
+<!-- weak-bsd-known-consequences:end -->
