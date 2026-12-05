@@ -3751,3 +3751,8 @@ Complete written proofs with references to the results they extend.
 <!-- portfolio-crossover-theorems-ii:start -->
 - [Crossover theorems II](PortfolioCrossoverTheoremsII/README.md). The collection proves an exact quadratic phase delay in quantum memory, one-unknown and uniformly mixing identifiability results, marked Nil universality, genuine multipartite entanglement undecidability, coherent congruence transport with special-linear Hasse failure and exact finite-field transporter counts, and logarithmic-space generator-lift counts.
 <!-- portfolio-crossover-theorems-ii:end -->
+
+
+<!-- manin-lens-combinatorial-advances:start -->
+- **[Further combinatorial transfers to Manin and the Complexity Lens](ManinLensCombinatorialAdvances/README.md)**. Parsimonious integral extension counts into S², closed rational homology spheres with exact graph-count probes, unrestricted and simultaneous surgery budgets, and sharp weighted Lens stability. Written proofs with Lean component checks.
+<!-- manin-lens-combinatorial-advances:end -->
