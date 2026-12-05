@@ -4219,3 +4219,8 @@ A deterministic polynomial-time many-one reduction sends special-linear three-te
 <!-- distance-three-component-obstructions:start -->
 - [Distance-three exchange obstructions](DistanceThreeObstructions/README.md). Four-face localization for even exchange in arbitrary dimension, and the exact bridge obstruction classes through dimension seven.
 <!-- distance-three-component-obstructions:end -->
+
+
+<!-- matrix-binomial-descent:start -->
+- [Local descent for binomial matrix multiplication program identities](MatrixBinomialDescent/Descent.md). Real signs and finitely many prime valuations reconstruct integer or rational coefficients at the given multiplication and register caps for patterns with binomial presentations. Includes a Lean proof of the common-support lemma.
+<!-- matrix-binomial-descent:end -->
