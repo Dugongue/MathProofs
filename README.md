@@ -3729,3 +3729,13 @@ Complete written proofs with references to the results they extend.
 <!-- manin-lens-combinatorial-transfers:start -->
 - **[Combinatorial transfers to Manin and the Complexity Lens](ManinLensCombinatorialTransfers/README.md)**. Exact surgery costs from slice rank, relative extension counts from rank-two completion and affine schemes, sharp dimension-four separation of marked counts, and quantitative stability of the tractable face. Written proofs with Lean component checks.
 <!-- manin-lens-combinatorial-transfers:end -->
+
+
+<!-- hexagon-research-extensions:start -->
+### Extensions of recent results in proof complexity, completion, quantum measurements, and tensor rank
+
+- [Transversal Putinar degree](HexagonResearchExtensions/TransversalPutinar.md) proves the Baldi–Kočvara lower bound at general transversal corners. [Restricted box facet products](HexagonResearchExtensions/BoxFacetRates.md) gives the sharp degree exponent for every downward-closed family of allowed lower-facet products.
+- [A one-entry rank-two completion family](HexagonResearchExtensions/OneEntryRankTwo.md) gives c.e.-complete feasibility with a fixed mask, smooth geometrically integral completion schemes, and points at every completion of the ground field, using a Diophantine definition of the integers in that field. [Sparse rank-three completion](HexagonResearchExtensions/SparseRankThree.md) realizes arbitrary finitely presented affine schemes over the integers exactly, using binary observations of maximum degree seven.
+- [Product measurement compatibility](HexagonResearchExtensions/ProductCompatibility.md) determines the full generalized-visibility region for synchronized products of algebraic three-fold unbiased triples. [Scalar-pair classification](HexagonResearchExtensions/ScalarPairClassification.md) classifies the rank-two four-outcome scalar-pair sector and determines the Clifford structure for real scalar transition pairs.
+- [Graph-tensor routing](HexagonResearchExtensions/GraphTensorRouting.md) gives exact asymptotic ranks for weighted Cartesian complements and for a dense family with rank exponents strictly above every flattening bound.
+<!-- hexagon-research-extensions:end -->
