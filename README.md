@@ -3909,3 +3909,16 @@ The probabilistic and computability theorems have written proofs.
 
 The main results have written proofs. The Lean companions check supporting statements.
 <!-- mathematical-crossovers-iii:end -->
+
+
+<!-- hexagon-synthesis:start -->
+### Research theorems connected to Hexagon papers
+
+- [Undecidable extension in one hyperbolic Dehn-filling family](HexagonSynthesis/DehnFillingExtension.md).
+- [Spherical Hanner inequalities and equality in tracial algebras](HexagonSynthesis/TracialSphericalHanner.md).
+- [Asymptotic rank of determinants and permanents with an added wire](HexagonSynthesis/WireStabilization.md).
+- [White noise for synchronized Pauli measurements](HexagonSynthesis/PauliDistanceNoise.md).
+- [Fractional illumination of capped products of balls](HexagonSynthesis/CappedBallIllumination.md).
+
+These are written proofs. The tensor-rank theorems state their spectral-geometry and rectangular-exponent inputs explicitly.
+<!-- hexagon-synthesis:end -->
