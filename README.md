@@ -4224,3 +4224,9 @@ A deterministic polynomial-time many-one reduction sends special-linear three-te
 <!-- matrix-binomial-descent:start -->
 - [Local descent for binomial matrix multiplication program identities](MatrixBinomialDescent/Descent.md). Real signs and finitely many prime valuations reconstruct integer or rational coefficients at the given multiplication and register caps for patterns with binomial presentations. Includes a Lean proof of the common-support lemma.
 <!-- matrix-binomial-descent:end -->
+
+
+<!-- permanent-parity-repairs:start -->
+- [Parity repairs for external permanent powers](RankAndBorderRank/ParityRepairs.md). Near-Boolean apolar schemes can have maximal parity deficit. Some require exponential auxiliary dimension for multiplicative filters with separate row tags and still admit exact additive repair. Low-degree parity selectors, row-count profiles, and square-zero contractions give sufficient subexponential repair criteria. The unrestricted asymptotic cactus rank remains open.
+  [Row-sensitive filters](RankAndBorderRank/RowSensitiveTagObstruction.md) · [Nonlinear filters](RankAndBorderRank/NonlinearTags.md) · [Square-zero contractions](RankAndBorderRank/FrobeniusContractions.md) · [Lean dimension lemma](RankAndBorderRank/TagDimensionProof.md)
+<!-- permanent-parity-repairs:end -->
