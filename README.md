@@ -4130,3 +4130,8 @@ A deterministic polynomial-time many-one reduction sends special-linear three-te
 <!-- shortlex-predicate-boundary:start -->
 - [Shortlex canonization under local predicates](ShortlexPredicateBoundary/README.md). Written proofs classify all 256 individual ternary Boolean predicates at read two, all finite symmetric libraries at read two, and the binary arity/read boundary. Seven supporting lemmas are checked in Lean.
 <!-- shortlex-predicate-boundary:end -->
+
+
+<!-- uniform-matrix-multiplication-budgets:start -->
+- [Input-dependent budgets for matrix multiplication](UniformMatrixMultiplicationBudgets/VariableBudgets.md). Joint nonscalar multiplication and temporary-register budgets are uniformly decidable over a fixed finite field, the reals and the complexes. A separate all-sizes question about a programmed budget already encodes halting for dot products.
+<!-- uniform-matrix-multiplication-budgets:end -->
