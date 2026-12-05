@@ -4307,3 +4307,8 @@ A deterministic polynomial-time many-one reduction sends special-linear three-te
 <!-- formal-papers-follow-ons:start -->
 - [Informal proofs following Google DeepMind’s Formal Papers](FormalPapersFollowOns/README.md). Includes sharp heat-flow entropy cutoffs, exact Gaussian-hull and grid-nullspace criteria, and stronger quasi-kernel and intersecting-family bounds.
 <!-- formal-papers-follow-ons:end -->
+
+
+<!-- manin-lens-exact-fibers:start -->
+- [Exact fibers for Manin and Lens](ManinLensExactFibers/SynchronousLensFibers.md). A fixed affine strip realizes exact effective analytic fibers at a literal synchronous coordinate. Its surjectivity problem is Pi^1_2-complete even for dense visible images. [Sphere extension spaces](ManinLensExactFibers/TwoFourCellClassification.md) have an explicit homotopy classification at each feasible primary class. [Arithmetic transfers](ManinLensExactFibers/OneVariableDenominator.md), [determinantal solvability](ManinLensExactFibers/RankPencils.md), and [smooth hypersurfaces](ManinLensExactFibers/FinitelyGeneratedSmoothing.md) give complementary reductions. The main results have written proofs. The companion Lean files verify the stated supporting lemmas.
+<!-- manin-lens-exact-fibers:end -->
