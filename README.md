@@ -4410,3 +4410,12 @@ The headline results are written proofs.
 
 These are written mathematical proofs.
 <!-- absolute-rational-chains:end -->
+
+
+<!-- arithmetic-from-rational-chains:start -->
+### Arithmetic from a single rational-chain class
+
+[Proofs and constructions](ArithmeticFromRationalChains/ArithmeticFromRationalChains.md). One Manin class on a fixed geometrically simply connected smooth projective variety interprets integer multiplication over every characteristic-zero extension. Naming that class gives the exact degree of true first-order arithmetic over the complex numbers and of full standard second-order arithmetic over the reals. The variety deforms smoothly to hyperbolic fibres. A single map realises every finitely generated recursively presentable group on an orbit after birational localisation, while its pushforward kills all integral degree-zero cycles on the source over every extension. The associated point symbols distinguish circle stabilization from projective-line stabilization over the complex numbers.
+
+The headline results have written proofs. Five auxiliary identities are formalised in Lean.
+<!-- arithmetic-from-rational-chains:end -->
