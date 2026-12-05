@@ -4256,3 +4256,9 @@ A deterministic polynomial-time many-one reduction sends special-linear three-te
 <!-- matrix-census-three:start -->
 - [Ordinary matrix multiplication at excess three](MatrixCensusThree/Census.md). Product lower bounds exclude all inner dimensions above two and all outer dimensions above three on the new layer. A three-register integer program gives forty certified cumulative tuples. Seventeen entries remain undecided.
 <!-- matrix-census-three:end -->
+
+
+<!-- permanent-pivot-free-row-matrices:start -->
+- [Pivot-free row matrices for external permanent powers](RankAndBorderRank/RowDeterminantBudgets.md). The original algebra can force an exponential Kronecker-image overhead even at near-Boolean length. On the split-chain schemes the pivot-free image is strictly smaller than the quadratic-deviation sum. Small products of row-difference ideals and matrix-valued peeling give sufficient cheap-replacement criteria. An unrestricted replacement budget is equivalent to the sharp asymptotic Segre cactus bound.
+  [Homogeneous obstruction](RankAndBorderRank/GradedPivotFreeObstruction.md) · [Matrix-valued peeling](RankAndBorderRank/MatrixValuedPeeling.md) · [Row agreement](RankAndBorderRank/LocalizedRowAgreement.md) · [Lean lemmas](RankAndBorderRank/RowImageBoundsProof.md)
+<!-- permanent-pivot-free-row-matrices:end -->
