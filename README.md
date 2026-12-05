@@ -4166,3 +4166,8 @@ A deterministic polynomial-time many-one reduction sends special-linear three-te
 <!-- local-exchange-complementary-covers:start -->
 - [A local exchange proof for complementary delta-matroid covers](LocalExchangeCoverProof/README.md). A structural bridge proof and symbolic local exchange cases replace a census of six-input predicates. Lean checks the local-to-global argument and the normalized clause contradictions.
 <!-- local-exchange-complementary-covers:end -->
+
+
+<!-- delta-matroid-covers-direct-proof:start -->
+- [Direct proof of complementary delta-matroid covers](DirectDeltaMatroidCovers/README.md). Cut synchronization and four structural boundary-exchange cases give a proof for arbitrary arity. The Lean theorem starts from the exchange axioms of the two fibers and proves the component covers and the three-face bridge for both.
+<!-- delta-matroid-covers-direct-proof:end -->
