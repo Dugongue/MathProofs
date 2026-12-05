@@ -4366,3 +4366,8 @@ The headline arguments are written proofs. Companion Lean files give the stated 
 <!-- seven-row-permanent-simultaneous-poles:start -->
 - [Simultaneous poles for the seven-row permanent](RankAndBorderRank/SevenRowSimultaneousPoles.md). Five marked summands admit pole-depth and common-factor tests that exclude some length-63 degenerations. With three shared grouped factors the exclusion handles arbitrary orders and arbitrary cancellations. The unrestricted equality remains open.
 <!-- seven-row-permanent-simultaneous-poles:end -->
+
+
+<!-- paperlib-crossover-theorems:start -->
+- [PaperLib crossover theorems](PaperLibCrossovers/PaperLibCrossovers.lean) collects 100 Lean theorems. The results include a coefficient-perturbation bound for Taylor polynomials evaluated at the amplitude of a cubic normal form, a dyadic decomposition of a Slepian–Bangs information entry, and a signed-permanent formula for the change of oriented four-dimensional volume under a Kasteleyn-signed matrix. The proofs were checked with Lean 4.33.0, [Mathlib at its pinned revision](https://github.com/leanprover-community/mathlib4/tree/db584cd6d46c92f209a44c0f1c829460d327499d), and the imported files from [PaperLib at its pinned source revision](https://github.com/google-deepmind/formal-papers/tree/642cfe616ff9cac7357068d0bb3f4043ef4a7be6).
+<!-- paperlib-crossover-theorems:end -->
