@@ -4240,3 +4240,9 @@ A deterministic polynomial-time many-one reduction sends special-linear three-te
 <!-- unbounded-bridge-obstructions:start -->
 - [Unbounded face-minimal three-face bridge obstructions](UnboundedBridgeObstructions/README.md). Paired distance-three exchange permits face-minimal bridge failures in every dimension at least nine.
 <!-- unbounded-bridge-obstructions:end -->
+
+
+<!-- permanent-quadratic-deviations:start -->
+- [Quadratic deviations for external permanent powers](RankAndBorderRank/NearBooleanQuadraticDeviations.md). Even inclusion-minimal punctual apolar schemes exponentially close in relative length to the Boolean scheme can force an exponential weighted rank sum for every compatible chart and choice of quadratic deviations. A row-determinant image criterion gives a sufficient repair on additional classes.
+  [Exact punctual example](RankAndBorderRank/PunctualQuadraticCounterexample.md) · [Quadratic lift](RankAndBorderRank/QuadraticLifts.md) · [Row determinants](RankAndBorderRank/RowDeterminantContractions.md) · [Lean lemmas](RankAndBorderRank/QuadraticIsolationProof.md)
+<!-- permanent-quadratic-deviations:end -->
