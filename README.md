@@ -4235,3 +4235,8 @@ A deterministic polynomial-time many-one reduction sends special-linear three-te
 <!-- matrix-trinomial-slice:start -->
 - [Three-term coefficient equations in seven-product matrix multiplication](MatrixTrinomialSlice/Trinomial.md). A ten-register pattern has a correctness locus with no binomial definition in its native coefficients. A restricted cubic family passes every local test while the tuple itself has an integer program. Includes Lean proofs of the product identities and the binomial obstruction on the two-parameter section.
 <!-- matrix-trinomial-slice:end -->
+
+
+<!-- unbounded-bridge-obstructions:start -->
+- [Unbounded face-minimal three-face bridge obstructions](UnboundedBridgeObstructions/README.md). Paired distance-three exchange permits face-minimal bridge failures in every dimension at least nine.
+<!-- unbounded-bridge-obstructions:end -->
