@@ -4109,3 +4109,9 @@ A deterministic polynomial-time many-one reduction sends special-linear three-te
 <!-- quantum-memory-observation-horizon:start -->
 - [Observation horizons for stationary quantum memory](QuantumMemoryHorizon/README.md). Written proofs give leading constant one for primitive sources and binary irreducible sources, the exact qubit horizon, and quantitative phase discrimination bounds.
 <!-- quantum-memory-observation-horizon:end -->
+
+
+<!-- rank-and-border-rank:start -->
+- [Rank and border rank of the balanced permanent](RankAndBorderRank/BalancedPermanent.md). The quartic permanent has balanced partition rank six and geometric border rank five in characteristic different from two. Companion proofs give a six-row Segre border rank lower bound of thirty-one, exact diagonal layouts for compatible cuts, and determinant strength under a column projection rule at prime-power size.
+  [Six-row permanent](RankAndBorderRank/SixRowPermanent.md) · [Compatible layouts](RankAndBorderRank/CompatibleCutLayouts.md) · [Prime-power determinants](RankAndBorderRank/DeterminantProjectionStrength.md)
+<!-- rank-and-border-rank:end -->
