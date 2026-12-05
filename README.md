@@ -4292,3 +4292,8 @@ A deterministic polynomial-time many-one reduction sends special-linear three-te
 <!-- permanent-matched-pair-cuts:start -->
 - [Matched pair cuts for the row permanent](RankAndBorderRank/MatchedPairPermanent.md). The geometric Segre border rank is 16 in five rows in every characteristic. Preserving a matching of two-row flattening ranks gives the sharp lower bound in every row count. Unrestricted lower bounds at eight, nine and ten rows are 102, 192 and 376. The geometric arguments are written proofs with Lean lemmas for rank-nullity and integer rounding.
 <!-- permanent-matched-pair-cuts:end -->
+
+
+<!-- permanent-shifted-exterior-ranks:start -->
+- [Exterior lower bounds for the row permanent](RankAndBorderRank/PermanentExteriorBounds.md). The unrestricted geometric Segre border rank exceeds 0.5761 times 2^n / n^(1/4) for all sufficiently large row counts in every characteristic. The optimized diagonal exterior construction has this order. Rectangular exterior matrices give lower bounds of 113, 208, 385 at eight, nine and ten rows respectively in characteristics zero and two. The note includes written proofs, the finite certificates and a Lean binomial identity.
+<!-- permanent-shifted-exterior-ranks:end -->
