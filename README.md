@@ -4145,3 +4145,8 @@ A deterministic polynomial-time many-one reduction sends special-linear three-te
 <!-- mixed-ternary-read-two-shortlex:start -->
 - [Mixed shortlex canonization at read two](MixedTernaryShortlex/README.md). Written proofs give a dichotomy for mixed ternary predicate libraries, including exactly 3,888 minimal hard pairs and 5,760 minimal hard triples. Lean checks the ternary profile census, the obstruction counts and the shared local projection.
 <!-- mixed-ternary-read-two-shortlex:end -->
+
+
+<!-- permanent-all-rows:start -->
+- [Powers of two and the row permanent](RankAndBorderRank/PermanentAllRows.md). The seven-row geometric Segre border rank lies between 60 and 64 in characteristics zero and two. For arbitrary size the paper gives an exact power-of-two formula for a class of degenerations with independent row directions and proves a row-grouping inequality. Includes an exact finite-field certificate.
+<!-- permanent-all-rows:end -->
