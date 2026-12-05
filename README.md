@@ -4312,3 +4312,8 @@ A deterministic polynomial-time many-one reduction sends special-linear three-te
 <!-- manin-lens-exact-fibers:start -->
 - [Exact fibers for Manin and Lens](ManinLensExactFibers/SynchronousLensFibers.md). A fixed affine strip realizes exact effective analytic fibers at a literal synchronous coordinate. Its surjectivity problem is Pi^1_2-complete even for dense visible images. [Sphere extension spaces](ManinLensExactFibers/TwoFourCellClassification.md) have an explicit homotopy classification at each feasible primary class. [Arithmetic transfers](ManinLensExactFibers/OneVariableDenominator.md), [determinantal solvability](ManinLensExactFibers/RankPencils.md), and [smooth hypersurfaces](ManinLensExactFibers/FinitelyGeneratedSmoothing.md) give complementary reductions. The main results have written proofs. The companion Lean files verify the stated supporting lemmas.
 <!-- manin-lens-exact-fibers:end -->
+
+
+<!-- permanent-multiple-exterior-groups:start -->
+- [Multiple exterior groups for the row permanent](RankAndBorderRank/PermanentExteriorGroups.md). A disjoint block construction has an exact convolution rank formula. Shared diagonal groups admit a Fourier pairing formula. A rectangular polynomial pencil gives an unconditional binomial rank bound in characteristics zero and two. The unrestricted exponent question remains open.
+<!-- permanent-multiple-exterior-groups:end -->
