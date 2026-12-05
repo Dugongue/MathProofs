@@ -3922,3 +3922,15 @@ The main results have written proofs. The Lean companions check supporting state
 
 These are written proofs. The tensor-rank theorems state their spectral-geometry and rectangular-exponent inputs explicitly.
 <!-- hexagon-synthesis:end -->
+
+
+<!-- manin-extension-frontiers:start -->
+### Map extension, lifting and integral bilinear systems
+
+- [The dimension cutoff for twistor sections](ManinExtensionFrontiers/TwistorSixManifolds.md).
+- [Same integral cohomology, different extension cutoffs](ManinExtensionFrontiers/SameHomologyDifferentExtension.md).
+- [Polynomial-time map extension after stabilization](ManinExtensionFrontiers/ProjectiveStabilization.md).
+- [An integral local-to-global theorem for bilinear systems](ManinExtensionFrontiers/IntegralBilinearSieve.md).
+
+These written proofs give dimension and source-class cutoffs, a modular decision algorithm, and a local-to-global theorem under a determinantal codimension condition.
+<!-- manin-extension-frontiers:end -->
