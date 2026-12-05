@@ -3789,3 +3789,8 @@ Written proofs with the exact statements and references to their source results.
 
 [A split-divisor embedding](SplitBalancedTensorOrientation/SplitStalledEmbedding.md) preserves arbitrary determinant-character comparisons and gives balanced pencils with a large transpose remainder. [Rank completion](SplitBalancedTensorOrientation/DivisorCore.md), [the diagonal-map reduction](SplitBalancedTensorOrientation/TransposeCore.md), and [joint idealizer tests](SplitBalancedTensorOrientation/ArithmeticCore.md) give further same-field reductions on the stated balanced families.
 <!-- split-balanced-tensor-orientation:end -->
+
+
+<!-- manin-lens-structural-transfers:start -->
+- **[Structural transfers to Manin and the Complexity Lens](ManinLensStructuralTransfers/README.md)**. Undecidable marked surgery on one fixed closed source, strict diagrams of extensions into S², exact marked graph counts on one fixed closed target, and deterministic sharp weighted Lens repair. Written proofs with Lean component checks.
+<!-- manin-lens-structural-transfers:end -->
