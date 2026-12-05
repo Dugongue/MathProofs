@@ -4277,3 +4277,8 @@ A deterministic polynomial-time many-one reduction sends special-linear three-te
 <!-- matrix-fourteen:start -->
 - [Fourteen products for three-by-two by two-by-three matrix multiplication](MatrixFourteen/Fourteen.md). A linear-space argument on the zero set excludes thirteen products over the reals, and an integer schedule attains fourteen. A cubic rank certificate rules out two-register realizations of the displayed ten-product rectangular decomposition. The excess-three census reduces to one decision up to transposition.
 <!-- matrix-fourteen:end -->
+
+
+<!-- masked-matrix-multiplication-rank:start -->
+- [Masked matrix multiplication rank](MaskedMatrixMultiplicationRank/README.md). The 12-point mask BB12 contains no Q7, a cube minus a corner, yet has rank 11 rather than 12, which refutes the conjecture that only Q7 patterns save products. Masked-rank NP-hardness over every field is reduced to one lower bound on an explicit family. Also: rank of linear-support 0/1 tensors is NP-hard over every field and over the integers; in-place division-free matrix-vector multiplication with no extra register is impossible; and a precision-exponent trichotomy. A further test refutes the idea that shrinking the solver budget creates hardness. Written proofs, partly audited.
+<!-- masked-matrix-multiplication-rank:end -->

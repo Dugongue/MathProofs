@@ -1,0 +1,186 @@
+# G4: rigidity of Q7 and gluing laws for cancellation cores
+
+> **Later corrections.**
+> - Claim C14 (two Q7 sharing a point have rank 12) is **refuted**: the rank is 11 ([BB12AndBiniBundles](BB12AndBiniBundles.md) §2).
+> - Theorem G2 is superseded by Theorem I of [BB12AndBiniBundles](BB12AndBiniBundles.md), which needs neither the cited gluing result nor the inessential hypothesis.
+> - Theorem 1 (a unique orbit of rank-6 decompositions of Q7) is conditional on de Groote's theorem, whose field scope beyond characteristic 0 is unverified.
+
+
+Tags: [read] = read in source this work; [stmt] = statement read in source, proof not read; [mem] = from memory.
+Notation as [M3](CoreCalculus.md): point (i,j,k) ↔ triangle x_ij y_jk z_ki; lines = variables. s(S) = |S| − R(T_S) (saving). For point-disjoint A, B, "A⊔B" means the variable-disjoint copy (direct sum).
+
+**For G1, the one-paragraph summary (updated as I go):**
+1. Q7 has an essentially unique rank-6 decomposition: one free 3-torus orbit over fields, exactly ONE decomposition over F_2, exactly 8 over Z (CONDITIONAL on de Groote's uniqueness for ⟨2,2,2⟩ over that field; explicit D0 below, checked by hand).
+2. Gluing along lines: R((A∖L) ⊔ (B∖L)) ≤ R(A∪B) ≤ R(A)+R(B), plus R(A∪B) ≥ R(A⊔B) − Σ_{v∈L} min(deg_A v, deg_B v). PROVED.
+3. Q7 attached to anything through ONE of its private lines (and nothing else) is **inert**: it adds exactly 6 to the rank whenever that line is inessential on the other side. PROVED over every field and every ring. Through degree-2 lines or ≥ 2 lines it is not covered.
+4. Two variable-disjoint pieces with one of them Q7: R(Q7 ⊔ T) = 6 + R(T) over every field (BPR 2020 Thm 1.2, [stmt]).
+5. Extra saving is real: over F_2, gluing the planar 6-point layer j=3 (saving 0) onto ⟨2,2,3⟩ (saving 1) along 6 z-lines gives ⟨2,3,3⟩ with saving 3 (Hopcroft–Kerr). So savings are not additive over gluing along essential lines; this is gadget material.
+7. Exact interacting family: in 2×2×n layer masks with #full ≥ #3-point layers, s = ⌊n/2⌋ exactly over F_2 (a matching number). Two Q7-free test objects for G2: BB12 (12-point Q7-free core, R ∈ [10,12], §2.4) and the all-deficient 2×2×n masks (§2.3b).
+8. Essential gluing (sharing a degree-2 line, ≥ 2 lines, or a point) is OPEN in general. Prop R (rigidity) excludes the "tight" extra-saving decompositions whenever the shared line is private or far-corner on either side.
+6. Locality: s ≤ τ_Q (hitting number) for all S ⟺ CONJ Q. Under CONJ Q: ν ≤ s ≤ τ_Q ≤ 7ν. s ≤ ν and s ≤ ν* (fractional) are KILLED by ⟨2,3,3⟩ unconditionally.
+
+---
+
+## 1. Rank-6 decompositions of Q7
+
+Fix Q7 = ⟨2,2,2⟩ ∖ {(1,1,1)} = Σ_{(i,j,k)≠(1,1,1)} x_ij y_jk z_ki, t0 := x11⊗y11⊗z11. Private lines: x11 (point (1,1,2)), y11 (point (2,1,1)), z11 (point (1,2,1)).
+
+### 1.1 Prop 1 (PROVED, any commutative ring A). Dec_6(Q7) ↔ {D ∈ Dec_7(⟨2,2,2⟩) : t0 ∈ D}, D ↦ D ∖ {t0}.
+Proof. If Q7 = Σ_{r≤6} t_r then ⟨2,2,2⟩ = t0 + Σ t_r is a length-7 decomposition containing t0; conversely delete t0. (t0 cannot coincide with some t_r: then ⟨2,2,2⟩ = 2t0 + 5 terms, rank ≤ 6 over the residue field, contradicting R = 7 there [Winograd 1971, mem; also Hopcroft–Kerr over F_2, stmt via Wang 2603.07280 §1.1].) ∎
+
+### 1.2 Explicit integral decomposition D0 (PROVED by hand expansion)
+Apply to Strassen's algorithm the isotropy element (X,Y,Z) ↦ (PXQ⁻¹, QYR⁻¹, RZP⁻¹) with P = [[0,1],[1,0]], Q = [[1,1],[0,1]], R = [[1,0],[1,1]] (all unimodular). Strassen's M2 = (a21+a22)b11 → c21 − c22 becomes exactly t0; the other six terms become
+
+| | x-form | y-form | z-form | factor ranks |
+|---|---|---|---|---|
+| T1 | x12 + x21 − x22 | y12 − y21 + y22 | z12 + z21 + z22 | (2,2,2) |
+| T2 | x21 − x22 | y21 − y22 | z21 + z22 | (1,1,1) |
+| T3 | x12 | y21 | z11 + z12 + z21 + z22 | (1,1,1) |
+| T4 | x21 | y11 − y12 + y21 − y22 | z12 | (1,1,1) |
+| T5 | x11 − x12 − x21 + x22 | y12 | z21 | (1,1,1) |
+| T6 | x22 − x12 | y12 + y22 | z12 + z22 | (1,1,1) |
+
+Check (done coefficient by coefficient, grouped by x-variable): x11: y12z21; x12: y21z11 + y22z21; x21: y11z12 + y12z22; x22: y21z12 + y22z22. These are exactly the seven triangles of Q7. So R_A(Q7) ≤ 6 over every commutative ring, with coefficients in {0, ±1}.
+
+Observations used later:
+- Each private variable occurs in exactly one term (x11 only in T5, y11 only in T4, z11 only in T3), and **never as a pure factor**: T5's x-form is x11 − x12 − x21 + x22, never ∝ x11.
+- Pure single-variable factors occur exactly at the six lines x12, x21, y12, y21, z12, z21 (T3, T4, T5). These are the lines joining a corner-neighbour to an interior point. Private lines and the far-corner lines x22, y22, z22 never occur as pure factors. The torus preserves supports, so the same holds for every τD0. Hence, under Theorem 1, it holds for **every** rank-6 decomposition of Q7. ("Pure-factor law".)
+
+### 1.3 Isotropy of t0
+Γ := isotropy group of ⟨2,2,2⟩ acting on decompositions = PGL_2(k)^3 ⋊ D3, where D3 is generated by the cyclic shift x→y→z and the transpose (X,Y,Z) ↦ (Zᵀ,Yᵀ,Xᵀ) [CILO 1610.08364 §4, read; de Groote I, not read].
+- Lemma 1 (PROVED). Stab_Γ(t0) = T ⋊ D3 with T = (diagonal P, Q, R) mod scalars ≅ (k^×)^3.
+  - Proof. P E11 Q⁻¹ ∝ E11 iff Pe1 ∝ e1 and e1ᵀQ⁻¹ ∝ e1ᵀ; with the two other factors this forces P, Q, R both upper and lower triangular, so diagonal. Both D3 generators fix E11⊗E11⊗E11. ∎
+- T acts on coefficients by x_ij ↦ (p_i/q_j)x_ij, y_jk ↦ (q_j/r_k)y_jk, z_ki ↦ (r_k/p_i)z_ki.
+- Lemma 2 (PROVED). T acts freely on D0. A torus element fixing D0 fixes each term, since the terms have distinct supports. T2's x-form forces q1 = q2, T6's x-form forces p1 = p2, and T2's y-form forces r1 = r2.
+- Lemma 3 (PROVED by hand). D3 ⊆ T·Aut(D0).
+  - The cyclic shift σ permutes the support patterns of D0 (T1→T1, T2→T2, T6→T6, T3→T5→T4→T3), and τ = (p,q,r) = ((1,−1),(1,−1),(1,1)) satisfies σD0 = τD0. Checked on all six terms.
+  - The transpose θ swaps T3↔T5 and T2↔T6, and fixes T1 and T4. τ' = ((1,−1),(1,−1),(1,−1)) gives θD0 = τ'D0. Checked on all six terms.
+
+- **Lemma 4 (PROVED by hand, over Z, hence over every ring).** Aut(D0 ∪ {t0}) acts transitively on {t0, T2, T3, T4, T5, T6}.
+  - Take g = (P,Q,R) with P = [[1,−1],[0,1]], Q = [[0,1],[1,0]], R = [[1,0],[1,1]]. Then g t0 = T3.
+  - Computing g⁻¹ on all seven terms: g⁻¹ sends T3 ↦ t0, t0 ↦ T3-pattern, T1 ↦ T1-pattern, T2 ↦ T5-pattern, T5 ↦ T2-pattern, T4 ↦ T6-pattern, T6 ↦ T4-pattern. The signs match τ·D0 with τ = (p,q,r) = ((1,−1),(1,1),(1,−1)), checked on all six terms.
+  - Hence h := gτ ∈ Aut, and h acts as the involution (t0 T3)(T2 T5)(T4 T6).
+  - Together with σ′ = τ⁻¹σ, which acts as (T3 T5 T4), and θ′, which acts as (T3 T5)(T2 T6), the orbit of t0 is all six.
+  - The image in Sym(6) has order ≥ 36, consistent with Burichenko's S3×S3.
+- Lemma 3 gives the D3-part used in Theorem 1. Lemma 4 removes any dependence on Burichenko.
+
+### 1.4 Theorem 1 (CONDITIONAL on dG(k): "Γ(k) acts transitively on Dec_7(⟨2,2,2⟩) over k").
+Over such a field k:
+**Dec_6(Q7) = { τ·D0 : τ ∈ T(k) }**, a single free orbit of the 3-torus (k^×)^3. Equivalently, every rank-6 decomposition of Q7 is D0 after rescaling each variable x_ij, y_jk, z_ki by a diagonal isotropy.
+
+Proof.
+- Let D ∈ Dec_6(Q7). By Prop 1 and dG(k), D ∪ {t0} = g·(D0 ∪ {t0}) for some g ∈ Γ.
+- g preserves factor-rank types, so g⁻¹t0 is a (1,1,1)-type term of D0 ∪ {t0}.
+- Aut(D0 ∪ {t0}) is transitive on its six (1,1,1)-type terms. This is Lemma 4 below, proved by hand over Z. Burichenko 1408.6273 (Prop 5 and the proof of Prop 8, [read]) proves the same for Strassen in char 0.
+- So there is h ∈ Aut with h t0 = g⁻¹t0. Then gh ∈ Stab_Γ(t0) = T ⋊ D3 (Lemma 1), and D = gh·D0.
+- By Lemma 3, D ∈ T·D0. Freeness is Lemma 2. ∎
+
+Corollaries (same condition):
+- **(1a) F_2:** T(F_2) = 1, so Q7 has exactly ONE rank-6 decomposition over F_2, namely D0 mod 2. (Consistency count: #Dec_7(⟨2,2,2⟩)(F_2) = |orbit of t0| / 6 = 216/6 = 36, and |Aut(Strassen)| = 1296/36 = 36, matching Burichenko's order 36.)
+- **(1b) F_q:** exactly (q−1)^3 decompositions.
+- **(1c) Z: exactly 8**, namely τD0 with τ ∈ {±1}^3 (diagonal sign changes).
+  - Proof. A Z-decomposition is a Q-decomposition, so it equals τD0 with τ ∈ (Q^×)^3.
+  - Put s = q1/q2, t = p2/p1, ρ = r2/r1. The private monomials x11y12z21, x21y11z12, x12y21z11 each occur in exactly one term (T5, T4, T3), with coefficient 1 in Q7.
+  - Write each term as λ·(primitive integer vectors), which is possible by Gauss's lemma (content is multiplicative). The coefficient of the private variable in its primitive factor must then be ±1.
+  - T5's x-form ∝ (1, s, t, st) forces s, t ∈ Z. Then T4's y-form ∝ (1, 1/ρ, 1/s, 1/(sρ)) forces s = ±1 and ρ = ±1/f, and T3's z-form forces t = ±1 and f = ±1. ∎
+- **(1d) Q, R, C:** a 3-dimensional family, the torus orbit.
+
+Status of dG(k):
+- Burichenko Thm 3 [stmt] states it under his standing hypothesis "K infinite of characteristic 0", attributing it to de Groote and noting gaps in de Groote's Props 2.9 and 2.10, with an independent proof not included there.
+- CILO Thm 3.2 [stmt] cites de Groote over C.
+- De Groote II (TCS 7 (1978) 127–148) is paywalled and NOT read. Whether it covers finite fields is unverified. So **(1a)/(1b) are CONDITIONAL on dG(F_q)**, while (1c)/(1d) need only dG(Q) (char 0, per Burichenko's statement).
+- With Lemmas 3 and 4 done by hand, **dG(k) is the only external input of Theorem 1.**
+- Weakest step: dG over F_2.
+
+Isotropy of Q7 itself: Stab_Γ(t0) ⊆ Iso(Q7). Equality is OPEN; it is not needed, since the orbit statement holds a fortiori.
+
+---
+
+## 2. Gluing laws
+
+Setting: S = A ⊔ B (point-disjoint masks inside a larger grid). L = the set of variables shared by T_A and T_B, i.e. lines carrying points of both. A∖L = points of A on no line of L.
+
+### 2.1 Theorem G (PROVED, every field; lower bounds also over every nonzero commutative ring via the residue field)
+(a) R(A∪B) ≤ R(A) + R(B). Equivalently s(A∪B) ≥ s(A) + s(B): savings are superadditive.
+(b) **Restriction bound:** R(A∪B) ≥ R((A∖L) ⊔ (B∖L)).
+  - Proof: restrict every v ∈ L to 0. This kills exactly the points on L, and what remains is variable-disjoint.
+  - If one of A∖L, B∖L is peelable, the right side equals R(A∖L) + R(B∖L): Move rule ([M3](CoreCalculus.md) Thm 1) applied componentwise, since privacy is local.
+(c) **Split bound:** R(A∪B) ≥ R(A⊔B) − Σ_{v∈L} min(deg_A v, deg_B v).
+  - Proof: split shared variables one at a time. Give B's copy of v a new name v′. Then T_new = T_old + (v′ − v)⊗β, where β is B's current v-slice: a sum of deg_B v matrix units in distinct rows and columns, so of rank deg_B v. Choose the cheaper side for each v.
+(d) **Bridge criterion** (deg_A v = 1, L = {v}, A-point p = (v, y_p, z_p)): R(A∪B) = R(A⊔B) − 1 iff A⊔B has an optimal decomposition containing the bridge term (v^A − v^B)⊗y_p⊗z_p.
+  - (⇐) Drop the bridge term and identify v^A ↦ v.
+  - (⇒) By (c), the decomposition of T_{A∪B} plus the bridge term is a decomposition of A⊔B of length R(A⊔B). ∎
+
+Definition. L is **inessential** for A if R(A∖L) = R(A).
+
+**Corollary G1 (inert gluing, PROVED).** If L is inessential for A and for B, and A∖L or B∖L is peelable, then R(A∪B) = R(A) + R(B), so s(A∪B) = s(A) + s(B).
+
+### 2.2 Lemma Q (PROVED, every ring). Which line sets are inessential for Q7 and for ⟨2,2,2⟩
+- Removing a nonempty point set P from Q7 leaves ≤ 6 points. That is peelable ([M3](CoreCalculus.md) Thm 3: every nonempty core has ≥ 7 points), so it has rank 7 − |P|.
+- Hence L is inessential for Q7 iff L meets Q7 in ≤ 1 point. Since every point lies on exactly 3 lines and a point has at most one private line in Q7, this means **L ∩ lines(Q7) = ∅ or one private line**.
+- For ⟨2,2,2⟩ every line has 2 points, so every nonempty L ∩ lines is essential (R drops from 7 to ≤ 6).
+
+**Theorem G2 (Q7 inert through one private line; PROVED over every field and every nonzero commutative ring).**
+Let A be a Q7 copy, let B be point-disjoint from A, and suppose T_A and T_B share exactly one variable v, a private line of A. Then
+
+6 + max(R(B∖v), R(B) − 1) ≤ R(A∪B) ≤ 6 + R(B).
+
+- The lower bound R(B) − 1 needs R(Q7 ⊔ B) = 6 + R(B): BPR Thm 1.2, bullet 2, valid over any field [stmt]. Q7 is concise in its 4-dimensional x-space with R = 6 = 4 + 2.
+- In particular **R(A∪B) = 6 + R(B) whenever v is inessential for B**: for example B is another Q7 and v is a private line of B too, or v meets B in one point whose deletion does not lower R(B).
+- Two Q7 sharing one line that is private in both: rank exactly 12, saving exactly 2, over every ring (the upper bound uses D0, which is integral).
+
+Self-audit (smallest case). A = {1,2}³∖(1,1,1), B = {1,3}×{1,3}×{3,4}∖(1,1,3), shared v = x11 with A-point (1,1,2) and B-point (1,1,4).
+- y-variables: A has k∈{1,2} and B has k∈{3,4}, so they are disjoint. z-variables: likewise disjoint. Only x11 is shared. ✓
+- Killing x11 leaves two variable-disjoint 6-point masks, each peelable, so R = 12. ✓
+
+### 2.3 Where Theorem G does not decide: essential gluing. Exact status
+- Gluing along a degree-2 line of Q7, or along ≥ 2 lines, leaves a gap: (b) and (c) give only R ∈ [R(A⊔B) − d, R(A⊔B)].
+- Known exact data points (F_2, Hopcroft–Kerr lower bounds [stmt via Wang 2603.07280, Table/§1.1]; upper bounds by explicit algorithms over every field):
+  - ⟨2,2,4⟩ = two ⟨2,2,2⟩ sharing all 4 x-lines, each of degree 2 on both sides: R = 14 = 7 + 7. **Additive despite 4 essential shared lines.** Hence any two point-disjoint Q7 ⊂ ⟨2,2,4⟩ (one per k-pair) have rank exactly 12, by the sandwich 2 ≤ s ≤ s(⟨2,2,4⟩) = 2.
+  - ⟨2,2,3⟩ = ⟨2,2,2⟩ ∪ planar layer (4 points): R = 11 = 7 + 4. Additive.
+  - **⟨2,3,3⟩ = ⟨2,2,3⟩ ∪ layer j=3** (6 points, planar, s = 0; it shares only the 6 z-lines, all private on the layer side): R = 15 < 11 + 6 = 17. **Extra saving 2.**
+  - ⟨2,2,4⟩ = ⟨2,2,3⟩ ∪ layer k=4: 14 < 11 + 4. Extra saving 1. (Same tensor as the first item, cut differently.)
+- **Prop R (rigidity exclusion, CONDITIONAL on dG(k)).** Let A, B be point-disjoint Q7 copies sharing exactly one variable v. Suppose v is a private or far-corner line of A, or of B. In a decomposition of T_{A∪B}, let J_A (J_B) be the terms whose YZ-projection onto the A-block (B-block) is nonzero. Then no 11-term decomposition has |J_A| = |J_B| = 6.
+  - Proof. If |J_A| = 6, then T_A = Σ_{J_A} a_t⊗N^A_t with the N^A_t independent (else R(Q7) ≤ 5). So every a_t lies in X_A. Likewise every a_t (t ∈ J_B) lies in X_B.
+  - Since |J_A ∪ J_B| ≤ 11, some t lies in both, and then a_t ∈ X_A ∩ X_B = ⟨v⟩.
+  - So v is a pure factor in a rank-6 decomposition of A and of B, which contradicts the pure-factor law. ∎
+  - So any extra saving for such a pair must use ≥ 7 terms touching one block: "loose" decompositions with cross-block cancellation.
+  - When v is a pure-able line (x12-type) in both copies, a tight 11-term decomposition needs v⊗y21⊗Z_B to be cancelled by cross blocks of the other terms. A partial hand check (only one-block modifications) found no solution. Full status: OPEN.
+- Principle extracted (PROVED as stated): extra saving can occur only through essential shared lines (Cor G1). It does occur (⟨2,3,3⟩), and it can be absent even with many essential lines (⟨2,2,4⟩ as two cubes).
+
+### 2.3b Exact family: 2×2×n layer masks (PROVED over F_2 for n ≤ 4 from Wang's Table 3 [read]; for all n CONDITIONAL on R_{F2}⟨2,2,n⟩ = ⌈7n/2⌉, which is Hopcroft–Kerr [search summary] or Alekseyev for general fields [mem])
+
+Setting: S ⊆ [2]×[2]×[n], layer k = P_k ⊆ [2]². Let f = number of full layers (|P_k| = 4) and d = number of layers with |P_k| = 3, and suppose no other layers occur.
+- If f ≥ d, then **s(S) = ⌊n/2⌋ exactly.**
+  - Lower bound: pair each 3-layer with its own full layer. A full layer plus a 3-layer is 7 points of one 2×2×2 cube, i.e. a Q7. Pair the remaining full layers into ⟨2,2,2⟩ blocks. These are point-disjoint pieces with saving ≥ 1 each, and Thm G(a) adds them.
+  - Upper bound: s is monotone, and s(⟨2,2,n⟩) = 4n − ⌈7n/2⌉ = ⌊n/2⌋.
+- If f < d: s ∈ [f, ⌊n/2⌋]. The lower bound pairs every full layer with a 3-layer; the leftover 3-layers cannot pair with each other. In particular, for f = 0, **all-deficient 2×2×n masks are Q7-free** (every cube is two layers with ≤ 6 points), so CONJ Q predicts s = 0, while only s ≤ ⌊n/2⌋ is known. → Test family for G2 (cores among them).
+- Gadget reading for G1: in this family the saving is a **matching number**. Layers pair up and two 3-layers cannot pair. This is local, exact and parity-sensitive (adding a full layer alternately adds 0 or 1). It is the cleanest exactly-computable interaction available.
+
+### 2.4 Shared point (A∩B = {p}): partial
+- For two Q7 whose cubes meet only in p, with p a corner-neighbour in both and the same private direction: R(A∪B) ∈ [R(S∖p), 12], with |A∪B| = 13.
+- S∖p = (A∖p) ∪ (B∖p) is two Bini masks (⟨2,2,2⟩ minus two points on a line; rank 6, border rank 5) glued along the two lines y_p, z_p.
+- **It is a 12-point Q7-FREE CORE** (checked: every 2×2×2 combinatorial cube contains ≤ 6 of its points; core conditions hold). Its rank is in [10, 12] by Thm G(c), and its border rank is ≤ 10.
+- → **Test case "BB12" for G2 (CONJ Q).** If R(BB12) ≤ 11, CONJ Q is false. If R(BB12) = 12, then R(A∪B) = 12 and sharing a point kills exactly one of the two savings.
+- Coordinates: A∖p = {(1,2,1),(2,1,1),(1,2,2),(2,1,2),(2,2,1),(2,2,2)}, B∖p = {(1,3,2),(1,3,3),(3,1,2),(3,1,3),(3,3,2),(3,3,3)}. The shared lines are y12 (points (2,1,2), (3,1,2)) and z21 (points (1,2,2), (1,3,2)).
+
+---
+
+## 3. Locality
+
+- **Lower locality (PROVED):** s(S) ≥ ν(S) := the maximum number of point-disjoint Q7 patterns, by Thm G(a) and monotonicity. The same holds for any point-disjoint family of sub-masks: s(S) ≥ Σ s(S_i).
+- **Covering form ⟺ CONJ Q (PROVED):** "s(S) ≤ τ_Q(S) for all S", where τ_Q is the minimum number of points meeting every Q7 pattern, is equivalent to "every Q7-free mask has s = 0".
+  - (⇐) Deleting a point lowers s by at most 1, since R(S) ≥ R(S∖p). Delete a hitting set H; the result is Q7-free, so s(S) ≤ |H| + 0.
+  - (⇒) Trivial.
+- **Constant-factor locality, CONDITIONAL on CONJ Q:** ν ≤ s ≤ τ_Q ≤ 7ν, because the union of a maximal packing meets every pattern.
+  - So under CONJ Q, a greedy maximal packing ν′ gives s ∈ [ν′, 7ν′] in polynomial time.
+  - **Barrier for G1:** a reduction can only encode its YES/NO gap in savings that move within a factor 7 of a packing number. Exact hardness is not excluded.
+- **KILLED: s ≤ ν, and s ≤ ν* (fractional packing).** ⟨2,3,3⟩ has 18 points, so ν* ≤ 18/7 < 3 ≤ s, using only the Hopcroft–Kerr upper bound R ≤ 15, valid over every field. (Also ⟨3,3,3⟩: 27/7 < 4 ≤ 27 − 23, Laderman.) This needs no lower bound, so it holds over every field and over Z.
+- **Non-locality example for G1:** ⟨2,3,3⟩ over F_2 has s = 3 exactly, while ν = 2. The two disjoint Q7s are cube {1,2}×{1,2}×{1,2} minus (1,2,2) and cube {1,2}×{2,3}×{2,3} minus (2,2,2). The third unit of saving is non-local, coming from the essential z-line gluing of §2.3.
+
+## 4. Sources
+- [read] Burichenko, *On symmetries of the Strassen algorithm*, arXiv 1408.6273: Thm 3 (de Groote, stated for K infinite char 0), Thm 4 (Aut ≅ S3×S3), Prop 8 proof (transitivity of ⟨B1,B2⟩ on S0).
+- [stmt] Chiantini–Ikenmeyer–Landsberg–Ottaviani, arXiv 1610.08364, Thm 3.2 and §4 (the symmetry group).
+- [stmt] Buczyński–Postinghel–Rupniewski, *On Strassen's rank additivity for small three-way tensors*, arXiv 1902.06582, Thm 1.2: bullet 2 over any field, bullet 3 for R or algebraically closed char ≠ 2 with R ≤ 6. Rupniewski 2209.11040, Thm 1.0.3 (R(⟨2,2,2⟩⊕⟨2,2,2⟩) = 14 over C).
+- [read] Wang, arXiv 2603.07280, Table 3 (F_2): ⟨2,2,2⟩ = 7, ⟨2,2,3⟩ = 11, ⟨2,2,4⟩ = 14, ⟨2,3,3⟩ = 15, all with lower bounds from Hopcroft–Kerr [21]. Also §1.1: Hopcroft–Kerr R_{F2}(⟨2,2,2⟩) ≥ 7, R_{F2}(⟨2,3,3⟩) ≥ 15, ⟨2,2,3⟩ ≥ 11; the HK upper bounds are valid over every field. R_{F2}⟨2,2,n⟩ = ⌈7n/2⌉ (HK, per the search summary; Alekseyev for general fields [mem]).
+- NOT read: de Groote 1978 I and II (paywalled; the curl attempt returned 403).
