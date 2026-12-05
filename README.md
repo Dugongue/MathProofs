@@ -4048,3 +4048,8 @@ Exact counting is already $\#\mathrm P$-complete for the fixed two-dimensional t
 
 A deterministic polynomial-time many-one reduction sends special-linear three-tensor isomorphism over explicitly presented finite fields to ordinary free three-tensor isomorphism over the fixed ring \(\mathbb Z[t]\). Free module arrows enforce two congruences on the same matrices, and the global unit group enforces determinant one at the payload residue. The [written proof](TISLCongruenceLifts/Proof.md) also covers suitably presented finite monogenic commutative rings. The proof includes a Lean-verified polynomial determinant identity. The unrestricted same-field reduction remains open.
 <!-- tisl-congruence-lifts:end -->
+
+
+<!-- pleccative-numbers:start -->
+- [Pleccative numbers](PleccativeNumbers/PleccativeNumbers.lean). A three-ray arithmetic containing the real line, with two additive inverses per nonzero number. The proofs classify associativity, the real-compatible sign product, distributivity, and division by a pleccative number.
+<!-- pleccative-numbers:end -->
