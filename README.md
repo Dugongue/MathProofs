@@ -4399,3 +4399,14 @@ The eight headline proofs are written. The companion Lean files verify the state
 
 The headline results are written proofs.
 <!-- universal-manin-r-equivalence:end -->
+
+
+<!-- absolute-rational-chains:start -->
+### Rational chains and two questions on birational localisation
+
+[Birational localisation](AbsoluteRationalChains/DecisionConsequences.md). For Kahn and Sujatha's Question 8.8(1) every Hom set is a singleton over every field. For Question 8.8(2), in characteristic zero the Hom sets for arbitrary smooth varieties are rational maps with graph proper over the source, modulo projective-line families satisfying the same condition. Equality of point representatives in one such Hom set is undecidable.
+
+[Absolute rational-chain reachability](AbsoluteRationalChains/AbsoluteRationalChains.md). On one smooth projective canonically polarized variety over the rationals, the same rational marks realize universal computably enumerable equivalence over every characteristic-zero extension. Shortest chain lengths on the vertices equal subgroup word distances. Every marked pair is connected modulo every good prime. The construction also gives an infinite-diameter Manin R-equivalence class that cannot be covered by finitely many images of special varieties in Manin's sense.
+
+These are written mathematical proofs.
+<!-- absolute-rational-chains:end -->
