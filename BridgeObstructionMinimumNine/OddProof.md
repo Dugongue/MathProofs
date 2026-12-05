@@ -1,0 +1,32 @@
+# Dimension eight with an independent opposite phase
+
+Let a Boolean coloring of the eight-cube satisfy ordinary exchange through distance three in both fibers. Suppose it fails the three-face bridge and the opposite phase of a failed pair is an independent set in the cube graph. Then a proper coordinate face also fails the bridge.
+
+A phase is the output label xor the parity of the vertex. Cube edges whose endpoints have the same phase are the cut edges in the original coloring. Pairing cut edges gives the even-neighbor graph of a color and parity. Translate the failed pair to \(0,3\) and call its phase one.
+
+## One-parity support
+
+First suppose every even vertex has phase one. The odd phase-one vertices are the red centers. A red center is joined to all its even neighbors. An even pair at Hamming distance two has a short bridge exactly when it has a common red neighbor or has red neighbors in a common auxiliary direction. In the latter case the two translated endpoints have a common even neighbor, giving a four-edge path.
+
+Suppose every proper face has the bridge property. The two chosen even endpoints have no common center. Choose their red parents on two different axes external to the difference axes. By permuting coordinates take the parents to be \(p=4\) and \(q=11\). Thus the four rows \(1,2,7,8\) are absent from the red support, and at most one of \(d,3+d\) is red for each of the four other coordinate directions \(d\).
+
+Within a face, connectedness of red centers is exactly graph reachability via red pairs at Hamming distance two. Choose a shortest such path from \(p\) to \(q\). Every axis occurs in this path. If an axis were unused, it would be one of the four where both parents are zero. The entire path and the original endpoints would then lie in a proper face, yielding a bridge that works in the full cube. The four differing axes occur an odd number of times and the other four occur an even positive number of times. Thus the path has at least six red edges. The length is at most 20. The even neighbor stars of its consecutive red vertices intersect in two vertices, and stars of nonconsecutive red vertices are disjoint by shortestness. A path of length \(L\) therefore gives \(8(L+1)-2L\le128\).
+
+The enumeration examines red paths up to length 20. Its extra pruning rules follow from shortestness and the proper-face hypothesis.
+
+- Suppose red path positions \(r,s\) are separated by at least three steps and differ on four axes \(D\). All six common red middle candidates are absent. For any distinct \(a,b\in D\) the even endpoints \(r+a,s+b\) lie in the coordinate face spanned by the subpath. If it is proper, it supplies a short bridge, giving a red path from \(r\) to \(s\) with at most three steps. Thus a gap of at least four requires the subpath to span the full cube.
+- For a gap of exactly three, six flips permit at most one axis \(d\) outside \(D\) in the spanned face. There must be one, since the six middle candidates are absent. It is the unique possible common helper for every ordered choice \(a\ne b\). Consequently all eight rows \(r+a+d,s+a+d\), with \(a\in D\), are red.
+- A two-step red subpath spans a four-face with red antipodes and a red middle. Its red middles must either include a complementary pair of two-subsets of \(D\) or contain at least three middles. The competing cases of one middle or two noncomplementary middles give the two four-face bridge failures. When some middles have already been excluded, the enumeration forces the intersection of all remaining allowed middle selections.
+- Graph search on forced red rows rejects a prefix with a shortcut or a connection between \(p,q\) inside a proper facet. An unused axis currently agreeing with the target requires two future flips. A final neighbor \(q\) of the current row must be used next on a shortest path. The symmetry reduction orders first use inside the interchangeable pair of difference axes \(1,2\) and among the four axes outside \(\{1,2,4,8\}\).
+
+The C++ and independent Python enumerators agree on all 932 surviving paths and their forced literal assignments. The numbers by red path length 6, 7, 8, and 9 are 368, 456, 96, and 12. No path reaches depth 10. For each surviving path a Boolean flag forces its red and absent literals, with a clause requiring some flag. The formula also includes all proper four-face bridge clauses, checked independently against all 256 one-parity supports in each parity of a four-cube. Finally, a separator in each facet containing both parents forbids internal red reachability between them. An edge between chosen red centers forces the two endpoints to lie on the same side of the separator.
+
+A remaining model with a bad proper face is excluded by a path clause requiring a red center of the exhibited path to disappear or a short bridge to appear in that face. Nineteen such clauses suffice. The resulting formula is unsatisfiable. The combined DRUP trace is independently verified.
+
+## Filling independent holes
+
+Now let the phase-zero set be independent without a parity restriction. Fill all even phase-zero vertices with phase one. The full failed pair remains connected and its odd square middle vertices remain holes. If both translated endpoints in some auxiliary direction were phase one, they were already phase one before filling. Each of the original odd square holes is isolated. Its even translate was therefore already phase one. This would give a short bridge before filling.
+
+If a proper face now fails, choose an inclusion-minimal such face. The classified dimensions at most seven leave only dimension four and dimension seven. A projected four-face failure has three or four odd centers including antipodes. No even vertex of that face can have all four neighbors among those centers. Thus no even hole was filled there and the same face already failed.
+
+The projected seven-dimensional failure is the 16-center one-parity class. The other two minimal seven-dimensional classes have mixed parity support. In the standard 16-center model only the even rows 116 and 123 have all their neighbors among the 16 centers. Any even hole removed by filling is therefore one of these. Removing either or both from the phase-one graph leaves the same bad pair \(0,3\) connected and without a short bridge. This is verified by direct searches of the active component and every face of dimension at most three through that pair. Thus the same proper face already failed, contradicting face-minimality.
