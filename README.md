@@ -4177,3 +4177,8 @@ A deterministic polynomial-time many-one reduction sends special-linear three-te
 - [Cactus rank of external permanent powers](RankAndBorderRank/GroupedExterior.md). A multiplicative exterior flattening gives an unconditional base of order at least two to the number of rows divided by its fourth root. The sharp three-row base is four. Companion proofs treat homogeneous punctual reduction, copy gradings, projection algebras, and torus-invariant schemes.
   [Punctual schemes](RankAndBorderRank/PunctualAndProjection.md) · [Copy gradings](RankAndBorderRank/BlockGrading.md) · [Projection algebras](RankAndBorderRank/ProjectionAlgebras.md) · [Invariant schemes](RankAndBorderRank/TorusProjection.md)
 <!-- external-permanent-powers:end -->
+
+
+<!-- matrix-product-hessian-boundary:start -->
+- [Multiplication counts and height near the matrix multiplication output count](MatrixProductHessianBoundary/Boundary.md). The note gives a Hessian and determinant lower bound, a height-one region, and decidability for each fixed additive excess above the output count plus the inner dimension minus one. The common-direction lemma has a Lean proof.
+<!-- matrix-product-hessian-boundary:end -->
