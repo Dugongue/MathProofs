@@ -4209,3 +4209,8 @@ A deterministic polynomial-time many-one reduction sends special-linear three-te
 - [Weight faces of external permanent powers](RankAndBorderRank/FunctionalSelection.md). Explicit apolar schemes force the full weight face under chart and evaluator changes. A parity construction and grouped support reductions give subexponential replacement under stated hypotheses. Every optimal cactus scheme for a three-row external power is diagonal in each copy.
   [Chart rigidity](RankAndBorderRank/ChartRigidity.md) · [Forced faces](RankAndBorderRank/ForcedWeightFaces.md) · [Parity reduction](RankAndBorderRank/ParityReduction.md) · [Grouped weight faces](RankAndBorderRank/GroupedWeightFaces.md)
 <!-- permanent-weight-face:end -->
+
+
+<!-- matrix-local-census:start -->
+- [Local tests for the matrix multiplication census](MatrixLocalCensus/LocalCensus.md). A single computable modulus captures all finite congruence obstructions per table. Testing the real and all rational p-adic completions gives a rational upper count. A Lean lemma proves the finite common-modulus principle.
+<!-- matrix-local-census:end -->
