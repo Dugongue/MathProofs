@@ -4135,3 +4135,8 @@ A deterministic polynomial-time many-one reduction sends special-linear three-te
 <!-- uniform-matrix-multiplication-budgets:start -->
 - [Input-dependent budgets for matrix multiplication](UniformMatrixMultiplicationBudgets/VariableBudgets.md). Joint nonscalar multiplication and temporary-register budgets are uniformly decidable over a fixed finite field, the reals and the complexes. A separate all-sizes question about a programmed budget already encodes halting for dot products.
 <!-- uniform-matrix-multiplication-budgets:end -->
+
+
+<!-- integral-rational-matrix-budgets:start -->
+- [Arithmetic budgets over the integers and rationals](IntegralRationalMatrixBudgets/ArithmeticBudgets.md). Feasible exponents for fixed tensor-power multiplication budgets are ultimately periodic. Pure square-size power budgets are infeasible below the rank exponent and eventually feasible above it. The unrestricted binary-input decision problem is left unresolved.
+<!-- integral-rational-matrix-budgets:end -->
