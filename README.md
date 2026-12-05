@@ -4120,3 +4120,8 @@ A deterministic polynomial-time many-one reduction sends special-linear three-te
 <!-- separable-column-interpolation:start -->
 - [Exact complexity cutoffs for eliminating a column in matrix multiplication](SeparableColumnInterpolation/Interpolation.md). With nonnegative integer interpolation factors, zero, one and two scaling passes give polynomial-time, NP-complete and Halting-complete synthesis. The two-pass classification holds even when only one entry of the left operand varies.
 <!-- separable-column-interpolation:end -->
+
+
+<!-- matrix-multiplication-budgets:start -->
+- [Standard multiplication and register budgets for matrix multiplication](MatrixMultiplicationBudgets/Budgets.md). Every fixed budget admits a finite test on matrix dimensions. For a length-d dot product in the stated straight-line model, the simultaneous minima are d nonscalar multiplications and min(d,2) temporary registers.
+<!-- matrix-multiplication-budgets:end -->
