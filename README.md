@@ -3934,3 +3934,8 @@ These are written proofs. The tensor-rank theorems state their spectral-geometry
 
 These written proofs give dimension and source-class cutoffs, a modular decision algorithm, and a local-to-global theorem under a determinantal codimension condition.
 <!-- manin-extension-frontiers:end -->
+
+
+<!-- nil-extension-one-circle:start -->
+**Undecidable Nil extension from one marked circle.** One fixed marked circle in a family of hyperbolic Dehn fillings gives a computably enumerable complete extension problem on every arithmetic progression. Every test target with finite first and second homotopy groups admits extension, and finite quantum and group observations cannot distinguish the answers. Written proof with published geometric and cohomological inputs. [Proof and literature](NilDehnFilling/NilExtensionOneCircle.md)
+<!-- nil-extension-one-circle:end -->
