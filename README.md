@@ -3702,3 +3702,8 @@ The algorithmic and geometric proofs are written in the Lean source comments. Le
 
 [Sharp stability for the four-doublet spinor moment](SpinorMomentStability/Proof.md) gives optimal exponents of 1/4 at ranks two and three and 1/2 at rank four. The [rank-four tail estimate](SpinorMomentStability/RankFourTail.md) is uniform in the last-factor dimension. The companion [orbit distance formula](SpinorMomentStability/FixedModeOrbitDistance.md) computes the exact orthogonal or unitary squared distance in polynomial bit time when the first two dimensions are fixed.
 <!-- spinor-moment-stability:end -->
+
+
+<!-- combinatorial-proof-transfers:start -->
+- **[Combinatorial proof transfers](CombinatorialProofTransfers/README.md)**. Exact isolation of a subgraph count in connected regular graphs, characteristic-dependent slice-rank rates for affine lines and fixed-union sunflowers, linear edit stability from Turán moments, and parsimonious binary rank-two matrix completion. Written proofs with Lean component checks.
+<!-- combinatorial-proof-transfers:end -->
