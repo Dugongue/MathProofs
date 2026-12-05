@@ -4091,3 +4091,11 @@ A deterministic polynomial-time many-one reduction sends special-linear three-te
 <!-- sharp-universal-three-four:start -->
 - [Sharp universal incompatibility of three four-outcome quantum measurements](SharpUniversalIncompatibility/SharpUniversalIncompatibility.md). The first exact sum-of-squares level is three. The equality proof characterizes minimizers by a reducing three-fold unbiased summand and shows that dimension eight is minimal.
 <!-- sharp-universal-three-four:end -->
+
+
+<!-- hexagon-crossover-proofs:start -->
+- [Additive shattering is eventually binary](HexagonCrossoverProofs/AdditiveVCEventuallyBinary.md). The extremal additive VC dimension of convex translates in dimension $n+1$ equals two for $n\ge32$, answering the absolute-boundedness question.
+- [Rational inscription of the polar of the seven-vertex cyclic four-polytope](HexagonCrossoverProofs/RationalCyclicInscription.md). A rational Lorentz factor gives an affirmative answer to Doolittle et al., Question 6.3. Lean checks the integer identities. [Sharp projective field degrees](HexagonCrossoverProofs/InscriptionDegrees.md) gives maximum degrees one, two or four depending on dimension.
+- [Subquadratic stopping time for the two-factor binary-polynomial Collatz map](HexagonCrossoverProofs/SubquadraticCollatz.md). A periodic coefficient congruence gives a universal bound of order $n^{3/2}$ for degree $n$.
+- [Congruence surgeries](HexagonCrossoverProofs/CongruenceSurgeries.md) and [independent hyperbolic knots](HexagonCrossoverProofs/Concordance.md). The surgery families preserve the marked exponent-bounded quotient and all modular invariants of bounded twist order. The second family remains independent in smooth concordance and in branched-cover homology cobordism.
+<!-- hexagon-crossover-proofs:end -->
