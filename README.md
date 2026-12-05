@@ -4182,3 +4182,8 @@ A deterministic polynomial-time many-one reduction sends special-linear three-te
 <!-- matrix-product-hessian-boundary:start -->
 - [Multiplication counts and height near the matrix multiplication output count](MatrixProductHessianBoundary/Boundary.md). The note gives a Hessian and determinant lower bound, a height-one region, and decidability for each fixed additive excess above the output count plus the inner dimension minus one. The common-direction lemma has a Lean proof.
 <!-- matrix-product-hessian-boundary:end -->
+
+
+<!-- sharp-four-local-delta-exchange:start -->
+- [Sharp distance-four exchange for complementary Boolean fibers](SharpFourLocalExchange/README.md). Lean proves even exchange and three-face reachability in both fibers from exchange through distance four and verifies one four-cube counterexample to both conclusions at distance three.
+<!-- sharp-four-local-delta-exchange:end -->
