@@ -4058,3 +4058,8 @@ A deterministic polynomial-time many-one reduction sends special-linear three-te
 <!-- portfolio-crossover-theorems:start -->
 - [Crossover theorems](PortfolioCrossoverTheorems/README.md). The collection includes exact border partition ranks for the permanent and rectangular order-three tensors, exact rank-two arithmetic realization, all-field proof-degree bounds, determinant-constrained pencil counts, stationary entanglement undecidability, robust Bell identities, and arithmetic and topological count theorems.
 <!-- portfolio-crossover-theorems:end -->
+
+
+<!-- product-schedule-complexity:start -->
+- [Implementation cutoffs for matrix multiplication](ProductScheduleComplexity/ProductSchedules.md). Requiring zero, one or two outer-product terms to follow a guarded schedule gives graph reachability, NP-completeness and Halting-completeness on fixed two-by-two operands. The note proves the complexity reductions and includes a Lean proof of the coefficient criterion.
+<!-- product-schedule-complexity:end -->
