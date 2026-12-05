@@ -3867,3 +3867,18 @@ Written proofs with the exact statements and references to their source results.
 
 The files include written proofs and Lean companions for the cyclic multiplier, determinant correction, weighted antichains, integer permanent congruences, fair reflection, sharp three-spin distance, and uniform subset deletion.
 <!-- mathematical-crossovers:end -->
+
+
+<!-- mathematical-crossovers-ii:start -->
+## Mathematical crossovers II
+
+- [Copositive-plus matrices](MathematicalCrossoversII/CopositiveKernel.lean) gives an exact reduction at maximal nonnegative kernel support, the quadratic loss on an enlarged simplex, and a sharp zero-support bound.
+- [Graph spectral shifts](MathematicalCrossoversII/StronglyRegularShift.lean) gives the exact positive-semidefinite-plus-nonnegative threshold for triangle-free strongly regular graphs, complementing the odd cycle calculation.
+- [Buffered Ritz values](MathematicalCrossoversII/RitzTransferMoments.lean) gives a sharp exponent from the transfer recurrence, with a refinement for fixed poles.
+- [Cyclic pencil orientation](MathematicalCrossoversII/CyclicDualCancellation.lean) reduces to one ordinary tensor comparison when the residual dual width is logarithmic.
+- [Cyclotomic field recovery](MathematicalCrossoversII/CyclotomicRecovery.lean) reconstructs field operations and counts labelings of complete character arrays with independent row and column multipliers.
+- [Compressed binomial products](MathematicalCrossoversII/CompressedBinomialDifference.lean) gives a polynomial-bit leading-term algorithm for their difference and a canonical multiplicative normalization.
+- [Finite-group extensions](MathematicalCrossoversII/SubnormalAndHeisenberg.lean) gives conditions for exact anchored epimorphism counting and classifies Heisenberg scalar-extension profiles.
+
+The global statements have written proofs. The Lean companions check supporting statements.
+<!-- mathematical-crossovers-ii:end -->
