@@ -4150,3 +4150,8 @@ A deterministic polynomial-time many-one reduction sends special-linear three-te
 <!-- permanent-all-rows:start -->
 - [Powers of two and the row permanent](RankAndBorderRank/PermanentAllRows.md). The seven-row geometric Segre border rank lies between 60 and 64 in characteristics zero and two. For arbitrary size the paper gives an exact power-of-two formula for a class of degenerations with independent row directions and proves a row-grouping inequality. Includes an exact finite-field certificate.
 <!-- permanent-all-rows:end -->
+
+
+<!-- complementary-delta-matroids-shortlex:start -->
+- [Complementary delta-matroids and the arbitrary-arity shortlex dichotomy](ComplementaryDeltaMatroids/README.md). Two delta-matroid output fibers are always coverable. Written proofs extend two verified six-dimensional conditions to every arity and complete the read-two shortlex dichotomy.
+<!-- complementary-delta-matroids-shortlex:end -->
