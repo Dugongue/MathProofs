@@ -4327,3 +4327,21 @@ A deterministic polynomial-time many-one reduction sends special-linear three-te
 <!-- seven-row-permanent-criteria:start -->
 - [Lower-bound criteria for the seven-row permanent](RankAndBorderRank/SevenRowPermanentCriteria.md). A six-row tree of projected summand spans of dimension at most 22 forces geometric Segre border rank 64 in the restricted degeneration class in characteristics zero and two. An integral cluster of five marked terms gives another sufficient condition. The unrestricted equality remains open.
 <!-- seven-row-permanent-criteria:end -->
+
+
+<!-- manin-lens-frontiers:start -->
+<!-- manin-lens-frontiers -->
+### Manin and Lens decision and realization theorems
+
+These written proofs give eight results for bilinear equations, sphere-map extension, Lens observations, and rational points.
+
+- [Bilinear images and class-two group equations](ManinLensFrontiers/RankTwoSingleEquations.md). Two integral bilinear outputs are decidable with given coordinate congruences. This gives decidability of one word equation when the commutator subgroup has free rank at most two. [Unconstrained image proof](ManinLensFrontiers/TwoCoordinateImage.md)
+- [Finite manifold cutoff](ManinLensFrontiers/SharpSphereManifoldCutoff.md). Extension to the two-sphere on closed smooth manifold pairs is decidable through dimension four and c.e.-complete on one fixed simply connected five-manifold.
+- [Cyclic-cover extension](ManinLensFrontiers/CyclicCoverSphereExtension.md). On one fixed infinite cyclic cover of a closed five-manifold, two-sphere extension is analytic-complete even though every compact window extends.
+- [Affine integer strips](ManinLensFrontiers/AffineStripNormalForm.md). Uniform feasibility with finite marks and a sharp effective F-sigma bound on periodic affine observations.
+- [Recurrent cube fibers](ManinLensFrontiers/RecurrentCubeFibers.md). Exact closed-relation witnesses under recurrent observation in one fixed rational piecewise-affine cube homeomorphism and in one fixed smooth conservative cube diffeomorphism.
+- [Bounded Lens observations](ManinLensFrontiers/BoundedLensLanguages.md). The exact languages are effective countable unions of finite-state safety languages, with coanalytic-complete universality under a density promise.
+- [Families smooth at every rational parameter](ManinLensFrontiers/EveryRationalParameter.md). Arbitrary existential rational point patterns with étale–Brauer–Manin points and one conjugacy orbit of nodal parameters.
+- [Prescribed bounded-degree points](ManinLensFrontiers/BoundedDegreePoints.md). Exact point sets over all number fields of bounded degree, with points over all completions.
+<!-- /manin-lens-frontiers -->
+<!-- manin-lens-frontiers:end -->
