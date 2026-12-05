@@ -3739,3 +3739,10 @@ Complete written proofs with references to the results they extend.
 - [Product measurement compatibility](HexagonResearchExtensions/ProductCompatibility.md) determines the full generalized-visibility region for synchronized products of algebraic three-fold unbiased triples. [Scalar-pair classification](HexagonResearchExtensions/ScalarPairClassification.md) classifies the rank-two four-outcome scalar-pair sector and determines the Clifford structure for real scalar transition pairs.
 - [Graph-tensor routing](HexagonResearchExtensions/GraphTensorRouting.md) gives exact asymptotic ranks for weighted Cartesian complements and for a dense family with rank exponents strictly above every flattening bound.
 <!-- hexagon-research-extensions:end -->
+
+
+<!-- balanced-tensor-determinant-reductions:start -->
+### Balanced tensor determinant reductions
+
+[A balanced embedding](BalancedTensorDeterminantReductions/BalancedEmbedding.md) preserves arbitrary determinant-character comparisons while producing nonlinear rank divisors and large uncancelled transpose blocks. [Quadratic and transpose gluing](BalancedTensorDeterminantReductions/QuadraticTransposeGluing.md) gives a new one-instance reduction on a balanced family with trivial strict determinant corrections. The [factor-field](BalancedTensorDeterminantReductions/RankDivisorBeyond.md), [centralizer](BalancedTensorDeterminantReductions/TransposeBeyond.md), and [Frobenius](BalancedTensorDeterminantReductions/ArithmeticBalanced.md) proofs establish further exact algorithms on their stated families.
+<!-- balanced-tensor-determinant-reductions:end -->
