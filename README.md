@@ -3988,3 +3988,8 @@ The written proofs and formal component lemmas establish restricted algorithmic 
 <!-- stationary-quantum-memory-complexity:start -->
 - [Decision complexity of stationary quantum memory](QuantumMemoryComplexity/README.md). Written proofs classify output equality, support comparison, Kraus spans, and bounded realization, and determine the minimum CPTP memory for pure-ancilla sources. The clock normalization identity is checked in Lean.
 <!-- stationary-quantum-memory-complexity:end -->
+
+
+<!-- six-row-permanent-exact:start -->
+- [The six-row permanent has Segre border rank 32](RankAndBorderRank/SixRowPermanentExact.md). Geometric border rank with one factor per row equals 32 in characteristic zero, in characteristic two, and outside a finite set of odd primes. The written proof includes a reproducible finite-field rank certificate.
+<!-- six-row-permanent-exact:end -->
