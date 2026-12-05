@@ -3794,3 +3794,8 @@ Written proofs with the exact statements and references to their source results.
 <!-- manin-lens-structural-transfers:start -->
 - **[Structural transfers to Manin and the Complexity Lens](ManinLensStructuralTransfers/README.md)**. Undecidable marked surgery on one fixed closed source, strict diagrams of extensions into S², exact marked graph counts on one fixed closed target, and deterministic sharp weighted Lens repair. Written proofs with Lean component checks.
 <!-- manin-lens-structural-transfers:end -->
+
+
+<!-- portfolio-crossover-theorems-iii:start -->
+- [Crossover theorems III](PortfolioCrossoverTheoremsIII/README.md). Exact local-ring and finite-field determinant counts, sparse rank-three universality, Dehn-filling extensions, quantum interval and qubit entanglement, coercive Hamiltonian identifiability, characteristic profiles of proof degree, and Clifford sixth moments.
+<!-- portfolio-crossover-theorems-iii:end -->
