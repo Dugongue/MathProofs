@@ -4287,3 +4287,8 @@ A deterministic polynomial-time many-one reduction sends special-linear three-te
 <!-- named-open-problem-transfers:start -->
 - [Breakthroughs carried over to named open problems](NamedOpenProblemTransfers/README.md). Rational nonnegative rank is not computable, conditional on Z being Diophantine in Q and on Shitov's universality theorem for nonnegative factorization. For S3 quotients of closed 3-manifold groups, the decision problem is reduced to one question: if S3-free closed 3-manifolds have bounded mod-2 first Betti number, the problem is in P; otherwise, given a constructible family, it is NP-complete. Written proofs, not independently audited.
 <!-- named-open-problem-transfers:end -->
+
+
+<!-- permanent-matched-pair-cuts:start -->
+- [Matched pair cuts for the row permanent](RankAndBorderRank/MatchedPairPermanent.md). The geometric Segre border rank is 16 in five rows in every characteristic. Preserving a matching of two-row flattening ranks gives the sharp lower bound in every row count. Unrestricted lower bounds at eight, nine and ten rows are 102, 192 and 376. The geometric arguments are written proofs with Lean lemmas for rank-nullity and integer rounding.
+<!-- permanent-matched-pair-cuts:end -->
