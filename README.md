@@ -3847,3 +3847,8 @@ Written proofs with the exact statements and references to their source results.
 - [Odd subtraction games with one pass](FiniteMathNotes20261204/OddSubtractionPass.md) gives the Grundy values and sharp thresholds for both pass conventions. [Wall–sink duality](FiniteMathNotes20261204/WallSinkDuality.md) proves the reflection identity for all additive three-move rulesets.
 - [Generalized pancake cycles](FiniteMathNotes20261204/PancakeCycles.md) determines the odd girth of the undirected graphs and the short directed cycle lengths for two pancakes. [Directed odd girth](FiniteMathNotes20261204/DirectedOddGirth.md) gives the corresponding exact classification for directed graphs.
 <!-- finite-math-notes-20261204:end -->
+
+
+<!-- finite-math-lean-20261204:start -->
+- [Odd subtraction games with one pass](FiniteMathLean20261204/OddSubtractionPass.lean) formalizes the formulas and boundary conditions when the pass is available precisely at heaps admitting a subtraction. [Generalized pancake graphs](FiniteMathLean20261204/PancakeNineCycle.lean) formalizes the nine-cycle construction, the parity transfer, and two-pancake consequences.
+<!-- finite-math-lean-20261204:end -->
