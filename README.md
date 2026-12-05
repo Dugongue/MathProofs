@@ -3782,3 +3782,10 @@ Written proofs with the exact statements and references to their source results.
 - [Iterated Ferrers products](ArxivExtensions20261204Second/FerrersProductGeometry.md). Exact geometric rank, point-count polynomials and maximal components for products of nested-support matrix spaces.
 - [Abelian Cayley table certificates](ArxivExtensions20261204Second/AbelianCayleyCertificates.md). Sharp square-root certificate complexity and depth-two upper bounds on valid group tables.
 <!-- arxiv-extensions-20261204-second:end -->
+
+
+<!-- split-balanced-tensor-orientation:start -->
+### Split balanced tensor orientation
+
+[A split-divisor embedding](SplitBalancedTensorOrientation/SplitStalledEmbedding.md) preserves arbitrary determinant-character comparisons and gives balanced pencils with a large transpose remainder. [Rank completion](SplitBalancedTensorOrientation/DivisorCore.md), [the diagonal-map reduction](SplitBalancedTensorOrientation/TransposeCore.md), and [joint idealizer tests](SplitBalancedTensorOrientation/ArithmeticCore.md) give further same-field reductions on the stated balanced families.
+<!-- split-balanced-tensor-orientation:end -->
