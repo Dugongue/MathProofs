@@ -3756,3 +3756,13 @@ Complete written proofs with references to the results they extend.
 <!-- manin-lens-combinatorial-advances:start -->
 - **[Further combinatorial transfers to Manin and the Complexity Lens](ManinLensCombinatorialAdvances/README.md)**. Parsimonious integral extension counts into S², closed rational homology spheres with exact graph-count probes, unrestricted and simultaneous surgery budgets, and sharp weighted Lens stability. Written proofs with Lean component checks.
 <!-- manin-lens-combinatorial-advances:end -->
+
+
+<!-- hexagon-geometry-and-proofs:start -->
+### Contact stars, tensor stabilization, and algebraic proof degree
+
+- [Two contact stars](HexagonGeometryAndProofs/TwoContactStars.md) proves the Hilbert-function and Gorenstein conjecture for disjoint contact stars and computes the Hilbert function with shared hyperplanes. [Three contact stars](HexagonGeometryAndProofs/ThreeContactStars.md) gives an exact three-subspace formula and proves the generic fat-point correspondence.
+- [Tensor-wire stabilization](HexagonGeometryAndProofs/TensorWireStabilization.md) gives sharp logarithmic convergence for simultaneous bipartite wires and a flattening-gap condition for exact equality at finite wire width.
+- [Bell certificate degrees](HexagonGeometryAndProofs/ConstantRelativeBellGap.md) gives exact degree regimes at constant relative quantum–classical gap and a linear-degree family throughout a fixed fraction of that gap. [Polar graph certificates](HexagonGeometryAndProofs/PolarGraphSoSDegree.md) gives linear degree bounds in the stated congruence classes.
+- [Coupled matrix certificates](HexagonGeometryAndProofs/CoupledMatrixCertificates.md) gives linear certificate-degree lower bounds for explicit irreducible spectrahedral pencils. [Directed path certificates](HexagonGeometryAndProofs/PathCertificates.md) computes exact Nullstellensatz degree and source-multiplier support for acyclic path systems.
+<!-- hexagon-geometry-and-proofs:end -->
