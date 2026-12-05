@@ -3882,3 +3882,14 @@ The files include written proofs and Lean companions for the cyclic multiplier, 
 
 The global statements have written proofs. The Lean companions check supporting statements.
 <!-- mathematical-crossovers-ii:end -->
+
+
+<!-- ising-factor-extensions-20261204:start -->
+- [Undecidable Ising factor existence](IsingFactorExtensions20261204/UndecidableIsingFactors.md). Co-r.e.-complete factor-of-IID existence on one fixed 12-regular tree with rational coupling descriptions. A second fixed graph uses only nonzero bonds. The proof includes a bilinear-system reduction and a decision procedure for equality of the represented laws.
+- [Finite cells and random bonds](IsingFactorExtensions20261204/CellsAndRandomBonds.md). Exact thresholds for two-terminal replacements, joint sampling with IID disorder, and sampling from supplied signed saturated-diluted disorder.
+- [Critical local recovery](IsingFactorExtensions20261204/CriticalLocalRecovery.md). A sharp-order pointwise recovery lower bound at both signed Ising endpoints, with a Gaussian factor attaining this order.
+- [Twisted multistate broadcasts](IsingFactorExtensions20261204/TwistedBroadcasts.md). A four-state polytope with equivariant sampling and exact thresholds for coupled four-state and binomial count chains.
+- [Matrix Gaussian broadcasts](IsingFactorExtensions20261204/GaussianBroadcast.md). A local positive-semidefinite sufficient condition for a linear factor, with the scalar information recurrence verified in Lean.
+- [Supplied Gaussian observations](IsingFactorExtensions20261204/PlantedPosteriors.md). Exact posterior sampling at the signed critical coupling for planted fields, including adaptive observation transcripts.
+The probabilistic and computability theorems have written proofs.
+<!-- ising-factor-extensions-20261204:end -->
