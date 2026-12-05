@@ -4282,3 +4282,8 @@ A deterministic polynomial-time many-one reduction sends special-linear three-te
 <!-- masked-matrix-multiplication-rank:start -->
 - [Masked matrix multiplication rank](MaskedMatrixMultiplicationRank/README.md). The 12-point mask BB12 contains no Q7, a cube minus a corner, yet has rank 11 rather than 12, which refutes the conjecture that only Q7 patterns save products. Masked-rank NP-hardness over every field is reduced to one lower bound on an explicit family. Also: rank of linear-support 0/1 tensors is NP-hard over every field and over the integers; in-place division-free matrix-vector multiplication with no extra register is impossible; and a precision-exponent trichotomy. A further test refutes the idea that shrinking the solver budget creates hardness. Written proofs, partly audited.
 <!-- masked-matrix-multiplication-rank:end -->
+
+
+<!-- named-open-problem-transfers:start -->
+- [Breakthroughs carried over to named open problems](NamedOpenProblemTransfers/README.md). Rational nonnegative rank is not computable, conditional on Z being Diophantine in Q and on Shitov's universality theorem for nonnegative factorization. For S3 quotients of closed 3-manifold groups, the decision problem is reduced to one question: if S3-free closed 3-manifolds have bounded mod-2 first Betti number, the problem is in P; otherwise, given a constructible family, it is NP-complete. Written proofs, not independently audited.
+<!-- named-open-problem-transfers:end -->
