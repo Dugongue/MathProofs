@@ -4564,3 +4564,8 @@ The eight results have written proofs. Three auxiliary integer identities were c
 - [The parameter scale for quadratic-power zeta zeros](./HexagonCrossoverTheoremsIII/QuadraticZetaTransition.md). The circle property holds on an explicit neighborhood in every degree. A rescaled positive-real-root transition gives a unique threshold constant and the locations of the emerging pair.
 - [Sharp projected polar volumes for isotropic slices](./HexagonCrossoverTheoremsIII/SlicedContactPolars.md). The exact normalized volume maximum is obtained at every vertical variance. A separate sufficient condition handles exceptional slices and gives the rank-four benchmark.
 <!-- hexagon-crossover-theorems-iii:end -->
+
+
+<!-- factoring-transporter-refinements:start -->
+- [Factoring with finite transporter and orbit counts](FactoringTransporterRefinements/README.md). Sublogarithmic rank bounds, certified precision, one-loop reductions under a promise, and constructive local decomposition from one selected orbit count.
+<!-- factoring-transporter-refinements:end -->
