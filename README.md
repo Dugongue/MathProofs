@@ -4627,3 +4627,10 @@ The [Lean proof](./TorusCapsAndSquaredTraces/TorusTraceJets.lean) shows that one
 - [Sums of active axis traces](./TorusCapsAndSquaredTraces/AxisTraceSums.md). Integral sums are precisely unions of full prime orbits with multiplicities.
 - [Tiling obstructions and loop surgery](./TorusCapsAndSquaredTraces/TilingSurgery.md). A finite character test for bounded planar integer tilings when the kernel has no torsion zero.
 <!-- four-polygon-torus-placements:end -->
+
+
+<!-- meridian-parking-least-action:start -->
+### Weighted integral parking configurations
+
+[Lean proof](./FusionCollisionsAndCurvature/ParkingScript.lean) that an effective representative above a parking configuration has a coordinatewise nonnegative firing script.
+<!-- meridian-parking-least-action:end -->
