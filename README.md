@@ -4536,3 +4536,8 @@ The eight results have written proofs. Three auxiliary integer identities were c
 <!-- frontier-theorems-third-round:start -->
 - Four written proofs. [Deterministic rules on free-group Bernoulli shifts](FrontierTheoremsThirdRound/FreeGroupForwardRules.md), [positive Brownian images](FrontierTheoremsThirdRound/PositiveBrownianImages.md), [sharp Sinkhorn spectral rates and prefactors](FrontierTheoremsThirdRound/SinkhornSpectralContraction.md), and [the genus of integral persistence diagrams](FrontierTheoremsThirdRound/IntegralPersistenceGenus.md).
 <!-- frontier-theorems-third-round:end -->
+
+
+<!-- transporter-counting-fallout:start -->
+- [Determinant transporter counting and its complexity boundaries](TransporterCountingFallout/README.md). Deterministic equivalence with integer factoring over general finite commutative rings, marked-vertex counting hardness, derived isomorphism counts and exact congruence lifts.
+<!-- transporter-counting-fallout:end -->
