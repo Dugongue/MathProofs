@@ -4579,3 +4579,8 @@ The eight results have written proofs. Three auxiliary integer identities were c
 <!-- halperin-incompatibility-contact-stars:start -->
 - [Crossovers of the Halperin, incompatibility and contact-star theorems](HalperinIncompatibilityContactStars/README.md). For a TNCZ fibration with a positively elliptic fibre in the optimal Halperin range, the first-relation degree satisfies rho(E) >= min(rho(B), rho(F)), which gives decidable map extension below that degree. Deciding exact optimal incompatibility of three four-outcome POVMs is in P and C=L-hard. Families with every triple optimal do not exist below dimension 8, and in dimension 8 they hold between 4 and 21 members. On two-contact-star configurations every nonnegative function is one square, of degree exactly rho = r+s-2n+1. Written proofs, self-checked, not independently audited.
 <!-- halperin-incompatibility-contact-stars:end -->
+
+
+<!-- near-miss-resolutions:start -->
+- [Resolutions of four crossover near-misses](NearMissResolutions/README.md). Hidden (filtered, sequential) CHSH nonlocality of a fixed primitive stationary source is c.e.-complete. Border strength of det_n is at least (1-o(1))n^0.475 for all n and at least 3 for n >= 3; the Chow criterion is void for composite n. Read-two canonization iff P=NP extends to every hard library with a constant-free EQ_3 gadget, including NAE_k. Lex-first rank-2 completion over every F_q is FP^NP-complete, which makes rank 2 a sharp threshold. Written proofs, self-checked, not independently audited.
+<!-- near-miss-resolutions:end -->
