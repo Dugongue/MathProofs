@@ -5295,3 +5295,8 @@ The formalized reduction shows that a polynomial-time canonizer for the padded-a
 <!-- symmetry-and-satisfiability:start -->
 - **What symmetry and multiplicities can see of satisfiability.** A VNP-complete polynomial E that counts satisfying assignments is polystable and characterised by its symmetries. Its linear symmetries refute a formula exactly when the polynomial-time BLP+AIP relaxation does (characteristic 0). Over F_q the symmetries characterise E iff q - 1 does not divide its degree. For sums of M + 1 powers of linear forms, and for tensors of border rank n + 1, no multiplicity obstruction exists in an explicit cone around rectangular weights, whatever the target. Informal written proofs, self-checked, for review. [Proofs and scope](SymmetryAndSatisfiability/README.md)
 <!-- symmetry-and-satisfiability:end -->
+
+
+<!-- diophantine-witness-exponents:start -->
+- **How long must Diophantine witnesses be?** For a Diophantine set S let e(S) be the least exponent such that some definition has witnesses of about n^e(S) bits. Then e(S) is 0 or at least 1, and, given Yu's proof of NP = D, the finite values are dense in [1, infinity). For one fixed pairing graph with the labels as input, solvability modulo p^k (p fixed, k in binary) is in P, and modulo all primes below B it is in P^FACTORING under GRH and can be factoring-hard. Informal written proofs, self-checked, for review. [Proofs and scope](DiophantineWitnessExponents/README.md)
+<!-- diophantine-witness-exponents:end -->
