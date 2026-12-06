@@ -4656,3 +4656,8 @@ The [Lean proof](./TorusCapsAndSquaredTraces/TorusTraceJets.lean) shows that one
 
 [A Lean proof](./ProductTensorsAndMonopoleCounts/ClippedMarginals.lean) bounds the total marginal error by `2 (exp ε − 1)` for residual ε under normalization and bounded oscillation.
 <!-- clipped-log-marginal-residual:end -->
+
+
+<!-- manin-lens-crossovers:start -->
+[Manin/Lens crossovers](ManinCrossovers/README.md) gives logarithmic good-prime chain distances, exact Berkovich and calibrated costs, undecidable kernel positivity despite a uniform spectral gap, directed algebraic computation, and exact motivic transport.
+<!-- manin-lens-crossovers:end -->
