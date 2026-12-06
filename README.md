@@ -5335,3 +5335,8 @@ The formalized reduction shows that a polynomial-time canonizer for the padded-a
 <!-- short-proof-np-equals-d:start -->
 - **A short proof of NP = D.** One fixed polynomial tests bitwise inclusion a ⊆ b of n-bit integers with integer witnesses of about n^8 bits, and has no zero of any size when inclusion fails. Hence NP = D (first proved by Yu, whose estimate has an exponent above 10^599000): nondeterministic one-tape time t costs about t^16 bits. The proof needs only Pell equations, Padé approximations to the logarithm and the Chinese remainder theorem; it also gives short Diophantine definitions of binomial coefficients and factorials. Informal written proofs, self-checked, for review. [Proofs and scope](ShortProofNPEqualsD/README.md)
 <!-- short-proof-np-equals-d:end -->
+
+
+<!-- local-extension-universality:start -->
+- **Every extension problem is a retraction onto the 2-sphere, prime by prime.** From any extension problem into a finite simply connected target, in any dimension, one computes a 4-complex containing a 2-sphere such that the original map extends exactly when the 4-complex retracts onto the sphere, and the same holds simultaneously after localizing or completing at any primes. Consequently extension into all p-completions is decidable, uniformly in the target and dimension, while extension into all p-localizations (or one) is c.e.-complete, given the Bhargava–Burungale definition of Z in Q. Informal written proofs, self-checked, for review. [Proofs and scope](LocalExtensionUniversality/README.md)
+<!-- local-extension-universality:end -->
