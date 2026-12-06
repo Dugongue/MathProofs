@@ -4766,3 +4766,8 @@ Lean verifies the [tree path energy and cut jump inequalities](./EntropicTranspo
 <!-- manin-unified-intrinsic-ray:start -->
 [Intrinsic rational rays and critical rank tests](ManinUnifiedRay/README.md) realizes the same intrinsic ray observer over every characteristic-zero field, with exact derivative witnesses and uniform single-simplex fillings on a fixed pair.
 <!-- manin-unified-intrinsic-ray:end -->
+
+
+<!-- manin-all-fields-audit:start -->
+[All-fields Manin rays and exact single-deletion tests](ManinAllFieldsAudit/README.md) gives exact derivative and puncture information for the same boundary map, computes relative homotopy classes, and identifies the minimum-degree stable-map fibres.
+<!-- manin-all-fields-audit:end -->
