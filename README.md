@@ -5305,3 +5305,8 @@ The formalized reduction shows that a polynomial-time canonizer for the padded-a
 <!-- sun-xie-bilinear-crossovers:start -->
 - [Five Diophantine witnesses in bilinear systems and marked extension](SunXieBilinearCrossovers/PROOF.md). Written reductions from Sun and Xie's preprint give a fixed six-left-variable bilinear map, seven left variables for one varying right-hand entry, and c.e.-complete integral solvability with solutions after every prime inversion. Includes five-slot determinant and fixed marked-extension consequences.
 <!-- sun-xie-bilinear-crossovers:end -->
+
+
+<!-- bounded-integer-operations:start -->
+- **TC^0 is a bounded number of integer operations.** A family of functions on n-bit integers is in non-uniform TC^0 iff it is computed by a bounded number of +, -, x and floor divisions on integers of polynomial length, with constants depending only on n; one whole layer of threshold gates costs 14 operations. Given Yu's packing theorem, uniform TC^0 is exactly the composition closure of x + y, x - y (cut off at 0), floor(x/y) and 2^(|x||y|), and every #P function counts the zeros over N of one fixed polynomial, all of them short. Informal written proofs, self-checked, for review. [Proofs and scope](BoundedIntegerOperations/README.md)
+<!-- bounded-integer-operations:end -->
