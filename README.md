@@ -5360,3 +5360,10 @@ The formalized reduction shows that a polynomial-time canonizer for the padded-a
 <!-- manifold-extension-cutoffs:start -->
 - **Extension cutoffs of closed simply connected manifolds.** For a closed simply connected n-manifold Y, extending maps into Y from sources of dimension at most n is undecidable unless Y is rationally a product of odd spheres or has rational cohomology Q[x]/x^(k+1) tensor an exterior algebra on odd classes of total degree below |x|. The possible values of the undecidability cutoff are determined for every n up to a realisation question about rational projective spaces. For a fixed map f of spheres, deciding whether a class factors through f is c.e.-complete if f has nonzero Hopf invariant and decidable otherwise. Informal written proofs, self-checked, for review. [Proofs and scope](ManifoldExtensionCutoffs/README.md)
 <!-- manifold-extension-cutoffs:end -->
+
+
+<!-- czupor-proof-crossovers:start -->
+### Four crossovers from Ábel Czupor’s proofs
+
+Four prose proofs give consequences of Czupor’s published Lean results. [Densest k-Subgraph](CzuporProofCrossovers/DensestKSubgraph.md) transfers the gap to permutation overlap and to a fixed-margin sign problem for normalized quartics on a capped cone. [KPZ](CzuporProofCrossovers/KPZGridComposition.md) gives the sharp uniform grid-composition bound. [Finite semigroups](CzuporProofCrossovers/FiniteSemigroupIdentityBases.md) transfers finite-basis undecidability to a binary Cayley-table encoding. [Arveson–Douglas](CzuporProofCrossovers/ArvesonDouglas.md) obtains the weak Schatten bound from graded rank growth and truncation error.
+<!-- czupor-proof-crossovers:end -->
