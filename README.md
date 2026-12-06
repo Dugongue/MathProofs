@@ -4693,3 +4693,10 @@ Lean verifies [unique bounded slacks](./UniversalConvexFibres/CutSlack.lean) for
 <!-- manin-reverse-mathematics-ii:start -->
 [Manin/Lens fibres and dual certificates](ManinReverseMathematicsII/README.md) gives reverse-mathematical proofs for simultaneous lifts, finite catalogues, positive and atomless stationary laws, open games, and sparse matching and separator duality.
 <!-- manin-reverse-mathematics-ii:end -->
+
+
+<!-- dual-number-binary-gates-lean:start -->
+### Arithmetic lemmas for dual-number triples
+
+Lean proofs establish [the nonzero denominator criterion](./DualNumberBinaryFeasibility/DenominatorGuard.lean), [divisibility, squaring and multiplication identities](./DualNumberBinaryFeasibility/ReciprocalGates.lean), and [simultaneous two-degree denominator clearing](./DualNumberBinaryFeasibility/CommonScale.lean).
+<!-- dual-number-binary-gates-lean:end -->
