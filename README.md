@@ -5280,3 +5280,8 @@ The formalized reduction shows that a polynomial-time canonizer for the padded-a
 <!-- bilinear-presentations:start -->
 - **Tensor rank of bilinear presentations of Boolean functions.** Present f by quadratic equations with guessed variables. Over F_2 the least tensor rank R and the nondeterministic multiplicative complexity satisfy R <= NMC <= 2R + d - 1, sharp in both terms. Over the reals, rank is at most four times border rank plus one, so passing to border rank does not collapse presentations. Over F_2, flattening rank along the equations is polynomially equivalent to nondeterministic circuit size, while slice, partition and analytic rank are at most n - 1 for every function. Informal written proofs, self-checked, for review. [Proofs and scope](BilinearPresentations/README.md)
 <!-- bilinear-presentations:end -->
+
+
+<!-- satisfiability-at-the-border:start -->
+- **Satisfiability at the border.** Every rank encoding of SAT can be padded, keeping its rank gap, so that border rank, asymptotic rank, subrank, slice rank and geometric rank depend only on the format. Deciding whether an n x n x N tensor has subrank n is NP-hard over every field, even when its border subrank is promised to be n. NP-hardness of border rank is not settled. Informal written proofs, self-checked, for review. [Proofs and scope](SatisfiabilityAtTheBorder/README.md)
+<!-- satisfiability-at-the-border:end -->
