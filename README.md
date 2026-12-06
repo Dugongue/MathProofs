@@ -4783,3 +4783,8 @@ Lean verifies the [tree path energy and cut jump inequalities](./EntropicTranspo
 - [ToddCorrection](ManinWave5Lean/ToddCorrection.lean) proves the surface and elliptic-curve Todd coefficients under the stated cup-product relations.
 - [CycleJacobian](ManinWave5Lean/CycleJacobian.lean) proves the full cyclic divisor-class classification and gonality two.
 <!-- manin-wave-5-lean-theorems:end -->
+
+
+<!-- manin-marked-rays:start -->
+[Intrinsic Manin rays and marked evaluation fibres](ManinMarkedRays/README.md) gives the exact base-field criterion, the marked minimum-degree fibre scheme, and multiple-deletion formulas. It corrects the full finite-stage audit bound in ManinAllFieldsAudit and proves sharp extraction through the first limit stage and its finite successors.
+<!-- manin-marked-rays:end -->

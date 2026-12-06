@@ -1,0 +1,36 @@
+# Charges on individual missing simplices
+
+The arithmetic minima detect the first damaged stage. Relative homotopy classes also detect how many open four-simplices were deleted **inside each attaching ball**. In particular, a double puncture in one ball supplies one free integer even when the degrees on all original two-spheres are prescribed.
+
+## The formula
+
+Let \(X\) be the locally finite Whitehead pair in the construction, with pinned graph and prescribed sphere maps on \(A\). Write \(X_U=X\setminus\bigcup_{\sigma\in U}\sigma^\circ\) for deletion of any collection of top simplices. Row \(j\) is a collared four-ball with an attaching sphere. Let \(h_j\) be the number of deleted simplex interiors there, which is finite in each row. Write \(D_U\) for degree tuples respecting the pins and \(Q_j(d)=0\) for each \(j\) with \(h_j=0\). Use the convention that the attaching map at degree \(d\) represents \(2Q_j(d)\eta\) in \(\pi_3(S^2)=\mathbb Z\eta\), with the attaching and simplex orientations chosen coherently. This is the identity \([\iota_2,\iota_2]=2\eta\) applied to the integral sum of Whitehead products.
+
+Given an extension, restrict it to the boundary of every missing simplex. The resulting integer \(\ell_{j,a}\) in \(\pi_3(S^2)\) is called its charge here. For every damaged row the complete restriction equation is
+\[
+       \sum_{a=1}^{h_j}\ell_{j,a}=2Q_j(d).
+\]
+Every family of integers satisfying these equations occurs. With the compact-open quotient topology and reference fillings in the intact rows, the full space of relative homotopy classes is homeomorphic over the degree tuples to
+\[
+ D_U\ \times\!
+ \prod_{j\,\mid\,h_j=0}\mathbb Z/2\
+ \times\!\prod_{j\,\mid\,h_j>0}\mathbb Z^{\,h_j-1}.
+ \tag{1}
+\]
+Integer and two-element factors carry the discrete topology individually. In each damaged row one chooses which charge to compute from the others. This formula includes arbitrary simultaneous deletions and covers the empty degree space.
+
+## Proof in one ball
+
+Choose one point in each deleted simplex interior. Radially pushing each punctured closed simplex onto its boundary gives a deformation retraction of the point complement onto the simplex-interior complement. The deformations fix faces, so they agree even when the removed simplices share a face. In ball coordinates, replace the omitted points by small disjoint open four-balls in the row interior. Both complements are thus homotopy equivalent relative to the attaching boundary; corresponding oriented inner boundary spheres represent the same meridians.
+
+For \(h>0\), the resulting punctured ball is simply connected and has reduced homology \(\mathbb Z^h\) in dimension three alone. For example, simple connectivity follows by perturbing null disks off finitely many interior points. Excision and the relative homology sequence for the unpunctured ball identify the boundary classes of the small balls with a homology basis. The oriented fundamental chain of the complement gives the outer boundary as the sum of the inner ones. Include the outer sphere together with \(h-1\) of the inner spheres, each connected by an arc to a chosen outer basepoint. Choose the arcs disjoint except for their common endpoint. This inclusion is an isomorphism on integral homology, since it replaces one of the basis elements by their sum. Its source is simply connected too. The homology form of Whitehead's theorem now gives a homotopy equivalence. The inclusion is a cofibration of triangulable pairs, so the equivalence can be taken relative to the outer sphere. Collapsing the whiskers identifies the relative homotopy type with the outer boundary wedged at its basepoint with \(h-1\) copies of \(S^3\). Moreover \(\pi_3\) of the punctured ball agrees with \(H_3\) by this wedge description and Hurewicz. Consequently the sum equation holds in homotopy before postcomposition with any target map. [Hatcher, *Algebraic Topology*, §§4.1–4.2](https://pi.math.cornell.edu/~hatcher/AT/AT.pdf)
+
+## Glue the rows
+
+The preceding equivalences preserve the outer attaching boundary, hence descend through each attaching map and fix the original graph and spheres. Apply them in every damaged block. The individual homotopies glue continuously since the row blocks form a locally finite family. We obtain a relative homotopy equivalence from the punctured space to the complex retaining the intact attachments and adding \(h_j-1\) free three-spheres for each damaged row. Their wedge points are the images of the based attaching points in the fixed graph. A map on the remaining complex consequently extends across those three-spheres with any desired based homotopy classes, independently. A homotopy relative to the graph cannot change them. This gives precisely the \(h_j-1\) free charges in (1), and the sum relation gives the last. It also proves that \(D_U\) only imposes the original equations of the intact rows, even if \(U\) is infinite.
+
+On the remaining intact rows the relative filling difference is one element of \(\pi_4(S^2)=\mathbb Z/2\) per row. Loops of sphere maps act trivially on these choices. Indeed postcomposition with the suspension unit kills the loop of a Whitehead attachment, since multiplication in the loop space supplies a continuously chosen extension across the product of the spheres. Suspension on \(\pi_4(S^2)\) is injective by the nonzero stable class \(\eta^2\). The included [relative filling argument](RelativeClasses.md) gives the construction and the topology of these coordinates. For the additional charge factors, restriction to a compact three-sphere is continuous and its homotopy class is locally constant by the short-geodesic homotopy on \(S^2\). Conversely choose one based representative of each integer class. Local finiteness makes assembling these representatives continuous in the product topology. Precomposition with either relative homotopy equivalence is continuous on mapping spaces and the induced inverses on classes are continuous in the quotient topology. This proves (1).
+
+An extension across a specified collection of the missing simplices exists in the given class exactly when each of their charges vanishes. Necessity follows by restriction. For sufficiency choose an actual representative and fill each of its nullhomotopic boundary maps. The fillings agree on the fixed faces and are locally finite. In a row with one hole its charge is therefore forced to be \(2Q_j(d)\). With two holes and \(Q_j(d)=0\), the possible charge vectors are \((r,-r)\) for all \(r\in\mathbb Z\). In particular a vanishing total can still leave an obstruction to restoring either missing simplex to that particular map.
+
+On the target \(P_3 S^2\) the same charge equation and all free integer factors survive because the third homotopy group is preserved. Each intact-row binary factor disappears because the fourth homotopy group vanishes. This gives the corresponding class description with the quotient topology induced from sphere maps. Thus on a multiply punctured source even the third Postnikov section can remember more than the original degrees.
