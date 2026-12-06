@@ -5310,3 +5310,13 @@ The formalized reduction shows that a polynomial-time canonizer for the padded-a
 <!-- bounded-integer-operations:start -->
 - **TC^0 is a bounded number of integer operations.** A family of functions on n-bit integers is in non-uniform TC^0 iff it is computed by a bounded number of +, -, x and floor divisions on integers of polynomial length, with constants depending only on n; one whole layer of threshold gates costs 14 operations. Given Yu's packing theorem, uniform TC^0 is exactly the composition closure of x + y, x - y (cut off at 0), floor(x/y) and 2^(|x||y|), and every #P function counts the zeros over N of one fixed polynomial, all of them short. Informal written proofs, self-checked, for review. [Proofs and scope](BoundedIntegerOperations/README.md)
 <!-- bounded-integer-operations:end -->
+
+
+<!-- quadratic-integral-fibres:start -->
+- [Integral and local points of a fixed quadratic system](QuadraticIntegralFibres/QuadraticIntegralFibres.lean). The Lean proofs show that this system has a rational point for each rational parameter and a point for every residue parameter modulo every positive integer. Over the integers it is solvable exactly when the parameter is zero.
+<!-- quadratic-integral-fibres:end -->
+
+
+<!-- sparse-rank-one-sat:start -->
+- [Sparse rank-one equations for 3-SAT](SparseRankOneSAT/SparseRankOneSAT.lean). The Lean proof gives a bijection between satisfying idempotent assignments and normalized rank-one solutions over any commutative ring. Over a field the idempotent coordinates are Boolean.
+<!-- sparse-rank-one-sat:end -->
