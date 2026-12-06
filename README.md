@@ -4825,3 +4825,8 @@ Lean verifies the [tree path energy and cut jump inequalities](./EntropicTranspo
 <!-- simultaneous-surgery-and-tangles:start -->
 **Simultaneous surgery on parallel circles, and tangle equations.** Choose one slope for each of N parallel circles in S² × S¹ so that listed sublinks surger to S³ and others to manifolds with infinite first homology. With sublinks of at most two components this is NP-complete, and with only S³ tests on pairs it is exactly 3-colourability. Allowing three components in the infinite-homology tests makes it as hard as deciding rational zeros of polynomials, hence computably enumerable complete by Bhargava–Burungale. Asking only for rational homology spheres stays in NP at every size. The same holds for systems of equations in unknown rational tangles. Informal written proofs, self-checked, for review. [Proofs and scope](SimultaneousSurgeryAndTangles/README.md)
 <!-- simultaneous-surgery-and-tangles:end -->
+
+
+<!-- dual-number-cube-base-change:start -->
+**The dual-number cube over polynomial rings and fields.** One fixed hypergraph with one varying integer label is undecidable over k[t] for every field k of characteristic zero, with the same answer for all k, the complex numbers included. This is unconditional. Over infinite fields of every characteristic the cube is equivalent to polynomial solvability in the field, and over F_q[t] with q odd it is undecidable. So the condition "not algebraic over a finite field", which is exact for intrinsic Manin rays, is not the border for the cube in either direction. Characteristic two over k[t] remains open. Informal written proofs, self-checked, for review. [Proofs and scope](DualNumberCubeBaseChange/README.md)
+<!-- dual-number-cube-base-change:end -->
