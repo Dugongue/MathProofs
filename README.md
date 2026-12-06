@@ -4521,3 +4521,8 @@ The eight results have written proofs. Three auxiliary integer identities were c
 <!-- frontier-theorems-second-round:start -->
 - Four written proofs. [Sharp VC dimension of dense random graphs](FrontierTheoremsSecondRound/DenseGraphVCDimension.md), [Gaussian optimization of the square antiprism](FrontierTheoremsSecondRound/GaussianAntiprism.md), [Galois actions on independence roots](FrontierTheoremsSecondRound/IndependenceGaloisActions.md), and [spanning tree retention and overlap](FrontierTheoremsSecondRound/SpanningTreeRetention.md).
 <!-- frontier-theorems-second-round:end -->
+
+
+<!-- immersion-cutoff-fallout:start -->
+- [Projective immersion cutoffs and arithmetic of normal lifts](ImmersionCutoffFallout/README.md). Sharp odd-codimension thresholds for variable projective maps, fixed-boundary Euclidean hardness, and local-to-global theorems for normal bundles.
+<!-- immersion-cutoff-fallout:end -->
