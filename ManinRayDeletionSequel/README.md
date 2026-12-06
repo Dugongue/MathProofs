@@ -1,0 +1,14 @@
+# Rational-curve paths and single-simplex-critical sphere extensions
+
+One fixed smooth projective rational-curve arena has a root whose observed path fibres run through the nonempty compact subsets of Cantor space. A fixed locally finite simplicial pair turns each such observation into an integral extension problem for \(S^2\). Its full extension degree tuples are precisely the perfect splitting systems in the observed fibre. Removing any single four-simplex makes every input extend, by a construction uniform in the observation and the deleted simplex. The full pair also admits a localized extension after inverting any prime. An alternative mode on the same pair reads the recurrent rays.
+
+## Proofs
+
+- [Critical extensions and exact ray witnesses](CriticalBundle.md). The countable signal construction turns an arbitrary deletion into a cut. It preserves the degree-space homeomorphism, transfers the second-projective-level reversal with at most two exceptions, and computes the number of necessary rational degree vectors for a family of localization tests.
+- [Geometric realization](Geometry.md). The fixed root and rational degree-two incidence carry the Vietoris membership projection. The proof of the arena is included here in full.
+- [Rational chain distances and odd extensions](RationalChains.md). The entire ordinary Manin chain component has the boundary of the rooted history tree. Minimum stable-map degrees and ordinary chain lengths on its apices are exact, and the metric on rational apices persists over odd-degree extensions in the specified arena.
+- [Finite ray certificates](FiniteDeletion.md). At each finite observation length the exact degree vectors realize the corresponding frontier with its truncation maps. All single-simplex deletions with pinned binary path labels have one uniform Lipschitz bound. A separate finite-budget construction retains finite degree fibres at every supplied budget with no computable upper bound on the least accepting budget.
+- [Retractions, laws, and observation formats](Observation.md). One common rule gives nearest retractions compatible with nested deletions and optimal transport couplings. A single arena with two observation modes realizes every continuous compact zero-dimensional surjection in the negative mode. Cylinder-hit sets determine every discontinuity of the canonical law and retractions.
+- [Lean check of the intact arithmetic gates](CriticalGates.md). The written topological, geometric and reverse-mathematical proofs use this integer soundness identity.
+
+The two previous papers establish c.e. universality for finite map extension and for finite rational chains. The main result here concerns exact infinite witness spaces and prescribed deletions in a single locally finite pair. [Finite map extension](https://hexagonmath.org/2612.00484v2) · [Rational-chain connectivity](https://hexagonmath.org/2612.00539v1)

@@ -4736,3 +4736,8 @@ Lean verifies the [tree path energy and cut jump inequalities](./EntropicTranspo
 <!-- dual-number-cube-crux:start -->
 **The dual-number cube in slope coordinates: the visibility crux.** Hidden vertices are rationals, frames are Farey edges, and undecidability would follow from producing 1/D(θ) from θ. That gadget is neither found nor excluded. Proved: the existential theory of (Q; +, squares) reduces to unit-fraction equations with affine links alone; eight sufficient forms of the crux; an exact prime-scaling criterion; impossibility of the gadget for pendant-chain and path-tree instances; a conditional reduction from Hilbert's tenth problem over Q via Büchi's problem. Decidability remains open. Informal written proofs, self-checked, for review. [Proofs and scope](DualNumberCubeCrux/README.md)
 <!-- dual-number-cube-crux:end -->
+
+
+<!-- manin-ray-deletion-sequel:start -->
+[Rational-curve paths and single-simplex-critical extensions](ManinRayDeletionSequel/README.md) realizes infinite rational ray witnesses as sphere-extension degree spaces on a fixed pair with every single four-simplex deletion fillable. Includes exact chain distances, finite ray certificates and observation laws.
+<!-- manin-ray-deletion-sequel:end -->
