@@ -4700,3 +4700,10 @@ Lean verifies [unique bounded slacks](./UniversalConvexFibres/CutSlack.lean) for
 
 Lean proofs establish [the nonzero denominator criterion](./DualNumberBinaryFeasibility/DenominatorGuard.lean), [divisibility, squaring and multiplication identities](./DualNumberBinaryFeasibility/ReciprocalGates.lean), and [simultaneous two-degree denominator clearing](./DualNumberBinaryFeasibility/CommonScale.lean).
 <!-- dual-number-binary-gates-lean:end -->
+
+
+<!-- dual-number-binary-feasibility:start -->
+### Binary dual-number trilinear feasibility
+
+[A written proof](./DualNumberBinaryFeasibility/DualCube.md) reduces rational polynomial feasibility to integral dual-number triples on tripartite hypergraphs of maximum degree 15 using only labels 0 and 1 and no prescribed vertex values. Together with the Bhargava–Burungale Diophantine definition of the integers in the rationals and DPRM, this gives computably enumerable completeness.
+<!-- dual-number-binary-feasibility:end -->
