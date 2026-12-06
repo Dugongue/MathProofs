@@ -4458,3 +4458,8 @@ The eight results have written proofs. Three auxiliary integer identities were c
 <!-- relative-modular-periods:start -->
 - [Mordell–Weil rank as a relative modular period dimension](RelativeModularPeriods/RelativePeriods.md) for every rational elliptic curve, with [division fibres and arithmetic surfaces](RelativeModularPeriods/DivisionAndDivisors.md) and [a determination theorem for translated logarithmic cusp periods](RelativeModularPeriods/LogarithmicPeriods.md). These are written proofs; equality with the central analytic rank remains open in general.
 <!-- relative-modular-periods:end -->
+
+
+<!-- endpoints-and-mellin-moments:start -->
+- [Endpoint periods, Hecke heights and central Mellin moments](EndpointMellinMoments/EndpointMoments.md), with an exact endpoint integration formula, a degeneracy-map criterion, and [a two-dilation description of moment vanishing](EndpointMellinMoments/TwoDilations.md). These written proofs apply in arbitrary rank. The implication from Mordell–Weil rank to exact complex central order remains open.
+<!-- endpoints-and-mellin-moments:end -->
