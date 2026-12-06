@@ -4473,3 +4473,8 @@ The eight results have written proofs. Three auxiliary integer identities were c
 <!-- selmer-division-fibres:start -->
 - [Selmer division fibres and the complex rank problem](SelmerDivisionFibres/README.md). The notes give a Frobenius law for finite Selmer witnesses, a stable-map realization of Selmer lifting tests, cyclotomic results, and exact Mellin orders for modular degeneracy pullbacks. The general complex BSD rank equality remains open.
 <!-- selmer-division-fibres:end -->
+
+
+<!-- selmer-relative-l-functions:start -->
+- [Complex relative L-functions of Selmer division fibres](SelmerRelativeLFunctions/README.md). Orders in a tower of punctured Selmer evaluations recover arithmetic rank, and local Frobenius values realize the primary Cassels–Tate lifting tests. The primitive complex BSD rank statement remains open.
+<!-- selmer-relative-l-functions:end -->
