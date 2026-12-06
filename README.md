@@ -4793,3 +4793,15 @@ Lean verifies the [tree path energy and cut jump inequalities](./EntropicTranspo
 <!-- dual-number-cube-decoupling:start -->
 **Dual-number cube: decoupling theorems.** For the cube n_x n_y b_z + n_x n_z b_y + n_y n_z b_x, the ε-part of every vertex is either a bounded multiple of its scalar part or freely shiftable, so slope registers interact with scalar parts only through finitely many lattice cosets and can be removed; two earlier sufficiency criteria for undecidability are thereby vacuous. Visibility through a frame is equivalent in its strong form to coprime multiplication and to addition of register values, and none of these is definable from unit-fraction equations, affine links, Selling relations, squares and isolated frames (decoupling at infinity). Minimal dependent sets of at most four hyperedges are classified. Decidability remains open. Informal written proofs, self-checked, for review. [Proofs and scope](DualNumberCubeDecoupling/README.md)
 <!-- dual-number-cube-decoupling:end -->
+
+
+<!-- exact-post-paper-manin-lean:start -->
+### Exact post-paper Manin and Lens theorems
+
+- [TwistTrace](ManinPostPaperExact/TwistTrace.lean) proves the exact finite-field quadratic twist trace.
+- [MixedJacobi](ManinPostPaperExact/MixedJacobi.lean) proves the mixed Jacobi identity and its cubic cancellation.
+- [PunctureHeight](ManinPostPaperExact/PunctureHeight.lean) proves the exact puncture-monitor height and an optimal constant stream.
+- [VariationalPressure](ManinPostPaperExact/VariationalPressure.lean) proves compact variational coherence and the zero-temperature pressure limit.
+- [TorusCrossings](ManinWave5Lean/TorusCrossings.lean) proves the exact torus boundary-pair counts.
+- [ParabolicCrossings](ManinWave5Lean/ParabolicCrossings.lean) proves the exact count of distinct crossings for the irrational parabolic arrangement.
+<!-- exact-post-paper-manin-lean:end -->
