@@ -5340,3 +5340,8 @@ The formalized reduction shows that a polynomial-time canonizer for the padded-a
 <!-- local-extension-universality:start -->
 - **Every extension problem is a retraction onto the 2-sphere, prime by prime.** From any extension problem into a finite simply connected target, in any dimension, one computes a 4-complex containing a 2-sphere such that the original map extends exactly when the 4-complex retracts onto the sphere, and the same holds simultaneously after localizing or completing at any primes. Consequently extension into all p-completions is decidable, uniformly in the target and dimension, while extension into all p-localizations (or one) is c.e.-complete, given the Bhargava–Burungale definition of Z in Q. Informal written proofs, self-checked, for review. [Proofs and scope](LocalExtensionUniversality/README.md)
 <!-- local-extension-universality:end -->
+
+
+<!-- unconditional-natural-proofs-barrier:start -->
+- **From VP ≠ VNP to varieties without easy equations.** Given the recent border form of VP ≠ VNP, there is an explicit variety of dimension N^o(1) in N-space none of whose equations, of any degree, has polynomial-size circuits, and no polynomial-size equation separates permanents of subexponential size from all polynomials. Win-win: for tensors of small border rank, non-rigid matrices and the like, either every low-degree equation needs superpolynomial circuits, or one fixed explicit point, with N^o(1) bits of randomness, escapes. Neither branch is decided. Informal written proofs, self-checked, for review. [Proofs and scope](UnconditionalNaturalProofsBarrier/README.md)
+<!-- unconditional-natural-proofs-barrier:end -->
