@@ -4853,3 +4853,8 @@ Lean verifies the [tree path energy and cut jump inequalities](./EntropicTranspo
 <!-- integral-pairing-and-witnesses:start -->
 - [Integral pairings](IntegralPairingAndWitnesses/IntegralPairing.lean), [integral witnesses](IntegralPairingAndWitnesses/IntegralWitness.lean), and [reduced quaternion words](IntegralPairingAndWitnesses/QuaternionWord.lean). Five Lean lemmas cover determinant normalization, arithmetic incidence identities, finite witness persistence, a quadric over the integers, and nonvanishing modulo five.
 <!-- integral-pairing-and-witnesses:end -->
+
+
+<!-- manin-nilpotent-free-loops:start -->
+[Three abelian factors and the persistence of free loops on nilmanifolds](ManinNilpotentFreeLoops/README.md) gives sharp ordinary homotopy widths and universal relative vanishing tests on the same marked classes, with two Lean-checked supporting lemmas.
+<!-- manin-nilpotent-free-loops:end -->
