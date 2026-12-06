@@ -4681,3 +4681,10 @@ The [Lean proof](./TorusCapsAndSquaredTraces/TorusTraceJets.lean) shows that one
 <!-- manin-reverse-mathematics:start -->
 [Reverse mathematics of Manin/Lens witnesses](ManinReverseMathematics/README.md) gives exact strengths for finite-witness graphs, conic choices, Whitehead extensions, fractional transport, stationary observation and transfinite checkpoint fibres.
 <!-- manin-reverse-mathematics:end -->
+
+
+<!-- convex-fibre-lean-lemmas:start -->
+### Two lemmas for inverse fibres
+
+Lean verifies [unique bounded slacks](./UniversalConvexFibres/CutSlack.lean) for an arbitrary family of normalized inequalities and [recovery of an isolated discrepancy](./UniversalConvexFibres/ProbeRecovery.lean) from two equal summable readings.
+<!-- convex-fibre-lean-lemmas:end -->
