@@ -4488,3 +4488,8 @@ The eight results have written proofs. Three auxiliary integer identities were c
 <!-- strength-rank-asymptotic-separations:start -->
 - [Strength, border partition rank and asymptotic subrank](StrengthRankFallout/README.md). Exponential equations for cubic strength, exact higher-degree separations and regularized ranks, finite additive suspension, and Chern obstructions for geometric borders. Written proofs and a Lean cut-capacity lemma.
 <!-- strength-rank-asymptotic-separations:end -->
+
+
+<!-- ring-tensor-refinements:start -->
+- [Three-tensor universality refinements](RingTensorFallout/README.md). Exact undecidability thresholds for matrix pencils, cyclic Frobenius tensors in the symplectic nullcone, local-to-global arithmetic and exact transporter schemes.
+<!-- ring-tensor-refinements:end -->
