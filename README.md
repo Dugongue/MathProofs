@@ -4676,3 +4676,8 @@ The [Lean proof](./TorusCapsAndSquaredTraces/TorusTraceJets.lean) shows that one
 <!-- manin-nonsplit-synthesis:start -->
 [Manin/Lens nonsplit cube extensions](ManinNonsplitSynthesis/README.md) gives exact quadratic torus evaluator schemes, an eighth-division Hasse obstruction, finite reciprocal arithmetic bounds, merged quadratic decision procedures, and real quadratic unit complexity and CRT counts.
 <!-- manin-nonsplit-synthesis:end -->
+
+
+<!-- manin-reverse-mathematics:start -->
+[Reverse mathematics of Manin/Lens witnesses](ManinReverseMathematics/README.md) gives exact strengths for finite-witness graphs, conic choices, Whitehead extensions, fractional transport, stationary observation and transfinite checkpoint fibres.
+<!-- manin-reverse-mathematics:end -->
