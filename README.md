@@ -4589,3 +4589,8 @@ The eight results have written proofs. Three auxiliary integer identities were c
 <!-- strength-partition-rank-crossovers:start -->
 - [Strength, partition rank and characteristic two](StrengthPartitionRankCrossovers/README.md). For the injective cubic E_{3,m}, strength, border strength, partition rank and border partition rank all equal m (m-1 when m=2 in k, and 3 in characteristic 2). For E_{d,m} there is a strength dichotomy by characteristic. Replacing the determinant by the permanent in the strength-vs-partition-rank families closes every gap outside characteristic 2 (relative to Xie's codimension theorem). Every integral tensor congruent to the six-row permanent mod 2, including the six-slot determinant tensor, has Segre border rank at least 32. Written proofs, self-checked, not independently audited.
 <!-- strength-partition-rank-crossovers:end -->
+
+
+<!-- fixed-padding-canonization:start -->
+- [A logspace canonical form for a four-generator word congruence](FixedPaddingCanonization/Proof.md). A direct normalization of marked words gives a canonical representative in a fixed residually finite monoid.
+<!-- fixed-padding-canonization:end -->
