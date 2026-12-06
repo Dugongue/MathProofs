@@ -4771,3 +4771,15 @@ Lean verifies the [tree path energy and cut jump inequalities](./EntropicTranspo
 <!-- manin-all-fields-audit:start -->
 [All-fields Manin rays and exact single-deletion tests](ManinAllFieldsAudit/README.md) gives exact derivative and puncture information for the same boundary map, computes relative homotopy classes, and identifies the minimum-degree stable-map fibres.
 <!-- manin-all-fields-audit:end -->
+
+
+<!-- manin-wave-5-lean-theorems:start -->
+### Manin R-equivalence Wave 5 Lean theorems
+
+- [ArchimedeanDescent](ManinWave5Lean/ArchimedeanDescent.lean) proves the relation between full and modified finite descent.
+- [CubicPointCount](ManinWave5Lean/CubicPointCount.lean) proves the uniform point count for $y^2=x^3+d$ when $p\equiv2\pmod 3$.
+- [PairLocality](ManinWave5Lean/PairLocality.lean) proves the separation and gluing of marked induced neighborhoods.
+- [SlantedBoundary](ManinWave5Lean/SlantedBoundary.lean) proves the absence of triple intersections of the slanted coding boundaries.
+- [ToddCorrection](ManinWave5Lean/ToddCorrection.lean) proves the surface and elliptic-curve Todd coefficients under the stated cup-product relations.
+- [CycleJacobian](ManinWave5Lean/CycleJacobian.lean) proves the full cyclic divisor-class classification and gonality two.
+<!-- manin-wave-5-lean-theorems:end -->
