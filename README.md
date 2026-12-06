@@ -4498,3 +4498,11 @@ The eight results have written proofs. Three auxiliary integer identities were c
 <!-- local-data-and-global-structure:start -->
 - Four written proofs on local observations and global structure. [Binary shifts with computable local laws and undecidable point spectrum](LocalDataAndGlobalStructure/SymbolicPointSpectrum.md), [spherical geodesic and focal heat integrals](LocalDataAndGlobalStructure/SphericalHeatIntegrals.md), [local stationary trajectories and global spin mixing](LocalDataAndGlobalStructure/ParitySpinMixing.md), and [sharp joint lifting arity of finite covers](LocalDataAndGlobalStructure/JointLiftingArity.md).
 <!-- local-data-and-global-structure:end -->
+
+
+<!-- december-arxiv-proofs:start -->
+- [Deterministic ordered matrix congruence](DecemberArxivProofs/MatrixCongruence.md) over odd finite fields and Galois rings, with a sharp bound on the first accepting extension degree.
+- [Exact Weisfeiler–Leman transfer](DecemberArxivProofs/CliqueWLTransfer.md) for every clique intersection rule, with an application to approximating the dimension of individual invariants.
+- [High-girth circuit separation](DecemberArxivProofs/HighGirthCompilation.md) for monotone width-two formulas, with signed independent-set polynomial projections.
+- [Tetrahedron circuit exponents](DecemberArxivProofs/TetrahedronCircuits.md), with matching-based exact formulas, a weighted complete-graph rank–circuit gap and a stronger unit-weight upper bound.
+<!-- december-arxiv-proofs:end -->
