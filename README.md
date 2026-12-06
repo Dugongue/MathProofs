@@ -5258,3 +5258,8 @@ These five articles give written proofs.
 
 The formalized reduction shows that a polynomial-time canonizer for the padded-anchor equivalence relation decides the verifier language by one fixed-exponent anchor query, including when the canonizer is certified by a bit-oracle Turing machine. The proofs also construct the least representative from exact-length prefix queries. The polynomial-time implementation of the invariant and the full complexity-class equivalence are separate proof obligations. [Anchor reduction](FortnowGrochowLean/OracleAnchorReduction.lean) · [Shortlex search](FortnowGrochowLean/ShortlexSearch.lean)
 <!-- fortnow-grochow-lean-reductions:end -->
+
+
+<!-- canonization-follow-ups:start -->
+- **Canonization follow-ups.** Informal proofs of [resource bounds for complete invariants and canonical forms](CanonizationFollowUps/ResourceBounds.md), a [collapse from three-member promise equivalence classes](CanonizationFollowUps/PromiseEquivalence.md), and a [shortlex dichotomy for abelian graph-incidence groups](CanonizationFollowUps/GraphIncidence.md).
+<!-- canonization-follow-ups:end -->
