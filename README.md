@@ -4493,3 +4493,8 @@ The eight results have written proofs. Three auxiliary integer identities were c
 <!-- ring-tensor-refinements:start -->
 - [Three-tensor universality refinements](RingTensorFallout/README.md). Exact undecidability thresholds for matrix pencils, cyclic Frobenius tensors in the symplectic nullcone, local-to-global arithmetic and exact transporter schemes.
 <!-- ring-tensor-refinements:end -->
+
+
+<!-- local-data-and-global-structure:start -->
+- Four written proofs on local observations and global structure. [Binary shifts with computable local laws and undecidable point spectrum](LocalDataAndGlobalStructure/SymbolicPointSpectrum.md), [spherical geodesic and focal heat integrals](LocalDataAndGlobalStructure/SphericalHeatIntegrals.md), [local stationary trajectories and global spin mixing](LocalDataAndGlobalStructure/ParitySpinMixing.md), and [sharp joint lifting arity of finite covers](LocalDataAndGlobalStructure/JointLiftingArity.md).
+<!-- local-data-and-global-structure:end -->
