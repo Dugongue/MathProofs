@@ -4684,7 +4684,7 @@ The [Lean proof](./TorusCapsAndSquaredTraces/TorusTraceJets.lean) shows that one
 
 
 <!-- nonsplit-cube-pairings:start -->
-**Nonsplit 2×2×2 forms with one prescribed value per hyperedge.** For the dual-number and quadratic-field cubes, a squaring gadget forces witnesses of exponential bit length, so the problem is decidable exactly when a computable witness bound exists. Decidable and NP-complete instance classes, a decidable reciprocal linear arithmetic, an exact criterion for undecidability over the dual numbers, and elimination of units in real quadratic cubes. Decidability of both types remains open. Informal written proofs, self-checked, for review. [Proofs and scope](NonsplitCubePairings/README.md)
+**Nonsplit 2×2×2 forms with one prescribed value per hyperedge.** For the dual-number and quadratic-field cubes, a squaring gadget forces witnesses of exponential bit length, so the problem is decidable exactly when a computable witness bound exists. Decidable and NP-complete instance classes, a decidable reciprocal linear arithmetic, an exact criterion for undecidability over the dual numbers, and elimination of units in real quadratic cubes. The dual-number type is settled in [DualNumberBinaryFeasibility](DualNumberBinaryFeasibility/DualCube.md) (computably enumerable complete, given the Bhargava–Burungale theorem). Informal written proofs, self-checked, for review. [Proofs and scope](NonsplitCubePairings/README.md)
 <!-- nonsplit-cube-pairings:end -->
 
 
@@ -4725,7 +4725,7 @@ Lean proofs establish [the nonzero denominator criterion](./DualNumberBinaryFeas
 
 
 <!-- dual-number-cube-hidden-layer:start -->
-**The dual-number cube: hidden determinant layer and an elliptic-curve barrier.** A decision procedure for one prescribed value per hyperedge of the dual-number 2×2×2 form would compute Mordell–Weil ranks of all elliptic curves over Q with full rational 2-torsion, and so decide the congruent number problem. Also: a rigid determinant layer giving thick split-form relations, the full ring product on free vertices, a two-way normal form, and an exact visibility criterion for undecidability. Decidability remains open. Informal written proofs, self-checked, for review. [Proofs and scope](DualNumberCubeHiddenLayer/README.md)
+**The dual-number cube: hidden determinant layer and an elliptic-curve barrier.** A decision procedure for one prescribed value per hyperedge of the dual-number 2×2×2 form would compute Mordell–Weil ranks of all elliptic curves over Q with full rational 2-torsion, and so decide the congruent number problem. Also: a rigid determinant layer giving thick split-form relations, the full ring product on free vertices, a two-way normal form, and an exact visibility criterion for undecidability. The decision problem itself is settled in [DualNumberBinaryFeasibility](DualNumberBinaryFeasibility/DualCube.md): it is computably enumerable complete, given the Bhargava–Burungale theorem. Informal written proofs, self-checked, for review. [Proofs and scope](DualNumberCubeHiddenLayer/README.md)
 <!-- dual-number-cube-hidden-layer:end -->
 
 
@@ -4749,7 +4749,7 @@ Lean verifies the [tree path energy and cut jump inequalities](./EntropicTranspo
 
 
 <!-- dual-number-cube-crux:start -->
-**The dual-number cube in slope coordinates: the visibility crux.** Hidden vertices are rationals, frames are Farey edges, and undecidability would follow from producing 1/D(θ) from θ. That gadget is neither found nor excluded. Proved: the existential theory of (Q; +, squares) reduces to unit-fraction equations with affine links alone; eight sufficient forms of the crux; an exact prime-scaling criterion; impossibility of the gadget for pendant-chain and path-tree instances; a conditional reduction from Hilbert's tenth problem over Q via Büchi's problem. Decidability remains open. Informal written proofs, self-checked, for review. [Proofs and scope](DualNumberCubeCrux/README.md)
+**The dual-number cube in slope coordinates: the visibility crux.** Hidden vertices are rationals, frames are Farey edges, and undecidability would follow from producing 1/D(θ) from θ. That gadget is neither found nor excluded. Proved: the existential theory of (Q; +, squares) reduces to unit-fraction equations with affine links alone; eight sufficient forms of the crux; an exact prime-scaling criterion; impossibility of the gadget for pendant-chain and path-tree instances; a conditional reduction from Hilbert's tenth problem over Q via Büchi's problem. The decision problem itself is settled in [DualNumberBinaryFeasibility](DualNumberBinaryFeasibility/DualCube.md): it is computably enumerable complete, given the Bhargava–Burungale theorem. Informal written proofs, self-checked, for review. [Proofs and scope](DualNumberCubeCrux/README.md)
 <!-- dual-number-cube-crux:end -->
 
 
@@ -4791,7 +4791,7 @@ Lean verifies the [tree path energy and cut jump inequalities](./EntropicTranspo
 
 
 <!-- dual-number-cube-decoupling:start -->
-**Dual-number cube: decoupling theorems.** For the cube n_x n_y b_z + n_x n_z b_y + n_y n_z b_x, the ε-part of every vertex is either a bounded multiple of its scalar part or freely shiftable, so slope registers interact with scalar parts only through finitely many lattice cosets and can be removed; two earlier sufficiency criteria for undecidability are thereby vacuous. Visibility through a frame is equivalent in its strong form to coprime multiplication and to addition of register values, and none of these is definable from unit-fraction equations, affine links, Selling relations, squares and isolated frames (decoupling at infinity). Minimal dependent sets of at most four hyperedges are classified. Decidability remains open. Informal written proofs, self-checked, for review. [Proofs and scope](DualNumberCubeDecoupling/README.md)
+**Dual-number cube: decoupling theorems.** For the cube n_x n_y b_z + n_x n_z b_y + n_y n_z b_x, the ε-part of every vertex is either a bounded multiple of its scalar part or freely shiftable, so slope registers interact with scalar parts only through finitely many lattice cosets and can be removed; two earlier sufficiency criteria for undecidability are thereby vacuous. Visibility through a frame is equivalent in its strong form to coprime multiplication and to addition of register values, and none of these is definable from unit-fraction equations, affine links, Selling relations, squares and isolated frames (decoupling at infinity). Minimal dependent sets of at most four hyperedges are classified. The decision problem itself is settled in [DualNumberBinaryFeasibility](DualNumberBinaryFeasibility/DualCube.md): it is computably enumerable complete, given the Bhargava–Burungale theorem. Informal written proofs, self-checked, for review. [Proofs and scope](DualNumberCubeDecoupling/README.md)
 <!-- dual-number-cube-decoupling:end -->
 
 

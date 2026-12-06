@@ -1,5 +1,7 @@
 # The dual-number cube: hidden determinant layer and an elliptic-curve barrier
 
+> **Update, 6 December 2026.** Statements below that decidability of the dual-number cube is open are superseded. [`DualNumberBinaryFeasibility`](../DualNumberBinaryFeasibility/DualCube.md) reduces rational polynomial feasibility to it. With the Bhargava–Burungale theorem the problem is computably enumerable complete. That reduction encodes rationals as ratios of reciprocals with a common scale and needs no visibility gadget, so the gadgets sought here are not necessary for undecidability. The structure and non-definability theorems here are unaffected.
+
 **Status: informal written proofs, self-checked, for review. Decidability of the problem is still open.**
 
 The dual-number cube is the trilinear form

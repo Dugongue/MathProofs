@@ -1,5 +1,7 @@
 # Dual-number cube: decoupling theorems
 
+> **Update, 6 December 2026.** Statements below that decidability of the dual-number cube is open are superseded. [`DualNumberBinaryFeasibility`](../DualNumberBinaryFeasibility/DualCube.md) reduces rational polynomial feasibility to it. With the Bhargava–Burungale theorem the problem is computably enumerable complete. That reduction encodes rationals as ratios of reciprocals with a common scale and needs no visibility gadget, so the gadgets sought here are not necessary for undecidability. The structure and non-definability theorems here are unaffected.
+
 **Status: informal written proofs, self-checked, for review. Decidability of the dual-number cube remains open.** Nothing here is machine-checked.
 
 Problem. T(x, y, z) = n_x n_y b_z + n_x n_z b_y + n_y n_z b_x on Z² × Z² × Z², vectors (n, b) = n + bε with ε² = 0. An instance is a tripartite hypergraph with one prescribed integer value of T per hyperedge. The problem is NP-hard and computably enumerable. Earlier packages (`NonsplitCubePairings`, `DualNumberCubeHiddenLayer`, `DualNumberCubeCrux`) showed that a decision procedure would compute ranks of elliptic curves with full 2-torsion, and reduced undecidability to one gadget, *visibility*: copy the scalar part n of a free vertex (n, b) to a register with no condition on b mod n.

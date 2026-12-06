@@ -1,5 +1,7 @@
 # One prescribed value per hyperedge of a nonsplit 2×2×2 form
 
+> **Update, 6 December 2026.** Statements below that decidability of the dual-number cube is open are superseded. [`DualNumberBinaryFeasibility`](../DualNumberBinaryFeasibility/DualCube.md) reduces rational polynomial feasibility to it. With the Bhargava–Burungale theorem the problem is computably enumerable complete. That reduction encodes rationals as ratios of reciprocals with a common scale and needs no visibility gadget, so the gadgets sought here are not necessary for undecidability. The structure and non-definability theorems here are unaffected.
+
 **Status: informal written proofs, self-checked, for review. The main question is open.**
 
 Fix a nondegenerate trilinear form T on Z² × Z² × Z². On a tripartite hypergraph each hyperedge prescribes one value T(x, y, z) = c in binary. Every such T is ℓ(xyz) on a two-dimensional commutative algebra A, and has the normal form

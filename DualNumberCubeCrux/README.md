@@ -1,5 +1,7 @@
 # The dual-number cube in slope coordinates: the visibility crux
 
+> **Update, 6 December 2026.** Statements below that decidability of the dual-number cube is open are superseded. [`DualNumberBinaryFeasibility`](../DualNumberBinaryFeasibility/DualCube.md) reduces rational polynomial feasibility to it. With the Bhargava–Burungale theorem the problem is computably enumerable complete. That reduction encodes rationals as ratios of reciprocals with a common scale and needs no visibility gadget, so the gadgets sought here are not necessary for undecidability. The structure and non-definability theorems here are unaffected.
+
 **Status: informal written proofs, self-checked, for review. Decidability of the problem is still open.**
 
 This continues [`DualNumberCubeHiddenLayer`](../DualNumberCubeHiddenLayer/README.md). The problem: on a tripartite hypergraph, prescribe one value per hyperedge of
