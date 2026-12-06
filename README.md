@@ -4848,3 +4848,8 @@ Lean verifies the [tree path energy and cut jump inequalities](./EntropicTranspo
 - [TranslateAverage](ManinWave5Lean/TranslateAverage.lean) proves the translated-rectangle averaging and cubic counting bounds.
 - [ContinuousSampling](ManinWave5Lean/ContinuousSampling.lean) proves uniform sampling of continuous observables along parabolic phases.
 <!-- manin-cm-and-symbolic-lean:end -->
+
+
+<!-- integral-pairing-and-witnesses:start -->
+- [Integral pairings](IntegralPairingAndWitnesses/IntegralPairing.lean), [integral witnesses](IntegralPairingAndWitnesses/IntegralWitness.lean), and [reduced quaternion words](IntegralPairingAndWitnesses/QuaternionWord.lean). Five Lean lemmas cover determinant normalization, arithmetic incidence identities, finite witness persistence, a quadric over the integers, and nonvanishing modulo five.
+<!-- integral-pairing-and-witnesses:end -->
