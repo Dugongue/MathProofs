@@ -5270,3 +5270,8 @@ The formalized reduction shows that a polynomial-time canonizer for the padded-a
 - [Arithmetic traces as products of linear forms](RationalBilinearGeometry/CircuitBilinear.lean) and [polynomial zeros as singular four-diagonal pencils](RationalBilinearGeometry/SparseBandPencil.lean). The constructions preserve rational feasibility.
 - [Pairwise bilinear equations](RationalBilinearGeometry/BilinearGeometry.lean) and [two-slice tensor completion](RationalBilinearGeometry/TensorSlice.lean). The proofs give transfer and cycle criteria, an exact minimum-rank dichotomy on two permutation supports, and a partial tensor with different minimum ranks over the rationals and the reals.
 <!-- rational-bilinear-geometry:end -->
+
+
+<!-- rational-bilinear-extensions:start -->
+- [Four extensions of rational bilinear feasibility](RationalBilinearExtensions/FourExtensions.md). Written proofs on unit equations and curves, ternary interactions, local and global rank-one tensor completion, and tridiagonal Hermitian realizations of polynomial zeros.
+<!-- rational-bilinear-extensions:end -->
