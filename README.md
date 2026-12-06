@@ -4616,3 +4616,14 @@ The eight results have written proofs. Three auxiliary integer identities were c
 
 The [Lean proof](./TorusCapsAndSquaredTraces/TorusTraceJets.lean) shows that one determinant-one squared trace records any finite sum of products over a commutative ring with a cube-zero parameter.
 <!-- torus-trace-jet-identity:end -->
+
+
+<!-- four-polygon-torus-placements:start -->
+### Four polygon caps, squared traces and integer tilings
+
+- [Mixed torus placements](./TorusCapsAndSquaredTraces/FourTorusCaps.md). A written corollary of the knot-bar manuscript gives binomial(m+3,3) independent framed, oriented surface classes with exactly m opposite torus pairs in each specified sphere.
+- [Integral squared traces](./TorusCapsAndSquaredTraces/SquaredTraces.md). Word equalities, semiprime counts and shattering by trace tests.
+- [Recovery of trace triples](./TorusCapsAndSquaredTraces/TraceRecovery.md). Sharp inverse exponents from four squared-word readings.
+- [Sums of active axis traces](./TorusCapsAndSquaredTraces/AxisTraceSums.md). Integral sums are precisely unions of full prime orbits with multiplicities.
+- [Tiling obstructions and loop surgery](./TorusCapsAndSquaredTraces/TilingSurgery.md). A finite character test for bounded planar integer tilings when the kernel has no torsion zero.
+<!-- four-polygon-torus-placements:end -->
