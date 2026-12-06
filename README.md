@@ -4688,3 +4688,8 @@ The [Lean proof](./TorusCapsAndSquaredTraces/TorusTraceJets.lean) shows that one
 
 Lean verifies [unique bounded slacks](./UniversalConvexFibres/CutSlack.lean) for an arbitrary family of normalized inequalities and [recovery of an isolated discrepancy](./UniversalConvexFibres/ProbeRecovery.lean) from two equal summable readings.
 <!-- convex-fibre-lean-lemmas:end -->
+
+
+<!-- manin-reverse-mathematics-ii:start -->
+[Manin/Lens fibres and dual certificates](ManinReverseMathematicsII/README.md) gives reverse-mathematical proofs for simultaneous lifts, finite catalogues, positive and atomless stationary laws, open games, and sparse matching and separator duality.
+<!-- manin-reverse-mathematics-ii:end -->
