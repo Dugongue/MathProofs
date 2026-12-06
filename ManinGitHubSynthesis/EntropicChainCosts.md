@@ -1,0 +1,29 @@
+# A low-temperature Sinkhorn readout of exact Manin chain cost
+
+Take a finite nonempty set \(Z\) of distinct nonnegative output integers. Join terminals \(s,t\) by a private simple path of \(L(z)=4^{z+1}\) edges for each \(z\in Z\), with paths otherwise disjoint. Write \(\ell=\min_{z\in Z} L(z)\). The parallel-path Manin construction realizes twice this length as the least spatial stable-map degree in its rational vertical graph sector. The same set of paths gives the exact least positive exponential rate of a terminal conductance of one finite entropic matrix scaling problem. Its prefactor even recovers the integer \(\ell\).
+
+Let \(V\) consist of all the graph vertices, \(n=|V|\). Use the same vertex set for row and column labels, each with marginal \(1/n\). Define the symmetric matrix \(C\) by \(C_{vv}=0\), by \(C_{vw}=L(z)\) on each edge of branch \(z\), and by a common \(D>\max_{z\in Z}L(z)\) for distinct nonadjacent labels. Let \(P^\epsilon\) be the unique entropic optimum
+\[
+ \min_{P\ge0,\;P\mathbf 1=P^\top\mathbf 1=\mathbf 1/n}
+ \sum_{v,w} C_{vw}P_{vw}+\epsilon\sum_{v,w}P_{vw}(\log P_{vw}-1).
+\]
+Write \(M_\epsilon=(nP^\epsilon)^2\), the linearization of a complete Sinkhorn log-scaling step for these uniform marginals. For the normalized counting energy define
+\[
+ {\cal C}_\epsilon(s,t)=
+ \min_{f(s)=1,\ f(t)=0}\frac{1}{n}\sum_{v<w}(M_\epsilon)_{vw}\bigl(f(v)-f(w)\bigr)^2 .
+\]
+Here \(v<w\) uses any fixed ordering, so undirected edges are counted once. Then
+\[
+ {\cal C}_\epsilon(s,t)=\left(\frac{2}{n\ell}+o(1)\right)e^{-\ell/\epsilon}.
+ \tag{4}
+\]
+
+The optimizer is positive, since mixing a hypothetical zero coordinate with the full-support uniform matrix improves the one-sided entropy slope. Symmetry gives \(P^\epsilon=(P^\epsilon)^\top\). The first-order condition at the positive solution gives \(P_{vw}^\epsilon=a_v a_w e^{-C_{vw}/\epsilon}\) with \(a_v>0\). In detail it first gives separate row and column factors, and symmetry makes their ratios constant, which can be absorbed into one common factor. The unique unregularized optimum is diagonal, of entries \(1/n\). Comparing objectives to that diagonal and using bounded entropy on the compact finite transport polytope gives convergence to it. Since \(C_{vv}=0\), we have \(a_v^2=P_{vv}^\epsilon\to1/n\). Thus \(nP_{vv}^\epsilon\to1\) and \(nP_{vw}^\epsilon=(1+o(1))e^{-C_{vw}/\epsilon}\) for \(v\ne w\).
+
+For adjacent vertices of the least-cost branch, the terms \(v,w\) in the intermediate-label sum for \(M_\epsilon\) contribute \((2+o(1))e^{-\ell/\epsilon}\). Every other term has at least two off-diagonal factors, each with exponent at least \(\ell\), so its contribution vanishes after scaling by \(e^{\ell/\epsilon}\). For an off-diagonal pair outside that branch, the two one-jump contributions also vanish after scaling. Hence the scaled energy converges uniformly on the compact box \(0\le f\le1\) to the path energy with weight \(2/n\) per edge on the unique shortest branch and zero elsewhere. Clipping an arbitrary feasible \(f\) to this box cannot increase its energy. Uniform convergence passes to the minimum. On the branch the consecutive drops sum to one, so Cauchy–Schwarz bounds the sum of squared drops below by \(1/\ell\), attained by equal drops. This proves (4). [Published work on Sinkhorn slow modes](https://github.com/Dugongue/MathProofs/blob/568f5446/FrontierTheoremsThirdRound/SinkhornSpectralContraction.md)
+
+The construction uses the distinct values read by the rank-three pairing compiler, not the number of witnesses of each value. For a c.e. output set, run its enumeration and recompile after finitely many observed distinct outputs. Each finite nonempty stage gives a positive conductance and an exact exponent \(\ell_{\rm stage}\). The least observed value can only decrease. If the output set is nonempty, the exponents stabilize at the true half-degree as soon as its least integer is enumerated. If the set is empty, there is no nonempty stage and the chain cost is infinite. With the always-enumerated fallback \(1\) and output \(0\) conditional on halting, every instance has finite exponents, and the final exponent is still \(0'\)-complete. A computable stabilization bound on that family would decide halting. [Parallel paths and stable maps](ParkingAndChainCosts.md)
+
+## The same cost sequence separates two ultrapower relations
+
+Choose a computable sequence of positive marked inputs whose output sets are singletons \(\{n\}\), using the fixed compiler. Write \((s_n,t_n)\) for their rational marks. Their least rational chain length is \(2\cdot4^{n+1}\) and their unit-edge conductance is \(4^{-n-1}\). For any nonprincipal ultrafilter on the naturals, in the ultrapower of the rational field with its geometric \(R\)-relation named as a predicate the two ultraproduct marks satisfy the named predicate, by Łoś's theorem. They are intrinsically inequivalent on the base-changed variety over the underlying ultrapower field. Indeed, for each fixed finite length and list of degrees, existence of a chain of projective-line maps with those data is a pure-field formula in the endpoints. This is expressed using the homogeneous coefficient tuples and endpoint equations. Absence of a geometric basepoint is the open coefficient condition given by projective elimination. For all sufficiently large \(n\) the formula is false on \((s_n,t_n)\) by the chain-length lower bound. Łoś rules out the formula in the ultrapower. Every actual finite chain there would have some standard length and list of degrees, so none exists. This gives the omitted finite-chain type on a family with both exact geometric costs and a conductance tending to zero. [Wave 2 model-theory chapter](https://github.com/Dugongue/MathProofs/blob/daa2ef2cd5e771d6e2ab3dea49665d17e2a50bb3/ManinREquivalenceWave2/03_ModelTheoryShelahClassification.md)

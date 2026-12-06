@@ -1,0 +1,9 @@
+# A universal observation map for Manin rational curves
+
+On one smooth projective variety over \(\mathbb Q\) with ample canonical bundle, start at one rational point and follow degree-two stable maps between distinct rational points on two fixed abelian subvarieties. The space of paths with any prescribed infinite observation can be an arbitrary nonempty compact zero-dimensional metrizable space. The entire family realizes the Vietoris membership projection, including its continuous variation with the observation.
+
+- [Universal bundle and proof](UniversalBundle.md). The full component of the root is a degree-three tree. Its graph alone determines the observation symbols. Comparing the homeomorphism types of two path fibres is Borel complete for countable structures, even with dense isolated paths. Searching a continuously varying Cantor family for a countable fibre is \(\Sigma^1_2\)-complete. The geometric and reverse-mathematical results have written proofs.
+- [Finite sphere extensions](FiniteCriticalExtension.md). On a single finite simplicial pair, integral extendibility into \(S^2\) realizes every computably enumerable set. Deleting any one four-simplex always gives an extension of polynomially bounded Lipschitz constant, and every proper rational overring of the integers permits extension on the whole pair. Global positive instances can require Lipschitz constants exceeding any computable majorant. This is a separate finite extension theorem with a written proof.
+- [Vietoris criterion in Lean](FibreCriterion.md). The independently checked result characterizes continuity of the full fibre assignment by the open- and closed-map properties.
+
+The geometric graph treats a path as its sequence of rational vertices. The hyperspace classification is a statement about infinite paths under a fixed observation rule. Individual edges are witnessed by actual two-line rational stable maps.

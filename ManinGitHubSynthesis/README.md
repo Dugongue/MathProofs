@@ -1,0 +1,12 @@
+# Manin/Lens extensions from the recent proof packages
+
+| Crossover | Result |
+| --- | --- |
+| Split Pfaffian pencils and arithmetic | A single scalar-rigid pencil realizes every fibre of a prescribed affine evaluator family by an exact rank-locus scheme, including over nonreduced base rings. Split Pfaffian pencils with independent factors have exact strength and border strength \(n\), and their maximal vanishing plane is a single reduced point. [Pfaffian proof](PfaffianEvaluators.md) |
+| Fixed pairings, Manin chains, and least action | For the hyperbolic marked orbit, every degree at or above the computed minimum occurs. The least integral firing cost equals half that minimum. The terminal conductance recovers the complete c.e. output set. [Parking and chain costs](ParkingAndChainCosts.md) |
+| Entropic transport and stable-map degrees | On every finite detected branch graph, the low-temperature Sinkhorn conductance is \((2/(n\ell)+o(1))\exp(-\ell/\epsilon)\), with half-degree \(\ell\) and \(n\) vertices. The exponents stabilize at the rational geometric optimum when finite. [Entropic chain costs](EntropicChainCosts.md) |
+| Squared traces, torsion, and random walks | Two squared commutators recover the conic word metric and give an exact divisibility test for false modular joins. Torsion marks on the fixed complex variety have calibrated energy \(\Theta(\log q)\) at every order \(q\) for a globally inequivalent limiting pair. Centered Green entries and normalized hitting times converge with a power error. [Geometric trace proof](GeometricTraces.md) |
+| Real algebraic certificates | The degree needed to vanish nontrivially on a consecutive arithmetic orbit segment is at least \(c(1+\ell)^{1/4}\). This gives a polynomial lower bound for the vanishing-ideal term in real Manin disjointness certificates. [Real certificate proof](PolynomialCertificateGrowth.md) |
+| Clipping and posterior recovery | Exact two-sided clipping improves the public marginal estimate. The minimax TV error for recovering a stationary entropy posterior from a surviving set \(B_0\) and mass promise \(\lambda\) is \(1-\lambda/\rho(B_0)\). A second sharp formula combines likelihood error with witness uncertainty. [Posterior proof](ClippedPosteriorRecovery.md) |
+
+The main results have written proofs. Lean verifies the finite likelihood-ratio inequality used in the clipping calculation. [Lean proof](LikelihoodChord.md)

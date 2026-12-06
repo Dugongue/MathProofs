@@ -1,0 +1,11 @@
+# Manin/Lens synthesis: local arithmetic, exact witnesses and entropy
+
+| Result | What the construction gives |
+|---|---|
+| **One target with exact programmed costs and locally indistinguishable probes** | A fixed smooth projective target contains both the vertical optimizer of c.e. programs and a finite list of locally indistinguishable exact degree-two evaluators with prescribed field thresholds. The extra lines add a constant to every finite program optimum. [Joint optimizer](JointOptimizer.md) |
+| **Frobenius and field degrees** | The complete finite-étale degree-two evaluators can have identical local normalization models, finite-ring counts, rational Artin motives, and Frobenius-lifting primes while differing by arbitrary prescribed least field degrees. Both have index one. One \(2\)-torsion Brauer class can obstruct all adelic points of the rationally empty evaluator. [Local Frobenius proof](LocalFrobenius.md) |
+| **Primitive and topological witnesses** | Genus-two nonseparating simple curves realize the binary-labeled c.e.-complete intersection problem at maximum observed degree nine. Full relative homotopy classes into a fixed target are in bijection with scalar pairing witnesses, carrying their exact counts, heights, and selection degrees. [Pairings and topology](BilinearTopology.md) |
+| **Stationary branch-space laws** | One fixed open observer on the quadratic Hopf oscillator realizes complete branch-space probability fibres as stationary laws on \(S^3\). Exact choice has Baire closed-choice degree. Every positive observation tolerance admits an explicit computable stationary choice. The error bound for each finite test is sharp. [Stationary laws](StationaryWitnesses.md) |
+| **Entropy selection** | On a reversible channel, bounded-budget feasibility is co-c.e., and existence of any finite-entropy prior is \(\Sigma^0_2\)-complete even for a computable sequence of singleton fibres. The unique finite-entropy optimum has degree \(\lim\). The stationary flow gives a second exact criterion and an explicit conditional law. [Entropy proofs](EntropyPriors.md) |
+
+The main results are written proofs. Lean verifies a finite weighted-prefix summation identity used in the entropy calculation. [Lean statement](WeightedPrefixSum.md)

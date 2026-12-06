@@ -1,0 +1,32 @@
+# Exact degree on windows of digit counts
+
+In its spectral repair construction the Fourier paper predicts a product of eigenvalues from the sum of shifted digit values. Its integral interpolation lemma supplies a low-degree predictor on a central interval. Here we determine the least degree on joint count promises. These statements concern the polynomial predictor before adding repair rows. [OpenAI, “Integral interpolation on the count” in “Prediction and exact spectral repair”](https://github.com/openai/math/blob/14ea6cac63e09eabec378c78c21b8c106640cc33/preprints/The-logarithmic-exponent-of-finite-Fourier-transforms-November-24-2026/build/repair.tex)
+
+**Boolean blocks.** Divide binary variables into \(s\) blocks of sizes \(m_j\), and let \(c_j\) be their integer counts. Fix a baseline \(0\le u_j\le m_j\), and a nonempty finite lower ideal \(I\) in the box \(\prod_j[0,m_j-u_j]\) of integer vectors. Thus \(h\in I\) implies that every coordinatewise smaller nonnegative vector belongs to \(I\). The promise is \(c=u+h\), \(h\in I\). Give the promised points values \(f(h)\) in any field. For each \(h\in I\) write
+\[
+ b_h=\sum_{0\le t\le h}(-1)^{|h|-|t|}\prod_j\binom{h_j}{t_j}\, f(t).
+\]
+For nonzero \(f\), the least total degree of a polynomial in the original bits agreeing with \(f(c-u)\) on the promise is exactly \(\max_{h:b_h\ne0}|h|\). The zero function has the zero predictor. Polynomial coefficients may distinguish individual bit positions.
+
+**Upper bound.** Binomial inversion on each coordinate gives \(f(t)=\sum_{h\le t}\prod_j\binom{t_j}{h_j} b_h\). This follows by expanding the double sum and using \(\binom{t}{h}\binom{h}{a}=\binom{t}{a}\binom{t-a}{h-a}\) and the binomial theorem; no division occurs in the field. On Boolean inputs the polynomial
+\[
+ L_{j,h}=[T^h](1+T)^{-u_j}\prod_{i\in j}(1+x_iT)
+\]
+has degree at most \(h\) and equals \(\binom{c_j-u_j}{h}\) on every promised count. Negative binomial coefficients of the formal prefactor are integers. Therefore \(\sum_{h\in I}b_h\prod_j L_{j,h_j}\) gives the upper bound even in small positive characteristic.
+
+**Lower bound.** For each \(h\) with \(b_h\ne0\), fix \(u_j\) ones in block \(j\), leave another \(h_j\) independent bits free and fix all others to zero. The whole resulting cube lies in the promise by downward closure. The alternating sum over all its vertices is precisely \(b_h\), since a change of count \(t_j\) has \(\binom{h_j}{t_j}\) preimages. Every monomial of degree less than \(|h|\) misses a free bit and its alternating sum vanishes. This proves the lower bound for all predictors. In particular the argument requires no symmetrization by a factorial that may vanish in the field.
+
+**Multivalued digits.** In block \(j\), take \(m_j\) digits with alphabet \(0,\ldots,d_j\), where \(d_j\ge1\). Let \(c_j\) be their sum. Each one-digit observable can be any function on this alphabet. A predictor of interaction degree at most \(r\) is a sum of terms each depending on at most \(r\) distinct digits. Let \(0\le u_j\le m_jd_j\) and let the joint excess \(h=c-u\) range over a nonempty lower ideal \(I\subseteq\prod_j[0,m_jd_j-u_j]\). For every nonzero field-valued function \(f\) on \(I\), define its mixed differences \(b_h\) as in the Boolean theorem. Its least interaction degree is
+\[
+ \max_{h\in I,\ b_h\ne0}\ \sum_j\min(h_j,m_j).
+\]
+
+For the upper bound, replace each \(1+x_iT\) by \((1+T)^{x_i}\). Every coefficient is an allowed one-digit function. A term of degree \(h_j\) in the formal variable can involve at most \(\min(h_j,m_j)\) nonconstant digit factors. The formal prefactor \((1+T)^{-u_j}\) still yields the translated binomial basis, so the same integral Newton expansion proves the bound.
+
+For the lower bound fix \(h\) with \(b_h\ne0\). In block \(j\) reserve \(r_j=\min(h_j,m_j)\) digits and choose positive integer headrooms \(t_{ji}\le d_j\) on those digits summing to \(h_j\). This is possible since \(r_j\le h_j\le r_jd_j\), with the empty choice for \(h_j=0\). Choose baseline digit values of sum \(u_j\) in the capacity left after the reservation. Integer intervals realize all sums between zero and \(m_jd_j-h_j\). The brick obtained by varying each reserved digit through its headroom lies inside the promise. On this brick apply a forward difference of order \(t_{ji}\) in each reserved digit, evaluated at the baseline. On a function of the block sums alone the composite is precisely \(\prod_j\Delta_j^{h_j}f(0)=b_h\). Each term with fewer than \(\sum_jr_j\) distinct digits omits a reserved digit and is annihilated. This proves the lower bound, including over fields of small characteristic.
+
+In particular, for a product character \(\prod_j\zeta_j^{c_j}\) with each \(\zeta_j\ne0,1\), all differences are nonzero, since they equal \(\prod_j\zeta_j^{u_j}(\zeta_j-1)^{h_j}\). In the Fourier query setting with distinct character values on a digit alphabet, query powers span the one-digit functions by Vandermonde inversion.
+
+**Unequal digit capacities and costs.** The same formula gives a weighted version. Let digit \(i\) in block \(j\) have integer capacity \(d_{ji}\ge1\) and nonnegative real cost \(w_{ji}\). The cost of a term is the sum of the costs of its distinct input digits. Measure a predictor by the maximum of its term costs. Use lower ideals fitting the total capacities with the stated baseline. For each \(h\) with \(b_h\ne0\), take the \(\min(h_j,m_j)\) largest costs in every block, add all these costs, and maximize over \(h\). This is exactly the minimum possible predictor cost. The Newton expansion uses at most that many distinct digits per block. For the reverse bound reserve the highest-cost digits. If \(h_j<m_j\), reserve one unit in each of \(h_j\) digits. Otherwise reserve at least one unit in every digit and distribute the rest up to capacity, possible because \(h_j\le\sum_i d_{ji}\). The same mixed difference is nonzero, while any term of strictly smaller cost must omit a reserved digit.
+
+For example, in two blocks of four binary queries each, suppose the total excess over the baseline \((1,1)\) is at most three, with both excesses nonnegative. The product parity in characteristic other than two has exact degree three. Replacing the triangular promise by its bounding box of side lengths three gives exact degree six. The difference is entirely due to the joint promise. For a single digit-count window \([u,v]\) the exact bound is \(\min(v-u,m)\), including both endpoints.

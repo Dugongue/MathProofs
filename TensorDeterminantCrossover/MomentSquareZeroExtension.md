@@ -1,0 +1,18 @@
+# Truncated multiplication tensors with extra square-zero summands
+
+The determinant algorithm for products of truncated polynomial algebras also allows an arbitrary extra vector space in the first radical layer of each local factor, with zero product against the whole radical. More precisely, replace its factors by
+\[
+C(E,r,\ell,s)=B(E,r,\ell)\ltimes E^s .
+\]
+The action on \(E^s\) is through the residue map to \(E\), and multiplication inside \(E^s\) is zero. Use either \(r=0,\ell=1\), or \(r\ge1,\ell\ge3\). This convention is unique because a full jet with \(\ell=2\) is already a field with an extra square-zero space. The source and target may have all the parameters and multiplicities growing. The same deterministic polynomial bit bound and tests for any prescribed mode determinants hold over explicit finite fields. [Truncated multiplication transport](MomentTransport.md)
+
+First normalize a raw tensor to a commutative multiplication algebra by its centroid as before. Compute its radical \(J\) and its Frobenius coefficient algebra \(S\). In addition to the nilpotence and residue-degree grouping, use the two \(S\)-modules
+\[
+Z=(\operatorname{Ann}_J(J)+J^2)/J^2,
+\qquad W=(J/J^2)/Z.
+\]
+Their local ranks are respectively \(s\) and \(r\). For a nontrivial full jet of length at least three, an element with nonzero first-degree part has nonzero product modulo the third radical power with at least one variable. Hence precisely the extra summand gives the annihilator directions modulo \(J^2\). For the square-zero case the whole tangent space is annihilator. Use the same support decomposition algorithm on \(Z\) and \(W\) to group the factors by both ranks. The parameters \(r=0,\ell=1\) indicate the empty full-jet radical, so a factor of that type with \(s>0\) has actual radical nilpotence length two. A factor with actual length two always has \(r=0\), since it has \(J^2=0\).
+
+On each common type group choose a coefficient-module basis of \(Z\) and lift it to \(\operatorname{Ann}_J(J)\). Choose and lift a basis of \(W\) independently. Together the generators span the tangent, so their products span the algebra by the radical filtration. The annihilator lifts have exactly the required zero products. For an actual nilpotence length \(\ell\ge3\), all monomials of degree \(\ell\) vanish; for length at most two, the only nonconstant generators are the annihilator lifts. The model with the same parameters thus maps onto the group algebra. Equality of the expected dimension to its actual dimension recognizes the class and gives a monomial basis with the annihilator lifts included. These groups have no further isomorphism invariants beyond the type counts.
+
+Put \(N=\binom{r+\ell-1}{r}\). The unit determinant on a local block becomes \(\operatorname{Norm}_{E/k}(\bar a)^{N+s}\) by taking determinants on the radical layers. If any block has \(s>0\), an automorphism acting by an arbitrary element of \(\operatorname{GL}_s(E)\) on its square-zero summand and identically elsewhere shows that the algebra-automorphism determinant subgroup is all of \(k^\times\). Its relative coset is therefore determined by ordinary feasibility alone. If every block has \(s=0\), compute that coset by the earlier trace and Moore procedure. Apply the same normalized isotopy form \((L_a\phi,L_b\phi,L_{ab}\phi)\) to recover the joint transporter determinant conditions. For three full support modes the special-linear orbit count is \(h^2 g\), with \(h=\gcd(q-1,\{N+s\})\) and with \(g=1\) if any extra summand is nonzero. The earlier projection formulas still apply for deficient support modes.

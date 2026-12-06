@@ -4877,3 +4877,377 @@ The Fourier argument computes the first coefficient of the square wave and const
 <!-- surgery-trichotomy:start -->
 **A trichotomy for simultaneous surgery.** Choose one slope for each of N parallel circles in S² × S¹ so that listed sublinks surger to S³ and others to manifolds with infinite first homology. With S³ tests on single circles the problem is in P. With S³ tests on two or more circles, of any size, and infinite-homology tests on at most two, it is NP-complete, because every solution rounds to one with slopes in the integers and infinity. With infinite-homology tests on three circles it is computably enumerable complete, using Bhargava–Burungale. If only integral homology spheres are asked for, no such rounding exists: large tests force every rational slope exactly up to a common sign, and force doubly exponential denominators. Informal written proofs, self-checked, for review. [Proofs and scope](SurgeryTrichotomy/README.md)
 <!-- surgery-trichotomy:end -->
+
+
+<!-- invariant-subspaces-manin-lens:start -->
+[Invariant subspaces, Manin equations, and the Complexity Lens](InvariantSubspacesManinLens/README.md) gives universal power compressions and their exact arithmetic moment fibres, Pi2-complete transitivity on effective Cantor families of quasinilpotent operators, integral nilpotent models of the Lens retraction problem, and finite flat invariant-flag limits. Written proofs with two supporting Lean lemmas.
+<!-- invariant-subspaces-manin-lens:end -->
+
+
+<!-- elliptic-curve-crossovers-formal:start -->
+- [Elliptic coordinate tomography](EllipticCurveCrossovers/EllipticKummerPortfolio.lean) gives a sharp multiset recovery threshold in Lean and a written closed-immersion theorem for symmetric powers. Lean also checks the [rational cubic fibers](EllipticCurveCrossovers/EllipticProjectiveEnvelope.lean), [integral secant presentation](EllipticCurveCrossovers/EllipticGeometryPortfolio.lean) and [scalar rigidity of transverse eigenlines](EllipticCurveCrossovers/EllipticTorsionPortfolio.lean).
+<!-- elliptic-curve-crossovers-formal:end -->
+
+
+<!-- elliptic-curve-crossovers-papers:start -->
+- [Prescribed rational points on covers of projective space](EllipticCurveCrossovers/RationalPointCovers.md). The cover degree and real sheets are prescribed, and the cubic construction preserves each rational point. Companion theorems classify [transverse cyclic isogeny configurations](EllipticCurveCrossovers/TransverseIsogenies.md) and give the [integral presentation of elliptic point groups from incomplete secants](EllipticCurveCrossovers/SecantPresentation.md).
+<!-- elliptic-curve-crossovers-papers:end -->
+
+
+<!-- manin-bilinear-manuscript:start -->
+- [Manin's bilinear conjecture and the decidability of map extension](ManinBilinearManuscript/Manuscript.md). Written proofs of the bilinear undecidability theorem, the exact unknown-pair threshold for scalar forms of sufficiently large rank, and the rational-cohomology cutoff for map extension.
+<!-- manin-bilinear-manuscript:end -->
+
+
+<!-- bqp-decision-consequences:start -->
+- [Consequences of P = BQP](BQPDecisionConsequences/README.md). Conditional proofs for tensor isomorphism, separating invariants, compact matrix groups and finite-field extensions, with a survey of the thirty ranked proof families.
+<!-- bqp-decision-consequences:end -->
+
+
+<!-- tensor-determinant-crossover:start -->
+### Determinant transport for structured tensors
+
+[Rank divisors](TensorDeterminantCrossover/RankDivisorDeterminants.md), [incidence characters](TensorDeterminantCrossover/CharacterFraming.md), and [transpose cancellation](TensorDeterminantCrossover/ChargeNeutralization.md) give same-field reductions from prescribed-determinant comparisons to ordinary tensor isomorphism on the stated structural families. [Truncated multiplication tensors](TensorDeterminantCrossover/MomentTransport.md), including [extra square-zero directions](TensorDeterminantCrossover/MomentSquareZeroExtension.md), admit a polynomial-time determinant decision algorithm over explicit finite fields.
+<!-- tensor-determinant-crossover:end -->
+
+
+<!-- lens-tensor-determinant-phases:start -->
+### Determinant phases of tensor isomorphism
+
+[Determinant projections](LensTensorDeterminantPhases/DeterminantPhaseDiagram.md) give an exact criterion for gluing partial transporter observations. [Character gluing](LensTensorDeterminantPhases/CharacterGluing.md) combines distinct primary observations in a raw tensor family. [Extension-degree spectra](LensTensorDeterminantPhases/ArithmeticSlices.md) describe arithmetic transfer between finite fields. [Specialization and padding](LensTensorDeterminantPhases/AlgebraicSlices.md) classify degeneration between the stated multiplication tensors and give an NP-complete transition problem between tractable endpoint families.
+<!-- lens-tensor-determinant-phases:end -->
+
+
+<!-- finite-math-extension-lean-20261204:start -->
+- [The eleven-flip pancake cutoff](FiniteMathExtensionLean20261204/DirectedPancakeEleven.lean) checks the bounded four-pancake search that supports the short-cycle classification. [Sink subtraction observations](FiniteMathExtensionLean20261204/SinkSubtractionObservation.lean) formalizes the first positive zero and exact initial agreement under specified move additions.
+<!-- finite-math-extension-lean-20261204:end -->
+
+
+<!-- finite-math-extensions-20261204:start -->
+- [Residue counts for finite abelian translation orbits](FiniteMathExtensions20261204/AbelianNecklaces.md) classifies the alphabets for which the weight-and-residue counts agree with the corresponding stabilizer-restricted orbit counts. [Finite circle rotation quotients](FiniteMathExtensions20261204/CyclicMappingQuotients.md) gives the ordinary and homotopy quotients in each winding and connects character-weighted symmetry counts to ternary words.
+- [Relative mapping spaces into triangle-free graphs](FiniteMathExtensions20261204/RelativeMappingSpaces.md) classifies the components of finite-poset mapping spaces and proves their cubical universal covers are CAT(0).
+- [Prescribed determinants for diagram isomorphisms](FiniteMathExtensions20261204/DeterminantTransporters.md) gives a deterministic test of binary-specified finite-field extension degrees and computes the least degree when the number of determinant constraints is fixed.
+- [Simultaneous monomial orbits](FiniteMathExtensions20261204/SimultaneousMonomialOrbits.md) and [marked abelian symmetries](FiniteMathExtensions20261204/MarkedAbelianSymmetries.md) extend polynomial-on-residue-class counting to simultaneous natural-basis products and abelian automorphism markings.
+- [Subtraction sequence identification](FiniteMathExtensions20261204/SubtractionSequenceIdentification.md) classifies rulesets with the same nimber sequence, proves sharp observation horizons, and extends wall–sink duality to nonadditive rulesets.
+- [Short directed pancake cycles](FiniteMathExtensions20261204/ShortCycleSpectrum.md) determines all directed cycle lengths below twice the color modulus. [Odd cycles of bounded deficit](FiniteMathExtensions20261204/OddCyclesBoundedDeficit.md) constructs odd cycles missing a fixed number of vertices as the number of pancakes grows.
+<!-- finite-math-extensions-20261204:end -->
+
+
+<!-- finite-math-symmetry-lean-20261204:start -->
+- [Sink observation inverse](FiniteMathSymmetryLean20261204/DenseSinkObservation.lean) formalizes the wall–sink outcome translation, the first zero run, and the rule constraints determined by the finite full-nimber prefix.
+<!-- finite-math-symmetry-lean-20261204:end -->
+
+
+<!-- finite-math-symmetries-20261204:start -->
+- [Full automorphism distributions](FiniteMathSymmetries20261204/MarkedFiniteSymmetryPORC.md) proves polynomial-on-residue-class counts for arbitrary finite automorphism markings, unlabelled subgroups, and the full automorphism type with its permutation action.
+- [Determinant-constrained transporters](FiniteMathSymmetries20261204/CountingDeterminantTransporters.md) gives exact compressed counts over binary-specified extensions, geometric component groups, and witness construction over presented fields for a fixed number of constraints.
+- [Equivariant mapping quotients](FiniteMathSymmetries20261204/EquivariantMappingQuotients.md) computes affine torus and fixed-set models, including the full dihedral actions on finite-circle winding spaces. [Prime-alphabet necklaces](FiniteMathSymmetries20261204/OddPrimeNecklaceCorrection.md) determines the sign of the weight-and-residue correction for odd finite abelian groups.
+- [Hamiltonian cycles after one deletion](FiniteMathSymmetries20261204/HamiltonianAfterOneDeletion.md) gives a spanning cycle after deleting one vertex of an undirected generalized pancake graph. [Four-sided cycle lengths](FiniteMathSymmetries20261204/FourSidedCycleSpectrum.md) gives the complete undirected cycle spectrum for at least three pancakes.
+- [Subtraction observation horizons](FiniteMathSymmetries20261204/DenseSinkObservation.md) proves sharp full-nimber and binary horizons for arbitrary block counts. [Canonical inverse rules](FiniteMathSymmetries20261204/CanonicalSinkRules.md) treats arbitrary ultimately periodic sink inputs. [Nim reserves](FiniteMathSymmetries20261204/NimReserveOnBinaryGames.md) gives the exact values for games with binary ordinary nimbers.
+<!-- finite-math-symmetries-20261204:end -->
+
+
+<!-- bilinear-arithmetic-and-topology:start -->
+### Bilinear arithmetic, map extension and free group actions
+
+- [Fraction-field transfer and Hilbert's tenth problem](BilinearArithmeticAndTopology/Arithmetic.md).
+- [Undecidable sphere extension through every proper localization](BilinearArithmeticAndTopology/LocalGlobal.md).
+- [Every-prime extension at a finite dimensional cutoff](BilinearArithmeticAndTopology/FiniteCutoffLocalization.md).
+- [Classification and recognition of free finite-group actions](BilinearArithmeticAndTopology/Actions.md).
+- [The one-product versus two-product threshold](BilinearArithmeticAndTopology/SparseQuadraticSystems.md).
+- [Lean proofs of the bilinear gate identities](BilinearArithmeticAndTopology/SparseQuadraticGates.md).
+
+The written proofs give a uniform fraction-field reduction, extension families that pass every nontrivial localization, classification and hardness theorems for free actions, and explicit restrictions on undecidable quadratic systems. Lean verifies the four algebraic gate identities.
+<!-- bilinear-arithmetic-and-topology:end -->
+
+
+<!-- local-canonization-and-conjectures:start -->
+### Local canonization and seven complexity conjectures
+
+- [Results on local canonization and seven conjectures](LocalCanonizationAndConjectures/RESULTS.md).
+- [Canonization with one ternary predicate](LocalCanonizationAndConjectures/SinglePredicateCanonization.md).
+- [Quasipolynomial canonization](LocalCanonizationAndConjectures/QuasipolynomialCanonization.md).
+- [Rank four and the graph of three independent AND gates](LocalCanonizationAndConjectures/RankFourAndGraphs.md).
+- [Length-preserving universality](LocalCanonizationAndConjectures/LengthPreservingUniversality.md).
+- [Diameter-two representative lists](LocalCanonizationAndConjectures/LocalListIntersection.md).
+- [Witnesses from a constant affine flat](LocalCanonizationAndConjectures/SharpRankWitness.md).
+- [Rank of independent AND graphs under auxiliary elimination](LocalCanonizationAndConjectures/IndependentAndRank.md).
+- [Recovering a hidden quadratic core](LocalCanonizationAndConjectures/HiddenQuadraticCore.md).
+- [The sharp two-output threshold](LocalCanonizationAndConjectures/ExactTwoOutputThreshold.md).
+- [The sharp nondegenerate three-output cutoff](LocalCanonizationAndConjectures/NondegenerateThreeOutputThreshold.md).
+- [Quadratic-size sparse counting](LocalCanonizationAndConjectures/QuadraticSparseCounting.md).
+- [Treewidth lower bounds with internal negations](LocalCanonizationAndConjectures/StructuredNegationTreewidth.md).
+- [Exact threshold comparison near a block product](LocalCanonizationAndConjectures/ThresholdBlockProduct.md).
+- [Lean proofs of local and Fibonacci identities](LocalCanonizationAndConjectures/FormalComponents.md).
+
+The written proofs and formal component lemmas establish local canonization thresholds, quadratic core recovery, and sparse counting reductions. P versus NP remains open.
+<!-- local-canonization-and-conjectures:end -->
+
+
+<!-- planar-canonization-and-and-rank:start -->
+### Planar ternary canonization and independent AND rank
+
+- [Planar canonization and six conjectures](PlanarCanonizationAndAndRank/RESULTS.md).
+- [One-table planar canonization equivalent to P versus NP](PlanarCanonizationAndAndRank/PlanarOneTableCanonization.md).
+- [Planar single-NAE canonization and shortlex complexity](PlanarCanonizationAndAndRank/PlanarSingleNAE.md).
+- [Surface and cofacial canonization algorithms](PlanarCanonizationAndAndRank/SurfaceNAECanonization.md).
+- [Canonization for every symmetric ternary table](PlanarCanonizationAndAndRank/SymmetricPlanarCanonization.md).
+- [Planar NAE canonization with unary pins](PlanarCanonizationAndAndRank/PlanarCanonizationWithPins.md).
+- [AND compression rank and a fourth gate](PlanarCanonizationAndAndRank/AndRankFourGatesAndCompression.md).
+- [Local rank capacity near minimum support](PlanarCanonizationAndAndRank/LocalBlockRankAtNearMinimalSupport.md).
+- [AND rank from tight support cuts](PlanarCanonizationAndAndRank/TightSupportCutRank.md).
+- [Improved universal affine-section bound](PlanarCanonizationAndAndRank/AffineSectionUpperBound.md).
+- [Witnesses at the sharp rank with a low-rank linear part](PlanarCanonizationAndAndRank/SharpRankLowLinearPart.md).
+- [Polarity-specific boundary compilation](PlanarCanonizationAndAndRank/PolarityBoundaryCompilation.md).
+- [A near-linear randomized one-query parity reduction](PlanarCanonizationAndAndRank/NearLinearParityReduction.md).
+- [Thresholds after long even subdivisions](PlanarCanonizationAndAndRank/LongSubdivisionThreshold.md).
+- [Lean proofs of local planar and AND identities](PlanarCanonizationAndAndRank/FormalComponents.md).
+
+The written proofs and formal components establish planar canonization thresholds, quadratic rank results, and sparse counting reductions. P versus NP remains open.
+<!-- planar-canonization-and-and-rank:end -->
+
+
+<!-- ternary-tables-and-ordinary-rank:start -->
+### Ternary-table canonization, counting, and ordinary AND rank
+
+- [Classification of ternary canonization and ordinary rank results](TernaryTablesAndOrdinaryRank/RESULTS.md).
+- [All 256 tables on planar read-two graphs](TernaryTablesAndOrdinaryRank/TernaryCanonizationClassification.md).
+- [The two additional hard orbits without planarity](TernaryTablesAndOrdinaryRank/NonplanarTernaryOrbits.md).
+- [The two complement-invariant shortlex classes](TernaryTablesAndOrdinaryRank/ShortlexTwoComplementClasses.md).
+- [Exact and approximate counting for the one-row table](TernaryTablesAndOrdinaryRank/PlanarOneRowFiberCounting.md).
+- [Planar fiber counting and sampling via cut coefficients](TernaryTablesAndOrdinaryRank/ComplementInvariantExactCounting.md).
+- [Singleton slices and the effective density rank bound](TernaryTablesAndOrdinaryRank/FibreDivisibilityAndRank.md).
+- [Compatibility rank and quadratic vanishing spaces](TernaryTablesAndOrdinaryRank/HighRankCompatibilityAndRank.md).
+- [Ordinary rank near minimum support](TernaryTablesAndOrdinaryRank/AndFiberDivisibility.md).
+- [Lean proofs of counting and truth table components](TernaryTablesAndOrdinaryRank/FormalComponents.md).
+
+The written proofs and formal components classify ternary canonization and establish exact fiber-counting and ordinary-rank results. P versus NP and the unrestricted ordinary-rank conjecture remain open.
+<!-- ternary-tables-and-ordinary-rank:end -->
+
+
+<!-- one-row-canonization-and-rank-six:start -->
+### One-row canonization and ordinary AND rank
+
+- [One-row algorithms and ordinary AND rank](OneRowCanonizationAndRankSix/RESULTS.md).
+- [Exact algorithms with a reference face cover](OneRowCanonizationAndRankSix/OneRowCofacialAlgorithms.md).
+- [Ordinary rank from compatibility pivots and low-rank slices](OneRowCanonizationAndRankSix/PartialPivotCapacity.md).
+- [Compatibility rank patterns and the full support-four exclusion](OneRowCanonizationAndRankSix/TwoCompatibilityNormalForms.md).
+- [Two normal forms, minimum fibers, and rank bounds](OneRowCanonizationAndRankSix/TwoEquationNormalForms.md).
+- [Rank exclusions for the mixed compatibility form](OneRowCanonizationAndRankSix/MixedTwoEquationRank.md).
+- [Rank exclusions for the disjoint compatibility form](OneRowCanonizationAndRankSix/DisjointTwoEquationRank.md).
+- [Selector rank drops and examples attaining the exact bound](OneRowCanonizationAndRankSix/SharpControlsAndRankDrops.md).
+- [Lean proofs of the one-row signed-cut formulas](OneRowCanonizationAndRankSix/FormalComponents.md).
+
+The written proofs give exact cofacial algorithms and ordinary rank bounds with arbitrary auxiliary coordinates. P versus NP and the unrestricted ordinary-rank conjecture remain open.
+<!-- one-row-canonization-and-rank-six:end -->
+
+
+<!-- four-and-ordinary-rank-and-canonization:start -->
+### Ordinary rank eight for four independent AND gates
+
+- [Ordinary AND rank and one-row NAE canonization](FourAndOrdinaryRankAndCanonization/RESULTS.md).
+- [Complete four-gate ordinary rank proof and image bounds](FourAndOrdinaryRankAndCanonization/FourAndOrdinaryRank.md).
+- [Binary rank-six specialization for alternating pencils](FourAndOrdinaryRankAndCanonization/BinaryRankSixPivot.md).
+- [Streaming and query lower bounds for one-row NAE](FourAndOrdinaryRankAndCanonization/OneRowFirstBitLowerBounds.md).
+- [Lean proofs of finite proof components](FourAndOrdinaryRankAndCanonization/FormalComponents.md).
+
+The computer-assisted proof establishes the sharp ordinary rank bound for four gates with arbitrary auxiliaries. The canonization results give model-specific lower bounds for a fixed planar one-row family. P versus NP and the unrestricted ordinary-rank conjecture for more than four gates remain open.
+<!-- four-and-ordinary-rank-and-canonization:end -->
+
+
+<!-- five-and-rank-and-one-row-oracle-complexity:start -->
+### Rank-eight image bounds and one-row NAE canonization
+
+- [Five-gate ordinary rank and one-row oracle complexity](FiveAndRankAndOneRowOracleComplexity/RESULTS.md).
+- [Rank-eight image bounds and five-gate rank-ten cases](FiveAndRankAndOneRowOracleComplexity/FiveGateRank.md).
+- [Oracle complexity of shortest length and lexicographic bits](FiveAndRankAndOneRowOracleComplexity/OneRowOracleComplexity.md).
+- [Lean proofs of finite and transcript components](FiveAndRankAndOneRowOracleComplexity/FormalComponents.md).
+
+The proofs give a universal rank-eight image bound, reduce the remaining five-gate case, and classify two optimization tasks for one fixed planar one-row family. The unrestricted five-gate rank bound and P versus NP remain open.
+<!-- five-and-rank-and-one-row-oracle-complexity:end -->
+
+
+<!-- rank-eight-slices-and-approximate-canonization:start -->
+### Further rank-eight exclusions and approximate one-row NAE canonization
+
+- [Five-gate ordinary rank and approximate one-row canonization](RankEightSlicesAndApproximateCanonization/RESULTS.md).
+- [Rank-eight exclusions in effective dimensions twelve and thirteen](RankEightSlicesAndApproximateCanonization/RemainingFiveGateRank.md).
+- [Image bounds for high-mass exterior-pencil fibers](RankEightSlicesAndApproximateCanonization/ExteriorPencilSlices.md).
+- [Coarse estimates and overlapping representatives for one-row NAE](RankEightSlicesAndApproximateCanonization/OneRowApproximateCanonization.md).
+- [Lean proofs of local components](RankEightSlicesAndApproximateCanonization/FormalComponents.md).
+
+The proofs give new rank-eight exclusions in dimensions twelve and thirteen and classify coarse length estimates and overlapping representative distributions for one-row NAE. The unrestricted five-gate rank bound and P versus NP remain open.
+<!-- rank-eight-slices-and-approximate-canonization:end -->
+
+
+<!-- twelve-dimensional-rank-and-compressed-canonization:start -->
+### Dimension-twelve rank and compressed one-row NAE
+
+- [Dimension-twelve rank and grammar-compressed one-row NAE](TwelveDimensionalRankAndCompressedCanonization/RESULTS.md).
+- [Rank-eight exclusions in effective dimension twelve](TwelveDimensionalRankAndCompressedCanonization/TwelveDimensionalRank.md).
+- [Image and exact-rank theorems for arbitrarily many AND gates](TwelveDimensionalRankAndCompressedCanonization/GeneralOrdinaryImageCapacity.md).
+- [Canonization and estimates for grammar-compressed one-row NAE](TwelveDimensionalRankAndCompressedCanonization/CompressedOneRowCanonization.md).
+- [Lean proofs of grammar clock components](TwelveDimensionalRankAndCompressedCanonization/FormalComponents.md).
+
+The proofs exclude codimension-one contraction for positive rank-two pivots and give further rank bounds. One fixed planar read-two family classifies grammar-compressed canonization by P versus NP. The unrestricted five-gate rank bound and P versus NP remain open.
+<!-- twelve-dimensional-rank-and-compressed-canonization:end -->
+
+
+<!-- point-glued-cube-rank:start -->
+- [A substitution criterion for point-glued cubes](PointGluedCubeRank/Proof.md). An informal proof of a sufficient condition for rank 13 over any field.
+<!-- point-glued-cube-rank:end -->
+
+
+<!-- eight-bridge-replay-lean:start -->
+### [Lean replay for three-face bridges](EightBridgeReplayLean)
+
+The nine-coordinate witness satisfies paired distance-three exchange and has the bridge property in both fibers on every proper face. Its full cube fails the bridge property. The geometry reduces the eight-coordinate exclusion to an independent opposite phase and the normalized opposite edges (49, 113) and (112, 113).
+
+The mixed-phase replay refutes the 7,796 retained routes under its normalized geometric hypotheses. The odd-support replay refutes the 932 retained contexts under proper-face bridging and shortest-path hypotheses. Lean checks both corpora with kernel reduction. The orbit with opposite edge (113, 241) and entry directions (16, 32) has a kernel-checked exhaustive prefix search. The comprehensive dimension-eight exclusion requires the remaining coverage reductions.
+<!-- eight-bridge-replay-lean:end -->
+
+
+<!-- hexagon-crossover-theorems-dec-2026:start -->
+### Matrix multiplication, optimal orientations, matrix positivity, and Frobenius lifts
+
+- [Exact cost of matrix multiplication with inner dimension two](HexagonCrossoverTheoremsDec2026/InnerTwoMatrixProducts.md). The cost is \(mn+m+n-1\) for formal scalar straight-line programs over every field, including counted nonscalar divisions.
+- [Optimal orientations and tournament completions](HexagonCrossoverTheoremsDec2026/OptimalTournamentCompletions.md). A perfect-matching representation gives approximate counting and almost-uniform sampling. Exact counting becomes \(\#\mathrm{P}\)-complete at missing degree three.
+- [Sharp Matrix-Putinar degree at transverse corners](HexagonCrossoverTheoremsDec2026/SharpMatrixCornerRates.md). The first omitted tensor product determines the margin exponent under the stated hypotheses. A two-ball lens gives a coupled affine example.
+- [Prescribed spectra of rational Frobenius lifts](HexagonCrossoverTheoremsDec2026/FrobeniusLiftSpectra.md). Weil restrictions of Severi–Brauer varieties realize central subgroup characters as lift conditions for all powers, with fixed rational Chow motive and isomorphic good finite-ring models.
+<!-- hexagon-crossover-theorems-dec-2026:end -->
+
+
+<!-- december-overall-lean:start -->
+- [Lean proofs of the first possible marked return](DecemberOverallLean/ObservationHorizon.lean), used in the exact quantum observation horizon.
+<!-- december-overall-lean:end -->
+
+
+<!-- december-overall-proofs:start -->
+- [Quantum observation horizons](DecemberOverallProofs/QuantumObservationHorizon.md) with the exact mixed-emission bound and optimal fixed-instrument reconstruction.
+- [Waring realization fibers](DecemberOverallProofs/WaringFibers.md) for the homogenized A_n singularity, with exact component counts and a forced-pure-power criterion.
+- [Convex shattering and directed girth](DecemberOverallProofs/ConvexShatteringAndDirectedGirth.md), including the binary cutoff from dimension 16 and nearly linear dichromatic number at growing directed girth.
+- [Depth-two support circuits](DecemberOverallProofs/SupportCircuitLowerBounds.md), with an unconditional linear-versus-superlinear dichotomy for square seeds over fixed finite fields, including disjointness.
+<!-- december-overall-proofs:end -->
+
+
+<!-- hexagon-crossover-theorems-ii:start -->
+### Graph canonization, mutually unbiased measurements, and permanent and graph-tensor formulas
+
+- [Ordinary and prescribed graph canonization](./HexagonCrossoverTheoremsII/MarkedIncidenceCanonization.md). A square-free graph class has deterministic logspace canonization and NP-complete prescribed prefix feasibility.
+- [Synchronized powers of dimension-six MUB triples](./HexagonCrossoverTheoremsII/IsolatedMUBTensorPowers.md). The isolated triple has exact generalized compatibility at every power, a strict white-noise gap, and sharp pure-state collision minima.
+- [Fourth-moment transitions for random permanents](./HexagonCrossoverTheoremsII/DeterminantTiltPermanent.md). The exact finite formulas give sharp asymptotics for determinant-weighted unit columns and Haar blocks across all mode scales.
+- [Exact graph-tensor exponents for balanced deleted branches](./HexagonCrossoverTheoremsII/OddPathAndCycleGraphTensors.md). The formulas include every odd path complement and a weighted interpolation. A separate Ptolemy bound improves the metric endpoint for odd-cycle complements.
+<!-- hexagon-crossover-theorems-ii:end -->
+
+
+<!-- hexagon-crossover-lemmas:start -->
+Lean components for matrix products and corners, Frobenius profiles, convex orientation costs, graph labels, unbiased bases, permanent moments, Gaussian cumulants, fair allocation, zeta zeros, and sliced polars.
+
+[BrauerProfile](HexagonCrossoverLemmas/BrauerProfile.lean) · [CheapCopyIncrement](HexagonCrossoverLemmas/CheapCopyIncrement.lean) · [CoefficientVariation](HexagonCrossoverLemmas/CoefficientVariation.lean) · [FourthMomentIdentities](HexagonCrossoverLemmas/FourthMomentIdentities.lean) · [InnerTwoUpperBound](HexagonCrossoverLemmas/InnerTwoUpperBound.lean) · [IsolatedMUBPhases](HexagonCrossoverLemmas/IsolatedMUBPhases.lean) · [MatrixCornerIdentities](HexagonCrossoverLemmas/MatrixCornerIdentities.lean) · [MomentKernelBound](HexagonCrossoverLemmas/MomentKernelBound.lean) · [SlicedPolarScalarChecks](HexagonCrossoverLemmas/SlicedPolarScalarChecks.lean) · [SortedColumnBlock](HexagonCrossoverLemmas/SortedColumnBlock.lean) · [TournamentEndpointExchange](HexagonCrossoverLemmas/TournamentEndpointExchange.lean).
+<!-- hexagon-crossover-lemmas:end -->
+
+
+<!-- rational-chains-and-dynamics:start -->
+Written proofs on [Kummer towers in stable-map evaluation fibres](RationalChainsAndDynamics/Kummer.md), [exact recurrence on convex Hamiltonian levels](RationalChainsAndDynamics/Hamiltonian.md), and [arithmetic in positive characteristic with a named rational-chain class](RationalChainsAndDynamics/PositiveCharacteristic.md).
+<!-- rational-chains-and-dynamics:end -->
+
+
+<!-- portfolio-projects-december:start -->
+The [ranked guide to thirty MathProof project proofs](PortfolioReviewDecember/ProjectRanking.md) identifies the contribution of each proof, its mathematical predecessors, and subsequent results beyond the three Hexagon deposits.
+<!-- portfolio-projects-december:end -->
+
+
+<!-- eight-bridge-geometry-lean:start -->
+### [Three-face bridges on the cube](EightBridgeGeometryLean/EightBridgeGeometry.lean)
+
+Lean proves the nine-coordinate face-minimal witness, including both fibers on every proper face. The dimension-eight lemmas give the parity-adjusted path model, boundary isolation, the length lower bound of 14 for a failed pair, and the radial distances from the core. Lean also proves that the least obstruction dimension above seven is nine exactly when dimension eight is excluded. The file establishes the witness and these reductions.
+<!-- eight-bridge-geometry-lean:end -->
+
+
+<!-- artinian-relation-profiles:start -->
+- [Relation degrees that force vanishing of negative derivations](ArtinianRelationProfiles/RelationProfiles.md). An exact degree test gives universal vanishing or a monomial realization for profiles of minimum degree at least the variable weight bound. It classifies the profiles near the sharp threshold and applies to rational fibrations and filtered local algebras.
+<!-- artinian-relation-profiles:end -->
+
+
+<!-- canonization-fusion:start -->
+[Compressed canonization, representative agreement and structured reconstruction](CanonizationFusion/README.md) develops grammar-compressed monoids, approximate inversion of reversible channels, moment thresholds for randomized agreement, and the degree threshold for symmetric rank-two completion.
+<!-- canonization-fusion:end -->
+
+
+<!-- manin-lens-canonization:start -->
+[Canonical witnesses across Manin/Lens](ManinLensCanonization/README.md) develops minimum-degree stable maps, arithmetic output recovery from bilinear systems, finite and infinite witness selection, and a reversible channel that realizes both finite canonization and analytic-complete inversion.
+<!-- manin-lens-canonization:end -->
+
+
+<!-- fusion-collisions-and-curvature:start -->
+### Curvature probes, collision thresholds, fusion and meridian budgets
+
+- [Critical heat entropy and scalar curvature](./FusionCollisionsAndCurvature/Yamabe.md). A centered heat profile recovers scalar curvature pointwise. On closed surfaces the critical concavity criterion is equivalent to nonnegative Gaussian curvature.
+- [Sharp collision arity](./FusionCollisionsAndCurvature/Knotting.md). Countermodels attain the worst-case color threshold and determine the minimum squared-trace degree of an isolated correction.
+- [Equal-energy fermionic fusion](./FusionCollisionsAndCurvature/Tensor.md). Endomorphisms need control energy at most four times the common signal energy. A second result optimizes endpoint interpolation for collinear determinant rows and permanent rows.
+- [Graph surgery meridian budgets](./FusionCollisionsAndCurvature/MeridianBudgets.md). Positive meridian insertions recover a Tutte specialization, distinguish equal-determinant presentations and recover the nonbridge blocks in a specified family.
+<!-- fusion-collisions-and-curvature:end -->
+
+
+<!-- manin-lens-selection:start -->
+[Exact optima and selection on Manin/Lens fibres](ManinLensSelection/README.md) gives vertical stable-map optimizers, geometric certificate counting, exact scalar pairing heights, finite witness selection degrees, and a canonical concave prior.
+<!-- manin-lens-selection:end -->
+
+
+<!-- product-tensors-and-monopole-counts:start -->
+### Product tensor ranks, connected sums and finite counting
+
+- [Polynomial product tensors](./ProductTensorsAndMonopoleCounts/Sunflower.md). One Hankel rank computes three tensor ranks. One extension-field bias recovers the quotient algebra type, and the first rank drop identifies the common variance of a univariate Gaussian mixture from exact moments.
+- [Monopole degree bounds](./ProductTensorsAndMonopoleCounts/Monopole.md). A total degree bound of three times the charge parameter gives a common density-one set of powers for infinitely many spins of lens spaces.
+- [Laplacian Bell scores](./ProductTensorsAndMonopoleCounts/Algorithms.md). Edge connectivity determines a sharp band of agreement. Sparse graphs admit exact score histograms and an independent counting application evaluates row-sparse permanents.
+- [Entropic transport](./ProductTensorsAndMonopoleCounts/LogTransport.md). Rational log weights admit polynomial-bit approximation of the optimal coupling with exact output marginals.
+- [Optimal predictors on digit windows](./ProductTensorsAndMonopoleCounts/DigitWindows.md). Mixed differences determine the exact cost of a predictor on joint count promises over any field.
+
+These five articles give written proofs.
+<!-- product-tensors-and-monopole-counts:end -->
+
+
+<!-- manin-lens-synthesis:start -->
+[Manin/Lens synthesis](ManinSynthesis/README.md) joins programmed stable-map costs with locally isomorphic Frobenius evaluators and develops genus-two intersection witnesses, exact relative extension classes, stationary Hopf-flow witness laws, and entropy-budget selection.
+<!-- manin-lens-synthesis:end -->
+
+
+<!-- manin-github-synthesis:start -->
+[Manin/Lens GitHub synthesis](ManinGitHubSynthesis/README.md) gives exact split Pfaffian evaluator schemes, complete chain cost and firing spectra, Sinkhorn conductance, torsion trace laws, real certificate bounds, and sharp stationary posterior recovery.
+<!-- manin-github-synthesis:end -->
+
+
+<!-- universal-convex-fibres:start -->
+### Universal convex fibres of a reversible Markov chain
+
+[A written proof](./UniversalConvexFibres/ConvexFibres.md) constructs one strictly positive reversible countable Markov kernel for each prescribed contraction bound. Its exact observation fibres realize all negatively presented closed convex subsets of the Hilbert cube with uniform bi-Lipschitz control. The same fibres persist at each positive finite time. Finding one prior on the encoded nonempty compact family is equivalent to closed choice on Cantor space.
+<!-- universal-convex-fibres:end -->
+
+
+<!-- binary-kummer-division:start -->
+### Binary Kummer division through stable maps
+
+[A written proof](./BinaryKummerDivision/BinaryKummer.md) constructs one smooth canonically polarized target whose reduced minimum-degree evaluation families realize every multiplication cover of a fixed elliptic curve. For each m ≥ 2 the exact minimum degree is ⌊log₂ m⌋ + 3, with least residue degree m² at the chosen rational point in every geometrically nonempty degree. An exponential bound on finite minimum fibres proves optimal logarithmic growth on fixed projective targets.
+<!-- binary-kummer-division:end -->
+
+
+<!-- entropic-transport-spectrum:start -->
+### Exact low-temperature entropic transport spectra
+
+[A written proof](./EntropicTransportSpectrum/EntropicSpectrum.md) computes every normalized singular-gap exponent for complete finite rational transport with strictly positive rational marginals in polynomial bit time. A minimum spanning tree of the balanced entry rates gives the exponents with multiplicity. A quotient Laplacian gives the leading coefficients of repeated positive-rate bands.
+<!-- entropic-transport-spectrum:end -->
+
+
+<!-- manin-universal-ray-bundle:start -->
+[Universal rational-curve path spaces](ManinUniversalRayBundle/README.md) realizes every compact zero-dimensional open family by paths of degree-two stable maps from one rational root. A companion fixed sphere-extension pair retains full computably enumerable complexity although deleting any four-simplex always allows extension.
+<!-- manin-universal-ray-bundle:end -->
+
+
+<!-- manin-lens-post-paper-companions:start -->
+### Manin and Lens companion theorems
+
+- [CheckpointSecondPolicy](ManinLensPostPaperCompanions/CheckpointSecondPolicy.lean) proves exact checkpoint-policy fibres and default-witness selection.
+- [DerivativeAudit](ManinLensPostPaperCompanions/DerivativeAudit.lean) proves finite-cylinder tests for derivatives of compact Cantor sets.
+- [Frames](ManinLensPostPaperCompanions/Frames.lean) proves normalization and coordinate transport for integral dual-number frames.
+- [ManinSkewFourier](ManinLensPostPaperCompanions/ManinSkewFourier.lean) proves the Fourier pullback and label orbits of the Manin shear.
+<!-- manin-lens-post-paper-companions:end -->
