@@ -4541,3 +4541,11 @@ The eight results have written proofs. Three auxiliary integer identities were c
 <!-- transporter-counting-fallout:start -->
 - [Determinant transporter counting and its complexity boundaries](TransporterCountingFallout/README.md). Deterministic equivalence with integer factoring over general finite commutative rings, marked-vertex counting hardness, derived isomorphism counts and exact congruence lifts.
 <!-- transporter-counting-fallout:end -->
+
+
+<!-- december-arxiv-round-three:start -->
+- [Rational integers as unit sums](DecemberArxivRoundThree/RationalIntegersAsUnitSums.md) gives a finite weighted-trace decomposition for every number field and leading asymptotics for cyclic fields of prime degree.
+- [Exact-label delta-matroid intersection](DecemberArxivRoundThree/ExactLabelDeltaMatroidIntersection.md) gives deterministic subexponential bit time, including witness recovery over fixed-characteristic finite fields and over number fields, with the stated arithmetic circuit lower bound as input.
+- [Planar stiffness recovery](DecemberArxivRoundThree/PlanarStiffnessRecovery.md) classifies all positive-definite fibers of a complete quasi-pressure sheet and gives sharp pointwise inverse stability for the Hausdorff distance.
+- [Robust traceability codes](DecemberArxivRoundThree/RobustTraceabilityCodes.md) gives the exact large-alphabet exponent with substitutions, erasures, and a prescribed margin, with exact sizes in the stated short-length regimes.
+<!-- december-arxiv-round-three:end -->
