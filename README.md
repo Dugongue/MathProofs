@@ -5285,3 +5285,8 @@ The formalized reduction shows that a polynomial-time canonizer for the padded-a
 <!-- satisfiability-at-the-border:start -->
 - **Satisfiability at the border.** Every rank encoding of SAT can be padded, keeping its rank gap, so that border rank, asymptotic rank, subrank, slice rank and geometric rank depend only on the format. Deciding whether an n x n x N tensor has subrank n is NP-hard over every field, even when its border subrank is promised to be n. NP-hardness of border rank is not settled. Informal written proofs, self-checked, for review. [Proofs and scope](SatisfiabilityAtTheBorder/README.md)
 <!-- satisfiability-at-the-border:end -->
+
+
+<!-- bit-bounded-pairings:start -->
+- **One-value pairings with a bit budget.** Prescribe one integral dot product per edge of a bipartite graph, with vectors in Z^r whose entries have at most K bits, K written in binary. For r = 2 this is NP-complete. For every r >= 3 it is NEXP-complete, hence unconditionally not in NP and without polynomial-size ACC^0 circuits. Modulo the product of all primes below 2^n, where numbers have similar length, it is only Pi_2^p-complete. Key step: an integer equation that sums data over exponentially many primes. Informal written proofs, self-checked, for review. [Proofs and scope](BitBoundedPairings/README.md)
+<!-- bit-bounded-pairings:end -->
