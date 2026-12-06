@@ -4788,3 +4788,8 @@ Lean verifies the [tree path energy and cut jump inequalities](./EntropicTranspo
 <!-- manin-marked-rays:start -->
 [Intrinsic Manin rays and marked evaluation fibres](ManinMarkedRays/README.md) gives the exact base-field criterion, the marked minimum-degree fibre scheme, and multiple-deletion formulas. It corrects the full finite-stage audit bound in ManinAllFieldsAudit and proves sharp extraction through the first limit stage and its finite successors.
 <!-- manin-marked-rays:end -->
+
+
+<!-- dual-number-cube-decoupling:start -->
+**Dual-number cube: decoupling theorems.** For the cube n_x n_y b_z + n_x n_z b_y + n_y n_z b_x, the ε-part of every vertex is either a bounded multiple of its scalar part or freely shiftable, so slope registers interact with scalar parts only through finitely many lattice cosets and can be removed; two earlier sufficiency criteria for undecidability are thereby vacuous. Visibility through a frame is equivalent in its strong form to coprime multiplication and to addition of register values, and none of these is definable from unit-fraction equations, affine links, Selling relations, squares and isolated frames (decoupling at infinity). Minimal dependent sets of at most four hyperedges are classified. Decidability remains open. Informal written proofs, self-checked, for review. [Proofs and scope](DualNumberCubeDecoupling/README.md)
+<!-- dual-number-cube-decoupling:end -->
