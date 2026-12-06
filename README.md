@@ -5300,3 +5300,8 @@ The formalized reduction shows that a polynomial-time canonizer for the padded-a
 <!-- diophantine-witness-exponents:start -->
 - **How long must Diophantine witnesses be?** For a Diophantine set S let e(S) be the least exponent such that some definition has witnesses of about n^e(S) bits. Then e(S) is 0 or at least 1, and, given Yu's proof of NP = D, the finite values are dense in [1, infinity). For one fixed pairing graph with the labels as input, solvability modulo p^k (p fixed, k in binary) is in P, and modulo all primes below B it is in P^FACTORING under GRH and can be factoring-hard. Informal written proofs, self-checked, for review. [Proofs and scope](DiophantineWitnessExponents/README.md)
 <!-- diophantine-witness-exponents:end -->
+
+
+<!-- sun-xie-bilinear-crossovers:start -->
+- [Five Diophantine witnesses in bilinear systems and marked extension](SunXieBilinearCrossovers/PROOF.md). Written reductions from Sun and Xie's preprint give a fixed six-left-variable bilinear map, seven left variables for one varying right-hand entry, and c.e.-complete integral solvability with solutions after every prime inversion. Includes five-slot determinant and fixed marked-extension consequences.
+<!-- sun-xie-bilinear-crossovers:end -->
