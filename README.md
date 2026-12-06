@@ -5333,7 +5333,7 @@ The formalized reduction shows that a polynomial-time canonizer for the padded-a
 
 
 <!-- short-proof-np-equals-d:start -->
-- **A short proof of NP = D.** One fixed polynomial tests bitwise inclusion a ⊆ b of n-bit integers with integer witnesses of about n^8 bits, and has no zero of any size when inclusion fails. Hence NP = D (first proved by Yu, whose estimate has an exponent above 10^599000): nondeterministic one-tape time t costs about t^16 bits. The proof needs only Pell equations, Padé approximations to the logarithm and the Chinese remainder theorem; it also gives short Diophantine definitions of binomial coefficients and factorials. Informal written proofs, self-checked, for review. [Proofs and scope](ShortProofNPEqualsD/README.md)
+- **A short proof of NP = D.** One fixed polynomial tests bitwise inclusion a ⊆ b of n-bit integers with integer witnesses of about n^8 bits, and has no zero of any size when inclusion fails. Hence NP = D (first proved by Yu, whose estimate has an exponent above 10^599000): nondeterministic one-tape time t costs about t^16 bits. The proof needs only Pell equations, Padé approximations to the logarithm and the Chinese remainder theorem; it also gives short Diophantine definitions of binomial coefficients and factorials. NP ⊆ D is proved in Lean 4 with no sorry; the exponents and the rest are informal, self-checked and for review. [Proofs and scope](ShortProofNPEqualsD/README.md)
 <!-- short-proof-np-equals-d:end -->
 
 

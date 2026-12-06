@@ -1,0 +1,12 @@
+name = "short_np_d"
+version = "0.1.0"
+defaultTargets = ["ShortNPD"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.33.0"
+
+[[lean_lib]]
+name = "ShortNPD"
+leanOptions = { maxHeartbeats = 400000 }
