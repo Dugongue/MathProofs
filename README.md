@@ -4448,3 +4448,8 @@ The eight results have written proofs. Three auxiliary integer identities were c
 <!-- elliptic-marker-ranks:start -->
 - [Ranks of quadratic twists of the elliptic marker](EllipticMarkerRanks/Twists.md), including rank three over the rationals and rank 24 over an explicit multiquadratic field. [Rank from marked rational chains](EllipticMarkerRanks/Manin.md), [a Fourier sign criterion](EllipticMarkerRanks/Geometry.md), [Fermat cubic rank certificates](EllipticMarkerRanks/Selmer.md), and [verification code](EllipticMarkerRanks/Verification.md).
 <!-- elliptic-marker-ranks:end -->
+
+
+<!-- rank-four-cyclotomic-towers:start -->
+- [A first-layer test for rank stability in cyclotomic towers](RankFourCyclotomicTowers/Tower.md), applied to a rank-four elliptic curve over the rationals at five ordinary primes. [Complex zero counts](RankFourCyclotomicTowers/Complex4.md), [Fourier interpolation](RankFourCyclotomicTowers/Fourier4.md), [Selmer groups](RankFourCyclotomicTowers/Arithmetic4.md), [marked rational chains](RankFourCyclotomicTowers/Lens4.md), and [reproducible certificates](RankFourCyclotomicTowers/Verification.md). The order of the complex central zero remains two or four.
+<!-- rank-four-cyclotomic-towers:end -->
