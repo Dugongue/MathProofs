@@ -4707,3 +4707,8 @@ Lean proofs establish [the nonzero denominator criterion](./DualNumberBinaryFeas
 
 [A written proof](./DualNumberBinaryFeasibility/DualCube.md) reduces rational polynomial feasibility to integral dual-number triples on tripartite hypergraphs of maximum degree 15 using only labels 0 and 1 and no prescribed vertex values. Together with the Bhargava–Burungale Diophantine definition of the integers in the rationals and DPRM, this gives computably enumerable completeness.
 <!-- dual-number-binary-feasibility:end -->
+
+
+<!-- dual-number-cube-hidden-layer:start -->
+**The dual-number cube: hidden determinant layer and an elliptic-curve barrier.** A decision procedure for one prescribed value per hyperedge of the dual-number 2×2×2 form would compute Mordell–Weil ranks of all elliptic curves over Q with full rational 2-torsion, and so decide the congruent number problem. Also: a rigid determinant layer giving thick split-form relations, the full ring product on free vertices, a two-way normal form, and an exact visibility criterion for undecidability. Decidability remains open. Informal written proofs, self-checked, for review. [Proofs and scope](DualNumberCubeHiddenLayer/README.md)
+<!-- dual-number-cube-hidden-layer:end -->
