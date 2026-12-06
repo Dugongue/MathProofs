@@ -5263,3 +5263,10 @@ The formalized reduction shows that a polynomial-time canonizer for the padded-a
 <!-- canonization-follow-ups:start -->
 - **Canonization follow-ups.** Informal proofs of [resource bounds for complete invariants and canonical forms](CanonizationFollowUps/ResourceBounds.md), a [collapse from three-member promise equivalence classes](CanonizationFollowUps/PromiseEquivalence.md), and a [shortlex dichotomy for abelian graph-incidence groups](CanonizationFollowUps/GraphIncidence.md).
 <!-- canonization-follow-ups:end -->
+
+
+<!-- rational-bilinear-geometry:start -->
+- [Four factored bilinear equations and a Tate cubic](RationalBilinearGeometry/TateFourRows.lean). The proofs identify the exceptional four-weight rational feasibility system with points outside the marked locus on an explicit cubic, compute its discriminant, and give rational witnesses. [Weight pairing](RationalBilinearGeometry/ReciprocalPairing.lean), [finite marking](RationalBilinearGeometry/MarkedGroup.lean), and [opposite vertices](RationalBilinearGeometry/QuadrilateralPairs.lean).
+- [Arithmetic traces as products of linear forms](RationalBilinearGeometry/CircuitBilinear.lean) and [polynomial zeros as singular four-diagonal pencils](RationalBilinearGeometry/SparseBandPencil.lean). The constructions preserve rational feasibility.
+- [Pairwise bilinear equations](RationalBilinearGeometry/BilinearGeometry.lean) and [two-slice tensor completion](RationalBilinearGeometry/TensorSlice.lean). The proofs give transfer and cycle criteria, an exact minimum-rank dichotomy on two permutation supports, and a partial tensor with different minimum ranks over the rationals and the reals.
+<!-- rational-bilinear-geometry:end -->
