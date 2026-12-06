@@ -4574,3 +4574,8 @@ The eight results have written proofs. Three auxiliary integer identities were c
 <!-- crossover-sharpenings:start -->
 - [Sharpenings of five crossover theorems](CrossoverSharpenings/README.md). A fixed simply connected complex with (b_c,b_2c)=(6,4) decides sums of three cubes, which is optimal for the compiler used. Read-two canonical forms in time O(N^{d-1}) give P=NP, with a relativization barrier. Degrees of unique priors are cofinal in the hyperarithmetic degrees. "Exactly m integral rank-3 completions" is co-c.e.-complete on a fixed pattern. An exact identity transfers Boolean SoS degree to box Putinar certificates for max-cut, and adjacency forms with two adjacent neutral vertices need degree at least c eps^{-1/4}. Written proofs, self-checked, not independently audited.
 <!-- crossover-sharpenings:end -->
+
+
+<!-- halperin-incompatibility-contact-stars:start -->
+- [Crossovers of the Halperin, incompatibility and contact-star theorems](HalperinIncompatibilityContactStars/README.md). For a TNCZ fibration with a positively elliptic fibre in the optimal Halperin range, the first-relation degree satisfies rho(E) >= min(rho(B), rho(F)), which gives decidable map extension below that degree. Deciding exact optimal incompatibility of three four-outcome POVMs is in P and C=L-hard. Families with every triple optimal do not exist below dimension 8, and in dimension 8 they hold between 4 and 21 members. On two-contact-star configurations every nonnegative function is one square, of degree exactly rho = r+s-2n+1. Written proofs, self-checked, not independently audited.
+<!-- halperin-incompatibility-contact-stars:end -->
