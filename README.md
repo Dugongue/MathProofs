@@ -5290,3 +5290,8 @@ The formalized reduction shows that a polynomial-time canonizer for the padded-a
 <!-- bit-bounded-pairings:start -->
 - **One-value pairings with a bit budget.** Prescribe one integral dot product per edge of a bipartite graph, with vectors in Z^r whose entries have at most K bits, K written in binary. For r = 2 this is NP-complete. For every r >= 3 it is NEXP-complete, hence unconditionally not in NP and without polynomial-size ACC^0 circuits. Modulo the product of all primes below 2^n, where numbers have similar length, it is only Pi_2^p-complete. Key step: an integer equation that sums data over exponentially many primes. Informal written proofs, self-checked, for review. [Proofs and scope](BitBoundedPairings/README.md)
 <!-- bit-bounded-pairings:end -->
+
+
+<!-- symmetry-and-satisfiability:start -->
+- **What symmetry and multiplicities can see of satisfiability.** A VNP-complete polynomial E that counts satisfying assignments is polystable and characterised by its symmetries. Its linear symmetries refute a formula exactly when the polynomial-time BLP+AIP relaxation does (characteristic 0). Over F_q the symmetries characterise E iff q - 1 does not divide its degree. For sums of M + 1 powers of linear forms, and for tensors of border rank n + 1, no multiplicity obstruction exists in an explicit cone around rectangular weights, whatever the target. Informal written proofs, self-checked, for review. [Proofs and scope](SymmetryAndSatisfiability/README.md)
+<!-- symmetry-and-satisfiability:end -->
