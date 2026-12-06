@@ -1,0 +1,21 @@
+# Alternating forms from negative derivations of a level algebra
+
+Let \(k\) have characteristic zero or characteristic greater than three. Let \(\beta:V\times V\to Z\) be alternating, with values spanning \(Z\), and suppose that its common radical is zero. Assume \(V\ne0\). A pseudo-isometry from \(\beta\) to \(\gamma:V'\times V'\to Z'\) is a pair of invertible maps \((S,H)\) with \(H\beta(v,w)=\gamma(Sv,Sw)\). An ordinary three-tensor isomorphism permits independent input changes \(S,T\), so \(H\beta(v,w)=\gamma(Sv,Tw)\). These are standard group actions in tensor isomorphism. [Grochow and Qiao](https://doi.org/10.1137/21M1441110)
+
+**Construction.** Fix \(a>b>0\) and put copies \(X,Y\) of \(V\) in degrees \(a,b\). Give \(Z\) degree \(a+b\) and put \(C_\beta=k\oplus X\oplus Y\oplus Z\). Its only positive products are \(x(v)y(w)=\beta(v,w)\) and their commutative reversals. Associativity holds since every triple positive product vanishes. The radical and spanning assumptions give socle \(Z\) and indecomposables \(X\oplus Y\), so the algebra is level. This construction and its isomorphism equations are explicit in the structure constants.
+
+**Theorem.** Identify the two copies with \(V\), and let
+\[
+ J_\beta=\{L\in\operatorname{End}(V):\beta(Lv,w)=\beta(v,Lw)\ \text{for all }v,w\}.
+\]
+The entire negative derivation algebra of \(C_\beta\) is \(J_\beta\), with zero bracket, in weight \(b-a\). The derivation \(D_L\) sends \(x(v)\) to \(y(Lv)\) and kills \(Y,Z\). Graded algebra isomorphisms carrying \(D_{\rm id}\) to \(D_{\rm id}\) are exactly pseudo-isometries. Unrestricted graded algebra isomorphisms are exactly the ordinary tensor isomorphisms.
+
+**Proof.** Each positive element is nilpotent with index at most three, so in the stated characteristics its derivative cannot be a nonzero scalar, by differentiation of its least vanishing power. A negative homogeneous derivation must kill \(Y\); its only possible nonzero values on \(X\) lie in \(Y\); it then kills \(Z=XY\). The equation on \(x(v)x(w)=0\) reads \(\beta(v,Lw)+\beta(w,Lv)=0\). This is precisely the displayed self-adjointness condition, and all remaining products satisfy Leibniz. Two such maps have zero composite. A graded algebra isomorphism is a triple \(S,T,H\) on \(X,Y,Z\) subject only to the equation for the product \(XY\). Intertwining \(D_{\rm id}\) says exactly \(S=T\).
+
+**Removing the marking.** If \(J_\beta=k\,{\rm id}\) and \(J_\gamma=k\,{\rm id}\), ordinary three-tensor isomorphism and pseudo-isometry are equivalent on this pair. In fact every ordinary transporter uniquely has the form
+\[
+       (S,cS,cH_0),\qquad c\in k^\times,\quad (S,H_0)\ \text{a pseudo-isometry}.
+\]
+Conjugating the distinguished derivation takes the identity to the map \(TS^{-1}\) on the target and must preserve the negative space. Hence \(TS^{-1}=c\,{\rm id}\) with \(c\ne0\). Substitution gives the formula and its converse. Over \(\mathbb F_Q\) the ordinary tensor transporter count is exactly \(Q-1\) times the pseudo-isometry count. The scalar-line condition is testable by linear equations in the matrix entries of \(L\). It holds in all dimensions at least two for \(\beta(v,w)=v\wedge w\): putting \(w=v\) forces \(v\wedge Lv=0\), and a linear map preserving each line is scalar.
+
+Over an algebraically closed field of the stated characteristic the equivalence of the two existence questions holds even without the scalar-line condition. Given an ordinary transporter let \(L=TS^{-1}\in J_\gamma^\times\). Choose a polynomial \(P\) such that \(M=P(L)\) satisfies \(M^2=L\). For each nonzero eigenvalue \(\lambda\), choose a square root of \(\lambda\), then successively correct polynomial coefficients to solve \(P(z)^2=z\) modulo \((z-\lambda)^j\) up to its multiplicity in the minimal polynomial. At each step twice the chosen square root is invertible. The Chinese remainder theorem combines the solutions. All powers of the self-adjoint \(L\) are self-adjoint, hence so is \(M\). Then \(\gamma(MSv,MSw)=\gamma(Sv,LSw)=H\beta(v,w)\), giving the pseudo-isometry \((MS,H)\). This proof uses the actual invertible direction in the negative derivation space. It supplies no general algorithm for counting arbitrary three-tensor transporters.

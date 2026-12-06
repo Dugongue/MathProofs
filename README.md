@@ -4599,3 +4599,8 @@ The eight results have written proofs. Three auxiliary integer identities were c
 <!-- canonization-extensions:start -->
 [From complete invariants to canonical forms](CanonizationExtensions/Main.md) proves the unrestricted collapse, bounded-ambiguity and total-search variants, hardness with grammar-compressed output, and a sharp randomized agreement threshold. The [two-generator companion](CanonizationExtensions/TwoGeneratorMonoids.md) proves the nilpotent realization and exponential finite-quotient bounds.
 <!-- canonization-extensions:end -->
+
+
+<!-- weighted-artinian-extensions:start -->
+- [Weighted Artinian rigidity and its extensions](WeightedArtinianExtensions/Results.md). An improved negative-derivation bound for level algebras, exact plane classifications, and applications to rational fibrations, tensor isomorphisms and automorphism counts over finite local rings.
+<!-- weighted-artinian-extensions:end -->
