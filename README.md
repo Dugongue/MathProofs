@@ -4604,3 +4604,8 @@ The eight results have written proofs. Three auxiliary integer identities were c
 <!-- weighted-artinian-extensions:start -->
 - [Weighted Artinian rigidity and its extensions](WeightedArtinianExtensions/Results.md). An improved negative-derivation bound for level algebras, exact plane classifications, and applications to rational fibrations, tensor isomorphisms and automorphism counts over finite local rings.
 <!-- weighted-artinian-extensions:end -->
+
+
+<!-- one-value-pairing-extensions:start -->
+**Extensions of the one-value pairing trichotomy.** For multilinear forms of arity three or more the polynomial phase disappears and the split cube is already computably enumerable complete. Polynomial rings over finite fields keep the full trichotomy by a retraction of Nagao's amalgam, finite rings and residue labels lose the undecidable phase, and class groups turn rank one into a divisor-class problem. Sphere-graph extension problems, curves on surfaces and intersection forms inherit the rank thresholds. Informal written proofs, self-checked, for review. [Proofs and scope](OneValuePairingExtensions/README.md)
+<!-- one-value-pairing-extensions:end -->
