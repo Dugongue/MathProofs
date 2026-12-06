@@ -4712,3 +4712,8 @@ Lean proofs establish [the nonzero denominator criterion](./DualNumberBinaryFeas
 <!-- dual-number-cube-hidden-layer:start -->
 **The dual-number cube: hidden determinant layer and an elliptic-curve barrier.** A decision procedure for one prescribed value per hyperedge of the dual-number 2×2×2 form would compute Mordell–Weil ranks of all elliptic curves over Q with full rational 2-torsion, and so decide the congruent number problem. Also: a rigid determinant layer giving thick split-form relations, the full ring product on free vertices, a two-way normal form, and an exact visibility criterion for undecidability. Decidability remains open. Informal written proofs, self-checked, for review. [Proofs and scope](DualNumberCubeHiddenLayer/README.md)
 <!-- dual-number-cube-hidden-layer:end -->
+
+
+<!-- manin-reverse-mathematics-iii:start -->
+[Manin extension, games, rays and stationary laws](ManinReverseMathematicsIII/README.md) gives exact reverse-mathematical calibrations with a fixed Whitehead pair, time-only policies, degree-two marked stable maps and perfect-kernel mass.
+<!-- manin-reverse-mathematics-iii:end -->
