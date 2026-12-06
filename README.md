@@ -4810,3 +4810,8 @@ Lean verifies the [tree path energy and cut jump inequalities](./EntropicTranspo
 <!-- manin-four-problems:start -->
 [Four questions on subgroup products, nilmanifold loops and perfect kernels](ManinFourProblems/README.md) gives written proofs and two Lean-checked supporting lemmas.
 <!-- manin-four-problems:end -->
+
+
+<!-- multilinear-pairing-classification:start -->
+**One prescribed value per hyperedge: every multilinear form.** The rank trichotomy for integral pairings extends to all arities. Join two slots when some filling of the others leaves a bilinear form of rank at least two; the form factors over the connected components. In arity at least three a nonzero form is NP-complete if every component has at most two slots and rank at most two, and otherwise as hard as deciding rational zeros of polynomials, hence computably enumerable complete by Bhargava–Burungale. In particular every nondegenerate integral 2×2×2 cube, over any quadratic ring, is in the last class, which settles the quadratic-field cubes. Informal written proofs, self-checked, for review. [Proofs and scope](MultilinearPairingClassification/README.md)
+<!-- multilinear-pairing-classification:end -->
