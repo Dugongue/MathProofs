@@ -4724,3 +4724,10 @@ Lean proofs establish [the nonzero denominator criterion](./DualNumberBinaryFeas
 
 Lean proves that [binary and ternary walks force genuine division](./BinaryKummerDivision/CoprimeRadixWalks.lean), that [shortest digit witnesses correspond to division points](./BinaryKummerDivision/ShortestDivisionFibre.lean), and the [clock, digit and orbit-degree lemmas](./BinaryKummerDivision/DigitsAndOrbitDegree.lean).
 <!-- binary-kummer-register-lemmas:end -->
+
+
+<!-- entropic-spectrum-lean:start -->
+### Supporting lemmas for entropic transport spectra
+
+Lean verifies the [tree path energy and cut jump inequalities](./EntropicTransportSpectrum/TreeAndCut.lean), together with [uniqueness of balanced shifts and a circulant gap identity](./EntropicTransportSpectrum/BalancedRates.lean).
+<!-- entropic-spectrum-lean:end -->
