@@ -4433,3 +4433,8 @@ The eight results have written proofs. Three auxiliary integer identities were c
 <!-- countable-channel-inversion:start -->
 - [Exact inversion of a uniformly mixing countable Markov channel](CountableChannelInversion/CountableChannelInversion.md). A single computable channel realizes probability laws on tree branches as entire inverse fibres. Includes a Lean proof of the conserved-flow criterion.
 <!-- countable-channel-inversion:end -->
+
+
+<!-- rational-point-dimension-and-local-fields:start -->
+- [A dimension bound for rational-point decisions over number fields](RationalPointDecision/NormGuard.md), [Hasse failures in a fixed smooth family](RationalPointDecision/LocalHasse.md), and [decidability fragments over Laurent series](RationalPointDecision/Laurent.md). [Lean proofs of auxiliary algebraic and selection lemmas](RationalPointDecision/AlgebraicLemmas.md).
+<!-- rational-point-dimension-and-local-fields:end -->
