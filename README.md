@@ -4506,3 +4506,8 @@ The eight results have written proofs. Three auxiliary integer identities were c
 - [High-girth circuit separation](DecemberArxivProofs/HighGirthCompilation.md) for monotone width-two formulas, with signed independent-set polynomial projections.
 - [Tetrahedron circuit exponents](DecemberArxivProofs/TetrahedronCircuits.md), with matching-based exact formulas, a weighted complete-graph rank–circuit gap and a stronger unit-weight upper bound.
 <!-- december-arxiv-proofs:end -->
+
+
+<!-- december-arxiv-lean:start -->
+- Lean proofs of the [congruence identities](DecemberArxivLean/CongruenceIdentities.lean), [signed path transfers](DecemberArxivLean/HighGirthCompilation.lean), and [tetrahedron identities and numerical bounds](DecemberArxivLean/TetrahedronCertificate.lean).
+<!-- december-arxiv-lean:end -->
