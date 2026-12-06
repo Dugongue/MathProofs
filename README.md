@@ -4634,3 +4634,10 @@ The [Lean proof](./TorusCapsAndSquaredTraces/TorusTraceJets.lean) shows that one
 
 [Lean proof](./FusionCollisionsAndCurvature/ParkingScript.lean) that an effective representative above a parking configuration has a coordinatewise nonnegative firing script.
 <!-- meridian-parking-least-action:end -->
+
+
+<!-- clipped-log-marginal-residual:start -->
+### Marginal error of clipped log scaling
+
+[A Lean proof](./ProductTensorsAndMonopoleCounts/ClippedMarginals.lean) bounds the total marginal error by `2 (exp ε − 1)` for residual ε under normalization and bounded oscillation.
+<!-- clipped-log-marginal-residual:end -->
