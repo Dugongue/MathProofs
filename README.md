@@ -2,6 +2,11 @@ Lean proofs obtained and formalized with use of AI models, namely some combinati
 I've tried to assert the novelty of these proofs: all are pending comprehensive human validation and formal writeups.
 Each Lean file imports only Mathlib.
 
+<!-- derivation-strength-transporter-crossovers-2026:start -->
+**Negative-derivation rigidity, border partition rank, and SL-transporter counts.** Four crossover theorems uniting weighted Artinian negative derivations, split Pfaffian / centroid-norm-line SL-TI reductions, and singular-locus border strength bounds: exact SL-transporter counts for scalar-rigid alternating tensors and the wedge tensor, exact border partition rank with forced parameter-cut profile for all split Pfaffian pencils, an explicit constant-Pfaffian flat family with a maximal 1-to-n negative-derivation jump (and sharp n = 2 obstruction), and centroid field-block additivity with characteristic-two rank collapse at unbounded centroid rank. Written informal proofs (self-checked) with standalone Lean 4.33.0 verification of six core identities. [Proofs and scope](DerivationStrengthTransporterCrossovers/README.md)
+<!-- derivation-strength-transporter-crossovers-2026:end -->
+
+
 <!-- unsolved-science-crossovers-ii-2026:start -->
 **Eighteen further Unsolved Science crossovers.** Full bridge ideals and blockwise tensor network equations, finite tensor bootstrap, exact affine-net measurement compatibility, matching and signed spectra, and exact unlinked regression. Written proofs with exact replays and a Lean-audited regression lemma. [Proofs and scope](UnsolvedScienceCrossoversII/README.md)
 <!-- unsolved-science-crossovers-ii-2026:end -->
