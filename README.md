@@ -4428,3 +4428,8 @@ The headline results have written proofs. Five auxiliary identities are formalis
 
 The eight results have written proofs. Three auxiliary integer identities were checked in Lean.
 <!-- eight-manin-class-theorems:end -->
+
+
+<!-- countable-channel-inversion:start -->
+- [Exact inversion of a uniformly mixing countable Markov channel](CountableChannelInversion/CountableChannelInversion.md). A single computable channel realizes probability laws on tree branches as entire inverse fibres. Includes a Lean proof of the conserved-flow criterion.
+<!-- countable-channel-inversion:end -->
