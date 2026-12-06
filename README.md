@@ -4671,3 +4671,8 @@ The [Lean proof](./TorusCapsAndSquaredTraces/TorusTraceJets.lean) shows that one
 <!-- nonsplit-cube-pairings:start -->
 **Nonsplit 2×2×2 forms with one prescribed value per hyperedge.** For the dual-number and quadratic-field cubes, a squaring gadget forces witnesses of exponential bit length, so the problem is decidable exactly when a computable witness bound exists. Decidable and NP-complete instance classes, a decidable reciprocal linear arithmetic, an exact criterion for undecidability over the dual numbers, and elimination of units in real quadratic cubes. Decidability of both types remains open. Informal written proofs, self-checked, for review. [Proofs and scope](NonsplitCubePairings/README.md)
 <!-- nonsplit-cube-pairings:end -->
+
+
+<!-- manin-nonsplit-synthesis:start -->
+[Manin/Lens nonsplit cube extensions](ManinNonsplitSynthesis/README.md) gives exact quadratic torus evaluator schemes, an eighth-division Hasse obstruction, finite reciprocal arithmetic bounds, merged quadratic decision procedures, and real quadratic unit complexity and CRT counts.
+<!-- manin-nonsplit-synthesis:end -->
