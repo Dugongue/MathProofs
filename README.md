@@ -4872,3 +4872,8 @@ Lean verifies the [tree path energy and cut jump inequalities](./EntropicTranspo
 
 The Fourier argument computes the first coefficient of the square wave and constructs a finite trigonometric polynomial with a continuous pointwise error envelope of Haar average at most 0.08. The word-count argument covers the finite language of the two-sided shift closure.
 <!-- manin-parabolic-cubic-factor-complexity:end -->
+
+
+<!-- surgery-trichotomy:start -->
+**A trichotomy for simultaneous surgery.** Choose one slope for each of N parallel circles in S² × S¹ so that listed sublinks surger to S³ and others to manifolds with infinite first homology. With S³ tests on single circles the problem is in P. With S³ tests on two or more circles, of any size, and infinite-homology tests on at most two, it is NP-complete, because every solution rounds to one with slopes in the integers and infinity. With infinite-homology tests on three circles it is computably enumerable complete, using Bhargava–Burungale. If only integral homology spheres are asked for, no such rounding exists: large tests force every rational slope exactly up to a common sign, and force doubly exponential denominators. Informal written proofs, self-checked, for review. [Proofs and scope](SurgeryTrichotomy/README.md)
+<!-- surgery-trichotomy:end -->
