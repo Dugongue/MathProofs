@@ -4554,3 +4554,13 @@ The eight results have written proofs. Three auxiliary integer identities were c
 <!-- december-unit-sum-lean:start -->
 - [Lean proof of normal closure fixing a covered orbit](DecemberUnitSumLean/UnitSumOrbit.lean), the group-action step in the unit-sum decomposition.
 <!-- december-unit-sum-lean:end -->
+
+
+<!-- hexagon-crossover-theorems-iii:start -->
+### Gaussian mixtures, fair allocation, zeta zeros, and polar volumes
+
+- [Gaussian mixture identifiability through the fourth moment](./HexagonCrossoverTheoremsIII/FourthMomentGaussianMixtures.md). The cubic and quartic recover generic heteroscedastic parameters in the stated range, including the equality case in the appendix. The paper includes exact realization lengths and a two-component test.
+- [Strong EFX for abundant types](./HexagonCrossoverTheoremsIII/AbundantTypesEFX.md). Every fixed nonnegative additive profile has a complete strong EFX allocation at all sufficiently large type stocks, with a second theorem for a common cheapest type.
+- [The parameter scale for quadratic-power zeta zeros](./HexagonCrossoverTheoremsIII/QuadraticZetaTransition.md). The circle property holds on an explicit neighborhood in every degree. A rescaled positive-real-root transition gives a unique threshold constant and the locations of the emerging pair.
+- [Sharp projected polar volumes for isotropic slices](./HexagonCrossoverTheoremsIII/SlicedContactPolars.md). The exact normalized volume maximum is obtained at every vertical variance. A separate sufficient condition handles exceptional slices and gives the rank-four benchmark.
+<!-- hexagon-crossover-theorems-iii:end -->
