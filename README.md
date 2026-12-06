@@ -5251,3 +5251,10 @@ These five articles give written proofs.
 - [Frames](ManinLensPostPaperCompanions/Frames.lean) proves normalization and coordinate transport for integral dual-number frames.
 - [ManinSkewFourier](ManinLensPostPaperCompanions/ManinSkewFourier.lean) proves the Fourier pullback and label orbits of the Manin shear.
 <!-- manin-lens-post-paper-companions:end -->
+
+
+<!-- fortnow-grochow-lean-reductions:start -->
+### Lean proofs of the padded-anchor reduction and shortlex search
+
+The formalized reduction shows that a polynomial-time canonizer for the padded-anchor equivalence relation decides the verifier language by one fixed-exponent anchor query, including when the canonizer is certified by a bit-oracle Turing machine. The proofs also construct the least representative from exact-length prefix queries. The polynomial-time implementation of the invariant and the full complexity-class equivalence are separate proof obligations. [Anchor reduction](FortnowGrochowLean/OracleAnchorReduction.lean) · [Shortlex search](FortnowGrochowLean/ShortlexSearch.lean)
+<!-- fortnow-grochow-lean-reductions:end -->
