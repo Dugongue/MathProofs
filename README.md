@@ -4746,3 +4746,8 @@ Lean verifies the [tree path energy and cut jump inequalities](./EntropicTranspo
 <!-- manin-ray-deletion-sequel:start -->
 [Rational-curve paths and single-simplex-critical extensions](ManinRayDeletionSequel/README.md) realizes infinite rational ray witnesses as sphere-extension degree spaces on a fixed pair with every single four-simplex deletion fillable. Includes exact chain distances, finite ray certificates and observation laws.
 <!-- manin-ray-deletion-sequel:end -->
+
+
+<!-- manin-ray-rank-sequel:start -->
+[Intrinsic Manin ray observations](ManinRayRankSequel/README.md) recovers the universal ray observer from the first two ordinary rational-chain distance relations. The companion proofs give bounded-field stability, Cantor-Bendixson rank tests and exact deletion degrees.
+<!-- manin-ray-rank-sequel:end -->
