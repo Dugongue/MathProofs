@@ -4830,3 +4830,21 @@ Lean verifies the [tree path energy and cut jump inequalities](./EntropicTranspo
 <!-- dual-number-cube-base-change:start -->
 **The dual-number cube over polynomial rings and fields.** One fixed hypergraph with one varying integer label is undecidable over k[t] for every field k of characteristic zero, with the same answer for all k, the complex numbers included. This is unconditional. Over infinite fields of every characteristic the cube is equivalent to polynomial solvability in the field, and over F_q[t] with q odd it is undecidable. So the condition "not algebraic over a finite field", which is exact for intrinsic Manin rays, is not the border for the cube in either direction. Characteristic two over k[t] remains open. Informal written proofs, self-checked, for review. [Proofs and scope](DualNumberCubeBaseChange/README.md)
 <!-- dual-number-cube-base-change:end -->
+
+
+<!-- manin-cm-and-symbolic-lean:start -->
+### CM trace and symbolic complexity theorems
+
+- [OrdinaryTrace](ManinPostPaperExact/OrdinaryTrace.lean) proves the ordinary-prime reduction of both signed point counts to cubic Jacobi sums.
+- [InertTrace](ManinPostPaperExact/InertTrace.lean) proves the exact point count on the elliptic curve at inert good primes.
+- [EisensteinJacobi](ManinPostPaperExact/EisensteinJacobi.lean) proves primary Eisenstein coordinates, norm, and uniqueness up to conjugation.
+- [SignedCMTrace](ManinPostPaperExact/SignedCMTrace.lean) proves the signed CM trace and norm formula for both elliptic curves at ordinary good primes.
+- [FourierInfrastructure](ManinWave5Lean/FourierInfrastructure.lean) proves geometric-series and van der Corput estimates.
+- [UniformQuadraticWeyl](ManinWave5Lean/UniformQuadraticWeyl.lean) proves uniform irrational quadratic Weyl cancellation.
+- [ParabolicFourierSeparation](ManinWave5Lean/ParabolicFourierSeparation.lean) proves the Fourier score criterion for separating words.
+- [ParabolicOffDiagonal](ManinWave5Lean/ParabolicOffDiagonal.lean) proves uniform cancellation of off-diagonal frequencies.
+- [ParabolicApproximation](ManinWave5Lean/ParabolicApproximation.lean) proves word separation from a fixed finite trigonometric approximation.
+- [CrossingWords](ManinWave5Lean/CrossingWords.lean) proves the injection from simple crossings in a rectangle to coding words.
+- [TranslateAverage](ManinWave5Lean/TranslateAverage.lean) proves the translated-rectangle averaging and cubic counting bounds.
+- [ContinuousSampling](ManinWave5Lean/ContinuousSampling.lean) proves uniform sampling of continuous observables along parabolic phases.
+<!-- manin-cm-and-symbolic-lean:end -->
