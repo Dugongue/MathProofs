@@ -4717,3 +4717,10 @@ Lean proofs establish [the nonzero denominator criterion](./DualNumberBinaryFeas
 <!-- manin-reverse-mathematics-iii:start -->
 [Manin extension, games, rays and stationary laws](ManinReverseMathematicsIII/README.md) gives exact reverse-mathematical calibrations with a fixed Whitehead pair, time-only policies, degree-two marked stable maps and perfect-kernel mass.
 <!-- manin-reverse-mathematics-iii:end -->
+
+
+<!-- binary-kummer-register-lemmas:start -->
+### Binary Kummer register lemmas
+
+Lean proves that [binary and ternary walks force genuine division](./BinaryKummerDivision/CoprimeRadixWalks.lean), that [shortest digit witnesses correspond to division points](./BinaryKummerDivision/ShortestDivisionFibre.lean), and the [clock, digit and orbit-degree lemmas](./BinaryKummerDivision/DigitsAndOrbitDegree.lean).
+<!-- binary-kummer-register-lemmas:end -->
