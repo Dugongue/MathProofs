@@ -5372,3 +5372,8 @@ Four prose proofs give consequences of Czupor’s published Lean results. [Dense
 <!-- sphere-extension-compilation:start -->
 - **Four-cell constructions for extension into the two-sphere (Lean).** [Product and disk attachments](SphereExtensionCompilation/FourCellTopology.lean) realize the product of two two-spheres by attaching one Euclidean four-cell to their wedge, with the characteristic maps identified. [Signed attaching words](SphereExtensionCompilation/SphereWord.lean), [finite wedge cells](SphereExtensionCompilation/FiniteWedgeCells.lean), and [the cup-square row compiler](SphereExtensionCompilation/CupRowAttachment.lean) give actual marked spaces with one four-cell per equation and characterize extension by nullhomotopy of the corresponding composites. [Finite integer cup-square solvability](SphereExtensionCompilation/IntegerCupSquareInput.lean) is undecidable even for sparse rows and even targets, using the existing Manin single-file module. [Barycentric extension](SphereExtensionCompilation/FiniteSphereExtension.lean) covers all valid simplicial inputs with unmarked simplices of dimension at most two, and [integer linear consistency](SphereExtensionCompilation/IntegerLinearConsistency.lean) is decidable. The Lean proof of the sharp cutoff requires the Whitehead degree calculation, effective simplicial realization of the hard instances, and the general dimension-three extension criterion.
 <!-- sphere-extension-compilation:end -->
+
+
+<!-- marked-conic-chart:start -->
+- [Coefficient ideals in a marked conic chart](MarkedConicChart/ConicChart.lean). For every commutative ring R and every c in R, each ideal of R is recovered by extension to R[X,Y]/(XY-c) and contraction to R.
+<!-- marked-conic-chart:end -->
