@@ -4549,3 +4549,8 @@ The eight results have written proofs. Three auxiliary integer identities were c
 - [Planar stiffness recovery](DecemberArxivRoundThree/PlanarStiffnessRecovery.md) classifies all positive-definite fibers of a complete quasi-pressure sheet and gives sharp pointwise inverse stability for the Hausdorff distance.
 - [Robust traceability codes](DecemberArxivRoundThree/RobustTraceabilityCodes.md) gives the exact large-alphabet exponent with substitutions, erasures, and a prescribed margin, with exact sizes in the stated short-length regimes.
 <!-- december-arxiv-round-three:end -->
+
+
+<!-- december-unit-sum-lean:start -->
+- [Lean proof of normal closure fixing a covered orbit](DecemberUnitSumLean/UnitSumOrbit.lean), the group-action step in the unit-sum decomposition.
+<!-- december-unit-sum-lean:end -->
