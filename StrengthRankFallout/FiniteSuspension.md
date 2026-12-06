@@ -1,0 +1,23 @@
+# Finite additive suspension for homogeneous and partition ranks
+
+**Theorem.** Let $F$ be any block-multilinear form of order $d\ge3$, and choose one distinguished block. For $j=1,\ldots,k$ add a fresh coordinate $y_j$ to that block and a disjoint diagonal tensor $D_j$ of length $N$ in fresh coordinates in the other $d-1$ blocks. Put
+$$
+ H=F+\sum_{j=1}^k y_j D_j.
+$$
+If $R$ is an upper bound for any of the ordinary ranks of $F$ under consideration and $N>2(R+k)$, then this construction adds exactly $k$ to homogeneous strength, geometric border strength, partition rank and geometric border partition rank. For each measure it suffices to use an upper bound for the corresponding rank of $F$. The assertion is over every field. The geometric border notions use an algebraic closure.
+
+## Partition rank, including its border
+
+The upper bound is the lifted decomposition plus the $k$ fresh slices. Suppose a length $t$ decomposition of $H$ is given on a fixed generic cut list over a DVR, with $t\le R+k$. For ordinary rank one can use a constant family, and work over the original field throughout. Let $A_\eta$ be the span of all generic linear factors that isolate the distinguished block. Let $A_0$ be the residue of its saturated lattice.
+
+For any vector $w\in\ker A_0$, lift it to the generic annihilator. Contract the distinguished block along the lift. The isolated-block terms vanish, and every other cut remains a proper cut on the remaining blocks. Specialize and then set the old variables in the remaining blocks to zero. This shows that $\sum_j y_j(w)D_j$ has geometric border partition rank at most $t$, even from an ordinary decomposition. If it is nonzero its geometric rank is at least $N$: each of the disjoint diagonal coordinates contributes one to the codimension of the contraction-zero locus. Geometric rank is at most geometric border partition rank, by the height bound on the factors away from the contracted block and semicontinuity. The contradiction forces every $y_j(w)$ to vanish. Thus all $y_j$ lie in $A_0$.
+
+By taking linear combinations of generic products from that same cut, choose $k$ of their linear factors with saturated reductions $y_1,\ldots,y_k$. This basis change may be required over the fraction field only. Pass to the moving common kernel of those $k$ factors. Its reduction is the kernel of the $y_j$, since the $k$ independent reductions give a split integral span. This kills $k$ products before specialization. The special tensor restricts to $F$ upon setting the new remaining variables to zero. Thus the original rank of $F$ in the relevant sense is at most $t-k$. For an ordinary constant family this is an ordinary decomposition. This proves equality.
+
+## Homogeneous strength, including its border
+
+Now let $A_\eta$ be the span of all linear factors in a putative length $t$ strength decomposition, with the same saturated residue. Differentiate the generic form in a direction lifting any $w\in\ker A_0$. Every summand remaining after differentiation is still a product of two positive-degree forms: any differentiation that would make a linear factor constant is zero. Thus the derivative has length at most $2t$. Specialize and set all old variables and the $y_j$ to zero. Since $d\ge3$, the old part vanishes, leaving $\sum_j y_j(w)D_j$. Any nonzero such sum has common derivative-zero locus of codimension at least $2N$, by the disjoint coordinate groups. A length-$s$ homogeneous decomposition would force a common factor-zero locus of codimension at most $2s$ inside it. This bound survives limits by projectivization and upper semicontinuity. Hence nonzero would require border strength at least $N>2t$. We again obtain $y_j\in A_0$ for every $j$. Eliminate $k$ moving linear factors of the same total-degree profile, then specialize as before. This establishes the two strength statements.
+
+Baily and Danelon use a suspension lemma in a polynomial ring with abstract added variables. The construction here gives actual finite-dimensional diagonal tensors, a numerical wire bound, and additivity for both border measures as well as the ordinary measures. [Baily and Danelon, Lemmas 3.4 and 4.12](https://arxiv.org/abs/2610.28792)
+
+**Consequence.** For every fixed order $d\ge5$ and any nonnegative integers $s,r$ with $s\le r\le s+\lfloor s/3\rfloor$, there is a form over every field with ordinary strength $s$ and ordinary and geometric border partition rank $r$. Start with $m=r-s$ copies of the exact $(3m,4m,4m)$ family, using the quintic version at $d=5$ and the higher-degree version otherwise. Add $s-3m$ finite suspensions. When $m=0$ use the zero tensor as the base. The construction does not require an exact formula for the homogeneous border strength of the many-copy base.

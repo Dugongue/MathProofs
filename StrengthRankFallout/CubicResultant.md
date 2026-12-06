@@ -1,0 +1,28 @@
+# Exponential equation lower bounds for cubic strength
+
+**Theorem.** For $n\ge2$ put $f_0=\sum_{i=1}^n y_i x_i^2$ on $2n$ variables. Over every algebraically closed field, any polynomial in the cubic coefficients that vanishes on strength at most $n-1$ and is nonzero at $f_0$ has degree at least $n2^{n-1}$ and at least $n!$ distinct monomials. The same statement holds for geometric border strength. Thus every set-theoretic defining system for that locus contains such a high-degree, dense equation. The same lower bounds apply pointwise to every separator for this explicit cubic in the indicated coefficient coordinates.
+
+## The resultant slice
+
+Take $e$ arbitrary homogeneous quadrics $Q_1,\ldots,Q_e$ in $n$ variables. Write $Q:X\to k^e$ for their joint map and put $F_Q(x,y)=y\cdot Q(x)$. Then
+$$
+ \operatorname{str}(F_Q)=
+ \min_{U\le X}\left(n-\dim U+\dim\operatorname{span}Q(U)\right).
+$$
+A cubic has strength equal to the codimension of a largest linear subspace on which it vanishes, since every positive-degree factorization of a cubic has a linear factor. If $W\subseteq X\oplus Y$ is a vanishing linear space, let $U=W\cap X$ and let $T$ be its image in $Y$. For each $u\in U$ and each $(x,t)\in W$, the coefficient of $\lambda$ in $F_Q(u+\lambda(x,t))$ is $t\cdot Q(u)$ and vanishes. Thus $T$ annihilates $\operatorname{span}Q(U)$, bounding $\dim W=\dim U+\dim T$. Conversely $U\oplus(\operatorname{span}Q(U))^\perp$ is a vanishing subspace, giving equality.
+
+If the quadrics have no nonzero common root, no $U$ can have $\dim\operatorname{span}Q(U)<\dim U$: otherwise at most $\dim U-1$ homogeneous equations cut out their common zero set in $U$ and have a projective common point. Thus $\operatorname{str}(F_Q)=n$. A common projective root gives one line with $Q(U)=0$, so the strength is at most $n-1$. More generally a deficiency $s=n-\operatorname{str}(F_Q)>0$ forces a projective base locus of dimension at least $s-1$, by the same projective dimension estimate. A nonempty zero-dimensional base locus consequently gives strength exactly $n-1$. The strength loci of cubics are closed by the projective Grassmannian incidence of their vanishing linear spaces. [Defining equations of small strength, Flavi–Gesmundo–Oneto–Ventura](https://arxiv.org/abs/2509.12322)
+
+Take $e=n$. The intersection of the low-strength locus with this linear coefficient slice is exactly the classical resultant hypersurface. The irreducible multivariate resultant $R$ of $n$ quadrics has degree $2^{n-1}$ in each quadric's coefficient list and total degree $n2^{n-1}$. These facts hold over the given algebraically closed field, including in positive characteristic. The restricted separator is nonzero by evaluation at $Q_i=x_i^2$. By the Nullstellensatz it is a multiple of $R$. This gives the degree bound. [Multivariate resultant and its multihomogeneity](https://arxiv.org/abs/1210.1451)
+
+## Sparse equation and formula consequences
+
+For each permutation $\sigma$ specialize to $Q_i=a_{i,\sigma(i)}x_{\sigma(i)}^2$. The resultant specializes to a unit times $\prod_i a_{i,\sigma(i)}^{2^{n-1}}$. Therefore this monomial occurs in $R$ and is an exposed vertex of its Newton polytope: assign weight one to the $n$ chosen coefficients and zero to all others. Given the degree in each quadric's coefficients, the displayed monomial is the unique maximal-weight monomial. There are $n!$ distinct vertices. Newton polytopes add under multiplication in a polynomial ring over a field. The normal fan of a Minkowski sum refines the normal fan of either summand, so $R$ times any nonzero polynomial still has at least $n!$ vertices and hence at least $n!$ monomials. Restricting to the coefficient slice cannot increase support.
+
+In a division-free arithmetic formula with variable leaves, total degree is at most the number of variable-leaf occurrences. An affine-edge arithmetic branching program computes a polynomial of degree at most its longest path length. Thus the separating polynomials here require at least $n2^{n-1}$ variable leaves or at least $n2^{n-1}+1$ branching program vertices, respectively. For unrestricted fan-in-two circuits the degree implies a multiplicative-depth bound, with a different gate-count notion.
+
+The same argument works for symmetric slice strength of degree-$d$ forms for every $d\ge3$, using degree-$(d-1)$ coefficient forms in place of the quadrics. Symmetric slice strength here means the least number of products with a linear factor, equivalently the codimension of a largest vanishing linear space. The bounds become $n(d-1)^{n-1}$ and $n!$. For $d=3$ this is ordinary strength; in higher degree the result concerns the indicated slice locus.
+
+## Recognition and field scope
+
+The rectangular formula gives a direct reduction from homogeneous quadratic feasibility to cubic strength threshold over algebraic closures. For example give a Boolean circuit a homogenizer $h$ and impose $x_i(x_i-h)=0$ for every gate or input sign bit in $0/1$ coordinates. Homogenize each negation by multiplying its linear identity by $h$. For an OR gate impose $hz-hx-hy+xy=0$, and impose $h(o-h)=0$ on the output $o$. At $h=0$ the bit equations force the zero vector. At $h\ne0$ dehomogenizing is the original Boolean computation. This gives deterministic NP-hardness with coefficient values in the prime field, in every characteristic. NP-hardness of related slice and strength recognition has prior treatments; the unconditional exponential separator bounds are the distinct conclusion. [Grenet–Koiran–Portier](https://arxiv.org/abs/1210.1451) · [Tensor slice-rank varieties and natural proofs](https://arxiv.org/abs/1911.02534)
