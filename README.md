@@ -5275,3 +5275,8 @@ The formalized reduction shows that a polynomial-time canonizer for the padded-a
 <!-- rational-bilinear-extensions:start -->
 - [Four extensions of rational bilinear feasibility](RationalBilinearExtensions/FourExtensions.md). Written proofs on unit equations and curves, ternary interactions, local and global rank-one tensor completion, and tridiagonal Hermitian realizations of polynomial zeros.
 <!-- rational-bilinear-extensions:end -->
+
+
+<!-- bilinear-presentations:start -->
+- **Tensor rank of bilinear presentations of Boolean functions.** Present f by quadratic equations with guessed variables. Over F_2 the least tensor rank R and the nondeterministic multiplicative complexity satisfy R <= NMC <= 2R + d - 1, sharp in both terms. Over the reals, rank is at most four times border rank plus one, so passing to border rank does not collapse presentations. Over F_2, flattening rank along the equations is polynomially equivalent to nondeterministic circuit size, while slice, partition and analytic rank are at most n - 1 for every function. Informal written proofs, self-checked, for review. [Proofs and scope](BilinearPresentations/README.md)
+<!-- bilinear-presentations:end -->
