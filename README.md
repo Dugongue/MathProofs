@@ -5325,3 +5325,8 @@ The formalized reduction shows that a polynomial-time canonizer for the padded-a
 <!-- short-solutions-polynomial-rings:start -->
 - **NP = D over F_q[t].** For every odd prime power q, each NP set of polynomials over F_q is the projection of one fixed polynomial equation over F_q[t]: members have solutions of polynomial degree, and non-members have no solutions of any degree. The proof does not use Yu's theorem over Z; Frobenius makes composition of polynomials Diophantine with short witnesses. Also, the Bhargava–Burungale definition of Z in Q forces exponentially long witnesses, and (given Yu) NP = D over Q holds iff Z has a definition in Q with short ones, which is open. Informal written proofs, self-checked, for review. [Proofs and scope](ShortSolutionsPolynomialRings/README.md)
 <!-- short-solutions-polynomial-rings:end -->
+
+
+<!-- small-integral-fibre:start -->
+- [Integral and rational points of a quadratic conic system](SmallIntegralFibre/SmallIntegralFibre.lean). The integral system is solvable exactly at parameter zero and the rational system is solvable at every parameter. The Lean proofs also give congruence lifting when the modulus divides six times the squared parameter, a bound over ordered fields, and the nonvanishing gradient of the affine conic over every field.
+<!-- small-integral-fibre:end -->
