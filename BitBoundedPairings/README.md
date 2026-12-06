@@ -1,5 +1,7 @@
 # One-value pairings with a bit budget: NP, Π₂, NEXP, c.e.
 
+> **Update, 6 December 2026.** An earlier version listed NP = D as open. Yu (hexagon 2612.00279) gives a proof.
+
 > **Status.** Informal written proofs, self-checked, for review. Not formalized. No novelty claim.
 
 Let PAIR_r be: given a bipartite graph with integer edge labels, are there vectors in Z^r at the vertices whose dot product along each edge is the label? It is in P for r ≤ 1, NP-complete for r = 2, c.e.-complete for r ≥ 3 ([one-value integral pairings](../OneValueIntegralPairings/README.md)).
@@ -30,7 +32,7 @@ For r = 2, PAIR_2[K] is NP-complete. So the provable jump out of NP is between r
 **Theorem 4 (NP in polylogarithmically many equations).** Let L ∈ NP. For each length ℓ there is an integer polynomial system S_ℓ(x, y) with (log ℓ)^{O(1)} equations and unknowns y, all of the forms a+b=c, ab=c, a=1, constructible in time (log ℓ)^{O(1)}, such that for 0 ≤ x < 2^ℓ:
 x ∈ L ⟺ S_ℓ(x,·) has an integral solution ⟺ it has one with ℓ^{O(1)} bits.
 
-The usual proofs of the Davis–Putnam–Robinson–Matiyasevich theorem use witnesses exponentially longer than the running time. Adleman and Manders (1976) asked whether NP = D, that is, whether **one fixed** polynomial and polynomial-length witnesses suffice. Theorem 4 does not answer this: its number of unknowns grows, polylogarithmically.
+The usual proofs of the Davis–Putnam–Robinson–Matiyasevich theorem use witnesses exponentially longer than the running time. Adleman and Manders (1976) asked whether NP = D, that is, whether **one fixed** polynomial and polynomial-length witnesses suffice. Theorem 4 does not answer this: its number of unknowns grows, polylogarithmically. Yu (hexagon 2612.00279) gives a proof that NP = D, with a reported Lean formalization that we have not rebuilt. It supersedes Theorem 4, and it independently uses idempotents modulo a product of prime powers.
 
 **Theorem 5 (split cube).** Theorem 1 also holds for trilinear one-value problems for T = x₁y₁z₁ + x₂y₂z₂ on Z², with a finite label set.
 
@@ -139,7 +141,6 @@ For p^k with k in binary only "NP-hard, in NEXP" is shown here. The method of Se
 
 - p^k with k in binary: between NP-hard and NEXP.
 - Nonsplit 2×2×2 cubes with a bit budget.
-- NP = D with a fixed number of unknowns (Adleman–Manders). Theorem 4 leaves (log ℓ)^{O(1)} unknowns.
 
 ## NEXT
 
