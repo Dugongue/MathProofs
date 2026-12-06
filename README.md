@@ -4526,3 +4526,8 @@ The eight results have written proofs. Three auxiliary integer identities were c
 <!-- immersion-cutoff-fallout:start -->
 - [Projective immersion cutoffs and arithmetic of normal lifts](ImmersionCutoffFallout/README.md). Sharp odd-codimension thresholds for variable projective maps, fixed-boundary Euclidean hardness, and local-to-global theorems for normal bundles.
 <!-- immersion-cutoff-fallout:end -->
+
+
+<!-- frontier-open-questions-i:start -->
+- [Frontier open questions I](FrontierOpenQuestionsI/README.md). Greenfeld–Tao Question 1.11 answered with a decidable criterion for periodic integer tilings. Calkin–Wilf problem CW2 answered, with exact maxima for bounded ℓ-ary partitions, and two of Coons's questions answered no. Also partial answers on Cantorvals from geometric subsequences and on Rupert polar duality. Written proofs, not independently audited.
+<!-- frontier-open-questions-i:end -->
