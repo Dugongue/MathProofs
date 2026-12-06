@@ -137,7 +137,7 @@ A single knot exterior behaves differently. Jaco and Sedgwick, *Decision problem
 
 ## SURVIVES
 
-* Does the problem stay undecidable when only S³ (or only integral homology spheres) is prescribed, on sublinks of every size?
+* *Answered for S³:* with only S³ prescribed, on sublinks of every size, the problem is NP-complete ([`SurgeryTrichotomy`](../SurgeryTrichotomy/README.md)). For integral homology spheres it remains open.
 * Is there a pants-decomposed single closed manifold, rather than a list of sublinks, carrying the same question?
 
 ## NEXT
