@@ -4863,3 +4863,12 @@ Lean verifies the [tree path energy and cut jump inequalities](./EntropicTranspo
 <!-- manin-circle-deletion:start -->
 [Circle release, simplex deletion and ranks on marked free loops](ManinCircleDeletion/README.md) identifies simplex punctures with saturated torus directions and gives sharp release widths and integral and all-fields rank formulas.
 <!-- manin-circle-deletion:end -->
+
+
+<!-- manin-parabolic-cubic-factor-complexity:start -->
+### Cubic factor complexity for parabolic Manin coding
+
+[SymbolicCubicComplexity](ManinWave5Lean/SymbolicCubicComplexity.lean) proves that for every irrational angle the two-coordinate half-open coding of the parabolic skew shift has factor complexity bounded above and below by positive multiples of n³ for all positive lengths. The upper bound is 37 n³. The lower bound follows from [uniform Fourier separation](ManinWave5Lean/SymbolicSeparation.lean), [density of the normalized forward orbit](ManinWave5Lean/ParabolicOrbitDensity.lean), and [the exact crossing count averaged over translated rectangles](ManinWave5Lean/ActualWordAverage.lean).
+
+The Fourier argument computes the first coefficient of the square wave and constructs a finite trigonometric polynomial with a continuous pointwise error envelope of Haar average at most 0.08. The word-count argument covers the finite language of the two-sided shift closure.
+<!-- manin-parabolic-cubic-factor-complexity:end -->
