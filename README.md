@@ -4478,3 +4478,8 @@ The eight results have written proofs. Three auxiliary integer identities were c
 <!-- selmer-relative-l-functions:start -->
 - [Complex relative L-functions of Selmer division fibres](SelmerRelativeLFunctions/README.md). Orders in a tower of punctured Selmer evaluations recover arithmetic rank, and local Frobenius values realize the primary Cassels–Tate lifting tests. The primitive complex BSD rank statement remains open.
 <!-- selmer-relative-l-functions:end -->
+
+
+<!-- exact-quantum-ceilings-classical-certificates:start -->
+- [Exact quantum ceilings and hard classical certificates](BellProofDegree/README.md). Explicit 4-regular qubit Bell expanders and a sharp degree threshold for Max-Cut SDP exactness, with transfers to Schmidt-rank-four games, GHZ, dimension-eight contextuality and prescribed girth. Written proofs and a Lean parity lemma.
+<!-- exact-quantum-ceilings-classical-certificates:end -->
