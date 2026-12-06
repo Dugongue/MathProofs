@@ -4609,3 +4609,10 @@ The eight results have written proofs. Three auxiliary integer identities were c
 <!-- one-value-pairing-extensions:start -->
 **Extensions of the one-value pairing trichotomy.** For multilinear forms of arity three or more the polynomial phase disappears and the split cube is already computably enumerable complete. Polynomial rings over finite fields keep the full trichotomy by a retraction of Nagao's amalgam, finite rings and residue labels lose the undecidable phase, and class groups turn rank one into a divisor-class problem. Sphere-graph extension problems, curves on surfaces and intersection forms inherit the rank thresholds. Informal written proofs, self-checked, for review. [Proofs and scope](OneValuePairingExtensions/README.md)
 <!-- one-value-pairing-extensions:end -->
+
+
+<!-- torus-trace-jet-identity:start -->
+### Second-order squared traces
+
+The [Lean proof](./TorusCapsAndSquaredTraces/TorusTraceJets.lean) shows that one determinant-one squared trace records any finite sum of products over a commutative ring with a cube-zero parameter.
+<!-- torus-trace-jet-identity:end -->
