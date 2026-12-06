@@ -4858,3 +4858,8 @@ Lean verifies the [tree path energy and cut jump inequalities](./EntropicTranspo
 <!-- manin-nilpotent-free-loops:start -->
 [Three abelian factors and the persistence of free loops on nilmanifolds](ManinNilpotentFreeLoops/README.md) gives sharp ordinary homotopy widths and universal relative vanishing tests on the same marked classes, with two Lean-checked supporting lemmas.
 <!-- manin-nilpotent-free-loops:end -->
+
+
+<!-- manin-circle-deletion:start -->
+[Circle release, simplex deletion and ranks on marked free loops](ManinCircleDeletion/README.md) identifies simplex punctures with saturated torus directions and gives sharp release widths and integral and all-fields rank formulas.
+<!-- manin-circle-deletion:end -->

@@ -1,0 +1,12 @@
+# Circle release, simplex deletion and ranks on the same marked loops
+
+Fix the polynomial nilmanifold and its marked loops once. Use \(N=1+e+n\). The fixed arithmetic circuit uses one quadratic row for its dot product and a Boolean selector.
+
+- [Shared construction](Construction.md). The intact winding test is universally computably enumerable. The marked ordinary free homotopies have sharp width \(N^{2/s}\) from loop size \(N^{1/(s-1)}\), and this power also bounds every ordinary transient class on the entire marked component.
+- [Exact simplex deletion](Deletion.md). A single fixed finite four-dimensional simplicial pair models the winding certificates exactly. One open four-simplex deletion releases its stage’s assigned circle. Any collection of deletions that leaves one stage intact releases the connected subtorus spanned by all damaged-stage directions. Each surviving projected degree tuple gives exactly one winding. A prescribed primitive circle may be assigned to every stage.
+- [Sharp release cost](Geometry.md). Uniformly in the input and primitive slope \(v\), the optimal width is comparable to \(N+\min\{\mu(e,n),\|v\|_\infty\}\), where \(\mu\) is the least intact witness norm and is infinite on a negative input. For a connected enlargement replace the slope norm by the shortest nonzero vector of its saturated winding lattice. On original negative inputs, the defect vectors that occur are exactly the primitive vectors in that lattice, with winding twice the vector.
+- [All-fields and integral ranks](Ranks.md). The same marked cycles in every degree of a fixed coordinate torus have exactly the original death times after finite central enlargement. They die at the least-witness scale after a circle release. Full relative homology has an exact exterior-power presentation and the displayed ranks hold over every field. Split factorial torsion appears integrally, and the image of absolute homology can have different ranks in different characteristics.
+- [Finite enlargements](Finite.md) and [finite-scale ranks](FilteredRanks.md). The full filtered module splits into its original module and explicit infinite bars after a finite enlargement. Finite winding counts control the rank seen in full relative homology at each bounded scale, with a uniform multiplicative change in scale. The intact relative module has finite bars with no computable death bound in terms of birth.
+
+[Lean-checked selector identities](LeanProofs.md). The geometric and homological arguments are written proofs.
+
