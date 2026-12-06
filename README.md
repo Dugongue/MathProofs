@@ -4516,3 +4516,8 @@ The eight results have written proofs. Three auxiliary integer identities were c
 <!-- top30-crossover-theorems:start -->
 - [Top-30 crossover theorems](Top30CrossoverTheorems/README.md). Twenty-one crossovers between thirty results in this repository. The rank-c stable bundle question is c.e.-complete on one fixed complex, and a (7,5) complex already decides sums of three cubes. Any poly-time canonical form for hard read-two libraries is equivalent to P=NP. Channel equivalence has no Borel canonical form, and identifiability from one output is Π¹₁-complete. Simultaneous unitary similarity of rational tuples is C=L-complete. Uniqueness of integral rank-3 completion is co-c.e.-complete for a fixed pattern, and lex-first completion over F_q is FP^NP-complete. Max-cut Putinar certificates on the box need degree Ω(|V|). Written proofs, self-checked, not independently audited.
 <!-- top30-crossover-theorems:end -->
+
+
+<!-- frontier-theorems-second-round:start -->
+- Four written proofs. [Sharp VC dimension of dense random graphs](FrontierTheoremsSecondRound/DenseGraphVCDimension.md), [Gaussian optimization of the square antiprism](FrontierTheoremsSecondRound/GaussianAntiprism.md), [Galois actions on independence roots](FrontierTheoremsSecondRound/IndependenceGaloisActions.md), and [spanning tree retention and overlap](FrontierTheoremsSecondRound/SpanningTreeRetention.md).
+<!-- frontier-theorems-second-round:end -->
