@@ -4584,3 +4584,8 @@ The eight results have written proofs. Three auxiliary integer identities were c
 <!-- near-miss-resolutions:start -->
 - [Resolutions of four crossover near-misses](NearMissResolutions/README.md). Hidden (filtered, sequential) CHSH nonlocality of a fixed primitive stationary source is c.e.-complete. Border strength of det_n is at least (1-o(1))n^0.475 for all n and at least 3 for n >= 3; the Chow criterion is void for composite n. Read-two canonization iff P=NP extends to every hard library with a constant-free EQ_3 gadget, including NAE_k. Lex-first rank-2 completion over every F_q is FP^NP-complete, which makes rank 2 a sharp threshold. Written proofs, self-checked, not independently audited.
 <!-- near-miss-resolutions:end -->
+
+
+<!-- strength-partition-rank-crossovers:start -->
+- [Strength, partition rank and characteristic two](StrengthPartitionRankCrossovers/README.md). For the injective cubic E_{3,m}, strength, border strength, partition rank and border partition rank all equal m (m-1 when m=2 in k, and 3 in characteristic 2). For E_{d,m} there is a strength dichotomy by characteristic. Replacing the determinant by the permanent in the strength-vs-partition-rank families closes every gap outside characteristic 2 (relative to Xie's codimension theorem). Every integral tensor congruent to the six-row permanent mod 2, including the six-slot determinant tensor, has Segre border rank at least 32. Written proofs, self-checked, not independently audited.
+<!-- strength-partition-rank-crossovers:end -->
