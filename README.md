@@ -4438,3 +4438,8 @@ The eight results have written proofs. Three auxiliary integer identities were c
 <!-- rational-point-dimension-and-local-fields:start -->
 - [A dimension bound for rational-point decisions over number fields](RationalPointDecision/NormGuard.md), [Hasse failures in a fixed smooth family](RationalPointDecision/LocalHasse.md), and [decidability fragments over Laurent series](RationalPointDecision/Laurent.md). [Lean proofs of auxiliary algebraic and selection lemmas](RationalPointDecision/AlgebraicLemmas.md).
 <!-- rational-point-dimension-and-local-fields:end -->
+
+
+<!-- weighted-degrees-and-decision:start -->
+- [The optimal generalized Halperin conjecture](WeightedDegreesAndDecision/OptimalGeneralizedHalperin.md), with a sharp bound for weighted Artinian algebras in characteristic zero. [Laurent-series valuation sets](WeightedDegreesAndDecision/LaurentValuations.md), [exact interval reachability](WeightedDegreesAndDecision/IntervalReachability.md), and [a conditional number-field result assuming abc](WeightedDegreesAndDecision/ConditionalNumberFields.md). [Formal auxiliary lemmas](WeightedDegreesAndDecision/FormalLemmas.md).
+<!-- weighted-degrees-and-decision:end -->
