@@ -4463,3 +4463,8 @@ The eight results have written proofs. Three auxiliary integer identities were c
 <!-- endpoints-and-mellin-moments:start -->
 - [Endpoint periods, Hecke heights and central Mellin moments](EndpointMellinMoments/EndpointMoments.md), with an exact endpoint integration formula, a degeneracy-map criterion, and [a two-dilation description of moment vanishing](EndpointMellinMoments/TwoDilations.md). These written proofs apply in arbitrary rank. The implication from Mordell–Weil rank to exact complex central order remains open.
 <!-- endpoints-and-mellin-moments:end -->
+
+
+<!-- bsd-literature-review:start -->
+- [BSD literature review and Manin/Lens crosswalk](BSDLiteratureReview/README.md). The report covers the known rank and leading-term theorems, recent preprints and their evidence status, and the comparison with endpoint periods, finite-field chain counts, and Mellin moments.
+<!-- bsd-literature-review:end -->
