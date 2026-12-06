@@ -5355,3 +5355,8 @@ The formalized reduction shows that a polynomial-time canonizer for the padded-a
 <!-- bounded-width-extension:start -->
 - **Extension problems on sources of bounded width.** Fix a finite simply connected target and a dimension. On sources of bounded pathwidth the extension problem is NC^1-complete when the relevant homotopy groups are finite (and not all zero), in P when the target is rationally an H-space in that range, and otherwise undecidable, so the NP-complete cases disappear. Unconditionally, for finite homotopy, a one-pass algorithm on width w needs about w^2 bits of memory if the Postnikov stage is an H-space and 2^(cw) bits if not. With no width bound, the finite H-space case is complete for coMod_m logspace. Informal written proofs, self-checked, for review. [Proofs and scope](BoundedWidthExtension/README.md)
 <!-- bounded-width-extension:end -->
+
+
+<!-- manifold-extension-cutoffs:start -->
+- **Extension cutoffs of closed simply connected manifolds.** For a closed simply connected n-manifold Y, extending maps into Y from sources of dimension at most n is undecidable unless Y is rationally a product of odd spheres or has rational cohomology Q[x]/x^(k+1) tensor an exterior algebra on odd classes of total degree below |x|. The possible values of the undecidability cutoff are determined for every n up to a realisation question about rational projective spaces. For a fixed map f of spheres, deciding whether a class factors through f is c.e.-complete if f has nonzero Hopf invariant and decidable otherwise. Informal written proofs, self-checked, for review. [Proofs and scope](ManifoldExtensionCutoffs/README.md)
+<!-- manifold-extension-cutoffs:end -->
