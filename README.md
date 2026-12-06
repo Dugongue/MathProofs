@@ -4453,3 +4453,8 @@ The eight results have written proofs. Three auxiliary integer identities were c
 <!-- rank-four-cyclotomic-towers:start -->
 - [A first-layer test for rank stability in cyclotomic towers](RankFourCyclotomicTowers/Tower.md), applied to a rank-four elliptic curve over the rationals at five ordinary primes. [Complex zero counts](RankFourCyclotomicTowers/Complex4.md), [Fourier interpolation](RankFourCyclotomicTowers/Fourier4.md), [Selmer groups](RankFourCyclotomicTowers/Arithmetic4.md), [marked rational chains](RankFourCyclotomicTowers/Lens4.md), and [reproducible certificates](RankFourCyclotomicTowers/Verification.md). The order of the complex central zero remains two or four.
 <!-- rank-four-cyclotomic-towers:end -->
+
+
+<!-- relative-modular-periods:start -->
+- [Mordell–Weil rank as a relative modular period dimension](RelativeModularPeriods/RelativePeriods.md) for every rational elliptic curve, with [division fibres and arithmetic surfaces](RelativeModularPeriods/DivisionAndDivisors.md) and [a determination theorem for translated logarithmic cusp periods](RelativeModularPeriods/LogarithmicPeriods.md). These are written proofs; equality with the central analytic rank remains open in general.
+<!-- relative-modular-periods:end -->
