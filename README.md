@@ -4756,3 +4756,8 @@ Lean verifies the [tree path energy and cut jump inequalities](./EntropicTranspo
 <!-- manin-ray-rank-sequel:start -->
 [Intrinsic Manin ray observations](ManinRayRankSequel/README.md) recovers the universal ray observer from the first two ordinary rational-chain distance relations. The companion proofs give bounded-field stability, Cantor-Bendixson rank tests and exact deletion degrees.
 <!-- manin-ray-rank-sequel:end -->
+
+
+<!-- manin-unified-intrinsic-ray:start -->
+[Intrinsic rational rays and critical rank tests](ManinUnifiedRay/README.md) realizes the same intrinsic ray observer over every characteristic-zero field, with exact derivative witnesses and uniform single-simplex fillings on a fixed pair.
+<!-- manin-unified-intrinsic-ray:end -->
