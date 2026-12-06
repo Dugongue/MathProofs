@@ -5320,3 +5320,8 @@ The formalized reduction shows that a polynomial-time canonizer for the padded-a
 <!-- sparse-rank-one-sat:start -->
 - [Sparse rank-one equations for 3-SAT](SparseRankOneSAT/SparseRankOneSAT.lean). The Lean proof gives a bijection between satisfying idempotent assignments and normalized rank-one solutions over any commutative ring. Over a field the idempotent coordinates are Boolean.
 <!-- sparse-rank-one-sat:end -->
+
+
+<!-- short-solutions-polynomial-rings:start -->
+- **NP = D over F_q[t].** For every odd prime power q, each NP set of polynomials over F_q is the projection of one fixed polynomial equation over F_q[t]: members have solutions of polynomial degree, and non-members have no solutions of any degree. The proof does not use Yu's theorem over Z; Frobenius makes composition of polynomials Diophantine with short witnesses. Also, the Bhargava–Burungale definition of Z in Q forces exponentially long witnesses, and (given Yu) NP = D over Q holds iff Z has a definition in Q with short ones, which is open. Informal written proofs, self-checked, for review. [Proofs and scope](ShortSolutionsPolynomialRings/README.md)
+<!-- short-solutions-polynomial-rings:end -->
