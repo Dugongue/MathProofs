@@ -4468,3 +4468,8 @@ The eight results have written proofs. Three auxiliary integer identities were c
 <!-- bsd-literature-review:start -->
 - [BSD literature review and Manin/Lens crosswalk](BSDLiteratureReview/README.md). The report covers the known rank and leading-term theorems, recent preprints and their evidence status, and the comparison with endpoint periods, finite-field chain counts, and Mellin moments.
 <!-- bsd-literature-review:end -->
+
+
+<!-- selmer-division-fibres:start -->
+- [Selmer division fibres and the complex rank problem](SelmerDivisionFibres/README.md). The notes give a Frobenius law for finite Selmer witnesses, a stable-map realization of Selmer lifting tests, cyclotomic results, and exact Mellin orders for modular degeneracy pullbacks. The general complex BSD rank equality remains open.
+<!-- selmer-division-fibres:end -->
