@@ -4443,3 +4443,8 @@ The eight results have written proofs. Three auxiliary integer identities were c
 <!-- weighted-degrees-and-decision:start -->
 - [The optimal generalized Halperin conjecture](WeightedDegreesAndDecision/OptimalGeneralizedHalperin.md), with a sharp bound for weighted Artinian algebras in characteristic zero. [Laurent-series valuation sets](WeightedDegreesAndDecision/LaurentValuations.md), [exact interval reachability](WeightedDegreesAndDecision/IntervalReachability.md), and [a conditional number-field result assuming abc](WeightedDegreesAndDecision/ConditionalNumberFields.md). [Formal auxiliary lemmas](WeightedDegreesAndDecision/FormalLemmas.md).
 <!-- weighted-degrees-and-decision:end -->
+
+
+<!-- elliptic-marker-ranks:start -->
+- [Ranks of quadratic twists of the elliptic marker](EllipticMarkerRanks/Twists.md), including rank three over the rationals and rank 24 over an explicit multiquadratic field. [Rank from marked rational chains](EllipticMarkerRanks/Manin.md), [a Fourier sign criterion](EllipticMarkerRanks/Geometry.md), [Fermat cubic rank certificates](EllipticMarkerRanks/Selmer.md), and [verification code](EllipticMarkerRanks/Verification.md).
+<!-- elliptic-marker-ranks:end -->
