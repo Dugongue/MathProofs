@@ -5377,3 +5377,8 @@ Four prose proofs give consequences of Czupor’s published Lean results. [Dense
 <!-- marked-conic-chart:start -->
 - [Coefficient ideals in a marked conic chart](MarkedConicChart/ConicChart.lean). For every commutative ring R and every c in R, each ideal of R is recovered by extension to R[X,Y]/(XY-c) and contraction to R.
 <!-- marked-conic-chart:end -->
+
+
+<!-- manin72-formalization:start -->
+- [Manin Conjecture 7.2 and arithmetic over number rings](Manin72Formalization/Manin72.lean). Lean verifies the equivalence with undecidability of arithmetic gates over number rings, frame rigidity, computable enumerability, and the conversion from field polynomial systems to fraction equations. Many-one completeness follows from integer definability in number rings.
+<!-- manin72-formalization:end -->
