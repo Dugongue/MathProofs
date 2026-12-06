@@ -4594,3 +4594,8 @@ The eight results have written proofs. Three auxiliary integer identities were c
 <!-- fixed-padding-canonization:start -->
 - [A logspace canonical form for a four-generator word congruence](FixedPaddingCanonization/Proof.md). A direct normalization of marked words gives a canonical representative in a fixed residually finite monoid.
 <!-- fixed-padding-canonization:end -->
+
+
+<!-- canonization-extensions:start -->
+[From complete invariants to canonical forms](CanonizationExtensions/Main.md) proves the unrestricted collapse, bounded-ambiguity and total-search variants, hardness with grammar-compressed output, and a sharp randomized agreement threshold. The [two-generator companion](CanonizationExtensions/TwoGeneratorMonoids.md) proves the nilpotent realization and exponential finite-quotient bounds.
+<!-- canonization-extensions:end -->
