@@ -4805,3 +4805,8 @@ Lean verifies the [tree path energy and cut jump inequalities](./EntropicTranspo
 - [TorusCrossings](ManinWave5Lean/TorusCrossings.lean) proves the exact torus boundary-pair counts.
 - [ParabolicCrossings](ManinWave5Lean/ParabolicCrossings.lean) proves the exact count of distinct crossings for the irrational parabolic arrangement.
 <!-- exact-post-paper-manin-lean:end -->
+
+
+<!-- manin-four-problems:start -->
+[Four questions on subgroup products, nilmanifold loops and perfect kernels](ManinFourProblems/README.md) gives written proofs and two Lean-checked supporting lemmas.
+<!-- manin-four-problems:end -->
