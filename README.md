@@ -6002,3 +6002,9 @@ Hilbert's tenth problem with constant z over smooth and real-analytic functions 
 
 Entire solutions of a² − d(z)b² = 1 carry integer winding numbers; this package proves that any Diophantine definition over O(C) whose auxiliary unknowns have transcendence degree ≤ 1 contains, with each transcendental solution, a full coset of winding numbers, so neither the identity component ±exp(wO) nor any multiplicative relation on winding numbers can be defined that way. It also shows that defining the constant-exponent family {e^{cw}} for d = z² − 1 would make Z Diophantine and Hilbert's tenth problem over entire functions undecidable. Written proof, not independently audited. [Package](WindingNumbersOfEntirePellSolutions/)
 <!-- pell-winding-numbers-20261207:end -->
+
+
+<!-- twisted-tori-points-20261207:start -->
+### PolynomialPointsOnTwistedTori
+Polynomial points on a non-split norm-one torus a^2 - d(z)b^2 = 1 over Qbar(z), cut out by any affine model, form a computable finite union of cosets in the group of norm-one S-units: the jet conditions at bad points are t-adic balls, hence semilinear in the exponents, not Skolem-type. Their existence is decidable, and with the cited hyperbolic-component inputs H10 over C[z] is decidable for systems with generic fibre of dimension at most one, so Denef-type undecidability needs fibre dimension two. Written proof, not independently audited. [Package](PolynomialPointsOnTwistedTori/)
+<!-- twisted-tori-points-20261207:end -->
