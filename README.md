@@ -6268,3 +6268,9 @@ For a problem whose yes-set is a cylinder (Hilbert's tenth problem over any inte
 ### FineGrainedUndecidabilityICollapseTheorem
 Part I of a two-part synthesis on ranking undecidable Diophantine-type problems. One Collapse Theorem shows that degree, encoding-dependent generic and coarse behaviour, hard cores, randomness of solvability probabilities, information content, instance profiles and provable-completeness tiers all fail to stratify creative problems, with an exact accounting of which input each collapse needs (computable isomorphism of cylinders for three, mere c.e.-ness for two, effective inseparability plus a stated provability hypothesis for instance profiles, definitional dependence for the proof-theoretic tier). It lists what survives each collapse and corrects five overstatements found by cross-checking the underlying packages. Written proof, not independently audited. [Package](FineGrainedUndecidabilityICollapseTheorem/)
 <!-- fine-grained-undecidability-part1-20261207:end -->
+
+
+<!-- solution-count-levels-20261207:start -->
+### SolutionCountLevelsUnderSingleFoldRepresentations
+Exact arithmetical and Ershov levels of every solution-count problem {P : #P in M} (M computable): m-c.e.-complete when M changes finitely often and agrees at infinity, otherwise Sigma_2- or Pi_2-complete. Unconditional over polynomial rings D[T] (via Miller–Shlapentokh), and over N / Z conditional on the single-fold theorem (claimed in a 2026 preprint). Also: total height bounds for finitely-solvable equations are high over 0', "P is finite-fold" is Pi_3-complete, and "P is single-fold" is Pi_1-complete. Written proof, not independently audited. [Package](SolutionCountLevelsUnderSingleFoldRepresentations/)
+<!-- solution-count-levels-20261207:end -->
