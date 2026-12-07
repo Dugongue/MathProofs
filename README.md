@@ -5909,3 +5909,9 @@ How undecidability of Hilbert's tenth problem is inherited between fields. Algeb
 ### ProductPellLucasBranches
 Decides the product × Pell sub-stratum pq = t or pq = r, r² − dt² = 1 of three-product systems for every non-square d and every congruence condition with p, q units. On the t-branch the product adds no obstruction beyond the Pell torus itself; on the r-branch the only obstruction is an explicit 2-adic Kummer condition (odd primes never obstruct), computable via Schinzel's bound on abelian entanglement, recovering the earlier d = 2 result. Written proof, not independently audited. [Package](ProductPellLucasBranches/)
 <!-- product-pell-lucas-branches-20261207:end -->
+
+
+<!-- h10-over-fields-laws:start -->
+### HilbertTenthOverFieldsLaws
+Synthesis: is there an intrinsic attribute of a field that decides Hilbert's tenth problem? No single cutoff exists; instead three mechanisms (transparency under existentially invisible extensions, local-global transfer to algebraic plus local data, inheritance of hardness from a number field residue core) and three independent coordinates (algebraic part, local part, residue cores) account for the known decidable and undecidable fields. Includes the envelope Root ≤ H10 ≤ Root′ for algebraic fields, genericity of the decidable-relative-to-Root case, a table of what largeness, infinite ranks and non-Diophantine Z do and do not imply, and the residual open cases (number fields, Q^ab, F_p(t)). Summary of four companion packages; written proofs, not independently audited. [Package](HilbertTenthOverFieldsLaws/)
+<!-- h10-over-fields-laws:end -->
