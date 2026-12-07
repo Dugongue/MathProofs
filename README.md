@@ -6298,3 +6298,9 @@ The level of "P = 0 has infinitely many solutions in R" ring by ring. Over compu
 ### BoundedGaloisDataGovernFixedShapeHilbertTenth
 Over PAC fields of characteristic 0, the fragment of Hilbert's tenth problem with v unknowns and degree d is governed by the image of the absolute Galois group in Galois groups of permutation degree at most T(v, d). Non-uniform undecidability holds exactly when each bounded root datum is decidable but not uniformly. Every uniformly c.e. ascending sequence of degrees is realised by the fragments of a computable PAC field, including intermediate fragments under a 1-complete whole problem. Fragments are templates over every ring. Written proof, not independently audited. [Package](BoundedGaloisDataGovernFixedShapeHilbertTenth/)
 <!-- galois-fragments-20261207:end -->
+
+
+<!-- analytic-completeness-two-variables-20261207:start -->
+### AnalyticCompletenessOfDiophantineProblemsInTwoVariables
+Hilbert's tenth problem over entire functions on C² with the constants z₁, z₂, e^{2πiz₁}, e^{2πiz₂} is Σ¹₁-complete, and so is its analogue over entire functions on C_p² with z₁, z₂ and s(z_j) = ∏(1 − pⁿz_j). These problems are therefore not arithmetical. Modulo a function vanishing on a sequence of lines, the ring becomes a product of one-variable rings, and the crossing lines couple consecutive factors. In the plain language the same holds over C² if exponentials are Diophantine in one variable. Without coupling between points one only gets Π⁰₂. Written proof, not independently audited. [Package](AnalyticCompletenessOfDiophantineProblemsInTwoVariables/)
+<!-- analytic-completeness-two-variables-20261207:end -->
