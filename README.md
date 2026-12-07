@@ -5544,3 +5544,10 @@ The first version of [PolynomialMappingDegreeSets](PolynomialMappingDegreeSets) 
 
 [FewLeftUnknownsThreeToFive](FewLeftUnknownsThreeToFive): integer bilinear systems with r left unknowns. BLIN_1 is in P and BLIN_2 is NP-hard, so r = 3–5 are NP-hard. Deciding BLIN_3 would decide sums of three cubes, and curve-level effectivity (effective Mordell, Siegel, abc) does not suffice. BLIN_3 is stratified, with a Hasse principle on its main stratum in the linear cases. Pell-orbit encodings cannot read the exponent as an integer at r = 3. Sun–Xie cannot be re-encoded to five without a new sign gadget. None of r = 3, 4, 5 is settled. Informal written proofs, not independently audited.
 <!-- few-left-unknowns-three-to-five:end -->
+
+
+<!-- natural-proofs-barrier-tradeoff:start -->
+### The exponent in the algebraic natural-proofs barrier: trade-off and optimality
+
+[NaturalProofsBarrierTradeoff](NaturalProofsBarrierTradeoff): partly a negative report. The exponent 3/4 of [UnconditionalNaturalProofsBarrier](UnconditionalNaturalProofsBarrier) cannot be lowered to 1/2 with the present input: that folder already uses the Hamiltonian-cycle border bound of hexagon 2611.00954, an input exponent γ gives exactly the threshold 1/γ, and any improvement along the same route would itself prove a new permanent lower bound. Positive part: a general trade-off theorem, and a re-reading in which the degree-d slice of VNP has no equations of border size poly(N) for d → ∞ with d = o((log n)^(1/3)), for all large n. Checked consistent with the known efficient equations for bounded-coefficient points. Informal written proofs, not independently audited; conditional on the cited border lower bound, which is not independently refereed.
+<!-- natural-proofs-barrier-tradeoff:end -->
