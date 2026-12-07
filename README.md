@@ -5789,3 +5789,9 @@ Hilbert's tenth problem over entire functions O(C), one variable: entire solutio
 ### KulikovModelsModuloSemistableReduction
 K3 surfaces in mixed characteristic: Theorem D of the Resolution Lean project (as printed) supplies the semistable-reduction hypothesis of Hexagon 2612.00677, so every K3 surface over an excellent henselian DVR with perfect residue field acquires a Kulikov model after a finite extension, and the Chiarellotto–Lazda–Liedtke Néron–Ogg–Shafarevich criterion holds for every K3 surface, all p including 2 and 3. Conditional on the Resolution statements and published Takamatsu–Yoshikawa / Chiarellotto–Lazda–Liedtke. Written proof, not independently audited. [Package](KulikovModelsModuloSemistableReduction/)
 <!-- kulikov-models-mod-res-20261207:end -->
+
+
+<!-- lct-limits-char-p-20261207:start -->
+### LogCanonicalThresholdLimitsCharP
+Log canonical thresholds in characteristic p: log principalization (Resolution project Thm B(iii), as printed) gives the hypothesis of Hexagon 2612.00684; under it the closure of the set of thresholds T_{n,p} equals the set of thresholds of ideals in K[[x]], all rational, and germ and completion have equal threshold. Whether T_{n,p} is closed remains open. Written proof, not independently audited. [Package](LogCanonicalThresholdLimitsCharP/)
+<!-- lct-limits-char-p-20261207:end -->
