@@ -6408,3 +6408,9 @@ An abstract theorem behind the known Sigma^1_1-complete Diophantine problems: a 
 ### OperatorLadderOverEntireFunctions
 Hilbert's tenth problem over entire functions of one variable is open; this package sorts single additions to the language. The derivative, dilation f(az) by an algebraic non-root of unity, composition with z^d, or a named sin(πz) or 1/Γ each make it undecidable through one lemma (a Diophantine family of monomials gives N), while point evaluations, a constant predicate or rotation by a root of unity change nothing; the shift f(z+1) and named e^z stay open. Written proof, not independently audited. [Package](OperatorLadderOverEntireFunctions/)
 <!-- operator-ladder-20261207:end -->
+
+
+<!-- wirtinger-20261207:start -->
+### WirtingerDerivativesOverSmoothFunctionRings
+Hilbert's tenth problem with the constant z is decidable over smooth and over real-analytic complex functions on the plane; adding the holomorphic derivative ∂/∂z makes both undecidable, since z∂f = nf has a nonzero smooth solution only for n ∈ N (Taylor series plus a Laurent estimate). The antiholomorphic derivative alone instead defines the ring of entire functions, so its status sits above the open entire-function problem; one natural route to undecidability there is shown to fail. Written proof, not independently audited. [Package](WirtingerDerivativesOverSmoothFunctionRings/)
+<!-- wirtinger-20261207:end -->
