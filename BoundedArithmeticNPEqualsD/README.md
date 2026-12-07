@@ -31,6 +31,24 @@ So Diophantine equations drop out of the 1982 question. The question itself stay
 
 **Theorem 7 (unconditional, without x^{log x}).** Let S be the functions of linear growth computable in polynomial time and space n^{1−ε}. The set of all true universal sentences about functions in S does not prove MRDP. This set contains open induction. The method is Pollett's (see below).
 
+## Second round: limits, lower theories, barriers
+
+**Theorem 8 (where unconditional methods stop).** Let T_C be the set of all true universal sentences about the functions in a class C.
+- C = AC⁰ functions with x # y, with multiplication only as a relation x·y = z: T_C does not prove MRDP. It cannot even prove parity equivalent to an existential formula whose complement is also existential. The proof is a switching-lemma restriction and a short degree lemma: r zero tests of polynomials of degree d decide parity of m bits only if rd ≥ m/2.
+- The same with multiplication by factors of n^ε bits made total: T_C proves MRDP if and only if NP ⊆ TC⁰.
+- C closed under composition and bit-definitions, containing #, inside FP: T_C proves MRDP if and only if NP ⊆ C. So uniform TC⁰ gives NP ⊆ TC⁰, logspace gives NP ⊆ L.
+- Adding open induction to AC⁰ with # already gives every polynomial-time function, so that theory proves MRDP if and only if P = NP (not NP = TC⁰).
+- Without #, Theorem 7 extends to growth n·λ(n)^{O(1)} for any λ = n^{o(1)}, which covers x^{log log x}, and to nondeterministic space n^{1−ε}.
+- IΔ₀ plus all true universal sentences about functions with Δ₀ bits proves MRDP if and only if every Δ₀ set is Diophantine with polynomially bounded solutions.
+
+**Theorem 9 (below S¹₂).** VTC⁰ proves Theorem 1 with a bound on the solutions. For a bounded theory T ⊇ VTC⁰, Theorem 1 without bounds holds in T if and only if the graph of # is Diophantine in T. For the standard theories VC (C = TC⁰, NC¹, L, NL, NC², P): VC proves MRDP if and only if VC proves NP = C. VTC⁰ + bounded existential induction is T¹₂, and so is BASIC + bounded existential induction + "bitwise AND is total".
+
+**Theorem 10 (IΔ₀ with room).** A Diophantine system with no elliptic curve forces W ≥ 2^{(|V|−1)²/2} for all its solutions, provably in IΔ₀. With it, IΔ₀ proves MRDP for NP formulas at every x for which 2^{|x|^k} exists (k depends on the formula), and a semiring embedding between models of IΔ₀ preserves every polynomial-time predicate at such x.
+
+**Theorem 11 (consistent lower bounds).** For each k, T¹₂ plus all true ∀Σᵇ₁ sentences does not prove that every P^NP set has, at each length, a Diophantine definition with coefficients and solutions of n^k bits; also on every large length. S²₂ does not prove it for Σ₂ ∪ Π₂. Oracles show that P^NP cannot be lowered to NP ∪ coNP by relativizing arguments. Such arguments cannot reach MRDP: over all true universal sentences, unprovability with a free exponent is equivalent to NP ≠ coNP.
+
+**Theorem 12 (barriers and models).** With list queries, Theorem 1 relativizes. S₂(α) plus all true Π₁ sentences does not prove MRDP(α), yet for α = QBF a finite true theory interpretable in Robinson's Q does prove it, so arguments from incompleteness alone cannot give S₂ ⊬ MRDP. Existentially closed models of S₂ make coNP Diophantine, refute exp, and there is no model companion. Every infinite element of a countable model of S¹₂ becomes composite in a cofinal extension satisfying open induction with #.
+
 ## Where the proofs are
 
 | File | Content |
@@ -39,6 +57,10 @@ So Diophantine equations drop out of the 1982 question. The question itself stay
 | [Window.md](Window.md) | Theorem 6 |
 | [Consequences.md](Consequences.md) | Theorems 2–5; small numbers; other growth axioms; sufficient hypotheses |
 | [WithoutSmash.md](WithoutSmash.md) | Theorem 7 |
+| [Dictionary.md](Dictionary.md) | Theorem 8 |
+| [BelowS12.md](BelowS12.md) | Theorems 9, 10 |
+| [LowerBounds.md](LowerBounds.md) | Theorem 11 |
+| [Barriers.md](Barriers.md) | Theorem 12 |
 
 ## Why Theorem 1 needs two parts
 
@@ -47,8 +69,9 @@ Powers are described by Pell equations. A Pell solution only tells its index j m
 ## Scope and open ends
 
 - Checked twice by hand. The long polynomial identities in Window.md were also expanded exactly by a program. Parts of Core.md have a counterpart in the [Lean proof of NP = D](../ShortProofNPEqualsD/README.md), but §7.3 (sharply bounded quantifiers) has none.
-- Not known: whether anything weaker than S¹₂ proves Theorem 1; whether bounded existential induction with Ω₁ is T¹₂; whether S¹₂ ⊬ MRDP outright. The last is equivalent to "P ≠ NP is consistent with S¹₂".
-- The theory with x^{log log x} in place of x^{log x} (the other question of Gaifman and Dimitracopoulos) is not covered.
+- Not known: whether anything weaker than S¹₂ proves Theorem 1; whether bounded existential induction with Ω₁ is T¹₂ (reduced in BelowS12.md to proving that bitwise AND is total); whether S¹₂ ⊬ MRDP outright. The last is equivalent to "P ≠ NP is consistent with S¹₂".
+- The theory with x^{log log x} in place of x^{log x} (the other question of Gaifman and Dimitracopoulos) is covered only for true universal theories with small-space witnesses (Theorem 8), not for IΔ₀ + x^{log log x}.
+- Theorems 8–12 were each checked once by a second reader; Dictionary.md Prop 5(ii), BelowS12.md §3 and parts of Barriers.md §4 are sketches.
 
 ## Prior work
 

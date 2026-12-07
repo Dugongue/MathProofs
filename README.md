@@ -5347,7 +5347,7 @@ The formalized reduction shows that a polynomial-time canonizer for the padded-a
 <!-- short-proof-np-equals-d:end -->
 
 <!-- bounded-arithmetic-np-equals-d:start -->
-- **Bounded arithmetic proves NP = D.** Buss's theory S¹₂ proves that every NP formula is equivalent to one polynomial equation, with no bound on the solutions. Hence IΔ₀+Ω₁ proves the MRDP theorem exactly when it proves NP = coNP, which turns the 1982 question of Gaifman and Dimitracopoulos into a question about complexity classes (still open); S¹₂ proves MRDP exactly when it proves P = NP. The proof excludes long solutions by an elementary descent on t² = s⁴ − 2d⁴, replacing a theorem on heights of elliptic curves. Informal written proofs, self-checked, for review. [Proofs and scope](BoundedArithmeticNPEqualsD/README.md)
+- **Bounded arithmetic proves NP = D.** Buss's theory S¹₂ proves that every NP formula is equivalent to one polynomial equation, with no bound on the solutions. Hence IΔ₀+Ω₁ proves the MRDP theorem exactly when it proves NP = coNP, which turns the 1982 question of Gaifman and Dimitracopoulos into a question about complexity classes (still open); S¹₂ proves MRDP exactly when it proves P = NP. The proof excludes long solutions by an elementary descent on t² = s⁴ − 2d⁴, replacing a theorem on heights of elliptic curves. A second set of files locates where unconditional methods stop: AC⁰ with # and multiplication as a relation provably fails MRDP, while making n^ε-bit multiplication total turns the question into NP ⊆ TC⁰. Informal written proofs, self-checked, for review. [Proofs and scope](BoundedArithmeticNPEqualsD/README.md)
 <!-- bounded-arithmetic-np-equals-d:end -->
 
 
