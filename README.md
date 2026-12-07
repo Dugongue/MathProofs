@@ -6402,3 +6402,9 @@ Hilbert's tenth problem over entire functions of one variable: for polynomial sy
 ### CoupledProductPrincipleForAnalyticCompleteness
 An abstract theorem behind the known Sigma^1_1-complete Diophantine problems: a Diophantine coding of integer sequences with a Diophantine shift gives Sigma^1_1-hardness, with instances over entire functions on C^2 and C_p^2, Kronecker tilts, Z^N with shift and Witt vectors. The matching cap: products of compact or saturated factors with decidable existential theory, coupled by a shift, stay in Pi^0_1 (C^N, Z_p^N), and finite factors are decidable. Ordinal ranks of unsolvable instances are not bounded by the shape of the system: one fixed-shape family is cofinal for every Pi^1_1-norm. Written proof, not independently audited. [Package](CoupledProductPrincipleForAnalyticCompleteness/)
 <!-- coupled-product-20261207:end -->
+
+
+<!-- operator-ladder-20261207:start -->
+### OperatorLadderOverEntireFunctions
+Hilbert's tenth problem over entire functions of one variable is open; this package sorts single additions to the language. The derivative, dilation f(az) by an algebraic non-root of unity, composition with z^d, or a named sin(πz) or 1/Γ each make it undecidable through one lemma (a Diophantine family of monomials gives N), while point evaluations, a constant predicate or rotation by a root of unity change nothing; the shift f(z+1) and named e^z stay open. Written proof, not independently audited. [Package](OperatorLadderOverEntireFunctions/)
+<!-- operator-ladder-20261207:end -->
