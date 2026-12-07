@@ -6340,3 +6340,9 @@ Hilbert's tenth problem over computable fields takes exactly the c.e. Turing deg
 ### UniformVersusFixedShapeHilbertTenth
 Over PAC fields each fixed-shape fragment of H10 is sandwiched between bounded root sets and governed by bounded Galois quotients; a computable PAC field has 1-complete H10 while every fragment is decidable. A linked model of Z forces a Sigma1-hard fragment but not conversely, and K_Y[T] refutes the decidable-or-complete dichotomy for rings with a linked model of Z. Includes a realisation theorem for bounded root data. Internally audited, not human-reviewed. [Package](UniformVersusFixedShapeHilbertTenth/)
 <!-- paper-c-20261207:end -->
+
+
+<!-- fragseq-20261207:start -->
+### FragmentDegreeSequencesOfComputablePACFields
+Exact characterisation of the sequences of Turing degrees that fixed-shape fragments of H10 run through along a computable chain in computable fields: the ascending sequences with uniformly c.e. representatives, with the whole problem any c.e. degree above their join. Strictly ascending chains occur with the whole problem 1-complete or low; jumps can be placed at prescribed primes; explicit non-realisable sequences. Internally audited, not human-reviewed. [Package](FragmentDegreeSequencesOfComputablePACFields/)
+<!-- fragseq-20261207:end -->
