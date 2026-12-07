@@ -5567,12 +5567,12 @@ The first version of [PolynomialMappingDegreeSets](PolynomialMappingDegreeSets) 
 
 
 <!-- k0-var-not-reduced-20261206:start -->
-- [The Grothendieck ring of complex varieties is not reduced](GrothendieckRingNotReduced/README.md). A nonzero class x = [A_I] − [A] in K₀(Var_C) with x² = 0, where A is a complex abelian 6-fold whose endomorphism ring is a maximal order of a definite quaternion algebra of class number 2 and I is a non-principal ideal: Poonen's zero-divisor argument run where cancellation of projective modules fails. Inputs: Shimura 1963, strong approximation, Larsen–Lunts. Informal, for review, not independently audited; prior art searched for and not found.
+- [The Grothendieck ring of varieties is not reduced](GrothendieckRingNotReduced/README.md). Nonzero square-zero classes x = [I ⊗_O A] − [A] in K₀(Var_k), where End_k(A) = O is a maximal order of a definite quaternion algebra of class number ≥ 2 and I a non-principal ideal: Poonen's zero-divisor argument run where cancellation fails. Explicit over Q (a Weil restriction of a twisted CM elliptic curve, dimension 4) and over Q(i) (a surface); also over C and Q̄, with nilpotents of every order and minimal dimensions. Informal, for review, not independently audited; prior art searched for and not found.
 <!-- k0-var-not-reduced-20261206:end -->
 
 
 <!-- chatelet-function-fields-20261206:start -->
-- [Châtelet surfaces over global function fields, and undecidability of rational points](ChateletFunctionFields/README.md). The Hasse principle for Châtelet surfaces y² − az² = P(x) with P an irreducible quartic over global function fields of odd characteristic, by an elementary descent, a fibration into two-quadric intersections in P⁵, and Tian's theorem; with it, Poonen's 2009 undecidability of rational points on projective varieties holds over these fields. Informal, for review, not independently audited.
+- [Châtelet surfaces over global function fields, and undecidability of rational points](ChateletFunctionFields/README.md). Over global function fields of odd characteristic, Brauer–Manin is the only obstruction to the Hasse principle for every Châtelet surface (the Hasse-principle half of Colliot-Thélène–Sansuc–Swinnerton-Dyer), by class-field-theoretic descent, a fibration into two-quadric intersections in P⁵, and Tian's theorem; with it, Poonen's 2009 undecidability of rational points over these fields, with a repaired generic-smoothness step and an effectivity status stated exactly. Informal, for review, not independently audited.
 <!-- chatelet-function-fields-20261206:end -->
 
 <!-- bilinear-four-left-unknowns:start -->

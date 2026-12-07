@@ -2,6 +2,8 @@
 
 Status: informal written proofs, not independently audited. PROVED-MOD-RES means the argument uses a named statement of the Resolution Lean project as its LLM-written PDF expositions render it; see README.md.
 
+**Correction (third pass).** Integral characteristic-p cdh motivic cohomology already exists unconditionally (Bachmann–Elmanto–Morrow, arXiv 2508.09915). Duality, MVW 19.18 for general i and MVW 20.1 are not delivered by §3. A one-blowup resolution is not by itself a cdh cover; the fix is in MotivesThirdPass.md. Suslin homology equals higher Chow groups only for proper X. The exponential lower bound of §6 is an artefact of sparse encoding. See MotivesThirdPass.md.
+
 Labels as in the first pass. Published theorems used as inputs are cited by number. Where I cite from memory I say so.
 
 Ranked by value.

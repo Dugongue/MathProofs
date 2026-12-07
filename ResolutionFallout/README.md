@@ -23,6 +23,29 @@ only the overview PDF says the Lean closes them.
 characteristic 0 no regular centres (except in weak factorization), F-finite residue fields required, semistable
 reduction over one-dimensional bases only, nothing for non-reduced schemes.
 
+## Third pass
+
+| Result | Status | File |
+|---|---|---|
+| K₀(Var_Q) is not reduced (explicit abelian 4-fold); K₀(Var_k) not reduced for many characteristic-0 fields, with an abelian surface over Q(i); the C case without Shimura; Q̄; nilpotents of every order; minimal dimensions | PROVED (Q̄ on cited classical inputs) | [GrothendieckRingNotReduced](../GrothendieckRingNotReduced/README.md) |
+| Brauer–Manin is the only obstruction to the Hasse principle for all Châtelet surfaces over global function fields of odd characteristic | PROVED given Tian's theorem | [ChateletFunctionFields](../ChateletFunctionFields/README.md) |
+| Poonen §11 over function fields: generic-smoothness step repaired, non-isotriviality proved; effectivity rests on Szpiro/Kim, primary texts not read | see that package | ChateletFunctionFields/BrauerManin.md §B |
+| Hasse invariant of the Pfaffian–Grassmannian Calabi–Yau threefolds is nonzero for general W, for every p (Frobenius splitting of G(2,7) by the cyclic Plücker coordinates) | PROVED | MotivesThirdPass.md §1 |
+| L is a zero divisor in K₀(Var_{F̄_p}) for every p | PROVED-MOD-RES | MotivesThirdPass.md §2 |
+| The p-part of Geisser–Schmidt's tame class field theory, all dimensions | PROVED-MOD-RES | MotivesThirdPass.md §3 |
+| The exponential lower bound of RegularityAndMotives.md §6 is an artefact of sparse encoding (degree-1 centres with auxiliary variables); for reduced curves, blowing up the conductor gives the normalization | PROVED | MotivesThirdPass.md §4 |
+
+Corrections to RegularityAndMotives.md (second pass), from MotivesThirdPass.md:
+
+- Prior art: Bachmann–Elmanto–Morrow (arXiv 2508.09915) already construct, unconditionally and integrally in
+  characteristic p, a cdh-local motivic cohomology agreeing with Bloch's cycle complex on smooth varieties. What §3
+  still adds is Ext-vanishing for every homotopy-invariant sheaf with transfers.
+- Duality, MVW 19.18 for general i and the embedding of Chow motives (MVW 20.1) are NOT delivered: MVW cites the
+  needed Friedlander–Voevodsky results without proof, and Kelly's Z[1/p] argument does not work integrally. Open.
+- A one-blowup resolution is not by itself a cdh cover; MVW 13.26, 16.15, 16.19 need the non-isomorphism locus and
+  an induction on dimension. Repaired (PROVED-MOD-RES).
+- "Suslin homology = higher Chow groups" holds for proper X only; in general it is the Borel–Moore version.
+
 ## Second pass: the open questions
 
 A second pass attacked the open questions listed at the end of the first. Two of its results do not depend on the
