@@ -6334,3 +6334,9 @@ Solvability of polynomial systems over the entire functions on C^2 with the cons
 ### HilbertTenthIndexSetsAndDegreeSpectra
 Hilbert's tenth problem over computable fields takes exactly the c.e. Turing degrees, and its 1-degrees are exactly those of positive Boolean closures of c.e. sets, realised by pseudo-finite algebraic extensions of F_p and by algebraic PAC fields of characteristic 0. Over the uniform family of computable fields, "H10 decidable" and "H10 1-complete" are Sigma3-complete and "H10 Turing complete" is Sigma4-complete. Includes a computable pseudo-finite field whose H10 is computably isomorphic to H10(Z) but which interprets no Z. Internally audited, not human-reviewed. [Package](HilbertTenthIndexSetsAndDegreeSpectra/)
 <!-- paper-a-20261207:end -->
+
+
+<!-- paper-c-20261207:start -->
+### UniformVersusFixedShapeHilbertTenth
+Over PAC fields each fixed-shape fragment of H10 is sandwiched between bounded root sets and governed by bounded Galois quotients; a computable PAC field has 1-complete H10 while every fragment is decidable. A linked model of Z forces a Sigma1-hard fragment but not conversely, and K_Y[T] refutes the decidable-or-complete dichotomy for rings with a linked model of Z. Includes a realisation theorem for bounded root data. Internally audited, not human-reviewed. [Package](UniformVersusFixedShapeHilbertTenth/)
+<!-- paper-c-20261207:end -->
