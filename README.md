@@ -5551,3 +5551,10 @@ The first version of [PolynomialMappingDegreeSets](PolynomialMappingDegreeSets) 
 
 [NaturalProofsBarrierTradeoff](NaturalProofsBarrierTradeoff): partly a negative report. The exponent 3/4 of [UnconditionalNaturalProofsBarrier](UnconditionalNaturalProofsBarrier) cannot be lowered to 1/2 with the present input: that folder already uses the Hamiltonian-cycle border bound of hexagon 2611.00954, an input exponent γ gives exactly the threshold 1/γ, and any improvement along the same route would itself prove a new permanent lower bound. Positive part: a general trade-off theorem, and a re-reading in which the degree-d slice of VNP has no equations of border size poly(N) for d → ∞ with d = o((log n)^(1/3)), for all large n. Checked consistent with the known efficient equations for bounded-coefficient points. Informal written proofs, not independently audited; conditional on the cited border lower bound, which is not independently refereed.
 <!-- natural-proofs-barrier-tradeoff:end -->
+
+
+<!-- real-function-rings-hilbert-tenth:start -->
+### Hilbert's tenth problem for rings of real functions of two or more variables
+
+[RealFunctionRingsHilbertTenth](RealFunctionRingsHilbertTenth): for n ≥ 2 and R any of the continuous, C^k, smooth, real-analytic or Nash functions on Rⁿ, solvability in R of polynomial systems with coefficients in Z[x₁,…,xₙ] (plain ring language) is undecidable. One family of systems with 11 unknowns and 6 equations, indexed by group words, works for all five rings at once: the equations force a map of the plane into an open semialgebraic set with prescribed polynomial values on the unit circle, so solvability is the word problem of a fixed finitely presented group. Informal proof, checked once by hand; rests on Novikov–Boone and on the Whitney and Efroymson approximation theorems (cited, not re-read). One variable is open. Priority not established: only a light literature search was made.
+<!-- real-function-rings-hilbert-tenth:end -->
