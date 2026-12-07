@@ -5729,3 +5729,9 @@ Continuous sections of complex algebraic families over curves: decidable over sm
 ### RealAnalyticVersusSmoothOneComplexVariable
 The solvability chain Sol(C[z]) ⊊ Sol(O(C)) ⊊ Sol(C^ω) ⊊ Sol(C^∞) ⊊ Sol(C(C,C)) is strict: a disjoint-bump system is smoothly solvable but unsolvable in every integral domain of the interval (also Gevrey vs quasianalytic). In domain rings, H10 reduces effectively to systems with irreducible generic fibre. Decidability over O(C), C^ω, C^∞ remains open. Elementary; no novelty claimed. Written proof, not independently audited. [Package](RealAnalyticVersusSmoothOneComplexVariable/)
 <!-- real-analytic-vs-smooth-20261207:end -->
+
+
+<!-- product-pell-reciprocity-20261207:start -->
+### ProductPellReciprocityObstruction
+Three-product systems, product × Pell stratum: the instance pq = r, r² − 2t² = 1, 4 | t, p ≡ 3 (mod 8) has no integer solution yet is solvable modulo every n and over R (every prime divisor of r is ≡ 1 mod 8), so the integral Hasse principle fails in H_3 and any decision procedure there needs a reciprocity step. H_3 itself remains open. Elementary; no novelty claimed. Written proof, not independently audited. [Package](ProductPellReciprocityObstruction/)
+<!-- product-pell-reciprocity-20261207:end -->
