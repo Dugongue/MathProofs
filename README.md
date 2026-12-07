@@ -5635,3 +5635,10 @@ The first version of [PolynomialMappingDegreeSets](PolynomialMappingDegreeSets) 
 
 [MultiplicativeComplexityThresholds](MultiplicativeComplexityThresholds): the residual family of two product constraints, listed there as open with reasons why standard methods would not apply, is decidable by an elementary argument (TwoProductSystemsDecidable). Correction notes added at the top of README and Proof; the gap for products is 3 ≤ m* ≤ 107. The upper bounds 107, 54, 40 and the exchange rates are unaffected.
 <!-- multiplicative-complexity-thresholds-correction:end -->
+
+
+<!-- grothendieck-ring-nilradical:start -->
+### The nilradical of the Grothendieck ring of varieties
+
+[GrothendieckRingNilradical](GrothendieckRingNilradical): extends the non-reducedness of K₀(Var_C). The nilradical is not nilpotent and has rank 2^ℵ₀. Nilpotents among abelian varieties are exactly the non-cancellation differences, which need a multiplicity-one type III factor; the minimal dimension is 4. The two varieties are not derived equivalent. Some nonzero square-zero element is killed by L. K₀(Var_k) is non-reduced over Q, every number field, R, Q₂, Q_p (p ≥ 11), Q̄, and all algebraically or real closed fields of characteristic 0, using Weil restriction twisted by Swan's stably free modules. Open: survival after inverting L. Informal written proofs, not independently audited.
+<!-- grothendieck-ring-nilradical:end -->
