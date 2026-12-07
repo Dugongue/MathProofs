@@ -6414,3 +6414,9 @@ Hilbert's tenth problem over entire functions of one variable is open; this pack
 ### WirtingerDerivativesOverSmoothFunctionRings
 Hilbert's tenth problem with the constant z is decidable over smooth and over real-analytic complex functions on the plane; adding the holomorphic derivative ∂/∂z makes both undecidable, since z∂f = nf has a nonzero smooth solution only for n ∈ N (Taylor series plus a Laurent estimate). The antiholomorphic derivative alone instead defines the ring of entire functions, so its status sits above the open entire-function problem; one natural route to undecidability there is shown to fail. Written proof, not independently audited. [Package](WirtingerDerivativesOverSmoothFunctionRings/)
 <!-- wirtinger-20261207:end -->
+
+
+<!-- valueseq-20261207:start -->
+### ValueSequencesOfEntireSolutions
+Can one-variable entire solutions of polynomial systems couple neighbouring sites, as the lines of the two-variable exponential construction do? In spray-fibred (Oka) components values at any discrete set of sites are independent (free interpolation); Pell spins at the zeros of an unknown discriminant are free; in fibre dimension at most one, pattern sets on Z are finite unions of eventually-constant products plus a countable set, so the golden-mean shift is not representable while the full shift is. The obstruction extends to flexible-over-rigid families in any dimension and breaks exactly on non-Oka, non-hyperbolic fibres such as log Calabi-Yau surfaces. Written proof, not independently audited. [Package](ValueSequencesOfEntireSolutions/)
+<!-- valueseq-20261207:end -->
