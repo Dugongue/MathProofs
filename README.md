@@ -5867,3 +5867,9 @@ Classifies all entire solutions of a^2 − d(z) b^2 = 1 for square-free d of deg
 ### TameFieldsHilbertTenthTransfer
 One transfer theorem for the decidable side of Hilbert's tenth problem over fields. For a pseudo-S-closed field K of characteristic 0 (local-global principle relative to orderings and rank-one p-adic valuations at finitely many primes; includes PAC, PRC, PpC, real closed, p-adically closed, totally S-adic fields), H10(K) is truth-table equivalent to its local data: the algebraic part together with the places of the algebraic part lying under the local closures. The local coordinate is independent: for every set C of primes there is a PRC (hence large) field with computable root data and H10 of the Turing degree of C. Henselian towers, intermediate fields and function fields over a large bottom field have the H10 of the bottom. H10(Q((t))) is Turing equivalent to H10(Q) but not equal to it. With inseparable constants, root data does not determine H10 of a PAC field. Written proof, not independently audited. [Package](TameFieldsHilbertTenthTransfer/)
 <!-- tame-fields-h10-transfer:end -->
+
+
+<!-- positive-transitive-lp-20261207:start -->
+### PositiveTransitiveOperatorsOnLp
+Positive transitive operators on Lᵖ: adapting the construction of Hexagon 2612.00658 to every 1 ≤ p < ∞ (all steps re-derived; one averaging step redone with L¹ estimates), there is a positive contraction on Lᵖ[0,1] with spectral radius 0 for which every nonzero vector is cyclic. Hence an abstract Lᵖ-space carries a positive quasinilpotent operator without nontrivial closed invariant subspaces iff it is separable and atomless. Written proof, not independently audited. [Package](PositiveTransitiveOperatorsOnLp/)
+<!-- positive-transitive-lp-20261207:end -->
