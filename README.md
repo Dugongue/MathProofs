@@ -5558,3 +5558,9 @@ The first version of [PolynomialMappingDegreeSets](PolynomialMappingDegreeSets) 
 
 [RealFunctionRingsHilbertTenth](RealFunctionRingsHilbertTenth): for n ≥ 2 and R any of the continuous, C^k, smooth, real-analytic or Nash functions on Rⁿ, solvability in R of polynomial systems with coefficients in Z[x₁,…,xₙ] (plain ring language) is undecidable. One family of systems with 11 unknowns and 6 equations, indexed by group words, works for all five rings at once: the equations force a map of the plane into an open semialgebraic set with prescribed polynomial values on the unit circle, so solvability is the word problem of a fixed finitely presented group. Informal proof, checked once by hand; rests on Novikov–Boone and on the Whitney and Efroymson approximation theorems (cited, not re-read). One variable is open. Priority not established: only a light literature search was made.
 <!-- real-function-rings-hilbert-tenth:end -->
+
+<!-- bilinear-three-left-unknowns:start -->
+### Integer bilinear systems with three left unknowns
+
+[BilinearThreeLeftUnknowns](BilinearThreeLeftUnknowns): BLIN_r ≡ RGD_r for every r. BLIN_3 is exactly integral points on arithmetic log pairs over blow-ups of P²_Z. Instances with determinantal data of degree ≤ 2 are decidable, using arithmetic purity of strong approximation for Spin. Curve strata are decidable in genus 0, in genus 1 with integrality, and otherwise under Sha finiteness or Stoll's conjecture. A variable-base Lucas pair inside BLIN_3 shows its index only modulo a polynomial in the base. BLIN_3 itself remains open. Informal written proofs, not independently audited.
+<!-- bilinear-three-left-unknowns:end -->
