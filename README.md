@@ -5921,3 +5921,9 @@ Synthesis: is there an intrinsic attribute of a field that decides Hilbert's ten
 ### TwoCNFDirectSumAtMostOne
 2-CNF encodings of disjoint constraints: for majority-closed relations on disjoint inputs with no constant coordinate, the minimum 2-CNF size of the product is exactly the sum of the individual minima, however auxiliaries are shared. With Hexagon 2612.00621: AtMostOne on disjoint groups needs Σ c(n_g) ≥ Σ(2n_g + 4√n_g − ln n_g − 51) clauses; ExactlyOne with positive long clauses needs Σ(c(n_g)+1), tight. Written proof, not independently audited. [Package](TwoCNFDirectSumAtMostOne/)
 <!-- two-cnf-direct-sum-20261207:end -->
+
+
+<!-- homotopy-counts-fibrewise-20261207:start -->
+### HomotopyCountsAndFibrewisePrimeSpectra
+Extends FiniteHSpaceExtensionPrimeSpectra: in the finite H-space case the number of homotopy classes of extensions is |[X/A, W]_*|, independent of f, divisible only by primes in P_Y; fibrewise H-space stages have strictly cyclic idempotent fibrewise polymorphisms of every arity coprime to m_F, with prime spectrum ⊆ P_F (equality under a sphere-detection hypothesis). Rank-logic definability of the counts and of fibrewise lifting is conditional on Hexagon 2612.00692 / 2612.00676. Written proof, not independently audited. [Package](HomotopyCountsAndFibrewisePrimeSpectra/)
+<!-- homotopy-counts-fibrewise-20261207:end -->
