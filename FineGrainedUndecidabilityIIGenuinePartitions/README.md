@@ -31,7 +31,7 @@ The corrections found while cross-checking (C1–C8) are in Part I, §9; those r
 ## Open questions (top five of the ranked list)
 
 1. Finite-fold / single-fold Diophantine representations over Z (Π₂ rung for solution counts).
-2. Σ₁ versus Σ¹₁ for H10 over C⁰ germs at 0 ∈ R³, C^k rings, entire functions.
+2. Σ₁ versus Σ¹₁ for H10 over C⁰ germs at 0 ∈ R³, C^k rings, entire functions. (Since settled in one case: Σ¹₁-complete for entire functions of two variables with e^{2πiz₁}, e^{2πiz₂} in the language; see AnalyticCompletenessOfDiophantineProblemsInTwoVariables. Plain languages remain open.)
 3. Fragment dichotomy over Z: is every fragment decidable or 1-complete?
 4. Σ₁-completeness of H10 over every number field.
 5. A finitely generated or otherwise natural ring with H10 of intermediate degree.
