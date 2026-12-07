@@ -6027,3 +6027,9 @@ For every algebraic torus over C(z), split or twisted and of any rank, the Zaris
 ### ContinuousGermProblemsInThePlane
 Hilbert's tenth problem for germs at 0 in R^2 of continuous functions is decidable. The missing radial triviality comes from Coste's triviality theorem for semialgebraic families of functions (one-dimensional target), and the limit at the apex is handled by a shrinking tube parameter with the radius small compared with the tube. Together with undecidability for n >= 3 this settles the continuous germ dichotomy; semialgebraic witnesses suffice. Written proof, not independently audited. [Package](ContinuousGermProblemsInThePlane/)
 <!-- continuous-germs-plane-20261207:end -->
+
+
+<!-- two-product-positivity-20261207:start -->
+### TwoProductPositivityGenericCase
+Shows that a system with two product constraints and one genuine equation on the product values cannot have projection exactly N when the four factors of that equation are linearly independent: through each integer point of the quadric there are integral lines on which the output is affine, and vanishing of all slopes forces finitely many values. Together with earlier results this leaves only rank ≤ 3 genuine equations (squares, shared factors) as possible two-product definitions of N. Written proof, not independently audited. [Package](TwoProductPositivityGenericCase/)
+<!-- two-product-positivity-20261207:end -->
