@@ -6378,3 +6378,9 @@ Tilting the second exponential to e^{2 pi i(z_2 - omega z_1)} does not change th
 ### SurfaceFibresOverPolynomialRings
 Map of Hilbert's tenth problem over C[z] in generic fibre dimension 2. Components finite over products of hyperbolic curves and split tori have polynomial points of computably bounded degree, so they are decidable in every fibre dimension; full decidability in dimension 2 would settle integer solvability of two-variable equations (open); under an explicit effective function-field Vojta hypothesis all log-general-type components are decidable; and rank-one Pell tori with constant parameters embed Skolem-type zero problems. Written proof, not independently audited. [Package](SurfaceFibresOverPolynomialRings/)
 <!-- surface-fibres-20261207:end -->
+
+
+<!-- witt-vectors-20261207:start -->
+### DiophantineProblemsOverWittVectors
+Hilbert's tenth problem over the big Witt vectors W(Z) is exactly H10(Z) in the ring language, but becomes Sigma^1_1-complete once Verschiebung V_2 (or F_2 and V_2) is added; the same holds for p-typical Witt vectors over Z with F and V, every prime p. Dwork's congruences make the scaled differences of ghost coordinates free integers and Frobenius shifts them, reproducing the coupled-lines mechanism. Over Z_p coefficients the problem drops to Pi^0_1 by compactness. Written proof, not independently audited. [Package](DiophantineProblemsOverWittVectors/)
+<!-- witt-vectors-20261207:end -->
