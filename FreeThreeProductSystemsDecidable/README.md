@@ -35,7 +35,7 @@ Consequence: a hard H_3 instance, if one exists, has a linear relation among its
   and M. Kneser on indefinite forms in at least four variables.
 - J. Ax and S. Kochen; Yu. Ershov: decidability of the p-adic fields.
 - F. Grunewald and D. Segal; C. L. Siegel: single quadratic equations (through the decidability of H_2).
-- Builds on the packages BilinearUsesAndIsotopes and MultiplicativeComplexityThresholds and on the companion write-ups
+- Builds on the packages BilinearUsesAndIsotopes and MultiplicativeComplexityThresholds and on the packages
   TwoProductSystemsDecidable (decidability of H_2), ThreeProductSystemsStrata and ThreeProductGenusOneCurves (strata of
   H_3).
 
