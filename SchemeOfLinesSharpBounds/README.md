@@ -20,7 +20,8 @@ Full text: [Proof.md](Proof.md).
 | Necessary conditions N ≥ 3+⌈e/2⌉, d ≥ r+3, d ≥ 2N−3+r−e (Theorem D) | proved here |
 | Smooth curve of lines W of genus γ on a smooth degree-d threefold in P⁴ sweeping X∩G, deg G = g: 2(d−3)(γ−1) = dg(d²−4d+5), g > 3 + 2/(d−3), (d−3) divides 3g (Theorem E) | proved here; no prior statement located; agrees with the quartic (801) and the Dwork pencil (626) |
 | F₁ of a smooth quintic threefold is never a smooth curve; a smooth F₁ keeps n₀ ≡ 25 (mod 50) isolated lines (Theorem E.6) | proved here |
-| Minimal N for a smooth curve W: 3 iff W ≅ P¹ ⊔ P¹; 4 for Fano curves of quartic threefolds (genus 801) and possibly for curves from degree ≥ 6 with all component genera in an explicit sparse set (≥ 69); 5 otherwise, in particular for every connected curve of genus ≤ 68 (Corollary E) | proved here, using Debarre–Manivel connectedness |
+| Minimal N for a smooth curve W: 3 iff W ≅ P¹ ⊔ P¹; 4 for Fano curves of quartic threefolds (genus 801) and possibly for curves from degree ≥ 6 with all component genera in an explicit sparse set (≥ 86); 5 otherwise, in particular for every connected curve of genus ≤ 85 (Corollary E with Theorem F) | proved here, using Debarre–Manivel connectedness |
+| Degree ≥ 6: each line of such a family has a hyperplane tangent to X at d−2 of its points; for g < d the cutting hypersurface G is singular along the double curve and the swept surface has non-ordinary singularities; (d,g) = (6,4) and (7,4) are excluded (Theorem F) | proved here; existence of any example in degree ≥ 6 remains open |
 
 Consequences: on quartics every singularity of F₁ is a hypersurface singularity; no fixed N and no fixed d carries all singularity types; the minimal N is exactly 3 for reduced finite schemes and exactly 4 for curvilinear non-reduced finite schemes.
 

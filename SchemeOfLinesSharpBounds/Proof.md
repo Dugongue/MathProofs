@@ -11,7 +11,8 @@ Context: hexagon:2612.00619 proves that every projective scheme over an infinite
 - **Theorem B**: over C, F₁ of a smooth hypersurface can be non-reduced **exactly when d ≥ N ≥ 4**. Existence for all d ≥ N ≥ 4 is proved here. Impossibility is proved here for N ≤ 3, d ≤ 3 and d = 4; for 5 ≤ d ≤ N−1 it is **prior art: C. Yu, arXiv:2610.38812, Cor. 6.4** (preprint).
 - **Theorem C**: effective form of the existence theorem. No padding coordinates are needed; N = (r+1)(r+2)−1 with an explicit degree, and N can be lowered to κ(W)+3 (= 2 dim W + 3 for smooth W).
 - **Theorem D**: necessary conditions N ≥ 3 + ⌈e/2⌉, d ≥ r+3, d ≥ 2N−3+r−e, with the cases where upper and lower bounds meet.
-- **Theorem E** (§5a): for smooth curves the minimal N is **5**, except P¹ ⊔ P¹ (N = 3), the Fano curves of quartic threefolds (N = 4, genus 801), and possibly curves coming from threefolds of degree ≥ 6, whose components must have genus 1 + dg(d²−4d+5)/(2(d−3)) ≥ 69 (existence open). Quintic threefolds are excluded by a parity argument on 2875.
+- **Theorem E** (§5a): for smooth curves the minimal N is **5**, except P¹ ⊔ P¹ (N = 3), the Fano curves of quartic threefolds (N = 4, genus 801), and possibly curves coming from threefolds of degree ≥ 6, whose components must have genus 1 + dg(d²−4d+5)/(2(d−3)) ≥ 86 (existence open). Quintic threefolds are excluded by a parity argument on 2875.
+- **Theorem F** (§5b): further necessary conditions in degree ≥ 6. The two smallest cases (d,g) = (6,4), (7,4) are excluded; for g < d the swept surface cannot have ordinary singularities. **Existence in degree ≥ 6 is still open**; §5b lists the mechanisms tried.
 - **Not closed**: the exact minimal N for a given W between the bounds of C and D in dimension ≥ 2 and for fat points; for curves only the degree ≥ 6 existence question; and an additive term in the degree bound.
 
 ## 1. Notation
@@ -151,6 +152,37 @@ In particular **N_min(W) = 5 for P¹, for every elliptic curve, for every connec
 
 **What stays open.** Whether any smooth threefold of degree d ≥ 6 in P⁴ has F₁ equal to a smooth curve (equivalently whether the d ≥ 6 clause of Corollary E is empty). Such an X would carry a non-conical ruled surface S = X∩G with S non-normal, the lines being isolated in the first-order sense despite expected dimension 5−d < 0. No example and no exclusion is known to us.
 
+## 5b. Theorem F (degree ≥ 6: further necessary conditions; existence still open)
+
+Setting and notation of Theorem E; c := C·f = d+g−3, Δ := ν(C) = Sing S. Write C = C_vert + Σ m_iC_i with C_i horizontal, reduced, irreducible; n_i := C_i·f, δ_i := h·C_i. So Σ m_in_i = c and Σ m_iδ_i ≤ h·C = dg[g(d−3) − (3d−7)]/(d−3).
+
+**Theorem F.**
+1. (Equivalent form of the genus formula.) For any immersed scroll ν: P → P⁴ the genus formula is c₂(N_ν^∨(d)) = 0, the numerical condition for a degree-d hypersurface through ν(P) to be smooth along it.
+2. (Tangent hyperplane.) Every L ∈ W has a unique hyperplane H_L, the span of the tangent planes of S along L, and H_L is tangent to X at d−2 points of L (with multiplicity). Equivalently the Gauss image of L is a plane curve of degree d−1 with a (d−2)-fold point.
+3. (Conductor on a line.) With p, q the normal gradients of G, F along L and l the direction of motion, C∩f = div(q∧p), a section of O_L(d+g−3).
+4. (Secant bound.) If γ ≥ 1: a section component has δ_i ≥ 2, with δ_i = 2 only if W is hyperelliptic and the two conjugate lines meet on a fixed line; a component with n_i ≥ 2 has δ_i ≥ n_i + 2.
+5. (g < d.) If g < d then G is singular along all of Δ, a general L meets Δ in at most g−1 points, so Σ n_i ≤ g−1 and **C is non-reduced** (Σ (m_i−1)n_i ≥ d−2): S does not have ordinary singularities. (For g = d and Δ connected, G − cF is singular along Δ for a constant c.)
+6. (Exclusions.) **(d,g) = (6,4) and (7,4) do not occur.** Hence for d = 6: g ≥ 5; for d = 7: g ≥ 8; and for d = 6 either g ≥ 16 or S has non-ordinary singularities.
+
+*Proof.* (1) c(N_ν) = (1+h)⁵/c(T_P) gives c₁(N_ν) = 3h + (D+2γ−2)f, c₂(N_ν) = 5D + 6γ − 6, so c₂(N_ν^∨(d)) = D(d²−4d+5) − (2γ−2)(d−3). The differential of F along ν(P) is a section of N_ν^∨(d), nowhere zero iff X is smooth along ν(P).
+(2) The O summand of N_{L/X} ⊂ O(1)³ is a triple of linear forms l without common zero with l·q = 0; binary linear forms span 2 dimensions, so in suitable coordinates l = (l₁,l₂,0), and l₁q₁ + l₂q₂ = 0 forces q₁ = l₂r, q₂ = −l₁r with deg r = d−2. The hyperplane H_L ⊃ L dual to the third coordinate has X∩H_L singular exactly at the zeros of r.
+(3) p and q take values in l^⊥ ⊂ N^∨_{L/P⁴}, a rank-2 bundle of determinant O(−3); q∧p ∈ H⁰(O_L(d+g−3)) vanishes exactly where X and G are tangent or G is singular, i.e. on L∩Δ; its degree equals C·f.
+(4) δ_i = (deg of C_i → ν(C_i))·deg ν(C_i). A section with δ = 1 maps birationally to a line, so γ = 0. With δ = 2 it maps 2:1 to a line (a conic would again give γ = 0). If n_i ≥ 2, a general L meets Δ_i = ν(C_i) in n_i distinct points; Δ_i lies in no hyperplane T (else L ⊂ T for all L, S = X∩T, g = 1). A hyperplane through L and two further general points of Δ_i meets Δ_i in ≥ n_i + 2 points.
+(5) ∇G = a∇F along Δ with a ∈ H⁰(Δ_red, O(g−d)) (∇F vanishes nowhere, and X∩G is singular on Δ); g < d gives a = 0. For a general plane Π ⊃ L write G∩Π = L + R, deg R = g−1. R passes through every point of L∩Sing G. If L ⊂ R for general Π, G is singular along L for all L, so X∩G is non-reduced, contradiction. So #(L∩Δ) ≤ g−1; for general L this number is Σ n_i, while Σ m_in_i = d+g−3 > g−1.
+(6) (6,4): h·C = 8, c = 7, so Σ m_i(δ_i−n_i) ≤ 1; by (4) every component has δ_i − n_i ≥ 1, and ≥ 2 unless it is a section. So C_hor is a single reduced section, giving Σ m_in_i = 1 ≠ 7. (7,4): h·C = 14, c = 8, Σ n_i ≤ 3 by (5). Sections and bisections cost δ_i ≥ 2n_i, total ≥ 16 > 14; a trisection must be alone and 3 ∤ 8. Integrality ((d−3) | 3g) then gives g ≥ 8 for d = 7. The last claim: ordinary singularities force g ≥ d = 6 by (5), and then Theorem E.4 gives g ≥ 16. ∎
+
+**Consequences for Corollary E.** min ⋃_{d≥6} Γ_d rises from 69 to **86** (d = 6, g = 5); next candidates 103 (6,6), 149 (8,5), 151 (9,4), 183 (7,8). So N_min(W) = 5 for every connected smooth curve of genus ≤ 85.
+
+**Why existence is hard (mechanisms tried, with exchange rates).**
+- *Count.* Lines with h⁰(N) ≥ 1 form a locus of codimension d−4 in the incidence variety, which naively suggests codimension ≈ 2d−8 for X carrying a curve of them. This is misleading: at a known example the tangent space to the locus is the kernel of H⁰(O_{P⁴}(d)) → H⁰(W, Sym^{d−5}U ⊗ ω_W), and for the Dwork pencil the target has dimension 626. The examples are sporadic, not generic.
+- *Dwork mechanism.* For X_ψ = {Σ c_iL_i^d = ψ ΠL_i} lines are cut by Σ_i c_i m_{ij}^d = 0 (m_{ij} the Plücker-type brackets), and for odd d antisymmetry gives exactly one relation among these equations. That excess of 1 is what produces curves for d = 5 (expected dimension 0) and it is exactly d−5 short for d ≥ 6; the same holds for linear sections of higher-dimensional Dwork hypersurfaces.
+- *Sums of powers.* For X = Σ_{i≤d+1} c_iL_i^d every line is a join of Fermat sub-loci; positive-dimensional families are cones.
+- *Thom–Sebastiani.* A(x₀,x₁) + B(y) always has cone points, so F₁ is never a smooth curve; non-conical families would need a 1-parameter family of lines in P² cutting {B = 0} in projectively constant d-tuples, and for the binomial A this forces a cyclic-cover (pencil) structure, which is conical.
+- *Cyclic covers x₄^d = f.* Equivalent to a smooth surface Y ⊂ P³ of degree d, containing no line, whose total-contact lines form a curve B (for d = 4 this is the flecnodal picture: R of degree 80, γ_B = 201). Necessary: O_Y(g) = O_Y(dZ) for the contact curve Z, 2γ_B−2 = g(d−1) + 2g/(d−3), g ≥ 3d + 2d/(d−3), and Z meets the double curve of the ruled surface R. A cyclic cover of a cyclic cover always has cones.
+- *Symmetry.* A smooth hypersurface of degree ≥ 3 has finite automorphism group, so no family comes from a group orbit; quasi-homogeneous sextics (aI³ + bJ² on binary quartics) are singular along {I = J = 0}; generic Pfaffian threefolds are smooth but show no excess of lines.
+- *Planes.* If G is a cone with vertex a point or is swept by planes Π_b, then X∩Π_b is d distinct lines and W → B is étale of degree d; the split form on G̃ is a norm from W, and it must descend through the non-normal locus of G (any two planes in P⁴ meet). No solution found.
+- *Degeneration from cones.* On X₀ = A(x₀,x₁) + g(y) each cone curve is a double curve of F₁ with local ideal (α²u₂(β)), u₂ the second fundamental form of {g = 0}. The Dwork family is a deformation of this picture (2·250 = 50 cones × degree 5 × multiplicity 2). For d ≥ 6 a deformation X₀ + εH keeps a curve only if d−4 further equations α^a u_a + εc_a (3 ≤ a ≤ d−2) lie in the ideal of the first; no H found.
+
 ## 6. Remarks and no-gos
 
 1. **Cones never give reduced F₁.** For a cone over W ⊂ P^m with vertex p inside X, each ruling is pencil-type; F₁ carries a non-reduced structure on W with tangent spaces of twice the dimension. Cones produce non-reducedness (Theorem B.2); they cannot save ambient dimension for reduced W.
@@ -165,7 +197,7 @@ In particular **N_min(W) = 5 for P¹, for every elliptic curve, for every connec
 
 ## 7. Not closed
 
-1. **Exact N_min(W).** Between max(dim W, ⌈e/2⌉)+3 and κ(W)+3. Smooth curves: settled by Theorem E up to one question, whether a smooth threefold of degree ≥ 6 in P⁴ can have F₁ a smooth curve (components of genus in Γ_d, ≥ 69). Still unknown for fat points of embedding dimension 2 (4 vs 5) and for smooth W of dimension ≥ 2.
+1. **Exact N_min(W).** Between max(dim W, ⌈e/2⌉)+3 and κ(W)+3. Smooth curves: settled by Theorem E up to one question, whether a smooth threefold of degree ≥ 6 in P⁴ can have F₁ a smooth curve (components of genus in Γ_d, ≥ 86 after Theorem F). Not resolved in §5b: neither an example nor an exclusion. Still unknown for fat points of embedding dimension 2 (4 vs 5) and for smooth W of dimension ≥ 2.
 2. **Removing ℓ from the degree bound.** Needs the true codimension of {h : φ(h) = 0}, i.e. control of multisecant lines of S; conjecturally d ≥ 2N−3+max(1,ρ(W)) suffices for the product construction.
 3. **Theorem B, 5 ≤ d ≤ N−1** rests on a preprint and is over C; the independent proof here covers only d ≤ 4. Positive characteristic is untouched.
 4. Embedded components: none for d ≤ N, since F₁ is then a local complete intersection of pure expected dimension (d = 4 proved here; all d ≤ N by Yu, Cor. 6.4(i)). For d ≥ N+1 Theorem B only speaks of generic non-reducedness along a component.
