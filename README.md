@@ -6033,3 +6033,9 @@ Hilbert's tenth problem for germs at 0 in R^2 of continuous functions is decidab
 ### TwoProductPositivityGenericCase
 Shows that a system with two product constraints and one genuine equation on the product values cannot have projection exactly N when the four factors of that equation are linearly independent: through each integer point of the quadric there are integral lines on which the output is affine, and vanishing of all slopes forces finitely many values. Together with earlier results this leaves only rank ≤ 3 genuine equations (squares, shared factors) as possible two-product definitions of N. Written proof, not independently audited. [Package](TwoProductPositivityGenericCase/)
 <!-- two-product-positivity-20261207:end -->
+
+
+<!-- split-group-rigid-20261207:start -->
+### SplitGroupActionsAndRigidEntireWitnesses
+Over the ring of entire functions, any witness whose Zariski closure over C(z) carries G_a- or G_m-actions moving a coordinate can be deformed with fixed jets, so rigid coordinates lie in a split-group invariant ring. This excludes Danielewski surfaces x^n y = p(z,w), Koras–Russell threefolds, toric varieties and constant semi-abelian fibres as routes to a Diophantine definition of the exponential set {(c, e^{cz})}; non-isotrivial semi-abelian fibres and the main question stay open. Written proof, not independently audited. [Package](SplitGroupActionsAndRigidEntireWitnesses/)
+<!-- split-group-rigid-20261207:end -->
