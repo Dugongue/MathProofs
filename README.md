@@ -6322,3 +6322,9 @@ The semialgebraic section principle, which would make Hilbert's tenth problem ov
 ### WeihrauchDegreesOfDiophantineDecisionAndSearch
 Weihrauch classification of Diophantine decision and search. Over Z the list version of decision is LPO and its parallelisation lim, while one discrete system is strictly weaker; over entire functions on C^2 with one entire parameter, decision is chi_{Pi^1_1} and search is choice on Baire space, and the two are incomparable. Systems with exactly the halting set as solvable instances can have no hyperarithmetical search, and the witness subring of an omega-model is positive-existentially closed iff the model contains paths of computable ill-founded trees. Internally audited, not human-reviewed. [Package](WeihrauchDegreesOfDiophantineDecisionAndSearch/)
 <!-- weihrauchh10-20261207:end -->
+
+
+<!-- h10entire2-20261207:start -->
+### HilbertTenthOverEntireFunctionsInTwoVariablesIsAnalyticComplete
+Solvability of polynomial systems over the entire functions on C^2 with the constants z_j and exp(2 pi i z_j) is Sigma^1_1-complete, and likewise over p-adic entire functions on C_p^2 with z_j and s(z_j). Modulo exp(2 pi i z_2)-1 the ring is a product of one-variable rings, positive-existential formulas pass to the product line by line, and transverse lines code a path through a tree. Standalone paper with full proofs, conditional statements for the plain languages, and a Pi^0_2-complete uncoupled class. Internally audited, not human-reviewed. [Package](HilbertTenthOverEntireFunctionsInTwoVariablesIsAnalyticComplete/)
+<!-- h10entire2-20261207:end -->
