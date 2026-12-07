@@ -6522,3 +6522,9 @@ Hilbert's tenth problem over the ring of entire functions becomes undecidable wi
 ### LocalGlobalPrincipleAlongFibredTowers
 Tower principle for entire solutions. Let X → Y → C be a tower where X → Y is a bundle with connected elliptic fibres off E. Then an entire section of Y lifts to X iff it lifts locally at each of its possibly infinitely many crossings with E. This uses Forstnerič's ramified Oka principle with an infinite bad set, whose hypotheses were checked against the source. Classical multiplicity conditions are removed by root covers that keep the fibre dimension. The naive tower lemma, which allows horizontal ramification, would decide all of H10 over O(C) (Noether normalisation). Written proof, not independently audited. [Package](LocalGlobalPrincipleAlongFibredTowers/)
 <!-- towers-20261207:end -->
+
+
+<!-- commcomp-20261207:start -->
+### CommutingCompositionRungOverEntireFunctions
+Hilbert's tenth problem over the ring of entire functions becomes undecidable with the composition operator f -> f(z^2 + z), and more generally f -> f(P) for any algebraic P of degree at least 2 with a fixed point of root-of-unity multiplier, and for Chebyshev polynomials. The commuting equation f(P) = P(f) is quantifier-free, its entire solutions are the iterates of P (Baker growth argument, Ritt, Boettcher), and at a parabolic fixed point the iteration count is a Taylor coefficient. General P stays open. Written proof, not independently audited. [Package](CommutingCompositionRungOverEntireFunctions/)
+<!-- commcomp-20261207:end -->
