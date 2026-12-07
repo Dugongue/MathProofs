@@ -5825,3 +5825,9 @@ Corollaries of Hexagon 2612.00621, 2612.00653, 2612.00667: sharp size c(n)+1 for
 ### FrickeTwistsSeventeenHasseFailures
 Fricke twists of X_0(17), using only the quartic model from Hexagon 2612.00656: F factors as a norm from Q(√17), giving an elementary descent over Q(√17) with explicit 2-, 17- and p-adic tests. Infinite families of Hasse principle failures: C_{±17q} for every prime q ≡ 3 (mod 4), q ≡ 2, 8, 9, 15 (mod 17) (Reichardt-type quartic-residue criterion), and prime twists C_q via a Hecke-family criterion. The descent independently proves 33 of the paper's 57 failures, including all five rank-one cases. D = 53 remains open elementarily. Written proof, not independently audited. [Package](FrickeTwistsSeventeenHasseFailures/)
 <!-- fricke-twists-x017-hasse-20261207:end -->
+
+
+<!-- hexagon-nt-corollaries-20261207:start -->
+### HexagonNumberTheoryCorollariesDec2026
+Three corollaries of recent Hexagon number theory works: exact minimal eventual period b of the last nonzero base-b digit of nⁿ for b = 2^{2^s} (from 2612.00695, proved); Sz(2^k) is a Galois group over every number field for infinitely many odd k (conditional on 2612.00682); bounded runs of 0s / (ℓ−1)s in ℓ-adic expansions of ℓ-adic logarithms (conditional on 2612.00611). Written proof, not independently audited. [Package](HexagonNumberTheoryCorollariesDec2026/)
+<!-- hexagon-nt-corollaries-20261207:end -->
