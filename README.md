@@ -6384,3 +6384,9 @@ Map of Hilbert's tenth problem over C[z] in generic fibre dimension 2. Component
 ### DiophantineProblemsOverWittVectors
 Hilbert's tenth problem over the big Witt vectors W(Z) is exactly H10(Z) in the ring language, but becomes Sigma^1_1-complete once Verschiebung V_2 (or F_2 and V_2) is added; the same holds for p-typical Witt vectors over Z with F and V, every prime p. Dwork's congruences make the scaled differences of ghost coordinates free integers and Frobenius shifts them, reproducing the coupled-lines mechanism. Over Z_p coefficients the problem drops to Pi^0_1 by compactness. Written proof, not independently audited. [Package](DiophantineProblemsOverWittVectors/)
 <!-- witt-vectors-20261207:end -->
+
+
+<!-- weyl-integers-20261207:start -->
+### IntegersInTheWeylSkewField
+In the Weyl skew field D₁(C) = C(x)(∂) the integers are positive-existentially definable from the single named element x (equivalently ∂, or x∂): they are the eigenvalues of x d/dx on the definable subfield C(x). Hence Hilbert's tenth problem over D₁ has a negative answer and its existential theory is Σ₁-complete, the one-derivation complex case left open in Eggink's work on K(∂). The same holds for K(∂) whenever the only powers of x in K are integral, e.g. meromorphic or formal Laurent coefficients. Written proof, not independently audited. [Package](IntegersInTheWeylSkewField/)
+<!-- weyl-integers-20261207:end -->
