@@ -5951,3 +5951,9 @@ Three of the 19 hand-imposed positivity conditions on Sun's universal quadratic 
 ### ExponentialsAndTorusFibresOverEntireFunctions
 Hilbert's tenth problem over entire functions of one variable. If the family (c, e^{cz}) is Diophantine, then the integers are Diophantine and the problem is undecidable, because (e^z − 1) divides (e^{cz} − 1) exactly when c is an integer. Polynomial systems in units collapse to constant solutions in every fibre dimension, by Borel's theorem with rational coefficients. Witnesses built from split tori, lines or rank-one twisted tori can never pin down a single transcendental function, so any definition of the exponential family needs rigid witnesses of transcendence degree at least two on non-torus fibres. Written proof, not independently audited. [Package](ExponentialsAndTorusFibresOverEntireFunctions/)
 <!-- exponentials-torus-fibres-20261207:end -->
+
+
+<!-- space-curves-ck-20261207:start -->
+### DifferentiableFunctionsOnSpaceCurves
+A fibre-jet criterion for C^k extension from a real algebraic curve in any R^N: the transverse jets along each half-branch are unknowns subject to pointwise o-conditions, and Puiseux expansions supply smoothness along the curve. Consequently Hilbert's tenth problem for C^k germs and for C^k(X) is decidable for every real algebraic space curve, removing the planarity assumption of the earlier package. Written proof, not independently audited. [Package](DifferentiableFunctionsOnSpaceCurves/)
+<!-- space-curves-ck-20261207:end -->
