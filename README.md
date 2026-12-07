@@ -6081,3 +6081,9 @@ For Hilbert's tenth problem over real-analytic functions of one complex variable
 ### SectionsOfCurveFamiliesWithInfiniteMonodromy
 Continuous sections of algebraic curve families over projective curves with infinite monodromy. Local monodromies have Teichmüller translation length 0, so convex cocompact monodromy forces periodic local monodromy and a compact hyperbolic base orbifold; non-negative orbifold Euler characteristic forces finite monodromy. A central meridian obstruction built from the local tube data extends the Baykur–Hamada point-pushing obstruction to continuous sections and arbitrary degenerations, giving a two-sided semi-algorithm; decidability itself stays open. Written proof, not independently audited. [Package](SectionsOfCurveFamiliesWithInfiniteMonodromy/)
 <!-- sections-infinite-monodromy-20261207:end -->
+
+
+<!-- circle-bundles-classification-20261207:start -->
+### CircleBundlesOverSurfaceTimesTorusDegreeClassification
+Complete classification of circle bundles over a hyperbolic surface times a torus by degree-set finiteness: D(M,N) is finite for every source iff the torus part of the Euler class is nondegenerate and its top power is nonzero; in every other case (including all degenerate torus parts) shear-and-scale maps give self-maps of unbounded degree. Consequently no such bundle realises the set of integers at most 1 as a mapping degree set; partial extension to products of two surfaces times a torus. Written proof, not independently audited. [Package](CircleBundlesOverSurfaceTimesTorusDegreeClassification/)
+<!-- circle-bundles-classification-20261207:end -->
