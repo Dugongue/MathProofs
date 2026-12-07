@@ -5957,3 +5957,10 @@ Hilbert's tenth problem over entire functions of one variable. If the family (c,
 ### DifferentiableFunctionsOnSpaceCurves
 A fibre-jet criterion for C^k extension from a real algebraic curve in any R^N: the transverse jets along each half-branch are unknowns subject to pointwise o-conditions, and Puiseux expansions supply smoothness along the curve. Consequently Hilbert's tenth problem for C^k germs and for C^k(X) is decidable for every real algebraic space curve, removing the planarity assumption of the earlier package. Written proof, not independently audited. [Package](DifferentiableFunctionsOnSpaceCurves/)
 <!-- space-curves-ck-20261207:end -->
+
+
+<!-- free-three-product-systems-20261207:start -->
+### FreeThreeProductSystemsDecidable
+
+Three product constraints over Z with six independent argument forms (e.g. pq = ψ_1, rt − uv = ψ_2 with ψ_j affine in all six) are decidable. Proof by fibring over one argument with a Dirichlet-prime fibre value and strong approximation on the rank-4 quadric fibres (Colliot-Thélène–Xu), plus elementary CRT arguments for the two fully degenerate sub-cases; a hard H_3 instance, if any, must have a linear relation among its arguments. Written proof, not independently audited. [Package](FreeThreeProductSystemsDecidable/)
+<!-- free-three-product-systems-20261207:end -->
