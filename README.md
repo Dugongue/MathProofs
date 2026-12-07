@@ -6184,3 +6184,9 @@ For a sound theory T and a Sigma_1-complete problem (Hilbert's tenth problem ove
 ### HilbertTenthFunctionRingsAndProductSystemsIndex
 Index of 60 packages extending the bilinear undecidability programme: Hilbert's tenth problem over continuous, smooth and real-analytic functions of one complex variable is decidable, entire functions remain open (partial decidability, conditional undecidability route); real C^k on all real algebraic curves decidable; continuous germs decidable iff local dimension ≤ 2; three-product systems partially decided with Brauer–Manin explanations of Hasse failures; thresholds H_n ≥ 99, Q_k ≥ 51; new mapping degree set classes. Written proofs, not independently audited. [Package](HilbertTenthFunctionRingsAndProductSystemsIndex/)
 <!-- hilbert-tenth-function-rings-index-20261207:end -->
+
+
+<!-- h10-degrees-computable-fields-20261207:start -->
+### HilbertTenthDegreesOfComputableFields
+Post's problem for Hilbert's tenth problem: over computable fields, H10 takes exactly the computably enumerable Turing degrees, realised by algebraic extensions of F_p (via Lang–Weil) and by PAC algebraic fields of characteristic 0. The one-one degrees of H10 over computable fields correspond exactly to the c.e. positive-truth-table degrees. Assuming Bhargava–Burungale, every computably presentable subring of Q has 1-complete H10, so subrings of Q cannot solve Post's problem. Written proof, not independently audited. [Package](HilbertTenthDegreesOfComputableFields/)
+<!-- h10-degrees-computable-fields-20261207:end -->
