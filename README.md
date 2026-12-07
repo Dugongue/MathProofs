@@ -6444,3 +6444,9 @@ Linear systems over Z with two product constraints are decidable, now using only
 ### GrowthBoundsCutAnalyticHilbertTenthToSigmaTwo
 Over entire functions on C^2 with z_j and e^{2 pi i z_j}, H10 is Sigma^1_1-complete without growth restriction; any computable union of growth classes (exponential type, finite order, order below rho) is sigma-compact by Montel, which puts H10 in Sigma^0_2, and with these constants it is Sigma^0_2-complete via counter-machine runs with linearly growing data. The level does not depend on the order. Written proof, not independently audited. [Package](GrowthBoundsCutAnalyticHilbertTenthToSigmaTwo/)
 <!-- top-growth-20261207:end -->
+
+
+<!-- count99-20261207:start -->
+### UniversalProductCountReconciled
+The two product-count thresholds in circulation (107 and 99) are the same count before and after three proved sign savings, not rival counts. Sun's universal quadratic system is re-counted at 50 products line by line, the sign chase and savings are re-checked, and the result is: linear systems over Z with n product constraints are undecidable for n at least 99, conditional on Sun's preprint, while two products are decidable, so the threshold lies in [3, 99]. Written proof, not independently audited. [Package](UniversalProductCountReconciled/)
+<!-- count99-20261207:end -->
