@@ -5501,3 +5501,9 @@ Four prose proofs give consequences of Czupor’s published Lean results. [Dense
 
 [FewLeftUnknownsPinning](FewLeftUnknownsPinning): a negative report. Undecidability of integer bilinear systems with five left unknowns is not reached; every variant of the Sun–Xie construction examined costs six. Recorded for further work: a fixed form taking the value ±1 can replace the anchor (free when a Pell pair is present), solution sets are periodic along lines, systems whose right unknowns each occur in one row are decidable, and three left unknowns already contain the problem of ternary forms representing ±1. Informal written proofs, not independently audited; the cost count was read from an unaudited preprint.
 <!-- few-left-unknowns-pinning:end -->
+
+<!-- hexagon-manin-crossovers:start -->
+### Hexagon × Manin crossovers
+
+[HexagonManinCrossovers](HexagonManinCrossovers): results from Hexagon deposits crossed with the fixed-bilinear undecidability theorem. Fixed-B undecidability over Q for all B is equivalent to HTP being undecidable over all number fields. Noetherian algebras of GK dimension ≤ 1 and truncated free products have undecidable bilinear problems. A five-element monoid has undecidable functor extension in dimension 4. Kochen–Specker orthogonal representations in R³ with non-parallel vectors are ∃R-complete. Extension problems are definable in rank logic only at H-spaces. Over C every fixed bilinear problem is equivalent to Hilbert's Nullstellensatz. Informal written proofs, not independently audited; several clauses are conditional on unverified Hexagon works.
+<!-- hexagon-manin-crossovers:end -->
