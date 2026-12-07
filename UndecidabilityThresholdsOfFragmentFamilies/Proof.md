@@ -1,6 +1,6 @@
 # Undecidability thresholds of fragment families: laws, a non-collapse theorem, and the table
 
-Status: written proof, not independently audited. Informal mathematics. "BB" = assuming Bhargava–Burungale (arXiv 2611.16130): Z is Diophantine in Q.
+Status: written proof; internally audited by adversarial re-derivation on 2026-12-07; not human-reviewed (see the Audit section of README.md). Informal mathematics. "BB" = assuming Bhargava–Burungale (arXiv 2611.16130): Z is Diophantine in Q.
 
 ## 0. Definitions
 
@@ -15,7 +15,7 @@ Always θ ≤ θ_1 ≤ θ_T (componentwise; ∞ allowed).
 
 ## 1. Laws
 
-**Law 1 (monotonicity; PROVED, trivial).** If fragments are nested, P_{≤λ} ≤_1 P_{≤μ} for λ ≤ μ via the inclusion. So the set of undecidable grades is an up-set, and so is the set of Σ1-hard grades.
+**Law 1 (monotonicity; PROVED, trivial).** If fragments are nested, P_{≤λ} ≤_m P_{≤μ} for λ ≤ μ: the identity on instances of grade ≤ λ, and a fixed no-instance for the other inputs (the grading is computable). Corrected: the original said "≤_1 via the inclusion", which is not a reduction of sets on the whole instance space; ≤_1 follows when P_{≤μ} is a cylinder, as for H10 over a domain. So the set of undecidable grades is an up-set, and so is the set of Σ1-hard grades.
 
 **Law 2 (base dimension of germs is monotone; PROVED).** Let G_n(𝒞) be Hilbert's tenth problem for germs at 0 ∈ R^n of functions of class 𝒞 ∈ {C^0, C^k, C^∞, C^ω}. A system has coefficients in Z[x_1, …, x_n] and asks for germs y(x) with P(x, y(x)) = 0. The identity map on systems is a reduction G_n(𝒞) ≤_1 G_{n+1}(𝒞).
 
@@ -29,9 +29,11 @@ So the known facts "C^0 germs: n ≤ 2 decidable (ContinuousGermProblemsInThePla
 
 **Law 5 (template reduction is the right notion of "fragment-preserving"; PROVED).** "Is H_99 ≡ H_∞ by a product-count-preserving reduction?" A reduction r with count(r(x)) = count(x) maps H_∞ ∖ H_99 outside H_99, so the strict form is vacuous. The meaningful form is a template reduction: P ↦ U(code(P); x̄), with U a fixed system with ≤ 99 products and the instance code entering one coefficient. Sun's universal system (arXiv 2609.01594, §8, as used in ProductThresholdSignSavings, "input in one right-hand side") is such a template. So θ(H) ≤ θ_1(H) ≤ θ_T(H) ≤ 99 conditionally. The fragment dichotomy conjecture (§4) would give θ(H) = θ_1(H).
 
-**Law 6 (transfer along linked models; PROVED).** Let S be a domain of characteristic 0 with a linked Diophantine model of Z, with domain arity k. Suppose each of the defining formulas (domain, equality, the graphs of + and ·, and the link) has at most w existential witnesses and degree at most e. Let U(a; x_1, …, x_ν) be a universal polynomial over Z with a straight-line program of s ring operations. Then the fragment of H10(S) with at most k(ν + s + 2) + w(ν + s + 3) unknowns and degree at most e is Σ1-hard, by a single template.
+**Law 6 (transfer along linked models; PROVED).** Let S be a domain of characteristic 0 with a linked Diophantine model of Z, with domain arity k. Suppose each of the defining formulas (domain, equality, the graphs of + and ·, and the link) has at most w existential witnesses and degree at most e. Let U(a; x_1, …, x_ν) be a universal polynomial over Z with a straight-line program of s ring operations. Then the fragment of H10(S) with at most k(ν + s + 3) + w(ν + s + 4) unknowns and degree at most e is Σ1-hard, by a single template.
 
-*Proof.* Represent each of the ν unknowns, each of the s intermediate results, the parameter a (via the link) and the constant 0 by k-tuples. That gives ν + s + 2 tuples. The conditions are: one domain condition per unknown (ν), one operation graph per program step (s), the link, the definition of 0, and the final equality of the output with 0. That gives at most ν + s + 3 conditions, each with at most w witnesses. Conjunctions become systems, so the degree stays ≤ e. ∎
+*Proof.* Represent each of the ν unknowns, each of the s intermediate results, the parameter a (via the link) and the constants 0 and 1 by k-tuples. That gives ν + s + 3 tuples. The conditions are: one domain condition per unknown (ν), one operation graph per program step (s), the link, the definitions of 0 and 1, and the final equality of the output with 0. That gives at most ν + s + 4 conditions, each with at most w witnesses. Conjunctions become systems, so the degree stays ≤ e. Each defining formula is assumed given as a single system (no disjunction); otherwise e must be replaced by the degree after the product trick. ∎
+
+Corrected: the count originally omitted the constant 1, which a straight-line program for a polynomial with a nonzero constant term needs (it cannot be produced from a and the unknowns by ring operations); the bound was k(ν + s + 2) + w(ν + s + 3). The Q example below is unaffected because there the operations, the link and the constants are literal.
 
 Example (BB). If Z = { x ∈ Q : ∃ y_1 … y_w, g(x, ȳ) = 0 } then k = 1, the operations are literal (no witnesses), and the link is literal. So H10(Q) is Σ1-hard already with 11(1 + w) unknowns: Sun's 11-unknown universal equation, each unknown carrying a copy of g. Using a sum of squares this is a single equation. Over Q one unknown is decidable (rational root test), and two unknowns (rational points on curves) is open. So the gap for Q is [2, 11 + 11w − 1].
 

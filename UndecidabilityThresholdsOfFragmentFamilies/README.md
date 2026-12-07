@@ -1,6 +1,6 @@
 # UndecidabilityThresholdsOfFragmentFamilies
 
-**Status: written proof, not independently audited.** Statements marked BB assume Bhargava–Burungale (arXiv 2611.16130). Statements about product systems are conditional on Z.-W. Sun's universal system (arXiv 2609.01594).
+**Status: written proof; internally audited by adversarial re-derivation on 2026-12-07; not human-reviewed (see the Audit section of README.md).** Statements marked BB assume Bhargava–Burungale (arXiv 2611.16130). Statements about product systems are conditional on Z.-W. Sun's universal system (arXiv 2609.01594).
 
 Many undecidable problems come in graded families: number of unknowns, degree, number of products, fibre dimension, base dimension. This package sets up three thresholds for such a family and proves laws for them: monotonicity, a Myhill collapse, and transfer along Diophantine models. It shows that the undecidability threshold and the completeness threshold can differ, by an arbitrary amount. It also tabulates every threshold known for the problems under study, with its gap.
 
@@ -31,6 +31,24 @@ Strongest new statement (Theorem 2.1): the undecidability and completeness thres
 ## Weakest step
 
 Theorem 2.1 inherits Lemma 2.4 of GaloisSourcesOfUndecidability. That lemma bounds the degree of root queries by effective Bezout bounds (Heintz), which are cited and not re-derived. The table rows marked conditional inherit their conditions unchanged.
+
+## Audit (2026-12-07)
+
+Internally audited by adversarial re-derivation on 2026-12-07; not human-reviewed.
+
+| # | Verdict | Literature |
+|---|---|---|
+| Law 1 | GAP-REPAIRED (wording: "≤_1 via inclusion" replaced by an m-reduction sending out-of-grade inputs to a fixed no-instance; the up-set conclusion was always correct) | trivial |
+| Law 2 | VERIFIED (the reduction); the sharpness claim is VERIFIED-MODULO the two germ packages it cites, not re-audited here | — |
+| Law 3 | VERIFIED | trivial |
+| Law 4 | VERIFIED | CLASSICAL (Myhill) |
+| Law 5 | VERIFIED; the bound 99 is CONDITIONAL on Sun's preprint | — |
+| Law 6 | GAP-REPAIRED: the unknown count omitted the constant 1; corrected bound k(ν+s+3) + w(ν+s+4). The Q example is unchanged | NOT-FOUND-IN-LITERATURE (routine) |
+| Law 7 | VERIFIED (via GaloisSourcesOfUndecidability Lemma 0.4, audited) | — |
+| 2.1 | VERIFIED (fields F_{X,Y}: char 0, pseudo-finite, Galois group Ẑ, algebraic part Q̄(σ); X and Y carried by the conjugacy class of σ; full theory ≡_T X ⊕ Y by Ax) | NOT-FOUND-IN-LITERATURE |
+| 3 (table) | Rows for Z, Q, products, germs, C[z], O(C): quoted, not re-audited here (other packages); the Galois-source rows VERIFIED | per row |
+
+No statement was found false. The field of Theorem 2.1 is not computable; a computable field with the same separation (θ finite, θ₁ = ∞, whole problem 1-complete) is constructed in the package FragmentDegreeSequencesOfComputablePACFields, from BoundedGaloisDataGovernFixedShapeHilbertTenth Theorem 4.3 (as repaired in its audit) and an independent sequence of c.e. sets.
 
 ## Credits
 
