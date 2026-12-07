@@ -6262,3 +6262,9 @@ Synthesis and index of twelve packages on whether undecidable Diophantine-type p
 ### EncodingSpectraOfCylinders
 For a problem whose yes-set is a cylinder (Hilbert's tenth problem over any integral domain, solution-counting variants, product-system fragments), the asymptotic behaviours realised over all computable encodings are exactly those of the sets m-reducible to it. Consequences: a c.e. problem is creative iff every c.e. set appears exactly off a fixed density-zero set under some encoding; every undecidable cylinder, of any degree, has both a generically computable encoding and one with generic bound 0, so generic-case tiers of H10 are m-degree invariants. Written proof, not independently audited. [Package](EncodingSpectraOfCylinders/)
 <!-- encoding-spectra-cylinders-20261207:end -->
+
+
+<!-- fine-grained-undecidability-part1-20261207:start -->
+### FineGrainedUndecidabilityICollapseTheorem
+Part I of a two-part synthesis on ranking undecidable Diophantine-type problems. One Collapse Theorem shows that degree, encoding-dependent generic and coarse behaviour, hard cores, randomness of solvability probabilities, information content, instance profiles and provable-completeness tiers all fail to stratify creative problems, with an exact accounting of which input each collapse needs (computable isomorphism of cylinders for three, mere c.e.-ness for two, effective inseparability plus a stated provability hypothesis for instance profiles, definitional dependence for the proof-theoretic tier). It lists what survives each collapse and corrects five overstatements found by cross-checking the underlying packages. Written proof, not independently audited. [Package](FineGrainedUndecidabilityICollapseTheorem/)
+<!-- fine-grained-undecidability-part1-20261207:end -->
