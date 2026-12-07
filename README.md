@@ -5480,3 +5480,10 @@ Four prose proofs give consequences of Czupor’s published Lean results. [Dense
 
 [EntireFunctionsHilbertTenth](EntireFunctionsHilbertTenth): for every n >= 4, solvability in entire functions of n variables of polynomial systems over Z[z_1..z_n] is undecidable, in the plain ring language with no evaluation predicate. It comes from an undecidable extension problem for holomorphic maps from singular affine 4-folds into the quadric z^2 + uv = 1, through the Oka principle with interpolation; the only hardness input is DPRM. One variable is shown to be out of reach of the method. Informal written proof, not independently audited; it rests on the Oka principle for reduced singular Stein spaces as stated in Forstneric's surveys, and priority has had only light searches.
 <!-- entire-functions-hilbert-tenth:end -->
+
+
+<!-- polynomial-mapping-degree-sets:start -->
+### Mapping degree sets: polynomial images without a marking
+
+[PolynomialMappingDegreeSets](PolynomialMappingDegreeSets): for every one-variable integer polynomial q, the set {0} ∪ q(Z) ∪ −q(Z) is the set of mapping degrees between two closed oriented 8-manifolds; in particular {±n²}, which contains no infinite arithmetic progression. Conditional on the existence of a closed hyperbolic 3-manifold with first Betti number 2 and no isometries, for which no source was found. Only symmetric sets arise; squares without signs, primes and general computably enumerable sets remain open. Informal written proof, not independently audited.
+<!-- polynomial-mapping-degree-sets:end -->
