@@ -5933,3 +5933,9 @@ Extends FiniteHSpaceExtensionPrimeSpectra: in the finite H-space case the number
 ### ConjugationRackRecognition
 Recognising braid-equation solutions from skew braces (Hexagon 2612.00662) in the case of trivial left actions, i.e. deciding whether a rack is the conjugation rack of a group on the same set: exact criterion via Hom(H_2(Q;Z), Z), decidable in quasi-polynomial time n^{O(log² n)} (so not NP-complete unless NP ⊆ QP) and polynomial when gcd(k, |H_2(Q)|) = 1. Written proof, not independently audited. [Package](ConjugationRackRecognition/)
 <!-- conjugation-rack-recognition-20261207:end -->
+
+
+<!-- planar-stellar-certificates-20261207:start -->
+### PlanarStellarCertificates
+Extends StellarCertificatesForPLProblems: an embeddable graph with n vertices and m edges has a stellar certificate of planarity of length ≤ n + 2(3n+3)(2^m − 1) (elementary); dimension 1 is linear. Polynomial bounds and lower bounds remain open. Written proof, not independently audited. [Package](PlanarStellarCertificates/)
+<!-- planar-stellar-certificates-20261207:end -->
