@@ -6462,3 +6462,9 @@ Settles whether the solvability probability of a c.e. problem under a computable
 ### CeilingTheoremsForHilbertTenthProblems
 A positivity ceiling: Sigma^1_n-presented rings have Sigma^1_n H10, Sigma^1_2 presentations give absolute H10, sigma-compact ones Sigma^0_2 and compact ones Pi^0_1. Beyond real presentations the ceiling fails: the parameter-free Sierpinski ring F_2^{R^2}/(V+H) satisfies 1=0 iff CH, and ultrapowers of Z with one named element have H10 equal to the trace of the ultrafilter on c.e. sets, with continuum many values. H10 sets are closed under conjunction (domains also disjunction), so d.c.e.-complete and co-d.c.e.-complete degrees are not realized. Written proof, not independently audited. [Package](CeilingTheoremsForHilbertTenthProblems/)
 <!-- top-ceiling-20261207:end -->
+
+
+<!-- top-zeroset-20261207:start -->
+### ZeroSetCriterionForAnalyticCompleteness
+H10 over entire functions on C^2 with z_1, z_2, s(z_1), s(z_2) is Sigma^1_1-complete whenever s is computable with infinitely many simple zeros D and the integers are Diophantine over (C; D); no shift on D is needed because the solution chooses the successor line. Examples: sin(pi z), 1/Gamma, z prod(1 - z/n^k), the Weierstrass sigma function of Z[i], and e^z - 1 with the constant pi. A single exponential, e^z without pi, and disc-type domains stay open. Written proof, not independently audited. [Package](ZeroSetCriterionForAnalyticCompleteness/)
+<!-- top-zeroset-20261207:end -->
