@@ -1,6 +1,8 @@
 # Mapping degree sets: polynomial images without a marking
 
-**Status.** Informal written proof, checked once by hand, not independently audited. The main theorems are **conditional** on hypothesis (H_P) below, for which no source was found. The conjecture that every computably enumerable set containing 0 is a mapping degree set remains open.
+**Status.** Informal written proof, checked once by hand, not independently audited. As first published, the main theorems were conditional on hypothesis (H_P) below. **Update:** (H_P) has been removed in [UnconditionalAndChiralDegreeSets](../UnconditionalAndChiralDegreeSets), so Theorems A and C hold given cited classical results. The conjecture that every computably enumerable set containing 0 is a mapping degree set remains open.
+
+**Correction.** The first version said that {±n²} lies outside every class realised in the literature because it contains no infinite arithmetic progression. That was wrong: {0} ∪ {n²} = D(CP², CP²) is classical (arXiv 2303.11922, Example 1.6), and arXiv 2607.27993 realises norm-form value sets with no infinite progression. What is added here is {0} ∪ ±q(Z) for every one-variable integer polynomial q, including non-multiplicative sets such as ±{n² + 1}.
 
 ## Results
 
@@ -22,7 +24,7 @@ The target is a principal 2-torus bundle over P × T³ and the source one over P
 
 ## Relation to earlier work
 
-Neofytidis–Wang–Wang (arXiv 2303.11922) posed the realisation problem; Costoya–Muñoz–Viruel (arXiv 2301.13719) and Neofytidis–Sun–Tian–Wang–Wang (arXiv 2505.16285) realise every finite set containing 0; Costoya–Muñoz–Valverde-Morales–Viruel (arXiv 2607.27993) give closure properties, and every infinite set they realise contains an infinite arithmetic progression. The set {±n²} contains none. That degree sets are computably enumerable is due to Löh–Uschold. Sullivan (Topology, 1975) is cited from memory.
+Neofytidis–Wang–Wang (arXiv 2303.11922) posed the realisation problem; Costoya–Muñoz–Viruel (arXiv 2301.13719) and Neofytidis–Sun–Tian–Wang–Wang (arXiv 2505.16285) realise every finite set containing 0; Costoya–Muñoz–Valverde-Morales–Viruel (arXiv 2607.27993) give closure properties and norm-form self-mapping degree sets. D(CPⁿ,CPⁿ) = {kⁿ} is classical. That degree sets are computably enumerable is due to Löh–Uschold. Sullivan (Topology, 1975) is cited from memory.
 
 ## Routes that fail (see the proof file for reasons)
 

@@ -5526,3 +5526,10 @@ Four prose proofs give consequences of Czupor’s published Lean results. [Dense
 
 [UnconditionalAndChiralDegreeSets](UnconditionalAndChiralDegreeSets): the rigidity hypothesis of [PolynomialMappingDegreeSets](PolynomialMappingDegreeSets) is removed, using the asymmetric hyperbolic manifolds of Belolipetsky–Lubotzky and a simplicial-volume bound, so {0} ∪ ±q(Z) is a mapping degree set of closed 8-manifolds for every one-variable integer polynomial q. New asymmetric sets: {0} ∪ {d² : d ≡ a (mod m)} is a degree set of closed 7-manifolds. A symmetrised polynomial image can never be {0} ∪ ±primes, and odd-rank torus designs give only symmetric sets. Informal written proofs, not independently audited; the Betti-number bound is read off from a proof in the cited paper and Sullivan's theorem is cited from memory.
 <!-- unconditional-and-chiral-degree-sets:end -->
+
+
+<!-- polynomial-mapping-degree-sets-correction:start -->
+### Correction to PolynomialMappingDegreeSets
+
+The first version of [PolynomialMappingDegreeSets](PolynomialMappingDegreeSets) said that {±n²} lies outside every class of mapping degree sets realised in the literature because it contains no infinite arithmetic progression. That was wrong: {0} ∪ {n²} = D(CP², CP²) is classical, and norm-form value sets without infinite progressions are realised in arXiv 2607.27993. The folder now says so; what it adds is {0} ∪ ±q(Z) for every one-variable integer polynomial q. Its hypothesis has been removed in [UnconditionalAndChiralDegreeSets](UnconditionalAndChiralDegreeSets).
+<!-- polynomial-mapping-degree-sets-correction:end -->
