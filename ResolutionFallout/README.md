@@ -23,7 +23,46 @@ only the overview PDF says the Lean closes them.
 characteristic 0 no regular centres (except in weak factorization), F-finite residue fields required, semistable
 reduction over one-dimensional bases only, nothing for non-reduced schemes.
 
-## Results
+## Second pass: the open questions
+
+A second pass attacked the open questions listed at the end of the first. Two of its results do not depend on the
+Resolution project at all.
+
+| Result | Status | File |
+|---|---|---|
+| K₀(Var_C) is not reduced: x = [A_I] − [A] is a nonzero square-zero element, for A a complex abelian 6-fold with End(A) a maximal order of a definite quaternion algebra of class number 2 and I a non-principal ideal. Inputs: Shimura 1963, strong approximation, Larsen–Lunts. Prior art searched, none found | PROVED on classical inputs; not independently checked | GrothendieckRingNilpotents.md, Thm 3 |
+| Nilpotents in K₀(Var_k) for k ⊇ F̄_p for every prime p | x² = 0 PROVED; x ≠ 0 PROVED-MOD-RES | GrothendieckRingNilpotents.md, Thm 4 |
+| Hasse principle for Châtelet surfaces y² − az² = P(x), P an irreducible quartic, over global function fields of characteristic > 2 (elementary descent, linear sections, then Tian, Duke 2017) | PROVED given Tian's theorem | ChateletAndRationalPoints.md, Thm A |
+| Poonen's undecidability over such fields: no algorithm for projective geometrically integral varieties all of whose rational points are smooth | PROVED (Poonen's §11 effectivity remarks taken from his text) | ChateletAndRationalPoints.md, Cor B |
+| The same for regular projective varieties, with no Châtelet hypothesis left | PROVED-MOD-RES | ChateletAndRationalPoints.md, Cor B(iii) |
+| Decidable region for smooth hypersurfaces over F_q(t): degree ≤ 2, n + 1 > d², cubics with n ≥ 5 and p ≥ 7 | PROVED | ChateletAndRationalPoints.md, Thm D |
+| Existential theory of the adèle ring of a global function field with constants from the field is decidable; bilinear systems are decidable over the adèles and undecidable over the field, so the undecidability sits in the failure of the Hasse principle | PROVED-MOD-RES (uses Dittmann–Fehm, arXiv 2401.11930) | ModelTheoryRound2.md, Thm A1, A2 |
+| Igusa's zeta function over F_q((t)) is computable for f over F_q(t) | PROVED for n ≤ 3; PROVED-MOD-RES for n ≥ 4 | ModelTheoryRound2.md, Thm D |
+| (R4) for large fields that are locally F-finite-separable | PROVED-MOD-RES | ModelTheoryRound2.md, Thm B1 |
+| The singular locus of a finite-type scheme over Z, O_K or a finitely generated field is computable (Hochster–Jeffries criterion) | PROVED | RegularityAndMotives.md, §1 |
+| Arithmetic resolution over Z and O_K is computable by certificate search | PROVED-MOD-RES | RegularityAndMotives.md, §2 |
+| Voevodsky's Theorem 4.1.2 holds integrally in characteristic p (resolution makes schemes cdh-locally smooth; Cisinski's cdh descent replaces towers of smooth blowups) | PROVED-MOD-RES on cited machinery; each downstream consequence needs a line-by-line check | RegularityAndMotives.md, §3–§4 |
+| Hacon–Witaszek's resolution input for the 4-fold MMP is met by strict log resolution | PROVED-MOD-RES | RegularityAndMotives.md, §5 |
+| Lower bound: every resolving centre of y² = x^(2k+1) has a generator of degree ≥ k | PROVED | RegularityAndMotives.md, §6 |
+
+Corrections to the first pass:
+
+- MotivicFallout.md, remark after Theorem 2.4: the claim that an integral Chow-motive measure detects the
+  supersingular class is false (every measure additive on abelian varieties kills it). The theorem itself stands.
+- Rationality of Igusa's zeta function over F_q((t)) was already available for n ≤ 3 from Cossart–Jannsen–Saito;
+  the first-pass theorem is new only for n ≥ 4.
+- Effectivity.md's two conditional scope items (regularity over F_q(t) and over Z) are now proved.
+- "What does not follow" below lists integral Friedlander–Voevodsky motives as not delivered. The tower hypothesis
+  is indeed not delivered, but RegularityAndMotives.md §3 argues the theory does not need it.
+
+Still open after the second pass: an unconditional proof that the characteristic-p nilpotents are nonzero (needs an
+Albanese homomorphism on K₀(Var) built without weak factorization); whether L is a zero divisor in K₀(Var) over F̄_p
+(one statement about Frobenius on H³(O) of the Pfaffian–Grassmannian threefolds); the existential theory of the
+perfect hull of F_p((t)) with t, to which Q_p(p^{1/p^∞}) and Q_p(ζ_{p^∞}) reduce; the F_q(t) analogue of Poonen's
+question on smooth hypersurfaces; rational points on rationally connected varieties over Q_p^nr in dimension ≥ 3;
+the p-part of Geisser–Schmidt; principalization with regular centres in characteristic p.
+
+## Results of the first pass
 
 | Result | Status | File |
 |---|---|---|
@@ -61,14 +100,15 @@ ArithmeticGeometry.md, Lemma R2.2). Over Z and rings of integers it remains cond
 - "Resolve, then decide" as a decision method; undecidability from toric weak factorization; functorial resolution
   by search.
 
-## Open questions
+## Open questions after the first pass
 
-- Adèles of F_q(t) with t as a constant.
-- The Colliot-Thélène–Sansuc–Swinnerton-Dyer theorem over global function fields.
-- A decision procedure for regularity of finite-type Z-schemes.
-- An unconditional proof that the supersingular class [E₁] − [E₂] is nonzero in K₀(Var).
-- Principalization with regular centres in characteristic p.
-- Checking the used statements against the Lean source.
+- Adèles of F_q(t) with t as a constant. (Settled mod resolution in the second pass.)
+- The Colliot-Thélène–Sansuc–Swinnerton-Dyer theorem over global function fields. (The irreducible-quartic case is
+  proved in the second pass; the general theorem is not.)
+- A decision procedure for regularity of finite-type Z-schemes. (Settled in the second pass.)
+- An unconditional proof that the supersingular class [E₁] − [E₂] is nonzero in K₀(Var). (Still open.)
+- Principalization with regular centres in characteristic p. (Still open; shown not to follow from the project's statements.)
+- Checking the used statements against the Lean source. (Not done; we did not have the code.)
 
 ## Credits
 
