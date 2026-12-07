@@ -5533,3 +5533,8 @@ Four prose proofs give consequences of Czupor’s published Lean results. [Dense
 
 The first version of [PolynomialMappingDegreeSets](PolynomialMappingDegreeSets) said that {±n²} lies outside every class of mapping degree sets realised in the literature because it contains no infinite arithmetic progression. That was wrong: {0} ∪ {n²} = D(CP², CP²) is classical, and norm-form value sets without infinite progressions are realised in arXiv 2607.27993. The folder now says so; what it adds is {0} ∪ ±q(Z) for every one-variable integer polynomial q. Its hypothesis has been removed in [UnconditionalAndChiralDegreeSets](UnconditionalAndChiralDegreeSets).
 <!-- polynomial-mapping-degree-sets-correction:end -->
+
+
+<!-- mapping-degree-set-obstructions:start -->
+- [Which sets of integers are mapping degree sets? Obstructions and reductions](MappingDegreeSetObstructions/README.md). Sphere-and-Whitehead-product gadgets only give unions of ideals; an infinite "primitive" degree set needs inflexible but weakly flexible manifolds; connected-sum operations on such sets only give finite or progression-rich sets, so never {0} ∪ primes; no primitive sets in dimension 2 or for simply connected 4-manifolds. Isolates the open question whether any infinite primitive degree set exists. Elementary written proofs, self-checked, not refereed; main question open.
+<!-- mapping-degree-set-obstructions:end -->

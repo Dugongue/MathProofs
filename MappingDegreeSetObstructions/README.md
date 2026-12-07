@@ -1,0 +1,44 @@
+# Which sets of integers are mapping degree sets? Obstructions and reductions
+
+> **Status.** Short written proofs of elementary lemmas, a conditional reduction, and an analysis of open cases. Self-checked, not independently checked, not refereed. **The main question is not settled here.**
+
+For closed oriented n-manifolds M and N, D(M, N) is the set of degrees of maps M → N.
+
+## Background
+
+- Every D(M, N) is computably enumerable (Löh–Uschold, Prop. A.1).
+- Every finite set containing 0 is D(M, N) for simply connected M and N (Costoya–Muñoz–Viruel, [arXiv 2301.13719](https://arxiv.org/abs/2301.13719)).
+- Infinite arithmetic and geometric progressions, and explicit non-realizable sets, are open questions in [arXiv 2109.13790](https://arxiv.org/abs/2109.13790) and [arXiv 2303.11922](https://arxiv.org/abs/2303.11922).
+
+The natural conjecture is that the mapping degree sets are exactly the computably enumerable sets containing 0.
+
+## Results
+
+| | Statement | Status |
+|---|---|---|
+| 1 | **Cones.** The degree sets onto S² × S^p × S^q from the family in [MappingDegreeSets](../HomotopyDominationAndDegreeOne/MappingDegreeSets.md) are unions of ideals dZ. This is forced for every gadget built from spheres and Whitehead products, because all constraints are weight-homogeneous. | proved |
+| 2 | **Lemma P.** Call S *primitive* if no integer a with \|a\| ≥ 2 satisfies aS ⊆ S. If D(M, N) is infinite and primitive, then M and N are inflexible, and N is weakly flexible (some D(·, N) is infinite). | proved, elementary |
+| 3 | **Lemma AP.** Sets built from finite sets and cones by sums, intersections and translations, the operations available through connected sums, are finite or *AP-rich*: every element lies in an infinite arithmetic progression inside the set. So {0} ∪ {primes} and {0} ∪ {2^k} cannot arise this way. | proved, elementary |
+| 4 | **No primitive sets in low dimensions.** None in dimension 2. None for simply connected 4-manifolds, since by Duan–Wang every such target has self-maps of degree k² for all k. In dimension 3 the target must be a connected sum of at least two flexible prime manifolds. | proved (dims 2, 4); narrowing (dim 3) |
+| 5 | **Conditional reduction.** A fixed inflexible pair with a "unit" 2-sphere would realize every symmetric computably enumerable set containing 0. | conditional; the pair is not constructed |
+
+## The question this isolates
+
+**Does any infinite primitive mapping degree set exist?**
+- If not, {0} ∪ {primes} is an explicit, decidable set containing 0 that is not a mapping degree set. That answers Question 1 of arXiv 2303.11922 and refutes the conjecture above.
+- If so, the example is the first mechanism beyond cones, and the first step toward the conjecture.
+
+Infinite non-primitive sets that are not AP-rich do occur: D(CP², CP²) is the set of squares.
+
+## Files
+
+- [Notes.md](Notes.md): statements, proofs and the analysis of each route.
+
+## References
+
+- C. Costoya, V. Muñoz, A. Viruel, *Finite sets containing zero are mapping degree sets*, [arXiv 2301.13719](https://arxiv.org/abs/2301.13719).
+- C. Neofytidis, S. Wang, Z. Wang, *Realising sets of integers as mapping degree sets*, [arXiv 2109.13790](https://arxiv.org/abs/2109.13790).
+- *On the realisation problem for mapping degree sets*, [arXiv 2303.11922](https://arxiv.org/abs/2303.11922).
+- P. Derbez, H. Sun, S. Wang, *Finiteness of mapping degree sets for 3-manifolds*, [arXiv 1010.1638](https://arxiv.org/abs/1010.1638).
+- D. Crowley, C. Löh, *Functorial semi-norms on singular homology and (in)flexible manifolds*, [arXiv 1103.4139](https://arxiv.org/abs/1103.4139).
+- H. Duan, S. Wang, *Non-zero degree maps between 2n-manifolds*, [arXiv math/0402119](https://arxiv.org/abs/math/0402119).
