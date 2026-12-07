@@ -6292,3 +6292,9 @@ Product systems with n products at shape k = s − r are generically decidable f
 ### InfinitelyManyPointsAcrossRings
 The level of "P = 0 has infinitely many solutions in R" ring by ring. Over computable large perfect fields it collapses to Sigma_1, via an existential smooth-curve criterion, and is Sigma_1-complete whenever H10 is (PAC and pseudo-finite examples). It is Pi_2-complete unconditionally over every polynomial ring D[T] in characteristic 0 (via Miller–Shlapentokh), and over Z under finite-fold. For O_K, Q (assuming Bhargava–Burungale) and F_q[t] it is reduced to the existence of a finite-fold Diophantine model of N. Written proof, not independently audited. [Package](InfinitelyManyPointsAcrossRings/)
 <!-- inf-points-rings-20261207:end -->
+
+
+<!-- galois-fragments-20261207:start -->
+### BoundedGaloisDataGovernFixedShapeHilbertTenth
+Over PAC fields of characteristic 0, the fragment of Hilbert's tenth problem with v unknowns and degree d is governed by the image of the absolute Galois group in Galois groups of permutation degree at most T(v, d). Non-uniform undecidability holds exactly when each bounded root datum is decidable but not uniformly. Every uniformly c.e. ascending sequence of degrees is realised by the fragments of a computable PAC field, including intermediate fragments under a 1-complete whole problem. Fragments are templates over every ring. Written proof, not independently audited. [Package](BoundedGaloisDataGovernFixedShapeHilbertTenth/)
+<!-- galois-fragments-20261207:end -->
