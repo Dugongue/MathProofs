@@ -5705,3 +5705,9 @@ Mixed-sign computably enumerable mapping-degree sets: for m ≥ 3 and 2ρ ≢ 0 
 ### SmoothEntireFunctionsOneComplexVariable
 One complex variable, beyond continuity: finite-generic-fibre systems have only polynomial continuous solutions (decidable, uniform across C[z] ⊆ R ⊆ C(C,C)); Hölder ladder a^m b^n = z separates C(C,C) from C^∞/C^ω; Sol(C[z]) ⊊ Sol(O(C)) ⊊ Sol(C^ω) ⊆ Sol(C^∞) ⊊ Sol(C(C,C)); H10 over C[z, z̄] undecidable. Decidability over O(C), C^ω, C^∞ remains open. Written proof, not independently audited. [Package](SmoothEntireFunctionsOneComplexVariable/)
 <!-- smooth-entire-one-complex-variable-20261207:end -->
+
+
+<!-- three-product-genus-one-20261207:start -->
+### ThreeProductGenusOneCurves
+Three-product systems and genus-one curves: split-pencil rank-2 instances reduce to H_2 (closes every rank-1 degenerate stratum); a smooth genus-1 curve cut by two quadrics in the span of three rational products always has rational points (six planes cut it in rational points), so three-product presentations of 2-coverings of congruent-number curves exist only when the covering already has a point; the Lind–Reichardt curve has no three-product presentation. H_3 itself remains open. Written proof, not independently audited. [Package](ThreeProductGenusOneCurves/)
+<!-- three-product-genus-one-20261207:end -->
