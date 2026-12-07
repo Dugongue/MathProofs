@@ -1,6 +1,6 @@
 # Other fields, bounded chains, and reductions modulo primes
 
-> **Note added after a literature check.** Lemma B0: Poonen (JEMS 2009, Rem. 1.2(c)) records that R. Robinson's reduction from affine to homogeneous equations over Q extends to number fields with a real place. That argument was not obtained, and the compactification in Lemma B0 may be a function-field instance of it; only the completeness proof over R₀(t) should be read as specific to this chapter. The unary (NP) half of Theorem D has its group-theoretic core in Myasnikov–Nikolaev–Ushakov (arXiv:1302.5671): bounded membership in a fixed finitely generated subgroup of F₂ × F₂ is NP-complete.
+> **Note added after a literature check.** Lemma B0: Poonen (JEMS 2009, Rem. 1.2(c)) records that R. Robinson's reduction from affine to homogeneous equations over Q extends to number fields with a real place. That argument was not obtained. Lemma B0 is the R₀(t) analogue of the compactification theorem t:compact of hexagon:2612.00619 and of that reduction; only the completeness proof over R₀(t) should be read as specific to this chapter. The unary (NP) half of Theorem D has its group-theoretic core in Myasnikov–Nikolaev–Ushakov (arXiv:1302.5671): bounded membership in a fixed finitely generated subgroup of F₂ × F₂ is NP-complete.
 
 ## Summary
 

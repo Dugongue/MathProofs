@@ -1,6 +1,6 @@
 # Rank-one loci, tensor rank, and other standard tensor problems
 
-> **Note added after a literature check.** Theorem C is a corollary of Shitov (arXiv:1611.01559), Thm 2, where the tensor and the rank bound do not depend on the extension ring, together with a classical polynomial that has roots everywhere locally and none in Q. Theorem A is a tensor re-encoding of the orbit undecidability of Dixon (Canad. J. Math. 37, 1985) and Bogopolski–Martino–Ventura (Trans. AMS 362, 2010); see the note at the top of [LowOrderTensors](LowOrderTensors.md).
+> **Note added after a literature check.** Theorem C is a corollary of Shitov (arXiv:1611.01559), Thm 2, where the tensor and the rank bound do not depend on the extension ring, together with a classical polynomial that has roots everywhere locally and none in Q. Theorem A is a tensor re-encoding of the orbit undecidability recorded by Dixon (Canad. J. Math. 37, 1985, a remark after Mikhailova) and proved by Bogopolski–Martino–Ventura (Trans. AMS 362, 2010); see the note at the top of [LowOrderTensors](LowOrderTensors.md).
 
 ## Summary
 
@@ -74,7 +74,7 @@ In the conjugacy graph of β (x ~ y iff β(x,y) = 0, i.e. x and y are conjugate 
 
 ### Theorem B (Segre analogue of t:fano): PROVED (elementary; uses the paper's §2.1 degree argument)
 
-**Statement.** Let Y ⊂ P(V) be a closed subscheme cut out by quadrics Q₁..Q_k. By Mumford 1970 every projective scheme is such a Y after a Veronese re-embedding. Put B = V⊗K², C = V, and
+**Statement.** Let Y ⊂ P(V) be a closed subscheme cut out by quadrics Q₁..Q_k. By a classical result attributed to Mumford (1970; not read here), every projective scheme is such a Y after a Veronese re-embedding. Put B = V⊗K², C = V, and
  L = {M ∈ B⊗C = V⊗K²⊗V : each slice M_j ∈ Sym²V, ⟨Q_i, M_j⟩ = 0 ∀ i, j}.
 Then, scheme-theoretically, R(L) := Seg ∩ P(L) ≅ Y × P¹, embedded by O_Y(2)⊠O(1). Moreover F₁(R(L)) ≅ Y with universal line Y×P¹, and R(L) contains no planes.
 

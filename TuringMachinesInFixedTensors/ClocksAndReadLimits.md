@@ -1,5 +1,7 @@
 # Clocks faster than cubic, and what bounded time cannot read
 
+> **Note added later.** T5 is sharpened in [StrongClocks](StrongClocks.md), Theorem L-C: there no element of the free group outside the accepted language connects, the lower bound is elementary, and the preprint of Chornomaz–Wagner (arXiv:2304.07603, unrefereed) is used for the positivity check only. T2 has a counterpart for symmetric group machines with no sparsity hypothesis in [BlindRegisters](BlindRegisters.md) (Lemma H-B, Theorem H-C2). The remark recorded as candidate C12 (blind symmetric group machines compute cosets) is known for one-sided machines: Ganardi–Majumdar–Zetzsche, LICS 2022. The "route suggested" for a linear clock is made exact in StrongClocks: a strong clock is equivalent to a positive-cone generator of the same cost.
+
 ## Summary
 
 1. Faster clocks, partial: Chornomaz–Wagner's quasilinear S-machines DO give a per-input two-sided bound. For each ε > 0 and NTM M there is an S-machine with c_1(T_M(u)+|u|) − c_0 ≤ d_S ≤ c_2(T_M(u)+|u|)^{1+ε}, and d_S = ∞ off L(M). Via TimeFaithfulMachines Thm A this is least chain length on one smooth hypersurface H_{M,ε} (T5; PROVED MODULO CW 2304.07603 and SBR Lemma 3.1). On the bilinear map it follows through Theorem M-A of MachinesInBilinearMaps. Linear or polylog overhead: OPEN.
@@ -252,7 +254,7 @@ The present unconditional versions lose the factor 1+ε (CW) or 3 (SBR) in the e
 | C09 | op-log certified by one closed or bounded-time test | DEAD | K1 | T4 + T1(a) |
 | C10 | time-stamped letters | DEAD | K3 | reading the stamp is an exact read (T1); undirected counters are retraced |
 | C11 | superlinear lower bound for every gadget simulation | OPEN | — | T2 bounds isolated tests only; bulk verification escapes |
-| C12 | blind symmetric group machines | remark | K4 | closed paths at a state give a subgroup H_p of the storage group, paths p→q a coset; distance = word length in that coset w.r.t. loop effects, so linear clocks = distortion (TimeFaithfulMachines Thm C is the F×F case) |
+| C12 | blind symmetric group machines | known (Ganardi–Majumdar–Zetzsche, LICS 2022, for one-sided machines) | K0 | closed paths at a state give a subgroup H_p of the storage group, paths p→q a coset; distance = word length in that coset w.r.t. loop effects, so linear clocks = distortion (TimeFaithfulMachines Thm C is the F×F case) |
 
 ## 8. Open questions (ranked)
 
