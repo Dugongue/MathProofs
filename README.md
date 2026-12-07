@@ -6039,3 +6039,9 @@ Shows that a system with two product constraints and one genuine equation on the
 ### SplitGroupActionsAndRigidEntireWitnesses
 Over the ring of entire functions, any witness whose Zariski closure over C(z) carries G_a- or G_m-actions moving a coordinate can be deformed with fixed jets, so rigid coordinates lie in a split-group invariant ring. This excludes Danielewski surfaces x^n y = p(z,w), Koras–Russell threefolds, toric varieties and constant semi-abelian fibres as routes to a Diophantine definition of the exponential set {(c, e^{cz})}; non-isotrivial semi-abelian fibres and the main question stay open. Written proof, not independently audited. [Package](SplitGroupActionsAndRigidEntireWitnesses/)
 <!-- split-group-rigid-20261207:end -->
+
+
+<!-- product-pell-non-lucas-20261207:start -->
+### ProductPellNonLucasBranches
+For pq = alpha r + beta t on r^2 - d t^2 = 1 with residue conditions, in the non-Lucas case (the ideal (beta + alpha sqrt d) not Galois-stable), the only obstruction is a computable 2-adic Kummer condition on the pair (epsilon, omega = g'/g) and the 2-adic class of the index: it is proved necessary unconditionally and sufficient under an Artin-type hypothesis expected from GRH, giving a decision procedure that always certifies unsolvability. Written proof, not independently audited. [Package](ProductPellNonLucasBranches/)
+<!-- product-pell-non-lucas-20261207:end -->
