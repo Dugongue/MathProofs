@@ -6328,3 +6328,9 @@ Weihrauch classification of Diophantine decision and search. Over Z the list ver
 ### HilbertTenthOverEntireFunctionsInTwoVariablesIsAnalyticComplete
 Solvability of polynomial systems over the entire functions on C^2 with the constants z_j and exp(2 pi i z_j) is Sigma^1_1-complete, and likewise over p-adic entire functions on C_p^2 with z_j and s(z_j). Modulo exp(2 pi i z_2)-1 the ring is a product of one-variable rings, positive-existential formulas pass to the product line by line, and transverse lines code a path through a tree. Standalone paper with full proofs, conditional statements for the plain languages, and a Pi^0_2-complete uncoupled class. Internally audited, not human-reviewed. [Package](HilbertTenthOverEntireFunctionsInTwoVariablesIsAnalyticComplete/)
 <!-- h10entire2-20261207:end -->
+
+
+<!-- paper-a-20261207:start -->
+### HilbertTenthIndexSetsAndDegreeSpectra
+Hilbert's tenth problem over computable fields takes exactly the c.e. Turing degrees, and its 1-degrees are exactly those of positive Boolean closures of c.e. sets, realised by pseudo-finite algebraic extensions of F_p and by algebraic PAC fields of characteristic 0. Over the uniform family of computable fields, "H10 decidable" and "H10 1-complete" are Sigma3-complete and "H10 Turing complete" is Sigma4-complete. Includes a computable pseudo-finite field whose H10 is computably isomorphic to H10(Z) but which interprets no Z. Internally audited, not human-reviewed. [Package](HilbertTenthIndexSetsAndDegreeSpectra/)
+<!-- paper-a-20261207:end -->
