@@ -6165,3 +6165,10 @@ Hilbert's tenth problem with constant z over real-analytic functions of one comp
 ### EntirePointsOnSubvarietiesOfTwistedTori
 Existence of entire points on any closed subvariety of an algebraic torus over C(z), of any rank and twist, is decidable. Maximal cosets come from finitely many subtori, and Brownawell–Masser plus maximality bounds the exponents of global units. The remaining constants are handled by elimination and a local–global principle with a prescribed quotient. Hence Hilbert's tenth problem over entire functions is decidable for all systems whose witnesses lie in a torus. Written proof, not independently audited. [Package](EntirePointsOnSubvarietiesOfTwistedTori/)
 <!-- entire-subvarieties-tori-20261207:end -->
+
+
+<!-- continuous-germs-singular-points-20261207:start -->
+### ContinuousGermProblemsAtSingularPoints
+
+H10 for germs of continuous functions is undecidable at every point of local dimension at least three of a semialgebraic set, singular or not, so continuous germ problems are decidable exactly when the local dimension is at most two. The proof replaces the round cone of the nonsingular construction by a horn-shaped tube around a Puiseux arc in the good region of a finite projection, using uniquely definable continuous roots as constants. Written proof, not independently audited. [Package](ContinuousGermProblemsAtSingularPoints/)
+<!-- continuous-germs-singular-points-20261207:end -->
