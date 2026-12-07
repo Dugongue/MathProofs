@@ -5699,3 +5699,9 @@ Three-product systems H_3: closed systems reduce to H_{n−1} (bounded partner, 
 ### SignSelectingDegreeSets
 Mixed-sign computably enumerable mapping-degree sets: for m ≥ 3 and 2ρ ≢ 0 (mod m), every c.e. A with 0 ∈ A ⊆ (ρ+mZ) ∪ mZ whose mZ-part is symmetric or one-signed is D(M,N) for closed oriented 8-manifolds (e.g. {0} ∪ (1+3Z), undecidable mixed-sign sets). Proved no-go: these methods cannot reach Z_{≤1}, which remains open. Inherits the conditions of the symmetric and one-signed packages. Written proof, not independently audited. [Package](SignSelectingDegreeSets/)
 <!-- sign-selecting-degree-sets-20261207:end -->
+
+
+<!-- smooth-entire-one-complex-variable-20261207:start -->
+### SmoothEntireFunctionsOneComplexVariable
+One complex variable, beyond continuity: finite-generic-fibre systems have only polynomial continuous solutions (decidable, uniform across C[z] ⊆ R ⊆ C(C,C)); Hölder ladder a^m b^n = z separates C(C,C) from C^∞/C^ω; Sol(C[z]) ⊊ Sol(O(C)) ⊊ Sol(C^ω) ⊆ Sol(C^∞) ⊊ Sol(C(C,C)); H10 over C[z, z̄] undecidable. Decidability over O(C), C^ω, C^∞ remains open. Written proof, not independently audited. [Package](SmoothEntireFunctionsOneComplexVariable/)
+<!-- smooth-entire-one-complex-variable-20261207:end -->
