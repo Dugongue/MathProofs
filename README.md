@@ -5787,13 +5787,13 @@ Hilbert's tenth problem over entire functions O(C), one variable: entire solutio
 
 <!-- kulikov-models-mod-res-20261207:start -->
 ### KulikovModelsModuloSemistableReduction
-K3 surfaces in mixed characteristic: Theorem D of the Resolution Lean project (as printed) supplies the semistable-reduction hypothesis of Hexagon 2612.00677, so every K3 surface over an excellent henselian DVR with perfect residue field acquires a Kulikov model after a finite extension, and the Chiarellotto–Lazda–Liedtke Néron–Ogg–Shafarevich criterion holds for every K3 surface, all p including 2 and 3. Conditional on the Resolution statements and published Takamatsu–Yoshikawa / Chiarellotto–Lazda–Liedtke. Written proof, not independently audited. [Package](KulikovModelsModuloSemistableReduction/)
+K3 surfaces: Theorem D of the Resolution Lean project (as printed) supplies the semistable-reduction hypothesis of Hexagon 2612.00677, so every K3 surface over an excellent henselian DVR with perfect residue field acquires a Kulikov model after a finite extension, and the Chiarellotto–Lazda–Liedtke Néron–Ogg–Shafarevich criterion holds for every K3 surface, in mixed characteristic for all p (including 2, 3) and, updated, in equal characteristic too (only CLL's Assumption (★) is needed; Frobenius twists satisfy the separable version). Conditional on the Resolution statements. Written proof, not independently audited. [Package](KulikovModelsModuloSemistableReduction/)
 <!-- kulikov-models-mod-res-20261207:end -->
 
 
 <!-- lct-limits-char-p-20261207:start -->
 ### LogCanonicalThresholdLimitsCharP
-Log canonical thresholds in characteristic p: log principalization (Resolution project Thm B(iii), as printed) gives the hypothesis of Hexagon 2612.00684; under it the closure of the set of thresholds T_{n,p} equals the set of thresholds of ideals in K[[x]], all rational, and germ and completion have equal threshold. Whether T_{n,p} is closed remains open. Written proof, not independently audited. [Package](LogCanonicalThresholdLimitsCharP/)
+Log canonical thresholds in characteristic p: under log principalization (Resolution Thm B(iii), as printed) the closure of T_{n,p} equals the set of thresholds of ideals in K[[x]], all rational; updated with a characteristic-free generic-point lemma, height reduction, and, unconditionally for n = 2, T_{2,p} = monomial-ideal thresholds ∪ {0}, independent of p and closed. Closedness for n ≥ 3 reduced to one obstruction; open. Written proof, not independently audited. [Package](LogCanonicalThresholdLimitsCharP/)
 <!-- lct-limits-char-p-20261207:end -->
 
 
@@ -5805,7 +5805,7 @@ Hyper-Kähler fourfolds: conditional on Hexagon 2612.00691 (b₂ ≥ 5 and defor
 
 <!-- apolar-scheme-regularity-20261207:start -->
 ### MinimalApolarSchemeRegularity
-Apolar schemes: unconditional bound reg(W) ≤ len(W) − n for any apolar scheme of a concise form, and exact reg = k−1 on the moduli family of Hexagon 2612.00669; with its Thm 1.1, every minimal apolar scheme of F_{k,m} has k−1 ≤ reg ≤ 2k−1. Written proof, not independently audited. [Package](MinimalApolarSchemeRegularity/)
+Apolar schemes: unconditional bound reg(W) ≤ len(W) − n; updated with a block theorem (local pieces with m³ = 0, one-dimensional socle) giving reg = κ − 1 on the whole moduli family of Hexagon 2612.00669, and, conditional on its §4, reg = max(2, κ − 1) for every minimal apolar scheme of F_{κ,m} when m > κ³ + 11κ² + 12κ. Written proof, not independently audited. [Package](MinimalApolarSchemeRegularity/)
 <!-- apolar-scheme-regularity-20261207:end -->
 
 

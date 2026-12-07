@@ -1,33 +1,33 @@
-# Regularity of minimal apolar schemes: an unconditional upper bound and exact values on the moduli family
+# Regularity of minimal apolar schemes: exact value for every minimal apolar scheme of the unbounded-regularity family
 
-**Status: written proof, not independently audited.** Items 1, 2, 4 are unconditional. Item 3 uses the support theorem of hexagon:2612.00669 (Theorem 1.1(2)); item 4's word "minimal" uses its cactus-rank theorem (Theorem 1.1(1)).
+**Status: written proof, not independently audited.** Revised version (December 2026). It supersedes the first version: the open item "is reg(W) = κ − 1 for a general minimal apolar scheme?" is now answered positively. Theorem 7 and Corollary 9 are unconditional. Corollary 8 uses the structure results of hexagon:2612.00669 (proof of its Theorem 1.1, §4.2–4.4), which we read but did not audit line by line.
 
-Setting (hexagon:2612.00669): k algebraically closed of characteristic 0; d ≥ 3, k ≥ 2, m ≥ 1 (we write κ for the number of points to avoid a clash with the field: κ = the paper's k). V = P ⊕ U₁ ⊕ … ⊕ U_κ with dim P = 2, dim U_r = m, n = κm + 1, L_1,…,L_κ ∈ P pairwise non-proportional, p_r = [L_r], Q_r = Σ_i U_{r,i}², and
+Setting (hexagon:2612.00669): k algebraically closed of characteristic 0; d ≥ 3, κ ≥ 2 (the paper's k), m ≥ 1. V = P ⊕ U₁ ⊕ … ⊕ U_κ, dim P = 2, dim U_r = m, n = κm + 1; L_1, …, L_κ ∈ P pairwise non-proportional, p_r = [L_r], Q_r = Σ_i U_{r,i}²,
 
 F = F_{κ,m}^{(d)} = Σ_r L_r^{d−2} Q_r.
 
-The paper shows that, for m > κ³ + 11κ² + 12κ, cr(F) = κ(m+2), every minimal apolar scheme is supported on the κ collinear points p_r, and reg(W) ≥ κ − 1, with reg(Z) = κ − 1 for the natural scheme Z (κ ≥ 3). It also gives a (κ − d)κm-dimensional affine family W(w) of minimal apolar schemes when κ ≥ d + 1.
+reg(W) denotes the index of regularity min{ j : HF_W(j) = len W }.
 
 ## Results
 
 | # | Statement | Status |
 |---|---|---|
-| 1 | If F ∈ S_d is concise in n+1 variables and W is a 0-dimensional apolar scheme, then reg(W) ≤ max(1, len(W) − n). In particular every minimal apolar scheme has reg ≤ cr(F) − n. | PROVED (standard Hilbert-function argument, written out) |
-| 2 | For all d ≥ 3, κ ≥ 2, m ≥ 1: every minimal apolar scheme of F_{κ,m}^{(d)} has **reg(W) ≤ 2κ − 1**. | PROVED, unconditional |
-| 3 | For m > κ³ + 11κ² + 12κ: every minimal apolar scheme W of F_{κ,m}^{(d)} has κ − 1 ≤ reg(W) ≤ 2κ − 1. So the regularity of minimal apolar schemes of this family is Θ(κ), uniformly in the choice of W, and Question 2 of Bernardi–Oneto–Taufer fails with linear growth in κ along this family. | CONDITIONAL on 2612.00669 Thm 1.1(2) for the lower bound |
-| 4 | For κ ≥ 3, every scheme W(w) of the paper's affine family (including Z = W(0)) has **reg(W(w)) = κ − 1 exactly**. More generally this holds for any disjoint union W = ⊔ W_r of local schemes at the p_r satisfying three explicit conditions (P1)–(P3) below. | PROVED (as a statement about these schemes); they are *minimal* apolar schemes by 2612.00669 Thm 1.1(1) |
-| 5 | For a general minimal apolar scheme of F_{κ,m}^{(d)}, is reg(W) = κ − 1? | OPEN. The only obstruction to the proof of item 4 is the possibility that the linear form μ_r along the line restricts on W_r to a socle element outside the image of U*. |
+| 1 | For concise F and apolar 0-dimensional W: reg(W) ≤ max(1, len W − n). Every minimal apolar scheme of F_{κ,m}^{(d)} has reg ≤ 2κ − 1 (all d ≥ 3, κ ≥ 2, m ≥ 1). | PROVED (first version) |
+| 2 | **Block theorem.** Let W = ⊔ W_s, W_s local at p_s = [L_s], L_s ∈ P, with V = P ⊕ U_1 ⊕ … ⊕ U_κ. Assume (B1) each O_{W_s} has m³ = 0 and one-dimensional socle m², and the U_s*-coordinates span m/m²; (B2) the U_q*-coordinates (q ≠ s) restrict on W_s into m². Then **reg(Supp W) ≤ reg(W) ≤ max(2, reg(Supp W))**. No condition is imposed on the other P*-coordinates. | PROVED, unconditional |
+| 3 | For d ≥ 3, κ ≥ 2, m > κ³ + 11κ² + 12κ: **every** minimal apolar scheme W of F_{κ,m}^{(d)} has **reg(W) = max(2, κ − 1)**. | CONDITIONAL on 2612.00669 §4.2–4.4 (support on the κ collinear points, local structure (1, m, 1), and the block conditions (B1), (B2), all established there for every minimal apolar scheme) |
+| 4 | For κ ≥ 3, every scheme W(w) of the paper's (κ − d)κm-dimensional affine family (including the natural scheme Z) has reg = κ − 1. | PROVED (as a statement about these schemes; minimality is 2612.00669 Thm 1.1(1)) |
 
-Note: the Bernardi–Ranestad bound cr ≤ 2n + 2 is for *general* cubics only, so it does not give a uniform bound on regularity for all cubics; item 1 with an arbitrary upper bound on cr is the uniform statement.
+So, along this family, the regularity of a minimal apolar scheme is determined by F: it does not depend on which minimal apolar scheme is chosen, nor on d or m. With m ≈ κ³ this gives reg = κ − 1 ≈ n^{1/4} for every minimal apolar scheme.
+
+How the general case was settled: the first version built separating forms as products of linear forms, which needs the linear form μ_r vanishing at L_r to vanish on W_r. When μ_r restricts to a nonzero socle element this construction genuinely fails, since then no linear form vanishes on W_r and not at the other points. The block theorem works instead on the dual side. It computes the image of O_{W}* in S_j through a terminating Taylor expansion and separates it by U-multidegree: the socle functional of W_s is the only one with a component of multidegree 2e_s, the tangent functionals the only ones of multidegree e_s, and what is left is the support.
 
 ## Open questions
 
-1. Item 5.
-2. Determine R(n, d) := max reg(W) over minimal apolar schemes of degree-d forms in n+1 variables. The paper's family gives R(n, d) ≥ c·n^{1/4} (since n ≈ κ⁴); item 1 gives R(n, d) ≤ max cr − n.
-3. Can the threshold m > κ³ + 11κ² + 12κ be lowered to a linear function of κ? That would raise the lower bound on R(n, d) to order √n.
+1. Growth of R(n, d) := max reg over minimal apolar schemes of degree-d forms in n + 1 variables. This family gives R(n, d) ≥ c·n^{1/4} (and now even the *minimum* over minimal apolar schemes is ≥ c·n^{1/4}). Lowering the threshold m > κ³ + 11κ² + 12κ to linear in κ would give order √n.
+2. Does the block theorem extend to local components of socle degree 3 (Hilbert function (1, m, m, 1) or (1, m, 1, 1))? The multidegree argument needs the top functional to have a component that no other functional has.
 
 ## Credits
 
-hexagon:2612.00669, *Minimal Apolar Schemes Have Unbounded Regularity: Negative Answers to the Bernardi–Oneto–Taufer (2024) Questions* (the family F_{κ,m}^{(d)}, its natural scheme, the support and cactus-rank theorems, the moduli family W(w)). A. Bernardi, A. Oneto and D. Taufer (the questions); F. Gesmundo (AGATES problem list); A. Bernardi and K. Ranestad (cactus rank of cubics).
+hexagon:2612.00669, *Minimal Apolar Schemes Have Unbounded Regularity: Negative Answers to the Bernardi–Oneto–Taufer (2024) Questions* (the family, the support and cactus-rank theorems, the local structure of minimal apolar schemes, the moduli family). A. Bernardi, A. Oneto and D. Taufer (the questions); F. Gesmundo (AGATES problem list).
 
 Full text: [Proof.md](Proof.md).
