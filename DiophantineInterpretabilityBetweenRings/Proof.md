@@ -69,6 +69,8 @@ The statement "there are exactly |Γ| tuples with f_i(x_i) = 0" is first-order, 
 
 *Proof.* With Γ as in Lemma 2.1 (f_i the minimal polynomials, made integral), choose for every c̄ ∈ Γ with tp(c̄) ≠ tp(ā) a formula ψ_c̄ ∈ tp(ā) ∖ tp(c̄); it exists by Lemma 2.1. Let Ψ(x̄) = ∧ f_i(x_i) = 0 ∧ ∧_c̄ ψ_c̄(x̄). For existential φ: R ⊨ φ(ā) ⟺ R ⊨ ∃x̄ (Ψ(x̄) ∧ φ(x̄)). Left to right take x̄ = ā. Right to left: a witness c̄ ∈ Γ satisfies every ψ, so tp(c̄) = tp(ā), so φ(x̄) ∈ tp(ā). The map φ ↦ ∃x̄(Ψ ∧ φ) is injective after padding. ∎
 
+Audit note (2026-12-07): here Th∃ is the full existential theory, and negated atomic formulas are allowed. The formulas ψ_c̄ may contain inequations, and Lemma 2.1 needs them: with positive-existential types only, the map ι is merely a homomorphism, not an embedding, and the permutation argument fails. So the positive-existential version, H10(R, ā) ≤_1 H10(R), follows only when x ≠ 0 is positive-existentially definable in R. That holds in every field (via xy = 1), and by classical results in Z, O_K and D[T]. It is the form used in Corollary 2.3, where K is a field, so Th∃(K) = H10(K) up to ≤_m.
+
 **Corollary 2.3 (no Diophantine model of Z below 0′; PROVED).** Let K be a field algebraic over its prime field. If Z ≤_D K with any parameters, then H10(Z) ≤_m H10(K); hence 0′ ≤_T H10(K). Consequently none of the following has a Diophantine model of Z, with or without parameters:
 
 1. the computable algebraic fields whose H10 has intermediate c.e. degree (constructed in the package HilbertTenthDegreesOfComputableFields; existence is not re-proved here);
