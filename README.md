@@ -6504,3 +6504,9 @@ For algebraic fields H10 is c.e. in and above the root set, and every such pair 
 ### HilbertTenthCompleteForFinitelyGeneratedRings
 Assembles from the literature (Koymans–Pagano, Eisenträger, Pheidas and others) and upgrades to 1-completeness: H10 with coefficients is computably isomorphic to H10(Z) for every infinite finitely generated commutative ring, and among finitely generated fields only the number fields remain open. With integer coefficients only, rings with number-field fraction field are still 1-complete (rigid-root lemma), but F_p[t] has decidable H10, so the parameter convention can move a finitely generated ring from decidable to complete. Written proof, not independently audited. [Package](HilbertTenthCompleteForFinitelyGeneratedRings/)
 <!-- breadth-fg-20261207:end -->
+
+
+<!-- breadth-psf-20261207:start -->
+### PseudoFiniteAndOmegaFreeFieldsWithoutArithmetic
+A computable pseudo-finite field of characteristic 0 with 1-complete H10, supersimple theory and every bounded fragment decidable, built from a recursive pseudo-finite field of Jarden–Shlapentokh with explicit detector polynomials. Every abelian extension of Q^tr(√−1) is ω-free PAC, hence NSOP_1, so the earlier computable PAC fields with 1-complete H10 or a Σ1-complete fragment interpret no Z at all, linked or unlinked. Fields between Q and Q((t)) inherit the projective point problem of Q exactly, and, assuming Bhargava–Burungale, the purely transcendental ones and those built from curves with infinitely many points define Z parameter-free; curves of genus at least 2 stay open. Written proof, not independently audited. [Package](PseudoFiniteAndOmegaFreeFieldsWithoutArithmetic/)
+<!-- breadth-psf-20261207:end -->
