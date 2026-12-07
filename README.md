@@ -5711,3 +5711,9 @@ One complex variable, beyond continuity: finite-generic-fibre systems have only 
 ### ThreeProductGenusOneCurves
 Three-product systems and genus-one curves: split-pencil rank-2 instances reduce to H_2 (closes every rank-1 degenerate stratum); a smooth genus-1 curve cut by two quadrics in the span of three rational products always has rational points (six planes cut it in rational points), so three-product presentations of 2-coverings of congruent-number curves exist only when the covering already has a point; the Lind–Reichardt curve has no three-product presentation. H_3 itself remains open. Written proof, not independently audited. [Package](ThreeProductGenusOneCurves/)
 <!-- three-product-genus-one-20261207:end -->
+
+
+<!-- analytic-nash-singular-curves-20261207:start -->
+### AnalyticNashSingularCurvesAndRigidGerms
+Real H10 on singular curves, analytic side: decidable for local real-analytic and local Nash functions on every real algebraic curve, with the same solvable systems (rigorous proof of the earlier sketched Theorem 6, so all six analytic/Nash rings on singular curves are now unconditionally decidable); C^k germs at 0 ∈ Rⁿ decidable for systems with finite generic fibres. General C⁰/C^k germs in R² and C^k (k ≥ 2) at cusps remain open. Written proof, not independently audited. [Package](AnalyticNashSingularCurvesAndRigidGerms/)
+<!-- analytic-nash-singular-curves-20261207:end -->
