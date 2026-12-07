@@ -6366,3 +6366,9 @@ What survives over Q without assuming Z is Diophantine in Q. Unconditional resul
 ### UnconditionalPolynomialSectionsOfCurveFamilies
 The decidability of Hilbert's tenth problem over C[z] and over entire functions in generic fibre dimension at most 1 was conditional only on effective Mordell over complex function fields, which is a theorem with explicit constants (Esnault–Viehweg 1990). A comparison lemma turns that height bound into degree bounds for polynomial coordinates, so both decidability results become unconditional; isotrivial families need no number-field arithmetic. Written proof, not independently audited. [Package](UnconditionalPolynomialSectionsOfCurveFamilies/)
 <!-- unconditional-curve-sections-20261207:end -->
+
+
+<!-- kronecker-20261207:start -->
+### KroneckerCoupledLinesOverEntireFunctions
+Tilting the second exponential to e^{2 pi i(z_2 - omega z_1)} does not change the complexity: the slope omega is positive-existentially definable, so Hilbert's tenth problem over entire functions of two variables in this language is Sigma^1_1-hard for every complex omega and Sigma^1_1-complete for computable omega, with no dependence on Diophantine properties of omega. Also: Sigma^1_1-hardness for any two independent rationally normalised linear forms, Sigma_1-hardness with one exponential (Sigma^1_1 under a one-variable hypothesis), and the exact scale obstruction for unnormalised forms. Written proof, not independently audited. [Package](KroneckerCoupledLinesOverEntireFunctions/)
+<!-- kronecker-20261207:end -->
