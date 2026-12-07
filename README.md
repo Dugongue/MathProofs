@@ -6123,3 +6123,9 @@ For Hilbert's tenth problem over entire functions, actions of arbitrary (possibl
 ### PellExponentialLinksOverPolynomialRings
 The least generic fibre dimension in which Hilbert's tenth problem over C[z] is undecidable is at most the least undecidable number of integer unknowns over Z: 11 unconditionally, 9 conditional on a 2026 preprint of Z.-W. Sun. Scaled Pell tori a^2 - z(z - beta)b^2 = 1 let one impose Pell-exponential links between torus indices with no extra fibre dimension, while a rank bound shows that each fibre dimension carries at most one free integer. Written proof, not independently audited. [Package](PellExponentialLinksOverPolynomialRings/)
 <!-- pell-exponential-links-20261207:end -->
+
+
+<!-- three-product-ternary-real-place-20261207:start -->
+### ThreeProductTernaryRealPlace
+For the three-product stratum γpq = L(x) + c₁, Q₃(x) = αp + βq + c with ternary quadric fibres, in the constant-splitting-field case h = q^j ρ w², the Brauer–Manin obstruction disappears whenever j is odd or −dρ < 0. The sign of the fibre parameter makes the splitting field imaginary, and the real two-sheeted fibre then carries both Brauer values. These instances are decidable by a purely local criterion. Only the real quadratic constant-field case remains open. Written proof, not independently audited. [Package](ThreeProductTernaryRealPlace/)
+<!-- three-product-ternary-real-place-20261207:end -->
