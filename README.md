@@ -5649,3 +5649,10 @@ The first version of [PolynomialMappingDegreeSets](PolynomialMappingDegreeSets) 
 
 [HilbertTenthSandwichFunctionRings](HilbertTenthSandwichFunctionRings): if R is a Q-algebra with a ring homomorphism to the continuous complex functions on a space T, and g₁, g₂ ∈ R are such that (g₁, g₂): T → C² has a continuous section over some ball, then solvability in R of polynomial systems with coefficients in Z[g₁, g₂] is undecidable. This covers every ring between Q[z₁,z₂] and the continuous functions on C² (polynomials, entire functions of finite order or exponential type, all entire functions, smooth and continuous functions), rings of functions on any open subset of Cⁿ for n ≥ 2, and holomorphic functions on any irreducible affine variety of dimension ≥ 2. The construction of HilbertTenthEntireTwoVariables is renormalised by a quadratic lift of the Néron–Severi map (theorem of the cube) so that a solvable integer system gives a polynomial solution, while an unsolvable one has no continuous solution over a ball; the Oka principle and Cartan's Theorem B drop out. Informal proof, written once and re-derived once on a second reading; not independently audited; rests on the Néron–Severi group of a power of a curve without complex multiplication, Lefschetz and Bertini theorems, and effectivity by search. One variable, rings not containing Q, and a single constant remain open. No literature search was made for the continuous and finite-order cases; no priority is claimed (polynomial rings are Denef's theorem).
 <!-- hilbert-tenth-sandwich-function-rings:end -->
+
+
+<!-- hilbert-tenth-entire-two-variables-update:start -->
+### Update to HilbertTenthEntireTwoVariables
+
+[HilbertTenthEntireTwoVariables](HilbertTenthEntireTwoVariables): update note added. HilbertTenthSandwichFunctionRings removes the dependence on the Oka principle with interpolation and settles the open items on finite order and on general Stein manifolds (given two independent constants). No mathematical change to the folder.
+<!-- hilbert-tenth-entire-two-variables-update:end -->

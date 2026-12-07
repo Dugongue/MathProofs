@@ -4,6 +4,8 @@
 
 This extends the folder `EntireFunctionsHilbertTenth` of this repository, which covered n ≥ 4 with a singular source. The new construction uses a smooth affine surface as the source, so it also settles that folder's open "smooth source" question.
 
+**Update.** The folder `HilbertTenthSandwichFunctionRings` renormalises this construction so that a solvable integer system yields a regular (polynomial) extension. With that change the Oka principle with interpolation, Cartan's Theorem B and the Galois-conjugate step are no longer needed, the open items "finite order" and "arbitrary Stein manifold of dimension ≥ 2" below are settled (the latter given two independent constants), and the theorem extends to every ring between Q[z₁, z₂] and the continuous functions. This folder is kept as the first version; its statements stand.
+
 ## Results
 
 | Statement | Status |
