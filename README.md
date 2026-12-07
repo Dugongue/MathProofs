@@ -5819,3 +5819,9 @@ Prime spectra of finite extension problems: for Y finite simply connected with f
 ### EncodingAndPackingCorollaries
 Corollaries of Hexagon 2612.00621, 2612.00653, 2612.00667: sharp size c(n)+1 for ExactlyOne CNF encodings whose wide clauses are positive (routine transfer), no 2-CNF for AtMost-k (2 ≤ k < n), random indel/Levenshtein distance constants < 0.3998, and, conditional on the Koana–Kumabe–Nederlof set-cover theorem, 2^{o(n)} algorithms for Latin transversals, partial Latin square / Sudoku completion and bounded-rank list hypergraph edge colouring. Written proof, not independently audited. [Package](EncodingAndPackingCorollaries/)
 <!-- encoding-packing-corollaries-20261207:end -->
+
+
+<!-- fricke-twists-x017-hasse-20261207:start -->
+### FrickeTwistsSeventeenHasseFailures
+Fricke twists of X_0(17), using only the quartic model from Hexagon 2612.00656: F factors as a norm from Q(√17), giving an elementary descent over Q(√17) with explicit 2-, 17- and p-adic tests. Infinite families of Hasse principle failures: C_{±17q} for every prime q ≡ 3 (mod 4), q ≡ 2, 8, 9, 15 (mod 17) (Reichardt-type quartic-residue criterion), and prime twists C_q via a Hecke-family criterion. The descent independently proves 33 of the paper's 57 failures, including all five rank-one cases. D = 53 remains open elementarily. Written proof, not independently audited. [Package](FrickeTwistsSeventeenHasseFailures/)
+<!-- fricke-twists-x017-hasse-20261207:end -->
