@@ -1,6 +1,6 @@
 # Provable reductions between undecidable problems: proofs
 
-Status: written proof, not independently audited.
+Status: internally audited by adversarial re-derivation on 2026-12-07; not human-reviewed. See "Audit (2026-12-07)" in README.md.
 
 ## 0. Conventions
 
@@ -86,6 +86,8 @@ K ≤_m^S P via f with S = IΔ0, then there is a polynomial p with, for every x 
 
 where t(x) is the least halting witness and w_min(y) the least witness for y. With S = EA the same holds with an
 elementary function in place of p.
+
+*Corrected (hypothesis for S = IΔ0):* Definition 1 takes f elementary and S ⊇ EA, which excludes IΔ0 (it does not prove exponentiation total). For S = IΔ0 the reduction f must be given by a Δ0 formula and be IΔ0-provably total, hence polynomially bounded; with that reading the proof below applies, and Proposition 8's reduction P ↦ S_P (code of S_{n−c} polynomial in c) satisfies it.
 
 *Proof.* The halves are Π2 sentences ∀x∀v (θ_K(x, v) → ∃w θ_P(f(x), w)) and the symmetric one. Parikh's theorem
 (IΔ0 ⊢ ∀u∃w δ with δ Δ0 implies a polynomial bound on some w) and its analogue for EA (the provably total functions
