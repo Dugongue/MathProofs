@@ -6226,3 +6226,9 @@ Sorts undecidable rings by positive-existential interpretability (Diophantine mo
 ### EncodingSpectraOfUndecidableProblems
 Generic-case and coarse tiers are not invariants of our undecidable problems: every creative problem (H10 over Z, rings of integers, Q assuming Bhargava–Burungale, product fragments H_n for n ≥ 99 conditional on Sun, degree-set membership) has, for every c.e. set X, a computable bijective encoding agreeing with X off a density-0 set. Explicitly, for every c.e. S ⊆ Z_{>0} the polynomial g = q − (q²+1)P² has positive value set S, so constant-term lines of H10(Z) realise every profile, including creative sets that are absolutely generically undecidable yet coarsely computable. Hard cores in the immunity sense never exist for c.e. problems. Written proof, not independently audited. [Package](EncodingSpectraOfUndecidableProblems/)
 <!-- encoding-spectra-20261207:end -->
+
+
+<!-- galois-sources-20261207:start -->
+### GaloisSourcesOfUndecidability
+Separates the arithmetic source of undecidability (a Diophantine model of Z) from a Galois source (root sets of PAC fields). For every set X there is a pseudo-finite field F_X with H10 ≡_T X and X ≤_1 H10, whose theory is simple, so it interprets no Z, and in which every bounded fragment of H10 is decidable. For X the halting set this field has the same degree as H10(Z), and H10(Z) one-one reduces to it, yet no algebra-respecting reduction exists. A computable PAC field has H10 computably isomorphic to H10(Z) but is only non-uniformly undecidable. Written proof, not independently audited. [Package](GaloisSourcesOfUndecidability/)
+<!-- galois-sources-20261207:end -->
