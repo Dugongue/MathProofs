@@ -6552,3 +6552,9 @@ H10 over O(C) in fibre dimension two. Decidable: arrangement complements (P² mi
 ### AntiholomorphicCoordinatesOverSmoothFunctionRings
 On smooth or real-analytic functions on the plane with z and d/dzbar, any named w = zbar + h (h entire) with one nondegenerate zero makes the existential theory undecidable: at such a zero the eigenvalues of w d/dzbar are natural numbers (triangular leading term, gauge factor, unique continuation off a discrete zero set). So deciding the structure with d/dzbar alone, which would decide H10 over entire functions, reduces to whether a nondegenerate zero can be forced existentially; that remains open, with a monotonicity obstruction. Written proof, not independently audited. [Package](AntiholomorphicCoordinatesOverSmoothFunctionRings/)
 <!-- antihol-20261207:end -->
+
+
+<!-- shift-levels-20261207:start -->
+### ShiftCoupledSequenceRingsExactLevels
+Exact complexity of Hilbert's tenth problem for sequence rings A^N with the shift. Over C (and any algebraically closed field) it is decidable, which is known from the effective difference Nullstellensatz of Ovchinnikov–Pogudin–Scanlon. Over Z_p, and over the Witt vectors over Z_p with F and V, it is Pi^0_1-complete, because a Turing tape fits in a p-adic coordinate and Hooper's immortality problem reduces to it. Over R, Q and real algebraic numbers it is Sigma^1_1-complete, by an Archimedean four-squares countdown. Written proof, not independently audited. [Package](ShiftCoupledSequenceRingsExactLevels/)
+<!-- shift-levels-20261207:end -->
