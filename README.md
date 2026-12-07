@@ -6147,3 +6147,9 @@ Stratified smoothing (Lemma R) for sections of algebraic families over the compl
 ### TwoProductsCannotDefineTheNaturals
 Closes the last case of the two-product threshold: one genuine equation whose four factors have rank at most 3 (squares, shared factors, Pell and definite shapes). A common null direction of two factors makes constraint and output linear in one coordinate, which reduces everything to a core quadric sk = bv² + c. There, polynomial families, lattice-orbit directions, divisor-bound counting and a quadratic-character sieve show the projection contains a negative or has density 0. With the earlier packages this gives τ_+ = 3. Written proof, not independently audited. [Package](TwoProductsCannotDefineTheNaturals/)
 <!-- two-products-naturals-20261207:end -->
+
+
+<!-- cuspidal-fibre-sections-20261207:start -->
+### SectionsThroughCuspidalFibres
+Every Weierstrass elliptic surface over P¹ with an additive fibre (types II through II*) has a continuous section disjoint from the zero section, passing through the cusp. The cusp is unibranch, so its Milnor fibre is the torus minus a disc around the zero section and carries the whole fundamental group; any boundary loop then extends. This covers II* rational surfaces, which have no second holomorphic section. The local set at an I_n fibre is computed; surfaces whose only degenerations are multiplicative stay open. Written proof, not independently audited. [Package](SectionsThroughCuspidalFibres/)
+<!-- cuspidal-fibre-sections-20261207:end -->
