@@ -6069,3 +6069,9 @@ Over C[z], a product of r copies of the Pell torus a² − (z² − 1)b² = 1 li
 ### SmoothSolutionsFibreDimensionOne
 Proves the stratified smoothing lemma needed for sufficiency of the holomorphic-germ criterion when the generic fibre has dimension at most one (singular, reducible fibres allowed). Every change of stratum is then a passage through a branch point that moves holomorphically with z, which a section can leave along a normalisation branch with a flat radial factor. Consequently Hilbert's tenth problem over smooth functions of one complex variable (constant z) is decidable for systems with generic fibre dimension at most one. Written proof, not independently audited. [Package](SmoothSolutionsFibreDimensionOne/)
 <!-- smooth-fibre-dim-one-20261207:end -->
+
+
+<!-- real-analytic-sections-20261207:start -->
+### RealAnalyticSectionsHolomorphicGermCriterion
+For Hilbert's tenth problem over real-analytic functions of one complex variable, a dilatation chart turns each atypical fibre into a polydisc, so the holomorphic-germ criterion becomes sufficient: for systems whose horizontal components are generically smooth, real-analytic solvability is equivalent to the criterion for some component and is decidable, and generically smooth systems do not separate real-analytic from smooth solvability. For arbitrary systems the criterion is sandwiched between a resolution version (sufficient) and the component version (necessary). Written proof, not independently audited. [Package](RealAnalyticSectionsHolomorphicGermCriterion/)
+<!-- real-analytic-sections-20261207:end -->
