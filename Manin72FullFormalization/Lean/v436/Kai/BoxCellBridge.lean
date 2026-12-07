@@ -5,7 +5,7 @@ import Mathproof.Manin72Full.Kai.BoxAssemblyDefs
 /-! # F17: `HeckePrimeSumError → CellSumError`
 
 The parameter choice in `cell_sum_polarCell`. With `ℓ = log (Y₁ / N a)`, `P = ℓ^⌈A⌉`,
-`E = unitExp K q`: `η = 1/P`, `δ = 1/(P M E)`, `N_F = ⌈8 E^r P (P M E)²⌉`, and the Hecke input is
+`E = unitExp_box K q`: `η = 1/P`, `δ = 1/(P M E)`, `N_F = ⌈8 E^r P (P M E)²⌉`, and the Hecke input is
 used with exponents `A' = ⌈A⌉ + n_e r + n_F d + 2`, `B' = n_B + n_F + 1` (naturals depending on
 `K, A, B` only). All three error terms are then `≤ const / P ≤ const · (log Y₁)^{-A}`.
 -/
@@ -93,7 +93,7 @@ theorem cellSumError_of_hecke (hH : HeckePrimeSumError) : CellSumError := by
   have hM' : (M : ℝ) ≤ l ^ nB := hMB.trans hLB
   have hM1 : (1 : ℝ) ≤ M := by exact_mod_cast hM
   have hM0 : (0 : ℝ) < M := by linarith
-  obtain ⟨E, hE⟩ : ∃ E : ℝ, E = ((unitExp K q : ℕ) : ℝ) := ⟨_, rfl⟩
+  obtain ⟨E, hE⟩ : ∃ E : ℝ, E = ((unitExp_box K q : ℕ) : ℝ) := ⟨_, rfl⟩
   have hE1 : 1 ≤ E := by rw [hE]; exact_mod_cast unitExp_pos K hq
   have hE0 : 0 < E := by linarith
   have hEl : E ≤ l ^ ne := by
@@ -201,7 +201,7 @@ theorem cellSumError_of_hecke (hH : HeckePrimeSumError) : CellSumError := by
       _ = l ^ (nF + 1) := (pow_succ _ _).symm
       _ ≤ l ^ (nB + nF + 1) := pow_le_pow_right₀ hl1 (by omega)
   · rw [← hd, ← hl, ← hε, ← hZ]
-    have hE' : ((unitExp K q : ℕ) : ℝ) = E := hE.symm
+    have hE' : ((unitExp_box K q : ℕ) : ℝ) = E := hE.symm
     rw [hE']
     have hT1 : (3 : ℝ) ^ (d + 1) * (d : ℝ) * (1 / P + ε) / (M : ℝ) ^ d ≤
         3 ^ (d + 1) * (d : ℝ) * (2 / P) :=

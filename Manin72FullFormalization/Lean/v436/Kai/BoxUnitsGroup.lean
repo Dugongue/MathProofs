@@ -10,8 +10,8 @@ With `ε_1, …, ε_r = Units.fundSystem K`:
 * `unitTransversal K e = { ζ ∏ ε_i^{m_i} : ζ ∈ torsion, 0 ≤ m_i < e }` (the transversal `R`);
 * `isUnitTransversal_unitPow`: `IsUnitTransversal H R` for `e > 0`;
 * `card_unitTransversal`: `#R = w_K · e^r`;
-* `unitExp K q = 2 · #(𝓞_K/q)^×`, with `0 < unitExp K q ≤ 2 q^n` for `q ≥ 1`
-  (`unitExp_pos`, `unitExp_le`), and every `h ∈ unitPowSubgroup K (unitExp K q)` is
+* `unitExp_box K q = 2 · #(𝓞_K/q)^×`, with `0 < unitExp_box K q ≤ 2 q^n` for `q ≥ 1`
+  (`unitExp_pos`, `unitExp_le`), and every `h ∈ unitPowSubgroup K (unitExp_box K q)` is
   `≡ 1 (mod q)` (`unitPow_congr`).
 -/
 
@@ -142,7 +142,7 @@ theorem card_unitTransversal (e : ℕ) :
     exact_mod_cast this
 
 /-- The exponent `e(q) = 2 · #(𝓞_K/q)^×`: even, and `u^e ≡ 1 (mod q)` for every unit `u`. -/
-noncomputable def unitExp (q : ℕ) : ℕ :=
+noncomputable def unitExp_box (q : ℕ) : ℕ :=
   2 * Nat.card (𝓞 K ⧸ Ideal.span {(q : 𝓞 K)})ˣ
 
 lemma finite_quot_natCast {q : ℕ} (hq : 1 ≤ q) : Finite (𝓞 K ⧸ Ideal.span {(q : 𝓞 K)}) :=
@@ -150,16 +150,16 @@ lemma finite_quot_natCast {q : ℕ} (hq : 1 ≤ q) : Finite (𝓞 K ⧸ Ideal.sp
     rw [Ideal.absNorm_span_natCast]
     exact pow_ne_zero _ (by omega))
 
-theorem unitExp_pos {q : ℕ} (hq : 1 ≤ q) : 0 < unitExp K q := by
+theorem unitExp_pos {q : ℕ} (hq : 1 ≤ q) : 0 < unitExp_box K q := by
   have := finite_quot_natCast K hq
-  unfold unitExp
+  unfold unitExp_box
   have : 0 < Nat.card (𝓞 K ⧸ Ideal.span {(q : 𝓞 K)})ˣ := Nat.card_pos
   omega
 
 theorem unitExp_le {q : ℕ} (hq : 1 ≤ q) :
-    unitExp K q ≤ 2 * q ^ Module.finrank ℤ (𝓞 K) := by
+    unitExp_box K q ≤ 2 * q ^ Module.finrank ℤ (𝓞 K) := by
   have := finite_quot_natCast K hq
-  unfold unitExp
+  unfold unitExp_box
   have h1 : Nat.card (𝓞 K ⧸ Ideal.span {(q : 𝓞 K)})ˣ ≤
       Nat.card (𝓞 K ⧸ Ideal.span {(q : 𝓞 K)}) :=
     Nat.card_le_card_of_injective Units.val Units.val_injective
@@ -167,33 +167,33 @@ theorem unitExp_le {q : ℕ} (hq : 1 ≤ q) :
     rw [← Ideal.absNorm_span_natCast (S := 𝓞 K) q, Ideal.absNorm_apply, Submodule.cardQuot_apply]
   omega
 
-theorem even_unitExp (q : ℕ) : Even (unitExp K q) := ⟨_, two_mul _⟩
+theorem even_unitExp (q : ℕ) : Even (unitExp_box K q) := ⟨_, two_mul _⟩
 
 /-- Every element of `H_{e(q)}` is `≡ 1 (mod q)`. -/
-theorem unitPow_congr (q : ℕ) (h : (𝓞 K)ˣ) (hh : h ∈ unitPowSubgroup K (unitExp K q)) :
+theorem unitPow_congr (q : ℕ) (h : (𝓞 K)ˣ) (hh : h ∈ unitPowSubgroup K (unitExp_box K q)) :
     ∃ y : 𝓞 K, (h : 𝓞 K) = 1 + (q : ℤ) • y := by
   obtain ⟨n, rfl⟩ := hh
   set π : (𝓞 K)ˣ →* (𝓞 K ⧸ Ideal.span {(q : 𝓞 K)})ˣ :=
     Units.map (Ideal.Quotient.mk (Ideal.span {(q : 𝓞 K)}) : 𝓞 K →* _) with hπ
-  have h1 : π (fundProd K ((unitExp K q : ℤ) • n)) = 1 := by
+  have h1 : π (fundProd K ((unitExp_box K q : ℤ) • n)) = 1 := by
     unfold fundProd
     rw [map_prod]
     refine Finset.prod_eq_one fun i _ => ?_
     rw [map_zpow]
-    show π (fundSystem K i) ^ ((unitExp K q : ℤ) * n i) = 1
+    show π (fundSystem K i) ^ ((unitExp_box K q : ℤ) * n i) = 1
     rw [zpow_mul, zpow_natCast]
-    unfold unitExp
+    unfold unitExp_box
     rw [mul_comm 2, pow_mul, pow_card_eq_one', one_pow, one_zpow]
   have h2 : (Ideal.Quotient.mk (Ideal.span {(q : 𝓞 K)}))
-      ((fundProd K ((unitExp K q : ℤ) • n) : (𝓞 K)ˣ) : 𝓞 K) = 1 := by
+      ((fundProd K ((unitExp_box K q : ℤ) • n) : (𝓞 K)ˣ) : 𝓞 K) = 1 := by
     have := congrArg Units.val h1
     simpa [hπ] using this
-  have h3 : ((fundProd K ((unitExp K q : ℤ) • n) : (𝓞 K)ˣ) : 𝓞 K) - 1 ∈
+  have h3 : ((fundProd K ((unitExp_box K q : ℤ) • n) : (𝓞 K)ˣ) : 𝓞 K) - 1 ∈
       Ideal.span {(q : 𝓞 K)} := by
     rw [← Ideal.Quotient.eq_zero_iff_mem, map_sub, h2, map_one, sub_self]
   obtain ⟨y, hy⟩ := Ideal.mem_span_singleton'.1 h3
   refine ⟨y, ?_⟩
-  have hy' : ((fundProd K ((unitExp K q : ℤ) • n) : (𝓞 K)ˣ) : 𝓞 K) = 1 + (q : 𝓞 K) * y := by
+  have hy' : ((fundProd K ((unitExp_box K q : ℤ) • n) : (𝓞 K)ˣ) : 𝓞 K) = 1 + (q : 𝓞 K) * y := by
     rw [mul_comm, hy]; ring
   rw [hy', zsmul_eq_mul, Int.cast_natCast]
 

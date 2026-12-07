@@ -4,7 +4,7 @@ import Mathproof.Manin72Full.Kai.BoxGlueArc
 
 /-! # F17: the cell sum at one norm level
 
-`signed_sharp_cell_sum` applied to the unit families `unitU K`, `unitT K e` (`e = unitExp K q`),
+`signed_sharp_cell_sum` applied to the unit families `unitU K`, `unitT K e` (`e = unitExp_box K q`),
 the fundamental finset `fundP a e M m X`, the arcs of a polar cell and the closed balls of
 `BoxGlueArc`.  On `fundP`, the sign and angle conditions are exactly membership of
 `mixedEmbedding K x` in `polarCell K M 0 (X · N(a)) sg κ m` (`fundP_cond_iff`), so the sum is
@@ -81,14 +81,14 @@ section families
 variable (K : Type*) [Field K] [NumberField K]
 
 /-- Number of sign characters. -/
-noncomputable abbrev dR : ℕ := Fintype.card {w : InfinitePlace K // IsReal w}
+noncomputable abbrev dR_box : ℕ := Fintype.card {w : InfinitePlace K // IsReal w}
 
 /-- Number of angular characters. -/
 noncomputable abbrev dT : ℕ :=
   Fintype.card ({w : InfinitePlace K // IsComplex w} ⊕ Fin (rank K))
 
 /-- The sign pattern, reindexed. -/
-noncomputable def sgF (sg : {w : InfinitePlace K // IsReal w} → ℤˣ) : Fin (dR K) → ℤ :=
+noncomputable def sgF (sg : {w : InfinitePlace K // IsReal w} → ℤˣ) : Fin (dR_box K) → ℤ :=
   fun j => ((sg ((Fintype.equivFin {w : InfinitePlace K // IsReal w}).symm j) : ℤˣ) : ℤ)
 
 /-- Lower endpoints of the angular windows. -/
@@ -280,8 +280,8 @@ lemma dT_eq : dT K = nrComplexPlaces K + rank K := by
 
 lemma sum_size_unitU : ∑ j, (unitU K j).size = (nrRealPlaces K : ℝ) := by
   have h : ∀ j, (unitU K j).size = 1 := fun j => size_kType K _
-  calc ∑ j, (unitU K j).size = ∑ _j : Fin (dR K), (1 : ℝ) := Finset.sum_congr rfl fun j _ => h j
-    _ = (dR K : ℝ) := by simp
+  calc ∑ j, (unitU K j).size = ∑ _j : Fin (dR_box K), (1 : ℝ) := Finset.sum_congr rfl fun j _ => h j
+    _ = (dR_box K : ℝ) := by simp
     _ = (nrRealPlaces K : ℝ) := congrArg (fun n : ℕ => (n : ℝ)) card_real_eq
 
 lemma sum_size_unitT_le {e : ℕ} (he : 0 < e) : ∑ j, (unitT K e j).size ≤ unitCharBound K := by
@@ -435,11 +435,11 @@ noncomputable def cellW {a : Ideal (𝓞 K)} (β : Basis ι ℤ a) (q : ℕ) (c 
 noncomputable def cellT {a : Ideal (𝓞 K)} (β : Basis ι ℤ a) (q : ℕ) (c : ι → ℤ) (M : ℕ)
     (sg : {w : InfinitePlace K // IsReal w} → ℤˣ)
     (κ : {w : InfinitePlace K // IsComplex w} → ℤ) (m : Fin (rank K) → ℤ) (X : ℝ) : ℝ :=
-  ∑ x ∈ fundP a (unitExp K q) M m X, cellW β q c M sg κ m X x
+  ∑ x ∈ fundP a (unitExp_box K q) M m X, cellW β q c M sg κ m X x
 
 end level
 
-/-- **The cell sum at one level.** With `e = unitExp K q`, `ε = 4/(N_F δ²)`,
+/-- **The cell sum at one level.** With `e = unitExp_box K q`, `ε = 4/(N_F δ²)`,
 `Mn = 2^{-r₁} cellMain`, `L = M^{-r₂} (M e)^{-r}` and the Hecke error `E`:
 `(1−ε)^d T ≤ (1+η/2)^d L Mn + E`, `(1−η)^d L Mn − E ≤ T + ε G`, `(1−ε)^d G ≤ Mn + E`. -/
 theorem cell_level (hH : HeckePrimeSumError)
@@ -450,28 +450,28 @@ theorem cell_level (hH : HeckePrimeSumError)
       ∀ M : ℕ, 0 < M → ∀ NF : ℕ, 0 < NF →
         (nrRealPlaces K : ℝ) + (NF : ℝ) * unitCharBound K ≤ Real.log X ^ B →
       ∀ δ η : ℝ, 0 < δ → 4 / ((NF : ℝ) * δ ^ 2) ≤ 1 →
-        δ * ((M : ℝ) * (unitExp K q : ℕ)) ≤ η → η ≤ 1 →
+        δ * ((M : ℝ) * (unitExp_box K q : ℕ)) ≤ η → η ≤ 1 →
       ∀ (c : ι → ℤ) (sg : {w : InfinitePlace K // IsReal w} → ℤˣ)
         (κ : {w : InfinitePlace K // IsComplex w} → ℤ) (m : Fin (rank K) → ℤ),
       ∃ G : ℝ, 0 ≤ G ∧
         (1 - 4 / ((NF : ℝ) * δ ^ 2)) ^ dT K * cellT β q c M sg κ m X ≤
-          (1 + η / 2) ^ dT K * cellL K (unitExp K q) M *
-              ((1 / 2 : ℝ) ^ dR K * cellMain β q c (unitTransversal K (unitExp K q)) X) +
-            C * ((unitTransversal K (unitExp K q)).card : ℝ) * (NF : ℝ) ^ dT K * X *
+          (1 + η / 2) ^ dT K * cellL K (unitExp_box K q) M *
+              ((1 / 2 : ℝ) ^ dR_box K * cellMain β q c (unitTransversal K (unitExp_box K q)) X) +
+            C * ((unitTransversal K (unitExp_box K q)).card : ℝ) * (NF : ℝ) ^ dT K * X *
               Real.log X ^ (-A) ∧
-        (1 - η) ^ dT K * cellL K (unitExp K q) M *
-              ((1 / 2 : ℝ) ^ dR K * cellMain β q c (unitTransversal K (unitExp K q)) X) -
-            C * ((unitTransversal K (unitExp K q)).card : ℝ) * (NF : ℝ) ^ dT K * X *
+        (1 - η) ^ dT K * cellL K (unitExp_box K q) M *
+              ((1 / 2 : ℝ) ^ dR_box K * cellMain β q c (unitTransversal K (unitExp_box K q)) X) -
+            C * ((unitTransversal K (unitExp_box K q)).card : ℝ) * (NF : ℝ) ^ dT K * X *
               Real.log X ^ (-A) ≤
           cellT β q c M sg κ m X + 4 / ((NF : ℝ) * δ ^ 2) * G ∧
         (1 - 4 / ((NF : ℝ) * δ ^ 2)) ^ dT K * G ≤
-          (1 / 2 : ℝ) ^ dR K * cellMain β q c (unitTransversal K (unitExp K q)) X +
-            C * ((unitTransversal K (unitExp K q)).card : ℝ) * (NF : ℝ) ^ dT K * X *
+          (1 / 2 : ℝ) ^ dR_box K * cellMain β q c (unitTransversal K (unitExp_box K q)) X +
+            C * ((unitTransversal K (unitExp_box K q)).card : ℝ) * (NF : ℝ) ^ dT K * X *
               Real.log X ^ (-A) := by
   obtain ⟨C, X₀, hC, h⟩ := signed_sharp_cell_sum hH K a ha β A B hA hB
   refine ⟨C, X₀, hC, fun X hX hX0 q hq hqB M hM NF hNF hsize δ η hδ hε hδη hη c sg κ m => ?_⟩
-  have he : 0 < unitExp K q := unitExp_pos K hq
-  have hNs : (∑ j, (unitU K j).size) + (NF : ℝ) * ∑ j, (unitT K (unitExp K q) j).size ≤
+  have he : 0 < unitExp_box K q := unitExp_pos K hq
+  have hNs : (∑ j, (unitU K j).size) + (NF : ℝ) * ∑ j, (unitT K (unitExp_box K q) j).size ≤
       Real.log X ^ B := by
     rw [sum_size_unitU]
     refine le_trans ?_ hsize
@@ -486,50 +486,50 @@ theorem cell_level (hH : HeckePrimeSumError)
       (sg ((Fintype.equivFin {w : InfinitePlace K // IsReal w}).symm j)) with h1 | h1
     · left; rw [h1]; rfl
     · right; rw [h1]; rfl
-  obtain ⟨k1, k2, k3⟩ := h X hX q hq hqB (unitPowSubgroup K (unitExp K q))
-    (unitTransversal K (unitExp K q)) (isUnitTransversal_unitPow K he) (unitPow_congr K q) c
-    (dR K) (dT K) (unitU K) (unitT K (unitExp K q))
+  obtain ⟨k1, k2, k3⟩ := h X hX q hq hqB (unitPowSubgroup K (unitExp_box K q))
+    (unitTransversal K (unitExp_box K q)) (isUnitTransversal_unitPow K he) (unitPow_congr K q) c
+    (dR_box K) (dT K) (unitU K) (unitT K (unitExp_box K q))
     (fun j h hh => unitU_trivial (even_unitExp K q) j h hh)
     (fun j h hh => unitT_trivial he j h hh)
     (fun j x hx => unitU_eval_sign j x hx)
     (fun As mm hh => unit_family_independent he As mm hh) NF hNF hNs
-    (fundP a (unitExp K q) M m X) (fundP_hP1 ha he M m X) (fundP_hP2 ha he M m X)
+    (fundP a (unitExp_box K q) M m X) (fundP_hP1 ha he M m X) (fundP_hP2 ha he M m X)
     (sgF K sg) hsgF δ hδ hε
-    (cellSm K (unitExp K q) M κ m δ) (cellS K (unitExp K q) M κ m)
-    (cellSp K (unitExp K q) M κ m δ)
+    (cellSm K (unitExp_box K q) M κ m δ) (cellS K (unitExp_box K q) M κ m)
+    (cellSp K (unitExp_box K q) M κ m δ)
     (fun j => measurableSet_closedBall_circle _ _)
     (fun j => measurableSet_closedBall_circle _ _)
     (fun j => chordNbhd_arc_inner hδ _ _) (fun j => chordNbhd_arc_outer δ _ _)
-  obtain ⟨G, hG⟩ : ∃ G : ℝ, G = ∑ x ∈ fundP a (unitExp K q) M m X,
+  obtain ⟨G, hG⟩ : ∃ G : ℝ, G = ∑ x ∈ fundP a (unitExp_box K q) M m X,
       signW β q c (unitU K) (sgF K sg) x := ⟨_, rfl⟩
   rw [← hG] at k2 k3
   have hG0 : 0 ≤ G := by
     rw [hG]
     exact Finset.sum_nonneg fun x _ => signW_nonneg β q c _ _ x
   have hT' : ∀ f : 𝓞 K → ℝ,
-      (∀ x ∈ fundP a (unitExp K q) M m X, f x = cellW β q c M sg κ m X x) →
-      ∑ x ∈ fundP a (unitExp K q) M m X, f x = cellT β q c M sg κ m X := by
+      (∀ x ∈ fundP a (unitExp_box K q) M m X, f x = cellW β q c M sg κ m X x) →
+      ∑ x ∈ fundP a (unitExp_box K q) M m X, f x = cellT β q c M sg κ m X := by
     intro f hf
     unfold cellT
     exact Finset.sum_congr rfl hf
   have hpt : ∀ (D : ∀ x : 𝓞 K, Decidable
-      (∀ j, (unitT K (unitExp K q) j).angle (x : K) ∈ cellS K (unitExp K q) M κ m j)),
-      ∀ x ∈ fundP a (unitExp K q) M m X,
+      (∀ j, (unitT K (unitExp_box K q) j).angle (x : K) ∈ cellS K (unitExp_box K q) M κ m j)),
+      ∀ x ∈ fundP a (unitExp_box K q) M m X,
       signW β q c (unitU K) (sgF K sg) x *
-        @ite ℝ (∀ j, (unitT K (unitExp K q) j).angle (x : K) ∈
-          cellS K (unitExp K q) M κ m j) (D x) 1 0 = cellW β q c M sg κ m X x := by
+        @ite ℝ (∀ j, (unitT K (unitExp_box K q) j).angle (x : K) ∈
+          cellS K (unitExp_box K q) M κ m j) (D x) 1 0 = cellW β q c M sg κ m X x := by
     intro D x hx
     unfold signW cellW
     exact weight_eq (fundP_cond_iff ha he hM hX0 sg κ m hx)
   have hT'' : ∀ (D : ∀ x : 𝓞 K, Decidable
-      (∀ j, (unitT K (unitExp K q) j).angle (x : K) ∈ cellS K (unitExp K q) M κ m j)),
-      ∑ x ∈ fundP a (unitExp K q) M m X, signW β q c (unitU K) (sgF K sg) x *
-        @ite ℝ (∀ j, (unitT K (unitExp K q) j).angle (x : K) ∈
-          cellS K (unitExp K q) M κ m j) (D x) 1 0 = cellT β q c M sg κ m X :=
+      (∀ j, (unitT K (unitExp_box K q) j).angle (x : K) ∈ cellS K (unitExp_box K q) M κ m j)),
+      ∑ x ∈ fundP a (unitExp_box K q) M m X, signW β q c (unitU K) (sgF K sg) x *
+        @ite ℝ (∀ j, (unitT K (unitExp_box K q) j).angle (x : K) ∈
+          cellS K (unitExp_box K q) M κ m j) (D x) 1 0 = cellT β q c M sg κ m X :=
     fun D => hT' _ (hpt D)
   rw [hT''] at k1 k2
-  have hMn0 : 0 ≤ (1 / 2 : ℝ) ^ dR K *
-      cellMain β q c (unitTransversal K (unitExp K q)) X :=
+  have hMn0 : 0 ≤ (1 / 2 : ℝ) ^ dR_box K *
+      cellMain β q c (unitTransversal K (unitExp_box K q)) X :=
     mul_nonneg (by positivity) (cellMain_nonneg β q c _ hX0)
   have hP := mul_le_mul_of_nonneg_right (prod_cellSp_le (K := K) he hM hδ hδη κ m) hMn0
   have hQ := mul_le_mul_of_nonneg_right (prod_cellSm_ge (K := K) he hM hδ hδη hη κ m) hMn0

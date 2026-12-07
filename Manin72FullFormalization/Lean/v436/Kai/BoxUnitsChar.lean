@@ -152,7 +152,7 @@ theorem size_radType_smul (s : ℝ) (c : Fin (rank K) → ℝ) :
 
 variable {K}
 
-theorem InfType.eval_one (T : InfType K) : T.eval 1 = 1 := by
+theorem InfType.eval_one_box (T : InfType K) : T.eval 1 = 1 := by
   unfold InfType.eval
   simp
 
@@ -161,7 +161,7 @@ noncomputable def InfType.unitHom (T : InfType K) : (𝓞 K)ˣ →* ℂ where
   toFun u := T.eval ((u : 𝓞 K) : K)
   map_one' := by
     have h : (((1 : (𝓞 K)ˣ) : 𝓞 K) : K) = 1 := by rw [Units.val_one]; exact map_one _
-    rw [h, InfType.eval_one]
+    rw [h, InfType.eval_one_box]
   map_mul' u v := by
     have h : (((u * v : (𝓞 K)ˣ) : 𝓞 K) : K) = ((u : 𝓞 K) : K) * ((v : 𝓞 K) : K) := by
       rw [Units.val_mul]; exact map_mul _ _ _

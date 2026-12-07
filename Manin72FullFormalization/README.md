@@ -1,6 +1,8 @@
 # Manin's Conjecture 7.2: Lean formalization from named classical results
 
-**Status:** Machine-checked in Lean 4.33 / Mathlib v4.33; informal review pending.
+**Status:** Machine-checked; informal review pending.
+
+**Unconditional (v4.36, 2026-12-07):** `ManinKP.Manin72Unconditional.manin72` (`Lean/v436/Manin72Unconditional.lean`) proves Manin's Conjecture 7.2 with no hypotheses: for every nonzero integral bilinear map `B : ℤ^m × ℤ^n → ℤ^p`, solvability `ManinBilinear.rawSat B` is not computable. `#print axioms` gives `propext`, `Classical.choice`, `Quot.sound` only; no `sorry`, no `native_decide`, no axioms beyond Lean's three. Toolchain: Lean v4.36.0, Mathlib fc4f59e, TauCeti d91980b, PaperLib (google-deepmind/formal-papers @73c76b4, with recorded proof-only v4.36 compatibility patches). The chain is `grossenCards` (L-function cards for ζ_K and all unitary Grössencharacters, with Siegel's theorem for real ray-class characters) → `GrossenPNT` → `HeckePrimeSumError` → `BoxPNTError` → `KaiCor92U2` → `PrimeAP3NumberField` → 7.2, with the six other classical inputs and Siegel's four-squares theorem discharged. The sections below describe earlier, conditional stages.
 
 Manin's Conjecture 7.2 asks whether solvability of systems of integral bilinear equations is undecidable. This package gives a Lean proof of 7.2 for every nonzero integral bilinear form `B`. The proof uses seven named classical results, stated as explicit hypotheses, and one classical axiom, Siegel's four-squares theorem. Mordell–Weil over number fields is proved, not assumed.
 

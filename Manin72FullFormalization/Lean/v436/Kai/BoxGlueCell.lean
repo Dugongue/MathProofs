@@ -78,7 +78,7 @@ theorem heckeMain_of_isNormType_zero {a : Ideal (𝓞 K)} (β : Basis ι ℤ a) 
   rw [dif_pos hex, hc]
   simp
 
-theorem heckeMain_of_not_normType {a : Ideal (𝓞 K)} (β : Basis ι ℤ a) (q : ℕ)
+theorem heckeMain_of_not_normType_box {a : Ideal (𝓞 K)} (β : Basis ι ℤ a) (q : ℕ)
     (Φ : (ι → ℤ) → ℂ) {T : InfType K} (hT : ¬ ∃ t : ℝ, T.IsNormType t) (X : ℝ) :
     heckeMain β q Φ T X = 0 := by
   unfold heckeMain
@@ -173,7 +173,7 @@ theorem sum_cellCoeff_heckeMain {a : Ideal (𝓞 K)} (β : Basis ι ℤ a) {q : 
         by_contra hcon
         push_neg at hcon
         exact hf (funext hcon)
-      rw [heckeMain_of_not_normType β q _ hno X, mul_zero,
+      rw [heckeMain_of_not_normType_box β q _ hno X, mul_zero,
         Finset.prod_eq_zero (Finset.mem_univ j) (if_neg hj), zero_mul]
   rw [Finset.sum_congr rfl hterm, ← Finset.sum_mul]
   unfold cellIdx

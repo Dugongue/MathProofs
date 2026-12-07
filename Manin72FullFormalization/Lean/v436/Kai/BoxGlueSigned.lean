@@ -85,7 +85,7 @@ theorem detector_cell_sum (hH : HeckePrimeSumError)
   have hmain : ∑ k ∈ s, cf k * heckeMain β q (unitAvg β R (classInd q c) (Tf k)) (Tf k) X =
       (∑ k ∈ s0, cf k) * ((cellMain β q c R X : ℝ) : ℂ) := by
     rw [← Finset.sum_subset hs0 (fun k hk hk0 => by
-      rw [heckeMain_of_not_normType β q _ (hnn k hk hk0) X, mul_zero]), Finset.sum_mul]
+      rw [heckeMain_of_not_normType_box β q _ (hnn k hk hk0) X, mul_zero]), Finset.sum_mul]
     refine Finset.sum_congr rfl fun k hk => ?_
     have hev : ∑ η ∈ R, (Tf k).eval ((η : 𝓞 K) : K) = (R.card : ℂ) := by
       rw [Finset.sum_congr rfl fun η _ =>

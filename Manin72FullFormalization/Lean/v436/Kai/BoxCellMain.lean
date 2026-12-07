@@ -141,10 +141,10 @@ variable {K : Type*} [Field K] [NumberField K] {ι : Type*} [Fintype ι] [Decida
 
 /-- `2^{-r₁} · w_K · [c gen] / #genGrid / h_K`: the cell main term per unit of `X` and `e^r`. -/
 noncomputable def cellJ {a : Ideal (𝓞 K)} (β : Basis ι ℤ a) (q : ℕ) (c : ι → ℤ) : ℝ :=
-  (1 / 2 : ℝ) ^ dR K * cellMain β q c (unitTransversal K 1) 1
+  (1 / 2 : ℝ) ^ dR_box K * cellMain β q c (unitTransversal K 1) 1
 
 lemma cellMn_eq {a : Ideal (𝓞 K)} (β : Basis ι ℤ a) (q : ℕ) (c : ι → ℤ) (e : ℕ) (X : ℝ) :
-    (1 / 2 : ℝ) ^ dR K * cellMain β q c (unitTransversal K e) X =
+    (1 / 2 : ℝ) ^ dR_box K * cellMain β q c (unitTransversal K e) X =
       (e : ℝ) ^ rank K * cellJ β q c * X := by
   unfold cellJ cellMain
   rw [card_unitTransversal, card_unitTransversal]
@@ -155,8 +155,8 @@ lemma cellJ_bounds {a : Ideal (𝓞 K)} (β : Basis ι ℤ a) (q : ℕ) (c : ι 
     0 ≤ cellJ β q c ∧ cellJ β q c ≤ (torsionOrder K : ℝ) := by
   have hw : (0 : ℝ) ≤ torsionOrder K := Nat.cast_nonneg _
   have hh : (1 : ℝ) ≤ classNumber K := by exact_mod_cast (classNumber_pos K)
-  have hhalf0 : (0 : ℝ) ≤ (1 / 2 : ℝ) ^ dR K := by positivity
-  have hhalf1 : (1 / 2 : ℝ) ^ dR K ≤ 1 := pow_le_one₀ (by norm_num) (by norm_num)
+  have hhalf0 : (0 : ℝ) ≤ (1 / 2 : ℝ) ^ dR_box K := by positivity
+  have hhalf1 : (1 / 2 : ℝ) ^ dR_box K ≤ 1 := pow_le_one₀ (by norm_num) (by norm_num)
   have hcm : 0 ≤ cellMain β q c (unitTransversal K 1) 1 ∧
       cellMain β q c (unitTransversal K 1) 1 ≤ torsionOrder K := by
     unfold cellMain
@@ -244,25 +244,25 @@ theorem cellT_sub_eq {a : Ideal (𝓞 K)} (ha : a ≠ ⊥) (β : Basis ι ℤ a)
         polarCell K M (X₁ * (Ideal.absNorm a : ℝ)) (X₂ * (Ideal.absNorm a : ℝ)) sg κ m ∧
       ∀ i, (q : ℤ) ∣ v i - c i) :
     cellT β q c M sg κ m X₂ - cellT β q c M sg κ m X₁ = ∑ v ∈ s, lam β v := by
-  have he : 0 < unitExp K q := unitExp_pos K hq
+  have he : 0 < unitExp_box K q := unitExp_pos K hq
   have hN : (0 : ℝ) ≤ (Ideal.absNorm a : ℝ) := Nat.cast_nonneg _
   have hX2 : 0 ≤ X₂ := h0.trans h12
   have hY1 : 0 ≤ X₁ * (Ideal.absNorm a : ℝ) := mul_nonneg h0 hN
   have hY12 : X₁ * (Ideal.absNorm a : ℝ) ≤ X₂ * (Ideal.absNorm a : ℝ) :=
     mul_le_mul_of_nonneg_right h12 hN
-  have hsub : fundP a (unitExp K q) M m X₁ ⊆ fundP a (unitExp K q) M m X₂ := by
+  have hsub : fundP a (unitExp_box K q) M m X₁ ⊆ fundP a (unitExp_box K q) M m X₂ := by
     intro x hx
     obtain ⟨hxa, hx0, hxX, hw⟩ := (mem_fundP ha he).1 hx
     exact (mem_fundP ha he).2 ⟨hxa, hx0, (idealOf_mem_idealsUpTo_iff ha hxa hX2).2
       (((idealOf_mem_idealsUpTo_iff ha hxa h0).1 hxX).trans hY12), hw⟩
   have h1 : cellT β q c M sg κ m X₁ =
-      ∑ x ∈ fundP a (unitExp K q) M m X₂, cellW β q c M sg κ m X₁ x := by
+      ∑ x ∈ fundP a (unitExp_box K q) M m X₂, cellW β q c M sg κ m X₁ x := by
     unfold cellT
     refine Finset.sum_subset hsub fun x hx hx1 => ?_
     obtain ⟨hxa, hx0, -, -⟩ := (mem_fundP ha he).1 hx
     unfold cellW
     rw [if_neg (fun hp => hx1 (mem_fundP_of_mem_polarCell ha he hM h0 hxa hx0 hp)), mul_zero]
-  have h2 : ∀ x ∈ fundP a (unitExp K q) M m X₂,
+  have h2 : ∀ x ∈ fundP a (unitExp_box K q) M m X₂,
       cellW β q c M sg κ m X₂ x - cellW β q c M sg κ m X₁ x =
         if (x - pt β c ∈ Ideal.span {(q : 𝓞 K)} * a ∧ mixedEmbedding K (x : K) ∈
             polarCell K M (X₁ * (Ideal.absNorm a : ℝ)) (X₂ * (Ideal.absNorm a : ℝ)) sg κ m)
@@ -271,7 +271,7 @@ theorem cellT_sub_eq {a : Ideal (𝓞 K)} (ha : a ≠ ⊥) (β : Basis ι ℤ a)
     have hsp := polarCell_split (M := M) hY1 hY12 sg κ m (mixedEmbedding K (x : K))
     unfold cellW
     exact weight_sub hsp.1 hsp.2
-  have e2 : (fundP a (unitExp K q) M m X₂).filter (fun x =>
+  have e2 : (fundP a (unitExp_box K q) M m X₂).filter (fun x =>
       x - pt β c ∈ Ideal.span {(q : 𝓞 K)} * a ∧ mixedEmbedding K (x : K) ∈
         polarCell K M (X₁ * (Ideal.absNorm a : ℝ)) (X₂ * (Ideal.absNorm a : ℝ)) sg κ m) =
       s.image (pt β) := by
@@ -351,10 +351,10 @@ theorem main_term_eq {a : Ideal (𝓞 K)} (ha : a ≠ ⊥) (β : Basis ι ℤ a)
       volume_real_normLeOne] at h2
     rw [eq_div_iff hc0']
     exact (mul_comm _ _).trans h2.symm
-  have hdR : dR K = nrRealPlaces K := card_real_eq
+  have hdR : dR_box K = nrRealPlaces K := card_real_eq
   by_cases hgen : Ideal.span {pt β c} ⊔ Ideal.span {(q : 𝓞 K)} * a = a
   · rw [if_pos hgen]
-    have hJ : cellJ β q c = (1 / 2 : ℝ) ^ dR K *
+    have hJ : cellJ β q c = (1 / 2 : ℝ) ^ dR_box K *
         ((torsionOrder K : ℝ) / ((genGrid β q).card : ℝ) / (classNumber K : ℝ)) := by
       unfold cellJ cellMain
       rw [card_unitTransversal, if_pos hgen]
@@ -364,7 +364,7 @@ theorem main_term_eq {a : Ideal (𝓞 K)} (ha : a ≠ ⊥) (β : Basis ι ℤ a)
         volume.real (coordMap β ⁻¹' polarCell K M (X₁ * (Ideal.absNorm a : ℝ))
           (X₂ * (Ideal.absNorm a : ℝ)) sg κ m) =
         cellL K e M * (e : ℝ) ^ rank K *
-          ((1 / 2 : ℝ) ^ dR K * ((torsionOrder K : ℝ) / (classNumber K : ℝ))) *
+          ((1 / 2 : ℝ) ^ dR_box K * ((torsionOrder K : ℝ) / (classNumber K : ℝ))) *
           (X₂ - X₁) := by
       rw [cellL_mul_pow he, dT_eq, hdR, hvol, ← covolume_div_cone_eq_residue_inv K ha,
         one_div_pow]
@@ -393,14 +393,14 @@ end field
 
 set_option maxHeartbeats 1600000 in
 /-- **Step A: the cell-sum theorem.** `C`, `X₀` depend on `(K, a, β, A, B)` only. With
-`d = r₂ + r`, `e = unitExp K q`, `ε = 4/(N_F δ²)`, the error is
+`d = r₂ + r`, `e = unitExp_box K q`, `ε = 4/(N_F δ²)`, the error is
 `w_K (Y₂/N a) (3^{d+1} d (η+ε) M^{-d} + 2^d ε e^r + 3·2^d C e^r N_F^d (log (Y₁/N a))^{-A})`. -/
 theorem cell_sum_polarCell (hH : HeckePrimeSumError)
     (K : Type) [Field K] [NumberField K] {ι : Type} [Fintype ι] [DecidableEq ι]
     (a : Ideal (𝓞 K)) (ha : a ≠ ⊥) (β : Basis ι ℤ a) (A B : ℝ) (hA : 1 < A) (hB : 0 < B) :
     ∃ C X₀ : ℝ, 0 ≤ C ∧ ∀ q : ℕ, 1 ≤ q → ∀ M : ℕ, 0 < M → ∀ NF : ℕ, 0 < NF →
       ∀ δ η : ℝ, 0 < δ → 8 / ((NF : ℝ) * δ ^ 2) ≤ 1 →
-        δ * ((M : ℝ) * (unitExp K q : ℕ)) ≤ η → η ≤ 1 →
+        δ * ((M : ℝ) * (unitExp_box K q : ℕ)) ≤ η → η ≤ 1 →
       ∀ Y₁ Y₂ : ℝ, X₀ * (Ideal.absNorm a : ℝ) ≤ Y₁ → Y₁ ≤ Y₂ →
         (q : ℝ) ≤ Real.log (Y₁ / (Ideal.absNorm a : ℝ)) ^ B →
         (nrRealPlaces K : ℝ) + (NF : ℝ) * unitCharBound K ≤
@@ -419,8 +419,8 @@ theorem cell_sum_polarCell (hH : HeckePrimeSumError)
                 ((nrComplexPlaces K + rank K : ℕ) : ℝ) * (η + 4 / ((NF : ℝ) * δ ^ 2)) /
                 (M : ℝ) ^ (nrComplexPlaces K + rank K) +
               2 ^ (nrComplexPlaces K + rank K) * (4 / ((NF : ℝ) * δ ^ 2)) *
-                (unitExp K q : ℝ) ^ rank K +
-              3 * 2 ^ (nrComplexPlaces K + rank K) * C * (unitExp K q : ℝ) ^ rank K *
+                (unitExp_box K q : ℝ) ^ rank K +
+              3 * 2 ^ (nrComplexPlaces K + rank K) * C * (unitExp_box K q : ℝ) ^ rank K *
                 (NF : ℝ) ^ (nrComplexPlaces K + rank K) *
                 Real.log (Y₁ / (Ideal.absNorm a : ℝ)) ^ (-A)) := by
   obtain ⟨C, X₀, hC, h⟩ := cell_level hH K a ha β A B hA hB
@@ -453,9 +453,9 @@ theorem cell_sum_polarCell (hH : HeckePrimeSumError)
     have e8 : 8 / ((NF : ℝ) * δ ^ 2) = 2 * (4 / ((NF : ℝ) * δ ^ 2)) := by ring
     rw [e8] at hε8
     linarith
-  have he : 0 < unitExp K q := unitExp_pos K hq
+  have he : 0 < unitExp_box K q := unitExp_pos K hq
   have hη0 : 0 ≤ η := by
-    have he1 : (0 : ℝ) ≤ (unitExp K q : ℕ) := Nat.cast_nonneg _
+    have he1 : (0 : ℝ) ≤ (unitExp_box K q : ℕ) := Nat.cast_nonneg _
     have hM1 : (0 : ℝ) ≤ M := Nat.cast_nonneg _
     exact le_trans (mul_nonneg hδ.le (mul_nonneg hM1 he1)) hδη
   obtain ⟨G₁, -, a₁, b₁, c₁⟩ := h X₁ hX₁0 hX₁p q hq hqB M hM NF hNF hsize δ η hδ
@@ -465,14 +465,14 @@ theorem cell_sum_polarCell (hH : HeckePrimeSumError)
   have hsum := cellT_sub_eq ha β hq hM c sg κ m hX₁p hX12 s hs
   have hmain := main_term_eq ha β q c he hM hX₁p hX12 sg κ m
   have hLe := cellL_mul_pow (K := K) (M := M) he
-  have hRcard : ((unitTransversal K (unitExp K q)).card : ℝ) =
-      (torsionOrder K : ℝ) * ((unitExp K q : ℕ) : ℝ) ^ rank K := by
+  have hRcard : ((unitTransversal K (unitExp_box K q)).card : ℝ) =
+      (torsionOrder K : ℝ) * ((unitExp_box K q : ℕ) : ℝ) ^ rank K := by
     rw [card_unitTransversal, Nat.cast_mul, Nat.cast_pow]
   rw [cellMn_eq, hRcard] at a₁ b₁ c₁ a₂ b₂ c₂
   obtain ⟨hJ0, hJw⟩ := cellJ_bounds β q c
   obtain ⟨ε, hε⟩ : ∃ ε : ℝ, ε = 4 / ((NF : ℝ) * δ ^ 2) := ⟨_, rfl⟩
   rw [← hε] at hε0 hεh a₁ b₁ c₁ a₂ b₂ c₂ ⊢
-  obtain ⟨e, hee⟩ : ∃ e : ℕ, e = unitExp K q := ⟨_, rfl⟩
+  obtain ⟨e, hee⟩ : ∃ e : ℕ, e = unitExp_box K q := ⟨_, rfl⟩
   rw [← hee] at he a₁ b₁ c₁ a₂ b₂ c₂ hmain hLe ⊢
   obtain ⟨d, hd⟩ : ∃ d : ℕ, d = dT K := ⟨_, rfl⟩
   rw [← hd] at a₁ b₁ c₁ a₂ b₂ c₂ hLe ⊢
