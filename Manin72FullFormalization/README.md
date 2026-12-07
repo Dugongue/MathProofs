@@ -113,7 +113,12 @@ Every claim below was built with no sorry, and `#print axioms` shows only `prope
     - norm-length compatibility (`DischargePrimeAP3NormLength`);
     - a Mertens-type bound (`DischargePrimeAP3Mertens`);
     - the Cramér weight bounds (`DischargePrimeAP3CramerConst`, `DischargePrimeAP3CramerBounds`).
-  - Still open for PrimeAP3: the Cramér 3-pattern sieve lower bound and the final assembly.
+  - The Cramér 3-pattern sieve lower bound (T4) is **proved**: `DischargePrimeAP3SieveMain.sieveTripleLower`, `DischargePrimeAP3SieveCheck.cramerTripleLower_proved` (two-sided Brun pure sieve).
+  - What remains is Kai's Cor. 9.2 (the U² bound). In `v436/Kai/`, `kaiCor92U2_of_arcs` reduces it to four arc statements: `BoxPNTError`, `CramerBoxCount`, `MinorArcPrimeBound` and `CramerMinorArc`. Proved inputs:
+    - Siegel's zero-free theorem for real ray-class characters (`Siegel.siegel_zero_free`, ineffective, the Goldfeld/Lang route);
+    - the zero-free region with shifted Γ-factors, and Pos341/Pos11 from the Euler product;
+    - Vaughan's identity over ideals, uniform norm-length compatible bases, and the trace-dual identification;
+    - Cramér local densities and the Brun main term.
 - **`RayClassPrimes` proved** (v4.36): `v436/RayClassTauCore.lean`, `rayClassPrimes_core`, whose statement is the body of `ZywinaCount.RayClassPrimes` verbatim. The route:
   - PaperLib's `infinite_rayClassPrimeSet`, with the modulus 𝔪 = ∏ q^{N_q+1} · ∞_ℝ;
   - TauCeti's unit filtration, for "near 1 implies a square" (dyadic q included);
