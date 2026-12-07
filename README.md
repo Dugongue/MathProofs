@@ -6232,3 +6232,9 @@ Generic-case and coarse tiers are not invariants of our undecidable problems: ev
 ### GaloisSourcesOfUndecidability
 Separates the arithmetic source of undecidability (a Diophantine model of Z) from a Galois source (root sets of PAC fields). For every set X there is a pseudo-finite field F_X with H10 ≡_T X and X ≤_1 H10, whose theory is simple, so it interprets no Z, and in which every bounded fragment of H10 is decidable. For X the halting set this field has the same degree as H10(Z), and H10(Z) one-one reduces to it, yet no algebra-respecting reduction exists. A computable PAC field has H10 computably isomorphic to H10(Z) but is only non-uniformly undecidable. Written proof, not independently audited. [Package](GaloisSourcesOfUndecidability/)
 <!-- galois-sources-20261207:end -->
+
+
+<!-- fixed-shape-generic-20261207:start -->
+### GenericDecidabilityAtFixedShape
+At a fixed universal shape (degree ≤ d, n > (d−1)2^d integer unknowns) Hilbert's tenth problem is undecidable yet decidable on all but O(1/H) of the polynomials of height ≤ H, by a definiteness test plus finitely many p-adic tests (modulo the inhomogeneous Birch theorem, quoted). Product systems with n products are generically decidable at every shape with k = s − r ≥ 3n (a congruence test, unconditional) or k ≤ n, although undecidable at such shapes for n ≥ 99 (conditional on Sun); the band n < k < 3n is open. The undecidability locus — the smallest Zariski-closed set off which a fixed-shape problem is decidable — is a cone invariant under integral affine substitutions, contains every universal constant-term line, and lies in the top-form discriminant locus. Written proof, not independently audited. [Package](GenericDecidabilityAtFixedShape/)
+<!-- fixed-shape-generic-20261207:end -->
