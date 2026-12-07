@@ -5855,3 +5855,9 @@ Hilbert's tenth problem over algebraic extensions K of Q, located relative to Ro
 ### HilbertTenthFieldInvariantsMap
 Implication map among seven field properties often expected to separate decidable from undecidable Hilbert's tenth problem: large, existentially closed in K((t)), all abelian varieties of infinite rank, no Diophantine proper subfield, Z not Diophantine, subfield avoidance, and H10 reducible to root data. Each arrow is proved, refuted by an explicit field, or marked open. New write-ups: a trace law (plain H10 cannot see a regular extension of a large field); an explicit non-large field with every rank infinite, a Diophantine copy of C and decidable H10; a rank-exponent obstruction showing rank-stability definitions of Z cannot work in a perfect large field (sharp: fails for F_p((t))). Assuming Bhargava–Burungale (arXiv 2611.16130), Q((t)) has every bigness property and still has undecidable H10, so no property in the list implies relative decidability. Written proof, not independently audited. [Package](HilbertTenthFieldInvariantsMap/)
 <!-- h10-field-invariants-map:end -->
+
+
+<!-- pell-entire-functions-20261207:start -->
+### PellEquationsOverEntireFunctions
+Classifies all entire solutions of a^2 − d(z) b^2 = 1 for square-free d of degree m: a group {±1} × O(C) × Z^{m−1}, the integers being winding numbers, with signs at the roots of d giving G/G^2 ≅ {±1}^m. Consequences: twisted-torus components of any system are decidable over O(C), so in fibre dimension ≤ 1 Hilbert's tenth problem over entire functions reduces to polynomial points on hyperbolic curves; evaluation and divisibility provably cannot turn the winding numbers into integers. Written proof, not independently audited. [Package](PellEquationsOverEntireFunctions/)
+<!-- pell-entire-functions-20261207:end -->
