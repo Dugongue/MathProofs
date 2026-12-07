@@ -1,5 +1,7 @@
 # Proofs
 
+Status: internally audited by adversarial re-derivation on 2026-12-07; not human-reviewed. Audit changes are marked "Corrected:".
+
 ## 0. Setting
 
 A *shape* fixes finitely many coefficient slots; its instances are the integer points c ∈ Z^N of the coefficient space A^N. The height box is B_H = [−H, H]^N ∩ Z^N. A problem P ⊆ Z^N is *generically decidable at this shape* if there is a correct partial algorithm (halting only with the right answer) whose domain D satisfies |D ∩ B_H| / |B_H| → 1.
@@ -43,6 +45,8 @@ Shape (s, r, n): an instance is (A, b, λ_1, μ_1, ν_1, …, λ_n, μ_n, ν_n) 
 
 **Undecidability in each regime.** Conditional on Sun's system, some H_99 instance family I(a) (input a in a right-hand side) is universal, with shape (s_0, r_0, 99). Adding unused unknowns raises s; adding pairs (new unknown z, equation z = 0) raises s and r together. So H_99 is undecidable at every shape (s, r, 99) with r ≥ r_0 and s − r ≥ s_0 − r_0 =: k_0, in particular in the regime k ≥ 3n of Theorem 2(a). The same holds for every n ≥ 99 (unused products z·z = z' with z = z' = 0).
 
+Corrected (audit 2026-12-07): the qualitative statement needs no conditional input. Jones's universal equation (or any DPRM universal polynomial) gives a universal family U(a, x) = 0. Skolem's reduction rewrites it as a system with one product per multiplication: auxiliary unknowns, linear equations, and products of the form z = x·y. The right-hand side a enters a linear equation. This yields an unconditional universal H_{n_1} family for some explicit, but large, n_1. The padding argument above then makes H_n undecidable at every shape (s, r, n) with n ≥ n_1, r ≥ r_0 and k ≥ k_0. Sun's system (arXiv 2609.01594, an unrefereed preprint) is needed only for the specific value 99. That value is this project's count from Sun's 47-unknown quadratic system; Sun does not state it, and another project package derives 107. So "conditional on Sun" should read "unconditional for some n_1; n_1 = 99 by the project's count from Sun's preprint".
+
 **Middle band.** For n < k < 3n, neither argument applies. For k = n + 1 the generic instance cuts out an affine curve (a complete intersection of n product quadrics restricted to a k-dimensional affine space); deciding its integer points is effective Siegel for such curves, open in general. We do not claim generic decidability there (Conjecture B).
 
 ## 3. The undecidability locus
@@ -72,6 +76,8 @@ Let P ⊆ Z^N be a problem on the integer points of A^N_Q. Call a Zariski-closed
 Evidence: off the right side, Birch applies whenever F_d has a nonsingular real zero or is definite; the only uncovered case is F_d semidefinite with real zeros (all singular) and small singular locus, where J = 0 and the count is of lower order. Falsifiable by an undecidable family inside that semidefinite region.
 
 **Conjecture B.** For every n and every shape, H_n is generically decidable in height boxes.
+
+Corrected (audit 2026-12-07): the companion package ProductSystemsFixedShapeBand proves generic decidability for k ≥ 2n + 1 (integral Hasse principle via fibration and Ekedahl's sieve) and for k = n + 1 (Runge). Conjecture B therefore remains open only for n + 2 ≤ k ≤ 2n. For n = 2 that is k = 4, which is covered only if H_2 is decidable, and that rests on an unaudited project argument.
 Evidence: Theorem 2 covers k ≤ n and k ≥ 3n; in the band, product quadrics have rank ≤ 2 and the generic instance is a complete intersection to which circle-method results for systems of split quadrics may apply when k is close to 3n. It would fail if some middle-band shape had UL = A^N.
 
 ## 5. Weakest steps
