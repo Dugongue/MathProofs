@@ -1,5 +1,7 @@
 # Time-faithful machines on one smooth hypersurface
 
+> **Note added after a literature check.** Theorem C is not new as a per-word statement: the two-sided bound is in the proof of Ol'shanskii–Sapir (IJAC 11 (2001), Thm 2 and Lemma 1) and is written out per word by Myasnikov–Nikolaev–Ushakov (arXiv:1302.5671), with an upper bound linear in Area(w) + |w|, which is better than the quadratic bound stated below. The unary (NP) half of Theorem D has its group-theoretic core in the same paper (bounded membership in a fixed finitely generated subgroup of F₂ × F₂ is NP-complete) and in Ivanov (arXiv:1606.08036, Prop. 1.1). What this chapter adds is the transfer to one fixed smooth hypersurface, the S-machine route with per-input time bounds, and the binary (NEXP) half. Versions inside one bilinear map are in [MachinesInBilinearMaps](MachinesInBilinearMaps.md); faster clocks and stronger forms of Lemma 2 are in [ClocksAndReadLimits](ClocksAndReadLimits.md).
+
 ## Summary
 
 1. The Nies–Sorbi/Mikhailova black box can be replaced. **Every S-machine** (Sapir–Birget–Rips) embeds distance-exactly as a union of components of the line-chain graph of one smooth hypersurface H/Q. This holds over every characteristic-0 field and for steps of degree ≤ D (Thm A; PROVED MODULO t:stacks).

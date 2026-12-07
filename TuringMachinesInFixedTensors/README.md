@@ -1,72 +1,129 @@
 # Turing machines in one fixed tensor
 
-> **Status.** Informal written proofs, for review. Each main proof was read through once after it was written; cited theorems were checked against their sources only where a chapter says so. Not formalized, not refereed. Literature searches were light (a few queries per chapter), so **no novelty claim** is made.
+> **Status.** Informal written proofs, for review. Each main proof was read through once after it was written; cited theorems were checked against their sources only where a chapter says so. Not formalized, not refereed. **No novelty claim** is made. A literature check was run after the first version of this package; what it found is listed under *Prior work* below, and several statements of the first version are re-labelled there.
 
 hexagon:2612.00619 shows that every projective scheme is the scheme of lines of a smooth hypersurface, and that on one fixed smooth hypersurface connectivity of rational marks by chains of lines is computably enumerable complete. A hypersurface of degree d is a symmetric tensor F of order d, and a line on it is a 2-dimensional subspace on which F vanishes identically. So that theorem already puts a universal machine into one fixed nondegenerate symmetric tensor of large order.
 
-This package asks what happens in the formats tensor work actually uses (order 3, bilinear maps, alternating and symmetric maps, matrix spaces), how faithfully running time is reflected, and which fields allow unconditional statements.
+This package asks what happens in the formats tensor work actually uses (order 3, bilinear maps, alternating and symmetric maps, matrix spaces, intersections of quadrics), how faithfully running time is reflected, which nondegeneracy conditions survive, and which fields allow unconditional statements.
+
+Terms used throughout. For a bilinear map B: U × V → W the *zero graph* (or *rook graph*) has the points of P(U) and P(V) as vertices, with [u] joined to [v] when B(u,v) = 0. B is *concise* if it is nondegenerate in each argument and its values span W. B is *GKZ-nondegenerate* if the zero locus Z_B ⊂ P(U) × P(V) is empty or smooth of the expected codimension.
 
 ## Results
 
+### Machines inside one bilinear map (order 3)
+
 | Statement | Status | Where |
 |---|---|---|
-| One fixed concise bilinear map B over Z, of format 9k × 18: connectivity in the zero graph ([u] ~ [v] iff B(u,v) = 0) between computable rational marks is c.e.-complete. Equivalent forms: chains of lines on a fixed linear section of a Segre variety; chains of pencils of rank-≤1 matrices in a fixed matrix space. Same answer over every field of characteristic 0; the marks always connect in characteristic p | proved, given Nies–Sorbi | [LowOrderTensors](LowOrderTensors.md) R1 |
-| A fixed concise bilinear map over Q for which connectivity by chains of rational curves of **any** degree is the same as connectivity by rational lines, and is c.e.-complete (no degree bound fixed in advance) | proved, given standard facts and the orbit lemma of 2612.00619; existential | [LowOrderTensors](LowOrderTensors.md) R2 |
-| The same for one fixed alternating bilinear map (chains of isotropic 2-planes) and one fixed symmetric bilinear map (orthogonality chains). Corollary: a finitely generated torsion-free nilpotent group of class 2 in which "x and y lie in the same component of the commuting graph" is c.e.-complete | proved, same dependencies | [LowOrderTensors](LowOrderTensors.md) R3 |
-| Every S-machine of Sapir–Birget–Rips embeds distance-exactly in the line graph of one smooth hypersurface over Q, over every field of characteristic 0 and for steps of bounded degree | proved, given the bounded-degree theorem of 2612.00619 | [TimeFaithfulMachines](TimeFaithfulMachines.md) Thm A |
-| For every nondeterministic Turing machine M there is one smooth hypersurface on which the least chain length for input u is between c₁(T_M(u)+\|u\|)³ and c₂(T_M(u)+\|u\|)³ on accepted inputs and infinite otherwise | proved, given Sapir–Birget–Rips Prop. 4.1 and the proof of their Lemma 3.1 | [TimeFaithfulMachines](TimeFaithfulMachines.md) Thm B |
-| On one fixed smooth hypersurface, with marks given by the input word or by Mordell–Weil coordinates in binary: chain connectivity is c.e.-complete; with a length bound in unary it is NP-complete; with a length bound in binary it is NEXP-complete | proved by two independent routes | [TimeFaithfulMachines](TimeFaithfulMachines.md) Thm D; [FieldsAndBounds](FieldsAndBounds.md) Thm D |
-| In the line-chain theorem of 2612.00619 itself, Area(w) ≤ chain length ≤ 2·Area(w)·(2\|w\| + 4ρ·Area(w) + 1) | proved; essentially Ol'shanskii–Sapir per word | [TimeFaithfulMachines](TimeFaithfulMachines.md) Thm C |
-| Closed conditions on rational points of a power of an elliptic curve are finite unions of lattice cosets, so "counter ≠ 0" and "top letter = a" cannot be tested; the guards that remain are exactly those of S-machines | proved, given Faltings | [TimeFaithfulMachines](TimeFaithfulMachines.md) Lemma 2 |
-| For every computable infinite field K₀ and K ⊇ K₀: "does this smooth hypersurface over K₀ contain a K-rational r-plane" is many-one equivalent to "does this projective scheme over K₀ have a K-point" | proved, given 2612.00619 | [FieldsAndBounds](FieldsAndBounds.md) Thm A |
-| **Unconditional:** whether a smooth hypersurface over Z[t] contains a line over R₀(t), R₀ ⊆ R real closed, is undecidable | proved, given Denef 1978 (read as restated by Moret-Bailly) | [FieldsAndBounds](FieldsAndBounds.md) Lemma B0, Thm B |
-| Over every number field k the same question is equivalent to Hilbert's tenth problem over k | proved, given Poonen 2009 | [FieldsAndBounds](FieldsAndBounds.md) Thm C |
-| Modulo good primes the least chain length for a word that is not connected over Q is at least c·log m(p) − O(\|w\|) and at most 2m(p)⁶, m(p) the order of the base point mod p | proved; a sharper upper bound given Salehi Golsefidy–Varjú | [FieldsAndBounds](FieldsAndBounds.md) Thm F |
+| Linear realisation lemma, every field. For any finite family of pairs (S_g, g), S_g a subspace of V_0 and g a linear map injective on S_g, containing (V_0, id): the explicit map B(u,(a,b)) = (u_g ∧ a, (g u_g) ∧ b)_g on ⊕S_g × V_0² is concise, and the rook distance between pure vertex points equals the distance in the graph [α] — [gα], α ∈ S_g | proved | [MachinesInBilinearMaps](MachinesInBilinearMaps.md) Lemma 1 |
+| Every S-machine of Sapir–Birget–Rips sits distance-exactly in one explicit concise bilinear map over Z: rook distance between configuration marks = 2⌈d/2⌉, d the S-machine distance, over every field of characteristic 0. The format is linear in the size of the machine, and marks are integer vectors of bit length linear in the configuration | proved | [MachinesInBilinearMaps](MachinesInBilinearMaps.md) Thm M-A |
+| For a universal nondeterministic machine, rook distance on input u is ≍ (T(u)+\|u\|)³ on accepted inputs and infinite otherwise | proved, given Sapir–Birget–Rips Prop. 4.1 and the proof of their Lemma 3.1 | [MachinesInBilinearMaps](MachinesInBilinearMaps.md) Thm M-B |
+| The same with c₁(T(u)+\|u\|) − c₀ ≤ distance ≤ c₂(T(u)+\|u\|)^{1+ε}, for each ε > 0; also for chain length on one smooth hypersurface | proved, given the preprint of Chornomaz–Wagner (arXiv:2304.07603), read at the level of weak acceptors and not rechecked beyond that | [ClocksAndReadLimits](ClocksAndReadLimits.md) T5 |
+| On one fixed concise bilinear map over Z, with **arbitrary** points given as integer vectors in binary: rook connectivity is c.e.-complete; rook distance ≤ k is NP-complete for k in unary and NEXP-complete for k in binary | membership proved outright; hardness given Thm M-B | [MachinesInBilinearMaps](MachinesInBilinearMaps.md) Thm M-D |
+| In characteristic p the rook component of every mark of that map is finite and all three problems are decidable | proved; whether the marks always connect mod p is open | [MachinesInBilinearMaps](MachinesInBilinearMaps.md) Thm M-P |
+| Nondeterministic time hierarchy on one fixed tensor: {u : distance ≤ \|u\|^b} lies in NTIME(n^b) and is not in NTIME(n^a) whenever b > (1+ε)a (b > 3a without the preprint) | proved, given T5 or Thm M-B, and Žák's hierarchy theorem | [ClocksAndReadLimits](ClocksAndReadLimits.md) T6 |
+| General realisation lemma, every field. For every projective X and every closed Σ ⊂ X × X there is a concise bilinear map whose rook graph on vertex points is the bipartite graph of Σ, with exact distances over every extension field. If X contains no rational curves, chains of rational curves of any degree give the same distances, and that hypothesis is necessary | proved, given the classical fact that Veronese ideals are generated by quadrics | [RealisationAndDoublings](RealisationAndDoublings.md) Thm 1 |
+| Every S-machine in one fixed concise bilinear map over Z with the any-degree clause, without the bounded-degree theorem of 2612.00619, Faltings or Nies–Sorbi; c.e. / NP / NEXP classification for marks given by words or Mordell–Weil coordinates | proved, given Sapir–Birget–Rips as above | [RealisationAndDoublings](RealisationAndDoublings.md) Thms 2, 3 |
+| With explicit coordinates on that abelian route the unary-bound problem is in NP and is NP-hard iff P = NP; NEXP-hardness of the binary-bound problem would give NEXP ⊆ P/poly. So hardness with explicit coordinates needs the linear route above | proved, given Ogihara–Watanabe | [RealisationAndDoublings](RealisationAndDoublings.md) Thm 3′ |
+| Doublings, any B, any field: on pure points the orthogonality distance of the alternating doubling, the length of chains of isotropic 2-planes, and the orthogonality distance of the symmetric doubling all equal the rook distance | proved | [RealisationAndDoublings](RealisationAndDoublings.md) Thm 4 |
+| A fixed finitely generated torsion-free nilpotent group of class 2, elements given as integer vectors in binary: "same component of the commuting graph" is c.e.-complete, "commuting distance ≤ k" is NP-complete (k unary) and NEXP-complete (k binary) | proved, given Thms M-A and M-D (which supply the four clauses the chapter lists as hypotheses) | [RealisationAndDoublings](RealisationAndDoublings.md) Thm 5 |
+| One fixed concise bilinear map B over Z, of format 9k × 18, with c.e.-complete zero-graph connectivity between computable rational marks; same answer over every field of characteristic 0; the marks always connect in characteristic p. Equivalent forms: chains of lines on a fixed linear section of a Segre variety; chains of pencils of rank-≤1 matrices in a fixed matrix space | proved, given Nies–Sorbi. A tensor re-encoding of known orbit undecidability, see *Prior work* | [LowOrderTensors](LowOrderTensors.md) R1 |
+| The same for one fixed alternating map and one fixed symmetric map | proved, same dependencies | [LowOrderTensors](LowOrderTensors.md) R3 |
+
+### Smoothness at order 3
+
+| Statement | Status | Where |
+|---|---|---|
+| Over every infinite field, in every characteristic: every projective scheme W is the full scheme of lines of a **smooth** complete intersection of quadrics, with universal line W × P¹. With p = 2m + 2s + μ + 1 quadrics in P^N, N = p + e + s + 1 (m the ambient dimension of a quadric model S of W × P¹, s = dim S, e its largest embedding dimension, μ the largest number of local generators of the ideal of W in the Grassmannian) | proved, given the coefficient-ideal lemma of 2612.00619 | [SmoothOrderThree](SmoothOrderThree.md) Thm Q.1 |
+| Every projective scheme is the scheme of isotropic 1×2 boxes of a concise **GKZ-nondegenerate** bilinear map; equivalently, the scheme of lines of a smooth linear section of a Segre variety | proved, same dependency | [SmoothOrderThree](SmoothOrderThree.md) Thm Q.2 |
+| One fixed concise bilinear map over Z, GKZ-nondegenerate over Q, with c.e.-complete rook connectivity; one fixed smooth complete intersection of quadrics with c.e.-complete line-chain connectivity. Same answer over every field of characteristic 0 | proved, given Nies–Sorbi | [SmoothOrderThree](SmoothOrderThree.md) Thms Q.3, Q.4 |
+| For a smooth complete intersection of at most two quadrics every scheme of linear subspaces is smooth of the expected dimension (Reid), so the number of quadrics above must grow with W | classical inputs | [SmoothOrderThree](SmoothOrderThree.md) Prop Q.5 |
+| Over every field, finite fields included: every projective scheme is the scheme of lines of an intersection of quadrics, and the scheme of isotropic 1×2 boxes of a concise bilinear map (no smoothness) | proved | [LowOrderTensors](LowOrderTensors.md) S2, S3 |
 | For a single symmetric tensor of order d, the scheme of isotropic (j+1)-planes satisfies max embedding dimension − min component dimension ≤ C(d+j, j), smooth or not; so no fixed order is universal | proved | [LowOrderTensors](LowOrderTensors.md) S1 |
-| Over every field, finite fields included: every projective scheme is the scheme of lines of an intersection of quadrics, and the scheme of isotropic 1×2 boxes of a concise bilinear map | proved | [LowOrderTensors](LowOrderTensors.md) S2, S3 |
-| Rank of rational 3-tensors stays as hard as Hilbert's tenth problem over Q under the promise that the rank bound holds over R, every Q_p, Q(√2) and Q(∛2) | proved, given Shitov 2016, Thm 2 | [StandardTensorProblems](StandardTensorProblems.md) Thm C |
+
+### What bounded time cannot read
+
+| Statement | Status | Where |
+|---|---|---|
+| In both gadgets (linear moves on a projective space, automorphisms of an abelian variety) and for every encoding: the set of configurations reaching a closed target within k moves is closed. Two push moves that preserve the set of genuine configurations have the same closure of their images, so no bounded-time test reads the top symbol exactly, and no bounded-time test detects "counter ≠ 0" | proved | [ClocksAndReadLimits](ClocksAndReadLimits.md) T1 |
+| An isolated exact test of the top symbol at height h, with a target of boundedly many components, needs Ω(h) moves for stacks encoded injectively in P¹ | proved; other encodings under a sparsity hypothesis | [ClocksAndReadLimits](ClocksAndReadLimits.md) T2 |
+| Keeping the head symbol in an exact finite window and guessing only the symbol shifted in realises free-group tape semantics: an explicit machine with empty language whose window simulation accepts "ab" | proved | [ClocksAndReadLimits](ClocksAndReadLimits.md) T3 |
+| For every linear representation of push and pop, the Zariski closure of the image of the one-sided Dyck language is a group containing pop·push; positivity is never a closed condition | proved | [ClocksAndReadLimits](ClocksAndReadLimits.md) T4 |
+| Closed conditions on rational points of a power of an elliptic curve are finite unions of lattice cosets; the guards that remain are exactly those of S-machines | proved, given Faltings | [TimeFaithfulMachines](TimeFaithfulMachines.md) Lemma 2 |
+
+### On smooth hypersurfaces, and other fields
+
+| Statement | Status | Where |
+|---|---|---|
+| Every S-machine embeds distance-exactly in the line graph of one smooth hypersurface over Q, over every field of characteristic 0 and for steps of bounded degree | proved, given the bounded-degree theorem of 2612.00619 | [TimeFaithfulMachines](TimeFaithfulMachines.md) Thm A |
+| Least chain length ≍ (T(u)+\|u\|)³ per input on one smooth hypersurface; c.e. / NP / NEXP classification for marks given by a word or by Mordell–Weil coordinates | proved, given Sapir–Birget–Rips; the unary (NP) half has its group-theoretic core in Myasnikov–Nikolaev–Ushakov | [TimeFaithfulMachines](TimeFaithfulMachines.md) Thms B, D; [FieldsAndBounds](FieldsAndBounds.md) Thm D |
+| In the line-chain theorem of 2612.00619 itself, Area(w) ≤ chain length ≤ 2·Area(w)·(2\|w\| + 4ρ·Area(w) + 1) | not new: the per-word bound is in Ol'shanskii–Sapir's proof and is written out by Myasnikov–Nikolaev–Ushakov, with an upper bound linear in Area(w) + \|w\| | [TimeFaithfulMachines](TimeFaithfulMachines.md) Thm C |
+| For every computable infinite field K₀ and K ⊇ K₀: "does this smooth hypersurface over K₀ contain a K-rational r-plane" is many-one equivalent to "does this projective scheme over K₀ have a K-point" | proved, given 2612.00619 | [FieldsAndBounds](FieldsAndBounds.md) Thm A |
+| Unconditional: whether a smooth hypersurface over Z[t] contains a line over R₀(t), R₀ ⊆ R real closed, is undecidable | proved, given Denef 1978 (read as restated by Moret-Bailly). The compactification step may be an instance of R. Robinson's classical argument, which was not read | [FieldsAndBounds](FieldsAndBounds.md) Lemma B0, Thm B |
+| Over every number field k the same question is equivalent to Hilbert's tenth problem over k | proved, given Poonen 2009 | [FieldsAndBounds](FieldsAndBounds.md) Thm C |
+| Modulo good primes the least chain length for a word that is not connected over Q is at least c·log m(p) − O(\|w\|) and at most 2m(p)⁶ | proved; a sharper upper bound given Salehi Golsefidy–Varjú | [FieldsAndBounds](FieldsAndBounds.md) Thm F |
+| Rank of rational 3-tensors stays as hard as Hilbert's tenth problem over Q under the promise that the rank bound holds over R, every Q_p, Q(√2) and Q(∛2) | a corollary of Shitov 2016, Thm 2, and a classical everywhere-locally-soluble polynomial | [StandardTensorProblems](StandardTensorProblems.md) Thm C |
+
+## Prior work
+
+Found by a literature check (26 queries; 16 papers read in source) made after the first version. The first four chapters carry a note at the top saying what changes.
+
+- **Orbit undecidability.** Dixon (Canad. J. Math. 37, 1985) proved the orbit problem for finitely generated subgroups of GL_n(Q) undecidable from membership in F₂ × F₂; Bogopolski–Martino–Ventura (Trans. AMS 362, 2010) give finitely generated orbit-undecidable subgroups of GL_n(Z), n ≥ 4, through a trivial-stabilizer condition. Theorem R1 of LowOrderTensors and Theorem A of StandardTensorProblems are tensor re-encodings of this, with Mikhailova's construction as the source. What they add: exact control of the zero graph, projective points, independence of the field in characteristic 0, and the collapse in characteristic p. No reachability statement for zero graphs of bilinear maps, pencils of rank-one matrices or lines on Segre sections was found.
+- **Bounded membership.** Myasnikov–Nikolaev–Ushakov (arXiv:1302.5671) prove that bounded membership in a fixed finitely generated subgroup of F₂ × F₂, bound in unary, is NP-complete, with corollaries for GL_n(Z), n ≥ 4; see also Ivanov (arXiv:1606.08036, Prop. 1.1). They write out the per-word bound Area ≤ length ≤ linear in Area + \|w\| from the proof of Ol'shanskii–Sapir (IJAC 11, 2001). No binary-bound (NEXP) statement was found, and none for vector orbits or zero graphs.
+- **Rational chains of any degree.** hexagon:2612.00539 has, on a fixed smooth projective variety with an abelian base, shortest rational-chain length of any degree equal to a subgroup word metric, and all Dehn functions as distance profiles at the level of functions. The any-degree mechanism of Theorem R2 of LowOrderTensors and of Theorems 1, 2 of RealisationAndDoublings is that mechanism in bilinear-map form. S-machines, per-input time bounds and bilinear forms are not there.
+- **Class-2 groups from alternating maps.** The Baer–Warfield correspondence is classical (see Wilson, arXiv:0711.0201, §3). The nilpotent-group statements are direct transfers through it. The nearest work found, Ha–Quang–Le–Nguyen (arXiv:2405.06521), treats connectedness of the whole commuting graph of a finite-dimensional Lie algebra by a procedure that need not terminate.
+- **Lines on sections of Segre varieties.** Ilten–Kelly (arXiv:1910.05593) show that linear subspaces of complete intersections in toric varieties lie in fibres of one projection and satisfy an expected-dimension lower bound; these are Lemma 0 and the bound S1 of LowOrderTensors in the cases that overlap. Their realisation results are for general sections. Universality of linear sections of Veronese and Segre varieties as schemes is Mumford (1970). Debarre–Manivel (general complete intersections) and Reid (two quadrics) are the classical results on linear subspaces of complete intersections of quadrics. No statement that every scheme is the scheme of lines of a smooth complete intersection of quadrics, or of a Segre section, was found (three queries for the smooth statement).
+- **Projective versus affine.** Poonen (JEMS 2009, Rem. 1.2(c)) records that R. Robinson's reduction from affine to homogeneous equations extends to number fields with a real place. That argument was not obtained; Lemma B0 of FieldsAndBounds may be a function-field instance of it.
+- **Tensor rank.** Shitov (arXiv:1611.01559), Thm 2: the tensor and the rank bound do not depend on the extension ring.
 
 ## How the chapters relate
 
-- Theorem A of [StandardTensorProblems](StandardTensorProblems.md) and Theorem R1 of [LowOrderTensors](LowOrderTensors.md) are the same theorem with different gadgets; R1 is smaller and is the one to read. Corollary A2 there is the symmetric statement of R3.
-- The complexity classification is proved twice: through S-machines in [TimeFaithfulMachines](TimeFaithfulMachines.md), and through groups with prescribed Dehn function in [FieldsAndBounds](FieldsAndBounds.md).
-- Open question 2 of [StandardTensorProblems](StandardTensorProblems.md) (curves of bounded degree on an abelian variety inside a Segre section) is answered by Theorem R2 of [LowOrderTensors](LowOrderTensors.md).
+- [MachinesInBilinearMaps](MachinesInBilinearMaps.md) answers open question 1 of the first version (an S-machine inside a fixed bilinear map) by a linear gadget; [RealisationAndDoublings](RealisationAndDoublings.md) answers it by an abelian gadget, which keeps the any-degree clause but loses hardness for explicit coordinates.
+- [SmoothOrderThree](SmoothOrderThree.md) answers open question 3 of the first version for lines. Its fixed smooth objects control lines only.
+- [ClocksAndReadLimits](ClocksAndReadLimits.md) is about open question 2 (linear clocks): partial progress given a preprint, and theorems explaining why exact reads are expensive.
+- Theorem A of [StandardTensorProblems](StandardTensorProblems.md) and Theorem R1 of [LowOrderTensors](LowOrderTensors.md) are the same theorem with different gadgets; R1 is smaller.
+- The complexity classification on hypersurfaces is proved twice: through S-machines in [TimeFaithfulMachines](TimeFaithfulMachines.md), and through groups with prescribed Dehn function in [FieldsAndBounds](FieldsAndBounds.md).
 - The order bound S1 is a crude count that also covers singular hypersurfaces and higher-dimensional planes. For lines on smooth hypersurfaces sharper bounds are in [SchemeOfLinesSharpBounds](../SchemeOfLinesSharpBounds/README.md).
 
 ## Reading notes
 
-- Labels such as `t:fano`, `t:stacks`, `t:lines`, `t:h10lines`, `t:compact` are the labels of hexagon:2612.00619: the full line scheme theorem, preservation of bounded-degree stable maps, the line-chain theorem, the equivalence of rational lines with Hilbert's tenth problem over Q, and the compactification theorem. Line numbers quoted with them refer to the TeX source of that paper; line numbers quoted with other papers refer to their arXiv sources.
-- "PROVED MODULO X" means: a complete argument is written here that uses the published statement X as a black box.
-- In the tables of candidates set aside, K0 means prior art, K1 a known theorem that refutes or trivializes the candidate, K2 a dimension or parameter count, K3 a small explicit case.
-- Encodings matter. In the complexity statements the marks are given by a word or by Mordell–Weil coordinates. Their explicit projective coordinates have exponentially many digits, and hardness with that encoding is open.
+- Labels such as `t:fano`, `t:stacks`, `t:lines`, `t:h10lines`, `t:compact`, `l:nakayama` are the labels of hexagon:2612.00619: the full line scheme theorem, preservation of bounded-degree stable maps, the line-chain theorem, the equivalence of rational lines with Hilbert's tenth problem over Q, the compactification theorem, and the coefficient-ideal lemma. Line numbers quoted with them refer to the TeX source of that paper; line numbers quoted with other papers refer to their arXiv sources.
+- "PROVED MODULO X" means: a complete argument is written here that uses the published statement X as given.
+- In the tables of candidates, K0 means prior art, K1 a known theorem that refutes or trivializes the candidate, K2 a dimension or parameter count, K3 a small explicit case, K4 that the candidate passed all of these.
+- SBR is Sapir–Birget–Rips (arXiv:math/9811105); CW is Chornomaz–Wagner (arXiv:2304.07603).
+- Encodings matter. On the abelian routes the marks are given by a word or by Mordell–Weil coordinates, and explicit coordinates are exponentially long. On the linear route of MachinesInBilinearMaps the inputs are arbitrary integer vectors.
 
 ## Examined and set aside
 
 - A universal single symmetric tensor of fixed order (S1).
-- Direct simulation of counter or stack machines on an abelian variety (the nonzero test is not a closed condition).
-- Universality of rank-one loci as a new statement (Mumford 1970); membership in groups of isotropies and orbit problems (Mikhailova 1958 renamed); min-rank over Q (Buss–Frandsen–Shallit, Shitov); matrix-product-state formulations (Kliesch–Gross–Eisert; De las Cuevas et al.); tensor isomorphism over Q as a target for Hilbert's tenth problem (the transporter is a torsor under a linear group).
+- Direct simulation of counter or stack machines, in either gadget and in any encoding (ClocksAndReadLimits T1, T4): integer stacks with pop by division, isogeny moves, non-invertible pushes, joint guards between tapes, operation logs, time stamps, exact windows with guessed shift-in.
+- Hardness with explicit coordinates on an abelian vertex space (RealisationAndDoublings Thm 3′).
+- A fixed number of quadrics universal for smooth complete intersections (Reid for two quadrics; Krull in general).
+- Universality of rank-one loci as a new statement (Mumford 1970); membership in groups of isotropies and orbit problems (Mikhailova renamed); min-rank over Q (Buss–Frandsen–Shallit, Shitov); matrix-product-state formulations (Kliesch–Gross–Eisert; De las Cuevas et al.); tensor isomorphism over Q as a target for Hilbert's tenth problem.
 - A stand-alone "undecidable over C" theorem: it is part (2) of the line-chain theorem restated.
-- Integral planes over Z (same as over Q); a fixed order over a finite field (Chevalley–Warning makes large instances trivially positive).
+- Integral planes over Z (same as over Q); a fixed order over a finite field (Chevalley–Warning).
 - Lines over Q(t), C(t₁,t₂), F_q(t) by the methods tried: see [FieldsAndBounds](FieldsAndBounds.md).
 
 ## Open
 
-1. An S-machine inside the fixed bilinear map: time-faithful order-3 tensors and the NP / NEXP classification for zero-graph connectivity.
-2. Linear per-input faithfulness, chain length ≍ T_M(u) + |u|.
-3. A genuine smoothness condition at order 3: the zero locus smooth of expected dimension, or a smooth complete intersection of quadrics with prescribed lines. Conciseness is the only nondegeneracy kept here.
-4. Lines over Q(t), where Hilbert's tenth problem is known undecidable.
-5. A single cubic form with c.e.-complete chain connectivity.
-6. Hardness with explicit-coordinate marks; a PSPACE version; hardness of the bounded problem modulo p.
+1. A linear clock: chain or rook distance ≍ (T(u)+|u|)·polylog on one fixed tensor. It would make the hierarchy of T6 tight (all a < b). The route suggested in ClocksAndReadLimits is a quasi-linear positivity check by a symmetric group machine with closed guards. A lower bound for bulk verification is also open.
+2. A smooth machine for curves of every degree: a degree-2 analogue of the bounded-degree theorem of 2612.00619, or a GKZ-nondegenerate bilinear map with no rational curves off a prescribed locus.
+3. A fixed concise bilinear map with polynomial-size integer marks **and** the any-degree clause. Rational vertex spaces fail by conics, abelian ones by Thm 3′; the two requirements look incompatible, and that is not proved.
+4. Whether the marks of the machine map of Thm M-A always connect modulo p; the bounded problems modulo p.
+5. The least number of quadrics p(W) needed in Thm Q.1; whether three quadrics are already universal for some infinite family; finite fields.
+6. Lines over Q(t), where Hilbert's tenth problem is known undecidable.
+7. A single cubic form with c.e.-complete chain connectivity.
+8. A PSPACE version of the bounded problems.
 
 ## Weakest steps
 
-1. The per-input lower bound in Theorem B of [TimeFaithfulMachines](TimeFaithfulMachines.md) depends on reading the three-phase structure in the proof of Lemma 3.1 of Sapir–Birget–Rips, not only on its statement.
-2. The ambient dimension N = 45 quoted in [TimeFaithfulMachines](TimeFaithfulMachines.md) is that chapter's own count and has not been rechecked.
-3. Theorem B′ there depends on a 2023 preprint.
-4. Denef's 1978 paper was not obtained; its theorem is used as restated by Moret-Bailly.
-5. Everything on smooth hypersurfaces rests on the bounded-degree theorem of 2612.00619.
-6. The nilpotent-group corollary and the bilinear machine theorem were checked against the literature with one or two queries only.
+1. The per-input lower bounds (cubic and quasi-linear) depend on reading the three-phase structure in the proof of Lemma 3.1 of Sapir–Birget–Rips, not only on its statement.
+2. T5 of ClocksAndReadLimits depends on a 2023 preprint, read at the level of weak acceptors only; its acceptor and checker wrappers were not rechecked for per-input bounds.
+3. The stratified dimension counts in Thms Q.1 and Q.2 of SmoothOrderThree were checked once, by hand, stratum by stratum.
+4. The ambient dimension N = 45 quoted in TimeFaithfulMachines is that chapter's own count and has not been rechecked.
+5. Denef's 1978 paper and Robinson's argument were not obtained.
+6. Everything on smooth hypersurfaces rests on the bounded-degree theorem of 2612.00619.
+7. Dixon's 1985 paper and Mumford's 1970 paper are cited from secondary sources.
 
 ## Credits
 
-Nies–Sorbi (finitely presented group with uniformly effectively inseparable word problem); Mikhailova (fibre products in F × F); Sapir–Birget–Rips and Birget–Ol'shanskii–Rips–Sapir (S-machines, Dehn functions); Chornomaz–Wagner (quasilinear S-machines, arXiv:2304.07603); Ol'shanskii–Sapir (distortion and Dehn functions); Faltings (Mordell–Lang); Denef, Moret-Bailly, Poonen (Hilbert's tenth problem over function fields; projective versus affine); Salehi Golsefidy–Varjú (expansion in perfect groups); Shitov (tensor rank and polynomial systems); Bogopolski–Martino–Ventura (orbit undecidability); Mumford (varieties cut out by quadrics); hexagon:2612.00619 for the theorems extended here.
+Nies–Sorbi (finitely presented group with uniformly effectively inseparable word problem); Mikhailova (fibre products in F × F); Dixon and Bogopolski–Martino–Ventura (orbit undecidability); Sapir–Birget–Rips and Birget–Ol'shanskii–Rips–Sapir (S-machines, Dehn functions); Chornomaz–Wagner (quasilinear S-machines); Ol'shanskii–Sapir (distortion and Dehn functions); Myasnikov–Nikolaev–Ushakov and Ivanov (bounded membership and bounded word problems); Baer, Warfield, Wilson (class-2 groups and bilinear maps); Faltings (Mordell–Lang); Ogihara–Watanabe (sparse sets); Žák, Seiferas–Fischer–Meyer, Book–Greibach (nondeterministic time); Denef, Moret-Bailly, Poonen, R. Robinson (Hilbert's tenth problem; projective versus affine); Salehi Golsefidy–Varjú (expansion); Shitov (tensor rank and polynomial systems); Mumford, Reid, Debarre–Manivel, Ilten–Kelly (quadrics, linear subspaces of complete intersections); Gelfand–Kapranov–Zelevinsky (nondegenerate multilinear forms); hexagon:2612.00619 and hexagon:2612.00539 for the theorems extended here.

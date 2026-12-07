@@ -1,5 +1,7 @@
 # Rank-one loci, tensor rank, and other standard tensor problems
 
+> **Note added after a literature check.** Theorem C is a corollary of Shitov (arXiv:1611.01559), Thm 2, where the tensor and the rank bound do not depend on the extension ring, together with a classical polynomial that has roots everywhere locally and none in Q. Theorem A is a tensor re-encoding of the orbit undecidability of Dixon (Canad. J. Math. 37, 1985) and Bogopolski–Martino–Ventura (Trans. AMS 362, 2010); see the note at the top of [LowOrderTensors](LowOrderTensors.md).
+
 ## Summary
 
 1. Main survivor (Thm A, PROVED): a fixed integral 3-tensor, i.e. a fixed bilinear map T: Q^n × Q^m → Q^p. Rank-one connectivity in the fixed matrix space L = ker T̂ ⊂ Q^{n×m} (moves by pencils of rank-≤1 matrices) is c.e.-complete. Equivalently, line-chain connectivity on a fixed linear section of a Segre variety. The answer is the same over every field of characteristic 0, including C, and the marks connect over every F_p.
