@@ -6492,3 +6492,9 @@ Deciding one Diophantine system is a discrete Weihrauch degree, exactly one-quer
 ### InfinitelyManySolutionsAndTwoUnknowns
 "Infinitely many integer solutions" is equivalent over N and over Z, so finite-fold representations over N alone would make it Pi_2-complete over Z; for exponential Diophantine equations this holds unconditionally. A subset of Z defined with one auxiliary unknown is finite plus residue classes plus a sparse set, so N is not Diophantine over Z with one auxiliary unknown, and the obvious single-fold routes are blocked by symmetry. Two-unknown equations: decidable for degree at most 3 and on the classical effective classes, and in general under effective Siegel (hence under explicit abc). Written proof, not independently audited. [Package](InfinitelyManySolutionsAndTwoUnknowns/)
 <!-- inf-two-20261207:end -->
+
+
+<!-- breadth-pairs-20261207:start -->
+### RootAndHilbertTenthDegreePairsOfFields
+For algebraic fields H10 is c.e. in and above the root set, and every such pair of degrees occurs: in particular every c.e. degree is the H10-degree of a computable algebraic PRC field with decidable root set, and the halting set gives a computable algebraic field with decidable roots and 1-complete H10 (already in 3 unknowns, degree 2), unconditionally, with the information carried by surviving orderings. The interval law holds exactly for fields finitely generated over their algebraic part and fails already in transcendence degree 1, where every enumeration degree occurs. A field with decidable H10 always has a decidable proper finite extension. Written proof, not independently audited. [Package](RootAndHilbertTenthDegreePairsOfFields/)
+<!-- breadth-pairs-20261207:end -->
