@@ -6353,3 +6353,10 @@ Exact characterisation of the sequences of Turing degrees that fixed-shape fragm
 
 Every conditional result of a group of packages on Diophantine undecidability, stated as an explicit implication and proved in full. Covered: finite-fold and single-fold representations (Inf Pi2-complete, exact-count classification, and the gap between single-fold over N and over Z), finite-fold models of N in rings and their absence from large fields with existential theory below 0', consequences of Z being Diophantine in Q (including the refutation of Mazur's real-topology conjecture for smooth quasi-projective varieties), and plane-curve infinitude under finite Sha. Internally audited, not human-reviewed. [Package](ConditionalReductionsInDiophantineUndecidability/)
 <!-- condred-20261207:end -->
+
+
+<!-- qfrontier-20261207:start -->
+### RationalNumbersWithoutDiophantineIntegers
+
+What survives over Q without assuming Z is Diophantine in Q. Unconditional results: generic decidability of H10(Q) at shapes n+1 > (d-1)2^d (Birch), co-H10(Z)-hardness of inclusion of Diophantine subsets via Koenigsmann against zero-set inclusion equivalent to co-H10(Q), Sigma1 infinitude on plane curves, and undecidability for Z[1/S] with S finite. Also the precise extent to which the Bhargava-Burungale theorem refutes Mazur's conjecture (all varieties, smooth quasi-projective, semialgebraic; not smooth projective), with a full invariant table. Internally audited, not human-reviewed. [Package](RationalNumbersWithoutDiophantineIntegers/)
+<!-- qfrontier-20261207:end -->
