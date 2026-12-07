@@ -5795,3 +5795,9 @@ K3 surfaces in mixed characteristic: Theorem D of the Resolution Lean project (a
 ### LogCanonicalThresholdLimitsCharP
 Log canonical thresholds in characteristic p: log principalization (Resolution project Thm B(iii), as printed) gives the hypothesis of Hexagon 2612.00684; under it the closure of the set of thresholds T_{n,p} equals the set of thresholds of ideals in K[[x]], all rational, and germ and completion have equal threshold. Whether T_{n,p} is closed remains open. Written proof, not independently audited. [Package](LogCanonicalThresholdLimitsCharP/)
 <!-- lct-limits-char-p-20261207:end -->
+
+
+<!-- hk-fourfold-motivic-20261207:start -->
+### HyperKahlerFourfoldMotivicConsequences
+Hyper-Kähler fourfolds: conditional on Hexagon 2612.00691 (b₂ ≥ 5 and deformation classification), André's theorem applies to every projective HK fourfold (Mumford–Tate and Tate for divisors, Shafarevich-type finiteness), and the André motive is abelian with Mumford–Tate in all codimensions, so Hodge ⇔ Tate. Written proof, not independently audited. [Package](HyperKahlerFourfoldMotivicConsequences/)
+<!-- hk-fourfold-motivic-20261207:end -->
