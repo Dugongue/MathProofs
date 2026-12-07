@@ -5861,3 +5861,9 @@ Implication map among seven field properties often expected to separate decidabl
 ### PellEquationsOverEntireFunctions
 Classifies all entire solutions of a^2 − d(z) b^2 = 1 for square-free d of degree m: a group {±1} × O(C) × Z^{m−1}, the integers being winding numbers, with signs at the roots of d giving G/G^2 ≅ {±1}^m. Consequences: twisted-torus components of any system are decidable over O(C), so in fibre dimension ≤ 1 Hilbert's tenth problem over entire functions reduces to polynomial points on hyperbolic curves; evaluation and divisibility provably cannot turn the winding numbers into integers. Written proof, not independently audited. [Package](PellEquationsOverEntireFunctions/)
 <!-- pell-entire-functions-20261207:end -->
+
+
+<!-- tame-fields-h10-transfer:start -->
+### TameFieldsHilbertTenthTransfer
+One transfer theorem for the decidable side of Hilbert's tenth problem over fields. For a pseudo-S-closed field K of characteristic 0 (local-global principle relative to orderings and rank-one p-adic valuations at finitely many primes; includes PAC, PRC, PpC, real closed, p-adically closed, totally S-adic fields), H10(K) is truth-table equivalent to its local data: the algebraic part together with the places of the algebraic part lying under the local closures. The local coordinate is independent: for every set C of primes there is a PRC (hence large) field with computable root data and H10 of the Turing degree of C. Henselian towers, intermediate fields and function fields over a large bottom field have the H10 of the bottom. H10(Q((t))) is Turing equivalent to H10(Q) but not equal to it. With inseparable constants, root data does not determine H10 of a PAC field. Written proof, not independently audited. [Package](TameFieldsHilbertTenthTransfer/)
+<!-- tame-fields-h10-transfer:end -->
