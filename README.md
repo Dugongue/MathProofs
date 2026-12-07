@@ -6432,3 +6432,9 @@ Natural encodings of Hilbert's tenth problem (fixed-shape equations with binary 
 ### WitnessEffectivityLadderForAnalyticHilbertTenth
 For entire functions on C^2 with z_j and e^{2 pi i z_j}, restricting the witnesses of a fixed family of polynomial systems to a Turing ideal makes solvability equivalent to "a computable tree has a path in the ideal". The same family is Sigma^0_3-complete for computable witnesses, Sigma^0_{n+3}-complete for witnesses computable from 0^(n), Sigma^0_1(0^(omega))-complete for arithmetical ones, Pi^1_1-complete for hyperarithmetical ones and Sigma^1_1-complete in general. Written proof, not independently audited. [Package](WitnessEffectivityLadderForAnalyticHilbertTenth/)
 <!-- top-ladder-20261207:end -->
+
+
+<!-- exact-rank-20261207:start -->
+### ProductSystemsExactRankReduction
+Linear systems over Z with two product constraints are decidable, now using only the decidability of one quadratic equation: a shift-and-bound lemma shows that any system whose products are individually affine in the unknowns drops one product. Three-product systems are decided except for one residual class (pairs of quadrics with a coupled free direction), and at fixed shape every generic three-product system is decidable, closing the band k in {5, 6}; in general the band reduces to the previous level. Written proof, not independently audited. [Package](ProductSystemsExactRankReduction/)
+<!-- exact-rank-20261207:end -->
