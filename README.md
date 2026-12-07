@@ -5807,3 +5807,9 @@ Hyper-Kähler fourfolds: conditional on Hexagon 2612.00691 (b₂ ≥ 5 and defor
 ### MinimalApolarSchemeRegularity
 Apolar schemes: unconditional bound reg(W) ≤ len(W) − n for any apolar scheme of a concise form, and exact reg = k−1 on the moduli family of Hexagon 2612.00669; with its Thm 1.1, every minimal apolar scheme of F_{k,m} has k−1 ≤ reg ≤ 2k−1. Written proof, not independently audited. [Package](MinimalApolarSchemeRegularity/)
 <!-- apolar-scheme-regularity-20261207:end -->
+
+
+<!-- finite-hspace-prime-spectra-20261207:start -->
+### FiniteHSpaceExtensionPrimeSpectra
+Prime spectra of finite extension problems: for Y finite simply connected with finite π_i (i < d), if the Postnikov stage P_{d−1}Y is an H-space then the extension template has strictly cyclic idempotent polymorphisms of every arity coprime to m = ∏P_Y, and the set of primes p for which it pp-constructs linear equations over F_p is exactly P_Y (all primes otherwise). Conditional on Hexagon 2612.00676 / 2612.00692: EXT(Y,d), and the bits of the strict-extension count, are definable in rank logic with characteristics Ω iff W is an H-space and P_Y ⊆ Ω. Written proof, not independently audited. [Package](FiniteHSpaceExtensionPrimeSpectra/)
+<!-- finite-hspace-prime-spectra-20261207:end -->
