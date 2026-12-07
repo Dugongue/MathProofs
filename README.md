@@ -6274,3 +6274,9 @@ Part I of a two-part synthesis on ranking undecidable Diophantine-type problems.
 ### SolutionCountLevelsUnderSingleFoldRepresentations
 Exact arithmetical and Ershov levels of every solution-count problem {P : #P in M} (M computable): m-c.e.-complete when M changes finitely often and agrees at infinity, otherwise Sigma_2- or Pi_2-complete. Unconditional over polynomial rings D[T] (via Miller–Shlapentokh), and over N / Z conditional on the single-fold theorem (claimed in a 2026 preprint). Also: total height bounds for finitely-solvable equations are high over 0', "P is finite-fold" is Pi_3-complete, and "P is single-fold" is Pi_1-complete. Written proof, not independently audited. [Package](SolutionCountLevelsUnderSingleFoldRepresentations/)
 <!-- solution-count-levels-20261207:end -->
+
+
+<!-- fine-grained-undecidability-part2-20261207:start -->
+### FineGrainedUndecidabilityIIGenuinePartitions
+Part II of a two-part synthesis on ranking undecidable Diophantine-type problems: the partitions that survive the Collapse Theorem of Part I. It organises them along five axes (the arithmetical ladder up to Σ₄ and Σ¹₁, degrees below the halting set over computable fields, the source of undecidability measured by Diophantine interpretability, uniform versus fixed-shape undecidability, and threshold laws), with a dependency graph, a 22-row problem × invariant table, positioning against the surveys, and a ranked list of open problems. Two small cells are proved here (Σ₁-hardness and Π₂ bounds for infinitude over function fields; non-uniformity of H10 over algebraic extensions of finite fields). Written proof, not independently audited. [Package](FineGrainedUndecidabilityIIGenuinePartitions/)
+<!-- fine-grained-undecidability-part2-20261207:end -->
