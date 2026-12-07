@@ -5723,3 +5723,9 @@ Real H10 on singular curves, analytic side: decidable for local real-analytic an
 ### ContinuousSectionsOverCurves
 Continuous sections of complex algebraic families over curves: decidable over smooth affine curves and open semialgebraic U ⊆ C (rigorous); coupling criterion over any curve (∏[x_i,y_i]∏λ_b = 1 with λ_b in local sets); homological obstruction over compact curves, necessary always and sufficient when fibre π₁ is abelian, so P¹/compact bases decidable for such families; explicit family with sections on every chart but none over P¹. Non-abelian fibre groups over compact bases remain open. Written proof, not independently audited. [Package](ContinuousSectionsOverCurves/)
 <!-- continuous-sections-over-curves-20261207:end -->
+
+
+<!-- real-analytic-vs-smooth-20261207:start -->
+### RealAnalyticVersusSmoothOneComplexVariable
+The solvability chain Sol(C[z]) ⊊ Sol(O(C)) ⊊ Sol(C^ω) ⊊ Sol(C^∞) ⊊ Sol(C(C,C)) is strict: a disjoint-bump system is smoothly solvable but unsolvable in every integral domain of the interval (also Gevrey vs quasianalytic). In domain rings, H10 reduces effectively to systems with irreducible generic fibre. Decidability over O(C), C^ω, C^∞ remains open. Elementary; no novelty claimed. Written proof, not independently audited. [Package](RealAnalyticVersusSmoothOneComplexVariable/)
+<!-- real-analytic-vs-smooth-20261207:end -->
