@@ -8,7 +8,9 @@ An *encoding* of an instance space I is a c.e. prefix-free set P ⊆ {0,1}* toge
 
 For a ring R and A = the solvable systems, Ω_R := Ω(A) is "the probability that a random system is solvable" (normalised by μ(P)).
 
-**Theorem 1.** If A is c.e. then Ω(A) is left-c.e. and Ω(A) ≡_wtt A.
+**Theorem 1.** If A is c.e. then Ω(A) is left-c.e., A ≤_wtt Ω(A) (bits of Ω(A)), and Ω(A) ≤_T A; more precisely A computes 2^{−k}-approximations of Ω(A) querying only instances whose codes lie in a finite set computable from k. Hence Ω(A) ≡_T A.
+
+*Corrected:* the earlier statement claimed Ω(A) ≡_wtt A. The second half of the proof below gives approximations to within 2^{−k} with computably bounded use, not the binary digits of Ω(A): to fix the n-th digit one needs an approximation that does not straddle a multiple of 2^{−n}, and no computable bound on the required precision follows. Whether the digits of Ω(A) are always wtt-reducible to A is left open here (we expect a counterexample by a carry-propagation diagonalisation, but did not complete it). Every downstream use needs only ≡_T.
 
 *Proof.* Left-c.e.: Ω_s = μ(code(A_s)) increases to Ω(A).
 A ≤_wtt Ω: if A is decidable there is nothing to prove; otherwise Ω is not a dyadic rational (else A would be decidable by the argument below with exact knowledge), and to decide x with |code(x)| = ℓ: read the first ℓ + 1 bits of Ω, giving q ≤ Ω < q + 2^{−ℓ−1}; find s with Ω_s > q; then x ∈ A iff x ∈ A_s, because a later entry would give Ω ≥ Ω_s + 2^{−ℓ} > q + 2^{−ℓ}. The use is ℓ + 1.
@@ -36,9 +38,13 @@ Define s_0 = s* and s_{j+1} = the least t ≥ s_j with β_t ≥ f(α_{s_j}) (thi
 
 so α − α_{s_{j+1}} ≤ ½ (α − α_{s_j}) and α − α_{s_j} ≤ 2^{−j}. The sequence (α_{s_j}) is computable (s* is a fixed number), so α is computable — contradicting randomness. ∎
 
+*Relation to the literature.* Theorem 2 is a direct corollary of Bienvenu–Downey (Kolmogorov complexity and Solovay functions, STACS 2009, Lemma 2.1 and Theorem 2.5: for computable f with Σ 2^{−f(n)} < ∞, the sum is Martin-Löf random iff liminf (f(n) − K(n)) < ∞). Enumerate X without repetition as x_0, x_1, … and put f(n) = |x_n|, g(n) = f(n) − block(x_n). Then Σ 2^{−g(n)} = β < ∞, so K(n) ≤ g(n) + O(1) by Lemma 2.1, and f(n) − K(n) ≥ block(x_n) − O(1) → ∞ because each block is finite. So f is not a Solovay function and μ(X) is not random. The direct proof above is the same Kučera–Slaman argument specialised.
+
+*Which hypothesis separates Theorem 2 from Chaitin's Ω.* Exactly the computability of μ(P). Chaitin's Ω = μ(dom U) is the measure of a c.e. prefix-free set; Theorem 2 with X = dom U shows that dom U is contained in NO c.e. prefix-free set of computable measure. Decidability of the code does not help: replacing each p ∈ dom U enumerated at stage s by its extensions of length max(|p|, s) gives a DECIDABLE prefix-free set of measure Ω. With that set as the code of an instance space, even the trivial problem A = I has random probability Ω. So "never random" is a statement about computable-measure (in particular complete, μ = 1) codes only, and is false for decidable prefix codes in general.
+
 The same proof relativises to any oracle Z: if P is Z-c.e. with Z-computable measure and X ⊆ P is Z-c.e., μ(X) is not Z-random (Kučera–Slaman relativises).
 
-**Corollary 3.** Let R be a computable ring (so H10(R) is c.e.), and fix any encoding of polynomial systems over R as above. Then Ω_R is left-c.e., Ω_R ≡_wtt H10(R), and Ω_R is not random. This covers Z, every O_K, Q, F_q(t), C[z] with algebraic coefficients (solvability is c.e. by bounding degrees and using decidability of the complex field), and the computable fields whose H10 has an arbitrary c.e. degree (package HilbertTenthDegreesOfComputableFields). The probability that a system has a finite set of values in its first coordinate (a Σ₂ = Σ₁^{∅′} property) is not ∅′-random.
+**Corollary 3.** Let R be a computable ring (so H10(R) is c.e.), and fix any encoding of polynomial systems over R as above (a c.e. prefix code of COMPUTABLE measure; every complete self-delimiting coding of coefficient lists qualifies). Then Ω_R is left-c.e., Ω_R ≡_T H10(R) with H10(R) ≤_wtt Ω_R (*Corrected:* was "≡_wtt", see Theorem 1), and Ω_R is not random. This covers Z, every O_K, Q, F_q(t), C[z] with algebraic coefficients (solvability is c.e. by bounding degrees and using decidability of the complex field), and the computable fields whose H10 has an arbitrary c.e. degree (package HilbertTenthDegreesOfComputableFields). The probability that a system has a finite set of values in its first coordinate (a Σ₂ = Σ₁^{∅′} property) is not ∅′-random.
 
 *Remark 4.* Chaitin's Ω = μ(dom U) is random because there the code is P = dom U itself, a c.e. prefix-free set whose measure is Ω, not computable. Theorem 2 says this adaptation is unavoidable: no fixed computable-measure distribution on instances makes a c.e. yes-set have random probability. Thus "Ω of a ring" is a Barzdin-type object (it wtt-encodes H10(R), so it is noncomputable exactly when H10(R) is undecidable) and never a Chaitin-type object. In particular rings with H10 of incomplete c.e. degree are not even candidates (random left-c.e. reals are Turing complete), but Theorem 2 rules out the complete ones as well.
 
@@ -56,6 +62,8 @@ For P ⊆ I with a numbering of I, the *profile* of P is the set of functions n 
 (T1) Every B ≤_m P is c.e. and of degree ≤ deg P, hence of array computable degree (array computability is closed downward among c.e. degrees); apply Kummer's gap theorem.
 (T2) Barzdin: for c.e. B, B↾n is computed from n and |B ∩ [0,n)|. Kummer: there is a c.e. B with C(B↾n) ≥ 2 log n − O(1) infinitely often; B ≤_m P when P is m-complete.
 (T3) For random Ω, K(Ω↾n) ≥ n − O(1), and K(x) ≤ C(x) + 2 log |x| + O(1), so C(Ω↾n) ≥ n − 2 log n − O(1). The set {k : the k-th bit of Ω is 1} is Δ₂, hence ≤_m every Σ₂-hard and every Π₂-hard set. ∎
+
+*Scope (added in audit).* The tiers do not classify all c.e. problems: a c.e. P of array noncomputable Turing degree that is not m-complete is not placed by Theorem 5 (Kummer's complex set lies in its Turing degree, not necessarily in its m-degree). The source for (T1) and the second half of (T2) is Kummer's gap theorem as stated in Downey–Hirschfeldt, Algorithmic Randomness and Complexity, §16.1 (quoted second-hand).
 
 No c.e. problem lies above T2, and every m-complete Σ₁ problem sits exactly at T2; so all Σ₁-complete problems of the Hilbert's tenth stock have the same information tier (a collapse), and the next tier is reached only by changing the question to a Σ₂/Π₂ one.
 
