@@ -5765,3 +5765,9 @@ Invariant subspaces for positive operators on Hilbert lattices: a positive opera
 ### StellarCertificatesForPLProblems
 Stellar certificates for PL problems: via Hexagon 2612.00685 (or Adiprasito–Pak), K PL-embeds in ℝᵈ iff an iterated stellar subdivision of K is a subcomplex of one of the d-simplex; for d ≥ 5 the shortest such certificate is not computably bounded (Matoušek–Tancer–Wagner), and the number of stellar moves recognising PL m-spheres (m ≥ 5) is not computably bounded (Novikov). Written proof, not independently audited. [Package](StellarCertificatesForPLProblems/)
 <!-- stellar-certificates-pl-20261207:end -->
+
+
+<!-- ck-plane-curve-singularities-20261207:start -->
+### DifferentiableFunctionsOnPlaneCurveSingularities
+Divided-difference criterion for C^k restrictions at every point of every plane real algebraic curve (Newton interpolation on the k+1 branches nearest in contact order + Whitney extension); H10 for C^k germs and for C^k(X), 1 ≤ k < ∞, decidable on every plane curve over the real algebraic numbers, with semialgebraic witnesses. Example: (0, 0, x³) on y(y−x²)(y+x²) = 0 is C¹ but not C², invisible to jet and pairwise tests. Space curves and germs at 0 ∈ R² remain open. Written proof, not independently audited. [Package](DifferentiableFunctionsOnPlaneCurveSingularities/)
+<!-- ck-plane-curve-singularities-20261207:end -->
