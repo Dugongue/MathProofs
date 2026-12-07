@@ -33,6 +33,8 @@ Fix R = { j² : j ≥ 0 } (decidable, density 0, ρ_N(R) ≤ N^{−1/2} + 1/N), 
 
 *Proof.* Q := r(X) ∪ s(K) is c.e., and n ↦ s(n) = n² is a computable injection with n ∈ K ⟺ s(n) ∈ Q (because s(n) ∈ R and r(X) ∩ R = ∅). So K ≤_1 Q and Q is 1-complete. The set A = ν⁻¹(P) is 1-complete as well. By Myhill's isomorphism theorem there is a computable permutation π of N with π(Q) = A. Put ε = ν ∘ π. ∎
 
+*Encoding caveat (added in audit).* The encoding ε = ν ∘ π is built from a Myhill isomorphism π. It is computable and bijective but has no relation to the size, shape or coefficients of the instances. Theorem 2 and Corollary 4 are therefore statements about SOME computable bijective encoding, never about the natural encodings (dense or sparse coefficient lists ordered by bit length or height). For the natural encodings of H10(Z) the generic status is not determined here (open question 2 of the README); Rybalov's results concern specific natural-type encodings and are not implied by, nor in conflict with, Theorem 2.
+
 By Lemma 1 the encoded problem has exactly the asymptotic profile of X: the same densities, generic and coarse computability, α, absolute undecidability.
 
 **Lemma 3.** (a) There is a simple set S of density 0; every c.e. set disjoint from S is finite. (b) There is a c.e. set X that is not coarsely computable.
@@ -62,6 +64,8 @@ g(Z^{1+m}) ∩ Z_{>0} = S.
 *Proof.* S ∪ Z_{≤0} is a c.e. subset of Z, hence Diophantine over Z: there is P(q, y) ∈ Z[q, y] with S ∪ Z_{≤0} = { q ∈ Z : ∃ y ∈ Z^m, P(q,y) = 0 } (DPRM over N, transferred to Z by writing natural numbers as sums of four squares and splitting the sign). Put g = q − (q² + 1)·P(q,y)².
 If P(q,y) = 0 then g = q, which is positive exactly when q ∈ S. If P(q,y) ≠ 0 then P² ≥ 1 and g ≤ q − q² − 1 < 0 for every integer q. So the positive values of g are exactly S. ∎
 
+Theorem 5 is classical (H. Putnam, 1960: every Diophantine set of positive integers is the set of positive values of a polynomial). *Encoding (added in audit):* along the line the instance numbering a ↦ g − a is natural, but the polynomial g is constructed from S through DPRM; for the artificial sets S used below (spread sets r(S_0) ∪ s(K)) it is far from any polynomial anyone would write down.
+
 The family F_a = g − a (a = 1, 2, 3, …) is a line in the coefficient space of polynomials of the shape of g (only the constant term moves), and F_a is solvable over Z iff a ∈ S. Ordered by a, the solvability problem along this line is the set S itself. Taking S = r(S_0) ∪ s(K) as in Corollary 4(b) (shifted to positive integers) gives one explicit-in-principle polynomial g whose value problem is creative and absolutely generically undecidable along its constant-term line, while taking S = Z_{>0} \ s(Z_{≥0}) ∪ s(K) gives a line along which H10 is creative but generically decidable. Rybalov (2025) found families of both kinds; Theorem 5 shows that every c.e. profile occurs.
 
 **Corollary 6.** (a) Product systems: Sun's universal system, as transcribed in ProductThresholdSignSavings, receives its input in a right-hand side of a linear equation. Fixing the index of a c.e. set S and letting the input a vary gives a line of H_99 instances (conditional on Sun's system) whose yes-set is S. Hence all profiles of Corollary 4 occur along right-hand-side lines of H_n, n ≥ 99.
@@ -74,7 +78,9 @@ The family F_a = g − a (a = 1, 2, 3, …) is a line in the coefficient space o
 
 *Proof.* Every infinite c.e. set contains an infinite decidable subset (enumerate it and keep each new element larger than all kept ones). If F ∩ P is infinite, apply this to F ∩ P. Otherwise take an infinite decidable F″ ⊆ F; F″ ∩ P is finite, and F′ = F″ minus that finite set works. ∎
 
-So "a family on which P is undecidable on every infinite computable subfamily" (an immunity-type hard core) never exists for c.e. problems; this is the reason generic tiers have to be defined with densities rather than subfamilies. For creative P (all of ours) the complement also contains infinite decidable sets, so both answers occur on decidable infinite subfamilies.
+*Corrected:* the summary "hard cores do not exist" is too broad. Proposition 7 excludes only c.e. families. Non-c.e. cores do exist: if P is c.e. and undecidable, choose c_0 < c_1 < … in the complement of P with c_n outside W_0 ∪ … ∪ W_n for those i ≤ n with W_i disjoint from P (possible because a finite union of c.e. subsets of the non-c.e. complement leaves infinitely many elements). Then C = {c_n} is an infinite set of no-instances, and every correct partial algorithm (U ⊆ P, V disjoint from P, both c.e.) halts on only finitely many elements of C. So the precise statement is: no infinite c.e. family is a hard core.
+
+So "a c.e. family on which P is undecidable on every infinite computable subfamily" (an immunity-type hard core) never exists for c.e. problems; this is the reason generic tiers have to be defined with densities rather than subfamilies. For creative P (all of ours) the complement also contains infinite decidable sets, so both answers occur on decidable infinite subfamilies.
 
 **Proposition 8.** For every infinite decidable T ⊆ Z_{>0} there is a polynomial g whose value problem restricted to a ∈ T is creative.
 
