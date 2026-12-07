@@ -5976,3 +5976,10 @@ Continuous sections of relative-dimension-one algebraic families over a curve re
 ### ProductPellOrderFourDescentObstruction
 The mod-16 integral Hasse failures of the product x Pell instance pq = r, r^2 - 2t^2 = 1, 4 | t, p = a mod m (a = +-7 mod 16), invisible to quaternion algebras, are explained by an order-4 cyclic class built from Q(zeta_16)^+ on the two mu_2-descent torsors carrying all integral points. The earlier quaternion class (r+1, p) is shown to be transcendental, so both obstructions are transcendental integral Brauer-Manin obstructions; whether the obstruction exists on the original surface without descent is left open. Written proof, not independently audited. [Package](ProductPellOrderFourDescentObstruction/)
 <!-- pell-order-four-20261207:end -->
+
+
+<!-- smooth-singular-curves-20261207:start -->
+### SmoothFunctionsOnSingularCurves
+
+On every real algebraic curve in R^N, with arbitrary singularities including tangent branches, a function is a C^∞ restriction iff it is a C^k restriction for every k; the C^∞ criterion is a pure jet condition, via a fully proved flat-extension lemma. Consequently a polynomial system is C^∞-solvable iff it is C^k-solvable for one computable k ≥ k₀, and C^∞, C^ω and Nash germ problems coincide at every point, while the global C^∞ and C^ω problems already differ on the line. Written proof, not independently audited. [Package](SmoothFunctionsOnSingularCurves/)
+<!-- smooth-singular-curves-20261207:end -->
