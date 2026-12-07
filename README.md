@@ -5879,3 +5879,9 @@ Positive transitive operators on Lᵖ: adapting the construction of Hexagon 2612
 ### AtomObstructionsForPositiveTransitiveOperators
 Constraints at an atom for positive transitive operators on Banach lattices: strengthened atom lemma (no quasinilpotence needed), invariant closed ideals for operators locally quasinilpotent at a positive vector, r_ess = r for positive transitive operators, and an explicit block-form inequality at the atom; rank-one couplings of ρI + Q to an atom are never transitive. The ℓ² (Abramovich–Aliprantis–Burkinshaw) and L²[0,1] ⊕ C cases remain open. Written proof, not independently audited. [Package](AtomObstructionsForPositiveTransitiveOperators/)
 <!-- atom-obstructions-transitive-20261207:end -->
+
+
+<!-- homogeneous-germs-plane-20261207:start -->
+### HomogeneousGermProblemsInThePlane
+For polynomial systems invariant under a positively weighted scaling, C^k germ solvability at 0 ∈ Rⁿ is equivalent to solvability on the weighted unit sphere (given a weight condition for k ≥ 1). In the plane the sphere is a nonsingular curve, so these germ problems are decidable. The known undecidable construction for n ≥ 3 lies in this class, which gives a decidable/undecidable dichotomy at n = 2 versus n ≥ 3 inside it. General plane germ problems remain open. Written proof, not independently audited. [Package](HomogeneousGermProblemsInThePlane/)
+<!-- homogeneous-germs-plane-20261207:end -->
