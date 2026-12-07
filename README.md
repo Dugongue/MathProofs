@@ -5837,3 +5837,9 @@ Three corollaries of recent Hexagon number theory works: exact minimal eventual 
 ### SectionsOverTheSphereWithTwoDegenerations
 Continuous sections of complex algebraic families of curves over P¹ with at most two degenerate fibres: decidable. Over C* such families are isotrivial (Teichmüller lift + Liouville gives finite-order monodromy), and twisted coset conjugacy with periodic monodromy is decided via quasiconvexity in the hyperbolic quotient. Three or more degenerations and genus ≥ 1 bases remain open. Written proof, not independently audited. [Package](SectionsOverTheSphereWithTwoDegenerations/)
 <!-- sections-sphere-two-degenerations-20261207:end -->
+
+
+<!-- circle-bundle-targets-20261207:start -->
+### CircleBundleTargetsOverSurfaceTimesTorus
+Circle bundles N_k over Σ × T^{2k} with Euler class [Σ] + ω: for even k the self-map degree set is exactly {0, 1} (aspherical, inflexible, chiral targets in dimensions 7, 11, …); circle-bundle sources give finite one-signed degree sets into N_k, nilmanifold sources into Dyer-type nilmanifolds at most {0, c}, so these source classes cannot assemble Z_{≤1}, which remains open. Extends Neofytidis–Sun–Tian–Wang–Wang (arXiv 2505.16285). Written proof, not independently audited. [Package](CircleBundleTargetsOverSurfaceTimesTorus/)
+<!-- circle-bundle-targets-20261207:end -->
