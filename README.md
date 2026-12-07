@@ -6093,3 +6093,9 @@ Complete classification of circle bundles over a hyperbolic surface times a toru
 ### ContinuousGermProblemsOnSurfaceSingularities
 Hilbert's tenth problem for germs of continuous functions at any point of a semialgebraic set of local dimension at most 2 (cone vertices, crossing sheets, umbrellas) is decidable, via the local conic structure and a graph-valued triviality lemma for families of maps onto the link. Together with the cone construction transported by an integer projection, this gives a local dimension dichotomy: decidable at points of local dimension at most 2, undecidable at nonsingular points of dimension at least 3. Written proof, not independently audited. [Package](ContinuousGermProblemsOnSurfaceSingularities/)
 <!-- continuous-germs-surface-singularities-20261207:end -->
+
+
+<!-- entire-points-tori-local-global-20261207:start -->
+### EntirePointsOnTwistedToriLocalGlobal
+For every algebraic torus over C(z), of any rank and split or twisted, an integral model has an entire point iff it has local points at its finitely many bad points, and local jets can be matched to any order: there is no global parity law. Hence entire points on cosets of twisted tori of every rank are decidable, and systems on subvarieties of tori reduce to S-unit points of quotient tori plus local conditions. Written proof, not independently audited. [Package](EntirePointsOnTwistedToriLocalGlobal/)
+<!-- entire-points-tori-local-global-20261207:end -->
