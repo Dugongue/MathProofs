@@ -5564,3 +5564,8 @@ The first version of [PolynomialMappingDegreeSets](PolynomialMappingDegreeSets) 
 
 [BilinearThreeLeftUnknowns](BilinearThreeLeftUnknowns): BLIN_r ≡ RGD_r for every r. BLIN_3 is exactly integral points on arithmetic log pairs over blow-ups of P²_Z. Instances with determinantal data of degree ≤ 2 are decidable, using arithmetic purity of strong approximation for Spin. Curve strata are decidable in genus 0, in genus 1 with integrality, and otherwise under Sha finiteness or Stoll's conjecture. A variable-base Lucas pair inside BLIN_3 shows its index only modulo a polynomial in the base. BLIN_3 itself remains open. Informal written proofs, not independently audited.
 <!-- bilinear-three-left-unknowns:end -->
+
+
+<!-- k0-var-not-reduced-20261206:start -->
+- [The Grothendieck ring of complex varieties is not reduced](GrothendieckRingNotReduced/README.md). A nonzero class x = [A_I] − [A] in K₀(Var_C) with x² = 0, where A is a complex abelian 6-fold whose endomorphism ring is a maximal order of a definite quaternion algebra of class number 2 and I is a non-principal ideal: Poonen's zero-divisor argument run where cancellation of projective modules fails. Inputs: Shimura 1963, strong approximation, Larsen–Lunts. Informal, for review, not independently audited; prior art searched for and not found.
+<!-- k0-var-not-reduced-20261206:end -->
