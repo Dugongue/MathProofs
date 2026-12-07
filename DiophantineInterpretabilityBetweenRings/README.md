@@ -1,6 +1,6 @@
 # DiophantineInterpretabilityBetweenRings
 
-**Status: written proof, not independently audited.** Statements marked BB assume Bhargava–Burungale (arXiv 2611.16130): Z is Diophantine in Q.
+**Status: internally audited by adversarial re-derivation on 2026-12-07; not human-reviewed.** Statements marked BB assume Bhargava–Burungale (arXiv 2611.16130): Z is Diophantine in Q.
 
 Among undecidable rings, a finer tier than Turing degree is *what the ring can model positive-existentially*. Write M ≤_D S when M has a Diophantine model (positive-existential interpretation: tuples, Diophantine equality, Diophantine graphs) in S. This package sorts the standard undecidable rings by ≤_D. It proves the invariants that are monotone under ≤_D and shows that two candidate invariants are not. It also settles the case of Q((t)).
 
@@ -27,6 +27,23 @@ Non-invariants: characteristic is not monotone (F_p ≤_D Z, and Q ≤_D F_q(t))
 
 - KNOWN: Pasten's listability and DPRM transference theorems. Anscombe–Fehm's characterisation of Diophantine henselian valuation rings (Q has no embedded residue, Prop. 6.1(6)). Fehm's subfield theorem for large fields. Pop's theorem that henselian fields are large. The Diophantine definitions and models due to Denef, Denef–Lipshitz, Koymans–Pagano, Alpöge–Bhargava–Ho–Shnidman, Demeyer, Pheidas, Videla, Kim–Roush and Koenigsmann.
 - Not found stated: Theorem 3.1 as a statement about Diophantine models of Z (it is immediate from Anscombe–Fehm plus BB), the explicit Fermat-quartic definition of m, Theorem 2.2 for tuples in domains (the single-element field case is in HilbertTenthResidueCores), Corollary 2.3 with parameters, and Theorem 4.2.
+
+## Audit (2026-12-07)
+
+Each proof was re-derived independently, and a refutation was attempted first. No statement was found false.
+
+| # | Verdict | Notes |
+|---|---|---|
+| 0.2, 1.4, 2.1, 2.2, 2.3, 4.1, 4.2 | VERIFIED | Proofs re-derived. For 2.2 the antichain-of-types argument was checked for tuples in domains. For 4.1–4.2: each tuple of S is determined by finitely many coefficients in C. Its orbit under Aut(C/k), with k countable, is determined by their type over k, so there are countably many orbits. A rigid interpretable M has each class fixed, so |M| ≤ #orbits. |
+| 1.3 | VERIFIED-MODULO [Koymans–Pagano, arXiv 2412.01768, Thm 1.2; source read] | Corrected: this row needs Z as a Diophantine *subset* of O_K. Alpöge–Bhargava–Ho–Shnidman Cor. 1.2 states only a Diophantine *model*. That is enough for the ≡_D rows but not for 1.3 as stated. |
+| 3.1 | VERIFIED-MODULO [Anscombe–Fehm, arXiv 1602.01233, Thm 3.11, Prop. 6.1(6), Cor. 6.2; Bhargava–Burungale, arXiv 2611.16130, Thm A; sources read] | The A–F uniformity covers henselian fields with residue field ≡ Q, so it includes the trivially valued case. BB's definition is parameter-free with integer coefficients, as used. BB is an unrefereed preprint. |
+| 1.2 | VERIFIED-MODULO-UNREAD (Pasten Thm 3.13) | |
+| 2.4 | VERIFIED-MODULO-UNREAD (Pop; Denef on R(t)) | |
+| 3.2 | VERIFIED-MODULO-UNREAD (Fehm's subfield theorem) | |
+| 3.3 | VERIFIED-MODULO-UNREAD (residue-cores package, Thm 5; Anscombe–Fehm) | |
+| §5 rows citing Koenigsmann (C ∅-Diophantine in C(t), C(t_1,t_2); R ≤_D R(t)) | VERIFIED-MODULO-UNREAD (Koenigsmann) | |
+
+Classification: 1.2 and 3.2 are KNOWN. Theorem 3.1 as a statement about models is FOLKLORE-LIKELY (it is immediate from A–F plus BB). Theorems 2.2 for tuples and 4.2 are NOT-FOUND-IN-LITERATURE.
 
 ## Weakest step
 

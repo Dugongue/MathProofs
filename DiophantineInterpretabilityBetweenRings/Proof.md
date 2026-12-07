@@ -1,6 +1,6 @@
 # Diophantine interpretability between rings: tiers, obstructions and a Hasse diagram
 
-Status: written proof, not independently audited. Informal mathematics. Statements that use "assuming Bhargava–Burungale" rely on: Z is a Diophantine subset of Q (Bhargava–Burungale, arXiv 2611.16130).
+Status: written proof; internally audited by adversarial re-derivation on 2026-12-07; not human-reviewed. Informal mathematics. Audit notes are marked "Corrected:" or "Audit note:". Statements that use "assuming Bhargava–Burungale" rely on: Z is a Diophantine subset of Q (Bhargava–Burungale, arXiv 2611.16130).
 
 ## 0. Conventions
 
@@ -36,6 +36,8 @@ Members of the top class on the list of this study (each with the language or pa
 | F_q[t] (constant t) | DPRM holds | Demeyer, Invent. Math. 2007 |
 | F_q(t) (constant t) | p.e. model of (N, +, ·) via Pheidas's relation x \|_p y | Pheidas (odd p), Videla (p = 2); multiplication p.e. in (N, +, \|_p) by Pheidas (see Pasten, Thm 5.33, 5.36) |
 | Q(t), K(t) for K formally real and countable (constant t) | Diophantine model of Z | Denef, Trans. AMS 242 (1978), as recorded in the literature; not re-derived here |
+
+Corrected (audit 2026-12-07): for "Z Diophantine in O_K" (a Diophantine *subset*, as used in Proposition 1.3 and Lemma 1.4) the source is Koymans–Pagano, arXiv 2412.01768, Theorem 1.2. Alpöge–Bhargava–Ho–Shnidman, arXiv 2501.18774, Corollary 1.2, states only that Z has a Diophantine *model* over O_K; that suffices for the ≡_D statements of this table but not, as stated, for Proposition 1.3. Bhargava–Burungale (arXiv 2611.16130, Theorem A and Corollary 1.2) give a parameter-free definition by a polynomial with integer coefficients, and the full DPRM property for Q; so Q is in (U) assuming their theorem, without appeal to Pasten Prop. 4.12.
 
 Consequences for the proposed tiers (U) "Diophantine-universal" and (Z) "models Z but DPRM fails":
 
