@@ -5519,3 +5519,10 @@ Four prose proofs give consequences of Czupor’s published Lean results. [Dense
 <!-- resolution-fallout-20261206:start -->
 - [Fallout of resolution of singularities in positive and mixed characteristic](ResolutionFallout/README.md). Consequences of the Lean resolution project posted by Bhatt and Kollár on 6 December 2026, each labelled as conditional on that project's statements as its PDF expositions give them: hypothesis (R4) for large F-finite fields, Denef–Schoutens for all henselian equicharacteristic DVRs, Kartas's Conjecture R, the Esnault–Levine–Wittenberg index theorem in every residue characteristic, Bittner and Larsen–Lunts in characteristic p, nilpotents in K₀(Var) over F̄_p, rationality of Igusa's zeta function over F_q((t)), computability of resolution over finite fields; unconditionally, decidability of bilinear systems over F_q[[t]]. With a statement audit and a list of what does not follow. Informal, for review, not independently audited.
 <!-- resolution-fallout-20261206:end -->
+
+
+<!-- unconditional-and-chiral-degree-sets:start -->
+### Mapping degree sets II: unconditional polynomial images, and squares in residue classes
+
+[UnconditionalAndChiralDegreeSets](UnconditionalAndChiralDegreeSets): the rigidity hypothesis of [PolynomialMappingDegreeSets](PolynomialMappingDegreeSets) is removed, using the asymmetric hyperbolic manifolds of Belolipetsky–Lubotzky and a simplicial-volume bound, so {0} ∪ ±q(Z) is a mapping degree set of closed 8-manifolds for every one-variable integer polynomial q. New asymmetric sets: {0} ∪ {d² : d ≡ a (mod m)} is a degree set of closed 7-manifolds. A symmetrised polynomial image can never be {0} ∪ ±primes, and odd-rank torus designs give only symmetric sets. Informal written proofs, not independently audited; the Betti-number bound is read off from a proof in the cited paper and Sullivan's theorem is cited from memory.
+<!-- unconditional-and-chiral-degree-sets:end -->
