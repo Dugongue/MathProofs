@@ -6178,3 +6178,9 @@ H10 for germs of continuous functions is undecidable at every point of local dim
 ### InstanceProfilesOfUndecidableProblems
 For a sound theory T and a Sigma_1-complete problem (Hilbert's tenth problem over Z, Q-bar[z], C[z], Q assuming Bhargava–Burungale, product-count fragments, function rings, mapping degree sets), which no-instances does T refute? Explicit T-independent instances exist as soon as the undecidability proof is true (no provability of the reduction needed), and the consistency instance needs only the witness-building half. For problems provably complete in a base theory the profile collapses: (P, refuted part) is effectively inseparable, so all such pairs are computably isomorphic across problems and theories; what remains is a rank of instances up to epsilon_0, the same for every problem. Written proof, not independently audited. [Package](InstanceProfilesOfUndecidableProblems/)
 <!-- instance-profiles-20261207:end -->
+
+
+<!-- hilbert-tenth-function-rings-index-20261207:start -->
+### HilbertTenthFunctionRingsAndProductSystemsIndex
+Index of 60 packages extending the bilinear undecidability programme: Hilbert's tenth problem over continuous, smooth and real-analytic functions of one complex variable is decidable, entire functions remain open (partial decidability, conditional undecidability route); real C^k on all real algebraic curves decidable; continuous germs decidable iff local dimension ≤ 2; three-product systems partially decided with Brauer–Manin explanations of Hasse failures; thresholds H_n ≥ 99, Q_k ≥ 51; new mapping degree set classes. Written proofs, not independently audited. [Package](HilbertTenthFunctionRingsAndProductSystemsIndex/)
+<!-- hilbert-tenth-function-rings-index-20261207:end -->
