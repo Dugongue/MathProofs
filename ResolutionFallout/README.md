@@ -23,6 +23,30 @@ only the overview PDF says the Lean closes them.
 characteristic 0 no regular centres (except in weak factorization), F-finite residue fields required, semistable
 reduction over one-dimensional bases only, nothing for non-reduced schemes.
 
+## Fourth pass: other research areas
+
+| Result | Status | File |
+|---|---|---|
+| Equivariant resolution in characteristic p: every reduced G-variety over a perfect field (G smooth) or over Z has a G-equivariant tower of invariant blowups ending regular; covers det/perm/Pfaffian/IMM/tensor orbit closures and boundaries; one invariant blowup for p ≥ p₀(dim) | PROVED-MOD-RES | [ComplexityCharP.md](ComplexityCharP.md) §1 |
+| Non-normality of an orbit closure over C transfers to F̄_p for all but finitely many p (det_m, per_m for m ≥ 3, padded permanent, unit tensor, matrix multiplication); char-free rank criterion for normality of the det orbit closure | PROVED given Kumar, Bürgisser–Ikenmeyer, EGA IV | ComplexityCharP.md §2 |
+| det, per, Pf, IMM, HC and every multilinear form have fpt = lct = 1 in every characteristic: these thresholds cannot separate VP_ws, VP, VNP | PROVED (no-go) | ComplexityCharP.md §3 |
+| In every characteristic, n ≥ 5: (n−3)-dimensional families of non-isomorphic pencil tensors in k²⊗kⁿ⊗kⁿ with isomorphic orbits; motivic classes, point counts and cohomology of orbits never separate tensor isomorphism | PROVED (no-go) | ComplexityCharP.md §4 |
+| Over F̄_2 the padded permanent lies in the det orbit closure | PROVED | ComplexityCharP.md §5 |
+| BLIN_{n+1}(K) and the existential n-variable theory of K are mutually reducible over every field | PROVED | [DecidabilityFourthPass.md](DecidabilityFourthPass.md) §1 |
+| BLIN_5 and systems in ≤ 4 unknowns decidable over every completion of F_q(t), uniformly in the place; BLIN_2 decidable over F_q(t), Q, number fields, F_q((t)); BLIN_3(F_q(t)) ≡_T two-variable existential theory, which contains rank questions for elliptic curves | PROVED (Anscombe–Fehm, Cossart–Piltant) | DecidabilityFourthPass.md §1 |
+| H10 over κ[[t]] (and henselian, algebraic, convergent power series) equivalent to H10 over κ | PROVED given strong Artin approximation | DecidabilityFourthPass.md §2 |
+| H10 over C(Z_p, Q_p) and C(Q_p, Q_p) decidable (p-adic analogue of the C(C,C) theorem) | PROVED on cited theorems | DecidabilityFourthPass.md §3.1 |
+| Non-polynomial Pell solutions on the Tate algebra K⟨z⟩ kill the Pell route on the closed disc; BLIN undecidable over non-archimedean entire functions for some fixed r₀ | PROVED | DecidabilityFourthPass.md §3 |
+| BLIN_2 over F_q[T] reduces to a characteristic-p Thue problem; Thue finiteness fails (Mahler form) | PROVED (reduction, kill) | DecidabilityFourthPass.md §4 |
+| K₀(Var_k) not reduced for every field of characteristic 0; scheme of lines in characteristic p | PROVED on cited inputs | [GrothendieckRingNotReduced/AllFieldsCharZero.md](../GrothendieckRingNotReduced/AllFieldsCharZero.md) |
+| Weak approximation for all Châtelet surfaces over global function fields of odd characteristic | PROVED given Tian | [ChateletFunctionFields/WeakApproximation.md](../ChateletFunctionFields/WeakApproximation.md) |
+
+Open after the fourth pass: the exceptional primes for normality of the det_3 orbit closure (is it normal over F̄_2,
+F̄_3?); the two-variable existential theory of F_q(t) (= BLIN_3 there); the complement half of H10 over the Tate
+algebra; a smooth hypersurface with non-reduced F₁ and d < N in characteristic p (test case char 3, (N,d) = (5,4));
+unconditional ν ≠ 0 in characteristic p; a curve-avoidance statement giving a smooth hypersurface beyond
+étale-Brauer–Manin over F_q(B).
+
 ## Third pass
 
 | Result | Status | File |

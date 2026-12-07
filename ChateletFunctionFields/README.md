@@ -13,6 +13,14 @@ separable of degree 3 or 4 (smooth projective model), X(A_k)^{Br X} ≠ ∅ impl
 2017, Thm 1.1(3)) that smooth complete intersections of two quadrics in P^n, n ≥ 5, over k satisfy the Hasse principle.
 This is the Hasse-principle half of the Colliot-Thélène–Sansuc–Swinnerton-Dyer theorem, over k.
 
+**Theorem (weak approximation; fourth pass, [WeakApproximation.md](WeakApproximation.md) §A).** For the same X,
+X(k) is dense in X(A_k)^{Br X}: Brauer–Manin is the only obstruction to weak approximation as well. In particular
+weak approximation holds with no condition when P is an irreducible quartic, an irreducible cubic, or linear times an
+irreducible cubic. Status: PROVED given Tian Thm 1.1(3) and 1.2. The proof avoids the Colliot-Thélène–Sansuc descent
+identity: it corrects the conic coordinate by a local norm-one torus (open image by local class field theory), then
+a global element of the rational torus R¹_{K/k}G_m by weak approximation. Liang (arXiv:1805.08851 §5.2) names this
+function-field input as missing.
+
 **Corollary.** If P is an irreducible quartic, an irreducible cubic, or a linear factor times an irreducible cubic,
 X satisfies the Hasse principle. Hasse failures can occur only for factorization types (2,2), (2,1,1), (1,1,1,1).
 The irreducible-quartic case is the one Poonen's construction (J. Eur. Math. Soc. 2009) uses. Tian remarks that the
@@ -53,11 +61,15 @@ No resolution of singularities is used.
 - [BrauerManin.md](BrauerManin.md): the theorem for all Châtelet surfaces, the re-check of Poonen §11 over k (repair
   of generic smoothness, non-isotriviality, the effective bound), and further questions (smooth hypersurfaces over
   F_q(t), points on rationally connected varieties over Q_p^nr).
+- [WeakApproximation.md](WeakApproximation.md): weak approximation for all Châtelet surfaces; isotrivial twists by a
+  free abelian group action (exact criterion for points and local solubility, Hasse principle over F_q(t)); a sharp
+  reduction of "smooth hypersurface beyond étale-Brauer–Manin over F_q(B), g(B) ≥ 1" to a curve-avoidance statement;
+  kills of monomial diagonal twists and a Frobenius-transport route; partial progress on the effectivity gap.
 
 ## Open
 
-- Weak approximation for Châtelet surfaces over k (reduces to the Colliot-Thélène–Sansuc descent identity in
-  characteristic p).
+- Liang's non-invariance of weak approximation under ground-field extension over these fields (needs a
+  function-field version of his Theorem 3.1).
 - A computable bound for k-points on non-isotrivial regular, non-smooth curves over k from sources read in full, or
   the primary texts of Szpiro and Kim.
 - The analogue over F_q(t) of Poonen's question on smooth hypersurfaces.

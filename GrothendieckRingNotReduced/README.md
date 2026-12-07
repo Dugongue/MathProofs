@@ -5,6 +5,13 @@ searches) and not found; the search was not exhaustive.**
 
 ## Statements
 
+0. **K₀(Var_k) is not reduced for every field k of characteristic 0** (fourth pass,
+   [AllFieldsCharZero.md](AllFieldsCharZero.md) §3). PROVED on cited classical inputs: those of (3) below, André's
+   normality theorem, Goursat's lemma and finiteness of Hecke correspondences of bounded degree. That last step is
+   new and is the step to check first. For ℝ the proof is self-contained apart from the inputs of the C case: a Weil
+   restriction Res_{C/ℝ}(B) of a type III abelian 4-fold B ≁ B̄, an 8-fold with End_ℝ = maximal order of
+   (−1, −11) (§1). Every real closed field: §2.
+
 1. **K₀(Var_Q) is not reduced.** PROVED. An explicit abelian 4-fold over Q gives a nonzero x with x² = 0.
 2. **K₀(Var_k) is not reduced for every field k of characteristic 0 with √−q ∉ k(i) for some q ∈ {11, 19, 43, 67,
    163}.** PROVED. Over Q(i) an abelian surface suffices.
@@ -46,6 +53,11 @@ very general abelian 4-fold or 6-fold with quaternionic multiplication by a maxi
   original argument over C.
 - [Extensions.md](Extensions.md): the proof over C without Shimura's classification, the case Q̄, the fields Q and
   Q(i), minimal dimensions, the nilradical, and the characteristic-p question.
+- [AllFieldsCharZero.md](AllFieldsCharZero.md): ℝ, every real closed field, every field of characteristic 0; also
+  the scheme of lines of hypersurfaces in characteristic p (non-reduced F₁ on smooth X for all d ≥ N ≥ 4 in every
+  characteristic by a new construction x₀H + g(x′); the char-0 bound dim F₁ ≤ N − 3 for d ≥ N fails in
+  characteristic p on q-bic hypersurfaces, after Cheng arXiv:2307.06160; Fermat-type constructions fail when p | d).
+  The characteristic-p non-reducedness question (unconditional ν ≠ 0) stays open.
 
 ## Characteristic p
 
@@ -58,21 +70,10 @@ realization, additive or not, detects these classes in characteristic p (Extensi
 ## What to check
 
 - The cited inputs of the Q̄ case and of the nilradical results (Serre, PEL moduli, Jacobinski, Hewitt–Zuckerman).
-- Prior art. The closest found so far:
-  - Ekedahl (arXiv 0903.3143, Prop. 3.6 and the remark after it) identifies maximal orders in totally definite quaternion algebras as exactly where his treatment of Poonen's zero divisors breaks down. He treats zero divisors, not nilpotents.
-  - Bot–Cangini–van Santen (arXiv 2509.10464) pose the question and prove nilpotents only for the blow-up ring K_bl in characteristic 11 or ≥ 17.
-- Shimura's classification, if one uses it instead of Extensions.md §1: the type III exceptions are only m = 1, and m = 2 with square discriminant (Totaro, arXiv 1402.3666, Thm 3.1). So the 6-fold and the non-square-discriminant 4-fold are covered either way.
-
-## Further results
-
-[GrothendieckRingNilradical](../GrothendieckRingNilradical/README.md):
-- D^b(A_I) ≇ D^b(A);
-- a nonzero square-zero element killed by L, and a dichotomy for x after inverting L;
-- annihilators of x;
-- nilpotents over R, Q₂ and Q_p (p ≥ 11), and over every number field via Weil restriction and Swan's stably free Z[G]-modules.
+- Prior art.
 
 ## Credits
 
 Poonen (the tensor construction and the zero-divisor argument for K₀(Var)), Larsen–Lunts, Bittner,
 Abramovich–Karu–Matsuki–Włodarczyk, Eichler and Kneser–Platonov (strong approximation), Vignéras and
-Smertnig–Voight (cancellation for quaternion orders), Shimura, Totaro, Ekedahl, Bot–Cangini–van Santen (the question).
+Smertnig–Voight (cancellation for quaternion orders), Shimura, Bot–Cangini–van Santen (the question).
