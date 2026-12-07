@@ -5801,3 +5801,9 @@ Log canonical thresholds in characteristic p: log principalization (Resolution p
 ### HyperKahlerFourfoldMotivicConsequences
 Hyper-Kähler fourfolds: conditional on Hexagon 2612.00691 (b₂ ≥ 5 and deformation classification), André's theorem applies to every projective HK fourfold (Mumford–Tate and Tate for divisors, Shafarevich-type finiteness), and the André motive is abelian with Mumford–Tate in all codimensions, so Hodge ⇔ Tate. Written proof, not independently audited. [Package](HyperKahlerFourfoldMotivicConsequences/)
 <!-- hk-fourfold-motivic-20261207:end -->
+
+
+<!-- apolar-scheme-regularity-20261207:start -->
+### MinimalApolarSchemeRegularity
+Apolar schemes: unconditional bound reg(W) ≤ len(W) − n for any apolar scheme of a concise form, and exact reg = k−1 on the moduli family of Hexagon 2612.00669; with its Thm 1.1, every minimal apolar scheme of F_{k,m} has k−1 ≤ reg ≤ 2k−1. Written proof, not independently audited. [Package](MinimalApolarSchemeRegularity/)
+<!-- apolar-scheme-regularity-20261207:end -->
