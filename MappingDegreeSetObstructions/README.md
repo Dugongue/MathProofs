@@ -1,6 +1,7 @@
 # Which sets of integers are mapping degree sets? Obstructions and reductions
 
-> **Status.** Short written proofs of elementary lemmas, a conditional reduction, and an analysis of open cases. Self-checked, not independently checked, not refereed. **The main question is not settled here.**
+> **Status.** Short written proofs, self-checked, not independently checked, not refereed.
+> **New:** an infinite primitive mapping degree set, D(M, N) = {0} ∪ {u³ + 2v³ : gcd(u, v) = 1}, for closed oriented 4-manifolds ([PrimitiveDegreeSet.md](PrimitiveDegreeSet.md)). The c.e. conjecture itself remains open.
 
 For closed oriented n-manifolds M and N, D(M, N) is the set of degrees of maps M → N.
 
@@ -24,13 +25,15 @@ The natural conjecture is that the mapping degree sets are exactly the computabl
 | 6 | **Transfer rigidity.** For aspherical targets in dimension n ≥ 3, a nonzero-degree map pulls a ball back to a single ball exactly when it is π₁-surjective. The degrees of split maps X_A # X_B → A # B are exactly D_surj(X_A, A) ∩ D_surj(X_B, B), sandwiched inside D(X_A, A) + D(X_B, A). This recovers the rigidity of T³ # T³, and gives the first mechanism with no built-in multiplicative closure. Onto tori, D_surj is the value set of the cup form on saturated tuples. | proved (split maps); non-split maps open |
 | 7 | **Correction.** AP-rich sets can be primitive, so Lemma AP does not settle the primitive question. | correction |
 | 8 | **Torus value sets die.** D_surj(X, Tⁿ) is finite or a union of ideals, so split degree sets onto Tⁿ # Tⁿ are never primitive. Spare free π₁ in the source (S¹ × S^{n−1} summands) makes D_surj = D. A single Heisenberg (Nil) slice is a binary quadratic value set, closed under p² by composition. | proved |
-| 9 | **Lemma TM.** By Thue–Mahler, the values on primitive vectors of finitely many binary forms of degree ≥ 3 with three distinct linear factors form an infinite primitive set, and so does every subset that is not finite. Such forms can only come from targets of nilpotency class ≥ 3, so dimension ≥ 4; realizing one topologically is open. | proved (number theory); topological realization open |
+| 9 | **Lemma TM.** By Thue–Mahler, the values on primitive vectors of finitely many binary forms of degree ≥ 3 with three distinct linear factors form an infinite primitive set, and so does every subset that is not finite. Such forms can only come from targets of nilpotency class ≥ 3, so dimension ≥ 4; row 10 realizes one. | proved (number theory) |
+| 10 | **An infinite primitive degree set.** M = X # X′ and N = A # T⁴. Here A is the filiform nilmanifold (mapping torus of the unipotent Jordan block on T³). X has π₁ = Z ⋉ (Z³ ⊕ Z³) and fundamental class ι₂[A] + 2ι₃[A]. X′ has π₁ = Z⁵. The π₁-surjective degrees X → A are exactly u³ + 2v³ with gcd(u, v) = 1. A Kurosh, Bass–Serre and Euler-characteristic argument shows that every nonzero-degree map onto A # T⁴ is π₁-surjective on each side, so D(M, N) is exactly this set. It is primitive by Mahler's theorem. | proved |
 
 ## The question this isolates
 
-**Does any infinite primitive mapping degree set exist?**
-- If not, {0} ∪ {primes} is an explicit, decidable set containing 0 that is not a mapping degree set. That answers Question 1 of arXiv 2303.11922 and refutes the conjecture above.
-- If so, the example is the first mechanism beyond cones, and the first step toward the conjecture.
+**Does any infinite primitive mapping degree set exist?** Yes (row 10).
+- So the planned refutation of the conjecture through {0} ∪ {primes} is closed.
+- The new mechanism: the degree set of a connected sum is an intersection of value sets of integer polynomials. Each value set is evaluated on the integer points of a homomorphism variety, subject to a coprimality condition.
+- If such varieties are Diophantine-universal, MRDP would give the whole conjecture. That step is open.
 
 Infinite non-primitive sets that are not AP-rich do occur: D(CP², CP²) is the set of squares.
 
@@ -39,6 +42,7 @@ Infinite non-primitive sets that are not AP-rich do occur: D(CP², CP²) is the 
 - [Notes.md](Notes.md): statements, proofs and the analysis of each route.
 - [TransferRigidity.md](TransferRigidity.md): single-ball lemma, sandwich, split maps, torus value sets, open steps.
 - [ValueSets.md](ValueSets.md): torus dichotomy, stabilization, Nil slices, the Thue–Mahler primitivity lemma, and where cubic degree forms can come from.
+- [PrimitiveDegreeSet.md](PrimitiveDegreeSet.md): construction and proof of the infinite primitive degree set, and the no-non-split-maps proposition.
 
 ## References
 
