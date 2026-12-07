@@ -6420,3 +6420,9 @@ Hilbert's tenth problem with the constant z is decidable over smooth and over re
 ### ValueSequencesOfEntireSolutions
 Can one-variable entire solutions of polynomial systems couple neighbouring sites, as the lines of the two-variable exponential construction do? In spray-fibred (Oka) components values at any discrete set of sites are independent (free interpolation); Pell spins at the zeros of an unknown discriminant are free; in fibre dimension at most one, pattern sets on Z are finite unions of eventually-constant products plus a countable set, so the golden-mean shift is not representable while the full shift is. The obstruction extends to flexible-over-rigid families in any dimension and breaks exactly on non-Oka, non-hyperbolic fibres such as log Calabi-Yau surfaces. Written proof, not independently audited. [Package](ValueSequencesOfEntireSolutions/)
 <!-- valueseq-20261207:end -->
+
+
+<!-- depth-rbiso-20261207:start -->
+### ResourceBoundedIsomorphismOfDiophantineProblems
+Natural encodings of Hilbert's tenth problem (fixed-shape equations with binary coefficients, systems over Z, rings of integers, polynomial rings, product fragments) are complete for the c.e. sets under projections and hence first-order (Dlogtime-uniform AC0) isomorphic to the halting set. The collapse stops not at a resource bound but at the length convention: no length-determined bijection, however powerful, identifies a projection-complete set with its one-bit padding. Fixed-shape equations with unary coefficients are computably but not polynomial-time isomorphic to the halting set. Written proof, not independently audited. [Package](ResourceBoundedIsomorphismOfDiophantineProblems/)
+<!-- depth-rbiso-20261207:end -->
