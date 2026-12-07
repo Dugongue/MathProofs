@@ -5458,3 +5458,8 @@ Four prose proofs give consequences of Czupor’s published Lean results. [Dense
 <!-- hypersurface-hasse-principle:start -->
 - [Étale Brauer–Manin failure on smooth hypersurfaces](HypersurfaceHassePrinciple/README.md). Local solvability is decidable; undecidability of rational points on smooth hypersurfaces would force infinitely many Hasse failures, all defeating étale Brauer–Manin, reducing the problem to Poonen's question 12(iii). No-go results for guards, fibrations and fixed Brauer groups. The problem remains open.
 <!-- hypersurface-hasse-principle:end -->
+
+
+<!-- homotopy-domination-degree-one:start -->
+- [Homotopy domination and degree-one maps are undecidable](HomotopyDominationAndDegreeOne/README.md). For simply connected finite complexes, "is Y a homotopy retract of X" with no inclusion given is computably enumerable complete, already for Y = S² × S³; existence of a degree-one map between simply connected closed manifolds is computably enumerable complete, already onto S² × S⁵ × S⁸. Homotopy equivalence has no such cutoff. Informal written proofs, checked once independently, not refereed.
+<!-- homotopy-domination-degree-one:end -->
