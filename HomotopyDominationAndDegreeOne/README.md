@@ -15,6 +15,10 @@ All spaces are simply connected finite complexes. *Y is dominated by X* means th
 
 Results 1 and 2 reduce from the extension cutoff of [hexagon:2612.00484](https://hexagonmath.org/abs/2612.00484) (the first undecidable dimension of map extension is the degree of the first relation in rational cohomology). Result 2 uses only the 2-sphere case of that theorem.
 
+## Context for Result 2
+
+Duan and Wang (*Non-zero degree maps between 2n-manifolds*, arXiv math/0402119) open with the question, for closed oriented manifolds M and L of the same dimension: "can one decide if there is a map f: M → L of degree k ≠ 0?", in particular k = 1. They answer it positively, by explicit criteria on intersection forms, for (n−1)-connected 2n-manifolds and for maps from 4-manifolds to simply connected 4-manifolds. Result 2 shows that for k = ±1 no algorithm exists in general, even among simply connected manifolds and with a fixed target. The targets here are not highly connected, so there is no conflict with their criteria. Nonzero degree remains open.
+
 ## The two rigidity ideas
 
 - **Result 1.** If H_N(X, Y) = 0, the fundamental class of Y forces any section Y → X to be the given inclusion up to degree ±1. Domination then collapses to retraction, which is an extension problem.
