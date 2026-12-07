@@ -6105,3 +6105,9 @@ For every algebraic torus over C(z), of any rank and split or twisted, an integr
 ### ProductPellNonLucasBadPrimes
 Removes the saturation assumption (all primes of 2d·N(g) dividing the modulus) from the non-Lucas product × Pell criterion. Valuations of the term sequence at bad primes are constant or a single congruence class in the index, so their contribution is periodic and computable. Necessity holds unconditionally, sufficiency holds under the same Artin-type hypothesis as before, and it holds unconditionally when bad primes alone suffice. Written proof, not independently audited. [Package](ProductPellNonLucasBadPrimes/)
 <!-- product-pell-nonlucas-bad-primes-20261207:end -->
+
+
+<!-- fricke-twists-quartic-descent-20261207:start -->
+### FrickeTwistsSeventeenQuarticFieldDescent
+Extends FrickeTwistsSeventeenHasseFailures: a full 2-descent for Fricke twists C_d of X_0(17) over the quartic root field L = Q(√17, √(4−√17)) of F (class number 1), whose new 2-adic condition reduces by reciprocity to Legendre symbols mod 47. Hand proof that C_53(Q) = ∅; the proved criterion, evaluated by an included C++ check, rules out 14 more twists from Hexagon 2612.00656, so 48 of its 57 failures now have elementary proofs. Nine twists (D = 268, 604, 716, 977, 1016, 1577, 1597, 1852, 1868) pass the 2-descent; if empty, their Jacobian's Sha contains (Z/4)². Written proof, not independently audited. [Package](FrickeTwistsSeventeenQuarticFieldDescent/)
+<!-- fricke-twists-quartic-descent-20261207:end -->
