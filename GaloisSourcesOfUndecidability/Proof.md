@@ -1,6 +1,6 @@
 # Galois sources of undecidability: separation from the arithmetic source, and non-uniform Hilbert's tenth problems
 
-Status: written proof, not independently audited. Informal mathematics. "BB" = assuming Bhargava–Burungale (arXiv 2611.16130): Z is Diophantine in Q.
+Status: written proof; internally audited by adversarial re-derivation on 2026-12-07; not human-reviewed (see the Audit section of README.md). Informal mathematics. "BB" = assuming Bhargava–Burungale (arXiv 2611.16130): Z is Diophantine in Q.
 
 ## 0. Definitions
 
@@ -32,7 +32,7 @@ Examples of universal uniformity: Z, O_K (Z Diophantine; the model is the subset
 
 ## 2. A Galois source at every degree, with no interpretation of Z
 
-Fix primes q_0 < q_1 < … such that q_n ∤ q_m − 1 for all m ≠ n. Choose them inductively: q_m ≡ 2 mod q_n for every n < m, by Dirichlet's theorem and the Chinese remainder theorem; for n > m we have q_n > q_m − 1. Put ζ_n = ζ_{q_n}, β_n = 2^{1/q_n}, and L_n = Q(ζ_n, β_n). Then L_n/Q is Galois with group Z/q_n ⋊ (Z/q_n)^×, of order q_n(q_n − 1) (x^{q_n} − 2 is Eisenstein at 2). Write (b, a) for the element with β_n ↦ ζ_n^b β_n and ζ_n ↦ ζ_n^a.
+Fix odd primes 3 ≤ q_0 < q_1 < … (Corrected: oddness is needed, since q_m ≡ 2 mod q_n is impossible for q_n = 2 and ζ_2 is real) such that q_n ∤ q_m − 1 for all m ≠ n. Choose them inductively: q_m ≡ 2 mod q_n for every n < m, by Dirichlet's theorem and the Chinese remainder theorem; for n > m we have q_n > q_m − 1. Put ζ_n = ζ_{q_n}, β_n = 2^{1/q_n}, and L_n = Q(ζ_n, β_n). Then L_n/Q is Galois with group Z/q_n ⋊ (Z/q_n)^×, of order q_n(q_n − 1) (x^{q_n} − 2 is Eisenstein at 2). Write (b, a) for the element with β_n ↦ ζ_n^b β_n and ζ_n ↦ ζ_n^a.
 
 **Lemma 2.1.** (a) (b, a) fixes some root of x^{q_n} − 2 iff a ≠ 1 or b = 0. (b) The Galois subfields of L_n are L_n and the subfields of Q(ζ_n). (c) Let E'_n be the compositum of all finite Galois extensions of Q of degree prime to q_n. Then L_m ⊆ E'_n for m ≠ n, and L_n ∩ E'_n = Q(ζ_n). (d) A finite Galois M/Q lies in E'_n iff q_n ∤ [M : Q].
 
@@ -61,15 +61,17 @@ For a set X ⊆ N let n_1 < n_2 < … enumerate N ∖ X and put τ_X = lim_k τ_
 2. every fragment H10_{v,d}(F_X) is decidable, so H10(F_X) is non-uniformly undecidable when X is noncomputable;
 3. Th(F_X) is supersimple. Hence no structure whose theory has the strict order property can be interpreted in F_X, not even first-order and with parameters. In particular Z, Q, every ordered field, Q_p and Q((t)) are not ≤_D F_X.
 
-*Proof.* Let F_X be the field of Lemma 2.3 for σ = τ_X. (1) H10(F_X) ≡_tt Root(F_X) (PAC; see Definition 0.2) and Root(F_X) = Root(Q̄(τ_X)) ≡_T X, by Construction 2.2(i), (ii). (2) By Lemma 2.4, H10_{v,d}(F_X) is decidable from Root_{≤N(v,d)}(F_X), which is computable by 2.2(ii). (3) Pseudo-finite fields are supersimple of SU-rank 1 (Hrushovski; Chatzidakis–van den Dries–Macintyre). Simple theories do not have the strict order property (Shelah). Interpretations with parameters preserve simplicity. Th(Z, +, ·) has the strict order property (≤ is definable). Q interprets Z (J. Robinson), and Q_p and Q((t)) interpret Q via the residue map or via Q ⊆ Q_p. ∎
+*Proof.* Let F_X be the field of Lemma 2.3 for σ = τ_X. (1) H10(F_X) ≡_tt Root(F_X) (PAC; see Definition 0.2) and Root(F_X) = Root(Q̄(τ_X)) ≡_T X, by Construction 2.2(i), (ii). (2) By Lemma 2.4, H10_{v,d}(F_X) is decidable from Root_{≤N(v,d)}(F_X), which is computable by 2.2(ii). (3) Pseudo-finite fields are supersimple of SU-rank 1 (Hrushovski; Chatzidakis–van den Dries–Macintyre). Simple theories do not have the strict order property (Shelah). Interpretations with parameters preserve simplicity. Th(Z, +, ·) has the strict order property (≤ is definable). Q interprets Z (J. Robinson), and Q((t)) interprets Q through its residue field. Corrected: the original sentence said that Q_p interprets Q "via Q ⊆ Q_p"; that is false (Q is not definable in Q_p; Th(Q_p) is NIP while Q interprets Z, which has the independence property). The conclusion for Q_p stands for a different reason: the formula v(x) < v(y) (with Z_p existentially definable) is a strict partial order with infinite chains p, p², p³, …, so Th(Q_p) has the strict order property. ∎
+
+Audit addition (2026-12-07): Galois data of F_X and the comparison with Ax. F_X has characteristic 0, is perfect, PAC, with absolute Galois group Ẑ (pseudo-finite), hence bounded. Its algebraic part is isomorphic to Q̄(τ_X), whose absolute Galois group is the procyclic closure of ⟨τ_X⟩. The set X is carried exactly by the isomorphism type of the algebraic part, i.e. by the conjugacy class of the procyclic subgroup ⟨τ_X⟩ in Gal(Q̄/Q), equivalently by Root(F_X). By Ax (Fried–Jarden, Ch. 20) the complete theory of F_X in the ring language without parameters is axiomatised by the pseudo-finite axioms plus the root diagram, so Th(F_X) ≡_T Root(F_X) ≡_T X: the whole theory, not only H10, has degree X. This does not conflict with Ax's decidability theorem, which concerns the common theory of all pseudo-finite fields of characteristic 0; a single pseudo-finite field has decidable theory iff its algebraic part has decidable root set. F_X is not claimed to be computable.
 
 **Corollary 2.6 (mechanism separation; PROVED).** Take X = K, the halting set. Then
 
   H10(Z) ≤_1 H10(F_K) ≤_T H10(Z),
 
-so the two problems have the same Turing degree and the first one-one reduces to the second. Yet no algebra-respecting reduction from H10(Z) to H10(F_K) exists, and Z is not even first-order interpretable in F_K with parameters. The undecidability of H10(F_K) has a Galois source and provably no arithmetic source. Moreover H10(Z) is universally uniform (variables 11, degree 4 suffice), while H10(F_K) is non-uniform: every fragment is decidable.
+so the two problems have the same Turing degree and the first one-one reduces to the second. Yet no algebra-respecting reduction from H10(Z) to H10(F_K) exists, and Z is not even first-order interpretable in F_K with parameters. The undecidability of H10(F_K) has a Galois source and provably no arithmetic source. Moreover H10(Z) is universally uniform (11 unknowns suffice, Sun; alternatively degree 4 with 58 unknowns over N, Jones), while H10(F_K) is non-uniform: every fragment is decidable. Corrected: the original read "variables 11, degree 4 suffice", which asserts that the single shape (11 unknowns, degree 4) is undecidable; that is not known.
 
-Remarks. (a) Since H10(F_X) ≡_tt Root(F_X) ≤_T X, Turing degree alone never decides the structural tier: at the degree 0′ both tiers occur (Z and F_K). Below 0′ only the non-arithmetic tier occurs, by DiophantineInterpretabilityBetweenRings Cor. 2.3. (b) For X non-c.e., H10(F_X) is not c.e. (it 1-computes X), so F_X has no listable presentation and F_X ≰_D Z. With X = K ⊕ K̄ this gives a countable field that is ≤_D-incomparable with Z and has H10(Z) ≤_1 H10(F_X).
+Remarks. (a) Since H10(F_X) ≡_tt Root(F_X) ≤_T X, Turing degree alone never decides the structural tier: at the degree 0′ both tiers occur (Z and F_K). Below 0′ only the non-arithmetic tier occurs for fields algebraic over the prime field, by DiophantineInterpretabilityBetweenRings Cor. 2.3, and for parameter-free models in general. Corrected: the original stated this without the restriction. It is false for non-algebraic fields with parameters: Q^rc(t) (Q^rc the real algebraic numbers) is computable, its parameter-free H10 equals H10(Q^rc) and is decidable (Q^rc is large, hence existentially closed in Q^rc((t))), yet Z is Diophantine in it with the parameter t (Denef 1978 for rational function fields over formally real fields). (b) For X non-c.e., H10(F_X) is not c.e. (it 1-computes X), so F_X has no listable presentation and F_X ≰_D Z. With X = K ⊕ K̄ this gives a countable field that is ≤_D-incomparable with Z and has H10(Z) ≤_1 H10(F_X).
 
 ## 3. A computable field whose H10 is computably isomorphic to H10(Z) and non-uniform
 
@@ -93,7 +95,9 @@ P contains every root of unity: ζ = c + i s with c = (ζ + ζ⁻¹)/2 totally r
 
 So the answer to "can a Σ1-complete problem be undecidable only non-uniformly?" is **yes**. Uniformity is a property of the problem together with its syntax (templates), and it is not invariant under computable isomorphism of the underlying sets: H10(K_K) and H10(Z) are computably isomorphic.
 
-Whether K_X has an *unlinked* Diophantine model of Z is **OPEN**. Unlike F_X, the field K_X is not known to be bounded (finitely many extensions of each degree). So the simplicity argument of Theorem 2.5(3) is not available.
+Whether K_X has an *unlinked* Diophantine model of Z is **OPEN**. Corrected: the original said K_X is "not known to be bounded". It is in fact **unbounded**: for an odd prime q different from all q_n (n ∈ X), the fields K_X(ℓ^{1/q}), ℓ prime, are infinitely many distinct cyclic extensions of degree q (Lemma 4.1 of BoundedGaloisDataGovernFixedShapeHilbertTenth gives independence over P, and K_X/P has no q-part). By Chatzidakis (1999), a PAC field with simple theory is bounded, so Th(K_X) is not simple and the argument of Theorem 2.5(3) is unavailable for a definite reason, not for lack of information.
+
+Audit addition (2026-12-07): Galois data of K_X. Characteristic 0, perfect, algebraic; PAC because P = Q^tr(√−1) is PAC (Pop 1996; source not re-read) and algebraic extensions of PAC fields are PAC; Gal(K_X) is the closed normal subgroup of Gal(P) with quotient ∏_{n∈X} Z/q_n; P has decidable root set, and the non-decidability enters only through which radicals 2^{1/q_n} are adjoined.
 
 ## 4. Residue inheritance is not an independent mechanism
 
@@ -107,7 +111,7 @@ So residue inheritance transmits whichever source the residue field has, arithme
 
 | Problem | Source | Uniform? | Status |
 |---|---|---|---|
-| H10(Z), H10(O_K) | arithmetic (Z Diophantine) | universal (Z: 11 unknowns, degree 4) | KNOWN |
+| H10(Z), H10(O_K) | arithmetic (Z Diophantine) | universal (Z: 11 unknowns, or degree 4 with 58 unknowns; corrected from "11 unknowns, degree 4") | KNOWN |
 | H10(Q) | arithmetic | universal | BB |
 | H10(Q((t))), every henselian field with residue field Q | residue → arithmetic, parameter-free, linked | universal | BB, PROVED here |
 | H10 of F_q[t], F_q(t), Q(t), R(t), C[z], C(t_1,t_2) with their constants | arithmetic with transcendental constants; parameter-free H10 of R(t), C(t_1,t_2) is decidable | uniform for F_q[t] (DPRM) and C[z] (Z Diophantine subset, linked through Z ⊆ C[z]); others OPEN | KNOWN / OPEN |
@@ -119,5 +123,5 @@ So residue inheritance transmits whichever source the residue field has, arithme
 
 - **Conjecture 6.1 (finitely generated rings have arithmetic sources).** If R is a finitely generated ring or a finitely generated field and H10(R) is undecidable, then Z ≤_D R with parameters. Evidence: Z, O_K, Q (BB), F_q(t), number fields as far as known, function fields of curves over finite fields (Pheidas, Videla, Shlapentokh, Eisenträger), every case in which undecidability of a finitely generated ring is known. The Galois source needs infinitely much root data and cannot occur in a finitely generated field: for those Root is decidable. Falsifiable by a finitely generated ring with undecidable H10 whose theory is simple, or which is non-uniform.
 - **Conjecture 6.2 (uniformity dichotomy).** For a finitely generated field K of characteristic 0, H10(K) is undecidable iff it is universally uniform. This would follow from 6.1 together with linkedness, which is automatic when Z is a Diophantine subset.
-- **Q1.** Does K_X (Theorem 3.1) have an unlinked Diophantine model of Z? Is there a computable PAC field whose theory is simple and whose H10 is 1-complete? (This needs a computably presentable bounded PAC algebraic field with c.e. root set of degree 0′.)
+- **Q1.** Does K_X (Theorem 3.1) have an unlinked Diophantine model of Z? Is there a computable PAC field whose theory is simple and whose H10 is 1-complete? (This needs a computably presentable bounded PAC algebraic field with c.e. root set of degree 0′.) Audit answer (2026-12-07): yes in positive characteristic. F_p^(N_K), with N_K the squarefree Steinitz number coding the halting set (HilbertTenthDegreesOfComputableFields, Theorem 2.2), is computable and pseudo-finite, hence has a simple theory, and its H10 is 1-complete with every fragment decidable. In characteristic 0 the question stays open.
 - **Q2.** Is there a meaningful algebra-respecting reducibility for the topological stock (degree sets, π1 realisation) under which the arithmetic source provably does or does not occur?
