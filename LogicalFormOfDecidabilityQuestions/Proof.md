@@ -1,6 +1,6 @@
 # Logical form of decidability questions: proofs
 
-Status: written proof, not independently audited.
+Status: internally audited by adversarial re-derivation on 2026-12-07; not human-reviewed. See "Audit (2026-12-07)" in README.md.
 
 ## 0. Conventions
 
@@ -26,7 +26,7 @@ Dec is ∃e Π2 = Σ3. In Cpl both halves are Π2. ∎
 | H_3 (three products) decidable / Σ1-complete | Σ3 / Σ3 |
 | threshold n* := least n with H_n undecidable: "n* ≤ N" | Π3 ("H_N undecidable"; H_n ≤_m H_{n+1} by a dummy product, provably in EA) |
 | "every H_n is decidable or Σ1-complete" | Π4 |
-| integer points on affine plane curves decidable (equivalent to the generic-fibre-dimension-2 stratum over C[z]) | Σ3 |
+| integer points on affine plane curves decidable (the generic-fibre-dimension-2 stratum over C[z] is at least as hard; *Corrected:* was "equivalent", which the source package does not prove) | Σ3 (each question separately) |
 | Z_{≤1} is a mapping degree set D(M, N) | Σ3: ∃(M, N) [ ∀d ≤ 1 (d ∈ D) ∧ ∀d > 1 (d ∉ D) ], a Π2 ∧ Π1 matrix, since d ∈ D(M, N) is Σ1 |
 | Sun's statement for system (S) (used for H_n, n ≥ 99) | Π2 |
 | Bhargava–Burungale: a given formula defines Z in Q | Π2 (Π2 half: every integer is in the set; Π1 half: only integers are) |
@@ -38,8 +38,10 @@ Dec is ∃e Π2 = Σ3. In Cpl both halves are Π2. ∎
 
 Consequences that are elementary but useful: (i) a Π1 hypothesis (GRH) is either true or refutable in EA, so a
 consistency proof for it would already prove it; (ii) a Π2 hypothesis (Sun, Bhargava–Burungale, (H)) can fail without
-any finite counterexample, so a conditional undecidability theorem under it is genuinely conditional; (iii) all
-the open questions in the table are Σ3 or Π3, i.e. at the level of a single c.e. set's decidability, nothing higher.
+any finite counterexample, so a conditional undecidability theorem under it is genuinely conditional; (iii) every
+open question in the table about ONE problem is Σ3 or Π3, i.e. at the level of a single c.e. set's decidability.
+*Corrected:* the earlier text said "all the open questions in the table", but the table itself lists the dichotomy
+"every H_n is decidable or Σ1-complete", which is Π4.
 
 ## 2. Provable undecidability is a property of the definition
 
@@ -87,6 +89,7 @@ formula Sol_R(S) of second-order arithmetic, and ZF + DC proves that it expresse
 *Proof.* "The real Y codes an element of R" is arithmetical in Y (moduli, convergence conditions, compatibility of
 derivative data, entire radius of convergence: all arithmetical). "S(Y) = 0 on X" for continuous Y is equivalent to
 vanishing at the dense set of real algebraic points, an arithmetical condition on Y. Prefix ∃Y. ∎
+*Corrected (scope of the coding):* for C^k with k ≥ 1 on a singular X, data on X alone do not determine membership in C^k(X); code C^k(X) as restrictions of C^k functions on R^N (derivative data on Q^N with moduli), as in the repaired Proposition 4.1 of MyhillCollapseForDiophantineProblems. The Σ¹₁ count is unchanged.
 
 **Theorem 6 (absoluteness).** (a) For every ring R as above, Dec(Sol_R) ("H10 over R is decidable") and Cpl(Sol_R)
 are equivalent in ZF + DC to statements of the form ∃n (A_n ∧ B_n) with A_n Σ¹₁ and B_n Π¹₁. Hence they are
@@ -102,7 +105,7 @@ conjunct is ∀x Σ¹₁, which is Σ¹₁ by countable choice for reals (DC suf
 arithmetical. Cpl(Sol_R) has the same shape (the forward half ∀x (¬σ_K(x) ∨ Sol_R(φ_f(x))) is Σ¹₁, the backward half
 Π¹₁). Σ¹₁ and Π¹₁ formulas without real parameters are absolute for transitive models of ZF + DC (Mostowski), and so
 are their Boolean combinations under number quantifiers.
-(b) "E is Diophantine" = ∃ system Σ ∀c ∀g [ g codes an entire function → ( g = e^{cz} ↔ ∃W Sol(Σ; c, g, W) ) ].
+(b) "E is Diophantine" = ∃ system Σ ∀u ∀g [ u, g code entire functions → ( (u is a constant c and g = e^{cz}) ↔ ∃W Sol(Σ; u, g, W) ) ]. (*Corrected:* u ranges over entire functions, not only constants; "u is constant" is arithmetical in the code, so the count is unchanged.)
 "g = e^{cz}" is arithmetical in (c, g) (Taylor coefficients c^n/n!). The implication "∃W … → g = e^{cz}" is Π¹₁ under
 ∀c ∀g; the implication "g = e^{cz} → ∃W …" is Π¹₂. The number quantifier ∃Σ in front keeps the class Π¹₂. Shoenfield
 absoluteness applies. ∎

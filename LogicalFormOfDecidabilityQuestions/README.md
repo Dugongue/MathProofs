@@ -1,6 +1,6 @@
 # Logical form of decidability questions
 
-Status: written proof, not independently audited.
+Status: internally audited by adversarial re-derivation on 2026-12-07; not human-reviewed. See "Audit (2026-12-07)" in README.md.
 
 What kind of statement is "problem P is decidable", for the problems of this repository whose classification is
 open or conditional (three-product systems H_3, integer points on plane curves through polynomial rings, smooth and
@@ -19,7 +19,7 @@ continuous germs, entire functions, mapping degree sets)? Can such a statement b
 
 ## The strongest new statement
 
-Every open classification question of the stock is either arithmetical of level Σ3/Π3 or (for function rings) a
+Every open classification question of the stock is either arithmetical of level Σ3/Π3 (Π4 for the dichotomy over all n of the H_n; corrected) or (for function rings) a
 Mostowski- or Shoenfield-absolute projective statement; so set-theoretic independence (forcing, L) is excluded for all
 of them, and the only possible source of unprovability is Gödel-type incompleteness. Gödel-type unprovability of
 undecidability does occur naturally: for the same undecidable set, the undecidability is EA-provable under the
@@ -30,6 +30,22 @@ definition "has a solution" and T-unprovable under "T proves it has a solution".
 Known: Theorem 1; RH (and the same method for GRH) is Π1 (Davis–Matiyasevich–Robinson); Mostowski and Shoenfield
 absoluteness; MRDP in IΔ0 + exp (Gaifman–Dimitracopoulos). New here, as far as our search went: the table for these
 specific problems, Theorems 3 and 4 in this form, and the absoluteness statements for the function-ring questions.
+
+## Audit (2026-12-07)
+
+Internally audited by adversarial re-derivation on 2026-12-07; not human-reviewed.
+
+| Statement | Verdict | Literature |
+|---|---|---|
+| Thm 1 | VERIFIED-MODULO-UNREAD [Rogers: Rec Σ3-complete; Soare: creative (= m-complete) c.e. sets Σ3-complete]; upper bounds re-derived | CLASSICAL |
+| Cor 2 | VERIFIED (quantifier counts re-done). Corrected: plane-curve row "equivalent" → "at least as hard as" (the source proves one direction only) | — |
+| Consequence (iii) | FALSE as written ("all open questions Σ3 or Π3"; the table contains a Π4 question). Corrected statement: every question about one problem is Σ3 or Π3; the H_n dichotomy is Π4 | — |
+| Consequences (i), (ii) | VERIFIED | standard |
+| Thm 3 | VERIFIED-MODULO [Gödel II; formalised MRDP] | KNOWN in spirit (Feferman 1960 on intensional dependence of provability) |
+| Thm 4 | VERIFIED | FOLKLORE-LIKELY |
+| Lem 5 | GAP-REPAIRED for C^k (k ≥ 1) on singular X (code ambient functions); others VERIFIED | standard reverse-mathematics codings |
+| Thm 6(a) | VERIFIED-MODULO [Mostowski absoluteness] | CLASSICAL inputs |
+| Thm 6(b) | VERIFIED (formula corrected: u ranges over entire functions) MODULO [Shoenfield] | CLASSICAL inputs |
 
 ## Open questions
 
