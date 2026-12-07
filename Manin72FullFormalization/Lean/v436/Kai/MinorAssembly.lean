@@ -18,7 +18,7 @@ open ManinKP.PrimeAP3 NumberField Module Finset Filter Asymptotics
 
 open scoped Classical
 
-lemma majorArc_mono {ι : Type*} [Fintype ι] [DecidableEq ι] {L L' N : ℝ} (hL : L ≤ L')
+lemma majorArc_mono_minor {ι : Type*} [Fintype ι] [DecidableEq ι] {L L' N : ℝ} (hL : L ≤ L')
     (hN : 0 < N) {θ : ι → ℝ} (h : MajorArc L N θ) : MajorArc L' N θ := by
   obtain ⟨q, hq1, hqL, r, hr⟩ := h
   refine ⟨q, hq1, hqL.trans hL, r, fun i => (hr i).trans ?_⟩
@@ -92,9 +92,9 @@ theorem minorArcPrimeBound_of_typeII (hII : TypeII.TypeIIFinal) : MinorArcPrimeB
     exact h
   -- minor arcs at both levels
   have hθ1 : ¬ MajorArc (ℓ ^ B1) N θ := fun h =>
-    hθ (majorArc_mono (Real.rpow_le_rpow_of_exponent_le hℓ (le_max_left _ _)) hNpos h)
+    hθ (majorArc_mono_minor (Real.rpow_le_rpow_of_exponent_le hℓ (le_max_left _ _)) hNpos h)
   have hθ2 : ¬ MajorArc (ℓ ^ B2) N θ := fun h =>
-    hθ (majorArc_mono (Real.rpow_le_rpow_of_exponent_le hℓ (le_max_right _ _)) hNpos h)
+    hθ (majorArc_mono_minor (Real.rpow_le_rpow_of_exponent_le hℓ (le_max_right _ _)) hNpos h)
   -- the Vaughan parameter
   obtain ⟨U, hUdef⟩ : ∃ U : ℝ, U = ℓ ^ c := ⟨_, rfl⟩
   have hU1 : 1 ≤ U := by rw [hUdef]; exact Real.one_le_rpow hℓ hc.le
