@@ -93,10 +93,32 @@ Docstrings in the Zywina-route files refer to development steps 6–20 and bluep
 
 **Library layout.** The modules live under `Mathproof.Manin72Full.*`. The classical-axiom registry is at the library path `Mathproof.LibraryBridges.Claude`, a legacy namespace name kept in import lines. Several files also import modules from the main library that are not copied here: `Mathproof.Manin72Arithmetic`, `Mathproof.ManinKPAnalytic`, `Mathproof.ManinKPAssemble`, `Mathproof.ManinKPDenef`, `Mathproof.ManinKPEllipticFixed` and `Mathproof.ManinKPTwistRank`. These carry the earlier reduction and the statement scaffolding.
 
+## Discharging the hypotheses (in progress, 2026-12-07)
+
+Every claim below was built with no sorry, and `#print axioms` shows only `propext`, `Classical.choice`, `Quot.sound`. Files are in `Lean/Discharge*.lean` (Lean/Mathlib v4.33) and `Lean/v436/` (Lean v4.36 + TauCeti d91980b + Mathlib fc4f59e).
+
+- **Proved outright:**
+  - `WeakApproxSquareClasses`: `DischargeWeakApprox.weakApproxSquareClasses_proved`.
+  - `DyadicSquareClassCount`: `DischargeDyadic.dyadicSquareClassCount_proved`. This includes `#SqCl(K_v) = 4·N(v^{v(2)})`.
+  - **Siegel's four-squares theorem, axiom removed** (v4.36): `v436/DischargeSiegelTau.lean`, `siegelFourSquares_proved`.
+    - It goes through Hasse–Minkowski in rank 5 (PaperLib's `hasseMinkowski_rank_five`) plus TauCeti's local isotropy at finite places and its real-place anisotropy criterion.
+    - Axioms verified independently.
+- **Reduced:**
+  - `QuadraticReciprocityK` follows from the Hilbert product formula: `quadraticReciprocityK_of_productFormula`. The v4.36 linking to TauCeti's product formula is waiting on a rebuild.
+  - `CasselsSelmerRatio` follows from QR + `MultiquadraticFrobenius` + `DyadicQuadraticNormIndex` + `TwoDivisionIndexFinite` (`DischargeKummerSize.casselsSelmerRatio_of_twoDivision`). The two local statements have their cores proved against TauCeti in v4.36; that linking is not compiled yet.
+  - `PrimeAP3NumberField`, by transference from Kai's Cor. 9.2 (no circle method). Proved so far:
+    - the U²-to-linear-phase bound;
+    - the trilinear transfer (`DischargePrimeAP3Trilinear`, `DischargePrimeAP3Transfer`);
+    - prime-power counts (`DischargePrimeAP3PrimePow`);
+    - norm-length compatibility (`DischargePrimeAP3NormLength`);
+    - a Mertens-type bound (`DischargePrimeAP3Mertens`);
+    - the Cramér weight bounds (`DischargePrimeAP3CramerConst`, `DischargePrimeAP3CramerBounds`).
+  - Still open for PrimeAP3: the Cramér 3-pattern sieve lower bound and the final assembly.
+- **Next:** `RayClassPrimes`, via PaperLib's `infinite_rayClassPrimeSet` (ray-class equidistribution over any number field).
+
 ## Open items
 
-- **Discharging the named hypotheses** in Lean needs class field theory (Chebotarev, Hecke, Hilbert reciprocity) and Cassels' formula, none of which is in Mathlib yet.
-- **The Siegel axiom (`siegelFourSquares`)** is a classical theorem, recorded as a cited axiom for now.
+- `MultiquadraticFrobenius`, `RayClassPrimes` and the rest of `PrimeAP3NumberField` (see above).
 
 ## Credits
 
@@ -108,5 +130,7 @@ Docstrings in the Zywina-route files refer to development steps 6–20 and bluep
 - Bjorn Poonen: the rank-stability construction (2002).
 - Alexandra Shlapentokh and Jan Denef: the totally real case.
 - Michael Stoll: the `EllipticCurves` Lean library, giving Mordell–Weil (Apache-2.0).
+- The TauCeti project (class field theory, Hilbert symbols, Chebotarev) and Google DeepMind's formal-papers / PaperLib (Hasse–Minkowski, ray-class prime density), used as dependencies in the v4.36 files.
+- C. L. Siegel: four squares over number fields (Math. Z. 11, 1921).
 - Carl Ludwig Siegel: sums of four squares in number fields (Math. Z. 11, 1921).
 - Google DeepMind formal-papers (PaperLib): the Lean port of the Denef/Shlapentokh predicate.
