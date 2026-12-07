@@ -32,20 +32,39 @@ Manin's Conjecture 7.2 asks whether solvability of systems of integral bilinear 
 - `Lean/PoonenSet.lean`
 - `Lean/TotallyRealAssemble.lean`, `TotallyRealDioph.lean`, `TotallyRealPell.lean`, `TotallyRealPositivity.lean`, `TotallyRealPredicate.lean`
 - `Lean/ClassicalAxioms_Manin72_20261206.lean`
+- Zywina route (added 2026-12-07): `Lean/KPBlueprint.lean`, `KPSelmerDescent.lean`, `KPSelmerTwist.lean`, `KPTwistSelmerDescent.lean`, `KPTwistSelmerFinite.lean`, `KPTwistSelmerGroup.lean`, `KPTwistSelmerLocal.lean`, `TauHilbertLocal.lean`, `ZywinaAssembly.lean`, `ZywinaIsogenyDescent.lean`, `ZywinaKill.lean`, `ZywinaKillHilbert.lean`, `ZywinaLocalBridge.lean`, `ZywinaLocalImages.lean`, `ZywinaPhiHat.lean`, `ZywinaRegionsGood.lean`, `ZywinaRegionsLocal.lean`, `ZywinaSelmer.lean`, `ZywinaSelmerPhi.lean`
 
-**In progress, not included:** `KPBlueprint`, `KPSelmerDescent`, `KPSelmerTwist`, `KPTwistSelmerDescent`, `KPTwistSelmerFinite`, `KPTwistSelmerGroup`, `KPTwistSelmerLocal`. These files belong to the blueprint of Zywina's route described below.
+Docstrings in the Zywina-route files refer to development steps 6–14 and blueprint parts A–F. Step 6 is `KPBlueprint`; step 7 is `KPSelmerDescent`, `KPSelmerTwist` and `ZywinaIsogenyDescent`; step 8 is the `KPTwistSelmer*` files and `ZywinaLocalImages`; step 9 is `ZywinaSelmer`; step 10 is `ZywinaPhiHat`; step 11 is `ZywinaAssembly`; step 12 is `TauHilbertLocal`; step 13 is the `ZywinaRegions*` files; step 14 is the `ZywinaKill*` files.
 
-**Library layout.** The modules live under `Mathproof.Manin72Full.*`. The classical-axiom registry is at the library path `Mathproof.LibraryBridges.Claude`, a legacy namespace name kept in import lines. Several files also import modules from the main library that are not copied here: `Mathproof.Manin72Arithmetic`, `Mathproof.ManinKPAnalytic`, `Mathproof.ManinKPAssemble`, `Mathproof.ManinKPDenef` and `Mathproof.ManinKPEllipticFixed`. These carry the earlier reduction and the statement scaffolding.
+**Library layout.** The modules live under `Mathproof.Manin72Full.*`. The classical-axiom registry is at the library path `Mathproof.LibraryBridges.Claude`, a legacy namespace name kept in import lines. Several files also import modules from the main library that are not copied here: `Mathproof.Manin72Arithmetic`, `Mathproof.ManinKPAnalytic`, `Mathproof.ManinKPAssemble`, `Mathproof.ManinKPDenef`, `Mathproof.ManinKPEllipticFixed` and `Mathproof.ManinKPTwistRank`. These carry the earlier reduction and the statement scaffolding.
+
+## Zywina route (progress, 2026-12-07)
+
+**Status:** partial. The main theorem below is machine-checked; the final derivation of Zywina's 2-descent counts (3.17) is still open, so (3.17) remains a named hypothesis.
+
+- **Main theorem.** `ManinKP.manin72_zywina (hAP : PrimeAP3NumberField) (h : ZywinaTwoDescentCounts)` gives 7.2. Its `#print axioms` output is `propext`, `Classical.choice`, `Quot.sound`, `siegelFourSquares`. The rank-stability hypothesis is thereby replaced by Kai's prime three-term-progression theorem (arXiv 2306.16983, Prop 13.2) plus Zywina's 2-descent counts (3.17). It is in `Lean/ZywinaAssembly.lean`.
+- **Proved toward (3.17), standard axioms only:**
+  - 2-isogeny descent (φ, φ̂, the Kummer map and its kernel). The rank formula needs E(K)[2] = ℤ/2.
+  - Lemma 3.10: |Sel^φ| = 2.
+  - Lemma 3.9: |Sel^φ̂| = 4 and 2, from Cassels' Selmer ratio (named hypothesis `CasselsSelmerRatio`).
+  - The exact form of Lemma 3.4 (|S₃| = n+1), and Lemma 3.7 from Hilbert reciprocity (named hypothesis `QuadraticReciprocityK`).
+  - Lemmas 2.1(iii), 2.2(i)(ii) and 3.6.
+  - Local image sizes: |K_p^×/□| = 4 at odd p, and size 2 at good primes by a character-sum argument.
+  - Hensel and Hilbert-symbol facts at odd places.
+- **Named classical hypotheses so far:** `PrimeAP3NumberField`, `CasselsSelmerRatio`, `MultiquadraticFrobenius` / `RayClassSplitPrime` (Chebotarev), `WeakApproxSquareClasses`, `QuadraticReciprocityK`, `DyadicSquareClassCount`. They are hypotheses, not axioms.
+- **Open:** Lemmas 3.1 and 3.2, the proof of 3.3(i), and the final derivation of (3.17).
+- **Correction:** the hypothesis `KoymansPaganoRankStability` is Zywina's Theorem 1.2, not Theorem 1.1.
 
 ## Open items
 
-- **`KoymansPaganoRankStability` is an explicit hypothesis.** It states rank stability for every quadratic extension, which is Zywina 2025 (arXiv 2505.16960, v1 preprint), Thm 1.2. It is never an axiom. A formal blueprint of Zywina's route is in progress (the files listed as not included above).
+- **`KoymansPaganoRankStability` is an explicit hypothesis.** It states rank stability for every quadratic extension, which is Zywina 2025 (arXiv 2505.16960, v1 preprint), Thm 1.2. It is never an axiom. The Zywina route above replaces it with `PrimeAP3NumberField` and `ZywinaTwoDescentCounts`. The open part is (3.17).
 - **The Siegel axiom (`siegelFourSquares`) is being worked on.** It is a classical theorem, recorded as a cited axiom for now.
 
 ## Credits
 
 - Peter Koymans and Carlo Pagano: rank stability and Hilbert's tenth problem over rings of integers (arXiv 2412.01768).
 - David Zywina: rank stability for all quadratic extensions (arXiv 2505.16960).
+- Wataru Kai: linear patterns of prime elements in number fields (arXiv 2306.16983).
 - Bjorn Poonen: the rank-stability construction (2002).
 - Alexandra Shlapentokh and Jan Denef: the totally real case.
 - Michael Stoll: the `EllipticCurves` Lean library, giving Mordell–Weil (Apache-2.0).
