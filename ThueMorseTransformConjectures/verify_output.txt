@@ -1,0 +1,6 @@
+(1) A285972(n)=A285960(n-1), 2<=n<=2796187: failures 0
+(2) A286044(n)=b(b(n-2))-b(b(n-3)), 4<=n<=2796186: failures 0
+(3) A003160(n)=A003159(n+1)-(n+1), n<=2796192: failures 0
+(4) positions of 1 in A286044 = A003157, first 699046 ones: failures 0; A003157(n)/n at n=699046: 2796184/699046
+(5) ascent indices of A003160 = A003156 (from 2nd term), first 1398095: failures 0
+(6) A003156=2*A003159-n, A003157=2*A003159+n, n<=1398096: failures 0

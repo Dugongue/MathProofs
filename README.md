@@ -6570,3 +6570,9 @@ H10 over C[z] in fibre dimension 2: components T x G_m (one Pell-type integer, o
 ### EllipticConesOverPolynomialRings
 Over C[z], the weighted cone over an elliptic curve E/C(z) is a fibre-dimension-2 component whose polynomial points carry the whole Mordell-Weil group (rank 68 for Shioda curve), so the principle that each fibre dimension carries one integer holds only for tori and counting integers cannot bound the undecidability threshold. Each point of the line sees only a one-dimensional reduction of the group; reduction-only models are decidable, and the exact missing ingredient for going below 9 is stated. No threshold below 9 is obtained. Written proof, not independently audited. [Package](EllipticConesOverPolynomialRings/)
 <!-- elliptic-cones-20261207:end -->
+
+
+<!-- tmtransform-20261207:start -->
+### ThueMorseTransformConjectures
+Proofs of six OEIS statements about Thue–Morse transforms: Mathar's A285972 = shifted A285960, Yanev's formula for A286044 via A003160, Kimberling's densities for A003157 and A286045, Arndt's ascent conjecture for A003160, and the unproved formulas A003160(n) = A003159(n+1)-(n+1) and A003157(n) = A036554(n)+n. All six lie in the decidable theory of 2-automatic sequences; the key step writes the {011->0}-transform of Thue–Morse as a 2-block coding of Thue–Morse itself. Written proof, not independently audited; every statement re-checked numerically from the OEIS definitions. [Package](ThueMorseTransformConjectures/)
+<!-- tmtransform-20261207:end -->
