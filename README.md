@@ -5983,3 +5983,9 @@ The mod-16 integral Hasse failures of the product x Pell instance pq = r, r^2 - 
 
 On every real algebraic curve in R^N, with arbitrary singularities including tangent branches, a function is a C^∞ restriction iff it is a C^k restriction for every k; the C^∞ criterion is a pure jet condition, via a fully proved flat-extension lemma. Consequently a polynomial system is C^∞-solvable iff it is C^k-solvable for one computable k ≥ k₀, and C^∞, C^ω and Nash germ problems coincide at every point, while the global C^∞ and C^ω problems already differ on the line. Written proof, not independently audited. [Package](SmoothFunctionsOnSingularCurves/)
 <!-- smooth-singular-curves-20261207:end -->
+
+
+<!-- cubic-forms-four-products-20261207:start -->
+### CubicFormsNeedFourProducts
+Any degree-3 polynomial computed by a straight-line program with three products (additions free) has a cubic part with a rational linear factor; the reachable cubic parts are exactly L·(aℓ₁ℓ₂ + bℓ₃ℓ₄). Hence sums of three cubes need four products among straight-line encodings, so the known H_4 encoding is optimal there; encodings with genuine product equations remain open. A side remark narrows defining N with two products to the exact-rank-one case. Written proof, not independently audited. [Package](CubicFormsNeedFourProducts/)
+<!-- cubic-forms-four-products-20261207:end -->
