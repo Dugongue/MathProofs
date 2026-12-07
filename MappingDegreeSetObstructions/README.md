@@ -23,6 +23,8 @@ The natural conjecture is that the mapping degree sets are exactly the computabl
 | 5 | **Conditional reduction.** A fixed inflexible pair with a "unit" 2-sphere would realize every symmetric computably enumerable set containing 0. | conditional; the pair is not constructed |
 | 6 | **Transfer rigidity.** For aspherical targets in dimension n ≥ 3, a nonzero-degree map pulls a ball back to a single ball exactly when it is π₁-surjective. The degrees of split maps X_A # X_B → A # B are exactly D_surj(X_A, A) ∩ D_surj(X_B, B), sandwiched inside D(X_A, A) + D(X_B, A). This recovers the rigidity of T³ # T³, and gives the first mechanism with no built-in multiplicative closure. Onto tori, D_surj is the value set of the cup form on saturated tuples. | proved (split maps); non-split maps open |
 | 7 | **Correction.** AP-rich sets can be primitive, so Lemma AP does not settle the primitive question. | correction |
+| 8 | **Torus value sets die.** D_surj(X, Tⁿ) is finite or a union of ideals, so split degree sets onto Tⁿ # Tⁿ are never primitive. Spare free π₁ in the source (S¹ × S^{n−1} summands) makes D_surj = D. A single Heisenberg (Nil) slice is a binary quadratic value set, closed under p² by composition. | proved |
+| 9 | **Lemma TM.** By Thue–Mahler, the values on primitive vectors of finitely many binary forms of degree ≥ 3 with three distinct linear factors form an infinite primitive set, and so does every subset that is not finite. Such forms can only come from targets of nilpotency class ≥ 3, so dimension ≥ 4; realizing one topologically is open. | proved (number theory); topological realization open |
 
 ## The question this isolates
 
@@ -36,6 +38,7 @@ Infinite non-primitive sets that are not AP-rich do occur: D(CP², CP²) is the 
 
 - [Notes.md](Notes.md): statements, proofs and the analysis of each route.
 - [TransferRigidity.md](TransferRigidity.md): single-ball lemma, sandwich, split maps, torus value sets, open steps.
+- [ValueSets.md](ValueSets.md): torus dichotomy, stabilization, Nil slices, the Thue–Mahler primitivity lemma, and where cubic degree forms can come from.
 
 ## References
 
