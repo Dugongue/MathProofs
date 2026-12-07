@@ -12,12 +12,13 @@ All spaces are simply connected finite complexes. *Y is dominated by X* means th
 | 2 | **Degree-one maps are Σ⁰₁-complete.** For p ≥ 5 and q ≥ p + 3, existence of a map of degree ±1 from a simply connected closed manifold to S² × S^p × S^q is Σ⁰₁-complete. Smallest case: S² × S⁵ × S⁸, dimension 15. | [Proof](Proof.md), §3 |
 | 3 | **Localization does not see it.** In Result 1 there is a family X_{e,t} such that Y is dominated by X_{e,t} exactly when t ∈ W_e, although Y[1/2] and Y[1/3] are always dominated by the localized spaces. | [Proof](Proof.md), §2 |
 | 4 | **No undecidability cutoff for homotopy equivalence.** The mapping-cone transfer from extension problems gives retraction, not equivalence. Equivalence is an orbit problem for an arithmetic group. | [Proof](Proof.md), §1 |
+| 5 | **Exact mapping degree sets.** For symmetric integer matrices G_1, …, G_s there is a simply connected closed manifold M_G whose set of degrees of maps to S² × S^p × S^q is exactly the set of first coordinates of common integer zeros of the quadratic forms. So every fixed nonzero degree is Σ⁰₁-complete, and existence of a map of nonzero degree is many-one equivalent to Hilbert's tenth problem over Q on this family. | [MappingDegreeSets](MappingDegreeSets.md) |
 
 Results 1 and 2 reduce from the extension cutoff of [hexagon:2612.00484](https://hexagonmath.org/abs/2612.00484) (the first undecidable dimension of map extension is the degree of the first relation in rational cohomology). Result 2 uses only the 2-sphere case of that theorem.
 
 ## Context for Result 2
 
-Duan and Wang (*Non-zero degree maps between 2n-manifolds*, arXiv math/0402119) open with the question, for closed oriented manifolds M and L of the same dimension: "can one decide if there is a map f: M → L of degree k ≠ 0?", in particular k = 1. They answer it positively, by explicit criteria on intersection forms, for (n−1)-connected 2n-manifolds and for maps from 4-manifolds to simply connected 4-manifolds. Result 2 shows that for k = ±1 no algorithm exists in general, even among simply connected manifolds and with a fixed target. The targets here are not highly connected, so there is no conflict with their criteria. Nonzero degree remains open.
+Duan and Wang (*Non-zero degree maps between 2n-manifolds*, arXiv math/0402119) open with the question, for closed oriented manifolds M and L of the same dimension: "can one decide if there is a map f: M → L of degree k ≠ 0?", in particular k = 1. They answer it positively, by explicit criteria on intersection forms, for (n−1)-connected 2n-manifolds and for maps from 4-manifolds to simply connected 4-manifolds. Result 2 shows that for k = ±1 no algorithm exists in general, even among simply connected manifolds and with a fixed target. The targets here are not highly connected, so there is no conflict with their criteria. Result 5 treats nonzero degree: on the same family it is exactly Hilbert's tenth problem over Q.
 
 ## The two rigidity ideas
 
@@ -29,7 +30,7 @@ Duan and Wang (*Non-zero degree maps between 2n-manifolds*, arXiv math/0402119) 
 - With the 2-sphere as target, unspecified domination is trivially true on the extension instances: send one variable sphere by the identity.
 - The targets S², S^{2k}, CP^n and S² × S² do not satisfy the hypothesis of Result 1.
 - The target S² × S^m is not rigid for degree-one maps under this construction.
-- Maps of nonzero degree are not covered: degree D gives only a rational solution.
+- Maps of nonzero degree give only rational solutions; Result 5 makes this exact.
 
 ## Caveat on Result 4
 
@@ -38,7 +39,8 @@ Decidability of homotopy equivalence for simply connected finite complexes is ar
 ## Open
 
 - Domination among complexes of dimension at most 4.
-- Maps of nonzero degree; smaller dimensions and other targets in Result 2.
+- Smaller dimensions and other targets in Results 2 and 5.
+- Whether every computably enumerable set containing 0 is a mapping degree set, and whether a single manifold pair can have a non-computable degree set.
 - A cutoff theorem for unspecified domination, and the version after inverting a finite set of primes.
 - Whether rational homotopy equivalence is decidable. It contains isomorphism of finite-dimensional graded-commutative Q-algebras, and the sources we found disagree on whether that is settled.
 
@@ -48,4 +50,5 @@ Retraction with a specified inclusion is treated in [ManinExtensionProgram](../M
 
 ## Files
 
-- [Proof.md](Proof.md): statements and proofs.
+- [Proof.md](Proof.md): statements and proofs of Results 1 to 4.
+- [MappingDegreeSets.md](MappingDegreeSets.md): Result 5.

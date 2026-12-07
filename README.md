@@ -5461,7 +5461,7 @@ Four prose proofs give consequences of Czupor’s published Lean results. [Dense
 
 
 <!-- homotopy-domination-degree-one:start -->
-- [Homotopy domination and degree-one maps are undecidable](HomotopyDominationAndDegreeOne/README.md). For simply connected finite complexes, "is Y a homotopy retract of X" with no inclusion given is computably enumerable complete, already for Y = S² × S³; existence of a degree-one map between simply connected closed manifolds is computably enumerable complete, already onto S² × S⁵ × S⁸. Homotopy equivalence has no such cutoff. Informal written proofs, checked once independently, not refereed.
+- [Homotopy domination and degree-one maps are undecidable](HomotopyDominationAndDegreeOne/README.md). For simply connected finite complexes, "is Y a homotopy retract of X" with no inclusion given is computably enumerable complete, already for Y = S² × S³; existence of a degree-one map between simply connected closed manifolds is computably enumerable complete, already onto S² × S⁵ × S⁸. [Exact mapping degree sets](HomotopyDominationAndDegreeOne/MappingDegreeSets.md): the degrees of maps onto this target are the first coordinates of integer zeros of quadratic forms, so every fixed nonzero degree is undecidable and nonzero degree is equivalent to Hilbert's tenth problem over Q on this family. Homotopy equivalence has no such cutoff. Informal written proofs, checked once independently, not refereed.
 <!-- homotopy-domination-degree-one:end -->
 
 
