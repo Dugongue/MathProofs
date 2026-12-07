@@ -6117,3 +6117,9 @@ Extends FrickeTwistsSeventeenHasseFailures: a full 2-descent for Fricke twists C
 ### TwistedFormsAndRigidEntireWitnesses
 For Hilbert's tenth problem over entire functions, actions of arbitrary (possibly non-split) connected algebraic groups over C(z) move witnesses with fixed jets, which rules out all forms of affine homogeneous spaces and twisted affine quadrics as carriers of rigid exponential witnesses. Twisted Danielewski surfaces u^2 - d(z)v^2 = p(z,w) with squarefree d, whose split symmetries do not descend, are ruled out by a norm-splitting argument on the double cover t^2 = d(z). Written proof, not independently audited. [Package](TwistedFormsAndRigidEntireWitnesses/)
 <!-- twisted-forms-witnesses-20261207:end -->
+
+
+<!-- pell-exponential-links-20261207:start -->
+### PellExponentialLinksOverPolynomialRings
+The least generic fibre dimension in which Hilbert's tenth problem over C[z] is undecidable is at most the least undecidable number of integer unknowns over Z: 11 unconditionally, 9 conditional on a 2026 preprint of Z.-W. Sun. Scaled Pell tori a^2 - z(z - beta)b^2 = 1 let one impose Pell-exponential links between torus indices with no extra fibre dimension, while a rank bound shows that each fibre dimension carries at most one free integer. Written proof, not independently audited. [Package](PellExponentialLinksOverPolynomialRings/)
+<!-- pell-exponential-links-20261207:end -->
