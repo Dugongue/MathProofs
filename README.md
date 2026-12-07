@@ -5777,3 +5777,9 @@ Divided-difference criterion for C^k restrictions at every point of every plane 
 ### ProductPellBrauerManinAndDivisorClasses
 Product × Pell stratum of three-product systems: the earlier Hasse failure is an integral Brauer–Manin obstruction (three quaternion algebras); 2-adic order law for prime divisors of Pell terms (primes ≡ 5, 7 mod 8 never divide, every prime ≡ 3 mod 8 does); complete solvability criterion for pq = r, r² − 2t² = 1, p ≡ a (mod m), 2^e | t (solvable iff e ≤ 1 or a ≡ ±1 mod gcd(m, 2^{e+2})); new mod-16 Hasse failures not explained by the quaternion group. H_3 overall remains open. Written proof, not independently audited. [Package](ProductPellBrauerManinAndDivisorClasses/)
 <!-- product-pell-brauer-manin-20261207:end -->
+
+
+<!-- entire-solutions-trdeg-one-20261207:start -->
+### EntireSolutionsOfTranscendenceDegreeOne
+Hilbert's tenth problem over entire functions O(C), one variable: entire solutions of transcendence degree 1 exist only over rational fibres with ≤ 2 punctures (A¹ or a torus) — hyperbolic fibres force algebraic sections (big Picard for families, Imayoshi/Noguchi); A¹ and split-torus cases decided by jet criteria; all entire solutions of the Pell equation a² − (z² − 1)b² = 1 classified (a = ±cosh Φ, Φ = nτ + sinh τ·k(cosh τ)), so Denef's evaluation step fails in O(C). For curve-fibre systems without torus components, O(C)-solvability = Q̄[z]-solvability. Decidability of H10 over O(C) remains open. Written proof, not independently audited. [Package](EntireSolutionsOfTranscendenceDegreeOne/)
+<!-- entire-solutions-trdeg-one-20261207:end -->
