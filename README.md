@@ -5538,3 +5538,9 @@ The first version of [PolynomialMappingDegreeSets](PolynomialMappingDegreeSets) 
 <!-- mapping-degree-set-obstructions:start -->
 - [Which sets of integers are mapping degree sets? Obstructions and reductions](MappingDegreeSetObstructions/README.md). Sphere-and-Whitehead-product gadgets only give unions of ideals; an infinite "primitive" degree set needs inflexible but weakly flexible manifolds; connected-sum operations on such sets only give finite or progression-rich sets, so never {0} ∪ primes; no primitive sets in dimension 2 or for simply connected 4-manifolds. Isolates the open question whether any infinite primitive degree set exists. Elementary written proofs, self-checked, not refereed; main question open.
 <!-- mapping-degree-set-obstructions:end -->
+
+<!-- few-left-unknowns-three-to-five:start -->
+### Few left unknowns, 3 ≤ r ≤ 5
+
+[FewLeftUnknownsThreeToFive](FewLeftUnknownsThreeToFive): integer bilinear systems with r left unknowns. BLIN_1 is in P and BLIN_2 is NP-hard, so r = 3–5 are NP-hard. Deciding BLIN_3 would decide sums of three cubes, and curve-level effectivity (effective Mordell, Siegel, abc) does not suffice. BLIN_3 is stratified, with a Hasse principle on its main stratum in the linear cases. Pell-orbit encodings cannot read the exponent as an integer at r = 3. Sun–Xie cannot be re-encoded to five without a new sign gadget. None of r = 3, 4, 5 is settled. Informal written proofs, not independently audited.
+<!-- few-left-unknowns-three-to-five:end -->
