@@ -6008,3 +6008,9 @@ Entire solutions of a² − d(z)b² = 1 carry integer winding numbers; this pack
 ### PolynomialPointsOnTwistedTori
 Polynomial points on a non-split norm-one torus a^2 - d(z)b^2 = 1 over Qbar(z), cut out by any affine model, form a computable finite union of cosets in the group of norm-one S-units: the jet conditions at bad points are t-adic balls, hence semilinear in the exponents, not Skolem-type. Their existence is decidable, and with the cited hyperbolic-component inputs H10 over C[z] is decidable for systems with generic fibre of dimension at most one, so Denef-type undecidability needs fibre dimension two. Written proof, not independently audited. [Package](PolynomialPointsOnTwistedTori/)
 <!-- twisted-tori-points-20261207:end -->
+
+
+<!-- mixed-euler-circle-bundles-20261207:start -->
+### MixedEulerClassCircleBundlesDegreeDichotomy
+For circle bundles N over Σ_g × T^{2k} with Euler class e = m[Σ] + ω₀ + (mixed term) and ω₀ nondegenerate, the top power e^{k+1} decides degree sets: if e^{k+1} ≠ 0 then D(M,N) is finite for every source M (modulo Brooks–Goldman), and if e^{k+1} = 0 explicit shear-and-scale self-maps give infinitely many self-degrees. Consequently no such bundle realises Z_{≤1} as a mapping degree set. Written proof, not independently audited. [Package](MixedEulerClassCircleBundlesDegreeDichotomy/)
+<!-- mixed-euler-circle-bundles-20261207:end -->
