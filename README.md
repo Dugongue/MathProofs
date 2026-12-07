@@ -5970,3 +5970,9 @@ Three product constraints over Z with six independent argument forms (e.g. pq = 
 ### SectionsWithFiniteMonodromyOverCurves
 Continuous sections of relative-dimension-one algebraic families over a curve reduce to one equation in the quotient of the total-space group by the centraliser of the fibre group. With finite monodromy this quotient is virtually free or virtually a surface group, and the Dahmani–Guirardel algorithm decides section existence over any base curve with any number of degenerate fibres (finiteness of monodromy is itself decidable; it holds automatically over elliptic bases without degenerations). Infinite monodromy remains open. Written proof, not independently audited. [Package](SectionsWithFiniteMonodromyOverCurves/)
 <!-- sections-finite-monodromy-20261207:end -->
+
+
+<!-- pell-order-four-20261207:start -->
+### ProductPellOrderFourDescentObstruction
+The mod-16 integral Hasse failures of the product x Pell instance pq = r, r^2 - 2t^2 = 1, 4 | t, p = a mod m (a = +-7 mod 16), invisible to quaternion algebras, are explained by an order-4 cyclic class built from Q(zeta_16)^+ on the two mu_2-descent torsors carrying all integral points. The earlier quaternion class (r+1, p) is shown to be transcendental, so both obstructions are transcendental integral Brauer-Manin obstructions; whether the obstruction exists on the original surface without descent is left open. Written proof, not independently audited. [Package](ProductPellOrderFourDescentObstruction/)
+<!-- pell-order-four-20261207:end -->
