@@ -58,6 +58,12 @@ very general abelian 4-fold or 6-fold with quaternionic multiplication by a maxi
   characteristic by a new construction x₀H + g(x′); the char-0 bound dim F₁ ≤ N − 3 for d ≥ N fails in
   characteristic p on q-bic hypersurfaces, after Cheng arXiv:2307.06160; Fermat-type constructions fail when p | d).
   The characteristic-p non-reducedness question (unconditional ν ≠ 0) stays open.
+- [SecondProofAndLines.md](SecondProofAndLines.md) (fifth pass): an independent second proof for every field of
+  characteristic 0 (universal linear section over a Grassmannian, Deligne's fixed-part theorem, Hilbert
+  irreducibility; no Hecke-finiteness step), nilpotents of every order over every char-0 field, the minimal witness
+  dimension over ℝ is exactly 8; a further kill for ν (split Grothendieck groups of additive motive categories); and
+  smooth hypersurfaces of degree q+1 in P^N, N ≥ 4, with nowhere generically reduced F₁ in characteristic p, so d < N
+  happens there.
 
 ## Characteristic p
 

@@ -23,6 +23,27 @@ only the overview PDF says the Lean closes them.
 characteristic 0 no regular centres (except in weak factorization), F-finite residue fields required, semistable
 reduction over one-dimensional bases only, nothing for non-reduced schemes.
 
+## Fifth pass: the questions left by the fourth
+
+| Result | Status | File |
+|---|---|---|
+| The det_3 orbit closure is not normal over F̄₂ (hence neither is per_3's); the scheme stabiliser of det_m is smooth in every characteristic; exceptional primes E(m) ⊆ {p ≤ a·m²}, so E(3) ⊆ {3,5,7,11,13,17}; char 3 reduced to a finite linear system | PROVED (char 3 OPEN) | [OrbitClosuresFifthPass.md](OrbitClosuresFifthPass.md) |
+| e_HK(det_m) ≤ m²/(2m−1); F-signature and Hilbert–Kunz multiplicity cannot separate VNP from VP_ws | PROVED (no-go) | OrbitClosuresFifthPass.md §5 |
+| H10 over the Tate algebra K⟨z⟩ is undecidable for every complete discretely valued K; its complement is not c.e. | PROVED given Denef | [DecidabilityFifthPass.md](DecidabilityFifthPass.md) §1 |
+| The characteristic-p Thue problem is decidable; BLIN_2(F_q[T]) is decidable for every q | PROVED given Mason–Silverman | DecidabilityFifthPass.md §2 |
+| Th_∃2(F_q(t)) ≡_T (rank > 0 for elliptic curves) ⊕ (points on genus-one curves), so BLIN_3(F_q(t)) too; decidable under Tate's conjecture plus Manin's theorem for p-primary classes | PROVED / CONDITIONAL | DecidabilityFifthPass.md §3 |
+| Second independent proof that K₀(Var_k) is not reduced for every char-0 field; nilpotents of every order; minimal witness dimension over ℝ is exactly 8 | PROVED on cited inputs | [GrothendieckRingNotReduced/SecondProofAndLines.md](../GrothendieckRingNotReduced/SecondProofAndLines.md) |
+| Smooth hypersurfaces in characteristic p with nowhere generically reduced F₁ and d < N: degree q+1 in every P^N, N ≥ 4 (e.g. a quartic in P⁵ over F̄₃) | PROVED | same, §3 |
+| Liang's non-invariance of weak approximation over function fields; an unconditional 3-fold version (Creutz–Voloch replaces Stoll's conjecture); effectivity of Poonen's undecidability for p ≥ 5 without Szpiro/Kim | PROVED given Tian and cited | [ChateletFunctionFields/NonInvariance.md](../ChateletFunctionFields/NonInvariance.md) |
+
+Corrections to fourth-pass files are noted at the top of ComplexityCharP.md, DecidabilityFourthPass.md and
+ChateletFunctionFields/WeakApproximation.md.
+
+Open after the fifth pass: normality of the det_3 orbit closure over F̄₃ (and p = 5, …, 17); Manin's theorem for
+p-primary classes over F_q(t) (computability of flat Selmer groups), the last input for BLIN_3(F_q(t)); an
+unconditional monoid-ring-valued invariant of K₀(Var) in characteristic p; non-reduced F₁ with d < N when d − 1 is
+not a power of p; statement (N′) for a smooth hypersurface beyond étale-Brauer–Manin over F_q(B).
+
 ## Fourth pass: other research areas
 
 | Result | Status | File |

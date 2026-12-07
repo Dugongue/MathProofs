@@ -1,5 +1,7 @@
 # Resolution × algebraic complexity, GCT and tensor isomorphism in characteristic p (fourth pass)
 
+> **Correction (fifth pass).** The results table overstated §2: it said the exceptional set E(m) is *exactly* the set of primes where the rank condition fails. Prop. 2.3 proves only that normality implies det^a ∈ W_D, so the rank test certifies non-normality but does not characterise E(m). The proofs in §2.3 are unaffected. See [OrbitClosuresFifthPass.md](OrbitClosuresFifthPass.md), which also proves that the det_3 orbit closure is not normal over F̄₂.
+
 Status labels as in ResolutionFallout/README.md. "AUD" = ResolutionFallout/StatementAudit.md, "OV" = overview.pdf (lit/). Papers in
 the literature cited below (Kumar 1007.1695; Bürgisser–Ikenmeyer 1511.02927 = "BI";
 Mustață–Takagi–Watanabe math/0411170 = "MTW"; Chatzistamatiou–Rülling 0911.3599 = "CR"; BIP 1604.06431; HL 1512.02437;

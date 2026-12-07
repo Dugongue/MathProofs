@@ -65,11 +65,17 @@ No resolution of singularities is used.
   free abelian group action (exact criterion for points and local solubility, Hasse principle over F_q(t)); a sharp
   reduction of "smooth hypersurface beyond étale-Brauer–Manin over F_q(B), g(B) ≥ 1" to a curve-avoidance statement;
   kills of monomial diagonal twists and a Frobenius-transport route; partial progress on the effectivity gap.
+- [NonInvariance.md](NonInvariance.md) (fifth pass): Liang's Theorem 3.1 over every global function field of odd
+  characteristic (explicit: y² − az² = x⁴ + 2tx² + t over F_q(t), L = k(√(t² − t))); an unconditional 3-fold whose
+  rational points are dense in the Brauer–Manin set over k but not over a quadratic L (Creutz–Voloch replaces Stoll's
+  conjecture); Corollary B's effectivity for p ≥ 5 from Buium–Voloch alone; birational invariance of Brauer–Manin
+  density for surfaces; the corrected statement of the hypersurface reduction.
 
 ## Open
 
-- Liang's non-invariance of weak approximation under ground-field extension over these fields (needs a
-  function-field version of his Theorem 3.1).
+- (N′): a smooth pointless hypersurface over F_q containing no curve birational to a Frobenius twist of a given
+  pointless curve B with simple Jacobian (would give a smooth hypersurface beyond étale-Brauer–Manin over F_q(B)).
+- Effectivity of Poonen's construction for p = 3; Wu's version of non-invariance for every separable L/k.
 - A computable bound for k-points on non-isotrivial regular, non-smooth curves over k from sources read in full, or
   the primary texts of Szpiro and Kim.
 - The analogue over F_q(t) of Poonen's question on smooth hypersurfaces.

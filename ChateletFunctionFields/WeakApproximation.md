@@ -1,5 +1,7 @@
 # Weak approximation for Châtelet surfaces over global function fields, and related questions (fourth pass)
 
+> **Correction (fifth pass).** §B.3 states an "iff" that is wrong: it requires the twist class to be geometric, which is forced only when the base curve B has an F_q-point; a constant class over a pointless curve also gives candidates. The direction actually used, (L) + (N) ⇒ Hasse failure, holds. The corrected, group-free statement is in [NonInvariance.md](NonInvariance.md) §B.
+
 Informal mathematics only; nothing machine-checked. Status labels as in ResolutionFallout/README.md. No result here uses the Resolution project.
 
 ## Results table

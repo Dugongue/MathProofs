@@ -1,5 +1,7 @@
 # Decidability over function fields and non-archimedean rings (fourth pass)
 
+> **Corrections (fifth pass).** (1) §4.2: the reduction of BLIN_2(F_q[T]) to a Thue problem missed even q (inseparable and Artin–Schreier quadratic forms); the gap is closed, and BLIN_2(F_q[T]) is proved decidable for every q, in [DecidabilityFifthPass.md](DecidabilityFifthPass.md) §2. (2) §3.2: the remark that affinoid algebras look closer to the decidable side is false: H10 over the Tate algebra is undecidable and its complement is not c.e. (DecidabilityFifthPass.md §1). Prop. 4 itself stands.
+
 Informal proofs, self-checked, not audited. Literature: the literature cited below and the first-pass files in the literature cited below. Notation: BLIN_r(R) = given A_1, …, A_r ∈ k_0^{p×N}, c ∈ k_0^p (k_0 a computable coefficient ring inside R), decide ∃x ∈ R^r ∃y ∈ R^N with M(x)y = c, M(x) = Σ x_i A_i. H_n(R) = linear system plus n constraints l_i·l'_i = l''_i with affine forms. H10_n(R) = finite systems of polynomial equations in n unknowns. Th_∃n(K) = existential L_ring(k_0)-sentences with at most n quantifiers (AF26 convention, `arxiv-arXiv:2601.17395` l.101-104).
 
 ## Results
