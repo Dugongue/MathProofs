@@ -6528,3 +6528,9 @@ Tower principle for entire solutions. Let X → Y → C be a tower where X → Y
 ### CommutingCompositionRungOverEntireFunctions
 Hilbert's tenth problem over the ring of entire functions becomes undecidable with the composition operator f -> f(z^2 + z), and more generally f -> f(P) for any algebraic P of degree at least 2 with a fixed point of root-of-unity multiplier, and for Chebyshev polynomials. The commuting equation f(P) = P(f) is quantifier-free, its entire solutions are the iterates of P (Baker growth argument, Ritt, Boettcher), and at a parabolic fixed point the iteration count is a Taylor coefficient. General P stays open. Written proof, not independently audited. [Package](CommutingCompositionRungOverEntireFunctions/)
 <!-- commcomp-20261207:end -->
+
+
+<!-- frobenius-witt-20261207:start -->
+### FrobeniusAloneOverWittVectors
+Hilbert's tenth problem over the Witt vectors W(Z) with Frobenius F_2 alone, with no Verschiebung, is Sigma^1_1-complete, and so is the p-typical case W_{p^inf}(Z) with F, for every prime p. The proof certifies that an unknown multiple tN* of the eigenvector N* is nonzero, uses ratios to pass to rational sequences with the shift, and forces integrality with an Archimedean countdown. It also shows why Frobenius cannot define V(1), and why the method degenerates over Z_p. Written proof, not independently audited. [Package](FrobeniusAloneOverWittVectors/)
+<!-- frobenius-witt-20261207:end -->
