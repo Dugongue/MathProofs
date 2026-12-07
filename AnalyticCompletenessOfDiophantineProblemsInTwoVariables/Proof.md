@@ -1,6 +1,6 @@
 # Σ¹₁-complete Diophantine problems over rings of entire functions in two variables
 
-Status: written proof, not independently audited.
+Status: internally audited by adversarial re-derivation on 2026-12-07; not human-reviewed. Theorems 1, 2 and Corollary 6 verified; Theorems 3, 4 verified as implications; Proposition 5 verified with a clarified reading. Changes are marked "Corrected:".
 
 ## 0. Setting
 
@@ -15,6 +15,8 @@ Languages (always with $0,1,+,\cdot$):
 $\mathrm{H10}(\mathcal R,L)$ is the set of finite systems of polynomial equations with coefficients in $\mathbb Z[L]$ that have a solution in $\mathcal R$. Equivalently (since $\mathcal R$ is an integral domain), the set of positive-existential $L$-sentences true in $\mathcal R$.
 
 $\Sigma^1_1$ is the first level of the analytical hierarchy. By Kleene, $\mathrm{IF}=\{e:\ T_e\text{ has an infinite path}\}$ is $\Sigma^1_1$-complete under many-one reductions, where $T_e\subseteq\mathbb N^{<\mathbb N}$ ranges over computable trees.
+
+Corrected: the family $(T_e)$ must be uniformly computable (membership of $\sigma$ in $T_e$ decidable uniformly in $e,\sigma$), otherwise $\mathrm{Succ}_{T_e}$ below is not uniformly decidable. Take, for a $\Sigma^1_1$ set $A=\{e:\exists f\,\forall n\,R(e,f\restriction n)\}$ with $R$ computable (Kleene normal form), $T_e=\{\sigma:\forall\tau\sqsubseteq\sigma\ R(e,\tau)\}$; then $e\in A$ iff $T_e$ has an infinite path, and the reduction below is applied to this family.
 
 ## 1. Results
 
@@ -40,7 +42,9 @@ so (E) implies that $\mathrm{H10}(\mathcal O(\mathbb C^2),L_0)$ is $\Sigma^1_1$-
 
 Then $\mathrm{H10}(\mathcal O(\mathbb C),\{z\})$ is $\Sigma^1_1$-complete.
 
-**Proposition 5 (coupling is necessary for the method).** Assume (H$_I$). Let PW be the class of systems "there is $W\in\mathcal O(\mathbb C)^k$ with $Q_1(z,W),\dots,Q_r(z,W)\in I_{\mathbb N}$", $Q_i\in\mathbb Z[\sqrt2][z,w]$. Solvability of PW-systems is $\Pi^0_2$-complete.
+**Proposition 5 (coupling is necessary for the method).** Let PW be the class of systems "there is $W\in\mathcal O(\mathbb C)^k$ with $Q_1(z,W),\dots,Q_r(z,W)\in I_{\mathbb N}$", $Q_i\in\mathbb Z[\sqrt2][z,w]$. Solvability of PW-systems is $\Pi^0_2$-complete.
+
+Corrected: the original put "Assume (H$_I$)" in front. The $\Pi^0_2$-completeness of PW-solvability is unconditional (it is a statement about the set of tuples $(Q_1,\dots,Q_r)$). (H$_I$) is needed only to read PW-systems as instances of $\mathrm{H10}(\mathcal O(\mathbb C),\{z\})$. The sentence below is a heuristic about one syntactic class, not a theorem about all uncoupled methods.
 
 So evaluation by divisibility and interpolation, even with integrality on $\mathbb N$, give only $\Pi^0_2$ when the values at different points are not coupled. In one variable, the quotient $\mathcal O(\mathbb C)/(\sin\pi z)$ is the product $\prod_{n\in\mathbb Z}\mathbb C$ of fields, whose Diophantine theory is decidable factor by factor. The second variable makes the quotient $\mathcal O(\mathbb C^2)/(\sin\pi z_2)\cong\prod_n\mathcal O(\mathbb C)$, a product of rings with undecidable Diophantine theory, and the crossing lines give the coupling.
 
@@ -50,7 +54,7 @@ So evaluation by divisibility and interpolation, even with integrality on $\math
 
 **Proposition 2.1.** For $K\in\{\mathbb C,\mathbb C_p\}$ and a language whose extra constants have computable Taylor coefficients, $\mathrm{H10}(\mathcal O(K^2),L)\in\Sigma^1_1$. The same holds for $\mathcal O(K)$.
 
-*Proof.* $K$ is a computable Polish space ($\mathbb Q(i)$ resp. $\overline{\mathbb Q}$ dense, with computable metric). A tuple of entire functions is coded by its Taylor coefficient arrays, an element of Baire space. "The code converges on every polydisc" is arithmetical in the code. For an identity $P(z,X)=0$, each Taylor coefficient of $P(z,X)$ is an absolutely convergent series computable from the codes, and its vanishing is arithmetical. Solvability is "there exists a code with an arithmetical property", which is $\Sigma^1_1$. $\square$
+*Proof.* $K$ is a computable Polish space ($\mathbb Q(i)$ resp. $\overline{\mathbb Q}$ dense, with computable metric). A tuple of entire functions is coded by its Taylor coefficient arrays, an element of Baire space. "The code converges on every polydisc" is arithmetical in the code. For an identity $P(z,X)=0$, each Taylor coefficient of $P(z,X)$ is a finite polynomial expression (Cauchy product) in the coefficients of the codes and of the constants, and its vanishing is $\Pi^0_1$ in the codes. (Corrected: the original said "absolutely convergent series"; the coefficients of a product of power series are finite sums. Harmless.) Solvability is "there exists a code with an arithmetical property", which is $\Sigma^1_1$. $\square$
 
 ## 3. Structure of the rings
 
@@ -69,7 +73,7 @@ In both cases $s_j=s(z_j)$ is in the language (complex: $s_j=q_j-1$).
 $$F=f_0(z_1)L_0(z_2)+\sum_{n\ne0}f_n(z_1)L_n(z_2)(z_2/n)^{k_n}.$$
 On the bidisc of radius $\rho$, every term with $|n|\ge2\rho$ is bounded by $2^{-|n|}$, so the series converges locally uniformly and $F$ is entire. $F(z_1,m)=f_m(z_1)$.
 
-*Proof, $p$-adic.* Let $c_n=\prod_{m\ne n}(1-p^{m-n})$ (convergent) and $L_n(w)=s(w)/((1-p^nw)c_n)$. Then $L_n(a_n)=1$ and $L_n(a_m)=0$ for $m\ne n$. By multiplicativity, $|L_n|_r=|s|_r/(|1-p^nw|_r|c_n|)\le|s|_r$, because $|1-p^nw|_r=\max(1,p^{-n}r)\ge1$, and each factor of $c_n$ has absolute value $1$ ($m>n$) or $p^{n-m}>1$ ($m<n$). Choose $k_n$ with $|f_n|_{p^{n/2}}\,p^{-nk_n/2}\le p^{-n}$ and put $F=\sum_nf_n(z_1)L_n(z_2)(p^nz_2)^{k_n}$. The factor $(p^nw)^{k_n}$ equals $1$ at $a_n$. For $r\le p^{n/2}$ the $n$-th term has Gauss norm at most $|f_n|_r|s|_r(p^{-n}r)^{k_n}\le|s|_r\,|f_n|_{p^{n/2}}p^{-nk_n/2}\le|s|_rp^{-n}$. So for each $r$ the terms tend to $0$ in $|\cdot|_r$, and the ultrametric series converges to an entire function. $\square$
+*Proof, $p$-adic.* Let $c_n=\prod_{m\ne n}(1-p^{m-n})$ (convergent) and $L_n(w)=s(w)/((1-p^nw)c_n)$. Then $L_n(a_n)=1$ and $L_n(a_m)=0$ for $m\ne n$. By multiplicativity, $|L_n|_r=|s|_r/(|1-p^nw|_r|c_n|)\le|s|_r$, because $|1-p^nw|_r=\max(1,p^{-n}r)\ge1$, and each factor of $c_n$ has absolute value $1$ ($m>n$) or $p^{n-m}>1$ ($m<n$). For $n\ge1$ choose $k_n$ with $|f_n|_{p^{n/2}}\,p^{-nk_n/2}\le p^{-n}$, and put $k_0=0$ (Corrected: for $n=0$ the condition cannot be met by any $k_0$; one term does not affect convergence). Put $F=\sum_nf_n(z_1)L_n(z_2)(p^nz_2)^{k_n}$. The factor $(p^nw)^{k_n}$ equals $1$ at $a_n$. For $r\le p^{n/2}$ the $n$-th term has Gauss norm at most $|f_n|_r|s|_r(p^{-n}r)^{k_n}\le|s|_r\,|f_n|_{p^{n/2}}p^{-nk_n/2}\le|s|_rp^{-n}$. So for each $r$ the terms tend to $0$ in $|\cdot|_r$, and the ultrametric series converges to an entire function. $\square$
 
 **(R3$'$) Division by $s_2$.** If $G\in\mathcal R$ vanishes on every line $z_2=d$, $d\in D$, then $G\in s_2\mathcal R$.
 
@@ -84,6 +88,8 @@ On the bidisc of radius $\rho$, every term with $|n|\ge2\rho$ is bounded by $2^{
 
 * $\kappa(c)$: "$c$ is constant". Complex: $c\in\{0,1\}$ or ($c$ and $c-1$ are units), correct by Picard's little theorem. $p$-adic: $c=0$ or $c$ is a unit, correct because a nonconstant entire function over the algebraically closed complete field $\mathbb C_p$ has a zero (Newton polygon), so the units are the nonzero constants.
 * $\zeta(c)$: "$c\in\mathbb Z$". Complex: $\kappa(c)\wedge\exists Q\ (q-1=(z-c)Q)$. For constant $c$, $z-c$ divides $e^{2\pi iz}-1$ iff $e^{2\pi ic}=1$ iff $c\in\mathbb Z$. $p$-adic: $\kappa(c)\wedge\exists X,Y,Q\ \big(X^2-(z^2-1)Y^2=1\ \wedge\ Y-c=(z-1)Q\big)$. By Garcia-Fritz–Pasten (arXiv 1411.7109, Theorem 4.1, valid for every integral domain $R$ of characteristic $\ne2$ with a non-archimedean absolute value; for $R=\mathbb C_p$ this is the case of Lipshitz–Pheidas) the entire solutions of the Pell equation are $(\pm x_n,y_n)$, $n\in\mathbb Z$, with $x_n+y_n\sqrt{z^2-1}=(z+\sqrt{z^2-1})^n$. From $y_n=\sum_k\binom n{2k+1}z^{n-2k-1}(z^2-1)^k$ we get $y_n(1)=n$, and $y_{-n}=-y_n$. So $Y(1)$ ranges exactly over $\mathbb Z$.
+
+Audit note (2026-12-07). Theorem 4.1 of arXiv 1411.7109 was read at the source: for an integral domain $R$ with a non-archimedean absolute value and $\mathrm{char}\,R\ne2$, the only solutions in $A_R$ (power series with $|c_n|r^n\to0$ for every $r$, i.e. entire functions when $R=\mathbb C_p$) of $X^2-(t^2-1)Y^2=1$ are $(\pm x_n,y_n)$. This matches the use. Independent re-derivation: put $z=(t+t^{-1})/2$, so $\sqrt{z^2-1}=(t-t^{-1})/2$; for entire $X,Y$ the function $h=X+Y\sqrt{z^2-1}$ is analytic on $\mathbb C_p^\times$ and $h(t)h(t^{-1})=X^2-(z^2-1)Y^2=1$. A unit of the ring of Laurent series converging on $\mathbb C_p^\times$ has a single dominant term at every radius (two tying terms give a zero on that circle), hence is $at^n$; then $h(t)h(t^{-1})=a^2=1$. So $h=\pm t^n$, $Y=\pm y_n=y_{\pm n}$.
 
 Disjunctions of systems are systems in a domain: $\{A_i=0\}_i\vee\{B_j=0\}_j$ iff $A_iB_j=0$ for all $i,j$.
 
@@ -104,7 +110,7 @@ is decidable, uniformly in $e$. By the Davis–Putnam–Robinson–Matiyasevich 
 (a) $\zeta^h(F)$, $\zeta^h(W_j)$, $\zeta^h(T_i)$: on every horizontal line of $D$ these are integer constants.
 (b) $\zeta^v(G)$: on every vertical line $z_1=d$, $d\in D$, $G$ is an integer constant.
 (c) $F-G\in(s_2,\ z_1-z_2)$.
-(d) Complex: $(z_2+1+T_1^2+\dots+T_4^2)\cdot P_T(F,G,W)\in(s_2,\ z_1-z_2-1)$. $p$-adic: $P_T(F,G,W)\in(s_2,\ z_1-z_2/p)$.
+(d) Complex: $(z_2+1+T_1^2+\dots+T_4^2)\cdot P_T(F,G,W)\in(s_2,\ z_1-z_2-1)$. $p$-adic: $P_T(F,G,W)\in(s_2,\ pz_1-z_2)$. (Corrected: the original wrote the generator $z_1-z_2/p$, whose coefficient $1/p$ is not in $\mathbb Z[L_p]$. Since $p$ is a unit of $\mathcal R$, $(s_2,pz_1-z_2)=(s_2,z_1-z_2/p)$, so (R3) applies unchanged and the membership is now a system over $\mathbb Z[L_p]$.)
 (e) $F\in(z_1-a_0,\ z_2-a_0)$, where $a_0=0$ (complex) resp. $a_0=1$ ($p$-adic).
 
 Ideal membership is existential ("$=s_2A+(z_1-\lambda)B$ for some $A,B$"), so $\Phi_T$ is a system over $\mathbb Z[L]$, computable from $e$.
