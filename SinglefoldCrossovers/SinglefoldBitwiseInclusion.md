@@ -1,0 +1,47 @@
+# Singlefold binary verification with polynomial-length witnesses
+
+There is a fixed integer polynomial `P(a,b,w₁,…,wᵣ)` of total degree at most four such that for every pair of natural numbers `a,b`, its complete natural witness fibre consists of exactly one tuple if every set bit of `a` is set in `b`, and is empty otherwise. The total binary length of that unique tuple is bounded by a fixed polynomial in the binary length of `(a,b)`. An algorithm can decide the inclusion and produce the tuple on true inputs in deterministic polynomial bit time. These statements concern the construction here. Jingyang Yu's native verifier gives a fixed existential checker with polynomial-length witnesses, and Cantone and Omodeo give singlefold power graphs via elliptic heights and shifted Pell quotients. The proofs below give the length bound for the power graph, then use it to make the complete native-verifier fibre singlefold. [Yu, *A fixed Diophantine verifier for native binary bitwise inclusion*, §§2–4](https://hexagonmath.org/pdf/2612.00279v1) · [Cantone and Omodeo, *Canonical Height Quotients and Exact Witness Transfer*](https://arxiv.org/html/2611.38234v1)
+
+## A short, singlefold power graph
+
+Write `ℓ` for binary length, with `ℓ(0)=1`. For any natural `b,n,c`, put `L=1+ℓ(b)+ℓ(n)+ℓ(c)`. There is a fixed polynomial system for `c=bⁿ`, with `0⁰=1`, whose complete witness fibre on a true instance has one tuple of total length `O(L²)`. On a false instance it has no witnesses. The unique tuple on true inputs is computable in time polynomial in `L`.
+
+Use the graph of `g` from Cantone and Omodeo's Proposition 4.1 as the supplied cutoff system in Theorem 8.3, with one power equation. The graph contains exactly one tuple at each input. Its output satisfies `log g(t) ∼ (log t)²/a` with a fixed `a>0`. It therefore satisfies Definition 8.1 after choosing a fixed lower threshold and constants. Theorem 8.3 ensures exact acceptance and one completion of that tuple. The disjoint elementary branches for `b=0` and `b=1` cover all exponents, including zero.
+
+For the length estimate, fix their positive integers `ℓ₀,t₀,D` and write the parameters as
+
+```text
+t = t₀+(c+2)^ℓ₀(b+1)(n+2),    u=t^(D+1)+3(c+1)(n+1)+5,    v=g(t).
+```
+
+The exponents in the definitions of `t,u` are fixed, so `log(t+1), log(u+1)=O(L)`. We have `log(v+1)=O(L²)`. In the active case `b≥2`, the two Pell second coordinates `F,H` are below `v`. By the Pell equations their first coordinates are at most `1+(bu+1)v`. The congruence quotients are at most `v`, the Euclidean remainder is less than `H`, and all comparison slacks are differences of natural expressions of fixed degree in these quantities. Thus these witnesses have `O(L²)` bits. The elementary branches also give this bound.
+
+The internals of the cutoff graph obey the same bound. Proposition 4.1 chooses `Q=kG` by `W(Q)≤t+1<W(Q+G)` and `R=k²G` by the height window, with `W(R)=v`. Here `G` is the specified point on `y²=x³−74` and `W` is the maximum of the absolute reduced numerator and the denominator of the `x` coordinate. For an affine point with rational coordinates, the same height on its `y` coordinate satisfies `W(y)²=W(y²)≤75W(x)³`. This follows by writing `x=a/d` in lowest terms and evaluating `(a³−74d³)/d³` before reduction. The point at infinity uses fixed coordinates. The rational codes for `Q,R` therefore have `O(L²)` bits.
+
+Appendix A.1 gives a canonical rational code with a reduced numerator, positive denominator, a modular inverse representative less than the denominator, and an equality fixing its quotient. The inverse representative and quotient have bit length bounded by a constant times that of the numerator and denominator. The cutoff graph uses a fixed number of rational operations and calls to the chord-and-tangent law. For fixed-degree arithmetic on rational inputs, the unreduced numerator and denominator have length at most a constant times the input lengths plus a constant. Reducing the fraction can only decrease those lengths. The extra codes for slopes, heights, products, and guards described in Appendix A.3 consequently have `O(L²)` bits. The number of slots is fixed, which proves the bound for the complete tuple.
+
+For the computation, on base at least two test `c=bⁿ` by repeated squaring with positive intermediates capped at `c+1`. On a true active instance `n≤ℓ(c)`. To find the bracket point, enumerate successive multiples `kG` until the height crosses `t+1`. The estimate `log W(kG)=a k²+O(1)` and monotonicity give `O(1+√log(t+1))` point additions. Compute `k²G` by doubling and addition. Every index in this procedure is `O(1+log(t+1))`, so the logarithms of the intermediate point heights are `O(1+(log(t+1))²)`. Fixed rational operations and Euclidean inverses give all the recorded codes in polynomial bit time. Recurrence for each Pell pair up to index `n+1`, followed by exact divisions and differences, produces the remaining witnesses. The elementary base cases determine their Boolean branch directly. [Cantone and Omodeo, Proposition 4.1, Lemma 5.3, Theorem 8.3 and Appendix A](https://arxiv.org/html/2611.38234v1)
+
+## Making the native inclusion verifier singlefold
+
+Use Yu's fixed arithmetic construction from §§2–4. Set `n=max(1,ℓ(a),ℓ(b))`, with powers certifying the width. For example, require `a,b<2ⁿ` together with the disjoint cases `n=1` and `n>1 ∧ 2^(n−1)≤max(a,b)`. A disjoint ordered maximum rule and an explicit exponent variable with `n'=n−1` determine this part completely. Let `m=2^(n+2)` and `U=(n+2)^20`.
+
+The other two fixed width-dependent integers in Yu's construction are `D,Jₙ`. Write `dᵢ=pᵢ^(4n+10)`, where `pᵢ` is the `(i+1)`-st odd prime for `0≤i<n`. Then
+
+```text
+D = ∏_{i<n} dᵢ,    cᵢ = floor(dᵢ·2ⁱ/m),    Jₙ = Σ_{i<n} cᵢ D/dᵢ.
+```
+
+Yu's Lemma 2.2 gives fixed finite-arithmetic descriptions of their bits. Theorem 3.1 and §3.5 produce the integers from these descriptions by exact scalar evaluation on a fixed expression tree. The scalar operations are rational arithmetic, integer powers, quotient and remainder, and rounding with a specified tie convention. The bit-length analysis in §3.5 bounds every intermediate along this fixed tree by `(1+U)^{O(1)}` bits, including the outputs of the powers. Use these scalar evaluations before the existential translation in §4.1. Each signed integer is encoded by its positive and negative parts with product zero. Each rational value uses the canonical code from Cantone and Omodeo's Appendix A.1. Where the scalar algorithm specifies unreduced numerators or denominators as separate integers, their computation graph fixes them as named integer outputs. Implement a quotient by the equality and its unique residue in the prescribed interval, and implement comparisons by their unique natural difference. For signed bases, use a power of the absolute value and the parity of the exponent, determined by division by two. For rational powers use the same operation on numerator and denominator. Replace each natural power call by the short graph above. Every disjunction uses pairwise disjoint guards and sets all inactive local coordinates to zero. Equality and order guards can split tied cases by a fixed priority.
+
+These rules fix every register and every auxiliary value in the scalar evaluations as an induction on the expression tree. They also give globally correct graphs of the scalar operations. The width and compiler bounds are polynomial in the original input length, as `U` is polynomial in `n`. Evaluating the fixed arithmetic tree and every power certificate takes polynomial bit time. [Yu, Lemma 2.2, Theorem 3.1 and §3.5](https://hexagonmath.org/pdf/2612.00279v1) · [Cantone and Omodeo, Lemma 2.1 and Appendix A.1](https://arxiv.org/html/2611.38234v1)
+
+The final test asks for idempotents `S,T∈[0,D)` modulo `D`, reads the least residues `N_S,N_T` of `S Jₙ,T Jₙ` modulo `D`, and tests
+
+```text
+ceil(m N_S/D)=a,    ceil(m N_T/D)=b,    D | S(1−T).
+```
+
+Each idempotent selects zero or one modulo every prime power `dᵢ`. If `sᵢ` are the selected bits for `S`, the least residue of `S Jₙ` equals `Σᵢ sᵢ cᵢD/dᵢ`. The sum is in `[0,D)` since `cᵢ/dᵢ≤2ⁱ/m`. Moreover `0≤Σᵢ sᵢ2ⁱ−m N_S/D<1` by the defining floors and the estimate `Σᵢ m/dᵢ<1`. Thus the ceiling reads exactly the bit word. The same proof applies to `T`. The prescribed inputs `a,b` now fix all their residue bits, hence `S,T` uniquely by CRT. The final divisibility holds for exactly the permitted bit inclusions. The quotient witnesses for every divisibility and the least-residue witnesses are unique. Their bit lengths are polynomial in `n`, since `D,Jₙ` have polynomial bit length. The CRT also computes the idempotents in polynomial bit time from the input bits and the first `n` odd primes. [Yu, Lemma 2.1 and §§4.1–4.2](https://hexagonmath.org/pdf/2612.00279v1)
+
+For each fixed-degree polynomial equation in the compiled system, write its residual as the difference of two polynomials with nonnegative coefficients and introduce the uniquely determined outputs of their addition and multiplication gates over the naturals. All defining equations then have degree at most two. The sum of their squared residuals, including the output comparisons, is the required quartic. Its solutions project bijectively to the compiled system. Its fixed number of new wires preserves the polynomial length and computation bounds. [Cantone and Omodeo, Corollary 9.1](https://arxiv.org/html/2611.38234v1)

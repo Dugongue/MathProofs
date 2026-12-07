@@ -5382,3 +5382,14 @@ Four prose proofs give consequences of Czupor’s published Lean results. [Dense
 <!-- manin72-formalization:start -->
 - [Manin Conjecture 7.2 and arithmetic over number rings](Manin72Formalization/Manin72.lean). Lean verifies the equivalence with undecidability of arithmetic gates over number rings, frame rigidity, computable enumerability, and the conversion from field polynomial systems to fraction equations. Many-one completeness follows from integer definability in number rings.
 <!-- manin72-formalization:end -->
+
+
+<!-- singlefold-crossovers:start -->
+### Singlefold Diophantine crossovers
+
+- [Exact entanglement spectra](SinglefoldCrossovers/CommutingTensorNetworkHierarchy.md) prove the four arithmetic hierarchy completeness results for one commuting rational matrix-product bulk and its square-grid counterpart.
+- [Singlefold trace quotients](SinglefoldCrossovers/SinglefoldHeightAndTrace.md) give canonical trace-fibre representatives on abelian varieties over number fields.
+- [Binary quadratic counts](SinglefoldCrossovers/BinaryQuadraticCounts.md) give a parsimonious reduction from subset sum and an application to finite transporter counts.
+- [Short singlefold verification](SinglefoldCrossovers/SinglefoldBitwiseInclusion.md) gives polynomial-length witnesses for powers and native binary bitwise inclusion.
+- [Finite integral point fibres](SinglefoldCrossovers/FiniteIntegralPointFibres.md) gives an exact four-square fibre formula and finite integral point sets in smooth quartic complements.
+<!-- singlefold-crossovers:end -->
