@@ -5681,3 +5681,9 @@ The first version of [PolynomialMappingDegreeSets](PolynomialMappingDegreeSets) 
 ### ContinuousComplexFunctionsOneVariable
 Hilbert's tenth problem over C(C,C) (continuous complex functions of one complex variable, coefficients in Q̄[z], plain language included) is **decidable**; the two-variable sandwich method has no one-variable analogue; strict gaps C[z] ⊊ O(C) ⊊ C(C,C) for solvability. O(C) remains open. Written proof, not independently audited. [Package](ContinuousComplexFunctionsOneVariable/)
 <!-- continuous-complex-one-variable-20261207:end -->
+
+
+<!-- real-function-rings-singular-curves-20261207:start -->
+### RealFunctionRingsSingularCurves
+Real Hilbert's tenth problem on singular curves: solvability in C¹(X) is **decidable** for every real algebraic curve X (cusps, tacnodes included); global, neighbourhood and local Nash/analytic rings coincide on real algebraic curves (closes the Nash neighbourhood case); naive jet criteria at cusps fail (explicit counterexample). C^k (k ≥ 2) at cusps and germs at 0 ∈ R² remain open. Written proof, not independently audited. [Package](RealFunctionRingsSingularCurves/)
+<!-- real-function-rings-singular-curves-20261207:end -->
