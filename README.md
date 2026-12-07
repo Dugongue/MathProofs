@@ -5440,3 +5440,11 @@ Four prose proofs give consequences of Czupor’s published Lean results. [Dense
 <!-- inseparable-determinant-phase:start -->
 - [An exact power-series determinant-phase lemma](TensorDeterminantSpecialization/InseparablePhase.lean), with a Lean proof.
 <!-- inseparable-determinant-phase:end -->
+
+
+<!-- tensor-determinant-specialization:start -->
+- [Tensor determinant phases under specialization](TensorDeterminantSpecialization/ExactPhaseSpecialization.md). Integral recovery within the ordinary geometric orbit, and purely inseparable lifting for nonreduced stabilizers.
+- [Geometric rank-frame reduction](TensorDeterminantSpecialization/GeometricRankFrames.md) to ordinary tensor isomorphism over the same fixed finite field.
+- [Balanced block specialization](TensorDeterminantSpecialization/BalancedBlocks.md) and [exact rectangular multiplication transporters](TensorDeterminantSpecialization/RectangularTransporters.md).
+- [Central-simple tensor orientation](TensorDeterminantSpecialization/CentralSimpleTensorVolume.md) and [cyclic arithmetic probes and norm tests](TensorDeterminantSpecialization/CyclicProbesAndNormTests.md).
+<!-- tensor-determinant-specialization:end -->
