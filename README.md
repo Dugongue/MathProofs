@@ -5675,3 +5675,9 @@ The first version of [PolynomialMappingDegreeSets](PolynomialMappingDegreeSets) 
 <!-- manin72-full-formalization:start -->
 [Manin72FullFormalization](Manin72FullFormalization/README.md) — **Manin's Conjecture 7.2: Lean formalization from named classical results.** `ManinKP.ZywinaRegion.manin72_zywina_classical` proves 7.2 (no algorithm decides solvability of any nonzero integral bilinear form) from seven named classical hypotheses: `PrimeAP3NumberField` (Kai; van der Corput, Mitsui), `CasselsSelmerRatio` (Cassels 1965), `RayClassPrimes` (Hecke/Chebotarev), `QuadraticReciprocityK` (Hilbert reciprocity), `DyadicSquareClassCount`, `WeakApproxSquareClasses` and `MultiquadraticFrobenius` (Chebotarev), plus Siegel's four-squares theorem as the one axiom; `#print axioms` (2026-12-07) is `propext`, `Classical.choice`, `Quot.sound`, `siegelFourSquares`, no sorry. Proved: Mordell–Weil (Stoll port), Poonen's construction, the totally real base case and all of Zywina §2–§4 (route: Zywina Thm 1.2 → rank stability → Poonen → 7.2). Each hypothesis was checked against its source (2026-12-07): all are true classical theorems stated faithfully. Machine-checked in Lean 4.33 / Mathlib v4.33; informal review pending.
 <!-- manin72-full-formalization:end -->
+
+
+<!-- continuous-complex-one-variable-20261207:start -->
+### ContinuousComplexFunctionsOneVariable
+Hilbert's tenth problem over C(C,C) (continuous complex functions of one complex variable, coefficients in Q̄[z], plain language included) is **decidable**; the two-variable sandwich method has no one-variable analogue; strict gaps C[z] ⊊ O(C) ⊊ C(C,C) for solvability. O(C) remains open. Written proof, not independently audited. [Package](ContinuousComplexFunctionsOneVariable/)
+<!-- continuous-complex-one-variable-20261207:end -->
