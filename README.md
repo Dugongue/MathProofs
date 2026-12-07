@@ -6244,3 +6244,9 @@ At a fixed universal shape (degree ≤ d, n > (d−1)2^d integer unknowns) Hilbe
 ### UndecidabilityThresholdsOfFragmentFamilies
 Defines undecidability, completeness and template thresholds for graded families of Diophantine-type problems. Proves monotonicity laws, including the sharp base-dimension threshold for continuous germs, a Myhill collapse above the completeness threshold, and transfer of finite thresholds along linked Diophantine models of Z. Constructs a field in which every fragment of degree at least 2 is undecidable at one intermediate degree and no fragment is complete, while the whole problem is Σ1-hard. Tabulates every known threshold, with its gap. Written proof, not independently audited. [Package](UndecidabilityThresholdsOfFragmentFamilies/)
 <!-- thresholds-fragments-20261207:end -->
+
+
+<!-- omega-of-rings-20261207:start -->
+### SolvabilityProbabilitiesAreNotRandom
+For every c.e. subset of a c.e. prefix-free code of computable measure, the measure is not Martin-Löf random (direct proof from Kučera–Slaman). Hence the probability Ω_R that a random polynomial system is solvable over a computable ring R is left-c.e., wtt-equivalent to H10(R), and never random, for every such encoding: no ring has a Chaitin-type halting probability, and randomness enters Diophantine problems only through answers along families. Information tiers: decidable (log n), array-computable c.e. (log n + o(log n)), m-complete Σ₁ (exactly 2 log n; all Σ₁-complete Hilbert's tenth problems collapse here), Π₂/Σ₂-hard (n − O(log n), e.g. finiteness of value sets over Z and over Q assuming Bhargava–Burungale). Written proof, not independently audited. [Package](SolvabilityProbabilitiesAreNotRandom/)
+<!-- omega-of-rings-20261207:end -->
