@@ -120,9 +120,27 @@ Every claim below was built with no sorry, and `#print axioms` shows only `prope
   - TauCeti's weak approximation of square classes.
   - Axioms verified independently.
 
+- **PrimeAP3, assembly side** (v4.33):
+  - `DischargePrimeAP3Assembly.circleMethodCore_of_kai : KaiCor92U2 → CramerTripleLower → CircleMethodCore`.
+  - `DischargePrimeAP3T4Glue.cramerTripleLower_of_count`: T4 follows from the plain sieve count.
+  - `DischargePrimeAP3StrongCore.circleMethodCoreStrong_of_kai`: three pairwise distinct prime ideals outside any finite set.
+  - `DischargePrimeAP3Sieve`: the Brun pure sieve lower bound, box counts and local densities.
+- **KaiCor92U2 campaign** (v4.36, `Lean/v436/Kai/`; started 2026-12-07):
+  - `kaiCor92U2_of_arcs : BoxPNTError → CramerBoxCount → MinorArcPrimeBound → CramerMinorArc → KaiCor92U2` is **proved**; axioms verified independently.
+    - `U2Fourier.gowersU2_pow_four_mul_le` bounds the U²-norm by linear-phase sums (discrete Parseval).
+    - `MajorArc.majorArc_sum_le` and `Pointwise.pointwise_bound` cover the major arcs and the pointwise size bound.
+  - Ingredients proved so far:
+    - the zero-free region for L-functions with general Γ-shifts (Grössencharacters with infinity type), uniform in the analytic conductor (`ZeroFree*`);
+    - the Vaughan identity over the ideals of 𝓞_K, with Möbius inversion on ideals (`MinorIdeals`, `MinorMobius`, `MinorVaughan`);
+    - Type I/II exponential-sum bounds over convex sets and simultaneous Dirichlet approximation (`MinorTypeI`, `MinorTypeII`, `MinorArcBridge`);
+    - the two-sided Brun pure sieve and the basic Cramér-weight facts (`CramerSieve`, `CramerSieveUpper`, `CramerBasic`).
+  - The four arc statements themselves are still open.
+
 ## Open items
 
-- `MultiquadraticFrobenius` (compile pending) and the rest of `PrimeAP3NumberField` (see above).
+- `MultiquadraticFrobenius`, QR and Cassels (compile pending in v4.36).
+- `PrimeAP3NumberField`: the sieve count and the packaging step.
+- `KaiCor92U2`: the four arc statements above.
 
 ## Credits
 
