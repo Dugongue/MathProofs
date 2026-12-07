@@ -13,6 +13,7 @@ Context: hexagon:2612.00619 proves that every projective scheme over an infinite
 - **Theorem D**: necessary conditions N ≥ 3 + ⌈e/2⌉, d ≥ r+3, d ≥ 2N−3+r−e, with the cases where upper and lower bounds meet.
 - **Theorem E** (§5a): for smooth curves the minimal N is **5**, except P¹ ⊔ P¹ (N = 3), the Fano curves of quartic threefolds (N = 4, genus 801), and possibly curves coming from threefolds of degree ≥ 6, whose components must have genus 1 + dg(d²−4d+5)/(2(d−3)) ≥ 86 (existence open). Quintic threefolds are excluded by a parity argument on 2875.
 - **Theorem F** (§5b): further necessary conditions in degree ≥ 6. The two smallest cases (d,g) = (6,4), (7,4) are excluded; for g < d the swept surface cannot have ordinary singularities. **Existence in degree ≥ 6 is still open**; §5b lists the mechanisms tried.
+- **Theorem G** (§5c): the cone-deformation lead. At leading order a non-conical curve near a cone curve is a family of lines with contact ≥ d−1 along a plane section of a surface (lines on a monoid). Such families need hyperflexes on the plane curve {g = 0} (none for general g), and for d ≥ 6 they never exist when the tangent planes along the section are concurrent, which kills every Dwork-type deformation, Fermat included. The d = 5 case of the same analysis reproduces the Dwork pencil. The reduction itself is formal; the case of non-concurrent tangent planes on curves with hyperflexes is untested beyond two failed Fermat ansätze.
 - **Not closed**: the exact minimal N for a given W between the bounds of C and D in dimension ≥ 2 and for fat points; for curves only the degree ≥ 6 existence question; and an additive term in the degree bound.
 
 ## 1. Notation
@@ -182,6 +183,41 @@ Setting and notation of Theorem E; c := C·f = d+g−3, Δ := ν(C) = Sing S. Wr
 - *Symmetry.* A smooth hypersurface of degree ≥ 3 has finite automorphism group, so no family comes from a group orbit; quasi-homogeneous sextics (aI³ + bJ² on binary quartics) are singular along {I = J = 0}; generic Pfaffian threefolds are smooth but show no excess of lines.
 - *Planes.* If G is a cone with vertex a point or is swept by planes Π_b, then X∩Π_b is d distinct lines and W → B is étale of degree d; the split form on G̃ is a norm from W, and it must descend through the non-normal locus of G (any two planes in P⁴ meet). No solution found.
 - *Degeneration from cones.* On X₀ = A(x₀,x₁) + g(y) each cone curve is a double curve of F₁ with local ideal (α²u₂(β)), u₂ the second fundamental form of {g = 0}. The Dwork family is a deformation of this picture (2·250 = 50 cones × degree 5 × multiplicity 2). For d ≥ 6 a deformation X₀ + εH keeps a curve only if d−4 further equations α^a u_a + εc_a (3 ≤ a ≤ d−2) lie in the ideal of the first; no H found.
+
+## 5c. Theorem G (deforming the cone curves; the degree-6 lead)
+
+Setup. X₀ = {A(x₀,x₁) + g(y) = 0} ⊂ P⁴ of degree d, coordinates chosen so that A = x₁A′, A′(1,0) = 1; cone vertex p = (1,0;0), Y′ = {g = 0} ⊂ Π := P²_y smooth. A line near a cone line joins P = (1,a,u) and Q = (0,b,q), u ∈ C³/Cq. Write E_k for the coefficient of s^k t^{d−k} of F(sP+tQ).
+
+**G0 (reduction; formal, not a theorem).** For F = A + g + H the equations E_d, E_{d−1} solve for a, b, which are of the size of H and enter E₀,…,E_{d−2} only at second order. Put H(x₀,0,y) = Σ x₀^j h_j(y), Φ := g + Σ_{j≥1} x₀^j h_j. With weights x₀ ↦ −1, h_j ↦ j, the leading part of E₀ = … = E_{d−2} = 0 is exactly:
+
+> the line {(σ; q+σu)} ⊂ P³_{(x₀,y)} meets Y := {Φ = 0} at (0;q) with multiplicity ≥ d−1.
+
+Equivalently these are the lines, off the singular point, of the **monoid** X′ = {x₀^{d−1}x₁ = Φ(x₀,y)} (one singular point, of multiplicity d−1), the limit of the smooth threefolds {x₁A′_t = Φ}. Call a **contact family** on (Y,Π) an irreducible curve B of pairs (Q,M), Q ∈ Y′ = Y∩Π, M ∋ Q a line with contact ≥ d−1 with Y at Q, B → Y′ dominant of degree e, the lines not concurrent. A non-conical curve of lines near a cone curve gives a contact family at leading order.
+
+Graph form. In an affine chart (σ,ξ,ζ) with Y′: ζ = φ(ξ) and Y: ζ = φ(ξ) − Σ_{j≥1} σ^jκ_j(ξ), ψ := φ″, a line through (0,ξ,φ) with direction (1,μ,ν) has contact ≥ m+1 iff ν = φ′μ − κ₁ and Σ_{i+j=k} κ_j^{(i)}μ^i/i! = 0 for 2 ≤ k ≤ m (κ₀ := −φ):
+- E₂: κ₂ = ψμ²/2 − κ₁′μ (μ is an asymptotic direction);
+- E₃: κ₃ = (κ₁′μ²/2 − ψμ³/3)′;
+- E₄: κ₄ = ψ″μ⁴/24 − κ₁‴μ³/6 − κ₂″μ²/2 − κ₃′μ.
+Globally κ₁ is the section h₁|_{Y′} of O(d−1) (the tangent planes of Y along Y′), ψ is Hess(g)|_{Y′} up to a unit, and the κ_j are regular at every point of Y′ in a chart where Y′ is a graph.
+
+**Theorem G.** Let Y ⊂ P³ have degree d ≥ 5 with Y′ = Y∩Π a smooth plane curve, and let B be a contact family. Let j_Q be the order of vanishing of Hess(g) at Q ∈ Y′ (Σ j_Q = 3d(d−2)); call Q a *hyperflex* if its tangent line has contact ≥ d−1 (j_Q ≥ d−3).
+1. e ≤ 2, and the ruled surface R = ∪M agrees with Y to order d−2 along Y′ on each of its sheets.
+2. If M_b ⊂ Π then M_b is the tangent line of Y′ at a hyperflex.
+3. If e = 1, some M_b lies in Π. If e = 2, Σ_{hyperflexes} j_Q ≥ d(d−2). In particular **a curve Y′ without hyperflex carries no contact family**; for d = 6 one needs at least one tangent line with contact ≥ 5 (e = 1) or at least six (e = 2).
+4. If the tangent planes of Y along Y′ are concurrent (κ₁ ≡ 0 after a translation; this includes every Φ even in x₀) and **d ≥ 6, there is no contact family**.
+5. d = 5, κ₁ ≡ 0: a contact family exists iff h₃ ≡ 0 and h₂³ ≡ c·Hess(g) mod g with c ≠ 0. For g = Σy_i⁵ this gives h₂ = y₂y₃y₄, the Dwork pencil, with the two lines through (0;q) in directions u_i = ±κ q_i(q_{i+1}⁵ − q_{i+2}⁵)/(q₂q₃q₄)².
+
+*Proof.* (1) E₂ is a quadratic equation for μ with leading coefficient ψ ≢ 0. Substituting Ξ = ξ + σμ(ξ) shows the graph of Y equals the graph of the sheet of R modulo σ^{d−1}.
+(2) The contact condition is closed and Y contains no line of Π; contact of M_b ⊂ Π with Y at Q equals its contact with Y′.
+(3) e = 1, no line in Π: each ruling meets Π once, transversally, so R∩Π = Y′ is reduced and deg R = d. A general plane section of R is then a plane curve of degree d and geometric genus (d−1)(d−2)/2, hence smooth; R is normal, and either the normalisation P_B → R is an isomorphism (impossible: K_R·f = d−4 ≠ −2) or it contracts a horizontal curve, i.e. R is a cone. e = 2: at a flex Q that is not a hyperflex both roots of E₂ are finite, so in ψμ² − 2βμ − 2κ₂ (β = κ₁′) both β and κ₂ vanish to order ≥ j_Q and the discriminant of the second fundamental form, a section of O_{Y′}(4d−8), vanishes to order ≥ 2j_Q. If it vanished identically, e = 1. So 2(3d(d−2) − J) ≤ 4d(d−2), J the hyperflex weight.
+(4) With κ₁ = 0: κ₂ = ψμ²/2 and E₃ becomes κ₃ = −(2√2/3)(ρ^{3/2})′ with ρ := κ₂ψ^{−1/3} = h₂/Hess^{1/3}, a multivalued function on Y′. κ₃dξ is the Poincaré residue of h₃, a holomorphic 1-form; a function on a compact curve with holomorphic differential is constant. So h₃ ≡ 0, κ₂ = ρψ^{1/3} with ρ constant, ρ ≠ 0 (else μ = 0, a cone), and E₄ gives κ₄ = (ρ²/18)ψ^{−7/3}(4ψ′² − 3ψψ″), which has a pole of order j/3 + 2 with leading coefficient j(j+3) ≠ 0 at every flex. But κ₄ is regular and every smooth plane curve of degree ≥ 3 has a flex.
+(5) For d = 5 only E₂, E₃ occur and the computation in (4) is reversible. For the Fermat quintic put u_i = q_iw_i, p_i = q_i⁵ (Σp_i = 0): the equations are Σp_iw_i = 0, 10Σp_iw_i² + cΠq = 0, 10Σp_iw_i³ + cΠq·Σw_i = 0, solved by w = θ(p₃−p₄, p₄−p₂, p₂−p₃), θ² = c/(90(Πq)⁴), using Σp₂(p₃−p₄)² = −9p₂p₃p₄ and Σp₂(p₃−p₄)³ ≡ 0 mod Σp_i (it is alternating of degree 4). ∎
+
+**Consequences for degree 6 (given G0).**
+- For a general sextic g, the cone curves of A(x₀,x₁) + g(y) do not deform to non-conical curves at leading order: g needs tangent lines of contact ≥ 5, a codimension-2 condition.
+- The Dwork mechanism is dead for d ≥ 6 for every g, including Fermat: any deformation whose leading part is even in the vertex coordinate, or more generally keeps the tangent planes along Y′ concurrent, fails at the E₄ pole. (For d ≡ 2 mod 3 the Fermat curve still satisfies the E₃ condition with h₂ = (y₂y₃y₄)^{(d−2)/3}; E₄ is what kills it.)
+- What is left: g with hyperflexes and h₁ not of the form D_wg. On the Fermat sextic with a torus-equivariant Φ the possible shapes are, up to permutation, g + c₁x₀y₂³y₃y₄ + c₂x₀²y₃²y₄², g + c₁x₀y₂²y₃²y₄ + c₃x₀³y₄³, and two shapes that are cyclic in y₄. The first two were tested by hand in the variables p_i = q_i⁶ and fail (the second exactly at p₂ = p₃, the first numerically at one asymmetric point; low assurance). The cyclic shapes and non-equivariant Φ are untested.
+- Not done: making G0 rigorous (uniform control of the expansion, recentring when the leading part is a translated cone), and the second step from a contact family on the monoid back to a smooth X.
 
 ## 6. Remarks and no-gos
 
