@@ -6346,3 +6346,10 @@ Over PAC fields each fixed-shape fragment of H10 is sandwiched between bounded r
 ### FragmentDegreeSequencesOfComputablePACFields
 Exact characterisation of the sequences of Turing degrees that fixed-shape fragments of H10 run through along a computable chain in computable fields: the ascending sequences with uniformly c.e. representatives, with the whole problem any c.e. degree above their join. Strictly ascending chains occur with the whole problem 1-complete or low; jumps can be placed at prescribed primes; explicit non-realisable sequences. Internally audited, not human-reviewed. [Package](FragmentDegreeSequencesOfComputablePACFields/)
 <!-- fragseq-20261207:end -->
+
+
+<!-- condred-20261207:start -->
+### ConditionalReductionsInDiophantineUndecidability
+
+Every conditional result of a group of packages on Diophantine undecidability, stated as an explicit implication and proved in full. Covered: finite-fold and single-fold representations (Inf Pi2-complete, exact-count classification, and the gap between single-fold over N and over Z), finite-fold models of N in rings and their absence from large fields with existential theory below 0', consequences of Z being Diophantine in Q (including the refutation of Mazur's real-topology conjecture for smooth quasi-projective varieties), and plane-curve infinitude under finite Sha. Internally audited, not human-reviewed. [Package](ConditionalReductionsInDiophantineUndecidability/)
+<!-- condred-20261207:end -->
