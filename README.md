@@ -5687,3 +5687,9 @@ Hilbert's tenth problem over C(C,C) (continuous complex functions of one complex
 ### RealFunctionRingsSingularCurves
 Real Hilbert's tenth problem on singular curves: solvability in C¹(X) is **decidable** for every real algebraic curve X (cusps, tacnodes included); global, neighbourhood and local Nash/analytic rings coincide on real algebraic curves (closes the Nash neighbourhood case); naive jet criteria at cusps fail (explicit counterexample). C^k (k ≥ 2) at cusps and germs at 0 ∈ R² remain open. Written proof, not independently audited. [Package](RealFunctionRingsSingularCurves/)
 <!-- real-function-rings-singular-curves-20261207:end -->
+
+
+<!-- three-product-systems-strata-20261207:start -->
+### ThreeProductSystemsStrata
+Three-product systems H_3: closed systems reduce to H_{n−1} (bounded partner, any n); every exact-rank-3 H_3 instance decidable; H_2 decidable using only Grunewald–Segal; deficiency-closing gadget (closed H_m undecidable for m ≥ 214, conditional on Sun's system); decidable strata map for H_3; congruent numbers as an exact-rank-2 three-product system plus Y ≠ 0. H_3 itself remains open. Written proof, not independently audited. [Package](ThreeProductSystemsStrata/)
+<!-- three-product-systems-strata-20261207:end -->
