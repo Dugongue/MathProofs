@@ -6214,3 +6214,9 @@ Logical form of the open and conditional classification questions about undecida
 ### ArithmeticalLevelsAboveHilbertTenth
 Exact arithmetical and Ershov levels for variants of Hilbert's tenth problem. Counting solutions over Z: "exactly k" is d.c.e. and Pi_1-hard, "infinitely many" is Pi_2 and Sigma_1-hard, and the exact levels are tied to finite-fold Diophantine representations; the value-set versions are Pi_2- and D_2-complete unconditionally. Inclusion of Diophantine sets is Pi_2-complete. Questions about mapping-degree sets realise Pi_1 up to Sigma_4, conditional on uniformity of the realisation theorem. Over computable fields, "H10 is decidable" is Sigma_3-complete and "H10 is Turing complete" is Sigma_4-complete. Written proof, not independently audited. [Package](ArithmeticalLevelsAboveHilbertTenth/)
 <!-- arithmetical-levels-h10-20261207:end -->
+
+
+<!-- diophantine-interpretability-20261207:start -->
+### DiophantineInterpretabilityBetweenRings
+Sorts undecidable rings by positive-existential interpretability (Diophantine models). Listable rings that model Z collapse to one class. Algebraic parameters can be eliminated, so algebraic fields whose H10 does not compute 0' cannot model Z even with parameters. Q((t)) has a parameter-free linked Diophantine model of Z (assuming Bhargava–Burungale) although Z is not a Diophantine subset. An orbit-counting argument shows that R, R(t) and Q((t)) cannot be interpreted in C[z], C(t) or C(t1,t2). Written proof, not independently audited. [Package](DiophantineInterpretabilityBetweenRings/)
+<!-- diophantine-interpretability-20261207:end -->
