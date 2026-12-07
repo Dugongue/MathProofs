@@ -5741,3 +5741,9 @@ Three-product systems, product × Pell stratum: the instance pq = r, r² − 2t�
 ### DifferentiableFunctionsOnCuspsAndTacnodes
 C^k restriction criterion at double points y² = xⁿu(x) (even/odd parts against polynomials with the sharp k+½ threshold on the cusp); H10 for C^k germs at such points decidable with semialgebraic solutions; H10(C^k(X)), 1 ≤ k < ∞, decidable on every plane real algebraic curve with only ordinary or double singular points (cusps, tacnodes, all y² = p(x)). Multiplicity ≥ 3 tangent branches and germs at 0 ∈ R² remain open. Written proof, not independently audited. [Package](DifferentiableFunctionsOnCuspsAndTacnodes/)
 <!-- ck-cusps-tacnodes-20261207:end -->
+
+
+<!-- degree-set-unions-aspherical-20261207:start -->
+### DegreeSetUnionsOverAsphericalTargets
+Union lemma for mapping degree sets: for n ≥ 4, surgery on M_1#M_2 realising π₁ = π₁M_1 × π₁M_2 gives D(M,N) = D(M_1,N) ∪ D(M_2,N) for every closed aspherical target N with π₁ not virtually abelian, so such targets' degree sets are closed under unions, sums and negation. A half-cofinite degree set H = Z_{≤0} ∪ D(X,X) (X a torus mapping torus, x⁴ − x + 1) with H ∪ −H = Z, outside all previously known classes. Z_{≤1} remains open. Written proof, not independently audited. [Package](DegreeSetUnionsOverAsphericalTargets/)
+<!-- degree-set-unions-aspherical-20261207:end -->
