@@ -6057,3 +6057,9 @@ Decides the main stratum of three-product systems with one linear relation among
 ### ProductPellSurfaceBrauerGroupInsufficient
 Computes the full Brauer group of the product × Pell surface p²q² − 2t² = 1: the geometric part is Q/Z with Galois invariants Z/2 (the transcendental quaternion class), and the algebraic part comes from the Pell torus plus one class split by Q(√−2). An adelic point over the trivial Pell solution is orthogonal to the whole Brauer group whenever a ≡ ±1 mod gcd(m, 8), so the mod-16 integral Hasse failures such as I(7, 16) are not Brauer–Manin on the surface and need descent (étale Brauer–Manin). Written proof, not independently audited. [Package](ProductPellSurfaceBrauerGroupInsufficient/)
 <!-- pell-surface-brauer-20261207:end -->
+
+
+<!-- pell-tori-products-20261207:start -->
+### ProductsOfPellToriOverPolynomialRings
+Over C[z], a product of r copies of the Pell torus a² − (z² − 1)b² = 1 linked by the single condition (z − 1) | P(b_1, …, b_r) has a polynomial point iff P has an integer zero (via Denef's b_n(1) = n). Hence H10 over C[z] is undecidable already in generic fibre dimension 11, and deciding products of two tori is at least as hard as deciding integer points on affine plane curves, while a single torus is decidable. Written proof, not independently audited. [Package](ProductsOfPellToriOverPolynomialRings/)
+<!-- pell-tori-products-20261207:end -->
