@@ -6202,3 +6202,9 @@ Tiers of Sigma_1-complete problems by the logical strength needed to prove their
 ### MyhillCollapseForDiophantineProblems
 Every undecidable Diophantine-type problem of this series with a proved Sigma_1 upper bound (H10 over Z, O_K, Q and Z[S^-1] assuming Bhargava–Burungale, C[z], C(t1,t2), R(t), Q((t)), product fragments H_n with n >= 99 conditional on Sun, degree-set membership, C^omega on compact Nash manifolds) is creative and computably isomorphic to the halting set, so no degree tier separates them. Upper bounds are proved by transfer to countable witness rings (Lefschetz, Tarski, Ax–Kochen–Ershov, Artin approximation, Coste–Ruiz–Shiota). For C^0/C^k function rings and for entire functions only a Sigma^1_1 bound is known; Sigma_1 follows from a semialgebraic section principle, which is conjectured. Written proof, not independently audited. [Package](MyhillCollapseForDiophantineProblems/)
 <!-- myhill-collapse-diophantine-20261207:end -->
+
+
+<!-- logical-form-decidability-20261207:start -->
+### LogicalFormOfDecidabilityQuestions
+Logical form of the open and conditional classification questions about undecidable problems (three-product systems, plane-curve integer points via polynomial rings, germs, entire functions, mapping degree sets): all are Sigma_3/Pi_3 arithmetical or, for function rings, Mostowski- or Shoenfield-absolute (the exponential hypothesis over entire functions is Pi^1_2), so forcing cannot make any of them independent of ZFC. Undecidability of one and the same set is provable in EA under the definition "has a solution" and unprovable in T under "T proves it has a solution"; decidable restrictions with no T-provably correct algorithm exist for every problem. Written proof, not independently audited. [Package](LogicalFormOfDecidabilityQuestions/)
+<!-- logical-form-decidability-20261207:end -->
