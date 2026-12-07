@@ -27,6 +27,7 @@ The natural conjecture is that the mapping degree sets are exactly the computabl
 | 8 | **Torus value sets die.** D_surj(X, Tⁿ) is finite or a union of ideals, so split degree sets onto Tⁿ # Tⁿ are never primitive. Spare free π₁ in the source (S¹ × S^{n−1} summands) makes D_surj = D. A single Heisenberg (Nil) slice is a binary quadratic value set, closed under p² by composition. | proved |
 | 9 | **Lemma TM.** By Thue–Mahler, the values on primitive vectors of finitely many binary forms of degree ≥ 3 with three distinct linear factors form an infinite primitive set, and so does every subset that is not finite. Such forms can only come from targets of nilpotency class ≥ 3, so dimension ≥ 4; row 10 realizes one. | proved (number theory) |
 | 10 | **An infinite primitive degree set.** M = X # X′ and N = A # T⁴. Here A is the filiform nilmanifold (mapping torus of the unipotent Jordan block on T³). X has π₁ = Z ⋉ (Z³ ⊕ Z³) and fundamental class ι₂[A] + 2ι₃[A]. X′ has π₁ = Z⁵. The π₁-surjective degrees X → A are exactly u³ + 2v³ with gcd(u, v) = 1. A Kurosh, Bass–Serre and Euler-characteristic argument shows that every nonzero-degree map onto A # T⁴ is π₁-surjective on each side, so D(M, N) is exactly this set. It is primitive by Mahler's theorem. | proved |
+| 11 | **Toward universality.** k-fold connected sums give intersections ⋂ D_surj(X_i, A_i). Free nilpotent pieces realize the values of Σ c_ι det(MN_ι)^e, forms in Plücker coordinates on primitive Grassmannian points. Example: D(M, N) = {0, 1, 2, …} in dimension 10 (via Hilbert–Waring), a one-sided degree set. The obstruction to Diophantine universality is homogeneity: graded targets make every homomorphism variety a cone. | proved (intersections, forms); universality open |
 
 ## The question this isolates
 
@@ -43,6 +44,7 @@ Infinite non-primitive sets that are not AP-rich do occur: D(CP², CP²) is the 
 - [TransferRigidity.md](TransferRigidity.md): single-ball lemma, sandwich, split maps, torus value sets, open steps.
 - [ValueSets.md](ValueSets.md): torus dichotomy, stabilization, Nil slices, the Thue–Mahler primitivity lemma, and where cubic degree forms can come from.
 - [PrimitiveDegreeSet.md](PrimitiveDegreeSet.md): construction and proof of the infinite primitive degree set, and the no-non-split-maps proposition.
+- [Universality.md](Universality.md): k-fold intersections, free nilpotent value sets, the homogeneity obstruction, and leads.
 
 ## References
 

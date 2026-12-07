@@ -5536,7 +5536,7 @@ The first version of [PolynomialMappingDegreeSets](PolynomialMappingDegreeSets) 
 
 
 <!-- mapping-degree-set-obstructions:start -->
-- [Which sets of integers are mapping degree sets? An infinite primitive example, obstructions and reductions](MappingDegreeSetObstructions/README.md). There are closed oriented 4-manifolds M, N with D(M, N) = {0} ∪ {u³ + 2v³ : gcd(u, v) = 1}. This is an infinite degree set closed under multiplication by no integer |a| ≥ 2 (by Mahler's theorem). The target is the filiform nilmanifold # T⁴; a Kurosh/Bass–Serre/Euler-characteristic argument shows every nonzero-degree map is π₁-surjective on each side. Also: obstruction lemmas (cones, progression-rich sets, low dimensions), transfer rigidity, the torus dichotomy. Written proofs, self-checked, not refereed; the c.e. degree-set conjecture remains open.
+- [Which sets of integers are mapping degree sets? An infinite primitive example, obstructions and reductions](MappingDegreeSetObstructions/README.md). There are closed oriented 4-manifolds M, N with D(M, N) = {0} ∪ {u³ + 2v³ : gcd(u, v) = 1}: an infinite degree set closed under multiplication by no integer |a| ≥ 2 (by Mahler's theorem). The target is the filiform nilmanifold # T⁴; a Kurosh/Bass–Serre/Euler-characteristic argument shows every nonzero-degree map is π₁-surjective on each side. Also: connected sums of nilpotent pieces realize intersections of value sets of forms in Plücker coordinates (for example, D = {0, 1, 2, …} in dimension 10); obstruction lemmas; transfer rigidity. Written proofs, self-checked, not refereed; Diophantine universality and the c.e. degree-set conjecture remain open.
 <!-- mapping-degree-set-obstructions:end -->
 
 <!-- few-left-unknowns-three-to-five:start -->
