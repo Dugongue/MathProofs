@@ -5580,3 +5580,10 @@ The first version of [PolynomialMappingDegreeSets](PolynomialMappingDegreeSets) 
 
 [BilinearFourLeftUnknowns](BilinearFourLeftUnknowns): BLIN_3 with constant-coefficient order on the right unknowns is undecidable, unconditionally, via Matiyasevich–Robinson. BLIN_4 lies between HTP over Z in 3 unknowns and its 4-unknown linear extension, and is undecidable under Sun's 2017 conjecture. The decidable part is independent of r. HTP never enters through the main stratum. The Lucas and Pell-frame encodings at r = 4 cannot read an exponent as an integer. BLIN_4 itself remains open. Informal written proofs, not independently audited.
 <!-- bilinear-four-left-unknowns:end -->
+
+
+<!-- multiplicative-complexity-thresholds:start -->
+### How few products, quadratic equations and 4-cells make integer solvability undecidable
+
+[MultiplicativeComplexityThresholds](MultiplicativeComplexityThresholds): explicit thresholds replacing the crude 7888 of BilinearUsesAndIsotopes. Linear systems with n product constraints are undecidable for n ≥ 107 (50 shared products plus 19 positivity conditions at 3 products each); systems of k quadratic equations for k ≥ 54; extension to S² over 4-dimensional pairs with c relative 4-cells is many-one equivalent to c quadratic equations, so 2 ≤ c* ≤ 54; CP² with s top cells for s ≥ 40. These numbers are CONDITIONAL on a 2026 preprint universal system (Sun, arXiv 2609.01594v3; equations re-read, proof not audited); from a published system the bounds are 241 and 112. Also: positivity costs 3 products and at least 2, nonvanishing costs 1; a map of the decidable part of two product constraints, with the residual reduced to a cubic surface PQT = γT² + δT + uP + vQ + d with congruence conditions (open). Informal hand counts, shown in full, checked once.
+<!-- multiplicative-complexity-thresholds:end -->
