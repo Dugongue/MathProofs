@@ -6196,3 +6196,9 @@ Post's problem for Hilbert's tenth problem: over computable fields, H10 takes ex
 ### ProvableReductionsBetweenUndecidableProblems
 Tiers of Sigma_1-complete problems by the logical strength needed to prove their completeness. The tier depends on the defining formula, not the set: the halting set has definitions in every tier {S : S proves Con(T0)}. Natural separation: "F has an integer zero" and "T proves F has an integer zero" are the same set, but any theory proving a many-one reduction from the first to the second proves Con(T). Denef's Pell-torus reduction to polynomial rings is provable in EA but not in IΔ0 (witness growth); conservativity collapses WKL0 to PRA and ACA0 to PA; placement table and a conjecture (special case of Friedman's grand conjecture). Written proof, not independently audited. [Package](ProvableReductionsBetweenUndecidableProblems/)
 <!-- provable-reductions-20261207:end -->
+
+
+<!-- myhill-collapse-diophantine-20261207:start -->
+### MyhillCollapseForDiophantineProblems
+Every undecidable Diophantine-type problem of this series with a proved Sigma_1 upper bound (H10 over Z, O_K, Q and Z[S^-1] assuming Bhargava–Burungale, C[z], C(t1,t2), R(t), Q((t)), product fragments H_n with n >= 99 conditional on Sun, degree-set membership, C^omega on compact Nash manifolds) is creative and computably isomorphic to the halting set, so no degree tier separates them. Upper bounds are proved by transfer to countable witness rings (Lefschetz, Tarski, Ax–Kochen–Ershov, Artin approximation, Coste–Ruiz–Shiota). For C^0/C^k function rings and for entire functions only a Sigma^1_1 bound is known; Sigma_1 follows from a semialgebraic section principle, which is conjectured. Written proof, not independently audited. [Package](MyhillCollapseForDiophantineProblems/)
+<!-- myhill-collapse-diophantine-20261207:end -->
