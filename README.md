@@ -5608,3 +5608,10 @@ The first version of [PolynomialMappingDegreeSets](PolynomialMappingDegreeSets) 
 
 [RealFunctionRingsOneVariable](RealFunctionRingsOneVariable): for continuous, C^k, smooth, real-analytic and Nash functions on the line, solvability of polynomial systems with coefficients in Z[x] is decidable, so the undecidability threshold n ≥ 2 of RealFunctionRingsHilbertTenth is sharp. Criteria: a chain of connected components over the intervals of a Hardt-trivial partition, linked at the exceptional points by common closure points (continuous), matching one-sided k-jets (C^k), a Nash germ (smooth), or a continuous section on a resolution (analytic, which coincides with Nash). The five problems are pairwise different except analytic = Nash, and each is hard for the existential theory of the reals. Informal proofs, checked once by hand; the smooth case cites Artin and Greenberg approximation, the analytic case Hironaka resolution and Efroymson approximation; the circle case and the semialgebraic-witness corollary are sketches. Novelty not established: light literature check; the related published work read concerns linear systems.
 <!-- real-function-rings-one-variable:end -->
+
+
+<!-- real-function-rings-hilbert-tenth-update:start -->
+### Update to RealFunctionRingsHilbertTenth
+
+[RealFunctionRingsHilbertTenth](RealFunctionRingsHilbertTenth): update notes added. The one-variable case listed there as open is decidable (RealFunctionRingsOneVariable), and the complex comparison with n ≥ 4 is superseded by HilbertTenthEntireTwoVariables (n ≥ 2). No mathematical change to the folder.
+<!-- real-function-rings-hilbert-tenth-update:end -->

@@ -2,6 +2,8 @@
 
 **Status.** Informal written proof, checked once by hand, not independently audited. It rests on classical approximation theorems (Whitney, Efroymson) and on the existence of finitely presented groups with unsolvable word problem. Priority is not established: only a light literature search was made, and it found no earlier statement.
 
+**Update.** Two statements below have been overtaken by later folders of this repository. (1) The case n = 1, listed as open, is decidable for all five rings: see `RealFunctionRingsOneVariable`. So n ≥ 2 is sharp. (2) The complex analogue is no longer limited to n ≥ 4: `HilbertTenthEntireTwoVariables` gives undecidability for entire functions on Cⁿ for n ≥ 2, by a different mechanism (cup products on a smooth affine surface, not the word problem). The remark that the word-problem route does not transfer to the complex case stands.
+
 ## Results
 
 | Statement | Status |

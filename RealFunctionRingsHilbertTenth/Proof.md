@@ -2,6 +2,8 @@
 
 Informal written proof, checked once by hand, not independently audited. Priority not established: only light literature searches were made (see §7).
 
+**Update.** The case n = 1 (row "OPEN" below, and §5) is now settled: decidable for all five rings, see the folder `RealFunctionRingsOneVariable`. The complex comparison (n ≥ 4) is superseded by `HilbertTenthEntireTwoVariables` (n ≥ 2, by a different mechanism); §6 below remains correct as a statement about the word-problem route.
+
 ## Status of the claims
 
 | Claim | Status |
