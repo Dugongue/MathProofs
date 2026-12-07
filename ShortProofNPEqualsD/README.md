@@ -1,6 +1,6 @@
 # A short proof of NP = D, with a small exponent
 
-> **Status.** NP ⊆ D is proved in Lean 4, with no `sorry` and only the standard axioms (§8). The rest is informal, self-checked and for review: the exponents, soundness over all of Z, Theorem 3, and the easy inclusion D ⊆ NP. The theorem NP = D is due to Jingyang Yu ([hexagon 2612.00279](https://hexagonmath.org/pdf/2612.00279v1)). This note gives a different, shorter proof with a small witness length. It borrows from Yu the Pell description of powers and, only for soundness over all of Z, the height bound on the curve 37a1. A light search found no earlier proof of this kind; no novelty is claimed for the individual tools.
+> **Status.** NP = D is proved in Lean 4, with no `sorry` and only the standard axioms (§8). The rest is informal, self-checked and for review: the exponents, soundness over all of Z, and Theorem 3. The theorem NP = D is due to Jingyang Yu ([hexagon 2612.00279](https://hexagonmath.org/pdf/2612.00279v1)). This note gives a different, shorter proof with a small witness length. It borrows from Yu the Pell description of powers and, only for soundness over all of Z, the height bound on the curve 37a1. A light search found no earlier proof of this kind; no novelty is claimed for the individual tools.
 
 ℓ(x) is binary length. Õ hides factors (log n)^{O(1)}. For natural numbers, a ⊆ b means that every set bit of a is set in b.
 
@@ -126,24 +126,26 @@ Nondeterminism needs a remark: windows alone must not let two neighbouring cells
 
 ## 8. The Lean proof
 
-Run `lake exe cache get` and `lake build` in this folder (Lean and Mathlib v4.33.0). The main theorem, in [ShortNPD/Main.lean](ShortNPD/Main.lean), is
+Run `lake exe cache get` and `lake build` in this folder (Lean and Mathlib v4.33.0). The main theorem, in [ShortNPD/Equal.lean](ShortNPD/Equal.lean), is
 
 ```lean
-theorem ShortNPD.np_subset_d (L : Set ℕ) (hL : InNP L) : InD L
+theorem ShortNPD.np_eq_d (L : Set ℕ) : InNP L ↔ InD L
 ```
 
 The definitions are in [ShortNPD/Machine.lean](ShortNPD/Machine.lean).
 - `InNP L`: some nondeterministic Turing machine with one two-way infinite tape and some polynomial p satisfy: x ∈ L if and only if a run on the binary digits of x accepts within p(ℓ(x)) steps.
 - `InD L`: some integer polynomial F in finitely many variables and some polynomial p satisfy: x ∈ L if and only if F(x, w) = 0 for some natural numbers w below 2^{p(ℓ(x))}.
 
-`ShortNPD.lean` checks that the theorem depends only on `propext`, `Classical.choice` and `Quot.sound`. The development is independent of Yu's. It does not cover D ⊆ NP, the exponents 8 and 16, soundness over all of Z, or Theorem 3.
+`ShortNPD.lean` checks that the theorem depends only on `propext`, `Classical.choice` and `Quot.sound`. The development is independent of Yu's. It does not cover the exponents 8 and 16, soundness over all of Z, or Theorem 3.
 
-It follows §§2–6, with these simplifications.
+NP ⊆ D follows §§2–6, with these simplifications.
 - **Logarithms without analysis.** Lemmas 4 and 5 are replaced by a B-adic statement. Two explicit polynomial sequences P = P_n(z), S = S_n(z) satisfy (1+z)(S′P − SP′) = P² − (n!)²z^{2n}, so S/P agrees with log(1+z) up to order 2n. If all prime factors of B exceed 2n, b ≡ 0 mod B and k ≤ 2n+1, then S(b)/P(b) ≡ T·S(B)/P(B) mod B^k if and only if 1+b ≡ (1+B)^T mod B^k. There is no real logarithm, no integral and no bound on lcm(1,…,ν).
 - **Choice of B.** B = g^m + 1, with m a power of two and g even. Every prime factor of B exceeds 2m, so it is prime to the small factorials. If Q divides g, then B ≡ 1 mod Q, as §5(B) needs.
 - **Primes.** The primes come from the factorisation of central binomial coefficients, with U of order n² instead of n log n.
 - **Machine runs.** Instead of windows, the tableau uses linear equations and bitwise inclusions only. Both directions are proved by removing one row at a time.
 - **Guard.** Version (i) of §2, with V = x + κ.
+
+**D ⊆ NP.** The machine must guess w and check F(x, w) = 0 and the bound on w. It keeps a vector u of numbers, starting from 0. In each step every entry is replaced by c·u_i + a with small constants: digits are appended to x and w, and n, 2^n − 1 are counted up together. The tape holds in binary all monomials in u of bounded degree. A step is a linear map on these, so one sweep of a finite automaton with carries carries it out, and the final polynomial conditions are linear equations between monomials. No multiplication is ever performed.
 
 | Module | Content |
 |---|---|
@@ -151,4 +153,5 @@ It follows §§2–6, with these simplifications.
 | `LogSeq`, `LogPure` | the sequences P and S; (1+B)^T modulo B^k |
 | `BinPure`, `CenGadget`, `BinGadget` | binomial coefficients |
 | `Bits`, `InclPure`, `Incl2`, `InclGadget` | bitwise inclusion |
-| `Machine`, `Tableau`, `Main` | Turing machines; the theorem |
+| `Machine`, `Tableau`, `Main` | Turing machines; NP ⊆ D |
+| `Sweep`, `Monom`, `Equal` | D ⊆ NP; the theorem |
