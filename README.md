@@ -6396,3 +6396,9 @@ In the Weyl skew field D₁(C) = C(x)(∂) the integers are positive-existential
 ### EntireSolutionsInSprayFibredFamilies
 Hilbert's tenth problem over entire functions of one variable: for polynomial systems whose solution families carry fibre-dominating holomorphic sprays away from finitely many points (affine-space, torus, homogeneous, flexible and twisted Danielewski fibres, possibly non-isotrivial), an entire solution exists iff local holomorphic germs exist at the finitely many bad points (local-global principle via Forstnerič's Oka principle for ramified maps), and this is decidable by a multiplicity-one test on a resolution. Example u²v³ = z: continuous solution, no entire one. Any undecidability proof must use infinitely many non-spray-fibred components; the "Oka or hyperbolic" split fails in fibre dimension ≥ 2 and the leftover regimes are described. Written proof, not independently audited. [Package](EntireSolutionsInSprayFibredFamilies/)
 <!-- sprayfibred-20261207:end -->
+
+
+<!-- coupled-product-20261207:start -->
+### CoupledProductPrincipleForAnalyticCompleteness
+An abstract theorem behind the known Sigma^1_1-complete Diophantine problems: a Diophantine coding of integer sequences with a Diophantine shift gives Sigma^1_1-hardness, with instances over entire functions on C^2 and C_p^2, Kronecker tilts, Z^N with shift and Witt vectors. The matching cap: products of compact or saturated factors with decidable existential theory, coupled by a shift, stay in Pi^0_1 (C^N, Z_p^N), and finite factors are decidable. Ordinal ranks of unsolvable instances are not bounded by the shape of the system: one fixed-shape family is cofinal for every Pi^1_1-norm. Written proof, not independently audited. [Package](CoupledProductPrincipleForAnalyticCompleteness/)
+<!-- coupled-product-20261207:end -->
