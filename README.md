@@ -5939,3 +5939,9 @@ Recognising braid-equation solutions from skew braces (Hexagon 2612.00662) in th
 ### PlanarStellarCertificates
 Extends StellarCertificatesForPLProblems: an embeddable graph with n vertices and m edges has a stellar certificate of planarity of length ≤ n + 2(3n+3)(2^m − 1) (elementary); dimension 1 is linear. Polynomial bounds and lower bounds remain open. Written proof, not independently audited. [Package](PlanarStellarCertificates/)
 <!-- planar-stellar-certificates-20261207:end -->
+
+
+<!-- product-threshold-sign-savings-20261207:start -->
+### ProductThresholdSignSavings
+Three of the 19 hand-imposed positivity conditions on Sun's universal quadratic system are redundant or mergeable (one follows from the equations, one is removed by a sign symmetry, three merge into an interval product). This lowers the conditional undecidability thresholds to H_n for n >= 99 products (was 107), Q_k for k >= 51 quadrics (was 54) and CP^2 extension with 39 top cells (was 40); also, two products in the straight-line model cannot define N. Written proof, not independently audited. [Package](ProductThresholdSignSavings/)
+<!-- product-threshold-sign-savings-20261207:end -->
