@@ -5813,3 +5813,9 @@ Apolar schemes: unconditional bound reg(W) ≤ len(W) − n for any apolar schem
 ### FiniteHSpaceExtensionPrimeSpectra
 Prime spectra of finite extension problems: for Y finite simply connected with finite π_i (i < d), if the Postnikov stage P_{d−1}Y is an H-space then the extension template has strictly cyclic idempotent polymorphisms of every arity coprime to m = ∏P_Y, and the set of primes p for which it pp-constructs linear equations over F_p is exactly P_Y (all primes otherwise). Conditional on Hexagon 2612.00676 / 2612.00692: EXT(Y,d), and the bits of the strict-extension count, are definable in rank logic with characteristics Ω iff W is an H-space and P_Y ⊆ Ω. Written proof, not independently audited. [Package](FiniteHSpaceExtensionPrimeSpectra/)
 <!-- finite-hspace-prime-spectra-20261207:end -->
+
+
+<!-- encoding-packing-corollaries-20261207:start -->
+### EncodingAndPackingCorollaries
+Corollaries of Hexagon 2612.00621, 2612.00653, 2612.00667: sharp size c(n)+1 for ExactlyOne CNF encodings whose wide clauses are positive (routine transfer), no 2-CNF for AtMost-k (2 ≤ k < n), random indel/Levenshtein distance constants < 0.3998, and, conditional on the Koana–Kumabe–Nederlof set-cover theorem, 2^{o(n)} algorithms for Latin transversals, partial Latin square / Sudoku completion and bounded-rank list hypergraph edge colouring. Written proof, not independently audited. [Package](EncodingAndPackingCorollaries/)
+<!-- encoding-packing-corollaries-20261207:end -->
