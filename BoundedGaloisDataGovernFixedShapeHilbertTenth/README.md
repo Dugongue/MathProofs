@@ -1,6 +1,6 @@
 # Bounded Galois data govern fixed-shape Hilbert's tenth problem over PAC and PSC fields
 
-**Status: written proof, not independently audited.** Informal mathematics.
+**Status: written proof; internally audited by adversarial re-derivation on 2026-12-07; not human-reviewed (see the Audit section of README.md).** Informal mathematics.
 
 Over a field K, H10(K) is the set of integer polynomial systems solvable in K. The fragment H10_{v,d}(K) is its restriction to v unknowns and degree d. Earlier packages produced isolated fields whose H10 is undecidable while every fragment is decidable (non-uniform undecidability), or whose fragments sit at one intermediate degree. This package turns those examples into a classification over PAC fields, with a realisation theorem for computable fields. Full proofs are in [Proof.md](Proof.md).
 
@@ -29,6 +29,26 @@ New as far as our search shows: the extension of the fragment–template equival
 1. The exact permutation degree a shape-(v, d) system can see: it lies between dv and T(v, d).
 2. Does the computable PAC field with a Σ1-complete fragment (Corollary 4.4(e)) have a Diophantine model of Z?
 3. A characterisation of non-uniform undecidability beyond PAC/PSC fields (one direction is proved: a linked model of Z excludes it).
+
+## Audit (2026-12-07)
+
+Internally audited by adversarial re-derivation on 2026-12-07; not human-reviewed. Compared with Jarden–Shlapentokh (arXiv 1502.03885, read).
+
+| # | Verdict | Literature |
+|---|---|---|
+| 1.1 | VERIFIED | NOT-FOUND-IN-LITERATURE (routine) |
+| 2.2 | VERIFIED; strengthened: H10_{v,d}(K) ≤_m Root_{≤B′(v,d)}(K) (monotone disjunction) | KNOWN in substance (Fried–Jarden) for the whole problem |
+| 2.4, PRC paragraph | VERIFIED (TameFieldsHilbertTenthTransfer Thm 4, 5 re-derived; modulo Macintyre model completeness, Prestel–Roquette, Tarski) | — |
+| 3.1 (a)–(c) | VERIFIED | — |
+| 3.1 (d) | GAP-REPAIRED: the proof used a tt-reduction, which does not transfer Σ1-hardness; repaired by the many-one reduction above | — |
+| 3.x | VERIFIED | — |
+| 4.1 | VERIFIED | Kummer theory |
+| 4.2 | VERIFIED (the flagged "same for all admissible c": correct; it is an isomorphism of abstract Galois data, wording clarified) | NOT-FOUND-IN-LITERATURE |
+| 4.3 | **FALSE as stated** for an arbitrary computable injection (j, x) ↦ ℓ_{j,x}; counterexample with the range a noncomputable c.e. set of primes. **Correct with computable range** (repair written; the fields of 4.4 are built that way) | NOT-FOUND-IN-LITERATURE |
+| 4.4 (a), (b), (d), (e) | VERIFIED after the 4.3 repair | Spector (exact pairs), Friedberg–Muchnik |
+| 4.4 (c) | GAP-REPAIRED: "never the supremum" holds only for sequences that are not eventually constant | — |
+
+Galois data of K (Theorem 4.3): characteristic 0, perfect, algebraic, PAC, Gal(K) normal in Gal(Q^tr(√−1)) with abelian quotient; **not bounded**, hence not simple. The extension (strictly ascending fragment chains with 1-complete or intermediate whole problem; exact realisation theorem and its limits) is in the package FragmentDegreeSequencesOfComputablePACFields.
 
 ## Credits
 
