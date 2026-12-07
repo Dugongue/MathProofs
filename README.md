@@ -5891,3 +5891,9 @@ For polynomial systems invariant under a positively weighted scaling, C^k germ s
 ### PolynomialSectionsOfHyperbolicCurveFamilies
 Polynomial solutions lying on a hyperbolic curve family over Q̄(z) have computably bounded degree (effective Mordell on an étale genus ≥ 2 cover in the non-isotrivial case, Riemann–Hurwitz in the isotrivial case), so their existence is decidable. Combined with the classification of entire solutions and of entire Pell solutions, Hilbert's tenth problem over entire functions is decidable for systems whose generic fibre has dimension ≤ 1, conditional on cited effective theorems. Written proof, not independently audited. [Package](PolynomialSectionsOfHyperbolicCurveFamilies/)
 <!-- hyperbolic-polynomial-sections-20261207:end -->
+
+
+<!-- finite-degree-surface-torus-bundles-20261207:start -->
+### FiniteDegreeSetsIntoSurfaceTimesTorusCircleBundles
+Circle bundles over Σ_g × T^{2k} with Euler class m[Σ] + ω₀ (including the inflexible chiral targets N_k) have a finite mapping degree set from every closed source manifold. This extends Brooks–Goldman finiteness from k = 0. The torus directions are made rigid by the surface factor (pointwise identities U∧U = 0, W^{k+1} = 0), and the hyperbolic directions reduce to Seifert-volume rigidity on 3-dimensional slices. Consequently Z_{≤1} cannot be a degree set into these targets for any source. Written proof, not independently audited. [Package](FiniteDegreeSetsIntoSurfaceTimesTorusCircleBundles/)
+<!-- finite-degree-surface-torus-bundles-20261207:end -->
