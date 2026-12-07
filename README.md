@@ -5759,3 +5759,9 @@ Continuous sections of complex algebraic families over P¹ with at most one dege
 ### PositiveTransitiveOperatorsOnHilbertLattices
 Invariant subspaces for positive operators on Hilbert lattices: a positive operator locally quasinilpotent at an atom always has a nontrivial closed invariant subspace; hence (using Hexagon 2612.00658, Thm 1.1) a Hilbert lattice of dimension ≥ 2 carries a positive quasinilpotent operator without nontrivial closed invariant subspaces iff it is separable and atomless. The 2612.00658 operator lies in a simple non-unital AF algebra with K₀ = ℤ[1/2] containing no nonzero compacts. Positive transitive operators on ℓ² remain open. Written proof, not independently audited. [Package](PositiveTransitiveOperatorsOnHilbertLattices/)
 <!-- positive-transitive-hilbert-lattices-20261207:end -->
+
+
+<!-- stellar-certificates-pl-20261207:start -->
+### StellarCertificatesForPLProblems
+Stellar certificates for PL problems: via Hexagon 2612.00685 (or Adiprasito–Pak), K PL-embeds in ℝᵈ iff an iterated stellar subdivision of K is a subcomplex of one of the d-simplex; for d ≥ 5 the shortest such certificate is not computably bounded (Matoušek–Tancer–Wagner), and the number of stellar moves recognising PL m-spheres (m ≥ 5) is not computably bounded (Novikov). Written proof, not independently audited. [Package](StellarCertificatesForPLProblems/)
+<!-- stellar-certificates-pl-20261207:end -->
