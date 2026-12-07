@@ -1,6 +1,6 @@
 # Product systems at fixed shape: generic decidability for k ≥ 2n + 1 and k ≤ n + 1
 
-Status: written proof, not independently audited. Informal mathematics.
+Status: written proof; internally audited by adversarial re-derivation on 2026-12-07; not human-reviewed. Informal mathematics. Audit changes are marked "Corrected:".
 
 ## 0. Setting and the previous state
 
@@ -15,7 +15,7 @@ New here:
 | 1 | k ≥ 2n + 1: generic instances satisfy the integral Hasse principle, and only finitely many explicitly computable primes matter; hence generic decidability | PROVED |
 | 2 | k = n + 1: generic instances have all integer solutions of explicitly bounded height (elementary Runge argument); hence generic decidability | PROVED |
 | 3 | Remaining band n + 2 ≤ k ≤ 2n. The completed variety is a complete intersection with ω_{X̄}(D) ≅ O(2n − k), D the boundary hyperplane section: log Fano exactly for k ≥ 2n + 1, log Calabi–Yau for k = 2n, and ω(D) ample for k < 2n | PROVED (the computation); the band is OPEN |
-| 4 | n = 1: no band left. n = 2: band {4}, covered by the known decidability of H_2 | PROVED |
+| 4 | n = 1: no band left. n = 2: band {4}. Corrected: it is covered only if H_2 is decidable, which rests on an unaudited project argument and is not a known result | PROVED (n = 1, and the band count); n = 2 conditional |
 
 So the constant 3 in "k ≥ 3n" improves to 2 ("k ≥ 2n + 1"), and the bottom end moves from k ≤ n to k ≤ n + 1.
 
@@ -75,6 +75,8 @@ By Ekedahl's sieve (T. Ekedahl, "An infinite version of the Chinese remainder th
 
 has natural density Π_{p∈S} p^{−n e_p} · Π_{p∉S} (1 − #V(g)(F_p)/p^n). Every factor is positive by the choice of S, and the product converges since #V(g)(F_p) = O(p^{n−2}). So such b exist.
 
+Corrected (audit 2026-12-07): the sieve must be applied to the scheme V(g) over Z[1/S], not to the flat closure of Z_Q. The reduction mod p of that closure can be strictly smaller than V(g)_{F_p}, while the condition imposed is b mod p ∉ V(g)(F_p). By the choice of S, every fibre of V(g) over Spec Z[1/S] has dimension ≤ n − 2, so V(g)_{Z[1/S]} has codimension ≥ 2 in A^n_{Z[1/S]}. Ekedahl's theorem (in Poonen's form, finitely many congruence conditions at the primes of S allowed) applies to it verbatim and gives the stated density. The conclusion is unchanged.
+
 For such b and p ∉ S, N(b) mod p has full rank 2n, so the fibre equation is solvable over Z_p (Lemma 2.1). For p ∈ S, N(b) ≡ N(b_p) and c(b) ≡ c(b_p) mod p^{e_p}, and the fibre over b_p is solvable over Z_p (it contains y_p), so the fibre over b is too (Lemma 2.1, last clause). By Lemma 2.1 the fibre over b has an integer point, which is a point of X(Z).
 
 Decidability: S is computable from the instance. Solvability of a polynomial system over Z_p is decidable (decidability of Th(Q_p): Ax–Kochen, Ershov; Z_p is defined by an existential formula). ∎
@@ -116,7 +118,7 @@ So the proved ranges are exactly: k ≥ 2n + 1, the "log Fano" side, where Theor
 
 **This is the exact reason the band resists:** below k = 2n + 1 the fibration over the n product factors has zero-dimensional fibres, so local-global for linear systems no longer gives existence. Above k = n + 1 the boundary has positive-dimensional, non-ample components, so Runge's height argument no longer pins the solutions. What is needed is an integral Hasse principle (with a possible Brauer–Manin obstruction) for log Calabi–Yau complete intersections of quadrics at k = 2n, and effective Lang–Vojta for the log-general-type range. Both are open in general.
 
-**Corollary 4.2.** (a) n = 1: the band is empty (k ≤ 2 by Theorem 3.1 together with the earlier k ≤ n case; k ≥ 3 by Theorem 2.4). H_1 is generically decidable at every shape. (b) n = 2: the band is {4}. H_2 is decidable outright (stated as known in the package UndecidabilityThresholdsOfFragmentFamilies, table row "product systems, n ≤ 2"), so H_2 is decidable at every shape. (c) n = 3: the band is {5, 6}. (d) In general the band has n − 1 shapes, against 2n − 1 before.
+**Corollary 4.2.** (a) n = 1: the band is empty (k ≤ 2 by Theorem 3.1 together with the earlier k ≤ n case; k ≥ 3 by Theorem 2.4). H_1 is generically decidable at every shape. (b) n = 2: the band is {4}. If H_2 is decidable, then H_2 is decidable at every shape. Corrected (audit 2026-12-07): the decidability of H_2 is not a published result. It comes from the project package TwoProductSystemsDecidable, an informal argument that has not been independently audited. Earlier versions described it as "known" (through the table of UndecidabilityThresholdsOfFragmentFamilies), and that description was wrong. Unconditionally, what is proved for n = 2 is generic decidability at every shape k ≠ 4. That package's own Corollary 6 records failures of the integral Hasse principle at k = 2n = 4, which is consistent with the boundary k ≥ 2n + 1 of Theorem 2.4. (c) n = 3: the band is {5, 6}. (d) In general the band has n − 1 shapes, against 2n − 1 before.
 
 ## 5. Weakest steps and what was not checked
 
