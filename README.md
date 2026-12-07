@@ -6014,3 +6014,10 @@ Polynomial points on a non-split norm-one torus a^2 - d(z)b^2 = 1 over Qbar(z), 
 ### MixedEulerClassCircleBundlesDegreeDichotomy
 For circle bundles N over Σ_g × T^{2k} with Euler class e = m[Σ] + ω₀ + (mixed term) and ω₀ nondegenerate, the top power e^{k+1} decides degree sets: if e^{k+1} ≠ 0 then D(M,N) is finite for every source M (modulo Brooks–Goldman), and if e^{k+1} = 0 explicit shear-and-scale self-maps give infinitely many self-degrees. Consequently no such bundle realises Z_{≤1} as a mapping degree set. Written proof, not independently audited. [Package](MixedEulerClassCircleBundlesDegreeDichotomy/)
 <!-- mixed-euler-circle-bundles-20261207:end -->
+
+
+<!-- twisted-tori-cosets-20261207:start -->
+### EntireSectionsOfTwistedToriAreCosets
+
+For every algebraic torus over C(z), split or twisted and of any rank, the Zariski closure of an entire section is a C(z)-coset of a subtorus (a Borel theorem on finite ramified coverings plus Galois descent and Steinberg's theorem). Consequently Diophantine definitions over the entire functions whose witnesses lie on tori are never rigid and cannot define the exponential set {(c, e^{cz})}; decidability of entire points on cosets of rank ≥ 2 twisted tori stays open. Written proof, not independently audited. [Package](EntireSectionsOfTwistedToriAreCosets/)
+<!-- twisted-tori-cosets-20261207:end -->
