@@ -1,7 +1,9 @@
 # Tiers of undecidability: which partitions of undecidable problems are real
 
-Status: synthesis and index of twelve packages. Every result quoted here is a written proof in the linked package,
-not independently audited. Nothing new is proved in this file.
+Status: synthesis and index of twelve packages. Every result quoted here is a written proof in the linked package.
+The packages were internally audited by adversarial re-derivation on 2026-12-07 (not human-reviewed); each carries
+its verdict table, and the section "Audit and later packages" below lists what changed. Nothing new is proved in
+this file.
 
 ## Question
 
@@ -30,8 +32,8 @@ problems, function rings.
 | Weakest theory proving Σ₁-completeness | Depends on the definition of the set, not on the set; WKL₀ and RCA₀ add nothing beyond PRA, ACA₀ nothing beyond PA | [ProvableReductionsBetweenUndecidableProblems](../ProvableReductionsBetweenUndecidableProblems/) |
 | Independence of the classification from ZFC by forcing | Decidability statements for the function rings are absolute | [LogicalFormOfDecidabilityQuestions](../LogicalFormOfDecidabilityQuestions/) |
 | Generic-case / coarse computability tier | Every creative problem agrees with any chosen c.e. set off a density-0 set under some computable bijective encoding | [EncodingSpectraOfUndecidableProblems](../EncodingSpectraOfUndecidableProblems/) |
-| Hard cores | No c.e. undecidable problem has one | [EncodingSpectraOfUndecidableProblems](../EncodingSpectraOfUndecidableProblems/) |
-| Randomness of the solvability probability of a ring | It is left-c.e., wtt-equivalent to H10 of the ring, and never Martin-Löf random | [SolvabilityProbabilitiesAreNotRandom](../SolvabilityProbabilitiesAreNotRandom/) |
+| Hard cores | No c.e. undecidable problem has a c.e. one (non-c.e. hard sets of no-instances exist) | [EncodingSpectraOfUndecidableProblems](../EncodingSpectraOfUndecidableProblems/) |
+| Randomness of the solvability probability of a ring | It is left-c.e., Turing-equivalent to H10 of the ring, and never Martin-Löf random when the code has computable measure (known in substance: Bienvenu–Downey 2009) | [SolvabilityProbabilitiesAreNotRandom](../SolvabilityProbabilitiesAreNotRandom/) |
 | Diophantine reducibility among listable rings | Every listable ring with a Diophantine model of Z is equivalent to Z (Pasten) | [DiophantineInterpretabilityBetweenRings](../DiophantineInterpretabilityBetweenRings/) |
 | Product-count-preserving reductions | Vacuous; template reductions are the right notion | [UndecidabilityThresholdsOfFragmentFamilies](../UndecidabilityThresholdsOfFragmentFamilies/) |
 
@@ -70,6 +72,30 @@ problems, function rings.
 - Does the non-uniform PAC field have an unlinked model of Z?
 - The remaining comparisons among C(t1,t2), C[z], R(t), Q((t)) under Diophantine reducibility.
 - The gap between Con(T) and uniform Σ₁-reflection for the reduction between the two definitions of H10.
+
+## Audit and later packages
+
+Audit of 2026-12-07 (internal, by adversarial re-derivation; not human review). About 208 statements across the
+collection: 112 re-derived in full, 53 verified modulo a cited theorem, 31 gaps repaired, 4 gaps open, 8 false as
+written and corrected. No main theorem in the tables above was refuted. Corrections that affect this index:
+
+- The generic-case and coarse results concern constructed encodings only; nothing is claimed for standard
+  coefficient-list encodings.
+- "Hard cores" and "randomness" rows corrected as shown above.
+- "Algebraic fields whose H10 does not compute the halting set have no Diophantine model of Z": true for algebraic
+  fields; for non-algebraic fields it holds parameter-free only.
+- "H10(Z) is uniform at 11 unknowns and degree 4" (in the Galois-sources package) is not one known fragment.
+- The single-fold theorem is announced over the natural numbers; exact counts over Z need integer-unknown
+  single-fold representations, which are not proved.
+- The product-count threshold 99 is this collection's count from Sun's system, not a statement of Sun; the
+  decidability of two-product systems is a result of this collection and is not audited.
+- New: "H10 of a computable field is 1-complete" is Σ₃-complete as an index set.
+
+Later packages: the two-part synthesis FineGrainedUndecidabilityICollapseTheorem and
+FineGrainedUndecidabilityIIGenuinePartitions; the standalone papers HilbertTenthIndexSetsAndDegreeSpectra,
+HilbertTenthOverEntireFunctionsInTwoVariablesIsAnalyticComplete, UniformVersusFixedShapeHilbertTenth and
+ConditionalReductionsInDiophantineUndecidability; and the extensions FragmentDegreeSequencesOfComputablePACFields,
+WeihrauchDegreesOfDiophantineDecisionAndSearch and RationalNumbersWithoutDiophantineIntegers.
 
 ## Credits
 
