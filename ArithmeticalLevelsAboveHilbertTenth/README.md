@@ -1,6 +1,6 @@
 # ArithmeticalLevelsAboveHilbertTenth
 
-**Status: written proof, not independently audited.**
+**Status: written proof; internally audited by adversarial re-derivation on 2026-12-07; not human-reviewed.** Four statements were corrected; see "Audit (2026-12-07)" below.
 
 H10 itself is Σ1-complete wherever it is undecidable in this series (package MyhillCollapseForDiophantineProblems). Its natural variants are not. This package places them exactly in the arithmetical and Ershov hierarchies: counting solutions, inclusion and equality of Diophantine sets, questions about mapping-degree sets, uniform H10 over computable fields, and the classification questions "is H10 decidable / complete for this field".
 
@@ -9,8 +9,8 @@ H10 itself is Σ1-complete wherever it is undecidable in this series (package My
 | # | Statement | Status |
 |---|---|---|
 | 1.0 | Davis 1972: {P : #solutions ∈ M} is undecidable for every nontrivial M | KNOWN |
-| 1.1 | ≥k solutions Σ1-complete; exactly k ∈ D_2 and Π1-hard (k ≥ 1); infinitely many ∈ Π2 and Σ1-hard; finitely many Π1-hard | PROVED |
-| 1.2 | Finite-fold representations ⇒ "infinitely many solutions" Π2-complete; single-fold ⇒ "exactly k" D_2-complete. The value-set versions (projection infinite / of size k) are Π2- and D_2-complete unconditionally | CONDITIONAL / PROVED |
+| 1.1 | ≥k solutions Σ1-complete; exactly k ∈ D_2 and Π1-hard (k ≥ 1); infinitely many ∈ Π2 and Σ1-hard (so not co-c.e.); finitely many Π1-hard. Corrected: "infinitely many is not c.e." is not proved unconditionally | PROVED |
+| 1.2 | Finite-fold representations ⇒ "infinitely many solutions" Π2-complete; single-fold with integer unknowns ⇒ "exactly k" D_2-complete (Corrected: single-fold over N alone does not suffice over Z). The value-set versions (projection infinite / of size k) are Π2- and D_2-complete unconditionally | CONDITIONAL / PROVED |
 | 1.3 | Is "infinitely many solutions" over Z even non-c.e.? | OPEN (the level of a natural question is undetermined between Σ1-hard and Π2) |
 | 1.4 | Same over Q (assuming Bhargava–Burungale, arXiv 2611.16130), O_K, Z[S⁻¹]; Π2-completeness would also need a finite-fold Diophantine definition of Z | PROVED / CONDITIONAL |
 | 2.1 | Inclusion/equality of Diophantine (projected) sets Π2-complete; of zero sets Π1-complete | PROVED |
@@ -24,6 +24,28 @@ KNOWN: Davis's 1972 theorem, the classical index sets (Soare), Matiyasevich's si
 ## Update (later packages)
 
 The finite-fold problem is described here as open. A 2026 preprint announces a proof that every c.e. set has a single-fold Diophantine representation over N, with a simplified proof by Cantone–Omodeo (arXiv 2611.38234); neither is checked here. If accepted, 1.2 gives: "infinitely many integer solutions" is Π2-complete, and "exactly k solutions" over N is D_2-complete; over Z the D_2 statement still needs a single-fold passage from N to Z. The consequences, the unconditional versions over polynomial rings D[T] (Miller–Shlapentokh), and the levels over other rings are in SolutionCountLevelsUnderSingleFoldRepresentations and InfinitelyManyPointsAcrossRings. Open question 1 below is answered under that hypothesis (not c.e.; Π1-hard); no unconditional Π1-hardness construction was found there (Davis-style products do not give one).
+
+## Audit (2026-12-07)
+
+Internally audited by adversarial re-derivation on 2026-12-07; not human-reviewed. Sources read: the OpenAI single-fold preprint, Koymans–Pagano (arXiv 2412.01768, Theorems 1.1–1.2), Alpöge–Bhargava–Ho–Shnidman (arXiv 2501.18774, Theorem 1.1, Corollary 1.2), Bhargava–Burungale (arXiv 2611.16130, Theorem A, Corollary 1.2).
+
+| Statement | Verdict | Note |
+|---|---|---|
+| 1.0 (Davis) | VERIFIED-MODULO-UNREAD | KNOWN; original not read |
+| 1.1(a)–(c) | VERIFIED | |
+| 1.1(d), hardness | VERIFIED | |
+| 1.1(d), "Inf is not c.e." | GAP-OPEN | does not follow from $\Sigma_1$-hardness (which gives only "not co-c.e."); holds under finite-fold; Corrected in Proof.md |
+| 1.2(a) | VERIFIED | implication from finite-fold representations of primitive recursive relations |
+| 1.2(b) | GAP-REPAIRED | the hypothesis must be single-fold with integer unknowns; the claimed single-fold theorem is over $\mathbb N$ and does not supply it |
+| 1.2(c), value-set $\Pi_2$ | VERIFIED | |
+| 1.2(c), value-set $D_2$ | GAP-REPAIRED | the written reduction reduced the symmetric difference; corrected reduction given |
+| 1.4 | GAP-REPAIRED | the gadget left the witness unknowns of the definition of $\mathbb Z$ free, so all counts were $\aleph_0$; corrected gadget given. $\mathcal O_K$ input is Koymans–Pagano Thm 1.2 (Diophantine subset); ABHS Cor. 1.2 states only a Diophantine model |
+| 2.1(a), (b) | VERIFIED | |
+| 3.1, 3.2 | VERIFIED as implications from (U) | (U) itself not checked; Löh–Uschold upper bound VERIFIED-MODULO-UNREAD |
+| 4.1(a)–(e) | VERIFIED-MODULO [the family $K_{f(a)}$ of HilbertTenthDegreesOfComputableFields, Thm 2.2] | quantifier counts re-derived; the family is audited separately |
+| Remark (isomorphism $\Sigma^1_1$-complete) | VERIFIED-MODULO-UNREAD | KNOWN (Calvert) |
+
+Classical versus new: 1.1, 2.1 and the value-set part of 1.2(c) are routine consequences of DPRM and classical index sets (FOLKLORE-LIKELY); 1.2(a) is the standard observation behind Matiyasevich's finite-fold problem (KNOWN in substance).
 
 ## Weakest step
 
