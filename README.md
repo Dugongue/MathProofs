@@ -5995,3 +5995,10 @@ Any degree-3 polynomial computed by a straight-line program with three products 
 ### SmoothSectionsHolomorphicGermCriterion
 Hilbert's tenth problem with constant z over smooth and real-analytic functions of one complex variable. Local solvability at a point is the same for smooth, real-analytic, holomorphic and formal germs, with the same branch classes (Taylor series in z and z-bar, then Artin approximation). This gives a necessary criterion (HG), shown decidable. HG is also sufficient for generically smooth systems; for all systems, sufficiency is conditional on a stratified smoothing lemma. Written proof, not independently audited. [Package](SmoothSectionsHolomorphicGermCriterion/)
 <!-- smooth-holomorphic-germ-20261207:end -->
+
+
+<!-- pell-winding-numbers-20261207:start -->
+### WindingNumbersOfEntirePellSolutions
+
+Entire solutions of a² − d(z)b² = 1 carry integer winding numbers; this package proves that any Diophantine definition over O(C) whose auxiliary unknowns have transcendence degree ≤ 1 contains, with each transcendental solution, a full coset of winding numbers, so neither the identity component ±exp(wO) nor any multiplicative relation on winding numbers can be defined that way. It also shows that defining the constant-exponent family {e^{cw}} for d = z² − 1 would make Z Diophantine and Hilbert's tenth problem over entire functions undecidable. Written proof, not independently audited. [Package](WindingNumbersOfEntirePellSolutions/)
+<!-- pell-winding-numbers-20261207:end -->
