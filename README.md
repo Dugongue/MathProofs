@@ -6310,3 +6310,9 @@ Hilbert's tenth problem over entire functions on C² with the constants z₁, z�
 ### FragmentDichotomyFailsForLinkedModels
 A computable polynomial ring K[T] over an infinite multiquadratic field has a 1-complete Hilbert's tenth problem and a linked Diophantine model of Z (Denef), yet its fragment of one unknown and degree 2 has intermediate Turing degree. So "decidable or 1-complete" fails for rings with a linked model of Z, and the surviving form concerns finitely generated rings. Also: templates realise every c.e. degree, closure properties cannot force the dichotomy, and two-unknown H10(Z) is decidable under effective Mordell. Written proof, not independently audited. [Package](FragmentDichotomyFailsForLinkedModels/)
 <!-- fd-linked-20261207:end -->
+
+
+<!-- section-principle-scope-20261207:start -->
+### SemialgebraicSectionPrincipleScopeAndSmoothFailure
+The semialgebraic section principle, which would make Hilbert's tenth problem over C^k function rings Σ₁, is false for C^∞: y² = x g² with y(1) = 1 has a smooth solution on [−1,1] and no Nash solution. It holds for families with finite fibres (every continuous section is then semialgebraic) and for semialgebraically locally trivial families. The open part is confined to the degeneration strata. The package also gives an upper-bound criterion and a placement table of function rings between Σ₁ and Σ¹₁. Written proof, not independently audited. [Package](SemialgebraicSectionPrincipleScopeAndSmoothFailure/)
+<!-- section-principle-scope-20261207:end -->
