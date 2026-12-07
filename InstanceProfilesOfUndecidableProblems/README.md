@@ -1,6 +1,6 @@
 # Instance profiles of undecidable problems
 
-Status: written proof, not independently audited.
+Status: internally audited by adversarial re-derivation on 2026-12-07; not human-reviewed. See "Audit (2026-12-07)" in README.md.
 
 For a sound theory T and an undecidable problem P with a fixed defining formula σ, which no-instances can T prove
 to be no-instances? This folder studies the map T ↦ N_T(P) = { x : T ⊢ ¬σ(x) } for the Σ1-complete problems of
@@ -43,6 +43,24 @@ Shavrukov–Visser density. New here, as far as our search went: the formulation
 specific problems, the observation that only a true reduction (Thm 2), or only the forward half (Thm 3), is needed,
 the explicit instances of §2.1, and the collapse statements Thm 8 and Thm 10 in this form. We found no source that
 states them for these problems; they are short consequences of the classical results.
+
+## Audit (2026-12-07)
+
+Internally audited by adversarial re-derivation on 2026-12-07; not human-reviewed.
+
+| Statement | Verdict | Literature |
+|---|---|---|
+| Thm 1 | VERIFIED | CLASSICAL (Post; Rogers §7) |
+| Thm 2 | VERIFIED (uses only consistency of T) | CLASSICAL in substance (productive-function / recursion-theorem argument) |
+| Thm 3 | VERIFIED-MODULO [Gödel's second theorem] | KNOWN in spirit |
+| §2.1 table | VERIFIED given the cited reductions; Nash–continuous row corrected (Remark 5 holds for the word-problem systems Σ_w only); degree-set row conditional on (U) | — |
+| Lemma 4 | VERIFIED as informal mathematics; the EA-formalisation of the backward half is argued, not written out | Denef 1978 (the mathematics) |
+| Thm 7 | VERIFIED | KNOWN (Chaitin's description-length bound, Diophantine form) |
+| Thm 8(a) | VERIFIED | KNOWN in substance (formalised MRDP, Gaifman–Dimitracopoulos) |
+| Thm 8(b), (c) | VERIFIED-MODULO-UNREAD [Smullyan 1961; Muchnik 1958: effectively inseparable pairs of c.e. sets are computably isomorphic] | FOLKLORE-LIKELY corollary; closest prior statement Pour-El–Kripke 1967 (theories); instance-pair form NOT-FOUND-IN-LITERATURE |
+| Thm 10 | VERIFIED; density VERIFIED-MODULO-UNREAD [Shavrukov–Visser 2014] | — |
+| Thm 13 | VERIFIED-MODULO-UNREAD [Schmerl 1979; Beklemishev 2003: PA ≡_Π1 union of EA_α, α < ε0]; (b), (c) re-derived | FOLKLORE-LIKELY |
+| Rem 14 | VERIFIED-MODULO-UNREAD [Turing 1939] | CLASSICAL |
 
 ## Open questions
 

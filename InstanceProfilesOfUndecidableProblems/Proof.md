@@ -1,6 +1,6 @@
 # Instance profiles of undecidable problems: proofs
 
-Status: written proof, not independently audited.
+Status: internally audited by adversarial re-derivation on 2026-12-07; not human-reviewed. See "Audit (2026-12-07)" in README.md.
 
 ## 0. Conventions
 
@@ -61,7 +61,7 @@ f and c depends only on f and the programming system.
 *Proof.* Suppose T ⊢ ¬σ(x_T). Then q halts, so q ∈ K, so x_T = f(q) ∈ P, so σ(x_T) is a true Σ1 sentence and T ⊢
 σ(x_T) by Theorem 1(a). T would be inconsistent. Hence T ⊬ ¬σ(x_T), q never halts, q ∉ K and x_T ∉ P. The program q
 consists of the enumerator of T plus a fixed wrapper (the recursion-theorem code and the code of f), so |q| ≤ |T| + c.
-∎
+∎ (Audit note: only consistency of T and Σ1-completeness are used, not full soundness.)
 
 So for every problem in the stock whose canonical definition is Σ1, a concrete independent no-instance exists for
 every T **as soon as the undecidability proof is true**; T need not prove anything about the reduction. The
@@ -131,7 +131,10 @@ The undecidability theorem for these rings (all rings containing global Nash fun
 Σ_w with "solvable iff w = 1 in a fixed finitely presented group") makes σ_{R_N} a Σ1 problem (Nash functions are
 finitary objects) with a true reduction from K (via Novikov–Boone and the family Σ_w). Theorem 2 gives x_T with
 x_T ∉ N_T(R_N); so x_T ∉ N_T(R) for every R in the interval. For R ≠ R_N the instance is a no-instance because the
-cited theorem says the solvability is the same for all R in the interval.
+cited theorem says the solvability is the same for all R in the interval. *Corrected:* this equality of solvability
+across the interval is asserted by the cited theorem only for the systems Σ_w of the word-problem family, not for all
+systems (for all systems it would make H10 over continuous functions equal to the c.e. set H10 over Nash functions,
+which is open). The remark uses it only for x_T = Σ_{w_T}, so the conclusion stands.
 
 **Remark 6 (degree sets).** "Some map M → N has degree d" is Σ1 (simplicial approximation: a simplicial map from
 an iterated barycentric subdivision of a triangulation of M). The package SignSelectingDegreeSets shows: for every
@@ -236,6 +239,10 @@ EA_{max β_i + 1}, and max β_i + 1 < λ. Instances outside N_PA(P) have ρ = �
 collapses: by Turing's completeness theorem for consistency progressions (A. M. Turing 1939; S. Feferman 1962 for
 reflection progressions), every true Π1 sentence is provable in some T_a with |a| = ω + 1, a ∈ O. So the only rank
 with content is one taken along a fixed natural notation system, as in Theorem 13.
+
+## 5a. Prior statements (found in audit)
+
+Theorem 8 is the instance-problem form of classical facts. (a) rests on the formalised MRDP theorem (Gaifman–Dimitracopoulos 1982): every Π1 sentence is EA-provably equivalent to the unsolvability of a specific Diophantine equation (stated informally already by Davis–Matiyasevich–Robinson 1976). (b) and (c) are Smullyan's effective inseparability of (theorems, refutables) and the theorem of Muchnik (1958) and Smullyan (1961) that effectively inseparable pairs of c.e. sets are computably isomorphic; the closest prior statement of the "proof-theoretic collapse" is Pour-El and Kripke, Deduction-preserving "recursive isomorphisms" between theories, Fund. Math. 61 (1967), which proves that suitable consistent c.e. theories are recursively isomorphic by maps preserving provability and refutability. We did not find the statement for pairs (yes-instances, T-refuted instances) of Diophantine problems; it is a short corollary and should be cited as such. (In Definition 9 the relation ≼_B is used for all instances; yes-instances go to the bottom class.)
 
 ## 6. What is proved, what is not
 
