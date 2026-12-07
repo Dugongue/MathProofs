@@ -5421,3 +5421,8 @@ Four prose proofs give consequences of Czupor’s published Lean results. [Dense
 
 [Proof](ProjectiveIsomorphismComputableField/ProjectiveIsomorphismComputableField.md) constructs smooth projective geometrically integral surfaces over one fixed computably presented algebraically closed field of characteristic zero. Their isomorphism relation realizes a universal computably enumerable equivalence relation. The inputs use named elements of that field, which can be transcendental.
 <!-- smooth-projective-isomorphism-computable-field:end -->
+
+
+<!-- resolution-contact-lemma:start -->
+- [Finite-sum lemma for guarded exact lifting](ResolutionCrossovers/UnprotectedContact.lean), with a Lean proof.
+<!-- resolution-contact-lemma:end -->
