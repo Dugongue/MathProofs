@@ -238,14 +238,15 @@ lemma BoxFourier.heckeMain_smul {a : Ideal (𝓞 K)} (β : Basis ι ℤ a) (q : 
   · rw [BoxFourier.genAvg_smul]; ring
   · simp
 
-/-- **Detector identity.** `Σ_T c_T · heckeSum(unitAvg Φ T, T)` is the `Λ_K`-sum over `N J ≤ X`
-of the detector `Φ(x) Σ_T c_T λ_T(x)` summed over the `R`-orbit of the generator of `aJ`. -/
-theorem sum_heckeSum_unitAvg {a : Ideal (𝓞 K)} (ha : a ≠ ⊥) (β : Basis ι ℤ a)
-    (R : Finset (𝓞 K)ˣ) (Φ : (ι → ℤ) → ℂ) (𝒯 : Finset (InfType K)) (c : InfType K → ℂ)
+/-- **Detector identity.** For a finite indexed family `(T_k, c_k)_{k ∈ s}`,
+`Σ_k c_k · heckeSum(unitAvg Φ T_k, T_k)` is the `Λ_K`-sum over `N J ≤ X` of the detector
+`Φ(x) Σ_k c_k λ_{T_k}(x)` summed over the `R`-orbit of the generator of `aJ`. -/
+theorem sum_heckeSum_unitAvg {κ : Type*} {a : Ideal (𝓞 K)} (ha : a ≠ ⊥) (β : Basis ι ℤ a)
+    (R : Finset (𝓞 K)ˣ) (Φ : (ι → ℤ) → ℂ) (s : Finset κ) (Tf : κ → InfType K) (c : κ → ℂ)
     (X : ℝ) :
-    ∑ T ∈ 𝒯, c T * heckeSum β (unitAvg β R Φ T) T X =
+    ∑ k ∈ s, c k * heckeSum β (unitAvg β R Φ (Tf k)) (Tf k) X =
       ∑ J ∈ idealsUpTo K X, (vonMangoldtK J : ℂ) *
-        orbitVal a R (fun x => resPart β Φ x * ∑ T ∈ 𝒯, c T * T.eval (x : K)) J := by
+        orbitVal a R (fun x => resPart β Φ x * ∑ k ∈ s, c k * (Tf k).eval (x : K)) J := by
   unfold heckeSum
   simp_rw [Finset.mul_sum]
   rw [Finset.sum_comm]
@@ -270,29 +271,31 @@ theorem sum_heckeSum_unitAvg {a : Ideal (𝓞 K)} (ha : a ≠ ⊥) (β : Basis �
     unfold heckeVal
     simp only [Finset.mul_sum]
     rw [Finset.sum_comm]
-    refine Finset.sum_congr rfl fun η _ => Finset.sum_congr rfl fun T _ => ?_
+    refine Finset.sum_congr rfl fun η _ => Finset.sum_congr rfl fun k _ => ?_
     ring
   · unfold idealVal orbitVal
     simp [dif_neg hP]
 
 /-- **Step 3/4 core: a detector sum from `HeckePrimeSumError`.** Uniformly in the subgroup `H`,
-its transversal `R`, the `q`-periodic `|Φ| ≤ 1` and the finite family `𝒯` of infinity types of
-size `≤ (log X)^B` with `Φ λ_T` `H`-invariant, the `Λ_K`-sum of the `R`-orbit detector equals
-`Σ_T c_T · heckeMain(unitAvg Φ T, T)` up to `C · #R · Σ|c_T| · X (log X)^{-A}`. -/
+its transversal `R`, the `q`-periodic `|Φ| ≤ 1` and the finite indexed family `(T_k, c_k)_{k ∈ s}`
+of infinity types of size `≤ (log X)^B` with `Φ λ_{T_k}` `H`-invariant, the `Λ_K`-sum of the
+`R`-orbit detector equals `Σ_k c_k · heckeMain(unitAvg Φ T_k, T_k)` up to
+`C · #R · Σ|c_k| · X (log X)^{-A}`. -/
 theorem detector_heckeSum_error (hH : HeckePrimeSumError)
     (K : Type) [Field K] [NumberField K] {ι : Type} [Fintype ι] [DecidableEq ι]
     (a : Ideal (𝓞 K)) (ha : a ≠ ⊥) (β : Basis ι ℤ a) (A B : ℝ) (hA : 1 < A) (hB : 0 < B) :
     ∃ C X₀ : ℝ, 0 ≤ C ∧ ∀ X : ℝ, X₀ ≤ X → ∀ q : ℕ, 1 ≤ q → (q : ℝ) ≤ Real.log X ^ B →
       ∀ (H : Subgroup (𝓞 K)ˣ) (R : Finset (𝓞 K)ˣ), IsUnitTransversal H R →
       ∀ Φ : (ι → ℤ) → ℂ, QPeriodic q Φ → (∀ v, ‖Φ v‖ ≤ 1) →
-      ∀ (𝒯 : Finset (InfType K)) (c : InfType K → ℂ),
-        (∀ T ∈ 𝒯, T.size ≤ Real.log X ^ B ∧ SubgroupTwisted H β Φ T) →
+      ∀ (κ : Type) (s : Finset κ) (Tf : κ → InfType K) (c : κ → ℂ),
+        (∀ k ∈ s, (Tf k).size ≤ Real.log X ^ B ∧ SubgroupTwisted H β Φ (Tf k)) →
         ‖∑ J ∈ idealsUpTo K X, (vonMangoldtK J : ℂ) *
-            orbitVal a R (fun x => resPart β Φ x * ∑ T ∈ 𝒯, c T * T.eval (x : K)) J -
-          ∑ T ∈ 𝒯, c T * heckeMain β q (unitAvg β R Φ T) T X‖ ≤
-          C * (R.card : ℝ) * (∑ T ∈ 𝒯, ‖c T‖) * X * Real.log X ^ (-A) := by
+            orbitVal a R (fun x => resPart β Φ x * ∑ k ∈ s, c k * (Tf k).eval (x : K)) J -
+          ∑ k ∈ s, c k * heckeMain β q (unitAvg β R Φ (Tf k)) (Tf k) X‖ ≤
+          C * (R.card : ℝ) * (∑ k ∈ s, ‖c k‖) * X * Real.log X ^ (-A) := by
   obtain ⟨C, X₀, h⟩ := hH K a ha β A B hA hB
-  refine ⟨max C 0, max X₀ 1, le_max_right _ _, fun X hX q hq hqB H R hR Φ hΦ hΦ1 𝒯 c hT => ?_⟩
+  refine ⟨max C 0, max X₀ 1, le_max_right _ _,
+    fun X hX q hq hqB H R hR Φ hΦ hΦ1 κ s Tf c hT => ?_⟩
   have hX0 : X₀ ≤ X := le_trans (le_max_left _ _) hX
   have hX1 : (1 : ℝ) ≤ X := le_trans (le_max_right _ _) hX
   have hlog : 0 ≤ Real.log X := Real.log_nonneg hX1
@@ -301,9 +304,10 @@ theorem detector_heckeSum_error (hH : HeckePrimeSumError)
   have hRpos : 0 < (R.card : ℝ) := by
     obtain ⟨η, ⟨hη, _⟩, _⟩ := hR 1
     exact_mod_cast Finset.card_pos.2 ⟨η, hη⟩
-  have each : ∀ T ∈ 𝒯, ‖heckeSum β (unitAvg β R Φ T) T X -
-      heckeMain β q (unitAvg β R Φ T) T X‖ ≤ (R.card : ℝ) * (C * X * Real.log X ^ (-A)) := by
-    intro T hT'
+  have each : ∀ T : InfType K, T.size ≤ Real.log X ^ B → SubgroupTwisted H β Φ T →
+      ‖heckeSum β (unitAvg β R Φ T) T X - heckeMain β q (unitAvg β R Φ T) T X‖ ≤
+        (R.card : ℝ) * (C * X * Real.log X ^ (-A)) := by
+    intro T hTs hTt
     have hm : ‖(((R.card : ℝ) : ℂ))⁻¹‖ = (R.card : ℝ)⁻¹ := by
       rw [norm_inv, Complex.norm_real, Real.norm_of_nonneg hRpos.le]
     have hb := h X hX0 q hq hqB (fun v => (((R.card : ℝ) : ℂ))⁻¹ * unitAvg β R Φ T v) T
@@ -314,23 +318,26 @@ theorem detector_heckeSum_error (hH : HeckePrimeSumError)
         rw [norm_mul, hm, inv_mul_le_iff₀ hRpos, mul_one]
         exact norm_unitAvg_le β R hΦ1 T v)
       (fun ε x hx hx0 => by
-        rw [BoxFourier.heckeVal_smul, BoxFourier.heckeVal_smul, unitTwisted_unitAvg β hR (hT T hT').2 ε x hx hx0])
-      (hT T hT').1
-    rw [BoxFourier.heckeSum_smul, BoxFourier.heckeMain_smul, ← mul_sub, norm_mul, hm, inv_mul_le_iff₀ hRpos] at hb
+        rw [BoxFourier.heckeVal_smul, BoxFourier.heckeVal_smul,
+          unitTwisted_unitAvg β hR hTt ε x hx hx0])
+      hTs
+    rw [BoxFourier.heckeSum_smul, BoxFourier.heckeMain_smul, ← mul_sub, norm_mul, hm,
+      inv_mul_le_iff₀ hRpos] at hb
     exact hb
   have hC : C * X * Real.log X ^ (-A) ≤ max C 0 * (X * Real.log X ^ (-A)) := by
     rw [mul_assoc]; exact mul_le_mul_of_nonneg_right (le_max_left _ _) hE
-  rw [← sum_heckeSum_unitAvg ha β R Φ 𝒯 c X, ← Finset.sum_sub_distrib]
-  calc ‖∑ T ∈ 𝒯, (c T * heckeSum β (unitAvg β R Φ T) T X -
-          c T * heckeMain β q (unitAvg β R Φ T) T X)‖
-      ≤ ∑ T ∈ 𝒯, ‖c T * heckeSum β (unitAvg β R Φ T) T X -
-          c T * heckeMain β q (unitAvg β R Φ T) T X‖ := norm_sum_le _ _
-    _ ≤ ∑ T ∈ 𝒯, ‖c T‖ * ((R.card : ℝ) * (max C 0 * (X * Real.log X ^ (-A)))) :=
-        Finset.sum_le_sum fun T hT' => by
+  rw [← sum_heckeSum_unitAvg ha β R Φ s Tf c X, ← Finset.sum_sub_distrib]
+  calc ‖∑ k ∈ s, (c k * heckeSum β (unitAvg β R Φ (Tf k)) (Tf k) X -
+          c k * heckeMain β q (unitAvg β R Φ (Tf k)) (Tf k) X)‖
+      ≤ ∑ k ∈ s, ‖c k * heckeSum β (unitAvg β R Φ (Tf k)) (Tf k) X -
+          c k * heckeMain β q (unitAvg β R Φ (Tf k)) (Tf k) X‖ := norm_sum_le _ _
+    _ ≤ ∑ k ∈ s, ‖c k‖ * ((R.card : ℝ) * (max C 0 * (X * Real.log X ^ (-A)))) :=
+        Finset.sum_le_sum fun k hk => by
           rw [← mul_sub, norm_mul]
           exact mul_le_mul_of_nonneg_left
-            ((each T hT').trans (mul_le_mul_of_nonneg_left hC hRpos.le)) (norm_nonneg _)
-    _ = max C 0 * (R.card : ℝ) * (∑ T ∈ 𝒯, ‖c T‖) * X * Real.log X ^ (-A) := by
+            ((each (Tf k) (hT k hk).1 (hT k hk).2).trans
+              (mul_le_mul_of_nonneg_left hC hRpos.le)) (norm_nonneg _)
+    _ = max C 0 * (R.card : ℝ) * (∑ k ∈ s, ‖c k‖) * X * Real.log X ^ (-A) := by
         rw [← Finset.sum_mul]; ring
 
 end ManinKP.Kai

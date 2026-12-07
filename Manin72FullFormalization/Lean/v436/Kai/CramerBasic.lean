@@ -1,4 +1,5 @@
 import Mathproof.Manin72Full.Kai.Interface
+import Mathproof.Manin72Full.Kai.U2Fourier
 
 /-! # KaiCor92U2 campaign, lane P4f-4: basic structure of the Cramér weight in coordinates
 
@@ -64,9 +65,6 @@ lemma pt_add_smul {a : Ideal (𝓞 K)} (β : Basis ι ℤ a) (v w : ι → ℤ) 
   rw [map_add, map_zsmul]
   push_cast
   rw [zsmul_eq_mul]
-
-lemma pt_mem {a : Ideal (𝓞 K)} (β : Basis ι ℤ a) (v : ι → ℤ) : pt β v ∈ a :=
-  (β.equivFun.symm v).2
 
 /-- Adding an element of `J` does not change `(x) ⊔ J`. -/
 lemma span_add_sup {J : Ideal (𝓞 K)} (x z : 𝓞 K) (hz : z ∈ J) :

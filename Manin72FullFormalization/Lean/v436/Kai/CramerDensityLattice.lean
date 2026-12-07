@@ -88,14 +88,8 @@ theorem sup_mul_eq_iff {a J : Ideal (𝓞 K)} (ha : a ≠ ⊥) {x : 𝓞 K} (hx 
 
 /-! ## The coordinate map -/
 
-/-- `pt β` as an additive homomorphism. -/
-noncomputable def ptHom {a : Ideal (𝓞 K)} (β : Basis ι ℤ a) : (ι → ℤ) →+ 𝓞 K where
-  toFun := pt β
-  map_zero' := by unfold pt; rw [map_zero]; rfl
-  map_add' v w := by unfold pt; rw [map_add]; rfl
-
-@[simp] lemma ptHom_apply {a : Ideal (𝓞 K)} (β : Basis ι ℤ a) (v : ι → ℤ) :
-    ptHom β v = pt β v := rfl
+/- `ptHom`, `ptHom_apply` and `pt_mem` come from `Kai.U2Fourier` (shared with the K4 chain). -/
+attribute [simp] ptHom_apply
 
 lemma pt_sub {a : Ideal (𝓞 K)} (β : Basis ι ℤ a) (v w : ι → ℤ) :
     pt β (v - w) = pt β v - pt β w := map_sub (ptHom β) v w
