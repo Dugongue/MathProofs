@@ -1,6 +1,6 @@
 # Fine-grained undecidability in algebra and logic. Part II: Genuine partitions
 
-**Status: written synthesis with proofs or exact pointers, not independently audited.** "BB" means assuming Bhargava–Burungale (arXiv 2611.16130): Z is Diophantine in Q. Results on product systems are conditional on Sun's universal system (arXiv 2609.01594).
+**Status: written synthesis with proofs or exact pointers; the underlying packages were internally audited by adversarial re-derivation on 2026-12-07 (Section 13 of Proof.md lists what changed); not human-reviewed.** The audited core is extracted in four standalone papers: HilbertTenthIndexSetsAndDegreeSpectra, HilbertTenthOverEntireFunctionsInTwoVariablesIsAnalyticComplete, UniformVersusFixedShapeHilbertTenth, and ConditionalReductionsInDiophantineUndecidability (all conditional results, each as an explicit implication). "BB" means assuming Bhargava–Burungale (arXiv 2611.16130): Z is Diophantine in Q. Results on product systems are conditional on Sun's universal system (arXiv 2609.01594).
 
 Full text: [Proof.md](Proof.md). Part I: [FineGrainedUndecidabilityICollapseTheorem](../FineGrainedUndecidabilityICollapseTheorem/).
 

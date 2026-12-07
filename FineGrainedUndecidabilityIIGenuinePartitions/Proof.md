@@ -101,7 +101,7 @@ The laws of UndecidabilityThresholdsOfFragmentFamilies, with the corrected hypot
 
 **Theorem 6.1 (non-collapse below θ₁; ibid., Theorem 2.1).** For any X, Y there is a pseudo-finite F with H10(F) ≡_T X ⊕ Y and every fragment of degree ≥ 2 Turing equivalent to Y. With Y of intermediate c.e. degree and X = K: θ = (1, 2), θ₁ = ∞, the whole problem has degree 0′.
 
-**Table 6.2 (known thresholds).** H10(Z) by unknowns: decidable at 1, undecidable from 11 (Sun; over N from 9, Matiyasevich), gap 2–10. By degree of one equation: decidable for d ≤ 2 (Siegel; Grunewald–Segal), undecidable for d ≥ 4, d = 3 open (Gasarch's survey). Product systems: n ≤ 2 decidable, n ≥ 99 undecidable (Sun), gap 3–98. Quadratic systems: k = 1 decidable, k ≥ 51 undecidable (Sun). H10(Q): v = 1 decidable, v ≤ 11(1 + w_BB) undecidable (BB). C[z] by generic fibre dimension: ≤ 1 decidable (conditional on the hyperbolic-curve inputs), ≥ 11 undecidable (≥ 9 under Sun), dimension 2 at least as hard as integer points on plane curves. C⁰ germs: sharp at 3. Galois-source fields: θ = ∞.
+**Table 6.2 (known thresholds).** H10(Z) by unknowns: decidable at 1, undecidable from 11 (Sun; over N from 9, Matiyasevich), gap 2–10. By degree of one equation: decidable for d ≤ 2 (Siegel; Grunewald–Segal), undecidable for d ≥ 4, d = 3 open (Gasarch's survey). Product systems: n ≤ 2 decidable (a result of this collection, not audited and not a published theorem), n ≥ 99 undecidable (99 is this collection's count from Sun's system, not stated by Sun, and another package of the collection derives 107; unconditionally, undecidable for some n₁ by Jones and Skolem reduction), gap 3–98 on those counts. (Sun's 2026 preprint claims 9 unknowns over Z in place of 11.) Quadratic systems: k = 1 decidable, k ≥ 51 undecidable (Sun). H10(Q): v = 1 decidable, v ≤ 11(1 + w_BB) undecidable (BB). C[z] by generic fibre dimension: ≤ 1 decidable (conditional on the hyperbolic-curve inputs), ≥ 11 undecidable (≥ 9 under Sun), dimension 2 at least as hard as integer points on plane curves. C⁰ germs: sharp at 3. Galois-source fields: θ = ∞.
 
 ## 7. Dependency graph
 
@@ -139,7 +139,7 @@ External inputs → results:
 
 Internal synthesis nodes: Part I Theorem A ← {A1…A9 above}; Part I Theorem B ← Theorem A proofs; Theorem 2.1 ← Lev, Sol; Theorem 3.1 ← Deg, Alg, Gal; Theorem 4.2 ← Gal, Int; Theorem 5.1 ← Gal, Gen; Theorem 6.1 ← Thr.
 
-No cycles: every arrow goes from an external input or an earlier package to a later result. The only conditional nodes are BB, Sun, (U), SSP_k, finite-fold / single-fold, inhomogeneous Birch (quoted), Coste–Ruiz–Shiota in C¹ (quoted).
+No cycles: every arrow goes from an external input or an earlier package to a later result. The conditional or quoted nodes are BB, Sun, (U), SSP_k, finite-fold / single-fold (over Z: single-fold with integer unknowns, which the announced theorem over N does not give), inhomogeneous Birch (quoted), Coste–Ruiz–Shiota (quoted; in solution form, so the C¹ caveat is not needed). (Corrected: this list was incomplete. Also used: Koymans–Pagano and Alpöge–Bhargava–Ho–Shnidman for rings of integers (the latter gives a Diophantine model only; subset statements rest on the former), Denef 1978, the Anscombe–Fehm hypothesis for residue inheritance, effective Mordell, the exponential hypothesis for entire functions, effective Bézout bounds, and the decidability of two-product systems, which is a result of this collection and has not been audited.)
 
 ## 8. Problem × invariant table
 
@@ -208,7 +208,7 @@ Ranked by how much of the picture each would settle.
 6. **Product-system middle band** n < k < 3n: generic decidability. Proved here only outside the band; direction B reports k ≥ 2n + 1 and k = n + 1, leaving n + 2 ≤ k ≤ 2n, where the generic member changes from log Fano to log Calabi–Yau at k = 2n.
 7. **Mechanism of non-henselian intermediate fields** Q ⊆ L ⊆ Q((t)) (Correction C2), and whether K_X has an unlinked model of Z.
 8. **Uniformity dichotomy for finitely generated fields** (GaloisSourcesOfUndecidability, Conjecture 6.2).
-9. **Exact level of "H10(K) is 1-complete"** over computable fields (Σ₃ upper bound; hardness needs Σ₃-hardness of ptt-completeness).
+9. **Exact level of "H10(K) is 1-complete"** over computable fields. Settled since: Σ₃-complete, by a finite-injury argument (HilbertTenthIndexSetsAndDegreeSpectra, Theorem 6.2(3)).
 10. **Open comparisons in the Hasse diagram** (C(t₁, t₂) vs R(t), C[z] vs R(t), C[z] vs C(t₁, t₂), Q((t)) vs R(t), R vs Q((t))).
 11. **Con(T) versus uniform Σ₁-reflection** as the cost of H10 ≤ H10_T.
 12. **Information profiles in the difference hierarchy**: lower bound (m + 1) log n.
@@ -216,6 +216,19 @@ Ranked by how much of the picture each would settle.
 ## 12. Corrections
 
 The cross-package checks and the corrections C1–C8 are in Part I, §9. Those that affect this part: C1 (Theorem 4.2(a) examples: H10(Z) is uniform through two separate fragments), C2 (Theorem 4.2(d), table row for non-henselian L), C3 (Table 6.2, C[z] dimension 2), C4 (Law 6 restated in Section 6). One further cell was missing in the earlier packages and is supplied here with proof: Proposition 5.2 (non-uniformity of F_p^{(N)}), and Proposition 2.2 (Σ₁-hardness and Π₂ upper bound of Inf over the function-field rows).
+
+## 13. Audit of 2026-12-07
+
+The packages this part rests on were audited by adversarial re-derivation, with cited theorems read at the source where possible. This is an internal audit, not human review; each package carries its verdict table. Over the whole collection: about 208 statements, 112 re-derived in full, 53 verified modulo a cited theorem (23 with the source read), 31 gaps repaired, 4 gaps open, 8 false as written and corrected. No main theorem of this part was refuted. What changed for this part:
+
+- **Ladder (Section 2).** The announced single-fold theorem is over N. Exact counts over Z ("exactly k integer solutions" D₂-complete) need single-fold representations with integer unknowns, which is not proved; Π₂-completeness of infinitude over Z needs only finite-fold, which follows from the announced theorem (itself unverified here). "Infinitude is not c.e." is unproved without finite-fold. One part of the count classification over general D[T] is open (proved over Z and over O_k[T], k totally real). "Infinitude is c.e." over a large field holds for computable fields (and "perfect" can be dropped); for the pseudo-finite fields F_X it is false when X is not of c.e. degree, and the correct statement is Σ₁ relative to H10(F_X).
+- **Degrees (Section 3).** Verified. No conflict with Ax's theorem (the set X sits in the algebraic part of one field) or with Jarden–Shlapentokh's decidable algebraic fields. New: the index set of computable fields with 1-complete H10 is Σ₃-complete; a computable pseudo-finite field of characteristic p has 1-complete H10 with every fragment decidable.
+- **Sources (Section 4).** "Below the halting set only non-arithmetic sources occur" is true for algebraic fields or parameter-free models and false for non-algebraic fields with parameters. "No Diophantine model of Z" in the degree-spectrum fields is parameter-free.
+- **Uniform versus fixed shape (Section 5).** Verified. The realisation theorem for bounded root data needs the coding injection to have computable range. "Σ₁-hard fragment iff Σ₁-hard bounded root set" is now proved by an m-reduction. Fragment-degree sequences along a computable chain are exactly the ascending uniformly c.e. ones (FragmentDegreeSequencesOfComputablePACFields).
+- **Thresholds (Section 6).** "11 unknowns and degree 4" is not one known fragment. "Degree ≤ 2 decidable" is for single equations, not systems. Table 6.2 annotated above.
+- **Σ¹₁ rung.** Both two-variable completeness theorems re-derived in full. The semialgebraic section principle for C^∞ fails globally and holds for germs. H10 over C(t) is open and was wrongly listed as settled in one table.
+- **Conditional inputs.** Collected with exact hypotheses in ConditionalReductionsInDiophantineUndecidability. What holds over Q with no assumption that Z is Diophantine in Q is in RationalNumbersWithoutDiophantineIntegers.
+- **Uniformity beyond sets.** Weihrauch reducibility separates problems with the same solvable set (decision versus search over the two-variable ring): WeihrauchDegreesOfDiophantineDecisionAndSearch.
 
 ## References
 
