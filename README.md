@@ -5507,3 +5507,10 @@ Four prose proofs give consequences of Czupor’s published Lean results. [Dense
 
 [HexagonManinCrossovers](HexagonManinCrossovers): results from Hexagon deposits crossed with the fixed-bilinear undecidability theorem. Fixed-B undecidability over Q for all B is equivalent to HTP being undecidable over all number fields. Noetherian algebras of GK dimension ≤ 1 and truncated free products have undecidable bilinear problems. A five-element monoid has undecidable functor extension in dimension 4. Kochen–Specker orthogonal representations in R³ with non-parallel vectors are ∃R-complete. Extension problems are definable in rank logic only at H-spaces. Over C every fixed bilinear problem is equivalent to Hilbert's Nullstellensatz. Informal written proofs, not independently audited; several clauses are conditional on unverified Hexagon works.
 <!-- hexagon-manin-crossovers:end -->
+
+
+<!-- uncomputable-multiplication-counts:start -->
+### Counting multiplications: uncomputable over Z and Q(t), decidable for single quadratic forms
+
+[UncomputableMultiplicationCounts](UncomputableMultiplicationCounts): there is one fixed r_0 such that deciding whether an r_0 x r_0 x r_0 integer tensor has rank at most r_0 over Z is undecidable (a fixed-threshold strengthening of Shitov's theorem). For a single quadratic form over a field the least number of multiplications is rank minus Witt index, computable over Q. Border rank over Q is decidable in the Zariski, Euclidean and p-adic senses. Tensor rank, Waring rank and multi-output multiplication counts are undecidable over Q(t), R(t), F_q(t) and C(t_1,t_2), given the known Hilbert's tenth results for those fields. Over Q itself everything remains equivalent to Hilbert's tenth problem over Q (prior art, Shitov). Informal written proofs, not independently audited; much of the territory is prior art and the tables say which parts.
+<!-- uncomputable-multiplication-counts:end -->
