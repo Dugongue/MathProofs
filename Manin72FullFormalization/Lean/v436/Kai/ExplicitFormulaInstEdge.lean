@@ -37,7 +37,7 @@ theorem ppCoeff_norm_le (w : UnitaryIdealWeight K) (pe : HeightOneSpectrum (𝓞
         mul_le_mul_of_nonneg_left h1 (log_absNorm_nonneg pe.1)
     _ = Real.log (Ideal.absNorm pe.1.asIdeal : ℝ) := mul_one _
     _ ≤ Real.log (ppNorm pe) :=
-        Real.log_le_log (by exact_mod_cast absNorm_pos pe.1) hN
+        Real.log_le_log (by exact_mod_cast absNorm_pos_zf pe.1) hN
 
 theorem rationalPrimeBelow_eq_minFac (pe : HeightOneSpectrum (𝓞 K) × ℕ) :
     rationalPrimeBelow pe.1 = (ppNorm pe).minFac := by
@@ -221,13 +221,14 @@ theorem blockConst_pos : 0 < blockConst := by
   unfold blockConst
   positivity
 
-/-- **Sharp explicit formula on a dyadic block.**  With `κ = min (1/2) (c₀/(1+2D))`:
+/-- **Sharp explicit formula on a dyadic block** (poles at `0` and `1` allowed; F19: the pole at
+`0` contributes `ord₀ · mellin w 0 = O(ord₀)`, absorbed in `lcond`).  With `κ = min (1/2) (c₀/(1+2D))`:
 `∑_{x/2 < n ≤ x} lamOf w n = ord₁ · x/2 - ∑_{ρ ∈ E} m_ρ (x^ρ - (x/2)^ρ)/ρ + O(x log x e^{-(κ/5)√log x})`,
 uniformly in `w`, `H`, and the zero-free data. -/
-theorem lamOf_block_sqrtLog (w : UnitaryIdealWeight K) (d : AnalyticLFunctionData)
+theorem lamOf_block_sqrtLog01 (w : UnitaryIdealWeight K) (d : AnalyticLFunctionData)
     (hcoeff : d.coeff = normCoeff K w.1.toIdealArithmeticFunction) {H : ℝ}
     (hd : StandardL d) (hH : ShiftBound d H) (hH0 : 0 ≤ H)
-    (hpole : ∀ p : ℂ, d.polarOrder p ≠ 0 → p = 1)
+    (hpole : ∀ p : ℂ, d.polarOrder p ≠ 0 → p = 0 ∨ p = 1)
     (E : Finset ℂ) (hE : ∀ ρ ∈ E, 0 < ρ.re ∧ ρ.re ≤ 1)
     {c₀ Q D : ℝ} (hc₀ : 0 < c₀) (hQ : 0 ≤ Q) (hD : 0 < D)
     (hzf : ∀ ρ : ℂ, d.entireCompletion ρ = 0 → ρ ∉ E →
@@ -281,7 +282,7 @@ theorem lamOf_block_sqrtLog (w : UnitaryIdealWeight K) (d : AnalyticLFunctionDat
   -- the four inputs
   have hA1 := norm_smooth_sub_block_le w (x := x) (δ := δ) hx1 hδ hδ4
   have hR := explicit_formula_sqrtLog_weight w d hcoeff hd hH hH0 hW E hc₀ hQ hD hzf hx hcond
-  rw [← hκ, ← ht, poleTerm_eq_of_pole_one hpole, hη5] at hR
+  rw [← hκ, ← ht, poleTerm_eq_of_pole_zero_one hpole, hη5] at hR
   have hM1 := norm_mellin_window_one_sub_le (a := 1 / 2) (b := 1) (δ := δ) (by norm_num) hδ hab
   have hc1 : (((1 : ℝ) - 1 / 2 : ℝ) : ℂ) = 1 / 2 := by push_cast; ring
   rw [hc1] at hM1
@@ -347,15 +348,20 @@ theorem lamOf_block_sqrtLog (w : UnitaryIdealWeight K) (d : AnalyticLFunctionDat
   obtain ⟨SI, hSI⟩ : ∃ SI : ℂ, SI =
       ∑ ρ ∈ E, (zmult d ρ : ℂ) * (((x : ℂ) ^ ρ - ((x / 2 : ℝ) : ℂ) ^ ρ) / ρ) := ⟨_, rfl⟩
   rw [← hS, ← hT] at hA1
-  rw [← hS, ← hMdef, ← hSM] at hR
+  obtain ⟨M0, hM0def⟩ : ∃ M0 : ℂ, M0 = mellin (window (1 / 2) 1 δ) 0 := ⟨_, rfl⟩
+  have hM0 : ‖M0‖ ≤ 2 := by rw [hM0def]; exact norm_mellin_window_zero_le hδ hδ4
+  rw [← hS, ← hMdef, ← hSM, ← hM0def] at hR
   rw [← hMdef] at hM1
   rw [← hA3def] at hA3
   rw [← hSM, ← hA3def, ← hSI] at hsum
   rw [← hT, ← hSI]
   have key : T - (d.polarOrder 1 : ℂ) * ((x : ℂ) / 2) + SI =
-      -(S - T) + (S - (d.polarOrder 1 : ℂ) * x * M1 + SM) +
-        (d.polarOrder 1 : ℂ) * x * (M1 - 1 / 2) - A3 := by
+      -(S - T) + (S - ((d.polarOrder 1 : ℂ) * x * M1 + (d.polarOrder 0 : ℂ) * M0) + SM) +
+        (d.polarOrder 1 : ℂ) * x * (M1 - 1 / 2) - A3 + (d.polarOrder 0 : ℂ) * M0 := by
     linear_combination (-1 : ℂ) * hsum
+  have hA0 : ‖(d.polarOrder 0 : ℂ) * M0‖ ≤ (d.polarOrder 0 : ℝ) * 2 := by
+    rw [norm_mul, Complex.norm_natCast]
+    exact mul_le_mul_of_nonneg_left hM0 (Nat.cast_nonneg _)
   have hA2 : ‖(d.polarOrder 1 : ℂ) * x * (M1 - 1 / 2)‖ ≤ (d.polarOrder 1 : ℝ) * x * (2 * δ) := by
     rw [norm_mul, norm_mul, Complex.norm_natCast, Complex.norm_real, Real.norm_of_nonneg hx0.le]
     exact mul_le_mul_of_nonneg_left hM1 (mul_nonneg (Nat.cast_nonneg _) hx0.le)
@@ -363,10 +369,12 @@ theorem lamOf_block_sqrtLog (w : UnitaryIdealWeight K) (d : AnalyticLFunctionDat
       (Module.finrank ℚ K : ℝ) * Real.log x * (2 * δ * x + 2) +
         efConst * (64 * ((1 : ℝ) + 1) ^ 2 + winConst * ((1 : ℝ) + 1) ^ 6 * (δ⁻¹) ^ 4) *
           lcond d H ((Module.finrank ℚ K : ℝ) * hlConst) * x * η ^ 5 +
-        (d.polarOrder 1 : ℝ) * x * (2 * δ) + excCount d E * (x * (4 * δ)) := by
+        (d.polarOrder 1 : ℝ) * x * (2 * δ) + excCount d E * (x * (4 * δ)) +
+        (d.polarOrder 0 : ℝ) * 2 := by
     rw [key]
-    refine (norm_sub_le _ _).trans (add_le_add ((norm_add_le _ _).trans (add_le_add
-      ((norm_add_le _ _).trans (add_le_add ?_ hR)) hA2)) hA3)
+    refine (norm_add_le _ _).trans (add_le_add ((norm_sub_le _ _).trans (add_le_add
+      ((norm_add_le _ _).trans (add_le_add
+        ((norm_add_le _ _).trans (add_le_add ?_ hR)) hA2)) hA3)) hA0)
     rw [norm_neg]; exact hA1
   refine hnorm.trans ?_
   -- real arithmetic
@@ -425,7 +433,24 @@ theorem lamOf_block_sqrtLog (w : UnitaryIdealWeight K) (d : AnalyticLFunctionDat
     calc excCount d E * (x * (4 * δ)) ≤ excCount d E * (3 * (x * Real.log x * η)) :=
           mul_le_mul_of_nonneg_left h2 hexc
       _ = 3 * excCount d E * (x * Real.log x * η) := by ring
-  have hcoef : efConst * (256 + 16384 * winConst) *
+  have hp0 : (d.polarOrder 0 : ℝ) ≤ lcond d H ((Module.finrank ℚ K : ℝ) * hlConst) := by
+    have h1 := polarOrder_le_polarDeg d 0
+    have h2 := log_conductor_nonneg d
+    have h3 : 0 ≤ (d.degree : ℝ) * Real.log (H + 5) :=
+      mul_nonneg (Nat.cast_nonneg _) (by have := one_le_log_add_five hH0; linarith)
+    have h4 : 0 ≤ (Module.finrank ℚ K : ℝ) * hlConst :=
+      mul_nonneg (Nat.cast_nonneg _) hlConst_nonneg
+    unfold lcond
+    linarith
+  have hone : 1 ≤ x * Real.log x * η := hxη.trans hU1
+  have t5 : (d.polarOrder 0 : ℝ) * 2 ≤
+      2 * lcond d H ((Module.finrank ℚ K : ℝ) * hlConst) * (x * Real.log x * η) := by
+    calc (d.polarOrder 0 : ℝ) * 2 ≤ lcond d H ((Module.finrank ℚ K : ℝ) * hlConst) * 2 :=
+          mul_le_mul_of_nonneg_right hp0 (by norm_num)
+      _ = 2 * lcond d H ((Module.finrank ℚ K : ℝ) * hlConst) * 1 := by ring
+      _ ≤ 2 * lcond d H ((Module.finrank ℚ K : ℝ) * hlConst) * (x * Real.log x * η) :=
+          mul_le_mul_of_nonneg_left hone (by linarith)
+  have hcoef : (efConst * (256 + 16384 * winConst) + 2) *
         lcond d H ((Module.finrank ℚ K : ℝ) * hlConst) + 3 * (Module.finrank ℚ K : ℝ) +
         3 * (d.polarOrder 1 : ℝ) + 3 * excCount d E ≤
       blockConst * (lcond d H ((Module.finrank ℚ K : ℝ) * hlConst) + (Module.finrank ℚ K : ℝ) +
@@ -433,12 +458,23 @@ theorem lamOf_block_sqrtLog (w : UnitaryIdealWeight K) (d : AnalyticLFunctionDat
     unfold blockConst
     have h1 : 0 ≤ efConst * (256 + 16384 * winConst) *
         ((Module.finrank ℚ K : ℝ) + (d.polarOrder 1 : ℝ) + excCount d E) := by positivity
-    nlinarith
+    have e : (efConst * (256 + 16384 * winConst) + 3) *
+        (lcond d H ((Module.finrank ℚ K : ℝ) * hlConst) + (Module.finrank ℚ K : ℝ) +
+          (d.polarOrder 1 : ℝ) + excCount d E) =
+        ((efConst * (256 + 16384 * winConst) + 2) *
+          lcond d H ((Module.finrank ℚ K : ℝ) * hlConst) + 3 * (Module.finrank ℚ K : ℝ) +
+          3 * (d.polarOrder 1 : ℝ) + 3 * excCount d E) +
+        (efConst * (256 + 16384 * winConst) *
+          ((Module.finrank ℚ K : ℝ) + (d.polarOrder 1 : ℝ) + excCount d E) +
+          lcond d H ((Module.finrank ℚ K : ℝ) * hlConst)) := by ring
+    rw [e]
+    linarith only [h1, hlc]
   calc (Module.finrank ℚ K : ℝ) * Real.log x * (2 * δ * x + 2) +
         efConst * (64 * ((1 : ℝ) + 1) ^ 2 + winConst * ((1 : ℝ) + 1) ^ 6 * (δ⁻¹) ^ 4) *
           lcond d H ((Module.finrank ℚ K : ℝ) * hlConst) * x * η ^ 5 +
-        (d.polarOrder 1 : ℝ) * x * (2 * δ) + excCount d E * (x * (4 * δ))
-      ≤ (efConst * (256 + 16384 * winConst) *
+        (d.polarOrder 1 : ℝ) * x * (2 * δ) + excCount d E * (x * (4 * δ)) +
+        (d.polarOrder 0 : ℝ) * 2
+      ≤ ((efConst * (256 + 16384 * winConst) + 2) *
           lcond d H ((Module.finrank ℚ K : ℝ) * hlConst) + 3 * (Module.finrank ℚ K : ℝ) +
           3 * (d.polarOrder 1 : ℝ) + 3 * excCount d E) * (x * Real.log x * η) := by linarith
     _ ≤ (blockConst * (lcond d H ((Module.finrank ℚ K : ℝ) * hlConst) +
@@ -447,5 +483,24 @@ theorem lamOf_block_sqrtLog (w : UnitaryIdealWeight K) (d : AnalyticLFunctionDat
     _ = blockConst * (lcond d H ((Module.finrank ℚ K : ℝ) * hlConst) +
           (Module.finrank ℚ K : ℝ) + (d.polarOrder 1 : ℝ) + excCount d E) * x * Real.log x * η := by
         ring
+
+/-- **Sharp explicit formula on a dyadic block**, poles only at `s = 1` (the original F1
+statement; a special case of `lamOf_block_sqrtLog01`). -/
+theorem lamOf_block_sqrtLog (w : UnitaryIdealWeight K) (d : AnalyticLFunctionData)
+    (hcoeff : d.coeff = normCoeff K w.1.toIdealArithmeticFunction) {H : ℝ}
+    (hd : StandardL d) (hH : ShiftBound d H) (hH0 : 0 ≤ H)
+    (hpole : ∀ p : ℂ, d.polarOrder p ≠ 0 → p = 1)
+    (E : Finset ℂ) (hE : ∀ ρ ∈ E, 0 < ρ.re ∧ ρ.re ≤ 1)
+    {c₀ Q D : ℝ} (hc₀ : 0 < c₀) (hQ : 0 ≤ Q) (hD : 0 < D)
+    (hzf : ∀ ρ : ℂ, d.entireCompletion ρ = 0 → ρ ∉ E →
+      c₀ / (Q + D * Real.log (2 * |ρ.im| + H + 5)) ≤ 1 - ρ.re)
+    {x : ℝ} (hx : 3 ≤ x) (hcond : Q + D * Real.log (H + 5) ≤ Real.sqrt (Real.log x)) :
+    ‖(∑ n ∈ Finset.Ioc ⌊x / 2⌋₊ ⌊x⌋₊, lamOf w.1 n) - (d.polarOrder 1 : ℂ) * ((x : ℂ) / 2) +
+        ∑ ρ ∈ E, (zmult d ρ : ℂ) * (((x : ℂ) ^ ρ - ((x / 2 : ℝ) : ℂ) ^ ρ) / ρ)‖ ≤
+      blockConst * (lcond d H ((Module.finrank ℚ K : ℝ) * hlConst) + (Module.finrank ℚ K : ℝ) +
+          (d.polarOrder 1 : ℝ) + excCount d E) * x * Real.log x *
+        Real.exp (-(min (1 / 2) (c₀ / (1 + 2 * D)) / 5) * Real.sqrt (Real.log x)) :=
+  lamOf_block_sqrtLog01 w d hcoeff hd hH hH0 (fun p hp ↦ Or.inr (hpole p hp)) E hE hc₀ hQ hD hzf
+    hx hcond
 
 end ManinKP.Kai

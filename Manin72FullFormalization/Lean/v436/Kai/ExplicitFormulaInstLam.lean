@@ -40,7 +40,7 @@ noncomputable def lamOf (w : MultiplicativeIdealWeight K) (n : ℕ) : ℂ :=
   ∑' pe : (ppNorm (K := K) ⁻¹' {n}), ppCoeff w pe.1
 
 theorem ppNorm_pos (pe : HeightOneSpectrum (𝓞 K) × ℕ) : 0 < ppNorm pe :=
-  pow_pos (absNorm_pos pe.1) _
+  pow_pos (absNorm_pos_zf pe.1) _
 
 theorem natCast_pow_cpow (N k : ℕ) (s : ℂ) : (((N ^ k : ℕ) : ℂ)) ^ s = ((N : ℂ) ^ s) ^ k := by
   induction k with

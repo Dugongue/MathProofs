@@ -187,4 +187,54 @@ theorem poleTerm_eq_of_pole_one {d : AnalyticLFunctionData}
       rw [h0]; simp)]
   rw [Complex.cpow_one]
 
+/-! ### Poles at `0` and `1` (F19: the completed Dedekind zeta function) -/
+
+/-- If the poles are at `s = 0` and `s = 1` only, the pole term is
+`ord_1 · x · mellin w 1 + ord_0 · mellin w 0`. -/
+theorem poleTerm_eq_of_pole_zero_one {d : AnalyticLFunctionData}
+    (hpole : ∀ p : ℂ, d.polarOrder p ≠ 0 → p = 0 ∨ p = 1) (w : ℝ → ℂ) (x : ℝ) :
+    poleTerm d w x =
+      (d.polarOrder 1 : ℂ) * x * mellin w 1 + (d.polarOrder 0 : ℂ) * mellin w 0 := by
+  classical
+  unfold poleTerm
+  have hsub : d.polarOrder.support ⊆ {0, 1} := fun p hp ↦ by
+    rcases hpole p (Finsupp.mem_support_iff.mp hp) with h | h <;> simp [h]
+  rw [Finset.sum_subset hsub (fun p _ hp ↦ by
+    simp only [Finsupp.mem_support_iff, not_not] at hp
+    rw [hp]; simp)]
+  rw [Finset.sum_pair zero_ne_one, Complex.cpow_zero, Complex.cpow_one]
+  ring
+
+/-- The Mellin transform of the window `[1/2, 1]` at the pole `p = 0` is bounded. -/
+theorem norm_mellin_window_zero_le {δ : ℝ} (hδ : 0 < δ) (hδ4 : δ ≤ 1 / 4) :
+    ‖mellin (window (1 / 2) 1 δ) 0‖ ≤ 2 := by
+  have hab : (1 / 2 : ℝ) + 2 * δ ≤ 1 := by linarith
+  have h1 := norm_mellin_window_sub_le (a := 1 / 2) (b := 1) le_rfl hδ hab (p := 0)
+    (by simp) (by simp)
+  have h2 : ‖∫ y in (1 / 2 : ℝ)..1, (y : ℂ) ^ ((0 : ℂ) - 1)‖ ≤ 2 * |(1 : ℝ) - 1 / 2| :=
+    intervalIntegral.norm_integral_le_of_norm_le_const fun y hy ↦ by
+      rw [Set.uIoc_of_le (by norm_num)] at hy
+      exact norm_cpow_sub_one_le_two hy.1.le (by simp) (by simp)
+  have h3 : |(1 : ℝ) - 1 / 2| = 1 / 2 := by
+    rw [abs_of_pos (by norm_num)]; norm_num
+  rw [h3] at h2
+  calc ‖mellin (window (1 / 2) 1 δ) 0‖
+      = ‖(mellin (window (1 / 2) 1 δ) 0 - ∫ y in (1 / 2 : ℝ)..1, (y : ℂ) ^ ((0 : ℂ) - 1)) +
+          ∫ y in (1 / 2 : ℝ)..1, (y : ℂ) ^ ((0 : ℂ) - 1)‖ := by rw [sub_add_cancel]
+    _ ≤ ‖mellin (window (1 / 2) 1 δ) 0 - ∫ y in (1 / 2 : ℝ)..1, (y : ℂ) ^ ((0 : ℂ) - 1)‖ +
+          ‖∫ y in (1 / 2 : ℝ)..1, (y : ℂ) ^ ((0 : ℂ) - 1)‖ := norm_add_le _ _
+    _ ≤ 4 * δ + 1 := add_le_add h1 (by linarith)
+    _ ≤ 2 := by linarith
+
+/-- Every polar order is at most the total polar order. -/
+theorem polarOrder_le_polarDeg (d : AnalyticLFunctionData) (p : ℂ) :
+    (d.polarOrder p : ℝ) ≤ polarDeg d := by
+  by_cases hp : p ∈ d.polarOrder.support
+  · unfold polarDeg
+    exact Finset.single_le_sum (f := fun q ↦ (d.polarOrder q : ℝ))
+      (fun _ _ ↦ Nat.cast_nonneg _) hp
+  · have h0 : d.polarOrder p = 0 := by simpa using hp
+    rw [h0, Nat.cast_zero]
+    exact polarDeg_nonneg d
+
 end ManinKP.Kai

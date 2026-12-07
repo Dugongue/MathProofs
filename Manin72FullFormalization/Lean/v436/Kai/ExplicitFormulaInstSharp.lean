@@ -121,10 +121,10 @@ theorem norm_mainP_le (d : AnalyticLFunctionData) (E : Finset ℂ)
     _ = u * ((d.polarOrder 1 : ℝ) + excInv d E) := by ring
 
 /-- The block theorem in telescoping form. -/
-theorem block_step (w : UnitaryIdealWeight K) (d : AnalyticLFunctionData)
+theorem block_step01 (w : UnitaryIdealWeight K) (d : AnalyticLFunctionData)
     (hcoeff : d.coeff = normCoeff K w.1.toIdealArithmeticFunction) {H : ℝ}
     (hd : StandardL d) (hH : ShiftBound d H) (hH0 : 0 ≤ H)
-    (hpole : ∀ p : ℂ, d.polarOrder p ≠ 0 → p = 1)
+    (hpole : ∀ p : ℂ, d.polarOrder p ≠ 0 → p = 0 ∨ p = 1)
     (E : Finset ℂ) (hE : ∀ ρ ∈ E, 0 < ρ.re ∧ ρ.re ≤ 1)
     {c₀ Q D : ℝ} (hc₀ : 0 < c₀) (hQ : 0 ≤ Q) (hD : 0 < D)
     (hzf : ∀ ρ : ℂ, d.entireCompletion ρ = 0 → ρ ∉ E →
@@ -134,7 +134,7 @@ theorem block_step (w : UnitaryIdealWeight K) (d : AnalyticLFunctionData)
       blockConst * (lcond d H ((Module.finrank ℚ K : ℝ) * hlConst) + (Module.finrank ℚ K : ℝ) +
           (d.polarOrder 1 : ℝ) + excCount d E) * u * Real.log u *
         Real.exp (-(min (1 / 2) (c₀ / (1 + 2 * D)) / 5) * Real.sqrt (Real.log u)) := by
-  have h := lamOf_block_sqrtLog w d hcoeff hd hH hH0 hpole E hE hc₀ hQ hD hzf hu hcond
+  have h := lamOf_block_sqrtLog01 w d hcoeff hd hH hH0 hpole E hE hc₀ hQ hD hzf hu hcond
   have hT : ∑ n ∈ Finset.Ioc ⌊u / 2⌋₊ ⌊u⌋₊, lamOf w.1 n =
       psiLam w.1 u - psiLam w.1 (u / 2) := by
     unfold psiLam
@@ -168,10 +168,10 @@ theorem sharpConst_pos : 0 < sharpConst := by
 /-- **Sharp-cutoff explicit formula** for the von Mangoldt-weighted coefficients of a unitary
 ideal weight, with the classical `√log` error (a `log x` factor is kept explicit):
 `∑_{n ≤ x} lamOf w n = ord₁ · x - ∑_{ρ ∈ E} m_ρ x^ρ/ρ + O(W x log x e^{-(κ/10)√log x})`. -/
-theorem lamOf_sharp_sqrtLog (w : UnitaryIdealWeight K) (d : AnalyticLFunctionData)
+theorem lamOf_sharp_sqrtLog01 (w : UnitaryIdealWeight K) (d : AnalyticLFunctionData)
     (hcoeff : d.coeff = normCoeff K w.1.toIdealArithmeticFunction) {H : ℝ}
     (hd : StandardL d) (hH : ShiftBound d H) (hH0 : 0 ≤ H)
-    (hpole : ∀ p : ℂ, d.polarOrder p ≠ 0 → p = 1)
+    (hpole : ∀ p : ℂ, d.polarOrder p ≠ 0 → p = 0 ∨ p = 1)
     (E : Finset ℂ) (hE : ∀ ρ ∈ E, 0 < ρ.re ∧ ρ.re ≤ 1)
     {c₀ Q D : ℝ} (hc₀ : 0 < c₀) (hQ : 0 ≤ Q) (hD : 0 < D)
     (hzf : ∀ ρ : ℂ, d.entireCompletion ρ = 0 → ρ ∉ E →
@@ -262,7 +262,7 @@ theorem lamOf_sharp_sqrtLog (w : UnitaryIdealWeight K) (d : AnalyticLFunctionDat
       have e4 : (t / 2) ^ 2 = Real.log x / 4 := by rw [← hL]; ring
       have h := Real.sqrt_le_sqrt (show (t / 2) ^ 2 ≤ Real.log (x / 2 ^ j) by linarith)
       rwa [Real.sqrt_sq (by linarith)] at h
-    have hb := block_step w d hcoeff hd hH hH0 hpole E hE hc₀ hQ hD hzf hu3 (hcond.trans hsq)
+    have hb := block_step01 w d hcoeff hd hH hH0 hpole E hE hc₀ hQ hD hzf hu3 (hcond.trans hsq)
     rw [← hκ, ← hWt] at hb
     have e2 : x / 2 ^ j / 2 = x / 2 ^ (j + 1) := by rw [pow_succ, div_div]
     rw [e2] at hb
@@ -362,5 +362,25 @@ theorem lamOf_sharp_sqrtLog (w : UnitaryIdealWeight K) (d : AnalyticLFunctionDat
     _ ≤ sharpConst * (Wt + excInv d E) * x * Real.log x * θ := by
         unfold sharpConst
         nlinarith
+
+/-- **Sharp-cutoff explicit formula**, poles only at `s = 1` (the original F1 statement; a special
+case of `lamOf_sharp_sqrtLog01`, which allows poles at `0` and `1`). -/
+theorem lamOf_sharp_sqrtLog (w : UnitaryIdealWeight K) (d : AnalyticLFunctionData)
+    (hcoeff : d.coeff = normCoeff K w.1.toIdealArithmeticFunction) {H : ℝ}
+    (hd : StandardL d) (hH : ShiftBound d H) (hH0 : 0 ≤ H)
+    (hpole : ∀ p : ℂ, d.polarOrder p ≠ 0 → p = 1)
+    (E : Finset ℂ) (hE : ∀ ρ ∈ E, 0 < ρ.re ∧ ρ.re ≤ 1)
+    {c₀ Q D : ℝ} (hc₀ : 0 < c₀) (hQ : 0 ≤ Q) (hD : 0 < D)
+    (hzf : ∀ ρ : ℂ, d.entireCompletion ρ = 0 → ρ ∉ E →
+      c₀ / (Q + D * Real.log (2 * |ρ.im| + H + 5)) ≤ 1 - ρ.re)
+    {x : ℝ} (hx : 9 ≤ x)
+    (hcond : Q + D * Real.log (H + 5) ≤ Real.sqrt (Real.log x) / 2) :
+    ‖(∑ n ∈ Finset.Icc 1 ⌊x⌋₊, lamOf w.1 n) - (d.polarOrder 1 : ℂ) * x +
+        ∑ ρ ∈ E, (zmult d ρ : ℂ) * ((x : ℂ) ^ ρ / ρ)‖ ≤
+      sharpConst * (lcond d H ((Module.finrank ℚ K : ℝ) * hlConst) + (Module.finrank ℚ K : ℝ) +
+          (d.polarOrder 1 : ℝ) + excW d E) * x * Real.log x *
+        Real.exp (-(min (1 / 2) (c₀ / (1 + 2 * D)) / 10) * Real.sqrt (Real.log x)) :=
+  lamOf_sharp_sqrtLog01 w d hcoeff hd hH hH0 (fun p hp ↦ Or.inr (hpole p hp)) E hE hc₀ hQ hD hzf
+    hx hcond
 
 end ManinKP.Kai

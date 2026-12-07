@@ -138,7 +138,7 @@ theorem log_absNorm_nonneg (P : HeightOneSpectrum (𝓞 K)) :
     0 ≤ Real.log (Ideal.absNorm P.asIdeal : ℝ) :=
   Real.log_nonneg (by exact_mod_cast (NumberField.HeightOneSpectrum.one_lt_absNorm P).le)
 
-theorem absNorm_pos (P : HeightOneSpectrum (𝓞 K)) : 0 < Ideal.absNorm P.asIdeal := by
+theorem absNorm_pos_zf (P : HeightOneSpectrum (𝓞 K)) : 0 < Ideal.absNorm P.asIdeal := by
   have := NumberField.HeightOneSpectrum.one_lt_absNorm P
   omega
 
@@ -150,7 +150,7 @@ theorem re_ppTerm341_nonpos (w₀ w₁ w₂ : UnitaryIdealWeight K)
     3 * (ppTerm w₀.1 σ pe).re + 4 * (ppTerm w₁.1 ((σ : ℂ) + t * I) pe).re
       + (ppTerm w₂.1 ((σ : ℂ) + 2 * t * I) pe).re ≤ 0 := by
   obtain ⟨P, e⟩ := pe
-  have hW := re_combo341_nonneg (absNorm_pos P) σ t (w₁.norm_le_one P.asIdeal)
+  have hW := re_combo341_nonneg (absNorm_pos_zf P) σ t (w₁.norm_le_one P.asIdeal)
     (w₂.norm_le_one P.asIdeal) (h₂ P) (k := e + 1) (by omega)
   have hsplit : 3 * ppTerm w₀.1 σ (P, e) + 4 * ppTerm w₁.1 ((σ : ℂ) + t * I) (P, e)
       + ppTerm w₂.1 ((σ : ℂ) + 2 * t * I) (P, e)
@@ -175,7 +175,7 @@ theorem re_ppTerm11_nonpos (w₀ w₁ : UnitaryIdealWeight K)
     (pe : HeightOneSpectrum (𝓞 K) × ℕ) :
     (ppTerm w₀.1 σ pe).re + (ppTerm w₁.1 σ pe).re ≤ 0 := by
   obtain ⟨P, e⟩ := pe
-  have hn := absNorm_pos P
+  have hn := absNorm_pos_zf P
   have hRpos : 0 < ((Ideal.absNorm P.asIdeal : ℕ) : ℝ) ^ σ :=
     Real.rpow_pos_of_pos (by exact_mod_cast hn) σ
   have hR : ((Ideal.absNorm P.asIdeal : ℕ) : ℂ) ^ (σ : ℂ)
