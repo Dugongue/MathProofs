@@ -114,11 +114,15 @@ Every claim below was built with no sorry, and `#print axioms` shows only `prope
     - a Mertens-type bound (`DischargePrimeAP3Mertens`);
     - the Cramér weight bounds (`DischargePrimeAP3CramerConst`, `DischargePrimeAP3CramerBounds`).
   - Still open for PrimeAP3: the Cramér 3-pattern sieve lower bound and the final assembly.
-- **Next:** `RayClassPrimes`, via PaperLib's `infinite_rayClassPrimeSet` (ray-class equidistribution over any number field).
+- **`RayClassPrimes` proved** (v4.36): `v436/RayClassTauCore.lean`, `rayClassPrimes_core`, whose statement is the body of `ZywinaCount.RayClassPrimes` verbatim. The route:
+  - PaperLib's `infinite_rayClassPrimeSet`, with the modulus 𝔪 = ∏ q^{N_q+1} · ∞_ℝ;
+  - TauCeti's unit filtration, for "near 1 implies a square" (dyadic q included);
+  - TauCeti's weak approximation of square classes.
+  - Axioms verified independently.
 
 ## Open items
 
-- `MultiquadraticFrobenius`, `RayClassPrimes` and the rest of `PrimeAP3NumberField` (see above).
+- `MultiquadraticFrobenius` (compile pending) and the rest of `PrimeAP3NumberField` (see above).
 
 ## Credits
 
