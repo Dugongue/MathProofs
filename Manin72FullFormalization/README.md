@@ -4,6 +4,8 @@
 
 Manin's Conjecture 7.2 asks whether solvability of systems of integral bilinear equations is undecidable. This package gives a Lean proof of 7.2 for every nonzero integral bilinear form `B`. The proof uses seven named classical results, stated as explicit hypotheses, and one classical axiom, Siegel's four-squares theorem. Mordell–Weil over number fields is proved, not assumed.
 
+**Update (v4.36, 2026-12-07):** `ManinKP.Manin72Discharged.manin72_of_primeAP3` (`Lean/v436/Manin72Discharged.lean`) proves 7.2 for every nonzero integral bilinear `B` from the single hypothesis `PrimeAP3NumberField`. `#print axioms` gives `propext`, `Classical.choice`, `Quot.sound` only. The other six hypotheses and the Siegel axiom are discharged by proofs (`v436/GlueManin72.lean` now uses `siegelFourSquares_proved`). `PrimeAP3NumberField` follows from `KaiCor92U2` (proved, v4.33), and `KaiCor92U2` is reduced to four arcs, two of which are proved; see "Arc status" below.
+
 ## Main result (axiom output verified 2026-12-07)
 
 ```lean
