@@ -5771,3 +5771,9 @@ Stellar certificates for PL problems: via Hexagon 2612.00685 (or Adiprasito–Pa
 ### DifferentiableFunctionsOnPlaneCurveSingularities
 Divided-difference criterion for C^k restrictions at every point of every plane real algebraic curve (Newton interpolation on the k+1 branches nearest in contact order + Whitney extension); H10 for C^k germs and for C^k(X), 1 ≤ k < ∞, decidable on every plane curve over the real algebraic numbers, with semialgebraic witnesses. Example: (0, 0, x³) on y(y−x²)(y+x²) = 0 is C¹ but not C², invisible to jet and pairwise tests. Space curves and germs at 0 ∈ R² remain open. Written proof, not independently audited. [Package](DifferentiableFunctionsOnPlaneCurveSingularities/)
 <!-- ck-plane-curve-singularities-20261207:end -->
+
+
+<!-- product-pell-brauer-manin-20261207:start -->
+### ProductPellBrauerManinAndDivisorClasses
+Product × Pell stratum of three-product systems: the earlier Hasse failure is an integral Brauer–Manin obstruction (three quaternion algebras); 2-adic order law for prime divisors of Pell terms (primes ≡ 5, 7 mod 8 never divide, every prime ≡ 3 mod 8 does); complete solvability criterion for pq = r, r² − 2t² = 1, p ≡ a (mod m), 2^e | t (solvable iff e ≤ 1 or a ≡ ±1 mod gcd(m, 2^{e+2})); new mod-16 Hasse failures not explained by the quaternion group. H_3 overall remains open. Written proof, not independently audited. [Package](ProductPellBrauerManinAndDivisorClasses/)
+<!-- product-pell-brauer-manin-20261207:end -->
