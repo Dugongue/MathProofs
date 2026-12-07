@@ -357,7 +357,7 @@ Case II, W = ∅, D_1 = κQ with Q a Q-irreducible quadratic form in 4 variables
 ## R4. Barrier map for r = 4. Reductions PROVED; the open-ness claims are literature status
 
 Every item below ≤_m BLIN_4, so an algorithm for BLIN_4 decides each.
-1. **HTP_Z(3)** (Theorem B). Lives in Case I on the surface V(F) (R0). This is the honest barrier. Decidability of HTP_Z in 3 (indeed in 2) unknowns is open. The known undecidability thresholds are Sun's 11, a 9-unknown preprint, and Sun–Xie 2612.00568 (HTP_Z(5), preprint; per LOG-W4). HTP_Z(3) contains:
+1. **HTP_Z(3)** (Theorem B). Lives in Case I on the surface V(F) (R0). This is the honest barrier. Decidability of HTP_Z in 3 (indeed in 2) unknowns is open. The known undecidability thresholds are Sun's 11, a 9-unknown preprint, and Sun–Xie 2612.00568 (HTP_Z(5), preprint). HTP_Z(3) contains:
    - sums of three cubes for every k, not only cube-free (k = 114 etc., open to my knowledge);
    - integral points on every affine cubic, quartic, … surface (log CY / log general type);
    - Sun's conjecture "∃³ over squares undecidable" (Part H).
