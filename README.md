@@ -6438,3 +6438,9 @@ For entire functions on C^2 with z_j and e^{2 pi i z_j}, restricting the witness
 ### ProductSystemsExactRankReduction
 Linear systems over Z with two product constraints are decidable, now using only the decidability of one quadratic equation: a shift-and-bound lemma shows that any system whose products are individually affine in the unknowns drops one product. Three-product systems are decided except for one residual class (pairs of quadrics with a coupled free direction), and at fixed shape every generic three-product system is decidable, closing the band k in {5, 6}; in general the band reduces to the previous level. Written proof, not independently audited. [Package](ProductSystemsExactRankReduction/)
 <!-- exact-rank-20261207:end -->
+
+
+<!-- top-growth-20261207:start -->
+### GrowthBoundsCutAnalyticHilbertTenthToSigmaTwo
+Over entire functions on C^2 with z_j and e^{2 pi i z_j}, H10 is Sigma^1_1-complete without growth restriction; any computable union of growth classes (exponential type, finite order, order below rho) is sigma-compact by Montel, which puts H10 in Sigma^0_2, and with these constants it is Sigma^0_2-complete via counter-machine runs with linearly growing data. The level does not depend on the order. Written proof, not independently audited. [Package](GrowthBoundsCutAnalyticHilbertTenthToSigmaTwo/)
+<!-- top-growth-20261207:end -->
