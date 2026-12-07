@@ -6534,3 +6534,9 @@ Hilbert's tenth problem over the ring of entire functions becomes undecidable wi
 ### FrobeniusAloneOverWittVectors
 Hilbert's tenth problem over the Witt vectors W(Z) with Frobenius F_2 alone, with no Verschiebung, is Sigma^1_1-complete, and so is the p-typical case W_{p^inf}(Z) with F, for every prime p. The proof certifies that an unknown multiple tN* of the eigenvector N* is nonzero, uses ratios to pass to rational sequences with the shift, and forces integrality with an Archimedean countdown. It also shows why Frobenius cannot define V(1), and why the method degenerates over Z_p. Written proof, not independently audited. [Package](FrobeniusAloneOverWittVectors/)
 <!-- frobenius-witt-20261207:end -->
+
+
+<!-- breadth-jumps-20261207:start -->
+### FragmentJumpPositionsOverPACFields
+Over computable PAC fields the Turing degree of the fixed-shape fragment H10_{v,d} can jump at any prescribed degrees, prime or composite, by any uniformly c.e. degrees, and can jump off the one-unknown axis (at two unknowns, degree 2, before any one-unknown jump). Every detection set is an up-set between explicit bounds; the exact family of detection sets is open. Written proof, not independently audited. [Package](FragmentJumpPositionsOverPACFields/)
+<!-- breadth-jumps-20261207:end -->
