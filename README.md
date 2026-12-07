@@ -6456,3 +6456,9 @@ The two product-count thresholds in circulation (107 and 99) are the same count 
 ### SolvabilityProbabilitiesAndStrongReducibilities
 Settles whether the solvability probability of a c.e. problem under a computable-measure prefix code is wtt-reducible to the problem. For every wtt-complete problem (all Sigma_1-complete Diophantine problems) the two are wtt-equivalent. A finite-injury construction inside a complete code gives a c.e. set X whose probability is not wtt-reducible to X and to which X is not tt-reducible; tt-reducibility of H10 to its own probability stays open. Written proof, not independently audited. [Package](SolvabilityProbabilitiesAndStrongReducibilities/)
 <!-- depth-omega-20261207:end -->
+
+
+<!-- top-ceiling-20261207:start -->
+### CeilingTheoremsForHilbertTenthProblems
+A positivity ceiling: Sigma^1_n-presented rings have Sigma^1_n H10, Sigma^1_2 presentations give absolute H10, sigma-compact ones Sigma^0_2 and compact ones Pi^0_1. Beyond real presentations the ceiling fails: the parameter-free Sierpinski ring F_2^{R^2}/(V+H) satisfies 1=0 iff CH, and ultrapowers of Z with one named element have H10 equal to the trace of the ultrafilter on c.e. sets, with continuum many values. H10 sets are closed under conjunction (domains also disjunction), so d.c.e.-complete and co-d.c.e.-complete degrees are not realized. Written proof, not independently audited. [Package](CeilingTheoremsForHilbertTenthProblems/)
+<!-- top-ceiling-20261207:end -->
