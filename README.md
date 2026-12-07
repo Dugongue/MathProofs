@@ -5569,3 +5569,8 @@ The first version of [PolynomialMappingDegreeSets](PolynomialMappingDegreeSets) 
 <!-- k0-var-not-reduced-20261206:start -->
 - [The Grothendieck ring of complex varieties is not reduced](GrothendieckRingNotReduced/README.md). A nonzero class x = [A_I] − [A] in K₀(Var_C) with x² = 0, where A is a complex abelian 6-fold whose endomorphism ring is a maximal order of a definite quaternion algebra of class number 2 and I is a non-principal ideal: Poonen's zero-divisor argument run where cancellation of projective modules fails. Inputs: Shimura 1963, strong approximation, Larsen–Lunts. Informal, for review, not independently audited; prior art searched for and not found.
 <!-- k0-var-not-reduced-20261206:end -->
+
+
+<!-- chatelet-function-fields-20261206:start -->
+- [Châtelet surfaces over global function fields, and undecidability of rational points](ChateletFunctionFields/README.md). The Hasse principle for Châtelet surfaces y² − az² = P(x) with P an irreducible quartic over global function fields of odd characteristic, by an elementary descent, a fibration into two-quadric intersections in P⁵, and Tian's theorem; with it, Poonen's 2009 undecidability of rational points on projective varieties holds over these fields. Informal, for review, not independently audited.
+<!-- chatelet-function-fields-20261206:end -->
