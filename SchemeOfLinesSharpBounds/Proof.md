@@ -11,10 +11,11 @@ Context: hexagon:2612.00619 proves that every projective scheme over an infinite
 - **Theorem B**: over C, F₁ of a smooth hypersurface can be non-reduced **exactly when d ≥ N ≥ 4**. Existence for all d ≥ N ≥ 4 is proved here. Impossibility is proved here for N ≤ 3, d ≤ 3 and d = 4; for 5 ≤ d ≤ N−1 it is **prior art: C. Yu, arXiv:2610.38812, Cor. 6.4** (preprint).
 - **Theorem C**: effective form of the existence theorem. No padding coordinates are needed; N = (r+1)(r+2)−1 with an explicit degree, and N can be lowered to κ(W)+3 (= 2 dim W + 3 for smooth W).
 - **Theorem D**: necessary conditions N ≥ 3 + ⌈e/2⌉, d ≥ r+3, d ≥ 2N−3+r−e, with the cases where upper and lower bounds meet.
-- **Theorem E** (§5a): for smooth curves the minimal N is **5**, except P¹ ⊔ P¹ (N = 3), the Fano curves of quartic threefolds (N = 4, genus 801), and possibly curves coming from threefolds of degree ≥ 6, whose components must have genus 1 + dg(d²−4d+5)/(2(d−3)) ≥ 86 (existence open). Quintic threefolds are excluded by a parity argument on 2875.
-- **Theorem F** (§5b): further necessary conditions in degree ≥ 6. The two smallest cases (d,g) = (6,4), (7,4) are excluded; for g < d the swept surface cannot have ordinary singularities. **Existence in degree ≥ 6 is still open**; §5b lists the mechanisms tried.
-- **Theorem G** (§5c): the cone-deformation lead. At leading order a non-conical curve near a cone curve is a family of lines with contact ≥ d−1 along a plane section of a surface (lines on a monoid). Such families need hyperflexes on the plane curve {g = 0} (none for general g), and for d ≥ 6 they never exist when the tangent planes along the section are concurrent, which kills every Dwork-type deformation, Fermat included. The d = 5 case of the same analysis reproduces the Dwork pencil. The reduction itself is formal; the case of non-concurrent tangent planes on curves with hyperflexes is untested beyond two failed Fermat ansätze.
-- **Not closed**: the exact minimal N for a given W between the bounds of C and D in dimension ≥ 2 and for fat points; for curves only the degree ≥ 6 existence question; and an additive term in the degree bound.
+- **Theorem E** (§5a): for smooth curves the minimal N is **5**, except P¹ ⊔ P¹ (N = 3), the Fano curves of quartic threefolds (N = 4, genus 801), and possibly curves coming from threefolds of degree ≥ 6, whose components must have genus 1 + dg(d²−4d+5)/(2(d−3)) ≥ 86 (whether any such threefold exists is open). Quintic threefolds are excluded by a parity argument on 2875.
+- **Theorem F** (§5b): further necessary conditions in degree ≥ 6. The two smallest cases (d,g) = (6,4), (7,4) are excluded; for g < d the swept surface cannot have ordinary singularities. **Whether F₁ can be a smooth curve in degree ≥ 6 is still open**; §5b lists the mechanisms tried.
+- **Theorem G** (§5c): the cone-deformation lead. At leading order a non-conical curve near a cone curve is a family of lines with contact ≥ d−1 along a plane section of a surface (lines on a monoid). Such families need hyperflexes on the plane curve {g = 0} (none for general g), and for d ≥ 6 they never exist when the tangent planes along the section are concurrent, which kills every Dwork-type deformation, Fermat included. The d = 5 case of the same analysis reproduces the Dwork pencil. The reduction itself is formal; the remaining case, non-concurrent tangent planes on curves with hyperflexes, is settled by Theorem H.
+- **Theorem H** (§5d): that case has solutions. For binary forms B, f of degree d ≥ 4 with distinct roots and a linear form l, the threefold B(x₀,x₁) + f(y₂,y₃) = D_d(y₄, x₀·l(y₂,y₃)), where D_d(α+β, αβ) = α^d + β^d, is smooth for general data (x₀^d + x₁^d + y₂^d + y₃^d = D_d(y₄, λx₀y₂) is smooth iff λ^d ≠ 1) and carries a non-conical curve of lines of genus 1 + d²(d−2) sweeping a surface of degree 2d², with general normal bundle O ⊕ O(3−d). So smooth threefolds of every degree carry non-conical curves of lines (d = 6: genus 145, degree 72). But F₁ is singular at 2d²(d−1) pencil-type lines of the family, which is exactly the defect in the genus formula of Theorem E, so these are not examples of F₁ being a smooth curve.
+- **Not closed**: the exact minimal N for a given W between the bounds of C and D in dimension ≥ 2 and for fat points; for curves only the question whether F₁ can be a smooth curve in degree ≥ 6; and an additive term in the degree bound.
 
 ## 1. Notation
 
@@ -151,9 +152,9 @@ Checks against known examples. General quartic threefold: γ = 801, degree 320, 
 
 In particular **N_min(W) = 5 for P¹, for every elliptic curve, for every connected curve of genus ≤ 68, and for every curve with a component whose genus lies outside {801} ∪ ⋃_{d≥6} Γ_d**; the bound 2n+3 of Theorem C.2 is sharp for n = 1. No quintic threefold contributes. min Γ_6 = 69 (g = 4), Γ_6 = {1+17g}, min Γ_7 = 92, min Γ_8 = 149; if the triple-point locus is finite, (4) forces g ≥ 16 for d = 6, so genus ≥ 273.
 
-**What stays open.** Whether any smooth threefold of degree d ≥ 6 in P⁴ has F₁ equal to a smooth curve (equivalently whether the d ≥ 6 clause of Corollary E is empty). Such an X would carry a non-conical ruled surface S = X∩G with S non-normal, the lines being isolated in the first-order sense despite expected dimension 5−d < 0. No example and no exclusion is known to us.
+**What stays open.** Whether any smooth threefold of degree d ≥ 6 in P⁴ has F₁ equal to a smooth curve (equivalently whether the d ≥ 6 clause of Corollary E is empty). Such an X would carry a non-conical ruled surface S = X∩G with S non-normal, the lines being isolated in the first-order sense despite expected dimension 5−d < 0. No example and no exclusion is known to us; Theorem H (§5d) gives non-conical curves of lines in every degree, but with F₁ singular at finitely many of them.
 
-## 5b. Theorem F (degree ≥ 6: further necessary conditions; existence still open)
+## 5b. Theorem F (degree ≥ 6: further necessary conditions; smooth F₁ still open)
 
 Setting and notation of Theorem E; c := C·f = d+g−3, Δ := ν(C) = Sing S. Write C = C_vert + Σ m_iC_i with C_i horizontal, reduced, irreducible; n_i := C_i·f, δ_i := h·C_i. So Σ m_in_i = c and Σ m_iδ_i ≤ h·C = dg[g(d−3) − (3d−7)]/(d−3).
 
@@ -219,6 +220,41 @@ Globally κ₁ is the section h₁|_{Y′} of O(d−1) (the tangent planes of Y 
 - What is left: g with hyperflexes and h₁ not of the form D_wg. On the Fermat sextic with a torus-equivariant Φ the possible shapes are, up to permutation, g + c₁x₀y₂³y₃y₄ + c₂x₀²y₃²y₄², g + c₁x₀y₂²y₃²y₄ + c₃x₀³y₄³, and two shapes that are cyclic in y₄. The first two were tested by hand in the variables p_i = q_i⁶ and fail (the second exactly at p₂ = p₃, the first numerically at one asymmetric point; low assurance). The cyclic shapes and non-equivariant Φ are untested.
 - Not done: making G0 rigorous (uniform control of the expansion, recentring when the leading part is a translated cone), and the second step from a contact family on the monoid back to a smooth X.
 
+## 5d. Theorem H (the remaining case has solutions: explicit smooth threefolds with non-conical curves of lines, every degree)
+
+**Contact families, general case.** Eliminating κ₁′ with E₂, the equations of §5c become
+- κ₁′ = ψμ/2 − κ₂/μ, κ₃ = −(ψμ³/12 + κ₂μ/2)′, κ₄ = (ψμ⁴/24 + κ₂μ²/6)″.
+
+For e = 1 the 4-jet of the ruled surface R is automatically regular wherever M ⊄ Π, so the only conditions sit at the hyperflexes Q_i where M_{Q_i} ⊂ Π. There μ has a pole of order p and regularity of κ₂, κ₃, κ₄ is equivalent to: ψμ, μ(ψμ² + 6κ₂), μ²(ψμ² + 4κ₂) regular. This forces j ≥ 3p, so p = 1 for sextics, and reduces to κ₁′ ≡ (3/4)ψμ mod ξ³. These local conditions are satisfiable, and in fact globally:
+
+Let D_d(s,π) be the polynomial with D_d(α+β, αβ) = α^d + β^d (D₆ = s⁶ − 6s⁴π + 9s²π² − 2π³).
+
+**Theorem H.** Let d ≥ 4, B(x₀,x₁) and f(y₂,y₃) binary forms of degree d with distinct roots, l(y₂,y₃) ≠ 0 a linear form, and
+X = X_{B,f,l} := { B(x₀,x₁) + f(y₂,y₃) = D_d(y₄, x₀·l(y₂,y₃)) } ⊂ P⁴.
+Put Y′ = {y₄^d = f(y₂,y₃)} ⊂ P², Γ = {B(x₀,x₁) = y₄^d} ⊂ P².
+1. For every Q = (q₂,q₃,q₄) ∈ Y′ and every (κ,e) with B(κ,e) = 1, κ·l(q) = q₄, the line
+ L_{Q,(κ,e)} = { (κβ, eβ, q₂, q₃, q₄+β) : β ∈ P¹ }
+lies on X. These lines form a curve W ≅ Y′ ×_{P¹} Γ (Q ↦ (q₄ : l(q)), (x₀,x₁,y₄) ↦ (x₀ : y₄)), and they are **not concurrent**.
+2. X is smooth iff there is no pair x* = (x₀*,x₁*), y* = (y₂*,y₃*) with ∂B/∂x₁(x*) = 0, D_vf(y*) = 0 (v the root of l) and (x₀*·l(y*))^d = B(x*)f(y*). So X is smooth for general (B,f,l). Example: **x₀^d + x₁^d + y₂^d + y₃^d = D_d(y₄, λx₀y₂) is smooth iff λ^d ≠ 1** (λ = 0 is Fermat).
+3. For general data W is a smooth curve of genus 1 + d²(d−2), the swept surface has degree 2d² (so it is X∩G with deg G = 2d), and the general line has N_{L/X} = O ⊕ O(3−d): W is a generically reduced component of F₁(X).
+4. Exactly 2d²(d−1) lines of W (the ramification of the two projections) are pencil-type, and F₁(X) is singular there. This number equals the defect D(d²−4d+5) − 2(d−3)(γ−1) of the genus formula of Theorem E, as it must (it counts the points where the universal line fails to be an immersion).
+
+For d = 6: smooth sextic threefolds with a non-conical curve of lines of genus 145 sweeping a surface of degree 72, with 360 pencil-type lines. For d = 5: quintics with a curve of genus 76 and degree 50; for d = 4: a component of degree 32 and genus 33 of the Fano curve.
+
+*Proof.* (1) On the line, y₂, y₃ are constant, y₄ = q₄ + β and x₀l(y) = κ l(q) β = q₄β, so the two "roots" are α = q₄ and β: D_d = q₄^d + β^d. Also B(κβ,eβ) = β^d and f = f(q) = q₄^d. Hence F ≡ 0. A common point of all lines would have to be the point β = ∞, namely (κ,e,0,0,1) (the lines have constant (y₂:y₃) elsewhere), and κ = q₄/l(q) is not constant on Y′.
+(2) With α+β = y₄, αβ = π = x₀l: ∂D/∂s = d(α^d−β^d)/(α−β), ∂D/∂π = −d(α^{d−1}−β^{d−1})/(α−β). ∂F/∂y₄ = 0 gives α = β = 0 or α = ζβ, ζ^d = 1, ζ ≠ 1, β ≠ 0. In the first case the remaining equations give ∇B = 0, ∇f = 0, so all coordinates vanish. In the second ∂D/∂π = dβ^{d−2}/ζ, and the equations are ∂₁B = 0, ∂₀B = (dβ^{d−2}/ζ)l, ∇f = (dβ^{d−2}/ζ)x₀∇l; by Euler B = f = β^d and F = 0 follows. Normalising β = 1 leaves x = t x*, y = u y* with t^dB(x*) = 1 = u^df(y*) and t u x₀* l(y*) = ζ, which is solvable iff (x₀* l(y*))^d = B(x*)f(y*).
+(3) W is a (1,1) hyperplane section of Y′×Γ ⊂ P²×P², so 2γ−2 = (1,1)·(d−2,d−2) = 2d²(d−2). The scroll is the join of the correspondence, of degree d·d + d·d. Normal bundle: with tangent vectors (κ,e,0,0,1), (0,0,q₂,q₃,q₄) and normal frame ∂/∂x₁, ∂/∂x₀, v, the normal gradients along L (α = q₄t, β = s, P₄ := (α^{d−1}−β^{d−1})/(α−β)) are
+ (s^{d−1}b₁, s^{d−1}b₀ + d·t·l(q)·P₄, t^{d−1}c₃), b_i = ∂_iB(κ,e), c₃ = D_vf(q).
+A linear syzygy must have middle coefficient proportional to s − q₄t (to kill the mixed monomials, using (β−α)P₄ = β^{d−1} − α^{d−1}); this gives a unique syzygy up to scalar, without common zero when b₁c₃ ≠ 0. So h⁰(N) = 1 and N = O ⊕ O(3−d).
+(4) b₁ = 0 or c₃ = 0 makes one normal gradient vanish identically, so N ⊇ O(1): pencil-type, tangent space of dimension 2, while dim F₁ ≤ 1 (d ≥ 5; for d = 4 it is a point where F₁ is singular for the same reason). There are d(d−1) ramification points on each of Γ, Y′, each lying on d lines. The identity 2d²(d²−4d+5) − 2(d−3)d²(d−2) = 2d²(d−1) is elementary. ∎
+
+**How this was found, and what it means.**
+- It is the cone-deformation lead carried out exactly. For l = 0, X is the triple Thom–Sebastiani sum B + f − y₄^d with cones over Y′; l switches on h₁ = −d·l·y₄^{d−2}, which is not of the form D_wg. The base curve Y′ is cyclic, with d hyperflexes on y₄ = 0 whose tangents are concurrent, exactly the configuration Theorem G demands (e = 1, d plane points). The monoid model is x₀^{d−1}x₁ = D_d(y₄, x₀l) − f, where the lines have total contact; replacing x₀^{d−1}x₁ by any B keeps them, because on these lines (x₀,x₁) is proportional to a fixed vector.
+- Mechanism: the hypersurface is the image of {α^d + β^d + … } under (α,β) ↦ (α+β, αβ); the lines are images of lines along which α is constant. The same works with x₀l replaced by any bilinear form xᵀMy.
+- **Answer to the weak existence question: yes.** Smooth hypersurface threefolds of every degree d ≥ 4 carry non-conical one-parameter families of lines; for d ≥ 6 we had located no example before.
+- **The strong question stays open**: on these X, F₁ is singular at the 2d²(d−1) pencil-type lines, so F₁(X) is not a smooth curve, and Corollary E is unchanged. What is now needed is a family without ramification, i.e. with defect 0 in the genus formula; in the present construction the defect is forced by Riemann–Hurwitz.
+- Not checked: other lines on X_{B,f,l}, the scheme structure of F₁ at the special lines, irreducibility of W, and prior art for this family (no search was run for it).
+
 ## 6. Remarks and no-gos
 
 1. **Cones never give reduced F₁.** For a cone over W ⊂ P^m with vertex p inside X, each ruling is pencil-type; F₁ carries a non-reduced structure on W with tangent spaces of twice the dimension. Cones produce non-reducedness (Theorem B.2); they cannot save ambient dimension for reduced W.
@@ -233,7 +269,7 @@ Globally κ₁ is the section h₁|_{Y′} of O(d−1) (the tangent planes of Y 
 
 ## 7. Not closed
 
-1. **Exact N_min(W).** Between max(dim W, ⌈e/2⌉)+3 and κ(W)+3. Smooth curves: settled by Theorem E up to one question, whether a smooth threefold of degree ≥ 6 in P⁴ can have F₁ a smooth curve (components of genus in Γ_d, ≥ 86 after Theorem F). Not resolved in §5b: neither an example nor an exclusion. Still unknown for fat points of embedding dimension 2 (4 vs 5) and for smooth W of dimension ≥ 2.
+1. **Exact N_min(W).** Between max(dim W, ⌈e/2⌉)+3 and κ(W)+3. Smooth curves: settled by Theorem E up to one question, whether a smooth threefold of degree ≥ 6 in P⁴ can have F₁ a smooth curve (components of genus in Γ_d, ≥ 86 after Theorem F). Not resolved in §5b: neither an example nor an exclusion. Theorem H (§5d) produces non-conical curves of lines on smooth threefolds of every degree, but F₁ is singular at 2d²(d−1) lines there; an example needs a family with zero defect in the genus formula. Still unknown for fat points of embedding dimension 2 (4 vs 5) and for smooth W of dimension ≥ 2.
 2. **Removing ℓ from the degree bound.** Needs the true codimension of {h : φ(h) = 0}, i.e. control of multisecant lines of S; conjecturally d ≥ 2N−3+max(1,ρ(W)) suffices for the product construction.
 3. **Theorem B, 5 ≤ d ≤ N−1** rests on a preprint and is over C; the independent proof here covers only d ≤ 4. Positive characteristic is untouched.
 4. Embedded components: none for d ≤ N, since F₁ is then a local complete intersection of pure expected dimension (d = 4 proved here; all d ≤ N by Yu, Cor. 6.4(i)). For d ≥ N+1 Theorem B only speaks of generic non-reducedness along a component.
