@@ -5831,3 +5831,9 @@ Fricke twists of X_0(17), using only the quartic model from Hexagon 2612.00656: 
 ### HexagonNumberTheoryCorollariesDec2026
 Three corollaries of recent Hexagon number theory works: exact minimal eventual period b of the last nonzero base-b digit of nⁿ for b = 2^{2^s} (from 2612.00695, proved); Sz(2^k) is a Galois group over every number field for infinitely many odd k (conditional on 2612.00682); bounded runs of 0s / (ℓ−1)s in ℓ-adic expansions of ℓ-adic logarithms (conditional on 2612.00611). Written proof, not independently audited. [Package](HexagonNumberTheoryCorollariesDec2026/)
 <!-- hexagon-nt-corollaries-20261207:end -->
+
+
+<!-- sections-sphere-two-degenerations-20261207:start -->
+### SectionsOverTheSphereWithTwoDegenerations
+Continuous sections of complex algebraic families of curves over P¹ with at most two degenerate fibres: decidable. Over C* such families are isotrivial (Teichmüller lift + Liouville gives finite-order monodromy), and twisted coset conjugacy with periodic monodromy is decided via quasiconvexity in the hyperbolic quotient. Three or more degenerations and genus ≥ 1 bases remain open. Written proof, not independently audited. [Package](SectionsOverTheSphereWithTwoDegenerations/)
+<!-- sections-sphere-two-degenerations-20261207:end -->
