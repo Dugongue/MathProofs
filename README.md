@@ -6280,3 +6280,9 @@ Exact arithmetical and Ershov levels of every solution-count problem {P : #P in 
 ### FineGrainedUndecidabilityIIGenuinePartitions
 Part II of a two-part synthesis on ranking undecidable Diophantine-type problems: the partitions that survive the Collapse Theorem of Part I. It organises them along five axes (the arithmetical ladder up to Σ₄ and Σ¹₁, degrees below the halting set over computable fields, the source of undecidability measured by Diophantine interpretability, uniform versus fixed-shape undecidability, and threshold laws), with a dependency graph, a 22-row problem × invariant table, positioning against the surveys, and a ranked list of open problems. Two small cells are proved here (Σ₁-hardness and Π₂ bounds for infinitude over function fields; non-uniformity of H10 over algebraic extensions of finite fields). Written proof, not independently audited. [Package](FineGrainedUndecidabilityIIGenuinePartitions/)
 <!-- fine-grained-undecidability-part2-20261207:end -->
+
+
+<!-- product-band-20261207:start -->
+### ProductSystemsFixedShapeBand
+Product systems with n products at shape k = s − r are generically decidable for k ≥ 2n + 1 (integral Hasse principle via a fibration with affine-linear fibres, a codimension-two degeneracy locus and Ekedahl's sieve) and for k = n + 1 (an explicit Runge argument). This shrinks the open middle band from n < k < 3n to n + 2 ≤ k ≤ 2n, which is the log Calabi–Yau / log-general-type range of the completed variety. Written proof, not independently audited. [Package](ProductSystemsFixedShapeBand/)
+<!-- product-band-20261207:end -->
