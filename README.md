@@ -6063,3 +6063,9 @@ Computes the full Brauer group of the product × Pell surface p²q² − 2t² = 
 ### ProductsOfPellToriOverPolynomialRings
 Over C[z], a product of r copies of the Pell torus a² − (z² − 1)b² = 1 linked by the single condition (z − 1) | P(b_1, …, b_r) has a polynomial point iff P has an integer zero (via Denef's b_n(1) = n). Hence H10 over C[z] is undecidable already in generic fibre dimension 11, and deciding products of two tori is at least as hard as deciding integer points on affine plane curves, while a single torus is decidable. Written proof, not independently audited. [Package](ProductsOfPellToriOverPolynomialRings/)
 <!-- pell-tori-products-20261207:end -->
+
+
+<!-- smooth-fibre-dim-one-20261207:start -->
+### SmoothSolutionsFibreDimensionOne
+Proves the stratified smoothing lemma needed for sufficiency of the holomorphic-germ criterion when the generic fibre has dimension at most one (singular, reducible fibres allowed). Every change of stratum is then a passage through a branch point that moves holomorphically with z, which a section can leave along a normalisation branch with a flat radial factor. Consequently Hilbert's tenth problem over smooth functions of one complex variable (constant z) is decidable for systems with generic fibre dimension at most one. Written proof, not independently audited. [Package](SmoothSolutionsFibreDimensionOne/)
+<!-- smooth-fibre-dim-one-20261207:end -->
