@@ -6250,3 +6250,9 @@ Defines undecidability, completeness and template thresholds for graded families
 ### SolvabilityProbabilitiesAreNotRandom
 For every c.e. subset of a c.e. prefix-free code of computable measure, the measure is not Martin-Löf random (direct proof from Kučera–Slaman). Hence the probability Ω_R that a random polynomial system is solvable over a computable ring R is left-c.e., wtt-equivalent to H10(R), and never random, for every such encoding: no ring has a Chaitin-type halting probability, and randomness enters Diophantine problems only through answers along families. Information tiers: decidable (log n), array-computable c.e. (log n + o(log n)), m-complete Σ₁ (exactly 2 log n; all Σ₁-complete Hilbert's tenth problems collapse here), Π₂/Σ₂-hard (n − O(log n), e.g. finiteness of value sets over Z and over Q assuming Bhargava–Burungale). Written proof, not independently audited. [Package](SolvabilityProbabilitiesAreNotRandom/)
 <!-- omega-of-rings-20261207:end -->
+
+
+<!-- tiers-synthesis-20261207:start -->
+### TiersOfUndecidability
+Synthesis and index of twelve packages on whether undecidable Diophantine-type problems split into tiers. Most candidate tiers collapse (degrees among Σ₁-complete problems, proof-theoretic profiles, generic-case tiers, hard cores, random solvability probabilities); real partitions survive below and above the halting set, in the source of undecidability (arithmetic versus Galois), in uniformity across bounded fragments, and in information content. Written proofs in the linked packages, not independently audited. [Package](TiersOfUndecidability/)
+<!-- tiers-synthesis-20261207:end -->
