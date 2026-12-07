@@ -5989,3 +5989,9 @@ On every real algebraic curve in R^N, with arbitrary singularities including tan
 ### CubicFormsNeedFourProducts
 Any degree-3 polynomial computed by a straight-line program with three products (additions free) has a cubic part with a rational linear factor; the reachable cubic parts are exactly L·(aℓ₁ℓ₂ + bℓ₃ℓ₄). Hence sums of three cubes need four products among straight-line encodings, so the known H_4 encoding is optimal there; encodings with genuine product equations remain open. A side remark narrows defining N with two products to the exact-rank-one case. Written proof, not independently audited. [Package](CubicFormsNeedFourProducts/)
 <!-- cubic-forms-four-products-20261207:end -->
+
+
+<!-- smooth-holomorphic-germ-20261207:start -->
+### SmoothSectionsHolomorphicGermCriterion
+Hilbert's tenth problem with constant z over smooth and real-analytic functions of one complex variable. Local solvability at a point is the same for smooth, real-analytic, holomorphic and formal germs, with the same branch classes (Taylor series in z and z-bar, then Artin approximation). This gives a necessary criterion (HG), shown decidable. HG is also sufficient for generically smooth systems; for all systems, sufficiency is conditional on a stratified smoothing lemma. Written proof, not independently audited. [Package](SmoothSectionsHolomorphicGermCriterion/)
+<!-- smooth-holomorphic-germ-20261207:end -->
