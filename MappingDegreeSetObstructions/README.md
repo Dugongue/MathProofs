@@ -21,6 +21,8 @@ The natural conjecture is that the mapping degree sets are exactly the computabl
 | 3 | **Lemma AP.** Sets built from finite sets and cones by sums, intersections and translations, the operations available through connected sums, are finite or *AP-rich*: every element lies in an infinite arithmetic progression inside the set. So {0} ∪ {primes} and {0} ∪ {2^k} cannot arise this way. | proved, elementary |
 | 4 | **No primitive sets in low dimensions.** None in dimension 2. None for simply connected 4-manifolds, since by Duan–Wang every such target has self-maps of degree k² for all k. In dimension 3 the target must be a connected sum of at least two flexible prime manifolds. | proved (dims 2, 4); narrowing (dim 3) |
 | 5 | **Conditional reduction.** A fixed inflexible pair with a "unit" 2-sphere would realize every symmetric computably enumerable set containing 0. | conditional; the pair is not constructed |
+| 6 | **Transfer rigidity.** For aspherical targets in dimension n ≥ 3, a nonzero-degree map pulls a ball back to a single ball exactly when it is π₁-surjective. The degrees of split maps X_A # X_B → A # B are exactly D_surj(X_A, A) ∩ D_surj(X_B, B), sandwiched inside D(X_A, A) + D(X_B, A). This recovers the rigidity of T³ # T³, and gives the first mechanism with no built-in multiplicative closure. Onto tori, D_surj is the value set of the cup form on saturated tuples. | proved (split maps); non-split maps open |
+| 7 | **Correction.** AP-rich sets can be primitive, so Lemma AP does not settle the primitive question. | correction |
 
 ## The question this isolates
 
@@ -33,6 +35,7 @@ Infinite non-primitive sets that are not AP-rich do occur: D(CP², CP²) is the 
 ## Files
 
 - [Notes.md](Notes.md): statements, proofs and the analysis of each route.
+- [TransferRigidity.md](TransferRigidity.md): single-ball lemma, sandwich, split maps, torus value sets, open steps.
 
 ## References
 

@@ -5536,7 +5536,7 @@ The first version of [PolynomialMappingDegreeSets](PolynomialMappingDegreeSets) 
 
 
 <!-- mapping-degree-set-obstructions:start -->
-- [Which sets of integers are mapping degree sets? Obstructions and reductions](MappingDegreeSetObstructions/README.md). Sphere-and-Whitehead-product gadgets only give unions of ideals; an infinite "primitive" degree set needs inflexible but weakly flexible manifolds; connected-sum operations on such sets only give finite or progression-rich sets, so never {0} ∪ primes; no primitive sets in dimension 2 or for simply connected 4-manifolds. Isolates the open question whether any infinite primitive degree set exists. Elementary written proofs, self-checked, not refereed; main question open.
+- [Which sets of integers are mapping degree sets? Obstructions and reductions](MappingDegreeSetObstructions/README.md). Sphere-and-Whitehead-product gadgets only give unions of ideals; an infinite "primitive" degree set needs inflexible but weakly flexible manifolds; connected-sum operations on such sets only give finite or progression-rich sets, so never {0} ∪ primes; no primitive sets in dimension 2 or for simply connected 4-manifolds. Transfer rigidity: onto connected sums of aspherical manifolds, split maps have degrees exactly D_surj ∩ D_surj (π₁-surjective degrees), a mechanism with no multiplicative closure; recovers T³ # T³ rigidity. Isolates the open question whether any infinite primitive degree set exists. Elementary written proofs, self-checked, not refereed; main question open.
 <!-- mapping-degree-set-obstructions:end -->
 
 <!-- few-left-unknowns-three-to-five:start -->
