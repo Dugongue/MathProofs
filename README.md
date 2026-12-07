@@ -6360,3 +6360,9 @@ Every conditional result of a group of packages on Diophantine undecidability, s
 
 What survives over Q without assuming Z is Diophantine in Q. Unconditional results: generic decidability of H10(Q) at shapes n+1 > (d-1)2^d (Birch), co-H10(Z)-hardness of inclusion of Diophantine subsets via Koenigsmann against zero-set inclusion equivalent to co-H10(Q), Sigma1 infinitude on plane curves, and undecidability for Z[1/S] with S finite. Also the precise extent to which the Bhargava-Burungale theorem refutes Mazur's conjecture (all varieties, smooth quasi-projective, semialgebraic; not smooth projective), with a full invariant table. Internally audited, not human-reviewed. [Package](RationalNumbersWithoutDiophantineIntegers/)
 <!-- qfrontier-20261207:end -->
+
+
+<!-- unconditional-curve-sections-20261207:start -->
+### UnconditionalPolynomialSectionsOfCurveFamilies
+The decidability of Hilbert's tenth problem over C[z] and over entire functions in generic fibre dimension at most 1 was conditional only on effective Mordell over complex function fields, which is a theorem with explicit constants (Esnault–Viehweg 1990). A comparison lemma turns that height bound into degree bounds for polynomial coordinates, so both decidability results become unconditional; isotrivial families need no number-field arithmetic. Written proof, not independently audited. [Package](UnconditionalPolynomialSectionsOfCurveFamilies/)
+<!-- unconditional-curve-sections-20261207:end -->
