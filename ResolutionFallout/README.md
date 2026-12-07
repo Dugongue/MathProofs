@@ -26,7 +26,9 @@ reduction over one-dimensional bases only, nothing for non-reduced schemes.
 ## Second pass: the open questions
 
 A second pass attacked the open questions listed at the end of the first. Two of its results do not depend on the
-Resolution project at all.
+Resolution project at all, and have their own folders:
+[GrothendieckRingNotReduced](../GrothendieckRingNotReduced/README.md) and
+[ChateletFunctionFields](../ChateletFunctionFields/README.md).
 
 | Result | Status | File |
 |---|---|---|
