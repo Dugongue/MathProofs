@@ -5487,3 +5487,10 @@ Four prose proofs give consequences of Czupor’s published Lean results. [Dense
 
 [PolynomialMappingDegreeSets](PolynomialMappingDegreeSets): for every one-variable integer polynomial q, the set {0} ∪ q(Z) ∪ −q(Z) is the set of mapping degrees between two closed oriented 8-manifolds; in particular {±n²}, which contains no infinite arithmetic progression. Conditional on the existence of a closed hyperbolic 3-manifold with first Betti number 2 and no isometries, for which no source was found. Only symmetric sets arise; squares without signs, primes and general computably enumerable sets remain open. Informal written proof, not independently audited.
 <!-- polynomial-mapping-degree-sets:end -->
+
+
+<!-- bilinear-uses-and-isotopes:start -->
+### The homogeneous bilinear problem for anisotropic maps
+
+[BilinearUsesAndIsotopes](BilinearUsesAndIsotopes): for a square bilinear map with no rational zero divisors, the homogeneous problem is Hilbert's tenth problem over the division algebra the map induces; in prime dimension it is either the problem over a number field or exactly the problem over Q, and both occur in dimension 3. Deciding whether a bilinear map has rational zero divisors is itself equivalent to Hilbert's tenth problem over Q and is not a local condition. Also a rank and subrank sandwich for systems that use a bilinear map a bounded number of times (low weight, see the README). Informal written proofs, not independently audited.
+<!-- bilinear-uses-and-isotopes:end -->
