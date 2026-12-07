@@ -58,10 +58,21 @@ realization, additive or not, detects these classes in characteristic p (Extensi
 ## What to check
 
 - The cited inputs of the Q̄ case and of the nilradical results (Serre, PEL moduli, Jacobinski, Hewitt–Zuckerman).
-- Prior art.
+- Prior art. The closest found so far:
+  - Ekedahl (arXiv 0903.3143, Prop. 3.6 and the remark after it) identifies maximal orders in totally definite quaternion algebras as exactly where his treatment of Poonen's zero divisors breaks down. He treats zero divisors, not nilpotents.
+  - Bot–Cangini–van Santen (arXiv 2509.10464) pose the question and prove nilpotents only for the blow-up ring K_bl in characteristic 11 or ≥ 17.
+- Shimura's classification, if one uses it instead of Extensions.md §1: the type III exceptions are only m = 1, and m = 2 with square discriminant (Totaro, arXiv 1402.3666, Thm 3.1). So the 6-fold and the non-square-discriminant 4-fold are covered either way.
+
+## Further results
+
+[GrothendieckRingNilradical](../GrothendieckRingNilradical/README.md):
+- D^b(A_I) ≇ D^b(A);
+- a nonzero square-zero element killed by L, and a dichotomy for x after inverting L;
+- annihilators of x;
+- nilpotents over R, Q₂ and Q_p (p ≥ 11), and over every number field via Weil restriction and Swan's stably free Z[G]-modules.
 
 ## Credits
 
 Poonen (the tensor construction and the zero-divisor argument for K₀(Var)), Larsen–Lunts, Bittner,
 Abramovich–Karu–Matsuki–Włodarczyk, Eichler and Kneser–Platonov (strong approximation), Vignéras and
-Smertnig–Voight (cancellation for quaternion orders), Shimura, Bot–Cangini–van Santen (the question).
+Smertnig–Voight (cancellation for quaternion orders), Shimura, Totaro, Ekedahl, Bot–Cangini–van Santen (the question).

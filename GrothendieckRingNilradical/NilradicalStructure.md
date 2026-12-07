@@ -22,7 +22,7 @@ Input: `GrothendieckRingNotReduced/Proof.md` (Theorem 3: x = [A_I] − [A], x² 
    - No nonzero y ∈ Z[AV_C] annihilates nil(K₀).
    - nil(K₀) is not a prime ideal: Poonen's (A+B)(A−B) = 0 survives modulo nil.
 8. **Detection by Z[SB].** LL detects every nilpotent ⟺ nil(K₀) ∩ L·K₀ = 0, which implies x·L = 0 for all x of Theorem 3. The image LL(nil K₀) lies in nil(Z[SB]). Every nilpotent in Z[AV] or Z[NRC] is detected. **PROVED (equivalences). The statements themselves are OPEN.** §8.
-9. **Separative but non-cancellative AV_C.** E₁ × E_K ≅ E₂ × E_K with E₁ ≇ E₂, where End E_i = Z[3i] and End E_K = Z[i]. Then [E₁] − [E₂] is a non-nilpotent zero divisor killed by [E_K]. So ρ is strictly smaller than stable isomorphism on AV_C. **PROVED.** §9.
+9. **Non-cancellation without nilpotence.** (AV_C itself is not separative, by item 3 and the type III nilpotents; this example shows that cancellation also fails between classes that are not nilpotent-related.) E₁ × E_K ≅ E₂ × E_K with E₁ ≇ E₂, where End E_i = Z[3i] and End E_K = Z[i]. Then [E₁] − [E₂] is a non-nilpotent zero divisor killed by [E_K]. So ρ is strictly smaller than stable isomorphism on AV_C. **PROVED.** §9.
 10. **x·L.** Only equivalences are recorded here, the question is treated in LocalizationAndDerivedEquivalence.md. **OPEN.** §8.
 
 ---
@@ -329,7 +329,7 @@ For general y ∈ K₀ one only gets LL(y)·SB(A_t) = 0 for generic t. Whether �
 
 ---
 
-## 9. Separative non-cancellation in AV_C. PROVED
+## 9. Non-cancellation without nilpotence in AV_C. PROVED
 
 Let R = Z[3i], of conductor 3 in O_K = Z[i]. Then Pic R ≅ Z/2 and Pic O_K = 1. Let 𝔞 be a non-principal invertible R-ideal, E₁ = C/R, E₂ = C/𝔞 and E_K = C/O_K.
 - Abelian varieties isogenous to E_K^n correspond to R-lattices in K^n. Homomorphisms are the K-linear maps preserving the lattices, which are exactly the R-linear maps.
