@@ -6129,3 +6129,9 @@ The least generic fibre dimension in which Hilbert's tenth problem over C[z] is 
 ### ThreeProductTernaryRealPlace
 For the three-product stratum γpq = L(x) + c₁, Q₃(x) = αp + βq + c with ternary quadric fibres, in the constant-splitting-field case h = q^j ρ w², the Brauer–Manin obstruction disappears whenever j is odd or −dρ < 0. The sign of the fibre parameter makes the splitting field imaginary, and the real two-sheeted fibre then carries both Brauer values. These instances are decidable by a purely local criterion. Only the real quadratic constant-field case remains open. Written proof, not independently audited. [Package](ThreeProductTernaryRealPlace/)
 <!-- three-product-ternary-real-place-20261207:end -->
+
+
+<!-- second-sections-nodal-elliptic-20261207:start -->
+### SecondSectionsOfNodalEllipticSurfaces
+Every nodal Weierstrass elliptic surface over P^1, of any degree N, has a smooth section disjoint from its zero section, so the family of once-punctured fibres has a continuous section despite infinite monodromy. The proof writes down an explicit nodal surface with an integral holomorphic section and transports it through the connected space of nodal Weierstrass data. Any such section has class O + N F + v with v orthogonal to O and F and v^2 = -2N, and for very general surfaces of degree at least 2 it is necessarily non-holomorphic. Written proof, not independently audited. [Package](SecondSectionsOfNodalEllipticSurfaces/)
+<!-- second-sections-nodal-elliptic-20261207:end -->
