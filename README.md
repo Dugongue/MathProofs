@@ -5414,3 +5414,10 @@ Four prose proofs give consequences of Czupor’s published Lean results. [Dense
 
 [Proof](VarietyIsomorphismUndecidable/VarietyIsomorphismUndecidable.md) gives undecidability over the algebraic numbers for smooth geometrically integral affine varieties of a fixed dimension, with one comparison variety fixed. It also gives independent quasi-affine and fixed-normalization constructions.
 <!-- totaro-variety-isomorphism:end -->
+
+
+<!-- smooth-projective-isomorphism-computable-field:start -->
+### Isomorphism of smooth projective surfaces over a computable field
+
+[Proof](ProjectiveIsomorphismComputableField/ProjectiveIsomorphismComputableField.md) constructs smooth projective geometrically integral surfaces over one fixed computably presented algebraically closed field of characteristic zero. Their isomorphism relation realizes a universal computably enumerable equivalence relation. The inputs use named elements of that field, which can be transcendental.
+<!-- smooth-projective-isomorphism-computable-field:end -->
