@@ -5615,3 +5615,9 @@ The first version of [PolynomialMappingDegreeSets](PolynomialMappingDegreeSets) 
 
 [RealFunctionRingsHilbertTenth](RealFunctionRingsHilbertTenth): update notes added. The one-variable case listed there as open is decidable (RealFunctionRingsOneVariable), and the complex comparison with n ≥ 4 is superseded by HilbertTenthEntireTwoVariables (n ≥ 2). No mathematical change to the folder.
 <!-- real-function-rings-hilbert-tenth-update:end -->
+
+<!-- combined-theorems-across-packages:start -->
+### Combined theorems across the December 2026 packages
+
+[CombinedTheoremsAcrossPackages](CombinedTheoremsAcrossPackages): theorems obtained by combining recent packages. One closed aspherical 8-manifold whose mapping degree sets are exactly the symmetric c.e. sets containing 0, with degree-set questions complete at levels Σ⁰₁ to Σ⁰₄. Every fixed nonzero bilinear map has an undecidable system problem over entire functions of n ≥ 2 variables, Q(t), C(t₁,t₂) and (for centres with a real place) real function rings, while germ and power-series rings are decidable. An explicit fixed threshold for undecidable tensor rank over Z. Isomorphism of schemes of lines is universal on a family whose own isomorphism problem is decidable. The Grothendieck ring cannot see these constructions. Informal written proofs, not independently audited; every result inherits the conditions of its ingredients.
+<!-- combined-theorems-across-packages:end -->
