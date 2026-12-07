@@ -107,6 +107,8 @@ We use the uniform family $A\mapsto K_A=\mathbb F_p^{(N_A)}$ of HilbertTenthDegr
 (d) Upper: equality of two uniformly c.e. sets. Hardness: $\mathrm{H10}(K_{f(a)})=\mathrm{H10}(K_{f(b)})$ iff $\mathrm{Div}(N_{W_a})=\mathrm{Div}(N_{W_b})$ (H10 determines $\mathrm{Div}$ through the polynomials $g_n$, and $\mathrm{Div}$ determines $\mathrm{H10}$) iff $W_a=W_b$. The last equivalence: the fields are isomorphic iff the Steinitz numbers agree.
 (e) Upper as in (b) with an $m$-reduction in place of the decision procedure. $\square$
 
+Update (audit 2026-12-07): the exact level in (e) is settled in the companion package HilbertTenthIndexSetsAndDegreeSpectra (Theorem 5.2): the set is $\Sigma_3$-complete. The reduction is from $\mathrm{Cof}$. For each $e$ it builds a c.e. set $A_e$ such that $A_e$ is $m$-complete when $e\in\mathrm{Cof}$, and when $e\notin\mathrm{Cof}$ a c.e. set $D$ is constructed by a finite-injury argument with $D\not\le_{ptt}A_e$. This construction was not re-derived in this audit.
+
 Remark (KNOWN, cited without re-reading). For arbitrary computable fields the isomorphism problem is $\Sigma^1_1$-complete (Calvert's index-set computations for computable fields; Friedman–Stanley Borel completeness of fields). Existential equivalence, by (d), is only $\Pi_2$. This is a clean example of two natural equivalence relations on the same family sitting at $\Pi^0_2$ and $\Sigma^1_1$.
 
 ## 5. Summary table

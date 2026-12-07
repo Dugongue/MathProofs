@@ -15,7 +15,7 @@ H10 itself is Σ1-complete wherever it is undecidable in this series (package My
 | 1.4 | Same over Q (assuming Bhargava–Burungale, arXiv 2611.16130), O_K, Z[S⁻¹]; Π2-completeness would also need a finite-fold Diophantine definition of Z | PROVED / CONDITIONAL |
 | 2.1 | Inclusion/equality of Diophantine (projected) sets Π2-complete; of zero sets Π1-complete | PROVED |
 | 3.1–3.2 | Mapping-degree sets: D(M,N) = {0} Π1, finite Σ2, infinite Π2, equality Π2, cofinal Σ3, decidable Σ3, Turing complete Σ4, each complete | CONDITIONAL on uniformity (U) of the one-signed realisation theorem; upper bounds unconditional (Löh–Uschold) |
-| 4.1 | Computable fields: uniform H10 Π2-complete as a set (Σ1 as a promise problem); "H10 decidable" Σ3-complete; "H10 Turing complete" Σ4-complete; existential equivalence Π2-complete (= isomorphism on the realising family); "H10 1-complete" in Σ3, exact level not established | PROVED |
+| 4.1 | Computable fields: uniform H10 Π2-complete as a set (Σ1 as a promise problem); "H10 decidable" Σ3-complete; "H10 Turing complete" Σ4-complete; existential equivalence Π2-complete (= isomorphism on the realising family); "H10 1-complete" in Σ3; Update: Σ3-complete by HilbertTenthIndexSetsAndDegreeSpectra, Thm 5.2 | PROVED (exact level of (e) by the companion package) |
 
 ## Known vs new
 
@@ -42,7 +42,7 @@ Internally audited by adversarial re-derivation on 2026-12-07; not human-reviewe
 | 1.4 | GAP-REPAIRED | the gadget left the witness unknowns of the definition of $\mathbb Z$ free, so all counts were $\aleph_0$; corrected gadget given. $\mathcal O_K$ input is Koymans–Pagano Thm 1.2 (Diophantine subset); ABHS Cor. 1.2 states only a Diophantine model |
 | 2.1(a), (b) | VERIFIED | |
 | 3.1, 3.2 | VERIFIED as implications from (U) | (U) itself not checked; Löh–Uschold upper bound VERIFIED-MODULO-UNREAD |
-| 4.1(a)–(e) | VERIFIED-MODULO [the family $K_{f(a)}$ of HilbertTenthDegreesOfComputableFields, Thm 2.2] | quantifier counts re-derived; the family is audited separately |
+| 4.1(a)–(e) | VERIFIED-MODULO [the family $K_{f(a)}$ of HilbertTenthDegreesOfComputableFields, Thm 2.2] | quantifier counts re-derived; the family is audited separately and found verified. Σ3-hardness for (e) comes from HilbertTenthIndexSetsAndDegreeSpectra Thm 5.2 (a finite-injury construction), which was not re-derived here: VERIFIED-MODULO-UNREAD |
 | Remark (isomorphism $\Sigma^1_1$-complete) | VERIFIED-MODULO-UNREAD | KNOWN (Calvert) |
 
 Classical versus new: 1.1, 2.1 and the value-set part of 1.2(c) are routine consequences of DPRM and classical index sets (FOLKLORE-LIKELY); 1.2(a) is the standard observation behind Matiyasevich's finite-fold problem (KNOWN in substance).
