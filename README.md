@@ -6045,3 +6045,9 @@ Over the ring of entire functions, any witness whose Zariski closure over C(z) c
 ### ProductPellNonLucasBranches
 For pq = alpha r + beta t on r^2 - d t^2 = 1 with residue conditions, in the non-Lucas case (the ideal (beta + alpha sqrt d) not Galois-stable), the only obstruction is a computable 2-adic Kummer condition on the pair (epsilon, omega = g'/g) and the 2-adic class of the index: it is proved necessary unconditionally and sufficient under an Artin-type hypothesis expected from GRH, giving a decision procedure that always certifies unsolvability. Written proof, not independently audited. [Package](ProductPellNonLucasBranches/)
 <!-- product-pell-non-lucas-20261207:end -->
+
+
+<!-- ternary-fibres-h3-20261207:start -->
+### ThreeProductTernaryFibresDecidable
+Decides the main stratum of three-product systems with one linear relation among the six arguments, where fibres are affine quadrics in three variables with a genuine Brauer–Manin obstruction. Fibres are chosen over Dirichlet primes so that an auxiliary prime divides the fibre discriminant to an odd power; there the Brauer class takes both local values, so Colliot-Thélène–Xu strong approximation applies. The constant-splitting-field case remains open. Written proof, not independently audited. [Package](ThreeProductTernaryFibresDecidable/)
+<!-- ternary-fibres-h3-20261207:end -->
