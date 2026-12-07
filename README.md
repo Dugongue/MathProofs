@@ -5927,3 +5927,9 @@ Synthesis: is there an intrinsic attribute of a field that decides Hilbert's ten
 ### HomotopyCountsAndFibrewisePrimeSpectra
 Extends FiniteHSpaceExtensionPrimeSpectra: in the finite H-space case the number of homotopy classes of extensions is |[X/A, W]_*|, independent of f, divisible only by primes in P_Y; fibrewise H-space stages have strictly cyclic idempotent fibrewise polymorphisms of every arity coprime to m_F, with prime spectrum ⊆ P_F (equality under a sphere-detection hypothesis). Rank-logic definability of the counts and of fibrewise lifting is conditional on Hexagon 2612.00692 / 2612.00676. Written proof, not independently audited. [Package](HomotopyCountsAndFibrewisePrimeSpectra/)
 <!-- homotopy-counts-fibrewise-20261207:end -->
+
+
+<!-- conjugation-rack-recognition-20261207:start -->
+### ConjugationRackRecognition
+Recognising braid-equation solutions from skew braces (Hexagon 2612.00662) in the case of trivial left actions, i.e. deciding whether a rack is the conjugation rack of a group on the same set: exact criterion via Hom(H_2(Q;Z), Z), decidable in quasi-polynomial time n^{O(log² n)} (so not NP-complete unless NP ⊆ QP) and polynomial when gcd(k, |H_2(Q)|) = 1. Written proof, not independently audited. [Package](ConjugationRackRecognition/)
+<!-- conjugation-rack-recognition-20261207:end -->
