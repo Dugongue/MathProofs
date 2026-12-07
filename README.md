@@ -6220,3 +6220,9 @@ Exact arithmetical and Ershov levels for variants of Hilbert's tenth problem. Co
 ### DiophantineInterpretabilityBetweenRings
 Sorts undecidable rings by positive-existential interpretability (Diophantine models). Listable rings that model Z collapse to one class. Algebraic parameters can be eliminated, so algebraic fields whose H10 does not compute 0' cannot model Z even with parameters. Q((t)) has a parameter-free linked Diophantine model of Z (assuming Bhargava–Burungale) although Z is not a Diophantine subset. An orbit-counting argument shows that R, R(t) and Q((t)) cannot be interpreted in C[z], C(t) or C(t1,t2). Written proof, not independently audited. [Package](DiophantineInterpretabilityBetweenRings/)
 <!-- diophantine-interpretability-20261207:end -->
+
+
+<!-- encoding-spectra-20261207:start -->
+### EncodingSpectraOfUndecidableProblems
+Generic-case and coarse tiers are not invariants of our undecidable problems: every creative problem (H10 over Z, rings of integers, Q assuming Bhargava–Burungale, product fragments H_n for n ≥ 99 conditional on Sun, degree-set membership) has, for every c.e. set X, a computable bijective encoding agreeing with X off a density-0 set. Explicitly, for every c.e. S ⊆ Z_{>0} the polynomial g = q − (q²+1)P² has positive value set S, so constant-term lines of H10(Z) realise every profile, including creative sets that are absolutely generically undecidable yet coarsely computable. Hard cores in the immunity sense never exist for c.e. problems. Written proof, not independently audited. [Package](EncodingSpectraOfUndecidableProblems/)
+<!-- encoding-spectra-20261207:end -->
