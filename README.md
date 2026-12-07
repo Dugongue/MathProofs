@@ -5783,3 +5783,9 @@ Product × Pell stratum of three-product systems: the earlier Hasse failure is a
 ### EntireSolutionsOfTranscendenceDegreeOne
 Hilbert's tenth problem over entire functions O(C), one variable: entire solutions of transcendence degree 1 exist only over rational fibres with ≤ 2 punctures (A¹ or a torus) — hyperbolic fibres force algebraic sections (big Picard for families, Imayoshi/Noguchi); A¹ and split-torus cases decided by jet criteria; all entire solutions of the Pell equation a² − (z² − 1)b² = 1 classified (a = ±cosh Φ, Φ = nτ + sinh τ·k(cosh τ)), so Denef's evaluation step fails in O(C). For curve-fibre systems without torus components, O(C)-solvability = Q̄[z]-solvability. Decidability of H10 over O(C) remains open. Written proof, not independently audited. [Package](EntireSolutionsOfTranscendenceDegreeOne/)
 <!-- entire-solutions-trdeg-one-20261207:end -->
+
+
+<!-- kulikov-models-mod-res-20261207:start -->
+### KulikovModelsModuloSemistableReduction
+K3 surfaces in mixed characteristic: Theorem D of the Resolution Lean project (as printed) supplies the semistable-reduction hypothesis of Hexagon 2612.00677, so every K3 surface over an excellent henselian DVR with perfect residue field acquires a Kulikov model after a finite extension, and the Chiarellotto–Lazda–Liedtke Néron–Ogg–Shafarevich criterion holds for every K3 surface, all p including 2 and 3. Conditional on the Resolution statements and published Takamatsu–Yoshikawa / Chiarellotto–Lazda–Liedtke. Written proof, not independently audited. [Package](KulikovModelsModuloSemistableReduction/)
+<!-- kulikov-models-mod-res-20261207:end -->
