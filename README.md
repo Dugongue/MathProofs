@@ -5717,3 +5717,9 @@ Three-product systems and genus-one curves: split-pencil rank-2 instances reduce
 ### AnalyticNashSingularCurvesAndRigidGerms
 Real H10 on singular curves, analytic side: decidable for local real-analytic and local Nash functions on every real algebraic curve, with the same solvable systems (rigorous proof of the earlier sketched Theorem 6, so all six analytic/Nash rings on singular curves are now unconditionally decidable); C^k germs at 0 ∈ Rⁿ decidable for systems with finite generic fibres. General C⁰/C^k germs in R² and C^k (k ≥ 2) at cusps remain open. Written proof, not independently audited. [Package](AnalyticNashSingularCurvesAndRigidGerms/)
 <!-- analytic-nash-singular-curves-20261207:end -->
+
+
+<!-- continuous-sections-over-curves-20261207:start -->
+### ContinuousSectionsOverCurves
+Continuous sections of complex algebraic families over curves: decidable over smooth affine curves and open semialgebraic U ⊆ C (rigorous); coupling criterion over any curve (∏[x_i,y_i]∏λ_b = 1 with λ_b in local sets); homological obstruction over compact curves, necessary always and sufficient when fibre π₁ is abelian, so P¹/compact bases decidable for such families; explicit family with sections on every chart but none over P¹. Non-abelian fibre groups over compact bases remain open. Written proof, not independently audited. [Package](ContinuousSectionsOverCurves/)
+<!-- continuous-sections-over-curves-20261207:end -->
