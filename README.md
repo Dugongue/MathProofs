@@ -6390,3 +6390,9 @@ Hilbert's tenth problem over the big Witt vectors W(Z) is exactly H10(Z) in the 
 ### IntegersInTheWeylSkewField
 In the Weyl skew field D₁(C) = C(x)(∂) the integers are positive-existentially definable from the single named element x (equivalently ∂, or x∂): they are the eigenvalues of x d/dx on the definable subfield C(x). Hence Hilbert's tenth problem over D₁ has a negative answer and its existential theory is Σ₁-complete, the one-derivation complex case left open in Eggink's work on K(∂). The same holds for K(∂) whenever the only powers of x in K are integral, e.g. meromorphic or formal Laurent coefficients. Written proof, not independently audited. [Package](IntegersInTheWeylSkewField/)
 <!-- weyl-integers-20261207:end -->
+
+
+<!-- sprayfibred-20261207:start -->
+### EntireSolutionsInSprayFibredFamilies
+Hilbert's tenth problem over entire functions of one variable: for polynomial systems whose solution families carry fibre-dominating holomorphic sprays away from finitely many points (affine-space, torus, homogeneous, flexible and twisted Danielewski fibres, possibly non-isotrivial), an entire solution exists iff local holomorphic germs exist at the finitely many bad points (local-global principle via Forstnerič's Oka principle for ramified maps), and this is decidable by a multiplicity-one test on a resolution. Example u²v³ = z: continuous solution, no entire one. Any undecidability proof must use infinitely many non-spray-fibred components; the "Oka or hyperbolic" split fails in fibre dimension ≥ 2 and the leftover regimes are described. Written proof, not independently audited. [Package](EntireSolutionsInSprayFibredFamilies/)
+<!-- sprayfibred-20261207:end -->
