@@ -18,15 +18,19 @@ Full text: [Proof.md](Proof.md).
 | Hence, over C: F₁ can be non-reduced exactly when d ≥ N ≥ 4 | combination of the three rows above |
 | Effective universality: N = (r+1)(r+2)−1 without padding coordinates, explicit degree; N = κ(W)+3 after projection, e.g. 2 dim W + 3 for smooth W (Theorem C) | proved here |
 | Necessary conditions N ≥ 3+⌈e/2⌉, d ≥ r+3, d ≥ 2N−3+r−e (Theorem D) | proved here |
+| Smooth curve of lines W of genus γ on a smooth degree-d threefold in P⁴ sweeping X∩G, deg G = g: 2(d−3)(γ−1) = dg(d²−4d+5), g > 3 + 2/(d−3), (d−3) divides 3g (Theorem E) | proved here; no prior statement located; agrees with the quartic (801) and the Dwork pencil (626) |
+| F₁ of a smooth quintic threefold is never a smooth curve; a smooth F₁ keeps n₀ ≡ 25 (mod 50) isolated lines (Theorem E.6) | proved here |
+| Minimal N for a smooth curve W: 3 iff W ≅ P¹ ⊔ P¹; 4 for Fano curves of quartic threefolds (genus 801) and possibly for curves from degree ≥ 6 with all component genera in an explicit sparse set (≥ 69); 5 otherwise, in particular for every connected curve of genus ≤ 68 (Corollary E) | proved here, using Debarre–Manivel connectedness |
 
 Consequences: on quartics every singularity of F₁ is a hypersurface singularity; no fixed N and no fixed d carries all singularity types; the minimal N is exactly 3 for reduced finite schemes and exactly 4 for curvilinear non-reduced finite schemes.
 
 ## Open
 
-- Exact minimal N for a given W, between max(dim W, ⌈e/2⌉)+3 and κ(W)+3. Unknown already for a general smooth curve (4 or 5).
+- Exact minimal N for a given W, between max(dim W, ⌈e/2⌉)+3 and κ(W)+3, for smooth W of dimension ≥ 2 and for fat points.
+- Does any smooth threefold of degree ≥ 6 in P⁴ have F₁ equal to a smooth curve? This is the only gap left in the curve case.
 - Removing the additive term max(2, ⌈δ/2⌉) from the degree bound.
 - Positive characteristic; an independent proof of reducedness for 5 ≤ d ≤ N−1.
 
 ## Credits
 
-C. Yu (arXiv:2610.38812) for the dimension and reducedness theorems used in Theorem B.5 and D.3; Harris–Tschinkel (arXiv:math/9809015) for the quartic threefold; B. Segre for the bound on families of lines; Kleiman–Altman for the smoothness criterion; hexagon:2612.00619 for the existence theorem.
+C. Yu (arXiv:2610.38812) for the dimension and reducedness theorems used in Theorem B.5 and D.3; Harris–Tschinkel (arXiv:math/9809015) for the quartic threefold; B. Segre for the bound on families of lines; Kleiman–Altman for the smoothness criterion; Debarre–Manivel (arXiv:alg-geom/9611033) for connectedness; Candelas–de la Ossa–van Geemen–van Straten (arXiv:1206.4961) and Mustaţă (arXiv:math/0311252) for the Dwork pencil; Kleiman for the multiple-point formulas; hexagon:2612.00619 for the existence theorem.

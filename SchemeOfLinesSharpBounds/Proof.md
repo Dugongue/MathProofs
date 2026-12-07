@@ -11,7 +11,8 @@ Context: hexagon:2612.00619 proves that every projective scheme over an infinite
 - **Theorem B**: over C, F₁ of a smooth hypersurface can be non-reduced **exactly when d ≥ N ≥ 4**. Existence for all d ≥ N ≥ 4 is proved here. Impossibility is proved here for N ≤ 3, d ≤ 3 and d = 4; for 5 ≤ d ≤ N−1 it is **prior art: C. Yu, arXiv:2610.38812, Cor. 6.4** (preprint).
 - **Theorem C**: effective form of the existence theorem. No padding coordinates are needed; N = (r+1)(r+2)−1 with an explicit degree, and N can be lowered to κ(W)+3 (= 2 dim W + 3 for smooth W).
 - **Theorem D**: necessary conditions N ≥ 3 + ⌈e/2⌉, d ≥ r+3, d ≥ 2N−3+r−e, with the cases where upper and lower bounds meet.
-- **Not closed**: the exact minimal N for a given W between the bounds of C and D (open already for a general smooth curve: 4 or 5), and an additive term in the degree bound.
+- **Theorem E** (§5a): for smooth curves the minimal N is **5**, except P¹ ⊔ P¹ (N = 3), the Fano curves of quartic threefolds (N = 4, genus 801), and possibly curves coming from threefolds of degree ≥ 6, whose components must have genus 1 + dg(d²−4d+5)/(2(d−3)) ≥ 69 (existence open). Quintic threefolds are excluded by a parity argument on 2875.
+- **Not closed**: the exact minimal N for a given W between the bounds of C and D in dimension ≥ 2 and for fat points; for curves only the degree ≥ 6 existence question; and an additive term in the degree bound.
 
 ## 1. Notation
 
@@ -114,22 +115,57 @@ Normal bundles in this construction are O^{e} ⊕ (negative): one normal directi
 | ≥ 2 reduced points | 3 | 3 | **N = 3** |
 | finite curvilinear, non-reduced | 4 | 4 | **N = 4** |
 | finite, embedding dimension e ≥ 2 | 3+⌈e/2⌉ | e+3 | lower bound attained by F₁ of the first-order neighbourhood of a line in P^m (e = 2m−2, N = m+2); upper bound attained for e = 1; in general open |
-| smooth of dimension n | n+3 | 2n+3 | n+3 attained by Gr(2,m+1) (lines in a P^m ⊂ X, N = 2m+1); in general open, already for curves (4 or 5) |
+| smooth of dimension n | n+3 | 2n+3 | n+3 attained by Gr(2,m+1) (lines in a P^m ⊂ X, N = 2m+1); for curves **N = 5** outside a sparse set of genera (Theorem E); open for n ≥ 2 |
 
 Degree, for fixed N and zero-dimensional local complete intersection W: 2N−3 ≤ d_min ≤ 2N−2+ℓ.
+
+## 5a. Theorem E (smooth curves: the exact minimal N)
+
+Over C. For a smooth projective curve W (possibly disconnected) put N_min(W) := least N such that W ≅ F₁(X) for a smooth hypersurface X ⊂ P^N. Theorem C.2 gives N_min(W) ≤ 5 for every W. N ≤ 2 gives nothing; N = 3 gives only P¹ ⊔ P¹ (smooth quadric; d = 1 gives P²^∨, d ≥ 3 gives finite schemes). So everything is decided in P⁴, where d ≥ 4 is forced (d ≤ 3 gives dim F₁ ≥ 2).
+
+**Theorem E.** Let X ⊂ P⁴ be a smooth threefold of degree d ≥ 4 and W a connected component of F₁(X) that is a smooth curve (F₁ reduced along W), of genus γ. Let π: P = P(U|_W) → W be the universal line, ν: P → X, h = ν^*H, f a fibre, D = h² = deg(U^∨|_W).
+1. Every L ∈ W has N_{L/X} = O ⊕ O(3−d). ν is an immersion and is the normalisation of its image S, and S = X ∩ G for a hypersurface G of some degree g, so D = dg.
+2. **Genus formula.** 2(d−3)(γ−1) = dg(d²−4d+5).
+3. The conductor of ν is an effective non-zero divisor C ≡ (d+g−3)h − (dg+2γ−2)f. Hence each line of W meets d+g−3 other lines of W (with multiplicity), and h·C > 0 gives **g > 3 + 2/(d−3)**. Integrality of γ gives **(d−3) | 3g**.
+4. If the triple-point locus of ν is finite, the number t of triple points of S satisfies 6(d−3)t = dg[(d−3)g² − 3(3d−7)g − 2(d−3)(d²−5)], so the bracket is ≥ 0.
+5. d = 4: F₁(X) is connected for every X (Debarre–Manivel), so W = F₁(X), g = 80, γ = 801, and each line meets 81 others.
+6. d = 5: g is even and W contributes 25g = 2γ−2 to the virtual number 2875. Hence **F₁ of a smooth quintic threefold is never a smooth curve**, and if F₁(X) is smooth with n₀ isolated lines then n₀ ≡ 25 (mod 50).
+
+*Proof.* (1) T_{[L]}F₁ = H⁰(N_{L/X}) is 1-dimensional. With N_{L/X} = O(a) ⊕ O(b), a+b = 3−d ≤ −1, a,b ≤ 1, the only type with h⁰ = 1 is (0, 3−d) [type (1,2−d) has h⁰ = 2]. The tangent vector of W at L is the section of the O summand, which vanishes nowhere; dν at (L,x) is injective iff that section is non-zero at x. So ν is an immersion and S = ν(P) is a surface. If ν were not birational onto S, a general line of W would meet infinitely many others, so the lines of W would pairwise meet: concurrent (then ν contracts a curve, not an immersion) or coplanar (S a plane). X contains no plane: Pic X = Z·H (Lefschetz), so every surface in X has degree divisible by d. The same fact gives S ∈ |O_X(g)|, and ν is finite birational from a smooth surface, so it is the normalisation. h² = deg S = dg.
+(2) The relative Euler sequence gives c₁(T_P) = 2h − (D+2γ−2)f, and c₂(T_P) = 4−4γ. c(ν^*T_X) = (1+h)⁵/(1+dh) = 1 + (5−d)h + (d²−5d+10)h². From 0 → T_P → ν^*T_X → N_ν → 0 with N_ν a line bundle: c₁(N_ν) = (3−d)h + (D+2γ−2)f and c₂(ν^*T_X) = c₂(T_P) + c₁(T_P)c₁(N_ν), i.e.
+(d²−5d+10)D = 4−4γ + 2(3−d)D + (d−1)(D+2γ−2),
+which simplifies to (d²−4d+5)D = 2(d−3)(γ−1).
+(3) S is a Cartier divisor in X, so Gorenstein with ω_S = O_S(d+g−5), and ω_P = ν^*ω_S(−C) with C the conductor, effective. C ≡ (d+g−5)h − K_P = (d+g−3)h − (D+2γ−2)f; this is non-zero since C·f = d+g−3 > 0. h is ample (ν finite), so 0 < h·C = (d+g−4)D − (2γ−2) = D[g(d−3) − (3d−7)]/(d−3) by (2). Integrality: d²−4d+5 = (d−1)(d−3)+2, so γ−1 = dg(d−1)/2 + dg/(d−3), and dg ≡ 3g mod d−3.
+(4) Kleiman's iteration formulas for an immersion of codimension 1: m₂ = ν^*ν_*[P] − c₁(N_ν) = C, m₃ = ν^*ν_*m₂ − 2c₁(N_ν)m₂, with deg m₃ = 6t (three preimages, factor 2 from the iteration; check on three general planes in P³: m₃ = 2 on each). deg ν^*ν_*C = g(h·C). Substituting E := D+2γ−2 = D(d−1)(d−2)/(d−3): deg m₃ = (d+g−3)(g+2d−6)D − (3g+4d−12)E, which is the stated expression.
+(5) Debarre–Manivel: F₁ of any hypersurface of degree d in P^N is connected when min(2N−3−d, N−3) > 0. Then W = F₁(X) is the zero scheme of a regular section of Sym⁴U^∨ on Gr(2,5): Plücker degree c₅(Sym⁴U^∨)·σ₁ = 320 = 4g, and adjunction ω_W = O_W(5) gives 2γ−2 = 1600, agreeing with (2).
+(6) (2) reads γ−1 = 25g/2. F₁(X) is the zero scheme of a section of Sym⁵U^∨ (rank 6) on Gr(2,5) (dim 6). If it is smooth, each connected component Z contributes ∫_Z c(Sym⁵U^∨)/c(N_{Z/G}) to c₆ = 2875: 1 for a reduced point, and for a curve c₁(Sym⁵U^∨|_W) − c₁(T_G|_W) + c₁(T_W) = 15D − 5D − (2γ−2) = 50g − 25g = 25g, a multiple of 50. So n₀ + 50·(integer) = 2875. ∎
+
+Checks against known examples. General quartic threefold: γ = 801, degree 320, 81 incident lines, t = 276160. Dwork pencil of quintics (Candelas–de la Ossa–van Geemen–van Straten): two curves of genus 626 and 375 isolated lines; the formula gives g = 50 for each curve (ruled surfaces of degree 250), contribution 1250 each, 375 + 2·1250 = 2875, n₀ = 375 ≡ 25 mod 50, 52 incident lines, t = 77500.
+
+**Corollary E (exact minimal N for smooth curves).** Let Γ_d := {1 + dg(d²−4d+5)/(2(d−3)) : g ≥ 4, (d−3) | 3g} for d ≥ 6. For a smooth projective curve W:
+- N_min(W) = 3 iff W ≅ P¹ ⊔ P¹.
+- N_min(W) = 4 iff W is the Fano curve of a smooth quartic threefold with smooth F₁ (then W is connected of genus 801; a family of dimension ≤ 45 inside the 2400-dimensional M₈₀₁), or W = F₁(X) for a smooth threefold of degree d ≥ 6 (then every component of W has genus in Γ_d).
+- N_min(W) = 5 otherwise.
+
+In particular **N_min(W) = 5 for P¹, for every elliptic curve, for every connected curve of genus ≤ 68, and for every curve with a component whose genus lies outside {801} ∪ ⋃_{d≥6} Γ_d**; the bound 2n+3 of Theorem C.2 is sharp for n = 1. No quintic threefold contributes. min Γ_6 = 69 (g = 4), Γ_6 = {1+17g}, min Γ_7 = 92, min Γ_8 = 149; if the triple-point locus is finite, (4) forces g ≥ 16 for d = 6, so genus ≥ 273.
+
+**What stays open.** Whether any smooth threefold of degree d ≥ 6 in P⁴ has F₁ equal to a smooth curve (equivalently whether the d ≥ 6 clause of Corollary E is empty). Such an X would carry a non-conical ruled surface S = X∩G with S non-normal, the lines being isolated in the first-order sense despite expected dimension 5−d < 0. No example and no exclusion is known to us.
 
 ## 6. Remarks and no-gos
 
 1. **Cones never give reduced F₁.** For a cone over W ⊂ P^m with vertex p inside X, each ruling is pencil-type; F₁ carries a non-reduced structure on W with tangent spaces of twice the dimension. Cones produce non-reducedness (Theorem B.2); they cannot save ambient dimension for reduced W.
-2. **The smoothness inequality is sufficient, not necessary, for S ⊂ smooth X.** S = X∩G violates it for N ≥ 4. So "N_min(W) = min_S κ(S)+1" is only an upper bound. Realising a smooth curve in P⁴ needs a non-normal complete-intersection ruled surface X∩G (as for the Fano curve of a quartic threefold); existence for arbitrary curves is open.
+2. **The smoothness inequality is sufficient, not necessary, for S ⊂ smooth X.** S = X∩G violates it for N ≥ 4. So "N_min(W) = min_S κ(S)+1" is only an upper bound. Realising a smooth curve in P⁴ needs a non-normal complete-intersection ruled surface X∩G (as for the Fano curve of a quartic threefold); Theorem E shows this pins the genus, so almost no curve qualifies. There is no "general hypersurface through a scroll" construction in P⁴: the scroll must itself be X∩G.
 3. **Thom–Sebastiani sums f(x)+g(y) do not give non-reducedness for d < N.** Join and cone families have dimension N−3 < 2N−3−d there and lie in the closure of covering components.
 4. **A plane Λ ⊂ X ⊂ P⁶ (d = 5) with ∞² planes meeting it in lines** does not exist for F = Σx_iA_i(y)+B(x): it would need a 3-dimensional web of plane quartics containing a surface of fourth powers.
 5. **Hyperplane sections with isolated singularities are useless for d < N**: all lines of a non-covering family would pass through finitely many points, giving dimension ≤ N−3.
 6. Local equations at a pencil-type line in P⁴ (normal form F = x_a s^{d−1} + x_b t^{d−1} + Σ_{m≥2} x₁^m F_m(s,t) + R): the ideal is generated by the τ^a-coefficients, 2 ≤ a ≤ d−2, of Ψ(τ) = Σ_m F_m(τ,1)(ατ+β)^m, up to terms of order ≥ 4 from R. Writing F_m = Σ_j f_{m,j} s^j t^{d−m−j}, the coefficient f_{m,j} contributes C(m,k) α^k β^{m−k} to equation a = j+k. Interior windows give all of m^m; boundary windows give α^i(α,β)^{m−i}, β^i(α,β)^{m−i}, i ≤ 2.
+7. **Curves of lines in P⁴, low g.** A swept surface S = X∩G with deg G ≤ 3 never carries a smooth reduced curve component of F₁ (Theorem E.3: g > 3 + 2/(d−3)). This excludes hyperplane sections (g = 1), quadric sections including rank-3 cones (g = 2), and cubic sections. The governing quantity is the conductor: h·C = dg[g(d−3) − (3d−7)]/(d−3) must be positive.
+8. **Quintic threefolds with F₁ a smooth curve** do not exist, by parity (Theorem E.6). Any quintic with smooth F₁ keeps an odd multiple of 25 isolated lines.
+9. **Cyclic covers x₄^d = f(y) with total-contact lines** were tried as a source of degree ≥ 6 examples and gave none (the candidate families were conical or forced G to be a cone). Sketch only, not a theorem.
 
 ## 7. Not closed
 
-1. **Exact N_min(W).** Between max(dim W, ⌈e/2⌉)+3 and κ(W)+3. Unknown already for a general smooth curve (4 vs 5) and for fat points of embedding dimension 2 (4 vs 5).
+1. **Exact N_min(W).** Between max(dim W, ⌈e/2⌉)+3 and κ(W)+3. Smooth curves: settled by Theorem E up to one question, whether a smooth threefold of degree ≥ 6 in P⁴ can have F₁ a smooth curve (components of genus in Γ_d, ≥ 69). Still unknown for fat points of embedding dimension 2 (4 vs 5) and for smooth W of dimension ≥ 2.
 2. **Removing ℓ from the degree bound.** Needs the true codimension of {h : φ(h) = 0}, i.e. control of multisecant lines of S; conjecturally d ≥ 2N−3+max(1,ρ(W)) suffices for the product construction.
 3. **Theorem B, 5 ≤ d ≤ N−1** rests on a preprint and is over C; the independent proof here covers only d ≤ 4. Positive characteristic is untouched.
 4. Embedded components: none for d ≤ N, since F₁ is then a local complete intersection of pure expected dimension (d = 4 proved here; all d ≤ N by Yu, Cor. 6.4(i)). For d ≥ N+1 Theorem B only speaks of generic non-reducedness along a component.
@@ -141,4 +177,6 @@ Degree, for fixed N and zero-dimensional local complete intersection W: 2N−3 �
 - **Non-reducedness for general d ≥ N**: no source found stating it; Yu §5.2 uses the Fermat cones for sharpness of the dimension bound. Theorem B.2 is probably folklore.
 - **Segre** (≤ 2k−2; 2k−3 ⇒ quadric or scroll over a curve, k ≥ 2): as recalled in Mezzetti–Portelli, arXiv:math/0003213.
 - **Kleiman–Altman (1979)**: criterion max_e(e + dim Z_e) < N for a smooth hypersurface of large degree through Z, consulted only through secondary sources (arXiv:1510.04733, arXiv:1611.09092). The proof of Theorem C does the count directly.
+- **Inputs to Theorem E.** Debarre–Manivel, arXiv:alg-geom/9611033, Thm 2.1(c): F_r(X) is connected for every X when min{δ, n−2r−s} > 0. Harris–Tschinkel, Lemma 8.1: c₅(Sym⁴U^∨) = 320σ₃,₂. Quartic threefolds: genus 801, smooth irreducible for general X, swept surface of degree 320, 81 incident lines, as recalled in Manin, Compositio Math. 85 (1993), §2.4(ii), citing Collino, Bloch–Murre, Tennison, Markushevich (originals not consulted; the number 81 not confirmed at source). Dwork pencil: Candelas–de la Ossa–van Geemen–van Straten, arXiv:1206.4961 (375 lines, two curves of genus 626, 375 + 2·1250 = 2875) and Mustaţă, arXiv:math/0311252 (Hilbert scheme fibre smooth, Plücker degree 250 per curve, swept surface of degree 500 for the two families together). The predicted 52 incident lines is stated in neither. Beheshti, "Lines on projective hypersurfaces", Thm 2.1: for d ≥ n−1 a family of lines sweeping a divisor is not uniruled (so γ ≥ 1; weaker than Theorem E).
+- **Genus formula of Theorem E.2**: no published statement located. **Degree ≥ 6**: no non-conical one-parameter family of lines on a smooth threefold in P⁴ located, and no theorem excluding one; the only non-conical examples located in degree 5 are the Dwork pencil.
 - **Universality for schemes of lines**: no result located other than hexagon:2612.00619. Theorems A, C, D have no located prior statement; A.1–A.2 are immediate from the normal sequence and likely folklore.

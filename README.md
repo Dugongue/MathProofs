@@ -5466,7 +5466,7 @@ Four prose proofs give consequences of Czupor’s published Lean results. [Dense
 
 
 <!-- scheme-of-lines-sharp-bounds:start -->
-- [Degree and dimension bounds for schemes of lines on smooth hypersurfaces](SchemeOfLinesSharpBounds/README.md). Over C the scheme of lines of a smooth degree-d hypersurface in P^N can be non-reduced exactly when d ≥ N ≥ 4 (existence and the cases d ≤ 4 proved here; 5 ≤ d ≤ N−1 is prior art, Yu arXiv:2610.38812). Sharp local bounds: embedding dimension ≤ 2N−6 and at most d−3 local equations. Effective universality in P^{κ(W)+3} with necessary conditions. Exact minimal N for a given scheme remains open. Informal written proofs, not independently audited.
+- [Degree and dimension bounds for schemes of lines on smooth hypersurfaces](SchemeOfLinesSharpBounds/README.md). Over C the scheme of lines of a smooth degree-d hypersurface in P^N can be non-reduced exactly when d ≥ N ≥ 4 (existence and the cases d ≤ 4 proved here; 5 ≤ d ≤ N−1 is prior art, Yu arXiv:2610.38812). Sharp local bounds: embedding dimension ≤ 2N−6 and at most d−3 local equations. Effective universality in P^{κ(W)+3} with necessary conditions. For smooth curves the minimal N is 5 outside an explicit sparse set of genera (genus formula 2(d−3)(γ−1) = dg(d²−4d+5) for curves of lines on threefolds; quintic threefolds excluded by parity); existence in degree ≥ 6 remains open. Informal written proofs, not independently audited.
 <!-- scheme-of-lines-sharp-bounds:end -->
 
 
