@@ -6564,3 +6564,9 @@ Exact complexity of Hilbert's tenth problem for sequence rings A^N with the shif
 ### RankOneSurfacesOverPolynomialRings
 H10 over C[z] in fibre dimension 2: components T x G_m (one Pell-type integer, one free constant) are decidable, as are all two-dimensional tori of rank at most 1 and all products of two affine curves except products of two rank-one tori (which contain two-variable integer equations). The key input is a Baker-method lemma deciding one-integer exponential-polynomial equations in two bases (Bi-Skolem for rank-2 root groups); T x G_m contains all such instances, and T x G_m^2 (fibre dimension 3) already contains the open order-5 Skolem configuration. Written proof, not independently audited. [Package](RankOneSurfacesOverPolynomialRings/)
 <!-- rank-one-surfaces-20261207:end -->
+
+
+<!-- elliptic-cones-20261207:start -->
+### EllipticConesOverPolynomialRings
+Over C[z], the weighted cone over an elliptic curve E/C(z) is a fibre-dimension-2 component whose polynomial points carry the whole Mordell-Weil group (rank 68 for Shioda curve), so the principle that each fibre dimension carries one integer holds only for tori and counting integers cannot bound the undecidability threshold. Each point of the line sees only a one-dimensional reduction of the group; reduction-only models are decidable, and the exact missing ingredient for going below 9 is stated. No threshold below 9 is obtained. Written proof, not independently audited. [Package](EllipticConesOverPolynomialRings/)
+<!-- elliptic-cones-20261207:end -->
