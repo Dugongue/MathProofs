@@ -5843,3 +5843,9 @@ Continuous sections of complex algebraic families of curves over P¹ with at mos
 ### CircleBundleTargetsOverSurfaceTimesTorus
 Circle bundles N_k over Σ × T^{2k} with Euler class [Σ] + ω: for even k the self-map degree set is exactly {0, 1} (aspherical, inflexible, chiral targets in dimensions 7, 11, …); circle-bundle sources give finite one-signed degree sets into N_k, nilmanifold sources into Dyer-type nilmanifolds at most {0, c}, so these source classes cannot assemble Z_{≤1}, which remains open. Extends Neofytidis–Sun–Tian–Wang–Wang (arXiv 2505.16285). Written proof, not independently audited. [Package](CircleBundleTargetsOverSurfaceTimesTorus/)
 <!-- circle-bundle-targets-20261207:end -->
+
+
+<!-- algebraic-fields-h10-spectrum:start -->
+### AlgebraicFieldsHilbertTenthSpectrum
+Hilbert's tenth problem over algebraic extensions K of Q, located relative to Root(K) (one-variable integer polynomials with a root in K). Envelope: Root(K) ≤ H10(K) ≤ Root(K)′, with equal enumeration degrees; the bound fails for non-algebraic fields (function fields of products of conics). One truth-table functional computes H10 from Root on every PAC field, and among algebraic fields it is correct exactly on the PAC ones. Every Turing degree is the degree of H10 of an algebraic PAC field. H10 ≡ Root holds on a comeager and Haar-conull set of fields; the exceptional set is meagre and null, and contains Q assuming Bhargava–Burungale (arXiv 2611.16130). Intermediate degrees and the top of the interval above non-computable degrees are open. Written proof, not independently audited. [Package](AlgebraicFieldsHilbertTenthSpectrum/)
+<!-- algebraic-fields-h10-spectrum:end -->
