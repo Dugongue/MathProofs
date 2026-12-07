@@ -6450,3 +6450,9 @@ Over entire functions on C^2 with z_j and e^{2 pi i z_j}, H10 is Sigma^1_1-compl
 ### UniversalProductCountReconciled
 The two product-count thresholds in circulation (107 and 99) are the same count before and after three proved sign savings, not rival counts. Sun's universal quadratic system is re-counted at 50 products line by line, the sign chase and savings are re-checked, and the result is: linear systems over Z with n product constraints are undecidable for n at least 99, conditional on Sun's preprint, while two products are decidable, so the threshold lies in [3, 99]. Written proof, not independently audited. [Package](UniversalProductCountReconciled/)
 <!-- count99-20261207:end -->
+
+
+<!-- depth-omega-20261207:start -->
+### SolvabilityProbabilitiesAndStrongReducibilities
+Settles whether the solvability probability of a c.e. problem under a computable-measure prefix code is wtt-reducible to the problem. For every wtt-complete problem (all Sigma_1-complete Diophantine problems) the two are wtt-equivalent. A finite-injury construction inside a complete code gives a c.e. set X whose probability is not wtt-reducible to X and to which X is not tt-reducible; tt-reducibility of H10 to its own probability stays open. Written proof, not independently audited. [Package](SolvabilityProbabilitiesAndStrongReducibilities/)
+<!-- depth-omega-20261207:end -->
