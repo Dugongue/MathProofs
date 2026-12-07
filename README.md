@@ -6141,3 +6141,9 @@ Every nodal Weierstrass elliptic surface over P^1, of any degree N, has a smooth
 ### SmoothSolutionsAllFibreDimensions
 Stratified smoothing (Lemma R) for sections of algebraic families over the complex line is proved in every fibre dimension, by trading a continuous section for one of an auxiliary curve-fibred subfamily that is connected inside each fibre component and applying the fibre-dimension-one smoothing. Consequently a system over Q̄[z] is solvable in smooth functions of one complex variable iff the holomorphic-germ criterion holds, and Hilbert's tenth problem over C^∞(C) with the constant z is decidable. Written proof, not independently audited. [Package](SmoothSolutionsAllFibreDimensions/)
 <!-- smooth-all-fibre-dims-20261207:end -->
+
+
+<!-- two-products-naturals-20261207:start -->
+### TwoProductsCannotDefineTheNaturals
+Closes the last case of the two-product threshold: one genuine equation whose four factors have rank at most 3 (squares, shared factors, Pell and definite shapes). A common null direction of two factors makes constraint and output linear in one coordinate, which reduces everything to a core quadric sk = bv² + c. There, polynomial families, lattice-orbit directions, divisor-bound counting and a quadratic-character sieve show the projection contains a negative or has density 0. With the earlier packages this gives τ_+ = 3. Written proof, not independently audited. [Package](TwoProductsCannotDefineTheNaturals/)
+<!-- two-products-naturals-20261207:end -->
