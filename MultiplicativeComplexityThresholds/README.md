@@ -2,6 +2,8 @@
 
 **Status.** Informal written proofs, self-checked, not independently audited. The headline bounds 107 and 54 are CONDITIONAL on a 2026 preprint (Sun, arXiv:2609.01594v3, Theorem 1.2), whose equations were re-read but whose proof was not audited. From published sources alone the bounds are 241 and 112. The counts themselves are hand counts shown in full in Proof.md. No novelty is claimed beyond the explicit counts and the H_2 map below; the source systems are due to Sun, Jones and Mishchenko–Treier.
 
+**Correction and update.** The residual family of two product constraints, listed below as OPEN with reasons why standard methods "do not apply", is in fact decidable by an elementary size argument: see the folder `TwoProductSystemsDecidable`. So H_2 is decidable, the gap for products is 3 ≤ m*(H) ≤ 107, and the remarks in Proof.md §2 about fibrations, Vieta descent and a possible local-global difficulty are superseded (the divisor heuristic suggested there is wrong for this family). Sums of three cubes lie in H_4, not only H_5. The counts 107, 54, 40 and the exchange rates are unaffected.
+
 ## Problems
 
 - **H_n**: a linear system over Z plus n constraints l·l' = l'' with integer affine l's. Is there an integer solution?

@@ -4,6 +4,8 @@ Informal written proofs, self-checked, not independently audited. No computation
 
 Status labels: PROVED-informal / CONDITIONAL on X / OPEN / KILLED / QUOTED (source; whether re-read).
 
+**Correction and update.** Theorem 4(d) below lists the residual family (★) as OPEN and §2 ends with reasons why standard methods "do not apply". That assessment was wrong: (★) is decidable by an elementary size argument once the second product W = PQ − γT − δ is restored (folder `TwoProductSystemsDecidable`). Hence H_2 is decidable and the gap in §5 is 3 ≤ m*(H) ≤ 107. The upper bounds and exchange rates are unaffected.
+
 ## 0. Definitions
 
 - **H_n.** Input: a linear system over Z together with n constraints l(z)·l'(z) = l''(z), the l's integer affine forms in the unknowns z (any number of unknowns). Question: is there an integer solution? (Folder BilinearUsesAndIsotopes, Part 1.)

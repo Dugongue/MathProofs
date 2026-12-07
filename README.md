@@ -5628,3 +5628,10 @@ The first version of [PolynomialMappingDegreeSets](PolynomialMappingDegreeSets) 
 
 [TwoProductSystemsDecidable](TwoProductSystemsDecidable): linear systems over Z with two product constraints l·l' = l'' are decidable, so the least undecidable number of products is between 3 and 107. The step: an instance whose 2n arguments are independent reduces to finitely many instances with one product fewer (shift each product so that it no longer depends on its own factors; the largest product then has a bounded factor). This settles the cubic-surface family left open in MultiplicativeComplexityThresholds, whose integer points lie on explicit affine lines plus a finite computable set; the divisor heuristic and the analogy with sums of three cubes suggested there are withdrawn. Also: a test family where the integral Hasse principle fails (hand table), decidable and open strata of two quadratic equations (the generic stratum conditional on Birch's theorem), and sums of three cubes and the congruent number problem expressed with 4 products. Informal proofs, checked once by hand; the cases outside the new step quote Grunewald–Segal and Baker–Coates (not re-read). The size argument is elementary and may be known; no priority is claimed.
 <!-- two-product-systems-decidable:end -->
+
+
+<!-- multiplicative-complexity-thresholds-correction:start -->
+### Correction to MultiplicativeComplexityThresholds
+
+[MultiplicativeComplexityThresholds](MultiplicativeComplexityThresholds): the residual family of two product constraints, listed there as open with reasons why standard methods would not apply, is decidable by an elementary argument (TwoProductSystemsDecidable). Correction notes added at the top of README and Proof; the gap for products is 3 ≤ m* ≤ 107. The upper bounds 107, 54, 40 and the exchange rates are unaffected.
+<!-- multiplicative-complexity-thresholds-correction:end -->
