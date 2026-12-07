@@ -6190,3 +6190,9 @@ Index of 60 packages extending the bilinear undecidability programme: Hilbert's 
 ### HilbertTenthDegreesOfComputableFields
 Post's problem for Hilbert's tenth problem: over computable fields, H10 takes exactly the computably enumerable Turing degrees, realised by algebraic extensions of F_p (via Lang–Weil) and by PAC algebraic fields of characteristic 0. The one-one degrees of H10 over computable fields correspond exactly to the c.e. positive-truth-table degrees. Assuming Bhargava–Burungale, every computably presentable subring of Q has 1-complete H10, so subrings of Q cannot solve Post's problem. Written proof, not independently audited. [Package](HilbertTenthDegreesOfComputableFields/)
 <!-- h10-degrees-computable-fields-20261207:end -->
+
+
+<!-- provable-reductions-20261207:start -->
+### ProvableReductionsBetweenUndecidableProblems
+Tiers of Sigma_1-complete problems by the logical strength needed to prove their completeness. The tier depends on the defining formula, not the set: the halting set has definitions in every tier {S : S proves Con(T0)}. Natural separation: "F has an integer zero" and "T proves F has an integer zero" are the same set, but any theory proving a many-one reduction from the first to the second proves Con(T). Denef's Pell-torus reduction to polynomial rings is provable in EA but not in IΔ0 (witness growth); conservativity collapses WKL0 to PRA and ACA0 to PA; placement table and a conjecture (special case of Friedman's grand conjecture). Written proof, not independently audited. [Package](ProvableReductionsBetweenUndecidableProblems/)
+<!-- provable-reductions-20261207:end -->
