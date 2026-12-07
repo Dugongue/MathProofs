@@ -5494,3 +5494,10 @@ Four prose proofs give consequences of Czupor’s published Lean results. [Dense
 
 [BilinearUsesAndIsotopes](BilinearUsesAndIsotopes): for a square bilinear map with no rational zero divisors, the homogeneous problem is Hilbert's tenth problem over the division algebra the map induces; in prime dimension it is either the problem over a number field or exactly the problem over Q, and both occur in dimension 3. Deciding whether a bilinear map has rational zero divisors is itself equivalent to Hilbert's tenth problem over Q and is not a local condition. Also a rank and subrank sandwich for systems that use a bilinear map a bounded number of times (low weight, see the README). Informal written proofs, not independently audited.
 <!-- bilinear-uses-and-isotopes:end -->
+
+
+<!-- few-left-unknowns-pinning:start -->
+### Few left unknowns: pinning, periodicity, and what five would need
+
+[FewLeftUnknownsPinning](FewLeftUnknownsPinning): a negative report. Undecidability of integer bilinear systems with five left unknowns is not reached; every variant of the Sun–Xie construction examined costs six. Recorded for further work: a fixed form taking the value ±1 can replace the anchor (free when a Pell pair is present), solution sets are periodic along lines, systems whose right unknowns each occur in one row are decidable, and three left unknowns already contain the problem of ternary forms representing ±1. Informal written proofs, not independently audited; the cost count was read from an unaudited preprint.
+<!-- few-left-unknowns-pinning:end -->
