@@ -94,6 +94,8 @@ Evidence for SSP:
 
 **Open problem 4.4.** H10 over $\mathcal O(\mathbb C)$ with the constant $z$: is it c.e.? Is it $\Sigma_1$-hard? Hardness follows if $\{(c,e^{cz})\}$ is Diophantine (ExponentialsAndTorusFibresOverEntireFunctions). No algebraic-witness principle of the type of §3 can hold: the system $uv=1$, $u-1-z=z^2w$ is solvable in $\mathcal O(\mathbb C)$ ($u=e^z$), but not in $\mathbb C[z]$, whose units are constants, nor in any ring of entire functions algebraic over $\mathbb C(z)$ (those are polynomials). So any countable witness ring would have to contain transcendental functions such as exponentials, and which systems force which transcendental solutions is exactly what is open there. We know no argument placing this problem below $\Sigma^1_1$.
 
+**Update.** SSP$_\infty$ is false: $y^2=xg^2$, $y(1)=1$ has a $C^\infty$ solution on $[-1,1]$ (take $g$ flat at $0$ and zero on $[-1,0]$) and no Nash solution, since a Nash $y$ vanishing on $[-1,0]$ vanishes identically. So Proposition 4.2 is to be read for finite $k$, and the table entry "1-complete under (SSP)" does not apply to $C^\infty$ global rings. See SemialgebraicSectionPrincipleScopeAndSmoothFailure.
+
 **Conjecture 4.5.** SSP$_k$ holds for all $k<\infty$. Consequently every undecidable real function-ring problem in our stock is $1$-complete, and the Myhill collapse is total on the stock except possibly for $\mathcal O(\mathbb C)$.
 
 ## 5. Summary of the collapse

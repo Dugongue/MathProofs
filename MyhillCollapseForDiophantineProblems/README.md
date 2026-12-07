@@ -22,6 +22,11 @@ Do the undecidable Diophantine-type problems of this series fall into different 
 | 4.4 | O(C): c.e.? Σ1-hard? No countable algebraic witness ring can work (uv = 1, u − 1 − z = z²w) | OPEN |
 | 4.5 | SSP_k for all finite k | CONJECTURE (evidence: linear case, Fefferman–Kollár; bases of dimension ≤ 2 in earlier packages) |
 
+## Update (later packages)
+
+- The section principle is false for k = ∞: the system y² = x g², y(1) = 1 has a C^∞ solution on [−1, 1] and no Nash solution, and semialgebraic C^∞ functions are Nash (SemialgebraicSectionPrincipleScopeAndSmoothFailure). So row 4.2 and Proposition 4.2 hold for finite k only, and the entry "1-complete under (SSP)" for C^∞ global rings is withdrawn; the level of H10 over C^∞ rings is undetermined. Germs (3.4) are not affected.
+- A Σ¹₁-complete problem of this kind now exists: H10 over entire functions of two variables with z₁, z₂, e^{2πiz₁}, e^{2πiz₂} in the language (AnalyticCompletenessOfDiophantineProblemsInTwoVariables). The one-variable ring O(C) of 4.4 remains open.
+
 ## Known vs new
 
 The collapse theorems are classical (Myhill 1955; Rogers). New here: the check that each problem in the stock is c.e. and m-hard by a reduction that pads, including the fragments; the transfer propositions 3.2–3.5 stated for these rings (each is a routine combination of classical theorems); and the identification of the C⁰/C^k and O(C) problems as the places where the degree is not determined.
