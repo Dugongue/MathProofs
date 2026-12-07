@@ -6426,3 +6426,9 @@ Can one-variable entire solutions of polynomial systems couple neighbouring site
 ### ResourceBoundedIsomorphismOfDiophantineProblems
 Natural encodings of Hilbert's tenth problem (fixed-shape equations with binary coefficients, systems over Z, rings of integers, polynomial rings, product fragments) are complete for the c.e. sets under projections and hence first-order (Dlogtime-uniform AC0) isomorphic to the halting set. The collapse stops not at a resource bound but at the length convention: no length-determined bijection, however powerful, identifies a projection-complete set with its one-bit padding. Fixed-shape equations with unary coefficients are computably but not polynomial-time isomorphic to the halting set. Written proof, not independently audited. [Package](ResourceBoundedIsomorphismOfDiophantineProblems/)
 <!-- depth-rbiso-20261207:end -->
+
+
+<!-- top-ladder-20261207:start -->
+### WitnessEffectivityLadderForAnalyticHilbertTenth
+For entire functions on C^2 with z_j and e^{2 pi i z_j}, restricting the witnesses of a fixed family of polynomial systems to a Turing ideal makes solvability equivalent to "a computable tree has a path in the ideal". The same family is Sigma^0_3-complete for computable witnesses, Sigma^0_{n+3}-complete for witnesses computable from 0^(n), Sigma^0_1(0^(omega))-complete for arithmetical ones, Pi^1_1-complete for hyperarithmetical ones and Sigma^1_1-complete in general. Written proof, not independently audited. [Package](WitnessEffectivityLadderForAnalyticHilbertTenth/)
+<!-- top-ladder-20261207:end -->
