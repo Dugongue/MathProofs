@@ -6468,3 +6468,9 @@ A positivity ceiling: Sigma^1_n-presented rings have Sigma^1_n H10, Sigma^1_2 pr
 ### ZeroSetCriterionForAnalyticCompleteness
 H10 over entire functions on C^2 with z_1, z_2, s(z_1), s(z_2) is Sigma^1_1-complete whenever s is computable with infinitely many simple zeros D and the integers are Diophantine over (C; D); no shift on D is needed because the solution chooses the successor line. Examples: sin(pi z), 1/Gamma, z prod(1 - z/n^k), the Weierstrass sigma function of Z[i], and e^z - 1 with the constant pi. A single exponential, e^z without pi, and disc-type domains stay open. Written proof, not independently audited. [Package](ZeroSetCriterionForAnalyticCompleteness/)
 <!-- top-zeroset-20261207:end -->
+
+
+<!-- depth-rfn-20261207:start -->
+### ReflectionCostOfProvabilityReductions
+Reducing Hilbert's tenth problem to "T proves this equation solvable" inside a theory S costs exactly uniform Sigma_1-reflection for T, for every faithful reduction (one where S knows T sees the forward implication instance by instance); the exact obstruction for unfaithful reductions is isolated and the general case left open. Also: base theories of the main reductions (encoding layer in IDelta_0, MRDP step in EA) and consistency ranks of refutable instances with height the Pi_1-ordinal of T under an explicit conservation hypothesis. Written proof, not independently audited. [Package](ReflectionCostOfProvabilityReductions/)
+<!-- depth-rfn-20261207:end -->
