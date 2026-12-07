@@ -5448,3 +5448,13 @@ Four prose proofs give consequences of Czupor’s published Lean results. [Dense
 - [Balanced block specialization](TensorDeterminantSpecialization/BalancedBlocks.md) and [exact rectangular multiplication transporters](TensorDeterminantSpecialization/RectangularTransporters.md).
 - [Central-simple tensor orientation](TensorDeterminantSpecialization/CentralSimpleTensorVolume.md) and [cyclic arithmetic probes and norm tests](TensorDeterminantSpecialization/CyclicProbesAndNormTests.md).
 <!-- tensor-determinant-specialization:end -->
+
+
+<!-- short-integer-program-roots:start -->
+- [Roots of short integer programs and threshold circuits](ShortIntegerProgramRoots/README.md). Root finding for straight-line integer programs is polynomial-time up to two operations and NP-complete from three (randomized, without RH) and five (deterministic). Digit parity needs at least half of the square root of log n constant-divisor floors without products. Exact threshold-depth dictionary and transfer theorems with operation counts. NEXP not in TC0 remains open.
+<!-- short-integer-program-roots:end -->
+
+
+<!-- hypersurface-hasse-principle:start -->
+- [Étale Brauer–Manin failure on smooth hypersurfaces](HypersurfaceHassePrinciple/README.md). Local solvability is decidable; undecidability of rational points on smooth hypersurfaces would force infinitely many Hasse failures, all defeating étale Brauer–Manin, reducing the problem to Poonen's question 12(iii). No-go results for guards, fibrations and fixed Brauer groups. The problem remains open.
+<!-- hypersurface-hasse-principle:end -->
