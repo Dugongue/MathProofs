@@ -6256,3 +6256,9 @@ For every c.e. subset of a c.e. prefix-free code of computable measure, the meas
 ### TiersOfUndecidability
 Synthesis and index of twelve packages on whether undecidable Diophantine-type problems split into tiers. Most candidate tiers collapse (degrees among Σ₁-complete problems, proof-theoretic profiles, generic-case tiers, hard cores, random solvability probabilities); real partitions survive below and above the halting set, in the source of undecidability (arithmetic versus Galois), in uniformity across bounded fragments, and in information content. Written proofs in the linked packages, not independently audited. [Package](TiersOfUndecidability/)
 <!-- tiers-synthesis-20261207:end -->
+
+
+<!-- encoding-spectra-cylinders-20261207:start -->
+### EncodingSpectraOfCylinders
+For a problem whose yes-set is a cylinder (Hilbert's tenth problem over any integral domain, solution-counting variants, product-system fragments), the asymptotic behaviours realised over all computable encodings are exactly those of the sets m-reducible to it. Consequences: a c.e. problem is creative iff every c.e. set appears exactly off a fixed density-zero set under some encoding; every undecidable cylinder, of any degree, has both a generically computable encoding and one with generic bound 0, so generic-case tiers of H10 are m-degree invariants. Written proof, not independently audited. [Package](EncodingSpectraOfCylinders/)
+<!-- encoding-spectra-cylinders-20261207:end -->
