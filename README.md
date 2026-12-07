@@ -6480,3 +6480,9 @@ Reducing Hilbert's tenth problem to "T proves this equation solvable" inside a t
 ### GenericDecidabilityOfStandardEncodings
 Generic-case Hilbert tenth problem over Z for the standard height-box encoding at fixed number of unknowns n and degree d. The density of everywhere locally solvable equations is zero exactly for one unknown and for quadratics in two unknowns (where 100% are locally obstructed) and positive otherwise; for n > (d-1)2^d, van Ittersum's quantitative Birch theorem makes the problem generically decidable unconditionally by an explicit search bound; two unknowns with degree at least 4 and the middle range stay open. Written proof, not independently audited. [Package](GenericDecidabilityOfStandardEncodings/)
 <!-- generic-std-20261207:end -->
+
+
+<!-- depth-wrm-20261207:start -->
+### WeihrauchAndReverseMathematicsOfDiophantineProblems
+Deciding one Diophantine system is a discrete Weihrauch degree, exactly one-query truth-table reducibility, so all Sigma_1-complete problems sit at chi_K, strictly below LPO and C_N and incomparable with C_2; real coefficients reach LPO (one integer unknown) and LPO' (one rational unknown or four integer unknowns), which bounds every shape. Over the two-variable entire ring the solution-existence principle is Sigma11-AC0, decision is Pi11-CA0 and separation is ATR0 over ACA0 (given the reduction in ACA0, argued); Myhill's isomorphism theorem is provable in RCA0. Written proof, not independently audited. [Package](WeihrauchAndReverseMathematicsOfDiophantineProblems/)
+<!-- depth-wrm-20261207:end -->
