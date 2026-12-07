@@ -5915,3 +5915,9 @@ Decides the product × Pell sub-stratum pq = t or pq = r, r² − dt² = 1 of th
 ### HilbertTenthOverFieldsLaws
 Synthesis: is there an intrinsic attribute of a field that decides Hilbert's tenth problem? No single cutoff exists; instead three mechanisms (transparency under existentially invisible extensions, local-global transfer to algebraic plus local data, inheritance of hardness from a number field residue core) and three independent coordinates (algebraic part, local part, residue cores) account for the known decidable and undecidable fields. Includes the envelope Root ≤ H10 ≤ Root′ for algebraic fields, genericity of the decidable-relative-to-Root case, a table of what largeness, infinite ranks and non-Diophantine Z do and do not imply, and the residual open cases (number fields, Q^ab, F_p(t)). Summary of four companion packages; written proofs, not independently audited. [Package](HilbertTenthOverFieldsLaws/)
 <!-- h10-over-fields-laws:end -->
+
+
+<!-- two-cnf-direct-sum-20261207:start -->
+### TwoCNFDirectSumAtMostOne
+2-CNF encodings of disjoint constraints: for majority-closed relations on disjoint inputs with no constant coordinate, the minimum 2-CNF size of the product is exactly the sum of the individual minima, however auxiliaries are shared. With Hexagon 2612.00621: AtMostOne on disjoint groups needs Σ c(n_g) ≥ Σ(2n_g + 4√n_g − ln n_g − 51) clauses; ExactlyOne with positive long clauses needs Σ(c(n_g)+1), tight. Written proof, not independently audited. [Package](TwoCNFDirectSumAtMostOne/)
+<!-- two-cnf-direct-sum-20261207:end -->
