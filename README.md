@@ -6099,3 +6099,9 @@ Hilbert's tenth problem for germs of continuous functions at any point of a semi
 ### EntirePointsOnTwistedToriLocalGlobal
 For every algebraic torus over C(z), of any rank and split or twisted, an integral model has an entire point iff it has local points at its finitely many bad points, and local jets can be matched to any order: there is no global parity law. Hence entire points on cosets of twisted tori of every rank are decidable, and systems on subvarieties of tori reduce to S-unit points of quotient tori plus local conditions. Written proof, not independently audited. [Package](EntirePointsOnTwistedToriLocalGlobal/)
 <!-- entire-points-tori-local-global-20261207:end -->
+
+
+<!-- product-pell-nonlucas-bad-primes-20261207:start -->
+### ProductPellNonLucasBadPrimes
+Removes the saturation assumption (all primes of 2d·N(g) dividing the modulus) from the non-Lucas product × Pell criterion. Valuations of the term sequence at bad primes are constant or a single congruence class in the index, so their contribution is periodic and computable. Necessity holds unconditionally, sufficiency holds under the same Artin-type hypothesis as before, and it holds unconditionally when bad primes alone suffice. Written proof, not independently audited. [Package](ProductPellNonLucasBadPrimes/)
+<!-- product-pell-nonlucas-bad-primes-20261207:end -->
