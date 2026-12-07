@@ -5693,3 +5693,9 @@ Real Hilbert's tenth problem on singular curves: solvability in C¹(X) is **deci
 ### ThreeProductSystemsStrata
 Three-product systems H_3: closed systems reduce to H_{n−1} (bounded partner, any n); every exact-rank-3 H_3 instance decidable; H_2 decidable using only Grunewald–Segal; deficiency-closing gadget (closed H_m undecidable for m ≥ 214, conditional on Sun's system); decidable strata map for H_3; congruent numbers as an exact-rank-2 three-product system plus Y ≠ 0. H_3 itself remains open. Written proof, not independently audited. [Package](ThreeProductSystemsStrata/)
 <!-- three-product-systems-strata-20261207:end -->
+
+
+<!-- sign-selecting-degree-sets-20261207:start -->
+### SignSelectingDegreeSets
+Mixed-sign computably enumerable mapping-degree sets: for m ≥ 3 and 2ρ ≢ 0 (mod m), every c.e. A with 0 ∈ A ⊆ (ρ+mZ) ∪ mZ whose mZ-part is symmetric or one-signed is D(M,N) for closed oriented 8-manifolds (e.g. {0} ∪ (1+3Z), undecidable mixed-sign sets). Proved no-go: these methods cannot reach Z_{≤1}, which remains open. Inherits the conditions of the symmetric and one-signed packages. Written proof, not independently audited. [Package](SignSelectingDegreeSets/)
+<!-- sign-selecting-degree-sets-20261207:end -->
