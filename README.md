@@ -5426,3 +5426,12 @@ Four prose proofs give consequences of Czupor’s published Lean results. [Dense
 <!-- resolution-contact-lemma:start -->
 - [Finite-sum lemma for guarded exact lifting](ResolutionCrossovers/UnprotectedContact.lean), with a Lean proof.
 <!-- resolution-contact-lemma:end -->
+
+
+<!-- resolution-crossovers:start -->
+- [Laurent-series rational-point decision and enumeration](ResolutionCrossovers/LaurentSeriesDecision.md), using the announced finite-field resolution theorem.
+- [Exact smooth projective realizations over global fields](ResolutionCrossovers/ExactProjectiveRationalPoints.md), preserving rational-point sets over a prescribed finite family of extensions. The dimension-preserving regular construction uses strict log resolution.
+- [Guarded exact lifting](ResolutionCrossovers/GuardedExactLifting.md) and [ramification profiles](ResolutionCrossovers/RamificationProfiles.md) for local tensor certificates, from strict log resolution.
+- [Equal-characteristic ramification profiles](ResolutionCrossovers/LaurentTensorProfiles.md) for Laurent-series tensor certificates.
+- [Kummer ramification and semistable models](ResolutionCrossovers/KummerRamification.md), with an attained ramification minimum for point existence and an exact inertia criterion for the entire fibre.
+<!-- resolution-crossovers:end -->
