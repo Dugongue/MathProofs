@@ -5656,3 +5656,10 @@ The first version of [PolynomialMappingDegreeSets](PolynomialMappingDegreeSets) 
 
 [HilbertTenthEntireTwoVariables](HilbertTenthEntireTwoVariables): update note added. HilbertTenthSandwichFunctionRings removes the dependence on the Oka principle with interpolation and settles the open items on finite order and on general Stein manifolds (given two independent constants). No mathematical change to the folder.
 <!-- hilbert-tenth-entire-two-variables-update:end -->
+
+
+<!-- real-function-rings-dimension-dichotomy:start -->
+### Hilbert's tenth problem for real function rings: a dimension dichotomy
+
+[RealFunctionRingsDimensionDichotomy](RealFunctionRingsDimensionDichotomy): for a real algebraic (or semialgebraic) set X of dimension at least 2, solvability of polynomial systems is undecidable in every ring of continuous real functions on X that contains the restrictions of global Nash functions, with one computable family of systems for all such rings (so for continuous, C^k, smooth, analytic and Nash functions under every usual definition; spheres, tori, open sets, singular X included). On curves it is decidable for continuous functions, for all five classes on nonsingular curves, for smooth functions on any algebraic curve (sketch), for C^k at ordinary singular points, and for the analytic and Nash sheaf rings (sketch); C^k at cusps and tacnodes and Nash neighbourhood rings on singular curves are open. For germs at the origin of R^n: C^k germs are undecidable for n at least 3 (homogeneous cone construction), decidable for n = 1, open for n = 2; smooth, analytic, Nash and formal germs are decidable for every n, conditional on quoted approximation theorems. Informal proofs, written once and re-read once (the undecidable side and the germ theorem re-derived); not independently audited; no literature search, no priority claimed.
+<!-- real-function-rings-dimension-dichotomy:end -->
