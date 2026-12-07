@@ -5735,3 +5735,9 @@ The solvability chain Sol(C[z]) ⊊ Sol(O(C)) ⊊ Sol(C^ω) ⊊ Sol(C^∞) ⊊ S
 ### ProductPellReciprocityObstruction
 Three-product systems, product × Pell stratum: the instance pq = r, r² − 2t² = 1, 4 | t, p ≡ 3 (mod 8) has no integer solution yet is solvable modulo every n and over R (every prime divisor of r is ≡ 1 mod 8), so the integral Hasse principle fails in H_3 and any decision procedure there needs a reciprocity step. H_3 itself remains open. Elementary; no novelty claimed. Written proof, not independently audited. [Package](ProductPellReciprocityObstruction/)
 <!-- product-pell-reciprocity-20261207:end -->
+
+
+<!-- ck-cusps-tacnodes-20261207:start -->
+### DifferentiableFunctionsOnCuspsAndTacnodes
+C^k restriction criterion at double points y² = xⁿu(x) (even/odd parts against polynomials with the sharp k+½ threshold on the cusp); H10 for C^k germs at such points decidable with semialgebraic solutions; H10(C^k(X)), 1 ≤ k < ∞, decidable on every plane real algebraic curve with only ordinary or double singular points (cusps, tacnodes, all y² = p(x)). Multiplicity ≥ 3 tangent branches and germs at 0 ∈ R² remain open. Written proof, not independently audited. [Package](DifferentiableFunctionsOnCuspsAndTacnodes/)
+<!-- ck-cusps-tacnodes-20261207:end -->
