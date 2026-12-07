@@ -6208,3 +6208,9 @@ Every undecidable Diophantine-type problem of this series with a proved Sigma_1 
 ### LogicalFormOfDecidabilityQuestions
 Logical form of the open and conditional classification questions about undecidable problems (three-product systems, plane-curve integer points via polynomial rings, germs, entire functions, mapping degree sets): all are Sigma_3/Pi_3 arithmetical or, for function rings, Mostowski- or Shoenfield-absolute (the exponential hypothesis over entire functions is Pi^1_2), so forcing cannot make any of them independent of ZFC. Undecidability of one and the same set is provable in EA under the definition "has a solution" and unprovable in T under "T proves it has a solution"; decidable restrictions with no T-provably correct algorithm exist for every problem. Written proof, not independently audited. [Package](LogicalFormOfDecidabilityQuestions/)
 <!-- logical-form-decidability-20261207:end -->
+
+
+<!-- arithmetical-levels-h10-20261207:start -->
+### ArithmeticalLevelsAboveHilbertTenth
+Exact arithmetical and Ershov levels for variants of Hilbert's tenth problem. Counting solutions over Z: "exactly k" is d.c.e. and Pi_1-hard, "infinitely many" is Pi_2 and Sigma_1-hard, and the exact levels are tied to finite-fold Diophantine representations; the value-set versions are Pi_2- and D_2-complete unconditionally. Inclusion of Diophantine sets is Pi_2-complete. Questions about mapping-degree sets realise Pi_1 up to Sigma_4, conditional on uniformity of the realisation theorem. Over computable fields, "H10 is decidable" is Sigma_3-complete and "H10 is Turing complete" is Sigma_4-complete. Written proof, not independently audited. [Package](ArithmeticalLevelsAboveHilbertTenth/)
+<!-- arithmetical-levels-h10-20261207:end -->
