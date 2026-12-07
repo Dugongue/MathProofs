@@ -175,89 +175,66 @@ theorem exists_unit_of_isGen (ha : a ≠ ⊥) {y : 𝓞 K} (hy : y ∈ a)
 
 end Gen
 
-/-- **Parametrisation of the generators.** Summing a `q`-periodic `Φ` over the coordinate grid of
-generators of `a/qa` is summing `Φ(x₀ γ̃)` over `γ ∈ (𝓞/q)^×`, for any fixed generator `x₀`. -/
+/-- **Parametrisation of the generators.** Let `s : G → 𝓞 K` be a system of representatives of
+`(𝓞 K/q)^×` (each `s g` is a unit mod `q`, distinct `g` give distinct classes, every unit class is
+hit) and `x₀` a generator of `a/qa`. Summing a `q`-periodic `Φ` over the coordinate grid of
+generators of `a/qa` is summing `Φ(x₀ · s g)` over `g ∈ G`, and `#G = #genGrid`. -/
 theorem sum_genGrid (ha : a ≠ ⊥) {x0 : 𝓞 K} (hx0 : x0 ∈ a)
     (hgen : Ideal.span {x0} ⊔ qIdeal K q * a = a) (Φ : (ι → ℤ) → ℂ) (hΦ : QPeriodic q Φ)
-    [Fintype (𝓞 K ⧸ qIdeal K q)ˣ] :
-    ∑ γ : (𝓞 K ⧸ qIdeal K q)ˣ,
-        resPart β Φ (x0 * Quotient.out (γ : 𝓞 K ⧸ qIdeal K q)) =
-      ∑ u ∈ genGrid β q, Φ (fun i => (u i : ℤ)) ∧
-    Fintype.card (𝓞 K ⧸ qIdeal K q)ˣ = (genGrid β q).card := by
+    {G : Type*} [Fintype G] (s : G → 𝓞 K)
+    (hinv : ∀ g, ∃ c' : 𝓞 K, s g * c' - 1 ∈ qIdeal K q)
+    (hsinj : ∀ g g', s g - s g' ∈ qIdeal K q → g = g')
+    (hssurj : ∀ c c' : 𝓞 K, c * c' - 1 ∈ qIdeal K q → ∃ g, c - s g ∈ qIdeal K q) :
+    ∑ g : G, resPart β Φ (x0 * s g) = ∑ u ∈ genGrid β q, Φ (fun i => (u i : ℤ)) ∧
+    Fintype.card G = (genGrid β q).card := by
   classical
-  have hout : ∀ γ : (𝓞 K ⧸ qIdeal K q)ˣ,
-      Ideal.Quotient.mk (qIdeal K q) (Quotient.out (γ : 𝓞 K ⧸ qIdeal K q)) = γ :=
-    fun γ => Ideal.Quotient.mk_out _
-  have hinv : ∀ γ : (𝓞 K ⧸ qIdeal K q)ˣ,
-      Quotient.out (γ : 𝓞 K ⧸ qIdeal K q) * Quotient.out ((γ⁻¹ : (𝓞 K ⧸ qIdeal K q)ˣ) :
-        𝓞 K ⧸ qIdeal K q) - 1 ∈ qIdeal K q := by
-    intro γ
-    rw [← Ideal.Quotient.eq_zero_iff_mem, map_sub, map_mul, hout, hout, map_one,
-      Units.mul_inv, sub_self]
-  have hm : ∀ γ : (𝓞 K ⧸ qIdeal K q)ˣ, x0 * Quotient.out (γ : 𝓞 K ⧸ qIdeal K q) ∈ a :=
-    fun γ => a.mul_mem_right _ hx0
-  have hmaps : ∀ γ : (𝓞 K ⧸ qIdeal K q)ˣ, redCoord β q (hm γ) ∈ genGrid β q := by
-    intro γ
+  have hm : ∀ g : G, x0 * s g ∈ a := fun g => a.mul_mem_right _ hx0
+  have hmaps : ∀ g : G, redCoord β q (hm g) ∈ genGrid β q := by
+    intro g
+    obtain ⟨c', hc'⟩ := hinv g
     refine Finset.mem_filter.mpr ⟨redCoord_mem_grid β q _, ?_⟩
-    rw [isGen_congr q (pt_redCoord_sub_mem β q (hm γ))]
-    exact isGen_mul q hx0 hgen (hinv γ)
-  have hinj : ∀ γ γ' : (𝓞 K ⧸ qIdeal K q)ˣ,
-      redCoord β q (hm γ) = redCoord β q (hm γ') → γ = γ' := by
-    intro γ γ' h
-    have h1 := pt_redCoord_sub_mem β q (hm γ)
-    have h2 := pt_redCoord_sub_mem β q (hm γ')
+    rw [isGen_congr q (pt_redCoord_sub_mem β q (hm g))]
+    exact isGen_mul q hx0 hgen hc'
+  have hinj : ∀ g g' : G, redCoord β q (hm g) = redCoord β q (hm g') → g = g' := by
+    intro g g' h
+    have h1 := pt_redCoord_sub_mem β q (hm g)
+    have h2 := pt_redCoord_sub_mem β q (hm g')
     rw [h] at h1
-    have h3 : x0 * (Quotient.out (γ : 𝓞 K ⧸ qIdeal K q) -
-        Quotient.out (γ' : 𝓞 K ⧸ qIdeal K q)) ∈ qIdeal K q * a := by
+    have h3 : x0 * (s g - s g') ∈ qIdeal K q * a := by
       have := (qIdeal K q * a).sub_mem h2 h1
-      have h4 : pt β (fun i => (redCoord β q (hm γ') i : ℤ)) -
-            x0 * Quotient.out (γ' : 𝓞 K ⧸ qIdeal K q) -
-          (pt β (fun i => (redCoord β q (hm γ') i : ℤ)) -
-            x0 * Quotient.out (γ : 𝓞 K ⧸ qIdeal K q)) =
-          x0 * (Quotient.out (γ : 𝓞 K ⧸ qIdeal K q) -
-            Quotient.out (γ' : 𝓞 K ⧸ qIdeal K q)) := by ring
+      have h4 : pt β (fun i => (redCoord β q (hm g') i : ℤ)) - x0 * s g' -
+          (pt β (fun i => (redCoord β q (hm g') i : ℤ)) - x0 * s g) =
+          x0 * (s g - s g') := by ring
       rwa [h4] at this
-    have h5 := (mul_mem_qa_iff q hx0 hgen ha).mp h3
-    apply Units.ext
-    rw [← hout γ, ← hout γ']
-    exact (Ideal.Quotient.eq).mpr h5
-  have hsurj : ∀ u ∈ genGrid β q, ∃ γ : (𝓞 K ⧸ qIdeal K q)ˣ, redCoord β q (hm γ) = u := by
+    exact hsinj g g' ((mul_mem_qa_iff q hx0 hgen ha).mp h3)
+  have hsurj : ∀ u ∈ genGrid β q, ∃ g : G, redCoord β q (hm g) = u := by
     intro u hu
     obtain ⟨hug, hugen⟩ := Finset.mem_filter.mp hu
     obtain ⟨c, c', hcc, hyc⟩ := exists_unit_of_isGen q hx0 hgen ha (pt_mem β _) hugen
-    have hcc' : Ideal.Quotient.mk (qIdeal K q) c * Ideal.Quotient.mk (qIdeal K q) c' = 1 := by
-      rw [← map_mul, ← sub_eq_zero, ← map_one (Ideal.Quotient.mk (qIdeal K q)), ← map_sub,
-        Ideal.Quotient.eq_zero_iff_mem]
-      exact hcc
-    let γ : (𝓞 K ⧸ qIdeal K q)ˣ := ⟨_, _, hcc', by rw [mul_comm]; exact hcc'⟩
-    refine ⟨γ, (eq_redCoord_of_sub_mem β q (hm γ) hug ?_).symm⟩
-    have h1 : c - Quotient.out (γ : 𝓞 K ⧸ qIdeal K q) ∈ qIdeal K q := by
-      rw [← Ideal.Quotient.eq, hout γ]
-    have h2 : pt β (fun i => (u i : ℤ)) - x0 * Quotient.out (γ : 𝓞 K ⧸ qIdeal K q) =
-        (pt β (fun i => (u i : ℤ)) - x0 * c) +
-          x0 * (c - Quotient.out (γ : 𝓞 K ⧸ qIdeal K q)) := by ring
+    obtain ⟨g, hg⟩ := hssurj c c' hcc
+    refine ⟨g, (eq_redCoord_of_sub_mem β q (hm g) hug ?_).symm⟩
+    have h2 : pt β (fun i => (u i : ℤ)) - x0 * s g =
+        (pt β (fun i => (u i : ℤ)) - x0 * c) + x0 * (c - s g) := by ring
     rw [h2]
-    exact Ideal.add_mem _ hyc ((mul_mem_qa_iff q hx0 hgen ha).mpr h1)
-  have hval : ∀ γ : (𝓞 K ⧸ qIdeal K q)ˣ,
-      resPart β Φ (x0 * Quotient.out (γ : 𝓞 K ⧸ qIdeal K q)) =
-        Φ (fun i => (redCoord β q (hm γ) i : ℤ)) := by
-    intro γ
+    exact Ideal.add_mem _ hyc ((mul_mem_qa_iff q hx0 hgen ha).mpr hg)
+  have hval : ∀ g : G, resPart β Φ (x0 * s g) = Φ (fun i => (redCoord β q (hm g) i : ℤ)) := by
+    intro g
     unfold resPart
-    rw [dif_pos (hm γ),
-      ← hΦ (fun i => (redCoord β q (hm γ) i : ℤ)) (fun i => β.repr ⟨_, hm γ⟩ i / (q : ℤ))]
+    rw [dif_pos (hm g),
+      ← hΦ (fun i => (redCoord β q (hm g) i : ℤ)) (fun i => β.repr ⟨_, hm g⟩ i / (q : ℤ))]
     congr 1
     funext i
     simp only [Pi.add_apply, Pi.smul_apply, smul_eq_mul, cast_redCoord]
     exact (Int.emod_add_mul_ediv _ _).symm
   constructor
-  · exact Finset.sum_bij (fun γ _ => redCoord β q (hm γ)) (fun γ _ => hmaps γ)
-      (fun γ _ γ' _ h => hinj γ γ' h) (fun u hu => by
-        obtain ⟨γ, hγ⟩ := hsurj u hu
-        exact ⟨γ, Finset.mem_univ _, hγ⟩) (fun γ _ => hval γ)
+  · exact Finset.sum_bij (fun g _ => redCoord β q (hm g)) (fun g _ => hmaps g)
+      (fun g _ g' _ h => hinj g g' h) (fun u hu => by
+        obtain ⟨g, hg⟩ := hsurj u hu
+        exact ⟨g, Finset.mem_univ _, hg⟩) (fun g _ => hval g)
   · rw [← Finset.card_univ]
-    exact Finset.card_bij (fun γ _ => redCoord β q (hm γ)) (fun γ _ => hmaps γ)
-      (fun γ _ γ' _ h => hinj γ γ' h) (fun u hu => by
-        obtain ⟨γ, hγ⟩ := hsurj u hu
-        exact ⟨γ, Finset.mem_univ _, hγ⟩)
+    exact Finset.card_bij (fun g _ => redCoord β q (hm g)) (fun g _ => hmaps g)
+      (fun g _ g' _ h => hinj g g' h) (fun u hu => by
+        obtain ⟨g, hg⟩ := hsurj u hu
+        exact ⟨g, Finset.mem_univ _, hg⟩)
 
 end ManinKP.Kai

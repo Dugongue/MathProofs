@@ -122,9 +122,16 @@ Every claim below was built with no sorry, and `#print axioms` shows only `prope
   - Composition: `DischargePrimeAP3Final.primeAP3NumberField_of_kai : KaiCor92U2 → PrimeAP3NumberField`.
   - Arc status:
     - `CramerBoxCount` is **proved** (`Kai/CramerBoxCount.cramerBoxCount`).
-    - `CramerMinorArc` is proved from `TypeICount` (`Kai/CramerMinorArc.cramerMinorArc_of_typeICount`).
-    - `MinorArcPrimeBound`: Type II is reduced to Type I sums; open.
-    - `BoxPNTError`: the explicit formula (abstract), main-term match, smoothing and the Fejér-cell detector are built. Still open: the cell geometry and the concrete Grössencharacter L-function.
+    - `CramerMinorArc` is **proved** (`Kai/CramerMinorArcHalf.cramerMinorArc`), from the Type I count `typeICountHalf`.
+    - `MinorArcPrimeBound` is proved from one Type II statement (`Kai/MinorAssembly.minorArcPrimeBound_of_typeII`). The widened Type I count it needs, `typeICountWide`, is proved.
+    - `BoxPNTError`: `HeckePrimeSumError` is reduced to `GrossenPNT` (Siegel–Walfisz for Grössencharacters; `Kai/HeckeBridgeCoeff.heckePrimeSumError_of_grossenPNT'`). Built so far:
+      - the sharp-cutoff explicit formula;
+      - the Grössencharacter completed L-function as an entire function of order ≤ 1 that does not vanish on Re s ≥ 1;
+      - the bridge from these characters to PaperLib's Hecke characters;
+      - the unit data and its completeness;
+      - the cell detector.
+
+      Still open: the Gauss sums, the class functional equation and the L-function card, the GrossenPNT derivation, and the cell geometry.
 - **`RayClassPrimes` proved** (v4.36): `v436/RayClassTauCore.lean`, `rayClassPrimes_core`, whose statement is the body of `ZywinaCount.RayClassPrimes` verbatim. The route:
   - PaperLib's `infinite_rayClassPrimeSet`, with the modulus 𝔪 = ∏ q^{N_q+1} · ∞_ℝ;
   - TauCeti's unit filtration, for "near 1 implies a square" (dyadic q included);
