@@ -6372,3 +6372,9 @@ The decidability of Hilbert's tenth problem over C[z] and over entire functions 
 ### KroneckerCoupledLinesOverEntireFunctions
 Tilting the second exponential to e^{2 pi i(z_2 - omega z_1)} does not change the complexity: the slope omega is positive-existentially definable, so Hilbert's tenth problem over entire functions of two variables in this language is Sigma^1_1-hard for every complex omega and Sigma^1_1-complete for computable omega, with no dependence on Diophantine properties of omega. Also: Sigma^1_1-hardness for any two independent rationally normalised linear forms, Sigma_1-hardness with one exponential (Sigma^1_1 under a one-variable hypothesis), and the exact scale obstruction for unnormalised forms. Written proof, not independently audited. [Package](KroneckerCoupledLinesOverEntireFunctions/)
 <!-- kronecker-20261207:end -->
+
+
+<!-- surface-fibres-20261207:start -->
+### SurfaceFibresOverPolynomialRings
+Map of Hilbert's tenth problem over C[z] in generic fibre dimension 2. Components finite over products of hyperbolic curves and split tori have polynomial points of computably bounded degree, so they are decidable in every fibre dimension; full decidability in dimension 2 would settle integer solvability of two-variable equations (open); under an explicit effective function-field Vojta hypothesis all log-general-type components are decidable; and rank-one Pell tori with constant parameters embed Skolem-type zero problems. Written proof, not independently audited. [Package](SurfaceFibresOverPolynomialRings/)
+<!-- surface-fibres-20261207:end -->
