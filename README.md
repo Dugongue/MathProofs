@@ -5435,3 +5435,8 @@ Four prose proofs give consequences of Czupor’s published Lean results. [Dense
 - [Equal-characteristic ramification profiles](ResolutionCrossovers/LaurentTensorProfiles.md) for Laurent-series tensor certificates.
 - [Kummer ramification and semistable models](ResolutionCrossovers/KummerRamification.md), with an attained ramification minimum for point existence and an exact inertia criterion for the entire fibre.
 <!-- resolution-crossovers:end -->
+
+
+<!-- inseparable-determinant-phase:start -->
+- [An exact power-series determinant-phase lemma](TensorDeterminantSpecialization/InseparablePhase.lean), with a Lean proof.
+<!-- inseparable-determinant-phase:end -->
