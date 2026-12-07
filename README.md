@@ -6153,3 +6153,9 @@ Closes the last case of the two-product threshold: one genuine equation whose fo
 ### SectionsThroughCuspidalFibres
 Every Weierstrass elliptic surface over P¹ with an additive fibre (types II through II*) has a continuous section disjoint from the zero section, passing through the cusp. The cusp is unibranch, so its Milnor fibre is the torus minus a disc around the zero section and carries the whole fundamental group; any boundary loop then extends. This covers II* rational surfaces, which have no second holomorphic section. The local set at an I_n fibre is computed; surfaces whose only degenerations are multiplicative stay open. Written proof, not independently audited. [Package](SectionsThroughCuspidalFibres/)
 <!-- cuspidal-fibre-sections-20261207:end -->
+
+
+<!-- real-analytic-decidable-20261207:start -->
+### RealAnalyticSolutionsOneComplexVariableDecidable
+Hilbert's tenth problem with constant z over real-analytic functions of one complex variable is decidable. A real-analytic solution exists iff some member of a finite computable tree of subvarieties satisfies the regular-part holomorphic-germ criterion. Real-analytic sections always lift to the normalisation, and the germ condition is decided by a sentence over R((r)) (Ax–Kochen–Ershov). The irreducible equation w² = z(y² − z + 1)² satisfies the component criterion but has only smooth, not real-analytic, solutions. Written proof, not independently audited. [Package](RealAnalyticSolutionsOneComplexVariableDecidable/)
+<!-- real-analytic-decidable-20261207:end -->
