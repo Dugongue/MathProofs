@@ -1,6 +1,6 @@
 # Post's problem for Hilbert's tenth problem: the degrees of H10 over computable fields
 
-Status: written proof, not independently audited.
+Status: written proof; internally audited by adversarial re-derivation on 2026-12-07; not human-reviewed (see the Audit section of README.md).
 
 ## 0. Conventions
 
@@ -56,6 +56,8 @@ and if $A$ is c.e., $K_A$ is computably presentable, uniformly in a c.e. index o
 
 Presentation. Fix a computable presentation of $\overline{\mathbb F}_p$ in which the degree $\deg x=[\mathbb F_p(x):\mathbb F_p]$ is computable (for instance the union of an explicit tower $\mathbb F_{p^{n!}}$ with computable embeddings). Then $K_A=\{x:\deg x\in\mathrm{Div}(N_A)\}$ is a c.e. subfield when $A$ is c.e. Enumerate it without repetition as $c_0,c_1,\dots$ (it is infinite) and define $i\oplus j$ = the index of $c_i+c_j$ and $i\otimes j$ = the index of $c_ic_j$. Both searches terminate because $K_A$ is a field. This is a computable field isomorphic to $K_A$. $\square$
 
+Audit addition (2026-12-07): the Galois data of $K_A$. $K_A$ is perfect of characteristic $p$ and algebraic over $\mathbb F_p$. Since $N_A$ is squarefree, $\mathrm{Gal}(\overline{\mathbb F}_p/K_A)\cong\prod_\ell\ell^{e_\ell}\mathbb Z_\ell\cong\prod_\ell\mathbb Z_\ell=\widehat{\mathbb Z}$; every infinite algebraic extension of $\mathbb F_p$ is PAC (Fried–Jarden, Cor. 11.2.4). So $K_A$ is **pseudo-finite** (perfect, PAC, one extension of each degree), hence bounded, and $\mathrm{Th}(K_A)$ is supersimple of SU-rank 1. The set $A$ is carried by the algebraic part, i.e. by the Steinitz number $N_A$. By Ax, $\mathrm{Th}(K_A)$ is determined by $p$ and $N_A$ and is decidable relative to $\mathrm{Div}(N_A)$; so the full first-order theory, not only H10, has the degree of $A$. This does not conflict with Ax's theorem, which is about the common theory of all (pseudo-)finite fields.
+
 ## 3. The spectrum of degrees
 
 **Theorem 3.1.** Let $\mathfrak F$ be the class of computable fields.
@@ -68,6 +70,10 @@ Presentation. Fix a computable presentation of $\overline{\mathbb F}_p$ in which
 **Corollary 3.2 (Post's problem for H10).** There are computable fields $K$ with $\mathrm{H10}(K)$ undecidable and not Turing complete; there are computable fields $K_1,K_2$ with Turing-incomparable H10 (Friedberg–Muchnik), with H10 forming a minimal pair (Lachlan–Yates), with low H10, and so on: every configuration of c.e. Turing degrees occurs. In particular "undecidable" does not imply "computably isomorphic to the halting set" for H10 over computable fields, while it does for every problem in the table of the companion package MyhillCollapseForDiophantineProblems.
 
 **Corollary 3.3.** A computable field $K$ whose H10 is undecidable but not Turing complete has no Diophantine model of $(\mathbb Z,+,\cdot)$ (a positive-existential interpretation with parameter-free formulas): such a model would give $\mathrm{H10}(\mathbb Z)\le_m\mathrm{H10}(K)$, so $\mathrm{H10}(K)$ would be $1$-complete. (Immediate; recorded because it separates "undecidable" from "interprets arithmetic" by a degree argument.)
+
+Audit addition (2026-12-07). (i) For the fields of Theorems 2.2 and 4.1, which are algebraic over the prime field, parameters do not help: algebraic parameters are eliminated from existential formulas over a field by a fixed formula (package DiophantineInterpretabilityBetweenRings, Theorem 2.2, re-derived in the audit), so these fields have no Diophantine model of $\mathbb Z$ even with parameters when H10 is incomplete. (ii) For the characteristic-$p$ fields $K_A$ the statement holds for first-order interpretations with parameters and for every $A$, including $A$ complete: $K_A$ is pseudo-finite, its theory is simple, and $\mathrm{Th}(\mathbb Z)$ has the strict order property. (iii) For general (non-algebraic) computable fields the corollary must stay parameter-free: $\mathbb Q^{rc}(t)$ ($\mathbb Q^{rc}$ the real algebraic numbers) is computable with decidable parameter-free H10, while $\mathbb Z$ is Diophantine in it with the parameter $t$ (Denef).
+
+Audit addition (2026-12-07): computable pseudo-finite field with 1-complete H10. Taking $A=K$ (the halting set) in Theorem 2.2 gives a computable pseudo-finite field of characteristic $p$ with $\mathrm{H10}$ $1$-complete (computably isomorphic to $\mathrm{H10}(\mathbb Z)$), every bounded-shape fragment decidable (only finitely many Steinitz divisors below the Lang–Weil threshold of the shape are queried), and no first-order interpretation of $\mathbb Z$ with parameters. This answers, in positive characteristic, question Q1 of the package GaloisSourcesOfUndecidability. The characteristic-$0$ version remains open.
 
 ## 4. Characteristic 0: PAC algebraic fields
 
@@ -91,6 +97,8 @@ $$V(K_A)\ne\emptyset\iff\bigvee_{H\subseteq B_M}\Big[\bigwedge_{e\in H}(e\in A)\
 The second conjunct is decidable from $H$ (Step 3), so this is a positive truth-table reduction to $A$.
 PAC: algebraic extensions of PAC fields are PAC (Fried–Jarden, *Field Arithmetic*, Cor. 11.2.5).
 Presentation: by $(*)$ and Step 3, $K_A$ is a c.e. subset of $\overline{\mathbb Q}$ when $A$ is c.e.; enumerate and present as in Theorem 2.2. $\square$
+
+Audit addition (2026-12-07): the Galois data of $T$ and $K_A$. Characteristic $0$, perfect, algebraic over $\mathbb Q$; PAC by the plane-curve criterion (Fried–Jarden, Thm. 11.2.3) applied to the construction, with the point steps made possible by Hilbert irreducibility over the finite Galois extension that splits the forbidden polynomials (Fried–Jarden, Cor. 12.2.3); absolute Galois group projective (as for every PAC field), not otherwise controlled. Neither $T$ nor $K_A$ is bounded: $TQ_e/T$ are infinitely many cyclic extensions of distinct prime degrees, and the construction does not limit the number of extensions of a given degree; for $e\notin A$, $K_AQ_e/K_A$ is cyclic of degree $\ell_e$. The non-decidability enters only through which $Q_e$ ($e\in A$) are adjoined; $\mathrm{Root}(T)$ is decidable. Unbounded PAC fields have non-simple theories (Chatzidakis 1999), so the simplicity argument used for pseudo-finite fields is not available here. The upper bound $\mathrm{H10}(K_A)\le_{ptt}A$ was re-derived in the audit, including the linear-disjointness step $TQ_H\cap N=(T\cap N)Q_H$.
 
 ## 5. Comparison: subrings of Q, rings of integers, number fields
 

@@ -1,6 +1,6 @@
 # HilbertTenthDegreesOfComputableFields
 
-**Status: written proof, not independently audited.**
+**Status: written proof; internally audited by adversarial re-derivation on 2026-12-07; not human-reviewed (see the Audit section of README.md).**
 
 Post's problem for Hilbert's tenth problem. Over computable fields, H10 takes every computably enumerable Turing degree, not only 0 and 0'. The degrees are realised by algebraic extensions of F_p, and also by PAC algebraic fields of characteristic 0. The many-one (= one-one) degrees of H10 over computable fields are classified exactly: they correspond to the c.e. positive-truth-table degrees.
 
@@ -39,5 +39,26 @@ Theorem 4.1 reuses the construction of AlgebraicFieldsHilbertTenthSpectrum Theor
 ## Credits
 
 Myhill, Post, Friedberg, Muchnik, Rogers, Soare (degree theory); Fried–Jarden (PAC fields); Lang–Weil, Cafure–Matera; Eisenträger–Miller–Park–Shlapentokh, Kramer–Miller, Miller (H10 over subrings of Q); Koymans–Pagano and Alpöge–Bhargava–Ho–Shnidman (rings of integers); Bhargava–Burungale (Z Diophantine in Q, used where stated). The PAC construction extends the package AlgebraicFieldsHilbertTenthSpectrum.
+
+## Audit (2026-12-07)
+
+Internally audited by adversarial re-derivation on 2026-12-07; not human-reviewed. Each statement was first tested against Ax (theory of pseudo-finite fields), Fried–Jarden (PAC elementary equivalence), Chatzidakis–van den Dries–Macintyre and Chatzidakis (simplicity iff boundedness for PAC fields) and Jarden–Shlapentokh, "On decidable algebraic fields" (arXiv 1502.03885, read), then re-derived.
+
+| # | Verdict | Literature |
+|---|---|---|
+| 1.1 | VERIFIED | CLASSICAL ingredients (Rogers, Myhill) |
+| 2.1 | VERIFIED-MODULO [Lang–Weil with explicit constant, Cafure–Matera 2006; source not read] | FOLKLORE-LIKELY |
+| 2.2 | VERIFIED | FOLKLORE-LIKELY |
+| 3.1, 3.2 | VERIFIED | NOT-FOUND-IN-LITERATURE in this form |
+| 3.3 | VERIFIED; strengthened (parameters allowed for algebraic fields; first-order interpretations excluded for the characteristic-p fields) | immediate |
+| 4.1 | VERIFIED-MODULO [Fried–Jarden Cor. 12.2.3, Thm. 11.2.3, Cor. 11.2.5; book not re-read] | NOT-FOUND-IN-LITERATURE |
+| 5.1 | CONDITIONAL on Bhargava–Burungale; the EMPS comparison is quoted second-hand | — |
+
+Findings.
+- The fields K_A = F_p^(N_A) of Theorem 2.2 are **pseudo-finite** (N_A squarefree, so the absolute Galois group is the product of the Z_ℓ, i.e. Ẑ). The set A is carried by the Steinitz number; by Ax the whole first-order theory, not only H10, has the degree of A. No conflict with Ax, whose decidability statement concerns the common theory of all pseudo-finite fields.
+- With A the halting set this is a **computable pseudo-finite field whose H10 is 1-complete, with all bounded-shape fragments decidable and no first-order interpretation of Z even with parameters**. This answers question Q1 of GaloisSourcesOfUndecidability in positive characteristic; characteristic 0 is still open.
+- The characteristic-0 fields T, K_A of Theorem 4.1 are PAC but **not bounded**, so their theories are not simple (Chatzidakis 1999); interpretability of Z in them with parameters is excluded only when H10 is incomplete (Cor. 3.3).
+- Corollary 3.3 must stay parameter-free for non-algebraic fields: Q^rc(t) has decidable parameter-free H10 but Z is Diophantine in it with the parameter t.
+- No statement was found false.
 
 Files: Proof.md.
