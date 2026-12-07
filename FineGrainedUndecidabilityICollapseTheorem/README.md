@@ -1,6 +1,6 @@
 # Fine-grained undecidability in algebra and logic. Part I: the Collapse Theorem
 
-**Status: written synthesis with proofs or exact pointers, not independently audited.** Results marked "assuming Bhargava–Burungale (arXiv 2611.16130)" use that Z is Diophantine in Q; results on product systems are conditional on Sun's universal system (arXiv 2609.01594).
+**Status: written synthesis with proofs or exact pointers; the underlying packages were internally audited by adversarial re-derivation on 2026-12-07 (Section 9a of Proof.md); not human-reviewed.** The audit changed parts A1, A3 and A4 as shown in the table below. Results marked "assuming Bhargava–Burungale (arXiv 2611.16130)" use that Z is Diophantine in Q; results on product systems are conditional on Sun's universal system (arXiv 2609.01594).
 
 Full text: [Proof.md](Proof.md). Part II: [FineGrainedUndecidabilityIIGenuinePartitions](../FineGrainedUndecidabilityIIGenuinePartitions/).
 
@@ -14,10 +14,10 @@ On the creative problems, no. One theorem (Theorem A) with nine parts, each with
 
 | Part | Candidate tier | Collapse | Input needed |
 |---|---|---|---|
-| A1 | 1-, m-, tt-, T-degree, computable isomorphism type | every creative problem ≅ halting set | M1: Myhill + padding |
-| A2 | generic / coarse / density behaviour | every c.e. profile occurs under some encoding; a c.e. problem has this property iff it is creative | M1 (cylinder spectrum) |
-| A3 | hard cores | none exist | only "c.e." |
-| A4 | randomness of the solvability probability Ω | left-c.e., ≡_wtt the problem, never random | only "c.e." + Kučera–Slaman |
+| A1 | 1-, m-, tt-, T-degree, computable isomorphism type | every creative problem ≅ halting set | M1: Myhill (padding not needed) |
+| A2 | generic / coarse / density behaviour (constructed encodings only; nothing is claimed for standard coefficient-list encodings) | every c.e. profile occurs under some encoding; a c.e. problem has this property iff it is creative | M1 (cylinder spectrum) |
+| A3 | hard cores | no c.e. family is one (non-c.e. hard sets of no-instances do exist) | only "c.e." |
+| A4 | randomness of the solvability probability Ω | left-c.e., Turing-equivalent to the problem, never random when the code has computable measure | only "c.e." + Kučera–Slaman; known in substance (Bienvenu–Downey 2009) |
 | A5 | information content of answer sequences | supremum exactly 2 log n | M1 (m-degree invariant) |
 | A6 | which no-instances a theory refutes | pairs (P, refuted part) are effectively inseparable, all computably isomorphic | M2: Muchnik–Smullyan + a provable backward half (precise hypothesis given; false without it) |
 | A7 | weakest theory proving completeness | a property of the definition; only Π₂ strength matters | M3: Gödel II + conservation |

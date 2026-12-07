@@ -61,9 +61,11 @@ Outside 𝒮 (no Σ₁ upper bound known): H10 over C⁰ and C^k rings of compac
 
 (A2) *Generic and coarse behaviour.* For every c.e. X there is an encoding ε with ε⁻¹(P) ∖ R = r(X), where R is the set of squares and r enumerates its complement. Hence, for every invariant ι that is stable under spreading over R (densities, generic computability and its bound α, coarse and γ-coarse computability, absolute generic undecidability), the values of ι over all encodings of P are exactly {ι(X) : X c.e.}. Conversely a c.e. problem with this property for X = K is creative.
 
-(A3) *Hard cores.* No infinite c.e. family of instances is a hard core: every one contains an infinite decidable subfamily on which P is constant.
+(A3) *Hard cores.* No infinite c.e. family of instances is a hard core: every one contains an infinite decidable subfamily on which P is constant. (Corrected: this is a statement about c.e. families only. Every undecidable c.e. problem has an infinite non-c.e. set of no-instances on which every correct partial algorithm halts only finitely often, so "hard cores do not exist" is false without the restriction.)
 
-(A4) *Randomness.* For every encoding by a computable-measure prefix code, Ω(P) is left-c.e., Ω(P) ≡_wtt P, and Ω(P) is not Martin-Löf random.
+(A4) *Randomness.* For every encoding by a prefix code of computable measure, Ω(P) is left-c.e., P ≤_wtt Ω(P), Ω(P) ≡_T P, and Ω(P) is not Martin-Löf random. (Corrected: an earlier version claimed Ω(P) ≡_wtt P. The argument gives approximations of Ω(P) with bounded use, not its binary digits, so Ω(P) ≤_wtt P is not proved; nothing here uses more than ≡_T. The hypothesis that the code has computable measure is essential and is what separates Ω(P) from Chaitin's Ω: there are decidable prefix codes whose measure is random. The non-randomness statement is known in substance: Bienvenu–Downey, STACS 2009.)
+
+The encodings in (A2) are constructed ones (a computable isomorphism with K followed by spreading over the squares). (A2) says nothing about the standard coefficient-list encodings of polynomials; statements about those are the fixed-shape results of Part II.
 
 (A5) *Information.* The information profile of P has supremum exactly 2 log n: every member is ≤ 2 log n + O(1), and some member is ≥ 2 log n − O(1) infinitely often.
 
@@ -83,7 +85,7 @@ Parts (A1)–(A5) and (A9) are collapses of the yes-set; (A6)–(A8) are collaps
 
 **Lemma 5.1 (padding; MyhillCollapseForDiophantineProblems, Lemma 1.2).** A c.e. P with K ≤_m P and a padding function is a cylinder, 1-complete, and computably isomorphic to K. Every member of 𝒮 has padding: fresh unknowns y_i = 0 (this changes neither the number of products nor any other fragment parameter); barycentric subdivision for degree-set and PL inputs; w ↦ w(aa⁻¹)ⁿ for words. H10 over every integral domain is a cylinder and closed under positive Boolean combinations (HilbertTenthDegreesOfComputableFields, Lemma 1.1).
 
-*Proof of (A1).* Lemma 5.1 and Myhill's isomorphism theorem. ∎
+*Proof of (A1).* A c.e. set P with K ≤_m P is creative, hence 1-complete (Myhill 1955), hence computably isomorphic to K by Myhill's isomorphism theorem. (Corrected: padding is not needed for this; Lemma 5.1 matters only for the non-creative cylinders, such as H10 over fields of intermediate degree, to which the cylinder spectrum of (A2) also applies.) ∎
 
 *Proof of (A2).* EncodingSpectraOfCylinders, Theorem 1: for a cylinder A the spectrum of any spreading-stable ι over all encodings is {ι(X) : X ≤_m A}; for creative A this is {ι(X) : X c.e.}. The converse is Corollary 2 there. Specific realisations (a generically computable encoding, an absolutely generically undecidable but coarsely computable encoding, a non-coarsely-computable encoding) are in EncodingSpectraOfUndecidableProblems, Corollary 4. ∎
 
@@ -95,7 +97,7 @@ So M1 alone gives (A1), (A2) and (A5). The general form is: *every invariant tha
 
 *Proof of (A3).* An infinite c.e. family contains an infinite decidable subfamily; intersect with P or with its complement (EncodingSpectraOfUndecidableProblems, Prop. 7). Only "P c.e." is used. ∎
 
-*Proof of (A4).* Ω(P) is the measure of a c.e. subset of a prefix code of computable measure. Left-c.e.ness and wtt-equivalence are direct; non-randomness uses the Kučera–Slaman theorem and a boosting argument (SolvabilityProbabilitiesAreNotRandom, Theorems 1–2). Only "P c.e." is used. ∎
+*Proof of (A4).* Ω(P) is the measure of a c.e. subset of a prefix code of computable measure. Left-c.e.ness, P ≤_wtt Ω(P) and Ω(P) ≤_T P are direct; non-randomness uses the Kučera–Slaman theorem and a boosting argument (SolvabilityProbabilitiesAreNotRandom, Theorems 1–2). Only "P c.e." is used. ∎
 
 (A3) and (A4) therefore do not distinguish creative problems from c.e. problems of intermediate degree, such as H10 over the computable fields of HilbertTenthDegreesOfComputableFields. They are collapses of the whole c.e. class, not consequences of completeness.
 
@@ -148,7 +150,7 @@ Whether every array noncomputable c.e. degree is realised by an H10 whose profil
 | (A1) degree | degree tiers among Σ₁-complete problems | degrees below 0′ for H10 over computable fields (every c.e. degree); levels above Σ₁; unknown upper bounds (Σ¹₁) | Part II, §§2–3 |
 | (A2) encodings | generic/coarse tiers over arbitrary encodings | generic decidability at a fixed shape (height boxes); the undecidability locus UL, a cone invariant under the integral affine group | GenericDecidabilityAtFixedShape; Part II, §5 |
 | (A3) hard cores | immunity-type cores | the undecidability locus as the minimal Zariski-closed sufficient set | GenericDecidabilityAtFixedShape, Theorem 3 |
-| (A4) Ω | randomness of the solvability probability | wtt-degree of Ω (equal to that of H10); randomness only via non-computable-measure codes | SolvabilityProbabilitiesAreNotRandom |
+| (A4) Ω | randomness of the solvability probability | Turing degree of Ω (equal to that of H10); randomness only via non-computable-measure codes | SolvabilityProbabilitiesAreNotRandom |
 | (A5) information | information tiers among Σ₁-complete problems | the four-level ladder log n / log n + o(log n) / 2 log n / n − O(log n), the last for Σ₂- and Π₂-hard variants | SolvabilityProbabilitiesAreNotRandom |
 | (A6) instance profile | profiles as invariants of problems | the ε₀ consistency rank of single instances (invariant under EA-provable reductions, the same for every EA-provably complete problem) | InstanceProfilesOfUndecidableProblems, Theorem 13 |
 | (A7) provable completeness | tiers of the yes-set | tiers of definitions: H10 vs H10_T (Con(T) ≤ cost ≤ RFN_Σ₁(T)); Denef's Pell-torus reduction provable in EA, not in IΔ₀ | ProvableReductionsBetweenUndecidableProblems |
@@ -186,6 +188,17 @@ Every statement quoted in two packages was compared. Findings:
 **C8 (unverified dependency, flagged).** The 1-completeness of H10 over C^ω(M) and Nash rings uses the Coste–Ruiz–Shiota approximation in a C¹ topology (MyhillCollapseForDiophantineProblems, Prop. 3.5, "Reliance"). Every downstream use (InstanceProfiles Remark 5, the table of Section 3) inherits this reliance; none states it as unconditional beyond that.
 
 Checks passed (statements quoted twice with matching hypotheses): the Bhargava–Burungale assumption is named at every use of H10(Q) and Q((t)); Sun's product system is marked conditional at every use (Myhill, Thresholds, Encoding, Generic, Instance, Logical form); the Σ₃/Σ₄ completeness of "H10 decidable / Turing complete" over computable fields is used only with the family K_{f(a)} of HilbertTenthDegreesOfComputableFields, Theorem 2.2, which is uniform as required; the c.e.-degree realisation theorem is quoted consistently in four packages (Degrees, Interpretability Cor. 2.3, Galois sources Remark (a), AlgebraicFieldsHilbertTenthSpectrum Result 4); the threshold θ = 3 for C⁰ germs is quoted identically (Myhill table, Thresholds Law 2).
+
+## 9a. Audit of 2026-12-07
+
+The packages this part rests on were audited by adversarial re-derivation (each statement was first attacked, then its proof re-derived, with cited theorems read at the source where possible). This is an internal audit, not human review. Each audited package carries its own verdict table. Over the whole collection: about 208 statements, of which 112 re-derived in full, 53 verified modulo a cited theorem (23 with the source read), 31 gaps repaired, 4 gaps left open, 8 statements false as written and corrected.
+
+Changes to this part: (A1) proof (padding redundant), (A3) scope, (A4) wtt-equivalence weakened to Turing equivalence, and the remark on constructed encodings after (A4). Findings on the collapse side:
+
+- All generic-case, coarse and density results concern constructed encodings. The constant-term lines use a natural numbering, but the polynomial comes from the DPRM theorem (Putnam 1960).
+- The nearest prior statement of the proof-theoretic collapse (A6) is Pour-El and Kripke (1967), on recursive isomorphisms of theories preserving provability and refutability, resting on Smullyan and Muchnik. The form for pairs (yes-instances, refuted instances) of Diophantine problems was not found; it is a short corollary.
+- A consequence stated in LogicalFormOfDecidabilityQuestions, "every open question in the table is Σ₃ or Π₃", was false (the fragment dichotomy is Π₄); corrected there to questions about a single problem.
+- The Myhill table: each row is exactly as strong as its Σ₁ upper bound plus its reduction from the halting set; hardness of H10 over C[z] is Denef's theorem and is unconditional.
 
 ## 10. Relation to the literature
 
