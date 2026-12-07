@@ -6135,3 +6135,9 @@ For the three-product stratum γpq = L(x) + c₁, Q₃(x) = αp + βq + c with t
 ### SecondSectionsOfNodalEllipticSurfaces
 Every nodal Weierstrass elliptic surface over P^1, of any degree N, has a smooth section disjoint from its zero section, so the family of once-punctured fibres has a continuous section despite infinite monodromy. The proof writes down an explicit nodal surface with an integral holomorphic section and transports it through the connected space of nodal Weierstrass data. Any such section has class O + N F + v with v orthogonal to O and F and v^2 = -2N, and for very general surfaces of degree at least 2 it is necessarily non-holomorphic. Written proof, not independently audited. [Package](SecondSectionsOfNodalEllipticSurfaces/)
 <!-- second-sections-nodal-elliptic-20261207:end -->
+
+
+<!-- smooth-all-fibre-dims-20261207:start -->
+### SmoothSolutionsAllFibreDimensions
+Stratified smoothing (Lemma R) for sections of algebraic families over the complex line is proved in every fibre dimension, by trading a continuous section for one of an auxiliary curve-fibred subfamily that is connected inside each fibre component and applying the fibre-dimension-one smoothing. Consequently a system over Q̄[z] is solvable in smooth functions of one complex variable iff the holomorphic-germ criterion holds, and Hilbert's tenth problem over C^∞(C) with the constant z is decidable. Written proof, not independently audited. [Package](SmoothSolutionsAllFibreDimensions/)
+<!-- smooth-all-fibre-dims-20261207:end -->
