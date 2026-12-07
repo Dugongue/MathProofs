@@ -6316,3 +6316,9 @@ A computable polynomial ring K[T] over an infinite multiquadratic field has a 1-
 ### SemialgebraicSectionPrincipleScopeAndSmoothFailure
 The semialgebraic section principle, which would make Hilbert's tenth problem over C^k function rings Σ₁, is false for C^∞: y² = x g² with y(1) = 1 has a smooth solution on [−1,1] and no Nash solution. It holds for families with finite fibres (every continuous section is then semialgebraic) and for semialgebraically locally trivial families. The open part is confined to the degeneration strata. The package also gives an upper-bound criterion and a placement table of function rings between Σ₁ and Σ¹₁. Written proof, not independently audited. [Package](SemialgebraicSectionPrincipleScopeAndSmoothFailure/)
 <!-- section-principle-scope-20261207:end -->
+
+
+<!-- weihrauchh10-20261207:start -->
+### WeihrauchDegreesOfDiophantineDecisionAndSearch
+Weihrauch classification of Diophantine decision and search. Over Z the list version of decision is LPO and its parallelisation lim, while one discrete system is strictly weaker; over entire functions on C^2 with one entire parameter, decision is chi_{Pi^1_1} and search is choice on Baire space, and the two are incomparable. Systems with exactly the halting set as solvable instances can have no hyperarithmetical search, and the witness subring of an omega-model is positive-existentially closed iff the model contains paths of computable ill-founded trees. Internally audited, not human-reviewed. [Package](WeihrauchDegreesOfDiophantineDecisionAndSearch/)
+<!-- weihrauchh10-20261207:end -->
