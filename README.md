@@ -6021,3 +6021,9 @@ For circle bundles N over Σ_g × T^{2k} with Euler class e = m[Σ] + ω₀ + (m
 
 For every algebraic torus over C(z), split or twisted and of any rank, the Zariski closure of an entire section is a C(z)-coset of a subtorus (a Borel theorem on finite ramified coverings plus Galois descent and Steinberg's theorem). Consequently Diophantine definitions over the entire functions whose witnesses lie on tori are never rigid and cannot define the exponential set {(c, e^{cz})}; decidability of entire points on cosets of rank ≥ 2 twisted tori stays open. Written proof, not independently audited. [Package](EntireSectionsOfTwistedToriAreCosets/)
 <!-- twisted-tori-cosets-20261207:end -->
+
+
+<!-- continuous-germs-plane-20261207:start -->
+### ContinuousGermProblemsInThePlane
+Hilbert's tenth problem for germs at 0 in R^2 of continuous functions is decidable. The missing radial triviality comes from Coste's triviality theorem for semialgebraic families of functions (one-dimensional target), and the limit at the apex is handled by a shrinking tube parameter with the radius small compared with the tube. Together with undecidability for n >= 3 this settles the continuous germ dichotomy; semialgebraic witnesses suffice. Written proof, not independently audited. [Package](ContinuousGermProblemsInThePlane/)
+<!-- continuous-germs-plane-20261207:end -->
