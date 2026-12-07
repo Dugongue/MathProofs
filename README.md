@@ -5885,3 +5885,9 @@ Constraints at an atom for positive transitive operators on Banach lattices: str
 ### HomogeneousGermProblemsInThePlane
 For polynomial systems invariant under a positively weighted scaling, C^k germ solvability at 0 ∈ Rⁿ is equivalent to solvability on the weighted unit sphere (given a weight condition for k ≥ 1). In the plane the sphere is a nonsingular curve, so these germ problems are decidable. The known undecidable construction for n ≥ 3 lies in this class, which gives a decidable/undecidable dichotomy at n = 2 versus n ≥ 3 inside it. General plane germ problems remain open. Written proof, not independently audited. [Package](HomogeneousGermProblemsInThePlane/)
 <!-- homogeneous-germs-plane-20261207:end -->
+
+
+<!-- hyperbolic-polynomial-sections-20261207:start -->
+### PolynomialSectionsOfHyperbolicCurveFamilies
+Polynomial solutions lying on a hyperbolic curve family over Q̄(z) have computably bounded degree (effective Mordell on an étale genus ≥ 2 cover in the non-isotrivial case, Riemann–Hurwitz in the isotrivial case), so their existence is decidable. Combined with the classification of entire solutions and of entire Pell solutions, Hilbert's tenth problem over entire functions is decidable for systems whose generic fibre has dimension ≤ 1, conditional on cited effective theorems. Written proof, not independently audited. [Package](PolynomialSectionsOfHyperbolicCurveFamilies/)
+<!-- hyperbolic-polynomial-sections-20261207:end -->
