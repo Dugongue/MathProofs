@@ -5753,3 +5753,9 @@ Union lemma for mapping degree sets: for n ≥ 4, surgery on M_1#M_2 realising �
 ### SectionsOverTheSphereWithOneDegeneration
 Continuous sections of complex algebraic families over P¹ with at most one degenerate fibre: a section exists iff a Milnor-tube loop class lies in the image of a monodromy-fixed Milnor-fibre component; decidable for LERF fibre groups, in particular for every family of relative dimension 1. Two degenerate fibres (twisted coset conjugacy) and higher genus bases remain open. Written proof, not independently audited. [Package](SectionsOverTheSphereWithOneDegeneration/)
 <!-- sections-sphere-one-degeneration-20261207:end -->
+
+
+<!-- positive-transitive-hilbert-lattices-20261207:start -->
+### PositiveTransitiveOperatorsOnHilbertLattices
+Invariant subspaces for positive operators on Hilbert lattices: a positive operator locally quasinilpotent at an atom always has a nontrivial closed invariant subspace; hence (using Hexagon 2612.00658, Thm 1.1) a Hilbert lattice of dimension ≥ 2 carries a positive quasinilpotent operator without nontrivial closed invariant subspaces iff it is separable and atomless. The 2612.00658 operator lies in a simple non-unital AF algebra with K₀ = ℤ[1/2] containing no nonzero compacts. Positive transitive operators on ℓ² remain open. Written proof, not independently audited. [Package](PositiveTransitiveOperatorsOnHilbertLattices/)
+<!-- positive-transitive-hilbert-lattices-20261207:end -->
