@@ -5747,3 +5747,9 @@ C^k restriction criterion at double points y² = xⁿu(x) (even/odd parts agains
 ### DegreeSetUnionsOverAsphericalTargets
 Union lemma for mapping degree sets: for n ≥ 4, surgery on M_1#M_2 realising π₁ = π₁M_1 × π₁M_2 gives D(M,N) = D(M_1,N) ∪ D(M_2,N) for every closed aspherical target N with π₁ not virtually abelian, so such targets' degree sets are closed under unions, sums and negation. A half-cofinite degree set H = Z_{≤0} ∪ D(X,X) (X a torus mapping torus, x⁴ − x + 1) with H ∪ −H = Z, outside all previously known classes. Z_{≤1} remains open. Written proof, not independently audited. [Package](DegreeSetUnionsOverAsphericalTargets/)
 <!-- degree-set-unions-aspherical-20261207:end -->
+
+
+<!-- sections-sphere-one-degeneration-20261207:start -->
+### SectionsOverTheSphereWithOneDegeneration
+Continuous sections of complex algebraic families over P¹ with at most one degenerate fibre: a section exists iff a Milnor-tube loop class lies in the image of a monodromy-fixed Milnor-fibre component; decidable for LERF fibre groups, in particular for every family of relative dimension 1. Two degenerate fibres (twisted coset conjugacy) and higher genus bases remain open. Written proof, not independently audited. [Package](SectionsOverTheSphereWithOneDegeneration/)
+<!-- sections-sphere-one-degeneration-20261207:end -->
