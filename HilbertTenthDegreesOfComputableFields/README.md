@@ -13,7 +13,7 @@ Post's problem for Hilbert's tenth problem. Over computable fields, H10 takes ev
 | 2.2 | For every c.e. A there is a computable algebraic extension K_A of F_p with H10(K_A) ≡_ptt A and ≡_1 PB(A), uniformly | PROVED |
 | 3.1 | Degrees of H10 over computable fields: Turing (and tt) degrees = exactly the c.e. degrees; 1-degrees = {PB(A) : A c.e.}, order-isomorphic to the c.e. ptt-degrees | PROVED |
 | 3.2 | Post's problem for H10: computable fields with H10 undecidable and incomplete, incomparable pairs, minimal pairs, low H10, ... | PROVED (corollary) |
-| 3.3 | A computable field with H10 of intermediate degree has no Diophantine model of Z | PROVED (immediate) |
+| 3.3 | A computable field with H10 of intermediate degree has no parameter-free Diophantine model of Z (with parameters too if the field is algebraic over its prime field; not in general: Q^rc(t) with the parameter t) | PROVED (immediate) |
 | 4.1 | Characteristic 0: a computable PAC algebraic field T with decidable root set and coding fields Q_e of distinct prime degrees; K_A = T·Q_A has H10 ≡_ptt A, is PAC and computably presentable for c.e. A | PROVED (reuses Theorems 3, 4 of AlgebraicFieldsHilbertTenthSpectrum) |
 | 5.1 | Assuming Bhargava–Burungale (arXiv 2611.16130): Z is Diophantine in every subring of Q, so every computably presentable subring of Q has 1-complete H10. Subrings of Q cannot solve Post's problem | PROVED (assuming BB) |
 | 6 | No intermediate degrees for finitely generated rings and fields | CONJECTURE |
