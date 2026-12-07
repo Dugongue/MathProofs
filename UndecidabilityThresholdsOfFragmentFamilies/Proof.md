@@ -68,10 +68,10 @@ For deg f ≤ B, σ|M_f involves only the τ_m with q_m ≤ B and the ρ_n with 
 
 | Family and grading | Dec. | Undec. | Gap | Source / status |
 |---|---|---|---|---|
-| H10(Z), unknowns | v = 1 (all degrees) | v ≥ 11 (Sun, Sci. China Math. 2021); over N, v ≥ 9 (Matiyasevich, in Jones 1982) | 2 … 10 | KNOWN |
+| H10(Z), unknowns | v = 1 (all degrees) | v ≥ 11 (Sun, Sci. China Math. 2021); over N, v ≥ 9 (Matiyasevich, in Jones 1982). Audit note: Sun's later preprint arXiv 2609.01594 claims 9 unknowns over Z and 8 over N; not refereed, not used here | 2 … 10 | KNOWN |
 | H10(Z), one equation, degree | d ≤ 2, any number of unknowns (Siegel 1972; Grunewald–Segal) | d ≥ 4 (DPRM + Skolem's reduction) | d = 3 | KNOWN |
 | H10(Z), pairs (degree, unknowns) | (d, 1), (1, v), (2, v); (3, 2) for absolutely irreducible cubics (Baker–Coates, Poulakis) | over N: (4, 58), (8, 38), …, (1.6·10^45, 9) (Jones 1982); over Z: (8, 174), …, (d, 11) | the region between | KNOWN (survey: Gasarch, "Hilbert's tenth problem for fixed d and n") |
-| Product systems H_n (constraints l·l′ = l″) | n ≤ 2 | n ≥ 99 | 3 … 98 | CONDITIONAL on Sun's system (ProductThresholdSignSavings); free H_3 decidable (FreeThreeProductSystemsDecidable) |
+| Product systems H_n (constraints l·l′ = l″) | n ≤ 2 (project package TwoProductSystemsDecidable, not independently audited) | n ≥ 99 (project derivation from Sun's preprint; another project package derives 107; neither number is stated by Sun) | 3 … 98 | CONDITIONAL on Sun's system (ProductThresholdSignSavings); free H_3 decidable (FreeThreeProductSystemsDecidable). Unconditionally H_n is undecidable for some n (Jones + Skolem reduction) |
 | Quadratic systems Q_k (k quadratic equations) | k = 1 | k ≥ 51 | 2 … 50 | CONDITIONAL on Sun |
 | H10(Q), unknowns | v = 1 | v ≤ 11(1 + w_BB) (Law 6) | 2 … | BB; v = 2 is the rational-points-on-curves problem |
 | H10(O_K), unknowns | v = 1 | finite (Law 6 with the Koymans–Pagano / Alpöge–Bhargava–Ho–Shnidman definitions) | explicit value not computed | KNOWN ingredients |
