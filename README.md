@@ -6510,3 +6510,9 @@ Assembles from the literature (Koymans–Pagano, Eisenträger, Pheidas and other
 ### PseudoFiniteAndOmegaFreeFieldsWithoutArithmetic
 A computable pseudo-finite field of characteristic 0 with 1-complete H10, supersimple theory and every bounded fragment decidable, built from a recursive pseudo-finite field of Jarden–Shlapentokh with explicit detector polynomials. Every abelian extension of Q^tr(√−1) is ω-free PAC, hence NSOP_1, so the earlier computable PAC fields with 1-complete H10 or a Σ1-complete fragment interpret no Z at all, linked or unlinked. Fields between Q and Q((t)) inherit the projective point problem of Q exactly, and, assuming Bhargava–Burungale, the purely transcendental ones and those built from curves with infinitely many points define Z parameter-free; curves of genus at least 2 stay open. Written proof, not independently audited. [Package](PseudoFiniteAndOmegaFreeFieldsWithoutArithmetic/)
 <!-- breadth-psf-20261207:end -->
+
+
+<!-- expshift-20261207:start -->
+### ExponentialAndDoubleShiftRungsOverEntireFunctions
+Hilbert's tenth problem over the ring of entire functions becomes undecidable with a named e^z, e^{h(z)} or sin z: divisibility by z - c puts the complex exponential field on the constants, and Laczkovich proved its existential theory undecidable. Two shifts f(z+1), f(z+tau) with tau irrational have only exponentials as common eigenfunctions, which gives the same conclusion and the family (c, e^{cz}). One shift stays open, with the exact obstruction and four sufficient conditions. Written proof, not independently audited. [Package](ExponentialAndDoubleShiftRungsOverEntireFunctions/)
+<!-- expshift-20261207:end -->
