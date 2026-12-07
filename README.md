@@ -6474,3 +6474,9 @@ H10 over entire functions on C^2 with z_1, z_2, s(z_1), s(z_2) is Sigma^1_1-comp
 ### ReflectionCostOfProvabilityReductions
 Reducing Hilbert's tenth problem to "T proves this equation solvable" inside a theory S costs exactly uniform Sigma_1-reflection for T, for every faithful reduction (one where S knows T sees the forward implication instance by instance); the exact obstruction for unfaithful reductions is isolated and the general case left open. Also: base theories of the main reductions (encoding layer in IDelta_0, MRDP step in EA) and consistency ranks of refutable instances with height the Pi_1-ordinal of T under an explicit conservation hypothesis. Written proof, not independently audited. [Package](ReflectionCostOfProvabilityReductions/)
 <!-- depth-rfn-20261207:end -->
+
+
+<!-- generic-std-20261207:start -->
+### GenericDecidabilityOfStandardEncodings
+Generic-case Hilbert tenth problem over Z for the standard height-box encoding at fixed number of unknowns n and degree d. The density of everywhere locally solvable equations is zero exactly for one unknown and for quadratics in two unknowns (where 100% are locally obstructed) and positive otherwise; for n > (d-1)2^d, van Ittersum's quantitative Birch theorem makes the problem generically decidable unconditionally by an explicit search bound; two unknowns with degree at least 4 and the middle range stay open. Written proof, not independently audited. [Package](GenericDecidabilityOfStandardEncodings/)
+<!-- generic-std-20261207:end -->
