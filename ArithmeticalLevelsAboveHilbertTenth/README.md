@@ -21,6 +21,10 @@ H10 itself is Σ1-complete wherever it is undecidable in this series (package My
 
 KNOWN: Davis's 1972 theorem, the classical index sets (Soare), Matiyasevich's single-fold exponential representations and the finite-fold problem, Löh–Uschold. New here (not found in the literature): the exact placements 1.1–1.2 and 1.4, the observation that solution counting and value counting separate exactly at the finite-fold problem, the degree-set transfer (under U), and Theorem 4.1. Theorem 4.1 uses the uniform family of HilbertTenthDegreesOfComputableFields.
 
+## Update (later packages)
+
+The finite-fold problem is described here as open. A 2026 preprint announces a proof that every c.e. set has a single-fold Diophantine representation over N, with a simplified proof by Cantone–Omodeo (arXiv 2611.38234); neither is checked here. If accepted, 1.2 gives: "infinitely many integer solutions" is Π2-complete, and "exactly k solutions" over N is D_2-complete; over Z the D_2 statement still needs a single-fold passage from N to Z. The consequences, the unconditional versions over polynomial rings D[T] (Miller–Shlapentokh), and the levels over other rings are in SolutionCountLevelsUnderSingleFoldRepresentations and InfinitelyManyPointsAcrossRings. Open question 1 below is answered under that hypothesis (not c.e.; Π1-hard); no unconditional Π1-hardness construction was found there (Davis-style products do not give one).
+
 ## Weakest step
 
 Hypothesis (U): we did not check that the topological constructions behind the one-signed degree-set theorem (Sullivan realisation, aspherical blocks, connected sums) are algorithmic. Without (U) only the upper bounds and the uniform-membership result survive. Theorem 1.0 is cited from a secondary account of Davis's paper; the original was not read.
