@@ -6558,3 +6558,9 @@ On smooth or real-analytic functions on the plane with z and d/dzbar, any named 
 ### ShiftCoupledSequenceRingsExactLevels
 Exact complexity of Hilbert's tenth problem for sequence rings A^N with the shift. Over C (and any algebraically closed field) it is decidable, which is known from the effective difference Nullstellensatz of Ovchinnikov–Pogudin–Scanlon. Over Z_p, and over the Witt vectors over Z_p with F and V, it is Pi^0_1-complete, because a Turing tape fits in a p-adic coordinate and Hooper's immortality problem reduces to it. Over R, Q and real algebraic numbers it is Sigma^1_1-complete, by an Archimedean four-squares countdown. Written proof, not independently audited. [Package](ShiftCoupledSequenceRingsExactLevels/)
 <!-- shift-levels-20261207:end -->
+
+
+<!-- rank-one-surfaces-20261207:start -->
+### RankOneSurfacesOverPolynomialRings
+H10 over C[z] in fibre dimension 2: components T x G_m (one Pell-type integer, one free constant) are decidable, as are all two-dimensional tori of rank at most 1 and all products of two affine curves except products of two rank-one tori (which contain two-variable integer equations). The key input is a Baker-method lemma deciding one-integer exponential-polynomial equations in two bases (Bi-Skolem for rank-2 root groups); T x G_m contains all such instances, and T x G_m^2 (fibre dimension 3) already contains the open order-5 Skolem configuration. Written proof, not independently audited. [Package](RankOneSurfacesOverPolynomialRings/)
+<!-- rank-one-surfaces-20261207:end -->
