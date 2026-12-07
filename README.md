@@ -6087,3 +6087,9 @@ Continuous sections of algebraic curve families over projective curves with infi
 ### CircleBundlesOverSurfaceTimesTorusDegreeClassification
 Complete classification of circle bundles over a hyperbolic surface times a torus by degree-set finiteness: D(M,N) is finite for every source iff the torus part of the Euler class is nondegenerate and its top power is nonzero; in every other case (including all degenerate torus parts) shear-and-scale maps give self-maps of unbounded degree. Consequently no such bundle realises the set of integers at most 1 as a mapping degree set; partial extension to products of two surfaces times a torus. Written proof, not independently audited. [Package](CircleBundlesOverSurfaceTimesTorusDegreeClassification/)
 <!-- circle-bundles-classification-20261207:end -->
+
+
+<!-- continuous-germs-surface-singularities-20261207:start -->
+### ContinuousGermProblemsOnSurfaceSingularities
+Hilbert's tenth problem for germs of continuous functions at any point of a semialgebraic set of local dimension at most 2 (cone vertices, crossing sheets, umbrellas) is decidable, via the local conic structure and a graph-valued triviality lemma for families of maps onto the link. Together with the cone construction transported by an integer projection, this gives a local dimension dichotomy: decidable at points of local dimension at most 2, undecidable at nonsingular points of dimension at least 3. Written proof, not independently audited. [Package](ContinuousGermProblemsOnSurfaceSingularities/)
+<!-- continuous-germs-surface-singularities-20261207:end -->
