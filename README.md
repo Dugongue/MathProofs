@@ -5574,3 +5574,9 @@ The first version of [PolynomialMappingDegreeSets](PolynomialMappingDegreeSets) 
 <!-- chatelet-function-fields-20261206:start -->
 - [Châtelet surfaces over global function fields, and undecidability of rational points](ChateletFunctionFields/README.md). The Hasse principle for Châtelet surfaces y² − az² = P(x) with P an irreducible quartic over global function fields of odd characteristic, by an elementary descent, a fibration into two-quadric intersections in P⁵, and Tian's theorem; with it, Poonen's 2009 undecidability of rational points on projective varieties holds over these fields. Informal, for review, not independently audited.
 <!-- chatelet-function-fields-20261206:end -->
+
+<!-- bilinear-four-left-unknowns:start -->
+### Integer bilinear systems with four left unknowns
+
+[BilinearFourLeftUnknowns](BilinearFourLeftUnknowns): BLIN_3 with constant-coefficient order on the right unknowns is undecidable, unconditionally, via Matiyasevich–Robinson. BLIN_4 lies between HTP over Z in 3 unknowns and its 4-unknown linear extension, and is undecidable under Sun's 2017 conjecture. The decidable part is independent of r. HTP never enters through the main stratum. The Lucas and Pell-frame encodings at r = 4 cannot read an exponent as an integer. BLIN_4 itself remains open. Informal written proofs, not independently audited.
+<!-- bilinear-four-left-unknowns:end -->
