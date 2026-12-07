@@ -5945,3 +5945,9 @@ Extends StellarCertificatesForPLProblems: an embeddable graph with n vertices an
 ### ProductThresholdSignSavings
 Three of the 19 hand-imposed positivity conditions on Sun's universal quadratic system are redundant or mergeable (one follows from the equations, one is removed by a sign symmetry, three merge into an interval product). This lowers the conditional undecidability thresholds to H_n for n >= 99 products (was 107), Q_k for k >= 51 quadrics (was 54) and CP^2 extension with 39 top cells (was 40); also, two products in the straight-line model cannot define N. Written proof, not independently audited. [Package](ProductThresholdSignSavings/)
 <!-- product-threshold-sign-savings-20261207:end -->
+
+
+<!-- exponentials-torus-fibres-20261207:start -->
+### ExponentialsAndTorusFibresOverEntireFunctions
+Hilbert's tenth problem over entire functions of one variable. If the family (c, e^{cz}) is Diophantine, then the integers are Diophantine and the problem is undecidable, because (e^z − 1) divides (e^{cz} − 1) exactly when c is an integer. Polynomial systems in units collapse to constant solutions in every fibre dimension, by Borel's theorem with rational coefficients. Witnesses built from split tori, lines or rank-one twisted tori can never pin down a single transcendental function, so any definition of the exponential family needs rigid witnesses of transcendence degree at least two on non-torus fibres. Written proof, not independently audited. [Package](ExponentialsAndTorusFibresOverEntireFunctions/)
+<!-- exponentials-torus-fibres-20261207:end -->
