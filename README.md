@@ -6172,3 +6172,9 @@ Existence of entire points on any closed subvariety of an algebraic torus over C
 
 H10 for germs of continuous functions is undecidable at every point of local dimension at least three of a semialgebraic set, singular or not, so continuous germ problems are decidable exactly when the local dimension is at most two. The proof replaces the round cone of the nonsingular construction by a horn-shaped tube around a Puiseux arc in the good region of a finite projection, using uniquely definable continuous roots as constants. Written proof, not independently audited. [Package](ContinuousGermProblemsAtSingularPoints/)
 <!-- continuous-germs-singular-points-20261207:end -->
+
+
+<!-- instance-profiles-20261207:start -->
+### InstanceProfilesOfUndecidableProblems
+For a sound theory T and a Sigma_1-complete problem (Hilbert's tenth problem over Z, Q-bar[z], C[z], Q assuming Bhargava–Burungale, product-count fragments, function rings, mapping degree sets), which no-instances does T refute? Explicit T-independent instances exist as soon as the undecidability proof is true (no provability of the reduction needed), and the consistency instance needs only the witness-building half. For problems provably complete in a base theory the profile collapses: (P, refuted part) is effectively inseparable, so all such pairs are computably isomorphic across problems and theories; what remains is a rank of instances up to epsilon_0, the same for every problem. Written proof, not independently audited. [Package](InstanceProfilesOfUndecidableProblems/)
+<!-- instance-profiles-20261207:end -->
