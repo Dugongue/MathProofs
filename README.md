@@ -6540,3 +6540,9 @@ Hilbert's tenth problem over the Witt vectors W(Z) with Frobenius F_2 alone, wit
 ### FragmentJumpPositionsOverPACFields
 Over computable PAC fields the Turing degree of the fixed-shape fragment H10_{v,d} can jump at any prescribed degrees, prime or composite, by any uniformly c.e. degrees, and can jump off the one-unknown axis (at two unknowns, degree 2, before any one-unknown jump). Every detection set is an up-set between explicit bounds; the exact family of detection sets is open. Written proof, not independently audited. [Package](FragmentJumpPositionsOverPACFields/)
 <!-- breadth-jumps-20261207:end -->
+
+
+<!-- surfaces-20261207:start -->
+### EntireSolutionsInSurfaceFamilies
+H10 over O(C) in fibre dimension two. Decidable: arrangement complements (P² minus 4 general lines has κ̄ = 2 and is not M_{0,5}), A¹- and C*-fibred surfaces with classical multiplicities or a hyperbolic Campana base, and P² minus a conic and a line (local germ test). P² minus a smooth cubic is equivalent to representing ∏(z−b)^k by a cubic form. It is decidable conditionally on a family version of Xie's 2026 ellipticity preprint. The residual class is listed exactly; its core is hyperbolic fibres along transcendental base sections. Written proof, not independently audited. [Package](EntireSolutionsInSurfaceFamilies/)
+<!-- surfaces-20261207:end -->
