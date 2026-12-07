@@ -5402,3 +5402,10 @@ Four prose proofs give consequences of Czupor’s published Lean results. [Dense
 - [Short singlefold verification](SinglefoldCrossovers/SinglefoldBitwiseInclusion.md) gives polynomial-length witnesses for powers and native binary bitwise inclusion.
 - [Finite integral point fibres](SinglefoldCrossovers/FiniteIntegralPointFibres.md) gives an exact four-square fibre formula and finite integral point sets in smooth quartic complements.
 <!-- singlefold-crossovers:end -->
+
+
+<!-- totaro-variety-isomorphism:start -->
+### Undecidability of algebraic variety isomorphism
+
+[Proof](VarietyIsomorphismUndecidable/VarietyIsomorphismUndecidable.md) gives undecidability over the algebraic numbers for smooth geometrically integral affine varieties of a fixed dimension, with one comparison variety fixed. It also gives independent quasi-affine and fixed-normalization constructions.
+<!-- totaro-variety-isomorphism:end -->
