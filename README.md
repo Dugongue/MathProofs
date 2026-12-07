@@ -6159,3 +6159,9 @@ Every Weierstrass elliptic surface over P¹ with an additive fibre (types II thr
 ### RealAnalyticSolutionsOneComplexVariableDecidable
 Hilbert's tenth problem with constant z over real-analytic functions of one complex variable is decidable. A real-analytic solution exists iff some member of a finite computable tree of subvarieties satisfies the regular-part holomorphic-germ criterion. Real-analytic sections always lift to the normalisation, and the germ condition is decided by a sentence over R((r)) (Ax–Kochen–Ershov). The irreducible equation w² = z(y² − z + 1)² satisfies the component criterion but has only smooth, not real-analytic, solutions. Written proof, not independently audited. [Package](RealAnalyticSolutionsOneComplexVariableDecidable/)
 <!-- real-analytic-decidable-20261207:end -->
+
+
+<!-- entire-subvarieties-tori-20261207:start -->
+### EntirePointsOnSubvarietiesOfTwistedTori
+Existence of entire points on any closed subvariety of an algebraic torus over C(z), of any rank and twist, is decidable. Maximal cosets come from finitely many subtori, and Brownawell–Masser plus maximality bounds the exponents of global units. The remaining constants are handled by elimination and a local–global principle with a prescribed quotient. Hence Hilbert's tenth problem over entire functions is decidable for all systems whose witnesses lie in a torus. Written proof, not independently audited. [Package](EntirePointsOnSubvarietiesOfTwistedTori/)
+<!-- entire-subvarieties-tori-20261207:end -->
