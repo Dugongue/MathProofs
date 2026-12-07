@@ -5463,3 +5463,8 @@ Four prose proofs give consequences of Czupor’s published Lean results. [Dense
 <!-- homotopy-domination-degree-one:start -->
 - [Homotopy domination and degree-one maps are undecidable](HomotopyDominationAndDegreeOne/README.md). For simply connected finite complexes, "is Y a homotopy retract of X" with no inclusion given is computably enumerable complete, already for Y = S² × S³; existence of a degree-one map between simply connected closed manifolds is computably enumerable complete, already onto S² × S⁵ × S⁸. Homotopy equivalence has no such cutoff. Informal written proofs, checked once independently, not refereed.
 <!-- homotopy-domination-degree-one:end -->
+
+
+<!-- scheme-of-lines-sharp-bounds:start -->
+- [Degree and dimension bounds for schemes of lines on smooth hypersurfaces](SchemeOfLinesSharpBounds/README.md). Over C the scheme of lines of a smooth degree-d hypersurface in P^N can be non-reduced exactly when d ≥ N ≥ 4 (existence and the cases d ≤ 4 proved here; 5 ≤ d ≤ N−1 is prior art, Yu arXiv:2610.38812). Sharp local bounds: embedding dimension ≤ 2N−6 and at most d−3 local equations. Effective universality in P^{κ(W)+3} with necessary conditions. Exact minimal N for a given scheme remains open. Informal written proofs, not independently audited.
+<!-- scheme-of-lines-sharp-bounds:end -->
