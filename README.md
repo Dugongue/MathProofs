@@ -6111,3 +6111,9 @@ Removes the saturation assumption (all primes of 2d·N(g) dividing the modulus) 
 ### FrickeTwistsSeventeenQuarticFieldDescent
 Extends FrickeTwistsSeventeenHasseFailures: a full 2-descent for Fricke twists C_d of X_0(17) over the quartic root field L = Q(√17, √(4−√17)) of F (class number 1), whose new 2-adic condition reduces by reciprocity to Legendre symbols mod 47. Hand proof that C_53(Q) = ∅; the proved criterion, evaluated by an included C++ check, rules out 14 more twists from Hexagon 2612.00656, so 48 of its 57 failures now have elementary proofs. Nine twists (D = 268, 604, 716, 977, 1016, 1577, 1597, 1852, 1868) pass the 2-descent; if empty, their Jacobian's Sha contains (Z/4)². Written proof, not independently audited. [Package](FrickeTwistsSeventeenQuarticFieldDescent/)
 <!-- fricke-twists-quartic-descent-20261207:end -->
+
+
+<!-- twisted-forms-witnesses-20261207:start -->
+### TwistedFormsAndRigidEntireWitnesses
+For Hilbert's tenth problem over entire functions, actions of arbitrary (possibly non-split) connected algebraic groups over C(z) move witnesses with fixed jets, which rules out all forms of affine homogeneous spaces and twisted affine quadrics as carriers of rigid exponential witnesses. Twisted Danielewski surfaces u^2 - d(z)v^2 = p(z,w) with squarefree d, whose split symmetries do not descend, are ruled out by a norm-splitting argument on the double cover t^2 = d(z). Written proof, not independently audited. [Package](TwistedFormsAndRigidEntireWitnesses/)
+<!-- twisted-forms-witnesses-20261207:end -->
