@@ -33,6 +33,10 @@ reduction over one-dimensional bases only, nothing for non-reduced schemes.
 | Hasse invariant of the Pfaffian–Grassmannian Calabi–Yau threefolds is nonzero for general W, for every p (Frobenius splitting of G(2,7) by the cyclic Plücker coordinates) | PROVED | MotivesThirdPass.md §1 |
 | L is a zero divisor in K₀(Var_{F̄_p}) for every p | PROVED-MOD-RES | MotivesThirdPass.md §2 |
 | The p-part of Geisser–Schmidt's tame class field theory, all dimensions | PROVED-MOD-RES | MotivesThirdPass.md §3 |
+| The existential theories of Q_p(p^{1/p^∞}), Q_p(ζ_{p^∞}), Q_p^ab, (F_p((t))^{1/p^∞}, t) and of the ring F_p[t^{1/p^∞}]/(t) with constants are Turing-equivalent (existential case of Kuhlmann's 2025 Open Problem 4, with parameter t); all are decidable iff the existential theory of ⋃_n F_p[u]/(u^{p^n}) with constants u^{p^{n−m}} is | PROVED (on Jahnke–Kartas and Kartas; no resolution) | ValuedFieldsThirdPass.md, Thm A1, A2 |
+| Th(A_K, K) for a global function field K is equivalent to the full theory of all completions plus that of almost all completions; the first contains Th(F_q((t)), t) | PROVED (on Derakhshan–Macintyre) | ValuedFieldsThirdPass.md, Thm C |
+| (R4) is equivalent to "a variety with a rational place has a smooth rational point"; its transfer needs parameters only in an F-finite subfield over which the field is separable | PROVED / PROVED-MOD-RES | ValuedFieldsThirdPass.md, Prop B2, B3 |
+| Positive existential theory of function-field adèles is NP-hard; Igusa zeta functions are not computable in polynomial time unless #P ⊆ FP | PROVED | ValuedFieldsThirdPass.md, D1, D2 |
 | The exponential lower bound of RegularityAndMotives.md §6 is an artefact of sparse encoding (degree-1 centres with auxiliary variables); for reduced curves, blowing up the conductor gives the normalization | PROVED | MotivesThirdPass.md §4 |
 
 Corrections to RegularityAndMotives.md (second pass), from MotivesThirdPass.md:
