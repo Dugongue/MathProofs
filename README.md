@@ -6486,3 +6486,9 @@ Generic-case Hilbert tenth problem over Z for the standard height-box encoding a
 ### WeihrauchAndReverseMathematicsOfDiophantineProblems
 Deciding one Diophantine system is a discrete Weihrauch degree, exactly one-query truth-table reducibility, so all Sigma_1-complete problems sit at chi_K, strictly below LPO and C_N and incomparable with C_2; real coefficients reach LPO (one integer unknown) and LPO' (one rational unknown or four integer unknowns), which bounds every shape. Over the two-variable entire ring the solution-existence principle is Sigma11-AC0, decision is Pi11-CA0 and separation is ATR0 over ACA0 (given the reduction in ACA0, argued); Myhill's isomorphism theorem is provable in RCA0. Written proof, not independently audited. [Package](WeihrauchAndReverseMathematicsOfDiophantineProblems/)
 <!-- depth-wrm-20261207:end -->
+
+
+<!-- inf-two-20261207:start -->
+### InfinitelyManySolutionsAndTwoUnknowns
+"Infinitely many integer solutions" is equivalent over N and over Z, so finite-fold representations over N alone would make it Pi_2-complete over Z; for exponential Diophantine equations this holds unconditionally. A subset of Z defined with one auxiliary unknown is finite plus residue classes plus a sparse set, so N is not Diophantine over Z with one auxiliary unknown, and the obvious single-fold routes are blocked by symmetry. Two-unknown equations: decidable for degree at most 3 and on the classical effective classes, and in general under effective Siegel (hence under explicit abc). Written proof, not independently audited. [Package](InfinitelyManySolutionsAndTwoUnknowns/)
+<!-- inf-two-20261207:end -->
