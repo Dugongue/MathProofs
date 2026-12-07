@@ -6238,3 +6238,9 @@ Separates the arithmetic source of undecidability (a Diophantine model of Z) fro
 ### GenericDecidabilityAtFixedShape
 At a fixed universal shape (degree ≤ d, n > (d−1)2^d integer unknowns) Hilbert's tenth problem is undecidable yet decidable on all but O(1/H) of the polynomials of height ≤ H, by a definiteness test plus finitely many p-adic tests (modulo the inhomogeneous Birch theorem, quoted). Product systems with n products are generically decidable at every shape with k = s − r ≥ 3n (a congruence test, unconditional) or k ≤ n, although undecidable at such shapes for n ≥ 99 (conditional on Sun); the band n < k < 3n is open. The undecidability locus — the smallest Zariski-closed set off which a fixed-shape problem is decidable — is a cone invariant under integral affine substitutions, contains every universal constant-term line, and lies in the top-form discriminant locus. Written proof, not independently audited. [Package](GenericDecidabilityAtFixedShape/)
 <!-- fixed-shape-generic-20261207:end -->
+
+
+<!-- thresholds-fragments-20261207:start -->
+### UndecidabilityThresholdsOfFragmentFamilies
+Defines undecidability, completeness and template thresholds for graded families of Diophantine-type problems. Proves monotonicity laws, including the sharp base-dimension threshold for continuous germs, a Myhill collapse above the completeness threshold, and transfer of finite thresholds along linked Diophantine models of Z. Constructs a field in which every fragment of degree at least 2 is undecidable at one intermediate degree and no fragment is complete, while the whole problem is Σ1-hard. Tabulates every known threshold, with its gap. Written proof, not independently audited. [Package](UndecidabilityThresholdsOfFragmentFamilies/)
+<!-- thresholds-fragments-20261207:end -->
