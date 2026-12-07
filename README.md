@@ -6516,3 +6516,9 @@ A computable pseudo-finite field of characteristic 0 with 1-complete H10, supers
 ### ExponentialAndDoubleShiftRungsOverEntireFunctions
 Hilbert's tenth problem over the ring of entire functions becomes undecidable with a named e^z, e^{h(z)} or sin z: divisibility by z - c puts the complex exponential field on the constants, and Laczkovich proved its existential theory undecidable. Two shifts f(z+1), f(z+tau) with tau irrational have only exponentials as common eigenfunctions, which gives the same conclusion and the family (c, e^{cz}). One shift stays open, with the exact obstruction and four sufficient conditions. Written proof, not independently audited. [Package](ExponentialAndDoubleShiftRungsOverEntireFunctions/)
 <!-- expshift-20261207:end -->
+
+
+<!-- towers-20261207:start -->
+### LocalGlobalPrincipleAlongFibredTowers
+Tower principle for entire solutions. Let X → Y → C be a tower where X → Y is a bundle with connected elliptic fibres off E. Then an entire section of Y lifts to X iff it lifts locally at each of its possibly infinitely many crossings with E. This uses Forstnerič's ramified Oka principle with an infinite bad set, whose hypotheses were checked against the source. Classical multiplicity conditions are removed by root covers that keep the fibre dimension. The naive tower lemma, which allows horizontal ramification, would decide all of H10 over O(C) (Noether normalisation). Written proof, not independently audited. [Package](LocalGlobalPrincipleAlongFibredTowers/)
+<!-- towers-20261207:end -->
