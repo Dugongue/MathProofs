@@ -5873,3 +5873,9 @@ One transfer theorem for the decidable side of Hilbert's tenth problem over fiel
 ### PositiveTransitiveOperatorsOnLp
 Positive transitive operators on Lᵖ: adapting the construction of Hexagon 2612.00658 to every 1 ≤ p < ∞ (all steps re-derived; one averaging step redone with L¹ estimates), there is a positive contraction on Lᵖ[0,1] with spectral radius 0 for which every nonzero vector is cyclic. Hence an abstract Lᵖ-space carries a positive quasinilpotent operator without nontrivial closed invariant subspaces iff it is separable and atomless. Written proof, not independently audited. [Package](PositiveTransitiveOperatorsOnLp/)
 <!-- positive-transitive-lp-20261207:end -->
+
+
+<!-- atom-obstructions-transitive-20261207:start -->
+### AtomObstructionsForPositiveTransitiveOperators
+Constraints at an atom for positive transitive operators on Banach lattices: strengthened atom lemma (no quasinilpotence needed), invariant closed ideals for operators locally quasinilpotent at a positive vector, r_ess = r for positive transitive operators, and an explicit block-form inequality at the atom; rank-one couplings of ρI + Q to an atom are never transitive. The ℓ² (Abramovich–Aliprantis–Burkinshaw) and L²[0,1] ⊕ C cases remain open. Written proof, not independently audited. [Package](AtomObstructionsForPositiveTransitiveOperators/)
+<!-- atom-obstructions-transitive-20261207:end -->
