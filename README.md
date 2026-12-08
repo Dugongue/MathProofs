@@ -7141,3 +7141,9 @@ For fixed-shape Diophantine families whose fibres are rational curves, the integ
 ### QuadricFibresDefiniteVersusIndefinite
 For fixed-shape Diophantine families with affine quadric fibres, the real place decides the complexity: definite families of rank ≥ 4 are NP-complete (Manders–Adleman with four squares or three triangular numbers), while indefinite diagonal families of rank ≥ 4 are in NP ∩ coNP by the Eichler–Kneser local–global principle, so one family can be both, on two regions with the same generic fibre. With a height bound every indefinite rank ≥ 3 is NP-complete; definite ranks 2–3 are NP-hard under Las Vegas reductions from the announced Extended Riemann Hypothesis; the package ends with a fibre-type → complexity table. Written proof, not independently audited. [Package](QuadricFibresDefiniteVersusIndefinite/)
 <!-- zoo-quadric-20261207:end -->
+
+
+<!-- cnt-parsimonious-20261207:start -->
+### ParsimoniousDiophantineRepresentationsOfNP
+Makes the polynomial-witness proof of NP = D parsimonious: for every nondeterministic polynomial-time machine there is a polynomial-height Diophantine representation over N whose witness count equals its number of accepting computations. Hence single-fold polynomial-height representations give exactly UP, few-fold give FewP, and witness counts give exactly #P (also ParityP, GapP, SPP). The global single-fold version would imply single-fold MRDP; integer unknowns stay open. Written proof, not independently audited. [Package](ParsimoniousDiophantineRepresentationsOfNP/)
+<!-- cnt-parsimonious-20261207:end -->
