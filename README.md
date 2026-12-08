@@ -7749,3 +7749,9 @@ Deciding whether two instances of a bilinear system in the input language of Man
 ### FiniteFieldBilinearSystemCounts
 For a fixed nonzero bilinear form B over F_q, every B-system has #solutions = [all right sides 0] mod (q-1), with further congruences from radicals and from prime-order symmetries whose fixed spaces pair degenerately; so parsimonious #SAT reductions are impossible unless NP is in RP for q >= 3 and for many forms over F_2. Plain counts are |Aut|-multiples of #SAT for every B, parsimonious when the symmetry group is trivial (only over F_2), and orbit counting is #P-complete under parsimonious reductions for every B and q. Written proof, not independently audited. [Package](FiniteFieldBilinearSystemCounts/)
 <!-- ffbc-20261207:end -->
+
+
+<!-- apti-20261207:start -->
+### ApproximateTensorIsomorphismByField
+Approximate tensor isomorphism under rank distance (is T within tensor rank k of some isomorphic image of S) is polynomial-time equivalent to the existential theory of the field, for every field: NP-complete over F_q, ER-complete over R, equivalent to Hilbert 10 over Q; over Z it is Sigma_1-complete. Fixed k >= 1 over F_q is open. Written proof, not independently audited. [Package](ApproximateTensorIsomorphismByField/)
+<!-- apti-20261207:end -->
