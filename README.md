@@ -7911,3 +7911,9 @@ Using the announced uniform count (UniformBombieriLang), every Diophantine probl
 ### CountingSolutionsOfDiophantineEquationsWithShortWitnesses
 A counting form of NP = D: every #P function is the quotient of the short-solution counts of two fixed polynomials that share one frame factor, so #P is in FP with two queries to such counts and PP is a comparison of two of them. Using the announced uniform Mordell count, two-unknown families whose fibres are curves of genus at least 2 have counts bounded by a constant, computable with O(1) NP queries, and cannot carry counting hardness unless PH collapses to P^NP. Written proof, not independently audited. [Package](CountingSolutionsOfDiophantineEquationsWithShortWitnesses/)
 <!-- counting-short-witnesses-20261207:end -->
+
+
+<!-- honest-number-rings-20261207:start -->
+### HonestDefinitionsOfIntegersInNumberRings
+NP = D over a ring of integers, a ring of S-integers or a number field holds iff Z is honestly (with short witnesses) Diophantine in it. Honest definability descends to subfields, so NP = D over any number field implies NP = D over Q; NP = D over O_K implies it over every O_{K,S}; for totally real K the open case reduces to one relation, membership in the order Z + N O_K. Written proof, not independently audited. [Package](HonestDefinitionsOfIntegersInNumberRings/)
+<!-- honest-number-rings-20261207:end -->
