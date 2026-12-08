@@ -6974,3 +6974,9 @@ Conditionally on the announced truncated Vojta inequality (VojtaConjecture.lean,
 
 The announced degree-uniform effective Mordell bound (root-discriminant form) makes Chevalley-Weil descent twist-free: the announced Siegel clause follows from the Mordell clause with the same S-term, and the Fermat quartic gives an explicit weak abc over every number field (radical coefficient 4^(2^420+1), degree term (1+log 16d)^(2^55)). Points of large height on genus >= 2 curves generate fields of large root discriminant. Written proof, not independently audited. [Package](ChevalleyWeilDescentAndAnnouncedMordellHeights/)
 <!-- m05-cwdescent-20261207:end -->
+
+
+<!-- m06-pellexp-20261207:start -->
+### TwoUnknownPellExponentialEquationsOverTheIntegers
+One equation P(t, n, X_n(t), Y_n(t)) = 0 in the base t and the index n of a polynomial Pell family (including the MRDP family a^2 - 1, and rational bases such as t^n) reduces, by a dominance bound on n that is independent of t, to integer points on one plane curve; the problem is equivalent to two-unknown Diophantine equations over Z and is decidable using the announced effective Siegel theorem (Alpöge and collaborator, Dec 2026). One auxiliary unknown already contains all three-unknown equations. Written proof, not independently audited. [Package](TwoUnknownPellExponentialEquationsOverTheIntegers/)
+<!-- m06-pellexp-20261207:end -->
