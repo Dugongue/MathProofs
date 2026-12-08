@@ -6717,3 +6717,9 @@ Uses the announced abc over number fields with explicit constants (Alpöge and c
 ### PolynomialRingsOverNumberFieldsCurveFibres
 Hilbert's tenth problem over K[z] (K a number field) for systems whose generic fibre is a curve is Turing-equivalent to two-unknown Diophantine equations over K: z-free systems reduce by evaluation at z = 0, and every non-hyperbolic component is decided outright. Conditionally on the announced effective Mordell statement (Alpöge and coauthor, Dec 2026, statement without proof), it is decidable exactly when Mordell–Weil ranks over K are computable. Fibre dimension 2 already contains rational points on all surfaces over K. Written proof, not independently audited. [Package](PolynomialRingsOverNumberFieldsCurveFibres/)
 <!-- kzcurves-20261207:end -->
+
+
+<!-- e-powerful-20261207:start -->
+### PowerfulPolynomialValuesDecidabilityBoundary
+Complete decidability map for "F(t) is m-full" (over Z: F(t) = x²y³ and its m-full analogues) in terms of the orbifold type of the roots. General-type types have finitely many solutions with an explicit height bound, conditionally on the announced abc over number fields (Alpöge and coauthor, Dec 2026, released without proof); the non-hyperbolic types are decidable unconditionally and infinite when solvable; the single remaining Euclidean type (e.g. powerful values of quadratics) is reduced to a discriminant-parameter Pell family and left open. Written proof, not independently audited. [Package](PowerfulPolynomialValuesDecidabilityBoundary/)
+<!-- e-powerful-20261207:end -->
