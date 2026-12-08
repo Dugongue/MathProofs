@@ -7135,3 +7135,9 @@ Studies the generic fibre over the x-line of the Zariski closure of polynomial-h
 ### RationalCurveFibresOneVersusTwoPointsAtInfinity
 For fixed-shape Diophantine families whose fibres are rational curves, the integral-point problem is in NP ∩ coNP when the fibre is A^1 (one point at infinity), but can be NP-hard (Las Vegas reductions) when the fibre is G_m ("a divisor of a congruent to c mod b") or a compact conic (x² + 9^k y² = a, from the announced Extended Riemann Hypothesis). Bounded-height A^1 families are NP-complete (Manders–Adleman), and with two or more parameters the generic fibre type alone constrains nothing. Written proof, not independently audited. [Package](RationalCurveFibresOneVersusTwoPointsAtInfinity/)
 <!-- zoo-rational-20261207:end -->
+
+
+<!-- zoo-quadric-20261207:start -->
+### QuadricFibresDefiniteVersusIndefinite
+For fixed-shape Diophantine families with affine quadric fibres, the real place decides the complexity: definite families of rank ≥ 4 are NP-complete (Manders–Adleman with four squares or three triangular numbers), while indefinite diagonal families of rank ≥ 4 are in NP ∩ coNP by the Eichler–Kneser local–global principle, so one family can be both, on two regions with the same generic fibre. With a height bound every indefinite rank ≥ 3 is NP-complete; definite ranks 2–3 are NP-hard under Las Vegas reductions from the announced Extended Riemann Hypothesis; the package ends with a fibre-type → complexity table. Written proof, not independently audited. [Package](QuadricFibresDefiniteVersusIndefinite/)
+<!-- zoo-quadric-20261207:end -->
