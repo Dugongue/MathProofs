@@ -10,7 +10,7 @@ A recent announcement describes a candidate geometry over the field with one ele
 
 F₁ is a genuine common basis for the **feasible side**. Bounded NP-hardness, #P-hard counts and the decidable binomial, tropical and idempotent fragments are all statements about F₁-points or F₁-native objects. In each case the hard core is an F₁-point problem, multiplied by a torus factor or transferred along the inclusion {0,1} ⊂ R.
 
-F₁ is **not** a basis for the undecidability results. Deitmar F₁-schemes have decidable integer points. Blueprints with length-3 relations already contain all rings, so "factoring through a blueprint" there is vacuous. Characteristic one carries undecidability only by importing a cancellative group of rank ≥ 2.
+F₁ is **not** a basis for the undecidability results. Deitmar F₁-schemes have decidable integer points. Blueprints with length-3 relations already contain all rings, so "factoring through a blueprint" there is vacuous. Characteristic one carries undecidability only through a group element of infinite order: 𝔹[Z] = 𝔹[t, t⁻¹], the base change of the F₁-torus to the Boolean semifield, is already Σ⁰₁-complete (BooleanLaurentSemiringIsUndecidable, 7dfcbde), while its selective quotient is in NP.
 
 For the **announced analytic results** (sharp arithmetic Arakelov inequality, abc via Kodaira–Spencer, ERH via Stepanov), every F₁ ingredient identified so far is numerically *equivalent* to the conclusion, not weaker. F₁ supplies a proof strategy there, not a reduction. The single missing piece remains a new archimedean component.
 
@@ -33,7 +33,7 @@ So "follows from an F₁-structure" is, for these rows, a reformulation until an
 
 **P2 (Deitmar no-go for undecidability).** For every finitely presented pointed monoid A, deciding whether Hom(A, (R, ·)) is nonempty is decidable for R = Z (NP-complete) and for R = Q (NP ∩ coNP), uniformly in A (MonoidSchemeShadowOfManinsTheorem, 9038dd0). Hence no Σ⁰₁-complete problem is (uniformly) the integer-point problem of base changes of Deitmar F₁-schemes. This covers H10(Z), H10(Q) via Bhargava–Burungale, Manin 7.2 for every B, and the Σ⁰₁-complete fragments of the tiers and semiring packages. Blueprints with relations of length ≤ 3 already express x + y = z, xy = z and x = c, and therefore every finitely presented ring. So the meaningful invariant is the blueprint relation length, with wall 2 | 3, and not "is it over F₁".
 
-**P3 (characteristic one is not a decidability certificate).** 𝔹[Z²] is an idempotent semiring of characteristic one, hence an F₁-object in the sense of Connes–Consani, and its bilinear systems are Σ⁰₁-complete (BooleanGroupSemiringsAndTheIdempotenceWall, c817a36). In the two-key law (LengthThreeClosingRelationLaw 8d55ded, BilinearReadOutIgnitionLaw 2eb5f05), F₁-objects natively carry the rank-2 read-out key (monoids and groups of rank ≥ 2) but not the cancellative length-3 key. That key enters only through an imported cancellative group, as in 𝔹[G], or through ring addition.
+**P3 (characteristic one is not a decidability certificate).** 𝔹[Z²] is an idempotent semiring of characteristic one, hence an F₁-object in the sense of Connes–Consani, and its bilinear systems are Σ⁰₁-complete (BooleanGroupSemiringsAndTheIdempotenceWall, c817a36). The rank-1 case is also undecidable: 𝔹[Z] has a Σ⁰₁-complete positive-existential theory (7dfcbde), which corrects the rank-1 expectation of c817a36 and the claim that idempotent length-3 relations never ignite (true for selective relations only). In the two-key law (LengthThreeClosingRelationLaw 8d55ded, BilinearReadOutIgnitionLaw 2eb5f05), F₁-objects natively carry the rank-2 read-out key (monoids and groups of rank ≥ 2) but not the cancellative length-3 key. That key enters only through an imported cancellative group, as in 𝔹[G], or through ring addition.
 
 **P4 (the feasible side factors through F₁-points).**
 - (a) Every bounded NP-hardness of gadget type (G) in BooleanGadgetTransferLaw (5671756) is the NP-hardness of a blueprint F₁-point problem, transferred along {0,1} ⊂ R. The {0,1}-solutions of an integer system written with nonnegative coefficients are exactly the F₁-points of the associated blueprint (CountingManinSystemsAtQEqualsOne, §1).
@@ -43,7 +43,7 @@ So "follows from an F₁-structure" is, for these rows, a reformulation until an
 
 **P6 (Λ-structures cannot carry the field-uniform rows).** Frobenius lifts at all primes on O_F force F = Q (Obstructions, ae37d79, K1). The rows uniform in F carry the term log|d_F|/[F:Q] with coefficient (1 + ε): abc_K, sharp Arakelov, arithmetic BMY over E. So their F₁ ingredient cannot be a Λ-structure on O_F. The discriminant term is exactly the classical Arakelov degree of the relative dualising sheaf ω_{O_F/Z}, which is log|d_F|, the norm of the different. That is the arithmetic Riemann–Hurwitz term for O_F → Z. So the d_F-dependence is accounted for classically and is not evidence for a new F₁-structure. Any new content sits in the KS map over Spec Z.
 
-**P7 (Adams-only structures cannot give Stepanov multiplicity).** If the only Frobenius-type maps are power maps or Adams operations in characteristic 0, high-order vanishing at fixed points is not cheap. The derivation that kills Frobenius pull-backs does not exist (df8e7bb, Lemma 7). On the Habiro / q-line candidate, Adams-fixed points force legs at q = 1 (AdamsFixedPointsForceLegs, 15f4db4). The naive Cartier product formula is neutral (ae37d79, K3). Stepanov interfaces with x-uniform errors are jointly false by Littlewood (6861254). So (AS-St) must contain an archimedean component not generated by Λ-data, with loss of order (main term)^{1/2}.
+**P7 (Adams-only structures cannot give Stepanov multiplicity).** In a number field, no ring endomorphism of any subring acts as x ↦ x^m on an element of positive height, and no nonzero additive subgroup obeys an integer pole law at an archimedean place (AdamsFrobeniusDescentAndTheArchimedeanGap, 61f6970). If the only Frobenius-type maps are power maps or Adams operations in characteristic 0, high-order vanishing at fixed points is not cheap. The derivation that kills Frobenius pull-backs does not exist (df8e7bb, Lemma 7). On the Habiro / q-line candidate, Adams-fixed points force legs at q = 1 (AdamsFixedPointsForceLegs, 15f4db4). The naive Cartier product formula is neutral (ae37d79, K3). Stepanov interfaces with x-uniform errors are jointly false by Littlewood (6861254). So (AS-St) must contain an archimedean component not generated by Λ-data, with loss of order (main term)^{1/2}.
 
 ## 3. The table
 
@@ -64,9 +64,9 @@ Status key: PROVED = unconditional, in this repository or in the literature; ANN
 | 11 | H10(Q) undecidable | — | Bhargava–Burungale | PROVED (as treated here) | NO-GO for Deitmar F₁ (P2) |
 | 12 | Manin 7.2: every nonzero B Σ⁰₁-complete | — | — | PROVED (6ef5a65) | NO-GO for Deitmar F₁; F₁-shadows are finite CSPs with a B-dependent P/NP-c dichotomy (CountingManinSystemsAtQEqualsOne) |
 | 13 | Binomial H10: NP-c over Z, NP∩coNP over Q (9038dd0) | Deitmar monoid scheme | — | PROVED | F₁-native |
-| 14 | Pairing threshold τ(monomial B) = 2, τ(B_n) = 1 (n ≥ 5) | F₁-type of B (monomial or not) | — | PROVED | F₁-type predicts τ in all known cases; F₁-shadow NP-hardness at k = 1 tracks τ = 1 (observation) |
+| 14 | Pairing threshold τ(monomial B) = 2, τ(B_n) = 1 for n ≥ 3 (9038dd0; RankThreeIntegerFactorizationCompletion, a09926a) | F₁-type of B: width w (w = 1 ⇒ τ = 2, w ≥ 3 ⇒ τ = 1, w = 2 open) | — | PROVED | F₁-shadow NP-hardness at k = 1 tracks τ = 1; it predicted τ(B_3) = τ(B_4) = 1, since confirmed (a09926a); the B_2 vector shadow is in P |
 | 15 | Tropical incidence: no concurrence wall, NP (85a7245) | tropical semifield (characteristic one) | — | PROVED | F₁-native |
-| 16 | Idempotent semirings: B ≠ 0 NP-c (ff2d8ac); 𝔹[G] rank ≥ 2 Σ⁰₁-c (c817a36) | characteristic one | — | PROVED | F₁-native, yet undecidable at rank ≥ 2 (P3) |
+| 16 | Idempotent semirings: B ≠ 0 NP-c (ff2d8ac); 𝔹[G] Σ⁰₁-c for every G with an element of infinite order (c817a36, 7dfcbde) | characteristic one | — | PROVED | F₁-native, yet undecidable already for 𝔹[Z] (P3) |
 | 17 | Two-keys law (8d55ded, 2eb5f05) | F₁ carries the read-out key only | — | PROVED | P3 |
 | 18 | Box NP-completeness for every B (0eaa0f3) | blueprint F₁-points {0,1} plus Boolean gadget transfer | — | PROVED | F₁-native (P4a) |
 | 19 | Box counts κ·#SAT; integer counts \|Aut\|·#SAT (0eaa0f3) | F₁ count times torus factor | — | PROVED | F₁-native (P4b) |
@@ -75,7 +75,9 @@ Status key: PROVED = unconditional, in this repository or in the literature; ANN
 | 22 | First digit beyond Ax–Katz ⊕P-complete (af92247) | q-adic digits of F_q-counts | — | PROVED | no F₁ meaning known (open) |
 | 23 | Effective abc ⇒ hyperbolic three-term families in NP (ec1326f); Manin decidability map (7c6bb1b) | KS with effective constants | AS-KS^eff | AS (composed) | no |
 | 24 | ERH ⇒ HN ∈ AM; x² − by² = a NP-hard (Las Vegas) (79fc30c) | Stepanov datum | AS-St | AS (composed) | no |
-| 25 | H10 over F_q(t) undecidable (Pheidas, Videla, Shlapentokh) | Frobenius, p-th powers, derivations of the function field | — | PROVED | the model case to be transported over Spec Z; see the companion packages in the index |
+| 25 | H10 over F_q(t) undecidable (Pheidas, Videla, Shlapentokh) | Frobenius, p-th powers, derivations of the function field | — | PROVED | transport over Spec Z blocked: no ring endomorphism of a number-field subring is an m-th power at a point of positive height, and no additive subgroup obeys an integer pole law at an archimedean place (AdamsFrobeniusDescentAndTheArchimedeanGap, 61f6970); one-relation reduction H10(K) undecidable once D_m is existential (FunctionFieldUndecidabilityTransportDictionary, 1c0d155) |
+| 26 | Frobenius / Λ / δ-structures in characteristics p, 1, 0 | Λ-ring points, Buium δ_p | Λ, unconditional | PROVED | logically inert: definable, add no Diophantine content (FrobeniusStructuresAreLogicallyInert, 9fb8c6e); ψ-points P / NP-c / Σ⁰₁-c by relation type (LambdaRingPointsComplexityLadder, f76f336) |
+| 27 | Hyperfields (Krasner, sign, tropical, Q/Q^{×2}) | hyperfield quotients | — | PROVED | every hyperfield NP-hard, finite ones NP-complete; Manin bilinear undecidability dies under every quotient tested (HyperfieldDiophantineProblems, f1b4024) |
 
 ## 4. Composed AS-conditional results
 
@@ -92,7 +94,7 @@ Status key: PROVED = unconditional, in this repository or in the literature; ANN
 
 1. Is there any row in which an F₁ ingredient is known that is strictly weaker than the conclusion? None is known (P1).
 2. Does (AS-KS) over Q alone, with classical Riemann–Hurwitz, give the uniform-in-F inequality, or does uniformity need the hypothesis over every O_F?
-3. 𝔹[Z] and rank-one Clifford gluing: does characteristic one with a rank-1 group stay decidable?
+3. 𝔹[Z] is settled (Σ⁰₁-complete, 7dfcbde). Open: (N, max, ·), rank-one Clifford gluing, and 𝔹[N], to which the Boolean shadow of the naive F₁-model of Spec Z retracts.
 4. Does the reduced q → 1 count of Spec Z-type objects (Connes–Consani counting distributions) carry any decision-theoretic content?
 
 ## Credits
