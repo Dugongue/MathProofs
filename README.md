@@ -6624,3 +6624,9 @@ Collides the announced effective Mordell and Lang–Vojta statements (Alpöge an
 ### UniformityStatementsFunctionFieldsAndInfiniteExtensions
 Conditional on the announced uniform Mordell count (Alpöge and coauthor, Dec 2026, statement without proof), a specialisation argument shows that every genus g ≥ 2 curve over K(z_1, …, z_r) has at most G(g + [K:Q]) rational points, independently of the Mordell–Weil rank. The announced torsion bound acts on K·Q^CM, and Q^CM = Q^tr(i). By Fried–Haran–Völklein these fields already have decidable theories, so the bound gives nothing for H10 over Q^ab or Q(E_tors); the exact missing ingredient is named. Consistency checks of the torsion and Serre-uniformity statements against Ribet, Zhang, Ruppert, Mazur and isogeny counting found no tension. Written proof, not independently audited. [Package](UniformityStatementsFunctionFieldsAndInfiniteExtensions/)
 <!-- unifff-20261207:end -->
+
+
+<!-- damascus-20261207:start -->
+### DamascusInequalityBoundedness
+Answers an open question of Sujsuntinukul and Chesneau (arXiv:2601.00916) on the generalized Damascus inequality: whether the set of points with product 1 where the sum of (x_j^n - 1)/(x_j^{n+1} + 1) is positive is bounded. It is unbounded iff (m-2)c_n >= 1, where c_n = n/((n+1)xi_n) and xi_n^{n+1} = (n+1)xi_n + n. Hence it is bounded exactly for m = 3, for m = 4 with n <= 4, and for m = 5, 6 with n = 1, and unbounded otherwise; the authors expected unbounded in general. Written proof, not independently audited; table recomputed exactly. [Package](DamascusInequalityBoundedness/)
+<!-- damascus-20261207:end -->
