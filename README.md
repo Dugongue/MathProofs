@@ -6936,3 +6936,9 @@ Manin's Q-BLIN(B) systems carry a free G_m-action, so solution sets are stratifi
 
 Conditional on the announced UniformBombieriLang statement (Alpöge and coauthor, Dec 2026): on the class of varieties whose every subvariety of dimension at least 2 dominates a variety of general type (e.g. surfaces of general type, smooth surfaces of degree at least 5 in A^3), finite rational-point counts are bounded by an explicit M(sigma), infinitude is Sigma_1, and finite-fold equals bounded-fold (Pi_1-complete) on such families. Also: the announced UniformBombieriLang implies the announced UniformMordellCount. Written proof, not independently audited. [Package](UniformBombieriLangCountSpectraBeyondCurves/)
 <!-- ubl-counts-20261207:end -->
+
+
+<!-- m03-sterility-20261207:start -->
+### SharpMordellInFamiliesSterilityAndPellParameters
+Specialising the announced Sharp Mordell height bound (Alpöge and collaborator, announced December 2026; full proof not yet public) to a family of curves bounds fibre points by the truncated counting function of the parameter. Combined with the canonical class inequality, this can prove finiteness on a fibred surface only when the parameter orbifold is hyperbolic, and then the parameters are already finite. So product × Pell and other Pell-parameter, integer-parameter and S-unit-parameter strata are untouched. Pell values that are m-th powers (m ≥ 2) are bounded polynomially in d, uniformly in m: log y ≤ (3/4+ε) log d + C for m ≥ 3. Written proof, not independently audited. [Package](SharpMordellInFamiliesSterilityAndPellParameters/)
+<!-- m03-sterility-20261207:end -->
