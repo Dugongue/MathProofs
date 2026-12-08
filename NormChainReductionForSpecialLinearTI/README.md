@@ -21,7 +21,7 @@ Why this evades the obstruction for cyclic algebras: those tests ask whether a f
 
 ## Weakest step
 
-Compiling a system with n + O(1) slot blocks into one three-tensor query. As for geometric rank frames, the slots are combined into one space with an ordered coordinate algebra K^I, and the fixed-signature compiler is then applied over a number field. We rely on the compiler being field-independent: its gadgets have 0/1 structure constants and its correctness argument is linear algebra over an arbitrary field. We did not re-derive it.
+Compiling a system with n + O(1) slot blocks into one three-tensor query. **Checked (update): holds over every field.** See [CompilerCheckNumberFields.md](CompilerCheckNumberFields.md): every step of Futorny–Grochow–Sergeichuk 2019 Theorem 1.1 (ranks of identity blocks, Krull–Schmidt for quiver representations, scalar normalisations by equations rather than roots) and the slot device are field-free.
 
 ## Open questions
 

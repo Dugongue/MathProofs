@@ -7779,3 +7779,9 @@ On strongly rigid tensors (almost all tensors for n >= 8) the special-linear cha
 ### RealBilinearSystemsAndExistentialTheory
 For a fixed nonzero integral bilinear form B, real feasibility of Manin B-systems is existential-theory-of-the-reals complete whenever the centre of the adjoint algebra has a real point, and polynomial-time equivalent to Hilbert Nullstellensatz over C when B is of complex type (e.g. complex multiplication). An explicit form with centre Z[i] is still ER-complete, so the centre alone does not decide; a dichotomy is conjectured. Written proof, not independently audited. [Package](RealBilinearSystemsAndExistentialTheory/)
 <!-- rbset-20261207:end -->
+
+
+<!-- normchain-u1-20261207:start -->
+### NormChainReductionForSpecialLinearTI (update)
+Checks the weakest step against the full proof of Futorny-Grochow-Sergeichuk 2019 Theorem 1.1 (= CGQTZ Theorem 4.1): every step (identity-block rank comparisons, Krull-Schmidt for quiver representations, scalar normalisations by equations rather than roots) and the ordered-coordinate-algebra slot device are field-free. The norm-chain theorems hold over every number field; no correction. Open Question 1.9 remains open. Written proof, not independently audited. [Package](NormChainReductionForSpecialLinearTI/)
+<!-- normchain-u1-20261207:end -->
