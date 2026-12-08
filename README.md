@@ -6765,3 +6765,9 @@ Products of two scaled Pell tori over polynomial rings (base equations in the in
 ### UniformDefinitionsOfIntegersAndInfiniteAlgebraicFields
 Unconditional: no single Diophantine formula defines Z in all totally real number fields, in all number fields with a real place, or in all fields with a split prime over p (persistence to Q^tr, real-closed and p-adically closed algebraic fields, which are decidable). Against the announced uniform abc over all number fields (Alpöge and coauthor, Dec 2026): exact accounting of rank stability, abc constants and Northcott over infinite fields; over Q^ab both rank stability and Northcott fail, so the Pasten–Vidaux mechanism cannot reach it. Written proof, not independently audited. [Package](UniformDefinitionsOfIntegersAndInfiniteAlgebraicFields/)
 <!-- uniformdefs-20261207:end -->
+
+
+<!-- recdiv-20261207:start -->
+### DivisibilityBetweenRecurrenceTermsUnderAnnouncedSubspace
+Divisibility between linear-recurrence terms against the announced effective subspace theorem (Alpöge and coauthor, Dec 2026, statement without proof): whether the Corvaja-Zannier structural case holds is decidable by algebra in the ring of exponential polynomials; otherwise the solution set is finite and (conditionally) computable, so one-index divisibility reduces exactly to polynomial-index divisibility P(n) | K(n). For two indices the large-divisor part is finite and computable (conditional effective gcd bound), each fixed-m slice is periodic, and the residue is a uniform Skolem-modulo-u_m problem that no height bound controls. Written proof, not independently audited. [Package](DivisibilityBetweenRecurrenceTermsUnderAnnouncedSubspace/)
+<!-- recdiv-20261207:end -->
