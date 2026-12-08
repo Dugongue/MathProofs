@@ -7809,3 +7809,9 @@ On strongly rigid tensors, TI_SL splits into one geometric question (product of 
 ### StemGroupShortIsomorphisms
 For every fixed N >= 1, deciding whether two stem torsion-free class-2 nilpotent groups (centre = derived subgroup) admit an isomorphism of height <= N is NP-complete, already with two central generators and on two presentations of the same group H_{2a+1}(Z) x H_{2b+1}(Z). A symplectic transvection inside one Heisenberg factor replaces the radical shear of the earlier non-stem construction. Written proof, not independently audited. [Package](StemGroupShortIsomorphisms/)
 <!-- stem-short-iso-20261207:end -->
+
+
+<!-- no-unique-sol-20261207:start -->
+### BilinearSystemsWithoutUniqueSolutions
+Over every field, if a fixed bilinear map B has a nontrivial automorphism pair (A, D), no B-system with unknowns on both sides has exactly one solution. Hence #SAT reduces parsimoniously to counting B-system solutions over F_q exactly when the automorphism group of B is trivial (only possible over F_2), the other direction forcing P = NP; this settles the open F_2 parsimony criterion. Written proof, not independently audited. [Package](BilinearSystemsWithoutUniqueSolutions/)
+<!-- no-unique-sol-20261207:end -->
