@@ -56,7 +56,7 @@ Let A = Z[x_1, …, x_n] with the toric structure ψ_m(x_i) = x_i^m. Given f_1, 
 1. The **toric versus free** distinction is the F₁-type of a generator. A toric generator (ψ_m x = x^m) has Z-valued F₁-points {0, 1}. A free λ-generator (ψ_m x = p_m(x), a power sum) has every integer as an F₁-point. Borger identifies the free Λ-ring on one generator with the Weil restriction of the affine line from Z to F₁, so the unrestricted Z-line is exactly what carries Σ⁰₁.
 2. **Comparison with Z-points.** For binomial systems the Z-points are NP-complete (`MonoidSchemeShadowOfManinsTheorem`, 9038dd0), while the ψ-points are in P by (a). The F₁-points keep only the support semilattice. The unit and torus part, where the integer-programming hardness sits, is invisible to them.
 3. **Other targets.** For ψ-points of Z[M] with values in the toric Λ-ring Z[C_N] (the cyclic group algebra), the same argument shows a point is a monoid map M → C_N ∪ {0}. For binomial presentations this is a support pattern plus a linear system over Z/N, which is again polynomial time (Smith normal form).
-4. The 2 / 3 line in (a)/(b) is the "length-3 additive relation" line of the semilattice methods round. At the level of F₁-points it separates P from NP rather than decidable from undecidable. The jump to Σ⁰₁ needs a different ingredient, the free generator.
+4. The 2 / 3 line in (a)/(b) is the "length-3 additive relation" line of the semilattice methods packages (`SemilatticeMethodsForManinIndex`). At the level of F₁-points it separates P from NP rather than decidable from undecidable. The jump to Σ⁰₁ needs a different ingredient, the free generator.
 
 ---
 
