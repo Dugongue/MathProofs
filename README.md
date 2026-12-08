@@ -7098,3 +7098,9 @@ Using the announced Lang–Vojta and Bombieri–Lang statements, every positive-
 
 From the announced uniform Bombieri–Lang statement: for a representation of degree d in m unknowns, at most ack 23 (max(m,d,1)+1) rational points of each fibre lie off its Lang locus, uniformly in x and with no dependence on Mordell–Weil ranks. So the witness count equals the count on the special part up to O(1). In two unknowns, witnesses on genus-≥2 components are boundedly many and have O(n) bits (announced effective Mordell for plane curves). The generic fibre over the x-line can be of general type and non-isotrivial while the witness pairs are Zariski dense. Written proof, not independently audited. [Package](UniformWitnessCountsOffTheLangLocus/)
 <!-- pts-uc-20261207:end -->
+
+
+<!-- v07redund-20261207:start -->
+### AnnouncedVojtaAbcSzpiroRothRedundancies
+Reverse direction for the announced Vojta statement and redundancies among the announced abc, Szpiro and Roth files. AbcInequalityFields follows from AbcInequalityRelative; Szpiro over Q and over number fields follows from the announced abc (exact slope match 6(1+e)/(1-5e) = 6+1/(m+1)), and Szpiro over fields even from Vojta alone; the Vojta tower constants specialised to P^1 give abc with a tower-5 constant and do not reproduce the announced abc or Roth constants. Written proof, not independently audited. [Package](AnnouncedVojtaAbcSzpiroRothRedundancies/)
+<!-- v07redund-20261207:end -->
