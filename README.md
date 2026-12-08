@@ -313,3 +313,9 @@ A Lie algebra Gysin argument shows the volume class of a nilpotent Lie algebra G
 ### ConcurrenceWallExtensionsIndex
 Index of ten packages extending and correcting the concurrence-degree dichotomy (`f85aaa9`, `aa09927`, `c311205`). Corrected picture: point-degree ≤2 is a field-free AC⁰ test; point-degree ≤4 is universal over every infinite field (degree 3 open); the wall equals the parameter-free existential theory of the fraction field (none over C, R, Q_p, F_q((t)), Q^tr; H10 over number fields and Q^ab); bounded triple-point slices are decidable; conics move the wall to two; periodic configurations are Σ¹₁-complete, unconditionally over Q. Records six corrections to the base packages. Informal, not independently audited. [Package](ConcurrenceWallExtensionsIndex/)
 <!-- concurrence-wall-extensions-index:end -->
+
+
+<!-- free-nilpotent-sources-only-free-20261207:start -->
+### FreeNilpotentSourcesSeeOnlyFreeNilpotentTargets
+A closed oriented manifold with free nilpotent fundamental group (any rank, any class) maps with nonzero degree to a nilmanifold only if the target's Lie algebra is itself free nilpotent of the same class (rational H_2 surjectivity plus Hopf's formula). Free nilpotent nilmanifolds are flexible, so the sign condition (S) fails for every inflexible target and the free-source route to the degree set Z_{<=1} is closed for all nilmanifold targets, Dyer's and Favre's included, pure or mixed weight. Written proof, not independently audited. [Package](FreeNilpotentSourcesSeeOnlyFreeNilpotentTargets/)
+<!-- free-nilpotent-sources-only-free-20261207:end -->
