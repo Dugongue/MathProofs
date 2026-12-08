@@ -6916,3 +6916,9 @@ Every fibration of an H_3 surface instance (two quadrics in four unknowns) whose
 ### PowerfulPellCoordinatesInProductSystems
 Conditionally on the announced abc over Q, every solution of r^2 - d t^2 = ±1 with t powerful has |t| < 32 d^7 tower(3,126)^8 (and |r| < 32 d^5 tower(3,126)^8 for r powerful), so this 5-product family is decidable uniformly in d; the qualitative finiteness is the known Ribenboim-Walsh implication. In the family "Pell conic + coordinate equal to a monomial", abc is essential exactly when all exponents are at least 2 with gcd 1, first at 5 products; squares and cubes are decided by Baker. Written proof, not independently audited. [Package](PowerfulPellCoordinatesInProductSystems/)
 <!-- x02-powpell-20261207:end -->
+
+
+<!-- v01-hyperbolic-20261207:start -->
+### GenericHyperbolicEquationsUnderAnnouncedHeights
+CONDITIONAL on the announced effective "hyperbolic implies Mordellic" statements (Alpöge and coauthor, Dec 2026; BombieriLangHeights, ProjectiveHeights.Hyperbolic and LogarithmicHeights.Hyperbolic), combined with the unconditional hyperbolicity theorems of Brotbek, Deng, Demailly and Brotbek–Deng. Consequences: H10 over Z, N, Q and every number field is decidable on a dense Zariski-open set of polynomials of degree d ≥ ⌊(e(N−1))^{2N}/3⌋ in N unknowns, for every N. General forms of high degree satisfy a many-variable Thue theorem (F(x) = m has finitely many computable solutions, with a radical height bound). Superelliptic equations y^d = f(x_1..x_n) have computable rational points. The open band of shapes left without a generic decision procedure is mapped. Written proof, not independently audited. [Package](GenericHyperbolicEquationsUnderAnnouncedHeights/)
+<!-- v01-hyperbolic-20261207:end -->
