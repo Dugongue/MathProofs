@@ -6825,3 +6825,9 @@ On curve families (every fibre of dimension at most 1), bounded-fold is Sigma_2-
 ### HilbertNullstellensatzInAMUnderAnnouncedERH
 Koiran's proof that Hilbert's Nullstellensatz is in AM uses GRH only for the Dedekind zeta function of one non-Galois field per instance, so HN, DIM, the parametric Nullstellensatz and tensor rank over C are in AM conditional only on the announced ERH (no Artin holomorphy). Using only Lean-verified Dirichlet GRH, an NP-hard promise version (zero-dimensional systems with a solution over Q^ab) is in promise-AM. Written proof, not independently audited. [Package](HilbertNullstellensatzInAMUnderAnnouncedERH/)
 <!-- koiran-erh-20261207:end -->
+
+
+<!-- h3-bounds-20261207:start -->
+### ThreeProductSearchBoundsAndGRH
+Accounting of where the Riemann hypothesis enters the decision procedures for three-product systems: the auxiliary Chebotarev step is replaced by an elementary Schur-prime argument, Lean-verified Dirichlet GRH only improves the least-prime exponent, and an unconditional search bound follows from Linnik and Dietmann's small solutions. Dirichlet GRH does not give the Artin-type hypothesis for product × Pell by Hooley's method; general product × Pell stays open under any GRH. Written proof, not independently audited. [Package](ThreeProductSearchBoundsAndGRH/)
+<!-- h3-bounds-20261207:end -->
