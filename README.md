@@ -7893,3 +7893,9 @@ The torus certificate (rank of the Lie-visible torus equals the dimension of a m
 ### SkolemProblemAtEveryFixedOrderInCoRP
 The announced explicit first-zero bound for the Skolem problem is, for each fixed order N, a polynomial in the coefficient size; with the Bacik-Ouaknine-Worrell coRP algorithm for bounded Skolem this puts the Skolem problem of every fixed order in coRP. Consequences: zero-freeness has short Diophantine certificates (via NP = D), NP-hardness at a fixed order would give NP = coNP, and the bound's shape is optimal up to the exponent. Written proof, not independently audited. [Package](SkolemProblemAtEveryFixedOrderInCoRP/)
 <!-- skolem-fixed-order-corp-20261207:end -->
+
+
+<!-- chargeprand-20261207:start -->
+### ChargePseudorandomnessForSpecialLinearTI
+On strongly rigid tensors, special-linear tensor isomorphism reduces to TI (almost every orbit) if and only if a charge-pseudorandomness assumption relative to a TI oracle fails; for polynomial q the question is which characters of the charge group a TI oracle can compute. The assumption is the canonical form of pseudorandom action that survives a TI oracle, implies TI search is hard even given TI decision and P != NP, follows oracle-free from PRA, and cannot be derived from PRA by black-box reductions. Partial notes on the odd-p Chevalley-Warning invariant (a mod-p count of singular slice combinations) and on coprime invariant degrees. OQ 1.9 remains open. Written proof, not independently audited. [Package](ChargePseudorandomnessForSpecialLinearTI/)
+<!-- chargeprand-20261207:end -->
