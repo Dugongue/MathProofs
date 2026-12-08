@@ -7755,3 +7755,9 @@ For a fixed nonzero bilinear form B over F_q, every B-system has #solutions = [a
 ### ApproximateTensorIsomorphismByField
 Approximate tensor isomorphism under rank distance (is T within tensor rank k of some isomorphic image of S) is polynomial-time equivalent to the existential theory of the field, for every field: NP-complete over F_q, ER-complete over R, equivalent to Hilbert 10 over Q; over Z it is Sigma_1-complete. Fixed k >= 1 over F_q is open. Written proof, not independently audited. [Package](ApproximateTensorIsomorphismByField/)
 <!-- apti-20261207:end -->
+
+
+<!-- orb-manin-vs-ti-20261207:start -->
+### ManinSolvabilityVersusTensorIsomorphism
+Box-solvability of Manin bilinear systems (NP-complete for every fixed form) Turing-reduces to tensor isomorphism over F_q only if PH collapses to its second level, since TI over F_q is in NP and coAM; it is Karp-equivalent to bounded-height integral TI given the companion NP-completeness result, and unbounded Manin solvability reduces to no decidable TI variant. The exact-orbit-count template does not reach tensor orbit-closure intersection. Written proof, not independently audited. [Package](ManinSolvabilityVersusTensorIsomorphism/)
+<!-- orb-manin-vs-ti-20261207:end -->
