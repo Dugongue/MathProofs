@@ -7123,3 +7123,9 @@ Fixes candidate "essential fibres" of Diophantine representations (closure of in
 ### VojtaBombieriLangManinIndex
 Index of eleven packages applying the Vojta / Bombieri–Lang statements announced by Alpöge and coauthor (Dec 2026, statements without proof) to the Manin / Hilbert's tenth problem project: integral points in many unknowns, generic hyperbolic equations, Lang exceptional sets, uniform counts and solution-count levels, the general-type band of product systems H_n, Campana points, bounded-degree points on curves, the dimension shift, and redundancies among the announced statements. Includes the dependency web, a consequences table, and the Masser (2002) consistency check. Written proofs, not independently audited. [Package](VojtaBombieriLangManinIndex/)
 <!-- vojta-bombieri-lang-manin-index:end -->
+
+
+<!-- inv-witnesspair-20261207:start -->
+### WitnessPairClosuresOfDiophantineRepresentations
+Studies the generic fibre over the x-line of the Zariski closure of polynomial-height witness pairs. For one representation it has no invariant geometry: N alone has equivalent representations whose generic witness fibre is a point or a genus-g curve of general type. The minimum dimension delta(S) over all representations is a real invariant: delta(S) = 0 exactly for finite unions of x-images of integral points on Siegel curves (genus 0, at most two points at infinity), which forces S into P; primes, composites, squarefree numbers and sums of two squares have delta >= 1. Written proof, not independently audited. [Package](WitnessPairClosuresOfDiophantineRepresentations/)
+<!-- inv-witnesspair-20261207:end -->
