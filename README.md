@@ -8208,3 +8208,9 @@ A context note separating two "undecidabilities". Our solvability problems over 
 ### DifferentiableGermProblemsInThePlane
 C^k germ problems at 0 in R^2 (finite k) remain open, but are bracketed: a C^k solution of high enough order (a threshold from strong Artin approximation, any dimension) forces an analytic one, so Sol(C^inf) is the intersection of all Sol(C^k). In the plane, a continuous solution with prescribed k-th order asymptotics is a decidable necessary condition, and a nondegenerate rescaled limit is a decidable sufficient condition; both are strictly separated from C^k solvability by explicit examples. Written proof, not independently audited. [Package](DifferentiableGermProblemsInThePlane/)
 <!-- differentiable-germs-plane-20261207:end -->
+
+
+<!-- congruent-r3-20261207:start -->
+### CongruentNumbersInsideThreeProductSystems
+The congruent-number problem, and rank positivity for every elliptic curve over Q with full rational 2-torsion, reduce to finitely many instances of the residual class R_3 of three-product systems (support-3 stratum). The trivial solutions are removed not by an inequation but by 2-descent classes at the bad primes, which are congruence conditions. Hence a decision procedure for H_3 would decide congruent numbers unconditionally. Written proof, not independently audited. [Package](CongruentNumbersInsideThreeProductSystems/)
+<!-- congruent-r3-20261207:end -->
