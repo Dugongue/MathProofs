@@ -7985,3 +7985,9 @@ Under the announced abc over Q, S-unit equations with s input primes are solvabl
 
 Index of 14 packages on whether special-linear tensor isomorphism reduces to ordinary tensor isomorphism (Chen–Grochow–Qiao–Tang–Zhang Open Question 1.9). They cover new classes where the reduction holds (number-field Galois multiplication tensors in one query, larger finite-field rank-frame classes), barrier theorems (no small determinant-reading gadget in the structure-query model, and a height barrier over Q), and an equivalence of the generic case with a charge-pseudorandomness assumption. The question remains open. Written proofs, not independently audited. [Package](SpecialLinearTensorIsomorphismIndex/)
 <!-- tisl-index-20261207:end -->
+
+
+<!-- norm-form-danielewski-entire-witnesses:start -->
+### [NormFormDanielewskiEntireWitnesses](NormFormDanielewskiEntireWitnesses/)
+Removes the squarefree and single-ramified-point restrictions from twisted Danielewski surfaces over $\mathcal{O}(\mathbb{C})$ and extends non-rigidity to all finite Galois norm-form Danielewski varieties $N_{L/K}(u_1, \dots, u_m) = p(z, w_1, \dots, w_r)$ via a cohomological norm-one unit surjectivity theorem on finite Galois branched covers of $\mathbb{C}$.
+<!-- norm-form-danielewski-entire-witnesses:end -->
