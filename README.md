@@ -7431,3 +7431,9 @@ A B-system is the bilinear system with Kronecker coefficient tensor a⊗B: an oi
 ### CompressingBilinearMapsAreNeverCollisionResistant
 Every compressing bilinear map over a field (dim Z < dim X + dim Y) has collisions with arbitrary prescribed distinct first components, found by one homogeneous linear solve; no genericity needed, so no compressing B-system map f_a is collision resistant over F_q. On the integer box, (U,V) and (-U,-V) always collide, and collisions with chosen first components are exactly 2N-short kernel vectors of a structured integer matrix, so collision resistance there is a structured SIS question, left open. Written proof, not independently audited. [Package](CompressingBilinearMapsAreNeverCollisionResistant/)
 <!-- mq-collisions-20261207:end -->
+
+
+<!-- r-shafhyp-20261207:start -->
+### ShapeOfTheAnnouncedShafarevichBoundsForHypersurfaces
+Tests the shape of the announced effective Shafarevich bounds for smooth hypersurfaces (Alpöge and coauthor, Dec 2026, statement without proof). Binary quartics built from S-unit triples show that the announced coefficient-height bound, linear in log N_S, cannot be improved. The announced count is consistent with Erdős-Stewart-Tijdeman. Over Q with everywhere good reduction in dimension at most 3, only the binary cubic xy(x+y) occurs (known ingredients). Written proof, not independently audited. [Package](ShapeOfTheAnnouncedShafarevichBoundsForHypersurfaces/)
+<!-- r-shafhyp-20261207:end -->
