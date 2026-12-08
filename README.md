@@ -7905,3 +7905,9 @@ On strongly rigid tensors, special-linear tensor isomorphism reduces to TI (almo
 ### ConstantAmbiguityBarrierForHyperbolicDiophantineProblems
 Using the announced uniform count (UniformBombieriLang), every Diophantine problem whose solution sets are hereditarily of general type has constant ambiguity, so it lies in UP_{≤c} ⊆ SPP. Consequences: rational or integral points on bounded-degree curves of genus ≥ 2 (curve and number field in the input), Thue equations of fixed degree ≥ 4 and Thue–Mahler equations with a fixed number of primes are not NP-hard unless NP ⊆ SPP. Any D-representation of an NP-complete language (NP = D, Yu) must have infinitely many fibres containing non-general-type subvarieties, which carry all but boundedly many witnesses. Genus ≥ 2 is sharp: genus 0 and 1 have unbounded counts. Written proof, not independently audited. [Package](ConstantAmbiguityBarrierForHyperbolicDiophantineProblems/)
 <!-- na-ambiguity-20261207:end -->
+
+
+<!-- counting-short-witnesses-20261207:start -->
+### CountingSolutionsOfDiophantineEquationsWithShortWitnesses
+A counting form of NP = D: every #P function is the quotient of the short-solution counts of two fixed polynomials that share one frame factor, so #P is in FP with two queries to such counts and PP is a comparison of two of them. Using the announced uniform Mordell count, two-unknown families whose fibres are curves of genus at least 2 have counts bounded by a constant, computable with O(1) NP queries, and cannot carry counting hardness unless PH collapses to P^NP. Written proof, not independently audited. [Package](CountingSolutionsOfDiophantineEquationsWithShortWitnesses/)
+<!-- counting-short-witnesses-20261207:end -->
