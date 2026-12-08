@@ -8439,3 +8439,10 @@ These are genus-0 families of punctured spheres cut out by a curve D in P¹ × P
 ### QuadraticSystemsInThreeUnknownsAreDecidable
 Systems of any number of quadratic equations in three unknowns are decidable over Z: every curve component has geometric genus at most one (Bezout and Castelnuovo), so Baker–Coates, Poulakis and an elementary Pell-orbit argument finish. With four unknowns, quadratic systems already contain the problem of deciding rational points on genus-one curves cut by two quadrics in P³ (disjunctive reduction; many-one with six unknowns). Written proof, not independently audited. [Package](QuadraticSystemsInThreeUnknownsAreDecidable/)
 <!-- quadratic-systems-three-unknowns-20261207:end -->
+
+
+<!-- small-zeros-integral-hasse-20261207:start -->
+### SmallZerosAndTheIntegralHassePrincipleForRandomPolynomials
+
+For random integer polynomials in n unknowns of degree d with coefficients in [−H, H], zeros of size up to H^{(d+1)/n − ε} occur with probability O(H^{−nε}) when d > n; for plane curves of degree d ≥ 3 this is H^{(d+1)/2 − ε}. At every even degree the integral Hasse principle fails for a positive proportion of instances (definite top form), so search-against-local-obstruction is not generic there, even in the circle-method range; a definiteness test repairs it. For d > n, generic decidability would require non-solvability certificates on a positive proportion of instances; the main question (n = 2, d ≥ 4) stays open. Written proof, not independently audited. [Package](SmallZerosAndTheIntegralHassePrincipleForRandomPolynomials/)
+<!-- small-zeros-integral-hasse-20261207:end -->
