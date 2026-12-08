@@ -6777,3 +6777,9 @@ Divisibility between linear-recurrence terms against the announced effective sub
 ### ThreeUnknownEquationsDecidableOutsideDegreeThree
 Degree threshold for Hilbert's tenth problem in three unknowns under the announced effective Lang–Vojta statements (Alpöge and coauthor, Dec 2026): a degree-d surface with smooth closure and smooth curve at infinity is log general type iff d ≥ 4, so solvability, infinitude and counts are decidable there; degree ≤ 2 is known, degree 3 (log Calabi–Yau, e.g. sums of three cubes) is untouched. Corollary: a degree ≥ 4 three-variable polynomial with undecidable value set must have a singular leading-form curve. Written proof, not independently audited. [Package](ThreeUnknownEquationsDecidableOutsideDegreeThree/)
 <!-- threeunk-20261207:end -->
+
+
+<!-- buchiunif-20261207:start -->
+### BuchiProblemUniformOverNumberFields
+From the announced uniform Bombieri–Lang statement (Alpöge and coauthor, Dec 2026; conjunct Lang, bound ack(23, σ+1) uniform over fields of degree ≤ σ) and Vojta's curve classification on the Büchi surface: every Büchi sequence of length ≥ ack(23, σ+1)+8 in any number field of degree ≤ σ is trivial. Hence one field-independent positive-existential definition of multiplication from addition and squares; the positive-existential theory of (K; 0, 1, +, Sq) is Σ₁-complete for Q, quadratic and multiquadratic fields (with announced abc and Bhargava–Burungale). Written proof, not independently audited. [Package](BuchiProblemUniformOverNumberFields/)
+<!-- buchiunif-20261207:end -->
