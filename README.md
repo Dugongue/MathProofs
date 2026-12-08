@@ -7223,3 +7223,9 @@ For a 0/1 matrix A, perm(A) is the number of integer points (x, y) with 0 <= x <
 ### IndefiniteTernaryQuadricFamiliesAndTheQuadricDichotomy
 Fixed-shape indefinite ternary quadric families Q_a(y) = n(a) are in NP ∩ coNP ∩ ZPP^FACT (modulo the cited local spinor-norm tables of Schulze-Pillot), via an explicit form of Kneser's spinor-exception criterion that also decides which half of the spinor genera represents n; rank ≥ 4 non-diagonal indefinite families are in NP ∩ coNP. With earlier results: for rank ≥ 3 the real place decides (indefinite easy, definite NP-hard), for rank 2 it decides nothing. Written proof, not independently audited. [Package](IndefiniteTernaryQuadricFamiliesAndTheQuadricDichotomy/)
 <!-- arith-ternary-20261207:end -->
+
+
+<!-- count-axkatz-20261207:start -->
+### FirstDigitBeyondAxKatzIsParityPComplete
+Over F_2, Ax-Katz forces 2^{ceil(n/d)-1} to divide the number of zeros of a degree-d polynomial; for d | n the first free digit equals the parity of perfect matchings of the hypergraph of top-degree monomials. Hence it is a Pfaffian (polynomial time) for quadratics and ParityP-complete for cubics, via parsimonious reductions to 3-dimensional matching. Written proof, not independently audited. [Package](FirstDigitBeyondAxKatzIsParityPComplete/)
+<!-- count-axkatz-20261207:end -->
