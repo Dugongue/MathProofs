@@ -7462,3 +7462,9 @@ Quadratic systems reduce exactly to scalar bilinear systems (r = n+1, s = s'+n+1
 ### DistributionalCompletenessOfBoundedBilinearSystems
 For every fixed nonzero bilinear map B, the bounded B-system problem with a constant box is DistNP-complete (deterministic Levin reductions) under an explicit P-computable distribution: a fixed bilinear template with random coefficient bits; under UP not in DTIME(2^{O(n/log n)}) it is not in AvgP (via Hirahara 2021). Conversely, by Gurevich's flatness theorem, no uniform distribution on systems of a given shape is complete under deterministic reductions unless DEXP = NEXP. Written proof, not independently audited. [Package](DistributionalCompletenessOfBoundedBilinearSystems/)
 <!-- distnp-20261207:end -->
+
+
+<!-- sis-hash-20261207:start -->
+### SISHashesFromFixedBilinearMaps
+For a fixed bilinear map B, a bounded bilinear system with frame right unknowns computes the hash u ↦ (Σ_i B(u_i, w_qi))_q mod q. The hash matrix is exactly uniform (Ajtai's SIS in dimension ps) iff the flattening of B along the right factor is onto mod q; trace forms qualify. For every B with zero left radical, breaking the hash yields an SIS solver in dimension s, which is tight for Z[x]/(x^d−1). The seed regime with s ≥ r_L r_R is shown to be degenerate. Written proof, not independently audited. [Package](SISHashesFromFixedBilinearMaps/)
+<!-- sis-hash-20261207:end -->
