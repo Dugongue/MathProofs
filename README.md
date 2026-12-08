@@ -8027,3 +8027,9 @@ Speculative reconstruction of how a Stepanov-type auxiliary-polynomial argument 
 ### BirchIrreducibilityOfCircuitEncodings
 If the top forms of a polynomial system satisfy N - dim V* >= R + 2 (much weaker than Birch's condition), the complex solution variety is irreducible; so no encoding of a circuit in which the input bits are finite-valued on the complex variety can satisfy the hypotheses of the circle method once the circuit has two accepted inputs. Encodings with finitely many integer zeros get the main term 0 in every applicable regime, and for Booleanness imposed by a fixed box the scale-1 main term misses even the full cube by a factor tending to 0 or infinity. The circle-method route to counting encoded circuits fails at the main-term step. Written proof, not independently audited. [Package](BirchIrreducibilityOfCircuitEncodings/)
 <!-- birch-irreducibility-20261207:end -->
+
+
+<!-- absolute-shtuka-requirements-20261207:start -->
+### AbsoluteShtukaRequirementsAndCandidates
+Speculative reconstruction, from announced statements only, of what an "absolute shtuka" must be: the released arithmetic BMY/Szpiro/abc constants are exactly the function-field Kodaira–Spencer constants, so the definition must give Spec O_F both a Frobenius on a self-product (for Stepanov) and an absolute derivation (for Kodaira–Spencer). Kills the λ-structure of Z alone, the Borger/Durov self-products and perfect settings; reads ψ(x) as a diagonal–Frobenius intersection on Spec Z[q] via log Φ_n(1) = Λ(n); proposes a Habiro/prismatic shtuka with Adams Frobenii and a connection satisfying Nφ_m = mφ_mN (Cartier in char p, Fontaine's relation p-adically). Written proof, not independently audited. [Package](AbsoluteShtukaRequirementsAndCandidates/)
+<!-- absolute-shtuka-requirements-20261207:end -->
