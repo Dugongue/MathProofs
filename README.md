@@ -319,3 +319,9 @@ Index of ten packages extending and correcting the concurrence-degree dichotomy 
 ### FreeNilpotentSourcesSeeOnlyFreeNilpotentTargets
 A closed oriented manifold with free nilpotent fundamental group (any rank, any class) maps with nonzero degree to a nilmanifold only if the target's Lie algebra is itself free nilpotent of the same class (rational H_2 surjectivity plus Hopf's formula). Free nilpotent nilmanifolds are flexible, so the sign condition (S) fails for every inflexible target and the free-source route to the degree set Z_{<=1} is closed for all nilmanifold targets, Dyer's and Favre's included, pure or mixed weight. Written proof, not independently audited. [Package](FreeNilpotentSourcesSeeOnlyFreeNilpotentTargets/)
 <!-- free-nilpotent-sources-only-free-20261207:end -->
+
+
+<!-- multiplicative-local-set-elliptic-20261207:start -->
+### TheMultiplicativeLocalSetIsTheEllipticSet
+The peripheral group of an I_n fibre of a punctured Weierstrass fibration is the HNN extension <t, b : [t, b^-1 t b] = 1> of Z^2, and the I_n local set of continuous sections is exactly its set of tree-elliptic elements of t-exponent n. For every n >= 2 the n-nodal smoothing has hyperbolic boundary loops, so sections of nodal surfaces do not transfer to I_n surfaces in general; the existence question for N >= 2 stays open. Written proof, not independently audited. [Package](TheMultiplicativeLocalSetIsTheEllipticSet/)
+<!-- multiplicative-local-set-elliptic-20261207:end -->
