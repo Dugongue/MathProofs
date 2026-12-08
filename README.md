@@ -8160,3 +8160,9 @@ Conditional on Theorem D.1 (Boolean tensor contraction) of the October 2026 ETH-
 ### ThresholdGatesInTheETHCountingEngine
 Threshold gates enter the counting routine of "The Exponential Time Hypothesis is False" natively, as one polynomial factor each with no auxiliary variables, so depth-two threshold circuits with linearly many wires and polynomial weights are counted in subexponential time (a consequence of the paper). A proved limit of the paper's Taylor-recovery routine (product degree d >= C n sqrt(log n) forces more than 2^n work), together with degree lower bounds for threshold factors including the mod-2^l truncation, shows that polynomial-size THR∘THR, MAJ∘MAJ, SYM∘k-CNF and ACC∘THR are not improved; NEXP not in THR∘THR is not advanced. Written proof, not independently audited. [Package](ThresholdGatesInTheETHCountingEngine/)
 <!-- thr-engine-20261207:end -->
+
+
+<!-- kill-limits-20261207:start -->
+### LimitsOfTheETHRefutingCounterForLowerBounds
+Adversarial verdicts on feeding the subexponential #k-SAT counter (Boolean tensor contraction, 2^{O(s/sqrt log s)} for s edges) into algorithms-to-lower-bounds theorems. The engine is nontrivial only up to about n sqrt(log n) wires, which kills the NEXP, NQP, almost-everywhere and THR∘THR targets; only Williams' SAT template survives, and that is the source paper's own Corollary 1.4. Also: width enters only through sparsification, the symmetric-gate part of the wire-count extension is implied by Corollary 1.4, and the counter relativises and localises exactly up to its degree cap. Written proof, not independently audited. [Package](LimitsOfTheETHRefutingCounterForLowerBounds/)
+<!-- kill-limits-20261207:end -->
