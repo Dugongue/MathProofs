@@ -6861,3 +6861,9 @@ Using the effective Siegel theorem announced by Alpöge and collaborator (Decemb
 ### UniformCountsOnCurveStrataOfProductSystems
 Instances of H_n (linear systems with n product constraints) whose solution set is a curve are isomorphic to curves of degree at most 2^n in 3n coordinates; using the uniform Mordell count announced by Alpoge and collaborator (full proof not yet public), solutions on genus >= 2 components are bounded by a function of n alone, while over Z genus-0 and genus-1 strata have unbounded finite counts. Mordellic instances have at most ack(23,3n+1) rational solutions (announced uniform Bombieri-Lang), and over Q finite-fold equals bounded-fold for families with general-type surface fibres. Written proof, not independently audited. [Package](UniformCountsOnCurveStrataOfProductSystems/)
 <!-- curvestrata-20261207:end -->
+
+
+<!-- realplace-hn-20261207:start -->
+### ModPSolvabilityRealPlaceAndFunctionRingNullstellensatz
+The constant-coefficient fragment of Hilbert's tenth problem over C[z], entire, real-analytic, smooth and continuous functions of one complex variable is exactly Hilbert's Nullstellensatz (NP-hard, in CH, in AM under the announced ERH); bounded-degree H10 over C[z] is equivalent to it, while fibre-dimension-0 instances need degree up to 2^(n-1). For zero-dimensional systems, real solvability is determined by the set of primes of mod-p solvability up to density zero (2-adic solvability is not), with an explicit small non-solvability prime under the announced ERH. Written proof, not independently audited. [Package](ModPSolvabilityRealPlaceAndFunctionRingNullstellensatz/)
+<!-- realplace-hn-20261207:end -->
