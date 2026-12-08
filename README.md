@@ -7316,3 +7316,9 @@ Whether Z is honestly Diophantine over C[z] (witness degree polylogarithmic in t
 ### TwoUnknownEquationsWitnessSizeByGenus
 Shortest solutions of two-unknown equations against input length: for infinitely many primes p the conic x² − 2(pz + r)² = 1 is solvable with every solution exponentially long (unconditional), so genus 0 defeats any polynomial witness law. From the announced MordellPlaneCurves statement, curves all of whose rational components have genus at least 2 have rational points of polynomial height under dense encoding, putting that stratum in NP; a sparse genus-(N−1) example shows density is necessary. Written proof, not independently audited. [Package](TwoUnknownEquationsWitnessSizeByGenus/)
 <!-- fld-twounk-20261207:end -->
+
+
+<!-- fun-continuous-20261207:start -->
+### ComplexityOfContinuousSolutionsInOneComplexVariable
+Hilbert's tenth problem over continuous functions of one complex variable, known to be decidable, is in 2-EXPTIME: the decision procedure is a bounded number of doubly exponential stratification and cylindrical-decomposition steps. Two-point connectivity of complex varieties (NP-hard) reduces to it, so it is PSPACE-hard if that problem is; smooth and real-analytic versions are HN-hard with no upper bound yet. Written proof, not independently audited. [Package](ComplexityOfContinuousSolutionsInOneComplexVariable/)
+<!-- fun-continuous-20261207:end -->
