@@ -79,7 +79,7 @@ Theorem D is the law in its smallest form: the same B, the same extra quadratic,
 | 9 | RandomSixManifoldsAndDegreesOfMapsToCP3, e1bc378: D(M, CP³) = Z generically, local for b₂ ≥ 17 (Birch) | noncompact (odd degree) | 2 (CM) | a real cubic form is never definite, so every CP³ instance is noncompact; the generic easy case is (CM) |
 | 10 | MapsToComplexProjectiveSpaceSumsOfPowersAndCubicForms, 40ba796: degree 12 NP-hard on spin 6-manifolds | noncompact, degenerate | 3 | hardness sits on singular cubic forms with small h-invariant, where (CM) does not apply |
 | 11 | TwoProductSystemsAreInNP, b2ee67a; TwoUnknownEquationsWitnessSizeByGenus, 6a25002: Pell gives exponential least solutions, H₂ ∈ NP by succinct certificates | noncompact torus | 3 | norm-one tori lack strong approximation; regulators make witnesses long |
-| 12 | RealBilinearSystemsCentroidDichotomy, 89c0675: boxed complex-type real B-systems ∃R-complete versus unboxed HN_C | compact vs noncompact over R | 1 (over R) | the real box is a compact real locus; over R the compact side is ∃R, not NP (see CompactnessIsWitnessLength) |
+| 12 | RealBilinearSystemsCentroidDichotomy, 89c0675: boxed complex-type real B-systems ∃R-complete versus unboxed HN_C | compact vs noncompact over R | 1 (over R) | the real box is a compact real locus; over R the compact side is ∃R, not NP (see CompactnessIsCertificateLength) |
 
 Twelve prior results; Theorem D is a new case.
 
