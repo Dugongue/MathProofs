@@ -7683,3 +7683,9 @@ Random Manin B-systems with I + J unknowns and R rows over C obey a zero–one l
 ### BoundedManinProofComplexity
 For every fixed nonzero integral bilinear form B, refuting "the Manin B-system S_phi has no solution in the box" costs the same as refuting the 3-CNF phi, up to constant factors in degree, in Nullstellensatz, Polynomial Calculus (every field), bounded-depth Frege and IPS. Hence explicit B-systems need linear PC degree and exponential PC size. Without the box, S_phi is still unsolvable over every characteristic-0 field. Written proof, not independently audited. [Package](BoundedManinProofComplexity/)
 <!-- bmpc-20261207:end -->
+
+
+<!-- cyca3-20261207:start -->
+### CyclicAlgebraReductionForSpecialLinearTI (update)
+The one-query matching step (Wedderburn plus forgetting the centre) is re-checked and holds. The open case (non-cyclic Sylow subgroups of unbounded order, e.g. multiquadratic fields of growing degree) is settled by the norm-chain query of NormChainReductionForSpecialLinearTI; splitting tests remain blind there. Written proof, not independently audited. [Package](CyclicAlgebraReductionForSpecialLinearTI/)
+<!-- cyca3-20261207:end -->
