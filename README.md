@@ -6929,3 +6929,10 @@ CONDITIONAL on the announced effective "hyperbolic implies Mordellic" statements
 
 Manin's Q-BLIN(B) systems carry a free G_m-action, so solution sets are stratified by quotient dimension qdim. Using Alpöge's announced effective Mordell theorem (EffectiveMordell.lean `Plane`), rational solvability with qdim <= 1 is <=_T RANK(Q) for every B, and Turing-equivalent to RANK(Q) for B = multiplication (BL_Q(mult) and BL_Z(mult) are m-equivalent to H10(Q), H10(Z) with qdim = dim). Over Z, using `AllDegrees.Siegel` (EffectiveMordellSharp.lean), the qdim <= 1 slice is decidable for every B up to one explicit Pell-recurrence divisibility residue; thresholds 1 <= d*_Z(mult) <= 10. Written proof, not independently audited. [Package](ManinBilinearSystemsCurveSlices/)
 <!-- m04-maninslices-20261207:end -->
+
+
+<!-- ubl-counts-20261207:start -->
+### UniformBombieriLangCountSpectraBeyondCurves
+
+Conditional on the announced UniformBombieriLang statement (Alpöge and coauthor, Dec 2026): on the class of varieties whose every subvariety of dimension at least 2 dominates a variety of general type (e.g. surfaces of general type, smooth surfaces of degree at least 5 in A^3), finite rational-point counts are bounded by an explicit M(sigma), infinitude is Sigma_1, and finite-fold equals bounded-fold (Pi_1-complete) on such families. Also: the announced UniformBombieriLang implies the announced UniformMordellCount. Written proof, not independently audited. [Package](UniformBombieriLangCountSpectraBeyondCurves/)
+<!-- ubl-counts-20261207:end -->
