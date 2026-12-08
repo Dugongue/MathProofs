@@ -8148,3 +8148,9 @@ Bombieri's Stepanov chain written over Spec O_K: arithmetic linear algebra, the 
 ### AuditAbsoluteShtukaProgrammeRound3
 Line-by-line audit of five packages that tried to construct the absolute Frobenius-plus-derivation structure reconstructed from the December 2026 announcement and to derive abc/Szpiro and ERH from it: all claims pass except one gap and one failure. New: by Littlewood's theorem the proposed Stepanov interface list with scale-independent errors is jointly false, so any Stepanov transport needs a loss growing with the scale; eight features forced on any construction are collected. No main conjecture is proved. Written argument, not independently audited. [Package](AuditAbsoluteShtukaProgrammeRound3/)
 <!-- audit-shtuka-r3-20261207:end -->
+
+
+<!-- size-wires-20261207:start -->
+### WireCountLowerBoundsFromTensorContraction
+Conditional on Theorem D.1 (Boolean tensor contraction) of the October 2026 ETH-refutation paper, some language in E^NP needs more than c m sqrt(log m) wires infinitely often, even for unbounded-depth circuits mixing binary gates, symmetric and threshold gates of any fan-in, and arbitrary gates of fan-in up to m^0.8; threshold and symmetric gates enter the contraction at cost below 3 edges per input wire. The exponent 1/2 is shown to be the exact limit of this route, NQP/NEXP versions are killed, and the almost-everywhere version needs the Chen-Lyu-Williams constant K = 1. Written proof, not independently audited. [Package](WireCountLowerBoundsFromTensorContraction/)
+<!-- size-wires-20261207:end -->
