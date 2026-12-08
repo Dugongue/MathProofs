@@ -1,0 +1,12 @@
+Add DagLikeConsistencyAndBoundedArithmeticNPD
+
+Crossover of Yamagata's S^1_2-provable consistency of DAG-like equational
+derivations (arXiv:2612.09010) with the S^1_2-derivation of NP = D. Shows
+subterm sharing is necessary (O(k) DAG-like vs >=2^k tree-like derivations of
+iterated squaring), that DAG-like consistency certifies feasible faithfulness
+of straight-line verifier encodings, and that as a theorem of S^1_2 it cannot
+cross the MRDP / NP = coNP threshold.
+
+Written proof, not independently audited.
+
+Co-Authored-By: Claude Opus 4.8 <noreply@anthropic.com>
