@@ -7851,3 +7851,9 @@ Easy side of CGQTZ Question 7.5: when every Jordan size of the asymmetry of B oc
 ### CompactCertificatesForIntegralCubeIsomorphism
 2 × 2 × 2 tensor isomorphism over Z is in NP: witnesses can be exponentially long, but compact witnesses (products of binary-exponent powers of small matrices) are verified deterministically by chains of small ideals. Some witness always has entries ≤ exp(C·H⁴ log H), so the worst-case least witness has bit length 2^{Θ(s)}; for fundamental discriminants the problem is in NP ∩ coNP under GRH. Two explicit non-isomorphic cubes with identical associated quadratic forms (D = 5832) show that a published reduction to principal-ideal testing must keep the coupling of the three ideal multipliers. Written proof, not independently audited. [Package](CompactCertificatesForIntegralCubeIsomorphism/)
 <!-- cube-compact-20261207:end -->
+
+
+<!-- geocharge-20261207:start -->
+### GeometricChargeInvariantsOfThreeTensors
+In characteristic p, the coefficient of x_1^{p^s-1}...x_n^{p^s-1} in det(sum x_i M_i)^{p^s-1} is a nonzero SL_n^3-invariant of n x n x n tensors with character (d1d2d3)^{p^s-1}. In characteristic 2, degree-n invariants exist and are spanned by the 3D permanent, which reads the whole geometric charge d1d2d3 but is ParityP-hard, while computing the charge relatively lies in FP^NP. Any oracle-free polynomial-time routine for the geometric charge, or any efficient semi-invariant with a nontrivial character, breaks the Ji-Qiao-Song-Yun pseudorandom-action assumption. Exact degree data for n <= 9, and character sums that read Kummer classes, are included. OQ 1.9 remains open. Written proof, not independently audited. [Package](GeometricChargeInvariantsOfThreeTensors/)
+<!-- geocharge-20261207:end -->
