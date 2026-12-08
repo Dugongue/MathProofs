@@ -6747,3 +6747,9 @@ Reads the announced Lang–Silverman, height-gap, regulator and Frey height stat
 ### MultiquadraticFieldsHilbertTenthUnderAnnouncedAbc
 Extends Pasten–Vidaux from one rank-stable elliptic curve over Q to several Weil-restricted curves over subfields, each rank-stable only in a relative extension: a subfield version of their Galois step plus a norm/finite-difference approximation lemma. With Zywina's quadratic rank stability over arbitrary number fields, Z is Diophantine in every multiquadratic field, conditional on the announced abc over number fields (Alpöge and coauthor, Dec 2026) and Bhargava–Burungale. For cubic, cyclic l-power and S_n fields the remaining input is exactly one rank-stable abelian variety over Q. Written proof, not independently audited. [Package](MultiquadraticFieldsHilbertTenthUnderAnnouncedAbc/)
 <!-- multiquad-20261207:end -->
+
+
+<!-- e-specialstrata-20261207:start -->
+### SpecialStrataOfThreeProductAndBilinearSystems
+Applies effective Orbifold Mordell (conditional on the announced abc, Alpöge and coauthor, Dec 2026, released without proof) to BLIN_3 and H_3. Conditionally, BLIN_3 reduces to ranks plus LOGRAT on Campana-special log rational surfaces only (previously all κ̄ ≤ 1 ones). The residual H_3 surface strata are log Calabi–Yau: product × Pell is a quartic del Pezzo minus a 4-cycle of lines (maximal boundary, Markoff class) and generic full pencils have smooth genus-one boundary, so all are special and untouched. Universal one-parameter families cannot have a general-type orbifold base. Written proof, not independently audited. [Package](SpecialStrataOfThreeProductAndBilinearSystems/)
+<!-- e-specialstrata-20261207:end -->
