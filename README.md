@@ -8075,3 +8075,9 @@ Index for four analyses that reconstruct a single proof behind the December 2026
 ### FunctionalHexagonSanityTests
 Tests whether the Hexagon VP != VNP method can give functional (Boolean-cube) lower bounds. It cannot as a method: a planting lemma shows that the block-multilinear and low-degree parts read by the inside-the-circuit steps can be set arbitrarily at O(n) extra gates, and an explicit dual-rail certificate polynomial is formally Hexagon-hard over every field yet AC0 on the cube. A functional flat-case rate would imply P not in SIZE(n^c) for every c; multilinearisation repairs with constructive large measures are natural proofs. Written proof, not independently audited. [Package](FunctionalHexagonSanityTests/)
 <!-- kill-sanity-20261207:end -->
+
+
+<!-- hc-boolean-transfer-20261207:start -->
+### FunctionalHamiltonianBooleanTransfer
+Exact transfer from functional (Boolean-cube) arithmetic lower bounds to Boolean circuits: over F_2 the functional circuit size of the directed Hamiltonian cycle polynomial equals the {AND,XOR} circuit size of parity of directed Hamiltonian cycles, so a superpolynomial functional bound is equivalent to parity-P not in P/poly (Mod_pP for perm, odd p). Given the formal VP != VNP bound for HC claimed in hexagon:2611.00954v1, any functional-to-formal reduction for HC over F_2 is itself equivalent to parity-P not in P/poly. Written proof, not independently audited. [Package](FunctionalHamiltonianBooleanTransfer/)
+<!-- hc-boolean-transfer-20261207:end -->
