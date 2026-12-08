@@ -7241,3 +7241,9 @@ Counting integer zeros of the nonsingular five-variable quadratic form x^2 + uz 
 ### NPHardnessWithOneParameterOrOneProduct
 One parameter is never a restriction: injective polynomial decoding gives explicit integer-valued polynomials whose value sets are NP-complete (6 variables, deterministic) or NP-hard under Las Vegas reductions (3 variables, degree 12), while univariate value sets are in P; the only open dimension is 2. For product systems, H_0 is in P and already H_1 (one product constraint) is NP-complete under Las Vegas reductions, bounded H_1 NP-complete, H_4 NP-hard deterministically. Written proof, not independently audited. [Package](NPHardnessWithOneParameterOrOneProduct/)
 <!-- arith-onepar-20261207:end -->
+
+
+<!-- arith-genus1-20261207:start -->
+### GenusOneFibresHaveShortIntegralPoints
+From the announced effective Mordell theorem (heights linear in coefficient height and log discriminant), every integral point of y^2 = f(x), f cubic or quartic with nonzero discriminant, has O(input) bits: lift to the genus-3 cover w^2 = xi_1 + xi_2 of the 2-covering, whose field is unramified outside 2 disc(f). Hence fixed-shape genus-one Weierstrass families are in NP; NP-hardness and coNP membership stay open. Written proof, not independently audited. [Package](GenusOneFibresHaveShortIntegralPoints/)
+<!-- arith-genus1-20261207:end -->
