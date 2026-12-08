@@ -8057,3 +8057,9 @@ Gap table updated with the 2026 depth-2 result: an acceptance-probability estima
 ### ZilberPinkStatementForensics
 Reads all 41 announced Lean statements (Alpöge and coauthor, December 2026) as evidence about the method. Arithmetic BMY, Height and "MilnorWood" files are one arithmetic Arakelov inequality; the Ackermann ladder (stated as jump^[j] V <= ack(12+j)) measures descent depth; the Zilber–Pink files encode an effective Pila–Zannier proof (count C(delta,e) D^(1/e), large Galois orbits, level-M Baily–Borel models), with large Galois orbits reconstructed via uniform Bombieri–Lang on level covers and ten falsifiable predictions. Speculative reconstruction from announced statements only; no proof has been released. Written argument, not independently audited. [Package](ZilberPinkStatementForensics/)
 <!-- zp-forensics-20261207:end -->
+
+
+<!-- sharp-arakelov-dag-20261207:start -->
+### SharpArakelovDiophantineDAG
+Speculative reconstruction, from the 41 released statement files only, of the Diophantine half of the December 2026 Alpöge et al. announcement. The proposed master statement is a sharp arithmetic Arakelov (Milnor–Wood) inequality, with abc, the sharp Mordell psi-height bound, the abelian Faltings-height bound (slope g/2) and the arithmetic BMY file as instances. It comes with a cited derivation graph to the remaining results, a transported Riemann–Hurwitz / Higgs-bundle core argument with the new input isolated as an interface, proofs of several consistency facts, and a kill list. Written proof, not independently audited. [Package](SharpArakelovDiophantineDAG/)
+<!-- sharp-arakelov-dag-20261207:end -->
