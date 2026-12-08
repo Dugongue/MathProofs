@@ -8334,3 +8334,9 @@ For Pell tori of one shape over k[z], divisibility between integer linear forms 
 ### LocalGlobalTransferForHilbertTenthOverQab
 Identifies the local fields of Q^ab (residue field F̄_p, value group (1/(p−1))Z[1/p]), gives explicit curves such as x³ + 2y³ + 4z³ = 0 with no Q^ab-point, and isolates one local–global hypothesis under which Hilbert's tenth problem over Q^ab reduces to the (uniformly c.e.) local existential theories, hence becomes decidable given uniform local decidability. The same hypothesis already implies that Q^ab is large, the smooth-hypersurface case of Lang's C_1 question for Q^ab, and that Z is not Diophantine in Q^ab. Written proof, not independently audited. [Package](LocalGlobalTransferForHilbertTenthOverQab/)
 <!-- qab-local-global-20261207:end -->
+
+
+<!-- two-manins-scope-separation:start -->
+### TwoManinsScopeSeparation
+Two conjectures carry Manin's name: a height-counting asymptotic and a point-existence/solvability reformulation. The 2026 counterexamples — 2611.31562 (leading constant, transcendental Brauer group; disproving Batyrev–Tschinkel), 2611.08890 (thin-set Manin fails for a rationally connected almost Fano threefold), 2610.23024 (geometric exceptional set for Fano threefolds) — are all refinements of the counting conjecture. We prove they are logically independent of the solvability reformulation (master theorem and Manin's Conjecture 7.2 / Q-BLIN): those statements quantify only over the existence predicate and its HTP content, never over the counting function, leading constant, thin sets or exceptional set. Honest negative: none of the counterexample varieties gives a new Diophantine encoding (the almost-Fano one is rationally connected, so solvability is decidably true). Written proof, not independently audited. [Package](TwoManinsScopeSeparation/)
+<!-- two-manins-scope-separation:end -->
