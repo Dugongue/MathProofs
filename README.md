@@ -7671,3 +7671,9 @@ For random Wall data of closed smooth simply connected spin 6-manifolds (cup-for
 ### TensorLexLeaderNPComplete
 The lexicographically least element of a tensor orbit is NP-complete to compute (decision version, deterministic Karp reductions) for 3-tensor isomorphism, matrix code equivalence, d-tensors with d >= 3 and alternating matrix space isometry, over every finite field; the hardness comes from the minimum distance of codes embedded as diagonal matrix spaces. Since TI over F_q is in NP and coAM (Grochow-Qiao), lex-leaders are not TI-reducible unless PH collapses to its second level. Written proof, not independently audited. [Package](TensorLexLeaderNPComplete/)
 <!-- orb-lexleader-20261207:end -->
+
+
+<!-- func-bil-20261207:start -->
+### GenericSolvabilityOfRandomBilinearSystemsOverTheComplexAndRealNumbers
+Random Manin B-systems with I + J unknowns and R rows over C obey a zero–one law. The bit is decided by dominance of a linear projection of a Segre cone, and it is computable in randomised polynomial time. The exact threshold is R ≤ I + J − 1 for scalar B and for multiplication maps of number fields, with a different formula for scalar × vector B; that formula kills the naive dimension count. Linearisation gives errorless NO answers above IJ rows. Over R the archimedean places decide: totally imaginary B keep the zero–one law, while a real place gives densities strictly between 0 and 1. Written proof, not independently audited. [Package](GenericSolvabilityOfRandomBilinearSystemsOverTheComplexAndRealNumbers/)
+<!-- func-bil-20261207:end -->
