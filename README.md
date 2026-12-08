@@ -8452,3 +8452,9 @@ For random integer polynomials in n unknowns of degree d with coefficients in [�
 ### [ConditionalLiteratureDischargedByAnnouncedStatements](ConditionalLiteratureDischargedByAnnouncedStatements/)
 Literature catalogue of 286 theorems that were conditional on abc, GRH, Bombieri–Lang, Vojta, uniform boundedness, Zilber–Pink, Skolem decidability and related conjectures, and now follow from the statements announced by L. Alpöge and a coauthor (Dec 2026; full proofs not yet public). Each entry gives the source, the hypothesis it uses, the announced statement that discharges it, and a fidelity class (MATCH / VIA CHAIN / PARTIAL), with near misses listed. Informal and unaudited.
 <!-- conditional-literature-alpoge:end -->
+
+
+<!-- koras-russell-semiabelian-witnesses-20261207:start -->
+### KorasRussellFormsAndSemiAbelianComplementsAreNotRigid
+Twisted forms of the Koras-Russell cubic (and of any smooth affine variety with the density property) carry no rigid entire witness, via Leuenberger's density property and Gromov ellipticity. For a semi-abelian variety minus an arbitrary divisor (not necessarily torus-stable), entire points lie in torus cosets inside the complement (Noguchi), so they are not rigid either. Twisted-up-to-isomorphism and non-constant cases remain open. Written proof, not independently audited. [Package](KorasRussellFormsAndSemiAbelianComplementsAreNotRigid/)
+<!-- koras-russell-semiabelian-witnesses-20261207:end -->
