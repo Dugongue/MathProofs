@@ -8015,3 +8015,9 @@ The equation sum(v_i^2 - v_i) = 0 has exactly the 2^N Boolean zeros, height 1 an
 ### CircleMethodMainTermsOfEncodedCircuits
 Tests whether Hardy-Littlewood main terms of parsimonious Diophantine encodings of TC0 circuits can serve as fast CAPP estimators. They cannot along this route: with Boolean equations every local factor at every good prime equals #SAT exactly (and with fibres the singular series diverges); definite real enforcement makes the singular integral 0; a fixed box gives exponential error even at maximal rank; and the low-rank recursion must fix every input. Written proof, not independently audited. [Package](CircleMethodMainTermsOfEncodedCircuits/)
 <!-- cmmain-20261207:end -->
+
+
+<!-- stepanov-erh-20261207:start -->
+### StepanovRouteERHArtinDedekind
+Speculative reconstruction of how a Stepanov-type auxiliary-polynomial argument could give RH for Dedekind zetas, Artin holomorphy and the Dedekind conjecture, as announced (statements only) by Alpöge and coauthor. Bombieri's proof is matched step by step to arithmetic inputs: three are known, and two new interfaces (a Frobenius-twisted self-product, a half-Frobenius) are isolated. The Siegel-zero obstruction is located in the twist step, and "continuing over the line" is read as removing poles of Artin L-functions on the critical line. Includes a short proof that Artin implies the compositum form of Dedekind, and falsifiable predictions. Speculative reconstruction, not independently audited. [Package](StepanovRouteERHArtinDedekind/)
+<!-- stepanov-erh-20261207:end -->
