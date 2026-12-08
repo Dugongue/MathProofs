@@ -6618,3 +6618,9 @@ Reads the announced effective Bombieri–Lang and Lang–Vojta height statements
 ### BilinearThreeLeftUnknownsUnderAnnouncedHeights
 Collides the announced effective Mordell and Lang–Vojta statements (Alpöge and coauthor, Dec 2026, released without proof) with the BLIN_3 and H_3 frontiers over Z. Conditionally, the curve oracle of BLIN_3 reduces to computing Mordell–Weil ranks (closing the earlier residual case and replacing Stoll's Main Conjecture in genus one), and the log-general-type surface strata reduce to curves, so BLIN_3 ≤_T LOGRAT on κ̄ ≤ 1 surfaces plus ranks. H_3 is untouched: every residual stratum is log-special, and the thresholds 3 ≤ m* ≤ 99, 107, 214 are consistent with every announced statement. Written proof, not independently audited. [Package](BilinearThreeLeftUnknownsUnderAnnouncedHeights/)
 <!-- blin3ah-20261207:end -->
+
+
+<!-- unifff-20261207:start -->
+### UniformityStatementsFunctionFieldsAndInfiniteExtensions
+Conditional on the announced uniform Mordell count (Alpöge and coauthor, Dec 2026, statement without proof), a specialisation argument shows that every genus g ≥ 2 curve over K(z_1, …, z_r) has at most G(g + [K:Q]) rational points, independently of the Mordell–Weil rank. The announced torsion bound acts on K·Q^CM, and Q^CM = Q^tr(i). By Fried–Haran–Völklein these fields already have decidable theories, so the bound gives nothing for H10 over Q^ab or Q(E_tors); the exact missing ingredient is named. Consistency checks of the torsion and Serre-uniformity statements against Ribet, Zhang, Ruppert, Mazur and isogeny counting found no tension. Written proof, not independently audited. [Package](UniformityStatementsFunctionFieldsAndInfiniteExtensions/)
+<!-- unifff-20261207:end -->
