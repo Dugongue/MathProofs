@@ -253,3 +253,9 @@ How many concurrence points does undecidability need? None suffices. Let `τ` be
 ### ConcurrenceWallInTheTiersOfUndecidability
 Places the concurrence-degree wall in the five-axis tiers theory. Size-controlled reductions, independent of the field, show `Real_k^{Δ≥3} ≡_m H10(k)` as filtered problems, so concurrence degree is a presentation invariant: the wall has exactly the degree, level, uniformity and source of `H10(k)`. Over computable fields every c.e. degree is the height of a wall; over a computable pseudo-finite field the wall is soft (every bounded-size piece decidable, the whole 1-complete) and owes nothing to a model of `ℤ`. Threshold law: `3` or `∞`, `3` iff `H10(k)` undecidable; for periodic chains iff `H10(k^ℕ, σ)` undecidable, so over `ℝ` the wall exists only for infinite configurations. Builds on `fd386c0`, `f26e069`, `5f66670`, `df6a4ff`, `09a6809`. Informal, not independently audited. [Package](ConcurrenceWallInTheTiersOfUndecidability/)
 <!-- concurrence-wall-tiers:end -->
+
+
+<!-- pheidas-restricted-criterion-20261207:start -->
+### PheidasPredicatesFromTheRestrictedSquareDenominatorCriterion
+Pasten–Vidaux's route to ℤ Diophantine in a number field runs on the published (v2) square-denominator criterion of Bhargava–Burungale: a 16-fold twist plus real and 2-adic elliptic approximation reaches the restricted converse class. For totally real fields a four-squares condition reduces the abc-type input to the finite part of the height, and integral irrational elements need nothing; that remaining input still forces a power-type radical bound for polynomial values. Written proof, not independently audited. [Package](PheidasPredicatesFromTheRestrictedSquareDenominatorCriterion/)
+<!-- pheidas-restricted-criterion-20261207:end -->
