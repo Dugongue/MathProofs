@@ -7280,3 +7280,9 @@ Homotopy classes of maps from a closed 2n-manifold to CP^n are H², with degree 
 ### TwoProductSystemsAreInNP
 Integer solvability of a linear system plus two product constraints (H_2) is in NP, although it contains Pell equations with exponentially long least solutions: Pell-type binary quadratics are the only source of long minimal solutions, and they are handled by Lagarias's succinct certificates. Hence H_2 is NP-complete under Las Vegas reductions, and full three-product systems are in NP. Written proof, not independently audited. [Package](TwoProductSystemsAreInNP/)
 <!-- fld-h2np-20261207:end -->
+
+
+<!-- fun-counting-20261207:start -->
+### CountingBoundedDegreeSolutionsOverPolynomialRings
+The reduction of degree-bounded Hilbert's tenth problem over A[z] to systems over A is a bijection of solution sets, so counting solutions of degree ≤ D over F_q[z] is parsimoniously #P-complete, and over C[z] counting connected components of the solution space is FPSPACE-complete (dimension in AM from announced ERH). Katz's theorem on the coefficient system gives a q-adic divisibility of the count growing linearly in D with slope (m − Σd_i²)/d, a quantitative Tsen–Lang statement. Written proof, not independently audited. [Package](CountingBoundedDegreeSolutionsOverPolynomialRings/)
+<!-- fun-counting-20261207:end -->
