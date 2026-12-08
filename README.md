@@ -7129,3 +7129,9 @@ Index of eleven packages applying the Vojta / Bombieri–Lang statements announc
 ### WitnessPairClosuresOfDiophantineRepresentations
 Studies the generic fibre over the x-line of the Zariski closure of polynomial-height witness pairs. For one representation it has no invariant geometry: N alone has equivalent representations whose generic witness fibre is a point or a genus-g curve of general type. The minimum dimension delta(S) over all representations is a real invariant: delta(S) = 0 exactly for finite unions of x-images of integral points on Siegel curves (genus 0, at most two points at infinity), which forces S into P; primes, composites, squarefree numbers and sums of two squares have delta >= 1. Written proof, not independently audited. [Package](WitnessPairClosuresOfDiophantineRepresentations/)
 <!-- inv-witnesspair-20261207:end -->
+
+
+<!-- zoo-rational-20261207:start -->
+### RationalCurveFibresOneVersusTwoPointsAtInfinity
+For fixed-shape Diophantine families whose fibres are rational curves, the integral-point problem is in NP ∩ coNP when the fibre is A^1 (one point at infinity), but can be NP-hard (Las Vegas reductions) when the fibre is G_m ("a divisor of a congruent to c mod b") or a compact conic (x² + 9^k y² = a, from the announced Extended Riemann Hypothesis). Bounded-height A^1 families are NP-complete (Manders–Adleman), and with two or more parameters the generic fibre type alone constrains nothing. Written proof, not independently audited. [Package](RationalCurveFibresOneVersusTwoPointsAtInfinity/)
+<!-- zoo-rational-20261207:end -->
