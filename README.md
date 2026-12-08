@@ -8220,3 +8220,9 @@ The congruent-number problem, and rank positivity for every elliptic curve over 
 ### AlmostBipartiteBoxCSP
 The odd-cycle transversal of the conflict graph is the exact parameter controlling polynomial-time optimisation of the box constraint families (box B-systems, box tensor-isomorphism, lex-leader). Given an odd-cycle transversal of size k, MIN-deletion is approximated within additive k in linear time — ratio 2−ε when k ≤ (1−ε)τ — and solved exactly in 2^k·linear time, via the almost-bipartite vertex-cover certificate (re-derived here). Conversely the canonical 3-SAT→box reduction has oct ≥ m and τ = n+2m, a Θ(τ) packing of vertex-disjoint 3-clause triangles, so the certificate gives no approximation or parameterised handle on the hard core; all optimisation hardness is localised in the triangles, the binary fragment being bipartite and linear-time solvable. Uses Hexagon 2612.00716 (unaudited) only for its linear-time König certificate. Written proof, not independently audited. [Package](AlmostBipartiteBoxCSP/)
 <!-- almost-bipartite-box-csp:end -->
+
+
+<!-- number-fields-from-bb-20261207:start -->
+### HilbertTenthOverNumberFieldsFromZDiophantineInQ
+What "Z is Diophantine in Q" (Bhargava–Burungale) gives for number fields K ≠ Q, checked against the sources. H10(O_K) is unconditional (Koymans–Pagano; Alpöge–Bhargava–Ho–Shnidman). For the field K nothing follows from BB alone: Pasten–Vidaux need abc over K, and Sun's quadratic fields use OpenAI's announced 2-converse. Proved: unconditionally, Z Diophantine in K ⇔ O_K Diophantine ⇔ parameter-free DPRM for K, and under BB this is also equivalent to the existence of a Diophantine set between Z and Q up to finite error. The abc input is isolated as an inequality needed only for irrational points. Written proof, not independently audited. [Package](HilbertTenthOverNumberFieldsFromZDiophantineInQ/)
+<!-- number-fields-from-bb-20261207:end -->
