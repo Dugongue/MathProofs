@@ -8388,3 +8388,9 @@ Global asymptotic stability (GAS) of homogeneous polynomial vector fields is r.e
 ### PlainHilbertTenthOverFiniteFieldFunctionFields
 Plain Hilbert's tenth problem over F_q(t) (no constant for t) and F_q((t)). Solvability in F_q(t) means an F_q-point or an F_q-rational curve. The problem is decidable in dimension at most 1 and for single quadratic equations, and H10(F_p) is strictly smaller than H10(F_p(t)), which is strictly smaller than H10(F_p((t))). In large characteristic it collapses: above an explicit threshold in (unknowns, degree), solvability in any field regular over F_q equals solvability in F_q. Decidability of plain H10(F_p(t)) at a fixed p remains open. Written proof, not independently audited. [Package](PlainHilbertTenthOverFiniteFieldFunctionFields/)
 <!-- plain-h10-finite-field-function-fields-20261207:end -->
+
+
+<!-- pointless-perfect-20261207:start -->
+### PointlessCurvesAndPerfectClosuresInHilbertTenth
+For a smooth affine curve U over F_p with no F_p-point whose compactification has genus at least 2, parameter-free Hilbert's tenth problem over its coordinate ring A is many-one equivalent to Hilbert's tenth problem with parameters over the perfect closure of A; the same holds for the function field. The proof uses that endomorphisms of such a curve are automorphisms composed with Frobenius powers, which act as automorphisms of the perfect closure. Explicit pointless examples y² = N((x^p − x)² + 1) are given; decidability itself stays open. Written proof, not independently audited. [Package](PointlessCurvesAndPerfectClosuresInHilbertTenth/)
+<!-- pointless-perfect-20261207:end -->
