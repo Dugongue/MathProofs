@@ -113,7 +113,7 @@ Generic tensors have no rank points at all (L_A = End V), so this paradigm does 
 
 The marked-query compilation (M) with vector marks on a decomposition V = ⊕ V_i found from L_A, and the claim that the chain representatives generate (standard Schreier argument). The radical extension in Theorem A relies on quotient marks on J-adic graded pieces compiling by (M); this was checked only at the level of the fixed-signature compiler statement. Proposition 6's rank-drop transform is elementary; its candidate filter assumes deterministic factoring over E, valid in fixed characteristic.
 
-## References
+## References (sections 0–6)
 
 - X. Chen, J. A. Grochow, Y. Qiao, G. Tang, C. Zhang, On the complexity of isomorphism problems for tensors, groups, and polynomials III, arXiv 2306.03135 (Open Question 1.9, Theorem 4.1).
 - Geometric rank frames: the TensorDeterminantSpecialization package of this repository.
@@ -121,3 +121,83 @@ The marked-query compilation (M) with vector marks on a decomposition V = ⊕ V_
 - K. Friedl, L. Rónyai, STOC 1985; L. Rónyai, J. Symbolic Comput. 1990 (finite algebra structure).
 - E. Berlekamp, Factoring polynomials over large finite fields, Math. Comp. 1970.
 - R. C. Baker, G. Harman, Shifted primes without large prime factors, Acta Arith. 1998.
+
+## 7. Second update: compiler check, the coset search with one small leg, and the generic barrier
+
+This section checks the step named as weakest above, gives a deterministic solution of the cyclic torus coset search (CTS) that needs no spectral hypothesis when one non-label leg is small, and proves that complete rank-point data cannot exist in polynomial size for generic tensors. The determinant image of a kernel group with a large non-commutative factor is discussed at the end; there the reduction lands on hinges already recorded in earlier work, and nothing new is claimed.
+
+### 7.1 The marked-query compiler: check of (M)
+
+The compiler cited as CGQTZ Theorem 4.1 is stated there as a rephrasing of Futorny–Grochow–Sergeichuk (2019), Theorem 1.1. Its scope, as stated: a tensor system is a finite family of tensors S_1, …, S_c, each of order at most 3, each supported on copies of spaces V_1, …, V_m and their duals, with repetitions allowed. Two systems are isomorphic when one tuple (A_1, …, A_m) ∈ ∏ GL(V_j) carries every S_i to T_i. The output is a pair of plain 3-tensors, isomorphic exactly when the systems are. Its dimension is at most poly(Σ dim V_j) · 2^{poly(c)}. Order-1 tensors (vectors) and order-2 tensors (linear maps) are allowed.
+
+The factor 2^{poly(c)} means the number c of tensors must stay bounded. Marks can be numerous, so they must be bundled into O(1) tensors. We list every gadget the torus-kernel arguments use. Each is a constant number of tensors, and the whole system has c ≤ 12.
+
+- (G0) Pinned coordinate algebra. U = F^I with its multiplication U × U → U, the forward shift U → U and the first idempotent e_1 ∈ U. One element of GL(U) acts on all three, so it is an algebra automorphism commuting with the shift and fixing e_1. Hence it fixes every idempotent and is the identity. Scalars are killed too, since λ e_1 is idempotent only for λ = 1.
+- (G1) Exact vector marks. A marked space M = ⊕_{i∈I} M_i carries the action U × M → M by idempotent projections. Every transporter therefore preserves each summand. The map ι : M → V (one tensor) sends a basis vector of the slot M_i to v_i on the source side and to v′_i on the target side. Since the slot vectors are pinned via U, compatibility forces f(v_i) = v′_i exactly, not up to a scalar. Marks on X or Y are the same with ι into X or Y.
+- (G2) Subspace marks. An injection ι : W_0 → V with image W on the source side and W′ on the target side forces f(W) = W′. Rank-point marks are the case W = scalar extension of a line, as in GeometricRankFrames §1.
+- (G3) Quotient marks on graded pieces. Use a subspace mark for W = J^k V, a surjection π : W_0 → Q with kernel ι^{-1}(J^{k+1} V), and slot marks pinning a basis of Q. On the target side, π is composed with the prescribed map τ̄ : Q → Q. Compatibility then says that the map f induces on J^k V / J^{k+1} V equals the prescribed one. As shown in the proof of Theorem A, the action of L_A/J on gr V is faithful, because a nilpotent ideal lies in J. So these marks pin the image of the label in (L_A/J)^*.
+- (G4) Commutant marks. To force label ∈ C for a semisimple subalgebra C with C = C″ (for instance a maximal commutative étale subalgebra acting on V, such as S acting on itself): pin a basis of C′ by slots and add the action map C′ × V → V. Then f commutes with C′, so f ∈ C″ = C.
+- (G5) Power-coset marks (commutative case). Take auxiliary copies E_1, …, E_r of a field factor E. Each is made E-linear, hence an E-scalar s_i, by (G4). Add multiplication maps E_i × E_j → E_l along an addition chain for m. Each product forces s_l = s_i s_j. A final action map E_r × V_pinned → V, twisted by c on the target side, forces the label to be c · s^m. Addition chains have length O(log m). Bundled by idempotents, this is O(1) tensors. So the monomial queries of Proposition 7 are realisable by single TI queries of polynomial size whenever the exponents have polynomial bit length.
+
+**Verdict.** The weakest step of Theorems A and B holds as stated, given the Futorny–Grochow–Sergeichuk / CGQTZ compiler. The base chain, the automorphism chain and the radical extension use only (G0)–(G3). Theorem B's level queries use (G1). No correction is needed beyond the attribution and the bundling remark. The marks pin f exactly, and the chain argument is a plain subgroup chain (kernels of projections to the first i coordinates), not a Schreier argument.
+
+### 7.2 The coset search in subspace form
+
+Keep the setting of Section 5: Λ is a commutative étale F-algebra acting on V, and A, B : V → Hom(X, Y) have the same format. Write Â : V ⊗_F X → Y with Â(v ⊗ x) = A(v)x, and U_A = ker Â. The algebra Λ acts on V ⊗_F X through V.
+
+**Lemma 8 (subspace form).** For t ∈ Λ^* and G ∈ GL(X) there is H ∈ GL(Y) with B(t v) G = H A(v) for all v exactly when (t ⊗ G) U_A = U_B.
+
+*Proof.* B(t v)(G x) = B̂((t ⊗ G)(v ⊗ x)). If H exists, then B̂ ∘ (t ⊗ G) = H ∘ Â, and the kernels agree. Conversely, if the kernels agree, then B̂ ∘ (t ⊗ G) and Â have the same kernel. So B̂ ∘ (t ⊗ G) = H_0 ∘ Â for an isomorphism H_0 : im Â → im B̂. Extend H_0 to H ∈ GL(Y). ∎
+
+So the condition is bilinear in (t, G), and each half is easy once the other is fixed.
+
+**Lemma 9 (fixed G: the multiplier module).** Fix G and put W = (1 ⊗ G) U_A. The set C_G = {τ ∈ Λ : τ W ⊆ U_B} is an F-subspace of Λ. Let R_G = {r ∈ Λ : r W ⊆ W}, an étale subalgebra of Λ. If some feasible t has X-component G, then C_G = t R_G, and the feasible labels with this G are exactly t R_G^* = C_G ∩ Λ^*. A feasible label is found deterministically: split R_G by its primitive idempotents ε_i (Friedl–Rónyai; Berlekamp, deterministic in fixed characteristic), pick a nonzero c_i ∈ ε_i C_G, and put τ = Σ c_i.
+
+*Proof.* If τ ∈ C_G, then t^{-1}τ W ⊆ t^{-1} U_B = W, so t^{-1}τ ∈ R_G. A subalgebra of an étale algebra is reduced, hence étale. Each ε_i C_G = t ε_i R_G is a one-dimensional space over the field ε_i R_G, so c_i = t r_i with r_i a unit of ε_i R_G. Then τ = t Σ r_i ∈ t R_G^* ⊆ Λ^*. Finally, for τ ∈ Λ^* the inclusion τ W ⊆ U_B is an equality, by dimension. Every output is verified by Lemma 8, so an infeasible G is detected. ∎
+
+Fixed τ: G and H come from module isomorphism between A and B ∘ τ with label fixed (Chistov–Ivanyos–Karpinski; Brooksbank–Luks). The companion package TwoCommutativeModeTensorDeterminants uses the same multiplier-module mechanism when the X-leg also carries commutative point data. Lemma 9 is the one-mode version, valid for an arbitrary fixed G.
+
+### 7.3 Theorem D: CTS with one small leg
+
+**Theorem D.** Fix F = F_q. Let m = min(dim X, dim Y). CTS(Λ), with Λ any commutative étale algebra (any number of factors, any degrees, no spectral condition), is solved in deterministic time poly(N) · m · q^m with an ordinary TI oracle. The oracle is not needed when m = 1.
+
+*Proof.* Assume m = dim X. Otherwise apply the argument to the transposed tensors V → Hom(Y^*, X^*), with H^{-T} in place of G. First ask the CTS decision as one marked query. The label constraint "label ∈ Λ^* · f" compiles by rank-point marks in the setting of Proposition 5, or by (G4) when Λ is self-centralising. Fix a basis x_1, …, x_m of X. At step j, for each y ∈ X, ask whether some transporter satisfies the label constraint and g(x_i) = y_i for i < j and g(x_j) = y. These are X-leg vector marks (G1). A yes at step j − 1 means a feasible transporter with those values exists, so some y gets a yes at step j. After m steps the pinned G is the X-component of a feasible transporter, and Lemma 9 returns τ. The scaling ambiguity (τ, G) ~ (λτ, λ^{-1}G) for λ ∈ F^* is harmless. There are at most 1 + m q^m queries. When m = 1, G is a scalar, and Lemma 9 applies directly to G = 1. ∎
+
+Theorem D escapes the monomial-query barrier (Proposition 7) because its queries pin coordinates of the non-torus leg, not torus cosets.
+
+**Corollary D1 (diagonal markers with a small data leg).** In the family of Proposition 4, A = D ⊕ (multiplication by x on S)^{⊕P} with data block D : S → Hom(F^a, F^b). If min(a, b) ≤ C log N, then prescribed-determinant transport and the full determinant coset have a deterministic polynomial-time Turing reduction to ordinary TI over fixed F_q. This holds for every étale S, of any degrees and any number of factors, with no condition on spectra.
+
+*Proof.* With the label fixed, A and B ∘ f are modules over the Kronecker algebra with arrow space V. The marker part is ⊕_α N_α^{⊕P}, where N_α(x) is multiplication by x_α on E_α. N_α is indecomposable, since its endomorphism ring is E_α. It is twist-invariant: N_α ∘ τ ≅ N_α via multiplication by τ_α on the Y-side. Decompose B ∘ f into indecomposables (endomorphism algebra, radical and idempotents; deterministic in fixed characteristic), and remove P copies of each class N_α, identified by module-isomorphism tests; do the same for A. Twisting commutes with direct sums. So by Krull–Schmidt cancellation, B ∘ f ∘ τ ≅ A exactly when D′_B ∘ τ ≅ D_A, where D′_B is the remaining summand. Theorem D on (D_A, D′_B), whose legs have dimensions a and b, solves each CTS call with Λ = S. Use (G4) for the label constraint, since S is self-centralising on V = S. These calls give the base transporter and the point-stage representatives f_π. Theorem B gives det K_A. ∎
+
+**Degenerate instances are covered (strict extension of Propositions 6 and 6′).** Take S = E a field of degree d, a = 1 and b ≥ 2. Let D(x) = (Tr(x μ_1), …, Tr(x μ_b))^T, where μ_2/μ_1 generates E. Over E the Galois components of D are the vectors μ and μ^{(q^s)}, and these are E-linearly independent for every s ≢ 0 mod d. For every blown-up two-component pencil: if (λ μ ⊗ Z + μ^{(q^s)} ⊗ Z′) w = 0, then independence gives λ Z w = 0 and Z′ w = 0, so w = 0 for invertible Z′, and similarly at λ = ∞. The rank never drops, so no spectral method applies. Yet Theorem D with m = 1 solves CTS with no oracle at all. The feasible labels are the units in the colon space (U_B : U_A), where U_A = ker(x ↦ D(x)) has codimension b.
+
+### 7.4 Lemma 10: structure of the feasible set
+
+Over E, V ⊗_F E = ⊕_σ V_σ, and the transport problem becomes the problem of finding s in the torus T = R_{Λ/F} G_m with s · M_B ≅ M_A, for the Galois-component Kronecker modules. The solutions form an F-torsor under the stabiliser H_B ⊆ T, an algebraic subgroup defined over F. When Λ = E is a field, the identity component H_B^0 is one of the subtori T_I, I ⊆ {m : m | d}, whose character lattice is the saturation of the Φ_m-isotypic part of Z[C_d] for m ∈ I.
+
+*Proof.* Subtori of R_{E/F} G_m defined over F correspond to Galois-stable saturated sublattices of X(T) = Z[C_d]. These correspond to Q[x]/(x^d − 1)-submodules, that is, to sets of cyclotomic factors Φ_m, m | d. ∎
+
+So the only part of CTS that is not finite modulo H_B^0 lives on the cyclotomic factors outside I. This is where the large prime of Proposition 7 sits. Lemma 10 is structural only and gives no algorithm by itself.
+
+### 7.5 Proposition 11: no complete rank-point data for generic tensors
+
+**Proposition 11.** Let A be a generic tensor in K^n ⊗ K^n ⊗ K^n over an algebraically closed field K of any characteristic: A lies in a nonempty Zariski-open set, which has F_q-points for q large. Let Z_r = {[x] ∈ P^{n−1} : rank A(x) ≤ r}. Then exactly one of the following holds.
+(i) Z_r = ∅, if (n − r)^2 > n − 1.
+(ii) Z_r has pure dimension n − 1 − (n − r)^2 ≥ 1, if (n − r)^2 < n − 1.
+(iii) Z_r is finite and reduced, if (n − r)^2 = n − 1, with exactly δ_{n,r} = ∏_{i=0}^{n−r−1} i!(n+i)!/((r+i)!(n−r+i)!) points. In that case δ_{n,r} ≥ binom(n, √(n−1)) = 2^{Ω(√n log n)}.
+
+*Proof.* For generic A, x ↦ A(x) embeds P^{n−1} as a generic linear subspace L ⊂ P(M_n). The rank-≤ r locus D_r is irreducible of codimension (n − r)^2 and degree δ_{n,r}, the classical degree formula for determinantal varieties. Its singular locus is D_{r−1}. A generic L of dimension n − 1 misses D_{r−1} when (n − r + 1)^2 > n − 1. It meets D_r \ D_{r−1} in a smooth scheme of the expected dimension, by repeated Bertini hyperplane sections, which hold in every characteristic. This gives (i)–(iii), with the point count equal to the degree in case (iii). Write m = n − r. The i-th factor equals binom(n+i, m)/binom(m+i, m) ≥ 1, and the factor for i = 0 is binom(n, m) ≥ (n/m)^m. ∎
+
+Consequence for the rank-frame paradigm, including Theorems A, B, D and the two-mode variant applied to slices in any mode. The framework needs complete finite point data. For generic cubic tensors this data is either empty, which gives L_A = End V and the full problem, or positive-dimensional, which lies outside the framework, or of superpolynomial size, which cannot be listed or matched in polynomial time. The same count applies to the slices in each of the three modes, and to rectangular formats with codimension (n_2 − r)(n_3 − r).
+
+Heuristic, not proved: if Frobenius acts on the δ_{n,r} points of case (iii) like a random permutation (Chebotarev with full monodromy makes this rigorous only as q → ∞ with n fixed), the expected number of points of degree ≤ C log N is about ln(C log N). That is far below the n + 1 needed for a frame. A paradigm that uses only reachable points would then leave a non-commutative factor of dimension about n^2 in L_A.
+
+### 7.6 Large non-commutative factors
+
+With an empty locus threshold, L_A = End V, so residual case 1 of Section 6, taken without restriction, is Open Question 1.9 itself. Inside a given factor, the kernel label group is the F-points of an algebraic group 𝒦: the ordered stabiliser is the unit group of an algebra, hence connected, so Lang's theorem makes the projection surjective on F-points. Its determinant image is carried by any maximal F-torus of 𝒦^0 together with representatives of the F-rational components. This is the standard argument via R_u, the derived group and Lang's theorem, and it is already recorded in earlier work of this repository. With a maximal torus given as a commutative étale subalgebra C of L_A, Theorem B with commutant marks (G4) gives ψ(K ∩ C^*), which lies between ψ(K^0) and ψ(K). What remains is exactly the two previously recorded hinges: computing a maximal torus in characteristic p, where the derivation algebra may be the Lie algebra of a non-reduced stabiliser (non-saturated support lattices give such examples in characteristic 2), and the finite component group. No new reduction is claimed here.
+
+### 7.7 Weakest step of this update
+
+Corollary D1 relies on deterministic module decomposition over F_q, which is standard in fixed characteristic but was not re-derived, and on recovering the formats (a, b) from the raw input. Proposition 11 relies on the classical degree formula and on Bertini's theorem for linear sections. Theorem D's cost is exponential in the small leg, so with growing q even m = 2 is not polynomial.
+
+Additional references: V. Futorny, J. A. Grochow, V. V. Sergeichuk, Wildness for tensors, Linear Algebra Appl. 2019 (Theorem 1.1); J. Harris, Algebraic Geometry: A First Course (degree of determinantal varieties); R. Hartshorne, Algebraic Geometry II.8.18 (Bertini).

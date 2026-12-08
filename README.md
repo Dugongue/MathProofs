@@ -7695,3 +7695,9 @@ The one-query matching step (Wedderburn plus forgetting the centre) is re-checke
 ### BoundedGroupEquationsNilpotent
 Box-bounded solvability of systems of equations in nilpotent groups: NP-complete in a fixed Mal'cev box for every infinite f.g. nilpotent group, so the bounded P/NP-complete boundary is finite abelian versus everything else. In every non-virtually-abelian virtually nilpotent group, coefficient-free systems with fixed central right sides (compiled from feasible Manin 7.2) are NP-complete with constant-size witnesses; for finite nilpotent non-abelian groups the coefficient-free fragment with right sides in gamma_c is NP-complete. Written proof, not independently audited. [Package](BoundedGroupEquationsNilpotent/)
 <!-- bgeq-20261207:end -->
+
+
+<!-- torus-kernel-u2-20261207:start -->
+### TorusKernelTensorDeterminants (second update)
+Checks the marked-query compilation step against the published tensor-system compiler (it holds once marks are bundled into a bounded number of tensors). Solves the cyclic torus coset search deterministically, with no spectral hypothesis, when one non-label leg is small, giving special-linear to ordinary TI reductions for diagonal-marker tensors with a small data leg, including rank-constant (non-spectral) instances. Proves that generic tensors never have polynomial-size complete rank-point data, so the rank-frame paradigm cannot reach the generic core. Open Question 1.9 remains open. Written proof, not independently audited. [Package](TorusKernelTensorDeterminants/)
+<!-- torus-kernel-u2-20261207:end -->
