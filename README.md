@@ -7341,3 +7341,10 @@ Decidability against feasibility for integer bilinear systems with r left unknow
 
 Makes Mahler's ineffective bound for the fractional parts of (p/q)^N explicit from two announced statements: from the announced abc inequality, ||(p/q)^N|| >= p^(-N/(n+1)) / (1.5 rad(pq) tower(3,12n+90)) for every N, with no threshold; independently, from the announced subspace statement applied in dimension two over Q. Consequence: the ideal Waring formula g(k) = 2^k + floor((3/2)^k) - 2 holds for every k outside the explicit window 471600000 < k < 2^(2^126+6), so the ideal Waring theorem reduces to an explicitly bounded (infeasible) finite check. Written proof, not independently audited. [Package](EffectiveMahlerFractionalPartsAndIdealWaring/)
 <!-- q-mahlerwaring-20261207:end -->
+
+
+<!-- q-ldsmodel-20261207:start -->
+### LinearDynamicalSystemsModelCheckingUnderAnnouncedPositivity
+
+Instantiates the positivity and Skolem oracles of the linear-dynamical-systems literature by the announced Lean statements, after an exact fidelity check. Consequences: semialgebraic MSO model checking for every real-algebraic diagonalisable linear dynamical system is decidable (via Karimov-Kelmendi-Nieuwveld-Ouaknine-Worrell), and algebraic MSO model checking is decidable for all linear dynamical systems, diagonalisable or not, since the announced Skolem statement covers all integer recurrences. The boundary (non-diagonalisable systems with semialgebraic predicates) is located and shown consistent with the Ouaknine-Worrell hardness; the seed MSO(N,<,2^N,3^N,5^N) without Schanuel is killed. Written proof, not independently audited. [Package](LinearDynamicalSystemsModelCheckingUnderAnnouncedPositivity/)
+<!-- q-ldsmodel-20261207:end -->
