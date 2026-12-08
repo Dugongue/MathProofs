@@ -6867,3 +6867,10 @@ Instances of H_n (linear systems with n product constraints) whose solution set 
 ### ModPSolvabilityRealPlaceAndFunctionRingNullstellensatz
 The constant-coefficient fragment of Hilbert's tenth problem over C[z], entire, real-analytic, smooth and continuous functions of one complex variable is exactly Hilbert's Nullstellensatz (NP-hard, in CH, in AM under the announced ERH); bounded-degree H10 over C[z] is equivalent to it, while fibre-dimension-0 instances need degree up to 2^(n-1). For zero-dimensional systems, real solvability is determined by the set of primes of mod-p solvability up to density zero (2-adic solvability is not), with an explicit small non-solvability prime under the announced ERH. Written proof, not independently audited. [Package](ModPSolvabilityRealPlaceAndFunctionRingNullstellensatz/)
 <!-- realplace-hn-20261207:end -->
+
+
+<!-- m04-fielduniform-20261207:start -->
+### FieldUniformTwoUnknownEquationsAndRankDegrees
+
+Using Alpöge's announced effective Mordell theorem (EffectiveMordell.lean `Plane`), Hilbert's tenth problem for curves (systems with zero set of dimension at most 1) over all number fields at once is Turing-equivalent to computing elliptic-curve ranks over number fields, and is bounded by ranks of abelian varieties over Q (Weil restriction). Each two-unknown problem D_2(K) is c.e. of the degree of {rank >= r}, so it is complete iff ranks compute 0'. The explicit log|disc K| term gives height-discriminant comparability for bounded-degree points, computability of bounded-discriminant points, an explicit power lower bound for squarefree parts of binary form values, and a sharpness check (the disc term must be linear). Written proof, not independently audited. [Package](FieldUniformTwoUnknownEquationsAndRankDegrees/)
+<!-- m04-fielduniform-20261207:end -->
