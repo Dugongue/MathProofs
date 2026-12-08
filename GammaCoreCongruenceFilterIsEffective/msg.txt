@@ -1,0 +1,13 @@
+Add GammaCoreCongruenceFilterIsEffective: QS(4) core (Γ) effective relative to one Mordell-Weil oracle
+
+Localises the parent package's Sha(Jac E_0)[2^infty]-finite hypothesis for the
+genus-one congruence core (Gamma) entirely into the classical Mordell-Weil
+computation. The scalar-congruence filter p = mu*w (mod D) factors by CRT into
+local clopen conditions, each a reduction-mod-D condition on finite sets
+E_0(Z/l^a); given Mordell-Weil generators the whole of (Gamma) is a finite coset
+check with explicit index bound, with no Sha hypothesis in the post-processing.
+Not-ELS gives unconditional NO; period | 4 gives the Sha[2^infty]=0 hinge.
+
+Written proof, not independently audited. Informal mathematics.
+
+Co-Authored-By: Claude Opus 4.8 <noreply@anthropic.com>
