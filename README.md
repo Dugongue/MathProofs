@@ -7553,3 +7553,9 @@ Over a number field K, special-linear isomorphism of tensors isotopic to the mul
 ### CyclicAlgebraReductionForSpecialLinearTI (update)
 Corrects the boundary: bounded-order non-cyclic Sylow subgroups (biquadratic fields included) are handled by the bounded-arity volume marker; the open case is multiquadratic fields of growing degree. Written proof, not independently audited. [Package](CyclicAlgebraReductionForSpecialLinearTI/)
 <!-- cyca2-20261207:end -->
+
+
+<!-- structq-20261207:start -->
+### TensorStructureQueriesSeeOnlyDeterminants
+Barrier theorem for special-linear tensor isomorphism: in a query model containing marks, gadgets on auxiliary sorts, simultaneous and swap/conjugation patterns and adaptivity, every TI query on (T, g T) with T rigid sees g only through its determinant triple, up to probability 2 gcd(n,q-1) q^{-(n-1)} per query. Hence TI_SL in this model needs q^{n-1}/poly queries unless it uses a determinant-reading gadget (tight via individualisation), and determinant gadgets do not give search. Open Question 1.9 remains open. Written proof, not independently audited. [Package](TensorStructureQueriesSeeOnlyDeterminants/)
+<!-- structq-20261207:end -->
