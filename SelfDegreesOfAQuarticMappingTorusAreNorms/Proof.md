@@ -1,0 +1,134 @@
+# Self-degrees of the quartic mapping torus are exactly the norms of a class-number-one quartic field: proofs
+
+**Status: written proof, not independently audited; conditional results depend on the cited GRH statements.**
+(No statement in this note is conditional: no Riemann hypothesis is used anywhere.) Informal mathematics; no
+computation is used beyond hand arithmetic shown in the text.
+
+## 0. Setting and what is cited
+
+Following Costoya–Muñoz–Valverde-Morales–Viruel (arXiv 2607.27993, §3), let F ∈ SL_4(Z) be the matrix of the
+automorphism (z_1, z_2, z_3, z_4) ↦ (z_2, z_3, z_4, z_1^{-1} z_2) of T⁴ on H_1(T⁴) = Z⁴. Additively,
+(a, b, c, d) ↦ (b, c, d, −a + b), a companion-type matrix with characteristic polynomial
+
+    f(x) = x⁴ − x + 1.
+
+Let X be the mapping torus (an aspherical 5-manifold, π₁X = Z⁴ ⋊_F Z) and Nm := D(X, X) its set of self-degrees.
+Cited from that paper (Prop. 3.1 and its proof), as in the package DegreeSetUnionsOverAsphericalTargets:
+
+(C1) Nm = {det G : G ∈ M_4(Z), GF = FG}.
+
+That package proved (its Lemma 7) that no element of Nm has p-adic valuation exactly 1 at a prime p modulo which f
+has no root, and (its Lemma 8, via Chebotarev) that there are infinitely many such primes. Here we determine Nm
+exactly.
+
+## 1. The field
+
+Let α be a root of f and K = Q(α).
+
+**Lemma 1.1.** (a) f is irreducible, disc f = 229, a prime; hence Z[α] = O_K and d_K = 229.
+(b) f has no real root, so K is totally complex (r_1 = 0, r_2 = 2), and every nonzero norm N_{K/Q}(β) is positive.
+(c) The Galois group of the normal closure is S_4; K has no quadratic subfield; the roots of unity in K are ±1;
+the unit group has rank 1.
+(d) h_K = 1.
+
+*Proof.* (a) Mod 2, f ≡ x⁴ + x + 1 has no root, and the only irreducible quadratic over F_2 is x² + x + 1, whose
+square is x⁴ + x² + 1 ≠ x⁴ + x + 1; so f is irreducible mod 2, hence over Q. For x⁴ + px + q the discriminant is
+−27p⁴ + 256q³ = −27 + 256 = 229, which is prime (not divisible by 2, 3, 5, 7, 11, 13, and 17² > 229). Since
+disc f = [O_K : Z[α]]² d_K and 229 is squarefree, the index is 1.
+(b) For x ≤ 0, f(x) ≥ 1. For x > 0 the minimum is at x³ = 1/4, where f = 1 − (3/4)x > 1 − (3/4)·0.63 > 0. So
+r_1 = 0, and N(β) = |σ_1(β)|²|σ_2(β)|² > 0 for β ≠ 0.
+(c) The cubic resolvent of x⁴ + px + q is y³ − 4qy − p² = y³ − 4y − 1, with no rational root (y = ±1 give −4, 2),
+so it is irreducible, and the discriminant 229 is not a square: the group is S_4. A quadratic subfield of K would
+correspond to a subgroup of index 2 containing the point stabiliser S_3 in S_4; S_3 is maximal in S_4, so there is
+none. A root of unity ζ ≠ ±1 in K would give an abelian subfield Q(ζ) of degree 2 or 4, impossible (degree 2: no
+quadratic subfield; degree 4: K itself would be abelian). Unit rank r_1 + r_2 − 1 = 1.
+(d) Minkowski bound: (4!/4⁴)(4/π)^{r_2}√229 = (24/256)(16/π²)(15.13…) < 0.0938 · 1.622 · 15.14 < 2.31. So every
+ideal class contains an integral ideal of norm ≤ 2. By Dedekind's criterion (Z[α] = O_K) the factorisation of 2 is
+that of f mod 2, which is irreducible: 2 is inert, the only ideal above 2 has norm 16, and no ideal has norm 2.
+So the only integral ideal of norm ≤ 2 is O_K, and h_K = 1. ∎
+
+## 2. Nm is the norm set
+
+**Theorem 2.1.** Nm = N_{K/Q}(O_K) = {N(β) : β ∈ O_K}.
+
+*Proof.* The centraliser of F in M_4(Q) is Q[F], because f is irreducible, so F is cyclic (its minimal polynomial
+is its characteristic polynomial). Regard Λ = Z⁴ as a module over Z[F] ≅ Z[x]/(f) = Z[α] = O_K, with α acting as F.
+It is torsion free of rank one over the Dedekind domain O_K, so it is isomorphic to an ideal of O_K, and since
+h_K = 1, Λ ≅ O_K as O_K-modules. Integer matrices commuting with F are exactly the O_K-linear endomorphisms of Λ,
+i.e. End_{O_K}(O_K) = O_K, acting by multiplication. The determinant of multiplication by β on O_K (a free Z-module
+of rank 4) is N_{K/Q}(β). With (C1) this gives Nm = N(O_K). ∎
+
+**Theorem 2.2 (membership law).** For a prime p write the factorisation of f modulo p (which by Dedekind's theorem,
+valid at every p since Z[α] = O_K, is the factorisation of pO_K, with degrees = residue degrees). Then
+
+    Nm = {0} ∪ { n ≥ 1 : for every prime p,  v_p(n) is even if f ≡ (quadratic)(quadratic) mod p with both
+                                          quadratics irreducible, and 4 | v_p(n) if f is irreducible mod p }.
+
+Equivalently: a positive integer n lies in Nm iff every prime p at which f has no root mod p occurs in n to an even
+power, and to a power divisible by 4 when f is irreducible mod p. In particular **a prime p is a self-degree of X
+iff x⁴ − x + 1 has a root modulo p**, and Nm is multiplicatively closed.
+
+*Proof.* By Theorem 2.1 and h_K = 1, Nm ∖ {0} is the set of norms of nonzero integral ideals (every ideal is
+principal, and norms of elements are positive by Lemma 1.1(b)). The norm of ∏ 𝔭^{a_𝔭} is ∏ p^{Σ f(𝔭) a_𝔭}, so
+n ≥ 1 is an ideal norm iff for each p, v_p(n) lies in the additive monoid generated by the residue degrees
+f(𝔭), 𝔭 | p. The decomposition types for p ≠ 229 are (1,1,1,1), (1,1,2), (1,3), (2,2), (4); the monoid is N when
+some degree is 1, 2N for (2,2), 4N for (4). At p = 229: v_229(d_K) = 1, so 229 is tamely ramified with
+Σ (e − 1) f = 1 over the primes above 229, i.e. exactly one prime with e = 2, f = 1; the monoid contains 1. ∎
+
+**Remark.** "f has no root mod p" is exactly types (2,2) and (4), so Lemma 7 of DegreeSetUnionsOverAsphericalTargets
+is the case "valuation 1" of Theorem 2.2, and Theorem 2.2 says it is the only kind of obstruction, once valuations
+2 and 3 at inert primes are included. Example: 2 is inert, so 2, 4, 8 ∉ Nm, 16 ∈ Nm (16 = N(2)).
+
+## 3. Consequences
+
+**Corollary 3.1 (complexity of membership).** Membership n ∈ Nm (n in binary):
+(a) is in deterministic polynomial time given the prime factorisation of n;
+(b) is in NP ∩ coNP;
+(c) no polynomial-time algorithm without factorisation is known (as for "n is a sum of two squares"; OPEN).
+
+*Proof.* (a) For each prime p | n, the decomposition type of f mod p is found deterministically by distinct-degree
+factorisation: g_1 = gcd(x^p − x, f) and g_2 = gcd(x^{p²} − x, f), computed by repeated squaring mod (p, f).
+deg g_1 ≥ 1 means a root (no condition); deg g_1 = 0 and deg g_2 = 4 means type (2,2); deg g_1 = deg g_2 = 0
+means type (4). (For p = 229, where f has a repeated factor, deg g_1 ≥ 1 by Lemma 1.1 and the proof of 2.2.)
+(b) coNP and NP via (a) with the factorisation and Pratt primality certificates as witness. A direct NP witness is
+also available: β = Σ c_i α^i with N(β) = n and |c_i| ≤ C_K n^{1/4}. Indeed, if N(β) = n, multiplying β by a power
+of the fundamental unit ε moves log|σ_1β| − log|σ_2β| by multiples of 2 log|σ_1ε| (since |σ_1ε||σ_2ε| = 1), so
+one may assume |σ_1β|, |σ_2β| ≤ n^{1/4} |σ_1ε|; the coefficients are recovered by the inverse Vandermonde matrix of
+the four roots, a constant of K. The verifier computes N(β) as a resultant. ∎
+
+**Corollary 3.2 (counting; KNOWN-IMPLICATION).** #{n ≤ X : n ∈ Nm} ~ c X / (log X)^{3/8} for some c > 0.
+
+*Proof sketch.* Nm ∖ {0} is the set of ideal norms of K. Its indicator is multiplicative; on primes it equals 1
+exactly for p with a degree-one prime, a set of Dirichlet density (#elements of S_4 with a fixed point)/24 =
+(1 + 6 + 8)/24 = 5/8 by the Chebotarev density theorem for the fixed field. Odoni's theorem on norms of integral
+ideals (Odoni 1975; equivalently a Wirsing / Landau–Selberg–Delange argument) gives c X (log X)^{5/8 − 1}. ∎
+The exponent 3/8 is the proportion of derangements in S_4 (9/24). Only Chebotarev for one fixed field is used, so
+no Riemann hypothesis enters, and none would improve the exponent.
+
+**Corollary 3.3 (the auxiliary prime of the earlier package, explicitly).** In DegreeSetUnionsOverAsphericalTargets,
+Prop. 5(b) and 5(d) choose a prime p with no root of f and p ∤ d. By Theorem 2.2 any prime of type (2,2) or (4) not
+dividing d works, and p = 2 works for every odd d. For general d one needs the least prime of type (2,2) or (4)
+outside the at most log₂ d primes dividing d; since the field is fixed, unconditional Chebotarev (density 3/8)
+bounds it by O_K(log d · log log (3d)). A Riemann hypothesis for ζ of the normal closure (degree 24, the announced
+ERH) would only make the constant explicit and small; the Lean-verified Dirichlet GRH does not apply (the field is
+not abelian) and is not needed.
+
+**Corollary 3.4 (degree sets).** The half-cofinite degree set of the earlier package is, explicitly,
+H = Z_{≤0} ∪ { n ≥ 1 : n satisfies the condition of Theorem 2.2 }, and −H is its negative. Membership in H is
+decidable, in NP ∩ coNP, and polynomial given the factorisation of n. Before, only the necessary condition of
+Lemma 7 was available, and decidability of H was not stated.
+
+## 4. Weakest steps
+
+- (C1) is quoted from arXiv 2607.27993 (its abstract was checked; the proposition was not re-read here).
+- Lemma 1.1(d): the Minkowski computation is by hand; the constant 2.31 has a wide margin below 3, and only the
+  absence of an ideal of norm 2 is used.
+- Corollary 3.2 is quoted in substance (Odoni); the constant c is not computed.
+
+## 5. Sources
+
+- C. Costoya, V. Muñoz, B. Valverde-Morales, A. Viruel, Realizing additive monoids as mapping degree sets,
+  arXiv 2607.27993.
+- R. W. K. Odoni, On the norms of algebraic integers, Mathematika 22 (1975) 71–80.
+- R. Dedekind (factorisation via f mod p), H. Minkowski (bound), N. Chebotarev (density theorem).
+- Project package DegreeSetUnionsOverAsphericalTargets (Lemma 7, Lemma 8, Prop. 5).

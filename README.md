@@ -6986,3 +6986,9 @@ One equation P(t, n, X_n(t), Y_n(t)) = 0 in the base t and the index n of a poly
 ### TruncatedVojtaOnLogCalabiYauProductStrata
 No statement in the announced Vojta / Bombieri-Lang family (Lean statements released without proof) decides a generic product-system stratum of e quadrics in s unknowns with 2e <= s: log canonical log Calabi-Yau and log Fano strata admit no general-type Campana orbifold fibration over a base of any dimension. In particular the 2-, 3- and 4-dimensional H_3 strata are untouched, and 3 <= m* <= 99 is unchanged. Conditionally on the truncated Vojta inequality, integral points of the product x Pell surface satisfy a uniform radical inequality in pq off an explicit curve. The surface becomes decidable when p and q are both m-full, but not when only one of them is. Written proof, not independently audited. [Package](TruncatedVojtaOnLogCalabiYauProductStrata/)
 <!-- v02-logcy-20261207:end -->
+
+
+<!-- quartic-torus-norms-20261207:start -->
+### SelfDegreesOfAQuarticMappingTorusAreNorms
+The self-degree set of the 5-dimensional mapping torus with monodromy polynomial x^4 - x + 1 is exactly the norm set of the ring of integers of Q(alpha), a totally complex S_4 quartic field of discriminant 229 and class number one. A positive n is a self-degree iff its valuations are even at primes where x^4 - x + 1 splits into two quadratics and divisible by 4 where it is irreducible; membership in the associated half-cofinite degree set is in NP and coNP. No Riemann hypothesis is needed. Written proof, not independently audited. [Package](SelfDegreesOfAQuarticMappingTorusAreNorms/)
+<!-- quartic-torus-norms-20261207:end -->
