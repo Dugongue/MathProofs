@@ -368,3 +368,9 @@ The F_1 (monoid-scheme) shadow of Manin's bilinear theorem. Binomial systems ove
 ### CliffordGluingCreatesBilinearHardness
 Clifford monoids with top component a free group F_k and abelian lower components: equations with constants are Sigma_1-complete when the joint abelian shadow of F_k has rank at least 2, decidable when it is finite, open at rank 1 (the free-group analogue of word equations with length constraints). The smallest case F_2 glued onto Z^2 along the abelianisation is undecidable although both components are decidable. The lower component supplies the injective read-out (G3) that free groups lack; the bilinear map is integer multiplication read from cyclic centralisers, (a^n b)^m, so only DPRM is needed. Rank is additive across incomparable components. Written proof, informal, not independently audited. [Package](CliffordGluingCreatesBilinearHardness/)
 <!-- cliffglue:end -->
+
+
+<!-- slnogo:start -->
+### SemilatticeRowGadgetNoGo
+No normal band (semilattices, rectangular and left/right-zero bands included), of any cardinality and with any constants, admits even a one-term bilinear row gadget: the identity T(x1,y1)T(x2,y2) = A T(x1,y2) T(x2,y1) B of normal bands plus the sign trick (u,v) -> (-u,-v) forces the pairing to vanish, so (G4) is the unique failing clause of the bridge criterion. Separately, a computable locally finite semilattice has Sigma_1-complete equations with constants, so "locally finite implies decidable" is false for infinite semilattices; row-gadget hardness and undecidability come apart for idempotent targets. Written proof, informal, not independently audited. [Package](SemilatticeRowGadgetNoGo/)
+<!-- slnogo:end -->
