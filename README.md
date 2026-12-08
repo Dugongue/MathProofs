@@ -7881,3 +7881,9 @@ Computability of the coradical torus data over number fields: all Lie-theoretic 
 ### RationalTensorIsomorphismPencilsAndQuaternions
 Over Q, tensor isomorphism in every format with a side of length 2 (matrix pencils, pairs of bilinear forms, 2 × 2 × 2 cubes) is in polynomial time with polynomial-height witnesses, via Kronecker invariants and a PGL_2(Q)-equivalence test for binary forms. In the fixed format 4 × 4 × 4 it already encodes conic solvability (deterministically) and quadratic residuosity (randomized), and finding witnesses is factoring-hard under GRH, via quaternion structure tensors and Albert's isotopy theorem. The proposed "definite ⇒ NP-hard" quadric dichotomy is refuted unless NP = coNP. Written proof, not independently audited. [Package](RationalTensorIsomorphismPencilsAndQuaternions/)
 <!-- rational-ti-20261207:end -->
+
+
+<!-- chartorus-u1-20261207:start -->
+### CharacteristicPTorusHingeForSpecialLinearTI (update 1)
+The torus certificate (rank of the Lie-visible torus equals the dimension of a maximal toral subalgebra) is shown to be sound with no smoothness assumption, correcting an earlier remark, and the maximal toral subalgebra is computable deterministically in every characteristic (known, de Graaf-Ivanyos-Ronyai). This makes the reduction self-certifying: it answers TI_SL correctly or abstains, with no promise, and its only remaining input is a maximally split torus. Smoothness is decidable with an algebraic-independence oracle (AM cap coAM) but is not needed; the p-adic digit stall is not Artin-Schreier root finding but the same split-torus problem; determinant-constrained monomial code equivalence reduces to TI, so it is no hardness source for the residual coset search. Open Question 1.9 remains open. Written proof, not independently audited. [Package](CharacteristicPTorusHingeForSpecialLinearTI/)
+<!-- chartorus-u1-20261207:end -->

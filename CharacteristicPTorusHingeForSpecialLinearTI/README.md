@@ -25,3 +25,20 @@ Open questions: a deterministic digit-selection rule (Prop 4) giving hinge 1 for
 Proofs: [Proof.md](Proof.md).
 
 Credits: X. Chen, J. A. Grochow, Y. Qiao, G. Tang, C. Zhang; V. Futorny, J. A. Grochow, V. V. Sergeichuk; A. Borel; M. Demazure, A. Grothendieck; Ch. Geiß, J. A. de la Peña, D. Voigt; W. A. de Graaf, G. Ivanyos, L. Rónyai; D. Roozemond; A. Elduque, M. Kochetov; S. Lang.
+
+## Update 1
+
+Status: informal, for review. Open Question 1.9 remains open. Proofs in [Proof.md](Proof.md), Section 7.
+
+| Result | Statement | Status |
+| --- | --- | --- |
+| Prop 3‴ | The certificate rank T_R = dim 𝔱 is sound with no smoothness assumption. If it passes, T_R is an F-rational maximal torus with weight algebra F[𝔱]. This corrects Corollary 3′: the ghost of Prop 2 fails the test rather than passing it. | proved |
+| §7.2 | An F-rational maximal toral subalgebra (maximal also over F̄) is computable in deterministic polynomial time over every finite field, characteristics 2 and 3 included. The earlier "heuristic" caveat applies only to *split* toral subalgebras. | known (de Graaf–Ivanyos–Rónyai 1996); a self-contained loop is sketched |
+| Thm 5(a′) | Self-certifying reduction. A deterministic polynomial-time algorithm with a TI oracle either answers TI_SL correctly, with the full determinant coset, or abstains; it never errs. It answers whenever both certificates pass, the computed tori are F-split, and multiplicities are O(log N). No smoothness promise and no supplied subalgebra. | proved from Prop 3‴ and the recorded weight-algebra theorem |
+| §7.4 | Smoothness ⇔ the transcendence degree of the orbit coordinates equals codim Der(T). This is decidable in P with an algebraic-independence oracle, hence with an AM ∩ coAM oracle (Guo–Saxena–Sinhababu). Deterministic P is open, and the reduction does not need it. | proved, cited bound |
+| §7.5 | The digit stall is not Artin–Schreier root finding, which is F_p-linear. The next digit is an F-rational toral element t with φ(t) = 1 for a restricted character φ. A torus fails exactly when every Frobenius orbit with φ ≠ 0 has length divisible by p. So the stall reduces to the split-torus problem. | proved (one direction only) |
+| §7.6 | Determinant-constrained monomial code equivalence ≤_T TI over fixed F_q (via Theorem C of the two-commutative-mode package), so it is not a hardness source. The residual coset search is TI with one leg restricted to a Coxeter torus. Its 2-tensor shadow tU = U′ in F_{q^d} is linear algebra. | proved; residual still open |
+
+Exact residual of Theorem 5(a): one input, a *maximally split* maximal torus. This is constructive Lang, or equivalently split maximal toral subalgebras. The digit stall reduces to the same problem.
+
+Additional credits: W. A. de Graaf, G. Ivanyos, L. Rónyai (restricted Cartan subalgebras); Z. Guo, N. Saxena, A. Sinhababu (algebraic dependence over finite fields in AM ∩ coAM); D. Roozemond; A. M. Cohen, S. H. Murray (an algorithm for Lang's theorem).
