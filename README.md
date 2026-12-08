@@ -8202,3 +8202,9 @@ A Diophantine definition of the exponential family {(c, e^{cz})} over entire fun
 ### SetTheoreticIndependenceVersusTheDecidabilityHierarchy
 A context note separating two "undecidabilities". Our solvability problems over function, Witt and sequence rings are Σ¹₁ or projective, hence Shoenfield/Mostowski-absolute, so no instance or classification statement can be ZFC-independent by forcing or inner models. By contrast the three Erdős independence results recently formalised — #1127 (equivalent to CH), #623 and #474 (measurable-relative) — are Σ²₁ or large-cardinal statements sitting strictly above the Shoenfield ceiling; the two hierarchies bound each other nowhere, the dividing line being the cardinality of the solution space. Builds on and credits LogicalFormOfDecidabilityQuestions Theorem 6. Written exposition, not independently audited. [Package](SetTheoreticIndependenceVersusTheDecidabilityHierarchy/)
 <!-- indep-vs-decid:end -->
+
+
+<!-- differentiable-germs-plane-20261207:start -->
+### DifferentiableGermProblemsInThePlane
+C^k germ problems at 0 in R^2 (finite k) remain open, but are bracketed: a C^k solution of high enough order (a threshold from strong Artin approximation, any dimension) forces an analytic one, so Sol(C^inf) is the intersection of all Sol(C^k). In the plane, a continuous solution with prescribed k-th order asymptotics is a decidable necessary condition, and a nondegenerate rescaled limit is a decidable sufficient condition; both are strictly separated from C^k solvability by explicit examples. Written proof, not independently audited. [Package](DifferentiableGermProblemsInThePlane/)
+<!-- differentiable-germs-plane-20261207:end -->
