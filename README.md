@@ -8123,3 +8123,10 @@ The arithmetic version of Bombieri's twist step: for L/Q Galois, one-sided prime
 ### ArithmeticKodairaSpencerSzpiroAbc
 A precisely stated Kodaira–Spencer axiom over number fields (finite local calculus, archimedean log-derivative lemma, degree formula with log|D_K|) implies uniform abc and Szpiro with the coefficients announced in December 2026 (statements only); conversely abc implies the axiom, so as a numerical statement it is exactly abc, and abc is equivalent to j-height Szpiro with explicit constant transfer (1 ↔ 6) via the orbifold-étale Legendre cover. Also: the discriminant coefficient 1 is forced (elementary quadratic family), an axiom with error o(√h/log h) is killed by Stewart–Tijdeman, and the classical derivative of a point is torsion-valued, isolating the single missing datum. abc and Szpiro remain open. Written proof, not independently audited. [Package](ArithmeticKodairaSpencerSzpiroAbc/)
 <!-- ks-szpiro-abc-20261207:end -->
+
+
+<!-- adams-legs-20261207:start -->
+### AdamsFixedPointsForceLegs
+
+Tests precise constructions of an "absolute self-product" with Adams Frobenii q -> q^m and a derivation N with N F_m = m F_m N (Habiro line, Borger torus, Tate curve over Z((q))). Proves that a Frobenius family regular at a fixed point has commuting fibre Frobenii, which H^1 of an elliptic curve over Q does not admit on any positive-density set of primes (non-CM), so the diagonal q = 1 must be a leg; the only Adams-compatible derivation is theta (transversal to the diagonal); Adams-fixed q-deformations have torsion Kodaira-Spencer class; the trace axiom on the Habiro line is a Farey identity with no RH content. abc and ERH remain open. Written argument, not independently audited. [Package](AdamsFixedPointsForceLegs/)
+<!-- adams-legs-20261207:end -->
