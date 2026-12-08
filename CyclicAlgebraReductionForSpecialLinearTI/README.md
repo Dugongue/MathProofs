@@ -11,7 +11,7 @@ Over a number field K, the determinant condition for multiplication tensors of a
 | 1 | Let L/K be Galois with every Sylow subgroup cyclic (all cyclic extensions, all squarefree-degree Galois extensions, dihedral of degree 2·odd, …). On tensors isotopic to the multiplication of L, special-linear isomorphism with any prescribed determinant triple reduces to ordinary tensor isomorphism over K by a deterministic polynomial-time many-one reduction with one query. The query compares a direct sum of cyclic algebras over the Sylow fixed fields with the corresponding matrix algebras. Membership in the class is decidable in deterministic polynomial time. | PROVED, unconditional |
 | 2 | Deciding whether a rational number is a sum of two squares many-one reduces to TI_SL over Q on the single ordinary class of the multiplication tensor of Q(i). So no direct decision of this class avoiding integer factoring is known, yet by 1 it reduces to TI. | PROVED, unconditional |
 | 3 | Ingredients: unital recovery from raw isotopes; Sylow localization of norm groups via restriction–corestriction; Albert's isotopy theorem for unital associative algebras (short proof included); forgetting the centre of a central simple algebra | PROVED (classical ingredients, proofs included) |
-| 4 | For biquadratic L (Tate's example 25 ∈ Q^×, L = Q(√13, √17)), splitting of cyclic algebras attached to subextensions cannot detect the norm condition. TI_SL ≤ TI on biquadratic multiplication tensors is open. | OPEN, with the exact obstruction Ĥ^0((Z/2)^2, L^×) |
+| 4 | For biquadratic L (Tate's example 25 ∈ Q^×, L = Q(√13, √17)), splitting of cyclic algebras attached to subextensions cannot detect the norm condition. Bounded-order non-cyclic Sylow subgroups, biquadratic included, are still handled by the standard bounded-arity volume marker on the Sylow fixed field, giving a conjunctive TI-Turing reduction. The open case is non-cyclic Sylow subgroups of unbounded order, e.g. multiquadratic fields of growing degree. | Reduction for bounded Sylow order: PROVED modulo the compiler's arity scope. Unbounded case: OPEN, obstruction Ĥ^0(P, L^×) |
 | 5 | None of the announced statements of L. Alpöge and coauthor (ERH, effective subspace, four-term S-unit equation, Skolem, Zilber–Pink, abc, class-group torsion counts) is needed or helps here. The condition is a multiplicative norm-group condition. ERH only shortens certificates and does not remove factoring from a direct decision. | Negative result, reasons given |
 
 ## Known versus new
@@ -24,7 +24,7 @@ The use of Wedderburn uniqueness and the forgetting-the-centre lemma to turn one
 
 ## Open questions
 
-- Biquadratic and other non-cyclic-Sylow Galois fields: is there any polynomial-size tensor encoding of the class of c in Ĥ^0(G, L^×)?
+- Multiquadratic fields of growing degree (non-cyclic Sylow subgroups of unbounded order): is there any polynomial-size tensor encoding of the class of c in Ĥ^0(P, L^×)? For bounded degree the volume marker suffices; the content of the main theorem is unbounded degree.
 - Étale algebras (products of fields), where the condition is membership in a product of norm groups.
 - The unrestricted Open Question 1.9.
 

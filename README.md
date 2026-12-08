@@ -7547,3 +7547,9 @@ Adds a Las Vegas algorithm for the cyclic torus coset search whenever some blown
 ### CyclicAlgebraReductionForSpecialLinearTI
 Over a number field K, special-linear isomorphism of tensors isotopic to the multiplication of a Galois field L/K with cyclic Sylow subgroups reduces to ordinary tensor isomorphism by one deterministic many-one query comparing cyclic algebras over the Sylow fixed fields with matrix algebras. The Q(i) class already decides sums of two squares, so TI absorbs a factoring-hard condition; biquadratic fields remain open. Open Question 1.9 remains open. Written proof, not independently audited. [Package](CyclicAlgebraReductionForSpecialLinearTI/)
 <!-- cyca-20261207:end -->
+
+
+<!-- cyca2-20261207:start -->
+### CyclicAlgebraReductionForSpecialLinearTI (update)
+Corrects the boundary: bounded-order non-cyclic Sylow subgroups (biquadratic fields included) are handled by the bounded-arity volume marker; the open case is multiquadratic fields of growing degree. Written proof, not independently audited. [Package](CyclicAlgebraReductionForSpecialLinearTI/)
+<!-- cyca2-20261207:end -->
