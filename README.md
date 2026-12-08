@@ -7960,3 +7960,9 @@ NP = D over Q is equivalent to a short-witness definition of Z in Q. Any such de
 ### CouplingRepairForIntegralCubeIsomorphism
 Repairs the upper-bound half of Theorem 1.7 of arXiv 2611.00735 (2 × 2 × 2 integer tensor isomorphism vs principality), whose proof drops Bhargava's coupling of the three slice ideals and fails for non-fundamental discriminants. With a coupled criterion (orders, principality, an extended-ideal identity and a regulator-lattice condition on generator logarithms, one conjugation for all slots), the problem is in deterministic polynomial time for negative discriminants and in BQP for positive ones, hence in BQP for all inputs; classical equivalence with principality decision stays open. Written proof, not independently audited. [Package](CouplingRepairForIntegralCubeIsomorphism/)
 <!-- cuberepair-20261207:end -->
+
+
+<!-- local-global-universal-20261207:start -->
+### LocalGlobalFailuresOfUniversalDiophantineFamilies
+Polynomial-length local certificates (no real zero, no zero modulo a prime) cannot certify the integer insolubility of the fibres of any NP-universal polynomial unless coNP is in MA, so universal Diophantine families violate the local-global principle infinitely often. Under the announced Extended Riemann Hypothesis short primes see every mod-p obstruction in a one-parameter family, and the conclusion becomes: infinitely many fibres soluble over R, modulo every prime and p-adically outside a small bad set, with no integer point. Written proof, not independently audited. [Package](LocalGlobalFailuresOfUniversalDiophantineFamilies/)
+<!-- local-global-universal-20261207:end -->
