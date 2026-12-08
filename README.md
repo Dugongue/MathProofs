@@ -7966,3 +7966,9 @@ Repairs the upper-bound half of Theorem 1.7 of arXiv 2611.00735 (2 × 2 × 2 int
 ### LocalGlobalFailuresOfUniversalDiophantineFamilies
 Polynomial-length local certificates (no real zero, no zero modulo a prime) cannot certify the integer insolubility of the fibres of any NP-universal polynomial unless coNP is in MA, so universal Diophantine families violate the local-global principle infinitely often. Under the announced Extended Riemann Hypothesis short primes see every mod-p obstruction in a one-parameter family, and the conclusion becomes: infinitely many fibres soluble over R, modulo every prime and p-adically outside a small bad set, with no integer point. Written proof, not independently audited. [Package](LocalGlobalFailuresOfUniversalDiophantineFamilies/)
 <!-- local-global-universal-20261207:end -->
+
+
+<!-- structq-u3-20261207:start -->
+### TensorStructureQueriesSeeOnlyDeterminants (update 3)
+Non-central automorphism groups: conjugation-free structure queries need q^{n-1}/(12 gcd [Aut:centre]^R) queries for every T with nontrivial charge; the constant-or-rare dichotomy is false, but one-copy queries obey an exact determinant law, and charge reading through unions over Aut(T) is a genuine reduction exactly when a dense factorisation exists, which needs |Aut T| >= q^{n-1}/poly. Clean symmetry proved for split tensor powers and shown to matter only for two-sided copies; Step 2(b) of Theorem G audited (holds); a coordinate-evaluation model S+ with degree<q equivariant evaluations still has the barrier when gcd(n,q-1)>1, while a barrier for unrestricted coordinate access would imply P != NP. Open Question 1.9 remains open. Written proof, not independently audited. [Package](TensorStructureQueriesSeeOnlyDeterminants/)
+<!-- structq-u3-20261207:end -->
