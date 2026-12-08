@@ -8069,3 +8069,9 @@ Speculative reconstruction, from the 41 released statement files only, of the Di
 ### AlpogeCommonProofReconstruction
 Index for four analyses that reconstruct a single proof behind the December 2026 Alpöge et al. announcement from its 41 released statements: an absolute Frobenius-plus-log-derivation structure on Spec O_F, giving a sharp arithmetic Arakelov inequality (abc, Szpiro, Mordell, Vojta for curves) and a Stepanov-type proof of ERH/Artin/Dedekind, with effective Zilber–Pink by an effective Pila–Zannier argument. Lists agreements, three tensions, elementary results proved and falsifiable predictions. Speculative reconstruction; written proof, not independently audited. [Package](AlpogeCommonProofReconstruction/)
 <!-- index-20261207:end -->
+
+
+<!-- kill-sanity-20261207:start -->
+### FunctionalHexagonSanityTests
+Tests whether the Hexagon VP != VNP method can give functional (Boolean-cube) lower bounds. It cannot as a method: a planting lemma shows that the block-multilinear and low-degree parts read by the inside-the-circuit steps can be set arbitrarily at O(n) extra gates, and an explicit dual-rail certificate polynomial is formally Hexagon-hard over every field yet AC0 on the cube. A functional flat-case rate would imply P not in SIZE(n^c) for every c; multilinearisation repairs with constructive large measures are natural proofs. Written proof, not independently audited. [Package](FunctionalHexagonSanityTests/)
+<!-- kill-sanity-20261207:end -->
