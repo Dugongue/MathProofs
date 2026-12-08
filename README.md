@@ -362,3 +362,9 @@ Strong semilattices of groups (Clifford semigroups) and of rings as back ends fo
 ### MonoidSchemeShadowOfManinsTheorem
 The F_1 (monoid-scheme) shadow of Manin's bilinear theorem. Binomial systems over Z and over fields are controlled by a support semilattice: admissible zero-patterns are union-closed (dual-Horn) with a computable top, and solvability equals torus-solvability at that top. Consequences: binomial H10 over Z is NP-complete (exact cover); over Q it is in NP ∩ coNP; over any field it reduces to power-residue queries. Three monomials carry full H10. For Manin systems the pairing-term threshold depends on whether B is itself monomial (F_1-definable): for monomial B, one pairing is in NP and two are undecidable; for the dot product on Z⁵, one pairing per equation is already undecidable. Informal, not independently audited. [Package](MonoidSchemeShadowOfManinsTheorem/)
 <!-- monoid-scheme-shadow-manin-20261207:end -->
+
+
+<!-- cliffglue:start -->
+### CliffordGluingCreatesBilinearHardness
+Clifford monoids with top component a free group F_k and abelian lower components: equations with constants are Sigma_1-complete when the joint abelian shadow of F_k has rank at least 2, decidable when it is finite, open at rank 1 (the free-group analogue of word equations with length constraints). The smallest case F_2 glued onto Z^2 along the abelianisation is undecidable although both components are decidable. The lower component supplies the injective read-out (G3) that free groups lack; the bilinear map is integer multiplication read from cyclic centralisers, (a^n b)^m, so only DPRM is needed. Rank is additive across incomparable components. Written proof, informal, not independently audited. [Package](CliffordGluingCreatesBilinearHardness/)
+<!-- cliffglue:end -->
