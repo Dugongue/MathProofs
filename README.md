@@ -649,3 +649,9 @@ The log Calabi–Yau surfaces that no form of abc can touch, sorted by the curve
 ### FrobeniusStructuresAreLogicallyInert
 No Frobenius structure examined carries Diophantine undecidability. In characteristic p it is a polynomial. In characteristic one (Connes–Consani) rational Frobenii are semiring-definable, and the arithmetic site with each Frobenius as a separate unary map is decidable. Globally, Z has only the identity lift and Buium's δ is polynomial. Locally, (W(F̄_p), δ) is decidable (via Bélair–Macintyre–Scanlon). Making the Frobenius index a variable reproduces the index ring's multiplication: Σ⁰₁-complete over N, undecidable over Q, decidable over R. Conditional corollary: an absolute-shtuka structure with Diophantine-definable Frobenius adds no Diophantine content, so any effect must be archimedean. Informal, not independently audited. [Package](FrobeniusStructuresAreLogicallyInert/)
 <!-- frobenius-logically-inert:end -->
+
+
+<!-- f1-rank3-completion:start -->
+### RankThreeIntegerFactorizationCompletion
+One pairing per equation suffices for the dot product on Z³: systems u_i·v_j = c with u_i, v_j ∈ Z³ are Σ⁰₁-complete, so τ(B_n) = 1 for all n ≥ 3 (was n ≥ 5). Matrix form: deciding whether a partial integer matrix has a completion LᵀR with L, R integer of inner dimension 3 is undecidable; inner dimension 1 is in NP; 2 is open. Three coordinate roles (left-affine, data, right-affine) carry every gadget. Over any commutative ring the problem is at least as hard as H10 of the ring (Q: undecidable by Bhargava–Burungale). Scalar forms: rank 1 gives τ = 2, rank ≥ 3 with equal leading invariant factors gives τ = 1. Informal, not independently audited. [Package](RankThreeIntegerFactorizationCompletion/)
+<!-- f1-rank3-completion:end -->
