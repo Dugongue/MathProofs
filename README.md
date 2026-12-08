@@ -7179,3 +7179,9 @@ The polynomial-time analogue of the Myhill collapse for Diophantine problems. Ev
 
 NP-level analogues of the surviving partitions of undecidable Diophantine problems. NP-completeness appears at 2 unknowns and degree 2 over N, at most 4 unknowns (definite quadratics) over Z, and at 4 products for product systems over Z, far below the undecidability thresholds; over C, R and finite fields every fixed shape is in P while over Z a degree-2 fixed shape is complete. The ladder and the lower degrees carry no Diophantine content at this level. Written proof, not independently audited. [Package](FeasibleThresholdsOfDiophantineNPCompleteness/)
 <!-- logic-thr-20261207:end -->
+
+
+<!-- arith-pell-20261207:start -->
+### PellTypeConicFamiliesAreNPHard
+The Pell-type conic family x^2 - b y^2 = a is NP-hard under Las Vegas reductions (from the announced Extended Riemann Hypothesis), closing the last open real type of conic families: the field Q(sqrt(9^k+2)) moves with the instance and its fundamental unit is 1 mod 3^k, so units no longer absorb the 3-adic congruence. Also: the split family (bv+2)w = a needs only two parameters (unconditional). For binary quadrics the real place decides nothing. Written proof, not independently audited. [Package](PellTypeConicFamiliesAreNPHard/)
+<!-- arith-pell-20261207:end -->
