@@ -7767,3 +7767,9 @@ Box-solvability of Manin bilinear systems (NP-complete for every fixed form) Tur
 ### RandomBoundedDegreeSystemsOverFiniteFieldPolynomialRings
 Solution counts and solvability probabilities for random polynomial systems over F_q and for random degree-bounded instances of Hilbert's tenth problem over F_q[z]. The package gives an exact mean count over F_q[z] and exact second moments for dense systems. As q → ∞ at fixed degrees, square systems have a number of F_q-solutions distributed like the fixed points of a random permutation of Π d_i letters (monodromy is the full symmetric group), so they are solvable with probability ≈ 1 − 1/e. Over F_q[z] this gives a large-q trichotomy, with no zero–one law, in contrast to the complex case. Written proof, not independently audited. [Package](RandomBoundedDegreeSystemsOverFiniteFieldPolynomialRings/)
 <!-- func-fq-20261207:end -->
+
+
+<!-- rigidcore-20261207:start -->
+### RigidTensorSpecialLinearCharge
+On strongly rigid tensors (almost all tensors for n >= 8) the special-linear charge group is the same for every orbit, of order (q-1)gcd(n,q-1)^2; TI_SL, prescribed-determinant transport and charge computation are equivalent given a TI oracle, and average-case success gives worst-case success on most orbits. Polynomial semi-invariants see only the geometric part, never the Kummer part; random self-reductions stay inside the determinant-simulation barrier model; average-case TI search would close the core but the best known algorithms are exponential (about q^{n/2}, heuristic) and its hardness is a cryptographic assumption. Open Question 1.9 remains open. Written proof, not independently audited. [Package](RigidTensorSpecialLinearCharge/)
+<!-- rigidcore-20261207:end -->
