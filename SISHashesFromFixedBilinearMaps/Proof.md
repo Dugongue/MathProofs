@@ -8,7 +8,7 @@ Fix a nonzero bilinear map B: Z^m × Z^n → Z^p, with coordinate forms B_k(u, v
 
 A *B-system* (Manin's language; see the package FeasibleManinBilinearSystems) has rows Σ_{i,j} a^{(q)}_{ij} B(u_i, v_j) = c_q with unknowns on both sides and no fixed vectors inside the pairings. Lattice cryptography needs public random data. In this language the public data can only sit in the coefficients. The dictionary used throughout:
 
-- If the right unknowns are forced to a frame b_1, …, b_n with b_l = f_l (frame rows B(a_i, b_l) = B(e_i, f_l); see §5 of the companion package IntegerBoxVersusModularBilinearSystems for how the box and q make these rows exact), then a row Σ_{i,l} w_{qi,l} B(u_i, b_l) equals Σ_i B(u_i, w_{qi}) with w_{qi} = Σ_l w_{qi,l} f_l. Huge coefficients w_{qi,l} ∈ [0, q) are allowed in a B-system.
+- If the right unknowns are forced to a frame b_1, …, b_n with b_l = f_l (frame rows B(a_i, b_l) = B(e_i, f_l); see §3 of the companion package IntegerBoxVersusModularBilinearSystems for how the box and q make these rows exact), then a row Σ_{i,l} w_{qi,l} B(u_i, b_l) equals Σ_i B(u_i, w_{qi}) with w_{qi} = Σ_l w_{qi,l} f_l. Huge coefficients w_{qi,l} ∈ [0, q) are allowed in a B-system.
 - So the **B-hash** with key W = (w_{qi}) ∈ (Z_q^n)^{s×r},
 
   h_W(u_1, …, u_r) = ( Σ_{i=1}^r B(u_i, w_{qi}) )_{q=1..s} ∈ Z_q^{ps},  u_i ∈ [−N, N]^m,
