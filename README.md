@@ -7929,3 +7929,9 @@ Which total-space geometry allows a fixed polynomial family F(x, w) = 0 to be NP
 ### IndexCertificatesOfIntegersAreExponentiallyLong
 Certifying an integer x as an index (u^m on a norm-one torus, mQ on an elliptic curve, abs(m) >= abs(x)) costs at least c(delta)abs(m) bits on tori and abs(m)^(1/2-o(1)) bits on elliptic curves, unconditionally and uniformly in the group; the announced Lang-Silverman HeightGap sharpens the elliptic bound to m^2/B and gives a uniform counting barrier in every rank. So the Denef, Poonen-type and Kozachinskiy-Pasten-Vidaux definitions cannot give NP = D over O_K or Q. Written proof, not independently audited. [Package](IndexCertificatesOfIntegersAreExponentiallyLong/)
 <!-- index-certificates-20261207:end -->
+
+
+<!-- na-unknowns-20261207:start -->
+### FewestUnknownsForNPCompleteFixedDiophantineFamilies
+How few unknowns can a fixed NP-complete Diophantine family with a single input have? Over N: one unknown is always in P, and three suffice. The substitution α = β+1 removes one Manders–Adleman parameter, giving an NP-complete family with two parameters and two unknowns, and an NP-complete value set of a polynomial in three natural variables. Over Z, seven unknowns suffice. Under the announced uniform count and integral-point Lang–Vojta statements, any two-unknown example must be fibred over the input line in genus-0 or genus-1 curves on a surface of log Kodaira dimension ≤ 1. Written proof, not independently audited. [Package](FewestUnknownsForNPCompleteFixedDiophantineFamilies/)
+<!-- na-unknowns-20261207:end -->
