@@ -566,3 +566,9 @@ Exact hypotheses for NP-membership of two-left-unknown integer bilinear systems 
 ### PellResidueClassesHaveShortCertificates
 Unconditional: deciding whether an indefinite binary quadratic form takes a given value at a primitive point in a given residue class (Pell orbits in residue classes) is in NP. Witnesses may need exponentially many bits, but compact representations in Z[sqrt D] have polynomial size, and they can be reduced modulo any integer with integrality checked along the way. This closes the Pell branch of the two-left-unknown bilinear problem BLIN_2 with no hypothesis, which abc could not do. Its fragment with quadratic branches only is NP-complete. BLIN_2 is NP-complete conditional on uniform effective abc over sextic fields (cubic Thue branch) and the announced effective Mordell bound. Builds on Shanks, Lagarias, Buchmann-Thiel-Williams. Informal, not independently audited. [Package](PellResidueClassesHaveShortCertificates/)
 <!-- pell-residue-certificates:end -->
+
+
+<!-- ineffective-abc-squarefree-values:start -->
+### IneffectiveABCDecidesSquarefreeValues
+Conditional on abc in its ineffective form (through Granville's theorem). Whether a polynomial takes a squarefree value is decided in polynomial time for primitive squarefree polynomials, by a local criterion that only checks primes up to the degree. For all primitive polynomials the problem is polynomial-time equivalent to recognising squarefree integers, so it lies in NP and coNP. The reduction from squarefree recognition is unconditional, and in degree 3 or less everything is unconditional (Erdős, Hooley). This is a third way abc lowers complexity, besides height bounds and lacunarity: existence by density. It reaches coNP and needs no effectivity, while the search problem stays unbounded. Informal, not independently audited. [Package](IneffectiveABCDecidesSquarefreeValues/)
+<!-- ineffective-abc-squarefree-values:end -->
