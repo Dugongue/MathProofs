@@ -7978,3 +7978,10 @@ Non-central automorphism groups: conjugation-free structure queries need q^{n-1}
 ### SUnitEquationsWithPrimesInTheInputComplexityWindow
 Under the announced abc over Q, S-unit equations with s input primes are solvable in time n^{O(s)}, so NP-hardness needs polynomially many primes (quasi-polynomial collapse; ETH threshold). Witness counts are n^{o(1)} for s = o(log n) but superpolynomial for some S beyond (log n)^{1.71}. Levin reductions to any Diophantine problem with n^{o(1)} witnesses (Thue F=+-1, bounded-degree genus>=2 points, few-prime Thue-Mahler) collapse PH to Sigma_2. Written proof, not independently audited. [Package](SUnitEquationsWithPrimesInTheInputComplexityWindow/)
 <!-- nc-sunit-20261207:end -->
+
+
+<!-- tisl-index-20261207:start -->
+### SpecialLinearTensorIsomorphismIndex
+
+Index of 14 packages on whether special-linear tensor isomorphism reduces to ordinary tensor isomorphism (Chen–Grochow–Qiao–Tang–Zhang Open Question 1.9). They cover new classes where the reduction holds (number-field Galois multiplication tensors in one query, larger finite-field rank-frame classes), barrier theorems (no small determinant-reading gadget in the structure-query model, and a height barrier over Q), and an equivalence of the generic case with a charge-pseudorandomness assumption. The question remains open. Written proofs, not independently audited. [Package](SpecialLinearTensorIsomorphismIndex/)
+<!-- tisl-index-20261207:end -->
