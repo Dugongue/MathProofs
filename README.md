@@ -6576,3 +6576,9 @@ Over C[z], the weighted cone over an elliptic curve E/C(z) is a fibre-dimension-
 ### ThueMorseTransformConjectures
 Proofs of six OEIS statements about Thue–Morse transforms: Mathar's A285972 = shifted A285960, Yanev's formula for A286044 via A003160, Kimberling's densities for A003157 and A286045, Arndt's ascent conjecture for A003160, and the unproved formulas A003160(n) = A003159(n+1)-(n+1) and A003157(n) = A036554(n)+n. All six lie in the decidable theory of 2-automatic sequences; the key step writes the {011->0}-transform of Thue–Morse as a 2-block coding of Thue–Morse itself. Written proof, not independently audited; every statement re-checked numerically from the OEIS definitions. [Package](ThueMorseTransformConjectures/)
 <!-- tmtransform-20261207:end -->
+
+
+<!-- oeis-elementary-proofs-20261207:start -->
+### OeisConjecturesElementaryProofs
+Short proofs of the conjectures in OEIS A394407 (primes and phi/tau) and A394678 ((n!-1) mod n^2; the composite case), and of the "if" half of A397683 (powers of 3 and 7). Extended exhaustive searches found no counterexample to 54 additive conjectures of Z.-W. Sun involving practical numbers and primes (to 2^26), to a three-branch Collatz-type cycle claim (to 3·10^9), or to the uniqueness of 4100 in A372430 (to 2^54). Counterexamples verified by exact computation; not independently audited. [Package](OeisConjecturesElementaryProofs/)
+<!-- oeis-elementary-proofs-20261207:end -->
