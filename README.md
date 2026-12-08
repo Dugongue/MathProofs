@@ -7191,3 +7191,10 @@ The Pell-type conic family x^2 - b y^2 = a is NP-hard under Las Vegas reductions
 ### BoundedSizeWitnessesForEntireFunctionHilbertTenth
 Solvability by exponential polynomials with a unary bound on terms and degrees is polynomial-time equivalent to Hilbert's Nullstellensatz problem (a selector encoding of frequency coincidences), hence NP-hard and in AM from the announced extended Riemann hypothesis; the same holds for bounded-degree witnesses in C^ω, C^∞ and C(C,C) and in two variables, so the bounded rung of every function-ring ladder (decidable, open, Σ⁰₁- or Σ¹₁-complete) sits at the level of HN. Also an elementary classification of Pell solutions over exponential polynomials (undecidability itself is known). Written proof, not independently audited. [Package](BoundedSizeWitnessesForEntireFunctionHilbertTenth/)
 <!-- bounded-size-entire-20261207:end -->
+
+
+<!-- logic-pars-20261207:start -->
+### ParsimoniousDiophantineNPInBoundedArithmetic
+
+Re-derives the uniqueness gadgets of the parsimonious NP = D construction and removes its Gauss-Legendre monotonicity input: with Pade parameter U+5 the needed discrete monotonicity follows from the source error estimate. Witness maps are AC0 / polynomial-time (TC0 except one gcd certificate); S12 (conditionally VTC0) proves the bijection form of D1 = UP, and S12-provable complementarity of representations gives P. Written proof, not independently audited. [Package](ParsimoniousDiophantineNPInBoundedArithmetic/)
+<!-- logic-pars-20261207:end -->
