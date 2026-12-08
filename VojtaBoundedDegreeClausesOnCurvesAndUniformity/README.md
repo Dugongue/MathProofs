@@ -1,6 +1,6 @@
 # VojtaBoundedDegreeClausesOnCurvesAndUniformity
 
-**Status: written proof, not independently audited; conditional results depend on statements announced without proof.** The package is partial: the check against Masser (2002) could not be completed (Result 6).
+**Status: written proof, not independently audited; conditional results depend on statements announced without proof.** Update: the check against Masser (2002) is now done (Result 6). Masser's counterexample does not contradict clause (i).
 
 The input is the file `VojtaConjecture.lean` (L. Alpöge and coauthor, December 2026, statement released without proof). It has two clauses about algebraic points:
 
@@ -18,7 +18,7 @@ This package does three things. It reads the clauses exactly. It checks them aga
 | 3 | **Uniform explicit Mordell with a discriminant term.** Let C/k be smooth projective of genus g ≥ 2. Take D = 0 and A = K. For every F ⊇ k with [F:k] ≤ r and every P ∈ C(F), one of two things holds. Either P lies in an explicit finite set E_r of points of explicitly bounded degree and height, or (1−ε)·h_K(P) ≤ logRoot F + T(g_Δ + r[k:Q], ⌊1/ε⌋) + (8+ε)·log N + 2 log 2. Hence C(F) is computable **uniformly in all F of degree ≤ r**, and the height bound is **linear in logRoot F with leading coefficient (1+O(ε))/(2g−2)** on the degree-one normalised height | CONDITIONAL on VojtaConjecture.lean (`vojtaExplicit`, clause (i)) |
 | 4 | **Effective Debarre–Klassen range for smooth plane curves.** Let C ⊂ P² be smooth of degree δ ≥ 4 over k. Then the points of C of degree e over k with 2e < δ − 1 have h_{O(1)}(P) ≤ (logRoot k + log e + c + C_ε)/((1−ε)(δ−3) − (2e−2)). In particular they are finitely many and computable. The proof uses K_C = (δ−3)H exactly, Silverman's bound d(α) ≤ (2e−2)h(α) + log e, and projection from one of e(e−1)+1 fixed points on a conic | CONDITIONAL on clause (i). Unconditionally, Debarre–Klassen gives finiteness for e ≤ δ−2 (δ ≥ 7), but not effectively |
 | 5 | **H10 over number fields, uniform in K.** For two-variable equations whose curve has genus ≥ 2, solutions in every K with [K:k] ≤ r are computable from (f, K). The bound depends on K only through logRoot K, linearly, with coefficient about 1/(2g−2) (1/(δ−3) for smooth plane curves). For comparison, the field-uniform bound of `EffectiveMordell.lean` is linear in log|D_K| with coefficient (15δd)^{2·10⁹d}. Clause (i) is therefore sharper in shape by a factor of about [K:Q] | CONDITIONAL (clause (i)); comparison PROVED |
-| 6 | **Masser (2002) and the coefficient-1 truncated form.** A recent survey (Zhang, arXiv 2206.09725, §2.2) states that the original form of Vojta's 1998 truncated-counting conjecture for bounded-degree points, which is exactly clause (i), "was shown to be false by Masser". Vojta (1998) proved that the untruncated conjecture implies the truncated one. We could not read Masser's paper, because the publisher page was blocked. So whether clause (i) contradicts a published theorem is **unresolved**. If Masser's counterexample applies to the bounded-degree, coefficient-1 truncated form, clause (i) of VojtaConjecture.lean would be false as stated. This is a priority check | OPEN (flagged consistency question) |
+| 6 | **Masser (2002) and the coefficient-1 truncated form.** A recent survey (Zhang, arXiv 2206.09725, §2.2) states that the original form of Vojta's 1998 truncated-counting conjecture for bounded-degree points, which is exactly clause (i), "was shown to be false by Masser". Having read Masser (Proc. AMS 130 (2002) 3141–3150): his Theorem shows H_K > C·D_K·ψ_μ(D_K)·S'_K^κ in every fixed degree n ≥ 2, so the discriminant cannot have exponent exactly 1. He states that H_K ≤ C(δ)(D_K S'_K)^δ is not disproved for any δ > 1. Clause (i) on P¹ minus three points gives H_K ≤ C'(D_K S_K)^{1/(1−ε)}: ε multiplies the whole height, so the exponent is > 1. In Masser's construction the excess over D_K·S_K is o(log H_K), which ε·h absorbs. **Clause (i) is not contradicted**, and Zhang's sentence only applies to the exponent-1 variant. The same argument covers `AbcInequalityFields.SharpInequalityAt` (exponent 1+ε) | RESOLVED: no contradiction (Proof §6) |
 
 ## Known versus new
 
@@ -29,15 +29,15 @@ New here:
 - the exact reading of both clauses and of the explicit exceptional set;
 - the consistency check against Levin;
 - the explicit field-uniform bounds of Results 3–5, which are linear in logRoot;
-- the flag in Result 6.
+- the resolution in Result 6: Masser (2002) refutes only the exponent-1 and discriminant-free forms, not clause (i).
 
 ## Weakest step
 
-Result 6 is unresolved. If the survey's claim covers clause (i), Results 3–5 rest on a false statement. In Result 3, computing the modulus N for explicit Weil functions is standard, but it was not written out.
+In Result 6, the size of the excess in Masser's construction (o(log H_K)) is derived from his §3 and standard smooth-number estimates; it is not stated in this form in his paper. Masser's own remark that (1.17) is open for every δ > 1 supports it. In Result 3, computing the modulus N for explicit Weil functions is standard, but it was not written out.
 
 ## Open questions
 
-1. Read Masser, Proc. AMS 130 (2002) 3141–3150. Decide whether its counterexample hits the bounded-degree truncated form with coefficient 1 on d(P) (clause (i)), and whether it also hits `AbcInequalityFields.SharpInequalityAllDegrees`.
+1. (Done: Masser (2002) does not hit clause (i) or `SharpInequalityAt`.) Remaining: does the Elkies-support form in clause (i), which is stronger than Masser's (1.17), admit a counterexample exploiting wild ramification with support S_K ≪ S'_K?
 2. Is there a counterexample to clause (ii) from infinite class field towers of bounded root discriminant? It would need points with height growing faster than (log degree)^B off one fixed proper closed set.
 3. Push Result 4 from 2e < δ−1 to the Debarre–Klassen range e ≤ δ−2 effectively, using Vojta's inequality on Sym^e C.
 
