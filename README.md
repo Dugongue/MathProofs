@@ -7444,3 +7444,9 @@ Tests the shape of the announced effective Shafarevich bounds for smooth hypersu
 
 From the announced ERH and uniform Serre open-image statements: for fixed n, every non-CM E/Q and every a coprime to n, either essentially all primes p = a mod n have non-cyclic reduction (exceptions only among p dividing M N_E), or the cyclic ones have density at least an explicit c(n) independent of E and a; same over number fields of bounded degree. Unconditional core: entanglement lemma at prime-power levels. Written proof, not independently audited. [Package](CyclicReductionInArithmeticProgressionsUniformDichotomy/)
 <!-- p-cycprog-20261207:end -->
+
+
+<!-- s-injective-20261207:start -->
+### InjectiveDiagonalBinaryFormsOverNumberFields
+Conditionally on the announced four-term height bound (Alpöge and coauthor, Dec 2026, statement without proof), for every number field F and every c outside an explicit finite set E_F (over Q, E_Q = {±1, ±2, ±1/2}) the form x^n + c·y^n is injective on F² for all large n coprime to the number of roots of unity of F, with explicit thresholds; unconditionally these conditions are necessary (x^n + 2y^n takes the value 1 at (1,0) and (−1,1)). This gives explicit polynomial injections F^k → F over every number field and recovers the announced x^n + 3y^n statement qualitatively. Written proof, not independently audited. [Package](InjectiveDiagonalBinaryFormsOverNumberFields/)
+<!-- s-injective-20261207:end -->
