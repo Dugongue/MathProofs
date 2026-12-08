@@ -7437,3 +7437,10 @@ Every compressing bilinear map over a field (dim Z < dim X + dim Y) has collisio
 ### ShapeOfTheAnnouncedShafarevichBoundsForHypersurfaces
 Tests the shape of the announced effective Shafarevich bounds for smooth hypersurfaces (Alpöge and coauthor, Dec 2026, statement without proof). Binary quartics built from S-unit triples show that the announced coefficient-height bound, linear in log N_S, cannot be improved. The announced count is consistent with Erdős-Stewart-Tijdeman. Over Q with everywhere good reduction in dimension at most 3, only the binary cubic xy(x+y) occurs (known ingredients). Written proof, not independently audited. [Package](ShapeOfTheAnnouncedShafarevichBoundsForHypersurfaces/)
 <!-- r-shafhyp-20261207:end -->
+
+
+<!-- p-cycprog-20261207:start -->
+### CyclicReductionInArithmeticProgressionsUniformDichotomy
+
+From the announced ERH and uniform Serre open-image statements: for fixed n, every non-CM E/Q and every a coprime to n, either essentially all primes p = a mod n have non-cyclic reduction (exceptions only among p dividing M N_E), or the cyclic ones have density at least an explicit c(n) independent of E and a; same over number fields of bounded degree. Unconditional core: entanglement lemma at prime-power levels. Written proof, not independently audited. [Package](CyclicReductionInArithmeticProgressionsUniformDichotomy/)
+<!-- p-cycprog-20261207:end -->
