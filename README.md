@@ -7185,3 +7185,9 @@ NP-level analogues of the surviving partitions of undecidable Diophantine proble
 ### PellTypeConicFamiliesAreNPHard
 The Pell-type conic family x^2 - b y^2 = a is NP-hard under Las Vegas reductions (from the announced Extended Riemann Hypothesis), closing the last open real type of conic families: the field Q(sqrt(9^k+2)) moves with the instance and its fundamental unit is 1 mod 3^k, so units no longer absorb the 3-adic congruence. Also: the split family (bv+2)w = a needs only two parameters (unconditional). For binary quadrics the real place decides nothing. Written proof, not independently audited. [Package](PellTypeConicFamiliesAreNPHard/)
 <!-- arith-pell-20261207:end -->
+
+
+<!-- bounded-size-entire-20261207:start -->
+### BoundedSizeWitnessesForEntireFunctionHilbertTenth
+Solvability by exponential polynomials with a unary bound on terms and degrees is polynomial-time equivalent to Hilbert's Nullstellensatz problem (a selector encoding of frequency coincidences), hence NP-hard and in AM from the announced extended Riemann hypothesis; the same holds for bounded-degree witnesses in C^ω, C^∞ and C(C,C) and in two variables, so the bounded rung of every function-ring ladder (decidable, open, Σ⁰₁- or Σ¹₁-complete) sits at the level of HN. Also an elementary classification of Pell solutions over exponential polynomials (undecidability itself is known). Written proof, not independently audited. [Package](BoundedSizeWitnessesForEntireFunctionHilbertTenth/)
+<!-- bounded-size-entire-20261207:end -->
