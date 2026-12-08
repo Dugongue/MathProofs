@@ -6630,3 +6630,9 @@ Conditional on the announced uniform Mordell count (Alpöge and coauthor, Dec 20
 ### DamascusInequalityBoundedness
 Answers an open question of Sujsuntinukul and Chesneau (arXiv:2601.00916) on the generalized Damascus inequality: whether the set of points with product 1 where the sum of (x_j^n - 1)/(x_j^{n+1} + 1) is positive is bounded. It is unbounded iff (m-2)c_n >= 1, where c_n = n/((n+1)xi_n) and xi_n^{n+1} = (n+1)xi_n + n. Hence it is bounded exactly for m = 3, for m = 4 with n <= 4, and for m = 5, 6 with n = 1, and unbounded otherwise; the authors expected unbounded in general. Written proof, not independently audited; table recomputed exactly. [Package](DamascusInequalityBoundedness/)
 <!-- damascus-20261207:end -->
+
+
+<!-- c-succcop-20261207:start -->
+### SuccessorCoprimalityAndSquaresUnderAnnouncedBounds
+What the announced abc and Bombieri–Lang statements (Alpöge and coauthor, Dec 2026, released without proofs) change for two weak arithmetic structures. Th(N, S, ⊥) already has the degree of true arithmetic unconditionally (Woods, Richard), so nothing moves there; conditionally on the announced explicit abc over Q, the Erdős–Woods conjecture holds with an explicit window and three-term exceptions are confined below 2^(2^(2^102+1)), which with Woods' theorem makes +, × definable from successor and coprimality. Conditionally on the announced weak Bombieri–Lang, Büchi's problem holds over Q (Vojta), so the positive existential theory of addition with a squares predicate is Σ₁-complete over Z and over Q (the latter assuming Bhargava–Burungale). Written proof, not independently audited. [Package](SuccessorCoprimalityAndSquaresUnderAnnouncedBounds/)
+<!-- c-succcop-20261207:end -->
