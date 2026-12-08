@@ -7948,3 +7948,9 @@ Over Q, structure queries for tensor isomorphism have coset-shaped yes-sets; uni
 ### TwoUnknownDiophantineEquationsAreNPComplete
 Every genus-0 component of a two-unknown equation with two conjugate real places at infinity (Pell type) reduces to one binary quadratic equation with Lagarias certificates; with the announced effective Siegel theorem, D_2(N) is NP-complete and D_2(Z) is in NP. D_2(Z) is NP-hard under Las Vegas reductions via divisors in classes modulo 2^k. Written proof, not independently audited. [Package](TwoUnknownDiophantineEquationsAreNPComplete/)
 <!-- nc-d2np-20261207:end -->
+
+
+<!-- honest-q-geometry-20261207:start -->
+### WhereHonestDefinitionsOfIntegersInTheRationalsCanLive
+NP = D over Q is equivalent to a short-witness definition of Z in Q. Any such definition has its witnesses on a surface-or-higher W with dense points, superpolylogarithmic point growth and infinitely many real components of the point closure; W is not unirational or abelian, and given the announced Bombieri-Lang it has no general-type quotient (for surfaces: only special rational, K3, Enriques, bielliptic or elliptic surfaces remain). No announced statement conflicts with Bhargava-Burungale or decides NP = D over Q. Written proof, not independently audited. [Package](WhereHonestDefinitionsOfIntegersInTheRationalsCanLive/)
+<!-- honest-q-geometry-20261207:end -->
