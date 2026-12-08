@@ -48,3 +48,9 @@ Honest negative companion to the concurrence-degree dichotomy: a census of mecha
 ### LinearAndTriangularDifferentiableGermProblems
 C^k germ solvability at 0 in R^n, for every n and every finite k, is decidable for systems linear in the unknowns and for triangular systems (a rigid block with finite generic fibres followed by a block entering linearly). The proof writes the Fefferman–Luli Glaeser-refinement criterion as a first-order sentence and combines it with the finitely many rigid sheets. This decides every system that separates the known necessary and sufficient jet conditions in the plane; what remains open is nonlinear equations with positive-dimensional fibres. Written proof, not independently audited. [Package](LinearAndTriangularDifferentiableGermProblems/)
 <!-- linear-triangular-germs-20261207:end -->
+
+
+<!-- k2-factorial-20261207:start -->
+### PolynomialFactorialEquationsInPolynomialTime
+Under the announced explicit abc over Q, every solution of P(x) = M n! (deg P = d >= 2) has n bounded linearly in the height of P and log|M| (constant 2^(2^(24d+90))), so the problem is in P for each fixed degree; n! + A = y^m with y, m, n all unknown is decidable in polynomial time in A. Pure powers are handled unconditionally. Written proof, not independently audited. [Package](PolynomialFactorialEquationsInPolynomialTime/)
+<!-- k2-factorial-20261207:end -->
