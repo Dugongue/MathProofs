@@ -97,16 +97,26 @@ choose g with 72/((g+1) log 2) < η. Then
 
 **Theorem 4.** rank E(Q) ≤ 3ω(6N) + η log N + C(η), with C(η) = 3 + 3 log₂ C(3, 2, g) + O(1) explicit.
 
-With ω(6N) ≤ ω(N) + 2 and ω(N) ≤ 1.3841 log N / log log N for N ≥ 3 (Robin 1983), rank E(Q) ≤ (4.153 + o(1)) log N /
-log log N. **PROVED from ClassGroupsAndFields.lean and SzpiroConjecture.lean (`OverRationals`).**
+With ω(6N) ≤ ω(N) + 2 and ω(N) ≤ 1.3841 log N / log log N for N ≥ 3 (Robin 1983), the term 3ω(6N) is
+O(log N / log log N), but the term η log N is not: for fixed η it dominates. Hence:
+
+**Corollary 4'.** rank E(Q) ≤ (η + o(1)) log N for every η > 0, i.e. rank E(Q) = o(log N), with an effective rate:
+take g = g(N) maximal with 3 log₂ C(3, 2, g) ≤ log N. Then g(N) → ∞ and
+rank E(Q) ≤ 3ω(6N) + (72/((g(N)+1) log 2) + o(1)) log N.
+Because C(3, 2, g) is a tower of exponentials in g, g(N) grows only at an iterated-logarithmic rate, so this is far
+weaker than log N / log log N. **PROVED from ClassGroupsAndFields.lean and SzpiroConjecture.lean (`OverRationals`).**
+
+*Correction note.* An earlier version of this package stated rank E(Q) ≤ (4.153 + o(1)) log N / log log N. That
+does not follow: it drops the η log N term. The correct consequence is Corollary 4' (rank = o(log N)).
 
 Without Szpiro one still gets rank ≤ 3ω(6N) + η log|Δ_min| + C(η); Szpiro converts |Δ_min| into N. Unconditionally
 (using h₂ ≪ D^(1/2+ε) or the BSTTTZ bound) one only gets rank ≪ log N.
 
 **Remark 6.** Mestre's bound rank ≪ log N / log log N assumes the Riemann hypothesis for L(E, s) and bounds the
 analytic rank; to reach the algebraic rank it needs rank ≤ analytic rank (part of BSD). ExtendedRiemannHypothesis.lean
-concerns Dedekind zeta functions only and does not cover L(E, s) (it is not an Artin L-function), so Theorem 4 is a
-genuinely independent route.
+concerns Dedekind zeta functions only and does not cover L(E, s) (it is not an Artin L-function). Theorem 4 does not
+reach Mestre's order; what it gives is an algebraic-rank bound o(log N) by an independent route, improving the
+unconditional rank ≪ log N.
 
 ## 5. Number fields (Theorem 5, sketch)
 
