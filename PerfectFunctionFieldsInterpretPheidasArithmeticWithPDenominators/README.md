@@ -22,6 +22,7 @@ about M.
 | 5 | Scaling: M ⊨ φ iff φ[1 := p^K] holds in N for some K | Proved |
 | 6 | M and N differ: e.g. x \|_p y ∧ (x+1) \|_p (y+1) is the diagonal on N but has the solutions (p^{−r}, p^r) and others on M | Proved |
 | 7 | Integrality lemma: x ∈ Z[1/p], (p^m − 1)x ∈ Z ⟹ x ∈ Z; a positive-existential formula defines in M the integers p^f(p^{km} − 1)/(p^m − 1) | Proved |
+| 7b | For p ≥ 5, a four-atom positive-existential formula defines exact multiplication by powers of p, {(x, p^b, xp^b)}, in M and in N | Proved |
 | 8 | Undecidability of H10 with parameters over K^perf | OPEN |
 
 ## Open questions

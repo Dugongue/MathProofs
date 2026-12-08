@@ -162,6 +162,31 @@ forces m | g. Every such number satisfies J. ∎
 Lemma 6 shows that pieces of N with periodic base-p expansions are positive-existentially definable in M, but not all
 of N.
 
+**Lemma 7 (exact multiplication by powers of p, p ≥ 5).** In M, and also in N, the formula
+
+R(x, B, C) :≡ 1 |_p B ∧ x |_p C ∧ (x + 1) |_p (C + B) ∧ (x + 2) |_p (C + 2B)
+
+defines {(x, p^b, x p^b) : b ∈ N}.
+
+*Proof.* The triples (x, p^b, xp^b) satisfy R with the same exponent b in all three |_p-atoms. Conversely let B = p^b,
+C = p^a x, C + B = p^c(x + 1), C + 2B = p^d(x + 2) with a, b, c, d ∈ N. If x = 0 then C = 0 = xB. Let x > 0. Then
+
+x(p^a − p^c) = p^c − p^b,  x(p^a − p^d) = 2(p^d − p^b).
+
+If a = c, the first equation gives b = a and C = xB; likewise if a = d. Otherwise both brackets on the left are non-zero.
+Then c ≠ b and d ≠ b, and eliminating x gives
+
+p^{a+c} + p^{c+d} + p^{a+b} + p^{b+d} = 2p^{a+d} + 2p^{b+c}.
+
+For p ≥ 5 every exponent occurs on either side with total coefficient at most 4 < p, so base-p uniqueness makes the
+multisets {a+c, c+d, a+b, b+d} and {a+d, a+d, b+c, b+c} equal. From a + c ∈ {a + d, b + c} we get c = d or a = b. If
+a = b, then {c + d, 2a} = {a + d, a + c}, forcing c = a or d = a, both excluded. If c = d, then {2c, a + b} = {a + c, b + c},
+and since 2c ≠ a + c, we get 2c = b + c, so b = c, which is excluded. ∎
+
+So M positive-existentially defines x ↦ x(p^m − 1), the repunit multiples x(p^{km} − 1)/(p^m − 1), and divisibility
+m | k between exponents of powers of p, exactly as N does. In both structures the remaining step is to link a number c
+with its power p^c; in M that link would also define N as {c : ∃C, C = p^c}.
+
 ## 4. Status of the question
 
 - The approach of Pheidas, Shlapentokh and Eisenträger needs two Diophantine inputs over a global function field: the
