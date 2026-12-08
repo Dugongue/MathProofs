@@ -1,0 +1,13 @@
+Add GammaCoreTorsorDescentAndMinimalShaInput (gamma-close W3)
+
+QS(4) core (Γ) via torsor descent / Brauer-Manin:
+- W3-A: congruence filter U is a Kummer/Selmer condition on the torsor (no MW).
+- W3-B: NO semi-decided unconditionally by Sel^(M)_A + Cassels-Tate/Brauer-Manin,
+  from Selmer data alone (no generators, no Sha hypothesis); one-sided.
+- W3-C: full decidability needs only a single 2-primary Sha exponent bound B;
+  descent self-terminates at 2^{B+1}, outputs rank + exact mod-M image of E_0(Q);
+  strictly weaker than effective Mordell-Weil (no computable B -> generators).
+Net: closing (Γ) for all inputs <=> uniform effective finiteness of Sha(J)[2^oo]
+for genus-one-quartic Jacobians; a theorem where known. Informal, not audited.
+
+Co-Authored-By: Claude Opus 4.8 <noreply@anthropic.com>
