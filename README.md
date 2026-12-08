@@ -7400,3 +7400,9 @@ Typo fix. Written proof, not independently audited. [Package](UniformIsogenyPrim
 
 Answers two questions of Bugeaud and Nguyen on the convergents p_k/q_k of a real algebraic number with effective rates, conditional on announced statements: from the announced effective Ridout theorem, [p_k q_k]_S < q_k^(1/(t+1)) beyond an explicit threshold, hence P(q_k) >> log q_k with an explicit constant (unconditionally only log log q_k-type bounds for P(p_k q_k) are known); from the announced effective subspace theorem, the number of nonzero base-b digits and of digit changes of q_k and p_k tends to infinity effectively, which Bugeaud and Nguyen called very difficult. Written proof, not independently audited. [Package](EffectivePrimeFactorsAndDigitsOfConvergentsToAlgebraicNumbers/)
 <!-- q-convergents-20261207:end -->
+
+
+<!-- s-sectors-20261207:start -->
+### PolynomialPackingFunctionsOnPlanarLatticeSectors
+Unconditionally, no quadratic polynomial packs the lattice points of the plane, of any half-plane through 0, or of a non-convex sector with algebraic boundary slopes; on convex sectors a degenerate quadratic part forces rational rays, so sectors with algebraic irrational rays carry no quadratic packing polynomial (Brandt–Gjaldbæk Question 4 for algebraic rays). With the announced Sectors and Fueter–Pólya statements (Alpöge and coauthor, Dec 2026, without proof) this classifies packing polynomials of every degree on all planar sectors except those with a transcendental boundary slope. Written proof, not independently audited. [Package](PolynomialPackingFunctionsOnPlanarLatticeSectors/)
+<!-- s-sectors-20261207:end -->
