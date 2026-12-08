@@ -8304,3 +8304,9 @@ For circle bundles over Σ₁ × Σ₂ (mixed Euler class allowed) and more gene
 ### ParameterFreeHilbertTenthByBaseChangeAndRetraction
 H10 with integer coefficients only is 1-complete over every finitely generated ring that has a point in the ring of all algebraic integers. The proof base-changes to A ⊗ O_F, which retracts onto O_F and is free over A, and then uses Koymans–Pagano. This settles ℤ[x, y]/(x² + y² + 1), a ring with no map to ℤ and no copy of ℤ[i]. In characteristic p the method gives nothing, and for pointless curves over 𝔽_p the question is restated as the existence of non-constant maps. Written proof, not independently audited. [Package](ParameterFreeHilbertTenthByBaseChangeAndRetraction/)
 <!-- param-free-h10-retraction-20261207:end -->
+
+
+<!-- tt-solvability-probabilities-20261207:start -->
+### TruthTableReductionsToSolvabilityProbabilities
+Whether H10 is truth-table reducible to its own solvability probability depends on the code: on the standard complete prefix code there is a bijection with the equations under which every instance's solvability is a single binary digit of the probability, so H10 is tt-equivalent to it; this works for every problem with an infinite decidable family of known no-instances. The every-code question stays open, and the randomness route (the halting set is not tt below any random sequence) is closed because such probabilities are never random. Written proof, not independently audited. [Package](TruthTableReductionsToSolvabilityProbabilities/)
+<!-- tt-solvability-probabilities-20261207:end -->
