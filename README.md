@@ -8196,3 +8196,9 @@ The Cai–Fürer–Immerman construction over Z_m encodes a linear system whose 
 ### OkaFibresAndSemiAbelianTorsorsAreNotRigid
 A Diophantine definition of the exponential family {(c, e^{cz})} over entire functions needs a rigid witness of transcendence degree at least 2. Using the Oka principle with jet interpolation, no witness whose resolved closure is spray-fibred is rigid; this covers all twisted forms of flexible and Gromov-elliptic families, including twists whose symmetries are not algebraic over C(z). Witnesses on semi-abelian families with torus-stable divisor are also never rigid: unconditionally for a constant abelian quotient and divisor, and under the family big Picard hypothesis in general. Written proof, not independently audited. [Package](OkaFibresAndSemiAbelianTorsorsAreNotRigid/)
 <!-- oka-semiabelian-rigidity-20261207:end -->
+
+
+<!-- indep-vs-decid:start -->
+### SetTheoreticIndependenceVersusTheDecidabilityHierarchy
+A context note separating two "undecidabilities". Our solvability problems over function, Witt and sequence rings are Σ¹₁ or projective, hence Shoenfield/Mostowski-absolute, so no instance or classification statement can be ZFC-independent by forcing or inner models. By contrast the three Erdős independence results recently formalised — #1127 (equivalent to CH), #623 and #474 (measurable-relative) — are Σ²₁ or large-cardinal statements sitting strictly above the Shoenfield ceiling; the two hierarchies bound each other nowhere, the dividing line being the cardinality of the solution space. Builds on and credits LogicalFormOfDecidabilityQuestions Theorem 6. Written exposition, not independently audited. [Package](SetTheoreticIndependenceVersusTheDecidabilityHierarchy/)
+<!-- indep-vs-decid:end -->
