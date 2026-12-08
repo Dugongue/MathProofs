@@ -8268,3 +8268,9 @@ A recent preprint shows that, under a criterion, every automorphism and every is
 ### PlanarTreewidthManinEncoding
 Does the 2^{O(√n log log n)} planar-treewidth algorithm (Hexagon 2612.00702), with its polynomial signature/corridor chain bound, sharpen our bounded-pathwidth compiler reductions or the treewidth of the box encoding graphs? No, on both sides, provably. The compiler emits a constant-pathwidth chain form: treewidth is O(1) a priori, DP is already linear, and the signature-chain bound is already constant, so the planar refinement changes nothing. The NP-hardness encoding graph, inherited from arbitrary (expander) 3-CNF, is non-planar with treewidth Θ(n), so the planar PMC enumeration does not apply. The improvement is planarity-specific and sharpens neither extreme. Whether a planar NP-hard box family exists is left open. A recorded negative crossover. Written assessment, not independently audited. [Package](PlanarTreewidthManinEncoding/)
 <!-- planar-treewidth-encoding:end -->
+
+
+<!-- differentiable-one-complex-variable-20261207:start -->
+### DifferentiableSolutionsOneComplexVariable
+Hilbert's tenth problem with constant z over C^k(C): for every finite k, C^k-solvability differs from C^inf-solvability (a^{2k+2} b^{2k+3} = z^{4k^2+6k+1}, a Frobenius-number exponent, has a homogeneous C^k solution but no holomorphic germ), while for each system C^k-solvability coincides with C^inf-solvability and the holomorphic-germ criterion from a finite order on (strong Artin approximation in two variables). Decidability for fixed finite k stays open. Written proof, not independently audited. [Package](DifferentiableSolutionsOneComplexVariable/)
+<!-- differentiable-one-complex-variable-20261207:end -->
