@@ -7972,3 +7972,9 @@ Polynomial-length local certificates (no real zero, no zero modulo a prime) cann
 ### TensorStructureQueriesSeeOnlyDeterminants (update 3)
 Non-central automorphism groups: conjugation-free structure queries need q^{n-1}/(12 gcd [Aut:centre]^R) queries for every T with nontrivial charge; the constant-or-rare dichotomy is false, but one-copy queries obey an exact determinant law, and charge reading through unions over Aut(T) is a genuine reduction exactly when a dense factorisation exists, which needs |Aut T| >= q^{n-1}/poly. Clean symmetry proved for split tensor powers and shown to matter only for two-sided copies; Step 2(b) of Theorem G audited (holds); a coordinate-evaluation model S+ with degree<q equivariant evaluations still has the barrier when gcd(n,q-1)>1, while a barrier for unrestricted coordinate access would imply P != NP. Open Question 1.9 remains open. Written proof, not independently audited. [Package](TensorStructureQueriesSeeOnlyDeterminants/)
 <!-- structq-u3-20261207:end -->
+
+
+<!-- nc-sunit-20261207:start -->
+### SUnitEquationsWithPrimesInTheInputComplexityWindow
+Under the announced abc over Q, S-unit equations with s input primes are solvable in time n^{O(s)}, so NP-hardness needs polynomially many primes (quasi-polynomial collapse; ETH threshold). Witness counts are n^{o(1)} for s = o(log n) but superpolynomial for some S beyond (log n)^{1.71}. Levin reductions to any Diophantine problem with n^{o(1)} witnesses (Thue F=+-1, bounded-degree genus>=2 points, few-prime Thue-Mahler) collapse PH to Sigma_2. Written proof, not independently audited. [Package](SUnitEquationsWithPrimesInTheInputComplexityWindow/)
+<!-- nc-sunit-20261207:end -->
