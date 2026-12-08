@@ -7707,3 +7707,9 @@ Checks the marked-query compilation step against the published tensor-system com
 ### ExponentialWitnessesForIntegralTensorIsomorphism
 Already for 2x2x2 integer tensors (module tensors over the order Z[p sqrt 2]), every isomorphism between some isomorphic pairs has entries exp(c sqrt(p/log p)), so least integral witnesses have bit length exponential in the input size; the transporter is a unit coset. Over Q the same pairs have height-p witnesses, and in every format the least integral witness is bounded by a computable function. Written proof, not independently audited. [Package](ExponentialWitnessesForIntegralTensorIsomorphism/)
 <!-- int-expwit-20261207:end -->
+
+
+<!-- int-expgrp-20261207:start -->
+### ExponentialIsomorphismsOfClassTwoNilpotentGroups
+The integral Heisenberg group UT_3(Z[p sqrt 2]) and a twisted copy with structure constants O(p^2) are isomorphic, but via the Pfaffian pencil every isomorphism acts on the centre as multiplication by a unit power of exponent at least half the unit index, so for infinitely many p its Mal'cev coordinates exceed exp(c sqrt(p/log p)). Torsion-free class-2 groups of Hirsch length 6 thus need isomorphisms exponential in presentation size. Written proof, not independently audited. [Package](ExponentialIsomorphismsOfClassTwoNilpotentGroups/)
+<!-- int-expgrp-20261207:end -->
