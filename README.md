@@ -7647,3 +7647,9 @@ A random symmetric integer matrix with bounded independent entries represents ev
 
 A genus table for integral points on random plane curves G(x, y) = 0 with dense random coefficients. Random conics have an integral point with probability ≪ (log log H)^{-1/2}, killed by an anisotropic-centre obstruction at about half the primes, so two-unknown quadratic H10 is generically decidable in polynomial time, although NP-hard in the worst case. From degree 3 on, local solvability has positive density and small points are rare (≪ 1/H), while the existence of large points stays open even under the announced height bounds. Fixed-shape quadratic and Thue families are also covered. Written proof, not independently audited. [Package](IntegralPointsOnRandomPlaneCurvesByGenus/)
 <!-- curves-genus-20261207:end -->
+
+
+<!-- gen-randshape-20261207:start -->
+### RandomShapeManinSystemsOutsideAWindow
+Manin bilinear systems with random shape and i.i.d. balanced coefficients. Wide systems are solvable with probability tending to 1 and a polynomial-time witness (via Nguyen-Wood surjectivity of random integer matrices); overdetermined systems are unsolvable with a mod-2 certificate. So QBLIN(B) is generically decidable under every such shape law that avoids a window, which for B = uv with large coefficients is exactly the fixed-shape middle band max(r_L, r_R) <~ s <~ r_L + r_R. Written proof, not independently audited. [Package](RandomShapeManinSystemsOutsideAWindow/)
+<!-- gen-randshape-20261207:end -->
