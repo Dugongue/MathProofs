@@ -132,3 +132,119 @@ So a determinant-reading query built from nonlinear copies of T′, in direction
 - Lemma 2, type II, and the use of the classification of automorphisms of SL_n(q) (including lifting automorphisms of PSL_n(q) to SL_n(q) for n ≥ 3); the conditional-uniformity claims for Stab(e₁).
 - Proposition 3, Case B2: the compatible-block argument through the abelian quotient NZ/N.
 - Model S itself: the reduction of every structure query to one TI query is standard, but the theorem says nothing about queries built from coordinates of T′ or from nonlinear images of T′.
+
+(Update 2: both mathematical steps were re-derived line by line, Section 11. They hold.)
+
+## 8. Update 2: there are no small charge queries (Theorem G)
+
+Sections 1–6 left one door: a *charge query*, a structure query whose fake answer depends on det(g₀). This section closes it for every query of subexponential size, over every finite field, with no hypothesis on the stabiliser of the explicit data. So model S contains no polynomial-time reduction TI_SL ≤ TI at all.
+
+**Size condition (★).** A structure query satisfies (★) if
+- (a) every explicit component has ambient dimension (the product of the dimensions of its sorts) less than 2^n, and
+- (b) N := (sum of the dimensions of all sorts) + (number of copies) ≤ 2^{n/2}/q.
+
+For any fixed polynomial bound on the query size, every query satisfies (★) once n ≥ n₀.
+
+**Theorem G (no small charge queries).** Let n ≥ 5, let q be any prime power, and let Aut(T) be central. Take a structure query satisfying (★). If its event holds for every g₀ in one coset g′Σ, then it holds for every g₀ ∈ G. Consequently the fake answer of Theorem A is the same on all cosets of Σ: the query is not a charge query.
+
+**Corollary G1 (complete barrier for model S).** Let n ≥ 8 and take any algorithm in model S whose queries all satisfy (★). If it decides TI_SL with error at most 1/3 on all pairs (T, g₀T) with T strongly rigid, it makes at least q^{n−1}/(12·gcd(n, q−1)) queries. In particular, no polynomial-time randomised adaptive Turing reduction from TI_SL to TI lies in model S.
+
+*Proof.* Theorem G makes the hypothesis of Corollary B automatic, and Lemma R supplies strongly rigid T. ∎
+
+**Corollary G2 (fixed-field controllers, arbitrary kernel).** Let Σ be a typed system over F_q whose sorts include V₁, …, V_k ≅ F_q^n (n ≥ 5), with components and sorts obeying (★). Let π : Aut(Σ)(F_q) → ∏ GL(V_i) be the projection. If π(Aut(Σ)(F_q)) ⊇ SL_n(q)^k, then π(Aut(Σ)(F_q)) = GL_n(q)^k.
+
+This removes the hypothesis of the earlier volume-gadget theorem in this project, which needed either field-uniformity or a kernel of order prime to q − 1. The "exotic kernel" door, a non-split torus preimage whose kernel shares primes with q − 1, does not exist below exponential size. (Proof: Steps 2–4 below with S = Aut(Σ), no copies, and Δ_SL = SL_n(q)^k.)
+
+### Proof of Theorem G
+
+Notation as in Section 2. Truth(g) means the event for g₀ = g. With e_j = a′_j − a_j ∈ {−1, 0, 1} (forward, inactive or backward slot), put Φ(g)_j = u′_j g^{e_j} u_j^{−1}. Then Truth(g) ⟺ Φ(g) ∈ ρ(c,1)·M̃ with M̃ = ρ(S × Z₀^r) ≤ G^r and Z₀ = Aut(T) (equation (1)). Assume Truth holds on g′Σ.
+
+**Step 1 (decoupling).** Put Ψ(s) := Φ(g′)^{−1}Φ(g′s) ∈ M̃ for s ∈ Σ. On a forward slot Ψ(s)_j = u_j s u_j^{−1} =: Ψ_F(s)_j, a homomorphism. On a backward slot Ψ(s)_j = β_j(s^{−1}) with β_j(x) := u_j g′ x g′^{−1} u_j^{−1}, also a homomorphism. On inactive slots Ψ(s)_j = 1. A direct computation gives
+
+  Ψ(ss′)^{−1}Ψ(s)Ψ(s′) = (1_F, β([s, s′])).
+
+Since Σ is perfect, M̃ contains (1_F, β(Σ)), and hence also (Ψ_F(s), 1) for every s. So M̃ ⊇ Δ_SL := Ψ_F(Σ) × β(Σ) ≅ SL_n(q)^k. Here k counts the blocks b = (direction, mode) that carry at least one slot, and inactive coordinates are 1.
+
+For δ ∈ G the same computation gives Φ(g′δ) = Φ(g′)·(Ψ_F(δ), β(δ^{−1})), with Ψ_F and β extended to G by the same formulas. Hence
+
+  **Truth(g′δ) ⟺ (Ψ_F(δ), β(δ^{−1})) ∈ M̃.**
+
+It therefore suffices to show M̃ ⊇ Δ := Ψ_F(G) × β(G). By symmetry it suffices to produce, for each block b and each λ ∈ F^×, an element of M̃ that is the image of δ_b(λ) = diag(λ, 1, …, 1) on the slots of block b and 1 on all other slots. Applying the result to g′s for each s ∈ Σ gives Truth on all of g′δΣ.
+
+**Step 2 (a Frattini-minimal lift of SL^k).** Let 𝒜 = S × Z₀^r act on the sorts through S (Z₀^r acts trivially). Let 𝒜_Δ = 𝒜 ∩ ρ^{−1}(Δ_SL), and choose L₀ ≤ 𝒜_Δ minimal with ρ(L₀) = Δ_SL. Put K₀ = L₀ ∩ ker ρ.
+
+- (a) K₀ ≤ Φ(L₀), the Frattini subgroup. Otherwise a maximal subgroup M with MK₀ = L₀ would also map onto Δ_SL. So K₀ is nilpotent. L₀ is perfect, because [L₀, L₀] maps onto the perfect group Δ_SL.
+- (b) For each prime ℓ | q − 1, the group R = O_ℓ(K₀) is central in L₀. L₀ acts on the F_ℓ-space R/Φ(R), and K₀ = R × O_{ℓ′}(K₀) acts trivially, so SL_n(q)^k acts. Its dimension is at most log_ℓ|R| ≤ (Σ_i d_i² + 2r)·log₂ q ≤ N² log₂ q ≤ 2^n log₂ q / q², and this is less than q^{n−1} − 1 for q ≥ 3 and n ≥ 5 (q = 2 is trivial since SL = GL). By Landazuri–Seitz, every nontrivial irreducible representation of SL_n(q) in characteristic ℓ ≠ p has dimension at least q^{n−1} − 1 for n ≥ 5. The same bound holds for SL_n(q)^k, whose nontrivial irreducibles are tensor products with a nontrivial factor. So every composition factor of R/Φ(R) is trivial. The image of the perfect group in GL(R/Φ(R)) is then unitriangular, hence an ℓ-group, hence trivial. By Burnside, automorphisms of R that are trivial on R/Φ(R) form an ℓ-group, so L₀/C_{L₀}(R) is an ℓ-group, and therefore trivial.
+- (c) Let K′ be the product of the O_ℓ(K₀) over primes ℓ ∤ (q − 1). Then L₀/K′ is a perfect central extension of Δ_SL ≅ SL_n(q)^k by K₀/K′. For n ≥ 5 the Schur multiplier of SL_n(q) is trivial, so that of SL_n(q)^k is trivial too (Künneth, perfect factors). Hence K₀ = K′, of order prime to q − 1.
+- (d) Let 𝕋 ≅ (F^×)^{k(n−1)} be the diagonal torus of Δ_SL. Its preimage in L₀ is an extension of 𝕋 by K₀ of coprime order. By Schur–Zassenhaus it has a complement T̃ ≅ 𝕋, and all complements are conjugate. Lift any monomial w ∈ N_{Δ_SL}(𝕋) to L₀ and correct the lift by an element of the preimage so that it normalises T̃. Hence the T̃-weights of every sort form an S_n^k-stable set. T̃ is abelian of exponent dividing q − 1 and prime to p, so it is diagonalisable over F_q, with weights in X := ⊕_b (ℤ/(q−1))^n/diag.
+
+**Step 3 (all weights are sparse).** For μ in one block of X, let t(μ) = n − (largest multiplicity of a coordinate value).
+- If 1 ≤ t < n/2, the most frequent value is unique and the S_n-orbit has size at least C(n, t) ≥ 2^t.
+- If t ≥ n/2, every value class has size at most n/2. Accumulate classes until the total reaches ⌈n/4⌉; the total then lies in [⌈n/4⌉, n − ⌈n/4⌉]. So the orbit in ℤ^n-coordinates has size at least C(n, ⌈n/4⌉) ≥ 2^{n/2}. Passing to the quotient by the diagonal divides by at most q − 1.
+
+By (★b) every sort has dimension d < 2^{n/2}/q. Hence every weight μ of a sort has t_b(μ) < n/2 and t_b(μ) ≤ log₂ d in every block b. For such μ put f^{(b)}(μ) := μ_{b,1} − mode(μ_b), which is well defined modulo the diagonal.
+
+*Lemma A (mod q − 1).* If μ₁ + … + μ_r = 0 and Σ_i t_b(μ_i) < n, then Σ_i f^{(b)}(μ_i) = 0. *Proof:* some coordinate j₀ has every μ_i equal to its mode there; compare coordinate j₀ with coordinate 1. ∎
+
+Every explicit component is T̃-invariant, so each of its nonzero weight components has weights summing to 0 (dual sorts carry negated weights). By (★a), Σ t_b ≤ Σ log₂ d_i < n.
+
+**Step 4 (the grading element).** Define g_λ^{(b)} ∈ ∏ GL(sorts) to act on each T̃-weight space of weight μ by λ^{f^{(b)}(μ)}. It is F_q-rational. By Lemma A it fixes every explicit component, so g_λ^{(b)} ∈ S.
+
+Its action on copy sorts is computed as follows. Take a sort U carrying mode m of a forward slot j in block b′. On U, T̃ acts by (u_j)_m t (u_j)_m^{−1}·α(t), where α is a character recording the Z₀-component. So the weights of U are {e_i^{(b′)} + α : i ≤ n}, or their negatives on a dualised mode. S_n^k-stability of this n-element set forces α = 0 for n ≥ 3: σα − α would have to equal e_{π(i)} − e_i for every i, which is impossible unless it is 0, and the S_n-invariants of (ℤ/(q−1))^n/diag vanish. Hence
+- g_λ^{(b)} acts on U as (u_j)_m δ(λ) (u_j)_m^{−1} if b′ = b, since f(e_i) = δ_{i1}, the mode of e_i being 0;
+- it acts as the identity if b′ ≠ b.
+
+The same holds for backward slots, with β, and inactive copy sorts get weight 0. So ρ(g_λ^{(b)}, 1) is δ_b(λ) transported to block b and 1 elsewhere, as required in Step 1. ∎
+
+**Remarks.**
+1. Where each hypothesis enters. (★a) and (★b) are used only in Step 3 and in the rank bound of Step 2(b). n ≥ 5 avoids the Landazuri–Seitz and Schur-multiplier exceptions, which all have n ≤ 4. The threshold is consistent with the exponential gadgets: the exterior volume gadget and its C(n, ⌈n/r⌉) optimisation violate (★) exactly.
+2. Strength. Step 2 is what is new relative to the earlier fixed-gadget theorems. Those assumed either that the stabiliser's identity component maps onto SL_n, or that the kernel over the torus is prime to q − 1. The Frattini-minimal subgroup L₀ forces the second condition whenever the sorts are subexponential, because a non-split ℓ-part would have to carry a nontrivial SL_n(q)-module of dimension ≥ q^{n−1} − 1 (Landazuri–Seitz) or a Schur multiplier. The spin double cover is the model example: it is exactly the kind of non-split torus preimage that costs exponential dimension.
+
+## 9. Update 2: nonlinear copies in both directions (question (2) of the README)
+
+Theorem A′ covered nonlinear copies F(T′) only in direction-consistent queries. Here both directions and (F(T′), F(T′)) pairs are allowed, under three hypotheses on the functors used.
+
+- (H1) Each F_j is a polynomial functor in each mode, of degree D ≤ n/16 per mode (Frobenius twists allowed), and every copy sort has dimension below 2^{n/2}/q.
+- (H2) F_j is nondegenerate: its kernel on SL_n(q)^3, restricted to each mode it involves, is central.
+- (H3) F_j(T) has clean symmetry: Stab(F_j(T)) = C_j·Ω_j, with C_j consisting of scalars on each sort and Ω_j a finite group commuting with F_j(G). (Example: the coordinate swap for T ⊗ T, provided T ⊗ T has no further symmetries. This is checked for no particular T and is a hypothesis.)
+
+**Proposition 3″.** Under (H1)–(H3), for T with central Aut(T), every query restricted to a coset g′Σ is either constant or true with probability at most M·ε, where M = ∏_j |Ω_j|.
+
+*Proof.* Split the event over the choice of ω ∈ ∏ Ω_j. Because ω commutes with F(G), forward slots read F(u′g′)·F(s)·(constant), backward slots read (constant)·F(s)^{−1}·(constant), and (F(T′), F(T′)) slots read F(u′g′s)ωF(s)^{−1}F(g′)^{−1}F(u)^{−1} = constant, which is inactive. Right constants are absorbed into a conjugate subgroup, slotwise. By (H2), F_j(SL^{modes}) is a central quotient of SL_n(q)^{k_j}, so after passing to PSL each slot splits into sub-slots (j, m), one for each mode involved. Proposition 3 then applies verbatim with sub-slots in place of slots:
+- Case B1 uses "every proper subgroup of PSL_n(q)^k has index ≥ m_n";
+- Case B2 is Goursat–Scott over sub-slots, where a mixed block is the relation κ(ȳ)ūȳ = d̄ in PSL_n(q), so Lemma 2 applies;
+- compatible blocks go through NZ/N as before.
+
+A constantly true sub-event makes the union constantly true. Otherwise the union has probability at most Mε. ∎
+
+**Theorem A″ and G″.** Theorem A, Corollaries B and C hold for such queries with ε replaced by Mε. If moreover the explicit part satisfies (★), the query is not a charge query.
+
+*Proof of G″.* Fix a sub-event that is constantly true on g′Σ (one exists if Mε < 1). Run Steps 1–4 with F_j(s) in place of s. Δ_SL becomes a central quotient of SL_n(q)^k, and in Step 2(c), L₀/K′ is a quotient of the universal cover SL_n(q)^k. So the image of the torus of SL_n(q)^k still lifts by Schur–Zassenhaus, with characters in a sublattice of X.
+
+On a copy sort of F_j the T̃-weights are W_{F_j} + α. Weights of a polynomial functor have support at most D, so their mode is 0 and f^{(b)} equals the first coordinate, which is exactly the exponent of λ in F_j(δ_b(λ)). Here α need not vanish (over F₃ the weight set of V ⊗ V has nonzero periods). However, t(α) ≤ log₂ d + D by subadditivity of t, and α(T̃) ⊆ C_j gives α₁ + α₂ + α₃ = 0. So Lemma A shows that the correction (λ^{f(α_m)})_m lies in C_j. Hence ρ(g_λ) ∈ F_j(δ)·C_j on every copy, which is what the transfer needs. ∎
+
+Weakest point: (H3) is a hypothesis on F(T), not a theorem. Queries using F with large per-mode degree, or with exotic symmetries of F(T), remain outside.
+
+## 10. Update 2: conjugation slots and the two hinges (question (3) of the README)
+
+The hinges in this question's literature are involution search in Aut(T) and mod-2 counting-to-decision. They are computational statements about a general T. In model S, T is known to the algorithm, which is unbounded, so Aut(T), its Sylow 2-subgroups and det(Aut T) are free. The in-model question for non-central Aut(T) = A is only whether queries learn det(g₀) modulo det(A). Two facts about the slots of conjugation type, s ↦ x·s a s^{−1}·y with a ∈ A non-central, which arise from (T′, T′) pairs:
+
+**Lemma G4 (one conjugation slot).** Let a ∈ GL_n(q), let G* = ⟨SL_n(q), a⟩, let H < SL_n(q) and x ∈ GL_n(q). For s uniform in SL_n(q),
+
+  Pr[s a s^{−1} ∈ xH] ≤ 1/[SL_n(q) : H] + max_χ |χ(a)|/χ(1),
+
+where χ runs over the irreducible characters of G* that are nontrivial on SL_n(q).
+
+*Proof.* As s runs over SL_n(q), s a s^{−1} runs uniformly over the G*-class C of a. Moreover s a s^{−1} ∈ xH exactly when it maps the point H of G*/H to xH. The class sum acts on the permutation module ℂ[G*/H] as Σ_χ (|C|χ(a)/χ(1))·E_χ, with E_χ the isotypic projections. Since |(E_χ)_{o,o′}| ≤ (E_χ)_{o,o} = m_χ χ(1)/[G* : H], the (o, o′) entry is at most |C|·Σ_χ m_χ |χ(a)|/[G* : H]. The characters trivial on SL_n(q) contribute [G* : SL_n(q)]/[G* : H] = 1/[SL_n(q) : H]. The others are bounded by the maximum ratio, because Σ m_χ χ(1) = [G* : H]. ∎
+
+So a conjugation slot whose element has small character ratios behaves like an active slot of Proposition 3, and Landazuri–Seitz gives χ(1) ≥ q^{n−1} − 1. In contrast, coset-by-coset (fixed a) the dichotomy is **false**. Take a a reflection and H the stabiliser of a line ℓ: then Pr[s a s^{−1} ∈ H] ≈ 1/q, because the fixed hyperplane contains ℓ with probability about 1/q. In every example we checked, this sub-event is masked in the union over A by the identity branch, which makes the union constant. Whether the union is always constant or rare is the precise open form of the conjugation hinge in model S:
+
+> **Open (conjugation dichotomy).** For every T and every structure query satisfying (★), is the event, restricted to a coset g′Σ, either constant or of probability at most poly(N)·(ε + max over non-central a ∈ Aut(T) of the character ratio of a)?
+
+A positive answer, together with the transfer of Theorem G, would extend Corollary G1 to every T whose non-central automorphisms have small character ratios. Mod-2 counting is outside model S by design: a parity of exponentially many query answers is not a bounded number of queries. Theorem G controls each answer only up to an error of ε, so it says nothing about such parities.
+
+## 11. Update 2: audit of the two weakest steps
+
+- **Lemma 2, type II with a field twist.** Re-derived. From w(y^{(φ)})^{−T}w^{−1}uy = d, apply both sides to e₁. This gives the covector identity m′ᵀy = ((w^{−1}up)^{(φ^{−1})})ᵀ with m′ = (w^{−1}de₁)^{(φ^{−1})} ≠ 0. Conditioned on p = ye₁, the covector m′ᵀy is uniform on a Stab(e₁)-orbit of size q^{n−1} (if m′ᵀp ≠ 0) or q^{n−1} − 1 (if m′ᵀp = 0), because uniform measure on a group pushes forward to uniform measure on an orbit. The bound holds. The classification step is sound: an automorphism of SL_n(q) inducing the identity on PSL_n(q) has the form y ↦ y·z(y) with z a homomorphism to the centre, hence trivial because SL_n(q) is perfect.
+- **Proposition 3, Case B2.** Re-derived. In the mixed case the constants u, d lie in SL_n(q), and the automorphism σ coming from Goursat may contain a field automorphism; Lemma 2 covers both. In the compatible case NZ = P_F × P_B, because no block mixes directions. Hence (Θ_F(s), 1) ∈ NZ, and the two homomorphisms Σ → NZ/N, which is abelian, vanish. The event reduces to [p ∈ N].
+- No correction is needed.
