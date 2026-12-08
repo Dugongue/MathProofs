@@ -6898,3 +6898,9 @@ Reads the announced Sharp Mordell statement (Alpöge and collaborator, announced
 ### GRHDependencyTableForArithmeticDecisionResults
 Sorts about 45 GRH-conditional decision and complexity results of this repository and the literature it uses by the input actually needed: the Lean-verified Dirichlet GRH (Alpöge with Claude, Nov 2026), or the announced ERH (Alpöge and coauthor, Dec 2026, statement only). Every hypothesis found is implied by one of the two; the announced Artin holomorphy and GRH for L(E,s) are never needed. The gap between the two inputs is structural (generic S_n fields in Koiran's HN in AM, dihedral class fields, Kummer fields), and class-group-based rank certificates extend to all discriminant signs under ERH. Written proof, not independently audited. [Package](GRHDependencyTableForArithmeticDecisionResults/)
 <!-- grh-dependency-table-20261207:end -->
+
+
+<!-- v03-langexc-20261207:start -->
+### LangExceptionalSetOfGeneralTypeHypersurfaces
+Reads the exceptional set of the announced BombieriLangHypersurface statement: an explicit, field-independent union of bounded-size hypersurface sections. Conditionally on it, every potentially dense subvariety lies there, so every smooth surface of degree at least 5 in P^3 has finitely many curves of geometric genus at most 1 with an explicit degree bound (open unconditionally), Lang's exceptional set is computable in dimension at most 3, and smooth quaternary forms of degree at least 5 are decidable relative to two-variable H10; quinary forms of degree at least 6 reduce to non-normal complete-intersection surfaces. Written proof, not independently audited. [Package](LangExceptionalSetOfGeneralTypeHypersurfaces/)
+<!-- v03-langexc-20261207:end -->
