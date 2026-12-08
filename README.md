@@ -7159,3 +7159,9 @@ From the announced uniform Mordell count (rank-free) and the announced height bo
 ### DegreeBoundedHilbertTenthOverPolynomialRings
 For every commutative ring A, Hilbert's tenth problem over A[z] with a unary witness-degree bound is polynomial-time equivalent to solvability of integer polynomial systems over A. Over C[z] this is Hilbert's Nullstellensatz problem (NP-hard, in the counting hierarchy, in AM from the announced extended Riemann hypothesis via Koiran), over R[z] it is ∃R-complete, over F_q[z] NP-complete; fixed shapes over C[z] and R[z] collapse to polynomial time, unlike over Z. Written proof, not independently audited. [Package](DegreeBoundedHilbertTenthOverPolynomialRings/)
 <!-- degbd-h10-polyrings-20261207:end -->
+
+
+<!-- witness-degree-cz-20261207:start -->
+### WitnessDegreeGrowthOverComplexPolynomialRings
+In generic fibre dimension 0 every continuous solution of a polynomial system over C[z] is polynomial of degree at most the Bezout number, so all function rings from C[z] to C(C,C) agree there. Pell-torus encodings carry integers in unary (least witness degree = least sup-norm of an integer zero; bounded-degree solvability NP-complete), bounded-degree complexity is blind to fibre dimension, and the decidability boundary is exactly where witness degree stops being computably bounded. Given Yu's NP = D, NP = D over C[z] with polynomial-degree witnesses is equivalent to an honest Diophantine definition of Z in C[z] (open; Denef's definition needs degree equal to the value). Written proof, not independently audited. [Package](WitnessDegreeGrowthOverComplexPolynomialRings/)
+<!-- witness-degree-cz-20261207:end -->
