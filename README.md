@@ -6612,3 +6612,9 @@ Masser and Zannier proved that Pell's equation A² − D(c)B² = 1 in C[x] is so
 ### PointsOffSpecialSubvarietiesDecidable
 Reads the announced effective Bombieri–Lang and Lang–Vojta height statements (Alpöge and coauthor, Dec 2026, released without proof) as decision procedures. Conditionally on them, rational points on varieties all of whose subvarieties of dimension ≥ 2 are of general type are decidable modulo Mordell–Weil ranks, and integral points on affine varieties all of whose subvarieties of dimension ≥ 2 are of log general type are decidable outright; undecidable Diophantine families must carry log-special subvarieties of dimension ≥ 2 in infinitely many fibres. Written proof, not independently audited. [Package](PointsOffSpecialSubvarietiesDecidable/)
 <!-- offspecial-20261207:end -->
+
+
+<!-- blin3ah-20261207:start -->
+### BilinearThreeLeftUnknownsUnderAnnouncedHeights
+Collides the announced effective Mordell and Lang–Vojta statements (Alpöge and coauthor, Dec 2026, released without proof) with the BLIN_3 and H_3 frontiers over Z. Conditionally, the curve oracle of BLIN_3 reduces to computing Mordell–Weil ranks (closing the earlier residual case and replacing Stoll's Main Conjecture in genus one), and the log-general-type surface strata reduce to curves, so BLIN_3 ≤_T LOGRAT on κ̄ ≤ 1 surfaces plus ranks. H_3 is untouched: every residual stratum is log-special, and the thresholds 3 ≤ m* ≤ 99, 107, 214 are consistent with every announced statement. Written proof, not independently audited. [Package](BilinearThreeLeftUnknownsUnderAnnouncedHeights/)
+<!-- blin3ah-20261207:end -->
