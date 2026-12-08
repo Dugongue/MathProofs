@@ -16,7 +16,7 @@ The undecidability theory of Diophantine problems found five partitions that sur
 | 6 | Over C, R and fixed F_q every fixed shape is in P while the uniform problem is NP-hard; over Z a fixed shape of degree 2 is NP-complete | PROVED from cited results |
 | 7 | The ladder: Σ^p_k = alternating bounded Diophantine definitions with one fixed polynomial | PROVED (direct from NP = D) |
 | 8 | Every p-m degree in NP contains a Diophantine value set; NP-intermediate ones exist iff P ≠ NP | PROVED (from item 1 of PolynomialIsomorphismOfDiophantineEncodingsOfNP and Ladner) |
-| 9 | Definite quadratics in 2 or 3 unknowns over Z; H₁, H₂, H₃ over Z | OPEN |
+| 9 | Definite quadratics in 2 or 3 unknowns over Z; H₂, H₃ over Z (H₁: see update below) | OPEN |
 
 ## Reading
 
@@ -33,7 +33,9 @@ Items 2–4 use the Manders–Adleman reduction and Lagarias's certificates as b
 ## Open questions
 
 - NP-hardness of definite quadratic equations in 2 or 3 unknowns over Z (the binary definite case is a class-group question once the integers are factored).
-- NP-hardness of H₁(Z), H₂(Z), H₃(Z); NP membership of any H_n(Z) with n ≥ 1.
+- NP-hardness of H₂(Z), H₃(Z) under deterministic reductions; NP membership of H_n(Z) for n ≥ 2.
+
+**Update.** The companion package NPHardnessWithOneParameterOrOneProduct proves that H₁(Z) is in NP and NP-hard under Las Vegas reductions. It is therefore NP-complete under Las Vegas reductions, and H₁ with bounded unknowns is NP-complete deterministically. That package states product constraints as l·l′ = l″ with affine forms. This is equivalent to the z_i z_j = z_k form used here, because new unknowns equal to the forms can be added by linear equations. So the product threshold for NP-hardness over Z is exactly 1 under Las Vegas reductions; under deterministic reductions it is between 1 and 4.
 - The least number of unknowns of a fixed polynomial whose value set is NP-complete with polynomial-height witnesses (the reductions of unknown counts used for H10 blow witnesses up exponentially).
 
 ## Credits

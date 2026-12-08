@@ -55,7 +55,7 @@ Over Z, x₂ ≥ 0 is not available for free. The instance x₁² + βx₂ = γ 
   X = x·x, V₁ = u₁·u₁, V₂ = u₂·u₂, V₃ = u₃·u₃, 2αX + β(V₁ + u₁ + V₂ + u₂ + V₃ + u₃) = 2γ,
 four products and one linear equation. It is solvable over Z iff 2αx² + βΣ(u_i² + u_i) = 2γ is, iff the (MA) instance is a yes-instance (Theorem 3). ∎
 
-So the product threshold for NP-hardness is 0 over N and between 1 and 4 over Z. H₁(Z), H₂(Z), H₃(Z): NP-hardness OPEN. (The undecidability project shows H₂ decidable and H_n undecidable for large n; nothing is claimed here about NP membership of any H_n(Z), n ≥ 1.)
+So the product threshold for NP-hardness is 0 over N and between 1 and 4 over Z. H₁(Z), H₂(Z), H₃(Z): NP-hardness OPEN. (Update: H₁(Z) is NP-complete under Las Vegas reductions by the companion package NPHardnessWithOneParameterOrOneProduct; its affine product form is equivalent to the one used here.) (The undecidability project shows H₂ decidable and H_n undecidable for large n; nothing is claimed here about NP membership of any H_n(Z), n ≥ 1.)
 
 ## 5. Degree
 
