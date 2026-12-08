@@ -7104,3 +7104,10 @@ From the announced uniform Bombieri–Lang statement: for a representation of de
 ### AnnouncedVojtaAbcSzpiroRothRedundancies
 Reverse direction for the announced Vojta statement and redundancies among the announced abc, Szpiro and Roth files. AbcInequalityFields follows from AbcInequalityRelative; Szpiro over Q and over number fields follows from the announced abc (exact slope match 6(1+e)/(1-5e) = 6+1/(m+1)), and Szpiro over fields even from Vojta alone; the Vojta tower constants specialised to P^1 give abc with a tower-5 constant and do not reproduce the announced abc or Roth constants. Written proof, not independently audited. [Package](AnnouncedVojtaAbcSzpiroRothRedundancies/)
 <!-- v07redund-20261207:end -->
+
+
+<!-- pts-cp-20261207:start -->
+### CurveLikeDiophantineSetsAreInP
+
+If the Zariski closure of all integer solutions of a Diophantine representation has dimension at most 1, the represented set is in P (non-uniformly, via Siegel's theorem: the curves are A¹ or real-quadratic norm tori). So every representation of an undecidable or EXP-complete set has an essential total space of dimension at least 2. Under the announced Lang–Vojta statement this space carries a weakly special, non-log-general-type component with dense integral points, and a two-unknown representation whose surface components are all of log general type defines a set in P. Written proof, not independently audited. [Package](CurveLikeDiophantineSetsAreInP/)
+<!-- pts-cp-20261207:end -->
