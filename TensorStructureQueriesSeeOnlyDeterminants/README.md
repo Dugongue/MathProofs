@@ -11,6 +11,7 @@ Model S (Section 1 of the proof): the reduction knows T and accesses T′ only t
 | Theorem A (determinant simulation) | Any adaptive randomised Q-query algorithm in model S has a transcript that, except with probability Qε, is a function of its coins and the determinant triple of g₀ alone | proved (informal) |
 | Corollary B | A bounded-error TI_SL algorithm in model S that never issues a *charge query* (one whose answer depends on det g₀) needs Q ≥ q^{n−1}/(12·gcd(n, q−1)); individualisation attains O(n q^{n−1}), so this is tight up to poly(n) | proved (informal) |
 | Corollary C | Even with arbitrary charge queries (a TI_SL oracle), search for g₀ in model S needs ≥ q^{n−1}/(5·gcd(n, q−1)) queries: in this model OQ 1.9 does not imply search-to-decision | proved (informal) |
+| Theorem A′ (update) | The same simulation for queries containing copies of nonlinear functorial images F(T′) (tensor powers, Kronecker products, Schur functors, contractions), provided every copy of T′ sits on the second side of the query and is matched with a copy of T; ε becomes M/m_n with M the non-central part of the stabilisers of the F(T) | proved (informal) |
 | Lemma R | For n ≥ 8 a uniformly random tensor over F_q is strongly rigid (Aut = scalar triples of product 1) with probability ≥ 1 − 64q^{−n²+6n+3} | proved |
 
 Reading. Inside model S, adaptivity and mixing of T and T′ buy nothing: a TI oracle reports on a hidden transporter only through determinant-class tests, apart from rare events. So OQ 1.9 restricted to model S is equivalent to the existence of polynomial-size charge queries (SL-controllers): explicit structures whose isomorphism answer varies with det g₀. Field-uniform controllers are known to need an auxiliary sort of dimension at least C(n, ⌈n/3⌉) (earlier volume-optimum result, single-copy form); fixed-field controllers of polynomial size are not excluded and are the one door this barrier leaves. Any successful polynomial reduction must either use such a controller or extract transporter-compatible data from the coordinates of T′ (as geometric rank frames and character sums do on special classes).
@@ -19,7 +20,7 @@ Known versus new. Earlier work in this project proved query lower bounds for mar
 
 Weakest step: the twisted-norm lemma for graph-type automorphisms with a field twist, and the compatible-block argument (Case B2 of Proposition 3) through the abelian group NZ/N.
 
-Open questions: (1) polynomial-size charge queries over a fixed finite field (Frobenius-twisted or field-specific markers); (2) extend Theorem A to copies of nonlinear images such as T′⊗T′; (3) T with non-central automorphism group, where involution search lives; (4) a model that allows covariant data computed from T′.
+Open questions: (1) polynomial-size charge queries over a fixed finite field (Frobenius-twisted or field-specific markers); (2) extend Theorem A′ to nonlinear copies of T′ in both directions (backward slots of nonlinear type); (3) T with non-central automorphism group, where involution search lives; (4) a model that allows covariant data computed from T′.
 
 Proofs: [Proof.md](Proof.md).
 

@@ -7584,3 +7584,9 @@ Random Pell-type equations x² − by² = a with (a, b) uniform in a box: the pr
 ### DeterminantChargeLangDescent
 For every tensor over a finite field, the charge group separating special-linear classes inside an ordinary class splits canonically by Lang descent into a geometric part, which is seen by relative invariants and never dies in extensions, and a Kummer part in H^1(F, pi_0 ker det), which is exactly what some finite extension forgets and which no invariant sees. Restriction of scalars and automorphism twists are natural and blind to the charge. Structural result, no reduction; Open Question 1.9 remains open. Written proof, not independently audited. [Package](DeterminantChargeLangDescent/)
 <!-- langdesc-20261207:end -->
+
+
+<!-- structq-u1-20261207:start -->
+### TensorStructureQueriesSeeOnlyDeterminants (update)
+Extends the determinant-simulation barrier to queries containing copies of nonlinear functorial images of the input (tensor powers, Kronecker products, Schur functors), in direction-consistent form: such queries again see the hidden transporter only through its determinant triple, so determinant-reading constructions of this kind are charge gadgets whose cost is the controller question, not adaptivity. Open Question 1.9 remains open. Written proof, not independently audited. [Package](TensorStructureQueriesSeeOnlyDeterminants/)
+<!-- structq-u1-20261207:end -->

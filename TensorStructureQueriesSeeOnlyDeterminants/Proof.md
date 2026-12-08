@@ -107,6 +107,20 @@ So within model S the randomised route "TI search-to-decision ⇒ TI_SL ≤ TI" 
 
 (For 3 ≤ n ≤ 7 Theorem A still applies to any T with central Aut(T); certified rigid instances in small formats would come from exhaustive computation and are not claimed here.)
 
+## 5a. Update: nonlinear copies in direction-consistent queries
+
+Earlier analyses of this question singled out copies of nonlinear functorial images of the input (for instance T′⊗T′, or exterior constructions containing the determinant line) as the place where determinant-reading gadgets must live. Theorem A extends to them as follows.
+
+**Model S′.** As model S, but a copy may be F(h·T) or F(h·T′), where F is any functor that sends g ∈ G to a linear map F(g) on a fixed list of sorts, is a group homomorphism on G, and sends tensors on (V, V, V) to tensors on those sorts with F(g·A) = F(g)·F(A) (tensor powers, Kronecker products, Schur functors, contractions with fixed tensors, direct sums of these). A query is *direction-consistent* if every copy pair (entry of X, entry of X′) is of type (T, T) or (T, T′), never (T′, T) or (T′, T′). For a copy j let A_j be the stabiliser of F_j(T) in the group of its sorts, C_j its intersection with the centre, and M = ∏_j [A_j : C_j].
+
+**Proposition 3′.** For a direction-consistent query in model S′ and T′ = g₀T, restricted to any coset g′Σ, the event is either constant or has probability at most M/m_n.
+
+*Proof.* The constraint of copy j is γ_{(j)} ∈ x_j·A_j with x_j = F_j(u′_j)F_j(g₀)F_j(u_j)^{−1} for a (T, T′) pair and x_j constant for a (T, T) pair (then the constraint is γ_{(j)} ∈ F_j(u′_j)A_jF_j(u_j)^{−1}, a fixed set). Writing A_j as a union of [A_j : C_j] cosets a·C_j, the event is a union over the M choices of (a_j)_j of events of the form (1) with central C_j in place of Aut(T); for each such choice the ρ-construction of Section 2 applies verbatim. With g₀ = g′s, every active slot is θ_j(s) = (conjugate of) F_j(s), and Θ = (θ_j)_j : Σ → ∏ GL is a group homomorphism because no slot is backward. The set {s : Θ(s) ∈ pN} is empty or a coset of the subgroup J = Θ^{−1}(N) of Σ = SL_n(q)^3. If J = Σ the sub-event is constant; otherwise J is a proper subgroup of SL_n(q)^3, and every proper subgroup of SL_n(q)^3 has index at least m_n (if some projection is proper, Lemma 1; if all projections are onto, Goursat's lemma and perfectness show J would contain a subgroup of index at least |PSL_n(q)| ≥ m_n). If some sub-event is constantly true on g′Σ the event is constantly true; otherwise the event has probability at most M/m_n. ∎
+
+**Theorem A′.** Theorem A, Corollary B and Corollary C hold for algorithms in model S′ whose queries are all direction-consistent, with ε replaced by M/m_n, M the maximum over the queries asked.
+
+So a determinant-reading query built from nonlinear copies of T′, in direction-consistent form, is again a charge query in the sense of Corollary B: it reads det(g₀) in Case A (J = Σ with a value depending on g′), and its size is governed by the controller question, not by adaptivity. Queries that place nonlinear copies of T′ on both sides (backward slots of nonlinear type) are not covered.
+
 ## 6. What this does and does not say
 
 1. Every structure query, however adaptive, sees a hidden transporter only through its determinant triple, up to probability ε per query. All the information a TI oracle can give about (T, g₀T) in model S is "TI_H answers" for groups H ⊇ SL^3, plus rare events.
