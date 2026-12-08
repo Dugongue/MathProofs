@@ -7059,3 +7059,9 @@ Asks whether the announced abc gives a finite-fold Diophantine definition of Z i
 ### ProductPellGeneralNormsAndShiftedForms
 Product x Pell beyond w = 1, c = 0: general Pell norms reduce orbitwise to the non-Lucas 2-adic Kummer criterion, and shifted forms pq = ar + bt + c with Delta = dc^2 + wN(g) a square become two-target divisibility problems (sufficiency conditional on the announced ERH). For non-square Delta every good prime divisor splits in Q(sqrt Delta), an unconditional obstruction; plus an explicit Hooley-type bound for the Artin-type prime with Frobenius condition under ERH. Written proof, not independently audited. [Package](ProductPellGeneralNormsAndShiftedForms/)
 <!-- g05-pellnorms-20261207:end -->
+
+
+<!-- x08-intpoly-20261207:start -->
+### IntegerPolynomialRingsCurveFibresUnderAnnouncedAbc
+Hilbert's tenth problem over Z[z] (and O_{K,S}[z]) for systems with curve fibres is decidable conditional on the announced abc alone (over Q: AbcInequalityRationals), whereas over Q[z] it is exactly as hard as Mordell-Weil ranks. Integrality of Pell powers and of line/torus components is decided unconditionally via Gauss valuations; genus-one coefficient curves need only Baker-Coates. Hence 2 <= mu(Z[z]) <= 11 conditionally. Written proof, not independently audited. [Package](IntegerPolynomialRingsCurveFibresUnderAnnouncedAbc/)
+<!-- x08-intpoly-20261207:end -->
