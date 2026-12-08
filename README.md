@@ -8292,3 +8292,9 @@ With e^z named but no constant π, the integers have an explicit Diophantine def
 ### InfinitelyManySolutionsOverNumberFieldsReduceToTheIntegers
 "Infinitely many solutions" over O_K, over Q and over any number field K many-one reduces to the same problem over Z. Over O_K the reduction preserves exact solution counts; over fields it uses a finite-fold encoding of reduced fractions. So Π₂-completeness over any of these rings would imply the classically open Π₂-completeness over Z without the finite-fold hypothesis. The projection version is Π₂-complete over O_K unconditionally. Written proof, not independently audited. [Package](InfinitelyManySolutionsOverNumberFieldsReduceToTheIntegers/)
 <!-- inf-number-fields-to-z-20261207:end -->
+
+
+<!-- circle-surface-products-20261207:start -->
+### CircleBundlesOverSurfaceProductsDegreeBounds
+For circle bundles over Σ₁ × Σ₂ (mixed Euler class allowed) and more generally over aspherical bases with SCF fundamental group and positive simplicial volume, a transfer identity bounds mapping degrees from every circle-bundle source by div(e)·(‖B′‖/‖B‖)², with no finiteness of pulled-back Euler classes needed. For arbitrary sources the degree of a lift depends only on the base map; finiteness there, and bases with torus factors, stay open. Written proof, not independently audited. [Package](CircleBundlesOverSurfaceProductsDegreeBounds/)
+<!-- circle-surface-products-20261207:end -->
