@@ -7229,3 +7229,9 @@ Fixed-shape indefinite ternary quadric families Q_a(y) = n(a) are in NP ∩ coNP
 ### FirstDigitBeyondAxKatzIsParityPComplete
 Over F_2, Ax-Katz forces 2^{ceil(n/d)-1} to divide the number of zeros of a degree-d polynomial; for d | n the first free digit equals the parity of perfect matchings of the hypergraph of top-degree monomials. Hence it is a Pfaffian (polynomial time) for quadratics and ParityP-complete for cubics, via parsimonious reductions to 3-dimensional matching. Written proof, not independently audited. [Package](FirstDigitBeyondAxKatzIsParityPComplete/)
 <!-- count-axkatz-20261207:end -->
+
+
+<!-- count-birch-20261207:start -->
+### SharpPHardBoxCountsInsideTheCircleMethodRange
+Counting integer zeros of the nonsingular five-variable quadratic form x^2 + uz - vt in boxes is #P-complete, although the form lies inside Birch range; the split form xy - zw gives #P-hardness under Las Vegas reductions. Circle-method smoothness concerns dilates of one fixed box, while the hard inputs vary box shape, so the guess that smooth asymptotics forbid #P-hardness is refuted for box counts. Written proof, not independently audited. [Package](SharpPHardBoxCountsInsideTheCircleMethodRange/)
+<!-- count-birch-20261207:end -->
