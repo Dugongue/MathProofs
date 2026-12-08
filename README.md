@@ -8009,3 +8009,9 @@ The rank of a parsimonious Diophantine encoding of a threshold circuit is an art
 ### BooleanSphereCircleMethodOvershoot
 The equation sum(v_i^2 - v_i) = 0 has exactly the 2^N Boolean zeros, height 1 and a nonsingular top form, yet the Birch-Schmidt main term is 0 and the inhomogeneous Hardy-Littlewood main term is (4/sqrt(pi N))(pi e/2)^{N/2}, exceeding 2^N by (pi e/8)^{N/2}. Indefinite quadratic top forms with both inertia indices at least 2 cannot enforce Booleanity outside a box (every zero lies on a line of zeros). High rank does not make the main term accurate at bounded height. Written proof, not independently audited. [Package](BooleanSphereCircleMethodOvershoot/)
 <!-- boolean-sphere-20261207:end -->
+
+
+<!-- cmmain-20261207:start -->
+### CircleMethodMainTermsOfEncodedCircuits
+Tests whether Hardy-Littlewood main terms of parsimonious Diophantine encodings of TC0 circuits can serve as fast CAPP estimators. They cannot along this route: with Boolean equations every local factor at every good prime equals #SAT exactly (and with fibres the singular series diverges); definite real enforcement makes the singular integral 0; a fixed box gives exponential error even at maximal rank; and the low-rank recursion must fix every input. Written proof, not independently audited. [Package](CircleMethodMainTermsOfEncodedCircuits/)
+<!-- cmmain-20261207:end -->
