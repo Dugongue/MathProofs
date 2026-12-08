@@ -8465,3 +8465,9 @@ Twisted forms of the Koras-Russell cubic (and of any smooth affine variety with 
 
 Rational points on nontrivial 2-coverings of elliptic curves with full rational 2-torsion reduce to 15 four-product instances, with parity congruences replacing the nonvanishing condition. So a decision procedure for H_4 would compute E(Q)/2E(Q), the rank and the visible part of Ш[2] unconditionally for every such curve. In the support-2 stratum of three-product systems: argument rank ≤ 3, a degenerate individually affine product, and all cone disjuncts are decidable; the rest reduces to special quartics in at most five unknowns, still open. Written proof, not independently audited. [Package](TwoCoveringsAndRanksInsideFourProductSystems/)
 <!-- two-coverings-four-products-20261207:end -->
+
+
+<!-- perfect-curve-rings-20261207:start -->
+### UndecidableHilbertTenthOverPerfectCurveRings
+Hilbert's tenth problem with parameters is undecidable over the perfect closure of the coordinate ring of any smooth affine curve over a finite field of odd characteristic, F_q[t]^perf included. The proof uses a Pell group that stays discrete in the perfect ring, Daans' Frobenius-orbit formula and Eisenträger's integrality at a prime over perfect closures. Combined with the pointless-curve equivalence, parameter-free H10 over F_p[U] is undecidable for pointless U of genus at least 2. The field F_q(t)^perf is still open. Written proof, not independently audited. [Package](UndecidableHilbertTenthOverPerfectCurveRings/)
+<!-- perfect-curve-rings-20261207:end -->
