@@ -98,3 +98,9 @@ Over the perfect closure K^perf of a global function field of odd characteristic
 ### GenusOneCurvesAndTheAbelianLocalGlobalPrinciple
 For genus-one curves, the local–global hypothesis over Q^ab (under which Hilbert's tenth problem over Q^ab reduces to its local fields) is equivalent to capitulation of Tate–Shafarevich groups of elliptic curves over abelian fields inside Q^ab. p-primary classes can only die in p-power abelian extensions, which over Q are totally real and ramified only at p and at primes 1 mod p. The 2-part over Q capitulates in quadratic fields; the first open case is Ш(E/Q)[3], with Selmer's curve as the test case. Written proof, not independently audited. [Package](GenusOneCurvesAndTheAbelianLocalGlobalPrinciple/)
 <!-- genus-one-abelian-lgp-20261207:end -->
+
+
+<!-- k2-sqfvalues-20261207:start -->
+### SquarefreeValuesOfPolynomialsDecisionProblem
+Does a polynomial take a squarefree value? With the Granville and Poonen density theorems discharged by the announced abc, for polynomials squarefree as polynomials the answer is decided by computable local conditions plus one squarefreeness test of the content: the one-variable problem is decidable, in NP cap coNP, and polynomial-time equivalent to integer squarefreeness. With a repeated factor and 11 unknowns the problem is undecidable unconditionally, so the boundary is exact. Written proof, not independently audited. [Package](SquarefreeValuesOfPolynomialsDecisionProblem/)
+<!-- k2-sqfvalues-20261207:end -->
