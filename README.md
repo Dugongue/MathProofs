@@ -6961,3 +6961,9 @@ Tests a proposed route to P vs NP through NP = D: treat witness-finding as a sec
 
 Generic product systems H_n of shape k: the solution variety is a complete intersection of n quadrics with canonical singularities, of general type exactly for n+1 <= k <= 2n-2. Conditional on the announced UniformBombieriLang statement (Alpöge and coauthor, Dec 2026): uniform counts at k = n+1 and degeneracy of rational solutions on the general-type shapes; the shapes k = 2n-1, 2n stay untouched. Conditional on the announced logarithmic heights statement: generic H_n at k = n+2 (log general type, n-cube boundary) is decidable for all n >= 3. Written proof, not independently audited. [Package](ProductSystemsBandUnderUniformBombieriLang/)
 <!-- hn-band-ubl-20261207:end -->
+
+
+<!-- v02-campana-plane-20261207:start -->
+### CampanaPointsOnPlaneOrbifoldsInSixProductSystems
+Conditionally on the announced truncated Vojta inequality (VojtaConjecture.lean, statement released without proof), integer pairs (a, b) at which a smooth cubic F(a, b) with squarefree leading form takes a nonzero 4-full value lie on an explicit curve or have explicitly bounded height; in general this holds whenever deg F·(1 − 1/m) > 2 for m-full values. The six-product system F(a, b) = c⁴d⁵ is solved up to a single Euclidean (2, 2) oracle for one unknown. It is not of log general type, and no polynomial pencil gives it a general-type orbifold base, so the two-dimensional truncated inequality is used essentially. m* is unchanged. Written proof, not independently audited. [Package](CampanaPointsOnPlaneOrbifoldsInSixProductSystems/)
+<!-- v02-campana-plane-20261207:end -->
