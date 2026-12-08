@@ -8316,3 +8316,9 @@ Whether H10 is truth-table reducible to its own solvability probability depends 
 ### OrderBoundWithoutTypeBoundIsAnalyticComplete
 For every integer ρ ≥ 1, Hilbert's tenth problem over entire functions on C² of order at most ρ with arbitrary type (with z_1, z_2, e^{2πiz_1}, e^{2πiz_2}) is Σ¹₁-complete, whereas the finite-type, order < ρ and finite-order versions are Σ⁰₂-complete. A ballast register whose growth exponent is ρ + 1/(number of visits + 1) turns the Büchi condition "infinitely many visits to the start state" into the order bound. Written proof, not independently audited. [Package](OrderBoundWithoutTypeBoundIsAnalyticComplete/)
 <!-- order-without-type-20261207:end -->
+
+
+<!-- coef-computable-witnesses-20261207:start -->
+### CoefficientComputableWitnessesForAnalyticHilbertTenth
+Hilbert's tenth problem over entire functions of two variables (constants z_j, e^{2 pi i z_j}) with witnesses restricted to computable Taylor coefficient sequences is Sigma^0_4-complete, settling the gap left by the witness-effectivity ladder (Sigma^0_3-hard, in Sigma^0_4). Key tools: coefficient-computable equals computable on every compact polydisc, and a limit-gluing lemma that turns Delta^0_2 line data into coefficient-computable functions. Written proof, not independently audited. [Package](CoefficientComputableWitnessesForAnalyticHilbertTenth/)
+<!-- coef-computable-witnesses-20261207:end -->
