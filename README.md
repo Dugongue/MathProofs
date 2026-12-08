@@ -8458,3 +8458,10 @@ Literature catalogue of 286 theorems that were conditional on abc, GRH, Bombieri
 ### KorasRussellFormsAndSemiAbelianComplementsAreNotRigid
 Twisted forms of the Koras-Russell cubic (and of any smooth affine variety with the density property) carry no rigid entire witness, via Leuenberger's density property and Gromov ellipticity. For a semi-abelian variety minus an arbitrary divisor (not necessarily torus-stable), entire points lie in torus cosets inside the complement (Noguchi), so they are not rigid either. Twisted-up-to-isomorphism and non-constant cases remain open. Written proof, not independently audited. [Package](KorasRussellFormsAndSemiAbelianComplementsAreNotRigid/)
 <!-- koras-russell-semiabelian-witnesses-20261207:end -->
+
+
+<!-- two-coverings-four-products-20261207:start -->
+### TwoCoveringsAndRanksInsideFourProductSystems
+
+Rational points on nontrivial 2-coverings of elliptic curves with full rational 2-torsion reduce to 15 four-product instances, with parity congruences replacing the nonvanishing condition. So a decision procedure for H_4 would compute E(Q)/2E(Q), the rank and the visible part of Ш[2] unconditionally for every such curve. In the support-2 stratum of three-product systems: argument rank ≤ 3, a degenerate individually affine product, and all cone disjuncts are decidable; the rest reduces to special quartics in at most five unknowns, still open. Written proof, not independently audited. [Package](TwoCoveringsAndRanksInsideFourProductSystems/)
+<!-- two-coverings-four-products-20261207:end -->
