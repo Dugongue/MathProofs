@@ -7845,3 +7845,9 @@ For every fixed nonzero integral bilinear form B, the unboxed Manin system S_phi
 ### TorusUnipotentIsometryTensorIsomorphism
 Easy side of CGQTZ Question 7.5: when every Jordan size of the asymmetry of B occurs at most once per eigenvalue, Isom(B) is torus x| unipotent, and for p >= 3n tensor isomorphism under Isom(B) is decidable in time poly(n, l, log q) (l = splitting degree of the asymmetry), via a torus-equivariant canonical form for unipotent orbits plus Smith normal form and power-residue tests. Enumerating only the nonabelian Levi part extends the earlier small-Levi criterion to tori of any size; non-split large-l, small characteristic and intermediate nonabelian cases stay open. Written proof, not independently audited. [Package](TorusUnipotentIsometryTensorIsomorphism/)
 <!-- torusuni-20261207:end -->
+
+
+<!-- cube-compact-20261207:start -->
+### CompactCertificatesForIntegralCubeIsomorphism
+2 × 2 × 2 tensor isomorphism over Z is in NP: witnesses can be exponentially long, but compact witnesses (products of binary-exponent powers of small matrices) are verified deterministically by chains of small ideals. Some witness always has entries ≤ exp(C·H⁴ log H), so the worst-case least witness has bit length 2^{Θ(s)}; for fundamental discriminants the problem is in NP ∩ coNP under GRH. Two explicit non-isomorphic cubes with identical associated quadratic forms (D = 5832) show that a published reduction to principal-ideal testing must keep the coupling of the three ideal multipliers. Written proof, not independently audited. [Package](CompactCertificatesForIntegralCubeIsomorphism/)
+<!-- cube-compact-20261207:end -->
