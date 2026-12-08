@@ -1,9 +1,8 @@
 # Curved incidence: the wall moves to two, and it sees square classes — proofs
 
 Informal mathematics, self-checked once, not independently audited. No computation is used
-as proof. Undecidability over Q uses Z Diophantine in Q, used as established as in the
-base package RealisabilityRecognitionDichotomy (f85aaa9); the F_p(t) cases are classical
-(Pheidas, Videla).
+as proof. Undecidability over Q is unconditional: it uses that Z is Diophantine in Q
+(Bhargava–Burungale, arXiv:2611.16130); the F_p(t) cases are classical (Pheidas, Videla).
 
 Fix a field k of characteristic 0 or ≥ 5, prime field F.
 
@@ -77,7 +76,8 @@ uniquely by the parameters. So the realisations are PGL_3(k) × {f = 0}. ∎
 line·conic step of residual degree 2 is ≡_m H10(k) for single equations. For k not
 algebraically closed, a norm form merges a system into one equation, so this is all of
 H10(k). In particular it is undecidable for k = F_p(t) with p ≥ 5 (Pheidas; take b a
-non-square of F_p), and for k = Q (take b = −1; Z Diophantine in Q). For other fields we
+non-square of F_p), and for k = Q, unconditionally (take b = −1; Z is Diophantine in Q by
+Bhargava–Burungale, arXiv:2611.16130). For other fields we
 claim only the equivalence with H10(k).
 
 Compare the linear case (companion package, Theorem 4): there the one non-constructive

@@ -45,7 +45,8 @@ Let `R` be a domain with `K = Frac R`.
   nothing changes, and the result is a realisation over `R`. ∎
 
 Realisability is a projective notion and only sees fraction fields. This is why, for
-example, the wall over ℤ is H10(ℚ). By contrast, the first-order theory of `ℤ^tr` is
+example, the wall over ℤ is H10(ℚ), which is undecidable (Σ⁰₁-complete) by
+Bhargava–Burungale (arXiv:2611.16130). By contrast, the first-order theory of `ℤ^tr` is
 undecidable (J. Robinson), yet `Real(ℤ^tr) = Real(ℚ^tr)` is decidable (§4).
 
 ## 3. Existential classification (#3)
@@ -78,7 +79,7 @@ By #1, it suffices that `Th_∃⁰(K)` is decidable.
 
 Combining with §2 gives `ℤ^tr`, `F_q[[t]]` and `ℂ[t]`. ∎
 
-## 5. Where the wall is an open problem (#5)
+## 5. Where the wall is undecidable and where it is open (#5)
 
 **Lemma 5.1.** Let `K` be a number field, or an algebraic extension of ℚ that is Galois
 over ℚ. Then H10(K) with coefficients in `K` is many-one equivalent to `Th_∃⁰(K)`.
@@ -98,10 +99,11 @@ Then `f` is solvable in `K` if and only if the integer sentence
 
 Combine with #1:
 
-- **ℚ.** Granting Bhargava–Burungale, `Th_∃⁰(ℚ)` is Σ⁰₁-complete.
-- **Totally real number fields `K`.** The totally-real form of that result, as recorded in
+- **ℚ.** By Bhargava–Burungale (ℤ is Diophantine in ℚ, arXiv:2611.16130), `Th_∃⁰(ℚ)` is
+  Σ⁰₁-complete. Hence `Real_{≤4}(ℚ)` is undecidable, Σ⁰₁-complete.
+- **Totally real number fields `K`.** The totally-real form of that theorem, as recorded in
   TotallyRealUniformDiophantineAndTheMasterTheorem `e66b2d4`, defines ℤ in `K` by an
-  integer-coefficient system. Hence Σ⁰₁-complete, conditionally as labelled.
+  integer-coefficient system. Hence `Real_{≤4}(K)` is undecidable, Σ⁰₁-complete.
 - **ℚ^ab, ℚ^{ab,+}, general number fields.** The wall is equivalent to H10 there, which is
   open.
 - **`F_p(t)`.** The wall is `Th_∃⁰(F_p(t))`. Pheidas and Videla use `t` as a constant, so

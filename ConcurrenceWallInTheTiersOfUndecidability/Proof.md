@@ -91,8 +91,8 @@ needed: Theorem 3.1) but not about *arithmetic*: von Staudt supplies field opera
 whether the resulting problem is undecidable, and why, is decided by the field. Over
 pseudo-finite fields the wall is undecidable through Galois data, without integers.
 
-**Remark 2.4 (uniform walls).** Over `ℤ`-modelling fields the wall is uniform: e.g. over `ℚ`
-under BB, a universal Diophantine system with a fixed number of unknowns (Sun) composed with the
+**Remark 2.4 (uniform walls).** Over `ℤ`-modelling fields the wall is uniform: e.g. over `ℚ`,
+where `ℤ` is Diophantine by Bhargava–Burungale (arXiv:2611.16130), a universal Diophantine system with a fixed number of unknowns (Sun) composed with the
 Diophantine definition of `ℤ` and `κ` gives a fixed size bound `n_0` with `Real_ℚ^{≤n_0}`
 undecidable. Explicit values of `n_0` are not computed here.
 
@@ -103,7 +103,8 @@ Write `δ(S) ∈ {≤2, ≥3}` for the concurrence degree of the base packages (
 
 **Theorem 3.1.** Let `k` be a field and `θ(k)` the least concurrence degree at which `Real_k`
 becomes undecidable (`∞` if never).
-(a) If `k` is infinite: `θ(k) ∈ {3, ∞}`, and `θ(k) = 3` iff `H10(k)` is undecidable.
+(a) If `k` is infinite: `θ(k) ∈ {3, ∞}`, and `θ(k) = 3` iff `H10(k)` is undecidable. In
+particular `θ(ℚ) = 3`, since `H10(ℚ)` is undecidable by Bhargava–Burungale (arXiv:2611.16130).
 (b) If `k` is finite: `θ(k) = ∞`.
 (c) For periodic chains, `θ^per(k) ∈ {3, ∞}` for infinite `k`, and `θ^per(k) = 3` iff
 `H10(k^ℕ, σ)` is undecidable: `θ^per(ℂ) = θ^per(F_q) = ∞`, `θ^per(ℝ) = θ^per(ℚ) = 3` with level
@@ -146,8 +147,8 @@ both polarities.
 - Q1. Is there a *natural* field (finitely generated, or a classical completion) whose
   concurrence wall is soft (bounded sizes decidable, union undecidable)? Equivalent, by
   Theorem 1.1, to the fragment-dichotomy question FD_fg of the fine-grained series for that field.
-- Q2. Minimal size `n_0(k)` with `Real_k^{≤n_0}` undecidable, over `ℚ(t)` (unconditional) and
-  over `ℚ` under BB.
+- Q2. Minimal size `n_0(k)` with `Real_k^{≤n_0}` undecidable, over `ℚ(t)` and over `ℚ`
+  (both exist unconditionally; for `ℚ` by Bhargava–Burungale and Remark 2.4).
 - Q3. A field `k` with `θ(k) = ∞` but `θ^per(k) = 3` and `k` not real-closed-like: is `ℚ_p` one?
 - Q4. Does point-degree exactly 3 (every point on at most three required lines) already carry
   `H10(k)`? Remark 3.2 gives an absolute bound only.
@@ -159,4 +160,4 @@ InfiniteConcurrenceAnalyticalHierarchy `fd386c0`; GodelianConfigurationsAtConcur
 `a996de0`; UniformVersusFixedShapeHilbertTenth `df6a4ff`; FineGrainedUndecidabilityIIGenuinePartitions
 `09a6809`; InstanceProfilesOfUndecidableProblems `c925d8f`; MyhillCollapseForDiophantineProblems
 `5530c26`; base packages `f85aaa9`, `aa09927`, `c311205`. Classical: von Staudt; Sturmfels (1987);
-Myhill (1955); Sun (universal Diophantine systems); Bhargava–Burungale (as a condition).
+Myhill (1955); Sun (universal Diophantine systems); Bhargava–Burungale (arXiv:2611.16130: `ℤ` is Diophantine in `ℚ`, so `H10(ℚ)` is undecidable).

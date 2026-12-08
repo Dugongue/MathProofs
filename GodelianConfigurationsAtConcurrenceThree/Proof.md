@@ -37,10 +37,11 @@ out. For finite `k`, solvability in `F_q^ℕ` is the existence of a cycle in an 
 graph (sequence-ring package `94e617f`, finite coefficient rings), again a finite verified
 computation. ∎
 
-## 2. Gödel configurations over function fields (finite) and over ℚ (finite, under BB)
+## 2. Gödel configurations over function fields and over ℚ (finite, unconditional)
 
-**Theorem 2.1.** Let `k = ℚ(t)` (unconditional), or `k = ℚ` assuming BB (`ℤ` is Diophantine
-in `ℚ`, arXiv:2611.16130, used as stated). There is a finite incidence system `C_T`, computable
+**Theorem 2.1.** Let `k = ℚ(t)` or `k = ℚ`; both cases are unconditional, the case `k = ℚ`
+using the theorem of Bhargava–Burungale that `ℤ` is Diophantine in `ℚ` (arXiv:2611.16130,
+"BB" below). There is a finite incidence system `C_T`, computable
 from an index of `T`, with `Δ(C_T) ≥ 3`, such that, provably in ZFC,
 
 ```
@@ -53,7 +54,7 @@ every realisable finite system is `T`-provably realisable.
 *Proof.* By the DPRM theorem there is `P_T ∈ ℤ[x_1, …, x_r]` with `P_T = 0` solvable in `ℕ` iff
 `¬Con(T)` (provably in ZFC). Denef (Trans. AMS 1978) gives a uniform Diophantine model of
 `(ℤ, +, ·)` in `K(t)` for formally real `K`, hence a computable `P ↦ P^♯` with
-`P solvable in ℤ ⟺ P^♯ solvable in ℚ(t)`; under BB the same holds for `ℚ` with the Diophantine
+`P solvable in ℤ ⟺ P^♯ solvable in ℚ(t)`; by BB the same holds for `ℚ` with the Diophantine
 definition of `ℤ`. Compile `P_T^♯` (with `ℕ` via four squares) by the von Staudt gadgets of the
 transfer package (Lemmas 1.1–1.2, total over every field) into a finite system `C_T`;
 realisations of `C_T` over `k` correspond to solutions. `Δ(C_T) ≥ 3`: the auxiliary point `P`
@@ -70,11 +71,12 @@ because a realisable system is `T`-provably realisable and `T` is consistent), h
 one. Explicit `Con(T)`-instances need a many-one reduction from `H10(ℤ)` to `H10(F_p(t))`, which
 we do not re-derive here.
 
-**Remark 2.3 (what BB changes).** For finite configurations over `ℚ` the existence of
+**Remark 2.3 (what BB gives).** For finite configurations over `ℚ` the existence of
 `T`-independent non-realisable instances for every `T` is equivalent to the undecidability of
 `H10(ℚ)` relative to provable correctness: if `H10(ℚ)` were decided by an algorithm, then
-`ZFC + "the algorithm is correct"` would decide every instance (if it is consistent). So for
-finite configurations over `ℚ` the Gödel phenomenon is exactly as conditional as `H10(ℚ)`.
+`ZFC + "the algorithm is correct"` would decide every instance (if it is consistent). Since
+`H10(ℚ)` is undecidable (`Σ⁰₁`-complete) by BB, the Gödel phenomenon for finite configurations
+over `ℚ` holds unconditionally, as stated in Theorem 2.1.
 
 ## 3. Gödel configurations over ℝ: periodic, unconditional, both polarities
 
@@ -155,7 +157,7 @@ non-hyperarithmetical. The witness complexity jumps at `Δ = 3` from computable 
 |---|---|---|---|---|
 | `ℝ`, `ℂ`, `ℚ_p`, `F_q` | ZFC decides | ZFC decides | ZFC decides | `ℂ`, `F_q`: ZFC decides; `ℝ`: independent instances of both polarities; `ℚ_p`: open |
 | `ℚ(t)` | ZFC decides | independent non-realisable instances (`Con(T)`) | ZFC decides | independent, both polarities? (open; `Σ¹₁`-hardness over `ℚ(t)` not known) |
-| `ℚ` | ZFC decides | under BB: independent non-realisable instances | ZFC decides | independent instances of both polarities, unconditionally |
+| `ℚ` | ZFC decides | independent non-realisable instances, unconditionally (BB) | ZFC decides | independent instances of both polarities, unconditionally |
 
 ("ZFC decides" for `Δ ≤ 2` over arbitrary infinite fields uses field independence.)
 
@@ -178,4 +180,5 @@ ShiftCoupledSequenceRingsExactLevels `94e617f` (countdown lemma); ConcurrenceDeg
 absoluteness for function-ring decidability, which this package specialises to configurations).
 Classical: Gödel; DPRM; Denef (1978); Pheidas (1991), Videla (1994); Tarski; Ax–Kochen, Ershov;
 Ovchinnikov–Pogudin–Scanlon (arXiv:1712.01412); Mostowski absoluteness; Kleene basis theorem;
-Gandy basis theorem; Kleene's computable tree without hyperarithmetical paths.
+Gandy basis theorem; Kleene's computable tree without hyperarithmetical paths;
+Bhargava–Burungale, `ℤ` is Diophantine in `ℚ` (arXiv:2611.16130).

@@ -2,8 +2,8 @@
 
 **Status: informal, not independently audited.** Written proof. Cited theorems are used as
 stated: Tarski; Ax–Kochen–Ershov; Anscombe–Fehm; Fried–Haran–Völklein; J. Robinson;
-Pheidas–Videla. The appeals to Bhargava–Burungale ("ℤ Diophantine in ℚ" and its
-totally-real version) are labelled wherever they are used.
+Pheidas–Videla; Bhargava–Burungale ("ℤ Diophantine in ℚ", arXiv:2611.16130, and its
+totally-real version), which makes Hilbert's tenth problem over ℚ undecidable.
 
 ## Setting
 
@@ -23,10 +23,10 @@ by field and ring by ring.
 | # | Statement | Status |
 |---|---|---|
 | 1 | **Relative concurrence theorem.** For every infinite field `K`: `Real_{≤2}(K)` is decidable in linear time by one algorithm independent of `K`, and `Real_{≤4}(K) ≡_m Real(K) ≡_m Th_∃⁰(K)`, by one reduction independent of `K`. For finite `K`, every `Real_{≤d}(K)` is decidable, and a scheme of degree at most 2 that passes the combinatorial test is realisable over `F_q` for all `q ≥ q_0(S)`. | proved |
-| 2 | **Domains collapse to fraction fields.** For every integral domain `R`, `Real(R) = Real(Frac R)`. So the wall over ℤ is Hilbert's tenth problem over **ℚ**, not over ℤ. Likewise `O_K → K`, `ℤ^ab → ℚ^ab`, `ℤ^tr → ℚ^tr`, and `F_q[[t]] → F_q((t))`. | proved |
+| 2 | **Domains collapse to fraction fields.** For every integral domain `R`, `Real(R) = Real(Frac R)`. So the wall over ℤ is Hilbert's tenth problem over **ℚ**, not over ℤ; it is undecidable (Σ⁰₁-complete) by Bhargava–Burungale. Likewise `O_K → K`, `ℤ^ab → ℚ^ab`, `ℤ^tr → ℚ^tr`, and `F_q[[t]] → F_q((t))`. | proved |
 | 3 | **Existential classification.** For infinite fields `K, L`: `Real_{≤4}(K) ⊆ Real_{≤4}(L)` holds exactly when `Th_∃⁰(K) ⊆ Th_∃⁰(L)`. So schemes of point-degree at most 4 classify infinite fields up to existential equivalence over ℤ. | proved |
 | 4 | **No wall at any degree** over the following fields. Algebraically closed fields. Every field containing an algebraically closed field, e.g. `ℂ(t)`, `ℂ((t))` and function fields over `ℂ`. Real closed fields, and formally real fields containing one, e.g. `ℝ(t)`. `ℚ_p` and its finite extensions. **`F_q((t))`, unconditionally** (Anscombe–Fehm). **`ℚ^tr`** and `ℚ^tr(i)` (Fried–Haran–Völklein). Hence, by #2, also `ℤ^tr`, `F_q[[t]]` and `ℂ[t]`. | proved from cited theorems |
-| 5 | **The wall is an open problem exactly where Hilbert's tenth problem is.** For a number field `K`, or a field Galois over ℚ (ℚ^ab, ℚ^{ab,+}), `Real_{≤4}(K) ≡_m H10(K)` with coefficients in `K`. Hence the following. ℚ is Σ⁰₁-complete, granting ℤ Diophantine in ℚ. Totally real number fields are Σ⁰₁-complete, granting the totally-real form of that result. ℚ^ab, ℚ^{ab,+} and general number fields are open, and equivalent to H10. For `F_p(t)`, the wall is `Th_∃⁰(F_p(t))` **without** a constant for `t`; as far as we know it is open. | proved (equivalences); hardness conditional as labelled |
+| 5 | **The wall is undecidable over ℚ and totally real number fields, and open exactly where Hilbert's tenth problem is still open.** For a number field `K`, or a field Galois over ℚ (ℚ^ab, ℚ^{ab,+}), `Real_{≤4}(K) ≡_m H10(K)` with coefficients in `K`. Hence the following. Over ℚ the wall is undecidable, Σ⁰₁-complete, since ℤ is Diophantine in ℚ (Bhargava–Burungale, arXiv:2611.16130). Totally real number fields are Σ⁰₁-complete by the totally-real form of that theorem. ℚ^ab, ℚ^{ab,+} and general number fields are open, and equivalent to H10. For `F_p(t)`, the wall is `Th_∃⁰(F_p(t))` **without** a constant for `t`; as far as we know it is open. | proved (equivalences); ℚ and totally real fields undecidable by Bhargava–Burungale; ℚ^ab, ℚ^{ab,+}, other number fields open |
 | 6 | **Characteristic sets at degree 4.** For every point-degree-4 scheme, the set of characteristics of infinite fields over which it is realisable is either a finite set of primes or a cofinite set of primes together with 0. Every such set occurs. This is Kahn's theorem for general matroids, here at point-degree 4. | proved |
 | 7 | **Corrections.** (a) The `EmbRes_p` hypothesis in ConcurrenceDegreeMasterTheorem `aa09927` is not needed for incidence realisability over `F_q((t))` at **any** degree (#4). It bears only on the master theorem with `t` as a coefficient (Denef–Schoutens), so "resolution buys exactly degree 2" is an artefact of mixing the two problems. (b) The pivot `IFU(ℚ^tr)` of TotallyRealAbelianTowerDividingLine `d869ea2` is **false**: Fried–Haran–Völklein proved that `Th(ℚ^tr)` is decidable, so ℤ is not Diophantine in the field ℚ^tr, and that package's Theorem 1 has a false hypothesis. The field-level open middle shrinks to `{ℚ^{ab,+}, ℚ^ab}`. At `ℚ^tr` the dividing line runs between the ring `ℤ^tr` (first-order undecidable, J. Robinson) and the field `ℚ^tr` (decidable). | proved from cited theorems |
 
@@ -76,5 +76,5 @@ Cited:
 - Pheidas (1991) and Videla (1994) (`F_q(t)`);
 - Denef–Schoutens;
 - Kahn, *Characteristic sets of matroids* (1982);
-- Bhargava–Burungale (arXiv:2611.16130 and the totally-real form arXiv:2612.08971), treated
-  in this series as established and labelled where used.
+- Bhargava–Burungale, ℤ is Diophantine in ℚ (arXiv:2611.16130), and the totally-real form
+  (arXiv:2612.08971).

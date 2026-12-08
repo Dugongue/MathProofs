@@ -209,11 +209,12 @@ with `Δ ≥ 3` are `Σ¹₁`-complete. Passing from finite to periodic and from
 moves the problem from decidable to the top of the analytical hierarchy, and both moves are
 needed.
 
-**Corollary 4.3 (ℚ without BB).** Over `ℚ`, the *finite* degree-3 realisability problem is
-`≡ H10(ℚ)` (Sturmfels 1987) and is undecidable only under BB (`ℤ` Diophantine in `ℚ`,
-arXiv:2611.16130). The *periodic* degree-3 problem over `ℚ` is `Σ¹₁`-complete
-**unconditionally**: the integrality that BB supplies for finite systems is supplied for
-infinite chains by the real-order countdown of `94e617f`, which works in every subfield of `ℝ`.
+**Corollary 4.3 (ℚ: finite and periodic).** Over `ℚ`, the *finite* degree-3 realisability
+problem is `≡ H10(ℚ)` (Sturmfels 1987), hence undecidable and `Σ⁰₁`-complete, since `ℤ` is
+Diophantine in `ℚ` (Bhargava–Burungale, arXiv:2611.16130, "BB" below). The *periodic* degree-3
+problem over `ℚ` is `Σ¹₁`-complete, and this does **not** need BB: the integrality that BB
+supplies for finite systems is supplied for infinite chains by the real-order countdown of
+`94e617f`, which works in every subfield of `ℝ`.
 
 **Corollary 4.4 (compactness trichotomy on the configuration side).** For `Δ ≥ 3` and
 computable systems, the level is `Π⁰₁` when the realisation problem has finite character
@@ -236,10 +237,12 @@ that the same wall governs infinite configurations, with a different height:
   sequence ring `(k^ℕ, σ)`, which ranges over decidable (`F_q`, `ℂ`), `Π⁰₁`-bounded, open
   (`ℚ_p`) and `Σ¹₁`-complete (`ℝ`, `ℚ`).
 
-One correction to the base text is recorded: the base packages state degree-3 realisability
-over `ℚ` as undecidable "unconditionally"; for finite configurations it is `≡ H10(ℚ)` and is
-undecidable under BB. Corollary 4.3 gives an unconditional statement over `ℚ`, for periodic
-configurations.
+On the base text's claim that degree-3 realisability over `ℚ` is undecidable
+"unconditionally": for finite configurations with `Δ ≥ 3` it is `≡ H10(ℚ)`, and over `ℚ` the
+`H10` side is unconditional by BB, so the claim holds. The only remaining gap is bounded
+point-degree universality at exactly 3 (every point on at most three lines); point-degree 4 is
+proved in BoundedDegreeConcurrenceUniversality `60aced4`. Corollary 4.3 adds the periodic
+statement over `ℚ`, `Σ¹₁`-complete, which does not need BB.
 
 ## 6. Open questions
 

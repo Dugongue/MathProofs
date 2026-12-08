@@ -1,8 +1,8 @@
 # Bounded-degree universality — proofs
 
 Informal, not independently audited. `K` always denotes an **infinite** field unless said
-otherwise. No step uses an unaudited external input except the single labelled appeal to
-"ℤ is Diophantine in ℚ" in Corollary 3.
+otherwise. The only external theorem beyond the classical citations is Bhargava–Burungale,
+"ℤ is Diophantine in ℚ" (arXiv:2611.16130), used in Corollary 3 as a proved theorem.
 
 ## 0. Definitions
 
@@ -265,10 +265,11 @@ degree at most 4 already captures all of `Th_∃⁰(K)`. So for any infinite `K`
 `Th_∃⁰(K)` is not decidable in linear time, the least point-degree at which realisability
 becomes as hard as `Th_∃⁰(K)` is 3 or 4.
 
-Take `K = ℚ`. Granting Bhargava–Burungale (ℤ is Diophantine in ℚ, arXiv:2611.16130, which
-this series treats as established), `Th_∃⁰(ℚ)` is Σ⁰₁-complete. Hence realisability of
-point-degree-at-most-4 line-schemes over ℚ is undecidable and Σ⁰₁-complete. Without that
-input, the statement is the equivalence with Hilbert's tenth problem over ℚ.
+Take `K = ℚ`. By Corollary 2, realisability of point-degree-at-most-4 line-schemes over ℚ
+is many-one equivalent to Hilbert's tenth problem over ℚ. By Bhargava–Burungale (ℤ is
+Diophantine in ℚ, arXiv:2611.16130), `Th_∃⁰(ℚ)` is Σ⁰₁-complete. Hence realisability of
+point-degree-at-most-4 line-schemes over ℚ is undecidable, and in fact Σ⁰₁-complete,
+unconditionally.
 
 **Corollary 4 (duality).** Dualising `S_F` gives schemes with at most 4 points per line and
 at most 5 lines per point, and these are universal in the same sense.
@@ -317,7 +318,9 @@ gadgets exist in general is **open**.
 - **Degree-3 hardness.** `f85aaa9` §3 and `aa09927` §2 assert that point-degree 3 is
   HTP-hard via von Staudt. The von Staudt number line has unbounded point-degree, exactly
   as `3efa3e5` §3 warns. The bounded-degree statement that is actually proved is Theorem 1,
-  at degree 4.
+  at degree 4. Over ℚ the Hilbert's-tenth-problem side is unconditional by
+  Bhargava–Burungale (arXiv:2611.16130), so the only remaining gap is bounded point-degree
+  universality at exactly 3.
 - **The "characteristic-p face".** Boege–Yashfe (arXiv:2607.14907) concerns *algebraic*
   matroids, that is, transcendence-degree rank functions. It is not linear realisability
   over `F_p(x)`, so it is not a face of this wall. The linear problem over `F_p(t)` is, by

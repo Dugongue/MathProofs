@@ -3,9 +3,8 @@
 Informal mathematics, self-checked once, not independently audited. No computation is used
 as proof. Cited classical inputs: Crapo's correspondence between single-element extensions
 and modular cuts; Grassmann's dimension formula; Dedekind's description of the free modular
-lattices on two and three generators; Pheidas and Videla (H10 over F_p(t)); the theorem that
-Z is Diophantine in Q, used as established exactly as in the base package
-RealisabilityRecognitionDichotomy (f85aaa9).
+lattices on two and three generators; Pheidas and Videla (H10 over F_p(t)); Bhargava–Burungale,
+Z is Diophantine in Q (arXiv:2611.16130), so that H10(Q) is undecidable (Σ⁰₁-complete).
 
 Throughout, k is a field and F its prime field.
 
@@ -189,8 +188,8 @@ extension); for algebraically closed k both are decidable. The reduction from sy
 one equation depends on the choice of N, so it is uniform only on families of fields that
 share an anisotropic form (e.g. N = x² + y² on formally real fields). ∎
 
-**Consequences.** Over Q the one-assertion problem is undecidable (Z Diophantine in Q,
-used as in f85aaa9). Over F_p(t) it is undecidable (Pheidas, p odd; Videla, p = 2),
+**Consequences.** Over Q the one-assertion problem is undecidable, unconditionally (Z is
+Diophantine in Q, Bhargava–Burungale, arXiv:2611.16130). Over F_p(t) it is undecidable (Pheidas, p odd; Videla, p = 2),
 unconditionally. Over R and C it is decidable, as it must be. For number fields and Q^ab it
 is exactly as open as H10 of the field.
 
@@ -210,4 +209,5 @@ of points on three lines (15fb9dd: must grow without bound).
   may coincide. Whether the same "one non-constructive incidence" statement holds in the
   matroid model (all non-incidences and all distinctness enforced) is open: our
   coincidences, such as A' = O when a = 0, are exactly what a matroid would forbid.
-- Undecidability over Q uses Z Diophantine in Q, as in the base.
+- Undecidability over Q is unconditional: it uses that Z is Diophantine in Q
+  (Bhargava–Burungale, arXiv:2611.16130).

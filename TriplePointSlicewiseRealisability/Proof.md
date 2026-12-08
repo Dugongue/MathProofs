@@ -100,9 +100,10 @@ points.
 > generally any infinite `K` with decidable existential theory), the map `k ↦ Tab_{k,K}` is
 > computable; so `REAL_K` is **fixed-parameter tractable** in `τ`, in time
 > `f(k) + O((n+m)³ poly(k))`. This holds although `REAL_ℝ` is `∃ℝ`-complete.
-> (ii) For `K = ℚ`: `k ↦ Tab_{k,ℚ}` is computable **iff** `H10(ℚ)` is decidable. So, if
-> `H10(ℚ)` is undecidable, rational realisability is slicewise `AC⁰` in `τ` but the slices
-> are not uniformly computable (non-uniform fixed-parameter tractability that is not
+> (ii) For `K = ℚ`: `k ↦ Tab_{k,ℚ}` is computable **iff** `H10(ℚ)` is decidable. Since
+> `H10(ℚ)` is undecidable (`ℤ` is Diophantine in `ℚ`, Bhargava–Burungale, arXiv:2611.16130),
+> the tables over `ℚ` are **not** uniformly computable: rational realisability is slicewise
+> `AC⁰` in `τ` but the slices are not uniformly computable (non-uniform fixed-parameter tractability that is not
 > fixed-parameter tractability in the computable sense).
 > (iii) (No finite hardness kernel.) There is no `k` for which rational realisability with
 > at most `k` concurrence points is undecidable. Every computable many-one reduction from
@@ -205,16 +206,17 @@ refinement here: the hardness of `MT_{≥3}` is carried entirely by the **number
 concurrence points and by a nonempty 3-core; every fixed number of concurrence points gives
 a first-order (hence `AC⁰`) slice over every infinite field; over `ℝ` and `ℂ` the problem
 is fixed-parameter tractable in that number; over `ℚ` the slices are uniformly computable
-exactly when `H10(ℚ)` is decidable. Undecidability over `ℚ` (if `H10(ℚ)` is undecidable)
-lives only "at τ = ∞".
+exactly when `H10(ℚ)` is decidable, hence (Bhargava–Burungale) they are not. Undecidability
+over `ℚ` lives only "at τ = ∞".
 
-## 7. Conditional-dependency map
+## 7. Dependency map
 
-- Unconditional: Lemmas 1–2, Theorems A, B(i), B(ii) as an equivalence, B(iii), C,
-  Proposition D.
-- Undecidability over `ℚ` itself is exactly as strong as the undecidability of `H10(ℚ)`;
-  this package does not assume it, and states the dichotomy in equivalence form.
-- Cited: Sturmfels (1987) rational realisability ≡ `H10(ℚ)`; Mnëv (1988), Shor (1991) for
+- Unconditional: Lemmas 1–2, Theorems A, B(i), B(ii), B(iii), C, Proposition D.
+- B(ii) is proved as an equivalence with the decidability of `H10(ℚ)`; the conclusion that
+  the tables over `ℚ` are not uniformly computable, and that rational realisability is
+  undecidable, uses that `H10(ℚ)` is undecidable, which holds by Bhargava–Burungale.
+- Cited: Sturmfels (1987) rational realisability ≡ `H10(ℚ)`; Bhargava–Burungale
+  (arXiv:2611.16130) `ℤ` is Diophantine in `ℚ`, so `H10(ℚ)` is undecidable; Mnëv (1988), Shor (1991) for
   `∃ℝ`-completeness; Lee–Vakil (Mnëv–Sturmfels universality over `ℤ`) as background for general fields;
   Sun (11 unknowns); Grünbaum for Fano and Möbius–Kantor;
   Nazir–Yoshinaga (arXiv:1009.0202) for inductively connected arrangements (realisation

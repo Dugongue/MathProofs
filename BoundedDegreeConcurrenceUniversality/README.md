@@ -30,10 +30,10 @@ the threshold as open. This package closes most of that gap.
 |---|---|---|
 | 1 | **Degree-four universality.** An explicit algorithm sends each finite system `F` of integer polynomials to a line-scheme `S_F`. Every point of `S_F` lies on at most 4 lines and every line has at most 5 points. For **every infinite field `K`**, `S_F` has a faithful `K`-realisation exactly when `F` has a solution in `K`. The reduction is the same for all `K`. | proved (informal) |
 | 2 | **Relativised wall.** For every infinite field `K`, faithful realisability of point-degree-at-most-4 schemes is many-one equivalent to `Th_∃⁰(K)`. Here `Th_∃⁰(K)` is the existential theory of `K` with integer coefficients, also called Hilbert's tenth problem over `K` with coefficients in the prime ring. It is also equivalent to realisability with no degree bound. | proved |
-| 3 | **Threshold.** Let `d*` be the least point-degree at which realisability becomes as hard as `Th_∃⁰(K)`. For every infinite `K` whose problem `Th_∃⁰(K)` is not decidable in linear time, `d* ∈ {3, 4}`. In particular, granting that ℤ is Diophantine in ℚ, realisability of point-degree-at-most-4 schemes over ℚ is undecidable, and in fact Σ⁰₁-complete. | proved; the ℚ case uses ℤ Diophantine in ℚ, which this project treats as established |
+| 3 | **Threshold.** Let `d*` be the least point-degree at which realisability becomes as hard as `Th_∃⁰(K)`. For every infinite `K` whose problem `Th_∃⁰(K)` is not decidable in linear time, `d* ∈ {3, 4}`. In particular, since ℤ is Diophantine in ℚ (Bhargava–Burungale, arXiv:2611.16130), realisability of point-degree-at-most-4 schemes over ℚ is undecidable, and in fact Σ⁰₁-complete. | proved; the ℚ case is unconditional by Bhargava–Burungale |
 | 4 | **Duality.** Projective duality swaps the two bounds. So "every line has at most 4 points, every point lies on at most 5 lines" is also universal. | proved |
 | 5 | **Degree 3 has arithmetic content but is not settled.** Some degree-3 schemes are realisable only in characteristic 2 (Fano), some only when `K` has a root of `z² − z + 1` (MacLane's 8₃), and some over no field at all (non-Pappus). We record why our cross-ratio calculus cannot reach degree 3: every perspectivity link loads all four points of a port, and any multiplicative cross-ratio identity on one line needs two points common to three ports. | proved (no-go for this method); universality at degree 3 is OPEN |
-| 6 | **Corrections to the base packages.** (a) "Concurrence degree" must be read combinatorially, as the point-degree. If it is read as polynomial degree, the island collapses: every Diophantine system is equivalent to a system of quadrics, so polynomial degree at most 2 is already as hard as Hilbert's tenth problem. (b) The degree-3 hardness claimed in `f85aaa9` / `aa09927` is not established. What is proved here is hardness at degree 4. | proved |
+| 6 | **Corrections to the base packages.** (a) "Concurrence degree" must be read combinatorially, as the point-degree. If it is read as polynomial degree, the island collapses: every Diophantine system is equivalent to a system of quadrics, so polynomial degree at most 2 is already as hard as Hilbert's tenth problem. (b) The degree-3 hardness claimed in `f85aaa9` / `aa09927` is not established. What is proved here is hardness at degree 4. Over ℚ the Hilbert's-tenth-problem side is unconditional by Bhargava–Burungale, so the only remaining gap is bounded point-degree universality at exactly 3. | proved |
 
 ## Method in one paragraph
 
@@ -70,7 +70,7 @@ Richter-Gebert (universality revisited); MacLane (1936, the 8₃ configuration);
 (characteristic sets). The degree-at-most-2 island is LineSchemeRecognitionDichotomy `3efa3e5`.
 The packages corrected here are RealisabilityRecognitionDichotomy `f85aaa9` and
 ConcurrenceDegreeMasterTheorem `aa09927`. "ℤ Diophantine in ℚ" is Bhargava–Burungale
-(arXiv:2611.16130), which this series treats as established. Literature search found no
+(arXiv:2611.16130); with it, Hilbert's tenth problem over ℚ is undecidable (Σ⁰₁-complete). Literature search found no
 bounded-point-degree universality theorem for linear realisability. The closest results
 concern unbounded degree, or oriented matroids and order types over ℝ.
 
