@@ -8172,3 +8172,9 @@ Adversarial verdicts on feeding the subexponential #k-SAT counter (Boolean tenso
 ### SubexponentialCountingEngineInGeneralForm
 Extracts the counting engine of OpenAI's ETH-refutation paper in general form: arbitrary sum-product with product degree d, tensor contraction of any #CSP by total length L in 2^{O(L/sqrt log L)}, and F2 systems with effective size O(kn log(Bw)). Proves that the sqrt(log n) saving is tight for both of the paper's frameworks as specified, locates exactly where k, m and sqrt(log n) enter, and compares with Lokshtanov–Paturi–Tamaki–Williams–Yu, Björklund–Kaski–Williams and Dinur. Written proof, not independently audited. [Package](SubexponentialCountingEngineInGeneralForm/)
 <!-- core-engine-20261207:end -->
+
+
+<!-- size-magnif-20261207:start -->
+### MagnificationGapForCountingLowerBounds
+Measures exactly why the c m sqrt(log m) lower bound for E^NP obtained from the October 2026 subexponential #k-SAT counter does not reach hardness magnification: magnification needs N (log N)^e for every e or N^{1+eps}, for a specific PH or sparse NP problem, while the route stops at exponent 1/2 and certifies only a diagonal E^NP language. It also proves the route is local: from the McKay-Murray-Williams construction, search-MCSP has O(N (s log s)^2)-wire circuits with polylog-fan-in arbitrary gates, and any edge-cost tensor-contraction counter yields lower bounds valid against such gates, so no speed-up of that counter can deliver the magnification hypothesis. Written proof, not independently audited. [Package](MagnificationGapForCountingLowerBounds/)
+<!-- size-magnif-20261207:end -->
