@@ -7559,3 +7559,9 @@ Corrects the boundary: bounded-order non-cyclic Sylow subgroups (biquadratic fie
 ### TensorStructureQueriesSeeOnlyDeterminants
 Barrier theorem for special-linear tensor isomorphism: in a query model containing marks, gadgets on auxiliary sorts, simultaneous and swap/conjugation patterns and adaptivity, every TI query on (T, g T) with T rigid sees g only through its determinant triple, up to probability 2 gcd(n,q-1) q^{-(n-1)} per query. Hence TI_SL in this model needs q^{n-1}/poly queries unless it uses a determinant-reading gadget (tight via individualisation), and determinant gadgets do not give search. Open Question 1.9 remains open. Written proof, not independently audited. [Package](TensorStructureQueriesSeeOnlyDeterminants/)
 <!-- structq-20261207:end -->
+
+
+<!-- twocomm-20261207:start -->
+### TwoCommutativeModeTensorDeterminants
+When two of the three modes carry covariant finite point data with commutative semisimple point-fixing algebras (any degrees), special-linear tensor isomorphism reduces to ordinary tensor isomorphism over a fixed finite field in deterministic polynomial time: the torus coset search of the one-mode framework becomes linear algebra over an étale multiplier algebra plus one generator-free multiplicative system. Applies to Galois-twisted code tensors, whose ordinary isomorphism contains monomial code equivalence. Open Question 1.9 remains open. Written proof, not independently audited. [Package](TwoCommutativeModeTensorDeterminants/)
+<!-- twocomm-20261207:end -->
