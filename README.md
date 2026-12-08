@@ -7785,3 +7785,9 @@ For a fixed nonzero integral bilinear form B, real feasibility of Manin B-system
 ### NormChainReductionForSpecialLinearTI (update)
 Checks the weakest step against the full proof of Futorny-Grochow-Sergeichuk 2019 Theorem 1.1 (= CGQTZ Theorem 4.1): every step (identity-block rank comparisons, Krull-Schmidt for quiver representations, scalar normalisations by equations rather than roots) and the ordered-coordinate-algebra slot device are field-free. The norm-chain theorems hold over every number field; no correction. Open Question 1.9 remains open. Written proof, not independently audited. [Package](NormChainReductionForSpecialLinearTI/)
 <!-- normchain-u1-20261207:end -->
+
+
+<!-- archarge-20261207:start -->
+### ArithmeticChargeOfConnectedTensorStabilisers
+Over fields of characteristic 0, the identity component of the determinant image of Aut(T) is computed from Der(T) by linear algebra, and a multiplicative-circuit gadget (Galois twists, products, constants, real signs via Pfister similitudes) decides in one TI query the whole connected-group contribution to special-linear isomorphism over a number field (norm groups, real signs, Hasse defects), given explicit coradical-torus data. Local-global: the global defect is the finite group Sha_T, trivial for cyclic norm tensors and rigid tensors outside Grunwald-Wang; at good primes the integral local problem is the finite-field problem. Residual over Q: transporter search, rational components, splitting degree; Open Question 1.9 remains open. Written proof, not independently audited. [Package](ArithmeticChargeOfConnectedTensorStabilisers/)
+<!-- archarge-20261207:end -->
