@@ -331,3 +331,10 @@ The peripheral group of an I_n fibre of a punctured Weierstrass fibration is the
 ### SelmersCubicCapitulationAndTheThirdPointCover
 The K3 criterion for points of Selmer's cubic over cyclic cubic fields is recast through the Jacobian. The surface is the cyclic quotient of C × C by the third-point map, and it is an E[3]-cover of the corresponding surface for E. Its fibres are controlled by trace-zero points R ∈ E(K), and capitulation groups are 𝔽₃^{rank/2} with local conditions at ramified primes. The existence question remains open. Written proof, not independently audited. [Package](SelmersCubicCapitulationAndTheThirdPointCover/)
 <!-- selmer-third-point-cover-20261207:end -->
+
+
+<!-- hilbert-tenth-frontier-index-ii-20261207:start -->
+### HilbertTenthDecidabilityFrontierIndexII
+
+Index of 43 packages from a further sweep over open Hilbert-tenth and decidability questions: quadratic systems in three unknowns decidable over Z, four unknowns reduced to three hard cores; integer-coefficient H10 1-complete for every finitely generated ring with an algebraic-integer point; H10 undecidable over perfect closures of curve rings over F_q (p odd); congruent numbers and 2-coverings inside product systems; order-bounded entire functions Σ¹₁-complete in the plain language; free-nilpotent routes to the degree set Z_{≤1} closed. Written proof, not independently audited. [Package](HilbertTenthDecidabilityFrontierIndexII/)
+<!-- hilbert-tenth-frontier-index-ii-20261207:end -->
