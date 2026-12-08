@@ -596,3 +596,9 @@ Which combinations of hypotheses settle which open rows of the Manin programme, 
 ### ManinLawsAndAbcCorrectionsLedger
 Corrections ledger for the 2026-12-08 law and abc packages of the Manin programme, with dated correction notes added to the affected packages. Propagated: the literal atom-dichotomy Conjecture D is refuted in its Z-form under Bombieri–Lang for the Büchi surface (replaced by the interpretation form D*), and tensor products give the Diophantine-lattice join exactly. "Every bounding device gives NP" was a summary pattern, never a theorem. No package uses discriminant-free uniform abc. New: d(Z) ≤ 8 was derived from a theorem over N, and the justified bound is 1 ≤ d(Z) ≤ 10 (2 ≤ d(Z) ≤ 10 under effective abc). The product-system threshold m*(H) ≤ 107 is stale; the bound is 99. The Pell branch of BLIN_2 is in NP unconditionally, contrary to its listing as open under abc. "7 of 8 branches under abc" silently used an announced bound. Hypotheses as in the corrected originals; informal, not independently audited. [Package](ManinLawsAndAbcCorrectionsLedger/)
 <!-- mfall-ledger-20261208:end -->
+
+
+<!-- lambda-ring-points-ladder:start -->
+### LambdaRingPointsComplexityLadder
+Borger's F₁ (Λ-rings) against Diophantine problems. Frobenius-fixed elements of a toric Λ-ring Z[M] are exactly ±M ∪ 0, so the F₁-model is definable from the Adams operations. F₁-points with values in Z: P for relations with at most two terms (Horn), NP-complete once a three-term relation is allowed, Σ⁰₁-complete for free λ-generators. Witt vectors of a Λ-ring have the same H10 as the ring; p-typical W(k) is decidable for decidable perfect k. Buium's p-derivation on Z is the Fermat-quotient polynomial, so it adds no definability; its integrality detects primes only up to Carmichael numbers. Informal, not independently audited. [Package](LambdaRingPointsComplexityLadder/)
+<!-- lambda-ring-points-ladder:end -->
