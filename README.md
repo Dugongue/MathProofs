@@ -6594,3 +6594,9 @@ Proof of two OEIS conjectures of C. Kimberling on the {0010->2}-transform of the
 ### TwoUnknownEquationsAndMordellWeilRanks
 Equations in two unknowns against the announced effective Mordell and Siegel statements (Alpöge and coauthor, Dec 2026, released without proof). Unconditionally, deciding two-unknown equations over a number field K computes Mordell–Weil ranks over K; conditionally on the announced effective Mordell, the converse holds, so two-unknown H10 over K is decidable exactly when ranks over K are computable. Conditionally on the announced effective Siegel, two-unknown H10 over every ring of S-integers, Z and N is decidable, giving 3 ≤ ν(Z) ≤ 11. Written proof, not independently audited. [Package](TwoUnknownEquationsAndMordellWeilRanks/)
 <!-- twounk-20261207:end -->
+
+
+<!-- golden-20261207:start -->
+### GoldenRatioOEISStatements
+Proofs of four golden-ratio OEIS statements still marked conjectural. Cloitre's characterization of the odd-indexed Fibonacci numbers as the solutions x > 1 of x^2 = ceiling(x*phi*floor(x/phi)) (A001519) is proved via the norm equation y^2 - xy - x^2 = -1. Navarrete's formula: the partial sums of the Wythoff swap permutation equal (n+1)*G(n) (A005206/A293688). Also proved: Ianakiev's records remark (A019446) and Sloane's RUNS remark (A060144). Written proof, not independently audited; re-checked with integer-exact arithmetic. [Package](GoldenRatioOEISStatements/)
+<!-- golden-20261207:end -->

@@ -1,0 +1,4 @@
+(1) solutions x<=3000000: 2 5 13 34 89 233 610 1597 4181 10946 28657 75025 196418 514229 1346269
+(2) sum_{k<=n} A002251(k) = (n+1)*floor((n+1)/phi), n<=1236068: failures 0
+(3) records of ceil(n/phi), first 1236068: failures 0
+(4) run lengths of floor(n/phi^2), first 200000 runs: failures 0
