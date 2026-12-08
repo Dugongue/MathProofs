@@ -7917,3 +7917,9 @@ A counting form of NP = D: every #P function is the quotient of the short-soluti
 ### HonestDefinitionsOfIntegersInNumberRings
 NP = D over a ring of integers, a ring of S-integers or a number field holds iff Z is honestly (with short witnesses) Diophantine in it. Honest definability descends to subfields, so NP = D over any number field implies NP = D over Q; NP = D over O_K implies it over every O_{K,S}; for totally real K the open case reduces to one relation, membership in the order Z + N O_K. Written proof, not independently audited. [Package](HonestDefinitionsOfIntegersInNumberRings/)
 <!-- honest-number-rings-20261207:end -->
+
+
+<!-- na-logspecial-20261207:start -->
+### FixedDiophantineFamiliesAndLogSpecialLoci
+Which total-space geometry allows a fixed polynomial family F(x, w) = 0 to be NP-hard? None can be excluded globally: by Putnam's trick and NP = D, every NP language is the value set of a polynomial, so the total space may be affine space. Under the announced integral-point Lang–Vojta statement (qualitative only), hardness lives on the closure of the integral points: if it has dimension ≤ 1 the language is in P, and otherwise some component of dimension ≥ 2 that is not of log general type (for surfaces: A¹-fibred, G_m-fibred or log Calabi–Yau) carries it. The Manders–Adleman parabolas and the Pell surface of NP = D realise the first two types. Written proof, not independently audited. [Package](FixedDiophantineFamiliesAndLogSpecialLoci/)
+<!-- na-logspecial-20261207:end -->
