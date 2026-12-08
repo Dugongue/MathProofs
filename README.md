@@ -6741,3 +6741,9 @@ The announced Lean Zilber–Pink statement (Alpöge and coauthor, Dec 2026, stat
 ### AnnouncedHeightLowerBoundsTorsionAndRanks
 Reads the announced Lang–Silverman, height-gap, regulator and Frey height statements (Alpöge and coauthor, Dec 2026, released without proof) exactly. The height-gap clause at rank 0 already contains uniform boundedness of torsion for all abelian varieties over number fields. Every announced clause about points is a lower bound or a count, while ranks are computable exactly when regulators can be bounded from above, so the announcement does not compute ranks; family-level consequences (rank jumps, the congruent-number stratum, genus-g families with many points) are recorded. Written proof, not independently audited. [Package](AnnouncedHeightLowerBoundsTorsionAndRanks/)
 <!-- e-heightgap-20261207:end -->
+
+
+<!-- multiquad-20261207:start -->
+### MultiquadraticFieldsHilbertTenthUnderAnnouncedAbc
+Extends Pasten–Vidaux from one rank-stable elliptic curve over Q to several Weil-restricted curves over subfields, each rank-stable only in a relative extension: a subfield version of their Galois step plus a norm/finite-difference approximation lemma. With Zywina's quadratic rank stability over arbitrary number fields, Z is Diophantine in every multiquadratic field, conditional on the announced abc over number fields (Alpöge and coauthor, Dec 2026) and Bhargava–Burungale. For cubic, cyclic l-power and S_n fields the remaining input is exactly one rank-stable abelian variety over Q. Written proof, not independently audited. [Package](MultiquadraticFieldsHilbertTenthUnderAnnouncedAbc/)
+<!-- multiquad-20261207:end -->
