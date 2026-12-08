@@ -12,11 +12,11 @@ The original claim was: incidence realisability is decidable at concurrence degr
 4. **Relative wall.** Incidence problems see only Th_∃⁰(K) of the fraction field. Consequences:
    - there is no wall at any degree over algebraically closed, real closed, p-adic and F_q((t)) fields, nor over Q^tr;
    - the wall equals H10 over number fields, Q^ab and Q^{ab,+};
-   - over Q, finite configurations are equivalent to H10(Q), so they are undecidable only if Z is Diophantine in Q;
+   - over Q, finite configurations are equivalent to H10(Q), which is undecidable (Σ⁰₁-complete) because Z is Diophantine in Q (Bhargava–Burungale, arXiv 2611.16130); so finite realisability over Q at point-degree ≤4 is undecidable;
    - over the ring Z the wall is H10(Q), not H10(Z).
 5. **Resources.** A single non-constructive incidence carries all of H10 (realisation space PGL_3(k) × {f = 0}). By contrast, for every fixed bound on the number of triple points realisability is first-order decidable over every infinite field, so the number of concurrence points must grow without bound.
 6. **Curved objects.** With conics the wall is at two objects whenever k contains a non-square of its prime field, and it returns to three over quadratically closed fields.
-7. **Height.** Periodic configurations are equivalent to H10 of the sequence ring with shift. They are Σ¹₁-complete over R, Q and R_alg at point-degree at least 3, unconditionally over Q, and combinatorial Π⁰₁ below. There are periodic real configurations whose realisability is equivalent to Con(T).
+7. **Height.** Periodic configurations are equivalent to H10 of the sequence ring with shift. They are Σ¹₁-complete over R, Q and R_alg at point-degree at least 3 (over Q without using Bhargava–Burungale), and combinatorial Π⁰₁ below. There are periodic real configurations whose realisability is equivalent to Con(T).
 
 ## Packages
 
@@ -25,17 +25,17 @@ The original claim was: incidence realisability is decidable at concurrence degr
 | ConcurrenceTwoStratumFieldFreeAndFeasible | `db9d776` | Degree-≤2 stratum: field-free AC⁰ test, explicit integer witness, PV₁ proof | proved |
 | TriplePointSlicewiseRealisability | `15fb9dd` | Every bounded-τ slice first-order decidable; FPT over R, C; over Q tables computable ⟺ H10(Q) decidable | proved |
 | BoundedDegreeConcurrenceUniversality | `60aced4` | Point-degree ≤4, line size ≤5 universal over every infinite field | proved; degree 3 open |
-| RelativeConcurrenceWallEveryField | `133cec5` | Wall = Th_∃⁰(K) of the fraction field; field-by-field table | proved from cited theorems |
-| ModularCutConcurrenceWallInEveryRank | `5e724bc` | Modular-cut generator count in every rank; 2-generated ⇒ decidable; Dedekind explains 3; one assertion carries H10 | proved; Q uses Z Diophantine in Q |
+| RelativeConcurrenceWallEveryField | `133cec5` | Wall = Th_∃⁰(K) of the fraction field; field-by-field table | proved from cited theorems (incl. Bhargava–Burungale 2611.16130) |
+| ModularCutConcurrenceWallInEveryRank | `5e724bc` | Modular-cut generator count in every rank; 2-generated ⇒ decidable; Dedekind explains 3; one assertion carries H10 | proved; Q case via Bhargava–Burungale (2611.16130) |
 | CurvedIncidenceWallAtTwo | `893b336` | Conics move the wall to two | proved; Q^ab-type fields open |
 | MurphysLawAtTheConcurrenceWall | `d896afd` | m assertions ⇒ PGL_3 × Spec Z[t]/(f_1..f_m); demand ≥ local equation count | proved; schemes-of-lines section rests on unaudited input |
 | InfiniteConcurrenceAnalyticalHierarchy | `fd386c0` | Periodic chains ≡ H10(k^ℕ, σ); Σ¹₁-complete at degree ≥3 over R, Q, R_alg | proved; Q_p open |
-| GodelianConfigurationsAtConcurrenceThree | `f26e069` | Periodic real configurations realisable iff Con(T) | proved; finite version over Q conditional |
+| GodelianConfigurationsAtConcurrenceThree | `f26e069` | Periodic real configurations realisable iff Con(T) | proved; finite version over Q via Bhargava–Burungale (2611.16130) |
 | ConcurrenceWallInTheTiersOfUndecidability | `55d3bf3` | Wall has the degree of H10 of the field; threshold law 3 or ∞ | proved; exact-degree-3 claim a sketch |
 
 ## Corrections to the base packages
 
-- Degree-3 hardness over Q was labelled unconditional. Finite configurations are equivalent to H10(Q) (Sturmfels 1987), which is open.
+- Degree-3 hardness over Q rests on two inputs: finite configurations are equivalent to H10(Q) (Sturmfels 1987), which is undecidable by Bhargava–Burungale (2611.16130); and a bounded-degree universality construction, which exists at point-degree 4 but not yet at 3.
 - Degree-3 universality was asserted but never proved. Point-degree 4 is now proved; 3 is open.
 - The step "residual degree ≤2 ⇒ decidable" is false; decidability comes from the rationality of the realisation space.
 - The resolution hypothesis for F_q((t)) is unnecessary at every degree (Anscombe–Fehm 2016).
