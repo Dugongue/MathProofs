@@ -205,3 +205,9 @@ Reduces the question whether Selmer's curve 3x^3+4y^3+5z^3=0 has a point over a 
 ### QS4SigmaCoreGenusCensus
 Genus and gonality census of the (Σ) core of QS(4) (the hardest core of `QuadraticSystemsInFourUnknownsThreeHardCores`, `3fac23e`): the geometrically irreducible affine curves of geometric genus 2–5 arising as quadratic-system components have degree d ∈ {6,7,8}, arithmetic genus pinned by liaison through a CI(2,2,2) to the Castelnuovo maxima (2,3,5), and geometric genus g = p_a − δ. The realised (d,g,gonality) strata are enumerated; the smooth degree-8 curve is forced to be the canonical genus-5 complete intersection of three quadrics of gonality exactly 4 — the single hard kernel of the core, every other stratum being hyperelliptic, trigonal, or Runge at infinity. Written proof, not independently audited. [Package](QS4SigmaCoreGenusCensus/)
 <!-- sigma-genus-census:end -->
+
+
+<!-- sigma-method-map:start -->
+### QS4SigmaCoreDecidabilityByMethod
+Complete method-by-method map of decidable subfamilies of the (Σ) core of QS(4) (effective Siegel in genus ≤5). Unconditional: Runge whenever the boundary divisor splits into ≥2 Galois orbits over Q, and Baker (linear forms in logs) for every hyperelliptic/superelliptic curve — in particular all genus-2 strata — after transferring A^4-integrality to S-integrality on y²=f(x); plus Thue/S-unit-reducible trigonal instances. Conditional on a provable Mordell–Weil rank computation (Sha-type finiteness): Chabauty–Coleman (rank<g), quadratic Chabauty (rank=g, Néron–Severi rank ≥2), elliptic Chabauty (elliptic quotient of rank <[k:Q]). The QS(4) origin constrains no rank; the residual hard kernel is exactly the smooth canonical genus-5 complete-intersection stratum of rank ≥5. Written proof, not independently audited. [Package](QS4SigmaCoreDecidabilityByMethod/)
+<!-- sigma-method-map:end -->
