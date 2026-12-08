@@ -2,6 +2,8 @@
 
 Status: **conditional on effective abc (computable C(ε)) wherever a class drops; the rows marked "unchanged under every form of abc" are unconditional statements about why no form of abc (ineffective, effective, explicit, uniform over number fields, or the n-term generalisation) can move them. Informal, not independently audited.**
 
+> **Correction (2026-12-08).** The rows "THUE_d, cubic Thue branch" and "BLIN_2 overall", and line 1's listing of the Pell-in-residue-class branch as unchanged-open, need updating. The Pell branch has succinct certificates unconditionally (TwoLeftUnknownBilinearSystemsAreNPComplete, `c7a092c`, Result 3; Lagarias), so it is in NP. Line 1 is a barrier to *height bounds* at signature (2, 2), not to NP-membership. The cubic branch is in NP under effective abc over Q alone (Hessian syzygy plus the Hall-type bound). BLIN_2 is NP-complete under polynomial height bounds for Thue equations of unbounded degree, a hypothesis no standard form of abc is known to supply. See CubicThueAndTwoLeftUnknownSystemsUnderMinimalHypotheses and ManinLawsAndAbcCorrectionsLedger.
+
 This package crosses the abc hypothesis with three complexity laws of this repository: CompactnessIsCertificateLength (1949efd), ArchimedeanCompactnessLaw (0732197) and BooleanGadgetTransferLaw (5671756). It then draws the complete map of the Manin-programme complexity rows under abc. The class drops themselves are proved in the companion package EffectiveABCPutsHyperbolicThreeTermFamiliesInNP (ec1326f).
 
 ## Results

@@ -2,6 +2,8 @@
 
 **Status: index of twelve packages. Every result is conditional on the form of abc named in its row, and on further hypotheses named separately (BSD, Sha finiteness, Bombieri–Lang, GRH, a Diophantine definition of Z in Q). No result here is unconditional unless marked "uncond.". The status of any claimed proof of abc is not discussed; abc is used only as a hypothesis. Informal, not independently audited.**
 
+> **Corrections (2026-12-08).** (1) "2 ≤ d(Z) ≤ 8": the upper bound came from Matiyasevich's nine-unknown theorem, which is over the nonnegative integers. The justified bound is d(Z) ≤ ν(Z) − 1 ≤ 10 (Sun's eleven unknowns over Z), so 2 ≤ d(Z) ≤ 10 under effective abc. (2) "m\*(H) ∈ [3, 107]" is out of date; the bound is 99 (`dee84cd`, same conditional input). (3) §4 lists "BLIN₂ ∈ NP (its Pell branch)" as open under abc. The Pell branch is in NP unconditionally (`c7a092c`, Result 3; Lagarias). What abc alone does not reach is the branch of Thue forms of unbounded degree. The cubic branch needs only effective abc over Q, and BLIN₂ is NP-complete under polynomial Thue height bounds. (4) "Conjecture D" in §5 is refuted in its Z-form under BL(X₈) and replaced by D\*. Details: ManinLawsAndAbcCorrectionsLedger, CubicThueAndTwoLeftUnknownSystemsUnderMinimalHypotheses.
+
 The question for this round: assume abc is proved, and push the results of the programme (above all the ten laws indexed in LawsOfTheManinProgramme, `7787540`) as far as they go. What becomes decidable, what drops in complexity, which laws become sharp, and what stays open even under abc, and why.
 
 ## 1. Forms of abc used

@@ -2,6 +2,8 @@
 
 **Status: index. Every package listed is informal and not independently audited.** Conditional steps are labelled inside each package.
 
+> **Corrections (2026-12-08).** (1) Top conjecture 1 (atom dichotomy, Conjecture D of ClosingAlgebraLawForRealisationSpaces) is false in its Z-form if the Bombieri–Lang conjecture holds for the Büchi surface X₈, and over Q it is incompatible with BL(X₈) plus undecidability of H10(Q): diagonal quadratic systems force no ring atom (sign invariance, unconditional) but are universal under BL(X₈). Read it in the amended interpretation form D\* (`81d2d2f`). (2) Top conjecture 4 (level two) is correctly restricted to finitely generated data. Note that it is not independent of the arithmetic conjectures: on its own it forces BLIN_3 undecidable and ν(Z) ≤ 3, and together with effective abc over Q it forces ν(Z) = 3 and d(Z) = 2 (HypothesisLatticeOfTheManinProgramme, Proposition 4). All corrections are collected in ManinLawsAndAbcCorrectionsLedger.
+
 This index collects nine law packages written on 2026-12-08. Together they turn the results built on Manin's Conjecture 7.2 (undecidability of bilinear Diophantine systems for every fixed nonzero B) into general laws. Each law is a single statement whose instances recover at least four earlier, separately published results, and each predicts at least one new case. The laws fall on four axes: **where undecidability enters**, **what happens below the wall**, **how decidability moves between structures**, and **geometry and arithmetic of realisation spaces**.
 
 ## 1. The laws

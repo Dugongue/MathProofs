@@ -5,6 +5,8 @@ discriminant term), effective version where stated; informal, not independently 
 further hypothesis (finiteness of Tate–Shafarevich groups, the announced Diophantine definition of ℤ
 in ℚ) is named separately where it is used. Statements marked *unconditional* use no form of abc.
 
+> **Corrections (2026-12-08).** (1) §4 derives d(ℤ) ≤ 8 from Matiyasevich's nine-unknown theorem. That theorem is about unknowns ranging over the *nonnegative* integers, and restoring nonnegativity over ℤ (e.g. by four squares) raises the dimension. Over ℤ the best published bound is eleven unknowns (Z.-W. Sun), which gives d(ℤ) ≤ ν(ℤ) − 1 ≤ 10. The justified statements are 1 ≤ d(ℤ) ≤ 10 unconditionally and 2 ≤ d(ℤ) ≤ 10 under effective abc. Whether d(ℤ) ≤ 8 holds is open. (2) Proposition C2 (uniform abc over quadratic fields needs the discriminant term) has prior art: Masser (2002) and, in this repository, ArithmeticKodairaSpencerSzpiroAbc (result 5) and UniformDefinitionsOfIntegersAndInfiniteAlgebraicFields (Proposition 2.2(a)). The witness family y² = x⁶ + 1 is a different example of the same fact. No package of the repository uses the discriminant-free form. All corrections are collected in ManinLawsAndAbcCorrectionsLedger.
+
 This package asks what abc does to Hilbert's tenth problem and to rational points over number fields
 and over infinite algebraic extensions of ℚ, and places the answer against the field laws of the
 programme (`62fe6c4`: transparency, local–global transfer, residue inheritance). The short answer:

@@ -6,6 +6,8 @@ disjunction through idempotents, the Pierce representation) are classical; the l
 packaging and the degree theorems built on it are, as far as we could find, not stated in this
 form in the literature.
 
+> **Correction (2026-12-08).** Theorem 1.2(4), and the words "tensor products give only ⊇ the join ... strictly" in result 1, are wrong. The inclusion is an equality: I_{R ⊗ S} = I_R ∨ I_S for all commutative rings R, S (DiophantineLatticeTransferLaws, `930e733`, Law II). Proof in one line: a map from a finitely presented B to R ⊗ S = colim R₀ ⊗ S₀ factors through some A₁ ⊗ A₂ with A₁, A₂ finitely presented and mapping to R and S. The example Q ⊗ F₂ = 0 is not strict: Z[1/2] ∈ I_Q, F₂ ∈ I_{F₂} and Z[1/2] ⊗ F₂ = 0, so the join already contains the top element 0. The strictness of the fibre-product inclusion, Theorem 1.2(5), is not affected. All corrections are collected in ManinLawsAndAbcCorrectionsLedger.
+
 Throughout, *ring* means commutative ring with `1`, and `H10(R)` is Hilbert's tenth problem
 over `R` with **integer coefficients**: the set of finite systems of polynomial equations with
 coefficients in `ℤ` that have a solution in `R`. A system `f = (f_1,…,f_s)` in variables `x`
