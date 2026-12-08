@@ -7348,3 +7348,10 @@ Makes Mahler's ineffective bound for the fractional parts of (p/q)^N explicit fr
 
 Instantiates the positivity and Skolem oracles of the linear-dynamical-systems literature by the announced Lean statements, after an exact fidelity check. Consequences: semialgebraic MSO model checking for every real-algebraic diagonalisable linear dynamical system is decidable (via Karimov-Kelmendi-Nieuwveld-Ouaknine-Worrell), and algebraic MSO model checking is decidable for all linear dynamical systems, diagonalisable or not, since the announced Skolem statement covers all integer recurrences. The boundary (non-diagonalisable systems with semialgebraic predicates) is located and shown consistent with the Ouaknine-Worrell hardness; the seed MSO(N,<,2^N,3^N,5^N) without Schanuel is killed. Written proof, not independently audited. [Package](LinearDynamicalSystemsModelCheckingUnderAnnouncedPositivity/)
 <!-- q-ldsmodel-20261207:end -->
+
+
+<!-- q-cubicpowers-20261207:start -->
+### PerfectPowersInCubicRecurrencesUnderAnnouncedSubspace
+
+Writes out the effective form of the Corvaja-Zannier argument against the announced effective subspace statement: for an integer recurrence with simple roots and a positive dominant root, the q-th powers are computable for each q (a finite set plus explicit identity families), and with the effective Shorey-Stewart/Petho bound on q all perfect powers are computable. For third-order recurrences with irreducible characteristic polynomial (Petho's finiteness theorem, previously ineffective) the perfect powers become finite and computable; in particular Petho's question on squares among the Tribonacci numbers reduces to an explicitly bounded finite computation. Written proof, not independently audited. [Package](PerfectPowersInCubicRecurrencesUnderAnnouncedSubspace/)
+<!-- q-cubicpowers-20261207:end -->
