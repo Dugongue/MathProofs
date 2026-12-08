@@ -79,3 +79,10 @@ A graded automorphism of negative determinant of a nilmanifold's Carnot algebra 
 ### PseudoExponentiationTheoryIsTrueArithmeticUnderAnnouncedZilberPink
 Using the announced Zilber–Pink statement (which contains CIT) and Kirby–Zilber's axiomatisation of exponentially closed fields, the complete theory of Zilber's pseudo-exponential field B_exp is Turing equivalent to true arithmetic; a Pi_1-verification trick removes any need for effective CIT bounds. The existential theory of B_exp is Sigma_1-hard (Laczkovich-type definition of Z) and lies in Sigma_2; under Zilber's conjecture the same degree holds for C_exp. Written proof, not independently audited. [Package](PseudoExponentiationTheoryIsTrueArithmeticUnderAnnouncedZilberPink/)
 <!-- pseudoexp-truearith-20261207:end -->
+
+
+<!-- blin2npc-fix-20261207:start -->
+### TwoLeftUnknownBilinearSystemsAreNPComplete (correction)
+
+Threshold table corrected: membership in NP is known for H_n with n ≤ 2 (and for free H_3 instances), not for all of H_3. Written proof, not independently audited. [Package](TwoLeftUnknownBilinearSystemsAreNPComplete/)
+<!-- blin2npc-fix-20261207:end -->

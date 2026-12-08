@@ -21,7 +21,7 @@ Updated threshold table (unbounded integer unknowns):
 | | in P | NP-hard (det.) | in NP | decidable | undecidable |
 |---|---|---|---|---|---|
 | BLIN_r | r = 1 | r ≥ 2 | r ≤ 2 (this package) | r ≤ 2 | r ≥ 12 |
-| H_n | n = 0 | n ≥ 4 | n ≤ 3 (H_2, H_3 earlier packages) | n ≤ 2 | n ≥ 99 (conditional on Sun's system) |
+| H_n | n = 0 | n ≥ 4 | n ≤ 2 (earlier package; free H_3 instances too) | n ≤ 2 | n ≥ 99 (conditional on Sun's system) |
 
 So BLIN_2 is the first rung where an integer bilinear problem is NP-complete in the ordinary (deterministic, Karp) sense, and the r = 2 rung is exactly NP: not in coNP unless NP = coNP, not in P unless P = NP.
 
