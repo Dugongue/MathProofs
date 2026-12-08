@@ -6954,3 +6954,10 @@ Checks that the bounded-degree clause of the announced BombieriLangHypersurface 
 ### IntegerTermSectionsOfDiophantineRepresentations
 Tests a proposed route to P vs NP through NP = D: treat witness-finding as a section of the Diophantine family by integer terms and climb by term strength. The bottom rung collapses. Any section by cases makes the set quantifier-free definable, so with +, −, ·, bit length and smash, no Diophantine representation of any set that alternates superpolynomially within one input length, parity included, has a section, and the fibres play no role. Adding floor division lands exactly at uniform TC⁰ (open). Every Diophantine set also has a representation with non-special fibres, so "NP-hard fibres are special" fails as stated. Negative result; written proof, not independently audited. [Package](IntegerTermSectionsOfDiophantineRepresentations/)
 <!-- integer-term-sections-20261207:end -->
+
+
+<!-- hn-band-ubl-20261207:start -->
+### ProductSystemsBandUnderUniformBombieriLang
+
+Generic product systems H_n of shape k: the solution variety is a complete intersection of n quadrics with canonical singularities, of general type exactly for n+1 <= k <= 2n-2. Conditional on the announced UniformBombieriLang statement (Alpöge and coauthor, Dec 2026): uniform counts at k = n+1 and degeneracy of rational solutions on the general-type shapes; the shapes k = 2n-1, 2n stay untouched. Conditional on the announced logarithmic heights statement: generic H_n at k = n+2 (log general type, n-cube boundary) is decidable for all n >= 3. Written proof, not independently audited. [Package](ProductSystemsBandUnderUniformBombieriLang/)
+<!-- hn-band-ubl-20261207:end -->
