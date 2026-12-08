@@ -7609,3 +7609,9 @@ For the NP-complete definite family x² + b(z₁²+⋯+z₄²) = A and its indef
 ### GenericDecidabilityOfManinSystemsAtFixedShape
 Random Manin bilinear systems at a fixed shape, coefficients in a height box. For wide shapes (enough right unknowns relative to rows) almost every system obeys an integral Hasse principle with no real condition, so the undecidable problem QBLIN(B) is generically decidable and the solvable density is an explicit Euler product tending to 1; for overdetermined shapes almost no system has a complex solution. The seed "unsolvable for local reasons mod Q" is corrected: no fixed modulus obstructs. Written proof, not independently audited. [Package](GenericDecidabilityOfManinSystemsAtFixedShape/)
 <!-- gen-fixedshape-20261207:end -->
+
+
+<!-- cp2rand-20261207:start -->
+### MapDegreesToCP2FromRandomDefiniteFourManifolds
+For a random closed definite topological 4-manifold (form drawn from the Siegel mass distribution on unimodular lattices of rank m), the degrees of maps to CP² are {0} together with essentially every integer above m/(2πe), with no positive degree below (1−ε)m/(2πe); the cutoff itself is Sardari's theorem, and an elementary second-moment proof covers all parities. Smoothability has probability exp(−Ω(m² log m)) by Donaldson, so on average the smooth and topological degree sets disagree on an initial segment of length about m/(2πe); the degree question is coarsely decidable in linear time outside an O(log m) window, while errorless heuristics remain open. Written proof, not independently audited. [Package](MapDegreesToCP2FromRandomDefiniteFourManifolds/)
+<!-- cp2rand-20261207:end -->
