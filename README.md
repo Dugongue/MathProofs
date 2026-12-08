@@ -7267,3 +7267,10 @@ Extending a map into S² over a 4-dimensional simplicial pair with one relative 
 ### PolynomialTimeWitnessRungsForEntireFunctionHilbertTenth
 Hilbert's tenth problem over entire functions of two variables (language z, e^{2πiz}) with polynomial-time computable witnesses is Σ⁰₂-complete, exactly like exponential type, and the same holds for every enumerable class of total algorithms above polynomial time; all exponential polynomials give Σ⁰₁. Bounding the description length of the witness program drops the level to Π⁰₁ (polynomial time) and Π⁰₂ (computable). Written proof, not independently audited. [Package](PolynomialTimeWitnessRungsForEntireFunctionHilbertTenth/)
 <!-- fun-ptime-rungs-20261207:end -->
+
+
+<!-- cp3cubes-20261207:start -->
+### MapsToComplexProjectiveSpaceSumsOfPowersAndCubicForms
+
+Homotopy classes of maps from a closed 2n-manifold to CP^n are H², with degree x^n. So D(#kCP^n, CP^n) is the set of sums of k n-th powers, and D(#3CP³, CP³) is exactly the set of sums of three cubes, whose decidability is open. Using Wall's classification, every integral cubic form (times 12) is the CP³-degree form of a closed smooth simply connected spin 6-manifold. Hence "is there a map to CP³ of degree 12" is NP-hard on closed 6-manifolds and the count of homotopy classes is #P-hard, while the analogous closed 4-manifold question is still open. Written proof, not independently audited. [Package](MapsToComplexProjectiveSpaceSumsOfPowersAndCubicForms/)
+<!-- cp3cubes-20261207:end -->
