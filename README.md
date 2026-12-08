@@ -8093,3 +8093,9 @@ Tests which restrictions make cube-functional arithmetic circuits formal. A labe
 ### ObstructionsAbsoluteFrobeniusDerivation
 Obstruction statements for any absolute Frobenius-plus-derivation structure on Spec O_F of the kind reconstructed from the December 2026 announcement: Frobenius lifts at all primes on O_F force F = Q; the Cartier relation N phi_m = m phi_m N gives no net global saving under the product formula; the Riemann-Roch genus of a Stepanov route must grow with the scale (Littlewood); class-wise Stepanov upper bounds already give ERH and Artin GRH off the line. No main conjecture is proved. Written argument, not independently audited. [Package](ObstructionsAbsoluteFrobeniusDerivation/)
 <!-- obstructions-frob-deriv-20261207:end -->
+
+
+<!-- reach-consequences-20261207:start -->
+### FunctionalVPVNPBooleanConsequences
+What a functional (Boolean-cube) version of the claimed VP != VNP bound for the Hamiltonian-cycle polynomial would imply: over F_2 it is literally a Boolean circuit bound, giving parity-P not in SIZE(2^{c(log n)^{4/3}}) almost everywhere, hence PP, PSPACE, EXP not in P/poly, P != PSPACE and subexponential derandomisation; the ineffective threshold is harmless. NP not in P/poly is shown equivalent to the same functional bound restricted to digraphs with at most one Hamiltonian cycle (Valiant-Vazirani), so the decision/counting gap is exactly that restriction; the quasi-polynomial rate is too weak for the Forbes-Kumar-Saptharishi ACC0 route. Written proof, not independently audited. [Package](FunctionalVPVNPBooleanConsequences/)
+<!-- reach-consequences-20261207:end -->
