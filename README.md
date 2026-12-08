@@ -54,3 +54,9 @@ C^k germ solvability at 0 in R^n, for every n and every finite k, is decidable f
 ### PolynomialFactorialEquationsInPolynomialTime
 Under the announced explicit abc over Q, every solution of P(x) = M n! (deg P = d >= 2) has n bounded linearly in the height of P and log|M| (constant 2^(2^(24d+90))), so the problem is in P for each fixed degree; n! + A = y^m with y, m, n all unknown is decidable in polynomial time in A. Pure powers are handled unconditionally. Written proof, not independently audited. [Package](PolynomialFactorialEquationsInPolynomialTime/)
 <!-- k2-factorial-20261207:end -->
+
+
+<!-- ratdist-20261207:start -->
+### RationalDistanceProblemsAndCuboidsModuloRanks
+Points at rational distance from r given rational points: for r <= 3 non-empty implies dense and the question is decided by a ternary quadratic form (Corvaja-Turchet-Zannier); for r >= 4 points in general position, conditional on the announced effective Bombieri-Lang heights, the solution set is a computable finite set plus points on finitely many computable curves of genus <= 1, so existence, exact counts and infinitude are decidable relative to Mordell-Weil ranks, uniformly in the centres and over every number field. The perfect cuboid problem becomes one finite search plus finitely many Mordell-Weil questions about explicit curves. Written proof, not independently audited. [Package](RationalDistanceProblemsAndCuboidsModuloRanks/)
+<!-- ratdist-20261207:end -->
