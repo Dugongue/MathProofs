@@ -7701,3 +7701,9 @@ Box-bounded solvability of systems of equations in nilpotent groups: NP-complete
 ### TorusKernelTensorDeterminants (second update)
 Checks the marked-query compilation step against the published tensor-system compiler (it holds once marks are bundled into a bounded number of tensors). Solves the cyclic torus coset search deterministically, with no spectral hypothesis, when one non-label leg is small, giving special-linear to ordinary TI reductions for diagonal-marker tensors with a small data leg, including rank-constant (non-spectral) instances. Proves that generic tensors never have polynomial-size complete rank-point data, so the rank-frame paradigm cannot reach the generic core. Open Question 1.9 remains open. Written proof, not independently audited. [Package](TorusKernelTensorDeterminants/)
 <!-- torus-kernel-u2-20261207:end -->
+
+
+<!-- int-expwit-20261207:start -->
+### ExponentialWitnessesForIntegralTensorIsomorphism
+Already for 2x2x2 integer tensors (module tensors over the order Z[p sqrt 2]), every isomorphism between some isomorphic pairs has entries exp(c sqrt(p/log p)), so least integral witnesses have bit length exponential in the input size; the transporter is a unit coset. Over Q the same pairs have height-p witnesses, and in every format the least integral witness is bounded by a computable function. Written proof, not independently audited. [Package](ExponentialWitnessesForIntegralTensorIsomorphism/)
+<!-- int-expwit-20261207:end -->
