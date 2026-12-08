@@ -398,3 +398,9 @@ Is Hilbert's tenth problem (or Manin's bilinear problem) over a ring undecidable
 ### BooleanGroupSemiringsAndTheIdempotenceWall
 There is no idempotence wall for Hilbert's tenth problem or for Manin's bilinear systems. In the Boolean group semiring B[G] (finite subsets of an abelian group, union and Minkowski sum), positive-existential solvability is Sigma_1-complete as soon as G has torsion-free rank at least 2. A chain lemma makes "e is in N·g" positive-existential, and a second independent direction reads off multiplication. Scalar Manin systems over B[Z^2] are equivalent to this, so they are Sigma_1-complete too. Finite G gives NP-complete, and rank 1 (B[Z]) is open. In this family the dividing line is the rank of the unit group, not idempotence. A semiring ladder places the Boolean, tropical, selective-cancellative, (N, max, ·) (open) and B[G] cases. Only DPRM is used. Informal, not independently audited. [Package](BooleanGroupSemiringsAndTheIdempotenceWall/)
 <!-- idempotence-wall:end -->
+
+
+<!-- tropical-shadows-manin:start -->
+### TropicalShadowsOfManinSystems
+What tropicalisation keeps of Manin's bilinear systems. The p-adic shadow (coefficient valuations, with "minimum attained twice" over the tropical hyperfield) gives a necessary test that is decidable in NP. Fix any nonzero integral B and any finite set of primes. Then one fixed shadow has a Sigma_1-complete fibre: a fixed-shape family whose only varying datum is one right side (1 + N n)·delta, solvable iff n is in the halting set (via the fixed-pair construction of ManinExtensions). Finite-place shadows therefore forget exactly the undecidable part. The archimedean shadow, or all places together, determines the data up to sign. Informal, not independently audited. [Package](TropicalShadowsOfManinSystems/)
+<!-- tropical-shadows-manin:end -->
