@@ -6874,3 +6874,9 @@ The constant-coefficient fragment of Hilbert's tenth problem over C[z], entire, 
 
 Using Alpöge's announced effective Mordell theorem (EffectiveMordell.lean `Plane`), Hilbert's tenth problem for curves (systems with zero set of dimension at most 1) over all number fields at once is Turing-equivalent to computing elliptic-curve ranks over number fields, and is bounded by ranks of abelian varieties over Q (Weil restriction). Each two-unknown problem D_2(K) is c.e. of the degree of {rank >= r}, so it is complete iff ranks compute 0'. The explicit log|disc K| term gives height-discriminant comparability for bounded-degree points, computability of bounded-discriminant points, an explicit power lower bound for squarefree parts of binary form values, and a sharpness check (the disc term must be linear). Written proof, not independently audited. [Package](FieldUniformTwoUnknownEquationsAndRankDegrees/)
 <!-- m04-fielduniform-20261207:end -->
+
+
+<!-- x03-consecutive-20261207:start -->
+### ConsecutiveAndThreeTermPowerfulNumbersUnderAnnouncedAbc
+Explicit consequences of the announced abc over Q for m-full numbers: three consecutive powerful numbers lie below tower(3,126)^8; fixed differences of m1-full and m2-full numbers are finite with explicit bound unless (m1,m2) = (2,2); coprime a+b=c with a, b, c of hyperbolic fullness type are all below tower(3,582)^1764, uniformly. Each finite/infinite boundary is exact, matching known infinite families (Pell, McDaniel, Nitaj-Cohn, Beukers). Written proof, not independently audited. [Package](ConsecutiveAndThreeTermPowerfulNumbersUnderAnnouncedAbc/)
+<!-- x03-consecutive-20261207:end -->
