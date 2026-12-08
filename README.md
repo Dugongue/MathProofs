@@ -7254,3 +7254,10 @@ From the announced effective Mordell theorem (heights linear in coefficient heig
 
 Degrees of maps from a closed 4-manifold to CP² are the values of its intersection form, so "is there a map of degree n" is a representation problem. Complexity table: indefinite forms are in P, smooth closed definite forms are in P except rank 2 (Donaldson), topological definite forms are in NP with every fixed rank in P (NP-hardness open), and smoothability of definite simply connected 4-manifolds is in NP ∩ coNP. Bounded definite 2-handlebodies, and closed smooth manifolds such as #kCP² with one prescribed area functional, give NP-complete and #P-complete problems. Written proof, not independently audited. [Package](MapsToTheComplexProjectivePlaneAndIntersectionFormComplexity/)
 <!-- cp2deg-20261207:end -->
+
+
+<!-- s2ext-20261207:start -->
+### ExtensionIntoTheTwoSphereWithOneTopCellIsNPHard
+
+Extending a map into S² over a 4-dimensional simplicial pair with one relative top cell is decidable (one quadratic equation) but NP-hard, already with top relative cohomology Z. The proof is a polynomial-size simplicial realisation of any unary-coefficient quadratic; counting the realised pullback classes is #P-hard, and the CP² analogue is NP-hard too. Dimension ≤ 3 is in P; NP membership of the one-top-cell case is open and would follow from single quadratic Diophantine equations being in NP. Written proof, not independently audited. [Package](ExtensionIntoTheTwoSphereWithOneTopCellIsNPHard/)
+<!-- s2ext-20261207:end -->
