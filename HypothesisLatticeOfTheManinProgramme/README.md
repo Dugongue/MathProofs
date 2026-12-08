@@ -84,7 +84,7 @@ Consequences. L2 plus abc_eff implies the boldest arithmetic conjecture of the l
 | Thue of fixed degree d in NP | open | {abc_K on fields of degree ≤ d(d−1)(d−2)} | `ec1326f` Thm 6 |
 | BLIN_2 NP-complete | NP-hard; NP on 6 of 8 branches | {PolyThue} | CubicThue… Thm 3 |
 | Pell branch of BLIN_2 in NP | — | ∅ | Lagarias; `c7a092c` |
-| coNP certificates or drops below NP for polynomial families; NP-hardness of Mordell curves, Thue, S-units | open | **none** | `db91ea4` |
+| coNP certificates or drops below NP for polynomial Diophantine families; NP-hardness of Mordell curves, Thue, S-units | open | **none** | `db91ea4`. Outside Diophantine families, ineffective abc puts squarefree values of polynomials in NP ∩ coNP (`d59fd09`) |
 | No Siegel zeros (imaginary quadratic) | open | {GRH} or {abc_K with field-independent constant} | Granville–Stark |
 | Nullstellensatz in AM | PSPACE | {GRH} | Koiran |
 
@@ -123,7 +123,7 @@ Each hypothesis in the lattice is an arithmetic statement, and so is any finite 
 | 15 | tensor strict (`a15279c`) / tensor = join (`930e733`) | **a15279c wrong**; corrected |
 | 16 | 0-or-0′ for finite-type commutative data (`0eeaddc`) / countable products Π⁰₂-complete (`930e733`) / ineffective abc ≤_T m(ε) (`19ca9cf`) | consistent: products are not of finite type, and m(ε) concerns a hypothesis, not a problem |
 | 17 | compact witness ⇒ Π⁰₁ (`aa8f85e`) / products of finite prime fields Π⁰₁-complete (`930e733`) | consistent (same fact) |
-| 18 | slack law, abc stops at genus one and G_m (`c7e14e1`) / length-three law, the three-term key (`8d55ded`) / Euclidean ≡ G1 (`cffdd89`) | consistent: abc moves the length-three wall to signature χ ≥ 1, i.e. slack ≤ 0 |
+| 18 | slack law, abc stops at genus one and G_m (`c7e14e1`) / length-three law, the three-term key (`8d55ded`) / Euclidean ≤_T G1 (`cffdd89`) | consistent: abc moves the length-three wall to signature χ ≥ 1, i.e. slack ≤ 0. "Euclidean ≡ G1" as written in summaries is not established, only ≤ (`174198e`) |
 | 19 | "global cuboid needs BL" (`16a61e1`) | consistent as a necessary input; a decision procedure needs an effective exceptional set as well |
 | 20 | QS(4) ≡_tt Γ ⊕ Δ (`7c6bb1b`) / QS(4) Σ closed (`16a61e1`) / Γ needs one Sha bound (`673fef7`) | consistent; with Prop. 3, QS(4) reduces to Δ |
 | 21 | level-two conjecture (`8d55ded`) / PAC fragment jumps (`96aad9b`, `c121a09`) | consistent: the conjecture is stated for finitely generated data |

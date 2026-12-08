@@ -2,6 +2,8 @@
 
 **Status: conditional on abc over Q. Explicit bounds use abc with an explicit constant C(ε). Decidability uses effective abc over Q (abc_Q^eff). Statements marked unconditional use no form of abc. Informal, not independently audited.** The finiteness statements in Theorems 1 and 2 are classical consequences of abc (Fermat–Catalan and Pillai type). What is new is the explicit uniform form, the decidability trichotomy, and the crossing with the read-out and length-three laws of this repository.
 
+> **Note (2026-12-08).** "The genus-one oracle G1, i.e. finiteness of Sha" should read "the genus-one oracle G1, which is Turing-equivalent to computing Mordell–Weil ranks (`afb184d`). Finiteness of Sha, or the rank part of BSD, is a sufficient hypothesis for it." The Euclidean reduction is ≤_T only, as Theorem 3 states. Equivalence with G1 is not established: (2,4,4) is exactly the rank problem for y² = x³ + Dx, and the j = 0 side is open (`174198e`). Summaries elsewhere that write "Euclidean ≡ G1" should be read as ≤.
+
 ## The question
 
 The laws of the programme place the creation of undecidability at two keys (BilinearReadOutIgnitionLaw `2eb5f05`, LengthThreeClosingRelationLaw `8d55ded`):

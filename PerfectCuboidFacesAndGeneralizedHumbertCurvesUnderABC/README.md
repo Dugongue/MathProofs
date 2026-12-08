@@ -2,6 +2,8 @@
 
 **Status: conditional on effective abc over Q (with an explicitly computable constant C(ε)) where marked "abc"; the geometry (§1–§3) and the rank-zero criterion (§4) are unconditional. Informal, not independently audited.**
 
+> **Correction (2026-12-08).** The heuristic in open question 2 ("all but about 1/32 of faces decided") overcounts. One of the five elliptic quotients, EB(a,b)^(−1), has positive rank for every face: the point (d², abd) has infinite order. So it never satisfies the criterion L(E,1) ≠ 0, at most four quotients can certify a face, and the heuristic becomes about 1/16, with correlated root numbers. A further quotient is the universal Z/2 × Z/8 family. See PerfectCuboidFaceQuotientsTwistPairsAndTorsion (`0d4c0fd`).
+
 ## Results
 
 | # | Statement | Hypothesis | Status |

@@ -1,6 +1,8 @@
 # The (Γ) core of QS(4): torsor descent semi-decides NO unconditionally, and full decidability needs only a Sha[2^∞] exponent bound — strictly weaker than Mordell–Weil generators
 
-Status: written proof, not independently audited. Informal mathematics. Worker W3 of the gamma-close-20261207 grind.
+Status: written proof, not independently audited. Informal mathematics.
+
+> **Correction (2026-12-08).** Two claims here are wrong as computability statements. (1) "Full decidability of (Γ) needs a uniform effective Sha[2^∞] exponent bound": only the "if" direction holds. Closing (Γ) is equivalent to computing Mordell–Weil ranks over Q, which also follows from the rank part of BSD with no Sha input. (2) "The bound B is strictly weaker than effective Mordell–Weil (generators)": for each curve, B, the rank and a set of generators are Turing-equivalent. The comparison is valid only for the size of height bounds (complexity), not for computability. See GenusOneLayerTuringEquivalencesAndHypothesisLadder (`afb184d`) and ManinLawsAndAbcCorrectionsLedger.
 
 ## 0. The question and what this note isolates
 
