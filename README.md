@@ -6922,3 +6922,10 @@ Conditionally on the announced abc over Q, every solution of r^2 - d t^2 = ±1 w
 ### GenericHyperbolicEquationsUnderAnnouncedHeights
 CONDITIONAL on the announced effective "hyperbolic implies Mordellic" statements (Alpöge and coauthor, Dec 2026; BombieriLangHeights, ProjectiveHeights.Hyperbolic and LogarithmicHeights.Hyperbolic), combined with the unconditional hyperbolicity theorems of Brotbek, Deng, Demailly and Brotbek–Deng. Consequences: H10 over Z, N, Q and every number field is decidable on a dense Zariski-open set of polynomials of degree d ≥ ⌊(e(N−1))^{2N}/3⌋ in N unknowns, for every N. General forms of high degree satisfy a many-variable Thue theorem (F(x) = m has finitely many computable solutions, with a radical height bound). Superelliptic equations y^d = f(x_1..x_n) have computable rational points. The open band of shapes left without a generic decision procedure is mapped. Written proof, not independently audited. [Package](GenericHyperbolicEquationsUnderAnnouncedHeights/)
 <!-- v01-hyperbolic-20261207:end -->
+
+
+<!-- m04-maninslices-20261207:start -->
+### ManinBilinearSystemsCurveSlices
+
+Manin's Q-BLIN(B) systems carry a free G_m-action, so solution sets are stratified by quotient dimension qdim. Using Alpöge's announced effective Mordell theorem (EffectiveMordell.lean `Plane`), rational solvability with qdim <= 1 is <=_T RANK(Q) for every B, and Turing-equivalent to RANK(Q) for B = multiplication (BL_Q(mult) and BL_Z(mult) are m-equivalent to H10(Q), H10(Z) with qdim = dim). Over Z, using `AllDegrees.Siegel` (EffectiveMordellSharp.lean), the qdim <= 1 slice is decidable for every B up to one explicit Pell-recurrence divisibility residue; thresholds 1 <= d*_Z(mult) <= 10. Written proof, not independently audited. [Package](ManinBilinearSystemsCurveSlices/)
+<!-- m04-maninslices-20261207:end -->
