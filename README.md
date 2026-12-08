@@ -8130,3 +8130,9 @@ A precisely stated Kodaira–Spencer axiom over number fields (finite local calc
 
 Tests precise constructions of an "absolute self-product" with Adams Frobenii q -> q^m and a derivation N with N F_m = m F_m N (Habiro line, Borger torus, Tate curve over Z((q))). Proves that a Frobenius family regular at a fixed point has commuting fibre Frobenii, which H^1 of an elliptic curve over Q does not admit on any positive-density set of primes (non-CM), so the diagonal q = 1 must be a leg; the only Adams-compatible derivation is theta (transversal to the diagonal); Adams-fixed q-deformations have torsion Kodaira-Spencer class; the trace axiom on the Habiro line is a Farey identity with no RH content. abc and ERH remain open. Written argument, not independently audited. [Package](AdamsFixedPointsForceLegs/)
 <!-- adams-legs-20261207:end -->
+
+
+<!-- buium-wieferich-20261207:start -->
+### BuiumGluingWieferichObstruction
+Tests Buium's p-derivations as an arithmetic Kodaira–Spencer datum for abc, as predicted by a reconstruction of the December 2026 announcement (statements only). The local axioms hold exactly at every unramified prime, the datum vanishes only at roots of unity, and it is missing exactly at ramified primes (where log|D_K| must come from); but the glued degree over Q equals log c − log rad(abc) plus a weighted Wieferich sum, so the degree formula is equivalent to abc strengthened by finiteness of Wieferich primes in every base, killed if base-2 Wieferich primes are infinite, and discarding the Wieferich zeros returns abc itself. abc remains open. Written proof, not independently audited. [Package](BuiumGluingWieferichObstruction/)
+<!-- buium-wieferich-20261207:end -->
