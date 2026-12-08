@@ -217,3 +217,10 @@ Complete method-by-method map of decidable subfamilies of the (Σ) core of QS(4)
 ### QS4SigmaCoreAbcEffectiveMordellSiegel
 The conditional theorem for the (Σ) core of QS(4), written out: an explicit/effective abc conjecture implies (Σ) is decidable for every genus g ≥ 2 (hence genus ≤5), via Belyi + Elkies' "ABC implies Mordell" — the Riemann–Hurwitz ramification surplus 2g−2>0 is the only genus input — with height functoriality through the computable normalisation turning the Mordell bound into an explicit box in Z^4. Effective Mordell alone suffices since C(Z) ⊆ C̄(Q); no separate effective Siegel is needed. Assembled with the census and method-map companions into a layered statement: (Σ) is unconditional on the Runge and hyperelliptic strata, conditional on Sha-type rank finiteness on the Chabauty strata, and needs abc only on the high-rank canonical genus-5 stratum. Sharpens Corollary 2 of the parent package. Written proof, not independently audited. [Package](QS4SigmaCoreAbcEffectiveMordellSiegel/)
 <!-- sigma-abc-siegel:end -->
+
+
+<!-- sums-two-squares-germs-20261207:start -->
+### SumsOfTwoSquaresOfDifferentiableGermsInThePlane
+
+Hilbert's tenth problem for C^k germs at 0 in R^2: the equation y1^2 + y2^2 = f(x) is solvable iff f >= 0 near 0, for every k including smooth and analytic, so it is decidable; the same holds for every quadratic equation in two unknowns with non-degenerate quadratic part. The proof is the classical fact that non-negative two-variable analytic germs are sums of two squares, proved here in full. For binary quartic forms the answer depends on k: y1^4 + y2^4 = (x1^2 + x2^2)^2 has a continuous but no C^1 solution. Written proof, not independently audited. [Package](SumsOfTwoSquaresOfDifferentiableGermsInThePlane/)
+<!-- sums-two-squares-germs-20261207:end -->
