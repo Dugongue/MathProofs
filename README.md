@@ -7406,3 +7406,9 @@ Answers two questions of Bugeaud and Nguyen on the convergents p_k/q_k of a real
 ### PolynomialPackingFunctionsOnPlanarLatticeSectors
 Unconditionally, no quadratic polynomial packs the lattice points of the plane, of any half-plane through 0, or of a non-convex sector with algebraic boundary slopes; on convex sectors a degenerate quadratic part forces rational rays, so sectors with algebraic irrational rays carry no quadratic packing polynomial (Brandt–Gjaldbæk Question 4 for algebraic rays). With the announced Sectors and Fueter–Pólya statements (Alpöge and coauthor, Dec 2026, without proof) this classifies packing polynomials of every degree on all planar sectors except those with a transcendental boundary slope. Written proof, not independently audited. [Package](PolynomialPackingFunctionsOnPlanarLatticeSectors/)
 <!-- s-sectors-20261207:end -->
+
+
+<!-- r-arakelov-20261207:start -->
+### ArakelovSlopesOfAnnouncedHeightAndParshinInequalities
+The announced sharp height conjecture and Parshin-type arithmetic BMY inequalities (Alpöge and coauthor, Dec 2026, statements without proof) have slopes g/2, 2g-2 and 4g+2. The SlopeSharp clause is proved unconditionally with powers of Frey curves. The three slopes satisfy Noether's identity and transcribe function-field theorems (Arakelov, slope inequality). The only gap between the two statements for Jacobians is the archimedean delta invariant. The height statement gives isogeny degrees polylogarithmic in the conductor. Written proof, not independently audited. [Package](ArakelovSlopesOfAnnouncedHeightAndParshinInequalities/)
+<!-- r-arakelov-20261207:end -->
