@@ -7211,3 +7211,9 @@ Counting natural solutions of x^2 + by = c (the Manders-Adleman equation) is #P-
 
 Every TFNP problem is equivalent, with a bijection of solutions, to finding a box zero of a fixed polynomial, so each standard TFNP class has a complete problem given by one polynomial. Translating witnesses between two Diophantine representations of the same set is exactly as hard as TFNP, already for the set of all inputs; natural total Diophantine problems are catalogued with their known classes, and the seed placing Pell in a TFNP class is killed (exponentially long least solutions). Written proof, not independently audited. [Package](TotalDiophantineSearchProblems/)
 <!-- logic-tfnp-20261207:end -->
+
+
+<!-- count-perm-20261207:start -->
+### PermanentAsAParabolaPointCount
+For a 0/1 matrix A, perm(A) is the number of integer points (x, y) with 0 <= x < 2^h of x^2 - b y = P(A), where b and h depend only on n and P is an explicit quadratic polynomial in the entries; every #P function on the Boolean cube factors the same way. On the cube the permanent is a fixed square-root-counting functional composed with a degree-2 map. Written proof, not independently audited. [Package](PermanentAsAParabolaPointCount/)
+<!-- count-perm-20261207:end -->
