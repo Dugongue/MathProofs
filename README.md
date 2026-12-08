@@ -7615,3 +7615,10 @@ Random Manin bilinear systems at a fixed shape, coefficients in a height box. Fo
 ### MapDegreesToCP2FromRandomDefiniteFourManifolds
 For a random closed definite topological 4-manifold (form drawn from the Siegel mass distribution on unimodular lattices of rank m), the degrees of maps to CP² are {0} together with essentially every integer above m/(2πe), with no positive degree below (1−ε)m/(2πe); the cutoff itself is Sardari's theorem, and an elementary second-moment proof covers all parities. Smoothability has probability exp(−Ω(m² log m)) by Donaldson, so on average the smooth and topological degree sets disagree on an initial segment of length about m/(2πe); the degree question is coarsely decidable in linear time outside an O(log m) window, while errorless heuristics remain open. Written proof, not independently audited. [Package](MapDegreesToCP2FromRandomDefiniteFourManifolds/)
 <!-- cp2rand-20261207:end -->
+
+
+<!-- hasse-dens-20261207:start -->
+### IntegralHasseFailureDensitiesForPellAndProductFamilies
+
+A census of integral Hasse failures among locally solvable instances of Manin families. Failures have density zero for a fixed Pell-type form (known) and density α ≈ 0.419 on the negative-Pell slice (Koymans–Pagano), all Brauer–Manin. In the product × Pell stratum the failure density is (1 − 4^{-e})/12, explained by quaternion and descent Brauer–Manin classes. The definite quadric family has failure density 1 above b ≈ √A, and those failures are not Brauer–Manin. Density zero in the full two-parameter Pell box is left as a conjecture. Written proof, not independently audited. [Package](IntegralHasseFailureDensitiesForPellAndProductFamilies/)
+<!-- hasse-dens-20261207:end -->
