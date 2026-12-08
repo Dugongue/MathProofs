@@ -7565,3 +7565,9 @@ Barrier theorem for special-linear tensor isomorphism: in a query model containi
 ### TwoCommutativeModeTensorDeterminants
 When two of the three modes carry covariant finite point data with commutative semisimple point-fixing algebras (any degrees), special-linear tensor isomorphism reduces to ordinary tensor isomorphism over a fixed finite field in deterministic polynomial time: the torus coset search of the one-mode framework becomes linear algebra over an étale multiplier algebra plus one generator-free multiplicative system. Applies to Galois-twisted code tensors, whose ordinary isomorphism contains monomial code equivalence. Open Question 1.9 remains open. Written proof, not independently audited. [Package](TwoCommutativeModeTensorDeterminants/)
 <!-- twocomm-20261207:end -->
+
+
+<!-- lensdeg-20261207:start -->
+### DegreeSetsOfRandomThreeManifoldsOntoLensSpaces
+For a Dunfield–Thurston random 3-manifold M and an odd prime p, the degree set D(M, L(p,q)) is pZ, pZ plus one square class, or Z, according to the rank of the exponent-p block of the linking form. The limiting probabilities are η_p H(1/p), η_p(G − H)(1/p) and 1 − η_p G(1/p), where G, H are the Rogers–Ramanujan functions and η_p = ∏(1+p^{-j})^{-1}; a degree-one map onto L(p,q) exists with limiting probability 1 − η_p(G+H)(1/p)/2. Targets with b₁ > 0 generically receive only degree 0. Written proof, not independently audited. [Package](DegreeSetsOfRandomThreeManifoldsOntoLensSpaces/)
+<!-- lensdeg-20261207:end -->
