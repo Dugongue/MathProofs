@@ -8111,3 +8111,9 @@ A ladder of functional (Boolean-cube) lower-bound statements for the Hamiltonian
 ### HexagonMethodOnTheBooleanCube
 A step-by-step survival table for the Hexagon VP ≠ VNP proof when "the circuit computes HC" is weakened to agreement on the Boolean cube, a small grid, or the cube with polynomial degree. The spectral/CAT(0) part, the field reduction and the substitution steps survive. Both steps that read inside the circuit are erased by a fixed input substitution on every finite grid, for every substitution-closed circuit class. Vertex-table repairs are refuted in the flat case. Degree ≤ m functional circuits for HC_m remain open. Written proof, not independently audited. [Package](HexagonMethodOnTheBooleanCube/)
 <!-- meth-cube-20261207:end -->
+
+
+<!-- twisted-stepanov-erh-20261207:start -->
+### TwistedStepanovBoundsEquivalentToERH
+The arithmetic version of Bombieri's twist step: for L/Q Galois, one-sided prime-count bounds at exponent θ for every Chebotarev class are equivalent to ζ_L being zero-free (and all Artin L-functions of L/Q holomorphic) on Re s > θ; the base of the twist step is Q itself, using only ζ(σ) < 0 on (0,1). Untwisted bounds for all fields follow from "ERH except real zeros" and can never exclude Siegel zeros, so a Stepanov-type proof of ERH must bound the twisted counts. ERH itself remains OPEN; written argument, not independently audited. [Package](TwistedStepanovBoundsEquivalentToERH/)
+<!-- twisted-stepanov-erh-20261207:end -->
