@@ -175,3 +175,9 @@ Index of the nine packages crossing the catalogue of conditional literature disc
 ### PlainLanguageSufficesUnderOrderBounds
 Under an order bound the units are e^p with deg p bounded, so the exponential family {(c, e^{cz})} is Diophantine from z alone and named exponentials add nothing. Running the existing line constructions with an unknown nonzero period (lines at (1/k)Z, data certified by four squares) shows that Hilbert's tenth problem over entire functions on C^2 of order at most rho (any type) in the plain language {z_1, z_2} is Sigma^1_1-complete, and Sigma^0_2-complete under finite-type bounds; finite order, all entire functions and the one-variable level stay open. Written proof, not independently audited. [Package](PlainLanguageSufficesUnderOrderBounds/)
 <!-- plain-language-order-bounds-20261207:end -->
+
+
+<!-- qs4-gamma-analytic-rank-20261207:start -->
+### GammaCoreDecidableInAnalyticRankAtMostOne
+The QS(4) genus-one core (Γ) — rational points on a smooth genus-one quartic E_0 ⊂ P^3 in prescribed residue classes mod D — is proved **unconditionally** decidable whenever J = Jac(E_0) has analytic rank 0 or 1. Analytic rank 0 is a decidable test (L(J,1)/Ω ∈ Q via modular symbols); analytic rank 1 is certifiable with a non-torsion Heegner point (Gross–Zagier). In both cases Sha(J/Q) is finite by a theorem (Kolyvagin; Rubin for CM rank 0) and Mordell–Weil generators are effectively computable, so the parent package's Sha[2^∞]-finite hypothesis is discharged; existence E_0(Q)≠∅ is then decided by terminating descent and the congruence filter of qs4-gamma-filter-20261207 finishes the problem. Only the cited theorems (modularity, Gross–Zagier, Kolyvagin) are used — no conjecture. CM and small-conductor curves are subsumed; analytic rank ≥ 2 is not covered. Written proof, not independently audited. [Package](GammaCoreDecidableInAnalyticRankAtMostOne/)
+<!-- qs4-gamma-analytic-rank-20261207:end -->

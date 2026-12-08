@@ -1,0 +1,14 @@
+Add GammaCoreDecidableInAnalyticRankAtMostOne: unconditional (Gamma) in analytic rank <= 1
+
+Removes the parent package's Sha(Jac E_0)[2^infty]-finite hypothesis for the
+QS(4) genus-one congruence core (Gamma) on the subfamily where Jac(E_0) has
+analytic rank 0 or 1. Analytic rank 0 is decidable (rational L(J,1)/Omega via
+modular symbols); analytic rank 1 is certifiable by a non-torsion Heegner point
+(Gross-Zagier). Kolyvagin (and Rubin for CM rank 0) then give finite Sha and
+effective Mordell-Weil, discharging the hypothesis; the congruence filter of
+qs4-gamma-filter-20261207 finishes. Only modularity, Gross-Zagier and Kolyvagin
+are used -- no conjecture. CM and small-conductor curves subsumed.
+
+Written proof, not independently audited. Informal mathematics.
+
+Co-Authored-By: Claude Opus 4.8 <noreply@anthropic.com>
