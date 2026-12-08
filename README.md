@@ -8003,3 +8003,9 @@ Binary quadratic Diophantine equations over Z are NP-hard under Las Vegas reduct
 ### RankOfDiophantineCircuitEncodings
 The rank of a parsimonious Diophantine encoding of a threshold circuit is an artefact of the encoding: the natural gate-by-gate system has strength 1 and Birch singular codimension at most 2 independent of depth, while aggregation plus diagonal dominance gives, for every circuit, a single quadratic equation with nonsingular top form of any signature (at exponential coefficient height). Hence counting zeros of polynomials with nonsingular top form in a fixed box is #P-complete, so a rank dichotomy cannot exploit TC0 structure; local densities of the high-rank encoding are featureless at good primes, and literal low-rank recursion is brute force. Written proof, not independently audited. [Package](RankOfDiophantineCircuitEncodings/)
 <!-- rank-encodings-20261207:end -->
+
+
+<!-- boolean-sphere-20261207:start -->
+### BooleanSphereCircleMethodOvershoot
+The equation sum(v_i^2 - v_i) = 0 has exactly the 2^N Boolean zeros, height 1 and a nonsingular top form, yet the Birch-Schmidt main term is 0 and the inhomogeneous Hardy-Littlewood main term is (4/sqrt(pi N))(pi e/2)^{N/2}, exceeding 2^N by (pi e/8)^{N/2}. Indefinite quadratic top forms with both inertia indices at least 2 cannot enforce Booleanity outside a box (every zero lies on a line of zeros). High rank does not make the main term accurate at bounded height. Written proof, not independently audited. [Package](BooleanSphereCircleMethodOvershoot/)
+<!-- boolean-sphere-20261207:end -->
