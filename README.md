@@ -7374,3 +7374,10 @@ The announced asymmetric three-set Erdős–Szemerédi statement (Alpöge and co
 ### UniformAndreOortCountsInModularProductsAndSchottkyLocus
 Specialising the announced effective Zilber-Pink statement for pure Shimura data (Alpöge and coauthor, Dec 2026, statement without proof) to Y(1)^n and A_4: every variety in C^n of degree at most e in each variable has at most ack(22, 6(e+1)+max(3n,n!)+1) CM points off positive-dimensional special subvarieties, uniformly in coefficients and field of definition; the same bound counts unlikely intersections on curves (uniform Habegger-Pila). On the genus-4 Schottky locus all but ack(22,45) CM points lie on special subvarieties inside it. Written proof, not independently audited. [Package](UniformAndreOortCountsInModularProductsAndSchottkyLocus/)
 <!-- r-uniformao-20261207:end -->
+
+
+<!-- p-brumer-20261207:start -->
+### EllipticCurvesOfFixedConductorUnderAnnouncedClassGroupBounds
+
+From the announced l-torsion bounds for class groups: the Brumer-Silverman conjecture (at most C_eps q^eps elliptic curves over Q of conductor q, also over number fields), integral points on y^2=x^3+Ax+B at most C_eps |Delta|^eps, and, combined with the announced Szpiro inequality, rank E(Q) <= 3 omega(6N) + eta log N + C(eta), i.e. rank << log N/log log N without any hypothesis on L(E,s). The implications are known; the status change and the explicit Szpiro combination are new. Written proof, not independently audited. [Package](EllipticCurvesOfFixedConductorUnderAnnouncedClassGroupBounds/)
+<!-- p-brumer-20261207:end -->
