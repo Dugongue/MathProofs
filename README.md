@@ -7419,3 +7419,9 @@ The announced sharp height conjecture and Parshin-type arithmetic BMY inequaliti
 
 The Compositum clause of the announced Dedekind statement is Brauer's problem (zeta(KM)zeta(K cap M)/(zeta(K)zeta(M)) entire). A one-line lemma (multiplicity dim V^J - dim(V^H1 + V^H2) >= 0) shows it follows from Artin's conjecture, so the announced Dedekind statement is redundant given announced Artin holomorphy, and proves Brauer's problem unconditionally whenever the Galois closure group is an M-group (e.g. supersolvable). Given the announced ERH, Artin, Dedekind and Brauer reduce to holomorphy on the critical line (Heilbronn characters); coverage audit of classical GRH-conditional theorems. Written proof, not independently audited. [Package](BrauerCompositumProblemAndAnnouncedAnalyticStatements/)
 <!-- p-brauer-20261207:end -->
+
+
+<!-- mq-dictionary-20261207:start -->
+### BoundedBilinearSystemsAsStructuredQuadraticSystems
+A B-system is the bilinear system with Kronecker coefficient tensor a⊗B: an oil-and-vinegar system with public oil spaces, literally the Kipnis-Shamir MinRank modelling for scalar B, and its equivalence problem is matrix code equivalence (B plays no role; the centre is shared by all B-systems). Over F_q, one-sided underdetermination (rho·r >= s·p' + k) and overdetermination (rank r^2) are solved by linear algebra; the middle window is left as a conjecture with attack costs. Written proof, not independently audited. [Package](BoundedBilinearSystemsAsStructuredQuadraticSystems/)
+<!-- mq-dictionary-20261207:end -->
