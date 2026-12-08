@@ -6880,3 +6880,9 @@ Using Alpöge's announced effective Mordell theorem (EffectiveMordell.lean `Plan
 ### ConsecutiveAndThreeTermPowerfulNumbersUnderAnnouncedAbc
 Explicit consequences of the announced abc over Q for m-full numbers: three consecutive powerful numbers lie below tower(3,126)^8; fixed differences of m1-full and m2-full numbers are finite with explicit bound unless (m1,m2) = (2,2); coprime a+b=c with a, b, c of hyperbolic fullness type are all below tower(3,582)^1764, uniformly. Each finite/infinite boundary is exact, matching known infinite families (Pell, McDaniel, Nitaj-Cohn, Beukers). Written proof, not independently audited. [Package](ConsecutiveAndThreeTermPowerfulNumbersUnderAnnouncedAbc/)
 <!-- x03-consecutive-20261207:end -->
+
+
+<!-- v01-manyunknowns-20261207:start -->
+### IntegralPointsInManyUnknownsUnderAnnouncedLangVojta
+CONDITIONAL on the announced effective Lang–Vojta statement (Alpöge and coauthor, Dec 2026; BombieriLangHeights, LogarithmicHeights.Special). Integral points on any log-general-type affine variety are, beyond an explicit height bound, confined to a computable proper closed subset that does not depend on the number field or S. Iterated, this gives a computable exceptional set for every affine W. For every n, H10 in n unknowns over Z (or N) is decidable iff integral points on non-log-general-type varieties of dimension 2..n−1 in A^n are. Degree thresholds: smooth-at-infinity hypersurfaces are log general type iff d ≥ n+1, but from 5 unknowns on such hypersurfaces can contain the sums-of-three-cubes surface. Written proof, not independently audited. [Package](IntegralPointsInManyUnknownsUnderAnnouncedLangVojta/)
+<!-- v01-manyunknowns-20261207:end -->
