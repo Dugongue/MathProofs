@@ -7761,3 +7761,9 @@ Approximate tensor isomorphism under rank distance (is T within tensor rank k of
 ### ManinSolvabilityVersusTensorIsomorphism
 Box-solvability of Manin bilinear systems (NP-complete for every fixed form) Turing-reduces to tensor isomorphism over F_q only if PH collapses to its second level, since TI over F_q is in NP and coAM; it is Karp-equivalent to bounded-height integral TI given the companion NP-completeness result, and unbounded Manin solvability reduces to no decidable TI variant. The exact-orbit-count template does not reach tensor orbit-closure intersection. Written proof, not independently audited. [Package](ManinSolvabilityVersusTensorIsomorphism/)
 <!-- orb-manin-vs-ti-20261207:end -->
+
+
+<!-- func-fq-20261207:start -->
+### RandomBoundedDegreeSystemsOverFiniteFieldPolynomialRings
+Solution counts and solvability probabilities for random polynomial systems over F_q and for random degree-bounded instances of Hilbert's tenth problem over F_q[z]. The package gives an exact mean count over F_q[z] and exact second moments for dense systems. As q → ∞ at fixed degrees, square systems have a number of F_q-solutions distributed like the fixed points of a random permutation of Π d_i letters (monodromy is the full symmetric group), so they are solvable with probability ≈ 1 − 1/e. Over F_q[z] this gives a large-q trichotomy, with no zero–one law, in contrast to the complex case. Written proof, not independently audited. [Package](RandomBoundedDegreeSystemsOverFiniteFieldPolynomialRings/)
+<!-- func-fq-20261207:end -->
