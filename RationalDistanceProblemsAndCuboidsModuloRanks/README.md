@@ -20,9 +20,10 @@ RANK(Q): the oracle "given an elliptic curve E/Q, return rank E(Q)", as in the r
 | 4 | Exact threshold: r = 4 is the least number of centres at which "non-empty ⇒ dense" fails; for r ≤ 3 the counting ladder of J(S) has only the values 0 and ∞ (r = 3) or ∞ (r ≤ 2); for r ≥ 4 J(S) is never dense and all counting questions ("≥ k", "exactly k", "infinite") are decidable relative to RANK(Q) (instead of the Π₂/Σ₂ levels of general Diophantine counting) | PROVED (from 1–3) |
 | 5 | The same statements over every number field F (Q ∈ F², distances in F), relative to RANK(F) | PROVED, same conditions |
 | 6 | Perfect cuboid: there are an explicit height bound B and an explicit finite list of curves C_1, …, C_m of geometric genus ≤ 1 on the cuboid surface such that a perfect cuboid exists iff one exists of height ≤ B, or some C_j not contained in the degenerate locus abc·d₁d₂d₃ = 0 has a non-degenerate rational point. So existence is one finite search plus finitely many Mordell–Weil questions about explicit curves | PROVED, CONDITIONAL on BombieriLangHeights `ProjectiveHeights.Special` |
+| 8 | Integral version, no oracle: for r ≥ 4 centres in O_{F,S}² containing four in CTZ general position, the points Q ∈ O_{F,S}² with all |Q − P_i| ∈ O_{F,S} form a computable set (finite, or a computed finite set plus explicitly parametrised genus-0 families), uniformly in (F, S, centres); no rank oracle is needed | PROVED, CONDITIONAL on the announced BombieriLangHeights (`LogarithmicHeights.Special`), via PointsOffSpecialSubvarietiesDecidable Result 3 |
 | 7 | Uniform version: "every 4-subset of S in general position" can be replaced by "S contains one such 4-subset"; extra centres only cut the curves C_j by further square conditions, handled curve by curve | PROVED, same conditions |
 
-Nothing here makes either question decidable outright: genus-one curves remain, and no announced statement computes ranks.
+For rational points nothing here makes either question decidable outright: genus-one curves remain, and no announced statement computes ranks. The integral version (Result 8) is decidable outright.
 
 ## Known versus new
 

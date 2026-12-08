@@ -65,4 +65,14 @@ It is a geometrically irreducible surface of general type (van Luijk 2000; Beuke
 - Could X_S for r ≥ 4 fail to be of general type for some configurations? Yes (e.g. collinear or concyclic centres may degenerate the cover); Result 3 is stated only for the CTZ general-position configurations, and only one such 4-subset is needed.
 - Does [PO] really give curves *on W* rather than on a model? [PO] is stated for affine W ⊂ A^M with the exceptional locus cut out by explicit polynomials, so the C_j are explicit curves in A^6.
 - The use of RANK hides the genus-one existence problem; [TU] reduces it to Mordell–Weil computations using period = index for elements of Sha (quoted there). This is the weakest inherited step.
-- No claim of decidability without the oracle is made.
+- For rational points no claim of decidability without the oracle is made; the oracle-free claim is only for the integral version (Section 7).
+
+## 7. Result 8 (integral version)
+
+Let V = X_{S_4} ⊂ A^6 (affine), with centres in O_{F,S}². The integral points of the problem are the points of V(O_{F,S}): if x, y and all distances are S-integral, so are the z_i, and conversely.
+
+*V is of log general type.* Take a resolution Ṽ of a projective closure of V with reduced simple-normal-crossing boundary D̃ (the complement of the preimage of V). Since D̃ is effective, κ(K_Ṽ + D̃) ≥ κ(K_Ṽ) = 2: Ṽ is birational to X_{S_4}, which is of general type [CTZ], and Kodaira dimension is a birational invariant. By Lemma 1.1, V is geometrically irreducible, so V is its only subvariety of dimension ≥ 2.
+
+*Decision.* [PO] Result 3 (conditional on `LogarithmicHeights.Special`) gives V(O_{F,S}) = (finite computed set) ∪ (S-integral points on finitely many computed curves of genus 0 with ≤ 2 places at infinity). The latter are classical (Poulakis–Voskos, Alvanos–Bilu–Poulakis): existence is decidable and infinite families are parametrised. Extra centres cut each such curve by further square conditions. The resulting cover curves are either again of genus 0 with ≤ 2 places at infinity (classical) or hyperbolic, and then their S-integral points are finite and computable by the announced effective Siegel theorem (EffectiveMordellSharp, `AllDegrees.Siegel`). No rank oracle enters, because no rational-point question on a complete genus-one curve occurs. ∎
+
+Remark. For r = 3 the K3 surface X_S has κ = 0, and the argument gives only κ̄ ≥ 0; the integral question for three centres is not settled here.
