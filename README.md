@@ -6942,3 +6942,9 @@ Conditional on the announced UniformBombieriLang statement (Alpöge and coauthor
 ### SharpMordellInFamiliesSterilityAndPellParameters
 Specialising the announced Sharp Mordell height bound (Alpöge and collaborator, announced December 2026; full proof not yet public) to a family of curves bounds fibre points by the truncated counting function of the parameter. Combined with the canonical class inequality, this can prove finiteness on a fibred surface only when the parameter orbifold is hyperbolic, and then the parameters are already finite. So product × Pell and other Pell-parameter, integer-parameter and S-unit-parameter strata are untouched. Pell values that are m-th powers (m ≥ 2) are bounded polynomially in d, uniformly in m: log y ≤ (3/4+ε) log d + C for m ≥ 3. Written proof, not independently audited. [Package](SharpMordellInFamiliesSterilityAndPellParameters/)
 <!-- m03-sterility-20261207:end -->
+
+
+<!-- v03-bddeg-20261207:start -->
+### BoundedDegreePointsAndDensityDegreeSetsOfHypersurfaces
+Checks that the bounded-degree clause of the announced BombieriLangHypersurface statement follows from its height clause with the announced constants (the first size term exactly pays for the exceptional polynomials), so the two are consistent. Conditionally: points of bounded degree and discriminant lie on explicit hypersurfaces, and rational line sections of general-type hypersurfaces cut out fields whose discriminant grows like a power of the line height outside an explicit divisor. Unconditional density-degree constructions for hypersurfaces, and a higher-dimensional Debarre-Klassen conjecture left open. Written proof, not independently audited. [Package](BoundedDegreePointsAndDensityDegreeSetsOfHypersurfaces/)
+<!-- v03-bddeg-20261207:end -->
