@@ -7480,3 +7480,9 @@ Random bounded bilinear systems modulo a prime Q: the expected number of box sol
 ### HidingRingCircuitsInBilinearSystemsGivesNoTrapdoor
 Masking a centre-compiled ring circuit inside a B-system can only use matrix code equivalence (the left/right bipartition is public, so there is no hidden oil space), and every compiled row has rank at most 2, with low-rank flattenings at non-frame unknowns, unlike random matrix codes. A Goubin-Courtois kernel search then removes the mask in q^{O(1)} time under the standard MinRank genericity heuristic, so the compiler gives no UOV-like trapdoor in that regime. Written proof, not independently audited. [Package](HidingRingCircuitsInBilinearSystemsGivesNoTrapdoor/)
 <!-- mq-trapdoor-20261207:end -->
+
+
+<!-- sis-module-20261207:start -->
+### ModuleSISFromMultiplicationAndTraceMaps
+The module structure carried by a bilinear SIS hash is the left centroid of B, which lies in the centre of the adjoint ring but can be much smaller. Trace forms of orders have a large centre yet give unstructured Ajtai SIS. Multiplication maps of orders give module-SIS (known worst-case reductions of Lyubashevsky–Micciancio, Peikert–Rosen, Langlois–Stehlé), and reducible defining polynomials collapse the dimension. Non-maximal orders and matrix algebras reduce to the maximal or scalar case. Written proof, not independently audited. [Package](ModuleSISFromMultiplicationAndTraceMaps/)
+<!-- sis-module-20261207:end -->
