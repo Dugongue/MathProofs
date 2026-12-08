@@ -199,3 +199,9 @@ The concurrence-degree wall for *infinite* point–line configurations. Transfer
 ### SelmersCubicOverCyclicCubicFields
 Reduces the question whether Selmer's curve 3x^3+4y^3+5z^3=0 has a point over a cyclic cubic field to an explicit, equivalent pair of cube conditions in Q(sqrt(-3)): every cubic point is a line cut, and a line gives a cyclic field iff a K3 double plane over the dual sextic has a rational point. The K3 has no local obstruction, and any such field forces Mordell-Weil rank at least 2 for the Jacobian; existence remains open. Written proof, not independently audited. [Package](SelmersCubicOverCyclicCubicFields/)
 <!-- selmer-cyclic-cubic-20261207:end -->
+
+
+<!-- sigma-genus-census:start -->
+### QS4SigmaCoreGenusCensus
+Genus and gonality census of the (Σ) core of QS(4) (the hardest core of `QuadraticSystemsInFourUnknownsThreeHardCores`, `3fac23e`): the geometrically irreducible affine curves of geometric genus 2–5 arising as quadratic-system components have degree d ∈ {6,7,8}, arithmetic genus pinned by liaison through a CI(2,2,2) to the Castelnuovo maxima (2,3,5), and geometric genus g = p_a − δ. The realised (d,g,gonality) strata are enumerated; the smooth degree-8 curve is forced to be the canonical genus-5 complete intersection of three quadrics of gonality exactly 4 — the single hard kernel of the core, every other stratum being hyperelliptic, trigonal, or Runge at infinity. Written proof, not independently audited. [Package](QS4SigmaCoreGenusCensus/)
+<!-- sigma-genus-census:end -->
