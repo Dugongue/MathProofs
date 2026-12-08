@@ -7839,3 +7839,9 @@ Orbit closure intersection for every tensor tuple action of products of general 
 ### UnboxedManinNullstellensatzDegree
 For every fixed nonzero integral bilinear form B, the unboxed Manin system S_phi (no solution over C when phi is unsatisfiable) has Nullstellensatz and Polynomial Calculus refutation degree Theta(deg phi) over every field of characteristic 0 (and almost every characteristic p), closing the upper bound left open in BoundedManinProofComplexity. The proof normalises by polynomial frame inverses and lifts local readouts to exact idempotents modulo local ideals. Written proof, not independently audited. [Package](UnboxedManinNullstellensatzDegree/)
 <!-- unboxns-20261207:end -->
+
+
+<!-- torusuni-20261207:start -->
+### TorusUnipotentIsometryTensorIsomorphism
+Easy side of CGQTZ Question 7.5: when every Jordan size of the asymmetry of B occurs at most once per eigenvalue, Isom(B) is torus x| unipotent, and for p >= 3n tensor isomorphism under Isom(B) is decidable in time poly(n, l, log q) (l = splitting degree of the asymmetry), via a torus-equivariant canonical form for unipotent orbits plus Smith normal form and power-residue tests. Enumerating only the nonabelian Levi part extends the earlier small-Levi criterion to tori of any size; non-split large-l, small characteristic and intermediate nonabelian cases stay open. Written proof, not independently audited. [Package](TorusUnipotentIsometryTensorIsomorphism/)
+<!-- torusuni-20261207:end -->
