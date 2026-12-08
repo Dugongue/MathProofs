@@ -6636,3 +6636,10 @@ Answers an open question of Sujsuntinukul and Chesneau (arXiv:2601.00916) on the
 ### SuccessorCoprimalityAndSquaresUnderAnnouncedBounds
 What the announced abc and Bombieri–Lang statements (Alpöge and coauthor, Dec 2026, released without proofs) change for two weak arithmetic structures. Th(N, S, ⊥) already has the degree of true arithmetic unconditionally (Woods, Richard), so nothing moves there; conditionally on the announced explicit abc over Q, the Erdős–Woods conjecture holds with an explicit window and three-term exceptions are confined below 2^(2^(2^102+1)), which with Woods' theorem makes +, × definable from successor and coprimality. Conditionally on the announced weak Bombieri–Lang, Büchi's problem holds over Q (Vojta), so the positive existential theory of addition with a squares predicate is Σ₁-complete over Z and over Q (the latter assuming Bhargava–Burungale). Written proof, not independently audited. [Package](SuccessorCoprimalityAndSquaresUnderAnnouncedBounds/)
 <!-- c-succcop-20261207:end -->
+
+
+<!-- skolempos-20261207:start -->
+### AnnouncedSkolemAndPositivityStatementsConsistency
+
+Reads the announced Lean statements on the Skolem problem and positivity of linear recurrences exactly and checks them against known results. Every explicit bound is equivalent to plain decidability; the announced "tame" non-simple classes reduce to stable, oscillating or simple-dominant ones plus an elementary residue, and the cut |B| < 7A is the least integer above 2pi, with the known order-6 hard instances strictly inside the excluded region. The deep clauses follow from the announced effective subspace statement. Written proof, not independently audited. [Package](AnnouncedSkolemAndPositivityStatementsConsistency/)
+<!-- skolempos-20261207:end -->
