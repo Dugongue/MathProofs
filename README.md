@@ -6892,3 +6892,9 @@ CONDITIONAL on the announced effective Lang–Vojta statement (Alpöge and coaut
 ### SharpMordellClausesAbcHallAndOptimality
 Reads the announced Sharp Mordell statement (Alpöge and collaborator, announced December 2026; full proof not yet public) clause by clause. Its genus-0 four-point clause is exactly uniform abc over number fields and is implied by the separately announced abc statement. Its fixed-curve clauses reduce to abc by van Frankenhuijsen, and its genus-1 clauses give Hall's conjecture with the radical and a Szpiro bound weaker than abc by a factor 2. Only uniformity in moduli is new. Optimality checks pass. Written proof, not independently audited. [Package](SharpMordellClausesAbcHallAndOptimality/)
 <!-- m03-sharpabc-20261207:end -->
+
+
+<!-- grh-dependency-table-20261207:start -->
+### GRHDependencyTableForArithmeticDecisionResults
+Sorts about 45 GRH-conditional decision and complexity results of this repository and the literature it uses by the input actually needed: the Lean-verified Dirichlet GRH (Alpöge with Claude, Nov 2026), or the announced ERH (Alpöge and coauthor, Dec 2026, statement only). Every hypothesis found is implied by one of the two; the announced Artin holomorphy and GRH for L(E,s) are never needed. The gap between the two inputs is structural (generic S_n fields in Koiran's HN in AM, dihedral class fields, Kummer fields), and class-group-based rank certificates extend to all discriminant signs under ERH. Written proof, not independently audited. [Package](GRHDependencyTableForArithmeticDecisionResults/)
+<!-- grh-dependency-table-20261207:end -->
