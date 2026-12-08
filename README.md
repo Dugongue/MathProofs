@@ -7381,3 +7381,9 @@ Specialising the announced effective Zilber-Pink statement for pure Shimura data
 
 From the announced l-torsion bounds for class groups: the Brumer-Silverman conjecture (at most C_eps q^eps elliptic curves over Q of conductor q, also over number fields), integral points on y^2=x^3+Ax+B at most C_eps |Delta|^eps, and, combined with the announced Szpiro inequality, rank E(Q) <= 3 omega(6N) + eta log N + C(eta), i.e. rank << log N/log log N without any hypothesis on L(E,s). The implications are known; the status change and the explicit Szpiro combination are new. Written proof, not independently audited. [Package](EllipticCurvesOfFixedConductorUnderAnnouncedClassGroupBounds/)
 <!-- p-brumer-20261207:end -->
+
+
+<!-- r-isogprimes-20261207:start -->
+### UniformIsogenyPrimesAndGalbraithProblemUnderAnnouncedSerreUniformity
+From the announced Serre-uniformity statement (Alpöge and coauthor, Dec 2026, statement without proof), whose LargeImageAbove clause gives SL_2 in the mod-p image for p > c[F:Q]^4 uniformly over number fields: non-CM isogeny primes over degree-d fields are at most c d^4 (unconditionally at least (12-o(1))d), X_0^+(p)(Q) has only cusp and CM points for p > 16c (large-p Galbraith problem), isogeny points have Galois orbits of size at least (P(N)/c)^{1/4} uniformly in the height, and exceptional sets are computable modulo finitely many genus-one modular curves. Written proof, not independently audited. [Package](UniformIsogenyPrimesAndGalbraithProblemUnderAnnouncedSerreUniformity/)
+<!-- r-isogprimes-20261207:end -->
