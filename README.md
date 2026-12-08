@@ -7869,3 +7869,9 @@ On GGPS Open Question 7.1 over algebraically closed fields: the Nullstellensatz 
 ### CompactCertificatesForIntegralPencilIsomorphism
 For integer tensors of format 2 × n × n whose pencil form det(xM_1 + yM_2) is irreducible over Q, isomorphism over Z is in NP for every n (n part of the input). The tensor is multiplication (Z + Zθ) × L_2 → L_3 in a degree-n field; the two-dimensional mode pins the field isomorphism to at most n choices, and the remaining multiplier is certified in compact form by chains of small ideals. Principal-ideal testing in orders reduces to it. Written proof, not independently audited. [Package](CompactCertificatesForIntegralPencilIsomorphism/)
 <!-- pencil-compact-20261207:end -->
+
+
+<!-- archarge-u1-20261207:start -->
+### ArithmeticChargeOfConnectedTensorStabilisers (update)
+Computability of the coradical torus data over number fields: all Lie-theoretic data (radical, Levi subalgebra, central torus, Cartan subalgebra, envelope centres, real types) in deterministic polynomial time with no integer factoring; the canonical splitting field is the Galois closure of K[z] (degree up to m!, decidable against any bound); full torus data in time polynomial in the degree of a computed maximal torus via an explicit z-extension; a torus-free class (Levi = image of products of GL_1(A_i), e.g. matrix multiplication over central simple algebras) needs one query via Hasse-Schilling-Maass, never splitting A_i. Rational components: rigidifiers give one query per component, representatives contain TI search, and over Q strongly rigid tensors reduce TI_SL to search plus an n-th-power test. Remaining hinges over Q: search, components, splitting degree, real forms; Open Question 1.9 remains open. Written proof, not independently audited. [Package](ArithmeticChargeOfConnectedTensorStabilisers/)
+<!-- archarge-u1-20261207:end -->

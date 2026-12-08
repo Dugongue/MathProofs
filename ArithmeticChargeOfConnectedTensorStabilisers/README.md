@@ -17,13 +17,28 @@ Earlier packages settled TI_SL ≤ TI over number fields for multiplication tens
 | 6 | **Good primes.** If the stabiliser scheme, the determinant map and its kernel are smooth over O_v, then integral determinant membership over O_v is exactly the finite-field problem for T mod v. Its obstruction is the Kummer part of the F_q-charge. | PROVED |
 | 7 | **Q versus F_q.** Over Q the new arithmetic (H^1 of connected groups) is not an obstruction: Theorem 2 absorbs it. The residual over Q has three parts: transporter search; the component group, plus a question absent over F_q (which components carry rational points, an obstruction in H^1(K, Aut(T)^0)); and the splitting degree of the coradical torus. The finite-field hinges occur inside the Q-problem as integral local components at good primes, but the Q-problem does not reduce to them. | Structural conclusion |
 
+## Update: computability of the torus data and rational components
+
+Details in [TorusDataComputability.md](TorusDataComputability.md).
+
+| # | Statement | Status |
+|---|---|---|
+| L1 | Deterministic polynomial time, no integer factoring: Der T, radical, unipotent radical, Levi subalgebra, central torus of a Levi subgroup, a maximal K-torus (Cartan subalgebra), envelope with its centres, real types by signatures. | PROVED (cited algorithms) |
+| L2 | The splitting field of the coradical torus is the Galois closure of the étale algebra K[z]. Its degree e_Z can be bounded by B in time poly(N, B). It is ≤ 2^r r!, and m! is attained by S_m field multiplication tensors. | PROVED |
+| L3 | All data of Theorem 3′ except the real sign subgroups, in time poly(N, e_H) from any maximal K-torus. This uses an explicit z-extension (L^{sc} × Z × P)/μ̂. e_H ≥ e_Z, and e_H can be n! when the canonical data are trivial. | PROVED |
+| L4 | Torus-free class: if the Levi subgroup is the image of ∏ GL_1(A_i) with quasi-trivial toral kernel, the connected charge is one query, via sign-constrained norms (Hasse–Schilling–Maass). Examples: envelope units, matrix multiplication over central simple algebras. No splitting of any A_i is needed. This answers the connected part of the norm-chain package's question on non-split centres. | PROVED |
+| L5 | Real sign subgroups: trivial or explicit for totally imaginary K, solvable G^0, or the torus-free class. In general a finite 2-group computation whose polynomial-time status is open. | PARTIAL |
+| L6 | Integer factoring (Rónyai's barrier) is never needed for torus data. It enters only to shrink e_H and in search-type inputs (explicit algebra isomorphisms). | PROVED |
+| L7 | Π_K = ker(π_0(K) → H^1(K, G^0)). A rigidifier gives one query per component. Component representatives contain TI search (swap components). Only Q_Π = δ(G(K))/δ(G^0(K)) matters. Over Q, strongly rigid tensors need only an n-th-power test once a transporter is known, so the generic core over Q is exactly search. | PROVED |
+| L8 | Class over Q with deterministic TI_SL ≤ TI and no integer factoring, under explicit hypotheses [S], [C], [D], [R]. The remaining hinges are exactly search, rational components without a rigidifier, splitting degree, and real forms. | PROVED relative to hypotheses |
+
 ## Known versus new
 
 Classical inputs: Mostow's Levi decomposition, z-extensions (Milne–Shih), the Hasse principle for simply connected groups (Kneser, Harder, Chernousov), Borel–Serre finiteness, Pfister forms and Hasse–Minkowski, the classification of lattices for the group of order 2, Lang's theorem, and Hensel's lemma for smooth group schemes. The compiler is Futorny–Grochow–Sergeichuk 2019, Theorem 1.1 (CGQTZ Theorem 4.1). It is field-independent, as checked in the update to NormChainReductionForSpecialLinearTI. New here, as far as we found: the circuit gadget with real-sign constraints, the reduction of the connected charge of an arbitrary tensor to it, and the local–global and good-prime statements for the special-linear charge. Prior-art check: web and arXiv search for tensor isomorphism with SL over number fields, Galois cohomology and norm conditions, and the Grochow–Qiao series (including part V, over commutative rings). Nothing found on the special-linear charge over number fields.
 
 ## Weakest step
 
-The explicit-data hypotheses of 3′ are not shown to be polynomial-time computable from T: the splitting field and Galois lattice of D̃, the real sign subgroups, and the component representatives. Theorem 1 and Der T give S^0, the unipotent radical and a Levi subalgebra unconditionally. Second weakest: the classical chain in Theorem 3 (Levi, z-extension, Hasse principle for simply connected groups) is cited rather than re-derived.
+(Updated: see L1–L8. The remaining weakest step is the real sign subgroups for non-solvable G^0 with real places, which are reduced to a finite computation with no polynomial bound proved.) Original text: the explicit-data hypotheses of 3′ are not shown to be polynomial-time computable from T: the splitting field and Galois lattice of D̃, the real sign subgroups, and the component representatives. Theorem 1 and Der T give S^0, the unipotent radical and a Levi subalgebra unconditionally. Second weakest: the classical chain in Theorem 3 (Levi, z-extension, Hasse principle for simply connected groups) is cited rather than re-derived.
 
 ## Open questions
 
