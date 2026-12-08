@@ -8081,3 +8081,9 @@ Tests whether the Hexagon VP != VNP method can give functional (Boolean-cube) lo
 ### FunctionalHamiltonianBooleanTransfer
 Exact transfer from functional (Boolean-cube) arithmetic lower bounds to Boolean circuits: over F_2 the functional circuit size of the directed Hamiltonian cycle polynomial equals the {AND,XOR} circuit size of parity of directed Hamiltonian cycles, so a superpolynomial functional bound is equivalent to parity-P not in P/poly (Mod_pP for perm, odd p). Given the formal VP != VNP bound for HC claimed in hexagon:2611.00954v1, any functional-to-formal reduction for HC over F_2 is itself equivalent to parity-P not in P/poly. Written proof, not independently audited. [Package](FunctionalHamiltonianBooleanTransfer/)
 <!-- hc-boolean-transfer-20261207:end -->
+
+
+<!-- functional-formal-gaps-20261207:start -->
+### FunctionalFormalGapsAndGridExtension
+Tests which restrictions make cube-functional arithmetic circuits formal. A labelled-walk polynomial has a homogeneous ABP of exact degree agreeing with it on the cube, yet (given the HC bound of hexagon:2611.00954v1, with Hrubes's multilinearisation hardness as the known general form) needs superpolynomial formal circuits; only individual degree 1 rescues, and over F_2 that is a weak Boolean model. For the permanent mod odd p, cube-functional circuits extend to all of F_p^n by 0/1 gadgets; the exact failing step is reduction mod x^p - x. Written proof, not independently audited. [Package](FunctionalFormalGapsAndGridExtension/)
+<!-- functional-formal-gaps-20261207:end -->
