@@ -8021,3 +8021,9 @@ Tests whether Hardy-Littlewood main terms of parsimonious Diophantine encodings 
 ### StepanovRouteERHArtinDedekind
 Speculative reconstruction of how a Stepanov-type auxiliary-polynomial argument could give RH for Dedekind zetas, Artin holomorphy and the Dedekind conjecture, as announced (statements only) by Alpöge and coauthor. Bombieri's proof is matched step by step to arithmetic inputs: three are known, and two new interfaces (a Frobenius-twisted self-product, a half-Frobenius) are isolated. The Siegel-zero obstruction is located in the twist step, and "continuing over the line" is read as removing poles of Artin L-functions on the critical line. Includes a short proof that Artin implies the compositum form of Dedekind, and falsifiable predictions. Speculative reconstruction, not independently audited. [Package](StepanovRouteERHArtinDedekind/)
 <!-- stepanov-erh-20261207:end -->
+
+
+<!-- birch-irreducibility-20261207:start -->
+### BirchIrreducibilityOfCircuitEncodings
+If the top forms of a polynomial system satisfy N - dim V* >= R + 2 (much weaker than Birch's condition), the complex solution variety is irreducible; so no encoding of a circuit in which the input bits are finite-valued on the complex variety can satisfy the hypotheses of the circle method once the circuit has two accepted inputs. Encodings with finitely many integer zeros get the main term 0 in every applicable regime, and for Booleanness imposed by a fixed box the scale-1 main term misses even the full cube by a factor tending to 0 or infinity. The circle-method route to counting encoded circuits fails at the main-term step. Written proof, not independently audited. [Package](BirchIrreducibilityOfCircuitEncodings/)
+<!-- birch-irreducibility-20261207:end -->
