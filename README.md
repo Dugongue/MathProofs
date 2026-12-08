@@ -8117,3 +8117,9 @@ A step-by-step survival table for the Hexagon VP ≠ VNP proof when "the circuit
 ### TwistedStepanovBoundsEquivalentToERH
 The arithmetic version of Bombieri's twist step: for L/Q Galois, one-sided prime-count bounds at exponent θ for every Chebotarev class are equivalent to ζ_L being zero-free (and all Artin L-functions of L/Q holomorphic) on Re s > θ; the base of the twist step is Q itself, using only ζ(σ) < 0 on (0,1). Untwisted bounds for all fields follow from "ERH except real zeros" and can never exclude Siegel zeros, so a Stepanov-type proof of ERH must bound the twisted counts. ERH itself remains OPEN; written argument, not independently audited. [Package](TwistedStepanovBoundsEquivalentToERH/)
 <!-- twisted-stepanov-erh-20261207:end -->
+
+
+<!-- ks-szpiro-abc-20261207:start -->
+### ArithmeticKodairaSpencerSzpiroAbc
+A precisely stated Kodaira–Spencer axiom over number fields (finite local calculus, archimedean log-derivative lemma, degree formula with log|D_K|) implies uniform abc and Szpiro with the coefficients announced in December 2026 (statements only); conversely abc implies the axiom, so as a numerical statement it is exactly abc, and abc is equivalent to j-height Szpiro with explicit constant transfer (1 ↔ 6) via the orbifold-étale Legendre cover. Also: the discriminant coefficient 1 is forced (elementary quadratic family), an axiom with error o(√h/log h) is killed by Stewart–Tijdeman, and the classical derivative of a point is torsion-valued, isolating the single missing datum. abc and Szpiro remain open. Written proof, not independently audited. [Package](ArithmeticKodairaSpencerSzpiroAbc/)
+<!-- ks-szpiro-abc-20261207:end -->
