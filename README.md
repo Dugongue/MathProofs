@@ -7450,3 +7450,9 @@ From the announced ERH and uniform Serre open-image statements: for fixed n, eve
 ### InjectiveDiagonalBinaryFormsOverNumberFields
 Conditionally on the announced four-term height bound (Alpöge and coauthor, Dec 2026, statement without proof), for every number field F and every c outside an explicit finite set E_F (over Q, E_Q = {±1, ±2, ±1/2}) the form x^n + c·y^n is injective on F² for all large n coprime to the number of roots of unity of F, with explicit thresholds; unconditionally these conditions are necessary (x^n + 2y^n takes the value 1 at (1,0) and (−1,1)). This gives explicit polynomial injections F^k → F over every number field and recovers the announced x^n + 3y^n statement qualitatively. Written proof, not independently audited. [Package](InjectiveDiagonalBinaryFormsOverNumberFields/)
 <!-- s-injective-20261207:end -->
+
+
+<!-- mq-owf-20261207:start -->
+### PlantedBilinearSystemsOneWaynessAndAttacks
+Quadratic systems reduce exactly to scalar bilinear systems (r = n+1, s = s'+n+1), so the planted bilinear map is one-way on the induced structured distribution under the MQ assumption. For fixed B and box, the Gram tensor B(u_i,v_j) determines a solution in polynomial time, giving worst-case polynomial time at coefficient rank r^2 and a low-density lattice attack when coefficients have about r^4/(2s) bits; small coefficients with r <= s <= r^(2-gamma) remain a conjecture. Written proof, not independently audited. [Package](PlantedBilinearSystemsOneWaynessAndAttacks/)
+<!-- mq-owf-20261207:end -->
