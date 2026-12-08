@@ -7362,3 +7362,9 @@ Writes out the effective form of the Corvaja-Zannier argument against the announ
 
 From the announced ERH and uniform Serre open-image statements: every non-CM E/Q with Q(E[2]) != Q has cyclic reduction at a set of primes of density at least 2^(-163), one absolute constant; over number fields of degree <= d the density is 0 or >= c(d). Unconditional group-theoretic core: delta_E >= 0.24/log L where L is the largest non-surjective prime; entanglement lemma above the threshold. Written proof, not independently audited. [Package](CyclicReductionDensitiesUniformLowerBound/)
 <!-- p-cyclic-20261207:end -->
+
+
+<!-- s-sumprod-20261207:start -->
+### SumProductExpandersInBoundedDegreeNumberFields
+The announced asymmetric three-set Erdős–Szemerédi statement (Alpöge and coauthor, Dec 2026, statement without proof) gives, over every number field of bounded degree, the expanders |A + AA|, |A(A+A)|, |A(A−A)|, |(A±A)(A±A)|, |A + A/A| ≥ |A|^(2−2ε) and a universal-expansion dichotomy. Unconditionally, the 2026 counterexamples over R force any valid threshold to grow at least exponentially in the degree, so the announcement is consistent with them; the failure degree lies between log^(9)|A| and log|A|. Written proof, not independently audited. [Package](SumProductExpandersInBoundedDegreeNumberFields/)
+<!-- s-sumprod-20261207:end -->
