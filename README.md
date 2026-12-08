@@ -8427,3 +8427,9 @@ Recognition of algebraic matroids is undecidable in fixed prime / unspecified ch
 ### DisjointSectionsOfMultiplicativeEllipticSurfaces
 Every rational Weierstrass elliptic surface without a II* fibre has a holomorphic section disjoint from the zero section (a root of E_8 outside the fibre-component lattice plus Riemann-Roch), so every rational surface has a continuous one; a holomorphic criterion holds in every degree. For multiplicative configurations of total multiplicity at most 6N+1 the configuration stratum is connected, which settles every configuration reached by base change from a rational surface; other configurations in degree N >= 2 remain open. Written proof, not independently audited. [Package](DisjointSectionsOfMultiplicativeEllipticSurfaces/)
 <!-- multiplicative-disjoint-sections-20261207:end -->
+
+
+<!-- sections-avoiding-quadric-curves-20261207:start -->
+### SectionsAvoidingCurvesInTheQuadric
+These are genus-0 families of punctured spheres cut out by a curve D in P¹ × P¹, a test class for continuous sections over P¹ with three or more degenerations and infinite monodromy. An intersection obstruction requires m | e. A horizontal component forces D to be a union of horizontal lines, so the Legendre family has no section. Unions of graphs of non-half-turn rotations have the antipodal map as a continuous, non-holomorphic section, and one explicit instance has infinite monodromy. Written proof, not independently audited. [Package](SectionsAvoidingCurvesInTheQuadric/)
+<!-- sections-avoiding-quadric-curves-20261207:end -->
