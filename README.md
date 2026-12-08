@@ -7541,3 +7541,9 @@ Removes the P = BPP hypothesis from the mixed-field multiplicative-system decisi
 ### TorusKernelTensorDeterminants (update)
 Adds a Las Vegas algorithm for the cyclic torus coset search whenever some blown-up two-component pencil, for any Frobenius shift of small gcd with the degree, has a nonzero finite rank-drop point, and identifies the residual core as tuples whose semi-invariant ratios are invariant under the component scaling. Open Question 1.9 remains open. Written proof, not independently audited. [Package](TorusKernelTensorDeterminants/)
 <!-- torus-kernel-u1-20261207:end -->
+
+
+<!-- cyca-20261207:start -->
+### CyclicAlgebraReductionForSpecialLinearTI
+Over a number field K, special-linear isomorphism of tensors isotopic to the multiplication of a Galois field L/K with cyclic Sylow subgroups reduces to ordinary tensor isomorphism by one deterministic many-one query comparing cyclic algebras over the Sylow fixed fields with matrix algebras. The Q(i) class already decides sums of two squares, so TI absorbs a factoring-hard condition; biquadratic fields remain open. Open Question 1.9 remains open. Written proof, not independently audited. [Package](CyclicAlgebraReductionForSpecialLinearTI/)
+<!-- cyca-20261207:end -->
