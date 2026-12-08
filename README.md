@@ -7198,3 +7198,9 @@ Solvability by exponential polynomials with a unary bound on terms and degrees i
 
 Re-derives the uniqueness gadgets of the parsimonious NP = D construction and removes its Gauss-Legendre monotonicity input: with Pade parameter U+5 the needed discrete monotonicity follows from the source error estimate. Witness maps are AC0 / polynomial-time (TC0 except one gcd certificate); S12 (conditionally VTC0) proves the bijection form of D1 = UP, and S12-provable complementarity of representations gives P. Written proof, not independently audited. [Package](ParsimoniousDiophantineNPInBoundedArithmetic/)
 <!-- logic-pars-20261207:end -->
+
+
+<!-- count-parabola-20261207:start -->
+### PointCountsOfTwoUnknownQuadraticsAndTodasTheorem
+Counting natural solutions of x^2 + by = c (the Manders-Adleman equation) is #P-complete under deterministic parsimonious reductions, so one query to this count decides the polynomial hierarchy (Toda). The least (unknowns, degree) of a #P-hard fixed shape is exactly (2, 2); counting divisors of mu below alpha (a two-places-at-infinity fibre) is #P-hard under Las Vegas reductions even with the factorisation given. Written proof, not independently audited. [Package](PointCountsOfTwoUnknownQuadraticsAndTodasTheorem/)
+<!-- count-parabola-20261207:end -->
