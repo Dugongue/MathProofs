@@ -42,3 +42,9 @@ Honest negative companion to the concurrence-degree dichotomy: a census of mecha
 
 "Is there an elliptic curve over Q of conductor N?" is in NP, using the announced Szpiro inequality: a curve of conductor N has a minimal model with O(log N)-bit coefficients, and the conductor is verified in deterministic polynomial time from the factorisation of N. "Minimal discriminant Δ" is in NP from the announced effective Mordell bound; the number of curves of conductor N is at most C_ε N^ε (Brumer–Silverman, via the announced class-group bounds), so all of them can be listed with 2^{εn} NP-oracle queries. Written proof, not independently audited. [Package](ExistenceOfEllipticCurvesWithGivenConductorIsInNP/)
 <!-- ellcondnp-20261207:end -->
+
+
+<!-- linear-triangular-germs-20261207:start -->
+### LinearAndTriangularDifferentiableGermProblems
+C^k germ solvability at 0 in R^n, for every n and every finite k, is decidable for systems linear in the unknowns and for triangular systems (a rigid block with finite generic fibres followed by a block entering linearly). The proof writes the Fefferman–Luli Glaeser-refinement criterion as a first-order sentence and combines it with the finitely many rigid sheets. This decides every system that separates the known necessary and sufficient jet conditions in the plane; what remains open is nonlinear equations with positive-dimensional fibres. Written proof, not independently audited. [Package](LinearAndTriangularDifferentiableGermProblems/)
+<!-- linear-triangular-germs-20261207:end -->
