@@ -7665,3 +7665,9 @@ Over number fields, TI_SL reduces to TI by one many-one query on tensors isotopi
 ### RandomSixManifoldsAndDegreesOfMapsToCP3
 For random Wall data of closed smooth simply connected spin 6-manifolds (cup-form coefficients bounded and uniform), every integer is a degree of a map to CP³ except with probability exponentially small in b₂, and maps of each degree are constructed in polynomial time, so the worst-case NP-hardness sits on an exponentially rare parity pattern; for fixed b₂ ≥ 17 and growing coefficients the degree question becomes purely local by Birch's theorem. For the fixed manifolds #_k CP³ the average-case picture is the sums-of-k-cubes table: unconditionally coarsely decidable for k = 2 and k = 4, and for k = 3 coarsely decidable by the mod-9 test exactly under the almost-all statement known conditionally (Wang). Written proof, not independently audited. [Package](RandomSixManifoldsAndDegreesOfMapsToCP3/)
 <!-- cp3rand-20261207:end -->
+
+
+<!-- orb-lexleader-20261207:start -->
+### TensorLexLeaderNPComplete
+The lexicographically least element of a tensor orbit is NP-complete to compute (decision version, deterministic Karp reductions) for 3-tensor isomorphism, matrix code equivalence, d-tensors with d >= 3 and alternating matrix space isometry, over every finite field; the hardness comes from the minimum distance of codes embedded as diagonal matrix spaces. Since TI over F_q is in NP and coAM (Grochow-Qiao), lex-leaders are not TI-reducible unless PH collapses to its second level. Written proof, not independently audited. [Package](TensorLexLeaderNPComplete/)
+<!-- orb-lexleader-20261207:end -->
