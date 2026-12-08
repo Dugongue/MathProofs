@@ -7634,3 +7634,9 @@ Random systems u^T A_q v = c_q (Manin's problem for B = uv, equivalently BLIN_r)
 ### QuadraticEquationsOverEntireFunctionsAndTheOkaPrinciple
 Hilbert's tenth problem over entire functions is open, but it is generically decidable on single quadratic equations. Forstnerič's Oka principle for stratified fibre bundles shows that a quadratic equation in m ≥ 2 unknowns has an entire solution whenever its homogenised matrix has rank ≥ 2 at every point and its generic fibre is connected. These conditions hold with probability → 1 and are checked in polynomial time. The same holds for random one-row B-systems with polynomial coefficients. Other results: entire roots in one unknown are polynomials; linear systems behave as over Q[z]; x² − (z³+1)y² = z has entire but no polynomial solutions. Written proof, not independently audited. [Package](QuadraticEquationsOverEntireFunctionsAndTheOkaPrinciple/)
 <!-- func-oka-20261207:end -->
+
+
+<!-- linkrand-20261207:start -->
+### RandomLinkingMatricesAndRandomQuadraticEquationsAreGenericallyEasy
+A random symmetric integer matrix with bounded independent entries represents every integer as xᵀAx with probability 1 − O(θ^N): small principal blocks certify p-adic universality at every prime and the Eichler–Kneser local–global principle finishes. Hence "is there a class of square d" in a random 4-dimensional 2-handlebody is generically decidable by a linear-time errorless algorithm, while the NP-complete definite instances have exponentially small probability; random single quadratic equations, and the one-top-cell extension problems into S² they induce, are generically solvable in linear time. Written proof, not independently audited. [Package](RandomLinkingMatricesAndRandomQuadraticEquationsAreGenericallyEasy/)
+<!-- linkrand-20261207:end -->
