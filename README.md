@@ -7261,3 +7261,9 @@ Degrees of maps from a closed 4-manifold to CP² are the values of its intersect
 
 Extending a map into S² over a 4-dimensional simplicial pair with one relative top cell is decidable (one quadratic equation) but NP-hard, already with top relative cohomology Z. The proof is a polynomial-size simplicial realisation of any unary-coefficient quadratic; counting the realised pullback classes is #P-hard, and the CP² analogue is NP-hard too. Dimension ≤ 3 is in P; NP membership of the one-top-cell case is open and would follow from single quadratic Diophantine equations being in NP. Written proof, not independently audited. [Package](ExtensionIntoTheTwoSphereWithOneTopCellIsNPHard/)
 <!-- s2ext-20261207:end -->
+
+
+<!-- fun-ptime-rungs-20261207:start -->
+### PolynomialTimeWitnessRungsForEntireFunctionHilbertTenth
+Hilbert's tenth problem over entire functions of two variables (language z, e^{2πiz}) with polynomial-time computable witnesses is Σ⁰₂-complete, exactly like exponential type, and the same holds for every enumerable class of total algorithms above polynomial time; all exponential polynomials give Σ⁰₁. Bounding the description length of the witness program drops the level to Π⁰₁ (polynomial time) and Π⁰₂ (computable). Written proof, not independently audited. [Package](PolynomialTimeWitnessRungsForEntireFunctionHilbertTenth/)
+<!-- fun-ptime-rungs-20261207:end -->
