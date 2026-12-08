@@ -7035,3 +7035,9 @@ Prime fields with a predicate G for primitive roots: an unconditional type theor
 ### AuxiliaryPrimeChoicesAndTheTwoRiemannHypotheses
 Census of every auxiliary prime chosen in the Manin / Hilbert-tenth series: each is elementary, in a fixed field, abelian (Lean-verified Dirichlet GRH improves an exponent only) or Kummer-cyclotomic (only the announced ERH helps, from doubly exponential to polynomial in the modulus), so no decision procedure changes complexity class. The Dirichlet prime sequence of the Galois-source construction is forced to be doubly exponential under any hypothesis but is removable via degree-q subfields of Q(zeta_{q^2}). Written proof, not independently audited. [Package](AuxiliaryPrimeChoicesAndTheTwoRiemannHypotheses/)
 <!-- aux-primes-20261207:end -->
+
+
+<!-- primedeg-20261207:start -->
+### PrimeDegreeFieldsAndTheReachOfRankStability
+Conditional on the announced abc over number fields, Bhargava-Burungale and Mazur-Rubin rank stability in cyclic prime-degree extensions: Z is Diophantine in every number field of prime degree (all cubic fields, all S_p- and A_p-fields of prime degree) and in composita of such fields with disjoint Galois closures. The reach of the Weil-restriction method is determined exactly: quadratic inputs reach exactly the multiquadratic fields; reached fields have only abelian squarefree-exponent Galois subfields; cyclic l^n, Galois S_3-sextic, non-biquadratic quartic and composite-degree S_n/A_n fields are out of reach. Written proof, not independently audited. [Package](PrimeDegreeFieldsAndTheReachOfRankStability/)
+<!-- primedeg-20261207:end -->
