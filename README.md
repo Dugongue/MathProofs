@@ -7328,3 +7328,9 @@ Hilbert's tenth problem over continuous functions of one complex variable, known
 ### ManinBilinearProblemOverFieldsAndFunctionRings
 Manin's coefficient-only bilinear problem over other rings: for every nonzero B and every nonzero complex algebra (C[z], entire functions, C^∞, C(C,C), meromorphic functions) the solvable systems are exactly those solvable over C, and the problem is equivalent to Hilbert's Nullstellensatz problem (NP-hard, PSPACE, in AM from the announced ERH); adding the coefficient z makes C[z] undecidable. Over the reals the class is ∃R when the adjoint centre has a real place and HN for imaginary quadratic multiplication; over finite fields counts are |Aut|·q^ρ·#SAT with a mod (q−1) no-go for parsimony. Written proof, not independently audited. [Package](ManinBilinearProblemOverFieldsAndFunctionRings/)
 <!-- bil-fields-20261207:end -->
+
+
+<!-- bil-blintable-20261207:start -->
+### FewLeftUnknownsFeasibilityTable
+Decidability against feasibility for integer bilinear systems with r left unknowns (BLIN_r) and product systems H_n: H_n reduces to BLIN_{n+1} (2-to-1 on solutions), BLIN_2 is not in coNP unless NP = coNP, and membership of BLIN_2 in NP is settled on six of the eight branches of its decision procedure (one from the announced EffectiveMordell), leaving cubic Thue curves and Pell orbits in residue classes. With a box, NP- and #P-completeness already start at BLIN_1 and H_0. Written proof, not independently audited. [Package](FewLeftUnknownsFeasibilityTable/)
+<!-- bil-blintable-20261207:end -->
