@@ -7863,3 +7863,9 @@ In characteristic p, the coefficient of x_1^{p^s-1}...x_n^{p^s-1} in det(sum x_i
 ### SeparatingPolynomialsAndTensorIsomorphismRefutations
 On GGPS Open Question 7.1 over algebraically closed fields: the Nullstellensatz degree of refuting tensor isomorphism is at most 3D+3 (D = least degree of a polynomial separating one orbit closure from the other tensor) and at least 3 + alpha (alpha = arc approximation exponent). This yields an n-independent second proof of the 2^{O(r^2)} bound, O(r) degree for pairs separated by flattenings, Koszul-Young flattenings or semi-invariant ratios (e.g. unit tensor versus any rank-r tensor), and exact transfer to F_q without field axioms for geometrically non-isomorphic pairs; the poly(r) conjecture stays open. Written proof, not independently audited. [Package](SeparatingPolynomialsAndTensorIsomorphismRefutations/)
 <!-- seppoly-20261207:end -->
+
+
+<!-- pencil-compact-20261207:start -->
+### CompactCertificatesForIntegralPencilIsomorphism
+For integer tensors of format 2 × n × n whose pencil form det(xM_1 + yM_2) is irreducible over Q, isomorphism over Z is in NP for every n (n part of the input). The tensor is multiplication (Z + Zθ) × L_2 → L_3 in a degree-n field; the two-dimensional mode pins the field isomorphism to at most n choices, and the remaining multiplier is certified in compact form by chains of small ideals. Principal-ideal testing in orders reduces to it. Written proof, not independently audited. [Package](CompactCertificatesForIntegralPencilIsomorphism/)
+<!-- pencil-compact-20261207:end -->
