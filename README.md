@@ -7510,3 +7510,9 @@ With both sides of a bounded bilinear system secret and short and the coefficien
 ### WorstToAverageBarriersForBoundedBilinearSystems
 Applies Feigenbaum-Fortnow, Bogdanov-Trevisan, AGGM and Hirahara exactly to bounded bilinear systems. Every gap version, up to "no integer solution at all", stays NP-hard, so no non-adaptive worst-case-to-average-case reduction from any gap exists unless coNP is in NP/poly, and the lattice escape by enlarging the gap is unavailable. What remains is an Ajtai-type route from worst-case lattice problems in NP and coNP to the planted bilinear map via a knapsack embedding, plus non-black-box implications from Hirahara for the Levin-complete distribution. Written proof, not independently audited. [Package](WorstToAverageBarriersForBoundedBilinearSystems/)
 <!-- barriers-20261207:end -->
+
+
+<!-- sis-intmod-20261207:start -->
+### IntegerBoxVersusModularBilinearSystems
+For every nonzero bilinear map B, bounded B-systems over Z and mod q are polynomial-time equivalent. Small coefficients make the two coincide once q exceeds the row values. Large coefficients are absorbed by slack pairs with coefficient q, provided q does not divide the index of the image lattice of B. A frame gadget, which needs no frame lemma, then gives explicit samplable distributions of bounded B-systems on which finding a solution yields an SIS solver, or recovers an LWE secret. The bounded mod-q problem is NP-complete for every q above a constant, and the lattice-hard layer is separated from the NP-hard one by the Bogdanov–Trevisan barrier. Written proof, not independently audited. [Package](IntegerBoxVersusModularBilinearSystems/)
+<!-- sis-intmod-20261207:end -->
