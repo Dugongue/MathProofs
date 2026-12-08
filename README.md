@@ -7725,3 +7725,9 @@ Line-by-line re-derivation of the growing-field geometric-frame reduction: a fif
 ### BoundedIntegralTensorIsomorphismIsNPComplete
 Integral tensor isomorphism with witness matrices in a fixed box [-N,N] is NP-complete for every N >= 1, already for 1x1xc tensors where the unbounded problem is a gcd test; it is not TI-complete unless PH collapses. The same barrier kills cross-characteristic TI reductions routed through bounded integral systems or any NP-hard intermediate. Written proof, not independently audited. [Package](BoundedIntegralTensorIsomorphismIsNPComplete/)
 <!-- int-boxti-20261207:end -->
+
+
+<!-- bhiso-20261207:start -->
+### BoundedHeightNilpotentIsomorphism
+Deciding whether two torsion-free class-2 nilpotent groups given by integral structure constants admit an isomorphism of height at most N is NP-complete for every fixed N >= 1, even when both inputs present the same group H_3(Z)^k x Z^r. The shear part of the integral automorphism group becomes an l-infinity closest-vector problem; a block-permutation lemma excludes other short isomorphisms. The stem case is open. Written proof, not independently audited. [Package](BoundedHeightNilpotentIsomorphism/)
+<!-- bhiso-20261207:end -->
