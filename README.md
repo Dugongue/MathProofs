@@ -6711,3 +6711,9 @@ Polynomial Pell equations in a one-parameter family with jet conditions over C[z
 ### EffectiveOrbifoldMordellAndNonSpecialSurfaces
 Uses the announced abc over number fields with explicit constants (Alpöge and coauthor, Dec 2026, released without proof) to make Campana's Orbifold Mordell effective, and deduces that integral points on any variety fibred over a curve with general-type orbifold base (inf-multiplicities) lie over finitely many computable base points. Consequences: integral points on affine surfaces with such a fibration are decidable with no rank oracle (rational points relative to ranks), the class is computably enumerable, the Bartsch–Javanpeykar surface A² ∖ {x²y³ = 1} has explicitly computable integral points, and conditionally every undecided affine surface is Campana-special. Reverse direction: the announced abc makes the Weakly Special Conjecture false already for surfaces (known chain via Smeets and Bartsch–Javanpeykar). Written proof, not independently audited. [Package](EffectiveOrbifoldMordellAndNonSpecialSurfaces/)
 <!-- e-orbmordell-20261207:end -->
+
+
+<!-- kzcurves-20261207:start -->
+### PolynomialRingsOverNumberFieldsCurveFibres
+Hilbert's tenth problem over K[z] (K a number field) for systems whose generic fibre is a curve is Turing-equivalent to two-unknown Diophantine equations over K: z-free systems reduce by evaluation at z = 0, and every non-hyperbolic component is decided outright. Conditionally on the announced effective Mordell statement (Alpöge and coauthor, Dec 2026, statement without proof), it is decidable exactly when Mordell–Weil ranks over K are computable. Fibre dimension 2 already contains rational points on all surfaces over K. Written proof, not independently audited. [Package](PolynomialRingsOverNumberFieldsCurveFibres/)
+<!-- kzcurves-20261207:end -->
