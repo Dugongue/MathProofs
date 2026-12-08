@@ -7622,3 +7622,9 @@ For a random closed definite topological 4-manifold (form drawn from the Siegel 
 
 A census of integral Hasse failures among locally solvable instances of Manin families. Failures have density zero for a fixed Pell-type form (known) and density α ≈ 0.419 on the negative-Pell slice (Koymans–Pagano), all Brauer–Manin. In the product × Pell stratum the failure density is (1 − 4^{-e})/12, explained by quaternion and descent Brauer–Manin classes. The definite quadric family has failure density 1 above b ≈ √A, and those failures are not Brauer–Manin. Density zero in the full two-parameter Pell box is left as a conjecture. Written proof, not independently audited. [Package](IntegralHasseFailureDensitiesForPellAndProductFamilies/)
 <!-- hasse-dens-20261207:end -->
+
+
+<!-- gen-bands-20261207:start -->
+### BandsOfRandomRankOneBilinearSystems
+Random systems u^T A_q v = c_q (Manin's problem for B = uv, equivalently BLIN_r) at fixed shape split into five bands by the log canonical class of a (1,1)-complete intersection: integral Hasse for 100%, log general type (integer points not Zariski dense, from the announced Vojta conjecture), curves (generically decidable, genus >= 2 via the announced effective Mordell theorem), finitely many points (density 0 by Hilbert irreducibility), and empty. BLIN_r is generically decidable at every fixed (p, N) outside max(r,N) <= p <= r+N-3, even for r >= 12. Written proof, not independently audited. [Package](BandsOfRandomRankOneBilinearSystems/)
+<!-- gen-bands-20261207:end -->
