@@ -8051,3 +8051,9 @@ Pins down exactly which circuit-analysis algorithm would give TC0 lower bounds (
 ### ExactTargetsForAlgorithmicTC0LowerBounds (update)
 Gap table updated with the 2026 depth-2 result: an acceptance-probability estimator for XOR of two n^{2.5-eps}-size THR o THR circuits in 2^{n-n^{Omega(eps)}} time, and the resulting E^NP lower bound against n^{2.5-eps}-size THR o THR (Chen-Tal-Wang). The depth-2 gap to the NEXP target is now n^{2.5-eps} gates versus every polynomial. Written proof, not independently audited. [Package](ExactTargetsForAlgorithmicTC0LowerBounds/)
 <!-- engtarget2-20261207:end -->
+
+
+<!-- zp-forensics-20261207:start -->
+### ZilberPinkStatementForensics
+Reads all 41 announced Lean statements (Alpöge and coauthor, December 2026) as evidence about the method. Arithmetic BMY, Height and "MilnorWood" files are one arithmetic Arakelov inequality; the Ackermann ladder (stated as jump^[j] V <= ack(12+j)) measures descent depth; the Zilber–Pink files encode an effective Pila–Zannier proof (count C(delta,e) D^(1/e), large Galois orbits, level-M Baily–Borel models), with large Galois orbits reconstructed via uniform Bombieri–Lang on level covers and ten falsifiable predictions. Speculative reconstruction from announced statements only; no proof has been released. Written argument, not independently audited. [Package](ZilberPinkStatementForensics/)
+<!-- zp-forensics-20261207:end -->
