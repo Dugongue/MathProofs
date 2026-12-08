@@ -6656,3 +6656,9 @@ Proofs of three OEIS statements. Detlefs's characterization of A048715 (1-bits a
 
 The decision procedure for the product x Pell stratum pq = ar + bt, r^2 - dt^2 = 1 with congruences was sufficient on non-Lucas branches only under an Artin-type hypothesis. That hypothesis is shown to be a Chebotarev condition in explicit Kummer fields and to follow, with positive density, from the announced Riemann hypothesis for all Dedekind zeta functions (Hooley-Lenstra-Moree-Stevenhagen argument), so those branches are decidable conditional on the announcement. Written proof, not independently audited. [Package](ProductPellArtinHypothesisUnderAnnouncedERH/)
 <!-- ppellerh-20261207:end -->
+
+
+<!-- c-quadh10-20261207:start -->
+### HilbertTenthQuadraticFieldsUnderAnnouncedAbc
+The announced explicit abc inequality over number fields (Alpöge and coauthor, Dec 2026, released without proof) is, field by field, exactly the abc input of Pasten–Vidaux. Conditionally on it and assuming Bhargava–Burungale, Z is Diophantine in every quadratic field (H10 1-complete there), in every number field with a rank-stable positive-rank elliptic curve over Q (infinitely many cyclic fields of degree ℓ^n by Mazur–Rubin), and H10 is Σ₁-complete for finitely generated fields whose variety has a smooth point over a real quadratic field. Degree ≥ 3 without such curves and Q^ab stay open, with the obstruction stated. Written proof, not independently audited. [Package](HilbertTenthQuadraticFieldsUnderAnnouncedAbc/)
+<!-- c-quadh10-20261207:end -->
