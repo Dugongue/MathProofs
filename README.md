@@ -7803,3 +7803,9 @@ Closes the remaining door of the determinant-simulation barrier: no structure qu
 ### RigidChargeSplittingAndKummerConservation
 On strongly rigid tensors, TI_SL splits into one geometric question (product of the three transporter determinants equal to 1) and two single-mode Kummer questions (det g_i an n-th power), the latter vacuous iff gcd(n,q-1)=1. Every algebraic equivariant construction (direct sums with gadgets, coupled sums, Kronecker products, adjoined pieces, Frobenius twists) maps Kummer charge into Kummer charge, so dimension padding cannot remove the Kummer part; algebraic semi-invariants see only the geometric part, finite-group ones see everything. Degree facts (no SL^3-invariants of nxnxn tensors in degree n, none in degree 2n for n>=5) and the mode-3 transformation rule of computable blow-up semi-invariants pin down what a geometric-part routine must do; with such a routine and gcd(n,q-1)=1, TI_SL <= TI on rigid tensors. Open Question 1.9 remains open. Written proof, not independently audited. [Package](RigidChargeSplittingAndKummerConservation/)
 <!-- kumcons-20261207:end -->
+
+
+<!-- stem-short-iso-20261207:start -->
+### StemGroupShortIsomorphisms
+For every fixed N >= 1, deciding whether two stem torsion-free class-2 nilpotent groups (centre = derived subgroup) admit an isomorphism of height <= N is NP-complete, already with two central generators and on two presentations of the same group H_{2a+1}(Z) x H_{2b+1}(Z). A symplectic transvection inside one Heisenberg factor replaces the radical shear of the earlier non-stem construction. Written proof, not independently audited. [Package](StemGroupShortIsomorphisms/)
+<!-- stem-short-iso-20261207:end -->
