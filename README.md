@@ -7815,3 +7815,9 @@ For every fixed N >= 1, deciding whether two stem torsion-free class-2 nilpotent
 ### BilinearSystemsWithoutUniqueSolutions
 Over every field, if a fixed bilinear map B has a nontrivial automorphism pair (A, D), no B-system with unknowns on both sides has exactly one solution. Hence #SAT reduces parsimoniously to counting B-system solutions over F_q exactly when the automorphism group of B is trivial (only possible over F_2), the other direction forcing P = NP; this settles the open F_2 parsimony criterion. Written proof, not independently audited. [Package](BilinearSystemsWithoutUniqueSolutions/)
 <!-- no-unique-sol-20261207:end -->
+
+
+<!-- realcentroid-20261207:start -->
+### RealBilinearSystemsCentroidDichotomy
+Proves the dichotomy for real solvability of fixed-form Manin bilinear systems: if the real centroid of B has a real character the problem is ER-complete (with or without a box), otherwise B is of complex type and the problem is polynomial-time equivalent to the complex Nullstellensatz; the case is decidable from B. For complex multiplication the box-bounded version is ER-complete while the unbounded version is HN_C-equivalent. Written proof, not independently audited. [Package](RealBilinearSystemsCentroidDichotomy/)
+<!-- realcentroid-20261207:end -->
