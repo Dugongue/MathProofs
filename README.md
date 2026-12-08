@@ -8298,3 +8298,9 @@ With e^z named but no constant π, the integers have an explicit Diophantine def
 ### CircleBundlesOverSurfaceProductsDegreeBounds
 For circle bundles over Σ₁ × Σ₂ (mixed Euler class allowed) and more generally over aspherical bases with SCF fundamental group and positive simplicial volume, a transfer identity bounds mapping degrees from every circle-bundle source by div(e)·(‖B′‖/‖B‖)², with no finiteness of pulled-back Euler classes needed. For arbitrary sources the degree of a lift depends only on the base map; finiteness there, and bases with torus factors, stay open. Written proof, not independently audited. [Package](CircleBundlesOverSurfaceProductsDegreeBounds/)
 <!-- circle-surface-products-20261207:end -->
+
+
+<!-- param-free-h10-retraction-20261207:start -->
+### ParameterFreeHilbertTenthByBaseChangeAndRetraction
+H10 with integer coefficients only is 1-complete over every finitely generated ring that has a point in the ring of all algebraic integers. The proof base-changes to A ⊗ O_F, which retracts onto O_F and is free over A, and then uses Koymans–Pagano. This settles ℤ[x, y]/(x² + y² + 1), a ring with no map to ℤ and no copy of ℤ[i]. In characteristic p the method gives nothing, and for pointless curves over 𝔽_p the question is restated as the existence of non-constant maps. Written proof, not independently audited. [Package](ParameterFreeHilbertTenthByBaseChangeAndRetraction/)
+<!-- param-free-h10-retraction-20261207:end -->
