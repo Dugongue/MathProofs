@@ -1,0 +1,13 @@
+Add ExistentialValuationsAndFunctionFieldHilbertTenthTrichotomy
+
+Reads Daans' existential-valuation-definability result (arXiv:2512.04896)
+through Artin-Schreier: the hypothesis "K[sqrt(-1)] not algebraically closed"
+holds exactly when [Kbar:K] = infinity, yielding a base-field trichotomy for
+H10 over one-variable function fields F/K (undecidable tier U; engine-off
+tiers R real closed and A algebraically closed). Shows the decidable tiers
+established over C are exactly where both Daans and the t-adic valuation
+mechanism of Anscombe's Z-largeness criterion (arXiv:2603.27612) are off.
+
+Written proof, not independently audited.
+
+Co-Authored-By: Claude Opus 4.8 <noreply@anthropic.com>
