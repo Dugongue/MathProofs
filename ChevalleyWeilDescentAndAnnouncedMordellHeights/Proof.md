@@ -1,0 +1,154 @@
+# Chevalley–Weil descent and the announced degree-uniform Mordell bound
+
+Written proof, not independently audited. Uses theorems announced in December 2026 by L. Alpöge and collaborator (x.com/__alpoge__/status/2130080183470411888; full proof not yet public; statement files alpo.ge/statements_only.tar.gz). Following the convention adopted for this series, results that use them are labelled PROVED (using the announced theorems), and the statement used is named each time.
+
+## 0. The input, read exactly
+
+Write h for the absolute logarithmic Weil height (`absoluteLogHeight x = logHeight₁ x / [F:Q]`), d_K = [K:Q], rd_K = |disc K|^{1/d_K} (so log rd_K = log|disc K|/d_K).
+
+**AllDegrees.Mordell** (EffectiveMordellSharp.lean, `Arithmetic.IntegralPoints.AllDegrees.Mordell`). For every δ, every number field K, every G ∈ K[x, y] of total degree ≤ δ whose image over Q̄ satisfies `HasLargeHeight` (irreducible, and the function field has genus ≥ 2), with every coefficient of absolute log height ≤ H, and every P ∈ K² with G(P) = 0:
+
+  h(P_j) ≤ δ^{2^{420}} · (H + fieldTerm K),  fieldTerm K = log rd_K + (1 + log d_K)^{2^{55}}  (j = 1, 2).
+
+Three features matter below.
+1. The bound holds over **every** number field. The degree enters only through (1 + log d_K)^{2^{55}}, and the discriminant only through the root discriminant.
+2. It applies to every K-point of the affine plane model, singular points included.
+3. Irreducibility is over Q̄ (absolute irreducibility of G).
+
+**AllDegrees.Siegel** (same file). Same hypotheses, but G is of type (g, n) (genus g, n places of the function field where x or y has a pole) with 2g + n > 2, and P is S-integral (v(P_j) ≤ 1 for v ∉ S):
+
+  h(P_j) ≤ δ^{2^{420}} · (H + Σ_{v∈S} log N v / d_K + fieldTerm K).
+
+**AbcInequalityFields.lean** (for comparison only). With `logarithmicRadical x` = Σ log N v / d_F over the finite places where x or x − 1 is not a unit, the all-degree form is h(x) ≤ (1 + 1/(t+1))·rad(x) + tower(2, 2^{16}(t+2))·(log rd_F + (1 + log d_F)^{2^{2^{13}(t+2)}}).
+
+## 1. Two classical tools
+
+**1.1 Chevalley–Weil, in the form needed (KNOWN).** Let π: V → U be a finite morphism of smooth curves over a number field K_1, étale over U, extended to models over O_{K_1, S_0} for a finite set S_0 (the bad places of the model, computable from the equations). Let P ∈ U(O_{K_1,S}) and Q ∈ π^{-1}(P). Then the field L = K_1(Q) has degree ≤ deg π over K_1 and is unramified outside S ∪ S_0. Reason: the fibre of the étale model over the section P is a finite étale O_{K_1, S∪S_0}-scheme. Weil (1929) and Chevalley–Weil (1932). A fully explicit version, with discriminant bounds, is Bilu–Strambi–Surroca (arXiv 0908.1233); Draziotis–Poulakis give an earlier one. We need only the qualitative form together with 1.2.
+
+**1.2 Local different bound (KNOWN; Hensel, Serre 1981 §1.4).** Let L_w / K_v be an extension of p-adic fields with ramification index e_{w/v}, and let v_w be normalised on L_w. Then
+
+  v_w(𝔇_{L_w/K_v}) ≤ e_{w/v} − 1 + v_w(e_{w/v}).
+
+Summing over w | v for a global extension L / K_1 of degree m, the places above v contribute at most
+
+  (1 + e_v · v_p(m!)) · log N v / d_{K_1}
+
+to log rd_L − log rd_{K_1}. Here e_v is the absolute ramification index of v over p; v_p(m!) bounds v_p(e_{w/v}) for every local degree ≤ m. If v is unramified in L there is no contribution. Consequences:
+
+- if v ∤ m! the contribution is ≤ log N v / d_{K_1};
+- summed over all v | p with p | m!, the contribution is ≤ (1 + v_p(m!)) log p, so in total at most c(m) := Σ_{p ≤ m} (1 + v_p(m!)) log p.
+
+Hence, for L / K_1 of degree ≤ m, unramified outside a set T of finite places:
+
+  **(RD)**  log rd_L ≤ log rd_{K_1} + Σ_{v ∈ T, v ∤ m!} log N v / d_{K_1} + c(m).
+
+## 2. Theorem 1: the Siegel clause follows from the Mordell clause by descent
+
+**Theorem 1.** PROVED, using AllDegrees.Mordell only (plus 1.1 and 1.2). There is an effective function A(δ) with the following property. Let K, G, H, S be as in AllDegrees.Siegel, with G of type (g, n) and 2g − 2 + n > 0. Then every S-integral K-point P of G = 0 satisfies
+
+  h(P_j) ≤ A(δ) · (H + 1 + Σ_{v∈S} log N v / d_K + log rd_K + (1 + log d_K)^{2^{55}}).
+
+So the announced Siegel clause is implied by the announced Mordell clause, with the same shape and the same S-term Σ_{v∈S} log N v / d_K, but a different function of δ. The S-term carries coefficient 1 inside the bracket, as in the Lean statement. Degree uniformity is inherited from the Mordell clause. **No twist enumeration is needed**, because the Mordell clause applies over the fibre field L itself, whatever it is.
+
+*Proof.* Let C be the smooth projective model of G = 0 and D ⊂ C(Q̄) the n poles of x or y. Let U = C ∖ D. Points of G = 0 that are singular, or not in the image of U, are roots of explicit polynomials of height O_δ(H + 1) and are bounded directly. So let P ∈ U.
+
+*Case g ≥ 2.* Apply AllDegrees.Mordell over K directly. This gives the stronger bound with no S-term.
+
+*Case g ≤ 1.* Let K_1 ⊇ K be the field generated by the coordinates of the points of D, and, when g = 1, of one point O ∈ D and the 2-torsion of the elliptic curve (C, O). Then [K_1 : K] ≤ c_1(δ). K_1 / K is ramified only above places dividing a discriminant-type quantity of G, so by (RD) applied to K_1/K:
+
+  log rd_{K_1} ≤ log rd_K + c_2(δ)(H + 1).
+
+(The norm of a nonzero algebraic integer α of degree ≤ c(δ) and height h(α) satisfies log|N(α)| / [K(α):Q] ≤ h(α), so the summed log N v / d over primes dividing it is ≤ h(α).)
+
+Build an explicit cover π: V → C, defined over K_1, étale over U, with g(V) ≥ 2:
+
+- **g = 0, n ≥ 3.** C ≅ P¹ over K_1, since a point of D is rational there. Send three points of D to 0, 1, ∞. Let V be the Fermat quartic X⁴ + Y⁴ = 1 with π = X⁴. Then π is unramified over P¹ ∖ {0, 1, ∞} ⊇ U, has degree 16, and V has genus 3.
+- **g = 1, n ≥ 1.** Take (C, O) in Weierstrass form y² = (x − e_1)(x − e_2)(x − e_3) over K_1. Let V be the double cover w² = y of the source of [2]: C → C, and compose with [2].
+  - [2] is étale.
+  - y has divisor (T_1) + (T_2) + (T_3) − 3(O), odd at the four points of C[2] = [2]^{-1}(O) ⊂ [2]^{-1}(D).
+  - So w² = y is ramified exactly over C[2].
+  - The composite has degree 8 and is étale over U. Riemann–Hurwitz gives 2g(V) − 2 = 2·0 + 4, so g(V) = 3.
+
+In both cases V has a plane model G_V over K_1 of degree δ_V ≤ c_3(δ) and coefficient height H_V ≤ c_4(δ)(H + 1), obtained by elimination. The map π is given by rational functions of degree ≤ c_5(δ).
+
+Take Q ∈ π^{-1}(P) and L = K_1(Q), with [L : K_1] ≤ 16.
+- By 1.1, L / K_1 is unramified outside S_{K_1} ∪ S_0. Here S_{K_1} is the set of places above S, and S_0 is the set of bad places of the model, whose norms divide a nonzero integer of log-size ≤ d_{K_1} c_6(δ)(H + 1).
+- By (RD) with m = 16, using Σ_{w|v} log N w / d_{K_1} ≤ log N v / d_K:
+
+  log rd_L ≤ log rd_K + Σ_{v∈S} log N v / d_K + c_7(δ)(H + 1).
+
+AllDegrees.Mordell over L for G_V gives
+
+  h(Q) ≤ c_3(δ)^{2^{420}} (c_4(δ)(H+1) + log rd_L + (1 + log(16 c_1(δ) d_K))^{2^{55}}).
+
+Finally h(P_j) ≤ c_5(δ) h(Q) + c_8(δ)(H + 1), and (1 + log(c d_K))^{2^{55}} ≤ c'(1 + log d_K)^{2^{55}}. Collecting terms gives the theorem. □
+
+**Remark 2.1 (sharpness of the shape).** The S-term cannot be dropped or given a coefficient o(1). Take U = P¹ ∖ {0, 1, ∞}, K = Q, x = 2^k, S = {primes dividing 2(2^k − 1)}. Then h(x) = k log 2 while Σ_{v∈S} log p ≤ (k + 1) log 2. So the S-term carries the whole height. This is consistent with Theorem 1 and with the Lean Siegel clause.
+
+**Remark 2.2 (Plane instead of AllDegrees).** With EffectiveMordell `Plane`, the same descent works: the degree d enters the exponent (15δd)^{2·10⁹ d}, and d is replaced by ≤ 16 c_1(δ) d. Still effective, but no longer polynomial jointly in d. AllDegrees is what makes descent free.
+
+## 3. Theorem 2: the Mordell clause gives a weak abc inequality over every number field
+
+**Theorem 2.** PROVED, using AllDegrees.Mordell only. For every number field K and every x ∈ K ∖ {0, 1}:
+
+  h(x) ≤ 4^{2^{420}+1} · ( log rd_K + rad_K(x) + 5 log 2 + (1 + log(16 d_K))^{2^{55}} ),
+
+where rad_K(x) = `logarithmicRadical x` of AbcInequalityFields.lean. Over Q, with a + b = c coprime and positive:
+
+  log c ≤ 4^{2^{420}+1} ( log rad(abc) + 5 log 2 + (1 + log 16)^{2^{55}} ).
+
+*Proof.* Let L = K(X, Y) with X⁴ = x and Y⁴ = 1 − x, so [L : K] ≤ 16. The point (X, Y) lies on G = X⁴ + Y⁴ − 1, which has δ = 4, H = 0, is absolutely irreducible and has genus 3, so `HasLargeHeight` holds. AllDegrees.Mordell over L gives
+
+  h(X) ≤ 4^{2^{420}} (log rd_L + (1 + log [L:Q])^{2^{55}}),
+
+and h(x) = 4h(X).
+
+Ramification in L/K occurs only at places v where x or 1 − x is not a v-unit, or v | 2. Apply the local bound of 1.2. At odd places, the ramification is tame Kummer ramification, so ramification indices divide 4 and v_w(e) = 0. At places above 2, e_{w/v} ≤ 16, so v_2(e_{w/v}) ≤ 4:
+- places v ∤ 2 with v in the support contribute ≤ log N v / d_K each, in total ≤ rad_K(x);
+- places v | 2 contribute ≤ Σ_{v|2}(1 + 4e_v) f_v log 2 / d_K ≤ 5 log 2.
+
+So log rd_L ≤ log rd_K + rad_K(x) + 5 log 2. Over Q, h(a/c) = log c. □
+
+**Status and prior art.** KNOWN-IMPLICATION in shape: Moret-Bailly (Astérisque 183, 1990) showed that an effective Mordell theorem with explicit dependence on the field implies an abc-type inequality, and the Belyi / Fermat-cover route is Elkies' argument run backwards (see also Frey; van Frankenhuijsen). New here: the explicit constant, and the fact that the specific announced clause, with its root-discriminant and polylog-degree form, delivers it with no use of Belyi maps (three points suffice).
+
+**Consistency with AbcInequalityFields.lean (reverse direction).**
+- The derived inequality has radical coefficient 4^{2^{420}+1} instead of 1 + ε, so it is strictly weaker on the radical. **No tension.**
+- Its degree term (1 + log 16d)^{2^{55}} is much smaller than the exponent 2^{2^{13}(t+2)} of the announced AllDegrees abc form at every t ≥ 0. So, for triples whose radical is small compared with their degree, the Mordell clause gives a better bound than the announced abc clause.
+- Together with Elkies (abc ⇒ Mordell, see the package AnnouncedAbcCrossoverIndexAndDependencyWeb), the two clauses are equivalent up to the radical coefficient: weak abc with root-discriminant term ⟺ AllDegrees-shape Mordell.
+
+## 4. Theorem 3: points of large height generate fields of large discriminant
+
+**Theorem 3.** PROVED, using AllDegrees.Mordell. Let C be a curve of genus ≥ 2 over a number field K_0, given by G of degree δ and height H. Then every algebraic point P of C, with D = [K_0(P) : Q], satisfies
+
+  log rd_{K_0(P)} ≥ h(P) / δ^{2^{420}} − H − (1 + log D)^{2^{55}}.
+
+*Proof.* Apply AllDegrees.Mordell over K = K_0(P). □
+
+Consequences:
+1. **Root-discriminant Northcott.** For fixed C, the algebraic points with [K_0(P):Q] ≤ D and log rd_{K_0(P)} ≤ R are finite in number and effectively listable (bounded height and degree).
+2. **Bounded-discriminant towers.** In an infinite tower L_1 ⊂ L_2 ⊂ … with bounded root discriminant (Golod–Shafarevich towers, e.g. Martinet's, rd < 93), every point of C(L_k) has height ≤ c(C)(1 + log [L_k:Q])^{2^{55}}. The height grows at most polylogarithmically in the degree along the tower.
+   - On P¹ and on elliptic curves, points over L_k of height ≫ [L_k:Q] exist trivially (any element of large height).
+   - So the bound separates genus ≥ 2 from genus ≤ 1 over such towers.
+   - Whether C(L_∞) is finite remains OPEN: the bound does not combine with Northcott, because the degree is unbounded.
+3. This is the shape of Vojta's conjecture for algebraic points on curves (with the arithmetic discriminant d_a(P) = log rd), with δ^{2^{420}} in place of 1 + ε.
+
+## 5. What this means for the project's objects
+
+- **Integral points on hyperbolic curves** (two-unknown equations over Z, O_K, O_S; the one-dimensional strata of product systems): Theorem 1 shows that the AllDegrees.Siegel inputs used earlier (packages IntegralPointsThueMahlerAndTwoUnknownComplexity, TwoUnknownEquationsAndMordellWeilRanks) can all be replaced by AllDegrees.Mordell. The NP and decidability conclusions survive with A(δ) in place of δ^{2^{420}}.
+- **What descent cannot add.** The construction in Theorem 1 needs a boundary point: n ≥ 1 when g = 1, n ≥ 3 when g = 0. For rational points (n = 0) or Pell-type curves (g = 0, n ≤ 2) no cover étale over U has genus ≥ 2 (Riemann–Hurwitz). This is the curve case of the barrier proved in the companion package EtaleDescentBarrierForGenusOneAndLogCalabiYauStrata.
+
+## 6. Self-check
+
+- *Quantifiers.* A(δ) depends only on δ; K, H, S are arbitrary. The bound is uniform in K through log rd_K and (1 + log d_K)^{2^{55}}.
+- *Effectivity.* Every cover is explicit. The field L is not needed in advance: the bound is applied to the unknown fibre field, and only its root discriminant (bounded by (RD)) and its degree (≤ 16 c_1(δ) d_K) enter.
+- *Number field vs Q.* All statements are over arbitrary K. Theorem 2 over Q is the special case d = 1.
+- *Integral vs rational.* Integrality is used only to bound ramification (1.1); the cover's genus ≥ 2 makes the rational-point bound applicable.
+- *Weakest step.* The polynomial bounds c_1..c_8(δ) on the degree and height of the explicit covers and of the auxiliary field K_1 are asserted from elimination theory and not written out; A(δ) is not made explicit. Theorem 2 has no such step: everything there is explicit.
+
+## References
+
+- L. Alpöge and collaborator, announced December 2026 (x.com/__alpoge__/status/2130080183470411888; statements alpo.ge/statements_only.tar.gz): EffectiveMordellSharp.lean (AllDegrees.Mordell, AllDegrees.Siegel), EffectiveMordell.lean (Plane), AbcInequalityFields.lean.
+- C. Chevalley, A. Weil (1932); A. Weil (1929). Y. Bilu, M. Strambi, A. Surroca, Quantitative Chevalley–Weil theorem for curves, arXiv:0908.1233. K. Draziotis, D. Poulakis.
+- J.-P. Serre, Quelques applications du théorème de densité de Chebotarev, Publ. Math. IHÉS 54 (1981).
+- L. Moret-Bailly, Astérisque 183 (1990). N. Elkies, IMRN 1991. G. Frey. M. van Frankenhuijsen. P. Vojta, LNM 1239.
+- J. Martinet (towers of bounded root discriminant); E. Golod, I. Shafarevich.

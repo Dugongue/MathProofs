@@ -6967,3 +6967,10 @@ Generic product systems H_n of shape k: the solution variety is a complete inter
 ### CampanaPointsOnPlaneOrbifoldsInSixProductSystems
 Conditionally on the announced truncated Vojta inequality (VojtaConjecture.lean, statement released without proof), integer pairs (a, b) at which a smooth cubic F(a, b) with squarefree leading form takes a nonzero 4-full value lie on an explicit curve or have explicitly bounded height; in general this holds whenever deg F·(1 − 1/m) > 2 for m-full values. The six-product system F(a, b) = c⁴d⁵ is solved up to a single Euclidean (2, 2) oracle for one unknown. It is not of log general type, and no polynomial pencil gives it a general-type orbifold base, so the two-dimensional truncated inequality is used essentially. m* is unchanged. Written proof, not independently audited. [Package](CampanaPointsOnPlaneOrbifoldsInSixProductSystems/)
 <!-- v02-campana-plane-20261207:end -->
+
+
+<!-- m05-cwdescent-20261207:start -->
+### ChevalleyWeilDescentAndAnnouncedMordellHeights
+
+The announced degree-uniform effective Mordell bound (root-discriminant form) makes Chevalley-Weil descent twist-free: the announced Siegel clause follows from the Mordell clause with the same S-term, and the Fermat quartic gives an explicit weak abc over every number field (radical coefficient 4^(2^420+1), degree term (1+log 16d)^(2^55)). Points of large height on genus >= 2 curves generate fields of large root discriminant. Written proof, not independently audited. [Package](ChevalleyWeilDescentAndAnnouncedMordellHeights/)
+<!-- m05-cwdescent-20261207:end -->
