@@ -7053,3 +7053,9 @@ Mapping degree sets of the form {0} ∪ ±Q(Z^n): recursive for n ≤ 2 using th
 ### FiniteFoldDefinitionsOfIntegersUnderAnnouncedAbc
 Asks whether the announced abc gives a finite-fold Diophantine definition of Z in Q or quadratic fields (needed for the exact level of "infinitely many points"). Unconditionally, the witness variety of any finite-fold definition of an infinite set of S-integers has dense points but no curve with infinitely many points; under abc it has no general-type orbifold fibration. In the Kozachinskiy-Pasten-Vidaux definition abc forces the elliptic witness to be tP for almost all t, but four other sources of infinitely many witnesses remain; finite-fold definitions are equivalent to a finite-fold elliptic index graph. Question open. Written proof, not independently audited. [Package](FiniteFoldDefinitionsOfIntegersUnderAnnouncedAbc/)
 <!-- x07ff-20261207:end -->
+
+
+<!-- g05-pellnorms-20261207:start -->
+### ProductPellGeneralNormsAndShiftedForms
+Product x Pell beyond w = 1, c = 0: general Pell norms reduce orbitwise to the non-Lucas 2-adic Kummer criterion, and shifted forms pq = ar + bt + c with Delta = dc^2 + wN(g) a square become two-target divisibility problems (sufficiency conditional on the announced ERH). For non-square Delta every good prime divisor splits in Q(sqrt Delta), an unconditional obstruction; plus an explicit Hooley-type bound for the Artin-type prime with Frobenius condition under ERH. Written proof, not independently audited. [Package](ProductPellGeneralNormsAndShiftedForms/)
+<!-- g05-pellnorms-20261207:end -->
