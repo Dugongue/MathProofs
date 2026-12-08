@@ -7773,3 +7773,9 @@ Solution counts and solvability probabilities for random polynomial systems over
 ### RigidTensorSpecialLinearCharge
 On strongly rigid tensors (almost all tensors for n >= 8) the special-linear charge group is the same for every orbit, of order (q-1)gcd(n,q-1)^2; TI_SL, prescribed-determinant transport and charge computation are equivalent given a TI oracle, and average-case success gives worst-case success on most orbits. Polynomial semi-invariants see only the geometric part, never the Kummer part; random self-reductions stay inside the determinant-simulation barrier model; average-case TI search would close the core but the best known algorithms are exponential (about q^{n/2}, heuristic) and its hardness is a cryptographic assumption. Open Question 1.9 remains open. Written proof, not independently audited. [Package](RigidTensorSpecialLinearCharge/)
 <!-- rigidcore-20261207:end -->
+
+
+<!-- rbset-20261207:start -->
+### RealBilinearSystemsAndExistentialTheory
+For a fixed nonzero integral bilinear form B, real feasibility of Manin B-systems is existential-theory-of-the-reals complete whenever the centre of the adjoint algebra has a real point, and polynomial-time equivalent to Hilbert Nullstellensatz over C when B is of complex type (e.g. complex multiplication). An explicit form with centre Z[i] is still ER-complete, so the centre alone does not decide; a dichotomy is conjectured. Written proof, not independently audited. [Package](RealBilinearSystemsAndExistentialTheory/)
+<!-- rbset-20261207:end -->
