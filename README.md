@@ -7029,3 +7029,9 @@ Reads the bounded-degree and degree-uniform clauses of the announced VojtaConjec
 ### PrimitiveRootPredicateOverPrimeFieldsUnderAnnouncedERH
 Prime fields with a predicate G for primitive roots: an unconditional type theorem shows each closed sentence's Boolean type of non-primitive roots lies in an explicit computable family, so every 'finitely many p' verdict is unconditional. Under the announced ERH (Hooley-Matthews-Lenstra method, non-abelian Kummer fields, so the Lean-verified Dirichlet GRH does not suffice) every type in the family has positive density, making the closed 'infinitely many p' theory decidable with a zero-one density law. Written proof, not independently audited. [Package](PrimitiveRootPredicateOverPrimeFieldsUnderAnnouncedERH/)
 <!-- primroot-erh-20261207:end -->
+
+
+<!-- aux-primes-20261207:start -->
+### AuxiliaryPrimeChoicesAndTheTwoRiemannHypotheses
+Census of every auxiliary prime chosen in the Manin / Hilbert-tenth series: each is elementary, in a fixed field, abelian (Lean-verified Dirichlet GRH improves an exponent only) or Kummer-cyclotomic (only the announced ERH helps, from doubly exponential to polynomial in the modulus), so no decision procedure changes complexity class. The Dirichlet prime sequence of the Galois-source construction is forced to be doubly exponential under any hypothesis but is removable via degree-q subfields of Q(zeta_{q^2}). Written proof, not independently audited. [Package](AuxiliaryPrimeChoicesAndTheTwoRiemannHypotheses/)
+<!-- aux-primes-20261207:end -->
