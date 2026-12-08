@@ -8414,3 +8414,10 @@ Recognition of algebraic matroids is undecidable in fixed prime / unspecified ch
 
 `TotallyRealUniformDiophantineAndTheMasterTheorem` — Bhargava–Burungale (arXiv:2612.08971) give a total-degree-≤4 polynomial defining Z in any totally real number field K, uniform over all subrings of K containing 1. Crossed with the bilinear master theorem (arXiv:2612.00484): the Manin-type decision problem becomes uniform *down the subring lattice of each totally real field* (one bilinear template for O_K and every S-integer ring), but the uniformity stops at the field — the polynomial depends on K, so inter-field uniformity is not implied. An abc-conditional route (Pasten–Vidaux arXiv:2611.24748) to inter-field uniformity is given. Status: written proof, not independently audited.
 <!-- totally-real-uniform-master:end -->
+
+
+<!-- ff-dprm-bilinear:start -->
+### DPRM over global function fields, bilinear feasibility, and unconditional torsion loci
+
+`GlobalFunctionFieldDPRMAndBilinearFeasibility` — Pasten–Vidaux (arXiv:2611.31218) prove the DPRM property (Diophantine = listable) for finite separable extensions K of F_q(t), q≡3 mod 4. Crossed with the bilinear master theorem (arXiv:2612.00484): the Manin-type feasibility problem QBLIN(B_K) is Σ⁰₁-complete, a DPRM-sharpening of the number-field correspondence that needs no analogue of the Koymans–Pagano input. Also removes the conditionality of the morning package UniformFunctionFieldTorsionDiophantineLocus for each fixed abelian variety: the torsion locus and the infinitude predicate are unconditionally Diophantine over these fields. Status: written proof, not independently audited.
+<!-- ff-dprm-bilinear:end -->
