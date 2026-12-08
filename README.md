@@ -8099,3 +8099,9 @@ Obstruction statements for any absolute Frobenius-plus-derivation structure on S
 ### FunctionalVPVNPBooleanConsequences
 What a functional (Boolean-cube) version of the claimed VP != VNP bound for the Hamiltonian-cycle polynomial would imply: over F_2 it is literally a Boolean circuit bound, giving parity-P not in SIZE(2^{c(log n)^{4/3}}) almost everywhere, hence PP, PSPACE, EXP not in P/poly, P != PSPACE and subexponential derandomisation; the ineffective threshold is harmless. NP not in P/poly is shown equivalent to the same functional bound restricted to digraphs with at most one Hamiltonian cycle (Valiant-Vazirani), so the decision/counting gap is exactly that restriction; the quasi-polynomial rate is too weak for the Forbes-Kumar-Saptharishi ACC0 route. Written proof, not independently audited. [Package](FunctionalVPVNPBooleanConsequences/)
 <!-- reach-consequences-20261207:end -->
+
+
+<!-- reach-constdepth-20261207:start -->
+### FunctionalConstantDepthRung
+A ladder of functional (Boolean-cube) lower-bound statements for the Hamiltonian-cycle polynomial and the permanent, each with its exact Boolean meaning. Constant-depth arithmetic circuits over F_p equal AC0[MOD_p, MOD_{p-1}] functionally (AC0[6] for p = 3), and over Q they contain TC0. Multilinear, depth-3 and F_2 constant-depth rungs are known; the lowest open rung is constant depth over F_p (p odd) or Q, where the formal bound is already known (Limaye-Srinivasan-Tavenas, Forbes), so the remaining gap is exactly an AC0[6]- or TC0-type lower bound. Written proof, not independently audited. [Package](FunctionalConstantDepthRung/)
+<!-- reach-constdepth-20261207:end -->
