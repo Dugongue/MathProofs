@@ -6687,3 +6687,9 @@ The package now records that ProductPellArtinHypothesisUnderAnnouncedERH, writte
 ### SolutionCountLadderOnCurveFibres
 On parameter families whose complex fibres are curves, the repository's counting ladder over Z (Inf Π₂, exactly-k d.c.e., finite-fold Π₃) collapses: infinitude of a fibre is decidable unconditionally (Siegel plus genus-0 criteria), finite-fold becomes Π₁-complete (explicit Pell–conic gadget), and exact counts are computable unconditionally in genus ≤ 1 and, conditionally on the announced effective Mordell statement (Alpöge and coauthor, Dec 2026, released without proof), in all genera. The dimension threshold for undecidability of H10(Z) is between 2 and 10 (conditionally), and every repository completeness result needs fibres of dimension ≥ 2 with log-special pieces, so nothing announced conflicts. Written proof, not independently audited. [Package](SolutionCountLadderOnCurveFibres/)
 <!-- c-curveladder-20261207:end -->
+
+
+<!-- fourterm-20261207:start -->
+### VariableExponentFourTermEquationsUnderAnnouncedBound
+Conditional on the announced four-term height bound (Alpöge and coauthor, Dec 2026, statement without proof): the diagonal equation c1x1^N+...+c4x4^N=0 with the exponent N as an unknown (N >= 7, N != 8) has a computable solution set over every number field; height-zero solutions are periodic in N. Over Z, all non-trivial solutions of a^N+b^N=c^N+d^N with N >= 7, N != 8 satisfy N log max <= ack(13,30), a finite search. Written proof, not independently audited. [Package](VariableExponentFourTermEquationsUnderAnnouncedBound/)
+<!-- fourterm-20261207:end -->
