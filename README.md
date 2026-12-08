@@ -6643,3 +6643,9 @@ What the announced abc and Bombieri–Lang statements (Alpöge and coauthor, Dec
 
 Reads the announced Lean statements on the Skolem problem and positivity of linear recurrences exactly and checks them against known results. Every explicit bound is equivalent to plain decidability; the announced "tame" non-simple classes reduce to stable, oscillating or simple-dominant ones plus an elementary residue, and the cut |B| < 7A is the least integer above 2pi, with the known order-6 hard instances strictly inside the excluded region. The deep clauses follow from the announced effective subspace statement. Written proof, not independently audited. [Package](AnnouncedSkolemAndPositivityStatementsConsistency/)
 <!-- skolempos-20261207:end -->
+
+
+<!-- carries-20261207:start -->
+### CarriesAndGoldenRatioOEISConjectures
+Proofs of three OEIS statements. Detlefs's characterization of A048715 (1-bits at least 3 apart) by (x AND 5x) = x and (x OR 3x) = 3x is proved by a carry argument at the lowest close pair of 1-bits. Cloitre's "(k AND 4k) = 0 iff C(5k,k) is odd" (A048716) follows from Kummer's theorem. Cloitre's equation floor(x*phi*floor(x/phi)) = floor(x/phi*floor(x*phi)) is shown to have exactly the terms of A001519 as positive solutions, by reduction to x*phi*{x*phi} <= 1. Written proof, not independently audited; re-checked in exact integer arithmetic. [Package](CarriesAndGoldenRatioOEISConjectures/)
+<!-- carries-20261207:end -->
