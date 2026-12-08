@@ -6948,3 +6948,9 @@ Specialising the announced Sharp Mordell height bound (Alpöge and collaborator,
 ### BoundedDegreePointsAndDensityDegreeSetsOfHypersurfaces
 Checks that the bounded-degree clause of the announced BombieriLangHypersurface statement follows from its height clause with the announced constants (the first size term exactly pays for the exceptional polynomials), so the two are consistent. Conditionally: points of bounded degree and discriminant lie on explicit hypersurfaces, and rational line sections of general-type hypersurfaces cut out fields whose discriminant grows like a power of the line height outside an explicit divisor. Unconditional density-degree constructions for hypersurfaces, and a higher-dimensional Debarre-Klassen conjecture left open. Written proof, not independently audited. [Package](BoundedDegreePointsAndDensityDegreeSetsOfHypersurfaces/)
 <!-- v03-bddeg-20261207:end -->
+
+
+<!-- integer-term-sections-20261207:start -->
+### IntegerTermSectionsOfDiophantineRepresentations
+Tests a proposed route to P vs NP through NP = D: treat witness-finding as a section of the Diophantine family by integer terms and climb by term strength. The bottom rung collapses. Any section by cases makes the set quantifier-free definable, so with +, −, ·, bit length and smash, no Diophantine representation of any set that alternates superpolynomially within one input length, parity included, has a section, and the fibres play no role. Adding floor division lands exactly at uniform TC⁰ (open). Every Diophantine set also has a representation with non-special fibres, so "NP-hard fibres are special" fails as stated. Negative result; written proof, not independently audited. [Package](IntegerTermSectionsOfDiophantineRepresentations/)
+<!-- integer-term-sections-20261207:end -->
