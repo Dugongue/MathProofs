@@ -7071,3 +7071,10 @@ Hilbert's tenth problem over Z[z] (and O_{K,S}[z]) for systems with curve fibres
 ### EffectiveMordellAndTheManinProjectIndex
 Index of thirteen packages applying the effective, sharp and uniform Mordell statements announced by Alpöge and coauthor (December 2026) to the Manin project: genus ≥ 2 strata decided with NP-type bounds, genus-1 and field-uniform two-unknown H10 reduced exactly to ranks, and special / log Calabi–Yau strata (H_3, product × Pell, type (2,2)) shown untouched. Written proof, not independently audited. [Package](EffectiveMordellAndTheManinProjectIndex/)
 <!-- mordell-index-20261207:end -->
+
+
+<!-- grh-manin-index-20261207:start -->
+### RiemannHypothesesAndTheManinProjectIndex
+
+This package indexes 12 packages that apply two GRH statements to the Manin / Hilbert-tenth project: the Lean-verified RH and Dirichlet GRH (Alpöge with Claude, Nov 2026), and the announced Dedekind ERH (Alpöge and coauthor, Dec 2026; statement only). Every GRH-type hypothesis found in the project needs only one of the two. HN ∈ AM and class-group NP ∩ coNP now rest on the announced ERH alone. The real-quadratic ternary H_3 case and the quartic mapping-torus degree set are settled unconditionally. Written proof, not independently audited. [Package](RiemannHypothesesAndTheManinProjectIndex/)
+<!-- grh-manin-index-20261207:end -->
