@@ -7274,3 +7274,9 @@ Hilbert's tenth problem over entire functions of two variables (language z, e^{2
 
 Homotopy classes of maps from a closed 2n-manifold to CP^n are H², with degree x^n. So D(#kCP^n, CP^n) is the set of sums of k n-th powers, and D(#3CP³, CP³) is exactly the set of sums of three cubes, whose decidability is open. Using Wall's classification, every integral cubic form (times 12) is the CP³-degree form of a closed smooth simply connected spin 6-manifold. Hence "is there a map to CP³ of degree 12" is NP-hard on closed 6-manifolds and the count of homotopy classes is #P-hard, while the analogous closed 4-manifold question is still open. Written proof, not independently audited. [Package](MapsToComplexProjectiveSpaceSumsOfPowersAndCubicForms/)
 <!-- cp3cubes-20261207:end -->
+
+
+<!-- fld-h2np-20261207:start -->
+### TwoProductSystemsAreInNP
+Integer solvability of a linear system plus two product constraints (H_2) is in NP, although it contains Pell equations with exponentially long least solutions: Pell-type binary quadratics are the only source of long minimal solutions, and they are handled by Lagarias's succinct certificates. Hence H_2 is NP-complete under Las Vegas reductions, and full three-product systems are in NP. Written proof, not independently audited. [Package](TwoProductSystemsAreInNP/)
+<!-- fld-h2np-20261207:end -->
