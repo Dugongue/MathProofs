@@ -7286,3 +7286,9 @@ Integer solvability of a linear system plus two product constraints (H_2) is in 
 ### CountingBoundedDegreeSolutionsOverPolynomialRings
 The reduction of degree-bounded Hilbert's tenth problem over A[z] to systems over A is a bijection of solution sets, so counting solutions of degree ≤ D over F_q[z] is parsimoniously #P-complete, and over C[z] counting connected components of the solution space is FPSPACE-complete (dimension in AM from announced ERH). Katz's theorem on the coefficient system gives a q-adic divisibility of the count growing linearly in D with slope (m − Σd_i²)/d, a quantitative Tsen–Lang statement. Written proof, not independently audited. [Package](CountingBoundedDegreeSolutionsOverPolynomialRings/)
 <!-- fun-counting-20261207:end -->
+
+
+<!-- bil-feasible-20261207:start -->
+### FeasibleManinBilinearSystems
+For every fixed nonzero bilinear map B over the integers, Manin's bilinear systems with all coordinates in a constant box [−N_B, N_B] are NP-complete under deterministic reductions, and box solution counts equal a polynomial-time computable factor times #SAT. A parsimonious reduction is impossible on symmetric boxes unless NP ⊆ RP (sign involution), but for B = d·uv the box [0, 1] gives exact parsimony and all integer solutions number exactly 2·#SAT. Written proof, not independently audited. [Package](FeasibleManinBilinearSystems/)
+<!-- bil-feasible-20261207:end -->
