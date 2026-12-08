@@ -7603,3 +7603,9 @@ Random instances of the Nullstellensatz problem, of degree-bounded Hilbert's ten
 
 For the NP-complete definite family x² + b(z₁²+⋯+z₄²) = A and its indefinite twin, with (A, b) random, the real-place dichotomy appears only above b ≈ √A. There almost every locally solvable definite instance fails, the failures are not Brauer–Manin, and the trivial answer "no" errs with exponentially small probability under the n-bit encoding. Given the factorisation of b, the definite family is decided in expected polynomial time, although it stays NP-complete with the factorisation given. Written proof, not independently audited. [Package](DefiniteQuadricFamiliesOnAverage/)
 <!-- defquad-avg-20261207:end -->
+
+
+<!-- gen-fixedshape-20261207:start -->
+### GenericDecidabilityOfManinSystemsAtFixedShape
+Random Manin bilinear systems at a fixed shape, coefficients in a height box. For wide shapes (enough right unknowns relative to rows) almost every system obeys an integral Hasse principle with no real condition, so the undecidable problem QBLIN(B) is generically decidable and the solvable density is an explicit Euler product tending to 1; for overdetermined shapes almost no system has a complex solution. The seed "unsolvable for local reasons mod Q" is corrected: no fixed modulus obstructs. Written proof, not independently audited. [Package](GenericDecidabilityOfManinSystemsAtFixedShape/)
+<!-- gen-fixedshape-20261207:end -->
