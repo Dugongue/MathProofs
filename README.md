@@ -7217,3 +7217,9 @@ Every TFNP problem is equivalent, with a bijection of solutions, to finding a bo
 ### PermanentAsAParabolaPointCount
 For a 0/1 matrix A, perm(A) is the number of integer points (x, y) with 0 <= x < 2^h of x^2 - b y = P(A), where b and h depend only on n and P is an explicit quadratic polynomial in the entries; every #P function on the Boolean cube factors the same way. On the cube the permanent is a fixed square-root-counting functional composed with a degree-2 map. Written proof, not independently audited. [Package](PermanentAsAParabolaPointCount/)
 <!-- count-perm-20261207:end -->
+
+
+<!-- arith-ternary-20261207:start -->
+### IndefiniteTernaryQuadricFamiliesAndTheQuadricDichotomy
+Fixed-shape indefinite ternary quadric families Q_a(y) = n(a) are in NP ∩ coNP ∩ ZPP^FACT (modulo the cited local spinor-norm tables of Schulze-Pillot), via an explicit form of Kneser's spinor-exception criterion that also decides which half of the spinor genera represents n; rank ≥ 4 non-diagonal indefinite families are in NP ∩ coNP. With earlier results: for rank ≥ 3 the real place decides (indefinite easy, definite NP-hard), for rank 2 it decides nothing. Written proof, not independently audited. [Package](IndefiniteTernaryQuadricFamiliesAndTheQuadricDichotomy/)
+<!-- arith-ternary-20261207:end -->
