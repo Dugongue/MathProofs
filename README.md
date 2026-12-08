@@ -7091,3 +7091,10 @@ Unconditional lift: rational points on k-folds reduce many-one to points on gene
 
 Using the announced Lang–Vojta and Bombieri–Lang statements, every positive-dimensional component of the Zariski closure of the integral solutions of any Diophantine representation (fibrewise or on the total space) is not of log general type, is weakly special, and is never proper. Curve components are only A¹ or real-quadratic norm tori (Siegel). Because this holds for every Diophantine set, undecidable ones included, speciality of the essential fibre carries no complexity information; the closure of polynomial-height witnesses is always finite. Written proof, not independently audited. [Package](EssentialFibresUnderLangVojta/)
 <!-- pts-lv-20261207:end -->
+
+
+<!-- pts-uc-20261207:start -->
+### UniformWitnessCountsOffTheLangLocus
+
+From the announced uniform Bombieri–Lang statement: for a representation of degree d in m unknowns, at most ack 23 (max(m,d,1)+1) rational points of each fibre lie off its Lang locus, uniformly in x and with no dependence on Mordell–Weil ranks. So the witness count equals the count on the special part up to O(1). In two unknowns, witnesses on genus-≥2 components are boundedly many and have O(n) bits (announced effective Mordell for plane curves). The generic fibre over the x-line can be of general type and non-isotrivial while the witness pairs are Zariski dense. Written proof, not independently audited. [Package](UniformWitnessCountsOffTheLangLocus/)
+<!-- pts-uc-20261207:end -->
