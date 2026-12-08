@@ -7235,3 +7235,9 @@ Over F_2, Ax-Katz forces 2^{ceil(n/d)-1} to divide the number of zeros of a degr
 ### SharpPHardBoxCountsInsideTheCircleMethodRange
 Counting integer zeros of the nonsingular five-variable quadratic form x^2 + uz - vt in boxes is #P-complete, although the form lies inside Birch range; the split form xy - zw gives #P-hardness under Las Vegas reductions. Circle-method smoothness concerns dilates of one fixed box, while the hard inputs vary box shape, so the guess that smooth asymptotics forbid #P-hardness is refuted for box counts. Written proof, not independently audited. [Package](SharpPHardBoxCountsInsideTheCircleMethodRange/)
 <!-- count-birch-20261207:end -->
+
+
+<!-- arith-onepar-20261207:start -->
+### NPHardnessWithOneParameterOrOneProduct
+One parameter is never a restriction: injective polynomial decoding gives explicit integer-valued polynomials whose value sets are NP-complete (6 variables, deterministic) or NP-hard under Las Vegas reductions (3 variables, degree 12), while univariate value sets are in P; the only open dimension is 2. For product systems, H_0 is in P and already H_1 (one product constraint) is NP-complete under Las Vegas reductions, bounded H_1 NP-complete, H_4 NP-hard deterministically. Written proof, not independently audited. [Package](NPHardnessWithOneParameterOrOneProduct/)
+<!-- arith-onepar-20261207:end -->
