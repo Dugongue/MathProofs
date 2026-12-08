@@ -7578,3 +7578,9 @@ For a Dunfield–Thurston random 3-manifold M and an odd prime p, the degree set
 
 Random Pell-type equations x² − by² = a with (a, b) uniform in a box: the proportion of solvable instances is ≪ (log log M)^{-1/2}, and a polynomial-time never-wrong algorithm decides all but that fraction by a small-prime local obstruction, although the family is NP-hard in the worst case. The negative-Pell slice is treated via Koymans–Pagano and Rédei 4-ranks; Levin average-case complexity stays open. Written proof, not independently audited. [Package](RandomPellTypeEquationsOnAverage/)
 <!-- pell-avg-20261207:end -->
+
+
+<!-- langdesc-20261207:start -->
+### DeterminantChargeLangDescent
+For every tensor over a finite field, the charge group separating special-linear classes inside an ordinary class splits canonically by Lang descent into a geometric part, which is seen by relative invariants and never dies in extensions, and a Kummer part in H^1(F, pi_0 ker det), which is exactly what some finite extension forgets and which no invariant sees. Restriction of scalars and automorphism twists are natural and blind to the charge. Structural result, no reduction; Open Question 1.9 remains open. Written proof, not independently audited. [Package](DeterminantChargeLangDescent/)
+<!-- langdesc-20261207:end -->
