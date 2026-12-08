@@ -7923,3 +7923,9 @@ NP = D over a ring of integers, a ring of S-integers or a number field holds iff
 ### FixedDiophantineFamiliesAndLogSpecialLoci
 Which total-space geometry allows a fixed polynomial family F(x, w) = 0 to be NP-hard? None can be excluded globally: by Putnam's trick and NP = D, every NP language is the value set of a polynomial, so the total space may be affine space. Under the announced integral-point Lang–Vojta statement (qualitative only), hardness lives on the closure of the integral points: if it has dimension ≤ 1 the language is in P, and otherwise some component of dimension ≥ 2 that is not of log general type (for surfaces: A¹-fibred, G_m-fibred or log Calabi–Yau) carries it. The Manders–Adleman parabolas and the Pell surface of NP = D realise the first two types. Written proof, not independently audited. [Package](FixedDiophantineFamiliesAndLogSpecialLoci/)
 <!-- na-logspecial-20261207:end -->
+
+
+<!-- index-certificates-20261207:start -->
+### IndexCertificatesOfIntegersAreExponentiallyLong
+Certifying an integer x as an index (u^m on a norm-one torus, mQ on an elliptic curve, abs(m) >= abs(x)) costs at least c(delta)abs(m) bits on tori and abs(m)^(1/2-o(1)) bits on elliptic curves, unconditionally and uniformly in the group; the announced Lang-Silverman HeightGap sharpens the elliptic bound to m^2/B and gives a uniform counting barrier in every rank. So the Denef, Poonen-type and Kozachinskiy-Pasten-Vidaux definitions cannot give NP = D over O_K or Q. Written proof, not independently audited. [Package](IndexCertificatesOfIntegersAreExponentiallyLong/)
+<!-- index-certificates-20261207:end -->
