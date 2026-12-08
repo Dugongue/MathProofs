@@ -7047,3 +7047,9 @@ Conditional on the announced abc over number fields, Bhargava-Burungale and Mazu
 ### PolynomialImageDegreeSetsDecidabilityLadder
 Mapping degree sets of the form {0} ∪ ±Q(Z^n): recursive for n ≤ 2 using the announced effective Siegel bound (Alpöge and collaborator, Dec 2026), non-recursive for an explicit Q in 12 parameters (Sun), so 3 ≤ ν_deg ≤ 12. The sums-of-three-cubes set is itself a mapping degree set of 8-manifolds; three parameters in degree ≥ 4 with smooth leading form are recursive under the announced Lang–Vojta heights. Written proof, not independently audited. [Package](PolynomialImageDegreeSetsDecidabilityLadder/)
 <!-- m07-degsets-20261207:end -->
+
+
+<!-- x07ff-20261207:start -->
+### FiniteFoldDefinitionsOfIntegersUnderAnnouncedAbc
+Asks whether the announced abc gives a finite-fold Diophantine definition of Z in Q or quadratic fields (needed for the exact level of "infinitely many points"). Unconditionally, the witness variety of any finite-fold definition of an infinite set of S-integers has dense points but no curve with infinitely many points; under abc it has no general-type orbifold fibration. In the Kozachinskiy-Pasten-Vidaux definition abc forces the elliptic witness to be tP for almost all t, but four other sources of infinitely many witnesses remain; finite-fold definitions are equivalent to a finite-fold elliptic index graph. Question open. Written proof, not independently audited. [Package](FiniteFoldDefinitionsOfIntegersUnderAnnouncedAbc/)
+<!-- x07ff-20261207:end -->
