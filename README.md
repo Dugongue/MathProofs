@@ -6723,3 +6723,9 @@ Hilbert's tenth problem over K[z] (K a number field) for systems whose generic f
 ### PowerfulPolynomialValuesDecidabilityBoundary
 Complete decidability map for "F(t) is m-full" (over Z: F(t) = x²y³ and its m-full analogues) in terms of the orbifold type of the roots. General-type types have finitely many solutions with an explicit height bound, conditionally on the announced abc over number fields (Alpöge and coauthor, Dec 2026, released without proof); the non-hyperbolic types are decidable unconditionally and infinite when solvable; the single remaining Euclidean type (e.g. powerful values of quadratics) is reduced to a discriminant-parameter Pell family and left open. Written proof, not independently audited. [Package](PowerfulPolynomialValuesDecidabilityBoundary/)
 <!-- e-powerful-20261207:end -->
+
+
+<!-- effml-20261207:start -->
+### EffectiveMordellLangForFinitelyGeneratedGroups
+Conditional on the announced effective Faltings statement with its degree bound for special subgroups (Alpöge and coauthor, Dec 2026, statement without proof), Mordell-Lang becomes effective: for a finitely generated subgroup of an abelian variety and a closed subvariety, the intersection is computed as an explicit finite union of cosets; rational points are computable relative to a Mordell-Weil oracle. Frontier for vector group times abelian part: no vector factor decidable, eleven vector coordinates undecidable, one vector coordinate with a torus is the first open cell; division hulls stay out of reach. Written proof, not independently audited. [Package](EffectiveMordellLangForFinitelyGeneratedGroups/)
+<!-- effml-20261207:end -->
