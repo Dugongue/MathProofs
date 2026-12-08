@@ -163,3 +163,9 @@ A resultant bound shows that an integer point of size beyond C_d H^{2d} lies on 
 ### GammaCoreCongruenceFilterIsEffective
 The QS(4) genus-one core (Γ) — rational points on a smooth genus-one quartic E_0 ⊂ P^3 in prescribed residue classes of primitive vectors mod D — is shown to be an unconditionally effective computation relative to a single oracle: Mordell–Weil generators of Jac(E_0) (or a proof E_0(Q)=∅). The scalar congruence p ≡ μw (mod D) factors by CRT into local clopen conditions U_ℓ, each the preimage of an explicit finite set in E_0(Z/ℓ^{a_ℓ}); given generators, (Γ) is a finite coset check in ∏_{ℓ|D} E_0(Q_ℓ)/H_ℓ with index dividing ∏ #(E_0(Q_ℓ)/H_ℓ), with no Sha hypothesis in the post-processing. So the parent package's Sha dependence for (Γ) is relocated entirely into the classical Mordell–Weil computation (Swanson's equivalence), while the residue-class filter special to QS(4) is unconditional. Not everywhere-locally-soluble E_0 gives an unconditional NO; period(E_0) | 4, so Sha[2^∞]=0 forces E_0(Q)≠∅. Written proof, not independently audited. [Package](GammaCoreCongruenceFilterIsEffective/)
 <!-- qs4-gamma-filter-20261207:end -->
+
+
+<!-- r9index-20261207:start -->
+### DischargedCatalogueCrossoverIndexAndTierMap
+Index of the nine packages crossing the catalogue of conditional literature discharged by the announced statements with the decidability, complexity and Hilbert tenth work of this repository, and an updated tier map: two-unknown fragments over Z all decidable, RH an explicit no-instance, density thresholds for rational (r = 4) and integral (r = 3) distance problems, new rows for pseudo-exponentiation and isogeny orbits; no undecidability threshold moves, for a structural reason recorded here. Written proof, not independently audited. [Package](DischargedCatalogueCrossoverIndexAndTierMap/)
+<!-- r9index-20261207:end -->
