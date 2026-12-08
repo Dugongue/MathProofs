@@ -7147,3 +7147,9 @@ For fixed-shape Diophantine families with affine quadric fibres, the real place 
 ### ParsimoniousDiophantineRepresentationsOfNP
 Makes the polynomial-witness proof of NP = D parsimonious: for every nondeterministic polynomial-time machine there is a polynomial-height Diophantine representation over N whose witness count equals its number of accepting computations. Hence single-fold polynomial-height representations give exactly UP, few-fold give FewP, and witness counts give exactly #P (also ParityP, GapP, SPP). The global single-fold version would imply single-fold MRDP; integer unknowns stay open. Written proof, not independently audited. [Package](ParsimoniousDiophantineRepresentationsOfNP/)
 <!-- cnt-parsimonious-20261207:end -->
+
+
+<!-- cnt-genus2-20261207:start -->
+### GenusTwoFibresBoundedAmbiguity
+From the announced uniform Mordell count (rank-free) and the announced height bound for plane curves: a fixed-shape two-unknown Diophantine family whose fibres are irreducible curves of genus at least 2 has at most a constant number of points per fibre, all of linear bit length. So its set is in UP with constant ambiguity (hence FewP, SPP), and it cannot be NP-hard unless NP has constant ambiguity; genus 0 can be NP-complete (Manders-Adleman), genus 1 is open. Written proof, not independently audited. [Package](GenusTwoFibresBoundedAmbiguity/)
+<!-- cnt-genus2-20261207:end -->
