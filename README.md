@@ -8214,3 +8214,9 @@ C^k germ problems at 0 in R^2 (finite k) remain open, but are bracketed: a C^k s
 ### CongruentNumbersInsideThreeProductSystems
 The congruent-number problem, and rank positivity for every elliptic curve over Q with full rational 2-torsion, reduce to finitely many instances of the residual class R_3 of three-product systems (support-3 stratum). The trivial solutions are removed not by an inequation but by 2-descent classes at the bad primes, which are congruence conditions. Hence a decision procedure for H_3 would decide congruent numbers unconditionally. Written proof, not independently audited. [Package](CongruentNumbersInsideThreeProductSystems/)
 <!-- congruent-r3-20261207:end -->
+
+
+<!-- almost-bipartite-box-csp:start -->
+### AlmostBipartiteBoxCSP
+The odd-cycle transversal of the conflict graph is the exact parameter controlling polynomial-time optimisation of the box constraint families (box B-systems, box tensor-isomorphism, lex-leader). Given an odd-cycle transversal of size k, MIN-deletion is approximated within additive k in linear time — ratio 2−ε when k ≤ (1−ε)τ — and solved exactly in 2^k·linear time, via the almost-bipartite vertex-cover certificate (re-derived here). Conversely the canonical 3-SAT→box reduction has oct ≥ m and τ = n+2m, a Θ(τ) packing of vertex-disjoint 3-clause triangles, so the certificate gives no approximation or parameterised handle on the hard core; all optimisation hardness is localised in the triangles, the binary fragment being bipartite and linear-time solvable. Uses Hexagon 2612.00716 (unaudited) only for its linear-time König certificate. Written proof, not independently audited. [Package](AlmostBipartiteBoxCSP/)
+<!-- almost-bipartite-box-csp:end -->
