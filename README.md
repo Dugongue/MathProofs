@@ -8433,3 +8433,9 @@ Every rational Weierstrass elliptic surface without a II* fibre has a holomorphi
 ### SectionsAvoidingCurvesInTheQuadric
 These are genus-0 families of punctured spheres cut out by a curve D in P¹ × P¹, a test class for continuous sections over P¹ with three or more degenerations and infinite monodromy. An intersection obstruction requires m | e. A horizontal component forces D to be a union of horizontal lines, so the Legendre family has no section. Unions of graphs of non-half-turn rotations have the antipodal map as a continuous, non-holomorphic section, and one explicit instance has infinite monodromy. Written proof, not independently audited. [Package](SectionsAvoidingCurvesInTheQuadric/)
 <!-- sections-avoiding-quadric-curves-20261207:end -->
+
+
+<!-- quadratic-systems-three-unknowns-20261207:start -->
+### QuadraticSystemsInThreeUnknownsAreDecidable
+Systems of any number of quadratic equations in three unknowns are decidable over Z: every curve component has geometric genus at most one (Bezout and Castelnuovo), so Baker–Coates, Poulakis and an elementary Pell-orbit argument finish. With four unknowns, quadratic systems already contain the problem of deciding rational points on genus-one curves cut by two quadrics in P³ (disjunctive reduction; many-one with six unknowns). Written proof, not independently audited. [Package](QuadraticSystemsInThreeUnknownsAreDecidable/)
+<!-- quadratic-systems-three-unknowns-20261207:end -->
