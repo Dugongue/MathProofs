@@ -7535,3 +7535,9 @@ Removes the O(log N) bound on the pointwise-fixing algebra in the geometric rank
 ### GeneratorFreeDeterminantSystemsOverFiniteFields
 Removes the P = BPP hypothesis from the mixed-field multiplicative-system decision used in special-linear tensor isomorphism: deterministic polynomial time, no generators, no factoring of q^e - 1. The squarefree-trace class and two-slice construction become deterministic polynomial given univariate factoring (so in polynomially bounded characteristic), quasi-polynomial for all fields under the announced Extended Riemann Hypothesis; geometric-frame reductions extend to growing fields. Open Question 1.9 remains open. Written proof, not independently audited. [Package](GeneratorFreeDeterminantSystemsOverFiniteFields/)
 <!-- gfds-20261207:end -->
+
+
+<!-- torus-kernel-u1-20261207:start -->
+### TorusKernelTensorDeterminants (update)
+Adds a Las Vegas algorithm for the cyclic torus coset search whenever some blown-up two-component pencil, for any Frobenius shift of small gcd with the degree, has a nonzero finite rank-drop point, and identifies the residual core as tuples whose semi-invariant ratios are invariant under the component scaling. Open Question 1.9 remains open. Written proof, not independently audited. [Package](TorusKernelTensorDeterminants/)
+<!-- torus-kernel-u1-20261207:end -->
