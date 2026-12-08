@@ -7304,3 +7304,9 @@ Over the ring of integers of a fixed number field, diagonal quadric families of 
 ### PolynomialIsomorphismOfManinBilinearProblems
 For every fixed nonzero bilinear map B over the integers, Manin's problem is p-isomorphic to the halting set (so all of them, and Hilbert's tenth problem, are pairwise p-isomorphic), via free padding rows k·B(u,v) − k·B(u,v) = 0 and the Berman–Hartmanis theorem; the bounded version is p-isomorphic (first-order isomorphic, given Agrawal) to SAT. The least witness size of solvable B-systems eventually exceeds every computable function; the extension-problem analogue is stated conditionally. Written proof, not independently audited. [Package](PolynomialIsomorphismOfManinBilinearProblems/)
 <!-- bil-piso-20261207:end -->
+
+
+<!-- fun-honest-20261207:start -->
+### HonestDefinitionsOfTheIntegersNeedExponentiallyManyComponents
+Whether Z is honestly Diophantine over C[z] (witness degree polylogarithmic in the integer) stays open, but an honest definition would need degree-D witness spaces with exp(D^ε) connected components. Definitions built from r Pell tori (Denef's and its variants) have O(D^r) components and therefore need witness degree at least |a|^{1/r} on half of [−M, M], and this exponent is attained for every r. Infinite sets of integers need positive fibre dimension, and an honest definition of the 0/1-coefficient polynomials would suffice. Written proof, not independently audited. [Package](HonestDefinitionsOfTheIntegersNeedExponentiallyManyComponents/)
+<!-- fun-honest-20261207:end -->
