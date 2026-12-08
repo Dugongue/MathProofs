@@ -6904,3 +6904,9 @@ Sorts about 45 GRH-conditional decision and complexity results of this repositor
 ### LangExceptionalSetOfGeneralTypeHypersurfaces
 Reads the exceptional set of the announced BombieriLangHypersurface statement: an explicit, field-independent union of bounded-size hypersurface sections. Conditionally on it, every potentially dense subvariety lies there, so every smooth surface of degree at least 5 in P^3 has finitely many curves of geometric genus at most 1 with an explicit degree bound (open unconditionally), Lang's exceptional set is computable in dimension at most 3, and smooth quaternary forms of degree at least 5 are decidable relative to two-variable H10; quinary forms of degree at least 6 reduce to non-normal complete-intersection surfaces. Written proof, not independently audited. [Package](LangExceptionalSetOfGeneralTypeHypersurfaces/)
 <!-- v03-langexc-20261207:end -->
+
+
+<!-- x02-orbfib-20261207:start -->
+### OrbifoldFibrationsOfThreeProductSurfaces
+Every fibration of an H_3 surface instance (two quadrics in four unknowns) whose Campana orbifold base is of general type has fibre multiplicities 1 or 2 with inf = gcd, at most two double fibres and at least two boundary points, so Baker's method decides it unconditionally; the product x Pell stratum (all parameters) and generic full pencils have no such fibration at all. Hence the announced abc, through effective Orbifold Mordell, decides no H_3 surface that unconditional methods do not: the exact list is empty. Written proof, not independently audited. [Package](OrbifoldFibrationsOfThreeProductSurfaces/)
+<!-- x02-orbfib-20261207:end -->
