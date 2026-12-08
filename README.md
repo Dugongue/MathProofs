@@ -7653,3 +7653,9 @@ A genus table for integral points on random plane curves G(x, y) = 0 with dense 
 ### RandomShapeManinSystemsOutsideAWindow
 Manin bilinear systems with random shape and i.i.d. balanced coefficients. Wide systems are solvable with probability tending to 1 and a polynomial-time witness (via Nguyen-Wood surjectivity of random integer matrices); overdetermined systems are unsolvable with a mod-2 certificate. So QBLIN(B) is generically decidable under every such shape law that avoids a window, which for B = uv with large coefficients is exactly the fixed-shape middle band max(r_L, r_R) <~ s <~ r_L + r_R. Written proof, not independently audited. [Package](RandomShapeManinSystemsOutsideAWindow/)
 <!-- gen-randshape-20261207:end -->
+
+
+<!-- normchain-20261207:start -->
+### NormChainReductionForSpecialLinearTI
+Over number fields, TI_SL reduces to TI by one many-one query on tensors isotopic to the multiplication of any Galois extension (multiquadratic of growing degree, non-abelian, non-solvable) and of etale algebras whose factors have small Galois closures. A norm-chain gadget computes the norm of an existentially quantified element one Galois conjugate at a time with bilinear maps only. Also: transfer of number-field TI_SL results to finite fields by lifting is blocked in this form (Lang). Written proof, not independently audited. [Package](NormChainReductionForSpecialLinearTI/)
+<!-- normchain-20261207:end -->
