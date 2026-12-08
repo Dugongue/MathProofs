@@ -6693,3 +6693,9 @@ On parameter families whose complex fibres are curves, the repository's counting
 ### VariableExponentFourTermEquationsUnderAnnouncedBound
 Conditional on the announced four-term height bound (Alpöge and coauthor, Dec 2026, statement without proof): the diagonal equation c1x1^N+...+c4x4^N=0 with the exponent N as an unknown (N >= 7, N != 8) has a computable solution set over every number field; height-zero solutions are periodic in N. Over Z, all non-trivial solutions of a^N+b^N=c^N+d^N with N >= 7, N != 8 satisfy N log max <= ack(13,30), a finite search. Written proof, not independently audited. [Package](VariableExponentFourTermEquationsUnderAnnouncedBound/)
 <!-- fourterm-20261207:end -->
+
+
+<!-- lewpoonen-20261207:start -->
+### BinaryPolynomialValueSetsAndTheLewPoonenQuestion
+Conditional on the announced FewValues bound (Alpöge and coauthor, Dec 2026, statement without proof), no polynomial in Q[x,y] bounded below on Z^2 has a value set of positive density, which answers the Lew-Poonen question (F(Z^2) = Z>=0?) negatively in every degree; unconditionally only even degree >= 8 was open. The least number of variables of a bounded-below polynomial with image exactly Z>=0 is then 3, attained by x^2+y^2+z^2+z. Written proof, not independently audited. [Package](BinaryPolynomialValueSetsAndTheLewPoonenQuestion/)
+<!-- lewpoonen-20261207:end -->
