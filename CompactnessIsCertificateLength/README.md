@@ -19,7 +19,7 @@ The evidence for (CL) is real: constant boxes (FeasibleManinBilinearSystems, 0ea
 | 1 | idempotence | BooleanGroupSemiringsAndTheIdempotenceWall, c817a36 | 𝔹[G] with torsion-free rank ≥ 2: Σ⁰₁-complete | idempotent, still at the wall |
 | 2 | finite residue data | TropicalShadowsOfManinSystems, 4e6d39e | one fixed p-adic shadow (finitely many primes) has a Σ⁰₁-complete fibre | finite-place information bounds nothing |
 | 3 | finite stalks | PierceStalkTransferForManinBilinearSystems, 8d8ed83 | uniformly decidable stalks realise any c.e. degree | finite local data, arbitrary global degree |
-| 4 | real box | RealBilinearSystemsCentroidDichotomy, 89c0675 | boxed real B-systems ∃R-complete when the real centroid has a real character | compact, but over R; above NP unless NP = ∃R |
+| 4 | real box | RealBilinearSystemsCentroidDichotomy, 89c0675 | boxed complex-type real B-systems (B_C) are ∃R-complete, while unboxed they are equivalent to the complex Nullstellensatz problem | compact, but over R: the box raises HN_C to ∃R; above NP unless NP = ∃R |
 | 5 | bounded degree over C[z] | ManinBilinearProblemOverFieldsAndFunctionRings, b8b0dd9; CountingBoundedDegreeSolutionsOverPolynomialRings, 6e229b5 | ≡ Nullstellensatz problem (PSPACE, AM from announced ERH); component counting FPSPACE-complete | bounded degree bounds dimension, not bits |
 | 6 | polynomial-time witnesses | PolynomialTimeWitnessRungsForEntireFunctionHilbertTenth, 6210f53 | Σ⁰₂-complete | a bounding device that *raises* the level above Σ⁰₁ |
 | 7 | continuity | ComplexityOfContinuousSolutionsInOneComplexVariable, 72bb693 | decidable, 2-EXPTIME upper bound, NP-hard | decidable but far from NP |
