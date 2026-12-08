@@ -8407,3 +8407,10 @@ Recognition of algebraic matroids is undecidable in fixed prime / unspecified ch
 
 `AbelianIntegerRingsFirstOrderVersusDiophantine` — Recent first-order undecidability results for rings of integers of abelian extensions of Q (Mazur–Rubin–Shlapentokh, arXiv:2611.19103; Springer, arXiv:2609.27210) are crossed with the bilinear master theorem (arXiv:2612.00484). The master correspondence QBLIN ≡ H10(O_K) is shown to be *existential* and *finite-degree*; the abelian results are *first-order* and leave the existential problem H10(Z^ab) open. A uniform first-order "master hardness" holds across the whole abelian tower (one formula), while Rumely's 1986 decidability of H10 over the ring of all algebraic integers brackets the open existential problem from above. Status: written proof, not independently audited.
 <!-- abelian-integers-fo-vs-dioph:end -->
+
+
+<!-- totally-real-uniform-master:start -->
+### A uniform degree-four Diophantine model of Z over totally real fields and the master theorem
+
+`TotallyRealUniformDiophantineAndTheMasterTheorem` — Bhargava–Burungale (arXiv:2612.08971) give a total-degree-≤4 polynomial defining Z in any totally real number field K, uniform over all subrings of K containing 1. Crossed with the bilinear master theorem (arXiv:2612.00484): the Manin-type decision problem becomes uniform *down the subring lattice of each totally real field* (one bilinear template for O_K and every S-integer ring), but the uniformity stops at the field — the polynomial depends on K, so inter-field uniformity is not implied. An abc-conditional route (Pasten–Vidaux arXiv:2611.24748) to inter-field uniformity is given. Status: written proof, not independently audited.
+<!-- totally-real-uniform-master:end -->
