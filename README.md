@@ -7078,3 +7078,9 @@ Index of thirteen packages applying the effective, sharp and uniform Mordell sta
 
 This package indexes 12 packages that apply two GRH statements to the Manin / Hilbert-tenth project: the Lean-verified RH and Dirichlet GRH (Alpöge with Claude, Nov 2026), and the announced Dedekind ERH (Alpöge and coauthor, Dec 2026; statement only). Every GRH-type hypothesis found in the project needs only one of the two. HN ∈ AM and class-group NP ∩ coNP now rest on the announced ERH alone. The real-quadratic ternary H_3 case and the quartic mapping-torus degree set are settled unconditionally. Written proof, not independently audited. [Package](RiemannHypothesesAndTheManinProjectIndex/)
 <!-- grh-manin-index-20261207:end -->
+
+
+<!-- gtdimshift-20261207:start -->
+### RationalPointsOnGeneralTypeVarietiesDimensionShift
+Unconditional lift: rational points on k-folds reduce many-one to points on general-type (k+1)-folds (double covers of W x P^1), so existence on general-type varieties is as hard as H10. Conditional on the announced BombieriLangHeights Special clause: points on general-type (k+1)-folds are tt-equivalent to points on all k-folds (surfaces: genus-one existence, plus RANK for finiteness); geometric Lang locus explicit in dim <= 3, dim-4 gap narrowed to strict Calabi-Yau threefolds. Written proof, not independently audited. [Package](RationalPointsOnGeneralTypeVarietiesDimensionShift/)
+<!-- gtdimshift-20261207:end -->
