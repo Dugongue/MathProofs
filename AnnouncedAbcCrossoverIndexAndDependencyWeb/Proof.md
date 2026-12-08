@@ -271,10 +271,172 @@ of Z. The abc + BB definitions are infinitely-fold. OPEN.
 3. Is there an abc-only route (no Lang–Vojta) to any κ̄ = 2 surface stratum of the project, for example through a
    finite étale cover with a general-type orbifold fibration?
 
+## 9. Update: the abc-centred series (ten further packages)
+
+Each item keeps the status given in its own package. "Conditional" means conditional on the named announced
+statement (released without proof). Nothing in this section is re-proved here.
+
+### 9.1 Classification (classes A–E of Section 4)
+
+**A. abc essential, abc alone suffices.**
+- **PowerfulPellCoordinatesInProductSystems** (AbcInequalityRationals; Thm 3 uses AbcInequalityFields).
+  - Pell solutions with a powerful coordinate are bounded by 32 d⁷ tower(3, 126)⁸; qualitatively KNOWN-IMPLICATION
+    (Ribenboim–Walsh).
+  - In the family "Pell conic + monomial coordinate", abc is essential exactly when the exponents are ≥ 2 with
+    gcd 1. That needs 5 products.
+- **ConsecutiveAndThreeTermPowerfulNumbersUnderAnnouncedAbc** (AbcInequalityRationals).
+  - Erdős–Mollin–Walsh triples are bounded.
+  - x − y = k with fullness types (m₁, m₂) has finitely many solutions unless (2, 2).
+  - Hyperbolic fullness types in a + b = c are uniformly bounded by tower(3, 582)^1764.
+- **VariableExponentFermatAndPillaiEquationsUnderAnnouncedAbc** (AbcInequalityRationals; number fields via
+  AbcInequalityFields).
+  - Pillai's equation is bounded in all four unknowns.
+  - Fermat–Catalan has an explicit bound.
+  - Beal's conjecture is equivalent to the absence of a primitive solution with z^r ≤ 2^(144·2^(2^222)): a finite
+    check, conditional on the announced inequality.
+  - Signature spectra are ≡_T the Euclidean cells.
+- **ThreeTermExponentialEquationsAndRadicalDefectUnderAnnouncedAbc** (AbcInequalityRationals / Fields).
+  - Monomial three-term equations with radical defect < 1 have bounded, Presburger solution sets, which are inert in
+    systems.
+  - The exact abc-blind residue is four patterns: active exponent 1, two squares, spherical, Euclidean.
+- **NPCertificatesForAbcDecidableEquations** (abc over Q, or degree-uniform abc over fields). The following have
+  polynomial-size solutions and so lie in NP:
+  - S-unit equations;
+  - Thue–Mahler equations with the form and the primes in the input;
+  - superelliptic integral points;
+  - Mordell curves;
+  - Weierstrass curves (Hall–Lang exponent 577);
+  - the triangle class.
+
+  Fixed-|S| S-unit equations over Q are in P. In Pell type no polynomial height bound exists (KNOWN, Lagarias).
+- **IntegerPolynomialRingsCurveFibresUnderAnnouncedAbc** (AbcInequalityRationals / Fields).
+  - H10 over Z[z] with curve fibres is decidable with no rank oracle.
+  - H10 over O_{K,S}[z] with curve fibres is decidable uniformly.
+  - 2 ≤ μ(Z[z]) ≤ 11.
+  - Unconditionally, PR_1(Z[z]) ≤_T "rational points on genus ≥ 2 curves over Q".
+- **PowerfulValuesOfQuadraticsAndPellSeeds**, Thm 4(a) (AbcInequalityFields): one-unknown m-full systems are
+  decided except exactly the powerful values of one quadratic.
+
+**B. abc + Bhargava–Burungale (+ Mazur–Rubin).**
+- **PrimeDegreeFieldsAndTheReachOfRankStability**: Z is Diophantine in every prime-degree field and in composita
+  whose prime steps intersect in Q.
+  - Quadratic steps reach exactly the multiquadratic fields (PROVED).
+  - Reach forces every Galois subfield to be abelian of squarefree exponent (PROVED).
+  - Unreachable by the method: cyclic ℓ^n (n ≥ 2), non-biquadratic quartic, S_3-sextic, composite S_n / A_n.
+
+**D. Unconditional results about the abc mechanism.**
+- **OrbifoldFibrationsOfThreeProductSurfaces.**
+  - Every fibration of an H_3 surface with general-type orbifold base has multiplicities ≤ 2, inf = gcd, and at most
+    two double fibres, and is decided by Baker's method.
+  - Product × Pell (all parameters) and generic full pencils have no such fibration.
+  - So the set of H_3 surface strata decided by abc but not unconditionally is EMPTY.
+- **PowerfulValuesOfQuadraticsAndPellSeeds** (main part).
+  - A quadratic is powerful somewhere iff a good Pell seed exists.
+  - The exact obstruction is of Ankeny–Artin–Chowla type.
+  - There is a decidable Richaud–Degert criterion.
+  - Local–global is OPEN.
+- **FiniteFoldDefinitionsOfIntegersUnderAnnouncedAbc.** The witness components of any finite-fold definition of
+  an infinite set of S-integers satisfy:
+  - dimension ≥ 2 and dense K-points;
+  - no curve with infinitely many K-points;
+  - pencil-integral, with fibres of genus ≥ 1.
+
+  These conditions are unconditional. Under abc, no witness fibration has a general-type orbifold base. Also:
+  - the abc-based definition of Z in Q (Kozachinskiy, Pasten and Vidaux; also needs finite 2-primary Sha and Dickson)
+    is infinitely-fold, for four reasons abc cannot affect;
+  - a finite-fold definition ⇔ finite-fold DPRM ⇔ a finite-fold elliptic index graph.
+
+### 9.2 Walls, sharpened
+
+- **Wall 1 (ranks).**
+  - Integral coefficients remove the wall in two places, both on abc over Q alone: D_2(Z) versus D_2(Q) ≡_T RANK(Q),
+    and PR_1(Z[z]) versus PR_1(Q[z]) ≡_T RANK(Q).
+  - The Euclidean cells of variable-exponent generalised Fermat reduce to genus-one twists with j = 0 and j = 1728;
+    they contain Sylvester's cube-sum problem.
+  - On the field side, everything beyond prime-degree composita needs a rank-stability statement that is not of
+    cyclic prime-degree type. No announced statement concerns ranks.
+- **Wall 2 (Campana-special).**
+  - For H_3 surfaces the wall is exact. Non-special H_3 surfaces are already decided unconditionally (Baker); no H_3
+    surface has log general type. So abc adds nothing, and the special ones remain OPEN.
+  - The abc-blind residue of exponential three-term equations is the four patterns of 9.1.
+  - The Euclidean cell of powerful values of a quadratic is reduced to Pell seeds with an exact obstruction.
+  - The first product count at which abc is essential is 5 within the Pell-plus-monomial family; whether 4 occurs is
+    OPEN.
+- **Wall 3 / Wall 4 (fields).**
+  - Wall 4 is now located exactly: prime-degree fields and their admissible composita are reached.
+  - The unreachable list is explicit (9.1 B).
+  - Q^ab is unchanged.
+- **Wall 5 (finite-fold).**
+  - The geometry of witnesses is pinned down (9.1 D).
+  - The single missing piece for Inf(Q) Π₂-completeness is a finite-fold squaring graph {(nP, n²P)} on a rank-1
+    elliptic curve.
+  - Inf(Q) and Inf(O_K) stay OPEN.
+- **Exponential side.** abc moves neither bound on ν_exp. The open cell above fibre dimension 2 is the
+  active-exponent-1 pattern or a four-term equation, and abc is blind to both.
+- **Complexity.** Every abc-decidable fragment with a single hyperbolic abc identity is in NP (coNP for
+  non-solvability). Pell-type fragments are decidable but have exponentially long minimal solutions. NP-hardness is
+  OPEN.
+
+### 9.3 Additions to the consequence table (Section 6)
+
+| Project object | Status now | Rests on |
+|---|---|---|
+| H_3 surface strata | non-special ones decided unconditionally; special ones OPEN; abc adds nothing | unconditional (Baker) |
+| Product × Pell with a powerful Pell coordinate | decidable, explicit bound polynomial in d | AbcInequalityRationals |
+| Powerful values of one quadratic (the (2,2) cell) | reduced to Pell seeds; local–global OPEN | unconditional reduction |
+| Consecutive powerful numbers, fullness types in a + b = c | explicit finite outside Euclidean / spherical types | AbcInequalityRationals |
+| Pillai, Fermat–Catalan, Beal | explicit bounds; Beal ⇔ finite check | AbcInequalityRationals |
+| H10 over Z[z], O_{K,S}[z], curve fibres | decidable, no rank oracle; 2 ≤ μ(Z[z]) ≤ 11 | abc alone |
+| H10 over prime-degree fields and their composita | Z Diophantine, 1-complete | abc_K + BB + Mazur–Rubin |
+| Finite-fold definitions of Z | witness geometry forced; reduced to a squaring graph | unconditional + abc |
+| Complexity of the abc-decidable fragments | NP / coNP / #P; fixed-S S-unit in P | abc |
+
+### 9.4 Reverse direction
+
+None of the ten packages finds a conflict with an announced statement or with a project completeness result. Every
+known infinite family of powerful / Fermat-type solutions lies at Σ 1/m_i ≥ 1, where the announced inequality is
+vacuous. The density of integral points on product × Pell agrees with the absence of a general-type orbifold
+fibration.
+
+### 9.5 Open directions not yet worked
+
+- **First-order theories.** abc and definability: (N, +, powerful numbers), (Z, +, k-th powers), (N, +, rad); exact
+  levels.
+- **Hall, Szpiro and Frey curves against the genus-one wall.** Anything short of ranks: generator heights in
+  families, rank-stable families; consequences for genus-one strata of BLIN_3 and H_3.
+- **The Campana-special wall in dimensions 2 and 3.** Orbifold base changes; log K3 and log Enriques surfaces with
+  orbifold structures.
+- **abc and Manin-type counting.** Squarefree and powerful counts; density of solvable fibres; degree sets and
+  product thresholds.
+- **Recognising the abc-decidable surface class from equations.**
+- **abc-only access to κ̄ = 2 strata through finite étale covers.**
+- **abc over Q versus over number fields.** Includes the relative slope-one and slope-two forms for towers of fields.
+- **The Euclidean cells.** Sylvester cube sums and quartic twists a x² + b y⁴ = c z⁴: decide them in families, or
+  prove them RANK-complete.
+- **Four-term substitutes for abc.** Variable-exponent equations such as x^p + y^q + z^r = w^s.
+- **The active-exponent-1 pattern.** Divisibility with S-unit cofactors.
+- **Local–global for powerful values of quadratics.** Includes a number-field seed theorem.
+- **Projective Euclidean fullness types:** (2,2,2,2), (3,3,3), (2,4,4), (2,3,6).
+- **Product systems.**
+  - Is there an H_4 instance where abc is essential?
+  - Three- and four-dimensional H_3 strata.
+  - Campana conditions on the product × Pell surface.
+- **NP-hardness inside the abc-NP class.** S-unit equations with |S| in the input.
+- **Explicit elementary bounds on the Belyi route.**
+- **Field method.**
+  - Unconditional cyclic-cubic rank stability.
+  - The gap between the necessary Galois-subfield condition and the prime-step criterion.
+  - Non-prime-degree stability.
+- **Curve-sparse pencil-integral varieties.** Their existence is needed by any finite-fold definition of Z.
+- **The finite-fold squaring graph on a rank-1 elliptic curve.**
+- **Function rings.**
+  - The Euclidean powerful cell over k[z] versus Z.
+  - Fibre dimension 2 over Z[z] and O_K[z] under abc.
+
 ## Credits
 
 L. Alpöge and coauthor, announced statements, December 2026, alpo.ge/statements_only.tar.gz. N. Elkies (ABC implies
 Mordell); A. Surroca (Siegel's theorem and the abc conjecture); G. V. Belyi; A. Baker, J. Coates; D. Poulakis,
 E. Voskos, P. Alvanos, Yu. Bilu; E. Bombieri; M. van Frankenhuysen; A. Smeets; F. Campana; M. Langevin; A. Granville;
 J. Oesterlé, L. Szpiro; H. Pasten, X. Vidaux; M. Bhargava, A. Burungale; B. Mazur, K. Rubin; Z.-W. Sun;
-Yu. Matiyasevich.
+Yu. Matiyasevich. Further cited in Section 9: P. Ribenboim and G. Walsh; P. Erdős, R. Mollin and H. Walsh; S. S. Pillai; N. C. Ankeny, E. Artin and S. Chowla; C. Richaud and G. Degert; J. Lagarias; A. Kozachinskiy; J. J. Sylvester; A. Pethő; T. N. Shorey and C. L. Stewart; R. C. Mason and W. W. Stothers.
