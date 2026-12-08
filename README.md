@@ -6662,3 +6662,10 @@ The decision procedure for the product x Pell stratum pq = ar + bt, r^2 - dt^2 =
 ### HilbertTenthQuadraticFieldsUnderAnnouncedAbc
 The announced explicit abc inequality over number fields (Alpöge and coauthor, Dec 2026, released without proof) is, field by field, exactly the abc input of Pasten–Vidaux. Conditionally on it and assuming Bhargava–Burungale, Z is Diophantine in every quadratic field (H10 1-complete there), in every number field with a rank-stable positive-rank elliptic curve over Q (infinitely many cyclic fields of degree ℓ^n by Mazur–Rubin), and H10 is Σ₁-complete for finitely generated fields whose variety has a smooth point over a real quadratic field. Degree ≥ 3 without such curves and Q^ab stay open, with the obstruction stated. Written proof, not independently audited. [Package](HilbertTenthQuadraticFieldsUnderAnnouncedAbc/)
 <!-- c-quadh10-20261207:end -->
+
+
+<!-- fbexp-20261207:start -->
+### FixedBaseExponentialEquationsAndPellToriDecidability
+
+Fixed-base exponential Diophantine equations: with constant coefficients and linear exponents every solution set is an effective finite union of cosets, conditional on the announced effective subspace theorem, and unconditionally when the bases generate a group of rank at most 2 (so Skolem is decidable for rank-2 root groups); quadratic exponents encode multiplication and are undecidable. Applied to Pell tori over polynomial rings: equations at split points alone never give undecidability, so any undecidability below fibre dimension 11 must come from the ramified points. Written proof, not independently audited. [Package](FixedBaseExponentialEquationsAndPellToriDecidability/)
+<!-- fbexp-20261207:end -->
