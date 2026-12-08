@@ -104,7 +104,7 @@ For n ≤ 2 the vector shadow is in P. Unknowns tied by "= 1" chains are forced 
 
 ## 9. Observation on τ(B)
 
-τ(B) is the least number of pairing terms per equation that makes integer B-systems undecidable (MonoidSchemeShadowOfManinsTheorem). Known values: τ(uv) = 2, τ(coordinatewise product) = 2 (monomial B), and τ(B_n) = 1 for n ≥ 5. By §8, the k = 1 shadow is NP-hard exactly in the case τ = 1, and the k = 2 shadow of uv is NP-hard, matching τ(uv) = 2. The prediction τ(B_3) = τ(B_4) = 1 follows the same pattern. This is not a proof: a shadow is a finite problem, and NP-hardness of the shadow neither implies nor is implied by undecidability over Z.
+τ(B) is the least number of pairing terms per equation that makes integer B-systems undecidable (MonoidSchemeShadowOfManinsTheorem). Known values: τ(uv) = 2, τ(coordinatewise product) = 2 (monomial B), and τ(B_n) = 1 for n ≥ 5. By §8, the k = 1 shadow is NP-hard exactly in the case τ = 1, and the k = 2 shadow of uv is NP-hard, matching τ(uv) = 2. The prediction τ(B_3) = τ(B_4) = 1 follows the same pattern; it was later confirmed independently (RankThreeIntegerFactorizationCompletion, a09926a). For n = 2 the vector shadow is in P, suggesting τ(B_2) = 2. This is not a proof: a shadow is a finite problem, and NP-hardness of the shadow neither implies nor is implied by undecidability over Z.
 
 ## 10. Weyl-group counts
 
