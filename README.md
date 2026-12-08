@@ -7368,3 +7368,9 @@ From the announced ERH and uniform Serre open-image statements: every non-CM E/Q
 ### SumProductExpandersInBoundedDegreeNumberFields
 The announced asymmetric three-set Erdős–Szemerédi statement (Alpöge and coauthor, Dec 2026, statement without proof) gives, over every number field of bounded degree, the expanders |A + AA|, |A(A+A)|, |A(A−A)|, |(A±A)(A±A)|, |A + A/A| ≥ |A|^(2−2ε) and a universal-expansion dichotomy. Unconditionally, the 2026 counterexamples over R force any valid threshold to grow at least exponentially in the degree, so the announcement is consistent with them; the failure degree lies between log^(9)|A| and log|A|. Written proof, not independently audited. [Package](SumProductExpandersInBoundedDegreeNumberFields/)
 <!-- s-sumprod-20261207:end -->
+
+
+<!-- r-uniformao-20261207:start -->
+### UniformAndreOortCountsInModularProductsAndSchottkyLocus
+Specialising the announced effective Zilber-Pink statement for pure Shimura data (Alpöge and coauthor, Dec 2026, statement without proof) to Y(1)^n and A_4: every variety in C^n of degree at most e in each variable has at most ack(22, 6(e+1)+max(3n,n!)+1) CM points off positive-dimensional special subvarieties, uniformly in coefficients and field of definition; the same bound counts unlikely intersections on curves (uniform Habegger-Pila). On the genus-4 Schottky locus all but ack(22,45) CM points lie on special subvarieties inside it. Written proof, not independently audited. [Package](UniformAndreOortCountsInModularProductsAndSchottkyLocus/)
+<!-- r-uniformao-20261207:end -->
