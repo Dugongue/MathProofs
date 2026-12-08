@@ -7153,3 +7153,9 @@ Makes the polynomial-witness proof of NP = D parsimonious: for every nondetermin
 ### GenusTwoFibresBoundedAmbiguity
 From the announced uniform Mordell count (rank-free) and the announced height bound for plane curves: a fixed-shape two-unknown Diophantine family whose fibres are irreducible curves of genus at least 2 has at most a constant number of points per fibre, all of linear bit length. So its set is in UP with constant ambiguity (hence FewP, SPP), and it cannot be NP-hard unless NP has constant ambiguity; genus 0 can be NP-complete (Manders-Adleman), genus 1 is open. Written proof, not independently audited. [Package](GenusTwoFibresBoundedAmbiguity/)
 <!-- cnt-genus2-20261207:end -->
+
+
+<!-- degbd-h10-polyrings-20261207:start -->
+### DegreeBoundedHilbertTenthOverPolynomialRings
+For every commutative ring A, Hilbert's tenth problem over A[z] with a unary witness-degree bound is polynomial-time equivalent to solvability of integer polynomial systems over A. Over C[z] this is Hilbert's Nullstellensatz problem (NP-hard, in the counting hierarchy, in AM from the announced extended Riemann hypothesis via Koiran), over R[z] it is ∃R-complete, over F_q[z] NP-complete; fixed shapes over C[z] and R[z] collapse to polynomial time, unlike over Z. Written proof, not independently audited. [Package](DegreeBoundedHilbertTenthOverPolynomialRings/)
+<!-- degbd-h10-polyrings-20261207:end -->
