@@ -6795,3 +6795,9 @@ Index of every package combining the December 2026 announced statements (abc ove
 ### VariableExponentFermatAndPillaiEquationsUnderAnnouncedAbc
 Under the announced abc inequality with explicit tower constant, Pillai's equation x^m - y^n = k with all four unknowns has every solution below K_5^36 |k|^42, Fermat-Catalan and Beal become checks below explicit bounds, and a degree-uniform bound holds over number fields. The variable-exponent generalised Fermat problem a x^p + b y^q = c z^r is shown Turing equivalent to its three Euclidean cells (genus-one twists of j = 0, 1728 curves, containing Sylvester's cube-sum problem). Written proof, not independently audited. [Package](VariableExponentFermatAndPillaiEquationsUnderAnnouncedAbc/)
 <!-- vexpfermat-20261207:end -->
+
+
+<!-- ternary-rq-20261207:start -->
+### ThreeProductTernaryRealQuadraticCase
+The last open case of the three-product stratum γpq = L(x) + c₁, Q₃(x) = αp + βq + c (fibres: ternary quadrics with a fixed real quadratic splitting field) is decidable: either an inert prime dividing q − a steers the Brauer class, or the class is silent off an explicit finite set of primes and the obstruction is a decidable local reciprocity condition there. No Riemann hypothesis is used. Written proof, not independently audited. [Package](ThreeProductTernaryRealQuadraticCase/)
+<!-- ternary-rq-20261207:end -->
