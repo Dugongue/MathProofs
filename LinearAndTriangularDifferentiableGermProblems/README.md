@@ -36,7 +36,7 @@ is first-order, and the remaining linear block has semialgebraic coefficients, w
 ## Open questions
 
 1. C^k germs at 0 ∈ R² for nonlinear systems with positive-dimensional generic fibres, starting with one equation in two
-   unknowns such as y₁² + y₂² = f(x) or y₁y₂ = f(x).
+   unknowns such as y₁² + y₂² = f(x) (sums of two squares of C^k germs).
 2. Bundles of non-affine fibres: is there a Glaeser-type refinement, stabilising after finitely many steps, for bundles of
    jets of a nonlinear equation (fibres are real algebraic sets of jets, not affine spaces)? A positive answer in the
    plane would settle question 1.
