@@ -104,3 +104,9 @@ For genus-one curves, the local–global hypothesis over Q^ab (under which Hilbe
 ### SquarefreeValuesOfPolynomialsDecisionProblem
 Does a polynomial take a squarefree value? With the Granville and Poonen density theorems discharged by the announced abc, for polynomials squarefree as polynomials the answer is decided by computable local conditions plus one squarefreeness test of the content: the one-variable problem is decidable, in NP cap coNP, and polynomial-time equivalent to integer squarefreeness. With a repeated factor and 11 unknowns the problem is undecidable unconditionally, so the boundary is exact. Written proof, not independently audited. [Package](SquarefreeValuesOfPolynomialsDecisionProblem/)
 <!-- k2-sqfvalues-20261207:end -->
+
+
+<!-- isog-orbit-decidable-20261207:start -->
+### IsogenyOrbitPredicatesOnTheComplexFieldDecidableUnderAnnouncedZilberPink
+Scanlon (arXiv 2508.17485) proved (C,+,*,CM) decidable and (C,+,*,Isog_a) stable, leaving decidability open for algebraic a. Using the announced Zilber–Pink heights statement, the Zariski closure of X intersected with the n-th power of the isogeny orbit of an algebraic j-invariant is computable (recursion over optimal subvarieties of X x {a}, every target point having defect 1), so Th(C,+,*,Isog_a) is decidable for every algebraic a, and with CM and finitely many orbits jointly (sketch). Written proof, not independently audited. [Package](IsogenyOrbitPredicatesOnTheComplexFieldDecidableUnderAnnouncedZilberPink/)
+<!-- isog-orbit-decidable-20261207:end -->
