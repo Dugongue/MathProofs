@@ -8503,3 +8503,9 @@ Every system of quadratic equations in four integer unknowns is decided outright
 
 For a nilmanifold target and sources with free nilpotent fundamental group, take a homology class of the target's total weight. Its mapping degrees are exactly the values of one homogeneous polynomial on integer matrices, determined by the target's Carnot algebra. If that polynomial is nonpositive and nonzero for an inflexible chiral nilmanifold of dimension ≥ 4, then Waring's theorem and the union lemma realise Z_{≤1} as a mapping degree set. A determinant route and its necessary condition are given; the sign condition for Dyer's algebra is open. Written proof, not independently audited. [Package](NilmanifoldTargetsAndTheDegreeSetZLeqOne/)
 <!-- nilmanifold-z-leq-one-20261207:end -->
+
+
+<!-- k2-dtuples-20261207:start -->
+### ExtendingRationalDiophantineTuplesDecisionThreshold
+Deciding whether k given rationals extend a rational D(q)-tuple: always or Hasse-Minkowski for k <= 2; for k = 3 (q = 1) many-one equivalent to positivity of the rank on elliptic curves with torsion Z/2xZ/4 or Z/2xZ/6 (unconditional); for every k >= 4 decidable and in NP, with at most ack(11,11)/16 extensions, using the announced effective and uniform Mordell statements. Written proof, not independently audited. [Package](ExtendingRationalDiophantineTuplesDecisionThreshold/)
+<!-- k2-dtuples-20261207:end -->
