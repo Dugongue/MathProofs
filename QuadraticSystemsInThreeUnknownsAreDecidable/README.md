@@ -12,7 +12,8 @@ The fragment dichotomy asks whether every fixed-shape fragment of Hilbert's tent
 | A.1 | Every curve component of such a system has geometric genus ≤ 1 (Bezout + Castelnuovo) | PROVED |
 | A.2 | Genus 0 curves with ≤ 2 places at infinity: an elementary decision procedure (bounded denominators, periodicity, generalised Pell orbits), in any ambient dimension | PROVED |
 | B(a) | Rational points on smooth intersections of two quadrics in P³ over Q (genus-one curves, including every 2-covering y² = quartic) reduce disjunctively, with four queries, to systems of two quadratic equations in four unknowns | PROVED |
-| B(b) | The same problem reduces many-one to systems of three quadratic equations in six unknowns | PROVED |
+| B(b) | The same problem reduces many-one to systems of three quadratic equations in five unknowns, via the one-unknown nonvanishing gadget X₀ = (2t − 1)(3t − 1) and homogeneity | PROVED |
+| B(b'') | Rational points on 2-coverings y² = quartic reduce many-one to single equations of degree 8 in three unknowns | PROVED |
 | C | Hence: an algorithm for quadratic systems in four unknowns would decide rational points on genus-one quartic curves, a problem with no known algorithm (one follows from finiteness of the 2-primary Tate–Shafarevich group). The boundary 3 / 4 is sharp in this sense | PROVED (reduction); decidability at 4 OPEN |
 
 ## Known versus new
