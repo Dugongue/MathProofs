@@ -6729,3 +6729,9 @@ Complete decidability map for "F(t) is m-full" (over Z: F(t) = x²y³ and its m-
 ### EffectiveMordellLangForFinitelyGeneratedGroups
 Conditional on the announced effective Faltings statement with its degree bound for special subgroups (Alpöge and coauthor, Dec 2026, statement without proof), Mordell-Lang becomes effective: for a finitely generated subgroup of an abelian variety and a closed subvariety, the intersection is computed as an explicit finite union of cosets; rational points are computable relative to a Mordell-Weil oracle. Frontier for vector group times abelian part: no vector factor decidable, eleven vector coordinates undecidable, one vector coordinate with a torus is the first open cell; division hulls stay out of reach. Written proof, not independently audited. [Package](EffectiveMordellLangForFinitelyGeneratedGroups/)
 <!-- effml-20261207:end -->
+
+
+<!-- zptori-20261207:start -->
+### AnnouncedZilberPinkForTori
+The announced Lean Zilber–Pink statement (Alpöge and coauthor, Dec 2026, statement without proof) is checked on the torus datum: with u = 0 its special subvarieties are exactly torsion cosets of subtori. Conditionally on it, X in G_m^N with exponents at most E has at most ack(26, 2E + N + 2) points of X^oa in subgroups of codimension greater than dim X, and these are computable via the Bombieri–Masser–Zannier structure theorem and Habegger's bounded height theorem. Application: Pell families with value conditions over higher-dimensional parameter spaces. Written proof, not independently audited. [Package](AnnouncedZilberPinkForTori/)
+<!-- zptori-20261207:end -->
