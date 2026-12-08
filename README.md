@@ -7529,3 +7529,9 @@ Index of 16 packages combining the announced ERH, Artin, Dedekind, class-group, 
 ### TorusKernelTensorDeterminants
 Removes the O(log N) bound on the pointwise-fixing algebra in the geometric rank-frame reduction from special-linear to ordinary tensor isomorphism over fixed finite fields: arbitrarily many small simple factors give a full reduction, and commutative factors of any degree give the kernel determinant image, via p-transparency and restriction to (q-1)-primary torsion. The remaining step in this class is isolated as one cyclic torus coset search, solved in a spectral case, with a barrier for monomial-query algorithms. Open Question 1.9 remains open. Written proof, not independently audited. [Package](TorusKernelTensorDeterminants/)
 <!-- torus-kernel-20261207:end -->
+
+
+<!-- gfds-20261207:start -->
+### GeneratorFreeDeterminantSystemsOverFiniteFields
+Removes the P = BPP hypothesis from the mixed-field multiplicative-system decision used in special-linear tensor isomorphism: deterministic polynomial time, no generators, no factoring of q^e - 1. The squarefree-trace class and two-slice construction become deterministic polynomial given univariate factoring (so in polynomially bounded characteristic), quasi-polynomial for all fields under the announced Extended Riemann Hypothesis; geometric-frame reductions extend to growing fields. Open Question 1.9 remains open. Written proof, not independently audited. [Package](GeneratorFreeDeterminantSystemsOverFiniteFields/)
+<!-- gfds-20261207:end -->
