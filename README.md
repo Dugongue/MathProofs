@@ -8154,3 +8154,9 @@ Line-by-line audit of five packages that tried to construct the absolute Frobeni
 ### WireCountLowerBoundsFromTensorContraction
 Conditional on Theorem D.1 (Boolean tensor contraction) of the October 2026 ETH-refutation paper, some language in E^NP needs more than c m sqrt(log m) wires infinitely often, even for unbounded-depth circuits mixing binary gates, symmetric and threshold gates of any fan-in, and arbitrary gates of fan-in up to m^0.8; threshold and symmetric gates enter the contraction at cost below 3 edges per input wire. The exponent 1/2 is shown to be the exact limit of this route, NQP/NEXP versions are killed, and the almost-everywhere version needs the Chen-Lyu-Williams constant K = 1. Written proof, not independently audited. [Package](WireCountLowerBoundsFromTensorContraction/)
 <!-- size-wires-20261207:end -->
+
+
+<!-- thr-engine-20261207:start -->
+### ThresholdGatesInTheETHCountingEngine
+Threshold gates enter the counting routine of "The Exponential Time Hypothesis is False" natively, as one polynomial factor each with no auxiliary variables, so depth-two threshold circuits with linearly many wires and polynomial weights are counted in subexponential time (a consequence of the paper). A proved limit of the paper's Taylor-recovery routine (product degree d >= C n sqrt(log n) forces more than 2^n work), together with degree lower bounds for threshold factors including the mod-2^l truncation, shows that polynomial-size THR∘THR, MAJ∘MAJ, SYM∘k-CNF and ACC∘THR are not improved; NEXP not in THR∘THR is not advanced. Written proof, not independently audited. [Package](ThresholdGatesInTheETHCountingEngine/)
+<!-- thr-engine-20261207:end -->
