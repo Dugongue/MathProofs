@@ -6588,3 +6588,9 @@ Short proofs of the conjectures in OEIS A394407 (primes and phi/tau) and A394678
 ### FibonacciWord0010Transform
 Proof of two OEIS conjectures of C. Kimberling on the {0010->2}-transform of the Fibonacci word (A285677): its 1s sit exactly at the Beatty positions floor(n(7-sqrt 5)/2) (A182761), and consecutive 0s (A285678) are 2, 3, 4 or 5 apart (only 2, 3, 5 occur). The overlapping word 0010 falls outside the Allouche–Dekking theorems; the proof factors the Fibonacci word through the conjugate morphism 0 -> 10, 1 -> 0 so that the replacement acts blockwise. Written proof, not independently audited; re-checked numerically with integer-exact floors. [Package](FibonacciWord0010Transform/)
 <!-- fib0010-20261207:end -->
+
+
+<!-- twounk-20261207:start -->
+### TwoUnknownEquationsAndMordellWeilRanks
+Equations in two unknowns against the announced effective Mordell and Siegel statements (Alpöge and coauthor, Dec 2026, released without proof). Unconditionally, deciding two-unknown equations over a number field K computes Mordell–Weil ranks over K; conditionally on the announced effective Mordell, the converse holds, so two-unknown H10 over K is decidable exactly when ranks over K are computable. Conditionally on the announced effective Siegel, two-unknown H10 over every ring of S-integers, Z and N is decidable, giving 3 ≤ ν(Z) ≤ 11. Written proof, not independently audited. [Package](TwoUnknownEquationsAndMordellWeilRanks/)
+<!-- twounk-20261207:end -->
