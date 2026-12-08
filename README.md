@@ -8136,3 +8136,9 @@ Tests precise constructions of an "absolute self-product" with Adams Frobenii q 
 ### BuiumGluingWieferichObstruction
 Tests Buium's p-derivations as an arithmetic Kodaira–Spencer datum for abc, as predicted by a reconstruction of the December 2026 announcement (statements only). The local axioms hold exactly at every unramified prime, the datum vanishes only at roots of unity, and it is missing exactly at ramified primes (where log|D_K| must come from); but the glued degree over Q equals log c − log rad(abc) plus a weighted Wieferich sum, so the degree formula is equivalent to abc strengthened by finiteness of Wieferich primes in every base, killed if base-2 Wieferich primes are infinite, and discarding the Wieferich zeros returns abc itself. abc remains open. Written proof, not independently audited. [Package](BuiumGluingWieferichObstruction/)
 <!-- buium-wieferich-20261207:end -->
+
+
+<!-- arith-stepanov-qline-20261207:start -->
+### ArithmeticStepanovInterfacesQLine
+Bombieri's Stepanov chain written over Spec O_K: arithmetic linear algebra, the product-formula degree bound and an abstract "Stepanov datum" theorem are proved, with a calibration (multiplicity x^α gives a zero-free half-plane Re s > 1 − α). Constraints proved on any candidate square (on Spec O_K alone the method is Chebyshev's; one factor must be geometric; multiplicity cannot come from power maps or Frobenius lifts), the naive q-line/Habiro Frobenius is killed (its zeta would be exp(ζ − 1)), and a q-line extremal problem bounding ψ(x) is set up, with its key limit OPEN. ERH remains OPEN; written argument, not independently audited. [Package](ArithmeticStepanovInterfacesQLine/)
+<!-- arith-stepanov-qline-20261207:end -->
