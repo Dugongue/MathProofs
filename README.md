@@ -6849,3 +6849,9 @@ Splits the classical GRH inputs for class groups, units and integral norm equati
 ### ArtinAndHeckeGRHFromAnnouncedERH
 What the announced Extended Riemann Hypothesis (Alpöge and coauthor, Dec 2026, statement only) gives beyond Dedekind zeta: GRH for every finite-order Hecke L-function, and zeros and poles of every Artin L-function confined to the critical line, without Artin holomorphy; with the announced Artin holomorphy statement, full Artin GRH (which, given ERH, only excludes poles on the line). Effective Chebotarev needs ERH alone. The Lean-verified Dirichlet GRH covers exactly the abelian-over-Q layer, and Weinberger's bounded-exponent class-group theorem now rests on it. Written proof, not independently audited. [Package](ArtinAndHeckeGRHFromAnnouncedERH/)
 <!-- artin-hecke-erh-20261207:end -->
+
+
+<!-- m01-intnp-20261207:start -->
+### IntegralPointsThueMahlerAndTwoUnknownComplexity
+Using the effective Siegel theorem announced by Alpöge and collaborator (December 2026, AllDegrees.Siegel), whose bound is polynomial in all inputs, S-integral points on hyperbolic affine curves, Thue equations and Thue-Mahler equations (form, constant and primes in the input) all have polynomial-size solutions, so their solvability is in NP. The package also gives an explicit Lang-Hall bound |x| <= (e max(1,|a|,|b|))^(3^(2^420)) for integral points on elliptic curves. With Manders-Adleman and Lagarias, two-unknown equations over N are NP-complete on every class avoiding genus-0 components of degree >= 3 with at most two places at infinity. Written proof, not independently audited; uses announced theorems whose full proofs are not yet public. [Package](IntegralPointsThueMahlerAndTwoUnknownComplexity/)
+<!-- m01-intnp-20261207:end -->
