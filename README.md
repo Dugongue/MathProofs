@@ -6600,3 +6600,9 @@ Equations in two unknowns against the announced effective Mordell and Siegel sta
 ### GoldenRatioOEISStatements
 Proofs of four golden-ratio OEIS statements still marked conjectural. Cloitre's characterization of the odd-indexed Fibonacci numbers as the solutions x > 1 of x^2 = ceiling(x*phi*floor(x/phi)) (A001519) is proved via the norm equation y^2 - xy - x^2 = -1. Navarrete's formula: the partial sums of the Wythoff swap permutation equal (n+1)*G(n) (A005206/A293688). Also proved: Ianakiev's records remark (A019446) and Sloane's RUNS remark (A060144). Written proof, not independently audited; re-checked with integer-exact arithmetic. [Package](GoldenRatioOEISStatements/)
 <!-- golden-20261207:end -->
+
+
+<!-- pellfam-20261207:start -->
+### PellFamiliesOverPolynomialRingsEffectiveUnlikelyIntersections
+Masser and Zannier proved that Pell's equation A² − D(c)B² = 1 in C[x] is solvable for only finitely many parameters c in their case (a), but left the effective computation of that finite set open. Conditional on the announced effective Zilber–Pink count for mixed Shimura varieties and the announced uniform torsion bound (Alpöge and coauthor, Dec 2026, statements without proof), the set is computable. The route is: count bound, then Galois-orbit degree bound, then torsion-order bound, then elimination. This gives a decidable class of generic-fibre-dimension-2 systems over C[z], and the polynomial-link two-Pell-torus stratum becomes decidable under the announced effective Mordell statement. Written proof, not independently audited. [Package](PellFamiliesOverPolynomialRingsEffectiveUnlikelyIntersections/)
+<!-- pellfam-20261207:end -->
