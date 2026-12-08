@@ -8310,3 +8310,9 @@ H10 with integer coefficients only is 1-complete over every finitely generated r
 ### TruthTableReductionsToSolvabilityProbabilities
 Whether H10 is truth-table reducible to its own solvability probability depends on the code: on the standard complete prefix code there is a bijection with the equations under which every instance's solvability is a single binary digit of the probability, so H10 is tt-equivalent to it; this works for every problem with an infinite decidable family of known no-instances. The every-code question stays open, and the randomness route (the halting set is not tt below any random sequence) is closed because such probabilities are never random. Written proof, not independently audited. [Package](TruthTableReductionsToSolvabilityProbabilities/)
 <!-- tt-solvability-probabilities-20261207:end -->
+
+
+<!-- order-without-type-20261207:start -->
+### OrderBoundWithoutTypeBoundIsAnalyticComplete
+For every integer ρ ≥ 1, Hilbert's tenth problem over entire functions on C² of order at most ρ with arbitrary type (with z_1, z_2, e^{2πiz_1}, e^{2πiz_2}) is Σ¹₁-complete, whereas the finite-type, order < ρ and finite-order versions are Σ⁰₂-complete. A ballast register whose growth exponent is ρ + 1/(number of visits + 1) turns the Büchi condition "infinitely many visits to the start state" into the order bound. Written proof, not independently audited. [Package](OrderBoundWithoutTypeBoundIsAnalyticComplete/)
+<!-- order-without-type-20261207:end -->
