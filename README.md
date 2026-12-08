@@ -7310,3 +7310,9 @@ For every fixed nonzero bilinear map B over the integers, Manin's problem is p-i
 ### HonestDefinitionsOfTheIntegersNeedExponentiallyManyComponents
 Whether Z is honestly Diophantine over C[z] (witness degree polylogarithmic in the integer) stays open, but an honest definition would need degree-D witness spaces with exp(D^ε) connected components. Definitions built from r Pell tori (Denef's and its variants) have O(D^r) components and therefore need witness degree at least |a|^{1/r} on half of [−M, M], and this exponent is attained for every r. Infinite sets of integers need positive fibre dimension, and an honest definition of the 0/1-coefficient polynomials would suffice. Written proof, not independently audited. [Package](HonestDefinitionsOfTheIntegersNeedExponentiallyManyComponents/)
 <!-- fun-honest-20261207:end -->
+
+
+<!-- fld-twounk-20261207:start -->
+### TwoUnknownEquationsWitnessSizeByGenus
+Shortest solutions of two-unknown equations against input length: for infinitely many primes p the conic x² − 2(pz + r)² = 1 is solvable with every solution exponentially long (unconditional), so genus 0 defeats any polynomial witness law. From the announced MordellPlaneCurves statement, curves all of whose rational components have genus at least 2 have rational points of polynomial height under dense encoding, putting that stratum in NP; a sparse genus-(N−1) example shows density is necessary. Written proof, not independently audited. [Package](TwoUnknownEquationsWitnessSizeByGenus/)
+<!-- fld-twounk-20261207:end -->
