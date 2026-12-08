@@ -8087,3 +8087,9 @@ Exact transfer from functional (Boolean-cube) arithmetic lower bounds to Boolean
 ### FunctionalFormalGapsAndGridExtension
 Tests which restrictions make cube-functional arithmetic circuits formal. A labelled-walk polynomial has a homogeneous ABP of exact degree agreeing with it on the cube, yet (given the HC bound of hexagon:2611.00954v1, with Hrubes's multilinearisation hardness as the known general form) needs superpolynomial formal circuits; only individual degree 1 rescues, and over F_2 that is a weak Boolean model. For the permanent mod odd p, cube-functional circuits extend to all of F_p^n by 0/1 gadgets; the exact failing step is reduction mod x^p - x. Written proof, not independently audited. [Package](FunctionalFormalGapsAndGridExtension/)
 <!-- functional-formal-gaps-20261207:end -->
+
+
+<!-- obstructions-frob-deriv-20261207:start -->
+### ObstructionsAbsoluteFrobeniusDerivation
+Obstruction statements for any absolute Frobenius-plus-derivation structure on Spec O_F of the kind reconstructed from the December 2026 announcement: Frobenius lifts at all primes on O_F force F = Q; the Cartier relation N phi_m = m phi_m N gives no net global saving under the product formula; the Riemann-Roch genus of a Stepanov route must grow with the scale (Littlewood); class-wise Stepanov upper bounds already give ERH and Artin GRH off the line. No main conjecture is proved. Written argument, not independently audited. [Package](ObstructionsAbsoluteFrobeniusDerivation/)
+<!-- obstructions-frob-deriv-20261207:end -->
