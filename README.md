@@ -6649,3 +6649,10 @@ Reads the announced Lean statements on the Skolem problem and positivity of line
 ### CarriesAndGoldenRatioOEISConjectures
 Proofs of three OEIS statements. Detlefs's characterization of A048715 (1-bits at least 3 apart) by (x AND 5x) = x and (x OR 3x) = 3x is proved by a carry argument at the lowest close pair of 1-bits. Cloitre's "(k AND 4k) = 0 iff C(5k,k) is odd" (A048716) follows from Kummer's theorem. Cloitre's equation floor(x*phi*floor(x/phi)) = floor(x/phi*floor(x*phi)) is shown to have exactly the terms of A001519 as positive solutions, by reduction to x*phi*{x*phi} <= 1. Written proof, not independently audited; re-checked in exact integer arithmetic. [Package](CarriesAndGoldenRatioOEISConjectures/)
 <!-- carries-20261207:end -->
+
+
+<!-- ppellerh-20261207:start -->
+### ProductPellArtinHypothesisUnderAnnouncedERH
+
+The decision procedure for the product x Pell stratum pq = ar + bt, r^2 - dt^2 = 1 with congruences was sufficient on non-Lucas branches only under an Artin-type hypothesis. That hypothesis is shown to be a Chebotarev condition in explicit Kummer fields and to follow, with positive density, from the announced Riemann hypothesis for all Dedekind zeta functions (Hooley-Lenstra-Moree-Stevenhagen argument), so those branches are decidable conditional on the announcement. Written proof, not independently audited. [Package](ProductPellArtinHypothesisUnderAnnouncedERH/)
+<!-- ppellerh-20261207:end -->
