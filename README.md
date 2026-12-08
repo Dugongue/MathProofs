@@ -6759,3 +6759,9 @@ Applies effective Orbifold Mordell (conditional on the announced abc, Alpöge an
 ### PellToriFibreDimensionTwoDecidable
 Products of two scaled Pell tori over polynomial rings (base equations in the indices, links between an index and Pell values of the other, split equations) form a decidable class, conditional on the announced effective Siegel statement (Alpöge and coauthor, Dec 2026, statement without proof); this proves the fibre-dimension-2 conjecture of FixedBaseExponentialEquationsAndPellToriDecidability. Unconditionally decidable when hyperbolic components have genus at most 1, or when the system contains a graph-type link. Hence the Pell-exponential undecidability threshold is at least 3 (conditionally). Written proof, not independently audited. [Package](PellToriFibreDimensionTwoDecidable/)
 <!-- pellfd2-20261207:end -->
+
+
+<!-- uniformdefs-20261207:start -->
+### UniformDefinitionsOfIntegersAndInfiniteAlgebraicFields
+Unconditional: no single Diophantine formula defines Z in all totally real number fields, in all number fields with a real place, or in all fields with a split prime over p (persistence to Q^tr, real-closed and p-adically closed algebraic fields, which are decidable). Against the announced uniform abc over all number fields (Alpöge and coauthor, Dec 2026): exact accounting of rank stability, abc constants and Northcott over infinite fields; over Q^ab both rank stability and Northcott fail, so the Pasten–Vidaux mechanism cannot reach it. Written proof, not independently audited. [Package](UniformDefinitionsOfIntegersAndInfiniteAlgebraicFields/)
+<!-- uniformdefs-20261207:end -->
