@@ -6886,3 +6886,9 @@ Explicit consequences of the announced abc over Q for m-full numbers: three cons
 ### IntegralPointsInManyUnknownsUnderAnnouncedLangVojta
 CONDITIONAL on the announced effective Lang–Vojta statement (Alpöge and coauthor, Dec 2026; BombieriLangHeights, LogarithmicHeights.Special). Integral points on any log-general-type affine variety are, beyond an explicit height bound, confined to a computable proper closed subset that does not depend on the number field or S. Iterated, this gives a computable exceptional set for every affine W. For every n, H10 in n unknowns over Z (or N) is decidable iff integral points on non-log-general-type varieties of dimension 2..n−1 in A^n are. Degree thresholds: smooth-at-infinity hypersurfaces are log general type iff d ≥ n+1, but from 5 unknowns on such hypersurfaces can contain the sums-of-three-cubes surface. Written proof, not independently audited. [Package](IntegralPointsInManyUnknownsUnderAnnouncedLangVojta/)
 <!-- v01-manyunknowns-20261207:end -->
+
+
+<!-- m03-sharpabc-20261207:start -->
+### SharpMordellClausesAbcHallAndOptimality
+Reads the announced Sharp Mordell statement (Alpöge and collaborator, announced December 2026; full proof not yet public) clause by clause. Its genus-0 four-point clause is exactly uniform abc over number fields and is implied by the separately announced abc statement. Its fixed-curve clauses reduce to abc by van Frankenhuijsen, and its genus-1 clauses give Hall's conjecture with the radical and a Szpiro bound weaker than abc by a factor 2. Only uniformity in moduli is new. Optimality checks pass. Written proof, not independently audited. [Package](SharpMordellClausesAbcHallAndOptimality/)
+<!-- m03-sharpabc-20261207:end -->
