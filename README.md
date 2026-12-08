@@ -7425,3 +7425,9 @@ The Compositum clause of the announced Dedekind statement is Brauer's problem (z
 ### BoundedBilinearSystemsAsStructuredQuadraticSystems
 A B-system is the bilinear system with Kronecker coefficient tensor a⊗B: an oil-and-vinegar system with public oil spaces, literally the Kipnis-Shamir MinRank modelling for scalar B, and its equivalence problem is matrix code equivalence (B plays no role; the centre is shared by all B-systems). Over F_q, one-sided underdetermination (rho·r >= s·p' + k) and overdetermination (rank r^2) are solved by linear algebra; the middle window is left as a conjecture with attack costs. Written proof, not independently audited. [Package](BoundedBilinearSystemsAsStructuredQuadraticSystems/)
 <!-- mq-dictionary-20261207:end -->
+
+
+<!-- mq-collisions-20261207:start -->
+### CompressingBilinearMapsAreNeverCollisionResistant
+Every compressing bilinear map over a field (dim Z < dim X + dim Y) has collisions with arbitrary prescribed distinct first components, found by one homogeneous linear solve; no genericity needed, so no compressing B-system map f_a is collision resistant over F_q. On the integer box, (U,V) and (-U,-V) always collide, and collisions with chosen first components are exactly 2N-short kernel vectors of a structured integer matrix, so collision resistance there is a structured SIS question, left open. Written proof, not independently audited. [Package](CompressingBilinearMapsAreNeverCollisionResistant/)
+<!-- mq-collisions-20261207:end -->
