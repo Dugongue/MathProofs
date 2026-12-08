@@ -21,7 +21,7 @@ can the congruent-number problem be placed in H_3?
 | Cor 4 | The four "Y = 0" solutions of the three-product congruent-number system are exactly the points Theorem 3 forces | PROVED-informal |
 | Cor 5 | A 2-covering of the congruent-number curve E_n whose class is not a torsion class can be a three-product curve only if n is congruent. The 2-covering route to "congruent numbers ∈ H_3" (replace Y ≠ 0 by a parity condition on a primitive point) cannot be made uniform | PROVED-informal; route KILLED |
 | Cor 6 | The Lind–Reichardt curve u_0u_2 = u_1², 2u_3² = u_2² − 17u_0² is not a three-product curve in any rational coordinates | PROVED-informal |
-| Cor 7 | Homogeneous three-product systems in ≥ 4 unknowns always have primitive integer solutions (all products vanish on a rational subspace), so nonvanishing conditions there are inequations, never congruences | PROVED-informal |
+| Cor 7 | Homogeneous three-product systems in ≥ 4 unknowns always have primitive integer solutions (all products vanish on a rational subspace), so nonvanishing conditions must exclude that subspace. (Corrected: an earlier claim that they can only be inequations, never congruences, was too strong; 2-descent congruences can exclude it, see CongruentNumbersInsideThreeProductSystems Rem 6.2) | PROVED-informal; corrected |
 | §3 | Product × Pell stratum with conic free of p, q ≡ "does a shifted Pell-type recurrence have a term with a divisor in given residue classes" | reformulation; OPEN |
 | — | H_3 itself; product × Pell; Q̄ of rank 3 or 4 (e.g. pq = ψ_1, rt − uv = ψ_2); full pencils with no definite member and < 2 rational-product members; congruent numbers or three cubes in H_3; m*(H) ≥ 4 | OPEN |
 

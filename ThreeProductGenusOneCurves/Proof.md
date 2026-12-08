@@ -141,8 +141,16 @@ and Theorem 3 applies in contrapositive. □
 (homogeneous quadratic equations in the span of the products). If s ≥ 4, a cone instance always has a primitive integer
 solution, namely any primitive integer vector of the nonzero rational subspace Λ = {ā_1 = ā_2 = ā_3 = 0}. So for cone
 instances "primitive solution" and "solution with a coordinate not divisible by N" are trivially decidable (always
-yes for primitive), and every nonvanishing condition that matters must exclude Λ, which is an inequation, not a
-congruence. **PROVED-informal** (Λ has dimension ≥ s − 3 ≥ 1 and every product vanishes on it).
+yes for primitive), and every nonvanishing condition that matters must exclude Λ. **PROVED-informal** (Λ has
+dimension ≥ s − 3 ≥ 1 and every product vanishes on it).
+
+*Correction (later update).* An earlier version of this corollary ended "which is an inequation, not a congruence".
+That claim is too strong and is withdrawn. Excluding Λ need not be done by an inequation: for genus-one cone instances
+whose Jacobian has full rational 2-torsion, the 2-descent classes at the finitely many bad primes separate every point
+of infinite order from the torsion points (Λ included), and these classes are congruence conditions on primitive
+representatives, at the cost of a finite disjunction. See Theorem 5.1 and Remark 6.2 of
+[CongruentNumbersInsideThreeProductSystems](../CongruentNumbersInsideThreeProductSystems/). The rest of the corollary
+(primitive solutions always exist on Λ) is unchanged.
 
 ## 3. The product × Pell stratum: a reformulation (no theorem)
 
