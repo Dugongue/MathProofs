@@ -7017,3 +7017,9 @@ Etale descent preserves log Kodaira dimension and specialness, so descent to the
 ### SuperellipticAndFermatQuarticBoundsForUnitAndThueMahlerEquations
 The announced Superelliptic and SmoothPlane height bounds (exponent 2*10^8 d) applied via Fermat-quartic and (2,5) covers: unit equations in f.g. groups bounded linearly in the generator heights with double-exponential constants, at most 10^(r+1)*ack(11,d+7) solutions, and Thue-Mahler / perfect-power values of binary forms with superelliptic constants. Euclidean powerful-value cells, type (2,2) included, are shown Mordell-blind (chi = 0 covers; Campana slope barrier). Written proof, not independently audited. [Package](SuperellipticAndFermatQuarticBoundsForUnitAndThueMahlerEquations/)
 <!-- m08-superelliptic-20261207:end -->
+
+
+<!-- vojtabdeg-20261207:start -->
+### VojtaBoundedDegreeClausesOnCurvesAndUniformity
+Reads the bounded-degree and degree-uniform clauses of the announced VojtaConjecture.lean (explicit, r-dependent exceptional set; polylog-weakened uniform clause) and checks them against Levin's 2010 constraints (consistent). Conditionally on the bounded-degree clause: curve points over all fields of degree <= r computable with height linear in logRoot F; smooth plane curves of degree delta have finitely many, computable points of degree e < (delta-1)/2. Flags an unresolved possible conflict with Masser (2002) on the coefficient-1 truncated form. Written proof, not independently audited. [Package](VojtaBoundedDegreeClausesOnCurvesAndUniformity/)
+<!-- vojtabdeg-20261207:end -->
