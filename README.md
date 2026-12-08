@@ -6807,3 +6807,9 @@ The last open case of the three-product stratum γpq = L(x) + c₁, Q₃(x) = α
 ### ThreeTermExponentialEquationsAndRadicalDefectUnderAnnouncedAbc
 Under the announced abc inequality, three-term exponential equations whose terms are constants times S-units with variable exponents times variable powers x^q are bounded explicitly whenever the radical defect (sum of reciprocal active exponents) is below 1; their solution sets are Presburger and inert in systems. The residue is exactly four patterns (free linear term, two squares, spherical, Euclidean), where abc is provably blind. Consequently abc moves neither bound on the repository's Pell-exponential threshold nu_exp. Written proof, not independently audited. [Package](ThreeTermExponentialEquationsAndRadicalDefectUnderAnnouncedAbc/)
 <!-- threetermrad-20261207:end -->
+
+
+<!-- m01-ratnp-20261207:start -->
+### RationalPointsOnHigherGenusCurvesInNP
+The explicit height bound announced by Alpöge and collaborator (December 2026, AllDegrees.Mordell) is polynomial in degree, coefficient height, field degree and log-discriminant jointly. Hence deciding whether a plane curve of genus at least 2 has a point over a number field is in NP, uniformly over all number fields, and all points can be listed in exponential time (time 2^O(n) for fixed degrees). Unconditionally, the bound must be at least linear in delta*H and in log|D_K|, so its shape is optimal up to the delta-exponent. Written proof, not independently audited; uses announced theorems whose full proofs are not yet public. [Package](RationalPointsOnHigherGenusCurvesInNP/)
+<!-- m01-ratnp-20261207:end -->
