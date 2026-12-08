@@ -6837,3 +6837,9 @@ Accounting of where the Riemann hypothesis enters the decision procedures for th
 ### PowerfulValuesOfQuadraticsAndPellSeeds
 When is a quadratic polynomial powerful? Unconditionally: apart from an explicit finite set, F(t) is powerful for some t iff a good seed exists (local conditions plus a Pell unit whose coefficient avoids the simple primes of F(t0)); then there are >> log x solutions, the obstruction is an Ankeny-Artin-Chowla-type congruence, and a decidable Richaud-Degert criterion covers many F. Conditionally on the announced abc, every system of m-full conditions on one integer unknown is decided except exactly this residue, which reduces to a local-global conjecture extending De Koninck-Doyon-Luca. Written proof, not independently audited. [Package](PowerfulValuesOfQuadraticsAndPellSeeds/)
 <!-- x03-pellseeds-20261207:end -->
+
+
+<!-- classgroups-norm-20261207:start -->
+### ClassGroupsNormEquationsAndTheTwoRiemannHypotheses
+Splits the classical GRH inputs for class groups, units and integral norm equations between the Lean-verified Dirichlet GRH and the announced ERH for Dedekind zeta functions. Lower bounds on class numbers ("h_F >= m" in NP, class number one in coNP) need only GRH for zeta_F, so for abelian fields they rest on the Lean-verified statement. Class-group generation, NP ∩ coNP class groups and a new bounded-omega co-certificate for integral norm equations are conditional on the announced ERH. Neither statement moves the definability of Z in number fields: the missing input there is central non-vanishing of twisted elliptic L-functions. Written proof, not independently audited. [Package](ClassGroupsNormEquationsAndTheTwoRiemannHypotheses/)
+<!-- classgroups-norm-20261207:end -->
