@@ -404,3 +404,9 @@ There is no idempotence wall for Hilbert's tenth problem or for Manin's bilinear
 ### TropicalShadowsOfManinSystems
 What tropicalisation keeps of Manin's bilinear systems. The p-adic shadow (coefficient valuations, with "minimum attained twice" over the tropical hyperfield) gives a necessary test that is decidable in NP. Fix any nonzero integral B and any finite set of primes. Then one fixed shadow has a Sigma_1-complete fibre: a fixed-shape family whose only varying datum is one right side (1 + N n)·delta, solvable iff n is in the halting set (via the fixed-pair construction of ManinExtensions). Finite-place shadows therefore forget exactly the undecidable part. The archimedean shadow, or all places together, determines the data up to sign. Informal, not independently audited. [Package](TropicalShadowsOfManinSystems/)
 <!-- tropical-shadows-manin:end -->
+
+
+<!-- semilattice-methods-manin-index-20261207:start -->
+### SemilatticeMethodsForManinIndex
+Index of ten packages applying semilattices, idempotent semirings, Clifford monoids, Pierce sheaves, F_1 / monoid schemes and tropical semifields to the Manin bilinear-undecidability programme (`ff2d8ac`, `c817a36`, `4e6d39e`, `654d426`, `5840f41`, `ca29aa3`, `a15279c`, `8d8ed83`, `85a7245`, `9038dd0`). Dividing line: purely multiplicative or idempotent data are decidable (binomial systems, tropical incidence, finite idempotent semirings at NP), and undecidability needs one additive relation of length 3, from a second pairing term, dot-product width, Minkowski sums over rank ≥ 2, Clifford gluing of rank ≥ 2, or infinitely many Pierce stalk types. There is no idempotence wall. Rank-1 cases are open throughout. Informal, not independently audited. [Package](SemilatticeMethodsForManinIndex/)
+<!-- semilattice-methods-manin-index-20261207:end -->
