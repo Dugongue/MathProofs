@@ -6801,3 +6801,9 @@ Under the announced abc inequality with explicit tower constant, Pillai's equati
 ### ThreeProductTernaryRealQuadraticCase
 The last open case of the three-product stratum γpq = L(x) + c₁, Q₃(x) = αp + βq + c (fibres: ternary quadrics with a fixed real quadratic splitting field) is decidable: either an inert prime dividing q − a steers the Brauer class, or the class is silent off an explicit finite set of primes and the obstruction is a decidable local reciprocity condition there. No Riemann hypothesis is used. Written proof, not independently audited. [Package](ThreeProductTernaryRealQuadraticCase/)
 <!-- ternary-rq-20261207:end -->
+
+
+<!-- threetermrad-20261207:start -->
+### ThreeTermExponentialEquationsAndRadicalDefectUnderAnnouncedAbc
+Under the announced abc inequality, three-term exponential equations whose terms are constants times S-units with variable exponents times variable powers x^q are bounded explicitly whenever the radical defect (sum of reciprocal active exponents) is below 1; their solution sets are Presburger and inert in systems. The residue is exactly four patterns (free linear term, two squares, spherical, Euclidean), where abc is provably blind. Consequently abc moves neither bound on the repository's Pell-exponential threshold nu_exp. Written proof, not independently audited. [Package](ThreeTermExponentialEquationsAndRadicalDefectUnderAnnouncedAbc/)
+<!-- threetermrad-20261207:end -->
