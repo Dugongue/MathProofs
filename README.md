@@ -7498,3 +7498,9 @@ The planted bounded bilinear map (a, x) -> (a, sum a_ij B(u_i, v_j) mod Q) is in
 ### QuadraticInjectionsOfLatticeSectorsIntoTheIntegers
 Unconditionally, every integer-valued injective quadratic polynomial on the lattice points of a planar sector (plane, half-plane, convex or non-convex) is bounded on one side, so no quadratic polynomial maps Z², Z × N₀, N₀² or any sector bijectively onto Z; the proof combines a harmonic overcount along rational null directions with a one-sided Diophantine band along irrational ones. With the announced Fueter–Pólya statements (Alpöge and coauthor, Dec 2026, without proof) the whole-plane cases are settled in every degree; proper sectors onto Z in degree ≥ 3 remain open. Written proof, not independently audited. [Package](QuadraticInjectionsOfLatticeSectorsIntoTheIntegers/)
 <!-- s-intinj-20261207:end -->
+
+
+<!-- sis-rankone-20261207:start -->
+### RankOneSISAndBilinearSystemsWithBothSidesShort
+With both sides of a bounded bilinear system secret and short and the coefficients uniform mod q, the problem is SIS restricted to rank-one tables. It is at least as hard as SIS with s rows and r_L r_R columns, and at most as hard as SIS with r_R columns. The planted map is one-way in the compressing regime (an inverter yields an SIS solver). It is inverted in polynomial time by linearisation plus fixed-dimension integer programming once s ≥ r_L r_R. The window between these regimes is stated as a conjecture, with the known attacks. Written proof, not independently audited. [Package](RankOneSISAndBilinearSystemsWithBothSidesShort/)
+<!-- sis-rankone-20261207:end -->
