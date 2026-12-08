@@ -8496,3 +8496,10 @@ Exact differentiability order of a^m b^n = z^j over C^k functions on the plane, 
 
 Every system of quadratic equations in four integer unknowns is decided outright except for components of three types: cones over genus-one quartics with a finite non-integral vertex (rational points with congruence conditions), curves of genus 2 to 5, and affine quartic del Pezzo surfaces. All rational surfaces and all genus-one cylinders are decidable through a bounded-denominator lemma and fibre-linear Thue/Pell equations; QS(4) is decidable given finite 2-primary Sha, effective Siegel in genus at most 5, and the del Pezzo case. Written proof, not independently audited. [Package](QuadraticSystemsInFourUnknownsThreeHardCores/)
 <!-- qs4-three-cores-20261207:end -->
+
+
+<!-- nilmanifold-z-leq-one-20261207:start -->
+### NilmanifoldTargetsAndTheDegreeSetZLeqOne
+
+For a nilmanifold target and sources with free nilpotent fundamental group, take a homology class of the target's total weight. Its mapping degrees are exactly the values of one homogeneous polynomial on integer matrices, determined by the target's Carnot algebra. If that polynomial is nonpositive and nonzero for an inflexible chiral nilmanifold of dimension ≥ 4, then Waring's theorem and the union lemma realise Z_{≤1} as a mapping degree set. A determinant route and its necessary condition are given; the sign condition for Dyer's algebra is open. Written proof, not independently audited. [Package](NilmanifoldTargetsAndTheDegreeSetZLeqOne/)
+<!-- nilmanifold-z-leq-one-20261207:end -->
