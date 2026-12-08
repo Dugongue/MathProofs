@@ -8045,3 +8045,9 @@ On the Boolean cube the circle-method main term of a threshold circuit is its ac
 ### ExactTargetsForAlgorithmicTC0LowerBounds
 Pins down exactly which circuit-analysis algorithm would give TC0 lower bounds (Chen-Williams PCPP connection, Murray-Williams NQP, Chen-Lyu-Williams almost-everywhere, Chen-Tell bootstrapping), with a gap table against the best known threshold-circuit algorithms. Translated into lattice-point counting of a parsimonious encoding, the leading forms depend only on the gate count, so a circuit accepting everything and one accepting nothing share every rank invariant and, at depth 1, the whole Birch-normalised main term; parsimonious encodings with equation-enforced Booleanness are never in Birch's range. Barriers (relativisation, algebrisation, natural proofs, locality) are stated exactly. Written proof, not independently audited. [Package](ExactTargetsForAlgorithmicTC0LowerBounds/)
 <!-- engtarget-20261207:end -->
+
+
+<!-- engtarget2-20261207:start -->
+### ExactTargetsForAlgorithmicTC0LowerBounds (update)
+Gap table updated with the 2026 depth-2 result: an acceptance-probability estimator for XOR of two n^{2.5-eps}-size THR o THR circuits in 2^{n-n^{Omega(eps)}} time, and the resulting E^NP lower bound against n^{2.5-eps}-size THR o THR (Chen-Tal-Wang). The depth-2 gap to the NEXP target is now n^{2.5-eps} gates versus every polynomial. Written proof, not independently audited. [Package](ExactTargetsForAlgorithmicTC0LowerBounds/)
+<!-- engtarget2-20261207:end -->

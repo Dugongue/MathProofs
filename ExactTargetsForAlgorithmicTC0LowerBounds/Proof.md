@@ -85,11 +85,12 @@ Required speeds, side by side:
 | depth-d LT, n^{1+δ} wires, δ = 2^{−O(d)} | PRG with seed O(n^{1−δ}) and error 2^{−n^δ} (Hatami–Hoza–Tal–Tell 2021), hence deterministic CAPP in 2^{O(n^{1−δ})} | poly size (T-NEXP), or c < φ (T-BOOT) | the wire exponent. HHTT describe their PRG as matching the best known lower bounds |
 | depth-d LT, slightly superlinear wires | SAT beating brute force (Chen–Santhanam–Srinivasan 2016); the matching lower bounds are n^{1+c^{−d}} wires with c = 1+√2 (Impagliazzo–Paturi–Saks 1997) | poly size | polynomial versus barely superlinear |
 | depth 2, SYM/THR gates | #SAT in time 2^{n − Ω((n/(√m·polylog n))^a)} for m gates, non-trivial for m = O(n²/log^b n) (Tamaki 2016) | every poly size, THR∘MAJ, δ-CAPP (T-NEXP depth 2) | n^{2−o(1)} gates versus n^c for every c |
+| ⊕₂∘(THR∘THR) | estimating the acceptance probability of an XOR of two n^{2.5−ε}-size THR∘THR circuits in time 2^{n−n^{Ω(ε)}} (Chen–Tal–Wang, ECCC TR26-039, 2026; error parameter not stated in the abstract) | every poly size (T-NEXP depth 2) | n^{2.5−ε} versus n^c for every c |
 | AC⁰[m]∘LTF∘LTF | deterministic SAT in 2^{n−n^ε} with subquadratically many bottom LTFs and subexponentially many other gates (Alman–Chan–Williams 2016) | THR on top, poly-many LTFs | top gate and bottom count |
 | ACC⁰∘THR | SAT / #SAT in 2^{n−n^ε} (Williams 2014). This gives NQP ⊄ ACC⁰∘THR (Murray–Williams 2018), and almost-everywhere strong average-case E^NP bounds against 2^{n^ε}-size ACC⁰∘THR (Chen–Lyu–Williams 2020) | (frontier already crossed) | — |
-| THR∘THR lower bounds | E^NP lacks n^{2−o(1)}-size THR∘THR (Tamaki; Alman–Chan–Williams; as cited by Chen–Williams) | NEXP ⊄ poly-size THR∘THR | OPEN |
+| THR∘THR lower bounds | E^NP lacks n^{2.5−ε}-size THR∘THR (Chen–Tal–Wang 2026, via the algorithm above). Previously n^{2−o(1)} (Tamaki; Alman–Chan–Williams; as cited by Chen–Williams) | NEXP ⊄ poly-size THR∘THR | OPEN |
 
-Summary. The strongest class with threshold gates for which the algorithmic method has produced a lower bound is ACC⁰∘THR (one threshold layer). Every known algorithm for two or more threshold layers is stopped at near-linear wires or near-quadratic gates. By E6 the whole gap for TC⁰ reduces to one constant in the exponent of the wire count, and by E5 the depth-2 gap reduces to CAPP for MAJ∘MAJ with poly(n) gates.
+Summary. The strongest class with threshold gates for which the algorithmic method has produced a lower bound is ACC⁰∘THR (one threshold layer). Every known algorithm for two or more threshold layers is stopped at near-linear wires (any depth) or at n^{2.5−ε} gates (depth 2). By E6 the whole gap for TC⁰ reduces to one constant in the exponent of the wire count, and by E5 the depth-2 gap reduces to CAPP for MAJ∘MAJ with poly(n) gates.
 
 **Finite-field polynomial-system solvers (relevant to §3).** Lokshtanov–Paturi–Tamaki–Williams–Yu (SODA 2017, Theorem 1.2): deterministic counting of the solutions of m equations of degree ≤ k in N variables over F_q, q = p^e, in time q^{N(1 − 1/(300 k q^{6/7e}))} m^{O(k)}. Theorem 1.1 is a randomised decision algorithm, for example O*(2^{0.8765N}) for quadratics over F₂. Woods gave proofs of infeasibility of length O*(q^{N/2}) for quadratic systems (as cited there). All of these are exponential in the number N of variables of the system.
 
@@ -242,6 +243,7 @@ Chen–Hirahara–Oliveira–Pich–Rajgopal–Santhanam (ITCS 2020) show that m
 - R. Chen, R. Santhanam, S. Srinivasan, Average-case lower bounds and satisfiability algorithms for small threshold circuits, CCC 2016 / ToC 2018.
 - R. Impagliazzo, R. Paturi, M. Saks, Size–depth tradeoffs for threshold circuits, SICOMP 1997.
 - D. Kane, R. Williams, Super-linear gate and super-quadratic wire lower bounds for depth-two and depth-three threshold circuits, STOC 2016.
+- L. Chen, A. Tal, Y. Wang, Super-quadratic lower bounds for depth-2 linear threshold circuits, ECCC TR26-039, 2026.
 - S. Tamaki, A satisfiability algorithm for depth two circuits with a sub-quadratic number of symmetric and threshold gates, ECCC TR16-100.
 - J. Alman, T. M. Chan, R. Williams, Polynomial representations of threshold functions and algorithmic applications, FOCS 2016.
 - R. Williams, Non-uniform ACC circuit lower bounds, J. ACM 2014; New algorithms and lower bounds for circuits with linear threshold gates, STOC 2014; Natural proofs versus derandomization, STOC 2013 / SICOMP 2016.
