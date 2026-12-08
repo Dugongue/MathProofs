@@ -6705,3 +6705,9 @@ Conditional on the announced FewValues bound (Alpöge and coauthor, Dec 2026, st
 ### PellFamiliesWithJetConditions
 Polynomial Pell equations in a one-parameter family with jet conditions over C[z] (generic fibre dimension 2). In Masser–Zannier case (c) the jet conditions reduce to parity, multiplicative and additive conditions in the exponent, and the class is decidable unconditionally (function-field abc, height machine, effective Maurin). In case (b) a value condition becomes an unlikely intersection in a generalised Jacobian; the parameter set is finite and computable conditionally on the announced Zilber–Pink statement (Alpöge and coauthor, Dec 2026, statement without proof). Higher jets in case (b) lead to additive extensions, outside the announced framework. Written proof, not independently audited. [Package](PellFamiliesWithJetConditions/)
 <!-- pelljets-20261207:end -->
+
+
+<!-- e-orbmordell-20261207:start -->
+### EffectiveOrbifoldMordellAndNonSpecialSurfaces
+Uses the announced abc over number fields with explicit constants (Alpöge and coauthor, Dec 2026, released without proof) to make Campana's Orbifold Mordell effective, and deduces that integral points on any variety fibred over a curve with general-type orbifold base (inf-multiplicities) lie over finitely many computable base points. Consequences: integral points on affine surfaces with such a fibration are decidable with no rank oracle (rational points relative to ranks), the class is computably enumerable, the Bartsch–Javanpeykar surface A² ∖ {x²y³ = 1} has explicitly computable integral points, and conditionally every undecided affine surface is Campana-special. Reverse direction: the announced abc makes the Weakly Special Conjecture false already for surfaces (known chain via Smeets and Bartsch–Javanpeykar). Written proof, not independently audited. [Package](EffectiveOrbifoldMordellAndNonSpecialSurfaces/)
+<!-- e-orbmordell-20261207:end -->
