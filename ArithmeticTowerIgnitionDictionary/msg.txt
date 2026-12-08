@@ -1,0 +1,29 @@
+Add ArithmeticTowerIgnitionDictionary
+
+Recombines 3870c2f (function-field base-field trichotomy), 388eb52
+(constant-field lever F_q(t) vs C-analytic rings), and 87e3266 (Rumely
+bracket of the algebraic-integer tower) into one closure-type dictionary.
+
+Organising principle: across the three one-dimensional arithmetic towers
+(function fields F/K, objects over a constant field, algebraic-integer
+rings) existential H10-decidability is governed by the closure type of the
+coefficient field -- engine on for finite / large [Kbar:K]=infinity, off
+for algebraically closed. The cl=1 decidable corner is the same object in
+each column: Daans tier A, the C-analytic rings, and Rumely's Zbar = O_Qbar.
+The three open middles C(t), Q^ab, Q^tr are all "infinite, not algebraically
+closed".
+
+Mechanism-gap theorem: the ignition is a geometric existentially-definable
+valuation in the function towers (Daans arXiv:2512.04896; DPRM over F_q(t)
+arXiv:2611.31218) but a Diophantine model of Z in the number tower
+(Koymans-Pagano; Bhargava-Burungale). The two are not interchangeable.
+Proved direction: Rumely decidability of H10(Zbar) forbids any Z-igniting
+existential valuation at the top of the number tower, so Tower III's middle
+has no valuation engine and must be attacked through the IFU predicate of
+the companion package TotallyRealAbelianTowerDividingLine.
+
+Written synthesis, not independently audited. Dictionary rows are cited
+theorems; the organising principle and the mechanism gap are our
+observations, labelled as such.
+
+Co-Authored-By: Claude Opus 4.8 <noreply@anthropic.com>
