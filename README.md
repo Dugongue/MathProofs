@@ -7084,3 +7084,10 @@ This package indexes 12 packages that apply two GRH statements to the Manin / Hi
 ### RationalPointsOnGeneralTypeVarietiesDimensionShift
 Unconditional lift: rational points on k-folds reduce many-one to points on general-type (k+1)-folds (double covers of W x P^1), so existence on general-type varieties is as hard as H10. Conditional on the announced BombieriLangHeights Special clause: points on general-type (k+1)-folds are tt-equivalent to points on all k-folds (surfaces: genus-one existence, plus RANK for finiteness); geometric Lang locus explicit in dim <= 3, dim-4 gap narrowed to strict Calabi-Yau threefolds. Written proof, not independently audited. [Package](RationalPointsOnGeneralTypeVarietiesDimensionShift/)
 <!-- gtdimshift-20261207:end -->
+
+
+<!-- pts-lv-20261207:start -->
+### EssentialFibresUnderLangVojta
+
+Using the announced Lang–Vojta and Bombieri–Lang statements, every positive-dimensional component of the Zariski closure of the integral solutions of any Diophantine representation (fibrewise or on the total space) is not of log general type, is weakly special, and is never proper. Curve components are only A¹ or real-quadratic norm tori (Siegel). Because this holds for every Diophantine set, undecidable ones included, speciality of the essential fibre carries no complexity information; the closure of polynomial-height witnesses is always finite. Written proof, not independently audited. [Package](EssentialFibresUnderLangVojta/)
+<!-- pts-lv-20261207:end -->
