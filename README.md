@@ -6606,3 +6606,9 @@ Proofs of four golden-ratio OEIS statements still marked conjectural. Cloitre's 
 ### PellFamiliesOverPolynomialRingsEffectiveUnlikelyIntersections
 Masser and Zannier proved that Pell's equation A² − D(c)B² = 1 in C[x] is solvable for only finitely many parameters c in their case (a), but left the effective computation of that finite set open. Conditional on the announced effective Zilber–Pink count for mixed Shimura varieties and the announced uniform torsion bound (Alpöge and coauthor, Dec 2026, statements without proof), the set is computable. The route is: count bound, then Galois-orbit degree bound, then torsion-order bound, then elimination. This gives a decidable class of generic-fibre-dimension-2 systems over C[z], and the polynomial-link two-Pell-torus stratum becomes decidable under the announced effective Mordell statement. Written proof, not independently audited. [Package](PellFamiliesOverPolynomialRingsEffectiveUnlikelyIntersections/)
 <!-- pellfam-20261207:end -->
+
+
+<!-- offspecial-20261207:start -->
+### PointsOffSpecialSubvarietiesDecidable
+Reads the announced effective Bombieri–Lang and Lang–Vojta height statements (Alpöge and coauthor, Dec 2026, released without proof) as decision procedures. Conditionally on them, rational points on varieties all of whose subvarieties of dimension ≥ 2 are of general type are decidable modulo Mordell–Weil ranks, and integral points on affine varieties all of whose subvarieties of dimension ≥ 2 are of log general type are decidable outright; undecidable Diophantine families must carry log-special subvarieties of dimension ≥ 2 in infinitely many fibres. Written proof, not independently audited. [Package](PointsOffSpecialSubvarietiesDecidable/)
+<!-- offspecial-20261207:end -->
