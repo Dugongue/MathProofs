@@ -6910,3 +6910,9 @@ Reads the exceptional set of the announced BombieriLangHypersurface statement: a
 ### OrbifoldFibrationsOfThreeProductSurfaces
 Every fibration of an H_3 surface instance (two quadrics in four unknowns) whose Campana orbifold base is of general type has fibre multiplicities 1 or 2 with inf = gcd, at most two double fibres and at least two boundary points, so Baker's method decides it unconditionally; the product x Pell stratum (all parameters) and generic full pencils have no such fibration at all. Hence the announced abc, through effective Orbifold Mordell, decides no H_3 surface that unconditional methods do not: the exact list is empty. Written proof, not independently audited. [Package](OrbifoldFibrationsOfThreeProductSurfaces/)
 <!-- x02-orbfib-20261207:end -->
+
+
+<!-- x02-powpell-20261207:start -->
+### PowerfulPellCoordinatesInProductSystems
+Conditionally on the announced abc over Q, every solution of r^2 - d t^2 = ±1 with t powerful has |t| < 32 d^7 tower(3,126)^8 (and |r| < 32 d^5 tower(3,126)^8 for r powerful), so this 5-product family is decidable uniformly in d; the qualitative finiteness is the known Ribenboim-Walsh implication. In the family "Pell conic + coordinate equal to a monomial", abc is essential exactly when all exponents are at least 2 with gcd 1, first at 5 products; squares and cubes are decided by Baker. Written proof, not independently audited. [Package](PowerfulPellCoordinatesInProductSystems/)
+<!-- x02-powpell-20261207:end -->
