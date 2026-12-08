@@ -8166,3 +8166,9 @@ Threshold gates enter the counting routine of "The Exponential Time Hypothesis i
 ### LimitsOfTheETHRefutingCounterForLowerBounds
 Adversarial verdicts on feeding the subexponential #k-SAT counter (Boolean tensor contraction, 2^{O(s/sqrt log s)} for s edges) into algorithms-to-lower-bounds theorems. The engine is nontrivial only up to about n sqrt(log n) wires, which kills the NEXP, NQP, almost-everywhere and THR∘THR targets; only Williams' SAT template survives, and that is the source paper's own Corollary 1.4. Also: width enters only through sparsification, the symmetric-gate part of the wire-count extension is implied by Corollary 1.4, and the counter relativises and localises exactly up to its degree cap. Written proof, not independently audited. [Package](LimitsOfTheETHRefutingCounterForLowerBounds/)
 <!-- kill-limits-20261207:end -->
+
+
+<!-- core-engine-20261207:start -->
+### SubexponentialCountingEngineInGeneralForm
+Extracts the counting engine of OpenAI's ETH-refutation paper in general form: arbitrary sum-product with product degree d, tensor contraction of any #CSP by total length L in 2^{O(L/sqrt log L)}, and F2 systems with effective size O(kn log(Bw)). Proves that the sqrt(log n) saving is tight for both of the paper's frameworks as specified, locates exactly where k, m and sqrt(log n) enter, and compares with Lokshtanov–Paturi–Tamaki–Williams–Yu, Björklund–Kaski–Williams and Dinur. Written proof, not independently audited. [Package](SubexponentialCountingEngineInGeneralForm/)
+<!-- core-engine-20261207:end -->
