@@ -7997,3 +7997,9 @@ Removes the squarefree and single-ramified-point restrictions from twisted Danie
 ### BinaryQuadraticEquationsNPHardForEveryDiscriminantType
 Binary quadratic Diophantine equations over Z are NP-hard under Las Vegas reductions inside every non-parabolic discriminant type: ellipses via n = x^2 + y^2 with residues of x, y mod 2^k (Gaussian primes in ray classes, announced ERH), split hyperbolas via divisors in classes mod 2^k, Pell hyperbolas via D = (2^k m)^2 + 1 (sketch). Parabolas over Z are in NP and coNP. Written proof, not independently audited. [Package](BinaryQuadraticEquationsNPHardForEveryDiscriminantType/)
 <!-- nc-bqde-20261207:end -->
+
+
+<!-- rank-encodings-20261207:start -->
+### RankOfDiophantineCircuitEncodings
+The rank of a parsimonious Diophantine encoding of a threshold circuit is an artefact of the encoding: the natural gate-by-gate system has strength 1 and Birch singular codimension at most 2 independent of depth, while aggregation plus diagonal dominance gives, for every circuit, a single quadratic equation with nonsingular top form of any signature (at exponential coefficient height). Hence counting zeros of polynomials with nonsingular top form in a fixed box is #P-complete, so a rank dichotomy cannot exploit TC0 structure; local densities of the high-rank encoding are featureless at good primes, and literal low-rank recursion is brute force. Written proof, not independently audited. [Package](RankOfDiophantineCircuitEncodings/)
+<!-- rank-encodings-20261207:end -->
