@@ -8286,3 +8286,9 @@ A recent preprint proves the Blekherman-Lindberg-Shu conjecture on hook-shaped h
 ### NamedExponentialWithoutPiOverEntireFunctions
 With e^z named but no constant π, the integers have an explicit Diophantine definition over entire functions (Laczkovich's formula transferred through the exp graph on constants), and Hilbert's tenth problem over O(C²) with z_1, z_2, e^{z_1}, e^{z_2} is Σ¹₁-complete. Rational exponents e^{z/q} become rigid, but monomial-type witnesses still cannot pin e^{cz} for irrational c; whether the exponential family is Diophantine stays open. Written proof, not independently audited. [Package](NamedExponentialWithoutPiOverEntireFunctions/)
 <!-- named-exp-without-pi-20261207:end -->
+
+
+<!-- inf-number-fields-to-z-20261207:start -->
+### InfinitelyManySolutionsOverNumberFieldsReduceToTheIntegers
+"Infinitely many solutions" over O_K, over Q and over any number field K many-one reduces to the same problem over Z. Over O_K the reduction preserves exact solution counts; over fields it uses a finite-fold encoding of reduced fractions. So Π₂-completeness over any of these rings would imply the classically open Π₂-completeness over Z without the finite-fold hypothesis. The projection version is Π₂-complete over O_K unconditionally. Written proof, not independently audited. [Package](InfinitelyManySolutionsOverNumberFieldsReduceToTheIntegers/)
+<!-- inf-number-fields-to-z-20261207:end -->
