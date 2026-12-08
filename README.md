@@ -7659,3 +7659,9 @@ Manin bilinear systems with random shape and i.i.d. balanced coefficients. Wide 
 ### NormChainReductionForSpecialLinearTI
 Over number fields, TI_SL reduces to TI by one many-one query on tensors isotopic to the multiplication of any Galois extension (multiquadratic of growing degree, non-abelian, non-solvable) and of etale algebras whose factors have small Galois closures. A norm-chain gadget computes the norm of an existentially quantified element one Galois conjugate at a time with bilinear maps only. Also: transfer of number-field TI_SL results to finite fields by lifting is blocked in this form (Lang). Written proof, not independently audited. [Package](NormChainReductionForSpecialLinearTI/)
 <!-- normchain-20261207:end -->
+
+
+<!-- cp3rand-20261207:start -->
+### RandomSixManifoldsAndDegreesOfMapsToCP3
+For random Wall data of closed smooth simply connected spin 6-manifolds (cup-form coefficients bounded and uniform), every integer is a degree of a map to CP³ except with probability exponentially small in b₂, and maps of each degree are constructed in polynomial time, so the worst-case NP-hardness sits on an exponentially rare parity pattern; for fixed b₂ ≥ 17 and growing coefficients the degree question becomes purely local by Birch's theorem. For the fixed manifolds #_k CP³ the average-case picture is the sums-of-k-cubes table: unconditionally coarsely decidable for k = 2 and k = 4, and for k = 3 coarsely decidable by the mod-9 test exactly under the almost-all statement known conditionally (Wang). Written proof, not independently audited. [Package](RandomSixManifoldsAndDegreesOfMapsToCP3/)
+<!-- cp3rand-20261207:end -->
