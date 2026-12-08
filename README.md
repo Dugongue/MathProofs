@@ -7991,3 +7991,9 @@ Index of 14 packages on whether special-linear tensor isomorphism reduces to ord
 ### [NormFormDanielewskiEntireWitnesses](NormFormDanielewskiEntireWitnesses/)
 Removes the squarefree and single-ramified-point restrictions from twisted Danielewski surfaces over $\mathcal{O}(\mathbb{C})$ and extends non-rigidity to all finite Galois norm-form Danielewski varieties $N_{L/K}(u_1, \dots, u_m) = p(z, w_1, \dots, w_r)$ via a cohomological norm-one unit surjectivity theorem on finite Galois branched covers of $\mathbb{C}$.
 <!-- norm-form-danielewski-entire-witnesses:end -->
+
+
+<!-- nc-bqde-20261207:start -->
+### BinaryQuadraticEquationsNPHardForEveryDiscriminantType
+Binary quadratic Diophantine equations over Z are NP-hard under Las Vegas reductions inside every non-parabolic discriminant type: ellipses via n = x^2 + y^2 with residues of x, y mod 2^k (Gaussian primes in ray classes, announced ERH), split hyperbolas via divisors in classes mod 2^k, Pell hyperbolas via D = (2^k m)^2 + 1 (sketch). Parabolas over Z are in NP and coNP. Written proof, not independently audited. [Package](BinaryQuadraticEquationsNPHardForEveryDiscriminantType/)
+<!-- nc-bqde-20261207:end -->
