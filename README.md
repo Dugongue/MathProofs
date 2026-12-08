@@ -7596,3 +7596,10 @@ Extends the determinant-simulation barrier to queries containing copies of nonli
 ### RandomNullstellensatzInstancesAndSmalesSeventeenthProblem
 Random instances of the Nullstellensatz problem, of degree-bounded Hilbert's tenth problem over C[z] and of Manin's problem over C. At every fixed shape the density of solvable instances tends to 0 or 1 over C (dense systems: solvable iff s ≤ N, with explicit resultant bounds). Over R it tends to a volume fraction, which lies strictly between 0 and 1 as soon as one degree is even. Smale's 17th problem certifies the YES side in average polynomial time for Gaussian inputs, linearisation certifies the NO side only above C(N+d,d) equations, and the Nullstellensatz degree Σ(d_i−1)+1 at s = N+1 shows why. Written proof, not independently audited. [Package](RandomNullstellensatzInstancesAndSmalesSeventeenthProblem/)
 <!-- func-hn-20261207:end -->
+
+
+<!-- defquad-avg-20261207:start -->
+### DefiniteQuadricFamiliesOnAverage
+
+For the NP-complete definite family x² + b(z₁²+⋯+z₄²) = A and its indefinite twin, with (A, b) random, the real-place dichotomy appears only above b ≈ √A. There almost every locally solvable definite instance fails, the failures are not Brauer–Manin, and the trivial answer "no" errs with exponentially small probability under the n-bit encoding. Given the factorisation of b, the definite family is decided in expected polynomial time, although it stays NP-complete with the factorisation given. Written proof, not independently audited. [Package](DefiniteQuadricFamiliesOnAverage/)
+<!-- defquad-avg-20261207:end -->
