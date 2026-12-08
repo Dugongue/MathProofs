@@ -6783,3 +6783,9 @@ Degree threshold for Hilbert's tenth problem in three unknowns under the announc
 ### BuchiProblemUniformOverNumberFields
 From the announced uniform Bombieri–Lang statement (Alpöge and coauthor, Dec 2026; conjunct Lang, bound ack(23, σ+1) uniform over fields of degree ≤ σ) and Vojta's curve classification on the Büchi surface: every Büchi sequence of length ≥ ack(23, σ+1)+8 in any number field of degree ≤ σ is trivial. Hence one field-independent positive-existential definition of multiplication from addition and squares; the positive-existential theory of (K; 0, 1, +, Sq) is Σ₁-complete for Q, quadratic and multiquadratic fields (with announced abc and Bhargava–Burungale). Written proof, not independently audited. [Package](BuchiProblemUniformOverNumberFields/)
 <!-- buchiunif-20261207:end -->
+
+
+<!-- x01-index-20261207:start -->
+### AnnouncedAbcCrossoverIndexAndDependencyWeb
+Index of every package combining the December 2026 announced statements (abc over Q and number fields, effective Mordell, Lang-Vojta, Zilber-Pink, ERH, ...) with the Hilbert tenth / product-system project, with the abc dependency web and the walls (ranks, Campana-special / log Calabi-Yau, Q^ab, finite-fold). Via Elkies and Surroca, the decidability content of the announced effective Mordell and Siegel statements follows from the announced abc, so two-unknown equations over Z and N are decidable conditional on abc over Q alone, and eight earlier results move onto abc alone. Written proof, not independently audited. [Package](AnnouncedAbcCrossoverIndexAndDependencyWeb/)
+<!-- x01-index-20261207:end -->
