@@ -7111,3 +7111,9 @@ Reverse direction for the announced Vojta statement and redundancies among the a
 
 If the Zariski closure of all integer solutions of a Diophantine representation has dimension at most 1, the represented set is in P (non-uniformly, via Siegel's theorem: the curves are A¹ or real-quadratic norm tori). So every representation of an undecidable or EXP-complete set has an essential total space of dimension at least 2. Under the announced Lang–Vojta statement this space carries a weakly special, non-log-general-type component with dense integral points, and a two-unknown representation whose surface components are all of log general type defines a set in P. Written proof, not independently audited. [Package](CurveLikeDiophantineSetsAreInP/)
 <!-- pts-cp-20261207:end -->
+
+
+<!-- inv-essential-20261207:start -->
+### EssentialFibresOfDiophantineRepresentations
+Fixes candidate "essential fibres" of Diophantine representations (closure of integral points, split-factor quotient, Campana core, total space over the x-line) and decides their invariance under witness-preserving maps. Main no-go: the Cantor-paired Manders-Adleman set (NP-complete) has a representation with all integral fibres finite, so its essential fibres realize every class any essential fibre can realize, exactly as for N; the realizable family carries only the bit "finite-fold representation exists". The total space over the x-line cannot see the set at all (an NP-complete set and the empty set share it over Z[1/2]). Written proof, not independently audited. [Package](EssentialFibresOfDiophantineRepresentations/)
+<!-- inv-essential-20261207:end -->
