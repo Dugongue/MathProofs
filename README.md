@@ -7393,3 +7393,10 @@ From the announced Serre-uniformity statement (Alpöge and coauthor, Dec 2026, s
 ### UniformIsogenyPrimesAndGalbraithProblemUnderAnnouncedSerreUniformity (typo fix)
 Typo fix. Written proof, not independently audited. [Package](UniformIsogenyPrimesAndGalbraithProblemUnderAnnouncedSerreUniformity/)
 <!-- r-isogprimes-fix-20261207:end -->
+
+
+<!-- q-convergents-20261207:start -->
+### EffectivePrimeFactorsAndDigitsOfConvergentsToAlgebraicNumbers
+
+Answers two questions of Bugeaud and Nguyen on the convergents p_k/q_k of a real algebraic number with effective rates, conditional on announced statements: from the announced effective Ridout theorem, [p_k q_k]_S < q_k^(1/(t+1)) beyond an explicit threshold, hence P(q_k) >> log q_k with an explicit constant (unconditionally only log log q_k-type bounds for P(p_k q_k) are known); from the announced effective subspace theorem, the number of nonzero base-b digits and of digit changes of q_k and p_k tends to infinity effectively, which Bugeaud and Nguyen called very difficult. Written proof, not independently audited. [Package](EffectivePrimeFactorsAndDigitsOfConvergentsToAlgebraicNumbers/)
+<!-- q-convergents-20261207:end -->
