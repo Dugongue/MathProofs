@@ -7954,3 +7954,9 @@ Every genus-0 component of a two-unknown equation with two conjugate real places
 ### WhereHonestDefinitionsOfIntegersInTheRationalsCanLive
 NP = D over Q is equivalent to a short-witness definition of Z in Q. Any such definition has its witnesses on a surface-or-higher W with dense points, superpolylogarithmic point growth and infinitely many real components of the point closure; W is not unirational or abelian, and given the announced Bombieri-Lang it has no general-type quotient (for surfaces: only special rational, K3, Enriques, bielliptic or elliptic surfaces remain). No announced statement conflicts with Bhargava-Burungale or decides NP = D over Q. Written proof, not independently audited. [Package](WhereHonestDefinitionsOfIntegersInTheRationalsCanLive/)
 <!-- honest-q-geometry-20261207:end -->
+
+
+<!-- cuberepair-20261207:start -->
+### CouplingRepairForIntegralCubeIsomorphism
+Repairs the upper-bound half of Theorem 1.7 of arXiv 2611.00735 (2 × 2 × 2 integer tensor isomorphism vs principality), whose proof drops Bhargava's coupling of the three slice ideals and fails for non-fundamental discriminants. With a coupled criterion (orders, principality, an extended-ideal identity and a regulator-lattice condition on generator logarithms, one conjugation for all slots), the problem is in deterministic polynomial time for negative discriminants and in BQP for positive ones, hence in BQP for all inputs; classical equivalence with principality decision stays open. Written proof, not independently audited. [Package](CouplingRepairForIntegralCubeIsomorphism/)
+<!-- cuberepair-20261207:end -->
