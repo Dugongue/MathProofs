@@ -7504,3 +7504,9 @@ Unconditionally, every integer-valued injective quadratic polynomial on the latt
 ### RankOneSISAndBilinearSystemsWithBothSidesShort
 With both sides of a bounded bilinear system secret and short and the coefficients uniform mod q, the problem is SIS restricted to rank-one tables. It is at least as hard as SIS with s rows and r_L r_R columns, and at most as hard as SIS with r_R columns. The planted map is one-way in the compressing regime (an inverter yields an SIS solver). It is inverted in polynomial time by linearisation plus fixed-dimension integer programming once s ≥ r_L r_R. The window between these regimes is stated as a conjecture, with the known attacks. Written proof, not independently audited. [Package](RankOneSISAndBilinearSystemsWithBothSidesShort/)
 <!-- sis-rankone-20261207:end -->
+
+
+<!-- barriers-20261207:start -->
+### WorstToAverageBarriersForBoundedBilinearSystems
+Applies Feigenbaum-Fortnow, Bogdanov-Trevisan, AGGM and Hirahara exactly to bounded bilinear systems. Every gap version, up to "no integer solution at all", stays NP-hard, so no non-adaptive worst-case-to-average-case reduction from any gap exists unless coNP is in NP/poly, and the lattice escape by enlarging the gap is unavailable. What remains is an Ajtai-type route from worst-case lattice problems in NP and coNP to the planted bilinear map via a knapsack embedding, plus non-black-box implications from Hirahara for the Levin-complete distribution. Written proof, not independently audited. [Package](WorstToAverageBarriersForBoundedBilinearSystems/)
+<!-- barriers-20261207:end -->
