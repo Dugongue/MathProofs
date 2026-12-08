@@ -572,3 +572,9 @@ Unconditional: deciding whether an indefinite binary quadratic form takes a give
 ### IneffectiveABCDecidesSquarefreeValues
 Conditional on abc in its ineffective form (through Granville's theorem). Whether a polynomial takes a squarefree value is decided in polynomial time for primitive squarefree polynomials, by a local criterion that only checks primes up to the degree. For all primitive polynomials the problem is polynomial-time equivalent to recognising squarefree integers, so it lies in NP and coNP. The reduction from squarefree recognition is unconditional, and in degree 3 or less everything is unconditional (Erdős, Hooley). This is a third way abc lowers complexity, besides height bounds and lacunarity: existence by density. It reaches coNP and needs no effectivity, while the search problem stays unbounded. Informal, not independently audited. [Package](IneffectiveABCDecidesSquarefreeValues/)
 <!-- ineffective-abc-squarefree-values:end -->
+
+
+<!-- radical-deficiency-powerful-triples:start -->
+### RadicalDeficiencyAndPowerfulTriplesUnderABC
+Refines the lacunarity law: under effective abc, w_n + A = y^m has polynomially bounded witnesses for every m with rho + 1/m < 1, where rad(w_n) is at most C w_n^rho (P for lacunary sequences such as n!). abc is provably silent on radical-saturated sequences such as the primorial and lcm(1..n). Yet p# + A = y^2 is decided unconditionally by residues, and in P under GRH. Under effective abc, three powerful numbers in arithmetic progression (k = 1 is Erdős-Mollin-Walsh) is in NP with n at most K k^(6+o(1)). Under Baker's explicit abc, three consecutive powerful numbers have n < exp(1.4e9). Fermat-Catalan with coefficients is in NP. Each result names its hypothesis. Informal, not independently audited. [Package](RadicalDeficiencyAndPowerfulTriplesUnderABC/)
+<!-- radical-deficiency-powerful-triples:end -->
