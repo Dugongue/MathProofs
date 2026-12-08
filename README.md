@@ -7743,3 +7743,9 @@ Checks the weakest step of Theorem C against the published tensor-system compile
 ### BilinearSystemInstanceEquivalence
 Deciding whether two instances of a bilinear system in the input language of Manin Conjecture 7.2 are equivalent under invertible substitutions and row operations is equivalent to 3-tensor isomorphism over every field (fixed target dimension p); the key step reduces tensor isomorphism with pinned mode vectors to plain tensor isomorphism by a rank-separated gadget. Over Z it is decidable (Grunewald-Segal), while semantic equality of solution sets is coNP-complete in a box and Pi01-complete over Z. Written proof, not independently audited. [Package](BilinearSystemInstanceEquivalence/)
 <!-- orb-instance-eq-20261207:end -->
+
+
+<!-- ffbc-20261207:start -->
+### FiniteFieldBilinearSystemCounts
+For a fixed nonzero bilinear form B over F_q, every B-system has #solutions = [all right sides 0] mod (q-1), with further congruences from radicals and from prime-order symmetries whose fixed spaces pair degenerately; so parsimonious #SAT reductions are impossible unless NP is in RP for q >= 3 and for many forms over F_2. Plain counts are |Aut|-multiples of #SAT for every B, parsimonious when the symmetry group is trivial (only over F_2), and orbit counting is #P-complete under parsimonious reductions for every B and q. Written proof, not independently audited. [Package](FiniteFieldBilinearSystemCounts/)
+<!-- ffbc-20261207:end -->
