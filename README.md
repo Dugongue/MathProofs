@@ -7737,3 +7737,9 @@ Deciding whether two torsion-free class-2 nilpotent groups given by integral str
 ### TwoCommutativeModeTensorDeterminants (update)
 Checks the weakest step of Theorem C against the published tensor-system compiler (CGQTZ Theorem 4.1 = Futorny-Grochow-Sergeichuk Theorem 1.1): it treats all spaces alike, and point marks in two non-label modes pack into 16 tensors of order at most 3 independent of the number of marks, with exactly the required existence condition. The step holds; no correction needed. Open Question 1.9 remains open. Written proof, not independently audited. [Package](TwoCommutativeModeTensorDeterminants/)
 <!-- twocomm-u1-20261207:end -->
+
+
+<!-- orb-instance-eq-20261207:start -->
+### BilinearSystemInstanceEquivalence
+Deciding whether two instances of a bilinear system in the input language of Manin Conjecture 7.2 are equivalent under invertible substitutions and row operations is equivalent to 3-tensor isomorphism over every field (fixed target dimension p); the key step reduces tensor isomorphism with pinned mode vectors to plain tensor isomorphism by a rank-separated gadget. Over Z it is decidable (Grunewald-Segal), while semantic equality of solution sets is coNP-complete in a box and Pi01-complete over Z. Written proof, not independently audited. [Package](BilinearSystemInstanceEquivalence/)
+<!-- orb-instance-eq-20261207:end -->
