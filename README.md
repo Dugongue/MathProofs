@@ -6681,3 +6681,9 @@ Writes the deduction, from the announced extended Riemann hypothesis for Dedekin
 ### ProductPellArtinHypothesisFromAnnouncedERH (cross-reference update)
 The package now records that ProductPellArtinHypothesisUnderAnnouncedERH, written independently at the same time, proves the same theorem with the same density, and lists what each derivation adds (central involution, degree-free Chebotarev error in the middle sieve range, insufficiency of the totally-real/CM ERH). Written proof, not independently audited. [Package](ProductPellArtinHypothesisFromAnnouncedERH/)
 <!-- c-pellerh-xref-20261207:end -->
+
+
+<!-- c-curveladder-20261207:start -->
+### SolutionCountLadderOnCurveFibres
+On parameter families whose complex fibres are curves, the repository's counting ladder over Z (Inf Π₂, exactly-k d.c.e., finite-fold Π₃) collapses: infinitude of a fibre is decidable unconditionally (Siegel plus genus-0 criteria), finite-fold becomes Π₁-complete (explicit Pell–conic gadget), and exact counts are computable unconditionally in genus ≤ 1 and, conditionally on the announced effective Mordell statement (Alpöge and coauthor, Dec 2026, released without proof), in all genera. The dimension threshold for undecidability of H10(Z) is between 2 and 10 (conditionally), and every repository completeness result needs fibres of dimension ≥ 2 with log-special pieces, so nothing announced conflicts. Written proof, not independently audited. [Package](SolutionCountLadderOnCurveFibres/)
+<!-- c-curveladder-20261207:end -->
