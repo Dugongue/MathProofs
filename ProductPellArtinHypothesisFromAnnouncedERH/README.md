@@ -36,6 +36,15 @@ Reverse direction: the announced statement is used only in the form "GRH for ζ_
 statement for each field, consistent with the repository's table of logical forms. Nothing in the repository
 conflicts with it.
 
+## Relation to ProductPellArtinHypothesisUnderAnnouncedERH
+
+The repository package ProductPellArtinHypothesisUnderAnnouncedERH, written independently and at the same time,
+proves the same theorem with the same density. The two derivations agree, which is a cross-check. Differences in this
+package: the two bad Frobenius elements are identified as the identity and a central involution c_q; the disjointness
+of the Kummer fields is proved by a degree argument without Schinzel's theorem, and their disjointness from M by a
+ramification argument; the middle range of the sieve is written with an error term free of the field degree
+(Lemma 3.1(ii)); and Remark 5.1 shows that an ERH restricted to totally real and CM fields would not suffice.
+
 ## Weakest step
 
 The middle range of Hooley's sieve (Lemma 3.1(ii) and the bound for R₁): the Chebotarev error for K(ζ_q, ε^{1/q})

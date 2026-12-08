@@ -6675,3 +6675,9 @@ Fixed-base exponential Diophantine equations: with constant coefficients and lin
 ### ProductPellArtinHypothesisFromAnnouncedERH
 Writes the deduction, from the announced extended Riemann hypothesis for Dedekind zeta functions (Alpöge and coauthor, Dec 2026, released without proof), of the Artin-type hypothesis (H) on which the repository's decision procedure for product × Pell systems pq = αr + βt, r² − dt² = 1 (non-Lucas branches) depended. The bad events are two central Frobenius elements in the Kummer fields K(ζ_q, ε^{1/q}), these fields are disjoint from each other and from the Frobenius field, and Hooley's sieve gives the exact density (|C(τ)|/[M:Q])·∏(1 − 1/(q(q−1))) > 0; so those systems are decidable conditionally on the announced ERH. The earlier totally-real/CM ERH does not suffice. Written proof, not independently audited. [Package](ProductPellArtinHypothesisFromAnnouncedERH/)
 <!-- c-pellerh-20261207:end -->
+
+
+<!-- c-pellerh-xref-20261207:start -->
+### ProductPellArtinHypothesisFromAnnouncedERH (cross-reference update)
+The package now records that ProductPellArtinHypothesisUnderAnnouncedERH, written independently at the same time, proves the same theorem with the same density, and lists what each derivation adds (central involution, degree-free Chebotarev error in the middle sieve range, insufficiency of the totally-real/CM ERH). Written proof, not independently audited. [Package](ProductPellArtinHypothesisFromAnnouncedERH/)
+<!-- c-pellerh-xref-20261207:end -->
