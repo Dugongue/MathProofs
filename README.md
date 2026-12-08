@@ -7640,3 +7640,10 @@ Hilbert's tenth problem over entire functions is open, but it is generically dec
 ### RandomLinkingMatricesAndRandomQuadraticEquationsAreGenericallyEasy
 A random symmetric integer matrix with bounded independent entries represents every integer as xᵀAx with probability 1 − O(θ^N): small principal blocks certify p-adic universality at every prime and the Eichler–Kneser local–global principle finishes. Hence "is there a class of square d" in a random 4-dimensional 2-handlebody is generically decidable by a linear-time errorless algorithm, while the NP-complete definite instances have exponentially small probability; random single quadratic equations, and the one-top-cell extension problems into S² they induce, are generically solvable in linear time. Written proof, not independently audited. [Package](RandomLinkingMatricesAndRandomQuadraticEquationsAreGenericallyEasy/)
 <!-- linkrand-20261207:end -->
+
+
+<!-- curves-genus-20261207:start -->
+### IntegralPointsOnRandomPlaneCurvesByGenus
+
+A genus table for integral points on random plane curves G(x, y) = 0 with dense random coefficients. Random conics have an integral point with probability ≪ (log log H)^{-1/2}, killed by an anisotropic-centre obstruction at about half the primes, so two-unknown quadratic H10 is generically decidable in polynomial time, although NP-hard in the worst case. From degree 3 on, local solvability has positive density and small points are rare (≪ 1/H), while the existence of large points stays open even under the announced height bounds. Fixed-shape quadratic and Thue families are also covered. Written proof, not independently audited. [Package](IntegralPointsOnRandomPlaneCurvesByGenus/)
+<!-- curves-genus-20261207:end -->
