@@ -7387,3 +7387,9 @@ From the announced l-torsion bounds for class groups: the Brumer-Silverman conje
 ### UniformIsogenyPrimesAndGalbraithProblemUnderAnnouncedSerreUniformity
 From the announced Serre-uniformity statement (Alpöge and coauthor, Dec 2026, statement without proof), whose LargeImageAbove clause gives SL_2 in the mod-p image for p > c[F:Q]^4 uniformly over number fields: non-CM isogeny primes over degree-d fields are at most c d^4 (unconditionally at least (12-o(1))d), X_0^+(p)(Q) has only cusp and CM points for p > 16c (large-p Galbraith problem), isogeny points have Galois orbits of size at least (P(N)/c)^{1/4} uniformly in the height, and exceptional sets are computable modulo finitely many genus-one modular curves. Written proof, not independently audited. [Package](UniformIsogenyPrimesAndGalbraithProblemUnderAnnouncedSerreUniformity/)
 <!-- r-isogprimes-20261207:end -->
+
+
+<!-- r-isogprimes-fix-20261207:start -->
+### UniformIsogenyPrimesAndGalbraithProblemUnderAnnouncedSerreUniformity (typo fix)
+Typo fix. Written proof, not independently audited. [Package](UniformIsogenyPrimesAndGalbraithProblemUnderAnnouncedSerreUniformity/)
+<!-- r-isogprimes-fix-20261207:end -->

@@ -33,7 +33,7 @@ New here, conditional on the announcement:
 - uniformity over all fields of a given degree;
 - the polynomial threshold c·d^4;
 - the large-p case of Galbraith's problem;
-- the height-independent Galbraith-orbit bound;
+- the height-independent Galois-orbit bound;
 - the two-sided T(d);
 - the redundancy among the four clauses.
 
