@@ -8105,3 +8105,9 @@ What a functional (Boolean-cube) version of the claimed VP != VNP bound for the 
 ### FunctionalConstantDepthRung
 A ladder of functional (Boolean-cube) lower-bound statements for the Hamiltonian-cycle polynomial and the permanent, each with its exact Boolean meaning. Constant-depth arithmetic circuits over F_p equal AC0[MOD_p, MOD_{p-1}] functionally (AC0[6] for p = 3), and over Q they contain TC0. Multilinear, depth-3 and F_2 constant-depth rungs are known; the lowest open rung is constant depth over F_p (p odd) or Q, where the formal bound is already known (Limaye-Srinivasan-Tavenas, Forbes), so the remaining gap is exactly an AC0[6]- or TC0-type lower bound. Written proof, not independently audited. [Package](FunctionalConstantDepthRung/)
 <!-- reach-constdepth-20261207:end -->
+
+
+<!-- meth-cube-20261207:start -->
+### HexagonMethodOnTheBooleanCube
+A step-by-step survival table for the Hexagon VP ≠ VNP proof when "the circuit computes HC" is weakened to agreement on the Boolean cube, a small grid, or the cube with polynomial degree. The spectral/CAT(0) part, the field reduction and the substitution steps survive. Both steps that read inside the circuit are erased by a fixed input substitution on every finite grid, for every substitution-closed circuit class. Vertex-table repairs are refuted in the flat case. Degree ≤ m functional circuits for HC_m remain open. Written proof, not independently audited. [Package](HexagonMethodOnTheBooleanCube/)
+<!-- meth-cube-20261207:end -->
