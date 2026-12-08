@@ -86,3 +86,9 @@ Using the announced Zilber–Pink statement (which contains CIT) and Kirby–Zil
 
 Threshold table corrected: membership in NP is known for H_n with n ≤ 2 (and for free H_3 instances), not for all of H_3. Written proof, not independently audited. [Package](TwoLeftUnknownBilinearSystemsAreNPComplete/)
 <!-- blin2npc-fix-20261207:end -->
+
+
+<!-- perfect-pheidas-20261207:start -->
+### PerfectFunctionFieldsInterpretPheidasArithmeticWithPDenominators
+Over the perfect closure K^perf of a global function field of odd characteristic, the p-power graph {f = h^{p^s}, s ≥ 0} is Diophantine (Daans' Frobenius-orbit formula plus Eisenträger's valuation ring). The valuation method then interprets exactly (Z[1/p]_{≥0}; 0, 1, +, |_p), so H10 with parameters over K^perf is undecidable if that structure's positive-existential theory is; the main question stays open. Written proof, not independently audited. [Package](PerfectFunctionFieldsInterpretPheidasArithmeticWithPDenominators/)
+<!-- perfect-pheidas-20261207:end -->
