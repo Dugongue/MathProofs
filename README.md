@@ -7334,3 +7334,10 @@ Manin's coefficient-only bilinear problem over other rings: for every nonzero B 
 ### FewLeftUnknownsFeasibilityTable
 Decidability against feasibility for integer bilinear systems with r left unknowns (BLIN_r) and product systems H_n: H_n reduces to BLIN_{n+1} (2-to-1 on solutions), BLIN_2 is not in coNP unless NP = coNP, and membership of BLIN_2 in NP is settled on six of the eight branches of its decision procedure (one from the announced EffectiveMordell), leaving cubic Thue curves and Pell orbits in residue classes. With a box, NP- and #P-completeness already start at BLIN_1 and H_0. Written proof, not independently audited. [Package](FewLeftUnknownsFeasibilityTable/)
 <!-- bil-blintable-20261207:end -->
+
+
+<!-- q-mahlerwaring-20261207:start -->
+### EffectiveMahlerFractionalPartsAndIdealWaring
+
+Makes Mahler's ineffective bound for the fractional parts of (p/q)^N explicit from two announced statements: from the announced abc inequality, ||(p/q)^N|| >= p^(-N/(n+1)) / (1.5 rad(pq) tower(3,12n+90)) for every N, with no threshold; independently, from the announced subspace statement applied in dimension two over Q. Consequence: the ideal Waring formula g(k) = 2^k + floor((3/2)^k) - 2 holds for every k outside the explicit window 471600000 < k < 2^(2^126+6), so the ideal Waring theorem reduces to an explicitly bounded (infeasible) finite check. Written proof, not independently audited. [Package](EffectiveMahlerFractionalPartsAndIdealWaring/)
+<!-- q-mahlerwaring-20261207:end -->
