@@ -8509,3 +8509,10 @@ For a nilmanifold target and sources with free nilpotent fundamental group, take
 ### ExtendingRationalDiophantineTuplesDecisionThreshold
 Deciding whether k given rationals extend a rational D(q)-tuple: always or Hasse-Minkowski for k <= 2; for k = 3 (q = 1) many-one equivalent to positivity of the rank on elliptic curves with torsion Z/2xZ/4 or Z/2xZ/6 (unconditional); for every k >= 4 decidable and in NP, with at most ack(11,11)/16 extensions, using the announced effective and uniform Mordell statements. Written proof, not independently audited. [Package](ExtendingRationalDiophantineTuplesDecisionThreshold/)
 <!-- k2-dtuples-20261207:end -->
+
+
+<!-- blin2npc-20261207:start -->
+### TwoLeftUnknownBilinearSystemsAreNPComplete
+
+Integer bilinear systems with two left unknowns (BLIN_2) are in NP, hence NP-complete under deterministic reductions, using the announced effective Mordell bound: cubic Thue equations reduce to Mordell curves through the Hessian syzygy 4H³ = G² + 27DF², and the Pell branch with congruence and primitivity has compact certificates. Every binary form equation F(x, y) = m (form in the input) is in NP, and NP-complete under Las Vegas reductions; the announced ERH does not derandomise the Las Vegas reductions (least-prime search is self-defeating). Written proof, not independently audited. [Package](TwoLeftUnknownBilinearSystemsAreNPComplete/)
+<!-- blin2npc-20261207:end -->
