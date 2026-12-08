@@ -6699,3 +6699,9 @@ Conditional on the announced four-term height bound (Alpöge and coauthor, Dec 2
 ### BinaryPolynomialValueSetsAndTheLewPoonenQuestion
 Conditional on the announced FewValues bound (Alpöge and coauthor, Dec 2026, statement without proof), no polynomial in Q[x,y] bounded below on Z^2 has a value set of positive density, which answers the Lew-Poonen question (F(Z^2) = Z>=0?) negatively in every degree; unconditionally only even degree >= 8 was open. The least number of variables of a bounded-below polynomial with image exactly Z>=0 is then 3, attained by x^2+y^2+z^2+z. Written proof, not independently audited. [Package](BinaryPolynomialValueSetsAndTheLewPoonenQuestion/)
 <!-- lewpoonen-20261207:end -->
+
+
+<!-- pelljets-20261207:start -->
+### PellFamiliesWithJetConditions
+Polynomial Pell equations in a one-parameter family with jet conditions over C[z] (generic fibre dimension 2). In Masser–Zannier case (c) the jet conditions reduce to parity, multiplicative and additive conditions in the exponent, and the class is decidable unconditionally (function-field abc, height machine, effective Maurin). In case (b) a value condition becomes an unlikely intersection in a generalised Jacobian; the parameter set is finite and computable conditionally on the announced Zilber–Pink statement (Alpöge and coauthor, Dec 2026, statement without proof). Higher jets in case (b) lead to additive extensions, outside the announced framework. Written proof, not independently audited. [Package](PellFamiliesWithJetConditions/)
+<!-- pelljets-20261207:end -->
