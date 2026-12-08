@@ -7412,3 +7412,10 @@ Unconditionally, no quadratic polynomial packs the lattice points of the plane, 
 ### ArakelovSlopesOfAnnouncedHeightAndParshinInequalities
 The announced sharp height conjecture and Parshin-type arithmetic BMY inequalities (Alpöge and coauthor, Dec 2026, statements without proof) have slopes g/2, 2g-2 and 4g+2. The SlopeSharp clause is proved unconditionally with powers of Frey curves. The three slopes satisfy Noether's identity and transcribe function-field theorems (Arakelov, slope inequality). The only gap between the two statements for Jacobians is the archimedean delta invariant. The height statement gives isogeny degrees polylogarithmic in the conductor. Written proof, not independently audited. [Package](ArakelovSlopesOfAnnouncedHeightAndParshinInequalities/)
 <!-- r-arakelov-20261207:end -->
+
+
+<!-- p-brauer-20261207:start -->
+### BrauerCompositumProblemAndAnnouncedAnalyticStatements
+
+The Compositum clause of the announced Dedekind statement is Brauer's problem (zeta(KM)zeta(K cap M)/(zeta(K)zeta(M)) entire). A one-line lemma (multiplicity dim V^J - dim(V^H1 + V^H2) >= 0) shows it follows from Artin's conjecture, so the announced Dedekind statement is redundant given announced Artin holomorphy, and proves Brauer's problem unconditionally whenever the Galois closure group is an M-group (e.g. supersolvable). Given the announced ERH, Artin, Dedekind and Brauer reduce to holomorphy on the critical line (Heilbronn characters); coverage audit of classical GRH-conditional theorems. Written proof, not independently audited. [Package](BrauerCompositumProblemAndAnnouncedAnalyticStatements/)
+<!-- p-brauer-20261207:end -->
