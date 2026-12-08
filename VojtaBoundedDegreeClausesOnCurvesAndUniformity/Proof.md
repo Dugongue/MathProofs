@@ -83,15 +83,36 @@ Let f ∈ k[x,y] define a curve whose smooth projective model C has genus g ≥ 
 
 **Comparison with EffectiveMordell.lean.** Its bound is (15δd)^{2·10⁹d}(1 + H + log|D_K|) + …, with d = [K:Q]. Here log|D_K| = d·logRoot K. So the announced Mordell bound is linear in log|D_K|. Clause (i) is linear in logRoot K, which saves a factor of d, with coefficient ~1/(2g−2) in place of a tower in d. The coefficient is optimal in shape: on P¹ with three points, abc with discriminant shows logRoot cannot be removed. ∎
 
-## 6. The Masser question (unresolved)
+## 6. The Masser question (resolved: no contradiction)
 
-Zhang (arXiv 2206.09725, §2.2) writes that Vojta's 1998 Conjecture 2.3, with N^{(1)} and coefficient 1 on d(P) for [k(P):k] ≤ r, "was shown to be false by Masser [Mas02]". Looper then uses only the rational-point form without the discriminant.
+Zhang (arXiv 2206.09725, §2.2) writes that Vojta's 1998 Conjecture 2.3, with N^{(1)} and coefficient 1 on d(P) for [k(P):k] ≤ r, "was shown to be false by Masser [Mas02]". We have now read Masser, *On abc and discriminants*, Proc. AMS 130 (2002) 3141–3150. His paper does not refute clause (i).
 
-Vojta's 1998 paper derives Conjecture 2.3 from Conjecture 2.1, which is the untruncated form. If both statements are accurate as stated, Conjecture 2.1 with coefficient 1 would also be false. That would be a much stronger claim than the literature usually makes. So the survey's sentence may refer to a uniform-in-degree variant, or to a different normalisation of the support.
+**What Masser proves.** Let H_K = ∏_v max(|a|_v,|b|_v,|c|_v), let D_K = |disc K|, and let S'_K be his *ramified support* ∏ (NP)^{e(P)} over the primes where a, b, c do not all have the same valuation. (The unramified "Elkies support" S_K satisfies S_K ≤ S'_K ≤ D_K S_K, his (1.12).) His Theorem says: for every n ≥ 2, every κ ≥ 1, every μ < 1/(n+1) and every C, some field K of degree n contains a + b + c = 0 with
 
-We could not obtain Masser's paper, because the publisher page sits behind a bot check. Clause (i) of VojtaConjecture.lean coincides with Conjecture 2.3. Hence:
+  H_K > C · D_K · ψ_μ(D_K) · S'_K^κ,  ψ_μ(x) = exp{(log x)^μ / log log x}.
 
-- if Masser's example has bounded degree, clause (i), and with it Results 3–5, is refuted;
-- otherwise there is no tension.
+So the discriminant cannot enter with exponent exactly 1, even next to an arbitrary power of the support. In the same paper he states explicitly (after the Theorem) that the conjecture
 
-Status OPEN. This is the most important check left from this package.
+  (1.17) H_K ≤ C(δ) · (D_K S'_K)^δ
+
+"is not yet disproved for any fixed δ > 1".
+
+**What clause (i) says in this case.** Take k = Q, S = {∞}, X = P¹, D = [0] + [1] + [∞], A = O(1). Then K_X + D ≅ O(1), so h_K + h_D = h, and for a point P of degree n ≤ r with F = Q(P) the Lean `Inequality` reads
+
+  (1 − ε)·h(P) ≤ N^{(1)}(D, P) + logRoot F + C.
+
+Here h = (log H_K)/n, the Lean truncated count at the places of F is (log S_K)/n with S_K the Elkies support, and logRoot F = (log D_K)/n. Multiplying by n,
+
+  H_K ≤ C' · (D_K S_K)^{1/(1−ε)}.
+
+The coefficient 1 sits on the discriminant term, but ε multiplies the **whole height**. After exponentiation this is an exponent δ = 1/(1−ε) > 1 on D_K S_K, which is exactly the shape Masser leaves open. (Since S_K ≤ S'_K, the clause implies (1.17); it is stronger, but not refuted either; see below.)
+
+**Why the counterexample is absorbed.** In Masser's construction (his §3), log H_K = n(n−1)f·log ũ + O(1). The support is tiny: S'_K ≤ exp(nθ(y)) with y a small power of log x, and so is S_K. The gain over D_K comes only from 2-adic cancellation, H_K/D_K ≳ 2^d with 2^d ≈ Ψ_q(x, y). Smooth-number counts with y ≤ log x give log Ψ_q(x, y) = o(log x). So the total excess log H_K − log(D_K S_K) is o(log H_K). This is consistent with Masser recording only the factor ψ_μ, which is subpolynomial in D_K. For each fixed ε > 0 the term ε·log H_K eventually dominates the excess, so the counterexample points satisfy clause (i) up to the constant C (and finitely many exceptions are allowed by C anyway).
+
+**Conclusion.**
+- Masser refutes the δ = 1 form (ε on the support only, not on the discriminant) and the discriminant-free "absolute" form (1.5). Neither is clause (i).
+- Clause (i) of `VojtaConjecture.lean`, which is Vojta's Conjecture 2.3 with ε·h_A, is not contradicted by Masser (2002). Vojta's own later survey (CIME notes, Conjecture 24.3) still states this conjecture as open, and as proved over function fields for curves.
+- Zhang's sentence is an overstatement: it applies to the exponent-1 variant, not to Conjecture 2.3 as stated with ε·h_A.
+- The same holds for `AbcInequalityFields.SharpInequalityAt d ε C`, h ≤ (1+ε)(rad + logRoot) + C: for each fixed degree d this is (1.17) with δ = 1 + ε, which Masser leaves open.
+
+Results 3–5 stand, conditional on clause (i) as before. Status: RESOLVED (no contradiction).
