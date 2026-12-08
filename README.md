@@ -7355,3 +7355,10 @@ Instantiates the positivity and Skolem oracles of the linear-dynamical-systems l
 
 Writes out the effective form of the Corvaja-Zannier argument against the announced effective subspace statement: for an integer recurrence with simple roots and a positive dominant root, the q-th powers are computable for each q (a finite set plus explicit identity families), and with the effective Shorey-Stewart/Petho bound on q all perfect powers are computable. For third-order recurrences with irreducible characteristic polynomial (Petho's finiteness theorem, previously ineffective) the perfect powers become finite and computable; in particular Petho's question on squares among the Tribonacci numbers reduces to an explicitly bounded finite computation. Written proof, not independently audited. [Package](PerfectPowersInCubicRecurrencesUnderAnnouncedSubspace/)
 <!-- q-cubicpowers-20261207:end -->
+
+
+<!-- p-cyclic-20261207:start -->
+### CyclicReductionDensitiesUniformLowerBound
+
+From the announced ERH and uniform Serre open-image statements: every non-CM E/Q with Q(E[2]) != Q has cyclic reduction at a set of primes of density at least 2^(-163), one absolute constant; over number fields of degree <= d the density is 0 or >= c(d). Unconditional group-theoretic core: delta_E >= 0.24/log L where L is the largest non-surjective prime; entanglement lemma above the threshold. Written proof, not independently audited. [Package](CyclicReductionDensitiesUniformLowerBound/)
+<!-- p-cyclic-20261207:end -->
