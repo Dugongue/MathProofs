@@ -6582,3 +6582,9 @@ Proofs of six OEIS statements about Thue–Morse transforms: Mathar's A285972 = 
 ### OeisConjecturesElementaryProofs
 Short proofs of the conjectures in OEIS A394407 (primes and phi/tau) and A394678 ((n!-1) mod n^2; the composite case), and of the "if" half of A397683 (powers of 3 and 7). Extended exhaustive searches found no counterexample to 54 additive conjectures of Z.-W. Sun involving practical numbers and primes (to 2^26), to a three-branch Collatz-type cycle claim (to 3·10^9), or to the uniqueness of 4100 in A372430 (to 2^54). Counterexamples verified by exact computation; not independently audited. [Package](OeisConjecturesElementaryProofs/)
 <!-- oeis-elementary-proofs-20261207:end -->
+
+
+<!-- fib0010-20261207:start -->
+### FibonacciWord0010Transform
+Proof of two OEIS conjectures of C. Kimberling on the {0010->2}-transform of the Fibonacci word (A285677): its 1s sit exactly at the Beatty positions floor(n(7-sqrt 5)/2) (A182761), and consecutive 0s (A285678) are 2, 3, 4 or 5 apart (only 2, 3, 5 occur). The overlapping word 0010 falls outside the Allouche–Dekking theorems; the proof factors the Fibonacci word through the conjugate morphism 0 -> 10, 1 -> 0 so that the replacement acts blockwise. Written proof, not independently audited; re-checked numerically with integer-exact floors. [Package](FibonacciWord0010Transform/)
+<!-- fib0010-20261207:end -->

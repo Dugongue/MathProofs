@@ -1,0 +1,3 @@
+(a) positions of 1 vs floor(n(7-sqrt5)/2): 5702860 ones checked, failures 0
+(b) 4356597 zeros; gap set: 2 3 5
+(c) A285677 = 01212.lambda(x_F) on 13584019 letters: mismatches 0
