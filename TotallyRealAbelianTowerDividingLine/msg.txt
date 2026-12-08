@@ -1,0 +1,32 @@
+Add TotallyRealAbelianTowerDividingLine
+
+Recombines 87e3266 (abelian first-order vs Diophantine, Rumely bracket),
+e66b2d4 (Bhargava-Burungale totally-real subring-uniform model), and
+3870c2f (base-field trichotomy) into one map of the existential H10
+dividing line of the algebraic-integer tower Z c ... c Zbar = O_Qbar.
+
+Dividing-line predicate IFU(F): Z Diophantine in F by one finite system
+with integer-witnesses in Z.
+
+Theorem 1 (unconditional): IFU(Q^tr) implies the same system defines Z in
+every ring Z c R c Q^tr, so H10 is simultaneously undecidable over
+O_{Q^{ab,+}}, Z^tr and all totally real O_K -- the existential analogue of
+the Mazur-Rubin-Shlapentokh one-formula first-order theorem
+(arXiv:2611.19103). Collapses the whole totally-real open middle to the
+single pivot IFU(Q^tr) = target (b).
+
+Theorem 2 (Frey-Jarden): the abelian ring Z^ab is strictly harder --
+Bhargava-Burungale (arXiv:2612.08971) is totally-real-only and Q^ab is not
+totally real, while the abc+rank route (Pasten-Vidaux) is blocked because
+rank E(Q^ab) = infinity (Frey-Jarden 1974) kills the constant-rank
+hypothesis cofinally.
+
+Theorem 3 (the map): IFU true at finite degree (Koymans-Pagano), false at
+Qbar (Rumely 1986), open exactly on {Q^{ab,+}, Q^tr, Q^ab}; totally-real
+part a single IFU(Q^tr)-class, abelian part behind the extra obstruction;
+first-order and existential dividing lines split in the open middle.
+
+Written proof, not independently audited. Theorem 1's hypothesis is the
+open target (b); the conditional structure is labelled throughout.
+
+Co-Authored-By: Claude Opus 4.8 <noreply@anthropic.com>
