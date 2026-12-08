@@ -7523,3 +7523,9 @@ For every nonzero bilinear map B, bounded B-systems over Z and mod q are polynom
 
 Index of 16 packages combining the announced ERH, Artin, Dedekind, class-group, Skolem, subspace, Ridout, Serre-uniformity, Zilber–Pink, height, BMY, Shafarevich, Erdős–Szemerédi, Fueter–Pólya and four-term statements with each other and with classical results. Highlights: X_0^+(p)(Q) trivial for all large p (Galbraith), a uniform 2^-163 lower bound for cyclic-reduction densities, effective Mahler bounds for (p/q)^N, sum-product expanders of exponent 2 in bounded-degree number fields, and a redundancy (announced Artin implies announced Dedekind). Written proof, not independently audited. [Package](AnnouncedArithmeticStatementsRecombinationIndex/)
 <!-- r6-recombination-index-20261207:end -->
+
+
+<!-- torus-kernel-20261207:start -->
+### TorusKernelTensorDeterminants
+Removes the O(log N) bound on the pointwise-fixing algebra in the geometric rank-frame reduction from special-linear to ordinary tensor isomorphism over fixed finite fields: arbitrarily many small simple factors give a full reduction, and commutative factors of any degree give the kernel determinant image, via p-transparency and restriction to (q-1)-primary torsion. The remaining step in this class is isolated as one cyclic torus coset search, solved in a spectral case, with a barrier for monomial-query algorithms. Open Question 1.9 remains open. Written proof, not independently audited. [Package](TorusKernelTensorDeterminants/)
+<!-- torus-kernel-20261207:end -->
