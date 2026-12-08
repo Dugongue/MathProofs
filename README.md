@@ -193,3 +193,9 @@ On the subfamily where E_0 is everywhere locally soluble and the 2-Selmer rank s
 ### InfiniteConcurrenceAnalyticalHierarchy
 The concurrence-degree wall for *infinite* point–line configurations. Transfer theorem: for every field `k`, realisability of periodic chains of a finite gadget is many-one equivalent (reductions independent of `k`) to `H10(k^ℕ, σ)`, via total weak-realisation von Staudt gadgets and perspectivity transport. Below the wall (point-degree `Δ ≤ 2`) realisability over infinite fields is combinatorial, field-independent, of finite character (`Π⁰₁`) and decidable for periodic chains. At the wall (`Δ ≥ 3`): periodic chains over `ℝ`, `ℚ`, `ℝ_alg` are `Σ¹₁`-complete (unconditionally over `ℚ`, where finite configurations are only `≡ H10(ℚ)`), decidable over finite and algebraically closed fields, open between `Π⁰₁` and `Σ¹₁` over `ℚ_p`; computable systems are `Π⁰₁` wherever finite character holds. Over `ℝ` the jump from decidable to `Σ¹₁`-complete needs both moves, finite → periodic and `Δ ≤ 2` → `Δ ≥ 3`. Builds on `f85aaa9`, `aa09927`, `94e617f`, `ec9e764`. Informal, not independently audited. [Package](InfiniteConcurrenceAnalyticalHierarchy/)
 <!-- infinite-concurrence-analytical-hierarchy:end -->
+
+
+<!-- selmer-cyclic-cubic-20261207:start -->
+### SelmersCubicOverCyclicCubicFields
+Reduces the question whether Selmer's curve 3x^3+4y^3+5z^3=0 has a point over a cyclic cubic field to an explicit, equivalent pair of cube conditions in Q(sqrt(-3)): every cubic point is a line cut, and a line gives a cyclic field iff a K3 double plane over the dual sextic has a rational point. The K3 has no local obstruction, and any such field forces Mordell-Weil rank at least 2 for the Jacobian; existence remains open. Written proof, not independently audited. [Package](SelmersCubicOverCyclicCubicFields/)
+<!-- selmer-cyclic-cubic-20261207:end -->
