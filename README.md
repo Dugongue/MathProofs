@@ -92,3 +92,9 @@ Threshold table corrected: membership in NP is known for H_n with n ≤ 2 (and f
 ### PerfectFunctionFieldsInterpretPheidasArithmeticWithPDenominators
 Over the perfect closure K^perf of a global function field of odd characteristic, the p-power graph {f = h^{p^s}, s ≥ 0} is Diophantine (Daans' Frobenius-orbit formula plus Eisenträger's valuation ring). The valuation method then interprets exactly (Z[1/p]_{≥0}; 0, 1, +, |_p), so H10 with parameters over K^perf is undecidable if that structure's positive-existential theory is; the main question stays open. Written proof, not independently audited. [Package](PerfectFunctionFieldsInterpretPheidasArithmeticWithPDenominators/)
 <!-- perfect-pheidas-20261207:end -->
+
+
+<!-- genus-one-abelian-lgp-20261207:start -->
+### GenusOneCurvesAndTheAbelianLocalGlobalPrinciple
+For genus-one curves, the local–global hypothesis over Q^ab (under which Hilbert's tenth problem over Q^ab reduces to its local fields) is equivalent to capitulation of Tate–Shafarevich groups of elliptic curves over abelian fields inside Q^ab. p-primary classes can only die in p-power abelian extensions, which over Q are totally real and ramified only at p and at primes 1 mod p. The 2-part over Q capitulates in quadratic fields; the first open case is Ш(E/Q)[3], with Selmer's curve as the test case. Written proof, not independently audited. [Package](GenusOneCurvesAndTheAbelianLocalGlobalPrinciple/)
+<!-- genus-one-abelian-lgp-20261207:end -->
