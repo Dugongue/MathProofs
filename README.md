@@ -7204,3 +7204,10 @@ Re-derives the uniqueness gadgets of the parsimonious NP = D construction and re
 ### PointCountsOfTwoUnknownQuadraticsAndTodasTheorem
 Counting natural solutions of x^2 + by = c (the Manders-Adleman equation) is #P-complete under deterministic parsimonious reductions, so one query to this count decides the polynomial hierarchy (Toda). The least (unknowns, degree) of a #P-hard fixed shape is exactly (2, 2); counting divisors of mu below alpha (a two-places-at-infinity fibre) is #P-hard under Las Vegas reductions even with the factorisation given. Written proof, not independently audited. [Package](PointCountsOfTwoUnknownQuadraticsAndTodasTheorem/)
 <!-- count-parabola-20261207:end -->
+
+
+<!-- logic-tfnp-20261207:start -->
+### TotalDiophantineSearchProblems
+
+Every TFNP problem is equivalent, with a bijection of solutions, to finding a box zero of a fixed polynomial, so each standard TFNP class has a complete problem given by one polynomial. Translating witnesses between two Diophantine representations of the same set is exactly as hard as TFNP, already for the set of all inputs; natural total Diophantine problems are catalogued with their known classes, and the seed placing Pell in a TFNP class is killed (exponentially long least solutions). Written proof, not independently audited. [Package](TotalDiophantineSearchProblems/)
+<!-- logic-tfnp-20261207:end -->
