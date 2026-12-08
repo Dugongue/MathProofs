@@ -110,3 +110,9 @@ Does a polynomial take a squarefree value? With the Granville and Poonen density
 ### IsogenyOrbitPredicatesOnTheComplexFieldDecidableUnderAnnouncedZilberPink
 Scanlon (arXiv 2508.17485) proved (C,+,*,CM) decidable and (C,+,*,Isog_a) stable, leaving decidability open for algebraic a. Using the announced Zilber–Pink heights statement, the Zariski closure of X intersected with the n-th power of the isogeny orbit of an algebraic j-invariant is computable (recursion over optimal subvarieties of X x {a}, every target point having defect 1), so Th(C,+,*,Isog_a) is decidable for every algebraic a, and with CM and finitely many orbits jointly (sketch). Written proof, not independently audited. [Package](IsogenyOrbitPredicatesOnTheComplexFieldDecidableUnderAnnouncedZilberPink/)
 <!-- isog-orbit-decidable-20261207:end -->
+
+
+<!-- affine-quartic-dp-two-conics-20261207:start -->
+### AffineQuarticDelPezzoSurfacesWithTwoBoundaryConics
+Integer points on affine quartic del Pezzo surfaces V(q_1, q_2) in A^4 (the hardest core of quadratic systems in four unknowns): decidable when the boundary splits into two conics meeting at non-real points (an explicit Runge-type bound min(|u|,|v|) <= V_0 leaves finitely many conic fibres), and when a rational singular point at infinity has no line of the surface running into the affine part (Nullstellensatz bound). The real-crossing case reduces to a Vieta-type divisibility and stays open. Written proof, not independently audited. [Package](AffineQuarticDelPezzoSurfacesWithTwoBoundaryConics/)
+<!-- affine-quartic-dp-two-conics-20261207:end -->
