@@ -8190,3 +8190,9 @@ Two recent conditional theorems rest on the same resolution-of-singularities mac
 ### CFIProductSystemCountIdentity
 The Cai–Fürer–Immerman construction over Z_m encodes a linear system whose solvability is one global twist Σc − Σb; its gadget graph M has #IS(M) = Σ_{S⊊V} m^{d(S)} + [Σc−Σb=0]·m^{β(B)}. We reprove this identity independently and unconditionally over every Z_m by an incidence/boundary-map argument, and deduce that solvability is detected by a single residue of #IS(M) modulo any prime p∤m (opposite parity for odd m). Crossing with our coMod_mL box-CSP family, the counting query "#IS is even" inherits non-definability in uniform rank logic IFP+R (via Lichter) and a 2^{Ω(N)} symmetric-circuit lower bound. Written proof, not independently audited; the identity is reproved, the corollaries rest on refereed results. [Package](CFIProductSystemCountIdentity/)
 <!-- cfi-count:end -->
+
+
+<!-- oka-semiabelian-rigidity-20261207:start -->
+### OkaFibresAndSemiAbelianTorsorsAreNotRigid
+A Diophantine definition of the exponential family {(c, e^{cz})} over entire functions needs a rigid witness of transcendence degree at least 2. Using the Oka principle with jet interpolation, no witness whose resolved closure is spray-fibred is rigid; this covers all twisted forms of flexible and Gromov-elliptic families, including twists whose symmetries are not algebraic over C(z). Witnesses on semi-abelian families with torus-stable divisor are also never rigid: unconditionally for a constant abelian quotient and divisor, and under the family big Picard hypothesis in general. Written proof, not independently audited. [Package](OkaFibresAndSemiAbelianTorsorsAreNotRigid/)
+<!-- oka-semiabelian-rigidity-20261207:end -->
