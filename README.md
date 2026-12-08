@@ -7468,3 +7468,9 @@ For every fixed nonzero bilinear map B, the bounded B-system problem with a cons
 ### SISHashesFromFixedBilinearMaps
 For a fixed bilinear map B, a bounded bilinear system with frame right unknowns computes the hash u ↦ (Σ_i B(u_i, w_qi))_q mod q. The hash matrix is exactly uniform (Ajtai's SIS in dimension ps) iff the flattening of B along the right factor is onto mod q; trace forms qualify. For every B with zero left radical, breaking the hash yields an SIS solver in dimension s, which is tight for Z[x]/(x^d−1). The seed regime with s ≥ r_L r_R is shown to be degenerate. Written proof, not independently audited. [Package](SISHashesFromFixedBilinearMaps/)
 <!-- sis-hash-20261207:end -->
+
+
+<!-- thresh-20261207:start -->
+### RandomBoundedBilinearSystemsSharpThreshold
+Random bounded bilinear systems modulo a prime Q: the expected number of box solutions is exactly T Q^{-ps}, and for anisotropic B (e.g. a nondegenerate form, or multiplication in a number field order with Q inert) a second-moment argument gives a sharp satisfiability threshold at s* = r(m+n) log(sigma)/(p log Q) with a constant-width window. Linearisation solves random systems with about r^2 rows in errorless average polynomial time, and below the threshold the uniform and planted distributions are statistically close; refutation between s* and r^2 is left open. Written proof, not independently audited. [Package](RandomBoundedBilinearSystemsSharpThreshold/)
+<!-- thresh-20261207:end -->
