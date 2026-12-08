@@ -8370,3 +8370,9 @@ For the Fermat fourfold X⁴_m, deciding whether a given integral Hodge class is
 ### SingleFoldNaturalsInsideTheIntegers
 Given single-fold representations over N, a single-fold Diophantine definition of N in Z is equivalent to single-fold representations of all c.e. subsets of Z^k, to a variety whose integer points lie bijectively over N, and to a single-fold definition of the graph of 2^x. For exponential Diophantine equations over Z the exact-count question is settled unconditionally: "exactly k solutions" is d.c.e.-complete for every k ≥ 1. A uniformly c-fold definition of N would give the polynomial case for all large k; the polynomial definition itself remains open. Written proof, not independently audited. [Package](SingleFoldNaturalsInsideTheIntegers/)
 <!-- single-fold-n-in-z-20261207:end -->
+
+
+<!-- orbit-intersection-h10:start -->
+### OrbitIntersectionDiophantineSlices
+A fixed algebraic dynamical system `(X,φ)` whose orbit-intersection sets `{n : φ^n(Y)∩Z≠∅}` realise every r.e. set (Jason Bell, arXiv:2610.22123) is turned into a *fixed-geometry* source of Hilbert's Tenth Problem. We prove each fixed-time slice `φ^n(Y)∩Z≠∅` is a uniform existential system of size `O(n)` over the base field (straight-line orbit encoding), so the two-parameter solvability relation is r.e.-complete with the dynamics as program-free scaffolding and all undecidability carried by the subvarieties `(Y,Z)`; projective closures give a uniform family of projective schemes feeding the master theorem with no external Diophantine oracle. The linear case is Skolem–Mahler–Lech-tame (eventually periodic), so Bell's hardness must come from the compositional degree growth `D^n` of a nonlinear fixed map, which we pin as the exact resource. Written proof, not independently audited; no AI-generated input relied on. [Package](OrbitIntersectionDiophantineSlices/)
+<!-- orbit-intersection-h10:end -->
