@@ -1,0 +1,12 @@
+Add DefinableStructuresInCtAndTheDecidabilityBoundary
+
+Both proposed routes to undecidability of Th(C(t)) are blocked: Scanlon's
+stable+decidable (C,+,.,CM) (arXiv:2508.17485) closes the CM-predicate route,
+and the complex-absolute-value case of Fehm-Touchard (arXiv:2603.24720) is a
+global-field phenomenon with no target over C(t) (all its places are
+ultrametric, the decidable side). Includes a criterion lemma for the
+unary-predicate route and a scope-separation proposition.
+
+Written synthesis with one lemma, not independently audited.
+
+Co-Authored-By: Claude Opus 4.8 <noreply@anthropic.com>
