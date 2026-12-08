@@ -6843,3 +6843,9 @@ When is a quadratic polynomial powerful? Unconditionally: apart from an explicit
 ### ClassGroupsNormEquationsAndTheTwoRiemannHypotheses
 Splits the classical GRH inputs for class groups, units and integral norm equations between the Lean-verified Dirichlet GRH and the announced ERH for Dedekind zeta functions. Lower bounds on class numbers ("h_F >= m" in NP, class number one in coNP) need only GRH for zeta_F, so for abelian fields they rest on the Lean-verified statement. Class-group generation, NP ∩ coNP class groups and a new bounded-omega co-certificate for integral norm equations are conditional on the announced ERH. Neither statement moves the definability of Z in number fields: the missing input there is central non-vanishing of twisted elliptic L-functions. Written proof, not independently audited. [Package](ClassGroupsNormEquationsAndTheTwoRiemannHypotheses/)
 <!-- classgroups-norm-20261207:end -->
+
+
+<!-- artin-hecke-erh-20261207:start -->
+### ArtinAndHeckeGRHFromAnnouncedERH
+What the announced Extended Riemann Hypothesis (Alpöge and coauthor, Dec 2026, statement only) gives beyond Dedekind zeta: GRH for every finite-order Hecke L-function, and zeros and poles of every Artin L-function confined to the critical line, without Artin holomorphy; with the announced Artin holomorphy statement, full Artin GRH (which, given ERH, only excludes poles on the line). Effective Chebotarev needs ERH alone. The Lean-verified Dirichlet GRH covers exactly the abelian-over-Q layer, and Weinberger's bounded-exponent class-group theorem now rests on it. Written proof, not independently audited. [Package](ArtinAndHeckeGRHFromAnnouncedERH/)
+<!-- artin-hecke-erh-20261207:end -->
