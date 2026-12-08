@@ -7023,3 +7023,9 @@ The announced Superelliptic and SmoothPlane height bounds (exponent 2*10^8 d) ap
 ### VojtaBoundedDegreeClausesOnCurvesAndUniformity
 Reads the bounded-degree and degree-uniform clauses of the announced VojtaConjecture.lean (explicit, r-dependent exceptional set; polylog-weakened uniform clause) and checks them against Levin's 2010 constraints (consistent). Conditionally on the bounded-degree clause: curve points over all fields of degree <= r computable with height linear in logRoot F; smooth plane curves of degree delta have finitely many, computable points of degree e < (delta-1)/2. Flags an unresolved possible conflict with Masser (2002) on the coefficient-1 truncated form. Written proof, not independently audited. [Package](VojtaBoundedDegreeClausesOnCurvesAndUniformity/)
 <!-- vojtabdeg-20261207:end -->
+
+
+<!-- primroot-erh-20261207:start -->
+### PrimitiveRootPredicateOverPrimeFieldsUnderAnnouncedERH
+Prime fields with a predicate G for primitive roots: an unconditional type theorem shows each closed sentence's Boolean type of non-primitive roots lies in an explicit computable family, so every 'finitely many p' verdict is unconditional. Under the announced ERH (Hooley-Matthews-Lenstra method, non-abelian Kummer fields, so the Lean-verified Dirichlet GRH does not suffice) every type in the family has positive density, making the closed 'infinitely many p' theory decidable with a zero-one density law. Written proof, not independently audited. [Package](PrimitiveRootPredicateOverPrimeFieldsUnderAnnouncedERH/)
+<!-- primroot-erh-20261207:end -->
