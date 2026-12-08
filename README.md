@@ -6813,3 +6813,9 @@ Under the announced abc inequality, three-term exponential equations whose terms
 ### RationalPointsOnHigherGenusCurvesInNP
 The explicit height bound announced by Alpöge and collaborator (December 2026, AllDegrees.Mordell) is polynomial in degree, coefficient height, field degree and log-discriminant jointly. Hence deciding whether a plane curve of genus at least 2 has a point over a number field is in NP, uniformly over all number fields, and all points can be listed in exponential time (time 2^O(n) for fixed degrees). Unconditionally, the bound must be at least linear in delta*H and in log|D_K|, so its shape is optimal up to the delta-exponent. Written proof, not independently audited; uses announced theorems whose full proofs are not yet public. [Package](RationalPointsOnHigherGenusCurvesInNP/)
 <!-- m01-ratnp-20261207:end -->
+
+
+<!-- boundedfold-20261207:start -->
+### BoundedFoldVersusFiniteFoldOnCurveFamilies
+On curve families (every fibre of dimension at most 1), bounded-fold is Sigma_2-complete over Z, already for genus-0 fibres xy = 2^n, while over Q it coincides with finite-fold and is Pi_1-complete with an explicit fold bound, using the uniform Mordell count announced by Alpoge and collaborator (full proof not yet public). Unconditionally, "bounded-fold = finite-fold over Q" is equivalent to the weak uniformity conjecture; the announced Model part gives Caporaso-Harris-Mazur strong uniformity up to F-isomorphism. Written proof, not independently audited. [Package](BoundedFoldVersusFiniteFoldOnCurveFamilies/)
+<!-- boundedfold-20261207:end -->
