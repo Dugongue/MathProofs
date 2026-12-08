@@ -6831,3 +6831,9 @@ Koiran's proof that Hilbert's Nullstellensatz is in AM uses GRH only for the Ded
 ### ThreeProductSearchBoundsAndGRH
 Accounting of where the Riemann hypothesis enters the decision procedures for three-product systems: the auxiliary Chebotarev step is replaced by an elementary Schur-prime argument, Lean-verified Dirichlet GRH only improves the least-prime exponent, and an unconditional search bound follows from Linnik and Dietmann's small solutions. Dirichlet GRH does not give the Artin-type hypothesis for product × Pell by Hooley's method; general product × Pell stays open under any GRH. Written proof, not independently audited. [Package](ThreeProductSearchBoundsAndGRH/)
 <!-- h3-bounds-20261207:end -->
+
+
+<!-- x03-pellseeds-20261207:start -->
+### PowerfulValuesOfQuadraticsAndPellSeeds
+When is a quadratic polynomial powerful? Unconditionally: apart from an explicit finite set, F(t) is powerful for some t iff a good seed exists (local conditions plus a Pell unit whose coefficient avoids the simple primes of F(t0)); then there are >> log x solutions, the obstruction is an Ankeny-Artin-Chowla-type congruence, and a decidable Richaud-Degert criterion covers many F. Conditionally on the announced abc, every system of m-full conditions on one integer unknown is decided except exactly this residue, which reduces to a local-global conjecture extending De Koninck-Doyon-Luca. Written proof, not independently audited. [Package](PowerfulValuesOfQuadraticsAndPellSeeds/)
+<!-- x03-pellseeds-20261207:end -->
