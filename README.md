@@ -7935,3 +7935,10 @@ Certifying an integer x as an index (u^m on a norm-one torus, mQ on an elliptic 
 ### FewestUnknownsForNPCompleteFixedDiophantineFamilies
 How few unknowns can a fixed NP-complete Diophantine family with a single input have? Over N: one unknown is always in P, and three suffice. The substitution α = β+1 removes one Manders–Adleman parameter, giving an NP-complete family with two parameters and two unknowns, and an NP-complete value set of a polynomial in three natural variables. Over Z, seven unknowns suffice. Under the announced uniform count and integral-point Lang–Vojta statements, any two-unknown example must be fibred over the input line in genus-0 or genus-1 curves on a surface of log Kodaira dimension ≤ 1. Written proof, not independently audited. [Package](FewestUnknownsForNPCompleteFixedDiophantineFamilies/)
 <!-- na-unknowns-20261207:end -->
+
+
+<!-- tisearch-q-20261207:start -->
+### HeightBarrierForTensorSearchOverQ
+
+Over Q, structure queries for tensor isomorphism have coset-shaped yes-sets; unipotent lifting shows each one-sided query is a determinant (charge) query or is true with probability at most 6n(n-1)/H on det-1 transporters of height H, independent of query size. So search-to-decision fails in this model already in the height aspect, and real-sign or norm gadgets cannot binary-search transporter coordinates; the two-sided case is partial. OQ 1.9 remains open. Written proof, not independently audited. [Package](HeightBarrierForTensorSearchOverQ/)
+<!-- tisearch-q-20261207:end -->
