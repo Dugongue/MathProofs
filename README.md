@@ -7247,3 +7247,10 @@ One parameter is never a restriction: injective polynomial decoding gives explic
 ### GenusOneFibresHaveShortIntegralPoints
 From the announced effective Mordell theorem (heights linear in coefficient height and log discriminant), every integral point of y^2 = f(x), f cubic or quartic with nonzero discriminant, has O(input) bits: lift to the genus-3 cover w^2 = xi_1 + xi_2 of the 2-covering, whose field is unramified outside 2 disc(f). Hence fixed-shape genus-one Weierstrass families are in NP; NP-hardness and coNP membership stay open. Written proof, not independently audited. [Package](GenusOneFibresHaveShortIntegralPoints/)
 <!-- arith-genus1-20261207:end -->
+
+
+<!-- cp2deg-20261207:start -->
+### MapsToTheComplexProjectivePlaneAndIntersectionFormComplexity
+
+Degrees of maps from a closed 4-manifold to CP² are the values of its intersection form, so "is there a map of degree n" is a representation problem. Complexity table: indefinite forms are in P, smooth closed definite forms are in P except rank 2 (Donaldson), topological definite forms are in NP with every fixed rank in P (NP-hardness open), and smoothability of definite simply connected 4-manifolds is in NP ∩ coNP. Bounded definite 2-handlebodies, and closed smooth manifolds such as #kCP² with one prescribed area functional, give NP-complete and #P-complete problems. Written proof, not independently audited. [Package](MapsToTheComplexProjectivePlaneAndIntersectionFormComplexity/)
+<!-- cp2deg-20261207:end -->
