@@ -8142,3 +8142,9 @@ Tests Buium's p-derivations as an arithmetic Kodaira–Spencer datum for abc, as
 ### ArithmeticStepanovInterfacesQLine
 Bombieri's Stepanov chain written over Spec O_K: arithmetic linear algebra, the product-formula degree bound and an abstract "Stepanov datum" theorem are proved, with a calibration (multiplicity x^α gives a zero-free half-plane Re s > 1 − α). Constraints proved on any candidate square (on Spec O_K alone the method is Chebyshev's; one factor must be geometric; multiplicity cannot come from power maps or Frobenius lifts), the naive q-line/Habiro Frobenius is killed (its zeta would be exp(ζ − 1)), and a q-line extremal problem bounding ψ(x) is set up, with its key limit OPEN. ERH remains OPEN; written argument, not independently audited. [Package](ArithmeticStepanovInterfacesQLine/)
 <!-- arith-stepanov-qline-20261207:end -->
+
+
+<!-- audit-shtuka-r3-20261207:start -->
+### AuditAbsoluteShtukaProgrammeRound3
+Line-by-line audit of five packages that tried to construct the absolute Frobenius-plus-derivation structure reconstructed from the December 2026 announcement and to derive abc/Szpiro and ERH from it: all claims pass except one gap and one failure. New: by Littlewood's theorem the proposed Stepanov interface list with scale-independent errors is jointly false, so any Stepanov transport needs a loss growing with the scale; eight features forced on any construction are collected. No main conjecture is proved. Written argument, not independently audited. [Package](AuditAbsoluteShtukaProgrammeRound3/)
+<!-- audit-shtuka-r3-20261207:end -->
