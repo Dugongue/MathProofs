@@ -7677,3 +7677,9 @@ The lexicographically least element of a tensor orbit is NP-complete to compute 
 ### GenericSolvabilityOfRandomBilinearSystemsOverTheComplexAndRealNumbers
 Random Manin B-systems with I + J unknowns and R rows over C obey a zero–one law. The bit is decided by dominance of a linear projection of a Segre cone, and it is computable in randomised polynomial time. The exact threshold is R ≤ I + J − 1 for scalar B and for multiplication maps of number fields, with a different formula for scalar × vector B; that formula kills the naive dimension count. Linearisation gives errorless NO answers above IJ rows. Over R the archimedean places decide: totally imaginary B keep the zero–one law, while a real place gives densities strictly between 0 and 1. Written proof, not independently audited. [Package](GenericSolvabilityOfRandomBilinearSystemsOverTheComplexAndRealNumbers/)
 <!-- func-bil-20261207:end -->
+
+
+<!-- bmpc-20261207:start -->
+### BoundedManinProofComplexity
+For every fixed nonzero integral bilinear form B, refuting "the Manin B-system S_phi has no solution in the box" costs the same as refuting the 3-CNF phi, up to constant factors in degree, in Nullstellensatz, Polynomial Calculus (every field), bounded-depth Frege and IPS. Hence explicit B-systems need linear PC degree and exponential PC size. Without the box, S_phi is still unsolvable over every characteristic-0 field. Written proof, not independently audited. [Package](BoundedManinProofComplexity/)
+<!-- bmpc-20261207:end -->
