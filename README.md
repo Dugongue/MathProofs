@@ -7041,3 +7041,9 @@ Census of every auxiliary prime chosen in the Manin / Hilbert-tenth series: each
 ### PrimeDegreeFieldsAndTheReachOfRankStability
 Conditional on the announced abc over number fields, Bhargava-Burungale and Mazur-Rubin rank stability in cyclic prime-degree extensions: Z is Diophantine in every number field of prime degree (all cubic fields, all S_p- and A_p-fields of prime degree) and in composita of such fields with disjoint Galois closures. The reach of the Weil-restriction method is determined exactly: quadratic inputs reach exactly the multiquadratic fields; reached fields have only abelian squarefree-exponent Galois subfields; cyclic l^n, Galois S_3-sextic, non-biquadratic quartic and composite-degree S_n/A_n fields are out of reach. Written proof, not independently audited. [Package](PrimeDegreeFieldsAndTheReachOfRankStability/)
 <!-- primedeg-20261207:end -->
+
+
+<!-- m07-degsets-20261207:start -->
+### PolynomialImageDegreeSetsDecidabilityLadder
+Mapping degree sets of the form {0} ∪ ±Q(Z^n): recursive for n ≤ 2 using the announced effective Siegel bound (Alpöge and collaborator, Dec 2026), non-recursive for an explicit Q in 12 parameters (Sun), so 3 ≤ ν_deg ≤ 12. The sums-of-three-cubes set is itself a mapping degree set of 8-manifolds; three parameters in degree ≥ 4 with smooth leading form are recursive under the announced Lang–Vojta heights. Written proof, not independently audited. [Package](PolynomialImageDegreeSetsDecidabilityLadder/)
+<!-- m07-degsets-20261207:end -->
