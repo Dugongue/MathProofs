@@ -6735,3 +6735,9 @@ Conditional on the announced effective Faltings statement with its degree bound 
 ### AnnouncedZilberPinkForTori
 The announced Lean Zilber–Pink statement (Alpöge and coauthor, Dec 2026, statement without proof) is checked on the torus datum: with u = 0 its special subvarieties are exactly torsion cosets of subtori. Conditionally on it, X in G_m^N with exponents at most E has at most ack(26, 2E + N + 2) points of X^oa in subgroups of codimension greater than dim X, and these are computable via the Bombieri–Masser–Zannier structure theorem and Habegger's bounded height theorem. Application: Pell families with value conditions over higher-dimensional parameter spaces. Written proof, not independently audited. [Package](AnnouncedZilberPinkForTori/)
 <!-- zptori-20261207:end -->
+
+
+<!-- e-heightgap-20261207:start -->
+### AnnouncedHeightLowerBoundsTorsionAndRanks
+Reads the announced Lang–Silverman, height-gap, regulator and Frey height statements (Alpöge and coauthor, Dec 2026, released without proof) exactly. The height-gap clause at rank 0 already contains uniform boundedness of torsion for all abelian varieties over number fields. Every announced clause about points is a lower bound or a count, while ranks are computable exactly when regulators can be bounded from above, so the announcement does not compute ranks; family-level consequences (rank jumps, the congruent-number stratum, genus-g families with many points) are recorded. Written proof, not independently audited. [Package](AnnouncedHeightLowerBoundsTorsionAndRanks/)
+<!-- e-heightgap-20261207:end -->
