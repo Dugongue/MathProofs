@@ -6789,3 +6789,9 @@ From the announced uniform Bombieri–Lang statement (Alpöge and coauthor, Dec 
 ### AnnouncedAbcCrossoverIndexAndDependencyWeb
 Index of every package combining the December 2026 announced statements (abc over Q and number fields, effective Mordell, Lang-Vojta, Zilber-Pink, ERH, ...) with the Hilbert tenth / product-system project, with the abc dependency web and the walls (ranks, Campana-special / log Calabi-Yau, Q^ab, finite-fold). Via Elkies and Surroca, the decidability content of the announced effective Mordell and Siegel statements follows from the announced abc, so two-unknown equations over Z and N are decidable conditional on abc over Q alone, and eight earlier results move onto abc alone. Written proof, not independently audited. [Package](AnnouncedAbcCrossoverIndexAndDependencyWeb/)
 <!-- x01-index-20261207:end -->
+
+
+<!-- vexpfermat-20261207:start -->
+### VariableExponentFermatAndPillaiEquationsUnderAnnouncedAbc
+Under the announced abc inequality with explicit tower constant, Pillai's equation x^m - y^n = k with all four unknowns has every solution below K_5^36 |k|^42, Fermat-Catalan and Beal become checks below explicit bounds, and a degree-uniform bound holds over number fields. The variable-exponent generalised Fermat problem a x^p + b y^q = c z^r is shown Turing equivalent to its three Euclidean cells (genus-one twists of j = 0, 1728 curves, containing Sylvester's cube-sum problem). Written proof, not independently audited. [Package](VariableExponentFermatAndPillaiEquationsUnderAnnouncedAbc/)
+<!-- vexpfermat-20261207:end -->
