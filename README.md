@@ -169,3 +169,9 @@ The QS(4) genus-one core (Γ) — rational points on a smooth genus-one quartic 
 ### DischargedCatalogueCrossoverIndexAndTierMap
 Index of the nine packages crossing the catalogue of conditional literature discharged by the announced statements with the decidability, complexity and Hilbert tenth work of this repository, and an updated tier map: two-unknown fragments over Z all decidable, RH an explicit no-instance, density thresholds for rational (r = 4) and integral (r = 3) distance problems, new rows for pseudo-exponentiation and isogeny orbits; no undecidability threshold moves, for a structural reason recorded here. Written proof, not independently audited. [Package](DischargedCatalogueCrossoverIndexAndTierMap/)
 <!-- r9index-20261207:end -->
+
+
+<!-- plain-language-order-bounds-20261207:start -->
+### PlainLanguageSufficesUnderOrderBounds
+Under an order bound the units are e^p with deg p bounded, so the exponential family {(c, e^{cz})} is Diophantine from z alone and named exponentials add nothing. Running the existing line constructions with an unknown nonzero period (lines at (1/k)Z, data certified by four squares) shows that Hilbert's tenth problem over entire functions on C^2 of order at most rho (any type) in the plain language {z_1, z_2} is Sigma^1_1-complete, and Sigma^0_2-complete under finite-type bounds; finite order, all entire functions and the one-variable level stay open. Written proof, not independently audited. [Package](PlainLanguageSufficesUnderOrderBounds/)
+<!-- plain-language-order-bounds-20261207:end -->
