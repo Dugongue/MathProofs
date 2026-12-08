@@ -7379,7 +7379,7 @@ Specialising the announced effective Zilber-Pink statement for pure Shimura data
 <!-- p-brumer-20261207:start -->
 ### EllipticCurvesOfFixedConductorUnderAnnouncedClassGroupBounds
 
-From the announced l-torsion bounds for class groups: the Brumer-Silverman conjecture (at most C_eps q^eps elliptic curves over Q of conductor q, also over number fields), integral points on y^2=x^3+Ax+B at most C_eps |Delta|^eps, and, combined with the announced Szpiro inequality, rank E(Q) <= 3 omega(6N) + eta log N + C(eta), i.e. rank << log N/log log N without any hypothesis on L(E,s). The implications are known; the status change and the explicit Szpiro combination are new. Written proof, not independently audited. [Package](EllipticCurvesOfFixedConductorUnderAnnouncedClassGroupBounds/)
+From the announced l-torsion bounds for class groups: the Brumer-Silverman conjecture (at most C_eps q^eps elliptic curves over Q of conductor q, also over number fields), integral points on y^2=x^3+Ax+B at most C_eps |Delta|^eps, and, combined with the announced Szpiro inequality, rank E(Q) <= 3 omega(6N) + eta log N + C(eta), i.e. rank = o(log N) without any hypothesis on L(E,s) (corrected; an earlier summary overstated this as log N/log log N). The implications are known; the status change and the explicit Szpiro combination are new. Written proof, not independently audited. [Package](EllipticCurvesOfFixedConductorUnderAnnouncedClassGroupBounds/)
 <!-- p-brumer-20261207:end -->
 
 
