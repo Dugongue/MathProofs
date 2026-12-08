@@ -602,3 +602,9 @@ Corrections ledger for the 2026-12-08 law and abc packages of the Manin programm
 ### LambdaRingPointsComplexityLadder
 Borger's F₁ (Λ-rings) against Diophantine problems. Frobenius-fixed elements of a toric Λ-ring Z[M] are exactly ±M ∪ 0, so the F₁-model is definable from the Adams operations. F₁-points with values in Z: P for relations with at most two terms (Horn), NP-complete once a three-term relation is allowed, Σ⁰₁-complete for free λ-generators. Witt vectors of a Λ-ring have the same H10 as the ring; p-typical W(k) is decidable for decidable perfect k. Buium's p-derivation on Z is the Fermat-quotient polynomial, so it adds no definability; its integrality detects primes only up to Carmichael numbers. Informal, not independently audited. [Package](LambdaRingPointsComplexityLadder/)
 <!-- lambda-ring-points-ladder:end -->
+
+
+<!-- circle-method-window:start -->
+### CircleMethodWindowForInertHypersurfaces
+Inert is not hard. Birch's circle-method theorem, written as a decision procedure: an integral polynomial of degree d with nonsingular leading form in n > (d − 1)2^d unknowns has an integral zero iff it has an integral singular zero (finitely many, computable) or nonsingular real and p-adic zeros everywhere; this is decidable. All smooth hypersurfaces transversal at infinity in that range are abc-inert, yet decidable. What remains is a finite window 3 ≤ n ≤ (d − 1)2^d per degree d ≥ 3 (n ≤ 16 for cubics, ≤ 24 for quartics), which contains sums of three cubes and the tame surfaces; the least undecidable degree is 3 or 4 (Siegel, Skolem). Also a correction: the bound d(Z) ≤ 8 on the least fibre dimension of an undecidable family over Z rests on a theorem over N; over Z the citable bound is d(Z) ≤ 10 (eleven integer unknowns). Unconditional except where effective abc is named; informal, not independently audited. [Package](CircleMethodWindowForInertHypersurfaces/)
+<!-- circle-method-window:end -->
