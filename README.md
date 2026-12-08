@@ -6771,3 +6771,9 @@ Unconditional: no single Diophantine formula defines Z in all totally real numbe
 ### DivisibilityBetweenRecurrenceTermsUnderAnnouncedSubspace
 Divisibility between linear-recurrence terms against the announced effective subspace theorem (Alpöge and coauthor, Dec 2026, statement without proof): whether the Corvaja-Zannier structural case holds is decidable by algebra in the ring of exponential polynomials; otherwise the solution set is finite and (conditionally) computable, so one-index divisibility reduces exactly to polynomial-index divisibility P(n) | K(n). For two indices the large-divisor part is finite and computable (conditional effective gcd bound), each fixed-m slice is periodic, and the residue is a uniform Skolem-modulo-u_m problem that no height bound controls. Written proof, not independently audited. [Package](DivisibilityBetweenRecurrenceTermsUnderAnnouncedSubspace/)
 <!-- recdiv-20261207:end -->
+
+
+<!-- threeunk-20261207:start -->
+### ThreeUnknownEquationsDecidableOutsideDegreeThree
+Degree threshold for Hilbert's tenth problem in three unknowns under the announced effective Lang–Vojta statements (Alpöge and coauthor, Dec 2026): a degree-d surface with smooth closure and smooth curve at infinity is log general type iff d ≥ 4, so solvability, infinitude and counts are decidable there; degree ≤ 2 is known, degree 3 (log Calabi–Yau, e.g. sums of three cubes) is untouched. Corollary: a degree ≥ 4 three-variable polynomial with undecidable value set must have a singular leading-form curve. Written proof, not independently audited. [Package](ThreeUnknownEquationsDecidableOutsideDegreeThree/)
+<!-- threeunk-20261207:end -->
