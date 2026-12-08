@@ -7821,3 +7821,9 @@ Over every field, if a fixed bilinear map B has a nontrivial automorphism pair (
 ### RealBilinearSystemsCentroidDichotomy
 Proves the dichotomy for real solvability of fixed-form Manin bilinear systems: if the real centroid of B has a real character the problem is ER-complete (with or without a box), otherwise B is of complex type and the problem is polynomial-time equivalent to the complex Nullstellensatz; the case is decidable from B. For complex multiplication the box-bounded version is ER-complete while the unbounded version is HN_C-equivalent. Written proof, not independently audited. [Package](RealBilinearSystemsCentroidDichotomy/)
 <!-- realcentroid-20261207:end -->
+
+
+<!-- chartorus-20261207:start -->
+### CharacteristicPTorusHingeForSpecialLinearTI
+In characteristic p the derivation algebra of a tensor sees a torus of its stabiliser only modulo p. A maximal toral subalgebra gives the maximal torus exactly when the stabiliser is smooth and no two weights in a leg are congruent mod p. A 2x2x2 group-algebra tensor in characteristic 2 has a ghost toral subalgebra whose determinant image over F_8 is too small by index 7. The package assembles a deterministic TI_SL to TI reduction for smooth, mod-p-regular stabilisers with logarithmic weight multiplicities, and shows that the torus and component hinges alone cannot reach the strongly rigid stratum. Open Question 1.9 remains open. Written proof, not independently audited. [Package](CharacteristicPTorusHingeForSpecialLinearTI/)
+<!-- chartorus-20261207:end -->
