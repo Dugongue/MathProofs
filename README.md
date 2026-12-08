@@ -7474,3 +7474,9 @@ For a fixed bilinear map B, a bounded bilinear system with frame right unknowns 
 ### RandomBoundedBilinearSystemsSharpThreshold
 Random bounded bilinear systems modulo a prime Q: the expected number of box solutions is exactly T Q^{-ps}, and for anisotropic B (e.g. a nondegenerate form, or multiplication in a number field order with Q inert) a second-moment argument gives a sharp satisfiability threshold at s* = r(m+n) log(sigma)/(p log Q) with a constant-width window. Linearisation solves random systems with about r^2 rows in errorless average polynomial time, and below the threshold the uniform and planted distributions are statistically close; refutation between s* and r^2 is left open. Written proof, not independently audited. [Package](RandomBoundedBilinearSystemsSharpThreshold/)
 <!-- thresh-20261207:end -->
+
+
+<!-- mq-trapdoor-20261207:start -->
+### HidingRingCircuitsInBilinearSystemsGivesNoTrapdoor
+Masking a centre-compiled ring circuit inside a B-system can only use matrix code equivalence (the left/right bipartition is public, so there is no hidden oil space), and every compiled row has rank at most 2, with low-rank flattenings at non-frame unknowns, unlike random matrix codes. A Goubin-Courtois kernel search then removes the mask in q^{O(1)} time under the standard MinRank genericity heuristic, so the compiler gives no UOV-like trapdoor in that regime. Written proof, not independently audited. [Package](HidingRingCircuitsInBilinearSystemsGivesNoTrapdoor/)
+<!-- mq-trapdoor-20261207:end -->
