@@ -6992,3 +6992,9 @@ No statement in the announced Vojta / Bombieri-Lang family (Lean statements rele
 ### SelfDegreesOfAQuarticMappingTorusAreNorms
 The self-degree set of the 5-dimensional mapping torus with monodromy polynomial x^4 - x + 1 is exactly the norm set of the ring of integers of Q(alpha), a totally complex S_4 quartic field of discriminant 229 and class number one. A positive n is a self-degree iff its valuations are even at primes where x^4 - x + 1 splits into two quadratics and divisible by 4 where it is irreducible; membership in the associated half-cofinite degree set is in NP and coNP. No Riemann hypothesis is needed. Written proof, not independently audited. [Package](SelfDegreesOfAQuarticMappingTorusAreNorms/)
 <!-- quartic-torus-norms-20261207:end -->
+
+
+<!-- npcert-20261207:start -->
+### NPCertificatesForAbcDecidableEquations
+Conditional on the announced abc statements (over Q and degree-uniform over number fields), S-unit equations, Thue and Thue-Mahler equations with the form in the input, integral points on superelliptic curves, Mordell and Weierstrass curves (Hall-Lang with exponent 577), and the hyperbolic-triangle class of rational-point and m-full value problems all have solutions of polynomial bit length, hence lie in NP; S-unit equations over Q with boundedly many primes are in P. Outside the triangle condition (Pell type) minimal solutions are exponentially long. Written proof, not independently audited. [Package](NPCertificatesForAbcDecidableEquations/)
+<!-- npcert-20261207:end -->
