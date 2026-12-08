@@ -7731,3 +7731,9 @@ Integral tensor isomorphism with witness matrices in a fixed box [-N,N] is NP-co
 ### BoundedHeightNilpotentIsomorphism
 Deciding whether two torsion-free class-2 nilpotent groups given by integral structure constants admit an isomorphism of height at most N is NP-complete for every fixed N >= 1, even when both inputs present the same group H_3(Z)^k x Z^r. The shear part of the integral automorphism group becomes an l-infinity closest-vector problem; a block-permutation lemma excludes other short isomorphisms. The stem case is open. Written proof, not independently audited. [Package](BoundedHeightNilpotentIsomorphism/)
 <!-- bhiso-20261207:end -->
+
+
+<!-- twocomm-u1-20261207:start -->
+### TwoCommutativeModeTensorDeterminants (update)
+Checks the weakest step of Theorem C against the published tensor-system compiler (CGQTZ Theorem 4.1 = Futorny-Grochow-Sergeichuk Theorem 1.1): it treats all spaces alike, and point marks in two non-label modes pack into 16 tensors of order at most 3 independent of the number of marks, with exactly the required existence condition. The step holds; no correction needed. Open Question 1.9 remains open. Written proof, not independently audited. [Package](TwoCommutativeModeTensorDeterminants/)
+<!-- twocomm-u1-20261207:end -->

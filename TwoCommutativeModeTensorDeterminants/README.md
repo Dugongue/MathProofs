@@ -15,10 +15,10 @@ Known versus new. The marked-query compiler, rank-point matching and stabiliser 
 
 How the naturality barrier is evaded. Oracle queries only match covariant points. The orientation-sensitive data are determinants of base maps computed from the target's raw coordinates (det g_0, det h_0 and κ_1 in the proof). They are compared with the norm characters of the kernel torus outside the oracle. The reduction is Turing.
 
-Weakest step: the fixed-signature compilation of point marks in two non-label modes, which was checked at the level of the compiler statement only; and reliance on the companion mixed-field decision theorem, which is itself unaudited.
+Weakest step: reliance on the companion mixed-field decision theorem, which is itself unaudited. The compilation of point marks in two non-label modes into one ordinary TI query has now been checked against the published compiler (CGQTZ Theorem 4.1 = Futorny–Grochow–Sergeichuk Theorem 1.1). It holds: that theorem treats all spaces of a tensor system alike, and the marks pack into 16 tensors of order at most 3, independent of the number of marks. See [CompilerCheck.md](CompilerCheck.md).
 
 Open questions: CTS with commutative data in only one mode; large non-commutative simple factors; tensors with no finite covariant point sets (the generic hard core); a many-one version.
 
 Proofs: [Proof.md](Proof.md).
 
-Credits: X. Chen, J. A. Grochow, Y. Qiao, G. Tang, C. Zhang (Open Question 1.9, Theorem 4.1); J. A. Grochow, Y. Qiao (code equivalence and TI); H. W. Lenstra (finite field isomorphisms); E. Berlekamp (factoring); R. Kannan, A. Bachem (Smith form); S. Lang (Lang's theorem).
+Credits: X. Chen, J. A. Grochow, Y. Qiao, G. Tang, C. Zhang (Open Question 1.9, Theorem 4.1); V. Futorny, J. A. Grochow, V. V. Sergeichuk (tensor systems); J. A. Grochow, Y. Qiao (code equivalence and TI); H. W. Lenstra (finite field isomorphisms); E. Berlekamp (factoring); R. Kannan, A. Bachem (Smith form); S. Lang (Lang's theorem).

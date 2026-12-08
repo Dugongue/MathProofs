@@ -125,7 +125,7 @@ In this family the residual system is explicit. For a fixed φ, H_φ = {r ∈ R�
 
 ## Weakest step
 
-The marked-query compilation for point marks in the X- and Y-modes. It is the same fixed-signature compiler statement used for label marks in the earlier packages; mode symmetry of that compiler was checked only at the level of its statement. Second: Lemma 2 relies on the generator-free mixed-field decision of the companion package, which is itself a written proof, not independently audited. Lemma 1 and Steps 1–4 are elementary.
+(Updated.) The marked-query compilation for point marks in the X- and Y-modes has been checked against the compiler, with an explicit 16-tensor system (CompilerCheck.md). It holds. Remaining: Lemma 2 relies on the generator-free mixed-field decision of the companion package, which is itself a written proof, not independently audited. Lemma 1 and Steps 1–4 are elementary.
 
 ## References
 
