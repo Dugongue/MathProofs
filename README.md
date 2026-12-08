@@ -7292,3 +7292,9 @@ The reduction of degree-bounded Hilbert's tenth problem over A[z] to systems ove
 ### FeasibleManinBilinearSystems
 For every fixed nonzero bilinear map B over the integers, Manin's bilinear systems with all coordinates in a constant box [−N_B, N_B] are NP-complete under deterministic reductions, and box solution counts equal a polynomial-time computable factor times #SAT. A parsimonious reduction is impossible on symmetric boxes unless NP ⊆ RP (sign involution), but for B = d·uv the box [0, 1] gives exact parsimony and all integer solutions number exactly 2·#SAT. Written proof, not independently audited. [Package](FeasibleManinBilinearSystems/)
 <!-- bil-feasible-20261207:end -->
+
+
+<!-- fld-quadok-20261207:start -->
+### QuadricRepresentationOverNumberRingsRealPlacesDecide
+Over the ring of integers of a fixed number field, diagonal quadric families of rank at least 4 are in NP ∩ coNP as soon as the form is isotropic at one archimedean place (so always when the field has a complex place), while for totally real fields with infinitely many inert primes some totally definite family of every rank at least 4 is NP-complete under deterministic reductions. Example: x² + b(z₁² + ⋯ + z₄²) = A is NP-complete over Z and Z[√2] and in NP ∩ coNP over Z[i]. Written proof, not independently audited. [Package](QuadricRepresentationOverNumberRingsRealPlacesDecide/)
+<!-- fld-quadok-20261207:end -->
