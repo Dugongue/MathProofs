@@ -7004,3 +7004,10 @@ Conditional on the announced abc statements (over Q and degree-uniform over numb
 ### HassePrincipleDensitiesForThreeProductFibres
 Counts locally soluble and solvable fibres of the ternary and free strata of three-product systems: in the moving case all but O(X^{1/2+eps}) locally soluble fibres are solvable (finitely many in the generic case), a solvable fibre exists without any Dirichlet prime at the D-GRH exponent unconditionally, and positive-density failures occur only in the D-supported constant-splitting shapes. Every Galois input is quadratic, so the Lean-verified Dirichlet GRH covers every GRH-type refinement and only sharpens two thresholds; the announced ERH is never needed. Written proof, not independently audited. [Package](HassePrincipleDensitiesForThreeProductFibres/)
 <!-- hpdensity-20261207:end -->
+
+
+<!-- m05-descentbarrier-20261207:start -->
+### EtaleDescentBarrierForGenusOneAndLogCalabiYauStrata
+
+Etale descent preserves log Kodaira dimension and specialness, so descent to the announced effective Mordell bound reaches exactly the hyperbolic curves and nothing special. P^2 minus a smooth curve is log general type from degree 4 but descent-reachable only from degree 5 (degree 4 covers are del Pezzo and K3). Every H_3 stratum and the BLIN_3 special residue are descent-proof: no stratum is newly decided. Written proof, not independently audited. [Package](EtaleDescentBarrierForGenusOneAndLogCalabiYauStrata/)
+<!-- m05-descentbarrier-20261207:end -->
