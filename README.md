@@ -6819,3 +6819,9 @@ The explicit height bound announced by Alpöge and collaborator (December 2026, 
 ### BoundedFoldVersusFiniteFoldOnCurveFamilies
 On curve families (every fibre of dimension at most 1), bounded-fold is Sigma_2-complete over Z, already for genus-0 fibres xy = 2^n, while over Q it coincides with finite-fold and is Pi_1-complete with an explicit fold bound, using the uniform Mordell count announced by Alpoge and collaborator (full proof not yet public). Unconditionally, "bounded-fold = finite-fold over Q" is equivalent to the weak uniformity conjecture; the announced Model part gives Caporaso-Harris-Mazur strong uniformity up to F-isomorphism. Written proof, not independently audited. [Package](BoundedFoldVersusFiniteFoldOnCurveFamilies/)
 <!-- boundedfold-20261207:end -->
+
+
+<!-- koiran-erh-20261207:start -->
+### HilbertNullstellensatzInAMUnderAnnouncedERH
+Koiran's proof that Hilbert's Nullstellensatz is in AM uses GRH only for the Dedekind zeta function of one non-Galois field per instance, so HN, DIM, the parametric Nullstellensatz and tensor rank over C are in AM conditional only on the announced ERH (no Artin holomorphy). Using only Lean-verified Dirichlet GRH, an NP-hard promise version (zero-dimensional systems with a solution over Q^ab) is in promise-AM. Written proof, not independently audited. [Package](HilbertNullstellensatzInAMUnderAnnouncedERH/)
+<!-- koiran-erh-20261207:end -->
