@@ -7456,3 +7456,9 @@ Conditionally on the announced four-term height bound (Alpöge and coauthor, Dec
 ### PlantedBilinearSystemsOneWaynessAndAttacks
 Quadratic systems reduce exactly to scalar bilinear systems (r = n+1, s = s'+n+1), so the planted bilinear map is one-way on the induced structured distribution under the MQ assumption. For fixed B and box, the Gram tensor B(u_i,v_j) determines a solution in polynomial time, giving worst-case polynomial time at coefficient rank r^2 and a low-density lattice attack when coefficients have about r^4/(2s) bits; small coefficients with r <= s <= r^(2-gamma) remain a conjecture. Written proof, not independently audited. [Package](PlantedBilinearSystemsOneWaynessAndAttacks/)
 <!-- mq-owf-20261207:end -->
+
+
+<!-- distnp-20261207:start -->
+### DistributionalCompletenessOfBoundedBilinearSystems
+For every fixed nonzero bilinear map B, the bounded B-system problem with a constant box is DistNP-complete (deterministic Levin reductions) under an explicit P-computable distribution: a fixed bilinear template with random coefficient bits; under UP not in DTIME(2^{O(n/log n)}) it is not in AvgP (via Hirahara 2021). Conversely, by Gurevich's flatness theorem, no uniform distribution on systems of a given shape is complete under deterministic reductions unless DEXP = NEXP. Written proof, not independently audited. [Package](DistributionalCompletenessOfBoundedBilinearSystems/)
+<!-- distnp-20261207:end -->
