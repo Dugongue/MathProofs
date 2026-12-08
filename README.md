@@ -7571,3 +7571,10 @@ When two of the three modes carry covariant finite point data with commutative s
 ### DegreeSetsOfRandomThreeManifoldsOntoLensSpaces
 For a Dunfield–Thurston random 3-manifold M and an odd prime p, the degree set D(M, L(p,q)) is pZ, pZ plus one square class, or Z, according to the rank of the exponent-p block of the linking form. The limiting probabilities are η_p H(1/p), η_p(G − H)(1/p) and 1 − η_p G(1/p), where G, H are the Rogers–Ramanujan functions and η_p = ∏(1+p^{-j})^{-1}; a degree-one map onto L(p,q) exists with limiting probability 1 − η_p(G+H)(1/p)/2. Targets with b₁ > 0 generically receive only degree 0. Written proof, not independently audited. [Package](DegreeSetsOfRandomThreeManifoldsOntoLensSpaces/)
 <!-- lensdeg-20261207:end -->
+
+
+<!-- pell-avg-20261207:start -->
+### RandomPellTypeEquationsOnAverage
+
+Random Pell-type equations x² − by² = a with (a, b) uniform in a box: the proportion of solvable instances is ≪ (log log M)^{-1/2}, and a polynomial-time never-wrong algorithm decides all but that fraction by a small-prime local obstruction, although the family is NP-hard in the worst case. The negative-Pell slice is treated via Koymans–Pagano and Rédei 4-ranks; Levin average-case complexity stays open. Written proof, not independently audited. [Package](RandomPellTypeEquationsOnAverage/)
+<!-- pell-avg-20261207:end -->
