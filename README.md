@@ -271,3 +271,9 @@ Extends the concurrence-degree dichotomy (`f85aaa9`, `aa09927`) from rank-3 poin
 ### FreeNilpotentSourcesHaveDegreeZeroIntoFiliformNilmanifolds
 For any Carnot target, the pure-weight free-nilpotent route to the degree set Z_{<=1} works iff the volume class survives pull-back to the free nilpotent algebra of the same class; a multidegree separation criterion decides this. For targets with Carnot algebra L_n (n >= 4), including Favre's inflexible chiral 7-dimensional nilmanifold, the pull-back vanishes, so these sources have degree set {0}. Written proof, not independently audited. [Package](FreeNilpotentSourcesHaveDegreeZeroIntoFiliformNilmanifolds/)
 <!-- free-nilpotent-filiform-degree-zero-20261207:end -->
+
+
+<!-- curved-incidence-wall-at-two-20261207:start -->
+### CurvedIncidenceWallAtTwo
+Where does the concurrence wall sit for curved incidence (points, lines, conics, quadrics)? For linear incidence it is the third object through a point (`f85aaa9`, `5e724bc`). With conics it moves to **two** objects as soon as a line meets a conic in a residually quadratic way and the prime field contains a non-square of k. For every f ∈ Z[t], an assertion-free program with a single line·conic step (the parabola yz = x² meeting the line y = b·f(t)², b a non-square) has realisation space PGL_3(k) × {f = 0}. So it is ≡_m H10(k): undecidable over F_p(t) and, given Z Diophantine in Q, over Q. With only residually linear conic steps, the realisation space is an open subset of an affine space defined over the prime field, so realisability is decidable and characteristic-only. Over quadratically closed fields, conic steps add nothing and the wall returns to three. Threshold formula: the wall is set by the Bezout residual degree of two-object intersections and by the square classes of k, not by dimension or object degree. Informal, not independently audited. [Package](CurvedIncidenceWallAtTwo/)
+<!-- curved-incidence-wall-at-two-20261207:end -->
