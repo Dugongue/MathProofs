@@ -6998,3 +6998,9 @@ The self-degree set of the 5-dimensional mapping torus with monodromy polynomial
 ### NPCertificatesForAbcDecidableEquations
 Conditional on the announced abc statements (over Q and degree-uniform over number fields), S-unit equations, Thue and Thue-Mahler equations with the form in the input, integral points on superelliptic curves, Mordell and Weierstrass curves (Hall-Lang with exponent 577), and the hyperbolic-triangle class of rational-point and m-full value problems all have solutions of polynomial bit length, hence lie in NP; S-unit equations over Q with boundedly many primes are in P. Outside the triangle condition (Pell type) minimal solutions are exponentially long. Written proof, not independently audited. [Package](NPCertificatesForAbcDecidableEquations/)
 <!-- npcert-20261207:end -->
+
+
+<!-- hpdensity-20261207:start -->
+### HassePrincipleDensitiesForThreeProductFibres
+Counts locally soluble and solvable fibres of the ternary and free strata of three-product systems: in the moving case all but O(X^{1/2+eps}) locally soluble fibres are solvable (finitely many in the generic case), a solvable fibre exists without any Dirichlet prime at the D-GRH exponent unconditionally, and positive-density failures occur only in the D-supported constant-splitting shapes. Every Galois input is quadratic, so the Lean-verified Dirichlet GRH covers every GRH-type refinement and only sharpens two thresholds; the announced ERH is never needed. Written proof, not independently audited. [Package](HassePrincipleDensitiesForThreeProductFibres/)
+<!-- hpdensity-20261207:end -->
