@@ -7011,3 +7011,9 @@ Counts locally soluble and solvable fibres of the ternary and free strata of thr
 
 Etale descent preserves log Kodaira dimension and specialness, so descent to the announced effective Mordell bound reaches exactly the hyperbolic curves and nothing special. P^2 minus a smooth curve is log general type from degree 4 but descent-reachable only from degree 5 (degree 4 covers are del Pezzo and K3). Every H_3 stratum and the BLIN_3 special residue are descent-proof: no stratum is newly decided. Written proof, not independently audited. [Package](EtaleDescentBarrierForGenusOneAndLogCalabiYauStrata/)
 <!-- m05-descentbarrier-20261207:end -->
+
+
+<!-- m08-superelliptic-20261207:start -->
+### SuperellipticAndFermatQuarticBoundsForUnitAndThueMahlerEquations
+The announced Superelliptic and SmoothPlane height bounds (exponent 2*10^8 d) applied via Fermat-quartic and (2,5) covers: unit equations in f.g. groups bounded linearly in the generator heights with double-exponential constants, at most 10^(r+1)*ack(11,d+7) solutions, and Thue-Mahler / perfect-power values of binary forms with superelliptic constants. Euclidean powerful-value cells, type (2,2) included, are shown Mordell-blind (chi = 0 covers; Campana slope barrier). Written proof, not independently audited. [Package](SuperellipticAndFermatQuarticBoundsForUnitAndThueMahlerEquations/)
+<!-- m08-superelliptic-20261207:end -->
