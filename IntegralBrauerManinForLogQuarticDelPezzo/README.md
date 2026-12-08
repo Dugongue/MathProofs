@@ -49,9 +49,12 @@ No claim is made that (Δ) is unconditionally decidable, nor that integral BM su
 - Is integral BM + a finite Brauer–Manin set ever *provably* sufficient for a non-trivial subfamily of log
   dP4 (e.g. when `H_∞` is a split union of lines, so `V` is "toric-like")? The split-boundary case is where
   the log-CY cluster methods (Gross–Hacking–Keel) might give an unconditional answer; not carried out here.
-- Does the boundary genus-one coupling (Result 3) give a *reduction* (Δ) → (Γ), or only a shared input? See
-  the companion [DecidableSubfamiliesOfTheQuarticDelPezzoCore](../DecidableSubfamiliesOfTheQuarticDelPezzoCore/README.md)
-  for the fibrewise (Δ) → (Γ)/(Σ) reductions.
+- Does the boundary genus-one coupling (Result 3) give a *reduction* (Δ) → (Γ), or only a shared input? The
+  sibling [FibrationsAndNonReductionsAmongTheThreeQuadraticSystemCores](../FibrationsAndNonReductionsAmongTheThreeQuadraticSystemCores/README.md)
+  shows the fibrewise decomposition is a **semi-decision, not a finite reduction** (the `∃t ∈ P¹(Q)`
+  quantifier is irreducible), and that all hardness sits in the integral Brauer–Manin set computed here. See
+  also the companion [DecidableSubfamiliesOfTheQuarticDelPezzoCore](../DecidableSubfamiliesOfTheQuarticDelPezzoCore/README.md)
+  for the `Q`-rational decidable subfamilies and the genus census excluding core (Σ).
 
 ## Credits
 

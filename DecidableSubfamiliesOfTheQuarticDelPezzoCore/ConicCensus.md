@@ -31,7 +31,7 @@ conic-bundle structure `π_C: W̄ → P¹`; `Γ` permutes the 10, and a conic bu
 class is `Γ`-fixed. Note the pairing `C ↦ −K − C`: `−K − (ℓ − eᵢ) = 2ℓ − Σ_{j≠i} eⱼ`, matching an `a=2`
 class — so the two orbits are interchanged by `C ↦ −K−C`, and `C·(−K−C) = C·(−K) − C² = 2`.
 
-## C. Genus census: no pencil of genus ≥ 1
+## C. Genus census: base-point-free pencils are genus 0, and nothing is genus ≥ 2
 
 A base-point-free pencil of curves on `W̄` has generic fibre class `F` with `F² = 0`. Adjunction:
 `p_a(F) = 1 + ½(F² + F·K) = 1 − ½ F·(−K)`.
@@ -45,14 +45,19 @@ definite of type `D₅`. A class `F` with `F² = 0`:
 - `F·(−K) = 0` ⟹ `F ∈ K^⊥` ⟹ `F² < 0` unless `F = 0`: **no genus-1 pencil**.
 - `F·(−K) < 0`: not effective (`−K` ample).
 
-Hence the *only* base-point-free pencils on a smooth dP4 are the conic bundles (`p_a = 0`). **There is no
-pencil of arithmetic genus `≥ 1`, in particular none of geometric genus `2..5`.** The genus-`2..5` core (Σ)
-of QS(4) therefore cannot arise by fibring the smooth dP4 surface core (Δ); it is confined to the curve
-components of the parent decomposition.
+Hence the *only* base-point-free pencils on a smooth dP4 are the conic bundles (`p_a = 0`); **there is no
+base-point-free pencil of genus `≥ 1`.** The genus-one structure of (Δ) is instead the anticanonical
+hyperplane pencil, whose fibre class is `−K` with `(−K)² = 4 ≠ 0`: it is a genuine pencil of genus-one
+curves but carries `4` base points, and becomes a morphism (elliptic fibration `W̃ → P¹`) only after blowing
+them up (this is the fibration of `FibrationsAndNonReductionsAmongTheThreeQuadraticSystemCores`; its fibres
+are decided by Baker–Coates, unconditionally).
 
-(The anticanonical system `|−K|` is `4`-dimensional and gives the embedding `W̄ ↪ P⁴`; it is not a pencil.
-A *generic pencil inside* `|−K|` has genus-1 members but base points — `(−K)² = 4` base points — and
-resolving it blows up `W̄`, leaving the del Pezzo world; that genus-1 structure is the boundary curve `H_∞`
-treated in the companion package, not a fibration of `W̄` itself.)
+**Nothing is genus `≥ 2`.** A curve of arithmetic genus `g` as a fibre needs `F·(−K) = 2 − 2g`; for `g ≥ 2`
+this is `≤ −2 < 0`, impossible for an effective `F` against the ample `−K`. The genus-one case
+`F·(−K) = 0` is realised only with base points (`F = −K`, `(−K)² = 4`). So **every pencil / fibration of a
+smooth dP4 has arithmetic genus `≤ 1`.** The genus-`2..5` core (Σ) of QS(4) therefore cannot arise by
+fibring the smooth dP4 surface core (Δ); it is confined to the one-dimensional (curve) components of the
+parent decomposition. The boundary `H_∞` is itself one genus-one anticanonical curve, carrying the
+transcendental Brauer classes analysed in the companion package.
 
 Co-Authored-By: Claude Opus 4.8 <noreply@anthropic.com>
