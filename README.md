@@ -8328,3 +8328,9 @@ Hilbert's tenth problem over entire functions of two variables (constants z_j, e
 ### DivisibilityConditionsAndTheSignBarrierForPellTori
 For Pell tori of one shape over k[z], divisibility between integer linear forms in the indices costs no fibre dimension (Chebyshev divisibility plus the torus group law), so the least undecidable fibre dimension is bounded by the unknown count for polynomial equations with free linear divisibilities. These divisibilities are sign-blind, and no conjunction of fixed-point conditions and Chebyshev divisibilities on one index can force it to be non-negative. Fibre dimension 2 with same-shape tori and divisibilities stays decidable under the existing hypotheses; going below 9 unknowns remains open. Written proof, not independently audited. [Package](DivisibilityConditionsAndTheSignBarrierForPellTori/)
 <!-- pell-divisibility-sign-20261207:end -->
+
+
+<!-- qab-local-global-20261207:start -->
+### LocalGlobalTransferForHilbertTenthOverQab
+Identifies the local fields of Q^ab (residue field F̄_p, value group (1/(p−1))Z[1/p]), gives explicit curves such as x³ + 2y³ + 4z³ = 0 with no Q^ab-point, and isolates one local–global hypothesis under which Hilbert's tenth problem over Q^ab reduces to the (uniformly c.e.) local existential theories, hence becomes decidable given uniform local decidability. The same hypothesis already implies that Q^ab is large, the smooth-hypersurface case of Lang's C_1 question for Q^ab, and that Z is not Diophantine in Q^ab. Written proof, not independently audited. [Package](LocalGlobalTransferForHilbertTenthOverQab/)
+<!-- qab-local-global-20261207:end -->
