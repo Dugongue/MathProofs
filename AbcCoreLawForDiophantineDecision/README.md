@@ -2,6 +2,8 @@
 
 **Status: conditional on effective abc over Q (explicit computable constant C(ε)), except where a statement is marked unconditional. Theorem D(iii) additionally uses uniform abc over number fields (Vojta's form). Informal, not independently audited.** Results quoted from the literature are marked "quoted". Earlier packages of this repository are cited by name and commit. They are informal and unaudited.
 
+> **Update (2026-12-08).** Open question 1, the inf-multiplicity case of Proposition B4, is answered in InfMultiplicityInertnessOfAffineHypersurfaces (`4447df6`), unconditionally. Let X̄ be smooth projective with q = 0 and D smooth irreducible ample. Every morphism X̄ ∖ D → curve with hyperbolic inf-orbifold base then comes from a base-point-free fibration X̄ → P¹ (Bogomolov–Sommese). Hence all smooth tame surfaces in A³ of degree ≤ 4 or Picard number 1, and all smooth tame hypersurfaces in A^N for N ≥ 4, are inert also in the inf-multiplicity sense. Separately, the bound d(Z) ≤ 8 used elsewhere in the abc series is corrected to d(Z) ≤ 10, since the nine-unknown theorem is over N. See ManinLawsAndAbcCorrectionsLedger.
+
 This package upgrades SpecialCoreLawForDiophantineDecision (`46e6077`). That law reduces Diophantine decision to the log-special core under announced effective log Lang–Vojta. Here we ask what is left when the only input is abc. abc is a statement about one log general type curve, P¹ ∖ {0, 1, ∞}. Through Belyi maps it reaches every curve. The question is how far it reaches beyond curves.
 
 ## 0. The law in one paragraph
