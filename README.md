@@ -7628,3 +7628,9 @@ A census of integral Hasse failures among locally solvable instances of Manin fa
 ### BandsOfRandomRankOneBilinearSystems
 Random systems u^T A_q v = c_q (Manin's problem for B = uv, equivalently BLIN_r) at fixed shape split into five bands by the log canonical class of a (1,1)-complete intersection: integral Hasse for 100%, log general type (integer points not Zariski dense, from the announced Vojta conjecture), curves (generically decidable, genus >= 2 via the announced effective Mordell theorem), finitely many points (density 0 by Hilbert irreducibility), and empty. BLIN_r is generically decidable at every fixed (p, N) outside max(r,N) <= p <= r+N-3, even for r >= 12. Written proof, not independently audited. [Package](BandsOfRandomRankOneBilinearSystems/)
 <!-- gen-bands-20261207:end -->
+
+
+<!-- func-oka-20261207:start -->
+### QuadraticEquationsOverEntireFunctionsAndTheOkaPrinciple
+Hilbert's tenth problem over entire functions is open, but it is generically decidable on single quadratic equations. Forstnerič's Oka principle for stratified fibre bundles shows that a quadratic equation in m ≥ 2 unknowns has an entire solution whenever its homogenised matrix has rank ≥ 2 at every point and its generic fibre is connected. These conditions hold with probability → 1 and are checked in polynomial time. The same holds for random one-row B-systems with polynomial coefficients. Other results: entire roots in one unknown are polynomials; linear systems behave as over Q[z]; x² − (z³+1)y² = z has entire but no polynomial solutions. Written proof, not independently audited. [Package](QuadraticEquationsOverEntireFunctionsAndTheOkaPrinciple/)
+<!-- func-oka-20261207:end -->
