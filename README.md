@@ -6980,3 +6980,9 @@ The announced degree-uniform effective Mordell bound (root-discriminant form) ma
 ### TwoUnknownPellExponentialEquationsOverTheIntegers
 One equation P(t, n, X_n(t), Y_n(t)) = 0 in the base t and the index n of a polynomial Pell family (including the MRDP family a^2 - 1, and rational bases such as t^n) reduces, by a dominance bound on n that is independent of t, to integer points on one plane curve; the problem is equivalent to two-unknown Diophantine equations over Z and is decidable using the announced effective Siegel theorem (Alpöge and collaborator, Dec 2026). One auxiliary unknown already contains all three-unknown equations. Written proof, not independently audited. [Package](TwoUnknownPellExponentialEquationsOverTheIntegers/)
 <!-- m06-pellexp-20261207:end -->
+
+
+<!-- v02-logcy-20261207:start -->
+### TruncatedVojtaOnLogCalabiYauProductStrata
+No statement in the announced Vojta / Bombieri-Lang family (Lean statements released without proof) decides a generic product-system stratum of e quadrics in s unknowns with 2e <= s: log canonical log Calabi-Yau and log Fano strata admit no general-type Campana orbifold fibration over a base of any dimension. In particular the 2-, 3- and 4-dimensional H_3 strata are untouched, and 3 <= m* <= 99 is unchanged. Conditionally on the truncated Vojta inequality, integral points of the product x Pell surface satisfy a uniform radical inequality in pq off an explicit curve. The surface becomes decidable when p and q are both m-full, but not when only one of them is. Written proof, not independently audited. [Package](TruncatedVojtaOnLogCalabiYauProductStrata/)
+<!-- v02-logcy-20261207:end -->
