@@ -7899,3 +7899,9 @@ The announced explicit first-zero bound for the Skolem problem is, for each fixe
 ### ChargePseudorandomnessForSpecialLinearTI
 On strongly rigid tensors, special-linear tensor isomorphism reduces to TI (almost every orbit) if and only if a charge-pseudorandomness assumption relative to a TI oracle fails; for polynomial q the question is which characters of the charge group a TI oracle can compute. The assumption is the canonical form of pseudorandom action that survives a TI oracle, implies TI search is hard even given TI decision and P != NP, follows oracle-free from PRA, and cannot be derived from PRA by black-box reductions. Partial notes on the odd-p Chevalley-Warning invariant (a mod-p count of singular slice combinations) and on coprime invariant degrees. OQ 1.9 remains open. Written proof, not independently audited. [Package](ChargePseudorandomnessForSpecialLinearTI/)
 <!-- chargeprand-20261207:end -->
+
+
+<!-- na-ambiguity-20261207:start -->
+### ConstantAmbiguityBarrierForHyperbolicDiophantineProblems
+Using the announced uniform count (UniformBombieriLang), every Diophantine problem whose solution sets are hereditarily of general type has constant ambiguity, so it lies in UP_{≤c} ⊆ SPP. Consequences: rational or integral points on bounded-degree curves of genus ≥ 2 (curve and number field in the input), Thue equations of fixed degree ≥ 4 and Thue–Mahler equations with a fixed number of primes are not NP-hard unless NP ⊆ SPP. Any D-representation of an NP-complete language (NP = D, Yu) must have infinitely many fibres containing non-general-type subvarieties, which carry all but boundedly many witnesses. Genus ≥ 2 is sharp: genus 0 and 1 have unbounded counts. Written proof, not independently audited. [Package](ConstantAmbiguityBarrierForHyperbolicDiophantineProblems/)
+<!-- na-ambiguity-20261207:end -->
