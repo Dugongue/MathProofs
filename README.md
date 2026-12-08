@@ -7492,3 +7492,9 @@ The module structure carried by a bilinear SIS hash is the left centroid of B, w
 ### PlantedBilinearMapOneWayness
 The planted bounded bilinear map (a, x) -> (a, sum a_ij B(u_i, v_j) mod Q) is inverted in polynomial time by linearisation for s >= r^2 + t rows and by a rigorous kernel attack for s >= r^2 - O(r). For a nondegenerate bilinear form and binary inputs, an inverter yields an inverter for the uniform binary knapsack, hence (Micciancio-Mol, Micciancio-Peikert 2013) the map is one-way just above its satisfiability threshold, assuming worst-case hardness of approximating lattice problems to polynomial factors. Written proof, not independently audited. [Package](PlantedBilinearMapOneWayness/)
 <!-- planted-20261207:end -->
+
+
+<!-- s-intinj-20261207:start -->
+### QuadraticInjectionsOfLatticeSectorsIntoTheIntegers
+Unconditionally, every integer-valued injective quadratic polynomial on the lattice points of a planar sector (plane, half-plane, convex or non-convex) is bounded on one side, so no quadratic polynomial maps Z², Z × N₀, N₀² or any sector bijectively onto Z; the proof combines a harmonic overcount along rational null directions with a one-sided Diophantine band along irrational ones. With the announced Fueter–Pólya statements (Alpöge and coauthor, Dec 2026, without proof) the whole-plane cases are settled in every degree; proper sectors onto Z in degree ≥ 3 remain open. Written proof, not independently audited. [Package](QuadraticInjectionsOfLatticeSectorsIntoTheIntegers/)
+<!-- s-intinj-20261207:end -->
