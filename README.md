@@ -8421,3 +8421,9 @@ Recognition of algebraic matroids is undecidable in fixed prime / unspecified ch
 
 `GlobalFunctionFieldDPRMAndBilinearFeasibility` — Pasten–Vidaux (arXiv:2611.31218) prove the DPRM property (Diophantine = listable) for finite separable extensions K of F_q(t), q≡3 mod 4. Crossed with the bilinear master theorem (arXiv:2612.00484): the Manin-type feasibility problem QBLIN(B_K) is Σ⁰₁-complete, a DPRM-sharpening of the number-field correspondence that needs no analogue of the Koymans–Pagano input. Also removes the conditionality of the morning package UniformFunctionFieldTorsionDiophantineLocus for each fixed abelian variety: the torsion locus and the infinitude predicate are unconditionally Diophantine over these fields. Status: written proof, not independently audited.
 <!-- ff-dprm-bilinear:end -->
+
+
+<!-- multiplicative-disjoint-sections-20261207:start -->
+### DisjointSectionsOfMultiplicativeEllipticSurfaces
+Every rational Weierstrass elliptic surface without a II* fibre has a holomorphic section disjoint from the zero section (a root of E_8 outside the fibre-component lattice plus Riemann-Roch), so every rational surface has a continuous one; a holomorphic criterion holds in every degree. For multiplicative configurations of total multiplicity at most 6N+1 the configuration stratum is connected, which settles every configuration reached by base change from a rational surface; other configurations in degree N >= 2 remain open. Written proof, not independently audited. [Package](DisjointSectionsOfMultiplicativeEllipticSurfaces/)
+<!-- multiplicative-disjoint-sections-20261207:end -->
