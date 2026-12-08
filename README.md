@@ -60,3 +60,9 @@ Under the announced explicit abc over Q, every solution of P(x) = M n! (deg P = 
 ### RationalDistanceProblemsAndCuboidsModuloRanks
 Points at rational distance from r given rational points: for r <= 3 non-empty implies dense and the question is decided by a ternary quadratic form (Corvaja-Turchet-Zannier); for r >= 4 points in general position, conditional on the announced effective Bombieri-Lang heights, the solution set is a computable finite set plus points on finitely many computable curves of genus <= 1, so existence, exact counts and infinitude are decidable relative to Mordell-Weil ranks, uniformly in the centres and over every number field. The perfect cuboid problem becomes one finite search plus finitely many Mordell-Weil questions about explicit curves. Written proof, not independently audited. [Package](RationalDistanceProblemsAndCuboidsModuloRanks/)
 <!-- ratdist-20261207:end -->
+
+
+<!-- graded-symmetry-degree-signs-20261207:start -->
+### OrientationReversingGradedSymmetriesAndNilmanifoldDegreeSigns
+A graded automorphism of negative determinant of a nilmanifold's Carnot algebra (in particular odd total weight, or an odd multiweight component) forces every pure-weight degree polynomial to take both signs or vanish, killing the sign condition behind the nilmanifold route to the degree set Z_{≤1}. Filiform targets survive only for Carnot algebra L_n with n ≡ 3 mod 4 or Q_n with n ≡ 2 mod 4. Dyer's algebra as printed in the literature fails Jacobi; reading the table as leading terms gives total weight 29, so the route fails for Dyer's target (conditional on that reading). Written proof, not independently audited. [Package](OrientationReversingGradedSymmetriesAndNilmanifoldDegreeSigns/)
+<!-- graded-symmetry-degree-signs-20261207:end -->
