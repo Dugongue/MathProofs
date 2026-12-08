@@ -6753,3 +6753,9 @@ Extends Pasten–Vidaux from one rank-stable elliptic curve over Q to several We
 ### SpecialStrataOfThreeProductAndBilinearSystems
 Applies effective Orbifold Mordell (conditional on the announced abc, Alpöge and coauthor, Dec 2026, released without proof) to BLIN_3 and H_3. Conditionally, BLIN_3 reduces to ranks plus LOGRAT on Campana-special log rational surfaces only (previously all κ̄ ≤ 1 ones). The residual H_3 surface strata are log Calabi–Yau: product × Pell is a quartic del Pezzo minus a 4-cycle of lines (maximal boundary, Markoff class) and generic full pencils have smooth genus-one boundary, so all are special and untouched. Universal one-parameter families cannot have a general-type orbifold base. Written proof, not independently audited. [Package](SpecialStrataOfThreeProductAndBilinearSystems/)
 <!-- e-specialstrata-20261207:end -->
+
+
+<!-- pellfd2-20261207:start -->
+### PellToriFibreDimensionTwoDecidable
+Products of two scaled Pell tori over polynomial rings (base equations in the indices, links between an index and Pell values of the other, split equations) form a decidable class, conditional on the announced effective Siegel statement (Alpöge and coauthor, Dec 2026, statement without proof); this proves the fibre-dimension-2 conjecture of FixedBaseExponentialEquationsAndPellToriDecidability. Unconditionally decidable when hyperbolic components have genus at most 1, or when the system contains a graph-type link. Hence the Pell-exponential undecidability threshold is at least 3 (conditionally). Written proof, not independently audited. [Package](PellToriFibreDimensionTwoDecidable/)
+<!-- pellfd2-20261207:end -->
