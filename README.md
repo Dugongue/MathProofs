@@ -8039,3 +8039,9 @@ Speculative reconstruction, from announced statements only, of what an "absolute
 ### GaussianMainTermsOfThresholdCircuits
 On the Boolean cube the circle-method main term of a threshold circuit is its acceptance probability under Gaussian inputs. Composing any depth-d threshold circuit with a sign layer, or with a +-1 Hadamard layer (the most regular bottom layer possible), gives a depth-(d+1) circuit whose Gaussian main term equals the acceptance probability of the original exactly, so evaluating main terms is as hard as CAPP one layer down (for d = 2, the THR o THR frontier). The "rank dichotomy" recursion on the cube is the known regularity-lemma plus invariance-principle method; no new count was obtained. Written proof, not independently audited. [Package](GaussianMainTermsOfThresholdCircuits/)
 <!-- gaussian-main-terms-20261207:end -->
+
+
+<!-- engtarget-20261207:start -->
+### ExactTargetsForAlgorithmicTC0LowerBounds
+Pins down exactly which circuit-analysis algorithm would give TC0 lower bounds (Chen-Williams PCPP connection, Murray-Williams NQP, Chen-Lyu-Williams almost-everywhere, Chen-Tell bootstrapping), with a gap table against the best known threshold-circuit algorithms. Translated into lattice-point counting of a parsimonious encoding, the leading forms depend only on the gate count, so a circuit accepting everything and one accepting nothing share every rank invariant and, at depth 1, the whole Birch-normalised main term; parsimonious encodings with equation-enforced Booleanness are never in Birch's range. Barriers (relativisation, algebrisation, natural proofs, locality) are stated exactly. Written proof, not independently audited. [Package](ExactTargetsForAlgorithmicTC0LowerBounds/)
+<!-- engtarget-20261207:end -->
