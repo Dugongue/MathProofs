@@ -142,7 +142,8 @@ not feed the half-plane argument, and turning it into a zero-free region would n
 of Pintz type, which we have not checked.
 
 In Stepanov–Bombieri over F_q the saving is the multiplicity √q at each fixed point, which gives the error q^{1/2}.
-Translated: the multiplicity mechanism must yield vanishing to order ≍ x^α at every prime of norm ≤ x (in the given
+Translated (heuristic here; made precise as a "Stepanov datum", with a proof, in the companion package
+ArithmeticStepanovInterfacesQLine, Corollary 4): the multiplicity mechanism must yield vanishing to order ≍ x^α at every prime of norm ≤ x (in the given
 class), with α = 1/2 for ERH; any α > 0 already gives a new theorem.
 
 ## 7. The parity remark F (KNOWN, recalled)
