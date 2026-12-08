@@ -7590,3 +7590,9 @@ For every tensor over a finite field, the charge group separating special-linear
 ### TensorStructureQueriesSeeOnlyDeterminants (update)
 Extends the determinant-simulation barrier to queries containing copies of nonlinear functorial images of the input (tensor powers, Kronecker products, Schur functors), in direction-consistent form: such queries again see the hidden transporter only through its determinant triple, so determinant-reading constructions of this kind are charge gadgets whose cost is the controller question, not adaptivity. Open Question 1.9 remains open. Written proof, not independently audited. [Package](TensorStructureQueriesSeeOnlyDeterminants/)
 <!-- structq-u1-20261207:end -->
+
+
+<!-- func-hn-20261207:start -->
+### RandomNullstellensatzInstancesAndSmalesSeventeenthProblem
+Random instances of the Nullstellensatz problem, of degree-bounded Hilbert's tenth problem over C[z] and of Manin's problem over C. At every fixed shape the density of solvable instances tends to 0 or 1 over C (dense systems: solvable iff s ≤ N, with explicit resultant bounds). Over R it tends to a volume fraction, which lies strictly between 0 and 1 as soon as one degree is even. Smale's 17th problem certifies the YES side in average polynomial time for Gaussian inputs, linearisation certifies the NO side only above C(N+d,d) equations, and the Nullstellensatz degree Σ(d_i−1)+1 at s = N+1 shows why. Written proof, not independently audited. [Package](RandomNullstellensatzInstancesAndSmalesSeventeenthProblem/)
+<!-- func-hn-20261207:end -->
