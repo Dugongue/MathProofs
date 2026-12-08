@@ -8063,3 +8063,9 @@ Reads all 41 announced Lean statements (Alpöge and coauthor, December 2026) as 
 ### SharpArakelovDiophantineDAG
 Speculative reconstruction, from the 41 released statement files only, of the Diophantine half of the December 2026 Alpöge et al. announcement. The proposed master statement is a sharp arithmetic Arakelov (Milnor–Wood) inequality, with abc, the sharp Mordell psi-height bound, the abelian Faltings-height bound (slope g/2) and the arithmetic BMY file as instances. It comes with a cited derivation graph to the remaining results, a transported Riemann–Hurwitz / Higgs-bundle core argument with the new input isolated as an interface, proofs of several consistency facts, and a kill list. Written proof, not independently audited. [Package](SharpArakelovDiophantineDAG/)
 <!-- sharp-arakelov-dag-20261207:end -->
+
+
+<!-- index-20261207:start -->
+### AlpogeCommonProofReconstruction
+Index for four analyses that reconstruct a single proof behind the December 2026 Alpöge et al. announcement from its 41 released statements: an absolute Frobenius-plus-log-derivation structure on Spec O_F, giving a sharp arithmetic Arakelov inequality (abc, Szpiro, Mordell, Vojta for curves) and a Stepanov-type proof of ERH/Artin/Dedekind, with effective Zilber–Pink by an effective Pila–Zannier argument. Lists agreements, three tensions, elementary results proved and falsifiable predictions. Speculative reconstruction; written proof, not independently audited. [Package](AlpogeCommonProofReconstruction/)
+<!-- index-20261207:end -->
