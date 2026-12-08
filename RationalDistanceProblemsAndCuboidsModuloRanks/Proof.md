@@ -98,4 +98,16 @@ K_X̃ + D̃ = μ*K_{X̄} + D' + E_I + E_J = D' + E_I + E_J ≥ ½(D' + 2E_I + 2E
 
 *Decision.* By Lemma 1.1, X_S is geometrically irreducible, so it is its only subvariety of dimension ≥ 2, and it is of log general type. The argument of Section 7 ([PO] Result 3, then the classical genus-0 case and effective Siegel for the cover curves) applies verbatim with S_3 in place of S_4, giving Result 9; integral points lie in a finite set and finitely many curves, so they are not Zariski dense. ∎
 
+## 9. Result 10 (general type for every four distinct centres; unit square)
+
+Keep the notation of Section 8 with r = 4. Now K_{X̄} = π*((4 − 3)H) = π*H. The interior singular points are the A₁ points over P_1, …, P_4 (canonical). Over I the cover is branched along four concurrent lines: z_i² = λ_i(u, v), i = 1..4, with λ_i pairwise non-proportional. Take λ_1, λ_2 as local coordinates and write λ_3 = aλ_1 + bλ_2, λ_4 = cλ_1 + dλ_2 (ab ≠ 0, cd ≠ 0, ad − bc ≠ 0). Then the germ is {z_3² = a z_1² + b z_2², z_4² = c z_1² + d z_2²} ⊂ C⁴, the affine cone over the smooth complete intersection of two quadrics in P³ (smooth because the four λ_i are distinct), a curve of genus 1 and degree 4. This is a simple elliptic singularity; its minimal resolution has one exceptional curve E_I ≅ that elliptic curve, with discrepancy a = −1. A function homogeneous of degree d in the z_i vanishes to order d along E_I; the local equation of L_∞ is linear in (u, v), hence of degree 2 in z. Same at J. With μ the minimal resolution of all singular points and D' the strict transform of π^{-1}L_∞:
+
+K_X̃ = μ*π*L_∞ − E_I − E_J = D' + 2E_I + 2E_J − E_I − E_J = D' + E_I + E_J ≥ ½ μ*π*L_∞,
+
+which is big (pullback of an ample class by a generically finite map). So X̃ is of general type for every four pairwise distinct centres, without any general-position hypothesis. For r ≥ 5, the finite dominant map X_S → X_{S_4} and K_Ṽ = f*K_W̃ + R (R effective) for generically finite dominant maps of smooth projective surfaces give κ = 2 again.
+
+Consequently Result 3 holds for every r ≥ 4 pairwise distinct centres. For the vertices (0,0), (1,0), (0,1), (1,1) of the unit square (concyclic, so outside any naive general position), Result 3 gives: there are an explicit height bound B and finitely many explicit curves C_j of geometric genus ≤ 1 on X_S such that a point of Q² at rational distance from all four vertices exists iff one exists of height ≤ B or some C_j has a rational point (genus 0: Hasse–Minkowski; genus 1: relative to RANK(Q), via [TU]). ∎
+
+Remark. This is consistent with Shaffaf (distance surfaces are of general type under a mild condition) and with CTZ, who note that the unit-square problem is open and is governed by a surface of general type.
+
 Remark. This matches CTZ (end of §8): "the set of points having integral distances from three or more fixed points" is expected to be degenerate, as predicted by Vojta's conjecture, and they do not know how to prove it. The announced logarithmic height inequality supplies exactly this, with an algorithm.

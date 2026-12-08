@@ -128,3 +128,9 @@ Added: for r >= 4 integral centres containing four in general position, the inte
 ### RationalDistanceProblemsAndCuboidsModuloRanks (update: integral threshold r = 3)
 Added: for any three or more distinct centres the surface governing integral points at integral distance is of log general type (A1 points over the circular points), so, conditional on the announced logarithmic height inequality and effective Siegel, those integral points are computable outright and not Zariski dense; two centres give a log Calabi-Yau surface with dense integral points over Z[i] and Z[sqrt(d)] (Corvaja-Turchet-Zannier). Integral threshold 3 versus rational threshold 4. Written proof, not independently audited. [Package](RationalDistanceProblemsAndCuboidsModuloRanks/)
 <!-- ratdist-r3-20261207:end -->
+
+
+<!-- ratdist-sq-20261207:start -->
+### RationalDistanceProblemsAndCuboidsModuloRanks (update: all distinct centres, unit square)
+Added: the rational-distance surface is of general type for every four or more distinct centres (simple elliptic singularities at the circular points), so the decision modulo Mordell-Weil ranks needs no general-position hypothesis; the unit-square rational distance problem becomes, conditionally on the announced effective Bombieri-Lang heights, a finite search plus finitely many Mordell-Weil questions about explicit curves. Written proof, not independently audited. [Package](RationalDistanceProblemsAndCuboidsModuloRanks/)
+<!-- ratdist-sq-20261207:end -->
