@@ -75,4 +75,27 @@ Let V = X_{S_4} ⊂ A^6 (affine), with centres in O_{F,S}². The integral points
 
 *Decision.* [PO] Result 3 (conditional on `LogarithmicHeights.Special`) gives V(O_{F,S}) = (finite computed set) ∪ (S-integral points on finitely many computed curves of genus 0 with ≤ 2 places at infinity). The latter are classical (Poulakis–Voskos, Alvanos–Bilu–Poulakis): existence is decidable and infinite families are parametrised. Extra centres cut each such curve by further square conditions. The resulting cover curves are either again of genus 0 with ≤ 2 places at infinity (classical) or hyperbolic, and then their S-integral points are finite and computable by the announced effective Siegel theorem (EffectiveMordellSharp, `AllDegrees.Siegel`). No rank oracle enters, because no rational-point question on a complete genus-one curve occurs. ∎
 
-Remark. For r = 3 the K3 surface X_S has κ = 0, and the argument gives only κ̄ ≥ 0; the integral question for three centres is not settled here.
+## 8. Result 9 (integral threshold r = 3, any distinct centres)
+
+Homogenise: in P² with coordinates (x : y : w), d_i becomes the quadratic form (x − a_i w)² + (y − b_i w)² = ℓ_i ℓ_i', where ℓ_i = (x − a_i w) + i(y − b_i w) passes through P_i and the circular point I = (1 : i : 0), and ℓ_i' through P_i and J = (1 : −i : 0). Let X̄_S be the normalisation of P² in the function field of X_S (degree 2^r, Lemma 1.1), π : X̄_S → P², and D = π^{-1}(L_∞) with L_∞ = {w = 0}. The affine surface X_S is X̄_S ∖ D (up to the normalisation of X_S, which does not change integral points of a finite model up to a finite computable set).
+
+*Branch locus and singularities.* π is branched exactly along the 2r lines ℓ_i, ℓ_i' (each d_i is a product of two distinct lines; L_∞ is not a branch component because d_i has even degree). Intersections of branch lines:
+- ℓ_i ∩ ℓ_i' = P_i: two lines, both from the same d_i; locally z_i² = uv, an A₁ point (canonical), in the interior.
+- ℓ_i ∩ ℓ_j' (i ≠ j): an affine point where exactly two branch lines meet transversally (a third line ℓ_k would have to pass through it, but ℓ_i ∩ ℓ_k = I and ℓ_j' ∩ ℓ_k' = J; and P_k ∈ ℓ_j would force P_k − P_j isotropic, impossible for distinct real points). Locally the cover is z² = u, z'² = v: smooth.
+- I = ∩ ℓ_i and J = ∩ ℓ_i': the r lines through I (resp. J), plus L_∞, which is not branch.
+
+Canonical class: K_{X̄_S} = π*(K_{P²} + ½ Σ branch lines) = π*((r − 3)H), as Q-Cartier divisors on the normal surface X̄_S.
+
+*r = 2:* K_{X̄} + D = π*(−H + H) = 0: log Calabi–Yau (κ̄ = 0 on a log resolution, since the boundary points over I, J are then quotient singularities through which D passes; the precise value is not needed).
+
+*r = 3:* K_{X̄} = 0 (the K3 surface of CTZ). Over I the local cover is branched along three concurrent lines u, v, u + v (after a linear change of coordinates), i.e. z_1² = u, z_2² = v, z_3² = u + v, whose normalisation is the quadric cone z_3² = z_1² + z_2²: an A₁ point. Same over J. Let μ : X̃ → X̄ be the minimal resolution of all A₁ points (discrepancies a_E = 0) and D̃ = μ^{-1}(D)_red, which contains the exceptional curves E_I, E_J over I and J. The local equation of L_∞ through I is a linear form λ in u, v not proportional to u, v, u + v (L_∞ is not a branch line); its pullback α z_1² + β z_2² vanishes to order 2 along E_I. Hence μ*D = D' + 2E_I + 2E_J with D' the strict transform, and
+
+K_X̃ + D̃ = μ*K_{X̄} + D' + E_I + E_J = D' + E_I + E_J ≥ ½(D' + 2E_I + 2E_J) = ½ μ*D.
+
+(If D̃ is not yet simple normal crossing, further blow-ups at boundary points add exceptional curves with coefficient ≥ 0 in K + D̃, by the usual log discrepancy computation for points on a reduced boundary of a smooth surface.) Now D = π*L_∞ is the pullback of an ample divisor by a finite map, hence big, and so is μ*D. Therefore K_X̃ + D̃ is big: X_S is of log general type for every three distinct centres.
+
+*r ≥ 4:* the map X_S → X_{S_3} forgetting all but three coordinates z_i is finite and dominant between surfaces. By Iitaka's logarithmic ramification formula (Iitaka, Algebraic Geometry, GTM 76, Thm 11.3), κ̄(X_S) ≥ κ̄(X_{S_3}) = 2.
+
+*Decision.* By Lemma 1.1, X_S is geometrically irreducible, so it is its only subvariety of dimension ≥ 2, and it is of log general type. The argument of Section 7 ([PO] Result 3, then the classical genus-0 case and effective Siegel for the cover curves) applies verbatim with S_3 in place of S_4, giving Result 9; integral points lie in a finite set and finitely many curves, so they are not Zariski dense. ∎
+
+Remark. This matches CTZ (end of §8): "the set of points having integral distances from three or more fixed points" is expected to be degenerate, as predicted by Vojta's conjecture, and they do not know how to prove it. The announced logarithmic height inequality supplies exactly this, with an algorithm.

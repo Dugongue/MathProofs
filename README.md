@@ -122,3 +122,9 @@ Integer points on affine quartic del Pezzo surfaces V(q_1, q_2) in A^4 (the hard
 ### RationalDistanceProblemsAndCuboidsModuloRanks (update: integral version)
 Added: for r >= 4 integral centres containing four in general position, the integral points at integral distance from all centres are computable outright, with no rank oracle (log general type surface; conditional on the announced logarithmic height inequality and effective Siegel). Written proof, not independently audited. [Package](RationalDistanceProblemsAndCuboidsModuloRanks/)
 <!-- ratdist-int-20261207:end -->
+
+
+<!-- ratdist-r3-20261207:start -->
+### RationalDistanceProblemsAndCuboidsModuloRanks (update: integral threshold r = 3)
+Added: for any three or more distinct centres the surface governing integral points at integral distance is of log general type (A1 points over the circular points), so, conditional on the announced logarithmic height inequality and effective Siegel, those integral points are computable outright and not Zariski dense; two centres give a log Calabi-Yau surface with dense integral points over Z[i] and Z[sqrt(d)] (Corvaja-Turchet-Zannier). Integral threshold 3 versus rational threshold 4. Written proof, not independently audited. [Package](RationalDistanceProblemsAndCuboidsModuloRanks/)
+<!-- ratdist-r3-20261207:end -->
