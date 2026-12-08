@@ -325,3 +325,9 @@ A closed oriented manifold with free nilpotent fundamental group (any rank, any 
 ### TheMultiplicativeLocalSetIsTheEllipticSet
 The peripheral group of an I_n fibre of a punctured Weierstrass fibration is the HNN extension <t, b : [t, b^-1 t b] = 1> of Z^2, and the I_n local set of continuous sections is exactly its set of tree-elliptic elements of t-exponent n. For every n >= 2 the n-nodal smoothing has hyperbolic boundary loops, so sections of nodal surfaces do not transfer to I_n surfaces in general; the existence question for N >= 2 stays open. Written proof, not independently audited. [Package](TheMultiplicativeLocalSetIsTheEllipticSet/)
 <!-- multiplicative-local-set-elliptic-20261207:end -->
+
+
+<!-- selmer-third-point-cover-20261207:start -->
+### SelmersCubicCapitulationAndTheThirdPointCover
+The K3 criterion for points of Selmer's cubic over cyclic cubic fields is recast through the Jacobian. The surface is the cyclic quotient of C × C by the third-point map, and it is an E[3]-cover of the corresponding surface for E. Its fibres are controlled by trace-zero points R ∈ E(K), and capitulation groups are 𝔽₃^{rank/2} with local conditions at ramified primes. The existence question remains open. Written proof, not independently audited. [Package](SelmersCubicCapitulationAndTheThirdPointCover/)
+<!-- selmer-third-point-cover-20261207:end -->
