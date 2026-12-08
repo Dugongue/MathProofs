@@ -8322,3 +8322,9 @@ For every integer ρ ≥ 1, Hilbert's tenth problem over entire functions on C²
 ### CoefficientComputableWitnessesForAnalyticHilbertTenth
 Hilbert's tenth problem over entire functions of two variables (constants z_j, e^{2 pi i z_j}) with witnesses restricted to computable Taylor coefficient sequences is Sigma^0_4-complete, settling the gap left by the witness-effectivity ladder (Sigma^0_3-hard, in Sigma^0_4). Key tools: coefficient-computable equals computable on every compact polydisc, and a limit-gluing lemma that turns Delta^0_2 line data into coefficient-computable functions. Written proof, not independently audited. [Package](CoefficientComputableWitnessesForAnalyticHilbertTenth/)
 <!-- coef-computable-witnesses-20261207:end -->
+
+
+<!-- pell-divisibility-sign-20261207:start -->
+### DivisibilityConditionsAndTheSignBarrierForPellTori
+For Pell tori of one shape over k[z], divisibility between integer linear forms in the indices costs no fibre dimension (Chebyshev divisibility plus the torus group law), so the least undecidable fibre dimension is bounded by the unknown count for polynomial equations with free linear divisibilities. These divisibilities are sign-blind, and no conjunction of fixed-point conditions and Chebyshev divisibilities on one index can force it to be non-negative. Fibre dimension 2 with same-shape tori and divisibilities stays decidable under the existing hypotheses; going below 9 unknowns remains open. Written proof, not independently audited. [Package](DivisibilityConditionsAndTheSignBarrierForPellTori/)
+<!-- pell-divisibility-sign-20261207:end -->
