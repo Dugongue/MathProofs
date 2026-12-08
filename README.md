@@ -7298,3 +7298,9 @@ For every fixed nonzero bilinear map B over the integers, Manin's bilinear syste
 ### QuadricRepresentationOverNumberRingsRealPlacesDecide
 Over the ring of integers of a fixed number field, diagonal quadric families of rank at least 4 are in NP ∩ coNP as soon as the form is isotropic at one archimedean place (so always when the field has a complex place), while for totally real fields with infinitely many inert primes some totally definite family of every rank at least 4 is NP-complete under deterministic reductions. Example: x² + b(z₁² + ⋯ + z₄²) = A is NP-complete over Z and Z[√2] and in NP ∩ coNP over Z[i]. Written proof, not independently audited. [Package](QuadricRepresentationOverNumberRingsRealPlacesDecide/)
 <!-- fld-quadok-20261207:end -->
+
+
+<!-- bil-piso-20261207:start -->
+### PolynomialIsomorphismOfManinBilinearProblems
+For every fixed nonzero bilinear map B over the integers, Manin's problem is p-isomorphic to the halting set (so all of them, and Hilbert's tenth problem, are pairwise p-isomorphic), via free padding rows k·B(u,v) − k·B(u,v) = 0 and the Berman–Hartmanis theorem; the bounded version is p-isomorphic (first-order isomorphic, given Agrawal) to SAT. The least witness size of solvable B-systems eventually exceeds every computable function; the extension-problem analogue is stated conditionally. Written proof, not independently audited. [Package](PolynomialIsomorphismOfManinBilinearProblems/)
+<!-- bil-piso-20261207:end -->
