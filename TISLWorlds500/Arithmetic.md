@@ -172,13 +172,20 @@ For general variable \(p\), deterministic polynomial-time finite-field polynomia
 
 ### A27. Principality is an exact fixed-format bridge, with a distinct complexity degree
 
-The ordinary \(\mathbb Z^{2\times2\times2}\) comparison is polynomial-time equivalent to the principal ideal decision problem for real quadratic fields in the formulation of the cited theorem. This is genuinely an arithmetic equivalence, proved using quadratic composition laws, rather than an analogy involving tensor determinants. The unbounded-dimensional congruence carrier in the earlier atlas has growing formats and does not land in that stratum.
+The ordinary \(\mathbb Z^{2\times2\times2}\) comparison is tied to principality in real quadratic orders by quadratic composition laws. This is an arithmetic link, not an analogy with tensor determinants. **Correction (December 2026).** The cited Theorem 1.7 states a polynomial-time equivalence with principality *decision* for every non-square discriminant. Its proof of the direction "comparison ≤ principality" tests the three slice ideals independently. That is sound only for fundamental discriminants, and it fails at discriminant 5832; see the packages CompactCertificatesForIntegralCubeIsomorphism and CouplingRepairForIntegralCubeIsomorphism.
 
-**Paired cases.** A polynomial classical principality test gives a polynomial classical decision on the fixed format. It yields \(H\) only if an additional reduction places the unbounded carrier into that format or otherwise returns its decisions to \(B\). [Grochow–Qiao–Stange–Sun, Theorem 1.7 and §4](https://arxiv.org/html/2611.00735v1#S4), [Bhargava, higher composition laws I](https://annals.math.princeton.edu/wp-content/uploads/annals-v159-n1-p03.pdf)
+What survives:
+- principality ≤ comparison, for all discriminants;
+- the equivalence for fundamental discriminants;
+- for every discriminant, a polynomial-time Turing reduction of the comparison to principal-ideal *search*, returning generator logarithms modulo the regulator, together with regulator computation in real quadratic orders. This is the coupled criterion of the repair package.
+
+The unbounded-dimensional congruence carrier in the earlier atlas has growing formats and does not land in that stratum.
+
+**Paired cases.** A polynomial classical algorithm for principal-ideal search with generator logarithms and for regulators gives a polynomial classical decision on the fixed format. A classical principality *decision* test alone gives this on fundamental discriminants; for the rest it is open. Either way, the decision yields \(H\) only if an additional reduction places the unbounded carrier into that format or otherwise returns its decisions to \(B\). [Grochow–Qiao–Stange–Sun, Theorem 1.7 and §4](https://arxiv.org/html/2611.00735v1#S4), [Bhargava, higher composition laws I](https://annals.math.princeton.edu/wp-content/uploads/annals-v159-n1-p03.pdf)
 
 ### A28. The quantum branch of the principality bridge
 
-Hallgren's quantum algorithm gives the stated real-quadratic principality test a quantum polynomial-time bound. Consequently a hypothetical deterministic polynomial reduction from signed ternary TI to the ordinary integral cube stratum would give a quantum polynomial-time signed decision. One can turn the decision into a bounded-error quantum one-output map by printing a fixed \(B\)-YES or \(B\)-NO. If one additionally assumes \(\mathrm P=\mathrm{BQP}\), the same hypothetical compression would imply \(H\).
+Hallgren's quantum algorithm computes regulators and solves principal-ideal search in real quadratic orders in quantum polynomial time. With the coupled criterion of CouplingRepairForIntegralCubeIsomorphism, this puts the ordinary integral cube comparison in BQP for every discriminant. The original proof of this bound, via independent slice tests, is incomplete for non-fundamental discriminants. Consequently a hypothetical deterministic polynomial reduction from signed ternary TI to the ordinary integral cube stratum would give a quantum polynomial-time signed decision. One can turn the decision into a bounded-error quantum one-output map by printing a fixed \(B\)-YES or \(B\)-NO. If one additionally assumes \(\mathrm P=\mathrm{BQP}\), the same hypothetical compression would imply \(H\).
 
 **Paired cases.** With that additional complexity equality the two premises clash with \(\neg H\). A quantum small-format algorithm without the compression supplies no bound for the variable-format seed, and the quantum bound alone is not a classical reduction. [Hallgren, Pell and principality](https://doi.org/10.1145/1206035.1206039), [Integral cube theorem](https://arxiv.org/html/2611.00735v1#S4)
 
