@@ -1,0 +1,13 @@
+Add GammaCoreAndTwoSelmerRankZero: (Gamma) by 2-descent alone, no Sha hypothesis
+
+On ELS genus-one quartics with 2-Selmer rank 0, the QS(4) core (Gamma) is decided
+by a single 2-descent with no Sha hypothesis. s = rank + dim Sha[2], so s=0 forces
+rank 0 and Sha[2]=0 unconditionally; a 2-group has 2-torsion, so Sha[2^infty]=0;
+period(E_0) | 4 puts the ELS class in Sha[2^infty], hence [E_0]=0 and E_0(Q)=J(Q)_tors
+is finite computable. The congruence filter of qs4-gamma-filter-20261207 finishes.
+Finiteness of Sha is replaced by an outright vanishing the descent verifies. s=1 is
+semi-decided; the nontrivial-Sha rank-0 case is not covered.
+
+Written proof, not independently audited. Informal mathematics.
+
+Co-Authored-By: Claude Opus 4.8 <noreply@anthropic.com>
