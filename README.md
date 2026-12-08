@@ -7172,3 +7172,10 @@ In generic fibre dimension 0 every continuous solution of a polynomial system ov
 
 The polynomial-time analogue of the Myhill collapse for Diophantine problems. Every NP set is literally the positive value set of a fixed polynomial, so p-isomorphism of all NP-complete Diophantine value sets is exactly the Berman-Hartmanis conjecture; structured encodings (bounded systems, definite quadratics in 4 unknowns via unimodular padding) are p-isomorphic to SAT unconditionally, while unary fixed-shape encodings are NP-complete only if P = NP. Written proof, not independently audited. [Package](PolynomialIsomorphismOfDiophantineEncodingsOfNP/)
 <!-- logic-iso-20261207:end -->
+
+
+<!-- logic-thr-20261207:start -->
+### FeasibleThresholdsOfDiophantineNPCompleteness
+
+NP-level analogues of the surviving partitions of undecidable Diophantine problems. NP-completeness appears at 2 unknowns and degree 2 over N, at most 4 unknowns (definite quadratics) over Z, and at 4 products for product systems over Z, far below the undecidability thresholds; over C, R and finite fields every fixed shape is in P while over Z a degree-2 fixed shape is complete. The ladder and the lower degrees carry no Diophantine content at this level. Written proof, not independently audited. [Package](FeasibleThresholdsOfDiophantineNPCompleteness/)
+<!-- logic-thr-20261207:end -->
