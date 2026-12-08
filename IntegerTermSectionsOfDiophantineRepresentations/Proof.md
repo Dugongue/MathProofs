@@ -80,9 +80,13 @@ So the first rung where NP-hardness can matter is exactly the TC⁰ frontier. Th
 
 A geometric version of the programme would say that Diophantine representations of NP-complete sets must have *special* fibres (in Campana's sense: rational, tori, abelian, Calabi–Yau and their combinations), because general-type fibres have few, Zariski-degenerate rational points (Bombieri–Lang; uniform and effective Mordell).
 
-**Proposition C.** Every S with a Diophantine representation U has a representation U' whose nonempty fibres over Q are all non-special, with the same witnesses up to a constant tuple. Polynomial-height and FTC⁰ sections transfer between U and U'.
+**Proposition C (corrected).** Every S with a Diophantine representation by a system U = 0 has a representation by a system whose nonempty fibres are all non-special, with the same witnesses up to a constant tuple. Polynomial-height and FTC⁰ sections transfer between the two.
 
-*Proof.* Fix a smooth affine curve C: G(z₁, z₂) = 0 of genus ≥ 2 with an integral point (a, b), and set U'(x, ȳ, z₁, z₂) = U(x, ȳ)² + G(z₁, z₂)². Then U'(x, ·) = 0 is V_x × C, where V_x is the fibre of U. Projection to C is a fibration onto a curve of general type, so V_x × C is not special when V_x ≠ ∅. Witnesses: (ȳ, a, b) ↦ ȳ. ∎
+*Proof.* Fix a smooth affine curve C: G(z₁, z₂) = 0 of genus ≥ 2 with an integral point (a, b), and take the system {U(x, ȳ) = 0, G(z₁, z₂) = 0}. Its fibre over x is the scheme V_x × C, where V_x is the fibre of U. Projection to C is a fibration onto a curve of general type, so V_x × C is not special when V_x ≠ ∅. Witnesses: (ȳ, a, b) ↦ ȳ. ∎
+
+*Correction to the first version.* The first version used the single equation U² + G² = 0 and called its fibre V_x × C. That is right for real, rational and integral points, but not as a complex variety: over C the fibre of U² + G² is {U + iG = 0} ∪ {U − iG = 0}, whose geometry is not that of V_x × C. The statement therefore holds for systems (equivalently, for the scheme {U = G = 0}), not for the variety of the single summed equation.
+
+*Remark.* The trick is invisible to the Zariski closure of the integral witnesses. C has finitely many integral points (Siegel), so the closure is the closure for U times a finite set. The follow-up packages EssentialFibresOfDiophantineRepresentations and EssentialFibresUnderLangVojta take that closure as the essential fibre.
 
 So "special" is not an invariant of the set or of its witness complexity. Any meaningful version must concern an *essential part* of the fibres, for example the Zariski closure of the witness set or the part of V_x not split off by factors with constant sections. Bombieri–Lang already pushes rational points of a general-type factor into finitely many fibres; that is a statement about all Diophantine sets, not about NP-hardness. No such invariant is proposed here.
 

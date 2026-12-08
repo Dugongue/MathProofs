@@ -15,7 +15,7 @@ Since NP = D, every NP set has a Diophantine representation U(x, y) with polynom
 | A2 | Every NP-complete degree contains a set with no such section | PROVED |
 | B | A section using also floor division puts S in uniform TC⁰; with multiplication and any bit access there is no term rung between AC⁰ and TC⁰ | PROVED from Hesse–Allender–Barrington and Chandra–Stockmeyer–Vishkin |
 | B3 | A FTC⁰ section of the universal NP representation would give FP ⊆ FTC⁰; ruling it out is an explicit TC⁰ lower bound for an NP search problem | PROVED reduction; lower bound OPEN |
-| C | Every Diophantine set has a representation whose nonempty fibres are all non-special (product with a genus ≥ 2 curve with an integral point), with the same witness complexity | PROVED |
+| C | Every Diophantine set has a representation by a system whose nonempty fibres are all non-special (product with a genus ≥ 2 curve with an integral point), with the same witness complexity | PROVED (corrected: holds for systems; the summed single equation U² + G² has a different complex fibre) |
 
 ## Verdict on the programme
 
