@@ -8364,3 +8364,9 @@ For the Fermat fourfold X⁴_m, deciding whether a given integral Hodge class is
 ### Existential valuations and a base-field trichotomy for H10 over one-variable function fields
 [`ExistentialValuationsAndFunctionFieldHilbertTenthTrichotomy`](ExistentialValuationsAndFunctionFieldHilbertTenthTrichotomy/README.md) — Existential definability of a valuation is the universal ignition for H10 undecidability over a one-variable function field F/K. Via Artin–Schreier, Daans' hypothesis "K[√−1] not algebraically closed" (arXiv:2512.04896) holds exactly when [K̄:K]=∞, giving a clean trichotomy: tier U (K neither real nor algebraically closed, [K̄:K]=∞) ⇒ every K-valuation of F is ∃-definable, H10 undecidable; tiers R (real closed, e.g. ℝ) and A (algebraically closed, e.g. ℂ) ⇒ Daans' engine off. The established decidable tiers over ℂ (continuous/smooth/analytic one-variable function rings) are exactly where both Daans and the t-adic mechanism of Anscombe's ℤ-largeness criterion (arXiv:2603.27612) are provably switched off — so decidability is forced by the base field, not the analytic category. Written proof, not independently audited.
 <!-- valuation-htp-trichotomy:end -->
+
+
+<!-- single-fold-n-in-z-20261207:start -->
+### SingleFoldNaturalsInsideTheIntegers
+Given single-fold representations over N, a single-fold Diophantine definition of N in Z is equivalent to single-fold representations of all c.e. subsets of Z^k, to a variety whose integer points lie bijectively over N, and to a single-fold definition of the graph of 2^x. For exponential Diophantine equations over Z the exact-count question is settled unconditionally: "exactly k solutions" is d.c.e.-complete for every k ≥ 1. A uniformly c-fold definition of N would give the polynomial case for all large k; the polynomial definition itself remains open. Written proof, not independently audited. [Package](SingleFoldNaturalsInsideTheIntegers/)
+<!-- single-fold-n-in-z-20261207:end -->
