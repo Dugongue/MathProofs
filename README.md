@@ -6855,3 +6855,9 @@ What the announced Extended Riemann Hypothesis (Alpöge and coauthor, Dec 2026, 
 ### IntegralPointsThueMahlerAndTwoUnknownComplexity
 Using the effective Siegel theorem announced by Alpöge and collaborator (December 2026, AllDegrees.Siegel), whose bound is polynomial in all inputs, S-integral points on hyperbolic affine curves, Thue equations and Thue-Mahler equations (form, constant and primes in the input) all have polynomial-size solutions, so their solvability is in NP. The package also gives an explicit Lang-Hall bound |x| <= (e max(1,|a|,|b|))^(3^(2^420)) for integral points on elliptic curves. With Manders-Adleman and Lagarias, two-unknown equations over N are NP-complete on every class avoiding genus-0 components of degree >= 3 with at most two places at infinity. Written proof, not independently audited; uses announced theorems whose full proofs are not yet public. [Package](IntegralPointsThueMahlerAndTwoUnknownComplexity/)
 <!-- m01-intnp-20261207:end -->
+
+
+<!-- curvestrata-20261207:start -->
+### UniformCountsOnCurveStrataOfProductSystems
+Instances of H_n (linear systems with n product constraints) whose solution set is a curve are isomorphic to curves of degree at most 2^n in 3n coordinates; using the uniform Mordell count announced by Alpoge and collaborator (full proof not yet public), solutions on genus >= 2 components are bounded by a function of n alone, while over Z genus-0 and genus-1 strata have unbounded finite counts. Mordellic instances have at most ack(23,3n+1) rational solutions (announced uniform Bombieri-Lang), and over Q finite-fold equals bounded-fold for families with general-type surface fibres. Written proof, not independently audited. [Package](UniformCountsOnCurveStrataOfProductSystems/)
+<!-- curvestrata-20261207:end -->
