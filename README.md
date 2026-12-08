@@ -7689,3 +7689,9 @@ For every fixed nonzero integral bilinear form B, refuting "the Manin B-system S
 ### CyclicAlgebraReductionForSpecialLinearTI (update)
 The one-query matching step (Wedderburn plus forgetting the centre) is re-checked and holds. The open case (non-cyclic Sylow subgroups of unbounded order, e.g. multiquadratic fields of growing degree) is settled by the norm-chain query of NormChainReductionForSpecialLinearTI; splitting tests remain blind there. Written proof, not independently audited. [Package](CyclicAlgebraReductionForSpecialLinearTI/)
 <!-- cyca3-20261207:end -->
+
+
+<!-- bgeq-20261207:start -->
+### BoundedGroupEquationsNilpotent
+Box-bounded solvability of systems of equations in nilpotent groups: NP-complete in a fixed Mal'cev box for every infinite f.g. nilpotent group, so the bounded P/NP-complete boundary is finite abelian versus everything else. In every non-virtually-abelian virtually nilpotent group, coefficient-free systems with fixed central right sides (compiled from feasible Manin 7.2) are NP-complete with constant-size witnesses; for finite nilpotent non-abelian groups the coefficient-free fragment with right sides in gamma_c is NP-complete. Written proof, not independently audited. [Package](BoundedGroupEquationsNilpotent/)
+<!-- bgeq-20261207:end -->
