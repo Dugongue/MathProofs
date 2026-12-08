@@ -7942,3 +7942,9 @@ How few unknowns can a fixed NP-complete Diophantine family with a single input 
 
 Over Q, structure queries for tensor isomorphism have coset-shaped yes-sets; unipotent lifting shows each one-sided query is a determinant (charge) query or is true with probability at most 6n(n-1)/H on det-1 transporters of height H, independent of query size. So search-to-decision fails in this model already in the height aspect, and real-sign or norm gadgets cannot binary-search transporter coordinates; the two-sided case is partial. OQ 1.9 remains open. Written proof, not independently audited. [Package](HeightBarrierForTensorSearchOverQ/)
 <!-- tisearch-q-20261207:end -->
+
+
+<!-- nc-d2np-20261207:start -->
+### TwoUnknownDiophantineEquationsAreNPComplete
+Every genus-0 component of a two-unknown equation with two conjugate real places at infinity (Pell type) reduces to one binary quadratic equation with Lagarias certificates; with the announced effective Siegel theorem, D_2(N) is NP-complete and D_2(Z) is in NP. D_2(Z) is NP-hard under Las Vegas reductions via divisors in classes modulo 2^k. Written proof, not independently audited. [Package](TwoUnknownDiophantineEquationsAreNPComplete/)
+<!-- nc-d2np-20261207:end -->
