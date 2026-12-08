@@ -7833,3 +7833,9 @@ In characteristic p the derivation algebra of a tensor sees a torus of its stabi
 ### OrbitClosureIntersectionInNullstellensatz
 Orbit closure intersection for every tensor tuple action of products of general or special linear groups reduces deterministically to the complex Nullstellensatz, via one-parameter subgroups with polynomial-size weights; hence TOCI and SL-product tensor OCI lie in PSPACE and in AM under GRH, and real closure intersection lies in ER. TOCI versus TI remains open; the obstruction is isolated in the continuous conjugators. Written proof, not independently audited. [Package](OrbitClosureIntersectionInNullstellensatz/)
 <!-- ocihn-20261207:end -->
+
+
+<!-- unboxns-20261207:start -->
+### UnboxedManinNullstellensatzDegree
+For every fixed nonzero integral bilinear form B, the unboxed Manin system S_phi (no solution over C when phi is unsatisfiable) has Nullstellensatz and Polynomial Calculus refutation degree Theta(deg phi) over every field of characteristic 0 (and almost every characteristic p), closing the upper bound left open in BoundedManinProofComplexity. The proof normalises by polynomial frame inverses and lifts local readouts to exact idempotents modulo local ideals. Written proof, not independently audited. [Package](UnboxedManinNullstellensatzDegree/)
+<!-- unboxns-20261207:end -->
