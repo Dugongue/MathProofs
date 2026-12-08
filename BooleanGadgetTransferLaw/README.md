@@ -85,7 +85,7 @@ This is new information at the two open decidability cases of the semilattice ru
 
 ## Where the law stops
 
-- It says nothing about upper bounds. Whether the Δ-problem is in NP is a separate question (CompactnessIsWitnessLength, companion package).
+- It says nothing about upper bounds. Whether the Δ-problem is in NP is a separate question (CompactnessIsCertificateLength, companion package).
 - A device that removes the gadget's witness set (genericity, fixed shapes, bounded concurrence) is outside Theorem 1; those drops are treated in ArchimedeanCompactnessLaw and in the concurrence packages (db9d776, 15fb9dd).
 - Over semirings with zero divisors and no strong prime ideal (finite semirings in general) the law gives nothing; this is open question 2 of ff2d8ac.
 
