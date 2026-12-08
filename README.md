@@ -307,3 +307,9 @@ The concurrence (point-degree) wall relativised to every field and domain. For e
 ### FreeNilpotentSourcesMissEveryInflexibleNilmanifold
 A Lie algebra Gysin argument shows the volume class of a nilpotent Lie algebra G dies in the cohomology of any free nilpotent algebra mapping onto it unless G is itself free nilpotent of that class. Hence manifolds with free nilpotent fundamental group have only degree 0 into every inflexible nilmanifold, for pure and mixed weight classes alike; this settles the Q_n targets and closes the free-nilpotent route to the degree set Z_{<=1}. Written proof, not independently audited. [Package](FreeNilpotentSourcesMissEveryInflexibleNilmanifold/)
 <!-- free-nilpotent-inflexible-20261207:end -->
+
+
+<!-- concurrence-wall-extensions-index:start -->
+### ConcurrenceWallExtensionsIndex
+Index of ten packages extending and correcting the concurrence-degree dichotomy (`f85aaa9`, `aa09927`, `c311205`). Corrected picture: point-degree ≤2 is a field-free AC⁰ test; point-degree ≤4 is universal over every infinite field (degree 3 open); the wall equals the parameter-free existential theory of the fraction field (none over C, R, Q_p, F_q((t)), Q^tr; H10 over number fields and Q^ab); bounded triple-point slices are decidable; conics move the wall to two; periodic configurations are Σ¹₁-complete, unconditionally over Q. Records six corrections to the base packages. Informal, not independently audited. [Package](ConcurrenceWallExtensionsIndex/)
+<!-- concurrence-wall-extensions-index:end -->
