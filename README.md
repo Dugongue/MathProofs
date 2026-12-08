@@ -7887,3 +7887,9 @@ Over Q, tensor isomorphism in every format with a side of length 2 (matrix penci
 ### CharacteristicPTorusHingeForSpecialLinearTI (update 1)
 The torus certificate (rank of the Lie-visible torus equals the dimension of a maximal toral subalgebra) is shown to be sound with no smoothness assumption, correcting an earlier remark, and the maximal toral subalgebra is computable deterministically in every characteristic (known, de Graaf-Ivanyos-Ronyai). This makes the reduction self-certifying: it answers TI_SL correctly or abstains, with no promise, and its only remaining input is a maximally split torus. Smoothness is decidable with an algebraic-independence oracle (AM cap coAM) but is not needed; the p-adic digit stall is not Artin-Schreier root finding but the same split-torus problem; determinant-constrained monomial code equivalence reduces to TI, so it is no hardness source for the residual coset search. Open Question 1.9 remains open. Written proof, not independently audited. [Package](CharacteristicPTorusHingeForSpecialLinearTI/)
 <!-- chartorus-u1-20261207:end -->
+
+
+<!-- skolem-fixed-order-corp-20261207:start -->
+### SkolemProblemAtEveryFixedOrderInCoRP
+The announced explicit first-zero bound for the Skolem problem is, for each fixed order N, a polynomial in the coefficient size; with the Bacik-Ouaknine-Worrell coRP algorithm for bounded Skolem this puts the Skolem problem of every fixed order in coRP. Consequences: zero-freeness has short Diophantine certificates (via NP = D), NP-hardness at a fixed order would give NP = coNP, and the bound's shape is optimal up to the exponent. Written proof, not independently audited. [Package](SkolemProblemAtEveryFixedOrderInCoRP/)
+<!-- skolem-fixed-order-corp-20261207:end -->
