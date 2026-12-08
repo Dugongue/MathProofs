@@ -8033,3 +8033,9 @@ If the top forms of a polynomial system satisfy N - dim V* >= R + 2 (much weaker
 ### AbsoluteShtukaRequirementsAndCandidates
 Speculative reconstruction, from announced statements only, of what an "absolute shtuka" must be: the released arithmetic BMY/Szpiro/abc constants are exactly the function-field Kodaira–Spencer constants, so the definition must give Spec O_F both a Frobenius on a self-product (for Stepanov) and an absolute derivation (for Kodaira–Spencer). Kills the λ-structure of Z alone, the Borger/Durov self-products and perfect settings; reads ψ(x) as a diagonal–Frobenius intersection on Spec Z[q] via log Φ_n(1) = Λ(n); proposes a Habiro/prismatic shtuka with Adams Frobenii and a connection satisfying Nφ_m = mφ_mN (Cartier in char p, Fontaine's relation p-adically). Written proof, not independently audited. [Package](AbsoluteShtukaRequirementsAndCandidates/)
 <!-- absolute-shtuka-requirements-20261207:end -->
+
+
+<!-- gaussian-main-terms-20261207:start -->
+### GaussianMainTermsOfThresholdCircuits
+On the Boolean cube the circle-method main term of a threshold circuit is its acceptance probability under Gaussian inputs. Composing any depth-d threshold circuit with a sign layer, or with a +-1 Hadamard layer (the most regular bottom layer possible), gives a depth-(d+1) circuit whose Gaussian main term equals the acceptance probability of the original exactly, so evaluating main terms is as hard as CAPP one layer down (for d = 2, the THR o THR frontier). The "rank dichotomy" recursion on the cube is the known regularity-lemma plus invariance-principle method; no new count was obtained. Written proof, not independently audited. [Package](GaussianMainTermsOfThresholdCircuits/)
+<!-- gaussian-main-terms-20261207:end -->
