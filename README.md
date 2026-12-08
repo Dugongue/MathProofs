@@ -6669,3 +6669,9 @@ The announced explicit abc inequality over number fields (Alpöge and coauthor, 
 
 Fixed-base exponential Diophantine equations: with constant coefficients and linear exponents every solution set is an effective finite union of cosets, conditional on the announced effective subspace theorem, and unconditionally when the bases generate a group of rank at most 2 (so Skolem is decidable for rank-2 root groups); quadratic exponents encode multiplication and are undecidable. Applied to Pell tori over polynomial rings: equations at split points alone never give undecidability, so any undecidability below fibre dimension 11 must come from the ramified points. Written proof, not independently audited. [Package](FixedBaseExponentialEquationsAndPellToriDecidability/)
 <!-- fbexp-20261207:end -->
+
+
+<!-- c-pellerh-20261207:start -->
+### ProductPellArtinHypothesisFromAnnouncedERH
+Writes the deduction, from the announced extended Riemann hypothesis for Dedekind zeta functions (Alpöge and coauthor, Dec 2026, released without proof), of the Artin-type hypothesis (H) on which the repository's decision procedure for product × Pell systems pq = αr + βt, r² − dt² = 1 (non-Lucas branches) depended. The bad events are two central Frobenius elements in the Kummer fields K(ζ_q, ε^{1/q}), these fields are disjoint from each other and from the Frobenius field, and Hooley's sieve gives the exact density (|C(τ)|/[M:Q])·∏(1 − 1/(q(q−1))) > 0; so those systems are decidable conditionally on the announced ERH. The earlier totally-real/CM ERH does not suffice. Written proof, not independently audited. [Package](ProductPellArtinHypothesisFromAnnouncedERH/)
+<!-- c-pellerh-20261207:end -->
