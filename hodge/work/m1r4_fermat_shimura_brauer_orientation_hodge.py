@@ -14,6 +14,8 @@ from itertools import product
 from fractions import Fraction
 import sympy as sp
 from sympy import Matrix, Rational, gcd, isprime, factorint, legendre_symbol, Symbol
+from sympy.polys.matrices import DomainMatrix
+from sympy.polys.domains import QQ
 
 
 # =============================================================================
@@ -394,8 +396,11 @@ def centralizer_dim_with_conjugates(projs, g_mat):
                         row[k * n + j] -= P[i, k]
                 if any(x != 0 for x in row):
                     rows.append(row)
-    M_sys = Matrix(rows)
-    nullity = n * n - M_sys.rank()
+    # Exact rational rank via SymPy DomainMatrix over QQ (100% exact, orders of magnitude faster)
+    dm = DomainMatrix.from_Matrix(Matrix(rows)).convert_to(QQ)
+    # Row-reduce via rref() and count pivot columns
+    _, pivots = dm.rref()
+    nullity = n * n - len(pivots)
     return nullity
 
 
