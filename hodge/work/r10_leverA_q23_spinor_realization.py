@@ -460,8 +460,8 @@ def verify_mechanism_A3():
         sq_flag = sp.sqrt(det_q8).is_integer
         c_q8 = {p: normalized_clifford_invariant(q8, p) for p in places}
         print(f"  U(1,3) space h_{{1,3}} = {label}: det(q8)={det_q8} (square={sq_flag}), c_p(q8)={c_q8}")
-        if h13 == [1, -1, -1, -1]:
-            # Check if c_p(q8) == (-3, -2)_p = (-1, -1)_p!
+        if h13 == [1, -1, -1, -2]:
+            # Check that c_p(q8) == (-3, -2)_p (ramified at {2, inf}, matching D = H_Q!)
             assert sq_flag and c_q8 == d_syms
 
     # 4. Verify HODGE WEIGHTS of Spin(2,6) half-spinor S^+ under the signature-(2,6) Hodge cocharacter
