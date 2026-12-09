@@ -533,7 +533,7 @@ def part3_ktheory_witness(R_Y):
     # 3c. Verify the 2x2 Vandermonde determinant used in the proof of sum |m_j| >= 6
     b1, b2 = sp.symbols("b1 b2")
     V2 = sp.Matrix([[b1, b2], [b1 ** 2, b2 ** 2]])
-    assert sp.factor(V2.det()) == b1 * b2 * (b2 - b1)
+    assert sp.expand(V2.det() - b1 * b2 * (b2 - b1)) == 0
     print("  [OK] Minimality theorem verified: M_+ >= 3 and M_- >= 3 => sum |m_j| >= 6 (sharp at xi_0)")
 
     # 3d. Exact Fourier-Mukai bundle ranks: chi(O(D_r + m*h)) / Pf(h) = R(m^2)
@@ -630,7 +630,7 @@ def part4_rank2_descent():
         if S == 2:
             D = math.gcd(abs(d1), abs(d2))
             if D == 0:
-                return False
+                return True
             sp1, sp2 = (s1 // 2) % 2, (s2 // 2) % 2
             t1, t2 = (d1 // D) % 2, (d2 // D) % 2
             return (sp1, sp2) != (t1, t2)
