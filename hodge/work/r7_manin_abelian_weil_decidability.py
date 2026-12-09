@@ -46,29 +46,24 @@ t, q = symbols('t q')
 def gottsche_abelian_hilb_series(max_n):
     """
     Generating function sum_{n>=0} P(A^{[n]}, t) q^n for an abelian surface A
-    (Gottsche 1990): prod_{k>=1} (1 + t^{2k-1} q^k)^4 / ((1 - t^{2k-2} q^k)(1 - t^{2k} q^k))
-    Wait: for A^{[n]}, b_0=1, b_1=4, b_2=6, b_3=4, b_4=1.
+    with Betti numbers (1, 4, 6, 4, 1) (Gottsche 1990):
+    prod_{k>=1} ((1 + t^{2k-1} q^k)^4 (1 + t^{2k+1} q^k)^4) / ((1 - t^{2k-2} q^k)(1 - t^{2k} q^k)^6 (1 - t^{2k+2} q^k))
     """
-    # Compute truncated power series in q up to q^{max_n}
     coeffs = [sp.Integer(0)] * (max_n + 1)
     coeffs[0] = sp.Integer(1)
     for k in range(1, max_n + 1):
-        # Multiply by (1 + t^{2k-1} q^k)^4
-        num = [sp.Integer(1), 4 * t**(2*k - 1), 6 * t**(4*k - 2), 4 * t**(6*k - 3), t**(8*k - 4)]
-        new_c = [sp.Integer(0)] * (max_n + 1)
-        for i in range(max_n + 1):
-            if coeffs[i] == 0:
-                continue
-            for j, c_num in enumerate(num):
-                if i + j * k <= max_n:
-                    new_c[i + j * k] = expand(new_c[i + j * k] + coeffs[i] * c_num)
-        coeffs = new_c
-        # Divide by (1 - t^{2k-2} q^k)
-        for i in range(k, max_n + 1):
-            coeffs[i] = expand(coeffs[i] + coeffs[i - k] * t**(2*k - 2))
-        # Divide by (1 - t^{2k} q^k)
-        for i in range(k, max_n + 1):
-            coeffs[i] = expand(coeffs[i] + coeffs[i - k] * t**(2*k))
+        # Multiply by (1 + t^{2k-1} q^k)^4 and (1 + t^{2k+1} q^k)^4
+        for deg in [2*k - 1, 2*k + 1]:
+            for _ in range(4):
+                for i in range(max_n, k - 1, -1):
+                    if coeffs[i - k] != 0:
+                        coeffs[i] = expand(coeffs[i] + coeffs[i - k] * t**deg)
+        # Divide by (1 - t^{2k-2} q^k) (1 - t^{2k} q^k)^6 (1 - t^{2k+2} q^k)
+        for deg, mult in [(2*k - 2, 1), (2*k, 6), (2*k + 2, 1)]:
+            for _ in range(mult):
+                for i in range(k, max_n + 1):
+                    if coeffs[i - k] != 0:
+                        coeffs[i] = expand(coeffs[i] + coeffs[i - k] * t**deg)
     return coeffs
 
 def kummer_poincare_poly(n, hilb_coeffs):
