@@ -5,6 +5,9 @@ Continuous multi-worker literature search (arXiv & Hexagon) and mathematical cro
 ## Reports
 
 - [MASTER_CROSSOVER_SYNTHESIS.md](MASTER_CROSSOVER_SYNTHESIS.md)
+- [p1_l1_reverse_math_alg_geom.md](p1_l1_reverse_math_alg_geom.md)
+- [p1_l3_manin_bilinear_map_extension_decidability.md](p1_l3_manin_bilinear_map_extension_decidability.md)
+- [p1_l4_ganz_r_equivalence_h10_varieties.md](p1_l4_ganz_r_equivalence_h10_varieties.md)
 - [w1_weil_sixfolds_monodromy_crossover.md](w1_weil_sixfolds_monodromy_crossover.md)
 - [w2_derived_secant_parity_crossover.md](w2_derived_secant_parity_crossover.md)
 - [w2_l1_non_diagonal_fano_grassmannian_weil.md](w2_l1_non_diagonal_fano_grassmannian_weil.md)
