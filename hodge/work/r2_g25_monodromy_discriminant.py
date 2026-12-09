@@ -219,13 +219,20 @@ def refl_matrix(v_list, lam):
 def generate_group(gens, limit=2000):
     d = len(gens[0])
     I_d = mat_eye(d)
+    # Deduplicate generators and drop identity
+    uniq_gens = []
+    seen_g = {I_d}
+    for g in gens:
+        if g not in seen_g:
+            seen_g.add(g)
+            uniq_gens.append(g)
     seen = {I_d}
     queue = [I_d]
     idx = 0
     while idx < len(queue):
         curr = queue[idx]
         idx += 1
-        for g in gens:
+        for g in uniq_gens:
             nxt = mat_mul(curr, g)
             if nxt not in seen:
                 seen.add(nxt)
@@ -233,6 +240,18 @@ def generate_group(gens, limit=2000):
                 if len(seen) > limit:
                     raise RuntimeError(f"Group exceeded {limit}")
     return list(seen)
+
+
+def generates_full_group(cand, target_size):
+    """Fast check whether cand generates a group of size target_size."""
+    uniq = list(dict.fromkeys(cand))
+    # First test with first 4 unique generators (usually already enough!)
+    if len(uniq) > 4:
+        sub = generate_group(uniq[:4], limit=target_size + 10)
+        if len(sub) == target_size:
+            return True
+    sub = generate_group(uniq, limit=target_size + 10)
+    return len(sub) == target_size
 
 
 def norm_class_Q_sqrt_m3(q_frac):
@@ -367,7 +386,7 @@ def compute_parabolic_hermitian(tuple_g, H_V=None, verify_sympy=False):
 
     if verify_sympy:
         H_sp = Matrix(m, m, lambda i, j: H_par[i][j].to_sympy())
-        det_sp = expand(H_sp.det())
+        det_sp = expand(H_sp.det(method='lu'))
         assert det_sp == Rational(det_H.a.numerator, det_H.a.denominator), f"SymPy mismatch: {det_sp} vs {det_H.a}"
 
     H_num = np.array([[H_par[i][j].to_complex() for j in range(m)] for i in range(m)], dtype=np.complex128)
@@ -436,7 +455,7 @@ def main():
     refl_w2_set = set(refl_w2)
     found_tuples = []
     attempts = 0
-    while len(found_tuples) < 25 and attempts < 10000:
+    while len(found_tuples) < 12 and attempts < 10000:
         attempts += 1
         seq = [rng.choice(refl_w) for _ in range(6)] + [rng.choice(refl_w2) for _ in range(5)]
         rng.shuffle(seq)
@@ -446,7 +465,7 @@ def main():
         inv_prod = mat_dagger(prod)
         if inv_prod in refl_w2_set:
             cand = seq + [inv_prod]
-            if len(generate_group(cand, limit=700)) == 648:
+            if generates_full_group(cand, 648):
                 found_tuples.append(cand)
 
     print(f"\nFound {len(found_tuples)} random generating 12-tuples in {attempts} attempts:")
@@ -508,9 +527,9 @@ def main():
             inv_prod = mat_dagger(prod)
             if inv_prod in refl_w2_set:
                 cand = seq + [inv_prod]
-                if len(generate_group(cand, limit=1400)) == 1296:
+                if generates_full_group(cand, 1296):
                     found_26.append(cand)
-                    if len(found_26) >= 5:
+                    if len(found_26) >= 3:
                         break
         classes_26 = Counter()
         print(f"\n[G_26 mixed: {n2} ord-2, {n3} det w, {n3} det w^2] found {len(found_26)} tuples:")

@@ -9,6 +9,7 @@ Automated multi-agent mathematical research notes, obstruction theorems, and Sym
 - [agent2_weil_cycles.md](reports/agent2_weil_cycles.md)
 - [agent3_secant_realization.md](reports/agent3_secant_realization.md)
 - [agent4_logic_obstructions.md](reports/agent4_logic_obstructions.md)
+- [r2_a2_derived_weil_eightfolds.md](reports/r2_a2_derived_weil_eightfolds.md)
 - [r2_a4_ganz_variational_hodge_loci.md](reports/r2_a4_ganz_variational_hodge_loci.md)
 
 ## Symbolic Verification Scripts (`work/`)

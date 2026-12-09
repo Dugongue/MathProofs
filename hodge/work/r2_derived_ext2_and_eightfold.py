@@ -62,11 +62,15 @@ def section_2_codim2_grr_and_ext2():
     t = symbols("t")
 
     # Series expansion of td(N)^(-1) = ((1 - e^{-al})/al) * ((1 - e^{-be})/be)
+    z = symbols("z")
+
     def inv_td_1(x, order=7):
-        return sp.series((1 - exp(-x)) / x, x, 0, order).removeO()
+        s_z = sp.series((1 - exp(-z)) / z, z, 0, order).removeO()
+        return s_z.subs(z, x)
 
     def centered_1(x, order=7):
-        return sp.series(2 * sinh(x / 2) / x, x, 0, order).removeO()
+        s_z = sp.series(2 * sinh(z / 2) / z, z, 0, order).removeO()
+        return s_z.subs(z, x)
 
     inv_td_2 = expand(inv_td_1(al * t, 7) * inv_td_1(be * t, 7))
     cent_2 = expand(centered_1(al * t, 7) * centered_1(be * t, 7))
@@ -167,6 +171,38 @@ def section_2_codim2_grr_and_ext2():
         coeff = expand(K_series.coeff(t, dimZ))
         ci_val = sp.factor(coeff.subs({al: d1, be: d2}) * d1 * d2)
         print(f"  A_{g}: chi(i_* O_Z, i_* O_Z) = int_A [ {ci_val} ]")
+
+    print("\n2.6 Unconditional Trace-Obstruction Lower Bound on ext^2_A(i_* O_Z, i_* O_Z)")
+    print("    for smooth ample complete intersections Z = (m1*Theta) cap (m2*Theta) subset A_g (D=1):")
+    print(f"  {'g':>2} | {'(m1,m2)':>7} | {'h0(K_Z)':>10} | {'h1(N)':>6} | {'h2(N)':>8} | {'LB ext^2(O_Z)':>14} | {'codom(sigma)':>12} | {'Blowup?':>8}")
+    print("  " + "-" * 84)
+    for g in [4, 6, 8]:
+        codom = int(binomial(2 * g, g - 2))
+        for (m1, m2) in [(1, 2), (2, 2), (2, 3), (3, 3)]:
+            # h^0(Z, O_Z(m1 + m2)) from Koszul resolution
+            h0_KZ = (m1 + m2)**g - m1**g - m2**g + 1 - g + int(binomial(g, 2))
+            if m1 == m2:
+                h1_N = 2 * 2 * int(binomial(g, 2))
+                if g >= 5:
+                    h2_N = 2 * 2 * int(binomial(g, 3))
+                else:
+                    # g = 4 (surface Z): h^2(Z, O_Z(m)) = h^0(Z, O_Z(m)) = m^4 - 2 + 2*g
+                    h2_N = 2 * (m1**4 - 2 + 2 * g)
+            else:
+                # m1 < m2
+                h1_N = 2 * int(binomial(g, 2))
+                if g >= 5:
+                    h2_N = 2 * int(binomial(g, 3))
+                else:
+                    # g = 4: h^2(O_Z(m1)) = h^0(O_Z(m2)), h^2(O_Z(m2)) = h^0(O_Z(m1))
+                    h0_m1 = m1**4 - 1 + g
+                    h0_m2 = m2**4 - (m2 - m1)**4 - 1 + g
+                    h2_N = h0_m1 + h0_m2
+            # Unconditional spectral sequence lower bound:
+            # E_inf^{0,2} >= max(0, h^0(K_Z) - h^2(N)), E_inf^{1,1} = h^1(N)
+            lb_ext2 = max(0, h0_KZ - h2_N) + h1_N
+            blowup = "NO-GO" if lb_ext2 > codom else "survives"
+            print(f"  {g:>2} | ({m1},{m2})   | {h0_KZ:>10} | {h1_N:>6} | {h2_N:>8} | {lb_ext2:>14} | {codom:>12} | {blowup:>8}")
 
 
 def section_3_hochschild_obstruction_ranks():
