@@ -15,6 +15,7 @@ Automated multi-agent mathematical research notes, obstruction theorems, and Sym
 - [r11_a4_ordinary_cm_lift_escape.md](reports/r11_a4_ordinary_cm_lift_escape.md)
 - [r12_a4_exotic_surface_hu_witt_and_hdg_split.md](reports/r12_a4_exotic_surface_hu_witt_and_hdg_split.md)
 - [r13_a4_serre_tate_rm_trapping.md](reports/r13_a4_serre_tate_rm_trapping.md)
+- [r14_a4_revmath_arithmetic_hodge_lifting.md](reports/r14_a4_revmath_arithmetic_hodge_lifting.md)
 - [r2_a1_g25_nonsplit_sixfolds.md](reports/r2_a1_g25_nonsplit_sixfolds.md)
 - [r2_a2_derived_weil_eightfolds.md](reports/r2_a2_derived_weil_eightfolds.md)
 - [r2_a3_ganz_manin_chow_integral_hodge.md](reports/r2_a3_ganz_manin_chow_integral_hodge.md)
