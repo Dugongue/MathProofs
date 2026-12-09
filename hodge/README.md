@@ -11,6 +11,7 @@ Automated multi-agent mathematical research notes, obstruction theorems, and Sym
 - [agent4_logic_obstructions.md](reports/agent4_logic_obstructions.md)
 - [r10_a1_leverA_q23_spinor_and_spin26.md](reports/r10_a1_leverA_q23_spinor_and_spin26.md)
 - [r10_a2_brauer_twisted_and_prym_dt4.md](reports/r10_a2_brauer_twisted_and_prym_dt4.md)
+- [r10_a3_nodal_defect_and_h3nr_A6.md](reports/r10_a3_nodal_defect_and_h3nr_A6.md)
 - [r10_a4_supersingular_weil_escape.md](reports/r10_a4_supersingular_weil_escape.md)
 - [r11_a1_leverA_b3_nonsplit_sixfold_hodge.md](reports/r11_a1_leverA_b3_nonsplit_sixfold_hodge.md)
 - [r11_a2_homogeneous_fano_weil_scan.md](reports/r11_a2_homogeneous_fano_weil_scan.md)
