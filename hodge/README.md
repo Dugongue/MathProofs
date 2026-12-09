@@ -22,6 +22,7 @@ Automated multi-agent mathematical research notes, obstruction theorems, and Sym
 - [r4_a4_effective_cone_and_rc_hodge.md](reports/r4_a4_effective_cone_and_rc_hodge.md)
 - [r5_a2_d2_integrality_and_smoothing.md](reports/r5_a2_d2_integrality_and_smoothing.md)
 - [r5_a4_cancellation_and_sp_cone.md](reports/r5_a4_cancellation_and_sp_cone.md)
+- [r6_a4_weil_calibration_rigidity.md](reports/r6_a4_weil_calibration_rigidity.md)
 
 ## Symbolic Verification Scripts (`work/`)
 
