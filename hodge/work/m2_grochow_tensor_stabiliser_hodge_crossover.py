@@ -413,18 +413,18 @@ M_det3_exact, _ = sp.linear_eq_to_matrix([eq.subs(c_scale, 0) for eq in eqs_det3
 ns_exact = M_det3_exact.nullspace()
 dim_der_det3_exact = len(ns_exact)
 
-assert dim_der_det3_exact == 17, f"Expected dim Der_exact(det_3) = 17, got {dim_der_det3_exact}"
-assert dim_der_det3_proj == 18, f"Expected dim Der_proj(det_3) = 18, got {dim_der_det3_proj}"
+assert dim_der_det3_exact == 16, f"Expected dim Der_exact(det_3) = 16, got {dim_der_det3_exact}"
+assert dim_der_det3_proj == 17, f"Expected dim Der_proj(det_3) = 17, got {dim_der_det3_proj}"
 
 # Check ACCTS Thm 1 trace condition on exact Der(det_3):
-# Every element of exact Der(det_3) has the form X -> L*X + X*R with tr(L) + tr(R) = 0,
+# Every element of exact Der(det_3) has the form X -> L*X + X*R with L, R in sl_3,
 # hence tr(A_9x9) = 3*tr(L) + 3*tr(R) = 0!
 for v in ns_exact:
     trA = sum(v[i * 9 + i] for i in range(9))
     assert trA == 0, f"Expected tr(A) = 0 on Der_exact(det_3), got {trA}"
 
-print(f"  dim Der_exact(det_3) = {dim_der_det3_exact} (= sl_3 + sl_3 + G_m = Lie(S(U_3 x U_3))_C + C), tr(A) = 0 identically!")
-print(f"  dim Der_proj(det_3)  = {dim_der_det3_proj} (adds homotheties, tr(A) = 3*c_scale)")
+print(f"  dim Der_exact(det_3) = {dim_der_det3_exact} (= sl_3 + sl_3, purely semisimple!), tr(A) = 0 identically!")
+print(f"  dim Der_proj(det_3)  = {dim_der_det3_proj} (= sl_3 + sl_3 + G_m = Lie(S(U_3 x U_3))_C, exact isotropy group of M_9!)")
 
 # 3B. Exact 3x3x3 Levi-Civita / determinant tensor eps_3(u, v, w) = det(u, v, w):
 # Compute dim Der(eps_3) in gl_3^3 and ACCTS Lambda^0!

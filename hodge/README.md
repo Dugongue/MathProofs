@@ -26,6 +26,7 @@ Automated multi-agent mathematical research notes, obstruction theorems, and Sym
 - [c4r3_r6_4term_complexes_and_singular_surfaces.md](reports/c4r3_r6_4term_complexes_and_singular_surfaces.md)
 - [m1_manin_bilinear_hodge_crossover.md](reports/m1_manin_bilinear_hodge_crossover.md)
 - [m3_revmath_weihrauch_hodge_grand_map.md](reports/m3_revmath_weihrauch_hodge_grand_map.md)
+- [m4_adams_archimedean_zp_hodge_crossover.md](reports/m4_adams_archimedean_zp_hodge_crossover.md)
 - [r10_a1_leverA_q23_spinor_and_spin26.md](reports/r10_a1_leverA_q23_spinor_and_spin26.md)
 - [r10_a2_brauer_twisted_and_prym_dt4.md](reports/r10_a2_brauer_twisted_and_prym_dt4.md)
 - [r10_a3_nodal_defect_and_h3nr_A6.md](reports/r10_a3_nodal_defect_and_h3nr_A6.md)
