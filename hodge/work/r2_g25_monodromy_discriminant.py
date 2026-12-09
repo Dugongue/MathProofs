@@ -385,8 +385,10 @@ def compute_parabolic_hermitian(tuple_g, H_V=None, verify_sympy=False):
     assert det_H.b == 0, f"det(H_par) not rational! {det_H}"
 
     if verify_sympy:
+        from sympy.polys.domains import QQ
         H_sp = Matrix(m, m, lambda i, j: H_par[i][j].to_sympy())
-        det_sp = expand(H_sp.det(method='lu'))
+        K_dom = QQ.algebraic_field(sqrt(-3))
+        det_sp = expand(K_dom.to_sympy(H_sp.to_DM(K_dom).det()))
         assert det_sp == Rational(det_H.a.numerator, det_H.a.denominator), f"SymPy mismatch: {det_sp} vs {det_H.a}"
 
     H_num = np.array([[H_par[i][j].to_complex() for j in range(m)] for i in range(m)], dtype=np.complex128)
