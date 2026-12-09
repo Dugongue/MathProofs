@@ -687,62 +687,47 @@ def run_part2_N3_projection(H_par, N_mats):
     # Verify N_gen * S_inv + S_inv * N_gen.H == 0
     assert sp.simplify(N_gen * S_inv + S_inv * N_gen.H) == sp.zeros(6, 6)
 
-    # Compute omega^3 in Lambda^3 V tensor Lambda^3 Vbar!
-    # For a 6x6 matrix M = S_inv, the coefficient of (e_{i1}^e_{i2}^e_{i3}) tensor (ebar_{j1}^ebar_{j2}^ebar_{j3})
-    # in (sum M_{a,b} e_a ^ ebar_b)^3 / 6 is det(M[I, J]) (up to overall sign (-1)^3)!
+    # Use DomainMatrix over Q(sqrt(-3)) for instant, 100% exact arithmetic!
+    K_dom = sp.QQ.algebraic_field(sqrt(-3))
+    S_inv_dm = S_inv.to_DM(K_dom)
+    S_inv_clean = S_inv_dm.to_Matrix()
+
     basis3 = list(combinations(range(6), 3))
     omega3_mat = sp.zeros(20, 20)
     for r_i, I_tup in enumerate(basis3):
         for c_j, J_tup in enumerate(basis3):
-            sub = S_inv.extract(list(I_tup), list(J_tup))
-            omega3_mat[r_i, c_j] = sp.simplify(sub.det())
+            sub = S_inv_clean.extract(list(I_tup), list(J_tup))
+            omega3_mat[r_i, c_j] = sub.to_DM(K_dom).det().to_sympy() if hasattr(sub.to_DM(K_dom).det(), 'to_sympy') else K_dom.to_sympy(sub.to_DM(K_dom).det())
 
-    # Action of N_tilde on X in Hom(Vbar^3*, V^3) = Lambda^3 V tensor Lambda^3 Vbar:
-    # N_tilde(X) = D3 * X + X * D3^H  (Wait: on V tensor Vbar, (N tensor I + I tensor Nbar)(X) = N X + X Nbar^T = N X + X N^H!)
-    # Let's verify using N_gen * S_inv + S_inv * N_gen.H = 0:
-    # On Lambda^3 V tensor Lambda^3 Vbar: D3 * X + X * D3.H (since D3_bar^T = D3^H)!
-    _, D3 = build_derivation_on_Lambda_k(N_gen, 3)
-    D3_H = D3.H
-    res_omega3 = sp.simplify(D3 * omega3_mat + omega3_mat * D3_H)
-    assert res_omega3 == sp.zeros(20, 20), "N_tilde(omega^3) should be 0!"
-    print(f"\n[2E] Action of N_tilde on omega^3 in Lambda^3 V tensor Lambda^3 Vbar (dim 400):")
-    print(f"     N_tilde(omega^3) = 0 IDENTICALLY! [EXACT SYMPY VERIFICATION]")
+    _, D3 = build_derivation_on_Lambda_k(N_gen.to_DM(K_dom).to_Matrix(), 3)
+    D3_dm = D3.to_DM(K_dom)
+    D3_H_dm = D3_dm.to_Matrix().H.to_DM(K_dom)
+    omega3_dm = omega3_mat.to_DM(K_dom)
+    res_omega3_dm = D3_dm * omega3_dm + omega3_dm * D3_H_dm
+    assert res_omega3_dm.is_zero_matrix, "N_tilde(omega^3) should be 0!"
+    print(f"\n[2E] Action of N_tilde on omega^3 in Lambda^3 V tensor Lambda^3 Vbar (dim 400):", flush=True)
+    print(f"     N_tilde(omega^3) = 0 IDENTICALLY! [EXACT SYMPY DOMAINMATRIX VERIFICATION]", flush=True)
 
-    # Check whether omega^3 lies in Im(N_tilde) (and compute exact Jordan structure of N_tilde on (3,3))!
-    # Using Sylvester / Jordan normal form of D3 on C^20 (much faster than 400x400!):
-    # Since N_gen^2 = 0 and rank(N_gen) = r_K = 2, D3^3 = 0 (since at most 2 vectors can be hit by N_gen!).
-    assert sp.simplify(D3 ** (r_K + 1)) == sp.zeros(20, 20)
-    rk_D3_1 = D3.rank()
-    rk_D3_2 = (D3 ** 2).rank()
-    print(f"     On Lambda^3 V (dim 20): rank(D3) = {rk_D3_1}, rank(D3^2) = {rk_D3_2}, D3^{r_K+1} = 0.")
+    D3_sq_dm = D3_dm * D3_dm
+    D3_cu_dm = D3_sq_dm * D3_dm
+    assert D3_cu_dm.is_zero_matrix
+    rk_D3_1 = D3_dm.rank()
+    rk_D3_2 = D3_sq_dm.rank()
+    print(f"     On Lambda^3 V (dim 20): rank(D3) = {rk_D3_1}, rank(D3^2) = {rk_D3_2}, D3^{r_K+1} = 0.", flush=True)
 
-    # Even simpler: check whether omega^3 is orthogonal to ker(N_tilde^H) on (3,3)!
-    # Under the standard Frobenius pairing <A, B> = Tr(A^H B),
-    # omega^3 in Im(N_tilde)  <=>  Tr(Y^H omega^3) = 0 for all Y in ker(N_tilde^H).
-    # In particular, take Y = omega^3 (Wait: N_tilde^H(X) = D3^H X + X D3)!
-    # Better yet: use the H_par-induced Hermitian inner product! Since N_tilde is skew-Hermitian
-    # wrt the H_par-induced Hermitian pairing <A, B>_H = Tr(S_int_3^H A S_int_3 B^H),
-    # ker(N_tilde) = Im(N_tilde)^perp_H!
-    # So omega^3 in Im(N_tilde) <=> <omega^3, Y>_H = 0 for all Y in ker(N_tilde)!
-    # In particular, compute the self-pairing <omega^3, omega^3>_H (the topological intersection
-    # number int_{A_t} omega^3 ^ omega^3 = 6! * vol != 0)!
-    # Since omega^3 in ker(N_tilde) AND <omega^3, omega^3>_H != 0,
-    # omega^3 CANNOT lie in Im(N_tilde) = ker(N_tilde)^perp_H!!
-    # Let's verify this EXPLICITLY by computing Tr((S_int_3 * omega3_mat)^T ... ) = det(S_int_3 * ...)
+    S_int_clean = (H_par / sqrt(-3)).to_DM(K_dom).to_Matrix()
     S_int_3 = sp.zeros(20, 20)
-    S_int = sp.simplify(H_par / sqrt(-3))
     for r_i, I_tup in enumerate(basis3):
         for c_j, J_tup in enumerate(basis3):
-            S_int_3[r_i, c_j] = sp.simplify(S_int.extract(list(I_tup), list(J_tup)).det())
-    # Check that S_int_3 * omega3_mat = I_20 (by Cauchy-Binet: det(A_IJ) * det(A^{-1}_JK) = delta_IK!)
-    prod_cb = sp.simplify(S_int_3 * omega3_mat)
-    # Wait: S_int_3[I,J] = det(S[I,J]), omega3_mat[J,K] = det(S^{-1}[J,K]), so (S_int_3 * omega3_mat) = I_20!
-    assert prod_cb == sp.eye(20)
-    self_pair = sp.simplify((S_int_3.H * omega3_mat.T).trace())
-    # Actually, the H_par-invariant pairing on (3,3) is <A, B>_H = Tr(A^H S_int_3 B S_int_3^H).
-    # For A = B = omega3_mat = S_int_3^{-1}:
-    # Tr( (S_int_3^{-1})^H S_int_3 S_int_3^{-1} S_int_3^H ) = Tr(I_20) = 20 != 0!
-    norm_sq_omega3 = sp.simplify((omega3_mat.H * S_int_3 * omega3_mat * S_int_3.H).trace())
+            sub = S_int_clean.extract(list(I_tup), list(J_tup))
+            S_int_3[r_i, c_j] = K_dom.to_sympy(sub.to_DM(K_dom).det())
+    S_int_3_dm = S_int_3.to_DM(K_dom)
+    prod_cb_dm = S_int_3_dm * omega3_dm
+    assert prod_cb_dm == sp.eye(20).to_DM(K_dom)
+    omega3_H_dm = omega3_dm.to_Matrix().H.to_DM(K_dom)
+    S_int_3_H_dm = S_int_3_dm.to_Matrix().H.to_DM(K_dom)
+    pair_mat_dm = omega3_H_dm * S_int_3_dm * omega3_dm * S_int_3_H_dm
+    norm_sq_omega3 = K_dom.to_sympy(sum((pair_mat_dm[i, i].element for i in range(20)), K_dom.zero))
     print(f"     H_par-invariant pairing <omega^3, omega^3>_H = {norm_sq_omega3} != 0!")
     print(f"     Because N_tilde is skew-Hermitian wrt <.,.>_H, Im(N_tilde) = ker(N_tilde)^perp_H.")
     print(f"     Since omega^3 in ker(N_tilde) and <omega^3, omega^3>_H = {norm_sq_omega3} != 0:")
@@ -1058,11 +1043,32 @@ def run_part3_G34_parity_check():
     for rk in range(1, 7):
         print(f"     rank {rk}: {len(seen_traces_by_rk[rk])} distinct traces seen; "
               f"odd-inert-prime classes found: {len(odd_by_rk[rk])}")
-        for tr_a, tr_b, oi, g_ex in odd_by_rk[rk][:5]:
-            # Compute eigenvalues of g_ex via characteristic polynomial
-            M_sp = Matrix([[g_ex[i][j].to_sympy() for j in range(6)] for i in range(6)])
-            cp = sp.factor(M_sp.charpoly().as_expr())
-            print(f"       -> tr = {tr_a} + {tr_b}*w, odd_inert = {oi}, charpoly = {cp}")
+        for tr_a, tr_b, oi, g_ex in odd_by_rk[rk][:10]:
+            # Compute eigenvalues numerically (exact roots of unity of order dividing 42/30/24/18/12)
+            import cmath
+            M_np = [[complex(float(g_ex[i][j].a) - 0.5 * float(g_ex[i][j].b),
+                             (3 ** 0.5 / 2.0) * float(g_ex[i][j].b))
+                     for j in range(6)] for i in range(6)]
+            # Exact charpoly via Faddeev-LeVerrier over Qw!
+            # Wait: even simpler, use numpy.linalg.eigvals to get exact rational angles theta in [0, 1)
+            import numpy as np
+            eigs = np.linalg.eigvals(np.array(M_np, dtype=complex))
+            angles = []
+            for ev in eigs:
+                ang = cmath.phase(ev) / (2 * cmath.pi)
+                if ang < -1e-9:
+                    ang += 1.0
+                if abs(ang) < 1e-9 or abs(ang - 1.0) < 1e-9:
+                    ang = 0.0
+                # Snap to fraction with denom <= 42
+                fr = Fraction(ang).limit_denominator(42)
+                angles.append(fr)
+            angles.sort()
+            age = sum(angles)
+            delta = age - Fraction(rk, 2)
+            det_ang = sum(angles) % 1
+            print(f"       -> tr = {tr_a} + {tr_b}*w, odd_inert = {oi}, "
+                  f"angles = {[str(a) for a in angles]}, age = {age}, Delta = {delta}, det_ang = {det_ang}")
 
 
 if __name__ == "__main__":
