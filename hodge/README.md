@@ -13,6 +13,7 @@ Automated multi-agent mathematical research notes, obstruction theorems, and Sym
 - [b3_padic_lifting_and_witness.md](reports/b3_padic_lifting_and_witness.md)
 - [c1_audit_z2_and_hodge_delta.md](reports/c1_audit_z2_and_hodge_delta.md)
 - [c2_audit_ganz3_and_charge_descent.md](reports/c2_audit_ganz3_and_charge_descent.md)
+- [c4_audit_load_bearing_claims.md](reports/c4_audit_load_bearing_claims.md)
 - [r10_a1_leverA_q23_spinor_and_spin26.md](reports/r10_a1_leverA_q23_spinor_and_spin26.md)
 - [r10_a2_brauer_twisted_and_prym_dt4.md](reports/r10_a2_brauer_twisted_and_prym_dt4.md)
 - [r10_a3_nodal_defect_and_h3nr_A6.md](reports/r10_a3_nodal_defect_and_h3nr_A6.md)

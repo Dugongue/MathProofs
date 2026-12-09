@@ -489,27 +489,25 @@ print(f"(Omega_+ ^ Omega_-) / (omega^6 / 6!) = {ratio_vol}")
 
 # Mukai pairing on A_6: <u, v> = int u^v ^ v where (u^v)_{2k} = (-1)^k u_{2k}
 # For Omega_+, Omega_- (degree 6, k = 3): <Omega_+, Omega_-> = (-1)^3 * int(Omega_+ ^ Omega_-) = -vol_Omega_pm
-# For e^{i*omega}, e^{-i*omega}: (e^{i*omega})^v = e^{-i*omega}, so
-# <e^{i*omega}, e^{-i*omega}> = int e^{-i*omega} ^ e^{-i*omega} = int e^{-2i*omega}
-#                             = (-2*I)^6 / 6! * int(omega^6) = -64 * vol_omega6_over_6fact
+# For e^{q*eta*omega}, e^{-q*eta*omega} (q in Q^x, eta = sqrt(-delta)):
+# (e^{q*eta*omega})^v = e^{-q*eta*omega}, so
+# <e^{q*eta*omega}, e^{-q*eta*omega}> = int e^{-2*q*eta*omega}
+#                                     = (-2*q*eta)^6 / 6! * int(omega^6)
+#                                     = -64 * q^6 * delta^3 * vol_omega6_over_6fact
+q_s = symbols('q', real=True, nonzero=True)
 mukai_Omega = -vol_Omega_pm
-mukai_exp = (-2*I)**6 * vol_omega6_over_6fact
+mukai_exp = (-2*q_s*eta_s)**6 * vol_omega6_over_6fact
 ratio_mukai = simplify(mukai_Omega / mukai_exp)
-print(f"<Omega_+, Omega_-> / <e^(i*omega), e^(-i*omega)> = {ratio_mukai}")
-# Check: ratio_mukai = 1 / (262144 * delta^9 * det_K(H_K))
-# Modulo N_{K/Q}(K^x): 262144 = 512^2 (square), delta^9 = delta * (delta^4)^2,
-# AND delta = N_{K/Q}(sqrt(-delta)) IS A NORM from K = Q(sqrt(-delta))!
-# Wait: delta = N(eta) = eta * (-eta) = delta in N_{K/Q}(K^x)!
-# So 262144 * delta^9 in N_{K/Q}(K^x) ALWAYS!
-# Therefore:
-#   <Omega_+, Omega_-> / <e^(i*omega), e^(-i*omega)> == 1 / det_K(H_K) == det_K(H_K)  (mod N_{K/Q}(K^x))!
-expected_ratio = 1 / (sp.Integer(512)**2 * delta_s**9 * h1*h2*h3*h4*h5*h6)
+print(f"<Omega_+, Omega_-> / <e^(q*eta*omega), e^(-q*eta*omega)> = {ratio_mukai}")
+# Check: ratio_mukai = 1 / (262144 * q^6 * delta^12 * det_K(H_K))
+# Modulo N_{K/Q}(K^x): 262144 * q^6 * delta^12 = (512 * q^3 * delta^6)^2 is a RATIONAL SQUARE!
+expected_ratio = 1 / ((sp.Integer(512) * q_s**3 * delta_s**6)**2 * h1*h2*h3*h4*h5*h6)
 assert simplify(ratio_mukai - expected_ratio) == 0
-print("EXACT IDENTITY VERIFIED:")
-print("  <Omega_+, Omega_-> / <e^(i*omega), e^(-i*omega)> = 1 / (512^2 * delta^9 * det_K(H_K))")
-print("  Since 512^2 and delta = N_{K/Q}(sqrt(-delta)) both lie in N_{K/Q}(K^x):")
+print("EXACT IDENTITY VERIFIED (for ALL K = Q(sqrt(-delta)) and ALL q in Q^x):")
+print("  <Omega_+, Omega_-> / <e^(q*eta*omega), e^(-q*eta*omega)> = 1 / ((512 * q^3 * delta^6)^2 * det_K(H_K))")
+print("  Since (512 * q^3 * delta^6)^2 is a RATIONAL SQUARE (hence in N_{K/Q}(K^x)):")
 print("  For ANY c, c' in K^x (making s_++ + s_-- and s_+- + s_-+ Q-rational):")
-print("    <c*Omega_+, bar(c)*Omega_-> / <c'*e^(i*omega), bar(c')*e^(-i*omega)>")
+print("    <c*Omega_+, bar(c)*Omega_-> / <c'*e^(q*eta*omega), bar(c')*e^(-q*eta*omega)>")
 print("      == det_K(H_K)  (mod N_{K/Q}(K^x))!")
 print("\nFor a Markman-type K-secant tensor product Phi^H(v_1 boxtimes v_2) on X x X_hat")
 print("  (where v_j = c_j e^{i*theta_j} + bar(c_j) e^{-i*theta_j} on 3-folds X_1, X_2):")
