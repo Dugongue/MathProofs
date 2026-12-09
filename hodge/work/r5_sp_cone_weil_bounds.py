@@ -284,13 +284,15 @@ def verify_weil_cones_explicit(n):
         print(f"                 |c|/M(Z_Weil) = {ratio_Z_Weil} == rho_SP({n})  [SATURATES dSP^{{{n},{n}}}!]")
     else:
         # For n = 4, verify symbolically via the exact SVD/eigenvalue representation
-        # and the explicit polynomial expansion of Delta^4!
-        lams = sp.symbols("l1:5", positive=True)
-        # Dual witness WP check: prod(l_j) + prod(1-l_j) >= 2 * prod(sqrt(l_j(1-l_j)))
+        # Parameterize l_j = a_j^2 / (a_j^2 + b_j^2) in (0,1) with a_j, b_j > 0:
+        a_syms = sp.symbols("a1:5", positive=True)
+        b_syms = sp.symbols("b1:5", positive=True)
+        lams = [a ** 2 / (a ** 2 + b ** 2) for a, b in zip(a_syms, b_syms)]
+        # Dual witness WP check: prod(l_j) + prod(1-l_j) - 2*prod(sqrt(l_j(1-l_j))) == (prod(a)-prod(b))^2 / prod(a^2+b^2) >= 0
         lhs = sp.prod(lams) + sp.prod([1 - l for l in lams])
         rhs = 2 * sp.prod([sp.sqrt(l * (1 - l)) for l in lams])
         diff_sq = sp.simplify(lhs - rhs)
-        expected_sq = (sp.sqrt(sp.prod(lams)) - sp.sqrt(sp.prod([1 - l for l in lams]))) ** 2
+        expected_sq = (sp.prod(a_syms) - sp.prod(b_syms)) ** 2 / sp.prod([a ** 2 + b ** 2 for a, b in zip(a_syms, b_syms)])
         assert sp.simplify(diff_sq - expected_sq) == 0
 
         # Check Z_Weil coefficients for n = 4:
@@ -332,15 +334,15 @@ def verify_computable_period_family():
     assert cond_11 == 0, f"(1,1) condition failed: {cond_11}"
 
     # Self-intersection: P^2 = 2*(p12*p21 - p11*p22)
-    P_sq = sp.simplify(2 * (p12 * p21 - p11 * p22))
-    assert P_sq == -2 * N ** 2 * (u ** 2 + v ** 2)
+    P_sq = sp.factor(2 * (p12 * p21 - p11 * p22))
+    assert sp.simplify(P_sq - (-2 * N ** 2 * (u ** 2 + v ** 2))) == 0
 
     # For primitive class gamma_e (u=1, v=0): gamma_e^2 = -2*N^2, gamma_e . H = 0, H^2 = 2
     gamma_sq = P_sq.subs({u: 1, v: 0})
-    D_sq = sp.simplify(gamma_sq + 2 * M ** 2)
-    D_Q_sq = sp.simplify(m ** 2 * gamma_sq + 2 * M ** 2)
-    assert D_sq == 2 * (M ** 2 - N ** 2)
-    assert D_Q_sq == 2 * (M ** 2 - m ** 2 * N ** 2)
+    D_sq = sp.factor(gamma_sq + 2 * M ** 2)
+    D_Q_sq = sp.factor(m ** 2 * gamma_sq + 2 * M ** 2)
+    assert sp.simplify(D_sq - 2 * (M ** 2 - N ** 2)) == 0
+    assert sp.simplify(D_Q_sq - 2 * (M ** 2 - m ** 2 * N ** 2)) == 0
 
     print(f"  (1,1) Hodge condition:  -i*tau*p11 + i*p12 + tau*p21 - p22 = {cond_11}")
     print(f"  Off-diagonal P^2:       {P_sq}")

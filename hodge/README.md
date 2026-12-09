@@ -18,6 +18,7 @@ Automated multi-agent mathematical research notes, obstruction theorems, and Sym
 - [r3_a4_chern_bilinear_decidability.md](reports/r3_a4_chern_bilinear_decidability.md)
 - [r4_a2_spin88_pure_spinor_weil.md](reports/r4_a2_spin88_pure_spinor_weil.md)
 - [r4_a4_effective_cone_and_rc_hodge.md](reports/r4_a4_effective_cone_and_rc_hodge.md)
+- [r5_a4_cancellation_and_sp_cone.md](reports/r5_a4_cancellation_and_sp_cone.md)
 
 ## Symbolic Verification Scripts (`work/`)
 
