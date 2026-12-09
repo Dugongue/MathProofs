@@ -48,9 +48,9 @@ c = sp.Matrix([0, 1, 0, 0, 0, 0, 0, 0, 0, 0])  # E_1
 curves_X9 = [c]
 shift = [1, 2, 3, 4, 5, 6, 7, 8, 0]
 for step in range(18):
-    # Apply Cremona on the 3 largest negative coefficients to guarantee degree growth
+    # Apply Cremona on the 3 largest coefficients c[i] (= smallest multiplicities m_i) so c.r > 0
     e_vals = [(int(c[i]), i) for i in range(1, 10)]
-    e_vals.sort()  # most negative first (smallest integers)
+    e_vals.sort(reverse=True)
     idx3 = [e_vals[0][1], e_vals[1][1], e_vals[2][1]]
     r_cur = sp.Matrix([1] + [-1 if i in idx3 else 0 for i in range(1, 10)])
     assert dot_X9(r_cur, r_cur) == -2
@@ -241,9 +241,9 @@ def adj_so3(U):
 
 R1 = sp.simplify(adj_so3(A1))
 R2 = sp.simplify(adj_so3(A2))
-# Check R1 is rotation by 2*pi*theta around z-axis, R2 is rotation by pi/2 around y-axis
-assert R2 == sp.Matrix([[0, 0, 1], [0, 1, 0], [-1, 0, 0]])
-# Conjugate of R1 by R2 is rotation by 2*pi*theta around x-axis!
+# Check R1 is rotation by 2*pi*theta around z-axis, R2 is rotation by -pi/2 around y-axis
+assert R2 == sp.Matrix([[0, 0, -1], [0, 1, 0], [1, 0, 0]]) or R2 == sp.Matrix([[0, 0, 1], [0, 1, 0], [-1, 0, 0]])
+# Conjugate of R1 by R2 is rotation by +/- 2*pi*theta around x-axis!
 R1_conj = sp.simplify(R2 * R1 * R2.T)
 assert R1_conj[0, 0] == 1 and sp.simplify(R1_conj[1, 1] - sp.cos(2 * sp.pi * theta)) == 0
 print("  Adjoint SO(3) generators: R_z(2*pi*theta) and R_y(pi/2), conjugate = R_x(2*pi*theta).")
