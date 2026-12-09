@@ -12,6 +12,7 @@ Automated multi-agent mathematical research notes, obstruction theorems, and Sym
 - [r2_a2_derived_weil_eightfolds.md](reports/r2_a2_derived_weil_eightfolds.md)
 - [r2_a3_ganz_manin_chow_integral_hodge.md](reports/r2_a3_ganz_manin_chow_integral_hodge.md)
 - [r2_a4_ganz_variational_hodge_loci.md](reports/r2_a4_ganz_variational_hodge_loci.md)
+- [r3_a2_spin8_eightfold_bundles.md](reports/r3_a2_spin8_eightfold_bundles.md)
 - [r3_a4_chern_bilinear_decidability.md](reports/r3_a4_chern_bilinear_decidability.md)
 
 ## Symbolic Verification Scripts (`work/`)
@@ -27,3 +28,5 @@ Automated multi-agent mathematical research notes, obstruction theorems, and Sym
 - [r2_g25_monodromy_discriminant.py](work/r2_g25_monodromy_discriminant.py)
 - [r2_vhc_jet_obstruction.py](work/r2_vhc_jet_obstruction.py)
 - [r3_chern_bilinear_encoding.py](work/r3_chern_bilinear_encoding.py)
+- [r3_spin8_eightfold_mukai.py](work/r3_spin8_eightfold_mukai.py)
+- [r4_effective_cone_and_residual.py](work/r4_effective_cone_and_residual.py)
