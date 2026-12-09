@@ -29,6 +29,7 @@ Automated multi-agent mathematical research notes, obstruction theorems, and Sym
 - [r7_a4_eta_null_subvarieties.md](reports/r7_a4_eta_null_subvarieties.md)
 - [r8_a2_schottky_and_linfty_obstruction.md](reports/r8_a2_schottky_and_linfty_obstruction.md)
 - [r8_a4_eta_null_smoothing_and_n34.md](reports/r8_a4_eta_null_smoothing_and_n34.md)
+- [r9_a4_witt_tate_hodge_lifting.md](reports/r9_a4_witt_tate_hodge_lifting.md)
 
 ## Symbolic Verification Scripts (`work/`)
 
@@ -53,6 +54,7 @@ Automated multi-agent mathematical research notes, obstruction theorems, and Sym
 - [r5_d2_integrality_and_smoothing.py](work/r5_d2_integrality_and_smoothing.py)
 - [r5_g33_discriminants.py](work/r5_g33_discriminants.py)
 - [r5_g33_explore.py](work/r5_g33_explore.py)
+- [r5_g33_knapsack.py](work/r5_g33_knapsack.py)
 - [r5_g33_mu3_scan.py](work/r5_g33_mu3_scan.py)
 - [r5_sp_cone_weil_bounds.py](work/r5_sp_cone_weil_bounds.py)
 - [r5_threefold_bilinear_and_exterior.py](work/r5_threefold_bilinear_and_exterior.py)
