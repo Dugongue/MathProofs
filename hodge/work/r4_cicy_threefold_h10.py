@@ -290,11 +290,16 @@ def check_fourfold_nogo():
                         return (x, y)
             return None
 
-    # Test Case 1 (solvable & unsolvable)
-    sol1 = solve_d1_d2_fourfold(3, [6, -10, 0], {(0, 1): -7, (0, 2): 15, (1, 2): -10})
+    # Test Case 1 (solvable & unsolvable): construct from x=[2, -5, 0], y=[3, 2, 5]
+    x_true, y_true = [2, -5, 0], [3, 2, 5]
+    a_diag = [x_true[i] * y_true[i] for i in range(3)]
+    a_off = {(i, j): x_true[i] * y_true[j] + x_true[j] * y_true[i] for i, j in combinations(range(3), 2)}
+    sol1 = solve_d1_d2_fourfold(3, a_diag, a_off)
     assert sol1 is not None
     print("Fourfold Case 1 (alpha_ii != 0) solvable test passed:", sol1)
-    sol1_no = solve_d1_d2_fourfold(3, [6, -10, 0], {(0, 1): -7, (0, 2): 15, (1, 2): -11})
+    a_off_bad = dict(a_off)
+    a_off_bad[(1, 2)] += 1
+    sol1_no = solve_d1_d2_fourfold(3, a_diag, a_off_bad)
     assert sol1_no is None
     print("Fourfold Case 1 unsolvable test passed.")
 

@@ -18,6 +18,7 @@ Automated multi-agent mathematical research notes, obstruction theorems, and Sym
 - [r3_a3_threefold_cubic_and_ihc.md](reports/r3_a3_threefold_cubic_and_ihc.md)
 - [r3_a4_chern_bilinear_decidability.md](reports/r3_a4_chern_bilinear_decidability.md)
 - [r4_a2_spin88_pure_spinor_weil.md](reports/r4_a2_spin88_pure_spinor_weil.md)
+- [r4_a3_cicy_threefold_unprojected_h10.md](reports/r4_a3_cicy_threefold_unprojected_h10.md)
 - [r4_a4_effective_cone_and_rc_hodge.md](reports/r4_a4_effective_cone_and_rc_hodge.md)
 - [r5_a2_d2_integrality_and_smoothing.md](reports/r5_a2_d2_integrality_and_smoothing.md)
 - [r5_a4_cancellation_and_sp_cone.md](reports/r5_a4_cancellation_and_sp_cone.md)
@@ -43,3 +44,4 @@ Automated multi-agent mathematical research notes, obstruction theorems, and Sym
 - [r4_spin88_mukai_orbits.py](work/r4_spin88_mukai_orbits.py)
 - [r5_d2_integrality_and_smoothing.py](work/r5_d2_integrality_and_smoothing.py)
 - [r5_sp_cone_weil_bounds.py](work/r5_sp_cone_weil_bounds.py)
+- [r6_weil_calibration_face.py](work/r6_weil_calibration_face.py)
