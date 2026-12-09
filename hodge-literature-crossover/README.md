@@ -30,5 +30,7 @@ Continuous multi-worker literature search (arXiv & Hexagon) and mathematical cro
 - [w_l1_periods_grothendieck_kz_decidability.md](w_l1_periods_grothendieck_kz_decidability.md)
 - [w_l1_weihrauch_periods_picard_computability.md](w_l1_weihrauch_periods_picard_computability.md)
 - [w_l2_kollar_voisin_benoist_cycle_smoothing.md](w_l2_kollar_voisin_benoist_cycle_smoothing.md)
+- [w_l2_real_cycles_benoist_wittenberg_real_weil.md](w_l2_real_cycles_benoist_wittenberg_real_weil.md)
+- [w_l3_llv_first_relations_og6_og10_ti.md](w_l3_llv_first_relations_og6_og10_ti.md)
 - [w_l4_proof_mining_witness_degree_bounds.md](w_l4_proof_mining_witness_degree_bounds.md)
 - [w_l4_sharp_ominimality_effective_cdk_hodge_loci.md](w_l4_sharp_ominimality_effective_cdk_hodge_loci.md)
