@@ -17,6 +17,7 @@ Continuous multi-worker literature search (arXiv & Hexagon) and mathematical cro
 - [w3_l4_effective_cones_positivity_ihc.md](w3_l4_effective_cones_positivity_ihc.md)
 - [w3_lagrangian_calibration_crossover.md](w3_lagrangian_calibration_crossover.md)
 - [w4_arithmetic_padic_logic_crossover.md](w4_arithmetic_padic_logic_crossover.md)
+- [w4_l1_higher_genus_prym_and_brauer_transfer_audit.md](w4_l1_higher_genus_prym_and_brauer_transfer_audit.md)
 - [w4_l2_lefschetz_b_shimura_curves_kuga_satake.md](w4_l2_lefschetz_b_shimura_curves_kuga_satake.md)
 - [w4_l3_equivariant_prym_dt4_kummer_cy4_audit.md](w4_l3_equivariant_prym_dt4_kummer_cy4_audit.md)
 - [w4_l4_hermitian_mumford_perry_ss_surfaces.md](w4_l4_hermitian_mumford_perry_ss_surfaces.md)
