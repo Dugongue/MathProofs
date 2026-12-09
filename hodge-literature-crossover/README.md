@@ -7,6 +7,8 @@ Continuous multi-worker literature search (arXiv & Hexagon) and mathematical cro
 - [MASTER_CROSSOVER_SYNTHESIS.md](MASTER_CROSSOVER_SYNTHESIS.md)
 - [w1_weil_sixfolds_monodromy_crossover.md](w1_weil_sixfolds_monodromy_crossover.md)
 - [w2_derived_secant_parity_crossover.md](w2_derived_secant_parity_crossover.md)
+- [w2_l1_non_diagonal_fano_grassmannian_weil.md](w2_l1_non_diagonal_fano_grassmannian_weil.md)
 - [w2_l2_ordinary_cm_canonical_lift_bounds.md](w2_l2_ordinary_cm_canonical_lift_bounds.md)
+- [w2_l4_g33_g34_kudla_millson_su33.md](w2_l4_g33_g34_kudla_millson_su33.md)
 - [w3_lagrangian_calibration_crossover.md](w3_lagrangian_calibration_crossover.md)
 - [w4_arithmetic_padic_logic_crossover.md](w4_arithmetic_padic_logic_crossover.md)
