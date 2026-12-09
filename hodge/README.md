@@ -1,0 +1,20 @@
+# Hodge Conjecture Research Programme (Weil Classes, Obstructions & Symbolic Certificates)
+
+Automated multi-agent mathematical research notes, obstruction theorems, and SymPy verification scripts focused on the Hodge Conjecture — specifically generic abelian varieties of Weil type, auxiliary $n$-fold criteria, secant-sheaf semiregularity, and effective/computable Hodge complexity.
+
+## Reports
+
+- [MASTER_SYNTHESIS.md](reports/MASTER_SYNTHESIS.md)
+- [agent1_literature_audit.md](reports/agent1_literature_audit.md)
+- [agent2_weil_cycles.md](reports/agent2_weil_cycles.md)
+- [agent3_secant_realization.md](reports/agent3_secant_realization.md)
+- [agent4_logic_obstructions.md](reports/agent4_logic_obstructions.md)
+
+## Symbolic Verification Scripts (`work/`)
+
+- [audit_fano_realization.py](work/audit_fano_realization.py)
+- [audit_secant_sheaves.py](work/audit_secant_sheaves.py)
+- [audit_semiregularity_nogo.py](work/audit_semiregularity_nogo.py)
+- [audit_weil_projector.py](work/audit_weil_projector.py)
+- [auxiliary_nfold_and_covers.py](work/auxiliary_nfold_and_covers.py)
+- [discriminant_compensation.py](work/discriminant_compensation.py)
