@@ -288,7 +288,8 @@ def part4_computable_period_picard_rank_reversal():
     J_1 = sp.Matrix([[0, -1], [1, 0]])
     assert J_y**2 == -sp.eye(2)
     diff = sp.simplify(J_y - J_1)
-    assert sp.solve([diff[0, 1], diff[1, 0]], y) == [(1,)]
+    sol_y = sp.solve([diff[0, 1], diff[1, 0]], y, dict=True)
+    assert sol_y == [{y: 1}], f"Unexpected sol_y: {sol_y}"
 
     # Verify Picard rank rho(A_n) recovers ran(f)
     ranks = {}
