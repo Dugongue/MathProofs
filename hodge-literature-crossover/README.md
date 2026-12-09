@@ -17,3 +17,4 @@ Continuous multi-worker literature search (arXiv & Hexagon) and mathematical cro
 - [w3_lagrangian_calibration_crossover.md](w3_lagrangian_calibration_crossover.md)
 - [w4_arithmetic_padic_logic_crossover.md](w4_arithmetic_padic_logic_crossover.md)
 - [w4_l2_lefschetz_b_shimura_curves_kuga_satake.md](w4_l2_lefschetz_b_shimura_curves_kuga_satake.md)
+- [w4_l4_hermitian_mumford_perry_ss_surfaces.md](w4_l4_hermitian_mumford_perry_ss_surfaces.md)
