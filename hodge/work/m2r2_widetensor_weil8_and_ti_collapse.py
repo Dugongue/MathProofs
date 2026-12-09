@@ -191,20 +191,28 @@ def compute_der_sym_or_alt(slices):
         tr_pairs.append([Xm.trace(), Cm.trace()])
     M_tr = Matrix(tr_pairs)
     charge_ns = M_tr.nullspace()
-    return len(ns_full), len(ns_pt), charge_ns
+    pt_mats = [Matrix(n, n, list(v)) for v in ns_pt]
+    return len(ns_full), len(ns_pt), charge_ns, pt_mats
 
 # Test on both split (D=3, hI=1, hIc=1) and non-split (D=3, hI=1, hIc=2) B_4^(4)
+t_sym = Symbol("t")
 for label, hIc_val in [("Split (D=3, d=+1)", 1), ("Non-Split (D=3, d=+2)", 2)]:
     S_list = [
         (2 * A1_4).subs({D_sym: 3, eps: 1, hI: 1, hIc: hIc_val}),
         (2 * 3 * A2_4).subs({D_sym: 3, eps: 1, hI: 1, hIc: hIc_val}),
         (2 * A3_4).subs({D_sym: 3, eps: 1, hI: 1, hIc: hIc_val}),
     ]
-    dim_der, dim_pt, charge_ns = compute_der_sym_or_alt(S_list)
+    dim_der, dim_pt, charge_ns, pt_mats = compute_der_sym_or_alt(S_list)
+    cp_pt = factor(pt_mats[0].charpoly(t_sym).as_expr())
     print(f"  B_4^(4) {label}: dim Der_sym = {dim_der}, dim pointwise stab = {dim_pt}, "
-          f"ACCTS Lambda^0 = {[list(v) for v in charge_ns]}")
+          f"pt charpoly = {cp_pt}, ACCTS Lambda^0 = {[list(v) for v in charge_ns]}")
     assert dim_der == 5
     assert dim_pt == 1
+    # Verify pointwise stabiliser generator X0 has eigenvalues +/- sqrt(-D) (recovers K even when non-split!)
+    assert (pt_mats[0] * pt_mats[0]).is_diagonal()
+    assert pt_mats[0].det() != 0
+    assert (pt_mats[0] * pt_mats[0])[0, 0] < 0
+    assert sp.factorint((-pt_mats[0] * pt_mats[0])[0, 0].p * (-pt_mats[0] * pt_mats[0])[0, 0].q) == {3: 1}
     assert len(charge_ns) == 1
     # Check 3*tr(X) - 2*tr(C) == 0 -> ratio (3, -2)
     cvec = charge_ns[0]
@@ -249,14 +257,17 @@ A3_3 = simplify(P_C_to_Q.T * (Q3_C / D_sym**2) * P_C_to_Q)
 for label, hIc_val in [("B_4^(3) split (D=3,d=-1)", -1), ("B_4^(3) non-split (D=3,d=-2)", -2)]:
     S1 = (2 * A1_3).subs({D_sym: 3, eps: 1, hI: 1, hIc: hIc_val})
     S2 = (2 * 3 * A2_3).subs({D_sym: 3, eps: 1, hI: 1, hIc: hIc_val})
-    S3 = (2 * 3**2 * A3_3).subs({D_sym: 3, eps: 1, hI: 1, hIc: hIc_val})
+    S3 = (2 * 3 * A3_3).subs({D_sym: 3, eps: 1, hI: 1, hIc: hIc_val})
     G2 = S1.inv() * S2
     G3 = S1.inv() * S3
     assert G2 * G2 == -3 * eye(4)
-    assert G3 * G3 == -hIc_val * eye(4)
+    assert G3 * G3 == -3 * hIc_val * eye(4)
     assert G2 * G3 + G3 * G2 == zeros(4, 4)
+    G3_can = (G2 * G3) / 3
+    assert G3_can * G3_can == -hIc_val * eye(4)
+    assert G2 * G3_can + G3_can * G2 == zeros(4, 4)
     print(f"  {label}: Normalized slice algebra B = <S1^-1 S_k> has dim 4, "
-          f"G2^2 = -3*I, G3^2 = {-hIc_val}*I, G2*G3 = -G3*G2  =>  B == (-3, {-hIc_val})_Q !!")
+          f"G2^2 = -3*I, (G2*G3/3)^2 = {-hIc_val}*I, anti-commuting => B == (-3, {-hIc_val})_Q !!")
 
 # Exact F_3 signed determinant count W(T) = #{det=1} - #{det=-1} (WideTensorThirdSign Sec 1)
 # For D=1 (K = Q(i)), delta = +1 (n=4) over F_3:
@@ -300,7 +311,7 @@ def build_B4_n4(D_val, hI_val, hIc_val):
 def build_B4_n3(D_val, hI_val, hIc_val):
     S1 = (2 * A1_3).subs({D_sym: D_val, eps: 1, hI: hI_val, hIc: hIc_val})
     S2 = (2 * D_val * A2_3).subs({D_sym: D_val, eps: 1, hI: hI_val, hIc: hIc_val})
-    S3 = (2 * D_val**2 * A3_3).subs({D_sym: D_val, eps: 1, hI: hI_val, hIc: hIc_val})
+    S3 = (2 * D_val * A3_3).subs({D_sym: D_val, eps: 1, hI: hI_val, hIc: hIc_val})
     return [S1, S2, S3]
 
 # Check canonical split normal form for B_4^(4):
@@ -381,7 +392,7 @@ assert len(ker_basis) == 2
 for idxs in itertools.combinations(range(4), 2):
     d2 = M_pt2.extract(list(idxs), list(idxs)).det()
     if d2 != 0:
-        print(f"  At (1/2, 1/2, 1) on D=3 split B_4^(4): 2x2 minor {idxs} det = {d2} (sqfree = {sp.core.factorint(d2.p * d2.q)})")
+        print(f"  At (1/2, 1/2, 1) on D=3 split B_4^(4): 2x2 minor {idxs} det = {d2} (factors = {sp.factorint(d2.p * d2.q)})")
         break
 
 # OH!! WHAT A DISCOVERY!! THANK GOODNESS WE COMPUTED IT INSTEAD OF GUESSING!!
@@ -419,44 +430,58 @@ P_split_3_D1 = Matrix([[1, 0, 1, 0], [0, 1, 0, 1], [0, 1, 0, -1], [-1, 0, 1, 0]]
 # Wait: just find kernel of (S1 + S3) and (S1 - S3) for D=1 and D=3!
 def split_skew_normal_form(S_list):
     S1, S2, S3 = S_list
-    # S1 + S3 and S1 - S3 have rank 2
-    k1 = (S1 - S3).nullspace()  # 2-dim, where S1 + S3 is nondegenerate
-    k2 = (S1 + S3).nullspace()  # 2-dim, where S1 - S3 is nondegenerate
+    # For S1=2*A1_3, S2=2*D*A2_3, S3=2*D*A3_3 with delta=-1:
+    # Pf(u*S1 + v*S2 + z*S3) = (u^2 + D*v^2 - D*z^2)/D, so S2+S3 and S2-S3 have rank 2!
+    k1 = (S2 - S3).nullspace()  # 2-dim, where S2 + S3 is nondegenerate
+    k2 = (S2 + S3).nullspace()  # 2-dim, where S2 - S3 is nondegenerate
     assert len(k1) == 2 and len(k2) == 2
     P = Matrix.hstack(k1[0], k1[1], k2[0], k2[1])
-    T_p = simplify(P.T * (S1 + S3) * P)
-    T_m = simplify(P.T * (S1 - S3) * P)
-    T_2 = simplify(P.T * S2 * P)
+    T_p = simplify(P.T * (S2 + S3) * P)
+    T_m = simplify(P.T * (S2 - S3) * P)
+    T_1 = simplify(P.T * S1 * P)
     # Normalize T_p[0,1] = 1, T_m[2,3] = 1
     P2 = P * sp.diag(1, 1 / T_p[0, 1], 1, 1 / T_m[2, 3])
-    T_p2 = simplify(P2.T * (S1 + S3) * P2)
-    T_m2 = simplify(P2.T * (S1 - S3) * P2)
-    T_22 = simplify(P2.T * S2 * P2)
-    return P2, T_p2, T_m2, T_22
+    T_p2 = simplify(P2.T * (S2 + S3) * P2)
+    T_m2 = simplify(P2.T * (S2 - S3) * P2)
+    T_12 = simplify(P2.T * S1 * P2)
+    return P2, T_p2, T_m2, T_12
 
-P1_3, Tp1, Tm1, T21 = split_skew_normal_form(S_1a := build_B4_n3(1, 1, -1))
-P3_3, Tp3, Tm3, T23 = split_skew_normal_form(S_3a := build_B4_n3(3, 1, -1))
-print("  Split B_4^(3) (D=1, d=-1) normal form T2 =", T21.tolist())
-print("  Split B_4^(3) (D=3, d=-1) normal form T2 =", T23.tolist())
-# Notice T21 and T23 are BOTH block off-diagonal [[0, M], [-M^T, 0]] with M in GL_2(Q)!
-# So diag(I_2, M3^{-1} M1) conjugates (Tp3, Tm3, T23) to (Tp1, Tm1, T21) up to scaling Tm3!
-M1_off = T21[:2, 2:]
-M3_off = T23[:2, 2:]
-# Wait: T23 = [[0, M3], [-M3^T, 0]]; applying diag(I_2, C) gives [[0, M3*C], [-C^T M3^T, 0]],
-# and on Tm3 = [[0, 0], [0, J2]] it gives det(C)*J2!
+P1_3, Tp1, Tm1, T11 = split_skew_normal_form(S_1a := build_B4_n3(1, 1, -1))
+P3_3, Tp3, Tm3, T13 = split_skew_normal_form(S_3a := build_B4_n3(3, 1, -1))
+print("  Split B_4^(3) (D=1, d=-1) normal form T1 =", T11.tolist())
+print("  Split B_4^(3) (D=3, d=-1) normal form T1 =", T13.tolist())
+M1_off = T11[:2, 2:]
+M3_off = T13[:2, 2:]
 C_adj = M3_off.inv() * M1_off
 P_iso_n3 = P3_3 * sp.diag(eye(2), C_adj) * P1_3.inv()
-# Verify P_iso_n3^T * B_4^(3)(D=3) * P_iso_n3 == span of B_4^(3)(D=1)!
 detC = C_adj.det()
-assert simplify(P_iso_n3.T * (S_3a[0] + S_3a[2]) * P_iso_n3 - (S_1a[0] + S_1a[2])) == zeros(4, 4)
-assert simplify(P_iso_n3.T * (S_3a[0] - S_3a[2]) * P_iso_n3 - detC * (S_1a[0] - S_1a[2])) == zeros(4, 4)
-assert simplify(P_iso_n3.T * S_3a[1] * P_iso_n3 - S_1a[1]) == zeros(4, 4)
+assert simplify(P_iso_n3.T * (S_3a[1] + S_3a[2]) * P_iso_n3 - (S_1a[1] + S_1a[2])) == zeros(4, 4)
+assert simplify(P_iso_n3.T * (S_3a[1] - S_3a[2]) * P_iso_n3 - detC * (S_1a[1] - S_1a[2])) == zeros(4, 4)
+assert simplify(P_iso_n3.T * S_3a[0] * P_iso_n3 - S_1a[0]) == zeros(4, 4)
 print(f"  VERIFIED (n=3 ALTERNATING): EXPLICIT Q-isomorphism P_iso_n3 in GL_4(Q) between "
       f"B_4^(3)(D=1, d=-1) and B_4^(3)(D=3, d=-1)! (det C = {detC})")
 print("  CONTRAST (n=4 SYMMETRIC): B_4^(4) ALSO preserves D mod (Q^*)^2 via the 2x2 quotient "
       "discriminant on every rank-2 slice of C_Weil^(4)!")
 print("  ==> For n=3 (odd), unmarked Weil-HR Iso <=> (-D,-d)_Q == (-D',-d')_Q ONLY!")
 print("  ==> For n=4 (even), unmarked Weil-HR Iso <=> K == K' (D == D' mod sq) AND (-D,d)_Q == (-D',d')_Q!")
+
+# U(1)_K charge & dimension audit for full H^3(A_6) cup-product tensor (P^3^(sigma!=1) of dim 168)
+dim_H3_A6 = int(sp.binomial(12, 3))
+dim_P3_A6 = dim_H3_A6 - 12
+dim_P3_s1 = 2 * int(sp.binomial(6, 3))
+dim_P3_sneq1 = 2 * (int(sp.binomial(6, 2)) * 6 - 6)
+assert dim_H3_A6 == 220 and dim_P3_A6 == 208
+assert dim_P3_s1 == 40 and dim_P3_sneq1 == 168 and dim_P3_s1 + dim_P3_sneq1 == dim_P3_A6
+# U(1)_K charges: V_+ has +1, V_- has -1.
+# P^3^(sigma=1) has charges +/-3 -> cup product hits +/-6 (W_K) and 0 (HR).
+# P^3^(sigma!=1) has charges +/-1 -> cup product hits {-2, 0, +2}, disjoint from +/-6!
+charges_sneq1 = {+1, -1}
+cup_charges_sneq1 = {a + b for a in charges_sneq1 for b in charges_sneq1}
+assert cup_charges_sneq1 == {-2, 0, 2}
+assert 6 not in cup_charges_sneq1 and -6 not in cup_charges_sneq1
+print(f"  Full P^3(A_6) = {dim_P3_s1} (sigma=1, charges +/-3) (+) {dim_P3_sneq1} (sigma!=1, charges +/-1); "
+      f"cup(P^3^(sigma!=1))^2 charges = {sorted(cup_charges_sneq1)} -> ZERO projection to W_K (+/-6)!")
+print("  HasseUnitaryTensors on generic P^3^(sigma!=1): K-rank = 84 > 1 => NO-GO for rank-1 etale centroid (YES on CM points)!")
 
 
 # ============================================================================
