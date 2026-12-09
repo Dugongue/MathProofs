@@ -385,12 +385,13 @@ print("    Since B_{F_3} has 2 ramified real places, Cor(B_{F_3}) is ALWAYS INDE
 x_s = symbols('x')
 test_cases = [
     # (label, poly, dK, a1_poly, a2_poly)
-    ("C_3 cubic, K=Q(i), NON-SPLIT",   x_s**3 - 3*x_s - 1, 1, 1 + 2*x_s, x_s),
-    ("C_3 cubic, K=Q(i), SPLIT",       x_s**3 - 3*x_s - 1, 1, 1 + x_s,   x_s),
-    ("C_3 cubic, K=Q(sqrt(-3)), NON-SPLIT", x_s**3 - 3*x_s - 1, 3, 1 + 2*x_s, x_s),
-    ("C_3 cubic, K=Q(sqrt(-2)), NON-SPLIT", x_s**3 - 3*x_s - 1, 2, 1 + 2*x_s, x_s),
-    ("S_3 cubic, K=Q(i), NON-SPLIT",   x_s**3 - 4*x_s - 1, 1, 1 + 2*x_s, x_s),
-    ("S_3 cubic, K=Q(i), SPLIT",       x_s**3 - 4*x_s - 1, 1, 1 + x_s,   x_s),
+    ("C_3 cubic, K=Q(i), NON-SPLIT",          x_s**3 - 3*x_s - 1, 1, 1 + 2*x_s, x_s),
+    ("C_3 cubic, K=Q(i), SPLIT",              x_s**3 - 3*x_s - 1, 1, 1 + x_s,   x_s),
+    ("C_3 cubic, K=Q(sqrt(-5)), NON-SPLIT",   x_s**3 - 3*x_s - 1, 5, 1 + 2*x_s, x_s),
+    ("C_3 cubic, K=Q(sqrt(-3)), SPLIT",       x_s**3 - 3*x_s - 1, 3, 1 + 2*x_s, x_s),
+    ("C_3 cubic, K=Q(sqrt(-2)), SPLIT",       x_s**3 - 3*x_s - 1, 2, 1 + 2*x_s, x_s),
+    ("S_3 cubic, K=Q(i), NON-SPLIT",          x_s**3 - 4*x_s - 1, 1, 1 + 2*x_s, x_s),
+    ("S_3 cubic, K=Q(i), SPLIT",              x_s**3 - 4*x_s - 1, 1, 1 + x_s,   x_s),
 ]
 
 print("\n  Explicit Verification Table of Cor_{F_3/Q}(B_{F_3}) = D_cor:")
