@@ -630,10 +630,16 @@ rk_ord_exp, rk_bg_exp, rk_tot_exp = compute_A8_hochschild_ranks(v_exp_A8, "v_exp
 rk_ord_pure, rk_bg_pure, rk_tot_pure = compute_A8_hochschild_ranks(v_cos_only_A8, "v_cos_only = 32*cos(omega/2) [no Weil]")
 
 assert rk_ord_cos == 48 and (64 - rk_ord_cos) == 16  # EXACT dim M_4(K, +1) = 16!
+assert rk_bg_cos == 40 and (56 - rk_bg_cos) == 16
+assert rk_tot_cos == 88 and (120 - rk_tot_cos) == 32  # DISJOINT bidegrees: 48 (odd p) + 40 (even p) = 88!
 assert rk_ord_exp == 48 and (64 - rk_ord_exp) == 16
-assert rk_tot_exp == 72 and (120 - rk_tot_exp) == 48  # Matches Round 2's 3n^2 = 48 law!
-assert rk_tot_cos == 72 and (120 - rk_tot_cos) == 48  # IDENTICAL 48-dim kernel for Markman's cos+Weil vector!
+assert rk_tot_exp == 72 and (120 - rk_tot_exp) == 48  # Matches Round 2's 3n^2 = 48 law (16 mixed cancellations)!
 assert rk_ord_pure == 28 and (64 - rk_ord_pure) == 36  # Pure PPAV A_8 has dim(A_8) = 8*9/2 = 36!
+assert rk_tot_pure == 56 and (120 - rk_tot_pure) == 64
+print("  DISCOVERY: Because v_cos = 32*cos(omega/2) + w_0 is supported purely in EVEN (2k,2k) bidegrees,")
+print("  H^1(T_{A_8}) lands in ODD-p (H^{1,3}+H^{3,5}+H^{5,7}) while Biv+Gerbe lands in EVEN-p")
+print("  (H^{0,2}+H^{2,4}+H^{4,6}+H^{6,8}) -- ZERO mixing! So rank(o_{v_cos}) = 48 + 40 = 88 (ker = 32),")
+print("  strictly higher than rank(o_{v_exp}) = 72 (ker = 48), forcing ext^2_{A_8}(E, E) >= 88!")
 
 # 3C. Exact chi_{A_8}(v, v) and Bogomolov-Gieseker Delta(E) on A_8
 print("\n3C. Exact Mukai pairing chi_{A_8}(v, v) & Bogomolov-Gieseker check on A_8:")
