@@ -21,6 +21,7 @@ Automated multi-agent mathematical research notes, obstruction theorems, and Sym
 - [r14_a4_revmath_arithmetic_hodge_lifting.md](reports/r14_a4_revmath_arithmetic_hodge_lifting.md)
 - [r15_a4_effq_and_real_hodge_revmath.md](reports/r15_a4_effq_and_real_hodge_revmath.md)
 - [r16_a4_proof_theoretic_bounds_and_zoo.md](reports/r16_a4_proof_theoretic_bounds_and_zoo.md)
+- [r17_a4_weihrauch_hodge_and_proof_mining.md](reports/r17_a4_weihrauch_hodge_and_proof_mining.md)
 - [r2_a1_g25_nonsplit_sixfolds.md](reports/r2_a1_g25_nonsplit_sixfolds.md)
 - [r2_a2_derived_weil_eightfolds.md](reports/r2_a2_derived_weil_eightfolds.md)
 - [r2_a3_ganz_manin_chow_integral_hodge.md](reports/r2_a3_ganz_manin_chow_integral_hodge.md)
