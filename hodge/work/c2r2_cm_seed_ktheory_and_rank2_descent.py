@@ -427,12 +427,12 @@ def part1_and_2():
     print(f"  [OK] Ordinary (c3 = {c3} == {c3 % p} != 0 mod 17), slopes (0^3, 2^3)")
     print(f"  [OK] D_S^6 / h^6 = -f_+(-17)/17^3 = {ds6_over_h6} = -2 * Nm(12*sqrt(-3)) == -2 mod Nm(K^x)")
 
-    # Exact Rosati eigenvalue-square cubic R(Y) = -Q(Y - 34)
-    R_Y = sp.expand(-Q.subs(X, Y - 2 * p))
-    assert R_Y == Y ** 3 - 97 * Y ** 2 + 2106 * Y - 864
+    # Exact Rosati eigenvalue-square cubic R(Y) = Q(Y - 34) = prod_{j=1}^3 (Y - lambda_j^2)
+    R_Y = sp.expand(Q.subs(X, Y - 2 * p))
+    assert R_Y == Y ** 3 - 97 * Y ** 2 + 2094 * Y - 864
     assert sp.Poly(R_Y, Y, domain="QQ").is_irreducible
     assert R_Y.subs(Y, 0) == -864
-    assert R_Y.subs(Y, 64) == -1248 and R_Y.subs(Y, 81) == 64746
+    assert R_Y.subs(Y, 64) == -2016 and R_Y.subs(Y, 81) == 63774
     print(f"  [OK] Rosati eigenvalue-square cubic R(Y) = {R_Y} (irreducible => 3 distinct lambda_j^2)")
 
     # Irreducibility over Q and K = Q(sqrt(-3)) => degree-12 CM field L = Q(pi, omega)
@@ -542,8 +542,8 @@ def part3_ktheory_witness(R_Y):
     chi_m1 = int(R_Y.subs(Y, 1))
     chi_m9 = int(R_Y.subs(Y, 81))
     assert chi_m0 == -864  # index 3 (odd) => rank of E_r is 864 * Pf(h)
-    assert chi_m1 == 1146  # index 2 (even) => rank is 1146 * Pf(h)
-    assert chi_m9 == 64746  # index 0 (ample IT_0) => rank is 64746 * Pf(h)
+    assert chi_m1 == 1134  # index 2 (even) => rank is 1134 * Pf(h)
+    assert chi_m9 == 63774  # index 0 (ample IT_0) => rank is 63774 * Pf(h)
     print(f"  [OK] FM semihomogeneous bundle ranks per summand (x Pf(h)): m=0 -> {abs(chi_m0)} (idx 3), m=1 -> {chi_m1} (idx 2), m=9 -> {chi_m9} (IT_0 ample)")
     print(f"  [OK] Total FM bundle rank (F_+ (-) F_-): untwisted = {3 * abs(chi_m0)}*Pf(h), ample m=9 = {3 * chi_m9}*Pf(h)")
 
