@@ -10,6 +10,7 @@ Automated multi-agent mathematical research notes, obstruction theorems, and Sym
 - [agent3_secant_realization.md](reports/agent3_secant_realization.md)
 - [agent4_logic_obstructions.md](reports/agent4_logic_obstructions.md)
 - [r10_a4_supersingular_weil_escape.md](reports/r10_a4_supersingular_weil_escape.md)
+- [r11_a4_ordinary_cm_lift_escape.md](reports/r11_a4_ordinary_cm_lift_escape.md)
 - [r2_a1_g25_nonsplit_sixfolds.md](reports/r2_a1_g25_nonsplit_sixfolds.md)
 - [r2_a2_derived_weil_eightfolds.md](reports/r2_a2_derived_weil_eightfolds.md)
 - [r2_a3_ganz_manin_chow_integral_hodge.md](reports/r2_a3_ganz_manin_chow_integral_hodge.md)

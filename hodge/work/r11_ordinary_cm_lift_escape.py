@@ -135,10 +135,18 @@ lhs_c = sp.expand(sum((aa[i]-aa[j])**2 + (bb[i]-bb[j])**2 for i in range(4) for 
 rhs_c = sp.expand(4 * sum(aa[i]**2 + bb[i]**2 for i in range(4)) - (sum(aa))**2 - (sum(bb))**2)
 assert lhs_c == rhs_c
 print("Complex identity sum_{i<j} |z_i - z_j|^2 = d*sum|z_i|^2 - |sum z_i|^2 [VERIFIED]")
+# Verify complex decomposition identity:
+# For phi = x + i*y, phi_+ = phi + bar(phi) = 2x, phi_- = sqrt(-3)*(phi - bar(phi)) = -2*sqrt(3)*y
+# => 3*|phi_+|^2 + |phi_-|^2 = 12*(x^2 + y^2) = 12*|phi|^2!
+x_s, y_s = sp.symbols('x y', real=True)
+phi_p_sq = (2*x_s)**2
+phi_m_sq = 3 * (2*y_s)**2
+assert sp.expand(3*phi_p_sq + phi_m_sq - 12*(x_s**2 + y_s**2)) == 0
+print("Complex decomposition identity 3|phi+bar(phi)|^2 + |sqrt(-3)(phi-bar(phi))|^2 = 12|phi|^2 [VERIFIED]")
 print("Exact Rosati-trace lower bounds for primitive F^+:")
-print("  phi in O_{F^+} \\ Z     (d=6):  T(phi) >= 5 * |disc(F^+)|^(1/15)")
-print("  phi in O_F \\ (F^+ u K) (d=12): T(phi) >= (11/2) * |disc(F)|^(1/66)")
-print("  deg_Theta(phi^* Theta) = 60 * chi(Theta) * T(phi) >= 300 * chi(Theta) * |disc(F^+)|^(1/15)")
+print("  phi in O_{F^+} \\ Z          (d=6):  T(phi) >= 5 * |disc(F^+)|^(1/15)")
+print("  ALL phi in O_F \\ Z[omega]   (gen):  T(phi) >= (5/12) * |disc(F^+)|^(1/15)")
+print("  deg_Theta(phi^* Theta) = 60 * chi(Theta) * T(phi) >= 25 * chi(Theta) * |disc(F^+)|^(1/15)")
 
 
 print("\n" + "=" * 80)
@@ -299,41 +307,43 @@ def squarefree_part_and_dedekind_disc(g_poly):
 
 primes_1mod3 = [p for p in range(7, 110) if isprime(p) and p % 3 == 1]
 print(f"Sweeping all {len(primes_1mod3)} primes p = 1 (mod 3) in [7, 109]: {primes_1mod3}")
-print("Family: f_+(T) = T^6 + (1+w)T^5 + (1+2w)T^4 + T^3 + p(-1-2w)T^2 + p^2(-w)T + p^3")
-print("  (a1 = 1 + w, a2 = 1 + 2w, a3 = 1; ordinary balanced (3,3) for ALL p = 1 mod 3!)\n")
+print("Family: f_+(T) = T^6 + (1+w)T^5 + T^4 + T^3 + p*T^2 + p^2*(-w)*T + p^3")
+print("  (a1 = 1 + w, a2 = 1, a3 = 1; ordinary balanced (3,3) for ALL p = 1 mod 3!)\n")
 
-header = f"{'p':>3} | {'Irred':>5} | {'Weil':>4} | {'Gal=S6':>6} | {'Exact':>5} | {'|disc(F^+)| (or LB)':>22} | {'T_min(p)':>8} | {'T(pi)=12p':>9} | {'deg(pi)=p^6':>14}"
+header = (f"{'p':>3} | {'Irred':>5} | {'Weil':>4} | {'Gal=S6':>6} | {'Exact':>5} | "
+          f"{'|disc(F^+)| (cert LB)':>22} | {'T_all>=':>7} | {'T_re>=':>7} | {'T(pi)=12p':>9} | {'deg(pi)=p^6':>13}")
 print(header)
 print("-" * len(header))
 
 results = []
 for p in primes_1mod3:
-    P1, gplus = poly_P1_and_gplus(p, 1, 1, 1, 2, 1)
+    P1, gplus = poly_P1_and_gplus(p, 1, 1, 1, 0, 1)
     # 1. Irreducibility over Q
     irred_P1 = P1.is_irreducible
     irred_g = gplus.is_irreducible
     # 2. All 6 roots of gplus real and strictly inside (-2*sqrt(p), 2*sqrt(p))
-    #    <=> all 12 roots of P1 have modulus sqrt(p)!
-    #    Check via Sturm / real_roots of gplus!
     rroots = gplus.real_roots()
     bound = 2 * math.sqrt(p)
     weil_ok = (len(rroots) == 6) and all(abs(float(r.evalf())) < bound for r in rroots)
-    # 3. Galois group = S_6
+    # 3. Galois group = S_6 (hence Gal(F_p/Q) = S_6 x C_2 automatically!)
     gal_S6 = check_galois_S6(gplus) if irred_g else False
     # 4. Discriminant & Dedekind exactness
     D_g, disc_Fp_lb, all_exact = squarefree_part_and_dedekind_disc(gplus)
-    T_min = 5.0 * (disc_Fp_lb ** (1.0 / 15.0))
-    results.append((p, irred_P1, weil_ok, gal_S6, all_exact, D_g, disc_Fp_lb, T_min))
+    T_min_all = (5.0 / 12.0) * (disc_Fp_lb ** (1.0 / 15.0))
+    T_min_re = 5.0 * (disc_Fp_lb ** (1.0 / 15.0))
+    results.append((p, irred_P1, weil_ok, gal_S6, all_exact, D_g, disc_Fp_lb, T_min_all, T_min_re))
     print(f"{p:>3} | {str(irred_P1):>5} | {str(weil_ok):>4} | {str(gal_S6):>6} | {str(all_exact):>5} | "
-          f"{disc_Fp_lb:>22} | {T_min:>8.2f} | {12*p:>9} | {p**6:>14}")
+          f"{disc_Fp_lb:>22} | {T_min_all:>7.2f} | {T_min_re:>7.2f} | {12*p:>9} | {p**6:>13}")
 
 print("\nSummary checks:")
 assert all(r[1] and r[2] and r[3] for r in results), "Some prime failed irred/Weil/S6!"
+assert len(set(r[6] for r in results)) == len(results), "Duplicate discriminant found!"
 print(f"ALL {len(results)} primes p = 1 (mod 3), 7 <= p <= 109:")
 print("  - Irreducible degree-12 Frobenius polynomial P1(T) over Q: PASS")
 print("  - All 12 roots on Weil circle |alpha| = sqrt(p) (exact Sturm real_roots): PASS")
 print("  - Ordinary balanced (3,3) Newton polygon (p nmid a3=1): PASS")
 print("  - Unconditional Gal(F_p^+ / Q) = S_6 (hence Gal(F_p / Q) = S_6 x C_2): PASS")
 print(f"  - Exact |disc(F_p^+)| certified by Dedekind's criterion at {sum(1 for r in results if r[4])}/{len(results)} primes")
-print(f"  - T_min(p) = 5*|disc(F_p^+)|^(1/15) grows from {results[0][7]:.2f} (p=7) to {results[-1][7]:.2f} (p=109)")
-print(f"  - All {len(results)} fields F_p^+ are PAIRWISE NON-ISOMORPHIC (distinct discriminants: {len(set(r[6] for r in results)) == len(results)})!")
+print(f"  - T_min_all(p) = (5/12)*|disc(F_p^+)|^(1/15) grows from {results[0][7]:.2f} (p=7) to {results[-1][7]:.2f} (p=109)")
+print(f"  - T_min_re(p)  = 5*|disc(F_p^+)|^(1/15)      grows from {results[0][8]:.2f} (p=7) to {results[-1][8]:.2f} (p=109)")
+print(f"  - All {len(results)} fields F_p^+ (and F_p) are PAIRWISE NON-ISOMORPHIC [VERIFIED]")
