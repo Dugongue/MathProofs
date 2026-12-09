@@ -18,6 +18,7 @@ Automated multi-agent mathematical research notes, obstruction theorems, and Sym
 - [r3_a4_chern_bilinear_decidability.md](reports/r3_a4_chern_bilinear_decidability.md)
 - [r4_a2_spin88_pure_spinor_weil.md](reports/r4_a2_spin88_pure_spinor_weil.md)
 - [r4_a4_effective_cone_and_rc_hodge.md](reports/r4_a4_effective_cone_and_rc_hodge.md)
+- [r5_a2_d2_integrality_and_smoothing.md](reports/r5_a2_d2_integrality_and_smoothing.md)
 - [r5_a4_cancellation_and_sp_cone.md](reports/r5_a4_cancellation_and_sp_cone.md)
 
 ## Symbolic Verification Scripts (`work/`)
@@ -33,8 +34,10 @@ Automated multi-agent mathematical research notes, obstruction theorems, and Sym
 - [r2_g25_monodromy_discriminant.py](work/r2_g25_monodromy_discriminant.py)
 - [r2_vhc_jet_obstruction.py](work/r2_vhc_jet_obstruction.py)
 - [r3_chern_bilinear_encoding.py](work/r3_chern_bilinear_encoding.py)
+- [r3_g31_g32_nonsplit_dominant.py](work/r3_g31_g32_nonsplit_dominant.py)
 - [r3_spin8_eightfold_mukai.py](work/r3_spin8_eightfold_mukai.py)
 - [r3_threefold_cubic_h10.py](work/r3_threefold_cubic_h10.py)
 - [r4_effective_cone_and_residual.py](work/r4_effective_cone_and_residual.py)
 - [r4_spin88_mukai_orbits.py](work/r4_spin88_mukai_orbits.py)
+- [r5_d2_integrality_and_smoothing.py](work/r5_d2_integrality_and_smoothing.py)
 - [r5_sp_cone_weil_bounds.py](work/r5_sp_cone_weil_bounds.py)
