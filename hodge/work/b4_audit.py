@@ -265,6 +265,7 @@ class GF:
         self.p, self.k, self.q = p, k, p**k
         q = self.q
         cands = [CONWAY.get((p, k))] if (p, k) in CONWAY else []
+        cands += [list(t) + [1] for t in itertools.product(range(p), repeat=k) if t[0] != 0]
         for poly in cands + [None]:
             if poly is None:
                 raise RuntimeError("no primitive polynomial")
@@ -353,8 +354,11 @@ for q in [13, 43, 79]:
         P = sp.Poly(sp.expand(claim22.subs(w, r_)), Tt, modulus=q)
         if sp.gcd(P, P.diff(Tt)).degree() == 0:
             types_seen.add(tuple(sorted(f.degree() for f, _ in P.factor_list()[1])))
-check((6,) in types_seen and (1, 5) in types_seen and (1, 1, 1, 1, 2) in types_seen,
-      f"Dedekind cycle types {sorted(types_seen)} contain (6),(1,5),(1^4,2) => Gal(f_+/K)=S_6")
+check((6,) in types_seen and (1, 5) in types_seen and (1, 2, 3) in types_seen,
+      f"Dedekind cycle types {sorted(types_seen)}: 6-cycle + 5-cycle (=> 2-transitive) + (1,2,3)^3 = transposition "
+      "=> Gal(f_+/K)=S_6 (the r22 summary's list of witness types is mislabelled; conclusion holds)")
+check(redw(claim22.subs(Tt, 0) - 343 * w**2) == 0,
+      "f_{+,7}(0) = 343 w^2 (not p^3 as in r21's lemma): relation is prod(alpha) = w^2 p^3, still rank-1 relation module")
 
 # --- r14 sixfold  y^12 = x(x-1)(x-2)^2(x-3)^9  at p = 13, chars of order 12, k = 1..3
 z = sp.Symbol("z")
@@ -386,6 +390,24 @@ inv23s = curve_inv(6, [(1, 1), (1, 1), (2, 5), (3, 2), (3, 4)])
 inv23n = curve_inv(6, [(1, 3), (1, 4), (2, 1), (3, 2), (3, 5)])
 check(inv22 == (12, 6, (3, 3)), f"r22 curve: genus 12, Prym dim 6, signature (3,3): {inv22}")
 check(inv23s == (17, 8, (4, 4)) and inv23n == (17, 8, (4, 4)), f"r23 curves: {inv23s}, {inv23n}")
+
+# --- r23 eightfolds: power sums t_1..t_4 at p = 7 and 13 (table in r23 section 1.2), (a,b) = a + b w
+fac23s = [([1, 0], 1), ([1, -1], 1), ([1, 0, 1], 5), ([1, 0, 1, 1], 2), ([1, 0, 2, 1], 4)]
+fac23n = [([1, 0], 3), ([1, 1], 4), ([1, 0, 1], 1), ([1, 0, 1, 1], 2), ([1, 0, 2, 1], 5)]
+table23 = {("split", 7): [(-1, 0), (5, 18), (65, 45), (15, -22)],
+           ("split", 13): [(-1, -1), (-4, 7), (-89, 6), (157, 97)],
+           ("ns", 7): [(-2, -3), (1, 7), (-50, -36), (-6, -103)],
+           ("ns", 13): [(3, 3), (2, 3), (-15, 24), (-185, -83)]}
+for (nm, fac) in [("split", fac23s), ("ns", fac23n)]:
+    for p in [7, 13]:
+        ss = []
+        for k in range(1, 5):
+            cnt = char_counts(p, k, fac, 6)
+            ss.append(redw(-sum(int(c) * z6[t] for t, c in enumerate(cnt)) - 1))
+        want = [a + b * w for a, b in table23[(nm, p)]]
+        ok1 = all(redw(x - y) == 0 for x, y in zip(ss, want))
+        ok2 = all(redw(x.subs(w, w**2) - y) == 0 for x, y in zip(ss, want))
+        check(ok1 or ok2, f"r23 A_8^{nm} at p={p}: power sums t_1..t_4 reproduced ({'chi' if ok1 else 'chi-bar'})")
 
 # ==============================================================================================
 print("=" * 94)
