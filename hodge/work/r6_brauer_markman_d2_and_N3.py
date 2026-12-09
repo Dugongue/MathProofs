@@ -179,19 +179,15 @@ def hermitian_to_rational_quadratic(H_Qw, D=3):
       [ -D E D S ]  (since E^T = -E, (-D E)^T = D E, so matrix is symmetric!).
     """
     n = H_Qw.rows
-    sD = sqrt(-D)
     S = sp.zeros(n, n)
     E = sp.zeros(n, n)
     for i in range(n):
         for j in range(n):
-            expr = sp.expand(H_Qw[i, j])
-            # Extract real and sqrt(-D) parts
-            c_im = sp.simplify(expr.coeff(sD))
-            c_re = sp.simplify(expr - c_im * sD)
-            S[i, j] = c_re
-            E[i, j] = c_im
-    assert S == S.T, "S is not symmetric!"
-    assert E == -E.T, "E is not skew-symmetric!"
+            re_part, im_part = sp.expand(H_Qw[i, j]).as_real_imag()
+            S[i, j] = sp.simplify(re_part)
+            E[i, j] = sp.simplify(im_part / sqrt(D))
+    assert sp.simplify(S - S.T) == sp.zeros(n, n), "S is not symmetric!"
+    assert sp.simplify(E + E.T) == sp.zeros(n, n), "E is not skew-symmetric!"
     Q = sp.zeros(2 * n, 2 * n)
     for i in range(n):
         for j in range(n):
@@ -623,7 +619,9 @@ def run_part2_N3_projection(H_par, N_mats):
     for r_sub in [2, 3, 4]:
         ranks = []
         for comb in combinations(range(4), r_sub):
-            N_sum = sum((k + 1) * N_mats[k] for k in comb)
+            N_sum = sp.zeros(6, 6)
+            for k in comb:
+                N_sum = N_sum + (k + 1) * N_mats[k]
             ranks.append(N_sum.rank())
         print(f"     Ranks of generic positive sums of {r_sub} transvections: min={min(ranks)}, max={max(ranks)}")
 
