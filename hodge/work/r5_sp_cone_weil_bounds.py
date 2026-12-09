@@ -226,39 +226,36 @@ def verify_weil_cones_explicit(n):
         print(f"  [EXTERIOR ALG] <[Delta^n_aligned], beta_*> = {ip_Da_beta}  (EXACTLY ZERO: saturates SP wall!)")
 
         # 5. Construct explicit effective Weil-slice cycle Z_Weil on (E x E)^n:
-        #    Average Delta_aligned over permutations S_n and sign flips (z_k, z_{n+k}) -> (z_k, -z_{n+k})
-        #    with an even number of minus signs (preserving Omega_W).
-        #    We compute the exact average of Delta_aligned over the finite group G_fin of size n! * 2^{n-1}
-        #    by directly constructing the orbit of effective cycles!
+        #    Average Delta_aligned over the finite algebraic automorphism group
+        #    G_fin = { (perm, zeta_1..zeta_n) in S_n x (mu_4)^n : prod(zeta_k) = sgn(perm) },
+        #    which acts on (E x E)^n preserving omega_+, omega_-, and Omega_W!
+        mu4 = [sp.Integer(1), sp.I, sp.Integer(-1), -sp.I]
         orbit_sum = {}
         count = 0
+        from itertools import product as cart_prod
         for perm in permutations(range(n)):
-            for mask in range(2 ** n):
-                signs = [1 if ((mask >> k) & 1) == 0 else -1 for k in range(n)]
-                prod_s = 1
-                for s in signs:
-                    prod_s *= s
-                if prod_s != 1:
+            # Compute sign of perm
+            inv_p = sum(1 for a in range(n) for b in range(a + 1, n) if perm[a] > perm[b])
+            sgn_p = -1 if (inv_p % 2) else 1
+            for zetas in cart_prod(mu4, repeat=n):
+                prod_z = sp.Integer(1)
+                for z in zetas:
+                    prod_z *= z
+                if sp.simplify(prod_z - sgn_p) != 0:
                     continue
-                # Build cycle matching factor k of E_+ with factor perm[k] of E_- with sign signs[k]
+                # Build cycle matching factor k of E_+ with factor perm[k] of E_- with phase zetas[k]:
+                # equation z_k - phase_k * z_{n+j} = 0  =>  d_k = (i/2)(dz_k - phase_k dz_{n+j}) ^ (dzbar_k - conj(phase_k) dzbar_{n+j})
                 cyc = {(): sp.Integer(1)}
                 for k in range(n):
                     j = perm[k]
-                    s = signs[k]
-                    if k == 0 and (n % 2 == 1):
-                        d_k = {
-                            (k, m + k): sp.I / 2,
-                            (n + j, m + n + j): sp.I / 2,
-                            (k, m + n + j): sp.Rational(-1, 2) * s,
-                            (n + j, m + k): sp.Rational(1, 2) * s,
-                        }
-                    else:
-                        d_k = {
-                            (k, m + k): sp.I / 2,
-                            (n + j, m + n + j): sp.I / 2,
-                            (k, m + n + j): (-sp.I / 2) * s,
-                            (n + j, m + k): (-sp.I / 2) * s,
-                        }
+                    ph = zetas[k] * (sp.I if (k == 0 and n % 2 == 1) else sp.Integer(1))
+                    ph_bar = sp.conjugate(ph)
+                    d_k = {
+                        (k, m + k): sp.I / 2,
+                        (n + j, m + n + j): sp.I / 2,
+                        (k, m + n + j): (-sp.I / 2) * ph_bar,
+                        (n + j, m + k): (-sp.I / 2) * ph,
+                    }
                     cyc = wedge(cyc, d_k)
                 orbit_sum = form_add(orbit_sum, cyc)
                 count += 1
