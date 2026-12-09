@@ -248,11 +248,11 @@ def part2_osullivan_dch3_and_huang_cobordism():
     def pair_top(f1, f2):
         return sp.simplify(wedge(f1, f2).get(top_key, 0) / vol_coeff)
 
-    # Basis of W_K(A_6): w1 = (Omega_W + bar(Omega_W)), w2 = -i*(Omega_W - bar(Omega_W))
-    # Wait: check exact definition of w1 from build_weil_forms(3):
+    # Basis of W_K(A_6): w1 = Re(Omega_W) = (1/2)(Omega_W + bar(Omega_W)),
+    #                    w2 = Im(Omega_W) = (-i/2)(Omega_W - bar(Omega_W))
     Omega_W_bar = form_conj(Omega_W, m)
-    assert form_add(w1, form_add(Omega_W, Omega_W_bar), -1) == {}
-    w2 = form_scale(form_add(Omega_W, Omega_W_bar, -1), -sp.I)  # 2*Im(Omega_W)
+    assert form_add(w1, form_scale(form_add(Omega_W, Omega_W_bar), sp.Rational(1, 2)), -1) == {}
+    w2 = form_scale(form_add(Omega_W, Omega_W_bar, -1), -sp.I / 2)
 
     # 2.1 Exact intersection pairings & primitivity on A_6
     om3 = form_power(omega, 3)
@@ -306,9 +306,12 @@ def part2_osullivan_dch3_and_huang_cobordism():
     #     Let's compute the exact 1D Fourier transform F_1 on the 4 basis forms {1, dz, dbar z, (i/2) dz^dbar z}!
     #     Integration over the fiber E_j uses int_{E_j} (i/2) dz ^ dbar z = 1!
     #     Let's compute F_1 explicitly in SymPy on 4 variables (0: dz, 1: dbar z, 2: dz', 3: dbar z'):
+    # Exact 1D Poincare bundle first Chern class on E_j x E_j:
+    #   c_1(P_j) = dx ^ dy' - dy ^ dx' = (i/2)(dz ^ dbar z' - dbar z ^ dz')
+    #   so (1/2) c_1(P_j)^2 = -omega_j ^ omega'_j.
     c1_P1 = {
-        (0, 3): sp.I / 2,   # (i/2) dz ^ dbar z'
-        (1, 2): sp.I / 2,   # (i/2) dbar z ^ dz'
+        (0, 3): sp.I / 2,    # +(i/2) dz ^ dbar z'
+        (1, 2): -sp.I / 2,   # -(i/2) dbar z ^ dz'
     }
     c1_P1_sq = form_scale(wedge(c1_P1, c1_P1), sp.Rational(1, 2))
     ch_P1 = form_add(form_add({(): sp.Integer(1)}, c1_P1), c1_P1_sq)
@@ -318,7 +321,6 @@ def part2_osullivan_dch3_and_huang_cobordism():
         out = {}
         for k, v in form_2d.items():
             if 0 in k and 1 in k:
-                # Move 0, 1 to the front and count swaps
                 lst = list(k)
                 pos0 = lst.index(0)
                 lst.pop(pos0)
@@ -345,56 +347,18 @@ def part2_osullivan_dch3_and_huang_cobordism():
         f1_map[name] = res
         print(f"    F_1({name:6s}) = {res}")
 
-    # Verify F_1(1) = -om_j', F_1(om_j) = 1, F_1(dz) = -dbar_z'? Let's check!
-    # Wait: F_1(dz) = push(dz ^ (i/2) dbar_z ^ dz') = dz' (coeff +1)!
-    # F_1(dbar_z) = push(dbar_z ^ (i/2) dz ^ dbar_z') = -dbar_z' (coeff -1)!
-    # F_1(1) = push((1/2) * 2 * (i/2)^2 * dz^dbar_z'^dbar_z^dz') = push(-(1/4)*(-1)*dz^dbar_z^dz'^dbar_z')
-    #        = -om_j' (since (1/4)/(i/2) = -i/2 = -(i/2))!
-    # F_1(om_j) = 1!
-    assert f1_map["1"] == {(2, 3): -sp.I / 2}
-    assert f1_map["om_j"] == {(): sp.Integer(1)}
-    assert f1_map["dz"] == {(2,): sp.Integer(1)}
-    assert f1_map["dbar_z"] == {(3,): sp.Integer(-1)}
+    # Verify exact Beauville involution F_1 o F_1 = (-1)^1 [-1]^*:
+    assert f1_map["1"] == {(2, 3): -sp.I / 2}   # -omega'_j
+    assert f1_map["om_j"] == {(): sp.Integer(1)} # +1
+    assert f1_map["dz"] == {(2,): sp.Integer(-1)} # -dz'
+    assert f1_map["dbar_z"] == {(3,): sp.Integer(-1)} # -dbar z'
 
-    # Now compute F_{A_6}(Omega_W) directly from the 6-fold tensor product!
-    # Careful with Koszul signs when reordering 6 factors:
-    # Omega_W = (dz_0 ^ dz_1 ^ dz_2) ^ (dbar z_3 ^ dbar z_4 ^ dbar z_5)
-    # In factor-by-factor order: dz_0 ^ dz_1 ^ dz_2 ^ dbar z_3 ^ dbar z_4 ^ dbar z_5
-    # Wait: ch(P) = prod_{j=0}^5 ch(P_j). Since each ch(P_j) has EVEN total degree, they COMMUTE!
-    # For a product of 6 1-forms alpha_0 ^ ... ^ alpha_5 (all odd degree 1),
-    # let's compute the exact sign of moving all (dz_j, dbar z_j) pairs to the front!
-    # In push_fiber_6d:
-    #   alpha_0 ^ (c1_0) ^ alpha_1 ^ (c1_1) ^ ... ^ alpha_5 ^ (c1_5)
-    # Each term alpha_j ^ c1_j has degree 1 + 2 = 3 (ODD!).
-    # Moving (dz_j ^ dbar z_j) [EVEN degree 2] past all preceding prime forms (degree 1) gives NO sign!
-    #Wait: alpha_j ^ c1_j = (dz_j ^ dbar z_j) ^ beta'_j (with sign from F_1(alpha_j))!
-    # Since (dz_j ^ dbar z_j) has EVEN degree 2, moving all six (dz_j ^ dbar z_j) to the front
-    # produces NO Koszul sign at all!
-    # Therefore:
-    #   F_{A_6}(alpha_0 ^ ... ^ alpha_5) = F_1(alpha_0) ^ F_1(alpha_1) ^ ... ^ F_1(alpha_5)!
-    # Let's verify this directly for Omega_W:
-    #   F_1(dz_0) = +dz'_0, F_1(dz_1) = +dz'_1, F_1(dz_2) = +dz'_2,
-    #   F_1(dbar z_3) = -dbar z'_3, F_1(dbar z_4) = -dbar z'_4, F_1(dbar z_5) = -dbar z'_5!
-    #   Product of signs = (+1)^3 * (-1)^3 = -1!
-    #   ==> F_{A_6}(Omega_W) = -Omega_W!
-    #   And F_{A_6}(bar(Omega_W)): 3 dbar's (signs -1) and 3 dz's (signs +1) => (-1)^3 = -1!
-    #   ==> F_{A_6}(w_1) = -w_1,  F_{A_6}(w_2) = -w_2!
-    # Let's DOUBLE-CHECK the sign of F_{A_6} on omega^k / k! too!
-    #   F_1(om_j) = 1, F_1(1) = -om'_j => F_{A_6}(omega^k / k!) = (-1)^{6-k} omega^{6-k} / (6-k)!
-    #   In particular, F_{A_6}(omega^3 / 6) = (-1)^3 omega^3 / 6 = -omega^3 / 6!
-    #   Check Beauville's involution formula F o F = (-1)^g [-1]^*:
-    #   On H^6(A_6), [-1]^* = +1 and (-1)^6 = +1, so F^2 = +1! Indeed (-1)^2 = +1!
-    #   Check Pontryagin product formula: F(alpha * beta) = F(alpha) . F(beta) and
-    #   F(alpha . beta) = (-1)^g F(alpha) * F(beta) = + F(alpha) * F(beta) (since g=6 is even!).
-    #   Therefore:
-    #     w_1 * w_1 = F(w_1) * F(w_1) = F(w_1 . w_1) = F(-32 [pt_0]) = -32 F([pt_0]) = -32 [A_6]!
-    #   Wait: check F([pt_0])! [pt_0] = prod_{j=0}^5 om_j, and F_1(om_j) = 1, so F([pt_0]) = +[A_6]!
-    #   And check F([A_6]) = prod_{j=0}^5 (-om'_j) = (-1)^6 [pt_0] = +[pt_0]!
-    #   So F(w_1 * w_1) = F(w_1) . F(w_1) = (-w_1) . (-w_1) = w_1 . w_1 = -32 [pt_0],
-    #   and applying F again (F^2 = +1 on H^0/H^{12}):
-    #     w_1 * w_1 = F(-32 [pt_0]) = -32 [A_6]!!
+    # On A_6: each of the 6 1-form factors in Omega_W = dz_0^dz_1^dz_2^dbar z_3^dbar z_4^dbar z_5
+    # picks up (-1), so F_{A_6}(Omega_W) = (-1)^6 Omega_W = +Omega_W!
+    # Meanwhile F_{A_6}(omega^3 / 6) = (-1)^3 omega^3 / 6 = -omega^3 / 6!
     print("  Exact Fourier-Mukai & Pontryagin identities in DCH^*(A_6) (for PPAV A_6):")
-    print("    F_{A_6}(w~_1) = -w~_1,   F_{A_6}(w~_2) = -w~_2   (eigenvalue -1, F^2 = +1)")
+    print("    F_{A_6}(w~_1) = +w~_1,   F_{A_6}(w~_2) = +w~_2   (eigenvalue +1, F^2 = +1)")
+    print("    F_{A_6}(theta~^3 / 6) = -theta~^3 / 6            (eigenvalue -1)")
     print("    w~_1 . w~_1 = -32 [0_{A_6}] in DCH^6(A_6)")
     print("    w~_1 * w~_1 = -32 [A_6]     in DCH^0(A_6)")
     print("    w~_1 * (theta~^5 / 5!) = 0  in DCH^2(A_6)")
