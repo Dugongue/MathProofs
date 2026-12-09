@@ -36,5 +36,6 @@ Continuous multi-worker literature search (arXiv & Hexagon) and mathematical cro
 - [w_l3_llv_first_relations_og6_og10_ti.md](w_l3_llv_first_relations_og6_og10_ti.md)
 - [w_l3_tautological_ring_ag_non_tautological_cycles.md](w_l3_tautological_ring_ag_non_tautological_cycles.md)
 - [w_l4_beauville_voisin_cobordism_bloch_beilinson.md](w_l4_beauville_voisin_cobordism_bloch_beilinson.md)
+- [w_l4_ceresa_gross_schoen_hain_normal_functions.md](w_l4_ceresa_gross_schoen_hain_normal_functions.md)
 - [w_l4_proof_mining_witness_degree_bounds.md](w_l4_proof_mining_witness_degree_bounds.md)
 - [w_l4_sharp_ominimality_effective_cdk_hodge_loci.md](w_l4_sharp_ominimality_effective_cdk_hodge_loci.md)
