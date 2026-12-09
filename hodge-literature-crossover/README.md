@@ -11,5 +11,6 @@ Continuous multi-worker literature search (arXiv & Hexagon) and mathematical cro
 - [w2_l2_ordinary_cm_canonical_lift_bounds.md](w2_l2_ordinary_cm_canonical_lift_bounds.md)
 - [w2_l3_brauer_twisted_secant_mukai_formulas.md](w2_l3_brauer_twisted_secant_mukai_formulas.md)
 - [w2_l4_g33_g34_kudla_millson_su33.md](w2_l4_g33_g34_kudla_millson_su33.md)
+- [w3_l2_normal_functions_motivated_cycles.md](w3_l2_normal_functions_motivated_cycles.md)
 - [w3_lagrangian_calibration_crossover.md](w3_lagrangian_calibration_crossover.md)
 - [w4_arithmetic_padic_logic_crossover.md](w4_arithmetic_padic_logic_crossover.md)
