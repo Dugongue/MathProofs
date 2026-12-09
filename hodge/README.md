@@ -27,6 +27,7 @@ Automated multi-agent mathematical research notes, obstruction theorems, and Sym
 - [r6_a4_weil_calibration_rigidity.md](reports/r6_a4_weil_calibration_rigidity.md)
 - [r7_a2_micro_window_cos_sin.md](reports/r7_a2_micro_window_cos_sin.md)
 - [r7_a4_eta_null_subvarieties.md](reports/r7_a4_eta_null_subvarieties.md)
+- [r8_a4_eta_null_smoothing_and_n34.md](reports/r8_a4_eta_null_smoothing_and_n34.md)
 
 ## Symbolic Verification Scripts (`work/`)
 
@@ -49,6 +50,8 @@ Automated multi-agent mathematical research notes, obstruction theorems, and Sym
 - [r4_g32_unconditional_dominance.py](work/r4_g32_unconditional_dominance.py)
 - [r4_spin88_mukai_orbits.py](work/r4_spin88_mukai_orbits.py)
 - [r5_d2_integrality_and_smoothing.py](work/r5_d2_integrality_and_smoothing.py)
+- [r5_g33_discriminants.py](work/r5_g33_discriminants.py)
+- [r5_g33_explore.py](work/r5_g33_explore.py)
 - [r5_sp_cone_weil_bounds.py](work/r5_sp_cone_weil_bounds.py)
 - [r5_threefold_bilinear_and_exterior.py](work/r5_threefold_bilinear_and_exterior.py)
 - [r6_markman_n3_vs_n4_secant.py](work/r6_markman_n3_vs_n4_secant.py)

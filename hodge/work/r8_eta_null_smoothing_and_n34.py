@@ -171,28 +171,65 @@ def test_part1_zred_components_and_intersections():
             assert deg_E2 == cohom_int, f"Mismatch: |det M|^2={deg_E2} vs cohom={cohom_int}"
     print("    ALL 28 Graph-Graph pairs have det(M) != 0 and |det(M)|^2 == L_i . L_j (4 or 16 transverse points)!")
 
-    # 1.5 Local Complex Lagrangian Smoothing Test:
-    #     (a) 4-plane complete intersection {z1*z3 = eps, z2*z4 = eps}
-    #     (b) 2-plane node L_1 U L_2 = {z1=z2=0} U {z3=z4=0}
+    # 1.5 Local Complex Lagrangian Smoothing Test & T^1(L_1 U L_2) = 0 Verification:
     z1, z2, z3, z4, eps = sp.symbols("z1 z2 z3 z4 eps")
-    # Parameterize Z_eps = {z1*z3 = eps, z2*z4 = eps} by (z1, z2) in C* x C*:
-    dz1, dz2 = sp.symbols("dz1 dz2")
-    dz3_sub = -eps / z1**2 * dz1
-    dz4_sub = -eps / z2**2 * dz2
-    # Wait: in (z1, z2, z3, z4), with eta_2 = dz1^dz3 + dz2^dz4:
-    # dz1 ^ dz3 = dz1 ^ (-eps/z1^2 dz1) = 0; dz2 ^ dz4 = 0!
-    # Also check for our Weil form eta_2 = dz3^dz4 - dz1^dz2 with {z1*z2 = eps, z3*z4 = eps}:
-    # z2 = eps/z1 => dz1 ^ dz2 = 0, z4 = eps/z3 => dz3 ^ dz4 = 0!
-    # Check flat limit of {z1*z3 = eps, z2*z4 = eps} as eps -> 0:
-    # Primary decomposition of (z1*z3, z2*z4) has 4 minimal primes:
-    # (z1, z2), (z1, z4), (z3, z2), (z3, z4).
+    # (a) 4-plane complete intersection Z_eps = {z1*z3 = eps, z2*z4 = eps}
+    #     with eta = dz1^dz3 + dz2^dz4: dz3 = -eps/z1^2 dz1 => dz1^dz3 = 0, dz2^dz4 = 0.
+    #     Flat limit eps -> 0 is {z1*z3 = 0, z2*z4 = 0} = 4 planes (NOT 2!).
+    # (b) 2-plane transverse node X_0 = {z1=z2=0} U {z3=z4=0} subset C^4:
+    #     Verify directly that every phi in Hom(I/I^2, O_{X_0}) lies in im(Der(C^4)) => T^1(X_0) == 0!
+    a3 = sp.Function("a3")(z1, z2)
+    a4 = sp.Function("a4")(z1, z2)
+    b1 = sp.Function("b1")(z3, z4)
+    b2 = sp.Function("b2")(z3, z4)
+    gens = [
+        (z1 * z3, z1 * a3, z3 * b1),
+        (z1 * z4, z1 * a4, z4 * b1),
+        (z2 * z3, z2 * a3, z3 * b2),
+        (z2 * z4, z2 * a4, z4 * b2),
+    ]
+    for g, fL1, gL2 in gens:
+        vg = b1 * sp.diff(g, z1) + b2 * sp.diff(g, z2) + a3 * sp.diff(g, z3) + a4 * sp.diff(g, z4)
+        assert sp.simplify(vg.subs({z3: 0, z4: 0}) - fL1) == 0
+        assert sp.simplify(vg.subs({z1: 0, z2: 0}) - gL2) == 0
+
     print("\n  Local Complex Lagrangian Smoothing Verification:")
     print("    (a) Z_eps = {z1*z3 = eps, z2*z4 = eps} with eta = dz1^dz3 + dz2^dz4:")
     print("        eta|_{Z_eps} == 0 (smooth complex Lagrangian C* x C*),")
     print("        BUT flat limit eps -> 0 is {z1*z3 = 0, z2*z4 = 0} = 4 planes (NOT 2!).")
     print("    (b) Two-plane transverse node X_0 = {z1=z2=0} U {z3=z4=0} subset C^4:")
-    print("        I = (z1*z3, z1*z4, z2*z3, z2*z4) has depth(O_{X_0,0}) = 1, T^1(X_0) = 0 (RIGID!),")
+    print("        VERIFIED: Every phi in Hom(I/I^2, O_{X_0}) is in im(Der(C^4)) ==> T^1(X_0) == 0 (RIGID!),")
     print("        and NO local analytic smoothing exists in B_delta subset C^4 (Hartogs + lk = +1).")
+
+    # 1.6 Untranslated and E[2]-aligned intersection incidence on E[2]^4
+    E2 = [sp.Integer(0), sp.Rational(1, 2), sp.I / 2, sp.Rational(1, 2) + sp.I / 2]
+
+    def mod_Zi(z):
+        re_z, im_z = sp.re(z), sp.im(z)
+        return (re_z - sp.floor(re_z)) + sp.I * (im_z - sp.floor(im_z))
+
+    pts_mult = {}
+    for p in cart_prod(E2, repeat=4):
+        hits = []
+        for idx, ((perm, a, b), _) in enumerate(graph_comps):
+            if mod_Zi(p[0] - a * p[2 + perm[0]]) == 0 and mod_Zi(p[1] - b * p[2 + perm[1]]) == 0:
+                hits.append(idx)
+        if len(hits) >= 2:
+            pts_mult[p] = hits
+    iso_untrans = [p for p in pts_mult if not any(p[a] == 0 and p[b] == 0 for a in (0, 1) for b in (2, 3))]
+    iso_e2 = [p for p in pts_mult if not any(p[a] == p[b] for a in (0, 1) for b in (2, 3))]
+    mult_untrans = {}
+    for p in iso_untrans:
+        k = len(pts_mult[p])
+        mult_untrans[k] = mult_untrans.get(k, 0) + 1
+    mult_e2 = {}
+    for p in iso_e2:
+        k = len(pts_mult[p])
+        mult_e2[k] = mult_e2.get(k, 0) + 1
+    assert len(pts_mult) == 46 and len(iso_untrans) == 25
+    print(f"    (c) Untranslated Z_red: {len(pts_mult)} E[2]-points with >=2 graph planes;")
+    print(f"        {len(iso_untrans)} miss ALL 4 untranslated C_{{a,b}} (multiplicities {mult_untrans}) => locally unsmoothable!")
+    print(f"    (d) E[2]-diagonal-aligned C_{{a,b}}^{{(t,t)}} (t in E[2]): {len(iso_e2)} pure-graph isolated nodes remain (multiplicities {mult_e2})!")
 
 
 def test_part2_higher_order_contractions_and_hrr():
