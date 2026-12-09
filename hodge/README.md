@@ -14,6 +14,7 @@ Automated multi-agent mathematical research notes, obstruction theorems, and Sym
 - [r2_a4_ganz_variational_hodge_loci.md](reports/r2_a4_ganz_variational_hodge_loci.md)
 - [r3_a2_spin8_eightfold_bundles.md](reports/r3_a2_spin8_eightfold_bundles.md)
 - [r3_a4_chern_bilinear_decidability.md](reports/r3_a4_chern_bilinear_decidability.md)
+- [r4_a4_effective_cone_and_rc_hodge.md](reports/r4_a4_effective_cone_and_rc_hodge.md)
 
 ## Symbolic Verification Scripts (`work/`)
 

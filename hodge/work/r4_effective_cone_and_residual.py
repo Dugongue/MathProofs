@@ -227,9 +227,12 @@ def run_weil_analysis(n):
     print(f"       By AM-GM ((1+r_k^2)/r_k >= 2, equality at r_k = 1), sharp minimum = {comass_bound}!")
 
     if hr_bound is not None:
-        improvement = sp.simplify(hr_bound / comass_bound)
-        print(f"  [OK] Comparison (n={n}): Comass bound ({comass_bound}) is STRICTLY TIGHTER than")
-        print(f"       Hodge-Riemann bound ({hr_bound}) by a factor of {improvement} (~ {float(improvement):.6f})!")
+        ratio_hr_wp = sp.simplify(hr_bound / comass_bound)
+        expected_ratio_hr_wp = sp.sqrt(sp.binomial(2 * n, n) / sp.Integer(2) ** (2 * n - 1))
+        assert sp.simplify(ratio_hr_wp - expected_ratio_hr_wp) == 0
+        assert ratio_hr_wp < 1
+        print(f"  [OK] Comparison (n={n}): Kleiman + Hodge-Riemann bound ({hr_bound} ~ {float(hr_bound):.6f}) is")
+        print(f"       STRICTLY TIGHTER than weak-positivity/comass bound ({comass_bound}) by factor {ratio_hr_wp} (~ {float(ratio_hr_wp):.6f})!")
 
     return int_omega_2n, int_w1_sq, hr_bound, comass_bound
 
