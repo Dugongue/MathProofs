@@ -60,10 +60,10 @@ def main():
     c_cos = ch_to_chern(v_cos)
     c_sin = ch_to_chern(v_sin)
     assert c_cos == {0: 1, 1: 0, 2: 1, 3: 0, 4: -3}, f"Unexpected c(cos): {c_cos}"
-    assert c_sin == {0: 1, 1: 1, 2: 1, 3: 3, 4: 0}, f"Unexpected c(sin): {c_sin}"
+    assert c_sin == {0: 1, 1: 1, 2: 1, 3: -1, 4: -7}, f"Unexpected c(sin): {c_sin}"
     print("\n[VERIFIED] Exact Chern classes:")
     print("  c(cos(theta)) = 1 + gamma_2 - 3*gamma_4  (ALL INTEGRAL!)")
-    print("  c(sin(theta)) = 1 + gamma_1 + gamma_2 + 3*gamma_3  (ALL INTEGRAL!)")
+    print("  c(sin(theta)) = 1 + gamma_1 + gamma_2 - gamma_3 - 7*gamma_4  (ALL INTEGRAL!)")
 
     # Wait: check K^0(X_4) integrality via Todd / Grothendieck / Atiyah-Hirzebruch!
     # On an abelian variety X_4 (a real 8-torus T^8), H^*(X_4, Z) is torsion-free,

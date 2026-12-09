@@ -17,6 +17,7 @@ Automated multi-agent mathematical research notes, obstruction theorems, and Sym
 - [r3_a2_spin8_eightfold_bundles.md](reports/r3_a2_spin8_eightfold_bundles.md)
 - [r3_a3_threefold_cubic_and_ihc.md](reports/r3_a3_threefold_cubic_and_ihc.md)
 - [r3_a4_chern_bilinear_decidability.md](reports/r3_a4_chern_bilinear_decidability.md)
+- [r4_a1_g32_unconditional_dominance.md](reports/r4_a1_g32_unconditional_dominance.md)
 - [r4_a2_spin88_pure_spinor_weil.md](reports/r4_a2_spin88_pure_spinor_weil.md)
 - [r4_a3_cicy_threefold_unprojected_h10.md](reports/r4_a3_cicy_threefold_unprojected_h10.md)
 - [r4_a4_effective_cone_and_rc_hodge.md](reports/r4_a4_effective_cone_and_rc_hodge.md)

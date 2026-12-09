@@ -466,20 +466,20 @@ def main():
         pair_ab = found4
 
     def embed_block(M, blk):
-        res = mat_eye(6, Qi)
+        res = [list(row) for row in mat_eye(6, Qi)]
         for a in range(2):
             for b in range(2):
                 res[2 * blk + a][2 * blk + b] = M[a][b]
-        return res
+        return tuple(tuple(row) for row in res)
 
     def block_swap(b1, b2):
-        res = mat_eye(6, Qi)
+        res = [list(row) for row in mat_eye(6, Qi)]
         for a in range(2):
             res[2 * b1 + a][2 * b1 + a] = Z_i
             res[2 * b2 + a][2 * b2 + a] = Z_i
             res[2 * b1 + a][2 * b2 + a] = O_i
             res[2 * b2 + a][2 * b1 + a] = O_i
-        return res
+        return tuple(tuple(row) for row in res)
 
     # Build r=13 tuple in G_8 wr S_3:
     # g_ord3 on blk 0 + pair_ab (2 or 4 refls) + remaining pairs of (r, r^-1) to total 8 refls + 4 block swaps
