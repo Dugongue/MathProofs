@@ -9,6 +9,7 @@ Automated multi-agent mathematical research notes, obstruction theorems, and Sym
 - [agent2_weil_cycles.md](reports/agent2_weil_cycles.md)
 - [agent3_secant_realization.md](reports/agent3_secant_realization.md)
 - [agent4_logic_obstructions.md](reports/agent4_logic_obstructions.md)
+- [r2_a4_ganz_variational_hodge_loci.md](reports/r2_a4_ganz_variational_hodge_loci.md)
 
 ## Symbolic Verification Scripts (`work/`)
 
@@ -18,3 +19,6 @@ Automated multi-agent mathematical research notes, obstruction theorems, and Sym
 - [audit_weil_projector.py](work/audit_weil_projector.py)
 - [auxiliary_nfold_and_covers.py](work/auxiliary_nfold_and_covers.py)
 - [discriminant_compensation.py](work/discriminant_compensation.py)
+- [r2_derived_ext2_and_eightfold.py](work/r2_derived_ext2_and_eightfold.py)
+- [r2_g25_monodromy_discriminant.py](work/r2_g25_monodromy_discriminant.py)
+- [r2_vhc_jet_obstruction.py](work/r2_vhc_jet_obstruction.py)
