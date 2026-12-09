@@ -410,23 +410,31 @@ def verify_part_b() -> None:
 def p_curvature_2x2(A_mat: sp.Matrix, t: sp.Symbol, p: int) -> sp.Matrix:
     """
     Compute the exact p-curvature matrix psi_p(nabla) in F_p(t)^{2x2} for a
-    rank-2 connection nabla(d/dt) = d/dt + A(t) via the recursion:
-      A_1 = A,   A_{k+1} = d(A_k)/dt + A_k * A   (mod p).
+    rank-2 connection nabla(d/dt) = d/dt + A(t) via the exact recursion:
+      A_1 = A,   A_{k+1} = d(A_k)/dt + A * A_k   (mod p).
     Then psi_p = A_p mod p.
     """
+    Fp = sp.GF(p)
+
     def mod_p_rat(expr):
         num, den = sp.fraction(sp.together(expr))
-        num_p = sp.Poly(num, t, modulus=p).as_expr()
-        den_p = sp.Poly(den, t, modulus=p).as_expr()
-        return sp.cancel(num_p / den_p)
+        P_num = sp.Poly(num, t, domain=Fp)
+        P_den = sp.Poly(den, t, domain=Fp)
+        if P_num.is_zero:
+            return sp.Integer(0)
+        g = sp.gcd(P_num, P_den)
+        P_num = sp.quo(P_num, g, domain=Fp)
+        P_den = sp.quo(P_den, g, domain=Fp)
+        return P_num.as_expr() / P_den.as_expr()
 
     def mat_mod_p(M):
         return M.applyfunc(mod_p_rat)
 
-    Ak = mat_mod_p(A_mat)
+    A_p = mat_mod_p(A_mat)
+    Ak = A_p
     for _ in range(1, p):
         dAk = Ak.applyfunc(lambda e: sp.diff(e, t))
-        Ak = mat_mod_p(dAk + Ak * A_mat)
+        Ak = mat_mod_p(dAk + A_p * Ak)
     return Ak
 
 
