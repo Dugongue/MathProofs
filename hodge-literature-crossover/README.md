@@ -28,6 +28,7 @@ Continuous multi-worker literature search (arXiv & Hexagon) and mathematical cro
 - [w5_l2_spin26_kuga_satake_and_kum_n_2026.md](w5_l2_spin26_kuga_satake_and_kum_n_2026.md)
 - [w5_l4_weil_eightfolds_and_markman_n4_wall.md](w5_l4_weil_eightfolds_and_markman_n4_wall.md)
 - [w_l1_motivated_cycles_delta01_census_zywina.md](w_l1_motivated_cycles_delta01_census_zywina.md)
+- [w_l1_mtc_weil_2nfolds_and_sato_tate_2507.md](w_l1_mtc_weil_2nfolds_and_sato_tate_2507.md)
 - [w_l1_periods_grothendieck_kz_decidability.md](w_l1_periods_grothendieck_kz_decidability.md)
 - [w_l1_weihrauch_periods_picard_computability.md](w_l1_weihrauch_periods_picard_computability.md)
 - [w_l2_kollar_voisin_benoist_cycle_smoothing.md](w_l2_kollar_voisin_benoist_cycle_smoothing.md)
