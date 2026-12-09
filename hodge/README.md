@@ -64,6 +64,7 @@ Automated multi-agent mathematical research notes, obstruction theorems, and Sym
 - [r8_a4_eta_null_smoothing_and_n34.md](reports/r8_a4_eta_null_smoothing_and_n34.md)
 - [r9_a1_single_prime_lifting_and_kummer_bezout.md](reports/r9_a1_single_prime_lifting_and_kummer_bezout.md)
 - [r9_a2_griffiths_weil_hypersurfaces.md](reports/r9_a2_griffiths_weil_hypersurfaces.md)
+- [r9_a3_twisted_chern_and_coniveau1_A6.md](reports/r9_a3_twisted_chern_and_coniveau1_A6.md)
 - [r9_a4_witt_tate_hodge_lifting.md](reports/r9_a4_witt_tate_hodge_lifting.md)
 
 ## Symbolic Verification Scripts (`work/`)
