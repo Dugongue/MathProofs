@@ -31,6 +31,7 @@ Continuous multi-worker literature search (arXiv & Hexagon) and mathematical cro
 - [w_l1_mtc_weil_2nfolds_and_sato_tate_2507.md](w_l1_mtc_weil_2nfolds_and_sato_tate_2507.md)
 - [w_l1_periods_grothendieck_kz_decidability.md](w_l1_periods_grothendieck_kz_decidability.md)
 - [w_l1_weihrauch_periods_picard_computability.md](w_l1_weihrauch_periods_picard_computability.md)
+- [w_l2_generalized_hodge_coniveau_complexity.md](w_l2_generalized_hodge_coniveau_complexity.md)
 - [w_l2_kollar_voisin_benoist_cycle_smoothing.md](w_l2_kollar_voisin_benoist_cycle_smoothing.md)
 - [w_l2_real_cycles_benoist_wittenberg_real_weil.md](w_l2_real_cycles_benoist_wittenberg_real_weil.md)
 - [w_l2_unramified_cohomology_h3nr_complexity_2610_18562.md](w_l2_unramified_cohomology_h3nr_complexity_2610_18562.md)
