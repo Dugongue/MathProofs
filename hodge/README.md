@@ -51,6 +51,7 @@ Automated multi-agent mathematical research notes, obstruction theorems, and Sym
 - [r6_a4_weil_calibration_rigidity.md](reports/r6_a4_weil_calibration_rigidity.md)
 - [r7_a1_manin_abelian_weil_decidability.md](reports/r7_a1_manin_abelian_weil_decidability.md)
 - [r7_a2_micro_window_cos_sin.md](reports/r7_a2_micro_window_cos_sin.md)
+- [r7_a3_real_weil_and_kv_smoothing.md](reports/r7_a3_real_weil_and_kv_smoothing.md)
 - [r7_a4_eta_null_subvarieties.md](reports/r7_a4_eta_null_subvarieties.md)
 - [r8_a1_manin_hk_morphism_and_revmath.md](reports/r8_a1_manin_hk_morphism_and_revmath.md)
 - [r8_a2_schottky_and_linfty_obstruction.md](reports/r8_a2_schottky_and_linfty_obstruction.md)
