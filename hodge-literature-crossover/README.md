@@ -31,3 +31,4 @@ Continuous multi-worker literature search (arXiv & Hexagon) and mathematical cro
 - [w_l1_weihrauch_periods_picard_computability.md](w_l1_weihrauch_periods_picard_computability.md)
 - [w_l2_kollar_voisin_benoist_cycle_smoothing.md](w_l2_kollar_voisin_benoist_cycle_smoothing.md)
 - [w_l4_proof_mining_witness_degree_bounds.md](w_l4_proof_mining_witness_degree_bounds.md)
+- [w_l4_sharp_ominimality_effective_cdk_hodge_loci.md](w_l4_sharp_ominimality_effective_cdk_hodge_loci.md)
