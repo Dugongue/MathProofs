@@ -21,3 +21,4 @@ Continuous multi-worker literature search (arXiv & Hexagon) and mathematical cro
 - [w4_l3_equivariant_prym_dt4_kummer_cy4_audit.md](w4_l3_equivariant_prym_dt4_kummer_cy4_audit.md)
 - [w4_l4_hermitian_mumford_perry_ss_surfaces.md](w4_l4_hermitian_mumford_perry_ss_surfaces.md)
 - [w5_l2_spin26_kuga_satake_and_kum_n_2026.md](w5_l2_spin26_kuga_satake_and_kum_n_2026.md)
+- [w5_l4_weil_eightfolds_and_markman_n4_wall.md](w5_l4_weil_eightfolds_and_markman_n4_wall.md)
