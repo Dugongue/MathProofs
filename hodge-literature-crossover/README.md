@@ -1,0 +1,11 @@
+# Hodge Conjecture Literature & Crossover Programme
+
+Continuous multi-worker literature search (arXiv & Hexagon) and mathematical crossover synthesis synced with the active Hodge Conjecture research tracks in `../hodge/`.
+
+## Reports
+
+- [MASTER_CROSSOVER_SYNTHESIS.md](MASTER_CROSSOVER_SYNTHESIS.md)
+- [w1_weil_sixfolds_monodromy_crossover.md](w1_weil_sixfolds_monodromy_crossover.md)
+- [w2_derived_secant_parity_crossover.md](w2_derived_secant_parity_crossover.md)
+- [w3_lagrangian_calibration_crossover.md](w3_lagrangian_calibration_crossover.md)
+- [w4_arithmetic_padic_logic_crossover.md](w4_arithmetic_padic_logic_crossover.md)
