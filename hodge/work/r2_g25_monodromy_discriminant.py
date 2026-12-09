@@ -514,7 +514,7 @@ def main():
             g26_r2.append(g)
     print(f"Order-2 reflections in G_26: {len(g26_r2)} (expected 9).")
 
-    for k_ord2 in [1, 2, 3, 4, 5]:
+    for k_ord2 in [1, 2, 3, 4]:
         n2 = 2 * k_ord2
         n3 = 6 - k_ord2
         found_26 = []
