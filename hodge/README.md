@@ -22,6 +22,7 @@ Automated multi-agent mathematical research notes, obstruction theorems, and Sym
 - [r4_a4_effective_cone_and_rc_hodge.md](reports/r4_a4_effective_cone_and_rc_hodge.md)
 - [r5_a2_d2_integrality_and_smoothing.md](reports/r5_a2_d2_integrality_and_smoothing.md)
 - [r5_a4_cancellation_and_sp_cone.md](reports/r5_a4_cancellation_and_sp_cone.md)
+- [r6_a2_markman_n3_vs_n4_secant.md](reports/r6_a2_markman_n3_vs_n4_secant.md)
 - [r6_a4_weil_calibration_rigidity.md](reports/r6_a4_weil_calibration_rigidity.md)
 
 ## Symbolic Verification Scripts (`work/`)
@@ -42,7 +43,10 @@ Automated multi-agent mathematical research notes, obstruction theorems, and Sym
 - [r3_threefold_cubic_h10.py](work/r3_threefold_cubic_h10.py)
 - [r4_cicy_threefold_h10.py](work/r4_cicy_threefold_h10.py)
 - [r4_effective_cone_and_residual.py](work/r4_effective_cone_and_residual.py)
+- [r4_g32_unconditional_dominance.py](work/r4_g32_unconditional_dominance.py)
 - [r4_spin88_mukai_orbits.py](work/r4_spin88_mukai_orbits.py)
 - [r5_d2_integrality_and_smoothing.py](work/r5_d2_integrality_and_smoothing.py)
 - [r5_sp_cone_weil_bounds.py](work/r5_sp_cone_weil_bounds.py)
+- [r5_threefold_bilinear_and_exterior.py](work/r5_threefold_bilinear_and_exterior.py)
+- [r6_markman_n3_vs_n4_secant.py](work/r6_markman_n3_vs_n4_secant.py)
 - [r6_weil_calibration_face.py](work/r6_weil_calibration_face.py)
