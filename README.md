@@ -1048,3 +1048,8 @@ Bilinear interfaces over arbitrary rings: for every commutative ring R, the answ
 <!-- clifford-monoids-are-the-tractable-monoids:start -->
 **CliffordMonoidsAreTheTractableMonoids** — Tesson's finite-monoid dichotomy made concrete, uniform and infinite: the tractable pseudovariety is exactly the commutative Clifford monoids (semilattices of abelian groups); systems over them are solved uniformly in the table size (arc consistency for the least component vector, justified by closure of solutions under idempotent component solutions, then Smith normal form); and bounded equations over a locally finite monoid with finite submonoids as device are in P iff it is commutative Clifford, NP-complete otherwise. (N,+) is NP-complete without any device, (Z,+) is in P. Informal, not independently audited.
 <!-- clifford-monoids-are-the-tractable-monoids:end -->
+
+
+<!-- explicit-smooth-projective-counterexample-to-mazur:start -->
+- [ExplicitSmoothProjectiveCounterexampleToMazur](ExplicitSmoothProjectiveCounterexampleToMazur/) — From any Diophantine definition of Z with m witnesses, explicit equations of a smooth projective variety of dimension m+3 whose real closure of rational points has infinitely many components (one Châtelet bundle kills the whole boundary); dense version in dim V+2; Poonen's (n+2)-fold question answered.
+<!-- explicit-smooth-projective-counterexample-to-mazur:end -->
