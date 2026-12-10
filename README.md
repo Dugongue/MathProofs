@@ -1304,3 +1304,9 @@ When do two scales (αZ, α^Z, Büchi V_k, orbits) ignite? One scale is inert in
 ### TermConditionsVersusPolymorphismConditions
 Which identities between operations tame a Diophantine problem? Term conditions (Mal'tsev, majority, semilattice, cyclic, Taylor) never do: each is realised by an algebra with Sigma_1-complete equations. Polymorphism conditions do, but only down to linear algebra: a Mal'tsev polymorphism exists iff the algebra is affine (proved for medial ones and for everything with a monoid reduct; rings: iff zero ring). The trivial polymorphism clone is shared by NP-complete ((N,+), (N,.), F_p, tropical), ER-complete (R) and Sigma_1-complete (Z, Q) problems, so polymorphisms see complexity but not decidability; (N,+) versus (Z,+,x) is a natural witness that the Birkhoff-type correspondence needs omega-categoricity. Informal, not independently audited. [Package](TermConditionsVersusPolymorphismConditions/)
 <!-- oplaw-terms-vs-polymorphisms:end -->
+
+
+<!-- oplaw-positive-shadow:start -->
+### [PositiveShadowCancellationLaw](PositiveShadowCancellationLaw/README.md)
+A semiring maps onto its Boolean/support shadow exactly when it is positive (zero-sum-free and entire); rings never do. Over every positive semiring, circuit size is bounded below by one universal support complexity (perfect-matching support needs 2^Ω(n), while det over Z is O(n⁴)), zero tests are linear-time and coefficient tests NP-complete, versus PIT and coC=P with cancellation. Cancellation buys exactly the gap between support complexity and true complexity. Informal, not independently audited.
+<!-- oplaw-positive-shadow:end -->
