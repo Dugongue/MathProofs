@@ -1292,3 +1292,9 @@ Negative law for expansions (N, +, R): no invariant of counting function, consec
 ### [CliffordLawForLinearMonoidEquations](CliffordLawForLinearMonoidEquations/README.md)
 Linear equations over a finitely generated commutative monoid are in P when it is a union of groups (two-sided, binary coefficients; extends Klíma–Tesson–Thérien beyond finite monoids) and NP-complete as soon as some element has "weight one", i.e. a homomorphism onto T = {0,1,∞} with 1+1 = ∞; the two cases are disjoint, and all f.g. cancellative monoids fall into one of them. Neither cancellation nor idempotence is the dividing line; positivity is. Dichotomy conjectured in general. Informal, not independently audited.
 <!-- oplaw-clifford-linear:end -->
+
+
+<!-- oplaw-scale-comparison:start -->
+### ComparisonLawForIndependentScales
+When do two scales (αZ, α^Z, Büchi V_k, orbits) ignite? One scale is inert in characteristic 0. Two independent scales ignite the full theory exactly when the ambient can compare them, through an order or through a valuation that reads both discretely. The exception is a purely additive ordered ambient with a quadratic ratio, where the comparison word is automatic (Hieronymi). Multiplication removes the exception, and existential fragments never see two scales. New: the same spiral γ^Z ⊆ C is stable and decidable in the complex field but defines Z in the real field. A logarithm on the scale's domain converts it into an additive trap, so (Q_p^an, (1+p)^Z) is undecidable although both parts are tame. A 20-row instance table, five refuted candidate laws, four conjectures (complex split scales, scale-blind ∃, Skolem, p-adic comparison). Informal, not independently audited. [Package](ComparisonLawForIndependentScales/)
+<!-- oplaw-scale-comparison:end -->
