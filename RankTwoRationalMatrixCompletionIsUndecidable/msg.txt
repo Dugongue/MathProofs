@@ -1,0 +1,6 @@
+Add RankTwoRationalMatrixCompletionIsUndecidable
+
+Rank-2 completion over fields of char not 2 is equivalent to polynomial
+systems; undecidable over Q although decidable over Z.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
