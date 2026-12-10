@@ -1,0 +1,9 @@
+Add SIntegerBorelCell: rank-two completion over S-integers as Borel-constrained equations
+
+Zero entries are Borel constraints and nonzero entries unipotent double
+cosets (any PID with finite residue rings); Z[1/p] torus normal form;
+ambient exponent equations undecidable via BS(1,p^2); DP of BS(1,k) open;
+divisibility over Z[1/p] undecidable. The Z[1/p] and real quadratic cells
+stay open, with the evidence on both sides stated.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
