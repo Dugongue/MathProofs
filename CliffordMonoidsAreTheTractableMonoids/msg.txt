@@ -1,0 +1,3 @@
+Add CliffordMonoidsAreTheTractableMonoids: commutative Clifford monoids are exactly the tractable ones, uniform algorithm, locally finite dichotomy
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
