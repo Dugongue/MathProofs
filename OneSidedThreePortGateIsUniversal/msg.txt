@@ -1,0 +1,8 @@
+Add OneSidedThreePortGateIsUniversal: u.y, u.y', u.(y+y') is universal
+
+One left view (no row readability, not two-sided) but a single-equation
+three-port gate on the column side; fixed universal instance with unit
+coefficients; every pair of the observations is decidable. Refutes
+one-sided => decidable; corrected law stated via total readable dimension.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
