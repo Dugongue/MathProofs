@@ -1,0 +1,9 @@
+Add SchanuelProvedInstancesLedger (PARTIAL)
+
+Ledger of tuples at which Schanuel's Conjecture is unconditionally known, each derived
+from a published theorem, with a concatenation criterion: the defect of a concatenation is
+the sum of defects plus a freeness defect, so known instances do not combine; (1) and (i pi)
+are instances while (1, i pi) is equivalent to the algebraic independence of e and pi.
+No new transcendence result; Schanuel's Conjecture remains open.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

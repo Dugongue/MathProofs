@@ -1383,3 +1383,8 @@ Index of ten law packages on how the structure of operations fixes decidability 
 <!-- generic-schanuel-property-and-countable-fibres:start -->
 - [GenericSchanuelPropertyAndCountableFibres](GenericSchanuelPropertyAndCountableFibres/) — Schanuel with full transcendence degree at very general points, sharp Ax-type bound on analytic families, exact fibre theorem (defect drops by one off a countable set), and a barrier: genericity never reaches a prescribed point. Status: PARTIAL; Schanuel's Conjecture remains open.
 <!-- generic-schanuel-property-and-countable-fibres:end -->
+
+
+<!-- schanuel-proved-instances-ledger:start -->
+- [SchanuelProvedInstancesLedger](SchanuelProvedInstancesLedger/) — every tuple at which Schanuel's Conjecture is unconditionally known (Hermite–Lindemann, Lindemann–Weierstrass, Nesterenko pairs, Gelfond–Diaz half, density-one integer families, very general tuples) with derivations, plus a concatenation criterion showing why instances do not combine (e, π). Status: PARTIAL; Schanuel's Conjecture remains open.
+<!-- schanuel-proved-instances-ledger:end -->
