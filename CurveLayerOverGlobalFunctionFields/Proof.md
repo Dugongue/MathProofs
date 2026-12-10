@@ -1,8 +1,8 @@
 # Proofs
 
-Informal, not independently audited. [recalled] marks inputs quoted from memory, not re-checked.
+Informal, not independently audited. [recalled] marks inputs quoted from memory, not re-checked. Revised 2026-12-10: §2 Steps 2–4 rewritten (the Frobenius-orbit argument now uses the absolute Frobenius of the target, and the orbits are full, not periodic); §3 rewritten (the height inequality is now cited from sources that were opened, and the one unchecked point, computability of its constant, is named). See §8 for the list of changes.
 
-Notation: K = F_q(B), with constant field F_q algebraically closed in K. For a finite extension F'/F_q, B_{F'} = B ⊗ F'. Fr denotes the relative p-power Frobenius morphism. For a curve Y over a finite field F' = F_{p^e}, the p^n-twist Y^{(p^n)} depends only on n mod e.
+Notation: K = F_q(B), with constant field F_q algebraically closed in K. For a finite field F' of order Q and an F'-scheme X, Φ_X denotes the absolute Q-power Frobenius of X (identity on points, f ↦ f^Q on functions). It is an F'-morphism, because it fixes F' pointwise, and it commutes with every morphism of F_p-schemes: g ∘ Φ_X = Φ_Y ∘ g for every g: X → Y.
 
 ## 0. Reductions shared with the characteristic-0 case
 
@@ -23,39 +23,66 @@ Conversely, given R(E), generators of E(K) are computable as in `afb184d` Theore
 
 Let C/K be isotrivial of genus g ≥ 2. Isotriviality is decidable: the moduli point is constant.
 
-**Step 1 (a constant model over a finite Galois extension).** Fix a constant curve C₀ over a finite field F₀ with C ⊗ K̄ ≅ C₀ ⊗ K̄; it is computable from the constant moduli point. The scheme Isom_K(C, C₀ ⊗ K) is finite étale over K, because automorphism group schemes of smooth curves of genus ≥ 2 are finite and unramified in every characteristic (Deligne–Mumford). So it has a point over a finite Galois separable extension L/K, which is computable. Enlarge L so that its constant field F' contains F₀ and the fields of definition of all automorphisms of C₀ ⊗ F̄₀. Write L = F'(B'), with B' a smooth projective curve over F', and G = Gal(L/K). Fixing an isomorphism φ: C ⊗ L → C₀ ⊗ L gives a cocycle ξ_σ = φ ∘ σ(φ)^{−1} ∈ Aut(C₀ ⊗ F'). Then
+**Step 1 (a constant model over a finite Galois extension).** Fix a constant curve D over a finite field F₀ with C ⊗ K̄ ≅ D ⊗ K̄; it is computable from the constant moduli point. The scheme Isom_K(C, D ⊗ K) is finite étale over K, because automorphism group schemes of smooth curves of genus ≥ 2 are finite and unramified in every characteristic (Deligne–Mumford). So it has a point over a finite Galois separable extension L/K, which is computable. Let F' (of order Q) be the constant field of L, write L = F'(B') with B' a smooth projective geometrically connected curve over F', and G = Gal(L/K). We enlarge F' (and L accordingly, by a constant field extension, which keeps L/K Galois) so that F' ⊇ F₀ and every isomorphism between D ⊗ F̄' and any of its Galois conjugates D^τ ⊗ F̄' (τ ∈ Gal(F̄'/F_q)) is defined over F'. This is a finite computation: these Isom schemes are finite.
 
-C(K) ≅ {P ∈ C₀(L) : ξ_σ(σ·P) = P for all σ ∈ G},
+Fix an isomorphism φ: C ⊗ L → D ⊗_{F'} L. For σ ∈ G, the σ-semilinear scheme automorphism id_C × Spec(σ) of C ⊗ L is carried by φ to a σ-semilinear scheme automorphism ρ_σ of D ⊗_{F'} L. The scheme D ⊗_{F'} L with the semilinear map ρ_σ exhibits an L-isomorphism D ⊗ L ≅ D^{σ} ⊗ L, where D^σ is the conjugate of D by σ|_{F'}. An L-isomorphism between constant curves of genus ≥ 2 is constant (Isom_{F'}(D, D^σ) is finite étale over F', so its L-points are its F'-points, by the choice of F'). Hence
 
-where σ·P is the natural semilinear action of G on C₀(L) = Mor(B', C₀ ⊗ F') (σ acts on B' and on F').
+ρ_σ = u_σ × Spec(σ), with u_σ an automorphism of the F_p-scheme D lying over σ|_{F'} on F'.
 
-**Step 2 (structure of C₀(L)).** Let f: B' → C₀ ⊗ F' be a morphism. Either f is constant, giving one of the finitely many points of C₀(F'), or f factors uniquely as f = h ∘ Fr^n with n ≥ 0, where Fr^n: B' → B'^{(p^n)} is the n-fold relative Frobenius and h: B'^{(p^n)} → C₀ ⊗ F' is separable and non-constant. Riemann–Hurwitz holds for separable maps in every characteristic, so deg h ≤ (2g(B') − 2)/(2g − 2). Separable non-constant maps to a curve of genus ≥ 2 are rigid: H⁰(f*T_{C₀}) = 0 because f*T_{C₀} has negative degree, so the Hom scheme is zero-dimensional at such maps. The Hom scheme of bounded degree is of finite type, so the separable maps form a finite set H_i for each of the finitely many twists B'^{(p^i)} (0 ≤ i < e, F' = F_{p^e}). These sets are computable: they are the zero-dimensional components of an explicit Hom scheme. They are defined over a finite extension of F', and we enlarge F' and L once more so that every h ∈ ∪ H_i is defined over F'.
+**Points.** D(L) = Hom_{F'}(Spec L, D) = Hom_{F'}(B', D), by the valuative criterion (D is proper). Under φ, C(L) ≅ D(L), and the Galois action on C(L) becomes the twisted action
 
-So C₀(L) = C₀(F') ⊔ {h ∘ Fr^n : n ≥ 0, n ≡ i (mod e), h ∈ H_i}, and the representation of each non-constant point is unique.
+T_σ(f) = u_σ ∘ f ∘ v_σ, where v_σ is the automorphism of the scheme B' induced by σ^{−1} (the exact convention, σ or σ^{−1}, does not matter below).
 
-**Step 3 (the fixed-point condition is periodic in n).** Take σ ∈ G and f = h ∘ Fr^n. The relative Frobenius commutes with morphisms up to twisting: for any morphism u, u^{(p^n)} ∘ Fr^n = Fr^n ∘ u. So
+T_σ(f) is again an F'-morphism: u_σ is σ-semilinear, v_σ is σ^{−1}-semilinear. So
 
-ξ_σ ∘ (σ·f) = ξ_σ ∘ (σ·h)^{tw} ∘ Fr^n,
+C(K) ≅ D(L)^G = {f ∈ Hom_{F'}(B', D) : T_σ(f) = f for all σ ∈ G}.
 
-where (σ·h)^{tw} is the conjugate of h by σ transported to the twist B'^{(p^n)}. It is again separable, and it depends on n only through n mod e', where e' is a computable multiple of e: σ acts on F' through a power of Frobenius, and all data are defined over F'. Uniqueness of the factorisation then gives
+**Step 2 (factoring off the Frobenius of the target).** Let Ψ(f) = Φ_D ∘ f. Every non-constant F'-morphism f: B' → D factors uniquely as
 
-f is a fixed point ⟺ ξ_σ ∘ (σ·h)^{tw(n mod e')} = h for all σ ∈ G.
+f = Φ_D^m ∘ h,  m ≥ 0,  h non-constant with inseparable degree deg_i(h) < Q.
 
-This is a condition on the pair (h, n mod e') alone. Checking every h ∈ ∪ H_i against every residue a mod e' is a finite computation. Write E = e'. Then
+*Existence.* Let p^k = deg_i(f). Write k = m·r + j with Q = p^r and 0 ≤ j < r. Let M = F'(B'). The image f^*(F'(D)) ⊂ M is a subfield over which M has inseparable degree p^k. The separable closure of f^*(F'(D)) in M is the unique subfield over which M is purely inseparable of degree p^k, namely M^{p^k} (M is a function field of one variable over the perfect field F'). So f^*(F'(D)) ⊂ M^{p^k} ⊂ M^{Q^m}. Define h^* = (Φ^m)^{−1} ∘ f^*, the Q^m-th root. It is a field embedding F'(D) → M, and it is F'-linear because c^{1/Q^m} = c for c ∈ F'. Then f^* = Φ^m ∘ h^*, i.e. f = h ∘ Φ_{B'}^m = Φ_D^m ∘ h. Inseparable degrees multiply: deg_i(h) = p^j < Q.
+*Uniqueness.* deg_i(Φ_D^m ∘ h) = Q^m·deg_i(h) with 1 ≤ deg_i(h) < Q determines m. And Φ_D ∘ h = Φ_D ∘ h' means h^*(x)^Q = h'^*(x)^Q for all x, so h = h' (Q-th powers are injective in a field of characteristic p).
 
-C(K) = (finite set of constant fixed points) ⊔ ⋃_{(h,a) admissible} {h ∘ Fr^n : n ≡ a (mod E)}.
+**Step 3 (the finite set H).** Let H be the set of non-constant F'-morphisms h: B' → D with deg_i(h) < Q. Each h ∈ H factors as h = s ∘ Fr^j with 0 ≤ j < r, Fr^j: B' → B'^{(p^j)} the relative Frobenius over F' and s: B'^{(p^j)} → D separable and non-constant. Since g(B'^{(p^j)}) = g(B'), Riemann–Hurwitz for separable maps (valid in every characteristic) gives deg s ≤ (g(B') − 1)/(g − 1). The morphisms of bounded degree form a scheme of finite type over F' (Grothendieck's Hom scheme), with explicit equations. At a separable non-constant s the tangent space is H⁰(s^*T_D) = 0, because deg s^*T_D = deg(s)(2 − 2g) < 0. Separability (ds ≠ 0) is an open condition. So the separable locus is an open subscheme of finite type all of whose points have zero tangent space: it is finite and étale over F', and its points are computable. After a last finite enlargement of F' (and L), every element of H is defined over F'. So H is a finite computable set.
 
-Each admissible pair contributes infinitely many distinct points, since the h ∘ Fr^n have strictly increasing degree.
+*H is stable under every T_σ:* u_σ and v_σ are scheme automorphisms, so T_σ(h) is non-constant with the same inseparable degree.
 
-**Step 4 (decision with punctures).** (C ∖ Z)(K) ≠ ∅ iff there is an admissible pair (each gives infinitely many points, so it is not exhausted by the finite Z), or a constant fixed point outside Z. Both are decidable. ∎
+**Step 4 (the fixed-point condition does not depend on m).** For every scheme morphisms u, v, Φ_D ∘ u = u ∘ Φ_D and v commutes with Φ_{B'}. Hence
+
+T_σ(Φ_D^m ∘ h) = u_σ ∘ Φ_D^m ∘ h ∘ v_σ = Φ_D^m ∘ T_σ(h).
+
+By uniqueness in Step 2 and T_σ(h) ∈ H,
+
+Φ_D^m ∘ h is G-fixed ⟺ T_σ(h) = h for all σ ∈ G.
+
+So, with H^G the G-fixed elements of the finite set H and D(F')^G the G-fixed constant points,
+
+C(K) ≅ D(F')^G ⊔ {Φ_D^m ∘ h : m ≥ 0, h ∈ H^G}.
+
+Each h ∈ H^G contributes infinitely many distinct points, since deg(Φ_D^m ∘ h) = Q^m deg h increases strictly. (In terms of C: C(K) is stable under the operation induced by Ψ, which on a constant curve is composition with the Q-Frobenius.)
+
+**Step 5 (decision with punctures).** (C ∖ Z)(K) ≠ ∅ iff H^G ≠ ∅ (an infinite family is not exhausted by the finite Z) or some point of D(F')^G lies outside φ(Z). Both are finite checks. ∎
+
+*Comparison with the first version.* The first version factored through powers of the relative Frobenius of the source B' and asserted that the transported conjugate of h depends on n only through n mod e'. That assertion was not proved there: identifying the twists B'^{(p^n)} for n in one residue class needs a choice of isomorphism that must itself be shown to be G-compatible. Using the absolute Frobenius of the target removes the issue, and shows that the admissible orbits are full Frobenius orbits {Φ^m ∘ h : m ≥ 0}, with no congruence condition on m. The decision procedure and the conclusion "decidable unconditionally" are unchanged.
 
 ## 3. Theorem 1(b): non-isotrivial curves of genus ≥ 2
 
-Samuel (1966) proved that C(K) is finite [recalled]. Szpiro's height inequality in characteristic p bounds the height of K-rational points of a non-isotrivial curve. The bound depends on g, g(B), the number of singular fibres and the inseparability degree p^m of the moduli map, which is computable from C [recalled: Szpiro, "Propriétés numériques du faisceau dualisant relatif", Astérisque 86, 1981]. With such a bound, C(K) is a search over finitely many sections of bounded degree. This is the one step resting on a recalled statement, and Theorem 1(c) is labelled accordingly.
+*Finiteness.* C(K) is finite for non-isotrivial C of genus ≥ 2 (Samuel 1966; see the account in Kebekus–Pereira–Smeets, arXiv 1905.02795, §3.4.2, which also attributes to Szpiro (Astérisque 86, 1981, Sect. 8, Cor. 1) the extension of Parshin's approach to arbitrary characteristic).
+
+*Height inequality (sources opened).* Kim, *Geometric height inequalities and the Kodaira–Spencer map*, Compositio Math. 105 (1997), as stated by the author in his expository note arXiv math/0210330, Theorem 5: if X/B is not isotrivial, then for algebraic points P,
+
+h(P) ≤ p^e (2g − 2) d(P) + O(√h(P)),
+
+where p^e is the inseparable degree of the classifying map B → M_g and d(P) is the relative discriminant (for a K-rational point d(P) = 2g(B) − 2). Kebekus–Pereira–Smeets (1905.02795, §3.2.5) state that their Theorem 3.8 with empty boundary in positive characteristic is due to Kim (1997, Thm. 1); their hypothesis is that the Kodaira–Spencer sequence does not split on the generic fibre. The reduction from "non-isotrivial" to "non-zero Kodaira–Spencer class" is by a purely inseparable base change: X is defined over L^r for a separable L/K and a power r of p, with non-zero Kodaira–Spencer class there (Healey–Hindes, arXiv 1805.10897, proof of Theorem 3.7, citing Voloch's survey, Cortona 1994). For a K-rational point the inequality reads h ≤ A + c√h with A explicit, hence h ≤ (c/2 + √(c²/4 + A))², a bound on the degree of the section.
+
+*Effectivity.* The decision procedure needs the implied constant c (and the base change data r, L) to be computable from the equations of C. The opened statements give the shape of the inequality but none of them asserts that the constant is effective; we could not obtain Szpiro's original Astérisque paper or Kim's Compositio paper. The constants in proofs of this type are intersection numbers on a computable model, so effectivity is expected, but it is not checked here. With a computable bound, C(K) is a finite search over sections of bounded degree.
+
+**Status of Theorem 1(b):** finiteness proved (Samuel); computability of C(K) proved modulo effectivity of the constant in the characteristic-p height inequality (named hypothesis EH_p). The first version described the dependence of Szpiro's bound on the number of singular fibres from memory; that description is withdrawn.
 
 ## 4. Theorem 1(c)
 
-R_K ≤_tt CL_K by §1. For CL_K ≤_T R_K: genus 0 by §0, genus one by §1, genus ≥ 2 by §§2–3, with finitely many queries to R_K. Every algorithm takes (q, B) as input, so the reduction is uniform. Without §3, the same argument gives CL_K^{≤1} ≡_T R_K, and isotrivial genus ≥ 2 is decided by §2. ∎
+R_K ≤_tt CL_K by §1. For CL_K ≤_T R_K: genus 0 by §0, genus one by §1, genus ≥ 2 by §§2–3, with finitely many queries to R_K. Every algorithm takes (q, B) as input, so the reduction is uniform. The genus ≥ 2 non-isotrivial step uses EH_p. Without §3, the same argument gives CL_K^{≤1} ≡_T R_K, and isotrivial genus ≥ 2 is decided by §2. Without EH_p one still has CL_K ≤_T R_K ⊕ F_K^{ni}, where F_K^{ni} lists the (finite) point sets of non-isotrivial curves of genus ≥ 2, exactly as over number fields. ∎
 
 ## 5. Theorem 2
 
@@ -68,8 +95,13 @@ The L-function L(E/K, s) is a polynomial in q^{−s}, computable from the reduct
 
 ## 6. Corollary 3
 
-Suppose T¹ holds for all elliptic surfaces over finite fields. Then CL_K is decidable (Theorems 1 and 2, modulo §3 for the genus ≥ 2 non-isotrivial part). H10(K) is undecidable (citations in README). So the undecidable instance families of H10(K) cannot consist only of curves: they need varieties of dimension ≥ 2. The unconditional part follows from §0 (genus 0), §2 (isotrivial genus ≥ 2) and §5 (the listed genus-one families). ∎
+Suppose T¹ holds for all elliptic surfaces over finite fields, and EH_p holds. Then CL_K is decidable (Theorems 1 and 2). H10(K) is undecidable (citations in README). So the undecidable instance families of H10(K) cannot consist only of curves: they need varieties of dimension ≥ 2. The unconditional part follows from §0 (genus 0), §2 (isotrivial genus ≥ 2) and §5 (the listed genus-one families). ∎
 
 ## 7. What is new
 
-The ingredients are classical. The new parts are: the uniform equivalence CL_K ≡_T R_K over all global function fields; the decision procedure for isotrivial curves of genus ≥ 2, based on the periodicity of the twisted fixed-point condition along Frobenius orbits; and the conditional placement of the classical undecidability of H10 over global function fields in dimension ≥ 2. A structure theorem for points on isotrivial curves as Frobenius orbits is probably known in some form (work of Voloch and others on the Mordell conjecture in characteristic p). We claim the decision procedure, not the structure.
+The ingredients are classical. The new parts are: the uniform equivalence CL_K ≡_T R_K over all global function fields (modulo EH_p in genus ≥ 2); the decision procedure for isotrivial curves of genus ≥ 2, based on the invariance of the twisted fixed-point condition under the absolute Frobenius of the target; and the conditional placement of the classical undecidability of H10 over global function fields in dimension ≥ 2. A structure theorem for points on isotrivial curves as Frobenius orbits is probably known in some form (work of Voloch and others on the Mordell conjecture in characteristic p). We claim the decision procedure, not the structure.
+
+## 8. Changes in the 2026-12-10 revision
+
+1. §2: the orbit description is now C(K) ≅ D(F')^G ⊔ {Φ^m ∘ h : m ≥ 0, h ∈ H^G}. The first version's "n ≡ a (mod E)" orbits and its periodicity argument are replaced; no descent of D to F_q is needed.
+2. §3: the recalled form of Szpiro's inequality is withdrawn. The inequality is cited in Kim's form from opened sources, and its effectivity is the named hypothesis EH_p. Theorem 1(b), 1(c) for genus ≥ 2 non-isotrivial curves and Corollary 3 now carry EH_p explicitly.
