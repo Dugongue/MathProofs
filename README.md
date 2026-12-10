@@ -1563,3 +1563,8 @@ Index of ten law packages on how the structure of operations fixes decidability 
 <!-- permanent-borel-normal-form:start -->
 - [Borel normal form and a block recursion for the row permanent](PermanentBorelNormalForm/README.md). Border decompositions of the row permanent normalize to a Borel-fixed one-point limit, where the slice-defect criterion becomes a single tensor-membership test; a Laplace-type recursion of the subset matrix isolates the doubling obstruction. The conjecture $b_n=2^{n-1}$ remains open. Written proofs, not independently audited.
 <!-- permanent-borel-normal-form:end -->
+
+
+<!-- permanent-contact-order-class:start -->
+- [Contact-order classes for the Segre border rank of the row permanent](PermanentContactOrderClass/README.md). Exact $2^{n-1}$ for arcs satisfying a per-summand contact-order condition, strictly larger than the pole-order class; $r\ge2^{n-1}-(n-2)e$ for arbitrary weights with $e$ violating summands; reduction to anchored flag-normal arcs in residue characteristic 2. The conjecture remains open. Written proofs, not independently audited.
+<!-- permanent-contact-order-class:end -->
