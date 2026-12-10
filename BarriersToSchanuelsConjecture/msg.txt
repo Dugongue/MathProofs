@@ -1,0 +1,9 @@
+Add BarriersToSchanuelsConjecture: twist barrier and existential undecidability
+
+Status: NO-GO (proved barriers). Schanuel's Conjecture remains open.
+SC fails for exp(cz) when e^c is algebraic, while Ax-Schanuel, EAC,
+o-minimality, decidability, quasiminimality and ignition are twist-invariant.
+Q is existentially 0-definable in (C, exp(cz)), so the existential theory is
+Sigma01-hard using Bhargava-Burungale (2611.16130).
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

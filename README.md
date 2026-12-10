@@ -1393,3 +1393,8 @@ Index of ten law packages on how the structure of operations fixes decidability 
 <!-- logical-form-of-schanuels-conjecture:start -->
 - [LogicalFormOfSchanuelsConjecture](LogicalFormOfSchanuelsConjecture/) — Schanuel's Conjecture and real SC are each ZFC-equivalent to a Pi03 sentence (a counterexample, if any, can be taken computable); real SC is a first-order scheme over R_exp and transfers to all models of Th(R_exp); truth value absolute under forcing and inner models. Status: PROVED (logical form only; Schanuel's Conjecture remains open).
 <!-- logical-form-of-schanuels-conjecture:end -->
+
+
+<!-- barriers-to-schanuels-conjecture:start -->
+- [BarriersToSchanuelsConjecture](BarriersToSchanuelsConjecture/) — Twist barrier: Ax-Schanuel, EAC, o-minimality, decidability, quasiminimality, ignition and Zilber-Pink for tori are invariant under exp(z) -> exp(cz), while SC fails for 3^z, so none of them can imply SC uniformly; Q is existentially definable in C_exp, so its existential theory is Sigma01-hard (via Z Diophantine in Q). Status: NO-GO (proved barriers; Schanuel's Conjecture remains open).
+<!-- barriers-to-schanuels-conjecture:end -->
