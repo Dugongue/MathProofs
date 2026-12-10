@@ -1,0 +1,8 @@
+Add ScaleSetsAndTheMasterFlipLaw: units vs boxes as the two keys of the Z/Q flip
+
+Two keys over any scalar ring; boxed scale set undecidable iff U nonempty; unit
+scale set decidable for finite U (mod effective S-unit theorem), undecidable for
+cofinite U with non-inverted primes >= 7; rank-2 completion over Z_(7) undecidable;
+no forward flip for rings f.g. as abelian groups; master-law conjecture.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

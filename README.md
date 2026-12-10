@@ -1252,3 +1252,8 @@ The ample field K = Frac(Z_(p)[[t]]) and its algebraic variant both carry no non
 <!-- adelic-compactness-law-for-bounded-equations:start -->
 **AdelicCompactnessLawForBoundedEquations**: bounded polynomial equations over a subring of Q are decidable exactly when the box bounds every place (equivalently, bounded height); with an archimedean box every ring Z[1/U], U nonempty, is Sigma01-hard (H10(Q) reduces to it via a nonzero gadget that approximates sqrt 13), so Z is the only subring of Q with decidable bounded H10, while under bounded height all of them are NP-complete. For rational piecewise-affine dynamics, height is space: height-bounded reachability is PSPACE-complete on both the integer and the rational side. Informal, not independently audited.
 <!-- adelic-compactness-law-for-bounded-equations:end -->
+
+
+<!-- scale-sets-and-the-master-flip-law:start -->
+**ScaleSetsAndTheMasterFlipLaw**: a forward Z/Q flip happens when the rational problem reads a scale set (units, or a bounded box) that rebuilds Q in boundedly many positive-existential steps while over Z the same scale set is {0,+-1}. The two scale sets have different phase boundaries on the subrings Z[1/U] of Q: boxes become undecidable as soon as one prime is inverted, unit structures stay decidable for finite U (S-unit theorem) and become undecidable for cofinite U with non-inverted primes >= 7, which gives undecidability of rank-2 matrix completion over Z_(7). Rings finitely generated as abelian groups never flip; without a class restriction no two-key iff law can hold. Informal, not independently audited.
+<!-- scale-sets-and-the-master-flip-law:end -->
