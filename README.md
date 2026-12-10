@@ -1217,3 +1217,8 @@ Adversarial audit of four results downstream of Manin's Conjecture 7.2, with par
 
 The ample field K = Frac(Z_(p)[[t]]) and its algebraic variant both carry no nontrivial henselian valuation. Yet their existential theories with t are undecidable. A definable set D with Z_(p)[[t]] ⊆ D ⊆ O_v reads off nontrivial rational zeros of forms through the residue field Q of the non-henselian t-adic valuation, and Poonen together with Bhargava–Burungale finishes the argument. For Frac(Q[[s,t]]), Hilbert's tenth problem over Q reduces to the existential theory with s and t, an existential analogue of Fehm's Example 9. Consequence: the large-fields boundary must allow non-henselian residue read-outs; this is proved modulo the decidability of p-integrality of algebraic power series. With Fehm's Corollary 7, creation in perfect ample fields needs non-injective read-outs. Informal, not independently audited. [Package](NonHenselianAmpleFieldsWithUndecidableExistentialTheory/)
 <!-- non-henselian-ample-fields-with-undecidable-existential-theory:end -->
+
+
+<!-- rank-two-completion-over-sintegers:start -->
+**[RankTwoCompletionOverSIntegers](RankTwoCompletionOverSIntegers/)**: over a PID with finite residue rings, rank-2 completion has bounded scales and reduces to plain equations in SL_2(R). This gives a second proof that the integer case is decidable. Over ℤ[1/p] the route contains the Diophantine problem of BS(1, p²), which is open after arXiv 2502.09442; over real quadratic O_K it contains a Sol lattice. The unit-rank dichotomy is stated as an open question. Partial result; informal, not independently audited.
+<!-- rank-two-completion-over-sintegers:end -->

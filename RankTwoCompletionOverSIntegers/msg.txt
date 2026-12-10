@@ -1,0 +1,7 @@
+Add RankTwoCompletionOverSIntegers
+
+Bounded-determinant lemma; rank-2 completion over a PID reduces to plain
+equations in SL_2(R); barrier: D(BS(1,p^2)) and Sol lattices embed via the
+Borel. Decidability over Z[1/p] left open (partial result).
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
