@@ -1,0 +1,3 @@
+Add FiniteResidueFieldsDecideLocalDiophantineProblems: H10 of Z_p[[x]] and of every arithmetic completion is decidable
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
