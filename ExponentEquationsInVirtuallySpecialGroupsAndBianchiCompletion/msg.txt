@@ -1,0 +1,10 @@
+Add ExponentEquationsInVirtuallySpecialGroupsAndBianchiCompletion
+
+Repair of the Lohrey-Zetzsche finite-extension transfer for exponent
+equations with repeated variables (common period m!), effective
+semilinearity of exponent systems in virtually special groups; rank-two
+completion and determinant systems decidable over every imaginary quadratic
+ring of integers (any class number); CV-systems in H_3(O_K) decidable; the
+Plucker criterion for class-two groups refuted by H_3(O_K).
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
