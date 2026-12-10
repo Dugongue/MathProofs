@@ -964,3 +964,8 @@ Establishes four theorems on Galluzzi's exceptional rational $(2,2)$ Hodge class
 <!-- hilbert-tenth-for-curves-over-ct-and-picard-numbers:start -->
 - [HilbertTenthForCurvesOverCtAndPicardNumbers](HilbertTenthForCurvesOverCtAndPicardNumbers/) — Hilbert's tenth problem over ℂ(t) restricted to curves is truth-table equivalent to computing Picard numbers of Weierstrass elliptic surfaces over ℚ̄, and is unconditionally decidable when all Jacobian surfaces are constant, rational or K3.
 <!-- hilbert-tenth-for-curves-over-ct-and-picard-numbers:end -->
+
+
+<!-- mazur-conjecture-fails-for-smooth-projective-varieties:start -->
+- [MazurConjectureFailsForSmoothProjectiveVarieties](MazurConjectureFailsForSmoothProjectiveVarieties/) — Using Bhargava–Burungale and Poonen 2009, a smooth projective geometrically integral X/ℚ with X(ℚ) Zariski dense inside one real component C whose rational closure has continuum many components, with matching Cantor limit sets at every prime and adelically.
+<!-- mazur-conjecture-fails-for-smooth-projective-varieties:end -->

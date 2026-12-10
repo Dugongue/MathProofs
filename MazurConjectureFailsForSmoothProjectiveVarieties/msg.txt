@@ -1,0 +1,8 @@
+Add MazurConjectureFailsForSmoothProjectiveVarieties: Mazur's Conjecture 3 fails for smooth projective varieties with dense rational points
+
+Using Bhargava-Burungale (2611.16130) and Poonen's Theorem 1.3 (JEMS 2009, checked at source):
+a smooth projective geometrically integral X over Q and a real component C with X(Q) ∩ C Zariski
+dense and continuum many components in its real closure. Also local, semialgebraic/o-minimal,
+p-adic (not a countable union of analytic submanifolds) and adelic forms; dim X >= 2.
+The route through the fixed variety of Hexagon 2612.00539 is killed (coding dense in a real torus).
+Existence proof; explicit X open. Written proof, not independently audited.

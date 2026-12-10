@@ -1,0 +1,1 @@
+- [MazurConjectureFailsForSmoothProjectiveVarieties](MazurConjectureFailsForSmoothProjectiveVarieties/) — Using Bhargava–Burungale and Poonen 2009, a smooth projective geometrically integral X/ℚ with X(ℚ) Zariski dense inside one real component C whose rational closure has continuum many components, with matching Cantor limit sets at every prime and adelically.
