@@ -1,0 +1,10 @@
+Add MurphysLawForTheTopologyOfRationalPoints
+
+Closures of rational value sets are exactly the c.e. closed sets.
+Compactness law: closure-meets-T is Σ⁰₁ / Π⁰₂ / Σ⁰₃ for T open /
+compact / closed, sharp on one fixed variety. Mazur's question is Σ⁰₃
+(Σ⁰₃-complete on value-set fibres). Uncountability is Σ¹₁-complete.
+Weak approximation at a test set is Π⁰₂-complete. Includes a
+bounded-witness lemma. Informal, not independently audited.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

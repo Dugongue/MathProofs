@@ -1568,3 +1568,8 @@ Index of ten law packages on how the structure of operations fixes decidability 
 <!-- permanent-contact-order-class:start -->
 - [Contact-order classes for the Segre border rank of the row permanent](PermanentContactOrderClass/README.md). Exact $2^{n-1}$ for arcs satisfying a per-summand contact-order condition, strictly larger than the pole-order class; $r\ge2^{n-1}-(n-2)e$ for arbitrary weights with $e$ violating summands; reduction to anchored flag-normal arcs in residue characteristic 2. The conjecture remains open. Written proofs, not independently audited.
 <!-- permanent-contact-order-class:end -->
+
+
+<!-- murphys-law-for-the-topology-of-rational-points:start -->
+**MurphysLawForTheTopologyOfRationalPoints** — Informal, not independently audited. Uses Bhargava–Burungale (ℤ Diophantine in ℚ) and Poonen's Theorem 1.3. The real closures of rational value sets g(Y(ℚ)) of morphisms from regular projective varieties are exactly the c.e. closed sets. One fixed variety realises all of them as fibres. Compactness law: "the closure of Y(ℚ) meets a semialgebraic test set T" is Σ⁰₁ for open T, Π⁰₂ for compact T and Σ⁰₃ for closed T, and each bound is sharp on one fixed variety. Mazur's finiteness question is Σ⁰₃ for every projective variety and Σ⁰₃-complete on value-set fibres. Uncountability is Σ¹₁-complete. Weak approximation at a test set is Π⁰₂-complete. A real-bounded Diophantine-definition lemma gives every affine statement from Bhargava–Burungale alone.
+<!-- murphys-law-for-the-topology-of-rational-points:end -->
