@@ -1,0 +1,3 @@
+Add NoGenericDecidabilityLaw: strongly generically undecidable one-parameter families over Z, Q, O_K and Q-BLIN
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

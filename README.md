@@ -1128,3 +1128,8 @@ Informal, not independently audited.
 <!-- affine-bounded-equations-are-residuosity-problems:start -->
 **AffineBoundedEquationsAreResiduosityProblems** — Linear systems over exponentially large finite abelian groups given by succinct codes (Z_n^*, Z_{n²}^*, F_q^*, elliptic curve groups) are exactly power-subgroup membership problems: one Smith normal form turns any system into a conjunction of tests "c ∈ dG". Split families with known cyclic factors are polynomial; quadratic residuosity, Paillier's composite residuosity and higher residuosity are each one such test. Over Z_n^* the problem is quadratic-residuosity-hard, reducible to factoring, and in NP ∩ coNP, so it is a natural NP-intermediate candidate among bounded existential problems; the affine side of the bounded dichotomy fails for succinct slices precisely through residuosity. Informal, not independently audited.
 <!-- affine-bounded-equations-are-residuosity-problems:end -->
+
+
+<!-- no-generic-decidability-law:start -->
+**NoGenericDecidabilityLaw** — Generic decidability is a property of the instance distribution, not of the structure. A block-coded c.e. set defeats every never-wrong partial algorithm (halting set of lower density 0) and every total algorithm (errors of upper density at least 1/2); through positive-existential interpretations of arithmetic this gives one-parameter Diophantine families over Z, Q (Bhargava–Burungale), every ring of integers (Koymans–Pagano) and inside Q-BLIN that are strongly generically undecidable, while natural coefficient distributions on the same structures are generically decidable. Extends Rybalov's generic undecidability results. Informal, not independently audited.
+<!-- no-generic-decidability-law:end -->
