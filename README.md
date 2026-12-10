@@ -1163,3 +1163,8 @@ Informal, not independently audited.
 <!-- rank-law-for-integral-bilinear-forms:start -->
 **RankLawForIntegralBilinearForms** — For every integral bilinear form B, realising a partial table of values B(u_i, v_j) by integer vectors is decidable when rank B ≤ 2 and has one fixed universal table (every c.e. set as the answer set of two varying entries) when rank B ≥ 3; unimodularity, signature and discriminant play no role. Corollaries: intersection numbers on closed 4-manifolds are decidable iff b_2 ≤ 2, on surfaces iff genus 1; K3 Picard number 2 versus 3; the O(B) form of the "virtually free" law is refuted. Informal, not independently audited; proved modulo Diekert–Elder.
 <!-- rank-law-for-integral-bilinear-forms:end -->
+
+
+<!-- three-mechanisms-phase-diagram:start -->
+**ThreeMechanismsPhaseDiagram** — The phase diagram of bilinear systems Σ_{k≤t} a_k⟨u, v⟩ = c by rank r, terms t and ring R: over ℤ decidable iff t = 1 and r ≤ 2; universality arises from exactly three mechanisms, a second term (two terms already universal in rank one, via J. Robinson's identity), a third coordinate (Shitov), or invertibility (rank two is ∃Th(k)-hard over every domain with a field k of constants and a retraction, so undecidable over ℚ[t]). States a Borel-subgroup criterion as a conjecture and lists the open ring cells. Informal, not independently audited.
+<!-- three-mechanisms-phase-diagram:end -->

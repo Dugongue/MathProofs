@@ -1,0 +1,9 @@
+Add ThreeMechanismsPhaseDiagram: rank/terms/ring phase diagram for bilinear systems
+
+Over Z decidable iff one term and rank <= 2. Two terms already universal in
+rank one over every domain (Robinson's identity); rank >= 3 universal
+(Shitov); rank two is ExTh(k)-hard over any domain with a field of units k and
+a retraction (undecidable over Q[t]). Borel-subgroup criterion stated as a
+conjecture; open ring cells listed.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
