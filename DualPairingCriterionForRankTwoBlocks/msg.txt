@@ -1,0 +1,3 @@
+Add DualPairingCriterionForRankTwoBlocks: rank-two blocks are product gates iff the dual pairing of the readable functionals is nonzero; monomial criterion; alternating 2-path degenerate
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
