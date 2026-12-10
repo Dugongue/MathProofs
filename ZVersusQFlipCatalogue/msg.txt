@@ -1,0 +1,9 @@
+Add ZVersusQFlipCatalogue: vetted Z-decidable/Q-undecidable flips
+
+Vetted table of genuine flips (units/dilations and compactness), non-flips
+and reverse flips, with verdicts on four circulating examples. New: boxed
+H10(Q) == H10(Q) for every fixed box; 1-D integer piecewise-affine
+reachability decidable; rank-one groups over infinite fields e-interpret
+the field.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
