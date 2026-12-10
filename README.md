@@ -1518,3 +1518,8 @@ Index of ten law packages on how the structure of operations fixes decidability 
 <!-- uniformity-and-its-failure-modes-for-weil-witnesses:start -->
 - [UniformityAndItsFailureModesForWeilWitnesses](UniformityAndItsFailureModesForWeilWitnesses/) — Weil witness complexity as one-subvariety degree; barriers to refuting generic Weil HC; HC_W on new 6-dimensional loci of non-split sixfold families; (U) at fixed level as a finite check; either (U) or polynomial degree growth of the bounded-witness loci.
 <!-- uniformity-and-its-failure-modes-for-weil-witnesses:end -->
+
+
+<!-- permanent-segre-slice-defect:start -->
+- [Slice defects and the Segre border rank of the row permanent](PermanentSegreSliceDefect/README.md). A general-$n$ inequality $r\ge2^{n-1}-\sum\varepsilon$ for border decompositions of the row permanent, exact $2^{n-1}$ under a three-row slice condition on the limit scheme, a Segre reading of Han's Young flattening, and a prior-art survey. The conjecture $b_n=2^{n-1}$ remains open. Written proof, not independently audited.
+<!-- permanent-segre-slice-defect:end -->
