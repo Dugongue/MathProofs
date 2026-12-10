@@ -1,0 +1,10 @@
+Add UnitDilationLaw: scalar dilations decide the Z/Q flip for equations in algebraic groups
+
+Condition SD (a centraliser acting by scalars with infinite image on a
+commutative unipotent subgroup) makes G(k) interpret k by equations; over
+Z the scales are +-1. Flip theorem for Aff, B_2, SL_2, GL_2, PGL_2; no flip
+above rank one; SL_2(Z_(p)) undecidable for p >= 5; open cells for
+Aff(Z[1/S]) (S-unit equations; BS(1,p) decidability claim withdrawn by its
+authors), Sol lattices and anisotropic groups.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
