@@ -1,0 +1,8 @@
+Add BoxShadowsAreNotInvariantsOfTheProblem: every NP degree is a box shadow of the halting set
+
+Polynomial Diophantine representations of K realise every NP degree as their
+value-box shadow; exponential Diophantine ones do the same for bit boxes,
+including a shadow in P. Box hardness is a property of honest compilers, not
+of the set represented. Informal, unaudited.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
