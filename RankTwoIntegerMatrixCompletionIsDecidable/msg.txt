@@ -1,0 +1,8 @@
+Add RankTwoIntegerMatrixCompletionIsDecidable
+
+Integer rank-2 completion reduces to equations with rational constraints
+in SL_2(Z), hence decidable; with Shitov's rank-3 theorem this gives the
+exact threshold. One-term rank-2 pairing systems decidable, two-term
+universal.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

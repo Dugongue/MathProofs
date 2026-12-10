@@ -1070,3 +1070,8 @@ Are large fields exactly the fields where existential undecidability cannot be c
 <!-- prior-art-and-synthesis-mazur-topology-of-rational-points:start -->
 - [PriorArtAndSynthesisMazurTopologyOfRationalPoints](PriorArtAndSynthesisMazurTopologyOfRationalPoints/) — Mazur's conjectures and Poonen 2009 Thm 1.3 quoted at source; the smooth projective failure of Mazur's finiteness conjecture (continuum many components in one real component) is not in print, proved here from Bhargava–Burungale, with a 25-row synthesis table of what is proved, false, conditional and open.
 <!-- prior-art-and-synthesis-mazur-topology-of-rational-points:end -->
+
+
+<!-- rank-two-integer-matrix-completion-is-decidable:start -->
+Integer matrix completion of rank at most two is decidable: a partial integer matrix has an integer completion of rank at most 2 iff a system of equations with rational constraints over the virtually free group SL_2(Z) is solvable for one of finitely many guesses (prescribed determinants of primitive vectors become prescribed lower-left entries of A^{-1}B, a rational subset), hence decidable by Diekert-Elder / Lohrey-Senizergues. With Shitov's rank-3 undecidability this fixes the exact threshold (rank 1, 2 decidable; rank 3 undecidable, with one fixed pattern universal), and shows that for rank-2 integral pairings one-term systems are decidable while two-term systems are universal. Corollaries for the hyperbolic plane and single-commutator equations in the Heisenberg group. Informal, not independently audited.
+<!-- rank-two-integer-matrix-completion-is-decidable:end -->
