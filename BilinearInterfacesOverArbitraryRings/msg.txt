@@ -1,0 +1,7 @@
+Add BilinearInterfacesOverArbitraryRings
+
+Fixed-pattern answer sets of unimodular R-pairings are exactly the
+Diophantine subsets of R^m; integral height pairings on one fixed
+elliptic curve over C(t) (Mordell-Weil lattice E8) are universal.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
