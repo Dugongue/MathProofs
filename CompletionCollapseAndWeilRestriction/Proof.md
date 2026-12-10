@@ -1,14 +1,16 @@
 # Proofs
 
-Informal, not independently audited. Inputs from the literature are quoted in the form given in G. Rond, *Artin approximation*, arXiv 1506.04717 (v4), which we opened; the original papers were not opened. [recalled] marks the few statements quoted from memory.
+Informal, not independently audited. *Revised 12-10.* (AA) and (USA) are now taken from M. Artin, "Algebraic approximation of structures over complete local rings", Publ. Math. IHES 36 (1969) 23–58, which we opened. Only (Rec), Lascar 1978, is still quoted from G. Rond, *Artin approximation*, arXiv 1506.04717 (Remark 3.19). [recalled] marks the few statements quoted from memory.
 
 ## 0. Inputs
 
-**(AA) Algebraic Artin approximation** (Artin 1969; Rond, Theorem 2.16). Let k be a field and f(x, y) ∈ k[x, y]^p. If f(x, y(x)) = 0 for some y(x) ∈ k[[x]]^m, then for every c there is an algebraic power series solution ỹ(x) ∈ k⟨x⟩^m with ỹ ≡ y mod (x)^c. Here k⟨x⟩ is the henselization of k[x]_{(x)} (Rond, after Theorem 2.16).
+**(AA) Algebraic Artin approximation** (Artin 1969, Theorem (1.10); also Rond, Theorem 2.16). Artin's hypothesis: R is a field or an excellent discrete valuation ring, and A is the henselization of a finite-type R-algebra at a prime. There is no restriction on the characteristic. With R = k and A = k⟨x⟩, the henselization of k[x] at (x): if f(x, y) ∈ k[x, y]^p and f(x, y(x)) = 0 for some y(x) ∈ k[[x]]^m, then for every c there is ỹ(x) ∈ k⟨x⟩^m with f(x, ỹ) = 0 and ỹ ≡ y mod (x)^c.
 
-**(USA) Uniform strong approximation** (Artin 1969, Becker–Denef–Lipshitz–van den Dries 1979; Rond, Theorem 3.18). For all n, m, d there is a function β = β_{n,m,d}: ℕ → ℕ such that for every field k, every f(x, y) ∈ k[x, y]^r of total degree ≤ d (x = (x_1..x_n), y = (y_1..y_m)), every c and every y(x) ∈ k[[x]]^m with f(x, y(x)) ∈ (x)^{β(c)}, there is ỹ(x) ∈ k[[x]]^m with f(x, ỹ(x)) = 0 and ỹ − y ∈ (x)^c.
+**(USA) Uniform strong approximation** (Artin 1969, Theorem (6.1); also Rond, Theorem 3.18, which adds Becker–Denef–Lipshitz–van den Dries 1979). There is an integer function β(n, N, d, c) such that: for every field k, every f ∈ k[X, Y]^r with X = (X_1..X_n), Y = (Y_1..Y_N) and degree(f) ≤ d, and all polynomials ȳ ∈ k[X]^N with f(X, ȳ) ≡ 0 mod (X)^β, there is y ∈ k[X]^{h N} (henselization at (X)) with f(X, y) = 0 and y ≡ ȳ mod (X)^c. In Artin's statement "degree(f)" is the sum of the degrees of the f_i, so it also bounds the number of equations. *Characteristic.* The statement is for an arbitrary field. In the proof, the case where V = Spec k[X, Y]/(f) is not generically smooth over k[X] is handled explicitly. Then the characteristic is ≤ deg f, and Raynaud's argument passes to a purely inseparable extension k'/k of degree bounded in terms of deg f and uses Weil restriction (the functor Π of FGA) to drop the dimension. So the positive-characteristic case is covered in the original. Artin's Corollary (6.4) and the remark after it also note that for finite fields the weak form follows from (1.10) by compactness.
 
-**(Rec) Lascar 1978** (Rond, Remark 3.19). The function β of (USA) can be chosen recursive (as a function of n, m, d, c).
+**(Rec) Lascar 1978** (C. R. Acad. Sci. Paris 287; not obtained; quoted from Rond, Remark 3.19). The function β of (USA) can be chosen recursive. Artin obtains β by bounding his inductive proof with the Hermann–Stolzenberg degree bounds (his Theorem (6.5)), and Lascar verified that the resulting function is recursive. Only the many-one statements below use (Rec).
+
+**(Hen) Henselization as a colimit** (Stacks Project, Lemma 10.155.1 = Tag 04GN, and Proposition 10.144.4 = Tag 00UE, both opened). For a local ring (R, m, κ), R^h = colim S over pairs (S, q) with R → S étale and q over m with residue field κ. If R → S is étale at q, then S_g is standard étale over R for some g ∉ q, i.e. S_g ≅ (R[z]/(G))_H with G monic in z and G′ invertible in (R[z]/(G))_H.
 
 ## 1. Theorem A
 
@@ -24,7 +26,27 @@ Fix n. Let F(x, y) = (F_1, …, F_r) with F_i ∈ ℤ[x, y] (or with coefficient
 
 *Lower bound.* For a system G(y) = 0 over ℤ (no x): G has a solution in k iff it has one in k[[x]] (or k⟨x⟩): one direction by k ⊂ k[[x]], the other by applying the ring homomorphism k[[x]] → k, x ↦ 0, which fixes integers (and named constants of k). So H10(k) ≤_m H10(k[[x]]; x) by the identity map.
 
-Together: H10(k[[x]]; x) ≡_m H10(k⟨x⟩; x) ≡_m H10(k), with reductions independent of k.
+Together: H10(k[[x]]; x) ≡_m H10(k⟨x⟩; x) ≡_m H10(k), with reductions independent of k. This many-one form uses (Rec) to compute B.
+
+### 1.2 The Turing form without (Rec)
+
+For c ∈ ℕ let F^{(c)} be the truncated system built as above with B replaced by c. It is computable from (F, c) and needs no knowledge of β.
+
+**(i) Unsolvability is a Σ₁ condition relative to H10(k).** F has no solution in k[[x]] ⟺ there is c such that F^{(c)} has no solution in k. (⇐) A solution y in k[[x]] truncates to a solution of F^{(c)} for every c, as in (1 ⇒ 2). (⇒) Take c = β(n, m, d, 0) from Artin (6.1), which exists although we cannot compute it. If F^{(c)} had a solution, (6.1) would give an exact solution in k⟨x⟩ ⊂ k[[x]].
+
+**(ii) Solvability is a Σ₁ condition relative to H10(k).** F has a solution in k⟨x⟩ (equivalently, by (AA), in k[[x]]) ⟺ there exist the following *Hensel data over k*: polynomials G, H, u ∈ k[x, z] with G monic in z, u ∈ k[x], an element z_0 ∈ k, integers N, M, and polynomials p_1, …, p_m, q ∈ k[x, z], such that
+
+G(0, z_0) = 0, ∂_zG(0, z_0) ≠ 0, H(0, z_0) ≠ 0, u(0) ≠ 0, and u·H^M·H^{Nd}·F_i(x, p/H^N) ∈ (G) in k[x, z] for every i.
+
+(Here H^{Nd}F_i(x, p/H^N) is a polynomial because deg F_i ≤ d.) (⇐) By Hensel's lemma in the henselian ring k⟨x⟩, the monic G(x, z) has a unique root ζ ∈ k⟨x⟩ with ζ(0) = z_0, because z_0 is a simple root of G(0, z). Since H(0, z_0) ≠ 0 and u(0) ≠ 0, the elements H(x, ζ) and u are units of k⟨x⟩. Then y_j = p_j(x, ζ)/H(x, ζ)^N solves F. (⇒) Let y ∈ k⟨x⟩^m solve F. By (Hen) with R = k[x]_{(x)}, the finitely many y_j and the finitely many relations they satisfy already live in one étale R-algebra S with a prime q over (x) with residue field k. Shrinking by (Hen) again, S_g = (R[z]/(G))_H is standard étale and q survives in it. Clearing the denominators of the coefficients of G and H (elements of R, i.e. with nonzero constant term) gives polynomial data. Write each y_j as p_j/(v_j H^N) with p_j ∈ k[x, z] and v_j ∈ k[x], v_j(0) ≠ 0, then replace H by v_1⋯v_m·H. This does not change the localization at the prime, and it keeps H(0, z_0) ≠ 0. The image z_0 of z in κ(q) = k satisfies G(0, z_0) = 0, ∂_zG(0, z_0) ≠ 0 (G′ is invertible) and H(0, z_0) ≠ 0 (H is invertible). The relation F(y) = 0 in S_g becomes the stated ideal membership after multiplying by a power of H and by a unit u of R.
+
+For fixed degree bounds on G, H, u, p, q and fixed N, M, the Hensel data are a finite system of polynomial equations over ℤ in the unknown coefficients (each inequation a ≠ 0 becomes ∃b ab = 1), and the ideal membership becomes a coefficient identity. So "F is solvable" is a computable union over shapes of instances of H10(k).
+
+**(iii) The algorithm.** Given F and an H10(k) oracle, search simultaneously for c with F^{(c)} ∉ H10(k) and for a shape whose Hensel system lies in H10(k). Exactly one search succeeds. The algorithm does not depend on k. Hence H10(k[[x]]; x) ≡_T H10(k⟨x⟩; x) ≡_T H10(k) uniformly, from (AA), (USA) and (Hen) alone. The lower bound H10(k) ≤_m H10(k[[x]]; x) below is many-one in any case.
+
+### 1.3 Finite fields without any approximation function
+
+Let k = F_q. (a) If F^{(c)} is solvable in F_q for every c, pick polynomial truncations y^{(c)} with F(x, y^{(c)}) ∈ (x)^c. F_q[[x]]^m is compact in the (x)-adic topology (a product of finite discrete sets), so a subsequence converges to some y, and F(x, y) = 0 by continuity. Hence unsolvability is witnessed by some c with F^{(c)} unsolvable, and that is a finite check over F_q. (b) Solvability is witnessed by Hensel data as in §1.2(ii), which by (AA) exist whenever a formal solution exists, and which can be checked effectively over F_q. So H10(F_q[[x]]; x) is decidable using only Artin (1.10) and (Hen). This is the compactness argument Artin mentions after his Corollary (6.4).
 
 *Quotients.* If I = (g_1, …, g_s) with g_l ∈ ℤ[x] (or ℤ[κ][x]), a system F(y) = 0 over A/I (A = k[[x]] or k⟨x⟩) is solvable iff the system F_i(x, y) = Σ_l g_l z_{il} (new unknowns z) is solvable over A. Conversely H10(k) ≤_m H10(A/I) by the same specialisation argument when I ⊂ (x) (A/I → k is still a ring map fixing ℤ). ∎
 
@@ -45,7 +67,7 @@ Let X = Spec k[z_1, …, z_N]/J near P, and k' = k(P), separable over k, with pr
 ## 4. Corollaries
 
 1. *Decidable residue fields.* H10(k) is decidable for k algebraically closed (computable presentation; quantifier elimination), real closed (Tarski), ℚ_p and its finite extensions (Ax–Kochen–Ershov [recalled]), finite fields (finite search), pseudo-finite fields with decidable theory (Ax [recalled]). For each of them and each n, Theorem A decides solvability of systems over k[[x]] and k⟨x⟩, and Theorem C decides the local Diophantine problem at points of varieties over such k with separable residue fields.
-2. *Positive characteristic.* For k = F_q, solvability of systems of equations over F_q[[x_1, …, x_n]] with parameters x is decidable for all n. Denef and Schoutens proved decidability of the full existential theory of F_p[[t]] (inequations allowed) assuming resolution of singularities in characteristic p (as stated in Anscombe–Koenigsmann, arXiv 1306.6760, introduction); the unconditional part is exactly the inequation-free part. We did not find this corollary stated, but it is immediate from (USA)+(Rec), so it is presumably known.
+2. *Positive characteristic.* For k = F_q, solvability of systems of equations over F_q[[x_1, …, x_n]] with parameters x is decidable for all n. Denef and Schoutens proved decidability of the full existential theory of F_p[[t]] (inequations allowed) assuming resolution of singularities in characteristic p (as stated in Anscombe–Koenigsmann, arXiv 1306.6760, introduction); the unconditional part is exactly the inequation-free part. We did not find this corollary stated. By §1.3 it follows from Artin's (1.10) and compactness alone, as Artin himself remarks after his Corollary (6.4), so it is presumably known. For infinite fields k of characteristic p (for example F̄_p or F_q(s)), §1.2 gives H10(k[[x]]; x) ≡_T H10(k) from Artin's (6.1), which is valid in characteristic p. In particular H10(F̄_p[[x]]; x) is decidable.
 3. *Global vs local.* Denef proved H10(R[t]; t) undecidable for every integral domain R (Garcia-Fritz–Pasten, arXiv 1411.7109, introduction). For n ≥ 1, H10(k[x_1..x_n]; x) is undecidable too: a system over ℤ[x_1] has a solution in k[x_1, …, x_n] iff it has one in k[x_1] (specialise x_2 = … = x_n = 0). With Theorem A: for every field k with H10(k) decidable, H10 is undecidable over k[x] and decidable over k⟨x⟩ and k[[x]]. The undecidability is a global phenomenon.
 4. *Undecidable residue field.* By Bhargava–Burungale (2611.16130; totally real fields 2612.08971), H10(ℚ[[x]]) and H10(K[[x]]), K totally real, are undecidable, and so is the local Diophantine problem at every closed point of a variety over ℚ with k(P) = ℚ or totally real.
 5. *Rings of integers.* Theorem B with S = O_K, R = ℤ (O_K is free over ℤ) gives H10(O_K) ≤_m H10(ℤ); Koymans–Pagano (2412.01768) define ℤ positive-existentially in O_K, so H10(O_K) ≡_m H10(ℤ).
