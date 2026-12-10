@@ -1,0 +1,11 @@
+Add HeisenbergFragmentLaw: the three mechanisms as syntheses of the Heisenberg cocycle
+
+Pinned (CV) and single-use (SU) fragments of equations over H_3(R): CV is
+rank-2 completion, SU is equivalent to the positive-existential theory of
+(R,+,|). Shared commutator values alone give a fixed universal system in
+H_3(Z). SU is decidable over Z (all ranks) and Q, undecidable over every
+O_{K,S} with infinite units (Martinez-Ranero 2611.05687). Corrects the
+H_5 attribution of the second term, restricts the Borel criterion to CV,
+and records that DP(BS(1,k)) is open.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
