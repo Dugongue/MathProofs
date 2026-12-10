@@ -1,0 +1,9 @@
+Add UntwistedSplitInterfacesAreDecidable: no readout => decidable for untwisted one-term families
+
+Splitness (independent views under all realisable pins) is equivalent to the
+absence of readable carrier functionals; split untwisted families reduce to
+rational-constraint equations in GL_2(Z) and are decidable; twisted ones reduce
+to GL_2(Z[1/M]); untwistedness is decidable; invariance under linear
+constructions; exact escape set.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
