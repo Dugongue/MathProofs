@@ -1,0 +1,3 @@
+Add PermanentFlatteningBarriers: limits of flattening methods for the row permanent
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

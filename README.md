@@ -1523,3 +1523,8 @@ Index of ten law packages on how the structure of operations fixes decidability 
 <!-- permanent-segre-slice-defect:start -->
 - [Slice defects and the Segre border rank of the row permanent](PermanentSegreSliceDefect/README.md). A general-$n$ inequality $r\ge2^{n-1}-\sum\varepsilon$ for border decompositions of the row permanent, exact $2^{n-1}$ under a three-row slice condition on the limit scheme, a Segre reading of Han's Young flattening, and a prior-art survey. The conjecture $b_n=2^{n-1}$ remains open. Written proof, not independently audited.
 <!-- permanent-segre-slice-defect:end -->
+
+
+<!-- permanent-flattening-barriers:start -->
+- [Flattening barriers for the Segre border rank of the row permanent](PermanentFlatteningBarriers/README.md). Exterior-algebra and per-row Koszul flattenings certify less than $2^{n-1}$ for $n\ge4$ (asymptotically about $0.64$ and $0.74$ of it); injective per-row exterior flattenings are capped by the Segre cactus rank, with an algebra characterization of that rank. The conjecture remains open. Written proofs, not independently audited.
+<!-- permanent-flattening-barriers:end -->
