@@ -1257,3 +1257,8 @@ The ample field K = Frac(Z_(p)[[t]]) and its algebraic variant both carry no non
 <!-- scale-sets-and-the-master-flip-law:start -->
 **ScaleSetsAndTheMasterFlipLaw**: a forward Z/Q flip happens when the rational problem reads a scale set (units, or a bounded box) that rebuilds Q in boundedly many positive-existential steps while over Z the same scale set is {0,+-1}. The two scale sets have different phase boundaries on the subrings Z[1/U] of Q: boxes become undecidable as soon as one prime is inverted, unit structures stay decidable for finite U (S-unit theorem) and become undecidable for cofinite U with non-inverted primes >= 7, which gives undecidability of rank-2 matrix completion over Z_(7). Rings finitely generated as abelian groups never flip; without a class restriction no two-key iff law can hold. Informal, not independently audited.
 <!-- scale-sets-and-the-master-flip-law:end -->
+
+
+<!-- zqflip-laws-index:start -->
+**ZQFlipLawsIndex**: index of six packages on problems that are decidable over Z and undecidable over Q. Two mechanisms explain every vetted flip: units (Z cannot stretch, Q rebuilds multiplication from dilations; intrinsic, already at Z_(p) and Z_(7)) and boxes (finite in Z, infinite in Q; an artefact of measuring rationals at one place, gone under height). Rings finitely generated as abelian groups never flip; reverse flips collapsed under Bhargava-Burungale. Over the subrings Z[1/S] the yes/no phase boundary fills the whole axis, and the real geometry is in degrees between S and K_S. Includes verdicts on four circulating examples (two false or misattributed) and the open cells, chiefly the Z[1/p] layer (the open Diophantine problem of BS(1,p)). Informal, not independently audited.
+<!-- zqflip-laws-index:end -->

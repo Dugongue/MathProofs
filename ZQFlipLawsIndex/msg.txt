@@ -1,0 +1,8 @@
+Add ZQFlipLawsIndex: laws, phase diagrams and catalogue for Z/Q flips
+
+Index of ZVersusQFlipCatalogue, UnitDilationLaw, DiophantineSetsOverSubringsOfQ,
+PhaseDiagramOfSubringsOfQ, AdelicCompactnessLawForBoundedEquations and
+ScaleSetsAndTheMasterFlipLaw, with consistency checks, verdicts on the outside
+examples, open cells and an assessment.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
