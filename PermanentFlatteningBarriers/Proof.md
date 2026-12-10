@@ -1,6 +1,6 @@
 # Flattening barriers for the Segre border rank of the row permanent
 
-Prior art. A limited arXiv search (API queries "permanent tensor" with "border rank", and "cactus rank" with "permanent") found no proof of $b_n=2^{n-1}$ for general $n$. The newest relevant item is Han–Ju–Kim (2503.12032): recursive Koszul flattenings give $8,15,29,55$ for $n=4,\dots,7$ in characteristic 0. W1 owns the definitive prior-art verdict.
+Prior art. A limited arXiv search (API queries "permanent tensor" with "border rank", and "cactus rank" with "permanent") found no proof of $b_n=2^{n-1}$ for general $n$. The newest relevant item is Han–Ju–Kim (2503.12032): recursive Koszul flattenings give $8,15,29,55$ for $n=4,\dots,7$ in characteristic 0. The companion package on slice defects gives the fuller prior-art survey.
 
 ---
 
