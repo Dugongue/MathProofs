@@ -1085,3 +1085,8 @@ Integer matrix completion of rank at most two is decidable: a partial integer ma
 <!-- prior-art-and-rules-for-brane-landscape-decidability:start -->
 - [PriorArtAndRulesForBraneLandscapeDecidability](PriorArtAndRulesForBraneLandscapeDecidability/) — On a fixed orientifold the full chiral spectrum is a complete bilinear pattern, so D6-brane spectrum realisability with arbitrary integral classes is decidable, SUSY on T⁶/ΩR is trivial and Douglas–Taylor finiteness is effective; exact model-building rules and prior art.
 <!-- prior-art-and-rules-for-brane-landscape-decidability:end -->
+
+
+<!-- functional-universality-for-bounded-equations:start -->
+**FunctionalUniversalityForBoundedEquations** — Bounded equation solving stays universal in a purely functional language: for every language A there is a mono-unary algebra (one operation g with g∘g constant) and a semigroup nilpotent of class 3 (hence locally finite), each with a device of finite subalgebras, whose bounded problem is equivalent to the conjunctive closure of A. Membership is encoded by preimages, which equations can assert but never deny. Consequences: the P / NP-complete dichotomy fails inside both classes unless P = NP; every finite slice is tractable while the union is not; and adjoining an identity element makes the semigroup NP-complete, so for locally finite semigroups the identity is exactly the switch between dichotomy and universality. Informal, not independently audited.
+<!-- functional-universality-for-bounded-equations:end -->
