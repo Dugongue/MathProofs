@@ -1133,3 +1133,8 @@ Informal, not independently audited.
 <!-- no-generic-decidability-law:start -->
 **NoGenericDecidabilityLaw** — Generic decidability is a property of the instance distribution, not of the structure. A block-coded c.e. set defeats every never-wrong partial algorithm (halting set of lower density 0) and every total algorithm (errors of upper density at least 1/2); through positive-existential interpretations of arithmetic this gives one-parameter Diophantine families over Z, Q (Bhargava–Burungale), every ring of integers (Koymans–Pagano) and inside Q-BLIN that are strongly generically undecidable, while natural coefficient distributions on the same structures are generically decidable. Extends Rybalov's generic undecidability results. Informal, not independently audited.
 <!-- no-generic-decidability-law:end -->
+
+
+<!-- corrections-to-rank-two-integer-matrix-completion-is-decidable:start -->
+- [CorrectionsToRankTwoIntegerMatrixCompletionIsDecidable](CorrectionsToRankTwoIntegerMatrixCompletionIsDecidable/) — Line-by-line audit of integer rank-2 completion. Theorem A is correct but is prior art (ManinAIFrontiers/completion, which also proves NP-completeness). The "EXPSPACE for binary entries" correction is itself wrong (PSPACE directly, NP by Lohrey–Zetzsche). The apparent conflict with the field reduction is resolved: its only division is the scalar gadget xu = 1, which over ℤ forces every label to ±1. New: one-term cross-Gram systems are decidable for every integral binary form, and same-set Gram systems for unimodular ones. Informal, not independently audited.
+<!-- corrections-to-rank-two-integer-matrix-completion-is-decidable:end -->

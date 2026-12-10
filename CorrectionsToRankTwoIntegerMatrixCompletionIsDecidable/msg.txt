@@ -1,0 +1,7 @@
+Add CorrectionsToRankTwoIntegerMatrixCompletionIsDecidable
+
+Audit of integer rank-2 completion: correct but prior art (NP-complete in
+ManinAIFrontiers/completion); complexity correction fixed; field-vs-integer
+conflict located in the unit gadget; all binary forms decidable (cross-Gram).
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
