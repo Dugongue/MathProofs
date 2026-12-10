@@ -8,6 +8,10 @@ Status: informal, not independently audited. Proved in full in `Proof.md`. The o
 
 **Corollary B.** Rank-≤ 2 completion over ℚ is undecidable, already for partial matrices with integer entries.
 
+**Addendum (`GenericGadgets.md`).** Generic auxiliary points remove the case split. For every infinite field K of characteristic ≠ 2, COMPL_2(K) and POLY(K) are **polynomial-time many-one equivalent**. Consequences:
+- rank-2 completion over ℝ is **∃ℝ-complete** (Shitov's theorem gives this for rank 3);
+- over ℚ there is **one fixed pattern** P(α, β), with two varying entries, such that P(e+1, n+1) has a rational rank-≤ 2 completion iff n ∈ W_e. The corresponding questions about this one pattern have index-set complexity Σ⁰₂ (finite), Σ⁰₃ (cofinite) and Σ⁰₄ (Turing-complete).
+
 Together with RankTwoIntegerMatrixCompletionIsDecidable (sha 8f376ca) this gives:
 
 | rank bound | over ℤ | over ℚ |
@@ -40,8 +44,7 @@ A rank-2 completion is a configuration of vectors u_i, w_j ∈ K² with prescrib
 
 ## Open questions
 
-1. Is there one fixed rational rank-2 pattern whose answer sets, as two entries vary, are all c.e. sets? The disjunctive case split prevents a fixed pattern.
-2. Is rank-2 completion over ℝ ∃ℝ-complete under polynomial-time many-one reductions?
+1. ~~One fixed rational pattern~~ and 2. ~~∃ℝ-completeness~~: both answered yes in `GenericGadgets.md`.
 3. Characteristic 2. Over ℤ[1/p] and over rings of integers O_K ≠ ℤ, the scales form an infinite unit group but not a field, so neither argument applies directly.
 
 ## Credits
