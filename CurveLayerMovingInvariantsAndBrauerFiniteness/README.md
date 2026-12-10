@@ -1,6 +1,6 @@
 # The curve layer of Hilbert's tenth problem: moving invariants and Brauer finiteness one level down
 
-**Status: informal, not independently audited.** Theorems A, B and C(i) are proved (folklore ingredients, assembled here; we found no statement of the Turing equivalences in the literature). Theorem C(ii)–(iii) are proved conditionally, each hypothesis named. Section 5 lists conjectures.
+**Status: informal, not independently audited.** Theorems A, B and C(i) are proved (folklore ingredients, assembled here; we found no statement of the Turing equivalences in the literature). Theorem C(ii)–(iii) are proved conditionally, each hypothesis named. Section 5 lists conjectures. Revised 2026-12-10: the effectivity of 2-descent over ℂ(t) (Proof.md E6, case (b)), sketched in the first version, is now proved by an elementary argument (explicit 2-coverings and a finite group of classes unramified outside the bad places), and the genus-one membership test is made explicit by a fibre test (E7).
 
 ## The principle
 
