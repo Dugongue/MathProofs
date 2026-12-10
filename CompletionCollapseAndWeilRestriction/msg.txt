@@ -1,0 +1,3 @@
+Add CompletionCollapseAndWeilRestriction: H10 of completions and henselizations equals H10 of the residue field; Weil restriction law
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
