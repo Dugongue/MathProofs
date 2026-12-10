@@ -1,0 +1,8 @@
+Add UniformityAndItsFailureModesForWeilWitnesses: uniform Weil witness bound, barriers and effective finite check
+
+Weil projector makes witness complexity a single-subvariety degree; Northcott,
+mass and ladder barriers to refuting generic Weil HC; polarization switch gives
+HC_W on 6-dimensional special loci of every non-split sixfold family (given
+Markman); effective Theorem B gives a decidable finite check at each level;
+quantitative dichotomy via Hecke equidistribution. Partial results; the Weil
+frontier remains open.

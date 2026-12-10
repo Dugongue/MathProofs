@@ -1,0 +1,1 @@
+- [UniformityAndItsFailureModesForWeilWitnesses](UniformityAndItsFailureModesForWeilWitnesses/) — Weil witness complexity as one-subvariety degree; barriers to refuting generic Weil HC; HC_W on new 6-dimensional loci of non-split sixfold families; (U) at fixed level as a finite check; either (U) or polynomial degree growth of the bounded-witness loci.

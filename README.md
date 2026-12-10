@@ -1513,3 +1513,8 @@ Index of ten law packages on how the structure of operations fixes decidability 
 <!-- flat-class-escape-for-weil-witnesses:start -->
 - [FlatClassEscapeForWeilWitnesses](FlatClassEscapeForWeilWitnesses/) — Off a proper closed set, bounded Weil witnesses on the CM isogeny class must be flat-class and not divisor products, so Hermitian-lattice reduction cannot prove the uniform bound.
 <!-- flat-class-escape-for-weil-witnesses:end -->
+
+
+<!-- uniformity-and-its-failure-modes-for-weil-witnesses:start -->
+- [UniformityAndItsFailureModesForWeilWitnesses](UniformityAndItsFailureModesForWeilWitnesses/) — Weil witness complexity as one-subvariety degree; barriers to refuting generic Weil HC; HC_W on new 6-dimensional loci of non-split sixfold families; (U) at fixed level as a finite check; either (U) or polynomial degree growth of the bounded-witness loci.
+<!-- uniformity-and-its-failure-modes-for-weil-witnesses:end -->
