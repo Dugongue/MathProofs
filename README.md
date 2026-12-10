@@ -1153,3 +1153,8 @@ Informal, not independently audited.
 <!-- fixed-system-universality-in-nilpotent-groups:start -->
 **FixedSystemUniversalityInNilpotentGroups** — Every finitely generated nilpotent group that is not virtually abelian has one fixed system of equations, with two exponent parameters, whose answer sets are exactly the c.e. sets (Conjecture 4.1 of the commutator package). The tool is the second-centre commutator map: ζ_2(G) is defined by equations, and (a, x) ↦ [a, x] is bilinear into the centre. With the affine ceiling this gives a semilinear vs all-c.e. dichotomy for all nilpotent groups. The proof is modulo the bilinear compiler (Manin 7.2 proof plus Koymans–Pagano), and uses DPRM alone in many cases, including free nilpotent groups. The open metabelian cases (BS(1,k), lamplighters, Sol lattices) are exactly the centreless ones. Informal, not independently audited.
 <!-- fixed-system-universality-in-nilpotent-groups:end -->
+
+
+<!-- one-commutator-systems-in-class-two-groups:start -->
+**OneCommutatorSystemsInClassTwoGroups** — Prescribed commutators [x_i, x_j] = c_ij in class-two groups. They are decidable when G/Z(G) has rank 2 (Heisenberg type, any torsion; via SL_2(Z) and Diekert–Elder). When the commutator subgroup is infinite cyclic and G/Z(G) has rank ≥ 4 (H_5 and up), one fixed system with two exponent parameters realises every c.e. set (DPRM only). They are decidable in every free nilpotent group N_{r,2}. In H_3, adding commutator-free product equations makes the fragment universal, so "commutators per equation" is not an invariant. The symplectic rank 2 vs 4 is the group form of matrix rank 2 vs 3. Informal, not independently audited.
+<!-- one-commutator-systems-in-class-two-groups:end -->

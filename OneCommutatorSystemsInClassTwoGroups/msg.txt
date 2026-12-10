@@ -1,0 +1,10 @@
+Add OneCommutatorSystemsInClassTwoGroups: prescribed commutators, rank 2 decidable vs rank 4 universal
+
+Commutator-value systems [U,V] = c over class-two groups: decidable when
+h(G/Z) = 2 (any torsion), fixed-system universal when gamma_2 is infinite
+cyclic and h(G/Z) >= 4, decidable in every free nilpotent N_{r,2};
+universal in H_3 once commutator-free product equations are added.
+Corrects the scope of the Heisenberg corollary of the rank-two package.
+Informal, not independently audited.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
