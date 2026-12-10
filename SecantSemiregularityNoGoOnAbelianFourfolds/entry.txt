@@ -1,0 +1,1 @@
+- [SecantSemiregularityNoGoOnAbelianFourfolds](SecantSemiregularityNoGoOnAbelianFourfolds/) — (M4) is impossible for simple objects: rank(σ∘κ)=12 on secant planes, ext¹≥8 and χ>0 force ext²≥χ+14, so no simple secant object on an abelian fourfold is semiregular.

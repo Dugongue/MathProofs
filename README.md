@@ -1473,3 +1473,8 @@ Index of ten law packages on how the structure of operations fixes decidability 
 <!-- one-sided-three-port-gate-is-universal:start -->
 **OneSidedThreePortGateIsUniversal** — The observations u·y, u·y′, u·(y+y′) of rows u ∈ ℤ² against columns (y, y′) ∈ ℤ⁴ form a one-term interface with no readable row functional, so it has no two-sided readable block. Yet it has one fixed instance realising every c.e. set: a single-equation product gate whose input and output are read by the other two observations, with all coefficients 1. Every pair of the three observations is decidable. In matrix terms, integer rank-two factorisation completion is decidable but becomes universal when the column factors must come in triples (y, y′, y+y′). The example refutes "one-sided readability ⇒ decidable" and suggests the corrected law: universal iff some gate form has total readable carrier dimension at least 2. Informal, not independently audited.
 <!-- one-sided-three-port-gate-is-universal:end -->
+
+
+<!-- secant-semiregularity-no-go-on-abelian-fourfolds:start -->
+- [SecantSemiregularityNoGoOnAbelianFourfolds](SecantSemiregularityNoGoOnAbelianFourfolds/) — (M4) is impossible for simple objects: rank(σ∘κ)=12 on secant planes, ext¹≥8 and χ>0 force ext²≥χ+14, so no simple secant object on an abelian fourfold is semiregular.
+<!-- secant-semiregularity-no-go-on-abelian-fourfolds:end -->
