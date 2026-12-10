@@ -1,3 +1,5 @@
-Add CompletionCollapseAndWeilRestriction: H10 of completions and henselizations equals H10 of the residue field; Weil restriction law
+Revise CompletionCollapseAndWeilRestriction: Hensel data over k proved in full
+
+Section 1.2(ii) now proves the Hensel-data characterisation of solvability over the henselization k<x> step by step (finite stage, standard etale shrinking, monic rescaling, denominators absorbed into H, the residue root, the identity over k[x]), via Lemma H of FiniteResidueFieldsDecideLocalDiophantineProblems and Stacks tags 04GN, 04AX, 00UB, 00UE, 04GG. Corrects a bookkeeping slip in the earlier sketch (numerators were not adjusted when H was enlarged).
 
 Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
