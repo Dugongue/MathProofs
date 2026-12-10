@@ -1,0 +1,5 @@
+Add DifferenceFieldsOfRationalFunctionsInterpretArithmetic
+
+The q-difference field (K(t), t -> qt) and the shift field (K(t), t -> t+1) over any field K of characteristic 0 pe-define N or Z without parameters. The definition uses the cokernel of sigma - 1 (the constant term, or orbit residue sums). As a result, rational solvability of nonlinear (q-)difference systems is undecidable. ACFA is the boundary case.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
