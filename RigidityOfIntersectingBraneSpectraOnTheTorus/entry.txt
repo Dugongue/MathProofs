@@ -1,0 +1,1 @@
+- [RigidityOfIntersectingBraneSpectraOnTheTorus](RigidityOfIntersectingBraneSpectraOnTheTorus/) — Factorizable D6-brane spectra on T⁶/ΩR and T⁶/(Z2×Z2) are complete Gram data: bounded-hub rigidity, torus decoupling, triangle finiteness, and a transfer theorem making factorizability free in the hypercharge model; undecidability open.

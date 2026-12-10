@@ -1006,3 +1006,8 @@ Fixed-object universality for decision problems: a marked decision problem with 
 <!-- locally-finite-congruence-modular-dichotomy:start -->
 **LocallyFiniteCongruenceModularDichotomy** — Bounded equations over a locally finite algebra in a congruence-modular variety (groups, rings, modules, quasigroups, loops, lattices), with growing finite subalgebras as the device, are in P if the algebra is abelian (affine) and NP-complete otherwise, independently of the device; this extends Larose–Zádori from finite to infinite locally finite algebras. Box devices on f.g. abelian groups are NP-complete while the unbounded problem is in P, because the box slice loses the compatible Mal'cev operation x − y + z. Informal, not independently audited.
 <!-- locally-finite-congruence-modular-dichotomy:end -->
+
+
+<!-- rigidity-of-intersecting-brane-spectra-on-the-torus:start -->
+- [RigidityOfIntersectingBraneSpectraOnTheTorus](RigidityOfIntersectingBraneSpectraOnTheTorus/) — Factorizable D6-brane spectra on T⁶/ΩR and T⁶/(Z2×Z2) are complete Gram data: bounded-hub rigidity, torus decoupling, triangle finiteness, and a transfer theorem making factorizability free in the hypercharge model; undecidability open.
+<!-- rigidity-of-intersecting-brane-spectra-on-the-torus:end -->

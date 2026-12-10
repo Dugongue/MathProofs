@@ -1,0 +1,7 @@
+Add RigidityOfIntersectingBraneSpectraOnTheTorus: factorizable brane spectra on the torus are rigid
+
+The UV chiral spectrum of prod U(N_a) is a complete Gram matrix of {x_a, R x_a, O}; Manin 7.2 does not apply.
+Proved: star normal form (hub <= 99 integers, private isotropic parts, one aggregate tadpole condition);
+decoupling into three single-torus systems plus trilinear tadpole; triangle finiteness and self bounds;
+at most 4 massive U(1)s; hypercharge model: factorizable equivalent to arbitrary bulk classes.
+Open: Sigma^0_1-completeness or decidability of the factorizable UV problem. Written proof, not audited.
