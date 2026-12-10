@@ -959,3 +959,8 @@ Establishes four theorems on Galluzzi's exceptional rational $(2,2)$ Hodge class
 <!-- unconditional-genus-one-decidability-over-ct:start -->
 - [UnconditionalGenusOneDecidabilityOverCt](UnconditionalGenusOneDecidabilityOverCt/) — Genus-one H10 over C(t) is unconditionally decidable for chi <= 2 (Hasse principle exactly for chi <= 1) and on the Tate locus (isotrivial, Delsarte, Berger-type families of unbounded chi); in general G1 is Turing-equivalent to the c.e. set {rho >= m}.
 <!-- unconditional-genus-one-decidability-over-ct:end -->
+
+
+<!-- hilbert-tenth-for-curves-over-ct-and-picard-numbers:start -->
+- [HilbertTenthForCurvesOverCtAndPicardNumbers](HilbertTenthForCurvesOverCtAndPicardNumbers/) — Hilbert's tenth problem over ℂ(t) restricted to curves is truth-table equivalent to computing Picard numbers of Weierstrass elliptic surfaces over ℚ̄, and is unconditionally decidable when all Jacobian surfaces are constant, rational or K3.
+<!-- hilbert-tenth-for-curves-over-ct-and-picard-numbers:end -->

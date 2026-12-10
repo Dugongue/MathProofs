@@ -1,0 +1,10 @@
+Add HilbertTenthForCurvesOverCtAndPicardNumbers: H10 over C(t) for curves is tt-equivalent to Picard numbers of elliptic surfaces
+
+Curve layer of H10(C(t)) is tt-equivalent to geometric Picard numbers of
+Weierstrass elliptic surfaces over Q-bar, chi-graded, both directions uniform.
+Genus 0, genus >= 2 (effective Manin-Grauert via Tan's height inequality),
+isotrivial/constant, singular, affine and non-geometrically-integral parts are
+decided unconditionally. Forward: NS index criterion + PTvL + generalised
+Shioda-Tate + torsion bound 2520. Converse: 2-descent, oracle on quartic double
+covers. Unconditional for chi <= 2 (constant, rational, K3); conditional on Tate
+for divisors in general. Written proof, not independently audited.

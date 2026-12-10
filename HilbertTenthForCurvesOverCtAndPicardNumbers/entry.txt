@@ -1,0 +1,1 @@
+- [HilbertTenthForCurvesOverCtAndPicardNumbers](HilbertTenthForCurvesOverCtAndPicardNumbers/) — Hilbert's tenth problem over ℂ(t) restricted to curves is truth-table equivalent to computing Picard numbers of Weierstrass elliptic surfaces over ℚ̄, and is unconditionally decidable when all Jacobian surfaces are constant, rational or K3.
