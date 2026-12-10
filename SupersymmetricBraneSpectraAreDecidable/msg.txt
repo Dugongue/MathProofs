@@ -1,0 +1,9 @@
+Add SupersymmetricBraneSpectraAreDecidable: effective SUSY decidability and a complexity regime table for D6-brane spectra
+
+Pairwise identity t_I + t_J = rho cos^2 / sin^2 for supersymmetric factorizable
+branes; explicit bound 326592 T_max^7 on wrapping numbers, ranks and charges on
+T6/(Z2xZ2) (effective Douglas-Taylor); common moduli = linear program; SUSY on
+T6/OmegaR forces the zero spectrum. Without SUSY: bounded wrapping numbers with
+binary ranks and anti-branes is NP-complete on T6/OmegaR (via the tadpole).
+Regime table with open cases (unary ranks, tachyon-free, k*, uniform T).
+Written proof, not independently audited.

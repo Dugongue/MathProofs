@@ -1,0 +1,1 @@
+- [SupersymmetricBraneSpectraAreDecidable](SupersymmetricBraneSpectraAreDecidable/) — SUSY chiral-spectrum realisability on T⁶/(ℤ₂×ℤ₂) is decidable with an explicit degree-7 bound and LP moduli; non-SUSY bounded wrapping is NP-complete on T⁶/ΩR.

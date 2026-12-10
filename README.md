@@ -996,3 +996,8 @@ Fixed-object universality for decision problems: a marked decision problem with 
 <!-- no-dichotomy-for-bounded-existential-problems:start -->
 **NoDichotomyForBoundedExistentialProblems** — For structures in a finite language with a polynomially coded bounding device, bounded existential problems realise every conjunction-closed NP degree exactly (A ↦ A^∧, e.g. SAT, graph isomorphism), so a P/NP-complete dichotomy for them is equivalent to P = NP; with slices of linear size it fails under a double-exponential time hypothesis. Finite devices recover the Larose–Zádori/Bulatov–Zhuk dichotomy. Informal, not independently audited.
 <!-- no-dichotomy-for-bounded-existential-problems:end -->
+
+
+<!-- supersymmetric-brane-spectra-are-decidable:start -->
+- [SupersymmetricBraneSpectraAreDecidable](SupersymmetricBraneSpectraAreDecidable/) — SUSY chiral-spectrum realisability on T⁶/(ℤ₂×ℤ₂) is decidable with an explicit degree-7 bound and LP moduli; non-SUSY bounded wrapping is NP-complete on T⁶/ΩR.
+<!-- supersymmetric-brane-spectra-are-decidable:end -->
