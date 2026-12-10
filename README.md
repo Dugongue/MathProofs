@@ -1558,3 +1558,8 @@ Index of ten law packages on how the structure of operations fixes decidability 
 <!-- zero-pattern-wall-for-bilinear-forms:start -->
 **ZeroPatternWallForBilinearForms** — This package proves one dimensional wall for the homogeneous shadow of bilinear interfaces, namely exact zero patterns of a nondegenerate form of rank r over an infinite field. Rank ≤ 2 is combinatorial. For rank r ≥ 3 the problem is always solvable below row-degree max(3, r−1), and from that degree on it is equivalent to the existential theory of the field. In particular, in P³ points on just 3 planes are universal. Recognising commuting graphs is linear-time in H₃ but Σ⁰₁-complete in H₅(ℤ). Faithful orthogonality graphs in ℝ³ are ∃ℝ-complete. Zero patterns are scale-invariant, so the unit group never enters. This explains why the homogeneous walls are dimensional, while the valued walls (ℤ versus ℚ at rank 2) are arithmetic. Informal, not independently audited.
 <!-- zero-pattern-wall-for-bilinear-forms:end -->
+
+
+<!-- permanent-borel-normal-form:start -->
+- [Borel normal form and a block recursion for the row permanent](PermanentBorelNormalForm/README.md). Border decompositions of the row permanent normalize to a Borel-fixed one-point limit, where the slice-defect criterion becomes a single tensor-membership test; a Laplace-type recursion of the subset matrix isolates the doubling obstruction. The conjecture $b_n=2^{n-1}$ remains open. Written proofs, not independently audited.
+<!-- permanent-borel-normal-form:end -->
