@@ -1,0 +1,5 @@
+Add NonHenselianAmpleFieldsWithUndecidableExistentialTheory
+
+Frac(Z_(p)[[t]]) is ample, carries no henselian valuation, and has an undecidable existential theory with t, read off from the residue field Q of the non-henselian t-adic valuation. Frac(Q[[s,t]]) existential theory with s, t is Sigma^0_1-hard. The henselian clause of the earlier large-fields conjecture is dropped, modulo decidability of p-integrality of algebraic power series.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

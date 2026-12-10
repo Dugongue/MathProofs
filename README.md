@@ -1210,3 +1210,10 @@ Informal, not independently audited.
 
 Adversarial audit of four results downstream of Manin's Conjecture 7.2, with partial Lean formalization. S1 finite-image dichotomy over f.g. rings: verified modulo Koymans–Pagano; wording fixed (R-submodule, coefficient-only language); multisorted undecidable half is prior art (GMO + KP). S2 one fixed CW pair realising every c.e. set: verified; simplicial version needs (e,n)-dependent subdivision. S3 c.e. symmetric/one-signed degree sets of 8-manifolds: verified; "mixed-sign open" overstated (2607.27993 realises some). S4 function rings: undecidability between Q[z1,z2] and C(C^2,C) verified; "threshold is dimension 2" overstated (Denef, Pasten in one variable); "solvable implies polynomial solution" false for arbitrary systems. No main theorem refuted. Five Lean files, no sorry, standard axioms only; one sandwich transfer rests on the formalized Manin 7.2. AUDITED 2026-12-10 (internal, not human-reviewed). [Package](ManinFourStatementsAudit/)
 <!-- manin-four-statements-audit:end -->
+
+
+<!-- non-henselian-ample-fields-with-undecidable-existential-theory:start -->
+### NonHenselianAmpleFieldsWithUndecidableExistentialTheory
+
+The ample field K = Frac(Z_(p)[[t]]) and its algebraic variant both carry no nontrivial henselian valuation. Yet their existential theories with t are undecidable. A definable set D with Z_(p)[[t]] ⊆ D ⊆ O_v reads off nontrivial rational zeros of forms through the residue field Q of the non-henselian t-adic valuation, and Poonen together with Bhargava–Burungale finishes the argument. For Frac(Q[[s,t]]), Hilbert's tenth problem over Q reduces to the existential theory with s and t, an existential analogue of Fehm's Example 9. Consequence: the large-fields boundary must allow non-henselian residue read-outs; this is proved modulo the decidability of p-integrality of algebraic power series. With Fehm's Corollary 7, creation in perfect ample fields needs non-injective read-outs. Informal, not independently audited. [Package](NonHenselianAmpleFieldsWithUndecidableExistentialTheory/)
+<!-- non-henselian-ample-fields-with-undecidable-existential-theory:end -->
