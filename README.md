@@ -1548,3 +1548,8 @@ Index of ten law packages on how the structure of operations fixes decidability 
 <!-- box-shadows-are-not-invariants-of-the-problem:start -->
 **BoxShadowsAreNotInvariantsOfTheProblem** — Is the complexity of the bounded-box version of an undecidable Diophantine problem determined by the problem? No: for every nontrivial A ∈ NP the halting set K has a polynomial Diophantine representation whose value-box shadow is polynomial-time equivalent to A, and an exponential Diophantine one whose bit-box shadow is equivalent to A (in particular one in P, via the padding z = 2^h). So K has box shadows in P, NP-complete, GI-complete and, if P ≠ NP, intermediate. "Undecidable ⇒ box NP-complete" is a property of witness-honest compilers, not of problems. Open: polynomial representations with bit boxes. Informal, not independently audited.
 <!-- box-shadows-are-not-invariants-of-the-problem:end -->
+
+
+<!-- desargues-forcing-and-the-concurrence-wall-at-three:start -->
+**DesarguesForcingAndTheConcurrenceWallAtThree** — The concurrence wall sits exactly at point-degree 3. Faithful realisability of point–line schemes in which every point lies on exactly 3 lines is equivalent to the existential theory of the field, uniformly over every infinite field: Σ⁰₁-complete over ℚ and ∃ℝ-complete over ℝ. Point-degree ≤ 2 is linear-time. The tool is Desargues forcing: seven points and nine declared 3-point lines force three points to be collinear without declaring their line. Chaining these gives "virtual lines" with any number of points. The dual result says rank-3 linear hypergraphs, realised by full lines, are universal. Bidegree (3,3) and the segment version stay open. Informal, not independently audited.
+<!-- desargues-forcing-and-the-concurrence-wall-at-three:end -->

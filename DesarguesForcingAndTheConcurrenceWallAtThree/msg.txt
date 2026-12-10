@@ -1,0 +1,8 @@
+Add DesarguesForcingAndTheConcurrenceWallAtThree: the concurrence wall is at point-degree 3
+
+Faithful point-line realisability with every point on exactly 3 lines
+is equivalent to Th_∃⁰(K) for every infinite field K. A Desargues gadget
+forces undeclared collinearity, which turns the degree-4 construction
+into rank-3 lines. This settles d* = 3. Informal, unaudited.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
