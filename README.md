@@ -1418,3 +1418,8 @@ Index of ten law packages on how the structure of operations fixes decidability 
 <!-- existential-theories-of-complex-and-pseudo-exponentiation:start -->
 - [ExistentialTheoriesOfComplexAndPseudoExponentiation](ExistentialTheoriesOfComplexAndPseudoExponentiation/) — existential theories of C_exp and of Zilber's B_exp are both Sigma_1-hard and in Sigma_2 unconditionally; SC => ExTh(C_exp) in ExTh(B), EAC => reverse, unconditional transfer for additively dominant certificates; under the announced Zilber–Pink (CIT), SC <=> ExTh(C_exp) contained in ExTh(B). Status: PROVED + CONDITIONAL; Schanuel's Conjecture remains open.
 <!-- existential-theories-of-complex-and-pseudo-exponentiation:end -->
+
+
+<!-- real-exponential-decidability-is-zero-recognition:start -->
+- [RealExponentialDecidabilityIsZeroRecognition](RealExponentialDecidabilityIsZeroRecognition/) — unconditionally, Th(R,exp) is Turing equivalent to the Pi01 problem of recognising vanishing at certified Khovanskii points, so Th(R,exp) <=_T 0' and is decidable iff such identities are uniformly certifiable (iff Weak Schanuel); ignition map for exponential structures. Status: PARTIAL (reductions proved; Schanuel's Conjecture and Tarski's problem remain open).
+<!-- real-exponential-decidability-is-zero-recognition:end -->

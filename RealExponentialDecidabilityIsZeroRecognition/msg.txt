@@ -1,0 +1,10 @@
+Add RealExponentialDecidabilityIsZeroRecognition
+
+Unconditional: Th(R,exp) =_T Th(R,exp restricted) =_T KCP (zero recognition at
+interval-certified Khovanskii points), via Berarducci-Gallinaro model completeness,
+Ressayre's axiomatisation and Krawczyk certificates. Corollaries: Th(R,exp) <=_T 0',
+c.e. degree; decidable iff KCP c.e. iff Weak Schanuel (new route to Macintyre-Wilkie).
+Ignition map: o-minimal exponential structures never ignite; C_exp and (R,exp,sin)
+define Z. Status PARTIAL; Schanuel's Conjecture remains open.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
