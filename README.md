@@ -1528,3 +1528,8 @@ Index of ten law packages on how the structure of operations fixes decidability 
 <!-- permanent-flattening-barriers:start -->
 - [Flattening barriers for the Segre border rank of the row permanent](PermanentFlatteningBarriers/README.md). Exterior-algebra and per-row Koszul flattenings certify less than $2^{n-1}$ for $n\ge4$ (asymptotically about $0.64$ and $0.74$ of it); injective per-row exterior flattenings are capped by the Segre cactus rank, with an algebra characterization of that rank. The conjecture remains open. Written proofs, not independently audited.
 <!-- permanent-flattening-barriers:end -->
+
+
+<!-- picard-numbers-from-torsor-points-over-ct:start -->
+**PicardNumbersFromTorsorPointsOverCt** (informal, not independently audited). The Picard number of every smooth projective variety over ℚ̄ is computable from one Diophantine problem over ℂ(t): which 2-coverings of Jacobians of Lefschetz-pencil fibres have ℂ(t)-points. In a Lefschetz pencil all Néron component groups vanish, so the Selmer group is purely topological, and a Shioda–Tate formula of any genus with exact 2-torsion bookkeeping recovers ρ. Conversely ρ decides the torsor problem with one query, which gives ρ ≡_T TOR2. Consequences: H10(ℂ(t)) decidable ⇒ ρ computable in all dimensions; under the Tate conjecture, a torsor fragment of H10(ℂ(t)) of unbounded dimension is decidable. This generalises the elliptic-surface equivalence of HilbertTenthForCurvesOverCtAndPicardNumbers.
+<!-- picard-numbers-from-torsor-points-over-ct:end -->

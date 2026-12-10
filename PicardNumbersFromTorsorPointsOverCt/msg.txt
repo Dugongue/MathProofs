@@ -1,0 +1,9 @@
+Add PicardNumbersFromTorsorPointsOverCt: rho of all varieties vs 2-coverings over C(t)
+
+Informal, not independently audited. Lefschetz pencils kill every Neron
+component group, so the 2-Selmer group is topological; a Shioda-Tate
+formula of any genus with 2-torsion bookkeeping gives RHO <=_tt TOR2,
+and one rho query decides TOR2. Corollaries: RHO <=_tt H10(C(t)) in all
+dimensions; conditional decidable torsor fragment of H10(C(t)).
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
