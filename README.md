@@ -1268,3 +1268,9 @@ The ample field K = Frac(Z_(p)[[t]]) and its algebraic variant both carry no non
 ### [IdempotenceCapsOnlyThroughClosure](IdempotenceCapsOnlyThroughClosure/README.md)
 An idempotent operation caps complexity only as a polymorphism (closure of solution sets), and then exactly at the cost of descending to the greatest solution: P for finite domains and residuated one-sided systems (now including Boolean group semirings), mean-payoff class for tropical linear systems, and Σ⁰₁-complete for a finite max-closed language on N. Products of unknowns are never closed in any idempotent semiring, which is why signature idempotence caps nothing. Informal, not independently audited.
 <!-- oplaw-idempotence-closure:end -->
+
+
+<!-- oplaw-discrete-trap:start -->
+### DiscreteTrapLaw
+Where undecidability enters expansions of fields. Over any field of characteristic 0 the closing pair (+, ×) is free, so ignition needs a trap: a definable infinite finitely generated additive subgroup. Such a trap always gives a definable order in a number field, an undecidable theory, and a Σ⁰₁-hard existential theory when the trap is existentially definable. Finite generation, not discreteness, is the invariant: traps in Q_p are never discrete. In R, Hieronymi's theorem turns any discrete set with consecutive ratios tending to 1 into Z, so Bessel, Airy, Hardy-Z, sin(x^a), sin(log² x), total 1/Γ and total ζ all define Z, with sin∘log as the exact borderline. Finite-rank multiplicative traps are inert in characteristic 0 and ignite in characteristic p through Frobenius. A 22-row instance table, five refuted candidate laws, three conjectures. Informal, not independently audited. [Package](DiscreteTrapLaw/)
+<!-- oplaw-discrete-trap:end -->
