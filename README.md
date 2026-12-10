@@ -1026,3 +1026,10 @@ The commutator interface for equations in groups: in class-two nilpotent groups 
 <!-- unital-hardness-for-bounded-equations:start -->
 **UnitalHardnessForBoundedEquations** — One polynomial-time map from 3-CNF to systems of noncommutative polynomial equations works for every ring with 1 ≠ 0 at once (idempotents, complements and a commuting test, then a residue field): satisfying assignments give {0,1}-solutions and any solution in any nonzero ring gives a satisfying assignment. So no nonzero unital ring has a polynomial-time bounded existential problem under any device, and for rings the P/NP-complete question reduces to certificate length; the same holds for zero-sum-free semirings without zero divisors (tropical, 𝔹[G], N). Informal, not independently audited.
 <!-- unital-hardness-for-bounded-equations:end -->
+
+
+<!-- residue-groups-and-differential-undecidability:start -->
+### ResidueGroupsAndDifferentialUndecidability
+
+For a differential field (F, d) of characteristic 0, the residue group {n constant : dy/y = n/s solvable in F^x} is pe-definable. Constants transmit their existential theory. A residue group that is a ring creates undecidability (Z or Z[1/S]: MRDP / Koymans–Pagano; Q: Bhargava–Burungale). Computed cases: K(t) for every K of char 0 (Sigma^0_1-hard, parameter-free), K((t)) (contrast with Denef–Lipshitz decidability for power series), Puiseux series and the algebraically closed field K(t)^alg (residue group Q, Sigma^0_1-hard without parameters), and meromorphic functions on C with d/dz (Sigma^0_1-hard without parameters). Boundary: in DCF_0, transseries and Liouville-closed H-fields the residue group equals the constants, matching the classical decidable cases. q-difference fields have multiplicative residue group q^Z (rank-1 regime, open). Written proof, not independently audited. [Package](ResidueGroupsAndDifferentialUndecidability/)
+<!-- residue-groups-and-differential-undecidability:end -->

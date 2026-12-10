@@ -1,0 +1,7 @@
+Add ResidueGroupsAndDifferentialUndecidability: residue integrality as the second key
+
+Residue group of a differential field is pe-definable; ring residue groups create
+existential undecidability (Z, Z[1/S], Q via Bhargava-Burungale). K(t), K((t)),
+Puiseux, K(t)^alg, meromorphic functions; boundary = DCF_0, transseries, H-fields.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
