@@ -1,0 +1,1 @@
+- [WeilFrontierObstacleErasure](WeilFrontierObstacleErasure/) — Weil frontier no-gos sorted into genuine, relativized and artefact; a box-product Hodge-locus no-go; Markman's eightfold step reduced to one semiregularity criterion on abelian fourfolds; boundary blindness of all degenerations.

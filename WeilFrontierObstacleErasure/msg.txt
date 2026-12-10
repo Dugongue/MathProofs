@@ -1,0 +1,7 @@
+Add WeilFrontierObstacleErasure: frontier no-gos sorted; box-product no-go; eightfold step reduced to abelian fourfolds
+
+Kill-checks the repository's Weil-frontier no-gos (non-split sixfolds, Weil eightfolds) against the remaining construction classes.
+New, with written proofs: Box-Product Hodge-Locus No-Go; Künneth semiregularity equivalence (incl. equivariant descent); fourfold criterion (sigma injective iff HT^2 -> Ext^2 surjective, chi <= 30 - 2 ext^1); boundary transfer and boundary blindness; single-point semiregularity principle.
+Corrections: discriminant compensation is Schoen's 1998 mechanism; the Schottky wall is an artefact; the "conservation law" is overclaimed.
+Frontier reduced to a uniform witness-degree bound or one semiregular object; condition (M4) on abelian fourfolds suffices for split eightfolds and all sixfolds, conditional on the 8-fold twisted Buchweitz-Flenner step.
+Written proof, not independently audited; the Hodge conjecture remains open.
