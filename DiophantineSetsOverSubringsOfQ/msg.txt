@@ -1,0 +1,10 @@
+Add DiophantineSetsOverSubringsOfQ: MRDP for every subring of Q
+
+X is Diophantine over Z[1/S] iff X is enumeration reducible to S
+(uniform polynomial, via Bhargava-Burungale). HTP(Z[1/S]) is
+computably isomorphic to K_S. Corollaries: every degree >= 0' is an
+HTP degree; complement law HTP(R_U) = 0', HTP(R_{P-U}) = U' for c.e. U;
+HTP-complete = total; Miller's conditional measure results on boundary
+sets become unconditional. Informal, not independently audited.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
