@@ -1,0 +1,8 @@
+Add ExistentialTransmissionTheorem: transmit / create / import for existential theories
+
+Two keys (rank-2 group + cyclic membership) iff pe-interprets (Z,+,x), for every
+structure; necessity fails for a computable unary algebra (Sigma1-complete, no
+arithmetic); holds for GMO classes, f.g. commutative rings and monoids, NIP.
+New: variable-base power constraints are Sigma1-hard in every group containing Z^2.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
