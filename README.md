@@ -1080,3 +1080,8 @@ Integer matrix completion of rank at most two is decidable: a partial integer ma
 <!-- chiral-spectrum-undecidability-on-every-compactification:start -->
 - [ChiralSpectrumUndecidabilityOnEveryCompactification](ChiralSpectrumUndecidabilityOnEveryCompactification/) — On a fixed orientifold with arbitrary integral 3-cycles, full chiral spectra are decidable (rank-b3/2 case on every lattice; all cases for b3 <= 4), while partial spectra are Sigma01-complete once b3 >= 6.
 <!-- chiral-spectrum-undecidability-on-every-compactification:end -->
+
+
+<!-- prior-art-and-rules-for-brane-landscape-decidability:start -->
+- [PriorArtAndRulesForBraneLandscapeDecidability](PriorArtAndRulesForBraneLandscapeDecidability/) — On a fixed orientifold the full chiral spectrum is a complete bilinear pattern, so D6-brane spectrum realisability with arbitrary integral classes is decidable, SUSY on T⁶/ΩR is trivial and Douglas–Taylor finiteness is effective; exact model-building rules and prior art.
+<!-- prior-art-and-rules-for-brane-landscape-decidability:end -->

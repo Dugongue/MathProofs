@@ -1,0 +1,11 @@
+Add PriorArtAndRulesForBraneLandscapeDecidability: brane spectra on a fixed orientifold are decidable for general cycles; SUSY on T6/OmegaR is trivial
+
+Exact rules for intersecting D6-brane models on T6/OmegaR and T6/(Z2xZ2)
+(tilted tori, images, tadpoles, K-theory, chiral table, Green-Schwarz,
+SUSY). The orientifold makes the full chiral spectrum the complete matrix
+X_a.Y_b, so realisability with arbitrary integral classes is decidable
+(full spectrum, and visible sector with free hidden sector). SUSY
+configurations on T6/OmegaR have all branes parallel to the O6-plane;
+Douglas-Taylor finiteness on T6/(Z2xZ2) is effective. Literature survey:
+no prior undecidability result for brane spectra. Written proof, not
+independently audited.

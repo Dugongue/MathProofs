@@ -1,0 +1,1 @@
+- [PriorArtAndRulesForBraneLandscapeDecidability](PriorArtAndRulesForBraneLandscapeDecidability/) — On a fixed orientifold the full chiral spectrum is a complete bilinear pattern, so D6-brane spectrum realisability with arbitrary integral classes is decidable, SUSY on T⁶/ΩR is trivial and Douglas–Taylor finiteness is effective; exact model-building rules and prior art.
