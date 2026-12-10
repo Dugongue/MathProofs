@@ -1,0 +1,8 @@
+Add RetractionsSettleThePolynomialRingCells: Z[t] and F_q[t] cells settled
+
+Retraction t -> 0: with integer data Z[t] behaves exactly like Z (rank-2
+completion NP-complete, rank 3 universal) and F_q[t] like F_q (NP at every
+rank and number of terms). Corrects tables listing F_q[t] as undecidable at
+rank 3; with t named, rank 3 universal and rank 2 open.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

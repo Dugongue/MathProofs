@@ -1368,3 +1368,8 @@ Index of ten law packages on how the structure of operations fixes decidability 
 <!-- positivity-kills-the-product-readout:start -->
 **PositivityKillsTheProductReadout** — With nonnegative integer unknowns and nonnegative structure constants, every bilinear system with positive coefficients is decidable (NP) at every rank and every number of terms. So nonnegative integer matrix completion and 3-tensor completion are decidable at every rank, while over ℤ they are undecidable from rank 3 and rank 2. One sign restores universality: signed two-term rank-one systems over ℕ have a fixed universal pattern. Consequence for any unified law: the product readout must be cancellative (infinite fibres). Informal, not independently audited; elementary.
 <!-- positivity-kills-the-product-readout:end -->
+
+
+<!-- retractions-settle-the-polynomial-ring-cells:start -->
+**RetractionsSettleThePolynomialRingCells** — If R retracts onto a subring containing all data, every completion or bilinear system over R has the same answer as over that subring. With integer data, ℤ[t] has exactly the phase diagram of ℤ: rank-2 completion is NP-complete and rank 3 is universal. Every problem over F_q[t] is NP, from rank 2 NP-complete, which corrects earlier tables that called F_q[t] undecidable at rank 3. With t named as a constant, rank 3 is universal and rank 2 is open. The decidability of an interface depends on its constants. Informal, not independently audited; elementary.
+<!-- retractions-settle-the-polynomial-ring-cells:end -->
