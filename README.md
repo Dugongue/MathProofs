@@ -929,3 +929,8 @@ Establishes four theorems on Galluzzi's exceptional rational $(2,2)$ Hodge class
 <!-- frobenius-stable-equations-have-fone-points:start -->
 - [FrobeniusStableEquationsHaveFOnePoints](FrobeniusStableEquationsHaveFOnePoints/) — a closed system stable under one power map x ↦ x^m has a rational point iff it has an F₁-point (coordinates in μ ∪ {0}); NP-complete over Z, finite Λ-rings always have Λ-points, and the Connes–Consani square HZ ∧_S HZ has exactly the complexity of H10(Z)
 <!-- frobenius-stable-equations-have-fone-points:end -->
+
+
+<!-- weak-width-three-promise-cspdegree-and-symmetry-crossover:start -->
+- [WeakWidthThreePromiseCSPDegreeAndSymmetryCrossover](WeakWidthThreePromiseCSPDegreeAndSymmetryCrossover/) — Boolean weak-width-three promise CSPs with bounded F₂-degree are constant, exactly affine (⊕L-complete, outside FPC, linear SoS/Sherali–Adams degree and counting width), or NP-complete; plus a complexity-class map of the tractable rows, sr ≤ 12·epr for cubic polars, and uniform NP-completeness of every box-to-Z relaxation of Manin systems.
+<!-- weak-width-three-promise-cspdegree-and-symmetry-crossover:end -->

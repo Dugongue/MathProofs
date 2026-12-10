@@ -1,0 +1,14 @@
+Add WeakWidthThreePromiseCSPDegreeAndSymmetryCrossover: bounded-degree weak-width-three PCSPs are constant, affine (⊕L-complete, linear SoS degree) or NP-complete
+
+Crosses Hexagon 2612.00857 (weak 3-CNF Boolean PCSP dichotomy) and 2612.01069
+(degree four/five layered hardness) with F₂-degree, NL = UL, symmetric
+computation and Manin box complexity.
+
+- Bounded-degree trichotomy for weak width three (all fixed degrees).
+- Complexity map: AC⁰ / NL = UL ⊆ ⊕L / ⊕L / NC² / P; affine row ⊕L-complete.
+- Affine row: SoS degree and Sherali–Adams level Ω(n) (gadget lift of
+  Grigoriev–Schoenebeck), counting width Θ(n), symmetric circuits 2^{n^{1−o(1)}}.
+- Cubic polar bound sharpened from sr ≤ 21·epr to sr ≤ 12·epr.
+- Every relaxation between the box and Z of Manin B-systems is NP-complete.
+
+Written proof, not independently audited.
