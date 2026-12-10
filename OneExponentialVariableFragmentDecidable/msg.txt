@@ -1,0 +1,10 @@
+Add OneExponentialVariableFragmentDecidable
+
+Unconditional decision procedure for sentences Qx psi(x, exp(p(x))), psi any
+ordered-field formula, p in Q[x] nonconstant: Tarski QE, Hermite-Lindemann,
+invariant-curve lemma (only y=0 is invariant), simple transcendental zeros,
+exact Rolle multiplicities at roots of p. Frontier: two exponentiated values
+encode P(log 2, log 3) = 0 and P(e^e) = 0. Status PROVED for the fragment;
+Schanuel's Conjecture remains open.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

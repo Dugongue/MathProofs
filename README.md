@@ -1423,3 +1423,8 @@ Index of ten law packages on how the structure of operations fixes decidability 
 <!-- real-exponential-decidability-is-zero-recognition:start -->
 - [RealExponentialDecidabilityIsZeroRecognition](RealExponentialDecidabilityIsZeroRecognition/) — unconditionally, Th(R,exp) is Turing equivalent to the Pi01 problem of recognising vanishing at certified Khovanskii points, so Th(R,exp) <=_T 0' and is decidable iff such identities are uniformly certifiable (iff Weak Schanuel); ignition map for exponential structures. Status: PARTIAL (reductions proved; Schanuel's Conjecture and Tarski's problem remain open).
 <!-- real-exponential-decidability-is-zero-recognition:end -->
+
+
+<!-- one-exponential-variable-fragment-decidable:start -->
+- [OneExponentialVariableFragmentDecidable](OneExponentialVariableFragmentDecidable/) — sentences Qx psi(x, exp(p(x))) with psi any ordered-field formula are decidable in (R,exp) using only Hermite-Lindemann (invariant-curve lemma, simple transcendental zeros); two exponentiated values already encode P(log 2, log 3) = 0 and P(e^e) = 0. Status: PROVED for the fragment (prior one-variable case: Achatz-McCallum-Weispfenning); Schanuel's Conjecture remains open.
+<!-- one-exponential-variable-fragment-decidable:end -->
