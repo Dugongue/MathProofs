@@ -1,6 +1,6 @@
 # Existential transmission theorem: proofs
 
-Status: informal, not independently audited.
+Status: informal; internally audited by adversarial re-derivation on 2026-12-10, not human-reviewed. This file is kept as first published. Corrections are in `AUDIT.md`: the remark after Theorem 5.4 is false, Theorem 5.2 needs "unital", the Th_∃+ vs D(A) and parameter gaps are repaired, and several attributions are corrected. Where `AUDIT.md` disagrees with this file, `AUDIT.md` takes precedence.
 
 ## 0. Conventions
 

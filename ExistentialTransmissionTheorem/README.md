@@ -1,6 +1,8 @@
 # Existential transmission theorem: when existential quantifiers create undecidability
 
-**Status:** informal, not independently audited. Full proofs are in `Proof.md`. Results quoted from the literature are marked.
+**Status:** informal; internally audited by adversarial re-derivation (2026-12-10), not human-reviewed. Full proofs are in `Proof.md`. The audit is in `AUDIT.md`, with full arguments in `Audit-Part1..4`, and it takes precedence over `Proof.md`. Results quoted from the literature are marked.
+
+**Audit outcome:** no main theorem is refuted. The following are corrected: the NIP remark after Theorem 5.4 is FALSE (A_H is stable, and a computable ordered abelian group gives a second counterexample); Theorem 5.2 needs "unital" (Z with zero multiplication is a counterexample); the gaps between Th_∃+ and the disjunction-free Diophantine problem, and the missing parameters, are repaired; Theorem 2 is the Büchi–Senger trick in abelianised form. New: Q1 is answered (Demeyer), giving the two-key equivalence for every f.g. commutative ring in every characteristic, plus exact dichotomies for f.g. nilpotent groups and for polycyclic-by-finite groups with a power predicate. NIP is not a class where "undecidable ⇔ interprets a ring" holds: NIP only blocks creation.
 
 ## What it does
 
@@ -60,9 +62,9 @@ It then shows exactly where a "Rice theorem" holds and where it fails.
 
 ## Open questions
 
-- **Q1.** Is (Z, +, ×) pe-interpretable in F_p[t]? A yes would give the two-key form of Theorem 5.2 for every finitely generated commutative ring. The classical undecidability proofs in positive characteristic go through divisibility-type structures rather than a pe-interpretation of multiplication. We did not find this question settled in the literature.
+- **Q1 (answered in the audit).** Is (Z, +, ×) pe-interpretable in F_p[t]? Yes. Demeyer (Invent. Math. 2007) shows that every r.e. subset of F_q[t]^k is Diophantine, so F_p[t] e-interprets (Z, +, ×) by equations alone. See AUDIT.md, Theorem A.
 - **Q2.** Is the problem of Corollary 2.2 decidable in free groups and torsion-free hyperbolic groups? These groups have no Z², and every abelian subgroup is cyclic. Key 1 is then not available inside a subgroup, and might only appear on tuples.
-- **Q3 (Rice varieties).** Which varieties V have the property that every finitely generated A ∈ V with decidable word problem satisfies "Th_∃+(A) Σ⁰₁-hard ⇔ A has the two keys"? Commutative rings (via Q1), abelian groups and commutative monoids qualify. Unary algebras do not. Candidates are nilpotent groups of class 2, through the commutator bilinear map, and Lie algebras, through GMO Theorem 1.5.
+- **Q3 (Rice varieties).** Which varieties V have the property that every finitely generated A ∈ V with decidable word problem satisfies "Th_∃+(A) Σ⁰₁-hard ⇔ A has the two keys"? Commutative rings qualify (AUDIT.md, Theorem A), and so do f.g. nilpotent groups (Theorem B). Abelian groups and commutative monoids qualify only vacuously. Unary algebras do not. Candidates are nilpotent groups of class 2, through the commutator bilinear map, and Lie algebras, through GMO Theorem 1.5.
 - **Q4.** Do the rank-1 structures 𝔹[Z] and Clifford gluing at ρ = 1 have decidable pe theories, as Proposition 3.1(b) suggests?
 
 ## Credits
