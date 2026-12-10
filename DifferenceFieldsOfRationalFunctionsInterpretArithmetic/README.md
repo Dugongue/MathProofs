@@ -20,9 +20,15 @@ So (K(t), σ_q) pe-interprets (Z, +, ×). Its existential theory is Σ⁰₁-har
 
 with no parameters. The same conclusions hold.
 
+*Prior art (added 2026-12-10).* The undecidability in Theorem B is essentially due to Abramov, Programming and Computer Software 36:2 (2010). He shows that it is undecidable whether a linear difference equation with parameter-dependent polynomial coefficients has a polynomial or rational solution for some numerical parameter values. That is a positive-existential sentence of (K(t), t ↦ t + 1). Proof.md §2′ also gives a one-line multiplicative definition of Z of exactly this type:
+
+a ∈ Z ⇔ ∃ x, u ≠ 0 with σx = x + 1 and x·σu = (x + a)·u.
+
+What remains ours for the shift is the additive formulation (orbit residue sums) in Theorem B.
+
 **Theorem A′ (Laurent series; added 2026-12-10).** The same conclusion holds, with no parameters, for (K((t)), σ_q) and for the convergent Laurent series C({t}) with |q| ≠ 1. The positive integers are pe-defined as ratios c/c′ of two constant terms, CT(x u⁻¹ y²)/CT(x u⁻¹ y). The condition CT(1/(1 − x)) = 1 selects the elements x of positive valuation. Pole parity is not needed. The Ax–Kochen–Ershov theorems for valuation-preserving automorphisms (Bélair–Macintyre–Scanlon; Azgin–van den Dries) assume a strongly closed residue difference field. σ_q induces the identity on the residue field, and this degenerate case is undecidable.
 
-**Mechanism (Theorem C).** In both cases the read-out comes from the additive cokernel of σ − 1, the telescoping obstruction of symbolic summation, and not from the multiplicative residue group.
+**Mechanism (Theorem C).** In both cases the additive cokernel of σ − 1 gives a read-out. This cokernel is the telescoping obstruction of symbolic summation. For σ_q it is the only read-out we know: the multiplicative residue group gives only q^Z. For the shift, the multiplicative residue group already gives Z (Proof.md §2′, the Gosper–Abramov mechanism). This fits Abramov's reported split, under which linear parameter problems are decidable in the ordinary q-case but undecidable in the shift case.
 - For σ_q, the cokernel of σ − 1 on Laurent polynomials is the constant-term functional CT. The pe-definable family f_m = x^{1−m}((1 − x^m)/(1 − x))² has CT(f_m) = |m|.
 - A single-pole-per-orbit lemma shows that every non-normalised member of the family is not summable at all.
 - For the shift, the obstruction is the sum of residues along each Z-orbit of poles.
@@ -39,14 +45,19 @@ with no parameters. The same conclusions hold.
 | Chatzidakis–Hrushovski, ACFA decidable | σ − 1 surjective: no cokernel, no read-out (Theorem C boundary) |
 | Pheidas (1987), F_q((t)) with t and {tⁿ} existentially undecidable; Gitin (2408.13900), any α of positive valuation | In (K(t), σ_q) the set K^×·t^Z = {u : σu/u constant} is pe-definable, an analogue of Pheidas's power predicate in characteristic 0, available without naming it |
 | Linear q-difference and difference equations: existence of rational solutions (Abramov and coauthors; decidable in the ordinary q-case) | Contrast: for nonlinear systems, existence of rational solutions is undecidable in both the q-case and the shift case |
+| Abramov (Programming and Computer Software 36:2, 2010): linear difference equations with parameters; whether some parameter values give a polynomial or rational solution is undecidable | Implies the undecidability in Theorem B (prior art). The multiplicative definition of Z in Proof.md §2′ is of this type |
+| Abramov–Petkovšek (CASC 2012): partial linear differential and difference equations, existence of polynomial solutions undecidable; ordinary q-case parameter problems partly decidable | The q-case asymmetry is explained: the multiplicative read-out of σ_q is q^Z (decidable), and only the nonlinear additive cokernel creates undecidability (Theorem A) |
 | ExistentialTransmissionTheorem (1b04a44), two keys | (K(t), σ) satisfies both keys on the constants: K's ring structure plus the read-out N (Theorem A) or Z (Theorem B) |
 
 ## New results
 
-- **Nonlinear q-difference equations.** No algorithm decides whether a finite system of polynomial q-difference equations over Q has a solution in C(t), or in Q^alg(t). The same holds for difference equations with the shift t ↦ t + 1. Both results are parameter-free and use only the Matiyasevich–Robinson–Davis–Putnam theorem.
+- **Nonlinear q-difference equations.** No algorithm decides whether a finite system of polynomial q-difference equations over Q has a solution in C(t), or in Q^alg(t). The same holds for difference equations with the shift t ↦ t + 1, which already follows from Abramov (2010) in the linear-with-parameters form. Both results are parameter-free and use only the Matiyasevich–Robinson–Davis–Putnam theorem.
 - The heuristic "multiplicative residue group of rank 1 with decidable induced structure ⇒ no creation" is false. A second read-out, the cokernel of σ − 1, is always there to check.
 
-We did not find Theorems A or B in the literature. The shift case is simple enough that it may be known to specialists in difference algebra.
+**Novelty (revised 2026-12-10).**
+- *Theorem B's undecidability is prior art.* It is Abramov (2010), linear difference equations with parameters. Abramov–Petkovšek (CASC 2012, LNCS 7442) also prove undecidability for partial linear differential and difference equations.
+- *Not found in the literature:* Theorem A, Theorem A′, and the cokernel read-out of Theorem C. We searched symbolic summation (Karr; Schneider's ΠΣ-fields), difference Galois theory (van der Put–Singer; Hardouin–Singer), sequence solutions (Pogudin–Scanlon–Wibmer 1909.03239) and noncommutative analogues (Eggink 2410.03485).
+- *Why Theorem A is new in kind.* In the q-case, the linear parameter problems are reported decidable (Abramov, ISSAC 2010, as cited by Abramov–Petkovšek). The nonlinear normalisation is therefore what creates undecidability.
 
 ## Open questions
 
@@ -56,4 +67,4 @@ We did not find Theorems A or B in the literature. The shift case is simple enou
 
 ## Credits
 
-Pheidas and Zahidi (1999); Pheidas (1987); Gitin (2408.13900); van den Dries; van den Dries and Günaydın; Chatzidakis and Hrushovski; Bélair, Macintyre and Scanlon; Azgin and van den Dries; Abramov; Matiyasevich–Robinson–Davis–Putnam.
+Pheidas and Zahidi (1999); Pheidas (1987); Gitin (2408.13900); van den Dries; van den Dries and Günaydın; Chatzidakis and Hrushovski; Bélair, Macintyre and Scanlon; Azgin and van den Dries; Abramov (Programming and Computer Software 36:2, 2010; ISSAC 2010); Abramov and Petkovšek (CASC 2012); Karr (1981); Schneider; van der Put and Singer; Hardouin and Singer; Pogudin, Scanlon and Wibmer (1909.03239); Eggink (2410.03485); Matiyasevich–Robinson–Davis–Putnam.

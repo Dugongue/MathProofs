@@ -128,6 +128,29 @@ This uses residues ±1 ≠ 0, which holds in characteristic 0. ∎
 
 **Corollary B.** As Corollary A: (K(t), t ↦ t + 1) pe-interprets (Z, +, ×) without parameters, and its pe theory is Σ⁰₁-hard (Σ⁰₁-complete for computable K).
 
+## 2′. Prior art for the shift case, and a second (multiplicative) proof (added 2026-12-10)
+
+**Prior art.** The undecidability in Corollary B is essentially contained in S. A. Abramov, *On an undecidable problem related to difference equations with parameters*, Programming and Computer Software 36:2 (2010). By its abstract, no algorithm decides, for a linear difference equation (shift operator) whose polynomial coefficients depend on parameters, whether some numerical values of the parameters give a polynomial solution, or a rational solution. Such a question is a positive-existential sentence of (K(t), σ): existentially quantify the parameters as constants (σc = c), the unknown y with y·z = 1, and x with σx = x + 1. The answer does not change under the difference-field automorphism t ↦ t + e, so naming t is unnecessary. Abramov's result therefore gives Σ⁰₁-hardness of Th_∃+(K(t), t ↦ t + 1). We have only the abstract, not the full text. Abramov and Petkovšek (CASC 2012, LNCS 7442; Section 5, opened) report that in the ordinary q-difference case certain of these parameter problems are decidable, while the differential and difference analogues are not. They cite Abramov, ISSAC 2010, which we have not opened.
+
+**Second proof of Theorem B, through the multiplicative read-out.** Let
+
+ Ψ_×(a) :≡ σa = a ∧ ∃x, u, v [σx = x + 1 ∧ u·v = 1 ∧ x·σu = (x + a)·u].
+
+*Claim.* {a : Ψ_×(a)} = Z.
+
+*Proof.* Write x = t + e. If a = n ≥ 1, put u = x(x + 1)⋯(x + n − 1). Then σu = (x + 1)⋯(x + n) = u·(x + n)/x. If a = 0, put u = 1. If a = −n < 0, put u = 1/((x − 1)(x − 2)⋯(x − n)). Then σu = u·(x − n)/x.
+
+Conversely, let D = div(u), restricted to the finite points of K̄. Then div(σu) is D translated by −1, and the equation gives div(σu) − div(u) = [−e − a] − [−e]. On every Z-orbit, the left side has total degree 0. So −e − a and −e lie in one orbit, and a ∈ Z. ∎
+
+For the shift, therefore, the multiplicative read-out {σu/u} also produces Z, and Theorem B is not special to the additive cokernel. This is the hypergeometric (Gosper–Abramov) mechanism, and it is a linear equation with one parameter, of exactly Abramov's type. For σ_q the same argument gives σu/u = (x − a)/(x − 1) ⇔ a ∈ q^Z, a set whose induced structure is decidable (Section 3). This matches the reported decidability of linear parameter problems in the ordinary q-case. For σ_q, the additive cokernel used in Theorem A, which needs the nonlinear normalisation of Lemmas 1–3, is the only read-out we know.
+
+**Other literature checked.**
+- Karr (J. ACM 1981) and Schneider's ΠΣ-field algorithms decide whether a given f is summable. Theorem C uses this summability problem, but with existentially quantified nonlinear families, which is where decidability is lost.
+- Difference Galois theory (van der Put–Singer 1997; Hardouin–Singer 2008) concerns linear systems and contains no existential-theory results that we found.
+- Pogudin–Scanlon–Wibmer (1909.03239) prove consistency of difference equations undecidable over real-valued sequences and for actions of Z², N² and the free monoid, but not for rational functions.
+- Eggink (2410.03485) treats noncommutative twisted and differential operator rings.
+- No source we found states Theorem A, Theorem A′ or the cokernel formulation.
+
 ## 3. The mechanism and the boundary
 
 **Theorem C (cokernel read-out; general form).** Let (F, σ) be a difference field with constant field C of characteristic 0, and suppose:

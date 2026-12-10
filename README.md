@@ -1098,7 +1098,15 @@ Rational matrix completion of rank two is undecidable: over any field K of chara
 
 
 <!-- difference-fields-of-rational-functions-interpret-arithmetic:start -->
-**[DifferenceFieldsOfRationalFunctionsInterpretArithmetic](DifferenceFieldsOfRationalFunctionsInterpretArithmetic/)**: Let K have characteristic 0. The q-difference field (K(t), t ↦ qt), with q of infinite order, and the shift field (K(t), t ↦ t + 1) both positive-existentially define N, respectively Z, among their constants, without parameters. The same holds for (K((t)), σ_q) and for convergent Laurent series with |q| ≠ 1, via a ratio of two constant terms. Hence their existential theories are Σ⁰₁-hard, and solvability of nonlinear (q-)difference systems in rational functions is undecidable. The read-out is the cokernel of σ − 1, namely the constant term for σ_q and orbit residue sums for the shift, not the multiplicative residue group q^Z, whose induced structure is decidable. ACFA, where σ − 1 is onto, is the decidable boundary. Informal, not independently audited.
+**[DifferenceFieldsOfRationalFunctionsInterpretArithmetic](DifferenceFieldsOfRationalFunctionsInterpretArithmetic/)**: Let K have characteristic 0 and let q have infinite order.
+- **The q-difference field** (K(t), t ↦ qt) positive-existentially defines N among its constants, without parameters.
+- **Laurent series.** The same holds for (K((t)), σ_q) and for convergent Laurent series with |q| ≠ 1, via a ratio of two constant terms.
+- **Undecidability.** Hence their existential theories are Σ⁰₁-hard, and solvability of nonlinear q-difference systems in rational functions is undecidable.
+- **The read-out** is the cokernel of σ − 1, namely the constant term. The multiplicative residue group q^Z is not enough: its induced structure is decidable, and linear q-difference parameter problems are reported decidable (Abramov).
+- **The shift field** (K(t), t ↦ t + 1) defines Z both through orbit residue sums and multiplicatively. Its undecidability is prior art (Abramov 2010, linear difference equations with parameters).
+- **Boundary.** ACFA, where σ − 1 is onto, is the decidable boundary.
+
+Informal, not independently audited.
 <!-- difference-fields-of-rational-functions-interpret-arithmetic:end -->
 
 
