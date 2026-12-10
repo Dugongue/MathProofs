@@ -1,0 +1,5 @@
+Add SingleCommutatorEquationAndPluckerSections
+
+One commutator equation [X,Y]=g in class two = integral points on linear sections of the Plücker cone: coordinate sections decidable (graph nilpotent groups), one fixed group with one two-unknown equation universal; credits Roman'kov, Duchin-Liang-Shapiro, Levine, Diekert-Elder.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
