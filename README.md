@@ -1310,3 +1310,9 @@ Which identities between operations tame a Diophantine problem? Term conditions 
 ### [PositiveShadowCancellationLaw](PositiveShadowCancellationLaw/README.md)
 A semiring maps onto its Boolean/support shadow exactly when it is positive (zero-sum-free and entire); rings never do. Over every positive semiring, circuit size is bounded below by one universal support complexity (perfect-matching support needs 2^Ω(n), while det over Z is O(n⁴)), zero tests are linear-time and coefficient tests NP-complete, versus PIT and coC=P with cancellation. Cancellation buys exactly the gap between support complexity and true complexity. Informal, not independently audited.
 <!-- oplaw-positive-shadow:end -->
+
+
+<!-- oplaw-ignition-depth:start -->
+### [IgnitionDepthOfArithmeticExpansions](IgnitionDepthOfArithmeticExpansions/)
+Ignition depth ι = least n with undecidable Σ_n-theory, as the measure of when the ∃-theory and the full theory separate. Germ law: a Σ_k quadratic germ gives ι ≤ k. Extremal operators (lcm, successor in a set) sit at depth 2, so ι(N,+,|) = 2. Depth 1 is Büchi-type rigidity: ι(N,+,p(N)) = 1 under Büchi_p, which holds for squares under Bombieri–Lang. Also: lcm is not ∃-definable in (N,+,|); 𝔹[Z] has undecidable full theory and ι ≤ 3; in (N,+,2^N ∪ 3^N) the successor is ∃-definable yet ι ∈ {2,3}. Depth-trichotomy conjecture. Informal, not independently audited.
+<!-- oplaw-ignition-depth:end -->
