@@ -1,0 +1,3 @@
+Add LocallyFiniteCongruenceModularDichotomy: affine slices give P, otherwise NP-complete; box devices destroy the Mal'cev operation
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
