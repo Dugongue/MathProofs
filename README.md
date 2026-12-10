@@ -1053,3 +1053,8 @@ Bilinear interfaces over arbitrary rings: for every commutative ring R, the answ
 <!-- explicit-smooth-projective-counterexample-to-mazur:start -->
 - [ExplicitSmoothProjectiveCounterexampleToMazur](ExplicitSmoothProjectiveCounterexampleToMazur/) — From any Diophantine definition of Z with m witnesses, explicit equations of a smooth projective variety of dimension m+3 whose real closure of rational points has infinitely many components (one Châtelet bundle kills the whole boundary); dense version in dim V+2; Poonen's (n+2)-fold question answered.
 <!-- explicit-smooth-projective-counterexample-to-mazur:end -->
+
+
+<!-- curve-layer-over-global-function-fields:start -->
+**CurveLayerOverGlobalFunctionFields**: over every global function field, Hilbert's tenth problem restricted to curves is Turing-equivalent to computing Mordell-Weil ranks, uniformly; points on isotrivial curves of genus at least 2 form a finite set plus finitely many periodic Frobenius orbits and are decided unconditionally, and non-isotrivial ones via Szpiro's effective heights. Ranks are computable exactly where the Tate conjecture for the elliptic surface holds (all isotrivial curves, rational and K3 surfaces, Ulmer's curves), so modulo Tate for elliptic surfaces over finite fields the known undecidability of H10 over global function fields is carried only by varieties of dimension at least 2. Informal, not independently audited.
+<!-- curve-layer-over-global-function-fields:end -->

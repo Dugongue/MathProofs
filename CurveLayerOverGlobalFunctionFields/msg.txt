@@ -1,0 +1,5 @@
+Add CurveLayerOverGlobalFunctionFields
+
+Curve layer over global function fields equivalent to ranks; isotrivial genus >= 2 decided via periodic Frobenius orbits; decidable modulo Tate.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
