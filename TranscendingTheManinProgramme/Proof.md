@@ -14,6 +14,10 @@ Informal, not independently audited. This index contains no new theorem. The ful
 
 **6. Integer versus rational completion.** RankTwoIntegerMatrixCompletionIsDecidable (`8f376ca`) and RankTwoRationalMatrixCompletionIsUndecidable (`8e638fb`) concern the same combinatorial problem; the first reduces it to a virtually free group, the second to H10(ℚ) (Bhargava–Burungale). Item 8 of README.md is this juxtaposition.
 
+**7. Residue-field principle.** CompletionCollapseAndWeilRestriction (revised `77161db`, Theorems A and C) gives H10(Ô_{X,P}) ≡_T H10(κ(P)) for closed points of varieties over a field with separable residue field. FiniteResidueFieldsDecideLocalDiophantineProblems (`098547a`, Theorem 1) gives decidability at closed points of finite-type ℤ-schemes. At the point (x) of Spec ℤ[x], with residue field ℚ, the completion is ℚ[[x]], so the first package and Bhargava–Burungale give undecidability. Item 12 of README.md juxtaposes these.
+
+**8. Genericity.** NoGenericDecidabilityLaw (`c8d8e86`) builds, inside each structure with a pe-interpretation of arithmetic, a family that is generically undecidable. The same structures carry distributions that are generically decidable. So no structure-level average-case law exists, and item 14 follows.
+
 ## Status discipline
 
 Every package in the table is labelled "informal, not independently audited". Hypotheses are named in each package, and the table's Status column states whether a package is proved outright or proved modulo named conjectures.
