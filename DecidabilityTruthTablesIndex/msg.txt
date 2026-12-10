@@ -1,0 +1,11 @@
+Add DecidabilityTruthTablesIndex: overview of decidability truth tables of operations
+
+Index for four packages on how an operation on problems maps the
+decidability of its inputs to that of its result. Master statement by
+row (computable/composition law for DD; recovery and two-out-of-three
+for the U rows; six erasure mechanisms), a table of about thirty
+operations, the 27 symmetric tables, ignition and extinction numbers,
+refuted candidate laws and open cells. Informal, not independently
+audited.
+
+Co-Authored-By: Claude Fable 5.2 <noreply@anthropic.com>
