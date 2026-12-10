@@ -1,0 +1,8 @@
+Add LogicalFormOfSchanuelsConjecture: SC is Pi03, real SC a first-order scheme
+
+Status: PROVED (logical form only). Schanuel's Conjecture remains open.
+Computable counterexample lemma via analytic stratification and effective
+Baire; SC and real SC are Pi03; real SC is a first-order scheme over R_exp
+(Pi02 if Th(R_exp) is decidable); absoluteness corollary.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

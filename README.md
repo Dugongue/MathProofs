@@ -1388,3 +1388,8 @@ Index of ten law packages on how the structure of operations fixes decidability 
 <!-- schanuel-proved-instances-ledger:start -->
 - [SchanuelProvedInstancesLedger](SchanuelProvedInstancesLedger/) — every tuple at which Schanuel's Conjecture is unconditionally known (Hermite–Lindemann, Lindemann–Weierstrass, Nesterenko pairs, Gelfond–Diaz half, density-one integer families, very general tuples) with derivations, plus a concatenation criterion showing why instances do not combine (e, π). Status: PARTIAL; Schanuel's Conjecture remains open.
 <!-- schanuel-proved-instances-ledger:end -->
+
+
+<!-- logical-form-of-schanuels-conjecture:start -->
+- [LogicalFormOfSchanuelsConjecture](LogicalFormOfSchanuelsConjecture/) — Schanuel's Conjecture and real SC are each ZFC-equivalent to a Pi03 sentence (a counterexample, if any, can be taken computable); real SC is a first-order scheme over R_exp and transfers to all models of Th(R_exp); truth value absolute under forcing and inner models. Status: PROVED (logical form only; Schanuel's Conjecture remains open).
+<!-- logical-form-of-schanuels-conjecture:end -->
