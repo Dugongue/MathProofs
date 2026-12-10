@@ -1443,3 +1443,8 @@ Index of ten law packages on how the structure of operations fixes decidability 
 <!-- schanuel-conjecture-campaign-index:start -->
 - [SchanuelConjectureCampaignIndex](SchanuelConjectureCampaignIndex/) — index of the 8 Schanuel campaign packages: SC is Pi03 and forcing-absolute; Ax-Schanuel, EAC, o-minimality, decidability, ignition, field-C statements and Zilber-Pink are blind to it (twist barriers); Th(R,exp) <=_T 0' with decidability = Weak Schanuel; ledger of known cases; priority correction for one theorem. Status: INDEX; Schanuel's Conjecture remains open.
 <!-- schanuel-conjecture-campaign-index:end -->
+
+
+<!-- exponential-unit-equations-inside-rank-two-completion:start -->
+**ExponentialUnitEquationsInsideRankTwoCompletion** — Rank-two matrix completion over any domain O contains the exponential-linear unit equations over O. These are systems of linear equations of any length in unknown units, with multiplicative relations among the units, and they are built from a three-entry step gadget and a product gadget. When the unit group has rank one (Z[1/p], real quadratic rings) these unit equations are decidable by a product-formula gap lemma for minimal vanishing sums. When the unit rank is at least two (e.g. Z[1/6]), a decision procedure for rank-two completion would decide S-unit equations in three unknowns, which no known method does. So the S-integer cells of the rank-two completion problem split by unit rank, and at rank at least two the predicted decidability is at least as hard as effective S-unit theory. Informal, not independently audited.
+<!-- exponential-unit-equations-inside-rank-two-completion:end -->

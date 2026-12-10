@@ -1,0 +1,9 @@
+Add ExponentialUnitEquationsInsideRankTwoCompletion: S-unit equations inside rank-two completion
+
+Linear equations in units with multiplicative relations (ELE) reduce to
+rank-two completion over every domain. ELE is decidable at unit rank one
+(gap lemma via the product formula); at unit rank >= 2, deciding
+completion would decide three-unknown S-unit equations. The S-integer
+cell splits by unit rank.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
