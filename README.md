@@ -991,3 +991,8 @@ Fixed-object universality for decision problems: a marked decision problem with 
 <!-- effective-finiteness-versus-effectivity-for-diophantine-sets:start -->
 **EffectiveFinitenessVersusEffectivityForDiophantineSets**: for puncture-closed classes of finite Diophantine sets (rational points on curves of genus at least 2, integral points on affine curves, subvarieties of abelian varieties) deciding non-emptiness is equivalent to an effective height bound, so effective Mordell is the decision problem for punctured curves; an effective bound on the number of solutions (Bombieri-Vojta-Remond) only gives computability with a bounded number of mind changes, and Matiyasevich's single-fold exponential Diophantine representations show that counting can never be upgraded to effectivity by a general argument. Informal, not independently audited.
 <!-- effective-finiteness-versus-effectivity-for-diophantine-sets:end -->
+
+
+<!-- no-dichotomy-for-bounded-existential-problems:start -->
+**NoDichotomyForBoundedExistentialProblems** — For structures in a finite language with a polynomially coded bounding device, bounded existential problems realise every conjunction-closed NP degree exactly (A ↦ A^∧, e.g. SAT, graph isomorphism), so a P/NP-complete dichotomy for them is equivalent to P = NP; with slices of linear size it fails under a double-exponential time hypothesis. Finite devices recover the Larose–Zádori/Bulatov–Zhuk dichotomy. Informal, not independently audited.
+<!-- no-dichotomy-for-bounded-existential-problems:end -->
