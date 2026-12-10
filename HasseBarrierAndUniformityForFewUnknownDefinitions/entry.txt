@@ -1,0 +1,1 @@
+- [HasseBarrierAndUniformityForFewUnknownDefinitions](HasseBarrierAndUniformityForFewUnknownDefinitions/) — Q\Z needs 2 to 4 unknowns, no single quadratic or Hasse-principle family defines K\O_S, and no polynomial defines Z or K\O_K uniformly across number fields or totally real fields.

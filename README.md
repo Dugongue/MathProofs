@@ -939,3 +939,8 @@ Establishes four theorems on Galluzzi's exceptional rational $(2,2)$ Hodge class
 <!-- kronecker-squares-and-four-by-four-permanent-ranks:start -->
 - [KroneckerSquaresAndFourByFourPermanentRanks](KroneckerSquaresAndFourByFourPermanentRanks/) — Kronecker-square transfer of the 4×4 coefficient-tensor bound 52: the x1x2x3x4 tensor has ordinary border rank exactly 8 (char 0, 3), perm_4 has border product rank 7 or 8 and Waring rank in [52, 64], and improved n×n bounds.
 <!-- kronecker-squares-and-four-by-four-permanent-ranks:end -->
+
+
+<!-- hasse-barrier-and-uniformity-for-few-unknown-definitions:start -->
+- [HasseBarrierAndUniformityForFewUnknownDefinitions](HasseBarrierAndUniformityForFewUnknownDefinitions/) — Q\Z needs 2 to 4 unknowns, no single quadratic or Hasse-principle family defines K\O_S, and no polynomial defines Z or K\O_K uniformly across number fields or totally real fields.
+<!-- hasse-barrier-and-uniformity-for-few-unknown-definitions:end -->

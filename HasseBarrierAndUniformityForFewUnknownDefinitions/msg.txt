@@ -1,0 +1,12 @@
+Add HasseBarrierAndUniformityForFewUnknownDefinitions: Hasse and uniformity barriers for few-unknown definitions of integrality
+
+Crossover with Hexagon 2612.00791 (Q\Z Diophantine with 4 unknowns) and
+2612.00844/00843 (affine equations). One unknown never suffices
+(2 <= delta(K\O_S) <= 4); K\O_S is not covered by thin sets plus
+Hasse-principle families, so quadratic equations, cyclic norm equations
+and dP>=5 or <=3-fibre conic bundle fibres cannot define it; two unknowns
+need a genus >=1 fibration. No fixed polynomial defines Z or K\O_K in
+all number fields (Chevalley) or all totally real fields (Fried-Haran-
+Voelklein, Robinson). Regular affine tau-equations: inclusion of
+solution sets decidable, inhomogeneous equations always solvable.
+Written proof, not independently audited.
