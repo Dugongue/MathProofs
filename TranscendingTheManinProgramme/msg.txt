@@ -1,0 +1,5 @@
+Add TranscendingTheManinProgramme index
+
+Index of general theorems: transmission, fixed-object universality, commutator interface, bounded dichotomy results, curve-layer moving invariants, effectivity levels, tower law.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
