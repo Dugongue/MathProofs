@@ -1358,3 +1358,8 @@ Index of ten law packages on how the structure of operations fixes decidability 
 <!-- support-graph-dichotomy-for-diagonal-interfaces:start -->
 **SupportGraphDichotomyForDiagonalInterfaces** — Integer vectors observed through several weighted coordinate pairings Σ_{b∈S} c_b u_b v_b, one value per equation. The answer is read off from the support graph. If some support has ≥ 3 coordinates, or the graph contains a 3-edge path or a triangle, one fixed instance is universal, for any weights. If the graph is a matching with sign-proportional weights, the problem is decidable (modulo Diekert–Elder). Star forests, the smallest being u1v1+u2v2 with u2v2+u3v3, are the open middle: there every product gate has exactly one trapped port. Flattening ranks, slice rank and coupled dimension cannot separate the settled cells from that open one; the port number can. Informal, not independently audited.
 <!-- support-graph-dichotomy-for-diagonal-interfaces:end -->
+
+
+<!-- unit-cosets-and-rank-two-completion:start -->
+**UnitCosetsAndRankTwoCompletion** — Rank-two completion over a ring R is equivalent to polynomial systems over R as soon as one congruence class 1 + qR (q an integer, 2q a nonzerodivisor) consists of units. Hence rank two is undecidable over ℤ_(p) for every prime p, including p = 2, 3, 5, 7, where no sum of two units is a unit, and over every semilocal ℤ_S, while it is decidable over ℤ_p. The hypothesis never holds for a finitely generated ring. Over ℤ[1/p], O_K and O_{K,S} the whole label fragment of the unit mechanism is decidable, so the open cells need free coordinates. Refutes the unit-gate law. Informal, not independently audited.
+<!-- unit-cosets-and-rank-two-completion:end -->

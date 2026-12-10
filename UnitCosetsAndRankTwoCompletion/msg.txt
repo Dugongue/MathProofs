@@ -1,0 +1,9 @@
+Add UnitCosetsAndRankTwoCompletion: rank-2 completion undecidable over every Z_(p)
+
+COMPL_2(R) = POLY(R) whenever an integer q with 2q a nonzerodivisor lies in
+the Jacobson radical (encode a as the unit 1+2qa; halving relation; congruence
+guard). r*(Z_(p)) = 2 for all p, semilocal Z_S too; Z_p decidable. Barrier:
+the label fragment is decidable over every f.g. domain in a number field, so
+Z[1/p] and real quadratic O_K need free coordinates. Unit-gate law refuted.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
