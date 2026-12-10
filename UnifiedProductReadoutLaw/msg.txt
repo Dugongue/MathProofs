@@ -1,0 +1,10 @@
+Add UnifiedProductReadoutLaw: synthesis of the product-readout law
+
+Best-supported single statement (ring of scalars, cancellative values, named
+constants): pp-interprets the ring and is equivalent to POLY, or decidable via
+a tame group; the first iff a three-port product gate exists (signed second
+term, third coordinate, unit links encoding the ring). Directions proved and
+their generality, recovery of every threshold, test matrix of the candidate
+laws, refuted candidates, open cells, verdict.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
