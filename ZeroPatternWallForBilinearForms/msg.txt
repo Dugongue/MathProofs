@@ -1,0 +1,9 @@
+Add ZeroPatternWallForBilinearForms: dimensional wall for homogeneous interfaces
+
+Zero patterns of a rank-r form over an infinite field are trivial
+below row-degree max(3, r-1) and equivalent to Th_∃⁰(K) from there on.
+Points on 3 planes in P³ are universal. Commuting graphs in H₅(ℤ) are
+Σ⁰₁-complete, versus linear time in H₃. Faithful orthogonality graphs
+in ℝ³ are ∃ℝ-complete. Informal, unaudited.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
