@@ -1,0 +1,10 @@
+Add DecidabilityTruthTablesOfOperations: decidability tables of operations on problems
+
+Laws: Turing-bounded operations forbid DD->U; Baire transfer excludes (D,U,D) for
+continuous operations; two-out-of-three; identity constraints; order law for
+semilattices (Turing join (U,U,D), degree meets (F,D,D)); finite-basis collapse
+gives (D,D,D). Tables for about 25 operations, degree spectra, classification of the
+27 symmetric tables ((U,D,D) open for Turing functionals). Informal, not
+independently audited.
+
+Co-Authored-By: Claude Fable 5.2 <noreply@anthropic.com>
