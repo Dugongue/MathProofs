@@ -1,0 +1,10 @@
+Add ZilberPinkCannotReachSchanuelExactGap
+
+NO-GO: real-analytic exponentials exp(lambda x + i y) with standard kernel
+satisfy every statement about the field C (including the announced
+Zilber-Pink) and fail Schanuel for lambda = log 2; holomorphic rigidity
+(exp(+-z)) is the minimal analytic input. Conditional gap map under the
+announced statement (statements only): Zilber's conjecture <=> SC + EAC.
+Schanuel's Conjecture remains open.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

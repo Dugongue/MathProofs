@@ -1433,3 +1433,8 @@ Index of ten law packages on how the structure of operations fixes decidability 
 <!-- hodge-obstacle-map-and-synthesis:start -->
 - [HodgeObstacleMapAndSynthesis](HodgeObstacleMapAndSynthesis/) — The ten largest Hodge obstacles typed and erased: two genuine with exact kill-sets, the rest relativized or reduced to one uniform witness bound on a dense CM isogeny class of E^{2n} (where HC is known) or one semiregularity criterion on abelian fourfolds; HC remains open.
 <!-- hodge-obstacle-map-and-synthesis:end -->
+
+
+<!-- zilber-pink-cannot-reach-schanuel-exact-gap:start -->
+- [ZilberPinkCannotReachSchanuelExactGap](ZilberPinkCannotReachSchanuelExactGap/) — NO-GO: E(x+iy)=exp(x log 2 + iy) is a real-analytic surjective exponential with kernel 2πiZ satisfying every field-theoretic statement (incl. the announced Zilber–Pink) and failing Schanuel at n=1; holomorphy is the minimal extra input. Under the announced ZP: C_exp ≅ B_exp ⇔ SC ∧ EAC, SC ⇔ ExTh(C_exp) ⊆ ExTh(B_exp). Status: NO-GO PROVED + CONDITIONAL; Schanuel's Conjecture remains open.
+<!-- zilber-pink-cannot-reach-schanuel-exact-gap:end -->
