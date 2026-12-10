@@ -1403,3 +1403,8 @@ Index of ten law packages on how the structure of operations fixes decidability 
 <!-- hodge-no-go-barrier-calculus:start -->
 - [HodgeNoGoBarrierCalculus](HodgeNoGoBarrierCalculus/) — Every Hodge no-go typed by its instrument; a charge theorem subsumes ~20 of them; transfer barriers against polarized methods on abelian varieties are impossible unless HC fails; all survivors live in the transport step.
 <!-- hodge-no-go-barrier-calculus:end -->
+
+
+<!-- hodge-sandwich-and-uniform-witness-reductions:start -->
+- [HodgeSandwichAndUniformWitnessReductions](HodgeSandwichAndUniformWitnessReductions/) — Bounded-witness loci in families are closed and defined over Q-bar; generic Hodge for Weil classes is equivalent to a uniform witness bound on the dense CM isogeny class of E^{2n} and is a Sigma^0_1 sentence; uniform bounds for all Weil fourfolds via Markman.
+<!-- hodge-sandwich-and-uniform-witness-reductions:end -->

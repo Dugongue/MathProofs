@@ -1,0 +1,14 @@
+Add HodgeSandwichAndUniformWitnessReductions: generic Weil-class Hodge is a uniform-witness (Sigma^0_1) statement
+
+Proves: bounded-witness loci S_B in smooth projective families are Zariski
+closed and defined over Q-bar; one algebraic Q-bar-generic fibre gives a
+uniform degree bound on all fibres; bounded witnesses on a Zariski-dense set
+give algebraicity everywhere; generic HC in a Q-bar family is Sigma^0_1.
+For Weil type (n,K,delta): generic HC <=> uniform witness bound on the
+analytically dense isogeny class of E^{2n} (where HC is known) <=> bound on
+CM points off finitely many special subvarieties. With Markman: non-effective
+uniform bounds for all Weil fourfolds and disc -1 sixfolds. Ladder: witness
+degree computably bounded <=> HC + upper-semicomputable Hodge rank.
+Corrects two earlier reports (a non-terminating Hodge-rank algorithm; a
+period-coded "constant-rank family" that is a Noether-Lefschetz sequence).
+Written proof, not independently audited; the Hodge conjecture remains open.
