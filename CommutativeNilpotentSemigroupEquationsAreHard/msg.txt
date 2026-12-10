@@ -1,0 +1,3 @@
+Add CommutativeNilpotentSemigroupEquationsAreHard: 4-element commutative nilpotent semigroup with NP-complete equations; commutative token semigroups NP-complete for every A in NP
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
