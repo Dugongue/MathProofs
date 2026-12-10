@@ -1,6 +1,6 @@
 # Fixed-object universality for decision problems
 
-Status: informal, not independently audited. Theorems 1.2, 2.1, 2.2, 3.1, 4.2, 4.3 are proved in full in `Proof.md`; Theorem 1.3 is proved modulo the compiler of the proof of Manin's Conjecture 7.2 (package BilinearDiophantineUndecidability) and Koymans–Pagano; Corollary 5.5 is proved modulo the von Staudt–Sturmfels encoding.
+Status: informal, not independently audited. Theorems 1.2, 2.1, 2.2, 3.1, 4.2, 4.3 are proved in full in `Proof.md`; Theorem 1.3 is proved modulo the compiler of the proof of Manin's Conjecture 7.2 (package BilinearDiophantineUndecidability) and Koymans–Pagano; Corollary 5.5 was corrected on 2026-12-10 (`Correction-5.5.md`): it is now proved in full for weak configurations (prescribed incidences and non-incidences, coincidences allowed); the matroid form claimed via Sturmfels is not established and is open.
 
 ## The question
 
@@ -29,7 +29,7 @@ A *marked decision problem* is a property P(X, m) of objects X with markings m i
 | Čadek–Krčál–Matoušek–Vokřínek–Wagner, arXiv 1302.2370, Thm 1.1 (fixed target or fixed source) | Strengthened: source pair, target and all but two degrees fixed |
 | **New:** cross-Gram realisation in one fixed unimodular lattice (U, E8, H_3(T⁶; ℤ) with its intersection form): complete data decidable (iff rank ≤ r), partial data universal with one fixed pattern | Theorems A, B, D; Proof §5.3 |
 | Shitov, arXiv 1611.01559, Thm 7 (rank-3 completion ≡ polynomial systems) | Theorem D gives the fixed-pattern refinement; **new:** rank 1 decidable; rational rank-3 completion undecidable with a fixed pattern (via Bhargava–Burungale, arXiv 2611.16130) |
-| Sturmfels, Bull. AMS 17 (1987) (rational matroid realisability ≡ H10(ℚ)) | **New (modulo the encoding):** one fixed planar incidence configuration with two prescribed cross-ratios (e, n) is rationally realisable iff n ∈ W_e |
+| Sturmfels, Bull. AMS 17 (1987) (rational matroid realisability ≡ H10(ℚ)) | **New (proved, see Correction-5.5.md; weak configurations, not matroids):** one fixed planar incidence configuration with two prescribed cross-ratios (e, n) is rationally realisable iff n ∈ W_e |
 | Mnëv universality; Vakil, Invent. Math. 164 (2006), Murphy's law | Contrast: universality of solution spaces under varying objects versus universality of answer sets on a fixed object |
 | Presburger / Ginsburg–Spanier semilinearity | Theorem C, the affine side of the dividing line |
 
