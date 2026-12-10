@@ -1,0 +1,26 @@
+# The port number of a bilinear interface
+
+Status: informal, not independently audited. The law is a conjecture. The directions and classes listed below are proved: universality uses DPRM, J. Robinson's identity and the rank law for integral forms; decidability is quoted from the packages named (modulo Diekert–Elder).
+
+**Question.** Given a bilinear interface (several integer bilinear forms observed one value per equation, with constants), is there one computable number that is at its maximum iff the interface is universal, and that explains all the thresholds found so far?
+
+**The invariant.** Every universality construction compiles DPRM into products and affine copies; addition then comes free from Robinson's identity. In a one-term bilinear equation only two vectors meet. So the output of a product must sit next to one input, in a *carrier* vector with two free coordinates: (x, 1)·(y, w) = xy + w. The *port number* π ∈ {0, 1, 2, 3} counts how many of the three ports x, y, w of the best such gate can be linked to the rest of the system by affine equations. The input x is linked as soon as the form has rank ≥ 2. The carrier's coordinates are linked only if some observation can read each of them separately, using a pinned coordinate outside the carrier.
+
+| Theorem | Statement | Status |
+|---|---|---|
+| 1.1 | What one observation reads from a carrier b + Q: exactly the functionals vanishing on Q ∩ rad μ, provided dim(Q mod rad μ) < rank μ; otherwise nothing | proved |
+| 1.3 | Single form: π = 0, 1, 3 for rank ≤ 1, = 2, ≥ 3. In rank 2 the carrier is trapped | proved |
+| 1.4 | Diagonal families: π is a property of the support graph (3: a support of size ≥ 3, a 3-edge path or a triangle; 2: star forests; 1: matchings) | proved (SupportGraphDichotomyForDiagonalInterfaces) |
+| 1.5 | Computability: π is a rank for one form and a graph property for diagonal families; for families of rank-two forms there is an explicit rank criterion on the radicals | proved in these classes; general case open |
+| 2.1 | π = 3 on a diagonal minor ⇒ one fixed universal instance over ℤ (POLY(R) over any domain). New: the third coordinate may be *distributed* over several rank-two forms (triangle u_1v_1+u_2v_2, u_2v_2+u_3v_3, u_1v_1+u_3v_3) | proved |
+| §3 | The three mechanisms are the three ways to supply the two missing ports of the rank-two gate. (M2) a pinned third coordinate reads both carrier coordinates; (M1) a second term, and tensor order ≥ 3, move the output out of the carrier; (M3) units read the trapped coordinates by inversion, and carry the ring only when the unit labels can encode it | proved (assembly) |
+| §4 | Recovery: matrix rank 2/3, rank 1/2 over fields, two terms in rank 1, tensor rank 1/2, symplectic 2/4, ℤ vs ℚ, H_3 × H_3 vs H_5 | proved (assembly) |
+| §5 | **Port law** (conjecture): a one-term scalar interface with constants, valued in a cancellative group, is universal ⟺ π = 3 | proved for single forms, diagonal minors, and matchings with sign-proportional weights; open for π = 2 (the 2-edge path), for twisted blocks, and at S-integers |
+
+**Why it matters outside logic.** It turns "when can bilinear incidence data simulate multiplication?" into a finite linear-algebra test on the forms (radicals and ranks). That one test explains why matrices change behaviour between rank 2 and 3, why 3-way arrays change between rank 1 and 2, and why a second term or invertibility collapses the threshold. It also predicts a new universal shape: several rank-two statistics whose supports form a triangle.
+
+**Relation to the other laws of this release.** ProductReadoutLawAndTheDecidableSide states the law for one scalar map over its ring of scalars (t ≥ 2, ρ ≥ 3, or the label fragment at ρ = 2), and HeisenbergFragmentLaw states it as fragments of the Heisenberg cocycle. The port number agrees with both on single forms. It adds families of observations, where neither "rank ≥ 3" nor "two terms" applies: the triangle and the 3-edge path are universal with every form of rank 2 and one term, while the 2-edge path has π = 2. For full-value equations the ports must be computed over the ring of scalars (§6; H_3(O_K) is the example).
+
+**Open.** (1) The 2-edge path (π = 2): decidable or universal? Either answer refutes one of the port law and the coupled-dimension law. (2) Twisted blocks (π = 1). (3) Rank-two completion over ℤ[1/p]: the port law predicts decidable. This holds unless rank-two systems there can produce three-variable addition among linked values, which, together with the divisibility they already yield, would be undecidable by Martínez-Ranero. (4) Decidability of π for arbitrary families.
+
+**Credits.** J. Robinson (1949); Shitov (rank-three completion); Diekert–Elder; DPRM; Martínez-Ranero (arXiv 2611.05687, as reported in this release). Packages of this collection: RankLawForIntegralBilinearForms, ThreeMechanismsPhaseDiagram, TensorRankTwoCompletionIsUndecidable, RankTwoCompletionAndTheUnitsOfTheRing, UnitCosetsAndRankTwoCompletion, PositivityKillsTheProductReadout, ExponentEquationsInVirtuallySpecialGroupsAndBianchiCompletion, ProductReadoutLawAndTheDecidableSide, HeisenbergFragmentLaw, SupportGraphDichotomyForDiagonalInterfaces.
