@@ -1,0 +1,5 @@
+Add SharpThresholdLawIndex
+
+Synthesis of the sharp-threshold round: affine-readout law (second term / third coordinate / units), phase diagrams, theorem status table, refuted candidate laws, prior art, open cells, assessment.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
