@@ -1148,3 +1148,8 @@ Informal, not independently audited.
 <!-- tensor-rank-two-completion-is-undecidable:start -->
 - [TensorRankTwoCompletionIsUndecidable](TensorRankTwoCompletionIsUndecidable/) — Over every integral domain, completing a partial 3-tensor to rank ≤ 2 is equivalent to solving polynomial systems. Over ℤ it is undecidable and c.e.-complete, and one fixed partial tensor with a single varying entry realises a c.e.-complete set. Rank 1 is decidable. So over ℤ the first undecidable rank is 3 for matrices (rank 2 is NP-complete) but 2 for 3-tensors. The proof shows why: the third mode lets an unknown be copied between the other two, which a bilinear matrix entry cannot do without inverses. Informal, not independently audited.
 <!-- tensor-rank-two-completion-is-undecidable:end -->
+
+
+<!-- fixed-system-universality-in-nilpotent-groups:start -->
+**FixedSystemUniversalityInNilpotentGroups** — Every finitely generated nilpotent group that is not virtually abelian has one fixed system of equations, with two exponent parameters, whose answer sets are exactly the c.e. sets (Conjecture 4.1 of the commutator package). The tool is the second-centre commutator map: ζ_2(G) is defined by equations, and (a, x) ↦ [a, x] is bilinear into the centre. With the affine ceiling this gives a semilinear vs all-c.e. dichotomy for all nilpotent groups. The proof is modulo the bilinear compiler (Manin 7.2 proof plus Koymans–Pagano), and uses DPRM alone in many cases, including free nilpotent groups. The open metabelian cases (BS(1,k), lamplighters, Sol lattices) are exactly the centreless ones. Informal, not independently audited.
+<!-- fixed-system-universality-in-nilpotent-groups:end -->

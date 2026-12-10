@@ -1,0 +1,10 @@
+Add FixedSystemUniversalityInNilpotentGroups: one fixed universal system in every non-virtually-abelian nilpotent group
+
+Second-centre commutator interface: zeta_2(G) is e-definable and [a,x] is
+bilinear into Z(G); torsion removed by a -> a^m. Proves the fixed-system
+universality conjecture for all f.g. non-virtually-abelian nilpotent groups
+(modulo the bilinear compiler), the semilinear vs all-c.e. dichotomy for
+nilpotent groups, DPRM-only cases, and places the open centreless
+metabelian groups. Informal, not independently audited.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
