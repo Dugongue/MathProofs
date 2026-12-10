@@ -1262,3 +1262,9 @@ The ample field K = Frac(Z_(p)[[t]]) and its algebraic variant both carry no non
 <!-- zqflip-laws-index:start -->
 **ZQFlipLawsIndex**: index of six packages on problems that are decidable over Z and undecidable over Q. Two mechanisms explain every vetted flip: units (Z cannot stretch, Q rebuilds multiplication from dilations; intrinsic, already at Z_(p) and Z_(7)) and boxes (finite in Z, infinite in Q; an artefact of measuring rationals at one place, gone under height). Rings finitely generated as abelian groups never flip; reverse flips collapsed under Bhargava-Burungale. Over the subrings Z[1/S] the yes/no phase boundary fills the whole axis, and the real geometry is in degrees between S and K_S. Includes verdicts on four circulating examples (two false or misattributed) and the open cells, chiefly the Z[1/p] layer (the open Diophantine problem of BS(1,p)). Informal, not independently audited.
 <!-- zqflip-laws-index:end -->
+
+
+<!-- oplaw-idempotence-closure:start -->
+### [IdempotenceCapsOnlyThroughClosure](IdempotenceCapsOnlyThroughClosure/README.md)
+An idempotent operation caps complexity only as a polymorphism (closure of solution sets), and then exactly at the cost of descending to the greatest solution: P for finite domains and residuated one-sided systems (now including Boolean group semirings), mean-payoff class for tropical linear systems, and Σ⁰₁-complete for a finite max-closed language on N. Products of unknowns are never closed in any idempotent semiring, which is why signature idempotence caps nothing. Informal, not independently audited.
+<!-- oplaw-idempotence-closure:end -->
