@@ -1,0 +1,11 @@
+Add CompositionTheoremsAndTheTableForTheories: decidability tables for theories, structures, logics, groups
+
+Two-bit law (a composition theorem forces DD→D; recovery forces the U-rows),
+an exact cross-relation dichotomy for Feferman–Vaught versus interface
+operations, joint expansions reaching second-order arithmetic, the Cartesian
+product being tame under FO but igniting under MSO, Stone complementarity as
+the erasure mechanism for intersections of theories, and the exact formula
+WP(G *_A G) ≡ WP(G) ⊕ MP_G(A). Informal, not independently audited;
+literature claims are marked recalled, not opened.
+
+Co-Authored-By: Claude Fable 5.2 <noreply@anthropic.com>
