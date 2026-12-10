@@ -1,0 +1,3 @@
+Add TranslationEquationsInGroupsAreCenterProblems: translation fragment = Cayley-graph 1-center; P for virtually nilpotent and free groups, NP-complete for the lamplighter
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
