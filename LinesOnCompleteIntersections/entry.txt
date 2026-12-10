@@ -1,0 +1,1 @@
+- [LinesOnCompleteIntersections](LinesOnCompleteIntersections/) — Every projective scheme is the scheme of lines of a smooth complete intersection of any codimension; cones of lines exist only in codimension one; degree < dimension forces dim F ≥ dim X (via Barth–Ionescu, sharp); rational lines on codimension-c complete intersections are undecidable.

@@ -1,0 +1,8 @@
+Add LinesOnCompleteIntersections: schemes of lines on complete intersections in every codimension
+
+Universality of schemes of lines for smooth complete intersections of any
+codimension c (non-reduced F iff dim >= 3), Lefschetz exclusion of cone lines
+in codimension >= 2, local bounds at a line, a sharp degree threshold via the
+Barth-Ionescu theorem (Hexagon 2612.01065), undecidability of rational lines
+in each fixed codimension, and a remark on Hexagon 2612.00710.
+Written proof, not independently audited.

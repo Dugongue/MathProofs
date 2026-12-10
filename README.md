@@ -944,3 +944,8 @@ Establishes four theorems on Galluzzi's exceptional rational $(2,2)$ Hodge class
 <!-- hasse-barrier-and-uniformity-for-few-unknown-definitions:start -->
 - [HasseBarrierAndUniformityForFewUnknownDefinitions](HasseBarrierAndUniformityForFewUnknownDefinitions/) — Q\Z needs 2 to 4 unknowns, no single quadratic or Hasse-principle family defines K\O_S, and no polynomial defines Z or K\O_K uniformly across number fields or totally real fields.
 <!-- hasse-barrier-and-uniformity-for-few-unknown-definitions:end -->
+
+
+<!-- lines-on-complete-intersections:start -->
+- [LinesOnCompleteIntersections](LinesOnCompleteIntersections/) — Every projective scheme is the scheme of lines of a smooth complete intersection of any codimension; cones of lines exist only in codimension one; degree < dimension forces dim F ≥ dim X (via Barth–Ionescu, sharp); rational lines on codimension-c complete intersections are undecidable.
+<!-- lines-on-complete-intersections:end -->
