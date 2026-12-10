@@ -1,0 +1,5 @@
+Add CurveLayerMovingInvariantsAndBrauerFiniteness
+
+Curve layer of H10 over number fields, C(t), F_q(t) is Turing-equivalent to ranks plus Faltings sets; C(t) curve layer equivalent to Picard numbers; Brauer finiteness one level down.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

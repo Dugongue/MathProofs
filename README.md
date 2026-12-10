@@ -949,3 +949,8 @@ Establishes four theorems on Galluzzi's exceptional rational $(2,2)$ Hodge class
 <!-- lines-on-complete-intersections:start -->
 - [LinesOnCompleteIntersections](LinesOnCompleteIntersections/) — Every projective scheme is the scheme of lines of a smooth complete intersection of any codimension; cones of lines exist only in codimension one; degree < dimension forces dim F ≥ dim X (via Barth–Ionescu, sharp); rational lines on codimension-c complete intersections are undecidable.
 <!-- lines-on-complete-intersections:end -->
+
+
+<!-- curve-layer-moving-invariants-and-brauer-finiteness:start -->
+**CurveLayerMovingInvariantsAndBrauerFiniteness**: Hilbert's tenth problem restricted to curves over a number field or over C(t) is Turing-equivalent to computing two moving invariants, Mordell-Weil ranks and the finite sets of points on curves of genus at least 2; over C(t) it is equivalent to computing Picard numbers of elliptic surfaces and is decidable unconditionally over rational and K3 elliptic surfaces, although Sha is infinite there. In every case the decisive hypothesis is finiteness of a Brauer group one level below the field (Sha over O_K, Br over F_q, Galois-invariant Br over the number field of definition). Informal, not independently audited.
+<!-- curve-layer-moving-invariants-and-brauer-finiteness:end -->
