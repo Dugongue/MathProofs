@@ -1,0 +1,9 @@
+Add FeasibleShadowOfUndecidabilityThresholds: transfer of undecidability thresholds to box NP-completeness
+
+Honest compilers transfer Sigma01-completeness and box NP-completeness at the
+same shape; NP = D is needed only for fixed-shape sources. The converse fails:
+box hardness starts below the threshold (two unknowns; rank 1 of the rank law
+is divisor-in-an-interval), and bounded hidden rank gives P. Arity law for value
+boxes; unconditional algebraic shadow via VP != VNP. Informal, unaudited.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
