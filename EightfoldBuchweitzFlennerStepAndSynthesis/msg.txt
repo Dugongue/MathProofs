@@ -1,0 +1,3 @@
+Add EightfoldBuchweitzFlennerStepAndSynthesis: the eightfold Buchweitz–Flenner step is dimension-independent
+
+Re-checks the twisted semiregularity step of Markman 2502.03415 in every dimension. It is PROVED for sheaves, and (S8) follows from (M4) plus a new sheaf hypothesis (H4). Complexes need Pridham (cited). Also proves a Direct-Sum No-Go and a boundary pure-tensor no-go. Written proof, not independently audited. Partial results: the Weil frontier remains open.

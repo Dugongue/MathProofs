@@ -1488,3 +1488,8 @@ Index of ten law packages on how the structure of operations fixes decidability 
 <!-- composition-theorems-and-the-table-for-theories:start -->
 **CompositionTheoremsAndTheTableForTheories** (informal, not independently audited). Which decidability cells (UU→D, …, DD→U) occur when theories, structures, modal logics or groups are combined. Two properties settle the shape of the table. A composition theorem forces DD→D. Recovery of each factor forces the two undecidable rows. Each of the four combinations is realised by natural operations. An exact dichotomy is proved for a marked sum together with a cross relation R: DD→D is forced iff R has finitely many distinct rows; otherwise two decidable structures combine to interpret arithmetic. Joint expansions of decidable structures can reach second-order arithmetic. Under FO the Cartesian product is tame; under MSO it ignites on grids. Intersections of theories erase undecidability only through Stone complementarity. For a double of a group, WP(G *_A G) ≡ WP(G) ⊕ membership in A. Literature claims are marked recalled, not opened.
 <!-- composition-theorems-and-the-table-for-theories:end -->
+
+
+<!-- eightfold-buchweitz-flenner-step-and-synthesis:start -->
+- [EightfoldBuchweitzFlennerStepAndSynthesis](EightfoldBuchweitzFlennerStepAndSynthesis/) — The twisted Buchweitz–Flenner step is dimension-independent (PROVED for sheaves), (M4) needs an extra sheaf hypothesis, and direct sums and pure-tensor boundary lifts are killed.
+<!-- eightfold-buchweitz-flenner-step-and-synthesis:end -->

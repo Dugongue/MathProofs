@@ -1,0 +1,1 @@
+- [EightfoldBuchweitzFlennerStepAndSynthesis](EightfoldBuchweitzFlennerStepAndSynthesis/) — The twisted Buchweitz–Flenner step is dimension-independent (PROVED for sheaves), (M4) needs an extra sheaf hypothesis, and direct sums and pure-tensor boundary lifts are killed.
