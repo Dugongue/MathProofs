@@ -1,0 +1,9 @@
+Add RankLawForIntegralBilinearForms: rank <= 2 decidable, rank >= 3 universal, for every integral form
+
+One-term realisation of partial value tables for an integral bilinear form B:
+decidable for rank B <= 2 (non-unimodular forms via a congruence-subgroup
+rational constraint), one fixed universal pattern for rank B >= 3 (Smith frame
+plus forced row scaling). Corollaries for intersection forms of manifolds and
+K3 Neron-Severi lattices; the O(B) version of the virtually-free law refuted.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

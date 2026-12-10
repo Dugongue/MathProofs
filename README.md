@@ -1158,3 +1158,8 @@ Informal, not independently audited.
 <!-- one-commutator-systems-in-class-two-groups:start -->
 **OneCommutatorSystemsInClassTwoGroups** — Prescribed commutators [x_i, x_j] = c_ij in class-two groups. They are decidable when G/Z(G) has rank 2 (Heisenberg type, any torsion; via SL_2(Z) and Diekert–Elder). When the commutator subgroup is infinite cyclic and G/Z(G) has rank ≥ 4 (H_5 and up), one fixed system with two exponent parameters realises every c.e. set (DPRM only). They are decidable in every free nilpotent group N_{r,2}. In H_3, adding commutator-free product equations makes the fragment universal, so "commutators per equation" is not an invariant. The symplectic rank 2 vs 4 is the group form of matrix rank 2 vs 3. Informal, not independently audited.
 <!-- one-commutator-systems-in-class-two-groups:end -->
+
+
+<!-- rank-law-for-integral-bilinear-forms:start -->
+**RankLawForIntegralBilinearForms** — For every integral bilinear form B, realising a partial table of values B(u_i, v_j) by integer vectors is decidable when rank B ≤ 2 and has one fixed universal table (every c.e. set as the answer set of two varying entries) when rank B ≥ 3; unimodularity, signature and discriminant play no role. Corollaries: intersection numbers on closed 4-manifolds are decidable iff b_2 ≤ 2, on surfaces iff genus 1; K3 Picard number 2 versus 3; the O(B) form of the "virtually free" law is refuted. Informal, not independently audited; proved modulo Diekert–Elder.
+<!-- rank-law-for-integral-bilinear-forms:end -->
