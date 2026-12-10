@@ -1,6 +1,6 @@
 # Integer matrix completion of rank at most two is decidable
 
-Status: informal, not independently audited. Proved in full in `Proof.md` modulo one published theorem: systems of equations with rational constraints over finitely generated virtually free groups are decidable (Diekert–Elder, arXiv 1701.03297; Lohrey–Sénizergues).
+Status: informal, not independently audited. Proved in full in `Proof.md` modulo one published theorem, now checked against the source (`Verification.md`, 2026-12-10): Diekert–Elder, arXiv 1701.03297, Thm 14.2 (Boolean formulas over equations and rational constraints in any f.g. virtually free group are decidable, with an EDT0L description of all solutions; decidability first due to Lohrey–Sénizergues and Dahmani–Guirardel). Systems are covered directly; inequations too, which gives exact rank 2 and nonvanishing constraints (Verification.md, Cor. V.1–V.2). Over ℚ the same problem is undecidable: RankTwoRationalMatrixCompletionIsUndecidable (sha 8e638fb).
 
 ## Main theorem
 
@@ -28,8 +28,8 @@ An integer matrix of rank ≤ 2 factors through ℤ², so completion asks for ve
 
 ## Open questions
 
-1. Rank-2 completion over ℚ (the reduction uses SL_2(ℤ); GL_2(ℚ) is not virtually free).
-2. Complexity of Theorem A (the cited theorem gives PSPACE per guess; the number of guesses is exponential in the input). Is rank-2 integer completion NP-complete?
+1. ~~Rank-2 completion over ℚ~~ — answered: undecidable (RankTwoRationalMatrixCompletionIsUndecidable, 8e638fb).
+2. Complexity of Theorem A: PSPACE for unary entries, EXPSPACE from this route for binary entries (the NFA for L(d) has about |d| double cosets; see Verification.md §3). Is rank-2 integer completion NP-complete?
 3. Rank-2 completion over rings of integers O_K ≠ ℤ (SL_2(O_K) is then not virtually free; Bianchi groups contain ℤ² cusp subgroups), and over ℤ[1/p] (SL_2(ℤ[1/p]) is an amalgam of SL_2(ℤ) with itself over a congruence subgroup).
 
 ## Credits

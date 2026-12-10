@@ -1,6 +1,6 @@
 # Integer matrix completion of rank at most two is decidable: proof
 
-Status: informal, not independently audited. Proved modulo one cited theorem: decidability of systems of equations with rational constraints in finitely generated virtually free groups (Diekert–Elder, arXiv 1701.03297; independently Lohrey–Sénizergues for amalgamated products over finite groups).
+Status: informal, not independently audited. Proved modulo one cited theorem, verified against the source on 2026-12-10 (see `Verification.md`): Diekert–Elder, arXiv 1701.03297, Thm 14.2 and Cor. 15.1 (SL(2,ℤ)), which decide Boolean formulas (in particular systems) of equations with rational constraints in f.g. virtually free groups; decidability first due to Lohrey–Sénizergues and Dahmani–Guirardel.
 
 ## 0. Statements
 
@@ -82,7 +82,7 @@ In H_3(ℤ), systems of equations of the form [x_i, y_j] = z^{c_ij} (one commuta
 *Proof.* [x, y] = z^{det(x̄, ȳ)} and every class of H_3(ℤ)/⟨z⟩ ≅ ℤ² lifts; apply Theorem A to the det system. ∎
 
 ### Remark 3.3 (rational completion)
-Over ℚ, rank-3 completion is undecidable with a fixed pattern (op. cit. §5.4, via Bhargava–Burungale). Rank-2 completion over ℚ is not covered by Theorem A: the reduction uses SL_2(ℤ), and GL_2(ℚ) is not virtually free. It is open here.
+Over ℚ, rank-3 completion is undecidable with a fixed pattern (op. cit. §5.4, via Bhargava–Burungale). Rank-2 completion over ℚ is not covered by Theorem A: the reduction uses SL_2(ℤ), and GL_2(ℚ) is not virtually free. It is open here. [Update 2026-12-10: answered negatively — rank-2 completion over ℚ is undecidable, RankTwoRationalMatrixCompletionIsUndecidable, sha 8e638fb.]
 
 ## 4. Why the threshold is at three
 
