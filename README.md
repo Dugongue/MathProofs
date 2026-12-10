@@ -1143,3 +1143,8 @@ Informal, not independently audited.
 <!-- rank-two-completion-and-the-units-of-the-ring:start -->
 - [RankTwoCompletionAndTheUnitsOfTheRing](RankTwoCompletionAndTheUnitsOfTheRing/) — Rank-2 matrix completion over a ring R always encodes unit-valued arithmetic of R. Over every local ring with residue field of size ≥ 8 it is equivalent to polynomial systems over R. So ℤ_(p) (p ≥ 11) has rank threshold 2 while ℤ has 3, although ℤ ⊂ ℤ_(p) ⊂ ℚ. Over imaginary quadratic PIDs rank 2 stays decidable (Bianchi groups are virtually special), which refutes "virtually free SL_2 ⇔ decidable". Conjecture: for S-integers, rank 2 is decidable iff the unit group is finite. Informal, not independently audited.
 <!-- rank-two-completion-and-the-units-of-the-ring:end -->
+
+
+<!-- tensor-rank-two-completion-is-undecidable:start -->
+- [TensorRankTwoCompletionIsUndecidable](TensorRankTwoCompletionIsUndecidable/) — Over every integral domain, completing a partial 3-tensor to rank ≤ 2 is equivalent to solving polynomial systems. Over ℤ it is undecidable and c.e.-complete, and one fixed partial tensor with a single varying entry realises a c.e.-complete set. Rank 1 is decidable. So over ℤ the first undecidable rank is 3 for matrices (rank 2 is NP-complete) but 2 for 3-tensors. The proof shows why: the third mode lets an unknown be copied between the other two, which a bilinear matrix entry cannot do without inverses. Informal, not independently audited.
+<!-- tensor-rank-two-completion-is-undecidable:end -->

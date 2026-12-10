@@ -1,0 +1,7 @@
+Add TensorRankTwoCompletionIsUndecidable
+
+Partial 3-tensor completion at rank 2 is equivalent to polynomial systems over
+every integral domain: undecidable over Z (fixed tensor, one varying entry),
+while matrix rank 2 over Z is NP-complete; rank-1 tensor completion decidable.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
