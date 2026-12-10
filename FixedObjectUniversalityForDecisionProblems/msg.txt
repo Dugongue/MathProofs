@@ -1,0 +1,9 @@
+Add FixedObjectUniversalityForDecisionProblems
+
+Pinned bilinear interfaces give one fixed object whose answer sets are all
+c.e. sets (with index-set complexities); affine interfaces never do.
+Instances: fixed CW pair, fixed unimodular lattice, integer matrix
+completion (rank 1 decidable, rank 3 universal with a fixed pattern),
+fixed rational plane configuration.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
