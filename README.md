@@ -1021,3 +1021,8 @@ The commutator interface for equations in groups: in class-two nilpotent groups 
 <!-- curve-layer-tower-law-for-function-fields:start -->
 **CurveLayerTowerLawForFunctionFields**: for every computable field k of characteristic 0, Hilbert's tenth problem restricted to curves over k(t) reduces to the same problem over k (constant curves) plus Picard numbers of elliptic surfaces over k (non-constant curves), with equivalence when k is algebraically closed; iterating along k(t_1,...,t_n) adds one Neron-Severi oracle per step. Unconditional decision over Q(t) for non-isotrivial curves of genus at least 2 and for genus-one curves with rational or K3 Jacobian surface; modulo Tate, Sha-finiteness and effective Mordell, the undecidability theorems of Denef (Q(t)) and Kim-Roush (C(t_1,t_2)) are carried only by varieties of dimension at least 2. Informal, not independently audited.
 <!-- curve-layer-tower-law-for-function-fields:end -->
+
+
+<!-- unital-hardness-for-bounded-equations:start -->
+**UnitalHardnessForBoundedEquations** — One polynomial-time map from 3-CNF to systems of noncommutative polynomial equations works for every ring with 1 ≠ 0 at once (idempotents, complements and a commuting test, then a residue field): satisfying assignments give {0,1}-solutions and any solution in any nonzero ring gives a satisfying assignment. So no nonzero unital ring has a polynomial-time bounded existential problem under any device, and for rings the P/NP-complete question reduces to certificate length; the same holds for zero-sum-free semirings without zero divisors (tropical, 𝔹[G], N). Informal, not independently audited.
+<!-- unital-hardness-for-bounded-equations:end -->
