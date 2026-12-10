@@ -1,0 +1,1 @@
+- [FrobeniusStableEquationsHaveFOnePoints](FrobeniusStableEquationsHaveFOnePoints/) — a closed system stable under one power map x ↦ x^m has a rational point iff it has an F₁-point (coordinates in μ ∪ {0}); NP-complete over Z, finite Λ-rings always have Λ-points, and the Connes–Consani square HZ ∧_S HZ has exactly the complexity of H10(Z)

@@ -1,0 +1,7 @@
+Add FrobeniusStableEquationsHaveFOnePoints: power-stable Diophantine systems are decided by F1-points
+
+Characteristic-0 closed sets invariant under one power map have K-points iff they have
+mu(K)-or-0 points (Skolem-Mahler-Lech); solvability and infinitude NP-complete over Z.
+Every nonzero Lambda-ring finite over Z has a Lambda-point (Borger-de Smit), so orders
+without Z-points carry no Lambda-structure. HZ smash HZ over S retracts onto HZ, so its
+positive-existential theory is H10(Z). Crossover of Hexagon 2612.00977 and 2612.01063.
