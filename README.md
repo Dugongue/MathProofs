@@ -1058,3 +1058,10 @@ Bilinear interfaces over arbitrary rings: for every commutative ring R, the answ
 <!-- curve-layer-over-global-function-fields:start -->
 **CurveLayerOverGlobalFunctionFields**: over every global function field, Hilbert's tenth problem restricted to curves is Turing-equivalent to computing Mordell-Weil ranks, uniformly; points on isotrivial curves of genus at least 2 form a finite set plus finitely many periodic Frobenius orbits and are decided unconditionally, and non-isotrivial ones via Szpiro's effective heights. Ranks are computable exactly where the Tate conjecture for the elliptic surface holds (all isotrivial curves, rational and K3 surfaces, Ulmer's curves), so modulo Tate for elliptic surfaces over finite fields the known undecidability of H10 over global function fields is carried only by varieties of dimension at least 2. Informal, not independently audited.
 <!-- curve-layer-over-global-function-fields:end -->
+
+
+<!-- large-fields-and-the-second-key:start -->
+### LargeFieldsAndTheSecondKey
+
+Are large fields exactly the fields where existential undecidability cannot be created? Not as stated. The large field k((t)) pe-interprets its residue field with the parameter t (valuation ring = {x : 1 + t x^2 is a square}). So Q((t)) interprets (Z,+,x) existentially by Bhargava–Burungale, and its existential theory with t is Sigma^0_1-complete. With the Anscombe–Fehm existential AKE principle, transmission from the residue field is exact. PAC fields only import: the existential theory of a PAC field is Turing-equivalent to its root data, uniformly in the parameters. Bounded PAC fields interpret no arithmetic, and NIP large fields interpret none either. Corrected conjecture: in a large field, existential undecidability comes only from residue fields of definable henselian valuations and from root data. Written proof, not independently audited. [Package](LargeFieldsAndTheSecondKey/)
+<!-- large-fields-and-the-second-key:end -->

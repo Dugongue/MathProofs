@@ -1,0 +1,7 @@
+Add LargeFieldsAndTheSecondKey: large fields can create via residue fields; PAC fields only import
+
+Q((t)) pe-interprets (Z,+,x) with t (Bhargava-Burungale), so largeness does not
+block creation; PAC existential theory = root data; bounded PAC and NIP large fields
+interpret no arithmetic; corrected residue-plus-root-data conjecture.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
