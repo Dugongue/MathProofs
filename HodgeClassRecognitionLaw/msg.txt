@@ -1,0 +1,9 @@
+Add HodgeClassRecognitionLaw: Hodge membership Pi01; decidable under HC or KZ
+
+Informal, not independently audited. Hodge membership is a Pi01 period
+zero test; Sigma01 certificates come from cycle search (HC_p) or formal
+period relations (Kontsevich-Zagier). Unconditional in degrees 2, 2d-2.
+For divisors, membership is decidable while rho is equivalent to a
+torsor problem over C(t). Likely partly folklore.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
