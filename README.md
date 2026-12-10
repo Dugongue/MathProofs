@@ -934,3 +934,8 @@ Establishes four theorems on Galluzzi's exceptional rational $(2,2)$ Hodge class
 <!-- weak-width-three-promise-cspdegree-and-symmetry-crossover:start -->
 - [WeakWidthThreePromiseCSPDegreeAndSymmetryCrossover](WeakWidthThreePromiseCSPDegreeAndSymmetryCrossover/) — Boolean weak-width-three promise CSPs with bounded F₂-degree are constant, exactly affine (⊕L-complete, outside FPC, linear SoS/Sherali–Adams degree and counting width), or NP-complete; plus a complexity-class map of the tractable rows, sr ≤ 12·epr for cubic polars, and uniform NP-completeness of every box-to-Z relaxation of Manin systems.
 <!-- weak-width-three-promise-cspdegree-and-symmetry-crossover:end -->
+
+
+<!-- kronecker-squares-and-four-by-four-permanent-ranks:start -->
+- [KroneckerSquaresAndFourByFourPermanentRanks](KroneckerSquaresAndFourByFourPermanentRanks/) — Kronecker-square transfer of the 4×4 coefficient-tensor bound 52: the x1x2x3x4 tensor has ordinary border rank exactly 8 (char 0, 3), perm_4 has border product rank 7 or 8 and Waring rank in [52, 64], and improved n×n bounds.
+<!-- kronecker-squares-and-four-by-four-permanent-ranks:end -->

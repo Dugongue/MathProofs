@@ -1,0 +1,1 @@
+- [KroneckerSquaresAndFourByFourPermanentRanks](KroneckerSquaresAndFourByFourPermanentRanks/) — Kronecker-square transfer of the 4×4 coefficient-tensor bound 52: the x1x2x3x4 tensor has ordinary border rank exactly 8 (char 0, 3), perm_4 has border product rank 7 or 8 and Waring rank in [52, 64], and improved n×n bounds.

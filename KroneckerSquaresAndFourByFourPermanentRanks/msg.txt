@@ -1,0 +1,9 @@
+Add KroneckerSquaresAndFourByFourPermanentRanks: x1x2x3x4 tensor has ordinary border rank 8; perm_4 product rank in {7,8}
+
+The coefficient tensors of perm_4 and det_4 are Kronecker squares of the row
+tensors, so the border-rank bound 52 of Hexagon 2612.00984 gives ordinary
+border rank 8 for the x1x2x3x4 tensor (char 0, 3; Glynn gives the upper bound).
+Also: border product rank >= 7 for perm_4 and det_4, Waring rank of perm_4 in
+[52, 64], improved coefficient-tensor bounds at n = 5, 6, 9, 10, a correction
+to Cor. 6.2 of 2612.00984, and no-go notes for read-k PIT (2612.01020).
+Written proof, not independently audited.
