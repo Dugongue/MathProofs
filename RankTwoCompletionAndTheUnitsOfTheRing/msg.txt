@@ -1,0 +1,7 @@
+Add RankTwoCompletionAndTheUnitsOfTheRing
+
+Rank-2 completion encodes unit arithmetic; equivalent to POLY over local rings
+with residue field >= 8 (Z_(p) threshold 2 vs Z threshold 3); decidable over
+imaginary quadratic PIDs; unit-group conjecture for S-integers.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
