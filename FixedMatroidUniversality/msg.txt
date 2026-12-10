@@ -1,0 +1,7 @@
+Add FixedMatroidUniversality
+
+One fixed rank-3 matroid whose rational realisations with two prescribed
+cross-ratios (e+2, -(n+2)) exist iff n is in W_e; cross-ratio spectra of
+matroids = Diophantine subsets of K minus {0,1} in characteristic 0.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

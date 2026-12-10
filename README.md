@@ -1198,3 +1198,8 @@ Informal, not independently audited.
 <!-- commutative-nilpotent-semigroup-equations-are-hard:start -->
 **CommutativeNilpotentSemigroupEquationsAreHard** — The four-element commutative nilpotent semigroup {γ, τ, ⊥, 0} with γτ = ⊥ has NP-complete equation satisfiability, although its target-equation problem is GF(2) linear algebra. Consequently the commutative version of the token semigroup that realises every conjunctive degree A^∧ (FunctionalUniversalityForBoundedEquations) is NP-complete for every A in NP: a commutative product does not reveal which factor is the operator, the two orientations give a ternary parity gadget, and parity plus implications is Schaefer-hard. Refutes the conjectured monotone 2-CNF closure description. Informal, not independently audited.
 <!-- commutative-nilpotent-semigroup-equations-are-hard:end -->
+
+
+<!-- fixed-matroid-universality:start -->
+**[FixedMatroidUniversality](FixedMatroidUniversality/)**: there is one rank-3 matroid M* with two marked points such that M* has a rational realisation with cross-ratios e + 2 and −(n + 2) iff n ∈ W_e. This is fixed-object Mnëv–Sturmfels in its strict-matroid form. Over every field of characteristic 0, the cross-ratio spectra of matroids are exactly the Diophantine subsets of K ∖ {0, 1}; over ℚ, ℤ ∖ {0, 1} is the spectrum of one matroid. The method is von Staudt gadgets with generic salts (split shifts, per-equation salts), so that the matroid does not depend on the solution. Informal, not independently audited.
+<!-- fixed-matroid-universality:end -->
