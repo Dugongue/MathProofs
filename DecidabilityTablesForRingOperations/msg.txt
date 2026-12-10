@@ -1,0 +1,10 @@
+Add DecidabilityTablesForRingOperations: decidability tables for ring and field operations
+
+Product rings: connected-component law (UU→D impossible for connected factors, exact
+cross-domination criterion, finite-field UU→D witness); full join with named constants.
+Tensor: UU→D via K(i) and characteristic collapse, Weil-restriction class, DD→U open.
+Compositum and intersection of subfields: UU→D in characteristic p, a.e. real-closed
+pairs with undecidable intersection. Conservativity gives the two-out-of-three pattern;
+two-key split law for minimal DD→U pairs.
+
+Co-Authored-By: Claude Fable 5.2 <noreply@anthropic.com>

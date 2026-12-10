@@ -1493,3 +1493,8 @@ Index of ten law packages on how the structure of operations fixes decidability 
 <!-- eightfold-buchweitz-flenner-step-and-synthesis:start -->
 - [EightfoldBuchweitzFlennerStepAndSynthesis](EightfoldBuchweitzFlennerStepAndSynthesis/) — The twisted Buchweitz–Flenner step is dimension-independent (PROVED for sheaves), (M4) needs an extra sheaf hypothesis, and direct sums and pure-tensor boundary lifts are killed.
 <!-- eightfold-buchweitz-flenner-step-and-synthesis:end -->
+
+
+<!-- decidability-tables-for-ring-operations:start -->
+- **DecidabilityTablesForRingOperations**: which of the six decidability cells (UU→D, …, DD→U) occur for Hilbert's tenth problem under product rings, tensor products, composita and intersections of fields. For integer coefficients, products never create undecidability. They erase it (UU→D) exactly through a disconnected factor with cross-domination, and they cannot erase it when both factors are connected. Elementary finite-field witness: F_ℓ × F_p^{(X)} and F_p × F_ℓ^{(Y)}. Two real closed subfields of the algebraic numbers in almost every relative position have an undecidable intersection (DD→U). The tensor product erases undecidability (K ⊗ ℤ[i] = K(i)). A conservativity criterion gives the two-out-of-three pattern. A two-key split law covers the minimal DD→U pairs. DD→U for ⊗ and for composita remains open. Informal, not independently audited.
+<!-- decidability-tables-for-ring-operations:end -->
