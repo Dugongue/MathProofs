@@ -1247,3 +1247,8 @@ The ample field K = Frac(Z_(p)[[t]]) and its algebraic variant both carry no non
 <!-- phase-diagram-of-subrings-of-q:start -->
 **PhaseDiagramOfSubringsOfQ**: decidability over the Cantor space of rings ℤ[S⁻¹]. Sandwich law: for every existential problem that can ask "is p invertible?", S ≤_m P(ℤ[S⁻¹]) ≤_1 K_S. Both ends are attained, by linear systems and rank-one completion at the bottom and by H10 and completion of rank ≥ 3 at the top. Consequences: the decidable rings form a countable, null, meagre set, and when they include ℤ[1/p] for all finite sets of primes their boundary is the whole Cantor axis. Decidability and degree are non-monotone along ℤ ⊂ R ⊂ ℚ (D/U/D; 0′/0″/0′). New table row: the Diophantine problem of R_S ⋊ U_S⁺ is decidable at ℤ, equal to the open BS(1,p) problem at one prime, and undecidable at every cofinite S. Over ℤ there is a triple point P / NP-complete / undecidable in the rank × terms plane. Informal, not independently audited.
 <!-- phase-diagram-of-subrings-of-q:end -->
+
+
+<!-- adelic-compactness-law-for-bounded-equations:start -->
+**AdelicCompactnessLawForBoundedEquations**: bounded polynomial equations over a subring of Q are decidable exactly when the box bounds every place (equivalently, bounded height); with an archimedean box every ring Z[1/U], U nonempty, is Sigma01-hard (H10(Q) reduces to it via a nonzero gadget that approximates sqrt 13), so Z is the only subring of Q with decidable bounded H10, while under bounded height all of them are NP-complete. For rational piecewise-affine dynamics, height is space: height-bounded reachability is PSPACE-complete on both the integer and the rational side. Informal, not independently audited.
+<!-- adelic-compactness-law-for-bounded-equations:end -->

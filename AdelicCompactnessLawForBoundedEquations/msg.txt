@@ -1,0 +1,7 @@
+Add AdelicCompactnessLawForBoundedEquations: the Z/Q box flip is an adelic artefact
+
+Box-bounded H10 over Z[1/U] is Sigma01-hard for every nonempty U; adelic boxes are
+decidable iff finite iff bounded height; height-bounded problems are NP-complete over
+every subring of Q; height-bounded rational PAM reachability is PSPACE-complete.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
