@@ -1274,3 +1274,9 @@ An idempotent operation caps complexity only as a polymorphism (closure of solut
 ### DiscreteTrapLaw
 Where undecidability enters expansions of fields. Over any field of characteristic 0 the closing pair (+, ×) is free, so ignition needs a trap: a definable infinite finitely generated additive subgroup. Such a trap always gives a definable order in a number field, an undecidable theory, and a Σ⁰₁-hard existential theory when the trap is existentially definable. Finite generation, not discreteness, is the invariant: traps in Q_p are never discrete. In R, Hieronymi's theorem turns any discrete set with consecutive ratios tending to 1 into Z, so Bessel, Airy, Hardy-Z, sin(x^a), sin(log² x), total 1/Γ and total ζ all define Z, with sin∘log as the exact borderline. Finite-rank multiplicative traps are inert in characteristic 0 and ignite in characteristic p through Frobenius. A 22-row instance table, five refuted candidate laws, three conjectures. Informal, not independently audited. [Package](DiscreteTrapLaw/)
 <!-- oplaw-discrete-trap:end -->
+
+
+<!-- oplaw-central-readout:start -->
+### CentralBilinearReadOutLawForMaltsevAlgebras
+Mal'tsev-type decidability law for Diophantine problems of groups, rings and other Mal'tsev algebras: abelian means linear algebra, and ignition happens exactly at a pp-definable central bilinear read-out of infinite order, by direct reduction from the bilinear Diophantine theorem. Proved dichotomies: rings with finitely generated additive group (any biadditive multiplication) are decidable iff R^2 is finite, else Sigma_1-complete; finitely generated torsion-free nilpotent groups are decidable iff abelian; SL_n(Z) is Sigma_1-complete for n >= 3. Refutes "non-abelian ignites" (free, hyperbolic) and "rank-2 abelian ignites" (RAAGs). Informal, not independently audited. [Package](CentralBilinearReadOutLawForMaltsevAlgebras/)
+<!-- oplaw-central-readout:end -->
