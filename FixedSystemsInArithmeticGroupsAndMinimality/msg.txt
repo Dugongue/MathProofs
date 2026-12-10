@@ -1,0 +1,5 @@
+Add FixedSystemsInArithmeticGroupsAndMinimality
+
+Explicit equational Heisenberg subgroup of SL_n(Z), n>=3, and a fixed universal system (SL_2 decidable); correct transfer principle; groups without H_3(Z); minimal alphabet and equation shapes for universal fixed objects. Credits Myasnikov-Sohrabi, GMO, Diekert-Elder, Duchin-Liang-Shapiro, Gray-Levine.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

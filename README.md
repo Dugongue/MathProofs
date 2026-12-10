@@ -1183,3 +1183,8 @@ Informal, not independently audited.
 <!-- single-commutator-equation-and-plucker-sections:start -->
 **SingleCommutatorEquationAndPluckerSections** — In a class-two nilpotent group the equation [X, Y] = g asks for an integral decomposable bivector a∧a′ in an affine section of Λ²ℤ^N. Coordinate sections (all class-two graph nilpotent groups, any commutator rank) are decidable via SL_2(ℤ) and virtually free groups; one fixed finitely presented torsion-free class-two group has a single equation [X, Y] = g_0 h_1^e h_2^n in two unknowns whose answer sets are all c.e. sets. The controlling invariant is one-term versus multi-term commutator relations, not the number of commutators or the rank of γ_2. Informal, not independently audited.
 <!-- single-commutator-equation-and-plucker-sections:end -->
+
+
+<!-- fixed-systems-in-arithmetic-groups-and-minimality:start -->
+**FixedSystemsInArithmeticGroupsAndMinimality** — For n ≥ 3 an explicit system of equations with elementary-matrix constants defines a Heisenberg subgroup ±H_{2n−3}(ℤ) of SL_n(ℤ) and GL_n(ℤ), so one fixed system over SL_3(ℤ) with two exponent parameters has every c.e. set as answer set, while SL_2(ℤ) is decidable: the group twin of rank-two versus rank-three completion (undecidability itself due to Myasnikov–Sohrabi). Also: bare containment of H_3(ℤ) does not transfer undecidability (computable-real overgroups), no hyperbolic, CAT(0), right-angled Artin, mapping class or braid group contains H_3(ℤ), a completion pattern with one fixed value is never universal ({0,1} is the minimal alphabet), and in class two one equation in two unknowns is the smallest universal shape. Informal, not independently audited.
+<!-- fixed-systems-in-arithmetic-groups-and-minimality:end -->
