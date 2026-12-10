@@ -1,0 +1,7 @@
+Add ChiralSpectrumUndecidabilityOnEveryCompactification: brane chiral spectra on general 3-cycles, decidable when complete, Sigma01-complete when partial (b3 >= 6)
+
+Even/odd dictionary turns the full orientifold chiral spectrum into one bipartite pairing matrix of rank <= b3/2.
+Full spectrum with exact tadpole, K-theory, O6 data and rational brane positivity is decidable on every orientifold lattice in the maximal-rank case (GL_r(Z) orbit lemma), and in all cases for b3 = 2 and b3 = 4.
+Partial spectra (unprescribed pairs among listed stacks) are Sigma01-complete on every compact orientifold with b3 >= 6, via lattice gadgets and DPRM, with exact tadpole and K-theory.
+Side result: affine sections of GL_r(Z) are undecidable (Valiant), explaining why the constraint shape matters.
+Written proof, not independently audited.

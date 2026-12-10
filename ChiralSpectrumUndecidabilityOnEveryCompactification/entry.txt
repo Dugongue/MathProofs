@@ -1,0 +1,1 @@
+- [ChiralSpectrumUndecidabilityOnEveryCompactification](ChiralSpectrumUndecidabilityOnEveryCompactification/) — On a fixed orientifold with arbitrary integral 3-cycles, full chiral spectra are decidable (rank-b3/2 case on every lattice; all cases for b3 <= 4), while partial spectra are Sigma01-complete once b3 >= 6.

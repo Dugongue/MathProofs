@@ -1075,3 +1075,8 @@ Are large fields exactly the fields where existential undecidability cannot be c
 <!-- rank-two-integer-matrix-completion-is-decidable:start -->
 Integer matrix completion of rank at most two is decidable: a partial integer matrix has an integer completion of rank at most 2 iff a system of equations with rational constraints over the virtually free group SL_2(Z) is solvable for one of finitely many guesses (prescribed determinants of primitive vectors become prescribed lower-left entries of A^{-1}B, a rational subset), hence decidable by Diekert-Elder / Lohrey-Senizergues. With Shitov's rank-3 undecidability this fixes the exact threshold (rank 1, 2 decidable; rank 3 undecidable, with one fixed pattern universal), and shows that for rank-2 integral pairings one-term systems are decidable while two-term systems are universal. Corollaries for the hyperbolic plane and single-commutator equations in the Heisenberg group. Informal, not independently audited.
 <!-- rank-two-integer-matrix-completion-is-decidable:end -->
+
+
+<!-- chiral-spectrum-undecidability-on-every-compactification:start -->
+- [ChiralSpectrumUndecidabilityOnEveryCompactification](ChiralSpectrumUndecidabilityOnEveryCompactification/) — On a fixed orientifold with arbitrary integral 3-cycles, full chiral spectra are decidable (rank-b3/2 case on every lattice; all cases for b3 <= 4), while partial spectra are Sigma01-complete once b3 >= 6.
+<!-- chiral-spectrum-undecidability-on-every-compactification:end -->
