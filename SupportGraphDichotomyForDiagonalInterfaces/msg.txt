@@ -1,0 +1,3 @@
+Add SupportGraphDichotomyForDiagonalInterfaces: diagonal pairings are universal iff a support has size >= 3 or the support graph has a 3-edge path or triangle; matchings decidable; stars open
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
