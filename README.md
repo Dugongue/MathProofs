@@ -1280,3 +1280,9 @@ Where undecidability enters expansions of fields. Over any field of characterist
 ### CentralBilinearReadOutLawForMaltsevAlgebras
 Mal'tsev-type decidability law for Diophantine problems of groups, rings and other Mal'tsev algebras: abelian means linear algebra, and ignition happens exactly at a pp-definable central bilinear read-out of infinite order, by direct reduction from the bilinear Diophantine theorem. Proved dichotomies: rings with finitely generated additive group (any biadditive multiplication) are decidable iff R^2 is finite, else Sigma_1-complete; finitely generated torsion-free nilpotent groups are decidable iff abelian; SL_n(Z) is Sigma_1-complete for n >= 3. Refutes "non-abelian ignites" (free, hyperbolic) and "rank-2 abelian ignites" (RAAGs). Informal, not independently audited. [Package](CentralBilinearReadOutLawForMaltsevAlgebras/)
 <!-- oplaw-central-readout:end -->
+
+
+<!-- oplaw-growth-gaps:start -->
+### [GrowthAndGapsDoNotDecidePresburgerExpansions](GrowthAndGapsDoNotDecidePresburgerExpansions/)
+Negative law for expansions (N, +, R): no invariant of counting function, consecutive ratios or gaps decides the theory. Natural twin pairs at the scales log x, (log x)², √x and x, e.g. 4^N ∪ {4^c + 2^c} (decidable, Semenov) versus 2^N ∪ 3^N (undecidable, Hieronymi–Schulz) with identical growth invariants. Also: a computable sparse set with Σ⁰₁-complete ∃-theory; a gap lemma for numeration sets; threshold conjecture (polynomial density + gaps → ∞ ⇒ undecidable); a^N ∪ b^N decidable iff a, b multiplicatively dependent. Informal, not independently audited.
+<!-- oplaw-growth-gaps:end -->
