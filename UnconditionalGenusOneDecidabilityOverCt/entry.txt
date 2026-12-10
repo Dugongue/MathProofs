@@ -1,0 +1,1 @@
+- [UnconditionalGenusOneDecidabilityOverCt](UnconditionalGenusOneDecidabilityOverCt/) — Genus-one H10 over C(t) is unconditionally decidable for chi <= 2 (Hasse principle exactly for chi <= 1) and on the Tate locus (isotrivial, Delsarte, Berger-type families of unbounded chi); in general G1 is Turing-equivalent to the c.e. set {rho >= m}.

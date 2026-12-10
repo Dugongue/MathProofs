@@ -954,3 +954,8 @@ Establishes four theorems on Galluzzi's exceptional rational $(2,2)$ Hodge class
 <!-- curve-layer-moving-invariants-and-brauer-finiteness:start -->
 **CurveLayerMovingInvariantsAndBrauerFiniteness**: Hilbert's tenth problem restricted to curves over a number field or over C(t) is Turing-equivalent to computing two moving invariants, Mordell-Weil ranks and the finite sets of points on curves of genus at least 2; over C(t) it is equivalent to computing Picard numbers of elliptic surfaces and is decidable unconditionally over rational and K3 elliptic surfaces, although Sha is infinite there. In every case the decisive hypothesis is finiteness of a Brauer group one level below the field (Sha over O_K, Br over F_q, Galois-invariant Br over the number field of definition). Informal, not independently audited.
 <!-- curve-layer-moving-invariants-and-brauer-finiteness:end -->
+
+
+<!-- unconditional-genus-one-decidability-over-ct:start -->
+- [UnconditionalGenusOneDecidabilityOverCt](UnconditionalGenusOneDecidabilityOverCt/) — Genus-one H10 over C(t) is unconditionally decidable for chi <= 2 (Hasse principle exactly for chi <= 1) and on the Tate locus (isotrivial, Delsarte, Berger-type families of unbounded chi); in general G1 is Turing-equivalent to the c.e. set {rho >= m}.
+<!-- unconditional-genus-one-decidability-over-ct:end -->

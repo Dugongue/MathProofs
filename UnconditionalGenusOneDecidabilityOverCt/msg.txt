@@ -1,0 +1,7 @@
+Add UnconditionalGenusOneDecidabilityOverCt: genus-one H10 over C(t) decidable for chi <= 2 and on the Tate locus; G1 = c.e. Picard degree
+
+Hasse principle for genus one over C(t) holds for all torsors of J iff chi(J) <= 1; chi = 2 decidable via
+Poonen-Testa-van Luijk (K3 Tate); one sound algorithm halting on every positive instance and on every
+negative instance with T^1, covering isotrivial, Delsarte and Berger-type families of unbounded chi.
+G1 is Turing-equivalent to {(S,m): rho(S) >= m}; "Delta^0_2" is automatic. Corrections: Charles 2014 is
+conditional on Hodge for XxX; degree bounds give only chi <= k. Written proof, not independently audited.
