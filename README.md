@@ -1363,3 +1363,8 @@ Index of ten law packages on how the structure of operations fixes decidability 
 <!-- unit-cosets-and-rank-two-completion:start -->
 **UnitCosetsAndRankTwoCompletion** — Rank-two completion over a ring R is equivalent to polynomial systems over R as soon as one congruence class 1 + qR (q an integer, 2q a nonzerodivisor) consists of units. Hence rank two is undecidable over ℤ_(p) for every prime p, including p = 2, 3, 5, 7, where no sum of two units is a unit, and over every semilocal ℤ_S, while it is decidable over ℤ_p. The hypothesis never holds for a finitely generated ring. Over ℤ[1/p], O_K and O_{K,S} the whole label fragment of the unit mechanism is decidable, so the open cells need free coordinates. Refutes the unit-gate law. Informal, not independently audited.
 <!-- unit-cosets-and-rank-two-completion:end -->
+
+
+<!-- positivity-kills-the-product-readout:start -->
+**PositivityKillsTheProductReadout** — With nonnegative integer unknowns and nonnegative structure constants, every bilinear system with positive coefficients is decidable (NP) at every rank and every number of terms. So nonnegative integer matrix completion and 3-tensor completion are decidable at every rank, while over ℤ they are undecidable from rank 3 and rank 2. One sign restores universality: signed two-term rank-one systems over ℕ have a fixed universal pattern. Consequence for any unified law: the product readout must be cancellative (infinite fibres). Informal, not independently audited; elementary.
+<!-- positivity-kills-the-product-readout:end -->

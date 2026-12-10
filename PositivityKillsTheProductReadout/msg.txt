@@ -1,0 +1,9 @@
+Add PositivityKillsTheProductReadout: nonnegative interfaces decidable at every rank
+
+Over N with nonnegative structure constants and positive coefficients every
+bilinear system is decidable (NP): all relevant values are bounded by the right
+sides. Nonnegative matrix and tensor completion have no threshold; one sign in
+a two-term rank-one system restores a fixed universal pattern. The product
+readout of any unified law must be cancellative.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
