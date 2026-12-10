@@ -1,0 +1,10 @@
+Add ExistentialTheoriesOfComplexAndPseudoExponentiation
+
+Existential theories of complex exponentiation and pseudo-exponentiation:
+Sigma_2 upper bounds (unconditional; corrects the CIT label on the B_exp bound
+in e28eb63), comparison under SC / EAC, unconditional transfer via
+Brownawell-Masser, and SC <=> ExTh(C_exp) in ExTh(B) under the announced
+Zilber-Pink statement (statements only; CONDITIONAL). Schanuel's Conjecture
+remains open.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
