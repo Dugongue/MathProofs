@@ -1,0 +1,3 @@
+Add QuadraticExtensionsCanEraseUndecidability: PAC fields K with H10(K) of any degree and H10(K(i)) decidable
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
