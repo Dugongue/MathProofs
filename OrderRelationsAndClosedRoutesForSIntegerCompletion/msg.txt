@@ -1,0 +1,9 @@
+Add OrderRelationsAndClosedRoutesForSIntegerCompletion: order gadget, exponent divisibility, closed routes
+
+Rank-two completion pp-defines "a divides k*nu - m" with nu a unit variable;
+over Z[1/p] and real quadratic rings this interprets existential (Z,+,|)
+on exponents (still decidable). The constraint X_21 in c*p^N is not
+rational in SL_2(Z), so Diekert-Elder fails in the integral model; the
+S-arithmetic model is undecidable (BS(1,p^2)). Cells remain open.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
