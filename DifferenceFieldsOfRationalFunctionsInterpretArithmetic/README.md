@@ -20,6 +20,8 @@ So (K(t), σ_q) pe-interprets (Z, +, ×). Its existential theory is Σ⁰₁-har
 
 with no parameters. The same conclusions hold.
 
+**Theorem A′ (Laurent series; added 2026-12-10).** The same conclusion holds, with no parameters, for (K((t)), σ_q) and for the convergent Laurent series C({t}) with |q| ≠ 1. The positive integers are pe-defined as ratios c/c′ of two constant terms, CT(x u⁻¹ y²)/CT(x u⁻¹ y). The condition CT(1/(1 − x)) = 1 selects the elements x of positive valuation. Pole parity is not needed. The Ax–Kochen–Ershov theorems for valuation-preserving automorphisms (Bélair–Macintyre–Scanlon; Azgin–van den Dries) assume a strongly closed residue difference field. σ_q induces the identity on the residue field, and this degenerate case is undecidable.
+
 **Mechanism (Theorem C).** In both cases the read-out comes from the additive cokernel of σ − 1, the telescoping obstruction of symbolic summation, and not from the multiplicative residue group.
 - For σ_q, the cokernel of σ − 1 on Laurent polynomials is the constant-term functional CT. The pe-definable family f_m = x^{1−m}((1 − x^m)/(1 − x))² has CT(f_m) = |m|.
 - A single-pole-per-orbit lemma shows that every non-normalised member of the family is not summable at all.
@@ -49,9 +51,9 @@ We did not find Theorems A or B in the literature. The shift case is simple enou
 ## Open questions
 
 - **Mahler operators** t ↦ t^p. The cokernel of σ − 1 on Laurent polynomials has one functional for each class {i·p^k} as well as CT, and the family f_m is not killed by those functionals. Is Th_∃+(K(t), t ↦ t^p) undecidable?
-- **Laurent and meromorphic settings.** In K((t)) with σ_q, the single-pole lemma is unavailable, so the normalisation u = x^m must be forced another way. The same question arises for meromorphic functions on C^× with |q| ≠ 1, the classical q-difference setting.
+- **Meromorphic functions on C^×**, |q| ≠ 1, the classical q-difference setting. Here the constants are the elliptic functions of the Tate curve C^×/q^Z, and single poles are summable. The same question for C({t}) with |q| = 1 runs into small divisors.
 - **q a root of unity.** Here the constants are K(t^r) and the question reduces to H10 of K(t^r) with extra structure. For K = C this is open with H10(C(t)).
 
 ## Credits
 
-Pheidas and Zahidi (1999); Pheidas (1987); Gitin (2408.13900); van den Dries; van den Dries and Günaydın; Chatzidakis and Hrushovski; Abramov; Matiyasevich–Robinson–Davis–Putnam.
+Pheidas and Zahidi (1999); Pheidas (1987); Gitin (2408.13900); van den Dries; van den Dries and Günaydın; Chatzidakis and Hrushovski; Bélair, Macintyre and Scanlon; Azgin and van den Dries; Abramov; Matiyasevich–Robinson–Davis–Putnam.

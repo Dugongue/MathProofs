@@ -71,6 +71,40 @@ These two points are distinct, since e₋ − 1 < e₊. ∎
 
 **Corollary A.** (K(t), σ_q) pe-interprets (Z, +, ×) without parameters: take N ⊆ K with K's addition and multiplication, then Z as differences. So Th_∃+(K(t), σ_q) is Σ⁰₁-hard by the Matiyasevich–Robinson–Davis–Putnam theorem. If K is a computable field, the theory is c.e., by searching for rational-function witnesses and checking identities. So it is then Σ⁰₁-complete.
 
+## 1′. Laurent series and convergent Laurent series (added 2026-12-10)
+
+Let F be K((t)), or F = C({t}) (convergent Laurent series at 0) with K = C and |q| ≠ 1. Let σ_q act by t ↦ qt. Lemma 1 is no longer available. In C({t}), Σ_{e≥0} φ(qᵉt) can telescope a single pole away. We replace the single-pole normalisation by a **ratio of two constant terms**.
+
+**Lemma 2′.** For f ∈ F and c ∈ K: f − c ∈ ΔF iff c = CT(f). The constants of F are K, and {u ≠ 0 : σu/u ∈ K} = K^×·t^Z.
+
+*Proof.* Write g = Σ g_i tⁱ. Then Δg = Σ (qⁱ − 1)g_i tⁱ, so the image of Δ is exactly the set of series with CT = 0. The preimage g_i = a_i/(qⁱ − 1) is formal in K((t)). In C({t}) with |q| ≠ 1 it converges wherever f converges, because inf_{i≠0} |qⁱ − 1| > 0. For the last two claims, σu = λu forces q^i u_i = λ u_i for every i, so u has a single term. ∎
+
+**Theorem A′.** Let Φ′(e) be the formula
+
+ σe = e ∧ ∃ x, μ, w, h, u, λ, y, c, c′, g, g′ [ σx = μx ∧ σμ = μ ∧ (σx − x invertible) ∧ w(1 − x) = 1 ∧ w − 1 = σh − h ∧ σu = λu ∧ σλ = λ ∧ (u invertible) ∧ y(1 − x) = 1 − u ∧ σc = c ∧ σc′ = c′ ∧ x u⁻¹ y² − c = σg − g ∧ x u⁻¹ y − c′ = σg′ − g′ ∧ (c′ invertible) ∧ e c′ = c ].
+
+Then {e : F ⊨ Φ′(e)} = {1, 2, 3, …}, with no parameters. Hence (F, σ_q) pe-interprets (Z, +, ×), and its pe theory is Σ⁰₁-hard.
+
+*Proof.* As before, x = a t^k with a ∈ K^×, k ≠ 0, and u = b tⁿ with b ∈ K^×.
+
+*The condition on w forces k > 0.*
+- If k > 0, then w = 1/(1 − x) = Σ_{i≥0} xⁱ, so CT(w) = 1.
+- If k < 0, then w = −Σ_{i≥1} x^{−i}, so CT(w) = 0.
+
+By Lemma 2′, w − 1 ∈ ΔF iff CT(w) = 1 iff k > 0.
+
+*The two constant terms.* Put S = Σ_{i≥0} xⁱ, so y = (1 − u)S.
+- f′ := x u⁻¹ y = b⁻¹ t⁻ⁿ Σ_{i≥1} xⁱ − Σ_{i≥1} xⁱ. Since xⁱ = aⁱ t^{ki} with k > 0, the second sum has no t⁰ term. The first has one exactly when n = k·i₀ for some i₀ ≥ 1, and then c′ = CT(f′) = a^{i₀}/b. Otherwise c′ = 0, which the formula excludes.
+- f := x u⁻¹ y² = u⁻¹ xS² − 2xS² + u xS², where xS² = Σ_{j≥1} j xʲ. When n = k i₀ with i₀ ≥ 1: the first summand contributes i₀ a^{i₀}/b, the second contributes nothing, and the third would need kj + n = 0 with j ≥ 1, which is impossible since n > 0.
+- So c = i₀ a^{i₀}/b, and by Lemma 2′ the formula forces e = c/c′ = i₀ ∈ {1, 2, …}.
+
+Conversely, for m ≥ 1 take x = t, u = t^m and w = Σ tⁱ. Then c = m and c′ = 1. ∎
+
+**Remarks.**
+1. Φ′ does not work in K(t). There, w − 1 = x/(1 − x) has a single pole on its orbit, so by Lemma 1 it is never summable, and Φ′ defines the empty set. The two settings need different normalisations: pole parity in K(t), and a ratio of constant terms in K((t)).
+2. The Ax–Kochen–Ershov theorems for valued fields with a valuation-preserving automorphism (Bélair–Macintyre–Scanlon; Azgin–van den Dries) assume a residue difference field with a strong closure property, such as linear difference closedness. Here σ_q induces the identity on the residue field K, so those theorems do not apply, and Theorem A′ shows that this degenerate residue case is genuinely undecidable.
+3. For |q| = 1 with q not a root of unity, C({t}) has small divisors. Lemma 2′ can fail for convergent series when q is Liouville, so this case is left open.
+
 ## 2. The shift case
 
 Let σ be t ↦ t + 1 on K(t). An orbit is now a set b + Z with b ∈ K̄. Each orbit is infinite because the characteristic is 0.
@@ -112,4 +146,5 @@ Then {c ∈ C : ∃ f in the family with f − c ∈ ΔF} = ℓ(normalised famil
 ## 4. Remarks on the open cases
 
 - **Mahler, σ(t) = t^p.** On Laurent polynomials, Δ(t^j) = t^{pj} − t^j. The cokernel is spanned by CT and by one functional for each class {i·p^k : k ≥ 0}, p ∤ i. The family F_m has nonzero class sums, for example on the class of 1 when m ≥ 2, so no constant makes F_m − c summable. A different family is needed.
-- **K((t)) with σ_q.** Lemma 2 holds, since CT is still the cokernel on all of K((t)). Lemma 1 has no analogue, and for u = b x^m with b ≠ 1 and m > 0 (x = a t^k, k > 0) one gets CT = m/b. So the normalisation b = 1 must be enforced separately.
+- **K((t)) with σ_q.** Settled in §1′ (Theorem A′): the normalisation is replaced by the ratio of two constant terms.
+- **Meromorphic functions on C^×, |q| ≠ 1.** Here the constants are the q-periodic meromorphic functions, i.e. the function field of the Tate curve C^×/q^Z, and single poles are summable. The structure is richer and is left open.
