@@ -1011,3 +1011,8 @@ Fixed-object universality for decision problems: a marked decision problem with 
 <!-- rigidity-of-intersecting-brane-spectra-on-the-torus:start -->
 - [RigidityOfIntersectingBraneSpectraOnTheTorus](RigidityOfIntersectingBraneSpectraOnTheTorus/) — Factorizable D6-brane spectra on T⁶/ΩR and T⁶/(Z2×Z2) are complete Gram data: bounded-hub rigidity, torus decoupling, triangle finiteness, and a transfer theorem making factorizability free in the hypercharge model; undecidability open.
 <!-- rigidity-of-intersecting-brane-spectra-on-the-torus:end -->
+
+
+<!-- commutator-interface-for-group-equations:start -->
+The commutator interface for equations in groups: in class-two nilpotent groups commutator systems with central right sides are exactly linear systems in values of the bilinear commutator map, so fixed-object universality transfers: one fixed system over the Heisenberg group H_3(Z) has, as two exponents of the central generator vary, exactly the c.e. sets as answer sets (self-contained proof), and the same holds in every class-two group with infinite commutator subgroup; in virtually abelian groups every fixed-system answer set is semilinear. Dichotomy for class at most two; single equations in H_3(Z) are decidable (Duchin-Liang-Shapiro), so universality needs systems; conjectures for higher class and metabelian groups. Informal, not independently audited.
+<!-- commutator-interface-for-group-equations:end -->

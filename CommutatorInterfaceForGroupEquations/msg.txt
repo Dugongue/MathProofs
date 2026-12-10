@@ -1,0 +1,7 @@
+Add CommutatorInterfaceForGroupEquations
+
+Class-two commutator systems are bilinear systems; one fixed system over
+H_3(Z) realises every c.e. set via two exponents; virtually abelian
+groups have semilinear answer sets; dichotomy in class at most two.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
