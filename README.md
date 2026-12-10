@@ -1203,3 +1203,10 @@ Informal, not independently audited.
 <!-- fixed-matroid-universality:start -->
 **[FixedMatroidUniversality](FixedMatroidUniversality/)**: there is one rank-3 matroid M* with two marked points such that M* has a rational realisation with cross-ratios e + 2 and −(n + 2) iff n ∈ W_e. This is fixed-object Mnëv–Sturmfels in its strict-matroid form. Over every field of characteristic 0, the cross-ratio spectra of matroids are exactly the Diophantine subsets of K ∖ {0, 1}; over ℚ, ℤ ∖ {0, 1} is the spectrum of one matroid. The method is von Staudt gadgets with generic salts (split shifts, per-equation salts), so that the matroid does not depend on the solution. Informal, not independently audited.
 <!-- fixed-matroid-universality:end -->
+
+
+<!-- manin-four-statements-audit:start -->
+### ManinFourStatementsAudit
+
+Adversarial audit of four results downstream of Manin's Conjecture 7.2, with partial Lean formalization. S1 finite-image dichotomy over f.g. rings: verified modulo Koymans–Pagano; wording fixed (R-submodule, coefficient-only language); multisorted undecidable half is prior art (GMO + KP). S2 one fixed CW pair realising every c.e. set: verified; simplicial version needs (e,n)-dependent subdivision. S3 c.e. symmetric/one-signed degree sets of 8-manifolds: verified; "mixed-sign open" overstated (2607.27993 realises some). S4 function rings: undecidability between Q[z1,z2] and C(C^2,C) verified; "threshold is dimension 2" overstated (Denef, Pasten in one variable); "solvable implies polynomial solution" false for arbitrary systems. No main theorem refuted. Five Lean files, no sorry, standard axioms only; one sandwich transfer rests on the formalized Manin 7.2. AUDITED 2026-12-10 (internal, not human-reviewed). [Package](ManinFourStatementsAudit/)
+<!-- manin-four-statements-audit:end -->
