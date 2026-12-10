@@ -1428,3 +1428,8 @@ Index of ten law packages on how the structure of operations fixes decidability 
 <!-- one-exponential-variable-fragment-decidable:start -->
 - [OneExponentialVariableFragmentDecidable](OneExponentialVariableFragmentDecidable/) — sentences Qx psi(x, exp(p(x))) with psi any ordered-field formula are decidable in (R,exp) using only Hermite-Lindemann (invariant-curve lemma, simple transcendental zeros); two exponentiated values already encode P(log 2, log 3) = 0 and P(e^e) = 0. Status: PROVED for the fragment (prior one-variable case: Achatz-McCallum-Weispfenning); Schanuel's Conjecture remains open.
 <!-- one-exponential-variable-fragment-decidable:end -->
+
+
+<!-- hodge-obstacle-map-and-synthesis:start -->
+- [HodgeObstacleMapAndSynthesis](HodgeObstacleMapAndSynthesis/) — The ten largest Hodge obstacles typed and erased: two genuine with exact kill-sets, the rest relativized or reduced to one uniform witness bound on a dense CM isogeny class of E^{2n} (where HC is known) or one semiregularity criterion on abelian fourfolds; HC remains open.
+<!-- hodge-obstacle-map-and-synthesis:end -->

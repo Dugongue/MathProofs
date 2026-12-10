@@ -1,0 +1,1 @@
+- [HodgeObstacleMapAndSynthesis](HodgeObstacleMapAndSynthesis/) — The ten largest Hodge obstacles typed and erased: two genuine with exact kill-sets, the rest relativized or reduced to one uniform witness bound on a dense CM isogeny class of E^{2n} (where HC is known) or one semiregularity criterion on abelian fourfolds; HC remains open.

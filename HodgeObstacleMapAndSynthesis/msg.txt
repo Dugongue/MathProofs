@@ -1,0 +1,7 @@
+Add HodgeObstacleMapAndSynthesis: obstacle map for the Hodge conjecture, with the Weil frontier reduced to one uniformity question
+
+Verified frontier: HC known for abelian varieties of dim <= 5 (Markman); open: non-split Weil sixfolds, Weil eightfolds.
+Every Weil family contains a dense CM isogeny class of E^{2n} where HC holds; generic HC for Weil classes <=> VHC <=> uniform witness bound there.
+Synthesis theorem: uniform degree and one semiregular object target the same closed-set condition; special-point constructions without degree control prove nothing generic.
+Ten-obstacle table with GENUINE / RELATIVIZED / REDUCED verdicts and corrections to earlier reports.
+Written proof, not independently audited; the Hodge conjecture remains open.
