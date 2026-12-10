@@ -1,0 +1,8 @@
+Add SchanuelConjectureCampaignIndex: 8 packages, honest status
+
+Status: INDEX. Schanuel's Conjecture remains open.
+Links all packages of the Schanuel campaign with commit and status, records
+a priority correction (existential undecidability of C_exp is due to
+Laczkovich and Kirby), and cross-checks the complexity bounds.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

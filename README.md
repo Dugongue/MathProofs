@@ -1438,3 +1438,8 @@ Index of ten law packages on how the structure of operations fixes decidability 
 <!-- zilber-pink-cannot-reach-schanuel-exact-gap:start -->
 - [ZilberPinkCannotReachSchanuelExactGap](ZilberPinkCannotReachSchanuelExactGap/) — NO-GO: E(x+iy)=exp(x log 2 + iy) is a real-analytic surjective exponential with kernel 2πiZ satisfying every field-theoretic statement (incl. the announced Zilber–Pink) and failing Schanuel at n=1; holomorphy is the minimal extra input. Under the announced ZP: C_exp ≅ B_exp ⇔ SC ∧ EAC, SC ⇔ ExTh(C_exp) ⊆ ExTh(B_exp). Status: NO-GO PROVED + CONDITIONAL; Schanuel's Conjecture remains open.
 <!-- zilber-pink-cannot-reach-schanuel-exact-gap:end -->
+
+
+<!-- schanuel-conjecture-campaign-index:start -->
+- [SchanuelConjectureCampaignIndex](SchanuelConjectureCampaignIndex/) — index of the 8 Schanuel campaign packages: SC is Pi03 and forcing-absolute; Ax-Schanuel, EAC, o-minimality, decidability, ignition, field-C statements and Zilber-Pink are blind to it (twist barriers); Th(R,exp) <=_T 0' with decidability = Weak Schanuel; ledger of known cases; priority correction for one theorem. Status: INDEX; Schanuel's Conjecture remains open.
+<!-- schanuel-conjecture-campaign-index:end -->
