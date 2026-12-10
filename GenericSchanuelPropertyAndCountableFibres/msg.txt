@@ -1,0 +1,9 @@
+Add GenericSchanuelPropertyAndCountableFibres (PARTIAL)
+
+Schanuel inequality with full transcendence degree at very general points of C^n and R^n,
+the sharp Ax-type bound n - r + d on irreducible analytic families, an exact fibre theorem
+(the Schanuel defect drops by one for cocountably many added coordinates), and a barrier:
+genericity statements cannot establish Schanuel at any prescribed point.
+No new transcendence result about a specific number; Schanuel's Conjecture remains open.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

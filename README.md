@@ -1378,3 +1378,8 @@ Index of ten law packages on how the structure of operations fixes decidability 
 <!-- unified-product-readout-law:start -->
 **UnifiedProductReadoutLaw** — Synthesis of the second round. A bilinear interface (taken over its ring of scalars, valued in a cancellative group, with named constants) either pp-interprets its ring and is then equivalent to polynomial systems over it, or is decidable through a tame group. The first happens when a product gate has all three ports linked, which happens in three known ways: a signed second term, a third coordinate (possibly spread over several rank-two forms), or unit links that encode the ring (fields, unit cosets 1 + qR). Mechanism-implies-universal is proved in full generality. The converse is proved cell by cell only. The package has a test matrix of five candidate laws against all settled cells, lists fourteen refuted candidates, and gives the open cells (rank-two completion over ℤ[1/p] and real quadratic rings, the 2-edge path). Verdict: one mechanism, three irreducible sources; units are not yet a single ring invariant. Informal, not independently audited.
 <!-- unified-product-readout-law:end -->
+
+
+<!-- generic-schanuel-property-and-countable-fibres:start -->
+- [GenericSchanuelPropertyAndCountableFibres](GenericSchanuelPropertyAndCountableFibres/) — Schanuel with full transcendence degree at very general points, sharp Ax-type bound on analytic families, exact fibre theorem (defect drops by one off a countable set), and a barrier: genericity never reaches a prescribed point. Status: PARTIAL; Schanuel's Conjecture remains open.
+<!-- generic-schanuel-property-and-countable-fibres:end -->

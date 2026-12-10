@@ -1,0 +1,1 @@
+- [GenericSchanuelPropertyAndCountableFibres](GenericSchanuelPropertyAndCountableFibres/) — Schanuel with full transcendence degree at very general points, sharp Ax-type bound on analytic families, exact fibre theorem (defect drops by one off a countable set), and a barrier: genericity never reaches a prescribed point. Status: PARTIAL; Schanuel's Conjecture remains open.
