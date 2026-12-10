@@ -1168,3 +1168,8 @@ Informal, not independently audited.
 <!-- three-mechanisms-phase-diagram:start -->
 **ThreeMechanismsPhaseDiagram** — The phase diagram of bilinear systems Σ_{k≤t} a_k⟨u, v⟩ = c by rank r, terms t and ring R: over ℤ decidable iff t = 1 and r ≤ 2; universality arises from exactly three mechanisms, a second term (two terms already universal in rank one, via J. Robinson's identity), a third coordinate (Shitov), or invertibility (rank two is ∃Th(k)-hard over every domain with a field k of constants and a retraction, so undecidable over ℚ[t]). States a Borel-subgroup criterion as a conjecture and lists the open ring cells. Informal, not independently audited.
 <!-- three-mechanisms-phase-diagram:end -->
+
+
+<!-- one-commutator-systems-and-fibres:start -->
+**OneCommutatorSystemsAndFibres** — In a class-2 group with infinite cyclic commutator subgroup, systems of one-commutator equations [x_i, y_j] = c are decidable iff G/Z(G) ≅ ℤ² and otherwise contain one fixed universal system (so H_3(ℤ) decidable, every H_{2m+1}(ℤ), m ≥ 2, universal), while two-commutator systems are always universal. In every free nilpotent class-2 group one-commutator systems are decidable, although its central quotient H_5(ℤ) is universal; this refutes the "virtually free automorphism group" form of the law in favour of a fibre form. Informal, not independently audited.
+<!-- one-commutator-systems-and-fibres:end -->

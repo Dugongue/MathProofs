@@ -1,0 +1,9 @@
+Add OneCommutatorSystemsAndFibres: one-commutator systems in class-2 groups
+
+Cyclic commutator subgroup: one-commutator systems decidable iff G/Z(G) = Z^2,
+universal fixed system otherwise; two-commutator systems always universal.
+Free nilpotent class-2 groups: one-commutator systems decidable in every rank,
+though the central quotient H_5(Z) is universal. Refutes the global
+virtually-free-symmetry law; fibre form stated as a question.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
