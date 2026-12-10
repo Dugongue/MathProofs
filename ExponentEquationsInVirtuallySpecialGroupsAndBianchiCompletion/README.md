@@ -36,5 +36,5 @@ Status: informal, not independently audited. Proved modulo Lohrey–Zetzsche (ar
 ## Open
 
 - Complexity for class number > 1 (NP is plausible, not checked).
-- Real quadratic O_K and ℤ[1/p]: SL_2 is not virtually special, so the method does not reach them (see UnitGatesAreTameOverFinitelyGeneratedRings for why the unit-gadget lower bound also gives nothing there).
+- Real quadratic O_K and ℤ[1/p]: SL_2 is not virtually special, so the method does not reach them (see UnitCosetsAndRankTwoCompletion, Prop. 4.1, for why the unit-gadget lower bound also gives nothing there).
 - Non-maximal imaginary quadratic orders (SL_2 is still virtually special, but contents need not be invertible ideals).
