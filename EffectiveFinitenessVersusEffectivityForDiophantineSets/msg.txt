@@ -1,0 +1,5 @@
+Add EffectiveFinitenessVersusEffectivityForDiophantineSets
+
+Three levels (decision, effective finiteness, effectivity) for finite Diophantine sets; decision = effectivity on puncture-closed classes; Matiyasevich barrier.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
