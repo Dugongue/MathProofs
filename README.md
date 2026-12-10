@@ -1398,3 +1398,8 @@ Index of ten law packages on how the structure of operations fixes decidability 
 <!-- barriers-to-schanuels-conjecture:start -->
 - [BarriersToSchanuelsConjecture](BarriersToSchanuelsConjecture/) — Twist barrier: Ax-Schanuel, EAC, o-minimality, decidability, quasiminimality, ignition and Zilber-Pink for tori are invariant under exp(z) -> exp(cz), while SC fails for 3^z, so none of them can imply SC uniformly; Q is existentially definable in C_exp, so its existential theory is Sigma01-hard (via Z Diophantine in Q). Status: NO-GO (proved barriers; Schanuel's Conjecture remains open).
 <!-- barriers-to-schanuels-conjecture:end -->
+
+
+<!-- hodge-no-go-barrier-calculus:start -->
+- [HodgeNoGoBarrierCalculus](HodgeNoGoBarrierCalculus/) — Every Hodge no-go typed by its instrument; a charge theorem subsumes ~20 of them; transfer barriers against polarized methods on abelian varieties are impossible unless HC fails; all survivors live in the transport step.
+<!-- hodge-no-go-barrier-calculus:end -->

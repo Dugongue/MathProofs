@@ -1,0 +1,1 @@
+- [HodgeNoGoBarrierCalculus](HodgeNoGoBarrierCalculus/) — Every Hodge no-go typed by its instrument; a charge theorem subsumes ~20 of them; transfer barriers against polarized methods on abelian varieties are impossible unless HC fails; all survivors live in the transport step.

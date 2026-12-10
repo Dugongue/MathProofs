@@ -1,0 +1,14 @@
+Add HodgeNoGoBarrierCalculus: barrier lattice and charge calculus for Hodge no-gos
+
+Types ~330 repository NO-GO statements into 10 instrument families
+(GENUINE / RELATIVIZED / ARTEFACT / REDUCED) with proof checks.
+Proves a barrier-transfer theorem and its exhaustion (rational Hodge
+structure is complete on abelian varieties; Voisin's tori are the
+only rational separator, extended to all dimensions 2n >= 4), and a
+U(1)_K charge theorem: the functorial closure of off-middle Hodge
+classes on a Weil-generic abelian variety has no Weil component,
+subsuming the Product, Pontryagin, divisor-derived and relative-square
+no-gos for every n. Flags: Hard Semiregularity proves failure of the
+Buchweitz-Flenner criterion only; period-indistinguishability holds
+only for theorem-level transcendence. Written proof, not independently
+audited; the Hodge conjecture remains open.
