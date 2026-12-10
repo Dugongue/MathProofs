@@ -1,0 +1,5 @@
+Add CurveLayerTowerLawForFunctionFields
+
+Tower law CL(k(t)) <=_T CL(k) + NS(k); unconditional regions over Q(t); Denef and Kim-Roush placed in dimension >= 2 conditionally.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
