@@ -42,7 +42,7 @@ So integrality of residues (monodromy integrality) is the differential form of t
 | Pheidas 1991 / Videla (H10 for F_q(t)) | Theorem A in characteristic p |
 | Bhargava–Burungale (Z Diophantine in Q) | Theorem A when C_F = Q; Theorem B for Puiseux series and algebraic functions |
 | ExistentialTransmissionTheorem (1b04a44), Theorems 1–2 and Proposition 3.1 | Theorem A is Theorem 1(a); Theorem B is creation with Key 2 supplied as Z itself; q-difference residues are the rank-1 regime |
-| One-variable H10 decidability for C⁰, C^∞, C^ω function rings (ManinHilbertOpenProblems index, deca3ea) | Proposition 3.1(d): in those rings the residue group is {0} or R, so the derivation route cannot create |
+| One-variable H10 decidability for C⁰, C^∞, C^ω function rings (HilbertTenthFunctionRingsAndProductSystemsIndex, deca3ea) | Proposition 3.1(d): in those rings the residue group is {0} or R, so the derivation route cannot create |
 
 ## New corollaries
 
