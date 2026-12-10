@@ -1,6 +1,6 @@
 # Barriers to Schanuel's Conjecture: the twist barrier and existential undecidability
 
-**Status: NO-GO (proved barriers, full informal proofs in Proof.md). Theorem C uses the theorem of Bhargava–Burungale that ℤ is Diophantine in ℚ (arXiv 2611.16130). Schanuel's Conjecture remains open.**
+**Status: NO-GO (proved barriers, full informal proofs in Proof.md). The Σ⁰₁-hardness in Theorem C is prior art (Laczkovich 2003; see Kirby, arXiv 1407.1068); our route via ℚ and Bhargava–Burungale (arXiv 2611.16130) is an alternative proof, not a new result. Schanuel's Conjecture remains open.**
 
 For c ∈ ℂ^× let E_c(z) = exp(cz), and let SC_c be Schanuel's statement for E_c: if z ∈ ℂ^n is ℚ-linearly independent, then trdeg_ℚ ℚ(z, E_c(z)) ≥ n. SC_1 is Schanuel's Conjecture.
 
@@ -31,4 +31,4 @@ Zilber's characterisation ℂ_exp ≅ 𝔹_exp ⇔ SC + strong EAC is consistent
 
 ## Credits
 
-Ax, "On Schanuel's conjectures" (Annals 1971). Zilber, pseudo-exponentiation (2005). Bays–Kirby, "Pseudo-exponential maps, variants, and quasiminimality". Wilkie (JAMS 1996). Macintyre–Wilkie (1996). Khovanskii, *Fewnomials* (1991). Bhargava–Burungale, ℤ Diophantine in ℚ (arXiv 2611.16130). Schneider–Lang criterion (Lang 1966). The existential definition of ℚ in Theorem C is elementary; we did not find the Σ⁰₁-hardness statement in print, and it may be folklore. Project packages (github.com/Dugongue/MathProofs): DiscreteTrapLaw (86ecd8f), ComparisonLawForIndependentScales (d1a51e5), ExistentialTransmissionTheorem (1b04a44), OperationLawsIndex (a59358e), LogicalFormOfSchanuelsConjecture (this campaign).
+Ax, "On Schanuel's conjectures" (Annals 1971). Zilber, pseudo-exponentiation (2005). Bays–Kirby, "Pseudo-exponential maps, variants, and quasiminimality". Wilkie (JAMS 1996). Macintyre–Wilkie (1996). Khovanskii, *Fewnomials* (1991). Bhargava–Burungale, ℤ Diophantine in ℚ (arXiv 2611.16130). Schneider–Lang criterion (Lang 1966). The existential definition of ℚ in Theorem C is elementary. **Correction:** an earlier version of this package said we had not found the Σ⁰₁-hardness statement in print. It is known: Laczkovich (2003) and Kirby (arXiv 1407.1068); the ℤ-definition there needs no Bhargava–Burungale. What is new here is only the twist-invariance remark. Project packages (github.com/Dugongue/MathProofs): DiscreteTrapLaw (86ecd8f), ComparisonLawForIndependentScales (d1a51e5), ExistentialTransmissionTheorem (1b04a44), OperationLawsIndex (a59358e), LogicalFormOfSchanuelsConjecture (this campaign).

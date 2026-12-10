@@ -36,7 +36,7 @@ The positive content: a proof of SC must use an input that distinguishes exp fro
 
 *Definition of ℚ.* Suppose E_c(y) = 1 and y ≠ 0. Then y = (2πi/c)k with k ∈ ℤ ∖ {0}. E_c(xy) = 1 ⇔ c·x·(2πi/c)k ∈ 2πiℤ ⇔ xk ∈ ℤ, which forces x ∈ ℚ. Conversely, for x = p/k take y = 2πik/c. So x ∈ ℚ ⇔ ∃y ∃t (E_c(y) = 1 ∧ yt = 1 ∧ E_c(xy) = 1). This is an existential formula without parameters.
 
-*Reduction.* A polynomial P ∈ ℤ[x_1, …, x_m] has a zero in ℚ^m iff (ℂ, E_c) ⊨ ∃x ∃y ∃t (⋀_j [E_c(y_j) = 1 ∧ y_j t_j = 1 ∧ E_c(x_j y_j) = 1] ∧ P(x) = 0). So H10(ℚ) ≤_m ∃Th(ℂ, E_c). Bhargava–Burungale (arXiv 2611.16130) show that ℤ is Diophantine over ℚ, so H10(ℤ) ≤_m H10(ℚ), and H10(ℤ) is Σ⁰₁-complete (Matiyasevich). Hence ∃Th(ℂ, E_c) is Σ⁰₁-hard.
+*Reduction.* A polynomial P ∈ ℤ[x_1, …, x_m] has a zero in ℚ^m iff (ℂ, E_c) ⊨ ∃x ∃y ∃t (⋀_j [E_c(y_j) = 1 ∧ y_j t_j = 1 ∧ E_c(x_j y_j) = 1] ∧ P(x) = 0). So H10(ℚ) ≤_m ∃Th(ℂ, E_c). Bhargava–Burungale (arXiv 2611.16130) show that ℤ is Diophantine over ℚ, so H10(ℤ) ≤_m H10(ℚ), and H10(ℤ) is Σ⁰₁-complete (Matiyasevich). Hence ∃Th(ℂ, E_c) is Σ⁰₁-hard. (Priority: for ℂ_exp this hardness is due to Laczkovich (2003), see Kirby, arXiv 1407.1068, by a direct existential definition of ℤ; the route through ℚ is an alternative.)
 
 *Upper bound.* Replace each inequation s ≠ 0 by ∃u (su = 1). An existential sentence then asserts that the common zero set Z of finitely many computable entire functions on ℂ^N is nonempty. This holds iff ∃R ∈ ℕ with Z ∩ B̄_R ≠ ∅, and nonemptiness of the compact effectively closed set Z ∩ B̄_R is Π⁰₁. So ∃Th is Σ⁰₂.
 
