@@ -1,0 +1,9 @@
+Add PhaseDiagramOfSubringsOfQ: decidability over the Cantor space of subrings of Q
+
+Sandwich law S <=_m P(Z[1/S]) <=_1 K_S for existential unit-seeing
+problems; decidable region countable/null/meagre with full boundary;
+non-monotone chains; Aff+ = R_S x| U_S+ row (Z decidable, BS(1,p) open,
+cofinite undecidable); triple point P/NP-c/undecidable over Z.
+Informal, not independently audited.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
