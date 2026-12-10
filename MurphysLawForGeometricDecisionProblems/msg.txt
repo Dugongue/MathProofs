@@ -1,0 +1,9 @@
+Add MurphysLawForGeometricDecisionProblems
+
+Witness-class law: the level of a geometric decision problem is fixed
+by the topology of its witnesses or test set (Σ⁰₁ / Π⁰₁ / Σ⁰₂ / Π⁰₂ /
+Σ⁰₃ / Σ¹₁). Includes tame collapse (H10 over ℂ(t) is Σ⁰₁), fixed-object
+realisation with index sets, and no-go corollaries. Organising law;
+informal, not independently audited.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
