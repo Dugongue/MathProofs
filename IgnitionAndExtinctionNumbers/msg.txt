@@ -1,0 +1,15 @@
+Add IgnitionAndExtinctionNumbers: n-ary decidability tables, machine products, complexity shadow
+
+Ignition/extinction spectra for n-ary combination: computable operations
+never ignite, monotone ones never extinguish; the decidability pattern
+under symmetric difference is a linear subspace of F_2^k, and every
+subspace occurs; every set of sizes is a spectrum; Diophantine systems
+with a shared unknown ignite at every size; MSO of the binary tree with
+one successor and equal level is undecidable. Thresholds from opened
+sources (modal products, FO^2 with equivalence relations, PCP, matrix
+mortality). Class-level tables for languages, automata, tilings, matrix
+generating sets, presentations and rewriting (unit law, tested-store
+law, union of relators fully free). Complexity shadow via Zhuk's
+criterion and Schaefer's classes. Informal, not independently audited.
+
+Co-Authored-By: Claude Fable 5.2 <noreply@anthropic.com>
