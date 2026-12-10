@@ -8,7 +8,7 @@ Large fields (Pop) are the fields existentially closed in their Laurent series f
 
 ## Answer: no as stated; yes after correcting for residue fields and root data
 
-1. **Theorem 1 (large fields can create).** For every field k of characteristic 0, the large field k((t)) pe-interprets k with the parameter t. The valuation ring is {x : 1 + t·x² is a square}. Hence **Q((t)) pe-interprets (Z, +, ×)** (Bhargava–Burungale, 2611.16130), and Th_∃(Q((t)), t) is Σ⁰₁-complete. The same holds for k((t)) with k totally real (2612.08971). With Anscombe–Fehm's existential AKE principle (1501.04522), the existential theory of k((t)) has exactly the degree of that of k.
+1. **Theorem 1 (large fields can create).** For every field k of characteristic 0, the large field k((t)) pe-interprets k with the parameter t. The valuation ring is {x : 1 + t·x² is a square}. Hence **Q((t)) pe-interprets (Z, +, ×)** (Bhargava–Burungale, 2611.16130), and Th_∃(Q((t)), t) is Σ⁰₁-complete. The same holds for k((t)) with k totally real (2612.08971). With Anscombe–Fehm's existential AKE principle (1501.04522), the existential theory of k((t)) in the valued-field language without t has exactly the degree of that of k.
 2. **Theorem 2 (PAC fields only import).** For a PAC field K of characteristic 0 and parameters ā, Th_∃+(K, ā) is Turing-equivalent to the root data {f ∈ Q(ā)[x] irreducible : f has a root in K}. Corollaries:
    - a PAC field creates no undecidability beyond what its root data already contain;
    - with computable root data it is decidable with all parameters;
@@ -22,7 +22,7 @@ Large fields (Pop) are the fields existentially closed in their Laurent series f
 | Prior result | How it fits |
 |---|---|
 | Pop: henselian fields are large | Theorem 1 produces large fields with Σ⁰₁-complete existential theories |
-| Anscombe–Fehm, existential AKE (1501.04522); F_q((t)) existentially decidable | Corollary 1.2: transmission from the residue field is exact; the finite residue field F_q explains decidability |
+| Anscombe–Fehm, existential AKE (1501.04522); F_q((t)) existentially decidable | Corollary 1.2: transmission from the residue field is exact in the valued-field language without t; with t, only the bounds of Corollary 1.2 (corrected 2026-12-10) |
 | Bhargava–Burungale (2611.16130, 2612.08971) | Corollary 1.1: Q((t)) and k((t)) with k totally real interpret arithmetic |
 | Fried–Jarden (PAC theory controlled by algebraic part); regular PAC extensions exist | Theorem 2 (existential case, proved directly) and Example 2.3 |
 | Chatzidakis–Pillay, Hrushovski: bounded PAC fields are simple | Corollary 2.2: no arithmetic in bounded PAC fields, so pseudo-finite fields never create (consistent with Ax) |
@@ -41,6 +41,11 @@ Large fields (Pop) are the fields existentially closed in their Laurent series f
 - Does the PAC field of Example 2.3 (unbounded, Σ⁰₁-complete by import) pe-interpret (Z, +, ×)?
 - Conjecture 4 for Q^tr-type fields (totally S-adic numbers) and for Pythagorean closures.
 - Is the valuation ring of Q((t)) existentially definable without parameters? If so, Th_∃(Q((t))) is Σ⁰₁-hard without parameters.
+
+## Corrections (2026-12-10)
+
+- Theorem 2: the recursion step must take V′ as the union of V_i ∩ V_{i′} over all pairs of distinct geometric components. The earlier text fixed one index j, which depends on the unknown point. The statement of Theorem 2 is unchanged. The step "field of definition embeds in K₀ ⇔ f_j has a root in K" was re-checked and holds (stabiliser criterion plus primitive element, characteristic 0).
+- Corollary 1.2: Anscombe–Fehm's exact transmission is for the valued-field language without a constant for t. With t we prove only Th_∃(k) ≤ Th_∃(k((t)), t) ≤_T Th(k), with the middle theory c.e. in Th_∃(k). The Σ⁰₁-completeness for Q((t)) and totally real k((t)) is unaffected.
 
 ## Credits
 
