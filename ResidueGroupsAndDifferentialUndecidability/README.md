@@ -50,7 +50,7 @@ So integrality of residues (monodromy integrality) is the differential form of t
 - **(M(C), +, ×, d/dz) has a Σ⁰₁-hard existential theory without parameters.** Rubel's question without the derivative remains open.
 - A uniform explanation of which differential fields are existentially decidable: integer or rational residues create undecidability; full residues are the decidable classical cases.
 
-For K(t) and K((t)) the integer-exponent argument is classical in spirit and may be folklore; we did not find it stated as a theorem. We claim novelty only for the residue-group formulation, the Q cases and the boundary analysis.
+**Prior art (added 2026-12-10).** The C(t) row is a corollary of known work. Pheidas and Zahidi, *Undecidable existential theories of polynomial rings and function fields* (Comm. Algebra 27:10 (1999), 4993–5010), prove that the positive-existential theory of C(t) is undecidable in the ring language with a constant for t and a predicate for the set of derivatives. (We read only the abstract; the paper is paywalled.) That predicate is pe-definable from d/dt (x is a derivative ⇔ ∃y ∂y = x), and t is pe-definable up to an additive constant (∂s = 1) with t ↦ t + c an automorphism, so their result implies our C(t) row. For K(t) with other K, K((t)), K(t)^alg, Puiseux series and M(C) we found no statement in the literature, but the Pheidas–Zahidi method plausibly covers the K(t) and K((t)) cases. We claim novelty only for the residue-group formulation, the Q cases (algebraic closure of K(t), Puiseux series, which use Bhargava–Burungale) and the boundary analysis.
 
 ## Open questions
 
@@ -60,4 +60,4 @@ For K(t) and K((t)) the integer-exponent argument is classical in spirit and may
 
 ## Credits
 
-Denef and Lipshitz; Jaśkowski; Adler; Blum; A. Robinson; Aschenbrenner, van den Dries and van der Hoeven (1509.02588); van den Dries; Pheidas; Videla; Rubel; Bhargava–Burungale (2611.16130); Koymans–Pagano (2412.01768); Matiyasevich–Robinson–Davis–Putnam.
+Denef and Lipshitz; Jaśkowski; Adler; Blum; A. Robinson; Aschenbrenner, van den Dries and van der Hoeven (1509.02588); van den Dries; Pheidas; Pheidas and Zahidi (Comm. Algebra 1999), prior art for the C(t) case; Videla; Rubel; Bhargava–Burungale (2611.16130); Koymans–Pagano (2412.01768); Matiyasevich–Robinson–Davis–Putnam.
