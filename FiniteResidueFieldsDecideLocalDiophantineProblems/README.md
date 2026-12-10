@@ -1,6 +1,6 @@
 # Finite residue fields decide local Diophantine problems
 
-**Status: informal, not independently audited.** Theorems 1 and 2 are proved. Theorem 1 uses only Artin's approximation theorem (Publ. Math. IHES 36, 1969, Theorem (1.10), opened) and compactness. Theorem 2 also uses the existence of strong Artin functions for complete local rings (Pfister–Popescu 1975, Popescu 1986), which we cite in the form of Rond's survey arXiv 1506.04717, Theorem 3.16; the originals were not opened.
+**Status: informal, not independently audited.** Theorems 1 and 2 are proved. Theorem 1 uses only Artin's approximation theorem (Publ. Math. IHES 36, 1969, Theorem (1.10), opened) and compactness. Theorem 2 also uses the existence of strong Artin functions for complete local rings (Pfister–Popescu 1975, Popescu 1986), which we cite in the form of Rond's survey arXiv 1506.04717, Theorem 3.16; the originals were not opened. *Revised 12-10:* the Hensel-data witness (clearing denominators, shrinking to a standard étale neighbourhood) is now written out in full as Lemma H (Proof, §1A), from Stacks Project tags 04GN, 04AX, 00UB, 00UE and 04GG, all opened.
 
 ## Setting
 

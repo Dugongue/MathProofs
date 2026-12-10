@@ -1,3 +1,5 @@
-Add FiniteResidueFieldsDecideLocalDiophantineProblems: H10 of Z_p[[x]] and of every arithmetic completion is decidable
+Revise FiniteResidueFieldsDecideLocalDiophantineProblems: Hensel-data witness in full
+
+New Lemma H (Proof, section 1A): for any ring A_0 and prime p, a system has a solution in the henselization of (A_0)_p iff explicit Hensel data over A_0 exist. Full proof of both directions: finite stage of the colimit, standard etale shrinking, monic rescaling, absorbing denominators, the residue root, and lifting the localization identity to A_0[w]. Stacks tags 04GN, 04AX, 00UB, 00UE, 04GG opened. Theorem 1(iii) now applies Lemma H.
 
 Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

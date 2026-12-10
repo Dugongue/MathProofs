@@ -6,7 +6,7 @@ Informal, not independently audited.
 
 **(AA) Artin approximation** (M. Artin, Publ. Math. IHES 36 (1969), Theorem (1.10), opened). Let R be a field or an excellent discrete valuation ring and A the henselization of a finite-type R-algebra at a prime. For a proper ideal m of A, every solution in the m-adic completion Â of a system of polynomial equations with coefficients in A is, for every c, congruent mod m^c to a solution in A.
 
-**(Hen) Henselization** (Stacks Project, Lemma 10.155.1 = Tag 04GN and Proposition 10.144.4 = Tag 00UE, opened). For a local ring (R, m, κ), R^h = colim S over étale R-algebras S with a prime q over m and κ(q) = κ. Étale maps are locally standard étale: S_g ≅ (R[z]/(G))_H with G monic and G′ invertible in (R[z]/(G))_H.
+**(Hen) Henselization** (Stacks Project, Lemma 10.155.1 = Tag 04GN and Proposition 10.144.4 = Tag 00UE, opened; full use in Lemma H, §1A). For a local ring (R, m, κ), R^h = colim S over étale R-algebras S with a prime q over m and κ(q) = κ. Étale maps are locally standard étale: S_g ≅ (R[z]/(G))_H with G monic and G′ invertible in (R[z]/(G))_H.
 
 **(SAA) Strong Artin approximation for complete local rings** (Pfister–Popescu 1975, Popescu 1986; quoted from Rond, arXiv 1506.04717, Theorem 3.16). Let A be a complete local ring and f ∈ A[y]^r. There is β: ℕ → ℕ such that if f(ȳ) ∈ m^{β(c)} then there is y with f(y) = 0 and y − ȳ ∈ m^c. Used only in Theorem 2.
 
@@ -16,6 +16,47 @@ Let X = Spec ℤ[z_1, …, z_N]/J near P, and let p = char κ(P). Every prime �
 
 **Effective data.** κ(P) and every quotient O_{X,P}/m^c = Â/m^c are finite rings that are computable from (J, P). Indeed O_{X,P}/m^c = ℤ[z]/(J + m_P^c) localized, and since m_P^c contains a power of p and has finite colength, this is ℤ[z]/(J + m_P^c) itself, a finite ring computable by Gröbner bases over ℤ.
 
+## 1A. Lemma H: Hensel data, in full (revised 12-10)
+
+The earlier version of Theorem 1(iii) cleared denominators and shrank to a standard étale neighbourhood in two sentences. Here is the complete argument. It uses only the following Stacks Project statements, all opened:
+
+- **04GN** (Lemma 10.155.1). For a local ring (R, m, κ), R^h is the colimit of S over the category of pairs (S, q), with R → S étale and q a prime of S over m with κ(q) = κ. The proof shows this category is filtered. R^h is henselian and local, its maximal ideal is mR^h, and R^h/mR^h = κ.
+- **04AX** (Section 4.19). In a filtered colimit of sets every element comes from some stage, and two elements at stages i, i′ are equal in the colimit iff they become equal at some common later stage. Filtered colimits of rings are computed on underlying sets [standard].
+- **00UB** (Definition 10.144.1). R → R[w]_h/(f) is standard étale if f is monic and f′ is invertible in R[w]_h/(f).
+- **00UE** (Proposition 10.144.4). If R → S is étale at q, then there is g ∈ S ∖ q such that R → S_g is standard étale.
+- **04GG** (Lemma 10.153.3, (1) ⇔ (2)). In a henselian local ring, for f ∈ R[T], every simple root a_0 ∈ κ of f̄ lifts to a root a ∈ R of f.
+
+**Setting.** A_0 is any ring, 𝔭 a prime of A_0, R = (A_0)_𝔭, κ = κ(𝔭), and R^h the henselization. A bar denotes reduction A_0 → κ, applied coefficientwise to A_0[w]. Let F_1, …, F_r ∈ A_0[y_1, …, y_m] with total degree ≤ d in y, F_i = Σ_α c_{iα} y^α. For H, p_1, …, p_m ∈ A_0[w] and N ≥ 0 put
+
+Φ_i(p, H, N) = Σ_α c_{iα} p^α H^{N(d − |α|)} ∈ A_0[w].
+
+Whenever H is invertible, Φ_i = H^{Nd} F_i(p/H^N).
+
+**Hensel data** for F at 𝔭 consist of: G ∈ A_0[w] monic, H ∈ A_0[w], s ∈ A_0 ∖ 𝔭, integers N, M ≥ 0, p_1, …, p_m, q_1, …, q_r ∈ A_0[w], and w̄ ∈ κ, such that
+
+(H1) Ḡ(w̄) = 0, Ḡ′(w̄) ≠ 0, H̄(w̄) ≠ 0 in κ;
+(H2) s · H^M · Φ_i(p, H, N) = G · q_i in A_0[w], for i = 1, …, r.
+
+**Lemma H.** F has a solution in (R^h)^m iff Hensel data for F at 𝔭 exist.
+
+*Proof of (⇐).* By 04GN, R^h is henselian and local with residue field κ, and A_0 → R → R^h reduces to A_0 → κ on residue fields. G is monic with image in R^h[w] reducing to Ḡ, and w̄ is a simple root of Ḡ by (H1). By 04GG there is ω ∈ R^h with G(ω) = 0 and ω ↦ w̄ in κ. The element s is a unit, since s ∉ 𝔭 is already invertible in R. The element H(ω) has residue H̄(w̄) ≠ 0, so it lies outside the maximal ideal and is a unit. Apply A_0[w] → R^h, w ↦ ω, to (H2): s · H(ω)^M · Φ_i(ω) = G(ω) q_i(ω) = 0, so Φ_i(ω) = 0. Put y_j = p_j(ω) H(ω)^{−N}. Then F_i(y) = H(ω)^{−Nd} Φ_i(ω) = 0.
+
+*Proof of (⇒).* Let y ∈ (R^h)^m with F(y) = 0.
+
+*Step 1: a finite stage.* By 04GN and 04AX each y_j comes from some stage. Since the index category is filtered, one pair (S, q) carries preimages y′_j of all of them. Each F_i(y′) ∈ S maps to F_i(y) = 0, so by 04AX it vanishes at a later stage. Passing to a common later stage, we may assume F(y′) = 0 in S, where R → S is étale and q lies over m = 𝔭R with κ(q) = κ.
+
+*Step 2: standard étale.* R → S is étale, so in particular étale at q. By 00UE there is g ∈ S ∖ q with S_g ≅ R[w]_h/(f), standard étale in the sense of 00UB: f ∈ R[w] monic of degree e, h ∈ R[w], and f′ invertible in S_g. The prime qS_g has residue field κ, and the images of y′ (still written y′) satisfy F(y′) = 0 in S_g.
+
+*Step 3: make G monic over A_0.* Write f = w^e + Σ_{k<e} (a_k/σ) w^k with a_k ∈ A_0 and one common denominator σ ∈ A_0 ∖ 𝔭. Since σ is a unit of R, the substitution w = w′/σ is an R-algebra automorphism of R[w]. Put G(w′) = σ^e f(w′/σ) = w′^e + Σ_k a_k σ^{e−1−k} w′^k, which is monic with coefficients in A_0. It generates the same ideal as f, because σ^e is a unit. Its derivative is G′(w′) = σ^{e−1} f′(w′/σ), a unit times f′, so it is still invertible. The element h(w′/σ) becomes an element of A_0[w′] after multiplication by a power of σ and a common denominator, which are units of R, and inverting a unit multiple gives the same localization. Renaming w′ as w, we have S_g ≅ R[w]_{h_1}/(G) with G ∈ A_0[w] monic, h_1 ∈ A_0[w], and G′ invertible.
+
+*Step 4: absorb the denominators of the solution into H.* Each y′_j is the class of P_j / h_1^{n_j} with P_j ∈ R[w]. Let N = max(1, n_j) and choose t ∈ A_0 ∖ 𝔭 with tP_j ∈ A_0[w] for all j. Put H = t h_1 ∈ A_0[w] and p_j = t^N h_1^{N − n_j} P_j ∈ A_0[w]. Then p_j / H^N = P_j / h_1^{n_j} = y′_j. Because t is a unit of R, R[w]_H = R[w]_{h_1}, so S_g = (R[w]/(G))_H.
+
+*Step 5: the residue root.* Base change gives S_g ⊗_R κ = (κ[w]/(Ḡ))_{H̄}. The prime qS_g contains mS_g, so it corresponds to a prime of (κ[w]/(Ḡ))_{H̄} with residue field κ. That is a maximal ideal (w − w̄) of κ[w] with w̄ ∈ κ, Ḡ(w̄) = 0 and H̄(w̄) ≠ 0, the last because H does not vanish at a prime of the localization at H. G′ is a unit of S_g, so its image Ḡ′(w̄) in κ(q) = κ is nonzero. This gives (H1).
+
+*Step 6: the relation over A_0.* In S_g = (R[w]/(G))_H we have 0 = F_i(y′) = Φ_i / H^{Nd}, so the class of Φ_i is 0 in the localization (R[w]/(G))_H. By the definition of localization, H^{M_i} Φ_i ∈ G · R[w] for some M_i. Let M = max M_i and write H^M Φ_i = G Q_i with Q_i ∈ R[w]. Choose u ∈ A_0 ∖ 𝔭 with uQ_i ∈ A_0[w] for all i. The element u H^M Φ_i − G · (uQ_i) of A_0[w] maps to 0 in R[w] = (A_0 ∖ 𝔭)^{−1} A_0[w], so v_i (u H^M Φ_i − G u Q_i) = 0 in A_0[w] for some v_i ∈ A_0 ∖ 𝔭. Let v = Π v_i, s = vu ∈ A_0 ∖ 𝔭 and q_i = vuQ_i ∈ A_0[w]. Then s H^M Φ_i = G q_i in A_0[w], which is (H2). ∎
+
+*Remark.* Lemma H is the only place where étale-local structure is used. In Theorem 1 it is applied with A_0 = ℤ[z]/J and 𝔭 = m_P. In CompletionCollapseAndWeilRestriction §1.2(ii) the same lemma is used with A_0 = k[x] and 𝔭 = (x).
+
 ## 2. Theorem 1
 
 Let F(y) = 0 be a system in m unknowns with coefficients in ℤ[z] (images in O_{X,P}).
@@ -24,14 +65,7 @@ Let F(y) = 0 be a system in m unknowns with coefficients in ℤ[z] (images in O_
 
 **(ii) Unsolvability is c.e.** Claim: F has no solution in Â ⟺ for some c, F has no solution in the finite ring Â/m^c. (⇐) A solution reduces mod m^c. (⇒) Suppose that for every c some y_c ∈ Â^m has F(y_c) ∈ m^c. Â is a complete Noetherian local ring with finite residue field, so each Â/m^k is finite and Â = lim Â/m^k is compact in the m-adic topology. A subsequence of (y_c) converges to some y ∈ Â^m. For every k, eventually y_c ≡ y mod m^k, and since F has coefficients in Â, F(y) ≡ F(y_c) mod m^k. Taking c ≥ k gives F(y) ∈ m^k. By Krull's intersection theorem F(y) ∈ ⋂ m^k = 0. Each finite ring Â/m^c is computable (§1), so searching c = 1, 2, … for a level with no solution in the finite ring halts exactly when F is unsolvable.
 
-**(iii) Solvability is c.e.** Let R = O_{X,P}. Claim: F has a solution in A^h ⟺ there exist *Hensel data*: G, H ∈ ℤ[z][w] with G monic in w, an element w̄ of κ(P), polynomials p_1, …, p_m, q_i ∈ ℤ[z][w], integers M, N, and s ∈ ℤ[z] with s ∉ m_P, such that G(w̄) = 0 and G′(w̄) ≠ 0 and H(w̄) ≠ 0 in κ(P)[w] evaluated at w̄ (reductions mod m_P), and
-
-s · H^{M+Nd} · F_i(p/H^N) = G · q_i in (ℤ[z]/J)[w] for all i,
-
-where d bounds the degrees of the F_i. All conditions are checkable: arithmetic in the finite field κ(P), membership s ∉ m_P, and an identity in (ℤ[z]/J)[w], which is decidable by Gröbner bases. So the data can be enumerated and checked.
-
-(⇐) A^h is henselian with residue field κ(P), and w̄ is a simple root of the reduction of the monic G. So G has a root ω ∈ A^h lifting w̄. H(ω) and s are units, since their reductions are nonzero. Evaluating the identity at w = ω gives F_i(p(ω)/H(ω)^N) = 0, a solution in A^h.
-(⇒) A solution in A^h uses finitely many elements and relations, so by (Hen) it lies in some étale R-algebra S with a prime q over m_P and κ(q) = κ(P). By (Hen) again, after inverting some g ∉ q, S_g = (R[w]/(G))_H is standard étale with q surviving. The image w̄ of w in κ(q) = κ(P) is a root of Ḡ, simple because G′ is invertible at q, and H(w̄) ≠ 0 because H is invertible. Clear the denominators (elements of ℤ[z] ∖ m_P) in G, H and the solution's numerators, absorbing them into H and s as in CompletionCollapseAndWeilRestriction §1.2(ii). The relation F(y) = 0 in (R[w]/G)_H becomes the displayed identity for suitable M and q_i.
+**(iii) Solvability is c.e.** Apply Lemma H (§1A) with A_0 = ℤ[z]/J and 𝔭 = m_P, so that R = O_{X,P} and R^h = A^h. F has a solution in A^h iff Hensel data exist: G monic, H, p_j, q_i ∈ (ℤ[z]/J)[w], s ∈ ℤ[z] ∖ m_P, N, M, and w̄ ∈ κ(P), satisfying (H1) and (H2). Every condition is checkable. κ(P) is a computable finite field (§1), so (H1) and "s ∉ m_P" are finite computations. (H2) is the statement s H^M Φ_i − G q_i ∈ J · ℤ[z, w], an ideal-membership question in ℤ[z, w], decidable by Gröbner bases over ℤ. All tuples (G, H, s, N, M, p, q, w̄) can be enumerated, with polynomials given by integer coefficient lists, so the set of solvable F is c.e., uniformly in (J, P).
 
 **(iv)** Run (ii) and (iii) in parallel. Exactly one halts. The algorithm takes (J, P, F) as input, so it is uniform. ∎
 
