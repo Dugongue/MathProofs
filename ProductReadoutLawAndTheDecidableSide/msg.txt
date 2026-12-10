@@ -1,0 +1,10 @@
+Add ProductReadoutLawAndTheDecidableSide
+
+Scalar-ring form of the product read-out law (two terms, rank >= 3 over the
+ring of scalars, or rank 2 with undecidable label fragment); read-out implies
+fixed-object universality; transfer-set metatheorem for the decidable side;
+sandwich LU(O) <= COMPL_2(O) <= Exp(SL_2(O)) for every ring of S-integers;
+what the decidable side needs and why virtually free weakens to decidable
+exponent systems.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
