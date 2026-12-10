@@ -969,3 +969,8 @@ Establishes four theorems on Galluzzi's exceptional rational $(2,2)$ Hodge class
 <!-- mazur-conjecture-fails-for-smooth-projective-varieties:start -->
 - [MazurConjectureFailsForSmoothProjectiveVarieties](MazurConjectureFailsForSmoothProjectiveVarieties/) — Using Bhargava–Burungale and Poonen 2009, a smooth projective geometrically integral X/ℚ with X(ℚ) Zariski dense inside one real component C whose rational closure has continuum many components, with matching Cantor limit sets at every prime and adelically.
 <!-- mazur-conjecture-fails-for-smooth-projective-varieties:end -->
+
+
+<!-- where-mazur-conjecture-survives:start -->
+- [WhereMazurConjectureSurvives](WhereMazurConjectureSurvives/) — Classes where Mazur's finiteness (or density) of real components of rational points is a theorem, birational invariance of the density form, and the forced shape of counterexamples after Bhargava–Burungale.
+<!-- where-mazur-conjecture-survives:end -->

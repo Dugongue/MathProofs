@@ -1,0 +1,1 @@
+- [WhereMazurConjectureSurvives](WhereMazurConjectureSurvives/) — Classes where Mazur's finiteness (or density) of real components of rational points is a theorem, birational invariance of the density form, and the forced shape of counterexamples after Bhargava–Burungale.

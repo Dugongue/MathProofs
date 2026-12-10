@@ -1,0 +1,3 @@
+Add WhereMazurConjectureSurvives: where Mazur's real-topology conjecture is a theorem, and what a counterexample must look like
+
+Positive classes (curves, algebraic groups, homogeneous spaces with any stabiliser, toric/spherical, real approximation, Brauer-Manin varieties, P1-bundles over elliptic curves, several surface classes); the density form is a birational invariant of smooth projective varieties; uniruled counterexamples exist; fibred counterexamples cannot be unirational; status of Mazur Conj. 1-3, the semialgebraic form and Koenigsmann's Bombieri-Lang variants after Bhargava-Burungale (2611.16130). Written proof, not independently audited.
