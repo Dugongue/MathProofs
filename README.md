@@ -1286,3 +1286,9 @@ Mal'tsev-type decidability law for Diophantine problems of groups, rings and oth
 ### [GrowthAndGapsDoNotDecidePresburgerExpansions](GrowthAndGapsDoNotDecidePresburgerExpansions/)
 Negative law for expansions (N, +, R): no invariant of counting function, consecutive ratios or gaps decides the theory. Natural twin pairs at the scales log x, (log x)², √x and x, e.g. 4^N ∪ {4^c + 2^c} (decidable, Semenov) versus 2^N ∪ 3^N (undecidable, Hieronymi–Schulz) with identical growth invariants. Also: a computable sparse set with Σ⁰₁-complete ∃-theory; a gap lemma for numeration sets; threshold conjecture (polynomial density + gaps → ∞ ⇒ undecidable); a^N ∪ b^N decidable iff a, b multiplicatively dependent. Informal, not independently audited.
 <!-- oplaw-growth-gaps:end -->
+
+
+<!-- oplaw-clifford-linear:start -->
+### [CliffordLawForLinearMonoidEquations](CliffordLawForLinearMonoidEquations/README.md)
+Linear equations over a finitely generated commutative monoid are in P when it is a union of groups (two-sided, binary coefficients; extends Klíma–Tesson–Thérien beyond finite monoids) and NP-complete as soon as some element has "weight one", i.e. a homomorphism onto T = {0,1,∞} with 1+1 = ∞; the two cases are disjoint, and all f.g. cancellative monoids fall into one of them. Neither cancellation nor idempotence is the dividing line; positivity is. Dichotomy conjectured in general. Informal, not independently audited.
+<!-- oplaw-clifford-linear:end -->
