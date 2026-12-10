@@ -1,6 +1,6 @@
 # Quadratic extensions can erase undecidability of Hilbert's tenth problem
 
-**Status: informal, not independently audited.** Theorem 1 is proved. It uses two standard facts from field arithmetic quoted from memory and marked [recalled] in Proof.md (existence of regular PAC extensions; algebraic extensions of PAC fields are PAC), and Theorem 2 of LargeFieldsAndTheSecondKey (`36ace44`), which has a self-contained proof there.
+**Status: informal, not independently audited.** Theorem 1 is proved. It uses two standard facts from field arithmetic: existence of regular PAC extensions (Fried–Jarden, 1st ed., Prop. 12.11) and PAC-ness of algebraic extensions of PAC fields (Fried–Jarden, 3rd ed., Cor. 11.2.5). Both theorem numbers are taken from opened papers that quote them (Geyer–Jarden; arXiv 1602.07462; arXiv 1801.00226), and the second also gets a direct Weil-restriction proof in the quadratic case. It also uses Theorem 2 of LargeFieldsAndTheSecondKey (`36ace44`), which has a self-contained proof there. *Revision (12-10): the former [recalled] labels are replaced by these citations.*
 
 ## Question
 

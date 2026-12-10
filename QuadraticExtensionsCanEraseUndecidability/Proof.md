@@ -1,6 +1,6 @@
 # Proof of Theorem 1
 
-Informal, not independently audited. [recalled] marks standard facts quoted from memory.
+Informal, not independently audited. Revision: the two field-arithmetic facts of Step 2, formerly quoted from memory, now carry Fried–Jarden theorem numbers taken from opened sources, and (b) also gets a direct proof in the quadratic case.
 
 H10(F) is the set of finite systems of polynomial equations with integer coefficients solvable in F. The root data of F is RD(F) = {f ∈ ℚ[x] : f has a root in F}; it depends only on the algebraic part F ∩ ℚ̄. Trivially RD(F) ≤_m H10(F) (one equation in one unknown, after clearing denominators).
 
@@ -26,7 +26,13 @@ So X ≤_m RD(A).
 
 ## Step 2: a PAC field over A
 
-[recalled, Fried–Jarden, *Field Arithmetic*] (a) Every field A has a regular extension K that is PAC (pseudo algebraically closed: every geometrically integral variety over K has a K-point). (b) Every algebraic extension of a PAC field is PAC.
+Two facts from field arithmetic (PAC = pseudo algebraically closed: every geometrically integral variety over K has a K-point):
+
+(a) Every field A has a regular extension K that is PAC. Fried's construction: adjoin algebraically independent generic points of all absolutely irreducible varieties over A, iterate, and take the union. Reference: Fried–Jarden, *Field Arithmetic* (1st ed., 1986), Prop. 12.11, as quoted with this description in Geyer–Jarden, "Non PAC fields whose Henselian closures are separably closed" (Introduction), which we opened. Regularity is immediate from the construction: each step is a purely transcendental extension followed by function fields of absolutely irreducible varieties, and a union of a chain of regular extensions is regular.
+
+(b) Every algebraic extension of a PAC field is PAC. Reference: Fried–Jarden, *Field Arithmetic* (3rd ed., 2008), Corollary 11.2.5, as quoted in Beyarslan–Chatzidakis arXiv 1602.07462 (§1) and in Hong arXiv 1801.00226 (Fact 2.24), both opened. For the quadratic extension used below, a direct argument also works: if V is absolutely irreducible over K(i), the Weil restriction R_{K(i)/K}V is absolutely irreducible over K (over K̄ it is V × V^σ), so it has a K-point, which is a K(i)-point of V.
+
+We did not open the book itself; the theorem numbers are those given by the two cited sources.
 
 Take K PAC and regular over A, so K ∩ ℚ̄ = A, and i ∉ K. Then K(i) is PAC by (b), and K(i) ∩ ℚ̄ = A(i) = ℚ^{ab}. Indeed ℚ̄ ∩ K(i) ⊇ A(i). Conversely, a finite extension A' of A inside K(i) is linearly disjoint from K over A (K/A is regular), so [A' : A] = [A'K : K] ≤ [K(i) : K] = 2; hence ℚ̄ ∩ K(i) has degree ≤ 2 over A and equals A(i).
 
