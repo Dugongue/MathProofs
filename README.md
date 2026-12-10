@@ -1065,3 +1065,8 @@ Bilinear interfaces over arbitrary rings: for every commutative ring R, the answ
 
 Are large fields exactly the fields where existential undecidability cannot be created? Not as stated. The large field k((t)) pe-interprets its residue field with the parameter t (valuation ring = {x : 1 + t x^2 is a square}). So Q((t)) interprets (Z,+,x) existentially by Bhargava–Burungale, and its existential theory with t is Sigma^0_1-complete. With the Anscombe–Fehm existential AKE principle, transmission from the residue field is exact. PAC fields only import: the existential theory of a PAC field is Turing-equivalent to its root data, uniformly in the parameters. Bounded PAC fields interpret no arithmetic, and NIP large fields interpret none either. Corrected conjecture: in a large field, existential undecidability comes only from residue fields of definable henselian valuations and from root data. Written proof, not independently audited. [Package](LargeFieldsAndTheSecondKey/)
 <!-- large-fields-and-the-second-key:end -->
+
+
+<!-- prior-art-and-synthesis-mazur-topology-of-rational-points:start -->
+- [PriorArtAndSynthesisMazurTopologyOfRationalPoints](PriorArtAndSynthesisMazurTopologyOfRationalPoints/) — Mazur's conjectures and Poonen 2009 Thm 1.3 quoted at source; the smooth projective failure of Mazur's finiteness conjecture (continuum many components in one real component) is not in print, proved here from Bhargava–Burungale, with a 25-row synthesis table of what is proved, false, conditional and open.
+<!-- prior-art-and-synthesis-mazur-topology-of-rational-points:end -->

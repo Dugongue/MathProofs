@@ -1,0 +1,8 @@
+Add PriorArtAndSynthesisMazurTopologyOfRationalPoints: prior art and synthesis for Mazur's topology-of-rational-points conjectures after Bhargava-Burungale
+
+Exact statements of Mazur's Conjectures 1-3, Cornelissen-Zahidi's forms and Poonen 2009 Thm 1.3.
+Novelty verdict: only the affine/general-variety refutation is in print; the smooth projective form is not.
+Self-contained proof of a smooth projective counterexample with dense points and continuum many
+components in one real component; Mazur's non-archimedean question answered negatively at every place.
+Synthesis table over the companion packages (explicit dimension m+3, dense form <= m+2, positive classes,
+conditional surface classification), with scope: existence vs explicit, dependence on 2611.16130.
