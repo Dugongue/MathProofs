@@ -10,6 +10,10 @@ Informal, not independently audited. This index contains no new theorem. The ful
 
 **4. Effectivity.** EffectiveFinitenessVersusEffectivityForDiophantineSets (`53d0eb8`), Theorem 2, together with `30ff991`, Theorem A, shows that effective Mordell over K is equivalent to computability of F_K, and also to decidability of points on punctured curves of genus ≥ 2. The genus-≥2 part of the moving-invariant principle is therefore literally an effectivity statement.
 
+**5. Local versus global.** By CompletionCollapseAndWeilRestriction (`e2c1ce7`, Theorem A), for every field k with H10(k) decidable, H10(k⟨x⟩; x) and H10(k[[x]]; x) are decidable, while H10(k[x]; x) is undecidable (Denef). So a positive-existential interpretation of an infinite f.g. ring in k[x] (which exists, by ExistentialTransmissionTheorem `1b04a44` and Denef) cannot survive henselization. Combined with item 1, the undecidability of H10 over ℚ, ℚ(t), ℂ(t₁,t₂) needs global sections on varieties of dimension ≥ 2 (the dimension part conditionally).
+
+**6. Integer versus rational completion.** RankTwoIntegerMatrixCompletionIsDecidable (`8f376ca`) and RankTwoRationalMatrixCompletionIsUndecidable (`8e638fb`) concern the same combinatorial problem; the first reduces it to a virtually free group, the second to H10(ℚ) (Bhargava–Burungale). Item 8 of README.md is this juxtaposition.
+
 ## Status discipline
 
 Every package in the table is labelled "informal, not independently audited". Hypotheses are named in each package, and the table's Status column states whether a package is proved outright or proved modulo named conjectures.
