@@ -1,0 +1,3 @@
+Add FlatClassEscapeForWeilWitnesses: product-structure Weil witnesses escape off proper special loci
+
+T_E as rational definite subspaces; conductor growth law and finiteness of bounded height; graph witnesses; flat-class escape theorem (mass bound + CDK); divisor-ring escape via Khovanskii-Teissier; the Hermitian-lattice reduction route to (U) is killed and (U) is reduced to bounded flat-class non-divisor cycles. Written proof, not independently audited; (U) remains open.

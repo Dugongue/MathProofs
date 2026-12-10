@@ -1508,3 +1508,8 @@ Index of ten law packages on how the structure of operations fixes decidability 
 <!-- decidability-truth-tables-index:start -->
 **DecidabilityTruthTablesIndex** — overview of four packages on decidability truth tables: for an operation C on problems, which of the cells UU→D, UU→U, DU→D, DU→U, DD→D, DD→U occur. Master statement: the DD row is governed by whether C is a computable or composition-type function of the two problems (Feferman–Vaught operations force DD→D; a cross relation with infinitely many rows gives arithmetic); the U rows are governed by recovery of the inputs (two-out-of-three; linear-subspace law for symmetric difference); undecidability is lost only through six mechanisms (collapse, complementarity, saturation, quotient, domination, finite-basis collapse). Includes a table of about thirty operations on sets, theories, logics, groups, rings, languages and constraint languages, the classification of the 27 symmetric tables, ignition and extinction numbers, six refuted candidate laws and the open cells (tensor and compositum DD→U). Packages: DecidabilityTruthTablesOfOperations, CompositionTheoremsAndTheTableForTheories, DecidabilityTablesForRingOperations, IgnitionAndExtinctionNumbers. Informal, not independently audited.
 <!-- decidability-truth-tables-index:end -->
+
+
+<!-- flat-class-escape-for-weil-witnesses:start -->
+- [FlatClassEscapeForWeilWitnesses](FlatClassEscapeForWeilWitnesses/) — Off a proper closed set, bounded Weil witnesses on the CM isogeny class must be flat-class and not divisor products, so Hermitian-lattice reduction cannot prove the uniform bound.
+<!-- flat-class-escape-for-weil-witnesses:end -->
