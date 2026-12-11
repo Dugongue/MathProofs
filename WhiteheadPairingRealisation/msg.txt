@@ -1,0 +1,5 @@
+Add WhiteheadPairingRealisation: exact integral realisation of Whitehead pairings
+
+Every nonzero bilinear map is the first Whitehead pairing of an explicit finite 8-complex and of a closed smooth 16-manifold; explicit number-ring targets for every order of every number field (Manin, Section 8); degree triviality and a frame-based finer invariant.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
