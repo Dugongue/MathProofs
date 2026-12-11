@@ -1588,3 +1588,8 @@ Index of ten law packages on how the structure of operations fixes decidability 
 <!-- minimal-collinearity-forcing-gadgets:start -->
 **MinimalCollinearityForcingGadgets** — The smallest configuration of declared 3-point lines that forces three points to be collinear in every faithful realisation is the Pappus gadget: 6 new points and 8 lines, versus 7 and 9 for Desargues. It works over every field. In characteristic ≠ 2 no gadget has fewer than 6 new points or fewer than 8 lines. In characteristic 2 the Fano quadrangle (4 points, 6 lines) is optimal. A better triple schedule lowers the concurrence-wall line size at point-degree 3 from 8 to 7. Also corrects a characteristic-2 slip in the doubling step of the wall's size estimate. Informal, not independently audited.
 <!-- minimal-collinearity-forcing-gadgets:end -->
+
+
+<!-- field-classification-of-the-concurrence-wall-at-three:start -->
+**FieldClassificationOfTheConcurrenceWallAtThree** — Field-by-field status of realisability for configurations with every point on exactly 3 lines: decidable (HN-equivalent) over algebraically closed fields and C(t), ER-complete over R and R(t), Sigma^0_1-complete over Q, Q(t) and totally real fields, decidable over Q_p, Q_p(t), F_q((t)) and Q^tr, open over F_q(t); over PAC fields it is Turing-equivalent to the set of integer polynomials with a root (every degree occurs); exact-degree-3 configurations classify infinite algebraic fields up to isomorphism; over a fixed finite field the problem is finite while Th_E(F_q) is NP-complete. Corrects the source's size remark in characteristic 2 (repaired by flattening) and two neighbouring lemmas. Informal, not independently audited.
+<!-- field-classification-of-the-concurrence-wall-at-three:end -->

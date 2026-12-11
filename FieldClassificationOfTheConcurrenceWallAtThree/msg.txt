@@ -1,0 +1,11 @@
+Add FieldClassificationOfTheConcurrenceWallAtThree
+
+Classify the point-degree-3 concurrence wall over concrete fields: rational
+function fields, ample, PAC, algebraic, henselian and finite fields, and
+characteristics 2 and 3. Record shifts against H10 with parameters and the
+finite-field breakdown. Repair the characteristic-2 doubling step and the
+polynomial-size claim of the source by flattening; correct the non-Pappus
+remark of BoundedDegreeConcurrenceUniversality and the number-field case of
+RelativeConcurrenceWallEveryField Lemma 5.1. Informal, not independently audited.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
