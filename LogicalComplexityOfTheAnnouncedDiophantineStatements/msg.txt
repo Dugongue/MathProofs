@@ -1,0 +1,9 @@
+Add LogicalComplexityOfTheAnnouncedDiophantineStatements
+
+Face-value logical complexity of announced statements 1-4, 11, 23, 25, 28,
+32-34, 36-38: Pi01 core (analytic trio via argument principle, explicit
+counts), Pi03 qualitative clauses (28 because hereditary general type is
+Pi02), Brody clause Sigma11, sector packing Pi11; conjunction absolute
+(Mostowski). Unconditional.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

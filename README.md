@@ -2728,3 +2728,8 @@ A topological test of the full-gate law. For a closed oriented 3-manifold M, pre
 <!-- universal-theory-of-free-nilpotent-groups-is-undecidable:start -->
 - [UniversalTheoryOfFreeNilpotentGroupsIsUndecidable](UniversalTheoryOfFreeNilpotentGroupsIsUndecidable/) — Kourovka 1.28: the constant-free existential theory of every free nilpotent group N(c,q), c,q ≥ 2, is many-one equivalent to H10(Q) (one inequation suffices), so with Bhargava–Burungale its universal theory is Π⁰₁-complete; EIPnc in H(Z) undecidable.
 <!-- universal-theory-of-free-nilpotent-groups-is-undecidable:end -->
+
+
+<!-- logical-complexity-of-the-announced-diophantine-statements:start -->
+- [LogicalComplexityOfTheAnnouncedDiophantineStatements](LogicalComplexityOfTheAnnouncedDiophantineStatements/): upper bounds, at face value, on the arithmetical and projective complexity of the announced statements 1–4, 11, 23, 25, 28, 32–34, 36–38. ERH, Dedekind, Artin, abc over ℚ, effective Roth, the uniform Mordell count, uniform torsion, Serre large image, the field counts and the 421-tower injectivity form a Π⁰₁ core (true if consistent with PA). Qualitative Bombieri–Lang, uniform Bombieri–Lang (hypothesis "hereditarily of general type" is Π⁰₂), Fueter–Pólya and polynomial values are Π⁰₃. Only the Brody clause (Σ¹₁) and sector packing (Π¹₁) leave arithmetic, so the conjunction is absolute between V, L and forcing extensions. Open: decidability of hereditary general type and of Brody hyperbolicity. Informal, not independently audited.
+<!-- logical-complexity-of-the-announced-diophantine-statements:end -->
