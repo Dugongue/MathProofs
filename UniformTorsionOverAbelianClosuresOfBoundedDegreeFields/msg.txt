@@ -1,0 +1,8 @@
+Add UniformTorsionOverAbelianClosuresOfBoundedDegreeFields
+
+Given announced 33 (+20 for computability): #E(K^ab)_tors bounded
+uniformly for non-CM E over degree-<=d fields; torsion points of order N
+have degree >= c(d) N^2. CM and degree-uniform torsion (32) shown not to
+suffice.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
