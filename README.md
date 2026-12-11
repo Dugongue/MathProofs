@@ -2420,3 +2420,8 @@ Because passive optics conserves photon number, simulations only need the n-phot
 <!-- shafarevich-sets-of-curves-counts-and-listing-complexity:start -->
 **[ShafarevichSetsOfCurvesCountsAndListingComplexity](ShafarevichSetsOfCurvesCountsAndListingComplexity/)**: How many genus-g curves over Q have good reduction outside S? Given the announced effective Shafarevich theorem (Alpöge, Dec 2026; proofs not public), at most N_S^{2M·ack(28,g+6)}, M = (8g−7)(4g−3): polynomial in N_S for fixed g, but not elementary in g. Unconditionally, the twists y² = x^{2g+1} − λ give at least (4g+2)^{|S|}/(42(g−1)). Given the announced field counts, the hyperelliptic part (all of genus 2) is at most C_ε N_S^ε. Listing these sets therefore takes exponential time in the input length, up to a log factor. Informal, not independently audited.
 <!-- shafarevich-sets-of-curves-counts-and-listing-complexity:end -->
+
+
+<!-- tamagawa-products-of-elliptic-curves-under-announced-szpiro:start -->
+**[TamagawaProductsOfEllipticCurvesUnderAnnouncedSzpiro](TamagawaProductsOfEllipticCurvesUnderAnnouncedSzpiro/)**: Given the announced explicit Szpiro inequality over Q (Alpöge, Dec 2026; proofs not public), the Tamagawa product of an elliptic curve of conductor N satisfies log c(E) ≤ (log 6 + o(1)) log N/log log N. Unconditionally, quadratic twists of y² = x³ − x reach log 2 · log N/log log N, so the order exp(Θ(log N/log log N)) is sharp. The announced Tamagawa clause follows from the discriminant clause by an elementary lemma, c(E) ≤ (2k)^{2^k}|Δ|^{1/k}. Informal, not independently audited.
+<!-- tamagawa-products-of-elliptic-curves-under-announced-szpiro:end -->

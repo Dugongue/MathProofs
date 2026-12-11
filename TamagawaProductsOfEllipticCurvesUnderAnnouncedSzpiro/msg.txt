@@ -1,0 +1,5 @@
+Add TamagawaProductsOfEllipticCurvesUnderAnnouncedSzpiro
+
+Sharp order exp(Theta(log N / log log N)) for Tamagawa products of elliptic curves over Q given the announced Szpiro inequality (window [log 2, log 6] for the constant); the announced Tamagawa clause is implied by the discriminant clause via c(E) <= (2k)^(2^k) |Delta|^(1/k).
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
