@@ -2040,3 +2040,8 @@ ProjectiveFlagRingsOfWittVectors: Hilbert's tenth problem over the big Witt vect
 
 Because passive optics conserves photon number, simulations only need the n-photon sector, so the coherent cost 2^n halves to 2^{n−1}, and Glynn's formula is optimal there. b₆ = 32 makes Glynn border-optimal at n = 6 even in the product model. In general, b_n = 2^{n−1} is exactly a border Comon question for this one symmetric tensor. Verdict: the dictionary is precise, but the coherent and one-mode ranks were settled in 2026 by others, and the product-model value for n ≥ 7 stays open. Informal.
 <!-- free-state-ranks-of-the-boson-sampling-input:end -->
+
+
+<!-- hidden-fits-index:start -->
+**HiddenFitsIndex**: index of a run testing ten hidden fits between recent results of this repository and stuck classical problems (Steinitz/Grünbaum, Erdős' partial planes, enumeration degrees, Skolem, boson sampling, SL₃(ℤ) membership, Williams' problem, the K3 cone conjecture, tameness, mean-payoff games). Verdicts: one real dictionary (F3), five partial (F1, F2, F5, F7, F10), four failures with informative boundaries (F4, F6, F8, F9). The positive output is decidability and reduction theorems: the Pappian class of partial planes, the Zariski-dense core of SL₃(ℤ) membership, bounded-lag SSE over ℤ₊, and K3 curve configurations at Picard number 3. Informal, not independently audited.
+<!-- hidden-fits-index:end -->

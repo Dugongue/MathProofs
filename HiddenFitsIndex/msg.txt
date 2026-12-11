@@ -1,0 +1,6 @@
+Add HiddenFitsIndex: ten hidden fits, one row each
+
+Index of the hidden-fits run: verdict, best statement and package for
+F1-F10. One real dictionary, five partial, four informative failures.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

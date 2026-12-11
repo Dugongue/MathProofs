@@ -1,0 +1,32 @@
+# Hidden fits: index
+
+Status: **informal, not independently audited.** This is an index of one run that tested ten places where a recent result of this repository might fit a classical problem that is stuck. Each fit got a kill test first, and the literature status of the classical problem was checked. Every package in the table has its own README and Proof.
+
+## Results
+
+| Fit | Classical problem | Verdict | Best statement | Package |
+|---|---|---|---|---|
+| F1 | Steinitz / Grünbaum: (n₃) configurations | fails as stated; partial dichotomy | Th_∃⁰(ℚ)-hardness of (n₃) realisability would refute Grünbaum's conjecture. Conversely, Grünbaum's conjecture makes rational realisability equal to real realisability, hence decidable. Bidegree (≤ 3, ≤ 3) structures have one quadratic closing equation per (n₃) component. They are rational off (n₃), and rationality fails at (4, 3) (Elkies) | SteinitzClosingEquationAndGrunbaumsConjecture |
+| F2 | Erdős: finite embedding of finite partial planes | partial | The stated equivalence is false; the correct one is EQ ⟺ Sat_∃(finite planes) = Sat_∃(all planes). A finite partial plane embeds in a finite Desarguesian plane iff it embeds over some field iff 1 ∉ I_Γ ⊂ ℤ[X], so the Pappian class satisfies EQ and is decidable. Skew-field-realisable partial planes embed in finite translation nets. The André no-go extends to generalized André planes | PartialPlanesInFiniteDesarguesianPlanes |
+| F3 | Enumeration degrees; Eisenträger–Miller–Park–Shlapentokh HTP(R_S) | real, but a dictionary | Subrings of ℚ under existential definability are an exact copy of the enumeration degrees. Totality and cototality have intrinsic ring forms. HTP(R_S) ≤_T S iff S° is Turing-maximal in its e-degree. Both EMPS questions are answered | SubringsOfQAndTheEnumerationDegrees |
+| F4 | Skolem problem | fails (informative no-go) | Exponential unit equations over S-integers define only finite unions of column-uniform cosets. The ℤ[1/p] and real quadratic cells are not blocked by Skolem: their unit fragment is decidable. The 3-term S-unit barrier (rank ≥ 2) and Skolem at order 5 (rank 1) are different corners | UnitEquationsAndTheSkolemProblem |
+| F5 | Boson sampling simulation cost | partial | Four free-state ranks of the n-photon input: product of distinguishable particles = b_n (row-set-multilinear depth-3 size of per_n); one-mode 2^{n−1} (Han); coherent 2^n (Reardon-Smith); Gaussian ≤ 2^{⌈n/2⌉}. Passive optics needs only the n-sector, where Glynn is optimal. b₆ = 32 makes Glynn border-optimal at n = 6 | FreeStateRanksOfTheBosonSamplingInput |
+| F6 | Subgroup membership in SL₃(ℤ) | fails (with a reduction theorem) | The universal fixed system lives in H₃(ℤ), where rational-subset membership is decidable, so it carries nothing. Membership in SL₃(ℤ) is decidable iff it is decidable on Zariski-dense (thin) subgroups. The centraliser of a non-virtually-solvable subgroup has exponent 2 | SubgroupMembershipInSL3ZAndTheZariskiDenseCore |
+| F7 | Williams' problem (SSE over ℤ₊) | partial | Bounded-lag SSE over ℤ₊ is decidable for essential matrices at every lag, so SSE-ℤ₊ is decidable iff the minimal lag is computably bounded on SE classes. Over ℤ (nonsingular), every lag is decidable modulo integral conjugacy; there is no universality | BoundedLagStrongShiftEquivalence |
+| F8 | Morrison–Kawamata cone conjecture (K3, Sterk) | fails, exact boundary | At Picard number 3, existence of smooth rational curves with a prescribed partial intersection table is decidable: Aut is virtually free, pairs of curves have finitely many orbits for every intersection number, and Diekert–Elder applies. Arbitrary NS classes are universal there (rank law). ρ ≥ 4 reduces to a group problem and is open | SmoothRationalCurveConfigurationsOnK3Surfaces |
+| F9 | Hieronymi–Walsberg tetrachotomy; Grimm's tameness conjecture | fails | "o-minimal defines no infinite discrete set" is trivial and is stated in Grimm's paper. Over the real field an additive trap gives ℤ, hence type C, so nothing new. The additive shadow is Hieronymi's quadratic dichotomy: the multiplier ring of ℤ + ℤa is larger than ℤ iff the structure is tame | none |
+| F10 | Mean-payoff games (falsifier for our laws) | partial (laws survive) | Linear systems over a finitely generated commutative Clifford monoid stay in P even with arbitrary automorphism operators. The first infinite shadow, (ℤ ∪ {−∞}, max) with translations, is MPG-complete. (ℤ; +, max) is NP-complete, so the interface law's P clause holds only for polynomial interfaces | MeanPayoffGamesAndTheOperationLaws |
+
+## Pattern across the run
+
+- **Premises were often wrong.** F2's stated equivalence was false. F4's barrier was not Skolem's. F5's "simulation cost" named the wrong rank. The brainstorm's "interface degree 1" in F10 was a category error. Checking the classical status first paid for itself in every item.
+- **Universality does not transfer into tightly constrained classical objects.** In F1 (one closing equation), F6 (universal system inside a cell with decidable rational membership), F7 (products fully pinned) and F8 (curves have finitely many orbits of pairs, and the group is virtually free), the rank-law or concurrence-wall mechanism lost the free integer parameters it needs. The recurring reason is orbit finiteness plus tame groups: virtually free (F8), nilpotent (F6), or finite data (F7).
+- **What came out positive:** decidability and reduction theorems (F2 Pappian class, F6 Zariski-dense core, F7 bounded lag, F8 Picard number 3), an exact dictionary (F3), and calibrations of our own laws (F10).
+
+## Open cells worth the next run
+
+Grünbaum's conjecture through the type-(D) double covers (F1). Partial spread extension PSE_m (F2). An intrinsic ring operation realising the e-degree join (F3). Product gates and common exponents at unit rank ≥ 2 (F4). b_n for n ≥ 7 (F5). Membership for thin subgroups of SL₃(ℤ) (F6). Computable lag bounds for SSE-ℤ₊ (F7). K3 curve configurations at ρ ≥ 4 (F8). Infinite Clifford shadows with finite operator orbits (F10).
+
+## Credits
+
+Each package credits its sources. The classical problems are due to Steinitz and Grünbaum (F1), Erdős (F2), Eisenträger, Miller, Park and Shlapentokh (F3), Skolem (F4), Aaronson and Arkhipov (F5), the folklore SL₃(ℤ) membership question (F6), Williams (F7), Morrison and Kawamata (F8), Hieronymi and Walsberg, and Grimm (F9), and Gurvich, Karzanov and Khachiyan (F10).
