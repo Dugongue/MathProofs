@@ -1,0 +1,7 @@
+Add LiteralRingCoefficientsParameterFree: literal Remark 7.10(1) = parameter-free H10
+
+Closes the rigid characteristic-0 part of the open subcase of the literal
+reading of Manin's Remark 7.10(1) and reduces the characteristic-p part
+exactly to H10 over a perfect closure; shows dependence on B beyond the image.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
