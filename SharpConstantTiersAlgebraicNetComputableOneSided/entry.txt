@@ -1,0 +1,1 @@
+- [SharpConstantTiersAlgebraicNetComputableOneSided](SharpConstantTiersAlgebraicNetComputableOneSided/) — Sharp constants are algebraic (fixed semialgebraic problems: Thomson E(N), Tammes, log energy), computable with two-sided finite certificates under a merging modulus ((1-2eps)K_G(d) <= K_G(d,N_eps); Werner threshold computable), or only one-sided.

@@ -2773,3 +2773,8 @@ A topological test of the full-gate law. For a closed oriented 3-manifold M, pre
 <!-- corrections-to-linear-shadow-law-for-geometric-decision-problems:start -->
 **CorrectionsToLinearShadowLawForGeometricDecisionProblems** — audit of the three weakest claims of the 2026-12-11 synthesis. (1) The rigid side of the linear-shadow law: the mind-change clause is false for criteria that read the index of the witness lattice (counterexample). It is corrected to three cases: at most one change for monotone criteria, rank M for NS (saturated by Lefschetz (1,1)), rank M + log₂(index) in general. Uniformity of the Noether–Lefschetz jump-set clause is restricted to fixed ρ_gen. The rigidity conjecture L5 is retired as a restatement of Tate / Ш-finiteness. (2) The resolution step of twist universality passes, with Kollár math/0508332 Thm 36 and Poonen 0712.1782 Thm 1.3 opened. (3) The mod-120 congruence for E₈ box counts via unit icosians passes. Informal, not independently audited.
 <!-- corrections-to-linear-shadow-law-for-geometric-decision-problems:end -->
+
+
+<!-- sharp-constant-tiers-algebraic-net-computable-one-sided:start -->
+- [SharpConstantTiersAlgebraicNetComputableOneSided](SharpConstantTiersAlgebraicNetComputableOneSided/) — Sharp constants are algebraic (fixed semialgebraic problems: Thomson E(N), Tammes, log energy), computable with two-sided finite certificates under a merging modulus ((1-2eps)K_G(d) <= K_G(d,N_eps); Werner threshold computable), or only one-sided.
+<!-- sharp-constant-tiers-algebraic-net-computable-one-sided:end -->
