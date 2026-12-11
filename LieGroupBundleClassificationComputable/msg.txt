@@ -1,0 +1,9 @@
+Add LieGroupBundleClassificationComputable: Manin's Corollary 1.1 unconditional
+
+Computable finite models V_m(R^N)/K of BK for every compact group given
+as a tensor stabiliser; principal G-bundle classification, extension and
+isomorphism decidable for connected G; spin/metaplectic via Postnikov
+fibres; oriented spherical fibrations; extension for non-connected G via
+the virtually nilpotent theorem. Informal, not independently audited.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
