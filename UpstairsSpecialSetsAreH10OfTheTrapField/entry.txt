@@ -1,0 +1,1 @@
+- [UpstairsSpecialSetsAreH10OfTheTrapField](UpstairsSpecialSetsAreH10OfTheTrapField/) — General uniformization flip: upstairs special sets of all classical Shimura data (compact Shimura curves included, via a descent trap) and of all semiabelian exponentials encode H10 of an explicit trap field; downstairs decidable iff Andre-Oort/Manin-Mumford is effective.

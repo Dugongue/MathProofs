@@ -1,0 +1,3 @@
+Add UpstairsSpecialSetsAreH10OfTheTrapField: general uniformization flip law with three trap mechanisms
+
+Descent trap: for an anisotropic conic over a totally real field F, CM points y with y+1 also CM cut out a CM splitting field, so F is positive-existentially definable; compact Shimura curves, anisotropic orthogonal and unitary data have Sigma^0_1-complete upstairs theories. Ratio trap: upstairs torsion of a semiabelian G encodes H10(Q), exactly H10(K) for powers of a CM elliptic curve. Downstairs decidability equals effective Andre-Oort/Manin-Mumford (conditional on Hexagon 2612.01192/01220/01229 for Shimura data).

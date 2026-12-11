@@ -2857,3 +2857,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- fidelity-is-orthogonal-to-programmability:start -->
 **FidelityIsOrthogonalToProgrammability** — Retires the fidelity and ghost hierarchies of the Manin / Hexagon programme with a theorem. For every programmable pp-formula φ of any structure (one fixed formula realising every c.e. set) there is a structure with a Mal'tsev polymorphism, hence never programmable, whose problem is equivalent to φ's at fidelity ∞ (identity on witness sets, naturally and effectively): no truncation level detects fixed-instance universality, which is a property of the definable presentation. What the levels do transport: −1 decision and Σ⁰₁-hardness, 0 counting (the Law II rungs), 1 torsor structure (orbit problems are propositions as groupoids; the set count is the stabiliser order, Law V's counting collapse); only the structure (Galois) axis is ever necessary, on the twist-universal family. Ghost ranks placed as frame-relative refutation degree of the order rung and retired. Informal, not independently audited.
 <!-- fidelity-is-orthogonal-to-programmability:end -->
+
+
+<!-- upstairs-special-sets-are-h10-of-the-trap-field:start -->
+- [UpstairsSpecialSetsAreH10OfTheTrapField](UpstairsSpecialSetsAreH10OfTheTrapField/) — General uniformization flip: upstairs special sets of all classical Shimura data (compact Shimura curves included, via a descent trap) and of all semiabelian exponentials encode H10 of an explicit trap field; downstairs decidable iff Andre-Oort/Manin-Mumford is effective.
+<!-- upstairs-special-sets-are-h10-of-the-trap-field:end -->
