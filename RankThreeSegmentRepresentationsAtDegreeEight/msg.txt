@@ -1,0 +1,9 @@
+Add RankThreeSegmentRepresentationsAtDegreeEight
+
+Linear 3-uniform hypergraphs of maximum degree 8: segment representability
+is ER-complete (Sigma^0_1-complete over Q); strict = non-strict for linear
+hypergraphs. Desargues and Pappus forcing survive for segments via
+betweenness lemmas. Credits Dobler-Kobourov-Mondal-Noellenburg
+(arXiv 2411.13985) as prior art for rank 3. Informal, not audited.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
