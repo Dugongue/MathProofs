@@ -1,0 +1,10 @@
+Add BoundedLagStrongShiftEquivalence
+
+Lag-bounded SSE over Z+ is decidable (essential cores commute with
+elementary steps; size and entry-sum propagate as size(D) <= sigma(C),
+sigma(D) <= sigma(C)^2), so Williams' problem is exactly a computable
+lag bound. Over Z, nonsingular case: elementary SSE is a finite lattice
+choice plus an integral conjugacy test, chains descend to nonsingular
+quotients, every fixed lag is decidable; no universality.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
