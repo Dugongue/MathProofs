@@ -1,0 +1,9 @@
+Add TangencySchemesAndTheDerivationUpToScale
+
+Differential fields: tangency-decorated point-line schemes. Point-degree 3 is
+uniformly equivalent to the existential theory of the derivation up to scale;
+the naive analogue for (K,d) fails (C(t) with d/dt vs t d/dt), and a
+derivative relay repairs it. Exponential relays for (C,exp) noted.
+Informal, not independently audited.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

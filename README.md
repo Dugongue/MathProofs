@@ -1664,3 +1664,8 @@ The degree-four construction is not formalised. It enters as an explicit hypothe
 <!-- valued-concurrence-wall-and-neighbour-forcing:start -->
 **ValuedConcurrenceWallAndNeighbourForcing** — Valued-field analogue of the Desargues concurrence wall. Decorate point–line schemes with the Hjelmslev–Klingenberg neighbour relation (same reduction mod the maximal ideal). For every nontrivially valued field, point-degree-3 realisability is uniformly equivalent to Th_∃⁰(K,O). The pin: frame values lie in O exactly when one neighbour relation fails, given three non-neighbour frame points. Point-degree ≤ 2 sees only the completion. So over (ℚ,v_p) it is decidable (equal to ℚ_p) while point-degree 3 is Σ⁰₁-complete; over F_q((t)) every degree is decidable (Anscombe–Fehm). Informal, not independently audited.
 <!-- valued-concurrence-wall-and-neighbour-forcing:end -->
+
+
+<!-- tangency-schemes-and-the-derivation-up-to-scale:start -->
+**TangencySchemesAndTheDerivationUpToScale** — Differential-field analogue of the Desargues concurrence wall, and where the analogy breaks. Decorate point–line schemes with tangency (ŷ·∂x̂ = 0), a self-dual, projectively natural incidence. Point-degree-3 tangency realisability is uniformly equivalent to the existential theory of (K, Rat), Rat(s,z,σ) ⟺ ∂s = σ∂z, i.e. of the derivation up to a multiplier. It is not equivalent to that of (K,∂): (ℂ(t), d/dt) and (ℂ(t), t·d/dt) have identical tangency realisability but differ on ∃u ∂u = 1. So no K-uniform reduction exists. A frame-dependent derivative relay repairs this. Also: with exponential relays, point-degree 3 captures Th_∃⁰(ℂ,exp), which is Σ⁰₁-hard. Informal, not independently audited.
+<!-- tangency-schemes-and-the-derivation-up-to-scale:end -->
