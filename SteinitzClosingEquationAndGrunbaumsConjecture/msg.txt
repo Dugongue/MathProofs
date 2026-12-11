@@ -1,0 +1,11 @@
+Add SteinitzClosingEquationAndGrunbaumsConjecture
+
+Kill test of the fit "concurrence wall at three -> (n3) configurations":
+fails structurally (one closing equation per (n3) component). New:
+dichotomy with Grunbaum's rationality conjecture (universality over Q
+refutes it; the conjecture makes Q-realisability decidable), rationality
+for all bidegree (<=3,<=3) structures off (n3) versus Elkies' failure at
+(4,3), and the Steinitz closing equation as a quadratic, giving a
+double-cover structure of (n3) realisation spaces.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
