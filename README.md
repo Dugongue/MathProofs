@@ -3272,3 +3272,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- waring-rank-of-the-three-by-three-determinant-is-eighteen:start -->
 - [WaringRankOfTheThreeByThreeDeterminantIsEighteen](WaringRankOfTheThreeByThreeDeterminantIsEighteen/) — The 3×3 determinant is a sum of 18 cubes and no fewer: a human proof of the Lean-checked Left to Solve result, so det₃ has rank above border rank (18 > 17) and is harder than perm₃ (≤ 16).
 <!-- waring-rank-of-the-three-by-three-determinant-is-eighteen:end -->
+
+
+<!-- permanent-of-the-inverse-congruences-mod-twenty-four:start -->
+- [PermanentOfTheInverseCongruencesModTwentyFour](PermanentOfTheInverseCongruencesModTwentyFour/) — Audit and proofs for the Lean-settled MathOverflow 513259 congruences: per(B) ≡ 1 mod 4 for every even-diagonal symmetric B of odd determinant, the reduction of the mod-24 law, and a conjectured mod-8 generalization (diagonal ≡ 0 mod 4).
+<!-- permanent-of-the-inverse-congruences-mod-twenty-four:end -->

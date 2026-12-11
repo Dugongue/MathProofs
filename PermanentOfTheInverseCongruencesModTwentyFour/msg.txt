@@ -1,0 +1,5 @@
+Add PermanentOfTheInverseCongruencesModTwentyFour: permanent-of-inverse congruences
+
+Fidelity audit of Left to Solve mo-513259 (faithful, Lean-proved). Human proofs of the mod-3 inversion invariance and of per(B) = 1 mod 4 for even-diagonal symmetric B with odd det; reduction of the mod-24 law; face expansion for mod 8; Conjecture E with exhaustive checks.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

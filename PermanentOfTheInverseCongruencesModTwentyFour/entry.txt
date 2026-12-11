@@ -1,0 +1,1 @@
+- [PermanentOfTheInverseCongruencesModTwentyFour](PermanentOfTheInverseCongruencesModTwentyFour/) — Audit and proofs for the Lean-settled MathOverflow 513259 congruences: per(B) ≡ 1 mod 4 for every even-diagonal symmetric B of odd determinant, the reduction of the mod-24 law, and a conjectured mod-8 generalization (diagonal ≡ 0 mod 4).
