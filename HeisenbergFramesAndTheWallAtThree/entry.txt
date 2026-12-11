@@ -1,0 +1,1 @@
+**HeisenbergFramesAndTheWallAtThree** (informal, unaudited). Exact group analogue of the Desargues theorem: for frame schemes over the Heisenberg group H3(K), K infinite with char != 2, dart degree <= 2 is polynomial-time, and degree 3 is equivalent to the parameter-free existential theory of K itself. Same field, same wall at 3. Over Q: Sigma^0_1-complete; over R: ER-complete.

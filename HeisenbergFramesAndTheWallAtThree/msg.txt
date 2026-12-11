@@ -1,0 +1,5 @@
+Add HeisenbergFramesAndTheWallAtThree: H3(K) frames, degree 2 in P, degree 3 equivalent to Th_E(K)
+
+Mal'cev interpretation made existential, plus irreducibility of surface-group representation varieties into H3(K). Informal, not independently audited.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

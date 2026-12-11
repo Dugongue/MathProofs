@@ -1729,3 +1729,8 @@ The degree-four construction is not formalised. It enters as an explicit hypothe
 <!-- frame-schemes-and-the-existential-theory-of-agroup:start -->
 **FrameSchemesAndTheExistentialTheoryOfAGroup** (informal, unaudited). Group analogue of the Desargues concurrence wall: in the Dowling geometry of a group G, with points on prescribed sides and declared transversal lines, faithful realisability with every point in at most 3 declared lines is polynomial-time equivalent to the conjunctive existential theory of G, for every group G. Degree 1 is trivial over infinite G, and degree 2 is the surface-group fragment. Finite groups: NP-complete iff |G| >= 3. Torsion-free abelian: P.
 <!-- frame-schemes-and-the-existential-theory-of-agroup:end -->
+
+
+<!-- heisenberg-frames-and-the-wall-at-three:start -->
+**HeisenbergFramesAndTheWallAtThree** (informal, unaudited). Exact group analogue of the Desargues theorem: for frame schemes over the Heisenberg group H3(K), K infinite with char != 2, dart degree <= 2 is polynomial-time, and degree 3 is equivalent to the parameter-free existential theory of K itself. Same field, same wall at 3. Over Q: Sigma^0_1-complete; over R: ER-complete.
+<!-- heisenberg-frames-and-the-wall-at-three:end -->
