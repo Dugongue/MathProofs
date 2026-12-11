@@ -1,0 +1,5 @@
+Add FidelityHierarchyOfReductionsIndex: index of the fidelity hierarchy study
+
+Index of eight packages on ranking reductions by preserved truncation level, with verdict.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

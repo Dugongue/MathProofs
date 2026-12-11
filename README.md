@@ -1954,3 +1954,8 @@ ProjectiveFlagRingsOfWittVectors: Hilbert's tenth problem over the big Witt vect
 <!-- fidelity-reducibility-arithmetical-complexity-and-blindness:start -->
 **FidelityReducibilityArithmeticalComplexityAndBlindness** — Computability of reductions that preserve n-truncated solution spaces: n-equivalence of finite simplicial sets is Σ⁰₁ (undecidable for n ≥ 1); for finite-type problems fidelity-n reducibility is exactly inclusion of n-spectra, pointwise = effective, Π⁰₂-complete, with degree lattice L(E_n) (level 0 ≅ c.e. sets, level 1 not); for c.e. presentations pointwise fidelity ∞ does not give effective fidelity 0; MRDP is fidelity −1 and the single-fold conjecture is exactly the fidelity-0 upgrade; a general certification–discrimination blindness theorem containing the Andrews–Curtis tier-blindness. Informal, not independently audited.
 <!-- fidelity-reducibility-arithmetical-complexity-and-blindness:end -->
+
+
+<!-- fidelity-hierarchy-of-reductions-index:start -->
+**FidelityHierarchyOfReductionsIndex** — Index of a study ranking reductions by how much of the solution space they preserve (fidelity n = n-truncation, with a structure axis). Foundations (definitions are a renaming of fibrewise truncation; finite-type collapse to spectrum inclusion; conservation, blindness, natural separations) plus four test cases: Williams' problem, Andrews–Curtis, inverse Galois via Hurwitz spaces, Skolem and hyperfiniteness. Verdict: a useful classifier and no-go generator, not a solver; no open problem solved. Informal, not independently audited.
+<!-- fidelity-hierarchy-of-reductions-index:end -->
