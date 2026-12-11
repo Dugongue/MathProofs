@@ -1,0 +1,8 @@
+Add RankThreeReachabilityNeedsZeroTestsForProductsOfLogarithms
+
+Goel's Lemma 6.1 has no rank-three analogue (Koszul pencil, irrational span,
+non-semialgebraic near surfaces); deciding OMR_5 for diag(2,3,5)+I_15 would give
+zero recognition for sums of three products of logarithms. Unconditional.
+Informal, not audited.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
