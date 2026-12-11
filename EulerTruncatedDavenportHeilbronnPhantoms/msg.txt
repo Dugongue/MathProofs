@@ -1,0 +1,3 @@
+Add EulerTruncatedDavenportHeilbronnPhantoms: RH phantoms with functional equation and exact Euler factors below the least non-residue; Burgess ceiling
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
