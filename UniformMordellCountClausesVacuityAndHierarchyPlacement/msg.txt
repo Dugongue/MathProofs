@@ -1,0 +1,5 @@
+Add UniformMordellCountClausesVacuityAndHierarchyPlacement
+
+The announced strong Caporaso-Harris-Mazur clause is vacuous below degree ack(18,g+4)-g-5 given the announced count; correction of an earlier exceptional-fibre statement (empty set); non-vacuity over huge multiquadratic fields; redundancy and non-primitive-recursiveness of the non-sharp count; Grzegorczyk placement of all curve constants.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
