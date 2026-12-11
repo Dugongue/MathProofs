@@ -1,0 +1,1 @@
+- [CrossingFreeLineRepresentationIsExistsRComplete](CrossingFreeLineRepresentationIsExistsRComplete/) — Crossing-free line representability of hypergraphs (open problem of Dobler–Kobourov–Mondal–Nöllenburg) is ∃ℝ-complete, via the dual of a rank-3 matroid; the rational version is undecidable.

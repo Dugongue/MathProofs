@@ -1,0 +1,10 @@
+Add CrossingFreeLineRepresentationIsExistsRComplete: crossing-free line representations of hypergraphs are ∃ℝ-complete
+
+Answers the first open problem in §7 of Dobler–Kobourov–Mondal–Nöllenburg
+(arXiv 2411.13985). Projective duality turns a simple rank-3 matroid into a
+pairwise intersecting linear hypergraph, whose line representations are
+automatically crossing-free, so Kim–de Mesmay–Miltzow hardness transfers.
+Over the rationals the problem is undecidable (Sturmfels; Bhargava–Burungale).
+Written proof, not independently audited.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
