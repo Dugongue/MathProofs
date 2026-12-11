@@ -1,0 +1,10 @@
+Add PrimePowerLevelGaloisImagesAndAtkinLehnerQuotientsUniformly
+
+Given announced 33 + 23 jointly: Borel and (normaliser of) split Cartan
+levels ell^k uniformly bounded over degree-d fields (split Cartan ->
+explicit cyclic ell^{2k}-isogeny); X_split(ell^k), X_split^+(ell^k), X_0^+(N)
+exceptional levels explicit; over Q the exceptional levels of X_0^+(N) form
+a finite set. Unconditional: the method provably stops at non-split and
+ramified Cartan levels for small ell.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
