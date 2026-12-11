@@ -1,0 +1,1 @@
+- [NewHexagonWorksGeneralLawsRoundTwoIndex](NewHexagonWorksGeneralLawsRoundTwoIndex/) — round 2 of laws from Hexagon 2612.01193–01270: general uniformization flip law via trap fields (7), pure pairs ⇔ log-rank (6), graph of j defines Z (6)

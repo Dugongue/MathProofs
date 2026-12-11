@@ -2877,3 +2877,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- remaining-manin-areas-under-the-fundamental-laws:start -->
 **RemainingManinAreasUnderTheFundamentalLaws** — Places the areas the first synthesis of the Manin / Hexagon programme left out (VP vs VNP, TI/GI, uniformity, abc/Vojta, K₀(Var)/F₁, Schanuel, Hexagon papers) under the fundamental laws, row by row as corollary, placement or outside. New: (A) a uniformity trap — by Kleene's recursion theorem and the Dimitrov–Gao–Habegger bound #C(F) ≤ c(g,d)^{1+rank}, along any computable family of genus-g curves whose rational-point counts realise every finite c.e. set, Jacobian ranks are not bounded by any computable function, so uniform bounds push universality into the linear shadow rather than forming a separate law; (B) ℂ with exp, sin or cos is programmable by the trap move on the kernel, while no o-minimal expansion of ℝ is, so Schanuel's conjecture can only matter through zero recognition; (C) toric (binomial) existential problems over any field are never fixed-instance universal. 𝔹[ℤ] left as an open test of gate necessity. Informal, not independently audited.
 <!-- remaining-manin-areas-under-the-fundamental-laws:end -->
+
+
+<!-- new-hexagon-works-general-laws-round-two-index:start -->
+- [NewHexagonWorksGeneralLawsRoundTwoIndex](NewHexagonWorksGeneralLawsRoundTwoIndex/) — round 2 of laws from Hexagon 2612.01193–01270: general uniformization flip law via trap fields (7), pure pairs ⇔ log-rank (6), graph of j defines Z (6)
+<!-- new-hexagon-works-general-laws-round-two-index:end -->
