@@ -1,0 +1,10 @@
+Add FixedDegreeDimensionFreeInequalities: one fixed degree suffices for undecidability of dimension-free symmetric and trace inequalities
+
+Freezes the degree in the Debus-Schabert encoding (arXiv:2611.16690) and
+uses Sun's universal pair (4,47) (arXiv:2609.01594): membership in the
+dimension-free cones Ineq^all_1576, Ineq^psd_788 and the separable
+trace-invariant cone of degree 788 is Pi^0_1-complete; witness dimension is
+not computably bounded; fixed degree and generators p_2..p_42 together;
+decidable low end and a half-degree reduction. Informal, not audited.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

@@ -2090,3 +2090,8 @@ Because passive optics conserves photon number, simulations only need the n-phot
 <!-- free-generation-of-braids-and-the-four-strand-wall:start -->
 **FreeGenerationOfBraidsAndTheFourStrandWall**: Neumann's free generation question (Kourovka 19.60) for braids, by crossing Yang–Zhang (arXiv:2612.10525) with Kazachkov's pentagon membership theorem (arXiv:2611.37215). Deciding whether finitely many braids freely generate a free group is decidable in B_n for n ≤ 3 and co-c.e.-complete for n ≥ 4. Already for two braids it is co-c.e.-complete in B_N for large N. Subgroup membership in B_4 is undecidable, a case Gray–Nyberg-Brodda list as open. The same holds for Mod(S) with 3g−3+p ≥ 2, for Aut(F_n), and for tuples in SL_10(ℤ). Informal, not independently audited.
 <!-- free-generation-of-braids-and-the-four-strand-wall:end -->
+
+
+<!-- fixed-degree-dimension-free-inequalities:start -->
+**[FixedDegreeDimensionFreeInequalities](FixedDegreeDimensionFreeInequalities/)** — Debus–Schabert (arXiv:2611.16690) proved that nonnegativity of symmetric functions in all dimensions is undecidable, with degree growing along the instances. Freezing the degree in their encoding and feeding it Sun's universal pair (4,47) (arXiv:2609.01594) shows that one fixed cone is already Π⁰₁-complete: dimension-free inequalities of degree 1576 on Hermitian matrices, and degree 788 on psd matrices and on separable states (moments of the partial transpose). The dimension in which a violation first appears is not computably bounded. Degrees ≤ 3 are decidable, and degree D reduces to lattice points of open semialgebraic sets in ℝ^{⌊D/2⌋}. Informal, not independently audited.
+<!-- fixed-degree-dimension-free-inequalities:end -->
