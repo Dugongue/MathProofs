@@ -1,0 +1,1 @@
+- [BusyBeaverRowsForWeakArithmeticsDropTo141AssumingOnlyConPA](BusyBeaverRowsForWeakArithmeticsDropTo141AssumingOnlyConPA/) — The EFA, SEFA, PRA and Q rows of the BB independence table get 141 assuming only Con(PA) and Z gets 159 assuming Con(ZF); an equiconsistency barrier shows no unconditional row can be lowered by machine transfer.

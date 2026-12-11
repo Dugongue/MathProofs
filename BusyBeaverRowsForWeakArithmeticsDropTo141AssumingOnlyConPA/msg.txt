@@ -1,0 +1,9 @@
+Add BusyBeaverRowsForWeakArithmeticsDropTo141AssumingOnlyConPA: conditional BB rows and a transfer barrier
+
+Inclusion transfer from PA141/ZF159: EFA, SEFA, PRA, Q rows get 141 assuming
+Con(PA) (new Pareto point vs 132/Con(NF)); Z gets 159 assuming Con(ZF).
+Barrier: a T'-machine witnesses row T only if neither proves the other's
+consistency, so no unconditional row moves by transfer. Written proof, not
+independently audited.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

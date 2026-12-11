@@ -3152,3 +3152,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- solved-conjectures-crossover-index:start -->
 - [SolvedConjecturesCrossoverIndex](SolvedConjecturesCrossoverIndex/) — Four crossovers of the solved-conjectures collection with Manin 7.2: lonely-runner minimum computable, p-Jordan exponent spectrum, gp-orientation NP/#P-completeness, perturbed quadratic sets m-primitive
 <!-- solved-conjectures-crossover-index:end -->
+
+
+<!-- busy-beaver-rows-for-weak-arithmetics-drop-to141-assuming-only-con-pa:start -->
+- [BusyBeaverRowsForWeakArithmeticsDropTo141AssumingOnlyConPA](BusyBeaverRowsForWeakArithmeticsDropTo141AssumingOnlyConPA/) — The EFA, SEFA, PRA and Q rows of the BB independence table get 141 assuming only Con(PA) and Z gets 159 assuming Con(ZF); an equiconsistency barrier shows no unconditional row can be lowered by machine transfer.
+<!-- busy-beaver-rows-for-weak-arithmetics-drop-to141-assuming-only-con-pa:end -->
