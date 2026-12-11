@@ -1,0 +1,7 @@
+Add UniformDegreeRationalUndecidabilityWithTwentySevenUnknowns: uniform-degree rows 47-50 drop to 27-30
+
+The direct-index transfers (4k+7..4k+10) applied to the Sun-Xie five-integer source (k=5)
+instead of k=10; explicit (specified) family at 29; typecheck: Sun 27 is not a uniform-degree
+family. Written proof, not independently audited; retained premises inherited.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

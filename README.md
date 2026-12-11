@@ -3167,3 +3167,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- conic-fibrations-cannot-define-the-integers-over-q:start -->
 - [ConicFibrationsCannotDefineTheIntegersOverQ](ConicFibrationsCannotDefineTheIntegersOverQ/) — ℤ is not a thin set plus finitely many conic-bundle solvability sets, so a two-unknown Diophantine definition of ℤ over ℚ needs a genus ≥ 1 fibration and degree ≥ 3 in the unknowns; no record row changes.
 <!-- conic-fibrations-cannot-define-the-integers-over-q:end -->
+
+
+<!-- uniform-degree-rational-undecidability-with-twenty-seven-unknowns:start -->
+- [UniformDegreeRationalUndecidabilityWithTwentySevenUnknowns](UniformDegreeRationalUndecidabilityWithTwentySevenUnknowns/) — The ZQ project uniform-degree undecidability rows 47/48/49/50 drop to 27/28/29/30 with the Sun-Xie five-integer source; explicit family at 29; Sun 27 has instance-dependent degree.
+<!-- uniform-degree-rational-undecidability-with-twenty-seven-unknowns:end -->

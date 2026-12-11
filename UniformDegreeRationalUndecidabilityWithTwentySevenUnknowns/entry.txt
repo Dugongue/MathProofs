@@ -1,0 +1,1 @@
+- [UniformDegreeRationalUndecidabilityWithTwentySevenUnknowns](UniformDegreeRationalUndecidabilityWithTwentySevenUnknowns/) — The ZQ project uniform-degree undecidability rows 47/48/49/50 drop to 27/28/29/30 with the Sun-Xie five-integer source; explicit family at 29; Sun 27 has instance-dependent degree.
