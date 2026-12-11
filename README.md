@@ -3177,3 +3177,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- alpoge-inputs-imply-the-odd-mass-hypotheses:start -->
 - [AlpogeInputsImplyTheOddMassHypotheses](AlpogeInputsImplyTheOddMassHypotheses/) — Abc over Q(sqrt2) implies SD, OM and WM, and ordinary abc implies LT6, so every auxiliary-hypothesis row of the ZQ records holds under Alpöge's inputs and is dominated by 11/43/33; no count moves.
 <!-- alpoge-inputs-imply-the-odd-mass-hypotheses:end -->
+
+
+<!-- diophantine-and-busy-beaver-record-counts-index:start -->
+- [DiophantineAndBusyBeaverRecordCountsIndex](DiophantineAndBusyBeaverRecordCountsIndex/) — index: our counts against the ℤℚ Diophantine Project and bbchallenge tables; H10(ℚ) under abc 36 → 22, uniform-degree transfers 47 → 27, explicit independent equations with 5 unknowns over ℤ
+<!-- diophantine-and-busy-beaver-record-counts-index:end -->

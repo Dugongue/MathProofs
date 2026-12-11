@@ -1,0 +1,7 @@
+Add DiophantineAndBusyBeaverRecordCountsIndex: our counts against the recorded tables
+
+Compares six results with the record tables of the ZQ Diophantine
+Project and the bbchallenge wiki: which counts move, which do not, and
+what is open.
+
+Co-Authored-By: Claude Fable 5.2 <noreply@anthropic.com>

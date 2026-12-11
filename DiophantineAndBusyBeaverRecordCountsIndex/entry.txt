@@ -1,0 +1,1 @@
+- [DiophantineAndBusyBeaverRecordCountsIndex](DiophantineAndBusyBeaverRecordCountsIndex/) — index: our counts against the ℤℚ Diophantine Project and bbchallenge tables; H10(ℚ) under abc 36 → 22, uniform-degree transfers 47 → 27, explicit independent equations with 5 unknowns over ℤ
