@@ -1,0 +1,8 @@
+Add OneCertificateForAllRelationsGivesUnconditionalUnknownCountOverQ: multi-relation BB certificate, HTP_14521(Q) undecidable from BB alone
+
+One Bhargava-Burungale local certificate with (f+1)-tuples tests any integer
+polynomial relation among f elliptic indices; unknown count 4f+2+(2f+3)(48f+51),
+independent of degree. Gives 14521 (Sun 2021), 3805 (Sun-Xie). Prior counts
+26/27 (Sun) rest on preprint inputs; not a record. Written proof, not audited.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

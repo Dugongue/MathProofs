@@ -1,0 +1,1 @@
+- [OneCertificateForAllRelationsGivesUnconditionalUnknownCountOverQ](OneCertificateForAllRelationsGivesUnconditionalUnknownCountOverQ/) — One Bhargava–Burungale certificate checks every index relation at once; HTP_14521(Q) undecidable from BB plus Sun 2021 only (not a record: Sun has 27 conditionally).

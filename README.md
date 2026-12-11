@@ -2748,3 +2748,8 @@ A topological test of the full-gate law. For a closed oriented 3-manifold M, pre
 <!-- crossing-free-line-representation-is-exists-rcomplete:start -->
 - [CrossingFreeLineRepresentationIsExistsRComplete](CrossingFreeLineRepresentationIsExistsRComplete/) — Crossing-free line representability of hypergraphs (open problem of Dobler–Kobourov–Mondal–Nöllenburg) is ∃ℝ-complete, via the dual of a rank-3 matroid; the rational version is undecidable.
 <!-- crossing-free-line-representation-is-exists-rcomplete:end -->
+
+
+<!-- one-certificate-for-all-relations-gives-unconditional-unknown-count-over-q:start -->
+- [OneCertificateForAllRelationsGivesUnconditionalUnknownCountOverQ](OneCertificateForAllRelationsGivesUnconditionalUnknownCountOverQ/) — One Bhargava–Burungale certificate checks every index relation at once; HTP_14521(Q) undecidable from BB plus Sun 2021 only (not a record: Sun has 27 conditionally).
+<!-- one-certificate-for-all-relations-gives-unconditional-unknown-count-over-q:end -->
