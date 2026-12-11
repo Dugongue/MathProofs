@@ -2110,3 +2110,8 @@ Because passive optics conserves photon number, simulations only need the n-phot
 <!-- diagonal-systems-in-general-position-are-decidable:start -->
 - [DiagonalSystemsInGeneralPositionAreDecidable](DiagonalSystemsInGeneralPositionAreDecidable/) — A system of R diagonal degree-k equations whose columns contain 2k+1 disjoint nonsingular R-blocks satisfies a strict Hasse principle with an explicit finite prime set, so strict integral solvability is decidable (via Hypothesis K*, Hexagon 2612.01182; unconditional for k = 2).
 <!-- diagonal-systems-in-general-position-are-decidable:end -->
+
+
+<!-- hilbert-tenth-over-perfect-closures-and-genus-zero-towers:start -->
+- [Hilbert's tenth problem over perfect closures and genus-zero towers](HilbertTenthOverPerfectClosuresAndGenusZeroTowers/README.md). From Fehm's uniform existential definition of 𝔽_q[u] in 𝔽_q(t) (arXiv 2612.11560, Theorem 1.1): in every field of characteristic p all of whose finitely generated subfields have genus 0 (perfect closures, radical and Artin–Schreier towers, maximal genus-zero extensions), L[u] is defined by the same formula, so the existential theory with a parameter is undecidable. This settles H10 over 𝔽_q(t)^perf in every characteristic, with and without the parameter t, and over 𝔽̄_p(t)^perf with t; the algebraic closure stays decidable. Informal, modulo Fehm's Theorem 1.1.
+<!-- hilbert-tenth-over-perfect-closures-and-genus-zero-towers:end -->

@@ -1,0 +1,12 @@
+Add HilbertTenthOverPerfectClosuresAndGenusZeroTowers
+
+Fehm's uniform existential definition of F_q[u] in F_q(t) (arXiv 2612.11560,
+Theorem 1.1) passes to every directed union of rational function fields
+(genus-zero fields). Consequences: H10 over the perfect closure of F_q(t) is
+undecidable in every characteristic, with and without the parameter t; the
+existential theory of Fbar_p(t)^perf with t is undecidable; the same holds for
+radical, Artin-Schreier and iterated-preimage towers and for maximal genus-zero
+extensions. Settles the field case left open in three earlier packages.
+Informal, not independently audited; modulo Fehm's Theorem 1.1.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
