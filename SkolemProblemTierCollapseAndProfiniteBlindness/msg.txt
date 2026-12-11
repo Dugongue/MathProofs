@@ -1,0 +1,5 @@
+Add SkolemProblemTierCollapseAndProfiniteBlindness
+
+Skolem problem: tier collapse (decide = count = locate), the lax p-adic bridge, profinite and geometric blindness no-go. Informal, not independently audited.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
