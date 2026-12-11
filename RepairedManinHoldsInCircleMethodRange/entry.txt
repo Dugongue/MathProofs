@@ -1,0 +1,1 @@
+- [RepairedManinHoldsInCircleMethodRange](RepairedManinHoldsInCircleMethodRange/) — The repaired Lean Manin statement (n ≥ 2, finite Gs, ρ = rank Pic) holds for every smooth Fano hypersurface with n ≥ (d−1)2^d, with c = 𝔖J/(2ζ(n+1−d)), and down to n ≥ 9 (cubics) / 29 (quartics) via a weighted-to-box transfer lemma; explicit open-region table.

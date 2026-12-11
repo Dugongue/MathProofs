@@ -3292,3 +3292,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- left-to-solve-solved-items-crossed-with-our-work:start -->
 - [LeftToSolveSolvedItemsCrossedWithOurWork](LeftToSolveSolvedItemsCrossedWithOurWork/) — Index of ten packages auditing 34 Left to Solve solved items against our work: Manin disproof mistranslated, Waring rank of det3 = 18 confirmed, several logic and abc items vacuous or weakened.
 <!-- left-to-solve-solved-items-crossed-with-our-work:end -->
+
+
+<!-- repaired-manin-holds-in-circle-method-range:start -->
+- [RepairedManinHoldsInCircleMethodRange](RepairedManinHoldsInCircleMethodRange/) — The repaired Lean Manin statement (n ≥ 2, finite Gs, ρ = rank Pic) holds for every smooth Fano hypersurface with n ≥ (d−1)2^d, with c = 𝔖J/(2ζ(n+1−d)), and down to n ≥ 9 (cubics) / 29 (quartics) via a weighted-to-box transfer lemma; explicit open-region table.
+<!-- repaired-manin-holds-in-circle-method-range:end -->

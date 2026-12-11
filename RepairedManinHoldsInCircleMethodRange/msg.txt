@@ -1,0 +1,8 @@
+Add RepairedManinHoldsInCircleMethodRange: repaired Manin statement proved in the Birch range, open region tabulated
+
+Theorem A: RM-strict for all F with d >= 3, n >= (d-1)2^d (Birch + Mobius + Lefschetz + Peyre).
+Lemma C: weighted asymptotics near real points imply the sharp max-norm box count; extends to
+Heath-Brown (cubics n >= 9), Marmon-Vishe (quartics n >= 29), Diao-Wurzinger (d >= 5), modulo a stated weight-generality hypothesis.
+Written proof, not independently audited.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
