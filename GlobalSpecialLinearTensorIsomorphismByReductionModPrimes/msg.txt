@@ -1,0 +1,3 @@
+Add GlobalSpecialLinearTensorIsomorphismByReductionModPrimes: density of detecting places for the TI_SL charge, finite-field-to-global transfer of OQ 1.9 on the rigid core (function fields unconditional, number fields under GRH), explicit Grunwald-Wang pairs over Q and Q(sqrt 7); OQ 1.9 still open
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
