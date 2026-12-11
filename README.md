@@ -2586,3 +2586,8 @@ Index of a systematic transfer of the Manin programme's result families to ellip
 <!-- manin-rational-homotopy-open-problems-index:start -->
 **[ManinRationalHomotopyOpenProblemsIndex](ManinRationalHomotopyOpenProblemsIndex/)**: index of every open problem, question and hedged claim in F. Manin, "Rational homotopy type and computability" (arXiv:2007.10632), with section numbers and current status. Settled: the converse of Theorem A, nilpotent targets, the critical-dimension description, Conjecture 7.2, Denef-Lipshitz (Koymans-Pagano), the number-ring targets of §8, and errata to Lemma 3.4 and §6.3. Also: unconditional Corollary 1.1 for connected G, Theorem A complexity (NP-complete for fixed d ≥ 3), undecidable existence of complex structures. Still open: the twisted fibrewise hard side, the literal Remark 7.10(1) in characteristic p (H10 over a perfect closure), H10(K) for K not totally real (the same as Conjecture 7.2 over Q for B_{O_K}), and exact unknown counts. Includes a ranking of this series' packages.
 <!-- manin-rational-homotopy-open-problems-index:end -->
+
+
+<!-- rank-bounds-transfer-to-colouring-and-pure-pairs:start -->
+- [RankBoundsTransferToColouringAndPurePairs](RankBoundsTransferToColouringAndPurePairs/) — any rank-to-protocol bound transfers losslessly to colouring, pure pairs and Fourier sparsity; with Hexagon 2612.01226, log χ(G) = O(r^{1/3} log⁷ r) for adjacency rank r
+<!-- rank-bounds-transfer-to-colouring-and-pure-pairs:end -->
