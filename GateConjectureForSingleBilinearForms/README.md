@@ -50,7 +50,7 @@ So, apart from the one cell noted in §5:
 
 **Corollary 5 (no output addition needed).** In this class a universal interface never needs the output sort ℤ or its addition. The output addition of the full gate is always *manufactured*. With rank ≥ 3 it comes from the third coordinate; with rank 2 it comes from an input addition. This is the mechanism Conjecture G asserts in general.
 
-**Corollary 6 (exact degree).** For each form interface, the pp-theory with parameters is either decidable or many-one equivalent to H10(ℤ). No intermediate c.e. degree occurs. This is in contrast with ℤ[1/S]-modules, which realise every degree (UniversalityLadderAndTheIndependenceProperty).
+**Corollary 6 (exact degree).** For each form interface outside the open cell (rank 2, no addition, constant vectors allowed; see §5), the pp-theory with parameters is either decidable or many-one equivalent to H10(ℤ). No intermediate c.e. degree occurs. This is in contrast with ℤ[1/S]-modules, which realise every degree (UniversalityLadderAndTheIndependenceProperty).
 
 ## 5. What is not proved
 
@@ -61,6 +61,7 @@ So, apart from the one cell noted in §5:
 ## 6. Prior art
 
 - Rank-three matrix completion is undecidable over every pair of commutative rings: Y. Shitov, arXiv 1611.01559. Theorem 1 is in the same spirit (the coordinates of unknown vectors become ring variables). The new points are the "every integral form" version without row/column independence, the pp-interpretation of the ring itself, and the shift by one addition.
+- The determinant trick of Theorem 2 (c = ab ⇔ det((1,a),(b,c)) = 0, the product read off a 2×2 determinant with one input addition) is A. I. Mal'cev's interpretation of the ring ℤ in the Heisenberg group, where the commutator is a determinant (A. I. Mal'cev, "On a correspondence between rings and groups", 1960). Theorem 2 is that construction transported to bilinear forms.
 - Equations in the Heisenberg group, and in non-virtually-abelian f.g. nilpotent groups, are undecidable: M. Duchin, H. Liang, M. Shapiro; A. Garreta, A. Miasnikov, D. Ovchinnikov. Theorem 2 recovers this in rank 2.
 - Existential Presburger arithmetic is decidable (used in Theorem 3). DPRM.
 - Decidability for rank 2 without additions: RankLawForIntegralBilinearForms (modulo V. Diekert, M. Elder, arXiv 1701.03297).
@@ -73,4 +74,4 @@ So, apart from the one cell noted in §5:
 
 ## Credits
 
-Source packages named above. Y. Shitov; M. Duchin, H. Liang, M. Shapiro; A. Garreta, A. Miasnikov, D. Ovchinnikov; V. Diekert, M. Elder; M. Davis, H. Putnam, J. Robinson, Y. Matiyasevich; F. Manin (Conjecture 7.2, used only for comparison); D. Ganz, Hexagon papers, for the bilinear programme.
+Source packages named above. A. I. Mal'cev (interpretation of ℤ via the Heisenberg commutator, behind Theorem 2); Y. Shitov; M. Duchin, H. Liang, M. Shapiro; A. Garreta, A. Miasnikov, D. Ovchinnikov; V. Diekert, M. Elder; M. Davis, H. Putnam, J. Robinson, Y. Matiyasevich; F. Manin (Conjecture 7.2, used only for comparison); D. Ganz, Hexagon papers, for the bilinear programme.
