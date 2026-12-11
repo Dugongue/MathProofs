@@ -1,0 +1,5 @@
+Add GraphAndTensorIsomorphismBridgesIndex: index of the graph and tensor isomorphism bridge packages
+
+Index of seven packages (GI versus Cayley-table group isomorphism barriers, decidability line for tensor restriction and class-2 epimorphism over Q and Z, pinned bilinear-system equivalence, relabelling isomorphism, Qiao-Zhang consequences), with a prior-art audit, an audit of Hexagon 2612.00981 and the open cells.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

@@ -2130,3 +2130,8 @@ Because passive optics conserves photon number, simulations only need the n-phot
 <!-- relabelling-isomorphism-of-diophantine-instances:start -->
 - [Isomorphism of Diophantine and bilinear instances under relabelling](RelabellingIsomorphismOfDiophantineInstances/README.md) - Classifies when two Diophantine systems, bilinear (Manin 7.2) systems or point–line schemes are the same up to renaming. Relabelling of variables and equations, with signed or monomial changes over ℤ and F_q, is GI-complete. Linear changes of unknowns with equations only reordered or rescaled sit between code equivalence and tensor isomorphism, and their lexicographic canonical forms are NP-complete. Isomorphism of schemes at the degree-3 concurrence wall is in polynomial time, although their realisability is universal. Informal proofs.
 <!-- relabelling-isomorphism-of-diophantine-instances:end -->
+
+
+<!-- graph-and-tensor-isomorphism-bridges-index:start -->
+- [GraphAndTensorIsomorphismBridgesIndex](GraphAndTensorIsomorphismBridgesIndex/) — Index of seven packages bridging the bilinear Diophantine programme to graph and tensor isomorphism: two unconditional barriers against GI ≤ Cayley-table group isomorphism (kernel maps need order 2^{Ω(n^{2/3})}, automorphism-faithful maps 2^{Ω(n)}), the one-mode decidability line for tensor restriction and class-2 epimorphism over Q and Z, pinned bilinear-system equivalence ≡ 3-TI, relabelling isomorphism of Diophantine instances, and the consequences of the claimed Qiao–Zhang polynomial-time group isomorphism algorithm. Includes a prior-art audit and an audit of Hexagon 2612.00981. Informal, not independently audited.
+<!-- graph-and-tensor-isomorphism-bridges-index:end -->
