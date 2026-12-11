@@ -1,0 +1,12 @@
+Add BidegreeThreeConfigurationsHaveOneClosingEquation
+
+Bidegree-(3,3) point-line configurations: non-regular components are
+free constructions (realisability = identity test, coRP, characteristic
+only); each (n_3) component adds exactly one closing equation, so its
+realisation space is an open part of a Cartier divisor in a smooth
+rational variety (moduli dimension n-8, or n-7 for theorem
+configurations). Murphy's law fails at bidegree (3,3). Pisanski's
+question (CG-Open15) reduced to universality of closing polynomials;
+open.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
