@@ -1,0 +1,7 @@
+Add TwistUniversalityAndTheLocalGlobalGap: universal rational-point problems inside one Qbar-isomorphism class
+
+Quadratic twists of one fixed smooth projective variety over Q realise every c.e. set;
+local solubility of the twists is decidable, the twist Sha set is Pi01 and not c.e.;
+group-like twist problems are rigid modulo Sha.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

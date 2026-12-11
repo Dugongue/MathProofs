@@ -2591,3 +2591,8 @@ Index of a systematic transfer of the Manin programme's result families to ellip
 <!-- rank-bounds-transfer-to-colouring-and-pure-pairs:start -->
 - [RankBoundsTransferToColouringAndPurePairs](RankBoundsTransferToColouringAndPurePairs/) — any rank-to-protocol bound transfers losslessly to colouring, pure pairs and Fourier sparsity; with Hexagon 2612.01226, log χ(G) = O(r^{1/3} log⁷ r) for adjacency rank r
 <!-- rank-bounds-transfer-to-colouring-and-pure-pairs:end -->
+
+
+<!-- twist-universality-and-the-local-global-gap:start -->
+**TwistUniversalityAndTheLocalGlobalGap** — For every c.e. set W there is one smooth projective variety X over ℚ with an involution whose quadratic twists X^(d) have a rational point exactly for d = p_n, n ∈ W (modulo Poonen's Theorem 1.3 and functorial resolution; affine version from Bhargava–Burungale alone). All twists are isomorphic over ℚ̄, so universality is invisible to every geometric invariant (Hodge numbers, motive, Néron–Severi, K₀(Var_ℚ̄)). Everywhere-local solubility of the twists is decidable, so the universal content sits in a Tate–Shafarevich set of twists that is Π⁰₁, infinite and not c.e. For abelian varieties and linear-group torsors the twist problem is rigid (decidable modulo finiteness of Ш, resp. classically). Informal, not independently audited.
+<!-- twist-universality-and-the-local-global-gap:end -->
