@@ -1634,3 +1634,8 @@ Index of ten law packages on how the structure of operations fixes decidability 
 
 The degree-four construction is not formalised. It enters as an explicit hypothesis Prop (completeness, and weak soundness).
 <!-- desargues-forcing-kernel-checked:end -->
+
+
+<!-- no-four-collinear-universality-audit:start -->
+**NoFourCollinearUniversalityAudit** — An audit of the claim that three-point-line universality "breaks dozens of open problems" assuming no four collinear points. The claim is false as stated. The hard faithful instances have no realisation without four collinear points, and the true statement is an open exact (matroid) realisability problem. Over ℝ the rank-3 and degree-3 line results were already proved by Dobler–Kobourov–Mondal–Nöllenburg (2024). Uniform order types have been ∃ℝ-complete since Mnëv/Shor, and no extremal problem can move. What does change: collinearity logic with collinear groups of size 3 is ∃ℝ-complete, and equivalent to Th_∃⁰(K) over every infinite field, which answers a compendium question. Includes a 19-row catalogue and corrections to two earlier packages. Informal, not independently audited.
+<!-- no-four-collinear-universality-audit:end -->

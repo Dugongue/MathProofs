@@ -1,0 +1,10 @@
+Add NoFourCollinearUniversalityAudit
+
+Audit of "three-point-line universality breaks dozens of no-4-collinear
+problems": false as stated (hard faithful instances always have 4
+collinear points; exact version open; rank-3 lines over R prior art of
+Dobler-Kobourov-Mondal-Noellenburg 2024). Collinearity logic with
+collinear groups of size 3 is ER-complete / Th_E^0(K)-complete. Catalogue
+of 19 problems; corrections to two earlier packages. Informal, not audited.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
