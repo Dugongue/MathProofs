@@ -1,0 +1,10 @@
+Add LowDegreePointsCountedByFieldDiscriminant: uniform X^{1+eps} point counts
+
+Announced uniform Mordell count (23) and field counts (34) used jointly:
+degree-d points with field discriminant <= X number at most
+G(g,d)C(d,eps)X^{1+eps}, uniformly in the curve. Pointed Shafarevich sets
+polynomial in N_S (with 18), N_S^eps on the hyperelliptic locus.
+Quadratic x-points on y^2 = F(x): X^{1/(g+1)} unconditional lower bound,
+X^{1/(g-1)+eps} given abc.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
