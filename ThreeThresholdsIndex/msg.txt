@@ -1,0 +1,7 @@
+Add ThreeThresholdsIndex: ranking and synthesis of the three-threshold release
+
+Ranks the nine packages (strict-matroid concurrence wall first), states the
+affine / free / coordinatised picture with its exact proved reach, and lists
+the remaining gaps and the corrections recorded in this release.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
