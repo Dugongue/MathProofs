@@ -1,0 +1,9 @@
+Add SmoothRationalCurveConfigurationsOnK3Surfaces: curve configurations on K3 decidable at Picard number 3
+
+The rank law makes arbitrary NS classes universal at rho >= 3. For smooth
+rational curves: c.e. uniformly in L; finitely many Aut-orbits of pairs
+with any intersection number; forest patterns decidable; every pattern
+decidable at rho = 3 (virtually free automorphism group, double-coset
+constraints, Diekert-Elder). rho >= 4 reduced to a group problem, open.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
