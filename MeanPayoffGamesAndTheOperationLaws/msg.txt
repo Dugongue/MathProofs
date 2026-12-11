@@ -1,0 +1,10 @@
+Add MeanPayoffGamesAndTheOperationLaws: MPG as a falsifier for the Clifford, interface and shadow laws
+
+No law puts MPG in P. Clifford law with automorphism operators stays in
+P for finitely generated Clifford monoids (finite idempotent shadow);
+(Z u {-oo}, max) with translations is MPG-complete. (Z; +, max) is
+NP-complete, so the interface law's P clause is polynomial-only. No
+f.g. Clifford or weight-one monoid M has LIN(M) equivalent to MPG unless
+MPG in P or NP = coNP. Max-atom boxes stay in NP n coNP.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
