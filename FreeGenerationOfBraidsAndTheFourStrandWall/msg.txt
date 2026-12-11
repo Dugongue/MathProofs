@@ -1,0 +1,9 @@
+Add FreeGenerationOfBraidsAndTheFourStrandWall
+
+Free generation of braid tuples: decidable for B_n with n <= 3,
+co-c.e.-complete for n >= 4. Two braids: co-c.e.-complete in B_N for
+large N. Subgroup membership in B_4 is undecidable. Crosses Yang-Zhang
+(arXiv:2612.10525) with Kazachkov (arXiv:2611.37215). Informal, not
+independently audited.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

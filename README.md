@@ -2085,3 +2085,8 @@ Because passive optics conserves photon number, simulations only need the n-phot
 <!-- mazur-finiteness-is-sigma-three-complete:start -->
 - [MazurFinitenessIsSigmaThreeComplete](MazurFinitenessIsSigmaThreeComplete/) — Whether the closure of X(Q) in X(R) has finitely many components (Mazur's Conjecture 3) is a Σ⁰₃-complete property of projective varieties over Q; "at most 2j components" is Π⁰₂-complete.
 <!-- mazur-finiteness-is-sigma-three-complete:end -->
+
+
+<!-- free-generation-of-braids-and-the-four-strand-wall:start -->
+**FreeGenerationOfBraidsAndTheFourStrandWall**: Neumann's free generation question (Kourovka 19.60) for braids, by crossing Yang–Zhang (arXiv:2612.10525) with Kazachkov's pentagon membership theorem (arXiv:2611.37215). Deciding whether finitely many braids freely generate a free group is decidable in B_n for n ≤ 3 and co-c.e.-complete for n ≥ 4. Already for two braids it is co-c.e.-complete in B_N for large N. Subgroup membership in B_4 is undecidable, a case Gray–Nyberg-Brodda list as open. The same holds for Mod(S) with 3g−3+p ≥ 2, for Aut(F_n), and for tuples in SL_10(ℤ). Informal, not independently audited.
+<!-- free-generation-of-braids-and-the-four-strand-wall:end -->
