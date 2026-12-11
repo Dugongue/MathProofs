@@ -1,0 +1,11 @@
+Add SubgroupMembershipInSL3ZAndTheZariskiDenseCore
+
+The fixed universal system over SL3(Z) lives in U3(Z) = H3(Z), where all
+membership problems (subgroup, submonoid, rational subset) are decidable,
+so equation universality cannot transfer to membership. Stratification:
+membership is decidable for virtually solvable, Q-reducible and
+form-preserving subgroups; the open core of membership in SL3(Z) is the
+Zariski-dense (thin) subgroups. Centralisers of non-virtually-solvable
+subgroups have exponent 2 (no F2 x Z in SL3(Z)).
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
