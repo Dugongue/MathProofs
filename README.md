@@ -3377,3 +3377,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- number-field-hilbert-tenth-reduces-to-polynomial-mordell-for-humbert-twists:start -->
 - [NumberFieldHilbertTenthReducesToPolynomialMordellForHumbertTwists](NumberFieldHilbertTenthReducesToPolynomialMordellForHumbertTwists/) — REDUCTION, all number fields: the height hypothesis behind arXiv 2612.08971 is exactly a polynomial Mordell bound for quadratic twists of one genus-5 Humbert curve, implied by abc and by a polynomial effective Shafarevich bound for fake elliptic curves; total reality is used in exactly five steps, all in the height bound; no new field is settled.
 <!-- number-field-hilbert-tenth-reduces-to-polynomial-mordell-for-humbert-twists:end -->
+
+
+<!-- no-uniform-diophantine-definition-of-integers-across-cmor-totally-real-fields:start -->
+- [NoUniformDiophantineDefinitionOfIntegersAcrossCMOrTotallyRealFields](NoUniformDiophantineDefinitionOfIntegersAcrossCMOrTotallyRealFields/) — NO-GO, proved: for every existential formula (and every many-one reduction from H10 over the integers) there is a CM, respectively totally real, field beyond which it fails in every larger such field, via the PAC field ℚ^tr(i) = ℚ^cm and FHV; so definitions of ℤ in totally real fields have sizes tending to infinity along every exhausting tower.
+<!-- no-uniform-diophantine-definition-of-integers-across-cmor-totally-real-fields:end -->

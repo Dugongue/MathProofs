@@ -1,0 +1,10 @@
+Add NoUniformDiophantineDefinitionOfIntegersAcrossCMOrTotallyRealFields: no cofinal uniform definition or reduction for H10 across CM or totally real fields
+
+NO-GO, proved. The CM compositum Q^cm = Q^tr(i) is PAC with decidable
+existential theory. Hence every existential formula, and every many-one
+reduction from H10 over the integers, fails in all CM (respectively totally
+real) fields containing some fixed field. Diophantine definitions of Z in
+totally real fields have sizes tending to infinity along every exhausting
+tower. Written proof, not independently audited.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
