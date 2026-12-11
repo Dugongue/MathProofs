@@ -1,0 +1,3 @@
+Add ManinProgrammeHypothesisWorldsIndex: ranked hypothesis-world fallout for the Manin programme
+
+Nine packages; includes a repair of the BEX dichotomy proof (4bd2f9a -> ce560b7). All informal, not independently audited.

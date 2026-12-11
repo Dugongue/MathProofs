@@ -1,0 +1,1 @@
+- [ManinProgrammeHypothesisWorldsIndex](ManinProgrammeHypothesisWorldsIndex/) — ranked hypothesis-world fallout for the Manin programme: repaired BEX dichotomy ⇔ P = NP, one Diophantine class for six number-field questions vs Mazur, H₃ computes ranks with full 2-torsion

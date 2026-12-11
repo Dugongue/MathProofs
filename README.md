@@ -3077,3 +3077,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- integer-consensus-is-mortality-one-dimension-down:start -->
 - [IntegerConsensusIsMortalityOneDimensionDown](IntegerConsensusIsMortalityOneDimensionDown/) — Exact consensus for d×d integer stochastic matrices is mortality in dimension d−1: cubic witnesses for DFAs (Shitov, Palomar 000042), open 2×2 mortality at d=3, undecidable with no computable Černý function at d≥4.
 <!-- integer-consensus-is-mortality-one-dimension-down:end -->
+
+
+<!-- manin-programme-hypothesis-worlds-index:start -->
+- [ManinProgrammeHypothesisWorldsIndex](ManinProgrammeHypothesisWorldsIndex/) — ranked hypothesis-world fallout for the Manin programme: repaired BEX dichotomy ⇔ P = NP, one Diophantine class for six number-field questions vs Mazur, H₃ computes ranks with full 2-torsion
+<!-- manin-programme-hypothesis-worlds-index:end -->
