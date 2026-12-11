@@ -1,0 +1,1 @@
+- [SuperpermutationSubEganExactLength](SuperpermutationSubEganExactLength/) — The Lean sub-Egan superpermutation (Left to Solve PR #252005) has exact length n!+(n−1)!+(n−2)!+(4/5)(n−3)!+(2n−7)(n−4)!/40, margin (6n−17)(n−4)!/40+n−3, coefficient 17/20 (weaker than Pantone's 43/80); statement faithful; base-to-all-n transfer principle.

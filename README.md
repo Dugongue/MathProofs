@@ -3182,3 +3182,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- diophantine-and-busy-beaver-record-counts-index:start -->
 - [DiophantineAndBusyBeaverRecordCountsIndex](DiophantineAndBusyBeaverRecordCountsIndex/) — index: our counts against the ℤℚ Diophantine Project and bbchallenge tables; H10(ℚ) under abc 36 → 22, uniform-degree transfers 47 → 27, explicit independent equations with 5 unknowns over ℤ
 <!-- diophantine-and-busy-beaver-record-counts-index:end -->
+
+
+<!-- superpermutation-sub-egan-exact-length:start -->
+- [SuperpermutationSubEganExactLength](SuperpermutationSubEganExactLength/) — The Lean sub-Egan superpermutation (Left to Solve PR #252005) has exact length n!+(n−1)!+(n−2)!+(4/5)(n−3)!+(2n−7)(n−4)!/40, margin (6n−17)(n−4)!/40+n−3, coefficient 17/20 (weaker than Pantone's 43/80); statement faithful; base-to-all-n transfer principle.
+<!-- superpermutation-sub-egan-exact-length:end -->

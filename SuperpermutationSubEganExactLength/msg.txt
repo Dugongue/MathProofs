@@ -1,0 +1,8 @@
+Add SuperpermutationSubEganExactLength: exact length and margin of the Lean sub-Egan superpermutation
+
+Fidelity audit of the Left to Solve superpermutation statement (faithful, framing stale),
+reconstruction of the slice-completion-transport construction, exact length formula
+(coefficient 17/20 of (n-3)!, below Egan but above Pantone's 43/80), and a (sigma, c)
+transfer principle from one base decomposition to all n. Written proof, not independently audited.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
