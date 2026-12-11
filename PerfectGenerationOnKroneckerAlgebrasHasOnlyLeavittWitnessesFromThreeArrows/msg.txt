@@ -1,0 +1,5 @@
+Add PerfectGenerationOnKroneckerAlgebrasHasOnlyLeavittWitnessesFromThreeArrows: decidable for two arrows, Leavitt-only witnesses from three
+
+Hereditary two-simple case of perfect generation; equivalent to affine-matrix localization over free algebras; explicit K_3 example with universal localization M_2(L(1,2)).
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

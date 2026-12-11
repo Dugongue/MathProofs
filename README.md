@@ -3092,3 +3092,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- no-loop-fails-over-every-finite-field-of-characteristic-two:start -->
 - [NoLoopFailsOverEveryFiniteFieldOfCharacteristicTwo](NoLoopFailsOverEveryFiniteFieldOfCharacteristicTwo/) — Tang's counterexample generalizes to every char-2 field whose Galois group has order divisible by 3: no loop fails over all finite fields of char 2 (F_64 included), F̄_2(t), F_2((t)).
 <!-- no-loop-fails-over-every-finite-field-of-characteristic-two:end -->
+
+
+<!-- perfect-generation-on-kronecker-algebras-has-only-leavitt-witnesses-from-three-arrows:start -->
+- [PerfectGenerationOnKroneckerAlgebrasHasOnlyLeavittWitnessesFromThreeArrows](PerfectGenerationOnKroneckerAlgebrasHasOnlyLeavittWitnessesFromThreeArrows/) — Perfect generation on the Kronecker algebras K_1, K_2 is decidable (finite witnesses); from three arrows non-generation can be witnessed only by Leavitt-type rings (K_3 localizes to M_2(L(1,2))).
+<!-- perfect-generation-on-kronecker-algebras-has-only-leavitt-witnesses-from-three-arrows:end -->

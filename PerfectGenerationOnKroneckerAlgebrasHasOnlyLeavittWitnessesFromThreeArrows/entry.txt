@@ -1,0 +1,1 @@
+- [PerfectGenerationOnKroneckerAlgebrasHasOnlyLeavittWitnessesFromThreeArrows](PerfectGenerationOnKroneckerAlgebrasHasOnlyLeavittWitnessesFromThreeArrows/) — Perfect generation on the Kronecker algebras K_1, K_2 is decidable (finite witnesses); from three arrows non-generation can be witnessed only by Leavitt-type rings (K_3 localizes to M_2(L(1,2))).
