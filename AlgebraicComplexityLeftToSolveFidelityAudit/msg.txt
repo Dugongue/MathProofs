@@ -1,0 +1,5 @@
+Add AlgebraicComplexityLeftToSolveFidelityAudit: Fidelity audit: algebraic complexity, tensors and permanents on Left to Solve
+
+Partial package, written proof, not independently audited.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

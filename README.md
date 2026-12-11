@@ -3282,3 +3282,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- videla-char-two-lemma-fails-but-undecidability-stands:start -->
 - [VidelaCharTwoLemmaFailsButUndecidabilityStands](VidelaCharTwoLemmaFailsButUndecidabilityStands/) — The Lean-accepted counterexample to Videla's Lemma 2.1 (MathOverflow 303716, PR #215855) is faithful but already in the question; we describe what the four equations actually define and why H10 for F(t) in characteristic 2 is unaffected.
 <!-- videla-char-two-lemma-fails-but-undecidability-stands:end -->
+
+
+<!-- algebraic-complexity-left-to-solve-fidelity-audit:start -->
+- [AlgebraicComplexityLeftToSolveFidelityAudit](AlgebraicComplexityLeftToSolveFidelityAudit/) — Audit of eight Left to Solve algebraic-complexity items: the 3x3 matrix-multiplication border-rank entry only formalizes the known 17 to 20 bounds (value still open), several items are weakened or vacuous, and two are faithful real results.
+<!-- algebraic-complexity-left-to-solve-fidelity-audit:end -->
