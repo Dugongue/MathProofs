@@ -1,0 +1,1 @@
+- [LaurentSeriesDecidabilityEntryUnderEachReading](LaurentSeriesDecidabilityEntryUnderEachReading/) — Typecheck and reductions for "Laurent series over Z_p": Z_p((t)) is not a field, the ring Z_p((t)) and the Cohen field of F_p((t)) are at least as hard as F_p((t)) (the Cohen field exactly as hard), Q_p((t)) is decidable with and without t; F_p((t)) itself stays open.

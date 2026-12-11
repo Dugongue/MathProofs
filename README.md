@@ -3322,3 +3322,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- theory-of-ct-is-acomputable-field-theory-and-computes-picard-numbers:start -->
 - [TheoryOfCtIsAComputableFieldTheoryAndComputesPicardNumbers](TheoryOfCtIsAComputableFieldTheoryAndComputesPicardNumbers/) — PARTIAL on the decidability of C(t): the theory equals that of the computable field K_omega(t) (so it is below 0^(omega)), the parameter-free theory is decidable at level one and absorbs H10(C(t)) at level two, and decidability would compute Picard numbers of all elliptic surfaces over Qbar.
 <!-- theory-of-ct-is-acomputable-field-theory-and-computes-picard-numbers:end -->
+
+
+<!-- laurent-series-decidability-entry-under-each-reading:start -->
+- [LaurentSeriesDecidabilityEntryUnderEachReading](LaurentSeriesDecidabilityEntryUnderEachReading/) — Typecheck and reductions for "Laurent series over Z_p": Z_p((t)) is not a field, the ring Z_p((t)) and the Cohen field of F_p((t)) are at least as hard as F_p((t)) (the Cohen field exactly as hard), Q_p((t)) is decidable with and without t; F_p((t)) itself stays open.
+<!-- laurent-series-decidability-entry-under-each-reading:end -->

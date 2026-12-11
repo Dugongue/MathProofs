@@ -1,0 +1,7 @@
+Add LaurentSeriesDecidabilityEntryUnderEachReading: every reading of the Z_p Laurent series entry is classical or reduces from F_p((t))
+
+Z_p((t)) is a PID, not a field; Th(F_p((t)),t) <=_m Th(Z_p((t)),t) level by level;
+Q_p((t)) decidable with t; Cohen field of F_p((t)) Turing-equivalent to F_p((t))
+(one direction cited). Written proof, not audited. F_p((t)) remains open.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
