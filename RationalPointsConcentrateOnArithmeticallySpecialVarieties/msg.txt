@@ -1,0 +1,11 @@
+Add RationalPointsConcentrateOnArithmeticallySpecialVarieties
+
+Given announced statement 24 (truncated Vojta): integral points are
+non-dense whenever some model fibration has an arithmetic orbifold base of
+general type; components of Zariski closures of rational points are
+arithmetically special (= Campana special in dim <= 2; explicit gap example
+in higher dim). Corollaries: integers in any Diophantine definition of Z over
+Q live on a log a-special component of dim >= 2; Mazur's conjecture fails on
+an a-special variety; table of where the 41 statements stop.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
