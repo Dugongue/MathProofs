@@ -2335,3 +2335,8 @@ Because passive optics conserves photon number, simulations only need the n-phot
 <!-- unipotent-multiple-reachability-is-integer-points-on-semialgebraic-sets:start -->
 - [UnipotentMultipleReachabilityIsIntegerPointsOnSemialgebraicSets](UnipotentMultipleReachabilityIsIntegerPointsOnSemialgebraicSets/) — For maps whose eigenvalues are roots of unity, m-fold (ordered) multiple reachability is many-one equivalent to deciding integer points in semialgebraic subsets of R^m, in every dimension d ≥ m; the fixed shear J_2 ⊕ I_7 with a fixed target of nine hyperplanes makes MR_9 undecidable (Σ⁰₁-complete) in dimension 9, down from 10 (Karimov–Kelmendi–Ouaknine–Worrell).
 <!-- unipotent-multiple-reachability-is-integer-points-on-semialgebraic-sets:end -->
+
+
+<!-- infinite-reachability-for-real-spectrum-and-visit-count-tiers:start -->
+- [InfiniteReachabilityForRealSpectrumAndVisitCountTiers](InfiniteReachabilityForRealSpectrumAndVisitCountTiers/) — Infinite reachability (some starting point visits a semialgebraic target infinitely often) is decidable for every rational map whose eigenvalue arguments are torsion, diagonalizable or not, extending Goel's real-spectrum case; for unipotent-type maps the unbounded-count question is decidable too, so their undecidability lives only in exact finite counts (Σ⁰₁-complete from 9 on), and the maximal visit count is left-c.e. but not computable.
+<!-- infinite-reachability-for-real-spectrum-and-visit-count-tiers:end -->

@@ -1,0 +1,14 @@
+Add InfiniteReachabilityForRealSpectrumAndVisitCountTiers
+
+MR_∞ is decidable for every rational M whose nonzero eigenvalues have
+root-of-unity arguments, any Jordan structure: group P(M^n x) by
+(ν, k) in ν^n n^k, lex order gives eventual signs, so visits are
+infinite iff eventually constant membership, a semialgebraic condition
+(extends Prop 7.2 of Hexagon 2612.00955). For maps with root-of-unity
+eigenvalues, unbounded visit counts are decidable via fibre lengths; with
+the dimension-9 shear the count sup is in {0..9, ∞}, "= ∞" decidable,
+"= 9" Σ⁰₁-complete. Algebraic vs real starting points: equal for finite
+m and for torsion arguments; MR_∞ is Σ⁰₃ over algebraic points, Σ¹₁ over
+real ones. Informal, not independently audited.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
