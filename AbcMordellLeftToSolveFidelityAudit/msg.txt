@@ -1,0 +1,6 @@
+Add AbcMordellLeftToSolveFidelityAudit: ten abc/Mordell/Manin items, none settles an open problem
+
+Statement-vs-source audit: mo-414431 is one-variable Mason-Stothers, mo-331354 is trivial via F = 0,
+arXiv 2312.13914 formalises an example remark, Manin refutation is dimension zero; rest known.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

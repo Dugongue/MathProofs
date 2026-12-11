@@ -3252,3 +3252,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- hilbert-system-decidability-is-sigma3-complete:start -->
 - [HilbertSystemDecidabilityIsSigma3Complete](HilbertSystemDecidabilityIsSigma3Complete/) — Deciding whether a finite Hilbert system has a decidable derivability problem is Σ⁰₃-complete, sharpening a Lean-accepted disproof for MathOverflow 225204.
 <!-- hilbert-system-decidability-is-sigma3-complete:end -->
+
+
+<!-- abc-mordell-left-to-solve-fidelity-audit:start -->
+- [AbcMordellLeftToSolveFidelityAudit](AbcMordellLeftToSolveFidelityAudit/) — Of ten Left to Solve abc/Mordell/Manin items marked solved, three are mistranslated or trivialised, one is vacuous, five are known and one is faithful; none settles an open problem.
+<!-- abc-mordell-left-to-solve-fidelity-audit:end -->

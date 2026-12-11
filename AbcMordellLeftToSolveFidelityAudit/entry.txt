@@ -1,0 +1,1 @@
+- [AbcMordellLeftToSolveFidelityAudit](AbcMordellLeftToSolveFidelityAudit/) — Of ten Left to Solve abc/Mordell/Manin items marked solved, three are mistranslated or trivialised, one is vacuous, five are known and one is faithful; none settles an open problem.
