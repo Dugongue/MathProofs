@@ -1,0 +1,9 @@
+Add AlgebraicCriteriaCannotSeeAnalyticCompleteness: barrier theorems for Sigma^1_1-complete Diophantine rings
+
+Productivity against every sound Sigma^1_1 / Pi^1_1 criterion (including proofs in
+Pi^1_1-sound c.e. theories), local blindness, eventual constancy of tame invariants
+on the universal family, height/growth barrier, and the correction that meagre or
+null-set formulations of the barrier are false (Baire property, 0-1 law).
+Informal, not independently audited.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
