@@ -1,0 +1,12 @@
+Add EmptyHexagonsWithCollinearTriples: where a no-4-collinear hexagon counterexample can live
+
+Holes on irreducible conics and cubics: all but s points on the curve gives a
+k-hole with k linear in n/(s+1), with no collinearity hypothesis (chord argument
+adapted from Sarkar's visible-clique containers). With Green-Tao: no l
+collinear and at most Kn ordinary lines gives linear holes; at most
+n(log log n)^c ordinary lines gives holes of every fixed size. Fewer than n/30
+collinear triples gives a 6-hole (h(6) = 30). Cluster blow-ups never destroy
+holes. Semi-decidability of the question. The l = 4 empty hexagon problem itself
+remains open. Informal, not independently audited.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
