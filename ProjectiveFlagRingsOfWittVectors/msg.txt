@@ -1,0 +1,5 @@
+Add ProjectiveFlagRingsOfWittVectors
+
+Pi^1_2-complete H10 over W(Z^(N^N)) with a tautological element (absolute); Sigma^1_3-complete pair; flags for Pi^1_2m and Sigma^1_(2m+1); forcing-independent and inaccessible-strength instances; projective barrier for CH and SH. Informal, not independently audited.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

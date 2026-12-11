@@ -1804,3 +1804,8 @@ IndependenceForRingSolvabilityDoneCorrectly: tests the claim that conjectures at
 <!-- ordinal-calibration-of-unsolvable-witt-systems:start -->
 OrdinalCalibrationOfUnsolvableWittSystems: the Sigma^1_1-completeness reduction for big Witt vectors with F_2, V_2 is provable in RCA_0, so Kruskal's theorem, Friedman's extended Kruskal theorem and the well-ordering of epsilon_0, Gamma_0, psi_0(Omega_omega) become unsolvability statements of single explicit Witt systems, unprovable in ACA_0, ATR_0, Pi^1_1-CA_0 respectively; the Pi^1_1 ordinal of a theory equals the supremum of solution-tree ranks of the Witt systems it proves unsolvable; on the existence side a solvable system needs ACA_0^+, which cannot happen over Z. Informal, not independently audited.
 <!-- ordinal-calibration-of-unsolvable-witt-systems:end -->
+
+
+<!-- projective-flag-rings-of-witt-vectors:start -->
+ProjectiveFlagRingsOfWittVectors: Hilbert's tenth problem over the big Witt vectors of the ring of integer-valued functions on Baire space, with F_2, V_2 and one tautological element, is Pi^1_2-complete and still Shoenfield-absolute; adding the constant Witt vectors as a second sort makes it Sigma^1_3-complete, and flags of such subrings realize Pi^1_{2m} and Sigma^1_{2m+1}; one fixed system is solvable iff a non-constructible real exists (forcing-independent), another iff omega_1 is inaccessible to reals (strength of an inaccessible); no ring with projective solvability can carry CH or the Suslin hypothesis. Informal, not independently audited.
+<!-- projective-flag-rings-of-witt-vectors:end -->
