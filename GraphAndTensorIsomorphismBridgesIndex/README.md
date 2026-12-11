@@ -73,6 +73,12 @@ No mathematical errors. Closed or stale items:
 - The residual "TI over Q (general)" is decidable (prior art).
 - Follow-ups on TI over Z should credit Huffstutler (arXiv:2611.23186).
 
+## Corrections (added after the follow-up round; see QiaoZhangCrossoverIndex)
+
+- **Scope of the kernel barrier.** "Every polynomial kernel reduction is ruled out" holds for reductions to *unmarked* Cayley-table groups. Point marks (as in Zhang–Wang–Zhuang, arXiv 2611.18084, Lemma 2.6) can carry extra information; for marked targets the mark-dependent bound is in CayleyTableAlgebraIsomorphismLandscape.
+- **Tightness.** GraphIsomorphismWithLinearDimensionTensors gives a polynomial-time, automorphism-faithful map from graphs to groups of order p^{3n+1}. So the exponential bound of FaithfulGraphToGroupReductionsAreExponential is tight for actual graph-to-group maps, not only for abstract A_n-actions, and the least order of an isomorphism-reflecting map lies between 2^{Ω(n^{2/3})} and 2^{O(n)}.
+- **Stale open cells.** The exact-marks and characteristic-2 items of PinnedSystemEquivalenceIsTensorIsomorphism are closed by ExactMarkedCommutatorIsomorphism and QuadraticMapEquivalenceInCharacteristicTwo.
+
 ## Credits
 
 Y. Qiao, C. Zhang; J. A. Grochow, Y. Qiao, K. E. Stange, X. Sun; X. Sun; Y. Shitov; Sarkisyan; F. Grunewald, D. Segal; V. N. Remeslennikov; A. Garreta, A. Miasnikov, D. Ovchinnikov; J. Buss, G. Frandsen, J. Shallit; S. V. Skresanov; J.-F. Biasse, A. V. Hostetler, A. Jaindungarwal; L. Babai, E. M. Luks; G. L. Miller; A. Chattopadhyay, J. Torán, F. Wagner; L. Pyber; G. D'Alconzo; V. Lysikov, M. Walter; T. Huffstutler; Bhargava–Burungale; D. Ganz (Hexagon 2612.00981).
