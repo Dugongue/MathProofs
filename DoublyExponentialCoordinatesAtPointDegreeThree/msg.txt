@@ -1,0 +1,7 @@
+Add DoublyExponentialCoordinatesAtPointDegreeThree
+
+Point-degree-3 configurations with O(n) points whose rational
+realisations need coordinates 2^{2^{Omega(n)}}: integral cross-ratio
+bound 4H^4 plus the concurrence-wall encoding of repeated squaring.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
