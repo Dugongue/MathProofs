@@ -1,0 +1,10 @@
+Add InvariantsOfCompiledSystemsSeeOnlyArithmeticalShadows
+
+Transfer test for Sigma^1_1 problems compiled into W(Z) and O(C^2)
+equations: local data constant (robust core), Witt truncation = finite
+witness chains, growth/Nevanlinna characteristic of solutions = growth
+of witnesses (two-sided), value distribution free, growth decides only
+on computably bounded (Pi^0_1) families. Informal, not independently
+audited.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
