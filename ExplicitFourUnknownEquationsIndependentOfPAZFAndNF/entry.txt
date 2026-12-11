@@ -1,0 +1,1 @@
+- [ExplicitFourUnknownEquationsIndependentOfPAZFAndNF](ExplicitFourUnknownEquationsIndependentOfPAZFAndNF/) — For every consistent c.e. T (PA, ZF, NF) an explicit 4-unknown equation over ℕ (5 over ℤ) whose solvability is independent of T and equivalent to ¬Con(T), beating Carl–Moroz 4,384,552; 87 explicit and eventually-explicit 27 over ℚ.

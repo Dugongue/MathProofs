@@ -1,0 +1,9 @@
+Add ExplicitFourUnknownEquationsIndependentOfPAZFAndNF: explicit 4/5-unknown Con(T)-equations
+
+Uniform Davis diagonal over Sun-Xie: explicit equations in 4 natural / 5 integer
+unknowns whose solvability is independent of PA, ZF, NF and equivalent to
+not-Con(T); T need not prove Sun-Xie. Over Q: explicit 87, eventually explicit
+27. Lower bounds (1 unknown, degree 2) and a Diophantine Busy Beaver bridge.
+Written proof, not independently audited.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

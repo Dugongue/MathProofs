@@ -3142,3 +3142,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- pjordan-exponents-fill-one-to-two-with-exotic-values-above-two:start -->
 - [PJordanExponentsFillOneToTwoWithExoticValuesAboveTwo](PJordanExponentsFillOneToTwoWithExoticValuesAboveTwo/) — Every real in [1,2] is a p-Jordan exponent (Kourovka 21.121), attained or not at will; for p = 2 the SL_2(2^f) and Suzuki families give infinitely many irrational exponents in (2,3); admissibility is undecidable for finitely presented groups.
 <!-- pjordan-exponents-fill-one-to-two-with-exotic-values-above-two:end -->
+
+
+<!-- explicit-four-unknown-equations-independent-of-pazfand-nf:start -->
+- [ExplicitFourUnknownEquationsIndependentOfPAZFAndNF](ExplicitFourUnknownEquationsIndependentOfPAZFAndNF/) — For every consistent c.e. T (PA, ZF, NF) an explicit 4-unknown equation over ℕ (5 over ℤ) whose solvability is independent of T and equivalent to ¬Con(T), beating Carl–Moroz 4,384,552; 87 explicit and eventually-explicit 27 over ℚ.
+<!-- explicit-four-unknown-equations-independent-of-pazfand-nf:end -->
