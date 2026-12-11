@@ -1,0 +1,1 @@
+- [RationalPsdRankIsUndecidable](RationalPsdRankIsUndecidable/) — deciding psd rank ≤ r with rational positive semidefinite factors is Σ⁰₁-complete, while real psd rank is computable; Shitov's ∃R reduction is shown to be defined over Q

@@ -1,0 +1,7 @@
+Add RationalPsdRankIsUndecidable: rational psd rank is Sigma01-complete, real psd rank decidable
+
+Re-runs Shitov's reduction from polynomial equations to psd rank over Q: Cholesky and
+Gram-Schmidt steps replaced by range inclusions, rational congruences and projections;
+the doubly exponential bounding step replaced by a rational-point-preserving encoding.
+With Z Diophantine in Q this makes psd_Q(M) <= r Sigma01-complete, the rational/real psd
+gap non-computable, and optimal rational psd factorizations unbounded in size.

@@ -2050,3 +2050,8 @@ Because passive optics conserves photon number, simulations only need the n-phot
 <!-- rational-extension-complexity-is-undecidable:start -->
 - [RationalExtensionComplexityIsUndecidable](RationalExtensionComplexityIsUndecidable/) — deciding xc_Q(P) ≤ r for rational polytopes is Σ⁰₁-complete while xc_R is computable, so the Oelze–Vandaele–Weltge gap is not computable; rational nonnegative rank ≤ k is decidable for k ≤ 3 and undecidable for a fixed k₀ on matrices of fixed size
 <!-- rational-extension-complexity-is-undecidable:end -->
+
+
+<!-- rational-psd-rank-is-undecidable:start -->
+- [RationalPsdRankIsUndecidable](RationalPsdRankIsUndecidable/) — deciding psd rank ≤ r with rational positive semidefinite factors is Σ⁰₁-complete, while real psd rank is computable; Shitov's ∃R reduction is shown to be defined over Q
+<!-- rational-psd-rank-is-undecidable:end -->
