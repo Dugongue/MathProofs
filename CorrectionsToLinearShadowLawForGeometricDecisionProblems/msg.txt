@@ -1,0 +1,8 @@
+Add CorrectionsToLinearShadowLawForGeometricDecisionProblems
+
+Audit of the linear-shadow law's rigid side (mind-change clause corrected,
+jump-set uniformity restricted, L5 retired as a restatement), and of two
+companion claims that pass: the resolution step of twist universality
+(Kollar Thm 36, Poonen Thm 1.3 opened) and the mod-120 E8 count.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
