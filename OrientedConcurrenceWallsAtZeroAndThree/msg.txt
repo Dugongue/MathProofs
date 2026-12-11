@@ -1,0 +1,8 @@
+Add OrientedConcurrenceWallsAtZeroAndThree
+
+Ordered fields: oriented point-line schemes. Point-degree <= 2 is the same set
+over every ordered field (open transfer) and is ER-complete already at degree 0.
+Point-degree 3 is uniformly equivalent to the existential theory of (K,<), via
+Desargues forcing and an orientation pin. Informal, not independently audited.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
