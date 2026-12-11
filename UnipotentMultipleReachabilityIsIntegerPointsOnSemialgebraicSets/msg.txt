@@ -1,0 +1,14 @@
+Add UnipotentMultipleReachabilityIsIntegerPointsOnSemialgebraicSets
+
+For quasi-unipotent rational maps, OMR_m reduces to integer points in a
+semialgebraic subset of R^m in every dimension; conversely the fixed map
+J_2 ⊕ I_{m-2} with the fixed target {X=0}∪{X=1}∪⋃{X=Z_k} (m hyperplanes)
+realises every such set through the visit-time bijection
+(a,b,z) ↦ (−a/b, (1−a)/b, (z_k−a)/b). Consequences: MR_9 undecidable and
+Σ⁰₁-complete in dimension 9 (KKOW: 10), algebraic sources in dimension
+10 (KKOW: 19), single-hyperplane targets need d ≥ m+1 for unipotent maps,
+and Question 8.1(4) of Hexagon 2612.00955 at eigenvalue 1 is exactly
+integer points in plane semialgebraic sets. Informal, not independently
+audited.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
