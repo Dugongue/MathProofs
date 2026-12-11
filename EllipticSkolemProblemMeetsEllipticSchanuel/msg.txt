@@ -1,0 +1,12 @@
+Add EllipticSkolemProblemMeetsEllipticSchanuel
+
+The elliptic Skolem problem (nP in V for a product of elliptic curves):
+computable progression part and decidable infinitude via Faltings;
+unconditional decidability for orbit dimension <= 1, for finite coset
+intersections, and under height dominance (explicit bound); computable
+Strassmann bound on the exceptional set; conditional decidability under a
+cyclic adelic Mordell-Lang principle plus homogeneous independence of
+p-adic elliptic logarithms, with unconditionally checkable certificates.
+Informal, not independently audited.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
