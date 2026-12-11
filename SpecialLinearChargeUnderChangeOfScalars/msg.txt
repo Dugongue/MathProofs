@@ -1,0 +1,3 @@
+Add SpecialLinearChargeUnderChangeOfScalars: transfer of the TI_SL charge between fields and rings (regular descent, base change kills exactly Kummer, TI over extensions <= TI over base, OQ 1.9 over F_{q^{mn}} implies geometric part over F_q, lifts, Kummer conservation under change of coefficients); OQ 1.9 still open
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
