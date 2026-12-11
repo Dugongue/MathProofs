@@ -1,0 +1,1 @@
+- [OnePositiveTransitiveOperatorForAllRearrangementInvariantSpaces](OnePositiveTransitiveOperatorForAllRearrangementInvariantSpaces/) — One positive quasinilpotent operator on [0,1] has every nonzero vector cyclic on every separable rearrangement-invariant space at once (all Lp, Lorentz, Delta2-Orlicz); same on the half-line.

@@ -2992,3 +2992,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- no-loop-fails-over-every-char-two-field-not-containing-f8:start -->
 - [NoLoopFailsOverEveryCharTwoFieldNotContainingF8](NoLoopFailsOverEveryCharTwoFieldNotContainingF8/) — By base change of the counterexample in Hexagon 2612.01270, strong no loop fails over every characteristic-2 field not containing F_8 (all F_{2^m} with 3 ∤ m, F_2(t), ...); fields containing F_8 stay open.
 <!-- no-loop-fails-over-every-char-two-field-not-containing-f8:end -->
+
+
+<!-- one-positive-transitive-operator-for-all-rearrangement-invariant-spaces:start -->
+- [OnePositiveTransitiveOperatorForAllRearrangementInvariantSpaces](OnePositiveTransitiveOperatorForAllRearrangementInvariantSpaces/) — One positive quasinilpotent operator on [0,1] has every nonzero vector cyclic on every separable rearrangement-invariant space at once (all Lp, Lorentz, Delta2-Orlicz); same on the half-line.
+<!-- one-positive-transitive-operator-for-all-rearrangement-invariant-spaces:end -->

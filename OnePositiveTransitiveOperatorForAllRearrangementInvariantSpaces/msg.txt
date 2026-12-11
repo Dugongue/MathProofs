@@ -1,0 +1,5 @@
+Add OnePositiveTransitiveOperatorForAllRearrangementInvariantSpaces: one positive transitive quasinilpotent operator for all separable r.i. spaces
+
+Runs the construction of Tradacete (Hexagon 2612.00658) in the max(L1, Linf) norm of function operators with geometric cell lengths; Calderon interpolation transfers every estimate. Answers the single-operator-for-all-p question left open in PositiveTransitiveOperatorsOnLp. Written proof, not independently audited.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
