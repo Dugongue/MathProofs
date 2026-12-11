@@ -1,0 +1,1 @@
+- [FrustrationFreeChainGapIsComputable](FrustrationFreeChainGapIsComputable/) — the open-chain spectral gap of any frustration-free translation-invariant spin chain is a computable real (modulus ‖h‖/(n−2)), so every gap promise problem is decidable, in contrast with Bausch–Cubitt–Lucia–Pérez-García; plus a sharp open-chain version of the Palomar four-site threshold 1 − 1/√2

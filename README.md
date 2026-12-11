@@ -3082,3 +3082,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- manin-programme-hypothesis-worlds-index:start -->
 - [ManinProgrammeHypothesisWorldsIndex](ManinProgrammeHypothesisWorldsIndex/) — ranked hypothesis-world fallout for the Manin programme: repaired BEX dichotomy ⇔ P = NP, one Diophantine class for six number-field questions vs Mazur, H₃ computes ranks with full 2-torsion
 <!-- manin-programme-hypothesis-worlds-index:end -->
+
+
+<!-- frustration-free-chain-gap-is-computable:start -->
+- [FrustrationFreeChainGapIsComputable](FrustrationFreeChainGapIsComputable/) — the open-chain spectral gap of any frustration-free translation-invariant spin chain is a computable real (modulus ‖h‖/(n−2)), so every gap promise problem is decidable, in contrast with Bausch–Cubitt–Lucia–Pérez-García; plus a sharp open-chain version of the Palomar four-site threshold 1 − 1/√2
+<!-- frustration-free-chain-gap-is-computable:end -->
