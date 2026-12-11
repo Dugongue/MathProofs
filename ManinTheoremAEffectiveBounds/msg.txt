@@ -1,0 +1,9 @@
+Add ManinTheoremAEffectiveBounds: explicit multipliers for Manin's Theorem A
+
+Effective Lemmas 3.3/3.5/3.6 via convolution powers, with sigma(N,k) <= N^{log2 k}
+and a BU example showing the log factor is needed. Every search integer in
+Manin §6.2 gets an explicit value, with r_d <= E^2. Includes an erratum to the
+§6.3 coset set (arXiv v3), which lies in one orbit, and the relative-homotopy
+precision needed for (4.2) and (4.3).
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
