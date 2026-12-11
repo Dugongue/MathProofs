@@ -1,0 +1,1 @@
+- [UnitDilationLawOverEveryNumberField](UnitDilationLawOverEveryNumberField/) — Every group with a scalar dilation has Sigma^0_1-complete equations over every number field (SL_2(K), Aff(K) included); scales on O_{K,S}-points are S-units, and an O_K/K flip can occur only over imaginary quadratic fields, where Aff and B_2 flip.

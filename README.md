@@ -3397,3 +3397,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- hilbert-tenth-is-undecidable-over-every-subring-of-every-number-field:start -->
 - [HilbertTenthIsUndecidableOverEverySubringOfEveryNumberField](HilbertTenthIsUndecidableOverEverySubringOfEveryNumberField/) — For every number field K one integer polynomial defines Z inside every subring of K (totally imaginary K included, via a denominator polynomial with no root in K and a root mod every n), so one reduction makes H10 undecidable over all subrings of K; 102/115 unknowns for every subring of a real/imaginary quadratic field.
 <!-- hilbert-tenth-is-undecidable-over-every-subring-of-every-number-field:end -->
+
+
+<!-- unit-dilation-law-over-every-number-field:start -->
+- [UnitDilationLawOverEveryNumberField](UnitDilationLawOverEveryNumberField/) — Every group with a scalar dilation has Sigma^0_1-complete equations over every number field (SL_2(K), Aff(K) included); scales on O_{K,S}-points are S-units, and an O_K/K flip can occur only over imaginary quadratic fields, where Aff and B_2 flip.
+<!-- unit-dilation-law-over-every-number-field:end -->

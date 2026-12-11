@@ -1,0 +1,5 @@
+Add UnitDilationLawOverEveryNumberField: dilation law over every number field and the O_K/K flip
+
+With Z Diophantine in every number field, the unit dilation law gives Sigma^0_1-complete Diophantine problems for G(K) over every number field K. Scales on O_{K,S}-points are S-units, so the O_K/K reversal is confined to imaginary quadratic fields, where Aff and B_2 flip.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
