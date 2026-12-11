@@ -1,0 +1,11 @@
+Add AnnouncedERHAndTheRandomisedStepsOfRecentPackages
+
+Given the 41 announced statements (Alpöge, Dec 2026; proofs not public),
+statement 1 only: GRH ledger update for the tensor, wall and Hexagon
+packages. Global special-linear tensor isomorphism over number fields holds
+given the announced ERH (non-abelian Kummer field, so Dirichlet GRH is not
+enough), with deterministic place selection; Kummer nonresidues
+deterministic; wall over C in AM; factoring stays quasi-polynomial;
+identity-testing randomness untouched. Informal, not independently audited.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
