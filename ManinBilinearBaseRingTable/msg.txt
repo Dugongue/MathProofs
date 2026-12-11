@@ -1,0 +1,7 @@
+Add ManinBilinearBaseRingTable: Conjecture 7.2 over other base rings
+
+Decidability table for Q-BLIN(B) over Z[1/N], O_{K,S}, Q and number fields,
+Z_p, real and complex fields, algebraic integers, F_p[t] and F_p(t), with the
+literal-constant reading alongside; Q-BLIN_Q(B_{O_K}) is shown equivalent to H10(K).
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

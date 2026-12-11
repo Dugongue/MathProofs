@@ -2531,3 +2531,8 @@ Index of a systematic transfer of the Manin programme's result families to ellip
 <!-- literal-ring-coefficients-parameter-free:start -->
 **[LiteralRingCoefficientsParameterFree](LiteralRingCoefficientsParameterFree/)**: Manin's Remark 7.10(1) read literally (unknowns in a ring R, integer coefficients and constants) is parameter-free Hilbert's tenth problem over R. For p = 1 over any domain it is equivalent to it; in characteristic p it depends only on the perfect closure. For F_p[x,1/(x^p-x)] the endomorphisms are PGL_2(F_p) times Frobenius, so the open subcase is exactly H10 over the perfect closure with the constant x (still open). Over the same ring the F_{p^2} multiplication map is decidable although its image is infinite. Rigid rings such as Z[x,1/(x^2-x)] (endomorphisms = S_3, no Z-point) are undecidable via Koymans-Pagano. Informal, not independently audited.
 <!-- literal-ring-coefficients-parameter-free:end -->
+
+
+<!-- manin-bilinear-base-ring-table:start -->
+**[ManinBilinearBaseRingTable](ManinBilinearBaseRingTable/)**: Manin's Conjecture 7.2 base ring by base ring. Undecidable for every nonzero B over Z, Z[1/N], O_{K,S}, and with integer unknowns but real or complex data. Decidable for every B over Z_p, Q_p, R, C, Q-bar, all algebraic integers and finite rings, and over F_p[t] with constants in F_p. Over F_p[t] with polynomial constants it is undecidable iff B mod p is nonzero. Over Q it is undecidable for p = 1 and rank-one slices (Bhargava-Burungale). For number-ring multiplication laws it is exactly H10(K), so the conjecture over Q for all B is equivalent (one direction a sketch) to H10 being undecidable over every number field. Informal, not independently audited.
+<!-- manin-bilinear-base-ring-table:end -->
