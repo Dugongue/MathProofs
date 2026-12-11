@@ -1,0 +1,1 @@
+- [RosenfeldVizingFailsByFactorNearD](RosenfeldVizingFailsByFactorNearD/) — Rosenfeld's generalization of Vizing's theorem fails for every d ≥ 10^8, by a factor d/(54000 ln²d), against the greedy bound d(r−1)+1; Lean refutation reconstructed and its statement checked faithful.

@@ -1,0 +1,7 @@
+Add RosenfeldVizingFailsByFactorNearD: Rosenfeld's Vizing generalization fails for every d >= 10^8 by a factor d/log^2 d
+
+Fidelity check of the accepted Lean statement (faithful), clean reconstruction of the
+d = 2^128 counting refutation, facet-hypergraph reformulation, a random Hamming-grid
+construction giving chi >= d r/(54000 ln^2 d) for all d >= 10^8, and NP-completeness at k = r.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
