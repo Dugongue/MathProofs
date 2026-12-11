@@ -1,0 +1,9 @@
+Add NonImplicationBarriersForTheAnnouncedConjunction
+
+Goedel barrier (no ZFC-provable non-implication from the announced
+conjunction), forcing no-go for the arithmetical targets rank
+computability, Manin asymptotics and Schanuel instances, epsilon_0
+growth ceiling for the Pi01 core, exponential-reduct countermodels for
+Schanuel instances. Unconditional.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
