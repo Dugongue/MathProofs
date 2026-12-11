@@ -1,0 +1,9 @@
+Add PCurvatureConjectureReducesToTheThreePuncturedLineOverQ
+
+Grothendieck-Katz is Pi^0_2; reduction of GK over number fields to
+connections on P^1 - {0,1,infty} over Q (operators over Q(x)); density-one
+weakening false over K != Q, true over Q in rank one genus zero; Witt
+integrality of solutions does not force vanishing p-curvature (Legendre).
+Informal, not independently audited.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
