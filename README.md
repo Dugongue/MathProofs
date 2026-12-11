@@ -2029,3 +2029,14 @@ ProjectiveFlagRingsOfWittVectors: Hilbert's tenth problem over the big Witt vect
 <!-- bounded-lag-strong-shift-equivalence:start -->
 **BoundedLagStrongShiftEquivalence**: Strong shift equivalence over ℤ₊ with lag at most ℓ is decidable for every ℓ, with no irreducibility assumption. Two facts give this. Essential cores commute with elementary steps, so chains can be taken through essential matrices with the same lag. And an elementary step C = RS, D = SR between essential matrices has size(D) ≤ σ(C) and σ(D) ≤ σ(C)², where σ is the entry sum. So Williams' problem is exactly the question whether the minimal lag is computably bounded on shift-equivalence classes. Over ℤ, for nonsingular matrices, an elementary step is a choice among the finitely many lattices between Aℤⁿ and ℤⁿ followed by an integral conjugacy test, and every chain descends to nonsingular quotients of the same lag. So every fixed-lag problem is decidable there, and the rank-law universality does not appear. Informal; elementary.
 <!-- bounded-lag-strong-shift-equivalence:end -->
+
+
+<!-- free-state-ranks-of-the-boson-sampling-input:start -->
+**FreeStateRanksOfTheBosonSamplingInput**: Four ranks of the boson sampling input |1,…,1⟩, each counting how many free states are needed to write it.
+- Product states of distinguishable particles: border rank b_n of the row-permanent tensor, equal to the size of row-set-multilinear depth-three formulas for per_n.
+- States with all photons in one mode: 2^{n−1}, even approximately (Han).
+- Coherent states: 2^n (Reardon-Smith; independent Hankel proof given).
+- Gaussian states: at most 2^{⌈n/2⌉} (new, via two-mode squeezing), at least about 1.1^n (Wei et al.).
+
+Because passive optics conserves photon number, simulations only need the n-photon sector, so the coherent cost 2^n halves to 2^{n−1}, and Glynn's formula is optimal there. b₆ = 32 makes Glynn border-optimal at n = 6 even in the product model. In general, b_n = 2^{n−1} is exactly a border Comon question for this one symmetric tensor. Verdict: the dictionary is precise, but the coherent and one-mode ranks were settled in 2026 by others, and the product-model value for n ≥ 7 stays open. Informal.
+<!-- free-state-ranks-of-the-boson-sampling-input:end -->

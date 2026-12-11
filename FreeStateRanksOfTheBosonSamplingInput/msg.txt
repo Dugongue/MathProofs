@@ -1,0 +1,10 @@
+Add FreeStateRanksOfTheBosonSamplingInput
+
+Dictionary between the row-permanent border rank b_n and simulation ranks
+of |1^n>: product (b_n), one-mode (2^{n-1}, Han), coherent (2^n,
+Reardon-Smith; independent Hankel proof), Gaussian (<= 2^{ceil(n/2)},
+new). Photon-number conservation halves the coherent cost; b_6 = 32
+makes Glynn border-optimal in the product model at n = 6; b_n = 2^{n-1}
+is a border Comon question for P_n.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

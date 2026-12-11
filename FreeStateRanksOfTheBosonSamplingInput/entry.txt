@@ -1,0 +1,7 @@
+**FreeStateRanksOfTheBosonSamplingInput**: Four ranks of the boson sampling input |1,…,1⟩, each counting how many free states are needed to write it.
+- Product states of distinguishable particles: border rank b_n of the row-permanent tensor, equal to the size of row-set-multilinear depth-three formulas for per_n.
+- States with all photons in one mode: 2^{n−1}, even approximately (Han).
+- Coherent states: 2^n (Reardon-Smith; independent Hankel proof given).
+- Gaussian states: at most 2^{⌈n/2⌉} (new, via two-mode squeezing), at least about 1.1^n (Wei et al.).
+
+Because passive optics conserves photon number, simulations only need the n-photon sector, so the coherent cost 2^n halves to 2^{n−1}, and Glynn's formula is optimal there. b₆ = 32 makes Glynn border-optimal at n = 6 even in the product model. In general, b_n = 2^{n−1} is exactly a border Comon question for this one symmetric tensor. Verdict: the dictionary is precise, but the coherent and one-mode ranks were settled in 2026 by others, and the product-model value for n ≥ 7 stays open. Informal.
