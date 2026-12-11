@@ -1,0 +1,1 @@
+- [OutOfTheBoxTopTwentyIndex](OutOfTheBoxTopTwentyIndex/) — Index of six packages: Kourovka 1.28 for free nilpotent groups (equivalent to H10(Q)), explicit unknown counts for H10(Q), rank-one trichotomy, line representations; concurrence wall at three is prior art

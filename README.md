@@ -2763,3 +2763,8 @@ A topological test of the full-gate law. For a closed oriented 3-manifold M, pre
 <!-- bhargava-burungale-predicate-removes-the-two-converse-from-the-twenty-six-unknown-definition:start -->
 - [BhargavaBurungalePredicateRemovesTheTwoConverseFromTheTwentySixUnknownDefinition](BhargavaBurungalePredicateRemovesTheTwoConverseFromTheTwentySixUnknownDefinition/) — BB square-denominator test with an 8-element multiplier list replaces the 2-converse predicate in Sun's 26-unknown definition of Z in Q at no cost; HTP_297(Q) conditional on Sun/Conant et al. preprints.
 <!-- bhargava-burungale-predicate-removes-the-two-converse-from-the-twenty-six-unknown-definition:end -->
+
+
+<!-- out-of-the-box-top-twenty-index:start -->
+- [OutOfTheBoxTopTwentyIndex](OutOfTheBoxTopTwentyIndex/) — Index of six packages: Kourovka 1.28 for free nilpotent groups (equivalent to H10(Q)), explicit unknown counts for H10(Q), rank-one trichotomy, line representations; concurrence wall at three is prior art
+<!-- out-of-the-box-top-twenty-index:end -->

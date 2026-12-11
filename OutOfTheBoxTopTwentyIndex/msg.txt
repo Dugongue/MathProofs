@@ -1,0 +1,6 @@
+Add OutOfTheBoxTopTwentyIndex: ranked index of six new packages
+
+Best: Kourovka 1.28, existential theory of free nilpotent groups equivalent to H10(Q).
+Corrects the concurrence-wall entry (prior art: Dobler et al. 2024, Roy 2612.08355).
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
