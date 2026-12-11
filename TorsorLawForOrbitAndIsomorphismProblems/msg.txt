@@ -1,0 +1,9 @@
+Add TorsorLawForOrbitAndIsomorphismProblems
+
+Law V of the fundamental-laws synthesis: orbit problems are the group-action
+case of the rectangular rung. Torsor lemma, counting collapse (pinned Mathon),
+charge formula for any normal refinement, two-mode invertibility line over a
+PID by invariant-factor divisibility, three-mode line assembled; Conjecture V
+for the one-invertible-mode cell. Informal, not independently audited.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
