@@ -1,0 +1,9 @@
+Add ScalarAbsorptionLawForSpecialLinearOrbitProblems
+
+General law for SL^S- versus GL-orbit problems of multigraded actions:
+charge group = quotient of a Smith-form format group. 3-tensors: Kummer-free
+pairwise coprime formats, pure-Kummer partial SL, free non-concise modes,
+the SL ladder. Algebra-unit stabilisers make SL problems easy (quiver
+representations, matrix tuples). OQ 1.9 remains open.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
