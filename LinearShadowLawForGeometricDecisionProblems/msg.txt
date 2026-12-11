@@ -1,0 +1,7 @@
+Add LinearShadowLawForGeometricDecisionProblems: rigid vs universal by linear shadows
+
+Linearisable witnesses are rigid modulo Tate/Sha; non-linearisable arithmetic witnesses
+are universal and invisible to geometric invariants; jump loci decidable under Tate;
+K0 equality on torsors equals the torsor point problem; KZ route to Hodge dimensions fails.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

@@ -2606,3 +2606,8 @@ Index of a systematic transfer of the Manin programme's result families to ellip
 <!-- no-loops-only-in-galois-twisted-components:start -->
 - [NoLoopsOnlyInGaloisTwistedComponents](NoLoopsOnlyInGaloisTwistedComponents/) — Finite projective dimension kills the untwisted part of every simple self-extension over any field with separable endomorphism centre; strong no loop counterexamples (Hexagon 2612.01270) are exactly Galois-twisted and become oriented cycles over the algebraic closure.
 <!-- no-loops-only-in-galois-twisted-components:end -->
+
+
+<!-- linear-shadow-law-for-geometric-decision-problems:start -->
+**LinearShadowLawForGeometricDecisionProblems** — One law for what reductions between geometry, arithmetic and logic preserve. An existence problem whose witnesses have a linear shadow (NS, Mordell–Weil/Selmer, Hodge/Tate classes, H¹ of linear groups) is rigid: decidable modulo the finiteness hypothesis of its upper certificates, with mind changes bounded by the rank. Non-linearisable witnesses over a field with Diophantine ℤ are universal, and the universality can be packed into one ℚ̄-isomorphism class (quadratic twists), so no reduction that factors through geometric or ℓ-adic data transports it. Base change to ℚ̄ is not the dividing line (Kim–Roush; twists of elliptic curves). New: under Tate, Noether–Lefschetz jump sets of a fixed family are decidable on algebraic points; [P] = [A] in K₀(Var_k) iff the torsor P has a point, so K₀ equality over ℚ decides genus-one points; KZ alone does not give Hodge dimensions (negative). Recovery table over 14 earlier local laws. Informal, not independently audited.
+<!-- linear-shadow-law-for-geometric-decision-problems:end -->
