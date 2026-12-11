@@ -2125,3 +2125,8 @@ Because passive optics conserves photon number, simulations only need the n-phot
 <!-- isomorphism-reflecting-maps-to-cayley-groups:start -->
 - [Isomorphism-reflecting maps from graphs to Cayley-table groups](IsomorphismReflectingMapsToCayleyGroups/README.md) - Counting barrier for graph isomorphism versus group isomorphism. Any map sending graphs to groups that reflects isomorphism, computable or not, must output groups of order 2^{Ω((log t)^{1/3})}, where t is the number of isomorphism types, and this is sharp. So no polynomial-time kernel reduction to Cayley-table group isomorphism exists from graph isomorphism, from tournaments, or even from disjoint unions of cycles. Unconditional for solvable targets, and for all groups modulo Pyber's enumeration theorem. Also: kernel routes through 3-tensors cost 2^{Ω(n^{2/3})}. Informal proofs.
 <!-- isomorphism-reflecting-maps-to-cayley-groups:end -->
+
+
+<!-- relabelling-isomorphism-of-diophantine-instances:start -->
+- [Isomorphism of Diophantine and bilinear instances under relabelling](RelabellingIsomorphismOfDiophantineInstances/README.md) - Classifies when two Diophantine systems, bilinear (Manin 7.2) systems or point–line schemes are the same up to renaming. Relabelling of variables and equations, with signed or monomial changes over ℤ and F_q, is GI-complete. Linear changes of unknowns with equations only reordered or rescaled sit between code equivalence and tensor isomorphism, and their lexicographic canonical forms are NP-complete. Isomorphism of schemes at the degree-3 concurrence wall is in polynomial time, although their realisability is universal. Informal proofs.
+<!-- relabelling-isomorphism-of-diophantine-instances:end -->
