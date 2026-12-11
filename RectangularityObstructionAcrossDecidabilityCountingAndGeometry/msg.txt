@@ -1,0 +1,8 @@
+Add RectangularityObstructionAcrossDecidabilityCountingAndGeometry
+
+Mal'tsev/rectangular structures are never programmable (sections equal or
+disjoint), independent of decidability; nonzero products break
+rectangularity; programmable => non-rectangular and IP; same property is
+the finite counting line. Informal, not independently audited.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
