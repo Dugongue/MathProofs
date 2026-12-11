@@ -1,0 +1,10 @@
+Add ExistentialTheoriesAsAgesAndTheLimitsOfWalls: scope of the wall law
+
+Faithful realisability = age membership; conjunctive barrier; Dickson
+degree-one decidability; copy gadgets give degree 3; trivial strongly
+minimal cycle structures with Sigma1-complete age at degree 2; (Z,+)
+conjunctive theory in P; finite structures NP-complete by colouring;
+Sigma_n incidence theory of P^2(K) equals Sigma_n theory of K, and is
+Sigma0_n-complete over Q.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
