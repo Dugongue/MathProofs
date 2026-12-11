@@ -1,0 +1,9 @@
+Add TheBirchSwinnertonDyerConjectureIsPiOne: full BSD over Q is a Pi^0_1 statement
+
+The leading-coefficient formula bounds itself: with #Sha >= 1 it bounds the
+regulator from above and the first non-vanishing L-derivative from below, so
+every search in BSD becomes bounded except universal checks. Curves failing
+BSD form a c.e. set; weak BSD stays Pi^0_2; BSD over global function fields is
+decidable curve by curve. Informal, not independently audited.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
