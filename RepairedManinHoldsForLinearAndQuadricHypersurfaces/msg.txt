@@ -1,0 +1,7 @@
+Add RepairedManinHoldsForLinearAndQuadricHypersurfaces: repaired Manin statement proved for d <= 2
+
+Fidelity audit of the repaired Left to Solve Manin statement (height normalization, constant,
+rho truncation, density, principal opens, thin sets), a draft Lean statement with computable rho,
+and full proofs for linear spaces, conics, split/non-split quadric surfaces and quadrics n >= 4.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

@@ -1,0 +1,1 @@
+- [RepairedManinHoldsForLinearAndQuadricHypersurfaces](RepairedManinHoldsForLinearAndQuadricHypersurfaces/) — The repaired Lean Manin statement (n ≥ 2, finite Gs, ρ = rank Pic) holds for every smooth hypersurface of degree ≤ 2 (B, B log B for split quadric surfaces), robustly in Gs, with a fidelity audit and a draft Lean statement with computable ρ.

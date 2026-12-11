@@ -3312,3 +3312,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- partition-principle-fails-in-permutation-models-with-free-swaps:start -->
 - [PartitionPrincipleFailsInPermutationModelsWithFreeSwaps](PartitionPrincipleFailsInPermutationModelsWithFreeSwaps/) — No-go (partial): a free-swap symmetry argument refutes the partition principle in every permutation model with full symmetric group and ideal or partition supports, including the countable-support Fraenkel and countable partition models where DC and AC_WO hold; PP => AC itself stays open.
 <!-- partition-principle-fails-in-permutation-models-with-free-swaps:end -->
+
+
+<!-- repaired-manin-holds-for-linear-and-quadric-hypersurfaces:start -->
+- [RepairedManinHoldsForLinearAndQuadricHypersurfaces](RepairedManinHoldsForLinearAndQuadricHypersurfaces/) — The repaired Lean Manin statement (n ≥ 2, finite Gs, ρ = rank Pic) holds for every smooth hypersurface of degree ≤ 2 (B, B log B for split quadric surfaces), robustly in Gs, with a fidelity audit and a draft Lean statement with computable ρ.
+<!-- repaired-manin-holds-for-linear-and-quadric-hypersurfaces:end -->
