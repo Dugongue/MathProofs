@@ -3192,3 +3192,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- rosenfeld-vizing-fails-by-factor-near-d:start -->
 - [RosenfeldVizingFailsByFactorNearD](RosenfeldVizingFailsByFactorNearD/) — Rosenfeld's generalization of Vizing's theorem fails for every d ≥ 10^8, by a factor d/(54000 ln²d), against the greedy bound d(r−1)+1; Lean refutation reconstructed and its statement checked faithful.
 <!-- rosenfeld-vizing-fails-by-factor-near-d:end -->
+
+
+<!-- erdos501-countable-case-is-not-chand-fails-whenever-non-nis-continuum:start -->
+- [Erdos501CountableCaseIsNotCHAndFailsWheneverNonNIsContinuum](Erdos501CountableCaseIsNotCHAndFailsWheneverNonNIsContinuum/) — Erdős 501 for countable sets is equivalent to not-CH, and the full problem fails whenever the reals are an increasing chain of null sets (e.g. non(N) = c or add(N) = cov(N)), so it is independent of ZFC + c = aleph_2 and has no arithmetical or projective equivalent.
+<!-- erdos501-countable-case-is-not-chand-fails-whenever-non-nis-continuum:end -->

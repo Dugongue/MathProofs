@@ -1,0 +1,5 @@
+Add Erdos501CountableCaseIsNotCHAndFailsWheneverNonNIsContinuum: Erdős 501 countable case is exactly not-CH; P fails under null chains
+
+Chain theorem generalising Hechler: if R is an increasing well-ordered union of null (or outer-measure-<1) sets, Erdős 501 fails; this holds when non(N)=c or add(N)=cov(N), so P implies non(N)<c, add(N)<cov(N), not MA. P for sets of size <=mu holds iff mu^+ < c (countable case iff not-CH). P is independent of ZFC + c = aleph_2, has no Sigma^1_2/Pi^1_2 equivalent, is not decided by large cardinals. Written proof, not independently audited.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
