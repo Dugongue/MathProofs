@@ -1,0 +1,3 @@
+Add FixedOrderSkolemIsInPolynomialTimeUnderAnnouncedSubspace: linear zero law, Skolem_N in P, Skolem in EXPSPACE, 13 implies Skolem clauses of 40
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
