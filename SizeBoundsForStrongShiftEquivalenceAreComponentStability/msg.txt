@@ -1,0 +1,9 @@
+Add SizeBoundsForStrongShiftEquivalenceAreComponentStability
+
+Williams' problem: SSE-Z+ decidability equals a computable stabilisation
+modulus for pi_0 of the size filtration of Wagoner's complex (tier 0).
+The tier-1 analogue fails for {0,1} (Aut not finitely generated) and
+for Z+ is equivalent to finite generation of Aut/Simp (open).
+Decidability is not a homotopy invariant. Informal, not audited.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
