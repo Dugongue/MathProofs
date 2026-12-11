@@ -1,0 +1,10 @@
+Add LocalGlobalKernelOfTheGrothendieckRingFromHyperbolicTwists
+
+Unconditional: genus-3 twists y^2=x^8+1, y^2=16x^8+1 over Q(sqrt 7)
+(Grunwald-Wang) give a nonzero non-nilpotent class in the local-global
+kernel of K0(Var_K), not in the ideal of genus-one torsor and
+zero-dimensional differences (Larsen-Lunts functional). Given announced
+18 (and 25 for the point-count measure): such classes of fixed genus and
+bad set S are finite and listable with an explicit search bound.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
