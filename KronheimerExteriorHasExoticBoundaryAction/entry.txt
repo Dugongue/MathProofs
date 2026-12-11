@@ -1,0 +1,1 @@
+- [KronheimerExteriorHasExoticBoundaryAction](KronheimerExteriorHasExoticBoundaryAction/) — Homeomorphisms of Kronheimer's torus exterior act transitively on its homotopy-sphere slopes, but no diffeomorphism moves one filling slope to another; plus a one-vector unknotting test for Z-tori and no orientable branching involution on any CP²#−CP².

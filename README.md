@@ -3022,3 +3022,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- very-general-stable-rationality-and-kimura-are-sigma-one:start -->
 - [VeryGeneralStableRationalityAndKimuraAreSigmaOne](VeryGeneralStableRationalityAndKimuraAreSigmaOne/) — stable rationality of every smooth cubic fourfold, Kimura finiteness and Bloch's conjecture for very general members are single Σ⁰₁ sentences; independence of the stable irrationality conjecture would make it true.
 <!-- very-general-stable-rationality-and-kimura-are-sigma-one:end -->
+
+
+<!-- kronheimer-exterior-has-exotic-boundary-action:start -->
+- [KronheimerExteriorHasExoticBoundaryAction](KronheimerExteriorHasExoticBoundaryAction/) — Homeomorphisms of Kronheimer's torus exterior act transitively on its homotopy-sphere slopes, but no diffeomorphism moves one filling slope to another; plus a one-vector unknotting test for Z-tori and no orientable branching involution on any CP²#−CP².
+<!-- kronheimer-exterior-has-exotic-boundary-action:end -->
