@@ -3387,3 +3387,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- wikipedia-unsolved-list-four-entries-index:start -->
 - [WikipediaUnsolvedListFourEntriesIndex](WikipediaUnsolvedListFourEntriesIndex/) — Index: partial, conditional and no-go results on four Wikipedia-listed open problems (Goormaghtigh, PP vs AC, decidability of ℂ(t) and Laurent series, H10 over number fields); none solved
 <!-- wikipedia-unsolved-list-four-entries-index:end -->
+
+
+<!-- trap-field-law-is-unconditional-for-every-uniformization:start -->
+- [TrapFieldLawIsUnconditionalForEveryUniformization](TrapFieldLawIsUnconditionalForEveryUniformization/) — With Z Diophantine in every number field and the Alpöge et al. Zilber-Pink statements, special points of every classical uniformization are 1-complete upstairs and decidable downstairs; CM-power exponentials close, and only second-type unitary division data stay open upstairs.
+<!-- trap-field-law-is-unconditional-for-every-uniformization:end -->

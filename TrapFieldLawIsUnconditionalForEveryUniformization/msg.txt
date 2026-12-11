@@ -1,0 +1,5 @@
+Add TrapFieldLawIsUnconditionalForEveryUniformization: trap-field law unconditional, CM powers 1-complete, downstairs decidable
+
+Every number field is a valid trap field once Z is Diophantine in every number field, so CM-power exponentials are 1-complete and Q is positive-existentially definable from the torsion of every semiabelian variety. The Zilber-Pink statements of Alpoge et al. make all downstairs rows decidable, including the universal abelian scheme. Only second-type unitary division data remain open upstairs.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
