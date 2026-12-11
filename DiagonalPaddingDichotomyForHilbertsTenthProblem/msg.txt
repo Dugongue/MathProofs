@@ -1,0 +1,10 @@
+Add DiagonalPaddingDichotomyForHilbertsTenthProblem: padding by a diagonal form is decidable iff the form is universal at every place
+
+For D = a_1x_1^k + ... + a_sx_s^k, the class of equations P(y) + D(x) = 0 (P arbitrary,
+fresh x) is decidable when s >= 2k+1 and D is universal over R and every Q_p, and
+Sigma^0_1-complete otherwise; the criterion is decidable. Decidable side: an integral
+Hasse principle for every n via a localized circle method, minor arcs by Hypothesis K*
+(Davidson-Wooley, Hexagon 2612.01182, from the announced Bombieri-Lang theorem);
+unconditional for k = 2 and s >= min(2^k, k(k+1))+1. Undecidable side unconditional.
+Corollaries: integral solvability of diagonal equations in s >= 2k+1 variables and
+integral universality of D are decidable. Written proof, not independently audited.

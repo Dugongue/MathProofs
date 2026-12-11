@@ -2100,3 +2100,8 @@ Because passive optics conserves photon number, simulations only need the n-phot
 <!-- vector-field-problem-undecidable:start -->
 **[VectorFieldProblemUndecidable](VectorFieldProblemUndecidable/)** — For closed simply connected smooth manifolds of even dimension m ≥ 6, the question "does M admit k linearly independent vector fields?" is computably enumerable complete for every even k with m/2 < k ≤ m−2, already among manifolds homotopy equivalent to one fixed manifold. It is decidable for even k ≤ m/2, for odd k, and for k ≥ m−1. Smallest hard case: four fields on a 6-manifold. The proof combines the even-dimensional criterion span ≥ k ⟺ χ = 0 and stable geometric dimension ≤ m−k with the project's sharp immersion cutoff, applied to the tangent rather than the normal bundle. Prompted by the new vector-field papers arXiv:2611.35285 and arXiv:2611.36682. Informal, not independently audited.
 <!-- vector-field-problem-undecidable:end -->
+
+
+<!-- diagonal-padding-dichotomy-for-hilberts-tenth-problem:start -->
+- [DiagonalPaddingDichotomyForHilbertsTenthProblem](DiagonalPaddingDichotomyForHilbertsTenthProblem/) — Adding a diagonal block D = Σ a_i x_i^k in s ≥ 2k+1 fresh variables to an arbitrary Diophantine equation gives a decidable class iff D is universal over every completion of ℚ, and a Σ⁰₁-complete class otherwise (decidable side via Hypothesis K*, Hexagon 2612.01182; unconditional for k = 2 and s ≥ min(2^k, k(k+1))+1).
+<!-- diagonal-padding-dichotomy-for-hilberts-tenth-problem:end -->
