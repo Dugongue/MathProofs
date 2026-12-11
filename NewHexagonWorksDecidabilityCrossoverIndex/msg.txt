@@ -1,0 +1,3 @@
+Add NewHexagonWorksDecidabilityCrossoverIndex: ranked index of the 2612.01079-01192 crossover
+
+Seven packages, ranked; ruled-out directions and open questions.

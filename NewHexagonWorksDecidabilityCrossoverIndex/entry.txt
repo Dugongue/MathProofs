@@ -1,0 +1,1 @@
+- [NewHexagonWorksDecidabilityCrossoverIndex](NewHexagonWorksDecidabilityCrossoverIndex/) — ranked index of 7 packages crossing Hexagon 2612.01079–01192 with the Manin decidability programme: Mazur Conjecture 3 is Σ⁰₃-complete, (Z,+,2^N,3^N,5^N) decidable, diagonal padding dichotomy for H10, rational extension complexity undecidable

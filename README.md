@@ -2155,3 +2155,8 @@ Because passive optics conserves photon number, simulations only need the n-phot
 <!-- single-occurrence-existential-presburger-with-powers-is-decidable:start -->
 - [SingleOccurrenceExistentialPresburgerWithPowersIsDecidable](SingleOccurrenceExistentialPresburgerWithPowersIsDecidable/) — Existential (Z, +, <) with any number of power sets, each used once, is decidable when the 1/log γ are Q-independent (unconditional for rank ≤ 2, via the announced effective Subspace Theorem); for {2,3,5} the box sentences encode an open four-exponentials case.
 <!-- single-occurrence-existential-presburger-with-powers-is-decidable:end -->
+
+
+<!-- new-hexagon-works-decidability-crossover-index:start -->
+- [NewHexagonWorksDecidabilityCrossoverIndex](NewHexagonWorksDecidabilityCrossoverIndex/) — ranked index of 7 packages crossing Hexagon 2612.01079–01192 with the Manin decidability programme: Mazur Conjecture 3 is Σ⁰₃-complete, (Z,+,2^N,3^N,5^N) decidable, diagonal padding dichotomy for H10, rational extension complexity undecidable
+<!-- new-hexagon-works-decidability-crossover-index:end -->
