@@ -1,0 +1,1 @@
+- [HadwigerNelsonResidualQuestionIsPi01AndTree3ExtractionNeedsOnlyACA](HadwigerNelsonResidualQuestionIsPi01AndTree3ExtractionNeedsOnlyACA/) — Given non-5-colourability, Hadwiger–Nelson is one Π⁰₁ question; the TREE(3) bound on a 6-chromatic unit-distance graph comes from a subsystem of ACA, and field degree is at most exponential in the vertex count.

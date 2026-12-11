@@ -3212,3 +3212,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- three-left-to-solve-lean-statements-are-faithful:start -->
 - [ThreeLeftToSolveLeanStatementsAreFaithful](ThreeLeftToSolveLeanStatementsAreFaithful/) — Independent audit: the Lean statements of the Rosenfeld refutation, the sub-Egan superpermutations and Bondy's conjecture are faithful to their sources; the Rosenfeld numbers live only in a proof term.
 <!-- three-left-to-solve-lean-statements-are-faithful:end -->
+
+
+<!-- hadwiger-nelson-residual-question-is-pi01-and-tree3-extraction-needs-only-aca:start -->
+- [HadwigerNelsonResidualQuestionIsPi01AndTree3ExtractionNeedsOnlyACA](HadwigerNelsonResidualQuestionIsPi01AndTree3ExtractionNeedsOnlyACA/) — Given non-5-colourability, Hadwiger–Nelson is one Π⁰₁ question; the TREE(3) bound on a 6-chromatic unit-distance graph comes from a subsystem of ACA, and field degree is at most exponential in the vertex count.
+<!-- hadwiger-nelson-residual-question-is-pi01-and-tree3-extraction-needs-only-aca:end -->
