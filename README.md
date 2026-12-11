@@ -2962,3 +2962,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- manin-decidability-is-stability-of-the-bilinear-structure:start -->
 - [ManinDecidabilityIsStabilityOfTheBilinearStructure](ManinDecidabilityIsStabilityOfTheBilinearStructure/) — For bilinear maps of f.g. modules over f.g. commutative rings, the Manin 7.2 problem is decidable iff the structure (U,V,W;+,B) is stable iff NIP; otherwise it interprets arithmetic via the ring of scalars; corollary for class-2 nilpotent groups.
 <!-- manin-decidability-is-stability-of-the-bilinear-structure:end -->
+
+
+<!-- countdown-hardness-is-vanishing-of-the-real-holomorphy-radical:start -->
+- [CountdownHardnessIsVanishingOfTheRealHolomorphyRadical](CountdownHardnessIsVanishingOfTheRealHolomorphyRadical/) — The sum-of-squares countdown reduces IF to shift systems over a char-0 field K iff K is formally real with no element infinitesimal in all orderings (Jac of the real holomorphy ring is 0); new Sigma11-complete case R(t).
+<!-- countdown-hardness-is-vanishing-of-the-real-holomorphy-radical:end -->

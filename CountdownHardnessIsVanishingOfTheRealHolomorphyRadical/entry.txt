@@ -1,0 +1,1 @@
+- [CountdownHardnessIsVanishingOfTheRealHolomorphyRadical](CountdownHardnessIsVanishingOfTheRealHolomorphyRadical/) — The sum-of-squares countdown reduces IF to shift systems over a char-0 field K iff K is formally real with no element infinitesimal in all orderings (Jac of the real holomorphy ring is 0); new Sigma11-complete case R(t).

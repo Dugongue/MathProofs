@@ -1,0 +1,3 @@
+Add CountdownHardnessIsVanishingOfTheRealHolomorphyRadical: countdown Sigma11-hardness iff Jac(H(K)) = 0
+
+Exact equivalence (written proof, not independently audited) for char-0 fields with Pythagoras number <= 4 or Q(K): the countdown reduction of 2612.00734 is sound over K iff K is formally real and no nonzero element is infinitesimal in every ordering; otherwise every countdown system is solvable. Archimedean-ness is not the line: HT(R(x1..xn)^N, shift) is Sigma11-complete (new). Score 4, bizarreness 3.
