@@ -1,0 +1,9 @@
+Add FidelityIsOrthogonalToProgrammability
+
+Retirement theorem for the fidelity hierarchy: every programmable formula is
+fidelity-infinity equivalent to a problem in a Mal'tsev structure, which is
+never programmable. Level-by-level transport dictionary to Laws I, II, V and
+the Galois axis of Law III; ghost hierarchy placed and retired. Informal, not
+independently audited.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
