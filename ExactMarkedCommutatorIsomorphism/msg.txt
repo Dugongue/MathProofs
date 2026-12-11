@@ -1,0 +1,9 @@
+Add ExactMarkedCommutatorIsomorphism
+
+Exact pinned alternating systems are equivalent to 3-TI over every field,
+closing the open exact cell of PinnedSystemEquivalenceIsTensorIsomorphism.
+The proof uses a rigid 3-dimensional gadget that forces a square
+multiplier. Group form: class-2 exponent-p groups with exactly marked
+commutator elements are TI-complete.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
