@@ -2340,3 +2340,8 @@ Because passive optics conserves photon number, simulations only need the n-phot
 <!-- infinite-reachability-for-real-spectrum-and-visit-count-tiers:start -->
 - [InfiniteReachabilityForRealSpectrumAndVisitCountTiers](InfiniteReachabilityForRealSpectrumAndVisitCountTiers/) — Infinite reachability (some starting point visits a semialgebraic target infinitely often) is decidable for every rational map whose eigenvalue arguments are torsion, diagonalizable or not, extending Goel's real-spectrum case; for unipotent-type maps the unbounded-count question is decidable too, so their undecidability lives only in exact finite counts (Σ⁰₁-complete from 9 on), and the maximal visit count is left-c.e. but not computable.
 <!-- infinite-reachability-for-real-spectrum-and-visit-count-tiers:end -->
+
+
+<!-- complex-multiple-reachability-ignores-modulus-rank:start -->
+- [ComplexMultipleReachabilityIgnoresModulusRank](ComplexMultipleReachabilityIgnoresModulusRank/) — Over C with constructible data, multiple reachability for diagonalizable M is decidable at every modulus rank (visit tuples form a computable Presburger set; under the announced effective Subspace, unconditional at multiplicative rank 1), while real algebraic data are as hard as semialgebraic: Goel's rank wall (Hexagon 2612.00955) is real-closed. Also: algebraic targets saturate (MR_m = MR_inf beyond an explicit m_0, unconditionally), undecidability whenever the invertible part is non-diagonalizable, and one fixed matrix and algebraic target whose answer sets run through all c.e. sets.
+<!-- complex-multiple-reachability-ignores-modulus-rank:end -->

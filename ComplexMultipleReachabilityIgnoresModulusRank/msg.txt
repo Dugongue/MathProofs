@@ -1,0 +1,16 @@
+Add ComplexMultipleReachabilityIgnoresModulusRank
+
+Transports multiple reachability (Goel, Hexagon 2612.00955) to C with
+constructible data. Thm 1 (under announced effective Subspace, Alpoge
+2026, via Goel's effective Laurent theorem): for diagonalizable M the
+visit tuples form a computable Presburger set at every modulus rank,
+including diag(2,3,5) and diag(2)+3R; unconditional at multiplicative
+rank 1. Thm 2 (unconditional, R or C): algebraic targets have a uniform
+visit bound m_0 (Schmidt zero multiplicity), so MR_m = MR_inf for
+m > m_0, decidable. Thm 3: non-diagonalizable invertible part gives
+undecidability. Thm 4: real algebraic data are as hard as semialgebraic
+data, so the rank wall is real-closed. Thm 5: one fixed matrix and
+algebraic target realise all c.e. sets as answer sets.
+Informal, not independently audited.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
