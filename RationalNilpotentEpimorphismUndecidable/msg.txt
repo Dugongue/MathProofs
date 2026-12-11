@@ -1,0 +1,9 @@
+Add RationalNilpotentEpimorphismUndecidable
+
+Epimorphism of class-two nilpotent Lie algebras over Q, of Malcev Q-groups,
+and virtual epimorphism of f.g. torsion-free class-two nilpotent groups are
+Sigma^0_1-complete, even onto a fixed Heisenberg-times-abelian target, while
+isomorphism and commensurability are decidable (Sarkisyan). NP-complete over
+finite fields. The embedding problem is reduced to an open restriction pattern.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
