@@ -1,0 +1,10 @@
+Add LocalityAndTheFixedObjectHierarchy: when a fixed object is universal
+
+Hierarchy L0-L3 for computable structures (undecidable, Sigma1-complete,
+one fixed formula complete along a port, one fixed formula programmable).
+Arithmetic interpretation collapses it (L0 <=> L3 in the creation classes);
+a locally finite Gaifman graph blocks L3 even first-order, and highly
+computable structures block L2; words and unary algebras separate every
+level; a sparse decidable predicate on (Z,+) is programmable.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
