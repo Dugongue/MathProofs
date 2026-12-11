@@ -3162,3 +3162,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- hilbert-tenth-over-qunder-abc-with-twenty-two-unknowns:start -->
 - [HilbertTenthOverQUnderAbcWithTwentyTwoUnknowns](HilbertTenthOverQUnderAbcWithTwentyTwoUnknowns/) — Under ordinary abc, H10 over Q is Sigma1-complete with 22 rational unknowns (recorded row 36), via the Sun-Xie four-unknown source and a three-square slot gadget; 22 also for the real cyclic cubics of conductor 7 and 9.
 <!-- hilbert-tenth-over-qunder-abc-with-twenty-two-unknowns:end -->
+
+
+<!-- conic-fibrations-cannot-define-the-integers-over-q:start -->
+- [ConicFibrationsCannotDefineTheIntegersOverQ](ConicFibrationsCannotDefineTheIntegersOverQ/) — ℤ is not a thin set plus finitely many conic-bundle solvability sets, so a two-unknown Diophantine definition of ℤ over ℚ needs a genus ≥ 1 fibration and degree ≥ 3 in the unknowns; no record row changes.
+<!-- conic-fibrations-cannot-define-the-integers-over-q:end -->

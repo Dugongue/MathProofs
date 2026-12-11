@@ -1,0 +1,9 @@
+Add ConicFibrationsCannotDefineTheIntegersOverQ: no conic-fibration definition of Z over Q
+
+Chinese-remainder obstruction: Z is not covered by a thin set together with finitely
+many conic-bundle solvability sets contained in Z. Consequences: two-unknown definitions
+of Z need a genus >= 1 fibration and degree >= 3 in the unknowns; no rational sections
+in any definition. Classical inputs only. Obstruction, not a record; written proof,
+not independently audited.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

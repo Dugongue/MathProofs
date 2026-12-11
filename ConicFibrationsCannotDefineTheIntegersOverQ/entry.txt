@@ -1,0 +1,1 @@
+- [ConicFibrationsCannotDefineTheIntegersOverQ](ConicFibrationsCannotDefineTheIntegersOverQ/) — ℤ is not a thin set plus finitely many conic-bundle solvability sets, so a two-unknown Diophantine definition of ℤ over ℚ needs a genus ≥ 1 fibration and degree ≥ 3 in the unknowns; no record row changes.
