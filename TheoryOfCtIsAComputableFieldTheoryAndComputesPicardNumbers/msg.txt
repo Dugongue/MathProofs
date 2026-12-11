@@ -1,0 +1,7 @@
+Add TheoryOfCtIsAComputableFieldTheoryAndComputesPicardNumbers: Th(C(t)) = Th(K_omega(t)), parameter-free level-two absorbs H10(C(t)), decidability would compute Picard numbers
+
+Partial results on the open decidability of the field C(t): computable elementary
+equivalent, Sigma_n levels are Sigma^0_n, Qbar(t) is Sigma_1-elementary in C(t),
+parameter-free quantifier boundary, and RHO <=_m Th(C(t)). Written proof, not audited.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

@@ -3317,3 +3317,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- repaired-manin-holds-for-linear-and-quadric-hypersurfaces:start -->
 - [RepairedManinHoldsForLinearAndQuadricHypersurfaces](RepairedManinHoldsForLinearAndQuadricHypersurfaces/) — The repaired Lean Manin statement (n ≥ 2, finite Gs, ρ = rank Pic) holds for every smooth hypersurface of degree ≤ 2 (B, B log B for split quadric surfaces), robustly in Gs, with a fidelity audit and a draft Lean statement with computable ρ.
 <!-- repaired-manin-holds-for-linear-and-quadric-hypersurfaces:end -->
+
+
+<!-- theory-of-ct-is-acomputable-field-theory-and-computes-picard-numbers:start -->
+- [TheoryOfCtIsAComputableFieldTheoryAndComputesPicardNumbers](TheoryOfCtIsAComputableFieldTheoryAndComputesPicardNumbers/) — PARTIAL on the decidability of C(t): the theory equals that of the computable field K_omega(t) (so it is below 0^(omega)), the parameter-free theory is decidable at level one and absorbs H10(C(t)) at level two, and decidability would compute Picard numbers of all elliptic surfaces over Qbar.
+<!-- theory-of-ct-is-acomputable-field-theory-and-computes-picard-numbers:end -->
