@@ -1,0 +1,10 @@
+Add AbelianGaloisTowersAndTheHierarchyOfInverseGaloisProblems
+
+Inverse Galois problem and profinite forms placed in the hierarchy:
+IGP Pi^0_2; Shafarevich freeness Pi^0_2 (Iwasawa criterion); freeness
+of computable profinite groups Pi^0_2-complete; bounded-ramification
+towers Pi^0_1. New: criterion for abelian profinite Galois groups over Q
+(A_l / cl tors procyclic) and Pi^0_3-completeness of abelian tower
+realisability. Informal, not independently audited.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
