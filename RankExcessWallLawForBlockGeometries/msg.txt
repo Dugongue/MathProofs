@@ -1,0 +1,9 @@
+Add RankExcessWallLawForBlockGeometries: wall = r or r+1 by excess
+
+General lower bound for faithful block realisability (free below r; pair
+test at r without excess). Upper bounds: circles of a Miquelian inversive
+plane wall at 4 (derived affine plane), smooth conics wall at 6 (quadratic
+Cremona map), flats and lines from the companion package. Cubics: lower
+bound 9, law predicts 9.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
