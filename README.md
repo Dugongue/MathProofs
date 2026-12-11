@@ -2596,3 +2596,8 @@ Index of a systematic transfer of the Manin programme's result families to ellip
 <!-- twist-universality-and-the-local-global-gap:start -->
 **TwistUniversalityAndTheLocalGlobalGap** — For every c.e. set W there is one smooth projective variety X over ℚ with an involution whose quadratic twists X^(d) have a rational point exactly for d = p_n, n ∈ W (modulo Poonen's Theorem 1.3 and functorial resolution; affine version from Bhargava–Burungale alone). All twists are isomorphic over ℚ̄, so universality is invisible to every geometric invariant (Hodge numbers, motive, Néron–Severi, K₀(Var_ℚ̄)). Everywhere-local solubility of the twists is decidable, so the universal content sits in a Tate–Shafarevich set of twists that is Π⁰₁, infinite and not c.e. For abelian varieties and linear-group torsors the twist problem is rigid (decidable modulo finiteness of Ш, resp. classically). Informal, not independently audited.
 <!-- twist-universality-and-the-local-global-gap:end -->
+
+
+<!-- diophantine-exponent-questions-hierarchy-law:start -->
+- [DiophantineExponentQuestionsHierarchyLaw](DiophantineExponentQuestionsHierarchyLaw/) — On computable reals irrationality is Pi02-complete, bad approximability Sigma02-complete, irrationality exponent two Pi03-complete; no Sigma02 certificate captures exponent two
+<!-- diophantine-exponent-questions-hierarchy-law:end -->

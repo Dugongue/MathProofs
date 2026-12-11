@@ -1,0 +1,1 @@
+- [DiophantineExponentQuestionsHierarchyLaw](DiophantineExponentQuestionsHierarchyLaw/) — On computable reals irrationality is Pi02-complete, bad approximability Sigma02-complete, irrationality exponent two Pi03-complete; no Sigma02 certificate captures exponent two

@@ -1,0 +1,7 @@
+Add DiophantineExponentQuestionsHierarchyLaw: exponent two is Pi03-complete, BA Sigma02-complete, irrationality Pi02-complete
+
+Hierarchy law for approximation questions on computable reals, with
+completeness proofs via continued fractions, inhomogeneous bad
+approximability Sigma02-complete at eta = 1/2, and a certificate gap:
+no Sigma02 or Pi02 sufficient criterion (e.g. bounded-gap Hankel)
+captures exponent two. Written proof, not independently audited.
