@@ -1,0 +1,1 @@
+- [HilbertSystemDecidabilityIsSigma3Complete](HilbertSystemDecidabilityIsSigma3Complete/) — Deciding whether a finite Hilbert system has a decidable derivability problem is Σ⁰₃-complete, sharpening a Lean-accepted disproof for MathOverflow 225204.

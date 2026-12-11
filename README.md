@@ -3247,3 +3247,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- bivariate-mason-stothers-equality-is-one-variable:start -->
 - [BivariateMasonStothersEqualityIsOneVariable](BivariateMasonStothersEqualityIsOneVariable/) — Equality deg rad(abc) = deg + 1 for coprime a + b = c in K[x,y] forces a, b, c to be polynomials in one linear form, answering two of the forbidden identities of MathOverflow 112662 unconditionally.
 <!-- bivariate-mason-stothers-equality-is-one-variable:end -->
+
+
+<!-- hilbert-system-decidability-is-sigma3-complete:start -->
+- [HilbertSystemDecidabilityIsSigma3Complete](HilbertSystemDecidabilityIsSigma3Complete/) — Deciding whether a finite Hilbert system has a decidable derivability problem is Σ⁰₃-complete, sharpening a Lean-accepted disproof for MathOverflow 225204.
+<!-- hilbert-system-decidability-is-sigma3-complete:end -->
