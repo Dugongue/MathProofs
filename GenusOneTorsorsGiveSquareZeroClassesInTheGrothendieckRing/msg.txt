@@ -1,0 +1,9 @@
+Add GenusOneTorsorsGiveSquareZeroClassesInTheGrothendieckRing
+
+C_ξ × E ≅ C_{uξ} × E by SL₂(ℤ) twisting; x = [C_ξ] − [C_{uξ}] is square-zero
+and nonzero mod 𝕃 when uξ ∉ Aut(E)ξ (n = 5, u = 2). Nilpotents of K₀(Var_k)
+in dimension 1 over every finitely generated field of characteristic 0, p-adic
+fields and ℂ(t). Torsor products classified by GLₙ(End E)-orbits; local–global
+kernel of K₀ contains Ш(E)/Aut(E), infinite rank over ℚ.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
