@@ -1,0 +1,9 @@
+Add SeparatedApproximateRealisabilityAtTheConcurrenceWall: collapse, compactness, doubly exponential gap, Lipschitz stability below the wall, NP-complete gap problem at point-degree 3
+
+Approximate faithful point-line realisability with separation delta: collapse without delta;
+compactness and qualitative stability; explicit doubly exponential gap (Jeronimo-Perrucci-
+Tsigaridas Thm 1); linear stability at point-degree <= 2; the separated gap problem at
+point-degree 3 (lines <= 8) is NP-complete with 1/poly tolerances, against exact
+ER-completeness. Informal, not independently audited.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
