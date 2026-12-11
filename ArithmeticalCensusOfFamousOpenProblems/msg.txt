@@ -1,0 +1,8 @@
+Add ArithmeticalCensusOfFamousOpenProblems: levels of 40 open problems
+
+Theorem-level table: 29/40 arithmetical (Δ⁰₀ to Π⁰₄), 2 plausibly so, 9
+projective at face value with no known collapse (7 at Σ¹₁/Π¹₁, invariant subspace
+Π¹₂, Banach–Mazur rotation Π¹₃). Verdict on the hidden-Σ¹₁ thesis: mostly false,
+precise kernel identified. Informal, not independently audited.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
