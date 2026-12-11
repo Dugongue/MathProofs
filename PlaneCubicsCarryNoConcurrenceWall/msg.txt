@@ -1,0 +1,9 @@
+Add PlaneCubicsCarryNoConcurrenceWall
+
+Point–line schemes confined to an elliptic curve reduce to 3-term linear
+systems over E(K); the Desargues Δ = 3 wall vanishes at every degree.
+Realisability depends on (torsion, [rank > 0]); a fixed 18-point scheme is
+realisable on E(ℚ) iff rank > 0, so the uniform problem ≡_T rank positivity.
+Singular and reducible cubics give the K^×, K⁺, Menelaus and additive rows.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
