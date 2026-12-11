@@ -1,0 +1,5 @@
+Add HomogeneousSpaceWhiteheadPairings: homogeneous targets for number rings
+
+First Whitehead pairings of homogeneous spaces: torus quotients give exactly positive pencils with a definite member, T x SU(2)^p quotients give every symmetric pairing; number-ring multiplication comes from a torus quotient iff the field is totally real (Manin, Section 8).
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
