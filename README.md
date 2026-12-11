@@ -2180,3 +2180,8 @@ Because passive optics conserves photon number, simulations only need the n-phot
 <!-- exact-marked-commutator-isomorphism:start -->
 - [Exactly marked commutator isomorphism is tensor isomorphism](ExactMarkedCommutatorIsomorphism/README.md). Equivalence of alternating bilinear systems whose marks must match exactly, not just up to a common scalar, is many-one equivalent to 3-tensor isomorphism over every field. This closes the open cell of PinnedSystemEquivalenceIsTensorIsomorphism, Theorem 3. The proof appends a rigid three-dimensional gadget whose three marked forms e_i∧e_j force any projective equivalence to have a square multiplier, because det(D)·D^{-T} = νI forces D = cI. For odd p, isomorphism of class-2 exponent-p groups with exactly marked elements of the derived subgroup is therefore TI-complete. Informal written proofs, not independently audited; unconditional.
 <!-- exact-marked-commutator-isomorphism:end -->
+
+
+<!-- graph-isomorphism-with-linear-dimension-tensors:start -->
+- [GraphIsomorphismWithLinearDimensionTensors](GraphIsomorphismWithLinearDimensionTensors/README.md): graph isomorphism reduces, functorially and in polynomial time, to equivalence of the matrix space D + F·A_X (3-tensors of format n × n × (n+1), any field) and to isomorphism of class-2 exponent-p groups of order p^{3n+1}; earlier reductions were quadratic in n. So the least order of an isomorphism-reflecting map from graphs to groups lies between 2^{Ω(n^{2/3})} and 2^{O(n)}, and is 2^{Θ(n)} for automorphism-faithful maps; the faithful barrier survives any kernel not containing A_m. Informal, not independently audited.
+<!-- graph-isomorphism-with-linear-dimension-tensors:end -->

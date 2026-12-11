@@ -1,0 +1,8 @@
+Add GraphIsomorphismWithLinearDimensionTensors
+
+Graph isomorphism into 3-tensors of format n x n x (n+1) and class-2
+exponent-p groups of order p^(3n+1) by a rank-one rigidity gadget;
+optimal order of isomorphism-reflecting maps pinned to [n^(2/3), n];
+kernel-tolerant faithful barrier; conjunctive reductions = complete invariants.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
