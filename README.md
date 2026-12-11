@@ -3002,3 +3002,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- genus-four-twist-power-quotients-virtually-surject-onto-z:start -->
 - [GenusFourTwistPowerQuotientsVirtuallySurjectOntoZ](GenusFourTwistPowerQuotientsVirtuallySurjectOntoZ/) — From Yang's genus-four Ivanov counterexample: Mod(Σ₄)/⟨⟨T^k⟩⟩ virtually surjects onto ℤ^162 for every k divisible by 3 (new: Γ₄(12) infinite), plus a non-locally-rigid finite-image representation.
 <!-- genus-four-twist-power-quotients-virtually-surject-onto-z:end -->
+
+
+<!-- many-one-hilbert-tenth-over-q-with-eighty-three-unknowns:start -->
+- [ManyOneHilbertTenthOverQWithEightyThreeUnknowns](ManyOneHilbertTenthOverQWithEightyThreeUnknowns/) — HTP_n(ℚ) is Σ⁰₁-complete (many-one) for n ≥ 83, from Sun–Xie four unknowns plus Sun–Li; also 111 without the 2-converse, primes from ℤ⁶, BLIN_r(ℚ) undecidable for r ≥ 28
+<!-- many-one-hilbert-tenth-over-q-with-eighty-three-unknowns:end -->

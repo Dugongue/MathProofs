@@ -1,0 +1,5 @@
+Add ManyOneHilbertTenthOverQWithEightyThreeUnknowns: HTP_n(Q) Sigma1-complete for n >= 83
+
+Sun-Xie mixed Z^3 x N representation + Sun-Li 19-unknown definition of Z + a three-square sign gadget give a many-one reduction of every c.e. set to HTP_83(Q). 4k+7 over formally real fields; 111 without the pointwise 2-converse; primes as positive values on Z^6; BLIN_r(Q) undecidable for r >= 28. Written proof, not independently audited.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
