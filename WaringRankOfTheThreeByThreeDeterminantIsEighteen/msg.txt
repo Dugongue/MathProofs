@@ -1,0 +1,6 @@
+Add WaringRankOfTheThreeByThreeDeterminantIsEighteen: WR(det_3) = 18, human proof
+
+Fidelity audit of the Left to Solve item opg-waring-rank-of-determinant (faithful for d = 3; value first claimed in viXra 2010.0193).
+Full pen-and-paper proof of the lower bound read off the Lean certificate, with a new short kernel lemma; corollaries: rank 18 > Waring border rank 17, WR(perm_3) <= 16 < WR(det_3).
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

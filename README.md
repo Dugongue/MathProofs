@@ -3267,3 +3267,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- logic-audit-countable-provability-systems-are-finite:start -->
 - [LogicAuditCountableProvabilitySystemsAreFinite](LogicAuditCountableProvabilitySystemsAreFinite/) — Fidelity audit of eight Left to Solve logic and Busy Beaver results: one vacuous, one vacuous for intended instances (its omega-rule makes countable provability systems finite), three weakened, three faithful.
 <!-- logic-audit-countable-provability-systems-are-finite:end -->
+
+
+<!-- waring-rank-of-the-three-by-three-determinant-is-eighteen:start -->
+- [WaringRankOfTheThreeByThreeDeterminantIsEighteen](WaringRankOfTheThreeByThreeDeterminantIsEighteen/) — The 3×3 determinant is a sum of 18 cubes and no fewer: a human proof of the Lean-checked Left to Solve result, so det₃ has rank above border rank (18 > 17) and is harder than perm₃ (≤ 16).
+<!-- waring-rank-of-the-three-by-three-determinant-is-eighteen:end -->
