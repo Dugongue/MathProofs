@@ -1,0 +1,12 @@
+Add GenericActionWorldsForSpecialLinearTensorIsomorphism
+
+Relativised worlds for OQ 1.9. Fixed-language relativisation is degenerate:
+a failing world exists iff OQ 1.9 is false, which implies P != NP. Generic
+action worlds: with random labels and a TI oracle on structures of size
+<= 2^{n/2}/q, deciding TI_SL needs q^{n-1}/(12 gcd(n,q-1)) - 1 calls even with
+unbounded computation. With an exterior-algebra controller of size
+3*2^n + 1, one call suffices. Small GL^3-sets factor through det, and one
+permutation gadget of size (q-1)^3 suffices. Excluded: action-generic
+positive proofs and orbit-abstract negative proofs. Informal, unaudited.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
