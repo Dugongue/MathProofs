@@ -1,0 +1,10 @@
+Add LangHeightLowerBoundForEllipticCurvesUnderTheAnnouncedStatements
+
+Elliptic Lang height bounds from the announced statements:
+- Lang-Silverman at g=1 gives a field-uniform constant, polynomial in d.
+- Szpiro over Q plus Petsche gives sigma_E <= 11*2^(2^150) and h(P) >= 2^(-2^153) log|Delta|.
+- Szpiro over K gives c(K) polynomial in log|D_K|.
+- Uniform bounded-height counts over Q in all ranks.
+- Correction of the earlier packing claim (Prop. 1' of AnnouncedHeightLowerBoundsTorsionAndRanks).
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

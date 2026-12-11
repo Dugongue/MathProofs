@@ -1,0 +1,9 @@
+**[LangHeightLowerBoundForEllipticCurvesUnderTheAnnouncedStatements](LangHeightLowerBoundForEllipticCurvesUnderTheAnnouncedStatements/)**: Lang's lower bound for canonical heights on elliptic curves, through both announced routes (Alpöge, Dec 2026; proofs not public).
+
+- The announced Lang–Silverman statement at genus 1 gives ĥ(P) ≥ max{1, log rad N(f), h_F}/(3(2d)^{ack(32,1)}) over every field of degree d. The constant is independent of the field discriminant and polynomial in d.
+- Over Q, the announced Szpiro inequality with Petsche's polynomial bounds gives σ_E ≤ 11·2^{2^150} for every E/Q and an absolute constant: ĥ(P) ≥ 2^{-2^153}·log|Δ_E|.
+- Over K, it gives Lang with c(K)^{-1} polynomial in log|D_K|.
+- Consequences: a uniform count #{ĥ ≤ T} ≤ 16(1 + 2^{2^152+1}√(T/log N))^r for every E/Q, so the announced lattice-count clause holds over Q in all ranks.
+- Correction: that clause is not a packing consequence of the height gap when the rank exceeds log₂ B. In that range the implication would force lattice packing densities below B·2^{-r}, which is an open problem.
+
+Informal, not independently audited.

@@ -2507,3 +2507,16 @@ Desargues' Δ = 3 theorem makes faithful point–line realisability in P²(K) as
 <!-- tamagawa-quality-of-elliptic-curves-and-the-five-torsion-family:start -->
 **[TamagawaQualityOfEllipticCurvesAndTheFiveTorsionFamily](TamagawaQualityOfEllipticCurvesAndTheFiveTorsionFamily/)**: The curves y² + (B−A)xy − AB²y = x³ − ABx² (coprime squarefree A, B, A ≢ 3B mod 5) are semistable with conductor rad(AB(A²−11AB−B²)), a rational 5-torsion point and split I₅ at every prime of AB. Splitting the primes up to y between A and B gives limsup log τ·log log N/log N ≥ (log 5)/2 ≈ 0.805 unconditionally. This improves the earlier log 2 and answers de Weger's request (arXiv 2301.03050) for a positive lower bound on the limsup of the Tamagawa quality. Given the announced Szpiro inequality the limsup lies in [(log 5)/2, log 6], so Pasten's conjectured bound (7/3)·log 3 holds. Euler numbers and Shioda–Tate show that no one-parameter family specialised along two smooth axes can exceed log 56/5 ≈ 0.8051, and none of integral weight can exceed (log 5)/2. Informal, not independently audited.
 <!-- tamagawa-quality-of-elliptic-curves-and-the-five-torsion-family:end -->
+
+
+<!-- lang-height-lower-bound-for-elliptic-curves-under-the-announced-statements:start -->
+**[LangHeightLowerBoundForEllipticCurvesUnderTheAnnouncedStatements](LangHeightLowerBoundForEllipticCurvesUnderTheAnnouncedStatements/)**: Lang's lower bound for canonical heights on elliptic curves, through both announced routes (Alpöge, Dec 2026; proofs not public).
+
+- The announced Lang–Silverman statement at genus 1 gives ĥ(P) ≥ max{1, log rad N(f), h_F}/(3(2d)^{ack(32,1)}) over every field of degree d. The constant is independent of the field discriminant and polynomial in d.
+- Over Q, the announced Szpiro inequality with Petsche's polynomial bounds gives σ_E ≤ 11·2^{2^150} for every E/Q and an absolute constant: ĥ(P) ≥ 2^{-2^153}·log|Δ_E|.
+- Over K, it gives Lang with c(K)^{-1} polynomial in log|D_K|.
+- Consequences: a uniform count #{ĥ ≤ T} ≤ 16(1 + 2^{2^152+1}√(T/log N))^r for every E/Q, so the announced lattice-count clause holds over Q in all ranks.
+- Correction: that clause is not a packing consequence of the height gap when the rank exceeds log₂ B. In that range the implication would force lattice packing densities below B·2^{-r}, which is an open problem.
+
+Informal, not independently audited.
+<!-- lang-height-lower-bound-for-elliptic-curves-under-the-announced-statements:end -->
