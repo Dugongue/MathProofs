@@ -1,0 +1,10 @@
+Add BrodyHyperbolicityIsSigmaTwoAndTheRemainingAnnouncedClauses
+
+Brody hyperbolicity over Qbar is Sigma02 (approximate polynomial Brody
+discs), so announced statement 25 is arithmetical. Sector bijections:
+rational, degree >= 2, degree >= 3 only with degenerate top form;
+SectorPacking Pi04. Complexity table for the remaining 27 statements,
+internal redundancies of 20, 40, 41, absoluteness except Zilber-Pink.
+Unconditional.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
