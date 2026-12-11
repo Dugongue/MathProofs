@@ -1,0 +1,6 @@
+Add Sigma11CompilerTwelveProblemsIndex
+
+Index table for twelve problems through the Sigma^1_1 compiler: hierarchy
+positions, compiler verdicts, best new results, package shas.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
