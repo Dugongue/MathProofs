@@ -2105,3 +2105,8 @@ Because passive optics conserves photon number, simulations only need the n-phot
 <!-- diagonal-padding-dichotomy-for-hilberts-tenth-problem:start -->
 - [DiagonalPaddingDichotomyForHilbertsTenthProblem](DiagonalPaddingDichotomyForHilbertsTenthProblem/) — Adding a diagonal block D = Σ a_i x_i^k in s ≥ 2k+1 fresh variables to an arbitrary Diophantine equation gives a decidable class iff D is universal over every completion of ℚ, and a Σ⁰₁-complete class otherwise (decidable side via Hypothesis K*, Hexagon 2612.01182; unconditional for k = 2 and s ≥ min(2^k, k(k+1))+1).
 <!-- diagonal-padding-dichotomy-for-hilberts-tenth-problem:end -->
+
+
+<!-- diagonal-systems-in-general-position-are-decidable:start -->
+- [DiagonalSystemsInGeneralPositionAreDecidable](DiagonalSystemsInGeneralPositionAreDecidable/) — A system of R diagonal degree-k equations whose columns contain 2k+1 disjoint nonsingular R-blocks satisfies a strict Hasse principle with an explicit finite prime set, so strict integral solvability is decidable (via Hypothesis K*, Hexagon 2612.01182; unconditional for k = 2).
+<!-- diagonal-systems-in-general-position-are-decidable:end -->

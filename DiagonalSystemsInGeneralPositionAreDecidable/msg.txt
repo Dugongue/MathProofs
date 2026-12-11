@@ -1,0 +1,10 @@
+Add DiagonalSystemsInGeneralPositionAreDecidable: k-spread diagonal systems satisfy a strict Hasse principle
+
+Systems of R diagonal degree-k equations whose coefficient columns contain 2k+1
+disjoint nonsingular R-blocks: asymptotic count of strict solutions, strict Hasse
+principle with an explicit finite set of primes, and decidability of strict integral
+solvability. Block bound |A(q)| << q^(-1-1/k+eps) for the singular series.
+Mean value from Hypothesis K* (Davidson-Wooley, Hexagon 2612.01182, from the
+announced Bombieri-Lang theorem); unconditional for k = 2 and with 2^k+1 or
+k(k+1)+1 blocks. Contrast with Buchi's sparse undecidable quadratic systems.
+Written proof, not independently audited.

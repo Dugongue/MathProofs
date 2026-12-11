@@ -1,0 +1,1 @@
+- [DiagonalSystemsInGeneralPositionAreDecidable](DiagonalSystemsInGeneralPositionAreDecidable/) — A system of R diagonal degree-k equations whose columns contain 2k+1 disjoint nonsingular R-blocks satisfies a strict Hasse principle with an explicit finite prime set, so strict integral solvability is decidable (via Hypothesis K*, Hexagon 2612.01182; unconditional for k = 2).
