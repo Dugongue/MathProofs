@@ -84,6 +84,7 @@ So the Betti number alone does not decide the question.
 |---|---|
 | cohomology rings of closed manifolds; Poincaré duality over ℤ modulo torsion | classical |
 | Hodge decomposition; Albanese map; positivity of ∫ η ∧ η̄ for holomorphic d-forms | classical Hodge theory |
+| maximal Albanese dimension ⇔ some wedge of d holomorphic 1-forms is nonzero (the criterion behind Corollary 2) | F. Catanese, "Moduli and classification of irregular Kaehler manifolds (and algebraic varieties) with Albanese general type fibrations", Invent. Math. 104 (1991); also used in generic vanishing (M. Green, R. Lazarsfeld). Corollary 2 is this classical criterion combined with Theorem 1; only the decidable/universal split is new |
 | rank-3 integer completion undecidable | Shitov, arXiv 1611.01559 (via the rank law) |
 | CSP and Diophantine problems on cohomology rings | no prior statement found. A search for cup-product Diophantine problems found Gray–Levine, arXiv 2512.07690: equations in Seifert 3-manifold *groups*. That is a different problem: it concerns π_1, not cohomology |
 
@@ -96,4 +97,4 @@ So the Betti number alone does not decide the question.
 
 ## Credits
 
-D. Sullivan; W. Hodge; Y. Shitov; V. Diekert, M. Elder; Garreta, Miasnikov, Ovchinnikov (e-interpretation); F. Manin (Conjecture 7.2). Source packages: FullGateLawForExistentialUniversality, CupProductGatesOnThreeManifolds, RankLawForIntegralBilinearForms, FixedObjectUniversalityForDecisionProblems, FeasibleManinBilinearSystems.
+D. Sullivan; W. Hodge; F. Catanese (Albanese-dimension criterion behind Corollary 2); M. Green, R. Lazarsfeld; Y. Shitov; V. Diekert, M. Elder; Garreta, Miasnikov, Ovchinnikov (e-interpretation); F. Manin (Conjecture 7.2). Source packages: FullGateLawForExistentialUniversality, CupProductGatesOnThreeManifolds, RankLawForIntegralBilinearForms, FixedObjectUniversalityForDecisionProblems, FeasibleManinBilinearSystems.
