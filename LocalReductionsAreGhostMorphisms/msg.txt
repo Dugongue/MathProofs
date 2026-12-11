@@ -1,0 +1,9 @@
+Add LocalReductionsAreGhostMorphisms: transport theorem with linear level shift
+
+(k,m)-local maps are ghost morphisms for Sherali-Adams (shift kd+m) and
+sum-of-squares (shift ke+ceil(m/2)) frames; Boolean converse via the
+junta bound. Dictionary: gadgets (Tulsiani), pp-interpretations and
+homomorphic equivalence (Atserias-Ochremiak), abelianization to operator
+frames, morphisms of varieties for descent frames. Credits prior art.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
