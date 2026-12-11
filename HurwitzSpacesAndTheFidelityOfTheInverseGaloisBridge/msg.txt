@@ -1,0 +1,10 @@
+Add HurwitzSpacesAndTheFidelityOfTheInverseGaloisBridge
+
+Regular IGP in the fidelity hierarchy: stack bridge is an equivalence of
+groupoids, coarse bridge parsimonious for trivial centre; Z/2 with two
+branch points is a natural fidelity -1 / not 0 example; PGL2-twist test
+(P1 vs pointless conic) shows geometric Hurwitz data with Galois and
+Frobenius structure cannot decide fixed-(G,n) realisability; what
+homological stability does and does not transfer. Informal.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
