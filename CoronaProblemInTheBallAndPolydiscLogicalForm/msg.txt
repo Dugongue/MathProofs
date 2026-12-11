@@ -1,0 +1,5 @@
+Add CoronaProblemInTheBallAndPolydiscLogicalForm
+
+Logical form of the several-variable corona problem (Pi^1_1 qualitative, Pi^0_3 with bounds), product amplification Corona(Omega x D) => uniform bounds on Omega, polydisc ladder, compactness collapse of the compiler, elementary solvable classes. Informal, not independently audited; the corona problem in the ball and polydisc remains open.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
