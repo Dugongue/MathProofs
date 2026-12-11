@@ -1,0 +1,12 @@
+Add SubringsOfQAndTheEnumerationDegrees: subrings of Q as a model of the e-degrees
+
+Existential definability between subrings Z[1/S] of Q is enumeration
+reducibility between the sets of inverted primes, and every e-degree
+occurs. Totality and cototality get intrinsic ring forms. HTP(R_S) <=_T S
+holds iff S is Turing-maximal in its e-degree, and every degree contains
+such an S. Compositum and intersection are not invariant. Em's skip
+theorems transfer to rings. Both open questions of
+Eisenträger–Miller–Park–Shlapentokh have positive answers.
+Verdict: the fit is real but is a dictionary. Informal, not audited.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
