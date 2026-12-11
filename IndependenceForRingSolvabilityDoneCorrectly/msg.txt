@@ -1,0 +1,5 @@
+Add IndependenceForRingSolvabilityDoneCorrectly
+
+Correction of the independence claim for Sigma^1_1-complete rings: absoluteness ceiling, existence-side Goedel independence over the Witt ring (impossible over Z), compilation transports provability, five-part corrected statement with counterexamples. Informal, not independently audited.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
