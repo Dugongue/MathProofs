@@ -1,0 +1,1 @@
+- [EllipticModularValuesHilbertTwelveNoGo](EllipticModularValuesHilbertTwelveNoGo/) — Exponential and elliptic modular values generate K^ab exactly for K = ℚ and imaginary quadratic K; for every other K they add only a pro-2 extension over the cyclotomic-CM part and miss an ℓ-part for every odd ℓ.

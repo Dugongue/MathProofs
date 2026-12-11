@@ -1,0 +1,8 @@
+Add EllipticModularValuesHilbertTwelveNoGo: elliptic modular values solve Hilbert 12 exactly for Q and imaginary quadratic fields
+
+Algebraic values of exp(2 pi i z) and all elliptic modular functions generate
+the compositum F_CM of imaginary quadratic K^ab. For every other number field K,
+K^ab meets K.F_CM in a pro-2 extension of K.Q^ab.prod K_i^ab, while the deficit
+has nontrivial l-part for every odd prime l. Written proof, not audited.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

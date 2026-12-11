@@ -3342,3 +3342,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- unit-rank-barrier-for-polynomial-time-explicit-class-field-theory:start -->
 - [UnitRankBarrierForPolynomialTimeExplicitClassFieldTheory](UnitRankBarrierForPolynomialTimeExplicitClassFieldTheory/) — Polynomial-time explicit class field theory with reciprocity exists for Q and imaginary quadratic fields, and for any other field would put unit-subgroup membership mod m in P; computability alone trivialises Hilbert 12.
 <!-- unit-rank-barrier-for-polynomial-time-explicit-class-field-theory:end -->
+
+
+<!-- elliptic-modular-values-hilbert-twelve-no-go:start -->
+- [EllipticModularValuesHilbertTwelveNoGo](EllipticModularValuesHilbertTwelveNoGo/) — Exponential and elliptic modular values generate K^ab exactly for K = ℚ and imaginary quadratic K; for every other K they add only a pro-2 extension over the cyclotomic-CM part and miss an ℓ-part for every odd ℓ.
+<!-- elliptic-modular-values-hilbert-twelve-no-go:end -->
