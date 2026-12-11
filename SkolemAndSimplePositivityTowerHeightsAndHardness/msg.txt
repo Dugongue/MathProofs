@@ -1,0 +1,10 @@
+Add SkolemAndSimplePositivityTowerHeightsAndHardness
+
+Given the 41 announced statements (Alpoge, Dec 2026; proofs not public):
+Skolem in 7-EXPTIME and simple positivity in 8-EXPTIME from the explicit
+constants; unconditional NP-hardness of Skolem for simple recurrences and
+coNP-hardness of (ultimate) positivity for simple recurrences; two growth
+corrections to SkolemProblemAtEveryFixedOrderInCoRP. Informal, not
+independently audited.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
