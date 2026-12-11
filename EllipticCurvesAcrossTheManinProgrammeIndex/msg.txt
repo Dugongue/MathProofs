@@ -1,0 +1,8 @@
+Add EllipticCurvesAcrossTheManinProgrammeIndex
+
+Index of the elliptic-curve transfer of the Manin programme: nine packages
+ranked, a transfer table with one row per result family, the unified statement
+(one moving invariant, the Mordell–Weil group, with two exceptions: the
+Weil–Châtelet group and the period lattice), and the open cells.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
