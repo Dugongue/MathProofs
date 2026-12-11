@@ -2375,3 +2375,8 @@ Because passive optics conserves photon number, simulations only need the n-phot
 <!-- alternating-two-path-interprets-divisibility-arithmetic:start -->
 **AlternatingTwoPathInterpretsDivisibilityArithmetic** — The smallest open cell of the product read-out law, separate one-value observations of the Plücker coordinates ω12 and ω23 of x ∧ y in ℤ³ (readable middle coordinate on both sides, vanishing dual pairing), interprets positive existential (ℤ; +, |): a 2×2 block with unimodular right sides adds coprime registers, an isotropic gate with a primitive partner divides, and a Chinese-remainder lemma gives full addition. So the λ* = 0 side is not linear; it sits at least at Lipshitz–Bel'tyukov divisibility arithmetic, which matches the local upper bound of the companion package and motivates a tameness form of the necessity conjecture. Informal, not independently audited.
 <!-- alternating-two-path-interprets-divisibility-arithmetic:end -->
+
+
+<!-- isotropic-blocks-are-locally-tame:start -->
+**IsotropicBlocksAreLocallyTame** — The dual pairing λ*(f, g) of the product read-out law is basis-free: it vanishes exactly when the trapped lines ker f, ker g are λ-orthogonal, an invariant of every linear re-presentation. For an isotropic pair, every 2×2 block with any invertible right-side matrix acts on readable values by (σ1, σ2) = (δΛ12)^{−1}(s2, −s1)K with δ from a finite set, and single gates give gcd-divisibilities; all these relations are positive existentially definable in (ℤ; +, |), whereas anisotropic blocks define multiplication. The necessity direction thus reduces to a global tameness statement. Informal, not independently audited.
+<!-- isotropic-blocks-are-locally-tame:end -->

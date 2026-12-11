@@ -1,0 +1,10 @@
+Add IsotropicBlocksAreLocallyTame
+
+Intrinsic form of the dual pairing (lambda* = 0 iff the trapped lines are
+orthogonal), invariance under re-presentation, a normal form, and the
+register relation of every isotropic 2x2 block for every invertible right
+side: finite unions of linear maps with gcd conditions, definable in
+existential (Z; +, |). Local dichotomy: anisotropic blocks multiply,
+isotropic gadgets only divide.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
