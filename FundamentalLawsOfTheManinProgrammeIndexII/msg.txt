@@ -1,0 +1,8 @@
+Add FundamentalLawsOfTheManinProgrammeIndexII
+
+Second-round index: master law on full interfaces (interaction + cube),
+Conjecture G for single forms, corrected linear-shadow law, frame laws
+IV-V, fidelity retirement, consequences by field, refuted candidates,
+corrections, open problems, verdict, links with shas.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
