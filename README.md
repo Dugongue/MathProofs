@@ -3032,3 +3032,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- under-bombieri-lang-integers-are-diophantine-only-through-intermediate-type-varieties:start -->
 - [UnderBombieriLangIntegersAreDiophantineOnlyThroughIntermediateTypeVarieties](UnderBombieriLangIntegersAreDiophantineOnlyThroughIntermediateTypeVarieties/) — Under Bombieri-Lang and the rationally connected case of Mazur, every Diophantine definition of Z in Q runs through a variety with dense points that is neither of general type nor rationally connected, with a positive-dimensional non-uniruled MRC base not of general type; plus a period-conjecture and Schanuel world ledger.
 <!-- under-bombieri-lang-integers-are-diophantine-only-through-intermediate-type-varieties:end -->
+
+
+<!-- no-dichotomy-repaired-with-polynomial-time-relations:start -->
+- [NoDichotomyRepairedWithPolynomialTimeRelations](NoDichotomyRepairedWithPolynomialTimeRelations/) — the no-dichotomy proof of 4bd2f9a used a non-polynomial predicate; one polynomial-time binary relation repairs it, so BEX dichotomy ⇔ P = NP stands, relativizes, and is twinned with canonical forms in every oracle world
+<!-- no-dichotomy-repaired-with-polynomial-time-relations:end -->

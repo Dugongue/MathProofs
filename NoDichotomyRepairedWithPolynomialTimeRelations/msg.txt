@@ -1,0 +1,8 @@
+Add NoDichotomyRepairedWithPolynomialTimeRelations: BEX dichotomy iff P = NP, repaired with a polynomial-time relation
+
+The structure M_A of 4bd2f9a has U = 1W ∪ 0A, which is in P only if A is; the proofs of
+Theorems B, C, E apply it with A not in P. A single binary relation R(x, #xa) checking an NP
+witness restores universality for every A in NP, hence dichotomy iff P = NP and the GI example.
+Theorem C (small slices) is downgraded to open. The repaired proof relativizes, giving a twin
+equivalence with Hexagon 2612.00981 in every oracle world and a relativization barrier.
+Written proof, not independently audited.

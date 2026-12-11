@@ -1,0 +1,1 @@
+- [NoDichotomyRepairedWithPolynomialTimeRelations](NoDichotomyRepairedWithPolynomialTimeRelations/) — the no-dichotomy proof of 4bd2f9a used a non-polynomial predicate; one polynomial-time binary relation repairs it, so BEX dichotomy ⇔ P = NP stands, relativizes, and is twinned with canonical forms in every oracle world
