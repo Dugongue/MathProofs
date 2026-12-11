@@ -1,0 +1,3 @@
+Add RiemannCriteriaWindowAtRamanujanConstant: Robin-type RH criteria form one window, sharp at Ramanujan constant
+
+Window law: with g(n)=e^gamma loglog n - sigma(n)/n, any eventual criterion g+E>0 with E=O((log n)^{-1/2}) and liminf E sqrt(log n) > -c_R (Ramanujan, c_R=1.3932) is equivalent to RH; bottom edge sharp at c* under RH, top edge crossed by Robin unconditional inequality. New: RH iff sigma(n) < e^gamma n loglog n - n/sqrt(log n) eventually; quantitative Lagarias. Crosses Hexagon 2612.01228 with the Pi01 analysis. Written proof, not independently audited.

@@ -1,0 +1,1 @@
+- [RiemannCriteriaWindowAtRamanujanConstant](RiemannCriteriaWindowAtRamanujanConstant/) — Robin, Lagarias, Ramanujan and the colossally abundant criteria of 2612.01228 are points of one window: g(n)+E(n)>0 eventually is RH-equivalent iff E=O((log n)^{-1/2}) stays above -c_R/sqrt(log n), c_R=1.3932; sharp at both edges.

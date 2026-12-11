@@ -2783,3 +2783,8 @@ A topological test of the full-gate law. For a closed oriented 3-manifold M, pre
 <!-- fppf-obstructions-live-off-the-curvilinear-locus:start -->
 - [FppfObstructionsLiveOffTheCurvilinearLocus](FppfObstructionsLiveOffTheCurvilinearLocus/) — Over absolutely integrally closed local rings a finite free cover lacks a section only if every fibre factor has embedding dimension >= 2: syntomic covers of rank <= 3 always split, and binary n-ic rings obstruct in every rank n >= 3.
 <!-- fppf-obstructions-live-off-the-curvilinear-locus:end -->
+
+
+<!-- riemann-criteria-window-at-ramanujan-constant:start -->
+- [RiemannCriteriaWindowAtRamanujanConstant](RiemannCriteriaWindowAtRamanujanConstant/) — Robin, Lagarias, Ramanujan and the colossally abundant criteria of 2612.01228 are points of one window: g(n)+E(n)>0 eventually is RH-equivalent iff E=O((log n)^{-1/2}) stays above -c_R/sqrt(log n), c_R=1.3932; sharp at both edges.
+<!-- riemann-criteria-window-at-ramanujan-constant:end -->
