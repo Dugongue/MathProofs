@@ -3112,3 +3112,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- hexagon-weekly-top-twenty-crossover-round-two-index:start -->
 - [HexagonWeeklyTopTwentyCrossoverRoundTwoIndex](HexagonWeeklyTopTwentyCrossoverRoundTwoIndex/) — index, round two: five packages on the open questions; HTP_n(Q) Sigma01-complete for n >= 27, no loop fails over every finite field of characteristic 2
 <!-- hexagon-weekly-top-twenty-crossover-round-two-index:end -->
+
+
+<!-- palomar-registry-crossover-index:start -->
+- [PalomarRegistryCrossoverIndex](PalomarRegistryCrossoverIndex/) — index of four crossovers between Lean-verified Palomar registry entries and the Manin decidability programme: polynomial Pell in coRP, computable frustration-free gaps, consensus = mortality one dimension down, real parameters cost one jump
+<!-- palomar-registry-crossover-index:end -->

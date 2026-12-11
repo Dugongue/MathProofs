@@ -1,0 +1,1 @@
+- [PalomarRegistryCrossoverIndex](PalomarRegistryCrossoverIndex/) — index of four crossovers between Lean-verified Palomar registry entries and the Manin decidability programme: polynomial Pell in coRP, computable frustration-free gaps, consensus = mortality one dimension down, real parameters cost one jump

@@ -1,0 +1,5 @@
+Add PalomarRegistryCrossoverIndex: four Palomar registry crossovers
+
+Index of four packages crossing Lean-verified Palomar entries 000020, 000078, 000042, 000059 with the Manin decidability programme.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
