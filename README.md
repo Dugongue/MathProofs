@@ -2055,3 +2055,8 @@ Because passive optics conserves photon number, simulations only need the n-phot
 <!-- rational-psd-rank-is-undecidable:start -->
 - [RationalPsdRankIsUndecidable](RationalPsdRankIsUndecidable/) — deciding psd rank ≤ r with rational positive semidefinite factors is Σ⁰₁-complete, while real psd rank is computable; Shitov's ∃R reduction is shown to be defined over Q
 <!-- rational-psd-rank-is-undecidable:end -->
+
+
+<!-- faithful-graph-to-group-reductions-are-exponential:start -->
+- [FaithfulGraphToGroupReductionsAreExponential](FaithfulGraphToGroupReductionsAreExponential/) — Unconditional barrier for GI ≤ GpI-Table: if A_n acts faithfully on a group G then |G| ≥ 2^{(1−o(1))√(n log n)}, and |G| ≥ 2^{⌊n/4⌋} using the classification. Hence every automorphism-faithful (e.g. faithful functorial, Baer–Lovász–Tutte-shaped) reduction from GI to Cayley-table group isomorphism is exponential, while under the claimed Qiao–Zhang poly(N) GpI algorithm any polynomial reduction would already give GI ∈ P. Informal, not independently audited.
+<!-- faithful-graph-to-group-reductions-are-exponential:end -->

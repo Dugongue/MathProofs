@@ -1,0 +1,5 @@
+Add FaithfulGraphToGroupReductionsAreExponential: automorphism-faithful GI to GpI-Table reductions need exponential group order
+
+Groups of order N have at most N^{log N} automorphisms; an alternating group A_n acting faithfully forces order 2^{Omega(sqrt(n log n))} unconditionally and 2^{floor(n/4)} with the classification. On the GI-complete class of K_m-padded graphs this rules out every polynomial automorphism-faithful reduction from GI to group isomorphism in the Cayley-table model.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
