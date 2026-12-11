@@ -1,0 +1,8 @@
+Add GeneralLinearStringIsomorphismByDegree
+
+Babai GL(k,p)-string isomorphism after polynomial-time group isomorphism:
+equals colour-preserving group isomorphism; degree <= 3 layer in poly(p^k)
+via QZ Thm 8.10 (all p, cubic Boolean functions under AGL); counting
+barrier for kernel routes at degree >= 4 and for general strings.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
