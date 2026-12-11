@@ -1,0 +1,9 @@
+Add HilbertTenthProblemForAdditionAndAnEllipticCurve: genus law for (K; +, curve)
+
+Parabola or split hyperbola: multiplication is pp-definable, so H10(K).
+Elliptic curve: Diophantine sets are linear images of Faltings coset unions;
+decidable in rank 0 and relative to Mordell-Weil generators given the
+announced effective Faltings statement. Genus >= 2: finitely many points.
+Z Diophantine in (Q; +, E) left open. Informal, not independently audited.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
