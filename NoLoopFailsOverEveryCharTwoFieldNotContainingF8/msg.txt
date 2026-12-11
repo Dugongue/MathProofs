@@ -1,0 +1,5 @@
+Add NoLoopFailsOverEveryCharTwoFieldNotContainingF8: no loop counterexamples over every char-2 field without F_8
+
+Extension of scalars of the F_2 counterexample of Hexagon 2612.01270; over fields containing F_8 the loop splits into a 3-cycle, case open.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

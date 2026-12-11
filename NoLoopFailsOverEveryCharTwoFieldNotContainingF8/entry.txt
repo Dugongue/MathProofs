@@ -1,0 +1,1 @@
+- [NoLoopFailsOverEveryCharTwoFieldNotContainingF8](NoLoopFailsOverEveryCharTwoFieldNotContainingF8/) — By base change of the counterexample in Hexagon 2612.01270, strong no loop fails over every characteristic-2 field not containing F_8 (all F_{2^m} with 3 ∤ m, F_2(t), ...); fields containing F_8 stay open.

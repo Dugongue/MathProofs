@@ -2987,3 +2987,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- perfect-generation-undecidable-on-afixed-global-dimension-two-algebra:start -->
 - [PerfectGenerationUndecidableOnAFixedGlobalDimensionTwoAlgebra](PerfectGenerationUndecidableOnAFixedGlobalDimensionTwoAlgebra/) — On one fixed three-vertex algebra of global dimension two, whether a two-term perfect complex classically generates per (equivalently, whether a universal localization is zero) is undecidable, Σ⁰₁-complete for suitable G.
 <!-- perfect-generation-undecidable-on-afixed-global-dimension-two-algebra:end -->
+
+
+<!-- no-loop-fails-over-every-char-two-field-not-containing-f8:start -->
+- [NoLoopFailsOverEveryCharTwoFieldNotContainingF8](NoLoopFailsOverEveryCharTwoFieldNotContainingF8/) — By base change of the counterexample in Hexagon 2612.01270, strong no loop fails over every characteristic-2 field not containing F_8 (all F_{2^m} with 3 ∤ m, F_2(t), ...); fields containing F_8 stay open.
+<!-- no-loop-fails-over-every-char-two-field-not-containing-f8:end -->
