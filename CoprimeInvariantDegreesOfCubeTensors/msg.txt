@@ -1,0 +1,9 @@
+Add CoprimeInvariantDegreesOfCubeTensors
+
+SL_n^3-invariants of n x n x n tensors occur in degrees dn with gcd(d) = 1
+for every n >= 3, over C and every finite field (gcd 2 for n = 2). This
+closes Remark 8 of ChargePseudorandomnessForSpecialLinearTI. Includes the
+visible-charge theorem and the generic reduction of TI_SL to TI plus one
+invariant-equality test when gcd(n, q-1) = 1. OQ 1.9 remains open.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
