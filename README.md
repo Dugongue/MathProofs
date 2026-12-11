@@ -1784,3 +1784,8 @@ The degree-four construction is not formalised. It enters as an explicit hypothe
 <!-- strong-shift-equivalence-arithmetical-position:start -->
 **[StrongShiftEquivalenceArithmeticalPosition](StrongShiftEquivalenceArithmeticalPosition/)**: Williams' problem located exactly. Strong shift equivalence over Z_+ is Sigma^0_1, not Sigma^1_1. Elementary SSE between essential matrices and size-bounded SSE between irreducible matrices are decidable (Perron entry bound lambda^m). SSE is decidable iff there is a computable size bound on intermediate matrices. For Z^d SFTs with d >= 2, conjugacy (even to the full 2-shift) is Sigma^0_1-complete. Conjugacy of arbitrary subshifts is F_sigma; the analytic level appears only for measure conjugacy. Informal, not independently audited.
 <!-- strong-shift-equivalence-arithmetical-position:end -->
+
+
+<!-- hyperfiniteness-problems-in-the-projective-hierarchy:start -->
+**HyperfinitenessProblemsInTheProjectiveHierarchy** - Exact projective positions of the hyperfiniteness problems: hyperfinite CBERs form a Sigma^1_2, Pi^1_1-hard (so non-Sigma^1_1) set; a uniform "hyperfinite iff compiled analytic system unsolvable" certificate exists iff hyperfinite CBERs are Pi^1_1 (Frisch-Shinko-Vidnyanszky Q0.1), which would solve the union problem; Weiss's question for one group is Sigma^1_2 (forcing-immune), Pi^1_3 overall; "all CBERs Borel bounded" is the single Pi^1_3 sentence "E_inf Borel bounded" and implies the union problem; "every Polish group graphic" is the Arant-Kechris-Lutz question, Pi^1_4, at a level where graphability can be ZFC-independent. All problems open. Informal, not independently audited.
+<!-- hyperfiniteness-problems-in-the-projective-hierarchy:end -->

@@ -1,0 +1,7 @@
+Add HyperfinitenessProblemsInTheProjectiveHierarchy
+
+Hierarchy positions of union problem, Weiss's question, Borel boundedness and
+graphic Polish groups; Pi^1_1-hardness of hyperfiniteness; compiler equivalence
+with FSV Question 0.1; absoluteness consequences; corrections.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
