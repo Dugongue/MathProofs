@@ -1,0 +1,1 @@
+- [NewHexagonWorksGeneralLawsIndex](NewHexagonWorksGeneralLawsIndex/) — ranked index of six general laws from Hexagon 2612.01193–01270: uniformization flips decidability of special points (6.5), effective André–Oort = existential decidability (5.5), rank bounds transfer to colouring and pure pairs (5.5)

@@ -1,0 +1,3 @@
+Add NewHexagonWorksGeneralLawsIndex: ranked index of six laws from the newest Hexagon works
+
+Top: uniformization flips decidability of special points (6.5). All informal, not independently audited.
