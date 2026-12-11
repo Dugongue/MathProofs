@@ -1,0 +1,9 @@
+Add FourRichLinesOverFiniteFields: Erdős #101 fails over every finite field
+
+Exact count of four-point lines on the quartic graph over F_q (q odd):
+(q^2-1)/24, (q-1)(q-11)/24 or (q-1)(q-3)/24, with no five collinear.
+In characteristics 2 and 3, embedded AG(m,4) and PG(m-1,3) attain the
+trivial maximum n(n-1)/12. The cubic graph has exactly the Green-Tao
+orchard number of three-point lines. Informal, not independently audited.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
