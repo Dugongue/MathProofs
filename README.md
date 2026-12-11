@@ -2738,3 +2738,8 @@ A topological test of the full-gate law. For a closed oriented 3-manifold M, pre
 <!-- rational-product-vector-trichotomy:start -->
 - [RationalProductVectorTrichotomy](RationalProductVectorTrichotomy/) — Rational product vectors in rational subspaces of Q^a⊗Q^b: decidable for min(a,b) ≤ 2, equivalent to rational points on plane curves at 3, Σ⁰₁-complete at one fixed format
 <!-- rational-product-vector-trichotomy:end -->
+
+
+<!-- announced-statements-jointly-assumed-manin-programme-index:start -->
+**AnnouncedStatementsJointlyAssumedManinProgrammeIndex**: index of 12 packages that assume the announced Alpöge statements (Dec 2026; proofs not public) simultaneously and cross them with the Manin programme and its extensions. Main mechanism: Serre uniformity (33) bounds the primes and uniform Mordell (23) bounds the exponents, so given both, cyclic isogeny degrees over fields of degree ≤ d divide an explicit N₀(d) ∈ E^11, the exceptional levels of X₀⁺(N)(ℚ) are finite, and bounded-degree special closures in Y(1)ⁿ come from a finite list. Linear Subspace (13) puts fixed-order Skolem in deterministic P and S-unit systems in NP-complete. Also: low-degree points counted by discriminant (23 + 34), the S-integer restricted-multiplication ladder (13 + 16), point-counting measures and an unconditional non-nilpotent local–global class in K₀(Var), and the logical complexity of the conjunction. Ranks, special varieties, Schanuel and non-split Cartan stay out of reach. Informal, not independently audited.
+<!-- announced-statements-jointly-assumed-manin-programme-index:end -->
