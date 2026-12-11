@@ -1894,3 +1894,8 @@ ProjectiveFlagRingsOfWittVectors: Hilbert's tenth problem over the big Witt vect
 <!-- size-bounds-for-strong-shift-equivalence-are-component-stability:start -->
 **[SizeBoundsForStrongShiftEquivalenceAreComponentStability](SizeBoundsForStrongShiftEquivalenceAreComponentStability/)**: Williams' problem in the fidelity hierarchy (informal, not independently audited). Decidability of strong shift equivalence over ℤ₊ is equivalent to a computable stabilisation modulus for π₀ of the size filtration of Wagoner's complex. This is a tier-0 effectivity condition, not a finiteness property of the fundamental groupoid. The tier-1 analogue (every automorphism realised by paths through bounded-size matrices) is false for the {0,1} complex, because Aut(σ_A) is not finitely generated. For ℤ₊ it is equivalent to finite generation of Aut(σ_A)/Simp(A), which is open. Decidability of components is not a homotopy invariant. Williams' problem stays OPEN.
 <!-- size-bounds-for-strong-shift-equivalence-are-component-stability:end -->
+
+
+<!-- measure-hyperfiniteness-is-pi-one-one-complete-and-the-missing-certificate:start -->
+**[MeasureHyperfinitenessIsPiOneOneCompleteAndTheMissingCertificate](MeasureHyperfinitenessIsPiOneOneCompleteAndTheMissingCertificate/)**: measure-hyperfinite CBERs form a Π¹₁-complete set, via a countable criterion for μ-hyperfiniteness. Faithfulness of the measure bridge (HYP = MHYP) implies FSV Question 0.1, the union problem and Weiss; conditionally on FSV Problem 5.1(1), HYP is Π¹₁ iff HYP = MHYP. Forgetful, measured and category invariants are shown blind by tier; cost and ℓ²-Betti numbers are structured tier-0. Informal, not independently audited.
+<!-- measure-hyperfiniteness-is-pi-one-one-complete-and-the-missing-certificate:end -->
