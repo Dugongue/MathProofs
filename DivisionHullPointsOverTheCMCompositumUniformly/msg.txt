@@ -1,0 +1,10 @@
+Add DivisionHullPointsOverTheCMCompositumUniformly
+
+Given announced statements 32 (torsion over K·Q^CM) and 23 jointly:
+points of a pointed genus-g curve over K·Q^CM (contains Q^ab, Q^tr) in the
+division hull of J(K) are at most ack(11,g+d+5) + 2M^{2g}, independent of
+rank and height. With 28 instead of 23: same for hyperbolic subvarieties
+of abelian varieties. Given 32 the curve statement is equivalent to
+uniform Mordell for pointed curves.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
