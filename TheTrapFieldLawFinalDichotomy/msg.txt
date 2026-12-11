@@ -1,0 +1,3 @@
+Add TheTrapFieldLawFinalDichotomy: trap field upstairs, unipotent flip, effective Andre-Oort downstairs, graph of j in Sigma^0_2
+
+Siegel q-coordinates of CM points are decidable under Schanuel (true answers unconditional), since points of Siegel space with entries in one imaginary quadratic field are CM; partial unipotent quotients keep the trap. The graphs of j and exp are Sigma^0_1-hard, in Sigma^0_2, not Pi^0_1, and typical witnesses are c.e. For CM powers, Q is existentially definable upstairs iff Q is Diophantine over K. Universal abelian scheme: upstairs Sigma^0_1-complete, downstairs decidable iff effective mixed Andre-Oort.

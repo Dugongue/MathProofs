@@ -1,0 +1,1 @@
+- [TheTrapFieldLawFinalDichotomy](TheTrapFieldLawFinalDichotomy/) — Special points under every classical uniformization: H10 of a trap field upstairs, decidable after the full unipotent quotient (Siegel q-chart included), decidable downstairs iff effective Andre-Oort; the graph of j is Sigma^0_1-hard and in Sigma^0_2, and CM powers trap Q iff Q is Diophantine over K.

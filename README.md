@@ -2932,3 +2932,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- quaternionic-subdata-exist-outside-unitary-division-type:start -->
 - [QuaternionicSubdataExistOutsideUnitaryDivisionType](QuaternionicSubdataExistOutsideUnitaryDivisionType/) — Every Shimura datum (all E6 and E7 included) contains a quaternionic Shimura curve unless it is a unitary group of a non-split division algebra; prime-degree ones have no proper sub-datum at all; so upstairs special sets are Sigma^0_1-complete everywhere outside that class.
 <!-- quaternionic-subdata-exist-outside-unitary-division-type:end -->
+
+
+<!-- the-trap-field-law-final-dichotomy:start -->
+- [TheTrapFieldLawFinalDichotomy](TheTrapFieldLawFinalDichotomy/) — Special points under every classical uniformization: H10 of a trap field upstairs, decidable after the full unipotent quotient (Siegel q-chart included), decidable downstairs iff effective Andre-Oort; the graph of j is Sigma^0_1-hard and in Sigma^0_2, and CM powers trap Q iff Q is Diophantine over K.
+<!-- the-trap-field-law-final-dichotomy:end -->
