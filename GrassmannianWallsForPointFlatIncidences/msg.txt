@@ -1,0 +1,9 @@
+Add GrassmannianWallsForPointFlatIncidences: wall max(3, k+1) for points vs k-flats
+
+Faithful realisability of point/k-flat schemes in P^n over any infinite
+field: blocks of size <= k are always realisable; lines reduce to the
+plane by generic projection; for k >= 2 blocks of exactly k+1 points are
+equivalent to the existential theory of the field (two-plane virtual
+lines, apex quotient). Hyperplane point-degree wall max(3, n) by duality.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
