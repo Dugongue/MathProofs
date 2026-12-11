@@ -1864,3 +1864,8 @@ ProjectiveFlagRingsOfWittVectors: Hilbert's tenth problem over the big Witt vect
 <!-- arithmetical-forms-of-six-analytic-conjectures:start -->
 **ArithmeticalFormsOfSixAnalyticConjectures** — Six open problems that quantify over infinite objects collapse provably to arithmetic. Erdős's progression conjecture for k ⇔ Σ_j r_k(2^j)/2^j < ∞ (Σ⁰₂, by gluing short lacunary blocks). Littlewood ⇔ a uniform finite-range statement (Π⁰₂, compactness). Kaplansky's zero-divisor/unit/idempotent conjectures are Π⁰₂ (compactness of marked groups). Hilbert 16: "H(n) ≥ m" is Σ⁰₂, finiteness Π⁰₄ (σ-compactness plus analytic return maps). Periodic Navier–Stokes is Π⁰₃ (via Tao's quantitative equivalence). MLC is Π⁰₃ and density of hyperbolicity Π⁰₂. Informal, not independently audited.
 <!-- arithmetical-forms-of-six-analytic-conjectures:end -->
+
+
+<!-- universal-sigma-one-one-diophantine-equations:start -->
+**UniversalSigmaOneOneDiophantineEquations** — A universal Σ¹₁ Diophantine equation. One fixed equation over the big Witt vectors W(Z) with F₂,V₂, and one fixed system over O(C²) with z_j, e^{2πiz_j}, each with two integer parameters, have every Σ¹₁ set of naturals as a section. Sizes: 4ν_U+10 unknowns and degree ≤ 8δ_U over W(Z) (242 unknowns, degree ≤ 32 with Jones's reported (58,4)); 1730 unknowns, 742 equations, degree 18 over O(C²). Solution spaces are computably equivalent to chain spaces of a c.e. relation, so the compilation adds no information. Informal, not independently audited.
+<!-- universal-sigma-one-one-diophantine-equations:end -->

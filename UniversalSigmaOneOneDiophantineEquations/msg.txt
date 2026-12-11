@@ -1,0 +1,9 @@
+Add UniversalSigmaOneOneDiophantineEquations
+
+Universal Sigma^1_1 Diophantine equations: one fixed equation over W(Z)
+with Frobenius/Verschiebung (4nu_U+10 unknowns, degree <= 8 delta_U) and
+one fixed system over O(C^2) with exponentials, two integer parameters,
+every Sigma^1_1 set a section; solution spaces computably equivalent to
+chain spaces. Informal, not independently audited.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
