@@ -1799,3 +1799,8 @@ The degree-four construction is not formalised. It enters as an explicit hypothe
 <!-- independence-for-ring-solvability-done-correctly:start -->
 IndependenceForRingSolvabilityDoneCorrectly: tests the claim that conjectures at Pi^1_1 or Sigma^1_2 may be ZFC-independent and that reductions to Sigma^1_1-complete rings would prove unprovability. Refuted as stated: solvability over every Sigma^1_2-presented ring is forcing-absolute, Goedel independence already occurs over Z, and Sierpinski's ring is forcing-independent with trivial H10. Corrected: over the Witt ring with F_2, V_2 true existence statements can be unprovable (impossible over Z), unsolvability carries the Pi^1_1 ordinal scale, compilation transports but never creates unprovability, and genuine forcing independence first appears at Sigma^1_3 for two-sorted flag rings. Informal, not independently audited.
 <!-- independence-for-ring-solvability-done-correctly:end -->
+
+
+<!-- ordinal-calibration-of-unsolvable-witt-systems:start -->
+OrdinalCalibrationOfUnsolvableWittSystems: the Sigma^1_1-completeness reduction for big Witt vectors with F_2, V_2 is provable in RCA_0, so Kruskal's theorem, Friedman's extended Kruskal theorem and the well-ordering of epsilon_0, Gamma_0, psi_0(Omega_omega) become unsolvability statements of single explicit Witt systems, unprovable in ACA_0, ATR_0, Pi^1_1-CA_0 respectively; the Pi^1_1 ordinal of a theory equals the supremum of solution-tree ranks of the Witt systems it proves unsolvable; on the existence side a solvable system needs ACA_0^+, which cannot happen over Z. Informal, not independently audited.
+<!-- ordinal-calibration-of-unsolvable-witt-systems:end -->

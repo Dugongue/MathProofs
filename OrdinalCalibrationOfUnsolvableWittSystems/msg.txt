@@ -1,0 +1,5 @@
+Add OrdinalCalibrationOfUnsolvableWittSystems
+
+RCA_0-provable Witt reduction; fixed Witt systems unprovably unsolvable in ACA_0, ATR_0, Pi^1_1-CA_0; Pi^1_1 ordinal as supremum of solution-tree ranks; existence-side unprovability (ACA_0 vs ACA_0^+). Informal, not independently audited.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
