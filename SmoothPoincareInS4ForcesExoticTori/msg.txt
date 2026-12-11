@@ -1,0 +1,8 @@
+Add SmoothPoincareInS4ForcesExoticTori: exotic S⁴ or exotic tori in S⁴, from Kronheimer's fixed torus
+
+Via Conway-Powell (all genera), the branched-cover tori of Hexagon 2612.00992 are one topological
+pair (S⁴, Σ) yet pairwise smoothly distinct (SW counts |4n-1| of the covers). Either infinitely many
+X_n are exotic 4-spheres, or standard S⁴ has topologically isotopic, smoothly inequivalent tori.
+Written proof, not independently audited.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

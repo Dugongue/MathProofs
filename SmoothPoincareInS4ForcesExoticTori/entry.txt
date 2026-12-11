@@ -1,0 +1,1 @@
+- [SmoothPoincareInS4ForcesExoticTori](SmoothPoincareInS4ForcesExoticTori/) — Kronheimer's tori F_n in homotopy 4-spheres X_n are all topologically one pair (S⁴, Σ) but pairwise smoothly distinct, so either infinitely many X_n are exotic S⁴ or S⁴ contains exotically knotted tori.

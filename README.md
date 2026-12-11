@@ -2972,3 +2972,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- shift-compactness-is-not-aclassification-dividing-line:start -->
 - [ShiftCompactnessIsNotAClassificationDividingLine](ShiftCompactnessIsNotAClassificationDividingLine/) — The decidable/Pi01/Sigma11 shift trichotomy is no stable/NIP/IP dividing line (R vs saturated R; F2^N is IP yet decidable); every real closed field with finite-rank value group, e.g. rcl(Q(t)), fails the Pi01 cap, while a countable one satisfies it.
 <!-- shift-compactness-is-not-aclassification-dividing-line:end -->
+
+
+<!-- smooth-poincare-in-s4-forces-exotic-tori:start -->
+- [SmoothPoincareInS4ForcesExoticTori](SmoothPoincareInS4ForcesExoticTori/) — Kronheimer's tori F_n in homotopy 4-spheres X_n are all topologically one pair (S⁴, Σ) but pairwise smoothly distinct, so either infinitely many X_n are exotic S⁴ or S⁴ contains exotically knotted tori.
+<!-- smooth-poincare-in-s4-forces-exotic-tori:end -->
