@@ -1,0 +1,5 @@
+Add VidelaCharTwoLemmaFailsButUndecidabilityStands: Videla's characteristic-2 Lemma 2.1 fails, but undecidability stands
+
+Partial package, written proof, not independently audited.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

@@ -3277,3 +3277,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- permanent-of-the-inverse-congruences-mod-twenty-four:start -->
 - [PermanentOfTheInverseCongruencesModTwentyFour](PermanentOfTheInverseCongruencesModTwentyFour/) — Audit and proofs for the Lean-settled MathOverflow 513259 congruences: per(B) ≡ 1 mod 4 for every even-diagonal symmetric B of odd determinant, the reduction of the mod-24 law, and a conjectured mod-8 generalization (diagonal ≡ 0 mod 4).
 <!-- permanent-of-the-inverse-congruences-mod-twenty-four:end -->
+
+
+<!-- videla-char-two-lemma-fails-but-undecidability-stands:start -->
+- [VidelaCharTwoLemmaFailsButUndecidabilityStands](VidelaCharTwoLemmaFailsButUndecidabilityStands/) — The Lean-accepted counterexample to Videla's Lemma 2.1 (MathOverflow 303716, PR #215855) is faithful but already in the question; we describe what the four equations actually define and why H10 for F(t) in characteristic 2 is unaffected.
+<!-- videla-char-two-lemma-fails-but-undecidability-stands:end -->
