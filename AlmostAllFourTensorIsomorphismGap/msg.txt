@@ -1,0 +1,3 @@
+Add AlmostAllFourTensorIsomorphismGap: quantified d = 4 gap in Hexagon 2612.00981 Thm II.4, corank-one uniformity lemma
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

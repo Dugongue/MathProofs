@@ -2205,3 +2205,8 @@ Because passive optics conserves photon number, simulations only need the n-phot
 <!-- bilinear-form-symmetry-groups-as-adjoint-units:start -->
 - **[Symmetry groups of bilinear forms are adjoint unit groups](BilinearFormSymmetryGroupsAsAdjointUnits/README.md)** — The symmetry group G_B of a fixed bilinear map (the group governing parsimony of B-system counting) is the unit group of the adjoint algebra. Hence G_B(F_q) = 1 iff q = 2 and the adjoint algebra is Boolean, i.e. B is an orthogonal sum of adjoint-rigid pieces with no adjoint maps between them. The parsimony criterion of BilinearSystemsWithoutUniqueSolutions becomes decidable by linear algebra in polynomial time; one degenerate edge case of that package is corrected. Informal, not independently audited.
 <!-- bilinear-form-symmetry-groups-as-adjoint-units:end -->
+
+
+<!-- almost-all-four-tensor-isomorphism-gap:start -->
+- **[Almost-all 4-tensor isomorphism: a quantified gap at order four](AlmostAllFourTensorIsomorphismGap/README.md)** — Audit of the even-order almost-all tensor isomorphism theorem of Hexagon 2612.00981 (D. Ganz, Thm II.4). At order four the written singular branch needs invertible kernel reshapings, which fail with constant probability; the uncovered density is at least about 0.53 over F_2 and about 2/q^2 in general, so density 1 - o(1) is not established. A partial repair lemma proves the sketch's Fourier mechanism (with bound q^{-Omega(n^3)}) in the corank-one sub-branch, and the Qiao–Zhang degree bounds are shown not to reach order four. Informal, not independently audited.
+<!-- almost-all-four-tensor-isomorphism-gap:end -->
