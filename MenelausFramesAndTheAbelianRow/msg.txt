@@ -1,0 +1,5 @@
+Add MenelausFramesAndTheAbelianRow: multiplicative and additive frames are linear; the affine group restores the field
+
+Abelian conj-Th_E decision procedure, mu(K) dichotomy for K^* frames, AGL1(K) interprets K. Informal, not independently audited.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

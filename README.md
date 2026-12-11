@@ -1734,3 +1734,8 @@ The degree-four construction is not formalised. It enters as an explicit hypothe
 <!-- heisenberg-frames-and-the-wall-at-three:start -->
 **HeisenbergFramesAndTheWallAtThree** (informal, unaudited). Exact group analogue of the Desargues theorem: for frame schemes over the Heisenberg group H3(K), K infinite with char != 2, dart degree <= 2 is polynomial-time, and degree 3 is equivalent to the parameter-free existential theory of K itself. Same field, same wall at 3. Over Q: Sigma^0_1-complete; over R: ER-complete.
 <!-- heisenberg-frames-and-the-wall-at-three:end -->
+
+
+<!-- menelaus-frames-and-the-abelian-row:start -->
+**MenelausFramesAndTheAbelianRow** (informal, unaudited). Planar schemes on the sides of a declared triangle (Menelaus) are frame schemes over K^*, and schemes on three concurrent lines are linear over K^+. Both are in P over Q and R (K^* frames: P iff |mu(K)| <= 2, otherwise NP-hard), although unrestricted point degree 3 is Th_E(K). Gluing them, the affine group K^+ x| K^* carries the full field again at degree 3.
+<!-- menelaus-frames-and-the-abelian-row:end -->
