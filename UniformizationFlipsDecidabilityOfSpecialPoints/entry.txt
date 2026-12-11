@@ -1,0 +1,1 @@
+- [UniformizationFlipsDecidabilityOfSpecialPoints](UniformizationFlipsDecidabilityOfSpecialPoints/) — Upstairs CM sets (imaginary quadratic numbers, Siegel and K3 CM periods) have Sigma^0_1-complete existential theory; downstairs special sets are decidable exactly when Andre-Oort is effective.

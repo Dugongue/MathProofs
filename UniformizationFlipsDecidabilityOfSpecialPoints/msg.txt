@@ -1,0 +1,3 @@
+Add UniformizationFlipsDecidabilityOfSpecialPoints: upstairs CM sets are undecidable, downstairs decidable
+
+Rational trap theorem: Q is positive-existentially definable from the imaginary quadratic numbers, so their existential theory is Sigma^0_1-complete (Bhargava-Burungale). Modular slices extend this to Hilbert, Siegel and type IV (K3, cubic fourfold) domains; tori analogue Q / Z+lambda Z upstairs versus mu_infty / gamma^Z downstairs. Downstairs decidability via Scanlon (Y(1)^n) and announced effective Andre-Oort (Hexagon 2612.01192/01220/01229).
