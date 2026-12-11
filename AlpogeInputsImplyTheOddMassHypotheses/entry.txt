@@ -1,0 +1,1 @@
+- [AlpogeInputsImplyTheOddMassHypotheses](AlpogeInputsImplyTheOddMassHypotheses/) — Abc over Q(sqrt2) implies SD, OM and WM, and ordinary abc implies LT6, so every auxiliary-hypothesis row of the ZQ records holds under Alpöge's inputs and is dominated by 11/43/33; no count moves.

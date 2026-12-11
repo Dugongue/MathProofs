@@ -1,0 +1,5 @@
+Add AlpogeInputsImplyTheOddMassHypotheses: field abc implies SD, OM, WM; abc implies LT6
+
+Implication order of the auxiliary hypotheses in the conditional Z-in-Q records; all WM/OM/LT6/weak-abc rows hold under Alpöge's inputs and are dominated. Negative/organizing result, no record.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

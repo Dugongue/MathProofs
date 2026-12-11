@@ -3172,3 +3172,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- uniform-degree-rational-undecidability-with-twenty-seven-unknowns:start -->
 - [UniformDegreeRationalUndecidabilityWithTwentySevenUnknowns](UniformDegreeRationalUndecidabilityWithTwentySevenUnknowns/) — The ZQ project uniform-degree undecidability rows 47/48/49/50 drop to 27/28/29/30 with the Sun-Xie five-integer source; explicit family at 29; Sun 27 has instance-dependent degree.
 <!-- uniform-degree-rational-undecidability-with-twenty-seven-unknowns:end -->
+
+
+<!-- alpoge-inputs-imply-the-odd-mass-hypotheses:start -->
+- [AlpogeInputsImplyTheOddMassHypotheses](AlpogeInputsImplyTheOddMassHypotheses/) — Abc over Q(sqrt2) implies SD, OM and WM, and ordinary abc implies LT6, so every auxiliary-hypothesis row of the ZQ records holds under Alpöge's inputs and is dominated by 11/43/33; no count moves.
+<!-- alpoge-inputs-imply-the-odd-mass-hypotheses:end -->
