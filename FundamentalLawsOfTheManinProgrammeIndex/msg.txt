@@ -1,0 +1,8 @@
+Add FundamentalLawsOfTheManinProgrammeIndex
+
+Index and synthesis: full-gate law, feasible ladder, linear-shadow law,
+rectangularity/independence; recovery table, refuted candidates,
+consequences, honest verdict, links to the eight packages.
+Informal, not independently audited.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
