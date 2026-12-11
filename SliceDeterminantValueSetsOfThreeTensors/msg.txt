@@ -1,0 +1,11 @@
+Add SliceDeterminantValueSetsOfThreeTensors
+
+Slice-determinant value sets Val_i(T) transform by d2d3 (etc.), read the SL
+charge modulo n-th powers, and determine det g0 exactly modulo a group
+D(T) containing det Aut T. TI_SL = TI plus value-set comparison exactly on
+tensors with det Aut T = D(T), recovering the associative isotope
+calibration. For uniform T all value sets equal F_q^* except with
+probability <= 10.4 gcd(n,q-1)^2 q^(1-n), so the reading is empty on almost
+every orbit. OQ 1.9 remains open. Informal, unaudited.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
