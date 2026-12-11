@@ -1,0 +1,9 @@
+Add MazurFinitenessIsSigmaThreeComplete: Mazur's finiteness property is Σ⁰₃-complete
+
+For projective varieties over Q, "cl X(Q) in X(R) has finitely many
+components" is Σ⁰₃-complete and "at most 2j components" is Π⁰₂-complete,
+via a computable family X_e with c(X_e) = 2·(runs of W_e): Diophantine
+gadget chain (Bhargava–Burungale), stereographic compression of
+witnesses, Viray's Châtelet bundle killing boundary points, weak
+approximation on fibres. Positive side: curves, subvarieties of abelian
+varieties. Written proof, not independently audited.

@@ -2080,3 +2080,8 @@ Because passive optics conserves photon number, simulations only need the n-phot
 <!-- rational-nilpotent-epimorphism-undecidable:start -->
 [RationalNilpotentEpimorphismUndecidable](RationalNilpotentEpimorphismUndecidable/README.md): the rational counterpart of Remeslennikov's theorem. Deciding whether one finite-dimensional class-two nilpotent Lie algebra over Q maps onto another is Σ⁰₁-complete, even onto one fixed target Heisenberg ⊕ abelian. The same holds for Malcev Q-groups. For f.g. torsion-free class-two nilpotent groups, "a finite-index subgroup maps onto a finite-index subgroup" is undecidable. Isomorphism and commensurability are decidable (Sarkisyan, Malcev). The proof is an epimorphism criterion: pulling back the target's alternating form space into the source's. Rank doubling then reduces from matrix-space rank problems, and Bhargava–Burungale supplies the undecidability. Over F_q the same reduction gives NP-completeness of class-two epimorphism from structure constants. The embedding problem is reduced to an open restriction pattern. Informal, not independently audited.
 <!-- rational-nilpotent-epimorphism-undecidable:end -->
+
+
+<!-- mazur-finiteness-is-sigma-three-complete:start -->
+- [MazurFinitenessIsSigmaThreeComplete](MazurFinitenessIsSigmaThreeComplete/) — Whether the closure of X(Q) in X(R) has finitely many components (Mazur's Conjecture 3) is a Σ⁰₃-complete property of projective varieties over Q; "at most 2j components" is Π⁰₂-complete.
+<!-- mazur-finiteness-is-sigma-three-complete:end -->

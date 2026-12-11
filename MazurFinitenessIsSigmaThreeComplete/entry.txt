@@ -1,0 +1,1 @@
+- [MazurFinitenessIsSigmaThreeComplete](MazurFinitenessIsSigmaThreeComplete/) — Whether the closure of X(Q) in X(R) has finitely many components (Mazur's Conjecture 3) is a Σ⁰₃-complete property of projective varieties over Q; "at most 2j components" is Π⁰₂-complete.
