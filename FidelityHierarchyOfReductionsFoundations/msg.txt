@@ -1,0 +1,7 @@
+Add FidelityHierarchyOfReductionsFoundations: definitions, transfer, conservation, separations
+
+Rigorous definitions of fidelity-n reductions (pointwise, effective, natural; structured ∞⁺ level),
+one-way transfer with correct converse, conservation theorem, natural strict separations at every
+level, exact comparison with many-one, parsimonious, Levin, Weihrauch, HoTT truncation, Harpaz–Schlank.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
