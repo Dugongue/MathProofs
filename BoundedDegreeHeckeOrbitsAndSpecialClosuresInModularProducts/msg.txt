@@ -1,0 +1,10 @@
+Add BoundedDegreeHeckeOrbitsAndSpecialClosuresInModularProducts
+
+Given announced 33 + 23 jointly (via the uniform cyclic isogeny bound):
+bounded-degree Hecke orbits uniformly finite (<= I(d)); special closures
+of degree-<=d points of Y(1)^n in an explicit finite list (computable
+given ERH); Bezout bound for typical special points of degree <= d on
+Hodge-generic curves, with an explicit infinite unbounded-degree example.
+Combined with announced Zilber-Pink counts: full bounded-degree picture.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

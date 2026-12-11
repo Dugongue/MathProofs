@@ -2673,3 +2673,8 @@ A topological test of the full-gate law. For a closed oriented 3-manifold M, pre
 <!-- new-hexagon-works-general-laws-index:start -->
 - [NewHexagonWorksGeneralLawsIndex](NewHexagonWorksGeneralLawsIndex/) — ranked index of six general laws from Hexagon 2612.01193–01270: uniformization flips decidability of special points (6.5), effective André–Oort = existential decidability (5.5), rank bounds transfer to colouring and pure pairs (5.5)
 <!-- new-hexagon-works-general-laws-index:end -->
+
+
+<!-- bounded-degree-hecke-orbits-and-special-closures-in-modular-products:start -->
+- [BoundedDegreeHeckeOrbitsAndSpecialClosuresInModularProducts](BoundedDegreeHeckeOrbitsAndSpecialClosuresInModularProducts/): given the announced Serre uniformity (33) and uniform Mordell count (23) jointly, through UniformCyclicIsogenyDegreesOverFieldsOfBoundedDegree: the points of degree ≤ d in the Hecke orbit of any non-CM j_0 number at most I(d), uniformly in j_0; every point of Y(1)^n of degree ≤ d has its special closure in an explicit finite list S(n, d), computable given ERH; a Hodge-generic curve in Y(1)^n has at most (n−1)(Σδ_i)I(d) + (Σδ_i)#CM(d) points of degree ≤ d on special subvarieties. These are typical intersections, which Zilber–Pink never makes finite (an explicit infinite example is given). Together with the announced Zilber–Pink counts for atypical points, this gives the complete bounded-degree picture on curves in Y(1)^n. Informal, not independently audited.
+<!-- bounded-degree-hecke-orbits-and-special-closures-in-modular-products:end -->
