@@ -1,0 +1,5 @@
+Add LargeCardinalBusyBeaverRowsDropTo276And181UnderStrongerConsistency: conditional large-cardinal BB rows at 276 and 181
+
+Containment transfer of the EFA + Con(T) numeral bounds: huge, Woodin, 0#, subtle, weakly compact rows get 276 assuming Con(ZFC + I3); Woodin gets 411 assuming Con(ZFC + huge); Mahlo gets 181 assuming Con(ZFC + n-Mahlo). Barrier: none can be unconditional with these machines.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

@@ -3202,3 +3202,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- bondy-conjecture-all-orders:start -->
 - [BondyConjectureAllOrders](BondyConjectureAllOrders/) — Bondy's longest-cycle conjecture (min-degree form) for all orders: statement audit, proof reconstruction, exact integer sharpness for n >= k(k+2), and NP-completeness on the class.
 <!-- bondy-conjecture-all-orders:end -->
+
+
+<!-- large-cardinal-busy-beaver-rows-drop-to276-and181-under-stronger-consistency:start -->
+- [LargeCardinalBusyBeaverRowsDropTo276And181UnderStrongerConsistency](LargeCardinalBusyBeaverRowsDropTo276And181UnderStrongerConsistency/) — ZFC + I3 proves huge, Woodin, 0#, subtle, weakly compact and Mahlo cardinals exist, so those Busy Beaver rows get 276 assuming Con(ZFC + I3), and the Mahlo row gets 181 assuming Con(ZFC + n-Mahlo); a barrier shows none can be made unconditional with these machines.
+<!-- large-cardinal-busy-beaver-rows-drop-to276-and181-under-stronger-consistency:end -->
