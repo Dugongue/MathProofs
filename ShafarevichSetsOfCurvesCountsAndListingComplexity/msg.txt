@@ -1,0 +1,5 @@
+Add ShafarevichSetsOfCurvesCountsAndListingComplexity
+
+Counts of genus-g curves over Q with good reduction outside S: polynomial in N_S given the announced effective Shafarevich bound (Ackermann exponent in g), twist lower bound (4g+2)^|S|/(42(g-1)) unconditionally, N_S^eps for the hyperelliptic part given the announced field counts, and exponential listing complexity.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
