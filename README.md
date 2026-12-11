@@ -3127,3 +3127,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- lower-oriented-general-position-every-value-npcomplete-counting-sharp-p:start -->
 - [LowerOrientedGeneralPositionEveryValueNPCompleteCountingSharpP](LowerOrientedGeneralPositionEveryValueNPCompleteCountingSharpP/) — Deciding whether a connected graph has an orientation of general position number k is NP-complete for every fixed k, counting such orientations is #P-complete, and gp→ has a 3/2 approximation barrier.
 <!-- lower-oriented-general-position-every-value-npcomplete-counting-sharp-p:end -->
+
+
+<!-- perturbed-quadratic-value-sets-are-multiplicatively-primitive:start -->
+- [PerturbedQuadraticValueSetsAreMultiplicativelyPrimitive](PerturbedQuadraticValueSetsAreMultiplicativelyPrimitive/) — Every o(√X)-perturbation of a quadratic value set with nonzero discriminant (incl. all triangular D(n)-shift sets) is totally multiplicatively primitive; exact dichotomy
+<!-- perturbed-quadratic-value-sets-are-multiplicatively-primitive:end -->

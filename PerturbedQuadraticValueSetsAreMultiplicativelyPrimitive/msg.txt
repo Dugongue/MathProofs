@@ -1,0 +1,5 @@
+Add PerturbedQuadraticValueSetsAreMultiplicativelyPrimitive: perturbation-stable multiplicative primitivity for all quadratic value sets with nonzero discriminant
+
+Extends the solved-conjectures proof of the Hajdu-Sarkozy perturbation conjecture from x^k+c to every integer-valued quadratic and every a(bx+c)^k+d, with exact dichotomy (Delta != 0, d != 0). Corollary for D(n) and triangular D(n) shift sets. Written proof, not independently audited.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

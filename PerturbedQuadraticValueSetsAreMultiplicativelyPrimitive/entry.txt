@@ -1,0 +1,1 @@
+- [PerturbedQuadraticValueSetsAreMultiplicativelyPrimitive](PerturbedQuadraticValueSetsAreMultiplicativelyPrimitive/) — Every o(√X)-perturbation of a quadratic value set with nonzero discriminant (incl. all triangular D(n)-shift sets) is totally multiplicatively primitive; exact dichotomy
