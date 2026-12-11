@@ -3297,3 +3297,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- repaired-manin-holds-in-circle-method-range:start -->
 - [RepairedManinHoldsInCircleMethodRange](RepairedManinHoldsInCircleMethodRange/) — The repaired Lean Manin statement (n ≥ 2, finite Gs, ρ = rank Pic) holds for every smooth Fano hypersurface with n ≥ (d−1)2^d, with c = 𝔖J/(2ζ(n+1−d)), and down to n ≥ 9 (cubics) / 29 (quartics) via a weighted-to-box transfer lemma; explicit open-region table.
 <!-- repaired-manin-holds-in-circle-method-range:end -->
+
+
+<!-- abc-implies-goormaghtigh-finiteness:start -->
+- [AbcImpliesGoormaghtighFiniteness](AbcImpliesGoormaghtighFiniteness/) — Conditional on abc (any exponent below 19/18): Goormaghtigh's equation has finitely many solutions, including the length-three and length-four cases left open by the published abc argument; explicit box under the announced abc inequality.
+<!-- abc-implies-goormaghtigh-finiteness:end -->

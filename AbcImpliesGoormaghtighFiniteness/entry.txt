@@ -1,0 +1,1 @@
+- [AbcImpliesGoormaghtighFiniteness](AbcImpliesGoormaghtighFiniteness/) — Conditional on abc (any exponent below 19/18): Goormaghtigh's equation has finitely many solutions, including the length-three and length-four cases left open by the published abc argument; explicit box under the announced abc inequality.

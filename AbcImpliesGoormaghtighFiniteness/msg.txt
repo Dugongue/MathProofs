@@ -1,0 +1,5 @@
+Add AbcImpliesGoormaghtighFiniteness: abc implies finitely many Goormaghtigh solutions, lengths 3 and 4 included
+
+Conditional result. Two three-term identities (a completed square for length three, the standard triple with the factor y-1 kept for length >= 4) give finiteness of (x^m-1)/(x-1) = (y^n-1)/(y-1) under abc with any exponent below 19/18; explicit bounds under the announced abc inequality; length-three solutions with m >= 64 would be record abc triples. Goormaghtigh's conjecture itself is not proved.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
