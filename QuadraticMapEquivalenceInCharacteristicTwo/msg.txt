@@ -1,0 +1,11 @@
+Add QuadraticMapEquivalenceInCharacteristicTwo
+
+Quadratic form space isometry is equivalent to symmetric matrix space
+isometry over every field, via the trace pairing. Consequences:
+- Quadratic maps, and quadratic systems with constants, are TI-complete
+  in characteristic 2.
+- Isomorphism of 2-groups of Frattini class 2 is TI-complete over F_2.
+- Modulo Qiao-Zhang Thm 9.1, the coset of equivalences over F_{2^f}
+  takes time q^{O(n+m)}.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
