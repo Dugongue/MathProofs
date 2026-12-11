@@ -1,0 +1,9 @@
+Add GhostTransportEqualsProvableSoundness: exact transport criterion for ghost morphisms
+
+A transfer carries ghosts iff it maps target cones into the Archimedean
+closure of source cones (order-unit separation). Consequences: reductions
+are ghost morphisms iff their correctness is provable at bounded level;
+degree barrier on the level shift; Gauss-Jordan identity map needs
+shift Omega(n); computability constrains nothing; truth-table reductions.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
