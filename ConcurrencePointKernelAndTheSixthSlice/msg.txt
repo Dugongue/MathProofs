@@ -1,0 +1,9 @@
+Add ConcurrencePointKernelAndTheSixthSlice: polynomial kernel in tau, sharp slice threshold 5/6, bounded pathwidth stays undecidable over Q
+
+Linear-time polynomial kernel for faithful point-line realisability parameterised by the
+number tau of points on >= 3 lines, uniform in the field; uniform FPT iff Th_E0(K) decidable.
+tau <= 5 (and tau = 6 outside char 2) is purely combinatorial; explicit tau = 6 obstruction
+in char 2 corrects TriplePointSlicewiseRealisability ("char enters at 7"). Over Q, point-degree
+3 with pathwidth <= c_0 remains Sigma_1-complete. Informal, not independently audited.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

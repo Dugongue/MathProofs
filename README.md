@@ -1598,3 +1598,8 @@ Index of ten law packages on how the structure of operations fixes decidability 
 <!-- murphys-law-at-point-degree-three:start -->
 **MurphysLawAtPointDegreeThree** — For every integer system F there is a line-scheme with every point on exactly 3 lines (lines of at most 7 points) whose faithful realisation scheme is PGL_3 x R_0 with R_0 smooth and surjective over Spec Z[x]/(F); hence Murphy's law (every singularity type over Z) holds already at point-degree three, characteristic-free. Semialgebraic (Mnev) stable equivalence is not obtained and stays open. Completeness inherits BoundedDegreeConcurrenceUniversality. Informal, not independently audited.
 <!-- murphys-law-at-point-degree-three:end -->
+
+
+<!-- concurrence-point-kernel-and-the-sixth-slice:start -->
+**ConcurrencePointKernelAndTheSixthSlice** — Just above the concurrence wall, parameterised by the number τ of points on ≥ 3 lines. Two safe deletion rules give a linear-time polynomial kernel (≤ C(τ,2) lines), the same over every infinite field; uniform FPT in τ holds exactly when Th_∃⁰(K) is decidable. Sharp threshold: τ ≤ 5 is purely combinatorial (partial linear space) over every infinite field, τ = 6 too in characteristic ≠ 2, while an explicit 7-point configuration with τ = 6 is realisable exactly outside characteristic 2 — correcting the claim that characteristic enters at τ = 7. Bounded pathwidth does not help: over ℚ, point-degree-3 realisability stays Σ⁰₁-complete at pathwidth ≤ c₀ (modulo the Desargues-forcing package). Informal, not independently audited.
+<!-- concurrence-point-kernel-and-the-sixth-slice:end -->
