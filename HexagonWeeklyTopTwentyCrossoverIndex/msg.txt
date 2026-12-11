@@ -1,0 +1,6 @@
+Add HexagonWeeklyTopTwentyCrossoverIndex: weekly Hexagon top twenty crossed with our results
+
+Ranks the 20 strongest Hexagon works of 2026-12-04..11 and indexes six
+new packages derived from them, with kills and open questions.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

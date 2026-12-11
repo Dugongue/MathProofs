@@ -3007,3 +3007,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- many-one-hilbert-tenth-over-q-with-eighty-three-unknowns:start -->
 - [ManyOneHilbertTenthOverQWithEightyThreeUnknowns](ManyOneHilbertTenthOverQWithEightyThreeUnknowns/) — HTP_n(ℚ) is Σ⁰₁-complete (many-one) for n ≥ 83, from Sun–Xie four unknowns plus Sun–Li; also 111 without the 2-converse, primes from ℤ⁶, BLIN_r(ℚ) undecidable for r ≥ 28
 <!-- many-one-hilbert-tenth-over-q-with-eighty-three-unknowns:end -->
+
+
+<!-- hexagon-weekly-top-twenty-crossover-index:start -->
+- [HexagonWeeklyTopTwentyCrossoverIndex](HexagonWeeklyTopTwentyCrossoverIndex/) — index: the 20 strongest Hexagon works of 2026-12-04..11 crossed with our results; six packages, best an exotic-S⁴-or-exotic-tori dichotomy from Kronheimer's tori
+<!-- hexagon-weekly-top-twenty-crossover-index:end -->
