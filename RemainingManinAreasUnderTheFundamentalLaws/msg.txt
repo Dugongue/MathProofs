@@ -1,0 +1,10 @@
+Add RemainingManinAreasUnderTheFundamentalLaws
+
+Placement of VP/VNP, TI/GI, uniformity, abc/Vojta, K0/F1, Schanuel and the
+Hexagon papers under the fundamental laws. New: uniformity trap (recursion
+theorem + Dimitrov-Gao-Habegger: count-universal curve families have
+uncomputably unbounded ranks), C_exp/sin/cos programmable vs o-minimal
+ceiling, toric problems never programmable. Informal, not independently
+audited.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

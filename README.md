@@ -2872,3 +2872,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- qcoordinates-already-flip-and-the-graph-of-jdefines-z:start -->
 - [QCoordinatesAlreadyFlipAndTheGraphOfJDefinesZ](QCoordinatesAlreadyFlipAndTheGraphOfJDefinesZ/) — Z = {x : j(i+x)=1728, j(rho+x)=0}, so the graph of j is existentially undecidable; CM points in q-coordinates are decidable under Schanuel, so the decidability flip already happens at the unipotent quotient.
 <!-- qcoordinates-already-flip-and-the-graph-of-jdefines-z:end -->
+
+
+<!-- remaining-manin-areas-under-the-fundamental-laws:start -->
+**RemainingManinAreasUnderTheFundamentalLaws** — Places the areas the first synthesis of the Manin / Hexagon programme left out (VP vs VNP, TI/GI, uniformity, abc/Vojta, K₀(Var)/F₁, Schanuel, Hexagon papers) under the fundamental laws, row by row as corollary, placement or outside. New: (A) a uniformity trap — by Kleene's recursion theorem and the Dimitrov–Gao–Habegger bound #C(F) ≤ c(g,d)^{1+rank}, along any computable family of genus-g curves whose rational-point counts realise every finite c.e. set, Jacobian ranks are not bounded by any computable function, so uniform bounds push universality into the linear shadow rather than forming a separate law; (B) ℂ with exp, sin or cos is programmable by the trap move on the kernel, while no o-minimal expansion of ℝ is, so Schanuel's conjecture can only matter through zero recognition; (C) toric (binomial) existential problems over any field are never fixed-instance universal. 𝔹[ℤ] left as an open test of gate necessity. Informal, not independently audited.
+<!-- remaining-manin-areas-under-the-fundamental-laws:end -->
