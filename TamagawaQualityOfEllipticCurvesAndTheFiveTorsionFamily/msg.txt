@@ -1,0 +1,10 @@
+Add TamagawaQualityOfEllipticCurvesAndTheFiveTorsionFamily
+
+The five-torsion family E_{A,B}: semistable, conductor rad(AB(A^2-11AB-B^2)),
+split I5 on both axes. Unconditional: limsup log tau * loglog N / log N >= (log 5)/2,
+improving log 2 and answering de Weger's question (arXiv 2301.03050).
+Given announced Szpiro: window [(log 5)/2, log 6]; Pasten's (7/3) log 3 bound holds.
+Ceiling for one-parameter family constructions: log 56/5, and (log 5)/2 in integral weight
+(Euler number + Shioda-Tate).
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
