@@ -22,7 +22,7 @@ Assumption (user decision 12-07): every announced statement in [local file] is t
 
 Counts: 66 entries — MATCH 58, MATCH VIA CHAIN 4 (#43, #56, #57, #64), PARTIAL 4 (#12, #45, #55, #62); plus 14 near misses listed at the end.
 
-Main fidelity finding: AbcInequalityFields is uniform in the degree only in a weak sense (huge coefficient on the root discriminant + (log degree)^E error), so **Granville–Stark "no Siegel zeros" is NOT discharged by the abc family** (only an effective h(−d) ≫ √d/(log d)^{2^{16384}}); Bombieri's (log q)^{−1/2} refinement of Roth is NOT obtained (constants too large in 1/ε); everything needing Baker's explicit abc (Laishram's full ideal Waring, Goormaghtigh, Shorey–Tijdeman Erdős–Woods ∀k) is NOT discharged.
+Main fidelity finding: AbcInequalityFields is uniform in the degree only in a weak sense (huge coefficient on the root discriminant + (log degree)^E error), so **Granville–Stark "no Siegel zeros" is NOT discharged by the abc family** (only an effective h(−d) ≫ √d/(log d)^{2^{16384}}); Bombieri's (log q)^{−1/2} refinement of Roth is NOT obtained (constants too large in 1/ε); everything needing Baker's explicit abc (Laishram's full ideal Waring, the complete Goormaghtigh solution list, Shorey–Tijdeman Erdős–Woods ∀k) is NOT discharged. (Correction: Goormaghtigh *finiteness*, and an explicit though unsearchable bound, follow from ε-abc alone; see AbcImpliesGoormaghtighFiniteness.)
 
 ## 0. What the announced Part I statements actually say (read from the Lean files)
 
@@ -455,6 +455,7 @@ Standing fidelity remark for Q-results: almost all classical "abc ⇒ X" over Q 
 - Bombieri's Roth refinement ε(q) = κ(log q)^{−1/2}(log log q)^{−1} — needs C(ε) ≲ exp(O(1/ε)); announcement's C(d,ε) is doubly exponential in (1/ε)² (#50).
 - Laishram: ideal Waring g(k) = I(k) for ALL k — needs Baker's explicit abc (#12).
 - Nagell–Ljunggren (x^n−1)/(x−1) = y^q and Goormaghtigh's conjecture complete lists — need Baker's explicit abc (Waldschmidt Lecture §5, ref [39]).
+  - Correction: for Goormaghtigh only the complete list needs Baker's explicit abc; finiteness of solutions for every n ≥ 3 follows from ε-abc (AbcImpliesGoormaghtighFiniteness), and the announced explicit abc gives an explicit but unsearchable box.
 - Erdős–Woods for every k > 2 (Shorey–Tijdeman 2016) and Erdős #850 (rad(x+i) = rad(y+i), i = 0,1,2 ⇒ x = y) — need Baker's strong/explicit abc.
 - Strong Hall conjecture |x³ − y²| ≫ |x|^{1/2} (no ε) — does not follow from abc.
 - Goldfeld–Szpiro |Ш(E)| ≪ N^{1/2+ε} — needs BSD (#45).

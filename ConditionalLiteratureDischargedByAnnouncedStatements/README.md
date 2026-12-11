@@ -104,7 +104,7 @@ Section 0 of each part states what the Lean files for that part actually assert.
   - effective Sato–Tate;
   - Mestre's rank bound, which also needs BSD.
 - **Elliptic-curve ranks:** ClassGroupsAndFields with 2-descent gives only rank E(Q) = o(log N_E), not the O(log N/log log N) bound. The exact form of the 2-descent inequality has not been checked against Ellenberg–Venkatesh.
-- **Results needing Baker's explicit abc:** Laishram's full ideal Waring, Goormaghtigh, and Shorey–Tijdeman's Erdős–Woods for all k.
+- **Results needing Baker's explicit abc:** Laishram's full ideal Waring, the complete list of Goormaghtigh solutions, and Shorey–Tijdeman's Erdős–Woods for all k. (Correction: Goormaghtigh finiteness needs only ε-abc; see [AbcImpliesGoormaghtighFiniteness](../AbcImpliesGoormaghtighFiniteness/).)
 - **Sum–product over R or C:** not covered. It is false in that generality (Bloom–Sawin–Schildkraut–Zhelezov 2026). The announced statement is only for number fields of bounded degree.
 - **Zagier's x⁷ + 3y⁷ injectivity** is not covered.
 - **Existence of a perfect cuboid** stays open. Bombieri–Lang gives only non-density.
