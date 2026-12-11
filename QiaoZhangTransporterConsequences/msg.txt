@@ -1,0 +1,5 @@
+Add QiaoZhangTransporterConsequences: consequences of polynomial-time group isomorphism and singly exponential tensor transporters
+
+Modulo the Qiao-Zhang manuscript (Theorems 8.1, 9.1): GI reduces to Cayley-table group isomorphism iff GI is in P; automorphism-group orders, orbit sizes and transporter counts for 3-tensors in deterministic q^{O(n)}; restricted-group tensor isomorphism (SL, O, Sp, monomial) in q^{O(n)}; consequences and non-consequences for earlier bilinear-system and tensor packages.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

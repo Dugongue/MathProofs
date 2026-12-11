@@ -2060,3 +2060,8 @@ Because passive optics conserves photon number, simulations only need the n-phot
 <!-- faithful-graph-to-group-reductions-are-exponential:start -->
 - [FaithfulGraphToGroupReductionsAreExponential](FaithfulGraphToGroupReductionsAreExponential/) — Unconditional barrier for GI ≤ GpI-Table: if A_n acts faithfully on a group G then |G| ≥ 2^{(1−o(1))√(n log n)}, and |G| ≥ 2^{⌊n/4⌋} using the classification. Hence every automorphism-faithful (e.g. faithful functorial, Baer–Lovász–Tutte-shaped) reduction from GI to Cayley-table group isomorphism is exponential, while under the claimed Qiao–Zhang poly(N) GpI algorithm any polynomial reduction would already give GI ∈ P. Informal, not independently audited.
 <!-- faithful-graph-to-group-reductions-are-exponential:end -->
+
+
+<!-- qiao-zhang-transporter-consequences:start -->
+- [QiaoZhangTransporterConsequences](QiaoZhangTransporterConsequences/) — What the claimed Qiao–Zhang theorems (manuscript Nov 2026: Cayley-table group isomorphism in poly(N); 3-tensor transporter within any generator-given subgroup in q^{O(n)}) imply for graph, group and tensor isomorphism: GI ≤_p GpI-Table ⟺ GI ∈ P; |Aut T|, orbit sizes and transporter counts in deterministic q^{O(n)} (Schreier–Sims on q^{O(n)} points); TI_SL, TI_O, TI_Sp and monomial TI in q^{O(n)}; inherited algorithms for bilinear-system instance equivalence; a list of earlier results that are untouched. Conditional on the unrefereed manuscript. Informal, not independently audited.
+<!-- qiao-zhang-transporter-consequences:end -->
