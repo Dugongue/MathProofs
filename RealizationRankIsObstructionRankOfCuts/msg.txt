@@ -1,0 +1,11 @@
+Add RealizationRankIsObstructionRankOfCuts
+
+Realization rank = sup of obstruction ranks of half-space cuts; = rho
+when there are no witnesses; order-unit proof form (epsilon-weakened
+valid inequalities derivable, strictness necessary); exactness on
+cut-closed classes = uniform realization; Choquet/Milman form; c.e.
+barrier; recovers theta-rank and Chvatal rank. Refutes "realization
+rank has no proof-complexity counterpart". Informal, not independently
+audited.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
