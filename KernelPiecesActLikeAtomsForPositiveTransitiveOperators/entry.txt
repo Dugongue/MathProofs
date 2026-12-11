@@ -1,0 +1,1 @@
+- [KernelPiecesActLikeAtomsForPositiveTransitiveOperators](KernelPiecesActLikeAtomsForPositiveTransitiveOperators/) — a kernel piece in some power of a positive ideal-irreducible operator acts like an atom (uniform local spectral radius bound, r_ess = r > 0), so no quasinilpotent construction gives a transitive kernel operator

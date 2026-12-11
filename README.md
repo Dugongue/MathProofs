@@ -3057,3 +3057,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- box-manin-systems-are-pisomorphic-to-sat:start -->
 - [BoxManinSystemsArePIsomorphicToSat](BoxManinSystemsArePIsomorphicToSat/) — every box Manin problem BOX_N(B), for every nonzero B, is paddable and hence p-isomorphic to SAT whether or not Berman–Hartmanis holds; unbounded ones are computably isomorphic to K; with ETH false, box counting runs in 2^{O(s log log s/√log s)}
 <!-- box-manin-systems-are-pisomorphic-to-sat:end -->
+
+
+<!-- kernel-pieces-act-like-atoms-for-positive-transitive-operators:start -->
+- [KernelPiecesActLikeAtomsForPositiveTransitiveOperators](KernelPiecesActLikeAtomsForPositiveTransitiveOperators/) — a kernel piece in some power of a positive ideal-irreducible operator acts like an atom (uniform local spectral radius bound, r_ess = r > 0), so no quasinilpotent construction gives a transitive kernel operator
+<!-- kernel-pieces-act-like-atoms-for-positive-transitive-operators:end -->
