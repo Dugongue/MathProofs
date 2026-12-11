@@ -2798,3 +2798,8 @@ A topological test of the full-gate law. For a closed oriented 3-manifold M, pre
 <!-- division-hull-points-over-the-cmcompositum-uniformly:start -->
 - [DivisionHullPointsOverTheCMCompositumUniformly](DivisionHullPointsOverTheCMCompositumUniformly/): given the announced torsion statement (32, its clause over K·Q^CM, which contains Q^ab and Q^tr) jointly with the announced uniform Mordell count (23), a pointed genus-g curve over a field K of degree <= d has at most ack(11, g+d+5) + 2M^{2g} points over the infinite field K·Q^CM lying in the division hull of J(K), uniformly in the rank and the height (M = lcm up to the torsion bound). With uniform Bombieri-Lang (28) instead of 23, the same holds for every subvariety of an abelian variety containing no abelian translate, with a bound in (g, d, n, degree). Given 32, the curve statement is equivalent to uniform Mordell for pointed curves. Mechanism: Galois conjugates of a division point differ by torsion of bounded exponent. Informal, not independently audited.
 <!-- division-hull-points-over-the-cmcompositum-uniformly:end -->
+
+
+<!-- pure-pairs-are-equivalent-to-log-rank:start -->
+- [PurePairsAreEquivalentToLogRank](PurePairsAreEquivalentToLogRank/) — pure pairs of size n·2^{−polylog r} in rank-r graphs are equivalent to the log-rank conjecture, via a splitting law (rank additive over anticomplete pairs, clique number over complete pairs); every spectral colouring bound is capped at the rank
+<!-- pure-pairs-are-equivalent-to-log-rank:end -->

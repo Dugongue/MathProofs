@@ -1,0 +1,10 @@
+Add PurePairsAreEquivalentToLogRank: polylog pure pairs in low-rank graphs are equivalent to log-rank
+
+Splitting law: if every graph of adjacency rank <= r has a pure pair
+with sides >= delta n, then alpha >= delta^{2 ceil(log2(r+1))} n, since
+rank is additive over anticomplete pairs and clique number over complete
+pairs. Greedy colouring of the twin-reduced graph then gives
+chi <= r ln2 delta^{-2 log r} + 1. Converse from chi directly. Answers
+the open question of RankBoundsTransferToColouringAndPurePairs. Also:
+Hoffman, Ando-Lin and inertial colouring bounds are all <= rank
+(cross with Hexagon 2612.01265). Written proof, not audited.

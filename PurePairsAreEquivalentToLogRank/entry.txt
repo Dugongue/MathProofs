@@ -1,0 +1,1 @@
+- [PurePairsAreEquivalentToLogRank](PurePairsAreEquivalentToLogRank/) — pure pairs of size n·2^{−polylog r} in rank-r graphs are equivalent to the log-rank conjecture, via a splitting law (rank additive over anticomplete pairs, clique number over complete pairs); every spectral colouring bound is capped at the rank
