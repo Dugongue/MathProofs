@@ -1,0 +1,7 @@
+Add RepairedManinCubicGapDiagonalOnly: repaired Manin for cubics in the gap 4<=n<=8
+
+RM-strict proved for diagonal cubics with n >= 7 (Vaughan box asymptotic); general nonary
+cubics: RM-strict iff a Hessian-layer bound; Hooley/Heath-Brown/Wang conditionals need RH for
+degree-10/42 Hasse-Weil L-functions, not discharged. Exact open region for d=3 tabulated.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

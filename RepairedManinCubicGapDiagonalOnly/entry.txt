@@ -1,0 +1,1 @@
+- [RepairedManinCubicGapDiagonalOnly](RepairedManinCubicGapDiagonalOnly/) — Repaired Manin statement for cubics below nine variables: proved for diagonal cubics with n >= 7, reduced to a Hessian-layer bound for general nonary cubics, and no conditional case is discharged by known L-function inputs.

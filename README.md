@@ -3302,3 +3302,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- abc-implies-goormaghtigh-finiteness:start -->
 - [AbcImpliesGoormaghtighFiniteness](AbcImpliesGoormaghtighFiniteness/) — Conditional on abc (any exponent below 19/18): Goormaghtigh's equation has finitely many solutions, including the length-three and length-four cases left open by the published abc argument; explicit box under the announced abc inequality.
 <!-- abc-implies-goormaghtigh-finiteness:end -->
+
+
+<!-- repaired-manin-cubic-gap-diagonal-only:start -->
+- [RepairedManinCubicGapDiagonalOnly](RepairedManinCubicGapDiagonalOnly/) — Repaired Manin statement for cubics below nine variables: proved for diagonal cubics with n >= 7, reduced to a Hessian-layer bound for general nonary cubics, and no conditional case is discharged by known L-function inputs.
+<!-- repaired-manin-cubic-gap-diagonal-only:end -->
