@@ -1,0 +1,9 @@
+Add ErdosGyarfasBarrierForFourPointDistancePatterns: Erdős #135 lower side
+
+Every (4,5)-set spans at least 5(n-1)/6 distances (via Erdős-Gyárfás #136).
+Colouring axioms cannot give more than (5/6+o(1))n. Over F_q (q = 3 mod 4)
+the geometric axioms hold, and (4,5)-sets of size 0.15 q^{2/3} with at most
+18 n^{3/2} distances exist, so arguments that work over finite fields cannot
+beat n^{3/2}. Informal, not independently audited.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
