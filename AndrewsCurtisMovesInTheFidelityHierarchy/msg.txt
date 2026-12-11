@@ -1,0 +1,10 @@
+Add AndrewsCurtisMovesInTheFidelityHierarchy
+
+Andrews-Curtis in the fidelity hierarchy: AC classes are tier 0 of the
+move groupoid; homotopy bridge has fidelity exactly -1; normality lemma
+(Aut(F_n) normalises the AC group) and Out(F_n)-action on AC classes;
+4-dim handlebody bridge does not descend (Mazur fibre); Lackenby-Guo
+3-manifold bridge is one-sided; metric no-go for bridges into the
+thickenable class; correction (bridge is 3-dimensional). Informal.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
