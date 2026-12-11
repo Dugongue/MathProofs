@@ -1,0 +1,11 @@
+Add UniformCyclicIsogenyDegreesOverFieldsOfBoundedDegree
+
+Given announced statements 33 (Serre uniformity, LargeImageAbove) and 23
+(uniform Mordell count, ack 11) jointly: every rational cyclic isogeny
+degree of a non-CM elliptic curve over a field of degree <= d divides an
+explicit N_0(d) in E^11. 33 bounds the primes, ell-isogeny chains on a fixed
+X_0(ell^j) plus 23 bound the exponents. Corollaries: X_0(N) degree-d points
+CM for N not dividing N_0(d); height-free isogeny estimate; bounded
+isogeny classes. Unconditional linear lower bound.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

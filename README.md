@@ -2642,3 +2642,8 @@ One law behind the product read-out, interface-degree, trap, two-key, ignition, 
 <!-- effective-andre-oort-is-existential-decidability:start -->
 - [EffectiveAndreOortIsExistentialDecidability](EffectiveAndreOortIsExistentialDecidability/) — For every Andre-Oort setting, deciding equations in special points is equivalent to computing special closures (and to a computable complexity bound); instances for A_g, K3 moduli, Hecke orbits and Picard-jump loci.
 <!-- effective-andre-oort-is-existential-decidability:end -->
+
+
+<!-- uniform-cyclic-isogeny-degrees-over-fields-of-bounded-degree:start -->
+- [UniformCyclicIsogenyDegreesOverFieldsOfBoundedDegree](UniformCyclicIsogenyDegreesOverFieldsOfBoundedDegree/): given the announced Serre uniformity (statement 33) and the announced uniform Mordell count (statement 23) jointly, there is an explicit N_0(d), in Grzegorczyk class E^11, such that no non-CM elliptic curve over any number field of degree ≤ d has a rational cyclic N-isogeny unless N divides N_0(d). Serre uniformity bounds the prime support; a chain of ℓ-isogenies gives many distinct points on one fixed X_0(ℓ^j) and the uniform count bounds the exponents. Consequences: non-cuspidal points of degree ≤ d on X_0(N) are CM for N ∤ N_0(d); height-free isogeny estimate and uniformly bounded K-isogeny classes. Closes the prime-power question left by UniformIsogenyPrimesAndGalbraithProblemUnderAnnouncedSerreUniformity. Informal, not independently audited.
+<!-- uniform-cyclic-isogeny-degrees-over-fields-of-bounded-degree:end -->
