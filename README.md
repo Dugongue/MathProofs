@@ -2927,3 +2927,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- periodic-dual-number-objects-are-galois-twisted:start -->
 - [PeriodicDualNumberObjectsAreGaloisTwisted](PeriodicDualNumberObjectsAreGaloisTwisted/) — A periodic dual-number object in a finite algebra's stable category forces a nontrivial Galois twist; Tang's strong no loop counterexample (Hexagon 2612.01270) is a deformed Frobenius-twisted cusp, plain truncations of twisted cusps always fail, and the cusp singularity category has no finite self-injective model.
 <!-- periodic-dual-number-objects-are-galois-twisted:end -->
+
+
+<!-- quaternionic-subdata-exist-outside-unitary-division-type:start -->
+- [QuaternionicSubdataExistOutsideUnitaryDivisionType](QuaternionicSubdataExistOutsideUnitaryDivisionType/) — Every Shimura datum (all E6 and E7 included) contains a quaternionic Shimura curve unless it is a unitary group of a non-split division algebra; prime-degree ones have no proper sub-datum at all; so upstairs special sets are Sigma^0_1-complete everywhere outside that class.
+<!-- quaternionic-subdata-exist-outside-unitary-division-type:end -->

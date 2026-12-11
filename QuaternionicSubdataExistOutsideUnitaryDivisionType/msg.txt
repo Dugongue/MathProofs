@@ -1,0 +1,3 @@
+Add QuaternionicSubdataExistOutsideUnitaryDivisionType: Shimura curves exist in every Shimura datum outside unitary-division type
+
+A compact maximal torus whose Galois group moves a noncompact root only to its negative gives a rational root SL2 and a quaternionic sub-datum. Such tori exist for inner forms and whenever the root and its centralizer have full rank (types B, C, D, E6, E7), via Raghunathan, Grunwald-Wang and Kottwitz's local-global formalism. So upstairs special sets are Sigma^0_1-complete for all E6 and E7 data. Type A is the only failure, and it is real: SU(D, tau) with D of odd prime degree has no proper semisimple subgroups (Tits algebras).
