@@ -1,0 +1,9 @@
+Add RanksOverInfiniteAlgebraicExtensionsAndEllipticTiers: index sets of Mordell-Weil predicates
+
+For every E/Q: rank finite, torsion finite and finite generation of E(K) are
+Sigma^0_2-complete over computable algebraic fields K (explicit multiquadratic
+twist towers and division towers); Diophantine stability is Pi^0_1-complete.
+Ledger of tiers over Q with the Sha-finiteness barrier. Informal, not
+independently audited.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
