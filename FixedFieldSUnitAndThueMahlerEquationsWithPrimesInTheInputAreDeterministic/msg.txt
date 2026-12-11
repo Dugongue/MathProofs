@@ -1,0 +1,5 @@
+Add FixedFieldSUnitAndThueMahlerEquationsWithPrimesInTheInputAreDeterministic
+
+Given announced statements 1 and 13 jointly: S-unit and Thue-Mahler equations over a fixed field with primes in the input are in FP (ZPP from 13 alone); S-unit group computation is equivalent to splitting primes.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

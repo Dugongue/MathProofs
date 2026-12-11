@@ -2882,3 +2882,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- new-hexagon-works-general-laws-round-two-index:start -->
 - [NewHexagonWorksGeneralLawsRoundTwoIndex](NewHexagonWorksGeneralLawsRoundTwoIndex/) — round 2 of laws from Hexagon 2612.01193–01270: general uniformization flip law via trap fields (7), pure pairs ⇔ log-rank (6), graph of j defines Z (6)
 <!-- new-hexagon-works-general-laws-round-two-index:end -->
+
+
+<!-- fixed-field-sunit-and-thue-mahler-equations-with-primes-in-the-input-are-deterministic:start -->
+**FixedFieldSUnitAndThueMahlerEquationsWithPrimesInTheInputAreDeterministic** — Over a fixed number field with the primes in the input, S-unit equations (fixed numbers of terms and primes) and Thue–Mahler equations for a fixed form are in ZPP given the announced effective Subspace theorem (13), and in deterministic polynomial time given 13 together with the announced ERH (1). Statement 13 makes the exponent range polynomial in log P; statement 1 makes the splitting of input primes deterministic. Computing the S-unit group is equivalent to splitting primes; listing Thue–Mahler solutions for xy(x+y) in polynomial time would give a polynomial-log abc bound, while Thue equations with known exponents need statement 1 alone. Informal, not independently audited.
+<!-- fixed-field-sunit-and-thue-mahler-equations-with-primes-in-the-input-are-deterministic:end -->
