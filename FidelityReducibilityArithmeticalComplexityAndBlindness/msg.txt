@@ -1,0 +1,8 @@
+Add FidelityReducibilityArithmeticalComplexityAndBlindness
+
+Σ⁰₁-ness of n-equivalence, spectrum characterisation and Π⁰₂-completeness of fidelity-n
+reducibility for finite-type problems, degree lattices L(E_n) with level 1 ≇ level 0,
+pointwise vs effective separation for c.e. presentations, fidelity of MRDP (single-fold),
+and a general blindness theorem.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
