@@ -1,0 +1,5 @@
+Add UnitEquationsOverNumberFieldsInTheInputAreInNPAndCoNP
+
+Given announced statements 1 and 13 jointly: unit and S-unit equations, exceptional units, Thue-Mahler and bounded-omega Thue equations over input fields of fixed degree are in NP intersect coNP.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

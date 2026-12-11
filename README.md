@@ -2862,3 +2862,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- upstairs-special-sets-are-h10-of-the-trap-field:start -->
 - [UpstairsSpecialSetsAreH10OfTheTrapField](UpstairsSpecialSetsAreH10OfTheTrapField/) — General uniformization flip: upstairs special sets of all classical Shimura data (compact Shimura curves included, via a descent trap) and of all semiabelian exponentials encode H10 of an explicit trap field; downstairs decidable iff Andre-Oort/Manin-Mumford is effective.
 <!-- upstairs-special-sets-are-h10-of-the-trap-field:end -->
+
+
+<!-- unit-equations-over-number-fields-in-the-input-are-in-npand-co-np:start -->
+**UnitEquationsOverNumberFieldsInTheInputAreInNPAndCoNP** — Given the announced ERH (1) and effective Subspace theorem (13) jointly: S-unit equations with a fixed number of terms over number fields of fixed degree given in the input (fixed number of primes) are in NP ∩ coNP; so are exceptional units and Thue–Mahler equations with the form in the input, and Thue equations with boundedly many prime factors on the right (answering the coNP question of IntegralPointsThueMahlerAndTwoUnknownComplexity there). Statement 13 bounds the search range linearly; statement 1 certifies the whole S-unit group through Buchmann's hR test (Grenié–Molteni and Belabas–Friedman bounds). Informal, not independently audited.
+<!-- unit-equations-over-number-fields-in-the-input-are-in-npand-co-np:end -->
