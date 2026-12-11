@@ -1,0 +1,7 @@
+Add ComplexRankTwoBoxInstancesEncodeFourExponentials
+
+Goel's Question 8.1(2): two-visit box instances for diag(2) + 3R are all positive
+iff theta/pi is not in Q + Q log3/log2, a four exponentials instance. Unconditional.
+Informal, not audited.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
