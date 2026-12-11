@@ -1724,3 +1724,8 @@ The degree-four construction is not formalised. It enters as an explicit hypothe
 <!-- exact-universality-of-triple-point-arrangements:start -->
 **ExactUniversalityOfTriplePointArrangements**: for every infinite field K, exact realisability of partial Steiner triple systems is polynomial-time equivalent to Th_∃⁰(K). Equivalently: point sets with no four collinear points and prescribed collinear triples, or (dually) line arrangements with only double and triple points and a prescribed intersection lattice. Over ℚ it is Σ⁰₁-complete. Over ℝ it is ∃ℝ-complete, which answers the strong reading of the ∃ℝ-compendium question L9 and sharpens rank-3 matroid realisability to lines of size ≤ 3. The construction uses three direction points and homothety centres; fan-out comes from paired homotheties. Murphy's law holds for the exact realisation spaces. The dual of the faithful Δ = 3 theorem does not give this, and Desargues-minus-a-line separates faithful from exact. Informal, not independently audited.
 <!-- exact-universality-of-triple-point-arrangements:end -->
+
+
+<!-- frame-schemes-and-the-existential-theory-of-agroup:start -->
+**FrameSchemesAndTheExistentialTheoryOfAGroup** (informal, unaudited). Group analogue of the Desargues concurrence wall: in the Dowling geometry of a group G, with points on prescribed sides and declared transversal lines, faithful realisability with every point in at most 3 declared lines is polynomial-time equivalent to the conjunctive existential theory of G, for every group G. Degree 1 is trivial over infinite G, and degree 2 is the surface-group fragment. Finite groups: NP-complete iff |G| >= 3. Torsion-free abelian: P.
+<!-- frame-schemes-and-the-existential-theory-of-agroup:end -->

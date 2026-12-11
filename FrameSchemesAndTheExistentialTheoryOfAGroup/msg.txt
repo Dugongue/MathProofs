@@ -1,0 +1,5 @@
+Add FrameSchemesAndTheExistentialTheoryOfAGroup: Dowling-frame realisability at degree 3 equals conj-Th_E(G) for every group
+
+Gain-graph form of the concurrence wall: pi_1 lemma, move gadget, degree 0/1/2 analysis, finite and abelian corollaries. Informal, not independently audited.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
