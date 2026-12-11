@@ -2140,3 +2140,8 @@ Because passive optics conserves photon number, simulations only need the n-phot
 <!-- hasse-failures-of-fixed-shape-forms:start -->
 **HasseFailuresOfFixedShapeForms** (informal, not independently audited). Crosses Browning–Zanoli (arXiv:2611.33932, completing the Poonen–Voloch conjecture in the Fano range) with the fixed quartic of Bhargava–Burungale (arXiv:2612.08971, Corollary cor:main(2)). For every even degree d ≥ 14 and every number of variables N ≥ 4n+1 (n the witness count of that quartic), Hasse principle failures among integral forms of shape (d, N) are Π⁰₁-hard, hence not recursively enumerable and not decidable among everywhere locally soluble forms, while in the Fano range they have density zero; solvability is Σ⁰₁-complete and no computable least-height bound holds. The ELS forms are produced by a 2-adic gadget x²+y²+z²−7w²−2z₀² and a Selmer-cubic factor.
 <!-- hasse-failures-of-fixed-shape-forms:end -->
+
+
+<!-- arxiv-crossover-index:start -->
+**ArxivCrossoverIndex** — index of six theorems from crossing a month of new arXiv papers (Nov–Dec 2026) with the Manin/Ganz decidability results: the vector field problem is undecidable above half the dimension, H10 over perfect closures of 𝔽_q(t), braid free generation decidable on three strands and undecidable on four, DPRM for word equations with length constraints, dimension-free symmetric inequalities undecidable at one fixed degree, and Hasse failures of fixed shape. Informal, not independently audited.
+<!-- arxiv-crossover-index:end -->
