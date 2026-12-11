@@ -1,0 +1,1 @@
+- [BhargavaBurungalePredicateRemovesTheTwoConverseFromTheTwentySixUnknownDefinition](BhargavaBurungalePredicateRemovesTheTwoConverseFromTheTwentySixUnknownDefinition/) — BB square-denominator test with an 8-element multiplier list replaces the 2-converse predicate in Sun's 26-unknown definition of Z in Q at no cost; HTP_297(Q) conditional on Sun/Conant et al. preprints.

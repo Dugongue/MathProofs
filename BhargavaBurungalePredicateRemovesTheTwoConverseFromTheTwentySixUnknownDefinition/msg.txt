@@ -1,0 +1,9 @@
+Add BhargavaBurungalePredicateRemovesTheTwoConverseFromTheTwentySixUnknownDefinition: BB graft into Sun 26
+
+OpenAI 2-converse enters Sun 2611.14605 only via the pole predicate. Direct
+BB substitution fails (selected primes = 1 mod 16); a multiplier list fixes it
+at zero unknown cost. Z Diophantine in Q with 26 unknowns and HTP_297(Q),
+conditional on Sun and Conant et al. preprints and one bookkeeping hypothesis.
+Sun 27 not graftable (2-converse used for covering points). Not audited.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

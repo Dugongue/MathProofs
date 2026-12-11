@@ -2758,3 +2758,8 @@ A topological test of the full-gate law. For a closed oriented 3-manifold M, pre
 <!-- audit-of-the-concurrence-wall-and-its-prior-art:start -->
 - [AuditOfTheConcurrenceWallAndItsPriorArt](AuditOfTheConcurrenceWallAndItsPriorArt/) — The degree-four input of the point-degree-3 wall is correct (genericity gaps filled, polynomial-size repair), but the wall is prior art: Dobler–Kobourov–Mondal–Nöllenburg 2024 over ℝ, and Roy 2026 (dual, line size 5) over every infinite field.
 <!-- audit-of-the-concurrence-wall-and-its-prior-art:end -->
+
+
+<!-- bhargava-burungale-predicate-removes-the-two-converse-from-the-twenty-six-unknown-definition:start -->
+- [BhargavaBurungalePredicateRemovesTheTwoConverseFromTheTwentySixUnknownDefinition](BhargavaBurungalePredicateRemovesTheTwoConverseFromTheTwentySixUnknownDefinition/) — BB square-denominator test with an 8-element multiplier list replaces the 2-converse predicate in Sun's 26-unknown definition of Z in Q at no cost; HTP_297(Q) conditional on Sun/Conant et al. preprints.
+<!-- bhargava-burungale-predicate-removes-the-two-converse-from-the-twenty-six-unknown-definition:end -->
