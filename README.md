@@ -3122,3 +3122,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- shifted-lonely-runner-minimum-is-attained-rational-and-computable:start -->
 - [ShiftedLonelyRunnerMinimumIsAttainedRationalAndComputable](ShiftedLonelyRunnerMinimumIsAttainedRationalAndComputable/) — Zhang's shifted lonely-runner minimum Γ(n) is attained and rational, and ε-approximate finite checking holds unconditionally, so Γ(n) is a computable real.
 <!-- shifted-lonely-runner-minimum-is-attained-rational-and-computable:end -->
+
+
+<!-- lower-oriented-general-position-every-value-npcomplete-counting-sharp-p:start -->
+- [LowerOrientedGeneralPositionEveryValueNPCompleteCountingSharpP](LowerOrientedGeneralPositionEveryValueNPCompleteCountingSharpP/) — Deciding whether a connected graph has an orientation of general position number k is NP-complete for every fixed k, counting such orientations is #P-complete, and gp→ has a 3/2 approximation barrier.
+<!-- lower-oriented-general-position-every-value-npcomplete-counting-sharp-p:end -->

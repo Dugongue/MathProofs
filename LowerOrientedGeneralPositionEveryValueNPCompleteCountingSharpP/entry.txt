@@ -1,0 +1,1 @@
+- [LowerOrientedGeneralPositionEveryValueNPCompleteCountingSharpP](LowerOrientedGeneralPositionEveryValueNPCompleteCountingSharpP/) — Deciding whether a connected graph has an orientation of general position number k is NP-complete for every fixed k, counting such orientations is #P-complete, and gp→ has a 3/2 approximation barrier.
