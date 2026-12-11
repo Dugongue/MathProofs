@@ -1,0 +1,9 @@
+Add LocallyTrivialTwistOfAGenusSeventeenCurveOverTheRationals
+
+Explicit genus-17 generalized Fermat curve over Q with an everywhere
+locally trivial, globally nontrivial twist (Sha^1(Q, H) = Z/2 from
+Q(sqrt13, sqrt17)); non-isomorphism via uniqueness of the Fermat group.
+Gives a non-nilpotent class of Sha_K0(Q) outside the torsor and
+zero-dimensional ideal. Unconditional.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
