@@ -3372,3 +3372,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- hilbert-twelfth-problem-december-eleven-index:start -->
 - [HilbertTwelfthProblemDecemberElevenIndex](HilbertTwelfthProblemDecemberElevenIndex/) — Index of six Hilbert-12 packages: two-prime Brumer–Stark generation, Stark as Π⁰₁, CM 2-gap, subfield dichotomy, elliptic-modular no-go, unit-rank complexity barrier
 <!-- hilbert-twelfth-problem-december-eleven-index:end -->
+
+
+<!-- number-field-hilbert-tenth-reduces-to-polynomial-mordell-for-humbert-twists:start -->
+- [NumberFieldHilbertTenthReducesToPolynomialMordellForHumbertTwists](NumberFieldHilbertTenthReducesToPolynomialMordellForHumbertTwists/) — REDUCTION, all number fields: the height hypothesis behind arXiv 2612.08971 is exactly a polynomial Mordell bound for quadratic twists of one genus-5 Humbert curve, implied by abc and by a polynomial effective Shafarevich bound for fake elliptic curves; total reality is used in exactly five steps, all in the height bound; no new field is settled.
+<!-- number-field-hilbert-tenth-reduces-to-polynomial-mordell-for-humbert-twists:end -->

@@ -1,0 +1,10 @@
+Add NumberFieldHilbertTenthReducesToPolynomialMordellForHumbertTwists: H10 over any number field reduces to a polynomial Mordell bound for twists of one Humbert curve
+
+REDUCTION, not a new undecidable field. The height hypothesis of Theorem B
+of arXiv 2612.08971 is equivalent to a polynomial-in-conductor height bound
+for the rational points on the quadratic twists of one genus-5 Humbert
+curve. abc over K implies it. A polynomial effective Shafarevich bound for
+QM abelian surfaces also suffices. Total reality enters only through five
+steps of the height bound. Written proof, not independently audited.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
