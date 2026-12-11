@@ -1,0 +1,3 @@
+Add MatrixGroupConjugacyAndNormalisers: matrix group conjugacy and normalisers in q^{O(a)} poly(|G|) modulo Qiao-Zhang, TI-hardness for elementary abelian subgroups
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
