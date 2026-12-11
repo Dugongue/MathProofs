@@ -2,6 +2,8 @@
 
 Status: **informal, not independently audited.** Full proofs in [Proof.md](Proof.md).
 
+> **Correction (2026-12-11).** As first written, Theorems A, B, C and E use the predicate U = 1W ∪ 0A. That predicate is decidable in polynomial time only when A is, but the Setting requires the atomic relations to be polynomial-time, and Theorem B applies the construction to a Ladner set A that is not in P. So B, C and E were not proved in the stated setting. A repair is in [NoDichotomyRepairedWithPolynomialTimeRelations](../NoDichotomyRepairedWithPolynomialTimeRelations/). There, a single polynomial-time binary relation R(x, #xa), which checks an NP witness, gives A ≤ BEX ≤ A^∧ for every A in NP. That restores **B (dichotomy ⇔ P = NP)** and **E (a graph-isomorphism-complete structure)** with polynomial-time relations. **Theorem C (small slices) is downgraded to OPEN.** The repaired argument relativizes.
+
 ## The question
 
 The CSP dichotomy theorem (Bulatov, arXiv 1703.03021; Zhuk, arXiv 1704.01914) says that for a fixed *finite* template, constraint satisfaction is in P or NP-complete, and the dividing line is algebraic: a Taylor polymorphism. Many results built on Manin's Conjecture 7.2 are *bounded* versions of undecidable existential problems over infinite structures: B-systems in a box (FeasibleManinBilinearSystems, 0eaa0f3), idempotent semirings (IdempotentSemiringBilinearSystems, ff2d8ac), box tensor isomorphism over Z (02ac9e5), bounded equations in nilpotent groups (053d102). All of them came out NP-complete or polynomial. Is there a dichotomy theorem behind this: for every structure M and every bounding device, is the bounded existential problem in P or NP-complete?
