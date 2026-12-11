@@ -1,0 +1,9 @@
+Add UniversalTheoryOfFreeNilpotentGroupsIsUndecidable: Kourovka 1.28, universal theory of N(c,q) is equivalent to H10(Q), hence undecidable
+
+Unconditional many-one equivalence Th_exists(N(c,q)) = H10(Q) for all c,q >= 2,
+hardness with a single inequation; upper bound via Malcev dilations. With
+Bhargava-Burungale (2611.16130): universal theory Pi^0_1-complete, EIPnc in the
+Heisenberg group undecidable (repairs the Roman'kov/Duchin-Liang-Shapiro gap).
+Written proof, not independently audited.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

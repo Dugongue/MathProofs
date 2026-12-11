@@ -1,0 +1,1 @@
+- [UniversalTheoryOfFreeNilpotentGroupsIsUndecidable](UniversalTheoryOfFreeNilpotentGroupsIsUndecidable/) — Kourovka 1.28: the constant-free existential theory of every free nilpotent group N(c,q), c,q ≥ 2, is many-one equivalent to H10(Q) (one inequation suffices), so with Bhargava–Burungale its universal theory is Π⁰₁-complete; EIPnc in H(Z) undecidable.
