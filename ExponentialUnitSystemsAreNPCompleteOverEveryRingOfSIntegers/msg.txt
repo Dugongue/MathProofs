@@ -1,0 +1,3 @@
+Add ExponentialUnitSystemsAreNPCompleteOverEveryRingOfSIntegers: ELE(O) in NP given statement 13, NP-hard unconditionally
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
