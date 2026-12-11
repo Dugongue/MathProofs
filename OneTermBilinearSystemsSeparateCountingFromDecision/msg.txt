@@ -1,0 +1,9 @@
+Add OneTermBilinearSystemsSeparateCountingFromDecision: counting one port below decision
+
+One-term B-systems: #P-complete counting for every nonzero B (non-rectangular
+zero relation), polynomial decision for rank-one B in a value box; two terms
+per row NP-complete for d*uv on [0,1]. Free isometry groups preserving the box
+force box counts = [c = 0] modulo their order (mod 2, 4, 6, 120 for E8);
+without symmetry counts are Mod_p-hard. Informal, unaudited.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
