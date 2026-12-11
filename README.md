@@ -2200,3 +2200,8 @@ Because passive optics conserves photon number, simulations only need the n-phot
 <!-- matrix-group-conjugacy-and-normalisers:start -->
 - **[Conjugacy and normalisers of finite matrix groups](MatrixGroupConjugacyAndNormalisers/README.md)** — Reading the module-action-compatibility theorem of the Qiao–Zhang group isomorphism manuscript (unrefereed) as a conjugacy algorithm: GL_a(q)-conjugacy of finite matrix groups, their normalisers, and conjugacy inside any given subgroup (symplectic, orthogonal, monomial) in time q^{O(a)} poly(|G|); monomial and semilinear code equivalence in q^{O(n)}. Unconditionally, conjugacy of elementary abelian p-subgroups is 3-TI-hard (the group form of Grochow–Qiao's matrix algebra conjugacy). Informal, not independently audited.
 <!-- matrix-group-conjugacy-and-normalisers:end -->
+
+
+<!-- bilinear-form-symmetry-groups-as-adjoint-units:start -->
+- **[Symmetry groups of bilinear forms are adjoint unit groups](BilinearFormSymmetryGroupsAsAdjointUnits/README.md)** — The symmetry group G_B of a fixed bilinear map (the group governing parsimony of B-system counting) is the unit group of the adjoint algebra. Hence G_B(F_q) = 1 iff q = 2 and the adjoint algebra is Boolean, i.e. B is an orthogonal sum of adjoint-rigid pieces with no adjoint maps between them. The parsimony criterion of BilinearSystemsWithoutUniqueSolutions becomes decidable by linear algebra in polynomial time; one degenerate edge case of that package is corrected. Informal, not independently audited.
+<!-- bilinear-form-symmetry-groups-as-adjoint-units:end -->
