@@ -1,0 +1,3 @@
+Add GeneralEvenSexticSupportReductions: reductions and route kills for divisor support on general even sextic fourfolds
+
+Attacks the open case of the hodge.computer sextics programme. Density reduction (analogue of a bounded-witness uniformity theorem; the closedness half fails because of degenerate limits), Fermat Jacobian-ring computation ruling out anti-invariant coniveau sub-variations, first-order obstruction formula for immersed threefold supports, minimality h^{2,0}=208 for a single-point support, certificate lifting criterion, and kills of the union-of-families and uniform-quotient routes. Written proof, not independently audited; the general case remains open.

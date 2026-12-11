@@ -1749,3 +1749,8 @@ The degree-four construction is not formalised. It enters as an explicit hypothe
 <!-- diamond-criterion-witness-complexity-and-decidability:start -->
 - [DiamondCriterionWitnessComplexityAndDecidability](DiamondCriterionWitnessComplexityAndDecidability/) — For the hodge.computer even-sextic GHC problem (Diamond's certificate criterion): GHC ⟺ one denominator-degree bound for the single target X0X1X2Y0Y1Y2 on any Zariski-dense set ⟺ a universal polynomial witness; zero–one law; the statement is Σ⁰₁; proved families (dim ≤ 127) can never give density; single-point deformation test; complexity upper bounds. Informal, not independently audited; general case open.
 <!-- diamond-criterion-witness-complexity-and-decidability:end -->
+
+
+<!-- general-even-sextic-support-reductions:start -->
+- [GeneralEvenSexticSupportReductions](GeneralEvenSexticSupportReductions/) — Divisor support for the general even sextic fourfold (hodge.computer problem): support everywhere ⟺ a certificate-degree bound on any Zariski-dense set; unions of proved families and uniform quadric-net/4+2/3+3 mechanisms KILLED; obstruction formula N_φ ≅ K_Ẽ for immersed threefold supports (invariant classes never obstruct at first order); new bound Σh^{1,1} ≥ 867; single-point semiregular reduction (conditional). Informal, not independently audited; general case open.
+<!-- general-even-sextic-support-reductions:end -->
