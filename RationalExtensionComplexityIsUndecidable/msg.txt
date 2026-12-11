@@ -1,0 +1,7 @@
+Add RationalExtensionComplexityIsUndecidable: xc over Q is Sigma01-complete, xc over R decidable
+
+Combines the computable polytope P_A of Hexagon 2612.01153 (xc_F(P_A) = c(A) + r_F(A) for
+F = Q, R), Shitov's universality theorem and Z Diophantine in Q. Consequences: the
+rational/real extension-complexity gap is not computable, optimal rational extensions have
+no computable size bound, and rational nonnegative rank <= k is decidable for k <= 3 but
+undecidable for a fixed k0 on matrices of one fixed size.

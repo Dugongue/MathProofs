@@ -1,0 +1,1 @@
+- [RationalExtensionComplexityIsUndecidable](RationalExtensionComplexityIsUndecidable/) — deciding xc_Q(P) ≤ r for rational polytopes is Σ⁰₁-complete while xc_R is computable, so the Oelze–Vandaele–Weltge gap is not computable; rational nonnegative rank ≤ k is decidable for k ≤ 3 and undecidable for a fixed k₀ on matrices of fixed size

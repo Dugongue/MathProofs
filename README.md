@@ -2045,3 +2045,8 @@ Because passive optics conserves photon number, simulations only need the n-phot
 <!-- hidden-fits-index:start -->
 **HiddenFitsIndex**: index of a run testing ten hidden fits between recent results of this repository and stuck classical problems (Steinitz/Grünbaum, Erdős' partial planes, enumeration degrees, Skolem, boson sampling, SL₃(ℤ) membership, Williams' problem, the K3 cone conjecture, tameness, mean-payoff games). Verdicts: one real dictionary (F3), five partial (F1, F2, F5, F7, F10), four failures with informative boundaries (F4, F6, F8, F9). The positive output is decidability and reduction theorems: the Pappian class of partial planes, the Zariski-dense core of SL₃(ℤ) membership, bounded-lag SSE over ℤ₊, and K3 curve configurations at Picard number 3. Informal, not independently audited.
 <!-- hidden-fits-index:end -->
+
+
+<!-- rational-extension-complexity-is-undecidable:start -->
+- [RationalExtensionComplexityIsUndecidable](RationalExtensionComplexityIsUndecidable/) — deciding xc_Q(P) ≤ r for rational polytopes is Σ⁰₁-complete while xc_R is computable, so the Oelze–Vandaele–Weltge gap is not computable; rational nonnegative rank ≤ k is decidable for k ≤ 3 and undecidable for a fixed k₀ on matrices of fixed size
+<!-- rational-extension-complexity-is-undecidable:end -->
