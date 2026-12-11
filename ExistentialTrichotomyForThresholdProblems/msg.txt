@@ -1,0 +1,10 @@
+Add ExistentialTrichotomyForThresholdProblems: affine, free, coordinatised
+
+Affine ceiling for every structure pp-interpretable in a module (coset answer
+sets, no fixed universal object); a section test showing that every one-term
+bilinear structure, every projective plane, (Z,+,<) and (Z,+,|) are not
+affine; the decidable sides of the three thresholds placed in the free level;
+a Diophantine unary algebra refuting the trichotomy for arbitrary structures;
+conjectured trichotomy for bilinear interfaces with its open cell.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
