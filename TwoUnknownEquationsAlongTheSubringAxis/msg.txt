@@ -1,0 +1,9 @@
+Add TwoUnknownEquationsAlongTheSubringAxis: D_2 on Z[1/S], semilocal rings and ranks
+
+Given the announced effective Mordell/Siegel statement (16): two-unknown
+equations are decidable over Z[1/S] for finite S and Turing-equivalent to
+ranks over every semilocal Z_(T). RANK <=_T D_2(Z_(T)) is unconditional
+(2-descent plus SL_2(Z) charts). p-adic closure lemma for finitely
+generated subgroups of E(Q). Boundary between finite and cofinite S.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
