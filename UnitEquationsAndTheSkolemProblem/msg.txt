@@ -1,0 +1,12 @@
+Add UnitEquationsAndTheSkolemProblem: completion over S-integers vs Skolem, no fit
+
+The unit fragment of rank-two completion is decidable at unit rank one,
+so the Z[1/p] and real quadratic cells are not blocked by unit equations.
+Sets definable by exponential unit equations are finite unions of cosets
+of column-uniform subgroups (via Evertse-Schlickewei-Schmidt), so common
+exponents of independent units are never definable. Over totally real
+rings, Skolem restricted to unit roots is decidable while three-unknown
+S-unit equations stay open. Threshold: four terms at rank >= 2 versus
+five roots at rank one. No reduction either way. Informal, not audited.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
