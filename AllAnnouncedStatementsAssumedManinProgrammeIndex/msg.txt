@@ -1,0 +1,11 @@
+Add AllAnnouncedStatementsAssumedManinProgrammeIndex
+
+Index of ten packages crossing the 41 announced statements (Alpöge, Dec 2026;
+proofs not public) with the Manin programme: ranking, Grzegorczyk map of all
+announced constants (E^3 towers, Ackermann rows 6-32, statement 22 redundant
+and not primitive recursive), complexity map of the programme's decision
+problems, frontier theorem (explicit classes on hyperbolic/general-type and
+S-unit geometry; points concentrate on arithmetically special varieties; no
+arithmetical tier moves), open cells. Informal, not independently audited.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
