@@ -2165,3 +2165,8 @@ Because passive optics conserves photon number, simulations only need the n-phot
 <!-- tensor-isomorphism-catalogue-in-singly-exponential-time:start -->
 - [TensorIsomorphismCatalogueInSinglyExponentialTime](TensorIsomorphismCatalogueInSinglyExponentialTime/README.md): modulo the unrefereed Qiao–Zhang transporter theorems, every TI-type problem in our catalogue that lives on at most three tensor factors is decidable in q^{O(n)}. This covers pinned bilinear systems (independent of the number of right-hand-side columns), quadratic systems with constants, exactly marked alternating systems, cubic forms and quadratic maps in characteristics 2 and 3, and Patarin's isomorphism of polynomials with affine secrets. Four-tensors and quartic forms do not inherit the bound through any linear-size kernel reduction or direct linear encoding. Informal, not independently audited.
 <!-- tensor-isomorphism-catalogue-in-singly-exponential-time:end -->
+
+
+<!-- tensor-canonical-forms-after-qiao-zhang:start -->
+- [TensorCanonicalFormsAfterQiaoZhang](TensorCanonicalFormsAfterQiaoZhang/README.md): does the claimed q^{O(n)} tensor isomorphism test give q^{O(n)} canonical forms, as Babai's GI test was followed by canonical forms? Not from its statements. Proved here: lex-leaders under lower-triangular groups in q^{O(n)}, which puts all lex-leader hardness in the choice of flags. Also canonical forms for n × n × k tensors in q^{k²} poly via Qiao–Sun, and a Baer transfer to canonical Cayley tables of class-2 exponent-p groups. The cube case stays open between q^{O(n)} and q^{n²}. Informal, not independently audited.
+<!-- tensor-canonical-forms-after-qiao-zhang:end -->

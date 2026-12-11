@@ -1,0 +1,7 @@
+Add TensorCanonicalFormsAfterQiaoZhang
+
+Canonical forms for 3-tensors after the claimed q^{O(n)} isomorphism test:
+lower-triangular lex-leaders in q^{O(n)}, thin-format canonical forms via
+Qiao-Sun, Baer transfer to class-2 exponent-p groups; the cube case is open.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
