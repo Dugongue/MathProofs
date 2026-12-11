@@ -1,0 +1,8 @@
+Add WikipediaUnsolvedListFourEntriesIndex: index of six packages on four listed open problems
+
+Goormaghtigh finiteness under abc; PP fails in free-swap permutation models;
+Th(C(t)) bounds and fragments; Laurent series reductions; H10 over number
+fields reduced to a Humbert-twist Mordell bound, plus a uniformity no-go.
+None of the four problems is solved.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

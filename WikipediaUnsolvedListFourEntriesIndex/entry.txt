@@ -1,0 +1,1 @@
+- [WikipediaUnsolvedListFourEntriesIndex](WikipediaUnsolvedListFourEntriesIndex/) — Index: partial, conditional and no-go results on four Wikipedia-listed open problems (Goormaghtigh, PP vs AC, decidability of ℂ(t) and Laurent series, H10 over number fields); none solved

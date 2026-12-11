@@ -3382,3 +3382,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- no-uniform-diophantine-definition-of-integers-across-cmor-totally-real-fields:start -->
 - [NoUniformDiophantineDefinitionOfIntegersAcrossCMOrTotallyRealFields](NoUniformDiophantineDefinitionOfIntegersAcrossCMOrTotallyRealFields/) — NO-GO, proved: for every existential formula (and every many-one reduction from H10 over the integers) there is a CM, respectively totally real, field beyond which it fails in every larger such field, via the PAC field ℚ^tr(i) = ℚ^cm and FHV; so definitions of ℤ in totally real fields have sizes tending to infinity along every exhausting tower.
 <!-- no-uniform-diophantine-definition-of-integers-across-cmor-totally-real-fields:end -->
+
+
+<!-- wikipedia-unsolved-list-four-entries-index:start -->
+- [WikipediaUnsolvedListFourEntriesIndex](WikipediaUnsolvedListFourEntriesIndex/) — Index: partial, conditional and no-go results on four Wikipedia-listed open problems (Goormaghtigh, PP vs AC, decidability of ℂ(t) and Laurent series, H10 over number fields); none solved
+<!-- wikipedia-unsolved-list-four-entries-index:end -->
