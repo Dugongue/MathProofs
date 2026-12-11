@@ -1674,3 +1674,8 @@ The degree-four construction is not formalised. It enters as an explicit hypothe
 <!-- four-rich-lines-over-finite-fields:start -->
 **FourRichLinesOverFiniteFields** (informal, not independently audited). Erdős Problem #101 asks whether n real points with no five collinear span o(n²) four-point lines. Over finite fields the answer is no in every characteristic. The quartic graph {(x, x⁴)} over F_q, q odd, has no five collinear points and exactly (q²−1)/24, (q−1)(q−11)/24 or (q−1)(q−3)/24 four-point lines, depending on whether −2 is a square and whether p = 3. In characteristics 2 and 3, embedded AG(m, 4) and PG(m−1, 3) attain the trivial maximum n(n−1)/12, with every pair on a 4-point line. The cubic graph over F_q, p ≥ 5, has exactly ⌊n(n−3)/6⌋+1 three-point lines, the Green–Tao real orchard value. So any proof of #101 must use characteristic 0.
 <!-- four-rich-lines-over-finite-fields:end -->
+
+
+<!-- erdos-hundred-one-curves-and-euler:start -->
+**ErdosHundredOneCurvesAndEuler** (informal, not independently audited). Erdős Problem #101 asks whether n real points with no five collinear span o(n²) four-point lines. It is still open. Near-extremal orchard sets lie on cubics (Green–Tao). In contrast, a set with no five collinear lying on any curve of degree ≤ D spans only O_D(n^{11/6}) four-point lines, by the Elekes–Szabó theory in the form of Raz–Sharir–de Zeeuw. So a counterexample with cn² four-point lines has at least 3cn − o(n) points off every bounded-degree curve. Melchior's equation gives t₄ ≤ (C(n,2) − 3)/7 over ℝ, and Hirzebruch's inequality gives t₄ ≤ n(n−3)/12 over ℂ. All three statements fail over finite fields.
+<!-- erdos-hundred-one-curves-and-euler:end -->

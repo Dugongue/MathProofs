@@ -1,0 +1,9 @@
+Add ErdosHundredOneCurvesAndEuler: no curve structure for Erdős #101
+
+Points with no five collinear on a curve of degree <= D span
+O_D(n^{11/6}) four-point lines (via Raz-Sharir-de Zeeuw Thm 6.1), so
+counterexamples to #101 are far from every bounded-degree curve. Real
+bound t4 <= (C(n,2)-3)/7 from Melchior, complex bound n(n-3)/12 from
+Hirzebruch. Informal, not independently audited.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
