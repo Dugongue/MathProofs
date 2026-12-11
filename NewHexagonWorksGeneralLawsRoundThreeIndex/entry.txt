@@ -1,0 +1,1 @@
+- [NewHexagonWorksGeneralLawsRoundThreeIndex](NewHexagonWorksGeneralLawsRoundThreeIndex/) — round 3 of laws from Hexagon 2612.01193–01270: quaternionic sub-data in every Shimura datum outside unitary-division type (7), final trap-field dichotomy (6), pure pairs track colouring for field ranks only (6)

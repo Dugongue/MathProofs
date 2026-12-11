@@ -1,0 +1,3 @@
+Add NewHexagonWorksGeneralLawsRoundThreeIndex: ranked round-3 laws from the newest Hexagon works
+
+Top: quaternionic Shimura curves exist in every datum outside unitary-division type (7). All informal, not independently audited.

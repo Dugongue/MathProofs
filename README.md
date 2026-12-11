@@ -2937,3 +2937,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- the-trap-field-law-final-dichotomy:start -->
 - [TheTrapFieldLawFinalDichotomy](TheTrapFieldLawFinalDichotomy/) — Special points under every classical uniformization: H10 of a trap field upstairs, decidable after the full unipotent quotient (Siegel q-chart included), decidable downstairs iff effective Andre-Oort; the graph of j is Sigma^0_1-hard and in Sigma^0_2, and CM powers trap Q iff Q is Diophantine over K.
 <!-- the-trap-field-law-final-dichotomy:end -->
+
+
+<!-- new-hexagon-works-general-laws-round-three-index:start -->
+- [NewHexagonWorksGeneralLawsRoundThreeIndex](NewHexagonWorksGeneralLawsRoundThreeIndex/) — round 3 of laws from Hexagon 2612.01193–01270: quaternionic sub-data in every Shimura datum outside unitary-division type (7), final trap-field dichotomy (6), pure pairs track colouring for field ranks only (6)
+<!-- new-hexagon-works-general-laws-round-three-index:end -->
