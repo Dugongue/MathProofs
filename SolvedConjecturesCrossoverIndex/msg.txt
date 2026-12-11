@@ -1,0 +1,5 @@
+Add SolvedConjecturesCrossoverIndex: four crossovers with the solved-conjectures collection
+
+Index of four packages crossing recent solved-conjectures entries with Manin 7.2 and the decidability frontier.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

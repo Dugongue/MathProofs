@@ -3147,3 +3147,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- explicit-four-unknown-equations-independent-of-pazfand-nf:start -->
 - [ExplicitFourUnknownEquationsIndependentOfPAZFAndNF](ExplicitFourUnknownEquationsIndependentOfPAZFAndNF/) — For every consistent c.e. T (PA, ZF, NF) an explicit 4-unknown equation over ℕ (5 over ℤ) whose solvability is independent of T and equivalent to ¬Con(T), beating Carl–Moroz 4,384,552; 87 explicit and eventually-explicit 27 over ℚ.
 <!-- explicit-four-unknown-equations-independent-of-pazfand-nf:end -->
+
+
+<!-- solved-conjectures-crossover-index:start -->
+- [SolvedConjecturesCrossoverIndex](SolvedConjecturesCrossoverIndex/) — Four crossovers of the solved-conjectures collection with Manin 7.2: lonely-runner minimum computable, p-Jordan exponent spectrum, gp-orientation NP/#P-completeness, perturbed quadratic sets m-primitive
+<!-- solved-conjectures-crossover-index:end -->

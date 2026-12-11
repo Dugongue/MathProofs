@@ -1,0 +1,1 @@
+- [SolvedConjecturesCrossoverIndex](SolvedConjecturesCrossoverIndex/) — Four crossovers of the solved-conjectures collection with Manin 7.2: lonely-runner minimum computable, p-Jordan exponent spectrum, gp-orientation NP/#P-completeness, perturbed quadratic sets m-primitive
