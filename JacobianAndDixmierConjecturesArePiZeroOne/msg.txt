@@ -1,0 +1,5 @@
+Add JacobianAndDixmierConjecturesArePiZeroOne
+
+Logical form of the Jacobian and Dixmier conjectures (Pi^0_1; Dixmier Sigma^0_1 per instance without explicit bounds), finite-field form, characteristic-p examples, formal-inverse collapse, Wang midpoint proof, kernel equation and square-cone criterion for Druzkowski maps. Informal, not independently audited; both conjectures remain open.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
