@@ -1,0 +1,5 @@
+Add StrongShiftEquivalenceArithmeticalPosition
+
+SSE over Z_+ is Sigma^0_1 (correction); decidable elementary and size-bounded SSE; decidability iff computable size bound; Z^d SFT conjugacy Sigma^0_1-complete for d>=2; subshift conjugacy F_sigma.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

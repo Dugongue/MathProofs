@@ -1779,3 +1779,8 @@ The degree-four construction is not formalised. It enters as an explicit hypothe
 <!-- andrews-curtis-conjecture-logical-form-and-status-of-ak-three:start -->
 **AndrewsCurtisConjectureLogicalFormAndStatusOfAkThree** - The Andrews-Curtis conjecture is a Pi^0_2 sentence (not Sigma^1_1); a computable bound on AC moves exists iff ACC holds and triviality of balanced presentations is decidable, and any such bound beats every fixed-height tower (Bridson); no simple-homotopy invariant can certify a counterexample; ACC iff every balanced trivial presentation is AC-equivalent to a thickenable one (from Lackenby 2026). Correction: AK(3) is not known AC-trivial, and its announced stable AC-triviality was withdrawn (misprint in the 2002 source). Informal, not independently audited.
 <!-- andrews-curtis-conjecture-logical-form-and-status-of-ak-three:end -->
+
+
+<!-- strong-shift-equivalence-arithmetical-position:start -->
+**[StrongShiftEquivalenceArithmeticalPosition](StrongShiftEquivalenceArithmeticalPosition/)**: Williams' problem located exactly. Strong shift equivalence over Z_+ is Sigma^0_1, not Sigma^1_1. Elementary SSE between essential matrices and size-bounded SSE between irreducible matrices are decidable (Perron entry bound lambda^m). SSE is decidable iff there is a computable size bound on intermediate matrices. For Z^d SFTs with d >= 2, conjugacy (even to the full 2-shift) is Sigma^0_1-complete. Conjugacy of arbitrary subshifts is F_sigma; the analytic level appears only for measure conjugacy. Informal, not independently audited.
+<!-- strong-shift-equivalence-arithmetical-position:end -->
