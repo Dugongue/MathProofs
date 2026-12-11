@@ -1,0 +1,3 @@
+Add EffectiveAndreOortIsExistentialDecidability: effective Andre-Oort equals existential decidability
+
+Transfer theorem: positive-existential decidability of (C, special points) <=> computable special closure <=> computable complexity bound (given listing). Converse direction: any decision procedure gives effective AO. Y(1)^n listing via the effective class number problem. Conditional instances from Hexagon 2612.01192/01220/01229; atypical Picard and Mordell-Weil jump loci; rational-point closure not computable.

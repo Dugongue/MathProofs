@@ -1,0 +1,1 @@
+- [EffectiveAndreOortIsExistentialDecidability](EffectiveAndreOortIsExistentialDecidability/) — For every Andre-Oort setting, deciding equations in special points is equivalent to computing special closures (and to a computable complexity bound); instances for A_g, K3 moduli, Hecke orbits and Picard-jump loci.

@@ -2637,3 +2637,8 @@ One law behind the product read-out, interface-degree, trap, two-key, ignition, 
 <!-- uniformization-flips-decidability-of-special-points:start -->
 - [UniformizationFlipsDecidabilityOfSpecialPoints](UniformizationFlipsDecidabilityOfSpecialPoints/) — Upstairs CM sets (imaginary quadratic numbers, Siegel and K3 CM periods) have Sigma^0_1-complete existential theory; downstairs special sets are decidable exactly when Andre-Oort is effective.
 <!-- uniformization-flips-decidability-of-special-points:end -->
+
+
+<!-- effective-andre-oort-is-existential-decidability:start -->
+- [EffectiveAndreOortIsExistentialDecidability](EffectiveAndreOortIsExistentialDecidability/) — For every Andre-Oort setting, deciding equations in special points is equivalent to computing special closures (and to a computable complexity bound); instances for A_g, K3 moduli, Hecke orbits and Picard-jump loci.
+<!-- effective-andre-oort-is-existential-decidability:end -->
