@@ -2867,3 +2867,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- unit-equations-over-number-fields-in-the-input-are-in-npand-co-np:start -->
 **UnitEquationsOverNumberFieldsInTheInputAreInNPAndCoNP** — Given the announced ERH (1) and effective Subspace theorem (13) jointly: S-unit equations with a fixed number of terms over number fields of fixed degree given in the input (fixed number of primes) are in NP ∩ coNP; so are exceptional units and Thue–Mahler equations with the form in the input, and Thue equations with boundedly many prime factors on the right (answering the coNP question of IntegralPointsThueMahlerAndTwoUnknownComplexity there). Statement 13 bounds the search range linearly; statement 1 certifies the whole S-unit group through Buchmann's hR test (Grenié–Molteni and Belabas–Friedman bounds). Informal, not independently audited.
 <!-- unit-equations-over-number-fields-in-the-input-are-in-npand-co-np:end -->
+
+
+<!-- qcoordinates-already-flip-and-the-graph-of-jdefines-z:start -->
+- [QCoordinatesAlreadyFlipAndTheGraphOfJDefinesZ](QCoordinatesAlreadyFlipAndTheGraphOfJDefinesZ/) — Z = {x : j(i+x)=1728, j(rho+x)=0}, so the graph of j is existentially undecidable; CM points in q-coordinates are decidable under Schanuel, so the decidability flip already happens at the unipotent quotient.
+<!-- qcoordinates-already-flip-and-the-graph-of-jdefines-z:end -->

@@ -1,0 +1,1 @@
+- [QCoordinatesAlreadyFlipAndTheGraphOfJDefinesZ](QCoordinatesAlreadyFlipAndTheGraphOfJDefinesZ/) — Z = {x : j(i+x)=1728, j(rho+x)=0}, so the graph of j is existentially undecidable; CM points in q-coordinates are decidable under Schanuel, so the decidability flip already happens at the unipotent quotient.

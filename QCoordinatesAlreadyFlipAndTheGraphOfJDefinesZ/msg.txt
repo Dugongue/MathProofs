@@ -1,0 +1,3 @@
+Add QCoordinatesAlreadyFlipAndTheGraphOfJDefinesZ: graph of j defines Z; q-coordinates of CM points decidable under Schanuel
+
+Z is quantifier-free positively definable from the graph of j with constants i, rho, so its existential theory is undecidable and the full theory interprets arithmetic. On the partial quotient by U(Z), the CM set e^{2 pi i IQ+} has decidable positive-existential theory under Schanuel (torsion cosets with positive direction; yes-answers unconditional); the rational trap only reaches mu_infty. Downstairs via Scanlon and Hexagon 2612.01194.
