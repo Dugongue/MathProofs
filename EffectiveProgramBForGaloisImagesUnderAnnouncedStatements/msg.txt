@@ -1,0 +1,8 @@
+Add EffectiveProgramBForGaloisImagesUnderAnnouncedStatements
+
+Given announced 33 + 14 (over Q), 33 + 20 (degree d), 33 + 23 (per-field
+counts): Program B for S-adic images of non-CM elliptic curves is
+effective; over Q the residual is Mordell-Weil on finitely many explicit
+genus-one modular curves; uniform bound M(d) on sporadic j per field.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
