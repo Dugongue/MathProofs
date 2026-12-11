@@ -1,0 +1,9 @@
+Add RealizationRankOfPolynomialFrames: realization rank computed in polynomial frames
+
+Duality (r = derivation rank on the base, r = rho with no witnesses),
+measure hull = finite-mixture hull, conv vs closed-conv ranks differ by one
+level; global 0/infinity dichotomy (Hilbert list), r = infinity for every
+presentation of compact full-dimensional sets in dimension >= 3, finite
+ranks on linear bases, presentation dependence on [-1,1].
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
