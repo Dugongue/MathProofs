@@ -2135,3 +2135,8 @@ Because passive optics conserves photon number, simulations only need the n-phot
 <!-- graph-and-tensor-isomorphism-bridges-index:start -->
 - [GraphAndTensorIsomorphismBridgesIndex](GraphAndTensorIsomorphismBridgesIndex/) — Index of seven packages bridging the bilinear Diophantine programme to graph and tensor isomorphism: two unconditional barriers against GI ≤ Cayley-table group isomorphism (kernel maps need order 2^{Ω(n^{2/3})}, automorphism-faithful maps 2^{Ω(n)}), the one-mode decidability line for tensor restriction and class-2 epimorphism over Q and Z, pinned bilinear-system equivalence ≡ 3-TI, relabelling isomorphism of Diophantine instances, and the consequences of the claimed Qiao–Zhang polynomial-time group isomorphism algorithm. Includes a prior-art audit and an audit of Hexagon 2612.00981. Informal, not independently audited.
 <!-- graph-and-tensor-isomorphism-bridges-index:end -->
+
+
+<!-- hasse-failures-of-fixed-shape-forms:start -->
+**HasseFailuresOfFixedShapeForms** (informal, not independently audited). Crosses Browning–Zanoli (arXiv:2611.33932, completing the Poonen–Voloch conjecture in the Fano range) with the fixed quartic of Bhargava–Burungale (arXiv:2612.08971, Corollary cor:main(2)). For every even degree d ≥ 14 and every number of variables N ≥ 4n+1 (n the witness count of that quartic), Hasse principle failures among integral forms of shape (d, N) are Π⁰₁-hard, hence not recursively enumerable and not decidable among everywhere locally soluble forms, while in the Fano range they have density zero; solvability is Σ⁰₁-complete and no computable least-height bound holds. The ELS forms are produced by a 2-adic gadget x²+y²+z²−7w²−2z₀² and a Selmer-cubic factor.
+<!-- hasse-failures-of-fixed-shape-forms:end -->

@@ -1,0 +1,11 @@
+Add HasseFailuresOfFixedShapeForms: Hasse failures of fixed shape are density zero yet Pi^0_1-hard
+
+Combines Browning-Zanoli (arXiv:2611.33932, Poonen-Voloch conjecture now
+proved in the whole Fano range) with the fixed quartic of Bhargava-Burungale
+(arXiv:2612.08971, Corollary cor:main(2)). For even d >= 14 and N >= 4n+1,
+failures of the Hasse principle among integral forms of shape (d, N) are not
+recursively enumerable, solvability is Sigma^0_1-complete, and no computable
+least-height bound exists, while in the Fano range the failures have density
+zero. Informal, not independently audited.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
