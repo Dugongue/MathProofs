@@ -2601,3 +2601,8 @@ Index of a systematic transfer of the Manin programme's result families to ellip
 <!-- diophantine-exponent-questions-hierarchy-law:start -->
 - [DiophantineExponentQuestionsHierarchyLaw](DiophantineExponentQuestionsHierarchyLaw/) — On computable reals irrationality is Pi02-complete, bad approximability Sigma02-complete, irrationality exponent two Pi03-complete; no Sigma02 certificate captures exponent two
 <!-- diophantine-exponent-questions-hierarchy-law:end -->
+
+
+<!-- no-loops-only-in-galois-twisted-components:start -->
+- [NoLoopsOnlyInGaloisTwistedComponents](NoLoopsOnlyInGaloisTwistedComponents/) — Finite projective dimension kills the untwisted part of every simple self-extension over any field with separable endomorphism centre; strong no loop counterexamples (Hexagon 2612.01270) are exactly Galois-twisted and become oriented cycles over the algebraic closure.
+<!-- no-loops-only-in-galois-twisted-components:end -->

@@ -1,0 +1,9 @@
+Add NoLoopsOnlyInGaloisTwistedComponents: strong no loop holds exactly on the untwisted Galois component
+
+Untwisted part of Ext^1(S,S) is the k-form of the loops at the conjugates of S
+over the algebraic closure, so finite projective dimension kills it (via
+Igusa-Liu-Paquette). Counterexamples such as Hexagon 2612.01270 are forced to be
+Galois-twisted, need a non-central endomorphism field, and become oriented
+cycles over the closure. New: finite fields (only Frobenius twists, End = F_q
+gives no loop) and the real field (only antilinear loops at End = C).
+Written proof, not independently audited.
