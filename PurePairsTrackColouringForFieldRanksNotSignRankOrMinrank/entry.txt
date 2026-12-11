@@ -1,0 +1,1 @@
+- [PurePairsTrackColouringForFieldRanksNotSignRankOrMinrank](PurePairsTrackColouringForFieldRanksNotSignRankOrMinrank/) — Pure pairs and colourings have the same rate for rank over every field (Nisan-Wigderson sum form, no log loss at polynomial rates, cleanup at density 1/4r); the shift graph separates sign-rank (<=10) and minrank (<=4).

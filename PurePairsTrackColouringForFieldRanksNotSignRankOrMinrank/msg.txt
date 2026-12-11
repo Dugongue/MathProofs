@@ -1,0 +1,3 @@
+Add PurePairsTrackColouringForFieldRanksNotSignRankOrMinrank: splitting-twin law for pure pairs vs colouring
+
+Rank splits over complete pairs too (+2), giving a Nisan-Wigderson-type sum bound that removes the extra log r at polynomial rates and the clique potential; a cleanup lemma at density 1/(4(r+1)); the law holds over every field (F2: both rates 2^Theta(r)); fails for sign-rank and minrank, both separated by the shift graph. Written proof, not independently audited.

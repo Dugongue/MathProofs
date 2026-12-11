@@ -2912,3 +2912,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- non-implication-barriers-for-the-announced-conjunction:start -->
 - [NonImplicationBarriersForTheAnnouncedConjunction](NonImplicationBarriersForTheAnnouncedConjunction/): what "the announced conjunction does not imply X" can mean. No such non-implication is a ZFC theorem, for any X (Gödel). Rank computability (Σ⁰₃), Manin asymptotics for explicit families (Π⁰₃) and Schanuel instances at computable points (Π⁰₂) are arithmetical, and the conjunction minus Zilber–Pink is absolute, so forcing and inner models cannot separate them: any countermodel has non-standard integers. The Π⁰₁ core of the conjunction cannot raise provably recursive growth above ε₀ (no Paris–Harrington, no Goodstein; ε₀-recursive bounds for any Π⁰₂ certificate form of rank computability). In the algebraic exponential reduct every Schanuel instance at algebraic points fails in some model; holomorphic reducts break only one-variable instances. Unconditional. Informal, not independently audited.
 <!-- non-implication-barriers-for-the-announced-conjunction:end -->
+
+
+<!-- pure-pairs-track-colouring-for-field-ranks-not-sign-rank-or-minrank:start -->
+- [PurePairsTrackColouringForFieldRanksNotSignRankOrMinrank](PurePairsTrackColouringForFieldRanksNotSignRankOrMinrank/) — Pure pairs and colourings have the same rate for rank over every field (Nisan-Wigderson sum form, no log loss at polynomial rates, cleanup at density 1/4r); the shift graph separates sign-rank (<=10) and minrank (<=4).
+<!-- pure-pairs-track-colouring-for-field-ranks-not-sign-rank-or-minrank:end -->
