@@ -1,0 +1,8 @@
+Add RealizationRankIsNotFunctorial: realization rank moves only along retractions
+
+Retraction transport theorem for the realization rank; explicit
+non-functoriality: shift-id morphism cube -> {0,...,n} with r = 1 and
+r = floor(n/2)+1 (exact, truncated and theta frames), via positivity of
+the interpolant of 1/t on {1,...,N} for odd N.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
