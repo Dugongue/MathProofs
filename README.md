@@ -3047,3 +3047,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- three-four-five-products-compute-mordell-weil-groups:start -->
 - [ThreeFourFiveProductsComputeMordellWeilGroups](ThreeFourFiveProductsComputeMordellWeilGroups/) — Deciding three-product systems computes Mordell–Weil groups of all full-2-torsion curves over Q (five products: all curves); so non-computable ranks force the product threshold m* = 3
 <!-- three-four-five-products-compute-mordell-weil-groups:end -->
+
+
+<!-- grothendieck-ring-localisation-question-is-sigma-one:start -->
+- [GrothendieckRingLocalisationQuestionIsSigmaOne](GrothendieckRingLocalisationQuestionIsSigmaOne/) — whether a square-zero class x=[A_I]−[A] is killed by a power of L is one Σ⁰₁ sentence, equal over Q-bar and C; its independence would make K₀(Var)[L⁻¹] non-reduced.
+<!-- grothendieck-ring-localisation-question-is-sigma-one:end -->

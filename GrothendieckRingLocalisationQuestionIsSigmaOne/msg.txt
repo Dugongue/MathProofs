@@ -1,0 +1,6 @@
+Add GrothendieckRingLocalisationQuestionIsSigmaOne: the L-localisation question for K0 nilpotents is Sigma^0_1
+
+K0(Var) injects along extensions of algebraically closed fields; equality in K0(Var_Qbar) is c.e.;
+independence of the localisation question would imply non-reducedness of K0(Var)[1/L]; the word problem
+mod L is decidable iff stable birationality is. Pair-world fallout already in Hexagon 2612.01162 is listed as killed.
+Written proof, not independently audited.
