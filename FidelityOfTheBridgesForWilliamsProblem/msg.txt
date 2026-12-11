@@ -1,0 +1,11 @@
+Add FidelityOfTheBridgesForWilliamsProblem
+
+Fidelity of the Wagoner-complex bridges for Williams' problem: pointwise
+collapse to inhabitedness; induced fidelity = Wagoner connectivity minus
+one (index-shift lemma); table for {0,1} -> Z+ -> Z -> SE and SSE-R vs
+SE-R (NK_1); complete obstruction = relative H_1 of (SSE(Z), SSE(Z+));
+Kim-Roush invariant as integral of an exact relative cocycle; finite
+coefficients give finite refinement; decidability = computable
+separating cocycle. Informal, not audited.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
