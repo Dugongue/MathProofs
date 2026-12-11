@@ -1,0 +1,12 @@
+Add NoFourCollinearVisibilityStructure
+
+Visibility graphs of point sets with no four collinear points: blocker
+injection (min degree at least (n-1)/2), non-edges = 3-rich lines, exact
+counting barrier at K4 via the Green-Tao orchard theorem (min edge count
+equals ex(n,K4) for n not divisible by 3), independence number at most
+(n+3)/3 and (8/33+o(1))n. Recognition lies in ER and is equivalent to exact
+realisability of betweenness triple systems. Line rigidity and duality
+explain why the faithful Delta = 3 theorem gives no hardness here. Hardness
+is left open.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
