@@ -1,0 +1,8 @@
+Add TateShafarevichFinitenessIsSigmaTwo
+
+Sha[p^inf] finite is Sigma^0_1, infinite is Pi^0_1 (Koenig on the
+p-divisible tower tree); Selmer corank bounds Pi^0_1/Sigma^0_1; finiteness
+of Sha is Sigma^0_2 uniformly; Sigma^0_1 over function fields modulo
+Kato-Trihan; hardness barrier. Informal, not independently audited.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
