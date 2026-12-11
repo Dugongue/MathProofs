@@ -1,0 +1,11 @@
+Add GhostFramesFoundations
+
+Corrected definitions of ghost frames: order-unit duality without
+closure (finest locally convex closure otherwise), compactness and
+phantoms, realization rank via the weak-* closed hull (Radon measures
+on the compactified witness set), T2 repaired (false without order
+unit), ghost transfers = Kadison duality morphisms, universality of
+frames, omniscient-frame objection conceded and answered by calculus
+frames. Informal, not independently audited.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
