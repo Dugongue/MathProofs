@@ -1,0 +1,1 @@
+- [RationalProductVectorTrichotomy](RationalProductVectorTrichotomy/) — Rational product vectors in rational subspaces of Q^a⊗Q^b: decidable for min(a,b) ≤ 2, equivalent to rational points on plane curves at 3, Σ⁰₁-complete at one fixed format

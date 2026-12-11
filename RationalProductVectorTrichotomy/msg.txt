@@ -1,0 +1,8 @@
+Add RationalProductVectorTrichotomy: product vectors over Q, decidable / plane curves / undecidable
+
+Decidable for min(a,b) <= 2; many-one equivalent to rational points on plane
+curves at min(a,b) = 3 (decidable under Sha finiteness + Stoll); Sigma^0_1-complete
+at one fixed format via Bhargava-Burungale and Poonen 2009. Veronese linearisation lemma.
+Written proof, not independently audited.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
