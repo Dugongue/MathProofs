@@ -1,0 +1,6 @@
+Add DecidabilityFrontierHypothesisWorldsAtlas: single and pair worlds of the open decidability questions
+
+HT(C(t);t) is Sigma01 and computes Picard numbers of elliptic surfaces; over imaginary quadratic K,
+H10(K), the exact-degree-3 concurrence wall, rank-3 completion and the CM-power upstairs theory are
+one many-one class; Th(R,exp) is never m-complete in either Schanuel world; rank worlds from the
+product threshold. Kills recorded. Written proof, not independently audited.

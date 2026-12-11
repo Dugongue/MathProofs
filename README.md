@@ -3062,3 +3062,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- kernel-pieces-act-like-atoms-for-positive-transitive-operators:start -->
 - [KernelPiecesActLikeAtomsForPositiveTransitiveOperators](KernelPiecesActLikeAtomsForPositiveTransitiveOperators/) — a kernel piece in some power of a positive ideal-irreducible operator acts like an atom (uniform local spectral radius bound, r_ess = r > 0), so no quasinilpotent construction gives a transitive kernel operator
 <!-- kernel-pieces-act-like-atoms-for-positive-transitive-operators:end -->
+
+
+<!-- decidability-frontier-hypothesis-worlds-atlas:start -->
+- [DecidabilityFrontierHypothesisWorldsAtlas](DecidabilityFrontierHypothesisWorldsAtlas/) — Hypothesis worlds for the open decidability questions: H10 over C(t) with t would compute Picard numbers, four open problems over imaginary quadratic fields are one class, Th(R,exp) is never m-complete
+<!-- decidability-frontier-hypothesis-worlds-atlas:end -->
