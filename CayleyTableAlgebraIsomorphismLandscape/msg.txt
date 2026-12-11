@@ -1,0 +1,9 @@
+Add CayleyTableAlgebraIsomorphismLandscape
+
+Table-model isomorphism after polynomial-time group isomorphism:
+nonassociative rings and R-algebras in polynomial time (new, via
+R[t]/(t^2) unitalisation + bilinear isotopism + marks); semigroups,
+semilattices, lattices GI-complete; quasigroup/loop counting barrier;
+counting threshold 2^O(log^3 N).
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
