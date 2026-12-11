@@ -3307,3 +3307,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- repaired-manin-cubic-gap-diagonal-only:start -->
 - [RepairedManinCubicGapDiagonalOnly](RepairedManinCubicGapDiagonalOnly/) — Repaired Manin statement for cubics below nine variables: proved for diagonal cubics with n >= 7, reduced to a Hessian-layer bound for general nonary cubics, and no conditional case is discharged by known L-function inputs.
 <!-- repaired-manin-cubic-gap-diagonal-only:end -->
+
+
+<!-- partition-principle-fails-in-permutation-models-with-free-swaps:start -->
+- [PartitionPrincipleFailsInPermutationModelsWithFreeSwaps](PartitionPrincipleFailsInPermutationModelsWithFreeSwaps/) — No-go (partial): a free-swap symmetry argument refutes the partition principle in every permutation model with full symmetric group and ideal or partition supports, including the countable-support Fraenkel and countable partition models where DC and AC_WO hold; PP => AC itself stays open.
+<!-- partition-principle-fails-in-permutation-models-with-free-swaps:end -->

@@ -1,0 +1,5 @@
+Add PartitionPrincipleFailsInPermutationModelsWithFreeSwaps: PP fails in all free-swap permutation models (incl. DC + AC_WO models)
+
+No-go, partial. Free-swap lemma: no injection [Z]^n -> Z^n, hence not PP, in permutation models whose filter groups freely swap n-sets. Covers V_F, V_F+, V_p and V_p+ (all kappa); gives a necessary condition for any permutation model of PP + not-AC. Also a short Hartogs proof of Pelc PP => AC_WO. PP => AC remains open. Written proof, not independently audited.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
