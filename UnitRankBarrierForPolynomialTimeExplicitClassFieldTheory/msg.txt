@@ -1,0 +1,8 @@
+Add UnitRankBarrierForPolynomialTimeExplicitClassFieldTheory: a unit-rank barrier for polynomial-time Hilbert 12
+
+Three levels of explicitness: computable (true for every K via one entire function),
+dense (exponential output for every K), succinct with reciprocity (polynomial for Q and
+imaginary quadratic K; for unit rank >= 1 it would decide unit-subgroup membership mod m
+in polynomial time). Plus Diophantine/definability status of the Artin predicates.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

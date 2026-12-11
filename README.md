@@ -3337,3 +3337,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- repaired-manin-statement-known-and-open-regions:start -->
 - [RepairedManinStatementKnownAndOpenRegions](RepairedManinStatementKnownAndOpenRegions/) — Map of the repaired Left to Solve Manin statement: proved for d ≤ 2, the Birch range and diagonal cubics with n ≥ 7; open for cubics with 3 ≤ n ≤ 8 and for every index-one case, including all smooth cubic surfaces.
 <!-- repaired-manin-statement-known-and-open-regions:end -->
+
+
+<!-- unit-rank-barrier-for-polynomial-time-explicit-class-field-theory:start -->
+- [UnitRankBarrierForPolynomialTimeExplicitClassFieldTheory](UnitRankBarrierForPolynomialTimeExplicitClassFieldTheory/) — Polynomial-time explicit class field theory with reciprocity exists for Q and imaginary quadratic fields, and for any other field would put unit-subgroup membership mod m in P; computability alone trivialises Hilbert 12.
+<!-- unit-rank-barrier-for-polynomial-time-explicit-class-field-theory:end -->

@@ -1,0 +1,1 @@
+- [UnitRankBarrierForPolynomialTimeExplicitClassFieldTheory](UnitRankBarrierForPolynomialTimeExplicitClassFieldTheory/) — Polynomial-time explicit class field theory with reciprocity exists for Q and imaginary quadratic fields, and for any other field would put unit-subgroup membership mod m in P; computability alone trivialises Hilbert 12.
