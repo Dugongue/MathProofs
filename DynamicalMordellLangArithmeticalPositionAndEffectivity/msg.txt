@@ -1,0 +1,5 @@
+Add DynamicalMordellLangArithmeticalPositionAndEffectivity
+
+DML per instance Sigma^0_2, uniform Pi^0_3 (correction of a Sigma^1_1 claim); tail lemma; point-hitting iff effective DML on classes closed under powers/shifts; linear point-hitting with arbitrary targets equivalent to Skolem; char p and Bell subvariety contrasts.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

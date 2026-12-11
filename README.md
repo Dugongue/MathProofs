@@ -1769,3 +1769,8 @@ The degree-four construction is not formalised. It enters as an explicit hypothe
 <!-- equivariant-stability-of-immersed-supports:start -->
 - [EquivariantStabilityOfImmersedSupports](EquivariantStabilityOfImmersedSupports/) — On even sextic fourfolds (hodge.computer GHC problem): an immersed smooth threefold whose Gysin image lies in the involution-invariant cohomology deforms unobstructed over all even sextics (T¹-lifting; normal bundle = canonical bundle; the obstruction pairs anti-invariant with invariant), and conversely; hence ONE such threefold with Gysin rank ≥ 2 on ONE sextic proves the conjecture for all. General Calabi–Yau-with-group version. Informal, not independently audited; existence of such a threefold open.
 <!-- equivariant-stability-of-immersed-supports:end -->
+
+
+<!-- dynamical-mordell-lang-arithmetical-position-and-effectivity:start -->
+**[DynamicalMordellLangArithmeticalPositionAndEffectivity](DynamicalMordellLangArithmeticalPositionAndEffectivity/)**: Dynamical Mordell-Lang is arithmetical (Sigma^0_2 per instance, Pi^0_3 uniformly; the apparent Pi^1_1 over complex points collapses). Progression containment is decidable by Noetherian stabilisation; on any DML class closed under powers and shifts, point-hitting is decidable iff DML is effective. Linear maps with arbitrary targets are equivalent to the Skolem problem; Bell's subvariety undecidability does not transfer to points. Informal, not independently audited.
+<!-- dynamical-mordell-lang-arithmetical-position-and-effectivity:end -->
