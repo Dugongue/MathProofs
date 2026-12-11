@@ -2977,3 +2977,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- smooth-poincare-in-s4-forces-exotic-tori:start -->
 - [SmoothPoincareInS4ForcesExoticTori](SmoothPoincareInS4ForcesExoticTori/) — Kronheimer's tori F_n in homotopy 4-spheres X_n are all topologically one pair (S⁴, Σ) but pairwise smoothly distinct, so either infinitely many X_n are exotic S⁴ or S⁴ contains exotically knotted tori.
 <!-- smooth-poincare-in-s4-forces-exotic-tori:end -->
+
+
+<!-- manin-programme-cross-field-equivalences-index:start -->
+- [ManinProgrammeCrossFieldEquivalencesIndex](ManinProgrammeCrossFieldEquivalencesIndex/) — ranked index of six cross-field equivalences: commutator decidability = cubic Dehn function, Manin 7.2 decidability = stability = NIP, countdown hardness = real holomorphy radical zero
+<!-- manin-programme-cross-field-equivalences-index:end -->

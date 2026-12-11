@@ -1,0 +1,1 @@
+- [ManinProgrammeCrossFieldEquivalencesIndex](ManinProgrammeCrossFieldEquivalencesIndex/) — ranked index of six cross-field equivalences: commutator decidability = cubic Dehn function, Manin 7.2 decidability = stability = NIP, countdown hardness = real holomorphy radical zero
