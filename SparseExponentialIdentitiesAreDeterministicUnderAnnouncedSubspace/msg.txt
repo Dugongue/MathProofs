@@ -1,0 +1,3 @@
+Add SparseExponentialIdentitiesAreDeterministicUnderAnnouncedSubspace: deterministic zero test for sparse exponential sums at fixed term count, linear-exponent equations in NP
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
