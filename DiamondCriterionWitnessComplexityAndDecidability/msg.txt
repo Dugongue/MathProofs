@@ -1,0 +1,3 @@
+Add DiamondCriterionWitnessComplexityAndDecidability: uniformity, Σ⁰₁ placement and complexity for even-sextic GHC certificates
+
+Applies a logic, uniformity and complexity analysis to the generalized Hodge conjecture for involution-invariant sextic fourfolds studied by the hodge.computer sextics project, via B. Diamond's certificate criterion (arXiv 2603.29157). Uniformity theorem (seven equivalent forms), zero-one law, arithmetic placement, pointwise barrier, single-point deformation test, complexity upper bounds. Written proof, not independently audited; several results are modulo cited inputs from the project's book. The general case remains open.
