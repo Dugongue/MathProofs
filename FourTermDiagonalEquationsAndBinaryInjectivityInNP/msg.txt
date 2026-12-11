@@ -1,0 +1,11 @@
+Add FourTermDiagonalEquationsAndBinaryInjectivityInNP
+
+Given the 41 announced statements (Alpöge, Dec 2026; proofs not public),
+statements 35 and 36: variable-exponent four-term diagonal equations and
+three-term generalised Fermat equations with coefficients in the input are
+in NP over Q and over each fixed-degree number field; the field-uniform
+problem lies in E^13; injectivity of x^n + c y^n on Q^2 is in coNP, with the
+exceptional coefficients classified; complete picture for c = 3 except n = 5.
+Informal, not independently audited.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
