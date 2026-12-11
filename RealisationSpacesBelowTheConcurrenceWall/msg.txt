@@ -1,0 +1,9 @@
+Add RealisationSpacesBelowTheConcurrenceWall: degree <= 2 is smooth and rational, real topology ignores the wall
+
+Faithful degree <= 2 and strict element degree <= 2 realisation schemes are open
+in products of P2, P2* and P1-bundles: smooth over Z, irreducible, rational;
+complements of arrangements with <= 2 multiple points per line are determined by
+the lattice. Real topology is Mnev-universal already at degree 0 / faithful
+degree 2. Informal, not independently audited.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
