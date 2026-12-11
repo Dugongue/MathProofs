@@ -3097,3 +3097,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- perfect-generation-on-kronecker-algebras-has-only-leavitt-witnesses-from-three-arrows:start -->
 - [PerfectGenerationOnKroneckerAlgebrasHasOnlyLeavittWitnessesFromThreeArrows](PerfectGenerationOnKroneckerAlgebrasHasOnlyLeavittWitnessesFromThreeArrows/) — Perfect generation on the Kronecker algebras K_1, K_2 is decidable (finite witnesses); from three arrows non-generation can be witnessed only by Leavitt-type rings (K_3 localizes to M_2(L(1,2))).
 <!-- perfect-generation-on-kronecker-algebras-has-only-leavitt-witnesses-from-three-arrows:end -->
+
+
+<!-- polynomial-pell-solvability-co-rpand-every-ce-degree:start -->
+- [PolynomialPellSolvabilityCoRPAndEveryCeDegree](PolynomialPellSolvabilityCoRPAndEveryCeDegree/) — Polynomial Pell solvability is in coRP over Q uniformly in the genus (P for fixed genus), decidable over finitely generated fields, and realises every c.e. degree over computable fields with one quartic family; crossover with the Lean-verified Abel theorem (Palomar 000020).
+<!-- polynomial-pell-solvability-co-rpand-every-ce-degree:end -->

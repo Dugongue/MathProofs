@@ -1,0 +1,1 @@
+- [PolynomialPellSolvabilityCoRPAndEveryCeDegree](PolynomialPellSolvabilityCoRPAndEveryCeDegree/) — Polynomial Pell solvability is in coRP over Q uniformly in the genus (P for fixed genus), decidable over finitely generated fields, and realises every c.e. degree over computable fields with one quartic family; crossover with the Lean-verified Abel theorem (Palomar 000020).
