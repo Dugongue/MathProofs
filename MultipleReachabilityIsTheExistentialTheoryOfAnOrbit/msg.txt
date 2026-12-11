@@ -1,0 +1,10 @@
+Add MultipleReachabilityIsTheExistentialTheoryOfAnOrbit
+
+OMR and MR for M are equivalent to the positive existential theory of
+(R,+,*,<,{M^n}); negated orbit atoms are eliminable in Goel's classes
+under the announced effective Subspace theorem (effective Laurent and
+dimension induction); a Jordan block makes the positive existential
+theory Sigma^0_1-complete. Tier table for every case of
+Hexagon 2612.00955 Figure 1.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
