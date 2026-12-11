@@ -1,0 +1,13 @@
+Add NoveltyAuditOfTheGhostHierarchy
+
+Dictionary of the ghost hierarchy against 15 existing theories (SoS,
+lift-and-project, extension complexity, contextuality, game comonads,
+minions, descent, types/Keisler measures, barriers, flag algebras,
+Gowers, h-principle/Young measures, nc Choquet, Walley coherence,
+Kadison duality). Verdict: renaming on both ranks and morphisms,
+pre-existing unification, nothing new yet; novelty would need a
+cross-field ghost transfer. Contextuality frame theorem, closed-hull
+realization blind to omitting types, cousin-class lemma, calibration
+audit. Informal, not independently audited.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
