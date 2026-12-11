@@ -2917,3 +2917,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- pure-pairs-track-colouring-for-field-ranks-not-sign-rank-or-minrank:start -->
 - [PurePairsTrackColouringForFieldRanksNotSignRankOrMinrank](PurePairsTrackColouringForFieldRanksNotSignRankOrMinrank/) — Pure pairs and colourings have the same rate for rank over every field (Nisan-Wigderson sum form, no log loss at polynomial rates, cleanup at density 1/4r); the shift graph separates sign-rank (<=10) and minrank (<=4).
 <!-- pure-pairs-track-colouring-for-field-ranks-not-sign-rank-or-minrank:end -->
+
+
+<!-- announced-statements-jointly-assumed-round-two-index:start -->
+**AnnouncedStatementsJointlyAssumedRoundTwoIndex**: second round of 12 packages that assume the announced Alpöge statements (Dec 2026; proofs not public) jointly and cross them with the Manin programme. Given Serre uniformity (33), the adelic Galois index of non-CM elliptic curves over fields of degree ≤ d is uniformly bounded, and computable with effective Faltings (20). This closes the non-split Cartan cell and gives uniform torsion over K^ab plus an effective Program B over ℚ. ERH (1) and Subspace (13) used together put S-unit equations over fields given in the input in NP ∩ coNP. Also: uniform torsion over infinite fields of bounded local degree, rank-free counts over K·ℚ^CM, an explicit genus-17 locally trivial twist over ℚ (unconditional), Brody hyperbolicity is Σ⁰₂, and non-implication barriers for the conjunction. Informal, not independently audited.
+<!-- announced-statements-jointly-assumed-round-two-index:end -->
