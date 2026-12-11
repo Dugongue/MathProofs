@@ -1,0 +1,5 @@
+Add TwentySevenUnknownRationalReductionIsExplicitUnderAnnouncedEffectiveFaltingsAndMordell: explicit 27-unknown reduction for HTP over Q under announced effective heights
+
+Sun's two soundness constants (aggregate trace height, five-contact bound) are made explicit from the announced EffectiveFaltings and EffectiveMordell statements; corollary: an explicit 27-unknown rational equation equivalent to not-Con(T) (was 87). Unconditionally, prime-pattern inputs (ternary Goldbach, GRH, Tao-Ziegler) enter only completeness and cannot affect explicitness.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

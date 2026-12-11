@@ -3227,3 +3227,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- left-to-solve-december-eleven-fallout:start -->
 - [LeftToSolveDecemberElevenFallout](LeftToSolveDecemberElevenFallout/) — Index: five packages on the 12-11 Left to Solve results (Rosenfeld fails by a factor near d; Bondy all-orders reconstruction and sharpness; statement audit; exact sub-Egan length; Π⁰₁ classification).
 <!-- left-to-solve-december-eleven-fallout:end -->
+
+
+<!-- twenty-seven-unknown-rational-reduction-is-explicit-under-announced-effective-faltings-and-mordell:start -->
+- [TwentySevenUnknownRationalReductionIsExplicitUnderAnnouncedEffectiveFaltingsAndMordell](TwentySevenUnknownRationalReductionIsExplicitUnderAnnouncedEffectiveFaltingsAndMordell/) — Using the announced effective Faltings and Mordell theorems, Sun's 27-unknown reduction becomes explicit, giving an explicit 27-unknown equation over Q equivalent to not-Con(T); explicit ternary Goldbach or GRH has no such effect.
+<!-- twenty-seven-unknown-rational-reduction-is-explicit-under-announced-effective-faltings-and-mordell:end -->
