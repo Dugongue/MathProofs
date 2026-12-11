@@ -1,0 +1,1 @@
+- [ShiftCompactnessIsNotAClassificationDividingLine](ShiftCompactnessIsNotAClassificationDividingLine/) — The decidable/Pi01/Sigma11 shift trichotomy is no stable/NIP/IP dividing line (R vs saturated R; F2^N is IP yet decidable); every real closed field with finite-rank value group, e.g. rcl(Q(t)), fails the Pi01 cap, while a countable one satisfies it.

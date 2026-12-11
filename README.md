@@ -2967,3 +2967,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- countdown-hardness-is-vanishing-of-the-real-holomorphy-radical:start -->
 - [CountdownHardnessIsVanishingOfTheRealHolomorphyRadical](CountdownHardnessIsVanishingOfTheRealHolomorphyRadical/) — The sum-of-squares countdown reduces IF to shift systems over a char-0 field K iff K is formally real with no element infinitesimal in all orderings (Jac of the real holomorphy ring is 0); new Sigma11-complete case R(t).
 <!-- countdown-hardness-is-vanishing-of-the-real-holomorphy-radical:end -->
+
+
+<!-- shift-compactness-is-not-aclassification-dividing-line:start -->
+- [ShiftCompactnessIsNotAClassificationDividingLine](ShiftCompactnessIsNotAClassificationDividingLine/) — The decidable/Pi01/Sigma11 shift trichotomy is no stable/NIP/IP dividing line (R vs saturated R; F2^N is IP yet decidable); every real closed field with finite-rank value group, e.g. rcl(Q(t)), fails the Pi01 cap, while a countable one satisfies it.
+<!-- shift-compactness-is-not-aclassification-dividing-line:end -->
