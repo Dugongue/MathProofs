@@ -1,0 +1,9 @@
+Add FibrewiseCrossEffectAndPrincipalBaseChange: fibrewise threshold past d_f
+
+Counterexample family to the fibrewise threshold r_f = d_f + 1 (E^23 -> S^4
+with d_f = 11 decidable in all dimensions, and a family over HP^k); a
+cross-effect test deciding lifting at cd <= d_f + 1 when the second cross
+effect vanishes rationally; principal base-change theorem; conjectural
+threshold invariant. Informal, not independently audited.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
