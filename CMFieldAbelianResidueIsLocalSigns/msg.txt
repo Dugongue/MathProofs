@@ -1,0 +1,7 @@
+Add CMFieldAbelianResidueIsLocalSigns: CM values plus F^ab miss exactly a group of local signs
+
+Gal(K^ab / K^CM F^ab) = E/{+-1}, an explicit elementary abelian 2-group of finite-place
+signs of F. It is infinite iff [F:Q] >= 2. Also a short Serre-group proof of Wei's description
+of Gal(K^ab/K^CM), and ray-class-level bounds. Written proof, not audited.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

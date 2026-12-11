@@ -1,0 +1,1 @@
+- [CMFieldAbelianResidueIsLocalSigns](CMFieldAbelianResidueIsLocalSigns/) — For a CM field K, CM values plus F^ab reach K^ab up to an explicit elementary abelian 2-group of finite-place signs of F, infinite iff [F:Q] >= 2.

@@ -3347,3 +3347,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- elliptic-modular-values-hilbert-twelve-no-go:start -->
 - [EllipticModularValuesHilbertTwelveNoGo](EllipticModularValuesHilbertTwelveNoGo/) — Exponential and elliptic modular values generate K^ab exactly for K = ℚ and imaginary quadratic K; for every other K they add only a pro-2 extension over the cyclotomic-CM part and miss an ℓ-part for every odd ℓ.
 <!-- elliptic-modular-values-hilbert-twelve-no-go:end -->
+
+
+<!-- cmfield-abelian-residue-is-local-signs:start -->
+- [CMFieldAbelianResidueIsLocalSigns](CMFieldAbelianResidueIsLocalSigns/) — For a CM field K, CM values plus F^ab reach K^ab up to an explicit elementary abelian 2-group of finite-place signs of F, infinite iff [F:Q] >= 2.
+<!-- cmfield-abelian-residue-is-local-signs:end -->
