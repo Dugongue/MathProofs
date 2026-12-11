@@ -1,0 +1,11 @@
+Add ProvabilityOfTensorIsomorphismReductions
+
+Logical form of OQ 1.9: the correctness of a reduction is Pi^0_1, and
+OQ 1.9 is Sigma^0_2 and absolute. Theories containing PV that refute it
+prove P != NP. An S^2_2 refutation gives an FP^NP refuter with poly(|M|)
+counterexamples (Parikh + Buss). PV-provable reductions between NP problems
+are witness-producing (KPT). Zero padding is PV-provable, and
+transporter-converting reductions need PV + det multiplicativity.
+Informal, unaudited.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
