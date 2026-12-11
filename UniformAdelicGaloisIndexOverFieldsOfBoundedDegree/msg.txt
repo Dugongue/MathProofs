@@ -1,0 +1,9 @@
+Add UniformAdelicGaloisIndexOverFieldsOfBoundedDegree
+
+Given announced 33: uniform adelic index bound I(d) for non-CM elliptic
+curves over fields of degree <= d (ineffective); given 33 + 20 jointly,
+I(d) computable (33 + 14 over Q). Gonality + bounded-degree finiteness
+handles small primes at all depths, so non-split and ramified Cartan
+levels are bounded uniformly.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
