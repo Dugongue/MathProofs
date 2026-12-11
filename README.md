@@ -1759,3 +1759,8 @@ The degree-four construction is not formalised. It enters as an explicit hypothe
 <!-- hodge-computer-programme-audit-and-map:start -->
 - [HodgeComputerProgrammeAuditAndMap](HodgeComputerProgrammeAuditAndMap/) — Audit and map of the hodge.computer even-sextic GHC programme and its Lean GHC statement: Diamond's equivalence, strictification, the generic criterion and specialization checked correct; proved locus at most 127 of 235 dimensions; Diamond's Waring-rank-3 case lies inside their order-three family; new: all-or-nothing support at a very general sextic, and rational singularities can never support (singularities must contribute ≥ 208 two-forms); the Lean statements have the right truth values, with three minor repairable gaps in the equivalence write-up. Informal, not independently audited.
 <!-- hodge-computer-programme-audit-and-map:end -->
+
+
+<!-- sextic-coniveau-versus-weil-frontier:start -->
+- [SexticConiveauVersusWeilFrontier](SexticConiveauVersusWeilFrontier/) — The general even sextic fourfold (hodge.computer GHC problem) is not of abelian type: monodromy on H⁴(X)^τ_prim (rank 1282) is Zariski-dense in the orthogonal group, so the very general Mumford–Tate group is SO and no Weil-type, Kuga–Satake or Markman input can reach the frontier; abelian-type confinement of companion-based mechanisms; a single support component needs h^{2,0} ≥ 208, h^{1,1} ≥ 866; polarized family fully supported for ρ ≥ 19 (modulo cited Kuga–Satake algebraicity); ranked surviving routes. Informal, not independently audited; general case open.
+<!-- sextic-coniveau-versus-weil-frontier:end -->

@@ -1,0 +1,3 @@
+Add SexticConiveauVersusWeilFrontier: abelian-type no-go for the general even sextic fourfold
+
+Crosses the hodge.computer sextics programme with Weil-type and Kuga–Satake methods. Proves big monodromy on the invariant primitive H⁴ (via anti-invariant fixed-plane nodes and free double-node reflections plus Deligne's lemma), hence the very general member is not of abelian type and abelian-type inputs cannot reach it. Also: abelian-type confinement of companion mechanisms, symmetry confinement, single-component support bounds, support on the polarized family for ρ ≥ 19 modulo a cited algebraicity result, and a ranked list of surviving routes. Written proof, not independently audited; the general case remains open.
