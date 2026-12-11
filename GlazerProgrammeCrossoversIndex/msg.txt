@@ -1,0 +1,5 @@
+Add GlazerProgrammeCrossoversIndex: crossovers with E. Glazer's programme
+
+Index of 11 packages comparing our results with the ZQ Diophantine Project, Busy Beaver independence, Hadwiger-Nelson, Erdos #501 and ternary Goldbach, with a table of which targets moved.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

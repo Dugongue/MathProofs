@@ -1,0 +1,1 @@
+- [GlazerProgrammeCrossoversIndex](GlazerProgrammeCrossoversIndex/) — Index of 11 crossover packages with E. Glazer's programme: H10(ℚ) unknowns 47→27 (abc 36→22), explicit Con(T) equations, Busy Beaver rows, Hadwiger–Nelson, Erdős #501.

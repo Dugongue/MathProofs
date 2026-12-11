@@ -3232,3 +3232,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- twenty-seven-unknown-rational-reduction-is-explicit-under-announced-effective-faltings-and-mordell:start -->
 - [TwentySevenUnknownRationalReductionIsExplicitUnderAnnouncedEffectiveFaltingsAndMordell](TwentySevenUnknownRationalReductionIsExplicitUnderAnnouncedEffectiveFaltingsAndMordell/) — Using the announced effective Faltings and Mordell theorems, Sun's 27-unknown reduction becomes explicit, giving an explicit 27-unknown equation over Q equivalent to not-Con(T); explicit ternary Goldbach or GRH has no such effect.
 <!-- twenty-seven-unknown-rational-reduction-is-explicit-under-announced-effective-faltings-and-mordell:end -->
+
+
+<!-- glazer-programme-crossovers-index:start -->
+- [GlazerProgrammeCrossoversIndex](GlazerProgrammeCrossoversIndex/) — Index of 11 crossover packages with E. Glazer's programme: H10(ℚ) unknowns 47→27 (abc 36→22), explicit Con(T) equations, Busy Beaver rows, Hadwiger–Nelson, Erdős #501.
+<!-- glazer-programme-crossovers-index:end -->
