@@ -1,0 +1,11 @@
+Add ManinTheoremAComplexity: complexity of the two halves of Manin's Theorem A
+
+(i) Extension for cd <= d+1: P for d = 2, NP-complete for each fixed d >= 3,
+with NP membership uniform in Y modulo a stated polynomial-time hypothesis.
+(ii) Computing [X,Y]^f for cd <= d: for the fixed target M(Z/3,2), extension
+from 4-dim pairs is 3-colourability (parsimonious), so (ii) is not polynomial
+in any emptiness-revealing format unless P = NP. The realized-class count is
+#P-hard. Manin's algorithm with explicit multipliers runs in time 2^{O(|X|)}
+for fixed Y, matching the known output lower bound.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
