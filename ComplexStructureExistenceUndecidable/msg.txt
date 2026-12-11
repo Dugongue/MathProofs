@@ -1,0 +1,9 @@
+Add ComplexStructureExistenceUndecidable: complex structures on real bundles
+
+Existence of a complex structure on an oriented real rank-4 bundle is
+decidable on 3-complexes and c.e.-complete on 4-complexes and on closed
+simply connected manifolds of dimension >= 9 (p1 + 2e = c1^2, Q-SYM).
+Rank-2n threshold 4*ceil(n/2) - 1; hard side for n even via Theorem F'.
+Informal, not independently audited.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
