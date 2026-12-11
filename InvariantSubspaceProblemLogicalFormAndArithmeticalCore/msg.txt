@@ -1,0 +1,5 @@
+Add InvariantSubspaceProblemLogicalFormAndArithmeticalCore
+
+ISP is Pi^1_2 over l^2; finite-dim/codim invariant subspace existence is F_sigma / Sigma^0_2 and Sigma^0_2-complete on computable weighted shifts; weak-compactness barrier (bilinear forms weakly continuous iff compact).
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
