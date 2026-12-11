@@ -2778,3 +2778,8 @@ A topological test of the full-gate law. For a closed oriented 3-manifold M, pre
 <!-- sharp-constant-tiers-algebraic-net-computable-one-sided:start -->
 - [SharpConstantTiersAlgebraicNetComputableOneSided](SharpConstantTiersAlgebraicNetComputableOneSided/) — Sharp constants are algebraic (fixed semialgebraic problems: Thomson E(N), Tammes, log energy), computable with two-sided finite certificates under a merging modulus ((1-2eps)K_G(d) <= K_G(d,N_eps); Werner threshold computable), or only one-sided.
 <!-- sharp-constant-tiers-algebraic-net-computable-one-sided:end -->
+
+
+<!-- fppf-obstructions-live-off-the-curvilinear-locus:start -->
+- [FppfObstructionsLiveOffTheCurvilinearLocus](FppfObstructionsLiveOffTheCurvilinearLocus/) — Over absolutely integrally closed local rings a finite free cover lacks a section only if every fibre factor has embedding dimension >= 2: syntomic covers of rank <= 3 always split, and binary n-ic rings obstruct in every rank n >= 3.
+<!-- fppf-obstructions-live-off-the-curvilinear-locus:end -->

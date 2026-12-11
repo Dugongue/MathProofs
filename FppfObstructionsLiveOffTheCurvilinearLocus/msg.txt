@@ -1,0 +1,3 @@
+Add FppfObstructionsLiveOffTheCurvilinearLocus: fppf obstructions over AIC local rings need non-curvilinear fibres
+
+Curvilinear law: over an AIC local ring a finite free algebra with a curvilinear local fibre factor has a section. Recovers monogenic covers, Hensel splitting of etale covers, Low rank <= 2 remark and the rank-3 fibre shape (Hexagon 2612.01253). New: Gorenstein/syntomic covers of rank <= 3 split; rank-3 and rank-4 obstruction fibres classified; binary n-ic rings give obstructions in every rank n >= 3 over Low-type rings with N >= n+1 parameters; obstruction fibres are smoothable (contrast Hexagon 2612.01258).

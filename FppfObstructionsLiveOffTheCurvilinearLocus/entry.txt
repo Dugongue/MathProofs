@@ -1,0 +1,1 @@
+- [FppfObstructionsLiveOffTheCurvilinearLocus](FppfObstructionsLiveOffTheCurvilinearLocus/) — Over absolutely integrally closed local rings a finite free cover lacks a section only if every fibre factor has embedding dimension >= 2: syntomic covers of rank <= 3 always split, and binary n-ic rings obstruct in every rank n >= 3.
