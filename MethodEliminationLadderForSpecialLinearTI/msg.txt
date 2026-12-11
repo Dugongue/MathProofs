@@ -1,0 +1,10 @@
+Add MethodEliminationLadderForSpecialLinearTI
+
+Places all known OQ 1.9 routes and barriers on the fidelity hierarchy and
+the elimination ladder. Tower theorem: field-uniform procedures with
+connected-stabiliser TI queries are base-change stable (Lang), so none
+decides TI_SL over all finite fields. Reading the Kummer part needs pins or
+q-specific arithmetic. Natural fidelity-0 realisations need SL-controller
+size. States the surviving method class. Informal, unaudited.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
