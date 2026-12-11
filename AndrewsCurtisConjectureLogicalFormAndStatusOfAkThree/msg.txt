@@ -1,0 +1,6 @@
+Add AndrewsCurtisConjectureLogicalFormAndStatusOfAkThree
+
+Pi^0_2 form of ACC, bounded ACC <=> ACC + Magnus decidability, tower lower
+bound, simple-homotopy barrier, thickenable reduction, AK(3) status correction.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

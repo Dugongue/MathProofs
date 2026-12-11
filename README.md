@@ -1774,3 +1774,8 @@ The degree-four construction is not formalised. It enters as an explicit hypothe
 <!-- dynamical-mordell-lang-arithmetical-position-and-effectivity:start -->
 **[DynamicalMordellLangArithmeticalPositionAndEffectivity](DynamicalMordellLangArithmeticalPositionAndEffectivity/)**: Dynamical Mordell-Lang is arithmetical (Sigma^0_2 per instance, Pi^0_3 uniformly; the apparent Pi^1_1 over complex points collapses). Progression containment is decidable by Noetherian stabilisation; on any DML class closed under powers and shifts, point-hitting is decidable iff DML is effective. Linear maps with arbitrary targets are equivalent to the Skolem problem; Bell's subvariety undecidability does not transfer to points. Informal, not independently audited.
 <!-- dynamical-mordell-lang-arithmetical-position-and-effectivity:end -->
+
+
+<!-- andrews-curtis-conjecture-logical-form-and-status-of-ak-three:start -->
+**AndrewsCurtisConjectureLogicalFormAndStatusOfAkThree** - The Andrews-Curtis conjecture is a Pi^0_2 sentence (not Sigma^1_1); a computable bound on AC moves exists iff ACC holds and triviality of balanced presentations is decidable, and any such bound beats every fixed-height tower (Bridson); no simple-homotopy invariant can certify a counterexample; ACC iff every balanced trivial presentation is AC-equivalent to a thickenable one (from Lackenby 2026). Correction: AK(3) is not known AC-trivial, and its announced stable AC-triviality was withdrawn (misprint in the 2002 source). Informal, not independently audited.
+<!-- andrews-curtis-conjecture-logical-form-and-status-of-ak-three:end -->
