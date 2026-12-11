@@ -1,0 +1,9 @@
+Add FreePlanesHaveNoConcurrenceWall: no wall and no forcing in free planes
+
+In every free projective plane a scheme is faithfully realisable iff it is
+an open partial plane: linear time at every degree, no forcing gadget,
+while the plane's existential theory is NP-complete. Contrast with
+Desarguesian planes, the octonion plane (Th_∃⁰(𝕆) ∃ℝ-complete, Desargues
+gadget unsound), and finite planes and rings.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
