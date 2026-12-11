@@ -1593,3 +1593,8 @@ Index of ten law packages on how the structure of operations fixes decidability 
 <!-- field-classification-of-the-concurrence-wall-at-three:start -->
 **FieldClassificationOfTheConcurrenceWallAtThree** — Field-by-field status of realisability for configurations with every point on exactly 3 lines: decidable (HN-equivalent) over algebraically closed fields and C(t), ER-complete over R and R(t), Sigma^0_1-complete over Q, Q(t) and totally real fields, decidable over Q_p, Q_p(t), F_q((t)) and Q^tr, open over F_q(t); over PAC fields it is Turing-equivalent to the set of integer polynomials with a root (every degree occurs); exact-degree-3 configurations classify infinite algebraic fields up to isomorphism; over a fixed finite field the problem is finite while Th_E(F_q) is NP-complete. Corrects the source's size remark in characteristic 2 (repaired by flattening) and two neighbouring lemmas. Informal, not independently audited.
 <!-- field-classification-of-the-concurrence-wall-at-three:end -->
+
+
+<!-- murphys-law-at-point-degree-three:start -->
+**MurphysLawAtPointDegreeThree** — For every integer system F there is a line-scheme with every point on exactly 3 lines (lines of at most 7 points) whose faithful realisation scheme is PGL_3 x R_0 with R_0 smooth and surjective over Spec Z[x]/(F); hence Murphy's law (every singularity type over Z) holds already at point-degree three, characteristic-free. Semialgebraic (Mnev) stable equivalence is not obtained and stays open. Completeness inherits BoundedDegreeConcurrenceUniversality. Informal, not independently audited.
+<!-- murphys-law-at-point-degree-three:end -->

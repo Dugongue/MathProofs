@@ -1,0 +1,9 @@
+Add MurphysLawAtPointDegreeThree
+
+Realisation spaces of configurations with every point on exactly 3 lines are
+smooth over arbitrary affine schemes of finite type over Z: Murphy's law at
+point-degree three. The realisation scheme is rebuilt as an open subset of a
+smooth tower over the value scheme; the forced Desargues incidence holds
+scheme-theoretically. Informal, not independently audited.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
