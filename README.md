@@ -3287,3 +3287,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- algebraic-complexity-left-to-solve-fidelity-audit:start -->
 - [AlgebraicComplexityLeftToSolveFidelityAudit](AlgebraicComplexityLeftToSolveFidelityAudit/) — Audit of eight Left to Solve algebraic-complexity items: the 3x3 matrix-multiplication border-rank entry only formalizes the known 17 to 20 bounds (value still open), several items are weakened or vacuous, and two are faithful real results.
 <!-- algebraic-complexity-left-to-solve-fidelity-audit:end -->
+
+
+<!-- left-to-solve-solved-items-crossed-with-our-work:start -->
+- [LeftToSolveSolvedItemsCrossedWithOurWork](LeftToSolveSolvedItemsCrossedWithOurWork/) — Index of ten packages auditing 34 Left to Solve solved items against our work: Manin disproof mistranslated, Waring rank of det3 = 18 confirmed, several logic and abc items vacuous or weakened.
+<!-- left-to-solve-solved-items-crossed-with-our-work:end -->

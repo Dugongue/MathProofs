@@ -1,0 +1,1 @@
+- [LeftToSolveSolvedItemsCrossedWithOurWork](LeftToSolveSolvedItemsCrossedWithOurWork/) — Index of ten packages auditing 34 Left to Solve solved items against our work: Manin disproof mistranslated, Waring rank of det3 = 18 confirmed, several logic and abc items vacuous or weakened.
