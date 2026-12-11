@@ -1,0 +1,1 @@
+- [HexagonWeeklyTopTwentyCrossoverRoundTwoIndex](HexagonWeeklyTopTwentyCrossoverRoundTwoIndex/) — index, round two: five packages on the open questions; HTP_n(Q) Sigma01-complete for n >= 27, no loop fails over every finite field of characteristic 2

@@ -3107,3 +3107,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- real-parameter-in-hilbert-tenth-costs-exactly-one-jump:start -->
 - [RealParameterInHilbertTenthCostsExactlyOneJump](RealParameterInHilbertTenthCostsExactlyOneJump/) — Hilbert 10 over R or Q_p with a named parameter alpha is exactly alpha-jump (one field unknown suffices), over C the parameter is invisible: the two Martin branches, placed against the Kjos-Hanssen countable-to-one Part I (Palomar 000059).
 <!-- real-parameter-in-hilbert-tenth-costs-exactly-one-jump:end -->
+
+
+<!-- hexagon-weekly-top-twenty-crossover-round-two-index:start -->
+- [HexagonWeeklyTopTwentyCrossoverRoundTwoIndex](HexagonWeeklyTopTwentyCrossoverRoundTwoIndex/) — index, round two: five packages on the open questions; HTP_n(Q) Sigma01-complete for n >= 27, no loop fails over every finite field of characteristic 2
+<!-- hexagon-weekly-top-twenty-crossover-round-two-index:end -->

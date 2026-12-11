@@ -1,0 +1,7 @@
+Add HexagonWeeklyTopTwentyCrossoverRoundTwoIndex: round two on the open questions
+
+Indexes five packages: HTP_n(Q) many-one complete for n >= 27, no loop
+over every finite field of characteristic 2, Kronheimer exterior slopes,
+Kronecker perfect generation, kernel obstruction for positive operators.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
