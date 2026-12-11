@@ -1,0 +1,7 @@
+Add BilinearCornersAndCentroidObstruction: rank-one slices vs K-bilinearity
+
+Intrinsic tensor-slice form of Manin's Proposition 7.7 and Remark 7.10(2),
+row- and pair-preserving bounds, and the centroid obstruction that makes
+Remark 7.11 precise.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

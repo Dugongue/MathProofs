@@ -2536,3 +2536,8 @@ Index of a systematic transfer of the Manin programme's result families to ellip
 <!-- manin-bilinear-base-ring-table:start -->
 **[ManinBilinearBaseRingTable](ManinBilinearBaseRingTable/)**: Manin's Conjecture 7.2 base ring by base ring. Undecidable for every nonzero B over Z, Z[1/N], O_{K,S}, and with integer unknowns but real or complex data. Decidable for every B over Z_p, Q_p, R, C, Q-bar, all algebraic integers and finite rings, and over F_p[t] with constants in F_p. Over F_p[t] with polynomial constants it is undecidable iff B mod p is nonzero. Over Q it is undecidable for p = 1 and rank-one slices (Bhargava-Burungale). For number-ring multiplication laws it is exactly H10(K), so the conjecture over Q for all B is equivalent (one direction a sketch) to H10 being undecidable over every number field. Informal, not independently audited.
 <!-- manin-bilinear-base-ring-table:end -->
+
+
+<!-- bilinear-corners-and-centroid-obstruction:start -->
+**[BilinearCornersAndCentroidObstruction](BilinearCornersAndCentroidObstruction/)**: intrinsic form of Manin's two explicit cases of Conjecture 7.2. Proposition 7.7 holds iff B ⊗ Q has a rank-one slice in the output slot; then Q-DIFF embeds with the same number of unknown pairs and rows, so at most rho_1 (cited <= 2002) pairs suffice uniformly in m, n, p. Remark 7.10(2) holds iff there is a rank-one pair of input slices. Remark 7.11 made precise: if B is K-bilinear for a number field K of degree d >= 2 (all number-ring multiplication laws, including CP^2#CP^2), every slice rank is divisible by d, so neither explicit embedding exists. Informal, not independently audited.
+<!-- bilinear-corners-and-centroid-obstruction:end -->
