@@ -1,0 +1,5 @@
+Add LogicAuditCountableProvabilitySystemsAreFinite: audit of eight Left to Solve logic results
+
+MathOverflow 515596 is only the halting problem; the MathOverflow 363473 abstraction has complete Lindenbaum algebras, so countable instances are finite and arithmetic is excluded; Math Stack Exchange 4932367, MathOverflow 325219 and 57828 are weakened; 257015, 225204, 452326 faithful. Adds Busy Beaver checker propositions. Written proof, not independently audited.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

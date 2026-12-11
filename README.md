@@ -3262,3 +3262,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- decidable-plus-expansion-not-finitely-axiomatizable-over-induction:start -->
 - [DecidablePlusExpansionNotFinitelyAxiomatizableOverInduction](DecidablePlusExpansionNotFinitelyAxiomatizableOverInduction/) — (ℕ; +, {2^{k!}}) is decidable but not finitely axiomatizable over induction, a short proof of the Lean-accepted negative answer to MathOverflow 452326 Q1, plus why Q2 needs nonstandard models.
 <!-- decidable-plus-expansion-not-finitely-axiomatizable-over-induction:end -->
+
+
+<!-- logic-audit-countable-provability-systems-are-finite:start -->
+- [LogicAuditCountableProvabilitySystemsAreFinite](LogicAuditCountableProvabilitySystemsAreFinite/) — Fidelity audit of eight Left to Solve logic and Busy Beaver results: one vacuous, one vacuous for intended instances (its omega-rule makes countable provability systems finite), three weakened, three faithful.
+<!-- logic-audit-countable-provability-systems-are-finite:end -->

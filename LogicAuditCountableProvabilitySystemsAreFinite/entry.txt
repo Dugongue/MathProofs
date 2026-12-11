@@ -1,0 +1,1 @@
+- [LogicAuditCountableProvabilitySystemsAreFinite](LogicAuditCountableProvabilitySystemsAreFinite/) — Fidelity audit of eight Left to Solve logic and Busy Beaver results: one vacuous, one vacuous for intended instances (its omega-rule makes countable provability systems finite), three weakened, three faithful.
