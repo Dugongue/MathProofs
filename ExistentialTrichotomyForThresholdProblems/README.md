@@ -41,6 +41,8 @@ The thresholds are the passages **M → C**. In each, the decidable side is gove
 | Equations in hyperbolic and virtually free groups decidable (Rips–Sela, Dahmani–Guirardel, Diekert–Elder) | M |
 | First-order: f.g. solvable group decidable iff virtually abelian (Ershov, Romanovskii, Noskov) | the first-order shadow of M → C for solvable groups; at the pp level the middle is much larger |
 
+**Refinement from the same release.** AlternatingTwoPathInterpretsDivisibilityArithmetic shows that the alternating two-edge path (dual pairing λ* = 0) pp-interprets positive existential (ℤ; +, |), and IsotropicBlocksAreLocallyTame that isotropic blocks define only such relations locally. So the free level M of the bilinear threshold contains, and conjecturally is locally bounded by, Lipshitz–Bel'tyukov divisibility arithmetic.
+
 **New corollary (Theorem 2).** None of the decidable sides of the thresholds is "linear" in the model-theoretic sense: already the rank-1 relation xy = 0 has sections {0} and ℤ that meet without being equal. So any explanation of the thresholds that identifies the decidable side with one-based or locally modular behaviour is false at the pp level; the decidable side is the free level M. This corrects the naive Zilber-type formulation of the question.
 
 ## Prior art
