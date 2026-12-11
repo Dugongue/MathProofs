@@ -3392,3 +3392,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- trap-field-law-is-unconditional-for-every-uniformization:start -->
 - [TrapFieldLawIsUnconditionalForEveryUniformization](TrapFieldLawIsUnconditionalForEveryUniformization/) — With Z Diophantine in every number field and the Alpöge et al. Zilber-Pink statements, special points of every classical uniformization are 1-complete upstairs and decidable downstairs; CM-power exponentials close, and only second-type unitary division data stay open upstairs.
 <!-- trap-field-law-is-unconditional-for-every-uniformization:end -->
+
+
+<!-- hilbert-tenth-is-undecidable-over-every-subring-of-every-number-field:start -->
+- [HilbertTenthIsUndecidableOverEverySubringOfEveryNumberField](HilbertTenthIsUndecidableOverEverySubringOfEveryNumberField/) — For every number field K one integer polynomial defines Z inside every subring of K (totally imaginary K included, via a denominator polynomial with no root in K and a root mod every n), so one reduction makes H10 undecidable over all subrings of K; 102/115 unknowns for every subring of a real/imaginary quadratic field.
+<!-- hilbert-tenth-is-undecidable-over-every-subring-of-every-number-field:end -->

@@ -1,0 +1,5 @@
+Add HilbertTenthIsUndecidableOverEverySubringOfEveryNumberField: one reduction for all subrings of every number field
+
+Extends the subring-uniform definition of Z from fields with a real place to every number field, using Z Diophantine in every K (Bhargava-Burungale with abc over K, now a theorem). Gives Sigma01-hardness of H10 over every subring of K by one reduction, explicit counts 102/115 for all subrings of quadratic fields, and promotes the field counts 22/54/101/114.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
