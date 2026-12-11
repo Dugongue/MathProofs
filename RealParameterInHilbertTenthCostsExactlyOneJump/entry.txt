@@ -1,0 +1,1 @@
+- [RealParameterInHilbertTenthCostsExactlyOneJump](RealParameterInHilbertTenthCostsExactlyOneJump/) — Hilbert 10 over R or Q_p with a named parameter alpha is exactly alpha-jump (one field unknown suffices), over C the parameter is invisible: the two Martin branches, placed against the Kjos-Hanssen countable-to-one Part I (Palomar 000059).

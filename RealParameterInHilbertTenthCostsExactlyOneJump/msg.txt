@@ -1,0 +1,5 @@
+Add RealParameterInHilbertTenthCostsExactlyOneJump: real/p-adic parameter in H10 costs exactly one jump, complex costs nothing
+
+Positive-existential theory of (R or Q_p, +, *, Z, alpha) is Turing-equivalent to alpha-jump, uniformly 1-equivalent on transcendentals, with one field unknown; zero field unknowns or C gives a fixed 1-complete set. Placement in Martin conjecture and corollary from Kjos-Hanssen Palomar entry PALOMAR-2026-12-11-000059. Written proof, not independently audited.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

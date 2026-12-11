@@ -3102,3 +3102,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- polynomial-pell-solvability-co-rpand-every-ce-degree:start -->
 - [PolynomialPellSolvabilityCoRPAndEveryCeDegree](PolynomialPellSolvabilityCoRPAndEveryCeDegree/) — Polynomial Pell solvability is in coRP over Q uniformly in the genus (P for fixed genus), decidable over finitely generated fields, and realises every c.e. degree over computable fields with one quartic family; crossover with the Lean-verified Abel theorem (Palomar 000020).
 <!-- polynomial-pell-solvability-co-rpand-every-ce-degree:end -->
+
+
+<!-- real-parameter-in-hilbert-tenth-costs-exactly-one-jump:start -->
+- [RealParameterInHilbertTenthCostsExactlyOneJump](RealParameterInHilbertTenthCostsExactlyOneJump/) — Hilbert 10 over R or Q_p with a named parameter alpha is exactly alpha-jump (one field unknown suffices), over C the parameter is invisible: the two Martin branches, placed against the Kjos-Hanssen countable-to-one Part I (Palomar 000059).
+<!-- real-parameter-in-hilbert-tenth-costs-exactly-one-jump:end -->
