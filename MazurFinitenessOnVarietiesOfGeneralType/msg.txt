@@ -1,0 +1,9 @@
+Add MazurFinitenessOnVarietiesOfGeneralType
+
+Mazur finiteness is Sigma^0_3-complete already on varieties of general type
+(unconditional: double cover of X x Fermat quartic branched along its four
+rational points, c(V) = 4 c(X)). Given announced statement 26 (GeneralOver,
+ack 19): exact dimension shift MF^(n) <=_m MF_GT^(n+1) <=_m MF^(<=n) in E^19;
+general-type surfaces Mazur-finite with c computable from G1EX + MW.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
