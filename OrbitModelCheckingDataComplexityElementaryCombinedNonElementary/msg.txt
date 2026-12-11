@@ -1,0 +1,9 @@
+Add OrbitModelCheckingDataComplexityElementaryCombinedNonElementary
+
+Given the 41 announced statements (Alpoge, Dec 2026; proofs not public):
+MSO model checking of rational linear orbits with algebraic predicates is
+in 8-EXPTIME for each fixed sentence (EXPTIME in fixed dimension and degree);
+unconditionally non-elementary in combined complexity already for the
+trivial system. Informal, not independently audited.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
