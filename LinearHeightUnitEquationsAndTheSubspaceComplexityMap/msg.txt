@@ -1,0 +1,9 @@
+Add LinearHeightUnitEquationsAndTheSubspaceComplexityMap
+
+Given the 41 announced statements (Alpoge, Dec 2026; proofs not public):
+explicit unit theorem with height bound linear in the arithmetic data,
+complexity classes for m-term S-unit equations over Q, polynomial-time
+listing of good approximations to algebraic numbers, and the complexity
+map of the Roth/Ridout/Subspace route. Informal, not independently audited.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
