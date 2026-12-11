@@ -1,0 +1,7 @@
+Add RealizationRankOfNonlocalGames: realization rank in the NPA frame
+
+r = infinity on a two-dimensional base for the JNVWY game (Thm 12.10),
+explicit phantom for perfect play, realization-necessity theorem for every
+effective sound calculus, and the halting-family corollary (Thm 12.6).
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
