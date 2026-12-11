@@ -1,0 +1,10 @@
+Add BoxSentencesAreRankThreeReachabilityInstances
+
+Exact transcendence content of Question 8.1(1) of Hexagon 2612.00955:
+for diag(2,3,5), a ray source and three axis slabs (d = m = 3), all
+instances are positive iff 1/log2, 1/log3, 1/log5 are Q-independent.
+Identifies this with condition (C) of Berthe et al. (MSO with power
+predicates) and with R(L)=0 of the single-occurrence Presburger package;
+rank-two case is Goel's Gelfond-Schneider lemma.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

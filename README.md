@@ -2355,3 +2355,8 @@ Because passive optics conserves photon number, simulations only need the n-phot
 <!-- planar-shear-reachability-encodes-roth-and-siegel:start -->
 - [PlanarShearReachabilityEncodesRothAndSiegel](PlanarShearReachabilityEncodesRothAndSiegel/) — For the planar shear J = [[1,1],[0,1]] with one fixed source ray, ordered 2-fold reachability is equivalent to integer points in plane semialgebraic sets, MR_2 decides effective Roth at every exponent above 2, and OMR_3 with algebraic targets decides integral points on plane curves: a barrier answer to Goel's Question 8.1(4) (Hexagon 2612.00955) at eigenvalue ±1.
 <!-- planar-shear-reachability-encodes-roth-and-siegel:end -->
+
+
+<!-- box-sentences-are-rank-three-reachability-instances:start -->
+- **[BoxSentencesAreRankThreeReachabilityInstances](BoxSentencesAreRankThreeReachabilityInstances/)**: Goel's open case of multiple reachability for diag(2,3,5) (Hexagon 2612.00955, Question 8.1(1)) contains an exact transcendence statement. With source the ray {(t,t,t)} and three thin axis slabs as targets (d = m = 3, polyhedral data), every instance is positive if and only if 1/log 2, 1/log 3, 1/log 5 are Q-linearly independent, an open consequence of Schanuel's conjecture. The same condition is the hypothesis of the monadic decidability of (N,<,2^N,3^N,5^N) (Berthé et al.) and of single-occurrence existential Presburger arithmetic with powers, so one transcendence condition hinges three logics; at rank two it is Goel's Gelfond–Schneider lemma. Informal, not independently audited.
+<!-- box-sentences-are-rank-three-reachability-instances:end -->
