@@ -1,0 +1,9 @@
+Add EmptyPolygonsAsBandsUnderDuality: exact dual of k-holes as envelope bands
+
+Proposition: q lies in conv(X) iff the dual line q* stays between the lower
+and upper envelopes of X*. Corollary: k-holes are exactly k envelope lines
+whose band every other dual line leaves; no 4 collinear becomes no 4
+concurrent. Faces of the dual arrangement are line separations, not holes
+(counting obstruction C(n,k) vs O(n^2)). Informal, not independently audited.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
