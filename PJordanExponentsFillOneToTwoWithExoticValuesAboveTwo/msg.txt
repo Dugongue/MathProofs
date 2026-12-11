@@ -1,0 +1,5 @@
+Add PJordanExponentsFillOneToTwoWithExoticValuesAboveTwo: every e in [1,2] is a p-Jordan exponent; infinitely many exotic values in (2,3) for p = 2
+
+Crosses the collection entry shramov-kourovka-21-121b-p-jordan (e <= 3). Realizes every exponent in [1,2] for every p, attained on (1,2] and non-attained on [1,2), by 2-generated groups; gives exact exponents log|S|/log|S|_2 for SL_2(2^f) and Sz(2^f) powers; proves admissibility undecidable for finitely presented groups. Written proof, not independently audited.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

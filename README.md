@@ -3137,3 +3137,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- lusternik-schnirelmann-category-decidable-cases:start -->
 - [LusternikSchnirelmannCategoryDecidableCases](LusternikSchnirelmannCategoryDecidableCases/) — Is cat X <= n decidable for simply connected finite complexes? Decidable on every family tested (co-H recognition on two-cones, the unique-lift range with top cells of any dimension, the metastable range, cells linear over a wedge-type base); the bilinear encoding does not transfer because the unknown is a crossed homomorphism. General case open; conjecture: computable.
 <!-- lusternik-schnirelmann-category-decidable-cases:end -->
+
+
+<!-- pjordan-exponents-fill-one-to-two-with-exotic-values-above-two:start -->
+- [PJordanExponentsFillOneToTwoWithExoticValuesAboveTwo](PJordanExponentsFillOneToTwoWithExoticValuesAboveTwo/) — Every real in [1,2] is a p-Jordan exponent (Kourovka 21.121), attained or not at will; for p = 2 the SL_2(2^f) and Suzuki families give infinitely many irrational exponents in (2,3); admissibility is undecidable for finitely presented groups.
+<!-- pjordan-exponents-fill-one-to-two-with-exotic-values-above-two:end -->
