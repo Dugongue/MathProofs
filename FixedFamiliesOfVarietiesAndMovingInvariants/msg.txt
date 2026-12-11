@@ -1,0 +1,9 @@
+Add FixedFamiliesOfVarietiesAndMovingInvariants: fixed objects in arithmetic geometry
+
+One regular projective Y -> P1 x P1 over Q whose fibre over (e,n) has a
+rational point iff n in W_e (Poonen 0712.1782 Thm 1.3 + Bhargava-Burungale);
+one variety whose quadratic twists realise every c.e. set; rank families
+computable unless infinitely many members have Sha[p^inf] infinite for all p;
+Picard, curve, conic, quadric and Chatelet families not programmable.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
