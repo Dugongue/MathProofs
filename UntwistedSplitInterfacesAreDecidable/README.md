@@ -26,7 +26,8 @@ Status: informal, not independently audited. Theorem 3.1 is proved modulo Dieker
 ## The law after this package
 
 Count readable carrier directions of a gate form on the column side and on the row side.
-- **Universal:** two readable directions on one side (a single-equation three-port gate: rank ≥ 3; the triangle; the sum observation of OneSidedThreePortGateIsUniversal), or at least one on each side (the 2×2 dual-basis block: TwoEdgePathIsUniversal; DualPairingCriterionForRankTwoBlocks, same release).
+- **Universal:** two readable directions on one side (a single-equation three-port gate: rank ≥ 3; the triangle; the sum observation of OneSidedThreePortGateIsUniversal), or a readable pair with one direction on each side and dual pairing λ* ≠ 0 (the 2×2 dual-basis block: TwoEdgePathIsUniversal; DualPairingCriterionForRankTwoBlocks, same release).
+- **Correction (later release):** an earlier version said "at least one readable direction on each side ⇒ universal". That is too strong. The alternating two-edge path has one on each side with λ* = 0; it interprets positive existential (ℤ; +, |) and is open (see AlternatingTwoPathInterpretsDivisibilityArithmetic, IsotropicBlocksAreLocallyTame).
 - **Decidable (proved here):** no readable direction on either side, untwisted.
 - **Open:** exactly one readable direction, on one side only; twisted split families.
 

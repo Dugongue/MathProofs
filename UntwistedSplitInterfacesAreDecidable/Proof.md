@@ -161,6 +161,7 @@ For one-term families over ℤ:
 | split both sides, twisted | (0, 0) | reduces to rational constraints over GL_2(ℤ[1/M]) (Thm 4.1); open |
 | non-split one side only, every carrier with ≤ 1 readable direction | (≤ 1, 0) | open (smallest: u·(v_1, v_2), u·(v_3, v_2) on ℤ² × ℤ³) |
 | non-split one side, a carrier with 2 readable directions (π = 3) | (2, 0) | universal in the example of OneSidedThreePortGateIsUniversal (same release); general π = 3 compile not written |
-| readable directions on both sides | (≥ 1, ≥ 1) | universal for the 2-edge path and all non-matching diagonal families (TwoEdgePathIsUniversal, same release); general two-sided criterion: DualPairingCriterionForRankTwoBlocks (same release) |
+| readable directions on both sides, forming a readable pair with λ* ≠ 0 | (≥ 1, ≥ 1) | universal for the 2-edge path and all non-matching diagonal families (TwoEdgePathIsUniversal, same release); general two-sided criterion: DualPairingCriterionForRankTwoBlocks (same release) |
+| readable directions on both sides, λ* = 0 | (≥ 1, ≥ 1) | **corrected:** not known to be universal. The alternating two-edge path (DualPairingCriterionForRankTwoBlocks Ex. 3.2) is of this kind; it interprets positive existential (ℤ; +, \|) (AlternatingTwoPathInterpretsDivisibilityArithmetic), so it is NP-hard and not semilinear, and is conjecturally decidable (IsotropicBlocksAreLocallyTame) |
 
 The proved necessity statement of this package is the second line. The genuinely open necessity cells are the third and fourth lines.
