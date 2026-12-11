@@ -1,0 +1,7 @@
+Add ArithmeticalFormsOfSixAnalyticConjectures: explicit collapses to arithmetic
+
+Erdős progressions (Σ⁰₂ per k via gluing), Littlewood (Π⁰₂), Kaplansky (Π⁰₂),
+Hilbert 16 (Π⁰₄), periodic Navier–Stokes (Π⁰₃ via Tao Thm 1.4), MLC (Π⁰₃) and
+density of hyperbolicity (Π⁰₂). Informal, not independently audited.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

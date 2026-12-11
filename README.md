@@ -1859,3 +1859,8 @@ ProjectiveFlagRingsOfWittVectors: Hilbert's tenth problem over the big Witt vect
 <!-- collapse-dichotomy-for-analytic-conjectures:start -->
 **CollapseDichotomyForAnalyticConjectures** — When does a face-value Σ¹₁/Π¹₁ open problem really live above arithmetic? A cell theorem answers this exactly for one quantifier block. Existential-open, universal-closed, compact, σ-compact-F_σ (∃) and σ-compact-G_δ (∀) cells collapse to Σ⁰₁–Π⁰₂. Every other cell is Σ¹₁/Π¹₁-complete for suitable families. Also proved: lower bounds for a single sentence are independence proofs, and lower bounds for a conjecture's own family are disproofs, so the "hidden Σ¹₁ structure" audit can only give upper bounds. Hausdorff-dimension minimisation over compact families is Σ¹₁-complete, with a dimension gap; the box-dimension version is Σ⁰₂. Upper-Minkowski Kakeya is Π⁰₂, while Hausdorff Kakeya stays face-value Π¹₁. Informal, not independently audited.
 <!-- collapse-dichotomy-for-analytic-conjectures:end -->
+
+
+<!-- arithmetical-forms-of-six-analytic-conjectures:start -->
+**ArithmeticalFormsOfSixAnalyticConjectures** — Six open problems that quantify over infinite objects collapse provably to arithmetic. Erdős's progression conjecture for k ⇔ Σ_j r_k(2^j)/2^j < ∞ (Σ⁰₂, by gluing short lacunary blocks). Littlewood ⇔ a uniform finite-range statement (Π⁰₂, compactness). Kaplansky's zero-divisor/unit/idempotent conjectures are Π⁰₂ (compactness of marked groups). Hilbert 16: "H(n) ≥ m" is Σ⁰₂, finiteness Π⁰₄ (σ-compactness plus analytic return maps). Periodic Navier–Stokes is Π⁰₃ (via Tao's quantitative equivalence). MLC is Π⁰₃ and density of hyperbolicity Π⁰₂. Informal, not independently audited.
+<!-- arithmetical-forms-of-six-analytic-conjectures:end -->
