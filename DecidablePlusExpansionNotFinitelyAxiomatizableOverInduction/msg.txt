@@ -1,0 +1,5 @@
+Add DecidablePlusExpansionNotFinitelyAxiomatizableOverInduction: decidable (N;+,A) not finitely axiomatizable over induction
+
+Fidelity audit of the Left to Solve Lean disproof for MathOverflow 452326 Q1 (faithful), a short written proof via Buchi binary interpretation, Elgot-Rabin and MSO pumping, and a proposition that the standard-model method cannot answer Q2. Written proof, not independently audited.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

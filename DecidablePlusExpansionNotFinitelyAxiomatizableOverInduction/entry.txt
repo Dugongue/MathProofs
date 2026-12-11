@@ -1,0 +1,1 @@
+- [DecidablePlusExpansionNotFinitelyAxiomatizableOverInduction](DecidablePlusExpansionNotFinitelyAxiomatizableOverInduction/) — (ℕ; +, {2^{k!}}) is decidable but not finitely axiomatizable over induction, a short proof of the Lean-accepted negative answer to MathOverflow 452326 Q1, plus why Q2 needs nonstandard models.

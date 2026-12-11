@@ -3257,3 +3257,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- abc-mordell-left-to-solve-fidelity-audit:start -->
 - [AbcMordellLeftToSolveFidelityAudit](AbcMordellLeftToSolveFidelityAudit/) — Of ten Left to Solve abc/Mordell/Manin items marked solved, three are mistranslated or trivialised, one is vacuous, five are known and one is faithful; none settles an open problem.
 <!-- abc-mordell-left-to-solve-fidelity-audit:end -->
+
+
+<!-- decidable-plus-expansion-not-finitely-axiomatizable-over-induction:start -->
+- [DecidablePlusExpansionNotFinitelyAxiomatizableOverInduction](DecidablePlusExpansionNotFinitelyAxiomatizableOverInduction/) — (ℕ; +, {2^{k!}}) is decidable but not finitely axiomatizable over induction, a short proof of the Lean-accepted negative answer to MathOverflow 452326 Q1, plus why Q2 needs nonstandard models.
+<!-- decidable-plus-expansion-not-finitely-axiomatizable-over-induction:end -->
