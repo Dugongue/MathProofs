@@ -1,5 +1,7 @@
 # Bounded-degree universality for line-schemes: the concurrence wall is at point-degree 3 or 4, over every infinite field
 
+> **Correction 2026-12-10:** see [CORRECTIONS.md](CORRECTIONS.md). The main theorem stands; one step is repaired.
+
 **Status: informal, not independently audited.** Written proof; no computer verification, no formalisation.
 
 ## The question
