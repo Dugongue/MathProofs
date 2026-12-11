@@ -1,0 +1,3 @@
+Add CliffordDecompositionIsExactlyTheBlpAipSplit: the Clifford law's semilattice-of-groups decomposition is exactly the BLP / AIP / BLP+AIP split
+
+Polymorphisms of Eqn(M) are sums of endomorphisms summing to id. Hence: BLP = bounded width = width 1 iff M is a semilattice; AIP = Maltsev = few subpowers iff M is an abelian group; the BGWZ block hierarchy collapses at level 2; symmetric arity n iff gcd(n,|G_a|)=1. New case (Z/15,.) with explicit witnesses. Headline Clifford iff BLP+AIP credited to Larrauri-Zivny. Written proof, not independently audited.

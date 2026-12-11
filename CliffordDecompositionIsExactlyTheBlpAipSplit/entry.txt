@@ -1,0 +1,1 @@
+- [CliffordDecompositionIsExactlyTheBlpAipSplit](CliffordDecompositionIsExactlyTheBlpAipSplit/) — For monoid equations, semilattice = BLP = bounded width, abelian group = AIP = few subpowers, Clifford = BLP+AIP with a level-2 collapse; symmetric arity spectrum gcd(n,|G|)=1; (Z/15,·) solved by BLP+AIP but neither BLP nor AIP

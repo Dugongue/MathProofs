@@ -2952,3 +2952,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- commutator-systems-decidable-iff-dehn-function-cubic:start -->
 - [CommutatorSystemsDecidableIffDehnFunctionCubic](CommutatorSystemsDecidableIffDehnFunctionCubic/) — In class-2 nilpotent groups with h(γ₂)=1, prescribed-commutator systems are decidable iff the Dehn function is cubic and universal iff it is quadratic; torsion case of the universality theorem proved as the predicted payoff.
 <!-- commutator-systems-decidable-iff-dehn-function-cubic:end -->
+
+
+<!-- clifford-decomposition-is-exactly-the-blp-aip-split:start -->
+- [CliffordDecompositionIsExactlyTheBlpAipSplit](CliffordDecompositionIsExactlyTheBlpAipSplit/) — For monoid equations, semilattice = BLP = bounded width, abelian group = AIP = few subpowers, Clifford = BLP+AIP with a level-2 collapse; symmetric arity spectrum gcd(n,|G|)=1; (Z/15,·) solved by BLP+AIP but neither BLP nor AIP
+<!-- clifford-decomposition-is-exactly-the-blp-aip-split:end -->
