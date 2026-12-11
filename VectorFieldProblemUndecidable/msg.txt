@@ -1,0 +1,10 @@
+Add VectorFieldProblemUndecidable: span >= k is c.e.-complete above half the dimension
+
+For closed simply connected smooth m-manifolds, m even >= 6: span(M) >= k is
+c.e.-complete for even k in [m/2+1, m-2] on a single homotopy type, and
+decidable for even k <= m/2, odd k, and k >= m-1. Uses the even-dimensional
+span criterion (chi = 0 plus stable geometric dimension) and the sharp
+immersion cutoff transferred to the tangent bundle with an Euler
+characteristic correction. Informal, not audited.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
