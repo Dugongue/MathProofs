@@ -1,0 +1,1 @@
+- [CommutatorSystemsDecidableIffDehnFunctionCubic](CommutatorSystemsDecidableIffDehnFunctionCubic/) — In class-2 nilpotent groups with h(γ₂)=1, prescribed-commutator systems are decidable iff the Dehn function is cubic and universal iff it is quadratic; torsion case of the universality theorem proved as the predicted payoff.

@@ -2947,3 +2947,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- real-scaling-decidable-iff-circle-rotation-self-induced:start -->
 - [RealScalingDecidableIffCircleRotationSelfInduced](RealScalingDecidableIffCircleRotationSelfInduced/) — Th(R,<,+,Z,x↦αx) is decidable iff the circle rotation by α is renormalization-periodic (both iff α quadratic); the analogue fails for toral rotations (Tribonacci).
 <!-- real-scaling-decidable-iff-circle-rotation-self-induced:end -->
+
+
+<!-- commutator-systems-decidable-iff-dehn-function-cubic:start -->
+- [CommutatorSystemsDecidableIffDehnFunctionCubic](CommutatorSystemsDecidableIffDehnFunctionCubic/) — In class-2 nilpotent groups with h(γ₂)=1, prescribed-commutator systems are decidable iff the Dehn function is cubic and universal iff it is quadratic; torsion case of the universality theorem proved as the predicted payoff.
+<!-- commutator-systems-decidable-iff-dehn-function-cubic:end -->

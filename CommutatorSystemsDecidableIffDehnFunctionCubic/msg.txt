@@ -1,0 +1,8 @@
+Add CommutatorSystemsDecidableIffDehnFunctionCubic: CV-systems decidable iff Dehn function cubic
+
+For finitely generated class-2 nilpotent groups with h(gamma_2) = 1:
+commutator-value systems are decidable iff h(G/Z) = 2 iff the Dehn
+function is cubic, and fixed-system universal iff it is quadratic.
+The quasi-isometry side predicts torsion-blindness; we prove universality
+with torsion in gamma_2, settling an earlier open question.
+Written proof, not independently audited.
