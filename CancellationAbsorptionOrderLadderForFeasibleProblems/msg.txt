@@ -1,0 +1,11 @@
+Add CancellationAbsorptionOrderLadderForFeasibleProblems: one ladder for P, NP, #P and Sigma01
+
+Four ingredients (cancellation, absorption, order, interaction) predict the
+counting rung (Mal'tsev), the boxed decision rung (Taylor), the unboxed rung
+(biadditive gate) and, conjecturally, the average rung (cancellation plus
+order). New: counting Clifford law (FP iff group), ring one-product systems
+counting-hard but decision-easy, box creates order; recovery table of the
+local feasible laws; binomial point counts over F_q #P-complete.
+Informal, unaudited.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
