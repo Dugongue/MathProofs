@@ -1,0 +1,10 @@
+Add AlternatingTwoPathInterpretsDivisibilityArithmetic
+
+The alternating two-edge path (one-value observations of two Plücker
+coordinates over Z) interprets positive existential (Z; +, |): unimodular
+2x2 blocks add coprime registers, an isotropic gate divides, and a CRT
+lemma gives addition. World splitting into two glued rank-two completions;
+tameness conjecture for the lambda* = 0 side; correction to an earlier
+table entry.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
