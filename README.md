@@ -3332,3 +3332,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- repaired-manin-index-one-has-no-known-case:start -->
 - [RepairedManinIndexOneHasNoKnownCase](RepairedManinIndexOneHasNoKnownCase/) — Repaired Manin statement in index one: lines are removable, the cubic-surface exponent is independent of the open set, ρ-free is no easier, and no smooth index-one case is known.
 <!-- repaired-manin-index-one-has-no-known-case:end -->
+
+
+<!-- repaired-manin-statement-known-and-open-regions:start -->
+- [RepairedManinStatementKnownAndOpenRegions](RepairedManinStatementKnownAndOpenRegions/) — Map of the repaired Left to Solve Manin statement: proved for d ≤ 2, the Birch range and diagonal cubics with n ≥ 7; open for cubics with 3 ≤ n ≤ 8 and for every index-one case, including all smooth cubic surfaces.
+<!-- repaired-manin-statement-known-and-open-regions:end -->
