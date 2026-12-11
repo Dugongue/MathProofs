@@ -1,0 +1,9 @@
+Add MultipleReachabilityManinCrossoverIndex
+
+Index ranking the eleven packages of the multiple-reachability crossover
+(Hexagon 2612.00955 x decidability/transcendence programme), with the
+unified logical picture, the status of Question 8.1 (8.1(3) solved;
+8.1(1),(2) reduced to explicit transcendence hinges; 8.1(4) barriers),
+and remaining gaps.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
