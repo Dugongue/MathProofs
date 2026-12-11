@@ -1,0 +1,5 @@
+Add SchanuelConjectureInsideTheAnalyticCompilerRing
+
+Splitting theorem (Ax versus Schanuel boundary on holomorphic tuples), evaluation transfer for exp on entire functions, direct linear-size compilation of Schanuel failures into O(C^2) with growth barrier, uniform Ax logical form. Informal, not independently audited; Schanuel's Conjecture remains open.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
