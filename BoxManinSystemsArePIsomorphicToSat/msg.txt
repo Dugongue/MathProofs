@@ -1,0 +1,8 @@
+Add BoxManinSystemsArePIsomorphicToSat: all box Manin problems are p-isomorphic to SAT
+
+Explicit padding by fresh unknown pairs with a length terminator makes BOX_N(B) paddable, so
+Berman–Hartmanis gives BOX_N(B) ≅_p SAT for every nonzero B and N ≥ N_B, independently of the
+Berman–Hartmanis conjecture. Unbounded B-systems are computably isomorphic to K (Manin 7.2 +
+Myhill). Box heights: constant on the compiled family, beyond every computable bound on all
+systems. With the proved #k-SAT algorithm, a parsimonious linear-size CNF encoding counts box
+solutions in 2^{O(s log log s/√log s)}. Written proof, not independently audited.

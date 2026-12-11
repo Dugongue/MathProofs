@@ -1,0 +1,1 @@
+- [BoxManinSystemsArePIsomorphicToSat](BoxManinSystemsArePIsomorphicToSat/) — every box Manin problem BOX_N(B), for every nonzero B, is paddable and hence p-isomorphic to SAT whether or not Berman–Hartmanis holds; unbounded ones are computably isomorphic to K; with ETH false, box counting runs in 2^{O(s log log s/√log s)}

@@ -3052,3 +3052,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- grothendieck-ring-localisation-question-is-sigma-one:start -->
 - [GrothendieckRingLocalisationQuestionIsSigmaOne](GrothendieckRingLocalisationQuestionIsSigmaOne/) — whether a square-zero class x=[A_I]−[A] is killed by a power of L is one Σ⁰₁ sentence, equal over Q-bar and C; its independence would make K₀(Var)[L⁻¹] non-reduced.
 <!-- grothendieck-ring-localisation-question-is-sigma-one:end -->
+
+
+<!-- box-manin-systems-are-pisomorphic-to-sat:start -->
+- [BoxManinSystemsArePIsomorphicToSat](BoxManinSystemsArePIsomorphicToSat/) — every box Manin problem BOX_N(B), for every nonzero B, is paddable and hence p-isomorphic to SAT whether or not Berman–Hartmanis holds; unbounded ones are computably isomorphic to K; with ETH false, box counting runs in 2^{O(s log log s/√log s)}
+<!-- box-manin-systems-are-pisomorphic-to-sat:end -->
