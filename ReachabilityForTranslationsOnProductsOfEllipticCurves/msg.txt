@@ -1,0 +1,12 @@
+Add ReachabilityForTranslationsOnProductsOfEllipticCurves
+
+Multiple reachability for translations on products of real elliptic
+curves: real relations among normalised elliptic logarithms are algebraic
+inside one real isogeny class (and Q-bar-linear for one CM class), so
+MR_infinity is decidable there; finite visits are equivalent to the
+elliptic Skolem problem; across two classes the problem hinges on an
+elliptic four-exponentials statement implied by the period conjecture;
+multiplication by 2 is the binary shift on u/omega, so arc reachability is
+digit occurrence. Informal, not independently audited.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
