@@ -1,0 +1,5 @@
+Add NoLoopFailsOverEveryFiniteFieldOfCharacteristicTwo: no loop fails over every char-2 field with 3 | #G_k
+
+Admissible constants for the construction of Hexagon 2612.01270 over any cyclic cubic D/k in char 2; rank computation redone by hand; settles F_64.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

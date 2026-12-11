@@ -3087,3 +3087,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- frustration-free-chain-gap-is-computable:start -->
 - [FrustrationFreeChainGapIsComputable](FrustrationFreeChainGapIsComputable/) — the open-chain spectral gap of any frustration-free translation-invariant spin chain is a computable real (modulus ‖h‖/(n−2)), so every gap promise problem is decidable, in contrast with Bausch–Cubitt–Lucia–Pérez-García; plus a sharp open-chain version of the Palomar four-site threshold 1 − 1/√2
 <!-- frustration-free-chain-gap-is-computable:end -->
+
+
+<!-- no-loop-fails-over-every-finite-field-of-characteristic-two:start -->
+- [NoLoopFailsOverEveryFiniteFieldOfCharacteristicTwo](NoLoopFailsOverEveryFiniteFieldOfCharacteristicTwo/) — Tang's counterexample generalizes to every char-2 field whose Galois group has order divisible by 3: no loop fails over all finite fields of char 2 (F_64 included), F̄_2(t), F_2((t)).
+<!-- no-loop-fails-over-every-finite-field-of-characteristic-two:end -->
