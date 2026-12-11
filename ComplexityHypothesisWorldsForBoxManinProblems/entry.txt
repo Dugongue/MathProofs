@@ -1,0 +1,1 @@
+- [ComplexityHypothesisWorldsForBoxManinProblems](ComplexityHypothesisWorldsForBoxManinProblems/) — ten complexity hypotheses pushed through the feasible Manin results: ∃ℝ = NP iff real rank-2 completion is in NP, the SDP threshold of two-term box systems in both UGC worlds, box counts above PH, and the classical pair contradictions killed with citations

@@ -3067,3 +3067,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- decidability-frontier-hypothesis-worlds-atlas:start -->
 - [DecidabilityFrontierHypothesisWorldsAtlas](DecidabilityFrontierHypothesisWorldsAtlas/) — Hypothesis worlds for the open decidability questions: H10 over C(t) with t would compute Picard numbers, four open problems over imaginary quadratic fields are one class, Th(R,exp) is never m-complete
 <!-- decidability-frontier-hypothesis-worlds-atlas:end -->
+
+
+<!-- complexity-hypothesis-worlds-for-box-manin-problems:start -->
+- [ComplexityHypothesisWorldsForBoxManinProblems](ComplexityHypothesisWorldsForBoxManinProblems/) — ten complexity hypotheses pushed through the feasible Manin results: ∃ℝ = NP iff real rank-2 completion is in NP, the SDP threshold of two-term box systems in both UGC worlds, box counts above PH, and the classical pair contradictions killed with citations
+<!-- complexity-hypothesis-worlds-for-box-manin-problems:end -->

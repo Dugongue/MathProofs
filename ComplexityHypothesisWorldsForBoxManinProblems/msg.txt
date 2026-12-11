@@ -1,0 +1,8 @@
+Add ComplexityHypothesisWorldsForBoxManinProblems: complexity hypothesis worlds for box Manin problems
+
+Single, pair and case-split worlds for P = NP, NP = coNP, PH infinite, P = BQP, UGC, log-rank,
+PIT, NEXP vs P/poly, VP = VNP over F_q and ∃R = NP, crossed with box NP-completeness and the
+box counting identity. Kept: ∃R = NP iff real rank-2 completion in NP; Raghavendra threshold for
+two-term box systems in both UGC worlds; PH in P^{#BOX[1]}; Kabanets–Impagliazzo vacuous given
+VP ≠ VNP. Classical pair contradictions and restatements are listed as killed.
+Written proof, not independently audited.
