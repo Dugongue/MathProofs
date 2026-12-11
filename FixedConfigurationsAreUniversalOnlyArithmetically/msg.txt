@@ -1,0 +1,9 @@
+Add FixedConfigurationsAreUniversalOnlyArithmetically: one fixed degree-3 universal matroid; no fixed-object Murphy law
+
+One rank-3 matroid with every element on exactly 3 lines (<= 7 points) and two
+marked pencils realises every W_e through rational pencil cross-ratios; degree-3
+spectra are exactly the Diophantine sets over every infinite field. Conversely
+any fixed marked configuration has fibres of bounded embedding codimension and
+finitely many topological types. Informal, not independently audited.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
