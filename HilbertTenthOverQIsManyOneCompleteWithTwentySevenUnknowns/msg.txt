@@ -1,0 +1,7 @@
+Add HilbertTenthOverQIsManyOneCompleteWithTwentySevenUnknowns: HTP_27(Q) is Sigma1-complete
+
+Sun's 27-unknown cutoff threshold is at most c*S_Q(a), c fixed but ineffective, S_Q explicit;
+a computable dominating cutoff turns his Turing reduction into a many-one one. Supersedes the
+83-unknown count; BLIN_r(Q) complete for r >= 28; sandwich HTP_{r-1} <= BLIN_r <= HTP_r.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

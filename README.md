@@ -3037,3 +3037,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- no-dichotomy-repaired-with-polynomial-time-relations:start -->
 - [NoDichotomyRepairedWithPolynomialTimeRelations](NoDichotomyRepairedWithPolynomialTimeRelations/) — the no-dichotomy proof of 4bd2f9a used a non-polynomial predicate; one polynomial-time binary relation repairs it, so BEX dichotomy ⇔ P = NP stands, relativizes, and is twinned with canonical forms in every oracle world
 <!-- no-dichotomy-repaired-with-polynomial-time-relations:end -->
+
+
+<!-- hilbert-tenth-over-qis-many-one-complete-with-twenty-seven-unknowns:start -->
+- [HilbertTenthOverQIsManyOneCompleteWithTwentySevenUnknowns](HilbertTenthOverQIsManyOneCompleteWithTwentySevenUnknowns/) — HTP_n(Q) is Sigma1-complete (creative, iso to K) for n >= 27, upgrading Sun's Turing reduction via a computable bound on his ineffective cutoff; BLIN_r(Q) complete for r >= 28
+<!-- hilbert-tenth-over-qis-many-one-complete-with-twenty-seven-unknowns:end -->

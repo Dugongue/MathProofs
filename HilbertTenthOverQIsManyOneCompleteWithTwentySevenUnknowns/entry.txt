@@ -1,0 +1,1 @@
+- [HilbertTenthOverQIsManyOneCompleteWithTwentySevenUnknowns](HilbertTenthOverQIsManyOneCompleteWithTwentySevenUnknowns/) — HTP_n(Q) is Sigma1-complete (creative, iso to K) for n >= 27, upgrading Sun's Turing reduction via a computable bound on his ineffective cutoff; BLIN_r(Q) complete for r >= 28
