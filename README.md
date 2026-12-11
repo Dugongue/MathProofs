@@ -3242,3 +3242,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- manin-lean-disproof-is-dimension-zero:start -->
 - [ManinLeanDisproofIsDimensionZero](ManinLeanDisproofIsDimensionZero/) — The Lean-accepted refutation of Manin's conjecture on Left to Solve uses a single point of P^1; with dimension >= 1 the same encoding holds for the Fermat cubic surface by deleting points one at a time.
 <!-- manin-lean-disproof-is-dimension-zero:end -->
+
+
+<!-- bivariate-mason-stothers-equality-is-one-variable:start -->
+- [BivariateMasonStothersEqualityIsOneVariable](BivariateMasonStothersEqualityIsOneVariable/) — Equality deg rad(abc) = deg + 1 for coprime a + b = c in K[x,y] forces a, b, c to be polynomials in one linear form, answering two of the forbidden identities of MathOverflow 112662 unconditionally.
+<!-- bivariate-mason-stothers-equality-is-one-variable:end -->

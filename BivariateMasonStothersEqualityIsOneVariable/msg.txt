@@ -1,0 +1,6 @@
+Add BivariateMasonStothersEqualityIsOneVariable: equality in two-variable Mason-Stothers is one-variable
+
+Rigidity of the equality case via Wronskian eigenvectors; gives MathOverflow 112662 parts 1 and 3
+with no rank hypothesis; cross-check of Left to Solve PR #212212.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

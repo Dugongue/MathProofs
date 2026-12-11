@@ -1,0 +1,1 @@
+- [BivariateMasonStothersEqualityIsOneVariable](BivariateMasonStothersEqualityIsOneVariable/) — Equality deg rad(abc) = deg + 1 for coprime a + b = c in K[x,y] forces a, b, c to be polynomials in one linear form, answering two of the forbidden identities of MathOverflow 112662 unconditionally.
