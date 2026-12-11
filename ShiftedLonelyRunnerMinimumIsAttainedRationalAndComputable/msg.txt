@@ -1,0 +1,5 @@
+Add ShiftedLonelyRunnerMinimumIsAttainedRationalAndComputable: the shifted lonely-runner minimum is attained, rational and computable
+
+Proves that Zhang's Gamma(n) is a minimum attained at rational shifts, and that every configuration can be replaced, at a loss of eps, by one with speeds below an explicit B(n,eps). Crosses the collection entry shifted-lonely-runner-counterexamples. Written proof, not independently audited.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

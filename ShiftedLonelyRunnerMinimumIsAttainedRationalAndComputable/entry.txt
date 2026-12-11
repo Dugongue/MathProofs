@@ -1,0 +1,1 @@
+- [ShiftedLonelyRunnerMinimumIsAttainedRationalAndComputable](ShiftedLonelyRunnerMinimumIsAttainedRationalAndComputable/) — Zhang's shifted lonely-runner minimum Γ(n) is attained and rational, and ε-approximate finite checking holds unconditionally, so Γ(n) is a computable real.

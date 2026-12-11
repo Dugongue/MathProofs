@@ -3117,3 +3117,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- palomar-registry-crossover-index:start -->
 - [PalomarRegistryCrossoverIndex](PalomarRegistryCrossoverIndex/) — index of four crossovers between Lean-verified Palomar registry entries and the Manin decidability programme: polynomial Pell in coRP, computable frustration-free gaps, consensus = mortality one dimension down, real parameters cost one jump
 <!-- palomar-registry-crossover-index:end -->
+
+
+<!-- shifted-lonely-runner-minimum-is-attained-rational-and-computable:start -->
+- [ShiftedLonelyRunnerMinimumIsAttainedRationalAndComputable](ShiftedLonelyRunnerMinimumIsAttainedRationalAndComputable/) — Zhang's shifted lonely-runner minimum Γ(n) is attained and rational, and ε-approximate finite checking holds unconditionally, so Γ(n) is a computable real.
+<!-- shifted-lonely-runner-minimum-is-attained-rational-and-computable:end -->
