@@ -1,0 +1,1 @@
+- [ThreeLeftToSolveLeanStatementsAreFaithful](ThreeLeftToSolveLeanStatementsAreFaithful/) — Independent audit: the Lean statements of the Rosenfeld refutation, the sub-Egan superpermutations and Bondy's conjecture are faithful to their sources; the Rosenfeld numbers live only in a proof term.

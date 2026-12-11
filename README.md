@@ -3207,3 +3207,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- large-cardinal-busy-beaver-rows-drop-to276-and181-under-stronger-consistency:start -->
 - [LargeCardinalBusyBeaverRowsDropTo276And181UnderStrongerConsistency](LargeCardinalBusyBeaverRowsDropTo276And181UnderStrongerConsistency/) — ZFC + I3 proves huge, Woodin, 0#, subtle, weakly compact and Mahlo cardinals exist, so those Busy Beaver rows get 276 assuming Con(ZFC + I3), and the Mahlo row gets 181 assuming Con(ZFC + n-Mahlo); a barrier shows none can be made unconditional with these machines.
 <!-- large-cardinal-busy-beaver-rows-drop-to276-and181-under-stronger-consistency:end -->
+
+
+<!-- three-left-to-solve-lean-statements-are-faithful:start -->
+- [ThreeLeftToSolveLeanStatementsAreFaithful](ThreeLeftToSolveLeanStatementsAreFaithful/) — Independent audit: the Lean statements of the Rosenfeld refutation, the sub-Egan superpermutations and Bondy's conjecture are faithful to their sources; the Rosenfeld numbers live only in a proof term.
+<!-- three-left-to-solve-lean-statements-are-faithful:end -->

@@ -1,0 +1,10 @@
+Add ThreeLeftToSolveLeanStatementsAreFaithful: the three 12-11 Left to Solve Lean statements are faithful
+
+Independent fidelity audit of the Rosenfeld/Vizing refutation, the sub-Egan
+superpermutation theorem and Bondy's conjecture as stated in Lean, against
+the Open Problem Garden, Wikipedia and arXiv 2606.03696. No mistranslation.
+Records the refutation parameters (d = 2^128, r = 3*2^190, chi >= 16/19 * 2^192),
+the exact length of the Lean superpermutation, and that the Bondy proof calls
+no sorried variant. Written proof, not independently audited.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
