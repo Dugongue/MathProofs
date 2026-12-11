@@ -1,0 +1,10 @@
+Add PointCountingMeasuresOnTheHyperbolicPartOfTheGrothendieckRing
+
+Given announced statements 25 (HyperbolicFinite + BombieriLang clauses), 28
+(Count) and 32 (Torsion): F-point counting is a ring homomorphism on the
+hyperbolic subring of K0(Var_F), a Mordell-Weil measure extends it to
+abelian torsor classes, kills K0 nilpotents, detects the local-global
+kernel; explicit torsion/count bounds jointly from 28 and 32. Basis
+statement unconditional via Larsen-Lunts.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
