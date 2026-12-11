@@ -2942,3 +2942,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- new-hexagon-works-general-laws-round-three-index:start -->
 - [NewHexagonWorksGeneralLawsRoundThreeIndex](NewHexagonWorksGeneralLawsRoundThreeIndex/) — round 3 of laws from Hexagon 2612.01193–01270: quaternionic sub-data in every Shimura datum outside unitary-division type (7), final trap-field dichotomy (6), pure pairs track colouring for field ranks only (6)
 <!-- new-hexagon-works-general-laws-round-three-index:end -->
+
+
+<!-- real-scaling-decidable-iff-circle-rotation-self-induced:start -->
+- [RealScalingDecidableIffCircleRotationSelfInduced](RealScalingDecidableIffCircleRotationSelfInduced/) — Th(R,<,+,Z,x↦αx) is decidable iff the circle rotation by α is renormalization-periodic (both iff α quadratic); the analogue fails for toral rotations (Tribonacci).
+<!-- real-scaling-decidable-iff-circle-rotation-self-induced:end -->

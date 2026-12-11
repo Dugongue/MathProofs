@@ -1,0 +1,1 @@
+- [RealScalingDecidableIffCircleRotationSelfInduced](RealScalingDecidableIffCircleRotationSelfInduced/) — Th(R,<,+,Z,x↦αx) is decidable iff the circle rotation by α is renormalization-periodic (both iff α quadratic); the analogue fails for toral rotations (Tribonacci).

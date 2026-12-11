@@ -1,0 +1,3 @@
+Add RealScalingDecidableIffCircleRotationSelfInduced: decidable real scaling = self-induced circle rotation
+
+Comparison-law quadratic exception as a dynamical self-similarity: Rauzy induction on a rotation is subtractive Euclid; a self-similarity forces a quadratic relation via a rank-2 lattice argument. With Hieronymi 1505.08055 this gives the iff. New: no lift to dimension 2 (Tribonacci). Written proof, not independently audited.
