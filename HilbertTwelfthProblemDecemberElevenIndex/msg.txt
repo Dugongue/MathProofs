@@ -1,0 +1,5 @@
+Add HilbertTwelfthProblemDecemberElevenIndex: index of six Hilbert-12 packages
+
+Two-prime Brumer-Stark generation for totally real fields, Stark as a Pi01 sentence, CM residue 2-gap, subfield/CM dichotomy, elliptic-modular no-go, unit-rank complexity barrier.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

@@ -1,0 +1,1 @@
+- [HilbertTwelfthProblemDecemberElevenIndex](HilbertTwelfthProblemDecemberElevenIndex/) — Index of six Hilbert-12 packages: two-prime Brumer–Stark generation, Stark as Π⁰₁, CM 2-gap, subfield dichotomy, elliptic-modular no-go, unit-rank complexity barrier
