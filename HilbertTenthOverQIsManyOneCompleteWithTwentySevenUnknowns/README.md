@@ -1,48 +1,52 @@
-# HilbertTenthOverQIsManyOneCompleteWithTwentySevenUnknowns
+# Hilbert's tenth problem over ℚ with 27 unknowns is Σ⁰₁-complete
 
-**Every c.e. set many-one reduces to Hilbert's tenth problem over ℚ in 27 unknowns. So HTP_n(ℚ) is Σ⁰₁-complete, creative and computably isomorphic to the halting set for every n ≥ 27, and bilinear systems over ℚ with r ≥ 28 left unknowns are Σ⁰₁-complete.**
+**Claim.** Every computably enumerable set many-one reduces to HTP₂₇(ℚ). So for every n ≥ 27, HTP_n(ℚ) is Σ⁰₁-complete, creative, and computably isomorphic to the halting set.
 
-## Summary
+**Credit.** The undecidability of HTP₂₇(ℚ) is due to Z.-W. Sun, *27 unknowns for Hilbert's tenth problem over the rationals*, arXiv:2610.20691v5. All of the arithmetic is his. This note adds one observation about his soundness bound and a short computability lemma. The full argument is in [Proof.md](Proof.md), which is about four pages.
 
-Z.-W. Sun (arXiv:2610.20691v5) proved HTP_27(ℚ) undecidable by a Turing reduction. For each input a he builds queries q(a, T), one per cutoff T. If a ∈ A they are all solvable. If a ∉ A they are unsolvable from an ineffective threshold on, and he searches over T. That shows undecidability but not completeness. Here we read Sun's soundness chain and show that the threshold is at most c · S_Q(a). The constant c is fixed but ineffective. S_Q(a) is an explicit polynomial in a, read off from the absolute values of the coefficients of the Sun–Xie polynomial Q. A computable function dominating the threshold is all a many-one reduction needs: a ↦ q(a, ⌈c⌉ S_Q(a)) is computable for the fixed integer ⌈c⌉, even though nobody knows c. This upgrades Sun's 27 from undecidability to Σ⁰₁-completeness, closes the 27–82 gap left by the 83-unknown package, and makes BLIN_r(ℚ) complete for r ≥ 28 (previously 84). We also record the sandwich HTP_{r−1}(ℚ) ≤ BLIN_r(ℚ) ≤ HTP_r(ℚ). It shows that no value of BLIN_r(ℚ) for 3 ≤ r ≤ 27 can be settled without moving the unknown-count frontier over ℚ.
+## The observation
 
-## Main theorems
+Sun's reduction is a Turing reduction. For each input a he builds one 27-unknown equation q(a, T) for each cutoff T. If a is in the set, every q(a, T) is solvable. If not, q(a, T) is unsolvable once T exceeds a bound on the index tuples of false certificates, and he searches over T.
 
-- **Lemma 1.1 (cutoff lemma).** Suppose a computable query family q(a, T) is all-yes on A and all-no on the complement beyond a threshold τ(a). If τ is dominated by a computable function, then A ≤_m S. The threshold does not have to be computable.
-- **Proposition 2.1.** In Sun's soundness argument every false certificate has index height B_0 ≤ c · S_Q(a), with c depending only on fixed data.
-- **Theorem 3.1.** A ≤_m HTP_27(ℚ) for every c.e. A. HTP_n(ℚ) is Σ⁰₁-complete, creative, 1-complete and ≡ K for n ≥ 27.
-- **Corollary 4.1.** BLIN_r(ℚ) is Σ⁰₁-complete for r ≥ 28.
-- **Proposition 5.1.** HTP_{r−1}(ℚ) ≤_1 BLIN_r(ℚ) ≤_m HTP_r(ℚ) for every r ≥ 1.
+That bound comes from the chain in the proof of his Proposition 17.1:
 
-## Relation to the literature
+B₀² ≪ 1 + h(R_I) ≪ 1 + h(A) ≪ 1 + |δ|^{24/k} ≪_a 1 + B₀.
 
-- Z.-W. Sun, arXiv:2610.20691v5, *27 unknowns for Hilbert's tenth problem over the rationals*: Theorem 1.1, Lemma 2.1, (3.4), (3.6), (5.7), (16.1), Lemma 4.1, Propositions 17.1, 18.1 and 18.2, §19–20. Used as a named input. Every quoted step was read. Our contribution is the domination bound (Proposition 2.1) and the cutoff lemma.
-- Z.-W. Sun and J. Xie, Hexagon 2612.00568: the five-integer representation underlying Sun's queries.
-- Bhargava–Burungale (arXiv:2611.16130): ℤ is Diophantine in ℚ; the square-denominator lemma is used inside Sun's certificate.
-- Repository: ManyOneHilbertTenthOverQWithEightyThreeUnknowns (HTP_n(ℚ) complete for n ≥ 83, BLIN_r(ℚ) complete for r ≥ 84; Lemma 4.1 there gives HTP_n ≤_1 BLIN_{n+1}). This package supersedes its counts and answers its first open question.
+The first three implied constants do not depend on the input a. Sun fixes all the arithmetic data before specialising a, and says so after (2.2) and before Proposition 5.1. The input enters only in the last step, through |Q(a, n)| ≪_a B₀^d. Writing that step out gives
 
-## Results
+|Q(a, n)| ≤ L_Q(a) · B₀^d, with L_Q(a) = Σ_μ |q_μ| (1 + a)^{e_μ},
+
+where the sum runs over the monomials of the source polynomial Q. The chain then gives
+
+**B₀ ≤ c · L_Q(a)**
+
+with one constant c that depends only on the fixed data. The value of c is not known, because Sun's Lemma 3.1 does not assert an effective additive constant.
+
+A many-one reduction only has to exist. For any integer C ≥ c, the map a ↦ q(a, C · L_Q(a)) is computable and is a many-one reduction. We do not know which C works, and the definition does not require that.
+
+## Statements
 
 | Statement | Status |
 |---|---|
-| Cutoff lemma (computable domination suffices for ≤_m) | PROVED |
-| Sun's false certificates satisfy B_0 ≤ c · S_Q(a) | PROVED, given Sun 2610.20691 (its stated soundness steps) |
-| HTP_n(ℚ) Σ⁰₁-complete, creative, ≡ K, for n ≥ 27 | PROVED, given Sun 2610.20691 |
-| BLIN_r(ℚ) Σ⁰₁-complete for r ≥ 28 | PROVED, given Sun 2610.20691 |
-| HTP_{r−1}(ℚ) ≤_1 BLIN_r(ℚ) ≤_m HTP_r(ℚ) | PROVED |
-| New value of BLIN_r(ℚ), 3 ≤ r ≤ 27 | OPEN; equivalent in strength to moving the HTP(ℚ) unknown-count frontier (Prop. 5.1) |
-| ℤ³ × ℕ source to save 4 unknowns in Sun's count | KILLED for now: indices are not coordinates, and the real ordinate sign is not monotone in the index (§5.2) |
-| Diophantine definition of ℤ⁵ in ℚ⁵ with fewer than 100 unknowns from Sun's shared carrier | OPEN: the carrier only boxes false certificates (§5.3) |
-| Explicit many-one reduction (a known value of c) | OPEN: needs effective versions of Sun's (3.4) and the height theorem |
+| Lemma 1.1 (cutoff lemma): a query family that is all-yes on A and all-no off A beyond a threshold gives A ≤_m S whenever a computable function dominates the threshold | Proved |
+| Proposition 3.2: in Sun's setting, B₀ ≤ c · L_Q(a) for every false certificate, with c independent of a and of the cutoff | Proved from the statements of arXiv:2610.20691v5 listed in Proof.md §2 |
+| Theorem 4.1: HTP_n(ℚ) is Σ⁰₁-complete for every n ≥ 27 | Proved, given arXiv:2610.20691v5 |
+| Corollary 5.2: bilinear systems over ℚ with r ≥ 28 unknowns in one group are Σ⁰₁-complete | Proved, given arXiv:2610.20691v5 |
+| Lemma 5.1 and Proposition 5.3: HTP_{r−1}(ℚ) ≤_m BLIN_r(ℚ) ≤_m HTP_r(ℚ) | Proved (elementary) |
+| An explicit reduction, that is, a known value of C | Open: needs effective versions of Sun's Lemma 3.1 and the height theorem behind it |
+| HTP_n(ℚ) for n ≤ 26 | Open; not addressed here |
 
-Status: written proof, not independently audited.
+## What was checked
 
-## Open questions
+Each statement of arXiv:2610.20691v5 used in the proof was read in version 5 and is listed with its location in Proof.md §2: Lemma 2.1, (2.2) and the remark after it, Lemma 3.1, (3.6), Lemma 4.1, the data-fixing paragraph before Proposition 5.1, (5.7), (16.1), Proposition 17.1 and (17.2), Propositions 18.1 and 18.2, and the proof of Theorem 1.1 in §20. The points checked were that the implied constants in the first three steps of the chain are independent of the input, that the queries are computable from (a, T) without the height bound, and that the queries are solvable at every cutoff when a is in the set.
 
-1. HTP_n(ℚ) for n ≤ 26: is it undecidable? By Proposition 5.1 this is the same frontier as BLIN_r(ℚ) for r ≤ 27.
-2. A sign gadget for elliptic indices, which would let Sun's carrier use the ℤ³ × ℕ source and reach 23.
-3. An explicit (effective) many-one reduction at 27 unknowns.
-4. A Diophantine definition of ℤ^m in ℚ^m with o(m · 20) unknowns.
+Sun's statements themselves are taken as given. This note does not re-verify his paper or its inputs. The note has not been refereed.
+
+## Comparison with recorded bounds
+
+Sun's theorem gives undecidability with 27 existential rational unknowns at unrestricted degree. This note upgrades the same count from undecidable to Σ⁰₁-complete. It does not change the number.
+
+The degree of the query q(a, T) is not bounded independently of the instance: Sun notes in §19 that degrees and branch counts may depend on a and T. So this is a bound on the number of unknowns for polynomials of arbitrary degree. It is not a bound for a family of fixed degree.
 
 ## Credits
 

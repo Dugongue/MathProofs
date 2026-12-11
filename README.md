@@ -3040,7 +3040,7 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 
 
 <!-- hilbert-tenth-over-qis-many-one-complete-with-twenty-seven-unknowns:start -->
-- [HilbertTenthOverQIsManyOneCompleteWithTwentySevenUnknowns](HilbertTenthOverQIsManyOneCompleteWithTwentySevenUnknowns/) — HTP_n(Q) is Sigma1-complete (creative, iso to K) for n >= 27, upgrading Sun's Turing reduction via a computable bound on his ineffective cutoff; BLIN_r(Q) complete for r >= 28
+- [HilbertTenthOverQIsManyOneCompleteWithTwentySevenUnknowns](HilbertTenthOverQIsManyOneCompleteWithTwentySevenUnknowns/) — HTP_n(ℚ) is Σ⁰₁-complete for every n ≥ 27: the soundness bound in Sun's 27-unknown theorem (arXiv:2610.20691v5) is an unknown constant times an explicit function of the input, which upgrades his Turing reduction to a many-one reduction; checked against v5
 <!-- hilbert-tenth-over-qis-many-one-complete-with-twenty-seven-unknowns:end -->
 
 
