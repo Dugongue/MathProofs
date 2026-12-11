@@ -1,0 +1,10 @@
+Add CompilingInfinitaryWitnessProblemsIntoRingEquations
+
+Explicit compiler from local-rule (Sigma^1_1) problems into one fixed
+equation over W(Z) with F2,V2 and over O(C^2) with exponentials; four
+compiled Sigma^1_1-complete families (ill-founded orders, infinite
+cliques, isomorphism, real algebraic orbits); compile boundary exactly
+Sigma^1_1; factorisation into fixed gadget and integer core.
+Informal, not independently audited.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
