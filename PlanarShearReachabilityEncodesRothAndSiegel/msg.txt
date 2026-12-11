@@ -1,0 +1,14 @@
+Add PlanarShearReachabilityEncodesRothAndSiegel
+
+Question 8.1(4) of Goel (Hexagon 2612.00955), at the shear
+J = [[1,1],[0,1]] with one fixed source ray and varying targets.
+Thm 0: OMR_2 is many-one equivalent to integer points in plane
+semialgebraic sets (dual to the fixed-target form in the companion
+unipotent package). Thm 1: MR_m (m >= 2) decides whether
+|theta k - l| < k^(-mu) has a solution with k > K, so a decision
+procedure would make Roth's theorem effective at every exponent > 2.
+Thm 2/2': MR_m decides integer points on semialgebraic curves, and
+OMR_3 with algebraic targets decides integral zeros of any F in
+Z[X,Y]. Informal, not independently audited.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

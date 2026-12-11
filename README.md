@@ -2350,3 +2350,8 @@ Because passive optics conserves photon number, simulations only need the n-phot
 <!-- padic-multiple-reachability-meets-four-exponentials:start -->
 - [PadicMultipleReachabilityMeetsFourExponentials](PadicMultipleReachabilityMeetsFourExponentials/) — Over Q_p the modulus rank of Goel (Hexagon 2612.00955) is always at most 1, yet the problem is harder: for M = diag(u_1, u_2), one rational starting point and one open target, reachability is equivalent to non-vanishing of the 2x2 determinant log_p a log_p u_2 - log_p b log_p u_1 (decidable under the p-adic Four Exponentials Conjecture). Unconditional decidability of OMR_m, MR_m, MR_inf for unit spectrum of p-adic log rank at most 1.
 <!-- padic-multiple-reachability-meets-four-exponentials:end -->
+
+
+<!-- planar-shear-reachability-encodes-roth-and-siegel:start -->
+- [PlanarShearReachabilityEncodesRothAndSiegel](PlanarShearReachabilityEncodesRothAndSiegel/) — For the planar shear J = [[1,1],[0,1]] with one fixed source ray, ordered 2-fold reachability is equivalent to integer points in plane semialgebraic sets, MR_2 decides effective Roth at every exponent above 2, and OMR_3 with algebraic targets decides integral points on plane curves: a barrier answer to Goel's Question 8.1(4) (Hexagon 2612.00955) at eigenvalue ±1.
+<!-- planar-shear-reachability-encodes-roth-and-siegel:end -->
