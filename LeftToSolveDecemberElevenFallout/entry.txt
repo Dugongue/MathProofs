@@ -1,0 +1,1 @@
+- [LeftToSolveDecemberElevenFallout](LeftToSolveDecemberElevenFallout/) — Index: five packages on the 12-11 Left to Solve results (Rosenfeld fails by a factor near d; Bondy all-orders reconstruction and sharpness; statement audit; exact sub-Egan length; Π⁰₁ classification).

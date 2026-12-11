@@ -1,0 +1,5 @@
+Add LeftToSolveDecemberElevenFallout: index of five packages on the 12-11 Left to Solve results
+
+Rosenfeld-Vizing, superpermutations, Bondy: audit, reconstructions, new bounds.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

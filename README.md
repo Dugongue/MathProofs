@@ -3222,3 +3222,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- rosenfeld-superperm-bondy-pi-one-classification:start -->
 - [RosenfeldSuperpermBondyPiOneClassification](RosenfeldSuperpermBondyPiOneClassification/) — The three 12-11 Left to Solve results are Π⁰₁ sentences; Rosenfeld fails for every d in [2^128, (7/76)·2^192], needs d, r ≥ 3, and has a computable smallest counterexample (≤ 2^320 vertices); complexity placements for all three.
 <!-- rosenfeld-superperm-bondy-pi-one-classification:end -->
+
+
+<!-- left-to-solve-december-eleven-fallout:start -->
+- [LeftToSolveDecemberElevenFallout](LeftToSolveDecemberElevenFallout/) — Index: five packages on the 12-11 Left to Solve results (Rosenfeld fails by a factor near d; Bondy all-orders reconstruction and sharpness; statement audit; exact sub-Egan length; Π⁰₁ classification).
+<!-- left-to-solve-december-eleven-fallout:end -->
