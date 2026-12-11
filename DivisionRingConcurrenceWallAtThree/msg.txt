@@ -1,0 +1,10 @@
+Add DivisionRingConcurrenceWallAtThree: Δ = 3 wall over every infinite division ring
+
+Faithful realisability in P²(D) with every point on exactly 3 lines is
+polynomial-time equivalent to Th_∃⁰(D) for every infinite division ring D,
+uniformly. The cross-ratio, the only commutative input, is replaced by the
+affine ratio relative to a virtual line at infinity. Corollaries for
+the real and rational quaternions, domains, and degree ≤ 2 in every
+infinite plane.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
