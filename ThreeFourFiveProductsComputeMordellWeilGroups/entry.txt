@@ -1,0 +1,1 @@
+- [ThreeFourFiveProductsComputeMordellWeilGroups](ThreeFourFiveProductsComputeMordellWeilGroups/) — Deciding three-product systems computes Mordell–Weil groups of all full-2-torsion curves over Q (five products: all curves); so non-computable ranks force the product threshold m* = 3

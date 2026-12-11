@@ -1,0 +1,7 @@
+Add ThreeFourFiveProductsComputeMordellWeilGroups: H_3 computes ranks with full 2-torsion, H_5 all ranks
+
+Hypothesis worlds of the product threshold. Truth-table reduction of rank E(Q) to finitely many
+three-product instances (full rational 2-torsion), four (one 2-torsion point), five (all E/Q),
+or one cubic in three unknowns, using only the trivial 2-covering plus congruences at auxiliary
+primes. Pair worlds: no computable ranks forces m* = 3 (full 2-torsion), m* <= 5 and k* <= 3.
+Written proof, not independently audited.

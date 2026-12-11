@@ -3042,3 +3042,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- hilbert-tenth-over-qis-many-one-complete-with-twenty-seven-unknowns:start -->
 - [HilbertTenthOverQIsManyOneCompleteWithTwentySevenUnknowns](HilbertTenthOverQIsManyOneCompleteWithTwentySevenUnknowns/) — HTP_n(Q) is Sigma1-complete (creative, iso to K) for n >= 27, upgrading Sun's Turing reduction via a computable bound on his ineffective cutoff; BLIN_r(Q) complete for r >= 28
 <!-- hilbert-tenth-over-qis-many-one-complete-with-twenty-seven-unknowns:end -->
+
+
+<!-- three-four-five-products-compute-mordell-weil-groups:start -->
+- [ThreeFourFiveProductsComputeMordellWeilGroups](ThreeFourFiveProductsComputeMordellWeilGroups/) — Deciding three-product systems computes Mordell–Weil groups of all full-2-torsion curves over Q (five products: all curves); so non-computable ranks force the product threshold m* = 3
+<!-- three-four-five-products-compute-mordell-weil-groups:end -->
