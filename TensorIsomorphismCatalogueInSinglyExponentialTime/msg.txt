@@ -1,0 +1,8 @@
+Add TensorIsomorphismCatalogueInSinglyExponentialTime
+
+Modulo Qiao-Zhang Thm 8.1 / 8.10 (unrefereed): q^{O(n)} for pinned,
+constant-term and exactly marked systems, cubic forms and quadratic maps
+in characteristic 2 and 3, and affine isomorphism of polynomials.
+Counting and composition-factor limits for 4-tensors and quartic forms.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

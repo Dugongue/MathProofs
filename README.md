@@ -2160,3 +2160,8 @@ Because passive optics conserves photon number, simulations only need the n-phot
 <!-- new-hexagon-works-decidability-crossover-index:start -->
 - [NewHexagonWorksDecidabilityCrossoverIndex](NewHexagonWorksDecidabilityCrossoverIndex/) — ranked index of 7 packages crossing Hexagon 2612.01079–01192 with the Manin decidability programme: Mazur Conjecture 3 is Σ⁰₃-complete, (Z,+,2^N,3^N,5^N) decidable, diagonal padding dichotomy for H10, rational extension complexity undecidable
 <!-- new-hexagon-works-decidability-crossover-index:end -->
+
+
+<!-- tensor-isomorphism-catalogue-in-singly-exponential-time:start -->
+- [TensorIsomorphismCatalogueInSinglyExponentialTime](TensorIsomorphismCatalogueInSinglyExponentialTime/README.md): modulo the unrefereed Qiao–Zhang transporter theorems, every TI-type problem in our catalogue that lives on at most three tensor factors is decidable in q^{O(n)}. This covers pinned bilinear systems (independent of the number of right-hand-side columns), quadratic systems with constants, exactly marked alternating systems, cubic forms and quadratic maps in characteristics 2 and 3, and Patarin's isomorphism of polynomials with affine secrets. Four-tensors and quartic forms do not inherit the bound through any linear-size kernel reduction or direct linear encoding. Informal, not independently audited.
+<!-- tensor-isomorphism-catalogue-in-singly-exponential-time:end -->
