@@ -1,0 +1,9 @@
+Add WindowPropernessDichotomyForShiftDiophantineProblems: decidable / Sigma^0_1 / Sigma^0_2 / Sigma^1_1 by window geometry
+
+Bounded windows decidable; polynomial-graph windows = H10(Z); proper windows
+Sigma^0_2-complete (self-stabilising counter machine); finite integer fibres in
+Sigma^0_3 (complete under finite-fold representations); proper off one bit
+Sigma^1_1-complete; choice-recurrence theorem; transfer to Witt vectors with F.
+Informal, not independently audited.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
