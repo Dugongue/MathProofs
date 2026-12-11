@@ -1,0 +1,11 @@
+Add OneScaleMultipleReachabilityIsUnconditionallyDecidable
+
+Classify when the real field with the orbit {M^n} of a rational matrix
+has a decidable theory: one modulus scale, torsion arguments, semisimple
+invertible part; otherwise Z is definable (Hieronymi). Corollary:
+multiple reachability (ordered, >= m, infinitely many, exactly m) is
+unconditionally decidable for that class in every dimension, OMR in
+exponential space for fixed dimension, removing the announced effective
+Subspace input from that part of Hexagon 2612.00955 Thm 1.1.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
