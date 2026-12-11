@@ -3012,3 +3012,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- hexagon-weekly-top-twenty-crossover-index:start -->
 - [HexagonWeeklyTopTwentyCrossoverIndex](HexagonWeeklyTopTwentyCrossoverIndex/) — index: the 20 strongest Hexagon works of 2026-12-04..11 crossed with our results; six packages, best an exotic-S⁴-or-exotic-tori dichotomy from Kronheimer's tori
 <!-- hexagon-weekly-top-twenty-crossover-index:end -->
+
+
+<!-- diophantine-integers-in-number-fields-lattice-and-mazur-incompatibility:start -->
+- [DiophantineIntegersInNumberFieldsLatticeAndMazurIncompatibility](DiophantineIntegersInNumberFieldsLatticeAndMazurIncompatibility/) — For every number field K, Z Diophantine in K is equivalent to Q, O_K, some totally real subfield, or Z in an extension being Diophantine; this class is closed under subfields and is incompatible with Mazur's conjecture at every archimedean place.
+<!-- diophantine-integers-in-number-fields-lattice-and-mazur-incompatibility:end -->

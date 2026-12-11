@@ -1,0 +1,3 @@
+Add DiophantineIntegersInNumberFieldsLatticeAndMazurIncompatibility: one hypothesis behind six Diophantine questions over number fields, and its clash with Mazur
+
+Hypothesis-world analysis. Thm 1 (C): Z, Q, O_K, all subfields, some totally real subfield, Z-in-an-extension Diophantine in K are equivalent (via Bhargava-Burungale, 2612.08971, Denef/Koymans-Pagano). Cor 2: class closed under subfields; cofinal reductions to cyclotomic/Galois fields; H10(K) <=_m H10(Q). Thm 3 (B): Mazur at any archimedean place is incompatible with Z Diophantine in K. Written proof, not independently audited.

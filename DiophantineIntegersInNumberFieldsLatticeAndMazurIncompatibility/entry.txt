@@ -1,0 +1,1 @@
+- [DiophantineIntegersInNumberFieldsLatticeAndMazurIncompatibility](DiophantineIntegersInNumberFieldsLatticeAndMazurIncompatibility/) — For every number field K, Z Diophantine in K is equivalent to Q, O_K, some totally real subfield, or Z in an extension being Diophantine; this class is closed under subfields and is incompatible with Mazur's conjecture at every archimedean place.
