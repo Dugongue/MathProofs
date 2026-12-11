@@ -1,0 +1,1 @@
+- [ArchimedeanRankOneStarkIsPiZeroOne](ArchimedeanRankOneStarkIsPiZeroOne/) — The open archimedean rank-one Stark conjecture over totally real fields reduces to ray class instances and is a single Π⁰₁ sentence, with an explicit finite candidate list per instance.

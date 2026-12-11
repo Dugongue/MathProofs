@@ -1,0 +1,5 @@
+Add ArchimedeanRankOneStarkIsPiZeroOne: the archimedean rank-one Stark conjecture over totally real fields is Pi^0_1
+
+Reduction to ray class instances (Tate functoriality), a computable finite candidate list of units per instance via a lattice-minimum bound, and the resulting Pi^0_1 and Diophantine forms. No new case of Stark is proved. Written proof, not independently audited.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

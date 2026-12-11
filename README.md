@@ -3362,3 +3362,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- subfield-and-cmreduction-dichotomy-for-hilbert-twelve:start -->
 - [SubfieldAndCMReductionDichotomyForHilbertTwelve](SubfieldAndCMReductionDichotomyForHilbertTwelve/) — CM theory plus all proper subfields give K^ab up to finite exponent iff a permutation-module deficiency d(K) vanishes; otherwise the residue has infinite l-rank for every l (complex cubics: d = 2).
 <!-- subfield-and-cmreduction-dichotomy-for-hilbert-twelve:end -->
+
+
+<!-- archimedean-rank-one-stark-is-pi-zero-one:start -->
+- [ArchimedeanRankOneStarkIsPiZeroOne](ArchimedeanRankOneStarkIsPiZeroOne/) — The open archimedean rank-one Stark conjecture over totally real fields reduces to ray class instances and is a single Π⁰₁ sentence, with an explicit finite candidate list per instance.
+<!-- archimedean-rank-one-stark-is-pi-zero-one:end -->
