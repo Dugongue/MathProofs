@@ -1,0 +1,11 @@
+Add SingleOccurrenceExistentialPresburgerWithPowersIsDecidable: existential Presburger with many power sets
+
+Single-occurrence existential sentences of (Z, +, <, (γ^N)_{γ∈L}) are
+decidable when the numbers 1/log γ are Q-linearly independent, using the
+effective unit theorem and effective Evertse inequality from the effective
+Subspace Theorem announced by Alpöge et al. (as in Hexagon 2612.01090,
+2612.01119, 2612.01143). Independence holds for every L of rank <= 2
+(Gelfond-Schneider), for triples under four exponentials, for all L under
+Schanuel. Input-free: all box sentences hold iff the independence holds; for
+{2,3,5} this is an open four-exponentials instance. Multi-occurrence case
+left as a conjecture.
