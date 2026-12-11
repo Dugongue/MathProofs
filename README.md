@@ -3072,3 +3072,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- complexity-hypothesis-worlds-for-box-manin-problems:start -->
 - [ComplexityHypothesisWorldsForBoxManinProblems](ComplexityHypothesisWorldsForBoxManinProblems/) — ten complexity hypotheses pushed through the feasible Manin results: ∃ℝ = NP iff real rank-2 completion is in NP, the SDP threshold of two-term box systems in both UGC worlds, box counts above PH, and the classical pair contradictions killed with citations
 <!-- complexity-hypothesis-worlds-for-box-manin-problems:end -->
+
+
+<!-- integer-consensus-is-mortality-one-dimension-down:start -->
+- [IntegerConsensusIsMortalityOneDimensionDown](IntegerConsensusIsMortalityOneDimensionDown/) — Exact consensus for d×d integer stochastic matrices is mortality in dimension d−1: cubic witnesses for DFAs (Shitov, Palomar 000042), open 2×2 mortality at d=3, undecidable with no computable Černý function at d≥4.
+<!-- integer-consensus-is-mortality-one-dimension-down:end -->

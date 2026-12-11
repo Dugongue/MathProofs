@@ -1,0 +1,9 @@
+Add IntegerConsensusIsMortalityOneDimensionDown: integer Černý problem in dimension d is mortality in dimension d−1
+
+Two-way word-preserving equivalence between rank-one products of integer row-stochastic
+matrices (d×d) and matrix mortality ((d−1)×(d−1)). Sign wall: nonnegative = DFA with
+Shitov cubic bound (Lean-verified per Palomar PALOMAR-2026-12-11-000042); d=3 is the open
+2×2 mortality problem; d≥4 undecidable, no computable Černý function. Written proof, not
+independently audited.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
