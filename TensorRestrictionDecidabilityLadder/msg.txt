@@ -1,0 +1,10 @@
+Add TensorRestrictionDecidabilityLadder
+
+Decidability ladder between tensor isomorphism and tensor restriction over
+Q and Z. Isomorphism is decidable (prior art: Sarkisyan, Grunewald-Segal).
+Restriction with two invertible modes and one free mode is Sigma^0_1-complete
+over Z and Q, even for a single-slice source in a fixed format, and
+NP-complete over finite fields. The one-invertible-mode pattern reduces from
+an open spanning problem. Zariski closures are decidable.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
