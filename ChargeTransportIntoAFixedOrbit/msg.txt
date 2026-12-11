@@ -1,0 +1,12 @@
+Add ChargeTransportIntoAFixedOrbit: fixed-orbit transport sees only algebraic characters
+
+Fixed-orbit transport theorem for connected groups on affine space: an
+algebraic equivariant map into a single orbit transports the charge only
+through algebraic characters and is a semi-invariant ratio; component-group
+(Kummer) parts are never transported. Corollaries for TI_SL (gcd > 1: no
+algebraic fixed orbit decides it; gcd = 1: universality = semi-invariant
+evaluation), alternating forms / class-2 groups, and det on matrices. Fixed
+object with marks = Aut(T*)-slice; unit-tensor symmetry group proved
+elementarily. OQ 1.9 remains open. Informal, not independently audited.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
