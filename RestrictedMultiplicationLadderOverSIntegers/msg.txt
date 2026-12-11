@@ -1,0 +1,9 @@
+Add RestrictedMultiplicationLadderOverSIntegers: unit multiplication is decidable
+
+Given announced effective Subspace (13): pe-theory of (O_{K,S}; +, units,
+multiplication on units) decidable, uniformly; unconditional for unit
+rank <= 1. With hyperbolic curve gates decidable given 13 + 16 jointly.
+Unit-times-element multiplication contains DP(BS(1,p)); full
+multiplication undecidable.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
