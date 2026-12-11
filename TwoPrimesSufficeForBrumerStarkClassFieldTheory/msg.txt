@@ -1,0 +1,5 @@
+Add TwoPrimesSufficeForBrumerStarkClassFieldTheory: two primes suffice (and one does not) for the Dasgupta–Kakde construction of F^ab
+
+Decomposition groups of two distinct primes intersect trivially in Gal(F^ab/F) (Chevalley-type lemma), so Brumer–Stark units at two primes plus n square roots generate F^ab for totally real F; one rational prime suffices if F != Q. Also an exact height formula for Brumer–Stark units. Written proof, not independently audited.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

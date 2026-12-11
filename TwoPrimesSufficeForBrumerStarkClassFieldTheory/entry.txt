@@ -1,0 +1,1 @@
+- [TwoPrimesSufficeForBrumerStarkClassFieldTheory](TwoPrimesSufficeForBrumerStarkClassFieldTheory/) — For totally real F, Brumer–Stark units at just two primes (one rational prime if F ≠ ℚ) plus n square roots generate F^ab; one prime never suffices.

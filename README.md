@@ -3352,3 +3352,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- cmfield-abelian-residue-is-local-signs:start -->
 - [CMFieldAbelianResidueIsLocalSigns](CMFieldAbelianResidueIsLocalSigns/) — For a CM field K, CM values plus F^ab reach K^ab up to an explicit elementary abelian 2-group of finite-place signs of F, infinite iff [F:Q] >= 2.
 <!-- cmfield-abelian-residue-is-local-signs:end -->
+
+
+<!-- two-primes-suffice-for-brumer-stark-class-field-theory:start -->
+- [TwoPrimesSufficeForBrumerStarkClassFieldTheory](TwoPrimesSufficeForBrumerStarkClassFieldTheory/) — For totally real F, Brumer–Stark units at just two primes (one rational prime if F ≠ ℚ) plus n square roots generate F^ab; one prime never suffices.
+<!-- two-primes-suffice-for-brumer-stark-class-field-theory:end -->
