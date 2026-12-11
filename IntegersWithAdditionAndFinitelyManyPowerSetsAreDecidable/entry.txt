@@ -1,0 +1,1 @@
+- [IntegersWithAdditionAndFinitelyManyPowerSetsAreDecidable](IntegersWithAdditionAndFinitelyManyPowerSetsAreDecidable/) — Th(Z, +, 2^N, 3^N, 5^N, ...) is decidable for any computable set of independent bases, and Th(Q_p, α^Z, β^Z) is decidable iff p does not divide both bases (via the announced effective Subspace Theorem).

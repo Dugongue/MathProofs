@@ -2145,3 +2145,8 @@ Because passive optics conserves photon number, simulations only need the n-phot
 <!-- arxiv-crossover-index:start -->
 **ArxivCrossoverIndex** — index of six theorems from crossing a month of new arXiv papers (Nov–Dec 2026) with the Manin/Ganz decidability results: the vector field problem is undecidable above half the dimension, H10 over perfect closures of 𝔽_q(t), braid free generation decidable on three strands and undecidable on four, DPRM for word equations with length constraints, dimension-free symmetric inequalities undecidable at one fixed degree, and Hasse failures of fixed shape. Informal, not independently audited.
 <!-- arxiv-crossover-index:end -->
+
+
+<!-- integers-with-addition-and-finitely-many-power-sets-are-decidable:start -->
+- [IntegersWithAdditionAndFinitelyManyPowerSetsAreDecidable](IntegersWithAdditionAndFinitelyManyPowerSetsAreDecidable/) — Th(Z, +, 2^N, 3^N, 5^N, ...) is decidable for any computable set of independent bases, and Th(Q_p, α^Z, β^Z) is decidable iff p does not divide both bases (via the announced effective Subspace Theorem).
+<!-- integers-with-addition-and-finitely-many-power-sets-are-decidable:end -->
