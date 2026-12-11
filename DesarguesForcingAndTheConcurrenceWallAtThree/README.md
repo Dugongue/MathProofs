@@ -1,5 +1,7 @@
 # Desargues forcing and the concurrence wall at three
 
+> **Correction 2026-12-10:** see [CORRECTIONS.md](CORRECTIONS.md). The main theorem stands; one step is repaired.
+
 Status: informal, not independently audited.
 
 ## Question
