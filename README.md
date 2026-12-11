@@ -3157,3 +3157,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- busy-beaver-rows-for-weak-arithmetics-drop-to141-assuming-only-con-pa:start -->
 - [BusyBeaverRowsForWeakArithmeticsDropTo141AssumingOnlyConPA](BusyBeaverRowsForWeakArithmeticsDropTo141AssumingOnlyConPA/) — The EFA, SEFA, PRA and Q rows of the BB independence table get 141 assuming only Con(PA) and Z gets 159 assuming Con(ZF); an equiconsistency barrier shows no unconditional row can be lowered by machine transfer.
 <!-- busy-beaver-rows-for-weak-arithmetics-drop-to141-assuming-only-con-pa:end -->
+
+
+<!-- hilbert-tenth-over-qunder-abc-with-twenty-two-unknowns:start -->
+- [HilbertTenthOverQUnderAbcWithTwentyTwoUnknowns](HilbertTenthOverQUnderAbcWithTwentyTwoUnknowns/) — Under ordinary abc, H10 over Q is Sigma1-complete with 22 rational unknowns (recorded row 36), via the Sun-Xie four-unknown source and a three-square slot gadget; 22 also for the real cyclic cubics of conductor 7 and 9.
+<!-- hilbert-tenth-over-qunder-abc-with-twenty-two-unknowns:end -->

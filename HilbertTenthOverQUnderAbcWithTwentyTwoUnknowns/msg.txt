@@ -1,0 +1,8 @@
+Add HilbertTenthOverQUnderAbcWithTwentyTwoUnknowns: under abc, H10(Q) is complete with 22 unknowns (was 36)
+
+Sun-Xie Z^3 x N source + the ZQ project 3k+8 definition of Z^k under abc + a three-square
+gadget that absorbs the natural input slot: 3*4+8+2 = 22, degree independent of the instance.
+Also BLIN_r(Q) complete for r >= 23 under abc, the Alpoge-input column, and number-field rows
+(22 for real cyclic cubics of conductor 7 and 9). Written proof, not independently audited.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

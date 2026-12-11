@@ -1,0 +1,1 @@
+- [HilbertTenthOverQUnderAbcWithTwentyTwoUnknowns](HilbertTenthOverQUnderAbcWithTwentyTwoUnknowns/) — Under ordinary abc, H10 over Q is Sigma1-complete with 22 rational unknowns (recorded row 36), via the Sun-Xie four-unknown source and a three-square slot gadget; 22 also for the real cyclic cubics of conductor 7 and 9.
