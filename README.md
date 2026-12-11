@@ -3027,3 +3027,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- kronheimer-exterior-has-exotic-boundary-action:start -->
 - [KronheimerExteriorHasExoticBoundaryAction](KronheimerExteriorHasExoticBoundaryAction/) — Homeomorphisms of Kronheimer's torus exterior act transitively on its homotopy-sphere slopes, but no diffeomorphism moves one filling slope to another; plus a one-vector unknotting test for Z-tori and no orientable branching involution on any CP²#−CP².
 <!-- kronheimer-exterior-has-exotic-boundary-action:end -->
+
+
+<!-- under-bombieri-lang-integers-are-diophantine-only-through-intermediate-type-varieties:start -->
+- [UnderBombieriLangIntegersAreDiophantineOnlyThroughIntermediateTypeVarieties](UnderBombieriLangIntegersAreDiophantineOnlyThroughIntermediateTypeVarieties/) — Under Bombieri-Lang and the rationally connected case of Mazur, every Diophantine definition of Z in Q runs through a variety with dense points that is neither of general type nor rationally connected, with a positive-dimensional non-uniruled MRC base not of general type; plus a period-conjecture and Schanuel world ledger.
+<!-- under-bombieri-lang-integers-are-diophantine-only-through-intermediate-type-varieties:end -->

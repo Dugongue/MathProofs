@@ -1,0 +1,3 @@
+Add UnderBombieriLangIntegersAreDiophantineOnlyThroughIntermediateTypeVarieties: where definitions of Z in Q can live
+
+Hypothesis-world analysis (BL, RC-Mazur, KZ, SC, abc, Andre-Oort). Thm 1: minimal carrier of a Diophantine definition of Z has dim >= 2, is not abelian-open or (D)-satisfying (unconditional); under BL and RC-Mazur it is not general type, not rationally connected, and its MRC base is non-uniruled, not general type, with dense points. KZ => period equality decidable (folklore); KZ is Pi02. Kills recorded. Written proof, not independently audited.
