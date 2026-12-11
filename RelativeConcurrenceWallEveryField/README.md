@@ -1,5 +1,7 @@
 # The concurrence wall relativised to every field and every domain: incidence sees only the parameter-free existential theory
 
+> **Correction 2026-12-10:** see [CORRECTIONS.md](CORRECTIONS.md). The main theorem stands; one step is repaired.
+
 **Status: informal, not independently audited.** Written proof. Cited theorems are used as
 stated: Tarski; Ax–Kochen–Ershov; Anscombe–Fehm; Fried–Haran–Völklein; J. Robinson;
 Pheidas–Videla; Bhargava–Burungale ("ℤ Diophantine in ℚ", arXiv:2611.16130, and its
