@@ -1,0 +1,12 @@
+Add ExactUniversalityOfTriplePointArrangements
+
+Exact (no four collinear) realisability of partial Steiner triple systems is
+equivalent to Th_E^0(K) over every infinite field. Dually, the same holds for
+intersection lattices of line arrangements with only double and triple points.
+Over Q it is Sigma^0_1-complete, over R it is ER-complete (strong reading of
+compendium L9; sharpens CG3 to lines of size <= 3). The construction uses
+direction points and homotheties, with fan-out by paired homotheties. The
+package also gives Murphy's law for the exact realisation spaces (sketch) and
+a faithful-not-exact example. Informal, not independently audited.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
