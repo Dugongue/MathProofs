@@ -1,0 +1,10 @@
+Add ProjectiveInvarianceAndTheDualityTable: duality, Delta = 3, extremal problems
+
+PGL(3,K)-invariant 4-point conditions are Boolean combinations of collinearity
+and cross-ratio data, so duality cannot transport metric, affine or order
+patterns. Pole duality for parallelograms and trapezoids. Tally barrier:
+unary extremal questions are in PSPACE and not NP-hard unless P = NP. Table:
+problem, duality, completeness, incidence bounds, status. Informal, not
+independently audited.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
