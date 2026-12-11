@@ -1,0 +1,1 @@
+- [ManinDecidabilityIsStabilityOfTheBilinearStructure](ManinDecidabilityIsStabilityOfTheBilinearStructure/) — For bilinear maps of f.g. modules over f.g. commutative rings, the Manin 7.2 problem is decidable iff the structure (U,V,W;+,B) is stable iff NIP; otherwise it interprets arithmetic via the ring of scalars; corollary for class-2 nilpotent groups.

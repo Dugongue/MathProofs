@@ -2957,3 +2957,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- clifford-decomposition-is-exactly-the-blp-aip-split:start -->
 - [CliffordDecompositionIsExactlyTheBlpAipSplit](CliffordDecompositionIsExactlyTheBlpAipSplit/) — For monoid equations, semilattice = BLP = bounded width, abelian group = AIP = few subpowers, Clifford = BLP+AIP with a level-2 collapse; symmetric arity spectrum gcd(n,|G|)=1; (Z/15,·) solved by BLP+AIP but neither BLP nor AIP
 <!-- clifford-decomposition-is-exactly-the-blp-aip-split:end -->
+
+
+<!-- manin-decidability-is-stability-of-the-bilinear-structure:start -->
+- [ManinDecidabilityIsStabilityOfTheBilinearStructure](ManinDecidabilityIsStabilityOfTheBilinearStructure/) — For bilinear maps of f.g. modules over f.g. commutative rings, the Manin 7.2 problem is decidable iff the structure (U,V,W;+,B) is stable iff NIP; otherwise it interprets arithmetic via the ring of scalars; corollary for class-2 nilpotent groups.
+<!-- manin-decidability-is-stability-of-the-bilinear-structure:end -->
