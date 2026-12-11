@@ -1,0 +1,9 @@
+Add SpecialLinearTensorIsomorphismReductionTree
+
+Explicit elimination tree for OQ 1.9 (TI_SL vs TI). New closed leaves
+(q = 2, dimension-1 modes, minimal-rank cubes), free non-concise modes,
+splitting theorem OQ 1.9 <=> GEO and KUM in every format, and the generic
+speck: one geometric test (invariant equality over large fields) plus one
+Kummer symbol when gcd(n, q-1) > 1. OQ 1.9 remains open.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
