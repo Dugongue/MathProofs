@@ -51,9 +51,12 @@ The latter is a lower bound for regulators in terms of the Faltings height.
 - So LangSilvermanConjecture.lean contains, as its T = 0 case, a statement of the same strength as the number-field part of TorsionConjecture.lean. The latter, as read by an earlier package (UniformityStatementsFunctionFieldsAndInfiniteExtensions), is stated over the larger field K·Q^CM.
 - The two announcements are mutually consistent. Neither is weaker than "uniform torsion over number fields".
 
-**Proposition 1′ (packing check).**
-- Clause (ii) follows from clause (i) plus uniform torsion, up to the constant. Points of Γ of height ≤ T map to a rank-r lattice in which non-zero vectors have norm ≥ 1/√B. The standard packing bound then gives at most (1 + 2√(BT))^r images, and each image has at most #A(K)_tors ≤ B preimages.
-- So `HeightGap` (ii) is the packing consequence of (i) with the torsion bound built in: it adds no new arithmetic beyond (i) and uniform torsion. PROVED (elementary).
+**Proposition 1′ (packing check; corrected 2026-12-10).**
+- *What packing gives (PROVED, elementary).* Points of Γ of height ≤ T map to a rank-r lattice in Γ ⊗ R with norm √ĥ_c, in which non-zero vectors have norm ≥ 1/√B by clause (i). The balls of radius 1/(2√B) around the images are disjoint and lie in the ball of radius √T + 1/(2√B), so there are at most (1 + 2√(BT))^r images. Each image has at most #A(K)_tors ≤ B preimages. Hence (i) plus uniform torsion give
+  #{P ∈ Γ : ĥ_c(P) ≤ T} ≤ #A(K)_tors · (1 + 2√(BT))^r.
+- *Comparison with clause (ii).* Put x = √(BT). The ratio ρ(x) = (1 + 2x)/(⌊x⌋ + 1) satisfies ρ(x) < 3 for all x ≥ 0 and ρ(x) → 2 as x → ∞, and ρ(x) ≥ 1 with equality only at x = 0. So the packing bound implies (ii) exactly when #A(K)_tors · ρ(√(BT))^r ≤ B; in particular for all T whenever r ≤ log₃(B/#A(K)_tors).
+- *Correction.* An earlier version of this proposition said that (ii) is "the packing consequence" of (i) for all r. That is wrong: the factor ρ^r, between 2^r and 3^r for large BT, is not a constant. For r beyond log₂(B/#A(K)_tors), deriving (ii) from (i) for arbitrary lattices of rank r would bound the lattice packing density in dimension r by roughly B·2^{−r}, which is open (the best known upper bound is Kabatiansky–Levenshtein's 2^{−(0.599+o(1))r}). So in that range (ii) is a separate statement, not a corollary. It is not refuted. For elliptic curves over Q it holds in all ranks given the announced Szpiro statement: see the package LangHeightLowerBoundForEllipticCurvesUnderTheAnnouncedStatements, item 5.
+- Nothing else in this package used Proposition 1′.
 
 ## 2. Ranks: the exact obstruction is an upper bound for regulators
 

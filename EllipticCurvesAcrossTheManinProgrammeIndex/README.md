@@ -39,7 +39,7 @@ Arithmetic extremes (Tamagawa quality, Lang's constant) are governed by the anno
 
 ## Correction to an earlier package
 
-**AnnouncedHeightLowerBoundsTorsionAndRanks, Prop. 1′.** That proposition presents `HeightGap` (ii), #{P ∈ Γ : ĥ(P) ≤ T} ≤ B(⌊√(BT)⌋ + 1)^r, as the packing consequence of (i) (non-torsion ĥ ≥ 1/B) together with uniform torsion. Packing actually gives #tors · (1 + 2√(BT))^r, and the extra factor 2^r is not a constant. So the derivation is valid only for r ≤ log₂(B/#tors).
+**AnnouncedHeightLowerBoundsTorsionAndRanks, Prop. 1′.** That proposition presents `HeightGap` (ii), #{P ∈ Γ : ĥ(P) ≤ T} ≤ B(⌊√(BT)⌋ + 1)^r, as the packing consequence of (i) (non-torsion ĥ ≥ 1/B) together with uniform torsion. Packing actually gives #tors · (1 + 2√(BT))^r, and the ratio ((1 + 2√(BT))/(⌊√(BT)⌋ + 1))^r, between 2^r and 3^r for large BT, is not a constant. So the derivation works exactly when #tors times that ratio is ≤ B (for all T when r ≤ log₃(B/#tors)), and fails in general beyond r ≈ log₂(B/#tors). The earlier package has been patched accordingly.
 
 For larger r, deriving (ii) from (i) for abstract lattices of rank r would bound the lattice packing density in dimension r by B·2^{−r}. That is an open problem: the best known upper bound is Kabatiansky–Levenshtein's 2^{−(0.599+o(1))r}. In that range (ii) is therefore a separate statement, not a corollary. It is not refuted, and for every E/ℚ it holds given announced Szpiro.
 
