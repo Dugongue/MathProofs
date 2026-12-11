@@ -1,0 +1,1 @@
+- [QLegendreFormulaForCyclotomicContent](QLegendreFormulaForCyclotomicContent/) — Cyclotomic content along orders divisible by m saves M^2/(2 psi(m)); for prime powers it is a q-deformation of Legendre's formula, and the even content is a product of (-q;q) symbols

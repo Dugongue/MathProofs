@@ -1,0 +1,7 @@
+Add QLegendreFormulaForCyclotomicContent: cyclotomic content saves M^2/(2 psi(m)), a q-deformation of Legendre's formula
+
+Exact product formula for the content prod Phi_d^floor(M/d) over orders
+divisible by a prime power, specialising to Legendre's formula at q = 1;
+degree M^2/(2 psi(m)) + O(M) for every m; exponent transfer lemma.
+Recovers the M^2/6 savings of the recent theta and mock theta exponent
+bounds. Written proof, not independently audited.
