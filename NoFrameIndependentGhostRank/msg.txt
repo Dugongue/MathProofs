@@ -1,0 +1,3 @@
+Add NoFrameIndependentGhostRank: trivial-frame objection, morphism closure collapses ranks, degree as exchange rate
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
