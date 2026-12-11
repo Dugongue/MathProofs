@@ -3132,3 +3132,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- perturbed-quadratic-value-sets-are-multiplicatively-primitive:start -->
 - [PerturbedQuadraticValueSetsAreMultiplicativelyPrimitive](PerturbedQuadraticValueSetsAreMultiplicativelyPrimitive/) — Every o(√X)-perturbation of a quadratic value set with nonzero discriminant (incl. all triangular D(n)-shift sets) is totally multiplicatively primitive; exact dichotomy
 <!-- perturbed-quadratic-value-sets-are-multiplicatively-primitive:end -->
+
+
+<!-- lusternik-schnirelmann-category-decidable-cases:start -->
+- [LusternikSchnirelmannCategoryDecidableCases](LusternikSchnirelmannCategoryDecidableCases/) — Is cat X <= n decidable for simply connected finite complexes? Decidable on every family tested (co-H recognition on two-cones, the unique-lift range with top cells of any dimension, the metastable range, cells linear over a wedge-type base); the bilinear encoding does not transfer because the unknown is a crossed homomorphism. General case open; conjecture: computable.
+<!-- lusternik-schnirelmann-category-decidable-cases:end -->
