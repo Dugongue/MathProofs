@@ -1,0 +1,11 @@
+Add CovariantMarkQueriesForTensorSearch
+
+Model C: structure queries plus queries against covariant constructions of
+T' at explicit marks. Every query is a pointed-invariant fibre test. Dense
+oracle bits are matching bits of polynomial-size covariant lists that are
+computable without the oracle. Hyperplane descent is all-or-nothing. In a
+generic pointed-invariant model search needs MK >= Omega(q^{n-1}), tight with
+birthday collision. Polynomial search-to-decision and OQ 1.9 remain open.
+Informal, unaudited.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
