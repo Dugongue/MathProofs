@@ -45,7 +45,7 @@ Written proof, not independently audited.
 
 1. Question 2 of MathOverflow 452326 remains open. By Proposition 4, a counterexample must control nonstandard models of `T + Ind` for every candidate `T`.
 2. Suppose `Th(𝔑_A)` is decidable and some true sentence `τ` satisfies `𝔑_B ⊨ τ ⇒ 𝔑_B ≡ 𝔑_A` for all `B`. Is `Th(𝔑_A)` then finitely axiomatizable over induction? This is the converse of the standard-model lemma.
-3. Characterize the unary `A ⊆ 2^ℕ` (equivalently, ω-words with decidable MSO theory) for which `Th(ℕ; +, A)` is finitely axiomatizable over induction. Ultimately periodic exponent sets give positive cases; Theorem 3 shows that an MSO-pumpable non-periodic exponent set always gives a negative case.
+3. Characterize the unary `A ⊆ 2^ℕ` (equivalently, exponent sets `S` with decidable MSO theory) for which `Th(ℕ; +, A)` is finitely axiomatizable over induction. The proof of Theorem 3 gives a negative case whenever `S` has unboundedly long gaps and changing one long gap by the pumping period changes the multiset of gap lengths; ultimately periodic `S` are the natural candidates for positive cases, but we have not checked them.
 
 ## Credits
 
