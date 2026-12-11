@@ -1,0 +1,10 @@
+Add TorsionOverFieldsOfBoundedLocalDegreeAndIsotropicReduction
+
+Fields of bounded local degree at one prime: torsion of abelian varieties
+is roots of unity times a K-rational isotropic subgroup (unconditional);
+uniform for potentially good reduction (unconditional); for elliptic
+curves uniform over all K of degree <= d given announced statements 33 + 23
+jointly (unconditional over Q). Converse for prime isogenies at split
+multiplicative primes; curve points stay infinite over these fields.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

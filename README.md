@@ -2788,3 +2788,8 @@ A topological test of the full-gate law. For a closed oriented 3-manifold M, pre
 <!-- riemann-criteria-window-at-ramanujan-constant:start -->
 - [RiemannCriteriaWindowAtRamanujanConstant](RiemannCriteriaWindowAtRamanujanConstant/) — Robin, Lagarias, Ramanujan and the colossally abundant criteria of 2612.01228 are points of one window: g(n)+E(n)>0 eventually is RH-equivalent iff E=O((log n)^{-1/2}) stays above -c_R/sqrt(log n), c_R=1.3932; sharp at both edges.
 <!-- riemann-criteria-window-at-ramanujan-constant:end -->
+
+
+<!-- torsion-over-fields-of-bounded-local-degree-and-isotropic-reduction:start -->
+- [TorsionOverFieldsOfBoundedLocalDegreeAndIsotropicReduction](TorsionOverFieldsOfBoundedLocalDegreeAndIsotropicReduction/): over any Galois extension L of a number field K whose completion at one prime above p has degree <= D (totally p-adic fields, K·Q^(m), ...), the torsion of an abelian variety splits as roots of unity of L_p times a K-rational isotropic subgroup (index <= w^{2g}, w = 2D(p^D - 1)); unconditional. For elliptic curves isotropic means cyclic, so given announced Serre uniformity (33) and uniform Mordell (23) jointly, #E(L)_tors <= max(w^2 N_0(d), c(1,p,D)) uniformly in E over all K of degree <= d (unconditional over Q, bound 163 w^2). Uniform and unconditional for potentially good reduction in every dimension; converse: the conclusion implies a uniform prime-isogeny theorem; curve points over such fields stay infinite. The p-adic counterpart of the CM clause of the announced torsion statement, for g = 1. Informal, not independently audited.
+<!-- torsion-over-fields-of-bounded-local-degree-and-isotropic-reduction:end -->
