@@ -1,0 +1,9 @@
+Add MinimalCollinearityForcingGadgets: Pappus forcing is optimal
+
+Pappus gadget (6 points, 8 lines) forces collinearity over every field.
+Lower bounds: >= 6 new points and >= 8 lines outside characteristic 2;
+Fano quadrangle optimal in characteristic 2. Concurrence wall at
+point-degree 3 now with lines of <= 7 points. Corrects the
+characteristic-2 doubling step in the wall's size estimate.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

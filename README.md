@@ -1583,3 +1583,8 @@ Index of ten law packages on how the structure of operations fixes decidability 
 <!-- doubly-exponential-coordinates-at-point-degree-three:start -->
 **DoublyExponentialCoordinatesAtPointDegreeThree** — There are explicit configurations with O(n) points, every point on exactly 3 lines and lines of at most 7 points, that are realisable over ℚ but need integer coordinates of size 2^{2^{Ω(n)}}. Over ℝ some declared line must carry a cross-ratio ≥ 2^{2^n−1}. Proof: an integral cross-ratio bound plus the concurrence-wall encoding of repeated squaring. Informal, not independently audited; modulo the unaudited wall construction.
 <!-- doubly-exponential-coordinates-at-point-degree-three:end -->
+
+
+<!-- minimal-collinearity-forcing-gadgets:start -->
+**MinimalCollinearityForcingGadgets** — The smallest configuration of declared 3-point lines that forces three points to be collinear in every faithful realisation is the Pappus gadget: 6 new points and 8 lines, versus 7 and 9 for Desargues. It works over every field. In characteristic ≠ 2 no gadget has fewer than 6 new points or fewer than 8 lines. In characteristic 2 the Fano quadrangle (4 points, 6 lines) is optimal. A better triple schedule lowers the concurrence-wall line size at point-degree 3 from 8 to 7. Also corrects a characteristic-2 slip in the doubling step of the wall's size estimate. Informal, not independently audited.
+<!-- minimal-collinearity-forcing-gadgets:end -->
