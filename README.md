@@ -2753,3 +2753,8 @@ A topological test of the full-gate law. For a closed oriented 3-manifold M, pre
 <!-- one-certificate-for-all-relations-gives-unconditional-unknown-count-over-q:start -->
 - [OneCertificateForAllRelationsGivesUnconditionalUnknownCountOverQ](OneCertificateForAllRelationsGivesUnconditionalUnknownCountOverQ/) — One Bhargava–Burungale certificate checks every index relation at once; HTP_14521(Q) undecidable from BB plus Sun 2021 only (not a record: Sun has 27 conditionally).
 <!-- one-certificate-for-all-relations-gives-unconditional-unknown-count-over-q:end -->
+
+
+<!-- audit-of-the-concurrence-wall-and-its-prior-art:start -->
+- [AuditOfTheConcurrenceWallAndItsPriorArt](AuditOfTheConcurrenceWallAndItsPriorArt/) — The degree-four input of the point-degree-3 wall is correct (genericity gaps filled, polynomial-size repair), but the wall is prior art: Dobler–Kobourov–Mondal–Nöllenburg 2024 over ℝ, and Roy 2026 (dual, line size 5) over every infinite field.
+<!-- audit-of-the-concurrence-wall-and-its-prior-art:end -->

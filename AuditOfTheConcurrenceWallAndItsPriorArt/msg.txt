@@ -1,0 +1,12 @@
+Add AuditOfTheConcurrenceWallAndItsPriorArt: degree-four input audited; the wall at point-degree 3 is prior art
+
+Completes the proof of BoundedDegreeConcurrenceUniversality Theorem 1: dominance
+of the second relay centre, a full table of internal non-incidences of a relay,
+and a polynomial-size value program. Records that point-degree-3 hardness over
+the reals is Dobler-Kobourov-Mondal-Nollenburg (arXiv 2411.13985, Cor 6) and that
+the bounded-line-size form over every infinite field is the dual of Roy
+(arXiv 2612.08355, Thm 1, line size 5). Adds a capacity no-go for cross-ratio
+transport at triple lines and degree 4 (Roy's open case).
+Written proof, not independently audited.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

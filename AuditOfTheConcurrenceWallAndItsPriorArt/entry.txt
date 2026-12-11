@@ -1,0 +1,1 @@
+- [AuditOfTheConcurrenceWallAndItsPriorArt](AuditOfTheConcurrenceWallAndItsPriorArt/) — The degree-four input of the point-degree-3 wall is correct (genericity gaps filled, polynomial-size repair), but the wall is prior art: Dobler–Kobourov–Mondal–Nöllenburg 2024 over ℝ, and Roy 2026 (dual, line size 5) over every infinite field.
