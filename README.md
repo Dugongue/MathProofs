@@ -1764,3 +1764,8 @@ The degree-four construction is not formalised. It enters as an explicit hypothe
 <!-- sextic-coniveau-versus-weil-frontier:start -->
 - [SexticConiveauVersusWeilFrontier](SexticConiveauVersusWeilFrontier/) — The general even sextic fourfold (hodge.computer GHC problem) is not of abelian type: monodromy on H⁴(X)^τ_prim (rank 1282) is Zariski-dense in the orthogonal group, so the very general Mumford–Tate group is SO and no Weil-type, Kuga–Satake or Markman input can reach the frontier; abelian-type confinement of companion-based mechanisms; a single support component needs h^{2,0} ≥ 208, h^{1,1} ≥ 866; polarized family fully supported for ρ ≥ 19 (modulo cited Kuga–Satake algebraicity); ranked surviving routes. Informal, not independently audited; general case open.
 <!-- sextic-coniveau-versus-weil-frontier:end -->
+
+
+<!-- equivariant-stability-of-immersed-supports:start -->
+- [EquivariantStabilityOfImmersedSupports](EquivariantStabilityOfImmersedSupports/) — On even sextic fourfolds (hodge.computer GHC problem): an immersed smooth threefold whose Gysin image lies in the involution-invariant cohomology deforms unobstructed over all even sextics (T¹-lifting; normal bundle = canonical bundle; the obstruction pairs anti-invariant with invariant), and conversely; hence ONE such threefold with Gysin rank ≥ 2 on ONE sextic proves the conjecture for all. General Calabi–Yau-with-group version. Informal, not independently audited; existence of such a threefold open.
+<!-- equivariant-stability-of-immersed-supports:end -->

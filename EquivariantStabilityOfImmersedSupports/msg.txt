@@ -1,0 +1,4 @@
+Add EquivariantStabilityOfImmersedSupports: unobstructed deformation of immersed supports and a one-point criterion for even-sextic GHC
+
+Proves that an unramified map from a smooth threefold to an even sextic fourfold whose Gysin image is involution-invariant deforms to all orders over the whole even family (normal bundle equals canonical bundle; obstruction vanishes by parity over every Artinian base; T1-lifting), proves the converse, and deduces with big monodromy that one such threefold with Gysin rank at least 2 at a single sextic gives divisor support everywhere. Includes a general Calabi-Yau-with-finite-group version. Written proof, not independently audited; existence of such a threefold, and the ramified case, remain open.
+
