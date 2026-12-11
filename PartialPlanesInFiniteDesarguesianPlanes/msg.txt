@@ -1,0 +1,11 @@
+Add PartialPlanesInFiniteDesarguesianPlanes
+
+Fit "free planes -> Erdos' finite embedding question": the free-plane
+equivalence is false as stated; corrected to Sat_E(finite) = Sat_E(all).
+Criterion: embeds in some finite Desarguesian plane iff over some field
+iff 1 not in the incidence ideal over Z (decidable; equivalent to the
+Z-Nullstellensatz problem, one direction modulo an unaudited input).
+Skew-field-realisable configurations embed in finite translation nets;
+Moorhouse's Andre no-go extends to generalized Andre planes.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
