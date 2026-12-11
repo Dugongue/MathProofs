@@ -1,0 +1,8 @@
+Add GenusFourTwistPowerQuotientsVirtuallySurjectOntoZ: Γ₄(k) virtually onto ℤ^162 for 3 | k
+
+Yang's affine representation (Hexagon 2612.00945) also kills cubes of separating twists
+(chain relations + Coxeter). Hence Γ₄(k) is infinite, non-(T), virtually onto ℤ^162 for all
+3 | k (k = 12 new); finite-image non-locally-rigid representation of Mod(Σ₄).
+Written proof, not independently audited.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

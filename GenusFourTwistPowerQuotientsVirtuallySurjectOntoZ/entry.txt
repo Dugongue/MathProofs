@@ -1,0 +1,1 @@
+- [GenusFourTwistPowerQuotientsVirtuallySurjectOntoZ](GenusFourTwistPowerQuotientsVirtuallySurjectOntoZ/) — From Yang's genus-four Ivanov counterexample: Mod(Σ₄)/⟨⟨T^k⟩⟩ virtually surjects onto ℤ^162 for every k divisible by 3 (new: Γ₄(12) infinite), plus a non-locally-rigid finite-image representation.

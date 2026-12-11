@@ -2997,3 +2997,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- one-positive-transitive-operator-for-all-rearrangement-invariant-spaces:start -->
 - [OnePositiveTransitiveOperatorForAllRearrangementInvariantSpaces](OnePositiveTransitiveOperatorForAllRearrangementInvariantSpaces/) — One positive quasinilpotent operator on [0,1] has every nonzero vector cyclic on every separable rearrangement-invariant space at once (all Lp, Lorentz, Delta2-Orlicz); same on the half-line.
 <!-- one-positive-transitive-operator-for-all-rearrangement-invariant-spaces:end -->
+
+
+<!-- genus-four-twist-power-quotients-virtually-surject-onto-z:start -->
+- [GenusFourTwistPowerQuotientsVirtuallySurjectOntoZ](GenusFourTwistPowerQuotientsVirtuallySurjectOntoZ/) — From Yang's genus-four Ivanov counterexample: Mod(Σ₄)/⟨⟨T^k⟩⟩ virtually surjects onto ℤ^162 for every k divisible by 3 (new: Γ₄(12) infinite), plus a non-locally-rigid finite-image representation.
+<!-- genus-four-twist-power-quotients-virtually-surject-onto-z:end -->
