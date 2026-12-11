@@ -1,0 +1,1 @@
+- [BondyConjectureAllOrders](BondyConjectureAllOrders/) — Bondy's longest-cycle conjecture (min-degree form) for all orders: statement audit, proof reconstruction, exact integer sharpness for n >= k(k+2), and NP-completeness on the class.

@@ -3197,3 +3197,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- erdos501-countable-case-is-not-chand-fails-whenever-non-nis-continuum:start -->
 - [Erdos501CountableCaseIsNotCHAndFailsWheneverNonNIsContinuum](Erdos501CountableCaseIsNotCHAndFailsWheneverNonNIsContinuum/) — Erdős 501 for countable sets is equivalent to not-CH, and the full problem fails whenever the reals are an increasing chain of null sets (e.g. non(N) = c or add(N) = cov(N)), so it is independent of ZFC + c = aleph_2 and has no arithmetical or projective equivalent.
 <!-- erdos501-countable-case-is-not-chand-fails-whenever-non-nis-continuum:end -->
+
+
+<!-- bondy-conjecture-all-orders:start -->
+- [BondyConjectureAllOrders](BondyConjectureAllOrders/) — Bondy's longest-cycle conjecture (min-degree form) for all orders: statement audit, proof reconstruction, exact integer sharpness for n >= k(k+2), and NP-completeness on the class.
+<!-- bondy-conjecture-all-orders:end -->

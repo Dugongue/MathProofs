@@ -1,0 +1,9 @@
+Add BondyConjectureAllOrders: Bondy's longest-cycle conjecture for all orders, audited, reconstructed, and shown exactly sharp
+
+Audits the Lean statement accepted on Left to Solve (PR #197934, @zaileron) against
+Ma-Ning-Zhao Conjecture 1 and flags that Bondy's Ore-type original is not settled.
+Reconstructs the delta-regime proof (descent, dense core, path-bill lemma), proves
+exact integer sharpness for every n >= k(k+2), and NP-completeness of Hamiltonicity
+on the class with linear blow-up. Status: written proof, not independently audited.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
