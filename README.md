@@ -3017,3 +3017,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- diophantine-integers-in-number-fields-lattice-and-mazur-incompatibility:start -->
 - [DiophantineIntegersInNumberFieldsLatticeAndMazurIncompatibility](DiophantineIntegersInNumberFieldsLatticeAndMazurIncompatibility/) — For every number field K, Z Diophantine in K is equivalent to Q, O_K, some totally real subfield, or Z in an extension being Diophantine; this class is closed under subfields and is incompatible with Mazur's conjecture at every archimedean place.
 <!-- diophantine-integers-in-number-fields-lattice-and-mazur-incompatibility:end -->
+
+
+<!-- very-general-stable-rationality-and-kimura-are-sigma-one:start -->
+- [VeryGeneralStableRationalityAndKimuraAreSigmaOne](VeryGeneralStableRationalityAndKimuraAreSigmaOne/) — stable rationality of every smooth cubic fourfold, Kimura finiteness and Bloch's conjecture for very general members are single Σ⁰₁ sentences; independence of the stable irrationality conjecture would make it true.
+<!-- very-general-stable-rationality-and-kimura-are-sigma-one:end -->

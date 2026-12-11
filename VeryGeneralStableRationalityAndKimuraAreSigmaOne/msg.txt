@@ -1,0 +1,6 @@
+Add VeryGeneralStableRationalityAndKimuraAreSigmaOne: very general birational and motivic properties are Sigma^0_1
+
+Hypothesis-world analysis: descent from C to explicit algebraically closed fields, Sigma^0_1 forms of
+rationality, stable rationality, Kimura finiteness and Bloch decomposition; with specialization,
+every-smooth-cubic-fourfold stable rationality is one Sigma^0_1 sentence. Global Kimura and Bloch are Pi^0_2.
+Written proof, not independently audited.

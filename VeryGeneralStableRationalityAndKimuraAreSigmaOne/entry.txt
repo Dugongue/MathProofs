@@ -1,0 +1,1 @@
+- [VeryGeneralStableRationalityAndKimuraAreSigmaOne](VeryGeneralStableRationalityAndKimuraAreSigmaOne/) — stable rationality of every smooth cubic fourfold, Kimura finiteness and Bloch's conjecture for very general members are single Σ⁰₁ sentences; independence of the stable irrationality conjecture would make it true.
