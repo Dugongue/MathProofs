@@ -1,0 +1,11 @@
+Add BigLineBigCliqueStatusAndFieldFreeAnalogues
+
+Status of the big-line-big-clique conjecture: (5, all l) known since 2009,
+(6, 4) settled in 2026, first open cases (7, 4) and (6, 5). Order is
+essential: the general-position analogue holds over every field, while the
+ordinary-line analogue fails for (3, 4) over R, C and finite fields
+(cubic-curve subgroups with triangle-free ordinary-pair graphs). Tarski
+transfer of the threshold, exact dual form for arrangements with a
+viewpoint, and the projective version, which is trivial at l = 4.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
