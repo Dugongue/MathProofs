@@ -2922,3 +2922,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- announced-statements-jointly-assumed-round-two-index:start -->
 **AnnouncedStatementsJointlyAssumedRoundTwoIndex**: second round of 12 packages that assume the announced Alpöge statements (Dec 2026; proofs not public) jointly and cross them with the Manin programme. Given Serre uniformity (33), the adelic Galois index of non-CM elliptic curves over fields of degree ≤ d is uniformly bounded, and computable with effective Faltings (20). This closes the non-split Cartan cell and gives uniform torsion over K^ab plus an effective Program B over ℚ. ERH (1) and Subspace (13) used together put S-unit equations over fields given in the input in NP ∩ coNP. Also: uniform torsion over infinite fields of bounded local degree, rank-free counts over K·ℚ^CM, an explicit genus-17 locally trivial twist over ℚ (unconditional), Brody hyperbolicity is Σ⁰₂, and non-implication barriers for the conjunction. Informal, not independently audited.
 <!-- announced-statements-jointly-assumed-round-two-index:end -->
+
+
+<!-- periodic-dual-number-objects-are-galois-twisted:start -->
+- [PeriodicDualNumberObjectsAreGaloisTwisted](PeriodicDualNumberObjectsAreGaloisTwisted/) — A periodic dual-number object in a finite algebra's stable category forces a nontrivial Galois twist; Tang's strong no loop counterexample (Hexagon 2612.01270) is a deformed Frobenius-twisted cusp, plain truncations of twisted cusps always fail, and the cusp singularity category has no finite self-injective model.
+<!-- periodic-dual-number-objects-are-galois-twisted:end -->

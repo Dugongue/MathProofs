@@ -1,0 +1,11 @@
+Add PeriodicDualNumberObjectsAreGaloisTwisted: periodic dual-number objects in finite stable categories are Galois-twisted
+
+Abstracts the realisation machine of Hexagon 2612.01270: a module with stable End
+D[t;tau]/(t^2), a periodic sequence V -> V+P -> V and an extension property gives a
+finite global dimension algebra with a simple self-extension. With Igusa-Liu-Paquette
+this forces tau to be nontrivial on Z(D); over an algebraically closed field no such
+object exists, so the cusp MCM stable category has no finite self-injective model.
+Tang's algebra is the truncated, deformed Frobenius-twisted cusp; twisted cusps carry
+the configuration for every tau (incl. conj over R), and plain truncations always
+double the stable End. Real case reduced, still open.
+Written proof, not independently audited.
