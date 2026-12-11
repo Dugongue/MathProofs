@@ -1,0 +1,9 @@
+Add CollapseDichotomyForAnalyticConjectures: cell theorem for projective open problems
+
+Exact one-block criterion for when a face-value Σ¹₁/Π¹₁ conjecture collapses to
+the arithmetical hierarchy, with sharpness (complete cells). Lower bounds for a
+single sentence are independence proofs. Own-family triviality. Hausdorff-dimension
+families are Σ¹₁-complete, box-dimension families Σ⁰₂. Kakeya placements.
+Informal, not independently audited.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
