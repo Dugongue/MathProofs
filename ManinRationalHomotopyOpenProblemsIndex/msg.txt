@@ -1,0 +1,7 @@
+Add ManinRationalHomotopyOpenProblemsIndex: status of Manin's open problems
+
+Index of all open problems, questions and hedged claims in Manin's
+"Rational homotopy type and computability" with section numbers, current
+status and the settling package; ranks this series' packages.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
