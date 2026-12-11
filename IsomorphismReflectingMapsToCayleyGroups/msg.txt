@@ -1,0 +1,3 @@
+Add IsomorphismReflectingMapsToCayleyGroups: counting barrier for kernel reductions from GI to group isomorphism
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
