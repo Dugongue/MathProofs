@@ -1,0 +1,11 @@
+Add ConcurrenceWallForMatroidsAndArrangements: strict matroid / arrangement form of the concurrence wall at 3
+
+Rank-3 matroids with every element on exactly 3 lines (lines <= 7 points),
+equivalently arrangement lattices with every line through exactly 3 multiple
+points, are equivalent to Th_E0(K) over every infinite field; Murphy's law for
+their realisation spaces, thin Schubert cells and arrangement moduli. Key
+lemmas: duality turns virtual lines into invisible virtual points; the
+Desargues gadget's non-meeting graph is triangle-free. Informal, not
+independently audited.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
