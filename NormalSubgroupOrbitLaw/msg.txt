@@ -1,0 +1,12 @@
+Add NormalSubgroupOrbitLaw: two-channel law for abelian-quotient orbit refinements
+
+Charge lemma; mark branch (search + stabiliser chain) giving even-GI <= GI,
+even/special code equivalence <= code equivalence, diagonal code automorphisms
+via matroid components; controller branch (stabiliser exactly N, one query)
+and the top-exterior-power obstruction; a general structure-query barrier
+(advantage <= 2Q|S|/M); q^{Theta(n)} structure-query complexity of TI_SL on
+rigid tensors (q-analogue of individualisation); SL matrix-tuple equivalence
+in randomised polynomial time; counterexamples to "reducible iff
+search-to-decision". OQ 1.9 remains open. Informal, not independently audited.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
