@@ -1,0 +1,9 @@
+Add ExactRealisabilityOfThreePointLineConfigurations: no-four-collinear configurations are universal
+
+Exact realisability of point configurations with prescribed collinear
+triples (lines of 3 points, no four collinear) is equivalent to
+Th_∃⁰(K) for every infinite field K. Numbers sit on virtual points,
+and a dual Desargues gadget forces each concurrence. Faithful and
+exact coincide on the hard instances. Informal, unaudited.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

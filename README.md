@@ -1739,3 +1739,8 @@ The degree-four construction is not formalised. It enters as an explicit hypothe
 <!-- menelaus-frames-and-the-abelian-row:start -->
 **MenelausFramesAndTheAbelianRow** (informal, unaudited). Planar schemes on the sides of a declared triangle (Menelaus) are frame schemes over K^*, and schemes on three concurrent lines are linear over K^+. Both are in P over Q and R (K^* frames: P iff |mu(K)| <= 2, otherwise NP-hard), although unrestricted point degree 3 is Th_E(K). Gluing them, the affine group K^+ x| K^* carries the full field again at degree 3.
 <!-- menelaus-frames-and-the-abelian-row:end -->
+
+
+<!-- exact-realisability-of-three-point-line-configurations:start -->
+**ExactRealisabilityOfThreePointLineConfigurations** — Prescribe exactly which triples of points are collinear, with any two triples sharing at most one point, so that no four points can be collinear. Deciding whether such a configuration exists over an infinite field K is equivalent to the existential theory of K, uniformly in K: Σ⁰₁-complete over ℚ, ∃ℝ-complete over ℝ. Dually, line arrangements with only double and triple points and prescribed triple points are universal. Every number lives on a *virtual* point: the meet of lines spanned by configuration points, which exactness does not police. A dual Desargues gadget (seven 3-point lines) forces each concurrence. Generic private points then make every undeclared triple non-collinear. On these instances faithful and exact realisability coincide, so the long "virtual lines" of the Δ = 3 wall theorem are not needed. Point degree is unbounded; bidegree (3,3) stays open. Informal, not independently audited.
+<!-- exact-realisability-of-three-point-line-configurations:end -->
