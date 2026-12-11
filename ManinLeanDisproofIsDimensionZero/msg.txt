@@ -1,0 +1,7 @@
+Add ManinLeanDisproofIsDimensionZero: the Lean refutation of Manin's conjecture is a point
+
+Fidelity audit of Left to Solve wp-manin-conjecture (PR #168860): the refutation is the n=d=1 case;
+an infinite set Gs deletes rational points one by one, so the formal statement holds for cubic
+surfaces and threefolds with a rational line, where Manin is open. Repair proposed.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

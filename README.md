@@ -3237,3 +3237,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- glazer-programme-crossovers-index:start -->
 - [GlazerProgrammeCrossoversIndex](GlazerProgrammeCrossoversIndex/) — Index of 11 crossover packages with E. Glazer's programme: H10(ℚ) unknowns 47→27 (abc 36→22), explicit Con(T) equations, Busy Beaver rows, Hadwiger–Nelson, Erdős #501.
 <!-- glazer-programme-crossovers-index:end -->
+
+
+<!-- manin-lean-disproof-is-dimension-zero:start -->
+- [ManinLeanDisproofIsDimensionZero](ManinLeanDisproofIsDimensionZero/) — The Lean-accepted refutation of Manin's conjecture on Left to Solve uses a single point of P^1; with dimension >= 1 the same encoding holds for the Fermat cubic surface by deleting points one at a time.
+<!-- manin-lean-disproof-is-dimension-zero:end -->

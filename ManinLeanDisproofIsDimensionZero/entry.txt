@@ -1,0 +1,1 @@
+- [ManinLeanDisproofIsDimensionZero](ManinLeanDisproofIsDimensionZero/) — The Lean-accepted refutation of Manin's conjecture on Left to Solve uses a single point of P^1; with dimension >= 1 the same encoding holds for the Fermat cubic surface by deleting points one at a time.
