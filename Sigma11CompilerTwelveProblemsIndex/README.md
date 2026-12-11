@@ -54,6 +54,10 @@ The pasted list claimed a "Σ¹₁ / Π¹₁ logical signature" for all twelve p
 
 SSE is Σ⁰₁, not Σ¹₁. Jacobian and Dixmier are Π⁰₁. "Functional Schanuel" is Ax's theorem. The Sha "infinite branch" is a finitely branching Π⁰₁ tree. DML for all complex points collapses to Π⁰₃. AK(3) is not known AC-trivial, and its announced stable triviality was withdrawn. Polynomial-growth Weiss is due to Jackson–Kechris–Louveau. For hyperbolic groups only the boundary actions are known hyperfinite. NMSC is not projective. Shoenfield excludes forcing-independence, not Gödel-independence, of Σ¹₂/Π¹₂ sentences.
 
+## Status note on the Invariant Subspace Problem
+
+Row 9 treats the Invariant Subspace Problem for Hilbert space as open, and the package [InvariantSubspaceProblemLogicalFormAndArithmeticalCore](../InvariantSubspaceProblemLogicalFormAndArithmeticalCore) is written under that convention. A negative answer has been announced with a machine-checked Lean proof (repository `anthropics/formal-math`, folder `isp-hilbert-spaces`; its formal statement is the standard one: separable infinite-dimensional complex Hilbert space, closed subspace, neither zero nor everything). Three earlier packages in this repository, [InvariantSubspaceCrossovers](../InvariantSubspaceCrossovers), [InvariantSubspaceCrossoversII](../InvariantSubspaceCrossoversII) and [InvariantSubspacesManinLens](../InvariantSubspacesManinLens), build on that announced counterexample. The proof was not re-checked here. Nothing in row 9 depends on which way the problem goes: the Π¹₂ form, Shoenfield absoluteness, the Σ⁰₂-complete finite-dimensional core and the weak-compactness barrier hold either way. If the announcement stands, the status in row 9 should read "resolved negatively", and the Π¹₂ sentence is false.
+
 ## Where the Σ¹₁ method genuinely bites
 
 1. Infinite towers in inverse Galois theory: Σ¹₁ upper bound, Π⁰₃ lower bound, exact position open.
