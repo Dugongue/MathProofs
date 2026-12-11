@@ -3217,3 +3217,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- hadwiger-nelson-residual-question-is-pi01-and-tree3-extraction-needs-only-aca:start -->
 - [HadwigerNelsonResidualQuestionIsPi01AndTree3ExtractionNeedsOnlyACA](HadwigerNelsonResidualQuestionIsPi01AndTree3ExtractionNeedsOnlyACA/) — Given non-5-colourability, Hadwiger–Nelson is one Π⁰₁ question; the TREE(3) bound on a 6-chromatic unit-distance graph comes from a subsystem of ACA, and field degree is at most exponential in the vertex count.
 <!-- hadwiger-nelson-residual-question-is-pi01-and-tree3-extraction-needs-only-aca:end -->
+
+
+<!-- rosenfeld-superperm-bondy-pi-one-classification:start -->
+- [RosenfeldSuperpermBondyPiOneClassification](RosenfeldSuperpermBondyPiOneClassification/) — The three 12-11 Left to Solve results are Π⁰₁ sentences; Rosenfeld fails for every d in [2^128, (7/76)·2^192], needs d, r ≥ 3, and has a computable smallest counterexample (≤ 2^320 vertices); complexity placements for all three.
+<!-- rosenfeld-superperm-bondy-pi-one-classification:end -->

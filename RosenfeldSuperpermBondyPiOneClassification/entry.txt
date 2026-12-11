@@ -1,0 +1,1 @@
+- [RosenfeldSuperpermBondyPiOneClassification](RosenfeldSuperpermBondyPiOneClassification/) — The three 12-11 Left to Solve results are Π⁰₁ sentences; Rosenfeld fails for every d in [2^128, (7/76)·2^192], needs d, r ≥ 3, and has a computable smallest counterexample (≤ 2^320 vertices); complexity placements for all three.
