@@ -2616,3 +2616,8 @@ Index of a systematic transfer of the Manin programme's result families to ellip
 <!-- qlegendre-formula-for-cyclotomic-content:start -->
 - [QLegendreFormulaForCyclotomicContent](QLegendreFormulaForCyclotomicContent/) — Cyclotomic content along orders divisible by m saves M^2/(2 psi(m)); for prime powers it is a q-deformation of Legendre's formula, and the even content is a product of (-q;q) symbols
 <!-- qlegendre-formula-for-cyclotomic-content:end -->
+
+
+<!-- universality-ladder-and-the-independence-property:start -->
+**UniversalityLadderAndTheIndependenceProperty** — Separates three meanings of "universal" used across the Manin / Hexagon laws: (U1) Σ⁰₁-complete existential diagram, (U2) one fixed existential gadget realising every c.e. set, (U3) Mnëv–Vakil geometric universality. (U2) forces the independence property, so no NIP structure (stable, o-minimal, Presburger, ordered abelian groups, p-adic and NIP henselian fields, free groups, open planes, bounded-degree structures) ever creates universality; with a definable pairing (U2) is exactly existential interpretation of arithmetic. (U1) is not structural: the rank-one group ℤ[1/p : p ∈ S] with constant 1 has existential theory ≡_T S (every Turing degree, Σ⁰₁-complete for a computable one-based example), and a NIP henselian field with one constant computes any given S. Murphy universality is field-relative: degree-3 realisability is (U2) iff the field is. Corrects the reading of the affine level in the existential trichotomy. Informal, not independently audited.
+<!-- universality-ladder-and-the-independence-property:end -->
