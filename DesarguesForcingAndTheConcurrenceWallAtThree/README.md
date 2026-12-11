@@ -1,6 +1,6 @@
 # Desargues forcing and the concurrence wall at three
 
-> **Correction 2026-12-10:** see [CORRECTIONS.md](CORRECTIONS.md). The main theorem stands; one step is repaired.
+> **Corrections 2026-12-10:** see [CORRECTIONS.md](CORRECTIONS.md). The main theorem stands; one step is repaired. **Prior art (§4 there):** over ℝ, rank-3 full-line realisability, its point-degree-3 dual and a collinearity-forcing gadget (Pappus) were already in Dobler–Kobourov–Mondal–Nöllenburg, arXiv 2411.13985 (2024). The novelty claims below are withdrawn as marked; what remains new is rank 3 and point-degree ≤ 8 simultaneously, uniformly over every infinite field.
 
 Status: informal, not independently audited.
 
@@ -37,7 +37,7 @@ Undeclared lines may share pairs of points, so chained gadgets give "virtual lin
 | Gödelian configurations (Δ ≥ 3, Con(T)) | explicit witnesses with every point on exactly 3 lines |
 | ∃ℝ compendium CG34, open bounded-rank question | answered for realisations by full lines (rank 3, degree ≤ 8) |
 
-**New corollary.** Rank-3 linear-hypergraph realisability by full lines is universal over every infinite field. Over ℚ it is undecidable, and over ℝ it is ∃ℝ-complete. None of the antecedents gives this: the degree-4 construction needs lines of 4 and 5 points.
+**Corollary.** Rank-3 linear-hypergraph realisability by full lines is universal over every infinite field. Over ℚ it is undecidable, and over ℝ it is ∃ℝ-complete. *(Corrected: over ℝ with unbounded degree this is Dobler–Kobourov–Mondal–Nöllenburg, arXiv 2411.13985, Thm 2. New here: point-degree ≤ 8 (≤ 7 with MinimalCollinearityForcingGadgets) at the same time, and every infinite field.)*
 
 ## Prior art
 
@@ -45,13 +45,13 @@ Undeclared lines may share pairs of points, so chained gadgets give "virtual lin
 - The ∃ℝ compendium of Schaefer–Cardinal–Miltzow (arXiv 2407.18006, opened) lists:
   - linear-hypergraph realisability as ∃ℝ-complete (Dobler et al., by name), with bounded rank, and even rank 3, as open, in the segment version;
   - geometric 3-configurations (Pisanski) as open.
-- Desargues' theorem itself is classical. Its use as a forcing gadget for undeclared collinearity is, as far as we found, not recorded for this problem.
+- Desargues' theorem itself is classical. *(Corrected: the original text said a forcing gadget for undeclared collinearity was not recorded. It is: Dobler–Kobourov–Mondal–Nöllenburg, arXiv 2411.13985, use a Pappus gadget with generic completion (Def. 1, Thm 1, Lemma 1), and prove rank-3 full-line ∃ℝ-hardness (Thm 2), the point-degree-3 dual with unbounded line size (Cor. 1) and segment versions (Thms 3, 5). The Desargues variant is ours.)*
 - Input construction: BoundedDegreeConcurrenceUniversality (degree 4). Linear-time Δ ≤ 2: LineSchemeRecognitionDichotomy.
 
 ## Open
 
-1. **Bidegree (3, 3)**, i.e. geometric 3-configurations. The gadget trades line size for point degree; its dual trades back. No balanced version is known.
-2. **The segment version over ℝ**, where a vertex may lie on the extension of a segment.
+1. **Bidegree (3, 3)**, i.e. geometric 3-configurations. The gadget trades line size for point degree; its dual trades back. No balanced version is known. *(Update: everything without a connected (n₃) component is a polynomial identity test (coRP) and Murphy's law fails at (3,3); see BidegreeThreeConfigurationsHaveOneClosingEquation. Connected (n₃) remains open.)*
+2. **The segment version over ℝ**, where a vertex may lie on the extension of a segment. *(Update: on this package's instances segment and line drawability coincide, so strict segment representation is ∃ℝ-complete at degree 8; see RankThreeSegmentRepresentationsAtDegreeEight.)*
 3. **The least line size at point-degree 3.** We prove ≤ 8.
 
 ## Credits

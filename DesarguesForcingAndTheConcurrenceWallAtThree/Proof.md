@@ -156,6 +156,7 @@ The least hard point-degree d* equals 3 for every infinite K whose Th_∃⁰ is 
 
 1. **ℚ and number fields.** Real_{Δ≤3}(ℚ) is Σ⁰₁-complete, by Bhargava–Burungale (ℤ is Diophantine in ℚ). The same holds over every totally real number field. Over every domain R the problem equals Real_{Δ≤3}(Frac R), by clearing denominators of projective coordinates.
 2. **ℝ.** Real_{Δ≤3}(ℝ), and rank-3 linear-hypergraph realisability with full lines, are ∃ℝ-complete. This answers, for realisations by full lines, the bounded-rank question that the ∃ℝ compendium (Schaefer–Cardinal–Miltzow, arXiv 2407.18006, entry CG34, opened) attributes to Dobler–Kobourov–Lenhart–Mchedlidze–Nöllenburg–Symvonis (EuroCG 2024; paper not opened). Their version asks for straight segments that contain no further vertex. That version is weaker, because a vertex may lie on the extension of a segment, and Lemma 2.1 uses distinctness of declared lines, which segments do not provide. **The segment version stays open.**
+   *Correction (2026-12-10).* The full-line statement over ℝ with unbounded degree is already Theorem 2 of Dobler–Kobourov–Mondal–Nöllenburg, arXiv 2411.13985 (journal version DMTCS 2026), which also proves the point-degree-3 dual with unbounded line size (Cor. 1) and uses a Pappus forcing gadget (Def. 1, Thm 1). What this corollary adds is rank 3 together with point-degree ≤ 8. The segment version is settled for these instances in RankThreeSegmentRepresentationsAtDegreeEight.
 3. **Relative walls.** Every field-by-field statement proved earlier at point-degree ≤ 4 transfers to point-degree ≤ 3. Examples:
    - Real_{≤3}(K) ⊆ Real_{≤3}(L) ⟺ Th_∃⁰(K) ⊆ Th_∃⁰(L);
    - no wall over algebraically closed, real closed and p-adic fields, F_q((t)), or ℚ^tr;
@@ -168,5 +169,5 @@ The least hard point-degree d* equals 3 for every infinite K whose Th_∃⁰ is 
 ## 5. What remains open
 
 - **Bidegree (3, 3):** every point on 3 lines and every line with 3 points, i.e. geometric 3-configurations (question of Pisanski, compendium CG-Open15). Desargues forcing trades line size for point degree, and its dual trades point degree for line size. No balanced gadget is known.
-- **The segment version over ℝ** (Cor. 2).
+- **The segment version over ℝ** (Cor. 2). *Settled for these instances: RankThreeSegmentRepresentationsAtDegreeEight.* Bidegree (3,3) outside connected (n₃) components: BidegreeThreeConfigurationsHaveOneClosingEquation.
 - **The least line size at point-degree 3.** We get ≤ 8. The best possible value is unknown; 3 would be the bidegree-(3, 3) question.

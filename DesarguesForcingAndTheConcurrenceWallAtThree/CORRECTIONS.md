@@ -20,4 +20,22 @@ Two further steps of the "polynomial-time" claim are exponential in general: the
 - A Pappus gadget (6 new points, 8 lines) also forces collinearity and is optimal outside characteristic 2. See MinimalCollinearityForcingGadgets.
 - Field-by-field status of the degree-3 problem: FieldClassificationOfTheConcurrenceWallAtThree.
 
+## 4. Prior art: novelty claims withdrawn (2026-12-10)
+
+Dobler, Kobourov, Mondal and Nöllenburg, *Representing hypergraphs by point-line incidences*, arXiv 2411.13985 (v1 November 2024; DMTCS 2026), already proves over ℝ:
+
+- rank-3 linear-hypergraph realisability by full lines is ∃ℝ-hard (Thm 2), with unbounded point degree;
+- the dual, with every point of degree 3 and unbounded line size (Cor. 1);
+- rank-3 segment versions (Thms 3 and 5);
+- using a Pappus gadget that forces collinearity on an undeclared line, with generic completion (Def. 1, Thm 1, Lemma 1).
+
+Withdrawn, therefore: the README's "new corollary" claim (that no antecedent gives rank-3 full-line universality), the claim to answer compendium entry CG34 for full lines, and the remark that a forcing gadget for undeclared collinearity is not recorded.
+
+What stays new: rank 3 and point-degree ≤ 8 (≤ 7 after §3) **simultaneously**; the statements over every infinite field with K-independent reductions (Σ⁰₁-completeness over ℚ, Theorem B's wall d* = 3 for every field); and the Desargues form of the gadget.
+
+Related results from the same day:
+- Theorems A and B constrain only declared lines; their hard instances have no realisation without four collinear points (NoFourCollinearUniversalityAudit). The genuine "no four collinear" statement, exact realisability of partial Steiner triple systems, is ≡ Th_∃⁰(K) by two independent constructions: ExactUniversalityOfTriplePointArrangements and ExactRealisabilityOfThreePointLineConfigurations.
+- Segment version: RankThreeSegmentRepresentationsAtDegreeEight.
+- Bidegree (3,3): BidegreeThreeConfigurationsHaveOneClosingEquation.
+
 The completeness of the inherited degree-4 construction (BoundedDegreeConcurrenceUniversality) remains unaudited; see that package's own correction note.
