@@ -1,0 +1,9 @@
+Add ConfinementAndTheConcurrenceWall: the concurrence wall is the confinement threshold
+
+Point-degree <= 2 schemes are realisable in every infinite projective plane iff
+they are partial linear spaces. In open (free) planes realisability is the
+3-core test at every degree, linear time, and no (n_3) configuration embeds;
+in P^2(K) exact degree 3 is equivalent to Th_E(K). Pappus scheme with a short
+axis: open, unrealisable in every Pappian plane.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
