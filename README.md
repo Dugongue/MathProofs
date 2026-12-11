@@ -2065,3 +2065,8 @@ Because passive optics conserves photon number, simulations only need the n-phot
 <!-- qiao-zhang-transporter-consequences:start -->
 - [QiaoZhangTransporterConsequences](QiaoZhangTransporterConsequences/) — What the claimed Qiao–Zhang theorems (manuscript Nov 2026: Cayley-table group isomorphism in poly(N); 3-tensor transporter within any generator-given subgroup in q^{O(n)}) imply for graph, group and tensor isomorphism: GI ≤_p GpI-Table ⟺ GI ∈ P; |Aut T|, orbit sizes and transporter counts in deterministic q^{O(n)} (Schreier–Sims on q^{O(n)} points); TI_SL, TI_O, TI_Sp and monomial TI in q^{O(n)}; inherited algorithms for bilinear-system instance equivalence; a list of earlier results that are untouched. Conditional on the unrefereed manuscript. Informal, not independently audited.
 <!-- qiao-zhang-transporter-consequences:end -->
+
+
+<!-- pinned-system-equivalence-is-tensor-isomorphism:start -->
+- **[Pinned system equivalence is tensor isomorphism](PinnedSystemEquivalenceIsTensorIsomorphism/README.md)** — Informal proofs that linear equivalence of bilinear systems with right-hand sides is 3-TI-complete over every field with the number of right-hand-side columns in the input, closing the open case of BilinearSystemInstanceEquivalence with a polynomial rank-window gadget. The same holds for quadratic systems with constants, using odd block sizes to absorb the scalar. For alternating systems (class-2 groups with marked commutator elements) it holds up to a common scalar; the exact alternating version is left open.
+<!-- pinned-system-equivalence-is-tensor-isomorphism:end -->

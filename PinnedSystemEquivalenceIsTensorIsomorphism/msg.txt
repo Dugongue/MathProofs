@@ -1,0 +1,3 @@
+Add PinnedSystemEquivalenceIsTensorIsomorphism: pinned bilinear and quadratic system equivalence is 3-TI-complete with unbounded right-hand sides
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
