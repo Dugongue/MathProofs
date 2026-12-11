@@ -1,6 +1,6 @@
 # Twelve open problems through the Σ¹₁ compiler: index
 
-**Status: informal, not independently audited.** This is an index of fourteen packages that test, problem by problem, a proposed method for twelve famous problems:
+**Status: informal, not independently audited.** This is an index of twelve packages that test, problem by problem, a proposed method for twelve famous problems:
 
 1. extract the infinite existential witness, ∃f ∈ ℕ^ℕ ∀n R(f, n);
 2. compile R into Diophantine equations over a Σ¹₁-complete ring (entire functions on ℂ² with z_j and e^{2πiz_j}, from D. Ganz, Hexagon 2612.00734; big Witt vectors with Frobenius/Verschiebung; sequence rings);
