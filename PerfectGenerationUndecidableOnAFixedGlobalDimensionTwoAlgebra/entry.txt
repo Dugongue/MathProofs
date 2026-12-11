@@ -1,0 +1,1 @@
+- [PerfectGenerationUndecidableOnAFixedGlobalDimensionTwoAlgebra](PerfectGenerationUndecidableOnAFixedGlobalDimensionTwoAlgebra/) — On one fixed three-vertex algebra of global dimension two, whether a two-term perfect complex classically generates per (equivalently, whether a universal localization is zero) is undecidable, Σ⁰₁-complete for suitable G.

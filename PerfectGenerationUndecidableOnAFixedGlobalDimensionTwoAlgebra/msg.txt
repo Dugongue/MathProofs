@@ -1,0 +1,5 @@
+Add PerfectGenerationUndecidableOnAFixedGlobalDimensionTwoAlgebra: classical generation of per undecidable on a fixed gl.dim-2 algebra
+
+Uses the universal-localization mechanism of the telescope counterexample (Hexagon 2612.00431) and Neeman-Ranicki-Schofield: triviality of a localization equals derived generation, and the word problem of a group reduces to it on one fixed three-vertex algebra.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

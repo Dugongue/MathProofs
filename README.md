@@ -2982,3 +2982,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- manin-programme-cross-field-equivalences-index:start -->
 - [ManinProgrammeCrossFieldEquivalencesIndex](ManinProgrammeCrossFieldEquivalencesIndex/) — ranked index of six cross-field equivalences: commutator decidability = cubic Dehn function, Manin 7.2 decidability = stability = NIP, countdown hardness = real holomorphy radical zero
 <!-- manin-programme-cross-field-equivalences-index:end -->
+
+
+<!-- perfect-generation-undecidable-on-afixed-global-dimension-two-algebra:start -->
+- [PerfectGenerationUndecidableOnAFixedGlobalDimensionTwoAlgebra](PerfectGenerationUndecidableOnAFixedGlobalDimensionTwoAlgebra/) — On one fixed three-vertex algebra of global dimension two, whether a two-term perfect complex classically generates per (equivalently, whether a universal localization is zero) is undecidable, Σ⁰₁-complete for suitable G.
+<!-- perfect-generation-undecidable-on-afixed-global-dimension-two-algebra:end -->
