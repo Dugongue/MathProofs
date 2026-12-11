@@ -1,0 +1,3 @@
+Add HodgeComputerProgrammeAuditAndMap: audit of the hodge.computer sextics programme and Lean GHC statement
+
+Maps the proved locus of the hodge.computer generalized Hodge programme for involution-invariant sextic fourfolds, checks B. Diamond's certificate equivalence (arXiv 2603.29157), strictification, the generic support criterion and specialization, and audits the Lean statement's paper equivalence (three minor repairable gaps, no truth-value change). New corollaries: single-certificate reduction, all-or-nothing support, and a rational-singularities no-go. Written analysis, not independently audited; the general case remains open.

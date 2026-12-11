@@ -1754,3 +1754,8 @@ The degree-four construction is not formalised. It enters as an explicit hypothe
 <!-- general-even-sextic-support-reductions:start -->
 - [GeneralEvenSexticSupportReductions](GeneralEvenSexticSupportReductions/) — Divisor support for the general even sextic fourfold (hodge.computer problem): support everywhere ⟺ a certificate-degree bound on any Zariski-dense set; unions of proved families and uniform quadric-net/4+2/3+3 mechanisms KILLED; obstruction formula N_φ ≅ K_Ẽ for immersed threefold supports (invariant classes never obstruct at first order); new bound Σh^{1,1} ≥ 867; single-point semiregular reduction (conditional). Informal, not independently audited; general case open.
 <!-- general-even-sextic-support-reductions:end -->
+
+
+<!-- hodge-computer-programme-audit-and-map:start -->
+- [HodgeComputerProgrammeAuditAndMap](HodgeComputerProgrammeAuditAndMap/) — Audit and map of the hodge.computer even-sextic GHC programme and its Lean GHC statement: Diamond's equivalence, strictification, the generic criterion and specialization checked correct; proved locus at most 127 of 235 dimensions; Diamond's Waring-rank-3 case lies inside their order-three family; new: all-or-nothing support at a very general sextic, and rational singularities can never support (singularities must contribute ≥ 208 two-forms); the Lean statements have the right truth values, with three minor repairable gaps in the equivalence write-up. Informal, not independently audited.
+<!-- hodge-computer-programme-audit-and-map:end -->
