@@ -1,5 +1,7 @@
 # Triple-point slicewise realisability: the number of concurrence points carries all the arithmetic
 
+> **Correction 2026-12-10:** see [CORRECTIONS.md](CORRECTIONS.md). Theorem C(i) stands; a remark about τ = 7 is corrected.
+
 **Status: informal, not independently audited.** All results unconditional; the
 undecidability over `ℚ` is stated in equivalence form with `H10(ℚ)`, which is undecidable by
 Bhargava–Burungale (`ℤ` is Diophantine in `ℚ`, arXiv:2611.16130).
