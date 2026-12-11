@@ -2345,3 +2345,8 @@ Because passive optics conserves photon number, simulations only need the n-phot
 <!-- complex-multiple-reachability-ignores-modulus-rank:start -->
 - [ComplexMultipleReachabilityIgnoresModulusRank](ComplexMultipleReachabilityIgnoresModulusRank/) — Over C with constructible data, multiple reachability for diagonalizable M is decidable at every modulus rank (visit tuples form a computable Presburger set; under the announced effective Subspace, unconditional at multiplicative rank 1), while real algebraic data are as hard as semialgebraic: Goel's rank wall (Hexagon 2612.00955) is real-closed. Also: algebraic targets saturate (MR_m = MR_inf beyond an explicit m_0, unconditionally), undecidability whenever the invertible part is non-diagonalizable, and one fixed matrix and algebraic target whose answer sets run through all c.e. sets.
 <!-- complex-multiple-reachability-ignores-modulus-rank:end -->
+
+
+<!-- padic-multiple-reachability-meets-four-exponentials:start -->
+- [PadicMultipleReachabilityMeetsFourExponentials](PadicMultipleReachabilityMeetsFourExponentials/) — Over Q_p the modulus rank of Goel (Hexagon 2612.00955) is always at most 1, yet the problem is harder: for M = diag(u_1, u_2), one rational starting point and one open target, reachability is equivalent to non-vanishing of the 2x2 determinant log_p a log_p u_2 - log_p b log_p u_1 (decidable under the p-adic Four Exponentials Conjecture). Unconditional decidability of OMR_m, MR_m, MR_inf for unit spectrum of p-adic log rank at most 1.
+<!-- padic-multiple-reachability-meets-four-exponentials:end -->

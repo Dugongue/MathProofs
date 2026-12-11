@@ -1,0 +1,14 @@
+Add PadicMultipleReachabilityMeetsFourExponentials
+
+Multiple reachability (Goel, Hexagon 2612.00955) over Q_p with p-adic
+semialgebraic data. The p-adic modulus rank is always <= 1, but the
+closure of a unit orbit is a one-parameter analytic group, so density
+fails. Theorem A: for diag(u_1, u_2), a one-point source and an open
+target, every visit count is equivalent to non-vanishing of a 2x2
+determinant of p-adic logarithms; decidable under the p-adic Four
+Exponentials Conjecture. Theorem B: unit spectrum of p-adic log rank
+<= 1 is decidable unconditionally for every m (one-base exponential
+equations via Liouville and Kronecker). Theorem C: MR_inf in the same
+class. Informal, not independently audited.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
