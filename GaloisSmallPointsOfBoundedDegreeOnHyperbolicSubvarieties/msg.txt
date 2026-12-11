@@ -1,0 +1,10 @@
+Add GaloisSmallPointsOfBoundedDegreeOnHyperbolicSubvarieties
+
+Given announced statements 31 (height gap + torsion) and 23 jointly:
+bounded-degree points of a pointed curve within canonical distance
+1/(4B_m) of the division hull of J(K) are at most ack(11,g+d+5) + 2M_m^{2g},
+rank- and height-free. With 28 instead of 23: same on hyperbolic
+subvarieties of abelian varieties. Honest comparison with unconditional
+uniform Bogomolov and rank-dependent Mordell-Lang plus Bogomolov.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

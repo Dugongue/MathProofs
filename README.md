@@ -2803,3 +2803,8 @@ A topological test of the full-gate law. For a closed oriented 3-manifold M, pre
 <!-- pure-pairs-are-equivalent-to-log-rank:start -->
 - [PurePairsAreEquivalentToLogRank](PurePairsAreEquivalentToLogRank/) — pure pairs of size n·2^{−polylog r} in rank-r graphs are equivalent to the log-rank conjecture, via a splitting law (rank additive over anticomplete pairs, clique number over complete pairs); every spectral colouring bound is capped at the rank
 <!-- pure-pairs-are-equivalent-to-log-rank:end -->
+
+
+<!-- galois-small-points-of-bounded-degree-on-hyperbolic-subvarieties:start -->
+- [GaloisSmallPointsOfBoundedDegreeOnHyperbolicSubvarieties](GaloisSmallPointsOfBoundedDegreeOnHyperbolicSubvarieties/): given the announced Lang-Silverman height gap (31, which also bounds torsion) jointly with the announced uniform Mordell count (23), the points of degree <= m on a pointed genus-g curve that lie within canonical-height distance 1/(4B_m) of the division hull of J(K) number at most ack(11, g+d+5) + 2M_m^{2g}, independent of the Mordell-Weil rank and of all heights (B_m = (2d m!)^{ack(32,g)}, M_m = lcm up to B_m). With uniform Bombieri-Lang (28) instead of 23 the same holds on every subvariety of an abelian variety containing no abelian translate. A rank-free, bounded-degree form of Poonen's Mordell-Lang plus Bogomolov; the Bogomolov part alone is weaker than the known unconditional uniform results. Informal, not independently audited.
+<!-- galois-small-points-of-bounded-degree-on-hyperbolic-subvarieties:end -->
