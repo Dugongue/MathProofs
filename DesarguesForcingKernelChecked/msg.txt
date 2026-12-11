@@ -1,0 +1,9 @@
+Add DesarguesForcingKernelChecked: Lean proof of Desargues forcing and the T_F reduction
+
+Kernel-checked (no sorry, no new axioms): gadget soundness over every
+field; generic completion over every infinite field in every
+characteristic, for all gadgets at once; virtual-line chaining; soundness
+and completeness of S_F -> T_F with the degree-four construction stated
+as an explicit hypothesis.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

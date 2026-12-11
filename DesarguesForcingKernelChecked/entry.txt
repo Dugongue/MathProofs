@@ -1,0 +1,7 @@
+**DesarguesForcingKernelChecked**: a Lean 4 and Mathlib formalisation of Desargues forcing (DesarguesForcingAndTheConcurrenceWallAtThree). It kernel-checks the following, with no sorry and no new axioms:
+- the gadget soundness (nine declared lines force X, Y, Z collinear) over every field;
+- the generic completion over every infinite field, in every characteristic, simultaneously for any number of gadgets;
+- the chaining into virtual lines;
+- the soundness and completeness of the passage from the degree-four scheme S_F to the rank-3 scheme T_F.
+
+The degree-four construction is not formalised. It enters as an explicit hypothesis Prop (completeness, and weak soundness).

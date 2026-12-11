@@ -1623,3 +1623,14 @@ Index of ten law packages on how the structure of operations fixes decidability 
 <!-- existential-theories-as-ages-and-the-limits-of-walls:start -->
 **ExistentialTheoriesAsAgesAndTheLimitsOfWalls** — Faithful realisability in a geometry is membership in its age. So the right target of "realisability ≡ existential theory" is the conjunctive existential theory: it equals the full one for fields, but not for pure sets or (ℤ,+). Universal facts: degree-one ages are always decidable (Dickson), and a copy gadget always gives a wall ≤ 3. Limits: a trivial strongly minimal union of cycles has a Σ⁰₁-complete age at degree 2 and interprets no group, so the converse fails. Locally modular structures (ℤ,+) have polynomial conjunctive theories, so there is no wall. Finite structures with at least 3 elements are NP-complete through colouring, with wall 4 for the pure 3-set. At full first-order level, Σ_n incidence sentences of P²(K) are equivalent to Σ_n sentences of K, and are Σ⁰_n-complete over ℚ. Zilber's trichotomy predicts the mechanism of hardness, not the value of the wall. Informal, not independently audited.
 <!-- existential-theories-as-ages-and-the-limits-of-walls:end -->
+
+
+<!-- desargues-forcing-kernel-checked:start -->
+**DesarguesForcingKernelChecked**: a Lean 4 and Mathlib formalisation of Desargues forcing (DesarguesForcingAndTheConcurrenceWallAtThree). It kernel-checks the following, with no sorry and no new axioms:
+- the gadget soundness (nine declared lines force X, Y, Z collinear) over every field;
+- the generic completion over every infinite field, in every characteristic, simultaneously for any number of gadgets;
+- the chaining into virtual lines;
+- the soundness and completeness of the passage from the degree-four scheme S_F to the rank-3 scheme T_F.
+
+The degree-four construction is not formalised. It enters as an explicit hypothesis Prop (completeness, and weak soundness).
+<!-- desargues-forcing-kernel-checked:end -->
