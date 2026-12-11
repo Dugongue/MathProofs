@@ -1,0 +1,7 @@
+Add NormalMooreSpaceConjectureIsNotAProjectiveStatement
+
+CH-sensitivity barrier (sigma-closed collapse), NMSC and separable NMSC not
+equivalent to any L(R) statement, Q-set cardinality lemma, absoluteness of
+compiled systems, projective Ramsey placement.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
