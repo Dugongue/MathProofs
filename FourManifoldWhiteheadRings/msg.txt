@@ -1,0 +1,5 @@
+Add FourManifoldWhiteheadRings: Poincare duality and ring-valued Whitehead pairings
+
+Top-degree relations force the first Whitehead pairing to be a quotient by one tensor; b_2 = 2 four-manifolds give exactly Z[i], Z x Z, Z[C_2]; CP2#CP2 does not generalise to other number rings within highly connected manifolds (Manin, Section 8, Remark 7.11).
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
