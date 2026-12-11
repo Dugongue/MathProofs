@@ -1659,3 +1659,8 @@ The degree-four construction is not formalised. It enters as an explicit hypothe
 <!-- oriented-concurrence-walls-at-zero-and-three:start -->
 **OrientedConcurrenceWallsAtZeroAndThree** — Ordered-field analogue of the Desargues concurrence wall. For oriented point–line schemes (incidences plus orientation signs of point triples), point-degree ≤ 2 gives the same set of realisable schemes over every ordered field: an open-sentence transfer reduces it to ℝ. That set is ∃ℝ-complete already with no lines (simple order types). Point-degree 3 is uniformly equivalent to Th_∃⁰(K,<), using Desargues forcing plus a one-point orientation pin for positivity. So the wall splits: open fragment at 0 (at 2 for betweenness data), equational fragment at 3. Over ℚ: decidable at Δ ≤ 2, Σ⁰₁-complete at Δ = 3. Informal, not independently audited.
 <!-- oriented-concurrence-walls-at-zero-and-three:end -->
+
+
+<!-- valued-concurrence-wall-and-neighbour-forcing:start -->
+**ValuedConcurrenceWallAndNeighbourForcing** — Valued-field analogue of the Desargues concurrence wall. Decorate point–line schemes with the Hjelmslev–Klingenberg neighbour relation (same reduction mod the maximal ideal). For every nontrivially valued field, point-degree-3 realisability is uniformly equivalent to Th_∃⁰(K,O). The pin: frame values lie in O exactly when one neighbour relation fails, given three non-neighbour frame points. Point-degree ≤ 2 sees only the completion. So over (ℚ,v_p) it is decidable (equal to ℚ_p) while point-degree 3 is Σ⁰₁-complete; over F_q((t)) every degree is decidable (Anscombe–Fehm). Informal, not independently audited.
+<!-- valued-concurrence-wall-and-neighbour-forcing:end -->

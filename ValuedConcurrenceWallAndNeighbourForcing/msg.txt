@@ -1,0 +1,8 @@
+Add ValuedConcurrenceWallAndNeighbourForcing
+
+Valued fields: point-line schemes with neighbour (same-reduction) data.
+Point-degree 3 is uniformly equivalent to the existential theory of (K,O);
+point-degree <= 2 is invariant under dense extensions, so (Q,v_p) agrees with
+Q_p below the wall and differs at it. Informal, not independently audited.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
