@@ -1,0 +1,12 @@
+Add WordEquationsWithLengthConstraintsRealizeEveryEnumerableSet
+
+From Gambhir's value-preserving reductions (arXiv 2612.13897): DPRM for
+strings (length projections of word equations with length equalities are
+exactly the c.e. sets, one equation suffices), a fixed Sigma^0_1-complete
+instance with one varying length constant, non-definability of length
+abstractions, undecidability for free groups with positivity plus one
+exponent-sum read-out and for non-commutative trace monoids with one
+letter-count read-out, and a criterion for the open rank-one group cell.
+Informal, not independently audited; modulo 2612.13897.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
