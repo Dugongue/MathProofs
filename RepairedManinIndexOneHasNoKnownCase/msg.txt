@@ -1,0 +1,5 @@
+Add RepairedManinIndexOneHasNoKnownCase: repaired Manin in index one reduces to Manin for cubic surfaces; no known case
+
+Index-one reductions (lines removable, rho = 1 for n >= 4, only the circle method applies), cubic-surface exponent rigidity, and the weak form implying an open linear-growth bound; literature status December 2026.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

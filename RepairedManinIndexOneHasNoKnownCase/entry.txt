@@ -1,0 +1,1 @@
+- [RepairedManinIndexOneHasNoKnownCase](RepairedManinIndexOneHasNoKnownCase/) — Repaired Manin statement in index one: lines are removable, the cubic-surface exponent is independent of the open set, ρ-free is no easier, and no smooth index-one case is known.

@@ -3327,3 +3327,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- laurent-series-decidability-entry-under-each-reading:start -->
 - [LaurentSeriesDecidabilityEntryUnderEachReading](LaurentSeriesDecidabilityEntryUnderEachReading/) — Typecheck and reductions for "Laurent series over Z_p": Z_p((t)) is not a field, the ring Z_p((t)) and the Cohen field of F_p((t)) are at least as hard as F_p((t)) (the Cohen field exactly as hard), Q_p((t)) is decidable with and without t; F_p((t)) itself stays open.
 <!-- laurent-series-decidability-entry-under-each-reading:end -->
+
+
+<!-- repaired-manin-index-one-has-no-known-case:start -->
+- [RepairedManinIndexOneHasNoKnownCase](RepairedManinIndexOneHasNoKnownCase/) — Repaired Manin statement in index one: lines are removable, the cubic-surface exponent is independent of the open set, ρ-free is no easier, and no smooth index-one case is known.
+<!-- repaired-manin-index-one-has-no-known-case:end -->
