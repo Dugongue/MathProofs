@@ -1,0 +1,5 @@
+Add ThreeTermExponentialUnitSystemsAreNPCompleteWhenSixIsAUnit
+
+ELE at length 3: NP-hard when 6 is a unit or zeta_3 in O (unconditional), NP-complete given announced statement 13; P when O^x = {+-1}; length 2 in P.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
