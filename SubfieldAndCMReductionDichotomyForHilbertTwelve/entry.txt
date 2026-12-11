@@ -1,0 +1,1 @@
+- [SubfieldAndCMReductionDichotomyForHilbertTwelve](SubfieldAndCMReductionDichotomyForHilbertTwelve/) — CM theory plus all proper subfields give K^ab up to finite exponent iff a permutation-module deficiency d(K) vanishes; otherwise the residue has infinite l-rank for every l (complex cubics: d = 2).

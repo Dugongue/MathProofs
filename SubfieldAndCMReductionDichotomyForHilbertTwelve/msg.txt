@@ -1,0 +1,8 @@
+Add SubfieldAndCMReductionDichotomyForHilbertTwelve: reduction of K^ab to CM and subfields, exact criterion
+
+Gal(K^ab / K K_cm^CM prod K_0^ab) has finite exponent iff d(K) = 0 (a rational
+permutation-module identity); if d(K) >= 1 it has infinite l-rank for every l.
+CM fields: d = 0. Complex cubic and primitive non-totally-real fields: d = n-1.
+Q(2^(1/3), zeta_3) has d = 0. Written proof, not audited.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
