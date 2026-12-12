@@ -5674,3 +5674,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- tensor-geometry-pathpricing:start -->
 - [Exact capacities on a three-site tensor path](Mathproof/TensorGeometry/PathPricing.lean). Over any field, the two endpoint flattening ranks give simultaneously minimal wire dimensions. Lean proves necessity and sufficiency and constructs a core by sampling the same rectangle in every slice.
 <!-- tensor-geometry-pathpricing:end -->
+
+
+<!-- special-linear-tensor-transport-pointcost:start -->
+- [Finite-point character tests near the minimum degree](SpecialLinearTensorTransport/PointCost.md) — A finite-field degree obstruction in odd characteristic and a circuit transfer in characteristic two under a bound on repeated variables. Informal proof over fixed finite fields. The unrestricted reduction remains open.
+<!-- special-linear-tensor-transport-pointcost:end -->
