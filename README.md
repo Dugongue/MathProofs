@@ -6323,3 +6323,10 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 
 [Lean proof](Mathproof/MatchingSynthesisPrime.lean) · For any prime field, three tags may jointly choose a system of polynomial equations. If their total weighted degree is at most the sum of the coordinate weights and their common zeros on three lists occur exactly on the diagonal, the matching size satisfies a product bound with a single factor for the tag alphabet. The theorem allows different weights for each coordinate and different equations for each triple of tags.
 <!-- matchingsynthesisprime:end -->
+
+
+<!-- degreesynthesisspan:start -->
+### Compatible degrees on integral spans
+
+[Lean proof](Mathproof/DegreeSynthesisSpan.lean) · For any family of diagonal zeros of an integral bilinear map, the linear degrees attained on its span are exactly those admitting compatible modular zeros with representatives in the span of that exact degree. For example, degrees 6, 10 and 15 suffice for degree 1 even though no two are coprime. The representatives may vary with the modulus.
+<!-- degreesynthesisspan:end -->
