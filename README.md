@@ -5532,3 +5532,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- proof-cosetcoversonabeliantorsors:start -->
 - [Computing bounded coset covers on abelian torsors](CosetCoversOnAbelianTorsors/README.md) — Under effective truncated Vojta, construct covers with bounded degrees and linear height estimates without choosing a rational origin or computing ranks. Conditional written proof.
 <!-- proof-cosetcoversonabeliantorsors:end -->
+
+
+<!-- proof-interleavedexponentialsandoddroots:start -->
+- [Identity testing with interleaved exponentials and odd roots](InterleavedExponentialsAndOddRoots/README.md) — Under Schanuel, zero testing with arbitrary sharing and nesting is in coRP. The algebraic constant-relation case is unconditional. Written proof.
+<!-- proof-interleavedexponentialsandoddroots:end -->
