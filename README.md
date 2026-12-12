@@ -6004,7 +6004,7 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 
 
 <!-- manin-arithmetic-readings:start -->
-- **Bilinear arithmetic and the Manin programme** — [Rank two, tropical feasibility and sparse recovery](ManinArithmetic/FormsAndValuations.md) · [One exceptional denominator and map extension](ManinArithmetic/OneDenominator.md). Written proofs.
+- **Bilinear arithmetic and the Manin programme** — [Rank two, tropical feasibility and sparse recovery](ManinArithmetic/FormsAndValuations.md) · [One exceptional denominator and map extension](ManinArithmetic/OneDenominator.md) · [One congruence on a fixed rational variety](ManinArithmetic/FixedOpen.md). Written proofs.
 <!-- manin-arithmetic-readings:end -->
 
 
