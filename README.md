@@ -6006,3 +6006,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- manin-arithmetic-readings:start -->
 - **Bilinear arithmetic and the Manin programme** — [Rank two, tropical feasibility and sparse recovery](ManinArithmetic/FormsAndValuations.md). Written proofs.
 <!-- manin-arithmetic-readings:end -->
+
+
+<!-- special-linear-tensor-transport-twosocle:start -->
+- [A two-dimensional socle already retains the full determinant problem](SpecialLinearTensorTransport/TwoSocle.md) — Minimum border rank with the third maximum contraction rank within any fixed positive power of full, and a positive characteristic-two endpoint at full contraction ranks. Informal proof over fixed finite fields. The unrestricted reduction remains open.
+<!-- special-linear-tensor-transport-twosocle:end -->
