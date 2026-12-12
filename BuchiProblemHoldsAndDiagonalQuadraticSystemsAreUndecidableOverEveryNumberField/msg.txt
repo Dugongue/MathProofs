@@ -1,0 +1,8 @@
+Add BuchiProblemHoldsAndDiagonalQuadraticSystemsAreUndecidableOverEveryNumberField: Büchi's problem solved; diagonal quadratic systems undecidable over every number field
+
+Büchi's problem (Wikipedia unsolved list) holds with explicit length, uniformly over number fields
+of bounded degree, from Vojta's reduction and the uniform Bombieri-Lang statement of Alpöge et al.
+Combined with H10 over every number field and every ring of integers, Büchi's corollary on
+diagonal quadratic systems now holds for every number field.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

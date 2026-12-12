@@ -1,0 +1,1 @@
+- [BuchiProblemHoldsAndDiagonalQuadraticSystemsAreUndecidableOverEveryNumberField](BuchiProblemHoldsAndDiagonalQuadraticSystemsAreUndecidableOverEveryNumberField/) — Büchi's problem holds with M = ack(23,9)+8, and diagonal quadratic systems are undecidable over every number field.

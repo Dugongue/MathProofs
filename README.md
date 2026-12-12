@@ -3977,3 +3977,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- buchi-problem-is-solved-and-addition-with-squares-is-undecidable-over-every-subring-of-every-number-field:start -->
 - [BuchiProblemIsSolvedAndAdditionWithSquaresIsUndecidableOverEverySubringOfEveryNumberField](BuchiProblemIsSolvedAndAdditionWithSquaresIsUndecidableOverEverySubringOfEveryNumberField/) — Büchi's problem has a yes answer with an explicit length, uniformly over number fields of bounded degree; addition with squares is positive-existentially undecidable over every subring of every number field.
 <!-- buchi-problem-is-solved-and-addition-with-squares-is-undecidable-over-every-subring-of-every-number-field:end -->
+
+
+<!-- buchi-problem-holds-and-diagonal-quadratic-systems-are-undecidable-over-every-number-field:start -->
+- [BuchiProblemHoldsAndDiagonalQuadraticSystemsAreUndecidableOverEveryNumberField](BuchiProblemHoldsAndDiagonalQuadraticSystemsAreUndecidableOverEveryNumberField/) — Büchi's problem holds with M = ack(23,9)+8, and diagonal quadratic systems are undecidable over every number field.
+<!-- buchi-problem-holds-and-diagonal-quadratic-systems-are-undecidable-over-every-number-field:end -->
