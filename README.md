@@ -6061,3 +6061,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- unit-paths-for-independent-quadratic-product-cells:start -->
 - [Writing products by unit steps](ManinProductEdit/ManinProductEdit.lean). The equation $xy-z+(z+h)(y+w)=0$ allows a path from zero to $(x,y,xy,-xy,-y)$ for any integers $x,y$. Steps change one coordinate by one. The proof extends to any finite array of independent equations, so all the products in a gate system can be prepared before imposing linear wiring constraints. Lean 4.33.
 <!-- unit-paths-for-independent-quadratic-product-cells:end -->
+
+
+<!-- tensor-geometry-extremalunitriangular:start -->
+- [Multiplicative matchings in binary unitriangular groups](Mathproof/TensorGeometry/ExtremalUnitriangular.lean). Lean bounds tricolored multiplicative matchings for every monotone integer placement of the ordered matrix indices. Each strict upper entry contributes according to the distance between its indices.
+<!-- tensor-geometry-extremalunitriangular:end -->
