@@ -5746,3 +5746,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- tensor-geometry-arithmeticmodifiedwire:start -->
 - [Exact error for modified integral wires](Mathproof/TensorGeometry/ArithmeticModifiedWire.lean). Suppose $M$ differs from $I_n$ in at most $r$ rows or at most $r$ columns, and $q>1$ does not divide its determinant. Lean proves the minimum squared Frobenius norm of $M-A-qG$ for integral matrices with $\operatorname{rank}(A)\le r$ is $\max(n-r,0)$.
 <!-- tensor-geometry-arithmeticmodifiedwire:end -->
+
+
+<!-- tensor-geometry-mirroredpaths:start -->
+- [A matching midpoint rate for mirrored sums of paths](Mathproof/TensorGeometry/MirroredPaths.lean). For wire dimensions $(a_i,b_i)$ indexed by $I$, set $P=\sum_i\sqrt{a_i b_i}$. In the expansion of $n$ copies paired with $n$ reflected copies, Lean proves the optimal shared-label size lies between $P^{2n}/(n+1)^{|I|}$ and $P^{2n}$. Equal letter counts give the lower estimate.
+<!-- tensor-geometry-mirroredpaths:end -->
