@@ -1,0 +1,5 @@
+Add AnisotropicUnitaryGroupsAndNormOneGroupsOfEvenDegreeDivisionAlgebrasHaveUndecidableExistentialTheoryOverEveryNumberField: even-degree SL_1(D), anisotropic U(h)/SU(h), type C
+
+Quaternion sandwich lemma: a group mapping to (Q_0 tensor M)^x, containing SL_1(Q_0)(K), normalising Q_0 and detecting commuting, has H10(K) <=_m its existential theory (K-rational axes from (S2); trace/norm soundness; witnesses in SL_1(Q_0)). Applies to SL_1(D), D^x for deg D even (centraliser of a half-degree subfield), U(h), SU(h) anisotropic hermitian over L/K of every dim >= 2, quaternionic unitary groups. With (Z Diophantine in every number field): Sigma^0_1-complete. Open: odd degree, SU(D,tau) odd prime degree, DP.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

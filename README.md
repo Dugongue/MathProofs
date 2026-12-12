@@ -3732,3 +3732,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- hilbert-tenth-over-number-fields-lean-round-five-seven-inputs:start -->
 - [HilbertTenthOverNumberFieldsLeanRoundFiveSevenInputs](HilbertTenthOverNumberFieldsLeanRoundFiveSevenInputs/) — Lean: H10 undecidable over every number field from Alpöge's announced abc plus seven named inputs (three textbook, four deep external); Definition 3.11 coding, unit adjustment, Lemma A.3 set-up, ℤ[ζ₃] rank one now proved (partial formalization, supersedes earlier versions)
 <!-- hilbert-tenth-over-number-fields-lean-round-five-seven-inputs:end -->
+
+
+<!-- anisotropic-unitary-groups-and-norm-one-groups-of-even-degree-division-algebras-have-undecidable-existential-theory-over-every-number-field:start -->
+- [AnisotropicUnitaryGroupsAndNormOneGroupsOfEvenDegreeDivisionAlgebrasHaveUndecidableExistentialTheoryOverEveryNumberField](AnisotropicUnitaryGroupsAndNormOneGroupsOfEvenDegreeDivisionAlgebrasHaveUndecidableExistentialTheoryOverEveryNumberField/) — A quaternion sandwich lemma makes the existential theory Sigma^0_1-complete for SL_1(D) and D^x with D of even degree, for U(h) and SU(h) of every anisotropic hermitian form over a quadratic extension, and for quaternionic unitary groups, over every number field; odd degree stays open.
+<!-- anisotropic-unitary-groups-and-norm-one-groups-of-even-degree-division-algebras-have-undecidable-existential-theory-over-every-number-field:end -->
