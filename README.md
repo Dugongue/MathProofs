@@ -6740,9 +6740,9 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 
 
 <!-- factorialneighbourcutoff:start -->
-### A cutoff for powerful neighbours of factorials
+### Large factorials and their two neighbours
 
-[Lean proof](Mathproof/FactorialNeighbourCutoff.lean) · Assume the adjacent-integer abc bound of exponent 4/3 with cubed constant at most 2^L. For n > 4608 + L, each of n! − 1 and n! + 1 has a prime factor occurring exactly once. This excludes all perfect powers there. The [recent abc manuscript](https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/README.md) motivates the hypothesis. Determining a usable L and checking the remaining Brocard–Ramanujan range are outside the proof.
+[Mathematical proof](Informal/FactorialNeighbours.md) · Assuming the adjacent-integer abc inequality of exponent 4/3 with cubed constant at most 2^L, each neighbour of n! has a prime divisor occurring exactly once for n > 4608 + L. The finite Brocard–Ramanujan check remains.
 <!-- factorialneighbourcutoff:end -->
 
 
