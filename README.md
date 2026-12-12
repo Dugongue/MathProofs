@@ -4682,3 +4682,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- proof-padicclosureequalityissymbolicdeterminanttesting:start -->
 - [Testing equality of p-adic closure dimensions](PadicClosureEqualityIsSymbolicDeterminantTesting/README.md) — Under homogeneous logarithm independence, equality with the algebraic bound is polynomial-time equivalent to symbolic determinant nonvanishing, even for sparse inputs. Written proof.
 <!-- proof-padicclosureequalityissymbolicdeterminanttesting:end -->
+
+
+<!-- proof-computingabelianperiodideals:start -->
+- [Computing algebraic relations between abelian periods](ComputingAbelianPeriodIdeals/README.md) — Under the period orbit and Mumford–Tate inputs, construct defining ideals for arbitrary finite lists of abelian period matrices. Written proof.
+<!-- proof-computingabelianperiodideals:end -->
