@@ -6444,3 +6444,10 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- special-linear-tensor-transport-probelimit:start -->
 - [Small matrix blocks plus arbitrary small slice rank](SpecialLinearTensorTransport/ProbeLimit.md) — Extrapolating shared probes gives a randomized reduction at logarithmic slice rank distance from bounded matrix blocks. The labels can overlap without restriction. Informal proof over fixed finite fields. The unrestricted reduction remains open.
 <!-- special-linear-tensor-transport-probelimit:end -->
+
+
+<!-- matchingsynthesisgap:start -->
+### Uniform savings in every prime characteristic
+
+[Lean proof](Mathproof/MatchingSynthesisGap.lean) · For any prime p and any strict order with m comparable pairs, the size N of a tricolored multiplicative matching in its matrix pattern satisfies (N/pᵐ)⁶ ≤ (27/32)ᵐ. For extensions of a finite group A by an n-dimensional elementary abelian p-group, (N/(|A|pⁿ))³ ≤ (27/32)ⁿ.
+<!-- matchingsynthesisgap:end -->
