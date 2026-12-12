@@ -5372,3 +5372,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- proof-oraclejumpswithoutnewunitsinzetaalgebras:start -->
 - [Oracle jumps without new units in zeta algebras](OracleJumpsWithoutNewUnitsInZetaAlgebras/README.md) — One fixed integer quartic represents arbitrary oracle jumps in rings with the same rationalization and fraction field, and with only the two trivial units. Conditional written proof.
 <!-- proof-oraclejumpswithoutnewunitsinzetaalgebras:end -->
+
+
+<!-- special-linear-tensor-transport-grouproute:start -->
+- [Quotient tensor transport controlled by the largest composition factor](SpecialLinearTensorTransport/GroupRoute.md) — A reduction to the Qiao and Zhang quotient tensor theorem gives deterministic comparison at logarithmic flag width, with independent enumeration at smaller widths. Informal proof over fixed finite fields. The unrestricted reduction remains open.
+<!-- special-linear-tensor-transport-grouproute:end -->
