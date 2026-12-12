@@ -6733,9 +6733,9 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 
 
 <!-- fewvarquartic:start -->
-### Compressing three integer witnesses into one quartic root
+### How much can one Diophantine witness encode?
 
-[Lean proof](Mathproof/FewVarQuartic.lean) · Two nested square equations and a bilinear divisibility condition with nonzero modulus reduce to one explicit quartic in a single witness. Polynomial shifts exclude spurious integral roots even when a radicand vanishes. This saves two variables for that template. The general threshold in Hilbert's tenth problem remains open.
+[Mathematical proof](Informal/IntegerWitnesses.md) · Two divisibilities with an arbitrary common modulus require two witnesses in the uniform polynomial model. Simultaneous power tests have optimal single-witness degree equal to the product of the exponents. The manuscript includes an explicit quartic and distinguishes the branch separation results of Sun and Xie. The general undecidability threshold remains open.
 <!-- fewvarquartic:end -->
 
 
