@@ -5062,3 +5062,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- special-linear-tensor-transport-residue:start -->
 - [Residual isometries for the pinned comparison](SpecialLinearTensorTransport/Residue.md) — Constructing isometries, counting and controlling all additive and norm determinant images on the semisimple quotient. Informal proof over fixed finite fields. The unrestricted reduction remains open.
 <!-- special-linear-tensor-transport-residue:end -->
+
+
+<!-- special-linear-tensor-transport-constructive:start -->
+- [Constructive comparison on a vanishing triple in odd characteristic](SpecialLinearTensorTransport/Constructive.md) — Deterministic oracle-free search and exact counts for prescribed quotient maps and for small slice rank in odd characteristic. Informal proof over fixed finite fields. The unrestricted reduction remains open.
+<!-- special-linear-tensor-transport-constructive:end -->
