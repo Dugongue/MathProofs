@@ -4937,3 +4937,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- special-linear-tensor-transport-smallslice:start -->
 - [Tensor comparisons from overlapping restrictions of small slice rank](SpecialLinearTensorTransport/SmallSlice.md) — Spanning families with overlaps and arbitrary index permutations suffice under a local logarithmic slice bound. Informal proof over fixed finite fields. The unrestricted reduction remains open.
 <!-- special-linear-tensor-transport-smallslice:end -->
+
+
+<!-- proof-liftingboundedassociatortruncations:start -->
+- [Lifting bounded rational associator truncations](LiftingBoundedAssociatorTruncations/README.md) — Homogeneous corrections preserve the sharper factorial denominator bound, giving rational and local extensions with weak approximation. Written proof.
+<!-- proof-liftingboundedassociatortruncations:end -->
