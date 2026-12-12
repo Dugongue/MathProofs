@@ -4702,3 +4702,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- proof-poonendimensionboundiscomputableforcommutativealgebraicgroups:start -->
 - [Computing the algebraic dimension bound for commutative groups](PoonenDimensionBoundIsComputableForCommutativeAlgebraicGroups/README.md) — Compute the bound of Poonen over the rationals and semidecide equality with the p-adic closure dimension for compact inputs. Written proof.
 <!-- proof-poonendimensionboundiscomputableforcommutativealgebraicgroups:end -->
+
+
+<!-- proof-gapranktwocompletionwithdensehighdegree:start -->
+- [A constant gap for rank-two completion](GapRankTwoCompletionWithDenseHighDegree/README.md) — A loss-preserving reduction gives existential real hardness and forces high algebraic degree at a positive fraction of all matrix entries even with errors. Written proof.
+<!-- proof-gapranktwocompletionwithdensehighdegree:end -->
