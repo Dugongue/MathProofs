@@ -6706,3 +6706,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- tensor-methods-4-20261212:start -->
 - [Two finite poles, entropy returns, local lists and weighted diagonal tensors](TensorMethodsExtensions/README.md). A fixed rational Fuchsian system and a fixed entropy source each have an undecidable return test. Further results give an exact list decoder and a multilinear comparison theorem. Informal proofs with dependencies stated separately.
 <!-- tensor-methods-4-20261212:end -->
+
+
+<!-- tensor-methods-5-20261212:start -->
+- [Two unipotent generators, entropy lattices, rank-one lists and crossing exponents](TensorMethodsIntegerOrbits/README.md). A two-generator orbit encodes integer bilinear constraints. Companion results classify entropy shifts and rank-one lists, and derive a conditional PP-complete threshold. Informal proofs with dependencies stated separately.
+<!-- tensor-methods-5-20261212:end -->
