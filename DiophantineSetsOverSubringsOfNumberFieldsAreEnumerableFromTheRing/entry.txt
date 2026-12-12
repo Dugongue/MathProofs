@@ -1,0 +1,1 @@
+- [DiophantineSetsOverSubringsOfNumberFieldsAreEnumerableFromTheRing](DiophantineSetsOverSubringsOfNumberFieldsAreEnumerableFromTheRing/) — Matiyasevich theorem for every subring R of every number field: Diophantine over R = enumeration reducible to R; HTP(O_{F,S}) is the enumeration jump of S, invariant under base change, with Turing spectrum exactly the cone above 0′.

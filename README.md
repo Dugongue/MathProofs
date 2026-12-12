@@ -3462,3 +3462,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- h10-every-number-field-consequences-index:start -->
 - [H10EveryNumberFieldConsequencesIndex](H10EveryNumberFieldConsequencesIndex/) — Index of thirteen packages propagating "ℤ Diophantine in every number field" (Alpöge et al. confirmed + Bhargava–Burungale) through field laws, Manin 7.2, the Hexagon frontiers and unknown counts.
 <!-- h10-every-number-field-consequences-index:end -->
+
+
+<!-- diophantine-sets-over-subrings-of-number-fields-are-enumerable-from-the-ring:start -->
+- [DiophantineSetsOverSubringsOfNumberFieldsAreEnumerableFromTheRing](DiophantineSetsOverSubringsOfNumberFieldsAreEnumerableFromTheRing/) — Matiyasevich theorem for every subring R of every number field: Diophantine over R = enumeration reducible to R; HTP(O_{F,S}) is the enumeration jump of S, invariant under base change, with Turing spectrum exactly the cone above 0′.
+<!-- diophantine-sets-over-subrings-of-number-fields-are-enumerable-from-the-ring:end -->

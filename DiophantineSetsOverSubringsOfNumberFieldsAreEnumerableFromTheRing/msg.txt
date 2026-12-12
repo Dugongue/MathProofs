@@ -1,0 +1,7 @@
+Add DiophantineSetsOverSubringsOfNumberFieldsAreEnumerableFromTheRing: MRDP for every subring of every number field
+
+X is Diophantine over a subring R of a number field iff X is enumeration reducible to R.
+For rings of S-integers, HTP(O_{F,S}) is computably isomorphic to the enumeration jump of S,
+invariant under base change, with Turing spectrum the cone above 0'. Extends DiophantineSetsOverSubringsOfQ.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
