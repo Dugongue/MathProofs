@@ -3852,3 +3852,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- non-a1-motivic-sections-detect-exactly-the-index:start -->
 - [NonA1MotivicSectionsDetectExactlyTheIndex](NonA1MotivicSectionsDetectExactlyTheIndex/) — Over a field of characteristic 0, a smooth variety's stable structure map splits in MS (equivalently logSH, SH, DM) if and only if its index is 1, so the non-A¹ motivic categories carry no rational-point obstruction beyond the index.
 <!-- non-a1-motivic-sections-detect-exactly-the-index:end -->
+
+
+<!-- class-group-torsion-bounds-make-elliptic-ranks-little-oof-the-log-discriminant-over-every-number-field-but-no-confirmed-statement-bounds-sha:start -->
+- [ClassGroupTorsionBoundsMakeEllipticRanksLittleOOfTheLogDiscriminantOverEveryNumberFieldButNoConfirmedStatementBoundsSha](ClassGroupTorsionBoundsMakeEllipticRanksLittleOOfTheLogDiscriminantOverEveryNumberFieldButNoConfirmedStatementBoundsSha/) — Confirmed class-group 2-torsion bounds give dim Sel^2 and rank E(K) <= eta log N(Delta) + O(log|D_K|) over every number field, and with HeightGap N(Delta)^{o(1)} points of bounded height; an audit of all 41 statements finds nothing on Sha, so the genus-one degree is unchanged.
+<!-- class-group-torsion-bounds-make-elliptic-ranks-little-oof-the-log-discriminant-over-every-number-field-but-no-confirmed-statement-bounds-sha:end -->

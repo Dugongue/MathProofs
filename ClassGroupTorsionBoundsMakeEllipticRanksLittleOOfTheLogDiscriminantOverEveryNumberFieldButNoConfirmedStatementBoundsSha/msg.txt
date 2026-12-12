@@ -1,0 +1,6 @@
+Add ClassGroupTorsionBoundsMakeEllipticRanksLittleOOfTheLogDiscriminantOverEveryNumberFieldButNoConfirmedStatementBoundsSha: ranks o(log disc) over every K, nothing on Sha
+
+x - T descent + confirmed Cl[2] bound: Sel^2 and rank <= eta log N(Delta) + 3 log|D_K| + C;
+HeightGap point counts N(Delta)^{o(1)}; audit of the 41 statements for rank/Selmer/Sha.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
