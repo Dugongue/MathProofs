@@ -1,0 +1,9 @@
+Add BuchiProblemIsSolvedAndAdditionWithSquaresIsUndecidableOverEverySubringOfEveryNumberField: Büchi's problem solved with explicit M
+
+With the uniform Bombieri-Lang statement of Alpoge et al. (Dec 2026) as a theorem
+and Vojta's geometry of the Büchi surfaces, every Büchi sequence of length
+>= ack(23, sigma+1) + 8 over a number field of degree <= sigma is trivial (over Z:
+ack(23, 9) + 8). With the subring-uniform definition of Z, the positive-existential
+theory of (R; 0, 1, +, Sq) is undecidable for every subring R of every number field.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

@@ -3972,3 +3972,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- browkin-brzezinski-nconjecture-holds-for-four-integers:start -->
 - [BrowkinBrzezinskiNConjectureHoldsForFourIntegers](BrowkinBrzezinskiNConjectureHoldsForFourIntegers/) — With Vojta's conjecture a theorem, the n-conjecture holds for n = 4 with the sharp exponent 3: Vojta on the plane gives 1+ε off finitely many curves, and a Wronskian bound e ≤ 3(2g−2+s) caps every exceptional curve.
 <!-- browkin-brzezinski-nconjecture-holds-for-four-integers:end -->
+
+
+<!-- buchi-problem-is-solved-and-addition-with-squares-is-undecidable-over-every-subring-of-every-number-field:start -->
+- [BuchiProblemIsSolvedAndAdditionWithSquaresIsUndecidableOverEverySubringOfEveryNumberField](BuchiProblemIsSolvedAndAdditionWithSquaresIsUndecidableOverEverySubringOfEveryNumberField/) — Büchi's problem has a yes answer with an explicit length, uniformly over number fields of bounded degree; addition with squares is positive-existentially undecidable over every subring of every number field.
+<!-- buchi-problem-is-solved-and-addition-with-squares-is-undecidable-over-every-subring-of-every-number-field:end -->
