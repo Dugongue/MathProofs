@@ -5117,3 +5117,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- effective-requivalence-marked-line-schemes:start -->
 [Effective R Equivalence on Marked Universal Line Schemes](EffectiveREquivalenceMarkedLineSchemes/README.md) proves that removing a positive degree marked divisor from a projective line parameter space makes every R equivalence class a singleton; conditional on OpenAI's Vojta Theorem A from the December release, its S integral K rational marked lines are finite and effectively listable, with the stated abc Theorem B sharpening the height bound. Informal proof with the conditional inputs explicit.
 <!-- effective-requivalence-marked-line-schemes:end -->
+
+
+<!-- solvable-joint-frobenius-marks:start -->
+[Solvable Joint Frobenius Marks](SolvableJointFrobeniusMarks/README.md) gives an informal written proof that labelled nonabelian joint Frobenius tests reconstruct finite G-sets at the subgroup-generator threshold, and that the sharp worst-case common degree over finite solvable groups is the binary product \(\prod_{i=0}^{k}(1+2^i)\); effective prime availability is conditional on the cited Dedekind ERH and its Chebotarev corollary.
+<!-- solvable-joint-frobenius-marks:end -->
