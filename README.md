@@ -5247,3 +5247,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- higher-power-marked-sphere-extensions:start -->
 [Higher Power Marks for Sphere Extensions](HigherPowerMarkedSphereExtensions/README.md) gives an informal, \(abc\)-conditional effective classification for full-rank affine sphere-extension markings by \(q\)-full integers for every fixed \(q\ge3\), with exact relative homotopy multiplicity \(L^r\); under the same conditional input, decision is NP-complete and degree-vector counting is #P-complete, already for one linear top-cell equation and the fixed shift \(2^q-1\), while the topological reduction and hardness are unconditional.
 <!-- higher-power-marked-sphere-extensions:end -->
+
+
+<!-- proof-simultaneousradicaldegreesovermaximalabelianextensions:start -->
+- [Simultaneous radical degrees over maximal abelian extensions](SimultaneousRadicalDegreesOverMaximalAbelianExtensions/README.md) — A single effective threshold and an affine integer matrix determine power relations and Kummer degrees at all exponents for rational functions on a torus orbit. Written proof conditional on effective truncated Vojta.
+<!-- proof-simultaneousradicaldegreesovermaximalabelianextensions:end -->
