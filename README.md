@@ -5866,3 +5866,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- tensor-geometry-pathcapacity:start -->
 - [The exact asymptotic capacity of a finite sum of paths](Mathproof/TensorGeometry/PathCapacity.lean). For positive dimensions $a_i,b_i$, Lean proves the optimal shared-label counts in expanded powers satisfy $\lim_{n\to\infty} Q_n^{1/n}=\min_{0\le t\le1}\sum_i a_i^t b_i^{1-t}$. The proof covers endpoint minimizers.
 <!-- tensor-geometry-pathcapacity:end -->
+
+
+<!-- tensor-geometry-networkcuts:start -->
+- [An exact cut test for line placements of shared labels](Mathproof/TensorGeometry/NetworkCuts.lean). For finitely many nonempty finite hyperedges with real signed weights, the weighted sum of spans is nonnegative for every line placement exactly when all binary cuts have nonnegative crossing weight. Lean proves the integral identity and extracts a violating threshold from any negative placement.
+<!-- tensor-geometry-networkcuts:end -->
