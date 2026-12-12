@@ -4527,3 +4527,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- special-linear-tensor-transport-operators:start -->
 - [Three adjoint algebras and simultaneous tensor determinants](SpecialLinearTensorTransport/Operators.md) — Tests on the input tensors use genuine pair automorphisms to remove inner changes of basis and reduce the remaining small multiplicities to TI. Informal proof over fixed finite fields. The unrestricted reduction remains open.
 <!-- special-linear-tensor-transport-operators:end -->
+
+
+<!-- special-linear-tensor-transport-single:start -->
+- [One tensor comparison for solvable matrix covers](SpecialLinearTensorTransport/Single.md) — A determinant line construction gives a many-one reduction for a polynomial list of joint covering translates. Informal proof over fixed finite fields. The unrestricted reduction remains open.
+<!-- special-linear-tensor-transport-single:end -->
