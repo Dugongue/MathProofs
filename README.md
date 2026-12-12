@@ -4317,3 +4317,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- one-determinant-tensor-transport:start -->
 - [One determinant and the residual special-linear tensor problem](OneDeterminantTensorTransport/README.md) — Informal fixed-field Turing equivalence on a restricted family, a sufficient inverse-equation rank bound, realization of every determinant coset, and exact query counts in a character-only model. The unrestricted reduction remains open.
 <!-- one-determinant-tensor-transport:end -->
+
+
+<!-- manin-ganz-determinant-lifting:start -->
+- [Simultaneous lifting of integral determinant congruences](ManinGanzDecidabilityAndComplexity/ManinRegisterLifting20261212.lean). Lean proves that one modulus depending on the number of vertices and the label bound suffices for positive second coordinates.
+<!-- manin-ganz-determinant-lifting:end -->
