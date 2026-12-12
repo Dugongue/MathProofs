@@ -5649,3 +5649,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- single-bit-reachability-results-for-manin-systems:start -->
 - [Single-bit edits in Manin systems](ManinMaskEdits/ManinMaskEdits.lean). Any two solvable equation masks admit a solvable walk of Hamming length. The same holds for unsolvable masks. Deciding whether every equation can be cleared through solvable masks is undecidable when the reduced adjoint center maps unitally to $\mathbb Z$. In the integer polynomial gate model, switching between two individually feasible output pins while keeping at least one active is recursively enumerable complete. Inspired by the [Myrisiotis edit-graph target](https://github.com/kolinhuang0427/open-math-results/tree/313fcff443d5470f67193aefae7e4f8baecf1ca0/targets/myrisiotis-2611.09020-edit-graph). Lean 4.33 with `Mathproof.ManinKPFinal` and the Hilbert10 development.
 <!-- single-bit-reachability-results-for-manin-systems:end -->
+
+
+<!-- tensor-geometry-extremalexclusion:start -->
+- [Sharp ordered separation with coordinate exclusions](Mathproof/TensorGeometry/ExtremalExclusion.lean). Each word passes its own coordinate tests, which reject every earlier word. With at most $d_i$ forbidden symbols at position $i$, Lean proves the sharp bound $\prod_i(d_i+1)$ by polynomial filters and exhibits a rational grid attaining it. This is a case of the multipartite two-families theorem.
+<!-- tensor-geometry-extremalexclusion:end -->
