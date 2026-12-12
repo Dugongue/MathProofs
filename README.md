@@ -6766,3 +6766,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- tensor-methods-9-20261212:start -->
 - [Sparse matrix universality and binary minimum rank](TensorMethodsR9/README.md). Bounded branching preserves single-corner universality. Other proofs address diagonal completion, entropy slopes and disentanglement for convergent channels. Informal proofs with dependencies stated separately.
 <!-- tensor-methods-9-20261212:end -->
+
+
+<!-- tensor-methods-10-20261212:start -->
+- [Graph diagonal universality and tests at equilibrium](TensorMethodsR10/README.md). Integer diagonal rank feasibility for simple graphs is computably enumerable complete. Two embeddable stochastic matrices give a sharp input degree for one-sided tests. Further notes treat full-rank separability and independent entropy functions at tensor rank two. Informal proofs with dependencies stated separately.
+<!-- tensor-methods-10-20261212:end -->
