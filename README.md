@@ -4192,3 +4192,8 @@ OneFixedBilinearObjectRealisesExactlyNPWhileFixedAffineObjectsAreAutomatic: one 
 <!-- twist-spectra-are-universal-over-every-number-field-for-every-kummer-exponent:start -->
 TwistSpectraAreUniversalOverEveryNumberFieldForEveryKummerExponent: one fixed smooth projective variety over any number field whose mu_l-twists with points realise any c.e. set; local set decidable, gap not c.e.; twists of genus>=2 curves and hereditarily general type varieties decidable; surfaces of general type reduce to ranks of twists of finitely many elliptic curves
 <!-- twist-spectra-are-universal-over-every-number-field-for-every-kummer-exponent:end -->
+
+
+<!-- one-fixed-partial-matrix-and-tensor-are-universal-over-number-rings:start -->
+OneFixedPartialMatrixAndTensorAreUniversalOverNumberRings: one fixed partial matrix (rank 3) and one fixed partial 3-tensor (rank 2), two marked entries, realise every c.e. set over Z, Z[t], O_K, Q, Z[1/m], and O_{K,S} under abc; per-ring threshold table
+<!-- one-fixed-partial-matrix-and-tensor-are-universal-over-number-rings:end -->

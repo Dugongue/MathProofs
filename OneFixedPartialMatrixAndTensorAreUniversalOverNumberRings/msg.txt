@@ -1,0 +1,1 @@
+Add OneFixedPartialMatrixAndTensorAreUniversalOverNumberRings: strong fixed-pattern completion universality uniformly over number rings
