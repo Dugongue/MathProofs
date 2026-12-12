@@ -5507,3 +5507,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- period-filtered-marked-line-sieve:start -->
 [Period Filtered Marked Line Sieve](PeriodFilteredMarkedLineSieve/README.md) gives an informal effective finiteness theorem for Ganz line families carrying Manin--Lens synchronized Frobenius markings and elliptic period observations, under the explicit Mumford--Tate, period-orbit, effective Zilber--Pink, and truncated Vojta inputs; it requires bounded degree, normalized discriminant, and three-mark contact, and the prime-label realization additionally uses Dedekind ERH.
 <!-- period-filtered-marked-line-sieve:end -->
+
+
+<!-- proof-exponentialgermswithoutnumericalschanuel:start -->
+- [Identity testing for nested exponential germs](ExponentialGermsWithoutNumericalSchanuel/README.md) — An unconditional coRP test under the algebraic constant-relation promise, removable under Schanuel. A conditional AM consequence covers generic feasibility and completion. Written proof.
+<!-- proof-exponentialgermswithoutnumericalschanuel:end -->
