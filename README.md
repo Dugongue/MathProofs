@@ -4992,3 +4992,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- proof-monadicdecisionforpolynomiallysampledmixedsignals:start -->
 - [Monadic decision for polynomially sampled real and p-adic signals](MonadicDecisionForPolynomiallySampledMixedSignals/README.md) — Conditional on the stated height, period and exponential inputs, decide automaton acceptance with independent polynomial clocks for real recurrences, abelian translations and local recurrences. Written proof.
 <!-- proof-monadicdecisionforpolynomiallysampledmixedsignals:end -->
+
+
+<!-- proof-polynomialhierarchyforunitsentences:start -->
+- [The polynomial hierarchy in bounded-variable sentences about units](PolynomialHierarchyForUnitSentences/README.md) — With bounded degree, sparsity, variables and primes, conditional upper bounds match unconditional hardness one level below the number of alternating quantifier blocks. Written proof.
+<!-- proof-polynomialhierarchyforunitsentences:end -->
