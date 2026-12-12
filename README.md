@@ -5811,3 +5811,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- tensor-geometry-networkmatching:start -->
 - [A matching and median formula for pair relays](Mathproof/TensorGeometry/NetworkMatching.lean). For any even number of terminals with one relay per pair and a common center, Lean reduces the exact budget test to a minimum perfect matching and a geometric median. A second matching gives a tight lower bound precisely when its metric intervals share a point.
 <!-- tensor-geometry-networkmatching:end -->
+
+
+<!-- fixed-quadratic-images-for-recursively-enumerable-sets:start -->
+- [One fixed quadratic map for each recursively enumerable set](ManinFixedImage/ManinFixedImage.lean). Given any recursively enumerable set $R$ of natural numbers, a single integral quadratic map has $(1,1,n,0)$ in its image exactly for $n\in R$. Its coefficients and dimensions are independent of $n$. Every output with first coordinate at least 2 is attained. The degree set for $Q(x)=d^2(1,1,n,0)$ is all integers for members and all except $\pm1$ otherwise. This strengthens the [varying-map construction](ManinQuadraticRay/ManinQuadraticRay.lean) using Freer’s Hilbert10 and the Manin gate compiler. Lean 4.33 with `Mathproof.ManinKPFreerGateAdapter`.
+<!-- fixed-quadratic-images-for-recursively-enumerable-sets:end -->
