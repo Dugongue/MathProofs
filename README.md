@@ -4847,3 +4847,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- special-linear-tensor-transport-singlerelation:start -->
 - [A single relation for special linear tensor comparison](SpecialLinearTensorTransport/SingleRelation.md) — A constant number of special linear comparisons of multiplication modulo one homogeneous relation suffices for the full special linear problem. Informal proof over fixed finite fields. The unrestricted reduction remains open.
 <!-- special-linear-tensor-transport-singlerelation:end -->
+
+
+<!-- lens-prime-gram:start -->
+[Prime fields and universal count identities](LensPrimeGram/README.md) recovers every rational polynomial identity of a fixed degree among marked line and Manin extension counts over all good finite fields. Conditional on Dedekind ERH, the written proof gives a polynomial prime cutoff, a tolerance for corrupted counts, and a pair of pencils whose finite-field counts agree despite different rational counts.
+<!-- lens-prime-gram:end -->
