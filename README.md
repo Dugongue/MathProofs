@@ -4727,3 +4727,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- tensorallpoints-results:start -->
 - [Simultaneous tensor recovery at every point](TensorAllPoints/README.md). Research drafts on complete pointed records, polynomial-space comparison, finite-field descent and two irreducible operators.
 <!-- tensorallpoints-results:end -->
+
+
+<!-- special-linear-tensor-transport-uniformcovers:start -->
+- [Finite permutation images with determinant values over growing fields](SpecialLinearTensorTransport/UniformCovers.md) — A bounded number of determinant coordinates suffices to combine fixed matching tests by TI queries without factoring the field group order. Informal proof over varying finite fields. The unrestricted reduction remains open.
+<!-- special-linear-tensor-transport-uniformcovers:end -->
