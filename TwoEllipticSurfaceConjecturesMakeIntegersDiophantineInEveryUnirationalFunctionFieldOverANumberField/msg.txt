@@ -1,0 +1,5 @@
+Add TwoEllipticSurfaceConjecturesMakeIntegersDiophantineInEveryUnirationalFunctionFieldOverANumberField: Z Diophantine in F(z_1..z_n) for every number field F under the Garcia-Fritz-Pasten conjectures
+
+Extends Garcia-Fritz-Pasten from Q(z) to every unirational function field over every number field (totally imaginary included), one parameter-free formula per F. Non-constant fibres have finite Mordell-Weil over unirational fields, constants give constant points, Merel bounds torsion; the step from a dense set of constants to Z uses the sandwich lemma and Z Diophantine in every number field instead of Denef's formally real argument. Hypotheses (rank-positivity density over Q, finitely many rational curves on one surface) stated as such.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

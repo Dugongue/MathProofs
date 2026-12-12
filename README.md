@@ -3482,3 +3482,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- number-field-cores-characterise-diophantine-integers-in-characteristic-zero-fields:start -->
 - [NumberFieldCoresCharacteriseDiophantineIntegersInCharacteristicZeroFields](NumberFieldCoresCharacteriseDiophantineIntegersInCharacteristicZeroFields/) — In any field of characteristic 0, Z is Diophantine iff some Diophantine set inside a number field meets N in positive density; Diophantine Z goes down finite extensions, Q(t) is the hardest rational function field, and large (incl. PAC Northcott) fields have no core.
 <!-- number-field-cores-characterise-diophantine-integers-in-characteristic-zero-fields:end -->
+
+
+<!-- two-elliptic-surface-conjectures-make-integers-diophantine-in-every-unirational-function-field-over-anumber-field:start -->
+- [TwoEllipticSurfaceConjecturesMakeIntegersDiophantineInEveryUnirationalFunctionFieldOverANumberField](TwoEllipticSurfaceConjecturesMakeIntegersDiophantineInEveryUnirationalFunctionFieldOverANumberField/) — Under the two Garcia-Fritz–Pasten elliptic-surface conjectures (over Q and C only), one parameter-free formula defines Z in every field between F and F(z_1,...,z_n), for every number field F; unconditionally given the rational-curve finiteness, the positive-rank fibre set over F is Diophantine in all of them.
+<!-- two-elliptic-surface-conjectures-make-integers-diophantine-in-every-unirational-function-field-over-anumber-field:end -->
