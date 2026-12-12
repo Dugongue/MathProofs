@@ -4502,3 +4502,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- portfolio-top-fifty-december-2026:start -->
 - [Top 50 proofs and research results](PortfolioTop50December/README.md). December 12, 2026 assessment with links to proof sources and verification limits.
 <!-- portfolio-top-fifty-december-2026:end -->
+
+
+<!-- tensor-intrinsic-subspaces:start -->
+- [Input-dependent subspaces for tensor search](TensorIntrinsicSubspaces/README.md). Research drafts on faster search for recognized sources over extension fields, deterministic symmetric and cubic comparison, and time-space bounds.
+<!-- tensor-intrinsic-subspaces:end -->
