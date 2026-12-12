@@ -3702,3 +3702,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- points-of-degree-prime-to-pare-hilbert-tenth-over-alarge-sylow-field-and-determine-the-index:start -->
 - [PointsOfDegreePrimeToPAreHilbertTenthOverALargeSylowFieldAndDetermineTheIndex](PointsOfDegreePrimeToPAreHilbertTenthOverALargeSylowFieldAndDetermineTheIndex/) — Closed points of degree prime to p (odd degree for p = 2) are H10 over the Sylow p-field of K, the index of a variety is Turing-equivalent to these H10 problems, and the Sylow fields are large and fail the local-global principle, so Z is not Diophantine in them.
 <!-- points-of-degree-prime-to-pare-hilbert-tenth-over-alarge-sylow-field-and-determine-the-index:end -->
+
+
+<!-- brauer-manin-sufficiency-is-many-one-complete-in-dimension-two-above-the-unknown-count:start -->
+- [BrauerManinSufficiencyIsManyOneCompleteInDimensionTwoAboveTheUnknownCount](BrauerManinSufficiencyIsManyOneCompleteInDimensionTwoAboveTheUnknownCount/) — Over every number field K, whether the Brauer-Manin obstruction explains the absence of rational points on smooth projective varieties is many-one Sigma01-complete in every dimension >= n_K+2 (29 for Q), using a line section of the encoding as a built-in Poonen curve.
+<!-- brauer-manin-sufficiency-is-many-one-complete-in-dimension-two-above-the-unknown-count:end -->

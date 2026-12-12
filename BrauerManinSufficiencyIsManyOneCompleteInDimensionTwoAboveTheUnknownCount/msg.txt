@@ -1,0 +1,8 @@
+Add BrauerManinSufficiencyIsManyOneCompleteInDimensionTwoAboveTheUnknownCount: Brauer-Manin sufficiency is Sigma01-complete in dimension n_K+2
+
+The line section p(s)=G(P) of the n_K+2 encoding has one place at infinity, so
+when f has no zero its only rational point maps to Poonen's Hasse-failing fibre.
+It serves as a built-in Poonen curve. Purity in codimension 2 handles the rational
+comparison map. Lowers the dimension of the earlier n_K+3 theorem by one (Q: 29).
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
