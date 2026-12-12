@@ -6744,3 +6744,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 
 [Lean proof](Mathproof/FactorialNeighbourCutoff.lean) · Assume the adjacent-integer abc bound of exponent 4/3 with cubed constant at most 2^L. For n > 4608 + L, each of n! − 1 and n! + 1 has a prime factor occurring exactly once. This excludes all perfect powers there. The [recent abc manuscript](https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/README.md) motivates the hypothesis. Determining a usable L and checking the remaining Brocard–Ramanujan range are outside the proof.
 <!-- factorialneighbourcutoff:end -->
+
+
+<!-- tensor-methods-7-20261212:start -->
+- [Positive matrix words and full tensor orbit gaps](TensorMethodsR7/README.md). Two fixed zero-one generators encode a computably enumerable set by one difference of entries. Companion proofs give relative tensor rank gaps, entropy increment capacities and a module decoder. Informal proofs with dependencies stated separately.
+<!-- tensor-methods-7-20261212:end -->
