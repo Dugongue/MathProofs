@@ -4932,3 +4932,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- proof-monadictheoryofpadiclinearorbitwords:start -->
 - [Monadic theory of p-adic linear orbit words](MonadicTheoryOfPadicLinearOrbitWords/README.md) — Assuming effective Vojta and p-adic Schanuel, decide monadic second-order properties of simultaneous recurrence observations including finite prefixes and test ultimate periodicity. Written proof.
 <!-- proof-monadictheoryofpadiclinearorbitwords:end -->
+
+
+<!-- special-linear-tensor-transport-smallslice:start -->
+- [Tensor comparisons from overlapping restrictions of small slice rank](SpecialLinearTensorTransport/SmallSlice.md) — Spanning families with overlaps and arbitrary index permutations suffice under a local logarithmic slice bound. Informal proof over fixed finite fields. The unrestricted reduction remains open.
+<!-- special-linear-tensor-transport-smallslice:end -->
