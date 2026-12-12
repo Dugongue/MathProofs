@@ -1,0 +1,6 @@
+Add WikipediaUnsolvedListUnderAlpogeRoundThreeIndex: round-three index of list entries under the 41 statements
+
+Five packages (Büchi, n conjecture for four integers, unit square, magic squares of squares),
+every entry examined, and a running count of 13 entries settled as worded.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

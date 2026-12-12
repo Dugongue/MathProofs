@@ -3992,3 +3992,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- magic-squares-of-squares-are-uniformly-few-or-lie-on-acurve-over-aplane-curve-of-degree-two:start -->
 - [MagicSquaresOfSquaresAreUniformlyFewOrLieOnACurveOverAPlaneCurveOfDegreeTwo](MagicSquaresOfSquaresAreUniformlyFewOrLieOnACurveOverAPlaneCurveOfDegreeTwo/) — 3x3 magic squares of distinct squares are uniformly few or lie on a rational or positive-rank elliptic family over a plane curve of degree at least two.
 <!-- magic-squares-of-squares-are-uniformly-few-or-lie-on-acurve-over-aplane-curve-of-degree-two:end -->
+
+
+<!-- wikipedia-unsolved-list-under-alpoge-round-three-index:start -->
+- [WikipediaUnsolvedListUnderAlpogeRoundThreeIndex](WikipediaUnsolvedListUnderAlpogeRoundThreeIndex/) — Round-three index: Büchi, Hilbert's tenth over number fields, Manin (as worded) and Mazur settled; 13 list entries settled as worded across rounds two and three.
+<!-- wikipedia-unsolved-list-under-alpoge-round-three-index:end -->
