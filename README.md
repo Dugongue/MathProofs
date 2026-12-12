@@ -4982,3 +4982,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- special-linear-tensor-transport-singleinstance:start -->
 - [One ordinary TI instance at small slice rank](SpecialLinearTensorTransport/SingleInstance.md) — A deterministic many-one reduction for square root logarithmic slice or analytic rank and a sufficient test at larger ranks. Informal proof over fixed finite fields. The unrestricted reduction remains open.
 <!-- special-linear-tensor-transport-singleinstance:end -->
+
+
+<!-- manin-logarithmic-quadratic-rank:start -->
+- [The rank threshold for one quadratic equation in prime logarithms](ManinLogarithmicQuadraticRank/README.md) — Over ordinary integer vectors rank at most two is decidable, including nonsplit forms. One fixed rank-three form realizes halting at every prime with smooth local solutions of constant counts. Informal proof conditional on the December OpenAI theorem on p-adic logarithms.
+<!-- manin-logarithmic-quadratic-rank:end -->
