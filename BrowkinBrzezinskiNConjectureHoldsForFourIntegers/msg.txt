@@ -1,0 +1,7 @@
+Add BrowkinBrzezinskiNConjectureHoldsForFourIntegers: the n-conjecture holds for n = 4
+
+max|a_i| <<_eps rad(a1a2a3a4)^(3+eps) for coprime four-term zero sums with no vanishing subsum.
+Vojta (Alpöge et al., Dec 2026, statement 24) on P^2 gives exponent 1+eps off finitely many curves;
+on each curve Vojta plus the Voloch/Brownawell-Masser Wronskian bound e <= 3(2g-2+s) gives exponent <= 3.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

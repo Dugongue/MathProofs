@@ -1,0 +1,1 @@
+- [BrowkinBrzezinskiNConjectureHoldsForFourIntegers](BrowkinBrzezinskiNConjectureHoldsForFourIntegers/) — With Vojta's conjecture a theorem, the n-conjecture holds for n = 4 with the sharp exponent 3: Vojta on the plane gives 1+ε off finitely many curves, and a Wronskian bound e ≤ 3(2g−2+s) caps every exceptional curve.

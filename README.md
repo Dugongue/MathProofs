@@ -3967,3 +3967,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- h10-every-number-field-consequences-round-seven-index:start -->
 - [H10EveryNumberFieldConsequencesRoundSevenIndex](H10EveryNumberFieldConsequencesRoundSevenIndex/) — Round seven: twelve packages (genus-one layer is one degree per field, decidable unless Ш is infinite at every prime; odd-degree points over ℚ compute Mordell–Weil ranks; undecidable point-count growth on smooth rational varieties; Springer iff ≤ 2 quadrics; ranked open problems).
 <!-- h10-every-number-field-consequences-round-seven-index:end -->
+
+
+<!-- browkin-brzezinski-nconjecture-holds-for-four-integers:start -->
+- [BrowkinBrzezinskiNConjectureHoldsForFourIntegers](BrowkinBrzezinskiNConjectureHoldsForFourIntegers/) — With Vojta's conjecture a theorem, the n-conjecture holds for n = 4 with the sharp exponent 3: Vojta on the plane gives 1+ε off finitely many curves, and a Wronskian bound e ≤ 3(2g−2+s) caps every exceptional curve.
+<!-- browkin-brzezinski-nconjecture-holds-for-four-integers:end -->
