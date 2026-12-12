@@ -1,0 +1,5 @@
+Add TwoLeftUnknownBilinearSystemsAreDecidableOverEveryPrincipalRingOfSIntegers: BLIN_2 decidable over principal O_{K,S}
+
+The determinantal-divisor criterion reduces solvability to a content bound against a locally constant function on P^1. The principal case is then decided by effective S-unit equations, strong approximation and finitely generated unit groups meeting compact open sets. Non-principal rings leave one class-twisted branch open.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

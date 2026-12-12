@@ -1,0 +1,1 @@
+- [TwoLeftUnknownBilinearSystemsAreDecidableOverEveryPrincipalRingOfSIntegers](TwoLeftUnknownBilinearSystemsAreDecidableOverEveryPrincipalRingOfSIntegers/) — BLIN_2 is decidable over every principal ring of S-integers of a number field (so over O_K for class number one, and over O_{K,S} for all large S); for general O_{K,S} one class-twisted branch remains.

@@ -3512,3 +3512,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- the-bhargava-burungale-construction-is-uniformly-computable-in-the-number-field:start -->
 - [TheBhargavaBurungaleConstructionIsUniformlyComputableInTheNumberField](TheBhargavaBurungaleConstructionIsUniformlyComputableInTheNumberField/) — Every step of the number-field Diophantine definition of Z is computable from K except one Pheidas predicate; computable definitions of Z across number fields exist iff computable Pheidas predicates do.
 <!-- the-bhargava-burungale-construction-is-uniformly-computable-in-the-number-field:end -->
+
+
+<!-- two-left-unknown-bilinear-systems-are-decidable-over-every-principal-ring-of-sintegers:start -->
+- [TwoLeftUnknownBilinearSystemsAreDecidableOverEveryPrincipalRingOfSIntegers](TwoLeftUnknownBilinearSystemsAreDecidableOverEveryPrincipalRingOfSIntegers/) — BLIN_2 is decidable over every principal ring of S-integers of a number field (so over O_K for class number one, and over O_{K,S} for all large S); for general O_{K,S} one class-twisted branch remains.
+<!-- two-left-unknown-bilinear-systems-are-decidable-over-every-principal-ring-of-sintegers:end -->
