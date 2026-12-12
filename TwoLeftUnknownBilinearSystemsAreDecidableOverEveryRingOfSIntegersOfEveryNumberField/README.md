@@ -14,9 +14,9 @@ BLIN_r(R) is Manin's bilinear problem with r left unknowns: decide whether (x_1A
 
 One sub-branch was left: class group of order ≥ 3, at least two primes, and a target entangled with roots of unity.
 
-**Theorem 1.1.** Assume ERH (Alpöge et al., statement 1, confirmed). For every number field K and every S, BLIN_2(O_{K,S}) is decidable, uniformly in (K, S) and the instance.
+**Theorem 1.1.** Assume ERH (Alpöge et al., statement 1, confirmed). For every number field K and every finite set S of places containing the archimedean ones, BLIN_2(O_{K,S}) is decidable, uniformly in (K, S) and the instance.
 
-**Corollary 1.2.** BLIN_1 and BLIN_2 are decidable over every ring of S-integers, so the least undecidable number of left unknowns is at least 3 over every such ring.
+**Corollary 1.2.** BLIN_1 and BLIN_2 are decidable over every ring of S-integers with S finite, so the least undecidable number of left unknowns is at least 3 over every such ring.
 
 The last sub-branch is the joint discrete-logarithm problem decided in SimultaneousDiscreteLogarithmsModuloVaryingPrimesAreDecidableOverEveryNumberField. That decision uses the Ax–Kochen–Ershov theorem on ℓ-adic Kummer coordinates, and it needs no torsion hypothesis.
 
