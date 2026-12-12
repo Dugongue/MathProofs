@@ -5632,3 +5632,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- sharp-deadlines-for-signed-manin-clocks:start -->
 - [Sharp deadlines for signed Manin clocks](ManinClockDeadlines/ManinClockDeadlines.lean). Starting at any integer $x$, the rule $c_i = 4c_{i+1}+1$ between consecutive unmarked states forces a mark by step $n$ exactly when $4^n$ does not divide $3x+1$. A legal block ends at an even counter for some length exactly when $|3x+1|$ has even 2-adic valuation. The second criterion uses the set A003159 from the [Open Math proof of Yanev’s A286044 identity](https://github.com/kolinhuang0427/open-math-results/tree/313fcff443d5470f67193aefae7e4f8baecf1ca0/targets/oeis-A286044). Both criteria are proved independently in Lean.
 <!-- sharp-deadlines-for-signed-manin-clocks:end -->
+
+
+<!-- tensor-geometry-extremalwords:start -->
+- [A sharp bound for private two-symbol boxes](Mathproof/TensorGeometry/ExtremalWords.lean). For words of length $n$ over $q$ symbols, suppose each word lies in a product of two-element lists containing no other family member. Signed tensor factors give the exact maximum $(q-1)^n$. Lean checks the bound and construction.
+<!-- tensor-geometry-extremalwords:end -->
