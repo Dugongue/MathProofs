@@ -4977,3 +4977,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- lens-joint-primes:start -->
 [Joint prime observations](LensJointPrimes/README.md) shows that two inequivalent multiquadratic root sets first become indistinguishable by all joint tests at up to $k$ primes at degree $\prod_{i=0}^k(1+2^i)$ when the field rank exceeds $k$. The written proof realizes the threshold by marked line pencils and Manin extension classes for $k\ge1$, reduces triple-test selection to binary Sidon sets, and gives an explicit prime cutoff conditional on Dedekind ERH.
 <!-- lens-joint-primes:end -->
+
+
+<!-- special-linear-tensor-transport-singleinstance:start -->
+- [One ordinary TI instance at small slice rank](SpecialLinearTensorTransport/SingleInstance.md) — A deterministic many-one reduction for square root logarithmic slice or analytic rank and a sufficient test at larger ranks. Informal proof over fixed finite fields. The unrestricted reduction remains open.
+<!-- special-linear-tensor-transport-singleinstance:end -->
