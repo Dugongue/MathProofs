@@ -1,0 +1,7 @@
+Add LegendreBrocardOppermannAndricaFailAtMostLogCubedOften: primes-near-squares conjectures fail at most O(log^3 N) times
+
+From RH (ExtendedRiemannHypothesis of Alpöge et al., Dec 2026) and the Selberg/Saffari-Vaughan mean square: the
+exceptional sets of Legendre, Oppermann, Brocard and Andrica are O(log^3 N). Explicit Brocard regime from
+Schoenfeld's RH bound. The full conjectures still need the log factor removed from Cramér's gap bound.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

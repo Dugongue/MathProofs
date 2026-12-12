@@ -3872,3 +3872,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- dualizable-motivic-spectra-are-compact-aone-local:start -->
 - [DualizableMotivicSpectraAreCompactAOneLocal](DualizableMotivicSpectraAreCompactAOneLocal/) — Over a field (with resolution, or in characteristic p after inverting p), the dualizable motivic spectra of MS(k) are exactly the compact A¹-local ones, a copy of SH(k)^ω; affine varieties are compact but never dualizable.
 <!-- dualizable-motivic-spectra-are-compact-aone-local:end -->
+
+
+<!-- legendre-brocard-oppermann-andrica-fail-at-most-log-cubed-often:start -->
+- [LegendreBrocardOppermannAndricaFailAtMostLogCubedOften](LegendreBrocardOppermannAndricaFailAtMostLogCubedOften/) — With RH a theorem, Legendre, Brocard, Oppermann and Andrica each fail for at most O(log³ N) indices up to N, and Brocard holds at every gap above 0.2123 log² p + 1.75.
+<!-- legendre-brocard-oppermann-andrica-fail-at-most-log-cubed-often:end -->

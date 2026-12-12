@@ -1,0 +1,1 @@
+- [LegendreBrocardOppermannAndricaFailAtMostLogCubedOften](LegendreBrocardOppermannAndricaFailAtMostLogCubedOften/) — With RH a theorem, Legendre, Brocard, Oppermann and Andrica each fail for at most O(log³ N) indices up to N, and Brocard holds at every gap above 0.2123 log² p + 1.75.
