@@ -1,0 +1,5 @@
+Add PointsOfBoundedDegreeOnCurvesAreDecidableRelativeToMordellWeilGroupsOverEveryNumberField: bounded-degree points on curves sit in the Mordell-Weil layer
+
+For every nice curve over a number field and every d: existence and infinitude of closed points of degree e, and infinitude (= density) of points of degree <= d, are computable from Mordell-Weil generators of the Jacobian and effective divisors in each degree; only the former for pointed curves. Uses confirmed effective Faltings with cosets (Alpoge statements 20/21), the Lichtenbaum obstruction, Hilbert irreducibility on base-point-free pencils and Presburger decidability of coset sets. Elliptic rank reduces to it. Removes the gonality hypothesis of the earlier bounded-degree result. Written proof, not independently audited.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

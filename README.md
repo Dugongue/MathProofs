@@ -4027,3 +4027,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- genus-one-poonen-fibrations-need-mordell-weil-jumps-on-anon-thin-set-and-anonzero-sha-fibre-at-infinity-but-not-infinite-sha:start -->
 - [GenusOnePoonenFibrationsNeedMordellWeilJumpsOnANonThinSetAndANonzeroShaFibreAtInfinityButNotInfiniteSha](GenusOnePoonenFibrationsNeedMordellWeilJumpsOnANonThinSetAndANonzeroShaFibreAtInfinityButNotInfiniteSha/) — Over every number field a Poonen fibration with genus-one fibres (the route to dimension n_K+1) needs an everywhere locally soluble fibre at infinity, no algebraic multisection of degree prime to its index, and Mordell-Weil jumps on a non-thin set of the pencil base; constant Jacobians never work, and infinite Sha is not required.
 <!-- genus-one-poonen-fibrations-need-mordell-weil-jumps-on-anon-thin-set-and-anonzero-sha-fibre-at-infinity-but-not-infinite-sha:end -->
+
+
+<!-- points-of-bounded-degree-on-curves-are-decidable-relative-to-mordell-weil-groups-over-every-number-field:start -->
+- [PointsOfBoundedDegreeOnCurvesAreDecidableRelativeToMordellWeilGroupsOverEveryNumberField](PointsOfBoundedDegreeOnCurvesAreDecidableRelativeToMordellWeilGroupsOverEveryNumberField/) — Over every number field, existence and infinitude of points of degree e and of degree ≤ d on a curve are computable from generators of the Jacobian Mordell–Weil group (plus effective divisors when the curve has no point), via confirmed effective Faltings with cosets, the Brauer obstruction, Hilbert irreducibility and Presburger arithmetic; positive rank reduces to it.
+<!-- points-of-bounded-degree-on-curves-are-decidable-relative-to-mordell-weil-groups-over-every-number-field:end -->
