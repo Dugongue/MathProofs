@@ -5704,3 +5704,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- tensor-geometry-blockpath:start -->
 - [Exact shared-label extraction from sums of tensor paths](Mathproof/TensorGeometry/BlockPath.lean). In a direct sum of three-site paths with wire dimensions $a_i,b_i$, the largest common label obtainable by local linear maps has size $\sum_i \min(a_i,b_i)$. Lean checks both arbitrary mixing of the blocks and the matching construction over every field.
 <!-- tensor-geometry-blockpath:end -->
+
+
+<!-- special-linear-tensor-transport-anchors:start -->
+- [Matching random code coordinates and removing the tensor oracle](SpecialLinearTensorTransport/Anchors.md) — A deterministic test for random codes and oracle-free comparison for random overcomplete decompositions over fields with two, three or four elements. Informal proof over fixed finite fields. The unrestricted reduction remains open.
+<!-- special-linear-tensor-transport-anchors:end -->
