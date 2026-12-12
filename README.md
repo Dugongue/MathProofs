@@ -4402,3 +4402,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- integral-subrank-and-tensor-isomorphism:start -->
 - [Integral subrank, local approximation and tensor isomorphism](IntegralSubrankAndTensorIsomorphism/README.md). Five research drafts on the residue-field criterion for integral subrank two, approximation at high geometric rank, binary multiplicities over finite fields, proof degree and integral pencils.
 <!-- integral-subrank-and-tensor-isomorphism:end -->
+
+
+<!-- integral-w-and-tensor-isomorphism:start -->
+- [Integral binary restriction and tensor isomorphism](IntegralWAndTensorIsomorphism/README.md). Four research drafts on integral restriction to W and other binary tensors, fixed-order transport over finite fields, proof degree for algebra tensors and integral pencil equivalences.
+<!-- integral-w-and-tensor-isomorphism:end -->
