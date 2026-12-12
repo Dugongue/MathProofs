@@ -6016,3 +6016,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- tensor-geometry-extremalboolean:start -->
 - [Weighted Boolean diagonal tests at three sites](Mathproof/TensorGeometry/ExtremalBoolean.lean). Suppose three-party Boolean tests identify equality of $N$ labels and their total weighted degree is at most $D=\sum_v d_v$. Lean proves $N^3(ab^2)^D\le (\prod_v (a^{d_v}+b^{d_v}))^3$ for nonnegative integers $a\le b$, allowing variables to recur across tests.
 <!-- tensor-geometry-extremalboolean:end -->
+
+
+<!-- tensor-geometry-networkblocks:start -->
+- [Two-sided extraction bounds for sums of triangle tensors](Mathproof/TensorGeometry/NetworkBlocks.lean). For $B$ blocks with common product of edge dimensions $d>0$, Lean bounds every field-linear shared-label extraction by $Bd^{2/3}$. From any $k$ blocks with every edge dimension at least $2n+1$, a progression-free set of size $R(n)$ yields $k(2n+1)R(n)$ labels.
+<!-- tensor-geometry-networkblocks:end -->
