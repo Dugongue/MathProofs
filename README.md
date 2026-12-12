@@ -5152,3 +5152,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- proof-firstordertestswithmovingisogenyorbits:start -->
 - [First-order tests with moving isogeny orbits and CM](FirstOrderTestsWithMovingIsogenyOrbits/README.md) — Effective Zilber–Pink gives a polynomial-time decision procedure at bounded quantifier rank and degree for complex-field sentences with isogeny predicates and singular moduli. Written proof.
 <!-- proof-firstordertestswithmovingisogenyorbits:end -->
+
+
+<!-- tensortracehulls-results:start -->
+- [Trace radicals and exact search on marked tensors](TensorTraceHulls/README.md). Research drafts on square-root search for selected marks, joint trace tails and inverse contractions.
+<!-- tensortracehulls-results:end -->
