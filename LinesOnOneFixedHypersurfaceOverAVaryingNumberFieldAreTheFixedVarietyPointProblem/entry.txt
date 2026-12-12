@@ -1,0 +1,1 @@
+LinesOnOneFixedHypersurfaceOverAVaryingNumberFieldAreTheFixedVarietyPointProblem: line spectra of fixed hypersurfaces over varying number fields are exactly point spectra of fixed projective schemes; decidable for curve and hereditarily general-type Fano schemes; c.e.-complete along real quadratic fields under a uniform definability hypothesis; unconditional case open

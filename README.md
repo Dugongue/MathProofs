@@ -4102,3 +4102,8 @@ EveryProjectiveFamilyIsLinesThroughAMovingPointButRelativeFanoSchemesAreIsotrivi
 <!-- line-closed-schemes-are-the-fano-schemes-of-smooth-divisors:start -->
 LineClosedSchemesAreTheFanoSchemesOfSmoothDivisors: in any smooth ambient A the Fano schemes of smooth divisors of large degree are exactly the line-closed subschemes of F(A); Grassmannians, quadrics, products; every chain W_1 in ... in W_k as Fano schemes of a flag of smooth complete intersections; maximal k-planes prescribed independently
 <!-- line-closed-schemes-are-the-fano-schemes-of-smooth-divisors:end -->
+
+
+<!-- lines-on-one-fixed-hypersurface-over-avarying-number-field-are-the-fixed-variety-point-problem:start -->
+LinesOnOneFixedHypersurfaceOverAVaryingNumberFieldAreTheFixedVarietyPointProblem: line spectra of fixed hypersurfaces over varying number fields are exactly point spectra of fixed projective schemes; decidable for curve and hereditarily general-type Fano schemes; c.e.-complete along real quadratic fields under a uniform definability hypothesis; unconditional case open
+<!-- lines-on-one-fixed-hypersurface-over-avarying-number-field-are-the-fixed-variety-point-problem:end -->
