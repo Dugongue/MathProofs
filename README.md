@@ -5781,3 +5781,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- special-linear-tensor-transport-modular:start -->
 - [A modular obstruction to invertible exterior and symmetric flattenings](SpecialLinearTensorTransport/Modular.md) — Exponentially large output forced by independently lifting alternating groups, even for nonunique lifts. Applies to both first multiplication tests in characteristic two. Informal proof over fixed finite fields. The unrestricted reduction remains open.
 <!-- special-linear-tensor-transport-modular:end -->
+
+
+<!-- special-linear-tensor-transport-membership:start -->
+- [Fourier tests for hidden subspaces at high contraction rank](SpecialLinearTensorTransport/Membership.md) — Randomized comparison without an oracle for hidden alternating slices with logarithmically many general slices, and image tests for arbitrary tensors. Informal proof over fixed finite fields. The unrestricted reduction remains open.
+<!-- special-linear-tensor-transport-membership:end -->
