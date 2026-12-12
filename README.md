@@ -5077,3 +5077,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- proof-successiveclosuresofintegralzetaalgebra:start -->
 - [Successive complete integral closures of the integral multiple zeta algebra](SuccessiveClosuresOfIntegralZetaAlgebra/README.md) — Under the Hoffman and confluence assumptions, compute both complete integral closure steps, their conductors and the second quotient ring. Written proof.
 <!-- proof-successiveclosuresofintegralzetaalgebra:end -->
+
+
+<!-- proof-iteratedbassnilgroupsofintegralmultiplezetavalues:start -->
+- [Iterated degree-zero Bass Nil groups of the integral multiple zeta algebra](IteratedBassNilGroupsOfIntegralMultipleZetaValues/README.md) — Under the Hoffman and confluence assumptions, compute each iterated kernel and classify stable projectives over finite polynomial extensions by rank and determinant. Written proof.
+<!-- proof-iteratedbassnilgroupsofintegralmultiplezetavalues:end -->
