@@ -4677,3 +4677,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- special-linear-tensor-transport-arithmeticgeometry:start -->
 - [Rational tensor comparisons from local weights and a common list of primes](SpecialLinearTensorTransport/ArithmeticGeometry.md) — Local lattice bounds give a same-field TI reduction. Assuming Dedekind ERH a separate comparison tests rigid rational inputs over varying prime fields with a specified dyadic exception. Informal proof over the rationals. The unrestricted reduction remains open.
 <!-- special-linear-tensor-transport-arithmeticgeometry:end -->
+
+
+<!-- proof-padicclosureequalityissymbolicdeterminanttesting:start -->
+- [Testing equality of p-adic closure dimensions](PadicClosureEqualityIsSymbolicDeterminantTesting/README.md) — Under homogeneous logarithm independence, equality with the algebraic bound is polynomial-time equivalent to symbolic determinant nonvanishing, even for sparse inputs. Written proof.
+<!-- proof-padicclosureequalityissymbolicdeterminanttesting:end -->
