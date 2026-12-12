@@ -4787,3 +4787,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- proof-projectivepathperiodideals:start -->
 - [Computing all polynomial relations among projective path periods in degree one](ProjectivePathPeriodIdeals/README.md) — Conditional on period orbit, Mumford–Tate and mixed Tate inputs, compute the ideal for relative periods together with logarithms and odd zeta values. Written proof.
 <!-- proof-projectivepathperiodideals:end -->
+
+
+<!-- proof-bordertensornetworksinvaryingcharacteristic:start -->
+- [A degree penalty for border tensor networks in varying characteristic](BorderTensorNetworksInVaryingCharacteristic/README.md) — A lifting lemma for polynomial images gives precision inverse to image degree. Under adelic comparison this bounds the product of primes allowing cheaper border networks. Written proof.
+<!-- proof-bordertensornetworksinvaryingcharacteristic:end -->
