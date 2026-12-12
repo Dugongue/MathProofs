@@ -4357,3 +4357,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- tensor-degeneration-distance-and-isomorphism:start -->
 - [Tensor degeneration, rank distance and isomorphism](TensorDegenerationDistanceAndIsomorphism/README.md). Six proof drafts cover rational degeneration with a fixed target, rank-one bases, integral pencil certificates, rational witness heights, finite-field isometries and short Heisenberg isomorphisms.
 <!-- tensor-degeneration-distance-and-isomorphism:end -->
+
+
+<!-- manin-ganz-extension-energy-spectrum:start -->
+- [Manin–Ganz · Extension, energy and spectrum](ManinGanzExtensionEnergyAndSpectrum/README.md). Five research drafts and a synthesis on Sobolev traces, projective embeddings, ordered K-theory, existential questions in function algebras and bosonic spectra.
+<!-- manin-ganz-extension-energy-spectrum:end -->
