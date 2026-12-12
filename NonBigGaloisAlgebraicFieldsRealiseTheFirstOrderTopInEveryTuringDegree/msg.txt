@@ -1,0 +1,5 @@
+Add NonBigGaloisAlgebraicFieldsRealiseTheFirstOrderTopInEveryTuringDegree: first-order top Th = Root^(omega) attained in every degree
+
+Parameter removal in Galois algebraic fields makes Z parameter-free definable in every non-big Galois field (Mazur-Rubin-Shlapentokh). Every algebraic field has a Root-computable presentation, so Th(L) <=_T Root(L)^(omega); multiquadratic K_S attain it with Th(K_S) =_m Th(N,+,*,S). Prenex fragments realise Sigma0_n(S) up to a fixed shift. Existential top stays open and is reduced to Diophantine cores.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

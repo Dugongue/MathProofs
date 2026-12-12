@@ -3487,3 +3487,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- two-elliptic-surface-conjectures-make-integers-diophantine-in-every-unirational-function-field-over-anumber-field:start -->
 - [TwoEllipticSurfaceConjecturesMakeIntegersDiophantineInEveryUnirationalFunctionFieldOverANumberField](TwoEllipticSurfaceConjecturesMakeIntegersDiophantineInEveryUnirationalFunctionFieldOverANumberField/) — Under the two Garcia-Fritz–Pasten elliptic-surface conjectures (over Q and C only), one parameter-free formula defines Z in every field between F and F(z_1,...,z_n), for every number field F; unconditionally given the rational-curve finiteness, the positive-rank fibre set over F is Diophantine in all of them.
 <!-- two-elliptic-surface-conjectures-make-integers-diophantine-in-every-unirational-function-field-over-anumber-field:end -->
+
+
+<!-- non-big-galois-algebraic-fields-realise-the-first-order-top-in-every-turing-degree:start -->
+- [NonBigGaloisAlgebraicFieldsRealiseTheFirstOrderTopInEveryTuringDegree](NonBigGaloisAlgebraicFieldsRealiseTheFirstOrderTopInEveryTuringDegree/) — Th(L) <=_T Root(L)^(omega) for every algebraic field, and multiquadratic K_S attain it: Th(K_S) =_m Th(N,+,*,S), so every Turing degree d is deg Root of an algebraic field whose theory has degree d^(omega); Z is parameter-free definable in every non-big Galois algebraic field.
+<!-- non-big-galois-algebraic-fields-realise-the-first-order-top-in-every-turing-degree:end -->
