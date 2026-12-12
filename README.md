@@ -3677,3 +3677,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- h10-every-number-field-consequences-round-four-index:start -->
 - [H10EveryNumberFieldConsequencesRoundFourIndex](H10EveryNumberFieldConsequencesRoundFourIndex/) — Round four: thirteen more packages (Brauer–Manin sufficiency many-one complete, smooth Hasse principle in dimension n_K+2, SL_1(D), bounded-degree algebraic points undecidable, every HTP degree above 0′ via totally real towers).
 <!-- h10-every-number-field-consequences-round-four-index:end -->
+
+
+<!-- linearly-many-integrality-tests-suffice-in-every-number-field-so-unknown-counts-are-linear-in-the-degree:start -->
+- [LinearlyManyIntegralityTestsSufficeInEveryNumberFieldSoUnknownCountsAreLinearInTheDegree](LinearlyManyIntegralityTestsSufficeInEveryNumberFieldSoUnknownCountsAreLinearInTheDegree/) — 2n − 1 integrality tests (elementary symmetric functions of the conjugate coordinates and of their twist by one prime-power generator) are sound in every number field of degree n, so τ = O(n) and the unknown count for ℤ in K is linear in the degree.
+<!-- linearly-many-integrality-tests-suffice-in-every-number-field-so-unknown-counts-are-linear-in-the-degree:end -->

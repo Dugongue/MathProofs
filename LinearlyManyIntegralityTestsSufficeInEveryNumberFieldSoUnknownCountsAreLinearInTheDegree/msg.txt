@@ -1,0 +1,5 @@
+Add LinearlyManyIntegralityTestsSufficeInEveryNumberFieldSoUnknownCountsAreLinearInTheDegree: tau(F) <= 2n - 1
+
+Newton-polygon tests e_k(x) and e_k(theta x) with theta generating a power of a split prime; replaces n^2 - n + 1; unknown count for Z in K linear in the degree; bounded tau and an absolute N stay open.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
