@@ -4437,3 +4437,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- manin-ganz-projective-orbits:start -->
 - [Manin–Ganz · Projective isomorphism, contractions and rational approximation](ManinGanzProjectiveOrbits/README.md). K3 restriction groups and fourfolds, universal contraction chains, rational accumulation at smooth fibres and towers of ramified covers.
 <!-- manin-ganz-projective-orbits:end -->
+
+
+<!-- tensor-cycles-and-search:start -->
+- [Cycles and tensor search](TensorCyclesAndSearch/README.md). Research drafts on subexponential canonization over growing fields, uniform and rectangular mean-time bounds, and quantum search without coherent table access.
+<!-- tensor-cycles-and-search:end -->
