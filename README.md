@@ -5891,3 +5891,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- tensor-geometry-extremalprices:start -->
 - [A weighted bound on three-site label extraction](Mathproof/TensorGeometry/ExtremalPrices.lean). Give each site nonnegative integer weights summing to at most $W$. If every supported triple has product of weights at least $d$, then $dN^3\le W^3$ for any extraction of equality on $N$ labels by local linear maps. Lean verifies the argument over arbitrary fields.
 <!-- tensor-geometry-extremalprices:end -->
+
+
+<!-- tensor-geometry-jointcapacity:start -->
+- [A criterion for strict amplification in joint label extraction](Mathproof/TensorGeometry/JointCapacity.lean). For two finite nonempty sums of paths with positive dimensions, Lean proves the joint asymptotic rate strictly exceeds the product of the two individual rates exactly when their sets of optimal line placements are disjoint.
+<!-- tensor-geometry-jointcapacity:end -->
