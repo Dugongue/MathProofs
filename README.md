@@ -4572,3 +4572,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- proof-nineunknownsimaginaryquadraticorders:start -->
 - [Four extra unknowns over all imaginary quadratic orders](NineUnknownsImaginaryQuadraticOrders/README.md) — One polynomial preserves the integer solutions over every order. The five-variable theorem of Sun and Xie gives nine unknowns. Written proof with a Lean-checked Pell congruence.
 <!-- proof-nineunknownsimaginaryquadraticorders:end -->
+
+
+<!-- proof-certifiedexponentialsolutionsets:start -->
+- [Computable witnesses for exponential systems](CertifiedExponentialSolutionSets/README.md) — Conditional on the family 382 differential rank assertions, enumerate dense witnesses and approximate compact solution sets at real and finite places. Written proof.
+<!-- proof-certifiedexponentialsolutionsets:end -->
