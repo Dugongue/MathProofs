@@ -6828,3 +6828,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 
 [Mathematical proof](Informal/IntegralFunctionRings.md) · An integral elliptic-curve construction for finite systems with named coordinates, with a single-equation corollary for entire functions.
 <!-- integralfunctionrings:end -->
+
+
+<!-- tensor-methods-14-20261212:start -->
+- [Rank two over imaginary quadratic orders and fields](TensorMethodsR14/README.md). Two rank-two completion problems are NP-complete over every fixed imaginary quadratic order. Binary prescriptions over fields with at least seven elements instead encode polynomial feasibility. Further results concern repeated graph strips, continuously switched Markov chains and all positive real Rényi orders. Informal proofs with dependencies stated separately.
+<!-- tensor-methods-14-20261212:end -->
