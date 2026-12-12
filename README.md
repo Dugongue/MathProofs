@@ -4817,3 +4817,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- one-square-branch-spaces:start -->
 - [One square test for every effectively closed path space](OneSquareBranchSpaces/README.md) realizes every effectively closed Baire space subset by a fixed scalar recurrence on one finitely generated additive subgroup. Every finite prefix length is feasible. The written proof works unconditionally with powers of π and conditionally with real logarithms, p-adic logarithms or odd zeta values.
 <!-- one-square-branch-spaces:end -->
+
+
+<!-- tensorsingersearch-results:start -->
+- [Diagonal actions and tensor comparison](TensorSingerSearch/README.md). Research drafts on prescribed one-mode actions, low-degree determinant coefficients and a polynomial-space source index.
+<!-- tensorsingersearch-results:end -->
