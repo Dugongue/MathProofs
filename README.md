@@ -3682,3 +3682,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- linearly-many-integrality-tests-suffice-in-every-number-field-so-unknown-counts-are-linear-in-the-degree:start -->
 - [LinearlyManyIntegralityTestsSufficeInEveryNumberFieldSoUnknownCountsAreLinearInTheDegree](LinearlyManyIntegralityTestsSufficeInEveryNumberFieldSoUnknownCountsAreLinearInTheDegree/) — 2n − 1 integrality tests (elementary symmetric functions of the conjugate coordinates and of their twist by one prime-power generator) are sound in every number field of degree n, so τ = O(n) and the unknown count for ℤ in K is linear in the degree.
 <!-- linearly-many-integrality-tests-suffice-in-every-number-field-so-unknown-counts-are-linear-in-the-degree:end -->
+
+
+<!-- consistency-audit-of-the-number-field-hilbert-tenth-packages-and-the-unconditional-rational-counts:start -->
+- [ConsistencyAuditOfTheNumberFieldHilbertTenthPackagesAndTheUnconditionalRationalCounts](ConsistencyAuditOfTheNumberFieldHilbertTenthPackagesAndTheUnconditionalRationalCounts/) — Audit of fifty packages: nothing labelled both decidable and hard; four count tables corrected to the unconditional values over ℚ (ν ≤ 27, BLIN_r complete for r ≥ 28, d(ℚ) ≤ 26), one computability claim and one citation repaired, five apparent conflicts resolved as scope differences.
+<!-- consistency-audit-of-the-number-field-hilbert-tenth-packages-and-the-unconditional-rational-counts:end -->

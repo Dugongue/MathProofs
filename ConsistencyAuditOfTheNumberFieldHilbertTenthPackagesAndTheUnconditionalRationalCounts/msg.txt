@@ -1,0 +1,5 @@
+Add ConsistencyAuditOfTheNumberFieldHilbertTenthPackagesAndTheUnconditionalRationalCounts: corrected count labels
+
+No problem labelled both decidable and hard; unconditional rational counts nu(Q) <= 27, BLIN_r(Q) complete for r >= 28, d(Q) <= 26; 22-based values carry the 3k+8 selector premises; quadratic counts carry retained inputs; computability and citation repairs recorded.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
