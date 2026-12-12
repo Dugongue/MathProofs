@@ -4307,3 +4307,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- tensor-determinants-beyond-triangular-labels:start -->
 - [Simultaneous tensor determinants beyond triangular labels](TensorDeterminantsBeyondTriangularLabels/README.md) — Informal proofs for mixed label algebras, block and permutation groups, unordered subspaces and high-rank rigid cubes. Uniform decision on the rigid class is unconditional. A varying-field witness result assumes ERH. The unrestricted TI versus special-linear TI question remains open.
 <!-- tensor-determinants-beyond-triangular-labels:end -->
+
+
+<!-- manin-ganz-decidability-complexity:start -->
+- [Decidability and complexity in the Manin–Ganz programme](ManinGanzDecidabilityAndComplexity/README.md). Written proofs give uniform extension and orbit bounds, a lifting classification problem on fixed spaces, elimination for integral determinants and an exact oracle-query separation for number rings. The general number-field criteria specify their conditional abc inputs.
+<!-- manin-ganz-decidability-complexity:end -->
