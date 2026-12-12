@@ -1,0 +1,1 @@
+CountsOfRationalLinesByPluckerHeightAreExactlyPointCountsOnTheFanoScheme: exact identity H_Pl(line_w)=H(w)^{2a} makes K-line counts on smooth hypersurfaces equal to point counts on W; every rational exponent, rank-driven log growth, undecidable growth, uniform bounds from Alpoge statements 22 and 28

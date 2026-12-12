@@ -4087,3 +4087,8 @@ RationalLinesOnHypersurfacesInFourSpaceReduceToTheGenusOneLayerWhichReducesToFiv
 <!-- hilbert-schemes-of-curves-on-smooth-hypersurfaces-are-universal:start -->
 HilbertSchemesOfCurvesOnSmoothHypersurfacesAreUniversal: every projective scheme is the full Hilbert scheme of curves of a fixed Hilbert polynomial on a smooth hypersurface; rational curves of degrees 1..D prescribed independently on one hypersurface; comparison with stable-map stacks
 <!-- hilbert-schemes-of-curves-on-smooth-hypersurfaces-are-universal:end -->
+
+
+<!-- counts-of-rational-lines-by-plucker-height-are-exactly-point-counts-on-the-fano-scheme:start -->
+CountsOfRationalLinesByPluckerHeightAreExactlyPointCountsOnTheFanoScheme: exact identity H_Pl(line_w)=H(w)^{2a} makes K-line counts on smooth hypersurfaces equal to point counts on W; every rational exponent, rank-driven log growth, undecidable growth, uniform bounds from Alpoge statements 22 and 28
+<!-- counts-of-rational-lines-by-plucker-height-are-exactly-point-counts-on-the-fano-scheme:end -->
