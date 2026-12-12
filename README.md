@@ -6726,9 +6726,9 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 
 
 <!-- capacityprobemixed:start -->
-### Shannon capacity from two weighted matrix representations
+### Rational Shannon capacities and a reduction to regular graphs of diameter two
 
-[Lean proof](Mathproof/CapacityProbeMixed.lean) · For representations of dimensions r and s with pointwise multiplicity products at least d > 0, every length n zero-error code of size m satisfies m² dⁿ ≤ (rs)ⁿ. If a positive-length code attains equality, testing whether capacity exceeds a nonnegative rational a/b reduces to a²d < rs b². The theorem does not assert that all graphs have such certificates.
+[Mathematical proof](Informal/GraphCapacity.md) · The disjoint union of the Petersen graph and its complement has capacity 13/2. A family from Kneser graphs realizes every denominator. A polynomial construction preserves all finite block code sizes on connected regular graphs of diameter two. Uniform computation remains open.
 <!-- capacityprobemixed:end -->
 
 
