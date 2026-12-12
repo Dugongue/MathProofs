@@ -1,0 +1,1 @@
+- [H10EveryNumberFieldConsequencesRoundSixIndex](H10EveryNumberFieldConsequencesRoundSixIndex/) — Round six: twelve packages (every c.e. set is a soluble-fibre set, Π⁰₂/Σ⁰₃-complete density and weak approximation of soluble fibres, odd-degree points reduce to ℚ_(2), general type reduces in dimension, BLIN_2 for class number ≤ 2, skew-hermitian groups, Witt rings).

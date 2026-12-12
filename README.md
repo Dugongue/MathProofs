@@ -3807,3 +3807,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- weak-approximation-is-decidable-on-curves-and-density-hardness-needs-fibrewise-dense-witnesses:start -->
 - [WeakApproximationIsDecidableOnCurvesAndDensityHardnessNeedsFibrewiseDenseWitnesses](WeakApproximationIsDecidableOnCurvesAndDensityHardnessNeedsFibrewiseDenseWitnesses/) — Weak approximation holds on a nice curve iff genus 0 or not everywhere locally soluble (decidable), fails on every abelian variety and on varieties dominating general type; density, WA, Hilbert property, WWA and Manin asymptotics are placed at Π⁰₂/Σ⁰₃/Π⁰₃/Σ⁰₄, and Zariski density is Π⁰₂-complete under a fibrewise-dense witness hypothesis.
 <!-- weak-approximation-is-decidable-on-curves-and-density-hardness-needs-fibrewise-dense-witnesses:end -->
+
+
+<!-- h10-every-number-field-consequences-round-six-index:start -->
+- [H10EveryNumberFieldConsequencesRoundSixIndex](H10EveryNumberFieldConsequencesRoundSixIndex/) — Round six: twelve packages (every c.e. set is a soluble-fibre set, Π⁰₂/Σ⁰₃-complete density and weak approximation of soluble fibres, odd-degree points reduce to ℚ_(2), general type reduces in dimension, BLIN_2 for class number ≤ 2, skew-hermitian groups, Witt rings).
+<!-- h10-every-number-field-consequences-round-six-index:end -->

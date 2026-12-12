@@ -1,0 +1,5 @@
+Add H10EveryNumberFieldConsequencesRoundSixIndex: round-six consequences of H10 over every number field
+
+Index of twelve packages with atlas updates: soluble-fibre hierarchy, Sylow fields, general type, BLIN_2, unitary groups, tori, Witt rings.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
