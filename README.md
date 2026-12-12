@@ -5956,3 +5956,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- the-exact-unit-edit-distance-from-minimum-witness-size:start -->
 - [Exact distance and witness size](ManinEditDistance/ManinEditDistance.lean). For every solvable Manin system, the shortest path between the two prescribed solutions has length $2+2m$, where $m$ is the minimum sum of absolute values of the witness coordinates. For every move budget the proof gives an equivalent bounded witness test. Lean 4.33 with [ManinUnitEdits](ManinUnitEdits/ManinUnitEdits.lean).
 <!-- the-exact-unit-edit-distance-from-minimum-witness-size:end -->
+
+
+<!-- special-linear-tensor-transport-frobenius:start -->
+- [Frobenius multiplication tensors and the diagonal pieces of the radical filtration](SpecialLinearTensorTransport/Frobenius.md) — Polynomial reduction for all commutative Frobenius multiplication tensors in characteristic two and for small diagonal pieces in odd characteristic. Informal proof over fixed finite fields. The unrestricted reduction remains open.
+<!-- special-linear-tensor-transport-frobenius:end -->
