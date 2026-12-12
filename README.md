@@ -6778,3 +6778,10 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 
 [Mathematical proof](Informal/HighPowerSums.md) · Two conditional routes to Erdős problem 324. Non-density on a single quintic surface suffices for a Sidon polynomial. Truncated Vojta gives the stronger conclusion that for each fixed h, all sufficiently high exponents distinguish h-element multisets of positive rationals.
 <!-- highpowersums:end -->
+
+
+<!-- heightsixforcing:start -->
+### At most one forced point in a minimal height-six counterexample
+
+[Mathematical proof](Informal/HeightSixForcing.md) · In a ground-minimal counterexample to the strict-majority formulation of the union-closed sets conjecture of height at most six, the forcing graph has at most one arrow. The proof counts lines through leaves and pairs exceptional low members with distinct two-point avoidance maxima. The cases with zero or one arrow remain open.
+<!-- heightsixforcing:end -->
