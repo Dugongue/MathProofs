@@ -5831,3 +5831,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- tensor-geometry-arithmetictriangle:start -->
 - [The exact modular cost of copying on a nearly saturated triangle](Mathproof/TensorGeometry/ArithmeticTriangle.lean). For wire dimensions $a,b,c$ with $ab\le c+1$ and any integer modulus above 1, Lean proves the minimum squared integral residual for copying $n$ labels is $\max(n-\min(ab,c),0)$. At $(2,2,3)$ the capacity is 3 even though each cut allows 4.
 <!-- tensor-geometry-arithmetictriangle:end -->
+
+
+<!-- tensor-geometry-pathtilt:start -->
+- [Optimal placement bounds for arbitrary positive sums of paths](Mathproof/TensorGeometry/PathTilt.lean). Let $P(t)=\sum_i a_i^t b_i^{1-t}$ for positive wire dimensions. Lean proves the optimal label count $Q_n$ of the expanded powers satisfies $Q_n\le P(s)^n$ for every $s\in[0,1]$, and a single placement $t$ and constant $V\ge0$ satisfy $P(t)^n\le 2\exp(\sqrt{2nV+1}) Q_n$ for every $n$. No reflection symmetry is required.
+<!-- tensor-geometry-pathtilt:end -->
