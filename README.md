@@ -5709,3 +5709,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- special-linear-tensor-transport-anchors:start -->
 - [Matching random code coordinates and removing the tensor oracle](SpecialLinearTensorTransport/Anchors.md) — A deterministic test for random codes and oracle-free comparison for random overcomplete decompositions over fields with two, three or four elements. Informal proof over fixed finite fields. The unrestricted reduction remains open.
 <!-- special-linear-tensor-transport-anchors:end -->
+
+
+<!-- exact-settling-times-for-manin-gate-search:start -->
+- [Settling times for Manin integer gates](ManinBatchClock/ManinBatchClock.lean). For any finite list of polynomial inputs, witness search has a unique first stage by which it finds every solvable input. Deciding whether a given stage suffices is co-RE-complete. Every computable deadline, even one depending on the entire polynomial, misses solvable inputs of arbitrarily large code. Stages count witness codes in Freer’s difference substitution. This Lean 4.33 proof uses `Mathproof.ManinKPFreerGateAdapter` and draws on the [clocked Busy Beaver construction](https://github.com/kolinhuang0427/open-math-results/tree/313fcff443d5470f67193aefae7e4f8baecf1ca0/targets/allender-tr04-044-dtt-rc-decidable).
+<!-- exact-settling-times-for-manin-gate-search:end -->
