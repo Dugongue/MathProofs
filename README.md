@@ -4497,3 +4497,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- powers-radicals-distances-20261212:start -->
 - [Powers, radicals and rational distances](PowersRadicalsAndRationalDistances/) — Written proofs of eventual exact progression maxima, weighted radical bounds, effective equal-power enumeration and simple Lucas divisors under specified Alpöge hypotheses. Includes classical conic finiteness and conditional surface bounds. No formal verification.
 <!-- powers-radicals-distances-20261212:end -->
+
+
+<!-- portfolio-top-fifty-december-2026:start -->
+- [Top 50 proofs and research results](PortfolioTop50December/README.md). December 12, 2026 assessment with links to proof sources and verification limits.
+<!-- portfolio-top-fifty-december-2026:end -->
