@@ -5052,3 +5052,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- proof-simultaneousperfectpowersinrecurrenceswithcompetingroots:start -->
 - [Simultaneous perfect powers in integer recurrences](SimultaneousPerfectPowersInRecurrencesWithCompetingRoots/README.md) — Under effective Vojta, classify all simultaneous powers for prescribed exponents, with effective variable-exponent results when several exponential terms persist. Written proof.
 <!-- proof-simultaneousperfectpowersinrecurrenceswithcompetingroots:end -->
+
+
+<!-- proof-definingthetateparameter:start -->
+- [Recovering the Tate parameter in the integral multiple zeta algebra](DefiningTheTateParameter/README.md) — Under the numerical Hoffman and confluence inputs, define the pair of signs of zeta at two without parameters and determine the algebraic and definable closures of the empty set. Written proof.
+<!-- proof-definingthetateparameter:end -->
