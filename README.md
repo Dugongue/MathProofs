@@ -5037,3 +5037,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- proof-simpleprimedivisorsandeffectivehadamardquotients:start -->
 - [Simple prime divisors and effective Hadamard quotients](SimplePrimeDivisorsAndEffectiveHadamardQuotients/README.md) — Under effective truncated Vojta, compute an ultimately periodic integrality set for a recurrence quotient with simple denominator, including ties among dominant roots. Written proof.
 <!-- proof-simpleprimedivisorsandeffectivehadamardquotients:end -->
+
+
+<!-- special-linear-tensor-transport-algebra:start -->
+- [One extra matrix next to a split simple algebra](SpecialLinearTensorTransport/Algebra.md) — One square-zero addition retains the full special linear problem by character tests even at maximal slice rank. Small deletions admit a reduction to ordinary TI. Informal proof over fixed finite fields. The unrestricted reduction remains open.
+<!-- special-linear-tensor-transport-algebra:end -->
