@@ -5342,3 +5342,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- proof-oraclejumpsinthemultiplezetafield:start -->
 - [Oracle jumps in the multiple zeta field](OracleJumpsInTheMultipleZetaField/README.md) — A single parameter-free quartic defines the integers in every unital subring, and a fixed quartic realizes arbitrary oracle jumps across prime localizations. Conditional written proof.
 <!-- proof-oraclejumpsinthemultiplezetafield:end -->
+
+
+<!-- proof-totallypadicisogenydegreesforeveryalgebraicanchor:start -->
+- [Totally p-adic isogeny degrees for every algebraic anchor](TotallyPadicIsogenyDegreesForEveryAlgebraicAnchor/README.md) — Removes the local embedding condition in the relative degree bound and gives joint decidability for all algebraic anchors under effective mixed Zilber–Pink. Written proof.
+<!-- proof-totallypadicisogenydegreesforeveryalgebraicanchor:end -->
