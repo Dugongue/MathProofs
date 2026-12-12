@@ -1,0 +1,5 @@
+Add DensityHardnessViaFibrationsReducesToSolubleFibreSetsAndIsBlockedOverRationalBasesWithRationallyConnectedFibres: where density hardness cannot come from
+
+DENSE/HIL/WA/WWA birational invariants (blow-ups and local confinement cannot help); for point-dense fibrations DENSE(X) iff soluble-fibre set dense; soluble-fibre sets decidable for quadric, SB, Chatelet, torus-torsor fibres; under CT/HW/Sha-finite, RC fibrations over rational or elliptic bases are density-decidable. Hard instances must be special non-RC of dim >= 2. Partial, negative; written proof, not independently audited.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

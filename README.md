@@ -3952,3 +3952,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- wikipedia-unsolved-list-under-alpoge-index:start -->
 - [WikipediaUnsolvedListUnderAlpogeIndex](WikipediaUnsolvedListUnderAlpogeIndex/) — index of eight packages on Wikipedia's unsolved-problems list with the 41 statements of Alpöge et al. as theorems: idoneal numbers (65), Pillai, Hall, Fermat–Catalan and Skolem settled; cuboid, unit square, Legendre, Brocard partial
 <!-- wikipedia-unsolved-list-under-alpoge-index:end -->
+
+
+<!-- density-hardness-via-fibrations-reduces-to-soluble-fibre-sets-and-is-blocked-over-rational-bases-with-rationally-connected-fibres:start -->
+- [DensityHardnessViaFibrationsReducesToSolubleFibreSetsAndIsBlockedOverRationalBasesWithRationallyConnectedFibres](DensityHardnessViaFibrationsReducesToSolubleFibreSetsAndIsBlockedOverRationalBasesWithRationallyConnectedFibres/) — Density, WA, WWA and the Hilbert property are birational invariants; for point-dense fibrations density of X(K) equals density of the soluble-fibre set, which is decidable for quadric, Severi–Brauer, Châtelet and torus-torsor fibres; conditionally, rationally connected fibrations over rational or elliptic bases are density-decidable (partial, negative).
+<!-- density-hardness-via-fibrations-reduces-to-soluble-fibre-sets-and-is-blocked-over-rational-bases-with-rationally-connected-fibres:end -->
