@@ -4292,3 +4292,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- all-degrees-rational-curves:start -->
 - [Rational curves of every degree on a single smooth hypersurface](AllDegreesRationalCurves/Proof.md) — A uniform genus bound confines rational and elliptic curves to any prescribed projective locus after linear enlargement. On one smooth hypersurface over the rationals every geometric rational curve has a line as its image, yet unrestricted rational-chain connectivity on marked points is computably enumerable complete over every extension field. Written proof with a Lean-checked numerical estimate.
 <!-- all-degrees-rational-curves:end -->
+
+
+<!-- projective-operator-tensor-determinants:start -->
+- [Special-linear tensor isomorphism from projective endomorphisms](ProjectiveOperatorTensorDeterminants/Proof.md) — Informal proofs over fixed finite fields. Constructive determinant recovery on a class containing strongly rigid cubes with high rational slice ranks, and polynomial-time decision for matched projective matrix bases and a class of block triangular tensors. The unrestricted reduction remains open.
+<!-- projective-operator-tensor-determinants:end -->
