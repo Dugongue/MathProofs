@@ -4257,3 +4257,8 @@ OneSmoothHypersurfaceWhereRationalLinesThroughAMovingRationalPointAreUniversal: 
 <!-- out-f3-ia3-and-genus-three-torelli-contain-ftwo-times-ftwo:start -->
 OutF3IA3AndGenusThreeTorelliContainFTwoTimesFTwo: explicit F2xF2 (c -> ucv) in Out(F3), IA3, IO3 and separating-twist F2xF2 in Johnson kernel for g>=3; membership thresholds IA_n/IO_n n>=3, Torelli g>=3; corrects Out(F3) novelty claim of 9a88048
 <!-- out-f3-ia3-and-genus-three-torelli-contain-ftwo-times-ftwo:end -->
+
+
+<!-- transversal-lines-are-decidable-in-three-space-and-universal-in-higher-dimension:start -->
+TransversalLinesAreDecidableInThreeSpaceAndUniversalInHigherDimension: rank-2 completion is the rational transversal-line (Schubert) problem; decidable in P^3, reduces to genus one in P^4 via effective Mordell, Sigma01-complete in a fixed P^N over every number field
+<!-- transversal-lines-are-decidable-in-three-space-and-universal-in-higher-dimension:end -->

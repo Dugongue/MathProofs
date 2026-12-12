@@ -1,0 +1,1 @@
+TransversalLinesAreDecidableInThreeSpaceAndUniversalInHigherDimension: rank-2 completion is the rational transversal-line (Schubert) problem; decidable in P^3, reduces to genus one in P^4 via effective Mordell, Sigma01-complete in a fixed P^N over every number field

@@ -1,0 +1,1 @@
+Add TransversalLinesAreDecidableInThreeSpaceAndUniversalInHigherDimension: rational Schubert problems for lines, decidable in P^3, genus one in P^4, universal in fixed P^N
