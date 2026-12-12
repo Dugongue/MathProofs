@@ -5307,3 +5307,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- proof-sineequationsfromentiretocontinuous:start -->
 - [Sine equations from entire to continuous functions](SineEquationsFromEntireToContinuous/README.md) — One fixed equation with the coordinate and sine encodes infinite branches simultaneously across four familiar rings of functions of one real variable. Unconditional written proof.
 <!-- proof-sineequationsfromentiretocontinuous:end -->
+
+
+<!-- special-linear-tensor-transport-evendivision:start -->
+- [Quadratic slice determinants of division tensors in characteristic two](SpecialLinearTensorTransport/EvenDivision.md) — Pfaffian squarefreeness and transported lines handle the exceptional size-two adjoint factors for a quadratic absolute determinant factor. Informal proof over fixed finite fields. The unrestricted reduction remains open.
+<!-- special-linear-tensor-transport-evendivision:end -->
