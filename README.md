@@ -5447,3 +5447,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- proof-recoveringconsecutivetermsfromanunorderedrecurrencerange:start -->
 - [Recovering consecutive blocks from an unordered recurrence range](RecoveringConsecutiveTermsFromAnUnorderedRecurrenceRange/README.md) — An unconditional effective existential reconstruction by additive equations and disequalities, with a conditional comparison for simple ranges. Written proof.
 <!-- proof-recoveringconsecutivetermsfromanunorderedrecurrencerange:end -->
+
+
+<!-- special-linear-tensor-transport-equivariants:start -->
+- [Recovering hidden labels in rigid cubes by cubic minors](SpecialLinearTensorTransport/Equivariants.md) — A structured random family of high-rank cubes admits nonadaptive joint determinant and witness recovery with high probability. Informal proof over fixed finite fields. The unrestricted reduction remains open.
+<!-- special-linear-tensor-transport-equivariants:end -->
