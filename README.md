@@ -6451,3 +6451,10 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 
 [Lean proof](Mathproof/MatchingSynthesisGap.lean) · For any prime p and any strict order with m comparable pairs, the size N of a tricolored multiplicative matching in its matrix pattern satisfies (N/pᵐ)⁶ ≤ (27/32)ᵐ. For extensions of a finite group A by an n-dimensional elementary abelian p-group, (N/(|A|pⁿ))³ ≤ (27/32)ⁿ.
 <!-- matchingsynthesisgap:end -->
+
+
+<!-- probesynthesislimit:start -->
+### The limiting ratio for universal path catalysts
+
+[Lean proof](Mathproof/ProbeSynthesisLimit.lean) · One sequence of finite catalysts works for every pair of nonempty finite path sums with positive integer dimensions. After tensoring both sides with the same catalyst, the supremum of the one-copy ratio over positive real probes converges to the maximum placement price ratio over the closed unit interval. The theorem gives convergence without a rate.
+<!-- probesynthesislimit:end -->
