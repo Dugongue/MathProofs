@@ -6136,3 +6136,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- tensor-geometry-pathrecovery:start -->
 - [What path probe rates determine](Mathproof/TensorGeometry/PathRecovery.lean). Lean proves that all single-path probes give identical asymptotic rates for two path sums exactly when, at every left-to-right dimension ratio, the total right dimension agrees.
 <!-- tensor-geometry-pathrecovery:end -->
+
+
+<!-- complete-unit-reachability-on-a-fixed-nonnegative-quartic:start -->
+- [Unit reachability on a fixed nonnegative quartic](ManinQuarticEdits/ManinQuarticEdits.lean). Every recursively enumerable set is realized by unit paths between two affine families of zeros of one nonnegative polynomial of degree at most four. In particular, a fixed polynomial suffices for a many-one complete predicate. The construction keeps [product equations](ManinProductEdit/ManinProductEdit.lean) active throughout a walk and tests only linear constraints between the two sheets of [ManinFixedEdits](ManinFixedEdits/ManinFixedEdits.lean). Lean 4.33.
+<!-- complete-unit-reachability-on-a-fixed-nonnegative-quartic:end -->
