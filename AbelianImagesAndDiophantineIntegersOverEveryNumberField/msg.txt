@@ -1,0 +1,5 @@
+Add AbelianImagesAndDiophantineIntegersOverEveryNumberField: strong arithmetic Bombieri-Lang forms fail over every number field
+
+With Z Diophantine in every number field, every abelian rational map into an integer-valued variety with dense points lands in finitely many fibres (stabiliser quotient plus Faltings). The single-map and finite-union arithmetic Bombieri-Lang forms are false over every K; the union form is open, correcting earlier rows that relied on a gap in a published deduction.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

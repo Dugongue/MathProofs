@@ -3447,3 +3447,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- few-left-unknowns-over-every-number-field:start -->
 - [FewLeftUnknownsOverEveryNumberField](FewLeftUnknownsOverEveryNumberField/) — Over every number field K the left-unknown threshold of bilinear systems is finite and pinned to {n*(K), n*(K)+1} by the unknown threshold of Hilbert's tenth problem; three left unknowns reduce to genus-one curves.
 <!-- few-left-unknowns-over-every-number-field:end -->
+
+
+<!-- abelian-images-and-diophantine-integers-over-every-number-field:start -->
+- [AbelianImagesAndDiophantineIntegersOverEveryNumberField](AbelianImagesAndDiophantineIntegersOverEveryNumberField/) — Abelian-variety images of K-points in an integer-valued variety lie in finitely many fibres, so one- and finitely-many-map arithmetic Bombieri-Lang forms fail over every number field; the Hindry-Silverman union form stays open because the deduction that refuted it has a gap.
+<!-- abelian-images-and-diophantine-integers-over-every-number-field:end -->
