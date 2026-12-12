@@ -4972,3 +4972,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- proof-sparselaurentequationsinmovingunitgroups:start -->
 - [Boolean systems of sparse Laurent equations in moving unit groups](SparseLaurentEquationsInMovingUnitGroups/README.md) — Under truncated Vojta, bounded degree and sparsity give NP membership with compressed exponents. Bounded variables and primes give unambiguous verification of a full solution description. Written proof.
 <!-- proof-sparselaurentequationsinmovingunitgroups:end -->
+
+
+<!-- lens-joint-primes:start -->
+[Joint prime observations](LensJointPrimes/README.md) shows that two inequivalent multiquadratic root sets first become indistinguishable by all joint tests at up to $k$ primes at degree $\prod_{i=0}^k(1+2^i)$ when the field rank exceeds $k$. The written proof realizes the threshold by marked line pencils and Manin extension classes for $k\ge1$, reduces triple-test selection to binary Sidon sets, and gives an explicit prime cutoff conditional on Dedekind ERH.
+<!-- lens-joint-primes:end -->
