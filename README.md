@@ -4532,3 +4532,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- special-linear-tensor-transport-single:start -->
 - [One tensor comparison for solvable matrix covers](SpecialLinearTensorTransport/Single.md) — A determinant line construction gives a many-one reduction for a polynomial list of joint covering translates. Informal proof over fixed finite fields. The unrestricted reduction remains open.
 <!-- special-linear-tensor-transport-single:end -->
+
+
+<!-- special-linear-tensor-transport-relaxedimage:start -->
+- [Reconstructing determinant images from relaxed fibres](SpecialLinearTensorTransport/RelaxedImage.lean) — Lean verifies that sound outputs containing the kernel image and lifts of quotient generators generate the entire image. Only this group lemma is formally verified. The unrestricted tensor reduction remains open.
+<!-- special-linear-tensor-transport-relaxedimage:end -->
