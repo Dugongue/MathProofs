@@ -5901,3 +5901,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- special-linear-tensor-transport-defect:start -->
 - [Matching random summands over arbitrary fixed fields](SpecialLinearTensorTransport/Defect.md) — Deterministic oracle-free comparison at logarithmic excess and a reduction to listing low-rank contractions at linear excess. Informal proof over fixed finite fields. The unrestricted reduction remains open.
 <!-- special-linear-tensor-transport-defect:end -->
+
+
+<!-- special-linear-tensor-transport-smooth:start -->
+- [Full special-linear difficulty at minimum border rank](SpecialLinearTensorTransport/Smooth.md) — The unrestricted reduction is equivalent to its restriction to smoothable local multiplication tensors with explicit split degenerations and pure-power slice determinants. Informal proof over fixed finite fields. The unrestricted reduction remains open.
+<!-- special-linear-tensor-transport-smooth:end -->
