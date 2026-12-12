@@ -5582,3 +5582,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- special-linear-tensor-transport-orientation:start -->
 - [Determinant constraints from a square Koszul map](SpecialLinearTensorTransport/Orientation.md) — One ordinary TI query with polynomial expected construction cost on uniform rectangular formats under an explicit arithmetic condition. Informal proof over fixed finite fields. The unrestricted reduction remains open.
 <!-- special-linear-tensor-transport-orientation:end -->
+
+
+<!-- special-linear-tensor-transport-transfer:start -->
+- [Rational determinant signs and magnitudes](SpecialLinearTensorTransport/Transfer.md) — One ordinary rational TI decision for balanced inputs under spectral and trace conditions, with a separate test for real signs. Informal proof over the rationals. The unrestricted reduction remains open.
+<!-- special-linear-tensor-transport-transfer:end -->
