@@ -6261,3 +6261,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- complete-unit-reachability-on-a-fixed-cubic-graph:start -->
 - [Complete unit reachability on a fixed cubic graph](ManinCubicEdits/ManinCubicEdits.lean). A single integral polynomial of degree at most three defines a graph with one partial derivative identically one. Unit-step reachability between two affine families of integer zeros is many-one complete for recursively enumerable predicates. The construction uses [checksum constraints](ManinChecksumEdit/ManinChecksumEdit.lean) to verify the quadratic gates of [ManinFixedEdits](ManinFixedEdits/ManinFixedEdits.lean) one at a time. Lean 4.33.
 <!-- complete-unit-reachability-on-a-fixed-cubic-graph:end -->
+
+
+<!-- special-linear-tensor-transport-twolayers:start -->
+- [Only the first two layers of the dual need small steps](SpecialLinearTensorTransport/TwoLayers.md) — Determinant recovery in characteristic two controlled by the socle and simple types of one cokernel, allowing even linear total deficit. Informal proof over fixed finite fields. The unrestricted reduction remains open.
+<!-- special-linear-tensor-transport-twolayers:end -->
