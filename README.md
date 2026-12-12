@@ -4337,3 +4337,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- manin-ganz-restriction-arithmetic:start -->
 - [Manin–Ganz · Restriction and arithmetic](ManinGanzRestrictionAndArithmetic/README.md). Five written proofs on the cyclic-cover cutoff, seeded tilings for Moore targets, section problems, a root-system dichotomy for core equations and arithmetic in matrix orbits. A smooth family has prescribed integral image and affine-space counts over all finite rings. The general semisimple decision algorithm assumes the announced effective Subspace Theorem.
 <!-- manin-ganz-restriction-arithmetic:end -->
+
+
+<!-- manin-ganz-clock-recurrence:start -->
+- [Signed countdown recurrence](ManinGanzHexagonPaths/ManinClockRecurrence20261212.lean). Lean verifies the bound on return times and the exact base-four countdown identity used in the infinite path construction.
+<!-- manin-ganz-clock-recurrence:end -->
