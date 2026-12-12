@@ -4132,3 +4132,8 @@ RealLinesOnRealHypersurfacesUniversalityAndExistentialRealsCompleteness: real li
 <!-- thresholds-for-schemes-of-lines-on-complete-intersections:start -->
 ThresholdsForSchemesOfLinesOnCompleteIntersections: Pointed cones give non-reduced schemes of lines on smooth complete intersections of codimension c at index <= 3-2c (index -1 for c=2); pencil-type lines in every codimension; exact degree 2N-2 for a single reduced line.
 <!-- thresholds-for-schemes-of-lines-on-complete-intersections:end -->
+
+
+<!-- schemes-of-lines-universality-generalisations-index:start -->
+SchemesOfLinesUniversalityGeneralisationsIndex: index of 13 packages generalising scheme-of-lines universality
+<!-- schemes-of-lines-universality-generalisations-index:end -->
