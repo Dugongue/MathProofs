@@ -6281,3 +6281,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- special-linear-tensor-transport-paritygroup:start -->
 - [Hidden orthogonal signs with arbitrarily matched occurrences](SpecialLinearTensorTransport/ParityGroup.md) — An exponential query bound when the defining entries are withheld, allowing permutations of occurrences and bounded-order auxiliary tensors. Informal proof over fixed finite fields. The unrestricted reduction remains open.
 <!-- special-linear-tensor-transport-paritygroup:end -->
+
+
+<!-- special-linear-tensor-transport-generators:start -->
+- [Counting exterior syzygies by their generators](SpecialLinearTensorTransport/Generators.md) — Deterministic oracle-free comparison on the independent rectangular models for second dimension at least a sufficiently large constant times the first squared. Informal proof over fixed finite fields. The unrestricted reduction remains open.
+<!-- special-linear-tensor-transport-generators:end -->
