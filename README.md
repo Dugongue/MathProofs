@@ -5127,3 +5127,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- special-linear-tensor-transport-orthogonal:start -->
 - [Quadratic factors and a second additive test in characteristic two](SpecialLinearTensorTransport/Orthogonal.md) — A short list controls additive images and base determinant norms even after imposing coupled additive conditions on a product of classical groups. Informal proof over fixed finite fields. The unrestricted reduction remains open.
 <!-- special-linear-tensor-transport-orthogonal:end -->
+
+
+<!-- proof-negativektheoryofintegralmultiplezetavalues:start -->
+- [Negative K-theory of the integral multiple zeta algebra](NegativeKTheoryOfIntegralMultipleZetaValues/README.md) — Under the Hoffman and confluence inputs, negative K-groups vanish for all finite polynomial and Laurent polynomial extensions. Written proof.
+<!-- proof-negativektheoryofintegralmultiplezetavalues:end -->
