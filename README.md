@@ -6658,3 +6658,10 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 
 [Lean proof](Mathproof/MatchingSynthesisTripleProduct.lean) · For any finite group G with a normal elementary abelian subgroup of order pʳ, every simultaneous triple product family satisfies (∑ᵢ (|Xᵢ||Yᵢ||Zᵢ|)^(2/3))³ · 32ʳ ≤ |G|³ · 27ʳ. The sizes can differ from one triple to the next.
 <!-- matchingsynthesistripleproduct:end -->
+
+
+<!-- probesynthesissize:start -->
+### How many catalyst blocks are needed near the optimum?
+
+[Lean proof](Mathproof/ProbeSynthesisSize.lean) · For a unit path compared with the mirror pair (4,1) and (1,4), every finite catalyst with N blocks achieving a uniform comparison factor r satisfies 4r − 1 ≥ 1/(288 N²). This lower bound is independent of the wire dimensions.
+<!-- probesynthesissize:end -->
