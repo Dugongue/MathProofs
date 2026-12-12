@@ -6420,3 +6420,10 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 
 [Lean proof](Mathproof/MatchingSynthesisUniform.lean) · For matrices over a prime field supported off the identity on any finite strict partial order, the bound depends only on the field and the number m of comparable pairs. Over the binary field every tricolored multiplicative matching of size N satisfies N⁶ ≤ 54ᵐ.
 <!-- matchingsynthesisuniform:end -->
+
+
+<!-- degreesynthesistwomarks:start -->
+### Two fixed marks and the exact exceptional set
+
+[Lean proof](Mathproof/DegreeSynthesisTwoMarks.lean) · For any recursively enumerable set R, one cone works for every pair of distinct integer markings i and j. The translated profiles have coherent solutions at all moduli. Integral solvability holds precisely on R together with an explicit finite exceptional set. For an extra solution, (2n − i − j)² must divide (4 + (i − j)²)³. The proof gives the remaining arithmetic tests in both directions.
+<!-- degreesynthesistwomarks:end -->
