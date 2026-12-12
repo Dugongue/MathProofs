@@ -5287,3 +5287,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- proof-twovariableexponentialequationswithbivariatecoefficients:start -->
 - [Two-variable exponential equations with bivariate coefficients](TwoVariableExponentialEquationsWithBivariateCoefficients/README.md) — A computable condition on leading forms gives existence and infinitude tests, with Presburger cuts for totally real bases. Conditional written proof using effective truncated Vojta.
 <!-- proof-twovariableexponentialequationswithbivariatecoefficients:end -->
+
+
+<!-- proof-complexityofcyclotomicdegreeloss:start -->
+- [Complexity of cyclotomic degree loss](ComplexityOfCyclotomicDegreeLoss/README.md) — Under rational abc, deciding whether a prescribed drop occurs below a moving exponent bound is NP-complete even for products of odd translates of powers of two. Written proof.
+<!-- proof-complexityofcyclotomicdegreeloss:end -->
