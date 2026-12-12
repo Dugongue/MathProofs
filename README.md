@@ -6701,3 +6701,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- tensor-methods-3-20261212:start -->
 - [Applications of branch geometry and local arithmetic](TensorMethodsApplications/README.md). A fixed logarithmic germ has an undecidable unit-disk test. Companion proofs treat entropy identities, shortest differences and row degrees. Informal proofs with dependencies stated separately.
 <!-- tensor-methods-3-20261212:end -->
+
+
+<!-- tensor-methods-4-20261212:start -->
+- [Two finite poles, entropy returns, local lists and weighted diagonal tensors](TensorMethodsExtensions/README.md). A fixed rational Fuchsian system and a fixed entropy source each have an undecidable return test. Further results give an exact list decoder and a multilinear comparison theorem. Informal proofs with dependencies stated separately.
+<!-- tensor-methods-4-20261212:end -->
