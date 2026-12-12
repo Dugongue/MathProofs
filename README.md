@@ -5427,3 +5427,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- separating-decorations-for-lens-reconstruction:start -->
 [Separating Decorations for Nonabelian Lens Reconstruction](SeparatingDecorationsForLensReconstruction/README.md) gives an informal written proof that subset-sum-separating representation-valued decorations recover every synchronized fixed-point observation from single-label data, with an exact matrix-coefficient extension, a finite Manin--Ganz application, and conditional tensor, adelic, period, and effective Frobenius interfaces; no Lean verification is claimed.
 <!-- separating-decorations-for-lens-reconstruction:end -->
+
+
+<!-- proof-asparseorderfourrecurrencedefinesmultiplication:start -->
+- [A sparse order-four recurrence defines multiplication](ASparseOrderFourRecurrenceDefinesMultiplication/README.md) — For each integer q at least five, the range of n² + qⁿ gives a fixed positive existentially complete problem over additive integers. Unconditional written proof with finite verification.
+<!-- proof-asparseorderfourrecurrencedefinesmultiplication:end -->
