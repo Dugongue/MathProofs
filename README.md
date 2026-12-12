@@ -5991,3 +5991,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- tensor-geometry-extremalprimepower:start -->
 - [Weighted tricolored sum-free bounds for abelian prime-power groups](Mathproof/TensorGeometry/ExtremalPrimePower.lean). For a product of cyclic groups of orders $p^{k_i}$, Lean proves a tricolored zero-sum matching bound using a separate geometric weight for each coordinate. The proof expands binomial filters in characteristic $p$ and applies the three-site support inequality.
 <!-- tensor-geometry-extremalprimepower:end -->
+
+
+<!-- tensor-geometry-networkprogressions:start -->
+- [A progression criterion for triangle label extraction](Mathproof/TensorGeometry/NetworkProgressions.lean). The origin-and-step construction on three wires extracts a diagonal precisely when the step set has no nontrivial three-term arithmetic progression. Lean proves the equivalence for additive cancellative commutative monoids and applies the Behrend bound to cyclic wires of size $2n+1$.
+<!-- tensor-geometry-networkprogressions:end -->
