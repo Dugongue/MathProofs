@@ -4742,3 +4742,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- proof-localclosuredimensionsandtheirfrobeniusdistribution:start -->
 - [Local closure dimensions and their Frobenius distribution](LocalClosureDimensionsAndTheirFrobeniusDistribution/README.md) — Compute a single-place bound over number fields. Weak p-adic Schanuel gives equality for affine groups and Dedekind ERH provides small representatives. Written proof.
 <!-- proof-localclosuredimensionsandtheirfrobeniusdistribution:end -->
+
+
+<!-- proof-primepowersavingsfortensornetworks:start -->
+- [Prime powers admitting short tensor networks](PrimePowerSavingsForTensorNetworks/README.md) — Conditional on adelic tensor comparison, a weighted product of all prime powers permitting a cost saving is bounded by the Frobenius norm, sharply even at full flattening rank. Written proof.
+<!-- proof-primepowersavingsfortensornetworks:end -->
