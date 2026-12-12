@@ -6141,3 +6141,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- complete-unit-reachability-on-a-fixed-nonnegative-quartic:start -->
 - [Unit reachability on a fixed nonnegative quartic](ManinQuarticEdits/ManinQuarticEdits.lean). Every recursively enumerable set is realized by unit paths between two affine families of zeros of one nonnegative polynomial of degree at most four. In particular, a fixed polynomial suffices for a many-one complete predicate. The construction keeps [product equations](ManinProductEdit/ManinProductEdit.lean) active throughout a walk and tests only linear constraints between the two sheets of [ManinFixedEdits](ManinFixedEdits/ManinFixedEdits.lean). Lean 4.33.
 <!-- complete-unit-reachability-on-a-fixed-nonnegative-quartic:end -->
+
+
+<!-- coherent-degree-one-solutions-at-all-finite-moduli:start -->
+- [Compatible degree-one solutions at all finite moduli](ManinCompatibleMarks/ManinCompatibleMarks.lean). Two integral solutions of degrees two and three suffice to construct a compatible family of degree-one solutions modulo every positive integer. Each representative has degree exactly one and a quadratic error divisible by its modulus. This proves the finite congruence assertion for the [marked cone](ManinFixedMarks/ManinFixedMarks.lean), including inputs with no integral degree-one solution. Lean 4.33.
+<!-- coherent-degree-one-solutions-at-all-finite-moduli:end -->
