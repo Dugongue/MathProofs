@@ -4697,3 +4697,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- proof-mixedperioddisjointness:start -->
 - [Multiple zeta values, logarithms and abelian periods](MixedPeriodDisjointness/README.md) — Conditional on the period orbit and mixed Tate inputs, multiple zeta and abelian period fields are linearly disjoint over the Tate parameter, with independent logarithms. Written proof.
 <!-- proof-mixedperioddisjointness:end -->
+
+
+<!-- proof-poonendimensionboundiscomputableforcommutativealgebraicgroups:start -->
+- [Computing the algebraic dimension bound for commutative groups](PoonenDimensionBoundIsComputableForCommutativeAlgebraicGroups/README.md) — Compute the bound of Poonen over the rationals and semidecide equality with the p-adic closure dimension for compact inputs. Written proof.
+<!-- proof-poonendimensionboundiscomputableforcommutativealgebraicgroups:end -->
