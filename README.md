@@ -4097,3 +4097,8 @@ CountsOfRationalLinesByPluckerHeightAreExactlyPointCountsOnTheFanoScheme: exact 
 <!-- every-projective-family-is-lines-through-amoving-point-but-relative-fano-schemes-are-isotrivial:start -->
 EveryProjectiveFamilyIsLinesThroughAMovingPointButRelativeFanoSchemesAreIsotrivial: smooth hypersurface families over proper bases have isotrivial Fano schemes; every projective family over a projective base is the scheme of lines through a moving point on one smooth hypersurface
 <!-- every-projective-family-is-lines-through-amoving-point-but-relative-fano-schemes-are-isotrivial:end -->
+
+
+<!-- line-closed-schemes-are-the-fano-schemes-of-smooth-divisors:start -->
+LineClosedSchemesAreTheFanoSchemesOfSmoothDivisors: in any smooth ambient A the Fano schemes of smooth divisors of large degree are exactly the line-closed subschemes of F(A); Grassmannians, quadrics, products; every chain W_1 in ... in W_k as Fano schemes of a flag of smooth complete intersections; maximal k-planes prescribed independently
+<!-- line-closed-schemes-are-the-fano-schemes-of-smooth-divisors:end -->

@@ -1,0 +1,8 @@
+Add LineClosedSchemesAreTheFanoSchemesOfSmoothDivisors: Fano schemes of smooth divisors in any smooth ambient
+
+Line-closedness F(S_W) = W is necessary for W = F(X), X in A, and sufficient
+for smooth complete intersections in A given room kappa(S_W)+c <= dim A.
+Applications: Grassmannians, split quadrics, products; chains and pairs of
+Fano schemes on flags of smooth complete intersections; maximal r-planes on
+complete intersections; maximal k-planes prescribed independently.
+Written proofs, not independently audited.
