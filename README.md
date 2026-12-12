@@ -4792,3 +4792,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- proof-bordertensornetworksinvaryingcharacteristic:start -->
 - [A degree penalty for border tensor networks in varying characteristic](BorderTensorNetworksInVaryingCharacteristic/README.md) — A lifting lemma for polynomial images gives precision inverse to image degree. Under adelic comparison this bounds the product of primes allowing cheaper border networks. Written proof.
 <!-- proof-bordertensornetworksinvaryingcharacteristic:end -->
+
+
+<!-- lens-gluing-zeros:start -->
+[When gluing counts coincide](LensGluingZeros/README.md) computes all rule multiplicities giving equal homotopy-class counts into finite-group classifying spaces, conditional on OpenAI’s effective truncated Vojta inequality. The written proof treats cancellations through unit equations and gives a separate unconditional undecidability result for commuting unipotent matrix weights.
+<!-- lens-gluing-zeros:end -->
