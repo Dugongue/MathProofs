@@ -5542,3 +5542,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- special-linear-tensor-transport-degreetwo:start -->
 - [Hidden supports of degree two](SpecialLinearTensorTransport/DegreeTwo.md) — Polynomial search and exact counts for hidden supports of degree at most two via compression of chains of repeated pairs. Informal proof over fixed finite fields. The unrestricted reduction remains open.
 <!-- special-linear-tensor-transport-degreetwo:end -->
+
+
+<!-- special-linear-tensor-transport-planes:start -->
+- [Dense cubes with a hidden orbit of planes](SpecialLinearTensorTransport/Planes.md) — An oracle-free polynomial algorithm with high probability for a correlated model with uniform individual slices. Informal proof over fixed finite fields. The unrestricted reduction remains open.
+<!-- special-linear-tensor-transport-planes:end -->
