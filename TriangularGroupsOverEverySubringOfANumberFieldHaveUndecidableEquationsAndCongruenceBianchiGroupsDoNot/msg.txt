@@ -1,0 +1,5 @@
+Add TriangularGroupsOverEverySubringOfANumberFieldHaveUndecidableEquationsAndCongruenceBianchiGroupsDoNot: B_3/U_3 undecidable over every subring, congruence Bianchi decidable
+
+Explicit e-interpretation of (R,+,*) in B_3(R) and U_3(R) by commutator equations with two constants; with H10 Sigma^0_1-hard over every subring of every number field this makes DP(B_3(R)) Sigma^0_1-hard for all such R, closing the open B_3 row of the imaginary-quadratic flip table (no flip). Torsion-free congruence subgroups Gamma(m) (m >= 5) of Bianchi groups are relatively hyperbolic with Z^2 cusps, so Dahmani gives decidable existential theory: a congruence flip against SL_2(K).
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

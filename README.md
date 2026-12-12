@@ -3497,3 +3497,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- hasse-principle-and-brauer-manin-sufficiency-are-undecidable-over-every-number-field:start -->
 - [HassePrincipleAndBrauerManinSufficiencyAreUndecidableOverEveryNumberField](HassePrincipleAndBrauerManinSufficiencyAreUndecidableOverEveryNumberField/) — Over every number field, deciding whether a projective geometrically integral variety satisfies the Hasse principle is Sigma^0_1-complete, and deciding whether the Brauer-Manin obstruction is the only one is Sigma^0_1-hard; curves obey Mazur at every place, so a Mazur counterexample has dimension between 2 and n_Z(K)+1.
 <!-- hasse-principle-and-brauer-manin-sufficiency-are-undecidable-over-every-number-field:end -->
+
+
+<!-- triangular-groups-over-every-subring-of-anumber-field-have-undecidable-equations-and-congruence-bianchi-groups-do-not:start -->
+- [TriangularGroupsOverEverySubringOfANumberFieldHaveUndecidableEquationsAndCongruenceBianchiGroupsDoNot](TriangularGroupsOverEverySubringOfANumberFieldHaveUndecidableEquationsAndCongruenceBianchiGroupsDoNot/) — Explicit commutator equations interpret R in B_3(R) and U_3(R), so their Diophantine problem is Sigma^0_1-hard over every subring of every number field (B_3 never flips), while torsion-free congruence Bianchi groups Gamma(m), m >= 5, have decidable existential theory against Sigma^0_1-complete SL_2(K).
+<!-- triangular-groups-over-every-subring-of-anumber-field-have-undecidable-equations-and-congruence-bianchi-groups-do-not:end -->
