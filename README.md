@@ -6501,3 +6501,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 
 [Lean proof](Mathproof/MatchingSynthesisGroupBorder.lean) · Let G be any extension of a finite group by an elementary abelian p-group of dimension n. For polynomial local maps over any extension of the prime field of characteristic p, every diagonal of size N obtained as the leading term from the full multiplication tensor satisfies (N/|G|)³ ≤ (27/32)ⁿ. There is no restriction on the order of the leading term.
 <!-- matchingsynthesisgroupborder:end -->
+
+
+<!-- special-linear-tensor-transport-borderlaw:start -->
+- [Singular labels of independent cubes](SpecialLinearTensorTransport/BorderLaw.md) — A chain of kernels gives complete frames at a singular label with a bound on every fixed moment of failed search cost. Informal proof over fixed finite fields. The unrestricted reduction remains open.
+<!-- special-linear-tensor-transport-borderlaw:end -->
