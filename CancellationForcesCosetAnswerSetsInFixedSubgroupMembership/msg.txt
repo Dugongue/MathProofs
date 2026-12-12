@@ -1,0 +1,1 @@
+Add CancellationForcesCosetAnswerSetsInFixedSubgroupMembership: a cancellation barrier and a nontriviality criterion for fixed-object universality

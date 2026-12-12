@@ -4177,3 +4177,8 @@ AdditionAndSquaresFormAFixedUniversalConstraintTemplate: under Büchi's problem 
 <!-- field-spectra-of-fixed-varieties-reduce-to-fixed-special-subvarieties-and-mordell-weil-ranks:start -->
 FieldSpectraOfFixedVarietiesReduceToFixedSpecialSubvarietiesAndMordellWeilRanks: for fixed X over a number field, X(F) is finite and computable off a fixed set of non-general-type subvarieties, uniformly in F; genus-one and abelian field spectra reduce to Mordell-Weil ranks; integral points on fixed affine curves are decidable over every O_{F,S}; dichotomy table of fixed arithmetic objects after the confirmed statements
 <!-- field-spectra-of-fixed-varieties-reduce-to-fixed-special-subvarieties-and-mordell-weil-ranks:end -->
+
+
+<!-- cancellation-forces-coset-answer-sets-in-fixed-subgroup-membership:start -->
+CancellationForcesCosetAnswerSetsInFixedSubgroupMembership: power-marked membership in a fixed subgroup has coset answer sets, so is never strongly universal; nontriviality criteria N1-N4 and a classification of classical fixed-object results
+<!-- cancellation-forces-coset-answer-sets-in-fixed-subgroup-membership:end -->

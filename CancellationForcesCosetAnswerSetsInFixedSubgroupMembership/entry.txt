@@ -1,0 +1,1 @@
+CancellationForcesCosetAnswerSetsInFixedSubgroupMembership: power-marked membership in a fixed subgroup has coset answer sets, so is never strongly universal; nontriviality criteria N1-N4 and a classification of classical fixed-object results
