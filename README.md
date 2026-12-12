@@ -4922,3 +4922,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- proof-commutingthreebythreehyperplanereachability:start -->
 - [Commuting three by three hyperplane reachability](CommutingThreeByThreeHyperplaneReachability/README.md) — Under a binary form height inequality, the problem is NP-complete with doubly exponential shortest words. Two fixed matrices already force this length unconditionally. Written proof.
 <!-- proof-commutingthreebythreehyperplanereachability:end -->
+
+
+<!-- proof-optimalassociatordenominators:start -->
+- [Optimal denominators of rational associators](OptimalAssociatorDenominators/README.md) — An even associator attains the compulsory denominators simultaneously. Numerical Hoffman and confluence inputs give a conditional integral retraction for multiple zeta values. Written proof.
+<!-- proof-optimalassociatordenominators:end -->
