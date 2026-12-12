@@ -5187,3 +5187,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- adelic-period-budget-certificate:start -->
 [Adelic Period Budget for Marked Line Retractions](AdelicPeriodBudgetCertificate/README.md) gives an informal written certificate theorem combining full-rank Manin marked retractions, Ganz universal line parameters, and Lens labelled joint Frobenius marks; effective enumeration is conditional on the stated effective abc and truncated Vojta inputs, effective prime supply on Dedekind ERH, and compatible period presentations, while the period-orbit, adelic comparison, and three-leg tensor bounds use the cited December 12 theorem inputs, with no formal verification claimed.
 <!-- adelic-period-budget-certificate:end -->
+
+
+<!-- special-linear-tensor-transport-hiddensupport:start -->
+- [Detecting hidden matrix supports inside larger tensor slices](SpecialLinearTensorTransport/HiddenSupport.md) — Formal minors and idealizers expose coordinate subspaces even with some dense perturbations of quadratic dimension. Informal proof over fixed finite fields. The unrestricted reduction remains open.
+<!-- special-linear-tensor-transport-hiddensupport:end -->
