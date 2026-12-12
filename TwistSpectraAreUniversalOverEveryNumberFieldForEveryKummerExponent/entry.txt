@@ -1,0 +1,1 @@
+TwistSpectraAreUniversalOverEveryNumberFieldForEveryKummerExponent: one fixed smooth projective variety over any number field whose mu_l-twists with points realise any c.e. set; local set decidable, gap not c.e.; twists of genus>=2 curves and hereditarily general type varieties decidable; surfaces of general type reduce to ranks of twists of finitely many elliptic curves
