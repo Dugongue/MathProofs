@@ -1,0 +1,8 @@
+Add ToricMotivicSpectraClassIsHPolynomial: K0 class of toric motivic spectra is the h-polynomial in L
+
+[X_Sigma+] = sum_i h_i(Sigma) L^i in K0(MS(S)^omega) = K0(logSH(S)^omega)
+for every smooth complete fan and qcqs base S, using only blow-up and
+Zariski excision plus toric weak factorization; L is transcendental over
+characteristic-0 fields, so equality of classes is decidable.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

@@ -3832,3 +3832,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- log-cohomology-is-a1-colocalization:start -->
 - [LogCohomologyIsA1Colocalization](LogCohomologyIsA1Colocalization/) — Via Park's MS = logSH: log motives of proper SNC pairs are A¹-local in MS(k), and log E-cohomology equals the A¹-colocalization E^♭ of the interior for every motivic spectrum E.
 <!-- log-cohomology-is-a1-colocalization:end -->
+
+
+<!-- toric-motivic-spectra-class-is-hpolynomial:start -->
+- [ToricMotivicSpectraClassIsHPolynomial](ToricMotivicSpectraClassIsHPolynomial/) — Over any qcqs base, the class of a smooth complete toric variety in K0 of compact non-A¹-invariant (equivalently log) motivic spectra is its h-polynomial evaluated at the Lefschetz class, and over characteristic 0 this class determines the h-vector.
+<!-- toric-motivic-spectra-class-is-hpolynomial:end -->
