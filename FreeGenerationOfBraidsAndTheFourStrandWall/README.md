@@ -51,7 +51,7 @@ Neumann asked (Kourovka 19.60) for an algorithm that decides free generation by 
 
 1. Two braids in B_n for 4 ≤ n < n_0. B_4 cannot contain the wreath-type group used here, because it has no ℤ^4.
 2. Identity problem and group problem in B_4. Semigroup freeness in B_4.
-3. Free generation in SL_3(ℤ) (open core: Zariski-dense thin tuples) and in SL_n(ℤ), 4 ≤ n ≤ 9. Does A(C_5) embed in SL_4(ℤ)?
+3. Free generation in SL_3(ℤ) (open core: Zariski-dense thin tuples) and in SL_4(ℤ). (Correction 2026-12-12: Wang, arXiv math/0701493, Thm 13, already embeds A(C_5) in SL_5(ℤ), so the construction here gives co-c.e.-hard free generation in SL_n(ℤ) for every n ≥ 5; only n = 4 remains open here.) Does A(C_5) embed in SL_4(ℤ)?
 4. Closed surfaces: pairs of mapping classes of a closed surface of large genus (this needs a free cyclic symmetry and control of boundary twists).
 5. Is abstract freeness of a two-generated braid subgroup co-c.e.? (The commuting case needs an algorithm for relations between commuting braids.)
 
