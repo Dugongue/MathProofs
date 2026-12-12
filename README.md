@@ -5262,3 +5262,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- proof-totallypadicfieldsandalgebraicisogenyorbits:start -->
 - [Totally p-adic fields and algebraic isogeny orbits](TotallyPadicFieldsAndAlgebraicIsogenyOrbits/README.md) — Effective relative degree cutoffs for CM and locally embeddable anchors, with joint decidability under effective mixed Zilber–Pink. Written proof.
 <!-- proof-totallypadicfieldsandalgebraicisogenyorbits:end -->
+
+
+<!-- special-linear-tensor-transport-diagrams:start -->
+- [Search and exact counts with overlapping restrictions](SpecialLinearTensorTransport/Diagrams.md) — A joint calculation retains linear arrows and all auxiliary subspace matches, giving exact witness and counting reductions at small local slice rank. Informal proof over fixed finite fields. The unrestricted reduction remains open.
+<!-- special-linear-tensor-transport-diagrams:end -->
