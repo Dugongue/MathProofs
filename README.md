@@ -5462,3 +5462,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- proof-primechainsforexponentialcircuits:start -->
 - [Prime chains for shared exponential circuits](PrimeChainsForExponentialCircuits/README.md) — Under Schanuel and Dedekind ERH, logarithmic exponential depth allows coRP identity testing even with shared circuits inside exponents. Conditional written proof with a local variant.
 <!-- proof-primechainsforexponentialcircuits:end -->
+
+
+<!-- proof-positiveexistentialrecoverywithoscillatingroots:start -->
+- [Positive existential recovery with oscillating roots](PositiveExistentialRecoveryWithOscillatingRoots/README.md) — A polynomial term and a dominant positive base allow additive block recovery under spectral conditions. A quadratic term gives conjunctive undecidability even for the range of n² + 2ⁿ. Unconditional written proof.
+<!-- proof-positiveexistentialrecoverywithoscillatingroots:end -->
