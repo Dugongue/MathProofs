@@ -6026,3 +6026,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- manin-undecidability-for-every-nonempty-multiplication-table:start -->
 - [An integer character from a rank-one slice](ManinScalarSlice/ManinScalarSlice.lean). If a scalar projection of an integral bilinear map is nonzero and its two-by-two minors vanish, the adjoint ring has an integer character. The same criterion on the reduced map yields undecidability for Manin systems. Applied to total mass, this proves undecidability for the convolution tensor of every nonempty finite multiplication table, including nonassociative tables without an identity. Lean 4.33 with `Mathproof.ManinKPFinal`.
 <!-- manin-undecidability-for-every-nonempty-multiplication-table:end -->
+
+
+<!-- tensor-geometry-arithmeticdoubletriangle:start -->
+- [Exact monomial copying capacity of two binary triangles](Mathproof/TensorGeometry/ArithmeticDoubleTriangle.lean). Two copies with joint monomial integral maps share nine labels, compared with four by independent copying. For arbitrary modulus $q>1$, Lean verifies an explicit nine-label code and proves the minimum squared residual for $n$ labels in this model is $\max(n-9,0)$.
+<!-- tensor-geometry-arithmeticdoubletriangle:end -->
