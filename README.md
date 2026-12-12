@@ -4147,3 +4147,8 @@ SubgroupMembershipIsUndecidableInAutF2AndOutF3: a copy of the pentagon group A(C
 <!-- fixed-target-degree-sets-are-closed-under-self-degrees-and-are-subgroups-for-tori:start -->
 FixedTargetDegreeSetsAreClosedUnderSelfDegreesAndAreSubgroupsForTori: degree sets D(M,N) are closed under D(N,N) and D(M,M) and finite when ||N|| > 0, so a fixed-target Murphy law needs an inflexible target of zero simplicial volume; into the n-torus every degree set is a subgroup cZ (value sets of integral multilinear forms are content times Z), into CP^2 it is a quadratic-form value set (decidable, Siegel), and into CP^3 the problem is equivalent to representing integers by integral cubic forms. Informal, not independently audited.
 <!-- fixed-target-degree-sets-are-closed-under-self-degrees-and-are-subgroups-for-tori:end -->
+
+
+<!-- integer-entry-completion-collapses-along-retractions:start -->
+IntegerEntryCompletionCollapsesAlongRetractions: integer-entry completion over F_q[t], F_q[t,1/t], Z[t] equals completion over the retract; refutes the rank-two unit law for global fields and corrects three earlier table cells
+<!-- integer-entry-completion-collapses-along-retractions:end -->

@@ -1,0 +1,1 @@
+IntegerEntryCompletionCollapsesAlongRetractions: integer-entry completion over F_q[t], F_q[t,1/t], Z[t] equals completion over the retract; refutes the rank-two unit law for global fields and corrects three earlier table cells

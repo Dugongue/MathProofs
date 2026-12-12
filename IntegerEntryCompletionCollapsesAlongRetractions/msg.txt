@@ -1,0 +1,1 @@
+Add IntegerEntryCompletionCollapsesAlongRetractions: retractions decide completion over F_q[t] and F_q[t,1/t], refuting the unit law
