@@ -4587,3 +4587,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- tensorgroupcounts-results:start -->
 - [Group orders and prime-power search](TensorGroupCounts/README.md). Research proofs on weighted counting tests for implicit finite groups.
 <!-- tensorgroupcounts-results:end -->
+
+
+<!-- proof-fivetermradicalexponent:start -->
+- [The five-term radical exponent reduces to finitely many curves](FiveTermRadicalExponent/README.md) — Under effective truncated Vojta, the exponent is rational between five and six, with a finite formula using genus-zero and genus-one curves. Written reduction.
+<!-- proof-fivetermradicalexponent:end -->
