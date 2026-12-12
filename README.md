@@ -6644,3 +6644,10 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 
 [Lean proof](Mathproof/ProbeSynthesisSpread.lean) · Let t and u be interior parameters and m their midpoint. Suppose the placement ratio at m is strictly smaller than at t. For every sequence of finite catalysts giving comparison factors tending to the placement ratio at t, their price curves P satisfy P(t) P(u) / P(m)² → ∞.
 <!-- probesynthesisspread:end -->
+
+
+<!-- maninuniversalcubic:start -->
+### One cubic graph for all enumerable equivalence relations
+
+[Lean proof](Mathproof/ManinUniversalCubic.lean) · A single integer polynomial of total degree at most three has a unique output for every input. On one marked affine ray in its integer zero set, every recursively enumerable equivalence relation on the natural numbers is unit-step connectivity on an arithmetic progression of indices 2ᵉ(2n + 1). A marked point on such a progression cannot reach a marked point on any of the other progressions. The polynomial and the ray are independent of the relation.
+<!-- maninuniversalcubic:end -->
