@@ -6392,3 +6392,10 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- special-linear-tensor-transport-linearlaw:start -->
 - [Expected polynomial time at linear second dimension](SpecialLinearTensorTransport/LinearLaw.md) — For uniform rectangular inputs in both square exterior formats, handle every target with a linear lower bound on the second dimension. The inverse branch uses a fixed-degree bias transfer. Informal proof over fixed finite fields. The unrestricted reduction remains open.
 <!-- special-linear-tensor-transport-linearlaw:end -->
+
+
+<!-- matchingsynthesiscut:start -->
+### A cut for every finite strict partial order
+
+[Lean proof](Mathproof/MatchingSynthesisCut.lean) · Take all elements with at least as many successors as predecessors. This set is downward closed, and at least half of all comparable pairs have exactly one endpoint in it.
+<!-- matchingsynthesiscut:end -->
