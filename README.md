@@ -4057,3 +4057,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- groups-with-anon-virtually-abelian-nilpotent-subgroup-have-undecidable-equations-and-sol-lattices-and-bianchi-groups-are-the-residual-case:start -->
 - [GroupsWithANonVirtuallyAbelianNilpotentSubgroupHaveUndecidableEquationsAndSolLatticesAndBianchiGroupsAreTheResidualCase](GroupsWithANonVirtuallyAbelianNilpotentSubgroupHaveUndecidableEquationsAndSolLatticesAndBianchiGroupsAreTheResidualCase/) — Every finitely generated N_max group with solvable word problem and a non-virtually-abelian nilpotent subgroup (polycyclic non-metabelian, Heisenberg-containing subgroups of GL_n(O_{K,S}), ...) has Sigma01-complete equations; Sol lattices, Bianchi groups and division-algebra unit groups are exactly the residual case.
 <!-- groups-with-anon-virtually-abelian-nilpotent-subgroup-have-undecidable-equations-and-sol-lattices-and-bianchi-groups-are-the-residual-case:end -->
+
+
+<!-- h10-every-number-field-consequences-round-eight-index:start -->
+- [H10EveryNumberFieldConsequencesRoundEightIndex](H10EveryNumberFieldConsequencesRoundEightIndex/) — Round eight: twelve packages (BLIN_2 decidable over every ring of S-integers, so ≥ 3 left unknowns are needed; even-degree unitary groups undecidable; the n_K+1 route needs Mordell–Weil jumps, not infinite Ш; density on surfaces reduces to five classes).
+<!-- h10-every-number-field-consequences-round-eight-index:end -->

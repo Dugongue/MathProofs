@@ -1,0 +1,1 @@
+- [H10EveryNumberFieldConsequencesRoundEightIndex](H10EveryNumberFieldConsequencesRoundEightIndex/) — Round eight: twelve packages (BLIN_2 decidable over every ring of S-integers, so ≥ 3 left unknowns are needed; even-degree unitary groups undecidable; the n_K+1 route needs Mordell–Weil jumps, not infinite Ш; density on surfaces reduces to five classes).

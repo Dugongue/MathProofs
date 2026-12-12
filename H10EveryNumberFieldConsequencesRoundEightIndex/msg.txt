@@ -1,0 +1,5 @@
+Add H10EveryNumberFieldConsequencesRoundEightIndex: round-eight consequences of H10 over every number field
+
+Index of twelve packages with atlas updates: BLIN_2 decidable everywhere, discrete logarithms, genus-one transfers, surfaces density reduction, unitary and Sol groups.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
