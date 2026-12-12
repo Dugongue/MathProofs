@@ -5622,3 +5622,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- special-linear-tensor-transport-cubeescape:start -->
 - [Rank bounds for equivariant cube flattenings](SpecialLinearTensorTransport/CubeEscape.md) — A uniform inverse-linear rank fraction bound for the variable part of low-degree equivariant matrices between arbitrary polynomial-size representations. Informal proof over fixed finite fields. The unrestricted reduction remains open.
 <!-- special-linear-tensor-transport-cubeescape:end -->
+
+
+<!-- special-linear-tensor-transport-formalcost:start -->
+- [Formal circuit cost of a determinant character](SpecialLinearTensorTransport/FormalCost.md) — Hamiltonian cycle and permanent substitutions transfer an external arithmetic circuit lower bound to a tensor relative invariant. Informal proof in fixed positive characteristic. The unrestricted reduction remains open.
+<!-- special-linear-tensor-transport-formalcost:end -->
