@@ -3742,3 +3742,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- witt-rings-of-totally-imaginary-number-fields-have-decidable-diophantine-problem:start -->
 - [WittRingsOfTotallyImaginaryNumberFieldsHaveDecidableDiophantineProblem](WittRingsOfTotallyImaginaryNumberFieldsHaveDecidableDiophantineProblem/) — For every totally imaginary number field K the Diophantine problem of the Witt ring W(K) is decidable (finite configurations of auxiliary primes, reciprocity bits, pumping lemma), so D(W(K)) is undecidable exactly when K has a real place.
 <!-- witt-rings-of-totally-imaginary-number-fields-have-decidable-diophantine-problem:end -->
+
+
+<!-- h10-every-number-field-consequences-round-five-index:start -->
+- [H10EveryNumberFieldConsequencesRoundFiveIndex](H10EveryNumberFieldConsequencesRoundFiveIndex/) — Round five: twelve packages incl. a 69-row decidability atlas and consistency audit; Brauer–Manin sufficiency from dimension n_K+2, SO(q) for every q of dim ≥ 3, Witt rings of totally imaginary fields decidable, prime-degree points undecidable.
+<!-- h10-every-number-field-consequences-round-five-index:end -->

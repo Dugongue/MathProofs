@@ -1,0 +1,5 @@
+Add H10EveryNumberFieldConsequencesRoundFiveIndex: round-five consequences of H10 over every number field
+
+Index of twelve packages with atlas updates: Brauer-Manin sufficiency, rotation and unitary groups, Witt rings, degree sets, integrality tests, audit.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

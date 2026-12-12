@@ -1,0 +1,1 @@
+- [H10EveryNumberFieldConsequencesRoundFiveIndex](H10EveryNumberFieldConsequencesRoundFiveIndex/) — Round five: twelve packages incl. a 69-row decidability atlas and consistency audit; Brauer–Manin sufficiency from dimension n_K+2, SO(q) for every q of dim ≥ 3, Witt rings of totally imaginary fields decidable, prime-degree points undecidable.
