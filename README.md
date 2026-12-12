@@ -5312,3 +5312,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- special-linear-tensor-transport-evendivision:start -->
 - [Quadratic slice determinants of division tensors in characteristic two](SpecialLinearTensorTransport/EvenDivision.md) — Pfaffian squarefreeness and transported lines handle the exceptional size-two adjoint factors for a quadratic absolute determinant factor. Informal proof over fixed finite fields. The unrestricted reduction remains open.
 <!-- special-linear-tensor-transport-evendivision:end -->
+
+
+<!-- fiber-amplified-tripod-certificate:start -->
+[Fiber Amplified Tripod Certificate for Marked Lines](FiberAmplifiedTripodCertificate/README.md) gives an informal written proof that a class-faithful certificate combining finite Manin sphere-extension fibres, Ganz line parameters, and synchronized Lens labels has tripod cost at least \(\frac32\log_2(L^r|\mathcal M||R|)-o(1)\) per copy, with the adelic local-slack budget stated explicitly; the fibre count is unconditional for the displayed even-sphere construction, while effective enumeration, Frobenius supply, period noncollapse, tensor geometry, and adelic comparison use the cited conditional December inputs.
+<!-- fiber-amplified-tripod-certificate:end -->
