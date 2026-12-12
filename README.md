@@ -5272,3 +5272,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- proof-weightedcodesforcyclotomicradicaldegreeloss:start -->
 - [Weighted codes for cyclotomic radical degree loss](WeightedCodesForCyclotomicRadicalDegreeLoss/README.md) — Generalized Hamming weights give every exponential threshold for a drop in simultaneous radical degree as the exponent varies. Written proof conditional on effective truncated Vojta.
 <!-- proof-weightedcodesforcyclotomicradicaldegreeloss:end -->
+
+
+<!-- proof-differentialequationsonentirehurwitzfunctions:start -->
+- [Differential equations on entire Hurwitz functions](DifferentialEquationsOnEntireHurwitzFunctions/README.md) — Ordinary differentiation alone gives a fixed equation with analytically complete solvability, using integral interpolation and exact comparison of consecutive samples. Unconditional written proof.
+<!-- proof-differentialequationsonentirehurwitzfunctions:end -->
