@@ -5562,3 +5562,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- special-linear-tensor-transport-homological:start -->
 - [Linear syzygies of a single indecomposable tensor](SpecialLinearTensorTransport/Homological.md) — A polynomial test on structured random projections with nine planted syzygies, with high probability. Informal proof over fixed finite fields. The unrestricted reduction remains open.
 <!-- special-linear-tensor-transport-homological:end -->
+
+
+<!-- tensoroperatorconstraints-results:start -->
+- [Tensor comparison with operator constraints and intrinsic symmetries](TensorOperatorConstraints/README.md). Research drafts on common centralizers, rank estimates and a binary covector.
+<!-- tensoroperatorconstraints-results:end -->
