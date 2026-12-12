@@ -4622,3 +4622,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- proof-sharprankofrationalpointsinsimultaneouspadicclosures:start -->
 - [Sharp rank of rational points in simultaneous p-adic closures](SharpRankOfRationalPointsInSimultaneousPadicClosures/README.md) — Under independence of prime logarithms, the finite rank case has sharp upper bound r(r+1)/2 for local dimension r. Written proof.
 <!-- proof-sharprankofrationalpointsinsimultaneouspadicclosures:end -->
+
+
+<!-- proof-radicalexponentdimensionbound:start -->
+- [Dimension bounds for radical exponents](RadicalExponentDimensionBound/README.md) — Under effective truncated Vojta, the n-term exponent is at most (n−1)(n−2)/2, with a stronger bound outside lower-dimensional sets and a finite curve formula for six terms. Written proof.
+<!-- proof-radicalexponentdimensionbound:end -->
