@@ -3607,3 +3607,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- rings-of-integers-of-totally-real-algebraic-fields-realise-every-hilbert-tenth-degree-above-zero-jump:start -->
 - [RingsOfIntegersOfTotallyRealAlgebraicFieldsRealiseEveryHilbertTenthDegreeAboveZeroJump](RingsOfIntegersOfTotallyRealAlgebraicFieldsRealiseEveryHilbertTenthDegreeAboveZeroJump/) — A decidable Mazur-Rubin Selmer certificate makes diophantine-stable totally real towers computable from any D: Root(L_D) of degree D, HTP(O_{L_D}) of degree D', so the HTP degrees of these rings are exactly the cone above 0'.
 <!-- rings-of-integers-of-totally-real-algebraic-fields-realise-every-hilbert-tenth-degree-above-zero-jump:end -->
+
+
+<!-- norm-one-quaternion-groups-and-four-dimensional-rotation-groups-have-undecidable-existential-theory-over-every-number-field:start -->
+- [NormOneQuaternionGroupsAndFourDimensionalRotationGroupsHaveUndecidableExistentialTheoryOverEveryNumberField](NormOneQuaternionGroupsAndFourDimensionalRotationGroupsHaveUndecidableExistentialTheoryOverEveryNumberField/) — A trace-detected conjugacy test, made norm-one by points on a Chatelet surface, interprets the anisotropic plane in SL_1(D): the existential theory of SL_1(D)(K), PSL_1(D)(K), SO(q)(K) for dim 4 with square discriminant, and O(q)(K) for every anisotropic q of dim >= 3 is Sigma^0_1-complete over every number field.
+<!-- norm-one-quaternion-groups-and-four-dimensional-rotation-groups-have-undecidable-existential-theory-over-every-number-field:end -->

@@ -1,0 +1,5 @@
+Add NormOneQuaternionGroupsAndFourDimensionalRotationGroupsHaveUndecidableExistentialTheoryOverEveryNumberField: SL_1(D) and 4-dim rotation groups Sigma^0_1-complete
+
+Points of P(V_0) are tori of SL_1(D); [v] is orthogonal to [p] iff gh and gh^-1 are SL_1(D)-conjugate for some noncentral g in T_v, h in T_p (trace gives soundness; a norm-one conjugator exists iff q(v) is a norm from K(gh), solved by a unirational Chatelet surface). Segment arithmetic and (Z Diophantine in every number field) give Sigma^0_1-completeness for SL_1(D), PSL_1(D), SO(q) dim 4 square discriminant, and O(q) anisotropic dim >= 3. Open: dim 4 non-square discriminant, DP without inequations.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
