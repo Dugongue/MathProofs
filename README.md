@@ -6723,3 +6723,10 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 
 [Lean proof](Mathproof/FourLogarithmRank.lean) · Conditional reduction. Polarizing a singular two-by-two matrix against a single rational coordinate recovers a rational row or column ratio. Applying this to a basis selected from the four products proves the four exponentials conclusion assuming algebraic independence of rationally independent logarithms of algebraic numbers in sizes up to four. This premise follows mathematically from [Schanuel's conjecture](https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/README.md) and remains an explicit hypothesis in Lean.
 <!-- fourlogarithmrank:end -->
+
+
+<!-- capacityprobemixed:start -->
+### Shannon capacity from two weighted matrix representations
+
+[Lean proof](Mathproof/CapacityProbeMixed.lean) · For representations of dimensions r and s with pointwise multiplicity products at least d > 0, every length n zero-error code of size m satisfies m² dⁿ ≤ (rs)ⁿ. If a positive-length code attains equality, testing whether capacity exceeds a nonnegative rational a/b reduces to a²d < rs b². The theorem does not assert that all graphs have such certificates.
+<!-- capacityprobemixed:end -->
