@@ -5162,3 +5162,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- special-linear-tensor-transport-evenresidue:start -->
 - [Lifting pinned comparisons by successive defect maps](SpecialLinearTensorTransport/EvenResidue.md) — An independent characteristic two argument identifies the exact residual group at each radical layer and removes a possible extra restriction. Informal proof over fixed finite fields. The unrestricted reduction remains open.
 <!-- special-linear-tensor-transport-evenresidue:end -->
+
+
+<!-- proof-elevenunknownsoverlocalizedmultiplezetaalgebras:start -->
+- [Eleven unknowns over finite localizations of the integral multiple zeta algebra](ElevenUnknownsOverLocalizedMultipleZetaAlgebras/README.md) — Under the Hoffman, confluence and five-integer inputs, one named odd zeta value gives uniform Diophantine representations even after arbitrary finite localization. Written proof.
+<!-- proof-elevenunknownsoverlocalizedmultiplezetaalgebras:end -->
