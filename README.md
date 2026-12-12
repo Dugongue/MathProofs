@@ -6885,3 +6885,10 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 
 [Mathematical proof](Informal/PrimorialIntervals.md) · Necessary location and residue conditions on possible exceptions to Erdős problem 891 for large k, with a limitation of finite prime tests.
 <!-- primorialintervals:end -->
+
+
+<!-- conicrings:start -->
+### A ring with a coanalytic-complete Diophantine problem
+
+[Mathematical proof](Informal/ConicRings.md) · Two explicit rings with identical Diophantine problems and a single fixed polynomial family encoding well-foundedness of trees.
+<!-- conicrings:end -->
