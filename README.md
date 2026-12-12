@@ -6011,3 +6011,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- special-linear-tensor-transport-twosocle:start -->
 - [A two-dimensional socle already retains the full determinant problem](SpecialLinearTensorTransport/TwoSocle.md) — Minimum border rank with the third maximum contraction rank within any fixed positive power of full, and a positive characteristic-two endpoint at full contraction ranks. Informal proof over fixed finite fields. The unrestricted reduction remains open.
 <!-- special-linear-tensor-transport-twosocle:end -->
+
+
+<!-- tensor-geometry-extremalboolean:start -->
+- [Weighted Boolean diagonal tests at three sites](Mathproof/TensorGeometry/ExtremalBoolean.lean). Suppose three-party Boolean tests identify equality of $N$ labels and their total weighted degree is at most $D=\sum_v d_v$. Lean proves $N^3(ab^2)^D\le (\prod_v (a^{d_v}+b^{d_v}))^3$ for nonnegative integers $a\le b$, allowing variables to recur across tests.
+<!-- tensor-geometry-extremalboolean:end -->
