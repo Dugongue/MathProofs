@@ -3627,3 +3627,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- sol-lattices-and-full-bianchi-groups-reduce-to-exponential-module-and-twisted-hyperbolic-equations:start -->
 - [SolLatticesAndFullBianchiGroupsReduceToExponentialModuleAndTwistedHyperbolicEquations](SolLatticesAndFullBianchiGroupsReduceToExponentialModuleAndTwistedHyperbolicEquations/) — Partial: DP of O ⋊ U (Sol lattices, Aff and Borel subgroups over every O_{F,S}) is many-one equivalent to an exponential-module problem on which Z-Diophantine gives no lower bound and whose pure-unit fragment is decidable by the confirmed effective subspace theorem; full Bianchi groups reduce to twisted equations in a torsion-free relatively hyperbolic group; both remain open.
 <!-- sol-lattices-and-full-bianchi-groups-reduce-to-exponential-module-and-twisted-hyperbolic-equations:end -->
+
+
+<!-- brauer-manin-sufficiency-for-the-hasse-principle-is-many-one-complete-over-every-number-field:start -->
+- [BrauerManinSufficiencyForTheHassePrincipleIsManyOneCompleteOverEveryNumberField](BrauerManinSufficiencyForTheHassePrincipleIsManyOneCompleteOverEveryNumberField/) — Over every number field K, whether the Brauer-Manin obstruction explains the absence of rational points on smooth projective varieties is many-one Sigma01-complete in every dimension >= n_K+3; descent-insufficient Hasse failures form a Pi01-complete set.
+<!-- brauer-manin-sufficiency-for-the-hasse-principle-is-many-one-complete-over-every-number-field:end -->

@@ -1,0 +1,9 @@
+Add BrauerManinSufficiencyForTheHassePrincipleIsManyOneCompleteOverEveryNumberField: Brauer-Manin sufficiency is Sigma01-complete for smooth projective varieties
+
+A computable nice variety X_f per instance, of dimension n+3, with a K-point iff f
+has a K-zero and always a nonempty Brauer-Manin, etale Brauer-Manin and descent set:
+Poonen's 2010 insufficiency threefold is built into the encoding via a genus-2 curve
+whose points are computed by effective Mordell. Includes an etale refinement of
+Poonen's base change lemma.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
