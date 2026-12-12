@@ -4167,3 +4167,8 @@ LinearSystemsAndCurveClassesOnAFixedComplexProjectiveVarietyAreDecidable: on one
 <!-- fixed-object-universality-through-one-definable-port-interprets-arithmetic:start -->
 FixedObjectUniversalityThroughOneDefinablePortInterpretsArithmetic: if one positive-primitive formula realises every c.e. set through a pp-definable port, the structure pp-defines every c.e. relation on that port, hence (N;+,x), a full integral gate and a pinned bilinear interface (answers the converse question Q4 for pp-closed problems); through a non-definable port universality can coexist with a semilattice polymorphism and no gate (computable and two-sorted examples). Refutes the conjecture that (N;S,U) is gate-free and shows the sparse programmable (Z,+,P) defines multiplication. Informal, not independently audited.
 <!-- fixed-object-universality-through-one-definable-port-interprets-arithmetic:end -->
+
+
+<!-- addition-and-squares-form-afixed-universal-constraint-template:start -->
+AdditionAndSquaresFormAFixedUniversalConstraintTemplate: under Büchi's problem (Vojta from Bombieri-Lang) one fixed CSP instance over (Z; +, squares) with two marked constants realises every c.e. set; also over Q; divisibility and powers of 2 stay decidable
+<!-- addition-and-squares-form-afixed-universal-constraint-template:end -->

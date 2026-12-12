@@ -1,0 +1,1 @@
+AdditionAndSquaresFormAFixedUniversalConstraintTemplate: under Büchi's problem (Vojta from Bombieri-Lang) one fixed CSP instance over (Z; +, squares) with two marked constants realises every c.e. set; also over Q; divisibility and powers of 2 stay decidable
