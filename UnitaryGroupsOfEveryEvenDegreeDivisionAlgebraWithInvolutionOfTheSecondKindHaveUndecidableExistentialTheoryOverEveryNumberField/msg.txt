@@ -1,0 +1,5 @@
+Add UnitaryGroupsOfEveryEvenDegreeDivisionAlgebraWithInvolutionOfTheSecondKindHaveUndecidableExistentialTheoryOverEveryNumberField: every even-degree unitary division algebra gives Sigma01-complete unitary groups over every number field
+
+Prasad-Rapinchuk local-global embedding of F(x)L with F=F1(sqrt b) built by approximation; half-degree centraliser is quaternion division; quaternion sandwich gives H10(M0). Removes the Galois-fixed-field hypothesis of the earlier package.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

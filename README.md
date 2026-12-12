@@ -4032,3 +4032,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- points-of-bounded-degree-on-curves-are-decidable-relative-to-mordell-weil-groups-over-every-number-field:start -->
 - [PointsOfBoundedDegreeOnCurvesAreDecidableRelativeToMordellWeilGroupsOverEveryNumberField](PointsOfBoundedDegreeOnCurvesAreDecidableRelativeToMordellWeilGroupsOverEveryNumberField/) — Over every number field, existence and infinitude of points of degree e and of degree ≤ d on a curve are computable from generators of the Jacobian Mordell–Weil group (plus effective divisors when the curve has no point), via confirmed effective Faltings with cosets, the Brauer obstruction, Hilbert irreducibility and Presburger arithmetic; positive rank reduces to it.
 <!-- points-of-bounded-degree-on-curves-are-decidable-relative-to-mordell-weil-groups-over-every-number-field:end -->
+
+
+<!-- unitary-groups-of-every-even-degree-division-algebra-with-involution-of-the-second-kind-have-undecidable-existential-theory-over-every-number-field:start -->
+- [UnitaryGroupsOfEveryEvenDegreeDivisionAlgebraWithInvolutionOfTheSecondKindHaveUndecidableExistentialTheoryOverEveryNumberField](UnitaryGroupsOfEveryEvenDegreeDivisionAlgebraWithInvolutionOfTheSecondKindHaveUndecidableExistentialTheoryOverEveryNumberField/) — For every number field K, every even-degree division algebra with involution of the second kind (and odd-rank hermitian forms over it) has unitary groups with Sigma01-complete existential theory, via a Prasad–Rapinchuk embedding of a stable maximal subfield with an index-2 subfield.
+<!-- unitary-groups-of-every-even-degree-division-algebra-with-involution-of-the-second-kind-have-undecidable-existential-theory-over-every-number-field:end -->
