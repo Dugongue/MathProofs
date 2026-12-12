@@ -3657,3 +3657,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- smooth-projective-hasse-principle-is-many-one-complete-in-dimension-two-above-the-unknown-count:start -->
 - [SmoothProjectiveHassePrincipleIsManyOneCompleteInDimensionTwoAboveTheUnknownCount](SmoothProjectiveHassePrincipleIsManyOneCompleteInDimensionTwoAboveTheUnknownCount/) — Over every number field K, one computable everywhere locally soluble smooth projective variety of dimension n+2 per instance: K-points, the Hasse principle and K-rational curves are many-one Sigma01-complete in every dimension d >= n_K+2 (Q: 29; 24 under the 3k+8 selector premises).
 <!-- smooth-projective-hasse-principle-is-many-one-complete-in-dimension-two-above-the-unknown-count:end -->
+
+
+<!-- rational-points-on-geometrically-integral-projective-hypersurfaces-are-many-one-complete-over-every-number-field:start -->
+- [RationalPointsOnGeometricallyIntegralProjectiveHypersurfacesAreManyOneCompleteOverEveryNumberField](RationalPointsOnGeometricallyIntegralProjectiveHypersurfacesAreManyOneCompleteOverEveryNumberField/) — Over every number field K, K-points and the Hasse principle on geometrically integral projective hypersurfaces in P^(2n_K+5) are many-one Sigma01-complete (p-adic confinement plus Bertini); local confinement can never give smooth hypersurfaces, so Poonen's question (iii) stays open.
+<!-- rational-points-on-geometrically-integral-projective-hypersurfaces-are-many-one-complete-over-every-number-field:end -->

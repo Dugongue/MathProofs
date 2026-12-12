@@ -1,0 +1,8 @@
+Add RationalPointsOnGeometricallyIntegralProjectiveHypersurfacesAreManyOneCompleteOverEveryNumberField: K-points on geometrically integral hypersurfaces are Sigma01-complete
+
+A p-adically confined norm encoding, made geometrically integral by Bertini on a
+dense p-adic lattice of members, gives a hypersurface with exactly the K-points of
+the dimension n_K+2 smooth encoding. No-go: local confinement forces every rational
+point to be singular. Smooth hypersurfaces (Poonen iii) remain open.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
