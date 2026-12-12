@@ -1,0 +1,1 @@
+- [H10EveryNumberFieldConsequencesRoundFourIndex](H10EveryNumberFieldConsequencesRoundFourIndex/) — Round four: thirteen more packages (Brauer–Manin sufficiency many-one complete, smooth Hasse principle in dimension n_K+2, SL_1(D), bounded-degree algebraic points undecidable, every HTP degree above 0′ via totally real towers).

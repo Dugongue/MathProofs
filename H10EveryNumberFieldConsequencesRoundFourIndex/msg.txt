@@ -1,0 +1,5 @@
+Add H10EveryNumberFieldConsequencesRoundFourIndex: round-four consequences of H10 over every number field
+
+Index of thirteen packages: Brauer-Manin sufficiency, smooth Hasse principle in lower dimension, quaternion groups, bounded-degree points, infinite towers, integrality tests.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
