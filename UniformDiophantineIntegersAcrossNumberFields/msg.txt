@@ -1,0 +1,5 @@
+Add UniformDiophantineIntegersAcrossNumberFields: limits of uniformity for Diophantine Z across number fields
+
+Parameter-free definitions exist for every number field; no formula is uniform along a family cofinal in a large algebraic field; bounded-degree uniformity with parameters is equivalent to bounded shape; recognising a definition is Pi^0_2-complete; Z Diophantine in an infinite algebraic field is reduced to soundness along towers of number fields.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

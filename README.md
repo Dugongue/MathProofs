@@ -3437,3 +3437,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- manin-conjecture-holds-over-every-ring-of-sintegers:start -->
 - [ManinConjectureHoldsOverEveryRingOfSIntegers](ManinConjectureHoldsOverEveryRingOfSIntegers/) — Manin's fixed-bilinear problem is Σ⁰₁-hard over every O_{K,S}, any set S, by one reduction; over each subring of ℚ it has exactly the degree of Hilbert's tenth problem.
 <!-- manin-conjecture-holds-over-every-ring-of-sintegers:end -->
+
+
+<!-- uniform-diophantine-integers-across-number-fields:start -->
+- [UniformDiophantineIntegersAcrossNumberFields](UniformDiophantineIntegersAcrossNumberFields/) — Definitions of Z in number fields can be parameter-free but never uniform along a family cofinal in a large algebraic field (all number fields, all totally real, all totally p-adic); recognising a definition is Pi^0_2-complete; Z is Diophantine in an infinite algebraic field iff one formula is sound along its number subfields.
+<!-- uniform-diophantine-integers-across-number-fields:end -->
