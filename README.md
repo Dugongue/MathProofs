@@ -6814,3 +6814,10 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- tensor-methods-13-20261212:start -->
 - [Finite and infinite entry sets in rank-two integer completion](TensorMethodsR13/README.md). An unbounded entry varies along an integral affine line. Infinitude is NP-complete and counting under a finiteness promise is #P-complete. Companion results treat local rank certificates, rational Rényi orders and positive definite reversible chains. Informal proofs with dependencies stated separately.
 <!-- tensor-methods-13-20261212:end -->
+
+
+<!-- mycielskigrowth:start -->
+### Strict growth under the Mycielski construction beyond finite attainment
+
+[Mathematical proof](Informal/MycielskiGrowth.md) · A matching argument proves strict growth for polynomial graph families and examples with rational capacities of unbounded denominator.
+<!-- mycielskigrowth:end -->
