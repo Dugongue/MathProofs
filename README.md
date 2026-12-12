@@ -5292,3 +5292,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- proof-complexityofcyclotomicdegreeloss:start -->
 - [Complexity of cyclotomic degree loss](ComplexityOfCyclotomicDegreeLoss/README.md) — Under rational abc, deciding whether a prescribed drop occurs below a moving exponent bound is NP-complete even for products of odd translates of powers of two. Written proof.
 <!-- proof-complexityofcyclotomicdegreeloss:end -->
+
+
+<!-- special-linear-tensor-transport-positions:start -->
+- [Separate rank bounds for every three argument positions](SpecialLinearTensorTransport/Positions.md) — Separate local bounds per form and triple give counts and determinant witnesses for named systems, with arbitrary linear arrows. Informal proof over fixed finite fields. The unrestricted reduction remains open.
+<!-- special-linear-tensor-transport-positions:end -->
