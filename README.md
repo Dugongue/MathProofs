@@ -6506,3 +6506,10 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- special-linear-tensor-transport-borderlaw:start -->
 - [Singular labels of independent cubes](SpecialLinearTensorTransport/BorderLaw.md) — A chain of kernels gives complete frames at a singular label with a bound on every fixed moment of failed search cost. Informal proof over fixed finite fields. The unrestricted reduction remains open.
 <!-- special-linear-tensor-transport-borderlaw:end -->
+
+
+<!-- degreesynthesisbinary:start -->
+### Binary relations as projections of quartic zero sets
+
+[Lean proof](Mathproof/DegreeSynthesisBinary.lean) · Every recursively enumerable binary relation on natural numbers is exactly the projection onto two coordinates of the integer zeros of a globally nonnegative polynomial of degree at most four. Neither coordinate can be negative at a zero.
+<!-- degreesynthesisbinary:end -->
