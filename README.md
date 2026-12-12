@@ -3817,3 +3817,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- a-one-locality-of-dualizables-reduces-to-the-sphere:start -->
 - [AOneLocalityOfDualizablesReducesToTheSphere](AOneLocalityOfDualizablesReducesToTheSphere/) — Over any base, every dualizable motivic spectrum is A¹-local iff the sphere is; integrally over fields with resolution (all Thom spectra), rationally over regular F_p-schemes without resolution.
 <!-- a-one-locality-of-dualizables-reduces-to-the-sphere:end -->
+
+
+<!-- residue-sequences-and-atiyah-duality-across-mslog-sh:start -->
+- [ResidueSequencesAndAtiyahDualityAcrossMSLogSH](ResidueSequencesAndAtiyahDualityAcrossMSLogSH/) — Through Park's MS = logSH: log residue sequences for every motivic spectrum, Atiyah duality and ambidexterity in logSH, and Conner–Floyd and Landweber exactness for logMGL.
+<!-- residue-sequences-and-atiyah-duality-across-mslog-sh:end -->

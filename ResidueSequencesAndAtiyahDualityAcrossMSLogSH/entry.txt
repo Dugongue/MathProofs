@@ -1,0 +1,1 @@
+- [ResidueSequencesAndAtiyahDualityAcrossMSLogSH](ResidueSequencesAndAtiyahDualityAcrossMSLogSH/) — Through Park's MS = logSH: log residue sequences for every motivic spectrum, Atiyah duality and ambidexterity in logSH, and Conner–Floyd and Landweber exactness for logMGL.
