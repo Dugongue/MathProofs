@@ -89,7 +89,7 @@ Join and meet are the formulas "∃ℓ: Perp(x, ℓ) ∧ Perp(y, ℓ)" and their
 
 *Proof.* Write [g] for the class of g. Two lifts may anticommute (gg′ = −g′g), which happens only when both have trace 0. Represent points by classes [x] with [x]² ≠ 1, i.e. x² ≠ ±1, i.e. tr x ≠ 0 and x ≠ ±1. For such classes, [x][y] = [y][x] iff xy = yx: anticommuting would force tr x = 0.
 
-In Perp, require in addition [g]² ≠ 1 and [h]² ≠ 1, so tr g ≠ 0 and tr h ≠ 0, i.e. a, c ≠ 0. An equation in the quotient means z(gh)z^{-1} = ±gh^{-1}. The minus sign would give tr(gh) = −tr(gh^{-1}), i.e. 4ac = 0, which is excluded. So soundness holds as before. In the completeness proof a ≠ 0 already, and only finitely many u give c(u) = 0. Spinor-norm kernel: Nrd(D^×)/K^{×2} is the spinor norm of PD^× ≅ SO(q)(K), and its kernel is the image of the norm-one group. ∎
+In Perp, require in addition [g]² ≠ 1 and [h]² ≠ 1, so tr g ≠ 0 and tr h ≠ 0, i.e. a, c ≠ 0. An equation in the quotient means z(gh)z^{-1} = ±gh^{-1}. The minus sign would give tr(gh) = −tr(gh^{-1}), i.e. 4ac = 0, which is excluded. So soundness holds as before. Constant points are represented by γ_v, or by (1 + 2v)²/(1 + 4q(v)) when q(v) = 1, so that the trace is nonzero. In the completeness proof a ≠ 0 already, and only finitely many u give c(u) = 0. Spinor-norm kernel: Nrd(D^×)/K^{×2} is the spinor norm of PD^× ≅ SO(q)(K), and its kernel is the image of the norm-one group. ∎
 
 ## 4. Four-dimensional forms
 
