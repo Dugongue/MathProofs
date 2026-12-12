@@ -6749,3 +6749,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- tensor-methods-7-20261212:start -->
 - [Positive matrix words and full tensor orbit gaps](TensorMethodsR7/README.md). Two fixed zero-one generators encode a computably enumerable set by one difference of entries. Companion proofs give relative tensor rank gaps, entropy increment capacities and a module decoder. Informal proofs with dependencies stated separately.
 <!-- tensor-methods-7-20261212:end -->
+
+
+<!-- tensor-methods-8-20261212:start -->
+- [One negative entry and universal matrix products](TensorMethodsR8/README.md). One negative generator entry suffices for positive-word universality. Other results cover sparse tensor actions of orders two and three, near-uniform entropy and binary intertwiner decoding. Informal proofs with dependencies stated separately.
+<!-- tensor-methods-8-20261212:end -->
