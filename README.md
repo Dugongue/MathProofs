@@ -5232,3 +5232,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- proof-fixedbaseexponentialsystemswithonecoefficientvariable:start -->
 - [Fixed-base exponential systems with one coefficient variable](FixedBaseExponentialSystemsWithOneCoefficientVariable/README.md) — Conditional on effective truncated Vojta, parametrize all solutions in the monic algebraic-unit case and reduce general existence to integrality of exponential quotients. Written proof.
 <!-- proof-fixedbaseexponentialsystemswithonecoefficientvariable:end -->
+
+
+<!-- exact-isogeny-patterns-on-lines:start -->
+Exact isogeny patterns on families of lines are computed by a labelled forest matching condition: after compressing the smallest special closure, every edge set must project to dimension at least its cardinality. Passing patterns are dense in every analytic open with independently prescribed sufficiently large cyclic degrees, and fresh non-CM anchors plus the December 12 effective Zilber–Pink listing remove accidental CM drops and mergers; the theorem is unconditional up to the explicitly stated informal proof, while exact closure and decision are conditional on OpenAI Theorems 1.1 and 1.2, with unspecified CM fields treated as a countable union unless finitely many fields are supplied. [Exact Isogeny Patterns on Families of Lines](ExactIsogenyPatternsOnLines/README.md)
+<!-- exact-isogeny-patterns-on-lines:end -->
