@@ -5731,3 +5731,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- special-linear-tensor-transport-bypass:start -->
 - [Frequent image membership for compressed direct sums](SpecialLinearTensorTransport/Bypass.md) — A deterministic reduction for all concise cubes within logarithmic rank excess, without a supplied decomposition. Informal proof over fixed finite fields. The unrestricted reduction remains open.
 <!-- special-linear-tensor-transport-bypass:end -->
+
+
+<!-- tensor-geometry-extremalalphabet:start -->
+- [Optimal ordered separation with prescribed alphabets](Mathproof/TensorGeometry/ExtremalAlphabet.lean). For arbitrary finite alphabets and any set of exact exclusion profiles, discard profiles that exhaust an alphabet. Lean proves the longest self-surviving sequence rejecting all earlier words has length equal to the size of the downward closure of the remaining profiles.
+<!-- tensor-geometry-extremalalphabet:end -->
