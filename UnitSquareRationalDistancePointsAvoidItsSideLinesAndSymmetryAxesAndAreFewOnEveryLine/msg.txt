@@ -1,0 +1,5 @@
+Add UnitSquareRationalDistancePointsAvoidItsSideLinesAndSymmetryAxesAndAreFewOnEveryLine: unit-square rational-distance points avoid side lines and symmetry axes
+
+Classifies the lines whose preimage on the unit-square rational-distance surface has genus <= 1 (mirror-class criterion), shows the side-line and mid-line elliptic curves have rank 0 with no affine points, and bounds points on every other line by 8 ack(11,23) via UniformMordellCountSharp (Alpoge et al., Dec 2026).
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

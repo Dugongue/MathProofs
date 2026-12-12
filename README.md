@@ -3982,3 +3982,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- buchi-problem-holds-and-diagonal-quadratic-systems-are-undecidable-over-every-number-field:start -->
 - [BuchiProblemHoldsAndDiagonalQuadraticSystemsAreUndecidableOverEveryNumberField](BuchiProblemHoldsAndDiagonalQuadraticSystemsAreUndecidableOverEveryNumberField/) — Büchi's problem holds with M = ack(23,9)+8, and diagonal quadratic systems are undecidable over every number field.
 <!-- buchi-problem-holds-and-diagonal-quadratic-systems-are-undecidable-over-every-number-field:end -->
+
+
+<!-- unit-square-rational-distance-points-avoid-its-side-lines-and-symmetry-axes-and-are-few-on-every-line:start -->
+- [UnitSquareRationalDistancePointsAvoidItsSideLinesAndSymmetryAxesAndAreFewOnEveryLine](UnitSquareRationalDistancePointsAvoidItsSideLinesAndSymmetryAxesAndAreFewOnEveryLine/) — No point of a side line, mid-line or diagonal of the unit square is at rational distance from all four corners (the genus-one curves have rank 0); every other line has at most 8·ack(11,23) such points.
+<!-- unit-square-rational-distance-points-avoid-its-side-lines-and-symmetry-axes-and-are-few-on-every-line:end -->
