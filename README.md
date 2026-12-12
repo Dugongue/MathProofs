@@ -5552,3 +5552,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- special-linear-tensor-transport-rankonebasis:start -->
 - [A supplied basis of rank-one slices](SpecialLinearTensorTransport/RankOneBasis.md) — A many-one transformation preserving the full set of attainable determinant triples even with full contraction rank on the other two modes. Informal proof over fixed finite fields. The unrestricted reduction remains open.
 <!-- special-linear-tensor-transport-rankonebasis:end -->
+
+
+<!-- tensorpointedrecovery-results:start -->
+- [Polynomial pointed recovery and exact marked tensor comparison](TensorPointedRecovery/README.md). Research drafts on quartic traces and deterministic polynomial-space listing with a supplied mark.
+<!-- tensorpointedrecovery-results:end -->
