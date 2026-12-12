@@ -4852,3 +4852,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- lens-prime-gram:start -->
 [Prime fields and universal count identities](LensPrimeGram/README.md) recovers every rational polynomial identity of a fixed degree among marked line and Manin extension counts over all good finite fields. Conditional on Dedekind ERH, the written proof gives a polynomial prime cutoff, a tolerance for corrupted counts, and a pair of pencils whose finite-field counts agree despite different rational counts.
 <!-- lens-prime-gram:end -->
+
+
+<!-- isogeny-ranks-on-lines:start -->
+[Isogeny ranks on lines](IsogenyRanksOnLines/README.md) computes the exact closure of algebraic line configurations whose associated elliptic curves occupy at most a specified number of non-CM isogeny classes. The proof specializes independent coordinates to CM values and descends through exceptional fibers. It gives minimum ranks and witnesses, conditional on effective modular Zilber–Pink. Informal proof.
+<!-- isogeny-ranks-on-lines:end -->
