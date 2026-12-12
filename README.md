@@ -6066,3 +6066,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- tensor-geometry-extremalunitriangular:start -->
 - [Multiplicative matchings in binary unitriangular groups](Mathproof/TensorGeometry/ExtremalUnitriangular.lean). Lean bounds tricolored multiplicative matchings for every monotone integer placement of the ordered matrix indices. Each strict upper entry contributes according to the distance between its indices.
 <!-- tensor-geometry-extremalunitriangular:end -->
+
+
+<!-- tensor-geometry-networkpowers:start -->
+- [Diagonal extraction from powers of a three-wire sum](Mathproof/TensorGeometry/NetworkPowers.lean). For $3k$ copies expanded into triangle blocks, Lean bounds extraction size by $(27q^2)^k$ and constructs extractions of size at least $27^k(2n+1)R(n)/(k+1)^6$ whenever $2n+1\le q^k$, with $R$ the progression-free set maximum.
+<!-- tensor-geometry-networkpowers:end -->
