@@ -6276,3 +6276,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- special-linear-tensor-transport-aspect:start -->
 - [Uniform descent from a rectangular exterior or symmetric kernel](SpecialLinearTensorTransport/Aspect.md) — Search and exact counts in further independent-entry formats, including an offset of one under a specific dimension relation. Informal proof over fixed finite fields. The unrestricted reduction remains open.
 <!-- special-linear-tensor-transport-aspect:end -->
+
+
+<!-- special-linear-tensor-transport-paritygroup:start -->
+- [Hidden orthogonal signs with arbitrarily matched occurrences](SpecialLinearTensorTransport/ParityGroup.md) — An exponential query bound when the defining entries are withheld, allowing permutations of occurrences and bounded-order auxiliary tensors. Informal proof over fixed finite fields. The unrestricted reduction remains open.
+<!-- special-linear-tensor-transport-paritygroup:end -->
