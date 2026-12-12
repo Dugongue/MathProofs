@@ -4452,3 +4452,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- manin-ganz-point-orbits:start -->
 - [Manin–Ganz · Point orbits, conjugacy and dominant morphisms](ManinGanzPointOrbits/README.md). Six research drafts on point blowups, automorphism groups, dominant morphisms, finite étale covers and K3 specialization.
 <!-- manin-ganz-point-orbits:end -->
+
+
+<!-- tensor-orbits-and-minrank:start -->
+- [Tensor orbits, rectangular search and MinRank](TensorOrbitsAndMinRank/README.md). Field-uniform canonization on typical cubes, rectangular isomorphism via incidence graphs, and a conditional reduction to planted MinRank.
+<!-- tensor-orbits-and-minrank:end -->
