@@ -1,0 +1,9 @@
+Add RationalCurvesHasseFailuresAndOtherDecisionProblemsOnVarietiesOverEveryNumberField: decision problems on varieties over every K
+
+Cones over smooth projective encodings make rational curves through a given point
+Sigma01-complete; Pi01-completeness of locally soluble pointless smooth projective
+varieties shows every c.e. obstruction misses infinitely many Hasse failures in each
+dimension >= n_K+3; table of upper bounds and open rows (index, weak approximation,
+periods under finite Sha, unirationality).
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

@@ -3587,3 +3587,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- diophantine-witness-varieties-for-the-integers-are-not-unirational-and-surface-counterexamples-to-mazur-are-confined:start -->
 - [DiophantineWitnessVarietiesForTheIntegersAreNotUnirationalAndSurfaceCounterexamplesToMazurAreConfined](DiophantineWitnessVarietiesForTheIntegersAreNotUnirationalAndSurfaceCounterexamplesToMazurAreConfined/) — Witness components of any Diophantine definition of an infinite set of integers over any number field are never dominated by P^m x A (so never unirational or rational); surface counterexamples to Mazur and to the Bombieri-Lang union form are confined to four classes.
 <!-- diophantine-witness-varieties-for-the-integers-are-not-unirational-and-surface-counterexamples-to-mazur-are-confined:end -->
+
+
+<!-- rational-curves-hasse-failures-and-other-decision-problems-on-varieties-over-every-number-field:start -->
+- [RationalCurvesHasseFailuresAndOtherDecisionProblemsOnVarietiesOverEveryNumberField](RationalCurvesHasseFailuresAndOtherDecisionProblemsOnVarietiesOverEveryNumberField/) — Over every number field: rational curves through a given point are Sigma01-complete (cones), every c.e. obstruction misses infinitely many smooth projective Hasse failures in each dimension >= n_K+3, and a decidable/undecidable/open table for index, zero-cycles, periods, weak approximation and unirationality.
+<!-- rational-curves-hasse-failures-and-other-decision-problems-on-varieties-over-every-number-field:end -->
