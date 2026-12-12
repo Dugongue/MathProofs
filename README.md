@@ -6686,3 +6686,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 
 [Lean proof](Mathproof/ProbeSynthesisRate.lean) · For every N ≥ 3, the infimum of the relative error 4r − 1 over N-block catalysts comparing a unit path with the pair (4,1) and (1,4) lies between 1/(288 N²) and 18/N². Explicit integer dimensions using weights i²(N+1−i)² give the upper bound.
 <!-- probesynthesisrate:end -->
+
+
+<!-- tensor-methods-1-20261212:start -->
+- [Logarithmic branch returns, entropy, modular decoding and graph aggregation](TensorMethodsBranches/README.md). A fixed scalar germ encodes integer bilinear equations in its Taylor coefficients. Three companion results treat entropy, mixed errors and constrained matrix products. Informal proofs with dependencies stated separately.
+<!-- tensor-methods-1-20261212:end -->
