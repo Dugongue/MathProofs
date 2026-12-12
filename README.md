@@ -5996,3 +5996,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- tensor-geometry-networkprogressions:start -->
 - [A progression criterion for triangle label extraction](Mathproof/TensorGeometry/NetworkProgressions.lean). The origin-and-step construction on three wires extracts a diagonal precisely when the step set has no nontrivial three-term arithmetic progression. Lean proves the equivalence for additive cancellative commutative monoids and applies the Behrend bound to cyclic wires of size $2n+1$.
 <!-- tensor-geometry-networkprogressions:end -->
+
+
+<!-- universal-consecutive-blocks-in-one-quadratic-image:start -->
+- [Universal consecutive blocks in one quadratic image](ManinSquareBlocks/ManinSquareBlocks.lean). For every positive width $m$ and uniformly enumerable array $R(r,n)$ one can choose a positive multiple $b$ of $m$ so that membership at $(b(2n+1))^2+r$ equals $R(r,n)$ for all $r<m$. The integral quadratic map and affine target line are fixed before the width or array is given. All multiples of each selected target by integers at least two are represented. Lean 4.33 with [ManinUniversalLine](ManinUniversalLine/ManinUniversalLine.lean).
+<!-- universal-consecutive-blocks-in-one-quadratic-image:end -->
