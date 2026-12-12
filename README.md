@@ -4352,3 +4352,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- manin-ganz-arithmetic-extension:start -->
 - [Manin–Ganz · Arithmetic and extension](ManinGanzArithmeticAndExtension/README.md). Four research drafts and a synthesis on extension over covers, integral descent, representation schemes and linear orbits. The higher-rank decision result in the orbit paper is conditional.
 <!-- manin-ganz-arithmetic-extension:end -->
+
+
+<!-- tensor-degeneration-distance-and-isomorphism:start -->
+- [Tensor degeneration, rank distance and isomorphism](TensorDegenerationDistanceAndIsomorphism/README.md). Six proof drafts cover rational degeneration with a fixed target, rank-one bases, integral pencil certificates, rational witness heights, finite-field isometries and short Heisenberg isomorphisms.
+<!-- tensor-degeneration-distance-and-isomorphism:end -->
