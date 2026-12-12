@@ -3762,3 +3762,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- zero-cycles-of-degree-one-lie-above-every-sylow-field-problem-and-chern-numbers-prime-to-pforce-points:start -->
 - [ZeroCyclesOfDegreeOneLieAboveEverySylowFieldProblemAndChernNumbersPrimeToPForcePoints](ZeroCyclesOfDegreeOneLieAboveEverySylowFieldProblemAndChernNumbersPrimeToPForcePoints/) — Over every number field, the zero-cycle-of-degree-one problem lies many-one above Hilbert's tenth problem over each Sylow p-field and Turing below their join (and below the join over the rationals), the index divides every Chern number and every projective degree, and on torsors, Severi-Brauer varieties, quadrics and pairs of quadrics a zero-cycle of degree one is a rational point.
 <!-- zero-cycles-of-degree-one-lie-above-every-sylow-field-problem-and-chern-numbers-prime-to-pforce-points:end -->
+
+
+<!-- two-left-unknown-bilinear-systems-are-decidable-over-every-ring-of-sintegers-of-class-number-at-most-two:start -->
+- [TwoLeftUnknownBilinearSystemsAreDecidableOverEveryRingOfSIntegersOfClassNumberAtMostTwo](TwoLeftUnknownBilinearSystemsAreDecidableOverEveryRingOfSIntegersOfClassNumberAtMostTwo/) — The unit-orbit branch is a Frobenius-conditioned Artin question decided by Lenstra's criterion under the confirmed Riemann hypothesis, so BLIN_2 is decidable over every ring of S-integers with class number at most two.
+<!-- two-left-unknown-bilinear-systems-are-decidable-over-every-ring-of-sintegers-of-class-number-at-most-two:end -->

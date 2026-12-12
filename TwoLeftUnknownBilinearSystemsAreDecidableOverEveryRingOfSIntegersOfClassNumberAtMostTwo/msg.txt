@@ -1,0 +1,7 @@
+Add TwoLeftUnknownBilinearSystemsAreDecidableOverEveryRingOfSIntegersOfClassNumberAtMostTwo: BLIN_2 decidable when |Cl| <= 2
+
+Decides the unit-orbit branch for class number two via Lenstra's Artin criterion
+with Frobenius conditions (ERH = Alpoge statement 1, confirmed), a finite set of
+relevant primes and an l-adic exponent reduction; single-prime layer for every class group.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
