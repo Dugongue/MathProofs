@@ -6609,3 +6609,10 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 
 [Lean proof](Mathproof/MatchingSynthesisRectangle.lean) · For a group G with an elementary abelian normal p-subgroup of rank r, any polynomial degeneration in characteristic p to b copies of the same rectangular matrix multiplication tensor of dimensions e, f and j satisfies b³(efj)² ≤ |G|³ (27/32)ʳ. The proof rotates three copies cyclically and applies the square bound.
 <!-- matchingsynthesisrectangle:end -->
+
+
+<!-- probesynthesiscancellation:start -->
+### Cancellation at interior contact
+
+[Lean proof](Mathproof/ProbeSynthesisCancellation.lean) · If the placement prices of two finite positive path sums agree at one interior parameter after scaling by r, a finite catalyst gives one-sided comparison at factor r exactly when all unassisted one-copy probe responses are proportional by that factor.
+<!-- probesynthesiscancellation:end -->
