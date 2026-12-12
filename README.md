@@ -4252,3 +4252,8 @@ CtLinesOnHypersurfacesMeetPicardNumbersOfEllipticSurfaces: C(t)-lines on smooth 
 <!-- one-smooth-hypersurface-where-rational-lines-through-amoving-rational-point-are-universal:start -->
 OneSmoothHypersurfaceWhereRationalLinesThroughAMovingRationalPointAreUniversal: one smooth hypersurface over every number field K with a rational curve of marks p(n) such that 'a K-line passes through p(n)' realises every c.e. set (Poonen bundle compactification + moving-point lines); scroll equivalence of lines on one smooth hypersurface realises every ceer and interprets arithmetic over every K containing Q
 <!-- one-smooth-hypersurface-where-rational-lines-through-amoving-rational-point-are-universal:end -->
+
+
+<!-- out-f3-ia3-and-genus-three-torelli-contain-ftwo-times-ftwo:start -->
+OutF3IA3AndGenusThreeTorelliContainFTwoTimesFTwo: explicit F2xF2 (c -> ucv) in Out(F3), IA3, IO3 and separating-twist F2xF2 in Johnson kernel for g>=3; membership thresholds IA_n/IO_n n>=3, Torelli g>=3; corrects Out(F3) novelty claim of 9a88048
+<!-- out-f3-ia3-and-genus-three-torelli-contain-ftwo-times-ftwo:end -->
