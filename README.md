@@ -5412,3 +5412,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- proof-weightedgoormaghtighequationswithvariablelengths:start -->
 - [Weighted Goormaghtigh equations with variable lengths](WeightedGoormaghtighEquationsWithVariableLengths/README.md) — An effective linear bound in the bit size of the weights outside common-power and quadratic families, conditional on effective truncated Vojta. Written proof.
 <!-- proof-weightedgoormaghtighequationswithvariablelengths:end -->
+
+
+<!-- special-linear-tensor-transport-probes:start -->
+- [Short lists of slices from the ranks of individual arguments](SpecialLinearTensorTransport/Probes.md) — Explicit enumeration of every comparison via a commutant bound using the rank distribution and a block normalization. Informal proof over fixed finite fields. The unrestricted reduction remains open.
+<!-- special-linear-tensor-transport-probes:end -->
