@@ -4262,3 +4262,8 @@ OutF3IA3AndGenusThreeTorelliContainFTwoTimesFTwo: explicit F2xF2 (c -> ucv) in O
 <!-- transversal-lines-are-decidable-in-three-space-and-universal-in-higher-dimension:start -->
 TransversalLinesAreDecidableInThreeSpaceAndUniversalInHigherDimension: rank-2 completion is the rational transversal-line (Schubert) problem; decidable in P^3, reduces to genus one in P^4 via effective Mordell, Sigma01-complete in a fixed P^N over every number field
 <!-- transversal-lines-are-decidable-in-three-space-and-universal-in-higher-dimension:end -->
+
+
+<!-- top-twenty-combinations-index:start -->
+TopTwentyCombinationsIndex: index of 9 packages combining leading results
+<!-- top-twenty-combinations-index:end -->

@@ -1,0 +1,1 @@
+Add TopTwentyCombinationsIndex: affine lines, aspherical targets, C(t) lines, canonical solutions, Artin groups, transversal lines
