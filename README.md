@@ -5297,3 +5297,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- special-linear-tensor-transport-positions:start -->
 - [Separate rank bounds for every three argument positions](SpecialLinearTensorTransport/Positions.md) — Separate local bounds per form and triple give counts and determinant witnesses for named systems, with arbitrary linear arrows. Informal proof over fixed finite fields. The unrestricted reduction remains open.
 <!-- special-linear-tensor-transport-positions:end -->
+
+
+<!-- proof-galoiscriterionforellipticisogenyclasses:start -->
+- [A Galois criterion for elliptic isogeny classes](GaloisCriterionForEllipticIsogenyClasses/README.md) — An unconditional torsion field dichotomy characterizes finite intersection, and under effective mixed Zilber–Pink also characterizes definable rectangle decompositions. Written proof.
+<!-- proof-galoiscriterionforellipticisogenyclasses:end -->
