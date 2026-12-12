@@ -5492,3 +5492,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- proof-padicfieldwitharbitrarilymanyindependentpowerpredicates:start -->
 - [The p-adic field with independent power predicates](PadicFieldWithArbitrarilyManyIndependentPowerPredicates/README.md) — At odd primes, effective truncated Vojta gives decidability with independent algebraic unit powers and one discrete base, including any single finitely generated algebraic subgroup. Conditional written proof.
 <!-- proof-padicfieldwitharbitrarilymanyindependentpowerpredicates:end -->
+
+
+<!-- special-linear-tensor-transport-largemodules:start -->
+- [Two unrestricted modules and small quotient actions](SpecialLinearTensorTransport/LargeModules.md) — Small corners control the label action even with other large summands. A second result treats affine constraints on quotient maps. Informal proof over fixed finite fields. The unrestricted reduction remains open.
+<!-- special-linear-tensor-transport-largemodules:end -->
