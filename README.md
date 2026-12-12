@@ -3507,3 +3507,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- anisotropic-rotation-groups-have-undecidable-existential-theory-over-every-number-field:start -->
 - [AnisotropicRotationGroupsHaveUndecidableExistentialTheoryOverEveryNumberField](AnisotropicRotationGroupsHaveUndecidableExistentialTheoryOverEveryNumberField/) — Anticommutation of pure quaternions encodes the projective plane with its polarity inside D^x, so the existential theory with constants of D^x and of every anisotropic SO(q)(K), q ternary (e.g. the rational rotation group SO(3)(Q)), is Sigma^0_1-complete over every number field; the Diophantine problem reduces to one affine-point predicate.
 <!-- anisotropic-rotation-groups-have-undecidable-existential-theory-over-every-number-field:end -->
+
+
+<!-- the-bhargava-burungale-construction-is-uniformly-computable-in-the-number-field:start -->
+- [TheBhargavaBurungaleConstructionIsUniformlyComputableInTheNumberField](TheBhargavaBurungaleConstructionIsUniformlyComputableInTheNumberField/) — Every step of the number-field Diophantine definition of Z is computable from K except one Pheidas predicate; computable definitions of Z across number fields exist iff computable Pheidas predicates do.
+<!-- the-bhargava-burungale-construction-is-uniformly-computable-in-the-number-field:end -->

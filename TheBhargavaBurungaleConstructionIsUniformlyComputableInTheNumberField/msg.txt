@@ -1,0 +1,5 @@
+Add TheBhargavaBurungaleConstructionIsUniformlyComputableInTheNumberField: effective Theorem B over every number field
+
+The height constant (explicit abc), the rank-one curve, its generator and the section 4 thresholds are computable from K. The only step not checked is the Pheidas predicate of an unpublished manuscript. Computable definitions of Z across number fields are equivalent to computable Pheidas predicates. Consequences: a uniform reduction, a computable subring polynomial, and uniform Manin compilers.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

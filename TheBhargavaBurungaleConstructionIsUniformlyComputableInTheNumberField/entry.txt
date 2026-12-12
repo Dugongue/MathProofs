@@ -1,0 +1,1 @@
+- [TheBhargavaBurungaleConstructionIsUniformlyComputableInTheNumberField](TheBhargavaBurungaleConstructionIsUniformlyComputableInTheNumberField/) — Every step of the number-field Diophantine definition of Z is computable from K except one Pheidas predicate; computable definitions of Z across number fields exist iff computable Pheidas predicates do.
