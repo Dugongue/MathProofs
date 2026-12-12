@@ -4707,3 +4707,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- proof-gapranktwocompletionwithdensehighdegree:start -->
 - [A constant gap for rank-two completion](GapRankTwoCompletionWithDenseHighDegree/README.md) — A loss-preserving reduction gives existential real hardness and forces high algebraic degree at a positive fraction of all matrix entries even with errors. Written proof.
 <!-- proof-gapranktwocompletionwithdensehighdegree:end -->
+
+
+<!-- special-linear-tensor-transport-finiteprimes:start -->
+- [A common prime list for finite tensor stabilizers](SpecialLinearTensorTransport/FinitePrimes.md) — Assuming Dedekind ERH one random list handles rational special-linear inputs with the stated Galois actions. Finite-field tests still require special-linear comparison. Informal proof over the rationals. The unrestricted reduction remains open.
+<!-- special-linear-tensor-transport-finiteprimes:end -->
