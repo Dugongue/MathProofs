@@ -6146,3 +6146,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- coherent-degree-one-solutions-at-all-finite-moduli:start -->
 - [Compatible degree-one solutions at all finite moduli](ManinCompatibleMarks/ManinCompatibleMarks.lean). Two integral solutions of degrees two and three suffice to construct a compatible family of degree-one solutions modulo every positive integer. Each representative has degree exactly one and a quadratic error divisible by its modulus. This proves the finite congruence assertion for the [marked cone](ManinFixedMarks/ManinFixedMarks.lean), including inputs with no integral degree-one solution. Lean 4.33.
 <!-- coherent-degree-one-solutions-at-all-finite-moduli:end -->
+
+
+<!-- integrality-from-two-pell-equations-and-three-auxiliary-constraints:start -->
+- [An integrality test in imaginary quadratic orders](ManinImaginaryPell/ManinImaginaryPell.lean). In $\mathbb Z[\sqrt d]$ for every negative integer $d$, both coordinates of any solution to $X^2-3Y^2=1$ lie in $\mathbb Z$. Two such equations and three auxiliary constraints force a designated element to lie in $\mathbb Z$. This proves the soundness direction of a Diophantine test used in the Manin program. Lean 4.33.
+<!-- integrality-from-two-pell-equations-and-three-auxiliary-constraints:end -->
