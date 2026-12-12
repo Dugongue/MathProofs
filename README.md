@@ -3787,3 +3787,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- every-enumerable-set-is-the-set-of-soluble-fibres-of-an-everywhere-locally-soluble-fibration-over-every-number-field:start -->
 - [EveryEnumerableSetIsTheSetOfSolubleFibresOfAnEverywhereLocallySolubleFibrationOverEveryNumberField](EveryEnumerableSetIsTheSetOfSolubleFibresOfAnEverywhereLocallySolubleFibrationOverEveryNumberField/) — Over every number field, any c.e. set is exactly the set of soluble fibres of a nice fibration all of whose fibres are everywhere locally soluble; 'every fibre satisfies the Hasse principle' is Π⁰₂-complete and 'finitely many Hasse failures' is Σ⁰₃-complete.
 <!-- every-enumerable-set-is-the-set-of-soluble-fibres-of-an-everywhere-locally-soluble-fibration-over-every-number-field:end -->
+
+
+<!-- skew-hermitian-quaternionic-unitary-groups-have-undecidable-existential-theory-over-every-number-field:start -->
+- [SkewHermitianQuaternionicUnitaryGroupsHaveUndecidableExistentialTheoryOverEveryNumberField](SkewHermitianQuaternionicUnitaryGroupsHaveUndecidableExistentialTheoryOverEveryNumberField/) — For every skew-hermitian form of rank >= 2 over a quaternion algebra over every number field K, SU(h)(K) has Sigma^0_1-complete existential theory (rank 1 is decidable), closing the type-D classical row; also every degree-4 orthogonal involution.
+<!-- skew-hermitian-quaternionic-unitary-groups-have-undecidable-existential-theory-over-every-number-field:end -->

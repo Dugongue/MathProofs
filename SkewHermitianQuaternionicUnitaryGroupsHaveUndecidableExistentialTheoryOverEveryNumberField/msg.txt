@@ -1,0 +1,5 @@
+Add SkewHermitianQuaternionicUnitaryGroupsHaveUndecidableExistentialTheoryOverEveryNumberField: type D skew-hermitian SU(h) Sigma^0_1-complete
+
+Rank 2: SU(h)(K) = Clifford group / K^x inside C(A,sigma), quaternion over Z = K(sqrt disc); non-split Z runs the rotation-group Clifford argument, split Z isolates SL_1(C_+)(K) as a centraliser and uses the quaternion sandwich. Rank >= 3: centralise -1 on a rank-2 subform plus constants, leaving SU(h_2) x abelian; all arguments survive an abelian factor. Rank 1 is a torus (decidable). Also every degree-4 orthogonal involution.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
