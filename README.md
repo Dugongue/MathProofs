@@ -3815,7 +3815,7 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 
 
 <!-- a-one-locality-of-dualizables-reduces-to-the-sphere:start -->
-- [AOneLocalityOfDualizablesReducesToTheSphere](AOneLocalityOfDualizablesReducesToTheSphere/) — Over any base, every dualizable motivic spectrum is A¹-local iff the sphere is; integrally over fields with resolution (all Thom spectra), rationally over regular F_p-schemes without resolution.
+- [AOneLocalityOfDualizablesReducesToTheSphere](AOneLocalityOfDualizablesReducesToTheSphere/) — Over any base, every dualizable motivic spectrum is A¹-local iff the sphere is; hence (with Burghardt) smooth projective X₊[1/p] is A¹-local over every field of characteristic p with no resolution of singularities, and all dualizables are A¹-local over regular ℚ-schemes.
 <!-- a-one-locality-of-dualizables-reduces-to-the-sphere:end -->
 
 

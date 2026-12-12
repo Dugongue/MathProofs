@@ -1,5 +1,5 @@
-Add AOneLocalityOfDualizablesReducesToTheSphere: A1-locality of dualizable motivic spectra is equivalent to that of the sphere
+Update AOneLocalityOfDualizablesReducesToTheSphere: Park's Cor 1.2 without resolution for smooth projectives with Z[1/p] coefficients
 
-L_A1(A) = A (x) L_A1(1) for dualizable A in MS(S); five equivalent conditions; all Thom spectra A1-local over fields with resolution; rational A1-locality of smooth projectives over regular F_p-schemes without resolution. Written proof, not independently audited.
+Theorem B now uses the A1-invariance of the P-inverted sphere over regular bases (Burghardt) and Lambda-linear versions of Theorem A; adds the exact integral characteristic-p frontier (1_k/p). Written proof, not independently audited.
 
 Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
