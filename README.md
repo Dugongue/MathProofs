@@ -3922,3 +3922,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- rational-distance-points-from-four-centres-are-uniformly-few-or-fill-acurve-family:start -->
 - [RationalDistancePointsFromFourCentresAreUniformlyFewOrFillACurveFamily](RationalDistancePointsFromFourCentresAreUniformlyFewOrFillACurveFamily/) — From uniform Bombieri–Lang: for every four centres the points at rational distance from all four are at most ack(23,7)(16+ack(23,7)^12) or contain a rational or positive-rank elliptic family; unit-square problem reduced to this dichotomy, still open.
 <!-- rational-distance-points-from-four-centres-are-uniformly-few-or-fill-acurve-family:end -->
+
+
+<!-- unitary-groups-of-even-degree-division-algebras-with-astable-galois-maximal-subfield-have-undecidable-existential-theory-over-every-number-field:start -->
+- [UnitaryGroupsOfEvenDegreeDivisionAlgebrasWithAStableGaloisMaximalSubfieldHaveUndecidableExistentialTheoryOverEveryNumberField](UnitaryGroupsOfEvenDegreeDivisionAlgebrasWithAStableGaloisMaximalSubfieldHaveUndecidableExistentialTheoryOverEveryNumberField/) — SU(D,τ), U(D,τ) and every group between are Σ⁰₁-complete over every number field for every even-degree division algebra with a τ-stable maximal subfield with Galois fixed field, including all cyclic unitary algebras (partial for the SU(D,τ) row).
+<!-- unitary-groups-of-even-degree-division-algebras-with-astable-galois-maximal-subfield-have-undecidable-existential-theory-over-every-number-field:end -->

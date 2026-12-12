@@ -1,0 +1,6 @@
+Add UnitaryGroupsOfEvenDegreeDivisionAlgebrasWithAStableGaloisMaximalSubfieldHaveUndecidableExistentialTheoryOverEveryNumberField: even-degree SU(D,tau) complete when a stable Galois maximal subfield exists
+
+Centralise a norm-one generator of a tau-stable half-degree subfield; KMRT descent of the
+quaternion centraliser + sandwich lemma interpret H10(M^tau). Covers cyclic unitary algebras.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
