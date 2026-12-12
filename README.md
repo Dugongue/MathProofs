@@ -6330,3 +6330,10 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 
 [Lean proof](Mathproof/DegreeSynthesisSpan.lean) · For any family of diagonal zeros of an integral bilinear map, the linear degrees attained on its span are exactly those admitting compatible modular zeros with representatives in the span of that exact degree. For example, degrees 6, 10 and 15 suffice for degree 1 even though no two are coprime. The representatives may vary with the modulus.
 <!-- degreesynthesisspan:end -->
+
+
+<!-- probesynthesiscatalyst:start -->
+### A finite catalyst for strict path price order
+
+[Lean proof](Mathproof/ProbeSynthesisCatalyst.lean) · For two nonempty finite sums of paths of positive integer dimensions, strict comparison of their placement prices throughout the closed unit interval is equivalent to the existence of a finite auxiliary sum and a positive integer m. After tensoring both sides with that same sum, every positive real path probe gives a one-copy comparison with ratio at most m/(m + 1).
+<!-- probesynthesiscatalyst:end -->
