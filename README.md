@@ -6387,3 +6387,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 
 [Lean proof](Mathproof/DegreeSynthesisProfiles.lean) · For these cones, at any three or more distinct marks, solvability at every modulus is equivalent to coherent representatives with exact marked degrees. Two integral moment equations and interpolation characterize both. For the profiles 1 + (r − n)² the modular conditions always hold, while a fixed cone can realize any prescribed recursively enumerable set of indices n by integral solvability.
 <!-- degreesynthesisprofiles:end -->
+
+
+<!-- special-linear-tensor-transport-linearlaw:start -->
+- [Expected polynomial time at linear second dimension](SpecialLinearTensorTransport/LinearLaw.md) — For uniform rectangular inputs in both square exterior formats, handle every target with a linear lower bound on the second dimension. The inverse branch uses a fixed-degree bias transfer. Informal proof over fixed finite fields. The unrestricted reduction remains open.
+<!-- special-linear-tensor-transport-linearlaw:end -->
