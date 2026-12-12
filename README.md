@@ -4412,3 +4412,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- manin-ganz-fixed-geometry:start -->
 - [Manin–Ganz · Fixed surfaces, automorphisms and projective dominance](ManinGanzFixedGeometry/README.md). Five research drafts on nonconstant maps, dimensions of components, retract surfaces, fixed loci and dominance for nonnormal projective varieties.
 <!-- manin-ganz-fixed-geometry:end -->
+
+
+<!-- tensor-search-and-determinants:start -->
+- [Tensor search and simultaneous determinants](TensorSearchAndDeterminants/README.md). Four research drafts on deterministic square-root search for random cubes, recovery from invertible slices, arbitrary supplied permutation covers and lower bounds for restricted comparison queries.
+<!-- tensor-search-and-determinants:end -->
