@@ -5202,3 +5202,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- proof-orthogonalityofisogenyclassesandboundeddegreepredicates:start -->
 - [Isogeny classes and arbitrary bounded-degree predicates](OrthogonalityOfIsogenyClassesAndBoundedDegreePredicates/README.md) — Effective mixed Zilber–Pink gives rectangle decompositions and a truth-table reduction to the separate theories. Conditional written proof.
 <!-- proof-orthogonalityofisogenyclassesandboundeddegreepredicates:end -->
+
+
+<!-- proof-entirehurwitzevaluationideal:start -->
+- [The Diophantine evaluation ideal of entire Hurwitz functions](EntireHurwitzEvaluationIdeal/README.md) — A parameter-free existential definition at zero and a fixed three-block formula complete for the analytic hierarchy at its first existential level. Unconditional written proof.
+<!-- proof-entirehurwitzevaluationideal:end -->
