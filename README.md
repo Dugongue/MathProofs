@@ -5856,3 +5856,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- uniform-decompositions-of-even-order-group-tensors:start -->
 - [Simultaneous decomposition of group tensors](GroupPairTensor/GroupPairTensor.lean). For every finite group of even order $n$ and every commutative coefficient ring, a fixed family of $3n^2/4$ products $A_i(x)B_i(y)$ spans all functions $f(xy)$. For $d$ ordered pairs, the same construction uses $(3n^2/4)^d$ products even when the output depends jointly on all pair products. This Lean proof uses an involution and works in characteristic two. Inspired by the [Alexeev, Forbes and Tsimerman group tensor question](https://github.com/kolinhuang0427/open-math-results/tree/313fcff443d5470f67193aefae7e4f8baecf1ca0/targets/alexeev-1102.0072-nonabelian-grouptensor).
 <!-- uniform-decompositions-of-even-order-group-tensors:end -->
+
+
+<!-- tensor-geometry-extremalamplification:start -->
+- [An exponential bound for three-party additive equality tests](Mathproof/TensorGeometry/ExtremalAmplification.lean). If $n$ additive tests over a field identify equality of $N$ labels at three sites, Lean proves $4^n N^3\le 27^n$. Tensor powers remove the constant factor, and the result applies to binary tricolored sum-free sets.
+<!-- tensor-geometry-extremalamplification:end -->
