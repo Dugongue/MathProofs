@@ -4232,3 +4232,8 @@ OneFixedDiophantineEquationHasPolynomialTimeCanonicalSolutionsIffPEqualsNP: one 
 <!-- every-affine-scheme-is-the-scheme-of-affine-lines-on-asmooth-affine-hypersurface:start -->
 EveryAffineSchemeIsTheSchemeOfAffineLinesOnASmoothAffineHypersurface: every affine scheme (and every W minus V(g1,g2)) is the scheme of affine lines of a smooth affine hypersurface; transfers affine isomorphism undecidability, the sandwich theorem and fixed-object universality to lines
 <!-- every-affine-scheme-is-the-scheme-of-affine-lines-on-asmooth-affine-hypersurface:end -->
+
+
+<!-- extension-into-aspherical-targets-is-not-determined-by-homology-cobordism-type:start -->
+ExtensionIntoAsphericalTargetsIsNotDeterminedByHomologyCobordismType: EXT(K(G,1)) = DP(G); every non-toral nilmanifold strongly universal on one fixed 2-dim pair; hyperbolic/RAAG targets decidable; Heisenberg vs homology-cobordant hyperbolic 3-manifold opposite; Conf_4 lifting undecidable, no central commutators in B_4
+<!-- extension-into-aspherical-targets-is-not-determined-by-homology-cobordism-type:end -->
