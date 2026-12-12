@@ -4997,3 +4997,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- proof-polynomialhierarchyforunitsentences:start -->
 - [The polynomial hierarchy in bounded-variable sentences about units](PolynomialHierarchyForUnitSentences/README.md) — With bounded degree, sparsity, variables and primes, conditional upper bounds match unconditional hardness one level below the number of alternating quantifier blocks. Written proof.
 <!-- proof-polynomialhierarchyforunitsentences:end -->
+
+
+<!-- tensorgradientranks-results:start -->
+- [Random tensor gradients and mixed discriminant evaluation](TensorGradientRanks/README.md). Research drafts on full gradient ranks, determinant probes and memory lower bounds for slice streams.
+<!-- tensorgradientranks-results:end -->
