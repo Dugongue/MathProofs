@@ -5570,7 +5570,7 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 
 
 <!-- december-theorems-and-applications:start -->
-**Consequences of the [December 12 manuscripts](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/history.md)**. Informal deductions and applications to bilinear decision problems, relative to the cited preprints. Additional hypotheses are indicated separately. [Schanuel and integer feasibility](DecemberTheoremsAndApplications/Algorithms.md) · [Local lifting and recurrence zeros](DecemberTheoremsAndApplications/LocalLifting.md)
+**Consequences of the [December 12 manuscripts](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/history.md)**. Informal deductions and applications to bilinear decision problems, relative to the cited preprints. Additional hypotheses are indicated separately. [Schanuel and integer feasibility](DecemberTheoremsAndApplications/Algorithms.md) · [Local lifting and recurrence zeros](DecemberTheoremsAndApplications/LocalLifting.md) · [ABC and squarefree values](DecemberTheoremsAndApplications/Squarefree.md)
 <!-- december-theorems-and-applications:end -->
 
 
