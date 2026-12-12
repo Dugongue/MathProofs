@@ -5277,3 +5277,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- proof-differentialequationsonentirehurwitzfunctions:start -->
 - [Differential equations on entire Hurwitz functions](DifferentialEquationsOnEntireHurwitzFunctions/README.md) — Ordinary differentiation alone gives a fixed equation with analytically complete solvability, using integral interpolation and exact comparison of consecutive samples. Unconditional written proof.
 <!-- proof-differentialequationsonentirehurwitzfunctions:end -->
+
+
+<!-- special-linear-tensor-transport-frattini:start -->
+- [Counting comparisons of quadratic spaces and three tensors](SpecialLinearTensorTransport/Frattini.md) — Polar vanishing triples and disjoint probe arrays give exact counts and witnesses for quadratic spaces, Frattini groups and three tensors. Informal proof over fixed finite fields. The unrestricted reduction remains open.
+<!-- special-linear-tensor-transport-frattini:end -->
