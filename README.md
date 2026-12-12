@@ -6472,3 +6472,10 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 
 [Lean proof](Mathproof/DegreeSynthesisRays.lean) · If the integral span of a family contains a vector of degree one, there are coherent representatives with exact degree one. For each prime a single generator suffices to describe their reductions up to scaling at every power of that prime. The same representatives solve every congruence-preserving integer test vanishing on the generating rays, simultaneously at every modulus.
 <!-- degreesynthesisrays:end -->
+
+
+<!-- matchingsynthesisborder:start -->
+### Weighted bounds for polynomial degenerations
+
+[Lean proof](Mathproof/MatchingSynthesisBorder.lean) · For a tensor given by tag-selected prime-field polynomials of weighted degree at most (p − 1) times the sum of the coordinate weights, the matching bound also controls any diagonal extracted as the leading coefficient by polynomial maps at the three sites. The maps may use any extension field, and the bound is independent of the order of extraction.
+<!-- matchingsynthesisborder:end -->
