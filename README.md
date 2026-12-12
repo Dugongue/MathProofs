@@ -5422,3 +5422,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- special-linear-tensor-transport-sparse:start -->
 - [Tensor comparison from sparse support in unknown bases](SpecialLinearTensorTransport/Sparse.md) — Bounded hidden degree reduces to graph isomorphism. With a witness entry at each nonisolated index, search and counting are polynomial without an oracle. Informal proof over fixed finite fields. The unrestricted reduction remains open.
 <!-- special-linear-tensor-transport-sparse:end -->
+
+
+<!-- separating-decorations-for-lens-reconstruction:start -->
+[Separating Decorations for Nonabelian Lens Reconstruction](SeparatingDecorationsForLensReconstruction/README.md) gives an informal written proof that subset-sum-separating representation-valued decorations recover every synchronized fixed-point observation from single-label data, with an exact matrix-coefficient extension, a finite Manin--Ganz application, and conditional tensor, adelic, period, and effective Frobenius interfaces; no Lean verification is claimed.
+<!-- separating-decorations-for-lens-reconstruction:end -->
