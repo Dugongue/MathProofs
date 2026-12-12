@@ -4012,3 +4012,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- semilocal-rings-at-odd-type-primes-are-diophantine-by-one-formula-in-every-algebraic-field:start -->
 - [SemilocalRingsAtOddTypePrimesAreDiophantineByOneFormulaInEveryAlgebraicField](SemilocalRingsAtOddTypePrimesAreDiophantineByOneFormulaInEveryAlgebraicField/) — One parameter-free 8-unknown formula defines, in every algebraic extension of Q, the ring of elements integral at the odd-type primes above two fixed primes p, q >= 23; partial step toward Z Diophantine in an infinite algebraic field.
 <!-- semilocal-rings-at-odd-type-primes-are-diophantine-by-one-formula-in-every-algebraic-field:end -->
+
+
+<!-- finite-fold-definitions-of-the-integers-in-every-number-field-avoid-log-general-type-and-are-bounded-fold-on-surface-witnesses:start -->
+- [FiniteFoldDefinitionsOfTheIntegersInEveryNumberFieldAvoidLogGeneralTypeAndAreBoundedFoldOnSurfaceWitnesses](FiniteFoldDefinitionsOfTheIntegersInEveryNumberFieldAvoidLogGeneralTypeAndAreBoundedFoldOnSurfaceWitnesses/) — Every existential definition of ℤ in a number field has a non-thin witness component of dimension ≥ 2 that is not of log general type relative to the polar divisor of the integer coordinate (confirmed Lang–Vojta) and not abelian; a finite-fold definition is bounded-fold on surface witnesses, which are genus ≥ 1 fibrations.
+<!-- finite-fold-definitions-of-the-integers-in-every-number-field-avoid-log-general-type-and-are-bounded-fold-on-surface-witnesses:end -->
