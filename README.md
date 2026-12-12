@@ -5659,3 +5659,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- tensor-geometry-arithmeticwire:start -->
 - [The exact integral wire approximation error](Mathproof/TensorGeometry/ArithmeticWire.lean). For every integer modulus $q>1$, Lean proves that the minimum squared Frobenius norm of $I_n-A-qG$ over integer matrices with $\operatorname{rank}(A)\le r$ and unrestricted $G$ is $\max(n-r,0)$.
 <!-- tensor-geometry-arithmeticwire:end -->
+
+
+<!-- undecidability-of-integral-inversion-with-square-dilations:start -->
+- [Exact integral inversion with square dilations](ManinQuadraticFibers/ManinQuadraticFibers.lean). Every integer target of the constructed symmetric quadratic map has a nonzero square multiple in the image. Membership of a designated target is equivalent to the original Manin system. On this system presentation, exact inversion is undecidable whenever the reduced adjoint center has an integer character, including every nonzero pairing with one left coordinate. This integral version of the [Bullo, Cortés, Lewis and Martínez inversion question](https://github.com/kolinhuang0427/open-math-results/tree/313fcff443d5470f67193aefae7e4f8baecf1ca0/targets/bullo-math0204068-quadratic-surjectivity) is proved in Lean 4.33 with `Mathproof.ManinKPFinal`.
+<!-- undecidability-of-integral-inversion-with-square-dilations:end -->
