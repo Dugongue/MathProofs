@@ -6847,3 +6847,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 
 [Mathematical proof](Informal/WittAndShiftEquations.md) · Completeness theorems over p-adic and saturated real closed sequence fields, with operator classifications for specified Witt rings and integer coefficients.
 <!-- wittandshiftequations:end -->
+
+
+<!-- tensor-methods-15-20261212:start -->
+- [Doubly exponential bit length at width two](TensorMethodsR15/README.md). Over the dyadic rationals and the golden-ratio order, binary prescriptions can force doubly exponential expanded bit length via divisibility on unit exponents. Other notes classify strip periodicity, compute entropy derivative dimensions and treat measurable Markov controls. Informal proofs with dependencies stated separately.
+<!-- tensor-methods-15-20261212:end -->
