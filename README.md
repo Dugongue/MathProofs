@@ -5407,3 +5407,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- proof-oneorderfourrecurrencemakesadditionundecidable:start -->
 - [The range of n + 2ⁿ + 3ⁿ makes addition undecidable](OneOrderFourRecurrenceMakesAdditionUndecidable/README.md) — One unary predicate existentially recovers both power graphs and the nonnegative integers. Unconditional written proof with a finite verification.
 <!-- proof-oneorderfourrecurrencemakesadditionundecidable:end -->
+
+
+<!-- proof-weightedgoormaghtighequationswithvariablelengths:start -->
+- [Weighted Goormaghtigh equations with variable lengths](WeightedGoormaghtighEquationsWithVariableLengths/README.md) — An effective linear bound in the bit size of the weights outside common-power and quadratic families, conditional on effective truncated Vojta. Written proof.
+<!-- proof-weightedgoormaghtighequationswithvariablelengths:end -->
