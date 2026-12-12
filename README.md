@@ -3667,3 +3667,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- hilbert-tenth-over-number-fields-lean-round-four-finer-inputs:start -->
 - [HilbertTenthOverNumberFieldsLeanRoundFourFinerInputs](HilbertTenthOverNumberFieldsLeanRoundFourFinerInputs/) — Lean: H10 undecidable over every number field from Alpöge's announced abc plus ten finer named inputs; Dedekind–Kummer, Lemma 3.10 CRT, Lemma 3.6(1), analytic Chebotarev now proved (partial formalization, supersedes earlier versions)
 <!-- hilbert-tenth-over-number-fields-lean-round-four-finer-inputs:end -->
+
+
+<!-- bombieri-lang-union-form-holds-for-every-surface-except-k3-and-enriques-surfaces-without-genus-one-pencils:start -->
+- [BombieriLangUnionFormHoldsForEverySurfaceExceptK3AndEnriquesSurfacesWithoutGenusOnePencils](BombieriLangUnionFormHoldsForEverySurfaceExceptK3AndEnriquesSurfacesWithoutGenusOnePencils/) — Over every number field, the Hindry-Silverman union form of Bombieri-Lang holds for every surface with dense rational points except K3/Enriques surfaces without a genus-one pencil over K; Mazur's conjecture holds for bielliptic surfaces and smooth conic bundles over elliptic curves.
+<!-- bombieri-lang-union-form-holds-for-every-surface-except-k3-and-enriques-surfaces-without-genus-one-pencils:end -->

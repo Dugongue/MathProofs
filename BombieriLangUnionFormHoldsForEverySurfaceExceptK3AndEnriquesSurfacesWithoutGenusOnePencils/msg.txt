@@ -1,0 +1,8 @@
+Add BombieriLangUnionFormHoldsForEverySurfaceExceptK3AndEnriquesSurfacesWithoutGenusOnePencils: Bombieri-Lang union form for all surfaces outside one K3/Enriques class
+
+Points on genus <= 1 curves are abelian images: conic and genus-one fibrations,
+anticanonical curves on del Pezzo surfaces of degree 1 and 2, Iitaka fibrations.
+Mazur: bielliptic surfaces (canonical abelian cover + Chevalley-Weil) and smooth
+conic bundles over elliptic curves (Brauer evaluation is an affine homomorphism).
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
