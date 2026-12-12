@@ -1,0 +1,9 @@
+Add TheUnitOrbitBranchOfTwoLeftUnknownBilinearSystemsHasAKummerObstructionBeyondTheNormClassTest: partial results on the unit-orbit branch
+
+The prime-to-bad part of G2(x) has a class computed from local data (new sufficient test).
+For class number two the branch is exactly a Frobenius-conditioned two-variable Artin
+question; over Q(sqrt-5), gamma = (3+2sqrt-5)^2 and a = -1 pass the norm-class test yet no
+nonprincipal prime divides gamma^k + 1. Level-n Kummer conditions are decidable necessary
+conditions; the branch stays open pending a Frobenius two-variable Artin principle.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

@@ -3707,3 +3707,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- brauer-manin-sufficiency-is-many-one-complete-in-dimension-two-above-the-unknown-count:start -->
 - [BrauerManinSufficiencyIsManyOneCompleteInDimensionTwoAboveTheUnknownCount](BrauerManinSufficiencyIsManyOneCompleteInDimensionTwoAboveTheUnknownCount/) — Over every number field K, whether the Brauer-Manin obstruction explains the absence of rational points on smooth projective varieties is many-one Sigma01-complete in every dimension >= n_K+2 (29 for Q), using a line section of the encoding as a built-in Poonen curve.
 <!-- brauer-manin-sufficiency-is-many-one-complete-in-dimension-two-above-the-unknown-count:end -->
+
+
+<!-- the-unit-orbit-branch-of-two-left-unknown-bilinear-systems-has-akummer-obstruction-beyond-the-norm-class-test:start -->
+- [TheUnitOrbitBranchOfTwoLeftUnknownBilinearSystemsHasAKummerObstructionBeyondTheNormClassTest](TheUnitOrbitBranchOfTwoLeftUnknownBilinearSystemsHasAKummerObstructionBeyondTheNormClassTest/) — Partial: a full-part class test, an exact reduction of the BLIN_2 unit-orbit branch to a Frobenius-conditioned two-variable Artin question for class number two, a quadratic Kummer obstruction over Q(sqrt-5) showing the norm-class test is incomplete, and a decision procedure conditional on a Frobenius two-variable Artin principle.
+<!-- the-unit-orbit-branch-of-two-left-unknown-bilinear-systems-has-akummer-obstruction-beyond-the-norm-class-test:end -->
