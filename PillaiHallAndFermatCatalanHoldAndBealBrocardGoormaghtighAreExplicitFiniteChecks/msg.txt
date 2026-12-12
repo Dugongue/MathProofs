@@ -1,0 +1,9 @@
+Add PillaiHallAndFermatCatalanHoldAndBealBrocardGoormaghtighAreExplicitFiniteChecks: Pillai, Hall, Fermat–Catalan proved; five list entries reduced to explicit finite checks
+
+Diophantine entries of the list of unsolved problems under the 41 statements of
+Alpöge et al. (Dec 2026). New explicit derivations: Pillai for arbitrary A, B, C
+(gcd bookkeeping), Hall for non-coprime x, y with explicit c(ε). Collects the
+finite boxes for Beal, Brocard, Goormaghtigh, Erdős–Mollin–Walsh and four-term
+Lander–Parkin–Selfridge, and states why six entries do not move.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

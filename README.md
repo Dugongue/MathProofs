@@ -3882,3 +3882,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- odd-degree-points-over-the-rationals-compute-mordell-weil-ranks-of-abelian-varieties-over-every-number-field:start -->
 - [OddDegreePointsOverTheRationalsComputeMordellWeilRanksOfAbelianVarietiesOverEveryNumberField](OddDegreePointsOverTheRationalsComputeMordellWeilRanksOfAbelianVarietiesOverEveryNumberField/) — Over every number field K and every prime p, ranks of abelian varieties over K are tt-reducible to points of degree prime to p over Q, so the genus-one hub lies below odd-degree points over Q.
 <!-- odd-degree-points-over-the-rationals-compute-mordell-weil-ranks-of-abelian-varieties-over-every-number-field:end -->
+
+
+<!-- pillai-hall-and-fermat-catalan-hold-and-beal-brocard-goormaghtigh-are-explicit-finite-checks:start -->
+- [PillaiHallAndFermatCatalanHoldAndBealBrocardGoormaghtighAreExplicitFiniteChecks](PillaiHallAndFermatCatalanHoldAndBealBrocardGoormaghtighAreExplicitFiniteChecks/) — With the abc inequality of Alpöge et al. (Dec 2026) as a theorem: Pillai (all A, B, C, explicit), Hall (explicit c(ε)) and Fermat–Catalan hold; Beal, Brocard, Goormaghtigh, Erdős–Mollin–Walsh and four-term Lander–Parkin–Selfridge (k ≥ 7, k ≠ 8) become explicit finite checks.
+<!-- pillai-hall-and-fermat-catalan-hold-and-beal-brocard-goormaghtigh-are-explicit-finite-checks:end -->
