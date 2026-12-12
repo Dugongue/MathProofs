@@ -1,0 +1,12 @@
+Add HilbertTenthOverNumberFieldsLeanRoundEightThreeInputs: three inputs left
+
+Supersedes the round-seven version. Prop 3.14 now needs only a TYZ point of
+infinite order (no Gross-Zagier, no root numbers); Smith's identity row 5(a),
+the v1 Selmer bound, Prop 3.11 (v2 star graphs) and weak approximation are
+proved; KMM Thm 5.4 is proved over finite rings via vendored atlas-lean and
+gdahia hypergraph removal, with O_K dilations. Remaining: the 2612.08971 A.1
+Selmer upper bound, the KMM majorant linear forms condition, TYZ Thm 3.5(2).
+Vendored code is Apache-2.0 with LICENSE and NOTICE kept. Axioms: propext,
+Classical.choice, Quot.sound. Partial formalization.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

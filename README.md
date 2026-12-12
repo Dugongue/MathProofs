@@ -4267,3 +4267,8 @@ TransversalLinesAreDecidableInThreeSpaceAndUniversalInHigherDimension: rank-2 co
 <!-- top-twenty-combinations-index:start -->
 TopTwentyCombinationsIndex: index of 9 packages combining leading results
 <!-- top-twenty-combinations-index:end -->
+
+
+<!-- hilbert-tenth-over-number-fields-lean-round-eight-three-inputs:start -->
+- [HilbertTenthOverNumberFieldsLeanRoundEightThreeInputs](HilbertTenthOverNumberFieldsLeanRoundEightThreeInputs/) — Lean: H10 undecidable over every number field from Alpöge's announced abc plus three named inputs (a §A.1 Selmer upper bound, the KMM majorant's linear forms condition, a Tian–Yuan–Zhang point statement); Gross–Zagier, root numbers, Smith's identity and relative multidimensional Szemerédi no longer assumed (partial formalization, supersedes earlier versions)
+<!-- hilbert-tenth-over-number-fields-lean-round-eight-three-inputs:end -->
