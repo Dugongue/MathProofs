@@ -5467,3 +5467,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- proof-positiveexistentialrecoverywithoscillatingroots:start -->
 - [Positive existential recovery with oscillating roots](PositiveExistentialRecoveryWithOscillatingRoots/README.md) — A polynomial term and a dominant positive base allow additive block recovery under spectral conditions. A quadratic term gives conjunctive undecidability even for the range of n² + 2ⁿ. Unconditional written proof.
 <!-- proof-positiveexistentialrecoverywithoscillatingroots:end -->
+
+
+<!-- special-linear-tensor-transport-balanced:start -->
+- [Balanced cubes of hidden degree three](SpecialLinearTensorTransport/Balanced.md) — Graph isomorphism reduces to special linear comparison of concise cubes with three entries per index at most, with independent sign corrections. Informal proof over fixed finite fields. The unrestricted reduction remains open.
+<!-- special-linear-tensor-transport-balanced:end -->
