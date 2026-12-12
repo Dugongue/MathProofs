@@ -4072,3 +4072,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- rational-lines-on-smooth-hypersurfaces-are-many-one-complete-over-every-number-field-in-afixed-projective-space:start -->
 RationalLinesOnSmoothHypersurfacesAreManyOneCompleteOverEveryNumberFieldInAFixedProjectiveSpace: K-lines on smooth hypersurfaces and complete intersections are many-one Sigma01-complete over every number field in P^{2n_K+7}, with smooth everywhere locally soluble Fano schemes
 <!-- rational-lines-on-smooth-hypersurfaces-are-many-one-complete-over-every-number-field-in-afixed-projective-space:end -->
+
+
+<!-- the-rational-line-problem-on-any-geometric-class-of-fano-schemes-is-the-point-problem-on-that-class:start -->
+TheRationalLineProblemOnAnyGeometricClassOfFanoSchemesIsThePointProblemOnThatClass: deciding K-lines on smooth hypersurfaces with Fano scheme in a class C is many-one equivalent to K-points on C; table: curves and general-type surfaces = genus-one layer, hereditarily general type decidable, RC open
+<!-- the-rational-line-problem-on-any-geometric-class-of-fano-schemes-is-the-point-problem-on-that-class:end -->

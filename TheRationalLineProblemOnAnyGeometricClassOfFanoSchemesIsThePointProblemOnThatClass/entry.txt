@@ -1,0 +1,1 @@
+TheRationalLineProblemOnAnyGeometricClassOfFanoSchemesIsThePointProblemOnThatClass: deciding K-lines on smooth hypersurfaces with Fano scheme in a class C is many-one equivalent to K-points on C; table: curves and general-type surfaces = genus-one layer, hereditarily general type decidable, RC open
