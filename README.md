@@ -5961,3 +5961,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- special-linear-tensor-transport-frobenius:start -->
 - [Frobenius multiplication tensors and the diagonal pieces of the radical filtration](SpecialLinearTensorTransport/Frobenius.md) — Polynomial reduction for all commutative Frobenius multiplication tensors in characteristic two and for small diagonal pieces in odd characteristic. Informal proof over fixed finite fields. The unrestricted reduction remains open.
 <!-- special-linear-tensor-transport-frobenius:end -->
+
+
+<!-- tensor-geometry-extremaldescent:start -->
+- [A cyclic descent filter for sunflower-free words](Mathproof/TensorGeometry/ExtremalDescent.lean). For $D\ge3$ letters and $N$ length-$n$ words avoiding three-petal sunflowers, Lean verifies $4^n N^3\le (27(D-1)^2)^n$. A directed three-site filter recovers the Naslund–Sawin bound.
+<!-- tensor-geometry-extremaldescent:end -->
