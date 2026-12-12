@@ -3857,3 +3857,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- class-group-torsion-bounds-make-elliptic-ranks-little-oof-the-log-discriminant-over-every-number-field-but-no-confirmed-statement-bounds-sha:start -->
 - [ClassGroupTorsionBoundsMakeEllipticRanksLittleOOfTheLogDiscriminantOverEveryNumberFieldButNoConfirmedStatementBoundsSha](ClassGroupTorsionBoundsMakeEllipticRanksLittleOOfTheLogDiscriminantOverEveryNumberFieldButNoConfirmedStatementBoundsSha/) — Confirmed class-group 2-torsion bounds give dim Sel^2 and rank E(K) <= eta log N(Delta) + O(log|D_K|) over every number field, and with HeightGap N(Delta)^{o(1)} points of bounded height; an audit of all 41 statements finds nothing on Sha, so the genus-one degree is unchanged.
 <!-- class-group-torsion-bounds-make-elliptic-ranks-little-oof-the-log-discriminant-over-every-number-field-but-no-confirmed-statement-bounds-sha:end -->
+
+
+<!-- the-genus-one-layer-is-one-turing-degree-per-number-field-and-grows-with-the-field:start -->
+- [TheGenusOneLayerIsOneTuringDegreePerNumberFieldAndGrowsWithTheField](TheGenusOneLayerIsOneTuringDegreePerNumberFieldAndGrowsWithTheField/) — Over every number field, ranks, genus-one points, curves, two-unknown equations, three-left-unknown bilinear systems and general-type surfaces share one c.e. Turing degree, which is monotone under field inclusion (trace argument) and bounded by abelian-variety ranks over Q.
+<!-- the-genus-one-layer-is-one-turing-degree-per-number-field-and-grows-with-the-field:end -->

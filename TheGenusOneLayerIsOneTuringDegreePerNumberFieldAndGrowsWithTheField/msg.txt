@@ -1,0 +1,7 @@
+Add TheGenusOneLayerIsOneTuringDegreePerNumberFieldAndGrowsWithTheField: one genus-one hub per field, monotone in the field
+
+RANK(K) == GO(K) == HTP_2(K) == BLIN_3(K) == general-type surfaces (Turing) over every K;
+RANK(K) <= RANK(L) with one query for K in L via the trace; RANK_AV(K) == RANK_AV(Q).
+Atlas M6 pinned; d(Q)=1 implies d(K)=1 for all K.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
