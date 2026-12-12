@@ -4712,3 +4712,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- special-linear-tensor-transport-finiteprimes:start -->
 - [A common prime list for finite tensor stabilizers](SpecialLinearTensorTransport/FinitePrimes.md) — Assuming Dedekind ERH one random list handles rational special-linear inputs with the stated Galois actions. Finite-field tests still require special-linear comparison. Informal proof over the rationals. The unrestricted reduction remains open.
 <!-- special-linear-tensor-transport-finiteprimes:end -->
+
+
+<!-- special-linear-tensor-transport-subsystem:start -->
+- [Recovering a tensor subsystem when all automorphism derivatives are scalar](SpecialLinearTensorTransport/Subsystem.md) — Relations among products reveal a smaller system on which a higher derivative identifies the label blocks. Informal proof over fixed finite fields. The unrestricted reduction remains open.
+<!-- special-linear-tensor-transport-subsystem:end -->
