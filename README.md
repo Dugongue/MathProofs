@@ -5669,3 +5669,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- tensor-geometry-networktriples:start -->
 - [The optimal price for two shared triples on a rectangle](Mathproof/TensorGeometry/NetworkTriples.lean). For sides $W\ge H>0$, two corner pairs each share a bit with a relay, and a wire joins the relays. Lean proves the exact minimum $H+\sqrt{W^2+H^2}$ over all pairings and relay locations, with a positive cost penalty for separating the relays.
 <!-- tensor-geometry-networktriples:end -->
+
+
+<!-- tensor-geometry-pathpricing:start -->
+- [Exact capacities on a three-site tensor path](Mathproof/TensorGeometry/PathPricing.lean). Over any field, the two endpoint flattening ranks give simultaneously minimal wire dimensions. Lean proves necessity and sufficiency and constructs a core by sampling the same rectangle in every slice.
+<!-- tensor-geometry-pathpricing:end -->
