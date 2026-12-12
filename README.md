@@ -3727,3 +3727,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- rotation-groups-of-every-quadratic-form-of-dimension-at-least-three-have-undecidable-existential-theory-over-every-number-field:start -->
 - [RotationGroupsOfEveryQuadraticFormOfDimensionAtLeastThreeHaveUndecidableExistentialTheoryOverEveryNumberField](RotationGroupsOfEveryQuadraticFormOfDimensionAtLeastThreeHaveUndecidableExistentialTheoryOverEveryNumberField/) — SO(q)(K) has Sigma^0_1-complete existential theory for every nondegenerate q of dimension >= 3 over every number field K; the last case, dimension 4 with non-square discriminant, interprets the quadratic field K(sqrt disc q) through the Clifford group.
 <!-- rotation-groups-of-every-quadratic-form-of-dimension-at-least-three-have-undecidable-existential-theory-over-every-number-field:end -->
+
+
+<!-- hilbert-tenth-over-number-fields-lean-round-five-seven-inputs:start -->
+- [HilbertTenthOverNumberFieldsLeanRoundFiveSevenInputs](HilbertTenthOverNumberFieldsLeanRoundFiveSevenInputs/) — Lean: H10 undecidable over every number field from Alpöge's announced abc plus seven named inputs (three textbook, four deep external); Definition 3.11 coding, unit adjustment, Lemma A.3 set-up, ℤ[ζ₃] rank one now proved (partial formalization, supersedes earlier versions)
+<!-- hilbert-tenth-over-number-fields-lean-round-five-seven-inputs:end -->

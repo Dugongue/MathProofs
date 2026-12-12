@@ -1,0 +1,10 @@
+Add HilbertTenthOverNumberFieldsLeanRoundFiveSevenInputs: seven named inputs left
+
+Supersedes the round-four version. Proved: the Z[zeta_3] rank-one structure,
+the Lemma A.3 norm-polynomial set-up, the Diophantine coding of Definition
+3.11, the totally positive unit adjustment, most of the Lemma 3.8 class-field
+placement, and the reduction of Lemma 3.6(2) to point reduction and Deuring.
+Seven inputs remain: three textbook, four deep (v1 Prop 3.14, KMM20, KMM 8.17,
+the Selmer count). Axioms: propext, Classical.choice, Quot.sound.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
