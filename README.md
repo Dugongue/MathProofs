@@ -6311,3 +6311,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- special-linear-tensor-transport-cubeprobe:start -->
 - [Deterministic birthday search on independent cubes](SpecialLinearTensorTransport/CubeProbe.md) — For all but an exponentially small fraction of uniform cubes recover all comparisons in time q to the power n/2 plus O of the square root of n in the exponent, uniformly over both bases. Informal proof over fixed finite fields. The unrestricted reduction remains open.
 <!-- special-linear-tensor-transport-cubeprobe:end -->
+
+
+<!-- special-linear-tensor-transport-sparselaw:start -->
+- [Sparse derivative laws at smaller aspect ratios](SpecialLinearTensorTransport/SparseLaw.md) — For uniform rectangular sources obtain expected polynomial time from a constant times n to the power 3/2, and at linear scale conditional on a positive-density singularity event. Informal proof over fixed finite fields. The unrestricted reduction remains open.
+<!-- special-linear-tensor-transport-sparselaw:end -->
