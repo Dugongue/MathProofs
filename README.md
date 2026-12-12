@@ -4862,3 +4862,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- proof-simultaneouszerosofsparseexponentialsums:start -->
 - [Simultaneous zeros of sparse exponential sums](SimultaneousZerosOfSparseExponentialSums/README.md) — Under bounded-degree truncated Vojta, compute the entire common zero set in deterministic polynomial time for fixed dimension and sparsity. Variable dimension gives NP-completeness even at bounded rank per equation. Written proof.
 <!-- proof-simultaneouszerosofsparseexponentialsums:end -->
+
+
+<!-- manin-logarithmic-rank-two:start -->
+- [A rank threshold for one bilinear equation in prime logarithms](ManinLogarithmicRankTwo/README.md) — Conditional on the December OpenAI theorem on p-adic logarithms, rank one is decidable and a fixed rank-two matrix encodes halting at every prime with identical local counts for all inputs. Variables range over ordinary integers. Informal proof.
+<!-- manin-logarithmic-rank-two:end -->
