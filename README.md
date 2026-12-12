@@ -6181,3 +6181,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- complete-unit-reachability-on-a-quartic-graph-with-unit-partial-derivative:start -->
 - [Complete unit reachability on a quartic graph](ManinQuarticGraph/ManinQuarticGraph.lean). A polynomial of degree at most four defines an everywhere-defined graph with a partial derivative identically one. Its prescribed unit-step reachability predicate is many-one complete for recursively enumerable sets. The transformation preserves paths between all original zeros by locking two coordinates through parity. Lean 4.33 with [ManinQuarticEdits](ManinQuarticEdits/ManinQuarticEdits.lean) and [ManinGraphEdits](ManinGraphEdits/ManinGraphEdits.lean).
 <!-- complete-unit-reachability-on-a-quartic-graph-with-unit-partial-derivative:end -->
+
+
+<!-- tensor-geometry-networkcover:start -->
+- [When coordinate packing reaches the triangle block bound](Mathproof/TensorGeometry/NetworkCover.lean). Lean bounds arbitrary linear extraction from triangle blocks by $\sum_i\min(a_i b_i,b_i c_i,c_i a_i)$. Blockwise coordinate packing reaches this bound exactly when each block has a side at least the product of its other sides.
+<!-- tensor-geometry-networkcover:end -->
