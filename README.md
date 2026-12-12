@@ -6539,3 +6539,10 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 
 [Lean proof](Mathproof/DegreeSynthesisApproximation.lean) · A translated unit profile has coherent representatives with its marked degrees exact. Every resulting residue class contains genuine integral cone points with arbitrarily large positive multiples of that profile. At scale one, integral realization on three distinct marks can still encode any prescribed recursively enumerable set.
 <!-- degreesynthesisapproximation:end -->
+
+
+<!-- maninequivalencegraph:start -->
+### Equivalence relations as components of a polynomial graph
+
+[Lean proof](Mathproof/ManinEquivalenceGraph.lean) · Every recursively enumerable equivalence relation on the natural numbers occurs as unit-step connectivity along one marked affine ray of integer zeros of a polynomial of degree at most five. The polynomial has a unique output for every assignment of the other coordinates. Two marked points are connected exactly when their indices are equivalent. The graph may depend on the relation.
+<!-- maninequivalencegraph:end -->
