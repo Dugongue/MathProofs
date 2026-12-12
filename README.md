@@ -6361,3 +6361,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- special-linear-tensor-transport-tape:start -->
 - [Deterministic birthday time on independent cubes](SpecialLinearTensorTransport/Tape.md) — Eliminate the extra square-root term in the exponent. The exceptional probability is exponentially small in n squared, simultaneously over both bases and all targets. Informal proof over fixed finite fields. The unrestricted reduction remains open.
 <!-- special-linear-tensor-transport-tape:end -->
+
+
+<!-- special-linear-tensor-transport-rankoracle:start -->
+- [Deterministic rank spectra for perturbed diagonal pencils](SpecialLinearTensorTransport/RankOracle.md) — Remove the randomness from LowProduct at logarithmic rank excess by sampling the rank correction on affine spaces. Informal proof over fixed finite fields. The unrestricted reduction remains open.
+<!-- special-linear-tensor-transport-rankoracle:end -->
