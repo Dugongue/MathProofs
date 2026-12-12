@@ -1,0 +1,11 @@
+Add HilbertTenthOverNumberFieldsLeanRoundNineSixNarrowInputs (round stopped early)
+
+R4CLemma33 now takes Mordell-Weil from TauCeti, so TauCeti's Galois
+cohomology imports alongside the main development; 33 dependents rebuilt.
+R9Full replaces the A.1 Selmer upper bound by four narrow statements
+(SelBase, LocalCmp, Recip, ResidueFinal); R8Full (three inputs) still
+builds. Both: propext, Classical.choice, Quot.sound. An uncompiled
+Goldston-Yildirim draft is included under drafts/, outside the verified
+development. Partial formalization.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

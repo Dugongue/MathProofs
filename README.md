@@ -4277,3 +4277,8 @@ TopTwentyCombinationsIndex: index of 9 packages combining leading results
 <!-- general-five-row-rank-two-completion-reduces-to-elliptic-rank-not-to-genus-one-points:start -->
 GeneralFiveRowRankTwoCompletionReducesToEllipticRankNotToGenusOnePoints: lines meeting five general rational planes in P^4 form an elliptic quintic that always has a rational point (projection from a plane gives degree prime to 5); general five-row rank-2 completion <=_T elliptic rank positivity, not genus-one points
 <!-- general-five-row-rank-two-completion-reduces-to-elliptic-rank-not-to-genus-one-points:end -->
+
+
+<!-- hilbert-tenth-over-number-fields-lean-round-nine-six-narrow-inputs:start -->
+- [HilbertTenthOverNumberFieldsLeanRoundNineSixNarrowInputs](HilbertTenthOverNumberFieldsLeanRoundNineSixNarrowInputs/) — Lean (round stopped early): H10 undecidable over every number field from Alpöge's announced abc; the §A.1 Selmer bound now split into four narrow statements and wired in after an import fix; remaining: those four, the KMM majorant condition, a Tian–Yuan–Zhang point statement; uncompiled GY draft included separately (partial formalization, supersedes earlier versions)
+<!-- hilbert-tenth-over-number-fields-lean-round-nine-six-narrow-inputs:end -->
