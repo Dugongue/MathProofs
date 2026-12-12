@@ -4762,3 +4762,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- proof-powerful:start -->
 - [Effective finiteness for powerful zero sums with overlapping prime factors](Powerful/README.md) — Assuming effective Vojta, list powerful primitive zero sums under a weighted valuation condition and compute optimal multipliers for a family of radical bounds. Written proof.
 <!-- proof-powerful:end -->
+
+
+<!-- proof-twocoordinatetorusgeneratorshavesharpfourthirdsgap:start -->
+- [A sharp four-thirds gap for two-coordinate prime generators](TwoCoordinateTorusGeneratorsHaveSharpFourThirdsGap/README.md) — Graph tests compute the algebraic bound unconditionally and the analytic dimension under weak p-adic Schanuel. A four-cycle gives equality without hypotheses. Written proof.
+<!-- proof-twocoordinatetorusgeneratorshavesharpfourthirdsgap:end -->
