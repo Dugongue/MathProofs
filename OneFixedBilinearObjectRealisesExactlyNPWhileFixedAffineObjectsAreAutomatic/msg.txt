@@ -1,0 +1,4 @@
+Add OneFixedBilinearObjectRealisesExactlyNPWhileFixedAffineObjectsAreAutomatic
+
+Clocked universality: one fixed bilinear object realises exactly NP (honestly under NP = D,
+including a fixed rank-3 completion pattern); affine fixed objects are automatic.

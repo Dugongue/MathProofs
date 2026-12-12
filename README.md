@@ -4182,3 +4182,8 @@ FieldSpectraOfFixedVarietiesReduceToFixedSpecialSubvarietiesAndMordellWeilRanks:
 <!-- cancellation-forces-coset-answer-sets-in-fixed-subgroup-membership:start -->
 CancellationForcesCosetAnswerSetsInFixedSubgroupMembership: power-marked membership in a fixed subgroup has coset answer sets, so is never strongly universal; nontriviality criteria N1-N4 and a classification of classical fixed-object results
 <!-- cancellation-forces-coset-answer-sets-in-fixed-subgroup-membership:end -->
+
+
+<!-- one-fixed-bilinear-object-realises-exactly-npwhile-fixed-affine-objects-are-automatic:start -->
+OneFixedBilinearObjectRealisesExactlyNPWhileFixedAffineObjectsAreAutomatic: one fixed object with a pinned bilinear interface has exactly the NP languages as answer sets (any uniformly c.e. class, via clocks); under NP = D the witnesses are polynomially short, also for one fixed partial integer matrix with rank-3 completion, and NP = D is equivalent to such an honest universal object; fixed affine objects have answer sets recognised by finite automata, with ultimately periodic sections. Informal, not independently audited.
+<!-- one-fixed-bilinear-object-realises-exactly-npwhile-fixed-affine-objects-are-automatic:end -->
