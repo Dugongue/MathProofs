@@ -3407,3 +3407,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- two-left-unknown-bilinear-systems-are-npcomplete-and-the-curve-layer-is-decidable-over-every-number-field:start -->
 - [TwoLeftUnknownBilinearSystemsAreNPCompleteAndTheCurveLayerIsDecidableOverEveryNumberField](TwoLeftUnknownBilinearSystemsAreNPCompleteAndTheCurveLayerIsDecidableOverEveryNumberField/) — PolyThue now holds, so BLIN_2 is NP-complete and THUE is in NP; the curve layer is decidable uniformly over every number field, and the dimension of undecidability satisfies 2 <= d(O_{K,S}) < infinity for every K (d(Q) <= 21, quadratic K <= 100/113).
 <!-- two-left-unknown-bilinear-systems-are-npcomplete-and-the-curve-layer-is-decidable-over-every-number-field:end -->
+
+
+<!-- prenex-fragments-of-every-number-field-realise-the-arithmetical-hierarchy:start -->
+- [PrenexFragmentsOfEveryNumberFieldRealiseTheArithmeticalHierarchy](PrenexFragmentsOfEveryNumberFieldRealiseTheArithmeticalHierarchy/) — For every number field K and every n, the true prenex sentences of K with n quantifier blocks are exactly Sigma^0_n-complete, parameter-free too; H10(K) is 1-complete, natural Diophantine questions over K sit at exact levels, and frontier-table rows over K become 1-complete.
+<!-- prenex-fragments-of-every-number-field-realise-the-arithmetical-hierarchy:end -->
