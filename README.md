@@ -5911,3 +5911,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- tensor-geometry-networkprojection:start -->
 - [Binary cuts characterize Euclidean wire inequalities](Mathproof/TensorGeometry/NetworkProjection.lean). A signed sum of wire lengths is nonnegative at all placements in a fixed nonzero finite-dimensional real inner product space exactly when every binary cut has nonnegative weight. Lean proves a violating placement admits a violating hyperplane cut.
 <!-- tensor-geometry-networkprojection:end -->
+
+
+<!-- tensor-geometry-extremalternary:start -->
+- [A weighted bound for ternary sunflower-free words](Mathproof/TensorGeometry/ExtremalTernary.lean). If a family of $N$ ternary words of length $n$ contains no three distinct words whose letters are all equal or all distinct at every coordinate, then $136048896^n N^3\le 1417^{3n}$. Lean also proves the tricolored zero-sum matching version.
+<!-- tensor-geometry-extremalternary:end -->
