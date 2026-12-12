@@ -4957,3 +4957,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- proof-commonalgebraicsourcesatseveralprimes:start -->
 - [One algebraic starting point for simultaneous recurrence at several primes](CommonAlgebraicSourcesAtSeveralPrimes/README.md) — Under p-adic Schanuel, decide simultaneous infinite visits with a common algebraic source of unspecified degree and construct arithmetic progressions of hits. Written proof.
 <!-- proof-commonalgebraicsourcesatseveralprimes:end -->
+
+
+<!-- proof-automaticityofpadiclinearorbitwords:start -->
+- [Automaticity of p-adic orbit words](AutomaticityOfPadicLinearOrbitWords/README.md) — Classify admissible integer bases by essential boundary points, with unconditional algorithms in the one-unit diagonalizable case and conditional algorithms for general recurrences at odd primes. Written proof.
+<!-- proof-automaticityofpadiclinearorbitwords:end -->
