@@ -1,0 +1,1 @@
+- [QuadraticallyManyPredicateTestsSufficeForIntegralityInEveryNumberField](QuadraticallyManyPredicateTestsSufficeForIntegralityInEveryNumberField/) — A Diophantine O_F-superset without negative odd valuations needs only n^2 Pheidas-predicate tests (not binom(2n,n)), so the unknown count of the Bhargava-Burungale definition of Z drops from exponential to quadratic in the degree.

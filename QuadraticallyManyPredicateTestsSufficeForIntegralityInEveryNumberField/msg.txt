@@ -1,0 +1,5 @@
+Add QuadraticallyManyPredicateTestsSufficeForIntegralityInEveryNumberField: n^2 tests replace binom(2n,n)
+
+Generic integer combinations of the norm-polynomial coefficients of each degree, at most n per degree, detect negative odd valuations. The initial vector of the products of the u_sigma lies on a cone of dimension n, and generic forms miss it outside a computable finite set of primes. The unknown count for Z in K becomes quadratic in [K:Q]. Elementary symmetric tests are shown unsound.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

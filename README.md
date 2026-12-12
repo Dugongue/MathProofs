@@ -3552,3 +3552,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- finite-dimensional-algebras-over-every-number-field-have-undecidable-equations-exactly-when-the-product-is-nonzero:start -->
 - [FiniteDimensionalAlgebrasOverEveryNumberFieldHaveUndecidableEquationsExactlyWhenTheProductIsNonzero](FiniteDimensionalAlgebrasOverEveryNumberFieldHaveUndecidableEquationsExactlyWhenTheProductIsNonzero/) — Every finite-dimensional algebra over a number field (associative, Lie, Jordan, octonion, nilpotent) has Sigma^0_1-complete equations with constants iff its product is nonzero (Garreta-Miasnikov-Ovchinnikov ring of scalars plus Z Diophantine in every number field); constant-free equations in central simple algebras and Manin bilinear problems for multiplication are Sigma^0_1-complete too.
 <!-- finite-dimensional-algebras-over-every-number-field-have-undecidable-equations-exactly-when-the-product-is-nonzero:end -->
+
+
+<!-- quadratically-many-predicate-tests-suffice-for-integrality-in-every-number-field:start -->
+- [QuadraticallyManyPredicateTestsSufficeForIntegralityInEveryNumberField](QuadraticallyManyPredicateTestsSufficeForIntegralityInEveryNumberField/) — A Diophantine O_F-superset without negative odd valuations needs only n^2 Pheidas-predicate tests (not binom(2n,n)), so the unknown count of the Bhargava-Burungale definition of Z drops from exponential to quadratic in the degree.
+<!-- quadratically-many-predicate-tests-suffice-for-integrality-in-every-number-field:end -->
