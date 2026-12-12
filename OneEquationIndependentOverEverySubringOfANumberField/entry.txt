@@ -1,0 +1,1 @@
+- [OneEquationIndependentOverEverySubringOfANumberField](OneEquationIndependentOverEverySubringOfANumberField/) — For every number field F and consistent c.e. T, one zero-free integer polynomial whose unsolvability T proves over no c.e. subring of F; independence counts 22 for Q, 101/114 for quadratic fields.

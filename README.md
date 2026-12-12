@@ -3467,3 +3467,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- diophantine-sets-over-subrings-of-number-fields-are-enumerable-from-the-ring:start -->
 - [DiophantineSetsOverSubringsOfNumberFieldsAreEnumerableFromTheRing](DiophantineSetsOverSubringsOfNumberFieldsAreEnumerableFromTheRing/) — Matiyasevich theorem for every subring R of every number field: Diophantine over R = enumeration reducible to R; HTP(O_{F,S}) is the enumeration jump of S, invariant under base change, with Turing spectrum exactly the cone above 0′.
 <!-- diophantine-sets-over-subrings-of-number-fields-are-enumerable-from-the-ring:end -->
+
+
+<!-- one-equation-independent-over-every-subring-of-anumber-field:start -->
+- [OneEquationIndependentOverEverySubringOfANumberField](OneEquationIndependentOverEverySubringOfANumberField/) — For every number field F and consistent c.e. T, one zero-free integer polynomial whose unsolvability T proves over no c.e. subring of F; independence counts 22 for Q, 101/114 for quadratic fields.
+<!-- one-equation-independent-over-every-subring-of-anumber-field:end -->

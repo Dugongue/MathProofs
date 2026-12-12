@@ -1,0 +1,7 @@
+Add OneEquationIndependentOverEverySubringOfANumberField: Davis independence over every subring of every number field
+
+Davis diagonal over the subring-uniform definition of Z: one polynomial per (F, T),
+zero-free in F, unprovably so in T over every c.e. subring. Counts: Q 22, Q(i) 54,
+quadratic 101/114, all subrings 102/115. One unknown and (over F) degree two never suffice.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
