@@ -4487,3 +4487,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- manin-ganz-sixfold:start -->
 - [Manin–Ganz · A six-dimensional companion family](ManinGanzSixfold/README.md). Five drafts on a proposed counterexample to Mazur’s finiteness conjecture for companions, explicit geometry and descent.
 <!-- manin-ganz-sixfold:end -->
+
+
+<!-- tensor-space-and-width:start -->
+- [Polynomial-space tensor search and middle dimensions](TensorSpaceAndWidth/README.md). Research drafts on low-space listing, deterministic matrix-space and form comparison, and communication for hidden low-rank directions.
+<!-- tensor-space-and-width:end -->
