@@ -1,0 +1,5 @@
+Add EveryEnumerableSetIsTheSetOfSolubleFibresOfAnEverywhereLocallySolubleFibrationOverEveryNumberField: soluble fibres realise every c.e. set with everywhere locally soluble fibres
+
+Over every number field, a nice fibration X -> P^k with every fibre over A^k(K) everywhere locally soluble has soluble-fibre set equal to any given c.e. set. Hasse principle in families: all fibres Pi02-complete, finitely many failures Sigma03-complete, cardinalities at every Ershov/arithmetical level. Extends FixedFamiliesOfVarietiesAndMovingInvariants Thm 1 and MurphysLaw Thm B to every K with nice total space. Written proof, not independently audited.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
