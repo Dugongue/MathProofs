@@ -5377,3 +5377,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- special-linear-tensor-transport-grouproute:start -->
 - [Quotient tensor transport controlled by the largest composition factor](SpecialLinearTensorTransport/GroupRoute.md) — A reduction to the Qiao and Zhang quotient tensor theorem gives deterministic comparison at logarithmic flag width, with independent enumeration at smaller widths. Informal proof over fixed finite fields. The unrestricted reduction remains open.
 <!-- special-linear-tensor-transport-grouproute:end -->
+
+
+<!-- proof-oneunaryorbitpredicatewithjordanblocksofsizetwo:start -->
+- [A single unary orbit predicate with Jordan blocks of size two](OneUnaryOrbitPredicateWithJordanBlocksOfSizeTwo/README.md) — Two commuting matrices give an unconditional undecidability example, opposite the conditional decision theorem for diagonalizable generators. Written proof.
+<!-- proof-oneunaryorbitpredicatewithjordanblocksofsizetwo:end -->
