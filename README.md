@@ -6356,3 +6356,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 
 [Lean proof](Mathproof/MatchingSynthesisExtension.lean) · For any group extension of a finite group A by an n-dimensional vector space over a prime field, the tricolored multiplicative matching bound is the vector space bound times |A|. The kernel may be noncentral and the extension need not split. The proof also covers affine equations selected jointly by three tags.
 <!-- matchingsynthesisextension:end -->
+
+
+<!-- special-linear-tensor-transport-tape:start -->
+- [Deterministic birthday time on independent cubes](SpecialLinearTensorTransport/Tape.md) — Eliminate the extra square-root term in the exponent. The exceptional probability is exponentially small in n squared, simultaneously over both bases and all targets. Informal proof over fixed finite fields. The unrestricted reduction remains open.
+<!-- special-linear-tensor-transport-tape:end -->
