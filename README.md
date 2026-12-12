@@ -5207,3 +5207,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- proof-entirehurwitzevaluationideal:start -->
 - [The Diophantine evaluation ideal of entire Hurwitz functions](EntireHurwitzEvaluationIdeal/README.md) — A parameter-free existential definition at zero and a fixed three-block formula complete for the analytic hierarchy at its first existential level. Unconditional written proof.
 <!-- proof-entirehurwitzevaluationideal:end -->
+
+
+<!-- special-linear-tensor-transport-readme:start -->
+- [Guide to tensor isomorphism with prescribed determinants](SpecialLinearTensorTransport/README.md) — A guide to the proofs, their hypotheses and the remaining unrestricted question. Includes verification scope and dependencies. The unrestricted reduction remains open.
+<!-- special-linear-tensor-transport-readme:end -->
