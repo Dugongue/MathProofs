@@ -6286,3 +6286,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- special-linear-tensor-transport-generators:start -->
 - [Counting exterior syzygies by their generators](SpecialLinearTensorTransport/Generators.md) — Deterministic oracle-free comparison on the independent rectangular models for second dimension at least a sufficiently large constant times the first squared. Informal proof over fixed finite fields. The unrestricted reduction remains open.
 <!-- special-linear-tensor-transport-generators:end -->
+
+
+<!-- special-linear-tensor-transport-together:start -->
+- [One unresolved matrix action under simultaneous near-minimum rank constraints](SpecialLinearTensorTransport/Together.md) — Full reduction equivalence with two-dimensional socle, a single generic cokernel type, and simultaneous ordinary and border rank bounds for fixed fields of size at least four. Informal proof over fixed finite fields. The unrestricted reduction remains open.
+<!-- special-linear-tensor-transport-together:end -->
