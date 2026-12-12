@@ -4457,3 +4457,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- tensor-orbits-and-minrank:start -->
 - [Tensor orbits, rectangular search and MinRank](TensorOrbitsAndMinRank/README.md). Field-uniform canonization on typical cubes, rectangular isomorphism via incidence graphs, and a conditional reduction to planted MinRank.
 <!-- tensor-orbits-and-minrank:end -->
+
+
+<!-- manin-ganz-finite-precision:start -->
+- [Manin–Ganz · Finite precision and projective automorphisms](ManinGanzFinitePrecision/README.md). Six drafts on reductions of projective varieties, real forms, degree spectra, conjugacy and point orbits.
+<!-- manin-ganz-finite-precision:end -->
