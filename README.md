@@ -5592,3 +5592,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- special-linear-tensor-transport-extraction:start -->
 - [Recovering a mode from an inverse exterior flattening](SpecialLinearTensorTransport/Extraction.md) — An oracle-free algorithm on an explicit open family, including examples where the determinant of the flattening carries no information. Informal proof over fixed finite fields. The unrestricted reduction remains open.
 <!-- special-linear-tensor-transport-extraction:end -->
+
+
+<!-- special-linear-tensor-transport-twobases:start -->
+- [Two bases of low-rank contractions suffice](SpecialLinearTensorTransport/TwoBases.md) — Ordinary TI decisions recover determinant witnesses and counts with two bounded ranks in unknown bases. With three such bases, graph isomorphism suffices. Informal proof over fixed finite fields. The unrestricted reduction remains open.
+<!-- special-linear-tensor-transport-twobases:end -->
