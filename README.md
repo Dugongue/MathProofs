@@ -6031,3 +6031,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- tensor-geometry-arithmeticdoubletriangle:start -->
 - [Exact monomial copying capacity of two binary triangles](Mathproof/TensorGeometry/ArithmeticDoubleTriangle.lean). Two copies with joint monomial integral maps share nine labels, compared with four by independent copying. For arbitrary modulus $q>1$, Lean verifies an explicit nine-label code and proves the minimum squared residual for $n$ labels in this model is $\max(n-9,0)$.
 <!-- tensor-geometry-arithmeticdoubletriangle:end -->
+
+
+<!-- tensor-geometry-extremalquadratic:start -->
+- [Tricolored matchings for binary laws with bilinear corrections](Mathproof/TensorGeometry/ExtremalQuadratic.lean). Lean proves a weighted bound for filtered binary products. For the $n$-fold product of the binary Heisenberg group, a tricolored matching of size $N$ satisfies $320^{4n}N^3\le 15041^{3n}$.
+<!-- tensor-geometry-extremalquadratic:end -->
