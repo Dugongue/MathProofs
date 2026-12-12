@@ -4772,3 +4772,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- binary-form-lines:start -->
 [Binary forms and lines on surfaces](BinaryFormLines/README.md) gives smooth surfaces in projective three-space where any rational line yields one through a specified point. Under Dedekind ERH, relative irreducibility gives a polynomial bound for a prime where one surface has a line and the other has none. At a supplied prime, line extraction in this family is equivalent to dense polynomial factoring by unconditional deterministic polynomial-time reductions. Informal proofs.
 <!-- binary-form-lines:end -->
+
+
+<!-- manin-extension-fibres:start -->
+- [Retractions onto an even sphere with finite fibres](ManinExtensionFibres/README.md) — Conditional on two OpenAI preprints, sphere retraction is halting-complete with finite relative homotopy counts admitting no computable upper bound. All finite-order tests pass and odd zeta measurements of cup squares are jointly equidistributed in every residue class. Informal proof.
+<!-- manin-extension-fibres:end -->
