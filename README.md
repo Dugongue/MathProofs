@@ -5801,3 +5801,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- special-linear-tensor-transport-words:start -->
 - [Constant blocks, independent substitutions and rank gain on cubes](SpecialLinearTensorTransport/Words.md) — A bounded obstruction for arbitrary finite-group modules including the binary case, with determinant control from the second Wong sequence. Informal proof over fixed finite fields. The unrestricted reduction remains open.
 <!-- special-linear-tensor-transport-words:end -->
+
+
+<!-- special-linear-tensor-transport-hiddenspan:start -->
+- [A hidden proper span and an obstruction at codimension one](SpecialLinearTensorTransport/HiddenSpan.md) — Recovering large constituents with ordinary TI, and a lower bound in the ordered model with hidden entries. Informal proof over fixed finite fields. The unrestricted reduction remains open.
+<!-- special-linear-tensor-transport-hiddenspan:end -->
