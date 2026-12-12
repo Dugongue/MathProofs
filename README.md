@@ -4137,3 +4137,8 @@ ThresholdsForSchemesOfLinesOnCompleteIntersections: Pointed cones give non-reduc
 <!-- schemes-of-lines-universality-generalisations-index:start -->
 SchemesOfLinesUniversalityGeneralisationsIndex: index of 13 packages generalising scheme-of-lines universality
 <!-- schemes-of-lines-universality-generalisations-index:end -->
+
+
+<!-- subgroup-membership-is-undecidable-in-aut-f2-and-out-f3:start -->
+SubgroupMembershipIsUndecidableInAutF2AndOutF3: a copy of the pentagon group A(C_5) * Z^2 in Aut(F_2) (via B_4/Z(B_4) = Aut+(F_2)) gives a fixed free subgroup with Sigma01-complete membership; thresholds: membership and free generation of tuples are undecidable in Aut(F_n) iff n >= 2 and in Out(F_n) iff n >= 3; equations stay decidable in RAAGs and hyperbolic groups while a fixed subgroup is universal. Informal, not independently audited.
+<!-- subgroup-membership-is-undecidable-in-aut-f2-and-out-f3:end -->
