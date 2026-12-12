@@ -4222,3 +4222,8 @@ FixedObjectUniversalityExtensionsIndex: index of 15 packages extending fixed-obj
 <!-- artin-groups-containing-an-a3-or-b3-parabolic-have-undecidable-subgroup-membership:start -->
 ArtinGroupsContainingAnA3OrB3ParabolicHaveUndecidableSubgroupMembership: induced A3/B3 => undecidable subgroup membership and co-c.e. free generation; spherical Artin classification with only A(H3) x Z^k open; sphere braid groups iff n<=4; Burau(B4) faithful => GL3(Z[t,1/t]) undecidable
 <!-- artin-groups-containing-an-a3-or-b3-parabolic-have-undecidable-subgroup-membership:end -->
+
+
+<!-- one-fixed-diophantine-equation-has-polynomial-time-canonical-solutions-iff-pequals-np:start -->
+OneFixedDiophantineEquationHasPolynomialTimeCanonicalSolutionsIffPEqualsNP: one explicit integer equation whose canonical solutions are in FP iff P=NP, NPSV iff NP=coNP, Las Vegas iff NP=ZPP; index sets on the fixed NP object decide P vs NP by arithmetical level
+<!-- one-fixed-diophantine-equation-has-polynomial-time-canonical-solutions-iff-pequals-np:end -->

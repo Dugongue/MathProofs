@@ -1,0 +1,1 @@
+OneFixedDiophantineEquationHasPolynomialTimeCanonicalSolutionsIffPEqualsNP: one explicit integer equation whose canonical solutions are in FP iff P=NP, NPSV iff NP=coNP, Las Vegas iff NP=ZPP; index sets on the fixed NP object decide P vs NP by arithmetical level

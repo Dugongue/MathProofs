@@ -1,0 +1,1 @@
+Add OneFixedDiophantineEquationHasPolynomialTimeCanonicalSolutionsIffPEqualsNP: canonical solutions of one fixed equation characterise P=NP
