@@ -6859,3 +6859,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 
 [Mathematical proof](Informal/CriticalCayleyGraphs.md) · A classification for conjugation-invariant connection sets in degree at least five excludes all six-regular circulants from the Skottová–Steiner question.
 <!-- criticalcayleygraphs:end -->
+
+
+<!-- tensor-methods-16-20261212:start -->
+- [Undecidability at width two over a three-punctured line](TensorMethodsR16/README.md). Binary partial matrices of rank two can encode integer polynomial systems over the integers with a variable and the inverses of that variable and its complement. Every solution gives exactly six completions. Other notes give an ordered-field bijection, graph strip classifications and four reversible rate matrices. Informal proofs with dependencies stated separately.
+<!-- tensor-methods-16-20261212:end -->
