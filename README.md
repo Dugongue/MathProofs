@@ -4080,5 +4080,5 @@ TheRationalLineProblemOnAnyGeometricClassOfFanoSchemesIsThePointProblemOnThatCla
 
 
 <!-- rational-lines-on-hypersurfaces-in-four-space-reduce-to-the-genus-one-layer-which-reduces-to-five-space:start -->
-RationalLinesOnHypersurfacesInFourSpaceReduceToTheGenusOneLayerWhichReducesToFiveSpace: K-lines on smooth hypersurfaces in P^4 are Turing reducible to the genus-one layer; the genus-one layer many-one reduces to K-lines in P^5; first undecidable ambient dimension is 4 or 5 iff the layer is undecidable
+RationalLinesOnHypersurfacesInFourSpaceReduceToTheGenusOneLayerWhichReducesToFiveSpace: K-lines on smooth hypersurfaces in P^4 are Turing reducible to the genus-one layer; the genus-one layer many-one reduces to K-lines in P^5; if the layer is undecidable the first undecidable ambient dimension is 4 or 5
 <!-- rational-lines-on-hypersurfaces-in-four-space-reduce-to-the-genus-one-layer-which-reduces-to-five-space:end -->
