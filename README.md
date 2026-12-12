@@ -3632,3 +3632,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- brauer-manin-sufficiency-for-the-hasse-principle-is-many-one-complete-over-every-number-field:start -->
 - [BrauerManinSufficiencyForTheHassePrincipleIsManyOneCompleteOverEveryNumberField](BrauerManinSufficiencyForTheHassePrincipleIsManyOneCompleteOverEveryNumberField/) — Over every number field K, whether the Brauer-Manin obstruction explains the absence of rational points on smooth projective varieties is many-one Sigma01-complete in every dimension >= n_K+3; descent-insufficient Hasse failures form a Pi01-complete set.
 <!-- brauer-manin-sufficiency-for-the-hasse-principle-is-many-one-complete-over-every-number-field:end -->
+
+
+<!-- cmrings-over-stable-totally-real-towers-have-diophantine-integers-and-root-sets-of-every-degree:start -->
+- [CMRingsOverStableTotallyRealTowersHaveDiophantineIntegersAndRootSetsOfEveryDegree](CMRingsOverStableTotallyRealTowersHaveDiophantineIntegersAndRootSetsOfEveryDegree/) — For the CM fields F = L_D(sqrt(-m)) over computable stable totally real towers: Z is Diophantine over O_F, Root(F) has degree D, and D + 0' <= HTP(O_F) <= D' (so HTP = 0' for low D); the top D' follows from O_{L_D} being Diophantine over O_F (partial).
+<!-- cmrings-over-stable-totally-real-towers-have-diophantine-integers-and-root-sets-of-every-degree:end -->

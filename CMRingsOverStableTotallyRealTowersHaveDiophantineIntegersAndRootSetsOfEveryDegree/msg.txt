@@ -1,0 +1,7 @@
+Add CMRingsOverStableTotallyRealTowersHaveDiophantineIntegersAndRootSetsOfEveryDegree: CM rings with Z Diophantine and Root of every degree (partial)
+
+E(L_D) finitely generated (odd squarefree tower degrees bound torsion), so Z is Diophantine
+over O_F for every quadratic F/L_D (MRS Cor 18.2). Root(L_D(sqrt(-m))) =_T D total;
+D + 0' <= HTP(O_F) <= D', HTP(O_F) =_T 0' for low D; top reduced to O_{L_D} Diophantine over O_F.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
