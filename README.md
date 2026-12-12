@@ -4212,3 +4212,8 @@ OneFixedObjectRealisesEverySigmaThreeAndSigmaOneOneSetWithExactIndexSets: one fi
 <!-- iterated-counting-questions-on-one-fixed-object-realise-every-arithmetical-set:start -->
 IteratedCountingQuestionsOnOneFixedObjectRealiseEveryArithmeticalSet: normal form Sigma0_{2j+1} = (for all but finitely many)^j over a c.e. matrix and Pi0_{2j+2} = (infinitely many)(for all but finitely many)^j, from relativised Inf/Cof completeness; hence one fixed object with a pinned bilinear interface carries every arithmetical set of each level as the answer set of a counting question in extra markings, with the exact index-set table shifted to every level; and chains of markings on the same object give every Sigma11 set (no Witt vectors or entire functions needed). Informal, not independently audited.
 <!-- iterated-counting-questions-on-one-fixed-object-realise-every-arithmetical-set:end -->
+
+
+<!-- fixed-object-universality-extensions-index:start -->
+FixedObjectUniversalityExtensionsIndex: index of 15 packages extending fixed-object universality
+<!-- fixed-object-universality-extensions-index:end -->
