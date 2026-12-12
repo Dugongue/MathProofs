@@ -3877,3 +3877,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- legendre-brocard-oppermann-andrica-fail-at-most-log-cubed-often:start -->
 - [LegendreBrocardOppermannAndricaFailAtMostLogCubedOften](LegendreBrocardOppermannAndricaFailAtMostLogCubedOften/) — With RH a theorem, Legendre, Brocard, Oppermann and Andrica each fail for at most O(log³ N) indices up to N, and Brocard holds at every gap above 0.2123 log² p + 1.75.
 <!-- legendre-brocard-oppermann-andrica-fail-at-most-log-cubed-often:end -->
+
+
+<!-- odd-degree-points-over-the-rationals-compute-mordell-weil-ranks-of-abelian-varieties-over-every-number-field:start -->
+- [OddDegreePointsOverTheRationalsComputeMordellWeilRanksOfAbelianVarietiesOverEveryNumberField](OddDegreePointsOverTheRationalsComputeMordellWeilRanksOfAbelianVarietiesOverEveryNumberField/) — Over every number field K and every prime p, ranks of abelian varieties over K are tt-reducible to points of degree prime to p over Q, so the genus-one hub lies below odd-degree points over Q.
+<!-- odd-degree-points-over-the-rationals-compute-mordell-weil-ranks-of-abelian-varieties-over-every-number-field:end -->

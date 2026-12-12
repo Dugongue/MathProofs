@@ -1,0 +1,5 @@
+Add OddDegreePointsOverTheRationalsComputeMordellWeilRanksOfAbelianVarietiesOverEveryNumberField: one Sylow field computes all Mordell-Weil ranks
+
+p-coverings are Springer torsors, so rank over every K <=_tt H10(Q_(p)) for every single p; genus-one hub below each Sylow field; Z1 =_tt join of Sylow problems; proposed Springer candidates decidable. Written proof, not independently audited.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
