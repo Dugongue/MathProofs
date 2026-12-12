@@ -6076,3 +6076,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- manin-undecidability-for-weighted-rectangular-matrix-products:start -->
 - [Weighted rectangular matrix products in Manin systems](ManinCompressedSlice/ManinCompressedSlice.lean). A scalar output may have rank one only after precomposition by one side of an adjoint. This still gives an integer character on the reduced adjoint center. Applied to $C_{ik}=\sum_j w_{ijk} A_{ij}B_{jk}$ it yields undecidability of the integral system problem whenever any integer weight is nonzero. This includes ordinary rectangular multiplication in all positive dimensions. Lean 4.33 with [ManinScalarSlice](ManinScalarSlice/ManinScalarSlice.lean).
 <!-- manin-undecidability-for-weighted-rectangular-matrix-products:end -->
+
+
+<!-- large-agreement-and-disagreement-intervals-for-one-quadratic-image:start -->
+- [Local agreement and disagreement with every computable prediction](ManinRobustIntervals/ManinRobustIntervals.lean). One fixed quadratic image agrees with every recursively enumerable predicate on arbitrarily long multiplicative intervals. For every computable predictor and positive integers $c,p$, each sufficiently late $[n,n^{1+1/p}]$ contains an interval $[b,(c+1)b]$ of complete agreement and another of complete disagreement. This adapts the [robust simulation question](https://github.com/kolinhuang0427/open-math-results/tree/313fcff443d5470f67193aefae7e4f8baecf1ca0/targets/fortnow-1012.2034-linear-robust-simulations) to [ManinUniversalLine](ManinUniversalLine/ManinUniversalLine.lean). Lean 4.33.
+<!-- large-agreement-and-disagreement-intervals-for-one-quadratic-image:end -->
