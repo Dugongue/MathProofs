@@ -4562,3 +4562,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- proof-isogenycoincidencesonmovingplanecurves:start -->
 - [Listing isogeny coincidences on moving plane curves](IsogenyCoincidencesOnMovingPlaneCurves/README.md) — Conditional on the stated family 383 results, list rational isogeny pairs in polynomial time at fixed degree and obtain a uniform finite set for algebraic triples under the stated projection hypotheses. Written proof.
 <!-- proof-isogenycoincidencesonmovingplanecurves:end -->
+
+
+<!-- special-linear-tensor-transport-projective:start -->
+- [Simultaneous tensor determinants from projective operators](SpecialLinearTensorTransport/Projective.md) — Operator lines over unrelated extensions can generate a proper algebra with radical. The tests use its simple sizes and multiplicities. Informal proof over fixed finite fields. The unrestricted reduction remains open.
+<!-- special-linear-tensor-transport-projective:end -->
