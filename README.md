@@ -4162,3 +4162,8 @@ SymmetricSkewAndSemidefiniteCompletionShareTheRectangularThresholds: bipartite s
 <!-- linear-systems-and-curve-classes-on-afixed-complex-projective-variety-are-decidable:start -->
 LinearSystemsAndCurveClassesOnAFixedComplexProjectiveVarietyAreDecidable: on one fixed smooth projective variety over a finitely generated field of characteristic 0, cohomology dimensions, effectivity, integral members of |L| and rational or integral curves of prescribed degrees are decidable along every linear line-bundle port, so no such problem is fixed-object universal; nefness on surfaces is decidable for L^2 != 0, nef/big/movable in general are Sigma01 and open; Dehn-filling slope sets of a fixed 3-manifold are decidable for decidable properties. Informal, not independently audited.
 <!-- linear-systems-and-curve-classes-on-afixed-complex-projective-variety-are-decidable:end -->
+
+
+<!-- fixed-object-universality-through-one-definable-port-interprets-arithmetic:start -->
+FixedObjectUniversalityThroughOneDefinablePortInterpretsArithmetic: if one positive-primitive formula realises every c.e. set through a pp-definable port, the structure pp-defines every c.e. relation on that port, hence (N;+,x), a full integral gate and a pinned bilinear interface (answers the converse question Q4 for pp-closed problems); through a non-definable port universality can coexist with a semilattice polymorphism and no gate (computable and two-sorted examples). Refutes the conjecture that (N;S,U) is gate-free and shows the sparse programmable (Z,+,P) defines multiplication. Informal, not independently audited.
+<!-- fixed-object-universality-through-one-definable-port-interprets-arithmetic:end -->

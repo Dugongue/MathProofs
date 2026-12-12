@@ -1,0 +1,5 @@
+Add FixedObjectUniversalityThroughOneDefinablePortInterpretsArithmetic
+
+Universality of one pp-formula through a definable port pp-defines every
+c.e. relation (index lemma), so it is equivalent to interpreting arithmetic;
+non-definable ports admit gate-free universal structures (semilattice obstruction).
