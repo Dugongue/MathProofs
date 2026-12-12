@@ -6833,3 +6833,10 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- tensor-methods-14-20261212:start -->
 - [Rank two over imaginary quadratic orders and fields](TensorMethodsR14/README.md). Two rank-two completion problems are NP-complete over every fixed imaginary quadratic order. Binary prescriptions over fields with at least seven elements instead encode polynomial feasibility. Further results concern repeated graph strips, continuously switched Markov chains and all positive real Rényi orders. Informal proofs with dependencies stated separately.
 <!-- tensor-methods-14-20261212:end -->
+
+
+<!-- blockseparation:start -->
+### Equal prime supports force separation of two blocks
+
+[Mathematical proof](Informal/BlockSeparation.md) · Unconditional rigidity on fixed curves and conditional power separation for unequal lengths in Erdős problem 931 under the truncated Vojta inequality.
+<!-- blockseparation:end -->
