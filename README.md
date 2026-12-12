@@ -5976,3 +5976,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- tensor-geometry-arithmeticedgetriangle:start -->
 - [The mixed-product divisor for three singular edge matrices](Mathproof/TensorGeometry/ArithmeticEdgeTriangle.lean). For singular integer $3\times3$ matrices $X,Y,Z$, any common divisor of the 24 mixed products $X_{ij}Y_{jk}Z_{ki}$ divides the product of the three diagonal terms. Lean proves the corresponding three-label copying error at denominator $D>0$ is zero exactly when $q\mid D^2$ and is $1/D^2$ otherwise for modulus $q>1$.
 <!-- tensor-geometry-arithmeticedgetriangle:end -->
+
+
+<!-- special-linear-tensor-transport-jointlaw:start -->
+- [Recovering comparisons of independent-entry tensors by differentiating a blow-up](SpecialLinearTensorTransport/JointLaw.md) — Deterministic polynomial recovery without an oracle on independent uniform rectangular tensors over the field of four elements in a large-size regime. Informal proof over fixed finite fields. The unrestricted reduction remains open.
+<!-- special-linear-tensor-transport-jointlaw:end -->
