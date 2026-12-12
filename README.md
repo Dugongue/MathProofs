@@ -5547,3 +5547,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- special-linear-tensor-transport-planes:start -->
 - [Dense cubes with a hidden orbit of planes](SpecialLinearTensorTransport/Planes.md) — An oracle-free polynomial algorithm with high probability for a correlated model with uniform individual slices. Informal proof over fixed finite fields. The unrestricted reduction remains open.
 <!-- special-linear-tensor-transport-planes:end -->
+
+
+<!-- special-linear-tensor-transport-rankonebasis:start -->
+- [A supplied basis of rank-one slices](SpecialLinearTensorTransport/RankOneBasis.md) — A many-one transformation preserving the full set of attainable determinant triples even with full contraction rank on the other two modes. Informal proof over fixed finite fields. The unrestricted reduction remains open.
+<!-- special-linear-tensor-transport-rankonebasis:end -->
