@@ -4797,3 +4797,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- lens-gluing-zeros:start -->
 [When gluing counts coincide](LensGluingZeros/README.md) computes all rule multiplicities giving equal homotopy-class counts into finite-group classifying spaces, conditional on OpenAI’s effective truncated Vojta inequality. The written proof treats cancellations through unit equations and gives a separate unconditional undecidability result for commuting unipotent matrix weights.
 <!-- lens-gluing-zeros:end -->
+
+
+<!-- proof-uniquecertificatesformovingunitequations:start -->
+- [Unique certificates for moving unit equations](UniqueCertificatesForMovingUnitEquations/README.md) — Under effective Vojta and the indicated binary form input, unambiguous polynomial-time verification recovers the full lists for bounded parameters. Written proof.
+<!-- proof-uniquecertificatesformovingunitequations:end -->
