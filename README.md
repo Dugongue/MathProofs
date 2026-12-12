@@ -4987,3 +4987,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- manin-logarithmic-quadratic-rank:start -->
 - [The rank threshold for one quadratic equation in prime logarithms](ManinLogarithmicQuadraticRank/README.md) — Over ordinary integer vectors rank at most two is decidable, including nonsplit forms. One fixed rank-three form realizes halting at every prime with smooth local solutions of constant counts. Informal proof conditional on the December OpenAI theorem on p-adic logarithms.
 <!-- manin-logarithmic-quadratic-rank:end -->
+
+
+<!-- proof-monadicdecisionforpolynomiallysampledmixedsignals:start -->
+- [Monadic decision for polynomially sampled real and p-adic signals](MonadicDecisionForPolynomiallySampledMixedSignals/README.md) — Conditional on the stated height, period and exponential inputs, decide automaton acceptance with independent polynomial clocks for real recurrences, abelian translations and local recurrences. Written proof.
+<!-- proof-monadicdecisionforpolynomiallysampledmixedsignals:end -->
