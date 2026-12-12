@@ -6056,3 +6056,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- complete-unit-reachability-on-a-polynomial-graph:start -->
 - [Complete unit reachability on a polynomial graph](ManinGraphEdits/ManinGraphEdits.lean). A single polynomial of degree at most five defines the graph of an everywhere-defined integer function. On that graph, deciding whether two specified vertices can be joined by unit steps is many-one complete for recursively enumerable predicates. The proof classifies every pair of marked vertices using two coordinates that are invariant along walks. Lean 4.33 with [ManinFixedEdits](ManinFixedEdits/ManinFixedEdits.lean) and [ManinQuintic](ManinQuintic/ManinQuintic.lean).
 <!-- complete-unit-reachability-on-a-polynomial-graph:end -->
+
+
+<!-- unit-paths-for-independent-quadratic-product-cells:start -->
+- [Writing products by unit steps](ManinProductEdit/ManinProductEdit.lean). The equation $xy-z+(z+h)(y+w)=0$ allows a path from zero to $(x,y,xy,-xy,-y)$ for any integers $x,y$. Steps change one coordinate by one. The proof extends to any finite array of independent equations, so all the products in a gate system can be prepared before imposing linear wiring constraints. Lean 4.33.
+<!-- unit-paths-for-independent-quadratic-product-cells:end -->
