@@ -4022,3 +4022,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- zariski-density-and-the-hilbert-property-on-surfaces-over-every-number-field-reduce-to-five-residual-classes:start -->
 - [ZariskiDensityAndTheHilbertPropertyOnSurfacesOverEveryNumberFieldReduceToFiveResidualClasses](ZariskiDensityAndTheHilbertPropertyOnSurfacesOverEveryNumberFieldReduceToFiveResidualClasses/) — Over every number field, density of rational points on surfaces is Turing-reducible to point existence on del Pezzo surfaces of degree 2–4 and small conic bundles, Mordell–Weil/torsor data, and five residual classes (degree-1 del Pezzo, conic bundles with ≥ 8 degenerate fibres, degenerate conic bundles over genus one, K3, properly elliptic over genus ≤ 1); the Hilbert property reduces likewise.
 <!-- zariski-density-and-the-hilbert-property-on-surfaces-over-every-number-field-reduce-to-five-residual-classes:end -->
+
+
+<!-- genus-one-poonen-fibrations-need-mordell-weil-jumps-on-anon-thin-set-and-anonzero-sha-fibre-at-infinity-but-not-infinite-sha:start -->
+- [GenusOnePoonenFibrationsNeedMordellWeilJumpsOnANonThinSetAndANonzeroShaFibreAtInfinityButNotInfiniteSha](GenusOnePoonenFibrationsNeedMordellWeilJumpsOnANonThinSetAndANonzeroShaFibreAtInfinityButNotInfiniteSha/) — Over every number field a Poonen fibration with genus-one fibres (the route to dimension n_K+1) needs an everywhere locally soluble fibre at infinity, no algebraic multisection of degree prime to its index, and Mordell-Weil jumps on a non-thin set of the pencil base; constant Jacobians never work, and infinite Sha is not required.
+<!-- genus-one-poonen-fibrations-need-mordell-weil-jumps-on-anon-thin-set-and-anonzero-sha-fibre-at-infinity-but-not-infinite-sha:end -->

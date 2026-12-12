@@ -1,0 +1,9 @@
+Add GenusOnePoonenFibrationsNeedMordellWeilJumpsOnANonThinSetAndANonzeroShaFibreAtInfinityButNotInfiniteSha: genus-one route to dimension n_K+1 needs Mordell-Weil jumps, not infinite Sha
+
+Compactness: fibre at infinity is everywhere locally soluble (any fibre type).
+Multisection of degree e gives a degree-e 0-cycle at infinity. Genus one: the
+specialisation map mod the period fails to be surjective on a non-thin set;
+generic rank 0 forces rank jumps; constant Jacobians impossible. Conditional
+reduction to dimension n_K+1. Corrects the scope of the infinite-Sha barrier.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
