@@ -6226,3 +6226,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- natural-number-witnesses-for-the-two-pell-test:start -->
 - [Positive witnesses for the two-Pell test](ManinImaginaryWitness/ManinImaginaryWitness.lean). For every positive modulus a collision of Pell residues produces a nontrivial solution with real coordinate congruent to one. Taking powers then gives witnesses for every natural number in the [integrality test](ManinImaginaryPell/ManinImaginaryPell.lean) over any commutative ring. Lean 4.33 with the Manin analytic lemmas.
 <!-- natural-number-witnesses-for-the-two-pell-test:end -->
+
+
+<!-- special-linear-tensor-transport-prime:start -->
+- [A prime extension gives a single exponential in the geometric deficit](SpecialLinearTensorTransport/Prime.md) — An always-correct expected polynomial reduction at logarithmic geometric third-mode deficit in characteristic two, with two invertible contractions and minimum border rank. Informal proof over fixed finite fields. The unrestricted reduction remains open.
+<!-- special-linear-tensor-transport-prime:end -->
