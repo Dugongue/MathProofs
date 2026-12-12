@@ -6637,3 +6637,10 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 
 [Lean proof](Mathproof/MatchingSynthesisVolume.lean) · Let G have an elementary abelian normal p-subgroup of rank r. For every polynomial degeneration of its multiplication tensor in characteristic p to a finite direct sum of rectangular matrix products, the dimensions satisfy (∑ᵢ (aᵢ bᵢ cᵢ)^(2/3))³ ≤ |G|³ (27/32)ʳ. All three dimensions may vary independently across blocks.
 <!-- matchingsynthesisvolume:end -->
+
+
+<!-- probesynthesisspread:start -->
+### Growth of catalyst price ratios near optimality
+
+[Lean proof](Mathproof/ProbeSynthesisSpread.lean) · Let t and u be interior parameters and m their midpoint. Suppose the placement ratio at m is strictly smaller than at t. For every sequence of finite catalysts giving comparison factors tending to the placement ratio at t, their price curves P satisfy P(t) P(u) / P(m)² → ∞.
+<!-- probesynthesisspread:end -->
