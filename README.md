@@ -5607,3 +5607,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- special-linear-tensor-transport-hullgraph:start -->
 - [One graph for a nontrivial code hull and two rank-one tensor bases](SpecialLinearTensorTransport/HullGraph.md) — A single graph construction with cost exponential in hull dimension and polynomial in length, with determinant witnesses for the associated tensors over fields of size two, three and four. Informal proof over fixed finite fields. The unrestricted reduction remains open.
 <!-- special-linear-tensor-transport-hullgraph:end -->
+
+
+<!-- special-linear-tensor-transport-crossing:start -->
+- [A sharp defect threshold for equivariant matrices on cubes](SpecialLinearTensorTransport/Crossing.md) — Below a quadratic defect threshold, low-degree equivariant matrices on short exterior words have constant rank even on finite field points. Informal proof over fixed finite fields. The unrestricted reduction remains open.
+<!-- special-linear-tensor-transport-crossing:end -->
