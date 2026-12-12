@@ -1,0 +1,1 @@
+- [EulerHasExactlySixtyFiveIdonealNumbers](EulerHasExactlySixtyFiveIdonealNumbers/) — With ERH a theorem, Weinberger's GRH argument closes the list: there are exactly 65 idoneal numbers; also a ledger of Artin, Siegel zeros, Lindelöf and the analytic entries still out of reach.

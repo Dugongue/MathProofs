@@ -3887,3 +3887,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- pillai-hall-and-fermat-catalan-hold-and-beal-brocard-goormaghtigh-are-explicit-finite-checks:start -->
 - [PillaiHallAndFermatCatalanHoldAndBealBrocardGoormaghtighAreExplicitFiniteChecks](PillaiHallAndFermatCatalanHoldAndBealBrocardGoormaghtighAreExplicitFiniteChecks/) — With the abc inequality of Alpöge et al. (Dec 2026) as a theorem: Pillai (all A, B, C, explicit), Hall (explicit c(ε)) and Fermat–Catalan hold; Beal, Brocard, Goormaghtigh, Erdős–Mollin–Walsh and four-term Lander–Parkin–Selfridge (k ≥ 7, k ≠ 8) become explicit finite checks.
 <!-- pillai-hall-and-fermat-catalan-hold-and-beal-brocard-goormaghtigh-are-explicit-finite-checks:end -->
+
+
+<!-- euler-has-exactly-sixty-five-idoneal-numbers:start -->
+- [EulerHasExactlySixtyFiveIdonealNumbers](EulerHasExactlySixtyFiveIdonealNumbers/) — With ERH a theorem, Weinberger's GRH argument closes the list: there are exactly 65 idoneal numbers; also a ledger of Artin, Siegel zeros, Lindelöf and the analytic entries still out of reach.
+<!-- euler-has-exactly-sixty-five-idoneal-numbers:end -->

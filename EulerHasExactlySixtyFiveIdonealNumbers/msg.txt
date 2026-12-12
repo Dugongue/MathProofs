@@ -1,0 +1,7 @@
+Add EulerHasExactlySixtyFiveIdonealNumbers: there are exactly 65 idoneal numbers
+
+ERH for imaginary quadratic fields (Alpöge et al., Dec 2026) gives GRH for every real Dirichlet character,
+which is the hypothesis of Weinberger's 1973 completeness theorem. Also records Artin (Hooley), no Siegel zeros,
+Lindelöf and density hypotheses as settled, and names the obstruction for each analytic entry not reached.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
