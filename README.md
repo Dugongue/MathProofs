@@ -6380,3 +6380,10 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 
 [Lean proof](Mathproof/ProbeSynthesisFinite.lean) · For positive integer path dimensions, a finite catalyst and a positive integer margin parameter certify strict price order on the entire closed unit interval. Verification needs just one integer inequality per block of the left system after tensoring. The proof uses the breakpoints of its piecewise linear probe curve.
 <!-- probesynthesisfinite:end -->
+
+
+<!-- degreesynthesisprofiles:start -->
+### Simultaneous degree profiles on marked Manin cones
+
+[Lean proof](Mathproof/DegreeSynthesisProfiles.lean) · For these cones, at any three or more distinct marks, solvability at every modulus is equivalent to coherent representatives with exact marked degrees. Two integral moment equations and interpolation characterize both. For the profiles 1 + (r − n)² the modular conditions always hold, while a fixed cone can realize any prescribed recursively enumerable set of indices n by integral solvability.
+<!-- degreesynthesisprofiles:end -->
