@@ -5896,3 +5896,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- tensor-geometry-jointcapacity:start -->
 - [A criterion for strict amplification in joint label extraction](Mathproof/TensorGeometry/JointCapacity.lean). For two finite nonempty sums of paths with positive dimensions, Lean proves the joint asymptotic rate strictly exceeds the product of the two individual rates exactly when their sets of optimal line placements are disjoint.
 <!-- tensor-geometry-jointcapacity:end -->
+
+
+<!-- special-linear-tensor-transport-defect:start -->
+- [Matching random summands over arbitrary fixed fields](SpecialLinearTensorTransport/Defect.md) — Deterministic oracle-free comparison at logarithmic excess and a reduction to listing low-rank contractions at linear excess. Informal proof over fixed finite fields. The unrestricted reduction remains open.
+<!-- special-linear-tensor-transport-defect:end -->
