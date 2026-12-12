@@ -6161,3 +6161,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- tensor-geometry-pathreversal:start -->
 - [Unbounded single-copy reversals of asymptotic probe order](Mathproof/TensorGeometry/PathReversal.lean). Lean constructs two path sums with equal endpoint dimensions and standalone rates. Every single-path probe weakly favors the second asymptotically, while the first beats the second by any prescribed factor on one copy.
 <!-- tensor-geometry-pathreversal:end -->
+
+
+<!-- the-exact-parity-obstruction-for-common-marked-degrees:start -->
+- [A parity obstruction for simultaneous markings](ManinMarkParity/ManinMarkParity.lean). For the [marked cone](ManinFixedMarks/ManinFixedMarks.lean) without the extra square, the projection of the integral span of solutions onto $(a,t,u,w)$ is precisely the index-two lattice $u\equiv t\pmod 2$. A common degree for all markings occurs in this span exactly when it is even. Agreement at marks zero, one and two already forces both parity and agreement at every mark. Lean 4.33.
+<!-- the-exact-parity-obstruction-for-common-marked-degrees:end -->
