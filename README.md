@@ -5557,3 +5557,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- tensorpointedrecovery-results:start -->
 - [Polynomial pointed recovery and exact marked tensor comparison](TensorPointedRecovery/README.md). Research drafts on quartic traces and deterministic polynomial-space listing with a supplied mark.
 <!-- tensorpointedrecovery-results:end -->
+
+
+<!-- special-linear-tensor-transport-homological:start -->
+- [Linear syzygies of a single indecomposable tensor](SpecialLinearTensorTransport/Homological.md) — A polynomial test on structured random projections with nine planted syzygies, with high probability. Informal proof over fixed finite fields. The unrestricted reduction remains open.
+<!-- special-linear-tensor-transport-homological:end -->
