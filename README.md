@@ -5457,3 +5457,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- special-linear-tensor-transport-degreethree:start -->
 - [Degree three already contains graph isomorphism](SpecialLinearTensorTransport/DegreeThree.md) — On concise tensors of bounded hidden degree at least three, ordinary and special linear TI are each Turing equivalent to graph isomorphism. Informal proof over fixed finite fields. The unrestricted reduction remains open.
 <!-- special-linear-tensor-transport-degreethree:end -->
+
+
+<!-- proof-primechainsforexponentialcircuits:start -->
+- [Prime chains for shared exponential circuits](PrimeChainsForExponentialCircuits/README.md) — Under Schanuel and Dedekind ERH, logarithmic exponential depth allows coRP identity testing even with shared circuits inside exponents. Conditional written proof with a local variant.
+<!-- proof-primechainsforexponentialcircuits:end -->
