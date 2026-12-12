@@ -6439,3 +6439,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 
 [Lean proof](Mathproof/ManinMarkedPrediction.lean) · One fixed quadratic cone works for any three or more distinct marks. Every translated parabolic profile has compatible modular solutions with exact marked degrees. For every computable predictor of integral solvability and every N, runs of correct and incorrect predictions each start between N and N + C(⌊√N⌋ + 1) and last at least 2⌊√N⌋ + 1 indices. The constant is independent of N.
 <!-- maninmarkedprediction:end -->
+
+
+<!-- special-linear-tensor-transport-probelimit:start -->
+- [Small matrix blocks plus arbitrary small slice rank](SpecialLinearTensorTransport/ProbeLimit.md) — Extrapolating shared probes gives a randomized reduction at logarithmic slice rank distance from bounded matrix blocks. The labels can overlap without restriction. Informal proof over fixed finite fields. The unrestricted reduction remains open.
+<!-- special-linear-tensor-transport-probelimit:end -->
