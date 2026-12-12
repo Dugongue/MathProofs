@@ -4612,3 +4612,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- proof-mixedplaceschedulegrowth:start -->
 - [Growth of simultaneous real and p-adic visit schedules](MixedPlaceScheduleGrowth/README.md) — Conditional on the stated family 382 and 383 inputs, decide finite visits, compute the counting exponent and exhibit a grid with bounded gaps for infinite schedules. Written proof.
 <!-- proof-mixedplaceschedulegrowth:end -->
+
+
+<!-- proof-paritywirecostwithfalsepositives:start -->
+- [Parity tensor networks with false positives](ParityWireCostWithFalsePositives/README.md) — A conditional support inequality from arithmetic tensor geometry gives exact weighted cost under local error budgets for pair labels. Written proof.
+<!-- proof-paritywirecostwithfalsepositives:end -->
