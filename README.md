@@ -6559,3 +6559,10 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- special-linear-tensor-transport-nearcommuting:start -->
 - [Commuting slices and nilpotent directions](SpecialLinearTensorTransport/NearCommuting.md) — With a marked invertible slice, logarithmic commutator and nilpotent defects suffice. Unrestricted difficulty survives even pairwise zero products on the nilpotent part, in both marked and unmarked versions. Informal proof over fixed finite fields. The unrestricted reduction remains open.
 <!-- special-linear-tensor-transport-nearcommuting:end -->
+
+
+<!-- probesynthesisrigidity:start -->
+### Rigidity at an interior price maximum
+
+[Lean proof](Mathproof/ProbeSynthesisRigidity.lean) · For finite sums of positive integer paths, suppose the placement price ratio attains its global maximum at an interior point and is smaller at some other interior point. A finite catalyst realizes a uniform one-copy comparison factor exactly when that factor is strictly greater than the maximum.
+<!-- probesynthesisrigidity:end -->
