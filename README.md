@@ -5477,3 +5477,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- multivariate-marked-sphere-strata:start -->
 [Multivariate Marked Sphere Strata](MultivariateMarkedSphereStrata/README.md) gives an effective multivariate algebraic-stratum classification of full-rank 3-full marked sphere-extension families, with an exact relative-homotopy fibre factor; it is conditional on OpenAI's effective abc theorem, and its integral-parameter-curve and labelled Frobenius refinements are conditional on the explicitly stated effective Vojta and Dedekind-ERH inputs.
 <!-- multivariate-marked-sphere-strata:end -->
+
+
+<!-- proof-computableuniformmordellboundatboundedfielddegree:start -->
+- [A computable uniform Mordell bound at bounded field degree](ComputableUniformMordellBoundAtBoundedFieldDegree/README.md) — Under effective truncated Vojta, a terminating algorithm bounds the number of rational points given only genus and a field degree bound. Conditional written proof using the fibered power theorem.
+<!-- proof-computableuniformmordellboundatboundedfielddegree:end -->
