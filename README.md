@@ -5841,3 +5841,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- tensor-geometry-extremalthreetests:start -->
 - [A shifted slice bound for three-party additive tests](Mathproof/TensorGeometry/ExtremalThreeTests.lean). Suppose $n$ additive tests over a field all give nonzero scores exactly on triples of equal labels. Lean bounds their label count by the sum, over $s=0,1,2$, of the numbers of subsets $S$ of tests satisfying $3|S|+s\le n$.
 <!-- tensor-geometry-extremalthreetests:end -->
+
+
+<!-- special-linear-tensor-transport-aligned:start -->
+- [When polynomial preprocessing cannot expose the determinant](SpecialLinearTensorTransport/Aligned.md) — Near-full row support with aligned residues is necessary for orbit tests with simultaneous special-linear lifts, even for adaptive queries. Informal proof over fixed finite fields. The unrestricted reduction remains open.
+<!-- special-linear-tensor-transport-aligned:end -->
