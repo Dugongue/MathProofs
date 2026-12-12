@@ -6251,3 +6251,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- tensor-geometry-pathuniform:start -->
 - [Uniform asymptotic comparison for arbitrary path probes](Mathproof/TensorGeometry/PathUniform.lean). For finite sums of paths with positive wire dimensions, Lean proves that pointwise placement order is equivalent to eventual comparison of extraction from $n$ copies up to $E^n$ for every $E>1$, with a common cutoff for every extra path, even when its dimensions depend on $n$.
 <!-- tensor-geometry-pathuniform:end -->
+
+
+<!-- integer-definability-in-subrings-of-imaginary-quadratic-orders:start -->
+- [Integer definability in subrings of imaginary quadratic orders](ManinImaginarySystem/ManinImaginarySystem.lean). For a ring embedded in $\mathbb Z[\sqrt d]$ with $d<0$, integer elements are definable by a finite system of polynomial equations. Differences of two values passing the [Pell test](ManinImaginaryWitness/ManinImaginaryWitness.lean) give exactly the integers. This yields undecidable gate satisfiability when a finite integral basis is given. Lean 4.33 with the Manin system compiler.
+<!-- integer-definability-in-subrings-of-imaginary-quadratic-orders:end -->
