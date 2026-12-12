@@ -4367,3 +4367,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- reserve-sparse-state:start -->
 - [Directed sparse state lemma](ReserveLemma/Sparse.lean) — Lean proof that some state supports only moves on coordinates whose directed girths multiply to at most the number of states.
 <!-- reserve-sparse-state:end -->
+
+
+<!-- finite-reserves:start -->
+- [Finite reserves for repeated choices](FiniteReserves/README.md) — A characterization of all finite minimum-size profiles, NEXP-completeness for two costs, and optimal shapes from directed cycles, with applications to monomial ideals, unbiased bases, decoding, rank-one constraints, rational chains and tensor determinants. Informal proofs with a separate Lean counting lemma.
+<!-- finite-reserves:end -->
