@@ -1,0 +1,1 @@
+GeneralFiveRowRankTwoCompletionReducesToEllipticRankNotToGenusOnePoints: lines meeting five general rational planes in P^4 form an elliptic quintic that always has a rational point (projection from a plane gives degree prime to 5); general five-row rank-2 completion <=_T elliptic rank positivity, not genus-one points

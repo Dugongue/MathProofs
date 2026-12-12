@@ -1,0 +1,1 @@
+Add GeneralFiveRowRankTwoCompletionReducesToEllipticRankNotToGenusOnePoints: general P^4 transversal lines reduce to elliptic rank
