@@ -5941,3 +5941,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- tensor-geometry-networkdirectsum:start -->
 - [Strict separation of planar, line and cut prices for a direct sum](Mathproof/TensorGeometry/NetworkDirectSum.lean). Give each edge of a triangle one wire of dimension $q>1$ and take their direct sum, with multiplicity $m$ on the first summand. Lean minimizes the normalized price over triangle shapes. For $1\le m<q$ the planar, line and cut minima satisfy $3(q^2m)^{1/3}<q+2\sqrt{qm}<2q+m$. For $m\ge q$ all three equal $2q+m$.
 <!-- tensor-geometry-networkdirectsum:end -->
+
+
+<!-- fixed-quadratic-cones-with-variable-primitive-markings:start -->
+- [A fixed cone with varying primitive markings](ManinFixedMarks/ManinFixedMarks.lean). For every recursively enumerable set $R$ there is one homogeneous integral quadratic system. On its integer solutions the linear functional $(1+n^2)a-2nt+u$ takes every integer value if $n\in R$ and every value except $\pm1$ otherwise. Each functional is surjective on the ambient lattice. This proves the arithmetic realization using the [marked sphere selector](ManinExtensionProgram/SharpSixRetractions.md) and the [fixed quadratic map](ManinFixedImage/ManinFixedImage.lean). Lean 4.33 with `Mathproof.ManinFixedImage`.
+<!-- fixed-quadratic-cones-with-variable-primitive-markings:end -->
