@@ -6256,3 +6256,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- integer-definability-in-subrings-of-imaginary-quadratic-orders:start -->
 - [Integer definability in subrings of imaginary quadratic orders](ManinImaginarySystem/ManinImaginarySystem.lean). For a ring embedded in $\mathbb Z[\sqrt d]$ with $d<0$, integer elements are definable by a finite system of polynomial equations. Differences of two values passing the [Pell test](ManinImaginaryWitness/ManinImaginaryWitness.lean) give exactly the integers. This yields undecidable gate satisfiability when a finite integral basis is given. Lean 4.33 with the Manin system compiler.
 <!-- integer-definability-in-subrings-of-imaginary-quadratic-orders:end -->
+
+
+<!-- complete-unit-reachability-on-a-fixed-cubic-graph:start -->
+- [Complete unit reachability on a fixed cubic graph](ManinCubicEdits/ManinCubicEdits.lean). A single integral polynomial of degree at most three defines a graph with one partial derivative identically one. Unit-step reachability between two affine families of integer zeros is many-one complete for recursively enumerable predicates. The construction uses [checksum constraints](ManinChecksumEdit/ManinChecksumEdit.lean) to verify the quadratic gates of [ManinFixedEdits](ManinFixedEdits/ManinFixedEdits.lean) one at a time. Lean 4.33.
+<!-- complete-unit-reachability-on-a-fixed-cubic-graph:end -->
