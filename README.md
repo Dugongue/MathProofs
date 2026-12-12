@@ -5679,3 +5679,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- special-linear-tensor-transport-pointcost:start -->
 - [Finite-point character tests near the minimum degree](SpecialLinearTensorTransport/PointCost.md) — A finite-field degree obstruction in odd characteristic and a circuit transfer in characteristic two under a bound on repeated variables. Informal proof over fixed finite fields. The unrestricted reduction remains open.
 <!-- special-linear-tensor-transport-pointcost:end -->
+
+
+<!-- exact-recovery-from-weighted-projectors:start -->
+- [Recovery from a weighted sum of projectors](MUBProjectorRecovery/MUBProjectorRecovery.lean). For mutually unbiased bases, the matrix and a set of known coefficients determine every coefficient exactly when the known positions meet all but at most one basis. The kernel consists of arrays constant on each basis whose basis constants sum to zero. Lean proves both statements over nontrivial commutative rings under the stated resolution and trace identities. The construction draws on the [Blasiak, Kleinberg and Lubetzky index coding target](https://github.com/kolinhuang0427/open-math-results/tree/313fcff443d5470f67193aefae7e4f8baecf1ca0/targets/blasiak-1004.1379-projective-hadamard-scalar).
+<!-- exact-recovery-from-weighted-projectors:end -->

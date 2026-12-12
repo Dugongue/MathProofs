@@ -1,0 +1,122 @@
+import Mathlib.LinearAlgebra.Matrix.Trace
+
+/-!
+# Recovery from a projector broadcast with partial coordinate information
+
+The Gram encoding in the Open Math treatment of the Blasiak, Kleinberg and
+Lubetzky index coding problem motivates this question. See
+kolinhuang0427/open-math-results at 313fcff443d5470f67193aefae7e4f8baecf1ca0,
+targets/blasiak-1004.1379-projective-hadamard-scalar.
+
+We use the projector identities of the mutually unbiased bases problem.
+For MUBs, P r i is the rank-one projector for column i of basis r, the
+projectors in each basis sum to the identity, and the off-block trace
+pairing is 1/d. The argument works over any nontrivial commutative ring
+and even allows the off-block pairing to depend on the transmitted column.
+It concerns exact recovery of a whole array from one matrix and side data.
+-/
+
+namespace MUBBroadcast
+
+variable {R I K : Type*} [Fintype R] [DecidableEq R] [Fintype I] [DecidableEq I]
+    [Nonempty I] [CommRing K] [Nontrivial K]
+
+variable (P : R → I → Matrix I I K)
+
+/-- Each basis contributes its weighted sum of projectors. -/
+def packet (x : R → I → K) : Matrix I I K :=
+  ∑ r, ∑ i, x r i • P r i
+
+variable (res : ∀ r, ∑ i, P r i = 1)
+    (cross : R → R → I → K)
+    (gram : ∀ r s i j, Matrix.trace (P r i * P s j) =
+      if r = s then (if i = j then 1 else 0) else cross r s j)
+
+omit [Nonempty I] [Nontrivial K] in
+include gram in
+/-- Subtracting two readings from a single basis cancels every other basis. -/
+theorem readDifference (x : R → I → K) (r : R) (i k : I) :
+    Matrix.trace (P r i * packet P x) - Matrix.trace (P r k * packet P x) =
+      x r i - x r k := by
+  simp only [packet, Matrix.mul_sum, Matrix.mul_smul, Matrix.trace_sum,
+    Matrix.trace_smul, smul_eq_mul, gram]
+  rw [← Finset.sum_sub_distrib, Finset.sum_eq_single r]
+  · simp
+  · intro s _ hs
+    simp [Ne.symm hs]
+  · simp
+
+omit [Nonempty I] [Nontrivial K] [DecidableEq R] in
+include res in
+theorem constantPacket (c : R → K) :
+    packet P (fun r _ => c r) = (∑ r, c r) • (1 : Matrix I I K) := by
+  simp only [packet, ← Finset.smul_sum, res]
+  ext i j
+  simp [Matrix.sum_apply, Finset.sum_mul]
+
+omit [Nontrivial K] in
+include res gram in
+/-- All invisible messages are constant within each basis and sum to zero
+across bases. In particular the kernel description uses no division. -/
+theorem kernel (x : R → I → K) :
+    packet P x = 0 ↔ ∃ c : R → K, (∑ r, c r) = 0 ∧ ∀ r i, x r i = c r := by
+  constructor
+  · intro hx
+    obtain ⟨k⟩ := ‹Nonempty I›
+    have hc (r : R) (i : I) : x r i = x r k := by
+      apply sub_eq_zero.mp
+      rw [← readDifference P cross gram x r i k, hx]
+      simp
+    refine ⟨fun r => x r k, ?_, hc⟩
+    have h := constantPacket P res (fun r => x r k)
+    rw [← show x = (fun r _ => x r k) from funext fun r => funext (hc r), hx] at h
+    simpa using congrArg (fun A : Matrix I I K => A k k) h.symm
+  · rintro ⟨c, hc, he⟩
+    rw [show x = (fun r _ => c r) from funext fun r => funext (he r),
+      constantPacket P res, hc, zero_smul]
+
+/-- The receiver knows exactly the entries selected by S. -/
+def Recovers (S : R → I → Prop) : Prop :=
+  ∀ x y : R → I → K, packet P x = packet P y →
+    (∀ r i, S r i → x r i = y r i) → x = y
+
+include res gram in
+/-- Exact criterion for an arbitrary pattern of known entries.
+At most one basis may lack a known coordinate. -/
+theorem recovers_iff (S : R → I → Prop) :
+    Recovers P S ↔ ∀ r s, (∀ i, ¬ S r i) → (∀ i, ¬ S s i) → r = s := by
+  constructor
+  · intro recover r s hr hs
+    by_contra hne
+    let c : R → K := fun t => (if t = r then 1 else 0) - (if t = s then 1 else 0)
+    have hc : (∑ t, c t) = 0 := by simp [c, Finset.sum_sub_distrib]
+    have eq : packet P (fun t _ => c t) = packet P (fun _ _ => 0) := by
+      rw [constantPacket P res c, hc, zero_smul]
+      simp [packet]
+    have same := recover _ _ eq (by
+      intro t i hi
+      have tr : t ≠ r := fun h => hr i (h ▸ hi)
+      have ts : t ≠ s := fun h => hs i (h ▸ hi)
+      simp [c, tr, ts])
+    obtain ⟨i⟩ := ‹Nonempty I›
+    have bad := congrFun (congrFun same r) i
+    simp [c, hne] at bad
+  · intro unique x y he known
+    have hz : packet P (fun r i => x r i - y r i) = 0 := by
+      simp only [packet, sub_smul, Finset.sum_sub_distrib]
+      exact sub_eq_zero.mpr he
+    obtain ⟨c, hc, hxy⟩ := (kernel P res cross gram _).mp hz
+    have empty (r : R) (h : c r ≠ 0) (i : I) (hi : S r i) : False :=
+      h ((hxy r i).symm.trans (sub_eq_zero.mpr (known r i hi)))
+    funext r i
+    apply sub_eq_zero.mp
+    rw [hxy]
+    by_contra hn
+    rw [Finset.sum_eq_single r] at hc
+    · exact hn hc
+    · intro s _ hs
+      by_contra h
+      exact hs (unique s r (empty s h) (empty r hn))
+    · simp
+
+end MUBBroadcast
