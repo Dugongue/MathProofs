@@ -1,0 +1,8 @@
+Add IntegralityTestsAreSoundExactlyWhenLocallySoundAndQuadraticFieldsNeedExactlyTwo: local criterion, tau = 2 for quadratic fields
+
+Pi_max (no negative odd valuations) is Diophantine in every number field. A family of integer
+polynomial tests is sound for all Pheidas predicates iff locally sound at almost all places
+(strong approximation). One test never suffices in degree >= 2; for quadratic fields
+u+u' and (w u + w' u') u u' suffice, so tau = 2 (was 3).
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

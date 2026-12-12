@@ -3647,3 +3647,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- algebraic-points-of-bounded-degree-are-undecidable-for-every-degree-bound:start -->
 - [AlgebraicPointsOfBoundedDegreeAreUndecidableForEveryDegreeBound](AlgebraicPointsOfBoundedDegreeAreUndecidableForEveryDegreeBound/) — For every d, deciding whether an integer polynomial has an algebraic zero of degree at most d (or exactly d, or in a totally real field of degree at most d) is Sigma01-complete, by forcing the field with a fixed primitive element; with no degree bound the problem is trivial or decidable.
 <!-- algebraic-points-of-bounded-degree-are-undecidable-for-every-degree-bound:end -->
+
+
+<!-- integrality-tests-are-sound-exactly-when-locally-sound-and-quadratic-fields-need-exactly-two:start -->
+- [IntegralityTestsAreSoundExactlyWhenLocallySoundAndQuadraticFieldsNeedExactlyTwo](IntegralityTestsAreSoundExactlyWhenLocallySoundAndQuadraticFieldsNeedExactlyTwo/) — The largest Pheidas predicate (no negative odd valuations) is Diophantine in every number field, integrality tests are sound iff locally sound at almost all places, one test never suffices, and quadratic fields need exactly two (was three).
+<!-- integrality-tests-are-sound-exactly-when-locally-sound-and-quadratic-fields-need-exactly-two:end -->
