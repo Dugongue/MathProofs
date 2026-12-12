@@ -4632,3 +4632,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- special-linear-tensor-transport-uniform:start -->
 - [Uniform comparison through bounded quotient coordinates](SpecialLinearTensorTransport/Uniform.md) — Deterministic decision for a class with finite symmetry modulo scalars. Explicit witnesses on the rigid subclass use the December 12 Dedekind zeta claim under the stated order bound. Informal proof over varying finite fields. The unrestricted reduction remains open.
 <!-- special-linear-tensor-transport-uniform:end -->
+
+
+<!-- proof-mixedplacescheduleasymptotics:start -->
+- [A computable leading constant for mixed-place visit schedules](MixedPlaceScheduleAsymptotics/README.md) — Conditional on the period, p-adic Schanuel and effective Vojta inputs, compute the leading constant and a modulus of convergence for counting simultaneous hits. Written proof.
+<!-- proof-mixedplacescheduleasymptotics:end -->
