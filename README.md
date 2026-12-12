@@ -6086,3 +6086,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- special-linear-tensor-transport-derivative:start -->
 - [Comparison search over all finite fields by an alternating form on endomorphisms](SpecialLinearTensorTransport/Derivative.md) — Always-correct comparison and counting without an oracle in expected polynomial time for independent-entry rectangular models with specified parity conditions. Informal proof over fixed finite fields. The unrestricted reduction remains open.
 <!-- special-linear-tensor-transport-derivative:end -->
+
+
+<!-- tensor-geometry-pathprobes:start -->
+- [Detecting the full order of placement curves with single paths](Mathproof/TensorGeometry/PathProbes.lean). For two finite sums of paths with positive dimensions, Lean proves pointwise comparison of their placement prices is equivalent to comparing their asymptotic extraction rates after adjoining every single path of positive integer dimensions.
+<!-- tensor-geometry-pathprobes:end -->
