@@ -4157,3 +4157,8 @@ IntegerEntryCompletionCollapsesAlongRetractions: integer-entry completion over F
 <!-- symmetric-skew-and-semidefinite-completion-share-the-rectangular-thresholds:start -->
 SymmetricSkewAndSemidefiniteCompletionShareTheRectangularThresholds: bipartite symmetrisation transfers rank thresholds and fixed universal patterns to symmetric, PSD, Gram and skew completion over Z, Q, R
 <!-- symmetric-skew-and-semidefinite-completion-share-the-rectangular-thresholds:end -->
+
+
+<!-- linear-systems-and-curve-classes-on-afixed-complex-projective-variety-are-decidable:start -->
+LinearSystemsAndCurveClassesOnAFixedComplexProjectiveVarietyAreDecidable: on one fixed smooth projective variety over a finitely generated field of characteristic 0, cohomology dimensions, effectivity, integral members of |L| and rational or integral curves of prescribed degrees are decidable along every linear line-bundle port, so no such problem is fixed-object universal; nefness on surfaces is decidable for L^2 != 0, nef/big/movable in general are Sigma01 and open; Dehn-filling slope sets of a fixed 3-manifold are decidable for decidable properties. Informal, not independently audited.
+<!-- linear-systems-and-curve-classes-on-afixed-complex-projective-variety-are-decidable:end -->
