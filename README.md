@@ -6091,3 +6091,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- tensor-geometry-pathprobes:start -->
 - [Detecting the full order of placement curves with single paths](Mathproof/TensorGeometry/PathProbes.lean). For two finite sums of paths with positive dimensions, Lean proves pointwise comparison of their placement prices is equivalent to comparing their asymptotic extraction rates after adjoining every single path of positive integer dimensions.
 <!-- tensor-geometry-pathprobes:end -->
+
+
+<!-- tensor-geometry-extremalcut:start -->
+- [A uniform bound for unitriangular matchings](Mathproof/TensorGeometry/ExtremalCut.lean). For a tricolored multiplicative matching of size $N$ in the binary unitriangular group of degree $n$, Lean proves $N^6\le 54^{\binom n2}$ using a balanced cut of the indices.
+<!-- tensor-geometry-extremalcut:end -->
