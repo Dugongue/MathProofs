@@ -4092,3 +4092,8 @@ HilbertSchemesOfCurvesOnSmoothHypersurfacesAreUniversal: every projective scheme
 <!-- counts-of-rational-lines-by-plucker-height-are-exactly-point-counts-on-the-fano-scheme:start -->
 CountsOfRationalLinesByPluckerHeightAreExactlyPointCountsOnTheFanoScheme: exact identity H_Pl(line_w)=H(w)^{2a} makes K-line counts on smooth hypersurfaces equal to point counts on W; every rational exponent, rank-driven log growth, undecidable growth, uniform bounds from Alpoge statements 22 and 28
 <!-- counts-of-rational-lines-by-plucker-height-are-exactly-point-counts-on-the-fano-scheme:end -->
+
+
+<!-- every-projective-family-is-lines-through-amoving-point-but-relative-fano-schemes-are-isotrivial:start -->
+EveryProjectiveFamilyIsLinesThroughAMovingPointButRelativeFanoSchemesAreIsotrivial: smooth hypersurface families over proper bases have isotrivial Fano schemes; every projective family over a projective base is the scheme of lines through a moving point on one smooth hypersurface
+<!-- every-projective-family-is-lines-through-amoving-point-but-relative-fano-schemes-are-isotrivial:end -->

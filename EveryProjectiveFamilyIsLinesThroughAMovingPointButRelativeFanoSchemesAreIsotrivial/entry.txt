@@ -1,0 +1,1 @@
+EveryProjectiveFamilyIsLinesThroughAMovingPointButRelativeFanoSchemesAreIsotrivial: smooth hypersurface families over proper bases have isotrivial Fano schemes; every projective family over a projective base is the scheme of lines through a moving point on one smooth hypersurface
