@@ -4837,3 +4837,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- proof-dividedpowersofmultiplezetavalues:start -->
 - [The divided power algebra of multiple zeta values at two](DividedPowersOfMultipleZetaValues/README.md) — Under the numerical Hoffman basis and confluence inputs, determine the exact powers of two dividing ordinary zeta monomials in the full multiple zeta lattice. Written proof.
 <!-- proof-dividedpowersofmultiplezetavalues:end -->
+
+
+<!-- one-incidence-on-universal-lines:start -->
+[One incidence condition on a universal family of lines](OneIncidenceOnUniversalLines/README.md) realizes binary-form evaluations by one codimension-two linear space on a smooth hypersurface. Assuming the effective truncated Vojta inequality on the projective line, more than $2n$ distinct marks control the Plücker height of every disjoint line of bounded degree by its field discriminant and primes of contact. Explicit pencils show the threshold is sharp and attain the limiting coefficient when $n$ divides the number of distinct marks and all marks are simple. Informal proof.
+<!-- one-incidence-on-universal-lines:end -->
