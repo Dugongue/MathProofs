@@ -6196,3 +6196,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- one-extra-square-removes-the-obstruction-to-a-common-degree-one-combination:start -->
 - [An extra square for a common degree-one combination](ManinExtraSquare/ManinExtraSquare.lean). Replacing $au=t^2$ by $au=t^2+s^2$ preserves every individual marked degree spectrum. A signed sum of four solutions now evaluates to one at every mark, overcoming the [parity obstruction](ManinMarkParity/ManinMarkParity.lean) for the smaller system. This is the lattice calculation used in the [suspension argument](ManinExtensionProgram/SharpSixRetractions.md). Lean 4.33 with [ManinTripleProduct](ManinTripleProduct/ManinTripleProduct.lean).
 <!-- one-extra-square-removes-the-obstruction-to-a-common-degree-one-combination:end -->
+
+
+<!-- simultaneous-testing-by-unit-moves-with-boolean-selectors:start -->
+- [Checking simultaneous equations by unit moves](ManinSelectorEdit/ManinSelectorEdit.lean). For integer tests whose sum vanishes identically, use one selector per test. If mixed selector states prevent changes to the data, a path between the all-off and all-on endpoints exists precisely when all tests pass at one common assignment. The proof derives Boolean behavior along the path from the integer equation. Lean 4.33 with [ManinProductEdit](ManinProductEdit/ManinProductEdit.lean).
+<!-- simultaneous-testing-by-unit-moves-with-boolean-selectors:end -->
