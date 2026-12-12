@@ -3597,3 +3597,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- h10-every-number-field-consequences-round-three-index:start -->
 - [H10EveryNumberFieldConsequencesRoundThreeIndex](H10EveryNumberFieldConsequencesRoundThreeIndex/) — Round three: twelve more packages (smooth projective Hasse principle many-one complete in bounded dimension, finite-dimensional algebras dichotomy, group algebras, rotation groups, totally real towers); corrects the ℚ unknown count to 27.
 <!-- h10-every-number-field-consequences-round-three-index:end -->
+
+
+<!-- hilbert-tenth-over-number-fields-lean-from-alpoge-abc-ten-narrow-inputs:start -->
+- [HilbertTenthOverNumberFieldsLeanFromAlpogeAbcTenNarrowInputs](HilbertTenthOverNumberFieldsLeanFromAlpogeAbcTenNarrowInputs/) — Lean: H10 undecidable over every number field from Alpöge's announced abc plus ten narrow named inputs; Rumely, Siegel, Denef, formal groups proved; unpublished dependency removed (partial formalization, supersedes earlier versions)
+<!-- hilbert-tenth-over-number-fields-lean-from-alpoge-abc-ten-narrow-inputs:end -->

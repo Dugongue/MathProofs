@@ -1,0 +1,1 @@
+- [HilbertTenthOverNumberFieldsLeanFromAlpogeAbcTenNarrowInputs](HilbertTenthOverNumberFieldsLeanFromAlpogeAbcTenNarrowInputs/) — Lean: H10 undecidable over every number field from Alpöge's announced abc plus ten narrow named inputs; Rumely, Siegel, Denef, formal groups proved; unpublished dependency removed (partial formalization, supersedes earlier versions)

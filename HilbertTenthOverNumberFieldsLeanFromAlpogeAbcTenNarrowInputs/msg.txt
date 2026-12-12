@@ -1,0 +1,10 @@
+Add HilbertTenthOverNumberFieldsLeanFromAlpogeAbcTenNarrowInputs: Rumely, Siegel, Denef proved
+
+Supersedes the nine-gap version. Proved outright: Rumely (quaternion/Pfister
+route), Siegel four squares, Denef for Z[zeta_3], formal-group bounds, the
+section 3.1 point coding. The every-number-field predicate is formalized from
+arXiv 2611.16130 v1 Definition 3.1, removing the unpublished dependency. Ten
+narrow inputs remain (deepest: v1 Prop 3.14 over Q, and KMM20). Axioms:
+propext, Classical.choice, Quot.sound. Partial formalization.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
