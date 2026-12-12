@@ -5766,3 +5766,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- special-linear-tensor-transport-higher:start -->
 - [Recovering comparisons of hidden triangular cubes of quadratic tensor rank](SpecialLinearTensorTransport/Higher.md) — Deterministic recovery without an oracle for two random families, one with nearly full entropy and another with linear minimum ranks. Informal proof over fixed finite fields. The unrestricted reduction remains open.
 <!-- special-linear-tensor-transport-higher:end -->
+
+
+<!-- special-linear-tensor-transport-invertible:start -->
+- [Full special-linear difficulty with an invertible Koszul map](SpecialLinearTensorTransport/Invertible.md) — Restricted equivalence with matching nonzero Koszul determinants over fixed finite fields of odd characteristic. Informal proof over fixed finite fields. The unrestricted reduction remains open.
+<!-- special-linear-tensor-transport-invertible:end -->
