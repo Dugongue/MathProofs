@@ -4952,3 +4952,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- special-linear-tensor-transport-oneround:start -->
 - [One round sees every minimal slice decomposition](SpecialLinearTensorTransport/OneRound.md) — One list per mode suffices for determinants at logarithmic slice rank. A separate algorithm enumerates minimum tuples in every fixed order. Informal proof over fixed finite fields. The unrestricted reduction remains open.
 <!-- special-linear-tensor-transport-oneround:end -->
+
+
+<!-- proof-commonalgebraicsourcesatseveralprimes:start -->
+- [One algebraic starting point for simultaneous recurrence at several primes](CommonAlgebraicSourcesAtSeveralPrimes/README.md) — Under p-adic Schanuel, decide simultaneous infinite visits with a common algebraic source of unspecified degree and construct arithmetic progressions of hits. Written proof.
+<!-- proof-commonalgebraicsourcesatseveralprimes:end -->
