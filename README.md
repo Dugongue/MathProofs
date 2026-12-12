@@ -5092,3 +5092,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- special-linear-tensor-transport-next:start -->
 - [Quadratic factors of slice determinants and simultaneous tensor determinants](SpecialLinearTensorTransport/Next.md) — A deterministic reduction for division tensors in odd characteristic with an absolute linear or quadratic factor in a mode determinant. Informal proof over fixed finite fields. The unrestricted reduction remains open.
 <!-- special-linear-tensor-transport-next:end -->
+
+
+<!-- proof-truearithmeticinzetareductions:start -->
+- [True arithmetic in every finite-characteristic reduction of the multiple zeta algebra](TrueArithmeticInZetaReductions/README.md) — Assuming the integral basis inputs, each nontrivial reduction interprets arithmetic without parameters, while its fixed-modulus positive existential theory is NP-complete. Written proof.
+<!-- proof-truearithmeticinzetareductions:end -->
