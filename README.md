@@ -5007,3 +5007,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- prescribed-isogenies-on-lines:start -->
 [Prescribing isogenies on families of lines](PrescribedIsogeniesOnLines/README.md) gives an independent-coordinate matching test. Passing it yields solutions in every analytic open for every sufficiently large tuple of cyclic degrees on a representative forest. Effective modular Zilber–Pink supplies the converse and exact closure for unrestricted degrees. The local matrix count and the lower bound for pairs $(t,t+1/2)$ are unconditional. Informal proofs.
 <!-- prescribed-isogenies-on-lines:end -->
+
+
+<!-- rank-two-integer-paths:start -->
+- [Rank two and infinite paths](RankTwoIntegerPaths/README.md) gives a sharp rank threshold for one affine bilinear edge equation. Rank two realizes every effectively closed Baire space subset, while all finite local path counts have the same explicit form. Written proof conditional on real and p-adic logarithmic independence, with unconditional formal-variable results.
+<!-- rank-two-integer-paths:end -->
