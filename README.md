@@ -6864,3 +6864,10 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- tensor-methods-16-20261212:start -->
 - [Undecidability at width two over a three-punctured line](TensorMethodsR16/README.md). Binary partial matrices of rank two can encode integer polynomial systems over the integers with a variable and the inverses of that variable and its complement. Every solution gives exactly six completions. Other notes give an ordered-field bijection, graph strip classifications and four reversible rate matrices. Informal proofs with dependencies stated separately.
 <!-- tensor-methods-16-20261212:end -->
+
+
+<!-- heightsix:start -->
+### Frankl's conjecture through height six after removal of the empty set
+
+[Mathematical proof](Informal/HeightSix.md) · A strict majority theorem via pair closures and a counting inequality in intersection-closed families of rank at most five.
+<!-- heightsix:end -->
