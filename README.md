@@ -5971,3 +5971,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- tensor-geometry-balancedactivation:start -->
 - [Unbounded amplification with equal site dimensions](Mathproof/TensorGeometry/BalancedActivation.lean). For every $M$, Lean constructs a positive sum of paths and its reflection with identical site dimensions and the same standalone rate $r>0$. Their joint shared-label rate exceeds $Mr^2$. The construction uses one balancing block and a placement at $2/5$.
 <!-- tensor-geometry-balancedactivation:end -->
+
+
+<!-- tensor-geometry-arithmeticedgetriangle:start -->
+- [The mixed-product divisor for three singular edge matrices](Mathproof/TensorGeometry/ArithmeticEdgeTriangle.lean). For singular integer $3\times3$ matrices $X,Y,Z$, any common divisor of the 24 mixed products $X_{ij}Y_{jk}Z_{ki}$ divides the product of the three diagonal terms. Lean proves the corresponding three-label copying error at denominator $D>0$ is zero exactly when $q\mid D^2$ and is $1/D^2$ otherwise for modulus $q>1$.
+<!-- tensor-geometry-arithmeticedgetriangle:end -->
