@@ -6566,3 +6566,10 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 
 [Lean proof](Mathproof/ProbeSynthesisRigidity.lean) · For finite sums of positive integer paths, suppose the placement price ratio attains its global maximum at an interior point and is smaller at some other interior point. A finite catalyst realizes a uniform one-copy comparison factor exactly when that factor is strictly greater than the maximum.
 <!-- probesynthesisrigidity:end -->
+
+
+<!-- maninuniversalcomponents:start -->
+### A single graph for every enumerable equivalence relation
+
+[Lean proof](Mathproof/ManinUniversalComponents.lean) · One integer polynomial of degree at most five, with a unique output at each input, works for all recursively enumerable equivalence relations on the natural numbers. For each relation there is an e such that the marked points with indices 2ᵉ(2m + 1) and 2ᵉ(2n + 1) are connected by unit steps exactly when m and n are equivalent. No marked point in this progression connects to another progression of that form.
+<!-- maninuniversalcomponents:end -->
