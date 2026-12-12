@@ -3837,3 +3837,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- toric-motivic-spectra-class-is-hpolynomial:start -->
 - [ToricMotivicSpectraClassIsHPolynomial](ToricMotivicSpectraClassIsHPolynomial/) — Over any qcqs base, the class of a smooth complete toric variety in K0 of compact non-A¹-invariant (equivalently log) motivic spectra is its h-polynomial evaluated at the Lefschetz class, and over characteristic 0 this class determines the h-vector.
 <!-- toric-motivic-spectra-class-is-hpolynomial:end -->
+
+
+<!-- springer-principle-fails-for-smooth-complete-intersections-of-three-or-more-quadrics-over-every-number-field:start -->
+- [SpringerPrincipleFailsForSmoothCompleteIntersectionsOfThreeOrMoreQuadricsOverEveryNumberField](SpringerPrincipleFailsForSmoothCompleteIntersectionsOfThreeOrMoreQuadricsOverEveryNumberField/) — Over every number field, smooth complete intersections of r >= 3 quadrics can have a cubic point and no rational point (even locally), so the Springer boundary for quadrics is exactly two.
+<!-- springer-principle-fails-for-smooth-complete-intersections-of-three-or-more-quadrics-over-every-number-field:end -->

@@ -1,0 +1,5 @@
+Add SpringerPrincipleFailsForSmoothCompleteIntersectionsOfThreeOrMoreQuadricsOverEveryNumberField: Springer boundary for quadric intersections is exactly two
+
+Smooth complete intersections of r >= 3 quadrics in P^n (r+1 <= n <= 2r+2) with a closed point of degree 3 and no K_v-point, over every number field and every finite place; genus-5 curves and degree-8 K3 surfaces of index one without points. Written proof, not independently audited.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
