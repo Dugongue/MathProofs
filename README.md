@@ -3612,3 +3612,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- norm-one-quaternion-groups-and-four-dimensional-rotation-groups-have-undecidable-existential-theory-over-every-number-field:start -->
 - [NormOneQuaternionGroupsAndFourDimensionalRotationGroupsHaveUndecidableExistentialTheoryOverEveryNumberField](NormOneQuaternionGroupsAndFourDimensionalRotationGroupsHaveUndecidableExistentialTheoryOverEveryNumberField/) — A trace-detected conjugacy test, made norm-one by points on a Chatelet surface, interprets the anisotropic plane in SL_1(D): the existential theory of SL_1(D)(K), PSL_1(D)(K), SO(q)(K) for dim 4 with square discriminant, and O(q)(K) for every anisotropic q of dim >= 3 is Sigma^0_1-complete over every number field.
 <!-- norm-one-quaternion-groups-and-four-dimensional-rotation-groups-have-undecidable-existential-theory-over-every-number-field:end -->
+
+
+<!-- unitriangular-groups-over-every-subring-of-anumber-field-have-diophantine-problem-equivalent-to-the-ring:start -->
+- [UnitriangularGroupsOverEverySubringOfANumberFieldHaveDiophantineProblemEquivalentToTheRing](UnitriangularGroupsOverEverySubringOfANumberFieldHaveDiophantineProblemEquivalentToTheRing/) — A double centraliser of elementary unipotents is a Heisenberg group, so DP(U_n(R)), DP(B_n(R)) (n >= 3) and DP(H_{2m+1}(R)) are many-one equivalent to D(R) for every commutative ring R; over every subring of every number field they are Sigma^0_1-hard, and over subrings of Q they realise exactly the degrees of HTP(Z[1/S]).
+<!-- unitriangular-groups-over-every-subring-of-anumber-field-have-diophantine-problem-equivalent-to-the-ring:end -->

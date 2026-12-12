@@ -1,0 +1,5 @@
+Add UnitriangularGroupsOverEverySubringOfANumberFieldHaveDiophantineProblemEquivalentToTheRing: DP(U_n(R)) is equivalent to D(R)
+
+C_{U_n(R)}(u_kn(1), u_1k(1), 3<=k<=n-1) = Heisenberg on indices (1,2,n); commutator interpretation of R by equations; matrix entries give the converse. DP(U_n(R)), DP(B_n(R)) (n>=3), DP(H_{2m+1}(R)) =_m D(R) for every commutative R; Sigma^0_1-hard over every subring of every number field, complete over F and computable subrings; degree of HTP(Z[1/S]) over subrings of Q.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
