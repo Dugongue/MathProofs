@@ -6266,3 +6266,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- special-linear-tensor-transport-twolayers:start -->
 - [Only the first two layers of the dual need small steps](SpecialLinearTensorTransport/TwoLayers.md) — Determinant recovery in characteristic two controlled by the socle and simple types of one cokernel, allowing even linear total deficit. Informal proof over fixed finite fields. The unrestricted reduction remains open.
 <!-- special-linear-tensor-transport-twolayers:end -->
+
+
+<!-- manin-undecidability-from-an-imaginary-quadratic-character:start -->
+- [Manin undecidability from an imaginary quadratic character](ManinImaginaryCharacter/ManinImaginaryCharacter.lean). A unital map from the reduced adjoint center into $\mathbb Z[\sqrt d]$ for any negative integer $d$ suffices for undecidability of integral Manin systems. The map can have a proper image. The proof applies [integer definability](ManinImaginarySystem/ManinImaginarySystem.lean) in that image and pulls the problem back through the quotient and the center compiler. Lean 4.33.
+<!-- manin-undecidability-from-an-imaginary-quadratic-character:end -->
