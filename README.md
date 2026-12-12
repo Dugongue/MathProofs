@@ -5237,3 +5237,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- exact-isogeny-patterns-on-lines:start -->
 Exact isogeny patterns on families of lines are computed by a labelled forest matching condition: after compressing the smallest special closure, every edge set must project to dimension at least its cardinality. Passing patterns are dense in every analytic open with independently prescribed sufficiently large cyclic degrees, and fresh non-CM anchors plus the December 12 effective Zilber–Pink listing remove accidental CM drops and mergers; the theorem is unconditional up to the explicitly stated informal proof, while exact closure and decision are conditional on OpenAI Theorems 1.1 and 1.2, with unspecified CM fields treated as a countable union unless finitely many fields are supplied. [Exact Isogeny Patterns on Families of Lines](ExactIsogenyPatternsOnLines/README.md)
 <!-- exact-isogeny-patterns-on-lines:end -->
+
+
+<!-- fixed-group-mark-kernels-and-manin-extensions:start -->
+[Fixed Group Mark Kernels and Manin Extensions](FixedGroupMarkKernelsAndManinExtensions/README.md) gives an informal, unconditional fixed finite group theorem: the exact least equal degree is an integral mark-kernel minimum, with a Möbius and maximal-normal-quotient lower bound and an explicit Whitehead-product extension realization; effective labelled-prime supply is conditional on the cited Dedekind ERH input, and no Lean verification is claimed.
+<!-- fixed-group-mark-kernels-and-manin-extensions:end -->
