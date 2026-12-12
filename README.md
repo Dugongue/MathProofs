@@ -6081,3 +6081,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- large-agreement-and-disagreement-intervals-for-one-quadratic-image:start -->
 - [Local agreement and disagreement with every computable prediction](ManinRobustIntervals/ManinRobustIntervals.lean). One fixed quadratic image agrees with every recursively enumerable predicate on arbitrarily long multiplicative intervals. For every computable predictor and positive integers $c,p$, each sufficiently late $[n,n^{1+1/p}]$ contains an interval $[b,(c+1)b]$ of complete agreement and another of complete disagreement. This adapts the [robust simulation question](https://github.com/kolinhuang0427/open-math-results/tree/313fcff443d5470f67193aefae7e4f8baecf1ca0/targets/fortnow-1012.2034-linear-robust-simulations) to [ManinUniversalLine](ManinUniversalLine/ManinUniversalLine.lean). Lean 4.33.
 <!-- large-agreement-and-disagreement-intervals-for-one-quadratic-image:end -->
+
+
+<!-- special-linear-tensor-transport-derivative:start -->
+- [Comparison search over all finite fields by an alternating form on endomorphisms](SpecialLinearTensorTransport/Derivative.md) — Always-correct comparison and counting without an oracle in expected polynomial time for independent-entry rectangular models with specified parity conditions. Informal proof over fixed finite fields. The unrestricted reduction remains open.
+<!-- special-linear-tensor-transport-derivative:end -->
