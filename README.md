@@ -4887,3 +4887,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- proof-commutingsemisimplehyperplanereachability:start -->
 - [Sharp word length for commuting semisimple hyperplane reachability](CommutingSemisimpleHyperplaneReachability/README.md) — In fixed matrix dimension, truncated Vojta gives sharp shortest-word bounds and a polynomial-time search at bounded projective rank. The lower constructions are unconditional. Written proof.
 <!-- proof-commutingsemisimplehyperplanereachability:end -->
+
+
+<!-- proof-logarithmicweightzetacircuitidentity:start -->
+- [Polynomial identity testing with logarithmic-weight zeta values](LogarithmicWeightZetaCircuitIdentity/README.md) — Assuming the Hoffman basis and confluence results, equality of monotone circuits with multiple zeta constants of logarithmic weight is equivalent to polynomial identity testing. Written proof.
+<!-- proof-logarithmicweightzetacircuitidentity:end -->
