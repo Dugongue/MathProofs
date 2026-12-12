@@ -6151,3 +6151,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- integrality-from-two-pell-equations-and-three-auxiliary-constraints:start -->
 - [An integrality test in imaginary quadratic orders](ManinImaginaryPell/ManinImaginaryPell.lean). In $\mathbb Z[\sqrt d]$ for every negative integer $d$, both coordinates of any solution to $X^2-3Y^2=1$ lie in $\mathbb Z$. Two such equations and three auxiliary constraints force a designated element to lie in $\mathbb Z$. This proves the soundness direction of a Diophantine test used in the Manin program. Lean 4.33.
 <!-- integrality-from-two-pell-equations-and-three-auxiliary-constraints:end -->
+
+
+<!-- tensor-geometry-extremalaffine:start -->
+- [Tricolored matchings in group extensions with elementary abelian kernel](Mathproof/TensorGeometry/ExtremalAffine.lean). For a group with quotient of order $r$ and kernel isomorphic to the additive group of $\mathbb F_2^m$, Lean proves $4^m N^3\le (r 3^m)^3$ for every tricolored multiplicative matching of size $N$, including nonsplit extensions.
+<!-- tensor-geometry-extremalaffine:end -->
