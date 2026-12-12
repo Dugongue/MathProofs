@@ -4517,3 +4517,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- special-linear-tensor-transport-geometry:start -->
 - [Projective correspondences for tensor determinants](SpecialLinearTensorTransport/Geometry.md) — Combining several Frobenius shifts reduces simultaneous determinant recovery to ordinary TI on a class with two-dimensional label factors. Informal proof over fixed finite fields. The unrestricted reduction remains open.
 <!-- special-linear-tensor-transport-geometry:end -->
+
+
+<!-- special-linear-tensor-transport-solvable:start -->
+- [Tensor determinants under solvable matrix group covers](SpecialLinearTensorTransport/Solvable.md) — A deterministic TI oracle algorithm handles given solvable matrix covers without a bound on their prime divisors. Informal proof over fixed finite fields. The unrestricted reduction remains open.
+<!-- special-linear-tensor-transport-solvable:end -->
