@@ -4917,3 +4917,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- proof-padicfrequencieswithjordanblocks:start -->
 - [Exact p-adic visit frequencies with Jordan blocks and arbitrary unit rank](PadicFrequenciesWithJordanBlocks/README.md) — Logarithmic discrepancy and rational frequencies hold unconditionally for split matrices at odd primes. Under p-adic Schanuel the full frequency set is computable and an optimum may require a transcendental witness. Written proof.
 <!-- proof-padicfrequencieswithjordanblocks:end -->
+
+
+<!-- proof-commutingthreebythreehyperplanereachability:start -->
+- [Commuting three by three hyperplane reachability](CommutingThreeByThreeHyperplaneReachability/README.md) — Under a binary form height inequality, the problem is NP-complete with doubly exponential shortest words. Two fixed matrices already force this length unconditionally. Written proof.
+<!-- proof-commutingthreebythreehyperplanereachability:end -->
