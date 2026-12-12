@@ -1,0 +1,1 @@
+Add ArtinGroupsContainingAnA3OrB3ParabolicHaveUndecidableSubgroupMembership: spherical Artin membership classified up to H3

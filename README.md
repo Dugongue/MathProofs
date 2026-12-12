@@ -4217,3 +4217,8 @@ IteratedCountingQuestionsOnOneFixedObjectRealiseEveryArithmeticalSet: normal for
 <!-- fixed-object-universality-extensions-index:start -->
 FixedObjectUniversalityExtensionsIndex: index of 15 packages extending fixed-object universality
 <!-- fixed-object-universality-extensions-index:end -->
+
+
+<!-- artin-groups-containing-an-a3-or-b3-parabolic-have-undecidable-subgroup-membership:start -->
+ArtinGroupsContainingAnA3OrB3ParabolicHaveUndecidableSubgroupMembership: induced A3/B3 => undecidable subgroup membership and co-c.e. free generation; spherical Artin classification with only A(H3) x Z^k open; sphere braid groups iff n<=4; Burau(B4) faithful => GL3(Z[t,1/t]) undecidable
+<!-- artin-groups-containing-an-a3-or-b3-parabolic-have-undecidable-subgroup-membership:end -->
