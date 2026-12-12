@@ -4227,3 +4227,8 @@ ArtinGroupsContainingAnA3OrB3ParabolicHaveUndecidableSubgroupMembership: induced
 <!-- one-fixed-diophantine-equation-has-polynomial-time-canonical-solutions-iff-pequals-np:start -->
 OneFixedDiophantineEquationHasPolynomialTimeCanonicalSolutionsIffPEqualsNP: one explicit integer equation whose canonical solutions are in FP iff P=NP, NPSV iff NP=coNP, Las Vegas iff NP=ZPP; index sets on the fixed NP object decide P vs NP by arithmetical level
 <!-- one-fixed-diophantine-equation-has-polynomial-time-canonical-solutions-iff-pequals-np:end -->
+
+
+<!-- every-affine-scheme-is-the-scheme-of-affine-lines-on-asmooth-affine-hypersurface:start -->
+EveryAffineSchemeIsTheSchemeOfAffineLinesOnASmoothAffineHypersurface: every affine scheme (and every W minus V(g1,g2)) is the scheme of affine lines of a smooth affine hypersurface; transfers affine isomorphism undecidability, the sandwich theorem and fixed-object universality to lines
+<!-- every-affine-scheme-is-the-scheme-of-affine-lines-on-asmooth-affine-hypersurface:end -->

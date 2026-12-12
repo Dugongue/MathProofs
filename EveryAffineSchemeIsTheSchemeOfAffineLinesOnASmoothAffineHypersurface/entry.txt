@@ -1,0 +1,1 @@
+EveryAffineSchemeIsTheSchemeOfAffineLinesOnASmoothAffineHypersurface: every affine scheme (and every W minus V(g1,g2)) is the scheme of affine lines of a smooth affine hypersurface; transfers affine isomorphism undecidability, the sandwich theorem and fixed-object universality to lines
