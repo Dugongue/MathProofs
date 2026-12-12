@@ -1,0 +1,9 @@
+Add DiophantineWitnessVarietiesForTheIntegersAreNotUnirationalAndSurfaceCounterexamplesToMazurAreConfined: witness varieties are not unirational; Mazur surfaces confined
+
+Archimedean continuity (Z closed discrete) plus subanalytic finiteness: witness
+components of Diophantine definitions of infinite subsets of Z are not dominated by
+P^m x A; Mazur holds for surfaces with non-dense points (Bombieri-Lang), K-rational,
+E x P^1 and abelian types; the union form of Bombieri-Lang holds for curves,
+unirational varieties and the same surfaces.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

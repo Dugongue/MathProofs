@@ -3582,3 +3582,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- group-algebras-enveloping-algebras-and-weyl-algebras-over-every-number-field-have-undecidable-equations:start -->
 - [GroupAlgebrasEnvelopingAlgebrasAndWeylAlgebrasOverEveryNumberFieldHaveUndecidableEquations](GroupAlgebrasEnvelopingAlgebrasAndWeylAlgebrasOverEveryNumberFieldHaveUndecidableEquations/) — Over every number field K, D(A) is Sigma^0_1-hard for every augmented K-algebra (K[G] for every group G, every enveloping algebra U(g), Hopf algebras), every finitely generated algebra with a finite-dimensional representation, and every finitely generated algebra whose centre maps to a number field (Weyl algebras, quantum tori; A_1(K) even constant-free); Witt rings with a real place are Sigma^0_1-complete and Br(K) has decidable existential theory.
 <!-- group-algebras-enveloping-algebras-and-weyl-algebras-over-every-number-field-have-undecidable-equations:end -->
+
+
+<!-- diophantine-witness-varieties-for-the-integers-are-not-unirational-and-surface-counterexamples-to-mazur-are-confined:start -->
+- [DiophantineWitnessVarietiesForTheIntegersAreNotUnirationalAndSurfaceCounterexamplesToMazurAreConfined](DiophantineWitnessVarietiesForTheIntegersAreNotUnirationalAndSurfaceCounterexamplesToMazurAreConfined/) — Witness components of any Diophantine definition of an infinite set of integers over any number field are never dominated by P^m x A (so never unirational or rational); surface counterexamples to Mazur and to the Bombieri-Lang union form are confined to four classes.
+<!-- diophantine-witness-varieties-for-the-integers-are-not-unirational-and-surface-counterexamples-to-mazur-are-confined:end -->
