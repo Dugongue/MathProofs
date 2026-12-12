@@ -4297,3 +4297,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- projective-operator-tensor-determinants:start -->
 - [Special-linear tensor isomorphism from projective endomorphisms](ProjectiveOperatorTensorDeterminants/Proof.md) — Informal proofs over fixed finite fields. Constructive determinant recovery on a class containing strongly rigid cubes with high rational slice ranks, and polynomial-time decision for matched projective matrix bases and a class of block triangular tensors. The unrestricted reduction remains open.
 <!-- projective-operator-tensor-determinants:end -->
+
+
+<!-- tensor-determinants-with-restricted-labels:start -->
+- [Simultaneous determinants in tensor isomorphism](TensorDeterminantsWithRestrictedLabels/README.md) — Informal polynomial-time algorithms over fixed finite fields for commutative and triangular label actions, constructions of rigid trace tensors with high geometric slice rank, and a one-query reduction for movable blocks. The unrestricted special-linear reduction remains open.
+<!-- tensor-determinants-with-restricted-labels:end -->
