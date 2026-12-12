@@ -4067,3 +4067,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- hilbert-tenth-over-number-fields-lean-round-seven-deep-inputs-split:start -->
 - [HilbertTenthOverNumberFieldsLeanRoundSevenDeepInputsSplit](HilbertTenthOverNumberFieldsLeanRoundSevenDeepInputsSplit/) — Lean: H10 undecidable over every number field from Alpöge's announced abc; deep inputs split into literature sources (Gross–Zagier, TYZ, Birch–Stephens, KMM relative Szemerédi/GY/majorant, five preprint lemmas); prime triples, KMM Prop 8.17/Thm 2.11/Prop 7.8, Mordell–Weil now proved (partial formalization, supersedes earlier versions)
 <!-- hilbert-tenth-over-number-fields-lean-round-seven-deep-inputs-split:end -->
+
+
+<!-- rational-lines-on-smooth-hypersurfaces-are-many-one-complete-over-every-number-field-in-afixed-projective-space:start -->
+RationalLinesOnSmoothHypersurfacesAreManyOneCompleteOverEveryNumberFieldInAFixedProjectiveSpace: K-lines on smooth hypersurfaces and complete intersections are many-one Sigma01-complete over every number field in P^{2n_K+7}, with smooth everywhere locally soluble Fano schemes
+<!-- rational-lines-on-smooth-hypersurfaces-are-many-one-complete-over-every-number-field-in-afixed-projective-space:end -->

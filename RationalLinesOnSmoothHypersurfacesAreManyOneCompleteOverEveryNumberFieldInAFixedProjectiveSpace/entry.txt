@@ -1,0 +1,1 @@
+RationalLinesOnSmoothHypersurfacesAreManyOneCompleteOverEveryNumberFieldInAFixedProjectiveSpace: K-lines on smooth hypersurfaces and complete intersections are many-one Sigma01-complete over every number field in P^{2n_K+7}, with smooth everywhere locally soluble Fano schemes
