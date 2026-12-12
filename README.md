@@ -5192,3 +5192,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- special-linear-tensor-transport-hiddensupport:start -->
 - [Detecting hidden matrix supports inside larger tensor slices](SpecialLinearTensorTransport/HiddenSupport.md) — Formal minors and idealizers expose coordinate subspaces even with some dense perturbations of quadratic dimension. Informal proof over fixed finite fields. The unrestricted reduction remains open.
 <!-- special-linear-tensor-transport-hiddensupport:end -->
+
+
+<!-- special-linear-tensor-transport-liftquadratic:start -->
+- [Lifting a quadratic refinement in characteristic two](SpecialLinearTensorTransport/LiftQuadratic.lean) — An isometry preserving the refinement modulo the first ideal lifts through a nilpotent filtration with unchanged residue. Lean verification covers the lifting lemma. The unrestricted tensor reduction remains open.
+<!-- special-linear-tensor-transport-liftquadratic:end -->
