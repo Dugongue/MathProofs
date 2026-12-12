@@ -5032,3 +5032,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- proof-quadraticthresholdforpowerfulzerosums:start -->
 - [A quadratic threshold for powerful zero sums](QuadraticThresholdForPowerfulZeroSums/README.md) — An orbifold cotangent calculation gives an unconditional geometric bound. Effective Vojta then lists powerful primitive zero sums under a reciprocal exponent threshold of one over n minus two. Written proof.
 <!-- proof-quadraticthresholdforpowerfulzerosums:end -->
+
+
+<!-- proof-simpleprimedivisorsandeffectivehadamardquotients:start -->
+- [Simple prime divisors and effective Hadamard quotients](SimplePrimeDivisorsAndEffectiveHadamardQuotients/README.md) — Under effective truncated Vojta, compute an ultimately periodic integrality set for a recurrence quotient with simple denominator, including ties among dominant roots. Written proof.
+<!-- proof-simpleprimedivisorsandeffectivehadamardquotients:end -->
