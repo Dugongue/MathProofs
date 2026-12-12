@@ -5861,3 +5861,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- tensor-geometry-extremalamplification:start -->
 - [An exponential bound for three-party additive equality tests](Mathproof/TensorGeometry/ExtremalAmplification.lean). If $n$ additive tests over a field identify equality of $N$ labels at three sites, Lean proves $4^n N^3\le 27^n$. Tensor powers remove the constant factor, and the result applies to binary tricolored sum-free sets.
 <!-- tensor-geometry-extremalamplification:end -->
+
+
+<!-- tensor-geometry-pathcapacity:start -->
+- [The exact asymptotic capacity of a finite sum of paths](Mathproof/TensorGeometry/PathCapacity.lean). For positive dimensions $a_i,b_i$, Lean proves the optimal shared-label counts in expanded powers satisfy $\lim_{n\to\infty} Q_n^{1/n}=\min_{0\le t\le1}\sum_i a_i^t b_i^{1-t}$. The proof covers endpoint minimizers.
+<!-- tensor-geometry-pathcapacity:end -->
