@@ -4387,3 +4387,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- manin-ganz-projective-morphisms:start -->
 - [Manin–Ganz · Projective morphisms, iteration and isomorphism](ManinGanzProjectiveMorphisms/README.md). Research drafts on nonconstant maps, iterated endomorphisms, retractions, graph avoidance and isomorphism of split projective bundles.
 <!-- manin-ganz-projective-morphisms:end -->
+
+
+<!-- matrix-multiplication-unit-targets-and-tensor-isomorphism:start -->
+- [Matrix multiplication, unit targets and tensor isomorphism](MatrixMultiplicationUnitTargetsAndTensorIsomorphism/README.md). Six research drafts cover fixed-target restriction, rational curve subrank, integral tensors with two binary sides, linear proof degree, finite-field transport and integral cubes.
+<!-- matrix-multiplication-unit-targets-and-tensor-isomorphism:end -->
