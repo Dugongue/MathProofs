@@ -7,12 +7,14 @@ This index continues [H10EveryNumberFieldConsequencesIndex](../H10EveryNumberFie
 
 Status: written proofs, not independently audited.
 
+**Correction (see [H10EveryNumberFieldConsequencesRoundThreeIndex](../H10EveryNumberFieldConsequencesRoundThreeIndex/)).** The 22-unknown count for ℚ uses the external 3k+8 selector, whose premises are not implied by the confirmed statements. Unconditionally, HTP_27(ℚ) is Σ⁰₁-complete; any count below derived from 22 (and the other quadratic-field counts built with the same selector) is conditional on those premises.
+
 ## Packages
 
 | Area | Package | Headline |
 |---|---|---|
 | Logic | [DiophantineSetsOverSubringsOfNumberFieldsAreEnumerableFromTheRing](../DiophantineSetsOverSubringsOfNumberFieldsAreEnumerableFromTheRing/) | Matiyasevich's theorem over every subring R of a number field: a set X ⊆ ℕ is Diophantine over R iff X ≤_e R. HTP(O_{F,S}) is computably isomorphic to the enumeration jump of S, uniformly in S. The H10 degrees of these subrings are exactly the degrees ≥ 0′. |
-| Logic | [OneEquationIndependentOverEverySubringOfANumberField](../OneEquationIndependentOverEverySubringOfANumberField/) | For each number field F, one integer polynomial has no zero over any subring of F, yet T cannot prove this for any c.e. subring. Unknown counts: ℚ 22, ℚ(i) 54. |
+| Logic | [OneEquationIndependentOverEverySubringOfANumberField](../OneEquationIndependentOverEverySubringOfANumberField/) | For each number field F, one integer polynomial has no zero over any subring of F, yet T cannot prove this for any c.e. subring. Unknown counts: ℚ 27 unconditionally (22 with the external 3k+8 selector premises), ℚ(i) 54 with the same caveat. |
 | Complexity | [NPEqualsDOverNumberFieldsIsOneQuestionAboutShortDefinitionsOfTheIntegers](../NPEqualsDOverNumberFieldsIsOneQuestionAboutShortDefinitionsOfTheIntegers/) | NP = D over F or O_{F,S} holds iff ℤ has a Diophantine definition with short witnesses there. NP = D over any number field implies NP = D over ℚ. |
 | Fields | [NumberFieldCoresCharacteriseDiophantineIntegersInCharacteristicZeroFields](../NumberFieldCoresCharacteriseDiophantineIntegersInCharacteristicZeroFields/) | ℤ is Diophantine in L iff L has a Diophantine subset of a number field that meets ℕ in positive density. Large fields have no such subset. |
 | Fields | [NonBigGaloisAlgebraicFieldsRealiseTheFirstOrderTopInEveryTuringDegree](../NonBigGaloisAlgebraicFieldsRealiseTheFirstOrderTopInEveryTuringDegree/) | Every Turing degree d is deg Root(L) for an algebraic field L with Th(L) of degree d^(ω). This settles the first-order "top" question; the existential version is open. |
