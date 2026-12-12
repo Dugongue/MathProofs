@@ -5786,3 +5786,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- special-linear-tensor-transport-membership:start -->
 - [Fourier tests for hidden subspaces at high contraction rank](SpecialLinearTensorTransport/Membership.md) — Randomized comparison without an oracle for hidden alternating slices with logarithmically many general slices, and image tests for arbitrary tensors. Informal proof over fixed finite fields. The unrestricted reduction remains open.
 <!-- special-linear-tensor-transport-membership:end -->
+
+
+<!-- special-linear-tensor-transport-stable:start -->
+- [Recovering a hidden flag when no proper nonzero tight subspace survives](SpecialLinearTensorTransport/Stable.md) — One ordinary TI decision suffices for two high-rank random models with unrestricted extra matrices and strict geometric expansion. Informal proof over fixed finite fields. The unrestricted reduction remains open.
+<!-- special-linear-tensor-transport-stable:end -->
