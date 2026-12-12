@@ -4782,3 +4782,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- proof-ramifiedtensornetworksavings:start -->
 - [Tensor savings over algebraic residue fields and ramified extensions](RamifiedTensorNetworkSavings/README.md) — Adelic tensor comparison bounds the product of primes allowing cheaper networks over algebraic closures, with fractional precision for degenerations. Conditional written proof.
 <!-- proof-ramifiedtensornetworksavings:end -->
+
+
+<!-- proof-projectivepathperiodideals:start -->
+- [Computing all polynomial relations among projective path periods in degree one](ProjectivePathPeriodIdeals/README.md) — Conditional on period orbit, Mumford–Tate and mixed Tate inputs, compute the ideal for relative periods together with logarithms and odd zeta values. Written proof.
+<!-- proof-projectivepathperiodideals:end -->
