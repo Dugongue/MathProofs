@@ -4117,3 +4117,8 @@ ComplexityOfDetectingLinesOnSmoothHypersurfacesOverTheComplexNumbers: deciding c
 <!-- extremal-genus-hilbert-schemes-of-curves-on-smooth-hypersurfaces-are-independent:start -->
 ExtremalGenusHilbertSchemesOfCurvesOnSmoothHypersurfacesAreIndependent: only the minimal-chi level of each Hilbert scheme of curves on a smooth hypersurface can be prescribed; at that level strictly superadditive genus profiles (e.g. plane curves of every degree) are realised independently
 <!-- extremal-genus-hilbert-schemes-of-curves-on-smooth-hypersurfaces-are-independent:end -->
+
+
+<!-- line-scheme-universality-over-finite-fields:start -->
+LineSchemeUniversalityOverFiniteFields: Every projective scheme over F_q is the scheme of lines of a smooth hypersurface (and smooth complete intersections) over F_q, via a coefficient-window sieve plus Wutz-Bertini; prescribed good reduction over Dedekind bases; no smooth models over Spec Z in dimension <= 3.
+<!-- line-scheme-universality-over-finite-fields:end -->

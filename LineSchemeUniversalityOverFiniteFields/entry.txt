@@ -1,0 +1,1 @@
+LineSchemeUniversalityOverFiniteFields: Every projective scheme over F_q is the scheme of lines of a smooth hypersurface (and smooth complete intersections) over F_q, via a coefficient-window sieve plus Wutz-Bertini; prescribed good reduction over Dedekind bases; no smooth models over Spec Z in dimension <= 3.

@@ -1,0 +1,5 @@
+Add LineSchemeUniversalityOverFiniteFields: every projective scheme over F_q is a Fano scheme of lines over F_q
+
+Finite-field version of Hexagon 2612.00619 Thm 2.1 for hypersurfaces and complete intersections,
+with density c_S; Dedekind-base realisation with good reduction at prescribed primes;
+Spec Z obstruction in dimension <= 3. Written proof, not independently audited.
