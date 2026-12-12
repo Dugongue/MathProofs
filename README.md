@@ -3692,3 +3692,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- h10-every-number-field-decidability-atlas:start -->
 - [H10EveryNumberFieldDecidabilityAtlas](H10EveryNumberFieldDecidabilityAtlas/) — One table placing 69 decision problems (fields, rings, logic, counts, varieties, groups, algebras, Manin/BLIN) by status over every number field, with the settling package and what is left; consistency-checked.
 <!-- h10-every-number-field-decidability-atlas:end -->
+
+
+<!-- points-of-prime-degree-are-undecidable-and-divisibility-cofinal-degree-sets-are-decidable:start -->
+- [PointsOfPrimeDegreeAreUndecidableAndDivisibilityCofinalDegreeSetsAreDecidable](PointsOfPrimeDegreeAreUndecidableAndDivisibilityCofinalDegreeSetsAreDecidable/) — Over every number field, closed points with degree in S are Sigma01-hard when S has a divisibility-maximal element (prime degree, odd prime degree) and decidable when every integer has infinitely many multiples in S; odd degree is the open middle case.
+<!-- points-of-prime-degree-are-undecidable-and-divisibility-cofinal-degree-sets-are-decidable:end -->

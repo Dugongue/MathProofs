@@ -1,0 +1,9 @@
+Add PointsOfPrimeDegreeAreUndecidableAndDivisibilityCofinalDegreeSetsAreDecidable: prime-degree points are Sigma01-complete
+
+Forcing one degree-d field L with a root of its minimal polynomial reduces H10(L) to
+"closed point of degree in S" whenever d is divisibility-maximal in S: prime, odd prime and
+{1} u primes degrees are undecidable over every number field. If S is cofinal for divisibility
+the problem is decidable (positive-dimensional varieties have points of all large multiples
+of a degree). Odd degree and degree prime to p remain open.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
