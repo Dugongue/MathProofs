@@ -6211,3 +6211,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- failure-of-compressed-rank-one-tests-on-kronecker-pencils:start -->
 - [Separating two Manin criteria on Kronecker pencils](ManinPencilSeparation/ManinPencilSeparation.lean). Every adjoint acts on the right by a scalar. In width at least two no adjoint compression has a rank-one scalar output. These pencils nevertheless have undecidable integral system problems by [restriction to an output subgroup](ManinOutputRestriction/ManinOutputRestriction.lean). Lean 4.33.
 <!-- failure-of-compressed-rank-one-tests-on-kronecker-pencils:end -->
+
+
+<!-- special-linear-tensor-transport-seeds:start -->
+- [Small matrix tuples inside large local multiplication tensors](SpecialLinearTensorTransport/Seeds.md) — Deterministic comparison and exact counts using small matrix tuples and a propagation to all higher layers of a local algebra. Informal proof over fixed finite fields. The unrestricted reduction remains open.
+<!-- special-linear-tensor-transport-seeds:end -->
