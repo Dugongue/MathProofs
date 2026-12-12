@@ -5137,3 +5137,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- proof-secondorderarithmeticinhurwitzseries:start -->
 - [Second-order arithmetic in Hurwitz series and completed zeta algebras](SecondOrderArithmeticInHurwitzSeries/README.md) — Integral Hurwitz series and their analytic germs interpret full second-order arithmetic without parameters. The same holds conditionally for the completed multiple zeta algebra. Written proof.
 <!-- proof-secondorderarithmeticinhurwitzseries:end -->
+
+
+<!-- proof-effectivemordelllangforrationalliftsthroughfinitemaps:start -->
+- [Effective Mordell–Lang for rational lifts through finite maps](EffectiveMordellLangForRationalLiftsThroughFiniteMaps/README.md) — Under effective truncated Vojta, compute the lattice cosets where a specified semiabelian orbit admits a rational lift through a finite map. Written proof.
+<!-- proof-effectivemordelllangforrationalliftsthroughfinitemaps:end -->
