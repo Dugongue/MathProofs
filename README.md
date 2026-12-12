@@ -4237,3 +4237,8 @@ EveryAffineSchemeIsTheSchemeOfAffineLinesOnASmoothAffineHypersurface: every affi
 <!-- extension-into-aspherical-targets-is-not-determined-by-homology-cobordism-type:start -->
 ExtensionIntoAsphericalTargetsIsNotDeterminedByHomologyCobordismType: EXT(K(G,1)) = DP(G); every non-toral nilmanifold strongly universal on one fixed 2-dim pair; hyperbolic/RAAG targets decidable; Heisenberg vs homology-cobordant hyperbolic 3-manifold opposite; Conf_4 lifting undecidable, no central commutators in B_4
 <!-- extension-into-aspherical-targets-is-not-determined-by-homology-cobordism-type:end -->
+
+
+<!-- fixed-objects-over-local-fields-have-polynomial-time-sections-so-universality-is-global:start -->
+FixedObjectsOverLocalFieldsHavePolynomialTimeSectionsSoUniversalityIsGlobal: sections of a fixed object are finite/cofinite over C and R, in P but possibly non-automatic over Q_p; universality lives only over Z and Q
+<!-- fixed-objects-over-local-fields-have-polynomial-time-sections-so-universality-is-global:end -->

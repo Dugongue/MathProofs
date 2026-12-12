@@ -1,0 +1,1 @@
+FixedObjectsOverLocalFieldsHavePolynomialTimeSectionsSoUniversalityIsGlobal: sections of a fixed object are finite/cofinite over C and R, in P but possibly non-automatic over Q_p; universality lives only over Z and Q
