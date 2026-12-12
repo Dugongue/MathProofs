@@ -6852,3 +6852,10 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- tensor-methods-15-20261212:start -->
 - [Doubly exponential bit length at width two](TensorMethodsR15/README.md). Over the dyadic rationals and the golden-ratio order, binary prescriptions can force doubly exponential expanded bit length via divisibility on unit exponents. Other notes classify strip periodicity, compute entropy derivative dimensions and treat measurable Markov controls. Informal proofs with dependencies stated separately.
 <!-- tensor-methods-15-20261212:end -->
+
+
+<!-- criticalcayleygraphs:start -->
+### Hamilton cycles of critical edges in four-chromatic Cayley graphs
+
+[Mathematical proof](Informal/CriticalCayleyGraphs.md) · A classification for conjugation-invariant connection sets in degree at least five excludes all six-regular circulants from the Skottová–Steiner question.
+<!-- criticalcayleygraphs:end -->
