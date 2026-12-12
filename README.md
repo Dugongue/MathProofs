@@ -5082,3 +5082,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- proof-iteratedbassnilgroupsofintegralmultiplezetavalues:start -->
 - [Iterated degree-zero Bass Nil groups of the integral multiple zeta algebra](IteratedBassNilGroupsOfIntegralMultipleZetaValues/README.md) — Under the Hoffman and confluence assumptions, compute each iterated kernel and classify stable projectives over finite polynomial extensions by rank and determinant. Written proof.
 <!-- proof-iteratedbassnilgroupsofintegralmultiplezetavalues:end -->
+
+
+<!-- proof-commonpowerexponentswithpresburgerandpadicobservations:start -->
+- [Common power exponents for exponential sums](CommonPowerExponentsWithPresburgerAndPadicObservations/README.md) — Under effective Vojta, the possible common exponents form an effectively ultimately periodic set. Optional p-adic observations use full p-adic Schanuel. Written proof.
+<!-- proof-commonpowerexponentswithpresburgerandpadicobservations:end -->
