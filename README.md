@@ -6399,3 +6399,10 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 
 [Lean proof](Mathproof/MatchingSynthesisCut.lean) · Take all elements with at least as many successors as predecessors. This set is downward closed, and at least half of all comparable pairs have exactly one endpoint in it.
 <!-- matchingsynthesiscut:end -->
+
+
+<!-- maninsquareagreement:start -->
+### Simultaneous agreement on square intervals
+
+[Lean proof](Mathproof/ManinSquareAgreement.lean) · A fixed cubic component and a fixed quadratic image agree on a marked ray. Given any uniformly recursively enumerable sequence of predicates, each predicate agrees with both at the actual indices in its own disjoint set of square intervals. For an assigned power of two D, the set contains exactly D n² + n positions below (D n)² for every n. Squeezing between consecutive cutoffs gives density 1/D.
+<!-- maninsquareagreement:end -->
