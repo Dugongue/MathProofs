@@ -5132,3 +5132,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- proof-negativektheoryofintegralmultiplezetavalues:start -->
 - [Negative K-theory of the integral multiple zeta algebra](NegativeKTheoryOfIntegralMultipleZetaValues/README.md) — Under the Hoffman and confluence inputs, negative K-groups vanish for all finite polynomial and Laurent polynomial extensions. Written proof.
 <!-- proof-negativektheoryofintegralmultiplezetavalues:end -->
+
+
+<!-- proof-secondorderarithmeticinhurwitzseries:start -->
+- [Second-order arithmetic in Hurwitz series and completed zeta algebras](SecondOrderArithmeticInHurwitzSeries/README.md) — Integral Hurwitz series and their analytic germs interpret full second-order arithmetic without parameters. The same holds conditionally for the completed multiple zeta algebra. Written proof.
+<!-- proof-secondorderarithmeticinhurwitzseries:end -->
