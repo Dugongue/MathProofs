@@ -5497,3 +5497,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- special-linear-tensor-transport-largemodules:start -->
 - [Two unrestricted modules and small quotient actions](SpecialLinearTensorTransport/LargeModules.md) — Small corners control the label action even with other large summands. A second result treats affine constraints on quotient maps. Informal proof over fixed finite fields. The unrestricted reduction remains open.
 <!-- special-linear-tensor-transport-largemodules:end -->
+
+
+<!-- proof-finiteprogressionsrecovermaximalabeliantranslates:start -->
+- [Finite progressions recover maximal abelian translates](FiniteProgressionsRecoverMaximalAbelianTranslates/README.md) — A uniform geometric test recovers all maximal directions through a point. Under effective truncated Vojta the numbers of rational points failing the test have computable uniform bounds. Written proof.
+<!-- proof-finiteprogressionsrecovermaximalabeliantranslates:end -->
