@@ -6116,3 +6116,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- marked-degree-spectra-for-symmetric-integral-triple-products:start -->
 - [Symmetric triple products for the marked cone](ManinTripleProduct/ManinTripleProduct.lean). A bilinear system on a lattice gives an integral symmetric trilinear form on the lattice plus the dual of its output. All values are divisible by six, and the proof checks both congruences used in the [six-dimensional construction](ManinExtensionProgram/SharpSixRetractions.md). Projection of the square-zero classes gives precisely the solutions of the system. For one fixed form this yields the universal marked degree spectrum. Lean 4.33 with [ManinFixedMarks](ManinFixedMarks/ManinFixedMarks.lean) and [ManinUniversalLine](ManinUniversalLine/ManinUniversalLine.lean).
 <!-- marked-degree-spectra-for-symmetric-integral-triple-products:end -->
+
+
+<!-- manin-undecidability-by-restriction-to-an-output-subgroup:start -->
+- [Restricting a tensor by an output subgroup](ManinOutputRestriction/ManinOutputRestriction.lean). Restrict the left input to vectors whose image lies in a chosen subgroup for every right input. A rank-one scalar projection on this restriction gives an integer character and undecidability for the original Manin system problem. The proof covers weighted partial dot products with an extra output detecting the omitted coordinate, including rectangular Kronecker pencils of every positive width. Lean 4.33 with [ManinScalarSlice](ManinScalarSlice/ManinScalarSlice.lean).
+<!-- manin-undecidability-by-restriction-to-an-output-subgroup:end -->
