@@ -1,0 +1,10 @@
+Add HilbertTenthOverNumberFieldsLeanRoundFourFinerInputs: Dedekind-Kummer, Lemma 3.10 CRT proved
+
+Supersedes the ten-narrow-inputs version. Proved: Dedekind-Kummer splitting,
+the class-group/CRT step of Lemma 3.10, the local core of Lemma A.3, Lemma
+3.6(1), the analytic Chebotarev step, the logical clauses of Definition 3.11,
+finite generation and pi-torsion for Lemma 3.3. Ten finer named inputs remain;
+the deep ones are v1 Prop 3.14 (Gross-Zagier), KMM20 and the Selmer count.
+Axioms: propext, Classical.choice, Quot.sound. Partial formalization.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

@@ -1,0 +1,1 @@
+- [HilbertTenthOverNumberFieldsLeanRoundFourFinerInputs](HilbertTenthOverNumberFieldsLeanRoundFourFinerInputs/) — Lean: H10 undecidable over every number field from Alpöge's announced abc plus ten finer named inputs; Dedekind–Kummer, Lemma 3.10 CRT, Lemma 3.6(1), analytic Chebotarev now proved (partial formalization, supersedes earlier versions)

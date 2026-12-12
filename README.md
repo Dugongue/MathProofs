@@ -3662,3 +3662,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- rational-points-on-geometrically-integral-projective-hypersurfaces-are-many-one-complete-over-every-number-field:start -->
 - [RationalPointsOnGeometricallyIntegralProjectiveHypersurfacesAreManyOneCompleteOverEveryNumberField](RationalPointsOnGeometricallyIntegralProjectiveHypersurfacesAreManyOneCompleteOverEveryNumberField/) — Over every number field K, K-points and the Hasse principle on geometrically integral projective hypersurfaces in P^(2n_K+5) are many-one Sigma01-complete (p-adic confinement plus Bertini); local confinement can never give smooth hypersurfaces, so Poonen's question (iii) stays open.
 <!-- rational-points-on-geometrically-integral-projective-hypersurfaces-are-many-one-complete-over-every-number-field:end -->
+
+
+<!-- hilbert-tenth-over-number-fields-lean-round-four-finer-inputs:start -->
+- [HilbertTenthOverNumberFieldsLeanRoundFourFinerInputs](HilbertTenthOverNumberFieldsLeanRoundFourFinerInputs/) — Lean: H10 undecidable over every number field from Alpöge's announced abc plus ten finer named inputs; Dedekind–Kummer, Lemma 3.10 CRT, Lemma 3.6(1), analytic Chebotarev now proved (partial formalization, supersedes earlier versions)
+<!-- hilbert-tenth-over-number-fields-lean-round-four-finer-inputs:end -->
