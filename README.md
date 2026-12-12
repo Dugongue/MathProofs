@@ -6878,3 +6878,10 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 
 [Mathematical proof](Informal/SineEquations.md) · Completeness for polynomial solvability with the two sines named in the analytic case and with the coordinate difference also named in the continuous case.
 <!-- sineequations:end -->
+
+
+<!-- primorialintervals:start -->
+### Where a primorial interval can fail to have an extra distinct prime factor
+
+[Mathematical proof](Informal/PrimorialIntervals.md) · Necessary location and residue conditions on possible exceptions to Erdős problem 891 for large k, with a limitation of finite prime tests.
+<!-- primorialintervals:end -->
