@@ -1,0 +1,9 @@
+Add SmoothProjectiveRationalPointsAndTheHassePrincipleAreManyOneCompleteInBoundedDimensionOverEveryNumberField: Hasse principle for smooth projective varieties is Sigma01-complete in fixed dimension over every K
+
+A genus-2 curve gadget with effectively computable rational points makes the affine
+encoding geometrically integral and smooth at its rational points; effective Mordell
+also fixes one Chatelet bundle. Result: a single everywhere locally soluble SPGI
+variety of dimension n+3 per instance (many-one), answering the smooth and
+fixed-dimension questions of the earlier Hasse principle package.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

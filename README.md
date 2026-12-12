@@ -3567,3 +3567,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- two-left-unknown-bilinear-systems-over-every-ring-of-sintegers-are-decidable-off-the-unit-orbit-branch:start -->
 - [TwoLeftUnknownBilinearSystemsOverEveryRingOfSIntegersAreDecidableOffTheUnitOrbitBranch](TwoLeftUnknownBilinearSystemsOverEveryRingOfSIntegersAreDecidableOffTheUnitOrbitBranch/) — BLIN_2 over every O_{K,S}: the class-twisted branch with one boundary point is decided by a Chebotarev norm-class criterion, and only an infinite-unit-orbit sub-branch remains, stated exactly.
 <!-- two-left-unknown-bilinear-systems-over-every-ring-of-sintegers-are-decidable-off-the-unit-orbit-branch:end -->
+
+
+<!-- smooth-projective-rational-points-and-the-hasse-principle-are-many-one-complete-in-bounded-dimension-over-every-number-field:start -->
+- [SmoothProjectiveRationalPointsAndTheHassePrincipleAreManyOneCompleteInBoundedDimensionOverEveryNumberField](SmoothProjectiveRationalPointsAndTheHassePrincipleAreManyOneCompleteInBoundedDimensionOverEveryNumberField/) — Over every number field K, one computable everywhere locally soluble smooth projective geometrically integral variety of dimension n+3 per instance: K-points, the Hasse principle and K-rational curves on such varieties are many-one Sigma01-complete in every dimension d >= n_K+3.
+<!-- smooth-projective-rational-points-and-the-hasse-principle-are-many-one-complete-in-bounded-dimension-over-every-number-field:end -->
