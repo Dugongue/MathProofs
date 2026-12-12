@@ -5157,3 +5157,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- tensortracehulls-results:start -->
 - [Trace radicals and exact search on marked tensors](TensorTraceHulls/README.md). Research drafts on square-root search for selected marks, joint trace tails and inverse contractions.
 <!-- tensortracehulls-results:end -->
+
+
+<!-- special-linear-tensor-transport-evenresidue:start -->
+- [Lifting pinned comparisons by successive defect maps](SpecialLinearTensorTransport/EvenResidue.md) — An independent characteristic two argument identifies the exact residual group at each radical layer and removes a possible extra restriction. Informal proof over fixed finite fields. The unrestricted reduction remains open.
+<!-- special-linear-tensor-transport-evenresidue:end -->
