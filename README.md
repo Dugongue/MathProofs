@@ -4752,3 +4752,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- special-linear-tensor-transport-boxes:start -->
 - [Computing field norms by descending products on partial assignments](SpecialLinearTensorTransport/Boxes.md) — A single ordinary tensor comparison handles multiplication isotopes for a family of primitive extensions with factorial normal closure. Informal proof over number fields. The unrestricted reduction remains open.
 <!-- special-linear-tensor-transport-boxes:end -->
+
+
+<!-- lens-zeta-series:start -->
+[Lens series from multiple zeta values](LensZetaSeries/README.md) gives a single fixed-weight simplex integral that distinguishes reachable, observable framed tensors over the algebraic numbers, conditional on OpenAI’s Hoffman independence theorem. The written proof gives a sharp word cutoff of $2n-1$, polynomial-time comparison from rational presentations, and a binary variant equivalent to mixed-weight independence.
+<!-- lens-zeta-series:end -->
