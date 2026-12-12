@@ -5527,3 +5527,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- proof-localfieldsnamingglobalellipticpointshavethedegreeofrank:start -->
 - [Local fields naming global elliptic points and the degree of rank](LocalFieldsNamingGlobalEllipticPointsHaveTheDegreeOfRank/README.md) — Computing Mordell–Weil ranks reduces to the uniform theory, with the converse under effective truncated Vojta for distinct degree-one local fields. Written proof.
 <!-- proof-localfieldsnamingglobalellipticpointshavethedegreeofrank:end -->
+
+
+<!-- proof-cosetcoversonabeliantorsors:start -->
+- [Computing bounded coset covers on abelian torsors](CosetCoversOnAbelianTorsors/README.md) — Under effective truncated Vojta, construct covers with bounded degrees and linear height estimates without choosing a rational origin or computing ranks. Conditional written proof.
+<!-- proof-cosetcoversonabeliantorsors:end -->
