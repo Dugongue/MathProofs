@@ -5142,3 +5142,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- proof-effectivemordelllangforrationalliftsthroughfinitemaps:start -->
 - [Effective Mordell–Lang for rational lifts through finite maps](EffectiveMordellLangForRationalLiftsThroughFiniteMaps/README.md) — Under effective truncated Vojta, compute the lattice cosets where a specified semiabelian orbit admits a rational lift through a finite map. Written proof.
 <!-- proof-effectivemordelllangforrationalliftsthroughfinitemaps:end -->
+
+
+<!-- special-linear-tensor-transport-even:start -->
+- [Constructive comparison on a vanishing triple in characteristic two](SpecialLinearTensorTransport/Even.md) — Deterministic oracle-free search and counting with fixed quotient maps using symmetrizations of radical powers, quadratic refinements and two additive tests. Informal proof over fixed finite fields. The unrestricted reduction remains open.
+<!-- special-linear-tensor-transport-even:end -->
