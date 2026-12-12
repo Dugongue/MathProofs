@@ -5067,3 +5067,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- special-linear-tensor-transport-constructive:start -->
 - [Constructive comparison on a vanishing triple in odd characteristic](SpecialLinearTensorTransport/Constructive.md) — Deterministic oracle-free search and exact counts for prescribed quotient maps and for small slice rank in odd characteristic. Informal proof over fixed finite fields. The unrestricted reduction remains open.
 <!-- special-linear-tensor-transport-constructive:end -->
+
+
+<!-- proof-algebraicdegreesondiagonalhypersurfaces:start -->
+- [Degrees of algebraic points on diagonal hypersurfaces](AlgebraicDegreesOnDiagonalHypersurfaces/README.md) — Conditional height inequalities bound admissible exponents at fixed degree and give asymptotically linear minimum degree on a diagonal family up to subpower factors. Written proof.
+<!-- proof-algebraicdegreesondiagonalhypersurfaces:end -->
