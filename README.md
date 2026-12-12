@@ -5664,3 +5664,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- undecidability-of-integral-inversion-with-square-dilations:start -->
 - [Exact integral inversion with square dilations](ManinQuadraticFibers/ManinQuadraticFibers.lean). Every integer target of the constructed symmetric quadratic map has a nonzero square multiple in the image. Membership of a designated target is equivalent to the original Manin system. On this system presentation, exact inversion is undecidable whenever the reduced adjoint center has an integer character, including every nonzero pairing with one left coordinate. This integral version of the [Bullo, Cortés, Lewis and Martínez inversion question](https://github.com/kolinhuang0427/open-math-results/tree/313fcff443d5470f67193aefae7e4f8baecf1ca0/targets/bullo-math0204068-quadratic-surjectivity) is proved in Lean 4.33 with `Mathproof.ManinKPFinal`.
 <!-- undecidability-of-integral-inversion-with-square-dilations:end -->
+
+
+<!-- tensor-geometry-networktriples:start -->
+- [The optimal price for two shared triples on a rectangle](Mathproof/TensorGeometry/NetworkTriples.lean). For sides $W\ge H>0$, two corner pairs each share a bit with a relay, and a wire joins the relays. Lean proves the exact minimum $H+\sqrt{W^2+H^2}$ over all pairings and relay locations, with a positive cost penalty for separating the relays.
+<!-- tensor-geometry-networktriples:end -->
