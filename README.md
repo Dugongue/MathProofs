@@ -5402,3 +5402,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- proof-locallyisomorphicringswitharbitrarydiophantinejumps:start -->
 - [Locally isomorphic rings with arbitrary Diophantine jumps](LocallyIsomorphicRingsWithArbitraryDiophantineJumps/README.md) — All prime localizations match and only the two trivial units remain, yet one quartic realizes arbitrary oracle jumps. Conditional written proof including a rational function field version.
 <!-- proof-locallyisomorphicringswitharbitrarydiophantinejumps:end -->
+
+
+<!-- proof-oneorderfourrecurrencemakesadditionundecidable:start -->
+- [The range of n + 2ⁿ + 3ⁿ makes addition undecidable](OneOrderFourRecurrenceMakesAdditionUndecidable/README.md) — One unary predicate existentially recovers both power graphs and the nonnegative integers. Unconditional written proof with a finite verification.
+<!-- proof-oneorderfourrecurrencemakesadditionundecidable:end -->
