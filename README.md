@@ -5612,3 +5612,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- special-linear-tensor-transport-crossing:start -->
 - [A sharp defect threshold for equivariant matrices on cubes](SpecialLinearTensorTransport/Crossing.md) — Below a quadratic defect threshold, low-degree equivariant matrices on short exterior words have constant rank even on finite field points. Informal proof over fixed finite fields. The unrestricted reduction remains open.
 <!-- special-linear-tensor-transport-crossing:end -->
+
+
+<!-- special-linear-tensor-transport-uncover:start -->
+- [Extracting low-rank interactions inside an arbitrary tensor](SpecialLinearTensorTransport/Uncover.md) — Intrinsic lists from two individually low ranks, a test for one rank-one basis, and a rank-two encoding of the general question. Informal proof over fixed finite fields. The unrestricted reduction remains open.
+<!-- special-linear-tensor-transport-uncover:end -->
