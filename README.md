@@ -6406,3 +6406,10 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 
 [Lean proof](Mathproof/ManinSquareAgreement.lean) · A fixed cubic component and a fixed quadratic image agree on a marked ray. Given any uniformly recursively enumerable sequence of predicates, each predicate agrees with both at the actual indices in its own disjoint set of square intervals. For an assigned power of two D, the set contains exactly D n² + n positions below (D n)² for every n. Squeezing between consecutive cutoffs gives density 1/D.
 <!-- maninsquareagreement:end -->
+
+
+<!-- probesynthesissequence:start -->
+### One sequence of catalysts for all path sums
+
+[Lean proof](Mathproof/ProbeSynthesisSequence.lean) · For every pair of nonempty finite sums of positive integer paths, the same sequence of finite integer tests eventually agrees with strict comparison throughout the closed placement interval. A strict pair passes at every sufficiently late stage. A passing certificate implies strict comparison, with no stopping bound asserted for a negative answer.
+<!-- probesynthesissequence:end -->
