@@ -4617,3 +4617,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- proof-paritywirecostwithfalsepositives:start -->
 - [Parity tensor networks with false positives](ParityWireCostWithFalsePositives/README.md) — A conditional support inequality from arithmetic tensor geometry gives exact weighted cost under local error budgets for pair labels. Written proof.
 <!-- proof-paritywirecostwithfalsepositives:end -->
+
+
+<!-- proof-sharprankofrationalpointsinsimultaneouspadicclosures:start -->
+- [Sharp rank of rational points in simultaneous p-adic closures](SharpRankOfRationalPointsInSimultaneousPadicClosures/README.md) — Under independence of prime logarithms, the finite rank case has sharp upper bound r(r+1)/2 for local dimension r. Written proof.
+<!-- proof-sharprankofrationalpointsinsimultaneouspadicclosures:end -->
