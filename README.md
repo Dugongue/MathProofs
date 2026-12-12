@@ -4472,3 +4472,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- manin-ganz-companions:start -->
 - [Manin–Ganz · Companions, finite generation and universal comparison](ManinGanzCompanions/README.md). Six drafts on everywhere locally isomorphic varieties, automorphism groups, quadratic twists, profinite conjugacy and degrees.
 <!-- manin-ganz-companions:end -->
+
+
+<!-- fixed-forms-widths-measurements:start -->
+- [Fixed-field forms, arbitrary tensor widths and quantum measurements](FixedFormsWidthsAndMeasurements/README.md). Research drafts on deterministic square-root exponents, wide matrix spaces, joint measurements and adaptive linear queries.
+<!-- fixed-forms-widths-measurements:end -->
