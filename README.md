@@ -4552,3 +4552,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- proof-abelianlogarithmsandrealorbitclosures:start -->
 - [Abelian logarithms and real orbit closures](AbelianLogarithmsAndRealOrbitClosures/README.md) — Conditional on the period orbit and 1-motive comparisons, compute closures and decide infinite semialgebraic visits for translations on real abelian varieties. Written proof.
 <!-- proof-abelianlogarithmsandrealorbitclosures:end -->
+
+
+<!-- special-linear-tensor-transport-quotient:start -->
+- [Tensor determinants with one covered mode](SpecialLinearTensorTransport/Quotient.md) — A permutation quotient with solvable kernel suffices on one mode. There is also a randomized version for specified simple factors. Informal proof over fixed finite fields. The unrestricted reduction remains open.
+<!-- special-linear-tensor-transport-quotient:end -->
