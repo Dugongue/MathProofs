@@ -1,0 +1,5 @@
+Add DualizableMotivicSpectraAreCompactAOneLocal: dualizable = compact and A1-local in MS(k)
+
+MS(k)^dual = MS(k)^omega cap SH(k) = thick<X_+ (x) T^q> = SH(k)^omega symmetric monoidally, in char 0 / resolution and in char p with Z[1/p] coefficients; Pic(MS)=Pic(SH); recollement; affine and X x A1 suspension spectra are not dualizable (HH and crystalline obstructions). Written proof, not independently audited.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

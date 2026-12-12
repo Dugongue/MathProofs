@@ -3867,3 +3867,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- the-genus-one-layer-is-decidable-over-anumber-field-unless-infinitely-many-curves-have-infinite-sha-at-every-prime:start -->
 - [TheGenusOneLayerIsDecidableOverANumberFieldUnlessInfinitelyManyCurvesHaveInfiniteShaAtEveryPrime](TheGenusOneLayerIsDecidableOverANumberFieldUnlessInfinitelyManyCurvesHaveInfiniteShaAtEveryPrime/) — Over every number field one algorithm computes elliptic ranks except on curves with infinite Sha at every prime, so undecidability of the genus-one layer (BLIN_3, curves, general-type surfaces) forces infinitely many such isogeny classes over every larger field.
 <!-- the-genus-one-layer-is-decidable-over-anumber-field-unless-infinitely-many-curves-have-infinite-sha-at-every-prime:end -->
+
+
+<!-- dualizable-motivic-spectra-are-compact-aone-local:start -->
+- [DualizableMotivicSpectraAreCompactAOneLocal](DualizableMotivicSpectraAreCompactAOneLocal/) — Over a field (with resolution, or in characteristic p after inverting p), the dualizable motivic spectra of MS(k) are exactly the compact A¹-local ones, a copy of SH(k)^ω; affine varieties are compact but never dualizable.
+<!-- dualizable-motivic-spectra-are-compact-aone-local:end -->

@@ -1,0 +1,1 @@
+- [DualizableMotivicSpectraAreCompactAOneLocal](DualizableMotivicSpectraAreCompactAOneLocal/) — Over a field (with resolution, or in characteristic p after inverting p), the dualizable motivic spectra of MS(k) are exactly the compact A¹-local ones, a copy of SH(k)^ω; affine varieties are compact but never dualizable.
