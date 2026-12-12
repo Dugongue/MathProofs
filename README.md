@@ -5317,3 +5317,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- fiber-amplified-tripod-certificate:start -->
 [Fiber Amplified Tripod Certificate for Marked Lines](FiberAmplifiedTripodCertificate/README.md) gives an informal written proof that a class-faithful certificate combining finite Manin sphere-extension fibres, Ganz line parameters, and synchronized Lens labels has tripod cost at least \(\frac32\log_2(L^r|\mathcal M||R|)-o(1)\) per copy, with the adelic local-slack budget stated explicitly; the fibre count is unconditional for the displayed even-sphere construction, while effective enumeration, Frobenius supply, period noncollapse, tensor geometry, and adelic comparison use the cited conditional December inputs.
 <!-- fiber-amplified-tripod-certificate:end -->
+
+
+<!-- proof-primelawsateveryunramifieddegreeandprecision:start -->
+- [Prime densities along recurrences at every unramified degree and precision](PrimeLawsAtEveryUnramifiedDegreeAndPrecision/README.md) — Joint laws for infinite tables of ring tests, with time decisions under effective Vojta and reconstruction from small primes under Dedekind ERH. Written proof.
+<!-- proof-primelawsateveryunramifieddegreeandprecision:end -->
