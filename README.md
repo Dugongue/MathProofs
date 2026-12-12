@@ -5517,3 +5517,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- proof-firstordertheoryofsynchronizedellipticmultiples:start -->
 - [First-order theory of synchronized elliptic multiples](FirstOrderTheoryOfSynchronizedEllipticMultiples/README.md) — Effective truncated Vojta implies a decision procedure for one shared additive index and one elliptic direction in each of finitely many distinct real and p-adic fields. Conditional written proof.
 <!-- proof-firstordertheoryofsynchronizedellipticmultiples:end -->
+
+
+<!-- proof-boundedequationsforgeneraltypefamilies:start -->
+- [Computing bounded equations for general type families](BoundedEquationsForGeneralTypeFamilies/README.md) — Effective truncated Vojta gives an algorithm constructing a proper hypersurface through all rational points, with uniform degree and linear height bounds. Conditional written proof.
+<!-- proof-boundedequationsforgeneraltypefamilies:end -->
