@@ -4737,3 +4737,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- proof-allresiduedegreesandramification:start -->
 - [One quadratic prime cutoff for all residue degrees and ramification indices](AllResidueDegreesAndRamification/README.md) — Smooth strata synchronize local fields, valuation rings and all truncations away from controlled primes. Dedekind ERH gives a robust polynomial-time density calculation. Written proof.
 <!-- proof-allresiduedegreesandramification:end -->
+
+
+<!-- proof-localclosuredimensionsandtheirfrobeniusdistribution:start -->
+- [Local closure dimensions and their Frobenius distribution](LocalClosureDimensionsAndTheirFrobeniusDistribution/README.md) — Compute a single-place bound over number fields. Weak p-adic Schanuel gives equality for affine groups and Dedekind ERH provides small representatives. Written proof.
+<!-- proof-localclosuredimensionsandtheirfrobeniusdistribution:end -->
