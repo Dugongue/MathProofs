@@ -4692,3 +4692,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- proof-polynomialclocksandundecidablehitting:start -->
 - [Polynomial clocks and undecidable hitting](PolynomialClocksAndUndecidableHitting/README.md) — Conditional computable uniform densities and a decidable positivity test coexist with unconditional undecidability of a single hit, even at degree two. Written proof.
 <!-- proof-polynomialclocksandundecidablehitting:end -->
+
+
+<!-- proof-mixedperioddisjointness:start -->
+- [Multiple zeta values, logarithms and abelian periods](MixedPeriodDisjointness/README.md) — Conditional on the period orbit and mixed Tate inputs, multiple zeta and abelian period fields are linearly disjoint over the Tate parameter, with independent logarithms. Written proof.
+<!-- proof-mixedperioddisjointness:end -->
