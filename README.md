@@ -5227,3 +5227,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- proof-totallyrealnumbersandalgebraicisogenyorbits:start -->
 - [Totally real numbers and algebraic isogeny orbits](TotallyRealNumbersAndAlgebraicIsogenyOrbits/README.md) — An unconditional degree bound over the totally real field gives decidability for the joint theory under effective mixed Zilber–Pink. Written proof.
 <!-- proof-totallyrealnumbersandalgebraicisogenyorbits:end -->
+
+
+<!-- proof-fixedbaseexponentialsystemswithonecoefficientvariable:start -->
+- [Fixed-base exponential systems with one coefficient variable](FixedBaseExponentialSystemsWithOneCoefficientVariable/README.md) — Conditional on effective truncated Vojta, parametrize all solutions in the monic algebraic-unit case and reduce general existence to integrality of exponential quotients. Written proof.
+<!-- proof-fixedbaseexponentialsystemswithonecoefficientvariable:end -->
