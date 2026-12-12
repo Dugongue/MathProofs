@@ -1,0 +1,5 @@
+Add MotivicSpectraAreLogarithmicConsequencesIndex: index of seven MS = logSH packages
+
+Index of the packages deriving consequences of Park's theorem MS(S) = logSH(S) (arXiv 2612.15717).
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

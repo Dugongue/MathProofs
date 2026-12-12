@@ -1,0 +1,1 @@
+- [MotivicSpectraAreLogarithmicConsequencesIndex](MotivicSpectraAreLogarithmicConsequencesIndex/) — Index of seven packages deriving consequences of Park's equivalence MS = logSH: A¹-locality of dualizables, splitting off SH, log cohomology as A¹-colocalization, index detection, toric classes.

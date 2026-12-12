@@ -3897,3 +3897,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- odd-degree-points-on-curves-of-odd-genus-are-the-period-of-the-picard-torsor-and-bounded-degree-points-are-computable-below-half-the-gonality:start -->
 - [OddDegreePointsOnCurvesOfOddGenusAreThePeriodOfThePicardTorsorAndBoundedDegreePointsAreComputableBelowHalfTheGonality](OddDegreePointsOnCurvesOfOddGenusAreThePeriodOfThePicardTorsorAndBoundedDegreePointsAreComputableBelowHalfTheGonality/) — For curves of odd genus (or p odd) points of degree prime to p exist iff p does not divide the period of Pic^1; points of degree <= d are computable when gonality > 2d; odd-degree points on curves of genus >= 5 are at least as hard as elliptic ranks.
 <!-- odd-degree-points-on-curves-of-odd-genus-are-the-period-of-the-picard-torsor-and-bounded-degree-points-are-computable-below-half-the-gonality:end -->
+
+
+<!-- motivic-spectra-are-logarithmic-consequences-index:start -->
+- [MotivicSpectraAreLogarithmicConsequencesIndex](MotivicSpectraAreLogarithmicConsequencesIndex/) — Index of seven packages deriving consequences of Park's equivalence MS = logSH: A¹-locality of dualizables, splitting off SH, log cohomology as A¹-colocalization, index detection, toric classes.
+<!-- motivic-spectra-are-logarithmic-consequences-index:end -->
