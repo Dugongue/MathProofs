@@ -6465,3 +6465,10 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 
 [Lean proof](Mathproof/ManinUniversalPairs.lean) · One quadratic cone has coherent solutions to every translated two-mark profile at all finite moduli. For every uniformly enumerable sequence of predicates, its rows can be read by integral solvability on pairwise disjoint arithmetic progressions. For any finite set of marks, all sufficiently late copies of every row work from the first input for every distinct pair in the set. The cutoff is uniform in the row.
 <!-- maninuniversalpairs:end -->
+
+
+<!-- degreesynthesisrays:start -->
+### Simultaneous lifting along generating rays
+
+[Lean proof](Mathproof/DegreeSynthesisRays.lean) · If the integral span of a family contains a vector of degree one, there are coherent representatives with exact degree one. For each prime a single generator suffices to describe their reductions up to scaling at every power of that prime. The same representatives solve every congruence-preserving integer test vanishing on the generating rays, simultaneously at every modulus.
+<!-- degreesynthesisrays:end -->
