@@ -5217,3 +5217,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- special-linear-tensor-transport-norms:start -->
 - [Prescribed determinants over varying finite fields](SpecialLinearTensorTransport/Norms.md) — The constructive algorithms for pinned quotients and ordered quadratic forms handle determinant constraints in time polynomial in input length and characteristic. Informal proof over varying finite fields. The unrestricted reduction remains open.
 <!-- special-linear-tensor-transport-norms:end -->
+
+
+<!-- proof-oneoperatoronentirehurwitzfunctions:start -->
+- [One operator on entire Hurwitz functions](OneOperatorOnEntireHurwitzFunctions/README.md) — Adding differentiation followed by dilation by three makes solvability of a fixed equation with an integer input complete for the first existential level of the analytic hierarchy. Unconditional written proof.
+<!-- proof-oneoperatoronentirehurwitzfunctions:end -->
