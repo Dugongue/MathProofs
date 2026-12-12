@@ -5057,3 +5057,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- proof-definingthetateparameter:start -->
 - [Recovering the Tate parameter in the integral multiple zeta algebra](DefiningTheTateParameter/README.md) — Under the numerical Hoffman and confluence inputs, define the pair of signs of zeta at two without parameters and determine the algebraic and definable closures of the empty set. Written proof.
 <!-- proof-definingthetateparameter:end -->
+
+
+<!-- special-linear-tensor-transport-residue:start -->
+- [Residual isometries for the pinned comparison](SpecialLinearTensorTransport/Residue.md) — Constructing isometries, counting and controlling all additive and norm determinant images on the semisimple quotient. Informal proof over fixed finite fields. The unrestricted reduction remains open.
+<!-- special-linear-tensor-transport-residue:end -->
