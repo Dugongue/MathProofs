@@ -6427,3 +6427,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 
 [Lean proof](Mathproof/DegreeSynthesisTwoMarks.lean) · For any recursively enumerable set R, one cone works for every pair of distinct integer markings i and j. The translated profiles have coherent solutions at all moduli. Integral solvability holds precisely on R together with an explicit finite exceptional set. For an extra solution, (2n − i − j)² must divide (4 + (i − j)²)³. The proof gives the remaining arithmetic tests in both directions.
 <!-- degreesynthesistwomarks:end -->
+
+
+<!-- special-linear-tensor-transport-smallexcess:start -->
+- [Linear excess and the socle threshold over three elements](SpecialLinearTensorTransport/SmallExcess.md) — The reflection criterion is linear in both deficits. Transfers recover the socle threshold to an additive constant at near-minimum border rank, or to an extra log log term at minimum border rank. Informal proof over fixed finite fields. The unrestricted reduction remains open.
+<!-- special-linear-tensor-transport-smallexcess:end -->
