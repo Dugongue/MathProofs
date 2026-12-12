@@ -4777,3 +4777,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- manin-extension-fibres:start -->
 - [Retractions onto an even sphere with finite fibres](ManinExtensionFibres/README.md) — Conditional on two OpenAI preprints, sphere retraction is halting-complete with finite relative homotopy counts admitting no computable upper bound. All finite-order tests pass and odd zeta measurements of cup squares are jointly equidistributed in every residue class. Informal proof.
 <!-- manin-extension-fibres:end -->
+
+
+<!-- proof-ramifiedtensornetworksavings:start -->
+- [Tensor savings over algebraic residue fields and ramified extensions](RamifiedTensorNetworkSavings/README.md) — Adelic tensor comparison bounds the product of primes allowing cheaper networks over algebraic closures, with fractional precision for degenerations. Conditional written proof.
+<!-- proof-ramifiedtensornetworksavings:end -->
