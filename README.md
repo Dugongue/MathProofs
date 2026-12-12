@@ -5627,3 +5627,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- special-linear-tensor-transport-formalcost:start -->
 - [Formal circuit cost of a determinant character](SpecialLinearTensorTransport/FormalCost.md) — Hamiltonian cycle and permanent substitutions transfer an external arithmetic circuit lower bound to a tensor relative invariant. Informal proof in fixed positive characteristic. The unrestricted reduction remains open.
 <!-- special-linear-tensor-transport-formalcost:end -->
+
+
+<!-- sharp-deadlines-for-signed-manin-clocks:start -->
+- [Sharp deadlines for signed Manin clocks](ManinClockDeadlines/ManinClockDeadlines.lean). Starting at any integer $x$, the rule $c_i = 4c_{i+1}+1$ between consecutive unmarked states forces a mark by step $n$ exactly when $4^n$ does not divide $3x+1$. A legal block ends at an even counter for some length exactly when $|3x+1|$ has even 2-adic valuation. The second criterion uses the set A003159 from the [Open Math proof of Yanev’s A286044 identity](https://github.com/kolinhuang0427/open-math-results/tree/313fcff443d5470f67193aefae7e4f8baecf1ca0/targets/oeis-A286044). Both criteria are proved independently in Lean.
+<!-- sharp-deadlines-for-signed-manin-clocks:end -->
