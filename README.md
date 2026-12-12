@@ -5512,3 +5512,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- proof-exponentialgermswithoutnumericalschanuel:start -->
 - [Identity testing for nested exponential germs](ExponentialGermsWithoutNumericalSchanuel/README.md) — An unconditional coRP test under the algebraic constant-relation promise, removable under Schanuel. A conditional AM consequence covers generic feasibility and completion. Written proof.
 <!-- proof-exponentialgermswithoutnumericalschanuel:end -->
+
+
+<!-- proof-firstordertheoryofsynchronizedellipticmultiples:start -->
+- [First-order theory of synchronized elliptic multiples](FirstOrderTheoryOfSynchronizedEllipticMultiples/README.md) — Effective truncated Vojta implies a decision procedure for one shared additive index and one elliptic direction in each of finitely many distinct real and p-adic fields. Conditional written proof.
+<!-- proof-firstordertheoryofsynchronizedellipticmultiples:end -->
