@@ -4377,3 +4377,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- manin-ganz-projective-containment:start -->
 - [Manin–Ganz · Undecidable containment of a fixed smooth projective variety](ManinGanzProjectiveContainment/README.md). A research draft on abstract embeddings, the dimension of morphism images, and finite reductions.
 <!-- manin-ganz-projective-containment:end -->
+
+
+<!-- tensor-proof-complexity-restriction-and-isomorphism:start -->
+- [Tensor proof complexity, restriction and isomorphism](TensorProofComplexityRestrictionAndIsomorphism/README.md). Five research drafts on Polynomial Calculus degree, integral subrank, rational degeneration, integral cubes and finite-field tensor transport.
+<!-- tensor-proof-complexity-restriction-and-isomorphism:end -->
