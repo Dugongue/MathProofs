@@ -5107,3 +5107,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- manin-linear-mark-pencils:start -->
 - [Effective classification of full rank marked sphere retractions](ManinLinearMarkPencils/README.md) — Conditional only on OpenAI's December 12 effective abc Theorem A; an informal proof gives an explicit finite integral classification and exact relative retraction count for full rank affine marking pencils, with a sharp rank deficient obstruction.
 <!-- manin-linear-mark-pencils:end -->
+
+
+<!-- proof-zariskiclosurewithmovingisogenypredicates:start -->
+- [Polynomial-time Zariski closure with moving isogeny predicates](ZariskiClosureWithMovingIsogenyPredicates/README.md) — Assuming effective Zilber–Pink, compute the closure for arbitrary Boolean tests under fixed variable, degree and anchor degree bounds. Written proof.
+<!-- proof-zariskiclosurewithmovingisogenypredicates:end -->
