@@ -5986,3 +5986,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- re-complete-unit-reachability-on-one-fixed-sextic:start -->
 - [Unit reachability on a fixed sextic](ManinFixedEdits/ManinFixedEdits.lean). For each recursively enumerable set, a single nonnegative polynomial of degree at most six encodes membership by paths between two affine families of integer zeros. Each step changes one coordinate by one. One such polynomial has a many-one complete reachability predicate. Lean 4.33 with [ManinUnitEdits](ManinUnitEdits/ManinUnitEdits.lean) and [ManinFixedImage](ManinFixedImage/ManinFixedImage.lean).
 <!-- re-complete-unit-reachability-on-one-fixed-sextic:end -->
+
+
+<!-- tensor-geometry-extremalprimepower:start -->
+- [Weighted tricolored sum-free bounds for abelian prime-power groups](Mathproof/TensorGeometry/ExtremalPrimePower.lean). For a product of cyclic groups of orders $p^{k_i}$, Lean proves a tricolored zero-sum matching bound using a separate geometric weight for each coordinate. The proof expands binomial filters in characteristic $p$ and applies the three-site support inequality.
+<!-- tensor-geometry-extremalprimepower:end -->
