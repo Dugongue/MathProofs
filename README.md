@@ -4662,3 +4662,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- proof-radicalexponentfieldspectrum:start -->
 - [Minimal exceptions and radical exponents over number fields](RadicalExponentFieldSpectrum/README.md) — Assuming the relative truncated height inequality, the five- and six-term exponents take finitely many rational values over all number fields. Written proof.
 <!-- proof-radicalexponentfieldspectrum:end -->
+
+
+<!-- proof-logarithmiccompletionsandgrothendiecknilpotents:start -->
+- [Genus-one nilpotents invisible at logarithmic completions](LogarithmicCompletionsAndGrothendieckNilpotents/README.md) — Independent square-zero classes yield nilpotents of every order in the common kernel for a selected family of completions, conditionally on logarithm independence. Written proof.
+<!-- proof-logarithmiccompletionsandgrothendiecknilpotents:end -->
