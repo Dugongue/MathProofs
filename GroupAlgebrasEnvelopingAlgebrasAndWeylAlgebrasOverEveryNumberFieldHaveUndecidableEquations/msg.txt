@@ -1,0 +1,5 @@
+Add GroupAlgebrasEnvelopingAlgebrasAndWeylAlgebrasOverEveryNumberFieldHaveUndecidableEquations: K[G], U(g), A_n(K) undecidable
+
+One central-detection lemma plus rational-witness definitions of Z in every number field: D is Sigma^0_1-hard for augmented K-algebras (K[G] for all G, U(g) for all g, Hopf algebras), for finitely generated algebras with a finite-dimensional representation, and for those whose centre maps to a number field (Weyl algebras, quantum tori). A_1(K) constant-free via Amitsur. Manin BL for K[G], U(g). Witt ring with real place Sigma^0_1-complete; Br(K) existential theory decidable; totally imaginary Witt ring open.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

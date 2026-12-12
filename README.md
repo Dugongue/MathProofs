@@ -3577,3 +3577,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- computable-definitions-of-the-integers-across-number-fields-are-equivalent-to-computable-pheidas-predicates-along-one-tower:start -->
 - [ComputableDefinitionsOfTheIntegersAcrossNumberFieldsAreEquivalentToComputablePheidasPredicatesAlongOneTower](ComputableDefinitionsOfTheIntegersAcrossNumberFieldsAreEquivalentToComputablePheidasPredicatesAlongOneTower/) — Computable choice of Diophantine definitions of Z across number fields is equivalent to computable Pheidas predicates along one cofinal chain (descent by Weil restriction); witness bounds give a 0-prime choice; unconditional computability stays open.
 <!-- computable-definitions-of-the-integers-across-number-fields-are-equivalent-to-computable-pheidas-predicates-along-one-tower:end -->
+
+
+<!-- group-algebras-enveloping-algebras-and-weyl-algebras-over-every-number-field-have-undecidable-equations:start -->
+- [GroupAlgebrasEnvelopingAlgebrasAndWeylAlgebrasOverEveryNumberFieldHaveUndecidableEquations](GroupAlgebrasEnvelopingAlgebrasAndWeylAlgebrasOverEveryNumberFieldHaveUndecidableEquations/) — Over every number field K, D(A) is Sigma^0_1-hard for every augmented K-algebra (K[G] for every group G, every enveloping algebra U(g), Hopf algebras), every finitely generated algebra with a finite-dimensional representation, and every finitely generated algebra whose centre maps to a number field (Weyl algebras, quantum tori; A_1(K) even constant-free); Witt rings with a real place are Sigma^0_1-complete and Br(K) has decidable existential theory.
+<!-- group-algebras-enveloping-algebras-and-weyl-algebras-over-every-number-field-have-undecidable-equations:end -->
