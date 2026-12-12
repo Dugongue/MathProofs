@@ -1,0 +1,4 @@
+Add ThresholdsForSchemesOfLinesOnCompleteIntersections: non-reduced lines in codimension c at index <= 3-2c
+
+Pointed-cone non-reducedness on smooth CIs (index -1 in codimension 2), sharpness of the
+embedding-dimension bound in every codimension, exact degree 2N-2 for F = one point. Not audited.

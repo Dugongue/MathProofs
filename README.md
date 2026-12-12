@@ -4127,3 +4127,8 @@ LineSchemeUniversalityOverFiniteFields: Every projective scheme over F_q is the 
 <!-- real-lines-on-real-hypersurfaces-universality-and-existential-reals-completeness:start -->
 RealLinesOnRealHypersurfacesUniversalityAndExistentialRealsCompleteness: real lines on real hypersurfaces; every compact manifold is a space of real lines of a smooth hypersurface, odd degree <= 2N-3 forces a real line, and deciding a real line is in P for d=2 and odd d but existential-reals complete for every even d >= 4
 <!-- real-lines-on-real-hypersurfaces-universality-and-existential-reals-completeness:end -->
+
+
+<!-- thresholds-for-schemes-of-lines-on-complete-intersections:start -->
+ThresholdsForSchemesOfLinesOnCompleteIntersections: Pointed cones give non-reduced schemes of lines on smooth complete intersections of codimension c at index <= 3-2c (index -1 for c=2); pencil-type lines in every codimension; exact degree 2N-2 for a single reduced line.
+<!-- thresholds-for-schemes-of-lines-on-complete-intersections:end -->
