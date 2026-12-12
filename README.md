@@ -4872,3 +4872,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- lens-log-places:start -->
 [How many primes can hide different framed tensor observations?](LensLogPlaces/README.md) gives the sharp bound $(2n-1)d$ for $n$-state word series with transition degree $d$ in logarithms of primes, conditional on OpenAI’s logarithmic independence theorem. The written proof treats corrupted reports and gives separate local isomorphism bounds when reachability or observability fails.
 <!-- lens-log-places:end -->
+
+
+<!-- proof-infinitepadicvisitsfromonefixedstartingpoint:start -->
+- [Infinite p-adic visits from one fixed starting point](InfinitePadicVisitsFromOneFixedStartingPoint/README.md) — At normalized unit rank at most one, decide infinite visits to each target from the same point even for nonunit eigenvalues. A computable witness can be necessarily transcendental. Written proof.
+<!-- proof-infinitepadicvisitsfromonefixedstartingpoint:end -->
