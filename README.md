@@ -4042,3 +4042,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- genus-one-point-problems-of-period-prime-to-the-degree-are-many-one-invariant-under-finite-extensions-of-number-fields:start -->
 - [GenusOnePointProblemsOfPeriodPrimeToTheDegreeAreManyOneInvariantUnderFiniteExtensionsOfNumberFields](GenusOnePointProblemsOfPeriodPrimeToTheDegreeAreManyOneInvariantUnderFiniteExtensionsOfNumberFields/) — For number fields K in L, genus-one curves of period prime to [L:K] have a K-point iff they have an L-point, so these point problems transfer many-one by base change, ranks over K are truth-table reducible to period-q points over L for every prime q not dividing [L:K], and the only obstruction to a general many-one transfer is the kernel of H^1(K,J) -> H^1(L,J).
 <!-- genus-one-point-problems-of-period-prime-to-the-degree-are-many-one-invariant-under-finite-extensions-of-number-fields:end -->
+
+
+<!-- sol-lattice-equations-with-one-variable-outside-the-fibre-are-decidable-over-every-number-field:start -->
+- [SolLatticeEquationsWithOneVariableOutsideTheFibreAreDecidableOverEveryNumberField](SolLatticeEquationsWithOneVariableOutsideTheFibreAreDecidableOverEveryNumberField/) — Systems of equations over O ⋊ U (U of rank ≤ 1, every number field), hence over Sol lattices, with at most one variable outside the fibre are decidable: one-unit-unknown exponential-module problems via Smith form, Baker/Yu bounds and p-adic logarithms.
+<!-- sol-lattice-equations-with-one-variable-outside-the-fibre-are-decidable-over-every-number-field:end -->

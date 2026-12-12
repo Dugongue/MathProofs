@@ -1,0 +1,5 @@
+Add SolLatticeEquationsWithOneVariableOutsideTheFibreAreDecidableOverEveryNumberField: one-free-variable equations over Sol lattices and O x| U (rank U <= 1) are decidable
+
+ELM with one unit unknown: Smith form over F[T^{+-1}], resultant reduces to d(eps^n) | R, Baker-Wustholz and Yu bound n; local determinantal divisors via p-adic log ratios give periodic sets. Partial: two unit unknowns open.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
