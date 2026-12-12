@@ -5452,3 +5452,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- special-linear-tensor-transport-equivariants:start -->
 - [Recovering hidden labels in rigid cubes by cubic minors](SpecialLinearTensorTransport/Equivariants.md) — A structured random family of high-rank cubes admits nonadaptive joint determinant and witness recovery with high probability. Informal proof over fixed finite fields. The unrestricted reduction remains open.
 <!-- special-linear-tensor-transport-equivariants:end -->
+
+
+<!-- special-linear-tensor-transport-degreethree:start -->
+- [Degree three already contains graph isomorphism](SpecialLinearTensorTransport/DegreeThree.md) — On concise tensors of bounded hidden degree at least three, ordinary and special linear TI are each Turing equivalent to graph isomorphism. Informal proof over fixed finite fields. The unrestricted reduction remains open.
+<!-- special-linear-tensor-transport-degreethree:end -->
