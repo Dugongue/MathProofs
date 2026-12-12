@@ -4077,3 +4077,8 @@ RationalLinesOnSmoothHypersurfacesAreManyOneCompleteOverEveryNumberFieldInAFixed
 <!-- the-rational-line-problem-on-any-geometric-class-of-fano-schemes-is-the-point-problem-on-that-class:start -->
 TheRationalLineProblemOnAnyGeometricClassOfFanoSchemesIsThePointProblemOnThatClass: deciding K-lines on smooth hypersurfaces with Fano scheme in a class C is many-one equivalent to K-points on C; table: curves and general-type surfaces = genus-one layer, hereditarily general type decidable, RC open
 <!-- the-rational-line-problem-on-any-geometric-class-of-fano-schemes-is-the-point-problem-on-that-class:end -->
+
+
+<!-- rational-lines-on-hypersurfaces-in-four-space-reduce-to-the-genus-one-layer-which-reduces-to-five-space:start -->
+RationalLinesOnHypersurfacesInFourSpaceReduceToTheGenusOneLayerWhichReducesToFiveSpace: K-lines on smooth hypersurfaces in P^4 are Turing reducible to the genus-one layer; the genus-one layer many-one reduces to K-lines in P^5; first undecidable ambient dimension is 4 or 5 iff the layer is undecidable
+<!-- rational-lines-on-hypersurfaces-in-four-space-reduce-to-the-genus-one-layer-which-reduces-to-five-space:end -->

@@ -1,0 +1,1 @@
+RationalLinesOnHypersurfacesInFourSpaceReduceToTheGenusOneLayerWhichReducesToFiveSpace: K-lines on smooth hypersurfaces in P^4 are Turing reducible to the genus-one layer; the genus-one layer many-one reduces to K-lines in P^5; first undecidable ambient dimension is 4 or 5 iff the layer is undecidable
