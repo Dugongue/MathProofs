@@ -4347,3 +4347,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- manin-ganz-consecutive-product:start -->
 - [Consecutive products in a smooth integral model](ManinGanzRestrictionAndArithmetic/ManinSmoothIntegral20261212.lean). For nonnegative integer q and H = q(q+1), Lean verifies that H²v + H = w² has integer solutions exactly when q = 0.
 <!-- manin-ganz-consecutive-product:end -->
+
+
+<!-- manin-ganz-arithmetic-extension:start -->
+- [Manin–Ganz · Arithmetic and extension](ManinGanzArithmeticAndExtension/README.md). Four research drafts and a synthesis on extension over covers, integral descent, representation schemes and linear orbits. The higher-rank decision result in the orbit paper is conditional.
+<!-- manin-ganz-arithmetic-extension:end -->
