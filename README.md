@@ -4827,3 +4827,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- special-linear-tensor-transport-pinned:start -->
 - [Determinants after fixing quotient maps](SpecialLinearTensorTransport/Pinned.md) — One feasibility query suffices for all joint determinants once the quotient maps of a vanishing triple are fixed, including in characteristic two. Informal proof over fixed finite fields. The unrestricted reduction remains open.
 <!-- special-linear-tensor-transport-pinned:end -->
+
+
+<!-- manin-powerful-degrees:start -->
+- [One or two marked degrees in sphere retraction](ManinPowerfulDegrees/README.md) — One 3-full degree per unknown permits halting-complete extension. Adding a shifted 3-full degree gives NP-completeness and #P-complete degree counting even for a single linear attachment, conditional on the December OpenAI abc bound. Informal proof.
+<!-- manin-powerful-degrees:end -->
