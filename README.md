@@ -4112,3 +4112,8 @@ LinesOnOneFixedHypersurfaceOverAVaryingNumberFieldAreTheFixedVarietyPointProblem
 <!-- complexity-of-detecting-lines-on-smooth-hypersurfaces-over-the-complex-numbers:start -->
 ComplexityOfDetectingLinesOnSmoothHypersurfacesOverTheComplexNumbers: deciding complex lines on hypersurfaces; always yes for d<=2N-3, P for fixed N, quasi-polynomial dense, NP-hard (randomised) sparse smooth via a sparse universality construction, in AM under ERH
 <!-- complexity-of-detecting-lines-on-smooth-hypersurfaces-over-the-complex-numbers:end -->
+
+
+<!-- extremal-genus-hilbert-schemes-of-curves-on-smooth-hypersurfaces-are-independent:start -->
+ExtremalGenusHilbertSchemesOfCurvesOnSmoothHypersurfacesAreIndependent: only the minimal-chi level of each Hilbert scheme of curves on a smooth hypersurface can be prescribed; at that level strictly superadditive genus profiles (e.g. plane curves of every degree) are realised independently
+<!-- extremal-genus-hilbert-schemes-of-curves-on-smooth-hypersurfaces-are-independent:end -->

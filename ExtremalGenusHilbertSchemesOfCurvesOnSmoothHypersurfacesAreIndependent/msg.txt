@@ -1,0 +1,6 @@
+Add ExtremalGenusHilbertSchemesOfCurvesOnSmoothHypersurfacesAreIndependent: extremal-genus Hilbert schemes of curves prescribed independently
+
+Adding points shows only the minimal chi in each degree can be arbitrary;
+for strictly superadditive genus profiles (rational, plane) one smooth
+hypersurface over Q realises arbitrary W_e at the minimal level in every
+degree e <= D. Written proofs, not independently audited.

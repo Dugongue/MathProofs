@@ -1,0 +1,1 @@
+ExtremalGenusHilbertSchemesOfCurvesOnSmoothHypersurfacesAreIndependent: only the minimal-chi level of each Hilbert scheme of curves on a smooth hypersurface can be prescribed; at that level strictly superadditive genus profiles (e.g. plane curves of every degree) are realised independently
