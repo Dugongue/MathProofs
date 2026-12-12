@@ -5761,3 +5761,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- the-exact-multiple-spectrum-of-a-primitive-quadratic-target:start -->
 - [A primitive quadratic target with at most one missing multiple](ManinQuadraticRay/ManinQuadraticRay.lean). For every Manin system the construction gives an integral quadratic map $Q$ and a primitive vector $v$. The attainable multiples $kv$ have indices exactly $\mathbb N$ or $\mathbb N\setminus\{1\}$, according as the system is solvable or unsolvable. In fact every output with first coordinate at least 2 is attained. Thus the possible degrees in $Q(x)=d^2v$ are all integers or all except $\pm1$. Distinguishing the two cases is undecidable on system codes when the reduced adjoint center has an integer character. This arithmetic analogue of the [marked sphere degree spectrum](ManinExtensionProgram/SharpSixRetractions.md) connects to the [Bullo quadratic inversion target](https://github.com/kolinhuang0427/open-math-results/tree/313fcff443d5470f67193aefae7e4f8baecf1ca0/targets/bullo-math0204068-quadratic-surjectivity). Lean 4.33 with `Mathproof.ManinKPFinal`.
 <!-- the-exact-multiple-spectrum-of-a-primitive-quadratic-target:end -->
+
+
+<!-- special-linear-tensor-transport-higher:start -->
+- [Recovering comparisons of hidden triangular cubes of quadratic tensor rank](SpecialLinearTensorTransport/Higher.md) — Deterministic recovery without an oracle for two random families, one with nearly full entropy and another with linear minimum ranks. Informal proof over fixed finite fields. The unrestricted reduction remains open.
+<!-- special-linear-tensor-transport-higher:end -->
