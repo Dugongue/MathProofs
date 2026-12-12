@@ -4722,3 +4722,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- special-linear-tensor-transport-subsystemwitnesses:start -->
 - [Deterministic witnesses on rigid constant-rank tensors](SpecialLinearTensorTransport/SubsystemWitnesses.md) — An oracle-free algorithm recovers a comparison for each attainable determinant triple in the stated families. Informal proof over fixed finite fields. The unrestricted reduction remains open.
 <!-- special-linear-tensor-transport-subsystemwitnesses:end -->
+
+
+<!-- tensorallpoints-results:start -->
+- [Simultaneous tensor recovery at every point](TensorAllPoints/README.md). Research drafts on complete pointed records, polynomial-space comparison, finite-field descent and two irreducible operators.
+<!-- tensorallpoints-results:end -->
