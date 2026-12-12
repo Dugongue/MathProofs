@@ -5826,3 +5826,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- tensor-geometry-extremaltripartite:start -->
 - [The tripartite diagonal slice bound](Mathproof/TensorGeometry/ExtremalTripartite.lean). Lean formalizes Tao’s diagonal slice rank argument over any field. If three local linear maps extract equality on $N$ labels from a list of triples, every vertex cover of the tripartite support has size at least $N$.
 <!-- tensor-geometry-extremaltripartite:end -->
+
+
+<!-- tensor-geometry-arithmetictriangle:start -->
+- [The exact modular cost of copying on a nearly saturated triangle](Mathproof/TensorGeometry/ArithmeticTriangle.lean). For wire dimensions $a,b,c$ with $ab\le c+1$ and any integer modulus above 1, Lean proves the minimum squared integral residual for copying $n$ labels is $\max(n-\min(ab,c),0)$. At $(2,2,3)$ the capacity is 3 even though each cut allows 4.
+<!-- tensor-geometry-arithmetictriangle:end -->
