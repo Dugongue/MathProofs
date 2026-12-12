@@ -3652,3 +3652,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- integrality-tests-are-sound-exactly-when-locally-sound-and-quadratic-fields-need-exactly-two:start -->
 - [IntegralityTestsAreSoundExactlyWhenLocallySoundAndQuadraticFieldsNeedExactlyTwo](IntegralityTestsAreSoundExactlyWhenLocallySoundAndQuadraticFieldsNeedExactlyTwo/) — The largest Pheidas predicate (no negative odd valuations) is Diophantine in every number field, integrality tests are sound iff locally sound at almost all places, one test never suffices, and quadratic fields need exactly two (was three).
 <!-- integrality-tests-are-sound-exactly-when-locally-sound-and-quadratic-fields-need-exactly-two:end -->
+
+
+<!-- smooth-projective-hasse-principle-is-many-one-complete-in-dimension-two-above-the-unknown-count:start -->
+- [SmoothProjectiveHassePrincipleIsManyOneCompleteInDimensionTwoAboveTheUnknownCount](SmoothProjectiveHassePrincipleIsManyOneCompleteInDimensionTwoAboveTheUnknownCount/) — Over every number field K, one computable everywhere locally soluble smooth projective variety of dimension n+2 per instance: K-points, the Hasse principle and K-rational curves are many-one Sigma01-complete in every dimension d >= n_K+2 (Q: 29; 24 under the 3k+8 selector premises).
+<!-- smooth-projective-hasse-principle-is-many-one-complete-in-dimension-two-above-the-unknown-count:end -->

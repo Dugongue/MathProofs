@@ -1,0 +1,8 @@
+Add SmoothProjectiveHassePrincipleIsManyOneCompleteInDimensionTwoAboveTheUnknownCount: smooth projective Hasse principle Sigma01-complete in dimension n_K+2
+
+Removes the auxiliary unit coordinate from the curve-gadget encoding: f(x) = G(u,y)
+on A^n x C with G vanishing simply on C(K) (effective Mordell) and a pole of prime
+order > deg f. One place at infinity gives geometric integrality for every f and
+smooth local points at every place. Lowers n_K+3 to n_K+2.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
