@@ -5437,3 +5437,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- proof-nestedexponentialcircuittesting:start -->
 - [One-sided identity testing for nested exponential constants](NestedExponentialCircuitTesting/README.md) — Under Schanuel, a lattice procedure gives coRP testing with formula exponents. Dedekind ERH additionally gives an AM bound for complex polynomial systems. Conditional written proof.
 <!-- proof-nestedexponentialcircuittesting:end -->
+
+
+<!-- proof-computableconstantsformovingmarkedcurves:start -->
+- [Computable constants for moving marked curves](ComputableConstantsForMovingMarkedCurves/README.md) — Under effective truncated Vojta, moving binary forms and marked curves admit computable error constants with coefficient one on the logarithmic root discriminant. Conditional written proof.
+<!-- proof-computableconstantsformovingmarkedcurves:end -->
