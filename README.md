@@ -6737,3 +6737,10 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 
 [Lean proof](Mathproof/FewVarQuartic.lean) · Two nested square equations and a bilinear divisibility condition with nonzero modulus reduce to one explicit quartic in a single witness. Polynomial shifts exclude spurious integral roots even when a radicand vanishes. This saves two variables for that template. The general threshold in Hilbert's tenth problem remains open.
 <!-- fewvarquartic:end -->
+
+
+<!-- factorialneighbourcutoff:start -->
+### A cutoff for powerful neighbours of factorials
+
+[Lean proof](Mathproof/FactorialNeighbourCutoff.lean) · Assume the adjacent-integer abc bound of exponent 4/3 with cubed constant at most 2^L. For n > 4608 + L, each of n! − 1 and n! + 1 has a prime factor occurring exactly once. This excludes all perfect powers there. The [recent abc manuscript](https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/README.md) motivates the hypothesis. Determining a usable L and checking the remaining Brocard–Ramanujan range are outside the proof.
+<!-- factorialneighbourcutoff:end -->
