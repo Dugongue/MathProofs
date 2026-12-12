@@ -4312,3 +4312,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- manin-ganz-decidability-complexity:start -->
 - [Decidability and complexity in the Manin–Ganz programme](ManinGanzDecidabilityAndComplexity/README.md). Written proofs give uniform extension and orbit bounds, a lifting classification problem on fixed spaces, elimination for integral determinants and an exact oracle-query separation for number rings. The general number-field criteria specify their conditional abc inputs.
 <!-- manin-ganz-decidability-complexity:end -->
+
+
+<!-- one-determinant-tensor-transport:start -->
+- [One determinant and the residual special-linear tensor problem](OneDeterminantTensorTransport/README.md) — Informal fixed-field Turing equivalence on a restricted family, a sufficient inverse-equation rank bound, realization of every determinant coset, and exact query counts in a character-only model. The unrestricted reduction remains open.
+<!-- one-determinant-tensor-transport:end -->
