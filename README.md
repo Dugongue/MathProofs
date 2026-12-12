@@ -5027,3 +5027,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- proof-multiplezetapicardgroup:start -->
 - [The Picard group of the integral multiple zeta algebra](MultipleZetaPicardGroup/README.md) — Assuming the Hoffman and confluence inputs, each finite cyclic prime-power group occurs countably often in the Picard group and the reduced projective K-theory ideal has square zero. Written proof.
 <!-- proof-multiplezetapicardgroup:end -->
+
+
+<!-- proof-quadraticthresholdforpowerfulzerosums:start -->
+- [A quadratic threshold for powerful zero sums](QuadraticThresholdForPowerfulZeroSums/README.md) — An orbifold cotangent calculation gives an unconditional geometric bound. Effective Vojta then lists powerful primitive zero sums under a reciprocal exponent threshold of one over n minus two. Written proof.
+<!-- proof-quadraticthresholdforpowerfulzerosums:end -->
