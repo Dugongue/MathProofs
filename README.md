@@ -5212,3 +5212,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- special-linear-tensor-transport-readme:start -->
 - [Guide to tensor isomorphism with prescribed determinants](SpecialLinearTensorTransport/README.md) — A guide to the proofs, their hypotheses and the remaining unrestricted question. Includes verification scope and dependencies. The unrestricted reduction remains open.
 <!-- special-linear-tensor-transport-readme:end -->
+
+
+<!-- special-linear-tensor-transport-norms:start -->
+- [Prescribed determinants over varying finite fields](SpecialLinearTensorTransport/Norms.md) — The constructive algorithms for pinned quotients and ordered quadratic forms handle determinant constraints in time polynomial in input length and characteristic. Informal proof over varying finite fields. The unrestricted reduction remains open.
+<!-- special-linear-tensor-transport-norms:end -->
