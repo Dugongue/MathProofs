@@ -5846,3 +5846,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- special-linear-tensor-transport-aligned:start -->
 - [When polynomial preprocessing cannot expose the determinant](SpecialLinearTensorTransport/Aligned.md) — Near-full row support with aligned residues is necessary for orbit tests with simultaneous special-linear lifts, even for adaptive queries. Informal proof over fixed finite fields. The unrestricted reduction remains open.
 <!-- special-linear-tensor-transport-aligned:end -->
+
+
+<!-- special-linear-tensor-transport-orbitseed:start -->
+- [A mixed exterior flattening and a finite-field corank law](SpecialLinearTensorTransport/OrbitSeed.md) — One-query reduction for new rectangular formats with independent uniform entries, and total variation estimates for random blow-ups. Informal proof over fixed finite fields. The unrestricted reduction remains open.
+<!-- special-linear-tensor-transport-orbitseed:end -->
