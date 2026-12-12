@@ -4822,3 +4822,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- tensorsingersearch-results:start -->
 - [Diagonal actions and tensor comparison](TensorSingerSearch/README.md). Research drafts on prescribed one-mode actions, low-degree determinant coefficients and a polynomial-space source index.
 <!-- tensorsingersearch-results:end -->
+
+
+<!-- special-linear-tensor-transport-pinned:start -->
+- [Determinants after fixing quotient maps](SpecialLinearTensorTransport/Pinned.md) — One feasibility query suffices for all joint determinants once the quotient maps of a vanishing triple are fixed, including in characteristic two. Informal proof over fixed finite fields. The unrestricted reduction remains open.
+<!-- special-linear-tensor-transport-pinned:end -->
