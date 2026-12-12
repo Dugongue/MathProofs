@@ -4732,3 +4732,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- special-linear-tensor-transport-uniformcovers:start -->
 - [Finite permutation images with determinant values over growing fields](SpecialLinearTensorTransport/UniformCovers.md) — A bounded number of determinant coordinates suffices to combine fixed matching tests by TI queries without factoring the field group order. Informal proof over varying finite fields. The unrestricted reduction remains open.
 <!-- special-linear-tensor-transport-uniformcovers:end -->
+
+
+<!-- proof-allresiduedegreesandramification:start -->
+- [One quadratic prime cutoff for all residue degrees and ramification indices](AllResidueDegreesAndRamification/README.md) — Smooth strata synchronize local fields, valuation rings and all truncations away from controlled primes. Dedekind ERH gives a robust polynomial-time density calculation. Written proof.
+<!-- proof-allresiduedegreesandramification:end -->
