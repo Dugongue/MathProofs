@@ -5886,3 +5886,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- undecidable-connectivity-of-integer-zeros-of-degree-at-most-five:start -->
 - [Unit connectivity of integer zeros in degree at most five](ManinQuintic/ManinQuintic.lean). A single polynomial encodes the connectivity of a Manin system under unit moves. Its integer zero set is connected for solvable inputs and has infinitely many components otherwise. The two cases are undecidable on the system presentation when the reduced adjoint center has an integer character. This extends [unit moves between feasible assignments](ManinUnitEdits/ManinUnitEdits.lean) to a zero set without inequalities. Lean 4.33 with `Mathproof.ManinUnitEdits`.
 <!-- undecidable-connectivity-of-integer-zeros-of-degree-at-most-five:end -->
+
+
+<!-- tensor-geometry-extremalprices:start -->
+- [A weighted bound on three-site label extraction](Mathproof/TensorGeometry/ExtremalPrices.lean). Give each site nonnegative integer weights summing to at most $W$. If every supported triple has product of weights at least $d$, then $dN^3\le W^3$ for any extraction of equality on $N$ labels by local linear maps. Lean verifies the argument over arbitrary fields.
+<!-- tensor-geometry-extremalprices:end -->
