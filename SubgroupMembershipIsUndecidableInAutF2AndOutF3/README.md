@@ -1,5 +1,10 @@
 # Subgroup membership is undecidable in Aut(F_2) and Out(F_3)
 
+> **Correction (2026-12-12).** Undecidable subgroup membership in Out(F_n) for n ≥ 3 is **not new**. F_2 × F_2 embeds in Out(F_3): fix a and b, and send c ↦ ucv (the subgroup used by Bogopolski–Martino–Ventura, arXiv 0712.3104). Mikhailova's construction then applies. See the package OutF3IA3AndGenusThreeTorelliContainFTwoTimesFTwo. What remains new here:
+> - the Aut(F_2) case;
+> - the fixed universal free subgroup;
+> - the free-generation thresholds (Theorem B).
+
 Status: informal, not independently audited. Full proofs are in `Proof.md`. The results are proved modulo three cited inputs, used as stated: Kazachkov, arXiv 2611.37215, Theorems 1.2 and 1.5 (a fixed finitely generated free subgroup of the pentagon group A(C_5) with undecidable membership); Yang–Zhang, arXiv 2612.10525, Lemma 3.3; and the classical isomorphism B_4/Z(B_4) ≅ Aut⁺(F_2) of Dyer, Formanek and Grossman (Arch. Math. 38 (1982)), cited and not re-derived.
 
 ## Summary
