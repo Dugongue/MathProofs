@@ -4427,3 +4427,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- manin-ganz-arithmetic-loci:start -->
 - [Manin–Ganz · Arithmetic loci in geometry and topology](ManinGanzArithmeticLoci/README.md). Rank-two automorphisms, elliptic curves with trivial normal bundle, torus retracts of nilmanifolds and chains of polarized isomorphisms.
 <!-- manin-ganz-arithmetic-loci:end -->
+
+
+<!-- exact-average-tensor-search:start -->
+- [Exact average-time tensor search](ExactAverageTensorSearch/README.md). Deterministic listing with a uniform source and arbitrary presentation and target, a proof audit, rectangular extensions, and quantum search with coherent table access.
+<!-- exact-average-tensor-search:end -->
