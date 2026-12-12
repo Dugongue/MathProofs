@@ -4407,3 +4407,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- integral-w-and-tensor-isomorphism:start -->
 - [Integral binary restriction and tensor isomorphism](IntegralWAndTensorIsomorphism/README.md). Four research drafts on integral restriction to W and other binary tensors, fixed-order transport over finite fields, proof degree for algebra tensors and integral pencil equivalences.
 <!-- integral-w-and-tensor-isomorphism:end -->
+
+
+<!-- manin-ganz-fixed-geometry:start -->
+- [Manin–Ganz · Fixed surfaces, automorphisms and projective dominance](ManinGanzFixedGeometry/README.md). Five research drafts on nonconstant maps, dimensions of components, retract surfaces, fixed loci and dominance for nonnormal projective varieties.
+<!-- manin-ganz-fixed-geometry:end -->
