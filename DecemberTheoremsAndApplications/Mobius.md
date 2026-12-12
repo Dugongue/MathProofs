@@ -1,0 +1,71 @@
+# Möbius transforms of rational images, fourth moments and a decidable theory
+
+**Status and inputs.** The geometric argument below concerns a narrow class of maps with simple branching. Compare [Pakovich, §§2.1–2.2, Lemma 2.1 and Theorems 2.2–2.3](https://arxiv.org/pdf/2107.05963) on monodromy and separated-variable curves, and [Makhul, Roche-Newton, Stevens and Warren, Theorem 3 and Corollary 8](https://arxiv.org/pdf/2009.13258) on combinatorial consequences of uniformity over the rationals. We derive an arithmetic dichotomy and decision procedure. Finiteness on individual smooth curves of genus at least two uses Faltings. The algorithmic assertions use the claimed [OpenAI Vojta Theorem A](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Vojtas-conjecture-and-strong-Bombieri-Lang-December-11-2026/paper.pdf). Uniform constants use the family argument in *Computing a uniform bound for rational points in a family*. These are informal deductions without a priority claim.
+
+## Statements
+
+Fix a number field $K$ of absolute degree at most $d$. For $F\in K(t)$ set
+$$
+S_F=F(\mathbb P^1(K)).
+$$
+Call a degree-$m$ map simple when it has exactly $2m-2$ distinct geometric branch values. Each then has a single ramification point of index two. Branching at infinity counts. Throughout, the maps $F,G$ are simple of degrees $m,n\ge4$. In particular polynomials of degree at least four are excluded by ramification at infinity. A concrete example is
+$$
+F(t)=\frac{t^4+t+1}{t^3+2}.
+$$
+The numerator and denominator are coprime. The discriminant in $t$ of $t^4+t+1-u(t^3+2)$ is
+$$
+-108u^6+108u^5-27u^4-1264u^3+2298u^2-1344u+229,
+$$
+which has gcd one with its derivative. Thus there are six distinct finite branch values.
+
+1. **Equality or bounded intersection.** For $h\in\mathrm{PGL}_2(K)$, either $F=h\circ G\circ\mu$ for a unique $\mu\in\mathrm{PGL}_2(K)$, in which case $S_F=hS_G$, or $\#(S_F\cap hS_G)\le C(d,m,n)$. The alternatives are decidable, and the finite intersection can be listed. One sufficient constant is
+   $$C(d,m,n)=2\min(m-1,n-1)+\max_{2\le g\le(m-1)(n-1)}B(d,g),$$
+   where $B$ is a uniform point bound for smooth projective curves.
+2. **All exceptional transformations.** One can list the entire set of $h$ giving equality. It is empty unless $m=n$, and otherwise has size at most $(2m-2)(2m-3)(2m-4)$. For $F=G$ these transformations form a finite group $H_F$.
+3. **Near injectivity.** For each $F$ there are only finitely many ordered pairs $x\ne y$ in $\mathbb P^1(K)$ with $F(x)=F(y)$. They can be listed and number at most $B(d,(m-2)^2)$. Thus even the exceptional transformations in item 2 have only finitely many solutions of $F(x)=hG(y)$ outside their unique graph $y=\mu(x)$.
+4. **Differences.** Every nonzero $u\in K$ has at most $C=C(d,m,m)$ representations as $a-b$ with $a,b\in S_F\cap K$. The bound is independent of $u$ and of the coefficients of $F$. The representations can be listed.
+5. **Fourth moments.** Write $A=S_F\cap K$. For finitely supported complex weights $w$ on $A$,
+   $$\sum_{u\in K}\left|\sum_{a-b=u}w_a\overline{w_b}\right|^2\le(1+C)\left(\sum_{a\in A}|w_a|^2\right)^2.$$
+   Thus $A$ is a $\Lambda(4)$ set in the discrete additive group of $K$. In particular for $K=\mathbb Q$ any integral frequencies in $A$ have the corresponding weighted fourth-moment bound on the unit circle, uniformly in the truncation.
+6. **Multiplicative and mixed expansion.** On $A^\times=A\setminus\{0\}$ the same fourth-moment inequality for ratios holds with $1+C$ replaced by $|H_F|+C$. Every finite nonempty $U\subset A^\times$ satisfies
+   $$|U+U|\ge\frac{|U|^2}{1+C},\qquad |UU|\ge\frac{|U|^2}{|H_F|+C}.$$
+   More generally, for finite $U\subset S_F\cap K$, $V\subset S_G\cap K$, one has $|U-V|\ge |U||V|/(C(d,m,n)+1)$. If both omit zero, then $|U/V|\ge |U||V|/(C(d,m,n)+E)$, where $E$ is the number of transformations in item 2 for this pair.
+7. **Decidable first-order language.** For a given $K$ take the domain $\mathbb P^1(K)$, name its individual elements, include all unary Möbius maps over $K$ and the unary predicates $S_F$ for all the simple maps above. The theory admits effective quantifier elimination in this language. Every finite unary definable set can be enumerated and infinitude of unary definable sets is decidable. Each predicate $S_F$ is itself an existential rational solvability condition. The signature allows compositions and equality tests between variables. It contains no binary field operations.
+
+## Proof of the dichotomy
+
+Replace $G$ by $h\circ G$, preserving simplicity, and consider the curve $D$ in $\mathbb P^1\times\mathbb P^1$ cut out by $F(x)=G(y)$. The rational maps are morphisms on the projective line, so this equation in homogeneous coordinates includes poles. Its bidegree is $(m,n)$. Off the branch values both covers are étale.
+
+Work first over the complex numbers. The geometric monodromy of each cover is the full symmetric group. It is transitive and generated by transpositions, and a connected graph of transpositions generates the symmetric group. The joint monodromy on the product of the sheets is a subgroup $J\subset S_m\times S_n$ surjecting onto both factors. The geometric components of $D$ correspond to its orbits on the product. Indeed the étale part is a covering space, every component dominates the target by finiteness of the two maps, and the curve is generically reduced.
+
+Consider the normal subgroup $N=\{\sigma:(\sigma,1)\in J\}$ of $S_m$. If nontrivial it acts transitively since its orbits form a block system for the primitive natural action. Surjectivity onto the other factor then makes $J$ transitive on the product. The same argument applies to the other kernel. Consequently in the reducible case both kernels are trivial and $J$ is the graph of an isomorphism $S_m\simeq S_n$. Orders give $m=n$. The branch loci must coincide since a loop around an unmatched point would give a nontrivial kernel element. Matching inertia therefore sends a transposition to a transposition, hence all transpositions to transpositions by conjugacy.
+
+Such an automorphism is inner, including in degree six. Indeed the sets of transpositions through one letter are the stars of the complete graph. Pairwise noncommuting transpositions correspond to pairwise intersecting edges. For $m\ge5$ a family of $m-1$ such edges is a star, since a nonstar family has at most the three edges of a triangle. For $m=4$ distinguish a star from a triangle by the order of the generated subgroup, $24$ versus $6$. Hence the isomorphism permutes stars and acts on transpositions by the induced relabeling of letters.
+
+After this relabeling the joint action is diagonal. The orbit of corresponding sheets is a degree-one correspondence over each source, hence the graph of a Möbius map $\mu$ satisfying $F=G\circ\mu$. It is unique because the centralizer of the natural symmetric group in itself is trivial. The graph is an algebraic component over $\overline K$ and uniqueness makes it Galois invariant. Equivalently, solving the coefficient identities gives a unique projective matrix fixed by Galois, so $\mu$ is defined over $K$.
+
+In the irreducible case let $s$ count shared branch values. The only singularities of $D$ occur where both maps ramify, by the local Jacobian criterion. At such a pair choose a common local target coordinate and local source coordinates. The equation becomes $u^2=v^2$ analytically, giving one ordinary node per shared value, including a shared value at infinity. The genus of the normalization is therefore
+$$
+g=(m-1)(n-1)-s\ge(\min(m,n)-1)(\max(m,n)-3)\ge3.
+$$
+Here the arithmetic genus follows from adjunction on the product of lines. Each smooth $K$-point lifts uniquely to a $K$-point of the normalization. Singular pairs contribute at most $s$ additional possibilities and are checked separately. The genus bound proves item 1. For effective enumeration normalize, apply Theorem A with empty divisor, $A$ the globally generated canonical bundle and the same nonnegative canonical height on both sides, tolerance $1/2$ and prescribed constant below minus the logarithmic root discriminant of $K$. The computed proper closed subset contains all $K$-points and is zero-dimensional. Solve it and test rationality, then project down and include rational nodes.
+
+Restoring $h$, a graph requires $h$ to map the branch set of $G$ onto that of $F$. The images of three fixed distinct branch values determine $h$. Enumerate the possible ordered triples, retain transformations defined over $K$ matching the sets, and test the graph identity by coefficient comparison and elimination over $\overline K$. Uniqueness supplies descent. This proves item 2.
+
+For item 3 take $G=F$. The diagonal action has exactly two orbits, so deleting the diagonal component leaves an irreducible curve of bidegree $(m-1,m-1)$. Every singularity of the original product curve lies on the diagonal at a ramification point. In the local equation $u^2=v^2$ the diagonal is one branch, so the residual curve is smooth there and smooth elsewhere. Its genus is $(m-2)^2$. The same enumeration applies. In the case $F=h\circ G\circ\mu$, substitute $y=\mu(y')$ to reduce to this calculation.
+
+## Proof of the combinatorial consequences
+
+A nonzero translation has infinite order in characteristic zero, so it cannot belong to the finite group $H_F$. Apply item 1 to $h(t)=t+u$. Each finite value in the intersection determines exactly one ordered pair, proving item 4. Cauchy–Schwarz for each nonzero $u$ bounds its weighted contribution by $C\sum_{a-b=u}|w_a|^2|w_b|^2$. The $u=0$ contribution is exactly $(\sum|w_a|^2)^2$. This proves item 5, and character orthogonality identifies the expression with the fourth moment on the compact dual.
+
+For $u\in K^\times$ apply item 1 to $h(t)=ut$. For the at most $|H_F|$ exceptional ratios use Cauchy–Schwarz on the correlation itself, bounding its modulus by $\sum|w_a|^2$. All other ratios admit at most $C$ representations. This proves the weighted ratio inequality. Taking indicator weights and using that additive energy counts equal sums as well as equal differences, and multiplicative energy counts equal products as well as equal ratios, gives both expansion inequalities by Cauchy–Schwarz.
+
+For mixed differences at most one translation can be exceptional, since two such translations would give a nonidentity translation preserving $S_F$. Each exceptional difference or ratio has at most $\min(|U|,|V|)$ representations. Its squared representation count is therefore at most $|U||V|$. For all other values sum the squared counts using the individual cap $C(d,m,n)$. Cauchy–Schwarz proves the mixed estimates in item 6, with empty sets immediate.
+
+## Proof of the decision result
+
+For a specified projective value membership in $S_F$ is decidable by univariate factorization over $K$. A unary predicate on a term $h(x)$ is membership in $S_{h^{-1}\circ F}$. All compositions of unary function symbols again give a Möbius transformation or a constant. Equality of two nonconstant terms in the same variable holds identically or on a computable set of at most two points, by the fixed-point equation of a nonidentity Möbius map.
+
+First consider a conjunction of unary literals. A membership in a specified finite set reduces to direct testing. Otherwise collect any finite exclusions and identify identical image predicates using item 1. A predicate required both positively and negatively gives the empty set. Two distinct positive predicates reduce the problem to a computable finite intersection by item 1. Exactly one positive predicate and any finite number of distinct negative ones leave an infinite set since each forbidden image removes only finitely many elements. With no positive predicate, choose a translate of the example quartic image that differs from all finitely many forbidden images. Distinct translations of that image are distinct by item 4, so search terminates using the equality test. Its intersection with each forbidden image is finite. The complement in question is therefore infinite. These cases decide finiteness and enumerate all finite answers.
+
+Now eliminate $\exists x$ after writing the quantifier-free matrix in disjunctive normal form. Work with one conjunction. An equality between an invertible term in $x$ and a term independent of $x$ gives an immediate substitution. Without such an equality, the only remaining links to other variables are finitely many disequalities $x\ne h_i(y_i)$. Decide the unary part as above. If it is infinite, any assignment to the other variables leaves at least one possible $x$. If finite, substitute its enumerated solutions in a finite disjunction. Preserve all conditions independent of $x$. Negation treats universal quantifiers. Iterating decides sentences and reduces unary formulas to the already solved case. $\square$
