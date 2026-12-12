@@ -6665,3 +6665,10 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 
 [Lean proof](Mathproof/ProbeSynthesisSize.lean) · For a unit path compared with the mirror pair (4,1) and (1,4), every finite catalyst with N blocks achieving a uniform comparison factor r satisfies 4r − 1 ≥ 1/(288 N²). This lower bound is independent of the wire dimensions.
 <!-- probesynthesissize:end -->
+
+
+<!-- manincubicclosure:start -->
+### Equivalence closures on a single cubic graph
+
+[Lean proof](Mathproof/ManinCubicClosure.lean) · For any uniformly enumerable sequence of directed relations, one fixed cubic integer graph realizes all their equivalence closures by unit steps. A primitive recursive injection selects infinitely many disjoint arithmetic progressions for each relation. No path between marked points can leave a selected progression and end on a different progression.
+<!-- manincubicclosure:end -->
