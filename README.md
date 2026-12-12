@@ -6458,3 +6458,10 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 
 [Lean proof](Mathproof/ProbeSynthesisLimit.lean) · One sequence of finite catalysts works for every pair of nonempty finite path sums with positive integer dimensions. After tensoring both sides with the same catalyst, the supremum of the one-copy ratio over positive real probes converges to the maximum placement price ratio over the closed unit interval. The theorem gives convergence without a rate.
 <!-- probesynthesislimit:end -->
+
+
+<!-- maninuniversalpairs:start -->
+### Universal coding across pairs of fixed marks
+
+[Lean proof](Mathproof/ManinUniversalPairs.lean) · One quadratic cone has coherent solutions to every translated two-mark profile at all finite moduli. For every uniformly enumerable sequence of predicates, its rows can be read by integral solvability on pairwise disjoint arithmetic progressions. For any finite set of marks, all sufficiently late copies of every row work from the first input for every distinct pair in the set. The cutoff is uniform in the row.
+<!-- maninuniversalpairs:end -->
