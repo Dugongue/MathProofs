@@ -5012,3 +5012,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- rank-two-integer-paths:start -->
 - [Rank two and infinite paths](RankTwoIntegerPaths/README.md) gives a sharp rank threshold for one affine bilinear edge equation. Rank two realizes every effectively closed Baire space subset, while all finite local path counts have the same explicit form. Written proof conditional on real and p-adic logarithmic independence, with unconditional formal-variable results.
 <!-- rank-two-integer-paths:end -->
+
+
+<!-- special-linear-tensor-transport-threeslots:start -->
+- [A single relation of degree q plus two at high analytic rank](SpecialLinearTensorTransport/ThreeSlots.md) — The unrestricted special linear problem reduces to multiplication modulo a restricted high rank relation via character tests. Informal proof over fixed finite fields. The unrestricted reduction remains open.
+<!-- special-linear-tensor-transport-threeslots:end -->
