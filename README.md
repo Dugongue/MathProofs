@@ -4747,3 +4747,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- proof-primepowersavingsfortensornetworks:start -->
 - [Prime powers admitting short tensor networks](PrimePowerSavingsForTensorNetworks/README.md) — Conditional on adelic tensor comparison, a weighted product of all prime powers permitting a cost saving is bounded by the Frobenius norm, sharply even at full flattening rank. Written proof.
 <!-- proof-primepowersavingsfortensornetworks:end -->
+
+
+<!-- special-linear-tensor-transport-boxes:start -->
+- [Computing field norms by descending products on partial assignments](SpecialLinearTensorTransport/Boxes.md) — A single ordinary tensor comparison handles multiplication isotopes for a family of primitive extensions with factorial normal closure. Informal proof over number fields. The unrestricted reduction remains open.
+<!-- special-linear-tensor-transport-boxes:end -->
