@@ -1,0 +1,8 @@
+Add GenusOnePointProblemsOfPeriodPrimeToTheDegreeAreManyOneInvariantUnderFiniteExtensionsOfNumberFields: many-one base change for genus-one points of period prime to the degree
+
+Restriction-corestriction: C(K) nonempty iff C(L) nonempty when gcd(per C,[L:K])=1;
+two coprime extensions decide any genus-one curve; primary decomposition isolates
+the obstruction ker(H^1(K,J)->H^1(L,J)); RANK(K) <=_tt GO^[q](K) and <=_tt
+GO^[q](L) for q not dividing [L:K]; hardness transfer and Sha[q^inf] injection.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
