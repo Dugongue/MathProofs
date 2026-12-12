@@ -1,0 +1,9 @@
+Add ManinConjectureHoldsOverEveryRingOfSIntegers: Manin 7.2 over every O_{K,S}, one reduction for all S
+
+Literal form of Manin's Conjecture 7.2 over every ring of S-integers of
+every number field, S arbitrary (all subrings of Q included), uniform in S;
+frame normalization over Dedekind rings by valuations; over Z[1/S] the
+problem is many-one equivalent to H10 there, for every B != 0. Written
+proof, not independently audited.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

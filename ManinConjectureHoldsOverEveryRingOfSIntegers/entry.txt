@@ -1,0 +1,1 @@
+- [ManinConjectureHoldsOverEveryRingOfSIntegers](ManinConjectureHoldsOverEveryRingOfSIntegers/) — Manin's fixed-bilinear problem is Σ⁰₁-hard over every O_{K,S}, any set S, by one reduction; over each subring of ℚ it has exactly the degree of Hilbert's tenth problem.

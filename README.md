@@ -3432,3 +3432,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- number-field-residue-fields-force-undecidable-hilbert-tenth:start -->
 - [NumberFieldResidueFieldsForceUndecidableHilbertTenth](NumberFieldResidueFieldsForceUndecidableHilbertTenth/) — Every field of characteristic 0 with a number-field residue place has Sigma^0_1-hard H10 by a many-one reduction (Poonen projective models plus the valuative criterion, no embedded-residue hypothesis); every finitely generated field of characteristic 0 has Sigma^0_1-complete H10.
 <!-- number-field-residue-fields-force-undecidable-hilbert-tenth:end -->
+
+
+<!-- manin-conjecture-holds-over-every-ring-of-sintegers:start -->
+- [ManinConjectureHoldsOverEveryRingOfSIntegers](ManinConjectureHoldsOverEveryRingOfSIntegers/) — Manin's fixed-bilinear problem is Σ⁰₁-hard over every O_{K,S}, any set S, by one reduction; over each subring of ℚ it has exactly the degree of Hilbert's tenth problem.
+<!-- manin-conjecture-holds-over-every-ring-of-sintegers:end -->
