@@ -1,0 +1,5 @@
+Add GroupsWithANonVirtuallyAbelianNilpotentSubgroupHaveUndecidableEquationsAndSolLatticesAndBianchiGroupsAreTheResidualCase: N_max groups with a non-virtually-abelian nilpotent subgroup have Sigma01-complete equations
+
+Promotes Garreta-Miasnikov-Ovchinnikov Thm 4.16/4.31 via Koymans-Pagano / ABHS. Residual case (all nilpotent subgroups virtually abelian): O x| U incl. Sol lattices, subgroups of GL_2 incl. Bianchi groups, D^x.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
