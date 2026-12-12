@@ -5741,3 +5741,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- tensor-geometry-networkphase:start -->
 - [The relay separation threshold with a variable wire price](Mathproof/TensorGeometry/NetworkPhase.lean). For rectangle sides $W\ge H>0$ and diagonal $D$, charge $t\ge 0$ per unit relay wire. Lean proves the two-triple optimum is $H+D$ for $t\ge W/D$ and $H+tW+H\sqrt{1-t^2}$ below the threshold. The Euclidean tariff is $t=1$.
 <!-- tensor-geometry-networkphase:end -->
+
+
+<!-- tensor-geometry-arithmeticmodifiedwire:start -->
+- [Exact error for modified integral wires](Mathproof/TensorGeometry/ArithmeticModifiedWire.lean). Suppose $M$ differs from $I_n$ in at most $r$ rows or at most $r$ columns, and $q>1$ does not divide its determinant. Lean proves the minimum squared Frobenius norm of $M-A-qG$ for integral matrices with $\operatorname{rank}(A)\le r$ is $\max(n-r,0)$.
+<!-- tensor-geometry-arithmeticmodifiedwire:end -->
