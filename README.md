@@ -4942,3 +4942,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- proof-liftingboundedassociatortruncations:start -->
 - [Lifting bounded rational associator truncations](LiftingBoundedAssociatorTruncations/README.md) — Homogeneous corrections preserve the sharper factorial denominator bound, giving rational and local extensions with weak approximation. Written proof.
 <!-- proof-liftingboundedassociatortruncations:end -->
+
+
+<!-- tensorfieldactions-results:start -->
+- [Polynomial mean tensor search with a supplied field action](TensorFieldActions/README.md). Research drafts on simultaneous Frobenius constraints and exact polynomial-space listing.
+<!-- tensorfieldactions-results:end -->
