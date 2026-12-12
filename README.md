@@ -4607,3 +4607,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- special-linear-tensor-transport-intrinsic:start -->
 - [Recovering rigid tensors through three large subspaces](SpecialLinearTensorTransport/Intrinsic.md) — Rank gaps expose a diagram with six spaces. A direct algorithm with witnesses covers a rigid family in every characteristic. Informal proof over fixed finite fields. The unrestricted reduction remains open.
 <!-- special-linear-tensor-transport-intrinsic:end -->
+
+
+<!-- proof-mixedplaceschedulegrowth:start -->
+- [Growth of simultaneous real and p-adic visit schedules](MixedPlaceScheduleGrowth/README.md) — Conditional on the stated family 382 and 383 inputs, decide finite visits, compute the counting exponent and exhibit a grid with bounded gaps for infinite schedules. Written proof.
+<!-- proof-mixedplaceschedulegrowth:end -->
