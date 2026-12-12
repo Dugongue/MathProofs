@@ -5252,3 +5252,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- proof-simultaneousradicaldegreesovermaximalabelianextensions:start -->
 - [Simultaneous radical degrees over maximal abelian extensions](SimultaneousRadicalDegreesOverMaximalAbelianExtensions/README.md) — A single effective threshold and an affine integer matrix determine power relations and Kummer degrees at all exponents for rational functions on a torus orbit. Written proof conditional on effective truncated Vojta.
 <!-- proof-simultaneousradicaldegreesovermaximalabelianextensions:end -->
+
+
+<!-- proof-twointegerindiceswithchangingcoefficientforms:start -->
+- [Two integer indices with changing coefficient forms](TwoIntegerIndicesWithChangingCoefficientForms/README.md) — Decide Boolean combinations of Presburger conditions, polynomial equations and exponential equalities with one affine coefficient variable per equality. Written proof conditional on effective truncated Vojta.
+<!-- proof-twointegerindiceswithchangingcoefficientforms:end -->
