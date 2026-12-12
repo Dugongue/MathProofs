@@ -4432,3 +4432,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- exact-average-tensor-search:start -->
 - [Exact average-time tensor search](ExactAverageTensorSearch/README.md). Deterministic listing with a uniform source and arbitrary presentation and target, a proof audit, rectangular extensions, and quantum search with coherent table access.
 <!-- exact-average-tensor-search:end -->
+
+
+<!-- manin-ganz-projective-orbits:start -->
+- [Manin–Ganz · Projective isomorphism, contractions and rational approximation](ManinGanzProjectiveOrbits/README.md). K3 restriction groups and fourfolds, universal contraction chains, rational accumulation at smooth fibres and towers of ramified covers.
+<!-- manin-ganz-projective-orbits:end -->
