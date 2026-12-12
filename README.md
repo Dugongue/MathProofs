@@ -6546,3 +6546,11 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 
 [Lean proof](Mathproof/ManinEquivalenceGraph.lean) · Every recursively enumerable equivalence relation on the natural numbers occurs as unit-step connectivity along one marked affine ray of integer zeros of a polynomial of degree at most five. The polynomial has a unique output for every assignment of the other coordinates. Two marked points are connected exactly when their indices are equivalent. The graph may depend on the relation.
 <!-- maninequivalencegraph:end -->
+
+
+<!-- sphere-retraction-applications-2:start -->
+- [Every enumerable complex of bounded dimension as simultaneous sphere restrictions](SphereRetractionApplications/Faces.md). An affine line already gives undecidable retraction. Quadratic marks realize arbitrary computably enumerable compatibility graphs of individually retractable spheres.
+- [One shared bit and the continuity of Nash equilibria](SphereRetractionApplications/Markets.md). Fixed action counts give an exact regret gap for continuous selections. One shared private bit restores optimality.
+- [The exact covering degrees that split a nilmanifold bundle](SphereRetractionApplications/Algebra.md). The least degrees of splitting covers and regular splitting covers can be eight and thirty-two despite profinite splitting.
+- [Signed vertex labels, graph multicoloring and noncomputable limiting costs](SphereRetractionApplications/Networks.md). The number of labelings needed for simultaneous signed counts has a sharp factor-two approximation threshold.
+<!-- sphere-retraction-applications-2:end -->
