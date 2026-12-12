@@ -4447,3 +4447,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- manin-ganz-ordinary-isomorphism:start -->
 - [Manin–Ganz · Ordinary isomorphism of smooth projective varieties](ManinGanzOrdinaryIsomorphism/README.md). Research drafts proposing a universal isomorphism relation on a smooth projective family of simply connected varieties of Kodaira dimension zero.
 <!-- manin-ganz-ordinary-isomorphism:end -->
+
+
+<!-- manin-ganz-point-orbits:start -->
+- [Manin–Ganz · Point orbits, conjugacy and dominant morphisms](ManinGanzPointOrbits/README.md). Six research drafts on point blowups, automorphism groups, dominant morphisms, finite étale covers and K3 specialization.
+<!-- manin-ganz-point-orbits:end -->
