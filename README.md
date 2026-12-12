@@ -4522,3 +4522,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- special-linear-tensor-transport-solvable:start -->
 - [Tensor determinants under solvable matrix group covers](SpecialLinearTensorTransport/Solvable.md) — A deterministic TI oracle algorithm handles given solvable matrix covers without a bound on their prime divisors. Informal proof over fixed finite fields. The unrestricted reduction remains open.
 <!-- special-linear-tensor-transport-solvable:end -->
+
+
+<!-- special-linear-tensor-transport-operators:start -->
+- [Three adjoint algebras and simultaneous tensor determinants](SpecialLinearTensorTransport/Operators.md) — Tests on the input tensors use genuine pair automorphisms to remove inner changes of basis and reduce the remaining small multiplicities to TI. Informal proof over fixed finite fields. The unrestricted reduction remains open.
+<!-- special-linear-tensor-transport-operators:end -->
