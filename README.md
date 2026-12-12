@@ -5567,3 +5567,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- tensoroperatorconstraints-results:start -->
 - [Tensor comparison with operator constraints and intrinsic symmetries](TensorOperatorConstraints/README.md). Research drafts on common centralizers, rank estimates and a binary covector.
 <!-- tensoroperatorconstraints-results:end -->
+
+
+<!-- december-theorems-and-applications:start -->
+**Consequences of the [December 12 manuscripts](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/history.md)**. Informal deductions and applications to bilinear decision problems, relative to the cited preprints. Additional hypotheses are indicated separately. [Schanuel and integer feasibility](DecemberTheoremsAndApplications/Algorithms.md)
+<!-- december-theorems-and-applications:end -->
