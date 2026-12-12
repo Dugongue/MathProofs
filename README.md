@@ -3557,3 +3557,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- quadratically-many-predicate-tests-suffice-for-integrality-in-every-number-field:start -->
 - [QuadraticallyManyPredicateTestsSufficeForIntegralityInEveryNumberField](QuadraticallyManyPredicateTestsSufficeForIntegralityInEveryNumberField/) — A Diophantine O_F-superset without negative odd valuations needs only n^2 Pheidas-predicate tests (not binom(2n,n)), so the unknown count of the Bhargava-Burungale definition of Z drops from exponential to quadratic in the degree.
 <!-- quadratically-many-predicate-tests-suffice-for-integrality-in-every-number-field:end -->
+
+
+<!-- rotation-groups-of-every-quadratic-form-of-dimension-three-or-at-least-five-have-undecidable-existential-theory-over-every-number-field:start -->
+- [RotationGroupsOfEveryQuadraticFormOfDimensionThreeOrAtLeastFiveHaveUndecidableExistentialTheoryOverEveryNumberField](RotationGroupsOfEveryQuadraticFormOfDimensionThreeOrAtLeastFiveHaveUndecidableExistentialTheoryOverEveryNumberField/) — For every number field K, the existential theory of SO(q)(K) is Sigma^0_1-complete for every quadratic form of dimension 3 or at least 5 (anisotropic higher-rank forms via centralisers reducing to SO(3) times a finite 2-group), O(q)(K) likewise for anisotropic q; DP of B_n(R), n >= 3, and of rank >= 2 Chevalley groups is Sigma^0_1-hard over every subring of every number field.
+<!-- rotation-groups-of-every-quadratic-form-of-dimension-three-or-at-least-five-have-undecidable-existential-theory-over-every-number-field:end -->

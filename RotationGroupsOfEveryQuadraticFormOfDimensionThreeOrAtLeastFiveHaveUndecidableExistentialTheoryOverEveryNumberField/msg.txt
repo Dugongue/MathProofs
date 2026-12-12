@@ -1,0 +1,5 @@
+Add RotationGroupsOfEveryQuadraticFormOfDimensionThreeOrAtLeastFiveHaveUndecidableExistentialTheoryOverEveryNumberField: SO(q)(K) for dim q = 3 or >= 5
+
+Centralisers of rotations of a complement U reduce anisotropic SO(q), dim q >= 5, to SO(3) times a finite central 2-group, where the commuting-half-turn plane interpretation survives; with the dilation law this gives Sigma^0_1-complete existential theory of SO(q)(K) for every q of dimension 3 or >= 5 over every number field. Also DP(B_n(R)), n >= 3, and rank >= 2 Chevalley groups are Sigma^0_1-hard over every subring. Dimension 4 and SL_1(D) stay open.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
