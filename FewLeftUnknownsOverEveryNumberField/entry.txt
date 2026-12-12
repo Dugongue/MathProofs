@@ -1,0 +1,1 @@
+- [FewLeftUnknownsOverEveryNumberField](FewLeftUnknownsOverEveryNumberField/) — Over every number field K the left-unknown threshold of bilinear systems is finite and pinned to {n*(K), n*(K)+1} by the unknown threshold of Hilbert's tenth problem; three left unknowns reduce to genus-one curves.

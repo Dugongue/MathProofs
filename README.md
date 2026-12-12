@@ -3442,3 +3442,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- uniform-diophantine-integers-across-number-fields:start -->
 - [UniformDiophantineIntegersAcrossNumberFields](UniformDiophantineIntegersAcrossNumberFields/) — Definitions of Z in number fields can be parameter-free but never uniform along a family cofinal in a large algebraic field (all number fields, all totally real, all totally p-adic); recognising a definition is Pi^0_2-complete; Z is Diophantine in an infinite algebraic field iff one formula is sound along its number subfields.
 <!-- uniform-diophantine-integers-across-number-fields:end -->
+
+
+<!-- few-left-unknowns-over-every-number-field:start -->
+- [FewLeftUnknownsOverEveryNumberField](FewLeftUnknownsOverEveryNumberField/) — Over every number field K the left-unknown threshold of bilinear systems is finite and pinned to {n*(K), n*(K)+1} by the unknown threshold of Hilbert's tenth problem; three left unknowns reduce to genus-one curves.
+<!-- few-left-unknowns-over-every-number-field:end -->

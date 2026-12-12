@@ -1,0 +1,9 @@
+Add FewLeftUnknownsOverEveryNumberField: left-unknown thresholds of bilinear systems over every number field
+
+BLIN_r(K) decidable for r <= 2, sandwiched between HTP_{r-1}(K) and
+HTP_r(K); hence r*(K) in {n*(K), n*(K)+1}, finite for every K; explicit
+bounds in the width of a definition of Z in K; subring-uniform hardness;
+BLIN_3(K) reduces to genus-one curves. Written proof, not independently
+audited.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
