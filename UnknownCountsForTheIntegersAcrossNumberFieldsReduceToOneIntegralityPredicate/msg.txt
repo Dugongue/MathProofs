@@ -1,0 +1,5 @@
+Add UnknownCountsForTheIntegersAcrossNumberFieldsReduceToOneIntegralityPredicate: where the unknown count of number-field definitions of Z grows
+
+A count analysis of the abc-case construction: every component is bounded except the norm polynomial of the integrality predicate (exponential in the degree) and the per-place valuation-ring conditions. An absolute N for all number fields reduces to a bounded-size integrality predicate. Partial result with kills.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

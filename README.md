@@ -3517,3 +3517,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- two-left-unknown-bilinear-systems-are-decidable-over-every-principal-ring-of-sintegers:start -->
 - [TwoLeftUnknownBilinearSystemsAreDecidableOverEveryPrincipalRingOfSIntegers](TwoLeftUnknownBilinearSystemsAreDecidableOverEveryPrincipalRingOfSIntegers/) — BLIN_2 is decidable over every principal ring of S-integers of a number field (so over O_K for class number one, and over O_{K,S} for all large S); for general O_{K,S} one class-twisted branch remains.
 <!-- two-left-unknown-bilinear-systems-are-decidable-over-every-principal-ring-of-sintegers:end -->
+
+
+<!-- unknown-counts-for-the-integers-across-number-fields-reduce-to-one-integrality-predicate:start -->
+- [UnknownCountsForTheIntegersAcrossNumberFieldsReduceToOneIntegralityPredicate](UnknownCountsForTheIntegersAcrossNumberFieldsReduceToOneIntegralityPredicate/) — The number-field definition of Z has boundedly many unknowns except for one norm-polynomial integrality predicate and per-place conditions; an absolute N for all K reduces to a bounded-size superset of O_F without negative odd valuations (partial).
+<!-- unknown-counts-for-the-integers-across-number-fields-reduce-to-one-integrality-predicate:end -->
