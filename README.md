@@ -6001,3 +6001,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- universal-consecutive-blocks-in-one-quadratic-image:start -->
 - [Universal consecutive blocks in one quadratic image](ManinSquareBlocks/ManinSquareBlocks.lean). For every positive width $m$ and uniformly enumerable array $R(r,n)$ one can choose a positive multiple $b$ of $m$ so that membership at $(b(2n+1))^2+r$ equals $R(r,n)$ for all $r<m$. The integral quadratic map and affine target line are fixed before the width or array is given. All multiples of each selected target by integers at least two are represented. Lean 4.33 with [ManinUniversalLine](ManinUniversalLine/ManinUniversalLine.lean).
 <!-- universal-consecutive-blocks-in-one-quadratic-image:end -->
+
+
+<!-- manin-arithmetic-readings:start -->
+- **Bilinear arithmetic and the Manin programme** — [Rank two, tropical feasibility and sparse recovery](ManinArithmetic/FormsAndValuations.md). Written proofs.
+<!-- manin-arithmetic-readings:end -->
