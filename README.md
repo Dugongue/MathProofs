@@ -5736,3 +5736,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- tensor-geometry-extremalalphabet:start -->
 - [Optimal ordered separation with prescribed alphabets](Mathproof/TensorGeometry/ExtremalAlphabet.lean). For arbitrary finite alphabets and any set of exact exclusion profiles, discard profiles that exhaust an alphabet. Lean proves the longest self-surviving sequence rejecting all earlier words has length equal to the size of the downward closure of the remaining profiles.
 <!-- tensor-geometry-extremalalphabet:end -->
+
+
+<!-- tensor-geometry-networkphase:start -->
+- [The relay separation threshold with a variable wire price](Mathproof/TensorGeometry/NetworkPhase.lean). For rectangle sides $W\ge H>0$ and diagonal $D$, charge $t\ge 0$ per unit relay wire. Lean proves the two-triple optimum is $H+D$ for $t\ge W/D$ and $H+tW+H\sqrt{1-t^2}$ below the threshold. The Euclidean tariff is $t=1$.
+<!-- tensor-geometry-networkphase:end -->
