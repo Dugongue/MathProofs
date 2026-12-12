@@ -5417,3 +5417,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- special-linear-tensor-transport-probes:start -->
 - [Short lists of slices from the ranks of individual arguments](SpecialLinearTensorTransport/Probes.md) — Explicit enumeration of every comparison via a commutant bound using the rank distribution and a block normalization. Informal proof over fixed finite fields. The unrestricted reduction remains open.
 <!-- special-linear-tensor-transport-probes:end -->
+
+
+<!-- special-linear-tensor-transport-sparse:start -->
+- [Tensor comparison from sparse support in unknown bases](SpecialLinearTensorTransport/Sparse.md) — Bounded hidden degree reduces to graph isomorphism. With a witness entry at each nonisolated index, search and counting are polynomial without an oracle. Informal proof over fixed finite fields. The unrestricted reduction remains open.
+<!-- special-linear-tensor-transport-sparse:end -->
