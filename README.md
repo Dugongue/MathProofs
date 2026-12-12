@@ -4482,3 +4482,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- tensor-thresholds-and-search:start -->
 - [Exact tensor and form search and two measurement thresholds](TensorThresholdsAndSearch/README.md). Research drafts on deterministic mean-time comparison, hidden shift success probabilities and adaptive low-rank queries.
 <!-- tensor-thresholds-and-search:end -->
+
+
+<!-- manin-ganz-sixfold:start -->
+- [Manin–Ganz · A six-dimensional companion family](ManinGanzSixfold/README.md). Five drafts on a proposed counterexample to Mazur’s finiteness conjecture for companions, explicit geometry and descent.
+<!-- manin-ganz-sixfold:end -->
