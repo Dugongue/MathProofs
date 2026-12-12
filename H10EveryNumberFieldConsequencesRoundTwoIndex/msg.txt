@@ -1,0 +1,5 @@
+Add H10EveryNumberFieldConsequencesRoundTwoIndex: round-two consequences of H10 over every number field
+
+Index of twelve packages: logic over subrings, infinite algebraic fields, Hasse principle, group equations, uniformity, counts.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

@@ -1,0 +1,1 @@
+- [H10EveryNumberFieldConsequencesRoundTwoIndex](H10EveryNumberFieldConsequencesRoundTwoIndex/) — Round two: twelve more packages from ℤ Diophantine in every number field (Matiyasevich over every subring, Hasse principle undecidable over every K, first-order top in every degree, group equations, uniformity).

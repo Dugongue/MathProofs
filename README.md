@@ -3522,3 +3522,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- unknown-counts-for-the-integers-across-number-fields-reduce-to-one-integrality-predicate:start -->
 - [UnknownCountsForTheIntegersAcrossNumberFieldsReduceToOneIntegralityPredicate](UnknownCountsForTheIntegersAcrossNumberFieldsReduceToOneIntegralityPredicate/) — The number-field definition of Z has boundedly many unknowns except for one norm-polynomial integrality predicate and per-place conditions; an absolute N for all K reduces to a bounded-size superset of O_F without negative odd valuations (partial).
 <!-- unknown-counts-for-the-integers-across-number-fields-reduce-to-one-integrality-predicate:end -->
+
+
+<!-- h10-every-number-field-consequences-round-two-index:start -->
+- [H10EveryNumberFieldConsequencesRoundTwoIndex](H10EveryNumberFieldConsequencesRoundTwoIndex/) — Round two: twelve more packages from ℤ Diophantine in every number field (Matiyasevich over every subring, Hasse principle undecidable over every K, first-order top in every degree, group equations, uniformity).
+<!-- h10-every-number-field-consequences-round-two-index:end -->
