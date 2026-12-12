@@ -4467,3 +4467,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- cubic-alternating-rectangular:start -->
 - [Cubic and alternating forms, rectangular tensors and MinRank](CubicAlternatingAndRectangular/README.md). Research drafts on canonization by marked cycles, wide matrix spaces and linear sketch bounds.
 <!-- cubic-alternating-rectangular:end -->
+
+
+<!-- manin-ganz-companions:start -->
+- [Manin–Ganz · Companions, finite generation and universal comparison](ManinGanzCompanions/README.md). Six drafts on everywhere locally isomorphic varieties, automorphism groups, quadratic twists, profinite conjugacy and degrees.
+<!-- manin-ganz-companions:end -->
