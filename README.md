@@ -3452,3 +3452,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- abelian-images-and-diophantine-integers-over-every-number-field:start -->
 - [AbelianImagesAndDiophantineIntegersOverEveryNumberField](AbelianImagesAndDiophantineIntegersOverEveryNumberField/) — Abelian-variety images of K-points in an integer-valued variety lie in finitely many fibres, so one- and finitely-many-map arithmetic Bombieri-Lang forms fail over every number field; the Hindry-Silverman union form stays open because the deduction that refuted it has a gap.
 <!-- abelian-images-and-diophantine-integers-over-every-number-field:end -->
+
+
+<!-- hilbert-tenth-over-number-fields-lean-from-alpoge-abc-with-five-gaps:start -->
+- [HilbertTenthOverNumberFieldsLeanFromAlpogeAbcWithFiveGaps](HilbertTenthOverNumberFieldsLeanFromAlpogeAbcWithFiveGaps/) — Lean: H10 undecidable over every number field from Alpöge's announced abc plus five named gaps in Theorem B of arXiv 2612.08971 (partial formalization; Lemma 5.1 and the DPRM transfer fully proved)
+<!-- hilbert-tenth-over-number-fields-lean-from-alpoge-abc-with-five-gaps:end -->

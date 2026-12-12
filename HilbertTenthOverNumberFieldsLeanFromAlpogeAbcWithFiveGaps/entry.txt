@@ -1,0 +1,1 @@
+- [HilbertTenthOverNumberFieldsLeanFromAlpogeAbcWithFiveGaps](HilbertTenthOverNumberFieldsLeanFromAlpogeAbcWithFiveGaps/) — Lean: H10 undecidable over every number field from Alpöge's announced abc plus five named gaps in Theorem B of arXiv 2612.08971 (partial formalization; Lemma 5.1 and the DPRM transfer fully proved)

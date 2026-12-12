@@ -1,0 +1,8 @@
+Add HilbertTenthOverNumberFieldsLeanFromAlpogeAbcWithFiveGaps: Lean H10(K) from abc, five gaps open
+
+Main theorem: Alpoge's announced AbcInequalityFields.Statement plus five named
+gaps from Theorem B of arXiv 2612.08971 imply H10 is undecidable over every
+number field. Axioms: propext, Classical.choice, Quot.sound. Lemma 5.1 (explicit
+Belyi map) and the DPRM transfer are fully proved. Partial formalization.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
