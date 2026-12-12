@@ -5302,3 +5302,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- proof-galoiscriterionforellipticisogenyclasses:start -->
 - [A Galois criterion for elliptic isogeny classes](GaloisCriterionForEllipticIsogenyClasses/README.md) — An unconditional torsion field dichotomy characterizes finite intersection, and under effective mixed Zilber–Pink also characterizes definable rectangle decompositions. Written proof.
 <!-- proof-galoiscriterionforellipticisogenyclasses:end -->
+
+
+<!-- proof-sineequationsfromentiretocontinuous:start -->
+- [Sine equations from entire to continuous functions](SineEquationsFromEntireToContinuous/README.md) — One fixed equation with the coordinate and sine encodes infinite branches simultaneously across four familiar rings of functions of one real variable. Unconditional written proof.
+<!-- proof-sineequationsfromentiretocontinuous:end -->
