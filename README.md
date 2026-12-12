@@ -5654,3 +5654,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- tensor-geometry-extremalexclusion:start -->
 - [Sharp ordered separation with coordinate exclusions](Mathproof/TensorGeometry/ExtremalExclusion.lean). Each word passes its own coordinate tests, which reject every earlier word. With at most $d_i$ forbidden symbols at position $i$, Lean proves the sharp bound $\prod_i(d_i+1)$ by polynomial filters and exhibits a rational grid attaining it. This is a case of the multipartite two-families theorem.
 <!-- tensor-geometry-extremalexclusion:end -->
+
+
+<!-- tensor-geometry-arithmeticwire:start -->
+- [The exact integral wire approximation error](Mathproof/TensorGeometry/ArithmeticWire.lean). For every integer modulus $q>1$, Lean proves that the minimum squared Frobenius norm of $I_n-A-qG$ over integer matrices with $\operatorname{rank}(A)\le r$ and unrestricted $G$ is $\max(n-r,0)$.
+<!-- tensor-geometry-arithmeticwire:end -->
