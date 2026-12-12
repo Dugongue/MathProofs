@@ -6672,3 +6672,10 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 
 [Lean proof](Mathproof/ManinCubicClosure.lean) · For any uniformly enumerable sequence of directed relations, one fixed cubic integer graph realizes all their equivalence closures by unit steps. A primitive recursive injection selects infinitely many disjoint arithmetic progressions for each relation. No path between marked points can leave a selected progression and end on a different progression.
 <!-- manincubicclosure:end -->
+
+
+<!-- matchingsynthesissolvable:start -->
+### An exponential bound for simultaneous triple products in group powers
+
+[Lean proof](Mathproof/MatchingSynthesisSolvable.lean) · Let G be a finite group with a nontrivial solvable normal subgroup. Every simultaneous triple product family in Gᵐ satisfies (∑ᵢ (|Xᵢ||Yᵢ||Zᵢ|)^(2/3))³ ≤ |G|^(3m) (27/32)ᵐ. This includes every nontrivial finite solvable group and allows arbitrary dependence across coordinates.
+<!-- matchingsynthesissolvable:end -->
