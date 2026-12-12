@@ -5816,3 +5816,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- fixed-quadratic-images-for-recursively-enumerable-sets:start -->
 - [One fixed quadratic map for each recursively enumerable set](ManinFixedImage/ManinFixedImage.lean). Given any recursively enumerable set $R$ of natural numbers, a single integral quadratic map has $(1,1,n,0)$ in its image exactly for $n\in R$. Its coefficients and dimensions are independent of $n$. Every output with first coordinate at least 2 is attained. The degree set for $Q(x)=d^2(1,1,n,0)$ is all integers for members and all except $\pm1$ otherwise. This strengthens the [varying-map construction](ManinQuadraticRay/ManinQuadraticRay.lean) using Freer’s Hilbert10 and the Manin gate compiler. Lean 4.33 with `Mathproof.ManinKPFreerGateAdapter`.
 <!-- fixed-quadratic-images-for-recursively-enumerable-sets:end -->
+
+
+<!-- undecidable-unit-moves-between-feasible-manin-assignments:start -->
+- [Unit moves between feasible Manin assignments](ManinUnitEdits/ManinUnitEdits.lean). A move adds or subtracts one in a single integer coordinate. Two prescribed endpoints always satisfy the constraints. The graph is connected if the original Manin system has a solution and otherwise has exactly two components distinguished by one control coordinate. Both endpoint reachability and connectivity are undecidable on system codes when the reduced adjoint center has an integer character. Inspired by the [Myrisiotis edit graph problem](https://github.com/kolinhuang0427/open-math-results/tree/313fcff443d5470f67193aefae7e4f8baecf1ca0/targets/myrisiotis-2611.09020-edit-graph). Lean 4.33 with `Mathproof.ManinKPFinal`.
+<!-- undecidable-unit-moves-between-feasible-manin-assignments:end -->
