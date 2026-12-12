@@ -5387,3 +5387,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- proof-congruenceequivalentperiodringswithdifferentdiophantinedegrees:start -->
 - [Identical congruence quotients and different Diophantine degrees](CongruenceEquivalentPeriodRingsWithDifferentDiophantineDegrees/README.md) — Rings in one period field share all congruence quotients compatibly, all finite quotients and the same units, while one quartic realizes arbitrary oracle jumps. Conditional written proof.
 <!-- proof-congruenceequivalentperiodringswithdifferentdiophantinedegrees:end -->
+
+
+<!-- rank-three-prime-bank-reconstruction:start -->
+[Rank Three Prime Bank Reconstruction](RankThreePrimeBankReconstruction/README.md) gives an unconditional informal proof of the exact rank-three synchronized-measurement thresholds for finite V = F_2^r sets, including the binary affine-plane complement formula and the Gaussian triple-measurement count; its Lens prime realization is conditional on effective Chebotarev under Dedekind ERH, its line realization uses Ganz's full-line-scheme theorem, and its period/tensor compatibility statements use the cited December inputs.
+<!-- rank-three-prime-bank-reconstruction:end -->
