@@ -6246,3 +6246,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- the-equal-degree-spectrum-for-two-distinct-markings:start -->
 - [Equal degrees at two markings](ManinPairedMarks/ManinPairedMarks.lean). On the [marked cone](ManinFixedMarks/ManinFixedMarks.lean), marks $n+s,n-s$ for natural $n$ and nonzero integral $s$ have exactly the common degrees obtained by multiplying the degree spectrum at $n$ by $1+s^2$. For marks $j,k$ with odd sum, the common degrees are precisely the multiples of $4(4+(j-k)^2)$. Lean 4.33.
 <!-- the-equal-degree-spectrum-for-two-distinct-markings:end -->
+
+
+<!-- tensor-geometry-pathuniform:start -->
+- [Uniform asymptotic comparison for arbitrary path probes](Mathproof/TensorGeometry/PathUniform.lean). For finite sums of paths with positive wire dimensions, Lean proves that pointwise placement order is equivalent to eventual comparison of extraction from $n$ copies up to $E^n$ for every $E>1$, with a common cutoff for every extra path, even when its dimensions depend on $n$.
+<!-- tensor-geometry-pathuniform:end -->
