@@ -3457,3 +3457,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- hilbert-tenth-over-number-fields-lean-from-alpoge-abc-with-five-gaps:start -->
 - [HilbertTenthOverNumberFieldsLeanFromAlpogeAbcWithFiveGaps](HilbertTenthOverNumberFieldsLeanFromAlpogeAbcWithFiveGaps/) — Lean: H10 undecidable over every number field from Alpöge's announced abc plus five named gaps in Theorem B of arXiv 2612.08971 (partial formalization; Lemma 5.1 and the DPRM transfer fully proved)
 <!-- hilbert-tenth-over-number-fields-lean-from-alpoge-abc-with-five-gaps:end -->
+
+
+<!-- h10-every-number-field-consequences-index:start -->
+- [H10EveryNumberFieldConsequencesIndex](H10EveryNumberFieldConsequencesIndex/) — Index of thirteen packages propagating "ℤ Diophantine in every number field" (Alpöge et al. confirmed + Bhargava–Burungale) through field laws, Manin 7.2, the Hexagon frontiers and unknown counts.
+<!-- h10-every-number-field-consequences-index:end -->

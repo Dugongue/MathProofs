@@ -1,0 +1,1 @@
+- [H10EveryNumberFieldConsequencesIndex](H10EveryNumberFieldConsequencesIndex/) — Index of thirteen packages propagating "ℤ Diophantine in every number field" (Alpöge et al. confirmed + Bhargava–Burungale) through field laws, Manin 7.2, the Hexagon frontiers and unknown counts.

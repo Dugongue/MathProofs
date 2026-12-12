@@ -1,0 +1,5 @@
+Add H10EveryNumberFieldConsequencesIndex: consequences of H10 undecidable over every number field
+
+Index of thirteen packages: field laws, Manin 7.2 over every O_{K,S}, Hexagon frontiers, counts, promotion ledger.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
