@@ -4912,3 +4912,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- special-linear-tensor-transport-general:start -->
 - [Tensor determinants near the space of alternating matrices](SpecialLinearTensorTransport/General.md) — Recover the identification of two modes and compute joint determinant sets for logarithmic distance to alternating matrices. Informal proof over fixed finite fields. The unrestricted reduction remains open.
 <!-- special-linear-tensor-transport-general:end -->
+
+
+<!-- proof-padicfrequencieswithjordanblocks:start -->
+- [Exact p-adic visit frequencies with Jordan blocks and arbitrary unit rank](PadicFrequenciesWithJordanBlocks/README.md) — Logarithmic discrepancy and rational frequencies hold unconditionally for split matrices at odd primes. Under p-adic Schanuel the full frequency set is computable and an optimum may require a transcendental witness. Written proof.
+<!-- proof-padicfrequencieswithjordanblocks:end -->
