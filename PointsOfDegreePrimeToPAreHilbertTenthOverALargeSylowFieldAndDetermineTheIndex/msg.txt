@@ -1,0 +1,9 @@
+Add PointsOfDegreePrimeToPAreHilbertTenthOverALargeSylowFieldAndDetermineTheIndex: odd-degree points and the index reduce to Sylow fields
+
+Sylow theory in G_K: X has a point of degree prime to p iff it has a point over the fixed
+field K_(p) of a Sylow p-subgroup, and v_p(ind X) is the least p-power degree over K_(p);
+so ind =_T join of H10(K_(p)). K_(p) is large (Riemann-Roch with pole order prime to p), so
+Z is not Diophantine in it; genus-one points over K_(p) detect the p-primary part of the
+torsor class, and Sha elements violate the local-global principle. Decidability open.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

@@ -3697,3 +3697,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- points-of-prime-degree-are-undecidable-and-divisibility-cofinal-degree-sets-are-decidable:start -->
 - [PointsOfPrimeDegreeAreUndecidableAndDivisibilityCofinalDegreeSetsAreDecidable](PointsOfPrimeDegreeAreUndecidableAndDivisibilityCofinalDegreeSetsAreDecidable/) — Over every number field, closed points with degree in S are Sigma01-hard when S has a divisibility-maximal element (prime degree, odd prime degree) and decidable when every integer has infinitely many multiples in S; odd degree is the open middle case.
 <!-- points-of-prime-degree-are-undecidable-and-divisibility-cofinal-degree-sets-are-decidable:end -->
+
+
+<!-- points-of-degree-prime-to-pare-hilbert-tenth-over-alarge-sylow-field-and-determine-the-index:start -->
+- [PointsOfDegreePrimeToPAreHilbertTenthOverALargeSylowFieldAndDetermineTheIndex](PointsOfDegreePrimeToPAreHilbertTenthOverALargeSylowFieldAndDetermineTheIndex/) — Closed points of degree prime to p (odd degree for p = 2) are H10 over the Sylow p-field of K, the index of a variety is Turing-equivalent to these H10 problems, and the Sylow fields are large and fail the local-global principle, so Z is not Diophantine in them.
+<!-- points-of-degree-prime-to-pare-hilbert-tenth-over-alarge-sylow-field-and-determine-the-index:end -->
