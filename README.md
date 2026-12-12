@@ -5881,3 +5881,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- tensor-geometry-arithmeticbinarytriangle:start -->
 - [Exact modular copying capacity of three binary wires](Mathproof/TensorGeometry/ArithmeticBinaryTriangle.lean). For three binary edges of a triangle, integral local maps and arbitrary corrections by multiples of any modulus $q>1$, Lean proves the least squared residual for copying $n$ labels is $\max(n-2,0)$. The exact capacity is 2, while every one-site cut permits 4.
 <!-- tensor-geometry-arithmeticbinarytriangle:end -->
+
+
+<!-- undecidable-connectivity-of-integer-zeros-of-degree-at-most-five:start -->
+- [Unit connectivity of integer zeros in degree at most five](ManinQuintic/ManinQuintic.lean). A single polynomial encodes the connectivity of a Manin system under unit moves. Its integer zero set is connected for solvable inputs and has infinitely many components otherwise. The two cases are undecidable on the system presentation when the reduced adjoint center has an integer character. This extends [unit moves between feasible assignments](ManinUnitEdits/ManinUnitEdits.lean) to a zero set without inequalities. Lean 4.33 with `Mathproof.ManinUnitEdits`.
+<!-- undecidable-connectivity-of-integer-zeros-of-degree-at-most-five:end -->
