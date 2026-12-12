@@ -5487,3 +5487,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- proof-unrestrictedexponentialcircuitidentity:start -->
 - [Identity testing for unrestricted exponential circuits](UnrestrictedExponentialCircuitIdentity/README.md) — Under Schanuel, bounded-degree substitution gives coRP even with unrestricted nesting and sharing. Adding Dedekind ERH yields an AM bound for systems with these constants. Conditional written proof.
 <!-- proof-unrestrictedexponentialcircuitidentity:end -->
+
+
+<!-- proof-padicfieldwitharbitrarilymanyindependentpowerpredicates:start -->
+- [The p-adic field with independent power predicates](PadicFieldWithArbitrarilyManyIndependentPowerPredicates/README.md) — At odd primes, effective truncated Vojta gives decidability with independent algebraic unit powers and one discrete base, including any single finitely generated algebraic subgroup. Conditional written proof.
+<!-- proof-padicfieldwitharbitrarilymanyindependentpowerpredicates:end -->
