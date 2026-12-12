@@ -3942,3 +3942,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- perfect-cuboids-number-at-most-xto-the-one-third-and-uniformly-few-if-finite:start -->
 - [PerfectCuboidsNumberAtMostXToTheOneThirdAndUniformlyFewIfFinite](PerfectCuboidsNumberAtMostXToTheOneThirdAndUniformlyFewIfFinite/) — From uniform Bombieri–Lang and uniform Mordell: perfect cuboids are at most ack(23,7)(16+ack(23,7)^12) or form a rational or positive-rank elliptic family of degree at least 6; O(X^{1/3}) with body diagonal at most X; bounded per face; existence still open.
 <!-- perfect-cuboids-number-at-most-xto-the-one-third-and-uniformly-few-if-finite:end -->
+
+
+<!-- infinitely-many-rational-points-on-projective-hypersurfaces-is-equivalent-to-the-affine-problem-over-every-number-field:start -->
+- [InfinitelyManyRationalPointsOnProjectiveHypersurfacesIsEquivalentToTheAffineProblemOverEveryNumberField](InfinitelyManyRationalPointsOnProjectiveHypersurfacesIsEquivalentToTheAffineProblemOverEveryNumberField/) — Graph closure with an anisotropic norm form plus local confinement makes INF, FIN and exact point counts on geometrically integral projective hypersurfaces many-one equivalent to the affine problems over every number field; Π⁰₂-completeness for hypersurfaces is equivalent to that of Inf_K.
+<!-- infinitely-many-rational-points-on-projective-hypersurfaces-is-equivalent-to-the-affine-problem-over-every-number-field:end -->

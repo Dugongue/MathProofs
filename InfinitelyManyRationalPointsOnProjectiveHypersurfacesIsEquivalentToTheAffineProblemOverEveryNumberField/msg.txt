@@ -1,0 +1,5 @@
+Add InfinitelyManyRationalPointsOnProjectiveHypersurfacesIsEquivalentToTheAffineProblemOverEveryNumberField: projective INF equals affine INF
+
+Closure of the graph of a p-adically anisotropic norm form has at most one K-point at infinity; local confinement puts it on a geometrically integral hypersurface with the same K-points. INF/FIN/exact counts on projective hypersurfaces over K are many-one equivalent to the affine problems; Pi02-complete iff Inf_K is. Density/WA/Hilbert property do not transfer; the smooth projective case stays open. Written proof, not independently audited.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
