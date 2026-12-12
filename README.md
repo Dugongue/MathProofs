@@ -6840,3 +6840,10 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 
 [Mathematical proof](Informal/BlockSeparation.md) · Unconditional rigidity on fixed curves and conditional power separation for unequal lengths in Erdős problem 931 under the truncated Vojta inequality.
 <!-- blockseparation:end -->
+
+
+<!-- wittandshiftequations:start -->
+### Diophantine problems for shifts and for Witt vectors with operators
+
+[Mathematical proof](Informal/WittAndShiftEquations.md) · Completeness theorems over p-adic and saturated real closed sequence fields, with operator classifications for specified Witt rings and integer coefficients.
+<!-- wittandshiftequations:end -->
