@@ -4107,3 +4107,8 @@ LineClosedSchemesAreTheFanoSchemesOfSmoothDivisors: in any smooth ambient A the 
 <!-- lines-on-one-fixed-hypersurface-over-avarying-number-field-are-the-fixed-variety-point-problem:start -->
 LinesOnOneFixedHypersurfaceOverAVaryingNumberFieldAreTheFixedVarietyPointProblem: line spectra of fixed hypersurfaces over varying number fields are exactly point spectra of fixed projective schemes; decidable for curve and hereditarily general-type Fano schemes; c.e.-complete along real quadratic fields under a uniform definability hypothesis; unconditional case open
 <!-- lines-on-one-fixed-hypersurface-over-avarying-number-field-are-the-fixed-variety-point-problem:end -->
+
+
+<!-- complexity-of-detecting-lines-on-smooth-hypersurfaces-over-the-complex-numbers:start -->
+ComplexityOfDetectingLinesOnSmoothHypersurfacesOverTheComplexNumbers: deciding complex lines on hypersurfaces; always yes for d<=2N-3, P for fixed N, quasi-polynomial dense, NP-hard (randomised) sparse smooth via a sparse universality construction, in AM under ERH
+<!-- complexity-of-detecting-lines-on-smooth-hypersurfaces-over-the-complex-numbers:end -->

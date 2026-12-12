@@ -1,0 +1,1 @@
+Add ComplexityOfDetectingLinesOnSmoothHypersurfacesOverTheComplexNumbers: complex line detection is NP-hard for sparse smooth hypersurfaces, quasi-polynomial for dense input

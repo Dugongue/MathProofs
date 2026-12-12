@@ -1,0 +1,1 @@
+ComplexityOfDetectingLinesOnSmoothHypersurfacesOverTheComplexNumbers: deciding complex lines on hypersurfaces; always yes for d<=2N-3, P for fixed N, quasi-polynomial dense, NP-hard (randomised) sparse smooth via a sparse universality construction, in AM under ERH
