@@ -4342,3 +4342,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- manin-ganz-clock-recurrence:start -->
 - [Signed countdown recurrence](ManinGanzHexagonPaths/ManinClockRecurrence20261212.lean). Lean verifies the bound on return times and the exact base-four countdown identity used in the infinite path construction.
 <!-- manin-ganz-clock-recurrence:end -->
+
+
+<!-- manin-ganz-consecutive-product:start -->
+- [Consecutive products in a smooth integral model](ManinGanzRestrictionAndArithmetic/ManinSmoothIntegral20261212.lean). For nonnegative integer q and H = q(q+1), Lean verifies that H²v + H = w² has integer solutions exactly when q = 0.
+<!-- manin-ganz-consecutive-product:end -->
