@@ -6373,3 +6373,10 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 
 [Lean proof](Mathproof/MatchingSynthesisPattern.lean) · Over any prime field, suppose matrices agree with the identity outside a transitive relation. Every nonnegative integer weighting that is superadditive along two-step paths yields a product bound on tricolored multiplicative matchings. The indices need no prescribed linear order.
 <!-- matchingsynthesispattern:end -->
+
+
+<!-- probesynthesisfinite:start -->
+### Integer certificates for the strict order of path prices
+
+[Lean proof](Mathproof/ProbeSynthesisFinite.lean) · For positive integer path dimensions, a finite catalyst and a positive integer margin parameter certify strict price order on the entire closed unit interval. Verification needs just one integer inequality per block of the left system after tensoring. The proof uses the breakpoints of its piecewise linear probe curve.
+<!-- probesynthesisfinite:end -->
