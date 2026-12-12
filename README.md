@@ -5921,3 +5921,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- special-linear-tensor-transport-reflection:start -->
 - [Finding hidden reflections by deleting one label direction](SpecialLinearTensorTransport/Reflection.md) — A polynomial adjoint test and deterministic recovery of comparisons for a reflected high-rank cube family over fixed finite fields. Informal proof over fixed finite fields. The unrestricted reduction remains open.
 <!-- special-linear-tensor-transport-reflection:end -->
+
+
+<!-- tensor-geometry-arithmeticmonomial:start -->
+- [A precision threshold for monomial copying on a binary triangle](Mathproof/TensorGeometry/ArithmeticMonomial.lean). Suppose each local output row reads one pair of wire bits with an integral weight, and the whole tensor is divided by $D>0$. For copying three labels with corrections by multiples of $q>1$, Lean proves the minimum squared error is zero if $q\mid D^2$ and $1/D^2$ otherwise.
+<!-- tensor-geometry-arithmeticmonomial:end -->
