@@ -6797,3 +6797,10 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 
 [Mathematical proof](Informal/CubicFourierBases.md) · A classification of cube-root twists of order-twelve abelian Fourier matrices gives 864 labeled phase functions and an exact maximum of four bases in this family. Every unit vector misses uniformity by at least 2^(-56) in some outcome. This restriction does not address the general maximum.
 <!-- cubicfourierbases:end -->
+
+
+<!-- longavoidingchains:start -->
+### Five nested sets avoid every terminal point in a union-closed counterexample
+
+[Mathematical proof](Informal/LongAvoidingChains.md) · The proof rules out every proper inclusion between occurrence families in a union-closed family of height at most six under the no-majority hypothesis. This removes the remaining one-arrow case and leaves the incomparable case.
+<!-- longavoidingchains:end -->
