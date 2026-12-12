@@ -4547,3 +4547,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- proof-jointprimedensities:start -->
 - [Joint prime densities from a quadratic cutoff](JointPrimeDensities/README.md) — Under Dedekind ERH, prime-field answers up to a quadratic bit-length bound recover exact joint densities for fixed polynomial families, even with a small fraction of errors. Written proof.
 <!-- proof-jointprimedensities:end -->
+
+
+<!-- proof-abelianlogarithmsandrealorbitclosures:start -->
+- [Abelian logarithms and real orbit closures](AbelianLogarithmsAndRealOrbitClosures/README.md) — Conditional on the period orbit and 1-motive comparisons, compute closures and decide infinite semialgebraic visits for translations on real abelian varieties. Written proof.
+<!-- proof-abelianlogarithmsandrealorbitclosures:end -->
