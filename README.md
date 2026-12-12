@@ -6696,3 +6696,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- tensor-methods-2-20261212:start -->
 - [Rational entropy tests, joint decoding distances, support bounds and branch return complexity](TensorMethodsRefinements/README.md). Exact decision criteria and sharp examples extend four applications of tensor and period methods. Informal proofs with dependencies stated separately.
 <!-- tensor-methods-2-20261212:end -->
+
+
+<!-- tensor-methods-3-20261212:start -->
+- [Applications of branch geometry and local arithmetic](TensorMethodsApplications/README.md). A fixed logarithmic germ has an undecidable unit-disk test. Companion proofs treat entropy identities, shortest differences and row degrees. Informal proofs with dependencies stated separately.
+<!-- tensor-methods-3-20261212:end -->
