@@ -6166,3 +6166,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- the-exact-parity-obstruction-for-common-marked-degrees:start -->
 - [A parity obstruction for simultaneous markings](ManinMarkParity/ManinMarkParity.lean). For the [marked cone](ManinFixedMarks/ManinFixedMarks.lean) without the extra square, the projection of the integral span of solutions onto $(a,t,u,w)$ is precisely the index-two lattice $u\equiv t\pmod 2$. A common degree for all markings occurs in this span exactly when it is even. Agreement at marks zero, one and two already forces both parity and agreement at every mark. Lean 4.33.
 <!-- the-exact-parity-obstruction-for-common-marked-degrees:end -->
+
+
+<!-- tensor-geometry-arithmeticcycle:start -->
+- [Exact modular sharing on long cycles](Mathproof/TensorGeometry/ArithmeticCycle.lean). For cycles of length at least $(r+1)!$ with integral edge matrices of rank at most $r$, Lean proves exact copying in the edge product model after division by $D$ is possible precisely for at most $r$ labels, for all $D>0$ and moduli $q>1$.
+<!-- tensor-geometry-arithmeticcycle:end -->
