@@ -6046,3 +6046,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- special-linear-tensor-transport-sign:start -->
 - [Orientation from orthogonal marginals and a single quadratic relation](SpecialLinearTensorTransport/Sign.md) — Polynomial expected cost in odd characteristic on uniform symmetric or alternating cubics, symmetric quartics, and a family of raw Gorenstein algebras. Informal proof over fixed finite fields. The unrestricted reduction remains open.
 <!-- special-linear-tensor-transport-sign:end -->
+
+
+<!-- one-homogeneous-quartic-for-all-marked-degree-spectra:start -->
+- [One homogeneous quartic for all marked degree spectra](ManinMarkedQuartic/ManinMarkedQuartic.lean). Fix one nonnegative integral quartic form $F$ and a family of primitive linear forms $L_j$. For every recursively enumerable set $R$ there is an exponent $e$ such that on the integer zeros of $F$, the values of $L_{2^e(2n+1)}$ are all integers if $n\in R$ and all except $\pm1$ otherwise. The proof expands the [marked quadratic cone](ManinFixedMarks/ManinFixedMarks.lean) in integral bases and uses the [universal progression](ManinUniversalLine/ManinUniversalLine.lean). Lean 4.33.
+<!-- one-homogeneous-quartic-for-all-marked-degree-spectra:end -->
