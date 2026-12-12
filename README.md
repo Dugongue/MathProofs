@@ -3547,3 +3547,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- one-equation-independent-over-every-rank-stable-totally-real-ring-of-integers:start -->
 - [OneEquationIndependentOverEveryRankStableTotallyRealRingOfIntegers](OneEquationIndependentOverEveryRankStableTotallyRealRingOfIntegers/) — One reduction and one independent zero-free equation valid simultaneously over the rings of integers of all totally real algebraic fields over which a fixed rank-positive elliptic curve gains no rank, finite and infinite degree.
 <!-- one-equation-independent-over-every-rank-stable-totally-real-ring-of-integers:end -->
+
+
+<!-- finite-dimensional-algebras-over-every-number-field-have-undecidable-equations-exactly-when-the-product-is-nonzero:start -->
+- [FiniteDimensionalAlgebrasOverEveryNumberFieldHaveUndecidableEquationsExactlyWhenTheProductIsNonzero](FiniteDimensionalAlgebrasOverEveryNumberFieldHaveUndecidableEquationsExactlyWhenTheProductIsNonzero/) — Every finite-dimensional algebra over a number field (associative, Lie, Jordan, octonion, nilpotent) has Sigma^0_1-complete equations with constants iff its product is nonzero (Garreta-Miasnikov-Ovchinnikov ring of scalars plus Z Diophantine in every number field); constant-free equations in central simple algebras and Manin bilinear problems for multiplication are Sigma^0_1-complete too.
+<!-- finite-dimensional-algebras-over-every-number-field-have-undecidable-equations-exactly-when-the-product-is-nonzero:end -->

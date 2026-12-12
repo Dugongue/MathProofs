@@ -1,0 +1,5 @@
+Add FiniteDimensionalAlgebrasOverEveryNumberFieldHaveUndecidableEquationsExactlyWhenTheProductIsNonzero: D(A) decidable iff A*A=0
+
+For every number field K and every finite-dimensional K-algebra A (any variety: associative, Lie, Jordan, octonion), D(A) with constants is Sigma^0_1-complete when the product is nonzero and decidable otherwise. Uses the Garreta-Miasnikov-Ovchinnikov ring of scalars and Z Diophantine in every number field. Also: explicit interpretations in aff, sl_2, Heisenberg; constant-free CSAs via central polynomials; M_n(R) over every subring; Manin BL for multiplication.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
