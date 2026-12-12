@@ -5397,3 +5397,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- proof-diophantineweightdilationofzetaseries:start -->
 - [Diophantine completeness for weight dilation of multiple zeta series](DiophantineWeightDilationOfZetaSeries/README.md) — One dilation and one named series suffice for analytic completeness on the entire part of the weight completion. Written proof conditional on the basis and reduction theorems.
 <!-- proof-diophantineweightdilationofzetaseries:end -->
+
+
+<!-- proof-locallyisomorphicringswitharbitrarydiophantinejumps:start -->
+- [Locally isomorphic rings with arbitrary Diophantine jumps](LocallyIsomorphicRingsWithArbitraryDiophantineJumps/README.md) — All prime localizations match and only the two trivial units remain, yet one quartic realizes arbitrary oracle jumps. Conditional written proof including a rational function field version.
+<!-- proof-locallyisomorphicringswitharbitrarydiophantinejumps:end -->
