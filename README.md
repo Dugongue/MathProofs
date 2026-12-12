@@ -6111,3 +6111,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- tensor-geometry-networkcapacity:start -->
 - [Exact growth of diagonal extraction for the symmetric three-wire sum](Mathproof/TensorGeometry/NetworkCapacity.lean). Over every field and for $q\ge2$, Lean proves the optimal extraction size from $3k$ factors expanded into triangle blocks has $3k$-th root tending to $3q^{2/3}$. This realizes the equilateral placement value.
 <!-- tensor-geometry-networkcapacity:end -->
+
+
+<!-- marked-degree-spectra-for-symmetric-integral-triple-products:start -->
+- [Symmetric triple products for the marked cone](ManinTripleProduct/ManinTripleProduct.lean). A bilinear system on a lattice gives an integral symmetric trilinear form on the lattice plus the dual of its output. All values are divisible by six, and the proof checks both congruences used in the [six-dimensional construction](ManinExtensionProgram/SharpSixRetractions.md). Projection of the square-zero classes gives precisely the solutions of the system. For one fixed form this yields the universal marked degree spectrum. Lean 4.33 with [ManinFixedMarks](ManinFixedMarks/ManinFixedMarks.lean) and [ManinUniversalLine](ManinUniversalLine/ManinUniversalLine.lean).
+<!-- marked-degree-spectra-for-symmetric-integral-triple-products:end -->
