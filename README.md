@@ -6366,3 +6366,10 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- special-linear-tensor-transport-rankoracle:start -->
 - [Deterministic rank spectra for perturbed diagonal pencils](SpecialLinearTensorTransport/RankOracle.md) — Remove the randomness from LowProduct at logarithmic rank excess by sampling the rank correction on affine spaces. Informal proof over fixed finite fields. The unrestricted reduction remains open.
 <!-- special-linear-tensor-transport-rankoracle:end -->
+
+
+<!-- matchingsynthesispattern:start -->
+### Multiplicative matchings on transitive matrix patterns
+
+[Lean proof](Mathproof/MatchingSynthesisPattern.lean) · Over any prime field, suppose matrices agree with the identity outside a transitive relation. Every nonnegative integer weighting that is superadditive along two-step paths yields a product bound on tricolored multiplicative matchings. The indices need no prescribed linear order.
+<!-- matchingsynthesispattern:end -->
