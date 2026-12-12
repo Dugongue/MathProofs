@@ -5699,3 +5699,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- tensor-geometry-arithmeticrigidity:start -->
 - [Rigidity of optimal integral wire residuals](Mathproof/TensorGeometry/ArithmeticRigidity.lean). Let $q>2$ and $r\le n$. For integer matrices with $A+E\equiv I_n\pmod q$ and $\operatorname{rank}(A)\le r$, Lean proves that squared Frobenius error at most $n-r$ holds exactly when $E$ is diagonal with $n-r$ ones and all other entries zero.
 <!-- tensor-geometry-arithmeticrigidity:end -->
+
+
+<!-- tensor-geometry-blockpath:start -->
+- [Exact shared-label extraction from sums of tensor paths](Mathproof/TensorGeometry/BlockPath.lean). In a direct sum of three-site paths with wire dimensions $a_i,b_i$, the largest common label obtainable by local linear maps has size $\sum_i \min(a_i,b_i)$. Lean checks both arbitrary mixing of the blocks and the matching construction over every field.
+<!-- tensor-geometry-blockpath:end -->
