@@ -3777,3 +3777,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- torus-groups-and-their-inversion-extensions-have-decidable-existential-theory-over-every-number-field:start -->
 - [TorusGroupsAndTheirInversionExtensionsHaveDecidableExistentialTheoryOverEveryNumberField](TorusGroupsAndTheirInversionExtensionsHaveDecidableExistentialTheoryOverEveryNumberField/) — For every K-torus T, the existential theory with constants of T(K) (and of index-2 inversion extensions such as O(2)) is decidable, so over every number field rotation groups are decidable exactly in dimension <= 2.
 <!-- torus-groups-and-their-inversion-extensions-have-decidable-existential-theory-over-every-number-field:end -->
+
+
+<!-- rational-points-on-surfaces-of-general-type-are-turing-equivalent-to-the-genus-one-layer-over-every-number-field:start -->
+- [RationalPointsOnSurfacesOfGeneralTypeAreTuringEquivalentToTheGenusOneLayerOverEveryNumberField](RationalPointsOnSurfacesOfGeneralTypeAreTuringEquivalentToTheGenusOneLayerOverEveryNumberField/) — Genus-one curves many-one reduce to smooth surfaces with ample canonical class (double covers of C x P1 with a section), and effective Bombieri-Lang reduces all general-type surfaces back to the genus-one layer.
+<!-- rational-points-on-surfaces-of-general-type-are-turing-equivalent-to-the-genus-one-layer-over-every-number-field:end -->

@@ -1,0 +1,7 @@
+Add RationalPointsOnSurfacesOfGeneralTypeAreTuringEquivalentToTheGenusOneLayerOverEveryNumberField: general-type surfaces equivalent to genus one
+
+GO(K) <=_m smooth surfaces with ample K_S <=_m general-type surfaces <=_T GO(K) over every
+number field (confirmed effective Bombieri-Lang + Hasse-Minkowski + double-cover construction);
+smooth surfaces of degree >= 5 in P3 reduce to the genus-one layer.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
