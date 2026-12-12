@@ -5022,3 +5022,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- proof-mixedorbitfactorcomplexity:start -->
 - [Factor complexity of polynomially sampled real and p-adic signals](MixedOrbitFactorComplexity/README.md) — An unconditional polynomial bound charges one linear factor per prime and is sharp with linear clocks. Additional height, period and exponential hypotheses yield computable uniform factor frequencies. Written proof.
 <!-- proof-mixedorbitfactorcomplexity:end -->
+
+
+<!-- proof-multiplezetapicardgroup:start -->
+- [The Picard group of the integral multiple zeta algebra](MultipleZetaPicardGroup/README.md) — Assuming the Hoffman and confluence inputs, each finite cyclic prime-power group occurs countably often in the Picard group and the reduced projective K-theory ideal has square zero. Written proof.
+<!-- proof-multiplezetapicardgroup:end -->
