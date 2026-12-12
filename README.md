@@ -4867,3 +4867,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- manin-logarithmic-rank-two:start -->
 - [A rank threshold for one bilinear equation in prime logarithms](ManinLogarithmicRankTwo/README.md) — Conditional on the December OpenAI theorem on p-adic logarithms, rank one is decidable and a fixed rank-two matrix encodes halting at every prime with identical local counts for all inputs. Variables range over ordinary integers. Informal proof.
 <!-- manin-logarithmic-rank-two:end -->
+
+
+<!-- lens-log-places:start -->
+[How many primes can hide different framed tensor observations?](LensLogPlaces/README.md) gives the sharp bound $(2n-1)d$ for $n$-state word series with transition degree $d$ in logarithms of primes, conditional on OpenAI’s logarithmic independence theorem. The written proof treats corrupted reports and gives separate local isomorphism bounds when reachability or observability fails.
+<!-- lens-log-places:end -->
