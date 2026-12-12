@@ -3797,3 +3797,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- witt-rings-of-totally-imaginary-number-fields-have-decidable-existential-theory-with-inequations:start -->
 - [WittRingsOfTotallyImaginaryNumberFieldsHaveDecidableExistentialTheoryWithInequations](WittRingsOfTotallyImaginaryNumberFieldsHaveDecidableExistentialTheoryWithInequations/) — The full existential theory (equations and inequations) of W(K) is decidable for every totally imaginary number field K: free Clifford parts are handled by Neumann covering, and the remaining inequations are local witnesses in finite configurations.
 <!-- witt-rings-of-totally-imaginary-number-fields-have-decidable-existential-theory-with-inequations:end -->
+
+
+<!-- weak-approximation-and-density-of-soluble-fibres-are-complete-at-levels-two-and-three-over-every-number-field:start -->
+- [WeakApproximationAndDensityOfSolubleFibresAreCompleteAtLevelsTwoAndThreeOverEveryNumberField](WeakApproximationAndDensityOfSolubleFibresAreCompleteAtLevelsTwoAndThreeOverEveryNumberField/) — For the soluble (Hasse-principle) fibres of a nice fibration over any number field: Zariski density, Hilbert property and weak approximation are Π⁰₂-complete, weak weak approximation and positive density Σ⁰₃-complete, prescribed densities and Loughran–Smeets-type asymptotics Π⁰₃-complete.
+<!-- weak-approximation-and-density-of-soluble-fibres-are-complete-at-levels-two-and-three-over-every-number-field:end -->
