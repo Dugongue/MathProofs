@@ -6342,3 +6342,10 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- special-linear-tensor-transport-manylines:start -->
 - [Logarithmic socle dimension over three elements](SpecialLinearTensorTransport/ManyLines.md) — The full determinant problem survives both small rank deficits over F3 with socle dimension at most log base three of the side plus four. Informal proof over fixed finite fields. The unrestricted reduction remains open.
 <!-- special-linear-tensor-transport-manylines:end -->
+
+
+<!-- manincubichub:start -->
+### A single component of a cubic integer graph
+
+[Lean proof](Mathproof/ManinCubicHub.lean) · For every recursively enumerable set of natural numbers, there is an integer polynomial of degree at most three with a unique output for every input. In the unit-step graph of its integer zeros, the component of one fixed vertex meets a marked affine ray exactly at the prescribed indices. The second layer connects all reset states while preserving the original cubic bound. This extends the [two-endpoint construction](ManinCubicEdits/ManinCubicEdits.lean).
+<!-- manincubichub:end -->
