@@ -5726,3 +5726,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- undecidability-of-integral-inversion-with-solutions-at-every-modulus:start -->
 - [Quadratic inversion with solutions at every modulus](ManinLocalFibers/ManinLocalFibers.lean). Every constructed target has a preimage modulo every positive integer. Its multiples by 4 and 9 always have explicit integral preimages. Deciding exact integral membership on these Manin system codes remains undecidable for a pairing whose reduced adjoint center has an integer character, in particular for every nonzero pairing with one left coordinate. This strengthens the [square dilation construction](ManinQuadraticFibers/ManinQuadraticFibers.lean) motivated by the [Bullo inversion target](https://github.com/kolinhuang0427/open-math-results/tree/313fcff443d5470f67193aefae7e4f8baecf1ca0/targets/bullo-math0204068-quadratic-surjectivity). Lean 4.33 with `Mathproof.ManinKPFinal`.
 <!-- undecidability-of-integral-inversion-with-solutions-at-every-modulus:end -->
+
+
+<!-- special-linear-tensor-transport-bypass:start -->
+- [Frequent image membership for compressed direct sums](SpecialLinearTensorTransport/Bypass.md) — A deterministic reduction for all concise cubes within logarithmic rank excess, without a supplied decomposition. Informal proof over fixed finite fields. The unrestricted reduction remains open.
+<!-- special-linear-tensor-transport-bypass:end -->
