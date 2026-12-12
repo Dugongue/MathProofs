@@ -6301,3 +6301,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- special-linear-tensor-transport-cubicpads:start -->
 - [Two rank bounds force a reflection over three elements](SpecialLinearTensorTransport/CubicPads.md) — For split local algebras of bounded socle dimension over F3, sublinear third deficit and ordinary rank excess little-o of the square root force both signs after one ordinary TI decision. Informal proof over fixed finite fields. The unrestricted reduction remains open.
 <!-- special-linear-tensor-transport-cubicpads:end -->
+
+
+<!-- special-linear-tensor-transport-halfnorm:start -->
+- [Cancellation in even residue degree](SpecialLinearTensorTransport/HalfNorm.md) — Extend Prime and TwoLayers to odd characteristic for even residue degree. For arbitrary degrees isolate the common sign with one auxiliary orthogonal map per completed path. Informal proof over fixed finite fields. The unrestricted reduction remains open.
+<!-- special-linear-tensor-transport-halfnorm:end -->
