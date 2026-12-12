@@ -1,0 +1,5 @@
+Add H10EveryNumberFieldConsequencesRoundSevenIndex: round-seven consequences of H10 over every number field
+
+Index of twelve packages with atlas updates: genus-one hub, Sylow-field lower bound, point-count growth, Springer principle, BLIN_2, unitary groups, open-problem ranking.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

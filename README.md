@@ -3962,3 +3962,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- hilbert-tenth-over-number-fields-lean-round-six-four-deep-inputs:start -->
 - [HilbertTenthOverNumberFieldsLeanRoundSixFourDeepInputs](HilbertTenthOverNumberFieldsLeanRoundSixFourDeepInputs/) — Lean: H10 undecidable over every number field from Alpöge's announced abc plus four deep external inputs (Gross–Zagier/TYZ, two Kai–Matsuda–Matsumoto results, a Selmer count); all textbook inputs now proved incl. point reduction, Deuring, the Kummer step (partial formalization, supersedes earlier versions)
 <!-- hilbert-tenth-over-number-fields-lean-round-six-four-deep-inputs:end -->
+
+
+<!-- h10-every-number-field-consequences-round-seven-index:start -->
+- [H10EveryNumberFieldConsequencesRoundSevenIndex](H10EveryNumberFieldConsequencesRoundSevenIndex/) — Round seven: twelve packages (genus-one layer is one degree per field, decidable unless Ш is infinite at every prime; odd-degree points over ℚ compute Mordell–Weil ranks; undecidable point-count growth on smooth rational varieties; Springer iff ≤ 2 quadrics; ranked open problems).
+<!-- h10-every-number-field-consequences-round-seven-index:end -->
