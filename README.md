@@ -5017,3 +5017,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- special-linear-tensor-transport-threeslots:start -->
 - [A single relation of degree q plus two at high analytic rank](SpecialLinearTensorTransport/ThreeSlots.md) — The unrestricted special linear problem reduces to multiplication modulo a restricted high rank relation via character tests. Informal proof over fixed finite fields. The unrestricted reduction remains open.
 <!-- special-linear-tensor-transport-threeslots:end -->
+
+
+<!-- proof-mixedorbitfactorcomplexity:start -->
+- [Factor complexity of polynomially sampled real and p-adic signals](MixedOrbitFactorComplexity/README.md) — An unconditional polynomial bound charges one linear factor per prime and is sharp with linear clocks. Additional height, period and exponential hypotheses yield computable uniform factor frequencies. Written proof.
+<!-- proof-mixedorbitfactorcomplexity:end -->
