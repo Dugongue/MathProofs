@@ -6616,3 +6616,10 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 
 [Lean proof](Mathproof/ProbeSynthesisCancellation.lean) · If the placement prices of two finite positive path sums agree at one interior parameter after scaling by r, a finite catalyst gives one-sided comparison at factor r exactly when all unassisted one-copy probe responses are proportional by that factor.
 <!-- probesynthesiscancellation:end -->
+
+
+<!-- degreesynthesiscubictest:start -->
+### Binary predicates as connectivity in cubic fibers
+
+[Lean proof](Mathproof/DegreeSynthesisCubicTest.lean) · For any recursively enumerable relation on two natural inputs, there is a polynomial of total degree at most three with two fixed endpoints in every integer fiber. Unit-step connectivity inside the fiber holds exactly for nonnegative input pairs in the relation. The construction also compiles finite systems of quadratic tests.
+<!-- degreesynthesiscubictest:end -->
