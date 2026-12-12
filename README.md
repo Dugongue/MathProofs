@@ -5577,3 +5577,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- special-linear-tensor-transport-marginals:start -->
 - [A local word obstruction to orientation gadgets](SpecialLinearTensorTransport/Marginals.md) — Even coordinate flips and alternating permutations force individual flips in bounded-order systems below a superpolynomial size, even with arbitrary auxiliary kernels. Informal proof over fixed finite fields. The unrestricted reduction remains open.
 <!-- special-linear-tensor-transport-marginals:end -->
+
+
+<!-- special-linear-tensor-transport-orientation:start -->
+- [Determinant constraints from a square Koszul map](SpecialLinearTensorTransport/Orientation.md) — One ordinary TI query with polynomial expected construction cost on uniform rectangular formats under an explicit arithmetic condition. Informal proof over fixed finite fields. The unrestricted reduction remains open.
+<!-- special-linear-tensor-transport-orientation:end -->
