@@ -6771,3 +6771,10 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- tensor-methods-10-20261212:start -->
 - [Graph diagonal universality and tests at equilibrium](TensorMethodsR10/README.md). Integer diagonal rank feasibility for simple graphs is computably enumerable complete. Two embeddable stochastic matrices give a sharp input degree for one-sided tests. Further notes treat full-rank separability and independent entropy functions at tensor rank two. Informal proofs with dependencies stated separately.
 <!-- tensor-methods-10-20261212:end -->
+
+
+<!-- highpowersums:start -->
+### High powers determine bounded multisets under Vojta's inequality
+
+[Mathematical proof](Informal/HighPowerSums.md) · Two conditional routes to Erdős problem 324. Non-density on a single quintic surface suffices for a Sidon polynomial. Truncated Vojta gives the stronger conclusion that for each fixed h, all sufficiently high exponents distinguish h-element multisets of positive rationals.
+<!-- highpowersums:end -->
