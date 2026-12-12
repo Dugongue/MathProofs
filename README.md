@@ -4242,3 +4242,8 @@ ExtensionIntoAsphericalTargetsIsNotDeterminedByHomologyCobordismType: EXT(K(G,1)
 <!-- fixed-objects-over-local-fields-have-polynomial-time-sections-so-universality-is-global:start -->
 FixedObjectsOverLocalFieldsHavePolynomialTimeSectionsSoUniversalityIsGlobal: sections of a fixed object are finite/cofinite over C and R, in P but possibly non-automatic over Q_p; universality lives only over Z and Q
 <!-- fixed-objects-over-local-fields-have-polynomial-time-sections-so-universality-is-global:end -->
+
+
+<!-- ct-lines-on-hypersurfaces-meet-picard-numbers-of-elliptic-surfaces:start -->
+CtLinesOnHypersurfacesMeetPicardNumbersOfEllipticSurfaces: C(t)-lines on smooth hypersurfaces = projective H10 over C(t); Fano-curve layer =_tt Picard numbers of elliptic surfaces; dimension ladder (P^3 decidable, P^4 cubic open, P^5 Picard-hard conditional); smooth cubics in P^N, N>=6, always have C(t)-lines
+<!-- ct-lines-on-hypersurfaces-meet-picard-numbers-of-elliptic-surfaces:end -->

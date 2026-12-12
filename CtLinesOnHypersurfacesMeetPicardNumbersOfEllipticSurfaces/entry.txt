@@ -1,0 +1,1 @@
+CtLinesOnHypersurfacesMeetPicardNumbersOfEllipticSurfaces: C(t)-lines on smooth hypersurfaces = projective H10 over C(t); Fano-curve layer =_tt Picard numbers of elliptic surfaces; dimension ladder (P^3 decidable, P^4 cubic open, P^5 Picard-hard conditional); smooth cubics in P^N, N>=6, always have C(t)-lines
