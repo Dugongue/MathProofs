@@ -5177,3 +5177,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- special-linear-tensor-transport-quadratic:start -->
 - [Quadratic form tuple isometry in characteristic two](SpecialLinearTensorTransport/Quadratic.md) — A deterministic polynomial-time algorithm for ordered tuples with witnesses and exact counts, including over varying binary extensions. Informal proof over finite fields of characteristic two. The unrestricted reduction remains open.
 <!-- special-linear-tensor-transport-quadratic:end -->
+
+
+<!-- proof-computinggaloisgroupsalongarbitraryrecurrencesequences:start -->
+- [Computing Galois groups along arbitrary recurrence sequences](ComputingGaloisGroupsAlongArbitraryRecurrenceSequences/README.md) — Conditional on effective truncated Vojta, decide occurrence and infinitude and compute exact densities for simultaneous permutation group tests, including repeated roots. Written proof.
+<!-- proof-computinggaloisgroupsalongarbitraryrecurrencesequences:end -->
