@@ -4372,3 +4372,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- finite-reserves:start -->
 - [Finite reserves for repeated choices](FiniteReserves/README.md) — A characterization of all finite minimum-size profiles, NEXP-completeness for two costs, and optimal shapes from directed cycles, with applications to monomial ideals, unbiased bases, decoding, rank-one constraints, rational chains and tensor determinants. Informal proofs with a separate Lean counting lemma.
 <!-- finite-reserves:end -->
+
+
+<!-- manin-ganz-projective-containment:start -->
+- [Manin–Ganz · Undecidable containment of a fixed smooth projective variety](ManinGanzProjectiveContainment/README.md). A research draft on abstract embeddings, the dimension of morphism images, and finite reductions.
+<!-- manin-ganz-projective-containment:end -->
