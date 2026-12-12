@@ -3412,3 +3412,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- prenex-fragments-of-every-number-field-realise-the-arithmetical-hierarchy:start -->
 - [PrenexFragmentsOfEveryNumberFieldRealiseTheArithmeticalHierarchy](PrenexFragmentsOfEveryNumberFieldRealiseTheArithmeticalHierarchy/) — For every number field K and every n, the true prenex sentences of K with n quantifier blocks are exactly Sigma^0_n-complete, parameter-free too; H10(K) is 1-complete, natural Diophantine questions over K sit at exact levels, and frontier-table rows over K become 1-complete.
 <!-- prenex-fragments-of-every-number-field-realise-the-arithmetical-hierarchy:end -->
+
+
+<!-- manin-conjecture-holds-over-every-number-field:start -->
+- [ManinConjectureHoldsOverEveryNumberField](ManinConjectureHoldsOverEveryNumberField/) — Manin's fixed-bilinear problem is Σ⁰₁-complete over every number field for every nonzero B, already with integer data; the rational-target extension dichotomy, homogeneous bilinear systems and rational lines follow over every number field.
+<!-- manin-conjecture-holds-over-every-number-field:end -->

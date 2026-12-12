@@ -1,0 +1,10 @@
+Add ManinConjectureHoldsOverEveryNumberField: Manin's bilinear problem is Sigma01-complete over every number field
+
+Field form of Manin's Conjecture 7.2 for every number field and every
+nonzero B, literal integer data included, via a rational-witness
+definition of Z (Alpoge et al. Dec 2026 confirmed; Bhargava-Burungale
+2612.08971). Corollaries: master dichotomy over number fields, rational
+target extension dichotomy for every Y, homogeneous bilinear systems,
+rational lines. Written proof, not independently audited.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

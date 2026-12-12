@@ -1,0 +1,1 @@
+- [ManinConjectureHoldsOverEveryNumberField](ManinConjectureHoldsOverEveryNumberField/) — Manin's fixed-bilinear problem is Σ⁰₁-complete over every number field for every nonzero B, already with integer data; the rational-target extension dichotomy, homogeneous bilinear systems and rational lines follow over every number field.
