@@ -6221,3 +6221,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- tensor-geometry-networkapproximation:start -->
 - [Coordinate extraction for triangle blocks with a bounded short edge](Mathproof/TensorGeometry/NetworkApproximation.lean). If each triangle has some edge of dimension at most $D$, Lean constructs coordinate extractions within a factor $8\exp(4\sqrt{\log D})$ of the sum of the cheapest block cuts over every field.
 <!-- tensor-geometry-networkapproximation:end -->
+
+
+<!-- natural-number-witnesses-for-the-two-pell-test:start -->
+- [Positive witnesses for the two-Pell test](ManinImaginaryWitness/ManinImaginaryWitness.lean). For every positive modulus a collision of Pell residues produces a nontrivial solution with real coordinate congruent to one. Taking powers then gives witnesses for every natural number in the [integrality test](ManinImaginaryPell/ManinImaginaryPell.lean) over any commutative ring. Lean 4.33 with the Manin analytic lemmas.
+<!-- natural-number-witnesses-for-the-two-pell-test:end -->
