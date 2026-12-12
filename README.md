@@ -6432,3 +6432,10 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- special-linear-tensor-transport-smallexcess:start -->
 - [Linear excess and the socle threshold over three elements](SpecialLinearTensorTransport/SmallExcess.md) — The reflection criterion is linear in both deficits. Transfers recover the socle threshold to an additive constant at near-minimum border rank, or to an extra log log term at minimum border rank. Informal proof over fixed finite fields. The unrestricted reduction remains open.
 <!-- special-linear-tensor-transport-smallexcess:end -->
+
+
+<!-- maninmarkedprediction:start -->
+### Predicting integral solvability with coherent local witnesses
+
+[Lean proof](Mathproof/ManinMarkedPrediction.lean) · One fixed quadratic cone works for any three or more distinct marks. Every translated parabolic profile has compatible modular solutions with exact marked degrees. For every computable predictor of integral solvability and every N, runs of correct and incorrect predictions each start between N and N + C(⌊√N⌋ + 1) and last at least 2⌊√N⌋ + 1 indices. The constant is independent of N.
+<!-- maninmarkedprediction:end -->
