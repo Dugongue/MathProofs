@@ -5147,3 +5147,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- special-linear-tensor-transport-even:start -->
 - [Constructive comparison on a vanishing triple in characteristic two](SpecialLinearTensorTransport/Even.md) — Deterministic oracle-free search and counting with fixed quotient maps using symmetrizations of radical powers, quadratic refinements and two additive tests. Informal proof over fixed finite fields. The unrestricted reduction remains open.
 <!-- special-linear-tensor-transport-even:end -->
+
+
+<!-- proof-firstordertestswithmovingisogenyorbits:start -->
+- [First-order tests with moving isogeny orbits and CM](FirstOrderTestsWithMovingIsogenyOrbits/README.md) — Effective Zilber–Pink gives a polynomial-time decision procedure at bounded quantifier rank and degree for complex-field sentences with isogeny predicates and singular moduli. Written proof.
+<!-- proof-firstordertestswithmovingisogenyorbits:end -->
