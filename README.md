@@ -4332,3 +4332,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- manin-ganz-hexagon-paths:start -->
 - [Manin–Ganz · Extension, arithmetic and infinite witnesses](ManinGanzHexagonPaths/README.md). Written proofs give a dimension and parity dichotomy for marked sphere degrees on fixed pairs, exact relative classes on one universal cover, affine scheme universality for core equations on SL3, and decision results for automata, quandle orbits and unit-distance graphs. The general CM-field algorithm assumes the announced effective Subspace Theorem.
 <!-- manin-ganz-hexagon-paths:end -->
+
+
+<!-- manin-ganz-restriction-arithmetic:start -->
+- [Manin–Ganz · Restriction and arithmetic](ManinGanzRestrictionAndArithmetic/README.md). Five written proofs on the cyclic-cover cutoff, seeded tilings for Moore targets, section problems, a root-system dichotomy for core equations and arithmetic in matrix orbits. A smooth family has prescribed integral image and affine-space counts over all finite rings. The general semisimple decision algorithm assumes the announced effective Subspace Theorem.
+<!-- manin-ganz-restriction-arithmetic:end -->
