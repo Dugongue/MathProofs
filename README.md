@@ -6580,3 +6580,10 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 
 [Lean proof](Mathproof/MatchingSynthesisMatrixGap.lean) · Suppose G has an elementary abelian normal p-subgroup of rank r. If polynomial local maps in characteristic p degenerate its multiplication tensor to b copies of square matrix multiplication of side q, then (b q²)³ ≤ |G|³ (27/32)ʳ. Applying progression-free extraction to large powers removes the finite-size loss.
 <!-- matchingsynthesismatrixgap:end -->
+
+
+<!-- degreesynthesisquarticwindows:start -->
+### Universal windows in a quartic projection
+
+[Lean proof](Mathproof/DegreeSynthesisQuarticWindows.lean) · Given a computable natural bound f and an enumerable relation R, one nonnegative quartic realizes R on natural inputs with b ≤ f(a) and accepts every larger b. At each fixed natural a and integer b there are coherent modular zeros with both inputs exact. Every resulting residue class contains genuine integral zeros with first input a and arbitrarily large second input.
+<!-- degreesynthesisquarticwindows:end -->
