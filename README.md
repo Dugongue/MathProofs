@@ -6623,3 +6623,10 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 
 [Lean proof](Mathproof/DegreeSynthesisCubicTest.lean) · For any recursively enumerable relation on two natural inputs, there is a polynomial of total degree at most three with two fixed endpoints in every integer fiber. Unit-step connectivity inside the fiber holds exactly for nonnegative input pairs in the relation. The construction also compiles finite systems of quadratic tests.
 <!-- degreesynthesiscubictest:end -->
+
+
+<!-- matchingsynthesisprofiles:start -->
+### Rectangular profiles in tensor powers
+
+[Lean proof](Mathproof/MatchingSynthesisProfiles.lean) · Consider a polynomial degeneration in characteristic p from a group multiplication tensor to a sum of rectangular matrix products of possibly different sizes. If the group has an elementary abelian normal p-subgroup of rank r, then in power m every collection S of block words sharing side products e, f and j satisfies |S|³(efj)² ≤ |G|³ᵐ (27/32)ʳᵐ.
+<!-- matchingsynthesisprofiles:end -->
