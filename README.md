@@ -4807,3 +4807,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- proof-nonuniteigenvaluesinpadicsemialgebraicorbitproblem:start -->
 - [Nonunit eigenvalues in the p-adic semialgebraic orbit problem](NonunitEigenvaluesInPadicSemialgebraicOrbitProblem/README.md) — Decide single-time reachability for diagonalizable matrices at unit rank at most one, with a conditional arbitrary-rank extension for odd primes. Written proof.
 <!-- proof-nonuniteigenvaluesinpadicsemialgebraicorbitproblem:end -->
+
+
+<!-- proof-multiplepadicvisitswithnonuniteigenvaluesandoneindependentunit:start -->
+- [Multiple p-adic visits with nonunit eigenvalues and one independent unit](MultiplePadicVisitsWithNonunitEigenvaluesAndOneIndependentUnit/README.md) — Under effective truncated Vojta, decide simultaneous visits at local unit rank at most one, including common unknown starting points and the prime two. Written proof.
+<!-- proof-multiplepadicvisitswithnonuniteigenvaluesandoneindependentunit:end -->
