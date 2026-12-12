@@ -3427,3 +3427,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- confirmed-alpoge-theorems-promotion-ledger-and-the-hypotheses-that-remain:start -->
 - [ConfirmedAlpogeTheoremsPromotionLedgerAndTheHypothesesThatRemain](ConfirmedAlpogeTheoremsPromotionLedgerAndTheHypothesesThatRemain/) — Ledger of about sixty packages formerly conditional on Alpöge's statements or abc, with the hypotheses that stay open (Baker's explicit abc, Sha/BSD, coregularity, rank stability); HTP_22(Q) Sigma01-complete, and the O_{K,S} multiplication ladder proved at both ends for every K.
 <!-- confirmed-alpoge-theorems-promotion-ledger-and-the-hypotheses-that-remain:end -->
+
+
+<!-- number-field-residue-fields-force-undecidable-hilbert-tenth:start -->
+- [NumberFieldResidueFieldsForceUndecidableHilbertTenth](NumberFieldResidueFieldsForceUndecidableHilbertTenth/) — Every field of characteristic 0 with a number-field residue place has Sigma^0_1-hard H10 by a many-one reduction (Poonen projective models plus the valuative criterion, no embedded-residue hypothesis); every finitely generated field of characteristic 0 has Sigma^0_1-complete H10.
+<!-- number-field-residue-fields-force-undecidable-hilbert-tenth:end -->

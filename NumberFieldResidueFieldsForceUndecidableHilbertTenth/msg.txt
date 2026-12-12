@@ -1,0 +1,5 @@
+Add NumberFieldResidueFieldsForceUndecidableHilbertTenth: every finitely generated field of characteristic 0 has Sigma^0_1-complete H10
+
+With Z Diophantine in every number field, a many-one projective transfer (Poonen JEMS 2009 Thm 1.3 plus the valuative criterion) makes H10 Sigma^0_1-hard for every field with a number-field residue place: finitely generated fields, Laurent/Hahn/Puiseux series over number fields and their subfields. Totally imaginary residue fields need no embedded-residue hypothesis. Closure properties and the boundary of this class are proved.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
