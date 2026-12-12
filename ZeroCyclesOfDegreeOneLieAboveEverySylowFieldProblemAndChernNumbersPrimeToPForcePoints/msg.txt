@@ -1,0 +1,9 @@
+Add ZeroCyclesOfDegreeOneLieAboveEverySylowFieldProblemAndChernNumbersPrimeToPForcePoints: zero-cycles of degree one and Sylow fields
+
+Z1 (index one) is Sigma01, H10(K_(p)) <=_m Z1 for every p (disjoint union with a degree-p
+field), Z1 <=_T join_p H10(K_(p)) <=_T join_p H10(Q_(p)). ind X divides every Chern number
+and every projective degree, so p not dividing one forces K_(p)-points (del Pezzo, K3,
+curves ind | 2g-2). Index one = rational point on abelian torsors, Severi-Brauer,
+quadrics, pairs of quadrics, Springer classes. Decidability/hardness of Z1 open.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
