@@ -4302,3 +4302,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- tensor-determinants-with-restricted-labels:start -->
 - [Simultaneous determinants in tensor isomorphism](TensorDeterminantsWithRestrictedLabels/README.md) — Informal polynomial-time algorithms over fixed finite fields for commutative and triangular label actions, constructions of rigid trace tensors with high geometric slice rank, and a one-query reduction for movable blocks. The unrestricted special-linear reduction remains open.
 <!-- tensor-determinants-with-restricted-labels:end -->
+
+
+<!-- tensor-determinants-beyond-triangular-labels:start -->
+- [Simultaneous tensor determinants beyond triangular labels](TensorDeterminantsBeyondTriangularLabels/README.md) — Informal proofs for mixed label algebras, block and permutation groups, unordered subspaces and high-rank rigid cubes. Uniform decision on the rigid class is unconditional. A varying-field witness result assumes ERH. The unrestricted TI versus special-linear TI question remains open.
+<!-- tensor-determinants-beyond-triangular-labels:end -->
