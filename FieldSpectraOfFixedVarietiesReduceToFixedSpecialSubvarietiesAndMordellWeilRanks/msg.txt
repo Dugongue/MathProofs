@@ -1,0 +1,1 @@
+Add FieldSpectraOfFixedVarietiesReduceToFixedSpecialSubvarietiesAndMordellWeilRanks: which fixed arithmetic objects stay universal after the confirmed statements

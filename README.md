@@ -4172,3 +4172,8 @@ FixedObjectUniversalityThroughOneDefinablePortInterpretsArithmetic: if one posit
 <!-- addition-and-squares-form-afixed-universal-constraint-template:start -->
 AdditionAndSquaresFormAFixedUniversalConstraintTemplate: under Büchi's problem (Vojta from Bombieri-Lang) one fixed CSP instance over (Z; +, squares) with two marked constants realises every c.e. set; also over Q; divisibility and powers of 2 stay decidable
 <!-- addition-and-squares-form-afixed-universal-constraint-template:end -->
+
+
+<!-- field-spectra-of-fixed-varieties-reduce-to-fixed-special-subvarieties-and-mordell-weil-ranks:start -->
+FieldSpectraOfFixedVarietiesReduceToFixedSpecialSubvarietiesAndMordellWeilRanks: for fixed X over a number field, X(F) is finite and computable off a fixed set of non-general-type subvarieties, uniformly in F; genus-one and abelian field spectra reduce to Mordell-Weil ranks; integral points on fixed affine curves are decidable over every O_{F,S}; dichotomy table of fixed arithmetic objects after the confirmed statements
+<!-- field-spectra-of-fixed-varieties-reduce-to-fixed-special-subvarieties-and-mordell-weil-ranks:end -->
