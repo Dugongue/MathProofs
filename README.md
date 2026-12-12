@@ -3602,3 +3602,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- hilbert-tenth-over-number-fields-lean-from-alpoge-abc-ten-narrow-inputs:start -->
 - [HilbertTenthOverNumberFieldsLeanFromAlpogeAbcTenNarrowInputs](HilbertTenthOverNumberFieldsLeanFromAlpogeAbcTenNarrowInputs/) — Lean: H10 undecidable over every number field from Alpöge's announced abc plus ten narrow named inputs; Rumely, Siegel, Denef, formal groups proved; unpublished dependency removed (partial formalization, supersedes earlier versions)
 <!-- hilbert-tenth-over-number-fields-lean-from-alpoge-abc-ten-narrow-inputs:end -->
+
+
+<!-- rings-of-integers-of-totally-real-algebraic-fields-realise-every-hilbert-tenth-degree-above-zero-jump:start -->
+- [RingsOfIntegersOfTotallyRealAlgebraicFieldsRealiseEveryHilbertTenthDegreeAboveZeroJump](RingsOfIntegersOfTotallyRealAlgebraicFieldsRealiseEveryHilbertTenthDegreeAboveZeroJump/) — A decidable Mazur-Rubin Selmer certificate makes diophantine-stable totally real towers computable from any D: Root(L_D) of degree D, HTP(O_{L_D}) of degree D', so the HTP degrees of these rings are exactly the cone above 0'.
+<!-- rings-of-integers-of-totally-real-algebraic-fields-realise-every-hilbert-tenth-degree-above-zero-jump:end -->

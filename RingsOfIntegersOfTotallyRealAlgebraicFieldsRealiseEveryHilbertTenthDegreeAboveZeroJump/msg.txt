@@ -1,0 +1,8 @@
+Add RingsOfIntegersOfTotallyRealAlgebraicFieldsRealiseEveryHilbertTenthDegreeAboveZeroJump: HTP degree spectrum is the cone above 0'
+
+Replaces the Pi01 stability test by vanishing of the Mazur-Rubin relative Selmer group
+(decidable; forces rank stability; occurs for all large ell over every number field).
+Towers L_D computable from every D: Root(L_D) =_T D total, HTP(O_{L_D}) =_m D',
+so every degree >= 0' is an HTP degree, including (0', 0''); Root degrees in (0, 0').
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
