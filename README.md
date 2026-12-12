@@ -4652,3 +4652,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- special-linear-tensor-transport-cyclic:start -->
 - [Norms in towers and cyclic permutation lifts for tensor determinants](SpecialLinearTensorTransport/Cyclic.md) — Matched semilinear blocks admit a TI reduction with no common splitting field under the stated tower conditions. Informal proof over number fields. The unrestricted reduction remains open.
 <!-- special-linear-tensor-transport-cyclic:end -->
+
+
+<!-- proof-exteriorpowersrefutepoonenquestionthreethree:start -->
+- [Exterior powers and the dimension of p-adic closures](ExteriorPowersRefutePoonenQuestionThreeThree/README.md) — Explicit split tori give an unconditional gap in Question 3.3 of Poonen with ratios tending to two. The general symbolic calculation assumes weak p-adic Schanuel. Written proof.
+<!-- proof-exteriorpowersrefutepoonenquestionthreethree:end -->
