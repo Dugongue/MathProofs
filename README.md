@@ -4017,3 +4017,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- finite-fold-definitions-of-the-integers-in-every-number-field-avoid-log-general-type-and-are-bounded-fold-on-surface-witnesses:start -->
 - [FiniteFoldDefinitionsOfTheIntegersInEveryNumberFieldAvoidLogGeneralTypeAndAreBoundedFoldOnSurfaceWitnesses](FiniteFoldDefinitionsOfTheIntegersInEveryNumberFieldAvoidLogGeneralTypeAndAreBoundedFoldOnSurfaceWitnesses/) — Every existential definition of ℤ in a number field has a non-thin witness component of dimension ≥ 2 that is not of log general type relative to the polar divisor of the integer coordinate (confirmed Lang–Vojta) and not abelian; a finite-fold definition is bounded-fold on surface witnesses, which are genus ≥ 1 fibrations.
 <!-- finite-fold-definitions-of-the-integers-in-every-number-field-avoid-log-general-type-and-are-bounded-fold-on-surface-witnesses:end -->
+
+
+<!-- zariski-density-and-the-hilbert-property-on-surfaces-over-every-number-field-reduce-to-five-residual-classes:start -->
+- [ZariskiDensityAndTheHilbertPropertyOnSurfacesOverEveryNumberFieldReduceToFiveResidualClasses](ZariskiDensityAndTheHilbertPropertyOnSurfacesOverEveryNumberFieldReduceToFiveResidualClasses/) — Over every number field, density of rational points on surfaces is Turing-reducible to point existence on del Pezzo surfaces of degree 2–4 and small conic bundles, Mordell–Weil/torsor data, and five residual classes (degree-1 del Pezzo, conic bundles with ≥ 8 degenerate fibres, degenerate conic bundles over genus one, K3, properly elliptic over genus ≤ 1); the Hilbert property reduces likewise.
+<!-- zariski-density-and-the-hilbert-property-on-surfaces-over-every-number-field-reduce-to-five-residual-classes:end -->

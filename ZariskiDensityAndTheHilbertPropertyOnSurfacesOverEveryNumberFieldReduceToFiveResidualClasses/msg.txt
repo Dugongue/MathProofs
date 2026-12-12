@@ -1,0 +1,5 @@
+Add ZariskiDensityAndTheHilbertPropertyOnSurfacesOverEveryNumberFieldReduceToFiveResidualClasses: surface map for density and the Hilbert property
+
+Enriques-Kodaira map of DENSE and HIL on nice surfaces over every number field: general type and maps to genus >= 2 curves false (confirmed Bombieri-Lang, Faltings); HIL false with nontrivial etale covers (Corvaja-Zannier); del Pezzo degree >= 3 and conic bundles with <= 7 degenerate fibres: density iff a point; degree 2: iff a point off a finite set computed with confirmed effective Mordell; abelian/bielliptic/smooth ruled over genus one via Mordell-Weil; Enriques via K3 twists. Residual: dP1, conic bundles >= 8 fibres, degenerate ruled over genus one, K3, properly elliptic over genus <= 1. Under CT and finite Sha, DENSE on surfaces is equivalent to the residual classes. Written proof, not independently audited.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
