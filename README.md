@@ -4322,3 +4322,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- manin-ganz-determinant-lifting:start -->
 - [Simultaneous lifting of integral determinant congruences](ManinGanzDecidabilityAndComplexity/ManinRegisterLifting20261212.lean). Lean proves that one modulus depending on the number of vertices and the label bound suffices for positive second coordinates.
 <!-- manin-ganz-determinant-lifting:end -->
+
+
+<!-- finite-symmetry-tensor-transport:start -->
+- [Special-linear tensor isomorphism on cubes with finite symmetry modulo scalars](FiniteSymmetryTensorTransport/README.md) — Informal fixed-field reduction preserving all three determinants in one concise balanced cube pair, plus sufficient results from small representations, permutation groups, pairings and Pauli frames. The unrestricted reduction remains open.
+<!-- finite-symmetry-tensor-transport:end -->
