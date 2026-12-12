@@ -6494,3 +6494,10 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 - [Undecidable common geometric duals with simply connected exteriors](SphereRetractionApplications/Defects.md). The degree spectrum survives as geometric intersections with framed connected sums of sphere products.
 - [A fixed six-manifold with arbitrarily expensive unit charge](SphereRetractionApplications/Energy.md). Smooth maps of unit charge can exceed any prescribed computable energy growth rate at exponent two. Every other absolute charge has a representative independent of the mark.
 <!-- sphere-retraction-applications-1:end -->
+
+
+<!-- matchingsynthesisgroupborder:start -->
+### Group multiplication under polynomial degeneration
+
+[Lean proof](Mathproof/MatchingSynthesisGroupBorder.lean) · Let G be any extension of a finite group by an elementary abelian p-group of dimension n. For polynomial local maps over any extension of the prime field of characteristic p, every diagonal of size N obtained as the leading term from the full multiplication tensor satisfies (N/|G|)³ ≤ (27/32)ⁿ. There is no restriction on the order of the leading term.
+<!-- matchingsynthesisgroupborder:end -->
