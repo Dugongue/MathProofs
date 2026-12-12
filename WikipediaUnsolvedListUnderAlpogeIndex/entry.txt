@@ -1,0 +1,1 @@
+- [WikipediaUnsolvedListUnderAlpogeIndex](WikipediaUnsolvedListUnderAlpogeIndex/) — index of eight packages on Wikipedia's unsolved-problems list with the 41 statements of Alpöge et al. as theorems: idoneal numbers (65), Pillai, Hall, Fermat–Catalan and Skolem settled; cuboid, unit square, Legendre, Brocard partial

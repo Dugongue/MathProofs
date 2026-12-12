@@ -3947,3 +3947,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- infinitely-many-rational-points-on-projective-hypersurfaces-is-equivalent-to-the-affine-problem-over-every-number-field:start -->
 - [InfinitelyManyRationalPointsOnProjectiveHypersurfacesIsEquivalentToTheAffineProblemOverEveryNumberField](InfinitelyManyRationalPointsOnProjectiveHypersurfacesIsEquivalentToTheAffineProblemOverEveryNumberField/) — Graph closure with an anisotropic norm form plus local confinement makes INF, FIN and exact point counts on geometrically integral projective hypersurfaces many-one equivalent to the affine problems over every number field; Π⁰₂-completeness for hypersurfaces is equivalent to that of Inf_K.
 <!-- infinitely-many-rational-points-on-projective-hypersurfaces-is-equivalent-to-the-affine-problem-over-every-number-field:end -->
+
+
+<!-- wikipedia-unsolved-list-under-alpoge-index:start -->
+- [WikipediaUnsolvedListUnderAlpogeIndex](WikipediaUnsolvedListUnderAlpogeIndex/) — index of eight packages on Wikipedia's unsolved-problems list with the 41 statements of Alpöge et al. as theorems: idoneal numbers (65), Pillai, Hall, Fermat–Catalan and Skolem settled; cuboid, unit square, Legendre, Brocard partial
+<!-- wikipedia-unsolved-list-under-alpoge-index:end -->

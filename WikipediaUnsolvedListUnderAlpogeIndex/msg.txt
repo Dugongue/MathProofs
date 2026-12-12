@@ -1,0 +1,8 @@
+Add WikipediaUnsolvedListUnderAlpogeIndex: unsolved-list entries with the Alpöge statements as theorems
+
+Index of eight packages. Settled: idoneal numbers (exactly 65), Pillai, Hall
+epsilon-form, Fermat-Catalan, non-Wieferich infinitude, Skolem (rational and
+algebraic). Partial: Legendre, Brocard, perfect cuboid, unit square, positivity.
+Explicit finite checks: Beal, Brocard's problem, Goormaghtigh, EMW, LPS k>=7.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
