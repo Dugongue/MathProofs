@@ -4962,3 +4962,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- proof-automaticityofpadiclinearorbitwords:start -->
 - [Automaticity of p-adic orbit words](AutomaticityOfPadicLinearOrbitWords/README.md) — Classify admissible integer bases by essential boundary points, with unconditional algorithms in the one-unit diagonalizable case and conditional algorithms for general recurrences at odd primes. Written proof.
 <!-- proof-automaticityofpadiclinearorbitwords:end -->
+
+
+<!-- proof-integralmultiplezetaalgebra:start -->
+- [An integral basis for all multiple zeta values](IntegralMultipleZetaAlgebra/README.md) — Assuming numerical Hoffman independence and confluence reduction, construct a simultaneous integral basis, separate the Tate factor and present the reduction at every prime. Written proof.
+<!-- proof-integralmultiplezetaalgebra:end -->
