@@ -6349,3 +6349,10 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 
 [Lean proof](Mathproof/ManinCubicHub.lean) · For every recursively enumerable set of natural numbers, there is an integer polynomial of degree at most three with a unique output for every input. In the unit-step graph of its integer zeros, the component of one fixed vertex meets a marked affine ray exactly at the prescribed indices. The second layer connects all reset states while preserving the original cubic bound. This extends the [two-endpoint construction](ManinCubicEdits/ManinCubicEdits.lean).
 <!-- manincubichub:end -->
+
+
+<!-- matchingsynthesisextension:start -->
+### Elementary abelian kernels in every prime characteristic
+
+[Lean proof](Mathproof/MatchingSynthesisExtension.lean) · For any group extension of a finite group A by an n-dimensional vector space over a prime field, the tricolored multiplicative matching bound is the vector space bound times |A|. The kernel may be noncentral and the extension need not split. The proof also covers affine equations selected jointly by three tags.
+<!-- matchingsynthesisextension:end -->
