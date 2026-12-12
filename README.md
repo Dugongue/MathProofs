@@ -4627,3 +4627,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- proof-radicalexponentdimensionbound:start -->
 - [Dimension bounds for radical exponents](RadicalExponentDimensionBound/README.md) — Under effective truncated Vojta, the n-term exponent is at most (n−1)(n−2)/2, with a stronger bound outside lower-dimensional sets and a finite curve formula for six terms. Written proof.
 <!-- proof-radicalexponentdimensionbound:end -->
+
+
+<!-- special-linear-tensor-transport-uniform:start -->
+- [Uniform comparison through bounded quotient coordinates](SpecialLinearTensorTransport/Uniform.md) — Deterministic decision for a class with finite symmetry modulo scalars. Explicit witnesses on the rigid subclass use the December 12 Dedekind zeta claim under the stated order bound. Informal proof over varying finite fields. The unrestricted reduction remains open.
+<!-- special-linear-tensor-transport-uniform:end -->
