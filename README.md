@@ -6296,3 +6296,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- special-linear-tensor-transport-maximalweight:start -->
 - [A circuit obstruction for simultaneous lifts](SpecialLinearTensorTransport/MaximalWeight.md) — At near-minimum degree, separating two diagonal outputs forces a large perfect matching polynomial in characteristic two and is impossible in odd characteristic. Informal proof over fixed finite fields. The unrestricted reduction remains open.
 <!-- special-linear-tensor-transport-maximalweight:end -->
+
+
+<!-- special-linear-tensor-transport-cubicpads:start -->
+- [Two rank bounds force a reflection over three elements](SpecialLinearTensorTransport/CubicPads.md) — For split local algebras of bounded socle dimension over F3, sublinear third deficit and ordinary rank excess little-o of the square root force both signs after one ordinary TI decision. Informal proof over fixed finite fields. The unrestricted reduction remains open.
+<!-- special-linear-tensor-transport-cubicpads:end -->
