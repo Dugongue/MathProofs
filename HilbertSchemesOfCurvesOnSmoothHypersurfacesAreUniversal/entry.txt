@@ -1,0 +1,1 @@
+HilbertSchemesOfCurvesOnSmoothHypersurfacesAreUniversal: every projective scheme is the full Hilbert scheme of curves of a fixed Hilbert polynomial on a smooth hypersurface; rational curves of degrees 1..D prescribed independently on one hypersurface; comparison with stable-map stacks

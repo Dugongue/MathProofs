@@ -1,0 +1,7 @@
+Add HilbertSchemesOfCurvesOnSmoothHypersurfacesAreUniversal: Hilbert schemes of curves on smooth hypersurfaces are universal degree by degree
+
+Model W x C with Hilb^{P_C} = W (algebra-unit argument), Castelnuovo bound to
+control non-pure members, and the preservation theorems of Hexagon 2612.00619
+give: Hilb^{et+1}(H) = W_e independently for e <= D on one smooth hypersurface,
+stable-map stacks forced by multiple covers, undecidability of rational conics.
+Written proofs, not independently audited.

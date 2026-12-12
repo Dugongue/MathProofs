@@ -4082,3 +4082,8 @@ TheRationalLineProblemOnAnyGeometricClassOfFanoSchemesIsThePointProblemOnThatCla
 <!-- rational-lines-on-hypersurfaces-in-four-space-reduce-to-the-genus-one-layer-which-reduces-to-five-space:start -->
 RationalLinesOnHypersurfacesInFourSpaceReduceToTheGenusOneLayerWhichReducesToFiveSpace: K-lines on smooth hypersurfaces in P^4 are Turing reducible to the genus-one layer; the genus-one layer many-one reduces to K-lines in P^5; if the layer is undecidable the first undecidable ambient dimension is 4 or 5
 <!-- rational-lines-on-hypersurfaces-in-four-space-reduce-to-the-genus-one-layer-which-reduces-to-five-space:end -->
+
+
+<!-- hilbert-schemes-of-curves-on-smooth-hypersurfaces-are-universal:start -->
+HilbertSchemesOfCurvesOnSmoothHypersurfacesAreUniversal: every projective scheme is the full Hilbert scheme of curves of a fixed Hilbert polynomial on a smooth hypersurface; rational curves of degrees 1..D prescribed independently on one hypersurface; comparison with stable-map stacks
+<!-- hilbert-schemes-of-curves-on-smooth-hypersurfaces-are-universal:end -->
