@@ -1,0 +1,5 @@
+Add NumberFieldCoresCharacteriseDiophantineIntegersInCharacteristicZeroFields: Diophantine Z in a char-0 field iff a dense bounded-degree core exists
+
+Sandwich lemma from the subring-uniform definition of Z in every number field: any Diophantine D with Z in D inside a number field defines Z. Equivalences (Z, Q, number subfields, cores, Schnirelmann-dense cores), going down along finite extensions (Q(t) hardest), obstructions for large fields and Fehm's PAC Northcott field, reformulation of the multiquadratic top question.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

@@ -3477,3 +3477,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- npequals-dover-number-fields-is-one-question-about-short-definitions-of-the-integers:start -->
 - [NPEqualsDOverNumberFieldsIsOneQuestionAboutShortDefinitionsOfTheIntegers](NPEqualsDOverNumberFieldsIsOneQuestionAboutShortDefinitionsOfTheIntegers/) — NP = D over a number field F or O_{F,S} (S finite) iff Z has a short-witness Diophantine definition there; such definitions pass to subfields and to O_{F,S}, so NP = D over any number field implies it over Q.
 <!-- npequals-dover-number-fields-is-one-question-about-short-definitions-of-the-integers:end -->
+
+
+<!-- number-field-cores-characterise-diophantine-integers-in-characteristic-zero-fields:start -->
+- [NumberFieldCoresCharacteriseDiophantineIntegersInCharacteristicZeroFields](NumberFieldCoresCharacteriseDiophantineIntegersInCharacteristicZeroFields/) — In any field of characteristic 0, Z is Diophantine iff some Diophantine set inside a number field meets N in positive density; Diophantine Z goes down finite extensions, Q(t) is the hardest rational function field, and large (incl. PAC Northcott) fields have no core.
+<!-- number-field-cores-characterise-diophantine-integers-in-characteristic-zero-fields:end -->
