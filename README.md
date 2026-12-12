@@ -5916,3 +5916,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- tensor-geometry-extremalternary:start -->
 - [A weighted bound for ternary sunflower-free words](Mathproof/TensorGeometry/ExtremalTernary.lean). If a family of $N$ ternary words of length $n$ contains no three distinct words whose letters are all equal or all distinct at every coordinate, then $136048896^n N^3\le 1417^{3n}$. Lean also proves the tricolored zero-sum matching version.
 <!-- tensor-geometry-extremalternary:end -->
+
+
+<!-- special-linear-tensor-transport-reflection:start -->
+- [Finding hidden reflections by deleting one label direction](SpecialLinearTensorTransport/Reflection.md) — A polynomial adjoint test and deterministic recovery of comparisons for a reflected high-rank cube family over fixed finite fields. Informal proof over fixed finite fields. The unrestricted reduction remains open.
+<!-- special-linear-tensor-transport-reflection:end -->
