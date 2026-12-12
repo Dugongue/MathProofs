@@ -1,0 +1,5 @@
+Add TwoLeftUnknownBilinearSystemsAreNPCompleteAndTheCurveLayerIsDecidableOverEveryNumberField: BLIN_2 NP-complete; curve layer decidable over every number field
+
+With effective Mordell for plane curves and explicit abc now theorems, PolyThue holds, making BLIN_2 NP-complete. Uniform abc over number fields decides the curve layer uniformly in K; with Z Diophantine in every number field, undecidability over O_{K,S} sets in at a finite dimension >= 2, with explicit upper bounds.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

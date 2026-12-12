@@ -3402,3 +3402,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- unit-dilation-law-over-every-number-field:start -->
 - [UnitDilationLawOverEveryNumberField](UnitDilationLawOverEveryNumberField/) — Every group with a scalar dilation has Sigma^0_1-complete equations over every number field (SL_2(K), Aff(K) included); scales on O_{K,S}-points are S-units, and an O_K/K flip can occur only over imaginary quadratic fields, where Aff and B_2 flip.
 <!-- unit-dilation-law-over-every-number-field:end -->
+
+
+<!-- two-left-unknown-bilinear-systems-are-npcomplete-and-the-curve-layer-is-decidable-over-every-number-field:start -->
+- [TwoLeftUnknownBilinearSystemsAreNPCompleteAndTheCurveLayerIsDecidableOverEveryNumberField](TwoLeftUnknownBilinearSystemsAreNPCompleteAndTheCurveLayerIsDecidableOverEveryNumberField/) — PolyThue now holds, so BLIN_2 is NP-complete and THUE is in NP; the curve layer is decidable uniformly over every number field, and the dimension of undecidability satisfies 2 <= d(O_{K,S}) < infinity for every K (d(Q) <= 21, quadratic K <= 100/113).
+<!-- two-left-unknown-bilinear-systems-are-npcomplete-and-the-curve-layer-is-decidable-over-every-number-field:end -->
