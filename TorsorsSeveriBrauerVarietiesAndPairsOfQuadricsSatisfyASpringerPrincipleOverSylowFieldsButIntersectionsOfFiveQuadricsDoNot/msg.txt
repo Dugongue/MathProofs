@@ -1,0 +1,9 @@
+Add TorsorsSeveriBrauerVarietiesAndPairsOfQuadricsSatisfyASpringerPrincipleOverSylowFieldsButIntersectionsOfFiveQuadricsDoNot: Springer principle over Sylow fields
+
+Springer property at p: a point of degree prime to p forces a K-point. Transfer: a
+Springer class with Sigma01-hard K-points makes H10(K_(p)) complete. Semiabelian torsors
+(per | ind | per^{2g}): K_(p)-point iff alpha_(p)=0; Severi-Brauer: ind(A)_p | r; p=2:
+quadrics (Springer) and pairs of quadrics (Amer-Brumer). Fails for five quadrics (Clark
+index-5 curves in P^4); r=3,4 open. No hard Springer class found.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
