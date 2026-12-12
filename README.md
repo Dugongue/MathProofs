@@ -5966,3 +5966,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- tensor-geometry-extremaldescent:start -->
 - [A cyclic descent filter for sunflower-free words](Mathproof/TensorGeometry/ExtremalDescent.lean). For $D\ge3$ letters and $N$ length-$n$ words avoiding three-petal sunflowers, Lean verifies $4^n N^3\le (27(D-1)^2)^n$. A directed three-site filter recovers the Naslund–Sawin bound.
 <!-- tensor-geometry-extremaldescent:end -->
+
+
+<!-- tensor-geometry-balancedactivation:start -->
+- [Unbounded amplification with equal site dimensions](Mathproof/TensorGeometry/BalancedActivation.lean). For every $M$, Lean constructs a positive sum of paths and its reflection with identical site dimensions and the same standalone rate $r>0$. Their joint shared-label rate exceeds $Mr^2$. The construction uses one balancing block and a placement at $2/5$.
+<!-- tensor-geometry-balancedactivation:end -->
