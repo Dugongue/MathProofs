@@ -5617,3 +5617,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- special-linear-tensor-transport-uncover:start -->
 - [Extracting low-rank interactions inside an arbitrary tensor](SpecialLinearTensorTransport/Uncover.md) — Intrinsic lists from two individually low ranks, a test for one rank-one basis, and a rank-two encoding of the general question. Informal proof over fixed finite fields. The unrestricted reduction remains open.
 <!-- special-linear-tensor-transport-uncover:end -->
+
+
+<!-- special-linear-tensor-transport-cubeescape:start -->
+- [Rank bounds for equivariant cube flattenings](SpecialLinearTensorTransport/CubeEscape.md) — A uniform inverse-linear rank fraction bound for the variable part of low-degree equivariant matrices between arbitrary polynomial-size representations. Informal proof over fixed finite fields. The unrestricted reduction remains open.
+<!-- special-linear-tensor-transport-cubeescape:end -->
