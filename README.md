@@ -5282,3 +5282,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- special-linear-tensor-transport-frattini:start -->
 - [Counting comparisons of quadratic spaces and three tensors](SpecialLinearTensorTransport/Frattini.md) — Polar vanishing triples and disjoint probe arrays give exact counts and witnesses for quadratic spaces, Frattini groups and three tensors. Informal proof over fixed finite fields. The unrestricted reduction remains open.
 <!-- special-linear-tensor-transport-frattini:end -->
+
+
+<!-- proof-twovariableexponentialequationswithbivariatecoefficients:start -->
+- [Two-variable exponential equations with bivariate coefficients](TwoVariableExponentialEquationsWithBivariateCoefficients/README.md) — A computable condition on leading forms gives existence and infinitude tests, with Presburger cuts for totally real bases. Conditional written proof using effective truncated Vojta.
+<!-- proof-twovariableexponentialequationswithbivariatecoefficients:end -->
