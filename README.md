@@ -5197,3 +5197,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- special-linear-tensor-transport-liftquadratic:start -->
 - [Lifting a quadratic refinement in characteristic two](SpecialLinearTensorTransport/LiftQuadratic.lean) — An isometry preserving the refinement modulo the first ideal lifts through a nilpotent filtration with unchanged residue. Lean verification covers the lifting lemma. The unrestricted tensor reduction remains open.
 <!-- special-linear-tensor-transport-liftquadratic:end -->
+
+
+<!-- proof-orthogonalityofisogenyclassesandboundeddegreepredicates:start -->
+- [Isogeny classes and arbitrary bounded-degree predicates](OrthogonalityOfIsogenyClassesAndBoundedDegreePredicates/README.md) — Effective mixed Zilber–Pink gives rectangle decompositions and a truth-table reduction to the separate theories. Conditional written proof.
+<!-- proof-orthogonalityofisogenyclassesandboundeddegreepredicates:end -->
