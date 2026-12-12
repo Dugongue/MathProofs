@@ -6602,3 +6602,10 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- special-linear-tensor-transport-exactsocle:start -->
 - [A geometric obstruction for the repeated socle construction](SpecialLinearTensorTransport/ExactSocle.md) — A simultaneous commutator bound rules out smoothing Version A of SmallExcess, even after joining the hard algebra. Informal proof over fixed finite fields. The unrestricted reduction remains open.
 <!-- special-linear-tensor-transport-exactsocle:end -->
+
+
+<!-- matchingsynthesisrectangle:start -->
+### Rectangular products from group multiplication
+
+[Lean proof](Mathproof/MatchingSynthesisRectangle.lean) · For a group G with an elementary abelian normal p-subgroup of rank r, any polynomial degeneration in characteristic p to b copies of the same rectangular matrix multiplication tensor of dimensions e, f and j satisfies b³(efj)² ≤ |G|³ (27/32)ʳ. The proof rotates three copies cyclically and applies the square bound.
+<!-- matchingsynthesisrectangle:end -->
