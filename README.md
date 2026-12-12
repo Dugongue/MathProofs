@@ -6804,3 +6804,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 
 [Mathematical proof](Informal/LongAvoidingChains.md) · The proof rules out every proper inclusion between occurrence families in a union-closed family of height at most six under the no-majority hypothesis. This removes the remaining one-arrow case and leaves the incomparable case.
 <!-- longavoidingchains:end -->
+
+
+<!-- tensor-methods-12-20261212:start -->
+- [A complexity classification for fixed scalar integer bilinear forms](TensorMethodsR12/README.md). For one pairing per edge, rank at most one is in P, rank two is NP-complete and every higher rank is computably enumerable complete, without restrictions on the nonzero Smith factors. Further results concern sparse graphs, reversible chains and integer Rényi orders. Informal proofs with dependencies stated separately.
+<!-- tensor-methods-12-20261212:end -->
