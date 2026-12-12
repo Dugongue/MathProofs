@@ -4507,3 +4507,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- tensor-intrinsic-subspaces:start -->
 - [Input-dependent subspaces for tensor search](TensorIntrinsicSubspaces/README.md). Research drafts on faster search for recognized sources over extension fields, deterministic symmetric and cubic comparison, and time-space bounds.
 <!-- tensor-intrinsic-subspaces:end -->
+
+
+<!-- stability-extension-universality-20261212:start -->
+- [Stability, extension and universality](StabilityExtensionAndUniversality/README.md) — Five written arguments on Σ⁰₂-complete Lyapunov stability, Hilbert-to-ℓ₁ extension with loss below 1.795, Busy Beaver growth in rank-three completion, real line rulings and conditional bounded counting.
+<!-- stability-extension-universality-20261212:end -->
