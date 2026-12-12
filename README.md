@@ -6587,3 +6587,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 
 [Lean proof](Mathproof/DegreeSynthesisQuarticWindows.lean) · Given a computable natural bound f and an enumerable relation R, one nonnegative quartic realizes R on natural inputs with b ≤ f(a) and accepts every larger b. At each fixed natural a and integer b there are coherent modular zeros with both inputs exact. Every resulting residue class contains genuine integral zeros with first input a and arbitrarily large second input.
 <!-- degreesynthesisquarticwindows:end -->
+
+
+<!-- special-linear-tensor-transport-adaptive:start -->
+- [Simultaneous bounds for singular kernel walks](SpecialLinearTensorTransport/Adaptive.md) — Control singular-label tree sizes on all subspaces of linear dimension, with no corresponding claim for nonsingular labels. Informal proof over fixed finite fields. The unrestricted reduction remains open.
+<!-- special-linear-tensor-transport-adaptive:end -->
