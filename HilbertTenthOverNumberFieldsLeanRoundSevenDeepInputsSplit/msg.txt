@@ -1,0 +1,11 @@
+Add HilbertTenthOverNumberFieldsLeanRoundSevenDeepInputsSplit: deep inputs split
+
+Supersedes the round-six version. Proved: KMM Prop 8.17, Thm 2.11 and Prop
+7.8; the prime-triple input of Lemma 3.3 (no ABHS26 assumption); the Kummer
+map and the lower bound for the Selmer count; Mordell-Weil and 2-descent for
+the congruent-number twists (ported from Deicyde/diophantine-z-q, Apache-2.0);
+the glue of v1 Prop 3.14. Remaining: Gross-Zagier, TYZ Thm 1.4, Birch-Stephens,
+KMM Thm 5.4 / GY / majorant, and five preprint lemmas. Axioms: propext,
+Classical.choice, Quot.sound. Partial formalization.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

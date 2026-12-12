@@ -4062,3 +4062,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- h10-every-number-field-consequences-round-eight-index:start -->
 - [H10EveryNumberFieldConsequencesRoundEightIndex](H10EveryNumberFieldConsequencesRoundEightIndex/) — Round eight: twelve packages (BLIN_2 decidable over every ring of S-integers, so ≥ 3 left unknowns are needed; even-degree unitary groups undecidable; the n_K+1 route needs Mordell–Weil jumps, not infinite Ш; density on surfaces reduces to five classes).
 <!-- h10-every-number-field-consequences-round-eight-index:end -->
+
+
+<!-- hilbert-tenth-over-number-fields-lean-round-seven-deep-inputs-split:start -->
+- [HilbertTenthOverNumberFieldsLeanRoundSevenDeepInputsSplit](HilbertTenthOverNumberFieldsLeanRoundSevenDeepInputsSplit/) — Lean: H10 undecidable over every number field from Alpöge's announced abc; deep inputs split into literature sources (Gross–Zagier, TYZ, Birch–Stephens, KMM relative Szemerédi/GY/majorant, five preprint lemmas); prime triples, KMM Prop 8.17/Thm 2.11/Prop 7.8, Mordell–Weil now proved (partial formalization, supersedes earlier versions)
+<!-- hilbert-tenth-over-number-fields-lean-round-seven-deep-inputs-split:end -->

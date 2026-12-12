@@ -1,0 +1,414 @@
+import Mathproof.H10NumberFields.R5DTwist
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Dual.Degree
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Dual.Basic
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Dual.Add
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.VariableChange
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Frobenius.Torsion
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Hom.BaseChange
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.BaseChange.Basic
+
+/-!
+# `R5D.Gap_FrobInEis` proved (endomorphism route)
+
+The `q`-Frobenius of `E : y² = x³ + a²` over `𝔽_q ∋ ω` is `m + n[ω]` in `End(E)`, uniformly over
+every extension field.
+
+* `commutant`: in the endomorphism ring `Hom W W` (TauCeti: a domain of characteristic zero with
+  the dual `f̂ = t_f − f`, `f² = t_f f − deg f`), every `f` commuting with an `s` satisfying
+  `s² + s + 1 = 0` lies in `ℤ + ℤ s`. Proof: `u = 2s − t_s`, `v = 2f − t_f` are anti-self-dual, so
+  `ψ = uv` is self-dual, `2ψ = t_ψ ∈ ℤ`; `s² + s + 1 = 0` forces `t_s = −1`, `deg s = 1`, `u² = −3`;
+  then `−6 v = t_ψ u` and `t_ψ² = 12(4 deg f − t_f²)`, so `t_ψ = 6e`, `t_f ≡ e (2)` and
+  `f = (t_f − e)/2 − e s` (Silverman III.9.3 / V.3.1 in elementary form; no Jacobi sums).
+* `[ω]` as an endomorphism: the change of variables `R2A.omegaChange` (for `ω²`); its action on
+  points over every extension is `sigmaG` (`sigmaHom_map_pointMap`, computed from the tautological
+  point and the point places).
+* The Frobenius endomorphism (TauCeti `frobeniusIsogeny`) acts over every extension as the
+  `q`-power map (`pointMap_ofIsogeny_baseChangeFrobenius`), commutes with `[ω]` (checked on the
+  points over an algebraic closure, TauCeti rigidity), so `commutant` applies over `𝔽_q` and the
+  identity is base-changed to every `L`.
+-/
+
+set_option autoImplicit false
+
+namespace H10NumberFields
+namespace R6B
+
+open TauCeti TauCeti.Isogeny WeierstrassCurve WeierstrassCurve.Affine R3A R2A R5D
+open scoped IsMulCommutative
+
+/-! ## The commutant of `[ω]` -/
+
+section Commutant
+
+variable {F : Type*} [Field F] {W : WeierstrassCurve.Affine F} [W.IsElliptic]
+
+/-- The trace `t_f` of an endomorphism (TauCeti's degree polarisation with `1`). -/
+noncomputable def tr (f : Hom W W) : ℤ :=
+  QuadraticMap.polar (fun h : Hom W W ↦ (h.degree : ℤ)) f 1
+
+theorem dual_eq (f : Hom W W) : f.dual = ((tr f : ℤ) : Hom W W) - f := by
+  unfold tr
+  rw [Hom.dual_eq_polar_smul_one_sub, zsmul_eq_mul, mul_one]
+
+theorem sq_eq (f : Hom W W) :
+    f * f = ((tr f : ℤ) : Hom W W) * f - (((f.degree : ℤ) : ℤ) : Hom W W) := by
+  unfold tr
+  rw [Hom.mul_self_eq_polar_smul_sub_degree, zsmul_eq_mul, zsmul_eq_mul, mul_one]
+
+theorem dual_mul (f g : Hom W W) : (f * g).dual = g.dual * f.dual := by
+  rw [Hom.mul_def, Hom.mul_def, Hom.dual_comp]
+
+theorem dual_v (f : Hom W W) :
+    (f + f - ((tr f : ℤ) : Hom W W)).dual = -(f + f - ((tr f : ℤ) : Hom W W)) := by
+  have h := Hom.dual_two_nsmul_sub_polar_smul_one f
+  rw [two_nsmul, zsmul_eq_mul, mul_one] at h
+  exact h
+
+/-- Integer arithmetic of the last step. -/
+theorem int_step {c tf df : ℤ} (h : c ^ 2 = 12 * (4 * df - tf ^ 2)) :
+    ∃ e m : ℤ, c = 6 * e ∧ tf = e + 2 * m := by
+  have h2 : (2 : ℤ) ∣ c :=
+    Prime.dvd_of_dvd_pow Int.prime_two (n := 2) ⟨6 * (4 * df - tf ^ 2), by rw [h]; ring⟩
+  have h3 : (3 : ℤ) ∣ c :=
+    Prime.dvd_of_dvd_pow Int.prime_three (n := 2) ⟨4 * (4 * df - tf ^ 2), by rw [h]; ring⟩
+  have h6 : (6 : ℤ) ∣ c := by omega
+  obtain ⟨e, rfl⟩ := h6
+  have h' : 3 * e ^ 2 = 4 * df - tf ^ 2 := by nlinarith
+  suffices hm : ∃ m : ℤ, tf = e + 2 * m by
+    obtain ⟨m, hm⟩ := hm
+    exact ⟨e, m, rfl, hm⟩
+  rcases Int.even_or_odd tf with ⟨x, hx⟩ | ⟨x, hx⟩ <;>
+    rcases Int.even_or_odd e with ⟨y, hy⟩ | ⟨y, hy⟩
+  · exact ⟨x - y, by omega⟩
+  · exfalso
+    have key : 4 * (df - x ^ 2 - 3 * y ^ 2 - 3 * y) = 3 := by
+      rw [hx, hy] at h'; nlinarith
+    generalize df - x ^ 2 - 3 * y ^ 2 - 3 * y = z at key
+    omega
+  · exfalso
+    have key : 4 * (df - x ^ 2 - x - 3 * y ^ 2) = 1 := by
+      rw [hx, hy] at h'; nlinarith
+    generalize df - x ^ 2 - x - 3 * y ^ 2 = z at key
+    omega
+  · exact ⟨x - y, by omega⟩
+
+/-- **The commutant of a primitive cube root of unity in `End(E)` is `ℤ[ω]`.** -/
+theorem commutant {s f : Hom W W} (hs : s * s + s + 1 = 0) (hfs : f * s = s * f) :
+    ∃ m n : ℤ, f = (m : Hom W W) + (n : Hom W W) * s := by
+  set ts := tr s with hts
+  set tf := tr f with htf
+  set ds : ℤ := (s.degree : ℤ) with hds
+  set df : ℤ := (f.degree : ℤ) with hdf
+  have h2 : s * s = (ts : Hom W W) * s - (ds : Hom W W) := sq_eq s
+  have h3 : f * f = (tf : Hom W W) * f - (df : Hom W W) := sq_eq f
+  set u := s + s - (ts : Hom W W) with hu
+  set v := f + f - (tf : Hom W W) with hv
+  have hud : u.dual = -u := dual_v s
+  have hvd : v.dual = -v := dual_v f
+  set c := tr (u * v) with hc
+  have h4 : v * u = (c : Hom W W) - u * v := by
+    rw [← dual_eq (u * v), dual_mul, hud, hvd, neg_mul_neg]
+  -- the commutative subring generated by `s` and `f`
+  have hpair : ({s, f} : Set (Hom W W)).Pairwise Commute :=
+    Set.pairwise_pair.2 fun _ => ⟨hfs.symm, hfs⟩
+  haveI : IsMulCommutative (Subring.closure ({s, f} : Set (Hom W W))) :=
+    Subring.isMulCommutative_closure hpair
+  set A := Subring.closure ({s, f} : Set (Hom W W)) with hA
+  let x : A := ⟨s, Subring.subset_closure (by simp)⟩
+  let y : A := ⟨f, Subring.subset_closure (by simp)⟩
+  have toInt : ∀ n : ℤ, ((n : A)) = 0 → n = 0 := by
+    intro n hn
+    have : ((n : ℤ) : Hom W W) = 0 := congrArg Subtype.val hn
+    exact_mod_cast this
+  have e1 : x * x + x + 1 = 0 := Subtype.ext hs
+  have e2 : x * x = (ts : A) * x - (ds : A) := Subtype.ext h2
+  have e3 : y * y = (tf : A) * y - (df : A) := Subtype.ext h3
+  have e4 : (y + y - (tf : A)) * (x + x - (ts : A)) =
+      (c : A) - (x + x - (ts : A)) * (y + y - (tf : A)) := Subtype.ext h4
+  -- `t_s = −1`, `deg s = 1`
+  have ea : ((ts : A) + 1) * x = (ds : A) - 1 := by linear_combination e1 - e2
+  have eb : (((ds - 1) ^ 2 + (ts + 1) * (ds - 1) + (ts + 1) ^ 2 : ℤ) : A) = 0 := by
+    push_cast
+    linear_combination ((ts : A) + 1) ^ 2 * e1 -
+      (((ts : A) + 1) * x + ((ds : A) - 1) + ((ts : A) + 1)) * ea
+  have eb' := toInt _ eb
+  have hT : (ts + 1) ^ 2 = 0 := by nlinarith [sq_nonneg (2 * (ds - 1) + (ts + 1)), sq_nonneg (ts + 1)]
+  have hT' : ts = -1 := by have := pow_eq_zero_iff (n := 2) (by norm_num) |>.1 hT; omega
+  have hD : (ds - 1) ^ 2 = 0 := by rw [hT'] at eb'; nlinarith
+  have hD' : ds = 1 := by have := pow_eq_zero_iff (n := 2) (by norm_num) |>.1 hD; omega
+  have hts' : (ts : A) = -1 := by rw [hT']; push_cast; ring
+  have hds' : (ds : A) = 1 := by rw [hD']; push_cast; ring
+  rw [hts'] at e4
+  have hu2 : (x + x + 1) * (x + x + 1) = -3 := by linear_combination 4 * e1
+  have hv2 : (y + y - (tf : A)) * (y + y - (tf : A)) = (tf : A) ^ 2 - 4 * (df : A) := by
+    linear_combination 4 * e3
+  have he : 2 * ((x + x + 1) * (y + y - (tf : A))) = (c : A) := by linear_combination e4
+  have hf : -6 * (y + y - (tf : A)) = (c : A) * (x + x + 1) := by
+    linear_combination (x + x + 1) * he - 2 * (y + y - (tf : A)) * hu2
+  have hcc : (((c ^ 2 - 12 * (4 * df - tf ^ 2)) : ℤ) : A) = 0 := by
+    push_cast
+    linear_combination (-(2 * ((x + x + 1) * (y + y - (tf : A))) + (c : A))) * he +
+      4 * (y + y - (tf : A)) * (y + y - (tf : A)) * hu2 - 12 * hv2
+  have hcc' : c ^ 2 = 12 * (4 * df - tf ^ 2) := by have := toInt _ hcc; linarith
+  obtain ⟨e, m, hce, htfe⟩ := int_step hcc'
+  have hcA : (c : A) = 6 * (e : A) := by rw [hce]; push_cast; ring
+  have htfA : (tf : A) = (e : A) + 2 * (m : A) := by rw [htfe]; push_cast; ring
+  have hfin : ((12 : ℤ) : A) * (y - ((m : ℤ) : A) + ((e : ℤ) : A) * x) = 0 := by
+    push_cast
+    linear_combination -hf + 6 * htfA - (x + x + 1) * hcA
+  have hH : ((12 : ℤ) : Hom W W) * (f - (m : Hom W W) + (e : Hom W W) * s) = 0 :=
+    congrArg Subtype.val hfin
+  rcases mul_eq_zero.1 hH with h12 | h0
+  · exact absurd h12 (by exact_mod_cast (by norm_num : (12 : ℤ) ≠ 0))
+  · refine ⟨m, -e, ?_⟩
+    rw [Int.cast_neg, neg_mul, ← sub_eq_zero, ← h0]
+    abel
+
+end Commutant
+
+/-! ## `[ω]` as an endomorphism -/
+
+section Sigma
+
+variable {k : Type} [Field k] [DecidableEq k]
+
+theorem sq_omega {ω : k} (hω : ω ^ 2 + ω + 1 = 0) : (ω ^ 2) ^ 2 + ω ^ 2 + 1 = 0 := by
+  linear_combination (ω ^ 2 - ω + 1) * hω
+
+theorem omega_smul_curveE {ω : k} (hω : ω ^ 2 + ω + 1 = 0) (a : k) :
+    omegaChange hω • curveE a = curveE a := by
+  have h6 := omega_six hω
+  have hinv : (((omegaUnit hω)⁻¹ : kˣ) : k) = ω := rfl
+  rw [curveE_eq]
+  ext
+  · rw [variableChange_a₁]; simp [omegaChange, hinv]
+  · rw [variableChange_a₂]; simp [omegaChange, hinv]
+  · rw [variableChange_a₃]; simp [omegaChange, hinv]
+  · rw [variableChange_a₄]; simp [omegaChange, hinv]
+  · rw [variableChange_a₆]
+    simp only [omegaChange, hinv, Wa]
+    linear_combination (a ^ 2) * h6
+
+/-- `[ω]` on `y² = x³ + a²` over `k`, as an endomorphism: the change of variables
+`R2A.omegaChange` for `ω²` (whose inverse has `u = ω²`, so acts by `(x, y) ↦ (ω⁴x, ω⁶y)`). -/
+noncomputable def sigmaHom {ω : k} (hω : ω ^ 2 + ω + 1 = 0) (a : k) [(curveE a).IsElliptic] :
+    Hom (curveE a) (curveE a) :=
+  Hom.ofIsogeny
+    (variableChangeIsogeny (W₁ := curveE a) (W₂ := curveE a) (omegaChange (sq_omega hω))
+      (omega_smul_curveE (sq_omega hω) a))
+
+/-- `x − c` and `y − c'` scaled by a constant vanish at the place of `(x, y)`. -/
+theorem vx {L : Type} [Field L] (W' : WeierstrassCurve.Affine L) [W'.IsElliptic] {x y : L}
+    (h : W'.Equation x y) (c : L) :
+    (Place.ofPrime L W'.FunctionField (CoordinateRing.pointPlace h)).valuation
+      (algebraMap L W'.FunctionField c * genericX W' - algebraMap L W'.FunctionField (c * x)) < 1 := by
+  have : algebraMap L W'.FunctionField c * genericX W' - algebraMap L W'.FunctionField (c * x) =
+      algebraMap W'.CoordinateRing W'.FunctionField
+        (algebraMap L W'.CoordinateRing c * CoordinateRing.XClass W' x) := by
+    rw [map_mul (algebraMap W'.CoordinateRing W'.FunctionField), algebraMap_XClass,
+      ← IsScalarTower.algebraMap_apply, map_mul (algebraMap L W'.FunctionField)]; ring
+  rw [this, Place.valuation_ofPrime_algebraMap_lt_one_iff, CoordinateRing.pointPlace_asIdeal]
+  exact Ideal.mul_mem_left _ _ (Ideal.subset_span (Set.mem_insert _ _))
+
+theorem vy {L : Type} [Field L] (W' : WeierstrassCurve.Affine L) [W'.IsElliptic] {x y : L}
+    (h : W'.Equation x y) (c : L) :
+    (Place.ofPrime L W'.FunctionField (CoordinateRing.pointPlace h)).valuation
+      (algebraMap L W'.FunctionField c * genericY W' - algebraMap L W'.FunctionField (c * y)) < 1 := by
+  have : algebraMap L W'.FunctionField c * genericY W' - algebraMap L W'.FunctionField (c * y) =
+      algebraMap W'.CoordinateRing W'.FunctionField
+        (algebraMap L W'.CoordinateRing c * CoordinateRing.YClass W' (Polynomial.C y)) := by
+    rw [map_mul (algebraMap W'.CoordinateRing W'.FunctionField), algebraMap_YClass,
+      ← IsScalarTower.algebraMap_apply, map_mul (algebraMap L W'.FunctionField)]; ring
+  rw [this, Place.valuation_ofPrime_algebraMap_lt_one_iff, CoordinateRing.pointPlace_asIdeal]
+  exact Ideal.mul_mem_left _ _ (Ideal.subset_span (Set.mem_insert_of_mem _ rfl))
+
+theorem mapE {L : Type} [Field L] (f : k →+* L) (a : k) : (curveE a).map f = curveE (f a) := by
+  ext <;> simp [curveE]
+
+/-- **`[ω]` acts on the points over every extension as `(x, y) ↦ (ωx, y)`.** -/
+theorem sigmaHom_map_pointMap {ω : k} (hω : ω ^ 2 + ω + 1 = 0) (a : k) [(curveE a).IsElliptic]
+    {L : Type} [Field L] [DecidableEq L] (f : k →+* L) {x y : L}
+    (hP : ((curveE a).map f).Nonsingular x y) (hQ : ((curveE a).map f).Nonsingular (f ω * x) y) :
+    ((sigmaHom hω a).map f).pointMap (.some x y hP) = .some (f ω * x) y hQ := by
+  have hu : (((omegaChange (sq_omega hω))⁻¹).u : k) = ω ^ 2 := rfl
+  have hr : ((omegaChange (sq_omega hω))⁻¹).r = 0 := by
+    simp [VariableChange.inv_def, omegaChange]
+  have hs : ((omegaChange (sq_omega hω))⁻¹).s = 0 := by
+    simp [VariableChange.inv_def, omegaChange]
+  have ht : ((omegaChange (sq_omega hω))⁻¹).t = 0 := by
+    simp [VariableChange.inv_def, omegaChange]
+  have h3 := omega_cube hω
+  set A := algebraMap L ((curveE a).map f).FunctionField (f ω) with hAdef
+  have hA3 : A ^ 3 = 1 := by
+    rw [hAdef, ← map_pow, ← map_pow, h3, map_one, map_one]
+  have hgx : FunctionField.map (curveE a) f
+      (algebraMap (curveE a).CoordinateRing (curveE a).FunctionField
+        (AdjoinRoot.of (curveE a).polynomial Polynomial.X)) = ((curveE a).map f).genericX := by
+    rw [← FunctionField.map_genericX]; rfl
+  have hgy : FunctionField.map (curveE a) f
+      (algebraMap (curveE a).CoordinateRing (curveE a).FunctionField
+        (AdjoinRoot.root (curveE a).polynomial)) = ((curveE a).map f).genericY := by
+    rw [← FunctionField.map_genericY]; rfl
+  have kx : FunctionField.map (curveE a) f
+      ((variableChangeIsogeny (W₁ := curveE a) (W₂ := curveE a) (omegaChange (sq_omega hω))
+        (omega_smul_curveE (sq_omega hω) a)).pullback
+          (AdjoinRoot.of (curveE a).polynomial Polynomial.X)) =
+      A * ((curveE a).map f).genericX := by
+    rw [variableChangeIsogeny_pullback, variableChangePullback_apply,
+      CoordinateRing.variableChangeEquiv_symm_of_X]
+    simp only [hu, hr, map_zero, add_zero, map_mul, map_pow, ← IsScalarTower.algebraMap_apply,
+      FunctionField.map_algebraMap, hgx]
+    rw [hAdef]
+    linear_combination A * ((curveE a).map f).genericX * hA3
+  have ky : FunctionField.map (curveE a) f
+      ((variableChangeIsogeny (W₁ := curveE a) (W₂ := curveE a) (omegaChange (sq_omega hω))
+        (omega_smul_curveE (sq_omega hω) a)).pullback
+          (AdjoinRoot.root (curveE a).polynomial)) =
+      ((curveE a).map f).genericY := by
+    rw [variableChangeIsogeny_pullback, variableChangePullback_apply,
+      CoordinateRing.variableChangeEquiv_symm_root]
+    simp only [hu, hs, ht, map_zero, add_zero, mul_zero, zero_mul, map_mul, map_pow,
+      ← IsScalarTower.algebraMap_apply, FunctionField.map_algebraMap, hgy]
+    rw [← hAdef]
+    linear_combination (A ^ 3 + 1) * ((curveE a).map f).genericY * hA3
+  rw [sigmaHom, Hom.ofIsogeny_map, Hom.pointMap_eq_iff, Hom.tautologicalPoint_ofIsogeny,
+    ← Point.some_coords (CoordinatePullback.tautologicalPoint_ne_zero _),
+    Point.equivBaseChangeSelf_some, some_sub_baseChange_mem_polePoints_iff,
+    coe_pointEquivDegreeOnePlace_some]
+  simp only [CoordinatePullback.xCoord_tautologicalPoint,
+    CoordinatePullback.yCoord_tautologicalPoint, Isogeny.map_pullback,
+    CoordinatePullback.map_of_X, CoordinatePullback.map_root]
+  rw [kx, ky]
+  exact ⟨vx _ hP.1 (f ω), valuation_pointPlace_genericY_sub_lt_one _ hP.1⟩
+
+theorem castPt_some' {F : Type} [Field F] [DecidableEq F] {W W' : WeierstrassCurve.Affine F}
+    (h : W = W') {x y : F} (hp : W.Nonsingular x y) (hp' : W'.Nonsingular x y) :
+    castPt h (.some x y hp) = .some x y hp' := by
+  subst h; rfl
+
+/-- The base-changed Frobenius endomorphism acts as the `q`-power map on coordinates. -/
+theorem frob_map_pointMap [Fintype k] (a : k) [(curveE a).IsElliptic] {L : Type} [Field L]
+    [Algebra k L] [DecidableEq L] (P : ((curveE a).map (algebraMap k L)).Point) :
+    ((Hom.ofIsogeny (frobeniusIsogeny (curveE a))).map (algebraMap k L)).pointMap P =
+      Point.map (FiniteField.frobeniusAlgHom k L) P := by
+  rw [Hom.ofIsogeny_map, ← baseChangeFrobenius_def]
+  exact Hom.pointMap_ofIsogeny_baseChangeFrobenius _ P
+
+theorem castPt_frob [Fintype k] (a : k) [(curveE a).IsElliptic] {L : Type} [Field L]
+    [Algebra k L] [DecidableEq L] (e : (curveE a).map (algebraMap k L) = curveE (algebraMap k L a))
+    (hEL : (Wa (algebraMap k L a)).IsElliptic) (P : ((curveE a).map (algebraMap k L)).Point) :
+    castPt e (((Hom.ofIsogeny (frobeniusIsogeny (curveE a))).map (algebraMap k L)).pointMap P) =
+      frobPt (FiniteField.frobeniusAlgHom k L).toRingHom
+        ((FiniteField.frobeniusAlgHom k L).commutes a) hEL (castPt e P) := by
+  rw [frob_map_pointMap]
+  cases P with
+  | zero =>
+    show castPt e (Point.map (FiniteField.frobeniusAlgHom k L) 0) = frobPt _ _ hEL (castPt e 0)
+    simp only [map_zero]
+    exact (map_zero (castPt e)).trans
+      (frobPt_zero (FiniteField.frobeniusAlgHom k L).toRingHom _ hEL).symm
+  | some x y h =>
+    show castPt e (Point.some (FiniteField.frobeniusAlgHom k L x)
+      (FiniteField.frobeniusAlgHom k L y) _) = _
+    rw [castPt_some]
+    exact castPt_some' e _ _
+
+theorem castPt_sigma {ω : k} (hω : ω ^ 2 + ω + 1 = 0) (a : k) [(curveE a).IsElliptic]
+    {L : Type} [Field L] [Algebra k L] [DecidableEq L]
+    (e : (curveE a).map (algebraMap k L) = curveE (algebraMap k L a))
+    (hωL : (algebraMap k L ω) ^ 2 + algebraMap k L ω + 1 = 0)
+    (hEL : (Wa (algebraMap k L a)).IsElliptic) (P : ((curveE a).map (algebraMap k L)).Point) :
+    castPt e (((sigmaHom hω a).map (algebraMap k L)).pointMap P) =
+      sigmaG hωL hEL (castPt e P) := by
+  cases P with
+  | zero =>
+    show castPt e (((sigmaHom hω a).map (algebraMap k L)).pointMap 0) = sigmaG hωL hEL (castPt e 0)
+    simp only [Hom.pointMap_zero, map_zero]
+  | some x y h =>
+    have hQ : ((curveE a).map (algebraMap k L)).Nonsingular (algebraMap k L ω * x) y := by
+      rw [e]; exact nonsingular_omegaG hωL hEL (by rw [← e]; exact h)
+    rw [sigmaHom_map_pointMap hω a (algebraMap k L) h hQ, castPt_some, castPt_some, sigmaG_some]
+
+theorem frobPt_sigmaG {F : Type} [Field F] [DecidableEq F] (φ : F →+* F) {ω a : F}
+    (hω : ω ^ 2 + ω + 1 = 0) (hA : φ a = a) (hE : (Wa a).IsElliptic) (hφω : φ ω = ω)
+    (Q : (curveE a).Point) :
+    frobPt φ hA hE (sigmaG hω hE Q) = sigmaG hω hE (frobPt φ hA hE Q) := by
+  cases Q with
+  | zero =>
+    show frobPt φ hA hE (sigmaG hω hE 0) = sigmaG hω hE (frobPt φ hA hE 0)
+    rw [map_zero, frobPt_zero, map_zero]
+  | some x y h =>
+    rw [sigmaG_some]
+    show Point.some _ _ _ = sigmaG hω hE (Point.some (φ x) (φ y) _)
+    rw [sigmaG_some]
+    apply Point.some_eq_some
+    · rw [map_mul, hφω]
+    · rfl
+
+theorem ell_map {L : Type} [Field L] [Algebra k L] {a : k} (hE : (Wa a).IsElliptic) :
+    (Wa (algebraMap k L a)).IsElliptic := by
+  classical
+  obtain ⟨h6, ha0⟩ := elliptic_facts hE
+  refine isElliptic_Wa' ?_ ?_
+  · intro h; apply h6; apply (algebraMap k L).injective; rw [map_ofNat, map_zero]; exact h
+  · intro h; apply ha0; apply (algebraMap k L).injective; rw [h, map_zero]
+
+theorem intCast_pointMap {L : Type} [Field L] [DecidableEq L] {W : WeierstrassCurve.Affine L}
+    [W.IsElliptic] (n : ℤ) (P : W.Point) : ((n : Hom W W)).pointMap P = n • P := by
+  rw [← zsmul_one n, Hom.zsmul_pointMap, Hom.one_def, Hom.id_pointMap]
+
+/-- **`R5D.Gap_FrobInEis` holds**: the `q`-Frobenius of `y² = x³ + a²` over `𝔽_q ∋ ω` acts on the
+points over every extension as `[m + nω]` for fixed integers `m, n`. -/
+theorem gap_FrobInEis_proved : R5D.Gap_FrobInEis := by
+  intro k _ _ _ ω a hω hE
+  haveI : (curveE a).IsElliptic := hE
+  set Fr : Hom (curveE a) (curveE a) := Hom.ofIsogeny (frobeniusIsogeny (curveE a)) with hFr
+  set σ : Hom (curveE a) (curveE a) := sigmaHom hω a with hσ
+  let K := AlgebraicClosure k
+  letI : DecidableEq K := Classical.decEq K
+  have hEK : (Wa (algebraMap k K a)).IsElliptic := ell_map hE
+  have hωK : (algebraMap k K ω) ^ 2 + algebraMap k K ω + 1 = 0 := by
+    have := congrArg (algebraMap k K) hω; simpa using this
+  have eK : (curveE a).map (algebraMap k K) = curveE (algebraMap k K a) := mapE _ a
+  have hφω : (FiniteField.frobeniusAlgHom k K).toRingHom (algebraMap k K ω) = algebraMap k K ω :=
+    (FiniteField.frobeniusAlgHom k K).commutes ω
+  have hcomm : Fr * σ = σ * Fr := by
+    apply Hom.map_injective (algebraMap k K)
+    simp only [← Hom.mapRingHom_apply, map_mul]
+    simp only [Hom.mapRingHom_apply]
+    refine Hom.ext_pointMap_of_prime_zsmul_eq_zero fun _ _ _ P _ => ?_
+    apply (castPt eK).injective
+    rw [Hom.mul_def, Hom.mul_def, Hom.comp_pointMap, Hom.comp_pointMap, castPt_frob a eK hEK,
+      castPt_sigma hω a eK hωK hEK, castPt_sigma hω a eK hωK hEK, castPt_frob a eK hEK,
+      frobPt_sigmaG _ hωK _ hEK hφω]
+  have hcyc : σ * σ + σ + 1 = 0 := by
+    apply Hom.map_injective (algebraMap k K)
+    simp only [← Hom.mapRingHom_apply, map_add, map_mul, map_one, map_zero]
+    simp only [Hom.mapRingHom_apply]
+    refine Hom.ext_pointMap_of_prime_zsmul_eq_zero fun _ _ _ P _ => ?_
+    apply (castPt eK).injective
+    rw [Hom.add_pointMap, Hom.add_pointMap, Hom.mul_def, Hom.comp_pointMap, Hom.one_def,
+      Hom.id_pointMap, Hom.zero_pointMap, map_add, map_add, map_zero]
+    rw [castPt_sigma hω a eK hωK hEK, castPt_sigma hω a eK hωK hEK]
+    have := add_sigmaG hωK hEK (castPt eK P)
+    rw [add_assoc, add_comm (sigmaG hωK hEK (castPt eK P)) (castPt eK P), this, add_neg_cancel]
+  obtain ⟨m, n, hmn⟩ := commutant hcyc hcomm
+  refine ⟨(m, n), fun L _ _ _ hωL hEL P => ?_⟩
+  have eL : (curveE a).map (algebraMap k L) = curveE (algebraMap k L a) := mapE _ a
+  have hFL : Fr.map (algebraMap k L) =
+      ((m : ℤ) : Hom _ _) + ((n : ℤ) : Hom _ _) * σ.map (algebraMap k L) := by
+    rw [hmn, ← Hom.mapRingHom_apply, map_add, map_mul, map_intCast, map_intCast,
+      Hom.mapRingHom_apply]
+  obtain ⟨P', rfl⟩ := (castPt eL).surjective P
+  rw [← castPt_frob a eL hEL P', hFL, Hom.add_pointMap, Hom.mul_def, Hom.comp_pointMap,
+    intCast_pointMap, intCast_pointMap, map_add, map_zsmul, map_zsmul,
+    castPt_sigma hω a eL hωL hEL]
+  rfl
+
+end Sigma
+
+end R6B
+end H10NumberFields
+
+#print axioms H10NumberFields.R6B.commutant
+#print axioms H10NumberFields.R6B.gap_FrobInEis_proved

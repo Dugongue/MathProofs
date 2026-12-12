@@ -1,0 +1,10 @@
+import TauCeti.NumberTheory.ClassFieldTheory.ClassFields.Splitting
+import TauCeti.NumberTheory.Chebotarev.SplitsCompletely
+import TauCeti.NumberTheory.Chebotarev.FrobeniusPrimeSet
+
+#print axioms TauCeti.ClassFieldTheory.ncard_primesOver_narrowHilbertClassField_eq_finrank_iff
+#print axioms TauCeti.ClassFieldTheory.isUnramifiedAt_narrowHilbertClassField
+#print axioms NumberField.Chebotarev.frobeniusPrimeSet_subset_map_restrictNormalHom
+#print axioms NumberField.Chebotarev.exists_isArithFrobAt_of_mem_frobeniusPrimeSet_mk
+#print axioms NumberField.Chebotarev.inertiaDeg_eq_one_of_mem_frobeniusPrimeSet_one
+#print axioms NumberField.Chebotarev.mem_frobeniusPrimeSet_one_iff_ncard_primesOver_eq_finrank
