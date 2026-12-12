@@ -3642,3 +3642,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- hilbert-tenth-over-families-of-number-fields-has-the-enumeration-degree-of-the-subfield-closure:start -->
 - [HilbertTenthOverFamiliesOfNumberFieldsHasTheEnumerationDegreeOfTheSubfieldClosure](HilbertTenthOverFamiliesOfNumberFieldsHasTheEnumerationDegreeOfTheSubfieldClosure/) — "A zero in some member of a class of number fields" is enumeration-equivalent to the class's subfield closure (every e-degree occurs for quadratic classes), Sigma01-hard whenever the class has a maximal member, and decidable for extension-closed, real, p-adic and totally real classes.
 <!-- hilbert-tenth-over-families-of-number-fields-has-the-enumeration-degree-of-the-subfield-closure:end -->
+
+
+<!-- algebraic-points-of-bounded-degree-are-undecidable-for-every-degree-bound:start -->
+- [AlgebraicPointsOfBoundedDegreeAreUndecidableForEveryDegreeBound](AlgebraicPointsOfBoundedDegreeAreUndecidableForEveryDegreeBound/) — For every d, deciding whether an integer polynomial has an algebraic zero of degree at most d (or exactly d, or in a totally real field of degree at most d) is Sigma01-complete, by forcing the field with a fixed primitive element; with no degree bound the problem is trivial or decidable.
+<!-- algebraic-points-of-bounded-degree-are-undecidable-for-every-degree-bound:end -->

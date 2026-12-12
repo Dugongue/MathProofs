@@ -1,0 +1,8 @@
+Add AlgebraicPointsOfBoundedDegreeAreUndecidableForEveryDegreeBound: points of degree <= d are Sigma01-complete
+
+A combiner X^(d+1) - 2Y^(d+1) valid in all fields of degree <= d and a forced primitive
+element reduce H10(L) to "a zero in some field of the class" for every bounded class with
+top-degree member L. Quadratic points, totally real points of degree <= d and exact-degree
+points are undecidable; one extra unknown; uniform independence over all fields of degree <= d.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
