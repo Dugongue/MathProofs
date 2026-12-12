@@ -4492,3 +4492,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- tensor-space-and-width:start -->
 - [Polynomial-space tensor search and middle dimensions](TensorSpaceAndWidth/README.md). Research drafts on low-space listing, deterministic matrix-space and form comparison, and communication for hidden low-rank directions.
 <!-- tensor-space-and-width:end -->
+
+
+<!-- powers-radicals-distances-20261212:start -->
+- [Powers, radicals and rational distances](PowersRadicalsAndRationalDistances/) — Written proofs of eventual exact progression maxima, weighted radical bounds, effective equal-power enumeration and simple Lucas divisors under specified Alpöge hypotheses. Includes classical conic finiteness and conditional surface bounds. No formal verification.
+<!-- powers-radicals-distances-20261212:end -->
