@@ -3822,3 +3822,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- residue-sequences-and-atiyah-duality-across-mslog-sh:start -->
 - [ResidueSequencesAndAtiyahDualityAcrossMSLogSH](ResidueSequencesAndAtiyahDualityAcrossMSLogSH/) — Through Park's MS = logSH: log residue sequences for every motivic spectrum, Atiyah duality and ambidexterity in logSH, and Conner–Floyd and Landweber exactness for logMGL.
 <!-- residue-sequences-and-atiyah-duality-across-mslog-sh:end -->
+
+
+<!-- ktheory-of-motivic-spectra-splits-off-sh:start -->
+- [KTheoryOfMotivicSpectraSplitsOffSH](KTheoryOfMotivicSpectraSplitsOffSH/) — Compact motivic spectra split as SH ⊕ an A¹-null ideal for every additive invariant; motivic measures through MS or logSH factor through SH, so the K₀(Var) nilpotent is detected non-A¹-invariantly iff in SH.
+<!-- ktheory-of-motivic-spectra-splits-off-sh:end -->

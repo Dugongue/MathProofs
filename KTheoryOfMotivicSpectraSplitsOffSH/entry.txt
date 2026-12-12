@@ -1,0 +1,1 @@
+- [KTheoryOfMotivicSpectraSplitsOffSH](KTheoryOfMotivicSpectraSplitsOffSH/) — Compact motivic spectra split as SH ⊕ an A¹-null ideal for every additive invariant; motivic measures through MS or logSH factor through SH, so the K₀(Var) nilpotent is detected non-A¹-invariantly iff in SH.

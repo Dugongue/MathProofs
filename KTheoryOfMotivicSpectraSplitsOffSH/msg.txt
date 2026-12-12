@@ -1,0 +1,5 @@
+Add KTheoryOfMotivicSpectraSplitsOffSH: K-theory of compact motivic spectra splits off SH
+
+Semi-orthogonal decomposition of MS(k)^ω (k perfect with resolution) into SH(k)^ω and an A¹-null ideal; splitting of all additive invariants; motivic measure K₀(Var_k) → K₀(MS(k)^ω) factors through SH; the K₀(Var) nilpotent survives in MS/logSH iff in SH; (X×Aⁿ)₊ is not A¹-local. Uses Park arXiv 2612.15717.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
