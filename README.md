@@ -4947,3 +4947,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- tensorfieldactions-results:start -->
 - [Polynomial mean tensor search with a supplied field action](TensorFieldActions/README.md). Research drafts on simultaneous Frobenius constraints and exact polynomial-space listing.
 <!-- tensorfieldactions-results:end -->
+
+
+<!-- special-linear-tensor-transport-oneround:start -->
+- [One round sees every minimal slice decomposition](SpecialLinearTensorTransport/OneRound.md) — One list per mode suffices for determinants at logarithmic slice rank. A separate algorithm enumerates minimum tuples in every fixed order. Informal proof over fixed finite fields. The unrestricted reduction remains open.
+<!-- special-linear-tensor-transport-oneround:end -->
