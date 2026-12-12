@@ -6730,3 +6730,10 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 
 [Lean proof](Mathproof/CapacityProbeMixed.lean) · For representations of dimensions r and s with pointwise multiplicity products at least d > 0, every length n zero-error code of size m satisfies m² dⁿ ≤ (rs)ⁿ. If a positive-length code attains equality, testing whether capacity exceeds a nonnegative rational a/b reduces to a²d < rs b². The theorem does not assert that all graphs have such certificates.
 <!-- capacityprobemixed:end -->
+
+
+<!-- fewvarquartic:start -->
+### Compressing three integer witnesses into one quartic root
+
+[Lean proof](Mathproof/FewVarQuartic.lean) · Two nested square equations and a bilinear divisibility condition with nonzero modulus reduce to one explicit quartic in a single witness. Polynomial shifts exclude spurious integral roots even when a radicand vanishes. This saves two variables for that template. The general threshold in Hilbert's tenth problem remains open.
+<!-- fewvarquartic:end -->
