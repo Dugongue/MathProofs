@@ -5482,3 +5482,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- proof-computableuniformmordellboundatboundedfielddegree:start -->
 - [A computable uniform Mordell bound at bounded field degree](ComputableUniformMordellBoundAtBoundedFieldDegree/README.md) — Under effective truncated Vojta, a terminating algorithm bounds the number of rational points given only genus and a field degree bound. Conditional written proof using the fibered power theorem.
 <!-- proof-computableuniformmordellboundatboundedfielddegree:end -->
+
+
+<!-- proof-unrestrictedexponentialcircuitidentity:start -->
+- [Identity testing for unrestricted exponential circuits](UnrestrictedExponentialCircuitIdentity/README.md) — Under Schanuel, bounded-degree substitution gives coRP even with unrestricted nesting and sharing. Adding Dedekind ERH yields an AM bound for systems with these constants. Conditional written proof.
+<!-- proof-unrestrictedexponentialcircuitidentity:end -->
