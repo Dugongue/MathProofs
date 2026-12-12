@@ -3907,3 +3907,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- infinitely-many-non-wieferich-primes-in-every-base-with-explicit-threshold:start -->
 - [InfinitelyManyNonWieferichPrimesInEveryBaseWithExplicitThreshold](InfinitelyManyNonWieferichPrimesInEveryBaseWithExplicitThreshold/) — With the abc inequality of Alpöge et al. (Dec 2026) as a theorem: for every base a ≥ 2 at least ⌊log_a x⌋/4 non-Wieferich primes up to x once x ≥ a^(4N(a)), each with prescribed order; Mersenne and Fermat numbers are squarefree up to a factor N^o(1); Euclid numbers are out of reach of the method.
 <!-- infinitely-many-non-wieferich-primes-in-every-base-with-explicit-threshold:end -->
+
+
+<!-- two-left-unknown-bilinear-systems-are-decidable-over-every-ring-of-sintegers-when-the-unit-orbit-targets-are-torsion-free:start -->
+- [TwoLeftUnknownBilinearSystemsAreDecidableOverEveryRingOfSIntegersWhenTheUnitOrbitTargetsAreTorsionFree](TwoLeftUnknownBilinearSystemsAreDecidableOverEveryRingOfSIntegersWhenTheUnitOrbitTargetsAreTorsionFree/) — Under ERH (confirmed), BLIN_2 is decidable over every ring of S-integers of every number field, for every class group, on torsion-free unit-orbit targets; only a torsion-entangled multi-prime sub-branch remains open (partial).
+<!-- two-left-unknown-bilinear-systems-are-decidable-over-every-ring-of-sintegers-when-the-unit-orbit-targets-are-torsion-free:end -->

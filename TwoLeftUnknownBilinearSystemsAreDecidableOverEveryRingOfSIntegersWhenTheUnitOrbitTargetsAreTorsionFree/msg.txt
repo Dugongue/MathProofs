@@ -1,0 +1,7 @@
+Add TwoLeftUnknownBilinearSystemsAreDecidableOverEveryRingOfSIntegersWhenTheUnitOrbitTargetsAreTorsionFree: BLIN_2 decidable for every class group on torsion-free targets
+
+Joint Artin condition for several primes sharing one z: shortening to |Cl|-1 primes,
+CRT split, sequential Lenstra realisation with coprime large parts, l-adic level
+reduction via open image. Partial: torsion-entangled multi-prime sub-branch open.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
