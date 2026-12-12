@@ -3527,3 +3527,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- h10-every-number-field-consequences-round-two-index:start -->
 - [H10EveryNumberFieldConsequencesRoundTwoIndex](H10EveryNumberFieldConsequencesRoundTwoIndex/) — Round two: twelve more packages from ℤ Diophantine in every number field (Matiyasevich over every subring, Hasse principle undecidable over every K, first-order top in every degree, group equations, uniformity).
 <!-- h10-every-number-field-consequences-round-two-index:end -->
+
+
+<!-- hilbert-tenth-over-number-fields-lean-from-alpoge-abc-nine-classical-gaps:start -->
+- [HilbertTenthOverNumberFieldsLeanFromAlpogeAbcNineClassicalGaps](HilbertTenthOverNumberFieldsLeanFromAlpogeAbcNineClassicalGaps/) — Lean: H10 undecidable over every number field from Alpöge's announced abc plus nine named inputs (published classical theorems and steps of arXiv 2612.08971 / 2611.16130 v1); the Néron–Tate, height-basis and coordinate gaps are now proved (partial formalization, supersedes the five-gap version)
+<!-- hilbert-tenth-over-number-fields-lean-from-alpoge-abc-nine-classical-gaps:end -->

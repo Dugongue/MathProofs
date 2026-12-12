@@ -1,0 +1,10 @@
+Add HilbertTenthOverNumberFieldsLeanFromAlpogeAbcNineClassicalGaps: three Theorem B gaps proved
+
+Supersedes the five-gap version. Proved outright: multiplication by k is
+Diophantine on coordinates, heights in a fixed basis, and the Neron-Tate lower
+bound via the CM automorphism. Propositions 3.13 and 4.2 are reduced to named
+inputs (Denef, Rumely, Siegel, KMM20, formal groups, the section 3 setup, and
+the every-number-field predicate located in arXiv 2611.16130 v1). Axioms:
+propext, Classical.choice, Quot.sound. Partial formalization.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
