@@ -5112,3 +5112,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- proof-zariskiclosurewithmovingisogenypredicates:start -->
 - [Polynomial-time Zariski closure with moving isogeny predicates](ZariskiClosureWithMovingIsogenyPredicates/README.md) — Assuming effective Zilber–Pink, compute the closure for arbitrary Boolean tests under fixed variable, degree and anchor degree bounds. Written proof.
 <!-- proof-zariskiclosurewithmovingisogenypredicates:end -->
+
+
+<!-- effective-requivalence-marked-line-schemes:start -->
+[Effective R Equivalence on Marked Universal Line Schemes](EffectiveREquivalenceMarkedLineSchemes/README.md) proves that removing a positive degree marked divisor from a projective line parameter space makes every R equivalence class a singleton; conditional on OpenAI's Vojta Theorem A from the December release, its S integral K rational marked lines are finite and effectively listable, with the stated abc Theorem B sharpening the height bound. Informal proof with the conditional inputs explicit.
+<!-- effective-requivalence-marked-line-schemes:end -->
