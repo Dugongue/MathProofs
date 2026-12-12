@@ -4567,3 +4567,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- special-linear-tensor-transport-projective:start -->
 - [Simultaneous tensor determinants from projective operators](SpecialLinearTensorTransport/Projective.md) — Operator lines over unrelated extensions can generate a proper algebra with radical. The tests use its simple sizes and multiplicities. Informal proof over fixed finite fields. The unrestricted reduction remains open.
 <!-- special-linear-tensor-transport-projective:end -->
+
+
+<!-- proof-nineunknownsimaginaryquadraticorders:start -->
+- [Four extra unknowns over all imaginary quadratic orders](NineUnknownsImaginaryQuadraticOrders/README.md) — One polynomial preserves the integer solutions over every order. The five-variable theorem of Sun and Xie gives nine unknowns. Written proof with a Lean-checked Pell congruence.
+<!-- proof-nineunknownsimaginaryquadraticorders:end -->
