@@ -5537,3 +5537,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- proof-interleavedexponentialsandoddroots:start -->
 - [Identity testing with interleaved exponentials and odd roots](InterleavedExponentialsAndOddRoots/README.md) — Under Schanuel, zero testing with arbitrary sharing and nesting is in coRP. The algebraic constant-relation case is unconditional. Written proof.
 <!-- proof-interleavedexponentialsandoddroots:end -->
+
+
+<!-- special-linear-tensor-transport-degreetwo:start -->
+- [Hidden supports of degree two](SpecialLinearTensorTransport/DegreeTwo.md) — Polynomial search and exact counts for hidden supports of degree at most two via compression of chains of repeated pairs. Informal proof over fixed finite fields. The unrestricted reduction remains open.
+<!-- special-linear-tensor-transport-degreetwo:end -->
