@@ -5267,3 +5267,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- special-linear-tensor-transport-diagrams:start -->
 - [Search and exact counts with overlapping restrictions](SpecialLinearTensorTransport/Diagrams.md) — A joint calculation retains linear arrows and all auxiliary subspace matches, giving exact witness and counting reductions at small local slice rank. Informal proof over fixed finite fields. The unrestricted reduction remains open.
 <!-- special-linear-tensor-transport-diagrams:end -->
+
+
+<!-- proof-weightedcodesforcyclotomicradicaldegreeloss:start -->
+- [Weighted codes for cyclotomic radical degree loss](WeightedCodesForCyclotomicRadicalDegreeLoss/README.md) — Generalized Hamming weights give every exponential threshold for a drop in simultaneous radical degree as the exponent varies. Written proof conditional on effective truncated Vojta.
+<!-- proof-weightedcodesforcyclotomicradicaldegreeloss:end -->
