@@ -6,6 +6,8 @@ This index collects thirteen packages that propagate (★) through earlier work:
 
 Status: written proofs, not independently audited.
 
+**Correction (see [H10EveryNumberFieldConsequencesRoundThreeIndex](../H10EveryNumberFieldConsequencesRoundThreeIndex/)).** The 22-unknown count for ℚ uses the external 3k+8 selector, whose premises are not implied by the confirmed statements. Unconditionally, HTP_27(ℚ) is Σ⁰₁-complete; any count below derived from 22 (and the other quadratic-field counts built with the same selector) is conditional on those premises.
+
 ## Packages
 
 | Area | Package | Headline |
@@ -22,7 +24,7 @@ Status: written proofs, not independently audited.
 | Hexagon | [PrenexFragmentsOfEveryNumberFieldRealiseTheArithmeticalHierarchy](../PrenexFragmentsOfEveryNumberFieldRealiseTheArithmeticalHierarchy/) | The n-block prenex fragment of Th(K) is exactly Σ⁰_n-complete, parameter-free. The incidence, rank-3 completion and smooth projective rows are 1-complete over every K. The point character μ_pt on K₀(Var_K) is uncomputable. |
 | Hexagon | [UnitDilationLawOverEveryNumberField](../UnitDilationLawOverEveryNumberField/) | If G has a scalar dilation, equations over G(K) are Σ⁰₁-complete for every K. Outside ℚ, the O_K/K flip occurs only over imaginary quadratic K. |
 | Hexagon | [MazurTopologyConjectureFailsAtEveryPlaceOfEveryNumberField](../MazurTopologyConjectureFailsAtEveryPlaceOfEveryNumberField/) | Smooth projective counterexamples to Mazur's conjecture exist at every real and complex place, and to Cornelissen–Zahidi at every finite place, over every K. |
-| Promotion | [ConfirmedAlpogeTheoremsPromotionLedgerAndTheHypothesesThatRemain](../ConfirmedAlpogeTheoremsPromotionLedgerAndTheHypothesesThatRemain/) | About 60 earlier packages promoted, each with its remaining hypotheses listed. HTP_22(ℚ) is Σ⁰₁-complete. |
+| Promotion | [ConfirmedAlpogeTheoremsPromotionLedgerAndTheHypothesesThatRemain](../ConfirmedAlpogeTheoremsPromotionLedgerAndTheHypothesesThatRemain/) | About 60 earlier packages promoted, each with its remaining hypotheses listed. HTP_27(ℚ) is Σ⁰₁-complete; HTP_22(ℚ) holds only with the external 3k+8 selector premises. |
 
 ## Uniform master theorem (Manin 7.2)
 Over every O_{K,S} (any S, including O_K and K itself), the problem for a fixed integral B is decidable iff B = 0. Otherwise it is Σ⁰₁-hard by an S-independent reduction. Real versus complex places affect only unknown counts, not decidability.
