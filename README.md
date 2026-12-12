@@ -6719,9 +6719,9 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 
 
 <!-- fourlogarithmrank:start -->
-### Four exponentials from independence of at most four logarithms
+### Algebraic independence in rectangular arrays of exponentials
 
-[Lean proof](Mathproof/FourLogarithmRank.lean) · Conditional reduction. Polarizing a singular two-by-two matrix against a single rational coordinate recovers a rational row or column ratio. Applying this to a basis selected from the four products proves the four exponentials conclusion assuming algebraic independence of rationally independent logarithms of algebraic numbers in sizes up to four. This premise follows mathematically from [Schanuel's conjecture](https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/README.md) and remains an explicit hypothesis in Lean.
+[Mathematical proof](Informal/ExponentialArrays.md) · Under Schanuel's conjecture, an m by n exponential array from two rationally linearly independent lists, 2 ≤ m ≤ n, contains at least n − ⌊n/m⌋ algebraically independent entries. The bound reaches n − 1 when a ratio in the shorter list is transcendental. Includes sharp examples and the four exponentials implication.
 <!-- fourlogarithmrank:end -->
 
 
