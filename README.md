@@ -5362,3 +5362,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- proof-additionwithallsimplerecurrencemaps:start -->
 - [Addition with all simple recurrence maps](AdditionWithAllSimpleRecurrenceMaps/README.md) — Conditional on effective truncated Vojta, reduce the two-sorted theory to its index theory. A repeated root suffices for an unconditional undecidability example. Written proof.
 <!-- proof-additionwithallsimplerecurrencemaps:end -->
+
+
+<!-- proof-posslpwithcurveperiods:start -->
+- [PosSLP with logarithms and elliptic periods](PosSLPWithCurvePeriods/README.md) — For fixed constants and bounded output degree, reduce positivity to integer PosSLP under the curve-period subspace hypothesis. Conditional written proof with ineffective constants.
+<!-- proof-posslpwithcurveperiods:end -->
