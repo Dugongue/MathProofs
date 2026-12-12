@@ -5642,3 +5642,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- tensor-geometry-networkrectangle:start -->
 - [The minimum wire price for a rectangular copy tree](Mathproof/TensorGeometry/NetworkRectangle.lean). For side lengths $W \ge H > 0$, Lean checks the four-bit equality constraint and minimizes the total wire length over all three pairings and both free hubs. The optimum $W+\sqrt{3}H$ exceeds the shared-bit half-perimeter $W+H$.
 <!-- tensor-geometry-networkrectangle:end -->
+
+
+<!-- single-bit-reachability-results-for-manin-systems:start -->
+- [Single-bit edits in Manin systems](ManinMaskEdits/ManinMaskEdits.lean). Any two solvable equation masks admit a solvable walk of Hamming length. The same holds for unsolvable masks. Deciding whether every equation can be cleared through solvable masks is undecidable when the reduced adjoint center maps unitally to $\mathbb Z$. In the integer polynomial gate model, switching between two individually feasible output pins while keeping at least one active is recursively enumerable complete. Inspired by the [Myrisiotis edit-graph target](https://github.com/kolinhuang0427/open-math-results/tree/313fcff443d5470f67193aefae7e4f8baecf1ca0/targets/myrisiotis-2611.09020-edit-graph). Lean 4.33 with `Mathproof.ManinKPFinal` and the Hilbert10 development.
+<!-- single-bit-reachability-results-for-manin-systems:end -->
