@@ -3937,3 +3937,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- h10-every-number-field-open-problems-after-seven-rounds:start -->
 - [H10EveryNumberFieldOpenProblemsAfterSevenRounds](H10EveryNumberFieldOpenProblemsAfterSevenRounds/) — State of the programme after seven rounds: fifteen open items ranked by importance and tractability, each with its precise barrier and the input that would remove it; ℤ Diophantine in an infinite algebraic field reduced to a tower-uniform definition of rings of integers.
 <!-- h10-every-number-field-open-problems-after-seven-rounds:end -->
+
+
+<!-- perfect-cuboids-number-at-most-xto-the-one-third-and-uniformly-few-if-finite:start -->
+- [PerfectCuboidsNumberAtMostXToTheOneThirdAndUniformlyFewIfFinite](PerfectCuboidsNumberAtMostXToTheOneThirdAndUniformlyFewIfFinite/) — From uniform Bombieri–Lang and uniform Mordell: perfect cuboids are at most ack(23,7)(16+ack(23,7)^12) or form a rational or positive-rank elliptic family of degree at least 6; O(X^{1/3}) with body diagonal at most X; bounded per face; existence still open.
+<!-- perfect-cuboids-number-at-most-xto-the-one-third-and-uniformly-few-if-finite:end -->
