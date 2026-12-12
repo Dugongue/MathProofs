@@ -5337,3 +5337,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- special-linear-tensor-transport-freelabels:start -->
 - [Free label maps across hidden alternating blocks](SpecialLinearTensorTransport/FreeLabels.md) — Simultaneous projections of hidden alternating blocks constrain unknown labels in matrix and quadratic form spaces in characteristic two. Informal proof over fixed finite fields. The unrestricted reduction remains open.
 <!-- special-linear-tensor-transport-freelabels:end -->
+
+
+<!-- proof-oraclejumpsinthemultiplezetafield:start -->
+- [Oracle jumps in the multiple zeta field](OracleJumpsInTheMultipleZetaField/README.md) — A single parameter-free quartic defines the integers in every unital subring, and a fixed quartic realizes arbitrary oracle jumps across prime localizations. Conditional written proof.
+<!-- proof-oraclejumpsinthemultiplezetafield:end -->
