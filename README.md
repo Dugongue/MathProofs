@@ -5392,3 +5392,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- rank-three-prime-bank-reconstruction:start -->
 [Rank Three Prime Bank Reconstruction](RankThreePrimeBankReconstruction/README.md) gives an unconditional informal proof of the exact rank-three synchronized-measurement thresholds for finite V = F_2^r sets, including the binary affine-plane complement formula and the Gaussian triple-measurement count; its Lens prime realization is conditional on effective Chebotarev under Dedekind ERH, its line realization uses Ganz's full-line-scheme theorem, and its period/tensor compatibility statements use the cited December inputs.
 <!-- rank-three-prime-bank-reconstruction:end -->
+
+
+<!-- proof-diophantineweightdilationofzetaseries:start -->
+- [Diophantine completeness for weight dilation of multiple zeta series](DiophantineWeightDilationOfZetaSeries/README.md) — One dilation and one named series suffice for analytic completeness on the entire part of the weight completion. Written proof conditional on the basis and reduction theorems.
+<!-- proof-diophantineweightdilationofzetaseries:end -->
