@@ -6051,3 +6051,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- one-homogeneous-quartic-for-all-marked-degree-spectra:start -->
 - [One homogeneous quartic for all marked degree spectra](ManinMarkedQuartic/ManinMarkedQuartic.lean). Fix one nonnegative integral quartic form $F$ and a family of primitive linear forms $L_j$. For every recursively enumerable set $R$ there is an exponent $e$ such that on the integer zeros of $F$, the values of $L_{2^e(2n+1)}$ are all integers if $n\in R$ and all except $\pm1$ otherwise. The proof expands the [marked quadratic cone](ManinFixedMarks/ManinFixedMarks.lean) in integral bases and uses the [universal progression](ManinUniversalLine/ManinUniversalLine.lean). Lean 4.33.
 <!-- one-homogeneous-quartic-for-all-marked-degree-spectra:end -->
+
+
+<!-- complete-unit-reachability-on-a-polynomial-graph:start -->
+- [Complete unit reachability on a polynomial graph](ManinGraphEdits/ManinGraphEdits.lean). A single polynomial of degree at most five defines the graph of an everywhere-defined integer function. On that graph, deciding whether two specified vertices can be joined by unit steps is many-one complete for recursively enumerable predicates. The proof classifies every pair of marked vertices using two coordinates that are invariant along walks. Lean 4.33 with [ManinFixedEdits](ManinFixedEdits/ManinFixedEdits.lean) and [ManinQuintic](ManinQuintic/ManinQuintic.lean).
+<!-- complete-unit-reachability-on-a-polynomial-graph:end -->
