@@ -6573,3 +6573,10 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 
 [Lean proof](Mathproof/ManinUniversalComponents.lean) · One integer polynomial of degree at most five, with a unique output at each input, works for all recursively enumerable equivalence relations on the natural numbers. For each relation there is an e such that the marked points with indices 2ᵉ(2m + 1) and 2ᵉ(2n + 1) are connected by unit steps exactly when m and n are equivalent. No marked point in this progression connects to another progression of that form.
 <!-- maninuniversalcomponents:end -->
+
+
+<!-- matchingsynthesismatrixgap:start -->
+### A uniform gap for simultaneous square matrix products
+
+[Lean proof](Mathproof/MatchingSynthesisMatrixGap.lean) · Suppose G has an elementary abelian normal p-subgroup of rank r. If polynomial local maps in characteristic p degenerate its multiplication tensor to b copies of square matrix multiplication of side q, then (b q²)³ ≤ |G|³ (27/32)ʳ. Applying progression-free extraction to large powers removes the finite-size loss.
+<!-- matchingsynthesismatrixgap:end -->
