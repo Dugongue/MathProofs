@@ -5172,3 +5172,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- tensortraceextensions-results:start -->
 - [Tensor search, Fourier estimates and partial contractions](TensorTraceExtensions/README.md). Research drafts on trace separation, growing field multiplicities and the determinant gradient.
 <!-- tensortraceextensions-results:end -->
+
+
+<!-- special-linear-tensor-transport-quadratic:start -->
+- [Quadratic form tuple isometry in characteristic two](SpecialLinearTensorTransport/Quadratic.md) — A deterministic polynomial-time algorithm for ordered tuples with witnesses and exact counts, including over varying binary extensions. Informal proof over finite fields of characteristic two. The unrestricted reduction remains open.
+<!-- special-linear-tensor-transport-quadratic:end -->
