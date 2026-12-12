@@ -4047,3 +4047,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- sol-lattice-equations-with-one-variable-outside-the-fibre-are-decidable-over-every-number-field:start -->
 - [SolLatticeEquationsWithOneVariableOutsideTheFibreAreDecidableOverEveryNumberField](SolLatticeEquationsWithOneVariableOutsideTheFibreAreDecidableOverEveryNumberField/) — Systems of equations over O ⋊ U (U of rank ≤ 1, every number field), hence over Sol lattices, with at most one variable outside the fibre are decidable: one-unit-unknown exponential-module problems via Smith form, Baker/Yu bounds and p-adic logarithms.
 <!-- sol-lattice-equations-with-one-variable-outside-the-fibre-are-decidable-over-every-number-field:end -->
+
+
+<!-- two-unknown-equations-are-the-disjunctive-closure-of-genus-one-point-problems-under-many-one-reduction-over-every-number-field:start -->
+- [TwoUnknownEquationsAreTheDisjunctiveClosureOfGenusOnePointProblemsUnderManyOneReductionOverEveryNumberField](TwoUnknownEquationsAreTheDisjunctiveClosureOfGenusOnePointProblemsUnderManyOneReductionOverEveryNumberField/) — Over every number field a genus-one curve with a finite exclusion set reduces many-one to a single two-unknown equation (blow-up charts remove singular points with only non-rational preimages), so two-unknown equations, two-unknown systems and points on curves are many-one equivalent and form the disjunctive closure of the genus-one point problem.
+<!-- two-unknown-equations-are-the-disjunctive-closure-of-genus-one-point-problems-under-many-one-reduction-over-every-number-field:end -->

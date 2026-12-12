@@ -1,0 +1,8 @@
+Add TwoUnknownEquationsAreTheDisjunctiveClosureOfGenusOnePointProblemsUnderManyOneReductionOverEveryNumberField: many-one top of the genus-one layer over every number field
+
+GO^Z(K) <=_m D_2(K) via a finite birational plane model and chart blow-ups that
+remove singular K-points with non-rational preimages (delta-invariant drops);
+CUR == D_2 == HTP_2 (many-one), D_2 <=_dtt GO^Z, D_2 closed under disjunction;
+Baer sums give coprime-period conjunction on a fixed Jacobian.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
