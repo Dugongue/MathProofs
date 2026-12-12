@@ -1,0 +1,1 @@
+- [TwoLeftUnknownBilinearSystemsAreDecidableOverEveryRingOfSIntegersOfEveryNumberField](TwoLeftUnknownBilinearSystemsAreDecidableOverEveryRingOfSIntegersOfEveryNumberField/) — Under ERH (confirmed), BLIN_2(O_{K,S}) is decidable for every number field K and every S, closing the torsion-entangled multi-prime sub-branch; r*(O_{K,S}) >= 3 for every ring.

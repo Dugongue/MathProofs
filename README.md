@@ -4002,3 +4002,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- simultaneous-discrete-logarithms-modulo-varying-primes-are-decidable-over-every-number-field:start -->
 - [SimultaneousDiscreteLogarithmsModuloVaryingPrimesAreDecidableOverEveryNumberField](SimultaneousDiscreteLogarithmsModuloVaryingPrimesAreDecidableOverEveryNumberField/) — Under ERH (confirmed), deciding whether one element of a finitely generated group is congruent to given targets modulo several unknown primes with prescribed Frobenius classes is decidable over every number field, torsion targets included (Ax-Kochen-Ershov on the l-adic Kummer coordinates).
 <!-- simultaneous-discrete-logarithms-modulo-varying-primes-are-decidable-over-every-number-field:end -->
+
+
+<!-- two-left-unknown-bilinear-systems-are-decidable-over-every-ring-of-sintegers-of-every-number-field:start -->
+- [TwoLeftUnknownBilinearSystemsAreDecidableOverEveryRingOfSIntegersOfEveryNumberField](TwoLeftUnknownBilinearSystemsAreDecidableOverEveryRingOfSIntegersOfEveryNumberField/) — Under ERH (confirmed), BLIN_2(O_{K,S}) is decidable for every number field K and every S, closing the torsion-entangled multi-prime sub-branch; r*(O_{K,S}) >= 3 for every ring.
+<!-- two-left-unknown-bilinear-systems-are-decidable-over-every-ring-of-sintegers-of-every-number-field:end -->

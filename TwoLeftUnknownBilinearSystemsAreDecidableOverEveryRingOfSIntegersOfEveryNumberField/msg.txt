@@ -1,0 +1,8 @@
+Add TwoLeftUnknownBilinearSystemsAreDecidableOverEveryRingOfSIntegersOfEveryNumberField: BLIN_2 decidable over every ring of S-integers
+
+The last undecided sub-branch (class group >= 3, several primes, torsion-entangled
+targets) is the joint discrete-logarithm problem, now decided by Ax-Kochen-Ershov.
+Answers the open question on BLIN_2(O_K) for K != Q. Written proof, not
+independently audited.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
