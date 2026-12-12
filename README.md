@@ -4287,3 +4287,8 @@ GeneralFiveRowRankTwoCompletionReducesToEllipticRankNotToGenusOnePoints: lines m
 <!-- canonical-binary-quadratic-representations-are-lattice-hard:start -->
 CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for representations by x^2 + f^2 y^2 (factorisation given) solves SIS, hence SIVP within O~(m); unconditional subset-sum version for f = 3^k; easy for small f
 <!-- canonical-binary-quadratic-representations-are-lattice-hard:end -->
+
+
+<!-- all-degrees-rational-curves:start -->
+- [Rational curves of every degree on a single smooth hypersurface](AllDegreesRationalCurves/Proof.md) — A uniform genus bound confines rational and elliptic curves to any prescribed projective locus after linear enlargement. On one smooth hypersurface over the rationals every geometric rational curve has a line as its image, yet unrestricted rational-chain connectivity on marked points is computably enumerable complete over every extension field. Written proof with a Lean-checked numerical estimate.
+<!-- all-degrees-rational-curves:end -->
