@@ -4757,3 +4757,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- lens-zeta-series:start -->
 [Lens series from multiple zeta values](LensZetaSeries/README.md) gives a single fixed-weight simplex integral that distinguishes reachable, observable framed tensors over the algebraic numbers, conditional on OpenAI’s Hoffman independence theorem. The written proof gives a sharp word cutoff of $2n-1$, polynomial-time comparison from rational presentations, and a binary variant equivalent to mixed-weight independence.
 <!-- lens-zeta-series:end -->
+
+
+<!-- proof-powerful:start -->
+- [Effective finiteness for powerful zero sums with overlapping prime factors](Powerful/README.md) — Assuming effective Vojta, list powerful primitive zero sums under a weighted valuation condition and compute optimal multipliers for a family of radical bounds. Written proof.
+<!-- proof-powerful:end -->
