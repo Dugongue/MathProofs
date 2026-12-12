@@ -3917,3 +3917,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- effective-mahler-and-schmidt-bounds-for-algebraic-numbers-leave-three-halves-and-littlewood-open:start -->
 - [EffectiveMahlerAndSchmidtBoundsForAlgebraicNumbersLeaveThreeHalvesAndLittlewoodOpen](EffectiveMahlerAndSchmidtBoundsForAlgebraicNumbersLeaveThreeHalvesAndLittlewoodOpen/) — From effective Ridout/Subspace/Roth: explicit n1 with ||xi (p/q)^n|| > p^(-eps n) for algebraic xi, and explicit n0 with n||n alpha|| ||n beta|| > (cn)^(-eps) for algebraic pairs; Mahler 3/2, Littlewood, Lehmer and the Schanuel-type entries do not move, with reasons.
 <!-- effective-mahler-and-schmidt-bounds-for-algebraic-numbers-leave-three-halves-and-littlewood-open:end -->
+
+
+<!-- rational-distance-points-from-four-centres-are-uniformly-few-or-fill-acurve-family:start -->
+- [RationalDistancePointsFromFourCentresAreUniformlyFewOrFillACurveFamily](RationalDistancePointsFromFourCentresAreUniformlyFewOrFillACurveFamily/) — From uniform Bombieri–Lang: for every four centres the points at rational distance from all four are at most ack(23,7)(16+ack(23,7)^12) or contain a rational or positive-rank elliptic family; unit-square problem reduced to this dichotomy, still open.
+<!-- rational-distance-points-from-four-centres-are-uniformly-few-or-fill-acurve-family:end -->

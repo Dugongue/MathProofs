@@ -1,0 +1,5 @@
+Add RationalDistancePointsFromFourCentresAreUniformlyFewOrFillACurveFamily: uniform gap for rational distances from four points
+
+Gap lemma from the Lang clause of uniform Bombieri-Lang (Alpoge et al., Dec 2026): a general-type surface over a number field has a bounded number of points or a rational or positive-rank elliptic curve of points. Applied to the four-centre rational-distance surface, uniformly in the centres and in fields of degree <= 6; unit-square corollary; log-power counting; infinitude becomes Sigma^0_1. The unit-square existence question remains open.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
