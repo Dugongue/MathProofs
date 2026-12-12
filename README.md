@@ -4537,3 +4537,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- special-linear-tensor-transport-relaxedimage:start -->
 - [Reconstructing determinant images from relaxed fibres](SpecialLinearTensorTransport/RelaxedImage.lean) — Lean verifies that sound outputs containing the kernel image and lifts of quotient generators generate the entire image. Only this group lemma is formally verified. The unrestricted tensor reduction remains open.
 <!-- special-linear-tensor-transport-relaxedimage:end -->
+
+
+<!-- special-linear-tensor-transport-graph:start -->
+- [Joint descent for two dimensional tensor label factors](SpecialLinearTensorTransport/Graph.md) — Cross-factor correspondences over different extensions allow local field descent and simultaneous rank tests. Informal proof over fixed finite fields. The unrestricted reduction remains open.
+<!-- special-linear-tensor-transport-graph:end -->
