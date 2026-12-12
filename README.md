@@ -5694,3 +5694,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- special-linear-tensor-transport-loophole:start -->
 - [Recovering random decompositions up to nearly twice the side](SpecialLinearTensorTransport/Loophole.md) — Randomized recovery and determinant comparison for cubes with independent uniform summands over fixed finite fields. Informal proof over fixed finite fields. The unrestricted reduction remains open.
 <!-- special-linear-tensor-transport-loophole:end -->
+
+
+<!-- tensor-geometry-arithmeticrigidity:start -->
+- [Rigidity of optimal integral wire residuals](Mathproof/TensorGeometry/ArithmeticRigidity.lean). Let $q>2$ and $r\le n$. For integer matrices with $A+E\equiv I_n\pmod q$ and $\operatorname{rank}(A)\le r$, Lean proves that squared Frobenius error at most $n-r$ holds exactly when $E$ is diagonal with $n-r$ ones and all other entries zero.
+<!-- tensor-geometry-arithmeticrigidity:end -->
