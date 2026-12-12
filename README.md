@@ -5072,3 +5072,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- proof-algebraicdegreesondiagonalhypersurfaces:start -->
 - [Degrees of algebraic points on diagonal hypersurfaces](AlgebraicDegreesOnDiagonalHypersurfaces/README.md) — Conditional height inequalities bound admissible exponents at fixed degree and give asymptotically linear minimum degree on a diagonal family up to subpower factors. Written proof.
 <!-- proof-algebraicdegreesondiagonalhypersurfaces:end -->
+
+
+<!-- proof-successiveclosuresofintegralzetaalgebra:start -->
+- [Successive complete integral closures of the integral multiple zeta algebra](SuccessiveClosuresOfIntegralZetaAlgebra/README.md) — Under the Hoffman and confluence assumptions, compute both complete integral closure steps, their conductors and the second quotient ring. Written proof.
+<!-- proof-successiveclosuresofintegralzetaalgebra:end -->
