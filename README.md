@@ -5936,3 +5936,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- rigidity-at-the-dimension-bound-for-group-multiplication:start -->
 - [Rigidity at the dimension bound](GroupProductRigidity/GroupProductRigidity.lean). For a finite group $G$, exactly $|G|$ products of two scalar functions can span all functions of $xy$ over a field if and only if the field supports $|G|$ distinct scalar characters. Every term in such a decomposition is a nonzero multiple of a character of $xy$. This forces commutativity and excludes positive characteristics dividing the group order. The Lean argument connects [group tensors](https://github.com/kolinhuang0427/open-math-results/tree/313fcff443d5470f67193aefae7e4f8baecf1ca0/targets/alexeev-1102.0072-nonabelian-grouptensor) to the [modular group algebra question](https://github.com/kolinhuang0427/open-math-results/tree/313fcff443d5470f67193aefae7e4f8baecf1ca0/targets/pospelov-1003.4679-modular-group-algebra-rank).
 <!-- rigidity-at-the-dimension-bound-for-group-multiplication:end -->
+
+
+<!-- tensor-geometry-networkdirectsum:start -->
+- [Strict separation of planar, line and cut prices for a direct sum](Mathproof/TensorGeometry/NetworkDirectSum.lean). Give each edge of a triangle one wire of dimension $q>1$ and take their direct sum, with multiplicity $m$ on the first summand. Lean minimizes the normalized price over triangle shapes. For $1\le m<q$ the planar, line and cut minima satisfy $3(q^2m)^{1/3}<q+2\sqrt{qm}<2q+m$. For $m\ge q$ all three equal $2q+m$.
+<!-- tensor-geometry-networkdirectsum:end -->
