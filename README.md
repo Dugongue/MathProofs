@@ -4687,3 +4687,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- proof-computingabelianperiodideals:start -->
 - [Computing algebraic relations between abelian periods](ComputingAbelianPeriodIdeals/README.md) — Under the period orbit and Mumford–Tate inputs, construct defining ideals for arbitrary finite lists of abelian period matrices. Written proof.
 <!-- proof-computingabelianperiodideals:end -->
+
+
+<!-- proof-polynomialclocksandundecidablehitting:start -->
+- [Polynomial clocks and undecidable hitting](PolynomialClocksAndUndecidableHitting/README.md) — Conditional computable uniform densities and a decidable positivity test coexist with unconditional undecidability of a single hit, even at degree two. Written proof.
+<!-- proof-polynomialclocksandundecidablehitting:end -->
