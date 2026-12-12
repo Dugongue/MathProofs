@@ -4882,3 +4882,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- special-linear-tensor-transport-heavy:start -->
 - [Finding vanishing restrictions from frequent tensor contractions](SpecialLinearTensorTransport/Heavy.md) — Deterministic ordinary TI queries recover all joint determinant triples in polynomial time at logarithmic analytic or slice rank without a supplied decomposition. Informal proof over fixed finite fields. The unrestricted reduction remains open.
 <!-- special-linear-tensor-transport-heavy:end -->
+
+
+<!-- proof-commutingsemisimplehyperplanereachability:start -->
+- [Sharp word length for commuting semisimple hyperplane reachability](CommutingSemisimpleHyperplaneReachability/README.md) — In fixed matrix dimension, truncated Vojta gives sharp shortest-word bounds and a polynomial-time search at bounded projective rank. The lower constructions are unconditional. Written proof.
+<!-- proof-commutingsemisimplehyperplanereachability:end -->
