@@ -5951,3 +5951,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- simultaneous-residue-classes-for-a-universal-quadratic-image:start -->
 - [Simultaneous residue classes in a universal quadratic image](ManinResiduePrograms/ManinResiduePrograms.lean). For each odd modulus, uniformly recursively enumerable predicates can be assigned independently to its residue classes. One common step and a starting point per residue realize all of them along the same fixed line, at arbitrarily high powers of two. The construction uses the recursion theorem to select the predicate by the actual residue. Lean 4.33 with [ManinUniversalLine](ManinUniversalLine/ManinUniversalLine.lean).
 <!-- simultaneous-residue-classes-for-a-universal-quadratic-image:end -->
+
+
+<!-- the-exact-unit-edit-distance-from-minimum-witness-size:start -->
+- [Exact distance and witness size](ManinEditDistance/ManinEditDistance.lean). For every solvable Manin system, the shortest path between the two prescribed solutions has length $2+2m$, where $m$ is the minimum sum of absolute values of the witness coordinates. For every move budget the proof gives an equivalent bounded witness test. Lean 4.33 with [ManinUnitEdits](ManinUnitEdits/ManinUnitEdits.lean).
+<!-- the-exact-unit-edit-distance-from-minimum-witness-size:end -->
