@@ -3722,3 +3722,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- containing-aunirational-surface-and-having-infinitely-many-rational-points-are-undecidable-for-smooth-projective-varieties-over-every-number-field:start -->
 - [ContainingAUnirationalSurfaceAndHavingInfinitelyManyRationalPointsAreUndecidableForSmoothProjectiveVarietiesOverEveryNumberField](ContainingAUnirationalSurfaceAndHavingInfinitelyManyRationalPointsAreUndecidableForSmoothProjectiveVarietiesOverEveryNumberField/) — Over every number field K, on smooth projective d-folds with d >= n_K+2, containing a K-unirational k-fold (k <= d-n_K) is many-one Sigma01-complete, and infinitely many points or polynomial point growth is Sigma01-hard; Zariski density is not reached.
 <!-- containing-aunirational-surface-and-having-infinitely-many-rational-points-are-undecidable-for-smooth-projective-varieties-over-every-number-field:end -->
+
+
+<!-- rotation-groups-of-every-quadratic-form-of-dimension-at-least-three-have-undecidable-existential-theory-over-every-number-field:start -->
+- [RotationGroupsOfEveryQuadraticFormOfDimensionAtLeastThreeHaveUndecidableExistentialTheoryOverEveryNumberField](RotationGroupsOfEveryQuadraticFormOfDimensionAtLeastThreeHaveUndecidableExistentialTheoryOverEveryNumberField/) — SO(q)(K) has Sigma^0_1-complete existential theory for every nondegenerate q of dimension >= 3 over every number field K; the last case, dimension 4 with non-square discriminant, interprets the quadratic field K(sqrt disc q) through the Clifford group.
+<!-- rotation-groups-of-every-quadratic-form-of-dimension-at-least-three-have-undecidable-existential-theory-over-every-number-field:end -->

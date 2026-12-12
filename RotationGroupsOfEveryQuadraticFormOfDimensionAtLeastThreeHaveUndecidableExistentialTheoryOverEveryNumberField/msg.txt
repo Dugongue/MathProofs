@@ -1,0 +1,5 @@
+Add RotationGroupsOfEveryQuadraticFormOfDimensionAtLeastThreeHaveUndecidableExistentialTheoryOverEveryNumberField: every SO(q), dim >= 3, Sigma^0_1-complete
+
+Dimension 4 with non-square discriminant: SO(q)(K) = Clifford group / K^x inside C_0(q), a quaternion algebra over L = K(sqrt disc q). Points of the L-plane are elements with noncentral square; orthogonality is the norm-one conjugacy test read modulo K^x (sign excluded by nonpurity), witnesses from Spin(q)(K) = SL_1(C_0)(L). Segment arithmetic interprets L, and (Z Diophantine in every number field) for L gives Sigma^0_1-completeness. Isotropic case via unipotents of SL_2(L). With earlier packages: every SO(q), dim >= 3, over every number field.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
