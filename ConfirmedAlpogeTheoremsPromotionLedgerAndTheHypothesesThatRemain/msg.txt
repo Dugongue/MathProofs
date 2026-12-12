@@ -1,0 +1,5 @@
+Add ConfirmedAlpogeTheoremsPromotionLedgerAndTheHypothesesThatRemain: what the confirmed Alpöge theorems promote and what stays conditional
+
+Checks every hypothesis of the packages stated using the announced theorems or forms of abc against the confirmed statements; lists discharged and non-discharged hypotheses; promotes HTP_22(Q), BLIN_r(Q) r>=23, and the restricted-multiplication ladder over every ring of S-integers.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

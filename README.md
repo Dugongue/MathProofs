@@ -3422,3 +3422,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- mazur-topology-conjecture-fails-at-every-place-of-every-number-field:start -->
 - [MazurTopologyConjectureFailsAtEveryPlaceOfEveryNumberField](MazurTopologyConjectureFailsAtEveryPlaceOfEveryNumberField/) — Over every number field, smooth projective varieties with dense K-points violate Mazur's topology conjecture at every real and complex place (continuum many components) and the Cornelissen-Zahidi analogue at every finite place, simultaneously in adelic form.
 <!-- mazur-topology-conjecture-fails-at-every-place-of-every-number-field:end -->
+
+
+<!-- confirmed-alpoge-theorems-promotion-ledger-and-the-hypotheses-that-remain:start -->
+- [ConfirmedAlpogeTheoremsPromotionLedgerAndTheHypothesesThatRemain](ConfirmedAlpogeTheoremsPromotionLedgerAndTheHypothesesThatRemain/) — Ledger of about sixty packages formerly conditional on Alpöge's statements or abc, with the hypotheses that stay open (Baker's explicit abc, Sha/BSD, coregularity, rank stability); HTP_22(Q) Sigma01-complete, and the O_{K,S} multiplication ladder proved at both ends for every K.
+<!-- confirmed-alpoge-theorems-promotion-ledger-and-the-hypotheses-that-remain:end -->
