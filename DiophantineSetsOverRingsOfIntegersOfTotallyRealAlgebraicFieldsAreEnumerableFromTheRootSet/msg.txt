@@ -1,0 +1,9 @@
+Add DiophantineSetsOverRingsOfIntegersOfTotallyRealAlgebraicFieldsAreEnumerableFromTheRootSet: MRDP over O_L for infinite totally real L
+
+For totally real algebraic L with Z Diophantine over O_L (Mazur-Rubin-Shlapentokh
+rank stability), X is Diophantine over O_L iff X <=_e Root(L). The root relation is
+made Diophantine by a linear divisibility plus Siegel four-square house bound.
+HTP(O_L) =_m K_Root(L) (= Root(L)' when total); prenex shift 0. Answers the ring
+form of an open question of AlgebraicFieldsHilbertTenthSpectrum.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

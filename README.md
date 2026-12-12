@@ -3532,3 +3532,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- hilbert-tenth-over-number-fields-lean-from-alpoge-abc-nine-classical-gaps:start -->
 - [HilbertTenthOverNumberFieldsLeanFromAlpogeAbcNineClassicalGaps](HilbertTenthOverNumberFieldsLeanFromAlpogeAbcNineClassicalGaps/) — Lean: H10 undecidable over every number field from Alpöge's announced abc plus nine named inputs (published classical theorems and steps of arXiv 2612.08971 / 2611.16130 v1); the Néron–Tate, height-basis and coordinate gaps are now proved (partial formalization, supersedes the five-gap version)
 <!-- hilbert-tenth-over-number-fields-lean-from-alpoge-abc-nine-classical-gaps:end -->
+
+
+<!-- diophantine-sets-over-rings-of-integers-of-totally-real-algebraic-fields-are-enumerable-from-the-root-set:start -->
+- [DiophantineSetsOverRingsOfIntegersOfTotallyRealAlgebraicFieldsAreEnumerableFromTheRootSet](DiophantineSetsOverRingsOfIntegersOfTotallyRealAlgebraicFieldsAreEnumerableFromTheRootSet/) — MRDP over rings of integers of infinite totally real fields with Diophantine Z: Diophantine subsets of N are exactly the sets enumeration reducible to the root set; HTP is the enumeration jump and the prenex shift is 0.
+<!-- diophantine-sets-over-rings-of-integers-of-totally-real-algebraic-fields-are-enumerable-from-the-root-set:end -->
