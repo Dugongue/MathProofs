@@ -1,0 +1,9 @@
+Add SkolemProblemIsDecidableForAlgebraicRecurrencesOfEveryOrder: Skolem decidable over every number field, all orders
+
+Rational recurrences reduce to integer ones (v_k = E D^k u_k); recurrences over a
+number field of degree d reduce to a rational recurrence of order (dN)^2 with the
+same zeros (sum of squares of coordinates via T tensor T). Explicit first-zero bound
+from statement 40 of Alpoge et al. (Dec 2026). Positivity scope and the non-tame
+non-simple boundary. Written proof, not audited.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

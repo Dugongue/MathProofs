@@ -3842,3 +3842,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- springer-principle-fails-for-smooth-complete-intersections-of-three-or-more-quadrics-over-every-number-field:start -->
 - [SpringerPrincipleFailsForSmoothCompleteIntersectionsOfThreeOrMoreQuadricsOverEveryNumberField](SpringerPrincipleFailsForSmoothCompleteIntersectionsOfThreeOrMoreQuadricsOverEveryNumberField/) — Over every number field, smooth complete intersections of r >= 3 quadrics can have a cubic point and no rational point (even locally), so the Springer boundary for quadrics is exactly two.
 <!-- springer-principle-fails-for-smooth-complete-intersections-of-three-or-more-quadrics-over-every-number-field:end -->
+
+
+<!-- skolem-problem-is-decidable-for-algebraic-recurrences-of-every-order:start -->
+- [SkolemProblemIsDecidableForAlgebraicRecurrencesOfEveryOrder](SkolemProblemIsDecidableForAlgebraicRecurrencesOfEveryOrder/) — Skolem decidable for rational and algebraic (number-field, Qbar) recurrences of every order with explicit first-zero bound, plus target/simultaneous-zero variants; positivity decided for simple rational/real-algebraic and tame classes, open exactly on non-tame non-simple classes.
+<!-- skolem-problem-is-decidable-for-algebraic-recurrences-of-every-order:end -->
