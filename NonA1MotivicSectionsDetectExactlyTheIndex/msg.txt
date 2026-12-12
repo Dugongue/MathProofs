@@ -1,0 +1,8 @@
+Add NonA1MotivicSectionsDetectExactlyTheIndex: MS/logSH stable sections detect exactly the index
+
+For every smooth U over a field of characteristic 0, U+ -> 1 splits in
+MS(k), logSH(k), SH(k) or DM(k) if and only if ind(U) = 1; log version
+for SmlSm pairs; recursive enumerability over number fields. Uses Park's
+equivalence MS = logSH and its A1-locality corollary.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

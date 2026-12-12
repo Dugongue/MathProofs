@@ -3847,3 +3847,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- skolem-problem-is-decidable-for-algebraic-recurrences-of-every-order:start -->
 - [SkolemProblemIsDecidableForAlgebraicRecurrencesOfEveryOrder](SkolemProblemIsDecidableForAlgebraicRecurrencesOfEveryOrder/) — Skolem decidable for rational and algebraic (number-field, Qbar) recurrences of every order with explicit first-zero bound, plus target/simultaneous-zero variants; positivity decided for simple rational/real-algebraic and tame classes, open exactly on non-tame non-simple classes.
 <!-- skolem-problem-is-decidable-for-algebraic-recurrences-of-every-order:end -->
+
+
+<!-- non-a1-motivic-sections-detect-exactly-the-index:start -->
+- [NonA1MotivicSectionsDetectExactlyTheIndex](NonA1MotivicSectionsDetectExactlyTheIndex/) — Over a field of characteristic 0, a smooth variety's stable structure map splits in MS (equivalently logSH, SH, DM) if and only if its index is 1, so the non-A¹ motivic categories carry no rational-point obstruction beyond the index.
+<!-- non-a1-motivic-sections-detect-exactly-the-index:end -->

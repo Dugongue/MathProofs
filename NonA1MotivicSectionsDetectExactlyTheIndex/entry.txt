@@ -1,0 +1,1 @@
+- [NonA1MotivicSectionsDetectExactlyTheIndex](NonA1MotivicSectionsDetectExactlyTheIndex/) — Over a field of characteristic 0, a smooth variety's stable structure map splits in MS (equivalently logSH, SH, DM) if and only if its index is 1, so the non-A¹ motivic categories carry no rational-point obstruction beyond the index.
