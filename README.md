@@ -6513,3 +6513,10 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 
 [Lean proof](Mathproof/DegreeSynthesisBinary.lean) · Every recursively enumerable binary relation on natural numbers is exactly the projection onto two coordinates of the integer zeros of a globally nonnegative polynomial of degree at most four. Neither coordinate can be negative at a zero.
 <!-- degreesynthesisbinary:end -->
+
+
+<!-- probesynthesisattainment:start -->
+### When no finite path catalyst attains the optimum
+
+[Lean proof](Mathproof/ProbeSynthesisAttainment.lean) · Compare a unit path with a sum having at least one block larger on the left and one larger on the right. The feasible comparison factors are exactly the real numbers strictly above the reciprocal of the minimum placement price. The infimum is never attained by a finite catalyst in this class.
+<!-- probesynthesisattainment:end -->
