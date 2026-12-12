@@ -5796,3 +5796,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- prime-logarithms-arithmetic:start -->
 - [Prime logarithms and arithmetic](PrimeLogarithmsAndArithmetic/PrimeWindows.md) — For every choice of one prime in each prescribed quadratic log interval, existential ordered addition is decidable while one more quantifier block recovers arithmetic. Includes sparse successor and prime divisor constructions. Written proofs with a Lean check of the scaled addition identity.
 <!-- prime-logarithms-arithmetic:end -->
+
+
+<!-- special-linear-tensor-transport-words:start -->
+- [Constant blocks, independent substitutions and rank gain on cubes](SpecialLinearTensorTransport/Words.md) — A bounded obstruction for arbitrary finite-group modules including the binary case, with determinant control from the second Wong sequence. Informal proof over fixed finite fields. The unrestricted reduction remains open.
+<!-- special-linear-tensor-transport-words:end -->
