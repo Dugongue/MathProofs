@@ -4417,3 +4417,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- tensor-search-and-determinants:start -->
 - [Tensor search and simultaneous determinants](TensorSearchAndDeterminants/README.md). Four research drafts on deterministic square-root search for random cubes, recovery from invertible slices, arbitrary supplied permutation covers and lower bounds for restricted comparison queries.
 <!-- tensor-search-and-determinants:end -->
+
+
+<!-- manin-ganz-universal-isomorphism:start -->
+- [Manin–Ganz · Universal equivalence relations in affine isomorphism](ManinGanzUniversalIsomorphism/README.md). A proposed answer to the final part of Ganz’s Question 9.15 on pairwise classification in fixed dimension.
+<!-- manin-ganz-universal-isomorphism:end -->
