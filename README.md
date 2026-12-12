@@ -4362,3 +4362,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- manin-ganz-extension-energy-spectrum:start -->
 - [Manin–Ganz · Extension, energy and spectrum](ManinGanzExtensionEnergyAndSpectrum/README.md). Five research drafts and a synthesis on Sobolev traces, projective embeddings, ordered K-theory, existential questions in function algebras and bosonic spectra.
 <!-- manin-ganz-extension-energy-spectrum:end -->
+
+
+<!-- reserve-sparse-state:start -->
+- [Directed sparse state lemma](ReserveLemma/Sparse.lean) — Lean proof that some state supports only moves on coordinates whose directed girths multiply to at most the number of states.
+<!-- reserve-sparse-state:end -->
