@@ -5821,3 +5821,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- undecidable-unit-moves-between-feasible-manin-assignments:start -->
 - [Unit moves between feasible Manin assignments](ManinUnitEdits/ManinUnitEdits.lean). A move adds or subtracts one in a single integer coordinate. Two prescribed endpoints always satisfy the constraints. The graph is connected if the original Manin system has a solution and otherwise has exactly two components distinguished by one control coordinate. Both endpoint reachability and connectivity are undecidable on system codes when the reduced adjoint center has an integer character. Inspired by the [Myrisiotis edit graph problem](https://github.com/kolinhuang0427/open-math-results/tree/313fcff443d5470f67193aefae7e4f8baecf1ca0/targets/myrisiotis-2611.09020-edit-graph). Lean 4.33 with `Mathproof.ManinKPFinal`.
 <!-- undecidable-unit-moves-between-feasible-manin-assignments:end -->
+
+
+<!-- tensor-geometry-extremaltripartite:start -->
+- [The tripartite diagonal slice bound](Mathproof/TensorGeometry/ExtremalTripartite.lean). Lean formalizes Tao’s diagonal slice rank argument over any field. If three local linear maps extract equality on $N$ labels from a list of triples, every vertex cover of the tripartite support has size at least $N$.
+<!-- tensor-geometry-extremaltripartite:end -->
