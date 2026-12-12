@@ -6106,3 +6106,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- the-computability-classification-of-boolean-windows-in-one-quadratic-image:start -->
 - [Boolean queries on consecutive targets](ManinBooleanWindows/ManinBooleanWindows.lean). Fix one integral quadratic map and a target line. Apply any Boolean function to membership at a finite window of consecutive positions, starting at multiples of any fixed positive stride. The resulting predicate is recursively enumerable exactly for monotone functions, co-enumerable exactly for antitone functions and computable exactly for constant functions. Every nonconstant monotone case is one-one complete. Lean 4.33 with [ManinSquareBlocks](ManinSquareBlocks/ManinSquareBlocks.lean).
 <!-- the-computability-classification-of-boolean-windows-in-one-quadratic-image:end -->
+
+
+<!-- tensor-geometry-networkcapacity:start -->
+- [Exact growth of diagonal extraction for the symmetric three-wire sum](Mathproof/TensorGeometry/NetworkCapacity.lean). Over every field and for $q\ge2$, Lean proves the optimal extraction size from $3k$ factors expanded into triangle blocks has $3k$-th root tending to $3q^{2/3}$. This realizes the equilateral placement value.
+<!-- tensor-geometry-networkcapacity:end -->
