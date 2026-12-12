@@ -3622,3 +3622,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- two-left-unknown-bilinear-systems-over-afixed-ring-of-sintegers-have-polynomial-witnesses-off-the-unit-orbit-branch:start -->
 - [TwoLeftUnknownBilinearSystemsOverAFixedRingOfSIntegersHavePolynomialWitnessesOffTheUnitOrbitBranch](TwoLeftUnknownBilinearSystemsOverAFixedRingOfSIntegersHavePolynomialWitnessesOffTheUnitOrbitBranch/) — For fixed K and S, every solvable two-left-unknown bilinear system over O_{K,S} outside the unit-orbit branch has a polynomial-size solution (ERH via Bach's bound for the class-twisted branch, uniform abc for three-zero points), so that part is in NP and NP membership reduces to the unit-orbit branch.
 <!-- two-left-unknown-bilinear-systems-over-afixed-ring-of-sintegers-have-polynomial-witnesses-off-the-unit-orbit-branch:end -->
+
+
+<!-- sol-lattices-and-full-bianchi-groups-reduce-to-exponential-module-and-twisted-hyperbolic-equations:start -->
+- [SolLatticesAndFullBianchiGroupsReduceToExponentialModuleAndTwistedHyperbolicEquations](SolLatticesAndFullBianchiGroupsReduceToExponentialModuleAndTwistedHyperbolicEquations/) — Partial: DP of O ⋊ U (Sol lattices, Aff and Borel subgroups over every O_{F,S}) is many-one equivalent to an exponential-module problem on which Z-Diophantine gives no lower bound and whose pure-unit fragment is decidable by the confirmed effective subspace theorem; full Bianchi groups reduce to twisted equations in a torsion-free relatively hyperbolic group; both remain open.
+<!-- sol-lattices-and-full-bianchi-groups-reduce-to-exponential-module-and-twisted-hyperbolic-equations:end -->

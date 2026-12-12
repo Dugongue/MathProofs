@@ -1,0 +1,5 @@
+Add SolLatticesAndFullBianchiGroupsReduceToExponentialModuleAndTwistedHyperbolicEquations: Sol lattices and full Bianchi groups reduced (partial)
+
+DP(O ⋊ U) =_m ELM(O,U) (linear systems with Laurent-polynomial coefficients in unknown units); pure-unit fragment decidable via effective subspace (Alpoge 13); Borel of SL_2(O_{F,S}) is ELM with squaring character; SL_2(O_F), F imaginary quadratic, reduces to twisted existential theory of Gamma(m). Decidability of both remains open.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
