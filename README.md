@@ -6191,3 +6191,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- special-linear-tensor-transport-parity:start -->
 - [Removing the parity conditions by a cubic partial trace](SpecialLinearTensorTransport/Parity.md) — All fixed fields and parities in the independent-entry rectangular regimes, via generation of a full matrix algebra from one partial trace. Informal proof over fixed finite fields. The unrestricted reduction remains open.
 <!-- special-linear-tensor-transport-parity:end -->
+
+
+<!-- one-extra-square-removes-the-obstruction-to-a-common-degree-one-combination:start -->
+- [An extra square for a common degree-one combination](ManinExtraSquare/ManinExtraSquare.lean). Replacing $au=t^2$ by $au=t^2+s^2$ preserves every individual marked degree spectrum. A signed sum of four solutions now evaluates to one at every mark, overcoming the [parity obstruction](ManinMarkParity/ManinMarkParity.lean) for the smaller system. This is the lattice calculation used in the [suspension argument](ManinExtensionProgram/SharpSixRetractions.md). Lean 4.33 with [ManinTripleProduct](ManinTripleProduct/ManinTripleProduct.lean).
+<!-- one-extra-square-removes-the-obstruction-to-a-common-degree-one-combination:end -->
