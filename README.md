@@ -4327,3 +4327,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- finite-symmetry-tensor-transport:start -->
 - [Special-linear tensor isomorphism on cubes with finite symmetry modulo scalars](FiniteSymmetryTensorTransport/README.md) — Informal fixed-field reduction preserving all three determinants in one concise balanced cube pair, plus sufficient results from small representations, permutation groups, pairings and Pauli frames. The unrestricted reduction remains open.
 <!-- finite-symmetry-tensor-transport:end -->
+
+
+<!-- manin-ganz-hexagon-paths:start -->
+- [Manin–Ganz · Extension, arithmetic and infinite witnesses](ManinGanzHexagonPaths/README.md). Written proofs give a dimension and parity dichotomy for marked sphere degrees on fixed pairs, exact relative classes on one universal cover, affine scheme universality for core equations on SL3, and decision results for automata, quandle orbits and unit-distance graphs. The general CM-field algorithm assumes the announced effective Subspace Theorem.
+<!-- manin-ganz-hexagon-paths:end -->
