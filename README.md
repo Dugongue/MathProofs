@@ -6532,3 +6532,10 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 
 [Lean proof](Mathproof/MatchingSynthesisMatrix.lean) · For an extension of a finite group by an elementary abelian p-group, consider a polynomial degeneration of its multiplication tensor to b copies of square matrix multiplication of side q in characteristic p. At every power k the proof combines the group bound with a diagonal of size bᵏ(2n + 1) times the Roth number of n whenever 2n + 1 ≤ qᵏ.
 <!-- matchingsynthesismatrix:end -->
+
+
+<!-- degreesynthesisapproximation:start -->
+### Integral approximation at unbounded scales
+
+[Lean proof](Mathproof/DegreeSynthesisApproximation.lean) · A translated unit profile has coherent representatives with its marked degrees exact. Every resulting residue class contains genuine integral cone points with arbitrarily large positive multiples of that profile. At scale one, integral realization on three distinct marks can still encode any prescribed recursively enumerable set.
+<!-- degreesynthesisapproximation:end -->
