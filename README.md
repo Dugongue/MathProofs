@@ -3892,3 +3892,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- euler-has-exactly-sixty-five-idoneal-numbers:start -->
 - [EulerHasExactlySixtyFiveIdonealNumbers](EulerHasExactlySixtyFiveIdonealNumbers/) — With ERH a theorem, Weinberger's GRH argument closes the list: there are exactly 65 idoneal numbers; also a ledger of Artin, Siegel zeros, Lindelöf and the analytic entries still out of reach.
 <!-- euler-has-exactly-sixty-five-idoneal-numbers:end -->
+
+
+<!-- odd-degree-points-on-curves-of-odd-genus-are-the-period-of-the-picard-torsor-and-bounded-degree-points-are-computable-below-half-the-gonality:start -->
+- [OddDegreePointsOnCurvesOfOddGenusAreThePeriodOfThePicardTorsorAndBoundedDegreePointsAreComputableBelowHalfTheGonality](OddDegreePointsOnCurvesOfOddGenusAreThePeriodOfThePicardTorsorAndBoundedDegreePointsAreComputableBelowHalfTheGonality/) — For curves of odd genus (or p odd) points of degree prime to p exist iff p does not divide the period of Pic^1; points of degree <= d are computable when gonality > 2d; odd-degree points on curves of genus >= 5 are at least as hard as elliptic ranks.
+<!-- odd-degree-points-on-curves-of-odd-genus-are-the-period-of-the-picard-torsor-and-bounded-degree-points-are-computable-below-half-the-gonality:end -->

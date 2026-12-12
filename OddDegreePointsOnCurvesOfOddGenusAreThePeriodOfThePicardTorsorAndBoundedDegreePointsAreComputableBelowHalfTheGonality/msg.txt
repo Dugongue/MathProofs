@@ -1,0 +1,5 @@
+Add OddDegreePointsOnCurvesOfOddGenusAreThePeriodOfThePicardTorsorAndBoundedDegreePointsAreComputableBelowHalfTheGonality: odd-degree points on curves are the Picard period
+
+Period theorem for C(K_(p)) (p odd or g odd), bounded-degree points computable below half the gonality via confirmed effective Faltings, triple-cover reduction from the 2-primary genus-one layer. Written proof, not independently audited.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
