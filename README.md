@@ -4767,3 +4767,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- proof-twocoordinatetorusgeneratorshavesharpfourthirdsgap:start -->
 - [A sharp four-thirds gap for two-coordinate prime generators](TwoCoordinateTorusGeneratorsHaveSharpFourThirdsGap/README.md) — Graph tests compute the algebraic bound unconditionally and the analytic dimension under weak p-adic Schanuel. A four-cycle gives equality without hypotheses. Written proof.
 <!-- proof-twocoordinatetorusgeneratorshavesharpfourthirdsgap:end -->
+
+
+<!-- binary-form-lines:start -->
+[Binary forms and lines on surfaces](BinaryFormLines/README.md) gives smooth surfaces in projective three-space where any rational line yields one through a specified point. Under Dedekind ERH, relative irreducibility gives a polynomial bound for a prime where one surface has a line and the other has none. At a supplied prime, line extraction in this family is equivalent to dense polynomial factoring by unconditional deterministic polynomial-time reductions. Informal proofs.
+<!-- binary-form-lines:end -->
