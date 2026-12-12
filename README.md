@@ -3562,3 +3562,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- rotation-groups-of-every-quadratic-form-of-dimension-three-or-at-least-five-have-undecidable-existential-theory-over-every-number-field:start -->
 - [RotationGroupsOfEveryQuadraticFormOfDimensionThreeOrAtLeastFiveHaveUndecidableExistentialTheoryOverEveryNumberField](RotationGroupsOfEveryQuadraticFormOfDimensionThreeOrAtLeastFiveHaveUndecidableExistentialTheoryOverEveryNumberField/) — For every number field K, the existential theory of SO(q)(K) is Sigma^0_1-complete for every quadratic form of dimension 3 or at least 5 (anisotropic higher-rank forms via centralisers reducing to SO(3) times a finite 2-group), O(q)(K) likewise for anisotropic q; DP of B_n(R), n >= 3, and of rank >= 2 Chevalley groups is Sigma^0_1-hard over every subring of every number field.
 <!-- rotation-groups-of-every-quadratic-form-of-dimension-three-or-at-least-five-have-undecidable-existential-theory-over-every-number-field:end -->
+
+
+<!-- two-left-unknown-bilinear-systems-over-every-ring-of-sintegers-are-decidable-off-the-unit-orbit-branch:start -->
+- [TwoLeftUnknownBilinearSystemsOverEveryRingOfSIntegersAreDecidableOffTheUnitOrbitBranch](TwoLeftUnknownBilinearSystemsOverEveryRingOfSIntegersAreDecidableOffTheUnitOrbitBranch/) — BLIN_2 over every O_{K,S}: the class-twisted branch with one boundary point is decided by a Chebotarev norm-class criterion, and only an infinite-unit-orbit sub-branch remains, stated exactly.
+<!-- two-left-unknown-bilinear-systems-over-every-ring-of-sintegers-are-decidable-off-the-unit-orbit-branch:end -->

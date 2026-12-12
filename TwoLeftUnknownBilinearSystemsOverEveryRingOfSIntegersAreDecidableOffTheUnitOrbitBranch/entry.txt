@@ -1,0 +1,1 @@
+- [TwoLeftUnknownBilinearSystemsOverEveryRingOfSIntegersAreDecidableOffTheUnitOrbitBranch](TwoLeftUnknownBilinearSystemsOverEveryRingOfSIntegersAreDecidableOffTheUnitOrbitBranch/) — BLIN_2 over every O_{K,S}: the class-twisted branch with one boundary point is decided by a Chebotarev norm-class criterion, and only an infinite-unit-orbit sub-branch remains, stated exactly.
