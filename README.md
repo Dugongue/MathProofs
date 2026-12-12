@@ -5327,3 +5327,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- polynomial-sphere-extension-families:start -->
 [Effective Polynomial Sphere Extension Families](PolynomialSphereExtensionFamilies/README.md) gives an informal effective classification for polynomial one-parameter families of marked sphere extensions: under the December 12 effective abc input, all marked degree vectors lie in one parameter-independent finite box, only a computable finite set of parameters is exceptional, and the exact relative retraction-count generating series is rational with fibre multiplicity \(L^r\).
 <!-- polynomial-sphere-extension-families:end -->
+
+
+<!-- synchronized-fixed-pattern-tensors:start -->
+[Synchronized Fixed Pattern Tensors for Nonabelian Lens Data](SynchronizedFixedPatternTensors/README.md) gives an informal written proof of the exact diagonal matrix coefficient tensor for synchronized nonabelian joint marks and the necessary-and-sufficient label-subset criterion for universal finite G-set reconstruction; the algebraic statement is unconditional for supplied labels, effective labelled-prime realization is conditional on Dedekind ERH, Manin finiteness retains the stated effective abc condition, and period and adelic assertions use the cited December 12 inputs.
+<!-- synchronized-fixed-pattern-tensors:end -->
