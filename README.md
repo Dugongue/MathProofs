@@ -3747,3 +3747,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- h10-every-number-field-consequences-round-five-index:start -->
 - [H10EveryNumberFieldConsequencesRoundFiveIndex](H10EveryNumberFieldConsequencesRoundFiveIndex/) — Round five: twelve packages incl. a 69-row decidability atlas and consistency audit; Brauer–Manin sufficiency from dimension n_K+2, SO(q) for every q of dim ≥ 3, Witt rings of totally imaginary fields decidable, prime-degree points undecidable.
 <!-- h10-every-number-field-consequences-round-five-index:end -->
+
+
+<!-- sylow-fields-are-computable-with-decidable-root-sets-and-their-hilbert-tenth-is-abirational-problem-that-descends-to-the-rationals:start -->
+- [SylowFieldsAreComputableWithDecidableRootSetsAndTheirHilbertTenthIsABirationalProblemThatDescendsToTheRationals](SylowFieldsAreComputableWithDecidableRootSetsAndTheirHilbertTenthIsABirationalProblemThatDescendsToTheRationals/) — The Sylow p-field of a number field K is a computable field with a splitting algorithm and decidable root set; its Hilbert tenth problem does not depend on parameters, reduces many-one to that of the Sylow p-field of the rationals, and is a birational problem on smooth projective geometrically integral varieties.
+<!-- sylow-fields-are-computable-with-decidable-root-sets-and-their-hilbert-tenth-is-abirational-problem-that-descends-to-the-rationals:end -->

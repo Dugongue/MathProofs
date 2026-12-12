@@ -1,0 +1,9 @@
+Add SylowFieldsAreComputableWithDecidableRootSetsAndTheirHilbertTenthIsABirationalProblemThatDescendsToTheRationals: computable Sylow fields, H10 descends to Q_(p)
+
+K_(p) (fixed field of a Sylow p-subgroup of G_K) has a computable presentation with a
+splitting algorithm, uniformly in (K,p); Root(K_(p)) is decidable. Parameters can be
+removed; H10_K(K_(p)) <=_m H10_Q(Q_(p)) (equivalent when p does not divide [K:Q]); and
+H10(K_(p)) is a birational problem on smooth projective geometrically integral varieties
+(largeness + resolution + Weil restriction). Decidability itself stays open.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
