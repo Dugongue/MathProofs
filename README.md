@@ -4202,3 +4202,8 @@ OneFixedPartialMatrixAndTensorAreUniversalOverNumberRings: one fixed partial mat
 <!-- one-fixed-pattern-is-universal-over-every-subring-of-anumber-field-at-once-but-not-along-towers-to-the-algebraic-numbers:start -->
 OneFixedPatternIsUniversalOverEverySubringOfANumberFieldAtOnceButNotAlongTowersToTheAlgebraicNumbers: for each number field K one bilinear pattern and one rank-3 partial matrix realise every c.e. set over every subring of K simultaneously; along any tower to the algebraic or real algebraic numbers exact universality of a fixed pattern holds on a finite interval only
 <!-- one-fixed-pattern-is-universal-over-every-subring-of-anumber-field-at-once-but-not-along-towers-to-the-algebraic-numbers:end -->
+
+
+<!-- one-fixed-object-realises-every-sigma-three-and-sigma-one-one-set-with-exact-index-sets:start -->
+OneFixedObjectRealisesEverySigmaThreeAndSigmaOneOneSetWithExactIndexSets: one fixed object with a pinned bilinear interface and three linear markings has 'infinitely / finitely / cofinitely many solutions' answer sets running through all Pi02, Sigma02, Sigma03 sets, with the index-set table shifted up (relativised Soare); for the fixed universal Sigma11 Witt equation, emptiness and finiteness are Pi11-complete, nonemptiness, infiniteness, cofiniteness Sigma11-complete, inclusion and equality complete for forall(Sigma11 or Pi11) strictly inside Delta12, hyperarithmeticity and completeness bounded with two-sided hardness. Informal, not independently audited.
+<!-- one-fixed-object-realises-every-sigma-three-and-sigma-one-one-set-with-exact-index-sets:end -->

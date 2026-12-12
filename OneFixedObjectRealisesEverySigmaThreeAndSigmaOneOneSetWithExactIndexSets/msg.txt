@@ -1,0 +1,4 @@
+Add OneFixedObjectRealisesEverySigmaThreeAndSigmaOneOneSetWithExactIndexSets
+
+Counting questions on one fixed object realise every Pi02/Sigma02/Sigma03 set;
+exact index sets for the fixed universal Sigma11 equation.
