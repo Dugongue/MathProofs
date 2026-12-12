@@ -5002,3 +5002,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- tensorgradientranks-results:start -->
 - [Random tensor gradients and mixed discriminant evaluation](TensorGradientRanks/README.md). Research drafts on full gradient ranks, determinant probes and memory lower bounds for slice streams.
 <!-- tensorgradientranks-results:end -->
+
+
+<!-- prescribed-isogenies-on-lines:start -->
+[Prescribing isogenies on families of lines](PrescribedIsogeniesOnLines/README.md) gives an independent-coordinate matching test. Passing it yields solutions in every analytic open for every sufficiently large tuple of cyclic degrees on a representative forest. Effective modular Zilber–Pink supplies the converse and exact closure for unrestricted degrees. The local matrix count and the lower bound for pairs $(t,t+1/2)$ are unconditional. Informal proofs.
+<!-- prescribed-isogenies-on-lines:end -->
