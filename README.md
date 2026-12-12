@@ -5322,3 +5322,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- proof-primelawsateveryunramifieddegreeandprecision:start -->
 - [Prime densities along recurrences at every unramified degree and precision](PrimeLawsAtEveryUnramifiedDegreeAndPrecision/README.md) — Joint laws for infinite tables of ring tests, with time decisions under effective Vojta and reconstruction from small primes under Dedekind ERH. Written proof.
 <!-- proof-primelawsateveryunramifieddegreeandprecision:end -->
+
+
+<!-- polynomial-sphere-extension-families:start -->
+[Effective Polynomial Sphere Extension Families](PolynomialSphereExtensionFamilies/README.md) gives an informal effective classification for polynomial one-parameter families of marked sphere extensions: under the December 12 effective abc input, all marked degree vectors lie in one parameter-independent finite box, only a computable finite set of parameters is exceptional, and the exact relative retraction-count generating series is rational with fibre multiplicity \(L^r\).
+<!-- polynomial-sphere-extension-families:end -->
