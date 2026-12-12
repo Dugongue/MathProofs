@@ -1,0 +1,1 @@
+CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for representations by x^2 + f^2 y^2 (factorisation given) solves SIS, hence SIVP within O~(m); unconditional subset-sum version for f = 3^k; easy for small f

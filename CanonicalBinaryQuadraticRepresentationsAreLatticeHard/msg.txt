@@ -1,0 +1,1 @@
+Add CanonicalBinaryQuadraticRepresentationsAreLatticeHard: canonical representations by x^2 + f^2 y^2 are lattice-hard even with the factorisation given

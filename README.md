@@ -4282,3 +4282,8 @@ GeneralFiveRowRankTwoCompletionReducesToEllipticRankNotToGenusOnePoints: lines m
 <!-- hilbert-tenth-over-number-fields-lean-round-nine-six-narrow-inputs:start -->
 - [HilbertTenthOverNumberFieldsLeanRoundNineSixNarrowInputs](HilbertTenthOverNumberFieldsLeanRoundNineSixNarrowInputs/) — Lean (round stopped early): H10 undecidable over every number field from Alpöge's announced abc; the §A.1 Selmer bound now split into four narrow statements and wired in after an import fix; remaining: those four, the KMM majorant condition, a Tian–Yuan–Zhang point statement; uncompiled GY draft included separately (partial formalization, supersedes earlier versions)
 <!-- hilbert-tenth-over-number-fields-lean-round-nine-six-narrow-inputs:end -->
+
+
+<!-- canonical-binary-quadratic-representations-are-lattice-hard:start -->
+CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for representations by x^2 + f^2 y^2 (factorisation given) solves SIS, hence SIVP within O~(m); unconditional subset-sum version for f = 3^k; easy for small f
+<!-- canonical-binary-quadratic-representations-are-lattice-hard:end -->
