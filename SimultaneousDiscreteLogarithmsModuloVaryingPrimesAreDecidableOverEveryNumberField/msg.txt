@@ -1,0 +1,9 @@
+Add SimultaneousDiscreteLogarithmsModuloVaryingPrimesAreDecidableOverEveryNumberField: joint Artin problems with torsion targets decidable
+
+Writes the existence of a Frobenius configuration at any l-adic level as a
+first-order sentence over Q_l (fibre product of Kummer towers over one finite
+level; torsion symbol polynomial in the cyclotomic coordinate) and decides it
+by Ax-Kochen-Ershov. Removes the torsion-freeness hypothesis of the earlier
+package. Written proof, not independently audited.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

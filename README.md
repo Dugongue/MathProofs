@@ -3997,3 +3997,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- wikipedia-unsolved-list-under-alpoge-round-three-index:start -->
 - [WikipediaUnsolvedListUnderAlpogeRoundThreeIndex](WikipediaUnsolvedListUnderAlpogeRoundThreeIndex/) — Round-three index: Büchi, Hilbert's tenth over number fields, Manin (as worded) and Mazur settled; 13 list entries settled as worded across rounds two and three.
 <!-- wikipedia-unsolved-list-under-alpoge-round-three-index:end -->
+
+
+<!-- simultaneous-discrete-logarithms-modulo-varying-primes-are-decidable-over-every-number-field:start -->
+- [SimultaneousDiscreteLogarithmsModuloVaryingPrimesAreDecidableOverEveryNumberField](SimultaneousDiscreteLogarithmsModuloVaryingPrimesAreDecidableOverEveryNumberField/) — Under ERH (confirmed), deciding whether one element of a finitely generated group is congruent to given targets modulo several unknown primes with prescribed Frobenius classes is decidable over every number field, torsion targets included (Ax-Kochen-Ershov on the l-adic Kummer coordinates).
+<!-- simultaneous-discrete-logarithms-modulo-varying-primes-are-decidable-over-every-number-field:end -->
