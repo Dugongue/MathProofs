@@ -3417,3 +3417,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- manin-conjecture-holds-over-every-number-field:start -->
 - [ManinConjectureHoldsOverEveryNumberField](ManinConjectureHoldsOverEveryNumberField/) — Manin's fixed-bilinear problem is Σ⁰₁-complete over every number field for every nonzero B, already with integer data; the rational-target extension dichotomy, homogeneous bilinear systems and rational lines follow over every number field.
 <!-- manin-conjecture-holds-over-every-number-field:end -->
+
+
+<!-- mazur-topology-conjecture-fails-at-every-place-of-every-number-field:start -->
+- [MazurTopologyConjectureFailsAtEveryPlaceOfEveryNumberField](MazurTopologyConjectureFailsAtEveryPlaceOfEveryNumberField/) — Over every number field, smooth projective varieties with dense K-points violate Mazur's topology conjecture at every real and complex place (continuum many components) and the Cornelissen-Zahidi analogue at every finite place, simultaneously in adelic form.
+<!-- mazur-topology-conjecture-fails-at-every-place-of-every-number-field:end -->

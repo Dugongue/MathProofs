@@ -1,0 +1,5 @@
+Add MazurTopologyConjectureFailsAtEveryPlaceOfEveryNumberField: Mazur fails at every place of every number field
+
+With Z Diophantine in every number field and Poonen 2009 over K, smooth projective geometrically integral K-varieties with dense K-points have closures with continuum many components at every archimedean place, including complex places, and closures that are not countable unions of analytic submanifolds at every finite place.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
