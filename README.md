@@ -6036,3 +6036,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- tensor-geometry-extremalquadratic:start -->
 - [Tricolored matchings for binary laws with bilinear corrections](Mathproof/TensorGeometry/ExtremalQuadratic.lean). Lean proves a weighted bound for filtered binary products. For the $n$-fold product of the binary Heisenberg group, a tricolored matching of size $N$ satisfies $320^{4n}N^3\le 15041^{3n}$.
 <!-- tensor-geometry-extremalquadratic:end -->
+
+
+<!-- special-linear-tensor-transport-lowproduct:start -->
+- [Determinants near minimum rank of local multiplication](SpecialLinearTensorTransport/LowProduct.md) — Randomized reduction at logarithmic excess over twice the side minus one, with unrestricted difficulty at arbitrarily small fixed positive power excess. Informal proof over fixed finite fields. The unrestricted reduction remains open.
+<!-- special-linear-tensor-transport-lowproduct:end -->
