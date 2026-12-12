@@ -4597,3 +4597,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- special-linear-tensor-transport-classical:start -->
 - [Normalizing a tensor mode by lifting classical transformations](SpecialLinearTensorTransport/Classical.md) — The reduction tests which classical transformations lift and uses them to match flags without changing determinants. Informal proof over fixed finite fields. The unrestricted reduction remains open.
 <!-- special-linear-tensor-transport-classical:end -->
+
+
+<!-- special-linear-tensor-transport-lie:start -->
+- [Removing inner actions on split Lie algebras in tensor isomorphism](SpecialLinearTensorTransport/Lie.md) — For suitable split Lie algebras and tested lifts the remaining commutants suffice. Basis recovery on the split class uses a Las Vegas algorithm. Informal proof over fixed finite fields. The unrestricted reduction remains open.
+<!-- special-linear-tensor-transport-lie:end -->
