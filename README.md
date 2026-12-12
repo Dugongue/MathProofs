@@ -5791,3 +5791,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- special-linear-tensor-transport-stable:start -->
 - [Recovering a hidden flag when no proper nonzero tight subspace survives](SpecialLinearTensorTransport/Stable.md) — One ordinary TI decision suffices for two high-rank random models with unrestricted extra matrices and strict geometric expansion. Informal proof over fixed finite fields. The unrestricted reduction remains open.
 <!-- special-linear-tensor-transport-stable:end -->
+
+
+<!-- prime-logarithms-arithmetic:start -->
+- [Prime logarithms and arithmetic](PrimeLogarithmsAndArithmetic/PrimeWindows.md) — For every choice of one prime in each prescribed quadratic log interval, existential ordered addition is decidable while one more quantifier block recovers arithmetic. Includes sparse successor and prime divisor constructions. Written proofs with a Lean check of the scaled addition identity.
+<!-- prime-logarithms-arithmetic:end -->
