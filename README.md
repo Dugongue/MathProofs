@@ -6691,3 +6691,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- tensor-methods-1-20261212:start -->
 - [Logarithmic branch returns, entropy, modular decoding and graph aggregation](TensorMethodsBranches/README.md). A fixed scalar germ encodes integer bilinear equations in its Taylor coefficients. Three companion results treat entropy, mixed errors and constrained matrix products. Informal proofs with dependencies stated separately.
 <!-- tensor-methods-1-20261212:end -->
+
+
+<!-- tensor-methods-2-20261212:start -->
+- [Rational entropy tests, joint decoding distances, support bounds and branch return complexity](TensorMethodsRefinements/README.md). Exact decision criteria and sharp examples extend four applications of tensor and period methods. Informal proofs with dependencies stated separately.
+<!-- tensor-methods-2-20261212:end -->
