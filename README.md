@@ -5794,7 +5794,7 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 
 
 <!-- prime-logarithms-arithmetic:start -->
-- [Prime logarithms and arithmetic](PrimeLogarithmsAndArithmetic/PrimeWindows.md) — For every choice of one prime in each prescribed quadratic log interval, existential ordered addition is decidable while one more quantifier block recovers arithmetic. Includes sparse successor and prime divisor constructions. Written proofs with a Lean check of the scaled addition identity.
+- [Prime logarithms and arithmetic](PrimeLogarithmsAndArithmetic/PrimeWindows.md) — For every choice of one prime in each prescribed quadratic log interval, existential ordered addition is decidable while one more quantifier block recovers arithmetic. Includes sparse successor and prime divisor constructions. Written proofs with a Lean check of the scaled addition identity. [Local tests](PrimeLogarithmsAndArithmetic/LocalTests.md) give primitive positive completeness with just a bounded interval, recovery from bounded signed errors, and a classification by weak monadic logic.
 <!-- prime-logarithms-arithmetic:end -->
 
 
