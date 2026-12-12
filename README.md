@@ -3987,3 +3987,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- unit-square-rational-distance-points-avoid-its-side-lines-and-symmetry-axes-and-are-few-on-every-line:start -->
 - [UnitSquareRationalDistancePointsAvoidItsSideLinesAndSymmetryAxesAndAreFewOnEveryLine](UnitSquareRationalDistancePointsAvoidItsSideLinesAndSymmetryAxesAndAreFewOnEveryLine/) — No point of a side line, mid-line or diagonal of the unit square is at rational distance from all four corners (the genus-one curves have rank 0); every other line has at most 8·ack(11,23) such points.
 <!-- unit-square-rational-distance-points-avoid-its-side-lines-and-symmetry-axes-and-are-few-on-every-line:end -->
+
+
+<!-- magic-squares-of-squares-are-uniformly-few-or-lie-on-acurve-over-aplane-curve-of-degree-two:start -->
+- [MagicSquaresOfSquaresAreUniformlyFewOrLieOnACurveOverAPlaneCurveOfDegreeTwo](MagicSquaresOfSquaresAreUniformlyFewOrLieOnACurveOverAPlaneCurveOfDegreeTwo/) — 3x3 magic squares of distinct squares are uniformly few or lie on a rational or positive-rank elliptic family over a plane curve of degree at least two.
+<!-- magic-squares-of-squares-are-uniformly-few-or-lie-on-acurve-over-aplane-curve-of-degree-two:end -->

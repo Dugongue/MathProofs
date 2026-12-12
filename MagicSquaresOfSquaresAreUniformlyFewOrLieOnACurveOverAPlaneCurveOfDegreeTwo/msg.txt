@@ -1,0 +1,7 @@
+Add MagicSquaresOfSquaresAreUniformlyFewOrLieOnACurveOverAPlaneCurveOfDegreeTwo: magic squares of squares uniformly few or on a nonlinear family
+
+Uniform Bombieri-Lang (Alpöge et al.) via the gap lemma bounds 3x3 magic squares of distinct squares
+uniformly unless a rational or positive-rank elliptic family exists; an unconditional line
+classification shows no such family lies over a line in Lucas' parameters.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

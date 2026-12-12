@@ -1,0 +1,1 @@
+- [MagicSquaresOfSquaresAreUniformlyFewOrLieOnACurveOverAPlaneCurveOfDegreeTwo](MagicSquaresOfSquaresAreUniformlyFewOrLieOnACurveOverAPlaneCurveOfDegreeTwo/) — 3x3 magic squares of distinct squares are uniformly few or lie on a rational or positive-rank elliptic family over a plane curve of degree at least two.
