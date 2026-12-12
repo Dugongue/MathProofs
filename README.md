@@ -6121,3 +6121,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- manin-undecidability-by-restriction-to-an-output-subgroup:start -->
 - [Restricting a tensor by an output subgroup](ManinOutputRestriction/ManinOutputRestriction.lean). Restrict the left input to vectors whose image lies in a chosen subgroup for every right input. A rank-one scalar projection on this restriction gives an integer character and undecidability for the original Manin system problem. The proof covers weighted partial dot products with an extra output detecting the omitted coordinate, including rectangular Kronecker pencils of every positive width. Lean 4.33 with [ManinScalarSlice](ManinScalarSlice/ManinScalarSlice.lean).
 <!-- manin-undecidability-by-restriction-to-an-output-subgroup:end -->
+
+
+<!-- tensor-geometry-arithmeticsquare:start -->
+- [Exact modular copying capacity of a square of rank-two edges](Mathproof/TensorGeometry/ArithmeticSquare.lean). For cyclic products of four integral edge matrices of rank at most two, Lean proves that exact modular copying after division by $D$ is possible precisely for at most two labels, for every $D>0$ and modulus $q>1$.
+<!-- tensor-geometry-arithmeticsquare:end -->
