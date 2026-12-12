@@ -5222,3 +5222,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- proof-oneoperatoronentirehurwitzfunctions:start -->
 - [One operator on entire Hurwitz functions](OneOperatorOnEntireHurwitzFunctions/README.md) — Adding differentiation followed by dilation by three makes solvability of a fixed equation with an integer input complete for the first existential level of the analytic hierarchy. Unconditional written proof.
 <!-- proof-oneoperatoronentirehurwitzfunctions:end -->
+
+
+<!-- proof-totallyrealnumbersandalgebraicisogenyorbits:start -->
+- [Totally real numbers and algebraic isogeny orbits](TotallyRealNumbersAndAlgebraicIsogenyOrbits/README.md) — An unconditional degree bound over the totally real field gives decidability for the joint theory under effective mixed Zilber–Pink. Written proof.
+<!-- proof-totallyrealnumbersandalgebraicisogenyorbits:end -->
