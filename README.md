@@ -4672,3 +4672,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- proof-effectiveallpowershodgetest:start -->
 - [One computable Hodge test for all powers of an abelian variety](EffectiveAllPowersHodgeTest/README.md) — Assuming Mumford–Tate at 3, compute rational Hodge generators and reduce algebraicity on every power to one explicit power. Written proof.
 <!-- proof-effectiveallpowershodgetest:end -->
+
+
+<!-- special-linear-tensor-transport-arithmeticgeometry:start -->
+- [Rational tensor comparisons from local weights and a common list of primes](SpecialLinearTensorTransport/ArithmeticGeometry.md) — Local lattice bounds give a same-field TI reduction. Assuming Dedekind ERH a separate comparison tests rigid rational inputs over varying prime fields with a specified dyadic exception. Informal proof over the rationals. The unrestricted reduction remains open.
+<!-- special-linear-tensor-transport-arithmeticgeometry:end -->
