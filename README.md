@@ -5182,3 +5182,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- proof-computinggaloisgroupsalongarbitraryrecurrencesequences:start -->
 - [Computing Galois groups along arbitrary recurrence sequences](ComputingGaloisGroupsAlongArbitraryRecurrenceSequences/README.md) — Conditional on effective truncated Vojta, decide occurrence and infinitude and compute exact densities for simultaneous permutation group tests, including repeated roots. Written proof.
 <!-- proof-computinggaloisgroupsalongarbitraryrecurrencesequences:end -->
+
+
+<!-- adelic-period-budget-certificate:start -->
+[Adelic Period Budget for Marked Line Retractions](AdelicPeriodBudgetCertificate/README.md) gives an informal written certificate theorem combining full-rank Manin marked retractions, Ganz universal line parameters, and Lens labelled joint Frobenius marks; effective enumeration is conditional on the stated effective abc and truncated Vojta inputs, effective prime supply on Dedekind ERH, and compatible period presentations, while the period-orbit, adelic comparison, and three-leg tensor bounds use the cited December 12 theorem inputs, with no formal verification claimed.
+<!-- adelic-period-budget-certificate:end -->
