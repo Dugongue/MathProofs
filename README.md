@@ -6216,3 +6216,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- special-linear-tensor-transport-seeds:start -->
 - [Small matrix tuples inside large local multiplication tensors](SpecialLinearTensorTransport/Seeds.md) — Deterministic comparison and exact counts using small matrix tuples and a propagation to all higher layers of a local algebra. Informal proof over fixed finite fields. The unrestricted reduction remains open.
 <!-- special-linear-tensor-transport-seeds:end -->
+
+
+<!-- tensor-geometry-networkapproximation:start -->
+- [Coordinate extraction for triangle blocks with a bounded short edge](Mathproof/TensorGeometry/NetworkApproximation.lean). If each triangle has some edge of dimension at most $D$, Lean constructs coordinate extractions within a factor $8\exp(4\sqrt{\log D})$ of the sum of the cheapest block cuts over every field.
+<!-- tensor-geometry-networkapproximation:end -->
