@@ -5332,3 +5332,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- synchronized-fixed-pattern-tensors:start -->
 [Synchronized Fixed Pattern Tensors for Nonabelian Lens Data](SynchronizedFixedPatternTensors/README.md) gives an informal written proof of the exact diagonal matrix coefficient tensor for synchronized nonabelian joint marks and the necessary-and-sufficient label-subset criterion for universal finite G-set reconstruction; the algebraic statement is unconditional for supplied labels, effective labelled-prime realization is conditional on Dedekind ERH, Manin finiteness retains the stated effective abc condition, and period and adelic assertions use the cited December 12 inputs.
 <!-- synchronized-fixed-pattern-tensors:end -->
+
+
+<!-- special-linear-tensor-transport-freelabels:start -->
+- [Free label maps across hidden alternating blocks](SpecialLinearTensorTransport/FreeLabels.md) — Simultaneous projections of hidden alternating blocks constrain unknown labels in matrix and quadratic form spaces in characteristic two. Informal proof over fixed finite fields. The unrestricted reduction remains open.
+<!-- special-linear-tensor-transport-freelabels:end -->
