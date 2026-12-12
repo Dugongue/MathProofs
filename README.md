@@ -6413,3 +6413,10 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 
 [Lean proof](Mathproof/ProbeSynthesisSequence.lean) · For every pair of nonempty finite sums of positive integer paths, the same sequence of finite integer tests eventually agrees with strict comparison throughout the closed placement interval. A strict pair passes at every sufficiently late stage. A passing certificate implies strict comparison, with no stopping bound asserted for a negative answer.
 <!-- probesynthesissequence:end -->
+
+
+<!-- matchingsynthesisuniform:start -->
+### A matching bound independent of the shape of the order
+
+[Lean proof](Mathproof/MatchingSynthesisUniform.lean) · For matrices over a prime field supported off the identity on any finite strict partial order, the bound depends only on the field and the number m of comparable pairs. Over the binary field every tricolored multiplicative matching of size N satisfies N⁶ ≤ 54ᵐ.
+<!-- matchingsynthesisuniform:end -->
