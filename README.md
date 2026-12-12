@@ -5981,3 +5981,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- special-linear-tensor-transport-jointlaw:start -->
 - [Recovering comparisons of independent-entry tensors by differentiating a blow-up](SpecialLinearTensorTransport/JointLaw.md) — Deterministic polynomial recovery without an oracle on independent uniform rectangular tensors over the field of four elements in a large-size regime. Informal proof over fixed finite fields. The unrestricted reduction remains open.
 <!-- special-linear-tensor-transport-jointlaw:end -->
+
+
+<!-- re-complete-unit-reachability-on-one-fixed-sextic:start -->
+- [Unit reachability on a fixed sextic](ManinFixedEdits/ManinFixedEdits.lean). For each recursively enumerable set, a single nonnegative polynomial of degree at most six encodes membership by paths between two affine families of integer zeros. Each step changes one coordinate by one. One such polynomial has a many-one complete reachability predicate. Lean 4.33 with [ManinUnitEdits](ManinUnitEdits/ManinUnitEdits.lean) and [ManinFixedImage](ManinFixedImage/ManinFixedImage.lean).
+<!-- re-complete-unit-reachability-on-one-fixed-sextic:end -->
