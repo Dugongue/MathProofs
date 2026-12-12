@@ -5122,3 +5122,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- solvable-joint-frobenius-marks:start -->
 [Solvable Joint Frobenius Marks](SolvableJointFrobeniusMarks/README.md) gives an informal written proof that labelled nonabelian joint Frobenius tests reconstruct finite G-sets at the subgroup-generator threshold, and that the sharp worst-case common degree over finite solvable groups is the binary product \(\prod_{i=0}^{k}(1+2^i)\); effective prime availability is conditional on the cited Dedekind ERH and its Chebotarev corollary.
 <!-- solvable-joint-frobenius-marks:end -->
+
+
+<!-- special-linear-tensor-transport-orthogonal:start -->
+- [Quadratic factors and a second additive test in characteristic two](SpecialLinearTensorTransport/Orthogonal.md) — A short list controls additive images and base determinant norms even after imposing coupled additive conditions on a product of classical groups. Informal proof over fixed finite fields. The unrestricted reduction remains open.
+<!-- special-linear-tensor-transport-orthogonal:end -->
