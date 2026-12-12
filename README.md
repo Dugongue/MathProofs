@@ -3687,3 +3687,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- consistency-audit-of-the-number-field-hilbert-tenth-packages-and-the-unconditional-rational-counts:start -->
 - [ConsistencyAuditOfTheNumberFieldHilbertTenthPackagesAndTheUnconditionalRationalCounts](ConsistencyAuditOfTheNumberFieldHilbertTenthPackagesAndTheUnconditionalRationalCounts/) — Audit of fifty packages: nothing labelled both decidable and hard; four count tables corrected to the unconditional values over ℚ (ν ≤ 27, BLIN_r complete for r ≥ 28, d(ℚ) ≤ 26), one computability claim and one citation repaired, five apparent conflicts resolved as scope differences.
 <!-- consistency-audit-of-the-number-field-hilbert-tenth-packages-and-the-unconditional-rational-counts:end -->
+
+
+<!-- h10-every-number-field-decidability-atlas:start -->
+- [H10EveryNumberFieldDecidabilityAtlas](H10EveryNumberFieldDecidabilityAtlas/) — One table placing 69 decision problems (fields, rings, logic, counts, varieties, groups, algebras, Manin/BLIN) by status over every number field, with the settling package and what is left; consistency-checked.
+<!-- h10-every-number-field-decidability-atlas:end -->

@@ -1,0 +1,1 @@
+- [H10EveryNumberFieldDecidabilityAtlas](H10EveryNumberFieldDecidabilityAtlas/) — One table placing 69 decision problems (fields, rings, logic, counts, varieties, groups, algebras, Manin/BLIN) by status over every number field, with the settling package and what is left; consistency-checked.

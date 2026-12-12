@@ -1,0 +1,5 @@
+Add H10EveryNumberFieldDecidabilityAtlas: status of every decision problem over every number field
+
+Single table of 69 problems across fields, rings, logic, counts, varieties, groups, algebras and the Manin bilinear programme, with settling packages, remaining gaps and a consistency check.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
