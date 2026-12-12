@@ -6206,3 +6206,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- tensor-geometry-extremaldegeneration:start -->
 - [A support weight bound for polynomial degenerations](Mathproof/TensorGeometry/ExtremalDegeneration.lean). For polynomial local maps extracting an $N$-label diagonal at leading order over any field, Lean proves $dN^3\le W^3$ if each site has total weight at most $W$ and every support triple has weight product at least $d$.
 <!-- tensor-geometry-extremaldegeneration:end -->
+
+
+<!-- failure-of-compressed-rank-one-tests-on-kronecker-pencils:start -->
+- [Separating two Manin criteria on Kronecker pencils](ManinPencilSeparation/ManinPencilSeparation.lean). Every adjoint acts on the right by a scalar. In width at least two no adjoint compression has a rank-one scalar output. These pencils nevertheless have undecidable integral system problems by [restriction to an output subgroup](ManinOutputRestriction/ManinOutputRestriction.lean). Lean 4.33.
+<!-- failure-of-compressed-rank-one-tests-on-kronecker-pencils:end -->
