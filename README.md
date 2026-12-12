@@ -6486,3 +6486,11 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 
 [Lean proof](Mathproof/ProbeSynthesisDuality.lean) · For two nonempty finite path sums with positive integer dimensions, the infimum of the uniform one-copy comparison factor over all finite catalysts equals the maximum placement price ratio on the closed unit interval. The price maximum is attained. The theorem leaves open whether a particular pair has a finite optimizer.
 <!-- probesynthesisduality:end -->
+
+
+<!-- sphere-retraction-applications-1:start -->
+- [Zero or one bit of forced entanglement on a fixed six-manifold](SphereRetractionApplications/Bands.md). Every negative instance forces every ground-state completion to realize the entire Bloch ball at a fixed spectral gap.
+- [Positive liftings of sphere restrictions and their exact multiplicativity defect](SphereRetractionApplications/Operators.md). The optimal defect is explicit at every matrix size. Two unlabelled points suffice for exact averaging.
+- [Undecidable common geometric duals with simply connected exteriors](SphereRetractionApplications/Defects.md). The degree spectrum survives as geometric intersections with framed connected sums of sphere products.
+- [A fixed six-manifold with arbitrarily expensive unit charge](SphereRetractionApplications/Energy.md). Smooth maps of unit charge can exceed any prescribed computable energy growth rate at exponent two. Every other absolute charge has a representative independent of the mark.
+<!-- sphere-retraction-applications-1:end -->
