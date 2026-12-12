@@ -6554,3 +6554,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 - [The exact covering degrees that split a nilmanifold bundle](SphereRetractionApplications/Algebra.md). The least degrees of splitting covers and regular splitting covers can be eight and thirty-two despite profinite splitting.
 - [Signed vertex labels, graph multicoloring and noncomputable limiting costs](SphereRetractionApplications/Networks.md). The number of labelings needed for simultaneous signed counts has a sharp factor-two approximation threshold.
 <!-- sphere-retraction-applications-2:end -->
+
+
+<!-- special-linear-tensor-transport-nearcommuting:start -->
+- [Commuting slices and nilpotent directions](SpecialLinearTensorTransport/NearCommuting.md) — With a marked invertible slice, logarithmic commutator and nilpotent defects suffice. Unrestricted difficulty survives even pairwise zero products on the nilpotent part, in both marked and unmarked versions. Informal proof over fixed finite fields. The unrestricted reduction remains open.
+<!-- special-linear-tensor-transport-nearcommuting:end -->
