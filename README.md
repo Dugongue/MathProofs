@@ -5432,3 +5432,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- proof-asparseorderfourrecurrencedefinesmultiplication:start -->
 - [A sparse order-four recurrence defines multiplication](ASparseOrderFourRecurrenceDefinesMultiplication/README.md) — For each integer q at least five, the range of n² + qⁿ gives a fixed positive existentially complete problem over additive integers. Unconditional written proof with finite verification.
 <!-- proof-asparseorderfourrecurrencedefinesmultiplication:end -->
+
+
+<!-- proof-nestedexponentialcircuittesting:start -->
+- [One-sided identity testing for nested exponential constants](NestedExponentialCircuitTesting/README.md) — Under Schanuel, a lattice procedure gives coRP testing with formula exponents. Dedekind ERH additionally gives an AM bound for complex polynomial systems. Conditional written proof.
+<!-- proof-nestedexponentialcircuittesting:end -->
