@@ -5522,3 +5522,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- proof-boundedequationsforgeneraltypefamilies:start -->
 - [Computing bounded equations for general type families](BoundedEquationsForGeneralTypeFamilies/README.md) — Effective truncated Vojta gives an algorithm constructing a proper hypersurface through all rational points, with uniform degree and linear height bounds. Conditional written proof.
 <!-- proof-boundedequationsforgeneraltypefamilies:end -->
+
+
+<!-- proof-localfieldsnamingglobalellipticpointshavethedegreeofrank:start -->
+- [Local fields naming global elliptic points and the degree of rank](LocalFieldsNamingGlobalEllipticPointsHaveTheDegreeOfRank/README.md) — Computing Mordell–Weil ranks reduces to the uniform theory, with the converse under effective truncated Vojta for distinct degree-one local fields. Written proof.
+<!-- proof-localfieldsnamingglobalellipticpointshavethedegreeofrank:end -->
