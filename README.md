@@ -4907,3 +4907,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- special-linear-tensor-transport-localranks:start -->
 - [Unbounded slice rank from locally bounded matrix ranks](SpecialLinearTensorTransport/LocalRanks.md) — Intrinsic families of low rank label subspaces give a reduction even at linear analytic rank. Informal proof over fixed finite fields. The unrestricted reduction remains open.
 <!-- special-linear-tensor-transport-localranks:end -->
+
+
+<!-- special-linear-tensor-transport-general:start -->
+- [Tensor determinants near the space of alternating matrices](SpecialLinearTensorTransport/General.md) — Recover the identification of two modes and compute joint determinant sets for logarithmic distance to alternating matrices. Informal proof over fixed finite fields. The unrestricted reduction remains open.
+<!-- special-linear-tensor-transport-general:end -->
