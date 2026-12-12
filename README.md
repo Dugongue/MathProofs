@@ -5876,3 +5876,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- a-single-universal-quadratic-map-on-arithmetic-progressions:start -->
 - [A single universal integral quadratic map](ManinUniversalLine/ManinUniversalLine.lean). Fix the map and the target line once. Every recursively enumerable set of natural numbers occurs along an arithmetic progression $2^e(2n+1)$ of that line. Membership is complete under injective computable reductions. For every input, all multiples of its target from 2 onward are attainable. The proof combines the [fixed map construction](ManinFixedImage/ManinFixedImage.lean) with the power-of-two coding in the [Allender, Buhrman and Koucký target](https://github.com/kolinhuang0427/open-math-results/tree/313fcff443d5470f67193aefae7e4f8baecf1ca0/targets/allender-tr04-044-dtt-rc-decidable). Lean 4.33 with `Mathproof.ManinFixedImage`.
 <!-- a-single-universal-quadratic-map-on-arithmetic-progressions:end -->
+
+
+<!-- tensor-geometry-arithmeticbinarytriangle:start -->
+- [Exact modular copying capacity of three binary wires](Mathproof/TensorGeometry/ArithmeticBinaryTriangle.lean). For three binary edges of a triangle, integral local maps and arbitrary corrections by multiples of any modulus $q>1$, Lean proves the least squared residual for copying $n$ labels is $\max(n-2,0)$. The exact capacity is 2, while every one-site cut permits 4.
+<!-- tensor-geometry-arithmeticbinarytriangle:end -->
