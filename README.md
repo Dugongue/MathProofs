@@ -5097,3 +5097,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- proof-truearithmeticinzetareductions:start -->
 - [True arithmetic in every finite-characteristic reduction of the multiple zeta algebra](TrueArithmeticInZetaReductions/README.md) — Assuming the integral basis inputs, each nontrivial reduction interprets arithmetic without parameters, while its fixed-modulus positive existential theory is NP-complete. Written proof.
 <!-- proof-truearithmeticinzetareductions:end -->
+
+
+<!-- tripod-prime-line-tensor-reconstruction:start -->
+[Tripod Prime Line Tensor Reconstruction](TripodPrimeLineTensorReconstruction/README.md) gives an informal written proof of the sharp synchronized-prime threshold for marked line families, conditional on Dedekind ERH for the explicit prime supply and on compatible period presentations for the period leg; it is not Lean-verified.
+<!-- tripod-prime-line-tensor-reconstruction:end -->
