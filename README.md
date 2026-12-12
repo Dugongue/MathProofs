@@ -6291,3 +6291,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- special-linear-tensor-transport-together:start -->
 - [One unresolved matrix action under simultaneous near-minimum rank constraints](SpecialLinearTensorTransport/Together.md) — Full reduction equivalence with two-dimensional socle, a single generic cokernel type, and simultaneous ordinary and border rank bounds for fixed fields of size at least four. Informal proof over fixed finite fields. The unrestricted reduction remains open.
 <!-- special-linear-tensor-transport-together:end -->
+
+
+<!-- special-linear-tensor-transport-maximalweight:start -->
+- [A circuit obstruction for simultaneous lifts](SpecialLinearTensorTransport/MaximalWeight.md) — At near-minimum degree, separating two diagonal outputs forces a large perfect matching polynomial in characteristic two and is impossible in odd characteristic. Informal proof over fixed finite fields. The unrestricted reduction remains open.
+<!-- special-linear-tensor-transport-maximalweight:end -->
