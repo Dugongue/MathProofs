@@ -1,0 +1,5 @@
+Add AnisotropicRotationGroupsHaveUndecidableExistentialTheoryOverEveryNumberField: anisotropic SO(q)(K) and D^x have Sigma^0_1-complete existential theory
+
+Pure quaternions anticommute iff orthogonal, so the projective plane P(V_0) with incidence is interpreted by equations in D^x; Hilbert's segment arithmetic, checked nondegenerate on affine points, interprets K. Hence the existential theory with constants of D^x and of SO(q)(K) for every anisotropic ternary q is Sigma^0_1-complete over every number field. Only the affine predicate needs an inequation; DP itself stays open.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

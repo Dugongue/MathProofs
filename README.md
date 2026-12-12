@@ -3502,3 +3502,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- triangular-groups-over-every-subring-of-anumber-field-have-undecidable-equations-and-congruence-bianchi-groups-do-not:start -->
 - [TriangularGroupsOverEverySubringOfANumberFieldHaveUndecidableEquationsAndCongruenceBianchiGroupsDoNot](TriangularGroupsOverEverySubringOfANumberFieldHaveUndecidableEquationsAndCongruenceBianchiGroupsDoNot/) — Explicit commutator equations interpret R in B_3(R) and U_3(R), so their Diophantine problem is Sigma^0_1-hard over every subring of every number field (B_3 never flips), while torsion-free congruence Bianchi groups Gamma(m), m >= 5, have decidable existential theory against Sigma^0_1-complete SL_2(K).
 <!-- triangular-groups-over-every-subring-of-anumber-field-have-undecidable-equations-and-congruence-bianchi-groups-do-not:end -->
+
+
+<!-- anisotropic-rotation-groups-have-undecidable-existential-theory-over-every-number-field:start -->
+- [AnisotropicRotationGroupsHaveUndecidableExistentialTheoryOverEveryNumberField](AnisotropicRotationGroupsHaveUndecidableExistentialTheoryOverEveryNumberField/) — Anticommutation of pure quaternions encodes the projective plane with its polarity inside D^x, so the existential theory with constants of D^x and of every anisotropic SO(q)(K), q ternary (e.g. the rational rotation group SO(3)(Q)), is Sigma^0_1-complete over every number field; the Diophantine problem reduces to one affine-point predicate.
+<!-- anisotropic-rotation-groups-have-undecidable-existential-theory-over-every-number-field:end -->
