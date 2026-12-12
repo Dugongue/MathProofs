@@ -4877,3 +4877,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- proof-infinitepadicvisitsfromonefixedstartingpoint:start -->
 - [Infinite p-adic visits from one fixed starting point](InfinitePadicVisitsFromOneFixedStartingPoint/README.md) — At normalized unit rank at most one, decide infinite visits to each target from the same point even for nonunit eigenvalues. A computable witness can be necessarily transcendental. Written proof.
 <!-- proof-infinitepadicvisitsfromonefixedstartingpoint:end -->
+
+
+<!-- special-linear-tensor-transport-heavy:start -->
+- [Finding vanishing restrictions from frequent tensor contractions](SpecialLinearTensorTransport/Heavy.md) — Deterministic ordinary TI queries recover all joint determinant triples in polynomial time at logarithmic analytic or slice rank without a supplied decomposition. Informal proof over fixed finite fields. The unrestricted reduction remains open.
+<!-- special-linear-tensor-transport-heavy:end -->
