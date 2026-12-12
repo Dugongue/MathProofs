@@ -5906,3 +5906,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- special-linear-tensor-transport-smooth:start -->
 - [Full special-linear difficulty at minimum border rank](SpecialLinearTensorTransport/Smooth.md) — The unrestricted reduction is equivalent to its restriction to smoothable local multiplication tensors with explicit split degenerations and pure-power slice determinants. Informal proof over fixed finite fields. The unrestricted reduction remains open.
 <!-- special-linear-tensor-transport-smooth:end -->
+
+
+<!-- tensor-geometry-networkprojection:start -->
+- [Binary cuts characterize Euclidean wire inequalities](Mathproof/TensorGeometry/NetworkProjection.lean). A signed sum of wire lengths is nonnegative at all placements in a fixed nonzero finite-dimensional real inner product space exactly when every binary cut has nonnegative weight. Lean proves a violating placement admits a violating hyperplane cut.
+<!-- tensor-geometry-networkprojection:end -->
