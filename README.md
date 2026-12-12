@@ -4142,3 +4142,8 @@ SchemesOfLinesUniversalityGeneralisationsIndex: index of 13 packages generalisin
 <!-- subgroup-membership-is-undecidable-in-aut-f2-and-out-f3:start -->
 SubgroupMembershipIsUndecidableInAutF2AndOutF3: a copy of the pentagon group A(C_5) * Z^2 in Aut(F_2) (via B_4/Z(B_4) = Aut+(F_2)) gives a fixed free subgroup with Sigma01-complete membership; thresholds: membership and free generation of tuples are undecidable in Aut(F_n) iff n >= 2 and in Out(F_n) iff n >= 3; equations stay decidable in RAAGs and hyperbolic groups while a fixed subgroup is universal. Informal, not independently audited.
 <!-- subgroup-membership-is-undecidable-in-aut-f2-and-out-f3:end -->
+
+
+<!-- fixed-target-degree-sets-are-closed-under-self-degrees-and-are-subgroups-for-tori:start -->
+FixedTargetDegreeSetsAreClosedUnderSelfDegreesAndAreSubgroupsForTori: degree sets D(M,N) are closed under D(N,N) and D(M,M) and finite when ||N|| > 0, so a fixed-target Murphy law needs an inflexible target of zero simplicial volume; into the n-torus every degree set is a subgroup cZ (value sets of integral multilinear forms are content times Z), into CP^2 it is a quadratic-form value set (decidable, Siegel), and into CP^3 the problem is equivalent to representing integers by integral cubic forms. Informal, not independently audited.
+<!-- fixed-target-degree-sets-are-closed-under-self-degrees-and-are-subgroups-for-tori:end -->

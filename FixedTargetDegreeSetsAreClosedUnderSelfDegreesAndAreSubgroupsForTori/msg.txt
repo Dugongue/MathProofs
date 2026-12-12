@@ -1,0 +1,1 @@
+Add FixedTargetDegreeSetsAreClosedUnderSelfDegreesAndAreSubgroupsForTori: closure obstruction for fixed-target degree sets; tori give subgroups, CP^2 decidable, CP^3 = cubic-form representation
