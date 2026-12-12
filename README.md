@@ -4717,3 +4717,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- special-linear-tensor-transport-subsystem:start -->
 - [Recovering a tensor subsystem when all automorphism derivatives are scalar](SpecialLinearTensorTransport/Subsystem.md) — Relations among products reveal a smaller system on which a higher derivative identifies the label blocks. Informal proof over fixed finite fields. The unrestricted reduction remains open.
 <!-- special-linear-tensor-transport-subsystem:end -->
+
+
+<!-- special-linear-tensor-transport-subsystemwitnesses:start -->
+- [Deterministic witnesses on rigid constant-rank tensors](SpecialLinearTensorTransport/SubsystemWitnesses.md) — An oracle-free algorithm recovers a comparison for each attainable determinant triple in the stated families. Informal proof over fixed finite fields. The unrestricted reduction remains open.
+<!-- special-linear-tensor-transport-subsystemwitnesses:end -->
