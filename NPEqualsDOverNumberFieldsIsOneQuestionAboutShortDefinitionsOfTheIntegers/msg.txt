@@ -1,0 +1,7 @@
+Add NPEqualsDOverNumberFieldsIsOneQuestionAboutShortDefinitionsOfTheIntegers: NP = D over number fields reduces to short definitions of Z
+
+Over F and O_{F,S} (S finite), NP = D holds iff Z is honestly Diophantine.
+Honest definitions pass from F to O_{F,S} (via the root-mod-every-n polynomial Gamma)
+and from L to subfields (Weil restriction), so NP = D over any number field implies it over Q.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

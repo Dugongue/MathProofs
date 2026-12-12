@@ -1,0 +1,1 @@
+- [NPEqualsDOverNumberFieldsIsOneQuestionAboutShortDefinitionsOfTheIntegers](NPEqualsDOverNumberFieldsIsOneQuestionAboutShortDefinitionsOfTheIntegers/) — NP = D over a number field F or O_{F,S} (S finite) iff Z has a short-witness Diophantine definition there; such definitions pass to subfields and to O_{F,S}, so NP = D over any number field implies it over Q.

@@ -3472,3 +3472,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- one-equation-independent-over-every-subring-of-anumber-field:start -->
 - [OneEquationIndependentOverEverySubringOfANumberField](OneEquationIndependentOverEverySubringOfANumberField/) — For every number field F and consistent c.e. T, one zero-free integer polynomial whose unsolvability T proves over no c.e. subring of F; independence counts 22 for Q, 101/114 for quadratic fields.
 <!-- one-equation-independent-over-every-subring-of-anumber-field:end -->
+
+
+<!-- npequals-dover-number-fields-is-one-question-about-short-definitions-of-the-integers:start -->
+- [NPEqualsDOverNumberFieldsIsOneQuestionAboutShortDefinitionsOfTheIntegers](NPEqualsDOverNumberFieldsIsOneQuestionAboutShortDefinitionsOfTheIntegers/) — NP = D over a number field F or O_{F,S} (S finite) iff Z has a short-witness Diophantine definition there; such definitions pass to subfields and to O_{F,S}, so NP = D over any number field implies it over Q.
+<!-- npequals-dover-number-fields-is-one-question-about-short-definitions-of-the-integers:end -->
