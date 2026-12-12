@@ -4397,3 +4397,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- manin-ganz-morphism-diagrams:start -->
 - [Manin–Ganz · Which patterns of morphisms can occur?](ManinGanzMorphismDiagrams/README.md). Five research drafts on universal projective families, quasi-projective dominance, diagram complexity, surface retractions and infinite towers.
 <!-- manin-ganz-morphism-diagrams:end -->
+
+
+<!-- integral-subrank-and-tensor-isomorphism:start -->
+- [Integral subrank, local approximation and tensor isomorphism](IntegralSubrankAndTensorIsomorphism/README.md). Five research drafts on the residue-field criterion for integral subrank two, approximation at high geometric rank, binary multiplicities over finite fields, proof degree and integral pencils.
+<!-- integral-subrank-and-tensor-isomorphism:end -->
