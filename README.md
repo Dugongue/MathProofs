@@ -6171,3 +6171,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- tensor-geometry-arithmeticcycle:start -->
 - [Exact modular sharing on long cycles](Mathproof/TensorGeometry/ArithmeticCycle.lean). For cycles of length at least $(r+1)!$ with integral edge matrices of rank at most $r$, Lean proves exact copying in the edge product model after division by $D$ is possible precisely for at most $r$ labels, for all $D>0$ and moduli $q>1$.
 <!-- tensor-geometry-arithmeticcycle:end -->
+
+
+<!-- special-linear-tensor-transport-spin:start -->
+- [Orthogonal orientation survives all three invertible contractions](SpecialLinearTensorTransport/Spin.md) — Equivalence over odd fields between orientation of tensor systems and determinant tests on smoothable local Gorenstein multiplication tensors. Informal proof over fixed finite fields. The unrestricted reduction remains open.
+<!-- special-linear-tensor-transport-spin:end -->
