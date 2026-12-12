@@ -5602,3 +5602,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- special-linear-tensor-transport-charts:start -->
 - [Listing images of contractions with a logarithmic bound](SpecialLinearTensorTransport/Charts.md) — A filtered module and affine charts recover determinant constraints with bounds constant in one mode and logarithmic in another. Informal proof over fixed finite fields. The unrestricted reduction remains open.
 <!-- special-linear-tensor-transport-charts:end -->
+
+
+<!-- special-linear-tensor-transport-hullgraph:start -->
+- [One graph for a nontrivial code hull and two rank-one tensor bases](SpecialLinearTensorTransport/HullGraph.md) — A single graph construction with cost exponential in hull dimension and polynomial in length, with determinant witnesses for the associated tensors over fields of size two, three and four. Informal proof over fixed finite fields. The unrestricted reduction remains open.
+<!-- special-linear-tensor-transport-hullgraph:end -->
