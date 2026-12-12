@@ -6101,3 +6101,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- special-linear-tensor-transport-kernellist:start -->
 - [Almost perfect product pairings from a short list of kernels](SpecialLinearTensorTransport/KernelList.md) — Deterministic reduction in characteristic two for minimum border rank with two invertible contractions and logarithmic rational deficit or bounded geometric deficit in the third. Informal proof over fixed finite fields. The unrestricted reduction remains open.
 <!-- special-linear-tensor-transport-kernellist:end -->
+
+
+<!-- the-computability-classification-of-boolean-windows-in-one-quadratic-image:start -->
+- [Boolean queries on consecutive targets](ManinBooleanWindows/ManinBooleanWindows.lean). Fix one integral quadratic map and a target line. Apply any Boolean function to membership at a finite window of consecutive positions, starting at multiples of any fixed positive stride. The resulting predicate is recursively enumerable exactly for monotone functions, co-enumerable exactly for antitone functions and computable exactly for constant functions. Every nonconstant monotone case is one-one complete. Lean 4.33 with [ManinSquareBlocks](ManinSquareBlocks/ManinSquareBlocks.lean).
+<!-- the-computability-classification-of-boolean-windows-in-one-quadratic-image:end -->
