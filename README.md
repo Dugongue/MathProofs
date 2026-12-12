@@ -5806,3 +5806,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- special-linear-tensor-transport-hiddenspan:start -->
 - [A hidden proper span and an obstruction at codimension one](SpecialLinearTensorTransport/HiddenSpan.md) — Recovering large constituents with ordinary TI, and a lower bound in the ordered model with hidden entries. Informal proof over fixed finite fields. The unrestricted reduction remains open.
 <!-- special-linear-tensor-transport-hiddenspan:end -->
+
+
+<!-- tensor-geometry-networkmatching:start -->
+- [A matching and median formula for pair relays](Mathproof/TensorGeometry/NetworkMatching.lean). For any even number of terminals with one relay per pair and a common center, Lean reduces the exact budget test to a minimum perfect matching and a geometric median. A second matching gives a tight lower bound precisely when its metric intervals share a point.
+<!-- tensor-geometry-networkmatching:end -->
