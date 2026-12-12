@@ -4812,3 +4812,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- proof-multiplepadicvisitswithnonuniteigenvaluesandoneindependentunit:start -->
 - [Multiple p-adic visits with nonunit eigenvalues and one independent unit](MultiplePadicVisitsWithNonunitEigenvaluesAndOneIndependentUnit/README.md) — Under effective truncated Vojta, decide simultaneous visits at local unit rank at most one, including common unknown starting points and the prime two. Written proof.
 <!-- proof-multiplepadicvisitswithnonuniteigenvaluesandoneindependentunit:end -->
+
+
+<!-- one-square-branch-spaces:start -->
+- [One square test for every effectively closed path space](OneSquareBranchSpaces/README.md) realizes every effectively closed Baire space subset by a fixed scalar recurrence on one finitely generated additive subgroup. Every finite prefix length is feasible. The written proof works unconditionally with powers of π and conditionally with real logarithms, p-adic logarithms or odd zeta values.
+<!-- one-square-branch-spaces:end -->
