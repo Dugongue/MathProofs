@@ -1,0 +1,5 @@
+Add H10EveryNumberFieldConsequencesRoundThreeIndex: round-three consequences of H10 over every number field
+
+Index of twelve packages; corrects the unconditional unknown count over Q from 22 to 27.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

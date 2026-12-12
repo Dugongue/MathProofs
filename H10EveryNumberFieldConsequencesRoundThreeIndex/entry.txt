@@ -1,0 +1,1 @@
+- [H10EveryNumberFieldConsequencesRoundThreeIndex](H10EveryNumberFieldConsequencesRoundThreeIndex/) — Round three: twelve more packages (smooth projective Hasse principle many-one complete in bounded dimension, finite-dimensional algebras dichotomy, group algebras, rotation groups, totally real towers); corrects the ℚ unknown count to 27.

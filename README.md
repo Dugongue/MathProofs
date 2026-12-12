@@ -3592,3 +3592,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- rational-curves-hasse-failures-and-other-decision-problems-on-varieties-over-every-number-field:start -->
 - [RationalCurvesHasseFailuresAndOtherDecisionProblemsOnVarietiesOverEveryNumberField](RationalCurvesHasseFailuresAndOtherDecisionProblemsOnVarietiesOverEveryNumberField/) — Over every number field: rational curves through a given point are Sigma01-complete (cones), every c.e. obstruction misses infinitely many smooth projective Hasse failures in each dimension >= n_K+3, and a decidable/undecidable/open table for index, zero-cycles, periods, weak approximation and unirationality.
 <!-- rational-curves-hasse-failures-and-other-decision-problems-on-varieties-over-every-number-field:end -->
+
+
+<!-- h10-every-number-field-consequences-round-three-index:start -->
+- [H10EveryNumberFieldConsequencesRoundThreeIndex](H10EveryNumberFieldConsequencesRoundThreeIndex/) — Round three: twelve more packages (smooth projective Hasse principle many-one complete in bounded dimension, finite-dimensional algebras dichotomy, group algebras, rotation groups, totally real towers); corrects the ℚ unknown count to 27.
+<!-- h10-every-number-field-consequences-round-three-index:end -->
