@@ -5352,3 +5352,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- bounded-discriminant-decorated-line-schemes:start -->
 [Bounded Discriminant Decorations on Log General Type Line Schemes](BoundedDiscriminantDecoratedLineSchemes/README.md) proves, informally and conditionally on OpenAI's effective truncated Vojta inequality, effective finiteness for bounded-degree, bounded-discriminant integral points on arbitrary log-general-type curve parameters and transfers them to Ganz line schemes; exact parameter-space (R)-equivalence is unconditional, while Manin decorations additionally use effective (abc) and synchronized Galois decorations additionally use the stated Dedekind-ERH prime-supply theorem.
 <!-- bounded-discriminant-decorated-line-schemes:end -->
+
+
+<!-- tensorgeometriccomparison-results:start -->
+- [Geometric tensor comparison and short invariant flags](TensorGeometricComparison/README.md). Research drafts on comparison over arbitrary extensions, moving matrices and rank-sensitive Fourier estimates.
+<!-- tensorgeometriccomparison-results:end -->
