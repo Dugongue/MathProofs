@@ -4442,3 +4442,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- tensor-cycles-and-search:start -->
 - [Cycles and tensor search](TensorCyclesAndSearch/README.md). Research drafts on subexponential canonization over growing fields, uniform and rectangular mean-time bounds, and quantum search without coherent table access.
 <!-- tensor-cycles-and-search:end -->
+
+
+<!-- manin-ganz-ordinary-isomorphism:start -->
+- [Manin–Ganz · Ordinary isomorphism of smooth projective varieties](ManinGanzOrdinaryIsomorphism/README.md). Research drafts proposing a universal isomorphism relation on a smooth projective family of simply connected varieties of Kodaira dimension zero.
+<!-- manin-ganz-ordinary-isomorphism:end -->
