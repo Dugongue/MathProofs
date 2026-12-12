@@ -3537,3 +3537,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- diophantine-sets-over-rings-of-integers-of-totally-real-algebraic-fields-are-enumerable-from-the-root-set:start -->
 - [DiophantineSetsOverRingsOfIntegersOfTotallyRealAlgebraicFieldsAreEnumerableFromTheRootSet](DiophantineSetsOverRingsOfIntegersOfTotallyRealAlgebraicFieldsAreEnumerableFromTheRootSet/) — MRDP over rings of integers of infinite totally real fields with Diophantine Z: Diophantine subsets of N are exactly the sets enumeration reducible to the root set; HTP is the enumeration jump and the prenex shift is 0.
 <!-- diophantine-sets-over-rings-of-integers-of-totally-real-algebraic-fields-are-enumerable-from-the-root-set:end -->
+
+
+<!-- rings-of-integers-of-totally-real-algebraic-fields-attain-the-existential-top-in-every-degree-above-zero-jump:start -->
+- [RingsOfIntegersOfTotallyRealAlgebraicFieldsAttainTheExistentialTopInEveryDegreeAboveZeroJump](RingsOfIntegersOfTotallyRealAlgebraicFieldsAttainTheExistentialTopInEveryDegreeAboveZeroJump/) — For every D above the halting set, a diophantine-stable totally real tower L_D with Root(L_D) of degree D and HTP(O_{L_D}) of degree D' (prenex shift 0, Manin bilinear problem at D'); also degree 0 via Q(zeta_{p^inf})^+.
+<!-- rings-of-integers-of-totally-real-algebraic-fields-attain-the-existential-top-in-every-degree-above-zero-jump:end -->

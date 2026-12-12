@@ -1,0 +1,8 @@
+Add RingsOfIntegersOfTotallyRealAlgebraicFieldsAttainTheExistentialTopInEveryDegreeAboveZeroJump: existential top for rings in every degree >= 0'
+
+Diophantine-stable cyclic towers for 37a1 with prime degrees coding D (D >= 0'):
+L_D totally real, Root(L_D) =_T D total, Z Diophantine over O_{L_D} by one system,
+HTP(O_{L_D}) =_m D', Sigma_n fragments Sigma0_n(D)-complete, BLIN(O_{L_D}) =_m D'.
+Degree 0 via Q(zeta_{p^inf})^+. Field version stays open.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
