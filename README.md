@@ -4382,3 +4382,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- tensor-proof-complexity-restriction-and-isomorphism:start -->
 - [Tensor proof complexity, restriction and isomorphism](TensorProofComplexityRestrictionAndIsomorphism/README.md). Five research drafts on Polynomial Calculus degree, integral subrank, rational degeneration, integral cubes and finite-field tensor transport.
 <!-- tensor-proof-complexity-restriction-and-isomorphism:end -->
+
+
+<!-- manin-ganz-projective-morphisms:start -->
+- [Manin–Ganz · Projective morphisms, iteration and isomorphism](ManinGanzProjectiveMorphisms/README.md). Research drafts on nonconstant maps, iterated endomorphisms, retractions, graph avoidance and isomorphism of split projective bundles.
+<!-- manin-ganz-projective-morphisms:end -->
