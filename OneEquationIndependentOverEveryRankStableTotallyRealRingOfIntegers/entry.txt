@@ -1,0 +1,1 @@
+- [OneEquationIndependentOverEveryRankStableTotallyRealRingOfIntegers](OneEquationIndependentOverEveryRankStableTotallyRealRingOfIntegers/) — One reduction and one independent zero-free equation valid simultaneously over the rings of integers of all totally real algebraic fields over which a fixed rank-positive elliptic curve gains no rank, finite and infinite degree.

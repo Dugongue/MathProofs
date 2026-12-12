@@ -3542,3 +3542,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- rings-of-integers-of-totally-real-algebraic-fields-attain-the-existential-top-in-every-degree-above-zero-jump:start -->
 - [RingsOfIntegersOfTotallyRealAlgebraicFieldsAttainTheExistentialTopInEveryDegreeAboveZeroJump](RingsOfIntegersOfTotallyRealAlgebraicFieldsAttainTheExistentialTopInEveryDegreeAboveZeroJump/) — For every D above the halting set, a diophantine-stable totally real tower L_D with Root(L_D) of degree D and HTP(O_{L_D}) of degree D' (prenex shift 0, Manin bilinear problem at D'); also degree 0 via Q(zeta_{p^inf})^+.
 <!-- rings-of-integers-of-totally-real-algebraic-fields-attain-the-existential-top-in-every-degree-above-zero-jump:end -->
+
+
+<!-- one-equation-independent-over-every-rank-stable-totally-real-ring-of-integers:start -->
+- [OneEquationIndependentOverEveryRankStableTotallyRealRingOfIntegers](OneEquationIndependentOverEveryRankStableTotallyRealRingOfIntegers/) — One reduction and one independent zero-free equation valid simultaneously over the rings of integers of all totally real algebraic fields over which a fixed rank-positive elliptic curve gains no rank, finite and infinite degree.
+<!-- one-equation-independent-over-every-rank-stable-totally-real-ring-of-integers:end -->

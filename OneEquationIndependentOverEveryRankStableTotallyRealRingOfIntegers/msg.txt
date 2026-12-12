@@ -1,0 +1,7 @@
+Add OneEquationIndependentOverEveryRankStableTotallyRealRingOfIntegers: one independent equation across a whole class of rings
+
+Mazur-Rubin-Shlapentokh uniform definition + Sun-Xie + Davis diagonal: one reduction
+and one zero-free P_T, unrefutable in T, for O_L over every totally real L with
+E(L)/E(Q) torsion (unbounded and infinite degree); ZFC-provable <-> notCon(T) form.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
