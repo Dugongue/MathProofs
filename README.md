@@ -4512,3 +4512,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- stability-extension-universality-20261212:start -->
 - [Stability, extension and universality](StabilityExtensionAndUniversality/README.md) — Five written arguments on Σ⁰₂-complete Lyapunov stability, Hilbert-to-ℓ₁ extension with loss below 1.795, Busy Beaver growth in rank-three completion, real line rulings and conditional bounded counting.
 <!-- stability-extension-universality-20261212:end -->
+
+
+<!-- special-linear-tensor-transport-geometry:start -->
+- [Projective correspondences for tensor determinants](SpecialLinearTensorTransport/Geometry.md) — Combining several Frobenius shifts reduces simultaneous determinant recovery to ordinary TI on a class with two-dimensional label factors. Informal proof over fixed finite fields. The unrestricted reduction remains open.
+<!-- special-linear-tensor-transport-geometry:end -->
