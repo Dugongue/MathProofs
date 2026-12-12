@@ -4422,3 +4422,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- manin-ganz-universal-isomorphism:start -->
 - [Manin–Ganz · Universal equivalence relations in affine isomorphism](ManinGanzUniversalIsomorphism/README.md). A proposed answer to the final part of Ganz’s Question 9.15 on pairwise classification in fixed dimension.
 <!-- manin-ganz-universal-isomorphism:end -->
+
+
+<!-- manin-ganz-arithmetic-loci:start -->
+- [Manin–Ganz · Arithmetic loci in geometry and topology](ManinGanzArithmeticLoci/README.md). Rank-two automorphisms, elliptic curves with trivial normal bundle, torus retracts of nilmanifolds and chains of polarized isomorphisms.
+<!-- manin-ganz-arithmetic-loci:end -->
