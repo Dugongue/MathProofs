@@ -4927,3 +4927,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- proof-optimalassociatordenominators:start -->
 - [Optimal denominators of rational associators](OptimalAssociatorDenominators/README.md) — An even associator attains the compulsory denominators simultaneously. Numerical Hoffman and confluence inputs give a conditional integral retraction for multiple zeta values. Written proof.
 <!-- proof-optimalassociatordenominators:end -->
+
+
+<!-- proof-monadictheoryofpadiclinearorbitwords:start -->
+- [Monadic theory of p-adic linear orbit words](MonadicTheoryOfPadicLinearOrbitWords/README.md) — Assuming effective Vojta and p-adic Schanuel, decide monadic second-order properties of simultaneous recurrence observations including finite prefixes and test ultimate periodicity. Written proof.
+<!-- proof-monadictheoryofpadiclinearorbitwords:end -->
