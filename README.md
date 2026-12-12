@@ -5242,3 +5242,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- fixed-group-mark-kernels-and-manin-extensions:start -->
 [Fixed Group Mark Kernels and Manin Extensions](FixedGroupMarkKernelsAndManinExtensions/README.md) gives an informal, unconditional fixed finite group theorem: the exact least equal degree is an integral mark-kernel minimum, with a Möbius and maximal-normal-quotient lower bound and an explicit Whitehead-product extension realization; effective labelled-prime supply is conditional on the cited Dedekind ERH input, and no Lean verification is claimed.
 <!-- fixed-group-mark-kernels-and-manin-extensions:end -->
+
+
+<!-- higher-power-marked-sphere-extensions:start -->
+[Higher Power Marks for Sphere Extensions](HigherPowerMarkedSphereExtensions/README.md) gives an informal, \(abc\)-conditional effective classification for full-rank affine sphere-extension markings by \(q\)-full integers for every fixed \(q\ge3\), with exact relative homotopy multiplicity \(L^r\); under the same conditional input, decision is NP-complete and degree-vector counting is #P-complete, already for one linear top-cell equation and the fixed shift \(2^q-1\), while the topological reduction and hardness are unconditional.
+<!-- higher-power-marked-sphere-extensions:end -->
