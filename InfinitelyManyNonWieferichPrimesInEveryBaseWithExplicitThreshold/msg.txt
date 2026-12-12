@@ -1,0 +1,9 @@
+Add InfinitelyManyNonWieferichPrimesInEveryBaseWithExplicitThreshold: explicit non-Wieferich counts in every base
+
+Silverman's abc theorem made explicit under the 41 statements of Alpöge et al.
+(Dec 2026): a primitive non-Wieferich prime of order n for every n >= N(a) with
+phi(n) >= n/4, a count of at least floor(log_a x)/4 for x >= a^(4N(a)), powerful
+parts of 2^n - 1 and Fermat numbers bounded by N^(2/(k+1)), the Euclid-number
+obstruction, and a reduction for composite c with 2^(c-1) = 1 mod c^2.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

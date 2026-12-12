@@ -3902,3 +3902,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- motivic-spectra-are-logarithmic-consequences-index:start -->
 - [MotivicSpectraAreLogarithmicConsequencesIndex](MotivicSpectraAreLogarithmicConsequencesIndex/) — Index of seven packages deriving consequences of Park's equivalence MS = logSH: A¹-locality of dualizables, splitting off SH, log cohomology as A¹-colocalization, index detection, toric classes.
 <!-- motivic-spectra-are-logarithmic-consequences-index:end -->
+
+
+<!-- infinitely-many-non-wieferich-primes-in-every-base-with-explicit-threshold:start -->
+- [InfinitelyManyNonWieferichPrimesInEveryBaseWithExplicitThreshold](InfinitelyManyNonWieferichPrimesInEveryBaseWithExplicitThreshold/) — With the abc inequality of Alpöge et al. (Dec 2026) as a theorem: for every base a ≥ 2 at least ⌊log_a x⌋/4 non-Wieferich primes up to x once x ≥ a^(4N(a)), each with prescribed order; Mersenne and Fermat numbers are squarefree up to a factor N^o(1); Euclid numbers are out of reach of the method.
+<!-- infinitely-many-non-wieferich-primes-in-every-base-with-explicit-threshold:end -->
