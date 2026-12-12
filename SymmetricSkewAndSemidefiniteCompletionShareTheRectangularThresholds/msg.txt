@@ -1,0 +1,1 @@
+Add SymmetricSkewAndSemidefiniteCompletionShareTheRectangularThresholds: symmetric/PSD rank 3 and skew rank 4 universal over Z, rank 2 over Q

@@ -4152,3 +4152,8 @@ FixedTargetDegreeSetsAreClosedUnderSelfDegreesAndAreSubgroupsForTori: degree set
 <!-- integer-entry-completion-collapses-along-retractions:start -->
 IntegerEntryCompletionCollapsesAlongRetractions: integer-entry completion over F_q[t], F_q[t,1/t], Z[t] equals completion over the retract; refutes the rank-two unit law for global fields and corrects three earlier table cells
 <!-- integer-entry-completion-collapses-along-retractions:end -->
+
+
+<!-- symmetric-skew-and-semidefinite-completion-share-the-rectangular-thresholds:start -->
+SymmetricSkewAndSemidefiniteCompletionShareTheRectangularThresholds: bipartite symmetrisation transfers rank thresholds and fixed universal patterns to symmetric, PSD, Gram and skew completion over Z, Q, R
+<!-- symmetric-skew-and-semidefinite-completion-share-the-rectangular-thresholds:end -->

@@ -1,0 +1,1 @@
+SymmetricSkewAndSemidefiniteCompletionShareTheRectangularThresholds: bipartite symmetrisation transfers rank thresholds and fixed universal patterns to symmetric, PSD, Gram and skew completion over Z, Q, R
