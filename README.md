@@ -5776,3 +5776,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- special-linear-tensor-transport-completion:start -->
 - [From a hidden spanning union of orbits to the full group](SpecialLinearTensorTransport/Completion.md) — Deterministic recovery of generators, witnesses and counts with ordinary TI decisions even with arbitrary extra vectors on the lists. Informal proof over fixed finite fields. The unrestricted reduction remains open.
 <!-- special-linear-tensor-transport-completion:end -->
+
+
+<!-- special-linear-tensor-transport-modular:start -->
+- [A modular obstruction to invertible exterior and symmetric flattenings](SpecialLinearTensorTransport/Modular.md) — Exponentially large output forced by independently lifting alternating groups, even for nonunique lifts. Applies to both first multiplication tests in characteristic two. Informal proof over fixed finite fields. The unrestricted reduction remains open.
+<!-- special-linear-tensor-transport-modular:end -->
