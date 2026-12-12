@@ -5926,3 +5926,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- tensor-geometry-arithmeticmonomial:start -->
 - [A precision threshold for monomial copying on a binary triangle](Mathproof/TensorGeometry/ArithmeticMonomial.lean). Suppose each local output row reads one pair of wire bits with an integral weight, and the whole tensor is divided by $D>0$. For copying three labels with corrections by multiples of $q>1$, Lean proves the minimum squared error is zero if $q\mid D^2$ and $1/D^2$ otherwise.
 <!-- tensor-geometry-arithmeticmonomial:end -->
+
+
+<!-- the-exact-size-of-coset-block-decompositions:start -->
+- [Optimal decompositions on coset pairs](CosetTensor/CosetTensor.lean). Let $H$ be an abelian subgroup of a finite group $G$ and let the field contain a primitive root of unity of order equal to the exponent of $H$. On each pair of cosets, exactly $|H|$ fixed products of scalar functions are needed to span every output $f(xy)$. Combining the blocks gives $|G|^2/|H|$ products without requiring normality. The lower bound applies to separate blocks. This Lean proof develops the [group tensor construction](https://github.com/kolinhuang0427/open-math-results/tree/313fcff443d5470f67193aefae7e4f8baecf1ca0/targets/alexeev-1102.0072-nonabelian-grouptensor).
+<!-- the-exact-size-of-coset-block-decompositions:end -->
