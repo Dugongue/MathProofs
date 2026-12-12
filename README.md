@@ -6711,3 +6711,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- tensor-methods-5-20261212:start -->
 - [Two unipotent generators, entropy lattices, rank-one lists and crossing exponents](TensorMethodsIntegerOrbits/README.md). A two-generator orbit encodes integer bilinear constraints. Companion results classify entropy shifts and rank-one lists, and derive a conditional PP-complete threshold. Informal proofs with dependencies stated separately.
 <!-- tensor-methods-5-20261212:end -->
+
+
+<!-- tensor-methods-6-20261212:start -->
+- [Negative corner entries of two zero-one matrices and rank gaps on tensor orbits](TensorMethodsCorner/README.md). For each computably enumerable set of positive integers, a pair of generators realizes exactly its negatives among the negative upper right entries of group elements. Includes a guide to six collections. Informal proofs with dependencies stated separately.
+<!-- tensor-methods-6-20261212:end -->
