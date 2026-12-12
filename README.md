@@ -5751,3 +5751,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- tensor-geometry-mirroredpaths:start -->
 - [A matching midpoint rate for mirrored sums of paths](Mathproof/TensorGeometry/MirroredPaths.lean). For wire dimensions $(a_i,b_i)$ indexed by $I$, set $P=\sum_i\sqrt{a_i b_i}$. In the expansion of $n$ copies paired with $n$ reflected copies, Lean proves the optimal shared-label size lies between $P^{2n}/(n+1)^{|I|}$ and $P^{2n}$. Equal letter counts give the lower estimate.
 <!-- tensor-geometry-mirroredpaths:end -->
+
+
+<!-- special-linear-tensor-transport-expand:start -->
+- [Logarithmic contraction ranks and extraction by projections](SpecialLinearTensorTransport/Expand.md) — Sampling low-rank interactions and recovering hidden random cubes by three simultaneous probes. Informal proof over fixed finite fields. The unrestricted reduction remains open.
+<!-- special-linear-tensor-transport-expand:end -->
