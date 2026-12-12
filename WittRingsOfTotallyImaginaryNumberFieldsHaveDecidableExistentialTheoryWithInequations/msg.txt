@@ -1,0 +1,5 @@
+Add WittRingsOfTotallyImaginaryNumberFieldsHaveDecidableExistentialTheoryWithInequations: ExTh(W(K)) decidable, K totally imaginary
+
+Inequations split by (parity, discriminant, Clifford) coordinates; Clifford inequations with free I^2-part are always satisfiable (Neumann covering, Br_2 infinite); the rest are local witnesses (odd-exponent auxiliary prime, S-place, or vertex symbol value) in the finite configurations of the Diophantine package; pumping keeps one witness per inequation, multiplicity <= R'+2. Flip: decidable iff K totally imaginary.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

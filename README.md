@@ -3792,3 +3792,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- skew-hermitian-quaternionic-unitary-groups-have-undecidable-existential-theory-over-every-number-field:start -->
 - [SkewHermitianQuaternionicUnitaryGroupsHaveUndecidableExistentialTheoryOverEveryNumberField](SkewHermitianQuaternionicUnitaryGroupsHaveUndecidableExistentialTheoryOverEveryNumberField/) — For every skew-hermitian form of rank >= 2 over a quaternion algebra over every number field K, SU(h)(K) has Sigma^0_1-complete existential theory (rank 1 is decidable), closing the type-D classical row; also every degree-4 orthogonal involution.
 <!-- skew-hermitian-quaternionic-unitary-groups-have-undecidable-existential-theory-over-every-number-field:end -->
+
+
+<!-- witt-rings-of-totally-imaginary-number-fields-have-decidable-existential-theory-with-inequations:start -->
+- [WittRingsOfTotallyImaginaryNumberFieldsHaveDecidableExistentialTheoryWithInequations](WittRingsOfTotallyImaginaryNumberFieldsHaveDecidableExistentialTheoryWithInequations/) — The full existential theory (equations and inequations) of W(K) is decidable for every totally imaginary number field K: free Clifford parts are handled by Neumann covering, and the remaining inequations are local witnesses in finite configurations.
+<!-- witt-rings-of-totally-imaginary-number-fields-have-decidable-existential-theory-with-inequations:end -->
