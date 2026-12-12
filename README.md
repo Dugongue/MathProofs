@@ -4832,3 +4832,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- manin-powerful-degrees:start -->
 - [One or two marked degrees in sphere retraction](ManinPowerfulDegrees/README.md) — One 3-full degree per unknown permits halting-complete extension. Adding a shifted 3-full degree gives NP-completeness and #P-complete degree counting even for a single linear attachment, conditional on the December OpenAI abc bound. Informal proof.
 <!-- manin-powerful-degrees:end -->
+
+
+<!-- proof-dividedpowersofmultiplezetavalues:start -->
+- [The divided power algebra of multiple zeta values at two](DividedPowersOfMultipleZetaValues/README.md) — Under the numerical Hoffman basis and confluence inputs, determine the exact powers of two dividing ordinary zeta monomials in the full multiple zeta lattice. Written proof.
+<!-- proof-dividedpowersofmultiplezetavalues:end -->
