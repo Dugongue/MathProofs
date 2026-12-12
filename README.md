@@ -5442,3 +5442,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- proof-computableconstantsformovingmarkedcurves:start -->
 - [Computable constants for moving marked curves](ComputableConstantsForMovingMarkedCurves/README.md) — Under effective truncated Vojta, moving binary forms and marked curves admit computable error constants with coefficient one on the logarithmic root discriminant. Conditional written proof.
 <!-- proof-computableconstantsformovingmarkedcurves:end -->
+
+
+<!-- proof-recoveringconsecutivetermsfromanunorderedrecurrencerange:start -->
+- [Recovering consecutive blocks from an unordered recurrence range](RecoveringConsecutiveTermsFromAnUnorderedRecurrenceRange/README.md) — An unconditional effective existential reconstruction by additive equations and disequalities, with a conditional comparison for simple ranges. Written proof.
+<!-- proof-recoveringconsecutivetermsfromanunorderedrecurrencerange:end -->
