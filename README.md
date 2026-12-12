@@ -4392,3 +4392,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- matrix-multiplication-unit-targets-and-tensor-isomorphism:start -->
 - [Matrix multiplication, unit targets and tensor isomorphism](MatrixMultiplicationUnitTargetsAndTensorIsomorphism/README.md). Six research drafts cover fixed-target restriction, rational curve subrank, integral tensors with two binary sides, linear proof degree, finite-field transport and integral cubes.
 <!-- matrix-multiplication-unit-targets-and-tensor-isomorphism:end -->
+
+
+<!-- manin-ganz-morphism-diagrams:start -->
+- [Manin–Ganz · Which patterns of morphisms can occur?](ManinGanzMorphismDiagrams/README.md). Five research drafts on universal projective families, quasi-projective dominance, diagram complexity, surface retractions and infinite towers.
+<!-- manin-ganz-morphism-diagrams:end -->
