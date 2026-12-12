@@ -6592,3 +6592,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- special-linear-tensor-transport-adaptive:start -->
 - [Simultaneous bounds for singular kernel walks](SpecialLinearTensorTransport/Adaptive.md) — Control singular-label tree sizes on all subspaces of linear dimension, with no corresponding claim for nonsingular labels. Informal proof over fixed finite fields. The unrestricted reduction remains open.
 <!-- special-linear-tensor-transport-adaptive:end -->
+
+
+<!-- special-linear-tensor-transport-pointedloss:start -->
+- [Deterministic certification after adversarial rebasing](SpecialLinearTensorTransport/PointedLoss.md) — Allow the source basis and target to be chosen after sampling, with an extra term of order the square root of n in the deterministic expected time exponent. Informal proof over fixed finite fields. The unrestricted reduction remains open.
+<!-- special-linear-tensor-transport-pointedloss:end -->
