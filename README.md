@@ -4197,3 +4197,8 @@ TwistSpectraAreUniversalOverEveryNumberFieldForEveryKummerExponent: one fixed sm
 <!-- one-fixed-partial-matrix-and-tensor-are-universal-over-number-rings:start -->
 OneFixedPartialMatrixAndTensorAreUniversalOverNumberRings: one fixed partial matrix (rank 3) and one fixed partial 3-tensor (rank 2), two marked entries, realise every c.e. set over Z, Z[t], O_K, Q, Z[1/m], and O_{K,S} under abc; per-ring threshold table
 <!-- one-fixed-partial-matrix-and-tensor-are-universal-over-number-rings:end -->
+
+
+<!-- one-fixed-pattern-is-universal-over-every-subring-of-anumber-field-at-once-but-not-along-towers-to-the-algebraic-numbers:start -->
+OneFixedPatternIsUniversalOverEverySubringOfANumberFieldAtOnceButNotAlongTowersToTheAlgebraicNumbers: for each number field K one bilinear pattern and one rank-3 partial matrix realise every c.e. set over every subring of K simultaneously; along any tower to the algebraic or real algebraic numbers exact universality of a fixed pattern holds on a finite interval only
+<!-- one-fixed-pattern-is-universal-over-every-subring-of-anumber-field-at-once-but-not-along-towers-to-the-algebraic-numbers:end -->

@@ -1,0 +1,1 @@
+Add OneFixedPatternIsUniversalOverEverySubringOfANumberFieldAtOnceButNotAlongTowersToTheAlgebraicNumbers: subring-uniform fixed objects and the tower obstruction

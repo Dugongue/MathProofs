@@ -1,0 +1,1 @@
+OneFixedPatternIsUniversalOverEverySubringOfANumberFieldAtOnceButNotAlongTowersToTheAlgebraicNumbers: for each number field K one bilinear pattern and one rank-3 partial matrix realise every c.e. set over every subring of K simultaneously; along any tower to the algebraic or real algebraic numbers exact universality of a fixed pattern holds on a finite interval only
