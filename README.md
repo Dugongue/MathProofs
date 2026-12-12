@@ -4557,3 +4557,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- special-linear-tensor-transport-quotient:start -->
 - [Tensor determinants with one covered mode](SpecialLinearTensorTransport/Quotient.md) — A permutation quotient with solvable kernel suffices on one mode. There is also a randomized version for specified simple factors. Informal proof over fixed finite fields. The unrestricted reduction remains open.
 <!-- special-linear-tensor-transport-quotient:end -->
+
+
+<!-- proof-isogenycoincidencesonmovingplanecurves:start -->
+- [Listing isogeny coincidences on moving plane curves](IsogenyCoincidencesOnMovingPlaneCurves/README.md) — Conditional on the stated family 383 results, list rational isogeny pairs in polynomial time at fixed degree and obtain a uniform finite set for algebraic triples under the stated projection hypotheses. Written proof.
+<!-- proof-isogenycoincidencesonmovingplanecurves:end -->
