@@ -6754,3 +6754,10 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- tensor-methods-8-20261212:start -->
 - [One negative entry and universal matrix products](TensorMethodsR8/README.md). One negative generator entry suffices for positive-word universality. Other results cover sparse tensor actions of orders two and three, near-uniform entropy and binary intertwiner decoding. Informal proofs with dependencies stated separately.
 <!-- tensor-methods-8-20261212:end -->
+
+
+<!-- rankcoversparse:start -->
+### Deterministic communication from the number of distinct intersections
+
+[Mathematical proof](Informal/IntersectionPatterns.md) · A protocol recovers an intersection with N possible values using at most half the squared binary logarithm of N plus a logarithmic term. For signed matrix factorizations it gives a quadratic dependence on overlap. The unrestricted log-rank problem remains open.
+<!-- rankcoversparse:end -->
