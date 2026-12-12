@@ -1,0 +1,6 @@
+Add H10EveryNumberFieldOpenProblemsAfterSevenRounds: ranked open problems with barriers and missing inputs
+
+Fifteen open items (genus-one hub, n_K+1, Sylow fields, X(K) density, infinite fields,
+tau, groups, BLIN_2 remnant) with barrier and removing input; small equivalences for Z in L.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

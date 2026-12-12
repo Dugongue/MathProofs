@@ -1,0 +1,1 @@
+- [H10EveryNumberFieldOpenProblemsAfterSevenRounds](H10EveryNumberFieldOpenProblemsAfterSevenRounds/) — State of the programme after seven rounds: fifteen open items ranked by importance and tractability, each with its precise barrier and the input that would remove it; ℤ Diophantine in an infinite algebraic field reduced to a tower-uniform definition of rings of integers.
