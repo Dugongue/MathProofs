@@ -5257,3 +5257,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- proof-twointegerindiceswithchangingcoefficientforms:start -->
 - [Two integer indices with changing coefficient forms](TwoIntegerIndicesWithChangingCoefficientForms/README.md) — Decide Boolean combinations of Presburger conditions, polynomial equations and exponential equalities with one affine coefficient variable per equality. Written proof conditional on effective truncated Vojta.
 <!-- proof-twointegerindiceswithchangingcoefficientforms:end -->
+
+
+<!-- proof-totallypadicfieldsandalgebraicisogenyorbits:start -->
+- [Totally p-adic fields and algebraic isogeny orbits](TotallyPadicFieldsAndAlgebraicIsogenyOrbits/README.md) — Effective relative degree cutoffs for CM and locally embeddable anchors, with joint decidability under effective mixed Zilber–Pink. Written proof.
+<!-- proof-totallypadicfieldsandalgebraicisogenyorbits:end -->
