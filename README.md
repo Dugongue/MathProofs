@@ -4902,3 +4902,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- proof-exactvisitfrequenciesforpadiclineardynamics:start -->
 - [Exact visit frequencies for p-adic linear dynamics](ExactVisitFrequenciesForPadicLinearDynamics/README.md) — At unit rank at most one, compute all simultaneous frequency vectors and optimize polynomial objectives. Every starting point has logarithmic discrepancy. Written proof.
 <!-- proof-exactvisitfrequenciesforpadiclineardynamics:end -->
+
+
+<!-- special-linear-tensor-transport-localranks:start -->
+- [Unbounded slice rank from locally bounded matrix ranks](SpecialLinearTensorTransport/LocalRanks.md) — Intrinsic families of low rank label subspaces give a reduction even at linear analytic rank. Informal proof over fixed finite fields. The unrestricted reduction remains open.
+<!-- special-linear-tensor-transport-localranks:end -->
