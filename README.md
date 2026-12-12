@@ -6790,3 +6790,10 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- tensor-methods-11-20261212:start -->
 - [Integer partial matrix completion at width two is NP-complete](TensorMethodsR11/README.md). An answer to question 9 of The decidability frontier of Diophantine problems, version 1. Compressing slope gaps gives polynomial bit witnesses. Hardness holds even for a perfect matching of ones and paths of zeros on planar subcubic supports of arbitrary fixed girth. Other notes cover diagonal sections over rings, entropy values and reversible Markov chains. Informal proofs with dependencies stated separately.
 <!-- tensor-methods-11-20261212:end -->
+
+
+<!-- cubicfourierbases:start -->
+### Four cubic Fourier bases in dimension twelve admit no unbiased vector
+
+[Mathematical proof](Informal/CubicFourierBases.md) · A classification of cube-root twists of order-twelve abelian Fourier matrices gives 864 labeled phase functions and an exact maximum of four bases in this family. Every unit vector misses uniformity by at least 2^(-56) in some outcome. This restriction does not address the general maximum.
+<!-- cubicfourierbases:end -->
