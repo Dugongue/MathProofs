@@ -5042,3 +5042,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- special-linear-tensor-transport-algebra:start -->
 - [One extra matrix next to a split simple algebra](SpecialLinearTensorTransport/Algebra.md) — One square-zero addition retains the full special linear problem by character tests even at maximal slice rank. Small deletions admit a reduction to ordinary TI. Informal proof over fixed finite fields. The unrestricted reduction remains open.
 <!-- special-linear-tensor-transport-algebra:end -->
+
+
+<!-- proof-stableprojectivesoverintegralmultiplezetavalues:start -->
+- [Stable projectives over the integral multiple zeta algebra](StableProjectivesOverIntegralMultipleZetaValues/README.md) — Under the numerical Hoffman and confluence assumptions, rank and determinant classify stable projectives, giving the entire K-zero ring through its square-zero Picard ideal. Written proof.
+<!-- proof-stableprojectivesoverintegralmultiplezetavalues:end -->
