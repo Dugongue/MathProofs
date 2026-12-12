@@ -6525,3 +6525,10 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- special-linear-tensor-transport-certifiedtape:start -->
 - [Certifying the stabilizer in expected birthday time](SpecialLinearTensorTransport/CertifiedTape.md) — Always-correct deterministic comparison of independent uniform cubes and arbitrary targets in expected q to the n/2 times polynomial time, with no oracle and all determinant counts. Informal proof over fixed finite fields. The unrestricted reduction remains open.
 <!-- special-linear-tensor-transport-certifiedtape:end -->
+
+
+<!-- matchingsynthesismatrix:start -->
+### From group tensors to matrix multiplication
+
+[Lean proof](Mathproof/MatchingSynthesisMatrix.lean) · For an extension of a finite group by an elementary abelian p-group, consider a polynomial degeneration of its multiplication tensor to b copies of square matrix multiplication of side q in characteristic p. At every power k the proof combines the group bound with a diagonal of size bᵏ(2n + 1) times the Roth number of n whenever 2n + 1 ≤ qᵏ.
+<!-- matchingsynthesismatrix:end -->
