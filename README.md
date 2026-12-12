@@ -3737,3 +3737,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- anisotropic-unitary-groups-and-norm-one-groups-of-even-degree-division-algebras-have-undecidable-existential-theory-over-every-number-field:start -->
 - [AnisotropicUnitaryGroupsAndNormOneGroupsOfEvenDegreeDivisionAlgebrasHaveUndecidableExistentialTheoryOverEveryNumberField](AnisotropicUnitaryGroupsAndNormOneGroupsOfEvenDegreeDivisionAlgebrasHaveUndecidableExistentialTheoryOverEveryNumberField/) — A quaternion sandwich lemma makes the existential theory Sigma^0_1-complete for SL_1(D) and D^x with D of even degree, for U(h) and SU(h) of every anisotropic hermitian form over a quadratic extension, and for quaternionic unitary groups, over every number field; odd degree stays open.
 <!-- anisotropic-unitary-groups-and-norm-one-groups-of-even-degree-division-algebras-have-undecidable-existential-theory-over-every-number-field:end -->
+
+
+<!-- witt-rings-of-totally-imaginary-number-fields-have-decidable-diophantine-problem:start -->
+- [WittRingsOfTotallyImaginaryNumberFieldsHaveDecidableDiophantineProblem](WittRingsOfTotallyImaginaryNumberFieldsHaveDecidableDiophantineProblem/) — For every totally imaginary number field K the Diophantine problem of the Witt ring W(K) is decidable (finite configurations of auxiliary primes, reciprocity bits, pumping lemma), so D(W(K)) is undecidable exactly when K has a real place.
+<!-- witt-rings-of-totally-imaginary-number-fields-have-decidable-diophantine-problem:end -->

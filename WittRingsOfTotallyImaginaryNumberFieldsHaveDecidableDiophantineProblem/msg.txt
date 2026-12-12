@@ -1,0 +1,5 @@
+Add WittRingsOfTotallyImaginaryNumberFieldsHaveDecidableDiophantineProblem: D(W(K)) decidable iff K totally imaginary
+
+I^3 = 0 reduces D(W(K)) to Hilbert-symbol systems in Br_2(K). A solution is encoded by a finite configuration (S-unit parts, labelled auxiliary primes, Legendre bits); reciprocity is a linear constraint on bits, local conditions at auxiliary primes are F_2-linear, Chebotarev realises every admissible configuration (S-units maximal isotropic), and a pumping lemma bounds label multiplicities by 2. Decidable; with the real-place package, D(W(K)) is undecidable exactly when K has a real place.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
