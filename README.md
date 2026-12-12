@@ -3862,3 +3862,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- the-genus-one-layer-is-one-turing-degree-per-number-field-and-grows-with-the-field:start -->
 - [TheGenusOneLayerIsOneTuringDegreePerNumberFieldAndGrowsWithTheField](TheGenusOneLayerIsOneTuringDegreePerNumberFieldAndGrowsWithTheField/) — Over every number field, ranks, genus-one points, curves, two-unknown equations, three-left-unknown bilinear systems and general-type surfaces share one c.e. Turing degree, which is monotone under field inclusion (trace argument) and bounded by abelian-variety ranks over Q.
 <!-- the-genus-one-layer-is-one-turing-degree-per-number-field-and-grows-with-the-field:end -->
+
+
+<!-- the-genus-one-layer-is-decidable-over-anumber-field-unless-infinitely-many-curves-have-infinite-sha-at-every-prime:start -->
+- [TheGenusOneLayerIsDecidableOverANumberFieldUnlessInfinitelyManyCurvesHaveInfiniteShaAtEveryPrime](TheGenusOneLayerIsDecidableOverANumberFieldUnlessInfinitelyManyCurvesHaveInfiniteShaAtEveryPrime/) — Over every number field one algorithm computes elliptic ranks except on curves with infinite Sha at every prime, so undecidability of the genus-one layer (BLIN_3, curves, general-type surfaces) forces infinitely many such isogeny classes over every larger field.
+<!-- the-genus-one-layer-is-decidable-over-anumber-field-unless-infinitely-many-curves-have-infinite-sha-at-every-prime:end -->

@@ -1,0 +1,7 @@
+Add TheGenusOneLayerIsDecidableOverANumberFieldUnlessInfinitelyManyCurvesHaveInfiniteShaAtEveryPrime: genus-one undecidability needs infinite Sha everywhere
+
+Exact failure set B_K (Sha[p^inf] infinite for all p) of a uniform rank algorithm;
+undecidability => B_L infinite mod isogeny for every L containing K; barrier for
+BLIN_3, curves, general-type surfaces, d(K)=1; quoted decided regions.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
