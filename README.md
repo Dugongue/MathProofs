@@ -6821,3 +6821,10 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 
 [Mathematical proof](Informal/MycielskiGrowth.md) · A matching argument proves strict growth for polynomial graph families and examples with rational capacities of unbounded denominator.
 <!-- mycielskigrowth:end -->
+
+
+<!-- integralfunctionrings:start -->
+### Hilbert's tenth problem over subrings of continuous functions in two complex variables
+
+[Mathematical proof](Informal/IntegralFunctionRings.md) · An integral elliptic-curve construction for finite systems with named coordinates, with a single-equation corollary for entire functions.
+<!-- integralfunctionrings:end -->
