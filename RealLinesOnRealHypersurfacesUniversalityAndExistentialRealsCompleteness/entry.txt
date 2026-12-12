@@ -1,0 +1,1 @@
+RealLinesOnRealHypersurfacesUniversalityAndExistentialRealsCompleteness: real lines on real hypersurfaces; every compact manifold is a space of real lines of a smooth hypersurface, odd degree <= 2N-3 forces a real line, and deciding a real line is in P for d=2 and odd d but existential-reals complete for every even d >= 4

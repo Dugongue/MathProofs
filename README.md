@@ -4122,3 +4122,8 @@ ExtremalGenusHilbertSchemesOfCurvesOnSmoothHypersurfacesAreIndependent: only the
 <!-- line-scheme-universality-over-finite-fields:start -->
 LineSchemeUniversalityOverFiniteFields: Every projective scheme over F_q is the scheme of lines of a smooth hypersurface (and smooth complete intersections) over F_q, via a coefficient-window sieve plus Wutz-Bertini; prescribed good reduction over Dedekind bases; no smooth models over Spec Z in dimension <= 3.
 <!-- line-scheme-universality-over-finite-fields:end -->
+
+
+<!-- real-lines-on-real-hypersurfaces-universality-and-existential-reals-completeness:start -->
+RealLinesOnRealHypersurfacesUniversalityAndExistentialRealsCompleteness: real lines on real hypersurfaces; every compact manifold is a space of real lines of a smooth hypersurface, odd degree <= 2N-3 forces a real line, and deciding a real line is in P for d=2 and odd d but existential-reals complete for every even d >= 4
+<!-- real-lines-on-real-hypersurfaces-universality-and-existential-reals-completeness:end -->

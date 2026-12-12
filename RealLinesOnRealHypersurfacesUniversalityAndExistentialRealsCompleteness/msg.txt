@@ -1,0 +1,1 @@
+Add RealLinesOnRealHypersurfacesUniversalityAndExistentialRealsCompleteness: real-line detection is existential-reals complete exactly in even degree >= 4
