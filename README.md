@@ -6186,3 +6186,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- tensor-geometry-networkcover:start -->
 - [When coordinate packing reaches the triangle block bound](Mathproof/TensorGeometry/NetworkCover.lean). Lean bounds arbitrary linear extraction from triangle blocks by $\sum_i\min(a_i b_i,b_i c_i,c_i a_i)$. Blockwise coordinate packing reaches this bound exactly when each block has a side at least the product of its other sides.
 <!-- tensor-geometry-networkcover:end -->
+
+
+<!-- special-linear-tensor-transport-parity:start -->
+- [Removing the parity conditions by a cubic partial trace](SpecialLinearTensorTransport/Parity.md) — All fixed fields and parities in the independent-entry rectangular regimes, via generation of a full matrix algebra from one partial trace. Informal proof over fixed finite fields. The unrestricted reduction remains open.
+<!-- special-linear-tensor-transport-parity:end -->
