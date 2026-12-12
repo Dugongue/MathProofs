@@ -4477,3 +4477,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- fixed-forms-widths-measurements:start -->
 - [Fixed-field forms, arbitrary tensor widths and quantum measurements](FixedFormsWidthsAndMeasurements/README.md). Research drafts on deterministic square-root exponents, wide matrix spaces, joint measurements and adaptive linear queries.
 <!-- fixed-forms-widths-measurements:end -->
+
+
+<!-- tensor-thresholds-and-search:start -->
+- [Exact tensor and form search and two measurement thresholds](TensorThresholdsAndSearch/README.md). Research drafts on deterministic mean-time comparison, hidden shift success probabilities and adaptive low-rank queries.
+<!-- tensor-thresholds-and-search:end -->
