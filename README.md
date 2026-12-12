@@ -4842,3 +4842,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- one-incidence-on-universal-lines:start -->
 [One incidence condition on a universal family of lines](OneIncidenceOnUniversalLines/README.md) realizes binary-form evaluations by one codimension-two linear space on a smooth hypersurface. Assuming the effective truncated Vojta inequality on the projective line, more than $2n$ distinct marks control the Plücker height of every disjoint line of bounded degree by its field discriminant and primes of contact. Explicit pencils show the threshold is sharp and attain the limiting coefficient when $n$ divides the number of distinct marks and all marks are simple. Informal proof.
 <!-- one-incidence-on-universal-lines:end -->
+
+
+<!-- special-linear-tensor-transport-singlerelation:start -->
+- [A single relation for special linear tensor comparison](SpecialLinearTensorTransport/SingleRelation.md) — A constant number of special linear comparisons of multiplication modulo one homogeneous relation suffices for the full special linear problem. Informal proof over fixed finite fields. The unrestricted reduction remains open.
+<!-- special-linear-tensor-transport-singlerelation:end -->
