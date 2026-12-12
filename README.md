@@ -4892,3 +4892,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- proof-logarithmicweightzetacircuitidentity:start -->
 - [Polynomial identity testing with logarithmic-weight zeta values](LogarithmicWeightZetaCircuitIdentity/README.md) — Assuming the Hoffman basis and confluence results, equality of monotone circuits with multiple zeta constants of logarithmic weight is equivalent to polynomial identity testing. Written proof.
 <!-- proof-logarithmicweightzetacircuitidentity:end -->
+
+
+<!-- period-fields-on-lines:start -->
+[Full elliptic period fields on lines](PeriodFieldsOnLines/README.md) computes the exact complex closure of algebraic line configurations with bounded transcendence degree of the joint full elliptic period matrices. The proof uses rational Möbius transformations to impose simultaneous isogenies. Conditional on the period and effective modular Zilber–Pink assertions, with an example requiring only the former. Informal proof.
+<!-- period-fields-on-lines:end -->
