@@ -5637,3 +5637,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- tensor-geometry-extremalwords:start -->
 - [A sharp bound for private two-symbol boxes](Mathproof/TensorGeometry/ExtremalWords.lean). For words of length $n$ over $q$ symbols, suppose each word lies in a product of two-element lists containing no other family member. Signed tensor factors give the exact maximum $(q-1)^n$. Lean checks the bound and construction.
 <!-- tensor-geometry-extremalwords:end -->
+
+
+<!-- tensor-geometry-networkrectangle:start -->
+- [The minimum wire price for a rectangular copy tree](Mathproof/TensorGeometry/NetworkRectangle.lean). For side lengths $W \ge H > 0$, Lean checks the four-bit equality constraint and minimizes the total wire length over all three pairings and both free hubs. The optimum $W+\sqrt{3}H$ exceeds the shared-bit half-perimeter $W+H$.
+<!-- tensor-geometry-networkrectangle:end -->
