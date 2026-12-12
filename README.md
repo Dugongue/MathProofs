@@ -3802,3 +3802,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- weak-approximation-and-density-of-soluble-fibres-are-complete-at-levels-two-and-three-over-every-number-field:start -->
 - [WeakApproximationAndDensityOfSolubleFibresAreCompleteAtLevelsTwoAndThreeOverEveryNumberField](WeakApproximationAndDensityOfSolubleFibresAreCompleteAtLevelsTwoAndThreeOverEveryNumberField/) — For the soluble (Hasse-principle) fibres of a nice fibration over any number field: Zariski density, Hilbert property and weak approximation are Π⁰₂-complete, weak weak approximation and positive density Σ⁰₃-complete, prescribed densities and Loughran–Smeets-type asymptotics Π⁰₃-complete.
 <!-- weak-approximation-and-density-of-soluble-fibres-are-complete-at-levels-two-and-three-over-every-number-field:end -->
+
+
+<!-- weak-approximation-is-decidable-on-curves-and-density-hardness-needs-fibrewise-dense-witnesses:start -->
+- [WeakApproximationIsDecidableOnCurvesAndDensityHardnessNeedsFibrewiseDenseWitnesses](WeakApproximationIsDecidableOnCurvesAndDensityHardnessNeedsFibrewiseDenseWitnesses/) — Weak approximation holds on a nice curve iff genus 0 or not everywhere locally soluble (decidable), fails on every abelian variety and on varieties dominating general type; density, WA, Hilbert property, WWA and Manin asymptotics are placed at Π⁰₂/Σ⁰₃/Π⁰₃/Σ⁰₄, and Zariski density is Π⁰₂-complete under a fibrewise-dense witness hypothesis.
+<!-- weak-approximation-is-decidable-on-curves-and-density-hardness-needs-fibrewise-dense-witnesses:end -->

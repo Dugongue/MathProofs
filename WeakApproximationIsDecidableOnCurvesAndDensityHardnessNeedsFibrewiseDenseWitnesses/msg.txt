@@ -1,0 +1,5 @@
+Add WeakApproximationIsDecidableOnCurvesAndDensityHardnessNeedsFibrewiseDenseWitnesses: density, weak approximation, Hilbert property: placement and low-dimensional decision
+
+WA decidable on nice curves (holds iff genus 0 or not ELS); Hilbert property iff genus 0 with a point; density on curves Sigma01 and tied to positive rank; abelian varieties fail WA and HP; confirmed Bombieri-Lang kills density/WA/HP above general type. Placement: DENSE/WA/HIL Pi02, WWA Sigma03, Manin Pi03/Sigma04; Birch-Skinner hypersurfaces decidable. Witness-coordinate barrier; conditional Pi02-completeness of density under fibrewise-dense witnesses (FD). Written proof, not independently audited.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
