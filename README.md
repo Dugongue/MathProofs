@@ -6126,3 +6126,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- tensor-geometry-arithmeticsquare:start -->
 - [Exact modular copying capacity of a square of rank-two edges](Mathproof/TensorGeometry/ArithmeticSquare.lean). For cyclic products of four integral edge matrices of rank at most two, Lean proves that exact modular copying after division by $D$ is possible precisely for at most two labels, for every $D>0$ and modulus $q>1$.
 <!-- tensor-geometry-arithmeticsquare:end -->
+
+
+<!-- tensor-geometry-extremaltags:start -->
+- [Binary polynomial tests selected by tags](Mathproof/TensorGeometry/ExtremalTags.lean). For three sites with $r$ tags and $m$ bits each, Lean proves $N^3 4^m\le(r3^m)^3$ when the tag triple selects polynomial tests of total degree at most $m$ that accept precisely equal labels.
+<!-- tensor-geometry-extremaltags:end -->
