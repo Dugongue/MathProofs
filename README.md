@@ -3617,3 +3617,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- unitriangular-groups-over-every-subring-of-anumber-field-have-diophantine-problem-equivalent-to-the-ring:start -->
 - [UnitriangularGroupsOverEverySubringOfANumberFieldHaveDiophantineProblemEquivalentToTheRing](UnitriangularGroupsOverEverySubringOfANumberFieldHaveDiophantineProblemEquivalentToTheRing/) — A double centraliser of elementary unipotents is a Heisenberg group, so DP(U_n(R)), DP(B_n(R)) (n >= 3) and DP(H_{2m+1}(R)) are many-one equivalent to D(R) for every commutative ring R; over every subring of every number field they are Sigma^0_1-hard, and over subrings of Q they realise exactly the degrees of HTP(Z[1/S]).
 <!-- unitriangular-groups-over-every-subring-of-anumber-field-have-diophantine-problem-equivalent-to-the-ring:end -->
+
+
+<!-- two-left-unknown-bilinear-systems-over-afixed-ring-of-sintegers-have-polynomial-witnesses-off-the-unit-orbit-branch:start -->
+- [TwoLeftUnknownBilinearSystemsOverAFixedRingOfSIntegersHavePolynomialWitnessesOffTheUnitOrbitBranch](TwoLeftUnknownBilinearSystemsOverAFixedRingOfSIntegersHavePolynomialWitnessesOffTheUnitOrbitBranch/) — For fixed K and S, every solvable two-left-unknown bilinear system over O_{K,S} outside the unit-orbit branch has a polynomial-size solution (ERH via Bach's bound for the class-twisted branch, uniform abc for three-zero points), so that part is in NP and NP membership reduces to the unit-orbit branch.
+<!-- two-left-unknown-bilinear-systems-over-afixed-ring-of-sintegers-have-polynomial-witnesses-off-the-unit-orbit-branch:end -->
