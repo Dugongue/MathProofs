@@ -4637,3 +4637,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- proof-mixedplacescheduleasymptotics:start -->
 - [A computable leading constant for mixed-place visit schedules](MixedPlaceScheduleAsymptotics/README.md) — Conditional on the period, p-adic Schanuel and effective Vojta inputs, compute the leading constant and a modulus of convergence for counting simultaneous hits. Written proof.
 <!-- proof-mixedplacescheduleasymptotics:end -->
+
+
+<!-- exacttensorsearchspace-results:start -->
+- [Exact square-root search and polynomial workspace](ExactTensorSearchSpace/README.md). Proof drafts for zero-error quantum search, classical advice and uniform parity tests.
+<!-- exacttensorsearchspace-results:end -->
