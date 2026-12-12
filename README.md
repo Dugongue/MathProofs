@@ -6071,3 +6071,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- tensor-geometry-networkpowers:start -->
 - [Diagonal extraction from powers of a three-wire sum](Mathproof/TensorGeometry/NetworkPowers.lean). For $3k$ copies expanded into triangle blocks, Lean bounds extraction size by $(27q^2)^k$ and constructs extractions of size at least $27^k(2n+1)R(n)/(k+1)^6$ whenever $2n+1\le q^k$, with $R$ the progression-free set maximum.
 <!-- tensor-geometry-networkpowers:end -->
+
+
+<!-- manin-undecidability-for-weighted-rectangular-matrix-products:start -->
+- [Weighted rectangular matrix products in Manin systems](ManinCompressedSlice/ManinCompressedSlice.lean). A scalar output may have rank one only after precomposition by one side of an adjoint. This still gives an integer character on the reduced adjoint center. Applied to $C_{ik}=\sum_j w_{ijk} A_{ij}B_{jk}$ it yields undecidability of the integral system problem whenever any integer weight is nonzero. This includes ordinary rectangular multiplication in all positive dimensions. Lean 4.33 with [ManinScalarSlice](ManinScalarSlice/ManinScalarSlice.lean).
+<!-- manin-undecidability-for-weighted-rectangular-matrix-products:end -->
