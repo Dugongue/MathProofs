@@ -4582,3 +4582,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- proof-padicmultiplereachabilityatarbitrarylogrank:start -->
 - [Multiple p-adic reachability at arbitrary logarithmic rank](PadicMultipleReachabilityAtArbitraryLogRank/README.md) — Conditional on p-adic Schanuel and effective truncated Vojta, decide simultaneous visits with Presburger constraints for split semisimple unit spectra at finitely many odd primes. Written proof.
 <!-- proof-padicmultiplereachabilityatarbitrarylogrank:end -->
+
+
+<!-- tensorgroupcounts-results:start -->
+- [Group orders and prime-power search](TensorGroupCounts/README.md). Research proofs on weighted counting tests for implicit finite groups.
+<!-- tensorgroupcounts-results:end -->
