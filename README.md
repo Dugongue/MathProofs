@@ -6041,3 +6041,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- special-linear-tensor-transport-lowproduct:start -->
 - [Determinants near minimum rank of local multiplication](SpecialLinearTensorTransport/LowProduct.md) — Randomized reduction at logarithmic excess over twice the side minus one, with unrestricted difficulty at arbitrarily small fixed positive power excess. Informal proof over fixed finite fields. The unrestricted reduction remains open.
 <!-- special-linear-tensor-transport-lowproduct:end -->
+
+
+<!-- special-linear-tensor-transport-sign:start -->
+- [Orientation from orthogonal marginals and a single quadratic relation](SpecialLinearTensorTransport/Sign.md) — Polynomial expected cost in odd characteristic on uniform symmetric or alternating cubics, symmetric quartics, and a family of raw Gorenstein algebras. Informal proof over fixed finite fields. The unrestricted reduction remains open.
+<!-- special-linear-tensor-transport-sign:end -->
