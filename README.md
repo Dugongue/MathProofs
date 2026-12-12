@@ -5836,3 +5836,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- tensor-geometry-pathtilt:start -->
 - [Optimal placement bounds for arbitrary positive sums of paths](Mathproof/TensorGeometry/PathTilt.lean). Let $P(t)=\sum_i a_i^t b_i^{1-t}$ for positive wire dimensions. Lean proves the optimal label count $Q_n$ of the expanded powers satisfies $Q_n\le P(s)^n$ for every $s\in[0,1]$, and a single placement $t$ and constant $V\ge0$ satisfy $P(t)^n\le 2\exp(\sqrt{2nV+1}) Q_n$ for every $n$. No reflection symmetry is required.
 <!-- tensor-geometry-pathtilt:end -->
+
+
+<!-- tensor-geometry-extremalthreetests:start -->
+- [A shifted slice bound for three-party additive tests](Mathproof/TensorGeometry/ExtremalThreeTests.lean). Suppose $n$ additive tests over a field all give nonzero scores exactly on triples of equal labels. Lean bounds their label count by the sum, over $s=0,1,2$, of the numbers of subsets $S$ of tests satisfying $3|S|+s\le n$.
+<!-- tensor-geometry-extremalthreetests:end -->
