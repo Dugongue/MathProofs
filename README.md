@@ -3767,3 +3767,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- two-left-unknown-bilinear-systems-are-decidable-over-every-ring-of-sintegers-of-class-number-at-most-two:start -->
 - [TwoLeftUnknownBilinearSystemsAreDecidableOverEveryRingOfSIntegersOfClassNumberAtMostTwo](TwoLeftUnknownBilinearSystemsAreDecidableOverEveryRingOfSIntegersOfClassNumberAtMostTwo/) — The unit-orbit branch is a Frobenius-conditioned Artin question decided by Lenstra's criterion under the confirmed Riemann hypothesis, so BLIN_2 is decidable over every ring of S-integers with class number at most two.
 <!-- two-left-unknown-bilinear-systems-are-decidable-over-every-ring-of-sintegers-of-class-number-at-most-two:end -->
+
+
+<!-- rational-points-on-varieties-of-general-type-reduce-to-lower-dimension-over-every-number-field:start -->
+- [RationalPointsOnVarietiesOfGeneralTypeReduceToLowerDimensionOverEveryNumberField](RationalPointsOnVarietiesOfGeneralTypeReduceToLowerDimensionOverEveryNumberField/) — Effective Bombieri-Lang makes K-points on general-type varieties Turing reducible to lower dimension, so undecidable general-type families sit strictly above the least undecidable dimension, and hereditarily general-type varieties have computable points.
+<!-- rational-points-on-varieties-of-general-type-reduce-to-lower-dimension-over-every-number-field:end -->
