@@ -4007,3 +4007,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- two-left-unknown-bilinear-systems-are-decidable-over-every-ring-of-sintegers-of-every-number-field:start -->
 - [TwoLeftUnknownBilinearSystemsAreDecidableOverEveryRingOfSIntegersOfEveryNumberField](TwoLeftUnknownBilinearSystemsAreDecidableOverEveryRingOfSIntegersOfEveryNumberField/) — Under ERH (confirmed), BLIN_2(O_{K,S}) is decidable for every number field K and every S, closing the torsion-entangled multi-prime sub-branch; r*(O_{K,S}) >= 3 for every ring.
 <!-- two-left-unknown-bilinear-systems-are-decidable-over-every-ring-of-sintegers-of-every-number-field:end -->
+
+
+<!-- semilocal-rings-at-odd-type-primes-are-diophantine-by-one-formula-in-every-algebraic-field:start -->
+- [SemilocalRingsAtOddTypePrimesAreDiophantineByOneFormulaInEveryAlgebraicField](SemilocalRingsAtOddTypePrimesAreDiophantineByOneFormulaInEveryAlgebraicField/) — One parameter-free 8-unknown formula defines, in every algebraic extension of Q, the ring of elements integral at the odd-type primes above two fixed primes p, q >= 23; partial step toward Z Diophantine in an infinite algebraic field.
+<!-- semilocal-rings-at-odd-type-primes-are-diophantine-by-one-formula-in-every-algebraic-field:end -->
