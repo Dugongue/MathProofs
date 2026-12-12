@@ -3572,3 +3572,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- smooth-projective-rational-points-and-the-hasse-principle-are-many-one-complete-in-bounded-dimension-over-every-number-field:start -->
 - [SmoothProjectiveRationalPointsAndTheHassePrincipleAreManyOneCompleteInBoundedDimensionOverEveryNumberField](SmoothProjectiveRationalPointsAndTheHassePrincipleAreManyOneCompleteInBoundedDimensionOverEveryNumberField/) — Over every number field K, one computable everywhere locally soluble smooth projective geometrically integral variety of dimension n+3 per instance: K-points, the Hasse principle and K-rational curves on such varieties are many-one Sigma01-complete in every dimension d >= n_K+3.
 <!-- smooth-projective-rational-points-and-the-hasse-principle-are-many-one-complete-in-bounded-dimension-over-every-number-field:end -->
+
+
+<!-- computable-definitions-of-the-integers-across-number-fields-are-equivalent-to-computable-pheidas-predicates-along-one-tower:start -->
+- [ComputableDefinitionsOfTheIntegersAcrossNumberFieldsAreEquivalentToComputablePheidasPredicatesAlongOneTower](ComputableDefinitionsOfTheIntegersAcrossNumberFieldsAreEquivalentToComputablePheidasPredicatesAlongOneTower/) — Computable choice of Diophantine definitions of Z across number fields is equivalent to computable Pheidas predicates along one cofinal chain (descent by Weil restriction); witness bounds give a 0-prime choice; unconditional computability stays open.
+<!-- computable-definitions-of-the-integers-across-number-fields-are-equivalent-to-computable-pheidas-predicates-along-one-tower:end -->

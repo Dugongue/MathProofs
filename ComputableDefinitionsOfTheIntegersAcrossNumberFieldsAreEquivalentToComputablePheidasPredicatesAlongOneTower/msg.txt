@@ -1,0 +1,5 @@
+Add ComputableDefinitionsOfTheIntegersAcrossNumberFieldsAreEquivalentToComputablePheidasPredicatesAlongOneTower: accurate effectivity statement
+
+Pheidas predicates descend along finite extensions by Weil restriction, so computable definitions of Z in all number fields are equivalent to computable Pheidas predicates along a single cofinal chain. Computable witness bounds give a choice computable in the halting set. Formulas of the parity class are sound over every valued field and never have rational sections. This states accurately what the earlier effectivity package proves; unconditional computability remains open.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
