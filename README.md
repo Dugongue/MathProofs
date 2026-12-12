@@ -5357,3 +5357,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- tensorgeometriccomparison-results:start -->
 - [Geometric tensor comparison and short invariant flags](TensorGeometricComparison/README.md). Research drafts on comparison over arbitrary extensions, moving matrices and rank-sensitive Fourier estimates.
 <!-- tensorgeometriccomparison-results:end -->
+
+
+<!-- proof-additionwithallsimplerecurrencemaps:start -->
+- [Addition with all simple recurrence maps](AdditionWithAllSimpleRecurrenceMaps/README.md) — Conditional on effective truncated Vojta, reduce the two-sorted theory to its index theory. A repeated root suffices for an unconditional undecidability example. Written proof.
+<!-- proof-additionwithallsimplerecurrencemaps:end -->
