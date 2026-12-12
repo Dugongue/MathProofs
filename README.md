@@ -3717,3 +3717,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- genus-zero-fibrations-cannot-replace-poonens-chatelet-bundle-over-any-number-field:start -->
 - [GenusZeroFibrationsCannotReplacePoonensChateletBundleOverAnyNumberField](GenusZeroFibrationsCannotReplacePoonensChateletBundleOverAnyNumberField/) — No-go: a genus-zero fibration over P^1 with K-points over all S-integers, or over a value set accumulating at infinity, has a K-point at infinity, so dimension n_K+1 needs genus-one Poonen fibres.
 <!-- genus-zero-fibrations-cannot-replace-poonens-chatelet-bundle-over-any-number-field:end -->
+
+
+<!-- containing-aunirational-surface-and-having-infinitely-many-rational-points-are-undecidable-for-smooth-projective-varieties-over-every-number-field:start -->
+- [ContainingAUnirationalSurfaceAndHavingInfinitelyManyRationalPointsAreUndecidableForSmoothProjectiveVarietiesOverEveryNumberField](ContainingAUnirationalSurfaceAndHavingInfinitelyManyRationalPointsAreUndecidableForSmoothProjectiveVarietiesOverEveryNumberField/) — Over every number field K, on smooth projective d-folds with d >= n_K+2, containing a K-unirational k-fold (k <= d-n_K) is many-one Sigma01-complete, and infinitely many points or polynomial point growth is Sigma01-hard; Zariski density is not reached.
+<!-- containing-aunirational-surface-and-having-infinitely-many-rational-points-are-undecidable-for-smooth-projective-varieties-over-every-number-field:end -->

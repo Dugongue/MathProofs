@@ -1,0 +1,8 @@
+Add ContainingAUnirationalSurfaceAndHavingInfinitelyManyRationalPointsAreUndecidableForSmoothProjectiveVarietiesOverEveryNumberField: size of X(K) is undecidable
+
+On the n_K+2 Brauer-Manin instances, points are all or nothing: a zero gives a
+K-unirational Chatelet fibre. So containing a unirational k-fold is Sigma01-complete,
+and infinitude, closure dimension and polynomial point growth are Sigma01-hard.
+Zariski density and weak approximation are shown to be out of reach of this reduction.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
