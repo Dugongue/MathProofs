@@ -6520,3 +6520,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 
 [Lean proof](Mathproof/ProbeSynthesisAttainment.lean) · Compare a unit path with a sum having at least one block larger on the left and one larger on the right. The feasible comparison factors are exactly the real numbers strictly above the reciprocal of the minimum placement price. The infimum is never attained by a finite catalyst in this class.
 <!-- probesynthesisattainment:end -->
+
+
+<!-- special-linear-tensor-transport-certifiedtape:start -->
+- [Certifying the stabilizer in expected birthday time](SpecialLinearTensorTransport/CertifiedTape.md) — Always-correct deterministic comparison of independent uniform cubes and arbitrary targets in expected q to the n/2 times polynomial time, with no oracle and all determinant counts. Informal proof over fixed finite fields. The unrestricted reduction remains open.
+<!-- special-linear-tensor-transport-certifiedtape:end -->
