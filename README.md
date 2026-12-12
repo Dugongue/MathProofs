@@ -6306,3 +6306,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- special-linear-tensor-transport-halfnorm:start -->
 - [Cancellation in even residue degree](SpecialLinearTensorTransport/HalfNorm.md) — Extend Prime and TwoLayers to odd characteristic for even residue degree. For arbitrary degrees isolate the common sign with one auxiliary orthogonal map per completed path. Informal proof over fixed finite fields. The unrestricted reduction remains open.
 <!-- special-linear-tensor-transport-halfnorm:end -->
+
+
+<!-- special-linear-tensor-transport-cubeprobe:start -->
+- [Deterministic birthday search on independent cubes](SpecialLinearTensorTransport/CubeProbe.md) — For all but an exponentially small fraction of uniform cubes recover all comparisons in time q to the power n/2 plus O of the square root of n in the exponent, uniformly over both bases. Informal proof over fixed finite fields. The unrestricted reduction remains open.
+<!-- special-linear-tensor-transport-cubeprobe:end -->
