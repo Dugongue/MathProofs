@@ -4542,3 +4542,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- special-linear-tensor-transport-graph:start -->
 - [Joint descent for two dimensional tensor label factors](SpecialLinearTensorTransport/Graph.md) — Cross-factor correspondences over different extensions allow local field descent and simultaneous rank tests. Informal proof over fixed finite fields. The unrestricted reduction remains open.
 <!-- special-linear-tensor-transport-graph:end -->
+
+
+<!-- proof-jointprimedensities:start -->
+- [Joint prime densities from a quadratic cutoff](JointPrimeDensities/README.md) — Under Dedekind ERH, prime-field answers up to a quadratic bit-length bound recover exact joint densities for fixed polynomial families, even with a small fraction of errors. Written proof.
+<!-- proof-jointprimedensities:end -->
