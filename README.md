@@ -4642,3 +4642,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- exacttensorsearchspace-results:start -->
 - [Exact square-root search and polynomial workspace](ExactTensorSearchSpace/README.md). Proof drafts for zero-error quantum search, classical advice and uniform parity tests.
 <!-- exacttensorsearchspace-results:end -->
+
+
+<!-- special-linear-tensor-transport-jets:start -->
+- [Higher derivatives of tensor automorphisms](SpecialLinearTensorTransport/Jets.md) — Truncated automorphism equations reveal label decompositions that first derivatives can miss even at constant contraction rank. Informal proof over fixed finite fields. The unrestricted reduction remains open.
+<!-- special-linear-tensor-transport-jets:end -->
