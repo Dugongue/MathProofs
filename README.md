@@ -3637,3 +3637,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- cmrings-over-stable-totally-real-towers-have-diophantine-integers-and-root-sets-of-every-degree:start -->
 - [CMRingsOverStableTotallyRealTowersHaveDiophantineIntegersAndRootSetsOfEveryDegree](CMRingsOverStableTotallyRealTowersHaveDiophantineIntegersAndRootSetsOfEveryDegree/) — For the CM fields F = L_D(sqrt(-m)) over computable stable totally real towers: Z is Diophantine over O_F, Root(F) has degree D, and D + 0' <= HTP(O_F) <= D' (so HTP = 0' for low D); the top D' follows from O_{L_D} being Diophantine over O_F (partial).
 <!-- cmrings-over-stable-totally-real-towers-have-diophantine-integers-and-root-sets-of-every-degree:end -->
+
+
+<!-- hilbert-tenth-over-families-of-number-fields-has-the-enumeration-degree-of-the-subfield-closure:start -->
+- [HilbertTenthOverFamiliesOfNumberFieldsHasTheEnumerationDegreeOfTheSubfieldClosure](HilbertTenthOverFamiliesOfNumberFieldsHasTheEnumerationDegreeOfTheSubfieldClosure/) — "A zero in some member of a class of number fields" is enumeration-equivalent to the class's subfield closure (every e-degree occurs for quadratic classes), Sigma01-hard whenever the class has a maximal member, and decidable for extension-closed, real, p-adic and totally real classes.
+<!-- hilbert-tenth-over-families-of-number-fields-has-the-enumeration-degree-of-the-subfield-closure:end -->

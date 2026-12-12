@@ -1,0 +1,8 @@
+Add HilbertTenthOverFamiliesOfNumberFieldsHasTheEnumerationDegreeOfTheSubfieldClosure: H10 over classes of number fields
+
+H10 over a class of number fields is e-equivalent to its subfield closure; every enumeration
+degree occurs for classes of quadratic fields. A maximal member forces Sigma01-hardness (all
+bounded classes, and some unbounded ones), while extension-closed, real, p-adic and totally
+real classes are decidable. Directed classes are exactly the infinite algebraic fields.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
