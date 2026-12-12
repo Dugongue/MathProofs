@@ -4647,3 +4647,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- special-linear-tensor-transport-jets:start -->
 - [Higher derivatives of tensor automorphisms](SpecialLinearTensorTransport/Jets.md) — Truncated automorphism equations reveal label decompositions that first derivatives can miss even at constant contraction rank. Informal proof over fixed finite fields. The unrestricted reduction remains open.
 <!-- special-linear-tensor-transport-jets:end -->
+
+
+<!-- special-linear-tensor-transport-cyclic:start -->
+- [Norms in towers and cyclic permutation lifts for tensor determinants](SpecialLinearTensorTransport/Cyclic.md) — Matched semilinear blocks admit a TI reduction with no common splitting field under the stated tower conditions. Informal proof over number fields. The unrestricted reduction remains open.
+<!-- special-linear-tensor-transport-cyclic:end -->
