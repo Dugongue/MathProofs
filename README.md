@@ -4967,3 +4967,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- proof-integralmultiplezetaalgebra:start -->
 - [An integral basis for all multiple zeta values](IntegralMultipleZetaAlgebra/README.md) — Assuming numerical Hoffman independence and confluence reduction, construct a simultaneous integral basis, separate the Tate factor and present the reduction at every prime. Written proof.
 <!-- proof-integralmultiplezetaalgebra:end -->
+
+
+<!-- proof-sparselaurentequationsinmovingunitgroups:start -->
+- [Boolean systems of sparse Laurent equations in moving unit groups](SparseLaurentEquationsInMovingUnitGroups/README.md) — Under truncated Vojta, bounded degree and sparsity give NP membership with compressed exponents. Bounded variables and primes give unambiguous verification of a full solution description. Written proof.
+<!-- proof-sparselaurentequationsinmovingunitgroups:end -->
