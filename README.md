@@ -3912,3 +3912,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- two-left-unknown-bilinear-systems-are-decidable-over-every-ring-of-sintegers-when-the-unit-orbit-targets-are-torsion-free:start -->
 - [TwoLeftUnknownBilinearSystemsAreDecidableOverEveryRingOfSIntegersWhenTheUnitOrbitTargetsAreTorsionFree](TwoLeftUnknownBilinearSystemsAreDecidableOverEveryRingOfSIntegersWhenTheUnitOrbitTargetsAreTorsionFree/) — Under ERH (confirmed), BLIN_2 is decidable over every ring of S-integers of every number field, for every class group, on torsion-free unit-orbit targets; only a torsion-entangled multi-prime sub-branch remains open (partial).
 <!-- two-left-unknown-bilinear-systems-are-decidable-over-every-ring-of-sintegers-when-the-unit-orbit-targets-are-torsion-free:end -->
+
+
+<!-- effective-mahler-and-schmidt-bounds-for-algebraic-numbers-leave-three-halves-and-littlewood-open:start -->
+- [EffectiveMahlerAndSchmidtBoundsForAlgebraicNumbersLeaveThreeHalvesAndLittlewoodOpen](EffectiveMahlerAndSchmidtBoundsForAlgebraicNumbersLeaveThreeHalvesAndLittlewoodOpen/) — From effective Ridout/Subspace/Roth: explicit n1 with ||xi (p/q)^n|| > p^(-eps n) for algebraic xi, and explicit n0 with n||n alpha|| ||n beta|| > (cn)^(-eps) for algebraic pairs; Mahler 3/2, Littlewood, Lehmer and the Schanuel-type entries do not move, with reasons.
+<!-- effective-mahler-and-schmidt-bounds-for-algebraic-numbers-leave-three-halves-and-littlewood-open:end -->

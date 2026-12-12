@@ -1,0 +1,9 @@
+Add EffectiveMahlerAndSchmidtBoundsForAlgebraicNumbersLeaveThreeHalvesAndLittlewoodOpen: explicit Mahler and Schmidt bounds; entries stay open
+
+Effective Ridout gives ||xi (p/q)^n|| > p^(-eps n) for algebraic xi past an explicit
+n1; effective Subspace (conjugate forms over the Galois closure) plus effective Roth
+gives an explicit multiplicative Schmidt bound for algebraic pairs. Neither decides
+Mahler's 3/2 problem or Littlewood; Lehmer and Schanuel-type entries unchanged.
+Written proof, not audited.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
