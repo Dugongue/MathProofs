@@ -3712,3 +3712,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- the-unit-orbit-branch-of-two-left-unknown-bilinear-systems-has-akummer-obstruction-beyond-the-norm-class-test:start -->
 - [TheUnitOrbitBranchOfTwoLeftUnknownBilinearSystemsHasAKummerObstructionBeyondTheNormClassTest](TheUnitOrbitBranchOfTwoLeftUnknownBilinearSystemsHasAKummerObstructionBeyondTheNormClassTest/) — Partial: a full-part class test, an exact reduction of the BLIN_2 unit-orbit branch to a Frobenius-conditioned two-variable Artin question for class number two, a quadratic Kummer obstruction over Q(sqrt-5) showing the norm-class test is incomplete, and a decision procedure conditional on a Frobenius two-variable Artin principle.
 <!-- the-unit-orbit-branch-of-two-left-unknown-bilinear-systems-has-akummer-obstruction-beyond-the-norm-class-test:end -->
+
+
+<!-- genus-zero-fibrations-cannot-replace-poonens-chatelet-bundle-over-any-number-field:start -->
+- [GenusZeroFibrationsCannotReplacePoonensChateletBundleOverAnyNumberField](GenusZeroFibrationsCannotReplacePoonensChateletBundleOverAnyNumberField/) — No-go: a genus-zero fibration over P^1 with K-points over all S-integers, or over a value set accumulating at infinity, has a K-point at infinity, so dimension n_K+1 needs genus-one Poonen fibres.
+<!-- genus-zero-fibrations-cannot-replace-poonens-chatelet-bundle-over-any-number-field:end -->

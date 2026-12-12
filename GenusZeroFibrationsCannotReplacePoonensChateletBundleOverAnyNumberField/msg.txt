@@ -1,0 +1,7 @@
+Add GenusZeroFibrationsCannotReplacePoonensChateletBundleOverAnyNumberField: conic bundles cannot serve as Poonen fibrations
+
+Integral Harari formal lemma via Chebotarev (S-integer values force the conic class
+to be constant) and a regular-model lemma at infinity (ramified conic fibres have a
+rational point). So the n_K+1 route through one-dimensional fibres needs genus >= 1.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
