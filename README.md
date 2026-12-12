@@ -3927,3 +3927,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- unitary-groups-of-even-degree-division-algebras-with-astable-galois-maximal-subfield-have-undecidable-existential-theory-over-every-number-field:start -->
 - [UnitaryGroupsOfEvenDegreeDivisionAlgebrasWithAStableGaloisMaximalSubfieldHaveUndecidableExistentialTheoryOverEveryNumberField](UnitaryGroupsOfEvenDegreeDivisionAlgebrasWithAStableGaloisMaximalSubfieldHaveUndecidableExistentialTheoryOverEveryNumberField/) — SU(D,τ), U(D,τ) and every group between are Σ⁰₁-complete over every number field for every even-degree division algebra with a τ-stable maximal subfield with Galois fixed field, including all cyclic unitary algebras (partial for the SU(D,τ) row).
 <!-- unitary-groups-of-even-degree-division-algebras-with-astable-galois-maximal-subfield-have-undecidable-existential-theory-over-every-number-field:end -->
+
+
+<!-- rational-point-counts-on-smooth-projective-rational-varieties-have-undecidable-growth-exponents-over-every-number-field:start -->
+- [RationalPointCountsOnSmoothProjectiveRationalVarietiesHaveUndecidableGrowthExponentsOverEveryNumberField](RationalPointCountsOnSmoothProjectiveRationalVarietiesHaveUndecidableGrowthExponentsOverEveryNumberField/) — Blow-ups of projective space along Hilbert-tenth encodings are smooth projective rational varieties whose point counts grow like B^c or at most B^{2c/3} according as the encoding has a K-point, so growth exponents, leading-constant positivity and whether the geometric exceptional set carries points are Σ⁰₁/Π⁰₁-hard over every number field.
+<!-- rational-point-counts-on-smooth-projective-rational-varieties-have-undecidable-growth-exponents-over-every-number-field:end -->

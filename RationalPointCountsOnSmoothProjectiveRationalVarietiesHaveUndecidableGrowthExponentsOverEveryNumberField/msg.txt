@@ -1,0 +1,5 @@
+Add RationalPointCountsOnSmoothProjectiveRationalVarietiesHaveUndecidableGrowthExponentsOverEveryNumberField: undecidable point-count exponents on rational varieties
+
+X = Bl_Y P^M with Y a smooth projective encoding of H10(K): smooth projective rational, dense points, WA and Hilbert property, yet N_X(B) << B^{2c/3} if Y(K) empty and >> B^c otherwise (c = codim Y), with lim N/B^c = sum over Y(K) positive iff Y(K) nonempty. Growth exponent, leading-constant positivity, N_X ~ N_{X-E}, and K-points on the geometric exceptional divisor: Sigma01/Pi01-complete or hard over every number field (dim 59 over Q; 49 under selector premises). Written proof, not independently audited.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
