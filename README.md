@@ -6630,3 +6630,10 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 
 [Lean proof](Mathproof/MatchingSynthesisProfiles.lean) · Consider a polynomial degeneration in characteristic p from a group multiplication tensor to a sum of rectangular matrix products of possibly different sizes. If the group has an elementary abelian normal p-subgroup of rank r, then in power m every collection S of block words sharing side products e, f and j satisfies |S|³(efj)² ≤ |G|³ᵐ (27/32)ʳᵐ.
 <!-- matchingsynthesisprofiles:end -->
+
+
+<!-- matchingsynthesisvolume:start -->
+### Unequal rectangular blocks from group multiplication
+
+[Lean proof](Mathproof/MatchingSynthesisVolume.lean) · Let G have an elementary abelian normal p-subgroup of rank r. For every polynomial degeneration of its multiplication tensor in characteristic p to a finite direct sum of rectangular matrix products, the dimensions satisfy (∑ᵢ (aᵢ bᵢ cᵢ)^(2/3))³ ≤ |G|³ (27/32)ʳ. All three dimensions may vary independently across blocks.
+<!-- matchingsynthesisvolume:end -->
