@@ -6236,3 +6236,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- linear-checksum-locking-for-simultaneous-equations:start -->
 - [A linear checksum for simultaneous tests](ManinChecksumEdit/ManinChecksumEdit.lean). An adjustable checksum freezes every witness coordinate while only some selectors are active, even when the witnesses are unbounded integers. This turns a finite family of integer-valued equations into a unit-path query equivalent to having a common solution. Lean 4.33 with [ManinSelectorEdit](ManinSelectorEdit/ManinSelectorEdit.lean).
 <!-- linear-checksum-locking-for-simultaneous-equations:end -->
+
+
+<!-- integral-and-compatible-local-degrees-on-one-symmetric-cubic:start -->
+- [Integral and compatible local degrees on one symmetric cubic](ManinCubicMarks/ManinCubicMarks.lean). For one fixed symmetric integral trilinear form, deciding whether a square-zero vector has degree one at the given mark is complete under injective computable reductions. Every mark has compatible degree-one solutions at all finite moduli. One signed sum of four square-zero vectors has degree one simultaneously at every mark. A linear automorphism transports any mark to any other, with no claim that it preserves the cubic. This combines the [extra square](ManinExtraSquare/ManinExtraSquare.lean) and [compatible solutions](ManinCompatibleMarks/ManinCompatibleMarks.lean) in the algebraic model of [SharpSixRetractions](ManinExtensionProgram/SharpSixRetractions.md). Lean 4.33.
+<!-- integral-and-compatible-local-degrees-on-one-symmetric-cubic:end -->
