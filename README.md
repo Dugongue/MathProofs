@@ -5587,3 +5587,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- special-linear-tensor-transport-transfer:start -->
 - [Rational determinant signs and magnitudes](SpecialLinearTensorTransport/Transfer.md) — One ordinary rational TI decision for balanced inputs under spectral and trace conditions, with a separate test for real signs. Informal proof over the rationals. The unrestricted reduction remains open.
 <!-- special-linear-tensor-transport-transfer:end -->
+
+
+<!-- special-linear-tensor-transport-extraction:start -->
+- [Recovering a mode from an inverse exterior flattening](SpecialLinearTensorTransport/Extraction.md) — An oracle-free algorithm on an explicit open family, including examples where the determinant of the flattening carries no information. Informal proof over fixed finite fields. The unrestricted reduction remains open.
+<!-- special-linear-tensor-transport-extraction:end -->
