@@ -1,0 +1,1 @@
+Add OneSmoothHypersurfaceWhereRationalLinesThroughAMovingRationalPointAreUniversal: rational lines through a moving point on one fixed smooth hypersurface are c.e.-complete over every number field

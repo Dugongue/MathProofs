@@ -4247,3 +4247,8 @@ FixedObjectsOverLocalFieldsHavePolynomialTimeSectionsSoUniversalityIsGlobal: sec
 <!-- ct-lines-on-hypersurfaces-meet-picard-numbers-of-elliptic-surfaces:start -->
 CtLinesOnHypersurfacesMeetPicardNumbersOfEllipticSurfaces: C(t)-lines on smooth hypersurfaces = projective H10 over C(t); Fano-curve layer =_tt Picard numbers of elliptic surfaces; dimension ladder (P^3 decidable, P^4 cubic open, P^5 Picard-hard conditional); smooth cubics in P^N, N>=6, always have C(t)-lines
 <!-- ct-lines-on-hypersurfaces-meet-picard-numbers-of-elliptic-surfaces:end -->
+
+
+<!-- one-smooth-hypersurface-where-rational-lines-through-amoving-rational-point-are-universal:start -->
+OneSmoothHypersurfaceWhereRationalLinesThroughAMovingRationalPointAreUniversal: one smooth hypersurface over every number field K with a rational curve of marks p(n) such that 'a K-line passes through p(n)' realises every c.e. set (Poonen bundle compactification + moving-point lines); scroll equivalence of lines on one smooth hypersurface realises every ceer and interprets arithmetic over every K containing Q
+<!-- one-smooth-hypersurface-where-rational-lines-through-amoving-rational-point-are-universal:end -->
