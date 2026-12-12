@@ -6597,3 +6597,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- special-linear-tensor-transport-pointedloss:start -->
 - [Deterministic certification after adversarial rebasing](SpecialLinearTensorTransport/PointedLoss.md) — Allow the source basis and target to be chosen after sampling, with an extra term of order the square root of n in the deterministic expected time exponent. Informal proof over fixed finite fields. The unrestricted reduction remains open.
 <!-- special-linear-tensor-transport-pointedloss:end -->
+
+
+<!-- special-linear-tensor-transport-exactsocle:start -->
+- [A geometric obstruction for the repeated socle construction](SpecialLinearTensorTransport/ExactSocle.md) — A simultaneous commutator bound rules out smoothing Version A of SmallExcess, even after joining the hard algebra. Informal proof over fixed finite fields. The unrestricted reduction remains open.
+<!-- special-linear-tensor-transport-exactsocle:end -->
