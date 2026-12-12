@@ -6131,3 +6131,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- tensor-geometry-extremaltags:start -->
 - [Binary polynomial tests selected by tags](Mathproof/TensorGeometry/ExtremalTags.lean). For three sites with $r$ tags and $m$ bits each, Lean proves $N^3 4^m\le(r3^m)^3$ when the tag triple selects polynomial tests of total degree at most $m$ that accept precisely equal labels.
 <!-- tensor-geometry-extremaltags:end -->
+
+
+<!-- tensor-geometry-pathrecovery:start -->
+- [What path probe rates determine](Mathproof/TensorGeometry/PathRecovery.lean). Lean proves that all single-path probes give identical asymptotic rates for two path sums exactly when, at every left-to-right dimension ratio, the total right dimension agrees.
+<!-- tensor-geometry-pathrecovery:end -->
