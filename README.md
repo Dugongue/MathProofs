@@ -6337,3 +6337,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 
 [Lean proof](Mathproof/ProbeSynthesisCatalyst.lean) · For two nonempty finite sums of paths of positive integer dimensions, strict comparison of their placement prices throughout the closed unit interval is equivalent to the existence of a finite auxiliary sum and a positive integer m. After tensoring both sides with that same sum, every positive real path probe gives a one-copy comparison with ratio at most m/(m + 1).
 <!-- probesynthesiscatalyst:end -->
+
+
+<!-- special-linear-tensor-transport-manylines:start -->
+- [Logarithmic socle dimension over three elements](SpecialLinearTensorTransport/ManyLines.md) — The full determinant problem survives both small rank deficits over F3 with socle dimension at most log base three of the side plus four. Informal proof over fixed finite fields. The unrestricted reduction remains open.
+<!-- special-linear-tensor-transport-manylines:end -->
