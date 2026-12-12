@@ -5167,3 +5167,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- proof-elevenunknownsoverlocalizedmultiplezetaalgebras:start -->
 - [Eleven unknowns over finite localizations of the integral multiple zeta algebra](ElevenUnknownsOverLocalizedMultipleZetaAlgebras/README.md) — Under the Hoffman, confluence and five-integer inputs, one named odd zeta value gives uniform Diophantine representations even after arbitrary finite localization. Written proof.
 <!-- proof-elevenunknownsoverlocalizedmultiplezetaalgebras:end -->
+
+
+<!-- tensortraceextensions-results:start -->
+- [Tensor search, Fourier estimates and partial contractions](TensorTraceExtensions/README.md). Research drafts on trace separation, growing field multiplicities and the determinant gradient.
+<!-- tensortraceextensions-results:end -->
