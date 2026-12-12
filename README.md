@@ -6871,3 +6871,10 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 
 [Mathematical proof](Informal/HeightSix.md) · A strict majority theorem via pair closures and a counting inequality in intersection-closed families of rank at most five.
 <!-- heightsix:end -->
+
+
+<!-- sineequations:start -->
+### Encoding arbitrary integer sequences by loops on the real plane
+
+[Mathematical proof](Informal/SineEquations.md) · Completeness for polynomial solvability with the two sines named in the analytic case and with the coordinate difference also named in the continuous case.
+<!-- sineequations:end -->
