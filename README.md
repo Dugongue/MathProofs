@@ -6096,3 +6096,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- tensor-geometry-extremalcut:start -->
 - [A uniform bound for unitriangular matchings](Mathproof/TensorGeometry/ExtremalCut.lean). For a tricolored multiplicative matching of size $N$ in the binary unitriangular group of degree $n$, Lean proves $N^6\le 54^{\binom n2}$ using a balanced cut of the indices.
 <!-- tensor-geometry-extremalcut:end -->
+
+
+<!-- special-linear-tensor-transport-kernellist:start -->
+- [Almost perfect product pairings from a short list of kernels](SpecialLinearTensorTransport/KernelList.md) — Deterministic reduction in characteristic two for minimum border rank with two invertible contractions and logarithmic rational deficit or bounded geometric deficit in the third. Informal proof over fixed finite fields. The unrestricted reduction remains open.
+<!-- special-linear-tensor-transport-kernellist:end -->
