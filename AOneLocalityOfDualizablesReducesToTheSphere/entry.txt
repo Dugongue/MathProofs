@@ -1,0 +1,1 @@
+- [AOneLocalityOfDualizablesReducesToTheSphere](AOneLocalityOfDualizablesReducesToTheSphere/) — Over any base, every dualizable motivic spectrum is A¹-local iff the sphere is; integrally over fields with resolution (all Thom spectra), rationally over regular F_p-schemes without resolution.

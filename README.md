@@ -3812,3 +3812,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- h10-every-number-field-consequences-round-six-index:start -->
 - [H10EveryNumberFieldConsequencesRoundSixIndex](H10EveryNumberFieldConsequencesRoundSixIndex/) — Round six: twelve packages (every c.e. set is a soluble-fibre set, Π⁰₂/Σ⁰₃-complete density and weak approximation of soluble fibres, odd-degree points reduce to ℚ_(2), general type reduces in dimension, BLIN_2 for class number ≤ 2, skew-hermitian groups, Witt rings).
 <!-- h10-every-number-field-consequences-round-six-index:end -->
+
+
+<!-- a-one-locality-of-dualizables-reduces-to-the-sphere:start -->
+- [AOneLocalityOfDualizablesReducesToTheSphere](AOneLocalityOfDualizablesReducesToTheSphere/) — Over any base, every dualizable motivic spectrum is A¹-local iff the sphere is; integrally over fields with resolution (all Thom spectra), rationally over regular F_p-schemes without resolution.
+<!-- a-one-locality-of-dualizables-reduces-to-the-sphere:end -->
