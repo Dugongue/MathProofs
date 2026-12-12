@@ -6679,3 +6679,10 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 
 [Lean proof](Mathproof/MatchingSynthesisSolvable.lean) · Let G be a finite group with a nontrivial solvable normal subgroup. Every simultaneous triple product family in Gᵐ satisfies (∑ᵢ (|Xᵢ||Yᵢ||Zᵢ|)^(2/3))³ ≤ |G|^(3m) (27/32)ᵐ. This includes every nontrivial finite solvable group and allows arbitrary dependence across coordinates.
 <!-- matchingsynthesissolvable:end -->
+
+
+<!-- probesynthesisrate:start -->
+### Sharp order of the catalyst error for the mirror pair
+
+[Lean proof](Mathproof/ProbeSynthesisRate.lean) · For every N ≥ 3, the infimum of the relative error 4r − 1 over N-block catalysts comparing a unit path with the pair (4,1) and (1,4) lies between 1/(288 N²) and 18/N². Explicit integer dimensions using weights i²(N+1−i)² give the upper bound.
+<!-- probesynthesisrate:end -->
