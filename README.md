@@ -4577,3 +4577,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- proof-certifiedexponentialsolutionsets:start -->
 - [Computable witnesses for exponential systems](CertifiedExponentialSolutionSets/README.md) — Conditional on the family 382 differential rank assertions, enumerate dense witnesses and approximate compact solution sets at real and finite places. Written proof.
 <!-- proof-certifiedexponentialsolutionsets:end -->
+
+
+<!-- proof-padicmultiplereachabilityatarbitrarylogrank:start -->
+- [Multiple p-adic reachability at arbitrary logarithmic rank](PadicMultipleReachabilityAtArbitraryLogRank/README.md) — Conditional on p-adic Schanuel and effective truncated Vojta, decide simultaneous visits with Presburger constraints for split semisimple unit spectra at finitely many odd primes. Written proof.
+<!-- proof-padicmultiplereachabilityatarbitrarylogrank:end -->
