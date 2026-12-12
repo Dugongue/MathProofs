@@ -5946,3 +5946,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- fixed-quadratic-cones-with-variable-primitive-markings:start -->
 - [A fixed cone with varying primitive markings](ManinFixedMarks/ManinFixedMarks.lean). For every recursively enumerable set $R$ there is one homogeneous integral quadratic system. On its integer solutions the linear functional $(1+n^2)a-2nt+u$ takes every integer value if $n\in R$ and every value except $\pm1$ otherwise. Each functional is surjective on the ambient lattice. This proves the arithmetic realization using the [marked sphere selector](ManinExtensionProgram/SharpSixRetractions.md) and the [fixed quadratic map](ManinFixedImage/ManinFixedImage.lean). Lean 4.33 with `Mathproof.ManinFixedImage`.
 <!-- fixed-quadratic-cones-with-variable-primitive-markings:end -->
+
+
+<!-- simultaneous-residue-classes-for-a-universal-quadratic-image:start -->
+- [Simultaneous residue classes in a universal quadratic image](ManinResiduePrograms/ManinResiduePrograms.lean). For each odd modulus, uniformly recursively enumerable predicates can be assigned independently to its residue classes. One common step and a starting point per residue realize all of them along the same fixed line, at arbitrarily high powers of two. The construction uses the recursion theorem to select the predicate by the actual residue. Lean 4.33 with [ManinUniversalLine](ManinUniversalLine/ManinUniversalLine.lean).
+<!-- simultaneous-residue-classes-for-a-universal-quadratic-image:end -->
