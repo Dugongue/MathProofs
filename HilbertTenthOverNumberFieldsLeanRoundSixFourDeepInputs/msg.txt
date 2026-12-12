@@ -1,0 +1,10 @@
+Add HilbertTenthOverNumberFieldsLeanRoundSixFourDeepInputs: only deep inputs left
+
+Supersedes the round-five version. Proved: reduction of points at a good
+place (AEC VII.2.1), Deuring's Frobenius-in-Z[omega] for y^2 = x^3 + a^2
+(ordinary and supersingular), and the Kummer inertia step of Lemma 3.8.
+Remaining: v1 Prop 3.14 (Gross-Zagier/TYZ), KMM20 Thm 1.4, KMM Prop 8.17,
+and the Selmer count of Lemma 3.3. Axioms: propext, Classical.choice,
+Quot.sound. Partial formalization.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

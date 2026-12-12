@@ -3957,3 +3957,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- density-hardness-via-fibrations-reduces-to-soluble-fibre-sets-and-is-blocked-over-rational-bases-with-rationally-connected-fibres:start -->
 - [DensityHardnessViaFibrationsReducesToSolubleFibreSetsAndIsBlockedOverRationalBasesWithRationallyConnectedFibres](DensityHardnessViaFibrationsReducesToSolubleFibreSetsAndIsBlockedOverRationalBasesWithRationallyConnectedFibres/) — Density, WA, WWA and the Hilbert property are birational invariants; for point-dense fibrations density of X(K) equals density of the soluble-fibre set, which is decidable for quadric, Severi–Brauer, Châtelet and torus-torsor fibres; conditionally, rationally connected fibrations over rational or elliptic bases are density-decidable (partial, negative).
 <!-- density-hardness-via-fibrations-reduces-to-soluble-fibre-sets-and-is-blocked-over-rational-bases-with-rationally-connected-fibres:end -->
+
+
+<!-- hilbert-tenth-over-number-fields-lean-round-six-four-deep-inputs:start -->
+- [HilbertTenthOverNumberFieldsLeanRoundSixFourDeepInputs](HilbertTenthOverNumberFieldsLeanRoundSixFourDeepInputs/) — Lean: H10 undecidable over every number field from Alpöge's announced abc plus four deep external inputs (Gross–Zagier/TYZ, two Kai–Matsuda–Matsumoto results, a Selmer count); all textbook inputs now proved incl. point reduction, Deuring, the Kummer step (partial formalization, supersedes earlier versions)
+<!-- hilbert-tenth-over-number-fields-lean-round-six-four-deep-inputs:end -->
