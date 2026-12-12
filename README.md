@@ -6156,3 +6156,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- tensor-geometry-extremalaffine:start -->
 - [Tricolored matchings in group extensions with elementary abelian kernel](Mathproof/TensorGeometry/ExtremalAffine.lean). For a group with quotient of order $r$ and kernel isomorphic to the additive group of $\mathbb F_2^m$, Lean proves $4^m N^3\le (r 3^m)^3$ for every tricolored multiplicative matching of size $N$, including nonsplit extensions.
 <!-- tensor-geometry-extremalaffine:end -->
+
+
+<!-- tensor-geometry-pathreversal:start -->
+- [Unbounded single-copy reversals of asymptotic probe order](Mathproof/TensorGeometry/PathReversal.lean). Lean constructs two path sums with equal endpoint dimensions and standalone rates. Every single-path probe weakly favors the second asymptotically, while the first beats the second by any prescribed factor on one copy.
+<!-- tensor-geometry-pathreversal:end -->
