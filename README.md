@@ -6021,3 +6021,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- tensor-geometry-networkblocks:start -->
 - [Two-sided extraction bounds for sums of triangle tensors](Mathproof/TensorGeometry/NetworkBlocks.lean). For $B$ blocks with common product of edge dimensions $d>0$, Lean bounds every field-linear shared-label extraction by $Bd^{2/3}$. From any $k$ blocks with every edge dimension at least $2n+1$, a progression-free set of size $R(n)$ yields $k(2n+1)R(n)$ labels.
 <!-- tensor-geometry-networkblocks:end -->
+
+
+<!-- manin-undecidability-for-every-nonempty-multiplication-table:start -->
+- [An integer character from a rank-one slice](ManinScalarSlice/ManinScalarSlice.lean). If a scalar projection of an integral bilinear map is nonzero and its two-by-two minors vanish, the adjoint ring has an integer character. The same criterion on the reduced map yields undecidability for Manin systems. Applied to total mass, this proves undecidability for the convolution tensor of every nonempty finite multiplication table, including nonassociative tables without an identity. Lean 4.33 with `Mathproof.ManinKPFinal`.
+<!-- manin-undecidability-for-every-nonempty-multiplication-table:end -->
