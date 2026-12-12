@@ -6231,3 +6231,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- special-linear-tensor-transport-prime:start -->
 - [A prime extension gives a single exponential in the geometric deficit](SpecialLinearTensorTransport/Prime.md) — An always-correct expected polynomial reduction at logarithmic geometric third-mode deficit in characteristic two, with two invertible contractions and minimum border rank. Informal proof over fixed finite fields. The unrestricted reduction remains open.
 <!-- special-linear-tensor-transport-prime:end -->
+
+
+<!-- linear-checksum-locking-for-simultaneous-equations:start -->
+- [A linear checksum for simultaneous tests](ManinChecksumEdit/ManinChecksumEdit.lean). An adjustable checksum freezes every witness coordinate while only some selectors are active, even when the witnesses are unbounded integers. This turns a finite family of integer-valued equations into a unit-path query equivalent to having a common solution. Lean 4.33 with [ManinSelectorEdit](ManinSelectorEdit/ManinSelectorEdit.lean).
+<!-- linear-checksum-locking-for-simultaneous-equations:end -->
