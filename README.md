@@ -3772,3 +3772,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- rational-points-on-varieties-of-general-type-reduce-to-lower-dimension-over-every-number-field:start -->
 - [RationalPointsOnVarietiesOfGeneralTypeReduceToLowerDimensionOverEveryNumberField](RationalPointsOnVarietiesOfGeneralTypeReduceToLowerDimensionOverEveryNumberField/) — Effective Bombieri-Lang makes K-points on general-type varieties Turing reducible to lower dimension, so undecidable general-type families sit strictly above the least undecidable dimension, and hereditarily general-type varieties have computable points.
 <!-- rational-points-on-varieties-of-general-type-reduce-to-lower-dimension-over-every-number-field:end -->
+
+
+<!-- torus-groups-and-their-inversion-extensions-have-decidable-existential-theory-over-every-number-field:start -->
+- [TorusGroupsAndTheirInversionExtensionsHaveDecidableExistentialTheoryOverEveryNumberField](TorusGroupsAndTheirInversionExtensionsHaveDecidableExistentialTheoryOverEveryNumberField/) — For every K-torus T, the existential theory with constants of T(K) (and of index-2 inversion extensions such as O(2)) is decidable, so over every number field rotation groups are decidable exactly in dimension <= 2.
+<!-- torus-groups-and-their-inversion-extensions-have-decidable-existential-theory-over-every-number-field:end -->

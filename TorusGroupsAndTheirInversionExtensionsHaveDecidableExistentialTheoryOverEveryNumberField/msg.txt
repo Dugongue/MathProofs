@@ -1,0 +1,5 @@
+Add TorusGroupsAndTheirInversionExtensionsHaveDecidableExistentialTheoryOverEveryNumberField: torus groups decidable
+
+T(K) = finite x free abelian with computable roots; existential sentences are linear systems over T(K), settled by Smith normal form plus Neumann's covering lemma for inequations. Extends to index-2 inversion extensions (O(2), rank-one skew-hermitian U). Rotation groups: decidable exactly in dimension <= 2.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
