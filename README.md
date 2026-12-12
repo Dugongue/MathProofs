@@ -6761,3 +6761,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 
 [Mathematical proof](Informal/IntersectionPatterns.md) · A protocol recovers an intersection with N possible values using at most half the squared binary logarithm of N plus a logarithmic term. For signed matrix factorizations it gives a quadratic dependence on overlap. The unrestricted log-rank problem remains open.
 <!-- rankcoversparse:end -->
+
+
+<!-- tensor-methods-9-20261212:start -->
+- [Sparse matrix universality and binary minimum rank](TensorMethodsR9/README.md). Bounded branching preserves single-corner universality. Other proofs address diagonal completion, entropy slopes and disentanglement for convergent channels. Informal proofs with dependencies stated separately.
+<!-- tensor-methods-9-20261212:end -->
