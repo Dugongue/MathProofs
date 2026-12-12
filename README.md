@@ -6716,3 +6716,10 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- tensor-methods-6-20261212:start -->
 - [Negative corner entries of two zero-one matrices and rank gaps on tensor orbits](TensorMethodsCorner/README.md). For each computably enumerable set of positive integers, a pair of generators realizes exactly its negatives among the negative upper right entries of group elements. Includes a guide to six collections. Informal proofs with dependencies stated separately.
 <!-- tensor-methods-6-20261212:end -->
+
+
+<!-- fourlogarithmrank:start -->
+### Four exponentials from independence of at most four logarithms
+
+[Lean proof](Mathproof/FourLogarithmRank.lean) · Conditional reduction. Polarizing a singular two-by-two matrix against a single rational coordinate recovers a rational row or column ratio. Applying this to a basis selected from the four products proves the four exponentials conclusion assuming algebraic independence of rationally independent logarithms of algebraic numbers in sizes up to four. This premise follows mathematically from [Schanuel's conjecture](https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/README.md) and remains an explicit hypothesis in Lean.
+<!-- fourlogarithmrank:end -->
