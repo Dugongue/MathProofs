@@ -6316,3 +6316,10 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- special-linear-tensor-transport-sparselaw:start -->
 - [Sparse derivative laws at smaller aspect ratios](SpecialLinearTensorTransport/SparseLaw.md) — For uniform rectangular sources obtain expected polynomial time from a constant times n to the power 3/2, and at linear scale conditional on a positive-density singularity event. Informal proof over fixed finite fields. The unrestricted reduction remains open.
 <!-- special-linear-tensor-transport-sparselaw:end -->
+
+
+<!-- matchingsynthesisprime:start -->
+### Tricolored matchings over prime fields
+
+[Lean proof](Mathproof/MatchingSynthesisPrime.lean) · For any prime field, three tags may jointly choose a system of polynomial equations. If their total weighted degree is at most the sum of the coordinate weights and their common zeros on three lists occur exactly on the diagonal, the matching size satisfies a product bound with a single factor for the tag alphabet. The theorem allows different weights for each coordinate and different equations for each triple of tags.
+<!-- matchingsynthesisprime:end -->
