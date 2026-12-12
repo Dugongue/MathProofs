@@ -5689,3 +5689,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- tensor-geometry-extremallowerset:start -->
 - [Sharp ordered separation for coupled exclusion budgets](Mathproof/TensorGeometry/ExtremalLowerSet.lean). For every finite downward-closed set $D$ of allowed exclusion-count vectors, the exact maximum number of words is $|D|$ when each word passes its own tests and rejects all earlier words. Lean checks the upper bound over any field and attainment over the rationals.
 <!-- tensor-geometry-extremallowerset:end -->
+
+
+<!-- special-linear-tensor-transport-loophole:start -->
+- [Recovering random decompositions up to nearly twice the side](SpecialLinearTensorTransport/Loophole.md) — Randomized recovery and determinant comparison for cubes with independent uniform summands over fixed finite fields. Informal proof over fixed finite fields. The unrestricted reduction remains open.
+<!-- special-linear-tensor-transport-loophole:end -->
