@@ -5472,3 +5472,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- special-linear-tensor-transport-balanced:start -->
 - [Balanced cubes of hidden degree three](SpecialLinearTensorTransport/Balanced.md) — Graph isomorphism reduces to special linear comparison of concise cubes with three entries per index at most, with independent sign corrections. Informal proof over fixed finite fields. The unrestricted reduction remains open.
 <!-- special-linear-tensor-transport-balanced:end -->
+
+
+<!-- multivariate-marked-sphere-strata:start -->
+[Multivariate Marked Sphere Strata](MultivariateMarkedSphereStrata/README.md) gives an effective multivariate algebraic-stratum classification of full-rank 3-full marked sphere-extension families, with an exact relative-homotopy fibre factor; it is conditional on OpenAI's effective abc theorem, and its integral-parameter-curve and labelled Frobenius refinements are conditional on the explicitly stated effective Vojta and Dedekind-ERH inputs.
+<!-- multivariate-marked-sphere-strata:end -->
