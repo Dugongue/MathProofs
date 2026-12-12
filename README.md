@@ -6241,3 +6241,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- integral-and-compatible-local-degrees-on-one-symmetric-cubic:start -->
 - [Integral and compatible local degrees on one symmetric cubic](ManinCubicMarks/ManinCubicMarks.lean). For one fixed symmetric integral trilinear form, deciding whether a square-zero vector has degree one at the given mark is complete under injective computable reductions. Every mark has compatible degree-one solutions at all finite moduli. One signed sum of four square-zero vectors has degree one simultaneously at every mark. A linear automorphism transports any mark to any other, with no claim that it preserves the cubic. This combines the [extra square](ManinExtraSquare/ManinExtraSquare.lean) and [compatible solutions](ManinCompatibleMarks/ManinCompatibleMarks.lean) in the algebraic model of [SharpSixRetractions](ManinExtensionProgram/SharpSixRetractions.md). Lean 4.33.
 <!-- integral-and-compatible-local-degrees-on-one-symmetric-cubic:end -->
+
+
+<!-- the-equal-degree-spectrum-for-two-distinct-markings:start -->
+- [Equal degrees at two markings](ManinPairedMarks/ManinPairedMarks.lean). On the [marked cone](ManinFixedMarks/ManinFixedMarks.lean), marks $n+s,n-s$ for natural $n$ and nonzero integral $s$ have exactly the common degrees obtained by multiplying the degree spectrum at $n$ by $1+s^2$. For marks $j,k$ with odd sum, the common degrees are precisely the multiples of $4(4+(j-k)^2)$. Lean 4.33.
+<!-- the-equal-degree-spectrum-for-two-distinct-markings:end -->
