@@ -5367,3 +5367,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- proof-posslpwithcurveperiods:start -->
 - [PosSLP with logarithms and elliptic periods](PosSLPWithCurvePeriods/README.md) — For fixed constants and bounded output degree, reduce positivity to integer PosSLP under the curve-period subspace hypothesis. Conditional written proof with ineffective constants.
 <!-- proof-posslpwithcurveperiods:end -->
+
+
+<!-- proof-oraclejumpswithoutnewunitsinzetaalgebras:start -->
+- [Oracle jumps without new units in zeta algebras](OracleJumpsWithoutNewUnitsInZetaAlgebras/README.md) — One fixed integer quartic represents arbitrary oracle jumps in rings with the same rationalization and fraction field, and with only the two trivial units. Conditional written proof.
+<!-- proof-oraclejumpswithoutnewunitsinzetaalgebras:end -->
