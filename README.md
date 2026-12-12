@@ -5597,3 +5597,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- special-linear-tensor-transport-twobases:start -->
 - [Two bases of low-rank contractions suffice](SpecialLinearTensorTransport/TwoBases.md) — Ordinary TI decisions recover determinant witnesses and counts with two bounded ranks in unknown bases. With three such bases, graph isomorphism suffices. Informal proof over fixed finite fields. The unrestricted reduction remains open.
 <!-- special-linear-tensor-transport-twobases:end -->
+
+
+<!-- special-linear-tensor-transport-charts:start -->
+- [Listing images of contractions with a logarithmic bound](SpecialLinearTensorTransport/Charts.md) — A filtered module and affine charts recover determinant constraints with bounds constant in one mode and logarithmic in another. Informal proof over fixed finite fields. The unrestricted reduction remains open.
+<!-- special-linear-tensor-transport-charts:end -->
