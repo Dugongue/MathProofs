@@ -4802,3 +4802,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- proof-uniquecertificatesformovingunitequations:start -->
 - [Unique certificates for moving unit equations](UniqueCertificatesForMovingUnitEquations/README.md) — Under effective Vojta and the indicated binary form input, unambiguous polynomial-time verification recovers the full lists for bounded parameters. Written proof.
 <!-- proof-uniquecertificatesformovingunitequations:end -->
+
+
+<!-- proof-nonuniteigenvaluesinpadicsemialgebraicorbitproblem:start -->
+- [Nonunit eigenvalues in the p-adic semialgebraic orbit problem](NonunitEigenvaluesInPadicSemialgebraicOrbitProblem/README.md) — Decide single-time reachability for diagonalizable matrices at unit rank at most one, with a conditional arbitrary-rank extension for odd primes. Written proof.
+<!-- proof-nonuniteigenvaluesinpadicsemialgebraicorbitproblem:end -->
