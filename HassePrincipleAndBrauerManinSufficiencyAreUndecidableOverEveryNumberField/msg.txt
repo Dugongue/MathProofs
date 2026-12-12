@@ -1,0 +1,5 @@
+Add HassePrincipleAndBrauerManinSufficiencyAreUndecidableOverEveryNumberField: HP and BM-sufficiency undecidable over every number field
+
+Joins with Poonen's Chatelet counterexample (local points, no global points) and with Poonen's insufficiency threefold turn every H10(K) instance into a geometrically integral projective variety whose Hasse principle (resp. Brauer-Manin sufficiency) holds iff the instance is solvable. HP is Sigma^0_1-complete, BM-sufficiency Sigma^0_1-hard, over every number field. Also 2 <= least dimension of a Mazur counterexample <= n_Z(K)+1.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

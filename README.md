@@ -3492,3 +3492,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- non-big-galois-algebraic-fields-realise-the-first-order-top-in-every-turing-degree:start -->
 - [NonBigGaloisAlgebraicFieldsRealiseTheFirstOrderTopInEveryTuringDegree](NonBigGaloisAlgebraicFieldsRealiseTheFirstOrderTopInEveryTuringDegree/) — Th(L) <=_T Root(L)^(omega) for every algebraic field, and multiquadratic K_S attain it: Th(K_S) =_m Th(N,+,*,S), so every Turing degree d is deg Root of an algebraic field whose theory has degree d^(omega); Z is parameter-free definable in every non-big Galois algebraic field.
 <!-- non-big-galois-algebraic-fields-realise-the-first-order-top-in-every-turing-degree:end -->
+
+
+<!-- hasse-principle-and-brauer-manin-sufficiency-are-undecidable-over-every-number-field:start -->
+- [HassePrincipleAndBrauerManinSufficiencyAreUndecidableOverEveryNumberField](HassePrincipleAndBrauerManinSufficiencyAreUndecidableOverEveryNumberField/) — Over every number field, deciding whether a projective geometrically integral variety satisfies the Hasse principle is Sigma^0_1-complete, and deciding whether the Brauer-Manin obstruction is the only one is Sigma^0_1-hard; curves obey Mazur at every place, so a Mazur counterexample has dimension between 2 and n_Z(K)+1.
+<!-- hasse-principle-and-brauer-manin-sufficiency-are-undecidable-over-every-number-field:end -->
