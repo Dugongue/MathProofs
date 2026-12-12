@@ -5502,3 +5502,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- proof-finiteprogressionsrecovermaximalabeliantranslates:start -->
 - [Finite progressions recover maximal abelian translates](FiniteProgressionsRecoverMaximalAbelianTranslates/README.md) — A uniform geometric test recovers all maximal directions through a point. Under effective truncated Vojta the numbers of rational points failing the test have computable uniform bounds. Written proof.
 <!-- proof-finiteprogressionsrecovermaximalabeliantranslates:end -->
+
+
+<!-- period-filtered-marked-line-sieve:start -->
+[Period Filtered Marked Line Sieve](PeriodFilteredMarkedLineSieve/README.md) gives an informal effective finiteness theorem for Ganz line families carrying Manin--Lens synchronized Frobenius markings and elliptic period observations, under the explicit Mumford--Tate, period-orbit, effective Zilber--Pink, and truncated Vojta inputs; it requires bounded degree, normalized discriminant, and three-mark contact, and the prime-label realization additionally uses Dedekind ERH.
+<!-- period-filtered-marked-line-sieve:end -->
