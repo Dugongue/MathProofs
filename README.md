@@ -5047,3 +5047,8 @@ CanonicalBinaryQuadraticRepresentationsAreLatticeHard: every canonical form for 
 <!-- proof-stableprojectivesoverintegralmultiplezetavalues:start -->
 - [Stable projectives over the integral multiple zeta algebra](StableProjectivesOverIntegralMultipleZetaValues/README.md) — Under the numerical Hoffman and confluence assumptions, rank and determinant classify stable projectives, giving the entire K-zero ring through its square-zero Picard ideal. Written proof.
 <!-- proof-stableprojectivesoverintegralmultiplezetavalues:end -->
+
+
+<!-- proof-simultaneousperfectpowersinrecurrenceswithcompetingroots:start -->
+- [Simultaneous perfect powers in integer recurrences](SimultaneousPerfectPowersInRecurrencesWithCompetingRoots/README.md) — Under effective Vojta, classify all simultaneous powers for prescribed exponents, with effective variable-exponent results when several exponential terms persist. Written proof.
+<!-- proof-simultaneousperfectpowersinrecurrenceswithcompetingroots:end -->
