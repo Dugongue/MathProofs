@@ -3827,3 +3827,8 @@ A master law above the full-gate, feasible-ladder and linear-shadow laws, proved
 <!-- ktheory-of-motivic-spectra-splits-off-sh:start -->
 - [KTheoryOfMotivicSpectraSplitsOffSH](KTheoryOfMotivicSpectraSplitsOffSH/) — Compact motivic spectra split as SH ⊕ an A¹-null ideal for every additive invariant; motivic measures through MS or logSH factor through SH, so the K₀(Var) nilpotent is detected non-A¹-invariantly iff in SH.
 <!-- ktheory-of-motivic-spectra-splits-off-sh:end -->
+
+
+<!-- log-cohomology-is-a1-colocalization:start -->
+- [LogCohomologyIsA1Colocalization](LogCohomologyIsA1Colocalization/) — Via Park's MS = logSH: log motives of proper SNC pairs are A¹-local in MS(k), and log E-cohomology equals the A¹-colocalization E^♭ of the interior for every motivic spectrum E.
+<!-- log-cohomology-is-a1-colocalization:end -->

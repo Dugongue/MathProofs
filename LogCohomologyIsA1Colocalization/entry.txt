@@ -1,0 +1,1 @@
+- [LogCohomologyIsA1Colocalization](LogCohomologyIsA1Colocalization/) — Via Park's MS = logSH: log motives of proper SNC pairs are A¹-local in MS(k), and log E-cohomology equals the A¹-colocalization E^♭ of the interior for every motivic spectrum E.
