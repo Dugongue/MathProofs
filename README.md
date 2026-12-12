@@ -5572,3 +5572,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- december-theorems-and-applications:start -->
 **Consequences of the [December 12 manuscripts](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/history.md)**. Informal deductions and applications to bilinear decision problems, relative to the cited preprints. Additional hypotheses are indicated separately. [Schanuel and integer feasibility](DecemberTheoremsAndApplications/Algorithms.md)
 <!-- december-theorems-and-applications:end -->
+
+
+<!-- special-linear-tensor-transport-marginals:start -->
+- [A local word obstruction to orientation gadgets](SpecialLinearTensorTransport/Marginals.md) — Even coordinate flips and alternating permutations force individual flips in bounded-order systems below a superpolynomial size, even with arbitrary auxiliary kernels. Informal proof over fixed finite fields. The unrestricted reduction remains open.
+<!-- special-linear-tensor-transport-marginals:end -->
