@@ -7489,3 +7489,10 @@ On a symmetric K3 model every real patch admits a nonthin set of rational points
 
 Assuming the cited Diophantine definition of the integers in the rationals, existence of a rational geodesic ray from a marked conic is analytically complete even though the distance between marked points is computable. Written proof.
 <!-- InfiniteGeodesicsOnOneFanoHypersurface:end -->
+
+
+<!-- NonthinApproximationForTenPointConfigurations:start -->
+### [Simultaneous rank jumps for configurations V and IX](NonthinApproximationForTenPointConfigurations/README.md)
+
+Two symmetric elliptic pencils give simultaneous rank jumps in every real patch. Together with the other cases this gives nonthin rational points in every real open of every realizable normalized ten-point three-line configuration. Written proof with exact checks.
+<!-- NonthinApproximationForTenPointConfigurations:end -->
