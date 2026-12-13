@@ -7460,3 +7460,10 @@ One explicit coefficient of exponential type gives analytic completeness for pol
 
 Exact line distances on a marked Veronese give NP-completeness with a unary bound, NEXP-completeness with a binary bound and computably enumerable completeness with no bound. Written proof.
 <!-- BoundedLineChainsOnOneQuartic:end -->
+
+
+<!-- SimultaneousRankJumpsInConfigurationVIII:start -->
+### [Simultaneous rank jumps and nonthin approximation for configuration VIII](SimultaneousRankJumpsInConfigurationVIII/README.md)
+
+On a symmetric K3 model every real patch admits a nonthin set of rational points of fibre rank at least two in both projections. Written proof and exact checks of the rational curve and a simultaneous example.
+<!-- SimultaneousRankJumpsInConfigurationVIII:end -->
