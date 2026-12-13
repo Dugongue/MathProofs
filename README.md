@@ -7112,3 +7112,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- proof-onepolynomialtransformsprojectivesystemsintosmoothhypersurfaces:start -->
 - [One polynomial transforms projective systems into smooth hypersurfaces](OnePolynomialTransformsProjectiveSystemsIntoSmoothHypersurfaces/) — Under effective Vojta, a single polynomial in the input coefficients produces a smooth hypersurface with exactly the original points, simultaneously over every bounded-degree extension of any rational function field over the rationals. Written proof pending review.
 <!-- proof-onepolynomialtransformsprojectivesystemsintosmoothhypersurfaces:end -->
+
+
+<!-- proof-allsymmetricmappingdegreesetsindimensionseven:start -->
+- [All symmetric mapping degree sets in dimension seven](AllSymmetricMappingDegreeSetsInDimensionSeven/) — A fixed aspherical seven-manifold realizes exactly the symmetric c.e. subsets of the integers containing zero as the source varies, addressing the lower dimension question in Ganz. Written proof pending review.
+<!-- proof-allsymmetricmappingdegreesetsindimensionseven:end -->
