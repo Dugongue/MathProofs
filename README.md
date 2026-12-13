@@ -7633,3 +7633,10 @@ In two variables complex frequency rank two and rational rank at least three suf
 
 Real ray existence on a marked conic is complete analytic. On rational marks real and rational answers agree, and the index problem is lightface analytic complete. No Diophantine definability assumption. Written proof.
 <!-- AnalyticallyCompleteGeodesicsOnOneQuartic:end -->
+
+
+<!-- TraceCubicAndExplicitCoefficients:start -->
+### [A fixed trace cubic and Lorentz quadric for arbitrary projective equations](TraceCubicAndExplicitCoefficients/README.md)
+
+A trace inequality recognizes a Veronese locus on ordered-field points. The companion coefficient formula gives an explicit smooth reduction at five for the cubic line construction. Written proofs.
+<!-- TraceCubicAndExplicitCoefficients:end -->
