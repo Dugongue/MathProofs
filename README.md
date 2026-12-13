@@ -6982,3 +6982,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- congruent-number-descent:start -->
 - [Congruent numbers and rational points](Mathproof/NumberTheory/GanzCongruentTriangle.lean). For positive rational n, a rational right triangle of area n exists exactly when y² = x³ − n²x has a rational point with y ≠ 0. A [fourth-power descent](Mathproof/NumberTheory/GanzCongruentDescent.lean) excludes all areas twice a nonzero rational square.
 <!-- congruent-number-descent:end -->
+
+
+<!-- ganz-stable-motives:start -->
+- [StableIntegralMotivesOfAbelianVarieties](StableIntegralMotivesOfAbelianVarieties/) — A product isomorphism B × A ≅ A² gives stable integral isomorphisms in Chow motives, noncommutative Chow motives and motivic spectra. Includes the application to Ganz’s Question 12.3.
+<!-- ganz-stable-motives:end -->
