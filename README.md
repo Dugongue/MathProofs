@@ -7604,3 +7604,10 @@ Uniform rational coefficients and a smoothness certificate in characteristic fiv
 
 Junctions for two lines encode arbitrary projective families over number fields with a real place. With the stated Diophantine input, deciding between distance two and three along one fixed line is computably enumerable complete despite local distance two. Written proof.
 <!-- TwoOrThreeLinesOnOneSmoothCubic:end -->
+
+
+<!-- FrequencyRankAndAnalyticCompleteness:start -->
+### [Analytic completeness for finite sums of linear exponentials](FrequencyRankAndAnalyticCompleteness/README.md)
+
+In two variables complex frequency rank two and rational rank at least three suffice for analytic hardness. A bounded nonnegative real trigonometric example has integral derivatives at the origin. Written proof.
+<!-- FrequencyRankAndAnalyticCompleteness:end -->
