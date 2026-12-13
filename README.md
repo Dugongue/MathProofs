@@ -7698,3 +7698,10 @@ Exact point realization spaces in all 260 types are geometrically irreducible wi
 
 Analytic hardness for exponential sums of complex frequency rank two and rational rank at least three survives algebraic amplitudes up to translation and an arbitrary constant term. Written proof.
 <!-- AlgebraicAmplitudesForAnalyticCompleteness:end -->
+
+
+<!-- AllCountablyInfiniteGeodesicRanksOnOneQuartic:start -->
+### [Every countably infinite ordinal as a geodesic rank on one smooth quartic](AllCountablyInfiniteGeodesicRanksOnOneQuartic/README.md)
+
+The extension ranks of finite real geodesics realize every countable nonzero limit ordinal on a single conic. Computable ordinals can be realized at rational points simultaneously over the reals and the rationals. Written proof.
+<!-- AllCountablyInfiniteGeodesicRanksOnOneQuartic:end -->
