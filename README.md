@@ -7540,3 +7540,10 @@ Two exponential coordinates and any entire function singling out one lattice poi
 
 An elementary construction realizes affine bilinear incidence by the full set of real lines. With the cited Diophantine input this realizes arbitrary computably enumerable graph distances multiplied by four on a conic. Written proof.
 <!-- ComputablyEnumerableGraphsOnSmoothQuartics:end -->
+
+
+<!-- ThreeLinesOnOneSmoothQuartic:start -->
+### [A jump from two lines to three on one smooth quartic](ThreeLinesOnOneSmoothQuartic/README.md)
+
+Assuming the cited Diophantine definition, two-line reachability is decidable on the constructed quartic and three-line reachability is computably enumerable complete from one fixed point. Written proof.
+<!-- ThreeLinesOnOneSmoothQuartic:end -->
