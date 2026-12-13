@@ -7775,3 +7775,8 @@ For each fixed face size bound, one smooth cubic realizes all computably enumera
 
 Almost every configuration has a geometrically irreducible exact realization space with Zariski dense rational points. Separate proofs cover the graph criterion, the probability estimates for labelled and unlabelled types, and elliptic fibrations of rank at least four.
 <!-- RationalDensityInAlmostAllCubicConfigurations:end -->
+
+
+<!-- tensor-projective-pencils:start -->
+- [Projective pencils, contraction ranks and local tests](TensorProjectivePencils/README.md). Deterministic tensor transport under three families of errors and the limits of local scores on rigid tensors.
+<!-- tensor-projective-pencils:end -->
