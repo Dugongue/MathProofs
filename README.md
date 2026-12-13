@@ -7654,3 +7654,8 @@ Strong Weihrauch equivalence holds already for real starting points on one conic
 
 A conic and disjoint line on a smooth cubic encode projective families by distances two and three. With the cited Diophantine input one cubic realizes all computably enumerable bipartite graphs while all local cross distances are two. Written proof.
 <!-- UniversalBipartiteDistancesOnOneCubic:end -->
+
+
+<!-- milnor-k-ring-complexity:start -->
+- [First-order complexity of Milnor K-rings without full roots of unity](MilnorKRingComplexity/Proof.md) — For every fixed number field and every fixed odd modulus, existential truth is NP-complete and first-order truth is AEXP(poly)-complete. The proof uses an extra cyclotomic reciprocity map. Includes even moduli under stated hypotheses. Written proof pending review.
+<!-- milnor-k-ring-complexity:end -->
