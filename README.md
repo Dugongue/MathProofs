@@ -7269,3 +7269,10 @@ On a positive-dimensional component of connected cubic configuration moduli that
 
 Line incidence through a marked point on a smooth cubic in projective dimension at least 41 is computably equivalent to rational solubility of cubics in at most 13 variables. Using recent preprints gives dimension 36 and nine variables. One fixed smooth cubic suffices in sufficiently high dimension.
 <!-- RationalLinesThroughPointsOnSmoothCubics:end -->
+
+
+<!-- EllipticFibrationsFromThreePaths:start -->
+### [Elliptic fibrations from three paths](EllipticFibrationsFromThreePaths/README.md)
+
+For every connected cubic point-line configuration with at least nine points, a positive-dimensional moduli component that is not uniruled, if present, is birational to an elliptic fibration over a stably rational base. Written proof via three path constraints.
+<!-- EllipticFibrationsFromThreePaths:end -->
