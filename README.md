@@ -7659,3 +7659,8 @@ A conic and disjoint line on a smooth cubic encode projective families by distan
 <!-- milnor-k-ring-complexity:start -->
 - [First-order complexity of Milnor K-rings without full roots of unity](MilnorKRingComplexity/Proof.md) — For every fixed number field and every fixed odd modulus, existential truth is NP-complete and first-order truth is AEXP(poly)-complete. The proof uses an extra cyclotomic reciprocity map. Includes even moduli under stated hypotheses. Written proof pending review.
 <!-- milnor-k-ring-complexity:end -->
+
+
+<!-- smooth-rational-curve-incidence:start -->
+- [Undecidable incidence for one smooth rational curve](SmoothRationalCurveIncidence/Proof.md) — On a fixed smooth hypersurface of general type, incidence with one smooth rational curve of unrestricted degree is computably enumerable complete. All geometric witnesses in the construction descend to the rationals. Written proof pending review.
+<!-- smooth-rational-curve-incidence:end -->
