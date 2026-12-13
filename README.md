@@ -7521,3 +7521,8 @@ Two symmetric elliptic pencils give simultaneous rank jumps in every real patch.
 <!-- tensor-quotient-search:start -->
 - [Tensor isomorphism by quotient searches and large group actions](TensorQuotientSearch/README.md). Prescribed determinant witnesses for structured errors, rectangular tensors and large transvection groups.
 <!-- tensor-quotient-search:end -->
+
+
+<!-- simultaneous-quadratic-local-tests:start -->
+- [Simultaneous local tests on products of quadric complements](SimultaneousQuadraticLocalTests/Proof.md) — An alternating form controls the reciprocity constraints between prime generators. This gives a decision procedure for coupled local conditions on products of quadric complements in projective dimensions at least three with a common isotropic place. The ternary extension requires a spanning condition. Written proof pending review.
+<!-- simultaneous-quadratic-local-tests:end -->
