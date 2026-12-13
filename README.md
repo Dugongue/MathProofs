@@ -7419,3 +7419,10 @@ An infinite family of binary norm forms exhibits independent global representati
 
 On one smooth quartic with weak approximation, rational line connectivity realizes a universal computably enumerable equivalence relation on marked points. Every pair has a rational conic and local chains of at most two lines. Written proof.
 <!-- UndecidableLineChainsOnAFanoQuartic:end -->
+
+
+<!-- SparseUniversalDiagonalObstructions:start -->
+### [Universal diagonal obstructions with sparse factorizations](SparseUniversalDiagonalObstructions/README.md)
+
+Arbitrary finite simplicial complexes still occur for diagonal rank-two completion with squarefree entries whose prime incidence graph has maximum degree three and arbitrarily large girth. Written proof.
+<!-- SparseUniversalDiagonalObstructions:end -->
