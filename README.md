@@ -7057,3 +7057,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- ganz-equivariant:start -->
 - [EquivariantMotivesOfQuaternionicPowers](EquivariantMotivesOfQuaternionicPowers/) — Stable integral equivariant noncommutative motives agree for all finite integral linear actions on powers of the quaternionic pair, including categorical symmetric powers.
 <!-- ganz-equivariant:end -->
+
+
+<!-- proof-positiveexistentialarithmeticonarithmeticcurves:start -->
+- [Positive existential arithmetic on arithmetic curves](PositiveExistentialArithmeticOnArithmeticCurves/) — Gives a criterion for all c.e. relations to be positive existential on arithmetic curves, including torsion nilpotents. Reduces the analogous classification for general finite type rings to the domain case. Written proof pending review.
+<!-- proof-positiveexistentialarithmeticonarithmeticcurves:end -->
