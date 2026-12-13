@@ -6922,3 +6922,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- proof-circuitgraphsinthelowbitsofoneparabola:start -->
 - [Circuit graphs in the low bits of one parabola](CircuitGraphsInTheLowBitsOfOneParabola/) — Counting points with even first coordinate is #P-complete even with a known total and an exact uniform sampler. One family has VNP-complete digit enumerators over every field. Written proof, pending independent review.
 <!-- proof-circuitgraphsinthelowbitsofoneparabola:end -->
+
+
+<!-- proof-diophantineintegersinallfinitelygeneratedfieldsofcharacteristiczero:start -->
+- [Diophantine integers in every finitely generated field of characteristic zero](DiophantineIntegersInAllFinitelyGeneratedFieldsOfCharacteristicZero/) — Using Jaswal–Ryan Lemma 2.10(b) for constants and their Theorem A for integers, one polynomial per field defines the integers in all its unital subrings with integer witnesses. Written proof, pending independent review.
+<!-- proof-diophantineintegersinallfinitelygeneratedfieldsofcharacteristiczero:end -->
