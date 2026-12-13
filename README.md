@@ -7283,3 +7283,10 @@ For every connected cubic point-line configuration with at least nine points, a 
 
 Decidability of unrestricted symmetric integer completion at rank at most two is equivalent to decidability on disjoint unions of paths of at most five edges, with at most one loop per path and all labels nonzero. Written proof.
 <!-- SymmetricRankTwoCompletionOnShortPaths:end -->
+
+
+<!-- FixedSmoothCubicForNineVariableForms:start -->
+### [One smooth cubic in dimension 490 suffices](FixedSmoothCubicForNineVariableForms/README.md)
+
+Every rational cubic form in at most nine variables has its projective rational zeros realised by lines through a mark on one fixed smooth cubic. The marks lie on a smooth quadric and depend polynomially on the input with degree at most four. Written proof.
+<!-- FixedSmoothCubicForNineVariableForms:end -->
