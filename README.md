@@ -6967,3 +6967,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- proof-whichintegersetshaveoneequationineverysubring:start -->
 - [Which integer sets have one equation in every subring?](WhichIntegerSetsHaveOneEquationInEverySubring/) — A classification for finite-type rings of characteristic zero by connected factors, congruence, rational reducedness and computable enumerability. Infinite-set sufficiency uses the Jaswal–Ryan inputs. Written proof, pending independent review.
 <!-- proof-whichintegersetshaveoneequationineverysubring:end -->
+
+
+<!-- proof-ambientdiophantineintegerscancrossdisconnectedgenericfibres:start -->
+- [Defining the integers across a disconnected generic fibre](AmbientDiophantineIntegersCanCrossDisconnectedGenericFibres/) — For graph gluings of punctured lines, the criterion changes from characteristic-zero edges to infinite quotient edges when witnesses can lie in the ambient ring. Uses Jaswal–Ryan over the rationals. Written proof, pending independent review.
+<!-- proof-ambientdiophantineintegerscancrossdisconnectedgenericfibres:end -->
