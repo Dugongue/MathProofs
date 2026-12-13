@@ -7896,3 +7896,8 @@ For connected simple cubic graphs the general trilinear complete intersections a
 <!-- cross-ratio-one-sided-support:start -->
 - [A cross ratio invisible to rank over every extension field](CrossRatioAndOneSidedSupport/Proof.md) — A construction preserving rank after all field extensions and row spaces at a chosen extension degree for q at least four. The proposed matching lower bound is a sketch. Written proof pending review.
 <!-- cross-ratio-one-sided-support:end -->
+
+
+<!-- smooth-genus-one-existence-outline:start -->
+- [A possible extension to smooth genus-one curves](SmoothGenusOneExistenceOutline/Proof.md) — Incomplete research outline. The genus-one question remains open here. The uniform linear systems, boundary lifting and survival of sections require verification. Includes the supporting genus-zero argument.
+<!-- smooth-genus-one-existence-outline:end -->
