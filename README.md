@@ -7763,3 +7763,8 @@ For each fixed face size bound, one smooth cubic realizes all computably enumera
 <!-- smooth-rational-curve-parameters:start -->
 - [Which hypersurfaces in a family contain smooth rational curves?](SmoothRationalCurveParameters/Proof.md) — Any computably enumerable integer set occurs on an open parameter line. The second construction fixes the hypersurface and varies only one point, with a consequence for second-order arithmetic. Written proof pending review.
 <!-- smooth-rational-curve-parameters:end -->
+
+
+<!-- ternary-diagonalization-over-pid:start -->
+- [Undecidable diagonalization of unimodular ternary forms over a computable principal ideal domain](TernaryDiagonalizationOverAPID/Proof.md) — Over a fixed localization of the Gaussian integers with decidable unit group, diagonalizability for determinant one is computably enumerable complete already in rank three. A single equation over its Witt ring has the same complexity. Written proof pending review.
+<!-- ternary-diagonalization-over-pid:end -->

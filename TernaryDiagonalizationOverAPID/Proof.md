@@ -1,0 +1,211 @@
+# Undecidable diagonalization of unimodular ternary forms over a computable principal ideal domain
+
+Research note. Informal proof pending independent verification and broader priority checks. The argument combines a graph of Gaussian quadratic residues with strong approximation for quaternion norm forms.
+
+## The result
+
+There exists a fixed computable localization $R$ of $\mathbb Z[i]$, inverting $2$ and a computable set of odd prime ideals of density zero, with the following properties.
+
+1. Given an invertible symmetric $3\times3$ matrix $A$ over $R$ of determinant $1$, deciding whether some $P\in\mathrm{GL}_3(R)$ makes $P^tAP$ diagonal is computably enumerable complete.
+2. Over the classical Witt ring $W(R)$ the fixed system $X^2=Y^2=0,\ XY=t$ is computably enumerable complete when the one input $t$ is presented by a unimodular symmetric matrix of size four. Equivalently a single multiplication equation over the nonunital fundamental ideal with this input is computably enumerable complete.
+3. The first-order theory of $W(R)$ has the degree of true arithmetic. In the opposite direction, systems of equations with only integer coefficients over $W(R)$ have the same solvability as over $\mathbb F_2$.
+
+The ring $R$ is a principal ideal domain with decidable unit group. Every input matrix in the reduction is diagonalizable over the fraction field and over all the local rings of $R$. The undecidability concerns a global basis.
+
+## 1. The prime graph
+
+Use the construction of *An arithmetic Witt subring of a decidable Witt ring*, briefly recalled here. Start with a computable graph $G$. In one component take the computable random graph in which $a<b$ are adjacent when bit $a$ of $b$ is one. In a disjoint part take vertices $s_n,t_n,w_{n,j}$ for $n,j\ge0$. Put in the two edges from $w_{n,j}$ to $s_n,t_n$ precisely if machine $n$ on its own index halts for the first time at step $j$. This is a decidable edge relation. The two vertices $s_n,t_n$ are connected exactly in the halting case. Add two private leaves to each original vertex to form $H$. This preserves connectivity between original vertices.
+
+In $k=\mathbb Q(i)$ assign a distinct odd prime ideal to each vertex of $H$, with generator $\pi_v$ a square at the unique dyadic place. Arrange that $\pi_v$ is a nonsquare at the prime of $w$ exactly when $v,w$ are adjacent, for $v\ne w$. Inductively require the prescribed residues at earlier primes and a sufficiently deep congruence to $1$ at the dyadic prime. The ray class theorem gives infinitely many prime generators and reciprocity gives the reverse residue tests. Choose strictly increasing norms exceeding $2^j$ at step $j$ by effective search. Thus the chosen set $D$ is decidable and has density zero. Put $R=\mathbb Z[i][1/2,\pi_v^{-1}:v\in H]$. Membership and unit testing use Gaussian factorization.
+
+For $a,b\in R^\times$ let $a_v,b_v$ be the parities of their valuations at chosen primes. The support of the nonsplit local quaternion algebras of $(a,b)$ is represented by the vector
+
+$$
+\sum_{\{v,w\}\in E(H)}(a_v b_w+a_w b_v)(e_v+e_w)
+\tag{1}
+$$
+
+over $\mathbb F_2$, with $e_v$ a coordinate unit vector. Indeed the prime generators have these pairings, self-symbols vanish since $-1$ is square, and the Gaussian units and the dyadic generator contribute zero by reciprocity and the dyadic square conditions.
+
+**Connectivity lemma.** For distinct vertices $s,t$, some quaternion $(a,b)$ with $a,b\in R^\times$ has support $\{s,t\}$ if and only if $s,t$ are connected in $H$.
+
+Every sum in (1) has even parity on each connected component. Conversely take a shortest path from $s$ to $t$. It has no chord. Take $a$ to be the product of the generators at alternating vertices of the path and $b$ the product at the other vertices. Formula (1) is precisely the boundary of this path. In the particular halting component the path, when it exists, has length two.
+
+## 2. Constructing the input without knowing connectivity
+
+For each $n$ let $B$ be the quaternion algebra over $k$ ramified exactly at $s_n,t_n$. It exists by Brauer–Hasse–Noether, and it can be found by enumerating symbol presentations over $k$ and computing the finite Hilbert support. It need not have a symbol presentation by units of $R$.
+
+Let $q$ be the reduced norm on the three-dimensional trace-zero subspace of $B$. In the presentation $(a,b)$ it has diagonal coefficients $-a,-b,ab$, so its determinant is a square and its even Clifford algebra is $B$. For the determinant convention we use the Gram matrix $A$ with $q(x)=x^tAx$.
+
+There exists a free unimodular $R$-lattice for $q$. At almost all primes the coordinate lattice is unimodular. At any remaining noninverted prime the quaternion is split. The trace-zero matrices in $\mathrm M_2(\mathcal O_v)$ with determinant form give a unimodular lattice, since $2$ is a unit. These local lattices patch to a global $R$-lattice. In detail, bound the finitely many modifications above and below by scalar multiples of the coordinate lattice. The quotient of these two global bounds is a finite torsion module, and prescribed intermediate submodules at the finitely many primes determine a submodule by the primary decomposition. Its preimage is the required lattice. It is free over the principal ideal domain $R$.
+
+Its Gram determinant is a unit of $R$ square in $k$. A square root in $k$ is also a unit of $R$ by valuations. Rescale one basis vector to obtain determinant exactly one. The resulting matrix $A_n$ can be found without computing a halting time. Enumerate $k$-bases of the trace-zero space until the Gram matrix lies in $R$ and has determinant one. The lattice argument proves termination.
+
+## 3. Integral isometry in the genus used here
+
+**Lemma.** Any two free unimodular $R$-lattices in this same ternary space are isometric by a rational rotation carrying one lattice onto the other.
+
+Write the lattices as $L,M$. At every noninverted place $v$, unimodular lattices of the same dimension and determinant squareclass over the odd local integer ring are isometric. This follows from the finite-field classification and smooth lifting of orthogonal isometries. A reflection in a vector of unit norm corrects determinant when necessary. Thus choose a local rotation $g_v$ carrying $L_v$ to $M_v$, taking the identity wherever the lattices agree. The spinor norms of rotations stabilizing $L_v$ contain all unit squareclasses. Indeed the reduction of the ternary lattice contains a hyperbolic plane, so unit values lift by smoothness and the product of two unit reflections gives the desired class.
+
+The spinor norm on the rational rotation group is onto $k^\times/k^{\times2}$. Conjugation by $B^\times$ on its pure quaternions induces the reduced norm modulo squares as spinor norm. The reduced norm is surjective by Hasse–Schilling–Maass since $k$ has no real places. For background on spinor norms and integral representation see [Colliot-Thélène and Xu, §§5–7](https://arxiv.org/abs/0712.1957).
+
+Choose $c\in k^\times$ matching the valuation parities of the spinor norms of all $g_v$ at noninverted places. This is possible by principality, since only finitely many are odd. Take a rational rotation $g$ of spinor norm $c$. By right multiplication of each $g_v$ by a stabilizer rotation, arrange that $g^{-1}g_v$ has trivial spinor norm locally. Thus the open set of spin elements $h_v$ for which $gh_vL_v=M_v$ is nonempty at every noninverted place. Here we use the spin action on the ternary space. Almost everywhere ambient integral spin elements suffice, since the rational action spreads out and the standard lattices agree there.
+
+The spin group is $\mathrm{SL}_1(B)$, a simply connected absolutely almost simple group noncompact at the complex place. Strong approximation off that place gives a rational spin element in these opens, leaving the inverted primes unrestricted. Equivalently apply [Cao, Huang and Zhang, Theorem 1.2](https://arxiv.org/pdf/2509.23320) to the four-variable reduced norm equal to one. Thus $ghL=M$ since the localizations agree at all maximal ideals of $R$. This proves the lemma.
+
+## 4. Reduction to diagonalization
+
+If $A_n$ is diagonalizable over $R$, write its diagonal form as $\langle u,v,w\rangle$. The entries are units since the determinant is a unit. Its even Clifford algebra is $(-uv,-uw)$, a symbol of two units with support $\{s_n,t_n\}$. The connectivity lemma implies that machine $n$ halts.
+
+Conversely if the machine halts, take units $a,b$ from the path in §1. The algebra $(a,b)$ and $B$ have identical ramification and are therefore isomorphic. The pure quaternion basis in this new presentation gives a free unimodular diagonal lattice of form $\langle-a,-b,ab\rangle$ in the same space. The lemma in §3 carries the lattice of $A_n$ onto this one. Pulling back its diagonal basis proves diagonalizability over $R$.
+
+This is a computable many-one reduction of the diagonal halting set. Enumerating changes of basis over $R$ gives the matching upper bound.
+
+## 5. Reduction to one product in the Witt ring
+
+Take the input $t_n$ represented by $\langle1\rangle\perp A_n$, a unimodular matrix of size four and determinant one. Over $k$ it is the full quaternion norm form. Its Clifford invariant is the class of $B$.
+
+Write $J$ for the fundamental ideal of $W(R)$. By intersection with a generic Lagrangian, as in *An arithmetic Witt subring of a decidable Witt ring*, $W(R)$ injects into $W(k)$. Since $-1$ is square, every even-dimensional class over $k$ squares to zero. Indeed the square of a sum of diagonal lines is the sum of their squares in characteristic two, and each line squares to $1$. An odd-dimensional class squares to $1$. Thus $X^2=0$ defines $J$.
+
+If $X,Y\in J$, their signed discriminants are represented by units of $R$, using unimodular matrices and freeness of the modules. The product in $W(k)$ has Clifford invariant the quaternion of these discriminants. Therefore $XY=t_n$ forces connectivity. If the path exists, take $X=\langle1,-a\rangle$ and $Y=\langle1,-b\rangle$ for the units supplied by §1. Their product is the norm form of $(a,b)$ and hence equals $t_n$ by injectivity. Enumerating unimodular forms and comparing generically gives the matching computable-enumerability bound.
+
+The matrix encoding of the variable coefficient matters. The parameter is always specified by a unimodular matrix over $R$. Supplying a diagonal presentation by units would already solve the hard instance. Integer-coefficient equations alone have exactly the solutions in the sense of existence given by the prime subfield $\mathbb F_2$, since the dimension parity map retracts the ring onto that field.
+
+## 6. First-order degree
+
+The graph interpretation in *An arithmetic Witt subring of a decidable Witt ring* recovers $G$ and its finite subsets in the pure ring. Vertices of degree at least three in $G$ are exactly the random-graph component. Indeed its vertices have infinite degree and every other vertex has degree at most two. Restrict the interpretation to this definable component and use the finite-cardinality construction there to obtain standard arithmetic. The reverse reduction follows from the computable presentation of $W(R)$. This proves all three assertions.
+
+The three equations with input $t_n$ can even be replaced by one equation
+$$
+ (X+X^2)(Y+Y^2)=t_n.
+$$
+Indeed $X^2$ equals the scalar dimension parity of $X$, so the map $X\mapsto X+X^2$ has image exactly $J$ and is the identity there.
+
+For the diagonalization question on determinant-one forms the dimension three is minimal. A binary determinant-one form is split over $k$ since $-1$ is square. Scale a nonzero isotropic vector to a primitive vector over the principal ideal domain. Unimodularity supplies a vector pairing to one with it. Subtracting half the norm of the latter times the first vector produces a hyperbolic pair. It spans the lattice since its Gram determinant is a unit. The sum and difference of the pair give an orthogonal basis since two is invertible.
+
+
+---
+
+# An arithmetic Witt subring of a decidable Witt ring
+
+Research note. Informal proof, pending independent audit and priority review. All Witt rings below are classical rings of nonsingular quadratic forms modulo metabolic forms.
+
+## The result
+
+Let $k=\mathbb Q(i)$ and $\mathcal O=\mathbb Z[i]$. For a set $D$ of odd prime ideals let $R_D$ be the localization of $\mathcal O$ inverting $2$ and all primes of $D$.
+
+**Theorem.** For every computable countably infinite simple graph $G$ there is a computable set $D$ of prime ideals of density zero such that $W(R_D)$ interprets the graph $G$ together with its finite subsets and membership. The interpretation uses fixed first-order formulas in the pure ring language, independent of $G$. The construction is uniform in a decision algorithm for adjacency on $\mathbb N$.
+
+In particular one can choose $D$ so that the first-order theory of $W(R_D)$ has the degree of true arithmetic. Yet $W(R_D)$ embeds into $W(\mathbb Q(i))$, whose first-order theory is decidable by *The first-order theory of the Witt ring of a number field*. Other computable sets of prime ideals of density zero yield elementary subrings isomorphic to the ambient Witt ring by *When localizing a number ring preserves its Witt theory*.
+
+The central point is that the primes in $D$ can be recognized through the multiplication of forms without adding a predicate to the ring.
+
+## 1. Prescribing a graph of quadratic residues
+
+From $G$ form a graph $H$ by adding two private leaves at each original vertex. Each leaf has just the edge to its own original vertex. Call the original vertices centers. Enumerate all vertices of $H$ effectively.
+
+We choose a distinct odd principal prime ideal for each vertex $v$, with generator $\pi_v$ a square in the unique dyadic completion of $k$. At every pair of distinct chosen primes impose that $\pi_v$ is a nonsquare at the prime of $w$ exactly when $v,w$ are adjacent in $H$.
+
+At a finite stage prescribe nonsquare or square unit residues at each earlier prime, according to adjacency, and prescribe residue $1$ modulo a sufficiently high dyadic power to force a local square. The Chinese remainder theorem supplies a simultaneous unit residue class for that modulus. The ray class theorem gives infinitely many principal primes with a generator in the required class. Indeed a prime in the ray class of the principal ideal of a representative has such a generator. Hilbert reciprocity makes the reverse residue bits agree, since the two primes involved are the only possible places of nontrivial pairing. There is no real place and the two generators are dyadic squares. Compare the classical rational-prime graph construction in [Cameron, *The Random Graph Revisited*](https://www.math.uni-bielefeld.de/~rehmann/ECM/cdrom/3ecm/pdfs/pant3/camer.pdf).
+
+Search for generators in order of increasing norm subject to each new norm being strictly larger than the previous one and greater than $2^n$ at step $n$. This is effective over the Gaussian integers. The resulting set $D$ is decidable by running the construction up to the queried norm, and has density zero since there are only $O(\log X)$ chosen prime ideals of norm at most $X$.
+
+## 2. The multiplication table of even forms
+
+Write $A=W(R_D)$ and view it in $W(k)$. To see injectivity, if a nonsingular form is Witt trivial generically, intersect a generic Lagrangian with the original module. This saturated half-rank submodule is a direct summand over the principal ideal domain $R_D$ and equals its orthogonal complement, proving triviality over $R_D$.
+
+Let $J$ be the even-dimensional classes in $A$. The ambient ring has characteristic two, because $-1$ is square, and its fundamental ideal $I$ satisfies $I^3=0$. Indeed every three-fold Pfister form is isotropic by Hasse–Minkowski and the local dimension bound, hence hyperbolic. It follows that $J$ is defined in $A$ by $x^3=0$, since odd-dimensional classes remain odd on cubing.
+
+The signed discriminants of classes in $J$ are exactly the subgroup of $k^\times/k^{\times2}$ generated by the classes of the $\pi_v$, the Gaussian units and a generator of the dyadic prime. Indeed a nonsingular form is unimodular at every prime outside the inverted set. Unique factorization gives this list of generators of the possible discriminants. Conversely all listed elements are units in $R_D$, and so is each product. The binary form $\langle1,-a\rangle$ realizes the class of such an $a$.
+
+Write $c_v(x)\in\mathbb F_2$ for the exponent of $\pi_v$ in the signed discriminant of $x\in J$. All these vectors have finite support, and every finite-support vector occurs. We do not assume the individual functions $c_v$ are definable.
+
+In the ambient $I^2$, the Clifford invariant identifies elements with finite even sets of places via quaternion supports. The product of two even forms has quaternion class the Hilbert symbol of their signed discriminants. These identities follow by expanding even classes into binary Pfister forms and using $I^3=0$, local classification and Brauer–Hasse–Noether. The dyadic generator and Gaussian units pair trivially with each other, by reciprocity since only one dyadic place exists. They also pair trivially with every $\pi_v$, since $\pi_v$ is a square at the dyadic place and only its own prime remains. Every self-pairing is trivial because $-1$ is square.
+
+Thus for $x,y\in J$ the support vector of $xy$ in the ambient $I^2$ is exactly
+
+$$
+\sum_{\{v,w\}\in E(H)}
+\big(c_v(x)c_w(y)+c_w(x)c_v(y)\big)(e_v+e_w),
+\tag{1}
+$$
+
+where $e_v$ denotes the single-coordinate bit at the prime of $v$. Only finitely many terms contribute even if degrees in $G$ are infinite. In particular different support vectors give different ring elements. This argument needs no diagonalization of arbitrary unimodular forms over $R_D$, and makes no surjectivity claim about its degree-two invariants.
+
+## 3. Recognizing the centers
+
+For $x\in J$ consider $m_x:J\to A$ given by multiplication by $x$. The condition that $m_x$ have rank one over $\mathbb F_2$ says its image has exactly two elements. This is a fixed first-order condition in $A$.
+
+**Lemma.** The elements with rank-one multiplication are precisely those whose vector $c(x)$ is supported on a nonempty subset of the two leaves at one center.
+
+If a center $v$ occurs in $c(x)$, multiply by the vectors of its two separate leaves. The two products have supports $e_v+e_{\ell_1}$ and $e_v+e_{\ell_2}$, which are independent. Hence rank one is impossible. If $c(x)$ is supported on leaves only, (1) expresses $m_x(y)$ as the sum over centers $v$ with some selected leaf of
+
+$$
+c_v(y)\sum_{\ell\text{ selected at }v}(e_v+e_\ell).
+$$
+
+The inner sums are nonzero and independent because each has its own leaf coordinates. The coefficients $c_v(y)$ are freely assignable on this finite set. This proves the lemma.
+
+Two rank-one elements have the same kernel on $J$ precisely when their leaves have the same center. Thus the quotient of rank-one elements by equality of kernels interprets the center set. If $z$ represents a center $v$, the test $zx\ne0$ is exactly $c_v(x)=1$. Consequently all finite subsets of centers, with membership, are represented by elements $x\in J$, modulo equality of these membership tests.
+
+## 4. Recovering adjacency
+
+For distinct interpreted centers $v,w$ ask if there are $x,y\in J$ representing the singleton sets $\{v\}$ and $\{w\}$ with $xy=0$. This holds exactly when $v,w$ are nonadjacent.
+
+For nonadjacent centers use the two pure center vectors with no leaves. Conversely if $v,w$ are adjacent, their center contribution to (1) is $e_v+e_w$. The only remaining contributions can come from edges to private leaves. Each such edge has its own unique leaf coordinate, so cancellation of all leaf coordinates forces every leaf-edge contribution to vanish. The center contribution then remains nonzero. This proves the interpretation.
+
+## 5. True arithmetic
+
+Take a computable graph with the extension property, for example the graph on natural numbers in which $i<j$ are adjacent exactly when bit $i$ of $j$ is one. Every pattern of adjacency to finitely many vertices occurs at infinitely many new vertices, by choosing sufficiently large integers with the prescribed bits.
+
+With all finite subsets available, interpret natural numbers by their cardinalities. Two finite sets have the same cardinality precisely when a third finite set disjoint from both induces a perfect matching to each by adjacency. This means that each auxiliary vertex has exactly one neighbor in each original set and each original vertex has exactly one auxiliary neighbor. For existence choose a bijection fixing the intersection and then use the extension property. Addition is disjoint union after passing to equicardinal copies. For multiplication take disjoint copies of both sets and a third set with exactly one vertex per ordered pair, each new vertex adjacent to exactly its two assigned endpoints among the two copies. This is first-order expressible and the extension property realizes the construction. Thus the ring interprets standard arithmetic.
+
+Conversely $R_D$ is computable by unique factorization and the decision test for $D$. Since it is a principal ideal domain, its Witt classes can be enumerated by nonsingular symmetric matrices of unit determinant in the sense that the determinant is a unit. Equality can be decided over $k$ by injectivity and ordinary quadratic form algorithms. Hence the ring has a computable presentation and its complete theory reduces to true arithmetic. This proves the degree assertion.
+
+
+---
+
+# Exhaustive finite check of the connectivity lemma
+
+The following JavaScript checks every pair of distinct vertices in every labeled simple graph on two through five vertices.
+
+~~~javascript
+// Compare the image of one product with component connectivity on small graphs.
+// This checks the finite combinatorial lemma. It does not test the number theory.
+let checks = 0
+let graphs = 0
+for (let n = 2; n <= 5; ++n) {
+    const potential = []
+    for (let v = 0; v < n; ++v) for (let w = 0; w < v; ++w) potential.push([v,w])
+    for (let mask = 0; mask < (1 << potential.length); ++mask) {
+        ++graphs
+        const edges = potential.filter((edge,i) => (mask >> i) & 1)
+        const image = new Set()
+        for (let a = 0; a < (1 << n); ++a) for (let b = 0; b < (1 << n); ++b) {
+            let support = 0
+            for (const [v,w] of edges) {
+                const bit = ((a >> v) & (b >> w)) ^ ((a >> w) & (b >> v))
+                if (bit & 1) support ^= (1 << v) | (1 << w)
+            }
+            image.add(support)
+        }
+        for (let s = 0; s < n; ++s) {
+            const reached = new Set([s])
+            for (let i = 1; i < n; ++i) {
+                for (const [v,w] of edges) {
+                    if (reached.has(v)) reached.add(w)
+                    if (reached.has(w)) reached.add(v)
+                }
+            }
+            for (let t = 0; t < s; ++t) {
+                ++checks
+                if (reached.has(t) !== image.has((1 << s) | (1 << t))) {
+                    throw new Error(JSON.stringify({n, mask, s, t}))
+                }
+            }
+        }
+    }
+}
+console.log('All tests passed for', graphs, 'graphs and', checks, 'pairs')
+
+~~~
