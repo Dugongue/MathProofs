@@ -7213,3 +7213,10 @@ Every projective family over a formally real field is realised on rational point
 <!-- prescribed-tensor-determinants:start -->
 - [Prescribed tensor determinants and the cost of enforcing them](PrescribedTensorDeterminants/README.md). Decision reductions from intrinsic algebras, exact dense marker costs and monomial bounds on equivariant encodings.
 <!-- prescribed-tensor-determinants:end -->
+
+
+<!-- RankTwoCompletionOverImaginaryQuadraticOrders:start -->
+### [Rank-two completion over every imaginary quadratic order](RankTwoCompletionOverImaginaryQuadraticOrders/README.md)
+
+Determinant constraints, inner-dimension-two factorization and rank-at-most-two completion are NP-complete, with polynomial witness bounds uniform in the order. Written proof using integral shears and lattice reduction.
+<!-- RankTwoCompletionOverImaginaryQuadraticOrders:end -->
