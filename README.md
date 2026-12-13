@@ -7196,3 +7196,8 @@ With one linear dependence, recovering words of weight at most $t$ from an injec
 <!-- tensor-determinant-correction:start -->
 - [General and special linear tensor isomorphism](TensorDeterminantCorrection/README.md). Determinant correction for the general-to-special reduction, minimum concise correction blocks and divisibility of three-way hyperdeterminant degrees.
 <!-- tensor-determinant-correction:end -->
+
+
+<!-- trilinear-determinant-markers:start -->
+- [The exact dimension of a trilinear determinant marker](TrilinearDeterminantMarkers/README.md). Sharp individual dimensions, total dimension asymptotics and an explicit exponential reduction from special linear tensor isomorphism.
+<!-- trilinear-determinant-markers:end -->
