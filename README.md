@@ -7441,3 +7441,8 @@ Arbitrary finite simplicial complexes still occur for diagonal rank-two completi
 <!-- rigid-codes-identical-minors:start -->
 - [Rigid rank-metric codes with identical ideals of minors](RigidCodesIdenticalMinors/Proof.md) — Geometrically inequivalent codes have identical linear spans of minors in every size, identical column spaces word by word over all extensions, and scalar stabilizers. Uses the [Frobenius component construction](DistantFrobeniusComponents/Proof.md). Written proof pending review.
 <!-- rigid-codes-identical-minors:end -->
+
+
+<!-- strong-approximation-conic-complements:start -->
+- [A criterion for strong approximation on conic complements](StrongApproximationConicComplements/Proof.md) — For a smooth plane conic isotropic at an archimedean place, arithmetic purity of strong approximation off infinity with Brauer–Manin obstruction on its complement holds exactly when the conic has no point after adjoining a square root of minus one. Includes a criterion for enlargements with even boundary. Written proof pending review.
+<!-- strong-approximation-conic-complements:end -->
