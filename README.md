@@ -6912,3 +6912,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- proof-diophantineintegersonelliptick3andenriquesfunctionfields:start -->
 - [Diophantine integers in elliptic K3 and Enriques function fields](DiophantineIntegersOnEllipticK3AndEnriquesFunctionFields/) — Assuming the number-field input of Jaswal and Ryan, a single polynomial for each such variety defines the integers in every unital subring of its function field. Written proof, pending independent review.
 <!-- proof-diophantineintegersonelliptick3andenriquesfunctionfields:end -->
+
+
+<!-- proof-abeliantorsornilpotenceiscontrolledbysplittingfields:start -->
+- [Nilpotent differences of abelian torsors](AbelianTorsorNilpotenceIsControlledBySplittingFields/) — Using the abelian-variety results of Ganz, splitting fields and product isomorphisms classify nilpotent differences in characteristic zero and determine the nilradical of the torsor subring. Written proof, pending independent review.
+<!-- proof-abeliantorsornilpotenceiscontrolledbysplittingfields:end -->
