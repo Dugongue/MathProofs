@@ -7181,3 +7181,8 @@ With one linear dependence, recovering words of weight at most $t$ from an injec
 <!-- tensorrestrictionthresholds-results:start -->
 - [Information thresholds and reductions for ordinary three-tensors](TensorRestrictionThresholds/README.md). Research drafts on a critical Poisson law, tests with three extra rows, random extension and noisy parity prediction.
 <!-- tensorrestrictionthresholds-results:end -->
+
+
+<!-- tensorframedecisions-results:start -->
+- [Frame decisions and prediction for ordinary three-tensors](TensorFrameDecisions/README.md). Research drafts on exact testing, the three-row Poisson law, deterministic comparison and binary prediction.
+<!-- tensorframedecisions-results:end -->
