@@ -7132,3 +7132,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- proof-smoothhypersurfacespreservesectionsofprojectivefamilies:start -->
 - [Smooth hypersurfaces preserve sections of projective families](SmoothHypersurfacesPreserveSectionsOfProjectiveFamilies/) — A bihomogeneous transformation preserves all points and rational sections with moving coefficients over fields of bounded degree over pure transcendental extensions of Q. Conditional on OpenAI Theorem A. Written proof pending review.
 <!-- proof-smoothhypersurfacespreservesectionsofprojectivefamilies:end -->
+
+
+<!-- proof-simplyconnectedstronglyinflexiblemanifolds:start -->
+- [Simply connected strongly inflexible manifolds](SimplyConnectedStronglyInflexibleManifolds/) — Two differential identities yield finite functorial seminorms nonzero on simply connected manifolds in dimensions 64 and 208. Includes a sign comparison with the conflicting preprint calculation. Written proof pending independent review.
+<!-- proof-simplyconnectedstronglyinflexiblemanifolds:end -->
