@@ -6907,3 +6907,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- proof-identityandgroupproblemsareundecidableinfourstrandbraids:start -->
 - [Identity and group problems in four-strand braids](IdentityAndGroupProblemsAreUndecidableInFourStrandBraids/) — Both problems are c.e.-complete even for pure braids with only one varying generator. The positive products either form a fixed free group or omit the identity. Written proof, pending independent review.
 <!-- proof-identityandgroupproblemsareundecidableinfourstrandbraids:end -->
+
+
+<!-- proof-diophantineintegersonelliptick3andenriquesfunctionfields:start -->
+- [Diophantine integers in elliptic K3 and Enriques function fields](DiophantineIntegersOnEllipticK3AndEnriquesFunctionFields/) — Assuming the number-field input of Jaswal and Ryan, a single polynomial for each such variety defines the integers in every unital subring of its function field. Written proof, pending independent review.
+<!-- proof-diophantineintegersonelliptick3andenriquesfunctionfields:end -->
