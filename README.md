@@ -7533,3 +7533,10 @@ Two symmetric elliptic pencils give simultaneous rank jumps in every real patch.
 
 Two exponential coordinates and any entire function singling out one lattice point suffice for analytic hardness. Doubling avoids choosing a successor. One explicit coefficient has Taylor coefficients in a fixed number field. Written proof.
 <!-- AnalyticCompletenessFromOneMarkedGridPoint:end -->
+
+
+<!-- ComputablyEnumerableGraphsOnSmoothQuartics:start -->
+### [Every computably enumerable graph as rational lines on a smooth Fano quartic](ComputablyEnumerableGraphsOnSmoothQuartics/README.md)
+
+An elementary construction realizes affine bilinear incidence by the full set of real lines. With the cited Diophantine input this realizes arbitrary computably enumerable graph distances multiplied by four on a conic. Written proof.
+<!-- ComputablyEnumerableGraphsOnSmoothQuartics:end -->
