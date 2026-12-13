@@ -7191,3 +7191,8 @@ With one linear dependence, recovering words of weight at most $t$ from an injec
 <!-- tensorpredictiongadgets-results:start -->
 - [Predictions and rare slices in ordinary tensor comparison](TensorPredictionGadgets/README.md). Research drafts on a missing scalar, conditional comparison from matching parity, rare-slice moments and limits of linear sketches.
 <!-- tensorpredictiongadgets-results:end -->
+
+
+<!-- tensor-determinant-correction:start -->
+- [General and special linear tensor isomorphism](TensorDeterminantCorrection/README.md). Determinant correction for the general-to-special reduction, minimum concise correction blocks and divisibility of three-way hyperdeterminant degrees.
+<!-- tensor-determinant-correction:end -->
