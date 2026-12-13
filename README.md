@@ -7881,3 +7881,8 @@ Polynomial-height three-line chains join all rational point pairs. On a marked c
 
 For connected simple cubic graphs the general trilinear complete intersections acquire the Hilbert property over extensions of degree at most two. The bound is sharp. Includes exact geometric generic K3 and Mordell–Weil lattices for the four-vertex case and arithmetic checks. Written proofs.
 <!-- TrilinearCalabiYauVarietiesAndK3Lattices:end -->
+
+
+<!-- integral-point-counts-off-infinite-prime-sets:start -->
+- [Slowly varying factors in integral point counts off infinite sets of primes](IntegralPointCountsOffInfinitePrimeSets/Proof.md) — Counterexamples to the power-law prediction following Cao and Wang’s Question 1.11. The examples use simple tori of unbounded dimension and projective linear groups. Written proof pending review.
+<!-- integral-point-counts-off-infinite-prime-sets:end -->
