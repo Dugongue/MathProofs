@@ -7166,3 +7166,8 @@ With one linear dependence, recovering words of weight at most $t$ from an injec
 <!-- manin-ganz-applications-round-three:start -->
 - [Boundary limits, shallow ReLU approximation and central torsion](ManinGanzApplications/Round-3.md). Three proposed arguments, including a classical corollary, plus quantitative results on additive bases and planar covers. Independent review is pending.
 <!-- manin-ganz-applications-round-three:end -->
+
+
+<!-- tensormeantime-results:start -->
+- [Average time for tensor and algebra isomorphism](TensorMeanTime/README.md). Research drafts on four-tensor comparison, bilinear products, ordinary three-tensors and matrix spaces.
+<!-- tensormeantime-results:end -->
