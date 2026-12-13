@@ -7092,3 +7092,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- ganz-sharp:start -->
 - [ShortAnnihilatorsOfAbelianTorusRelations](ShortAnnihilatorsOfAbelianTorusRelations/) — Projective torus quotients give an integral degree-55 annihilator and a rational cubic annihilator for a nonzero square-zero multiple of the Ganz class. Includes an exact arithmetic certificate.
 <!-- ganz-sharp:end -->
+
+
+<!-- proof-effectivemanytermradicalboundsandunequalexponentequations:start -->
+- [Effective many-term radical bounds and unequal exponents](EffectiveManyTermRadicalBoundsAndUnequalExponentEquations/) — Under effective truncated Vojta, a logarithmic derivative argument gives a computable radical bound of arbitrary length with leading coefficient arbitrarily close to binomial(m−1,2). Includes a finite algorithm for unequal exponents with a reciprocal-sum gap. Written proof pending review.
+<!-- proof-effectivemanytermradicalboundsandunequalexponentequations:end -->
