@@ -7361,3 +7361,8 @@ For bounded steps on smooth Fano hypersurfaces, the degrees admitting connection
 <!-- rank-one-support-counterexample:start -->
 - [A counterexample to extension for rank-one generated codes](RankOneGeneratedSupportIsometry/Proof.md) — For every prime power q > 2 a linear automorphism of a rank-one generated code preserves the row and column spaces of every word but admits no ambient linear rank isometry. This answers Gorla and Salizzoni’s Question 2.10 negatively. Written proof pending review.
 <!-- rank-one-support-counterexample:end -->
+
+
+<!-- stable-maps-all-covers:start -->
+- [Stable maps of arbitrary genus and covering degree](StableMapsOfArbitraryGenusAndCoveringDegree/Proof.md) — Over any field, a smooth hypersurface preserves classical stable maps to a prescribed projective subscheme in a growing range of image degrees. The bound applies to the reduced images of components and allows arbitrary multiple covers. Written proof pending review.
+<!-- stable-maps-all-covers:end -->
