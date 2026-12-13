@@ -7477,3 +7477,8 @@ On a symmetric K3 model every real patch admits a nonthin set of rational points
 <!-- universal-entire-curve-traces:start -->
 - [Universal equivalence relations from chains of entire curves](UniversalEntireCurveTraces/Proof.md) — For each fixed parameter dimension, a single smooth hypersurface over the rationals realizes exactly the effectively enumerated unions of closed algebraic sets as traces of one chain class under finite covers. On the swept locus the Kobayashi pseudodistance vanishes and the pushforward of zero-cycles factors through degree over every extension. Written proof pending review.
 <!-- universal-entire-curve-traces:end -->
+
+
+<!-- local-conditions-outside-a-quadric:start -->
+- [Deciding infinitely many local conditions outside a quadric](LocalConditionsOutsideAQuadric/Proof.md) — Over input number fields, a decision procedure treats uniform open local conditions containing good reductions off a nonsingular quadric and a codimension-two set, assuming archimedean isotropy and projective dimension at least two. Written proof pending review.
+<!-- local-conditions-outside-a-quadric:end -->
