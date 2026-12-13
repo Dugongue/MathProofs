@@ -7208,3 +7208,8 @@ With one linear dependence, recovering words of weight at most $t$ from an injec
 
 Every projective family over a formally real field is realised on rational points by lines through marked points of a smooth quartic of arbitrarily large Fano index. A [second construction](RationalLinesOnSmoothFanoQuartics/NumberFields.md) covers all number fields with varying degree. Written proofs. The computability applications state their Diophantine inputs separately.
 <!-- RationalLinesOnSmoothFanoQuartics:end -->
+
+
+<!-- prescribed-tensor-determinants:start -->
+- [Prescribed tensor determinants and the cost of enforcing them](PrescribedTensorDeterminants/README.md). Decision reductions from intrinsic algebras, exact dense marker costs and monomial bounds on equivariant encodings.
+<!-- prescribed-tensor-determinants:end -->
