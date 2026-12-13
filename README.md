@@ -7374,7 +7374,7 @@ For bounded steps on smooth Fano hypersurfaces, the degrees admitting connection
 
 
 <!-- indefinite-ternary-quadratic-divisibility:start -->
-- [Divisibility by indefinite ternary quadratic forms](IndefiniteTernaryQuadraticDivisibility/Proof.md) — An algorithm for primitive ternary vectors with a nondegenerate indefinite quadratic denominator and additional coprime polynomial gcd data applies to the generic rank locus of a class of integral bilinear systems. Written proof pending review.
+- [Divisibility by indefinite ternary quadratic forms](IndefiniteTernaryQuadraticDivisibility/Proof.md) — An algorithm for primitive ternary vectors with a nondegenerate indefinite quadratic denominator and additional coprime polynomial gcd data applies to the generic rank locus of a class of integral bilinear systems. Read Section 4 with the [reference point argument](IndefiniteTernaryQuadraticDivisibility/SpinorStep.md). Written proof pending review.
 <!-- indefinite-ternary-quadratic-divisibility:end -->
 
 
