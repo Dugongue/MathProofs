@@ -7647,3 +7647,10 @@ A trace inequality recognizes a Veronese locus on ordered-field points. The comp
 
 Strong Weihrauch equivalence holds already for real starting points on one conic. Even on the promised domain there is no Borel selector. Includes a general upper bound for projective varieties. Written proof.
 <!-- GeodesicRaysAndClosedChoiceOnBaireSpace:end -->
+
+
+<!-- UniversalBipartiteDistancesOnOneCubic:start -->
+### [A universal bipartite distance table on one smooth cubic](UniversalBipartiteDistancesOnOneCubic/README.md)
+
+A conic and disjoint line on a smooth cubic encode projective families by distances two and three. With the cited Diophantine input one cubic realizes all computably enumerable bipartite graphs while all local cross distances are two. Written proof.
+<!-- UniversalBipartiteDistancesOnOneCubic:end -->
