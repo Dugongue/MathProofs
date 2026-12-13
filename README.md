@@ -7062,3 +7062,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- proof-positiveexistentialarithmeticonarithmeticcurves:start -->
 - [Positive existential arithmetic on arithmetic curves](PositiveExistentialArithmeticOnArithmeticCurves/) — Gives a criterion for all c.e. relations to be positive existential on arithmetic curves, including torsion nilpotents. Reduces the analogous classification for general finite type rings to the domain case. Written proof pending review.
 <!-- proof-positiveexistentialarithmeticonarithmeticcurves:end -->
+
+
+<!-- proof-highpowersareadditivelyrigidandgivediagonalhassefailures:start -->
+- [High powers, additive rigidity and explicit diagonal Hasse failures](HighPowersAreAdditivelyRigidAndGiveDiagonalHasseFailures/) — Under the Vojta preprint, sufficiently high powers with fixed term count over fields of bounded degree cancel only in root-of-unity classes. Gives a diagonal threefold family with local points, index one and no rational point. Written proof pending review.
+<!-- proof-highpowersareadditivelyrigidandgivediagonalhassefailures:end -->
