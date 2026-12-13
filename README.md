@@ -7227,3 +7227,10 @@ Determinant constraints, inner-dimension-two factorization and rank-at-most-two 
 
 Geometrically realizable connected configurations of maximum degree three on both sides have witnesses of degree at most two over infinite fields. Geometric feasibility is in BPP. A [companion proof](QuadraticWitnessesForSubcubicIncidences/Approximation.md) gives simultaneous local approximation at smooth points. Written proofs.
 <!-- QuadraticWitnessesForSubcubicIncidences:end -->
+
+
+<!-- SymmetricRankTwoIntegerCompletion:start -->
+### [Symmetric rank-two integer completion with free diagonal entries](SymmetricRankTwoIntegerCompletion/README.md)
+
+NP-completeness for positive semidefinite integer completion of rank at most two, including blank diagonals. For unrestricted signature the proof covers connected active graphs. It also treats each fixed nonsingular symmetric integral binary form.
+<!-- SymmetricRankTwoIntegerCompletion:end -->
