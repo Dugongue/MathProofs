@@ -7496,3 +7496,8 @@ Assuming the cited Diophantine definition of the integers in the rationals, exis
 
 Two symmetric elliptic pencils give simultaneous rank jumps in every real patch. Together with the other cases this gives nonthin rational points in every real open of every realizable normalized ten-point three-line configuration. Written proof with exact checks.
 <!-- NonthinApproximationForTenPointConfigurations:end -->
+
+
+<!-- elliptic-traces-of-r-equivalence:start -->
+- [Every computably enumerable equivalence on an elliptic curve as R-equivalence](EllipticTracesOfREquivalence/Proof.md) — On one smooth hypersurface, marked copies of an elliptic curve realize every computably enumerable partition of its rational points with enumerable graph. The answer on rational marks is unchanged by every field extension. The swept locus is a single entire-chain class and has universally trivial degree-zero Chow group. Written proof pending review.
+<!-- elliptic-traces-of-r-equivalence:end -->
