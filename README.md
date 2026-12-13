@@ -7575,3 +7575,10 @@ Borel reducibility, Borel isomorphism and topological equivalence are computably
 
 One coefficient built from two nowhere-vanishing functions suffices in at least two variables. A nonlinear exponent creates punctured curves whose missing intersections distinguish two columns. Written proof.
 <!-- TwoEntireUnitsForAnalyticCompleteness:end -->
+
+
+<!-- ExplicitSmoothQuarticIncidenceForms:start -->
+### [Explicit smooth coefficients for both quartic incidence constructions](ExplicitSmoothQuarticIncidenceForms/README.md)
+
+Uniform rational coefficients and a smoothness certificate in characteristic five remove the generic choices from the two mixed quartic constructions. Includes real bounds for line splitting.
+<!-- ExplicitSmoothQuarticIncidenceForms:end -->
