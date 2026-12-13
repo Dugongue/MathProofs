@@ -7407,3 +7407,8 @@ An infinite family of binary norm forms exhibits independent global representati
 <!-- odd-boundary-quadric-complements:start -->
 - [Strong approximation on enlargements of quadric complements](OddBoundaryQuadricComplements/Proof.md) — An odd-order boundary divisor gives an explicit finite Brauer test for strong approximation off infinity after codimension-two deletions over number fields under archimedean isotropy. This includes conic pencils with four transverse base points. Written proof pending review.
 <!-- odd-boundary-quadric-complements:end -->
+
+
+<!-- sparse-determinant-markers:start -->
+- [Sparse trilinear determinant markers](SparseDeterminantMarkers/README.md). Sharp orders of growth for nonzero counts in arbitrary bases over all finite fields of size greater than two.
+<!-- sparse-determinant-markers:end -->
