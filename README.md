@@ -7072,3 +7072,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- ganz-galois:start -->
 - [FiniteAbelianGaloisSetsInStackLocalization](FiniteAbelianGaloisSetsInStackLocalization/) — For finite abelian Galois sets the stack and completion kernels agree and are determined by subgroup marks. Any affine-line torsion on these classes is killed by the first power.
 <!-- ganz-galois:end -->
+
+
+<!-- ganz-permutation:start -->
+- [PermutationRelationsAndQuaternionicFourfolds](PermutationRelationsAndQuaternionicFourfolds/) — Two separation theorems for the discriminant-eleven fourfold exclude permutation constructions before localization. Relative survival persists under automorphisms of the common isogeny target.
+<!-- ganz-permutation:end -->
