@@ -6897,3 +6897,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- proof-semigroupfreenessisundecidableforpositivepurefourbraids:start -->
 - [Semigroup freeness for positive pure four-strand braids](SemigroupFreenessIsUndecidableForPositivePureFourBraids/) — For a fixed number of distinct generators of equal length, freeness is co-c.e.-complete. Written proof, pending independent review.
 <!-- proof-semigroupfreenessisundecidableforpositivepurefourbraids:end -->
+
+
+<!-- proof-everynumberfieldhaslocallyinvisiblemotivicnilpotentsofallorders:start -->
+- [Locally isomorphic surfaces give motivic nilpotents of every order](EveryNumberFieldHasLocallyInvisibleMotivicNilpotentsOfAllOrders/) — Over every number field, the kernel of passage to all completions contains nonzero products of arbitrarily many square-zero differences, even modulo the affine line. Written proof, pending independent review.
+<!-- proof-everynumberfieldhaslocallyinvisiblemotivicnilpotentsofallorders:end -->
