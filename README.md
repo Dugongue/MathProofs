@@ -7838,3 +7838,8 @@ For every m at least two all shorter lists have junctions over every extension. 
 <!-- smooth-curves-detect-division-levels:start -->
 - [Smooth rational curves detect arbitrary enumerable elliptic division levels](SmoothCurvesDetectDivisionLevels/Proof.md) — On a fixed singular rational curve the points lying on smooth rational curves encode any computably enumerable set of division levels, with bounded height and unbounded algebraic degree for infinite sets. Written proof pending review.
 <!-- smooth-curves-detect-division-levels:end -->
+
+
+<!-- quadratic-density-threshold:start -->
+- [Sharp density thresholds for a single quadratic equation over subrings of the rationals](QuadraticDensityThreshold/Proof.md) — Upper density above one half gives decidability for each fixed computable localization. The uniform threshold is three quarters. At density one half all computably enumerable truth-table degrees occur. Includes the split and varying-field cases. Written proof pending review.
+<!-- quadratic-density-threshold:end -->
