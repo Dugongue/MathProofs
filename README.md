@@ -7753,3 +7753,8 @@ For each fixed face size bound, one smooth cubic realizes all computably enumera
 <!-- witt-localization-and-orbits:start -->
 - [Elementary Witt subrings and orbits of finite tuples](WittLocalizationAndOrbits/Proof.md) — A quadratic character criterion determines when a localization inverting the dyadic primes embeds elementarily in the field Witt ring. A finite tuple test decides automorphism orbits even when the full theory is undecidable. Written proof pending review.
 <!-- witt-localization-and-orbits:end -->
+
+
+<!-- graph-logic-gaussian-witt-rings:start -->
+- [The exact logic of localized Gaussian Witt rings encoding graphs](GraphLogicInGaussianWittRings/Proof.md) — Every countable infinite graph can be encoded by inverting a density-zero set of primes. First-order ring truth is polynomial-time equivalent to weak monadic second-order graph truth with parity. The construction preserves and reflects isomorphism. Written proof pending review.
+<!-- graph-logic-gaussian-witt-rings:end -->
