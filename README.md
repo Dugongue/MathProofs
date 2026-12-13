@@ -6937,3 +6937,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- proof-generaltypenilpotentdifferencesareequivalenttorationalones:start -->
 - [Nilpotent differences for general-type and rational varieties](GeneralTypeNilpotentDifferencesAreEquivalentToRationalOnes/) — Over an algebraically closed field of characteristic zero, general-type pairs must be birational, and existence at any given nilpotence index is equivalent to existence for equal-dimensional rational pairs. Written proof, pending independent review.
 <!-- proof-generaltypenilpotentdifferencesareequivalenttorationalones:end -->
+
+
+<!-- proof-whenoneequationdefinestheintegersineverysubring:start -->
+- [When one equation defines the integers in every subring](WhenOneEquationDefinesTheIntegersInEverySubring/) — For finite type over the integers in characteristic zero, the criterion is connectedness before and after rationalization and reducedness after rationalization. Sufficiency uses the Jaswal–Ryan inputs. Written proof, pending independent review.
+<!-- proof-whenoneequationdefinestheintegersineverysubring:end -->
