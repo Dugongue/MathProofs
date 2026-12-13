@@ -7037,3 +7037,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- proof-realexponentiationwithabelianlogarithmsandmultiplezetavalues:start -->
 - [Real exponentiation with abelian logarithms and multiple zeta values](RealExponentiationWithAbelianLogarithmsAndMultipleZetaValues/) — Conditional uniform decidability with all abelian periods, ordinary abelian logarithms of algebraic points, complex logs of algebraic numbers and convergent multiple zeta values as real and imaginary constants. Uses both Long–Le Blanc ranks and earlier period algorithms. Written proof pending review.
 <!-- proof-realexponentiationwithabelianlogarithmsandmultiplezetavalues:end -->
+
+
+<!-- proof-onelefschetzpencilhasanyprescribedcomputablyenumerablesolubilityset:start -->
+- [One Lefschetz pencil with any computably enumerable solubility set](OneLefschetzPencilHasAnyPrescribedComputablyEnumerableSolubilitySet/) — Each rational member is smooth, everywhere locally soluble and of index one. The parameters with a point can form any prescribed c.e. subset of the rationals. Uses the Vojta preprint, Jaswal–Ryan and Poonen. Written proof pending review.
+<!-- proof-onelefschetzpencilhasanyprescribedcomputablyenumerablesolubilityset:end -->
