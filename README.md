@@ -6957,3 +6957,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- proof-hilberttenthparametersrealizeeverymonotonedegreediagram:start -->
 - [Parameter degrees for Diophantine equations](HilbertTenthParametersRealizeEveryMonotoneDegreeDiagram/) — Using the rational case of Jaswal–Ryan, one regular factorial domain realizes any prescribed monotone finite Boolean diagram of enumeration degrees by naming subtuples. Written proof, pending independent review.
 <!-- proof-hilberttenthparametersrealizeeverymonotonedegreediagram:end -->
+
+
+<!-- proof-onepolynomialdefinesintegersoneveryfunctionfieldforcofinitelymanyprimes:start -->
+- [One parameter for all function fields over a number field](OnePolynomialDefinesIntegersOnEveryFunctionFieldForCofinitelyManyPrimes/) — Using Jaswal–Ryan, one polynomial per number field defines the integers in every subring of each finitely generated regular extension for every sufficiently large parameter. Degree and width stay fixed. Written proof, pending independent review.
+<!-- proof-onepolynomialdefinesintegersoneveryfunctionfieldforcofinitelymanyprimes:end -->
