@@ -7102,3 +7102,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- proof-diophantineenumerationwithrealboundary:start -->
 - [Diophantine enumeration in higher dimensions with real boundary](DiophantineEnumerationWithRealBoundary/) — All c.e. relations admit a single Diophantine equation on characteristic-zero finite type domains whose normalized generic fibers have ample boundary with formally real prime components. Includes high-dimensional affine Fermat hypersurfaces. Written proof pending review.
 <!-- proof-diophantineenumerationwithrealboundary:end -->
+
+
+<!-- proof-whichabelianvarietymapshaveuniformlyperiodicreturnsets:start -->
+- [Which abelian variety maps have uniformly periodic return sets?](WhichAbelianVarietyMapsHaveUniformlyPeriodicReturnSets/) — Classifies all self-maps with a common eventual period and starting time over bounded-degree points for each target. Necessity is independent of the Vojta input used for sufficiency. Written proof pending review.
+<!-- proof-whichabelianvarietymapshaveuniformlyperiodicreturnsets:end -->
