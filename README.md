@@ -6977,3 +6977,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- perfect-cuboid-families:start -->
 - **Perfect cuboid.** Written proofs of exclusions for specified families. [Prime powers on edges](PerfectCuboid/PrimePowerEdges.md), [Prime powers on the diagonal](PerfectCuboid/diagonal-dominance.md), [Four-curve descent for 813 face shapes](PerfectCuboid/FourCurveSieve.md), [Prime support on edges](PerfectCuboid/PrimeSupport.md). The unrestricted problem remains open. These proofs have not been formalized in Lean.
 <!-- perfect-cuboid-families:end -->
+
+
+<!-- congruent-number-descent:start -->
+- [Congruent numbers and rational points](Mathproof/NumberTheory/GanzCongruentTriangle.lean). For positive rational n, a rational right triangle of area n exists exactly when y² = x³ − n²x has a rational point with y ≠ 0. A [fourth-power descent](Mathproof/NumberTheory/GanzCongruentDescent.lean) excludes all areas twice a nonzero rational square.
+<!-- congruent-number-descent:end -->
