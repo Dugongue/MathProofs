@@ -7186,3 +7186,8 @@ With one linear dependence, recovering words of weight at most $t$ from an injec
 <!-- tensorframedecisions-results:start -->
 - [Frame decisions and prediction for ordinary three-tensors](TensorFrameDecisions/README.md). Research drafts on exact testing, the three-row Poisson law, deterministic comparison and binary prediction.
 <!-- tensorframedecisions-results:end -->
+
+
+<!-- tensorpredictiongadgets-results:start -->
+- [Predictions and rare slices in ordinary tensor comparison](TensorPredictionGadgets/README.md). Research drafts on a missing scalar, conditional comparison from matching parity, rare-slice moments and limits of linear sketches.
+<!-- tensorpredictiongadgets-results:end -->
