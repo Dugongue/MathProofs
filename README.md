@@ -7674,3 +7674,8 @@ A conic and disjoint line on a smooth cubic encode projective families by distan
 <!-- prime-classes-recover-arithmetic:start -->
 - [Prime classes recover arithmetic from quadratic forms](PrimeClassesRecoverArithmetic/Proof.md) — Adding the prime-element predicate to squareclasses with the quaternion splitting relation raises first-order truth from AEXP(poly)-complete to the degree of true arithmetic. Even restriction to completely split primes suffices. Written proof pending review.
 <!-- prime-classes-recover-arithmetic:end -->
+
+
+<!-- quadratic-denominators-with-radical:start -->
+- [Quadratic denominators with a radical](QuadraticDenominatorsWithRadical/Proof.md) — The approximation and decision tests extend to degenerate quadratic forms with an isotropic nonsingular quotient of the stated ranks. The proof separates the two valuations governing content and spinor signs. Written proof pending review.
+<!-- quadratic-denominators-with-radical:end -->
