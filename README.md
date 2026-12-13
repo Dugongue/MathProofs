@@ -7311,3 +7311,8 @@ Every embedded projective scheme over a number field can be placed inside a smoo
 
 In symmetric rank-two integer completion, the diagonal entries $1,-1,2$ force the form $x^2-2y^2$. Four diagonal entries suffice for an integral local-to-global failure, and three never do. Written proof.
 <!-- ThreeDiagonalEntriesForceTheBinaryLattice:end -->
+
+
+<!-- tensor-slice-images:start -->
+- [Tensor search by contraction images and low-rank slices](TensorSliceImages/README.md). Deterministic ordinary decision reductions for prescribed determinants near minimal tensor rank, and derivations of symmetric powers.
+<!-- tensor-slice-images:end -->
