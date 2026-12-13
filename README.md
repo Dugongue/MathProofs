@@ -7691,3 +7691,10 @@ A conic and disjoint line on a smooth cubic encode projective families by distan
 
 Exact point realization spaces in all 260 types are geometrically irreducible with Zariski dense rational points. Includes 259 elliptic fibrations of positive generic rank, the exceptional rational case and exhaustive verification code.
 <!-- RationalDensityOnElevenAndTwelvePointConfigurations:end -->
+
+
+<!-- AlgebraicAmplitudesForAnalyticCompleteness:start -->
+### [Algebraic amplitudes and unknown constant shifts](AlgebraicAmplitudesForAnalyticCompleteness/README.md)
+
+Analytic hardness for exponential sums of complex frequency rank two and rational rank at least three survives algebraic amplitudes up to translation and an arbitrary constant term. Written proof.
+<!-- AlgebraicAmplitudesForAnalyticCompleteness:end -->
