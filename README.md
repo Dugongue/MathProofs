@@ -6952,3 +6952,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- proof-computablyenumerablesetsareimagesofcanonicallypolarizedvarieties:start -->
 - [Computably enumerable sets as images of canonically polarized varieties](ComputablyEnumerableSetsAreImagesOfCanonicallyPolarizedVarieties/) — Using the Jaswal–Ryan arithmetic inputs, every c.e. subset of rational affine space is the exact point image over both the rationals and a prescribed finitely generated extension of characteristic zero. Written proof, pending independent review.
 <!-- proof-computablyenumerablesetsareimagesofcanonicallypolarizedvarieties:end -->
+
+
+<!-- proof-hilberttenthparametersrealizeeverymonotonedegreediagram:start -->
+- [Parameter degrees for Diophantine equations](HilbertTenthParametersRealizeEveryMonotoneDegreeDiagram/) — Using the rational case of Jaswal–Ryan, one regular factorial domain realizes any prescribed monotone finite Boolean diagram of enumeration degrees by naming subtuples. Written proof, pending independent review.
+<!-- proof-hilberttenthparametersrealizeeverymonotonedegreediagram:end -->
