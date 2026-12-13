@@ -6972,3 +6972,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- proof-ambientdiophantineintegerscancrossdisconnectedgenericfibres:start -->
 - [Defining the integers across a disconnected generic fibre](AmbientDiophantineIntegersCanCrossDisconnectedGenericFibres/) — For graph gluings of punctured lines, the criterion changes from characteristic-zero edges to infinite quotient edges when witnesses can lie in the ambient ring. Uses Jaswal–Ryan over the rationals. Written proof, pending independent review.
 <!-- proof-ambientdiophantineintegerscancrossdisconnectedgenericfibres:end -->
+
+
+<!-- perfect-cuboid-families:start -->
+- **Perfect cuboid.** Written proofs of exclusions for specified families. [Prime powers on edges](PerfectCuboid/PrimePowerEdges.md). The unrestricted problem remains open. These proofs have not been formalized in Lean.
+<!-- perfect-cuboid-families:end -->
