@@ -7397,3 +7397,8 @@ With fixed squarefree background entries and a distinct optional prime per verte
 
 An infinite family of binary norm forms exhibits independent global representation patterns at primes in a common arithmetic progression, with all rational and local tests passing. Written proof.
 <!-- IndependentIntegralNormFailures:end -->
+
+
+<!-- all-degrees-and-entire-curves:start -->
+- [Stable maps of all degrees and entire curves](StableMapsAndEntireCurves/Proof.md) — In characteristic zero a single smooth hypersurface preserves all classical positive-degree stable-map stacks in any fixed genus range for an arbitrary projective subscheme. Over the complex numbers every nonconstant entire map also factors through the subscheme. Written proof pending review.
+<!-- all-degrees-and-entire-curves:end -->
