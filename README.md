@@ -7886,3 +7886,8 @@ For connected simple cubic graphs the general trilinear complete intersections a
 <!-- integral-point-counts-off-infinite-prime-sets:start -->
 - [Slowly varying factors in integral point counts off infinite sets of primes](IntegralPointCountsOffInfinitePrimeSets/Proof.md) — Counterexamples to the power-law prediction following Cao and Wang’s Question 1.11. The examples use simple tori of unbounded dimension and projective linear groups. Written proof pending review.
 <!-- integral-point-counts-off-infinite-prime-sets:end -->
+
+
+<!-- arithmetic-guide-and-finite-checks:start -->
+- [Quadratic form research guide and finite checks](ArithmeticGuideAndFiniteChecks/Proof.md) — Includes reproducible combinatorial tests, a second argument for the prime predicate results, and a partial sketch on prime-degree cyclic norm equations. The cyclic extension requires further verification. Written proof pending review.
+<!-- arithmetic-guide-and-finite-checks:end -->
