@@ -7077,3 +7077,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- ganz-permutation:start -->
 - [PermutationRelationsAndQuaternionicFourfolds](PermutationRelationsAndQuaternionicFourfolds/) — Two separation theorems for the discriminant-eleven fourfold exclude permutation constructions before localization. Relative survival persists under automorphisms of the common isogeny target.
 <!-- ganz-permutation:end -->
+
+
+<!-- proof-universalmappingdegreesinsideoneintegralmatrixgroup:start -->
+- [Universal mapping degrees inside a fixed integral matrix group](UniversalMappingDegreesInsideOneIntegralMatrixGroup/) — For one aspherical thirteen-dimensional target, all c.e. degree sets containing zero occur with source groups subdirect products of a bounded number of copies of its group. A single integral matrix size suffices. Written proof pending review.
+<!-- proof-universalmappingdegreesinsideoneintegralmatrixgroup:end -->
