@@ -7826,3 +7826,10 @@ Sharp reductions to smooth six-variable solubility at the boundary, including si
 <!-- smooth-rational-curve-projective-21-space:start -->
 - [A polynomial-time family in projective 21-space with undecidable smooth rational curves](SmoothRationalCurveInProjective21Space/Proof.md) — An integer progression preserves the projection test. Using the cited nine-unknown representation, one fixed polynomial family of smooth hypersurfaces of dimension twenty encodes a computably enumerable complete problem under polynomial-time reductions. Written proof pending review.
 <!-- smooth-rational-curve-projective-21-space:end -->
+
+
+<!-- ExactArityForCommonLineJunctions:start -->
+### [Exact arity for common line junctions on smooth rational intersections of quadrics](ExactArityForCommonLineJunctions/README.md)
+
+For every m at least two all shorter lists have junctions over every extension. At m marks a fixed line of inputs is everywhere locally soluble and computably enumerable complete, assuming the cited Diophantine definition. Includes exact diameters for m equal to two and three. Written proof.
+<!-- ExactArityForCommonLineJunctions:end -->
