@@ -7795,3 +7795,10 @@ Almost every configuration has a geometrically irreducible exact realization spa
 <!-- diagonalization-in-ranks-three-and-four:start -->
 - [Diagonalization undecidable in ranks three and four and automatic above](DiagonalizationInRanksThreeAndFour/Proof.md) — Over one computable principal ideal domain, determinant-one diagonalization is computably enumerable complete precisely in ranks three and four. Every unimodular form in rank at least five admits an orthogonal basis. Two products suffice in the square of the even Witt ideal. Written proof pending review.
 <!-- diagonalization-in-ranks-three-and-four:end -->
+
+
+<!-- HilbertPropertyOfAlmostAllCubicConfigurations:start -->
+### [The Hilbert property for almost all cubic configurations](HilbertPropertyOfAlmostAllCubicConfigurations/README.md)
+
+K3 surfaces from long subdivisions give nonthin rational realization sets. For every fixed exponent between zero and one, six projections on each of at least the floor of n to that power disjoint subdivisions attain ranks at least five simultaneously. Includes a packing theorem for arbitrary fixed connected simple cubic graphs. Written proofs.
+<!-- HilbertPropertyOfAlmostAllCubicConfigurations:end -->
