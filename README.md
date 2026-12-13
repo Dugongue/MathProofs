@@ -7127,3 +7127,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- proof-universaldegreeswithresiduallytorsionfreenilpotentgroups:start -->
 - [Universal degrees with residually torsion-free nilpotent groups](UniversalDegreesWithResiduallyTorsionFreeNilpotentGroups/) — In dimension nine all c.e. degree sets containing zero occur into one aspherical target, even with finite classifying spaces for both groups, a fixed integral matrix size and residual torsion-free nilpotence. Written proof pending review.
 <!-- proof-universaldegreeswithresiduallytorsionfreenilpotentgroups:end -->
+
+
+<!-- proof-smoothhypersurfacespreservesectionsofprojectivefamilies:start -->
+- [Smooth hypersurfaces preserve sections of projective families](SmoothHypersurfacesPreserveSectionsOfProjectiveFamilies/) — A bihomogeneous transformation preserves all points and rational sections with moving coefficients over fields of bounded degree over pure transcendental extensions of Q. Conditional on OpenAI Theorem A. Written proof pending review.
+<!-- proof-smoothhypersurfacespreservesectionsofprojectivefamilies:end -->
