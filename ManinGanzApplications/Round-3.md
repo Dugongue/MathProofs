@@ -1,0 +1,26 @@
+# The rolling 1,000 · third four-worker pass
+
+[Active questions](Current-1000.csv) · [Archive](Archive.csv) · [Reserve](Reserve.csv) · [Offline catalogue](Current-1000.html) · [Offline proof reader](Reader.html) · [Previous pass](Round-2.md)
+
+**12 December 2026.** This pass moved six entries into the archive. Three have complete draft arguments, including a deduction from classical group theory. Three have matching external preprints. We kept partial results active and promoted six sourced replacements, 1016–1021. The collection now has 1,000 active questions, 21 archived entries and 17 reserves. Open status remains provisional.
+
+These are research drafts awaiting independent review. There is no claim of priority or Lean verification. We compared external statements against the cited formulations without certifying their proofs. Download the two HTML files together and open them locally to search the list and read the formulas.
+
+## Complete draft arguments
+
+* [745 · Bounded minimal graphs](R3-Geometry-Hyperbolic.md). A bounded minimal graph over the hyperbolic disk has nontangential limits almost everywhere. The key estimate is integrability of the difference between the Euclidean gradient and the minimal graph flux. It gives both an averaged boundary limit and small oscillation on a suitable circle. The maximum principle transfers these estimates to the point inside.
+* [1005 · Shallow ReLU networks](R3-Analysis-ReLU.md). For fixed dimension $d\ge2$, the draft gives a worst-case uniform error of at least $c_d n^{-1/d}$ on the unit Lipschitz ball, even with unrestricted parameters. A matrix built from orthogonal polynomial coefficients has bounded rank for each neuron and is an identity matrix for a radial target. Cutting off the target away from the endpoints controls its Lipschitz constant.
+* [418 · Torsion modulo the center](R3-Number-Central-Torsion.md). The **abstract** commutator subgroup in the catalogue is locally finite by Wilson–Zelmanov and Schur. The closed version separately uses [Peng and Yang’s Theorem 1.1](https://arxiv.org/pdf/2612.17142#page=2). The note computes the least universal central homomorphism power given an exponent for the central quotient. It also shows that computing the exact derived exponent from an inverse system is as hard as halting, even with central quotient fixed at the alternating group on four letters.
+
+## Three questions retained for further work
+
+* [302 and 303 · Planar covering constants](R3-Geometry-Covers.md). The two least areas can be bracketed to arbitrary relative accuracy using finite lists of rational tests. The proof gives explicit polygonal covers, an error bound and a complexity estimate. Exact optima and minimizing shapes remain to be identified.
+* [570 · Thin additive bases](R3-Additive-bases.md). The desired second-moment bound is equivalent to uniform boundedness of a computable sequence of finite cyclic minima. If a basis exists, a computable one exists. We obtain $O_r(x\log x)$ and a matching lower bound for the particular digit construction. The general $O_r(x)$ question remains open here.
+
+## External answers and scope
+
+* **153. Negative for fixed profiles.** [Chen, Holmer and Shen, Theorem 1.1](https://arxiv.org/pdf/2611.17291) give a forward global bounded energy-norm solution of the three-dimensional focusing quintic wave equation. A single stationary component has two subsequential limits in distinct similarity orbits. The theorem explicitly excludes resolution by any fixed finite list with the prescribed decoupling, even along the combined sequence. It leaves room for moving through a conformal family.
+* **687. Positive.** [Zi-Yao Su, Corollary 1.1](https://arxiv.org/pdf/2611.31241) gives the joint centered fixed-size limit in $W_2$ with positive definite limiting covariance for even $n$. Projecting gives the tour CLT with converging strictly positive limiting variance. To include odd $n$, couple by adding one independent point to an even sample. Shortcutting and inserting at its nearest neighbor give $0\le T_{n+1}-T_n\le2D_n$ where $D_n$ is the distance to that neighbor. Given the added point, every positive-radius disk about it cuts out positive area of the unit square. Hence $D_n$ tends to zero in probability and in $L^2$ by boundedness. Centering preserves this vanishing $L^2$ difference, so odd sizes have the same limit and variance convergence. Division by the actual standard deviation now gives the standard normal by Slutsky's theorem.
+* **701. Positive in the continuous tempered solution class.** [Pei-Sen Li, Jie Xiong and Xu Yang, Definition 1.1 and Theorem 1.2](https://arxiv.org/pdf/2611.26544) give pathwise uniqueness with deterministic tempered continuous initial data under condition (H). Bounded continuous initial data belong to this class. Drift zero and a globally $3/4$-Hölder diffusion meet (H) with $a=m=0$ since $|\sigma(z)|\le|\sigma(0)|+K|z|^{3/4}$ gives linear growth.
+
+We left #444 active because we could not check the full argument for the reported approximation result. The six replacements concern discounted sums, macro tree transducers, counting DNF solutions, two questions on unambiguous automata, and quantum advice. [Maintenance instructions](Round-2.md#keeping-1000-active) explain the permanent IDs and evidence requirements.

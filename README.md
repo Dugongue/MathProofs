@@ -7161,3 +7161,8 @@ With one linear dependence, recovering words of weight at most $t$ from an injec
 <!-- manin-ganz-applications-round-two:start -->
 - [Fractional Laplacians, Brownian signatures and Steiner symmetrization](ManinGanzApplications/Round-2.md). Three proposed proofs awaiting review, with further results on critical graphs, flat tori, symmetric rendezvous and conditional arithmetic bounds. Includes a [rolling catalogue of 1,000 questions](ManinGanzApplications/Current-1000.csv) and a [proof archive](ManinGanzApplications/Archive.csv).
 <!-- manin-ganz-applications-round-two:end -->
+
+
+<!-- manin-ganz-applications-round-three:start -->
+- [Boundary limits, shallow ReLU approximation and central torsion](ManinGanzApplications/Round-3.md). Three proposed arguments, including a classical corollary, plus quantitative results on additive bases and planar covers. Independent review is pending.
+<!-- manin-ganz-applications-round-three:end -->
