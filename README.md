@@ -7002,3 +7002,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- proof-allmappingdegreesetsforproductsoftwospheres:start -->
 - [All mapping degree sets for products of two-spheres](AllMappingDegreeSetsForProductsOfTwoSpheres/) — For at least three factors, the possible degree sets are precisely the c.e. sets containing zero and closed under integer scaling. Uses Ganz and the recent Diophantine definition in the rationals. Written proof pending review.
 <!-- proof-allmappingdegreesetsforproductsoftwospheres:end -->
+
+
+<!-- ganz-isometry:start -->
+- [StablePoincareIsometryOfQuaternionicTwists](StablePoincareIsometryOfQuaternionicTwists/) — The integral Chow motives of the quaternionic pair admit a Poincaré isometry after adding a common hyperbolic pair.
+<!-- ganz-isometry:end -->
