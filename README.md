@@ -7276,3 +7276,10 @@ Line incidence through a marked point on a smooth cubic in projective dimension 
 
 For every connected cubic point-line configuration with at least nine points, a positive-dimensional moduli component that is not uniruled, if present, is birational to an elliptic fibration over a stably rational base. Written proof via three path constraints.
 <!-- EllipticFibrationsFromThreePaths:end -->
+
+
+<!-- SymmetricRankTwoCompletionOnShortPaths:start -->
+### [Symmetric rank-two completion reduces to components on six vertices](SymmetricRankTwoCompletionOnShortPaths/README.md)
+
+Decidability of unrestricted symmetric integer completion at rank at most two is equivalent to decidability on disjoint unions of paths of at most five edges, with at most one loop per path and all labels nonzero. Written proof.
+<!-- SymmetricRankTwoCompletionOnShortPaths:end -->
