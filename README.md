@@ -7297,3 +7297,10 @@ Every rational cubic form in at most nine variables has its projective rational 
 
 A second elliptic pencil reaches the real oval missed by the first, proving analytic density for the configuration left open in Sink, version 2, Remark 2.8. Combined with the other cases this gives density for every ten-point configuration of type $10_3$. Written proof.
 <!-- AnalyticDensityOfTheLastTenPointConfiguration:end -->
+
+
+<!-- BoundedDegreeCurvesOnSmoothFanoHypersurfaces:start -->
+### [Preserving bounded-degree rational curves inside a smooth Fano hypersurface](BoundedDegreeCurvesOnSmoothFanoHypersurfaces/README.md)
+
+Every embedded projective scheme over a number field can be placed inside a smooth Fano hypersurface that preserves rational chains starting on the scheme up to any prescribed step degree. This transfers undecidable connectivity and noncomputable shortest-chain bounds. Written proof.
+<!-- BoundedDegreeCurvesOnSmoothFanoHypersurfaces:end -->
