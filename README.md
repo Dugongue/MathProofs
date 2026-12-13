@@ -7679,3 +7679,8 @@ A conic and disjoint line on a smooth cubic encode projective families by distan
 <!-- quadratic-denominators-with-radical:start -->
 - [Quadratic denominators with a radical](QuadraticDenominatorsWithRadical/Proof.md) — The approximation and decision tests extend to degenerate quadratic forms with an isotropic nonsingular quotient of the stated ranks. The proof separates the two valuations governing content and spinor signs. Written proof pending review.
 <!-- quadratic-denominators-with-radical:end -->
+
+
+<!-- tensor-rank-statistics:start -->
+- [Tensor transport by rank statistics and matrix actions](TensorRankStatistics/README.md). Lower tails of contraction ranks under slice-rank errors and deterministic recovery of hidden matrix actions.
+<!-- tensor-rank-statistics:end -->
