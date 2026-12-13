@@ -7052,3 +7052,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- proof-everycomputablyenumerablesetcontainingzeroisamappingdegreeset:start -->
 - [Every computably enumerable set containing zero is a mapping degree set](EveryComputablyEnumerableSetContainingZeroIsAMappingDegreeSet/) — A fixed smooth aspherical ten-manifold realizes the full classification in Ganz Question 10.21 as the source varies. Every degree can be achieved by a map surjective on fundamental groups. Written proof pending review.
 <!-- proof-everycomputablyenumerablesetcontainingzeroisamappingdegreeset:end -->
+
+
+<!-- ganz-equivariant:start -->
+- [EquivariantMotivesOfQuaternionicPowers](EquivariantMotivesOfQuaternionicPowers/) — Stable integral equivariant noncommutative motives agree for all finite integral linear actions on powers of the quaternionic pair, including categorical symmetric powers.
+<!-- ganz-equivariant:end -->
