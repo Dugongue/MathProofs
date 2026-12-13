@@ -7171,3 +7171,8 @@ With one linear dependence, recovering words of weight at most $t$ from an injec
 <!-- tensormeantime-results:start -->
 - [Average time for tensor and algebra isomorphism](TensorMeanTime/README.md). Research drafts on four-tensor comparison, bilinear products, ordinary three-tensors and matrix spaces.
 <!-- tensormeantime-results:end -->
+
+
+<!-- tensorcuberestrictions-results:start -->
+- [Ordinary three-tensors over fixed finite fields](TensorCubeRestrictions/README.md). Research drafts on random restrictions, transporter prediction, matching parity and limits of comparison methods.
+<!-- tensorcuberestrictions-results:end -->
