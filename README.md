@@ -7705,3 +7705,10 @@ Analytic hardness for exponential sums of complex frequency rank two and rationa
 
 The extension ranks of finite real geodesics realize every countable nonzero limit ordinal on a single conic. Computable ordinals can be realized at rational points simultaneously over the reals and the rationals. Written proof.
 <!-- AllCountablyInfiniteGeodesicRanksOnOneQuartic:end -->
+
+
+<!-- HigherDimensionalExponentialFrequencySpaces:start -->
+### [Higher-dimensional frequency spaces](HigherDimensionalExponentialFrequencySpaces/README.md)
+
+For exponential sums of complex frequency rank at least two and larger rational rank, simultaneous integral slicing gives analytic hardness with algebraic amplitudes up to translation. Written proof.
+<!-- HigherDimensionalExponentialFrequencySpaces:end -->
