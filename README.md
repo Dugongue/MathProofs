@@ -7255,3 +7255,10 @@ For connected cubic point-line configurations with at least nine points, at most
 
 A supplied nonsingular integral binary form gives an NP-complete Gram problem even in indefinite signature. For unknown forms, symmetric rank-two integer completion is NP-complete with at most two nonbipartite active components or with a prescribed active zero. Written proof.
 <!-- UniformBinaryGramCertificates:end -->
+
+
+<!-- QuadraticCoverForConfigurationZeroCycles:start -->
+### [A single quadratic cover controls degree-zero cycles](QuadraticCoverForConfigurationZeroCycles/README.md)
+
+On a positive-dimensional component of connected cubic configuration moduli that is not uniruled, separated cycles yield a multiquadratic cover. A single double cover controls degree-zero Chow groups after inverting two. Written proof conditional on existence of the component.
+<!-- QuadraticCoverForConfigurationZeroCycles:end -->
