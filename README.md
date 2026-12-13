@@ -7472,3 +7472,8 @@ On a symmetric K3 model every real patch admits a nonthin set of rational points
 <!-- rank-one-extension-threshold:start -->
 - [Sharp extension-field thresholds for rank-one generated matrix codes](RankOneExtensionThreshold/Proof.md) — If fixed support transformations work over the degree h extension of the field of order q > 2, a nonextendable isometry needs at least twice the number of points of projective h-space over the base field. Equality determines the code up to left and right multiplication on its supports. Written proof pending review.
 <!-- rank-one-extension-threshold:end -->
+
+
+<!-- universal-entire-curve-traces:start -->
+- [Universal equivalence relations from chains of entire curves](UniversalEntireCurveTraces/Proof.md) — For each fixed parameter dimension, a single smooth hypersurface over the rationals realizes exactly the effectively enumerated unions of closed algebraic sets as traces of one chain class under finite covers. On the swept locus the Kobayashi pseudodistance vanishes and the pushforward of zero-cycles factors through degree over every extension. Written proof pending review.
+<!-- universal-entire-curve-traces:end -->
