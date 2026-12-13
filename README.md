@@ -6975,7 +6975,7 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 
 
 <!-- perfect-cuboid-families:start -->
-- **[Perfect cuboid](PerfectCuboid).** Written exclusion proofs for families of [edges](PerfectCuboid/FourEquations.md), [space diagonals](PerfectCuboid/small-index-descent.md) and [face shapes](PerfectCuboid/FourCurveSieve.md). The general problem remains open. These arguments have not been formalized in Lean.
+- **[Perfect cuboid](PerfectCuboid).** Written proofs and reproducible calculations exclude [1,221 of 1,593 reduced faces through hypotenuse 10,000](PerfectCuboid/Scaled.md) and families of [space diagonals](PerfectCuboid/IndexEleven.md) and [edges](PerfectCuboid/ThreePrimeSieve.md). There is also a [finiteness theorem for two variable prime powers](PerfectCuboid/TwoPrimePowers.md). The general problem remains open. These arguments have not been formalized in Lean.
 <!-- perfect-cuboid-families:end -->
 
 
