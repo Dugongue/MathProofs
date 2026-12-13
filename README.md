@@ -7122,3 +7122,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- proof-oneasphericalninemanifoldrealizesallmappingdegreesets:start -->
 - [One aspherical nine-manifold realizes all mapping degree sets](OneAsphericalNineManifoldRealizesAllMappingDegreeSets/) — Two monodromies exclude sign reversal and yield a fixed nine-dimensional target realizing precisely all c.e. subsets of the integers containing zero as the source varies. Written proof pending review.
 <!-- proof-oneasphericalninemanifoldrealizesallmappingdegreesets:end -->
+
+
+<!-- proof-universaldegreeswithresiduallytorsionfreenilpotentgroups:start -->
+- [Universal degrees with residually torsion-free nilpotent groups](UniversalDegreesWithResiduallyTorsionFreeNilpotentGroups/) — In dimension nine all c.e. degree sets containing zero occur into one aspherical target, even with finite classifying spaces for both groups, a fixed integral matrix size and residual torsion-free nilpotence. Written proof pending review.
+<!-- proof-universaldegreeswithresiduallytorsionfreenilpotentgroups:end -->
