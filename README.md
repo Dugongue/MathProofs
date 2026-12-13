@@ -7012,3 +7012,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- proof-smoothhypersurfacespreserveallpointsandhaveundecidablesolubility:start -->
 - [Smooth hypersurfaces preserving all points and undecidable solubility](SmoothHypersurfacesPreserveAllPointsAndHaveUndecidableSolubility/) — For fixed finitely generated F of characteristic zero, a smooth hypersurface preserves exactly the points of a prescribed projective scheme over every intermediate field. One fixed degree and dimension suffice for c.e.-complete point existence. Uses the December Vojta preprint and Jaswal–Ryan. Written proof pending review.
 <!-- proof-smoothhypersurfacespreserveallpointsandhaveundecidablesolubility:end -->
+
+
+<!-- proof-smoothhypersurfacesviolatethehasseprinciplewitharbitrarilylargeminimumpointdegree:start -->
+- [Smooth hypersurfaces violating the Hasse principle with arbitrarily large minimum point degree](SmoothHypersurfacesViolateTheHassePrincipleWithArbitrarilyLargeMinimumPointDegree/) — Conditional on the cited Vojta result, in every sufficiently high degree and ambient dimension at least four one can prescribe any odd prime as least point degree while retaining index one and local solubility everywhere. Written proof pending review.
+<!-- proof-smoothhypersurfacesviolatethehasseprinciplewitharbitrarilylargeminimumpointdegree:end -->
