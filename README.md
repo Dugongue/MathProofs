@@ -7664,3 +7664,8 @@ A conic and disjoint line on a smooth cubic encode projective families by distan
 <!-- smooth-rational-curve-incidence:start -->
 - [Undecidable incidence for one smooth rational curve](SmoothRationalCurveIncidence/Proof.md) — On a fixed smooth hypersurface of general type, incidence with one smooth rational curve of unrestricted degree is computably enumerable complete. All geometric witnesses in the construction descend to the rationals. Written proof pending review.
 <!-- smooth-rational-curve-incidence:end -->
+
+
+<!-- single-elliptic-curve-incidence:start -->
+- [Deciding incidence with a single elliptic curve](SingleEllipticCurveIncidence/Proof.md) — In a power of an elliptic curve the incidence problem encodes rational polynomial systems exactly. The geometric completeness consequence uses the stated Diophantine definition preprint. The ambient hypersurface has no rational curves. Written proof pending review.
+<!-- single-elliptic-curve-incidence:end -->
