@@ -6947,3 +6947,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- proof-artinsubgroupmembershipisdecidableexactlyforcoherentgroups:start -->
 - [Subgroup membership and coherence in Artin groups](ArtinSubgroupMembershipIsDecidableExactlyForCoherentGroups/) — For Artin groups on finite labelled graphs, decidable subgroup membership is equivalent to coherence. In the remaining cases one fixed subgroup has c.e.-complete membership. Written proof, pending independent review.
 <!-- proof-artinsubgroupmembershipisdecidableexactlyforcoherentgroups:end -->
+
+
+<!-- proof-computablyenumerablesetsareimagesofcanonicallypolarizedvarieties:start -->
+- [Computably enumerable sets as images of canonically polarized varieties](ComputablyEnumerableSetsAreImagesOfCanonicallyPolarizedVarieties/) — Using the Jaswal–Ryan arithmetic inputs, every c.e. subset of rational affine space is the exact point image over both the rationals and a prescribed finitely generated extension of characteristic zero. Written proof, pending independent review.
+<!-- proof-computablyenumerablesetsareimagesofcanonicallypolarizedvarieties:end -->
