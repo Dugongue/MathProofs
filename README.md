@@ -7891,3 +7891,8 @@ For connected simple cubic graphs the general trilinear complete intersections a
 <!-- arithmetic-guide-and-finite-checks:start -->
 - [Quadratic form research guide and finite checks](ArithmeticGuideAndFiniteChecks/Proof.md) — Includes reproducible combinatorial tests, a second argument for the prime predicate results, and a partial sketch on prime-degree cyclic norm equations. The cyclic extension requires further verification. Written proof pending review.
 <!-- arithmetic-guide-and-finite-checks:end -->
+
+
+<!-- cross-ratio-one-sided-support:start -->
+- [A cross ratio invisible to rank over every extension field](CrossRatioAndOneSidedSupport/Proof.md) — A construction preserving rank after all field extensions and row spaces at a chosen extension degree for q at least four. The proposed matching lower bound is a sketch. Written proof pending review.
+<!-- cross-ratio-one-sided-support:end -->
