@@ -7640,3 +7640,10 @@ Real ray existence on a marked conic is complete analytic. On rational marks rea
 
 A trace inequality recognizes a Veronese locus on ordered-field points. The companion coefficient formula gives an explicit smooth reduction at five for the cubic line construction. Written proofs.
 <!-- TraceCubicAndExplicitCoefficients:end -->
+
+
+<!-- GeodesicRaysAndClosedChoiceOnBaireSpace:start -->
+### [Choosing a geodesic ray on one smooth quartic is closed choice on Baire space](GeodesicRaysAndClosedChoiceOnBaireSpace/README.md)
+
+Strong Weihrauch equivalence holds already for real starting points on one conic. Even on the promised domain there is no Borel selector. Includes a general upper bound for projective varieties. Written proof.
+<!-- GeodesicRaysAndClosedChoiceOnBaireSpace:end -->
