@@ -7848,3 +7848,10 @@ For every m at least two all shorter lists have junctions over every extension. 
 <!-- rank-isometry-support-dimensions:start -->
 - [Sharp ambient dimensions for rank isometries on rank-one bases](RankIsometrySupportDimensions/Proof.md) — Two-sided bounds for rank tests and mixed support tests hold without any upper bound on the number of generators. Includes the alternating path argument and a finite verification. Written proof pending review.
 <!-- rank-isometry-support-dimensions:end -->
+
+
+<!-- SharpDegreeOfIntegralPolynomialWitnesses:start -->
+### [Sharp degree of integral polynomial witnesses](SharpDegreeOfIntegralPolynomialWitnesses/README.md)
+
+A fixed sequence of binary blocks transfers minimum integer witness height to minimum polynomial degree up to quadratic order over both the integers and the complex numbers. Includes the bounded occurrence construction and the integral lifting argument. Written proofs.
+<!-- SharpDegreeOfIntegralPolynomialWitnesses:end -->
