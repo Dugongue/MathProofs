@@ -7201,3 +7201,10 @@ With one linear dependence, recovering words of weight at most $t$ from an injec
 <!-- trilinear-determinant-markers:start -->
 - [The exact dimension of a trilinear determinant marker](TrilinearDeterminantMarkers/README.md). Sharp individual dimensions, total dimension asymptotics and an explicit exponential reduction from special linear tensor isomorphism.
 <!-- trilinear-determinant-markers:end -->
+
+
+<!-- RationalLinesOnSmoothFanoQuartics:start -->
+### [Rational lines through marked points on smooth Fano quartics](RationalLinesOnSmoothFanoQuartics/README.md)
+
+Every projective family over a formally real field is realised on rational points by lines through marked points of a smooth quartic of arbitrarily large Fano index. A [second construction](RationalLinesOnSmoothFanoQuartics/NumberFields.md) covers all number fields with varying degree. Written proofs. The computability applications state their Diophantine inputs separately.
+<!-- RationalLinesOnSmoothFanoQuartics:end -->
