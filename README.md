@@ -7117,3 +7117,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- proof-allsymmetricmappingdegreesetsindimensionseven:start -->
 - [All symmetric mapping degree sets in dimension seven](AllSymmetricMappingDegreeSetsInDimensionSeven/) — A fixed aspherical seven-manifold realizes exactly the symmetric c.e. subsets of the integers containing zero as the source varies, addressing the lower dimension question in Ganz. Written proof pending review.
 <!-- proof-allsymmetricmappingdegreesetsindimensionseven:end -->
+
+
+<!-- proof-oneasphericalninemanifoldrealizesallmappingdegreesets:start -->
+- [One aspherical nine-manifold realizes all mapping degree sets](OneAsphericalNineManifoldRealizesAllMappingDegreeSets/) — Two monodromies exclude sign reversal and yield a fixed nine-dimensional target realizing precisely all c.e. subsets of the integers containing zero as the source varies. Written proof pending review.
+<!-- proof-oneasphericalninemanifoldrealizesallmappingdegreesets:end -->
