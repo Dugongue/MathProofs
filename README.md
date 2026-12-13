@@ -7814,3 +7814,10 @@ K3 surfaces from long subdivisions give nonthin rational realization sets. For e
 
 A single reduction works for every intermediate ring between integral polynomials in two variables and continuous complex-valued functions on complex two-space. A finite projection with controlled fibres gives integral witnesses. Addresses the subring part of Question 7.28 and proves a local section version. Written proof.
 <!-- IntegralSandwichForHilbertsTenthProblem:end -->
+
+
+<!-- CommonJunctionsOnTwoQuadrics:start -->
+### [Common line junctions on two quadrics](CommonJunctionsOnTwoQuadrics/README.md)
+
+Sharp reductions to smooth six-variable solubility at the boundary, including singular inputs in the decision range, using the cited arithmetic results including the recent preprint of Wei. One fixed smooth intersection with 57 marks also represents the full pair problem. Written proofs.
+<!-- CommonJunctionsOnTwoQuadrics:end -->
