@@ -7290,3 +7290,10 @@ Decidability of unrestricted symmetric integer completion at rank at most two is
 
 Every rational cubic form in at most nine variables has its projective rational zeros realised by lines through a mark on one fixed smooth cubic. The marks lie on a smooth quadric and depend polynomially on the input with degree at most four. Written proof.
 <!-- FixedSmoothCubicForNineVariableForms:end -->
+
+
+<!-- AnalyticDensityOfTheLastTenPointConfiguration:start -->
+### [Analytic density of rational realizations of the final ten-point configuration](AnalyticDensityOfTheLastTenPointConfiguration/README.md)
+
+A second elliptic pencil reaches the real oval missed by the first, proving analytic density for the configuration left open in Sink, version 2, Remark 2.8. Combined with the other cases this gives density for every ten-point configuration of type $10_3$. Written proof.
+<!-- AnalyticDensityOfTheLastTenPointConfiguration:end -->
