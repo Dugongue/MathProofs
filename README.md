@@ -7241,3 +7241,10 @@ NP-completeness for positive semidefinite integer completion of rank at most two
 
 Over number fields with a real place, any projective family is realised on rational points by lines through marked points on a smooth Fano complete intersection of type $(2,3)$. Both hypersurfaces can be smooth.
 <!-- RationalLinesOnSmoothQuadricCubicIntersections:end -->
+
+
+<!-- BirationalInvolutionsFromSeparatedCycles:start -->
+### [Birational involutions from separated cycles](BirationalInvolutionsFromSeparatedCycles/README.md)
+
+For connected cubic point-line configurations with at least nine points, at most one positive-dimensional geometric component of moduli can fail to be uniruled. If present, it has an elementary abelian group of birational involutions of rank at least of order $n/\log n$.
+<!-- BirationalInvolutionsFromSeparatedCycles:end -->
