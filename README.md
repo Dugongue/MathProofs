@@ -7007,3 +7007,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- ganz-isometry:start -->
 - [StablePoincareIsometryOfQuaternionicTwists](StablePoincareIsometryOfQuaternionicTwists/) — The integral Chow motives of the quaternionic pair admit a Poincaré isometry after adding a common hyperbolic pair.
 <!-- ganz-isometry:end -->
+
+
+<!-- proof-smoothhypersurfacespreserveallpointsandhaveundecidablesolubility:start -->
+- [Smooth hypersurfaces preserving all points and undecidable solubility](SmoothHypersurfacesPreserveAllPointsAndHaveUndecidableSolubility/) — For fixed finitely generated F of characteristic zero, a smooth hypersurface preserves exactly the points of a prescribed projective scheme over every intermediate field. One fixed degree and dimension suffice for c.e.-complete point existence. Uses the December Vojta preprint and Jaswal–Ryan. Written proof pending review.
+<!-- proof-smoothhypersurfacespreserveallpointsandhaveundecidablesolubility:end -->
