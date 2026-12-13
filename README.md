@@ -7426,3 +7426,8 @@ On one smooth quartic with weak approximation, rational line connectivity realiz
 
 Arbitrary finite simplicial complexes still occur for diagonal rank-two completion with squarefree entries whose prime incidence graph has maximum degree three and arbitrarily large girth. Written proof.
 <!-- SparseUniversalDiagonalObstructions:end -->
+
+
+<!-- sharp-rank-one-extension:start -->
+- [Sharp bounds and uniqueness for the rank-one extension problem](SharpRankOneExtension/SharpDimensions.md) — The smallest counterexamples to Question 2.10 of Gorla and Salizzoni have code dimension 2q+2 and both supports of dimension q+2. See also [uniqueness](SharpRankOneExtension/UniqueMinimum.md) and the [general cycle formula and extension-field thresholds](SharpRankOneExtension/Cycles.md). Written proof pending review.
+<!-- sharp-rank-one-extension:end -->
