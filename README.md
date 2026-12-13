@@ -7436,3 +7436,8 @@ Arbitrary finite simplicial complexes still occur for diagonal rank-two completi
 <!-- entire-chain-connectivity:start -->
 - [Undecidable chains of entire curves at Kobayashi distance zero](EntireChainConnectivity/Proof.md) — On a fixed smooth hypersurface over the rationals, the Kobayashi pseudodistance vanishes on the locus swept by entire curves, while connectivity by finite chains of such curves is universal for computably enumerable equivalence relations on inputs of degree at most two. Uses the [entire-curve confinement theorem](StableMapsAndEntireCurves/Proof.md). Written proof pending review.
 <!-- entire-chain-connectivity:end -->
+
+
+<!-- rigid-codes-identical-minors:start -->
+- [Rigid rank-metric codes with identical ideals of minors](RigidCodesIdenticalMinors/Proof.md) — Geometrically inequivalent codes have identical linear spans of minors in every size, identical column spaces word by word over all extensions, and scalar stabilizers. Uses the [Frobenius component construction](DistantFrobeniusComponents/Proof.md). Written proof pending review.
+<!-- rigid-codes-identical-minors:end -->
