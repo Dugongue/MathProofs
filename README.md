@@ -7234,3 +7234,10 @@ Geometrically realizable connected configurations of maximum degree three on bot
 
 NP-completeness for positive semidefinite integer completion of rank at most two, including blank diagonals. For unrestricted signature the proof covers connected active graphs. It also treats each fixed nonsingular symmetric integral binary form.
 <!-- SymmetricRankTwoIntegerCompletion:end -->
+
+
+<!-- RationalLinesOnSmoothQuadricCubicIntersections:start -->
+### [Rational lines on smooth intersections of a quadric and a cubic](RationalLinesOnSmoothQuadricCubicIntersections/README.md)
+
+Over number fields with a real place, any projective family is realised on rational points by lines through marked points on a smooth Fano complete intersection of type $(2,3)$. Both hypersurfaces can be smooth.
+<!-- RationalLinesOnSmoothQuadricCubicIntersections:end -->
