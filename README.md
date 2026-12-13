@@ -7144,3 +7144,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 
 For truth tables of multilinear polynomials with small arithmetic circuits, eliminating $N-h-1$ AND gates reduces an addressed mismatch test to prediction from an $h$-bit fingerprint. A degree argument gives a lower bound of $N-h+\Omega(h)$ gates for the specified fingerprints. [Written proof](MultiplicativeComplexityOfFingerprintDecoding/Proof.md) and [finite checks](MultiplicativeComplexityOfFingerprintDecoding/Checks.md). The separation criterion remains open.
 <!-- multiplicative-complexity-of-fingerprint-decoding:end -->
+
+
+<!-- manin-ganz-applications-december:start -->
+- [Computability, convex geometry, transport and spectral recovery](ManinGanzApplications/README.md). Written proofs propose counterexamples for finite-cost transport and nearest-point strata, and spectral rigidity for cuboids. Includes a cubic construction, partial results on graph capacity and factorial sums, and a catalogue of 1,000 problems. No new Lean verification.
+<!-- manin-ganz-applications-december:end -->
