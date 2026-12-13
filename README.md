@@ -7137,3 +7137,10 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- proof-simplyconnectedstronglyinflexiblemanifolds:start -->
 - [Simply connected strongly inflexible manifolds](SimplyConnectedStronglyInflexibleManifolds/) — Two differential identities yield finite functorial seminorms nonzero on simply connected manifolds in dimensions 64 and 208. Includes a sign comparison with the conflicting preprint calculation. Written proof pending independent review.
 <!-- proof-simplyconnectedstronglyinflexiblemanifolds:end -->
+
+
+<!-- multiplicative-complexity-of-fingerprint-decoding:start -->
+### [Multiplicative complexity of fingerprint decoding](MultiplicativeComplexityOfFingerprintDecoding/)
+
+For truth tables of multilinear polynomials with small arithmetic circuits, eliminating $N-h-1$ AND gates reduces an addressed mismatch test to prediction from an $h$-bit fingerprint. A degree argument gives a lower bound of $N-h+\Omega(h)$ gates for the specified fingerprints. [Written proof](MultiplicativeComplexityOfFingerprintDecoding/Proof.md) and [finite checks](MultiplicativeComplexityOfFingerprintDecoding/Checks.md). The separation criterion remains open.
+<!-- multiplicative-complexity-of-fingerprint-decoding:end -->
