@@ -7733,3 +7733,8 @@ Two labelled points of a single rational normal quartic have distance two for ed
 
 For each fixed face size bound, one smooth cubic realizes all computably enumerable complexes of that bound by common rational junctions on a single rational normal curve. Uses the cited Diophantine input. Written proof.
 <!-- CommonJunctionsOnOneRationalNormalCurve:end -->
+
+
+<!-- arbitrarily-sparse-prime-predicates:start -->
+- [Every infinite selection of prime squareclasses interprets arithmetic](ArbitrarilySparsePrimePredicates/Proof.md) — Any infinite subset of prime-element squareclasses suffices, even one generator per prime with no distribution assumption. Includes the analogue for Milnor rings modulo a prime at places containing the corresponding roots of unity. Written proof pending review.
+<!-- arbitrarily-sparse-prime-predicates:end -->
