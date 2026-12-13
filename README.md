@@ -6942,3 +6942,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- proof-whenoneequationdefinestheintegersineverysubring:start -->
 - [When one equation defines the integers in every subring](WhenOneEquationDefinesTheIntegersInEverySubring/) — For finite type over the integers in characteristic zero, the criterion is connectedness before and after rationalization and reducedness after rationalization. Sufficiency uses the Jaswal–Ryan inputs. Written proof, pending independent review.
 <!-- proof-whenoneequationdefinestheintegersineverysubring:end -->
+
+
+<!-- proof-artinsubgroupmembershipisdecidableexactlyforcoherentgroups:start -->
+- [Subgroup membership and coherence in Artin groups](ArtinSubgroupMembershipIsDecidableExactlyForCoherentGroups/) — For Artin groups on finite labelled graphs, decidable subgroup membership is equivalent to coherence. In the remaining cases one fixed subgroup has c.e.-complete membership. Written proof, pending independent review.
+<!-- proof-artinsubgroupmembershipisdecidableexactlyforcoherentgroups:end -->
