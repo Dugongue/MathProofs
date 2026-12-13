@@ -7412,3 +7412,10 @@ An infinite family of binary norm forms exhibits independent global representati
 <!-- sparse-determinant-markers:start -->
 - [Sparse trilinear determinant markers](SparseDeterminantMarkers/README.md). Sharp orders of growth for nonzero counts in arbitrary bases over all finite fields of size greater than two.
 <!-- sparse-determinant-markers:end -->
+
+
+<!-- UndecidableLineChainsOnAFanoQuartic:start -->
+### [A smooth Fano quartic with undecidable line chains and direct conics](UndecidableLineChainsOnAFanoQuartic/README.md)
+
+On one smooth quartic with weak approximation, rational line connectivity realizes a universal computably enumerable equivalence relation on marked points. Every pair has a rational conic and local chains of at most two lines. Written proof.
+<!-- UndecidableLineChainsOnAFanoQuartic:end -->
