@@ -7867,3 +7867,10 @@ Rigidity of entire factorizations gives undecidability with the sole named coeff
 <!-- tensor-hidden-comparisons:start -->
 - [Hidden tensor comparisons and recovery from ranks](TensorHiddenComparisons/README.md). Sharp query bounds in a restricted model, approximate basis recovery and conditional search from a tangent detector.
 <!-- tensor-hidden-comparisons:end -->
+
+
+<!-- GlobalDiameterThreeOnOneSmoothCubic:start -->
+### [Global diameter three on one smooth cubic](GlobalDiameterThreeOnOneSmoothCubic/README.md)
+
+Polynomial-height three-line chains join all rational point pairs. On a marked curve the two-line test realizes all computably enumerable graphs and has no computable witness height bound, assuming the cited Diophantine definition. Written proofs.
+<!-- GlobalDiameterThreeOnOneSmoothCubic:end -->
