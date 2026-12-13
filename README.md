@@ -7743,3 +7743,8 @@ For each fixed face size bound, one smooth cubic realizes all computably enumera
 <!-- two-points-one-smooth-rational-curve:start -->
 - [One smooth rational curve through two points when two lines always suffice](TwoPointsOneSmoothRationalCurve/Proof.md) — On one smooth hypersurface, deciding whether a single smooth rational curve joins a fixed point to an integer mark on a fixed line is computably enumerable complete. Every pair is connected by two rational lines. Written proof pending review.
 <!-- two-points-one-smooth-rational-curve:end -->
+
+
+<!-- smooth-rational-curve-existence:start -->
+- [Undecidability of smooth rational curve existence on smooth hypersurfaces](SmoothRationalCurveExistence/Proof.md) — In fixed ambient dimension and degree, deciding whether a smooth hypersurface contains any smooth embedded rational curve over the complex numbers is computably enumerable complete. All instances in the reduction contain a fixed cuspidal cubic. Written proof pending review.
+<!-- smooth-rational-curve-existence:end -->
