@@ -7516,3 +7516,8 @@ Two symmetric elliptic pencils give simultaneous rank jumps in every real patch.
 <!-- content-class-quadratic-decision:start -->
 - [Prescribing the ideal class of a projective solution](ContentClassQuadraticDecision/Proof.md) — The quadratic local decision procedure admits a content ideal class constraint. This decides the generic rank locus of a class of bilinear systems over rings of S-integers, including nonprincipal rings. Written proof pending review.
 <!-- content-class-quadratic-decision:end -->
+
+
+<!-- tensor-quotient-search:start -->
+- [Tensor isomorphism by quotient searches and large group actions](TensorQuotientSearch/README.md). Prescribed determinant witnesses for structured errors, rectangular tensors and large transvection groups.
+<!-- tensor-quotient-search:end -->
