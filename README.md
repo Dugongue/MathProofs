@@ -7616,3 +7616,8 @@ In two variables complex frequency rank two and rational rank at least three suf
 <!-- witt-ring-complexity:start -->
 - [Exact complexity of truth in global Witt rings](WittRingComplexity/Proof.md) — For fixed totally imaginary number fields the existential problem is NP-complete and full first-order truth is AEXP(poly)-complete, including binary input forms. Real places give the degree of true arithmetic. Written proof pending review.
 <!-- witt-ring-complexity:end -->
+
+
+<!-- simultaneous-rational-chain-degrees:start -->
+- [Which degree restrictions on rational chains can coexist?](SimultaneousRationalChainDegrees/Proof.md) — A single smooth hypersurface realizes the full finite system precisely under monotonicity, effective constructibility and effective closed-union conditions at initial intervals. For one exact map degree the transition occurs at three. Written proof pending review.
+<!-- simultaneous-rational-chain-degrees:end -->
