@@ -7248,3 +7248,10 @@ Over number fields with a real place, any projective family is realised on ratio
 
 For connected cubic point-line configurations with at least nine points, at most one positive-dimensional geometric component of moduli can fail to be uniruled. If present, it has an elementary abelian group of birational involutions of rank at least of order $n/\log n$.
 <!-- BirationalInvolutionsFromSeparatedCycles:end -->
+
+
+<!-- UniformBinaryGramCertificates:start -->
+### [Uniform binary Gram certificates and disconnected symmetric completion](UniformBinaryGramCertificates/README.md)
+
+A supplied nonsingular integral binary form gives an NP-complete Gram problem even in indefinite signature. For unknown forms, symmetric rank-two integer completion is NP-complete with at most two nonbipartite active components or with a prescribed active zero. Written proof.
+<!-- UniformBinaryGramCertificates:end -->
