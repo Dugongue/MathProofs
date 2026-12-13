@@ -7156,3 +7156,8 @@ For truth tables of multilinear polynomials with small arithmetic circuits, elim
 
 With one linear dependence, recovering words of weight at most $t$ from an injective fingerprint on that ball costs exactly $2t-\operatorname{popcount}(t)$ AND gates. The [address bounds](SparseFingerprintDecodingAndAddressPermutations/Addresses.md) distinguish the original checker from a fingerprint-dependent address permutation that forces more than $N$ ANDs on $N$ table bits. Written proofs and [finite checks](SparseFingerprintDecodingAndAddressPermutations/Checks.md). P versus NP remains open.
 <!-- sparse-fingerprint-decoding-and-address-permutations:end -->
+
+
+<!-- manin-ganz-applications-round-two:start -->
+- [Fractional Laplacians, Brownian signatures and Steiner symmetrization](ManinGanzApplications/Round-2.md). Three proposed proofs awaiting review, with further results on critical graphs, flat tori, symmetric rendezvous and conditional arithmetic bounds. Includes a [rolling catalogue of 1,000 questions](ManinGanzApplications/Current-1000.csv) and a [proof archive](ManinGanzApplications/Archive.csv).
+<!-- manin-ganz-applications-round-two:end -->
