@@ -7547,3 +7547,10 @@ An elementary construction realizes affine bilinear incidence by the full set of
 
 Assuming the cited Diophantine definition, two-line reachability is decidable on the constructed quartic and three-line reachability is computably enumerable complete from one fixed point. Written proof.
 <!-- ThreeLinesOnOneSmoothQuartic:end -->
+
+
+<!-- BorelIncomparableLineRelationsOnOneQuartic:start -->
+### [Incomparable real line equivalences on one rational quartic](BorelIncomparableLineRelationsOnOneQuartic/README.md)
+
+On a fixed smooth Fano quartic a perfect set of marked real three-spheres gives pairwise Borel-incomparable line-chain equivalence relations with countable dense classes. Written proof using spectral gap and translation rigidity.
+<!-- BorelIncomparableLineRelationsOnOneQuartic:end -->
