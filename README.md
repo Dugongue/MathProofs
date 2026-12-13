@@ -7446,3 +7446,10 @@ Arbitrary finite simplicial complexes still occur for diagonal rank-two completi
 <!-- strong-approximation-conic-complements:start -->
 - [A criterion for strong approximation on conic complements](StrongApproximationConicComplements/Proof.md) — For a smooth plane conic isotropic at an archimedean place, arithmetic purity of strong approximation off infinity with Brauer–Manin obstruction on its complement holds exactly when the conic has no point after adjoining a square root of minus one. Includes a criterion for enlargements with even boundary. Written proof pending review.
 <!-- strong-approximation-conic-complements:end -->
+
+
+<!-- ThreeLinearExponentialsForAnalyticCompleteness:start -->
+### [Analytic completeness from a sum of three linear exponentials](ThreeLinearExponentialsForAnalyticCompleteness/README.md)
+
+One explicit coefficient of exponential type gives analytic completeness for polynomial systems over entire functions in at least two variables. Uses a defect argument and a bi-infinite computation. Written proof.
+<!-- ThreeLinearExponentialsForAnalyticCompleteness:end -->
