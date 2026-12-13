@@ -1,0 +1,3 @@
+# Real exponentiation with abelian logarithms and multiple zeta values
+
+[Written proof](Proof.md) of a conditional uniform decision theorem for the ordered real exponential field with real and imaginary parts of abelian periods, abelian logarithms of algebraic points, complex logarithms of algebraic numbers and all convergent multiple zeta values. The new constants have effective geometric descriptions. The proof combines both relative ranks of [Long and Le Blanc](https://hexagonmath.org/pdf/2612.01535v1) with four earlier arguments and their arithmetic assumptions. It has not been independently audited.

@@ -7032,3 +7032,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- proof-everyupperboundedintegerprogressionisamappingdegreeset:start -->
 - [Every one-sided integer progression containing zero is a mapping degree set](EveryUpperBoundedIntegerProgressionIsAMappingDegreeSet/) — A single aspherical ten-dimensional target realizes all such progressions by varying the source, including the integers at most one asked about by Ganz. Written proof pending review.
 <!-- proof-everyupperboundedintegerprogressionisamappingdegreeset:end -->
+
+
+<!-- proof-realexponentiationwithabelianlogarithmsandmultiplezetavalues:start -->
+- [Real exponentiation with abelian logarithms and multiple zeta values](RealExponentiationWithAbelianLogarithmsAndMultipleZetaValues/) — Conditional uniform decidability with all abelian periods, ordinary abelian logarithms of algebraic points, complex logs of algebraic numbers and convergent multiple zeta values as real and imaginary constants. Uses both Long–Le Blanc ranks and earlier period algorithms. Written proof pending review.
+<!-- proof-realexponentiationwithabelianlogarithmsandmultiplezetavalues:end -->
