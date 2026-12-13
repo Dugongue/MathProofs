@@ -7597,3 +7597,10 @@ Uniform rational coefficients and a smoothness certificate in characteristic fiv
 <!-- milnor-k-ring-decision:start -->
 - [First-order theories of Milnor K-rings modulo an integer](MilnorKRingFirstOrderDecision/Proof.md) — For a number field containing a primitive nth root of unity, the proposed criterion for first-order decidability of the whole Milnor K-ring modulo n is absence of real places. It covers composite n and all number fields for n equal to two. Written proof pending review.
 <!-- milnor-k-ring-decision:end -->
+
+
+<!-- TwoOrThreeLinesOnOneSmoothCubic:start -->
+### [Two lines or three on one smooth cubic](TwoOrThreeLinesOnOneSmoothCubic/README.md)
+
+Junctions for two lines encode arbitrary projective families over number fields with a real place. With the stated Diophantine input, deciding between distance two and three along one fixed line is computably enumerable complete despite local distance two. Written proof.
+<!-- TwoOrThreeLinesOnOneSmoothCubic:end -->
