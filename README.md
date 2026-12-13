@@ -7785,3 +7785,8 @@ Almost every configuration has a geometrically irreducible exact realization spa
 <!-- graph-coloring-and-symbol-length:start -->
 - [Graph coloring and unbounded stabilization of ternary forms](GraphColoringAndSymbolLength/Proof.md) — The chromatic number determines the minimum number of hyperbolic planes needed to diagonalize a constructed ternary form. This gives unbounded unit symbol lengths for rank-four classes over one computable principal ideal domain. Written proof pending review.
 <!-- graph-coloring-and-symbol-length:end -->
+
+
+<!-- rank-extension-trichotomy:start -->
+- [Three sharp thresholds for rank-one generated codes](RankExtensionTrichotomy/Proof.md) — For rank tests over an extension of degree h and support tests over a smaller degree a, the first failure dimension is the sum of the two projective point counts minus one. Includes equality classifications and finite checks. Written proof pending review.
+<!-- rank-extension-trichotomy:end -->
