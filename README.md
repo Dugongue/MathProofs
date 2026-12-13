@@ -7042,3 +7042,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- proof-onelefschetzpencilhasanyprescribedcomputablyenumerablesolubilityset:start -->
 - [One Lefschetz pencil with any computably enumerable solubility set](OneLefschetzPencilHasAnyPrescribedComputablyEnumerableSolubilitySet/) — Each rational member is smooth, everywhere locally soluble and of index one. The parameters with a point can form any prescribed c.e. subset of the rationals. Uses the Vojta preprint, Jaswal–Ryan and Poonen. Written proof pending review.
 <!-- proof-onelefschetzpencilhasanyprescribedcomputablyenumerablesolubilityset:end -->
+
+
+<!-- ganz-tori:start -->
+- [AbelianClassesKilledByStackLocalization](AbelianClassesKilledByStackLocalization/) — An explicit nonzero square-zero multiple of the Ganz difference dies in stacks and in the dimension completion. Its survival after inverting the affine line is equivalent to nonvanishing of its first affine-line multiple.
+<!-- ganz-tori:end -->
