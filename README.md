@@ -7149,3 +7149,10 @@ For truth tables of multilinear polynomials with small arithmetic circuits, elim
 <!-- manin-ganz-applications-december:start -->
 - [Computability, convex geometry, transport and spectral recovery](ManinGanzApplications/README.md). Written proofs propose counterexamples for finite-cost transport and nearest-point strata, and spectral rigidity for cuboids. Includes a cubic construction, partial results on graph capacity and factorial sums, and a catalogue of 1,000 problems. No new Lean verification.
 <!-- manin-ganz-applications-december:end -->
+
+
+<!-- sparse-fingerprint-decoding-and-address-permutations:start -->
+### [Sparse fingerprint decoding and address permutations](SparseFingerprintDecodingAndAddressPermutations/)
+
+With one linear dependence, recovering words of weight at most $t$ from an injective fingerprint on that ball costs exactly $2t-\operatorname{popcount}(t)$ AND gates. The [address bounds](SparseFingerprintDecodingAndAddressPermutations/Addresses.md) distinguish the original checker from a fingerprint-dependent address permutation that forces more than $N$ ANDs on $N$ table bits. Written proofs and [finite checks](SparseFingerprintDecodingAndAddressPermutations/Checks.md). P versus NP remains open.
+<!-- sparse-fingerprint-decoding-and-address-permutations:end -->
