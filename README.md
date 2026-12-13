@@ -7047,3 +7047,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- ganz-tori:start -->
 - [AbelianClassesKilledByStackLocalization](AbelianClassesKilledByStackLocalization/) — An explicit nonzero square-zero multiple of the Ganz difference dies in stacks and in the dimension completion. Its survival after inverting the affine line is equivalent to nonvanishing of its first affine-line multiple.
 <!-- ganz-tori:end -->
+
+
+<!-- proof-everycomputablyenumerablesetcontainingzeroisamappingdegreeset:start -->
+- [Every computably enumerable set containing zero is a mapping degree set](EveryComputablyEnumerableSetContainingZeroIsAMappingDegreeSet/) — A fixed smooth aspherical ten-manifold realizes the full classification in Ganz Question 10.21 as the source varies. Every degree can be achieved by a map surjective on fundamental groups. Written proof pending review.
+<!-- proof-everycomputablyenumerablesetcontainingzeroisamappingdegreeset:end -->
