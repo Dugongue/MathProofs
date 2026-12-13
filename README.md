@@ -7067,3 +7067,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- proof-highpowersareadditivelyrigidandgivediagonalhassefailures:start -->
 - [High powers, additive rigidity and explicit diagonal Hasse failures](HighPowersAreAdditivelyRigidAndGiveDiagonalHasseFailures/) — Under the Vojta preprint, sufficiently high powers with fixed term count over fields of bounded degree cancel only in root-of-unity classes. Gives a diagonal threefold family with local points, index one and no rational point. Written proof pending review.
 <!-- proof-highpowersareadditivelyrigidandgivediagonalhassefailures:end -->
+
+
+<!-- ganz-galois:start -->
+- [FiniteAbelianGaloisSetsInStackLocalization](FiniteAbelianGaloisSetsInStackLocalization/) — For finite abelian Galois sets the stack and completion kernels agree and are determined by subgroup marks. Any affine-line torsion on these classes is killed by the first power.
+<!-- ganz-galois:end -->
