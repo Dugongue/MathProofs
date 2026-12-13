@@ -7719,3 +7719,10 @@ For exponential sums of complex frequency rank at least two and larger rational 
 
 Using the cited Diophantine input, arbitrary computably enumerable simplicial complexes of bounded face size occur as common junction tests with one distinguished point despite all pairwise distances being two. Written proof.
 <!-- FiniteIntersectionPatternsOfCubicLineStars:end -->
+
+
+<!-- EveryEnumerableGraphOnOneSmoothCubic:start -->
+### [Every computably enumerable graph by exact distances on one smooth cubic](EveryEnumerableGraphOnOneSmoothCubic/README.md)
+
+Two labelled points of a single rational normal quartic have distance two for edges and three for nonedges, with identical local distances. The graph application uses the cited Diophantine input. Written proof.
+<!-- EveryEnumerableGraphOnOneSmoothCubic:end -->
