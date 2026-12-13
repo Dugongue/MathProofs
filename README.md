@@ -6892,3 +6892,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 
 [Mathematical proof](Informal/ConicRings.md) · Two explicit rings with identical Diophantine problems and a single fixed polynomial family encoding well-foundedness of trees.
 <!-- conicrings:end -->
+
+
+<!-- proof-semigroupfreenessisundecidableforpositivepurefourbraids:start -->
+- [Semigroup freeness for positive pure four-strand braids](SemigroupFreenessIsUndecidableForPositivePureFourBraids/) — For a fixed number of distinct generators of equal length, freeness is co-c.e.-complete. Written proof, pending independent review.
+<!-- proof-semigroupfreenessisundecidableforpositivepurefourbraids:end -->
