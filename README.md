@@ -7726,3 +7726,10 @@ Using the cited Diophantine input, arbitrary computably enumerable simplicial co
 
 Two labelled points of a single rational normal quartic have distance two for edges and three for nonedges, with identical local distances. The graph application uses the cited Diophantine input. Written proof.
 <!-- EveryEnumerableGraphOnOneSmoothCubic:end -->
+
+
+<!-- CommonJunctionsOnOneRationalNormalCurve:start -->
+### [Common rational junctions on one curve without a distinguished star](CommonJunctionsOnOneRationalNormalCurve/README.md)
+
+For each fixed face size bound, one smooth cubic realizes all computably enumerable complexes of that bound by common rational junctions on a single rational normal curve. Uses the cited Diophantine input. Written proof.
+<!-- CommonJunctionsOnOneRationalNormalCurve:end -->
