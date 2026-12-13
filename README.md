@@ -7337,3 +7337,8 @@ For every size at least four there are distinct signed squarefree integers repre
 
 The Diophantine problem for entire functions of two or more complex variables can be analytic complete with a single computable function named and no named coordinates. Written proof by exponential independence and interpolation.
 <!-- OneEntireCoefficientForAnalyticCompleteness:end -->
+
+
+<!-- universal-families-hypersurfaces:start -->
+- [Universal families on smooth hypersurfaces over any field](UniversalFamiliesOnSmoothHypersurfaces/Proof.md) — Every projective flat family with geometrically integral positive-dimensional fibres and a fixed embedded Hilbert polynomial occurs as the universal family of the full Hilbert scheme for that polynomial. Distinct fibre dimensions can be prescribed together after Veronese embeddings. Written proof pending review.
+<!-- universal-families-hypersurfaces:end -->
