@@ -6997,3 +6997,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- proof-realexponentiationwithgammaandzetaconstants:start -->
 - [Real exponentiation with Gamma and zeta constants](RealExponentiationWithGammaAndZetaConstants/) — Under the Long–Le Blanc inputs, the full real exponential theory with rational-argument Gamma and odd zeta constants is decidable. For computable real period names in their abelian field the degree equals polynomial zero testing. Written proof pending review.
 <!-- proof-realexponentiationwithgammaandzetaconstants:end -->
+
+
+<!-- proof-allmappingdegreesetsforproductsoftwospheres:start -->
+- [All mapping degree sets for products of two-spheres](AllMappingDegreeSetsForProductsOfTwoSpheres/) — For at least three factors, the possible degree sets are precisely the c.e. sets containing zero and closed under integer scaling. Uses Ganz and the recent Diophantine definition in the rationals. Written proof pending review.
+<!-- proof-allmappingdegreesetsforproductsoftwospheres:end -->
