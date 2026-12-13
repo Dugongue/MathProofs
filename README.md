@@ -7097,3 +7097,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- proof-effectivemanytermradicalboundsandunequalexponentequations:start -->
 - [Effective many-term radical bounds and unequal exponents](EffectiveManyTermRadicalBoundsAndUnequalExponentEquations/) — Under effective truncated Vojta, a logarithmic derivative argument gives a computable radical bound of arbitrary length with leading coefficient arbitrarily close to binomial(m−1,2). Includes a finite algorithm for unequal exponents with a reciprocal-sum gap. Written proof pending review.
 <!-- proof-effectivemanytermradicalboundsandunequalexponentequations:end -->
+
+
+<!-- proof-diophantineenumerationwithrealboundary:start -->
+- [Diophantine enumeration in higher dimensions with real boundary](DiophantineEnumerationWithRealBoundary/) — All c.e. relations admit a single Diophantine equation on characteristic-zero finite type domains whose normalized generic fibers have ample boundary with formally real prime components. Includes high-dimensional affine Fermat hypersurfaces. Written proof pending review.
+<!-- proof-diophantineenumerationwithrealboundary:end -->
