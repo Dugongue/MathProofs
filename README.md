@@ -7467,3 +7467,8 @@ Exact line distances on a marked Veronese give NP-completeness with a unary boun
 
 On a symmetric K3 model every real patch admits a nonthin set of rational points of fibre rank at least two in both projections. Written proof and exact checks of the rational curve and a simultaneous example.
 <!-- SimultaneousRankJumpsInConfigurationVIII:end -->
+
+
+<!-- rank-one-extension-threshold:start -->
+- [Sharp extension-field thresholds for rank-one generated matrix codes](RankOneExtensionThreshold/Proof.md) — If fixed support transformations work over the degree h extension of the field of order q > 2, a nonextendable isometry needs at least twice the number of points of projective h-space over the base field. Equality determines the code up to left and right multiplication on its supports. Written proof pending review.
+<!-- rank-one-extension-threshold:end -->
