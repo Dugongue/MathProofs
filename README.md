@@ -7554,3 +7554,10 @@ Assuming the cited Diophantine definition, two-line reachability is decidable on
 
 On a fixed smooth Fano quartic a perfect set of marked real three-spheres gives pairwise Borel-incomparable line-chain equivalence relations with countable dense classes. Written proof using spectral gap and translation rigidity.
 <!-- BorelIncomparableLineRelationsOnOneQuartic:end -->
+
+
+<!-- TransverseRankThreeAndSimultaneousJumps:start -->
+### [Rank three on the transverse pencil and simultaneous rank jumps](TransverseRankThreeAndSimultaneousJumps/README.md)
+
+For configuration X the transverse pencil has generic rank two. A nonthin set in every real patch attains ranks at least three and two simultaneously. Includes exact checks and an extension to finite families of Jacobians.
+<!-- TransverseRankThreeAndSimultaneousJumps:end -->
