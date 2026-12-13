@@ -7780,3 +7780,8 @@ Almost every configuration has a geometrically irreducible exact realization spa
 <!-- tensor-projective-pencils:start -->
 - [Projective pencils, contraction ranks and local tests](TensorProjectivePencils/README.md). Deterministic tensor transport under three families of errors and the limits of local scores on rigid tensors.
 <!-- tensor-projective-pencils:end -->
+
+
+<!-- graph-coloring-and-symbol-length:start -->
+- [Graph coloring and unbounded stabilization of ternary forms](GraphColoringAndSymbolLength/Proof.md) — The chromatic number determines the minimum number of hyperbolic planes needed to diagonalize a constructed ternary form. This gives unbounded unit symbol lengths for rank-four classes over one computable principal ideal domain. Written proof pending review.
+<!-- graph-coloring-and-symbol-length:end -->
