@@ -7626,3 +7626,10 @@ In two variables complex frequency rank two and rational rank at least three suf
 <!-- exact-diagonal-rank-threshold:start -->
 - [Sharp extension threshold for rank preservation in a rank-one basis](ExactDiagonalRankThreshold/Proof.md) — Over q > 2 the first possible dimension for a nonextendable diagonal map preserving ranks over the extension of degree h is the number of points of projective h-space. Preserving both supports doubles that threshold. Written proof pending review.
 <!-- exact-diagonal-rank-threshold:end -->
+
+
+<!-- AnalyticallyCompleteGeodesicsOnOneQuartic:start -->
+### [One smooth quartic with analytically complete geodesic rays over both the reals and the rationals](AnalyticallyCompleteGeodesicsOnOneQuartic/README.md)
+
+Real ray existence on a marked conic is complete analytic. On rational marks real and rational answers agree, and the index problem is lightface analytic complete. No Diophantine definability assumption. Written proof.
+<!-- AnalyticallyCompleteGeodesicsOnOneQuartic:end -->
