@@ -7568,3 +7568,10 @@ For configuration X the transverse pencil has generic rank two. A nonthin set in
 
 Borel reducibility, Borel isomorphism and topological equivalence are computably enumerable complete for marked fibres on one smooth Fano quartic. Uses spectral gap, quaternion arithmetic and group rigidity. Written proof.
 <!-- UndecidableBorelComparisonOnOneQuartic:end -->
+
+
+<!-- TwoEntireUnitsForAnalyticCompleteness:start -->
+### [Analytic completeness with a sum of two entire units](TwoEntireUnitsForAnalyticCompleteness/README.md)
+
+One coefficient built from two nowhere-vanishing functions suffices in at least two variables. A nonlinear exponent creates punctured curves whose missing intersections distinguish two columns. Written proof.
+<!-- TwoEntireUnitsForAnalyticCompleteness:end -->
