@@ -7669,3 +7669,8 @@ A conic and disjoint line on a smooth cubic encode projective families by distan
 <!-- single-elliptic-curve-incidence:start -->
 - [Deciding incidence with a single elliptic curve](SingleEllipticCurveIncidence/Proof.md) — In a power of an elliptic curve the incidence problem encodes rational polynomial systems exactly. The geometric completeness consequence uses the stated Diophantine definition preprint. The ambient hypersurface has no rational curves. Written proof pending review.
 <!-- single-elliptic-curve-incidence:end -->
+
+
+<!-- prime-classes-recover-arithmetic:start -->
+- [Prime classes recover arithmetic from quadratic forms](PrimeClassesRecoverArithmetic/Proof.md) — Adding the prime-element predicate to squareclasses with the quaternion splitting relation raises first-order truth from AEXP(poly)-complete to the degree of true arithmetic. Even restriction to completely split primes suffices. Written proof pending review.
+<!-- prime-classes-recover-arithmetic:end -->
