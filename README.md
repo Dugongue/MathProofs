@@ -7855,3 +7855,10 @@ For every m at least two all shorter lists have junctions over every extension. 
 
 A fixed sequence of binary blocks transfers minimum integer witness height to minimum polynomial degree up to quadratic order over both the integers and the complex numbers. Includes the bounded occurrence construction and the integral lifting argument. Written proofs.
 <!-- SharpDegreeOfIntegralPolynomialWitnesses:end -->
+
+
+<!-- OneCubicCoefficientForHilbertsTenthProblem:start -->
+### [One cubic coefficient for Hilbert's tenth problem](OneCubicCoefficientForHilbertsTenthProblem/README.md)
+
+Rigidity of entire factorizations gives undecidability with the sole named coefficient xy(x+y), and for all squarefree homogeneous binary forms of degree at least three, in every intermediate ring from integral polynomials to entire functions. Written proof.
+<!-- OneCubicCoefficientForHilbertsTenthProblem:end -->
