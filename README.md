@@ -7342,3 +7342,10 @@ The Diophantine problem for entire functions of two or more complex variables ca
 <!-- universal-families-hypersurfaces:start -->
 - [Universal families on smooth hypersurfaces over any field](UniversalFamiliesOnSmoothHypersurfaces/Proof.md) — Every projective flat family with geometrically integral positive-dimensional fibres and a fixed embedded Hilbert polynomial occurs as the universal family of the full Hilbert scheme for that polynomial. Distinct fibre dimensions can be prescribed together after Veronese embeddings. Written proof pending review.
 <!-- universal-families-hypersurfaces:end -->
+
+
+<!-- QuadraticGeneraAndSymmetricCompletion:start -->
+### [The role of quadratic genera in simultaneous symmetric completion](QuadraticGeneraAndSymmetricCompletion/README.md)
+
+Unconditional split cases and a conditional local test in six classes at two. The arithmetic prime-existence hypotheses are explicit and unproved.
+<!-- QuadraticGeneraAndSymmetricCompletion:end -->
