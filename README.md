@@ -7506,3 +7506,8 @@ Two symmetric elliptic pencils give simultaneous rank jumps in every real patch.
 <!-- ambient-rational-chain-equivalence:start -->
 - [Prescribing rational-chain equivalence on an embedded projective scheme](AmbientRationalChainEquivalence/Proof.md) — A relation on the complex points of a projective scheme over the rationals occurs by restriction from a smooth hypersurface precisely when its graph is an effectively enumerated union of closed algebraic sets over the rationals and it contains intrinsic rational-chain equivalence. Includes an application to zero-cycles. Written proof pending review.
 <!-- ambient-rational-chain-equivalence:end -->
+
+
+<!-- degree-filtrations-rational-chains:start -->
+- [Arbitrary finite filtrations of rational-chain connectivity](DegreeFiltrationsOfRationalChains/Proof.md) — One smooth hypersurface realizes every finite increasing sequence of effectively enumerated unions of closed algebraic sets giving equivalence relations on projective marks, by successively raising the degree allowed per link. Written proof pending review.
+<!-- degree-filtrations-rational-chains:end -->
