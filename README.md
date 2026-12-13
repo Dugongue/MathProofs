@@ -6962,3 +6962,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- proof-onepolynomialdefinesintegersoneveryfunctionfieldforcofinitelymanyprimes:start -->
 - [One parameter for all function fields over a number field](OnePolynomialDefinesIntegersOnEveryFunctionFieldForCofinitelyManyPrimes/) — Using Jaswal–Ryan, one polynomial per number field defines the integers in every subring of each finitely generated regular extension for every sufficiently large parameter. Degree and width stay fixed. Written proof, pending independent review.
 <!-- proof-onepolynomialdefinesintegersoneveryfunctionfieldforcofinitelymanyprimes:end -->
+
+
+<!-- proof-whichintegersetshaveoneequationineverysubring:start -->
+- [Which integer sets have one equation in every subring?](WhichIntegerSetsHaveOneEquationInEverySubring/) — A classification for finite-type rings of characteristic zero by connected factors, congruence, rational reducedness and computable enumerability. Infinite-set sufficiency uses the Jaswal–Ryan inputs. Written proof, pending independent review.
+<!-- proof-whichintegersetshaveoneequationineverysubring:end -->
