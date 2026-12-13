@@ -7107,3 +7107,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- proof-whichabelianvarietymapshaveuniformlyperiodicreturnsets:start -->
 - [Which abelian variety maps have uniformly periodic return sets?](WhichAbelianVarietyMapsHaveUniformlyPeriodicReturnSets/) — Classifies all self-maps with a common eventual period and starting time over bounded-degree points for each target. Necessity is independent of the Vojta input used for sufficiency. Written proof pending review.
 <!-- proof-whichabelianvarietymapshaveuniformlyperiodicreturnsets:end -->
+
+
+<!-- proof-onepolynomialtransformsprojectivesystemsintosmoothhypersurfaces:start -->
+- [One polynomial transforms projective systems into smooth hypersurfaces](OnePolynomialTransformsProjectiveSystemsIntoSmoothHypersurfaces/) — Under effective Vojta, a single polynomial in the input coefficients produces a smooth hypersurface with exactly the original points, simultaneously over every bounded-degree extension of any rational function field over the rationals. Written proof pending review.
+<!-- proof-onepolynomialtransformsprojectivesystemsintosmoothhypersurfaces:end -->
