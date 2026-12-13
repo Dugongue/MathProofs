@@ -7561,3 +7561,10 @@ On a fixed smooth Fano quartic a perfect set of marked real three-spheres gives 
 
 For configuration X the transverse pencil has generic rank two. A nonthin set in every real patch attains ranks at least three and two simultaneously. Includes exact checks and an extension to finite families of Jacobians.
 <!-- TransverseRankThreeAndSimultaneousJumps:end -->
+
+
+<!-- UndecidableBorelComparisonOnOneQuartic:start -->
+### [Comparing real line equivalence on rationally specified fibres is undecidable](UndecidableBorelComparisonOnOneQuartic/README.md)
+
+Borel reducibility, Borel isomorphism and topological equivalence are computably enumerable complete for marked fibres on one smooth Fano quartic. Uses spectral gap, quaternion arithmetic and group rigidity. Written proof.
+<!-- UndecidableBorelComparisonOnOneQuartic:end -->
