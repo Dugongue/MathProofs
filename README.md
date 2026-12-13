@@ -7453,3 +7453,10 @@ Arbitrary finite simplicial complexes still occur for diagonal rank-two completi
 
 One explicit coefficient of exponential type gives analytic completeness for polynomial systems over entire functions in at least two variables. Uses a defect argument and a bi-infinite computation. Written proof.
 <!-- ThreeLinearExponentialsForAnalyticCompleteness:end -->
+
+
+<!-- BoundedLineChainsOnOneQuartic:start -->
+### [Three complexity classes on one smooth quartic](BoundedLineChainsOnOneQuartic/README.md)
+
+Exact line distances on a marked Veronese give NP-completeness with a unary bound, NEXP-completeness with a binary bound and computably enumerable completeness with no bound. Written proof.
+<!-- BoundedLineChainsOnOneQuartic:end -->
