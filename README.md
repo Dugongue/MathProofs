@@ -6917,3 +6917,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- proof-abeliantorsornilpotenceiscontrolledbysplittingfields:start -->
 - [Nilpotent differences of abelian torsors](AbelianTorsorNilpotenceIsControlledBySplittingFields/) — Using the abelian-variety results of Ganz, splitting fields and product isomorphisms classify nilpotent differences in characteristic zero and determine the nilradical of the torsor subring. Written proof, pending independent review.
 <!-- proof-abeliantorsornilpotenceiscontrolledbysplittingfields:end -->
+
+
+<!-- proof-circuitgraphsinthelowbitsofoneparabola:start -->
+- [Circuit graphs in the low bits of one parabola](CircuitGraphsInTheLowBitsOfOneParabola/) — Counting points with even first coordinate is #P-complete even with a known total and an exact uniform sampler. One family has VNP-complete digit enumerators over every field. Written proof, pending independent review.
+<!-- proof-circuitgraphsinthelowbitsofoneparabola:end -->
