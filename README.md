@@ -7022,3 +7022,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- proof-whenintegersarediophantineinfinitetyperings:start -->
 - [When are integers Diophantine in finite type rings?](WhenIntegersAreDiophantineInFiniteTypeRings/) — A criterion with parameters in characteristic zero uses connectivity, generic reducedness and paths of infinite intersections between horizontal components. Also gives a simultaneous subring criterion using Koymans–Pagano. Written proof pending review.
 <!-- proof-whenintegersarediophantineinfinitetyperings:end -->
+
+
+<!-- ganz-relative:start -->
+- [RelativeSurvivalOfAbelianDifferences](RelativeSurvivalOfAbelianDifferences/) — Nonisomorphic simple abelian varieties over an abelian base with a nonconstant map remain distinct after relative localization. Two cases of the Cayley construction are excluded.
+<!-- ganz-relative:end -->
