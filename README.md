@@ -7802,3 +7802,8 @@ Almost every configuration has a geometrically irreducible exact realization spa
 
 K3 surfaces from long subdivisions give nonthin rational realization sets. For every fixed exponent between zero and one, six projections on each of at least the floor of n to that power disjoint subdivisions attain ranks at least five simultaneously. Includes a packing theorem for arbitrary fixed connected simple cubic graphs. Written proofs.
 <!-- HilbertPropertyOfAlmostAllCubicConfigurations:end -->
+
+
+<!-- diagonalization-degree-spectrum:start -->
+- [Prescribing the degree of undecidability of orthogonal bases](DiagonalizationDegreeSpectrum/Proof.md) — Every computably enumerable Turing degree occurs simultaneously in every fixed rank from three onward for determinant-one diagonalization over one computable principal ideal domain. One can also prescribe a finite even cutoff above which every unimodular form admits an orthogonal basis. Written proof pending review.
+<!-- diagonalization-degree-spectrum:end -->
