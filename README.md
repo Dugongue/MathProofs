@@ -7526,3 +7526,10 @@ Two symmetric elliptic pencils give simultaneous rank jumps in every real patch.
 <!-- simultaneous-quadratic-local-tests:start -->
 - [Simultaneous local tests on products of quadric complements](SimultaneousQuadraticLocalTests/Proof.md) — An alternating form controls the reciprocity constraints between prime generators. This gives a decision procedure for coupled local conditions on products of quadric complements in projective dimensions at least three with a common isotropic place. The ternary extension requires a spanning condition. Written proof pending review.
 <!-- simultaneous-quadratic-local-tests:end -->
+
+
+<!-- AnalyticCompletenessFromOneMarkedGridPoint:start -->
+### [Analytic completeness from one marked grid point](AnalyticCompletenessFromOneMarkedGridPoint/README.md)
+
+Two exponential coordinates and any entire function singling out one lattice point suffice for analytic hardness. Doubling avoids choosing a successor. One explicit coefficient has Taylor coefficients in a fixed number field. Written proof.
+<!-- AnalyticCompletenessFromOneMarkedGridPoint:end -->
