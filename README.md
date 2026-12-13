@@ -6932,3 +6932,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- proof-artingroupclassificationforidentitygroupandsemigroupfreeness:start -->
 - [Semigroup decision problems in Artin groups](ArtinGroupClassificationForIdentityGroupAndSemigroupFreeness/) — For a fixed Artin group on a finite graph, identity, group generation by nonempty products and both versions of semigroup freeness have the same decidability criterion as rational subset membership. Written proof, pending independent review.
 <!-- proof-artingroupclassificationforidentitygroupandsemigroupfreeness:end -->
+
+
+<!-- proof-generaltypenilpotentdifferencesareequivalenttorationalones:start -->
+- [Nilpotent differences for general-type and rational varieties](GeneralTypeNilpotentDifferencesAreEquivalentToRationalOnes/) — Over an algebraically closed field of characteristic zero, general-type pairs must be birational, and existence at any given nilpotence index is equivalent to existence for equal-dimensional rational pairs. Written proof, pending independent review.
+<!-- proof-generaltypenilpotentdifferencesareequivalenttorationalones:end -->
