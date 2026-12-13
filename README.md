@@ -7712,3 +7712,10 @@ The extension ranks of finite real geodesics realize every countable nonzero lim
 
 For exponential sums of complex frequency rank at least two and larger rational rank, simultaneous integral slicing gives analytic hardness with algebraic amplitudes up to translation. Written proof.
 <!-- HigherDimensionalExponentialFrequencySpaces:end -->
+
+
+<!-- FiniteIntersectionPatternsOfCubicLineStars:start -->
+### [Universal finite intersection patterns of line stars on a smooth cubic](FiniteIntersectionPatternsOfCubicLineStars/README.md)
+
+Using the cited Diophantine input, arbitrary computably enumerable simplicial complexes of bounded face size occur as common junction tests with one distinguished point despite all pairwise distances being two. Written proof.
+<!-- FiniteIntersectionPatternsOfCubicLineStars:end -->
