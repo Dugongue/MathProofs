@@ -7582,3 +7582,8 @@ One coefficient built from two nowhere-vanishing functions suffices in at least 
 
 Uniform rational coefficients and a smoothness certificate in characteristic five remove the generic choices from the two mixed quartic constructions. Includes real bounds for line splitting.
 <!-- ExplicitSmoothQuarticIncidenceForms:end -->
+
+
+<!-- witt-ring-decision:start -->
+- [First-order decidability of Witt rings of number fields](WittRingDecision/Proof.md) — The proposed dichotomy gives decidability over totally imaginary fields by reducing squareclass quantifiers to Presburger arithmetic. At a real place the signature retraction yields undecidability already for polynomial equations. Written proof pending review.
+<!-- witt-ring-decision:end -->
