@@ -7383,3 +7383,10 @@ For bounded steps on smooth Fano hypersurfaces, the degrees admitting connection
 
 For the last ten-point configuration, rational realizations on fibres of rank at least two form a nonthin set in every nonempty real open. Written proof with [exact algebraic checks](NonthinRationalRealizationsAndRankJumps/Checks.md) for both pencils.
 <!-- NonthinRationalRealizationsAndRankJumps:end -->
+
+
+<!-- UniversalDiagonalPatternsInRankTwoCompletion:start -->
+### [Every finite simplicial complex occurs in integral rank-two completion](UniversalDiagonalPatternsInRankTwoCompletion/README.md)
+
+With fixed squarefree background entries and a distinct optional prime per vertex, the feasible subsets of diagonal entries can be any nonempty finite simplicial complex, even when the full list is locally feasible everywhere. Written proof.
+<!-- UniversalDiagonalPatternsInRankTwoCompletion:end -->
