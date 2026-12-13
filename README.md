@@ -7323,3 +7323,10 @@ In symmetric rank-two integer completion, the diagonal entries $1,-1,2$ force th
 
 One smooth Fano hypersurface satisfying weak approximation realises universal computably enumerable equivalence by chains with step degree at most $D$. Every two distinct marks lie on one rational normal curve of degree $D+1$ and are joined by two lines over each completion. Written proof.
 <!-- ExactDegreeTransitionForChainsOnFanoHypersurfaces:end -->
+
+
+<!-- NoFiniteHellyNumberForIntegralBinaryForms:start -->
+### [No finite Helly number for integral binary forms](NoFiniteHellyNumberForIntegralBinaryForms/README.md)
+
+For every size at least four there are distinct signed squarefree integers representable together by one integral binary form locally everywhere, with every proper subset representable globally, but with no global representation of the whole set. Written proof.
+<!-- NoFiniteHellyNumberForIntegralBinaryForms:end -->
