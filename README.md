@@ -7748,3 +7748,8 @@ For each fixed face size bound, one smooth cubic realizes all computably enumera
 <!-- smooth-rational-curve-existence:start -->
 - [Undecidability of smooth rational curve existence on smooth hypersurfaces](SmoothRationalCurveExistence/Proof.md) — In fixed ambient dimension and degree, deciding whether a smooth hypersurface contains any smooth embedded rational curve over the complex numbers is computably enumerable complete. All instances in the reduction contain a fixed cuspidal cubic. Written proof pending review.
 <!-- smooth-rational-curve-existence:end -->
+
+
+<!-- witt-localization-and-orbits:start -->
+- [Elementary Witt subrings and orbits of finite tuples](WittLocalizationAndOrbits/Proof.md) — A quadratic character criterion determines when a localization inverting the dyadic primes embeds elementarily in the field Witt ring. A finite tuple test decides automorphism orbits even when the full theory is undecidable. Written proof pending review.
+<!-- witt-localization-and-orbits:end -->
