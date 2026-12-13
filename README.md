@@ -7790,3 +7790,8 @@ Almost every configuration has a geometrically irreducible exact realization spa
 <!-- rank-extension-trichotomy:start -->
 - [Three sharp thresholds for rank-one generated codes](RankExtensionTrichotomy/Proof.md) — For rank tests over an extension of degree h and support tests over a smaller degree a, the first failure dimension is the sum of the two projective point counts minus one. Includes equality classifications and finite checks. Written proof pending review.
 <!-- rank-extension-trichotomy:end -->
+
+
+<!-- diagonalization-in-ranks-three-and-four:start -->
+- [Diagonalization undecidable in ranks three and four and automatic above](DiagonalizationInRanksThreeAndFour/Proof.md) — Over one computable principal ideal domain, determinant-one diagonalization is computably enumerable complete precisely in ranks three and four. Every unimodular form in rank at least five admits an orthogonal basis. Two products suffice in the square of the even Witt ideal. Written proof pending review.
+<!-- diagonalization-in-ranks-three-and-four:end -->
