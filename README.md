@@ -7017,3 +7017,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- proof-smoothhypersurfacesviolatethehasseprinciplewitharbitrarilylargeminimumpointdegree:start -->
 - [Smooth hypersurfaces violating the Hasse principle with arbitrarily large minimum point degree](SmoothHypersurfacesViolateTheHassePrincipleWithArbitrarilyLargeMinimumPointDegree/) — Conditional on the cited Vojta result, in every sufficiently high degree and ambient dimension at least four one can prescribe any odd prime as least point degree while retaining index one and local solubility everywhere. Written proof pending review.
 <!-- proof-smoothhypersurfacesviolatethehasseprinciplewitharbitrarilylargeminimumpointdegree:end -->
+
+
+<!-- proof-whenintegersarediophantineinfinitetyperings:start -->
+- [When are integers Diophantine in finite type rings?](WhenIntegersAreDiophantineInFiniteTypeRings/) — A criterion with parameters in characteristic zero uses connectivity, generic reducedness and paths of infinite intersections between horizontal components. Also gives a simultaneous subring criterion using Koymans–Pagano. Written proof pending review.
+<!-- proof-whenintegersarediophantineinfinitetyperings:end -->
