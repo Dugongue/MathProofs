@@ -7330,3 +7330,10 @@ One smooth Fano hypersurface satisfying weak approximation realises universal co
 
 For every size at least four there are distinct signed squarefree integers representable together by one integral binary form locally everywhere, with every proper subset representable globally, but with no global representation of the whole set. Written proof.
 <!-- NoFiniteHellyNumberForIntegralBinaryForms:end -->
+
+
+<!-- OneEntireCoefficientForAnalyticCompleteness:start -->
+### [One computable entire coefficient suffices for analytic completeness](OneEntireCoefficientForAnalyticCompleteness/README.md)
+
+The Diophantine problem for entire functions of two or more complex variables can be analytic complete with a single computable function named and no named coordinates. Written proof by exponential independence and interpolation.
+<!-- OneEntireCoefficientForAnalyticCompleteness:end -->
