@@ -7220,3 +7220,10 @@ Every projective family over a formally real field is realised on rational point
 
 Determinant constraints, inner-dimension-two factorization and rank-at-most-two completion are NP-complete, with polynomial witness bounds uniform in the order. Written proof using integral shears and lattice reduction.
 <!-- RankTwoCompletionOverImaginaryQuadraticOrders:end -->
+
+
+<!-- QuadraticWitnessesForSubcubicIncidences:start -->
+### [Quadratic witnesses for subcubic point-line configurations](QuadraticWitnessesForSubcubicIncidences/README.md)
+
+Geometrically realizable connected configurations of maximum degree three on both sides have witnesses of degree at most two over infinite fields. Geometric feasibility is in BPP. A [companion proof](QuadraticWitnessesForSubcubicIncidences/Approximation.md) gives simultaneous local approximation at smooth points. Written proofs.
+<!-- QuadraticWitnessesForSubcubicIncidences:end -->
