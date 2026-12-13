@@ -7356,3 +7356,8 @@ Unconditional split cases and a conditional local test in six classes at two. Th
 
 For bounded steps on smooth Fano hypersurfaces, the degrees admitting connections can realise any prescribed finite union of sets of positive multiples. Written proof.
 <!-- PrescribedExtensionDegreesForFanoChains:end -->
+
+
+<!-- rank-one-support-counterexample:start -->
+- [A counterexample to extension for rank-one generated codes](RankOneGeneratedSupportIsometry/Proof.md) — For every prime power q > 2 a linear automorphism of a rank-one generated code preserves the row and column spaces of every word but admits no ambient linear rank isometry. This answers Gorla and Salizzoni’s Question 2.10 negatively. Written proof pending review.
+<!-- rank-one-support-counterexample:end -->
