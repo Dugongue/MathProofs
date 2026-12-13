@@ -7304,3 +7304,10 @@ A second elliptic pencil reaches the real oval missed by the first, proving anal
 
 Every embedded projective scheme over a number field can be placed inside a smooth Fano hypersurface that preserves rational chains starting on the scheme up to any prescribed step degree. This transfers undecidable connectivity and noncomputable shortest-chain bounds. Written proof.
 <!-- BoundedDegreeCurvesOnSmoothFanoHypersurfaces:end -->
+
+
+<!-- ThreeDiagonalEntriesForceTheBinaryLattice:start -->
+### [Three diagonal entries determine a lattice, and a fourth defeats local tests](ThreeDiagonalEntriesForceTheBinaryLattice/README.md)
+
+In symmetric rank-two integer completion, the diagonal entries $1,-1,2$ force the form $x^2-2y^2$. Four diagonal entries suffice for an integral local-to-global failure, and three never do. Written proof.
+<!-- ThreeDiagonalEntriesForceTheBinaryLattice:end -->
