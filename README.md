@@ -7684,3 +7684,10 @@ A conic and disjoint line on a smooth cubic encode projective families by distan
 <!-- tensor-rank-statistics:start -->
 - [Tensor transport by rank statistics and matrix actions](TensorRankStatistics/README.md). Lower tails of contraction ranks under slice-rank errors and deterministic recovery of hidden matrix actions.
 <!-- tensor-rank-statistics:end -->
+
+
+<!-- RationalDensityOnElevenAndTwelvePointConfigurations:start -->
+### [Rational points on all eleven- and twelve-point cubic configuration spaces](RationalDensityOnElevenAndTwelvePointConfigurations/README.md)
+
+Exact point realization spaces in all 260 types are geometrically irreducible with Zariski dense rational points. Includes 259 elliptic fibrations of positive generic rank, the exceptional rational case and exhaustive verification code.
+<!-- RationalDensityOnElevenAndTwelvePointConfigurations:end -->
