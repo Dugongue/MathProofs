@@ -7874,3 +7874,10 @@ Rigidity of entire factorizations gives undecidability with the sole named coeff
 
 Polynomial-height three-line chains join all rational point pairs. On a marked curve the two-line test realizes all computably enumerable graphs and has no computable witness height bound, assuming the cited Diophantine definition. Written proofs.
 <!-- GlobalDiameterThreeOnOneSmoothCubic:end -->
+
+
+<!-- TrilinearCalabiYauVarietiesAndK3Lattices:start -->
+### [Trilinear Calabi–Yau varieties and K3 lattices](TrilinearCalabiYauVarietiesAndK3Lattices/README.md)
+
+For connected simple cubic graphs the general trilinear complete intersections acquire the Hilbert property over extensions of degree at most two. The bound is sharp. Includes exact geometric generic K3 and Mordell–Weil lattices for the four-vertex case and arithmetic checks. Written proofs.
+<!-- TrilinearCalabiYauVarietiesAndK3Lattices:end -->
