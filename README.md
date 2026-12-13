@@ -7833,3 +7833,8 @@ Sharp reductions to smooth six-variable solubility at the boundary, including si
 
 For every m at least two all shorter lists have junctions over every extension. At m marks a fixed line of inputs is everywhere locally soluble and computably enumerable complete, assuming the cited Diophantine definition. Includes exact diameters for m equal to two and three. Written proof.
 <!-- ExactArityForCommonLineJunctions:end -->
+
+
+<!-- smooth-curves-detect-division-levels:start -->
+- [Smooth rational curves detect arbitrary enumerable elliptic division levels](SmoothCurvesDetectDivisionLevels/Proof.md) — On a fixed singular rational curve the points lying on smooth rational curves encode any computably enumerable set of division levels, with bounded height and unbounded algebraic degree for infinite sets. Written proof pending review.
+<!-- smooth-curves-detect-division-levels:end -->
