@@ -7082,3 +7082,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- proof-universalmappingdegreesinsideoneintegralmatrixgroup:start -->
 - [Universal mapping degrees inside a fixed integral matrix group](UniversalMappingDegreesInsideOneIntegralMatrixGroup/) — For one aspherical thirteen-dimensional target, all c.e. degree sets containing zero occur with source groups subdirect products of a bounded number of copies of its group. A single integral matrix size suffices. Written proof pending review.
 <!-- proof-universalmappingdegreesinsideoneintegralmatrixgroup:end -->
+
+
+<!-- proof-uniformeventualperiodicityofmultiplesonsemiabelianvarieties:start -->
+- [Uniform eventual periodicity of multiples on semiabelian varieties](UniformEventualPeriodicityOfMultiplesOnSemiabelianVarieties/) — Under the Vojta preprint, one starting time and period describe hits on a closed target for every point of bounded degree over a fixed finitely generated extension. Late hits are governed by finitely many torsion cosets. Written proof pending review.
+<!-- proof-uniformeventualperiodicityofmultiplesonsemiabelianvarieties:end -->
