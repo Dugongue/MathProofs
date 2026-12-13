@@ -7371,3 +7371,8 @@ For bounded steps on smooth Fano hypersurfaces, the degrees admitting connection
 <!-- distant-frobenius-components:start -->
 - [Tensor isomorphism tests using distant Frobenius components](DistantFrobeniusComponents/Proof.md) — A polynomial-time source criterion over fixed finite fields permits counting and constructing transporters with prescribed determinants. Explicit examples have only scalar geometric automorphisms. Written proof pending review.
 <!-- distant-frobenius-components:end -->
+
+
+<!-- indefinite-ternary-quadratic-divisibility:start -->
+- [Divisibility by indefinite ternary quadratic forms](IndefiniteTernaryQuadraticDivisibility/Proof.md) — An algorithm for primitive ternary vectors with a nondegenerate indefinite quadratic denominator and additional coprime polynomial gcd data applies to the generic rank locus of a class of integral bilinear systems. Written proof pending review.
+<!-- indefinite-ternary-quadratic-divisibility:end -->
