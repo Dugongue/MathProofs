@@ -7738,3 +7738,8 @@ For each fixed face size bound, one smooth cubic realizes all computably enumera
 <!-- arbitrarily-sparse-prime-predicates:start -->
 - [Every infinite selection of prime squareclasses interprets arithmetic](ArbitrarilySparsePrimePredicates/Proof.md) — Any infinite subset of prime-element squareclasses suffices, even one generator per prime with no distribution assumption. Includes the analogue for Milnor rings modulo a prime at places containing the corresponding roots of unity. Written proof pending review.
 <!-- arbitrarily-sparse-prime-predicates:end -->
+
+
+<!-- two-points-one-smooth-rational-curve:start -->
+- [One smooth rational curve through two points when two lines always suffice](TwoPointsOneSmoothRationalCurve/Proof.md) — On one smooth hypersurface, deciding whether a single smooth rational curve joins a fixed point to an integer mark on a fixed line is computably enumerable complete. Every pair is connected by two rational lines. Written proof pending review.
+<!-- two-points-one-smooth-rational-curve:end -->
