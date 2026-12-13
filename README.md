@@ -7511,3 +7511,8 @@ Two symmetric elliptic pencils give simultaneous rank jumps in every real patch.
 <!-- degree-filtrations-rational-chains:start -->
 - [Arbitrary finite filtrations of rational-chain connectivity](DegreeFiltrationsOfRationalChains/Proof.md) — One smooth hypersurface realizes every finite increasing sequence of effectively enumerated unions of closed algebraic sets giving equivalence relations on projective marks, by successively raising the degree allowed per link. Written proof pending review.
 <!-- degree-filtrations-rational-chains:end -->
+
+
+<!-- content-class-quadratic-decision:start -->
+- [Prescribing the ideal class of a projective solution](ContentClassQuadraticDecision/Proof.md) — The quadratic local decision procedure admits a content ideal class constraint. This decides the generic rank locus of a class of bilinear systems over rings of S-integers, including nonprincipal rings. Written proof pending review.
+<!-- content-class-quadratic-decision:end -->
