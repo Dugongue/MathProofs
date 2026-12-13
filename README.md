@@ -7611,3 +7611,8 @@ Junctions for two lines encode arbitrary projective families over number fields 
 
 In two variables complex frequency rank two and rational rank at least three suffice for analytic hardness. A bounded nonnegative real trigonometric example has integral derivatives at the origin. Written proof.
 <!-- FrequencyRankAndAnalyticCompleteness:end -->
+
+
+<!-- witt-ring-complexity:start -->
+- [Exact complexity of truth in global Witt rings](WittRingComplexity/Proof.md) — For fixed totally imaginary number fields the existential problem is NP-complete and full first-order truth is AEXP(poly)-complete, including binary input forms. Real places give the degree of true arithmetic. Written proof pending review.
+<!-- witt-ring-complexity:end -->
