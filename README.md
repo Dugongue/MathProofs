@@ -7366,3 +7366,8 @@ For bounded steps on smooth Fano hypersurfaces, the degrees admitting connection
 <!-- stable-maps-all-covers:start -->
 - [Stable maps of arbitrary genus and covering degree](StableMapsOfArbitraryGenusAndCoveringDegree/Proof.md) — Over any field, a smooth hypersurface preserves classical stable maps to a prescribed projective subscheme in a growing range of image degrees. The bound applies to the reduced images of components and allows arbitrary multiple covers. Written proof pending review.
 <!-- stable-maps-all-covers:end -->
+
+
+<!-- distant-frobenius-components:start -->
+- [Tensor isomorphism tests using distant Frobenius components](DistantFrobeniusComponents/Proof.md) — A polynomial-time source criterion over fixed finite fields permits counting and constructing transporters with prescribed determinants. Explicit examples have only scalar geometric automorphisms. Written proof pending review.
+<!-- distant-frobenius-components:end -->
