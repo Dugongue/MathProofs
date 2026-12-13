@@ -7501,3 +7501,8 @@ Two symmetric elliptic pencils give simultaneous rank jumps in every real patch.
 <!-- elliptic-traces-of-r-equivalence:start -->
 - [Every computably enumerable equivalence on an elliptic curve as R-equivalence](EllipticTracesOfREquivalence/Proof.md) — On one smooth hypersurface, marked copies of an elliptic curve realize every computably enumerable partition of its rational points with enumerable graph. The answer on rational marks is unchanged by every field extension. The swept locus is a single entire-chain class and has universally trivial degree-zero Chow group. Written proof pending review.
 <!-- elliptic-traces-of-r-equivalence:end -->
+
+
+<!-- ambient-rational-chain-equivalence:start -->
+- [Prescribing rational-chain equivalence on an embedded projective scheme](AmbientRationalChainEquivalence/Proof.md) — A relation on the complex points of a projective scheme over the rationals occurs by restriction from a smooth hypersurface precisely when its graph is an effectively enumerated union of closed algebraic sets over the rationals and it contains intrinsic rational-chain equivalence. Includes an application to zero-cycles. Written proof pending review.
+<!-- ambient-rational-chain-equivalence:end -->
