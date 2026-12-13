@@ -7621,3 +7621,8 @@ In two variables complex frequency rank two and rational rank at least three suf
 <!-- simultaneous-rational-chain-degrees:start -->
 - [Which degree restrictions on rational chains can coexist?](SimultaneousRationalChainDegrees/Proof.md) — A single smooth hypersurface realizes the full finite system precisely under monotonicity, effective constructibility and effective closed-union conditions at initial intervals. For one exact map degree the transition occurs at three. Written proof pending review.
 <!-- simultaneous-rational-chain-degrees:end -->
+
+
+<!-- exact-diagonal-rank-threshold:start -->
+- [Sharp extension threshold for rank preservation in a rank-one basis](ExactDiagonalRankThreshold/Proof.md) — Over q > 2 the first possible dimension for a nonextendable diagonal map preserving ranks over the extension of degree h is the number of points of projective h-space. Preserving both supports doubles that threshold. Written proof pending review.
+<!-- exact-diagonal-rank-threshold:end -->
