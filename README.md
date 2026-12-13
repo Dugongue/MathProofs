@@ -7758,3 +7758,8 @@ For each fixed face size bound, one smooth cubic realizes all computably enumera
 <!-- graph-logic-gaussian-witt-rings:start -->
 - [The exact logic of localized Gaussian Witt rings encoding graphs](GraphLogicInGaussianWittRings/Proof.md) — Every countable infinite graph can be encoded by inverting a density-zero set of primes. First-order ring truth is polynomial-time equivalent to weak monadic second-order graph truth with parity. The construction preserves and reflects isomorphism. Written proof pending review.
 <!-- graph-logic-gaussian-witt-rings:end -->
+
+
+<!-- smooth-rational-curve-parameters:start -->
+- [Which hypersurfaces in a family contain smooth rational curves?](SmoothRationalCurveParameters/Proof.md) — Any computably enumerable integer set occurs on an open parameter line. The second construction fixes the hypersurface and varies only one point, with a consequence for second-order arithmetic. Written proof pending review.
+<!-- smooth-rational-curve-parameters:end -->
