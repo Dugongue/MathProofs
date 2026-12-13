@@ -7390,3 +7390,10 @@ For the last ten-point configuration, rational realizations on fibres of rank at
 
 With fixed squarefree background entries and a distinct optional prime per vertex, the feasible subsets of diagonal entries can be any nonempty finite simplicial complex, even when the full list is locally feasible everywhere. Written proof.
 <!-- UniversalDiagonalPatternsInRankTwoCompletion:end -->
+
+
+<!-- IndependentIntegralNormFailures:start -->
+### [Independent failures of the integral norm principle in a single progression](IndependentIntegralNormFailures/README.md)
+
+An infinite family of binary norm forms exhibits independent global representation patterns at primes in a common arithmetic progression, with all rational and local tests passing. Written proof.
+<!-- IndependentIntegralNormFailures:end -->
