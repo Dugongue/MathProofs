@@ -7376,3 +7376,10 @@ For bounded steps on smooth Fano hypersurfaces, the degrees admitting connection
 <!-- indefinite-ternary-quadratic-divisibility:start -->
 - [Divisibility by indefinite ternary quadratic forms](IndefiniteTernaryQuadraticDivisibility/Proof.md) — An algorithm for primitive ternary vectors with a nondegenerate indefinite quadratic denominator and additional coprime polynomial gcd data applies to the generic rank locus of a class of integral bilinear systems. Written proof pending review.
 <!-- indefinite-ternary-quadratic-divisibility:end -->
+
+
+<!-- NonthinRationalRealizationsAndRankJumps:start -->
+### [Nonthin rational realizations and rank jumps in every real neighbourhood](NonthinRationalRealizationsAndRankJumps/README.md)
+
+For the last ten-point configuration, rational realizations on fibres of rank at least two form a nonthin set in every nonempty real open. Written proof with [exact algebraic checks](NonthinRationalRealizationsAndRankJumps/Checks.md) for both pencils.
+<!-- NonthinRationalRealizationsAndRankJumps:end -->
