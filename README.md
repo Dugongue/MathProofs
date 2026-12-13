@@ -7821,3 +7821,8 @@ A single reduction works for every intermediate ring between integral polynomial
 
 Sharp reductions to smooth six-variable solubility at the boundary, including singular inputs in the decision range, using the cited arithmetic results including the recent preprint of Wei. One fixed smooth intersection with 57 marks also represents the full pair problem. Written proofs.
 <!-- CommonJunctionsOnTwoQuadrics:end -->
+
+
+<!-- smooth-rational-curve-projective-21-space:start -->
+- [A polynomial-time family in projective 21-space with undecidable smooth rational curves](SmoothRationalCurveInProjective21Space/Proof.md) — An integer progression preserves the projection test. Using the cited nine-unknown representation, one fixed polynomial family of smooth hypersurfaces of dimension twenty encodes a computably enumerable complete problem under polynomial-time reductions. Written proof pending review.
+<!-- smooth-rational-curve-projective-21-space:end -->
