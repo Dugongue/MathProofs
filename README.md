@@ -7482,3 +7482,10 @@ On a symmetric K3 model every real patch admits a nonthin set of rational points
 <!-- local-conditions-outside-a-quadric:start -->
 - [Deciding infinitely many local conditions outside a quadric](LocalConditionsOutsideAQuadric/Proof.md) — Over input number fields, a decision procedure treats uniform open local conditions containing good reductions off a nonsingular quadric and a codimension-two set, assuming archimedean isotropy and projective dimension at least two. Written proof pending review.
 <!-- local-conditions-outside-a-quadric:end -->
+
+
+<!-- InfiniteGeodesicsOnOneFanoHypersurface:start -->
+### [Infinite geodesics of rational lines on one smooth Fano hypersurface](InfiniteGeodesicsOnOneFanoHypersurface/README.md)
+
+Assuming the cited Diophantine definition of the integers in the rationals, existence of a rational geodesic ray from a marked conic is analytically complete even though the distance between marked points is computable. Written proof.
+<!-- InfiniteGeodesicsOnOneFanoHypersurface:end -->
