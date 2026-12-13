@@ -7587,3 +7587,8 @@ Uniform rational coefficients and a smoothness certificate in characteristic fiv
 <!-- witt-ring-decision:start -->
 - [First-order decidability of Witt rings of number fields](WittRingDecision/Proof.md) — The proposed dichotomy gives decidability over totally imaginary fields by reducing squareclass quantifiers to Presburger arithmetic. At a real place the signature retraction yields undecidability already for polynomial equations. Written proof pending review.
 <!-- witt-ring-decision:end -->
+
+
+<!-- simultaneous-power-classes:start -->
+- [Bounded prime support for simultaneous power classes](SimultaneousPowerClasses/Proof.md) — For number fields containing the nth roots of unity, coupled first-order local tests on nth power classes with automatic unit acceptance almost everywhere are decidable, including for composite n. An application treats projective matrices. Written proof pending review.
+<!-- simultaneous-power-classes:end -->
