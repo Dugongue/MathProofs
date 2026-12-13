@@ -7402,3 +7402,8 @@ An infinite family of binary norm forms exhibits independent global representati
 <!-- all-degrees-and-entire-curves:start -->
 - [Stable maps of all degrees and entire curves](StableMapsAndEntireCurves/Proof.md) — In characteristic zero a single smooth hypersurface preserves all classical positive-degree stable-map stacks in any fixed genus range for an arbitrary projective subscheme. Over the complex numbers every nonconstant entire map also factors through the subscheme. Written proof pending review.
 <!-- all-degrees-and-entire-curves:end -->
+
+
+<!-- odd-boundary-quadric-complements:start -->
+- [Strong approximation on enlargements of quadric complements](OddBoundaryQuadricComplements/Proof.md) — An odd-order boundary divisor gives an explicit finite Brauer test for strong approximation off infinity after codimension-two deletions over number fields under archimedean isotropy. This includes conic pencils with four transverse base points. Written proof pending review.
+<!-- odd-boundary-quadric-complements:end -->
