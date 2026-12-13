@@ -7349,3 +7349,10 @@ The Diophantine problem for entire functions of two or more complex variables ca
 
 Unconditional split cases and a conditional local test in six classes at two. The arithmetic prime-existence hypotheses are explicit and unproved.
 <!-- QuadraticGeneraAndSymmetricCompletion:end -->
+
+
+<!-- PrescribedExtensionDegreesForFanoChains:start -->
+### [Prescribing the finite extension degrees that connect a pair of marks](PrescribedExtensionDegreesForFanoChains/README.md)
+
+For bounded steps on smooth Fano hypersurfaces, the degrees admitting connections can realise any prescribed finite union of sets of positive multiples. Written proof.
+<!-- PrescribedExtensionDegreesForFanoChains:end -->
