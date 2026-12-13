@@ -7431,3 +7431,8 @@ Arbitrary finite simplicial complexes still occur for diagonal rank-two completi
 <!-- sharp-rank-one-extension:start -->
 - [Sharp bounds and uniqueness for the rank-one extension problem](SharpRankOneExtension/SharpDimensions.md) — The smallest counterexamples to Question 2.10 of Gorla and Salizzoni have code dimension 2q+2 and both supports of dimension q+2. See also [uniqueness](SharpRankOneExtension/UniqueMinimum.md) and the [general cycle formula and extension-field thresholds](SharpRankOneExtension/Cycles.md). Written proof pending review.
 <!-- sharp-rank-one-extension:end -->
+
+
+<!-- entire-chain-connectivity:start -->
+- [Undecidable chains of entire curves at Kobayashi distance zero](EntireChainConnectivity/Proof.md) — On a fixed smooth hypersurface over the rationals, the Kobayashi pseudodistance vanishes on the locus swept by entire curves, while connectivity by finite chains of such curves is universal for computably enumerable equivalence relations on inputs of degree at most two. Uses the [entire-curve confinement theorem](StableMapsAndEntireCurves/Proof.md). Written proof pending review.
+<!-- entire-chain-connectivity:end -->
