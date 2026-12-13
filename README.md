@@ -7768,3 +7768,10 @@ For each fixed face size bound, one smooth cubic realizes all computably enumera
 <!-- ternary-diagonalization-over-pid:start -->
 - [Undecidable diagonalization of unimodular ternary forms over a computable principal ideal domain](TernaryDiagonalizationOverAPID/Proof.md) — Over a fixed localization of the Gaussian integers with decidable unit group, diagonalizability for determinant one is computably enumerable complete already in rank three. A single equation over its Witt ring has the same complexity. Written proof pending review.
 <!-- ternary-diagonalization-over-pid:end -->
+
+
+<!-- RationalDensityInAlmostAllCubicConfigurations:start -->
+### [A graph criterion for dense rational realizations of cubic configurations](RationalDensityInAlmostAllCubicConfigurations/README.md)
+
+Almost every configuration has a geometrically irreducible exact realization space with Zariski dense rational points. Separate proofs cover the graph criterion, the probability estimates for labelled and unlabelled types, and elliptic fibrations of rank at least four.
+<!-- RationalDensityInAlmostAllCubicConfigurations:end -->
