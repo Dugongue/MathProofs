@@ -7262,3 +7262,10 @@ A supplied nonsingular integral binary form gives an NP-complete Gram problem ev
 
 On a positive-dimensional component of connected cubic configuration moduli that is not uniruled, separated cycles yield a multiquadratic cover. A single double cover controls degree-zero Chow groups after inverting two. Written proof conditional on existence of the component.
 <!-- QuadraticCoverForConfigurationZeroCycles:end -->
+
+
+<!-- RationalLinesThroughPointsOnSmoothCubics:start -->
+### [Rational lines through points on smooth cubics](RationalLinesThroughPointsOnSmoothCubics/README.md)
+
+Line incidence through a marked point on a smooth cubic in projective dimension at least 41 is computably equivalent to rational solubility of cubics in at most 13 variables. Using recent preprints gives dimension 36 and nine variables. One fixed smooth cubic suffices in sufficiently high dimension.
+<!-- RationalLinesThroughPointsOnSmoothCubics:end -->
