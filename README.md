@@ -7027,3 +7027,8 @@ Exact isogeny patterns on families of lines are computed by a labelled forest ma
 <!-- ganz-relative:start -->
 - [RelativeSurvivalOfAbelianDifferences](RelativeSurvivalOfAbelianDifferences/) — Nonisomorphic simple abelian varieties over an abelian base with a nonconstant map remain distinct after relative localization. Two cases of the Cayley construction are excluded.
 <!-- ganz-relative:end -->
+
+
+<!-- proof-everyupperboundedintegerprogressionisamappingdegreeset:start -->
+- [Every one-sided integer progression containing zero is a mapping degree set](EveryUpperBoundedIntegerProgressionIsAMappingDegreeSet/) — A single aspherical ten-dimensional target realizes all such progressions by varying the source, including the integers at most one asked about by Ganz. Written proof pending review.
+<!-- proof-everyupperboundedintegerprogressionisamappingdegreeset:end -->
