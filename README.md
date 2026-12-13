@@ -7807,3 +7807,10 @@ K3 surfaces from long subdivisions give nonthin rational realization sets. For e
 <!-- diagonalization-degree-spectrum:start -->
 - [Prescribing the degree of undecidability of orthogonal bases](DiagonalizationDegreeSpectrum/Proof.md) — Every computably enumerable Turing degree occurs simultaneously in every fixed rank from three onward for determinant-one diagonalization over one computable principal ideal domain. One can also prescribe a finite even cutoff above which every unimodular form admits an orthogonal basis. Written proof pending review.
 <!-- diagonalization-degree-spectrum:end -->
+
+
+<!-- IntegralSandwichForHilbertsTenthProblem:start -->
+### [An integral sandwich theorem for Hilbert's tenth problem](IntegralSandwichForHilbertsTenthProblem/README.md)
+
+A single reduction works for every intermediate ring between integral polynomials in two variables and continuous complex-valued functions on complex two-space. A finite projection with controlled fibres gives integral witnesses. Addresses the subring part of Question 7.28 and proves a local section version. Written proof.
+<!-- IntegralSandwichForHilbertsTenthProblem:end -->
