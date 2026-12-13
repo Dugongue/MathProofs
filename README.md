@@ -7592,3 +7592,8 @@ Uniform rational coefficients and a smoothness certificate in characteristic fiv
 <!-- simultaneous-power-classes:start -->
 - [Bounded prime support for simultaneous power classes](SimultaneousPowerClasses/Proof.md) — For number fields containing the nth roots of unity, coupled first-order local tests on nth power classes with automatic unit acceptance almost everywhere are decidable, including for composite n. An application treats projective matrices. Written proof pending review.
 <!-- simultaneous-power-classes:end -->
+
+
+<!-- milnor-k-ring-decision:start -->
+- [First-order theories of Milnor K-rings modulo an integer](MilnorKRingFirstOrderDecision/Proof.md) — For a number field containing a primitive nth root of unity, the proposed criterion for first-order decidability of the whole Milnor K-ring modulo n is absence of real places. It covers composite n and all number fields for n equal to two. Written proof pending review.
+<!-- milnor-k-ring-decision:end -->
