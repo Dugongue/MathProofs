@@ -7862,3 +7862,8 @@ A fixed sequence of binary blocks transfers minimum integer witness height to mi
 
 Rigidity of entire factorizations gives undecidability with the sole named coefficient xy(x+y), and for all squarefree homogeneous binary forms of degree at least three, in every intermediate ring from integral polynomials to entire functions. Written proof.
 <!-- OneCubicCoefficientForHilbertsTenthProblem:end -->
+
+
+<!-- tensor-hidden-comparisons:start -->
+- [Hidden tensor comparisons and recovery from ranks](TensorHiddenComparisons/README.md). Sharp query bounds in a restricted model, approximate basis recovery and conditional search from a tangent detector.
+<!-- tensor-hidden-comparisons:end -->
