@@ -7843,3 +7843,8 @@ For every m at least two all shorter lists have junctions over every extension. 
 <!-- quadratic-density-threshold:start -->
 - [Sharp density thresholds for a single quadratic equation over subrings of the rationals](QuadraticDensityThreshold/Proof.md) — Upper density above one half gives decidability for each fixed computable localization. The uniform threshold is three quarters. At density one half all computably enumerable truth-table degrees occur. Includes the split and varying-field cases. Written proof pending review.
 <!-- quadratic-density-threshold:end -->
+
+
+<!-- rank-isometry-support-dimensions:start -->
+- [Sharp ambient dimensions for rank isometries on rank-one bases](RankIsometrySupportDimensions/Proof.md) — Two-sided bounds for rank tests and mixed support tests hold without any upper bound on the number of generators. Includes the alternating path argument and a finite verification. Written proof pending review.
+<!-- rank-isometry-support-dimensions:end -->
