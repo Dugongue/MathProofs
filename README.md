@@ -8263,3 +8263,8 @@ Brody, Kobayashi and Borel hyperbolicity and tautness of smooth affine varieties
 
 These are written proofs.
 <!-- theta-sums-flag-torsion-and-modular-generators:end -->
+
+<!-- KobayashiMetricBoundary:start -->
+### [KobayashiMetricBoundary](KobayashiMetricBoundary/Proof.md)
+The metric quotient of any connected smooth projective variety by zero Kobayashi distance occurs isometrically as the full completion boundary of a taut smooth affine variety. Written argument awaiting independent review.
+<!-- KobayashiMetricBoundary:end -->
