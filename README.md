@@ -8529,3 +8529,10 @@ On any smooth connected polarized complex projective surface, a single slope-sta
 
 [Proofs, algorithms and examples](GeometricConstraintSolvers/README.md) connect projective equations to two matrices, sparse Gram completions and tensor restrictions over commutative rings. [Dimension criteria](GeometricConstraintSolvers/Logic.md) decide when every independent choice of coefficient maps works, including games with adaptive kernels. [Finite-field estimates](GeometricConstraintSolvers/FiniteFields.md) give the actual probability exponent for rational witnesses under the stated hypotheses. Includes runnable solvers, an integral undecidability result and separately marked preprint-dependent applications. Informal proofs for independent review.
 <!-- geometric-constraint-solvers-20261213:end -->
+
+
+<!-- geometric-conjecture-tests-20261213:start -->
+### Geometric tests of four open problems
+
+[Research notes and reproducible calculations](GeometricConjectureTests/README.md) on generic border subrank, rational points on random plane curves, online Rota placements and the plane Jacobian conjecture. Includes a preprint-dependent argument excluding geometric degrees 9 through 11 and a separate conditional height argument. Partial results for independent review.
+<!-- geometric-conjecture-tests-20261213:end -->
