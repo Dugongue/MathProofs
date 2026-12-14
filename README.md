@@ -8384,3 +8384,14 @@ Every constructible germ occurs as the locus of Brody, Kobayashi and Borel hyper
 ### [AssociativeBundleExtensions](AssociativeBundleExtensions/Proof.md)
 Every finite-dimensional associative algebra presented over the rationals has its full module category realized as a Serre subcategory of semistable bundles on a smooth simply connected surface. All representation stacks occur as open and closed loci. Iterated self-extensions also realize augmented presentations. Written argument awaiting independent review.
 <!-- AssociativeBundleExtensions:end -->
+
+
+<!-- empty-lattice-faces-toric-types-tensor-coding:start -->
+### Extremal lattice geometry and Gaussian source coding
+
+- [Empty lattice polytopes](IntegerProgrammingConsequences/EmptyLatticeFaces.md) attain the leading exponent $r^2/2$ for the base-two logarithm of the maximal facet count in dimension $r$.
+- [Toric homology enumeration](IntegerProgrammingConsequences/ToricTypeConstant.md) determines the leading constant in the double logarithm of the number of homology and homotopy types in bounded codimension.
+- [Gaussian compression with modulo side information](IntegerProgrammingConsequences/TensorCoding.md) identifies the rate-distortion threshold and both exponential error regimes for tensor lattices.
+
+These are written proofs.
+<!-- empty-lattice-faces-toric-types-tensor-coding:end -->
