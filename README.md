@@ -8237,3 +8237,8 @@ As rank varies on a fixed surface, semistable bundle stacks can have unbounded g
 
 These are written proofs.
 <!-- clifford-translations-and-flag-homology:end -->
+
+<!-- InstantonWordProblem:start -->
+### [InstantonWordProblem](InstantonWordProblem/Proof.md)
+In one fixed compact instanton component the null-homotopy problem for words in a fixed list of loops can have any chosen computably enumerable degree. With algebraic input surfaces and bundles, simple connectivity of the compact component is undecidable. Written argument awaiting independent review.
+<!-- InstantonWordProblem:end -->
