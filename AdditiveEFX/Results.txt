@@ -1,0 +1,20 @@
+geometry/Check.py
+{'nonzero trades': 660, 'regime 1': 300, 'inactive award': 1084, 'regime 2': 300, 'token replacement': 3180}
+All stock and deletion checks passed.
+
+negative/Check.py
+((1, 1, 4), 0) 15
+((1, 2, 3), 0) 46
+((1, 2, 3), 1) 14
+((2, 2, 2), 0) 1
+((2, 2, 2), 1) 10
+((2, 2, 2), 2) 4
+Counter({1: 86845, 2: 1715})
+
+structure/Check.py
+Best partial and complete objectives (550, 2) (540, 3)
+Passed 1024 binary matrices, 500 monotone tests and 100 layered tests.
+Seven-bonus monotone obstruction checked over 13122 choices.
+
+types/Check.py
+{'instances': 15860, 'returned': 6281, 'rotations': 45, 'max_returned': 10}

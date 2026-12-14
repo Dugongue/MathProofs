@@ -8669,3 +8669,10 @@ The [direct proof](GeometryForecasts/PolynomialProof.md) uses polynomial equatio
 
 [Guide and scope](ComplementaritySearch/README.md) covers [scalar elimination](ComplementaritySearch/root/Proof.md), [coupled blocks](ComplementaritySearch/graph/Proof.md), [parametric paths](ComplementaritySearch/path/Proof.md), [handicap inapproximability](ComplementaritySearch/metric/Proof.md) and [hardness for the logarithm](ComplementaritySearch/metric/Logarithms.md). The general P-matrix search problem remains open.
 <!-- complementarity-search-20261214:end -->
+
+
+<!-- additive-efx-20261214:start -->
+### Complete EFX with additive valuations
+
+[Results and scope](AdditiveEFX/README.md) include [mixed support without angular separation](AdditiveEFX/geometry/Proof.md), [three additional goods](AdditiveEFX/structure/Proof.md), [one exceptional good](AdditiveEFX/types/Proof.md) and [partitions chosen before the last valuation](AdditiveEFX/negative/Proof.md). General existence remains unresolved.
+<!-- additive-efx-20261214:end -->
