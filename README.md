@@ -8169,3 +8169,8 @@ These are written proofs.
 
 [Finite witnesses for Lebesgue targets](IntegerProgrammingConsequences/FiniteTorusWitnesses.md) proves that for each irreducibly symmetric norm a single finite subgroup of a lattice quotient witnesses the sharp worst-case order of distortion into every fixed $L_q$ for $1\le q<\infty$. This is a written proof.
 <!-- finite-witnesses-for-lebesgue-distortion:end -->
+
+<!-- BundleDTComponents:start -->
+### [BundleDTComponents](BundleDTComponents/Proof.md)
+On a Calabi–Yau threefold one Fourier–Mukai transform takes finitely many entire semistable moduli problems and all lengths of point sheaves to components of bundles. Their generalized Donaldson–Thomas contributions agree via the flags of semistable objects. Written argument awaiting independent review.
+<!-- BundleDTComponents:end -->
