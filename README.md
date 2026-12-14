@@ -8457,3 +8457,8 @@ A stable bundle has classical moduli algebra C[x,y]/(x²,y³) yet testing whethe
 
 [Finite targets for compact orthogonal quotients](IntegerProgrammingConsequences/FiniteTargetOrbits.md) approximates the best Hilbert distortion by finite-dimensional embeddings to arbitrarily small loss. Exact attainment remains open here. [High-resolution tensor coding](IntegerProgrammingConsequences/TensorHighResolution.md) identifies the rate threshold and success and failure exponents down to exact recovery with a modulo observation. These are written proofs.
 <!-- compact-quotient-approximation-tensor-high-resolution:end -->
+
+<!-- UndecidableBundleRestriction:start -->
+### [UndecidableBundleRestriction](UndecidableBundleRestriction/Proof.md)
+On a fixed simply connected surface a chain made from two fixed bundle diagrams encodes an undecidable restriction problem for ordinary morphisms to iterated self-extensions of one stable bundle. Witness ranks admit no computable bound. Written argument awaiting independent review.
+<!-- UndecidableBundleRestriction:end -->
