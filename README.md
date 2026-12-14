@@ -7915,3 +7915,10 @@ For connected simple cubic graphs the general trilinear complete intersections a
 
 [Written proof](IntegerProgrammingConsequences/SubspaceFlatness.md) of the logarithmic order in Dadush’s conjecture using the Letwin–Reis–Rothvoss smoothing lemma and dimension-free Poincaré inequality. A martingale rounding argument and Haar lattices give matching bounds for vector and Schatten norms across the full range of exponents.
 <!-- sharp-subspace-flatness:end -->
+
+
+<!-- toric-betti-complexity:start -->
+### Complexity of a single toric Betti number
+
+[Written proof](IntegerProgrammingConsequences/ToricSyzygies.md) of PSPACE-completeness over the rationals even in logarithmic codimension with all factorizations supplied, and an encoding of the number of satisfying assignments over every field. Fixed-order queries in this regime have randomized polynomial time using Letwin–Reis–Rothvoss.
+<!-- toric-betti-complexity:end -->
