@@ -8179,3 +8179,8 @@ On a Calabi–Yau threefold one Fourier–Mukai transform takes finitely many en
 ### [EveryValuation](EveryValuation/Proof.md)
 Over a rational surface field with algebraic number constants, point existence is undecidable even with lines over every nontrivial henselization and on almost all reductions. Frobenius supplies the positive-characteristic witnesses. Written argument awaiting independent review.
 <!-- EveryValuation:end -->
+
+<!-- HyperbolicMoishezon:start -->
+### [HyperbolicMoishezon](HyperbolicMoishezon/Proof.md)
+Contracting a prescribed line gives a compact hyperbolic Moishezon space with zero second integral cohomology and only constant holomorphic maps to separated schemes. Its smooth affine open distinguishes two notions of hyperbolic compactification. Written argument awaiting independent review.
+<!-- HyperbolicMoishezon:end -->
