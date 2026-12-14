@@ -8379,3 +8379,8 @@ Every constructible germ occurs as the locus of Brody, Kobayashi and Borel hyper
 
 [Random nested thresholds](IntegerProgrammingConsequences/CubicGromovHausdorff.md) improve the Hilbert distortion guarantee for the Gromov–Hausdorff metric to $O(n^3)$ without a target dimension restriction. This is a written proof.
 <!-- cubic-hilbert-distortion-finite-gh:end -->
+
+<!-- AssociativeBundleExtensions:start -->
+### [AssociativeBundleExtensions](AssociativeBundleExtensions/Proof.md)
+Every finite-dimensional associative algebra presented over the rationals has its full module category realized as a Serre subcategory of semistable bundles on a smooth simply connected surface. All representation stacks occur as open and closed loci. Iterated self-extensions also realize augmented presentations. Written argument awaiting independent review.
+<!-- AssociativeBundleExtensions:end -->
