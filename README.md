@@ -8047,3 +8047,8 @@ For any slope-stable torsion-free sheaf on a smooth polarized projective variety
 ### [StableBundleComponents](StableBundleComponents/Proof.md)
 Using CompleteKernelStability, every complex projective scheme occurs as a union of connected components consisting entirely of slope-stable vector bundles. The same smooth simply connected hypersurface works for all its Hilbert schemes, with ranks allowed to vary. Written argument awaiting independent review.
 <!-- StableBundleComponents:end -->
+
+<!-- StableBundlesOnFourfolds:start -->
+### [StableBundlesOnFourfolds](StableBundlesOnFourfolds/Proof.md)
+Transverse double points let the deformation comparison reach every fixed smooth projective complex fourfold with any ample polarization. The ranks and Hilbert polynomials vary. Written argument awaiting independent review.
+<!-- StableBundlesOnFourfolds:end -->
