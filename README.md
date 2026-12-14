@@ -8372,3 +8372,10 @@ A single unary quartic section predicate of density tending to zero gives arbitr
 ### [ConstructibleHyperbolicity](ConstructibleHyperbolicity/Proof.md)
 Every constructible germ occurs as the locus of Brody, Kobayashi and Borel hyperbolicity and of tautness in a smooth family of affine hypersurfaces of dimension seven with smooth projective closures and smooth sections at infinity. Written argument awaiting independent review.
 <!-- ConstructibleHyperbolicity:end -->
+
+
+<!-- cubic-hilbert-distortion-finite-gh:start -->
+### Cubic distortion for spaces with at most $n$ points
+
+[Random nested thresholds](IntegerProgrammingConsequences/CubicGromovHausdorff.md) improve the Hilbert distortion guarantee for the Gromov–Hausdorff metric to $O(n^3)$ without a target dimension restriction. This is a written proof.
+<!-- cubic-hilbert-distortion-finite-gh:end -->
