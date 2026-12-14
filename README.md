@@ -8443,3 +8443,10 @@ A stable bundle has classical moduli algebra C[x,y]/(x²,y³) yet testing whethe
 
 [Metrics with few distances](IntegerProgrammingConsequences/FewDistances.md) gives matching linear lower bounds in the number of distinct distances for every fixed finite Lebesgue target exponent. A finite metric on $N$ points with $l$ positive distances embeds isometrically into Gromov–Hausdorff space using $N+5$ points and at most $l+2$ positive distances per image. This is a written proof.
 <!-- sharp-distortion-few-distances:end -->
+
+
+<!-- arithmetic-cutoff-tensor-tori:start -->
+### When the mixing profile detects a rational denominator
+
+[Brownian motion on sheared tensor tori](IntegerProgrammingConsequences/ArithmeticCutoff.md) exhibits a common limiting profile for irrational planar shears and distinct chi-squared profiles for different reduced rational denominators. A shrinking window around each rational shear gives an explicit transition between the laws. This is a written proof.
+<!-- arithmetic-cutoff-tensor-tori:end -->
