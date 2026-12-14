@@ -8357,3 +8357,8 @@ For a fixed quartic section relation over finite fields, first-order truth in so
 
 [Finite Gromov–Hausdorff spaces](IntegerProgrammingConsequences/FiniteGromovHausdorff.md) answers Zava's questions on finite-dimensional bi-Lipschitz embeddability and Assouad dimension. The space of isometry classes with at most $n$ points embeds in $\mathbb R^{n(n-1)}$ and has Assouad dimension $\binom n2$. A separate embedding in $O(n^2\log(2n))$ dimensions has polynomial distortion. This is a written proof.
 <!-- finite-gh-embedding-assouad:end -->
+
+<!-- SpinYangMillsMinima:start -->
+### [SpinYangMillsMinima](SpinYangMillsMinima/Proof.md)
+Every connected closed smooth manifold occurs as a compact Morse–Bott component of absolute Yang–Mills minima for the simply connected compact group Spin(2r) on an Einstein four-manifold. The full stabilizer is the center and the anti-self-dual index can be arbitrarily negative. Rank and metric vary with the construction. Written argument awaiting independent review.
+<!-- SpinYangMillsMinima:end -->
