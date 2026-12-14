@@ -8206,3 +8206,10 @@ Any smooth polarized projective variety occurs as an instanton component with th
 ### [CommutingBundleStacks](CommutingBundleStacks/Proof.md)
 As rank varies on a fixed surface, semistable bundle stacks can have unbounded generic nilpotence while their corresponding coarse components are reduced symmetric powers. The construction also exhibits all commuting triple stacks on high-degree surfaces in projective three-space. Written argument awaiting independent review.
 <!-- CommutingBundleStacks:end -->
+
+
+<!-- convex-order-characterization-lattice:start -->
+### Rounding against arbitrary isotropic log-concave laws
+
+[Convex order and lattice stability](IntegerProgrammingConsequences/ConvexOrderRounding.md) gives a single unbiased law controlling every convex cost, at a scale determined up to constants by the dual sublattices. The paper also proves a joint signing comparison and combines hard support constraints with Gaussian comparison. These are written proofs.
+<!-- convex-order-characterization-lattice:end -->
