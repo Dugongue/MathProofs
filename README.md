@@ -8174,3 +8174,8 @@ These are written proofs.
 ### [BundleDTComponents](BundleDTComponents/Proof.md)
 On a Calabi–Yau threefold one Fourier–Mukai transform takes finitely many entire semistable moduli problems and all lengths of point sheaves to components of bundles. Their generalized Donaldson–Thomas contributions agree via the flags of semistable objects. Written argument awaiting independent review.
 <!-- BundleDTComponents:end -->
+
+<!-- EveryValuation:start -->
+### [EveryValuation](EveryValuation/Proof.md)
+Over a rational surface field with algebraic number constants, point existence is undecidable even with lines over every nontrivial henselization and on almost all reductions. Frobenius supplies the positive-characteristic witnesses. Written argument awaiting independent review.
+<!-- EveryValuation:end -->
