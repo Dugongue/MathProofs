@@ -7908,3 +7908,10 @@ For connected simple cubic graphs the general trilinear complete intersections a
 
 [Written proof](IntegerProgrammingConsequences/PerfectProjectionSampling.md) of exact uniform sampling of distinct affine outcomes in expected single-exponential time in the integer dimension, and relative approximate counting. The running time uses the Letwin–Reis–Rothvoss search theorem.
 <!-- perfect-projection-sampling:end -->
+
+
+<!-- sharp-subspace-flatness:start -->
+### Sharp subspace flatness
+
+[Written proof](IntegerProgrammingConsequences/SubspaceFlatness.md) of the logarithmic order in Dadush’s conjecture using the Letwin–Reis–Rothvoss smoothing lemma and dimension-free Poincaré inequality. A martingale rounding argument and Haar lattices give matching bounds for vector and Schatten norms across the full range of exponents.
+<!-- sharp-subspace-flatness:end -->
