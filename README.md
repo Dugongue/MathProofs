@@ -8285,3 +8285,10 @@ Every projective morphism over affine space occurs locally as an open and closed
 ### [AllManifoldsAsInstantons](AllManifoldsAsInstantons/Proof.md)
 Every connected closed smooth manifold occurs up to diffeomorphism as a compact component of anti-self-dual connections modulo full gauge on an Einstein four-manifold. The structure group is projective unitary extended by conjugation, the metric is special and the virtual dimension can be arbitrarily negative. Written argument awaiting independent review.
 <!-- AllManifoldsAsInstantons:end -->
+
+
+<!-- regular-orbit-distortion-every-finite-group:start -->
+### Regular representations
+
+[The real regular representation quotient](IntegerProgrammingConsequences/RegularOrbits.md) has Hilbert distortion at least $c\sqrt{\log M}$ whenever a subgroup has an abelian quotient of size $M$. In particular every finite abelian group has a matching test space of logarithmic ambient dimension. This is a written proof.
+<!-- regular-orbit-distortion-every-finite-group:end -->
