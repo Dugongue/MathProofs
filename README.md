@@ -7961,3 +7961,10 @@ Both are written proofs.
 ### [FourExceptionalSets](FourExceptionalSets/Proof.md)
 Testing equality of the algebraic, semi-abelian, entire-curve and punctured-disk exceptional sets reduces to smooth simply connected hypersurfaces of high degree. Every escaping subvariety satisfies a quantitative canonical volume bound. The common exceptional set can have any finitely presented fundamental group. Written argument awaiting independent review.
 <!-- FourExceptionalSets:end -->
+
+
+<!-- successive-widths:start -->
+### Successive widths and simultaneous interpolation
+
+[Written proof](IntegerProgrammingConsequences/SuccessiveWidths.md) of sharp worst-case lattice covering bounds for every prescribed list of independent widths. These bounds give Laurent interpolation for arbitrary finite schemes in the torus, including simultaneous jets in positive characteristic.
+<!-- successive-widths:end -->
