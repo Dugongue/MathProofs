@@ -8695,7 +8695,9 @@ The [direct proof](GeometryForecasts/PolynomialProof.md) uses polynomial equatio
 <!-- etaletensorcatalysts:start -->
 ### Tensor isomorphism over local rings and the cost of a global catalyst
 
-[Which tensors can cancel a finite étale factor?](EtaleTensorCatalysts/Descent.md) gives a criterion for arbitrary catalysts. A graph with $m\ge1$ edges gives two integral multiplication tensors of mode dimension $6m$, isomorphic at every completion and over every finite commutative ring. At each positive power the rational catalyst cost per mode is two to the minimum vertex cover size. No integral catalyst works. Inverting primes permits a catalyst exactly when the corresponding vertices cover every edge. Written proof for independent review, including NP-hardness on locally isomorphic pairs.
+[Which tensors can cancel a finite étale factor?](EtaleTensorCatalysts/Descent.md) gives a criterion for arbitrary catalysts. A graph with $m\ge1$ edges gives two integral multiplication tensors of mode dimension $6m$, isomorphic at every completion and over every finite commutative ring. At each positive power the rational catalyst cost per mode is two to the minimum vertex cover size. No integral catalyst works. Inverting primes permits a catalyst exactly when the corresponding vertices cover every edge.
+
+[Integral cancellation for number fields](EtaleTensorCatalysts/Primitive.md) uses a single prime with unequal ramification indices in a primitive field. A pair of septic fields is locally isomorphic everywhere, needs rational catalyst dimension eight in each mode and admits no integral catalyst at any positive power. Both proofs are written arguments for independent review.
 
 In the related [tensor power reductions](RealBorderRankAndCatalysts/Powers.md), the circuits are division-free with binary rational constants. Statements restricted to the constructed families use those families as promises.
 <!-- etaletensorcatalysts:end -->
