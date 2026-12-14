@@ -8402,3 +8402,8 @@ These are written proofs.
 
 [Hilbert embeddings for finitely supported metric measure spaces](IntegerProgrammingConsequences/AtomicGromovWasserstein.md) gives finite distortion for each support bound in Gromov–Wasserstein and Gromov–Prokhorov distance. Even two-point spaces of bounded diameter preclude a finite-dimensional target. This is a written proof.
 <!-- gromov-wasserstein-arbitrary-masses:end -->
+
+<!-- InstantonMonodromy:start -->
+### [InstantonMonodromy](InstantonMonodromy/Proof.md)
+Every smooth fibre bundle with connected closed base and total space arises as a family of Spin instantons over arbitrarily small variations of a negative Einstein metric. A contractible metric loop can give any prescribed mapping torus. Written argument awaiting independent review.
+<!-- InstantonMonodromy:end -->
