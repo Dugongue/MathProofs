@@ -8189,3 +8189,10 @@ Contracting a prescribed line gives a compact hyperbolic Moishezon space with ze
 ### [GaugeModuliComponents](GaugeModuliComponents/Proof.md)
 Every connected complex projective scheme gives a compact component of irreducible projectively anti-self-dual connections on a simply connected Kähler surface in arbitrarily negative expected dimension. The gauge identification is topological, and the algebraic bundle component retains the scheme structure. Written argument awaiting independent review.
 <!-- GaugeModuliComponents:end -->
+
+
+<!-- cayley-distortion-generator-count:start -->
+### The distortion cost of extra generators
+
+[Abelian Cayley graphs](IntegerProgrammingConsequences/AbelianCayleyDistortion.md) gives matching worst-case bounds with prescribed generator count for cyclic groups and for all finite Abelian groups with at least twice the minimum number of generators. [Redundancy in vector spaces](IntegerProgrammingConsequences/CayleyRedundancy.md) covers every remaining generator count for elementary Abelian groups of fixed exponent. These are written proofs.
+<!-- cayley-distortion-generator-count:end -->
