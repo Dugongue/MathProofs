@@ -8196,3 +8196,8 @@ Every connected complex projective scheme gives a compact component of irreducib
 
 [Abelian Cayley graphs](IntegerProgrammingConsequences/AbelianCayleyDistortion.md) gives matching worst-case bounds with prescribed generator count for cyclic groups and for all finite Abelian groups with at least twice the minimum number of generators. [Redundancy in vector spaces](IntegerProgrammingConsequences/CayleyRedundancy.md) covers every remaining generator count for elementary Abelian groups of fixed exponent. These are written proofs.
 <!-- cayley-distortion-generator-count:end -->
+
+<!-- PolarizedGaugeComponents:start -->
+### [PolarizedGaugeComponents](PolarizedGaugeComponents/Proof.md)
+Any smooth polarized projective variety occurs as an instanton component with that Weil–Petersson class, using a negative Kähler–Einstein metric on the surface with suitably chosen scale. The determinant of cohomology is a positive power of the specified line bundle. Written argument awaiting independent review.
+<!-- PolarizedGaugeComponents:end -->
