@@ -7939,3 +7939,10 @@ One smooth hypersurface contains all Hilbert, trivial-bundle Quot and semistable
 ### [RealFunctionFieldHypersurfaces](RealFunctionFieldHypersurfaces/Proof.md)
 A fixed-degree family encodes any given computably enumerable set by rational points over every formally real constant field with one variable. Over real closed constants it has points at every place and an explicit zero-cycle of degree one. The proof includes unconditional transfer of bounded-degree points over rational function fields in characteristic zero. Written argument awaiting independent review.
 <!-- RealFunctionFieldHypersurfaces:end -->
+
+
+<!-- mixed-projection-volume:start -->
+### Volume and sampling with hidden integer and real witnesses
+
+[Written proof](IntegerProgrammingConsequences/MixedProjectionVolume.md) of perfect uniform sampling and relative volume estimation for projected mixed-integer regions. The exponential dependence involves only integer and observed real dimensions. Overlapping regions with the same label count once.
+<!-- mixed-projection-volume:end -->
