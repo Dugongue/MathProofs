@@ -8345,3 +8345,8 @@ Every finite connected polyhedron occurs as a Lipschitz retract of the Kobayashi
 
 [Tensor lattice recovery](IntegerProgrammingConsequences/TensorModulo.md) identifies the linear projection recovered asymptotically from Gaussian data modulo a tensor lattice. [Toric nonvanishing](IntegerProgrammingConsequences/ToricSETH.md) excludes bases below two at the parity scale under the strong exponential time hypothesis, even with a complete list of factorizations. These are written proofs.
 <!-- tensor-recovery-and-parity-scale-lower-bound:end -->
+
+<!-- FiniteFieldSectionSpectra:start -->
+### [FiniteFieldSectionSpectra](FiniteFieldSectionSpectra/Proof.md)
+For a fixed quartic section relation over finite fields, first-order truth in some extension, infinitely many extensions, or all sufficiently large extensions realizes exactly the first existential, second universal, and second existential levels of the arithmetic hierarchy as sets of primes. Written argument awaiting independent review.
+<!-- FiniteFieldSectionSpectra:end -->
