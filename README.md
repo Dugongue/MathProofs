@@ -8522,3 +8522,10 @@ On any smooth connected polarized complex projective surface, a single slope-sta
 
 [Theorem and proofs](IntegralZerosOfRandomPlaneCurves/README.md) for every fixed total degree bound d at least three, with independent uniform integer coefficients from [-H,H]. The probability of an integral zero lies between 1/(2H+1) and a constant depending only on d times 1/H. The [unrestricted tail argument](IntegralZerosOfRandomPlaneCurves/Tail.md) uses the quantitative Subspace Theorem and determinants on conics, with no height conjecture or cutoff. The same order holds conditional on solubility over the reals and all p-adic integers. These informal proofs await independent review.
 <!-- integral-zeros-random-plane-curves-20261213:end -->
+
+
+<!-- geometric-constraint-solvers-20261213:start -->
+### Geometric methods for solving simultaneous constraints
+
+[Proofs, algorithms and examples](GeometricConstraintSolvers/README.md) connect projective equations to two matrices, sparse Gram completions and tensor restrictions over commutative rings. [Dimension criteria](GeometricConstraintSolvers/Logic.md) decide when every independent choice of coefficient maps works, including games with adaptive kernels. [Finite-field estimates](GeometricConstraintSolvers/FiniteFields.md) give the actual probability exponent for rational witnesses under the stated hypotheses. Includes runnable solvers, an integral undecidability result and separately marked preprint-dependent applications. Informal proofs for independent review.
+<!-- geometric-constraint-solvers-20261213:end -->
