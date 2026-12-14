@@ -8103,3 +8103,8 @@ Every classical Simpson moduli stack of the chosen projective scheme occurs amon
 ### [DivisorKernelCriterion](DivisorKernelCriterion/Proof.md)
 Complete kernels detect Gieseker stability and semistability in codimension one. Consequently on any fixed smooth complex projective variety of dimension at least three and irregularity zero, every Simpson moduli stack of pure sheaves of a fixed polynomial occurs among vector bundles on the same variety. Written argument awaiting independent review.
 <!-- DivisorKernelCriterion:end -->
+
+<!-- ArithmeticInSectionRelations:start -->
+### [ArithmeticInSectionRelations](ArithmeticInSectionRelations/Proof.md)
+A decidable relation on algebraic parameter pairs, defined by rational sections of a smooth hypersurface family, interprets arithmetic by primitive positive formulas. Its first-order theory is equivalent to true arithmetic. Written argument awaiting independent review.
+<!-- ArithmeticInSectionRelations:end -->
