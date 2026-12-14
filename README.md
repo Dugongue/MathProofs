@@ -8501,3 +8501,10 @@ A bounded-degree height inequality without an exceptional set implies finiteness
 
 In every rank at least two, a family of simply connected surfaces realizes the projectivized kernel of a prescribed matrix as the entire fixed scheme at the first possible second Chern number. The total Behrend-weighted count is the signed kernel dimension, with either sign attainable in rank two. The virtual total is zero. A determinant test for virtual vanishing, an arithmetic refinement of the stable-bundle construction and a separate extremal coefficient calculation are included. The weighted complement at the prescribed stable-bundle charge remains open. Informal proofs pending independent verification. [Proofs](VafaWittenTotals/Proof.md)
 <!-- vafa-witten-totals-20261213:end -->
+
+
+<!-- universal-geometric-realizations-20261213:start -->
+### Universal geometric realizations on a fixed surface
+
+On any smooth connected polarized complex projective surface, a single slope-stable bundle per finite diagram realizes projective schemes, maps, closed relations and limits by entire ordinary Quot schemes and generalized Brill–Noether loci, with flags recovered by nonzero maps. On the projective plane the ambient moduli are smooth and the expected dimensions can be arbitrarily negative. Separate full embeddings into schemes over the surface preserve all homomorphisms of finitely presented algebras, allowing infinite type. One fixed section problem with unbounded degree interprets computably enumerable relations. Research proofs pending independent verification. [Statements and proofs](UniversalGeometricRealizations/README.md)
+<!-- universal-geometric-realizations-20261213:end -->
