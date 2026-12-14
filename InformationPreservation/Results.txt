@@ -1,0 +1,20 @@
+CheckMatrix.py
+Rows 11405 pins 34264 maximum pin degree 7
+All 49 composition laws on all indices and 119 actions on nilpotent inputs passed.
+12800 scaled divisibility tests and 250 unit rescalings passed.
+Observations/Check.py
+Hom matrix [[1, 1, 1], [1, 2, 4], [1, 4, 16]]
+Sizes over the three residue points [4, 1, 1] pullback 18
+Sizes over the three residue points [2, 2, 2] pullback 12
+Modulus 2 power 1 points 64
+Modulus 4 power 1 points 4160
+Modulus 6 power 2 points 48384
+Modulus 8 power 2 points 303104
+Modulus 8 power 3 points 360448
+Descent/Check.py
+192 finite diagram tests passed
+226 local chart enumerations and complementary scaling passed
+Effective/Check.py
+Label tests passed 43008
+Distinct sample prefixes per tower 243
+Inconsistent horizon choices detected [0, 1]

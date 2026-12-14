@@ -8599,3 +8599,10 @@ The [direct proof](GeometryForecasts/PolynomialProof.md) uses polynomial equatio
 
 [Proofs and tests](ArithmeticSpectra/README.md) give a smooth affine family with naturally identical finite-ring point functors and constant zeta function but halting-complete integral solvability. The [joint construction](ArithmeticSpectra/Joint.md) prescribes finite-field spectra while fixing the minimum solution-field degree. Further results recover [quadratic residue signs](ArithmeticSpectra/Linking.md) and give a [two-error cost bound](ArithmeticSpectra/Tensor/Tensor.md) for number-field multiplication, with the extension to sums conditional on a preprint.
 <!-- arithmetic-spectra-20261214:end -->
+
+
+<!-- information-preservation-20261214:start -->
+### Information preservation under mathematical translations
+
+[Theorems and checks](InformationPreservation/README.md) give exact criteria for [matrix realization of diagrams](InformationPreservation/Matrix.md), [recovering finite-ring witnesses from counts](InformationPreservation/Observations/Observations.md) and [reconstructing global sections from local comparisons](InformationPreservation/Descent/Descent.md). A [repeating matrix construction](InformationPreservation/Coherence.md) has computably matching integral diagrams through every finite horizon, even with any preselected bounded congruence tests, while infinite integral completion is analytically complete at the first existential level.
+<!-- information-preservation-20261214:end -->
