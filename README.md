@@ -8764,3 +8764,10 @@ In the related [tensor power reductions](RealBorderRankAndCatalysts/Powers.md), 
 
 The [image and periodicity theorems](EngineArithmetic/Mathproof/Computability/EnginePeriodic.lean) preserve every adaptive budget when reachable inputs are grouped by their observations and acceptable outputs are intersected. For polynomial zero testing the [Hasse jet theorem](EngineArithmetic/Mathproof/AlgebraicComplexity/StepanovJets20261214.lean) gives the exact truthful price of overlapping batches and proves local determinant criteria. Lean 4.33.0 with Mathlib, including the earlier observation tree dependency.
 <!-- ed14lengineproofs:end -->
+
+
+<!-- real-hierarchy-geometry-20261214:start -->
+### Closed real quantifiers, geometric decision problems, random walks and quantum faces
+
+The [guide](RealHierarchyAndGeometry/README.md) links proposed proofs on [closed quantifiers](RealHierarchyAndGeometry/matrix/Proof.md), [Hausdorff matching and VC dimension](RealHierarchyAndGeometry/matrix/Matching.md), [isolated points](RealHierarchyAndGeometry/matrix/Isolated.md), [recurrence loci](RealHierarchyAndGeometry/prob/Proof.md), [separable states](RealHierarchyAndGeometry/quant/Proof.md) and [graph spectra](RealHierarchyAndGeometry/graph/Proof.md).
+<!-- real-hierarchy-geometry-20261214:end -->

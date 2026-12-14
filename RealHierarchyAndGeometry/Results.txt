@@ -1,0 +1,23 @@
+matrix/Check.py
+Distinct monomials in nested sign orders: 72079
+Scale covering cells: 105904
+Unique rigid center matchings in dimensions of Q tested: 4
+Boolean tables for matching and shattering: 256
+
+matrix/JetCheck.py
+Full first-jet ranks on circle tuples: 140
+
+prob/Check.py
+511 abelian step sets, reflection loop and group checks passed
+
+quant/Check.py
+cyclic constraint rank 16
+three 28 28
+nine-contact jet rank 63
+five set() 228 243
+five {0} 80 84
+five {0, 1} 32 36
+five {0, 2} 36 36
+
+graph/Check.py
+Verified 27 vertices, all common-neighbor counts, transitive automorphisms, and exact gap at k=40.
