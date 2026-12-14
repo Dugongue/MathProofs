@@ -8450,3 +8450,10 @@ A stable bundle has classical moduli algebra C[x,y]/(x²,y³) yet testing whethe
 
 [Brownian motion on sheared tensor tori](IntegerProgrammingConsequences/ArithmeticCutoff.md) exhibits a common limiting profile for irrational planar shears and distinct chi-squared profiles for different reduced rational denominators. A shrinking window around each rational shear gives an explicit transition between the laws. This is a written proof.
 <!-- arithmetic-cutoff-tensor-tori:end -->
+
+
+<!-- compact-quotient-approximation-tensor-high-resolution:start -->
+### Compact group quotients and high-resolution coding
+
+[Finite targets for compact orthogonal quotients](IntegerProgrammingConsequences/FiniteTargetOrbits.md) approximates the best Hilbert distortion by finite-dimensional embeddings to arbitrarily small loss. Exact attainment remains open here. [High-resolution tensor coding](IntegerProgrammingConsequences/TensorHighResolution.md) identifies the rate threshold and success and failure exponents down to exact recovery with a modulo observation. These are written proofs.
+<!-- compact-quotient-approximation-tensor-high-resolution:end -->
