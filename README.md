@@ -8683,3 +8683,10 @@ The [direct proof](GeometryForecasts/PolynomialProof.md) uses polynomial equatio
 
 [Lean proofs](ExactTensorThresholds/Mathproof) with Mathlib on Lean 4.33.0. The sharp coordinate threshold on a cycle is $4L\le n^2$. With arbitrary scalar weights the first extra site for $n\ge3$ is possible exactly when the target scalar has zero cube. These statements concern coordinate maps. Other files prove sign interpolation, an unconditional progression of intervals with private prime factors, a factorial power criterion assuming the stated adjacent abc bound, and joint algebraic independence for polynomial exponentials assuming the stated Schanuel bound. The latter two inputs are explicit hypotheses. The directory includes the earlier factorial lemma needed for imports.
 <!-- exacttensorthresholds:end -->
+
+
+<!-- realborderrankandcatalysts:start -->
+### Real border rank, tensor powers and local restrictions
+
+[Written proofs for independent review](RealBorderRankAndCatalysts/README.md) give an $\exists\mathbb R$-completeness reduction for real Euclidean border rank with an optimal Gaussian-rational decomposition supplied. The strict gap on negative instances persists at every positive power. Separate results give a local-to-global separation with exponential rational catalyst cost and a characterization of shared Galois catalysts by finite group codes. These tensor arguments are informal. Only the optional factorial and logarithm specializations use abc and Schanuel respectively.
+<!-- realborderrankandcatalysts:end -->
