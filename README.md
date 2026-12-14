@@ -7993,3 +7993,8 @@ A single named transcendental parameter works for all intermediate fields from t
 ### [StableIdealDecision](StableIdealDecision/Proof.md)
 Undecidable existence of stable rank-one ideal sheaves with fixed Hilbert polynomial, even with local sheaves and a degree-one zero-cycle on the moduli scheme. A direct descent argument also treats coarse moduli points. Written argument awaiting independent review.
 <!-- StableIdealDecision:end -->
+
+<!-- StableBundleSingularities:start -->
+### [StableBundleSingularities](StableBundleSingularities/Proof.md)
+Murphy's law for slope-stable vector bundle moduli with varying numerical invariants, and for Hilbert schemes of smooth surfaces, on each fixed smooth projective complex variety of dimension at least five and irregularity zero. Written argument awaiting independent review.
+<!-- StableBundleSingularities:end -->
