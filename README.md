@@ -8201,3 +8201,8 @@ Every connected complex projective scheme gives a compact component of irreducib
 ### [PolarizedGaugeComponents](PolarizedGaugeComponents/Proof.md)
 Any smooth polarized projective variety occurs as an instanton component with that Weil–Petersson class, using a negative Kähler–Einstein metric on the surface with suitably chosen scale. The determinant of cohomology is a positive power of the specified line bundle. Written argument awaiting independent review.
 <!-- PolarizedGaugeComponents:end -->
+
+<!-- CommutingBundleStacks:start -->
+### [CommutingBundleStacks](CommutingBundleStacks/Proof.md)
+As rank varies on a fixed surface, semistable bundle stacks can have unbounded generic nilpotence while their corresponding coarse components are reduced symmetric powers. The construction also exhibits all commuting triple stacks on high-degree surfaces in projective three-space. Written argument awaiting independent review.
+<!-- CommutingBundleStacks:end -->
