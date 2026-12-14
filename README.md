@@ -7988,3 +7988,8 @@ Over complex surface fields, smooth hypersurfaces of fixed dimension and degree 
 ### [RealExtensionHypersurfaces](RealExtensionHypersurfaces/Proof.md)
 A single named transcendental parameter works for all intermediate fields from the rational function field up to a given finitely generated formally real extension of positive transcendence degree. The choice of parameter is nonuniform. Written argument awaiting independent review.
 <!-- RealExtensionHypersurfaces:end -->
+
+<!-- StableIdealDecision:start -->
+### [StableIdealDecision](StableIdealDecision/Proof.md)
+Undecidable existence of stable rank-one ideal sheaves with fixed Hilbert polynomial, even with local sheaves and a degree-one zero-cycle on the moduli scheme. A direct descent argument also treats coarse moduli points. Written argument awaiting independent review.
+<!-- StableIdealDecision:end -->
