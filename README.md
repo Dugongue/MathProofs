@@ -8417,3 +8417,10 @@ Realize the module category of every finite-dimensional complex associative alge
 ### [TranslatedQuarticArithmetic](TranslatedQuarticArithmetic/Proof.md)
 In every positive characteristic a unary plane quartic section test with a transcendental translation defines the algebraic closure of the prime field using only addition and the predicate. With multiplication it interprets arithmetic uniformly. Written argument awaiting independent review.
 <!-- TranslatedQuarticArithmetic:end -->
+
+
+<!-- posterior-gaussian-tensor-lattices:start -->
+### The full posterior under a modulo observation
+
+[The full Gaussian posterior](IntegerProgrammingConsequences/TensorPosterior.md) gives an exponential coupling estimate and a sharp normalized squared transport error of order $m^{-1/2}$ in the worst case for a fixed unstable lattice under tensor powers. The comparison extends to changes of prior and additional information with a relative entropy cost. This is a written proof.
+<!-- posterior-gaussian-tensor-lattices:end -->
