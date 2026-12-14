@@ -8073,3 +8073,8 @@ These are written proofs.
 ### [GiesekerKernelCriterion](GiesekerKernelCriterion/Proof.md)
 One high complete evaluation kernel detects Gieseker stability and semistability of torsion-free sheaves by slope stability and semistability, uniformly in bounded families. The construction preserves Jordan–Hölder filtrations in the stated range. Written argument awaiting independent review.
 <!-- GiesekerKernelCriterion:end -->
+
+<!-- EveryEnumerableDegree:start -->
+### [EveryEnumerableDegree](EveryEnumerableDegree/Proof.md)
+One two-parameter polynomial over a complex rational surface realizes every computably enumerable Turing degree for point existence on smooth hypersurfaces. Each degree occurs densely in one algebraic parameter and persists in every rational disk in the other. Written argument awaiting independent review.
+<!-- EveryEnumerableDegree:end -->
