@@ -8564,3 +8564,10 @@ On any smooth connected polarized complex projective surface, a single slope-sta
 
 [Research proofs, forecasts and checks](GeometryForecasts/README.md) include a proposed NP-hardness proof for complex tensor border rank, quantitative and finite-characteristic extensions, and results for cactus rank. Partial results cover online basis placement in ranks fourteen and sixteen and rational points near lines at several places. The original forecasts and remaining gaps are included.
 <!-- geometry-forecast-tests-20261213:end -->
+
+
+<!-- border-rank-polynomial-proof-20261213:start -->
+### A polynomial proof of complex tensor border-rank hardness
+
+The [direct proof](GeometryForecasts/PolynomialProof.md) uses polynomial equations to exclude all complex degenerations in the graph reduction. For an input graph with m vertices, auxiliary degree m+1 suffices. The [internal audit](GeometryForecasts/Audit.md) examines both proofs and includes [reproducible checks](GeometryForecasts/Audit.py) and [results](GeometryForecasts/Log.txt).
+<!-- border-rank-polynomial-proof-20261213:end -->
