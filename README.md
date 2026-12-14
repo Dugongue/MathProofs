@@ -8146,3 +8146,8 @@ A single smooth simply connected surface with ample cotangent carries the entire
 ### [UnarySectionArithmetic](UnarySectionArithmetic/Proof.md)
 Adding one rational section predicate to the complex field interprets arithmetic without parameters. This construction uses one transcendental coefficient and excludes all algebraic inputs from the predicate. Written argument awaiting independent review.
 <!-- UnarySectionArithmetic:end -->
+
+<!-- RationalUnarySections:start -->
+### [RationalUnarySections](RationalUnarySections/Proof.md)
+A family defined over the rationals provides a unary section predicate decidable on algebraic inputs and false on transcendental inputs. The complex field with this predicate interprets arithmetic by primitive positive formulas without parameters. Written argument awaiting independent review.
+<!-- RationalUnarySections:end -->
