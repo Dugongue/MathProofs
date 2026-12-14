@@ -1,0 +1,18 @@
+Check.py
+All 512 binary relations on 3 by 3 and 4096 rule predicates passed.
+Complementary graph matrices attain 2, 6, 20, 70 over the field of 101 elements.
+Slice pencils passed in five characteristics and the shift example in four.
+Shared-circuit occurrence flow agrees with independent expansion.
+Uniform/Check.py
+Chain costs exact for both tests on all 512 binary relations of size three.
+130 feedback cutoffs attained exactly.
+Every torsion-counter increment and decrement checked through levels 8 and 3.
+All 24 signed scalar transports reachable. Arithmetic gates checked in five fields.
+Rigid/Check.py
+Six-point determinants verified. Seven exact samples each of one- and two-layer lifts passed.
+384 symmetric and alternating frame entries checked.
+3876 four-pair multisets over F_2 checked against all 16 targets.
+Integral/Check.py
+13054 nonempty residue sets, 1224 conductor levels checked.
+170 tent shifts and 76635 graphic parity perturbations checked.
+221 shared-call second moments checked.

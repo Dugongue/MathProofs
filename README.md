@@ -8634,3 +8634,10 @@ The [direct proof](GeometryForecasts/PolynomialProof.md) uses polynomial equatio
 
 [Results and assumptions](ExactConversion/README.md) include a [linear stabilizer preparation bound](ExactConversion/Wires.md), an [exact graph-state fidelity law](ExactConversion/Rainbow/Averages.md), a [conductor bound for repeated rainbow bases](ExactConversion/Rainbow/Proof.md), [arithmetic tensor families](ExactConversion/Global/Proof.md) and [simultaneous catalysts](ExactConversion/Catalysts.md). The [dense matrix orbit applications](ExactConversion/Orbit/Proof.md) and the sharper Diophantine refinements use specified preprint inputs.
 <!-- exact-conversion-20261214:end -->
+
+
+<!-- geometric-simplification-20261214:start -->
+### When geometric translations simplify a problem
+
+[The guide](GeometricSimplification/README.md) connects [bounded summaries](GeometricSimplification/Compression.md), [finite horizons](GeometricSimplification/Uniform/Proof.md), [limits of spans](GeometricSimplification/Rigid/Proof.md) and [integral recovery](GeometricSimplification/Integral/Proof.md). The [transmission theorem](GeometricSimplification/Joint.md) shows when two copies of a constructible relation can test equality. The [tensor theorem](GeometricSimplification/Tensors.md) bounds the number of translated border-rank constraints required to preserve every feasible centre, independently of order and dimensions.
+<!-- geometric-simplification-20261214:end -->
