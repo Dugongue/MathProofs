@@ -1,0 +1,5 @@
+q = 3 surviving (p, t, f, s) = [(5, 2, 3, 1), (7, 0, 0, None)]
+q = 5 surviving (p, t, f, s) = [(7, 2, 3, 1), (11, 1, 1, None), (23, 0, 0, None)]
+q = 11 surviving (p, t, f, s) = [(13, 2, 3, 1), (17, 0, 0, None), (29, 3, 6, 0), (59, 1, 1, None)]
+Verified all 49 odd parameters 3 through 99.
+Total surviving parameter triples (q, p, t): 147

@@ -8578,3 +8578,10 @@ The [direct proof](GeometryForecasts/PolynomialProof.md) uses polynomial equatio
 
 [Proofs, forecasts and internal reviews](GeometryTrial/README.md) include a [four-prime case of the rational quadratic cycle conjecture](GeometryTrial/Follow4.md), a [hyperplane bound for Rota’s basis conjecture](GeometryTrial/D05.md), restricted results on tensor isomorphism, quadratic moves and inscribed rectangles, and four obstructions to specific approaches. The [trial register](GeometryTrial/Forecasts.csv) records the limits of prediction. No full conjecture is claimed.
 <!-- geometry-trial-20261214:end -->
+
+
+<!-- geometry-four-20261214:start -->
+### Quadratic cycles, Rota arrangements, Terao freeness and Gerzon symmetries
+
+[Four restricted results and reproducible checks](GeometryFour/README.md) cover [rational quadratic cycles with up to nine denominator primes](GeometryFour/Cycles/Proof.md), [a deterministic Rota construction below one-quarter hyperplane excess relative to rank](GeometryFour/Rota/Proof.md), [freeness for real-realizable complete triangular lattices](GeometryFour/Terao/Proof.md) and [large prime symmetries at Gerzon equality](GeometryFour/Gerzon/Proof.md). The notes include internal reviews and state the remaining gaps.
+<!-- geometry-four-20261214:end -->

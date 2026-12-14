@@ -1,0 +1,2 @@
+Signed six-slope exhaustive family: {'root obstruction': 40652, ('nonfree', 0): 533, ('nonfree', 1): 4, ('free', 1): 1037, ('free', 0): 839, ('free', 2): 471, ('free', 3): 129, ('free', 4): 15}
+Larger deterministic samples: {'root obstruction': 355, ('free', 0): 19, ('free', 1): 16, ('nonfree', 0): 2, ('free', 2): 4, ('free', 4): 1, ('free', 3): 2, ('nonfree', 1): 1}

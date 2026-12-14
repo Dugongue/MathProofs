@@ -1,0 +1,2 @@
+Order-three inequalities checked: 7296
+Larger sample inequalities checked: 411

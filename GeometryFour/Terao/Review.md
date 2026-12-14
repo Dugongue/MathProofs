@@ -1,0 +1,12 @@
+# Review of the complete triangular arrangement criterion
+
+Reviewed proof SHA-256 EE402E52F211686624ACA72ABE14984078A98263EEBB5509F894C560299364AF.
+
+**Assessment.** The argument establishes a restricted freeness criterion assuming all three sides are present. A real realization of the same intersection lattice suffices even if the realization being tested is complex. I found no mathematical gap in this implication.
+
+- The Euler summand splits by using the coefficient on the first coordinate. At each common zero of the three products, any two give local parameters since lines from different pencils cross transversely off the sides. This justifies both the relation bundle and the saturation calculation. At the remaining grid points the section has a reduced zero, contributing exactly one to the degree correction on the chosen line.
+- In the equality test the two outer terms on that line have degrees $0,-g$ after twisting by $m$. An upper bound on the number of sections suffices even when the sequence on the line is nonsplit. Restriction therefore gives the stated bound on $h^2$ by duality, including $g=0,1,2$. A section without a divisorial zero cannot have an isolated zero since the twisted second Chern class vanishes.
+- In the extremal case the common-neighbor bound $g+2$ forces equality under the second label hypothesis. The two injections are surjective. The ratios in each extreme fiber generate a group of order $g+2$ acting freely on the opposite extreme fiber. Uniqueness of that subgroup in the complex multiplicative group permits propagation across all pencils. The congruence contradiction works even for $g=0$. Empty pencils are handled separately.
+- The interpolation calculation reproduced 40,652 root obstructions, 2,491 free cases and 537 remaining nonfree cases in the six-slope family. The computation tests the predicted rule using section dimensions. It shares the bundle description with the proof.
+
+**Priority caveat.** A [2019 abstract by Marchesi](https://www.mat.ucm.es/mmatavan/wp-content/uploads/sites/12/2019/09/bookofabstracts.pdf#page=7) announced a result for roots-of-unity arrangements. The [subsequent paper by Marchesi and Vallès](https://epiga.episciences.org/11263/pdf#page=19) discusses comparing such arrangements to other realizations. The abstract alone does not establish the scope of that comparison. Priority of the present criterion remains unconfirmed. The conclusion concerns freeness, leaving both unrestricted Terao and constancy of splitting types in nonfree families outside its scope.
