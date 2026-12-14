@@ -8676,3 +8676,10 @@ The [direct proof](GeometryForecasts/PolynomialProof.md) uses polynomial equatio
 
 [Results and scope](AdditiveEFX/README.md) include [mixed support without angular separation](AdditiveEFX/geometry/Proof.md), [three additional goods](AdditiveEFX/structure/Proof.md), [one exceptional good](AdditiveEFX/types/Proof.md) and [partitions chosen before the last valuation](AdditiveEFX/negative/Proof.md). General existence remains unresolved.
 <!-- additive-efx-20261214:end -->
+
+
+<!-- exacttensorthresholds:start -->
+### Coordinate copying, interpolation and arithmetic criteria
+
+[Lean proofs](ExactTensorThresholds/Mathproof) with Mathlib on Lean 4.33.0. The sharp coordinate threshold on a cycle is $4L\le n^2$. With arbitrary scalar weights the first extra site for $n\ge3$ is possible exactly when the target scalar has zero cube. These statements concern coordinate maps. Other files prove sign interpolation, an unconditional progression of intervals with private prime factors, a factorial power criterion assuming the stated adjacent abc bound, and joint algebraic independence for polynomial exponentials assuming the stated Schanuel bound. The latter two inputs are explicit hypotheses. The directory includes the earlier factorial lemma needed for imports.
+<!-- exacttensorthresholds:end -->
