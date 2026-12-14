@@ -10,6 +10,8 @@ for all sufficiently large $m$. The threshold is uniform in bounded families.
 
 This supplies the missing support dimension in the internal comparison in [1]. In particular on a smooth connected complex projective $X$ of dimension at least three with $H^1(\mathcal O_X)=0$, **every** Simpson stack of pure semistable sheaves of any fixed Hilbert polynomial occurs as a union of connected components of a Simpson stack of vector bundles on $X$ itself. The same holds for the projective moduli schemes. The resulting polynomial and rank depend on the original polynomial. The correspondence at the final step takes stable objects exactly to slope-stable bundles.
 
+For complex projective K3 surfaces, the passage from Gieseker-stable sheaves of positive-dimensional support to slope-stable kernels after high twists is already supplied by K. Yoshioka, [Stability and the Fourier–Mukai transform II](https://doi.org/10.1112/S0010437X08003758), Proposition 1.5 and Theorem 1.7. See N. Budur and Z. Zhang, [Formality conjecture for K3 surfaces](https://arxiv.org/abs/1803.03974), Theorem 3.4 and the proof of Theorem 1.2, for the specialization to the ideal of the diagonal. With higher cohomology vanishing and surjective evaluation that transform is precisely the complete kernel. The argument here works without a K3 hypothesis.
+
 ## 1. A uniform bound independent of rank
 
 Write $\deg E=c_1(E)H^{n-1}$, and let $d=\deg T>0$ be the multiplicity of $T$. Every globally generated torsion-free sheaf $B$ with $0\le\deg B\le d$ satisfies

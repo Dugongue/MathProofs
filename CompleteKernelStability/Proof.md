@@ -10,6 +10,8 @@ is slope-stable. The threshold is uniform in bounded families of such stable she
 
 Using all sections matters for recovering the original moduli without an extra Grassmannian factor. Compare the rank-one theorem and section estimates of Rekuski [2], and the case of del Pezzo surfaces [3]. The argument allows the rank of an auxiliary quotient to grow with $m$. The two ingredients are a restriction estimate retaining the second coefficient of Riemann–Roch and descent across large gaps of the Harder–Narasimhan polygon.
 
+For complex projective K3 surfaces, the passage from Gieseker-stable sheaves of positive-dimensional support to slope-stable kernels after high twists is already supplied by K. Yoshioka, [Stability and the Fourier–Mukai transform II](https://doi.org/10.1112/S0010437X08003758), Proposition 1.5 and Theorem 1.7. See N. Budur and Z. Zhang, [Formality conjecture for K3 surfaces](https://arxiv.org/abs/1803.03974), Theorem 3.4 and the proof of Theorem 1.2, for the specialization to the ideal of the diagonal. With higher cohomology vanishing and surjective evaluation that transform is precisely the complete kernel. The argument here works without a K3 hypothesis.
+
 ## 1. Reduction to a generated quotient
 
 Use a very ample power of $H$ and absorb the finitely many residue twists into $F$. Henceforth $H$ is very ample. Write

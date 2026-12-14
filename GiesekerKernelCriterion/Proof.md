@@ -18,6 +18,8 @@ The threshold can be taken uniform over a bounded family. For Gieseker-semistabl
 
 Here all comparisons use $H$. One can replace $H$ by a very ample multiple and treat finitely many residue twists. Twisting by a power of $H$ and scaling the polarization preserve the comparisons in question.
 
+For complex projective K3 surfaces, the passage from Gieseker-stable sheaves of positive-dimensional support to slope-stable kernels after high twists is already supplied by K. Yoshioka, [Stability and the Fourier–Mukai transform II](https://doi.org/10.1112/S0010437X08003758), Proposition 1.5 and Theorem 1.7. See N. Budur and Z. Zhang, [Formality conjecture for K3 surfaces](https://arxiv.org/abs/1803.03974), Theorem 3.4 and the proof of Theorem 1.2, for the specialization to the ideal of the diagonal. With higher cohomology vanishing and surjective evaluation that transform is precisely the complete kernel. The argument here works without a K3 hypothesis.
+
 ## 1. The equality case in the restriction argument
 
 Use [1, §§1–4] with $F$ Gieseker-semistable, so in particular slope-semistable. We spell out the changes. Keep the notation $r=\operatorname{rk} F$, $G=F(mH)$, $x=\mu(G)$ with slope normalized by $H^n$, $V=H^0(G)$, $v=\dim V$, $K=K_m(F)$. We take $m$ sufficiently large for global generation, higher cohomology vanishing and the estimates in [1]. Suppose $K$ fails slope stability. Choose the same saturated maximal-slope destabilizer $A$ of strictly smaller positive rank, and put $B=(V\otimes\mathcal O_X)/A$.
