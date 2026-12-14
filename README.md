@@ -8412,3 +8412,8 @@ Every smooth fibre bundle with connected closed base and total space arises as a
 ### [ComplexAssociativeExtensions](ComplexAssociativeExtensions/Proof.md)
 Realize the module category of every finite-dimensional complex associative algebra, including arbitrary complex coefficients, by semistable bundles on a simply connected surface. The extension construction also handles arbitrary finitely presented complex augmented algebras. Written argument awaiting independent review.
 <!-- ComplexAssociativeExtensions:end -->
+
+<!-- TranslatedQuarticArithmetic:start -->
+### [TranslatedQuarticArithmetic](TranslatedQuarticArithmetic/Proof.md)
+In every positive characteristic a unary plane quartic section test with a transcendental translation defines the algebraic closure of the prime field using only addition and the predicate. With multiplication it interprets arithmetic uniformly. Written argument awaiting independent review.
+<!-- TranslatedQuarticArithmetic:end -->
