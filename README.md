@@ -8098,3 +8098,8 @@ A smooth affine Kobayashi hyperbolic hypersurface whose metric completion adds o
 ### [SimpsonBundleComponents](SimpsonBundleComponents/Proof.md)
 Every classical Simpson moduli stack of the chosen projective scheme occurs among vector bundles on one smooth hypersurface, including stabilizers and strictly semistable objects. The same holds for moduli schemes. This uses GiesekerKernelCriterion. Written argument awaiting independent review.
 <!-- SimpsonBundleComponents:end -->
+
+<!-- DivisorKernelCriterion:start -->
+### [DivisorKernelCriterion](DivisorKernelCriterion/Proof.md)
+Complete kernels detect Gieseker stability and semistability in codimension one. Consequently on any fixed smooth complex projective variety of dimension at least three and irregularity zero, every Simpson moduli stack of pure sheaves of a fixed polynomial occurs among vector bundles on the same variety. Written argument awaiting independent review.
+<!-- DivisorKernelCriterion:end -->
