@@ -8338,3 +8338,10 @@ Every finite connected polyhedron occurs as a Lipschitz retract of the Kobayashi
 
 [Unlabeled graphs contain large Hamming quotients](IntegerProgrammingConsequences/UnlabeledGraphs.md) proves a linear lower bound on Hilbert distortion of edge edit distance. For the square root of that distance the lower bound is $\Omega(\sqrt n)$ and the upper bound is $O(\sqrt{n\log(2n)})$. This is a written proof.
 <!-- edit-distance-hamming-quotients:end -->
+
+
+<!-- tensor-recovery-and-parity-scale-lower-bound:start -->
+### Gaussian recovery and a complexity barrier
+
+[Tensor lattice recovery](IntegerProgrammingConsequences/TensorModulo.md) identifies the linear projection recovered asymptotically from Gaussian data modulo a tensor lattice. [Toric nonvanishing](IntegerProgrammingConsequences/ToricSETH.md) excludes bases below two at the parity scale under the strong exponential time hypothesis, even with a complete list of factorizations. These are written proofs.
+<!-- tensor-recovery-and-parity-scale-lower-bound:end -->
