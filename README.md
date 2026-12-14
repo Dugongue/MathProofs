@@ -8331,3 +8331,10 @@ A component of the parametrized instanton space over a ball of negative Einstein
 ### [PolyhedraAtInfinity](PolyhedraAtInfinity/Proof.md)
 Every finite connected polyhedron occurs as a Lipschitz retract of the Kobayashi completion boundary of a taut smooth affine hypersurface of arbitrarily high connectivity over the rationals. Written argument awaiting independent review.
 <!-- PolyhedraAtInfinity:end -->
+
+
+<!-- edit-distance-hamming-quotients:start -->
+### Unlabeled graph metrics
+
+[Unlabeled graphs contain large Hamming quotients](IntegerProgrammingConsequences/UnlabeledGraphs.md) proves a linear lower bound on Hilbert distortion of edge edit distance. For the square root of that distance the lower bound is $\Omega(\sqrt n)$ and the upper bound is $O(\sqrt{n\log(2n)})$. This is a written proof.
+<!-- edit-distance-hamming-quotients:end -->
