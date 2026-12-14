@@ -8302,3 +8302,8 @@ One integral plane quartic with explicit parameter guards detects forward Froben
 ### [KobayashiFibers](KobayashiFibers/Proof.md)
 A prescribed map to a compact hyperbolic manifold separates zero classes in a hypersurface containing its source. This realizes hyperbolic projective manifolds as metric boundaries of highly connected affine hypersurfaces up to bi-Lipschitz equivalence. Written argument awaiting independent review.
 <!-- KobayashiFibers:end -->
+
+<!-- MetricBoundaryGroups:start -->
+### [MetricBoundaryGroups](MetricBoundaryGroups/Proof.md)
+Every finitely presented group occurs as the fundamental group of the Kobayashi completion boundary of a smooth affine hypersurface over the rationals of fixed dimension at least eleven. The hypersurface itself is at least ten-connected. Written argument awaiting independent review.
+<!-- MetricBoundaryGroups:end -->
