@@ -8184,3 +8184,8 @@ Over a rational surface field with algebraic number constants, point existence i
 ### [HyperbolicMoishezon](HyperbolicMoishezon/Proof.md)
 Contracting a prescribed line gives a compact hyperbolic Moishezon space with zero second integral cohomology and only constant holomorphic maps to separated schemes. Its smooth affine open distinguishes two notions of hyperbolic compactification. Written argument awaiting independent review.
 <!-- HyperbolicMoishezon:end -->
+
+<!-- GaugeModuliComponents:start -->
+### [GaugeModuliComponents](GaugeModuliComponents/Proof.md)
+Every connected complex projective scheme gives a compact component of irreducible projectively anti-self-dual connections on a simply connected Kähler surface in arbitrarily negative expected dimension. The gauge identification is topological, and the algebraic bundle component retains the scheme structure. Written argument awaiting independent review.
+<!-- GaugeModuliComponents:end -->
