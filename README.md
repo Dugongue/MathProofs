@@ -8484,3 +8484,8 @@ A fixed pencil of bundle maps on one simply connected surface detects precisely 
 ### [ArtinSchreierH10](ArtinSchreierH10/Proof.md)
 Four Artin–Schreier equations recognize reversed coefficient lists. With the Frobenius quartic this gives a positive-existential interpretation of F_p[T] in k(t) with t named for every constant field of characteristic p. The reduction is stable under all constant extensions. Written argument awaiting independent review.
 <!-- ArtinSchreierH10:end -->
+
+<!-- IntegralPointZeroClasses:start -->
+### [IntegralPointZeroClasses](IntegralPointZeroClasses/Proof.md)
+Conditional on a stated truncated Vojta inequality and the logarithmic disk comparison, isolated points of Kobayashi zero classes satisfy a bounded-degree height inequality at every such point, with integral-point finiteness in the hyperbolic case. Written argument awaiting independent review.
+<!-- IntegralPointZeroClasses:end -->
