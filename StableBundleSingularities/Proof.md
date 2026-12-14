@@ -19,7 +19,7 @@ for some finite $s$. The map to $W$ giving this description is smooth on a neigh
 
 In particular the first two assertions give unbounded orders of nilpotence in local rings of ordinary stable vector bundle moduli on a fixed variety. Take the singularities $\operatorname{Spec}\mathbb C[x]/(x^k)$ as $k$ varies. Smooth equivalence preserves the nilpotence index of the nilradical of local rings, by faithful flatness and reducedness of a smooth algebra over a reduced base.
 
-The geometric step is a way of replacing a rank-one ideal by a slope-stable vector bundle without losing the original deformation singularity. We choose a **partial** space of sections upstairs that becomes the **complete** space on a test curve. This makes Butler's theorem [2] available at every step. The deformation comparison is related to the generalized syzygies of Fantechi and Miró-Roig [3]. We include the argument for torsion-free intermediate sheaves. Restriction to a test subvariety in iterated stable resolutions is also used in [4], which motivates the choice of a fixed test curve here.
+Mistretta [6, Theorem 3.1] resolves ideals using a **partial** space of sections upstairs that becomes the **complete** space on a test curve. We use his construction to pass from a rank-one ideal to a slope-stable vector bundle while retaining the deformation singularity up to smooth equivalence. This makes Butler's theorem [2] available at every step. The deformation comparison is related to the generalized syzygies of Fantechi and Miró-Roig [3]. We include the argument for torsion-free intermediate sheaves. Another approach to iterated stable resolutions via restriction to a test subvariety appears in [4].
 
 ## 2. A step preserving singularities
 
@@ -143,3 +143,4 @@ The argument places no bound on the ranks. It yields smooth local comparison and
 3. B. Fantechi and R. M. Miró-Roig, [Moduli of generalized syzygy bundles](https://arxiv.org/abs/2306.04317), Pure and Applied Mathematics Quarterly **20** (2024).
 4. [Stable resolutions on K3 powers by separating prime-rank holonomy](https://rstation.ai/problems/hodge_conjecture/papers/122/v1), rStation, Hodge conjecture, paper 122, version 1.
 5. *All Hilbert schemes and Simpson moduli of a projective scheme inside one smooth hypersurface*, companion manuscript, §§1–4.
+6. E. C. Mistretta, [Stable vector bundles as generators of the Chow ring](https://arxiv.org/abs/math/0310185), Theorem 3.1.
