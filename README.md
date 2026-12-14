@@ -8367,3 +8367,8 @@ Every connected closed smooth manifold occurs as a compact Morse–Bott componen
 ### [SparseQuarticSpectra](SparseQuarticSpectra/Proof.md)
 A single unary quartic section predicate of density tending to zero gives arbitrary computably enumerable prime spectra, with the full second level of the arithmetic hierarchy for infinite and eventual occurrence. Written argument awaiting independent review.
 <!-- SparseQuarticSpectra:end -->
+
+<!-- ConstructibleHyperbolicity:start -->
+### [ConstructibleHyperbolicity](ConstructibleHyperbolicity/Proof.md)
+Every constructible germ occurs as the locus of Brody, Kobayashi and Borel hyperbolicity and of tautness in a smooth family of affine hypersurfaces of dimension seven with smooth projective closures and smooth sections at infinity. Written argument awaiting independent review.
+<!-- ConstructibleHyperbolicity:end -->
