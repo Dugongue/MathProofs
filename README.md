@@ -8162,3 +8162,10 @@ A family defined over the rationals provides a unary section predicate decidable
 
 These are written proofs.
 <!-- quadratic-distributions-and-cyclic-metrics:end -->
+
+
+<!-- finite-witnesses-for-lebesgue-distortion:start -->
+### Sharp distortion witnessed by finite subgroups
+
+[Finite witnesses for Lebesgue targets](IntegerProgrammingConsequences/FiniteTorusWitnesses.md) proves that for each irreducibly symmetric norm a single finite subgroup of a lattice quotient witnesses the sharp worst-case order of distortion into every fixed $L_q$ for $1\le q<\infty$. This is a written proof.
+<!-- finite-witnesses-for-lebesgue-distortion:end -->
