@@ -8648,3 +8648,10 @@ The [direct proof](GeometryForecasts/PolynomialProof.md) uses polynomial equatio
 
 [Proofs and scope](ComplexityBridges/README.md) include [constant-distance mixed-unitary detection](ComplexityBridges/quantum/Gap.md), [separability](ComplexityBridges/quantum/Proof.md), [absolute-error low-rank approximation](ComplexityBridges/spectral/Absolute.md), [constrained inverses](ComplexityBridges/geometry/Proof.md), [Hadamard decomposition](ComplexityBridges/geometry/Two.md), [cubic tensor spectra](ComplexityBridges/spectral/Proof.md) and [border subrank](ComplexityBridges/subrank/Proof.md).
 <!-- complexity-bridges-20261214:end -->
+
+
+<!-- atlas-frontiers-20261214:start -->
+### Four partial results on ProofAtlas problems
+
+[Guide and scope](AtlasFrontiers/README.md) covers [quantum energy amplification](AtlasFrontiers/qpcp/Proof.md), [fixed graph thresholds for semidefinite feasibility](AtlasFrontiers/sdp/Proof.md), [adaptive exact optimization](AtlasFrontiers/sdp/Oracles.md), [disjunctive constraint satisfaction](AtlasFrontiers/csp/Proof.md) and [exact matching on random graphs](AtlasFrontiers/match/Proof.md). All four full targets remain open in these notes.
+<!-- atlas-frontiers-20261214:end -->

@@ -1,0 +1,21 @@
+qpcp/Check.py
+192 exact barrier insertions and both covariance comparisons passed.
+Noncommuting four-dimensional covariance and Schur estimates passed.
+190 sharp one-bit incidence examples passed.
+Six exact joint error estimates passed.
+
+sdp/Check.py
+KG(9,3) distinct terminal pairs by intersection size: [840, 1890, 756]
+Four-slot averages: 2401 zero sums: 151
+Threshold perturbation identities: 36
+Forced-coordinate range identities: 121
+
+csp/Check.py
+32509 exceptional triples and 33 union-term patterns passed.
+1700 learning instances compared with direct feasibility. Max stages 2
+
+match/Check.py
+306 nontrivial above-optimum certificates tested.
+6912 oriented switches and 3780 local prescriptions tested.
+1272 cycle detour splits checked.
+Residue correction checked for every triple in [-6,6]^3 and moduli 1 through 9.
