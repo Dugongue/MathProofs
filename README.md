@@ -8113,3 +8113,14 @@ A decidable relation on algebraic parameter pairs, defined by rational sections 
 ### [StableBundlesOnSurfaces](StableBundlesOnSurfaces/Proof.md)
 Every connected complex projective scheme occurs as an entire connected component consisting of slope-stable bundles on a simply connected complete intersection surface of Picard rank one with ample cotangent. A finite list of Simpson stacks can be carried to one surface. Written argument awaiting independent review.
 <!-- StableBundlesOnSurfaces:end -->
+
+
+<!-- symmetric-tori-flag-types-gaussian:start -->
+### Normed tori, flag complexes and Gaussian probabilities
+
+- [Symmetric normed tori](IntegerProgrammingConsequences/NormedTori.md) identifies the worst Hilbert distortion up to universal constants with the isotropic outer radius under irreducible symmetry, including all vector and Schatten exponents.
+- [Flag homology types](IntegerProgrammingConsequences/FlagHomologyTypes.md) realizes every finite abelian group $A$ using $O(\sqrt{\log(2|A|)})$ vertices, with no other nonzero reduced homology.
+- [Gaussian polyhedra](IntegerProgrammingConsequences/GaussianPolyhedra.md) gives deterministic relative precision $2^{-b}$ for orthant probabilities in $2^{O(n)}$ times a polynomial in the input length and $b$.
+
+These are written proofs.
+<!-- symmetric-tori-flag-types-gaussian:end -->
