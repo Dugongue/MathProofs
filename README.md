@@ -8508,3 +8508,10 @@ In every rank at least two, a family of simply connected surfaces realizes the p
 
 On any smooth connected polarized complex projective surface, a single slope-stable bundle per finite diagram realizes projective schemes, maps, closed relations and limits by entire ordinary Quot schemes and generalized Brill–Noether loci, with flags recovered by nonzero maps. On the projective plane the ambient moduli are smooth and the expected dimensions can be arbitrarily negative. Separate full embeddings into schemes over the surface preserve all homomorphisms of finitely presented algebras, allowing infinite type. One fixed section problem with unbounded degree interprets computably enumerable relations. Research proofs pending independent verification. [Statements and proofs](UniversalGeometricRealizations/README.md)
 <!-- universal-geometric-realizations-20261213:end -->
+
+
+<!-- geometry-return-20261213:start -->
+### Four problems taken into geometry and back
+
+[Research notes and verification instructions](GeometryReturn/Guide.md) cover tensor rank at the flattening bound, seven cyclic cubic fields for Selmer's curve, sharp embedding dimensions for matrix orbit spaces, and height bounds for integral zeros of random plane curves. [An explicit integer tensor](GeometryReturn/LocalGlobal.md) has rank 327 over the rationals and 326 over every completion and modulo every integer greater than one. The unrestricted random-curve conclusion assumes the cited Vojta inequality. The rational undecidability corollary assumes the cited Diophantine definition of the integers. These informal proofs await independent review.
+<!-- geometry-return-20261213:end -->
