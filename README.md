@@ -8536,3 +8536,10 @@ On any smooth connected polarized complex projective surface, a single slope-sta
 
 [Research notes and reproducible calculations](GeometricConjectureTests/README.md) on generic border subrank, rational points on random plane curves, online Rota placements and the plane Jacobian conjecture. Includes a preprint-dependent argument excluding geometric degrees 9 through 11 and a separate conditional height argument. Partial results for independent review.
 <!-- geometric-conjecture-tests-20261213:end -->
+
+
+<!-- exact-generic-border-subrank-20261213:start -->
+### Exact generic border subrank and dimensions of its loci
+
+[Proofs, examples and integer solver](ExactGenericBorderSubrank/README.md) for Questions 14 and 15 of Oneto and Ventura on tensor border subrank. A flag calculation gives finite coefficient formulas in all formats over algebraically closed fields, a closed dimension formula for the maximal locus in equal formats, and a distinction for rational degenerations over infinite fields. Includes a separate estimate for the three-factor asymptotic coefficient. Research proofs for independent review.
+<!-- exact-generic-border-subrank-20261213:end -->
