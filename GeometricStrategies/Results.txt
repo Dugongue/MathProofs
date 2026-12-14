@@ -1,0 +1,30 @@
+JointCheck.py
+F_7 rectangles and root choices 21 168
+F_2 tables by largest mode rank [1, 27, 228]
+
+transfer/Check.py
+Truncated polynomial reductions 720
+Shared motion entries on nonsaturated lattices 8960
+Sharp support interpolation coefficients 113
+
+transfer/ProbeCheck.py
+40960 word comparisons. Replaced letters without/with cubic observations: [55, 0]
+
+arithmetic/Check.py
+Signed relation dimensions [12, 120, 2160]
+Hypergraphs 2063
+Graphs 1094
+Corona identities 75
+Compatible primes [17, 89, 257, 769, 1481, 1801, 4201]
+Bipartite lifts passed.
+
+solve/Check.py
+Attainable sign tables out of 256: 128
+Copied cells and local variables: (36, 33)
+Leading coefficient checks: 225
+Tree and path comparisons: 384
+
+root/Check.py
+Doubling identity and 33 half-integer jets passed.
+Rational sampler depth before label choice 24
+Integer tree depth for h = 3 256

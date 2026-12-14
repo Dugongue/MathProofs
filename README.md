@@ -8699,3 +8699,10 @@ The [direct proof](GeometryForecasts/PolynomialProof.md) uses polynomial equatio
 
 In the related [tensor power reductions](RealBorderRankAndCatalysts/Powers.md), the circuits are division-free with binary rational constants. Statements restricted to the constructed families use those families as promises.
 <!-- etaletensorcatalysts:end -->
+
+
+<!-- geometric-strategies-20261214:start -->
+### Geometric strategies, tensor limits and exact implementation
+
+[Guide to the results](GeometricStrategies/README.md) with [overlapping observations](GeometricStrategies/solve/Proof.md), [uniform tensor motions](GeometricStrategies/transfer/Proof.md), [dense parameterized algorithms](GeometricStrategies/transfer/Decision.md), [strategies with bounded table rank](GeometricStrategies/Joint.md), [rational catalysts](GeometricStrategies/arithmetic/Proof.md) and [finite-state synthesis](GeometricStrategies/root/Proof.md).
+<!-- geometric-strategies-20261214:end -->
