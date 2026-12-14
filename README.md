@@ -7998,3 +7998,8 @@ Undecidable existence of stable rank-one ideal sheaves with fixed Hilbert polyno
 ### [StableBundleSingularities](StableBundleSingularities/Proof.md)
 Murphy's law for slope-stable vector bundle moduli with varying numerical invariants, and for Hilbert schemes of smooth surfaces, on each fixed smooth projective complex variety of dimension at least five and irregularity zero. Written argument awaiting independent review.
 <!-- StableBundleSingularities:end -->
+
+<!-- StableBundlesAllHosts:start -->
+### [StableBundlesAllHosts](StableBundlesAllHosts/Proof.md)
+The addendum to StableBundleSingularities removes the irregularity hypothesis by varying the projection and the middle term of each evaluation sequence. The claim covers every fixed smooth projective complex variety of dimension at least five and any ample polarization. Written argument awaiting independent review.
+<!-- StableBundlesAllHosts:end -->
