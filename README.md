@@ -8655,3 +8655,10 @@ The [direct proof](GeometryForecasts/PolynomialProof.md) uses polynomial equatio
 
 [Guide and scope](AtlasFrontiers/README.md) covers [quantum energy amplification](AtlasFrontiers/qpcp/Proof.md), [fixed graph thresholds for semidefinite feasibility](AtlasFrontiers/sdp/Proof.md), [adaptive exact optimization](AtlasFrontiers/sdp/Oracles.md), [disjunctive constraint satisfaction](AtlasFrontiers/csp/Proof.md) and [exact matching on random graphs](AtlasFrontiers/match/Proof.md). All four full targets remain open in these notes.
 <!-- atlas-frontiers-20261214:end -->
+
+
+<!-- atlas-discrete-20261214:start -->
+### Discrete optimization and reconstruction
+
+[Guide and scope](AtlasDiscrete/README.md) includes [fixed-rank transversal enumeration under SETH](AtlasDiscrete/trans/Proof.md), [P-matrix complementarity on unweighted graphs](AtlasDiscrete/lcp/Proof.md), [packing obstruction bounds](AtlasDiscrete/pack/Proof.md) and [a conditional edge reconstruction bound](AtlasDiscrete/edge/Proof.md). These are partial results on four ProofAtlas problems.
+<!-- atlas-discrete-20261214:end -->

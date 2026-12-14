@@ -1,0 +1,20 @@
+trans/Check.py
+68 instances with exact obstruction, maximality, decoding, uniformity and exchange checks.
+Totals for maximal sets, selectors and listed sets: (2311, 1088, 1223)
+
+lcp/Check.py
+Three graph compilations and 303 Schur tests passed.
+990 rational readouts checked for 12 places.
+
+edge/Check.py
+Exact density arithmetic and 100 excess estimates passed.
+4 vertices, 11 unlabeled graphs, 2 small collision pairs checked.
+5 vertices, 34 unlabeled graphs, 2 small collision pairs checked.
+6 vertices, 156 unlabeled graphs, 2 small collision pairs checked.
+
+pack/Check.py
+Exact crossover and charge identities passed.
+Replication upper bounds (positive ground size, cap): [(11, 20), (12, 25), (20, 72), (30, 180), (50, 520), (100, 2184)]
+Ideal cuboid test upper bounds (dimension, cap): [(10, 7), (11, 8), (12, 9), (20, 16), (30, 25), (50, 43), (100, 90)]
+Star clutter Q6, packing and covering comparisons: 729
+Weighted Jensen checks on rational coefficient multisets: 696
