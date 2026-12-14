@@ -8757,3 +8757,10 @@ In the related [tensor power reductions](RealBorderRankAndCatalysts/Powers.md), 
 
 [Questions and scope](GraphLimitsAndTensorCones/README.md) with proposed proofs on [density and isolation for graph spectra](GraphLimitsAndTensorCones/codes/Proof.md), [ladder recurrence and mixing](GraphLimitsAndTensorCones/walk/Proof.md), [corank-one approximation](GraphLimitsAndTensorCones/matrix/Proof.md), [normalized even tensors](GraphLimitsAndTensorCones/matrix/Cones.md) and [quantum decomposition lengths](GraphLimitsAndTensorCones/quant/Proof.md).
 <!-- graph-limits-tensor-cones-20261214:end -->
+
+
+<!-- ed14lengineproofs:start -->
+### Exact observation prices for periodic inputs and Hasse jets
+
+The [image and periodicity theorems](EngineArithmetic/Mathproof/Computability/EnginePeriodic.lean) preserve every adaptive budget when reachable inputs are grouped by their observations and acceptable outputs are intersected. For polynomial zero testing the [Hasse jet theorem](EngineArithmetic/Mathproof/AlgebraicComplexity/StepanovJets20261214.lean) gives the exact truthful price of overlapping batches and proves local determinant criteria. Lean 4.33.0 with Mathlib, including the earlier observation tree dependency.
+<!-- ed14lengineproofs:end -->
