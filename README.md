@@ -8515,3 +8515,10 @@ On any smooth connected polarized complex projective surface, a single slope-sta
 
 [Research notes and verification instructions](GeometryReturn/Guide.md) cover tensor rank at the flattening bound, seven cyclic cubic fields for Selmer's curve, sharp embedding dimensions for matrix orbit spaces, and height bounds for integral zeros of random plane curves. [An explicit integer tensor](GeometryReturn/LocalGlobal.md) has rank 327 over the rationals and 326 over every completion and modulo every integer greater than one. The unrestricted random-curve conclusion assumes the cited Vojta inequality. The rational undecidability corollary assumes the cited Diophantine definition of the integers. These informal proofs await independent review.
 <!-- geometry-return-20261213:end -->
+
+
+<!-- integral-zeros-random-plane-curves-20261213:start -->
+### Integral zeros of random plane curves have probability of order 1/H
+
+[Theorem and proofs](IntegralZerosOfRandomPlaneCurves/README.md) for every fixed total degree bound d at least three, with independent uniform integer coefficients from [-H,H]. The probability of an integral zero lies between 1/(2H+1) and a constant depending only on d times 1/H. The [unrestricted tail argument](IntegralZerosOfRandomPlaneCurves/Tail.md) uses the quantitative Subspace Theorem and determinants on conics, with no height conjecture or cutoff. The same order holds conditional on solubility over the reals and all p-adic integers. These informal proofs await independent review.
+<!-- integral-zeros-random-plane-curves-20261213:end -->
