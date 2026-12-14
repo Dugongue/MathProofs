@@ -8479,3 +8479,8 @@ For an irreducible complex quasi-projective variety, one point isolated in its K
 ### [AlgebraicNumberPencil](AlgebraicNumberPencil/Proof.md)
 A fixed pencil of bundle maps on one simply connected surface detects precisely the algebraic numbers through iterated self-extensions of one stable bundle. The construction also realizes computably enumerable unions of integral polynomial zero sets. Written argument awaiting independent review.
 <!-- AlgebraicNumberPencil:end -->
+
+<!-- ArtinSchreierH10:start -->
+### [ArtinSchreierH10](ArtinSchreierH10/Proof.md)
+Four Artin–Schreier equations recognize reversed coefficient lists. With the Frobenius quartic this gives a positive-existential interpretation of F_p[T] in k(t) with t named for every constant field of characteristic p. The reduction is stable under all constant extensions. Written argument awaiting independent review.
+<!-- ArtinSchreierH10:end -->
