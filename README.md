@@ -8292,3 +8292,8 @@ Every connected closed smooth manifold occurs up to diffeomorphism as a compact 
 
 [The real regular representation quotient](IntegerProgrammingConsequences/RegularOrbits.md) has Hilbert distortion at least $c\sqrt{\log M}$ whenever a subgroup has an abelian quotient of size $M$. In particular every finite abelian group has a matching test space of logarithmic ambient dimension. This is a written proof.
 <!-- regular-orbit-distortion-every-finite-group:end -->
+
+<!-- UniversalFrobeniusQuartic:start -->
+### [UniversalFrobeniusQuartic](UniversalFrobeniusQuartic/Proof.md)
+One integral plane quartic with explicit parameter guards detects forward Frobenius reachability over every field of positive characteristic, including characteristic two. This yields a uniform interpretation of arithmetic when the algebraic part of the field is infinite. Written argument awaiting independent review.
+<!-- UniversalFrobeniusQuartic:end -->
