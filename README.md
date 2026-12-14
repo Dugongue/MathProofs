@@ -8431,3 +8431,8 @@ In every positive characteristic a unary plane quartic section test with a trans
 
 [Quadratic Hilbert distortion](IntegerProgrammingConsequences/QuadraticGH.md) gives distortion $O(m)$ for the Gromov–Hausdorff space of all finite metrics with at most $m$ distinct positive distances. On spaces of at most $n$ points this improves the upper bound to $O(n^2)$. This is a written proof.
 <!-- quadratic-gh-few-distances:end -->
+
+<!-- DeformationHalting:start -->
+### [DeformationHalting](DeformationHalting/Proof.md)
+A stable bundle has classical moduli algebra C[x,y]/(x²,y³) yet testing whether a given word in two fixed noncommutative coordinates survives some finite Artin deformation is computably enumerable complete. No computable bound on the needed nilpotence order exists. Written argument awaiting independent review.
+<!-- DeformationHalting:end -->
