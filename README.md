@@ -8606,3 +8606,10 @@ The [direct proof](GeometryForecasts/PolynomialProof.md) uses polynomial equatio
 
 [Theorems and checks](InformationPreservation/README.md) give exact criteria for [matrix realization of diagrams](InformationPreservation/Matrix.md), [recovering finite-ring witnesses from counts](InformationPreservation/Observations/Observations.md) and [reconstructing global sections from local comparisons](InformationPreservation/Descent/Descent.md). A [repeating matrix construction](InformationPreservation/Coherence.md) has computably matching integral diagrams through every finite horizon, even with any preselected bounded congruence tests, while infinite integral completion is analytically complete at the first existential level.
 <!-- information-preservation-20261214:end -->
+
+
+<!-- proof-atlas-trials-20261214:start -->
+### Rota arrangements, exact matching, elliptic codes and Shannon capacity
+
+[Four partial results and their checks](ProofAtlasTrials/README.md) include a [five-sixteenths hyperplane-excess bound](ProofAtlasTrials/Rota/Proof.md) for sufficiently large ranks, [counterexamples to a determinant test](ProofAtlasTrials/Matching/Proof.md) for exact bipartite matching, [restrictions on multiplication witnesses](ProofAtlasTrials/Field/Components.md) over the complex rational function field and a [spectral characterization](ProofAtlasTrials/Capacity/Proof.md) of graph capacity computability. The four unrestricted problems remain open here.
+<!-- proof-atlas-trials-20261214:end -->

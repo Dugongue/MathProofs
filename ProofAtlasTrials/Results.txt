@@ -1,0 +1,22 @@
+Rota/Check.py
+100 positive increments, both formulas and all dual identities verified.
+Exact bound below 0.1343, total including list costs below 0.58.
+Matching/Check.py
+n=13 k=3 surplus=2 matchings=48 zero evaluations=79
+n=13 k=4 surplus=2 matchings=48 zero evaluations=79
+n=13 k=5 surplus=2 matchings=48 zero evaluations=79
+n=13 k=6 surplus=2 matchings=48 zero evaluations=79
+n=13 k=7 surplus=2 matchings=48 zero evaluations=79
+n=13 k=8 surplus=2 matchings=48 zero evaluations=79
+n=13 k=9 surplus=2 matchings=48 zero evaluations=79
+n=13 k=10 surplus=2 matchings=48 zero evaluations=79
+Matching/FamilyCheck.py
+r=1 n=13 passed
+r=2 n=113 passed
+r=3 n=213 passed
+r=4 n=313 passed
+r=5 n=413 passed
+r=6 n=513 passed
+Capacity/Check.py
+510 finite selection runs with alternating errors passed.
+Paired-coordinate distance formula passed on the same sets.
