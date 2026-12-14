@@ -8057,3 +8057,14 @@ Transverse double points let the deformation comparison reach every fixed smooth
 ### [PrimeIsogenySectionLocus](PrimeIsogenySectionLocus/Proof.md)
 For one polynomial over a rational surface, a single algebraic constant selects exactly the prime isogeny neighbours of an elliptic curve for any chosen computably enumerable prime set. Section existence is undecidable despite local lines. Algebraic input degrees can grow. Written argument awaiting independent review.
 <!-- PrimeIsogenySectionLocus:end -->
+
+
+<!-- torus-dimension-torsion-mixed-search:start -->
+### Flat tori, finite covers and mixed-integer programming
+
+- [Near-linear target dimension](IntegerProgrammingConsequences/LowDimensionalFlatTori.md) gives $O(\sqrt n)$ distortion in $O(n\log(2n))$ real coordinates for every Euclidean flat torus.
+- [Elementary divisors in finite covers](IntegerProgrammingConsequences/TorsionInFiniteCovers.md) bounds the total logarithmic weight of unmatched prime-power summands and gives a limit law for every Farber sequence of a right-angled Artin group.
+- [Deterministic mixed-integer programming](IntegerProgrammingConsequences/DeterministicMixedInteger.md) gives $2^{O(m)}$ times polynomial input length for $m$ inequalities with arbitrary numbers of variables, using the geometric and recursion bounds of Letwin–Reis–Rothvoss.
+
+These are written proofs.
+<!-- torus-dimension-torsion-mixed-search:end -->
