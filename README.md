@@ -8362,3 +8362,8 @@ For a fixed quartic section relation over finite fields, first-order truth in so
 ### [SpinYangMillsMinima](SpinYangMillsMinima/Proof.md)
 Every connected closed smooth manifold occurs as a compact Morse–Bott component of absolute Yang–Mills minima for the simply connected compact group Spin(2r) on an Einstein four-manifold. The full stabilizer is the center and the anti-self-dual index can be arbitrarily negative. Rank and metric vary with the construction. Written argument awaiting independent review.
 <!-- SpinYangMillsMinima:end -->
+
+<!-- SparseQuarticSpectra:start -->
+### [SparseQuarticSpectra](SparseQuarticSpectra/Proof.md)
+A single unary quartic section predicate of density tending to zero gives arbitrary computably enumerable prime spectra, with the full second level of the arithmetic hierarchy for infinite and eventual occurrence. Written argument awaiting independent review.
+<!-- SparseQuarticSpectra:end -->
