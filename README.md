@@ -8585,3 +8585,10 @@ The [direct proof](GeometryForecasts/PolynomialProof.md) uses polynomial equatio
 
 [Four restricted results and reproducible checks](GeometryFour/README.md) cover [rational quadratic cycles with up to nine denominator primes](GeometryFour/Cycles/Proof.md), [a deterministic Rota construction below one-quarter hyperplane excess relative to rank](GeometryFour/Rota/Proof.md), [freeness for real-realizable complete triangular lattices](GeometryFour/Terao/Proof.md) and [large prime symmetries at Gerzon equality](GeometryFour/Gerzon/Proof.md). The notes include internal reviews and state the remaining gaps.
 <!-- geometry-four-20261214:end -->
+
+
+<!-- quadratic-cycle-restrictions-20261214:start -->
+### Rational quadratic cycles and denominator restrictions
+
+[Proofs and finite certificates](QuadraticCycleRestrictions/README.md) bound rational periods of x²+c by three whenever the reduced denominator of c is not divisible by 64 or has at most ten distinct prime divisors. The [dyadic argument by hand](QuadraticCycleRestrictions/Dyadic/HandProof.md) uses Hilbert reciprocity. A [hypothetical six-cycle](QuadraticCycleRestrictions/Six/Proof.md) requires twelve multiplicatively independent pair sums and at least thirteen denominator primes. The unrestricted conjecture remains open here.
+<!-- quadratic-cycle-restrictions-20261214:end -->

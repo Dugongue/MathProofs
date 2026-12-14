@@ -1,0 +1,15 @@
+# Review of the six-cycle unit and support theorem
+
+Reviewed SHA-256 digests
+
+- Proof.md · AE437288A6D122C4EEA7B16F9C4BC7A93B7888115E034DD9BF848876B9C06EA8
+- Check.cpp · 933DA09D6A116CA0E8CF6F1609C64C3E5CE9B8FE5092D170F703E23DCA32C439
+
+**Assessment.** The proof and finite tests support the stated necessary conditions. No bound on the number of denominator primes is assumed when proving multiplicative independence. The result leaves larger supports possible.
+
+1. For offset three, shifting by three reverses the oriented difference, giving product $-1$. The unit expansions use a difference at each disagreement and take the quotient across consecutive disagreements. This yields the signs and exponents in the checker, including at 2 because normalization modulo 4 puts every $Y_i$ in $2\mathbb Z_2$. The series recursion needs only lower coefficients. If the first nonzero logarithmic derivative coefficient is in degree $r$, it is $r$ times the original coefficient. Integer division before divisibility tests is valid even when $p$ divides $r$. The zero fallback is conservative.
+2. Independent enumeration by common-prefix lengths gives determinant 1500 on the stated lexicographic minor and maximal squared row norm 38. Enumeration at 3 and 5 leaves precisely the stated candidate $(c,x_0)=(0,1)$ at 3, which the Taylor argument excludes. The sign of a monomial with all zero valuations is global. At each odd bad prime the first coefficient test uses every orthogonal word of the required sign, allowing different choices at different primes.
+3. When 2 and $r$ are both indispensable, each corresponding deletion hyperplane contains every nonbasis row. Both cofactor monomials are therefore pure prime powers up to sign. The opposite-prime congruences yield the displayed lifting bounds for $r=3,5$. The unscaled determinant is essential in the bound on $b_2$. The search then uses the primitive normal for the signed power of two. Permitting either sign at every possible odd bad prime enlarges the candidate set.
+4. The reduced dictionary carries rotations invertibly by reconstructing the missing coordinates from orbit sums. Choosing a starting point before computing the local charts preserves every necessary test. Fraction-free elimination and back-substitution recover a normal proportional to the cofactor vector with the specified scale. Hadamard bounds all minors through order eleven by $488{,}438{,}380$, so even twelve products of two such bounds fit signed 64-bit arithmetic. The positive majorants for $Y$ and the single-unit logarithmic derivative at degree ten are $2{,}381{,}322$ and $118{,}052{,}896$. At most sixteen dictionary words lie outside a selected eleven-row basis, giving at most $16\cdot38\cdot2=1216$ dyadic candidates per basis before sieving. The two verification stages use full discrete logarithms at the odd test primes, preserving global signs.
+
+The review covers the derivation, bounds and checker logic. The exhaustive enumeration is the computational part of the original certificate.

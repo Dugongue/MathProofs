@@ -1,0 +1,5 @@
+Representatives 2173461, independent 2036343
+Constant candidates after 3 and 5: 2461537
+Dyadic candidates: 562353204
+Last dyadic obstruction prime: 239
+All exclusions passed.

@@ -1,0 +1,25 @@
+length 6 forced 2 3 5
+length 7 forced 2 3 5 7 11 13 17 23
+length 8 forced 2 3 7 11 19 23
+length 9 forced 2 3 5 7 11 13 17 23 29
+length 12 forced 2 3 5 7 11 17 23 29 31 41 43
+7 q=9781 active 3 5 11 targets=1366 raw=30 small=5 sets=21
+7 q=10111 active 2 5 13 targets=1462 raw=30 small=5 sets=21
+7 q=16901 active 2 5 7 targets=2389 raw=50 small=5 sets=35
+min union 8
+min union 8
+min union 7
+n=7 q=2767 k=3 pass 2730 390 7939
+n=7 q=5659 k=3 pass 5264 752 7939
+8 q=2767 active 3 targets=341 raw=90 small=5 sets=72
+8 q=12391 active 19 targets=1505 raw=378 small=4 sets=280
+min union 7
+n=8 q=2383 k=4 pass 2520 315 28771
+n=8 q=1087 k=4 pass 1224 153 28771
+n=8 q=2671 k=4 pass 2440 305 28771
+n=8 q=271 k=4 pass 252 33 28771
+n=9 q=11821 k=4 pass 11709 1301 127009
+n=9 q=3541 k=4 pass 3696 412 127009
+n=9 q=1087 k=4 pass 1056 118 127009
+n=12 q=24571 k=3 pass 30348 2529 7979423
+Exclusions verified.
