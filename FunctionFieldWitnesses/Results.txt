@@ -1,0 +1,3 @@
+Check.py
+Indices 1 through 4: degree, squarefreeness and 16 disjointness checks passed.
+3750 signed multiplication comparisons passed.

@@ -1,0 +1,66 @@
+# Finite covers of arbitrary fixed abelian varieties
+
+**External dependency.** This note uses [Gao, *A counting argument for the geometric Bombieri–Lang conjecture on ramified covers of abelian varieties*, v2, Theorem 1.3](https://arxiv.org/pdf/2511.17010v2#page=4) as a preprint input. The deductions here are conditional on that result. The independent growth bound and the other companion notes do not need it.
+
+## 1. The statement
+
+Let $K=\mathbf C(t)$ and $A/K$ be any abelian variety. Let $T/\mathbf C$ be its $K/\mathbf C$ trace and $\iota:T_K\to A$ the trace map. Use [Lang–Néron and the trace, as in Conrad](https://virtualmath1.stanford.edu/~conrad/papers/Kktrace.pdf). Pick an abelian subvariety $A_0/K$ complementary up to isogeny to the image of $\iota$ by Poincaré reducibility. Then $A_0$ has zero trace, since the image of any homomorphism from a constant abelian variety lies in the trace image. In particular $A_0(K)$ is finitely generated.
+
+We use finitely many parametrizations
+$$
+ (\nu,c)\longmapsto a_j+\lambda(\nu)+\iota(c),
+ \qquad \nu\in\mathbf Z^r,\quad c\in T(\mathbf C),
+$$
+where $\lambda$ is a fixed homomorphism into $A_0(K)$. Together they cover $A(K)$. Indeed a multiple of $A(K)$ lies in $A_0(K)+\iota(T(\mathbf C))$ by the isogeny and $T_K(K)=T(\mathbf C)$ since there are no rational curves on an abelian variety. The remaining quotient is finite by Lang–Néron. Use generators and coset representatives. No uniqueness of representatives is needed.
+
+**Theorem.** For a separated quasi-finite morphism $f:X\to A$ of finite type, the number of distinct rational points of $X$ above the displayed point has level sets that are finite unions of
+$$
+ L\times V,\quad L\subset\mathbf Z^r,\quad V\subset T(\mathbf C),
+$$
+where $L$ is a Boolean combination of subgroup cosets and $V$ is complex constructible. The same holds for a constructible restriction on $X$. One may use any fixed offset and any homomorphism $\lambda$ as above. In particular for zero trace there is only the lattice side.
+
+This strengthens the fixed isotrivial target result in [the higher-genus note](Higher/Proof.md). The sum of an arbitrary sequence of multiples of a nontorsion constant point is **not** an allowed lattice parametrization. Keeping that distinction is essential.
+
+## 2. Preliminary reductions
+
+Counts are uniformly bounded by the bound on geometric fibre sizes. By Zariski's main theorem it suffices to treat finite maps. Counts in a locally closed part are the counts in its closure minus those on the boundary. Use disjoint locally closed partitions and common refinement for all Boolean and arithmetic operations on bounded counts.
+
+At a fixed lattice index the level sets in $c$ are constructible. Pull the finite map back to $T_K$ by the indicated translate. Spread over a nonempty open of the $t$-line and compactify to a finite morphism over $\mathbf P^1\times T$ using Zariski's main theorem and closure. Over the original open the source of the finite map is already closed there by properness. Rational lifts correspond exactly to maps from $\mathbf P^1$ over $t\mapsto(t,c)$ by properness and uniqueness. Their graph Hilbert polynomial is fixed because the pullback of an ample bundle along the finite map is ample and the base degree is fixed. The Hom scheme of such maps is of finite type. Composition with the finite map imposes the prescribed equality. Testing for $d$ pairwise different maps by taking products, removing diagonals and projecting proves constructibility. The same argument works with any fixed algebraic family of translations on the constant side.
+
+Induct on dimension. Components, normalization and the inverse images of intersections and nonnormal loci reduce the problem to an integral normal projective $X$. Indeed counts away from the lower-dimensional boundary are unchanged by normalization and the boundary counts are handled separately. If $X(K)$ is not dense replace it by the reduced closure and use induction. We may therefore assume density. The variety is geometrically integral, for example by normality in characteristic zero and the existence of a rational point, which rules out a larger constant field in its function field.
+
+## 3. A translation subgroup and finitely many extensions
+
+Apply [Kawamata's structure theorem, as in Javanpeykar–Rousseau, Theorem 3.8](https://arxiv.org/pdf/2010.02913#page=11) geometrically, spreading the data over a finite Galois extension $L/K$. We have a finite étale Galois cover $\pi:X'\to X_L$ with geometrically connected source and a translation bundle $r:X'\to Y$ by an abelian variety $P$, where $Y$ is normal projective of general type and finite over an abelian variety. Enlarge $L$ for all these structures. In particular $Y$ has maximal Albanese dimension.
+
+By the rigidity and open-diagonal arguments in [the growth proof, §3](Growth.md), translation by $P$ descends to $X_L$, inducing translation on $A_L$ by a homomorphism with finite kernel. Let $B$ be the sum of all Galois conjugates of its image. This is defined over $K$. There is an action on $X$ of $B$ over $K$ inducing translation by $[m]b$ under $f$, for some $m>0$. Indeed the actions of the conjugate groups commute. Both orders have equal composites with $f$ and agree at the identity, hence agree everywhere by generic étaleness onto the image and irreducibility. Use the product of the groups and take a right inverse up to multiplication to its surjection onto $B_L$, by complete reducibility. The resulting action agrees with every Galois conjugate by the same uniqueness argument, so descends. It follows that fibre counts over $A(K)$ are invariant under $mB(K)$.
+
+Write $q:A\to A/B$ for the quotient. Since $q f\pi$ is constant on the bundle fibres, it factors through $Y$ by descent. The next point is that **finitely many fixed extensions** suffice to use this factorization at all rational points.
+
+Regard $L$ as the function field of a smooth projective complex curve. Spread $X_L$ to a proper model over an open of this curve, shrinking so that $\pi$ spreads to a finite étale cover of that model. Every $K$-point gives a section over this same open by properness. Pulling back the cover gives a finite étale scheme over the open of fixed degree. Its topological fundamental group is finitely generated, so there are only finitely many such covers up to isomorphism, by finite permutation actions and Riemann existence. Thus every point under consideration lifts to $X'$ over one of finitely many fixed fields $L_j/L$.
+
+## 4. Projected points outside an exceptional set
+
+If $Y(L_j)$ is not dense, discard the image in $X$ of the inverse image of its closure under $r$, including the finitely many conjugates needed over $K$. This is proper by dimension and finiteness of $\pi$. For the dense case apply Gao's Theorem 1.3 over $L_j/\mathbf C$. Outside a proper closed subset, all the $L_j$-points of $Y$ come from complex points on a fixed complex variety through a birational map. Remove the birational boundaries and exceptional sets in the same way. For dimension zero the conclusion is immediate. The union over the finite list is still a proper closed subset $Z\subset X$.
+
+In particular for $x\in X(K)\setminus Z$ the point $q f(x)$ belongs, over some $L_j$, to one of finitely many translates of images of complex points under homomorphisms from constant abelian varieties. Indeed take a smooth projective complex model of the constant variety. Its rational map to $(A/B)_{L_j}$ extends by the extension theorem for maps from smooth varieties to abelian varieties. After a translation it factors through the constant Albanese. We can discard the exceptional loci of the chosen model when forming $Z$.
+
+Take a homomorphism $\psi:A/B\to C_0$ onto a zero-trace complement with kernel having identity component the trace image, by an inverse isogeny up to multiplication. Then $\psi q f(x)$ takes only finitely many values on $X(K)\setminus Z$. In fact write the point as $a+\phi(c)$ over $L_j$, now in $C_0$, with $c$ a complex point and $\phi$ a homomorphism over $L_j$. Sum over all embeddings over $K$. The sum of the conjugate homomorphisms is a $K$-homomorphism from a constant abelian variety to $C_0$, hence zero. So $[L_j:K]$ times the rational point is a fixed norm. Division has finite fibres.
+
+## 5. Separation of lattice and constant parameters
+
+The image $q(A_0)$ has zero trace. Indeed a quotient of $A_0$ admits a right inverse up to multiplication and any constant map of abelian varieties into that quotient would lift after multiplication. Thus $q(A_0)$ intersects the trace image in $A/B$ in a finite subgroup, since an abelian subvariety of a constant abelian variety is constant up to isogeny (use rigidity of endomorphisms and complete reducibility). Hence $\psi$ on $q(A_0)$ has finite kernel. Also $\psi q\iota=0$. By Section 4 the possible $q\lambda(\nu)$ outside $Z$ therefore form a finite list.
+
+The corresponding $\nu$ lie in finitely many cosets of $\ker(q\lambda)$. On each such coset split further modulo $m\ker(q\lambda)$. For fixed $c$, counts on the **whole** $X$ agree throughout each smaller coset by translation by $mB(K)$. Use the fixed-index constructibility of Section 2 there. Outside these cosets all points must be in $Z$ and induction applies. This proves the theorem.
+
+## 6. Consequences for interpretations
+
+Apply the theorem to the product of any finite list of fixed abelian varieties over $K$. Use the product complement and trace. For the twist $D$ the trace is zero, since after splitting a homomorphism from a constant variety is constant and negation forces it to be zero. Thus all integer codes lie on the lattice side. Extra complex parameters can be lifted along finite surjections from elliptic curves as in the growth proof. Quantifying over points of any of the fixed varieties amounts to a finite disjunction of parametrizations followed by quantification on the lattice and constant sides. Boolean combinations of lattice cosets are closed under projection by the elementary lattice argument in *Finite lifts of elliptic integer codes cannot read multiplication*, §4. Use Chevalley's theorem on the constant side. Complements allow universal quantifiers as well.
+
+Consequently even arbitrary quantification over points of fixed, possibly non-isotrivial abelian varieties, with quasi-finite fibre-count predicates and algebraic relations on these varieties, yields only Boolean combinations of cosets on integer inputs. Algebraic relations here include closed immersions as finite tests. This also treats moving curves with a fibrewise nonzero homomorphism from their Jacobians into a fixed abelian variety by the canonical-divisor map in [the higher-genus note, §4](Higher/Proof.md). A moving quotient alone does not suffice for that argument.
+
+For **each fixed finite vocabulary** of such predicates the induced structure has decidable theory, nonuniformly. The finitely many lattice descriptions, affine identifications for addition if used, and constructible formulas require only finitely many constants. One can use the ordinary theory of abelian groups here in the explicit form of coset elimination, and algebraically closed field elimination with the algebraic relations on the finite coefficient tuple specified by generators of its prime ideal over the rationals. Equality of represented points is itself a diagonal test. This reasoning supplies no algorithm to extract those finite descriptions from varying input equations. Even a uniform extraction algorithm for these descriptions would still cover only this restricted class of tests.
+
+**No interpretation of an infinite order.** Even allowing parameters, alternative encodings and definable quotients, no formula in these predicates defines an infinite strict linear order. In particular arithmetic cannot be recovered through a different representation within this structure. The statement concerns only the predicates just specified. There is no primitive relation sending the lattice coordinate $n$ to $n\cdot1$ in the constant field.
+
+Indeed an order would give, for arbitrarily long and in fact infinite sequences of representatives, a formula $R(a_i,b_j)$ true exactly for $i<j$, after interleaving a monotone subsequence and reversing the relation if necessary. Fix charts by subselection. After projection and quantifier elimination as above, the formula uses finitely many coset tests and polynomial zero tests. By infinite Ramsey applied to ordered pairs of indices in increasing order, thin so that each atom has constant truth value strictly above the diagonal and constant truth value strictly below. Some atom must distinguish the two triangles. A coset atom is impossible because its nonempty fibres in the second tuple are equal or disjoint. Two rows with overlapping true tails or overlapping true initial segments would have to agree, contradicting an intermediate index. For a polynomial $P$ the matrices $P(a_i,b_j)$ have uniformly bounded rank by expansion into monomials. A zero triangle and a nonzero opposite triangle give triangular submatrices of arbitrary size with nonzero diagonal by taking alternating row and column indices, starting with the index of the appropriate type. This is impossible as well.

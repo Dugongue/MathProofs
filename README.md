@@ -8613,3 +8613,10 @@ The [direct proof](GeometryForecasts/PolynomialProof.md) uses polynomial equatio
 
 [Four partial results and their checks](ProofAtlasTrials/README.md) include a [five-sixteenths hyperplane-excess bound](ProofAtlasTrials/Rota/Proof.md) for sufficiently large ranks, [counterexamples to a determinant test](ProofAtlasTrials/Matching/Proof.md) for exact bipartite matching, [restrictions on multiplication witnesses](ProofAtlasTrials/Field/Components.md) over the complex rational function field and a [spectral characterization](ProofAtlasTrials/Capacity/Proof.md) of graph capacity computability. The four unrestricted problems remain open here.
 <!-- proof-atlas-trials-20261214:end -->
+
+
+<!-- function-field-witnesses-20261214:start -->
+### Multiplication witnesses and rational points over the complex rational function field
+
+[Results and scope](FunctionFieldWitnesses/README.md) include a [quadratic lower bound on bad reduction](FunctionFieldWitnesses/Growth.md) for positive-genus multiplication tests, [an explicit reduction using branch counts](FunctionFieldWitnesses/Count.md), and [an equivalence between Picard ranks and rational points on homogeneous opens](FunctionFieldWitnesses/Sections/Proof.md). The branch-count comparison adds a predicate. The unrestricted decision problem remains open here.
+<!-- function-field-witnesses-20261214:end -->
