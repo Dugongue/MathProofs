@@ -8013,3 +8013,8 @@ Over products of two or more projective lines, rational sections over every prop
 ### [SectionsOnAnyBase](SectionsOnAnyBase/Proof.md)
 On any fixed integral projective base of dimension at least two over algebraically closed constants of characteristic zero, section existence can encode any computably enumerable set despite local lines at every nongeneric point. The construction uses fixed base-dependent data. Written argument awaiting independent review.
 <!-- SectionsOnAnyBase:end -->
+
+<!-- AllDimensionConfinement:start -->
+### [AllDimensionConfinement](AllDimensionConfinement/Proof.md)
+A single smooth hypersurface controls holomorphic disks and preserves classical families of maps from any chosen birationally bounded class in all degrees, including nonreduced parameters. A separate numerical criterion applies regardless of source dimension or covering degree. Written argument awaiting independent review.
+<!-- AllDimensionConfinement:end -->
