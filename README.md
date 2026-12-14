@@ -8690,3 +8690,12 @@ The [direct proof](GeometryForecasts/PolynomialProof.md) uses polynomial equatio
 
 [Written proofs for independent review](RealBorderRankAndCatalysts/README.md) give an $\exists\mathbb R$-completeness reduction for real Euclidean border rank with an optimal Gaussian-rational decomposition supplied. The strict gap on negative instances persists at every positive power. Separate results give a local-to-global separation with exponential rational catalyst cost and a characterization of shared Galois catalysts by finite group codes. These tensor arguments are informal. Only the optional factorial and logarithm specializations use abc and Schanuel respectively.
 <!-- realborderrankandcatalysts:end -->
+
+
+<!-- etaletensorcatalysts:start -->
+### Tensor isomorphism over local rings and the cost of a global catalyst
+
+[Which tensors can cancel a finite étale factor?](EtaleTensorCatalysts/Descent.md) gives a criterion for arbitrary catalysts. A graph with $m\ge1$ edges gives two integral multiplication tensors of mode dimension $6m$, isomorphic at every completion and over every finite commutative ring. At each positive power the rational catalyst cost per mode is two to the minimum vertex cover size. No integral catalyst works. Inverting primes permits a catalyst exactly when the corresponding vertices cover every edge. Written proof for independent review, including NP-hardness on locally isomorphic pairs.
+
+In the related [tensor power reductions](RealBorderRankAndCatalysts/Powers.md), the circuits are division-free with binary rational constants. Statements restricted to the constructed families use those families as promises.
+<!-- etaletensorcatalysts:end -->
