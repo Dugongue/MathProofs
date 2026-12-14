@@ -8715,3 +8715,10 @@ In the related [tensor power reductions](RealBorderRankAndCatalysts/Powers.md), 
 
 [Proof and scope](FirstFailures/Proof.md) gives a half-rank test for ideal clutters, an improved replication bound, a cuboid test and a sharp integer decomposition test for lattice polytopes. [Exact checks](FirstFailures/Check.py) accompany the proofs. The full Conforti–Cornuéjols conjecture remains open here.
 <!-- first-failures-20261214:end -->
+
+
+<!-- atlas-returns-20261214:start -->
+### Four partial results on ProofAtlas problems
+
+[Guide and checks](AtlasReturns/README.md) for [rational functions](AtlasReturns/field/Proof.md), [Shannon capacity](AtlasReturns/capacity/Proof.md), [conditional braid image bounds](AtlasReturns/pivotal/Proof.md) and [Kreisel's conjecture](AtlasReturns/proofs/Proof.md). All four general questions remain unresolved here.
+<!-- atlas-returns-20261214:end -->

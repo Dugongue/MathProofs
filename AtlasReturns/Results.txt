@@ -1,0 +1,19 @@
+field/Check.py
+Controlled errors and marked row: 1456 tables and 12 pole tests
+Full rank for square root choices: 1364
+Nonzero nested products: 16416
+
+capacity/Check.py
+Refinements, projection ratios 10632 19380
+Intersection sizes 52
+Small full graphs 6
+Odd hyperplane intersections 173235
+
+pivotal/Check.py
+Support obstruction, active label, denominator cutoff, 24 sign cases and Weyl identity passed.
+
+proofs/Check.py
+Random feasible incidence systems, ray and bounded: 210 90
+Exact chain periods 1 through 5 passed.
+Term substitution checks: 672
+Residue estimates through D=256 passed.
