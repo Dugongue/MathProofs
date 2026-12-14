@@ -8407,3 +8407,8 @@ These are written proofs.
 ### [InstantonMonodromy](InstantonMonodromy/Proof.md)
 Every smooth fibre bundle with connected closed base and total space arises as a family of Spin instantons over arbitrarily small variations of a negative Einstein metric. A contractible metric loop can give any prescribed mapping torus. Written argument awaiting independent review.
 <!-- InstantonMonodromy:end -->
+
+<!-- ComplexAssociativeExtensions:start -->
+### [ComplexAssociativeExtensions](ComplexAssociativeExtensions/Proof.md)
+Realize the module category of every finite-dimensional complex associative algebra, including arbitrary complex coefficients, by semistable bundles on a simply connected surface. The extension construction also handles arbitrary finitely presented complex augmented algebras. Written argument awaiting independent review.
+<!-- ComplexAssociativeExtensions:end -->
