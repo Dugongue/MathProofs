@@ -7968,3 +7968,8 @@ Testing equality of the algebraic, semi-abelian, entire-curve and punctured-disk
 
 [Written proof](IntegerProgrammingConsequences/SuccessiveWidths.md) of sharp worst-case lattice covering bounds for every prescribed list of independent widths. These bounds give Laurent interpolation for arbitrary finite schemes in the torus, including simultaneous jets in positive characteristic.
 <!-- successive-widths:end -->
+
+<!-- KobayashiZeroClass:start -->
+### [KobayashiZeroClass](KobayashiZeroClass/Proof.md)
+A disk estimate off a prescribed subvariety gives simply connected smooth hypersurfaces with one nonsingleton zero class of arbitrary finitely presented fundamental group. Null-homotopy within that class can be undecidable for a single equation. Written argument awaiting independent review.
+<!-- KobayashiZeroClass:end -->
