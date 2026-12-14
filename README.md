@@ -8489,3 +8489,8 @@ Four Artin–Schreier equations recognize reversed coefficient lists. With the F
 ### [IntegralPointZeroClasses](IntegralPointZeroClasses/Proof.md)
 Conditional on a stated truncated Vojta inequality and the logarithmic disk comparison, isolated points of Kobayashi zero classes satisfy a bounded-degree height inequality at every such point, with integral-point finiteness in the hyperbolic case. Written argument awaiting independent review.
 <!-- IntegralPointZeroClasses:end -->
+
+<!-- ArithmeticHyperbolicityPersistence:start -->
+### [ArithmeticHyperbolicityPersistence](ArithmeticHyperbolicityPersistence/Proof.md)
+A bounded-degree height inequality without an exceptional set implies finiteness of integral points over each finitely generated domain of characteristic zero. This yields conditional absolute arithmetic hyperbolicity for Kobayashi hyperbolic varieties over number fields. Written argument awaiting independent review.
+<!-- ArithmeticHyperbolicityPersistence:end -->
