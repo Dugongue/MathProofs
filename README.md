@@ -7978,3 +7978,8 @@ A disk estimate off a prescribed subvariety gives simply connected smooth hypers
 ### [AllLocalLines](AllLocalLines/Proof.md)
 Over the rational function field over the rationals, every closed fibre contains a line over its residue field. Lines exist in every henselization and every completion. Existence of a rational section is still undecidable for the family in RealFunctionFieldHypersurfaces. Written argument awaiting independent review.
 <!-- AllLocalLines:end -->
+
+<!-- SurfaceFieldHypersurfaces:start -->
+### [SurfaceFieldHypersurfaces](SurfaceFieldHypersurfaces/Proof.md)
+Over complex surface fields, smooth hypersurfaces of fixed dimension and degree can encode arbitrary computably enumerable sets by rational points, even with lines over every henselization at a nontrivial valuation trivial on constants and closed points of degrees two and three. Written argument awaiting independent review.
+<!-- SurfaceFieldHypersurfaces:end -->
