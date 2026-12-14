@@ -8078,3 +8078,13 @@ One high complete evaluation kernel detects Gieseker stability and semistability
 ### [EveryEnumerableDegree](EveryEnumerableDegree/Proof.md)
 One two-parameter polynomial over a complex rational surface realizes every computably enumerable Turing degree for point existence on smooth hypersurfaces. Each degree occurs densely in one algebraic parameter and persists in every rational disk in the other. Written argument awaiting independent review.
 <!-- EveryEnumerableDegree:end -->
+
+
+<!-- flag-order-face-count:start -->
+### Flag torsion and face counts
+
+- [A single large torsion element](IntegerProgrammingConsequences/FlagTorsion.md) constructs a flag complex on $O(\log(2M))$ vertices whose sole nonzero reduced integral homology group has order $2^M$ and is cyclic.
+- [Face count bound](IntegerProgrammingConsequences/FaceCountBound.md) gives deterministic lattice search in rational polytope images with single-exponential dependence on the output dimension and polynomial dependence on the number of faces of the lift.
+
+Both are written proofs.
+<!-- flag-order-face-count:end -->
