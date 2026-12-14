@@ -8008,3 +8008,8 @@ The addendum to StableBundleSingularities removes the irregularity hypothesis by
 ### [EveryProperRestriction](EveryProperRestriction/Proof.md)
 Over products of two or more projective lines, rational sections over every proper integral subvariety and lines over every nongeneric henselian local ring coexist with undecidability of a rational section over the whole base. The generic fibre is a smooth hypersurface. Written argument awaiting independent review.
 <!-- EveryProperRestriction:end -->
+
+<!-- SectionsOnAnyBase:start -->
+### [SectionsOnAnyBase](SectionsOnAnyBase/Proof.md)
+On any fixed integral projective base of dimension at least two over algebraically closed constants of characteristic zero, section existence can encode any computably enumerable set despite local lines at every nongeneric point. The construction uses fixed base-dependent data. Written argument awaiting independent review.
+<!-- SectionsOnAnyBase:end -->
