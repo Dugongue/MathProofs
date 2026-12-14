@@ -8151,3 +8151,14 @@ Adding one rational section predicate to the complex field interprets arithmetic
 ### [RationalUnarySections](RationalUnarySections/Proof.md)
 A family defined over the rationals provides a unary section predicate decidable on algebraic inputs and false on transcendental inputs. The complex field with this predicate interprets arithmetic by primitive positive formulas without parameters. Written argument awaiting independent review.
 <!-- RationalUnarySections:end -->
+
+
+<!-- quadratic-distributions-and-cyclic-metrics:start -->
+### Quadratic integrals, cyclic quotients and three-dimensional flag complexes
+
+- [Quadratic distributions on polytopes](IntegerProgrammingConsequences/QuadraticDistributions.md) gives deterministic high-precision bounds for indefinite Gibbs laws, clipped volumes and oscillatory integrals in time polynomial in the face count and bit parameters.
+- [Random metrics on cyclic groups](IntegerProgrammingConsequences/RandomCyclicMetrics.md) determines sharp Hilbert distortion across all quotient norms from the word metric to parallel rounds when the group order is at least $64^n$ for $n$ random generators.
+- [Prescribed integral homology in dimension three](IntegerProgrammingConsequences/FlagThreefold.md) realizes every finite abelian group $A$ in degree two on $O(\sqrt{\log(2|A|)})$ vertices with a four-colorable flag complex.
+
+These are written proofs.
+<!-- quadratic-distributions-and-cyclic-metrics:end -->
