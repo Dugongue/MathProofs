@@ -8307,3 +8307,10 @@ A prescribed map to a compact hyperbolic manifold separates zero classes in a hy
 ### [MetricBoundaryGroups](MetricBoundaryGroups/Proof.md)
 Every finitely presented group occurs as the fundamental group of the Kobayashi completion boundary of a smooth affine hypersurface over the rationals of fixed dimension at least eleven. The hypersurface itself is at least ten-connected. Written argument awaiting independent review.
 <!-- MetricBoundaryGroups:end -->
+
+
+<!-- entropy-and-normal-transition:start -->
+### Entropy and Gaussian transition laws
+
+[The toric Betti entropy curve](IntegerProgrammingConsequences/ToricBettiEntropy.md) determines the leading logarithmic asymptotics uniformly over syzygy orders. [Tensor power theta series](IntegerProgrammingConsequences/TensorTheta.md) gives a Gaussian transition with its first correction and a theta criterion for semistability using the Chen–Yuan tensor theorem. These are written proofs.
+<!-- entropy-and-normal-transition:end -->
