@@ -8093,3 +8093,8 @@ Both are written proofs.
 ### [AffineHyperbolicCompletion](AffineHyperbolicCompletion/Proof.md)
 A smooth affine Kobayashi hyperbolic hypersurface whose metric completion adds one point and fails local compactness there. Every holomorphic map to a complete hyperbolic target or a hyperbolically embeddable target is constant. The disk estimate uses KobayashiZeroClass. Written argument awaiting independent review.
 <!-- AffineHyperbolicCompletion:end -->
+
+<!-- SimpsonBundleComponents:start -->
+### [SimpsonBundleComponents](SimpsonBundleComponents/Proof.md)
+Every classical Simpson moduli stack of the chosen projective scheme occurs among vector bundles on one smooth hypersurface, including stabilizers and strictly semistable objects. The same holds for moduli schemes. This uses GiesekerKernelCriterion. Written argument awaiting independent review.
+<!-- SimpsonBundleComponents:end -->
