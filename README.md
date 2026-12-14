@@ -8280,3 +8280,8 @@ Every projective morphism over affine space occurs locally as an open and closed
 
 [A volume test for all normed tori](IntegerProgrammingConsequences/AllNormedTori.md) compares worst lattice distortion for any norm with a quotient volume parameter. For fixed finite Lebesgue target exponent a single elementary abelian two-group witnesses the worst distortion up to a factor of order $\log^{5/2}(2n)$. This is a written proof.
 <!-- volume-test-all-normed-tori:end -->
+
+<!-- AllManifoldsAsInstantons:start -->
+### [AllManifoldsAsInstantons](AllManifoldsAsInstantons/Proof.md)
+Every connected closed smooth manifold occurs up to diffeomorphism as a compact component of anti-self-dual connections modulo full gauge on an Einstein four-manifold. The structure group is projective unitary extended by conjugation, the metric is special and the virtual dimension can be arbitrarily negative. Written argument awaiting independent review.
+<!-- AllManifoldsAsInstantons:end -->
