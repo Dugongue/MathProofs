@@ -8052,3 +8052,8 @@ Using CompleteKernelStability, every complex projective scheme occurs as a union
 ### [StableBundlesOnFourfolds](StableBundlesOnFourfolds/Proof.md)
 Transverse double points let the deformation comparison reach every fixed smooth projective complex fourfold with any ample polarization. The ranks and Hilbert polynomials vary. Written argument awaiting independent review.
 <!-- StableBundlesOnFourfolds:end -->
+
+<!-- PrimeIsogenySectionLocus:start -->
+### [PrimeIsogenySectionLocus](PrimeIsogenySectionLocus/Proof.md)
+For one polynomial over a rational surface, a single algebraic constant selects exactly the prime isogeny neighbours of an elliptic curve for any chosen computably enumerable prime set. Section existence is undecidable despite local lines. Algebraic input degrees can grow. Written argument awaiting independent review.
+<!-- PrimeIsogenySectionLocus:end -->
