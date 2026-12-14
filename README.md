@@ -8088,3 +8088,8 @@ One two-parameter polynomial over a complex rational surface realizes every comp
 
 Both are written proofs.
 <!-- flag-order-face-count:end -->
+
+<!-- AffineHyperbolicCompletion:start -->
+### [AffineHyperbolicCompletion](AffineHyperbolicCompletion/Proof.md)
+A smooth affine Kobayashi hyperbolic hypersurface whose metric completion adds one point and fails local compactness there. Every holomorphic map to a complete hyperbolic target or a hyperbolically embeddable target is constant. The disk estimate uses KobayashiZeroClass. Written argument awaiting independent review.
+<!-- AffineHyperbolicCompletion:end -->
