@@ -1,0 +1,67 @@
+WITHDRAWN ARGUMENT — research history only. See D05.md and audit-D05.md for the valid scope.
+
+# D05 • Rota’s basis conjecture
+
+**Verdict.** F = 0. T = 1 for the whole target via the integral polytope criterion below. The new candidate for P = 1 is a sufficient flat-size condition for all n columns simultaneously. Its range is restricted. I found no proof for arbitrary matroids.
+
+## Target and source check
+
+Assign n given bases of a rank-n matroid to an n by n array by permuting their rows, making every column a basis. Replace occurrences by labelled parallel copies and restrict to their union E, so |E| = n². See [the general problem and approximate packing](https://arxiv.org/abs/2508.05601), [paving matroids](https://www.math.uwaterloo.ca/~jfgeelen/Publications/RBC.pdf), [girth results](https://arxiv.org/abs/1908.01216), [dimension equal to characteristic](https://arxiv.org/abs/2612.11136) and [linear saturation](https://arxiv.org/abs/2612.11180). The new hypothesis below bounds the excess size of every proper flat. It allows constant girth as n grows. A targeted search for hyperplane-size and nullity versions did not establish priority.
+
+## Route 1. The polytope, and why arbitrary fractional decompositions cannot be rounded
+
+Use nonnegative coordinates x(e,j) for occurrences e and columns j. Require each occurrence to have sum one over columns and each row to contribute weight one to each column. For every subset S of E and each column j impose
+
+    sum over e in S of x(e,j) ≤ rank(S).
+
+This polytope contains the point 1/n everywhere, since each input basis meets S at most rank(S) times. An integer point is exactly a solution by reading off the ones. Hence the full conjecture asks for an integer point in each of these polytopes. This formulation by itself is elementary.
+
+Even support-preserving rounding of arbitrary points fails. In rank three take three parallel classes and three copies of the same basis. The slices below indexed by row, with class and destination as indices within each slice, are twice a feasible point.
+
+    2 0 0     0 1 1     0 1 1
+    0 1 1     1 1 0     1 0 1
+    0 1 1     1 0 1     1 1 0
+
+Each axis line sums to two. The first permutation in the support must be 123 or 132, written in class order. For 123, the second class of the second row must use 1 and the third must also use 1. For 132, the third class of the second row must use 3 or 1. If 3, then the first class must use 2 and the second 1, forcing the last row to be 321 with first class 3, second 2, third 1. The last row forbids 2 at its second class. If 1, then the second class must use 2 and the first 3, forcing the last row to be 213, forbidden at its third class. Thus there is no integral point on this face. This is a standard type of fractional Latin-square obstruction and is not counted for P. It does not preclude a different feasible face.
+
+## Route 2. Control the growth of incidences with future points
+
+**Proposition.** Fix any real α with 0 < α < 3 − 2√2. For all sufficiently large n, the full Rota conclusion holds when every hyperplane of the occurrence matroid has size at most n − 1 + αn. No representability assumption is required.
+
+Put b = floor(αn). Every proper flat F satisfies |F| − rank(F) ≤ b. Indeed extend a basis of F to an independent set of size n − 1, adding n − 1 − rank(F) new occurrences outside F. Its closure is a hyperplane containing both F and those new occurrences.
+
+The following slightly more flexible sufficient criterion proves the result. Before placing row t, let S be any independent partial column using one occurrence per earlier row. Let a_t bound the number of current row occurrences in cl(S). For t < n let b_t bound, for each future occurrence y outside cl(S), the number of current row occurrences in cl(S ∪ {y}). These are bounds over all such S and y. The flat hypothesis gives a_t ≤ b and b_t ≤ b, since S and y are outside the current row and the flats in question are proper. Under the hyperplane hypothesis a simpler implementation can just use b for all bounds.
+
+Choose an integer threshold L > 0 and 1 ≤ k ≤ L with n − a_t − L − k > 0 for every row. Put
+
+    μ = sum over t < n of b_t / (n − a_t − L − k).
+
+If n² (n μ / (L − k + 1))^k < 1, the desired placement exists.
+
+To prove this, process rows in order. An unplaced occurrence y is blocked at a column if it belongs to the closure of the current column. Stop with failure before a row if any unplaced occurrence is blocked at L or more columns. Initially no occurrence is blocked. Until failure, join the current row elements to columns where they are not blocked. At each column there are at most a_t missing edges, and at each element fewer than L. The graph has a perfect matching. Indeed a nonempty column subset of size at most n − a_t has enough neighbors by a single column, and a larger subset has all neighbors since n − a_t > L. Choose a uniform perfect matching, preserving independence.
+
+For any specified edge conditioned on fewer than k already prescribed disjoint matching edges of positive probability in this row, the probability of the edge is at most 1/(n − a_t − L − k). To check this, remove the prescribed pairs. In the remaining graph of order N on each side, a matching containing the specified edge can swap its endpoints with the endpoints of at least N − 1 − a_t − L other pairs and remain legal. Every resulting matching omitting the specified edge determines the unique inverse swap. Counting these images and the containing matchings proves the bound. Impossible specifications need no estimate.
+
+Fix a future occurrence y. For a given column at row t, a new blockage can occur only if the old column S did not span y and the matched occurrence x belongs to cl(S ∪ {y}). This follows by closure exchange, since S ∪ {x} is independent and spans y. Thus there are at most b_t choices. Conditional on the full history at the start of the row, new blockage at any prescribed j ≤ k distinct columns has probability at most
+
+    (b_t / (n − a_t − L − k))^j
+
+by the matching estimate and a union bound. Count no new blockages after failure or after y’s own row begins. For events prescribed across several rows, iterated conditioning multiplies these bounds. An occurrence can become blocked at a given column at most once.
+
+Let Z count all new blockages of y before its row or stopping, including the step triggering failure. Summing over k distinct row-column positions gives
+
+    E binom(Z,k) ≤ (n μ)^k / k!,
+
+by expansion of the kth power of the sum of their weights. Hence Pr(Z ≥ L) ≤ (n μ / (L − k + 1))^k. Failure requires one of at most n² occurrences to have this many blockages. The criterion leaves positive probability of finishing, proving the claimed return to n transversal bases.
+
+Finally take β = (1 − α)/2, L = floor(βn), k = ceil(C log n). With a_t = b_t = b, the ratio inside the kth power tends to
+
+    α / (β(1 − α − β)) = 4α / (1 − α)^2 < 1.
+
+Choose a fixed number strictly between this limit and one, then C large enough that n² times its kth power tends to zero. This proves the proposition.
+
+## Scope and remaining gap
+
+This permits girth three. For n ≥ 6 take the cycle matroid of the complete graph on four vertices plus n − 3 coloops, and extend freely in rank n to n² elements. Every proper flat has nullity at most three, because a newly added free element lies in no old proper flat and cannot participate in a dependent circuit of rank below n. The original n + 3 elements can be assigned in independent groups to n rows and each row filled to size n with the free additions. Thus the condition reaches beyond high girth. It does not subsume the paving theorem. Even n repeats of one basis give a large hyperplane, so the bound is far from necessary.
+
+The missing unrestricted step is to replace the worst flat loads by estimates along the actual placement. In particular many future copies can be blocked by a single occupied parallel class. The matching argument cannot treat this regime with the stated constants. The construction uses knowledge of the future row elements in its probability estimate and makes no universal claim for adaptive adversaries.

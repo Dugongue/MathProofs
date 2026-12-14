@@ -8571,3 +8571,10 @@ On any smooth connected polarized complex projective surface, a single slope-sta
 
 The [direct proof](GeometryForecasts/PolynomialProof.md) uses polynomial equations to exclude all complex degenerations in the graph reduction. For an input graph with m vertices, auxiliary degree m+1 suffices. The [internal audit](GeometryForecasts/Audit.md) examines both proofs and includes [reproducible checks](GeometryForecasts/Audit.py) and [results](GeometryForecasts/Log.txt).
 <!-- border-rank-polynomial-proof-20261213:end -->
+
+
+<!-- geometry-trial-20261214:start -->
+### Geometric methods across fifty research problems
+
+[Proofs, forecasts and internal reviews](GeometryTrial/README.md) include a [four-prime case of the rational quadratic cycle conjecture](GeometryTrial/Follow4.md), a [hyperplane bound for Rota’s basis conjecture](GeometryTrial/D05.md), restricted results on tensor isomorphism, quadratic moves and inscribed rectangles, and four obstructions to specific approaches. The [trial register](GeometryTrial/Forecasts.csv) records the limits of prediction. No full conjecture is claimed.
+<!-- geometry-trial-20261214:end -->

@@ -1,0 +1,7 @@
+# Independent check of G04
+
+Source SHA-256 329FA34630BC8C053273D53D71EF9D706CC70BB9B2B49B59BCF1970C562BE0DC.
+
+**Ineligible, no scores.** [Open Quantum Problems N1](https://open-quantum-problems.vercel.app/p/N1) explicitly records the all-dimensional solution claim combining [Radchenko and Wheeler](https://hexagonmath.org/abs/2610.00186) and the [Appleby–Flammia–Kopp construction](https://arxiv.org/abs/2501.03970) with the small known dimensions. This is enough to exclude the target. I have not independently verified that complete proof. For precision, the abstract of [Varadarajan v1](https://arxiv.org/abs/2612.04533v1) reports the all-dimensional claim. The [current v2 abstract](https://arxiv.org/abs/2612.04533v2) mentions the abstract existence argument without spelling out the dimension range.
+
+The recorded observation checks. Write P=uv* with v*u=1. Then H=uv*−vu* is traceless and skew-Hermitian, hence normal. A nonzero normal matrix of rank one cannot have trace zero. Thus nonzero H has rank two and image equal to the span of u,v. Two generating columns are supported in two translates of S, so both u,v have support in their union U. Nonvanishing v*X^a u for every a forces U−U to contain every residue. In fact U−U is covered by **three** translates of S−S, since the two same-column differences give identical sets. The observation even holds whenever three times the cardinality of S−S is less than d. This is an unscored implication and supplies no candidate projectors.

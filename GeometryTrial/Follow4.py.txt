@@ -1,0 +1,12 @@
+good prime 3 periods [6]
+good prime 5 periods [8]
+good prime 7 periods [6]
+good prime 11 periods [6, 10, 15]
+good prime 13 periods [6, 8, 12]
+good prime 17 periods [6, 8, 16]
+good prime 19 periods [6, 7, 9, 12, 18]
+survivors [(6, [2, 3, 5])]
+test 7 single 55 double 1449 targets 4 four hits 0
+full product at 7 221233
+test 11 single 109 double 5689 targets 3 four hits 3
+test 13 single 136 double 8829 targets 8 four hits 0

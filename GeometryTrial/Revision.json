@@ -1,0 +1,96 @@
+{
+  "frozen": "2026-12-14T00:57:31.478049-08:00",
+  "initialProgress": {
+    "A01": 1,
+    "A09": 0,
+    "D05": 1,
+    "D13": 1,
+    "G01": 0,
+    "G10": 1,
+    "N01": 1,
+    "N06": 1
+  },
+  "initialTranslation": [
+    "A01",
+    "A09",
+    "D05",
+    "D13",
+    "G01",
+    "G10",
+    "N01",
+    "N06"
+  ],
+  "initialFull": [],
+  "initialFullScope": [
+    "D05",
+    "N01",
+    "G10"
+  ],
+  "weights": [
+    15,
+    20,
+    20,
+    10,
+    12,
+    8,
+    8,
+    7
+  ],
+  "explanation": "Eight attempts, zero full solutions and all translated counting restricted translations. The largest normalized differences for progress were exception control (+13.3 percentage points), faithfulness (+8.9) and quantitative control and recovery (+6.7 each). Shift a few points toward these dimensions, preserve a construction premium, and leave full forecasts unchanged because all outcomes for that endpoint agree. For P and T mix prior percentages 65:35 with conservative rates 60% and 80%, below 6/8 and 8/8, then add the revised-minus-original fit difference in percentage points, rounding to nearest whole percent. One hand-chosen rule for four fresh tests, not a fitted model. Repairs count for the primary after-audit analysis. D05 initially fails; G01 required a narrower scope and earns no P.",
+  "files": {
+    "A01.md": "65fb22ca3e1c0b0817e7ae95fec6bffad01c4ab016dfd71bda467ad1c10f77b7",
+    "audit-A01.md": "1ce845ea5bbe5efb3a45a047844c9ce7ad0a6927b0d7599af8c15242b53840bf",
+    "A09.md": "e356fcda1ec74afb845f8b1da8e4a58d0d5a6864d570c5eebebb8f3df8b7d983",
+    "audit-A09.md": "9acec910d45209faf61f44302ba29ec245215d1829ef3ba6272626e64b2df894",
+    "D05.md": "c1c4b8b3e80597eeceeeb634a759f45898d043d4dc20b3767ba38b965c432307",
+    "audit-D05.md": "eb5809d69dd68d4d819d494c32b13a021d761fdc72d919d173c31f8726673c29",
+    "D13.md": "0b6798f1edeb28b105bcbf2f590779b04ee3710816faa817af27c8086bc69e75",
+    "audit-D13.md": "ed72826a77408d5b833c3dc63a8700a7cc6475a6395f7d48aebc6ed057b15361",
+    "G01.md": "e34c868993728e444e72e0bf65610669e40659d58072b3cc737c84d709232d1e",
+    "audit-G01.md": "e978841ae3fd9c6219135bfb745e36e61d76794823129d972d86bf412ded85f2",
+    "G10.md": "2d24253c3d14a32a6e04ea71089b9c9eacf6a11b01db2434a129c31c44d4055d",
+    "audit-G10.md": "bede50dc2da75fcad31417af79523b39e28351af1de3f7a200b14bc527df1f61",
+    "N01.md": "2e4bd82130c95008256b1096a733919f411173e853145fd7c8c914567bad9b1f",
+    "audit-N01.md": "94980bca82b12d2803764c987aefd7a99de1f31d1e5ccf35db321963070e9c1e",
+    "N06.md": "1952eb541e965eb426d1efdd261b3aae8774943626fbe0d1566b8ccd3be196c4",
+    "audit-N06.md": "2c3aa3ee7939f3173f510ff570f26ba77526ee8966d9070cc8207e4743ed310b"
+  },
+  "validation": [
+    {
+      "id": "A04",
+      "revisedFit": 69.2,
+      "forecasts": [
+        2,
+        40,
+        68
+      ]
+    },
+    {
+      "id": "D01",
+      "revisedFit": 80.0,
+      "forecasts": [
+        3,
+        38,
+        65
+      ]
+    },
+    {
+      "id": "N05",
+      "revisedFit": 58.8,
+      "forecasts": [
+        1,
+        33,
+        59
+      ]
+    },
+    {
+      "id": "G04",
+      "revisedFit": 68.2,
+      "forecasts": [
+        1,
+        36,
+        61
+      ]
+    }
+  ]
+}
