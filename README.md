@@ -8108,3 +8108,8 @@ Complete kernels detect Gieseker stability and semistability in codimension one.
 ### [ArithmeticInSectionRelations](ArithmeticInSectionRelations/Proof.md)
 A decidable relation on algebraic parameter pairs, defined by rational sections of a smooth hypersurface family, interprets arithmetic by primitive positive formulas. Its first-order theory is equivalent to true arithmetic. Written argument awaiting independent review.
 <!-- ArithmeticInSectionRelations:end -->
+
+<!-- StableBundlesOnSurfaces:start -->
+### [StableBundlesOnSurfaces](StableBundlesOnSurfaces/Proof.md)
+Every connected complex projective scheme occurs as an entire connected component consisting of slope-stable bundles on a simply connected complete intersection surface of Picard rank one with ample cotangent. A finite list of Simpson stacks can be carried to one surface. Written argument awaiting independent review.
+<!-- StableBundlesOnSurfaces:end -->
