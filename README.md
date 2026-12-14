@@ -8494,3 +8494,10 @@ Conditional on a stated truncated Vojta inequality and the logarithmic disk comp
 ### [ArithmeticHyperbolicityPersistence](ArithmeticHyperbolicityPersistence/Proof.md)
 A bounded-degree height inequality without an exceptional set implies finiteness of integral points over each finitely generated domain of characteristic zero. This yields conditional absolute arithmetic hyperbolicity for Kobayashi hyperbolic varieties over number fields. Written argument awaiting independent review.
 <!-- ArithmeticHyperbolicityPersistence:end -->
+
+
+<!-- vafa-witten-totals-20261213:start -->
+### Total Vafa–Witten counts and prescribed matrix kernels
+
+In every rank at least two, a family of simply connected surfaces realizes the projectivized kernel of a prescribed matrix as the entire fixed scheme at the first possible second Chern number. The total Behrend-weighted count is the signed kernel dimension, with either sign attainable in rank two. The virtual total is zero. A determinant test for virtual vanishing, an arithmetic refinement of the stable-bundle construction and a separate extremal coefficient calculation are included. The weighted complement at the prescribed stable-bundle charge remains open. Informal proofs pending independent verification. [Proofs](VafaWittenTotals/Proof.md)
+<!-- vafa-witten-totals-20261213:end -->
