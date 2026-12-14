@@ -7956,3 +7956,8 @@ A fixed-degree family encodes any given computably enumerable set by rational po
 
 Both are written proofs.
 <!-- zero-error-and-poset-homology:end -->
+
+<!-- FourExceptionalSets:start -->
+### [FourExceptionalSets](FourExceptionalSets/Proof.md)
+Testing equality of the algebraic, semi-abelian, entire-curve and punctured-disk exceptional sets reduces to smooth simply connected hypersurfaces of high degree. Every escaping subvariety satisfies a quantitative canonical volume bound. The common exceptional set can have any finitely presented fundamental group. Written argument awaiting independent review.
+<!-- FourExceptionalSets:end -->
