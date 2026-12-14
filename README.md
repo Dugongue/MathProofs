@@ -8131,3 +8131,8 @@ These are written proofs.
 
 [Written proof](IntegerProgrammingConsequences/ToricHomologyTypes.md) that squarefree divisor complexes of homogeneous toric rings of codimension at most $r$ have $2^{2^{\Theta(r^2)}}$ possible graded integral homology types. Every finite abelian group $A$ occurs in one degree at codimension $O(\sqrt{\log\log(4|A|)})$.
 <!-- toric-homology-types:end -->
+
+<!-- DiskChainSeparation:start -->
+### [DiskChainSeparation](DiskChainSeparation/Proof.md)
+On a smooth taut affine hypersurface two points approach one another exponentially in the Kobayashi distance while the cost using any fixed number of disks diverges. The number of disks needed is determined up to constant factors. Written argument awaiting independent review.
+<!-- DiskChainSeparation:end -->
