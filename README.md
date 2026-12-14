@@ -8037,3 +8037,8 @@ These are written proofs. The lattice algorithms use geometric estimates from Le
 
 [Written proof](IntegerProgrammingConsequences/SharpFlatTori.md) of the order $\sqrt n$ worst-case distortion of Euclidean lattice quotients. The upper bound uses a randomized lift of Haar measure, Gaussian smoothing and the slicing theorem. It matches the lower bound of Khot and Naor.
 <!-- sharp-flat-tori:end -->
+
+<!-- CompleteKernelStability:start -->
+### [CompleteKernelStability](CompleteKernelStability/Proof.md)
+For any slope-stable torsion-free sheaf on a smooth polarized projective variety of dimension at least two in characteristic zero, the complete evaluation kernel after high twist is slope-stable. The proof uses slope gaps and the second coefficient of a section bound. Written argument awaiting independent review.
+<!-- CompleteKernelStability:end -->
