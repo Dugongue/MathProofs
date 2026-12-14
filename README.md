@@ -8018,3 +8018,15 @@ On any fixed integral projective base of dimension at least two over algebraical
 ### [AllDimensionConfinement](AllDimensionConfinement/Proof.md)
 A single smooth hypersurface controls holomorphic disks and preserves classical families of maps from any chosen birationally bounded class in all degrees, including nonreduced parameters. A separate numerical criterion applies regardless of source dimension or covering degree. Written argument awaiting independent review.
 <!-- AllDimensionConfinement:end -->
+
+
+<!-- density-sampling-and-characteristic:start -->
+### Lattice algorithms, reconstruction and characteristic dependence
+
+- [Deterministic dense sublattice search](IntegerProgrammingConsequences/DeterministicDenseSublattice.md) achieves a constant factor for minimum normalized determinant over all positive ranks in single-exponential time.
+- [Constructive subspace flatness](IntegerProgrammingConsequences/ConstructiveFlatness.md) finds a nested family of projections witnessing the logarithmic bound by a randomized algorithm.
+- [Prony reconstruction](IntegerProgrammingConsequences/ConvexProny.md) recovers finite-rank signals from convex sampling windows under a sharp covering-radius condition.
+- [Characteristic dependence](IntegerProgrammingConsequences/CharacteristicProfiles.md) prescribes a polynomial-space function of the field characteristic on a bounded prime range as one multigraded Betti number.
+
+These are written proofs. The lattice algorithms use geometric estimates from Letwin–Reis–Rothvoss.
+<!-- density-sampling-and-characteristic:end -->
