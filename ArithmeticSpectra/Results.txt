@@ -1,0 +1,18 @@
+Periodic/Check.py
+All three charts verified on 11 residue rings.
+24 local zeta expansions agree through degree 12.
+Spectral/Check.py
+p = 7 g = 1 signed traces = [4, 2, -20, -94, -236] middle coefficient = -4
+p = 11 g = 3 signed traces = [0, 0, -132, 0] middle coefficient = 44
+p = 23 g = 3 signed traces = [0, 0, -552] middle coefficient = 184
+Spectral checks passed.
+Tensor/Check.py
+Trace coefficients checked 266304
+Disjoint diagonal terms recovered 216
+CheckJoint.py
+p = 11 degree-three affine counts [1199, 1463]
+p = 23 degree-three affine counts [11615, 12719]
+p = 37 degree-three affine counts [49987, 51319]
+Prime class 1 initial vertices [37, 53, 109, 137, 149] sign patterns 32 last prime needed 9629
+Prime class 3 initial vertices [11, 23, 67, 79, 107] sign patterns 32 last prime needed 5443
+Cover and linking checks passed.

@@ -8592,3 +8592,10 @@ The [direct proof](GeometryForecasts/PolynomialProof.md) uses polynomial equatio
 
 [Proofs and finite certificates](QuadraticCycleRestrictions/README.md) bound rational periods of x²+c by three whenever the reduced denominator of c is not divisible by 64 or has at most ten distinct prime divisors. The [dyadic argument by hand](QuadraticCycleRestrictions/Dyadic/HandProof.md) uses Hilbert reciprocity. A [hypothetical six-cycle](QuadraticCycleRestrictions/Six/Proof.md) requires twelve multiplicatively independent pair sums and at least thirteen denominator primes. The unrestricted conjecture remains open here.
 <!-- quadratic-cycle-restrictions-20261214:end -->
+
+
+<!-- arithmetic-spectra-20261214:start -->
+### Arithmetic spectra, tensor witnesses and integral solvability
+
+[Proofs and tests](ArithmeticSpectra/README.md) give a smooth affine family with naturally identical finite-ring point functors and constant zeta function but halting-complete integral solvability. The [joint construction](ArithmeticSpectra/Joint.md) prescribes finite-field spectra while fixing the minimum solution-field degree. Further results recover [quadratic residue signs](ArithmeticSpectra/Linking.md) and give a [two-error cost bound](ArithmeticSpectra/Tensor/Tensor.md) for number-field multiplication, with the extension to sums conditional on a preprint.
+<!-- arithmetic-spectra-20261214:end -->
