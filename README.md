@@ -7946,3 +7946,13 @@ A fixed-degree family encodes any given computably enumerable set by rational po
 
 [Written proof](IntegerProgrammingConsequences/MixedProjectionVolume.md) of perfect uniform sampling and relative volume estimation for projected mixed-integer regions. The exponential dependence involves only integer and observed real dimensions. Overlapping regions with the same label count once.
 <!-- mixed-projection-volume:end -->
+
+
+<!-- zero-error-and-poset-homology:start -->
+### Zero-error search and the complexity of homology
+
+- [Zero-error integer programming](IntegerProgrammingConsequences/LasVegasIntegerProgramming.md) derives expected single-exponential time from the successful-run analysis of the Letwin–Reis–Rothvoss Gaussian-fiber algorithm.
+- [Polynomial space in a pair of spheres](IntegerProgrammingConsequences/PolynomialSpaceTopology.md) proves a homotopy dichotomy for finite posets, PSPACE-completeness of detecting fixed-prime torsion, and an all-fields result for single toric Betti numbers.
+
+Both are written proofs.
+<!-- zero-error-and-poset-homology:end -->
