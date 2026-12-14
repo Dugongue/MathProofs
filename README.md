@@ -8220,3 +8220,10 @@ As rank varies on a fixed surface, semistable bundle stacks can have unbounded g
 
 [Nearly square-root vertex bounds](IntegerProgrammingConsequences/UniversalFlagCompression.md) gives a polynomial-time conversion of every presentation complex of size $L$ into a homotopy-equivalent flag complex of dimension at most two on $L^{1/2+o(1)}$ vertices, including sharp leading exponents for first homology torsion and finite solvable group complexity. This is a written proof.
 <!-- presentation-compression-flag-complexes:end -->
+
+
+<!-- universal-lattice-rounding-lists:start -->
+### Deterministic coarsening and unbiased rounding
+
+[Universal rounding lists](IntegerProgrammingConsequences/StableCoarsening.md) constructs a nearly stable sublattice and a singly exponential list independent of the choice of log-concave reference law. It also gives computable rational weights for simultaneous hard support and subgaussian guarantees. This is a written proof.
+<!-- universal-lattice-rounding-lists:end -->
