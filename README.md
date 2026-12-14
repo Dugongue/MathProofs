@@ -8467,3 +8467,10 @@ On a fixed simply connected surface a chain made from two fixed bundle diagrams 
 ### [LogarithmicLangDirection](LogarithmicLangDirection/Proof.md)
 For an irreducible complex quasi-projective variety, one point isolated in its Kobayashi zero class forces logarithmic general type. A logarithmic volume estimate extends recent compact disk comparisons to obtain the hyperbolicity-to-bigness implication in the logarithmic Lang conjecture. The argument uses recent analytic preprints. Written argument awaiting independent review.
 <!-- LogarithmicLangDirection:end -->
+
+
+<!-- finite-target-quadratic-gh:start -->
+### Finite-dimensional quadratic distortion
+
+[A finite Euclidean target](IntegerProgrammingConsequences/FiniteQuadraticGH.md) achieves $O(n^2)$ distortion on the Gromov–Hausdorff space of all metrics with at most $n$ points and no diameter restriction. The target dimension is $\exp(O(n^2\log(2n)))$. This is a written proof.
+<!-- finite-target-quadratic-gh:end -->
