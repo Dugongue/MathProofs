@@ -8474,3 +8474,8 @@ For an irreducible complex quasi-projective variety, one point isolated in its K
 
 [A finite Euclidean target](IntegerProgrammingConsequences/FiniteQuadraticGH.md) achieves $O(n^2)$ distortion on the Gromov–Hausdorff space of all metrics with at most $n$ points and no diameter restriction. The target dimension is $\exp(O(n^2\log(2n)))$. This is a written proof.
 <!-- finite-target-quadratic-gh:end -->
+
+<!-- AlgebraicNumberPencil:start -->
+### [AlgebraicNumberPencil](AlgebraicNumberPencil/Proof.md)
+A fixed pencil of bundle maps on one simply connected surface detects precisely the algebraic numbers through iterated self-extensions of one stable bundle. The construction also realizes computably enumerable unions of integral polynomial zero sets. Written argument awaiting independent review.
+<!-- AlgebraicNumberPencil:end -->
