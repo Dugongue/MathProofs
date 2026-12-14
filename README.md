@@ -8778,3 +8778,10 @@ The [guide](RealHierarchyAndGeometry/README.md) links proposed proofs on [closed
 
 [Arithmetic observations for the Engine](EngineArithmetic/README.md) gives decision rules and a runnable implementation for recurrence tests, rational unit sums, polynomial equations over prime fields, noisy jets and optimal questions about hidden integers. The [source guide](EngineArithmetic/Proofs.md) locates the 41 statements in the arithmetic release of Alpöge, an anonymous collaborator and Claude. The mathematical extensions are written proofs, with the observation and jet results identified separately as Lean theorems. The general subspace and Skolem consequences use external results. The executable cases have independent proofs and explicit scope limits.
 <!-- ed14mengineproofs:end -->
+
+
+<!-- problemobjectapplications:start -->
+### Problem attributes, proof search and limits of averaging
+
+[Written proofs and executable checks](ProblemObjectApplications/README.md) address proper hat guessing on books, indicated domination on projective planes, finite determination of apolar lengths and power gaps in numerical semigroups. The six-page two-spine value is eight, contradicting Zhai's Conjecture 9.1. The limiting values for three, four and five spines are 42, 305 and 3439. A matrix game distinguishes a counting obstruction from a limitation of the method. The arithmetic formulas use integer powers and floor division with unrestricted intermediate sizes. These arguments are provided for independent review.
+<!-- problemobjectapplications:end -->
