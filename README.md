@@ -8242,3 +8242,8 @@ These are written proofs.
 ### [InstantonWordProblem](InstantonWordProblem/Proof.md)
 In one fixed compact instanton component the null-homotopy problem for words in a fixed list of loops can have any chosen computably enumerable degree. With algebraic input surfaces and bundles, simple connectivity of the compact component is undecidable. Written argument awaiting independent review.
 <!-- InstantonWordProblem:end -->
+
+<!-- FrobeniusQuartic:start -->
+### [FrobeniusQuartic](FrobeniusQuartic/Proof.md)
+An explicit plane quartic over a one-variable function field detects Frobenius orbits. Adding the section relation to an algebraically closed field gives a decidable theory in characteristic zero and the degree of true arithmetic in every odd characteristic. Written argument awaiting independent review.
+<!-- FrobeniusQuartic:end -->
