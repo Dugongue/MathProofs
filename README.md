@@ -8424,3 +8424,10 @@ In every positive characteristic a unary plane quartic section test with a trans
 
 [The full Gaussian posterior](IntegerProgrammingConsequences/TensorPosterior.md) gives an exponential coupling estimate and a sharp normalized squared transport error of order $m^{-1/2}$ in the worst case for a fixed unstable lattice under tensor powers. The comparison extends to changes of prior and additional information with a relative entropy cost. This is a written proof.
 <!-- posterior-gaussian-tensor-lattices:end -->
+
+
+<!-- quadratic-gh-few-distances:start -->
+### A bound independent of cardinality for spaces with few distances
+
+[Quadratic Hilbert distortion](IntegerProgrammingConsequences/QuadraticGH.md) gives distortion $O(m)$ for the Gromov–Hausdorff space of all finite metrics with at most $m$ distinct positive distances. On spaces of at most $n$ points this improves the upper bound to $O(n^2)$. This is a written proof.
+<!-- quadratic-gh-few-distances:end -->
