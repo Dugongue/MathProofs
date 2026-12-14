@@ -8462,3 +8462,8 @@ A stable bundle has classical moduli algebra C[x,y]/(x²,y³) yet testing whethe
 ### [UndecidableBundleRestriction](UndecidableBundleRestriction/Proof.md)
 On a fixed simply connected surface a chain made from two fixed bundle diagrams encodes an undecidable restriction problem for ordinary morphisms to iterated self-extensions of one stable bundle. Witness ranks admit no computable bound. Written argument awaiting independent review.
 <!-- UndecidableBundleRestriction:end -->
+
+<!-- LogarithmicLangDirection:start -->
+### [LogarithmicLangDirection](LogarithmicLangDirection/Proof.md)
+For an irreducible complex quasi-projective variety, one point isolated in its Kobayashi zero class forces logarithmic general type. A logarithmic volume estimate extends recent compact disk comparisons to obtain the hyperbolicity-to-bigness implication in the logarithmic Lang conjecture. The argument uses recent analytic preprints. Written argument awaiting independent review.
+<!-- LogarithmicLangDirection:end -->
