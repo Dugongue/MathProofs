@@ -8030,3 +8030,10 @@ A single smooth hypersurface controls holomorphic disks and preserves classical 
 
 These are written proofs. The lattice algorithms use geometric estimates from Letwin–Reis–Rothvoss.
 <!-- density-sampling-and-characteristic:end -->
+
+
+<!-- sharp-flat-tori:start -->
+### Sharp Hilbert distortion of flat tori
+
+[Written proof](IntegerProgrammingConsequences/SharpFlatTori.md) of the order $\sqrt n$ worst-case distortion of Euclidean lattice quotients. The upper bound uses a randomized lift of Haar measure, Gaussian smoothing and the slicing theorem. It matches the lower bound of Khot and Naor.
+<!-- sharp-flat-tori:end -->
