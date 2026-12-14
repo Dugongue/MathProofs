@@ -8722,3 +8722,10 @@ In the related [tensor power reductions](RealBorderRankAndCatalysts/Powers.md), 
 
 [Guide and checks](AtlasReturns/README.md) for [rational functions](AtlasReturns/field/Proof.md), [Shannon capacity](AtlasReturns/capacity/Proof.md), [conditional braid image bounds](AtlasReturns/pivotal/Proof.md) and [Kreisel's conjecture](AtlasReturns/proofs/Proof.md). All four general questions remain unresolved here.
 <!-- atlas-returns-20261214:end -->
+
+
+<!-- borderrankextensions:start -->
+### Border rank, defining equations and additive approximation
+
+[Written proofs for independent review](BorderRankExtensions/README.md) give a lower bound of $2^{\sqrt r/3-O(1)}$ on the degree needed to separate an explicit tensor from the border-rank-at-most-$r$ locus in cubic format. An affine-linear section construction preserves arbitrary affine schemes, including multiplicities. A separate reduction gives NP-hardness for every fixed additive approximation error. Further notes treat projective feasibility, local fields, positive powers and quantum separability. The exact rank undecidability application uses the cited Bhargava–Burungale preprint.
+<!-- borderrankextensions:end -->
