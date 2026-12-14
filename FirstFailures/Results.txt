@@ -1,0 +1,5 @@
+Q6: 729 weights, first failure at 2, complement equal to original, binary distance 3.
+Rounding: 278783 remainder and residue triples, all four cover intersections.
+Cuboid budgets: 9801 choices with m >= 2, and replication maxima through n=200.
+Sharp simplices: determinant and half-sum through dimension 49.
+Binary 4-simplices: 4368 subsets, nonsingular counts by index {1: 2672, 2: 320, 3: 16}

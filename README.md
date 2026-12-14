@@ -8708,3 +8708,10 @@ In the related [tensor power reductions](RealBorderRankAndCatalysts/Powers.md), 
 
 [Guide to the results](GeometricStrategies/README.md) with [overlapping observations](GeometricStrategies/solve/Proof.md), [uniform tensor motions](GeometricStrategies/transfer/Proof.md), [dense parameterized algorithms](GeometricStrategies/transfer/Decision.md), [strategies with bounded table rank](GeometricStrategies/Joint.md), [rational catalysts](GeometricStrategies/arithmetic/Proof.md) and [finite-state synthesis](GeometricStrategies/root/Proof.md).
 <!-- geometric-strategies-20261214:end -->
+
+
+<!-- first-failures-20261214:start -->
+### Complementary obstructions to integral packing
+
+[Proof and scope](FirstFailures/Proof.md) gives a half-rank test for ideal clutters, an improved replication bound, a cuboid test and a sharp integer decomposition test for lattice polytopes. [Exact checks](FirstFailures/Check.py) accompany the proofs. The full Conforti–Cornuéjols conjecture remains open here.
+<!-- first-failures-20261214:end -->
