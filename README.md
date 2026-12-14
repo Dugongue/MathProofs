@@ -8213,3 +8213,10 @@ As rank varies on a fixed surface, semistable bundle stacks can have unbounded g
 
 [Convex order and lattice stability](IntegerProgrammingConsequences/ConvexOrderRounding.md) gives a single unbiased law controlling every convex cost, at a scale determined up to constants by the dual sublattices. The paper also proves a joint signing comparison and combines hard support constraints with Gaussian comparison. These are written proofs.
 <!-- convex-order-characterization-lattice:end -->
+
+
+<!-- presentation-compression-flag-complexes:start -->
+### Compressing arbitrary group presentations
+
+[Nearly square-root vertex bounds](IntegerProgrammingConsequences/UniversalFlagCompression.md) gives a polynomial-time conversion of every presentation complex of size $L$ into a homotopy-equivalent flag complex of dimension at most two on $L^{1/2+o(1)}$ vertices, including sharp leading exponents for first homology torsion and finite solvable group complexity. This is a written proof.
+<!-- presentation-compression-flag-complexes:end -->
