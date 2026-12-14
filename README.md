@@ -8124,3 +8124,10 @@ Every connected complex projective scheme occurs as an entire connected componen
 
 These are written proofs.
 <!-- symmetric-tori-flag-types-gaussian:end -->
+
+
+<!-- toric-homology-types:start -->
+### Integral homology in toric fibers
+
+[Written proof](IntegerProgrammingConsequences/ToricHomologyTypes.md) that squarefree divisor complexes of homogeneous toric rings of codimension at most $r$ have $2^{2^{\Theta(r^2)}}$ possible graded integral homology types. Every finite abelian group $A$ occurs in one degree at codimension $O(\sqrt{\log\log(4|A|)})$.
+<!-- toric-homology-types:end -->
