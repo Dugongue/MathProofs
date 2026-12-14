@@ -8268,3 +8268,8 @@ These are written proofs.
 ### [KobayashiMetricBoundary](KobayashiMetricBoundary/Proof.md)
 The metric quotient of any connected smooth projective variety by zero Kobayashi distance occurs isometrically as the full completion boundary of a taut smooth affine variety. Written argument awaiting independent review.
 <!-- KobayashiMetricBoundary:end -->
+
+<!-- RelativeBundleComponents:start -->
+### [RelativeBundleComponents](RelativeBundleComponents/Proof.md)
+Every projective morphism over affine space occurs locally as an open and closed family of stable bundle moduli for a linear system of surfaces in one smooth threefold with ample cotangent. Nonflat families and relative nilpotents are included. Written argument awaiting independent review.
+<!-- RelativeBundleComponents:end -->
