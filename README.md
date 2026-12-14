@@ -8314,3 +8314,10 @@ Every finitely presented group occurs as the fundamental group of the Kobayashi 
 
 [The toric Betti entropy curve](IntegerProgrammingConsequences/ToricBettiEntropy.md) determines the leading logarithmic asymptotics uniformly over syzygy orders. [Tensor power theta series](IntegerProgrammingConsequences/TensorTheta.md) gives a Gaussian transition with its first correction and a theta criterion for semistability using the Chen–Yuan tensor theorem. These are written proofs.
 <!-- entropy-and-normal-transition:end -->
+
+
+<!-- sharp-hilbert-distortion-finite-orbits:start -->
+### Sharp distortion under finite symmetries
+
+[Finite isometry group quotients](IntegerProgrammingConsequences/FiniteOrbitDistortion.md) proves $c_2(X/G)\le C\sqrt{\log(2|G|)}\,c_2(X)$ for every finite isometric action. Cyclic coordinate shifts attain this order for every group size. The bound applies to optimal quadratic matching of unordered tuples in Hilbert space. Together with [regular representation quotients](IntegerProgrammingConsequences/RegularOrbits.md), it also gives sharp distortion for the real regular representation of each finite abelian group. These are written proofs.
+<!-- sharp-hilbert-distortion-finite-orbits:end -->
