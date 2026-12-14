@@ -8662,3 +8662,10 @@ The [direct proof](GeometryForecasts/PolynomialProof.md) uses polynomial equatio
 
 [Guide and scope](AtlasDiscrete/README.md) includes [fixed-rank transversal enumeration under SETH](AtlasDiscrete/trans/Proof.md), [P-matrix complementarity on unweighted graphs](AtlasDiscrete/lcp/Proof.md), [packing obstruction bounds](AtlasDiscrete/pack/Proof.md) and [a conditional edge reconstruction bound](AtlasDiscrete/edge/Proof.md). These are partial results on four ProofAtlas problems.
 <!-- atlas-discrete-20261214:end -->
+
+
+<!-- complementarity-search-20261214:start -->
+### Complementarity search and hardness of estimating the handicap
+
+[Guide and scope](ComplementaritySearch/README.md) covers [scalar elimination](ComplementaritySearch/root/Proof.md), [coupled blocks](ComplementaritySearch/graph/Proof.md), [parametric paths](ComplementaritySearch/path/Proof.md), [handicap inapproximability](ComplementaritySearch/metric/Proof.md) and [hardness for the logarithm](ComplementaritySearch/metric/Logarithms.md). The general P-matrix search problem remains open.
+<!-- complementarity-search-20261214:end -->

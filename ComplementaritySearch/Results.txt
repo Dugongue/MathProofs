@@ -1,0 +1,19 @@
+root/Check.py
+729 scalar tests: {'child': 270, 'sign': 102, 'solution': 357}
+100 rank changes, 800 determinant ratios and 100 scalar solves passed.
+
+metric/Check.py
+75 graphs and 4096 paired chain configurations passed.
+680 odd-cycle restrictions and 87380 attenuation patterns passed.
+Cyclic scaling and root determinants passed.
+Row interpolation checks passed.
+250000 triangular cut masks and six-stage products passed.
+
+graph/Check.py
+1168 positive principal determinants including empty masks.
+1022 branch words at lengths 1 to 9 realized by exact shooting. Distinct slopes at each length.
+
+path/Check.py
+Tournaments, 448 partial couplings and 896 signed unit tests passed.
+744 basis intervals and slope signs checked.
+All 128 masks of an exceptional block checked.
