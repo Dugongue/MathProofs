@@ -8326,3 +8326,8 @@ Every finitely presented group occurs as the fundamental group of the Kobayashi 
 ### [MovingEinsteinInstantons](MovingEinsteinInstantons/Proof.md)
 A component of the parametrized instanton space over a ball of negative Einstein metrics can project by any prescribed Morse function with distinct critical values, and can approximate any smooth map to the ball. The metric family can be arbitrarily close to constant. Written argument awaiting independent review.
 <!-- MovingEinsteinInstantons:end -->
+
+<!-- PolyhedraAtInfinity:start -->
+### [PolyhedraAtInfinity](PolyhedraAtInfinity/Proof.md)
+Every finite connected polyhedron occurs as a Lipschitz retract of the Kobayashi completion boundary of a taut smooth affine hypersurface of arbitrarily high connectivity over the rationals. Written argument awaiting independent review.
+<!-- PolyhedraAtInfinity:end -->
