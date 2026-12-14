@@ -8729,3 +8729,10 @@ In the related [tensor power reductions](RealBorderRankAndCatalysts/Powers.md), 
 
 [Written proofs for independent review](BorderRankExtensions/README.md) give a lower bound of $2^{\sqrt r/3-O(1)}$ on the degree needed to separate an explicit tensor from the border-rank-at-most-$r$ locus in cubic format. An affine-linear section construction preserves arbitrary affine schemes, including multiplicities. A separate reduction gives NP-hardness for every fixed additive approximation error. Further notes treat projective feasibility, local fields, positive powers and quantum separability. The exact rank undecidability application uses the cited Bhargava–Burungale preprint.
 <!-- borderrankextensions:end -->
+
+
+<!-- capacity-walks-norms-20261214:start -->
+### Shannon capacity, greedy walks and tensor norms
+
+[Questions and scope](CapacityWalksAndNorms/README.md) with proposed proofs on [initial graph powers](CapacityWalksAndNorms/codes/Proof.md), [greedy edge cover](CapacityWalksAndNorms/discrete/Proof.md), [return probabilities](CapacityWalksAndNorms/discrete/Return.md), [entrywise rank-one approximation](CapacityWalksAndNorms/matrix/Proof.md) and [tensor norms and nuclear ranks](CapacityWalksAndNorms/quant/Proof.md).
+<!-- capacity-walks-norms-20261214:end -->

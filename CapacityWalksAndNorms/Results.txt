@@ -1,0 +1,26 @@
+codes/Check.py
+Prime-power indicators and fitting matrix ranks: 7
+Integer projections, subspace ranks and deletion tests: 150
+Elementary partition and possible zero patterns: 36675
+Square of five-cycle joined to 11 independent vertices: 121
+
+discrete/Check.py
+Parity clock K 2 0
+Parity clock K 4 3/2
+Parity clock K 6 15/4
+Circuit formula, vertices/edges 3 3 0
+Circuit formula, vertices/edges 5 10 19/81
+Circuit formula, vertices/edges 5 6 2/3
+Circuit formula, vertices/edges 6 8 1/3
+
+matrix/Check.py
+Tilted vector moments through degree four: 125 directions
+Quartic slack and clique thresholds: 168 cases
+Exact centered Gram matrices: 4 finite incidence models
+Scalar loss decompositions: 486 cases
+
+quant/Check.py
+Fourier matrix entries 21840
+Cubic polarization and squared rational scale passed
+Half-filled Slater projections 64
+Four-vertex graph maxima 64
