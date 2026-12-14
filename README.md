@@ -8297,3 +8297,8 @@ Every connected closed smooth manifold occurs up to diffeomorphism as a compact 
 ### [UniversalFrobeniusQuartic](UniversalFrobeniusQuartic/Proof.md)
 One integral plane quartic with explicit parameter guards detects forward Frobenius reachability over every field of positive characteristic, including characteristic two. This yields a uniform interpretation of arithmetic when the algebraic part of the field is infinite. Written argument awaiting independent review.
 <!-- UniversalFrobeniusQuartic:end -->
+
+<!-- KobayashiFibers:start -->
+### [KobayashiFibers](KobayashiFibers/Proof.md)
+A prescribed map to a compact hyperbolic manifold separates zero classes in a hypersurface containing its source. This realizes hyperbolic projective manifolds as metric boundaries of highly connected affine hypersurfaces up to bi-Lipschitz equivalence. Written argument awaiting independent review.
+<!-- KobayashiFibers:end -->
