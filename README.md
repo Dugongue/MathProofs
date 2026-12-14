@@ -8557,3 +8557,10 @@ On any smooth connected polarized complex projective surface, a single slope-sta
 
 [Research proofs and executable checks](TensorPrices/README.md) relate the least degree of a solution field to the minimum dimensions of a reusable auxiliary tensor. Includes joint constraints, finite étale algebras, point counts on curves and a sparse tensor compiler. The Euclidean price, arithmetic lift and specified period applications identify their preprint assumptions separately.
 <!-- exact-tensor-catalysts-20261213:end -->
+
+
+<!-- geometry-forecast-tests-20261213:start -->
+### Border-rank hardness, online bases and rational points
+
+[Research proofs, forecasts and checks](GeometryForecasts/README.md) include a proposed NP-hardness proof for complex tensor border rank, quantitative and finite-characteristic extensions, and results for cactus rank. Partial results cover online basis placement in ranks fourteen and sixteen and rational points near lines at several places. The original forecasts and remaining gaps are included.
+<!-- geometry-forecast-tests-20261213:end -->
