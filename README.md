@@ -8736,3 +8736,10 @@ In the related [tensor power reductions](RealBorderRankAndCatalysts/Powers.md), 
 
 [Questions and scope](CapacityWalksAndNorms/README.md) with proposed proofs on [initial graph powers](CapacityWalksAndNorms/codes/Proof.md), [greedy edge cover](CapacityWalksAndNorms/discrete/Proof.md), [return probabilities](CapacityWalksAndNorms/discrete/Return.md), [entrywise rank-one approximation](CapacityWalksAndNorms/matrix/Proof.md) and [tensor norms and nuclear ranks](CapacityWalksAndNorms/quant/Proof.md).
 <!-- capacity-walks-norms-20261214:end -->
+
+
+<!-- observationcoverage:start -->
+### When a finite list of observations suffices
+
+[Lean proof](ObservationCoverage/Mathproof/EngineCoverage.lean) with Lean 4.33.0. For an arbitrary set of possible inputs and a nonempty output type, there is a uniform finite decision tree precisely when each class of indistinguishable inputs admits a common valid answer, assuming a finite list of binary questions. A separate theorem characterizes every feasible worst-case branch budget with natural-number question prices.
+<!-- observationcoverage:end -->
