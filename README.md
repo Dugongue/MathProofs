@@ -8252,3 +8252,14 @@ An explicit plane quartic over a one-variable function field detects Frobenius o
 ### [AffineHyperbolicityReduction](AffineHyperbolicityReduction/Proof.md)
 Brody, Kobayashi and Borel hyperbolicity and tautness of smooth affine varieties reduce to the same questions on highly connected affine hypersurfaces with smooth projective closure and smooth infinity. Written argument awaiting independent review.
 <!-- AffineHyperbolicityReduction:end -->
+
+
+<!-- theta-sums-flag-torsion-and-modular-generators:start -->
+### Theta sums, torsion and modular word metrics
+
+- [Theta sums at every scale](IntegerProgrammingConsequences/LatticeTheta.md) gives deterministic relative approximation in single-exponential time for linearly many bits and an exact discrete Gaussian sampler.
+- [Flag torsion in each degree](IntegerProgrammingConsequences/FlagTorsionDegree.md) determines the leading exponent in the logarithm of the maximum order of a torsion element in each fixed positive degree.
+- [Powers of a cycle](IntegerProgrammingConsequences/ModularCayleyDistortion.md) determines worst-case distortion for every generator count with absolute constants uniform over all moduli.
+
+These are written proofs.
+<!-- theta-sums-flag-torsion-and-modular-generators:end -->
