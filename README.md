@@ -8141,3 +8141,8 @@ On a smooth taut affine hypersurface two points approach one another exponential
 ### [PointCategoriesOnSurfaces](PointCategoriesOnSurfaces/Proof.md)
 A single smooth simply connected surface with ample cotangent carries the entire finite-length category of a prescribed projective scheme as semistable bundles. All point Quot schemes occur as open and closed loci of stable pairs on that surface. Written argument awaiting independent review.
 <!-- PointCategoriesOnSurfaces:end -->
+
+<!-- UnarySectionArithmetic:start -->
+### [UnarySectionArithmetic](UnarySectionArithmetic/Proof.md)
+Adding one rational section predicate to the complex field interprets arithmetic without parameters. This construction uses one transcendental coefficient and excludes all algebraic inputs from the predicate. Written argument awaiting independent review.
+<!-- UnarySectionArithmetic:end -->
