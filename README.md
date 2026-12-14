@@ -8550,3 +8550,10 @@ On any smooth connected polarized complex projective surface, a single slope-sta
 
 [Proofs and exact integer checks](TensorCoefficientBounds/README.md) give a computer-assisted interval of 2.897090124173 to 2.897696 for the limiting generic border subrank divided by the square root of the side length in the three-factor equal format. Includes a finite correction, sharp inequalities for restricted families and an obstruction to the path relaxation. The exact constant remains open in this analysis. Research proofs for independent review.
 <!-- tensor-coefficient-bounds-20261213:end -->
+
+
+<!-- exact-tensor-catalysts-20261213:start -->
+### Exact tensor witnesses, catalysts and Euclidean costs
+
+[Research proofs and executable checks](TensorPrices/README.md) relate the least degree of a solution field to the minimum dimensions of a reusable auxiliary tensor. Includes joint constraints, finite étale algebras, point counts on curves and a sparse tensor compiler. The Euclidean price, arithmetic lift and specified period applications identify their preprint assumptions separately.
+<!-- exact-tensor-catalysts-20261213:end -->
