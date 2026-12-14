@@ -8395,3 +8395,10 @@ Every finite-dimensional associative algebra presented over the rationals has it
 
 These are written proofs.
 <!-- empty-lattice-faces-toric-types-tensor-coding:end -->
+
+
+<!-- gromov-wasserstein-arbitrary-masses:start -->
+### Arbitrary atom masses in metric measure spaces
+
+[Hilbert embeddings for finitely supported metric measure spaces](IntegerProgrammingConsequences/AtomicGromovWasserstein.md) gives finite distortion for each support bound in Gromov–Wasserstein and Gromov–Prokhorov distance. Even two-point spaces of bounded diameter preclude a finite-dimensional target. This is a written proof.
+<!-- gromov-wasserstein-arbitrary-masses:end -->
