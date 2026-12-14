@@ -7922,3 +7922,10 @@ For connected simple cubic graphs the general trilinear complete intersections a
 
 [Written proof](IntegerProgrammingConsequences/ToricSyzygies.md) of PSPACE-completeness over the rationals even in logarithmic codimension with all factorizations supplied, and an encoding of the number of satisfying assignments over every field. Fixed-order queries in this regime have randomized polynomial time using Letwin–Reis–Rothvoss.
 <!-- toric-betti-complexity:end -->
+
+
+<!-- exact-lattice-gibbs:start -->
+### Exact lattice Gaussian sampling at every width
+
+[Written proof](IntegerProgrammingConsequences/ExactLatticeGibbs.md) of full-support sampling for rational bases, rational centers and positive rational squared widths in expected single-exponential time. The proof uses Letwin–Reis–Rothvoss and deterministic Euclidean closest vector.
+<!-- exact-lattice-gibbs:end -->
