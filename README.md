@@ -8042,3 +8042,8 @@ These are written proofs. The lattice algorithms use geometric estimates from Le
 ### [CompleteKernelStability](CompleteKernelStability/Proof.md)
 For any slope-stable torsion-free sheaf on a smooth polarized projective variety of dimension at least two in characteristic zero, the complete evaluation kernel after high twist is slope-stable. The proof uses slope gaps and the second coefficient of a section bound. Written argument awaiting independent review.
 <!-- CompleteKernelStability:end -->
+
+<!-- StableBundleComponents:start -->
+### [StableBundleComponents](StableBundleComponents/Proof.md)
+Using CompleteKernelStability, every complex projective scheme occurs as a union of connected components consisting entirely of slope-stable vector bundles. The same smooth simply connected hypersurface works for all its Hilbert schemes, with ranks allowed to vary. Written argument awaiting independent review.
+<!-- StableBundleComponents:end -->
