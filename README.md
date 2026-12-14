@@ -8003,3 +8003,8 @@ Murphy's law for slope-stable vector bundle moduli with varying numerical invari
 ### [StableBundlesAllHosts](StableBundlesAllHosts/Proof.md)
 The addendum to StableBundleSingularities removes the irregularity hypothesis by varying the projection and the middle term of each evaluation sequence. The claim covers every fixed smooth projective complex variety of dimension at least five and any ample polarization. Written argument awaiting independent review.
 <!-- StableBundlesAllHosts:end -->
+
+<!-- EveryProperRestriction:start -->
+### [EveryProperRestriction](EveryProperRestriction/Proof.md)
+Over products of two or more projective lines, rational sections over every proper integral subvariety and lines over every nongeneric henselian local ring coexist with undecidability of a rational section over the whole base. The generic fibre is a smooth hypersurface. Written argument awaiting independent review.
+<!-- EveryProperRestriction:end -->
