@@ -8771,3 +8771,10 @@ The [image and periodicity theorems](EngineArithmetic/Mathproof/Computability/En
 
 The [guide](RealHierarchyAndGeometry/README.md) links proposed proofs on [closed quantifiers](RealHierarchyAndGeometry/matrix/Proof.md), [Hausdorff matching and VC dimension](RealHierarchyAndGeometry/matrix/Matching.md), [isolated points](RealHierarchyAndGeometry/matrix/Isolated.md), [recurrence loci](RealHierarchyAndGeometry/prob/Proof.md), [separable states](RealHierarchyAndGeometry/quant/Proof.md) and [graph spectra](RealHierarchyAndGeometry/graph/Proof.md).
 <!-- real-hierarchy-geometry-20261214:end -->
+
+
+<!-- ed14mengineproofs:start -->
+### Nonlinear observations over a shared integer input
+
+[Arithmetic observations for the Engine](EngineArithmetic/README.md) gives decision rules and a runnable implementation for recurrence tests, rational unit sums, polynomial equations over prime fields, noisy jets and optimal questions about hidden integers. The [source guide](EngineArithmetic/Proofs.md) locates the 41 statements in the arithmetic release of Alpöge, an anonymous collaborator and Claude. The mathematical extensions are written proofs, with the observation and jet results identified separately as Lean theorems. The general subspace and Skolem consequences use external results. The executable cases have independent proofs and explicit scope limits.
+<!-- ed14mengineproofs:end -->
