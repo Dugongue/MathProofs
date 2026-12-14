@@ -7929,3 +7929,8 @@ For connected simple cubic graphs the general trilinear complete intersections a
 
 [Written proof](IntegerProgrammingConsequences/ExactLatticeGibbs.md) of full-support sampling for rational bases, rational centers and positive rational squared widths in expected single-exponential time. The proof uses Letwin–Reis–Rothvoss and deterministic Euclidean closest vector.
 <!-- exact-lattice-gibbs:end -->
+
+<!-- RulingSheaves:start -->
+### [RulingSheaves](RulingSheaves/Proof.md)
+One smooth hypersurface contains all Hilbert, trivial-bundle Quot and semistable Simpson moduli of a prescribed complex projective scheme as unions of connected components. In particular any such scheme occurs as an entire moduli scheme of stable rank-one torsion-free sheaves. Written argument awaiting independent review.
+<!-- RulingSheaves:end -->
