@@ -8247,3 +8247,8 @@ In one fixed compact instanton component the null-homotopy problem for words in 
 ### [FrobeniusQuartic](FrobeniusQuartic/Proof.md)
 An explicit plane quartic over a one-variable function field detects Frobenius orbits. Adding the section relation to an algebraically closed field gives a decidable theory in characteristic zero and the degree of true arithmetic in every odd characteristic. Written argument awaiting independent review.
 <!-- FrobeniusQuartic:end -->
+
+<!-- AffineHyperbolicityReduction:start -->
+### [AffineHyperbolicityReduction](AffineHyperbolicityReduction/Proof.md)
+Brody, Kobayashi and Borel hyperbolicity and tautness of smooth affine varieties reduce to the same questions on highly connected affine hypersurfaces with smooth projective closure and smooth infinity. Written argument awaiting independent review.
+<!-- AffineHyperbolicityReduction:end -->
