@@ -8068,3 +8068,8 @@ For one polynomial over a rational surface, a single algebraic constant selects 
 
 These are written proofs.
 <!-- torus-dimension-torsion-mixed-search:end -->
+
+<!-- GiesekerKernelCriterion:start -->
+### [GiesekerKernelCriterion](GiesekerKernelCriterion/Proof.md)
+One high complete evaluation kernel detects Gieseker stability and semistability of torsion-free sheaves by slope stability and semistability, uniformly in bounded families. The construction preserves Jordan–Hölder filtrations in the stated range. Written argument awaiting independent review.
+<!-- GiesekerKernelCriterion:end -->
