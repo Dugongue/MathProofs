@@ -8273,3 +8273,10 @@ The metric quotient of any connected smooth projective variety by zero Kobayashi
 ### [RelativeBundleComponents](RelativeBundleComponents/Proof.md)
 Every projective morphism over affine space occurs locally as an open and closed family of stable bundle moduli for a linear system of surfaces in one smooth threefold with ample cotangent. Nonflat families and relative nilpotents are included. Written argument awaiting independent review.
 <!-- RelativeBundleComponents:end -->
+
+
+<!-- volume-test-all-normed-tori:start -->
+### Lattice distortion of arbitrary norms
+
+[A volume test for all normed tori](IntegerProgrammingConsequences/AllNormedTori.md) compares worst lattice distortion for any norm with a quotient volume parameter. For fixed finite Lebesgue target exponent a single elementary abelian two-group witnesses the worst distortion up to a factor of order $\log^{5/2}(2n)$. This is a written proof.
+<!-- volume-test-all-normed-tori:end -->
