@@ -7973,3 +7973,8 @@ Testing equality of the algebraic, semi-abelian, entire-curve and punctured-disk
 ### [KobayashiZeroClass](KobayashiZeroClass/Proof.md)
 A disk estimate off a prescribed subvariety gives simply connected smooth hypersurfaces with one nonsingleton zero class of arbitrary finitely presented fundamental group. Null-homotopy within that class can be undecidable for a single equation. Written argument awaiting independent review.
 <!-- KobayashiZeroClass:end -->
+
+<!-- AllLocalLines:start -->
+### [AllLocalLines](AllLocalLines/Proof.md)
+Over the rational function field over the rationals, every closed fibre contains a line over its residue field. Lines exist in every henselization and every completion. Existence of a rational section is still undecidable for the family in RealFunctionFieldHypersurfaces. Written argument awaiting independent review.
+<!-- AllLocalLines:end -->
