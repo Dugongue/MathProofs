@@ -8350,3 +8350,10 @@ Every finite connected polyhedron occurs as a Lipschitz retract of the Kobayashi
 ### [FiniteFieldSectionSpectra](FiniteFieldSectionSpectra/Proof.md)
 For a fixed quartic section relation over finite fields, first-order truth in some extension, infinitely many extensions, or all sufficiently large extensions realizes exactly the first existential, second universal, and second existential levels of the arithmetic hierarchy as sets of primes. Written argument awaiting independent review.
 <!-- FiniteFieldSectionSpectra:end -->
+
+
+<!-- finite-gh-embedding-assouad:start -->
+### Gromov–Hausdorff geometry
+
+[Finite Gromov–Hausdorff spaces](IntegerProgrammingConsequences/FiniteGromovHausdorff.md) answers Zava's questions on finite-dimensional bi-Lipschitz embeddability and Assouad dimension. The space of isometry classes with at most $n$ points embeds in $\mathbb R^{n(n-1)}$ and has Assouad dimension $\binom n2$. A separate embedding in $O(n^2\log(2n))$ dimensions has polynomial distortion. This is a written proof.
+<!-- finite-gh-embedding-assouad:end -->
