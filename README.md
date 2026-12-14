@@ -8136,3 +8136,8 @@ These are written proofs.
 ### [DiskChainSeparation](DiskChainSeparation/Proof.md)
 On a smooth taut affine hypersurface two points approach one another exponentially in the Kobayashi distance while the cost using any fixed number of disks diverges. The number of disks needed is determined up to constant factors. Written argument awaiting independent review.
 <!-- DiskChainSeparation:end -->
+
+<!-- PointCategoriesOnSurfaces:start -->
+### [PointCategoriesOnSurfaces](PointCategoriesOnSurfaces/Proof.md)
+A single smooth simply connected surface with ample cotangent carries the entire finite-length category of a prescribed projective scheme as semistable bundles. All point Quot schemes occur as open and closed loci of stable pairs on that surface. Written argument awaiting independent review.
+<!-- PointCategoriesOnSurfaces:end -->
