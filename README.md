@@ -7983,3 +7983,8 @@ Over the rational function field over the rationals, every closed fibre contains
 ### [SurfaceFieldHypersurfaces](SurfaceFieldHypersurfaces/Proof.md)
 Over complex surface fields, smooth hypersurfaces of fixed dimension and degree can encode arbitrary computably enumerable sets by rational points, even with lines over every henselization at a nontrivial valuation trivial on constants and closed points of degrees two and three. Written argument awaiting independent review.
 <!-- SurfaceFieldHypersurfaces:end -->
+
+<!-- RealExtensionHypersurfaces:start -->
+### [RealExtensionHypersurfaces](RealExtensionHypersurfaces/Proof.md)
+A single named transcendental parameter works for all intermediate fields from the rational function field up to a given finitely generated formally real extension of positive transcendence degree. The choice of parameter is nonuniform. Written argument awaiting independent review.
+<!-- RealExtensionHypersurfaces:end -->
