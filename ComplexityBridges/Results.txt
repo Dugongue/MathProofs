@@ -1,0 +1,25 @@
+geometry/Check.py
+3025 positive rational addition lifts checked.
+296449 calibration choices checked across four characteristics.
+All 256 pairs of two-by-two patterns passed the staircase test.
+3136 Vandermonde filler minors checked.
+3025 two-chart arithmetic cases passed, including all midpoint slopes.
+
+quantum/Check.py
+Discrete all 1296 entries agree, terms 82 positive trace 10
+Continuous all 1296 entries agree, terms 184 positive trace 56/5
+Tiles triples and pair orthogonalities passed.
+420 terminal guard tests passed.
+All Clifford squares and anticommutators passed.
+375 norm tests and 384 exact signed-permutation orbit samples passed.
+
+spectral/Check.py
+10 quartic-to-matrix truth lifts checked through all pins and the full L1 target.
+200 pivot perturbations passed the clipping bound.
+343 scalar square-contraction triples checked.
+Cubic transfer maximum checked on 101 squared lengths.
+
+subrank/Check.py
+150 alternating-polynomial tests passed in orders 3 through 5.
+256 support matching checks and 473 optimal degeneration checks passed.
+336 real Hadamard links checked by paired factors on 28 blocks.

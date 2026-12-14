@@ -8641,3 +8641,10 @@ The [direct proof](GeometryForecasts/PolynomialProof.md) uses polynomial equatio
 
 [The guide](GeometricSimplification/README.md) connects [bounded summaries](GeometricSimplification/Compression.md), [finite horizons](GeometricSimplification/Uniform/Proof.md), [limits of spans](GeometricSimplification/Rigid/Proof.md) and [integral recovery](GeometricSimplification/Integral/Proof.md). The [transmission theorem](GeometricSimplification/Joint.md) shows when two copies of a constructible relation can test equality. The [tensor theorem](GeometricSimplification/Tensors.md) bounds the number of translated border-rank constraints required to preserve every feasible centre, independently of order and dimensions.
 <!-- geometric-simplification-20261214:end -->
+
+
+<!-- complexity-bridges-20261214:start -->
+### Complexity reductions through geometric witnesses
+
+[Proofs and scope](ComplexityBridges/README.md) include [constant-distance mixed-unitary detection](ComplexityBridges/quantum/Gap.md), [separability](ComplexityBridges/quantum/Proof.md), [absolute-error low-rank approximation](ComplexityBridges/spectral/Absolute.md), [constrained inverses](ComplexityBridges/geometry/Proof.md), [Hadamard decomposition](ComplexityBridges/geometry/Two.md), [cubic tensor spectra](ComplexityBridges/spectral/Proof.md) and [border subrank](ComplexityBridges/subrank/Proof.md).
+<!-- complexity-bridges-20261214:end -->
