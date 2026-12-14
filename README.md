@@ -7901,3 +7901,10 @@ For connected simple cubic graphs the general trilinear complete intersections a
 <!-- smooth-genus-one-existence-outline:start -->
 - [A possible extension to smooth genus-one curves](SmoothGenusOneExistenceOutline/Proof.md) — Incomplete research outline. The genus-one question remains open here. The uniform linear systems, boundary lifting and survival of sections require verification. Includes the supporting genus-zero argument.
 <!-- smooth-genus-one-existence-outline:end -->
+
+
+<!-- perfect-projection-sampling:start -->
+### Perfect sampling of projected lattice points
+
+[Written proof](IntegerProgrammingConsequences/PerfectProjectionSampling.md) of exact uniform sampling of distinct affine outcomes in expected single-exponential time in the integer dimension, and relative approximate counting. The running time uses the Letwin–Reis–Rothvoss search theorem.
+<!-- perfect-projection-sampling:end -->
