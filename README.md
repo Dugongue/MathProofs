@@ -8627,3 +8627,10 @@ The [direct proof](GeometryForecasts/PolynomialProof.md) uses polynomial equatio
 
 [Results and dependencies](ThinSpectra/README.md) include [two encodings of the same classification with different distance behavior](ThinSpectra/Joint.md), transfers to graphs, matroids, groups and rings, [surface isomorphisms](ThinSpectra/Surface/Proof.md) and a [linear chord estimate for Banach balls](ThinSpectra/Metric/Midpoints.md). The thin uncountable examples depend on two Vaught preprints.
 <!-- thin-spectra-20261214:end -->
+
+
+<!-- exact-conversion-20261214:start -->
+### Exact conversion, repeated bases and arithmetic reachability
+
+[Results and assumptions](ExactConversion/README.md) include a [linear stabilizer preparation bound](ExactConversion/Wires.md), an [exact graph-state fidelity law](ExactConversion/Rainbow/Averages.md), a [conductor bound for repeated rainbow bases](ExactConversion/Rainbow/Proof.md), [arithmetic tensor families](ExactConversion/Global/Proof.md) and [simultaneous catalysts](ExactConversion/Catalysts.md). The [dense matrix orbit applications](ExactConversion/Orbit/Proof.md) and the sharper Diophantine refinements use specified preprint inputs.
+<!-- exact-conversion-20261214:end -->

@@ -1,0 +1,15 @@
+Check.py
+64 integral Gram constructions and a nonsplit support of order 8 passed.
+10930 shift comparisons through 5 binary sites and 5 outputs passed.
+Single-output fidelity, two-output law, wedge transitions and optimal identification counts passed.
+Rainbow/Check.py
+31 balanced ternary 3 by 3 cell-error matrices routed exactly.
+496 graphic examples checked at multiplicity two.
+406 binary configurations checked, 23328 half-sums tested, 24 holes repaired by one uniform layer.
+All eight quotient choices verified for the parity obstruction.
+Global/Check.py
+Intersective roots through modulus 500, odd-prime residues through 500, all 4096 dyadic lifts passed.
+77 field specializations of the chart and one-entry variation passed.
+Orbit/Check.py
+480 auxiliary columns, completions and congruences verified.
+372 exact stochastic score identities verified.
