@@ -8743,3 +8743,10 @@ In the related [tensor power reductions](RealBorderRankAndCatalysts/Powers.md), 
 
 [Lean proof](ObservationCoverage/Mathproof/EngineCoverage.lean) with Lean 4.33.0. For an arbitrary set of possible inputs and a nonempty output type, there is a uniform finite decision tree precisely when each class of indistinguishable inputs admits a common valid answer, assuming a finite list of binary questions. A separate theorem characterizes every feasible worst-case branch budget with natural-number question prices.
 <!-- observationcoverage:end -->
+
+
+<!-- enginesolvability:start -->
+### Which problem attributes guarantee a solution?
+
+[Decision rules and executable proofs](EngineSolvability/README.md) determine an optimal worst-case price for Boolean observations, exhibit conflicts and compute all minimal information extensions. Written proofs cover quantified integer arithmetic, finite constraints, strategies with overlapping observations, and symmetric slice tests for real and complex border rank at every positive power. A hypergraph construction transfers the least number of additional observations to an exact tensor catalyst dimension. Only the abstract coverage and budget theorems are formalized in Lean.
+<!-- enginesolvability:end -->
