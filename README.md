@@ -8543,3 +8543,10 @@ On any smooth connected polarized complex projective surface, a single slope-sta
 
 [Proofs, examples and integer solver](ExactGenericBorderSubrank/README.md) for Questions 14 and 15 of Oneto and Ventura on tensor border subrank. A flag calculation gives finite coefficient formulas in all formats over algebraically closed fields, a closed dimension formula for the maximal locus in equal formats, and a distinction for rational degenerations over infinite fields. Includes a separate estimate for the three-factor asymptotic coefficient. Research proofs for independent review.
 <!-- exact-generic-border-subrank-20261213:end -->
+
+
+<!-- tensor-coefficient-bounds-20261213:start -->
+### Bounding the asymptotic constant for generic tensor border subrank
+
+[Proofs and exact integer checks](TensorCoefficientBounds/README.md) give a computer-assisted interval of 2.897090124173 to 2.897696 for the limiting generic border subrank divided by the square root of the side length in the three-factor equal format. Includes a finite correction, sharp inequalities for restricted families and an obstruction to the path relaxation. The exact constant remains open in this analysis. Research proofs for independent review.
+<!-- tensor-coefficient-bounds-20261213:end -->
