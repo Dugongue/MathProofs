@@ -8436,3 +8436,10 @@ In every positive characteristic a unary plane quartic section test with a trans
 ### [DeformationHalting](DeformationHalting/Proof.md)
 A stable bundle has classical moduli algebra C[x,y]/(x²,y³) yet testing whether a given word in two fixed noncommutative coordinates survives some finite Artin deformation is computably enumerable complete. No computable bound on the needed nilpotence order exists. Written argument awaiting independent review.
 <!-- DeformationHalting:end -->
+
+
+<!-- sharp-distortion-few-distances:start -->
+### Sharp distortion for few distances
+
+[Metrics with few distances](IntegerProgrammingConsequences/FewDistances.md) gives matching linear lower bounds in the number of distinct distances for every fixed finite Lebesgue target exponent. A finite metric on $N$ points with $l$ positive distances embeds isometrically into Gromov–Hausdorff space using $N+5$ points and at most $l+2$ positive distances per image. This is a written proof.
+<!-- sharp-distortion-few-distances:end -->
