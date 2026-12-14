@@ -8620,3 +8620,10 @@ The [direct proof](GeometryForecasts/PolynomialProof.md) uses polynomial equatio
 
 [Results and scope](FunctionFieldWitnesses/README.md) include a [quadratic lower bound on bad reduction](FunctionFieldWitnesses/Growth.md) for positive-genus multiplication tests, [an explicit reduction using branch counts](FunctionFieldWitnesses/Count.md), and [an equivalence between Picard ranks and rational points on homogeneous opens](FunctionFieldWitnesses/Sections/Proof.md). The branch-count comparison adds a predicate. The unrestricted decision problem remains open here.
 <!-- function-field-witnesses-20261214:end -->
+
+
+<!-- thin-spectra-20261214:start -->
+### Thin spectra, exact recovery and geometric distance
+
+[Results and dependencies](ThinSpectra/README.md) include [two encodings of the same classification with different distance behavior](ThinSpectra/Joint.md), transfers to graphs, matroids, groups and rings, [surface isomorphisms](ThinSpectra/Surface/Proof.md) and a [linear chord estimate for Banach balls](ThinSpectra/Metric/Midpoints.md). The thin uncountable examples depend on two Vaught preprints.
+<!-- thin-spectra-20261214:end -->

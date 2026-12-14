@@ -1,0 +1,7 @@
+Check.py
+Cycle walk tests passed for 10 lengths and 1978 edge deletions.
+Exact drawings verified for all 1024 simple labelled graphs on 5 vertices.
+192 rational mixed-coefficient tests and 3 sharp interval examples passed.
+Algebra/Check.py
+67284 relation matrices checked, all incidence graphs recovered.
+100 hit indices and 20001 no-hit initial values checked.
