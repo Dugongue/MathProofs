@@ -8227,3 +8227,13 @@ As rank varies on a fixed surface, semistable bundle stacks can have unbounded g
 
 [Universal rounding lists](IntegerProgrammingConsequences/StableCoarsening.md) constructs a nearly stable sublattice and a singly exponential list independent of the choice of log-concave reference law. It also gives computable rational weights for simultaneous hard support and subgaussian guarantees. This is a written proof.
 <!-- universal-lattice-rounding-lists:end -->
+
+
+<!-- clifford-translations-and-flag-homology:start -->
+### Finite group actions and first homology
+
+- [Clifford translations](IntegerProgrammingConsequences/CliffordQuotients.md) proves the sharp $O(\sqrt{\log(2|H|)})$ distortion bound for Hilbertian metric spaces modulo a finite group $H$ acting with constant displacements.
+- [First homology in flag complexes](IntegerProgrammingConsequences/FlagHomologyUpper.md) proves a strict subquadratic upper bound for the logarithm of the number of first homology types, separating degree one from all higher fixed degrees.
+
+These are written proofs.
+<!-- clifford-translations-and-flag-homology:end -->
