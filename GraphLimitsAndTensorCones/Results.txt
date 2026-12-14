@@ -1,0 +1,28 @@
+codes/Check.py
+Valid finite palette factorizations 10552
+Layer deletion maps and survival bounds 2240
+Clique witnesses from colliding rows 30
+
+walk/Check.py
+2 9 36 1/4
+4 405 1296 5/16
+6 17253 46656 71/192
+8 697653 1679616 319/768
+10 27326565 60466176 4165/9216
+12 1044648981 2176782336 159221/331776
+14 39366242757 78364164096 6000037/11943936
+Exact greedy edge cover bound on connected labeled graphs: 43
+Hub graph minorization and stationary masses: 19 cases
+
+matrix/Check.py
+Taylor expansion and mixed moments: 441
+Isotropic moments: 245
+Rational multiplier expansions: 400
+Normalized parity tests: 168
+Even power polarization: 43
+
+quant/Check.py
+Balanced determinants, kernel dimensions and grid interpolation passed up to h=7
+Phase section r, base rank, rank seen to first order, target: 6 16 26 26
+Phase section r, base rank, rank seen to first order, target: 7 22 37 37
+Phase section r, base rank, rank seen to first order, target: 8 29 50 50

@@ -8750,3 +8750,10 @@ In the related [tensor power reductions](RealBorderRankAndCatalysts/Powers.md), 
 
 [Decision rules and executable proofs](EngineSolvability/README.md) determine an optimal worst-case price for Boolean observations, exhibit conflicts and compute all minimal information extensions. Written proofs cover quantified integer arithmetic, finite constraints, strategies with overlapping observations, and symmetric slice tests for real and complex border rank at every positive power. A hypergraph construction transfers the least number of additional observations to an exact tensor catalyst dimension. Only the abstract coverage and budget theorems are formalized in Lean.
 <!-- enginesolvability:end -->
+
+
+<!-- graph-limits-tensor-cones-20261214:start -->
+### Graph limits, greedy walks and tensor cones
+
+[Questions and scope](GraphLimitsAndTensorCones/README.md) with proposed proofs on [density and isolation for graph spectra](GraphLimitsAndTensorCones/codes/Proof.md), [ladder recurrence and mixing](GraphLimitsAndTensorCones/walk/Proof.md), [corank-one approximation](GraphLimitsAndTensorCones/matrix/Proof.md), [normalized even tensors](GraphLimitsAndTensorCones/matrix/Cones.md) and [quantum decomposition lengths](GraphLimitsAndTensorCones/quant/Proof.md).
+<!-- graph-limits-tensor-cones-20261214:end -->
