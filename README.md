@@ -9064,3 +9064,15 @@ Five mathematical notes build on arguments from Lance Fortnow's December 2026 pa
 <!-- one-column-2026:start -->
 - [Rational Shannon capacities, imperfect feedback and one-column tensor sections](OneColumn/README.md) gives many rational capacities with identical initial independence numbers, sharp loss laws for noisy deletion feedback, finite schemes in one column and robust border cactus obstructions at all powers. Written proofs.
 <!-- one-column-2026:end -->
+
+
+<!-- symmetric-queries-and-capacity:start -->
+### Symmetric queries, revision costs and Shannon capacity
+
+* [Competing matrices and tensor catalysts](SymmetricQueriesAndCapacity/Contests.md) gives a nonuniform protocol for Fortnow’s full-matrix question with $O(\sqrt M\log M)$ bits per certificate and $O(\sqrt M)$ probes. A second protocol uses one probe with longer certificates. The comparison is realized by exact tensor catalysts over the rationals.
+* [Real measurements](SymmetricQueriesAndCapacity/RealQueries.md) extends the certificate lower bound to randomized adaptive observations with noise and gives a compactness criterion for robust implementation.
+* [Threshold queries on infinite streams](SymmetricQueriesAndCapacity/Revision.md) determines the exact effect of batch sizes and randomization on ordinal revision costs, with realizations in a fixed integral system.
+* [Common decks and Shannon capacity](SymmetricQueriesAndCapacity/Prefixes.md) constructs graphs sharing a growing induced-subgraph deck and short near-optimal code lists whose capacity exponents range from zero to one half.
+
+[Five supporting lemmas in Lean](SymmetricQueriesAndCapacity/Lemmas.md) cover individual steps. The full proofs are written arguments for review.
+<!-- symmetric-queries-and-capacity:end -->
