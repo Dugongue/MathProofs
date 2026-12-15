@@ -9148,3 +9148,8 @@ The numbers refer to the [December 13 ProofAtlas list](https://www.proofatlas.ai
 <!-- elliptic-completion-and-transport:start -->
 - [Elliptic curves, rank-two completion and code equivalence](BinaryFieldCrossovers/Elliptic.md) — Written proofs of a sharp extension-degree bound, exact generic certificate support, a family with equal Frobenius orbits, elliptic code transport through half rate, and optimal interpolation precision.
 <!-- elliptic-completion-and-transport:end -->
+
+
+<!-- capacity-transcendence-2026:start -->
+- [Transcendence and Shannon capacity](CapacityTranscendence/README.md) gives a 119-vertex candidate, mixed-product criteria and a classification for polyhedral profiles. A separate two-state channel theorem gives a finite list containing a transcendental capacity. The single-graph question remains open. Written proofs.
+<!-- capacity-transcendence-2026:end -->
