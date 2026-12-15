@@ -9211,3 +9211,12 @@ The numbers refer to the [December 13 ProofAtlas list](https://www.proofatlas.ai
 
 These written arguments depend on the companion stability and moduli comparisons and await independent review.
 <!-- stable-bundle-surfaces-covers-hitchin:end -->
+
+
+<!-- tensor-thresholds-and-recovery:start -->
+### Tensor rank, subrank and recovery from finite-field data
+
+[Proofs and scope](TensorThresholdsAndRecovery/README.md) · [Adjacent ranks](TensorThresholdsAndRecovery/Adjacent.md) · [Noisy readings](TensorThresholdsAndRecovery/Readings.md) · [Tree networks](TensorThresholdsAndRecovery/Networks.md)
+
+One binary tensor encodes polynomial feasibility over every field by simultaneous adjacent values of ordinary rank and subrank. Further results cover exact counting on finite-field sections, recovery with errors and erasures, and fixed-parameter decisions for real and complex rank and border rank on rational tree networks. Informal proofs. The finite-field time bounds use estimates of Kaiyi Zhang.
+<!-- tensor-thresholds-and-recovery:end -->
