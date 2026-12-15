@@ -8904,3 +8904,10 @@ The [guide](RealHierarchyAndGeometry/README.md) links proposed proofs on [closed
 
 [Counting arguments and notes on ranks 1 through 128](ConnectiveAtlas126/README.md) examine the Zariski-open formulation of the Fano counting problem. A direct argument over the rationals complements the classical Batyrev–Tschinkel counterexample and explains the role of thin sets.
 <!-- connectiveatlas126:end -->
+
+
+<!-- connectiveatlas500:start -->
+### Spherical curvature and algebraic witnesses
+
+[Proofs and rank-by-rank notes for 129–500](ConnectiveAtlas500/README.md) give countable criteria for prescribed spherical curvature and first-passage shapes, sharp bounds for matching finite curvature data, and a related counting argument for Kazhdan–Lusztig coefficients.
+<!-- connectiveatlas500:end -->
