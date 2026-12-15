@@ -8890,3 +8890,10 @@ The [guide](RealHierarchyAndGeometry/README.md) links proposed proofs on [closed
 
 [Weighted cubics and unit distances](ConnectiveWitnessCriteria/README.md) give a coefficient criterion at symmetric border rank sixteen and an obstruction to inferring exact color constraints from increasingly accurate placements.
 <!-- connectivewitnesscriteria:end -->
+
+
+<!-- connectivecompletion:start -->
+### Simultaneous constraints and completion
+
+[Two proofs](ConnectiveCompletion/README.md) derive a complex rank-one criterion for extending real or complex equiangular systems and a simultaneous prime-power restriction on circulant sign rows.
+<!-- connectivecompletion:end -->
