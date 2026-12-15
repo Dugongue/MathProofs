@@ -8869,3 +8869,10 @@ The [guide](RealHierarchyAndGeometry/README.md) links proposed proofs on [closed
 
 [Written proofs for independent review](ConnectiveExactRecovery/README.md) establish the operator distance threshold for two copies and hence for every multiplicity at least two. Other arguments determine the cost of realizing erasure patterns and give reconstruction and stability bounds for optimal observation sets.
 <!-- connectiveexactrecovery:end -->
+
+
+<!-- connectivewitnessgeometry:start -->
+### Geometry of witnesses and observations
+
+[Four proofs](ConnectiveWitnessGeometry/README.md) relate affine and projective rank-one sections to graph coloring, simultaneous constraints and stable recovery. They distinguish actual solutions from limiting solutions and count the information lost under projection.
+<!-- connectivewitnessgeometry:end -->
