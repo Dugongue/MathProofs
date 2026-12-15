@@ -9015,3 +9015,8 @@ The [guide](RealHierarchyAndGeometry/README.md) links proposed proofs on [closed
 
 [Four mathematical notes and finite checks](AtlasCounting/README.md) give a proposed positive interpretation of Kronecker coefficients with potentially large objects, a subquadratic exponent for exact maximal determinant search, and series with error bounds for the square-lattice connective constant and the real Grothendieck constant. The notes identify the recent preprints used for quantitative estimates. These are written proofs for review.
 <!-- atlas-counting-20261215:end -->
+
+
+<!-- short-dictionary-inputs:start -->
+- [Short hard inputs for dynamic dictionaries](DictionaryConsequences/README.md) gives a sharper amortized lower bound, failure and random-bit trade-offs, and reductions to sparse graphs and special-linear tensor equivalence. Written proofs.
+<!-- short-dictionary-inputs:end -->
