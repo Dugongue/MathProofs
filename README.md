@@ -8897,3 +8897,10 @@ The [guide](RealHierarchyAndGeometry/README.md) links proposed proofs on [closed
 
 [Two proofs](ConnectiveCompletion/README.md) derive a complex rank-one criterion for extending real or complex equiangular systems and a simultaneous prime-power restriction on circulant sign rows.
 <!-- connectivecompletion:end -->
+
+
+<!-- connectiveatlas126:start -->
+### Rational points on the universal cubic
+
+[Counting arguments and notes on ranks 1 through 128](ConnectiveAtlas126/README.md) examine the Zariski-open formulation of the Fano counting problem. A direct argument over the rationals complements the classical Batyrev–Tschinkel counterexample and explains the role of thin sets.
+<!-- connectiveatlas126:end -->
