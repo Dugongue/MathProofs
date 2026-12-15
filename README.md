@@ -8792,3 +8792,10 @@ The [guide](RealHierarchyAndGeometry/README.md) links proposed proofs on [closed
 
 [Minimum integral multipliers](IntegralHodge/README.md) gives a proof and an executable arithmetic test for finite integer complexes with the standard dot product. It computes both the least multiplier for one cohomology class and the least uniform multiplier, retaining torsion by requiring integral potentials.
 <!-- hd15ahodge:end -->
+
+
+<!-- graphicaltransport:start -->
+### Which changes of basis preserve a bipartite edge pattern?
+
+[Lean proof over arbitrary fields](GraphicalTransport/Mathproof/GraphicalTransport.lean). For two supports with equally many edges, invertible left and right factors send every source edge unit into the target pattern exactly when they contain a graph isomorphism in their nonzero entries and the remaining coefficients respect neighborhood inclusion after this relabeling.
+<!-- graphicaltransport:end -->
