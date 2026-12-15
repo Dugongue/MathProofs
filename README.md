@@ -8785,3 +8785,10 @@ The [guide](RealHierarchyAndGeometry/README.md) links proposed proofs on [closed
 
 [Written proofs and executable checks](ProblemObjectApplications/README.md) address proper hat guessing on books, indicated domination on projective planes, finite determination of apolar lengths and power gaps in numerical semigroups. The six-page two-spine value is eight, contradicting Zhai's Conjecture 9.1. The limiting values for three, four and five spines are 42, 305 and 3439. A matrix game distinguishes a counting obstruction from a limitation of the method. The arithmetic formulas use integer powers and floor division with unrestricted intermediate sizes. These arguments are provided for independent review.
 <!-- problemobjectapplications:end -->
+
+
+<!-- hd15ahodge:start -->
+### Integral harmonic representatives
+
+[Minimum integral multipliers](IntegralHodge/README.md) gives a proof and an executable arithmetic test for finite integer complexes with the standard dot product. It computes both the least multiplier for one cohomology class and the least uniform multiplier, retaining torsion by requiring integral potentials.
+<!-- hd15ahodge:end -->
