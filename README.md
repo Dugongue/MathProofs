@@ -8841,3 +8841,10 @@ The [guide](RealHierarchyAndGeometry/README.md) links proposed proofs on [closed
 
 [Five written proofs](ConnectiveUniversalComparison/README.md) characterize simulation for arbitrary answer contracts, give sharp fixed versus adaptive observation costs, determine the extremal contradiction size for binary pair games on every graph and establish the full probe threshold at fixed multiplicity four.
 <!-- connectiveuniversalcomparison:end -->
+
+
+<!-- connectiveinformationcosts:start -->
+### The cost of preserving answers and detecting error
+
+[Written proofs for review](ConnectiveInformationCosts/README.md) relate noisy Boolean decisions to extremal hypergraphs, characterize the asymptotic message rate for preserving answer contracts, determine convex prices of binary refutations and prove the sharp operator threshold at multiplicity three.
+<!-- connectiveinformationcosts:end -->
