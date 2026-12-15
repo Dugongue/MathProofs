@@ -9032,3 +9032,18 @@ The [guide](RealHierarchyAndGeometry/README.md) links proposed proofs on [closed
 
 [Four proofs and an executable example](KroneckerTilings/README.md) propose a finite positive interpretation for all partition triples using exact covers by tableau relabelings. The general construction requires global search. Separate polynomial witness rules cover restricted families involving directed edges, ballot tableaux and binary tables near a simplex. General membership in #P remains open here.
 <!-- kronecker-tilings-20261215:end -->
+
+
+<!-- queries-codes-and-arithmetic:start -->
+### Queries, codes and arithmetic
+
+Five mathematical notes build on arguments from Lance Fortnow's December 2026 papers and November note.
+
+* [One certificate per integer](QueriesCodesAndArithmetic/Arithmetic.md) gives numerical set formulas with prescribed computably enumerable information in their densities and classifies infinitude, finiteness and ultimate periodicity.
+* [Sending at Shannon capacity while locating the last write](QueriesCodesAndArithmetic/Games.md) combines zero-error messages and online play, with a sharp leading cut entropy cost for distance protection on a graph of capacity 13/2.
+* [Randomized linear measurements](QueriesCodesAndArithmetic/Randomized.md) gives a linear cost for losing one adaptive round at every fixed depth, even with exact real replies.
+* [Influential coordinates and voting](QueriesCodesAndArithmetic/Influence.md) finds all heavy coordinates in one batch and gives a noisy-election decoder under a smoothed influence bound.
+* [Tensor witnesses and affine queries](QueriesCodesAndArithmetic/Products.md) counts normalized witnesses in every power, gives an integer presentation of degree independent of the power and determines the exact affine query cost on a binary family.
+
+[Five supporting lemmas in Lean](QueriesCodesAndArithmetic/Lemmas.md) cover individual steps. The full proofs are written arguments for review.
+<!-- queries-codes-and-arithmetic:end -->
