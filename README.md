@@ -9143,3 +9143,8 @@ The numbers refer to the [December 13 ProofAtlas list](https://www.proofatlas.ai
 <!-- tensor-engine-extensions:start -->
 - [Universal Engine extensions for tensor determinants](TensorEngineExtensions/README.md) — Exact prime-field counts and witnesses by determinant triple, with informal polynomial-time results under conditions on slice spaces, auxiliary orbits or equation decompositions. The unrestricted reduction to ordinary TI remains open.
 <!-- tensor-engine-extensions:end -->
+
+
+<!-- elliptic-completion-and-transport:start -->
+- [Elliptic curves, rank-two completion and code equivalence](BinaryFieldCrossovers/Elliptic.md) — Written proofs of a sharp extension-degree bound, exact generic certificate support, a family with equal Frobenius orbits, elliptic code transport through half rate, and optimal interpolation precision.
+<!-- elliptic-completion-and-transport:end -->
