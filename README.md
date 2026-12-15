@@ -9198,3 +9198,16 @@ The numbers refer to the [December 13 ProofAtlas list](https://www.proofatlas.ai
 <!-- capacity-attainment-20261215:start -->
 - [When can a finite code attain Shannon capacity?](CapacityAttainment/README.md) classifies the attaining lengths, including a graph first attaining at three uses. Further proofs cover mixed schedules, rational values, approximation on Cayley graphs and changing channel states.
 <!-- capacity-attainment-20261215:end -->
+
+
+<!-- stable-bundle-surfaces-covers-hitchin:start -->
+### Universal stable-bundle components on surfaces and their covers
+
+- [Prescribe the obstruction to a universal bundle](StableBundleComponents/Brauer.md) on distinct components with identical numerical data, with control of the greatest common divisor of the rank and determinant exponent.
+- [Realize finite group actions and fixed schemes by pullback](StableBundleComponents/Equivariant.md). Direct image realizes any finite étale Galois cover of connected projective schemes as a map of stable components.
+- [Impose trivial determinant](StableBundleComponents/SpecialUnitary.md) on a surface with any given nontrivial finite fundamental group. This also gives compact components of the moduli of special unitary instantons, as topological spaces.
+- [Take products with entire Hitchin fibres](StableBundleComponents/Higgs.md) for coprime rank and degree on a curve, including the nilpotent cone.
+- [Compare universal families in one Hitchin fibre](StableBundleComponents/HitchinGerbes.md). Three isomorphic components on a threefold have least quasi-universal multiplicities $1,p,p^2$ for any prime $p>3$.
+
+These written arguments depend on the companion stability and moduli comparisons and await independent review.
+<!-- stable-bundle-surfaces-covers-hitchin:end -->

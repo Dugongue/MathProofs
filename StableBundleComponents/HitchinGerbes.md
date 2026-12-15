@@ -1,0 +1,36 @@
+# Universal families on components of a single Hitchin fibre
+
+*Written proof conditional on the [Brauer](Brauer.md) and [Higgs](Higgs.md) constructions. Independent review is pending.*
+
+Consider a product $U$ of three pairwise non-isogenous complex elliptic curves. For each prime $p>3$ the following can happen in **one Hitchin fibre**, with fixed Hilbert polynomial on a smooth projective threefold.
+
+* Three connected components are isomorphic to $U\times J$ for the same Jacobian $J$. The Higgs fields are generically nonzero with two distinct eigenvalues.
+* Their least quasi-universal multiplicities are $1,p,p^2$. In particular the last two obstructions have the same period but different indices. Only the first component admits a universal family.
+
+We give a more general result which also explains what is retained over the nilpotent cone. By multiplicity $k$ we mean that the family over a smooth component has fibre the direct sum of $k$ copies of the represented Higgs bundle, with the direct sum field.
+
+## 1. A product with a specified gerbe
+
+Let $W_i$ be a finite collection of nonempty connected complex projective schemes with arbitrary torsion scalar gerbe classes $\alpha_i$ as in the Brauer theorem. Choose a smooth projective curve $C$ of genus at least two, coprime integers $n,d$ with $n>0$, and its Higgs moduli $H_C(n,d)$. There is a smooth projective surface $S$ as in that theorem, and on $S\times C$ a single polynomial for which the Higgs moduli contain the disjoint open and closed loci
+$$
+W_i\times H_C(n,d).
+$$
+The scalar gerbe on each is of class $\operatorname{pr}_1^*\alpha_i$. Over every curve Hitchin value $a$ these assertions restrict to the products with the scheme fibre $H_a$, in the threefold fibre at the pulled-back characteristic polynomial raised to the common surface rank $r$. One surface works for every curve and coprime pair, with the polynomial allowed to vary. The [special unitary construction](SpecialUnitary.md) gives a second choice of surface with any prescribed **nontrivial** finite fundamental group and trivial determinant for the surface bundles.
+
+Indeed, at the last complete kernel on the hypersurface impose the vanishing in §1 of the Higgs proof for $j=1$, then use the extra vanishings there at each cut. All the choices in the arithmetic argument of the Brauer proof allow arbitrarily large degrees at every stage. We need only the self-pair vanishing, which the special unitary construction already provides. In either case we have stable bundles $E_w$ of common rank and polynomial with no Higgs fields, defined as a family on the scalar gerbe.
+
+The curve moduli admit a universal Higgs bundle. On the stable stack take the determinant of the tautological bundle at a fixed curve point and the determinant of cohomology of its underlying bundle. Their weights are $n$ and $d+n(1-g(C))$ by Riemann–Roch. An integral combination gives a line of weight one by coprimality. Tensor the tautological Higgs bundle by its inverse from the stack and descend the resulting weight-zero family. This descent can be checked on local objects of the gerbe, since scalars act trivially.
+
+External product with that universal family induces a morphism from the pullback of the surface gerbe, acting identically on scalars. It induces a map on coarse spaces. The proof of Theorem B in the Higgs note, §§3–5, applies unchanged on étale charts of the surface gerbe. Its stability, point separation, infinitesimal lifting and properness arguments use only the open and closed stable surface component and absence of fields. Point separation applies between different components as well, by restriction to a surface fibre. Hence the coarse map identifies the claimed loci. Since the band map is the identity, the map on gerbes is an equivalence, proving the formula for the obstruction. The assertion over a fibre follows by base change along the closed immersion of Hitchin bases there.
+
+If $H_a$ is nonempty, any complex point of it gives a section of the projection onto $W_i$. Thus the obstruction has exactly its original order on the product. On a product with a smooth connected fibre, the least quasi-universal multiplicity for smooth $W_i$ also stays the same. Indeed it is the least rank of a weight-minus-one bundle on the gerbe, as in §5 of the Brauer proof.
+
+On reduced smooth charts take the derived pushforward of the complex of bundle maps tensored with differential forms, with differential given by the two fields as in §4 of the Higgs proof. Its degree-zero cohomology on each fibre is exactly Higgs Hom. The pushforward is perfect and has derived base change. After splitting unit entries it starts in degree zero locally, since its fibres have no negative cohomology. The kernel of its first differential has constant fibre dimension $k$ by simplicity of the represented object. On a reduced chart this is a subbundle commuting with base change by the minors criterion. Applying this to maps from the tautological object into the pulled-back quasi-universal family gives the required weight-minus-one bundle. Conversely such a bundle suffices by tensoring and descent. Its least possible rank is unchanged by pullback along a projection with a section, by restricting back along the section.
+
+## 2. One fibre with three different multiplicities
+
+Use §5 of the Brauer proof with $g=3$, giving the three classes on $U$ of indices $1,p,p^2$ and the corresponding least multiplicities. Take $n=2,d=1$. For a general $q\in H^0(C,K_C^2)$ the double cover $f:D\to C$ given by $\lambda^2=q$ in the total space of $K_C$ is smooth and connected. Indeed $K_C^2$ is globally generated, so $q$ has simple zeros by Bertini, and its positive degree gives ramification and rules out a square.
+
+For clarity the curve fibre at this polynomial is a Picard variety **as a scheme**. By Cayley–Hamilton the field makes the bundle a module over $\mathcal O_C\oplus K_C^{-1}$ with multiplication prescribed by $q$. This is the algebra of the double cover. The associated sheaf on $D$ has generic rank one since the generic algebra is a quadratic field, and is torsion-free since torsion would push forward to torsion. It is therefore a line bundle. This argument works in families with the characteristic polynomial fixed scheme-theoretically. The module is flat over the base by its finite pushforward, and fibrewise local freeness then gives a line bundle. Conversely multiplication by $\lambda$ on the pushforward of any such line has the required characteristic polynomial, as is checked locally by trivializing the line over the finite algebra locally on the base curve times the parameter scheme. Generic irreducibility rules out an invariant line on each geometric fibre. These inverse constructions identify the fibre with $\operatorname{Pic}^{e}(D)$, where $e+1-g(D)=1+2(1-g(C))$ by equality of Euler characteristics. Over $\mathbb C$ choose a line of that degree to identify it with $J=\operatorname{Pic}^0(D)$.
+
+The product statement now gives three entire connected components in the fibre at the pulled-back polynomial $(\lambda^2-q)^r$. On the dense open where $q$ is nonzero the two eigenvalues each have multiplicity $r$. The threefold characteristic polynomial has repeated factors, even though the curve cover is smooth. This distinction matters for the scope of the example.
