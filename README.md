@@ -8855,3 +8855,10 @@ The [guide](RealHierarchyAndGeometry/README.md) links proposed proofs on [closed
 
 [Written proofs for review](ConnectiveEssentialQuestions/README.md) show when every fixed question can be necessary at logarithmic adaptive depth, determine the output alphabet threshold under lies and erasures, and give sharp frame counts and a two-copy matrix example.
 <!-- connectiveessentialquestions:end -->
+
+
+<!-- connectiveobservationcosts:start -->
+### Extremal hypergraphs, graph rank and verification prices
+
+[Mathematical proofs](ConnectiveObservationCosts/README.md) represent uniform Turán densities and finite extremal numbers as observation costs, evaluate a three-answer case, and separate adaptive prices for identical fixed observation laws. Further results give a rank formula for compression differences on graphs, an exact shared-error verification price and bounds for coupled Toeplitz blocks.
+<!-- connectiveobservationcosts:end -->
