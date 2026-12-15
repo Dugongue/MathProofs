@@ -8987,3 +8987,10 @@ The [guide](RealHierarchyAndGeometry/README.md) links proposed proofs on [closed
 
 [Five research notes](AtlasOptimalBehavior/README.md) study the unique stationary input proposed for the deletion channel, Gaussian quantization in Grothendieck’s inequality, site percolation thresholds, near-optimal voting rules and uniform density of tetrahedron packings. The manuscripts include finite checks and distinguish effective value representations from unresolved optimality questions.
 <!-- atlas-optimal-behavior-20261215:end -->
+
+
+<!-- shannon-tensor-budgets-20261215:start -->
+### Shannon capacity and computable tensor budgets
+
+[Proofs and reproducible checks](ShannonTensorBudgets/README.md) give a 20-vertex graph of capacity 13/2, explicit average tensor budgets for mixed codes, a separation between rank and entropy costs and limits on short-code approximations. The general computability question remains open.
+<!-- shannon-tensor-budgets-20261215:end -->
