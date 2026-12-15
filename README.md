@@ -8994,3 +8994,10 @@ The [guide](RealHierarchyAndGeometry/README.md) links proposed proofs on [closed
 
 [Proofs and reproducible checks](ShannonTensorBudgets/README.md) give a 20-vertex graph of capacity 13/2, explicit average tensor budgets for mixed codes, a separation between rank and entropy costs and limits on short-code approximations. The general computability question remains open.
 <!-- shannon-tensor-budgets-20261215:end -->
+
+
+<!-- binary-deletion-capacity-20261215:start -->
+### Binary deletion capacity and stationary inputs
+
+[This study of capacity formulas, coding bounds and uniqueness](BinaryDeletionCapacity/README.md) gives two exact series representations for independent review, uniform finite-length bounds and a quantitative proof of uniqueness of the stationary maximizing input. The notes discuss earlier series results, check the switching argument and give reproducible finite tests.
+<!-- binary-deletion-capacity-20261215:end -->
