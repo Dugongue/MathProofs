@@ -9052,3 +9052,10 @@ Five mathematical notes build on arguments from Lance Fortnow's December 2026 pa
 <!-- concise-universality-2026:start -->
 - [Concise tensors, rational graph capacities and feedback](ConciseUniversality/README.md) gives real and algebraic border-rank hardness with rank-one radical bases, exact scheme sections, a linear threshold in the denominator for rational Shannon capacities and a strict feedback advantage for deletion channels. Written proofs.
 <!-- concise-universality-2026:end -->
+
+
+<!-- kronecker-audit-20261215:start -->
+### Kronecker coefficients after the tiling audit
+
+[Audit, polynomial witness rules and limits](KroneckerAudit/README.md) covers both energy layers above a simplex, positive reductions using blocks and individual rows, and a size obstruction for explicit modular witnesses on squares. General membership in #P remains open in this work.
+<!-- kronecker-audit-20261215:end -->
