@@ -8876,3 +8876,10 @@ The [guide](RealHierarchyAndGeometry/README.md) links proposed proofs on [closed
 
 [Four proofs](ConnectiveWitnessGeometry/README.md) relate affine and projective rank-one sections to graph coloring, simultaneous constraints and stable recovery. They distinguish actual solutions from limiting solutions and count the information lost under projection.
 <!-- connectivewitnessgeometry:end -->
+
+
+<!-- connectivewitnessextensions:start -->
+### Extending partial witnesses
+
+[Three proofs](ConnectiveWitnessExtensions/README.md) give completion criteria for equiangular lines and cyclic sign rows, and reduce a matrix multiplication border rank question to intersections with points, lines and conics.
+<!-- connectivewitnessextensions:end -->
