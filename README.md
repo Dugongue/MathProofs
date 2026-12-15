@@ -8923,3 +8923,10 @@ The [guide](RealHierarchyAndGeometry/README.md) links proposed proofs on [closed
 <!-- arithmetic-tensor-bounds:start -->
 - [Prime-dependent scale selection and direct sums](ArithmeticTensorBounds/ScaleSelection.md) and [weighted Fourier bounds for partial swaps](ArithmeticTensorBounds/PartialSwaps.md). Mathematical proofs. The first note assumes the simultaneous adelic comparison theorem. The second bounds a termwise correction strategy.
 <!-- arithmetic-tensor-bounds:end -->
+
+
+<!-- repdigits-pell-fermat-tensor-20261215:start -->
+### Repeated digits, Pell orbits, shared powers and tensor bounds
+
+[Four proof notes](RepdigitsPellFermatAndTensorBounds/README.md) derive a three-base repdigit classification, uniform Pell index cutoffs, sharp obstructions to sharing generalized Fermat solutions, and bounds combining several tensor precisions at one prime. The notes state the dependencies on OpenAI’s December 14 manuscripts and abc. They include finite checks and have no formal verification.
+<!-- repdigits-pell-fermat-tensor-20261215:end -->
