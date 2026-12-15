@@ -9008,3 +9008,10 @@ The [guide](RealHierarchyAndGeometry/README.md) links proposed proofs on [closed
 
 [Research notes and verification](GaussianWitsenhausen/README.md) study policy selection at the linearity boundary, restrictions on ties, a proposed exclusion of elementary formulas in the nonlinear regime, convergence under residue information and a computer-assisted lower bound at the standard benchmark. Uniqueness throughout the nonlinear region and a matching benchmark bound remain open here.
 <!-- gaussian-witsenhausen-results-20261215:end -->
+
+
+<!-- atlas-counting-20261215:start -->
+### Counting rules, determinant search and two convergent series
+
+[Four mathematical notes and finite checks](AtlasCounting/README.md) give a proposed positive interpretation of Kronecker coefficients with potentially large objects, a subquadratic exponent for exact maximal determinant search, and series with error bounds for the square-lattice connective constant and the real Grothendieck constant. The notes identify the recent preprints used for quantitative estimates. These are written proofs for review.
+<!-- atlas-counting-20261215:end -->
