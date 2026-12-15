@@ -9114,3 +9114,10 @@ The numbers refer to the [December 13 ProofAtlas list](https://www.proofatlas.ai
 <!-- binary-field-crossovers:start -->
 - [Binary fields, modular tensors and Polynomial Calculus](BinaryFieldCrossovers/README.md) — Written proofs of a reduction in both directions for coupled determinant transport with exponent witnesses, an exact multilinear extension criterion and a sharp specialization bound for bounded-degree refutations. Lean covers the indicated integer lemma.
 <!-- binary-field-crossovers:end -->
+
+
+<!-- tensor-observation-laws:start -->
+### Tensor observations across arithmetic, coding and quantum information
+
+[Six written proofs](TensorObservationLaws/README.md) give exact local dimensions for pure encodings of overlapping classical secrets, sharp adaptive recovery prices for tree tensors over sufficiently large finite fields, and a classification of observation systems implemented by extension degrees. Further results prescribe witness recovery costs and determine levels of the finite Ershov hierarchy for tensor query budgets. The numerical induction in the storage proof was checked in Lean.
+<!-- tensor-observation-laws:end -->
