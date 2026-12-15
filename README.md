@@ -8942,3 +8942,8 @@ The [guide](RealHierarchyAndGeometry/README.md) links proposed proofs on [closed
 
 [Six proof notes and two Engine examples](ObservationGeometryAndArithmetic/README.md) study adaptive real measurements, recovery of hidden tensor decompositions, observation costs over curves and number fields, and ordinal revision costs in integral dynamics. The package includes an exact rational certificate checker and a field-cost calculation. The mathematical proofs are informal.
 <!-- observation-geometry-arithmetic-20261215:end -->
+
+
+<!-- arithmetic-tensor-frontiers:start -->
+- Arithmetic tensor questions. [Sharp rejection degree and prime classification](ArithmeticTensorFrontiers/SharpDegree.md), [fixed-scale counting and width bounds](ArithmeticTensorFrontiers/FixedScale.md), [the planar threshold](ArithmeticTensorFrontiers/Planar.md), [pairing primes](ArithmeticTensorFrontiers/Pairing.md), [cyclic slices and witness costs](ArithmeticTensorFrontiers/Cyclic.md) and [simultaneous rational witnesses](ArithmeticTensorFrontiers/Simultaneous.md). Written proofs for review. The decision algorithm assumes a cyclic normalized slice. The counting theorem concerns succinct matrices.
+<!-- arithmetic-tensor-frontiers:end -->
