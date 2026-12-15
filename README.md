@@ -8834,3 +8834,10 @@ The [guide](RealHierarchyAndGeometry/README.md) links proposed proofs on [closed
 
 [Four written proofs](ConnectiveCertificateCosts/README.md) relate generic observations to faces of the dual error ball, classify fixed observation sets with lies and erasures, give exact obstruction sizes for strategy tables on forests and distinguish one-direction estimates from exact operator error.
 <!-- connectivecertificatecosts:end -->
+
+
+<!-- connectiveuniversalcomparison:start -->
+### Universal comparison of observation protocols
+
+[Five written proofs](ConnectiveUniversalComparison/README.md) characterize simulation for arbitrary answer contracts, give sharp fixed versus adaptive observation costs, determine the extremal contradiction size for binary pair games on every graph and establish the full probe threshold at fixed multiplicity four.
+<!-- connectiveuniversalcomparison:end -->
