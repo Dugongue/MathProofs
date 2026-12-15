@@ -8947,3 +8947,10 @@ The [guide](RealHierarchyAndGeometry/README.md) links proposed proofs on [closed
 <!-- arithmetic-tensor-frontiers:start -->
 - Arithmetic tensor questions. [Sharp rejection degree and prime classification](ArithmeticTensorFrontiers/SharpDegree.md), [fixed-scale counting and width bounds](ArithmeticTensorFrontiers/FixedScale.md), [the planar threshold](ArithmeticTensorFrontiers/Planar.md), [pairing primes](ArithmeticTensorFrontiers/Pairing.md), [cyclic slices and witness costs](ArithmeticTensorFrontiers/Cyclic.md) and [simultaneous rational witnesses](ArithmeticTensorFrontiers/Simultaneous.md). Written proofs for review. The decision algorithm assumes a cyclic normalized slice. The counting theorem concerns succinct matrices.
 <!-- arithmetic-tensor-frontiers:end -->
+
+
+<!-- atlas-observation-methods-20261215:start -->
+### Observation and reconstruction on four ProofAtlas problems
+
+[Four research notes and finite checks](AtlasObservationMethods/README.md) give a proposed convergent representation for Witsenhausen control and restricted results on perfect sharing, prescribed spherical curvature and Maeda’s conjecture. The notes state their hypotheses, error bounds and remaining questions.
+<!-- atlas-observation-methods-20261215:end -->
