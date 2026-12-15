@@ -9020,3 +9020,8 @@ The [guide](RealHierarchyAndGeometry/README.md) links proposed proofs on [closed
 <!-- short-dictionary-inputs:start -->
 - [Short hard inputs for dynamic dictionaries](DictionaryConsequences/README.md) gives a sharper amortized lower bound, failure and random-bit trade-offs, and reductions to sparse graphs and special-linear tensor equivalence. Written proofs.
 <!-- short-dictionary-inputs:end -->
+
+
+<!-- dictionary-frontiers-2026:start -->
+- [Dynamic dictionaries, noisy observations and sparse tensor sections](DictionaryFrontiers/README.md) gives an exact seed threshold under deletion and adaptive questions, linear-size border-rank sections, special-linear orbit tests and edges critical for rational Shannon capacities. Written proofs.
+<!-- dictionary-frontiers-2026:end -->
