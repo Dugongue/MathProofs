@@ -9090,3 +9090,8 @@ Five mathematical notes build on arguments from Lance Fortnow's December 2026 pa
 
 [Five written proofs](TensorWitnessesAndObservations/README.md) give a product formula for full-subrank witnesses, classify extension degrees for restriction and isomorphism, and determine adaptive measurement costs and quantum storage bounds. Integral attainment can be undecidable at every finite power even with maximal asymptotic subrank. A commutation lemma in the coalition proof was checked in Lean.
 <!-- tensor-witnesses-and-observations:end -->
+
+
+<!-- tensor-determinants-by-matrix-sums:start -->
+- [Simultaneous tensor determinants from matrix sums and classical groups](TensorDeterminantsByMatrixSums/README.md) — Informal fixed-field proofs of joint determinant recovery from sums of paired maps, logarithmic equation width, and large classical actions on a flag. One ordinary TI query suffices under a matrix group cover condition. The unrestricted reduction remains open.
+<!-- tensor-determinants-by-matrix-sums:end -->
