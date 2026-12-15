@@ -9173,3 +9173,8 @@ The numbers refer to the [December 13 ProofAtlas list](https://www.proofatlas.ai
 <!-- atlas-counting-methods-20261215:start -->
 [Four counting problems from ProofAtlas](AtlasCountingMethods/README.md) presents a nonrecursive mask formula for Kazhdan–Lusztig polynomials, a signature formula for kissing numbers, a counterexample to an exact matching test and bounds on reset words. The unrestricted matching and synchronization questions remain open here. No new numerical kissing number is claimed.
 <!-- atlas-counting-methods-20261215:end -->
+
+
+<!-- capacity-laws-2026:start -->
+- [Laws of Shannon capacity](CapacityLaws/README.md) proves invariance under shared coordinates and changes of order, a chain rule for arbitrary graph substitution, sharp bounds on the number of channel states, and recovery from optimal codes. Written proofs.
+<!-- capacity-laws-2026:end -->
