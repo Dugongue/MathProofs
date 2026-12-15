@@ -8848,3 +8848,10 @@ The [guide](RealHierarchyAndGeometry/README.md) links proposed proofs on [closed
 
 [Written proofs for review](ConnectiveInformationCosts/README.md) relate noisy Boolean decisions to extremal hypergraphs, characterize the asymptotic message rate for preserving answer contracts, determine convex prices of binary refutations and prove the sharp operator threshold at multiplicity three.
 <!-- connectiveinformationcosts:end -->
+
+
+<!-- connectiveessentialquestions:start -->
+### Essential questions, finite alphabets and exact recovery
+
+[Written proofs for review](ConnectiveEssentialQuestions/README.md) show when every fixed question can be necessary at logarithmic adaptive depth, determine the output alphabet threshold under lies and erasures, and give sharp frame counts and a two-copy matrix example.
+<!-- connectiveessentialquestions:end -->
