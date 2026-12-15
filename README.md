@@ -8935,3 +8935,10 @@ The [guide](RealHierarchyAndGeometry/README.md) links proposed proofs on [closed
 <!-- arithmetic-tensor-engine:start -->
 - Arithmetic tensor geometry and the coloring reduction. [Integral Hilbert tests](ArithmeticTensorEngine/Integral.md), [counting at one prime](ArithmeticTensorEngine/Counting.md), [integral decompositions and powers](ArithmeticTensorEngine/Witness.md), [limits of direct measurements](ArithmeticTensorEngine/Limits.md), [diagonal observation costs](ArithmeticTensorEngine/Diagonal.md) and [adaptive transcripts](ArithmeticTensorEngine/Transcripts.md). Written proofs for review. The counting result uses succinct relation matrices. The general adelic applications assume the cited comparison theorems.
 <!-- arithmetic-tensor-engine:end -->
+
+
+<!-- observation-geometry-arithmetic-20261215:start -->
+### What observations determine
+
+[Six proof notes and two Engine examples](ObservationGeometryAndArithmetic/README.md) study adaptive real measurements, recovery of hidden tensor decompositions, observation costs over curves and number fields, and ordinal revision costs in integral dynamics. The package includes an exact rational certificate checker and a field-cost calculation. The mathematical proofs are informal.
+<!-- observation-geometry-arithmetic-20261215:end -->
