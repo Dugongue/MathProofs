@@ -8799,3 +8799,10 @@ The [guide](RealHierarchyAndGeometry/README.md) links proposed proofs on [closed
 
 [Lean proof over arbitrary fields](GraphicalTransport/Mathproof/GraphicalTransport.lean). For two supports with equally many edges, invertible left and right factors send every source edge unit into the target pattern exactly when they contain a graph isomorphism in their nonzero entries and the remaining coefficients respect neighborhood inclusion after this relabeling.
 <!-- graphicaltransport:end -->
+
+
+<!-- graphicaltensorisomorphism:start -->
+### Recognizing hidden graphical tensors and counting isomorphisms
+
+[Written proofs and executable checks](GraphicalTensorIsomorphism/README.md) recover unknown coordinate bases, count ordinary and determinant-constrained tensor isomorphisms over finite fields, and give a graph counting algorithm using matchings and finite constraints. On this tensor family both decision problems are equivalent to graph isomorphism under polynomial-time Turing reductions over fixed finite fields. Only the matrix support criterion is formalized in Lean.
+<!-- graphicaltensorisomorphism:end -->
