@@ -8966,3 +8966,10 @@ The [guide](RealHierarchyAndGeometry/README.md) links proposed proofs on [closed
 
 [Proofs, audit and finite checks](WitsenhausenValueAndPolicies/README.md) give a proposed exact solution by limits, a cost precision bound and a convergent choice of controllers. Further results address recurrent jumps, the cost of slope constraints and the gain over affine control at small weights. The audit discusses earlier claims and the remaining question of effective policy selection.
 <!-- witsenhausen-value-policies-20261215:end -->
+
+
+<!-- atlas-tensor-methods-20261215:start -->
+### Tensor methods for five ProofAtlas questions
+
+[Four proofs and reproducible checks](AtlasTensorMethods/README.md) address recurrence positivity, vertex and edge reconstruction, Shannon capacity under average tensor budgets, and trifferent codes of bounded width. The notes specify the hypotheses and the parts of each question that remain open.
+<!-- atlas-tensor-methods-20261215:end -->
