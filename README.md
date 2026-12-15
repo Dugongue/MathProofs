@@ -8959,3 +8959,10 @@ The [guide](RealHierarchyAndGeometry/README.md) links proposed proofs on [closed
 <!-- diagonal-tensor-complexity:start -->
 - Diagonal tensors and complexity. Written proofs for review on [concise binary orbit closure and commuting tuples](DiagonalTensorComplexity/Concise.md), [subrank and border subrank](DiagonalTensorComplexity/Subrank.md), [rank-one spanning](DiagonalTensorComplexity/Spanning.md), [symmetric border subrank for cubics](DiagonalTensorComplexity/Cubics.md) and [higher degrees](DiagonalTensorComplexity/Powers.md), [exact cubic restrictions](DiagonalTensorComplexity/Exact.md), [fixed-degree interpolation](DiagonalTensorComplexity/Interpolation.md) and [specialization over valued fields](DiagonalTensorComplexity/Specialization.md).
 <!-- diagonal-tensor-complexity:end -->
+
+
+<!-- witsenhausen-value-policies-20261215:start -->
+### Witsenhausen control and ProofAtlas 359
+
+[Proofs, audit and finite checks](WitsenhausenValueAndPolicies/README.md) give a proposed exact solution by limits, a cost precision bound and a convergent choice of controllers. Further results address recurrent jumps, the cost of slope constraints and the gain over affine control at small weights. The audit discusses earlier claims and the remaining question of effective policy selection.
+<!-- witsenhausen-value-policies-20261215:end -->

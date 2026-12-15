@@ -1,0 +1,45 @@
+# What the representation establishes, and what was claimed before
+
+**Review date 15 December 2026.** We examined the scalar Gaussian model in [ProofAtlas, edition 36, correction 5, item 359](https://www.proofatlas.ai/data/open-problems/top500-v36-status-5.json) and its [cited lecture statement](https://people.seas.harvard.edu/~ho/DEDS/OO/Lecture4/Slide01.html). The [public list](https://www.proofatlas.ai/open-problems/) displayed this item as open at the time of the review. This is an internal mathematical audit. It is independent of any status decision by ProofAtlas.
+
+## What counts as an answer?
+
+The question asks which laws attain the global minimum and what the exact expected cost is. It does not prescribe an elementary expression, a running time or a numerical benchmark. The [revised series construction](AtlasControl.md) gives a proposed answer if a convergent representation is accepted. At any fixed precision its calculation uses finite tables without a call to an unknown optimum. Taking its prescribed limits gives a pair. All paths that pass the specified tests give exactly the full set of optimal pairs up to null changes, allowing different paths to describe the same pair.
+
+The telescoping identity alone carries no force. The work is in constructing rational terms with an explicit error from the continuous optimum, enforcing a common first action across noise realizations, and showing that the entire selected sequence converges even if optimal pairs are tied. A cost approximation can converge while controllers keep alternating between distant minimizers. The nested tests address this separate issue.
+
+There is a genuine limitation. Given only a finite stage, the proof generally cannot certify distance to the **particular** optimal pair chosen by the limiting rule. The list argument approximates every true optimum by some entry, and finite levels can contain additional entries. An interpretation that requires a uniformly computable optimal policy to any prescribed action error remains unresolved. The [selection note](WSelection.md) separates these guarantees. The claim here concerns exact limits, with a computable cost for computable parameters.
+
+## Prior claims and overlap
+
+Searches covered the original problem and the variants of its name using terms for global solutions, exact cost, convergent selection, finite models, discretization, discontinuities, linear optimality and cheap control. We checked arXiv, indexed papers and proceedings, public problem trackers, and web results for publicly indexed code and preprints. We also searched for the title of the series note and for the combination of lexicographic selection with this counterexample. We considered the single-real-state, single-use information pattern separately from vector block coding, team equilibria and discrete variants.
+
+**An earlier claim exists.** In [Tsu-Shuan Chang, *On the Global Optimum of the Witsenhausen’s Counterexample*, workshop proceedings, printed pages 4–5, PDF pages 10–11](https://seor.vse.gmu.edu/~cchen9/2024Proceedings.pdf#page=10), Chang credits Witsenhausen with a theoretical solution. The cited [1988 paper](https://link.springer.com/article/10.1007/BF02551232) concerns reduction to an equivalent static problem. Chang's proposal then uses simulated annealing on a discretization, discusses convergence in probability there and explicitly recognizes the insufficiency of a necessary optimality condition. We found no construction in that abstract of the exact continuous value together with globally minimizing continuous-model policies.
+
+| Related work | What it already gives | Distinction relevant here |
+|---|---|---|
+| [Witsenhausen, 1968](https://mcrotk.github.io/courses/references/counterexample.pdf) and [Wu and Verdú, 2011](https://www.stat.yale.edu/~yw562/reprints/wasswitz.cdc11.pdf) | Existence, controller structure and a distributional formulation via transport | We use these foundations. Existence by itself leaves the choice of an optimizer unspecified. |
+| [McEneaney, 2015](https://www.sciencedirect.com/science/article/pii/S0005109815000886) and [Telsang, Djouadi and Charalambous](https://arxiv.org/abs/2009.13680) | Monotone numerical improvement and person-by-person optimization | A pair allowing no improvement by either controller alone can still admit a joint improvement. |
+| [Saldi, Yüksel and Linder](https://arxiv.org/abs/1511.04657) | Approximation of the optimal cost by finite problems, including this counterexample | Finite approximation has clear precedent. We give precision bounds, a coherent selection and a proof of convergence of both realized actions. |
+| [Zhu, Section 4 and the convergence discussion](https://arxiv.org/pdf/2609.18992) | Costs approaching the optimum via finite-support laws, with weak limit points of exact finite minimizers optimal | This is close prior work. We specify an entire converging sequence, avoiding an unspecified subsequence and exact nonlinear finite minimizers as inputs. |
+| [Lu and Li, version 2, 10 December 2026](https://arxiv.org/abs/2610.25853v2) | A claimed exact classification of the linear region and uniqueness there | That result would identify the optimal policy in its region. The nonlinear regime is essential to the full question. The [first version](https://arxiv.org/abs/2610.25853v1) makes a different structural claim. We cite the versions separately. |
+| [Mergen, December 2026](https://www.gokhanmergen.com/agentic-information-theory/papers/witsenhausen-certified-lower-bound.html) | A certified lower bound at the conventional benchmark | A benchmark bound leaves a gap. The present work makes no new numerical record claim. |
+
+The review found no earlier publication establishing the same combination of certified value precision and an all-parameter, deterministic, convergent selection of globally optimal controllers. This finding is limited to public material found and accessible by the review date. It does not exclude unseen, unindexed or unpublished work. In particular, the underlying ideas of finite approximation and compactness have predecessors. We do not claim absolute priority.
+
+
+## Audit of the series argument
+
+We found no fatal gap in the construction under the interpretation above. The revision specifies the choice of cutoffs for real parameters, the rounding precision in the finite tables and the representatives used for pointwise comparisons. The proof of the series does not rely on the stronger results about jumps, complexity or small penalties.
+
+| Section | Question checked | Reason for the conclusion |
+|---|---|---|
+| 1 | Which variables are actions? | The two controls are the change in the first state and the negative of the estimate. Using the squared parameter convention requires squaring the parameter exactly once. |
+| 2 | Could compactification change the infimum? | Comparison with the zero pair bounds the second moment of the intermediate state on the relevant sublevel. Every posterior there fits inside the coefficient bounds, denominator floor and clipping envelope. Conversely each arbitrary code yields an admissible decoder. |
+| 3 | Do the tails and truncations hold uniformly? | The quadratic first cost confines conditional minimizers. The linear decoder envelope bounds both omitted Gaussian tails. On the remaining box the power series and its derivative have geometric tails, and the denominator has a uniform positive lower bound. |
+| 4 | Does finite minimization give the controller extra information? | Each row uses a single action chosen after summing the noise cells for each candidate. The mesh comparison works in both directions. Lower approximations to the two sets of cell masses have total mass at most one, preventing amplification in the outer average. |
+| 5 | Could the selected sequence oscillate between optima? | Earlier tests are retained, even when successive rectangles are not nested. Lexicographic minima with zero padding have monotone prefixes. The cost budget for the selected policy is at most $15\eta$ with $\eta=2^{-p}/32$. Conditional near-minimality and the countable tie set turn prefix convergence into action convergence. |
+| 6 | Can the analytic bound miss a discontinuity? | At a jump, both endpoint derivatives agree. Each disjoint jump interval contains a zero of the second derivative. A positive second difference supplies a uniform nonzero center for Jensen's bound. The resulting count is local. |
+| 7 | What does the error estimate cover? | Comparing a near-minimizer at $x$ with exact minimizers at $x\pm h$ bounds its displacement after integration. The posterior variance controls propagation to the second action. The estimate applies along the path of each exact pair. A finite list may also contain policies far from that pair. |
+
+The [checks](WChecks.md) exercise the comparison inequality and tie selection, polynomial branch integration, a ramp integral, two posterior examples and the small-weight constants. Their conclusions are confined to the tested cases. No general-purpose solver, machine-checked proof or independent refereeing is implied.
