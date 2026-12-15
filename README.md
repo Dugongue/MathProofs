@@ -8973,3 +8973,10 @@ The [guide](RealHierarchyAndGeometry/README.md) links proposed proofs on [closed
 
 [Four proofs and reproducible checks](AtlasTensorMethods/README.md) address recurrence positivity, vertex and edge reconstruction, Shannon capacity under average tensor budgets, and trifferent codes of bounded width. The notes specify the hypotheses and the parts of each question that remain open.
 <!-- atlas-tensor-methods-20261215:end -->
+
+
+<!-- witsenhausen-extensions-20261215:start -->
+### Witsenhausen control beyond Gaussian sources
+
+[Source laws, optimal actions and certificates](WitsenhausenExtensions/README.md) extends the convergent construction to arbitrary scalar source laws with Gaussian noise. The notes give examples where no uniform choice of an exact optimizer is computable, analytic restrictions on nonlinear Gaussian policies, a rational benchmark upper bound and an exact finite control example for the Universal Engine. Uniform selection on the single Gaussian family remains unresolved here.
+<!-- witsenhausen-extensions-20261215:end -->
