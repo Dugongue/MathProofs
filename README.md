@@ -9138,3 +9138,8 @@ The numbers refer to the [December 13 ProofAtlas list](https://www.proofatlas.ai
 <!-- binary-field-crossovers-extensions:start -->
 - [Extension degrees, code equivalence and modular tensors](BinaryFieldCrossovers/Further.md) — Six written proofs on the dimension-three threshold for determinant transport, binary rank-two completion with exponential extension degree, moving-coordinate code constraints, and exact witness counts in modular tensor reduction.
 <!-- binary-field-crossovers-extensions:end -->
+
+
+<!-- tensor-engine-extensions:start -->
+- [Universal Engine extensions for tensor determinants](TensorEngineExtensions/README.md) — Exact prime-field counts and witnesses by determinant triple, with informal polynomial-time results under conditions on slice spaces, auxiliary orbits or equation decompositions. The unrestricted reduction to ordinary TI remains open.
+<!-- tensor-engine-extensions:end -->
