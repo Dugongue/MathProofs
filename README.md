@@ -8918,3 +8918,8 @@ The [guide](RealHierarchyAndGeometry/README.md) links proposed proofs on [closed
 
 [Projective quadrics and prescribed curvature](ConnectiveNirenberg/README.md) gives a limit criterion for arbitrary smooth inputs, a fixed-dimensional reduction for positive data, and finite solution counts on an open dense class. Further arguments treat closure, concentration and a nonlocal index test.
 <!-- connectivenirenberg:end -->
+
+
+<!-- arithmetic-tensor-bounds:start -->
+- [Prime-dependent scale selection and direct sums](ArithmeticTensorBounds/ScaleSelection.md) and [weighted Fourier bounds for partial swaps](ArithmeticTensorBounds/PartialSwaps.md). Mathematical proofs. The first note assumes the simultaneous adelic comparison theorem. The second bounds a termwise correction strategy.
+<!-- arithmetic-tensor-bounds:end -->
