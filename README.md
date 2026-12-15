@@ -9109,3 +9109,8 @@ The numbers refer to the [December 13 ProofAtlas list](https://www.proofatlas.ai
 
 [Verification code](AtlasFiniteBounds/Checks.md) includes two Python certificates and one supporting Lean lemma. The full proofs are informal.
 <!-- atlas-finite-bounds:end -->
+
+
+<!-- binary-field-crossovers:start -->
+- [Binary fields, modular tensors and Polynomial Calculus](BinaryFieldCrossovers/README.md) — Written proofs of a reduction in both directions for coupled determinant transport with exponent witnesses, an exact multilinear extension criterion and a sharp specialization bound for bounded-degree refutations. Lean covers the indicated integer lemma.
+<!-- binary-field-crossovers:end -->
