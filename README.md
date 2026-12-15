@@ -9025,3 +9025,10 @@ The [guide](RealHierarchyAndGeometry/README.md) links proposed proofs on [closed
 <!-- dictionary-frontiers-2026:start -->
 - [Dynamic dictionaries, noisy observations and sparse tensor sections](DictionaryFrontiers/README.md) gives an exact seed threshold under deletion and adaptive questions, linear-size border-rank sections, special-linear orbit tests and edges critical for rational Shannon capacities. Written proofs.
 <!-- dictionary-frontiers-2026:end -->
+
+
+<!-- kronecker-tilings-20261215:start -->
+### Kronecker coefficients by tiling three-way tables
+
+[Four proofs and an executable example](KroneckerTilings/README.md) propose a finite positive interpretation for all partition triples using exact covers by tableau relabelings. The general construction requires global search. Separate polynomial witness rules cover restricted families involving directed edges, ballot tableaux and binary tables near a simplex. General membership in #P remains open here.
+<!-- kronecker-tilings-20261215:end -->
