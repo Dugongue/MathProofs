@@ -9083,3 +9083,10 @@ Five mathematical notes build on arguments from Lance Fortnow's December 2026 pa
 
 [Seven written proofs for review](ChowlaDecisions/README.md) study binary tensor restrictions and rigidity, identifiability under renewal sampling, lattice effects in decentralized control, affine graphs, random induced samples and zero-error capacity. The Liouville applications assume primitive Dirichlet GRH. The notes separate the unconditional results and include finite checks.
 <!-- chowla-decisions:end -->
+
+
+<!-- tensor-witnesses-and-observations:start -->
+### Tensor witnesses, finite extensions and adaptive observation costs
+
+[Five written proofs](TensorWitnessesAndObservations/README.md) give a product formula for full-subrank witnesses, classify extension degrees for restriction and isomorphism, and determine adaptive measurement costs and quantum storage bounds. Integral attainment can be undecidable at every finite power even with maximal asymptotic subrank. A commutation lemma in the coalition proof was checked in Lean.
+<!-- tensor-witnesses-and-observations:end -->
