@@ -9188,3 +9188,8 @@ The numbers refer to the [December 13 ProofAtlas list](https://www.proofatlas.ai
 <!-- mcsp100-20261215:start -->
 - [One truth table for circuit minimization](MCSP100/README.md) proposes a conditional single-query reduction with near-linear advice and quasipolynomial time, and characterizes approximate completion of partial tables. These informal arguments leave deterministic polynomial-time many-one hardness of MCSP open.
 <!-- mcsp100-20261215:end -->
+
+
+<!-- regular-galois-wreath-descent:start -->
+- [Regular inverse Galois over the rationals](RegularGalois/README.md) — Proposed proofs for wreath products with symmetric and alternating groups in sufficiently large degrees, descent results and an exact degree-18 example. The general problem remains open.
+<!-- regular-galois-wreath-descent:end -->
