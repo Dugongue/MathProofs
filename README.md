@@ -9076,3 +9076,10 @@ Five mathematical notes build on arguments from Lance Fortnow's December 2026 pa
 
 [Five supporting lemmas in Lean](SymmetricQueriesAndCapacity/Lemmas.md) cover individual steps. The full proofs are written arguments for review.
 <!-- symmetric-queries-and-capacity:end -->
+
+
+<!-- chowla-decisions:start -->
+### Ordinary Chowla and finite decisions
+
+[Seven written proofs for review](ChowlaDecisions/README.md) study binary tensor restrictions and rigidity, identifiability under renewal sampling, lattice effects in decentralized control, affine graphs, random induced samples and zero-error capacity. The Liouville applications assume primitive Dirichlet GRH. The notes separate the unconditional results and include finite checks.
+<!-- chowla-decisions:end -->
