@@ -8813,3 +8813,10 @@ The [guide](RealHierarchyAndGeometry/README.md) links proposed proofs on [closed
 
 [Written proofs for independent review](WitnessComplexity/README.md) give complex NP-hardness and real $\exists\mathbb R$-completeness for symmetric subrank and its border version in fixed degree at least four, and for several orbit closure problems starting with cubic forms. Other proofs treat exact subrank over arbitrary fields, mixture compression, matrix spaces with a minimum rank gap, quantum separability and additive border rank gaps. The arguments are informal.
 <!-- witnesscomplexity:end -->
+
+
+<!-- rectangulargridelimination:start -->
+### Exact rectangle elimination on rectangular grids
+
+[Proof and finite certificates](RectangularGridElimination/README.md) give the minimum number of unit edges meeting every rectangular outline for all positive grid dimensions. At height four the minimum is the ceiling of 30 times the width divided by 11 for widths at least four. Each optimum at width 11k factors uniquely into k blocks with 72 choices apiece. The written proof includes executable checks.
+<!-- rectangulargridelimination:end -->
