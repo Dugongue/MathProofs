@@ -9001,3 +9001,10 @@ The [guide](RealHierarchyAndGeometry/README.md) links proposed proofs on [closed
 
 [This study of capacity formulas, coding bounds and uniqueness](BinaryDeletionCapacity/README.md) gives two exact series representations for independent review, uniform finite-length bounds and a quantitative proof of uniqueness of the stationary maximizing input. The notes discuss earlier series results, check the switching argument and give reproducible finite tests.
 <!-- binary-deletion-capacity-20261215:end -->
+
+
+<!-- gaussian-witsenhausen-results-20261215:start -->
+### Single-Gaussian Witsenhausen policies and bounds
+
+[Research notes and verification](GaussianWitsenhausen/README.md) study policy selection at the linearity boundary, restrictions on ties, a proposed exclusion of elementary formulas in the nonlinear regime, convergence under residue information and a computer-assisted lower bound at the standard benchmark. Uniqueness throughout the nonlinear region and a matching benchmark bound remain open here.
+<!-- gaussian-witsenhausen-results-20261215:end -->
