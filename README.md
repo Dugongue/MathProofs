@@ -9158,3 +9158,8 @@ The numbers refer to the [December 13 ProofAtlas list](https://www.proofatlas.ai
 <!-- completion-coupled-observations-and-tensors:start -->
 - [Binary completion, elliptic code recognition and tensors over finite rings](BinaryFieldCrossovers/Fourth.md) — Optimal field patterns for degrees supported on fixed primes, exact support under one coupled observation, recognition through half rate, and a free tensor reduction with witness and count recovery.
 <!-- completion-coupled-observations-and-tensors:end -->
+
+
+<!-- tensor-search-bounds:start -->
+- [Tensor determinant search bounds and hidden products](TensorSearchBounds/README.md) â€” Exponential obstructions to three search methods, polynomial recovery of hidden matrix brackets, and ordinary TI algorithms for hidden extension field actions. Includes exact counting extensions. Informal proofs. The unrestricted TI reduction remains open.
+<!-- tensor-search-bounds:end -->
