@@ -9178,3 +9178,8 @@ The numbers refer to the [December 13 ProofAtlas list](https://www.proofatlas.ai
 <!-- capacity-laws-2026:start -->
 - [Laws of Shannon capacity](CapacityLaws/README.md) proves invariance under shared coordinates and changes of order, a chain rule for arbitrary graph substitution, sharp bounds on the number of channel states, and recovery from optimal codes. Written proofs.
 <!-- capacity-laws-2026:end -->
+
+
+<!-- nonuniform-hecke-limits-20261215:start -->
+[Nonuniform Hecke limits](NonuniformHeckeLimits/README.md) gives a counterexample to the unrestricted wording of ProofAtlas 105 on a connected compact arithmetic quotient with a reducible lattice. Every joint eigenbasis has a nonuniform subsequential limit. The irreducible case is outside this argument.
+<!-- nonuniform-hecke-limits-20261215:end -->
