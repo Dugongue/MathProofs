@@ -8980,3 +8980,10 @@ The [guide](RealHierarchyAndGeometry/README.md) links proposed proofs on [closed
 
 [Source laws, optimal actions and certificates](WitsenhausenExtensions/README.md) extends the convergent construction to arbitrary scalar source laws with Gaussian noise. The notes give examples where no uniform choice of an exact optimizer is computable, analytic restrictions on nonlinear Gaussian policies, a rational benchmark upper bound and an exact finite control example for the Universal Engine. Uniform selection on the single Gaussian family remains unresolved here.
 <!-- witsenhausen-extensions-20261215:end -->
+
+
+<!-- atlas-optimal-behavior-20261215:start -->
+### Finite observations and optimal behavior
+
+[Five research notes](AtlasOptimalBehavior/README.md) study the unique stationary input proposed for the deletion channel, Gaussian quantization in Grothendieck’s inequality, site percolation thresholds, near-optimal voting rules and uniform density of tetrahedron packings. The manuscripts include finite checks and distinguish effective value representations from unresolved optimality questions.
+<!-- atlas-optimal-behavior-20261215:end -->
