@@ -8930,3 +8930,8 @@ The [guide](RealHierarchyAndGeometry/README.md) links proposed proofs on [closed
 
 [Four proof notes](RepdigitsPellFermatAndTensorBounds/README.md) derive a three-base repdigit classification, uniform Pell index cutoffs, sharp obstructions to sharing generalized Fermat solutions, and bounds combining several tensor precisions at one prime. The notes state the dependencies on OpenAI’s December 14 manuscripts and abc. They include finite checks and have no formal verification.
 <!-- repdigits-pell-fermat-tensor-20261215:end -->
+
+
+<!-- arithmetic-tensor-engine:start -->
+- Arithmetic tensor geometry and the coloring reduction. [Integral Hilbert tests](ArithmeticTensorEngine/Integral.md), [counting at one prime](ArithmeticTensorEngine/Counting.md), [integral decompositions and powers](ArithmeticTensorEngine/Witness.md), [limits of direct measurements](ArithmeticTensorEngine/Limits.md), [diagonal observation costs](ArithmeticTensorEngine/Diagonal.md) and [adaptive transcripts](ArithmeticTensorEngine/Transcripts.md). Written proofs for review. The counting result uses succinct relation matrices. The general adelic applications assume the cited comparison theorems.
+<!-- arithmetic-tensor-engine:end -->
