@@ -8827,3 +8827,10 @@ The [guide](RealHierarchyAndGeometry/README.md) links proposed proofs on [closed
 
 [Written proofs for review](ConnectiveObservationLaws/README.md) give exact criteria for finite observation trees and for replacing a subsystem in every surrounding problem. They relate multiple coverage to field degree, establish sharp tests for matrix errors and identify a projection constant as the optimal loss in transporting answers along a graph.
 <!-- connectiveobservationlaws:end -->
+
+
+<!-- connectivecertificatecosts:start -->
+### Recovering certificates and answers from restricted observations
+
+[Four written proofs](ConnectiveCertificateCosts/README.md) relate generic observations to faces of the dual error ball, classify fixed observation sets with lies and erasures, give exact obstruction sizes for strategy tables on forests and distinguish one-direction estimates from exact operator error.
+<!-- connectivecertificatecosts:end -->
