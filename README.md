@@ -9168,3 +9168,8 @@ The numbers refer to the [December 13 ProofAtlas list](https://www.proofatlas.ai
 <!-- capacity-crossings-2026:start -->
 - [How long can Shannon capacity stay hidden?](CapacityCrossings/README.md) gives stretched-exponential delays, identical near-optimal codes, auxiliary graph tests and growth laws for capacities. A separate paper proves simultaneous transcendence for families of fixed channel states. Written proofs.
 <!-- capacity-crossings-2026:end -->
+
+
+<!-- atlas-counting-methods-20261215:start -->
+[Four counting problems from ProofAtlas](AtlasCountingMethods/README.md) presents a nonrecursive mask formula for Kazhdan–Lusztig polynomials, a signature formula for kissing numbers, a counterexample to an exact matching test and bounds on reset words. The unrestricted matching and synchronization questions remain open here. No new numerical kissing number is claimed.
+<!-- atlas-counting-methods-20261215:end -->
