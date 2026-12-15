@@ -9193,3 +9193,8 @@ The numbers refer to the [December 13 ProofAtlas list](https://www.proofatlas.ai
 <!-- regular-galois-wreath-descent:start -->
 - [Regular inverse Galois over the rationals](RegularGalois/README.md) — Proposed proofs for wreath products with symmetric and alternating groups in sufficiently large degrees, descent results and an exact degree-18 example. The general problem remains open.
 <!-- regular-galois-wreath-descent:end -->
+
+
+<!-- capacity-attainment-20261215:start -->
+- [When can a finite code attain Shannon capacity?](CapacityAttainment/README.md) classifies the attaining lengths, including a graph first attaining at three uses. Further proofs cover mixed schedules, rational values, approximation on Cayley graphs and changing channel states.
+<!-- capacity-attainment-20261215:end -->
