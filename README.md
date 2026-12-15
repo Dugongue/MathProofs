@@ -8862,3 +8862,10 @@ The [guide](RealHierarchyAndGeometry/README.md) links proposed proofs on [closed
 
 [Mathematical proofs](ConnectiveObservationCosts/README.md) represent uniform Turán densities and finite extremal numbers as observation costs, evaluate a three-answer case, and separate adaptive prices for identical fixed observation laws. Further results give a rank formula for compression differences on graphs, an exact shared-error verification price and bounds for coupled Toeplitz blocks.
 <!-- connectiveobservationcosts:end -->
+
+
+<!-- connectiveexactrecovery:start -->
+### Exact simultaneous tests and rigidity of observation patterns
+
+[Written proofs for independent review](ConnectiveExactRecovery/README.md) establish the operator distance threshold for two copies and hence for every multiplicity at least two. Other arguments determine the cost of realizing erasure patterns and give reconstruction and stability bounds for optimal observation sets.
+<!-- connectiveexactrecovery:end -->
