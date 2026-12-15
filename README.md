@@ -8911,3 +8911,10 @@ The [guide](RealHierarchyAndGeometry/README.md) links proposed proofs on [closed
 
 [Proofs and rank-by-rank notes for 129–500](ConnectiveAtlas500/README.md) give countable criteria for prescribed spherical curvature and first-passage shapes, sharp bounds for matching finite curvature data, and a related counting argument for Kazhdan–Lusztig coefficients.
 <!-- connectiveatlas500:end -->
+
+
+<!-- connectivenirenberg:start -->
+### The Nirenberg problem on the round sphere
+
+[Projective quadrics and prescribed curvature](ConnectiveNirenberg/README.md) gives a limit criterion for arbitrary smooth inputs, a fixed-dimensional reduction for positive data, and finite solution counts on an open dense class. Further arguments treat closure, concentration and a nonlocal index test.
+<!-- connectivenirenberg:end -->
