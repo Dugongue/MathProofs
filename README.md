@@ -9121,3 +9121,8 @@ The numbers refer to the [December 13 ProofAtlas list](https://www.proofatlas.ai
 
 [Six written proofs](TensorObservationLaws/README.md) give exact local dimensions for pure encodings of overlapping classical secrets, sharp adaptive recovery prices for tree tensors over sufficiently large finite fields, and a classification of observation systems implemented by extension degrees. Further results prescribe witness recovery costs and determine levels of the finite Ershov hierarchy for tensor query budgets. The numerical induction in the storage proof was checked in Lean.
 <!-- tensor-observation-laws:end -->
+
+
+<!-- capacity-arithmetic-2026:start -->
+- [Arithmetic of Shannon capacity](CapacityArithmetic/README.md) proves that every nonnegative real algebraic number occurs as the exact excess over the independence number. It gives rational denominator bounds and superpolynomial delays before the first improvement in code size. Written proofs.
+<!-- capacity-arithmetic-2026:end -->
