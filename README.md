@@ -8820,3 +8820,10 @@ The [guide](RealHierarchyAndGeometry/README.md) links proposed proofs on [closed
 
 [Proof and finite certificates](RectangularGridElimination/README.md) give the minimum number of unit edges meeting every rectangular outline for all positive grid dimensions. At height four the minimum is the ceiling of 30 times the width divided by 11 for widths at least four. Each optimum at width 11k factors uniquely into k blocks with 72 choices apiece. The written proof includes executable checks.
 <!-- rectangulargridelimination:end -->
+
+
+<!-- connectiveobservationlaws:start -->
+### Finite strategies, shared answers and observation costs
+
+[Written proofs for review](ConnectiveObservationLaws/README.md) give exact criteria for finite observation trees and for replacing a subsystem in every surrounding problem. They relate multiple coverage to field degree, establish sharp tests for matrix errors and identify a projection constant as the optimal loss in transporting answers along a graph.
+<!-- connectiveobservationlaws:end -->
