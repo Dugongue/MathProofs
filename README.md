@@ -9126,3 +9126,10 @@ The numbers refer to the [December 13 ProofAtlas list](https://www.proofatlas.ai
 <!-- capacity-arithmetic-2026:start -->
 - [Arithmetic of Shannon capacity](CapacityArithmetic/README.md) proves that every nonnegative real algebraic number occurs as the exact excess over the independence number. It gives rational denominator bounds and superpolynomial delays before the first improvement in code size. Written proofs.
 <!-- capacity-arithmetic-2026:end -->
+
+
+<!-- tensor-measurement-arithmetic:start -->
+### Tensor measurements, arithmetic and storage
+
+[Seven written proofs](TensorMeasurementArithmetic/README.md) relate witness recovery costs to finite-field point counts and local zeta functions. They also give a matroid formula for quantum storage with a single erasure, explicit arithmetic tests for storage design, bounds on rank-limited probes, optimal multipliers for field observations and a computability separation for noisy networks. The normalized arithmetic identities were checked in Lean. Two small binary upper bounds use finite computations.
+<!-- tensor-measurement-arithmetic:end -->

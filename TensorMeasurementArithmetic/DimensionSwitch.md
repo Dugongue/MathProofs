@@ -1,0 +1,31 @@
+# A one-dimensional change in the sensor limit can change computability
+
+We combine Galois descent with the noisy network problem. This time the input is one of finitely many three-tensors over the **binary field**. A station may use **any** nonzero three-tensor $M$ with each side at most $B$. Its reply on input $T$ is the ordinary isomorphism class of $T\otimes M$ over that same field, with independent changes of basis. To count as one bit the reply must take at most two values on the input family. The station may label them by bits, including constant postprocessing. No other restriction on $M$ is imposed.
+
+**Theorem.** There are four fixed inputs, diagonal after finite extension, a fixed binary target on them, and a computable graph of maximum degree five with computable finite neighbor lists, with the following properties.
+
+* Each vertex chooses four sensors before learning its partner. Any adjacent pair must decide the target on their common input despite two arbitrary substitutions among the eight reported bits.
+* At $B=6$ a global design exists, yet none is computable. Every finite subgraph has an effectively findable design.
+* At $B=7$ the same sensor repeated everywhere works. The first successful new binary partition has a unique minimum multiplier up to isomorphism, the trace form of $\mathbb F_{2^7}$.
+
+These conclusions hold after any fixed positive power of the inputs. The sensor cap refers to the multiplier before taking any optional positive power of it. The latter powers also leave the observations unchanged.
+
+## Pricing a list of binary partitions
+
+Take a list of distinct nonconstant unordered binary partitions of a finite set of at least three worlds, separating the worlds collectively. Assign them distinct primes $p_i$, with at least two primes. There are tensors $T_x$ for which the **entire** list of available nonconstant binary partitions under the cap $B$ is precisely those with $p_i\le B$.
+
+Let $n=\prod_i p_i$ and $G$ be the cyclic group of order $n$ of the extension $\mathbb F_{2^n}/\mathbb F_2$. For each $i$ put $H_i$ equal to the subgroup of index $p_i$. Use the [mark construction](ExtensionMultipliers.md) as follows. In the rational space of finite $G$-sets take an element with mark one at $H_i$ and zero at all other subgroups. Such elements exist because the matrix of fixed-point counts on transitive sets is triangular with nonzero diagonal. Clear denominators. For each world sum these signed elements weighted by its bits, and add the same sufficiently large genuine set to make all orbit multiplicities nonnegative. Denote the resulting sets by $X_x$. They all have equal size because each $H_i$ is nontrivial. Use the trace forms $T_x=\delta_{X_x}$ of their finite étale algebras. These are explicit over the binary field, using one field per cyclic orbit. They are distinct up to isomorphism since the marks separate the worlds.
+
+To allow an arbitrary multiplier, enlarge the splitting field to $\mathbb F_{2^l}$ containing the original extension and defining all geometric primitive summands of the concise part of $M$. Write $G'$ for the cyclic group of order $l$, mapping onto $G$. For a subgroup $J$ of $G'$ the inflated mark of $X_x$ is its mark at the image of $J$. By the sharp test in [Extension multipliers, Section 4](ExtensionMultipliers.md), two replies agree exactly when the marks agree at every subgroup fixing some primitive summand of $M$. Thus the partition returned is the common refinement of the bits for which some such subgroup maps onto $H_i$.
+
+Two distinct nonconstant binary partitions have a common refinement with at least three cells. So a nonconstant binary reply sees just one of the specified bits. If it sees bit $i$, take the stabilizer $K$ of the summand fixed by the witnessing subgroup. Its image contains $H_i$ and therefore equals $H_i$ or $G$. The second option exposes every bit by taking subgroups of $K$ mapping onto the other $H_j$, contradicting the binary condition. Thus $[G':K]\ge p_i$. Each summand uses at least one dimension per side. The trace form of $\mathbb F_{2^{p_i}}$ achieves the bound, exposing just this bit.
+
+If all sides are at most $p_i$ and the bit is seen, there is exactly one orbit of that size, with one dimension per mode per summand and no discarded kernels. Its stabilizer is the inverse image of $H_i$. Choose bases of the three lines at one summand over its stabilizer field, scaling one to make the coefficient one, and transport around the orbit. Descent identifies the multiplier with the stated trace form. The same proof applies with positive powers because marks of products multiply, so their positive support and equality on nonnegative counts are unchanged.
+
+## The graph
+
+Take worlds $x\in\mathbb F_2^2$. Assign primes $2,3,5$ to the three nonzero linear forms and assign $7$ to the partition $\{0\}$ versus its complement. Require the bit testing $x=0$. Under cap six every nonconstant sensor is an affine binary question up to choice of bit labels. The available nonconstant affine questions are all present.
+
+Each affine question agrees with its value at zero at some nonzero world. In a list of four questions some nonzero world therefore agrees at least twice. Color the vertex by the first such world. Two vertices of the same color would have at least four agreements between their zero and same nonzero strings, leaving distance at most four. Two substitutions can confuse them. Conversely assign to each vertex one copy of each nonzero linear form and repeat the one vanishing at its color. On an edge of distinct colors any nonzero world agrees with zero in at most three positions, so distance at least five permits decoding.
+
+This is an effective equivalence with proper three-colorings. All individual tensor comparisons here can be made by exhaustive finite search, so a computable list assignment supplies a computable coloring. Use the degree-five graph constructed in [Uniform sensors, Sections 4 and 5](UniformSensors.md) from a nonempty effectively closed binary class without a computable member. This proves the cap-six assertions. At seven the trace multiplier revealing the target itself can be repeated throughout. Each finite graph and every individual reply is decidable. The distinction is whether all station lists can be selected by a single algorithm.
