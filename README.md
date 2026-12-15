@@ -8883,3 +8883,10 @@ The [guide](RealHierarchyAndGeometry/README.md) links proposed proofs on [closed
 
 [Three proofs](ConnectiveWitnessExtensions/README.md) give completion criteria for equiangular lines and cyclic sign rows, and reduce a matrix multiplication border rank question to intersections with points, lines and conics.
 <!-- connectivewitnessextensions:end -->
+
+
+<!-- connectivewitnesscriteria:start -->
+### Exact witnesses and their limits
+
+[Weighted cubics and unit distances](ConnectiveWitnessCriteria/README.md) give a coefficient criterion at symmetric border rank sixteen and an obstruction to inferring exact color constraints from increasingly accurate placements.
+<!-- connectivewitnesscriteria:end -->
