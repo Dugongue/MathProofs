@@ -9095,3 +9095,17 @@ Five mathematical notes build on arguments from Lance Fortnow's December 2026 pa
 <!-- tensor-determinants-by-matrix-sums:start -->
 - [Simultaneous tensor determinants from matrix sums and classical groups](TensorDeterminantsByMatrixSums/README.md) — Informal fixed-field proofs of joint determinant recovery from sums of paired maps, logarithmic equation width, and large classical actions on a flag. One ordinary TI query suffices under a matrix group cover condition. The unrestricted reduction remains open.
 <!-- tensor-determinants-by-matrix-sums:end -->
+
+
+<!-- atlas-finite-bounds:start -->
+### Effective bounds and exact identities for four Atlas problems
+
+The numbers refer to the [December 13 ProofAtlas list](https://www.proofatlas.ai/data/open-problems/top500-v36-status-5.json). These are written proofs for review.
+
+* [357 · Lieb–Oxford constant](AtlasFiniteBounds/Coulomb.md) gives a proposed exact rational series with an explicit tail bound, a matching construction and a fixed-particle convergence rate of $O(N^{-1/6})$. The enumeration is impractical for numerical estimates.
+* [193 · Qubit depolarizing channel](AtlasFiniteBounds/Depolarizing.md) extends the interval of exact capacity through replacement probability $1861963953444/26396472965083$ and proves uniqueness there. Intermediate noise remains open.
+* [483 · Three-dimensional loop erasure](AtlasFiniteBounds/ErasedWalk.md) gives a rational series and an unbiased estimator with finite expected bit cost. A numerical error cutoff for the exponent is still missing.
+* [499 · Random-order matching](AtlasFiniteBounds/Arrivals.md) gives an upper bound below 0.816736, including on balanced graphs with perfect matchings. The exact ratio remains open.
+
+[Verification code](AtlasFiniteBounds/Checks.md) includes two Python certificates and one supporting Lean lemma. The full proofs are informal.
+<!-- atlas-finite-bounds:end -->
