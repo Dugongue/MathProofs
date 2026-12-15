@@ -9047,3 +9047,8 @@ Five mathematical notes build on arguments from Lance Fortnow's December 2026 pa
 
 [Five supporting lemmas in Lean](QueriesCodesAndArithmetic/Lemmas.md) cover individual steps. The full proofs are written arguments for review.
 <!-- queries-codes-and-arithmetic:end -->
+
+
+<!-- concise-universality-2026:start -->
+- [Concise tensors, rational graph capacities and feedback](ConciseUniversality/README.md) gives real and algebraic border-rank hardness with rank-one radical bases, exact scheme sections, a linear threshold in the denominator for rational Shannon capacities and a strict feedback advantage for deletion channels. Written proofs.
+<!-- concise-universality-2026:end -->
