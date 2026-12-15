@@ -9163,3 +9163,8 @@ The numbers refer to the [December 13 ProofAtlas list](https://www.proofatlas.ai
 <!-- tensor-search-bounds:start -->
 - [Tensor determinant search bounds and hidden products](TensorSearchBounds/README.md) â€” Exponential obstructions to three search methods, polynomial recovery of hidden matrix brackets, and ordinary TI algorithms for hidden extension field actions. Includes exact counting extensions. Informal proofs. The unrestricted TI reduction remains open.
 <!-- tensor-search-bounds:end -->
+
+
+<!-- capacity-crossings-2026:start -->
+- [How long can Shannon capacity stay hidden?](CapacityCrossings/README.md) gives stretched-exponential delays, identical near-optimal codes, auxiliary graph tests and growth laws for capacities. A separate paper proves simultaneous transcendence for families of fixed channel states. Written proofs.
+<!-- capacity-crossings-2026:end -->
