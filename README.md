@@ -9059,3 +9059,8 @@ Five mathematical notes build on arguments from Lance Fortnow's December 2026 pa
 
 [Audit, polynomial witness rules and limits](KroneckerAudit/README.md) covers both energy layers above a simplex, positive reductions using blocks and individual rows, and a size obstruction for explicit modular witnesses on squares. General membership in #P remains open in this work.
 <!-- kronecker-audit-20261215:end -->
+
+
+<!-- one-column-2026:start -->
+- [Rational Shannon capacities, imperfect feedback and one-column tensor sections](OneColumn/README.md) gives many rational capacities with identical initial independence numbers, sharp loss laws for noisy deletion feedback, finite schemes in one column and robust border cactus obstructions at all powers. Written proofs.
+<!-- one-column-2026:end -->
