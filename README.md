@@ -9133,3 +9133,8 @@ The numbers refer to the [December 13 ProofAtlas list](https://www.proofatlas.ai
 
 [Seven written proofs](TensorMeasurementArithmetic/README.md) relate witness recovery costs to finite-field point counts and local zeta functions. They also give a matroid formula for quantum storage with a single erasure, explicit arithmetic tests for storage design, bounds on rank-limited probes, optimal multipliers for field observations and a computability separation for noisy networks. The normalized arithmetic identities were checked in Lean. Two small binary upper bounds use finite computations.
 <!-- tensor-measurement-arithmetic:end -->
+
+
+<!-- binary-field-crossovers-extensions:start -->
+- [Extension degrees, code equivalence and modular tensors](BinaryFieldCrossovers/Further.md) — Six written proofs on the dimension-three threshold for determinant transport, binary rank-two completion with exponential extension degree, moving-coordinate code constraints, and exact witness counts in modular tensor reduction.
+<!-- binary-field-crossovers-extensions:end -->
