@@ -9527,3 +9527,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- compact-query-coverage:start -->
 - [Finite observation lists on compact spaces](CompactQueryCoverage/Mathproof/Computability/UEGeo1216Compact.lean) — For clopen bits and open answer domains with a nonempty answer type, each full observation class having a common answer is equivalent to finite-budget solvability on a compact legal set. Lean 4.33.0 with [EngineCoverage](EngineArithmetic/Mathproof/Computability/EngineCoverage.lean) and Mathlib.
 <!-- compact-query-coverage:end -->
+
+
+<!-- engine-recovery:start -->
+- [Optimal recovery from priced comparisons](EngineRecovery/README.md) — Exact minimax error for finitely supported signed integrals of anchored Lipschitz functions with rational sample distances and coefficients. Includes a written proof, transport certificates and executable checks.
+<!-- engine-recovery:end -->
