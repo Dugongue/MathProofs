@@ -10026,3 +10026,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- cohomology-logic:start -->
 - [Quantified cohomology with triple Massey products](CohomologyLogic/Cohomology.md) — Decides cohomology and linear map quantifiers with restrictions and cup and triple Massey products over real, finite and algebraically closed fields. Written proof and executable checks.
 <!-- cohomology-logic:end -->
+
+
+<!-- frobenius-cycle-counts:start -->
+- [Counting selected conjugates on unbounded cycles](FrobeniusCycleCounts/CycleCounts.md) — Computes degree spectra for nested weighted tallies and modular tuple counts on Frobenius orbits in fixed and variable characteristic. Written proof and 1485 direct comparisons.
+<!-- frobenius-cycle-counts:end -->
