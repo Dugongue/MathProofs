@@ -9674,3 +9674,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- real-strategy-tables:start -->
 - [Real-valued strategy tables and exact counting](RealStrategyTables/RealGraph.md) — Optimize finite-range charges under quantified real constraints and distinguish a finite count of optimizers from a continuum. Includes algebraic witness construction, written proof and checks with RealObservationCharts.
 <!-- real-strategy-tables:end -->
+
+
+<!-- engine-thresholds:start -->
+- [Designing noisy thresholds for Hilbert space recovery](EngineThresholds/README.md) — A bounded additive error for counting intervals yields a sharp leading constant in the positive low-noise regime. Includes a written proof and executable synthesis.
+<!-- engine-thresholds:end -->
