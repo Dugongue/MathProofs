@@ -9617,3 +9617,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- weighted-singleton-noise:start -->
 - [The exact price of singleton questions with lies and erasures](WeightedSingletonNoise/README.md) — Closed formulas for both optimal adaptive and fixed-list costs, with arbitrary nonnegative prices and separate allowances for lies and erasures. Written proof, online strategies and executable checks.
 <!-- weighted-singleton-noise:end -->
+
+
+<!-- finite-menu-cutoff:start -->
+- [Finite query levels for infinite menus](FiniteMenuCutoff/Mathproof/Computability/UEAlg1216Finite.lean) — When every bounded level has finitely many queries and answers form a nonempty type, finite solvability is equivalent to one uniform level admitting a common answer on each observation class. Lean 4.33.0 with [EngineCoverage](EngineArithmetic/Mathproof/Computability/EngineCoverage.lean) and Mathlib.
+<!-- finite-menu-cutoff:end -->
