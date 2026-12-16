@@ -10011,3 +10011,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- shared-result-planning:start -->
 - [Sharing multiple conclusions from one purchase](SharedResultPlanning/README.md) — Minimizes expected cost under a hard cap with correlated planning weights and multi-field outcomes. Includes a cross-domain example, written proof and 72 table comparisons.
 <!-- shared-result-planning:end -->
+
+
+<!-- engine-rank-decode:start -->
+- [Exact decoding on intensity curves](EngineRankDecode/README.md) — Reconstructs rational low-rank symmetric and Hermitian matrices under corruptions, erasures and optional protected trace, allowing indefinite inputs. Written proof and exact retrieval checks.
+<!-- engine-rank-decode:end -->
