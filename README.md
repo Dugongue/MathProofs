@@ -9300,3 +9300,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- minimumrankarithmetic:start -->
 - [Arithmetic of minimum tensor rank](MinimumRankArithmetic/Proof.md). Sparse split polynomials classify the decompositions attaining the lower bound for binary symmetric weight tensors in universal completion schemes. Informal proof.
 <!-- minimumrankarithmetic:end -->
+
+
+<!-- highgirthcompletion:start -->
+- [High girth symmetric completion](HighGirthCompletion/Proof.md). Rank-two symmetric cubic universality persists at arbitrarily large fixed incidence girth with an absolute degree bound. Informal proof.
+<!-- highgirthcompletion:end -->
