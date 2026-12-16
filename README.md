@@ -9659,3 +9659,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- engine-hilbert:start -->
 - [Adaptive recovery on a Hilbert ball](EngineHilbert/README.md) — Rational Gram data give exact minimax errors and least-price trees for bounded linear functionals with noisy thresholds and possibly strict constraints. Written proof and executable checks.
 <!-- engine-hilbert:end -->
+
+
+<!-- quota-query-noise:start -->
+- [Exact recovery of fixed-size subsets with a shared lie allowance](QuotaQueryNoise/README.md) — A closed adaptive price for one subset and an exact recursion for several groups with shared lies and erasures. Includes the optimal fixed-list price, written proofs and executable strategies.
+<!-- quota-query-noise:end -->
