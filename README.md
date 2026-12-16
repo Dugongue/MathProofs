@@ -10086,3 +10086,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- invariant-charge-averaging:start -->
 - [Signed averaging and fractional coloring](InvariantChargeSpectra/Averaging.lean). Lean proofs that a charge transfers finite signed inequalities and turns changing stable sets with fixed palette costs into a finitely additive coloring meeting all vertex demands.
 <!-- invariant-charge-averaging:end -->
+
+
+<!-- invariant-charge-spectra:start -->
+- [Invariant charge spectra](InvariantChargeSpectra/Guide.md). Written proofs characterize joint probabilities of decidable events with prescribed label marginals, classify five threshold problems for every nonzero integral bilinear pairing, and realize them on one smooth projective family. Includes a sharp finite rounding bound.
+<!-- invariant-charge-spectra:end -->
