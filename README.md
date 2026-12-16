@@ -9522,3 +9522,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- translation-query-budgets:start -->
 - [Fixed queries for recovery on groups](TranslationQueryBudgets/Mathproof/Computability/UEAlg1216Translate.lean) — For binary observations whose equal readings force the group difference into the identity cell, one fixed query list attains any feasible adaptive worst-case budget, even for asymmetric error sets. Lean 4.33.0 with [EngineCoverage](EngineArithmetic/Mathproof/Computability/EngineCoverage.lean) and Mathlib.
 <!-- translation-query-budgets:end -->
+
+
+<!-- compact-query-coverage:start -->
+- [Finite observation lists on compact spaces](CompactQueryCoverage/Mathproof/Computability/UEGeo1216Compact.lean) — For clopen bits and open answer domains with a nonempty answer type, each full observation class having a common answer is equivalent to finite-budget solvability on a compact legal set. Lean 4.33.0 with [EngineCoverage](EngineArithmetic/Mathproof/Computability/EngineCoverage.lean) and Mathlib.
+<!-- compact-query-coverage:end -->
