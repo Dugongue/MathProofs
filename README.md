@@ -9921,3 +9921,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- mixed-tower-counts:start -->
 - [Additive and multiplicative counts in moving finite field towers](MixedTowerCounts/MixedTower.md) — Computes degree spectra for two-sorted counts including relative trace and norm comparisons. Written proof and 550 direct kernel comparisons.
 <!-- mixed-tower-counts:end -->
+
+
+<!-- circle-lottery:start -->
+- [Exact randomized identification on a circle](CircleLottery/README.md) — Determines adaptive and fixed measurement prices for a prescribed number of random seeds, with exact attainment criteria for arbitrary finite mixtures. Written proof and executable checks.
+<!-- circle-lottery:end -->
