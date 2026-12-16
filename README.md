@@ -10143,3 +10143,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- universal-engine-transport:start -->
 - [Universal Engine transfer theorems](UniversalEngineTransport/README.md) turn universal span conditions into linear systems, correct signs across local formulas and glue feasible cost sets. Includes exact matching spectra and robust fair division under quotas. The general exact matching and additive EFX questions remain unresolved here.
 <!-- universal-engine-transport:end -->
+
+
+<!-- binary-tensor-game:start -->
+- Binary Tensor Game. [Normalized planes](BinaryTensorGame/Planes.md) realize affine schemes with two free parameters and give a counting problem that is #P-complete on the constructed family even with an optimum supplied. [Pinned triangles](BinaryTensorGame/Triangles.md) reduce the graph construction to seven vertices per input vertex and three anchors. [Trace forms](BinaryTensorGame/Trace.md) require at least 8d − 4 cubes in degree d ≥ 6. [Symmetric powers](BinaryTensorGame/Powers.md) admit exact additive gap amplification and a uniform fixed-parameter algorithm.
+<!-- binary-tensor-game:end -->
