@@ -9799,3 +9799,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- free-real-strategies:start -->
 - [Optimal paid strategies with unlimited free real probes](FreeRealStrategies/README.md) — Decides every paid budget without a free-query cap, computes the minimum and synthesizes a finite tree for semialgebraic families. Written proof and executable checks.
 <!-- free-real-strategies:end -->
+
+
+<!-- adic-path-lookup:start -->
+- [Hidden paths and affine observations on the p adic integers](AdicPathLookup/Adic.md) — Exact finite lookup price, stabilization changes and pointwise solvability for affine p-adic sensors and hidden paths in finite graphs. Written proof and executable checks.
+<!-- adic-path-lookup:end -->
