@@ -9699,3 +9699,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- automatic-fiber-identities:start -->
 - [Discovering universal identities between cardinalities](AutomaticFiberIdentities/Fibers.md) — For digit-definable relations, decide finiteness and recover all rational linear identities on a supplied monomial list of exact fiber counts. Includes a minimum-price reconstruction algorithm, written proof and tests.
 <!-- automatic-fiber-identities:end -->
+
+
+<!-- adaptive-real-probes:start -->
+- [Continuous probes and real outputs in an adaptive tree](AdaptiveRealProbes/AdaptiveReal.md) — Under a finite cap and positive prices, synthesize optimal algebraic parameters at each node and determine feasible global design regions. Written argument and executable tests.
+<!-- adaptive-real-probes:end -->
