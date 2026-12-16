@@ -9639,3 +9639,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- infinite-digit-menus:start -->
 - [Optimizing adaptive observations over three infinite domains](InfiniteDigitMenus/Menus.md) — For worlds, positive-price queries and outputs defined by rational coefficient digit logic, decide finite solvability and synthesize an optimal tree. Written proof and executable tests using CartierLogic and the finite-level criterion.
 <!-- infinite-digit-menus:end -->
+
+
+<!-- engine-stopping:start -->
+- [A separate expected budget for every hidden input](EngineStopping/README.md) — An exact penalty and finite rational bounds approximate the minimax loss under a positive expected budget at every hidden input, even with unbounded stopping. Written proof and executable tests.
+<!-- engine-stopping:end -->
