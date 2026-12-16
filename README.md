@@ -9864,3 +9864,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- root-list-prices:start -->
 - [Exact list identification by polynomial questions](RootListPrices/README.md) — Computes minimum fixed and adaptive query counts for constructible scalar sets across all characteristics under degree limits, and constructs optimal fixed incidences. Written proof and exhaustive checks.
 <!-- root-list-prices:end -->
+
+
+<!-- constructible-scan-bound:start -->
+- [A quantitative bound on fixed observations in algebraically closed fields](ConstructibleScanBound/FieldScans.md) — Converts paid decision trees to bounded fixed scans under finite obstructions and computes optimal fixed prices and parameter conditions. Written proof and executable comparisons.
+<!-- constructible-scan-bound:end -->
