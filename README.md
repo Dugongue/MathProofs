@@ -9744,3 +9744,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- adaptive-helly-tests:start -->
 - [Finite sample bounds for adaptive query budgets](AdaptiveHellyTests/Mathproof/Computability/UEGeo1216Helly.lean) — With finite questions and answers and positive prices, testing all restrictions up to the answer count times the larger of one and the menu size raised to the budget suffices. Includes a weighted recurrence. Lean 4.33.0 with [EngineCoverage](EngineArithmetic/Mathproof/Computability/EngineCoverage.lean) and Mathlib.
 <!-- adaptive-helly-tests:end -->
+
+
+<!-- engine-phase:start -->
+- [Priced decisions with infinitely many oscillations](EnginePhase/README.md) — For sine and cosine of a nonconstant rational phase, exact sign attainability near poles includes moving equality constraints. Written proof and executable tests for a finite observation menu.
+<!-- engine-phase:end -->
