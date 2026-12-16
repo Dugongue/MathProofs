@@ -9587,3 +9587,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- engine-moments:start -->
 - [Priced decisions for matrix moment problems](EngineMoments/README.md) — A four-rank computation for the next matrix moment and exact observation budgets for polynomial data, including singular cases. Written proofs and executable checks.
 <!-- engine-moments:end -->
+
+
+<!-- abelian-character-prices:start -->
+- [Minimum adaptive prices on finite abelian groups](AbelianCharacterPrices/Characters.md) — Full character readings with arbitrary listed error sets reduce to subgroup search and weighted spanning across primes. Written proof, executable optimizer and decoder.
+<!-- abelian-character-prices:end -->
