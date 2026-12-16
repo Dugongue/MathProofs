@@ -9684,3 +9684,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- implicit-coefficient-logic:start -->
 - [Implicit algebraic systems inside quantified coefficient logic](ImplicitCoefficientLogic/Algebraic.md) — A rational diagonal with one additional integer variable handles polynomial systems with invertible origin Jacobian modulo a prime, at arbitrary prime-power precision. Written proof, executable compiler and checks.
 <!-- implicit-coefficient-logic:end -->
+
+
+<!-- real-sensor-design:start -->
+- [Designing a sensor menu over the reals](RealSensorDesign/Design.md) — Synthesize shared calibrations and compare uniform trees with finite libraries of optimized trees on semialgebraic design sets. Written proof and executable checks using RealStrategyTables.
+<!-- real-sensor-design:end -->
