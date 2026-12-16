@@ -10148,3 +10148,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- binary-tensor-game:start -->
 - Binary Tensor Game. [Normalized planes](BinaryTensorGame/Planes.md) realize affine schemes with two free parameters and give a counting problem that is #P-complete on the constructed family even with an optimum supplied. [Pinned triangles](BinaryTensorGame/Triangles.md) reduce the graph construction to seven vertices per input vertex and three anchors. [Trace forms](BinaryTensorGame/Trace.md) require at least 8d − 4 cubes in degree d ≥ 6. [Symmetric powers](BinaryTensorGame/Powers.md) admit exact additive gap amplification and a uniform fixed-parameter algorithm.
 <!-- binary-tensor-game:end -->
+
+
+<!-- planar-distance-bases:start -->
+- [Finite bases for planar distance constraints](PlanarDistanceBases/README.md) and [deleting edges from rational-distance graphs](PlanarDistanceBases/Graphs.md). Under the stated arithmetic and geometric inputs, boundedly many tests suffice even for infinite families, and deleting O(n^(15/8)) edges leaves disjoint cliques and complete bipartite graphs. Written proofs.
+<!-- planar-distance-bases:end -->
