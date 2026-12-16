@@ -9839,3 +9839,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- presburger-lattice-series:start -->
 - [Multivariate lattice series with quantifiers and coincident weights](PresburgerLatticeSeries/LatticeSeries.md) — Computes signed rational generating functions of Presburger sets with Laurent cancellation at coincident geometric weights. Written proof and 180 box comparisons.
 <!-- presburger-lattice-series:end -->
+
+
+<!-- engine-wave-power:start -->
+- [Exact frequency loss for scalar wave sensing](EngineWavePower/README.md) — Computes the least polynomial loss exponent above the critical time and at the calibrated endpoint on rational metric graphs. Written proof, pricing tests and trace comparisons.
+<!-- engine-wave-power:end -->
