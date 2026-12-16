@@ -9567,3 +9567,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- odd-walk-recovery:start -->
 - [Exact budgets for one bit with unknown vertex offsets](OddWalkRecovery/Mathproof/Computability/UEAlg1216Cycles.lean) — A recovery tree fits the budget exactly when a list of affordable total cost supports a closed walk with odd label parity. Imports [the group query module](TranslationQueryBudgets/Mathproof/Computability/UEAlg1216Translate.lean). Lean 4.33.0 with [EngineCoverage](EngineArithmetic/Mathproof/Computability/EngineCoverage.lean) and Mathlib.
 <!-- odd-walk-recovery:end -->
+
+
+<!-- polynomial-motion-ranks:start -->
+- [Optimal measurements of persistent homology under polynomial motion](PolynomialMotionRanks/Motion.md) — For one real parameter, finitely many sign cells including isolated irrational events preserve every adaptive query budget for Vietoris–Rips image ranks over prime fields. Written proof and executable tests.
+<!-- polynomial-motion-ranks:end -->
