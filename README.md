@@ -9382,3 +9382,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 
 [The gap-two and higher-order results](HigherOrdersAndGapTwo/README.md) give exact additivity for pairs when either block has a split third flattening or a rank obstruction over the rationals or a prime field of full flattening rank. The analytic notes estimate high-order tails pointwise and recover prime-pair counts by Taylor approximation and congruences. General gap-two additivity and Goldbach remain unresolved.
 <!-- higher-orders-and-gap-two:end -->
+
+
+<!-- atlas-research-four:start -->
+- [Four problems from ProofAtlas](AtlasResearch/README.md) — A smooth integral for the square-lattice site threshold, a conditional result on Schubert coefficients, bounds and limitations for trifferent codes, and a special case of Erdős similarity.
+<!-- atlas-research-four:end -->
