@@ -9547,3 +9547,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- engine-markov:start -->
 - [Buying information before a Markov decision](EngineMarkov/README.md) — Compute the least price of selecting a policy optimal from every state for eventual success under a hidden scalar interpolation parameter. Written proof and executable checks include support changes and irrational ties.
 <!-- engine-markov:end -->
+
+
+<!-- stream-query-budgets:start -->
+- [Optimal random access to infinite streams](StreamQueryBudgets/Streams.md) — Finite labelled graphs for rejecting streams yield an exact search over all adaptive query times, with a proof by compression of gaps and executable checks.
+<!-- stream-query-budgets:end -->
