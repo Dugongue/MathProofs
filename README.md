@@ -9356,3 +9356,10 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- tensor-determinant-layers:start -->
 - [Tensor determinants from radical layers, classical groups and multiplication](TensorDeterminantLayers/README.md) — Informal fixed-field reductions for small first-layer multiplicities and classical actions on flags. Exact algorithms for projective traceless commutators and arbitrary truncated polynomial lengths. The unrestricted reduction remains open.
 <!-- tensor-determinant-layers:end -->
+
+
+<!-- integral-rank-additivity:start -->
+### Exact integral rank additivity and exceptional Goldbach signs
+
+[The direct sum theorem](IntegralRankAdditivity/README.md) gives exact additivity for arbitrary lists of integer three-tensors each at most one term above its third flattening rank. The accompanying prime estimates narrow the possible sign exceptions and give a conditional consequence of a close real zero. The sign criterion and Goldbach remain unresolved in full. The main arguments are written proofs with a Lean-checked coefficient recovery step.
+<!-- integral-rank-additivity:end -->
