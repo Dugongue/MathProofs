@@ -9911,3 +9911,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- precision-comparison:start -->
 - [Comparing counts and masses at every precision](PrecisionComparison/Precision.md) — Computes least sign periods and earliest onsets for arithmetic and convolution on progression series, with quantified cross-prime games. Written proof and executable comparisons.
 <!-- precision-comparison:end -->
+
+
+<!-- engine-string-pencils:start -->
+- [Two missing complex channels for algebraic strings](EngineStringPencils/README.md) — Computes sharp infimal loss for algebraic strings with two fewer effective channels, moving faults and a number-field endpoint certificate. Written proof and executable synthesis.
+<!-- engine-string-pencils:end -->
