@@ -9315,3 +9315,10 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- infinitetracecompletion:start -->
 - [Arithmetic on a single nonsplit orbit of symmetric tensors](InfiniteTraceCompletion/Proof.md). Mathematical proof with supporting arguments. Informal proof.
 <!-- infinitetracecompletion:end -->
+
+
+<!-- tensor-counterexample-search:start -->
+### Integral tensor rank and counterexample search
+
+[Recovery under direct sums](TensorCounterexampleSearch/README.md) gives exact decompositions for at least $n-2h$ summands when an integral decomposition uses $h$ terms above the combined flattening rank. Applications include an exact distance formula for finite Goldbach windows, growth laws in tensor powers, rational feasibility, ternary certificates, graph capacity and dense projections of matrix multiplication. The main proofs are written arguments with a Lean-checked elimination lemma and executable finite tests.
+<!-- tensor-counterexample-search:end -->
