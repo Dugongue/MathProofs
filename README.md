@@ -9819,3 +9819,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- real-automata:start -->
 - [Digit automata with semialgebraic output sets](RealAutomata/README.md) — Computes every real fiber at once for alternating digit and real logic including modular counts, sparsity, infinitude and reciprocal-power summability. Written proof and executable checks.
 <!-- real-automata:end -->
+
+
+<!-- characteristic-profiles:start -->
+- [Algebraically closed fields in all characteristics](CharacteristicProfiles/ClosedFields.md) — Eliminates field quantifiers and classifies exact exceptional characteristics for polynomial sentences. Written proof and 240 direct quadratic-extension comparisons.
+<!-- characteristic-profiles:end -->
