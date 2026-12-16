@@ -9245,3 +9245,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- near-minimal-rank:start -->
 - [Near-minimal tensor rank and rectangular multiplication](NearMinimalRank/README.md) — Bilinear rank with leading coefficient one and a power saving in the excess for inner dimension up to the fifth root of the output side over infinite fields, or its tenth root over every field. Includes two limitations on proposed border-rank gap reductions. The minimal-flattening hardness conjecture remains open.
 <!-- near-minimal-rank:end -->
+
+
+<!-- simultaneous-universality:start -->
+- [Simultaneous universality of optimal tensor decompositions](SimultaneousUniversality/README.md) — A conditional construction realizes affine schemes in tensor powers and tests solvability over local rings and the integers. For one fixed binary tensor of known rank, the possible values of a marked coordinate in optimal integral decompositions form a computably enumerable complete set.
+<!-- simultaneous-universality:end -->
