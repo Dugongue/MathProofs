@@ -9430,3 +9430,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- atlas-caps-six:start -->
 - [Four results on entropy, cap sets, runners and plethysm](AtlasCaps/README.md) — Proposed lower bounds for Fourier entropy and cap growth, unrestricted speed exceptions and hook tails in Foulkes' conjecture.
 <!-- atlas-caps-six:end -->
+
+
+<!-- atlas-shadows-seven:start -->
+- [Four results on real roots, hypergraphs, matroids and difference sets](AtlasShadows/README.md) — Separated exponent groups, a second-vertex bound for Property B, pure monomial families and fixed groups of numerical multipliers.
+<!-- atlas-shadows-seven:end -->
