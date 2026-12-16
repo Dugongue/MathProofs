@@ -9936,3 +9936,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- real-lottery-bounds:start -->
 - [Uniform random seeds with unlimited free measurements](RealLotteryBounds/README.md) — Exact successful designs at a fixed seed count and effective approximation bounds for arbitrary finite lotteries of semialgebraic trees. Written proof and executable checks.
 <!-- real-lottery-bounds:end -->
+
+
+<!-- trace-norm-towers:start -->
+- [Joint trace and norm logic for full degree elements](TraceNormTowers/TraceNorm.md) — Computes degree spectra for trace and norm constraints on the same full-degree element in relative degree at least five. Written proof and comparisons with irreducible tables.
+<!-- trace-norm-towers:end -->
