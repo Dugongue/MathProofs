@@ -10091,3 +10091,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- invariant-charge-spectra:start -->
 - [Invariant charge spectra](InvariantChargeSpectra/Guide.md). Written proofs characterize joint probabilities of decidable events with prescribed label marginals, classify five threshold problems for every nonzero integral bilinear pairing, and realize them on one smooth projective family. Includes a sharp finite rounding bound.
 <!-- invariant-charge-spectra:end -->
+
+
+<!-- hankel-energy:start -->
+- [Hidden Weighted Automata and Hankel Energy](HankelEnergy/Hankel.md) — Realization dimension, shortest support, square energy and observation costs. Written proof and executable checks.
+<!-- hankel-energy:end -->
