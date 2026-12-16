@@ -10056,3 +10056,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- tower-observation-prices:start -->
 - [Adaptive observation prices over finite field towers](TowerObservationPrices/TowerGame.md) — Computes sharp uniform and per-prime budgets across unbounded field degrees with free probes and a fixed paid-depth cap. Written proof and ten executable games.
 <!-- tower-observation-prices:end -->
+
+
+<!-- engine-string-ranks:start -->
+- [Fractional observation loss for real and complex string channels](EngineStringRanks/README.md) — Sharp infimal orders when the channel count divides one less than the number of strings and in every complex two-channel case. Includes a real versus complex separation, written proof and executable comparisons.
+<!-- engine-string-ranks:end -->
