@@ -10096,3 +10096,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- hankel-energy:start -->
 - [Hidden Weighted Automata and Hankel Energy](HankelEnergy/Hankel.md) — Realization dimension, shortest support, square energy and observation costs. Written proof and executable checks.
 <!-- hankel-energy:end -->
+
+
+<!-- tariff-adaptivity-ratio:start -->
+- [Sharp Adaptivity Ratios for Observation Tariffs](TariffAdaptivityRatio/TariffRatio.md) — Fixed versus adaptive observations with integer extremizers and linear certificates. Written proof and executable checks.
+<!-- tariff-adaptivity-ratio:end -->
