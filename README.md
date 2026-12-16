@@ -9562,3 +9562,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- engine-selectors:start -->
 - [Simultaneous optimality without listing every policy](EngineSelectors/README.md) — For parametric Markov reachability, combine greedy action intersections with paths to success. A single support graph permits a linear graph search once optimal values and permitted actions are known. Written proof and executable tests.
 <!-- engine-selectors:end -->
+
+
+<!-- odd-walk-recovery:start -->
+- [Exact budgets for one bit with unknown vertex offsets](OddWalkRecovery/Mathproof/Computability/UEAlg1216Cycles.lean) — A recovery tree fits the budget exactly when a list of affordable total cost supports a closed walk with odd label parity. Imports [the group query module](TranslationQueryBudgets/Mathproof/Computability/UEAlg1216Translate.lean). Lean 4.33.0 with [EngineCoverage](EngineArithmetic/Mathproof/Computability/EngineCoverage.lean) and Mathlib.
+<!-- odd-walk-recovery:end -->
