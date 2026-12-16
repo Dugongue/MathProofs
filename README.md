@@ -9779,3 +9779,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- omega-stream-lookup:start -->
 - [Exact lookup and optimal stabilization for infinite streams](OmegaStreamLookup/Omega.md) — Determines pointwise validity, the minimum worst-case number of answer changes and finite lookup price for recurring-color monitors. Written proof and executable comparisons.
 <!-- omega-stream-lookup:end -->
+
+
+<!-- additive-module-counting:start -->
+- [Nested counts in powers of finite additive structures](AdditiveModuleCounting/Modules.md) — Decides nested signed cardinality comparisons with independently variable multiplicities of fixed finite additive blocks over a prime. Written proof and enumeration checks.
+<!-- additive-module-counting:end -->
