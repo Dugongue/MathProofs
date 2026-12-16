@@ -9774,3 +9774,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- finite-real-strategies:start -->
 - [Deciding whether any finite semialgebraic strategy exists](FiniteRealStrategies/README.md) — An effective semialgebraic criterion using limiting signs decides finite solvability without a supplied budget or depth. Includes an optimal-tree procedure with real probes, real answers, written proof and executable checks.
 <!-- finite-real-strategies:end -->
+
+
+<!-- omega-stream-lookup:start -->
+- [Exact lookup and optimal stabilization for infinite streams](OmegaStreamLookup/Omega.md) — Determines pointwise validity, the minimum worst-case number of answer changes and finite lookup price for recurring-color monitors. Written proof and executable comparisons.
+<!-- omega-stream-lookup:end -->
