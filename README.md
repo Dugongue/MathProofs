@@ -9582,3 +9582,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- guarded-orbit-queries:start -->
 - [Pricing observations after arbitrarily many rational updates](GuardedOrbitQueries/README.md) — Exact adaptive budgets over guarded rational maps with a fresh rational parameter per step. Polynomial certificates or explicit paths resolve every bit and answer test. Includes a written proof and executable extension.
 <!-- guarded-orbit-queries:end -->
+
+
+<!-- engine-moments:start -->
+- [Priced decisions for matrix moment problems](EngineMoments/README.md) — A four-rank computation for the next matrix moment and exact observation budgets for polynomial data, including singular cases. Written proofs and executable checks.
+<!-- engine-moments:end -->
