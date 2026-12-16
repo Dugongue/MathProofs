@@ -9230,3 +9230,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- border-rank-vertex-cover-gap:start -->
 - [Constant-factor hardness of complex tensor border rank](BorderRankGap/README.md) — A binary graph tensor has ordinary and border rank equal to the edge count plus the vertex-cover number. The resulting NP-hard promise gap is 261/260. Includes a perturbation bound and finite checks.
 <!-- border-rank-vertex-cover-gap:end -->
+
+
+<!-- deletion-channel-dispersion:start -->
+- [Gaussian fluctuations in the binary deletion channel](DeletionDispersion/README.md) — A proposed proof of continuous differentiability of capacity, second-order coding laws for independent retention and fixed survivor counts, and an exact formula for the difference in dispersion.
+<!-- deletion-channel-dispersion:end -->
