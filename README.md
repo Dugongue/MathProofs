@@ -9764,3 +9764,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- engine-spectra:start -->
 - [Joint spectra of rational metric graphs](EngineSpectra/README.md) — For rational lengths and rational self-adjoint boundary data, every nonzero joint multiplicity vector observed at a positive wave number recurs with computable positive density and bounded counting discrepancy. Written proof and executable checks.
 <!-- engine-spectra:end -->
+
+
+<!-- semialgebraic-component-ranks:start -->
+- [Component measurements and zeroth persistence in any dimension](SemialgebraicComponentRanks/Components.md) — Compute semialgebraic components and zeroth homology ranks under inclusions, and optimize a finite menu of polynomial tests. Written proof and executable checks.
+<!-- semialgebraic-component-ranks:end -->
