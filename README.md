@@ -9339,3 +9339,10 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- integral-asymptotic:start -->
 - [Integral asymptotic tensor rank and universal computation](IntegralAsymptotic/README.md) — Fixed gaps for fully specified tensors admit decision procedures. Independent integer completion encodes halting at constant ordinary rank. Includes a local formula, congruence bounds and relative thresholds.
 <!-- integral-asymptotic:end -->
+
+
+<!-- goldbach-sign-and-rank:start -->
+### The Goldbach sign test and a two-thirds tensor bound
+
+[Integral direct sums and shifted prime sums](GoldbachSignAndRank/README.md) gives a dimension-free lower bound of two thirds of an extra term per failing block. The analytic results include a pointwise upper estimate for the composite contribution, an almost-all sign asymptotic and a sharp short-interval deletion threshold. Exact convolution verifies the sign through 134,217,728. The uniform sign and Goldbach remain unresolved. The main proofs are written arguments with two Lean-checked steps.
+<!-- goldbach-sign-and-rank:end -->
