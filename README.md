@@ -10101,3 +10101,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- tariff-adaptivity-ratio:start -->
 - [Sharp Adaptivity Ratios for Observation Tariffs](TariffAdaptivityRatio/TariffRatio.md) — Fixed versus adaptive observations with integer extremizers and linear certificates. Written proof and executable checks.
 <!-- tariff-adaptivity-ratio:end -->
+
+
+<!-- engine-oriented-strings:start -->
+- [Oriented Circuits and Four String Observation](EngineOrientedStrings/README.md) — Sharp real two-channel infima for four algebraic strings with distinct thresholds at identical subset ranks. Written proof and executable checks.
+<!-- engine-oriented-strings:end -->
