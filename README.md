@@ -10133,3 +10133,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- atlas-structural-reductions:start -->
 - [Four structural reductions for ProofAtlas](AtlasStructuralReductions/README.md) give a sharp mean approximation threshold for complementarity on cubic graphs, an approximation lower bound on circulants, a matching reduction to one permutation and infinite families of bounded continued fractions. Includes proofs and finite checks. The four general Atlas questions remain unresolved here.
 <!-- atlas-structural-reductions:end -->
+
+
+<!-- atlas-permutation-matching:start -->
+- [Exact bipartite matching and the single-permutation reduction](AtlasPermutationMatching/README.md) gives deterministic algorithms near tied extrema, for bounded switched rank and for bounded prefix partitions. Includes a matrix test, a joint obstruction and Universal Engine checks. The general ProofAtlas 203 question remains unresolved here.
+<!-- atlas-permutation-matching:end -->
