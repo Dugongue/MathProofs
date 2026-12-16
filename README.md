@@ -10016,3 +10016,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- engine-rank-decode:start -->
 - [Exact decoding on intensity curves](EngineRankDecode/README.md) — Reconstructs rational low-rank symmetric and Hermitian matrices under corruptions, erasures and optional protected trace, allowing indefinite inputs. Written proof and exact retrieval checks.
 <!-- engine-rank-decode:end -->
+
+
+<!-- prime-tower-spectra:start -->
+- [Prime spectra of field towers with varying characteristic](PrimeTowerSpectra/PrimeTowers.md) — Classifies primes allowing tower formulas with two varying degrees, prescribed root labels, integer additive coefficients and sign targets for monomial equations. Written proof and 333 direct checks.
+<!-- prime-tower-spectra:end -->
