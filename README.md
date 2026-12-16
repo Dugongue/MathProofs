@@ -9612,3 +9612,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- engine-instruments:start -->
 - [Randomized minimax observation with a changing state](EngineInstruments/README.md) — For noisy matrix experiments with a hidden scalar parameter, rational mixtures of trees and finite priors certify the minimax expected loss to any positive rational tolerance. Written proof and executable checks.
 <!-- engine-instruments:end -->
+
+
+<!-- weighted-singleton-noise:start -->
+- [The exact price of singleton questions with lies and erasures](WeightedSingletonNoise/README.md) — Closed formulas for both optimal adaptive and fixed-list costs, with arbitrary nonnegative prices and separate allowances for lies and erasures. Written proof, online strategies and executable checks.
+<!-- weighted-singleton-noise:end -->
