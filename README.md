@@ -9466,3 +9466,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- information-theory-lemmas:start -->
 - [Lean proofs for information theory](InformationTheoryTransfers/Mimo.lean) — Sharp block and metric risk tradeoffs, [nested pricing](InformationTheoryTransfers/Multi.lean), [finite memory tests](InformationTheoryTransfers/Deletion.lean), and a [finite-ring centralizer lemma](InformationTheoryTransfers/Index.lean).
 <!-- information-theory-lemmas:end -->
+
+
+<!-- information-theory-transfers:start -->
+- [Three transmissions and one extra symbol](InformationTheoryTransfers/Overview.md) — Undecidable finite attainment and the first undecidable integer threshold for vector-linear index coding. Also covers empirical laws of deletion codes, nested broadcast regions, conditional MIMO risk and simultaneous capacity estimates. Written proofs with selected Lean lemmas.
+<!-- information-theory-transfers:end -->
