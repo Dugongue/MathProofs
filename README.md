@@ -9971,3 +9971,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- low-tower-capacity:start -->
 - [Uniform capacity for irreducibles with prescribed trace and norm](LowTowerCapacity/LowTower.md) — Minimum over prime powers and labels at every degree at least three, extending trace and norm decisions to low towers. Written proof, exact tables and executable checks.
 <!-- low-tower-capacity:end -->
+
+
+<!-- observation-block-rate:start -->
+- [Exact exponential rate for repeated observation tasks](ObservationBlockRate/README.md) — A single-task matrix game determines worst-case block success up to a polynomial factor under hard total cost and error caps. Written proof, exact rational and real solvers, with a separate Lean product step.
+<!-- observation-block-rate:end -->
