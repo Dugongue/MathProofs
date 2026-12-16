@@ -9956,3 +9956,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- iterated-log-convergence:start -->
 - [Convergence under iterated logarithmic corrections](IteratedLogConvergence/Layered.md) — Determines finiteness with multivariate polynomial weights at arbitrary iterated logarithm depth on mixed p-adic domains. Written proof and executable comparisons.
 <!-- iterated-log-convergence:end -->
+
+
+<!-- discount-product:start -->
+- [Multiplicative scores for discounted adaptive interleavings](DiscountProduct/Mathproof/Computability/UEJoint1216Discount.lean) — Two nonnegative rational Bellman bounds multiply for every interleaved query tree. If the individual bounds are attained, sequential composition is optimal. Lean 4.33.0 with [EngineCoverage](EngineArithmetic/Mathproof/Computability/EngineCoverage.lean) and Mathlib.
+<!-- discount-product:end -->
