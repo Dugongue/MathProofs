@@ -9644,3 +9644,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- engine-stopping:start -->
 - [A separate expected budget for every hidden input](EngineStopping/README.md) — An exact penalty and finite rational bounds approximate the minimax loss under a positive expected budget at every hidden input, even with unbounded stopping. Written proof and executable tests.
 <!-- engine-stopping:end -->
+
+
+<!-- free-query-prefix:start -->
+- [Bounded free prefixes for infinite query menus](FreeQueryPrefix/Mathproof/Computability/UEAlg1216Free.lean) — At any fixed budget, one can move free tests into a bounded initial scan and use a paid strategy separately on each resulting class, for natural-number queries and a nonempty answer type. Lean 4.33.0 with [EngineCoverage](EngineArithmetic/Mathproof/Computability/EngineCoverage.lean) and Mathlib.
+<!-- free-query-prefix:end -->
