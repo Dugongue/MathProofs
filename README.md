@@ -9387,3 +9387,10 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- atlas-research-four:start -->
 - [Four problems from ProofAtlas](AtlasResearch/README.md) — A smooth integral for the square-lattice site threshold, a conditional result on Schubert coefficients, bounds and limitations for trifferent codes, and a special case of Erdős similarity.
 <!-- atlas-research-four:end -->
+
+
+<!-- gap-two-counterexample:start -->
+### Integral rank fails to add for two nonsplit blocks of gap two
+
+[The construction and proof](GapTwoCounterexample/README.md) give two integer tensors of shape 27 by 27 by 54, each of third flattening rank 53 and integral rank 55. Their direct sum has integral rank 109. The package includes the explicit tensors, the decomposition and verification programs. Separate prime-pair estimates give local necessary conditions on a Goldbach failure and conditional results in progressions. Goldbach remains unresolved.
+<!-- gap-two-counterexample:end -->
