@@ -9704,3 +9704,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- adaptive-real-probes:start -->
 - [Continuous probes and real outputs in an adaptive tree](AdaptiveRealProbes/AdaptiveReal.md) — Under a finite cap and positive prices, synthesize optimal algebraic parameters at each node and determine feasible global design regions. Written argument and executable tests.
 <!-- adaptive-real-probes:end -->
+
+
+<!-- mixed-real-digit-menus:start -->
+- [Infinite digital menus with real calibration and real answers](MixedRealDigitMenus/README.md) — Real sign charts and coefficient automata jointly optimize calibration, finite adaptive strategies and algebraic outputs with unlimited natural query indices and possible free observations. Written proof and executable checks.
+<!-- mixed-real-digit-menus:end -->
