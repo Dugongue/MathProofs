@@ -9926,3 +9926,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- circle-lottery:start -->
 - [Exact randomized identification on a circle](CircleLottery/README.md) — Determines adaptive and fixed measurement prices for a prescribed number of random seeds, with exact attainment criteria for arbitrary finite mixtures. Written proof and executable checks.
 <!-- circle-lottery:end -->
+
+
+<!-- valuation-convergence:start -->
+- [Sharp convergence regions for p adic integrals](ValuationConvergence/Convergence.md) — Gives convergence halfspaces for real powers of affine forms, sharp logarithmic corrections and exact radical radial coefficients. Written proof and executable checks.
+<!-- valuation-convergence:end -->
