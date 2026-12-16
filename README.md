@@ -9542,3 +9542,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- efx-population-bounds:start -->
 - [Further bounds for complete EFX](EFXPopulationBounds/README.md) covers three types with any number of agents and up to nine extra goods, and four types with four agents and up to fourteen goods. Includes replayable computer-assisted arguments and separate constructions without type limits. The unrestricted additive problem remains open.
 <!-- efx-population-bounds:end -->
+
+
+<!-- engine-markov:start -->
+- [Buying information before a Markov decision](EngineMarkov/README.md) — Compute the least price of selecting a policy optimal from every state for eventual success under a hidden scalar interpolation parameter. Written proof and executable checks include support changes and irrational ties.
+<!-- engine-markov:end -->
