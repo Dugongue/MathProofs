@@ -9456,3 +9456,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 
 [The upgraded Engine](GoldbachEngine/README.md) adds a parity test with two composite error classes, finite certificates through 524288, and an explicit check of where a hypothetical uniform estimate would meet the verified range. The uniform estimate remains open.
 <!-- universal-engine-goldbach:end -->
+
+
+<!-- universal-engine-reductions:start -->
+- [Costed reductions for the Universal Engine](UniversalEngineReductions/README.md) convert finite constraints, circuits, parity equations and set systems to solver inputs with witness recovery. Written proofs and Python tests cover six labeled 3-colorings per solution and exact counts via independent sets or vertex covers of degree at most five.
+<!-- universal-engine-reductions:end -->
