@@ -9250,3 +9250,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- simultaneous-universality:start -->
 - [Simultaneous universality of optimal tensor decompositions](SimultaneousUniversality/README.md) — A conditional construction realizes affine schemes in tensor powers and tests solvability over local rings and the integers. For one fixed binary tensor of known rank, the possible values of a marked coordinate in optimal integral decompositions form a computably enumerable complete set.
 <!-- simultaneous-universality:end -->
+
+
+<!-- one-entry-universality:start -->
+- [One variable entry and the geometry of optimal tensor witnesses](OneEntryUniversality/README.md) — A fixed tensor pencil encodes undecidable integral rank while attaining the flattening bound after inverting any prime. Companion results treat ordinal limits of optimal scores, projective schemes of border-rank witnesses and Hom relations on one polarized surface.
+<!-- one-entry-universality:end -->
