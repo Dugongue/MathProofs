@@ -1,0 +1,12 @@
+# Spaces of optimal decompositions and scalar policies
+
+The first two notes give a common realization theorem. For every nonempty compact smooth manifold without boundary one can choose a binary four-way tensor and a mixed-unitary channel with Choi entries in $\mathbb Q(i)$ so that the **entire** real shortest decomposition space of the tensor and the **entire** shortest unitary ensemble space of the channel are both diffeomorphic to that manifold. This uses [Savi's rational algebraic model theorem](https://arxiv.org/pdf/2302.04673#page=26).
+
+## Four proofs
+
+1. [Mixed-unitary channels and real algebraic sets](Phases.md). Prescribe the shortest ensemble space by equations on circles, then transfer projective real loci. Uniform minimum ensembles attain Choi rank. The Fourier argument rules out extra ensembles formed by mixing distinct solutions. The local equations retain nilpotents, and a second optimum is existential-real complete to decide on an encoded family.
+2. [Affine schemes as entire decomposition spaces](Schemes.md). The length at the flattening bound realizes any affine scheme. A field point gives a minimum, while its absence increases the rank by exactly one. The gap adds under direct sums, and attainment of the bound persists in both directions through every grouped power. With a default solution the Boolean construction gives one plus the satisfying assignment count.
+3. [Robust length gaps and rational polytopes](Gap.md). For every fixed factor strictly between one and two, distinguishing length $L$ from at least that factor times $L$ is NP-hard for pure product ensembles, mixed-unitary ensembles and positive fourth powers. The no case tolerates inverse-polynomial error. Separately, every nonempty rational polytope occurs as the space of all representing probability measures for the two quantum models.
+4. [Scalar control with continuous laws](Control.md). Counting optima is #P-complete on a family with interval-union source and noise, a known value and one supplied policy pair. An independent hardness construction for the value uses strictly positive Gaussian mixture densities or interval unions. It leaves the single-Gaussian Witsenhausen problem open.
+
+The ensemble conventions discard order and scalar phases. Tensor decompositions count pure summands up to order, with internal factor scalings removed. Policies are identified almost surely under their induced laws. Each proof gives its own complexity model.

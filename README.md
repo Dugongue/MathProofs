@@ -10182,3 +10182,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- atlas-priority-review:start -->
 - [Proof and priority review for Atlas 404 and 490](AtlasPriorityReview/README.md) finds no substantive proof gap in the two expositions. Earlier preprints state both solutions. The review traces the extensions and makes no first-solution claim.
 <!-- atlas-priority-review:end -->
+
+
+<!-- spaces-of-optima:start -->
+- [Spaces of optima](SpacesOfOptima/Overview.md). [Mixed-unitary ensembles](SpacesOfOptima/Phases.md) realize closed smooth manifolds and [four-way tensor decompositions](SpacesOfOptima/Schemes.md) realize affine schemes. Further proofs establish [robust ensemble length gaps](SpacesOfOptima/Gap.md) approaching two and [scalar policy counting and approximation hardness](SpacesOfOptima/Control.md) for continuous laws.
+<!-- spaces-of-optima:end -->
