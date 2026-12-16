@@ -9976,3 +9976,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- observation-block-rate:start -->
 - [Exact exponential rate for repeated observation tasks](ObservationBlockRate/README.md) — A single-task matrix game determines worst-case block success up to a polynomial factor under hard total cost and error caps. Written proof, exact rational and real solvers, with a separate Lean product step.
 <!-- observation-block-rate:end -->
+
+
+<!-- integral-homology-maps:start -->
+- [Integral homology of maps and all characteristic ranks](IntegralHomologyMaps/Integral.md) — Computes kernel, image, cokernel, source and target with torsion, and corresponding field ranks, for chain and simplicial maps. Written proof and executable comparisons.
+<!-- integral-homology-maps:end -->
