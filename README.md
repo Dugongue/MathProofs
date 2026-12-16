@@ -10163,3 +10163,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- atlas-matching-spectra:start -->
 - [Exact matching by positive coefficients and cost spectra](AtlasMatchingSpectra/README.md) gives an exact determinant criterion, restricted deterministic algorithms, and bounds on two certificate formats. The unrestricted polynomial-time question in ProofAtlas 203 remains unresolved here.
 <!-- atlas-matching-spectra:end -->
+
+
+<!-- optimal-representations:start -->
+- [Counting optimal representations](OptimalRepresentations/Overview.md). Eight proofs on quantum ensembles, scalar control, tensor decompositions, arithmetic, geometry and codes. The [quantum construction](OptimalRepresentations/Quantum.md) also proves hardness gaps approaching 6/5 for minimum ensemble lengths. The [finite-field algorithm](OptimalRepresentations/Train.md) counts shortest decompositions in arbitrary order.
+<!-- optimal-representations:end -->
