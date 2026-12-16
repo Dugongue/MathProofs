@@ -10081,3 +10081,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- absolute-ray-orbits:start -->
 - [Signed ray values at all embeddings](AbsoluteRayOrbits/README.md). Proofs of the sharp mark count for simultaneous approximation, linear prime bounds, cofinite Laurent exponents, joint orbit laws and root distributions.
 <!-- absolute-ray-orbits:end -->
+
+
+<!-- invariant-charge-averaging:start -->
+- [Signed averaging and fractional coloring](InvariantChargeSpectra/Averaging.lean). Lean proofs that a charge transfers finite signed inequalities and turns changing stable sets with fixed palette costs into a finitely additive coloring meeting all vertex demands.
+<!-- invariant-charge-averaging:end -->
