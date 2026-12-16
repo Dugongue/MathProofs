@@ -9961,3 +9961,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- discount-product:start -->
 - [Multiplicative scores for discounted adaptive interleavings](DiscountProduct/Mathproof/Computability/UEJoint1216Discount.lean) — Two nonnegative rational Bellman bounds multiply for every interleaved query tree. If the individual bounds are attained, sequential composition is optimal. Lean 4.33.0 with [EngineCoverage](EngineArithmetic/Mathproof/Computability/EngineCoverage.lean) and Mathlib.
 <!-- discount-product:end -->
+
+
+<!-- engine-tomography:start -->
+- [Fault tolerant intensity tomography](EngineTomography/README.md) — Computes minimum-price robust menus for bounded-rank positive semidefinite matrices. Includes sharp designs for dimension at most twice the rank bound plus one, written proofs and tests.
+<!-- engine-tomography:end -->
