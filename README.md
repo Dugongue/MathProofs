@@ -9510,3 +9510,10 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 
 [A Lean proof](FourRealizations/Star.lean) derives associativity and commutativity from three pairwise identities for a normalized ternary operation.
 <!-- four-realizations-lemma:end -->
+
+
+<!-- four-realizations-notes:start -->
+### Four realization theorems
+
+[Proofs and constructions](FourRealizations/README.md) treat finite attainment for unrestricted index codes, independent integral rank and subrank tests in one entry, prescribed flag Quot schemes on a fixed surface and non-finitely generated schedules attaining Shannon capacity. The main arguments are informal.
+<!-- four-realizations-notes:end -->
