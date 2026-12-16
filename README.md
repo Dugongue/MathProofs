@@ -9714,3 +9714,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- simultaneous-compact-queries:start -->
 - [Simultaneous approximation on compact observation spaces](SimultaneousCompactQueries/Mathproof/Computability/UEGeo1216Simultaneous.lean) — Under clopen observations, compact world and answer spaces and the stated loss conditions, finite relaxed objective lists are solvable exactly when each full observation class has one answer meeting all exact bounds. Budgets may vary. Imports [compact coverage](CompactQueryCoverage/Mathproof/Computability/UEGeo1216Compact.lean). Lean 4.33.0 with [EngineCoverage](EngineArithmetic/Mathproof/Computability/EngineCoverage.lean) and Mathlib.
 <!-- simultaneous-compact-queries:end -->
+
+
+<!-- automatic-box-density:start -->
+- [Natural box density and exact identities across parameters](AutomaticBoxDensity/Density.md) — For digit-definable relations, decide density existence over independent box lengths and compute rational representations and mixed identities with exact finite counts. Written proofs and tests.
+<!-- automatic-box-density:end -->
