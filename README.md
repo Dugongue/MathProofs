@@ -9749,3 +9749,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- engine-phase:start -->
 - [Priced decisions with infinitely many oscillations](EnginePhase/README.md) — For sine and cosine of a nonconstant rational phase, exact sign attainability near poles includes moving equality constraints. Written proof and executable tests for a finite observation menu.
 <!-- engine-phase:end -->
+
+
+<!-- minimum-query-samples:start -->
+- [The smallest sample forcing an adaptive price](MinimumQuerySamples/SmallTest.md) — Compute a smallest counterexample to a query budget using maximal affordable sets and certified hitting sets, including real algebraic witnesses on semialgebraic inputs. Written proof and checks.
+<!-- minimum-query-samples:end -->
