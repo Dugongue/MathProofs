@@ -9996,3 +9996,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- engine-rank-curves:start -->
 - [Rank one measurements at the complexified rank bound](EngineRankCurves/README.md) — Explicit robust integer and Gaussian integer intensity designs with optional protected trace when twice the rank is at most the dimension. Written proof and survivor checks.
 <!-- engine-rank-curves:end -->
+
+
+<!-- variable-field-towers:start -->
+- [Two unbounded field degrees with arithmetic on conjugacy cycles](VariableFieldTowers/VariableTower.md) — Reduces variable relative and base degree logic to Presburger arithmetic with local conjugacy distances, trace and norm and nested counts. Written proof and executable checks.
+<!-- variable-field-towers:end -->
