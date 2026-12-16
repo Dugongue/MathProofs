@@ -9351,3 +9351,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- atlas-four-counts:start -->
 - [Four counting arguments for planar sets, determinants, masks and packings](AtlasFourCounts/README.md) — Uniform planar sweep estimates, maximal determinant enumeration with variable Gram entries, a layered Kazhdan–Lusztig mask rule and an upper bound for tetrahedron packings with disk checks.
 <!-- atlas-four-counts:end -->
+
+
+<!-- tensor-determinant-layers:start -->
+- [Tensor determinants from radical layers, classical groups and multiplication](TensorDeterminantLayers/README.md) — Informal fixed-field reductions for small first-layer multiplicities and classical actions on flags. Exact algorithms for projective traceless commutators and arbitrary truncated polynomial lengths. The unrestricted reduction remains open.
+<!-- tensor-determinant-layers:end -->
