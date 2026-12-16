@@ -10046,3 +10046,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- higher-massey-prices:start -->
 - [Higher Massey products and observation prices](HigherMasseyPrices/Higher.md) — Arbitrary finite arity, characteristic-dependent prices and first obstructions for degree cones. Written proof and 78 characteristic profiles.
 <!-- higher-massey-prices:end -->
+
+
+<!-- robust-result-planning:start -->
+- [Purchasing checked results under distributional uncertainty](RobustResultPlanning/README.md) — Computes minimax expenditure for multi-field purchases with moment-bounded mixtures and hard branch caps. Written proof, verified policies and 66 interval comparisons.
+<!-- robust-result-planning:end -->
