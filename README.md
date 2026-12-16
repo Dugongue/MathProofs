@@ -9719,3 +9719,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- automatic-box-density:start -->
 - [Natural box density and exact identities across parameters](AutomaticBoxDensity/Density.md) — For digit-definable relations, decide density existence over independent box lengths and compute rational representations and mixed identities with exact finite counts. Written proofs and tests.
 <!-- automatic-box-density:end -->
+
+
+<!-- engine-exponential:start -->
+- [Exact observations on a rational exponential curve](EngineExponential/README.md) — Optimize sign measurements with one exponential of a nonconstant rational function, additional real coordinates and ordinary real quantifiers. Written proof and executable checks.
+<!-- engine-exponential:end -->
