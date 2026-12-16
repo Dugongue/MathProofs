@@ -9869,3 +9869,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- constructible-scan-bound:start -->
 - [A quantitative bound on fixed observations in algebraically closed fields](ConstructibleScanBound/FieldScans.md) — Converts paid decision trees to bounded fixed scans under finite obstructions and computes optimal fixed prices and parameter conditions. Written proof and executable comparisons.
 <!-- constructible-scan-bound:end -->
+
+
+<!-- engine-string-ports:start -->
+- [Assigning algebraic strings to observation channels](EngineStringPorts/README.md) — Characterizes optimal loss with arbitrary positive slack by rational ranks. Includes channel lists, opening costs and a quadratic-field endpoint theorem. Written proof and executable square-root cases.
+<!-- engine-string-ports:end -->
