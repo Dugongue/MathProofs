@@ -9859,3 +9859,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- valuation-integrals:start -->
 - [Haar measures and local integrals from valuation cells](ValuationIntegrals/Haar.md) — Computes normalized p-adic measures and affine-form absolute moments under alternating quantified predicates, with a reusable expansion. Written proof and executable checks.
 <!-- valuation-integrals:end -->
+
+
+<!-- root-list-prices:start -->
+- [Exact list identification by polynomial questions](RootListPrices/README.md) — Computes minimum fixed and adaptive query counts for constructible scalar sets across all characteristics under degree limits, and constructs optimal fixed incidences. Written proof and exhaustive checks.
+<!-- root-list-prices:end -->
