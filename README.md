@@ -9834,3 +9834,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- valuation-scales:start -->
 - [Quantifying p adic points with valuations and integer scales](ValuationScales/Valuations.md) — Eliminates alternating affine p-adic and integer quantifiers including fixed unit precision, product power tests and linear valuation conditions. Written proof and executable checks.
 <!-- valuation-scales:end -->
+
+
+<!-- presburger-lattice-series:start -->
+- [Multivariate lattice series with quantifiers and coincident weights](PresburgerLatticeSeries/LatticeSeries.md) — Computes signed rational generating functions of Presburger sets with Laurent cancellation at coincident geometric weights. Written proof and 180 box comparisons.
+<!-- presburger-lattice-series:end -->
