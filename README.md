@@ -10031,3 +10031,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- frobenius-cycle-counts:start -->
 - [Counting selected conjugates on unbounded cycles](FrobeniusCycleCounts/CycleCounts.md) — Computes degree spectra for nested weighted tallies and modular tuple counts on Frobenius orbits in fixed and variable characteristic. Written proof and 1485 direct comparisons.
 <!-- frobenius-cycle-counts:end -->
+
+
+<!-- engine-generic-strings:start -->
+- [Generic real observation at every channel count](EngineGenericStrings/README.md) — For rationally independent algebraic string lengths, characterizes optimal infimal loss for almost every real mixer at each channel count. Includes moving faults, written proof and executable checks.
+<!-- engine-generic-strings:end -->
