@@ -10138,3 +10138,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- atlas-permutation-matching:start -->
 - [Exact bipartite matching and the single-permutation reduction](AtlasPermutationMatching/README.md) gives deterministic algorithms near tied extrema, for bounded switched rank and for bounded prefix partitions. Includes a matrix test, a joint obstruction and Universal Engine checks. The general ProofAtlas 203 question remains unresolved here.
 <!-- atlas-permutation-matching:end -->
+
+
+<!-- universal-engine-transport:start -->
+- [Universal Engine transfer theorems](UniversalEngineTransport/README.md) turn universal span conditions into linear systems, correct signs across local formulas and glue feasible cost sets. Includes exact matching spectra and robust fair division under quotas. The general exact matching and additive EFX questions remain unresolved here.
+<!-- universal-engine-transport:end -->
