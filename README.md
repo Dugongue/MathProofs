@@ -9572,3 +9572,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- polynomial-motion-ranks:start -->
 - [Optimal measurements of persistent homology under polynomial motion](PolynomialMotionRanks/Motion.md) — For one real parameter, finitely many sign cells including isolated irrational events preserve every adaptive query budget for Vietoris–Rips image ranks over prime fields. Written proof and executable tests.
 <!-- polynomial-motion-ranks:end -->
+
+
+<!-- signed-ray-orbits:start -->
+- [Density, normal bases and ramification of signed ray values](SignedRayOrbits/README.md). Written proofs of simultaneous density and normalized orbit limits from the signed division formulas, completely normal traces, the full two-place classification, sharp auxiliary-prime bounds and a two-prime Brumer–Stark construction.
+<!-- signed-ray-orbits:end -->
