@@ -9225,3 +9225,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- finite-observations-20261215:start -->
 [Finite observations and exact witnesses](FiniteObservations/README.md) encodes three block lengths in the border, complex and integral ranks of one binary tensor. The proofs connect delayed graph codes with stable-bundle incidence and learning from renewal marks. A restricted decision problem is equivalent to computing Shannon capacity. General capacity computability remains open here.
 <!-- finite-observations-20261215:end -->
+
+
+<!-- border-rank-vertex-cover-gap:start -->
+- [Constant-factor hardness of complex tensor border rank](BorderRankGap/README.md) — A binary graph tensor has ordinary and border rank equal to the edge count plus the vertex-cover number. The resulting NP-hard promise gap is 261/260. Includes a perturbation bound and finite checks.
+<!-- border-rank-vertex-cover-gap:end -->
