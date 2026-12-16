@@ -9784,3 +9784,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- additive-module-counting:start -->
 - [Nested counts in powers of finite additive structures](AdditiveModuleCounting/Modules.md) — Decides nested signed cardinality comparisons with independently variable multiplicities of fixed finite additive blocks over a prime. Written proof and enumeration checks.
 <!-- additive-module-counting:end -->
+
+
+<!-- engine-mode-sensors:start -->
+- [Universal sensing of positive metric graph modes](EngineModeSensors/README.md) — Constructs rational linear combinations attaining the optimal channel count with corruptions and erasures. Includes a failure density dichotomy, polynomial stability, written proofs and executable checks.
+<!-- engine-mode-sensors:end -->
