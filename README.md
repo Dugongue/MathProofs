@@ -9498,3 +9498,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- signed-ray-generators:start -->
 - [How many places does explicit class field theory need?](SignedRayGenerators/README.md) Written proofs of the sharp two-or-three-place bound for abelian generation, the divisor-only bound, counting estimates, trace-compatible normal bases and optimal cyclic degrees over CM fields.
 <!-- signed-ray-generators:end -->
+
+
+<!-- ray-trace-correction:start -->
+- [Finite inverse for the ray trace correction](RayTraceCorrection/RayCorrection.lean). Lean proofs of the denominator identity and descent of the inverse for an operator satisfying $T^{d+1}=T$ in a commutative ring.
+<!-- ray-trace-correction:end -->
