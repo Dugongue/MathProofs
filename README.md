@@ -9941,3 +9941,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- trace-norm-towers:start -->
 - [Joint trace and norm logic for full degree elements](TraceNormTowers/TraceNorm.md) — Computes degree spectra for trace and norm constraints on the same full-degree element in relative degree at least five. Written proof and comparisons with irreducible tables.
 <!-- trace-norm-towers:end -->
+
+
+<!-- efx-exceptional-goods:start -->
+- [EFX with exceptional goods and different rankings](EFXExceptionalGoods/README.md) gives direct proofs using matching, rounding, and exchanges. One exceptional good can have completely arbitrary values if the other goods have sufficiently small spread. Includes a separate weighted test for extra goods and an obstruction to intact extensions. Unrestricted additive EFX remains open.
+<!-- efx-exceptional-goods:end -->
