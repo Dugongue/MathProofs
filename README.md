@@ -9322,3 +9322,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 
 [Recovery under direct sums](TensorCounterexampleSearch/README.md) gives exact decompositions for at least $n-2h$ summands when an integral decomposition uses $h$ terms above the combined flattening rank. Applications include an exact distance formula for finite Goldbach windows, growth laws in tensor powers, rational feasibility, ternary certificates, graph capacity and dense projections of matrix multiplication. The main proofs are written arguments with a Lean-checked elimination lemma and executable finite tests.
 <!-- tensor-counterexample-search:end -->
+
+
+<!-- asymptotic-rank-computation:start -->
+- [When asymptotic tensor rank encodes computation](AsymptoticRankComputation/README.md) — A fixed computable coefficient ring gives asymptotic rank one versus two encoding halting, with uniformly computable finite-power ranks. Companion proofs cover the nilradical criterion, field obstructions, projected binary growth, two integral blocks and proof-system independence.
+<!-- asymptotic-rank-computation:end -->
