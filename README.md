@@ -9607,3 +9607,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- cartier-logic:start -->
 - [Quantified logic of rational series modulo prime powers](CartierLogic/Cartier.md) — Finite digit automata decide first-order sentences with signed linear constraints and multivariate rational series coefficient tests at one prime power. Written proof, exact solver and checks.
 <!-- cartier-logic:end -->
+
+
+<!-- engine-instruments:start -->
+- [Randomized minimax observation with a changing state](EngineInstruments/README.md) — For noisy matrix experiments with a hidden scalar parameter, rational mixtures of trees and finite priors certify the minimax expected loss to any positive rational tolerance. Written proof and executable checks.
+<!-- engine-instruments:end -->
