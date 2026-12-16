@@ -9406,3 +9406,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 
 [The estimates and construction](GoldbachFactorCounts/README.md) give an almost-all distribution across overlapping progressions, pointwise cubic cancellation at smaller cutoffs, and two necessary bilinear excesses at a failure. A single model with substitute first summands meets the stated pointwise tests without a prime complement. Goldbach remains unresolved.
 <!-- goldbach-factor-counts:end -->
+
+
+<!-- atlas-bounds-five:start -->
+- [Four questions on counting, geometry and matching](AtlasBounds/README.md) — Rectangular Kronecker stability, square-lattice walks, Heilbronn triangles and random-order bipartite matching.
+<!-- atlas-bounds-five:end -->
