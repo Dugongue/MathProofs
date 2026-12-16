@@ -9290,3 +9290,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- trivalentexpanders:start -->
 - [Trivalent expanders from undecidable line chains](TrivalentExpanders/Proof.md). Simultaneous congruence tests admit logarithmic chains despite the absence of any computable length bound in characteristic zero. Informal proof.
 <!-- trivalentexpanders:end -->
+
+
+<!-- linechainspectrum:start -->
+- [Turing degrees of line connectivity](LineChainSpectrum/Proof.md). Every computably enumerable degree occurs on all rational pairs with trivalent incidence and a disjoint union of projective four-spaces as line scheme. Informal proof.
+<!-- linechainspectrum:end -->
