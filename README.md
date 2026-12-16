@@ -9577,3 +9577,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- signed-ray-orbits:start -->
 - [Density, normal bases and ramification of signed ray values](SignedRayOrbits/README.md). Written proofs of simultaneous density and normalized orbit limits from the signed division formulas, completely normal traces, the full two-place classification, sharp auxiliary-prime bounds and a two-prime Brumer–Stark construction.
 <!-- signed-ray-orbits:end -->
+
+
+<!-- guarded-orbit-queries:start -->
+- [Pricing observations after arbitrarily many rational updates](GuardedOrbitQueries/README.md) — Exact adaptive budgets over guarded rational maps with a fresh rational parameter per step. Polynomial certificates or explicit paths resolve every bit and answer test. Includes a written proof and executable extension.
+<!-- guarded-orbit-queries:end -->
