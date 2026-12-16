@@ -9461,3 +9461,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- universal-engine-reductions:start -->
 - [Costed reductions for the Universal Engine](UniversalEngineReductions/README.md) convert finite constraints, circuits, parity equations and set systems to solver inputs with witness recovery. Written proofs and Python tests cover six labeled 3-colorings per solution and exact counts via independent sets or vertex covers of degree at most five.
 <!-- universal-engine-reductions:end -->
+
+
+<!-- information-theory-lemmas:start -->
+- [Lean proofs for information theory](InformationTheoryTransfers/Mimo.lean) — Sharp block and metric risk tradeoffs, [nested pricing](InformationTheoryTransfers/Multi.lean), [finite memory tests](InformationTheoryTransfers/Deletion.lean), and a [finite-ring centralizer lemma](InformationTheoryTransfers/Index.lean).
+<!-- information-theory-lemmas:end -->
