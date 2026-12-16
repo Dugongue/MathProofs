@@ -10123,3 +10123,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- universal-engine-transfer:start -->
 - [Quantified transfers for the Universal Engine](UniversalEngineTransfer/README.md) connect valuation profiles, matching, strict cones, SAT, sparse tensors and integer arithmetic. Includes checked policies, counterexamples and a population cutoff for additive EFX at fixed type count and excess. Unrestricted EFX remains unresolved here.
 <!-- universal-engine-transfer:end -->
+
+
+<!-- universal-engine-existence:start -->
+- [Theorem-driven reductions and invariant discovery](UniversalEngineExistence/README.md) combine symbolic descent, Sperner parity, matching and induction. Includes proof replay, witness lifting and an analysis of the remaining obligations for unrestricted additive EFX.
+<!-- universal-engine-existence:end -->
