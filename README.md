@@ -9418,3 +9418,10 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 
 [The estimates and constructions](PrimeSummands/README.md) give a pointwise concentration bound, a prime plus at most two large prime factors, and a criterion using two signed correlations. Two substitute sets test which arithmetic information distinguishes genuine primes. The correlations are controlled in mean square. Goldbach remains open.
 <!-- prime-summands-parity:end -->
+
+
+<!-- goldbach-correlations:start -->
+### Signed correlations and a stronger concentration test for Goldbach
+
+[The estimates and finite checks](GoldbachCorrelations/README.md) isolate the contribution of a possible exceptional character, give an unsigned alternative to one signed sum and narrow the gap in the concentration criterion. The remaining pointwise conditions are open.
+<!-- goldbach-correlations:end -->
