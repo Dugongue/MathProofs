@@ -10066,3 +10066,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- magnus-obstructions:start -->
 - [First nonzero higher products without an arity cutoff](MagnusObstructions/Magnus.md) — Computes characteristic profiles, witnesses and consecutive tensor ranks for balanced relators with compressed powers. Written proof and 180 expansion comparisons.
 <!-- magnus-obstructions:end -->
+
+
+<!-- two-purchase-games:start -->
+- [Two purchases suffice to encode every finite matrix game](TwoPurchaseGames/README.md) — Sharp support bound of one policy per latent component in aggregate, with a rational game reduction and certificate compression. Written proof and 64 saddle comparisons.
+<!-- two-purchase-games:end -->
