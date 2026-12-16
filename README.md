@@ -9739,3 +9739,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- automatic-growth-quantifiers:start -->
 - [Quantifying growth sparsity and modular counts](AutomaticGrowthQuantifiers/Quantifiers.md) — Nested operators for infinitude, finite modular counts, sparsity and reciprocal-power summability in prime-power coefficient logic. Written proof and executable checks including boundary exponents.
 <!-- automatic-growth-quantifiers:end -->
+
+
+<!-- adaptive-helly-tests:start -->
+- [Finite sample bounds for adaptive query budgets](AdaptiveHellyTests/Mathproof/Computability/UEGeo1216Helly.lean) — With finite questions and answers and positive prices, testing all restrictions up to the answer count times the larger of one and the menu size raised to the budget suffices. Includes a weighted recurrence. Lean 4.33.0 with [EngineCoverage](EngineArithmetic/Mathproof/Computability/EngineCoverage.lean) and Mathlib.
+<!-- adaptive-helly-tests:end -->
