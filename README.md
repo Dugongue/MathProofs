@@ -9235,3 +9235,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- deletion-channel-dispersion:start -->
 - [Gaussian fluctuations in the binary deletion channel](DeletionDispersion/README.md) — A proposed proof of continuous differentiability of capacity, second-order coding laws for independent retention and fixed survivor counts, and an exact formula for the difference in dispersion.
 <!-- deletion-channel-dispersion:end -->
+
+
+<!-- one-polarized-surface:start -->
+- [One polarized surface for all projective schemes over algebraic numbers](OnePolarizedSurface/README.md) — A proposed proof that every nonempty connected projective scheme over the algebraic numbers occurs over the complex numbers as a whole component of slope-stable bundles on a single fixed polarized surface, including nilpotents.
+<!-- one-polarized-surface:end -->
