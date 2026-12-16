@@ -9931,3 +9931,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- valuation-convergence:start -->
 - [Sharp convergence regions for p adic integrals](ValuationConvergence/Convergence.md) — Gives convergence halfspaces for real powers of affine forms, sharp logarithmic corrections and exact radical radial coefficients. Written proof and executable checks.
 <!-- valuation-convergence:end -->
+
+
+<!-- real-lottery-bounds:start -->
+- [Uniform random seeds with unlimited free measurements](RealLotteryBounds/README.md) — Exact successful designs at a fixed seed count and effective approximation bounds for arbitrary finite lotteries of semialgebraic trees. Written proof and executable checks.
+<!-- real-lottery-bounds:end -->
