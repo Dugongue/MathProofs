@@ -9981,3 +9981,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- integral-homology-maps:start -->
 - [Integral homology of maps and all characteristic ranks](IntegralHomologyMaps/Integral.md) — Computes kernel, image, cokernel, source and target with torsion, and corresponding field ranks, for chain and simplicial maps. Written proof and executable comparisons.
 <!-- integral-homology-maps:end -->
+
+
+<!-- arrangement-persistence:start -->
+- [Integral persistence for moving hyperplane arrangements](ArrangementPersistence/Arrangement.md) — Computes integral homology maps, torsion, exceptional characteristics and minimum observation prices for Boolean cell regions with hidden real parameters. Written proof and executable comparisons.
+<!-- arrangement-persistence:end -->
