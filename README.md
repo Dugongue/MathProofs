@@ -9849,3 +9849,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- frobenius-counting:start -->
 - [Nested counts with Frobenius over all finite extensions](FrobeniusCounting/Frobenius.md) — Computes eventual extension-degree spectra for signed comparisons with addition, prime-field constants and Frobenius. Written proof and 675 explicit field comparisons.
 <!-- frobenius-counting:end -->
+
+
+<!-- uniform-field-trees:start -->
+- [Uniform finite strategies across algebraically closed fields](UniformFieldTrees/README.md) — Computes a common depth cap across designs and characteristics, including unlimited free probes, and exact exceptional prime prices. Written proof and small executable checks.
+<!-- uniform-field-trees:end -->
