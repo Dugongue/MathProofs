@@ -10128,3 +10128,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- universal-engine-existence:start -->
 - [Theorem-driven reductions and invariant discovery](UniversalEngineExistence/README.md) combine symbolic descent, Sperner parity, matching and induction. Includes proof replay, witness lifting and an analysis of the remaining obligations for unrestricted additive EFX.
 <!-- universal-engine-existence:end -->
+
+
+<!-- atlas-structural-reductions:start -->
+- [Four structural reductions for ProofAtlas](AtlasStructuralReductions/README.md) give a sharp mean approximation threshold for complementarity on cubic graphs, an approximation lower bound on circulants, a matching reduction to one permutation and infinite families of bounded continued fractions. Includes proofs and finite checks. The four general Atlas questions remain unresolved here.
+<!-- atlas-structural-reductions:end -->
