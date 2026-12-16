@@ -9804,3 +9804,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- adic-path-lookup:start -->
 - [Hidden paths and affine observations on the p adic integers](AdicPathLookup/Adic.md) — Exact finite lookup price, stabilization changes and pointwise solvability for affine p-adic sensors and hidden paths in finite graphs. Written proof and executable checks.
 <!-- adic-path-lookup:end -->
+
+
+<!-- adaptive-count-identities:start -->
+- [Adaptive prices for identities of counts and densities](AdaptiveCountIdentities/AdaptiveCounts.md) — Exact minimum observation cost for polynomial identities in automatic fiber counts and box densities. Written proof and executable comparisons, with the linear cutoff formalized in [WordMaskCutoff](WordMaskCutoff/Mathproof/Computability/UEAlg1216Words.lean).
+<!-- adaptive-count-identities:end -->
