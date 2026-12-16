@@ -9220,3 +9220,8 @@ These written arguments depend on the companion stability and moduli comparisons
 
 One binary tensor encodes polynomial feasibility over every field by simultaneous adjacent values of ordinary rank and subrank. Further results cover exact counting on finite-field sections, recovery with errors and erasures, and fixed-parameter decisions for real and complex rank and border rank on rational tree networks. Informal proofs. The finite-field time bounds use estimates of Kaiyi Zhang.
 <!-- tensor-thresholds-and-recovery:end -->
+
+
+<!-- finite-observations-20261215:start -->
+[Finite observations and exact witnesses](FiniteObservations/README.md) encodes three block lengths in the border, complex and integral ranks of one binary tensor. The proofs connect delayed graph codes with stable-bundle incidence and learning from renewal marks. A restricted decision problem is equivalent to computing Shannon capacity. General capacity computability remains open here.
+<!-- finite-observations-20261215:end -->
