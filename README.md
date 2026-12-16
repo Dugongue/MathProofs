@@ -9829,3 +9829,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- mixed-finite-strategies:start -->
 - [Finite decisions with arithmetic and real parameters](MixedFiniteStrategies/README.md) — Computes all successful designs for either a fixed paid budget or unrestricted finite strategies, with integer and real probes, answers and hidden variables. Written proof and executable checks.
 <!-- mixed-finite-strategies:end -->
+
+
+<!-- valuation-scales:start -->
+- [Quantifying p adic points with valuations and integer scales](ValuationScales/Valuations.md) — Eliminates alternating affine p-adic and integer quantifiers including fixed unit precision, product power tests and linear valuation conditions. Written proof and executable checks.
+<!-- valuation-scales:end -->
