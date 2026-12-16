@@ -9694,3 +9694,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- symbolic-portfolios:start -->
 - [Symbolic portfolios for the Universal Engine](SymbolicPortfolios/README.md) — Reduced decision diagrams and relabelled residual tasks give optimal adaptive policies without a fixed question cutoff. Includes written proofs, executable replay and comparisons with the explicit planner.
 <!-- symbolic-portfolios:end -->
+
+
+<!-- automatic-fiber-identities:start -->
+- [Discovering universal identities between cardinalities](AutomaticFiberIdentities/Fibers.md) — For digit-definable relations, decide finiteness and recover all rational linear identities on a supplied monomial list of exact fiber counts. Includes a minimum-price reconstruction algorithm, written proof and tests.
+<!-- automatic-fiber-identities:end -->
