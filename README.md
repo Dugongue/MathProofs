@@ -9552,3 +9552,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- stream-query-budgets:start -->
 - [Optimal random access to infinite streams](StreamQueryBudgets/Streams.md) — Finite labelled graphs for rejecting streams yield an exact search over all adaptive query times, with a proof by compression of gaps and executable checks.
 <!-- stream-query-budgets:end -->
+
+
+<!-- parity-vertex-offsets:start -->
+- [Recovering parity data with unknown vertex offsets](ParityVertexOffsets/Offsets.md) — An exact algorithm uses graph partitions and linear bases. One secret bit with a singleton error set reduces to a shortest odd walk. Written proof and executable checks.
+<!-- parity-vertex-offsets:end -->
