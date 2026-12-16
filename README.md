@@ -9478,3 +9478,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 
 [Five analytic arguments](GoldbachAtOneTarget/README.md) isolate a signed sum over squarefree composites, study restricted summands and nearby targets, and derive a short-interval conclusion under the Riemann hypothesis. The bound for a prescribed target remains open.
 <!-- goldbach-at-one-target:end -->
+
+
+<!-- finite-reduction-applications:start -->
+- [Five notes on finite reductions](FiniteReductionApplications/README.md) give proposed proofs for strong majority edge-coloring of Eulerian graphs, two sharp nine-chore thresholds, a scheduling gap for temporal fairness, an improved arc bound for Steiner Orientation and seven related sequence limits. The coloring and threshold proofs include computational checks.
+<!-- finite-reduction-applications:end -->
