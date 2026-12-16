@@ -10106,3 +10106,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- engine-oriented-strings:start -->
 - [Oriented Circuits and Four String Observation](EngineOrientedStrings/README.md) — Sharp real two-channel infima for four algebraic strings with distinct thresholds at identical subset ranks. Written proof and executable checks.
 <!-- engine-oriented-strings:end -->
+
+
+<!-- engine-pencil-transition:start -->
+- [Three Loss Regimes for a Prescribed String Mixer](EnginePencilTransition/README.md) — Discriminant classification of sharp observation infima for a fixed mixer on a rank-three circuit. Written proof and executable checks.
+<!-- engine-pencil-transition:end -->
