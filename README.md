@@ -9368,3 +9368,10 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- atlas-five-sets:start -->
 - [Exact five-set counts, Bruhat paths and two extremal bounds](AtlasFiveSets/README.md) — Full-turn five-set counts for all sizes, four determinant levels near the Hadamard bound, a suffix-closed path rule and an upper density bound for regular tetrahedra.
 <!-- atlas-five-sets:end -->
+
+
+<!-- rank-and-prime-factors:start -->
+### Integral additivity beyond one term and individual Goldbach tests
+
+[Rank and prime factors](RankAndPrimeFactors/README.md) proves additivity for lists with total excess at most three and for a separate family mixing unbounded gaps with one-term integral obstructions. It gives pointwise bounds for the prime phase, new sufficient tests and estimates in short intervals. The arguments leave individual exceptions unresolved and do not prove Goldbach.
+<!-- rank-and-prime-factors:end -->
