@@ -9884,3 +9884,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- engine-string-codes:start -->
 - [Coded string observations with moving faults](EngineStringCodes/README.md) — Sharp channel counts for fixed mixtures of algebraic strings with time-varying corruptions and erasures at integer loss with arbitrary positive slack. Written proof and synthesis checks.
 <!-- engine-string-codes:end -->
+
+
+<!-- tower-counting:start -->
+- [Counting on finite field towers with two Frobenius operators](TowerCounting/Tower.md) — Computes ultimate periodicity for nested counts with absolute and moving relative Frobenius, including moving subfields and traces. Written proof and 150 kernel comparisons.
+<!-- tower-counting:end -->
