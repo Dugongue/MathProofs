@@ -10061,3 +10061,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- engine-string-ranks:start -->
 - [Fractional observation loss for real and complex string channels](EngineStringRanks/README.md) — Sharp infimal orders when the channel count divides one less than the number of strings and in every complex two-channel case. Includes a real versus complex separation, written proof and executable comparisons.
 <!-- engine-string-ranks:end -->
+
+
+<!-- magnus-obstructions:start -->
+- [First nonzero higher products without an arity cutoff](MagnusObstructions/Magnus.md) — Computes characteristic profiles, witnesses and consecutive tensor ranks for balanced relators with compressed powers. Written proof and 180 expansion comparisons.
+<!-- magnus-obstructions:end -->
