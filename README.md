@@ -10118,3 +10118,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 
 [Five written proofs](UniversalRank/README.md) give universal convex sections and undecidable strict positivity for linear ranks, simultaneous exact and approximate matroid spectra, tensor product optimality over subrings of the rationals, a sharp separation for entanglement-assisted communication on binary cubes, and undecidable existence of a global stable quotient. A Lean supplement verifies the level-mass lemma.
 <!-- universal-rank:end -->
+
+
+<!-- universal-engine-transfer:start -->
+- [Quantified transfers for the Universal Engine](UniversalEngineTransfer/README.md) connect valuation profiles, matching, strict cones, SAT, sparse tensors and integer arithmetic. Includes checked policies, counterexamples and a population cutoff for additive EFX at fixed type count and excess. Unrestricted EFX remains unresolved here.
+<!-- universal-engine-transfer:end -->
