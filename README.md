@@ -9654,3 +9654,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- efx-exchange-proofs:start -->
 - [Direct proofs for complete EFX](EFXExchangeProofs/README.md) gives exchange and insertion theorems for arbitrarily many agents, allows overlapping exceptional goods, and shows why two different dissenters can force a loss when preserving old bundles. The unrestricted additive question remains open.
 <!-- efx-exchange-proofs:end -->
+
+
+<!-- engine-hilbert:start -->
+- [Adaptive recovery on a Hilbert ball](EngineHilbert/README.md) — Rational Gram data give exact minimax errors and least-price trees for bounded linear functionals with noisy thresholds and possibly strict constraints. Written proof and executable checks.
+<!-- engine-hilbert:end -->
