@@ -9759,3 +9759,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- alternating-counting-logic:start -->
 - [Counting logic on alternating spaces of unbounded rank and nullity](AlternatingCountingLogic/Alternating.md) — At a fixed prime including two, decide nested cardinality comparisons and vector quantifiers with independently varying rank and nullity. Written proof and executable tests using integer arithmetic.
 <!-- alternating-counting-logic:end -->
+
+
+<!-- engine-spectra:start -->
+- [Joint spectra of rational metric graphs](EngineSpectra/README.md) — For rational lengths and rational self-adjoint boundary data, every nonzero joint multiplicity vector observed at a positive wave number recurs with computable positive density and bounded counting discrepancy. Written proof and executable checks.
+<!-- engine-spectra:end -->
