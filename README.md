@@ -9280,3 +9280,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- quarticcompletion:start -->
 - [Symmetric quartic completion](QuarticCompletion/Proof.md). All affine schemes of finite type over the integers occur with binary prescriptions at mode rank two and geometric border rank three. Informal proof.
 <!-- quarticcompletion:end -->
+
+
+<!-- kodairalinechains:start -->
+- [Line schemes of Kodaira dimension zero](KodairaLineChains/Proof.md). Trivalent undecidable connectivity persists with an abelian or simply connected line scheme of Kodaira dimension zero. Informal proof.
+<!-- kodairalinechains:end -->
