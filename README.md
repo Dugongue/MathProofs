@@ -9265,3 +9265,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 - [Prime-order slices](SpectralTensorCertificates/ArithmeticTensorPrimeOrder20261215.lean). Exact-order prime products multiply over coprime inputs, and raising such a product to its order gives a divisor of the original integer. For Beal’s conjecture it suffices to consider exponents equal to four or to an odd prime. For any three positive powers with exponents at least three, at least two terms are 4-full or at least two exponents equal three. [Beal’s conjecture and primes of order three](https://www.alphaxiv.org/abs/2612.beals-conjecture-and-primes-of-order-three).
 - [First-order lifts](SpectralTensorCertificates/ArithmeticTensorFirstJet20261215.lean). Two lifts to the dual numbers with a common constant part differ by an additive term satisfying the Leibniz rule. Over a ring without zero divisors, multiplying by a shared lift with nonzero constant part preserves and reflects equality of lifts.
 <!-- spectral-tensor-certificates:end -->
+
+
+<!-- sparsesymmetriccompletion:start -->
+- [Sparse symmetric cubic completion](SparseSymmetricCompletion/Proof.md). Every affine scheme of finite type over the integers occurs at rank two with binary prescriptions on distinct indices, each index used at most 24 times. Informal proof.
+<!-- sparsesymmetriccompletion:end -->
