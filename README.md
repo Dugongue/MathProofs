@@ -9597,3 +9597,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- branching-query-samples:start -->
 - [Exact polynomial samples for branching rational constructions](BranchingQuerySamples/README.md) — A finite set of actual derivations preserves all identities through a prescribed degree, with minimum sample size certified by matching ranks. Includes an adaptive query solver, written proof and executable tests.
 <!-- branching-query-samples:end -->
+
+
+<!-- real-observation-charts:start -->
+- [Exact real quantifier elimination for observation games](RealObservationCharts/RealCharts.md) — Sign tables for arbitrary finite real quantifier prefixes support both closed sentences and least-cost measurements of hidden real tuples. Includes a written argument, exact rational implementation and tests.
+<!-- real-observation-charts:end -->
