@@ -9602,3 +9602,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- real-observation-charts:start -->
 - [Exact real quantifier elimination for observation games](RealObservationCharts/RealCharts.md) — Sign tables for arbitrary finite real quantifier prefixes support both closed sentences and least-cost measurements of hidden real tuples. Includes a written argument, exact rational implementation and tests.
 <!-- real-observation-charts:end -->
+
+
+<!-- cartier-logic:start -->
+- [Quantified logic of rational series modulo prime powers](CartierLogic/Cartier.md) — Finite digit automata decide first-order sentences with signed linear constraints and multivariate rational series coefficient tests at one prime power. Written proof, exact solver and checks.
+<!-- cartier-logic:end -->
