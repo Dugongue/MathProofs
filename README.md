@@ -9399,3 +9399,10 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- atlas-paley-four:start -->
 - [Four questions on graphs, codes and geometry](AtlasPaley/README.md) — Shannon capacity near Paley graphs, consecutive Ramsey numbers, determinant rank defects in characteristic three and Borsuk partitions with a regular simplex.
 <!-- atlas-paley-four:end -->
+
+
+<!-- goldbach-factor-counts:start -->
+### Factor counts in the binary Goldbach problem
+
+[The estimates and construction](GoldbachFactorCounts/README.md) give an almost-all distribution across overlapping progressions, pointwise cubic cancellation at smaller cutoffs, and two necessary bilinear excesses at a failure. A single model with substitute first summands meets the stated pointwise tests without a prime complement. Goldbach remains unresolved.
+<!-- goldbach-factor-counts:end -->
