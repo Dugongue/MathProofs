@@ -9375,3 +9375,10 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 
 [Rank and prime factors](RankAndPrimeFactors/README.md) proves additivity for lists with total excess at most three and for a separate family mixing unbounded gaps with one-term integral obstructions. It gives pointwise bounds for the prime phase, new sufficient tests and estimates in short intervals. The arguments leave individual exceptions unresolved and do not prove Goldbach.
 <!-- rank-and-prime-factors:end -->
+
+
+<!-- higher-orders-and-gap-two:start -->
+### Higher-order Goldbach signs and integral additivity at gap two
+
+[The gap-two and higher-order results](HigherOrdersAndGapTwo/README.md) give exact additivity for pairs when either block has a split third flattening or a rank obstruction over the rationals or a prime field of full flattening rank. The analytic notes estimate high-order tails pointwise and recover prime-pair counts by Taylor approximation and congruences. General gap-two additivity and Goldbach remain unresolved.
+<!-- higher-orders-and-gap-two:end -->

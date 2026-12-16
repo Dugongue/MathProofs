@@ -1,0 +1,29 @@
+# Eliminating two products in the split case
+
+This completes the two-double case of [the three-dimensional cross span argument](ThreeCross.md). The argument is integral. A simultaneous rank condition over all prime fields is needed for a single basis change over the integers.
+
+Use side $A$ with the split condition, $d_A=n_A-1$, and $k=h=3$. Denote by $W$ the lattice of all integer matrices in the rational slice space of $A$, and by $P$ its pure lattice. Write $n_A=x+y_1+y_2$ for the numbers in the three groups of single terms. The $x$ products share a left direction $a_0$. Group $l$ of size $y_l$ shares a right direction $b_l$, for $l=1,2$. There are two double contributions, the centers with directions $a_0 b_l^t$. Take the actual integral single products, but replace each center by the product of primitive generators of its directions. This retains integral generation. All these matrices belong to $W$, as established by the free choice of coefficients in the cross cancellation space. They and the pure matrices generate $W$ because they generate the actual slices.
+
+In this notation the free group $M$ on the $n_A+2$ products maps onto $W/P$. Its kernel $K$ is a primitive rank-three lattice since $W/P$ is free of rank $n_A-1$. Regard the coordinates on $K$ as rows of three integers by fixing a basis of $K$. Use $X$ for the list of $x$ rows, $Y_l$ for the list of $y_l$ rows and $c_l$ for the two center rows. Write $H_l=(Y_l,c_l)$. All rows together span dimension three over every prime field by primitivity.
+
+We record the independence behind the proof. The same-line cancellations on the $y_l$ singles have rank $y_l-1$ when the group is nonempty. Their joint image in $W/P$ is primitive of the same rank, also for either group separately. Indeed the inverse of the full coefficient isomorphism identifies $W$ with the integer points in the rational preimage of the first slice space. This uses the split condition for integrality of the inverse. The cancellation vectors and pure coordinates are exactly the integer points of their joint rational span, by their disjoint coordinate supports and the cross equations. Their images after quotienting by the pure coordinates therefore remain independent modulo every prime. In particular the intersection of $K$ modulo any prime with the coordinates supported on just $Y_l$ has dimension at most one. The intersection supported on $H_l$ has dimension at most two.
+
+## Immediate eliminations
+
+If the rank on $K$ of $(X,H_1)$ over $\mathbb Q$ is at most one, there are at least two independent relations supported on $H_2$ modulo the pure list. This subgroup is saturated in the coordinates of $H_2$ since $W/P$ is free. A basis change in this group of products sharing one factor eliminates two products. Interchange 1 and 2 for the other case.
+
+If $X$ vanishes identically on $K$, the quotient $M/K$ splits as the free $x$ coordinates plus the quotient of the two $H_l$ groups. The latter has rank $y_1+y_2-1$. If a group is empty its center alone has rank at most one in the quotient, so the immediate elimination above applies. Otherwise the two single cancellation subgroups already supply $y_1+y_2-2$ basis members in this latter quotient by primitivity. They lift to rank-at-most-one matrices. Complete the basis by one element, lifting it in the two $H_l$ groups only. Its matrix has rank at most two since it uses only two right directions. By Smith normal form it costs at most two integral products. Including the $x$ products gives cost at most $n_A$ beyond the pure list, as desired.
+
+## Choosing the two center coordinates
+
+Assume now $X$ has positive rational rank and each $(X,H_l)$ has rank at least two. Change the two center rows to
+$$
+z_l=c_l+\lambda_l Y_l
+$$
+for integer row vectors $\lambda_l$. This is a change of coordinates on the relation lattice induced by subtracting multiples of the corresponding center from the $Y_l$ products. Each such product keeps its common right direction. We claim that $(X,z_1,z_2)$ can be made to have rank at least two modulo **every** prime.
+
+First work over one prime field. If $X$ has rank at least two there is nothing to choose. If it has rank one, some allowed $z_l$ lies outside that line because the allowed values span $H_l$ and the total rank is three. If $X$ is zero, neither $H_l$ can be zero by the intersection bound, and they jointly span three dimensions. There are independent choices of $z_1,z_2$. Indeed if every pair were dependent, choosing one nonzero value from each set would force both sets into the same line.
+
+For the simultaneous choice first treat the finite set of primes where $X$ vanishes or $(X,H_2)$ has rank below two. Fix $\lambda_1$ in residue classes there that allow completion, using the preceding paragraph. Within these constraints ensure $(X,z_1)$ has rank at least two over $\mathbb Q$. This is possible since $(X,H_1)$ does, and the allowed integral vectors form a full congruence class by the Chinese remainder theorem. A nonzero affine minor cannot vanish on such a class. Now $(X,z_1)$ has rank below two at only finitely many primes. At the initially treated ones a completion exists by choice. At each new one $X$ has rank one and $(X,H_2)$ has rank at least two, so $z_2$ can complete it. Choose $\lambda_2$ by the Chinese remainder theorem.
+
+The projection of the transformed relation lattice onto the $x$ coordinates and the two centers thus has at least two Smith invariant factors equal to one. Indeed no prime divides all its two-row minors. A unimodular basis change in these products, which share the left direction $a_0$, now gives two relations projecting to two distinct coordinate units. The remaining entries of the relations use only the other groups and pure products. Both chosen products can be removed with integral coefficients. This again leaves at most $n_A$ products beyond the pure terms, proving $R(A)\le r(A)+1$.
