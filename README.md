@@ -9537,3 +9537,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- sparse-parity-errors:start -->
 - [Minimum observation cost with sparse binary errors](SparseParityErrors/Parity.md) — Search affine directions and least-cost bases to optimize adaptive recovery in time quasipolynomial in the number of listed errors times a polynomial in dimension and menu size. Written proof and executable checks.
 <!-- sparse-parity-errors:end -->
+
+
+<!-- efx-population-bounds:start -->
+- [Further bounds for complete EFX](EFXPopulationBounds/README.md) covers three types with any number of agents and up to nine extra goods, and four types with four agents and up to fourteen goods. Includes replayable computer-assisted arguments and separate constructions without type limits. The unrestricted additive problem remains open.
+<!-- efx-population-bounds:end -->
