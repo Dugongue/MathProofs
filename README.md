@@ -9986,3 +9986,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- arrangement-persistence:start -->
 - [Integral persistence for moving hyperplane arrangements](ArrangementPersistence/Arrangement.md) — Computes integral homology maps, torsion, exceptional characteristics and minimum observation prices for Boolean cell regions with hidden real parameters. Written proof and executable comparisons.
 <!-- arrangement-persistence:end -->
+
+
+<!-- exchangeable-observation:start -->
+- [Exact finite block success with interleaved measurements](ExchangeableObservation/README.md) — Polynomial-size minimax formulation for fixed tasks, including cost and error caps and zero-price questions. Written proof, rational certificates and ordered-input comparisons.
+<!-- exchangeable-observation:end -->
