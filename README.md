@@ -9483,3 +9483,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- finite-reduction-applications:start -->
 - [Five notes on finite reductions](FiniteReductionApplications/README.md) give proposed proofs for strong majority edge-coloring of Eulerian graphs, two sharp nine-chore thresholds, a scheduling gap for temporal fairness, an improved arc bound for Steiner Orientation and seven related sequence limits. The coloring and threshold proofs include computational checks.
 <!-- finite-reduction-applications:end -->
+
+
+<!-- atlas-finite-reductions:start -->
+- [Six reductions for ProofAtlas problems](AtlasFiniteReductions/README.md) give partial results on Shannon capacity, trifferent codes, EFX, minimal transversals, continued fractions and strong edge coloring. The notes include a linear-size encoding for minimal transversals and exact numerical checks.
+<!-- atlas-finite-reductions:end -->
