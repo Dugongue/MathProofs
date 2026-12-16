@@ -9844,3 +9844,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- engine-wave-power:start -->
 - [Exact frequency loss for scalar wave sensing](EngineWavePower/README.md) — Computes the least polynomial loss exponent above the critical time and at the calibrated endpoint on rational metric graphs. Written proof, pricing tests and trace comparisons.
 <!-- engine-wave-power:end -->
+
+
+<!-- frobenius-counting:start -->
+- [Nested counts with Frobenius over all finite extensions](FrobeniusCounting/Frobenius.md) — Computes eventual extension-degree spectra for signed comparisons with addition, prime-field constants and Frobenius. Written proof and 675 explicit field comparisons.
+<!-- frobenius-counting:end -->
