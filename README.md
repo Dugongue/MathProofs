@@ -9916,3 +9916,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- engine-string-pencils:start -->
 - [Two missing complex channels for algebraic strings](EngineStringPencils/README.md) — Computes sharp infimal loss for algebraic strings with two fewer effective channels, moving faults and a number-field endpoint certificate. Written proof and executable synthesis.
 <!-- engine-string-pencils:end -->
+
+
+<!-- mixed-tower-counts:start -->
+- [Additive and multiplicative counts in moving finite field towers](MixedTowerCounts/MixedTower.md) — Computes degree spectra for two-sorted counts including relative trace and norm comparisons. Written proof and 550 direct kernel comparisons.
+<!-- mixed-tower-counts:end -->
