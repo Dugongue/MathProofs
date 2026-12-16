@@ -9789,3 +9789,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- engine-mode-sensors:start -->
 - [Universal sensing of positive metric graph modes](EngineModeSensors/README.md) — Constructs rational linear combinations attaining the optimal channel count with corruptions and erasures. Includes a failure density dichotomy, polynomial stability, written proofs and executable checks.
 <!-- engine-mode-sensors:end -->
+
+
+<!-- word-mask-cutoff:start -->
+- [Exact short word tests for linear observation masks](WordMaskCutoff/Mathproof/Computability/UEAlg1216Words.lean) — With linear state updates, masks and zero residuals, checking words shorter than the state dimension preserves every adaptive budget over any field. Lean 4.33.0 with [EngineCoverage](EngineArithmetic/Mathproof/Computability/EngineCoverage.lean) and Mathlib.
+<!-- word-mask-cutoff:end -->
