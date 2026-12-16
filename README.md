@@ -9664,3 +9664,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- quota-query-noise:start -->
 - [Exact recovery of fixed-size subsets with a shared lie allowance](QuotaQueryNoise/README.md) — A closed adaptive price for one subset and an exact recursion for several groups with shared lies and erasures. Includes the optimal fixed-list price, written proofs and executable strategies.
 <!-- quota-query-noise:end -->
+
+
+<!-- infinite-free-observations:start -->
+- [Exact optimization with infinitely many free observations](InfiniteFreeObservations/Free.md) — Digit automata decide the least price and synthesize a finite strategy even with infinitely many zero-price questions. Uses CartierLogic and InfiniteDigitMenus. Written proof and tests.
+<!-- infinite-free-observations:end -->
