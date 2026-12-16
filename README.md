@@ -9906,3 +9906,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 
 [Four written proofs](MatroidSpectra/README.md) classify multilinear characteristic sets in rank three, give a linear program for universal zero-error inequalities, program tensor rank and subrank on arbitrary finite prime sets, and realize projective relations by stable quotients in mixed characteristic. A Lean supplement verifies the group lemma used for matroids.
 <!-- matroid-spectra:end -->
+
+
+<!-- precision-comparison:start -->
+- [Comparing counts and masses at every precision](PrecisionComparison/Precision.md) — Computes least sign periods and earliest onsets for arithmetic and convolution on progression series, with quantified cross-prime games. Written proof and executable comparisons.
+<!-- precision-comparison:end -->
