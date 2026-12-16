@@ -9394,3 +9394,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 
 [The construction and proof](GapTwoCounterexample/README.md) give two integer tensors of shape 27 by 27 by 54, each of third flattening rank 53 and integral rank 55. Their direct sum has integral rank 109. The package includes the explicit tensors, the decomposition and verification programs. Separate prime-pair estimates give local necessary conditions on a Goldbach failure and conditional results in progressions. Goldbach remains unresolved.
 <!-- gap-two-counterexample:end -->
+
+
+<!-- atlas-paley-four:start -->
+- [Four questions on graphs, codes and geometry](AtlasPaley/README.md) — Shannon capacity near Paley graphs, consecutive Ramsey numbers, determinant rank defects in characteristic three and Borsuk partitions with a regular simplex.
+<!-- atlas-paley-four:end -->
