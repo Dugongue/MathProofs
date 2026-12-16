@@ -9532,3 +9532,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- engine-recovery:start -->
 - [Optimal recovery from priced comparisons](EngineRecovery/README.md) — Exact minimax error for finitely supported signed integrals of anchored Lipschitz functions with rational sample distances and coefficients. Includes a written proof, transport certificates and executable checks.
 <!-- engine-recovery:end -->
+
+
+<!-- sparse-parity-errors:start -->
+- [Minimum observation cost with sparse binary errors](SparseParityErrors/Parity.md) — Search affine directions and least-cost bases to optimize adaptive recovery in time quasipolynomial in the number of listed errors times a polynomial in dimension and menu size. Written proof and executable checks.
+<!-- sparse-parity-errors:end -->
