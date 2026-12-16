@@ -9689,3 +9689,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- real-sensor-design:start -->
 - [Designing a sensor menu over the reals](RealSensorDesign/Design.md) — Synthesize shared calibrations and compare uniform trees with finite libraries of optimized trees on semialgebraic design sets. Written proof and executable checks using RealStrategyTables.
 <!-- real-sensor-design:end -->
+
+
+<!-- symbolic-portfolios:start -->
+- [Symbolic portfolios for the Universal Engine](SymbolicPortfolios/README.md) — Reduced decision diagrams and relabelled residual tasks give optimal adaptive policies without a fixed question cutoff. Includes written proofs, executable replay and comparisons with the explicit planner.
+<!-- symbolic-portfolios:end -->
