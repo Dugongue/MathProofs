@@ -9854,3 +9854,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- uniform-field-trees:start -->
 - [Uniform finite strategies across algebraically closed fields](UniformFieldTrees/README.md) — Computes a common depth cap across designs and characteristics, including unlimited free probes, and exact exceptional prime prices. Written proof and small executable checks.
 <!-- uniform-field-trees:end -->
+
+
+<!-- valuation-integrals:start -->
+- [Haar measures and local integrals from valuation cells](ValuationIntegrals/Haar.md) — Computes normalized p-adic measures and affine-form absolute moments under alternating quantified predicates, with a reusable expansion. Written proof and executable checks.
+<!-- valuation-integrals:end -->
