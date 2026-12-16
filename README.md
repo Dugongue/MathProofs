@@ -9889,3 +9889,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- tower-counting:start -->
 - [Counting on finite field towers with two Frobenius operators](TowerCounting/Tower.md) — Computes ultimate periodicity for nested counts with absolute and moving relative Frobenius, including moving subfields and traces. Written proof and 150 kernel comparisons.
 <!-- tower-counting:end -->
+
+
+<!-- universal-ray-orbits:start -->
+- [Universal Galois orbits and powers of signed ray values](UniversalRayOrbits/README.md). Written proofs combining pointwise approximation, stationary limits, complete normality of all integer powers of lower traces, sharp subfield thresholds and prescribed splitting.
+<!-- universal-ray-orbits:end -->
