@@ -9951,3 +9951,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- engine-phase-frames:start -->
 - [Phase retrieval frames for a bank of strings](EnginePhaseFrames/README.md) — Constructs Gaussian integer sensing matrices and gives a phase retrieval criterion for sharp string observability with moving faults. Written proof, algebraic length estimates and executable comparisons.
 <!-- engine-phase-frames:end -->
+
+
+<!-- iterated-log-convergence:start -->
+- [Convergence under iterated logarithmic corrections](IteratedLogConvergence/Layered.md) — Determines finiteness with multivariate polynomial weights at arbitrary iterated logarithm depth on mixed p-adic domains. Written proof and executable comparisons.
+<!-- iterated-log-convergence:end -->
