@@ -9411,3 +9411,10 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- atlas-bounds-five:start -->
 - [Four questions on counting, geometry and matching](AtlasBounds/README.md) — Rectangular Kronecker stability, square-lattice walks, Heilbronn triangles and random-order bipartite matching.
 <!-- atlas-bounds-five:end -->
+
+
+<!-- prime-summands-parity:start -->
+### Prime summands, parity and the concentration of prime factors
+
+[The estimates and constructions](PrimeSummands/README.md) give a pointwise concentration bound, a prime plus at most two large prime factors, and a criterion using two signed correlations. Two substitute sets test which arithmetic information distinguishes genuine primes. The correlations are controlled in mean square. Goldbach remains open.
+<!-- prime-summands-parity:end -->
