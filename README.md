@@ -10168,3 +10168,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- optimal-representations:start -->
 - [Counting optimal representations](OptimalRepresentations/Overview.md). Eight proofs on quantum ensembles, scalar control, tensor decompositions, arithmetic, geometry and codes. The [quantum construction](OptimalRepresentations/Quantum.md) also proves hardness gaps approaching 6/5 for minimum ensemble lengths. The [finite-field algorithm](OptimalRepresentations/Train.md) counts shortest decompositions in arbitrary order.
 <!-- optimal-representations:end -->
+
+
+<!-- atlas-transfer-theorems:start -->
+- [Four transfers in tiling, graph covers, geometry and Latin squares](AtlasTransferTheorems/README.md) gives extended proofs of the integer tiling and planar Steiner bounds from recent preprints, a pentagon counting theorem for Berge-Fulkerson covers and a restricted near-transversal theorem. ProofAtlas 429 and 491 remain unresolved here.
+<!-- atlas-transfer-theorems:end -->
