@@ -10111,3 +10111,10 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- engine-pencil-transition:start -->
 - [Three Loss Regimes for a Prescribed String Mixer](EnginePencilTransition/README.md) — Discriminant classification of sharp observation infima for a fixed mixer on a rank-three circuit. Written proof and executable checks.
 <!-- engine-pencil-transition:end -->
+
+
+<!-- universal-rank:start -->
+### Universal sections of linear rank cones and related results
+
+[Five written proofs](UniversalRank/README.md) give universal convex sections and undecidable strict positivity for linear ranks, simultaneous exact and approximate matroid spectra, tensor product optimality over subrings of the rationals, a sharp separation for entanglement-assisted communication on binary cubes, and undecidable existence of a global stable quotient. A Lean supplement verifies the level-mass lemma.
+<!-- universal-rank:end -->
