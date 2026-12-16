@@ -9709,3 +9709,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- mixed-real-digit-menus:start -->
 - [Infinite digital menus with real calibration and real answers](MixedRealDigitMenus/README.md) — Real sign charts and coefficient automata jointly optimize calibration, finite adaptive strategies and algebraic outputs with unlimited natural query indices and possible free observations. Written proof and executable checks.
 <!-- mixed-real-digit-menus:end -->
+
+
+<!-- simultaneous-compact-queries:start -->
+- [Simultaneous approximation on compact observation spaces](SimultaneousCompactQueries/Mathproof/Computability/UEGeo1216Simultaneous.lean) — Under clopen observations, compact world and answer spaces and the stated loss conditions, finite relaxed objective lists are solvable exactly when each full observation class has one answer meeting all exact bounds. Budgets may vary. Imports [compact coverage](CompactQueryCoverage/Mathproof/Computability/UEGeo1216Compact.lean). Lean 4.33.0 with [EngineCoverage](EngineArithmetic/Mathproof/Computability/EngineCoverage.lean) and Mathlib.
+<!-- simultaneous-compact-queries:end -->
