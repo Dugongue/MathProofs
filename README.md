@@ -9517,3 +9517,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 
 [Proofs and constructions](FourRealizations/README.md) treat finite attainment for unrestricted index codes, independent integral rank and subrank tests in one entry, prescribed flag Quot schemes on a fixed surface and non-finitely generated schedules attaining Shannon capacity. The main arguments are informal.
 <!-- four-realizations-notes:end -->
+
+
+<!-- translation-query-budgets:start -->
+- [Fixed queries for recovery on groups](TranslationQueryBudgets/Mathproof/Computability/UEAlg1216Translate.lean) — For binary observations whose equal readings force the group difference into the identity cell, one fixed query list attains any feasible adaptive worst-case budget, even for asymmetric error sets. Lean 4.33.0 with [EngineCoverage](EngineArithmetic/Mathproof/Computability/EngineCoverage.lean) and Mathlib.
+<!-- translation-query-budgets:end -->
