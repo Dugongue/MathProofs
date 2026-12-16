@@ -9769,3 +9769,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- semialgebraic-component-ranks:start -->
 - [Component measurements and zeroth persistence in any dimension](SemialgebraicComponentRanks/Components.md) — Compute semialgebraic components and zeroth homology ranks under inclusions, and optimize a finite menu of polynomial tests. Written proof and executable checks.
 <!-- semialgebraic-component-ranks:end -->
+
+
+<!-- finite-real-strategies:start -->
+- [Deciding whether any finite semialgebraic strategy exists](FiniteRealStrategies/README.md) — An effective semialgebraic criterion using limiting signs decides finite solvability without a supplied budget or depth. Includes an optimal-tree procedure with real probes, real answers, written proof and executable checks.
+<!-- finite-real-strategies:end -->
