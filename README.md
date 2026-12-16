@@ -9794,3 +9794,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- word-mask-cutoff:start -->
 - [Exact short word tests for linear observation masks](WordMaskCutoff/Mathproof/Computability/UEAlg1216Words.lean) — With linear state updates, masks and zero residuals, checking words shorter than the state dimension preserves every adaptive budget over any field. Lean 4.33.0 with [EngineCoverage](EngineArithmetic/Mathproof/Computability/EngineCoverage.lean) and Mathlib.
 <!-- word-mask-cutoff:end -->
+
+
+<!-- free-real-strategies:start -->
+- [Optimal paid strategies with unlimited free real probes](FreeRealStrategies/README.md) — Decides every paid budget without a free-query cap, computes the minimum and synthesizes a finite tree for semialgebraic families. Written proof and executable checks.
+<!-- free-real-strategies:end -->
