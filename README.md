@@ -10051,3 +10051,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- robust-result-planning:start -->
 - [Purchasing checked results under distributional uncertainty](RobustResultPlanning/README.md) — Computes minimax expenditure for multi-field purchases with moment-bounded mixtures and hard branch caps. Written proof, verified policies and 66 interval comparisons.
 <!-- robust-result-planning:end -->
+
+
+<!-- tower-observation-prices:start -->
+- [Adaptive observation prices over finite field towers](TowerObservationPrices/TowerGame.md) — Computes sharp uniform and per-prime budgets across unbounded field degrees with free probes and a fixed paid-depth cap. Written proof and ten executable games.
+<!-- tower-observation-prices:end -->
