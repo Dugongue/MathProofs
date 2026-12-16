@@ -9327,3 +9327,10 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- asymptotic-rank-computation:start -->
 - [When asymptotic tensor rank encodes computation](AsymptoticRankComputation/README.md) — A fixed computable coefficient ring gives asymptotic rank one versus two encoding halting, with uniformly computable finite-power ranks. Companion proofs cover the nilradical criterion, field obstructions, projected binary growth, two integral blocks and proof-system independence.
 <!-- asymptotic-rank-computation:end -->
+
+
+<!-- goldbach-rank-amplification:start -->
+### Integral rank amplification and Goldbach representations
+
+[The direct sum bound](GoldbachRankAmplification/README.md) improves the excess per failing block beyond one half at fixed flattening rank. Two blocks each needing one extra term have additive integral rank. Applications include a sufficient prime sum estimate, finite sign certificates through 4,194,304 and sharp bounds for shared prime deletions on typical targets. The main arguments are written proofs with a Lean-checked arithmetic step. The uniform Goldbach assertion remains unresolved.
+<!-- goldbach-rank-amplification:end -->
