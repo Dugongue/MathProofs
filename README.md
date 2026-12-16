@@ -9814,3 +9814,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- engine-wave-window:start -->
 - [Critical listening time and scalar deficits for one wave sensor](EngineWaveWindow/README.md) — For finite packets of positive wave modes on rational metric graphs, computes the critical listening time and minimum extra complex scalars under polynomial loss. Written proof and pricing checks.
 <!-- engine-wave-window:end -->
+
+
+<!-- real-automata:start -->
+- [Digit automata with semialgebraic output sets](RealAutomata/README.md) — Computes every real fiber at once for alternating digit and real logic including modular counts, sparsity, infinitude and reciprocal-power summability. Written proof and executable checks.
+<!-- real-automata:end -->
