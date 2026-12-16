@@ -9275,3 +9275,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- trivalentlinechains:start -->
 - [Trivalent line chains](TrivalentLineChains/Proof.md). Line connectivity is c.e.-complete on a smooth hypersurface with smooth irreducible line scheme and at most three lines through any geometric point. Informal proof.
 <!-- trivalentlinechains:end -->
+
+
+<!-- quarticcompletion:start -->
+- [Symmetric quartic completion](QuarticCompletion/Proof.md). All affine schemes of finite type over the integers occur with binary prescriptions at mode rank two and geometric border rank three. Informal proof.
+<!-- quarticcompletion:end -->
