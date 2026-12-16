@@ -9724,3 +9724,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- engine-exponential:start -->
 - [Exact observations on a rational exponential curve](EngineExponential/README.md) — Optimize sign measurements with one exponential of a nonconstant rational function, additional real coordinates and ordinary real quantifiers. Written proof and executable checks.
 <!-- engine-exponential:end -->
+
+
+<!-- compact-budget-tests:start -->
+- [Finite restrictions at a fixed query budget](CompactBudgetTests/Mathproof/Computability/UEGeo1216Budget.lean) — For compact query and answer spaces with continuous readings, positive lower semicontinuous prices and closed answer validity, a budget suffices on arbitrary worlds exactly when it suffices on every finite restriction. Lean 4.33.0 with [EngineCoverage](EngineArithmetic/Mathproof/Computability/EngineCoverage.lean) and Mathlib.
+<!-- compact-budget-tests:end -->
