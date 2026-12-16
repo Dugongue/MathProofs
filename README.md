@@ -9334,3 +9334,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 
 [The direct sum bound](GoldbachRankAmplification/README.md) improves the excess per failing block beyond one half at fixed flattening rank. Two blocks each needing one extra term have additive integral rank. Applications include a sufficient prime sum estimate, finite sign certificates through 4,194,304 and sharp bounds for shared prime deletions on typical targets. The main arguments are written proofs with a Lean-checked arithmetic step. The uniform Goldbach assertion remains unresolved.
 <!-- goldbach-rank-amplification:end -->
+
+
+<!-- integral-asymptotic:start -->
+- [Integral asymptotic tensor rank and universal computation](IntegralAsymptotic/README.md) — Fixed gaps for fully specified tensors admit decision procedures. Independent integer completion encodes halting at constant ordinary rank. Includes a local formula, congruence bounds and relative thresholds.
+<!-- integral-asymptotic:end -->
