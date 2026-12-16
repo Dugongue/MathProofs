@@ -10006,3 +10006,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- quiver-persistence:start -->
 - [Joint isomorphism of persistence diagrams in all characteristics](QuiverPersistence/Quivers.md) — Computes precisely where simultaneous isomorphism changes with characteristic, including diagrams of moving arrangements and optimal observation costs. Written proof and comparisons.
 <!-- quiver-persistence:end -->
+
+
+<!-- shared-result-planning:start -->
+- [Sharing multiple conclusions from one purchase](SharedResultPlanning/README.md) — Minimizes expected cost under a hard cap with correlated planning weights and multi-field outcomes. Includes a cross-domain example, written proof and 72 table comparisons.
+<!-- shared-result-planning:end -->
