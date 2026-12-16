@@ -9729,3 +9729,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- compact-budget-tests:start -->
 - [Finite restrictions at a fixed query budget](CompactBudgetTests/Mathproof/Computability/UEGeo1216Budget.lean) — For compact query and answer spaces with continuous readings, positive lower semicontinuous prices and closed answer validity, a budget suffices on arbitrary worlds exactly when it suffices on every finite restriction. Lean 4.33.0 with [EngineCoverage](EngineArithmetic/Mathproof/Computability/EngineCoverage.lean) and Mathlib.
 <!-- compact-budget-tests:end -->
+
+
+<!-- independent-query-sum:start -->
+- [Exact addition of independent query budgets](IndependentQuerySum/Mathproof/Computability/UEJoint1216Sum.lean) — For two nonempty independent world sets with separate observations and both answers required, every feasible joint budget splits into feasible individual budgets. Zero prices and multiple valid outputs are allowed. Lean 4.33.0 with [EngineCoverage](EngineArithmetic/Mathproof/Computability/EngineCoverage.lean) and Mathlib.
+<!-- independent-query-sum:end -->
