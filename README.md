@@ -10036,3 +10036,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- engine-generic-strings:start -->
 - [Generic real observation at every channel count](EngineGenericStrings/README.md) — For rationally independent algebraic string lengths, characterizes optimal infimal loss for almost every real mixer at each channel count. Includes moving faults, written proof and executable checks.
 <!-- engine-generic-strings:end -->
+
+
+<!-- prime-minimum-profiles:start -->
+- [Minimum profiles over all prime characteristics](PrimeMinimumProfiles/PrimeMinimum.md) — Computes eventual affine minimum budgets on prime residue classes with exact finite exceptions, distinguishing unboundedness and infeasibility. Written proof and 4860 comparisons.
+<!-- prime-minimum-profiles:end -->
