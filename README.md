@@ -9285,3 +9285,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- kodairalinechains:start -->
 - [Line schemes of Kodaira dimension zero](KodairaLineChains/Proof.md). Trivalent undecidable connectivity persists with an abelian or simply connected line scheme of Kodaira dimension zero. Informal proof.
 <!-- kodairalinechains:end -->
+
+
+<!-- trivalentexpanders:start -->
+- [Trivalent expanders from undecidable line chains](TrivalentExpanders/Proof.md). Simultaneous congruence tests admit logarithmic chains despite the absence of any computable length bound in characteristic zero. Informal proof.
+<!-- trivalentexpanders:end -->
