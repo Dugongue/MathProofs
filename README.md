@@ -10001,3 +10001,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- variable-field-towers:start -->
 - [Two unbounded field degrees with arithmetic on conjugacy cycles](VariableFieldTowers/VariableTower.md) — Reduces variable relative and base degree logic to Presburger arithmetic with local conjugacy distances, trace and norm and nested counts. Written proof and executable checks.
 <!-- variable-field-towers:end -->
+
+
+<!-- quiver-persistence:start -->
+- [Joint isomorphism of persistence diagrams in all characteristics](QuiverPersistence/Quivers.md) — Computes precisely where simultaneous isomorphism changes with characteristic, including diagrams of moving arrangements and optimal observation costs. Written proof and comparisons.
+<!-- quiver-persistence:end -->
