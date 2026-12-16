@@ -9991,3 +9991,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- exchangeable-observation:start -->
 - [Exact finite block success with interleaved measurements](ExchangeableObservation/README.md) — Polynomial-size minimax formulation for fixed tasks, including cost and error caps and zero-price questions. Written proof, rational certificates and ordered-input comparisons.
 <!-- exchangeable-observation:end -->
+
+
+<!-- engine-rank-curves:start -->
+- [Rank one measurements at the complexified rank bound](EngineRankCurves/README.md) — Explicit robust integer and Gaussian integer intensity designs with optional protected trace when twice the rank is at most the dimension. Written proof and survivor checks.
+<!-- engine-rank-curves:end -->
