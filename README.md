@@ -9270,3 +9270,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- sparsesymmetriccompletion:start -->
 - [Sparse symmetric cubic completion](SparseSymmetricCompletion/Proof.md). Every affine scheme of finite type over the integers occurs at rank two with binary prescriptions on distinct indices, each index used at most 24 times. Informal proof.
 <!-- sparsesymmetriccompletion:end -->
+
+
+<!-- trivalentlinechains:start -->
+- [Trivalent line chains](TrivalentLineChains/Proof.md). Line connectivity is c.e.-complete on a smooth hypersurface with smooth irreducible line scheme and at most three lines through any geometric point. Informal proof.
+<!-- trivalentlinechains:end -->
