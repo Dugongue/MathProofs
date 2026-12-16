@@ -9894,3 +9894,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- universal-ray-orbits:start -->
 - [Universal Galois orbits and powers of signed ray values](UniversalRayOrbits/README.md). Written proofs combining pointwise approximation, stationary limits, complete normality of all integer powers of lower traces, sharp subfield thresholds and prescribed splitting.
 <!-- universal-ray-orbits:end -->
+
+
+<!-- local-field-trees:start -->
+- [Finite adaptive strategies from p adic limits](LocalFieldTrees/README.md) — Decides unpriced and bounded-price feasibility with valuation probes and unlimited free questions using simultaneous limit records. Written proof in several variables and executable scalar solver.
+<!-- local-field-trees:end -->
