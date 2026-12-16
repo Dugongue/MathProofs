@@ -9305,3 +9305,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- highgirthcompletion:start -->
 - [High girth symmetric completion](HighGirthCompletion/Proof.md). Rank-two symmetric cubic universality persists at arbitrarily large fixed incidence girth with an absolute degree bound. Informal proof.
 <!-- highgirthcompletion:end -->
+
+
+<!-- tracecolorcompletion:start -->
+- [Hard completion at geometric rank two](TraceColorCompletion/Proof.md). Colorings correspond to finite field completions with geometric rank two and exponential ground field rank lower bounds. Informal proof.
+<!-- tracecolorcompletion:end -->
