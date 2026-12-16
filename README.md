@@ -10071,3 +10071,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- two-purchase-games:start -->
 - [Two purchases suffice to encode every finite matrix game](TwoPurchaseGames/README.md) — Sharp support bound of one policy per latent component in aggregate, with a rational game reduction and certificate compression. Written proof and 64 saddle comparisons.
 <!-- two-purchase-games:end -->
+
+
+<!-- tower-tariff-frontiers:start -->
+- [Unrestricted adaptive and fixed prices from a finite frontier](TowerTariffFrontiers/TariffGame.md) — Handles overlapping adversarial reply supports and unbounded field-dependent price menus without a depth cap. Written proof, nine profiles and 1200 direct comparisons.
+<!-- tower-tariff-frontiers:end -->
