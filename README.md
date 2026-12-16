@@ -9809,3 +9809,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- adaptive-count-identities:start -->
 - [Adaptive prices for identities of counts and densities](AdaptiveCountIdentities/AdaptiveCounts.md) — Exact minimum observation cost for polynomial identities in automatic fiber counts and box densities. Written proof and executable comparisons, with the linear cutoff formalized in [WordMaskCutoff](WordMaskCutoff/Mathproof/Computability/UEAlg1216Words.lean).
 <!-- adaptive-count-identities:end -->
+
+
+<!-- engine-wave-window:start -->
+- [Critical listening time and scalar deficits for one wave sensor](EngineWaveWindow/README.md) — For finite packets of positive wave modes on rational metric graphs, computes the critical listening time and minimum extra complex scalars under polynomial loss. Written proof and pricing checks.
+<!-- engine-wave-window:end -->
