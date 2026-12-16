@@ -9634,3 +9634,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 
 [Four written proofs](SpectraAndRealizations/README.md) prescribe prime spectra for unrestricted index codes, characterize balanced inequalities for graph products, control rank and subrank under localization and realize flag Quot schemes in every characteristic. [A Lean proof](SpectraAndRealizations/Triangle.lean) extracts composition and additivity from a three-site consistency identity without assuming invertibility.
 <!-- spectra-and-realizations:end -->
+
+
+<!-- infinite-digit-menus:start -->
+- [Optimizing adaptive observations over three infinite domains](InfiniteDigitMenus/Menus.md) — For worlds, positive-price queries and outputs defined by rational coefficient digit logic, decide finite solvability and synthesize an optimal tree. Written proof and executable tests using CartierLogic and the finite-level criterion.
+<!-- infinite-digit-menus:end -->
