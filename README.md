@@ -10173,3 +10173,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- atlas-transfer-theorems:start -->
 - [Four transfers in tiling, graph covers, geometry and Latin squares](AtlasTransferTheorems/README.md) gives extended proofs of the integer tiling and planar Steiner bounds from recent preprints, a pentagon counting theorem for Berge-Fulkerson covers and a restricted near-transversal theorem. ProofAtlas 429 and 491 remain unresolved here.
 <!-- atlas-transfer-theorems:end -->
+
+
+<!-- atlas-priority-review:start -->
+- [Proof and priority review for Atlas 404 and 490](AtlasPriorityReview/README.md) finds no substantive proof gap in the two expositions. Earlier preprints state both solutions. The review traces the extensions and makes no first-solution claim.
+<!-- atlas-priority-review:end -->
