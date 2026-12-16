@@ -9493,3 +9493,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- efx-three-types:start -->
 - [EFX with three types of goods](EFXThreeTypes/README.md) gives a computer-assisted proof for any number of agents with at most three types of goods and at most seven more goods than agents. It includes an allocator, finite counterexample tests and sufficient conditions for unrestricted numbers of types. The general question remains open.
 <!-- efx-three-types:end -->
+
+
+<!-- signed-ray-generators:start -->
+- [How many places does explicit class field theory need?](SignedRayGenerators/README.md) Written proofs of the sharp two-or-three-place bound for abelian generation, the divisor-only bound, counting estimates, trace-compatible normal bases and optimal cyclic degrees over CM fields.
+<!-- signed-ray-generators:end -->
