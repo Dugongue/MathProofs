@@ -9255,3 +9255,13 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- one-entry-universality:start -->
 - [One variable entry and the geometry of optimal tensor witnesses](OneEntryUniversality/README.md) — A fixed tensor pencil encodes undecidable integral rank while attaining the flattening bound after inverting any prime. Companion results treat ordinal limits of optimal scores, projective schemes of border-rank witnesses and Hom relations on one polarized surface.
 <!-- one-entry-universality:end -->
+
+
+<!-- spectral-tensor-certificates:start -->
+### Arithmetic tensor certificates
+
+- [Damped power tables](SpectralTensorCertificates/ArithmeticTensorDampedRank20261215.lean). Over a domain, the rank is the smaller of the table width and the number of distinct damped samples. After reduction to a domain, a nonzero reduced damping factor preserves the count of distinct reduced samples. For a square table over any commutative ring, the determinant is the undamped Vandermonde product times the damping factor raised to the number of unordered pairs of samples.
+- [Exact residue windows](SpectralTensorCertificates/ArithmeticTensorResidueWindow20261215.lean). For a Frobenius-covariant reading over a finite field of size `q`, equality on one band `[L, qL)` is equivalent to equality at every positive radius. A reading that distinguishes labels over all radii therefore already distinguishes them on any such band. [Simultaneous adelic comparison and arithmetic tensor geometry](https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/preprints/Simultaneous-adelic-comparison-and-arithmetic-tensor-geometry-December-14-2026/README.md).
+- [Prime-order slices](SpectralTensorCertificates/ArithmeticTensorPrimeOrder20261215.lean). Exact-order prime products multiply over coprime inputs, and raising such a product to its order gives a divisor of the original integer. For Beal’s conjecture it suffices to consider exponents equal to four or to an odd prime. For any three positive powers with exponents at least three, at least two terms are 4-full or at least two exponents equal three. [Beal’s conjecture and primes of order three](https://www.alphaxiv.org/abs/2612.beals-conjecture-and-primes-of-order-three).
+- [First-order lifts](SpectralTensorCertificates/ArithmeticTensorFirstJet20261215.lean). Two lifts to the dual numbers with a common constant part differ by an additive term satisfying the Leibniz rule. Over a ring without zero divisors, multiplying by a shared lift with nonzero constant part preserves and reflects equality of lifts.
+<!-- spectral-tensor-certificates:end -->
