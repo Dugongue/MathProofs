@@ -9966,3 +9966,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- engine-tomography:start -->
 - [Fault tolerant intensity tomography](EngineTomography/README.md) — Computes minimum-price robust menus for bounded-rank positive semidefinite matrices. Includes sharp designs for dimension at most twice the rank bound plus one, written proofs and tests.
 <!-- engine-tomography:end -->
+
+
+<!-- low-tower-capacity:start -->
+- [Uniform capacity for irreducibles with prescribed trace and norm](LowTowerCapacity/LowTower.md) — Minimum over prime powers and labels at every degree at least three, extending trace and norm decisions to low towers. Written proof, exact tables and executable checks.
+<!-- low-tower-capacity:end -->
