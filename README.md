@@ -9649,3 +9649,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- free-query-prefix:start -->
 - [Bounded free prefixes for infinite query menus](FreeQueryPrefix/Mathproof/Computability/UEAlg1216Free.lean) — At any fixed budget, one can move free tests into a bounded initial scan and use a paid strategy separately on each resulting class, for natural-number queries and a nonempty answer type. Lean 4.33.0 with [EngineCoverage](EngineArithmetic/Mathproof/Computability/EngineCoverage.lean) and Mathlib.
 <!-- free-query-prefix:end -->
+
+
+<!-- efx-exchange-proofs:start -->
+- [Direct proofs for complete EFX](EFXExchangeProofs/README.md) gives exchange and insertion theorems for arbitrarily many agents, allows overlapping exceptional goods, and shows why two different dissenters can force a loss when preserving old bundles. The unrestricted additive question remains open.
+<!-- efx-exchange-proofs:end -->
