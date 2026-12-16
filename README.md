@@ -9592,3 +9592,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- abelian-character-prices:start -->
 - [Minimum adaptive prices on finite abelian groups](AbelianCharacterPrices/Characters.md) — Full character readings with arbitrary listed error sets reduce to subgroup search and weighted spanning across primes. Written proof, executable optimizer and decoder.
 <!-- abelian-character-prices:end -->
+
+
+<!-- branching-query-samples:start -->
+- [Exact polynomial samples for branching rational constructions](BranchingQuerySamples/README.md) — A finite set of actual derivations preserves all identities through a prescribed degree, with minimum sample size certified by matching ranks. Includes an adaptive query solver, written proof and executable tests.
+<!-- branching-query-samples:end -->
