@@ -9435,3 +9435,10 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- atlas-shadows-seven:start -->
 - [Four results on real roots, hypergraphs, matroids and difference sets](AtlasShadows/README.md) — Separated exponent groups, a second-vertex bound for Property B, pure monomial families and fixed groups of numerical multipliers.
 <!-- atlas-shadows-seven:end -->
+
+
+<!-- universal-engine-pointwise:start -->
+### Universal Engine extensions for pointwise proofs
+
+[Six executable adapters and their proofs](UniversalEnginePointwise/README.md) add exact implication tests, propagation of exceptional sets, finite signed sieve and concentration checks, sparse tensor witnesses and a test for linear candidate rules. The Goldbach examples distinguish finite success from the missing uniform bound.
+<!-- universal-engine-pointwise:end -->
