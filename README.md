@@ -10158,3 +10158,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- counting-binary-cubes:start -->
 - [Counting shortest binary cube decompositions](CountingBinaryCubes/Theorem.md) is #P-complete under metric reductions even when one optimum is supplied. [Rigidity](CountingBinaryCubes/Rigidity.md) determines all optimal blocks for finite rank-two loci. [Parity constraints](CountingBinaryCubes/Colours.md) and [cubic moments](CountingBinaryCubes/Lift.md) give an exact multiplicity formula.
 <!-- counting-binary-cubes:end -->
+
+
+<!-- atlas-matching-spectra:start -->
+- [Exact matching by positive coefficients and cost spectra](AtlasMatchingSpectra/README.md) gives an exact determinant criterion, restricted deterministic algorithms, and bounds on two certificate formats. The unrestricted polynomial-time question in ProofAtlas 203 remains unresolved here.
+<!-- atlas-matching-spectra:end -->
