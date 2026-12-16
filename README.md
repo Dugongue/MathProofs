@@ -10021,3 +10021,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- prime-tower-spectra:start -->
 - [Prime spectra of field towers with varying characteristic](PrimeTowerSpectra/PrimeTowers.md) — Classifies primes allowing tower formulas with two varying degrees, prescribed root labels, integer additive coefficients and sign targets for monomial equations. Written proof and 333 direct checks.
 <!-- prime-tower-spectra:end -->
+
+
+<!-- cohomology-logic:start -->
+- [Quantified cohomology with triple Massey products](CohomologyLogic/Cohomology.md) — Decides cohomology and linear map quantifiers with restrictions and cup and triple Massey products over real, finite and algebraically closed fields. Written proof and executable checks.
+<!-- cohomology-logic:end -->
