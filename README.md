@@ -10041,3 +10041,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- prime-minimum-profiles:start -->
 - [Minimum profiles over all prime characteristics](PrimeMinimumProfiles/PrimeMinimum.md) — Computes eventual affine minimum budgets on prime residue classes with exact finite exceptions, distinguishing unboundedness and infeasibility. Written proof and 4860 comparisons.
 <!-- prime-minimum-profiles:end -->
+
+
+<!-- higher-massey-prices:start -->
+- [Higher Massey products and observation prices](HigherMasseyPrices/Higher.md) — Arbitrary finite arity, characteristic-dependent prices and first obstructions for degree cones. Written proof and 78 characteristic profiles.
+<!-- higher-massey-prices:end -->
