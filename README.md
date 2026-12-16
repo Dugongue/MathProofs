@@ -8961,6 +8961,10 @@ The [guide](RealHierarchyAndGeometry/README.md) links proposed proofs on [closed
 <!-- diagonal-tensor-complexity:end -->
 
 
+### Optimal strategies and cost in Witsenhausen’s counterexample
+
+[Lean 4.36 formalization and audit](WitsenhausenOptimalControl/README.md) cover the exact cost series, convergence to optimal controls, classification up to null sets, and correctness of an executable solver for positive rational parameters. The padded search budget has an exponential quadratic bound. Proving that every solver operation fits that budget remains open.
+
 <!-- witsenhausen-value-policies-20261215:start -->
 ### Witsenhausen control and ProofAtlas 359
 

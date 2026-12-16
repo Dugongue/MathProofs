@@ -1,0 +1,137 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+
+Clean module builds, SHA-256 of sources
+Core B34A33CE0F3BB6F65CD86D8B51C24DA6C6BFAEAE1DBCF60811B22549C4C9049B
+ValueSeries 578E929F1667FA56441C993A61B93EF9F07E5F399C96CDE4BF50934EE70C5712
+PosteriorGaussian 9FF55B12D9ADC71E0B1370EF24BE634118111D502A46C09C6F93A1602FDD78D5
+Compactness A3121B63E05F3506DCD26D3CC8A9F1411A4F050CA86798A29731CE03655FF241
+ValueCharges 2FEB83884A54E035DF7ACA151B73F41A1FAAA05B0B926C712F7BDFA0D4A1CACD
+OptimalExistence 0B6C9AABDB74C74422623FB4568A02E7EBCACF2C8612ED01BF390EB1D8B8C8FC
+FiniteTables 3DAAAB32AF95D1FA07DA2C3DC5D32B006EF5C20FA3E230DE5DBE8E28029F5543
+Theorem2_1 66A08A72AF0393F1338571B5A70ED8DF466337E61F8CF3F68CB08F1F7742CBA3
+CodeDiscretization 1789F7FE8925EBD6468F5C551574A7FB327394301644413DB0C842F586904BFB
+BinaryTreeSelection E822A1860056884BF135E2706012380176D21865B35D8CF615F08B560341D93F
+LeastAction 3F1E878386471E1115445107B33DA40C67760B11A2577DAD7B90AA085265700C
+GridTable 5FB085547ED9627783B4226BEBFF7656CC514ED46DBC98854FCBE472DFD30F33
+OptimalStrategiesAndCost 8CC563047DDD4981DB348694FEAB366BB5113C847CBCF4BD9A42AF8553BE1D62
+RationalTables B77797E1E0D61BDAD01642E79D47909B7D90018DEE28DB59CC4DD8B3AB8793D9
+PrefixSearch AA76B1CE3A76C0EED91A88FF6F5506E931078FF8F9EDE9D9B91F1D01DAE7F223
+DyadicRounding 5CCAF5DADC156517338D1D7DB84917B0C7681C454D2958C1796D65019B03E627
+RationalCutoffs 398B6408E493508020F0BE1064DB8EB40C5527493F05AA64D693FEDC6F2A8284
+GaussianCells 2F5671B632D4BC99643FAECDD1AAF9874613DA9D0F0319860FFAC769253CE086
+WeightIdentity 0905536BD0D6E94F5EF284B87593DDD1AC04DB79813D6A8901F8CF81D3B8569D
+PolynomialDecoder 3B2998BEAD5BD16D4816D31D1CA2F3F851130455A4039A43977D537F67A82B5B
+DecoderBounds 50B7EBB73868D286536A111FCDE8B4518F8EAE81BA1B13219A5C11B34246FCCB
+NumericalSolver 24F3254E48000391C4AD517E9495CE06B58B1BA87BCF03CFD8A189DAE4FFE055
+VerifiedEntries 7F02254FC89326251D2A2D24E2082B5F1582280E8C62F51D0C22EE977E79742E
+NoiseWidth AD5BEF392048DCA3623362DB6444589765C2E2A66AA05F499944A15EE1CE02EE
+GaussianWidth 9429E84AC02160BAC94CF77442B16B820A0B69887AC21E318E0D75CBA160D5CE
+NoisePrecision 248DFCF783F8A9C64560B1B8CBCA1F0242D4DEE92DDAAA30571792528548658B
+MassPrecision DB61F7818DFDE3B78C79B3C8D4AA1C9719A4E3A2C7733613FA74D6BDEBCC8ED7
+AdaptiveSolver EE80F3C05DAA3D1C9A27861D0C5D34EEFFBE5F62AAFF7725C0A7186ED30BBBE0
+Schedule D3957A641E51CA676869C185D67F572750BA8DB6FD7C4BDBFA05189A86A85B58
+ScheduledTruncation DFD31B5A465A5B5E59DD84A280E14B0A03E39EA7FD95DCF4882952958D1486DA
+ScheduledGrid EE6AB34B96F4B15CABB7EBB616D648896A71A1230ED4F2EC6F71DDAAC6CE8902
+ScheduledSolution 9D7DEDED178110107299580F06FC001CA82B122A545A9899A4C5E1B409B880C6
+TableTransfer 83E489F45AD15E3ED5861EDD3D6A2559CDB32B7705210B71BB78986724825745
+CutoffBounds E8D3AF0D0936D9D76EF3EB41455113216026B1B543004487221BB37602EF6CEB
+RadiusTransfer 93A2BC9E962B95BB0725FDC0D882242210ABA65F33940964533AC768908E47F6
+EntryTransfer 90E5AACCE4083BD14BBA202EA12A4C12B10BAFBD5902CF78CED18979D2BF92CB
+NormIdentity 87F984636D594128BAD50F60B19B11394755045D7A1AC8C168B39FB885F4CEF0
+OrderBounds CB21C5FBD55663285E88D1328172B90D9E1401968D5B1CB23AD0AAA8DA7E2641
+MeshTransfer 66442D9C2384DE2607D72EB85F31C94A737EDFED2A2D2D783E77BAF58EC3ABD7
+OrderTransfer 897D6404C4D55AFB9825F38C2CDBA2FEBC3FE167B411162A9EF952646E3F5AA4
+ScheduleTransfer B98329B763987539485E1622257C09B401DE333F8DB1624C34211CCD57E75576
+Fallback 90BC25530682FEF0D5DE6A9E7501183C780FB9A9CEBBD0878B1963559BBD7936
+PosteriorRepresentation 67FD71D3DC5A44B71070C540620A7068BB7188657498EA4162054362C917B276
+PolicyUniqueness 648552AF434B9F04DCD4FA6F5CA6B539382D16839D93F5A3239C074CA0104836
+AllOptimalControls D25CE997D08B61CB60E1F474B5FA590CE59ABF8424AEF2C5441ED6ADFB348D48
+Growth 3972CA450051897C77CD324ECD7A359C58D527957999FFA5440A9F8ED9DC6044
+MeshGrowth 3676B31BE3D1B1F3B21BE2D518EA65CAABCB6E82310D1BD41375F44EEF9567AF
+SearchComplexity 42CE8C1EBB56C057EBA22D32378F8018A3A98960D0691B9056447F3F6DB0369F
+ConcreteSearchBound 84182E9A38E64726AA740BEB3CDB213BCBD3288488719F3618EBAF6822651DDD
+ExecutableSolution 4718CBA4AFFB9BF8311789BA712D7A52E86F7F982CD445B908967768AB583379
+NoiseGrowth A4FA5EEB5088C88888EB078F6E2304165CFB083252DB763E0C75D8802A92C99B
+LocalGrowth FE227BA657B45B351147AD519ED6673AEAA887A730B6422F991FED45388E4BA0
+CostScale 50E95BF74933A82735F0273712A052730BA10EB4FE959766D4EAD5204C4CA9DC
+ScoreBits D5FB2875777BA164E61E8B87D95687D00D8096E45059C3C56FEF537048179E6C
+ScoreGrowth 230B97335FCF8728490A4E1CF57DBE5E601BD8C6092066F1372FC30863220D01
+BitPrimitives 9605D67756F81B09212842D4C4CD89A04A91C713CD6A3595AA140E8250383A3F
+BitSchedule CF92C9CD65EE4219E3F64FD5A83B05981A6063FCED62400B5B1D54A98D43EDE0
+BitBudget 4429DFA49666F320B0E1560D28D46B7286B73EB21A4A4BDB870E05144E06799C
+FirstControl 0C702D6673FC39B5C68A4B45FC35DC0D73600A9C46575336771193140C371076
+IntegerEvaluation F0BE866628F2B66C11DEE9D456FECA05F1C4F76A05A809A1F78FC8273D4DF3BA
+
+Audit of the complete import closure
+'Witsenhausen.optimal_strategies_and_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Witsenhausen.all_optimal_controls' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Witsenhausen.Numeric.solve_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Witsenhausen.Numeric.all_solutions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Witsenhausen.Numeric.search_triples_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Witsenhausen.Numeric.counted_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Witsenhausen.Numeric.bitBudget_positive_precision' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Witsenhausen.Numeric.adaptive_degrees_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Witsenhausen.Numeric.ScoreBits.score_growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Witsenhausen.Numeric.schoolTest_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Witsenhausen.Numeric.schoolRow_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+Witsenhausen.Numeric.bitBudget_positive_precision (k σ : ℚ) (hk : 0 < k) (hs : 0 < σ) :
+  ∃ K, ∀ (p : ℕ), 1 ≤ p → Witsenhausen.Numeric.bitBudget k σ p ≤ 2 ^ (K * p ^ 2)
+Witsenhausen.Numeric.solve_correct (k σ : ℚ) (hk : 0 < k) (hs : 0 < σ) :
+  (∀ (p : ℕ), 1 ≤ p → |↑(Witsenhausen.Numeric.solve k σ p).cost - Witsenhausen.controlMinCost ↑k ↑σ| ≤ 2 ^ (-↑p)) ∧
+    (Summable fun p =>
+        |↑(Witsenhausen.Numeric.solve k σ (p + 2)).cost - ↑(Witsenhausen.Numeric.solve k σ (p + 1)).cost|) ∧
+      ↑(Witsenhausen.Numeric.solve k σ 1).cost +
+            ∑' (p : ℕ),
+              (↑(Witsenhausen.Numeric.solve k σ (p + 2)).cost - ↑(Witsenhausen.Numeric.solve k σ (p + 1)).cost) =
+          Witsenhausen.controlMinCost ↑k ↑σ ∧
+        (∀ (p : ℕ),
+            1 ≤ p →
+              Witsenhausen.controlAdmissible (↑σ) ((Witsenhausen.Numeric.solve k σ p).first ↑σ)
+                  (Witsenhausen.Numeric.solve k σ p).second ∧
+                Witsenhausen.controlCost (↑k) (↑σ) ((Witsenhausen.Numeric.solve k σ p).first ↑σ)
+                    (Witsenhausen.Numeric.solve k σ p).second ≤
+                  Witsenhausen.controlMinCost ↑k ↑σ + 2 ^ (-↑p)) ∧
+          (∃ u₁Star u₂Star,
+              Witsenhausen.controlAdmissible (↑σ) u₁Star u₂Star ∧
+                Witsenhausen.controlCost (↑k) (↑σ) u₁Star u₂Star = Witsenhausen.controlMinCost ↑k ↑σ ∧
+                  {x |
+                        ¬Filter.Tendsto (fun p => (Witsenhausen.Numeric.solve k σ p).first (↑σ) x) Filter.atTop
+                            (nhds (u₁Star x))}.Countable ∧
+                    TendstoLocallyUniformly (fun p => (Witsenhausen.Numeric.solve k σ p).second) u₂Star Filter.atTop ∧
+                      Filter.Tendsto
+                          (fun p =>
+                            ∫ (u : ℝ),
+                              ((Witsenhausen.Numeric.solve k σ p).first (↑σ) (↑σ * u) - u₁Star (↑σ * u)) ^
+                                2 ∂Witsenhausen.stdGauss)
+                          Filter.atTop (nhds 0) ∧
+                        Filter.Tendsto
+                          (fun p =>
+                            ∫ (q : ℝ × ℝ),
+                              ((Witsenhausen.Numeric.solve k σ p).second
+                                    (↑σ * q.1 + (Witsenhausen.Numeric.solve k σ p).first (↑σ) (↑σ * q.1) + q.2) -
+                                  u₂Star (↑σ * q.1 + u₁Star (↑σ * q.1) + q.2)) ^
+                                2 ∂Witsenhausen.stdGaussProd)
+                          Filter.atTop (nhds 0)) ∧
+            ∀ (s : ℕ → Bool),
+              Witsenhausen.M_val (↑k) (↑σ) (↑(Witsenhausen.BParam ↑σ)) (↑(Witsenhausen.HParam ↑σ))
+                    (Witsenhausen.stringToCode s) =
+                  Witsenhausen.controlMinCost ↑k ↑σ ↔
+                ∀ (p : ℕ), Witsenhausen.RationalTables.passes (Witsenhausen.Numeric.adaptiveStage k σ) p s = true
+Witsenhausen.Numeric.all_solutions (k σ : ℚ) (hk : 0 < k) (hs : 0 < σ) {u₁ u₂ : ℝ → ℝ}
+  (ha : Witsenhausen.controlAdmissible (↑σ) u₁ u₂) :
+  Witsenhausen.controlCost (↑k) (↑σ) u₁ u₂ = Witsenhausen.controlMinCost ↑k ↑σ ↔
+    ∃ s,
+      (∀ (p : ℕ), Witsenhausen.RationalTables.passes (Witsenhausen.Numeric.adaptiveStage k σ) p s = true) ∧
+        (∀ᵐ (u : ℝ) ∂Witsenhausen.stdGauss,
+            ↑σ * u + u₁ (↑σ * u) =
+              Witsenhausen.f_min (↑k) (↑(Witsenhausen.BParam ↑σ)) (↑(Witsenhausen.HParam ↑σ))
+                (Witsenhausen.stringToCode s) (↑σ * u)) ∧
+          ∀ᵐ (y : ℝ),
+            -u₂ y =
+              Witsenhausen.g_c (↑(Witsenhausen.BParam ↑σ)) (↑(Witsenhausen.HParam ↑σ)) (Witsenhausen.stringToCode s) y
+Checked 1910 declarations across 60 modules including generated declarations
+
+Separate small-grid VM smoke test
+(108717 / 131072, [-1 / 2, -1 / 2], -3 / 4, 2, 2)
+(21 / 64, 21 / 64)
+(117, (13, 0), 12)

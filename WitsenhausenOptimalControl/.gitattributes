@@ -1,0 +1,5 @@
+# Preserve audited source bytes on every platform.
+*.lean -text
+*.md text eol=lf
+*.ps1 text eol=lf
+*.txt text eol=lf
