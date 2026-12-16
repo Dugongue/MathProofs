@@ -9679,3 +9679,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- engine-thresholds:start -->
 - [Designing noisy thresholds for Hilbert space recovery](EngineThresholds/README.md) — A bounded additive error for counting intervals yields a sharp leading constant in the positive low-noise regime. Includes a written proof and executable synthesis.
 <!-- engine-thresholds:end -->
+
+
+<!-- implicit-coefficient-logic:start -->
+- [Implicit algebraic systems inside quantified coefficient logic](ImplicitCoefficientLogic/Algebraic.md) — A rational diagonal with one additional integer variable handles polynomial systems with invertible origin Jacobian modulo a prime, at arbitrary prime-power precision. Written proof, executable compiler and checks.
+<!-- implicit-coefficient-logic:end -->
