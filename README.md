@@ -9824,3 +9824,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- characteristic-profiles:start -->
 - [Algebraically closed fields in all characteristics](CharacteristicProfiles/ClosedFields.md) — Eliminates field quantifiers and classifies exact exceptional characteristics for polynomial sentences. Written proof and 240 direct quadratic-extension comparisons.
 <!-- characteristic-profiles:end -->
+
+
+<!-- mixed-finite-strategies:start -->
+- [Finite decisions with arithmetic and real parameters](MixedFiniteStrategies/README.md) — Computes all successful designs for either a fixed paid budget or unrestricted finite strategies, with integer and real probes, answers and hidden variables. Written proof and executable checks.
+<!-- mixed-finite-strategies:end -->
