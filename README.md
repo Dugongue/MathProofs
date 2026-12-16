@@ -9879,3 +9879,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- valuation-tubes:start -->
 - [Quantified p adic tubes at every precision](ValuationTubes/Tubes.md) — Computes rational precision series, growth on progressions and box dimensions from quantified p-adic conditions. Written proof and 180 finite-ring comparisons.
 <!-- valuation-tubes:end -->
+
+
+<!-- engine-string-codes:start -->
+- [Coded string observations with moving faults](EngineStringCodes/README.md) — Sharp channel counts for fixed mixtures of algebraic strings with time-varying corruptions and erasures at integer loss with arbitrary positive slack. Written proof and synthesis checks.
+<!-- engine-string-codes:end -->
