@@ -9754,3 +9754,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- minimum-query-samples:start -->
 - [The smallest sample forcing an adaptive price](MinimumQuerySamples/SmallTest.md) — Compute a smallest counterexample to a query budget using maximal affordable sets and certified hitting sets, including real algebraic witnesses on semialgebraic inputs. Written proof and checks.
 <!-- minimum-query-samples:end -->
+
+
+<!-- alternating-counting-logic:start -->
+- [Counting logic on alternating spaces of unbounded rank and nullity](AlternatingCountingLogic/Alternating.md) — At a fixed prime including two, decide nested cardinality comparisons and vector quantifiers with independently varying rank and nullity. Written proof and executable tests using integer arithmetic.
+<!-- alternating-counting-logic:end -->
