@@ -9627,3 +9627,10 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- plane-component-queries:start -->
 - [Identifying a connected component from polynomial signs](PlaneComponentQueries/Plane.md) — Compute components of planar semialgebraic sets and optimal sign-query budgets, including strict inequalities and unbounded branches. Written proof and executable tests using real sign charts.
 <!-- plane-component-queries:end -->
+
+
+<!-- spectra-and-realizations:start -->
+### Spectra and realization theorems
+
+[Four written proofs](SpectraAndRealizations/README.md) prescribe prime spectra for unrestricted index codes, characterize balanced inequalities for graph products, control rank and subrank under localization and realize flag Quot schemes in every characteristic. [A Lean proof](SpectraAndRealizations/Triangle.lean) extracts composition and additivity from a three-site consistency identity without assuming invertibility.
+<!-- spectra-and-realizations:end -->
