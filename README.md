@@ -9874,3 +9874,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- engine-string-ports:start -->
 - [Assigning algebraic strings to observation channels](EngineStringPorts/README.md) — Characterizes optimal loss with arbitrary positive slack by rational ranks. Includes channel lists, opening costs and a quadratic-field endpoint theorem. Written proof and executable square-root cases.
 <!-- engine-string-ports:end -->
+
+
+<!-- valuation-tubes:start -->
+- [Quantified p adic tubes at every precision](ValuationTubes/Tubes.md) — Computes rational precision series, growth on progressions and box dimensions from quantified p-adic conditions. Written proof and 180 finite-ring comparisons.
+<!-- valuation-tubes:end -->
