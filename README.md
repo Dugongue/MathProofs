@@ -9557,3 +9557,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- parity-vertex-offsets:start -->
 - [Recovering parity data with unknown vertex offsets](ParityVertexOffsets/Offsets.md) — An exact algorithm uses graph partitions and linear bases. One secret bit with a singleton error set reduces to a shortest odd walk. Written proof and executable checks.
 <!-- parity-vertex-offsets:end -->
+
+
+<!-- engine-selectors:start -->
+- [Simultaneous optimality without listing every policy](EngineSelectors/README.md) — For parametric Markov reachability, combine greedy action intersections with paths to success. A single support graph permits a linear graph search once optimal values and permitted actions are known. Written proof and executable tests.
+<!-- engine-selectors:end -->
