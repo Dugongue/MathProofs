@@ -9899,3 +9899,10 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- local-field-trees:start -->
 - [Finite adaptive strategies from p adic limits](LocalFieldTrees/README.md) — Decides unpriced and bounded-price feasibility with valuation probes and unlimited free questions using simultaneous limit records. Written proof in several variables and executable scalar solver.
 <!-- local-field-trees:end -->
+
+
+<!-- matroid-spectra:start -->
+### Characteristic sets and universal constructions
+
+[Four written proofs](MatroidSpectra/README.md) classify multilinear characteristic sets in rank three, give a linear program for universal zero-error inequalities, program tensor rank and subrank on arbitrary finite prime sets, and realize projective relations by stable quotients in mixed characteristic. A Lean supplement verifies the group lemma used for matroids.
+<!-- matroid-spectra:end -->
