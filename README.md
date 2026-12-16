@@ -9734,3 +9734,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- independent-query-sum:start -->
 - [Exact addition of independent query budgets](IndependentQuerySum/Mathproof/Computability/UEJoint1216Sum.lean) — For two nonempty independent world sets with separate observations and both answers required, every feasible joint budget splits into feasible individual budgets. Zero prices and multiple valid outputs are allowed. Lean 4.33.0 with [EngineCoverage](EngineArithmetic/Mathproof/Computability/EngineCoverage.lean) and Mathlib.
 <!-- independent-query-sum:end -->
+
+
+<!-- automatic-growth-quantifiers:start -->
+- [Quantifying growth sparsity and modular counts](AutomaticGrowthQuantifiers/Quantifiers.md) — Nested operators for infinitude, finite modular counts, sparsity and reciprocal-power summability in prime-power coefficient logic. Written proof and executable checks including boundary exponents.
+<!-- automatic-growth-quantifiers:end -->
