@@ -10153,3 +10153,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- planar-distance-bases:start -->
 - [Finite bases for planar distance constraints](PlanarDistanceBases/README.md) and [deleting edges from rational-distance graphs](PlanarDistanceBases/Graphs.md). Under the stated arithmetic and geometric inputs, boundedly many tests suffice even for infinite families, and deleting O(n^(15/8)) edges leaves disjoint cliques and complete bipartite graphs. Written proofs.
 <!-- planar-distance-bases:end -->
+
+
+<!-- counting-binary-cubes:start -->
+- [Counting shortest binary cube decompositions](CountingBinaryCubes/Theorem.md) is #P-complete under metric reductions even when one optimum is supplied. [Rigidity](CountingBinaryCubes/Rigidity.md) determines all optimal blocks for finite rank-two loci. [Parity constraints](CountingBinaryCubes/Colours.md) and [cubic moments](CountingBinaryCubes/Lift.md) give an exact multiplicity formula.
+<!-- counting-binary-cubes:end -->
