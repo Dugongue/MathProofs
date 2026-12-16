@@ -9669,3 +9669,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- infinite-free-observations:start -->
 - [Exact optimization with infinitely many free observations](InfiniteFreeObservations/Free.md) — Digit automata decide the least price and synthesize a finite strategy even with infinitely many zero-price questions. Uses CartierLogic and InfiniteDigitMenus. Written proof and tests.
 <!-- infinite-free-observations:end -->
+
+
+<!-- real-strategy-tables:start -->
+- [Real-valued strategy tables and exact counting](RealStrategyTables/RealGraph.md) — Optimize finite-range charges under quantified real constraints and distinguish a finite count of optimizers from a continuum. Includes algebraic witness construction, written proof and checks with RealObservationCharts.
+<!-- real-strategy-tables:end -->
