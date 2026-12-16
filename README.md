@@ -9346,3 +9346,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 
 [Integral direct sums and shifted prime sums](GoldbachSignAndRank/README.md) gives a dimension-free lower bound of two thirds of an extra term per failing block. The analytic results include a pointwise upper estimate for the composite contribution, an almost-all sign asymptotic and a sharp short-interval deletion threshold. Exact convolution verifies the sign through 134,217,728. The uniform sign and Goldbach remain unresolved. The main proofs are written arguments with two Lean-checked steps.
 <!-- goldbach-sign-and-rank:end -->
+
+
+<!-- atlas-four-counts:start -->
+- [Four counting arguments for planar sets, determinants, masks and packings](AtlasFourCounts/README.md) — Uniform planar sweep estimates, maximal determinant enumeration with variable Gram entries, a layered Kazhdan–Lusztig mask rule and an upper bound for tetrahedron packings with disk checks.
+<!-- atlas-four-counts:end -->
