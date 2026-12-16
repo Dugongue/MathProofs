@@ -9471,3 +9471,10 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- information-theory-transfers:start -->
 - [Three transmissions and one extra symbol](InformationTheoryTransfers/Overview.md) — Undecidable finite attainment and the first undecidable integer threshold for vector-linear index coding. Also covers empirical laws of deletion codes, nested broadcast regions, conditional MIMO risk and simultaneous capacity estimates. Written proofs with selected Lean lemmas.
 <!-- information-theory-transfers:end -->
+
+
+<!-- goldbach-at-one-target:start -->
+### Goldbach at one target and in short intervals
+
+[Five analytic arguments](GoldbachAtOneTarget/README.md) isolate a signed sum over squarefree composites, study restricted summands and nearby targets, and derive a short-interval conclusion under the Riemann hypothesis. The bound for a prescribed target remains open.
+<!-- goldbach-at-one-target:end -->
