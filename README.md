@@ -9425,3 +9425,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 
 [The estimates and finite checks](GoldbachCorrelations/README.md) isolate the contribution of a possible exceptional character, give an unsigned alternative to one signed sum and narrow the gap in the concentration criterion. The remaining pointwise conditions are open.
 <!-- goldbach-correlations:end -->
+
+
+<!-- atlas-caps-six:start -->
+- [Four results on entropy, cap sets, runners and plethysm](AtlasCaps/README.md) — Proposed lower bounds for Fourier entropy and cap growth, unrestricted speed exceptions and hook tails in Foulkes' conjecture.
+<!-- atlas-caps-six:end -->
