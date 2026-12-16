@@ -9295,3 +9295,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- linechainspectrum:start -->
 - [Turing degrees of line connectivity](LineChainSpectrum/Proof.md). Every computably enumerable degree occurs on all rational pairs with trivalent incidence and a disjoint union of projective four-spaces as line scheme. Informal proof.
 <!-- linechainspectrum:end -->
+
+
+<!-- minimumrankarithmetic:start -->
+- [Arithmetic of minimum tensor rank](MinimumRankArithmetic/Proof.md). Sparse split polynomials classify the decompositions attaining the lower bound for binary symmetric weight tensors in universal completion schemes. Informal proof.
+<!-- minimumrankarithmetic:end -->
