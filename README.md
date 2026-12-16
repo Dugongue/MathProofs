@@ -9503,3 +9503,10 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- ray-trace-correction:start -->
 - [Finite inverse for the ray trace correction](RayTraceCorrection/RayCorrection.lean). Lean proofs of the denominator identity and descent of the inverse for an operator satisfying $T^{d+1}=T$ in a commutative ring.
 <!-- ray-trace-correction:end -->
+
+
+<!-- four-realizations-lemma:start -->
+### Three directions at one site
+
+[A Lean proof](FourRealizations/Star.lean) derives associativity and commutativity from three pairwise identities for a normalized ternary operation.
+<!-- four-realizations-lemma:end -->
