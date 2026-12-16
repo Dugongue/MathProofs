@@ -9442,3 +9442,10 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 
 [Six executable adapters and their proofs](UniversalEnginePointwise/README.md) add exact implication tests, propagation of exceptional sets, finite signed sieve and concentration checks, sparse tensor witnesses and a test for linear candidate rules. The Goldbach examples distinguish finite success from the missing uniform bound.
 <!-- universal-engine-pointwise:end -->
+
+
+<!-- goldbach-single-sum:start -->
+### Goldbach with one prime-side correlation
+
+[The sieve estimates and engine tests](GoldbachSingleSum/README.md) give a single sufficient signed inequality, a revised roughness cutoff for prime plus at most two factors, and an obstruction to linear transfer from digit children. The all-target inequality remains open.
+<!-- goldbach-single-sum:end -->
