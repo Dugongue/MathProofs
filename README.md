@@ -9449,3 +9449,10 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 
 [The sieve estimates and engine tests](GoldbachSingleSum/README.md) give a single sufficient signed inequality, a revised roughness cutoff for prime plus at most two factors, and an obstruction to linear transfer from digit children. The all-target inequality remains open.
 <!-- goldbach-single-sum:end -->
+
+
+<!-- universal-engine-goldbach:start -->
+### Universal Engine for Goldbach
+
+[The upgraded Engine](GoldbachEngine/README.md) adds a parity test with two composite error classes, finite certificates through 524288, and an explicit check of where a hypothetical uniform estimate would meet the verified range. The uniform estimate remains open.
+<!-- universal-engine-goldbach:end -->
