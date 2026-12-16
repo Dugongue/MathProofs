@@ -10076,3 +10076,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- tower-tariff-frontiers:start -->
 - [Unrestricted adaptive and fixed prices from a finite frontier](TowerTariffFrontiers/TariffGame.md) — Handles overlapping adversarial reply supports and unbounded field-dependent price menus without a depth cap. Written proof, nine profiles and 1200 direct comparisons.
 <!-- tower-tariff-frontiers:end -->
+
+
+<!-- absolute-ray-orbits:start -->
+- [Signed ray values at all embeddings](AbsoluteRayOrbits/README.md). Proofs of the sharp mark count for simultaneous approximation, linear prime bounds, cofinite Laurent exponents, joint orbit laws and root distributions.
+<!-- absolute-ray-orbits:end -->
