@@ -10237,3 +10237,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- tensor-symmetry-results:start -->
 - [Tensor symmetry research results](TensorSymmetryResults/README.md). Informal proofs on arbitrary-order orbit counts, random matrix subspaces, prescribed schemes and characteristic-two orbit fibers. The spectral extensions use cited counting estimates.
 <!-- tensor-symmetry-results:end -->
+
+
+<!-- positive-matching-approximation:start -->
+- [Monotone approximation near the all-ones input](PositiveMatchingApproximation/README.md). A size–accuracy tradeoff for positive weights, matching size bounds for the permanent, a cubic degree threshold and applications to Hamilton paths. Written proofs.
+<!-- positive-matching-approximation:end -->
