@@ -10242,3 +10242,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- positive-matching-approximation:start -->
 - [Monotone approximation near the all-ones input](PositiveMatchingApproximation/README.md). A size–accuracy tradeoff for positive weights, matching size bounds for the permanent, a cubic degree threshold and applications to Hamilton paths. Written proofs.
 <!-- positive-matching-approximation:end -->
+
+
+<!-- symbolic-powers-and-fibers:start -->
+- [Symbolic powers and invariant fibers](SymbolicPowersAndFibers/README.md). Informal proofs for review on symplectic pairing ideals, matrix products, complementary ranks and characteristic-two Gram fibers. Includes the proposed ordinary-power equalities and their dependencies.
+<!-- symbolic-powers-and-fibers:end -->
