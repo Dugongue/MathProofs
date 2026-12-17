@@ -10317,3 +10317,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- arithmetic-witness-pairs:start -->
 [Opposite answers in isomorphic arithmetic substructures](ArithmeticWitnessPairs/README.md) — Unconditional restricted SAT lower-bound consequences and a conditional characterization of P versus NP through large mixed color classes.
 <!-- arithmetic-witness-pairs:end -->
+
+
+<!-- quadratic-mixed-colors:start -->
+[Mixed colors for a bounded quadratic equation](QuadraticMixedColors/README.md) — A spectral bound for randomized communication, rectangle and support-rank bounds, and conditional amplification along arithmetic rays. P versus NP remains open.
+<!-- quadratic-mixed-colors:end -->
