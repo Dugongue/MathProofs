@@ -10212,3 +10212,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- entropy-rank-and-matching:start -->
 - [Entropy inequalities, rank gaps, matching and fair division](EntropyRankAndMatching/README.md) presents proposed proofs on quantum entropy validity, minimum rank over arbitrary fields, exact matching at the half-degree threshold and additive EFX with replicated goods.
 <!-- entropy-rank-and-matching:end -->
+
+
+<!-- universal-entropy-transfers:start -->
+- [Quantum entropy, index coding, matching and entanglement](UniversalEntropyTransfers/README.md) presents proposed proofs of balanced quantum universality, nonlinear rate-three attainment gaps, deterministic matching algorithms under fractional degree bounds and Schmidt rank gaps for symmetric states.
+<!-- universal-entropy-transfers:end -->
