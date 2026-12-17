@@ -10312,3 +10312,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- ComplexSpecialLinearTensorOrbits:start -->
 - [Complex special-linear tensor orbits](ComplexSpecialLinearTensorOrbits/) — Polynomial decision from low-rank slices, exact cancellation for Bell pairs, sharp periods on smooth determinantal nets and integral examples with every stabilizer period. The unrestricted reduction remains open.
 <!-- ComplexSpecialLinearTensorOrbits:end -->
+
+
+<!-- arithmetic-witness-pairs:start -->
+[Opposite answers in isomorphic arithmetic substructures](ArithmeticWitnessPairs/README.md) — Unconditional restricted SAT lower-bound consequences and a conditional characterization of P versus NP through large mixed color classes.
+<!-- arithmetic-witness-pairs:end -->
