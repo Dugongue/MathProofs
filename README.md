@@ -10247,3 +10247,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- symbolic-powers-and-fibers:start -->
 - [Symbolic powers and invariant fibers](SymbolicPowersAndFibers/README.md). Informal proofs for review on symplectic pairing ideals, matrix products, complementary ranks and characteristic-two Gram fibers. Includes the proposed ordinary-power equalities and their dependencies.
 <!-- symbolic-powers-and-fibers:end -->
+
+
+<!-- two-weight-permanent:start -->
+- [Two-weight approximation of the permanent and partial matchings](TwoWeightPermanent/README.md). Written proofs of a monotone size–accuracy tradeoff on two positive levels, a square-root threshold for partial matchings, and applications to directed paths.
+<!-- two-weight-permanent:end -->
