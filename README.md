@@ -10367,3 +10367,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- logic-compactness:start -->
 [Finite decision rules from logical compactness](LogicCompactness/) — simultaneous finite reduction of axioms, questions and actions, a converse, and induced diagrams in Lean.
 <!-- logic-compactness:end -->
+
+
+<!-- universal-engine-discovery:start -->
+[Optimal strategies for the Universal Engine](UniversalEngineDiscovery/) — finite witnesses for exact prices, asymptotically sharp counterexample bounds, strategy extraction and limits of discovery.
+<!-- universal-engine-discovery:end -->
