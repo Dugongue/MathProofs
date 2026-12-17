@@ -10277,3 +10277,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- anderson-bernoulli-large-disorder-extensions:start -->
 - [Extensions of large-disorder delocalization for the Anderson–Bernoulli model](AndersonBernoulliLargeDisorderExtensions/README.md). Nine theorems extending [hexagon:2612.03331v2](https://hexagonmath.org/2612.03331v2), on band symmetry, inhomogeneous potentials, noise-induced localization, products, transport and eigenvalue counts, with four conjectural targets. Written proofs, not independently audited; all but Theorem 4(b) are conditional on that unchecked preprint.
 <!-- anderson-bernoulli-large-disorder-extensions:end -->
+
+
+<!-- rank-cones-and-delocalized-phases:start -->
+- [Rank cones and random operators: delocalized phases with universal convex geometry](RankConesAndDelocalizedPhases/README.md). Eleven theorems combining [hexagon:2612.03331v2](https://hexagonmath.org/2612.03331v2) and [hexagon:2612.03089v1](https://hexagonmath.org/2612.03089v1), on universal phase diagrams, undecidable delocalization, rank-inequality certificates, noncomputable critical points and rank densities of random matrices. Written proofs, not independently audited; most are conditional on those two unchecked preprints.
+<!-- rank-cones-and-delocalized-phases:end -->
