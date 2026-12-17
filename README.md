@@ -10292,3 +10292,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- GraphProfilesAndArithmeticGaps:start -->
 - [Graph profiles, arithmetic gaps and limit sets](GraphProfilesAndArithmeticGaps/) — Exact entropy retractions for graph profiles, exponential integral tensor gaps, sharp density exponents, joint limits of stable quotients and Liouville sampling.
 <!-- GraphProfilesAndArithmeticGaps:end -->
+
+
+<!-- DirectExposureAndTwoPointInterpolation:start -->
+- [Direct exposure and two-point interpolation](DirectExposureAndTwoPointInterpolation/) — A universal pencil on rank and entropy bases, undecidable interpolation into a fixed smooth hypersurface, direct-sum bounds for tensors and sharp convergence laws for graph and rank optimization.
+<!-- DirectExposureAndTwoPointInterpolation:end -->
