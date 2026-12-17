@@ -10372,3 +10372,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- universal-engine-discovery:start -->
 [Optimal strategies for the Universal Engine](UniversalEngineDiscovery/) — finite witnesses for exact prices, asymptotically sharp counterexample bounds, strategy extraction and limits of discovery.
 <!-- universal-engine-discovery:end -->
+
+
+<!-- DiscreteGeometry:start -->
+- [Discrete geometry](DiscreteGeometry/) — 44 written proofs on line incidences, strictly isosceles sets, k-flat nerves, linear partitions and grid domination.
+<!-- DiscreteGeometry:end -->
