@@ -10377,3 +10377,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- DiscreteGeometry:start -->
 - [Discrete geometry](DiscreteGeometry/) — 44 written proofs on line incidences, strictly isosceles sets, k-flat nerves, linear partitions and grid domination.
 <!-- DiscreteGeometry:end -->
+
+
+<!-- four-engine-returns:start -->
+[Four graph problems revisited with the Universal Engine](FourEngineReturns/) — restricted results on evasiveness, Berge–Fulkerson covers, directed girth and graph packing, with explicit remaining hypotheses.
+<!-- four-engine-returns:end -->
