@@ -10272,3 +10272,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- finite-field-comparisons:start -->
 - [Finite-field comparisons and sparse matrix completions](FiniteFieldComparisons/README.md). Written proofs and finite checks cover determinant constraints, bounded local tensor ranks over fixed fields, sign moments and recovery of the Tutte polynomial from one binary full-rank completion count. Unrestricted determinant search over growing extensions uses the stated conditional hypotheses.
 <!-- finite-field-comparisons:end -->
+
+
+<!-- anderson-bernoulli-large-disorder-extensions:start -->
+- [Extensions of large-disorder delocalization for the Anderson–Bernoulli model](AndersonBernoulliLargeDisorderExtensions/README.md). Nine theorems extending [hexagon:2612.03331v2](https://hexagonmath.org/2612.03331v2), on band symmetry, inhomogeneous potentials, noise-induced localization, products, transport and eigenvalue counts, with four conjectural targets. Written proofs, not independently audited; all but Theorem 4(b) are conditional on that unchecked preprint.
+<!-- anderson-bernoulli-large-disorder-extensions:end -->
