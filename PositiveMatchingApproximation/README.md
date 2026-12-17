@@ -1,12 +1,23 @@
 # Monotone approximation near the all-ones input
 
-**How expensive is a factor-two approximation to the permanent when every entry is close to one?** For weights in $[e^{-h},e^h]$ and $A/\sqrt n\le h\le1$ with a sufficiently large absolute $A$, the minimum size of a nonnegative addition–multiplication circuit is
+**Where does factor-two approximation of the permanent become exponentially costly?** For $h=A/\sqrt n$ and fixed $A>0$ the proposed sharp transition on $[e^{-h},e^h]^{n\times n}$ is
 $$
-\exp(\Theta(nh)).
+A_*\approx 2.12416825087539.
 $$
-At $h=A/\sqrt n$ this gives $\exp(\Theta(\sqrt n))$. At a sufficiently small constant times $1/\sqrt n$ a power of a linear form already suffices. The constants leave a gap at the transition.
+For $A\le A_*$ polynomial size suffices, including equality. For $A>A_*$ the minimum monotone size is $\exp(\Theta(\sqrt n))$ even on the center and two-value rank-two sign tests. More generally the sharp size on the full box is $\exp(\Theta(nh))$ for $A_0/\sqrt n\le h\le1$ for any fixed $A_0>A_*$. For bounded $h\sqrt n$ above $A_0$ this follows by restriction to the smaller full box, and for larger values by the partition principle.
 
-The lower bound uses only an upper estimate at the corners and a lower estimate at the all-ones input. More generally, for the permanent, the hafnian and several matching and path polynomials, either the logarithmic distortion is $\Omega(nh^2)$ or the log size is $\Omega(nh)-O(\log n)$. These are bounds on one circuit working simultaneously on the prescribed inputs. The upper bounds allow nonuniform choices of constants.
+## Critical scale and restricted inputs
+
+* [Transition and boundary construction](Transition.md) gives the exact constant for every fixed approximation factor, with a polynomial-size construction at equality.
+* [Lower bound and extremal calculation](ThresholdLower.md) proves optimality even for circuits of size $\exp(o(\sqrt n))$.
+* [A single extra input](Principal.md) gives a polynomial-to-exponential separation on positive semidefinite matrices of rank at most two.
+* [Rank-two list rates](RankLists.md) determines deterministic and randomized exponential rates when the approximator is a weighted list of permutations.
+* [Optimal randomized size](Shrinking.md) gives matching bounds on all polynomially shrinking boxes. For $n^{-1/2}\le h\le n^{-\epsilon}$ the size is $\Theta_{K,\epsilon}(n^2h^2)$.
+* [The Gaussian limit](Gaussian.md) characterizes fixed-length list success at the critical scale and proves linear pointwise randomized circuit complexity there.
+
+The original partition lower bound uses only an upper estimate at the corners and a lower estimate at the all-ones input. More generally, for the permanent, the hafnian and several matching and path polynomials, either the logarithmic distortion is $\Omega(nh^2)$ or the log size is $\Omega(nh)-O(\log n)$. These are bounds on one circuit working simultaneously on the prescribed inputs. The upper bounds allow nonuniform choices of constants.
+
+[Numerical checks](check_transition.py) reproduce both threshold constants and test the moment identities by finite enumeration. They require only the Python standard library.
 
 ## Reading order
 

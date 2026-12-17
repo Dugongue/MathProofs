@@ -68,6 +68,6 @@ $$
 $$
 These estimates prove the assertion. For the converse, polynomial size excludes the size alternative of the principle in the stated regime.
 
-For fixed $K>1$ this exhibits two regimes. For a sufficiently small constant times $1/\sqrt n$, the displayed power of a linear form suffices. For a sufficiently large constant times $1/\sqrt n$, the exponential-in-$\sqrt n$ lower bound already applies. The constants leave an interval at the transition. We make no claim to know its exact location.
+For fixed $K>1$ this exhibits two regimes. For a sufficiently small constant times $1/\sqrt n$, the displayed power of a linear form suffices. For a sufficiently large constant times $1/\sqrt n$, the exponential-in-$\sqrt n$ lower bound already applies. The constants leave an interval at the transition. For the permanent, the [critical-window argument](Transition.md) determines the exact fixed constant separately.
 
 These are nonnegative addition–multiplication circuit bounds. Algorithms using other operations, such as the approximation methods studied in [Barvinok, *Approximating permanents and hafnians*](https://math.lsa.umich.edu/~barvinok/noze.pdf), have different computational resources.
