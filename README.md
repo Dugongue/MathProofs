@@ -10382,3 +10382,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- four-engine-returns:start -->
 [Four graph problems revisited with the Universal Engine](FourEngineReturns/) — restricted results on evasiveness, Berge–Fulkerson covers, directed girth and graph packing, with explicit remaining hypotheses.
 <!-- four-engine-returns:end -->
+
+
+<!-- exact-query-complexity:start -->
+[Exact query complexity of algebraic and arithmetic predicates](ExactQueryComplexity/) — 79 written results giving exact decision-tree depth, sensitivity, block sensitivity, certificate complexity and degree for rank and singularity over F_2, tensor rank one, graph quadratic forms, linear codes, divisibility, intervals, addition and collinearity on grids; includes the signed count ±2^{floor(n^2/4)} of invertible symmetric matrices. Not independently audited; formulas compared with exhaustive enumeration on small sizes.
+<!-- exact-query-complexity:end -->
