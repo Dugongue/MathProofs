@@ -10332,3 +10332,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- guarded-multiplication-hierarchy:start -->
 [Guarded multiplication beyond the full-totality threshold](GuardedMultiplicationHierarchy/README.md) — A relative implication criterion for arbitrary nonuniform length guards, a hierarchy below full multiplication, and adaptive parity lower bounds. Includes finite checks.
 <!-- guarded-multiplication-hierarchy:end -->
+
+
+<!-- guarded-product-depth:start -->
+[The depth of guarded multiplication in weak arithmetic](GuardedProductDepth/README.md) — A standalone paper on the fixed-depth classification, exponential list lower bounds for packed products, and the order of guard strengths. Includes PDF, LaTeX and finite checks.
+<!-- guarded-product-depth:end -->

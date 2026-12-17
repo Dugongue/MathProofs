@@ -1,0 +1,748 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,margin=1.08in,headheight=14pt]{geometry}
+\usepackage{amsmath,amsthm,amssymb,xcolor}
+\definecolor{ink}{RGB}{20,67,84}
+\usepackage[colorlinks=true,linkcolor=ink,citecolor=ink,urlcolor=ink,
+pdftitle={The depth of guarded multiplication in weak arithmetic},
+pdfsubject={Product depth, parity and universal arithmetic}]{hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{proposition}[theorem]{Proposition}
+\newcommand{\N}{\mathbb N}
+\newcommand{\AC}{\mathrm{AC}^0}
+\newcommand{\FAC}{\mathrm{FAC}^0}
+\newcommand{\Tot}{\mathrm{Tot}}
+\newcommand{\parity}{\mathrm{Pref}}
+\newcommand{\lgp}{\mathop{\rm lg}}
+\newcommand{\Tbase}{T_{\mathrm M}}
+\newcommand{\lo}{\preccurlyeq}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\rr}{\mathcal R}
+\newcommand{\mr}{\mathrm{MRDP}}
+\newcommand{\ceil}[1]{\lceil #1\rceil}
+\newcommand{\floor}[1]{\lfloor #1\rfloor}
+\newcommand{\up}[1]{\widehat{#1}}
+\newcommand{\bits}[1]{\lvert #1\rvert}
+\setlength{\emergencystretch}{2em}
+\setlength{\parskip}{2pt}
+\clubpenalty=9000 \widowpenalty=9000 \displaywidowpenalty=9000
+\raggedbottom
+\pagestyle{myheadings}
+\markright{\normalfont\small\textsc{Guarded multiplication and product depth}}
+\begin{document}
+\thispagestyle{plain}
+\begin{center}
+{\Large\bfseries\color{ink} The depth of guarded multiplication\\[3pt] in weak arithmetic\par}
+\vspace{6pt}
+{\small December 2026}
+\end{center}
+\begin{abstract}
+We classify the implications between length-guarded multiplication
+axioms over the true universal theory of nonuniform $\FAC$ with a
+multiplication relation. At fixed product depth $d$, the available
+short length can be raised to the $d$th power, up to polynomial
+padding and polylogarithmic factors. One product per round suffices.
+For the converse we allow polynomially many parallel products and
+a list of candidate answers. A multi-switching argument gives an
+exponential bound on the probability of recovering all prefix parities
+encoded by one product. We obtain a strict depth hierarchy for a
+single subpolynomial guard and an order embedding of
+$\mathcal P(\N)/\mathrm{Fin}$ into every nontrivial interval of guard
+degrees. The unprovability of MRDP for subpolynomial guards follows
+in the relational setting of Ganz.
+\end{abstract}
+
+\section{The question}
+
+A graph for multiplication permits a theory to check a proposed
+product. Which products can the theory prove exist? Ganz
+\cite[Section 4.7.3]{ganz} asks this question in a language with
+every nonuniform constant-depth function. His Proposition 4.25
+treats a short factor of polylogarithmic length and a short factor
+of fixed power length. Remark 4.26(i) proposes the negative result
+for subpolynomial lengths and suggests a switching-lemma argument.
+
+The distinction between two intermediate lengths can be measured
+by the number of successive uses of a guarded product. For example,
+put
+\[
+ h(n)=\floor{2^{(\log_2\log_2(n+4))^2}}.
+\]
+We will show that for each fixed $d\ge 0$, allowing a short operand
+of length $h(n)^{d+1}$ requires exactly $d+1$ rounds of multiplication
+guarded by $h$, interleaved with constant-depth Boolean computation.
+Parallelism within a round cannot remove the last round. Here a round
+counts dependencies between product values. It does not measure the
+length of a first-order derivation.
+
+The upper bound rests on a single long multiplication which counts
+many small groups of bits at once. For the lower bound we ask for the
+entire output word on carefully packed inputs. Each prefix of a random
+string contributes a parity bit. A shallow circuit must predict all these
+bits simultaneously, which allows us to rule out even long lists of
+proposals.
+
+\section{Language and statements}
+
+Write $\bits x$ for binary length, with $\bits 0=0$, and use base-two
+logarithms unless indicated otherwise. Parameters and exponents in
+circuit bounds are standard. The language has order, symbols for all
+nonuniform $\FAC$ functions of polynomial output length, and a
+ternary relation $M(x,y,u)$ with standard interpretation $xy=u$.
+Here $\AC$ uses unbounded AND and OR and negations. Inputs of
+varying lengths may be padded and supplied with lengths. Conversion
+to canonical binary words and length lookup are in $\FAC$.
+Let $\Tbase$ be the set of all true universal sentences of this
+structure.
+
+For any $h\colon\N\to\N$ let $G_h(y,z)$ be the named bit testing
+$\bits y\le h(\bits z)$. A nonuniform circuit needs only a polynomial
+table of pairs of lengths. We use this particular guard throughout.
+A formula agreeing with it only in the standard model need not be
+interchangeable with it in a weak theory. Define
+\[
+ \Tot_h=\forall x,y,z\ \bigl(G_h(y,z)\longrightarrow
+                  \exists u\,M(x,y,u)\bigr),\qquad
+ T_h=\Tbase+\Tot_h.
+\]
+Let $f_h(x,y,z)$ return $xy$ on the guard and zero otherwise. Its
+graph has an open definition and $T_h$ proves it total and functional.
+Put
+\[
+ H(n)=\min\{n,\max_{i\le n}h(i)\},\quad
+ G(n)=\min\{n,\max_{i\le n}g(i)\},\quad L(n)=\ceil{\log(n+2)}.
+\]
+Thus $H,G$ are nondecreasing and bounded by the identity. We write
+$g\lo h$ if $T_h\vdash\Tot_g$.
+
+\begin{lemma}[Normalization]\label{normal}
+$T_h$ and $T_H$ have identical consequences in the base language.
+The functions $f_h,f_H$ each simulate the other using one product
+and $\FAC$ operations.
+\end{lemma}
+\begin{proof}
+For a parameter of length $n$ select a canonical word of some length
+$i\le n$ with $h(i)\ge H(n)$. Conversely, on an $h$-guarded input
+use an $H$-parameter of length $\max(\bits y,\bits z)$. Both selections
+and both output masks are $\FAC$. The guard implications are true
+universal sentences.
+\end{proof}
+
+An \emph{$h$-circuit of product depth $d$} is a nonuniform
+polynomial-size circuit with ordinary $\AC$ layers and at most $d$
+successive layers of $f_h$ gates. Total depth is bounded independently
+of input length. There may be polynomially many gates in each layer.
+Word lengths, wires and output bits count toward size. A family
+\emph{covers} $\Tot_g$ if at each guarded input at least one output
+word is the product. We allow polynomially many candidates with no
+requirement that the circuit select a correct one. One output suffices
+for ordinary computation.
+
+\begin{theorem}[Product depth]\label{depth}
+For a fixed integer $d\ge0$ the following conditions are equivalent.
+\begin{enumerate}
+\item For some integers $k\ge1,C\ge0$ and all sufficiently large $n$,
+\begin{equation}\label{criterion}
+ G(n)\le L(n)^C\bigl(1+H((n+2)^k)\bigr)^d.
+\end{equation}
+\item A single term over $\FAC$ and $f_h$ computes $f_g$ with at
+most $d$ occurrences of $f_h$. The short multipliers and the
+parameters of these occurrences depend only on input lengths.
+\item Some $h$-circuit family of product depth $d$ covers $\Tot_g$.
+\end{enumerate}
+\end{theorem}
+
+\begin{theorem}[Relative implication]\label{implication}
+For arbitrary length guards,
+\[
+ g\lo h\quad\Longleftrightarrow\quad
+ \exists k,D\ge1\quad
+ G(n)\le\bigl(L(n)+H((n+2)^k)\bigr)^D
+ \quad\text{eventually}.
+\]
+\end{theorem}
+
+\begin{proof}[Deduction from Theorem~\ref{depth}]
+The displayed inequality is equivalent to \eqref{criterion} for some
+$d$, since constants are absorbed by increasing logarithmic powers.
+A term as in part 2 yields a proof by successively invoking totality.
+More explicitly, in the definitional extension with $f_h$, every true
+universal sentence holds provably. Replace subterms $f_h$ by new
+variables, adding their open graph formulas as hypotheses in order
+of evaluation. Universal closure now belongs to $\Tbase$.
+Apply this to correctness of the term.
+
+Conversely, expand the standard structure by $f_h$ and take all its
+true universal sentences. They imply $T_h$. If no finite list of terms
+covers the target, add constants for a guarded input and require
+every term to fail there. Finite satisfiability in the standard
+structure gives a model by compactness. Its substructure generated
+by those constants still satisfies the universal theory, and no
+product witness is present. This contradicts provability. A fixed
+finite list has some bounded product depth, so part 3 gives the
+required inequality.
+\end{proof}
+
+\section{Packing one layer into one product}\label{packing}
+
+We prove part 1 implies part 2 of Theorem~\ref{depth}. Work first
+with the normalized target. Set $n=\bits z$ and
+$t=H((n+2)^k)$. A guard parameter of length at most $(n+2)^k$
+can license all multipliers of length at most $t$. Arrange $G(n)$
+copies of $x$, shifted by the corresponding bit positions of $y$
+and masked by those bits. The desired answer on the guard is the
+sum of these rows. When $G(n)=0$ use zero. All widths below include
+space for the full sums, even if $\bits x$ is very large compared
+with $n$.
+
+\paragraph{Counting a batch.}
+Group the rows in batches of $b$ with zero padding. In each batch and
+each bit position, the $b$ bits form a vector to be counted. Set
+$l=\ceil{\log(b+1)}$. In base $2^l$, allocate a separate block of
+$2b$ digits to each vector, putting its bits in the first $b$ digits,
+one per digit. Multiply this single long word by
+\[
+                 D_b=\sum_{j=0}^{b-1}2^{jl}.
+\]
+No coefficient exceeds $b$, and no block contributes past offset
+$2b-2$. Digit $b-1$ of each block gives the requested count.
+For count bit $j$ at position $i$ write that bit into position $i+j$
+of row $j$ for this batch. The total sum is unchanged. With $R$ rows
+before the step the new count is $\ceil{R/b}l$.
+This uses the parallel counting principle of
+\cite[Proposition 4.25]{ganz}. Related fan-in compression for majority
+is given by Allender and Kouck\'y \cite[Proposition 7]{ak}.
+
+\paragraph{Finishing a polylogarithmic list.}
+For $R\le L(n)^{O(1)}$, the same batch operation with $b=L(n)$
+can count by truth tables of polynomial size. While $R>b$ the row
+count decreases by a factor at least $b/(2l)\ge\sqrt b$ eventually.
+A bounded number of rounds and one final batch leave $O(\log L(n))$
+rows. To add $s$ such rows use radix $B=2^{\ceil{\log(s+1)}}$.
+Tabulate each raw digit sum $Bq_i+r_i$ on $s\log B=O(L(n))$ bits.
+The incoming carry satisfies $c_0=0$ and $c_i\le s-1$ by induction.
+Writing $c_{i+1}=q_i+e_i$ gives
+\begin{equation}\label{carry}
+ e_i=[r_i+q_{i-1}+e_{i-1}\ge B],\qquad q_{-1}=e_{-1}=0.
+\end{equation}
+A sum $r_i+q_{i-1}$ at least $B$ generates a bit, equality to $B-1$
+propagates it, and smaller sums kill it. An OR over generators with
+all intervening positions propagating gives each bit. Select the
+digit $(r_i+q_{i-1}+e_{i-1})\bmod B$. This is a constant-depth
+construction for any polynomial word width. Bounded $n$ needs only
+fixed-row addition.
+
+\paragraph{Counting the calls.}
+For $t<L(n)$ the original list already has polylogarithmic size.
+Otherwise let $a=\ceil{\log(t+1)}$, $b=\floor{t/a}$, so $l\le a$
+and $bl\le t$. For large $n$, $l/b\le 2a^2/t\le 1/2$. The recurrence
+$R_{j+1}\le R_j l/b+l$ gives
+\[
+ R_d\le L(n)^C(1+t)^d(2a^2/t)^d+2a
+       \le L(n)^C(4a^2)^d+2a.
+\]
+Since $a=O_k(L(n))$, ordinary gates finish the sum. The case $d=0$
+uses just the finishing step. Every multiplier and parameter depends
+on lengths alone. The previous product need occur only once as an
+argument to the next packing function, which may also take the
+original inputs. Thus the construction is a term with at most $d$
+occurrences, even without sharing subterms. Inactive calls can use
+zero. Length cases, safe truncations to prescribed widths and the
+final guard mask are all $\FAC$. Lemma~\ref{normal} handles the raw
+target by choosing the normalized parameter from the original lengths.
+Part 2 implies part 3 immediately.
+
+\section{Simultaneous prefix prediction}\label{prefix}
+
+For independent uniform bits $u_0,\ldots,u_{m-1}$ write
+$\parity(u)_j=\bigoplus_{i=0}^j u_i$. We need a bound for getting
+the whole vector right. A small bias bound for just its last bit
+would not suffice.
+
+\begin{lemma}[Common partial decision trees]\label{ms}
+Let $S$ be a power of two and $w=\log(2S)$. For at most $S$
+formulas, each a width-$k$ CNF or DNF, apply an independent
+restriction leaving each variable live with probability $p$ and
+assigning a fair bit otherwise. Except with probability at most
+$S(24pk)^t$, there is a decision tree of depth at most $t$ such
+that at each leaf every remaining formula has a decision tree of
+depth at most $w$.
+\end{lemma}
+This is H{\aa}stad's multi-switching lemma \cite{hastad} in the form
+of Servedio and Tan \cite[Theorem 3.4]{st}. Complement the DNFs
+and pad the family with constants. The bound counts formulas, with
+no size factor for the number of clauses in each formula.
+
+\begin{theorem}[Whole-vector bound]\label{prefixbound}
+Consider a layered Boolean circuit on $m$ bits with $A\ge1$ layers,
+at most $S$ gates and outputs per layer, and $S$ a power of two.
+A layer uses either ordinary AND, OR and NOT gates, or arbitrary
+Boolean gates of fan-in at most $K_j$. Put $K_j=1$ for an ordinary
+layer. With $w=\log(2S)$ and $K=\prod_{j=1}^A K_j$, set
+\[
+             \mu=\frac{m}{96^A K w^{A-1}}.
+\]
+There exist constants $c_A,C_A>0$ such that, if $\mu\ge C_Aw$,
+any $m$ designated outputs satisfy
+\[
+        \Pr[\text{outputs}=\parity(u)]\le
+                         \exp(-c_A\mu/w).
+\]
+\end{theorem}
+
+\begin{proof}
+Layer inputs initially have decision depth one. At subsequent stages
+they will have depth at most $w$ on the remaining variables.
+An ordinary AND of such inputs is a width-$w$ CNF by flattening
+the CNFs of the individual trees. An OR is handled dually, and
+negation preserves depth. Any other gate of fan-in $K_j$ is a
+function of at most $K_j$ trees. Evaluating them successively gives
+a decision tree of depth at most $K_jw$, hence a DNF of that width.
+For the first layer use width $K_1$.
+
+Use a restriction with $p_1=1/(96K_1)$ in the first round and
+$p_j=1/(96K_jw)$ in later rounds. Put $t=\floor{\mu/(8A)}$.
+Apply Lemma~\ref{ms} at each layer. Immediately follow one common
+tree on the actual input, revealing the bits queried on this path.
+Conditional on the revealed history the remaining bits are still
+independent and fair. In particular the next switching estimate
+applies conditionally. Choose common trees from the restriction
+and the restricted functions alone, independently of all as yet
+unrevealed bits. The probability of any failure is at most
+$AS4^{-t}$. There is no union bound over the leaves of a common tree.
+
+For the live count, preassign independent survival marks to every
+variable in every round. The number surviving all marks, before
+accounting for tree queries, has distribution
+$\mathrm{Bin}(m,\prod_j p_j)$ of mean $\mu$. The common paths
+remove at most $At$ more variables. By a binomial tail bound, except
+with probability $\exp(-\Omega(\mu))+AS4^{-t}$ there are at least
+$\mu/4$ live variables after the final layer and all output trees
+have depth at most $w$. This coupling does not require conditioning
+the binomial law on switching success.
+
+Fix a successful history with this live count. In input order group
+the live bits into $B$ consecutive full blocks of $2w$ live bits,
+ignoring a final remainder. For each block evaluate the candidate
+prefix bit at its last index. Together these paths query at most
+$Bw$ more bits. At least $B/2$ blocks still have a free bit. Given
+this transcript, the predicted endpoint parities are fixed. Their
+successive differences, starting from zero, prescribe the parity
+of each block up to known contributions of previously fixed bits.
+These conditions on the nonempty free parts are independent and
+fair. Thus success has probability at most $2^{-B/2}$.
+For $C_A$ sufficiently large, $B\ge\mu/(16w)$ and the other
+failure probabilities can be absorbed into the stated bound.
+\end{proof}
+
+\paragraph{Why the whole word matters.}
+For $l=\ceil{\log(m+2)}$ take
+\begin{equation}\label{packed}
+ X=2^{ml}+\sum_{i<m}u_i2^{il},
+ \qquad Y=\sum_{i<m}2^{il}.
+\end{equation}
+The high bit of $X$ fixes its length. In base $2^l$ the product
+has no carries. The low bits of its first $m$ digits are precisely
+$\parity(u)$. A candidate word is tested here for exact equality,
+including all digits. For ordinary depth-$A$ circuits of size $S$
+the theorem gives success at most
+$\exp(-\Omega_A(m/\log^A(2S)))$ in its stated range.
+A list of $J$ words from separate circuits of the same bounds has
+success at most $J$ times this probability. If a strategy proposes
+words and learns only whether each proposed word is correct, all
+proposals before the first success lie on the unique all-failure
+path. The same list bound therefore applies.
+
+Even arbitrary binary advice depending on the input can only select
+among $2^r$ fixed circuits when the advice has $r$ bits. The same
+holds for $r$ adaptive binary replies with a fixed candidate circuit
+at each leaf. Fixing and then averaging random coins preserves these
+bounds. In particular for $S=\exp(m^{o(1)})$, constant success
+requires a list of size $\exp(m^{1-o(1)})$ or $m^{1-o(1)}$ binary
+replies, respectively. This is a recovery bound, with no such claim
+for predicting a single parity bit.
+
+\section{The cost of a guarded layer}
+
+\begin{lemma}\label{local}
+On word inputs of polynomial length in $n$, with allowed short
+length at most $t$, one layer of parallel guarded products can be
+implemented by ordinary constant-depth polynomial-size circuitry
+and one layer of arbitrary Boolean gates of fan-in at most
+$C_0(1+t)\log(2+t)$ for an absolute $C_0$. The number of products
+is polynomial in $n$.
+\end{lemma}
+\begin{proof}
+Form the shifted partial-product bits by ordinary gates, using zero
+rows when necessary and masking outside the guard. The case $t=0$
+is constant. For $t\ge1$ use the radix construction in
+\eqref{carry} with $s=t$. For each digit $i$ the local layer sees
+only the bits of the current and preceding raw digit columns. From
+these at most $2t\ceil{\log(t+1)}$ bits it outputs the generate
+and propagate predicates and the bits of each of the two possible
+digits
+\[
+         (r_i+q_{i-1}+e)\bmod B,\qquad e=0,1.
+\]
+Use separate gates for these outputs. The carry prefix and choice
+between the two digits now use only ordinary gates. In particular
+the carry selection does not cost a second arbitrary layer. Varying
+argument lengths use ordinary lookup and masks. All blocks for
+parallel products can be placed in the same layer.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{depth}, necessity]
+Apply normalization to assume the target is $G$. Consider input
+parameter length $n$, with all three operands of length at most $n$,
+where the third operand denotes the parameter. Some fixed $k$ bounds
+all intermediate word lengths by $(n+2)^k$. Thus every allowed
+short operand of every internal product has length at most
+$t=H((n+2)^k)$. A raw guard whose value exceeds the word bound
+causes no difficulty because of the cap in $H$.
+
+Write $s=G(n)$ and take $m=\floor{s/(3\ceil{\log(s+2)})}$.
+For sufficiently large $s$ both words in \eqref{packed} fit in $s$
+bits, and $m=\Omega(s/L(n))$. Fix a parameter of length $n$.
+The input lengths are constant across the random bits. The circuit
+must cover this entire distribution. If $s$ stays bounded on some
+lengths, \eqref{criterion} already holds there for a sufficiently
+large logarithmic exponent.
+
+After Lemma~\ref{local}, insert ordinary layers for wiring and
+padding, keeping the number of arbitrary layers at most $d$.
+Theorem~\ref{prefixbound} applies with fixed $A$, $w=O(L(n))$ and
+\[
+                 K\le [C_1(1+t)L(n)]^d.
+\]
+The size bound may be increased to include $n$ and all candidate
+outputs, so $w\ge\log n$. If $\mu<C_Aw$, then
+$m=O_A(Kw^A)$. Otherwise the union bound for the polynomial list
+of $J$ candidates forces
+$1\le J\exp(-c_A\mu/w)$, hence
+$m=O_A(Kw^A\log(2J))$. In either case,
+\[
+             G(n)\le O\big((1+t)^d L(n)^{A+d+2}\big).
+\]
+Increasing the exponent absorbs constants. This proves
+\eqref{criterion}.
+\end{proof}
+
+\begin{corollary}[Strict depth for one guard]\label{strict}
+Let $h(n)=\floor{2^{(\log\log(n+4))^2}}$. For every integer $d\ge0$,
+the least product depth covering $\Tot_{h^{d+1}}$ with guard $h$
+is $d+1$.
+\end{corollary}
+\begin{proof}
+For each fixed $k$, $\log\log((n+2)^k+4)=\log\log(n+4)+O_k(1)$.
+Squaring and exponentiating gives
+$H((n+2)^k)\le h(n)L(n)^{O_k(1)}$. The guard eventually exceeds
+every polylogarithm and each fixed power is eventually below $n$.
+Consequently \eqref{criterion} fails at $d$ and holds at $d+1$.
+\end{proof}
+
+In fact for this example any fixed depth-$d$ architecture with a
+polynomial size bound per candidate has individual success at most
+$\exp(-h(n)/L(n)^{O(1)})$ on the packed distribution for $h^{d+1}$.
+This follows from the same estimates with $m=\Omega(h^{d+1}/L(n))$.
+The constant in the logarithmic exponent can depend on the
+architecture bounds. An exponential number of candidates in this
+scale is needed for constant coverage.
+
+\begin{corollary}[One multiplier per length]\label{rigid}
+$T_h$ is equivalent over $\Tbase$ to an axiom
+of the form
+\[
+   \forall X,z\,\exists u\,M(X,D(\bits z),u),
+\]
+where the multiplier
+is an $\FAC$ function of the parameter word $z$ alone.
+\end{corollary}
+\begin{proof}
+Use $t=H(\bits z)$ and the packed multiplier of Section~\ref{packing}
+with $b=\floor{t/\ceil{\log(t+1)}}$ for large $t$, and zero at
+bounded $t$. The input to the lookup is the full parameter word $z$. The notation
+$D(\bits z)$ records dependence on length only.
+Its length is at most $t$, so normalization proves the axiom.
+In reverse, one batch reduces $t$ rows to $O(\log^2(t+2))$ rows.
+The ordinary finishing step proves $\Tot_H$.
+\end{proof}
+
+\section{The order of the guards}
+
+Identify guards proving each other's totality. The resulting
+degrees, ordered by $\lo$, form a bounded distributive lattice.
+Indeed normalized guards have meet and join given by pointwise
+minimum and maximum. For the meet, two comparisons in
+Theorem~\ref{implication} can use the larger of the two padding
+exponents and the larger of the two outer exponents, by monotonicity.
+Taking the minimum on the right proves the greatest lower bound
+property. The maximum works dually. The bottom is the zero guard
+and the top is the identity guard. The latter gives full
+multiplication by taking $z=y$.
+
+\begin{theorem}[Intervals]\label{interval}
+Every nontrivial closed interval of guard degrees contains an order
+copy of $\mathcal P(\N)/\mathrm{Fin}$ preserving both endpoints and
+finite joins. In particular there are no adjacent distinct degrees,
+and every such interval contains an antichain of continuum size.
+\end{theorem}
+\begin{proof}
+Choose normalized endpoint representatives $H\le G$, replacing
+the upper representative by its join with the lower if necessary.
+By strictness $G\not\lo H$. Choose recursively, for $i\ge2$,
+arbitrarily large $n_i$ with
+\[
+ s_i=G(n_i)>\big(L(n_i)+H((n_i+2)^i)\big)^i,\qquad
+ t_i=\floor{s_i^{1/i}}>(n_{i-1}+2)^{i-1},
+\]
+starting with $n_1=1$. This is possible because violations occur
+arbitrarily late and $L(n_i)$ grows unboundedly. In particular
+$t_i\le n_i$ and $t_{i+1}>(n_i+2)^i$.
+
+For $A\subseteq\{2,3,\ldots\}$ put $h_A=G$ on the windows
+$[t_i,t_{i+1})$ with $i\in A$ and $h_A=H$ elsewhere.
+Each raw guard lies between the endpoints. Finite differences are
+absorbed by the logarithmic baseline after normalization. Thus
+$A\subseteq^* B$ implies $h_A\lo h_B$, where $\subseteq^*$
+denotes inclusion up to finitely many exceptions.
+
+If $i\in A\setminus B$, the normalized $A$-guard at $n_i$ is at
+least $s_i$. For fixed $k\le i$, the normalized $B$-guard at
+$(n_i+2)^k$ is at most
+\[
+          \max\{t_i,H((n_i+2)^i)\}\le s_i^{1/i}.
+\]
+Earlier windows contribute at most $t_i$ by the length cap on the
+representatives, and the next window is out of reach. Also
+$L(n_i)\le s_i^{1/i}$. For every fixed $D$ and all sufficiently
+large such $i$, $(2s_i^{1/i})^D<s_i$. Infinitely many differences
+therefore preclude comparison. The empty and full sets attain the
+endpoints up to a finite prefix. Union is pointwise maximum, which
+commutes with capped envelopes. This proves the embedding.
+For the antichain use the sets of codes of finite prefixes of the
+distinct infinite binary sequences. Any two have finite intersection.
+\end{proof}
+
+We only assert preservation of finite joins by this embedding.
+Taking an envelope can carry information from an earlier window
+into a later one.
+
+\begin{corollary}[Families]\label{families}
+There are $2^{2^{\aleph_0}}$ distinct consequence theories generated
+over $\Tbase$ by families of subpolynomial guards. No countable
+family of subpolynomial guards proves totality for every
+subpolynomial guard.
+\end{corollary}
+\begin{proof}
+A family proves a single guard axiom exactly when a finite maximum
+does, by proof finiteness. For the reverse implication here, the
+theory of a finite list proves totality for its maximum by cases on
+the guards, using their true universal disjunction on the maximum
+guard. Consequently the generated theory is determined by the
+downward closure of the finite joins, and inclusion of these ideals
+is equivalent to inclusion of theories.
+
+Apply Theorem~\ref{interval} between zero and the guard of
+Corollary~\ref{strict}. All window guards are subpolynomial.
+An omitted branch of the prefix antichain meets any finite union
+of other branches only finitely. Its guard is therefore not proved
+by those of the other branches. All subfamilies give different
+theories, attaining the upper bound given by the number of
+families of functions $\N\to\N$.
+
+For the second assertion, let $H_i$ be the normalized maximum of
+the first $i$ guards in a proposed list. Each $H_i(n)$ is
+subpolynomial: a finite initial segment of a guard contributes
+a constant, and the eventual bound by any positive power passes
+to the running maximum. Choose increasing $n_i$ sufficiently large
+that
+\[
+       L(n_i)+H_i((n_i+2)^i)\le n_i^{1/i^3}.
+\]
+Put $g(n_i)=\floor{n_i^{1/i}}$ and zero elsewhere, increasing $n_i$
+if necessary so $n_i^{1/i}\ge 4$. Then $g$ is subpolynomial but
+at the chosen lengths beats any fixed comparison with any fixed
+finite initial maximum. Apply Theorem~\ref{implication}.
+\end{proof}
+
+These cardinalities rely on the nonuniform language. Its symbols
+already include an arbitrary truth table indexed by input length.
+No corresponding cardinality conclusion for a countable uniform
+language follows.
+
+\section{Full totality and bounded formulas}
+
+\begin{theorem}\label{mrdp}
+The theory $T_h$ proves full multiplication totality exactly when
+\begin{equation}\label{full}
+        \exists k\ge1\quad H((n+2)^k)\ge n
+                      \quad\text{for all sufficiently large }n .
+\end{equation}
+If \eqref{full} fails, no formula defining odd Hamming weight in
+the standard structure and its negation both have provable
+existential definitions with open matrices. In particular $T_h$
+does not prove the MRDP scheme of \cite[Section 4.7.3]{ganz}.
+The same negative result holds with all subpolynomial guards
+adjoined together.
+\end{theorem}
+\begin{proof}
+Compare with the identity guard. Theorem~\ref{implication} gives,
+under full totality,
+$H((n+2)^k)\ge n^{1/D}/2$ eventually. Substitute $(2n)^D$ for
+$n$ and increase the padding exponent. Sufficiency is immediate.
+
+If \eqref{full} fails, there are increasing $n_i$ such that
+\[
+          n_i>\big(L(n_i)+H((n_i+2)^i)\big)^i.
+\]
+For any fixed finite list of terms in the expansion by $f_h$,
+Lemma~\ref{local} gives constant-depth polynomial-size layered
+circuits with the product of the local fan-in bounds
+$K=n_i^{o(1)}$ along these lengths. Suppose a parity formula and
+its negation have the indicated definitions with open matrices
+$A,B$. The disjunction of their existential statements is provable.
+By the same universal-substructure argument as before, a fixed
+finite list of tuples of terms covers $A\lor B$. The disjunction
+of just the instantiated $A$ tests therefore decides parity on
+standard inputs.
+
+Use a leading one and $m=n_i-1$ free bits. Include ordinary Boolean
+comparisons and all bits of the operands of the remaining $M$-atoms
+in the list of circuit outputs. The restriction argument of
+Theorem~\ref{prefixbound}, through the live-count step, yields a
+restriction with $m^{1-o(1)}$ free bits on which all those outputs
+have decision depth $w=O(\log m)$. Indeed the proof of that step
+uses no property of the designated outputs. A depth-$w$ decision
+tree gives a real polynomial of degree at most $w$ by expanding
+its accepting paths. Each integer word is a weighted sum of its
+bits, so a graph test becomes a zero test of degree at most $2w$.
+
+For completeness, consider any adaptive tree of $r$ such tests
+on $v$ free bits. Starting with $Q=1$, maintain nonempty support
+inside the current node. At a polynomial test $E$ take the nonzero
+branch and replace $Q$ by $QE$ if this product is nonzero somewhere
+on the cube. Otherwise take the zero branch and keep $Q$.
+At a correct leaf $Q^2$ is supported on one parity and nonzero
+somewhere, so it has nonzero inner product with the full parity
+character. Multilinear degree is therefore at least $v$. This
+requires $4rw\ge v$, impossible for the fixed list. This step
+extends the zero-pattern argument of \cite[Lemma 4.23]{ganz}.
+The same argument excludes $r\le m^{1-\eps}$ adaptive tests
+for any fixed $\eps>0$ when they all use this common bank of outputs.
+
+The MRDP convention here translates multiplication terms to
+their graph using intermediate variables and respects logical
+connectives. It requests a provably equivalent existential
+polynomial equation for each bounded formula of pure arithmetic.
+To see explicitly that parity is available, for $x>0$ take the
+largest power of two $t\le x$. A positive number is a power of two
+iff it has no odd divisor greater than one, expressible with
+bounded quantifiers. For a power of two $d$ let
+\[
+ B(a,d)\equiv\exists q,r\le a\ (a=2dq+r\ \land\ d\le r<2d).
+\]
+Choose $w\le 2x$ with $B(w,1)\leftrightarrow B(x,1)$, and for
+each power $d$ with $2d\le t$ require $B(w,2d)$ to be the exclusive
+OR of $B(w,d)$ and $B(x,2d)$. Require $B(w,t)$. The running parity
+word fits below $2t$, and all quantifiers can be bounded. Exclude
+$x=0$. This bounded formula and its negation would supply the
+prohibited pair. A single arbitrary existential definition alone
+would not justify totality of the disjunction.
+
+Finally every finite maximum of subpolynomial guards fails
+\eqref{full}. Two proposed proofs from the entire family use only
+finitely many guards between them.
+\end{proof}
+
+When \eqref{full} holds the theory is equivalent to adding full
+totality. The MRDP question on that side retains the complexity
+conditions of \cite[Proposition 4.25]{ganz}. Our comparison concerns
+the one-sorted nonuniform theory. Pollett's nonprovability result
+\cite{pollett} and Je\v r\'abek's totality result for iterated
+multiplication \cite{jerabek} concern different theories.
+
+
+\section{Robustness and further questions}
+
+\begin{corollary}[Randomized coverage]
+Theorem~\ref{depth} is unchanged if part 3 allows a distribution
+over circuit lists with common size and depth bounds, required to
+succeed on each guarded input with probability at least an inverse
+polynomial in the total input length.
+\end{corollary}
+\begin{proof}
+On the packed distribution all input lengths are fixed. A choice of
+the coins has coverage at least the required inverse polynomial.
+In the proof of necessity the lower bound on the left of the list
+inequality becomes $n^{-O(1)}$, so the upper bound on $m$ changes
+only by an additive $O(\log n)$ inside the logarithmic factor.
+The deterministic upper bound still suffices.
+\end{proof}
+
+For comparison, consider giving the circuit the entries of an
+arbitrary advice string indexed by the input length. They can already
+be hardwired at a fixed length. Advice depending on the actual input
+has a different effect. On the packed inputs of Corollary~\ref{strict},
+even such a selector must provide $\Omega(h(n)/L(n)^{O(1)})$ bits
+to attain constant success at depth $d$, by the list bound.
+
+
+\paragraph{Certified sparsity.}
+The same depth comparison holds if the target supplies a list
+covering the one-bit positions of $y$ instead of bounding its length.
+Specifically, supply $\min(\bits y,g(\bits z))$ slots with indices
+of bit positions or blanks, using fixed-width indices and a leading
+sentinel. Require every set bit to be listed. This condition has a
+named $\AC$ test by parallel comparisons. For the upper bound take
+$n=\max(\bits y,\bits z)$, so the slot count is at most $G(n)$.
+Use one shifted row per valid slot naming a set bit, discarding
+all but the first occurrence of a repeated index. These are ordinary
+gates and the packing proof is unchanged. Conversely a length-guarded
+input admits the canonical list of all positions. This gives the
+same lower bound even with the list supplied. On the theory side
+the axiom guarded by existence of a covering list is equivalent to
+requiring the product for every valid supplied list, since the
+conclusion does not mention the list. This argument does not assume
+an operation finding a list from a sparse word.
+
+\paragraph{Questions.}
+The product-depth comparison leaves arbitrary polylogarithmic
+factors free because the surrounding Boolean depth is any fixed
+constant. Controlling that depth as well could distinguish these
+factors. A second question is how much of the order survives with
+uniform length selection. The use of arbitrary length advice in
+Lemma~\ref{normal} would then need a uniform replacement. Finally,
+the packed recovery theorem uses many output bits. Whether similarly
+strong bounds hold for a single predicate with unrestricted adaptive
+preprocessing remains a separate question.
+
+
+\begin{thebibliography}{9}
+\bibitem{ak} E. Allender and M. Kouck\'y.
+\href{https://iuuk.mff.cuni.cz/~koucky/papers/gap.pdf}{Amplifying
+lower bounds by means of self-reducibility}. Proposition 7.
+
+\bibitem{ganz} D. Ganz.
+\href{https://arxiv.org/abs/2612.01309v1}{NP = D with polynomial
+witnesses: parsimony, counting, bounded arithmetic and the
+complexity of Diophantine problems}. arXiv:2612.01309v1, 2026.
+
+\bibitem{hastad} J. H{\aa}stad.
+\href{https://doi.org/10.1137/120897432}{On the correlation of parity and small-depth circuits}.
+\emph{SIAM Journal on Computing} 43 (2014), 1699--1708.
+
+\bibitem{jerabek} E. Je\v r\'abek.
+\href{https://arxiv.org/abs/2011.03095}{Iterated multiplication
+in $VTC^0$}. arXiv:2011.03095.
+
+\bibitem{pollett} C. Pollett.
+\href{https://www.cs.sjsu.edu/faculty/pollett/papers/hilbert10.pdf}{On
+the bounded version of Hilbert's tenth problem}.
+
+\bibitem{st} R. A. Servedio and L.-Y. Tan.
+\href{https://theoryofcomputing.org/articles/v018a004/v018a004.pdf}{Improved
+pseudorandom generators from pseudorandom multi-switching lemmas}.
+\emph{Theory of Computing} 18 (4) (2022), 1--46. Theorem 3.4.
+\end{thebibliography}
+\end{document}
