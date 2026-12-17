@@ -10347,3 +10347,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- signed-path-canonization:start -->
 [Signed paths and rank-two canonization](SignedPathCanonization/README.md) — Raw mathematical notes on bilinear systems, prime-modulus lower bounds, sharp locality and two-completion matrices.
 <!-- signed-path-canonization:end -->
+
+
+<!-- average-tensor-isomorphism:start -->
+[Random tensor isomorphism and canonical bases](AverageTensorIsomorphism/README.md) — Raw mathematical notes on joint contractions, planted transporter recovery, special-linear labels and class-two groups.
+<!-- average-tensor-isomorphism:end -->
