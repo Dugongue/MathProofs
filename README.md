@@ -10202,3 +10202,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- atlas-orbit-methods-414-432-470-478:start -->
 - [Universal Engine methods for Reed coloring, directed girth, Markov uniqueness and Hamiltonian line graphs](AtlasOrbitMethods/README.md) — Four partial proofs and a combined twelve-method solver with reproducible checks.
 <!-- atlas-orbit-methods-414-432-470-478:end -->
+
+
+<!-- spectral-geometry-and-decisions:start -->
+- [Spectral geometry and computation](SpectralGeometryAndDecisions/README.md) gives written proofs on single heat values, regular covers, and prescribed joint Weyl remainders of Jordan drums. Applications to four-sphere recognition and projective curve orbits specify their recent preprint inputs.
+<!-- spectral-geometry-and-decisions:end -->
