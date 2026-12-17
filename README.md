@@ -10357,3 +10357,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- SpecialLinearOrbitLifts:start -->
 - [Special-linear tensor orbits and ordinary isomorphism](SpecialLinearOrbitLifts/) — One scalar on every complex orbit, polynomial oracle reductions for marked decompositions, sharp bounds on matrix nets and tripartite cancellation. The unrestricted complexity question remains open.
 <!-- SpecialLinearOrbitLifts:end -->
+
+
+<!-- TensorOrbitScalarComplexity:start -->
+- [Computing the special-linear orbit scalar](TensorOrbitScalarComplexity/) — Polynomial comparison for bounded modes and dense growing formats, height-controlled castling and exact stabilizer periods in logarithmic dimension. Unrestricted compressed comparison remains open.
+<!-- TensorOrbitScalarComplexity:end -->
