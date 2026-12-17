@@ -10352,3 +10352,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- average-tensor-isomorphism:start -->
 [Random tensor isomorphism and canonical bases](AverageTensorIsomorphism/README.md) — Raw mathematical notes on joint contractions, planted transporter recovery, special-linear labels and class-two groups.
 <!-- average-tensor-isomorphism:end -->
+
+
+<!-- SpecialLinearOrbitLifts:start -->
+- [Special-linear tensor orbits and ordinary isomorphism](SpecialLinearOrbitLifts/) — One scalar on every complex orbit, polynomial oracle reductions for marked decompositions, sharp bounds on matrix nets and tripartite cancellation. The unrestricted complexity question remains open.
+<!-- SpecialLinearOrbitLifts:end -->
