@@ -10337,3 +10337,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- guarded-product-depth:start -->
 [The depth of guarded multiplication in weak arithmetic](GuardedProductDepth/README.md) — A standalone paper on the fixed-depth classification, exponential list lower bounds for packed products, and the order of guard strengths. Includes PDF, LaTeX and finite checks.
 <!-- guarded-product-depth:end -->
+
+
+<!-- local-canonization-guarded-products:start -->
+[Local canonization, signed bilinear paths and the cost of sharing a guard](LocalCanonizationAndGuardedProducts/README.md) — Raw mathematical notes on three-local invariants, bounded-occurrence bilinear systems, two-sided guard strengths and modular false positives.
+<!-- local-canonization-guarded-products:end -->
