@@ -10342,3 +10342,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- local-canonization-guarded-products:start -->
 [Local canonization, signed bilinear paths and the cost of sharing a guard](LocalCanonizationAndGuardedProducts/README.md) — Raw mathematical notes on three-local invariants, bounded-occurrence bilinear systems, two-sided guard strengths and modular false positives.
 <!-- local-canonization-guarded-products:end -->
+
+
+<!-- signed-path-canonization:start -->
+[Signed paths and rank-two canonization](SignedPathCanonization/README.md) — Raw mathematical notes on bilinear systems, prime-modulus lower bounds, sharp locality and two-completion matrices.
+<!-- signed-path-canonization:end -->
