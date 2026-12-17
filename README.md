@@ -10307,3 +10307,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- arithmetic-witness-gaps:start -->
 [Missing arithmetic witnesses and the threshold for guarded multiplication](ArithmeticWitnessGaps/README.md) — A growth criterion for provable multiplication totality and a model-theoretic target for P versus NP. The separation remains open.
 <!-- arithmetic-witness-gaps:end -->
+
+
+<!-- ComplexSpecialLinearTensorOrbits:start -->
+- [Complex special-linear tensor orbits](ComplexSpecialLinearTensorOrbits/) — Polynomial decision from low-rank slices, exact cancellation for Bell pairs, sharp periods on smooth determinantal nets and integral examples with every stabilizer period. The unrestricted reduction remains open.
+<!-- ComplexSpecialLinearTensorOrbits:end -->
