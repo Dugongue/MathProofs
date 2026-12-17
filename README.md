@@ -10187,3 +10187,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- spaces-of-optima:start -->
 - [Spaces of optima](SpacesOfOptima/Overview.md). [Mixed-unitary ensembles](SpacesOfOptima/Phases.md) realize closed smooth manifolds and [four-way tensor decompositions](SpacesOfOptima/Schemes.md) realize affine schemes. Further proofs establish [robust ensemble length gaps](SpacesOfOptima/Gap.md) approaching two and [scalar policy counting and approximation hardness](SpacesOfOptima/Control.md) for continuous laws.
 <!-- spaces-of-optima:end -->
+
+
+<!-- atlas-extensions-four-methods:start -->
+- [Four Universal Engine methods for Atlas 407, 429, 479 and 487](AtlasExtensions/README.md) — Neighborhood multiplicities in edge reconstruction, six-cover counts, graceful forest completion and a simultaneous sieve for planar orders. Partial results with executable tests.
+<!-- atlas-extensions-four-methods:end -->
