@@ -10282,3 +10282,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- rank-cones-and-delocalized-phases:start -->
 - [Rank cones and random operators: delocalized phases with universal convex geometry](RankConesAndDelocalizedPhases/README.md). Eleven theorems combining [hexagon:2612.03331v2](https://hexagonmath.org/2612.03331v2) and [hexagon:2612.03089v1](https://hexagonmath.org/2612.03089v1), on universal phase diagrams, undecidable delocalization, rank-inequality certificates, noncomputable critical points and rank densities of random matrices. Written proofs, not independently audited; most are conditional on those two unchecked preprints.
 <!-- rank-cones-and-delocalized-phases:end -->
+
+
+<!-- RankShadowsAndTensorAlternation:start -->
+- [Exact optimization on a rank shadow and Boolean alternation of tensor ranks](RankShadowsAndTensorAlternation/) — A fixed planar projection has computable rational optimization and analytically complete exposed-point queries. Integral tensor powers realize sharp change counts on commuting chains.
+<!-- RankShadowsAndTensorAlternation:end -->
