@@ -10267,3 +10267,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- two-map-symbolic-powers:start -->
 - [Symbolic powers of two composable maps](TwoMapSymbolicPowers/README.md). Working proofs for feasible rank triples, zero-product flags and fixed matrix factorizations, with proposed generator lists, singularity results and integral-closure thresholds.
 <!-- two-map-symbolic-powers:end -->
+
+
+<!-- finite-field-comparisons:start -->
+- [Finite-field comparisons and sparse matrix completions](FiniteFieldComparisons/README.md). Written proofs and finite checks cover determinant constraints, bounded local tensor ranks over fixed fields, sign moments and recovery of the Tutte polynomial from one binary full-rank completion count. Unrestricted determinant search over growing extensions uses the stated conditional hypotheses.
+<!-- finite-field-comparisons:end -->
