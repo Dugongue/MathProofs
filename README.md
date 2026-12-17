@@ -10252,3 +10252,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- two-weight-permanent:start -->
 - [Two-weight approximation of the permanent and partial matchings](TwoWeightPermanent/README.md). Written proofs of a monotone size–accuracy tradeoff on two positive levels, a square-root threshold for partial matchings, and applications to directed paths.
 <!-- two-weight-permanent:end -->
+
+
+<!-- positive-random-formulas:start -->
+- [Randomness and one division in positive arithmetic](PositiveRandomFormulas/README.md). Written proofs for permanents, hafnians, partial matchings and directed orders on bounded positive weights, including a nonuniform single-division approximation and a near-quadratic formula bound on a smaller interval.
+<!-- positive-random-formulas:end -->
