@@ -10232,3 +10232,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- directed-path-universality:start -->
 - [Directed paths under symmetry, weights and local equations](DirectedPathUniversality/README.md). Six mathematical notes on degree-sensitive path search, tour faces, monotone approximation with positive weights, sparse equations and shattered sets in Cayley graphs.
 <!-- directed-path-universality:end -->
+
+
+<!-- tensor-symmetry-results:start -->
+- [Tensor symmetry research results](TensorSymmetryResults/README.md). Informal proofs on arbitrary-order orbit counts, random matrix subspaces, prescribed schemes and characteristic-two orbit fibers. The spectral extensions use cited counting estimates.
+<!-- tensor-symmetry-results:end -->
