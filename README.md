@@ -10217,3 +10217,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- universal-entropy-transfers:start -->
 - [Quantum entropy, index coding, matching and entanglement](UniversalEntropyTransfers/README.md) presents proposed proofs of balanced quantum universality, nonlinear rate-three attainment gaps, deterministic matching algorithms under fractional degree bounds and Schmidt rank gaps for symmetric states.
 <!-- universal-entropy-transfers:end -->
+
+
+<!-- sharp-directed-paths:start -->
+- [Twenty results on sharp directed paths](SharpDirectedPaths/README.md). Written proofs include a polynomial search extracted from Brukhman’s argument, a permanent projection on regular tournaments and a scheme recovery theorem. Includes Python checks.
+<!-- sharp-directed-paths:end -->
