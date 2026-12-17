@@ -10406,3 +10406,10 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 
 [Proofs](TensorLowRankSlices/LowRankSlices.md) give deterministic worst-case decision and witness bounds for a recognizable class of three-tensors over odd finite fields. The algorithm recovers the subspaces and reduces the remaining constraints to simultaneous alternating-form isometry. The unrestricted exponent remains open to improvement. Informal proofs.
 <!-- tensor-low-rank-slices:end -->
+
+
+<!-- tensor-stabilizer-transitions-and-derived-slices:start -->
+### Tensor stabilizer moments and polynomial comparison on a restricted family
+
+[Stabilizer transitions](TensorStabilizersAndSlices/StabilizerTransitions.md) gives the critical windows for uniform and nonzero tensors under independent base changes at every fixed order at least three, with consequences for complete listing. [Derived subspaces](TensorStabilizersAndSlices/DerivedSlices.md) gives deterministic polynomial comparison in the dimensions and field size on a recognizable class of trilinear forms over odd finite fields. Both notes contain informal proofs.
+<!-- tensor-stabilizer-transitions-and-derived-slices:end -->
