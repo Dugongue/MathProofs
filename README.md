@@ -10362,3 +10362,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- TensorOrbitScalarComplexity:start -->
 - [Computing the special-linear orbit scalar](TensorOrbitScalarComplexity/) — Polynomial comparison for bounded modes and dense growing formats, height-controlled castling and exact stabilizer periods in logarithmic dimension. Unrestricted compressed comparison remains open.
 <!-- TensorOrbitScalarComplexity:end -->
+
+
+<!-- logic-compactness:start -->
+[Finite decision rules from logical compactness](LogicCompactness/) — simultaneous finite reduction of axioms, questions and actions, a converse, and induced diagrams in Lean.
+<!-- logic-compactness:end -->
