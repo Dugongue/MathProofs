@@ -10227,3 +10227,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- tensor-orbit-counts:start -->
 - [Symmetries and orbit counts of rectangular tensors](TensorOrbitCounts/TensorOrbits.md). Informal research note on wide-format orbit counts, stabilizer laws and geometric trace fibers. The sieve and spectral bounds depend on cited estimates. Includes a [binary enumeration check](TensorOrbitCounts/Check.md). No formal verification.
 <!-- tensor-orbit-counts:end -->
+
+
+<!-- directed-path-universality:start -->
+- [Directed paths under symmetry, weights and local equations](DirectedPathUniversality/README.md). Six mathematical notes on degree-sensitive path search, tour faces, monotone approximation with positive weights, sparse equations and shattered sets in Cayley graphs.
+<!-- directed-path-universality:end -->
