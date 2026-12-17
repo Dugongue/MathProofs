@@ -10262,3 +10262,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- rank-one-geometry-and-invariants:start -->
 - [Rank-one geometry and translation invariance](RankOneGeometryAndInvariants/README.md). Informal proofs on Segre rulings, linear measurements of minors and specialization of invariants.
 <!-- rank-one-geometry-and-invariants:end -->
+
+
+<!-- two-map-symbolic-powers:start -->
+- [Symbolic powers of two composable maps](TwoMapSymbolicPowers/README.md). Working proofs for feasible rank triples, zero-product flags and fixed matrix factorizations, with proposed generator lists, singularity results and integral-closure thresholds.
+<!-- two-map-symbolic-powers:end -->
