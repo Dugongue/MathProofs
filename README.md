@@ -10302,3 +10302,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- UniversalIndexCodingAndImageMembership:start -->
 - [Universal index coding and image membership](UniversalIndexCodingAndImageMembership/) — Arbitrary convex sets of projected optimal rates, undecidable image membership on a smooth hypersurface, graph domination exponents and arithmetic tensor additivity.
 <!-- UniversalIndexCodingAndImageMembership:end -->
+
+
+<!-- arithmetic-witness-gaps:start -->
+[Missing arithmetic witnesses and the threshold for guarded multiplication](ArithmeticWitnessGaps/README.md) — A growth criterion for provable multiplication totality and a model-theoretic target for P versus NP. The separation remains open.
+<!-- arithmetic-witness-gaps:end -->
