@@ -14,9 +14,9 @@ Forty-four written arguments on incidences, distance sets, convexity and lattice
 
 | Proof | Result | Scope and inputs |
 |---|---|---|
-| [T1-1](T1-1.md) | c-ordinary triangles next to a rich line: c = 3 suffices when a line holds more than half the points, c = 2 fails | Uses Kelly–Moser |
+| [T1-1](T1-1.md) | c-ordinary triangles next to a rich line: c = 3 suffices when a line holds more than half the points and the off-line set is noncollinear, c = 2 fails | Uses Kelly–Moser |
 | [T1-2](T1-2.md) | A noncollinear n-set has at least n − 1 pairs on lines with at most three points (t₂ + 3t₃ ≥ n − 1), equality iff near-pencil, n ≥ 5 | Uses Melchior |
-| [T1-3](T1-3.md) | n − t points on a line: minimum number of c-ordinary triangles is (t−1)n − O(t²) for c ≥ 4 and o(t)·n − O(t²) for c = 3 | Uses Melchior (via T1-2) |
+| [T1-3](T1-3.md) | With t noncollinear off-line points, the leading coefficients in the stated ranges are t−1 for c ≥ 4 and the minimum ordinary-line count on t points for c = 3 | Uses Melchior (via T1-2) |
 | [T1-4](T1-4.md) | At most k points per line: (1 − o(1)) of all triangles are 3-ordinary; fails for c = 2 on y = x³ | Uses Sarkar 2612.21250 (L₄ = o(n²)) |
 | [T1-5](T1-5.md) | Five-rich circles number o(n³) under bounded concyclicity; four-rich circles can number Θ(n³) (parabola); inverted-cubic structure statement | Uses Sarkar 2612.21250 |
 | [T1-6](T1-6.md) | In ℝ^d, hyperplanes with ≥ d+2 points number o(n^d) for sets in general position with boundedly many points per hyperplane; (d+1)-point hyperplanes can number Θ(n^d) | Uses Sarkar 2612.21250 |
@@ -59,7 +59,7 @@ Forty-four written arguments on incidences, distance sets, convexity and lattice
 | [T3-9](T3-9.md) | Soberón's conjecture in every dimension: VC*(X_d) = d+1 for linear partitions of ℝ^d, with a closed-form bound on h(t, n) | Written proof |
 | [T3-10](T3-10.md) | Tverberg numbers for the convex-splinter and linear-partition hulls: 3r−2 on the line, exact values in general position, T_CS(2,2) = 8, lower bounds showing general position is not extremal | Written proof (hull description cited from Soberón 2606.23437) |
 | [T3-11](T3-11.md) | Radon for unions of convex sets, disjoint-pieces model: F = f on the line; exact threshold 2(s₁+s₂) in convex position; F₂(2, s, 1) = 2s+2 | A, B Written proof with C(2) modulo Alon–Smorodinsky 2506.17777 |
-| [T3-12](T3-12.md) | Linear-partition hull: maximum star 2d, τ′(X_d) = 2d, Radon number 2d+1, Tverberg lower bound 2d(r−1)+1 | A, C, D, E Written proof with B modulo Soberón's Claim τ′ ≤ 2d |
+| [T3-12](T3-12.md) | Linear-partition hull in d ≥ 2. Maximum star 2d, τ′(X_d) = 2d, Radon number 2d+1 and Tverberg lower bound 2d(r−1)+1. On the line the maximum star is 3 and the Radon number is 4. | Written proofs of A, C, D, E. Part B uses Soberón's Claim τ′ ≤ 2d |
 
 ## Lattice grids
 
@@ -67,7 +67,7 @@ Forty-four written arguments on incidences, distance sets, convexity and lattice
 |---|---|---|
 | [T4-1](T4-1.md) | Geometric domination number of the n×n grid: n^{2/3}/4 ≤ D_n ≤ 1700·n^{2/3} | Written proof |
 | [T4-2](T4-2.md) | Line-domination of [n]³ needs Θ(n^{6/5}) points; lower bound in every dimension | Written proof |
-| [T4-3](T4-3.md) | a×b grids: Θ(min(a, (ab)^{1/3})) | Written proof |
+| [T4-3](T4-3.md) | a×b grids with a ≤ b: Θ(min(a, (ab)^{1/3})) | Written proof |
 | [T4-4](T4-4.md) | No-three-in-line in the lattice triangle: at most ⌊(4n+2)/3⌋ points; lattice simplices | Written proof |
 | [T4-5](T4-5.md) | Logarithm-free supersaturation of collinear k-tuples in [n]^d | Written proof |
 | [T4-6](T4-6.md) | Subsets of [n]^d without non-degenerate parallelograms: Θ(n^{d/2}) for d ≥ 3 | Written proof |
