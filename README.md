@@ -10287,3 +10287,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- RankShadowsAndTensorAlternation:start -->
 - [Exact optimization on a rank shadow and Boolean alternation of tensor ranks](RankShadowsAndTensorAlternation/) — A fixed planar projection has computable rational optimization and analytically complete exposed-point queries. Integral tensor powers realize sharp change counts on commuting chains.
 <!-- RankShadowsAndTensorAlternation:end -->
+
+
+<!-- GraphProfilesAndArithmeticGaps:start -->
+- [Graph profiles, arithmetic gaps and limit sets](GraphProfilesAndArithmeticGaps/) — Exact entropy retractions for graph profiles, exponential integral tensor gaps, sharp density exponents, joint limits of stable quotients and Liouville sampling.
+<!-- GraphProfilesAndArithmeticGaps:end -->
