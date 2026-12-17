@@ -16,6 +16,13 @@ The lower bound uses only an upper estimate at the corners and a lower estimate 
 4. [Hamilton paths and cycles](Paths.md) treats every regular tournament and constructs sparse oriented hosts with indegree and outdegree three, arbitrary fixed minimum directed girth and a whole interval of long path lengths.
 5. [Corner tests and cancellation](Corners.md) reduces the test set and gives consequences for absolute contributions in signed circuits and for finite mixtures of nonnegative circuits.
 
+## Extensions
+
+6. [Rank two already suffices](RankTwo.md) restricts the permanent lower bound to sign matrices after entrywise logarithms and proves a size law for sparse random permutation families.
+7. [Collisions of independent factors](Incidences.md) treats partial coverage and arbitrary bounded fixed demands.
+8. [Design polynomials](Designs.md) applies the collision theorem to rectangular permanents, all fixed positive matching densities, regular spanning templates, partial Latin squares and simple designs of every fixed index.
+9. [Permutation lists](Lists.md) determines the leading exponential rates for simultaneous and pointwise randomized approximation in the weighted list model.
+
 ## Context and scope
 
 The exact monotone model goes back to work including [Jerrum and Snir](https://snir.cs.illinois.edu/listed/J7.pdf). The target here is multiplicative approximation on strictly positive inputs, so forbidden monomials can carry nonzero mass. The Hamilton path application takes motivation from [Brukhman's directed path theorem](https://arxiv.org/abs/2612.09406) and uses the counting theorem of [Ferber, Krivelevich and Sudakov](https://arxiv.org/abs/1212.4667). The proofs of the approximation principle and its sharp size law do not depend on a directed path theorem.
