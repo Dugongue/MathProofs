@@ -10192,3 +10192,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- atlas-extensions-four-methods:start -->
 - [Four Universal Engine methods for Atlas 407, 429, 479 and 487](AtlasExtensions/README.md) — Neighborhood multiplicities in edge reconstruction, six-cover counts, graceful forest completion and a simultaneous sieve for planar orders. Partial results with executable tests.
 <!-- atlas-extensions-four-methods:end -->
+
+
+<!-- atlas-four-methods-368-420-442-492:start -->
+- [Universal Engine proofs on evasiveness, total coloring, graph packing and Lee codes](AtlasFourMethods/README.md) — Four partial results with an eight-method portfolio, supporting proofs and reproducible finite checks.
+<!-- atlas-four-methods-368-420-442-492:end -->
