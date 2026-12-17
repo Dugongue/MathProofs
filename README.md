@@ -10399,3 +10399,10 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 
 [Proofs](TensorOrbitMeans/OrbitMeans.md) transfer deterministic mean listing bounds from uniform tensors to uniform isomorphism classes, control growing stabilizer moments and give the first correction to the orbit count. The half-exponent application assumes the stated record estimates. Informal proofs.
 <!-- tensor-orbit-means:end -->
+
+
+<!-- tensor-low-rank-slices:start -->
+### Tensor isomorphism from low-rank slice subspaces
+
+[Proofs](TensorLowRankSlices/LowRankSlices.md) give deterministic worst-case decision and witness bounds for a recognizable class of three-tensors over odd finite fields. The algorithm recovers the subspaces and reduces the remaining constraints to simultaneous alternating-form isometry. The unrestricted exponent remains open to improvement. Informal proofs.
+<!-- tensor-low-rank-slices:end -->
