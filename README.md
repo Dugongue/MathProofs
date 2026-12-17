@@ -10392,3 +10392,10 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- exact-query-complexity-ii:start -->
 [Query complexity over F_2: rank, forms and invariant properties](ExactQueryComplexityII/) — 59 written results continuing ExactQueryComplexity: deg_2 [rank <= r] = max(m,n)(min(m,n) - r) for all sizes via a parity count of flag chains; character sums of symmetric matrices of given rank against any quadratic form; full degree and evasiveness of functions of the rank; NP-hardness of every query measure for quadratic polynomials and D = C = bs for forests; C <= deg_2·bs; every invariant property of 2 x 2 x n tensors is evasive. Not independently audited; formulas compared with exhaustive enumeration on small sizes.
 <!-- exact-query-complexity-ii:end -->
+
+
+<!-- tensor-orbit-means:start -->
+### Mean tensor isomorphism under uniform sampling of orbits
+
+[Proofs](TensorOrbitMeans/OrbitMeans.md) transfer deterministic mean listing bounds from uniform tensors to uniform isomorphism classes, control growing stabilizer moments and give the first correction to the orbit count. The half-exponent application assumes the stated record estimates. Informal proofs.
+<!-- tensor-orbit-means:end -->
