@@ -10257,3 +10257,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- positive-random-formulas:start -->
 - [Randomness and one division in positive arithmetic](PositiveRandomFormulas/README.md). Written proofs for permanents, hafnians, partial matchings and directed orders on bounded positive weights, including a nonuniform single-division approximation and a near-quadratic formula bound on a smaller interval.
 <!-- positive-random-formulas:end -->
+
+
+<!-- rank-one-geometry-and-invariants:start -->
+- [Rank-one geometry and translation invariance](RankOneGeometryAndInvariants/README.md). Informal proofs on Segre rulings, linear measurements of minors and specialization of invariants.
+<!-- rank-one-geometry-and-invariants:end -->
