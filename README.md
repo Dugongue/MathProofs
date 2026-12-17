@@ -10297,3 +10297,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- DirectExposureAndTwoPointInterpolation:start -->
 - [Direct exposure and two-point interpolation](DirectExposureAndTwoPointInterpolation/) — A universal pencil on rank and entropy bases, undecidable interpolation into a fixed smooth hypersurface, direct-sum bounds for tensors and sharp convergence laws for graph and rank optimization.
 <!-- DirectExposureAndTwoPointInterpolation:end -->
+
+
+<!-- UniversalIndexCodingAndImageMembership:start -->
+- [Universal index coding and image membership](UniversalIndexCodingAndImageMembership/) — Arbitrary convex sets of projected optimal rates, undecidable image membership on a smooth hypersurface, graph domination exponents and arithmetic tensor additivity.
+<!-- UniversalIndexCodingAndImageMembership:end -->
