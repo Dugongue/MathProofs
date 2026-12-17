@@ -10322,3 +10322,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- quadratic-mixed-colors:start -->
 [Mixed colors for a bounded quadratic equation](QuadraticMixedColors/README.md) — A spectral bound for randomized communication, rectangle and support-rank bounds, and conditional amplification along arithmetic rays. P versus NP remains open.
 <!-- quadratic-mixed-colors:end -->
+
+
+<!-- arithmetic-engine-collisions:start -->
+[What the Universal Engine can preserve about P versus NP](ArithmeticEngineCollisions/README.md) — Verifier matrices, matching and tensor identities, pointwise coverage and adaptive price bounds. Includes a Symbolic Portfolios replay. The unrestricted separation remains open.
+<!-- arithmetic-engine-collisions:end -->
