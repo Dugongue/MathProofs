@@ -10327,3 +10327,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- arithmetic-engine-collisions:start -->
 [What the Universal Engine can preserve about P versus NP](ArithmeticEngineCollisions/README.md) — Verifier matrices, matching and tensor identities, pointwise coverage and adaptive price bounds. Includes a Symbolic Portfolios replay. The unrestricted separation remains open.
 <!-- arithmetic-engine-collisions:end -->
+
+
+<!-- guarded-multiplication-hierarchy:start -->
+[Guarded multiplication beyond the full-totality threshold](GuardedMultiplicationHierarchy/README.md) — A relative implication criterion for arbitrary nonuniform length guards, a hierarchy below full multiplication, and adaptive parity lower bounds. Includes finite checks.
+<!-- guarded-multiplication-hierarchy:end -->
