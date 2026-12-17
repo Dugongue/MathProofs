@@ -10207,3 +10207,8 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 <!-- spectral-geometry-and-decisions:start -->
 - [Spectral geometry and computation](SpectralGeometryAndDecisions/README.md) gives written proofs on single heat values, regular covers, and prescribed joint Weyl remainders of Jordan drums. Applications to four-sphere recognition and projective curve orbits specify their recent preprint inputs.
 <!-- spectral-geometry-and-decisions:end -->
+
+
+<!-- entropy-rank-and-matching:start -->
+- [Entropy inequalities, rank gaps, matching and fair division](EntropyRankAndMatching/README.md) presents proposed proofs on quantum entropy validity, minimum rank over arbitrary fields, exact matching at the half-degree threshold and additive EFX with replicated goods.
+<!-- entropy-rank-and-matching:end -->
