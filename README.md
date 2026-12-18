@@ -10881,3 +10881,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- schur-sampling-transition-20261218:start -->
 [The weak Schur sampling transition for random pure states](SchurSamplingTransitionForRandomPureStates/) — for n copies of a Haar-random pure state on C^d⊗C^D with weak Schur sampling on the first factor, d → ∞, D = o(d³) and n/D → τ, the total variation distance from the maximally mixed outcome law tends to 2Φ(τ/(2√2)) − 1, with a lognormal likelihood ratio N(−τ²/4, τ²/2) driven by the content sum, the same shape as Nwabuisi's Thm 6.5 (hexagon:2612.02414v2). Tripartite threshold n ≍ d² per local diagram; fixed d gives 1 − TV ≤ C(log n/n)^{(d²−1)/2}; a CLT for Schur–Weyl measure at every d(n). Also KL(Kronecker law ‖ Pl^{⊗k}) = (2^{k−3}+o(1))n^{−2(k−2)}, KL/χ² limits along Nwabuisi Thm 6.5, and for balanced self-conjugate λ, n·TV(P_{λ,μ}, Pl) ⇒ |β||G|/√(2π) (E → 1/π for squares, 1/(2π) for staircases). Informal, for review.
 <!-- schur-sampling-transition-20261218:end -->
+
+
+<!-- tensor-asymptotic-field-invariant:start -->
+[Asymptotic restriction of tensors is field-invariant](TensorAsymptoticRestrictionIsFieldInvariant/) — T ≲ S over K iff over any extension L, so asymptotic rank/subrank and the extremes of Strassen's spectrum agree over Q, Q_v, Q̄, C (Hasse principle automatic); yet for field multiplication μ_L of degree d with Galois group G, R_K(μ_L^{⊠m}) = 2d^m − |G|^{-1}Σ fix(g)^m versus d^m over K̄, ratio → 2 − 1/|G|. Lind–Reichardt Hasse defect never compounds (R̃_Q ≤ 8). Informal, not independently audited.
+<!-- tensor-asymptotic-field-invariant:end -->
