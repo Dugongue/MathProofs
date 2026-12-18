@@ -25,16 +25,17 @@ Call S ⊆ Z *primitive* if no integer a with |a| ≥ 2 satisfies aS ⊆ S.
 
 Proof. For a ∈ D(N, N) and s ∈ D(M, N), composing realizes as. So aD(M, N) ⊆ D(M, N), and primitivity forces |a| ≤ 1. The same holds for D(M, M) by precomposition. Weak flexibility is the definition, since D(M, N) itself is infinite. ∎
 
-So the conjecture that every c.e. set containing 0 is a degree set needs inflexible but weakly flexible targets. Such targets exist with nontrivial fundamental group: T³ # T³ is inflexible, yet some source maps to it with infinitely many degrees (Derbez–Sun–Wang, arXiv 1010.1638). Crowley and Löh (arXiv 1103.4139) note that no simply connected strongly inflexible manifold is known.
+So the conjecture that every c.e. set containing 0 is a degree set needs inflexible but weakly flexible targets. Such targets exist with nontrivial fundamental group: T³ # T³ is inflexible, yet some source maps to it with infinitely many degrees (Derbez–Sun–Wang, arXiv 1010.1638). Crowley and Löh (arXiv 1103.4139) noted that no simply connected strongly inflexible manifold was known. That is now settled: every simply connected manifold whose minimal model is rationally inflexible is strongly inflexible (SimplyConnectedStronglyInflexibleManifolds). So a simply connected inflexible but weakly flexible target must have a minimal model that is not rationally inflexible.
 
 ## 3. Conditional reduction
 
 Suppose there are simply connected closed n-manifolds Y′ and N, and 2-spheres S²_0, S²_1 ⊂ Y′, such that:
+0. the minimal model of N is not rationally inflexible (some weight detects its fundamental class). This is necessary: condition 3 makes D(Y′, N) infinite, which is impossible for a rationally inflexible model (SimplyConnectedStronglyInflexibleManifolds);
 1. N is inflexible, and its top class is a product of classes of degree at most n − 5;
 2. every map Y′ → N of nonzero degree has degree ±1 on S²_0 and degree t on S²_1, and total degree ±t;
 3. every pair (±1, t) is realized, and the relevant homotopy of N is detected in degrees at most n − 5.
 
-Then the construction of MappingDegreeSets, with the cells attached along S²_0 ∨ S²_1 ∨ ⋁S², realizes every computably enumerable set S = −S containing 0. The unit turns the homogeneous quadratic system into an arbitrary inhomogeneous one. The existence of such a pair is not shown.
+Then the construction of MappingDegreeSets, with the cells attached along S²_0 ∨ S²_1 ∨ ⋁S², realizes every computably enumerable set S = −S containing 0. The unit turns the homogeneous quadratic system into an arbitrary inhomogeneous one. The existence of such a pair is not shown. By condition 0 the only known candidates for N are the inflexible manifolds of $SC whose model is not rationally inflexible (the 729-dimensional example), and whether those are strongly inflexible is open. The reduction is in any case superseded for symmetric sets: EveryComputablyEnumerableSetContainingZeroIsAMappingDegreeSet realises every c.e. set containing 0 with an aspherical target.
 
 ## 4. Lemma AP and the connected-sum route
 

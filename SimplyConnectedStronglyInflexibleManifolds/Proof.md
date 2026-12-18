@@ -6,6 +6,8 @@ A closed connected oriented $n$-manifold $T$ is **strongly inflexible** if for e
 
 The theorem contradicts [Costoya, Muñoz and Viruel, Conjecture 1.1 and the corresponding cases of Theorems 5.2 and 5.4](https://arxiv.org/pdf/2101.01961). We give independently checkable differential identities for both examples and identify a sign issue in their computation. It gives a negative answer to the finite version of Gromov's vanishing question as formulated in [Crowley and Löh, §7](https://loeh.app.uni-regensburg.de/preprints/funcseminorms.pdf).
 
+**Update 2026-12-17.** This note is superseded by the paper "Simply connected strongly inflexible manifolds" (D. Ganz). The paper locates the error in Costoya–Muñoz–Viruel: a Leibniz sign in ∂(αβ) for α, β odd, made while checking hypothesis (3) of their Theorem 4.7. The false results are Theorem B, Theorems 5.2, 5.4, 6.4, Conjecture 1.1 and Corollaries 7.2, 7.4, 7.7; Theorem A, Theorem 4.7 and Propositions 7.1, 7.3, 7.5, 7.6 stand. Every simply connected manifold with rationally inflexible minimal model is strongly inflexible, and such manifolds exist in every even dimension ≥ 36 and every dimension ≥ 106.
+
 The issue for the degree-set realization problem in [Ganz, §10.5](https://hexagonmath.org/pdf/2612.00860v1) is that a target can impose a uniform restriction even when its fundamental group is trivial. Here all possible pullbacks of its rational orientation class to any one finite complex form a finite set. The mechanism is differentiation of a polynomial family of maps on cochains.
 
 ## 1. Detecting finite sets of pullbacks
