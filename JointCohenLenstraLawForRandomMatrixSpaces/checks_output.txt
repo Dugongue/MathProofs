@@ -1,0 +1,38 @@
+P1 1x2x2: mean 0.7187500000 formula 0.7187500000 | var 0.008789062500 formula 0.008789062500
+P1 2x2x2: mean 0.5781250000 formula 0.5781250000 | var 0.006591796875 formula 0.006591796875
+P1 2x2x3: mean 0.5078125000 formula 0.5078125000 | var 0.003845214844 formula 0.003845214844
+P2 k=2 n=14 trials=40000  P(corank0)=0.2884 (limit 0.2888) P(corank1)=0.5767 (limit 0.5776)
+   #singular=0  empirical 0.0250  binomial limit 0.0241
+   #singular=1  empirical 0.1767  binomial limit 0.1779
+   #singular=2  empirical 0.4371  binomial limit 0.4382
+   #singular=3  empirical 0.3613  binomial limit 0.3597
+P2 k=3 n=14 trials=20000  P(corank0)=0.2887 (limit 0.2888) P(corank1)=0.5778 (limit 0.5776)
+   #singular=0  empirical 0.0001  binomial limit 0.0002
+   #singular=1  empirical 0.0027  binomial limit 0.0029
+   #singular=2  empirical 0.0205  binomial limit 0.0213
+   #singular=3  empirical 0.0874  binomial limit 0.0876
+   #singular=4  empirical 0.2195  binomial limit 0.2157
+   #singular=5  empirical 0.3161  binomial limit 0.3187
+   #singular=6  empirical 0.2610  binomial limit 0.2616
+   #singular=7  empirical 0.0926  binomial limit 0.0920
+P3 a=8 b=8 c=14 trials=4000 mean N 4.0265 exact mean 3.9688
+   N=0 empirical 0.0175 Poisson(exact mean) 0.0189
+   N=1 empirical 0.0683 Poisson(exact mean) 0.0750
+   N=2 empirical 0.1470 Poisson(exact mean) 0.1488
+   N=3 empirical 0.1875 Poisson(exact mean) 0.1969
+   N=4 empirical 0.2047 Poisson(exact mean) 0.1953
+   N=5 empirical 0.1583 Poisson(exact mean) 0.1551
+P3 a=8 b=8 c=15 trials=4000 mean N 1.9972 exact mean 1.9844
+   N=0 empirical 0.1383 Poisson(exact mean) 0.1375
+   N=1 empirical 0.2755 Poisson(exact mean) 0.2728
+   N=2 empirical 0.2670 Poisson(exact mean) 0.2707
+   N=3 empirical 0.1765 Poisson(exact mean) 0.1790
+   N=4 empirical 0.0845 Poisson(exact mean) 0.0888
+   N=5 empirical 0.0395 Poisson(exact mean) 0.0352
+P3 a=8 b=8 c=16 trials=4000 mean N 1.0305 exact mean 0.9922
+   N=0 empirical 0.3575 Poisson(exact mean) 0.3708
+   N=1 empirical 0.3675 Poisson(exact mean) 0.3679
+   N=2 empirical 0.1875 Poisson(exact mean) 0.1825
+   N=3 empirical 0.0673 Poisson(exact mean) 0.0604
+   N=4 empirical 0.0155 Poisson(exact mean) 0.0150
+   N=5 empirical 0.0043 Poisson(exact mean) 0.0030
