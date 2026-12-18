@@ -10891,3 +10891,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- birational-general-type-decidable:start -->
 [Birational equivalence with a variety of general type is decidable](BirationalEquivalenceWithGeneralTypeIsDecidable/) — over number fields and Q̄, an algorithm halting exactly when X is of general type decides X ~bir Y for arbitrary Y (pluricanonical maps only, no MMP); derived equivalence with canonically polarized varieties, Q̄-surfaces of general type and Fano varieties is decidable; birational and derived equivalence of curves over a number field are each Turing-equivalent to rational points on genus-one curves (decidable if Ш is finite), and n-folds are at least as hard. Undecidability over Q stays OPEN. Informal, not independently audited.
 <!-- birational-general-type-decidable:end -->
+
+
+<!-- plane-orbit-reachability:start -->
+[Multiple reachability for non-diagonalizable linear maps: the plane and dimension nine](NonDiagonalizablePlaneOrbitReachability/) — for Dave Goel (Hexagon 2612.00955, Question 8.1(4)): infinite reachability decidable for all 2×2 rational matrices; at eigenvalue ±1 two-visit reachability is equivalent to integer points in planar semialgebraic sets (so as hard as two-unknown H10); multiple reachability undecidable in dimension 9 (was 10). Case |λ| ∉ {0,1} open. Not independently audited.
+<!-- plane-orbit-reachability:end -->
