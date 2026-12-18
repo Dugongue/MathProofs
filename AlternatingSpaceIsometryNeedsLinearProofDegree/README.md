@@ -226,8 +226,11 @@ Minimal refutation degree $R(\mathrm{ontoFPHP}^{n+\delta}_n)$:
 | 2 | 12 | | | 3 | 4 | 4 | | |
 | 2 | 8 | | 2 | 3 | 4 | 4 | 4 | 5 |
 | 2 | 16 | | | 3 | 4 | 4 | $>3$ | |
-| 3 | 9 | | | 3 | 3 | 4 | 5 | |
+| 3 | 9 | | | 3 | 3 | 4 | 5 | $>5$ |
+| 3 | 18 | | | | 3 | 4 | | |
+| 3 | 27 | | | 3 | 3 | $>3$ | | |
 | 3 | 3 | | 3 | 3 | 3 | | | |
+| 3 | 6 | | | | 3 | | | |
 
 All entries agree with Theorem 1. In characteristic 2, $R$ depends on $\delta$ only through $v_2(\delta)$ in every case tested. The entries $(p,\delta,n)=(3,9,4)$, $(2,8,5)$ and $(2,8,6)$ show that $R<\min(p^a,n)$ is possible: the upper bound of Theorem 1 is not always attained. The entry $(2,8,7)$ shows $R=5>p^{a-1}=4$, so the degree does keep growing with $a$.
 
