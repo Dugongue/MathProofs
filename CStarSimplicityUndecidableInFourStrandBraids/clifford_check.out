@@ -1,0 +1,25 @@
+n=  3 p=1.00  LHS/RHS=0.95755   limit=0.79788
+n=  3 p=1.50  LHS/RHS=0.97881   limit=0.91495
+n=  3 p=1.90  LHS/RHS=0.99776   limit=0.98577
+n=  3 p=3.00  LHS/RHS=1.02152   limit=1.06385
+n=  3 p=5.00  LHS/RHS=0.94738   limit=0.85108
+n=  5 p=1.00  LHS/RHS=0.92970   limit=0.79788
+n=  5 p=1.50  LHS/RHS=0.96186   limit=0.91495
+n=  5 p=1.90  LHS/RHS=0.99355   limit=0.98577
+n=  5 p=3.00  LHS/RHS=1.03430   limit=1.06385
+n=  5 p=5.00  LHS/RHS=0.90530   limit=0.85108
+n= 10 p=1.00  LHS/RHS=0.89691   limit=0.79788
+n= 10 p=1.50  LHS/RHS=0.94716   limit=0.91495
+n= 10 p=1.90  LHS/RHS=0.98901   limit=0.98577
+n= 10 p=3.00  LHS/RHS=1.04583   limit=1.06385
+n= 10 p=5.00  LHS/RHS=0.87440   limit=0.85108
+n= 40 p=1.00  LHS/RHS=0.85032   limit=0.79788
+n= 40 p=1.50  LHS/RHS=0.92916   limit=0.91495
+n= 40 p=1.90  LHS/RHS=0.98756   limit=0.98577
+n= 40 p=3.00  LHS/RHS=1.05809   limit=1.06385
+n= 40 p=5.00  LHS/RHS=0.85447   limit=0.85108
+n=200 p=1.00  LHS/RHS=0.82388   limit=0.79788
+n=200 p=1.50  LHS/RHS=0.91849   limit=0.91495
+n=200 p=1.90  LHS/RHS=0.98638   limit=0.98577
+n=200 p=3.00  LHS/RHS=1.06187   limit=1.06385
+n=200 p=5.00  LHS/RHS=0.84803   limit=0.85108

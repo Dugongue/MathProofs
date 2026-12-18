@@ -1,0 +1,8 @@
+general  p=1.000  ratio Q=24: 0.962635   Q=200: 0.962614
+general  p=1.500  ratio Q=24: 0.990544   Q=200: 0.990549
+general  p=1.900  ratio Q=24: 0.997233   Q=200: 0.997232
+general  p=3.000  ratio Q=24: 0.994572   Q=200: 0.994572
+diagonal p=1.000  ratio Q=24: 1.000000   Q=200: 1.000053
+diagonal p=1.500  ratio Q=24: 1.000006   Q=200: 1.000005
+diagonal p=1.900  ratio Q=24: 1.000002   Q=200: 1.000002
+diagonal p=3.000  ratio Q=24: 0.999952   Q=200: 0.999952
