@@ -10861,3 +10861,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- gaussian-mixture-threshold:start -->
 [When do s+1 positive Gaussian components suffice? Real third-moment mixtures](GaussianMixtureMomentThreshold/) — answers Peter Graham (Hexagon 2612.00466, Thm 3: s+1 or s+2 components): s+1 suffices exactly below a scale threshold λ*; for slice rank one λ* = ∞ iff the real zero set of T is a hyperplane; λ*(I,xyz) = 6, λ*(I,xy²) = 3√3; three components are necessary in two variables. Not independently audited.
 <!-- gaussian-mixture-threshold:end -->
+
+
+<!-- cartographic-dim-five:start -->
+[Dimension five in Grothendieck's cartographic recognition problem](CartographicRecognitionInDimensionFive/) — for F. Alderliefste (Hexagon 2612.00478; decidable n ≤ 4, undecidable n ≥ 6): dimension-5 recognition is many-one equivalent to simple connectivity of polyhedral homology 4-spheres and at least as hard as S⁴-recognition and balanced-perfect-presentation triviality. Decidability in dimension 5 remains open. Not independently audited.
+<!-- cartographic-dim-five:end -->
