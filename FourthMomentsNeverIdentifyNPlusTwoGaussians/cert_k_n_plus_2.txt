@@ -1,0 +1,5 @@
+n=11 k=13 params(unnormalized)=k*m=1014 ambient=1365 rank=1014 expected_min=1014 graham_pred=1014
+n=12 k=14 params(unnormalized)=k*m=1274 ambient=1820 rank=1274 expected_min=1274 graham_pred=1274
+n=13 k=15 params(unnormalized)=k*m=1575 ambient=2380 rank=1575 expected_min=1575 graham_pred=1575
+n=14 k=16 params(unnormalized)=k*m=1920 ambient=3060 rank=1920 expected_min=1920 graham_pred=1920
+n=15 k=17 params(unnormalized)=k*m=2312 ambient=3876 rank=2312 expected_min=2312 graham_pred=2312

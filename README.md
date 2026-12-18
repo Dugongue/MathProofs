@@ -10657,3 +10657,8 @@ The input tests are conditional. The unrestricted special-linear to ordinary dec
 <!-- existential-beatty-arithmetic-np-complete:start -->
 [Existential Beatty arithmetic is NP-complete](ExistentialBeattyArithmeticIsNPComplete/) — for every real number field K the existential theory of (R,<,+,0,1,Z,(x↦λx)_{λ∈K}) is NP-complete, and so is that of (Z,+,<,0,1,⌊α_1·⌋,…,⌊α_k·⌋) for any fixed real algebraic α_i, independent irrationals included (previously exponential time for quadratic α, fixed dimension otherwise); for one α it is decidable iff α is computable. Conversely, any h: Z→Z within bounded distance of a polynomial of degree ≥ 2 (e.g. ⌊αn²⌋) positive-existentially defines multiplication, giving an NP-complete / Σ₁-complete degree dichotomy for ⌊p(n)⌋. Key tool: a Kronecker cone lemma. Informal, for review.
 <!-- existential-beatty-arithmetic-np-complete:end -->
+
+
+<!-- fourth-moments-never-identify-n-plus-two-gaussians:start -->
+[Moments through degree four never identify n+2 Gaussians](FourthMomentsNeverIdentifyNPlusTwoGaussians/) — an explicit covariance reflection Σ_j ↦ Σ_j − (2/τ) f_j Π preserves all moments of order ≤ 4 together with weights and means, so for every n and k ≥ n+2 a generic mixture of k Gaussians in R^n is not identified by its moments through degree 4 (settling the inhomogeneous degree-4 case of Blomenhofer, arXiv 2307.03850, Question 1.1 for k ≥ n+2). With the repository note on fourth-moment Gaussian mixtures: n − √(6n) + O(1) ≤ k₄(n) ≤ n+1. At k = n+2 the generic fibre is finite of even size (proved for 7 ≤ n ≤ 15 by exact Jacobian certificates and n ≥ 944 via Graham, arXiv 2612.00466 companion). Informal, for review.
+<!-- fourth-moments-never-identify-n-plus-two-gaussians:end -->
