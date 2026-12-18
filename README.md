@@ -10886,3 +10886,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- tensor-asymptotic-field-invariant:start -->
 [Asymptotic restriction of tensors is field-invariant](TensorAsymptoticRestrictionIsFieldInvariant/) — T ≲ S over K iff over any extension L, so asymptotic rank/subrank and the extremes of Strassen's spectrum agree over Q, Q_v, Q̄, C (Hasse principle automatic); yet for field multiplication μ_L of degree d with Galois group G, R_K(μ_L^{⊠m}) = 2d^m − |G|^{-1}Σ fix(g)^m versus d^m over K̄, ratio → 2 − 1/|G|. Lind–Reichardt Hasse defect never compounds (R̃_Q ≤ 8). Informal, not independently audited.
 <!-- tensor-asymptotic-field-invariant:end -->
+
+
+<!-- birational-general-type-decidable:start -->
+[Birational equivalence with a variety of general type is decidable](BirationalEquivalenceWithGeneralTypeIsDecidable/) — over number fields and Q̄, an algorithm halting exactly when X is of general type decides X ~bir Y for arbitrary Y (pluricanonical maps only, no MMP); derived equivalence with canonically polarized varieties, Q̄-surfaces of general type and Fano varieties is decidable; birational and derived equivalence of curves over a number field are each Turing-equivalent to rational points on genus-one curves (decidable if Ш is finite), and n-folds are at least as hard. Undecidability over Q stays OPEN. Informal, not independently audited.
+<!-- birational-general-type-decidable:end -->
