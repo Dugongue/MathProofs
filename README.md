@@ -10592,3 +10592,8 @@ The input tests are conditional. The unrestricted special-linear to ordinary dec
 <!-- unlink-closures-of-braid-monoids:start -->
 [Which braid monoids contain an unlink closure](UnlinkClosuresOfBraidMonoids/) — given finitely many n-strand braids, whether some nonempty product closes to the n-component unlink is decidable for n ≤ 3 and c.e.-complete for every n ≥ 4, already for pure generators (rigidity lemma: an n-braid closes to the n-component unlink only if it is trivial; hardness via the four-strand identity theorem, conditional on Kazachkov arXiv 2611.37215). For 3-braids the realisation question is decidable for every target link, uniformly for the unknot. The unknot at four strands stays open. Informal, for review.
 <!-- unlink-closures-of-braid-monoids:end -->
+
+
+<!-- fixed-format-rational-tensor-rank-undecidable-20261218:start -->
+[Fixed-format rational tensor rank is undecidable](FixedFormatRationalTensorRankIsUndecidable/) — in one fixed format, "rank ≤ r" for a one-parameter polynomial family of tensors is Σ⁰₁-complete over Q, Z and every ring of integers O_K; so is Waring rank with coefficients of rational cubic forms in a fixed number of variables (Q cases use Bhargava–Burungale; structural idea from Shitov). Contrast: tensor isomorphism over Q and Z is decidable in every format (over Q due to Sarkisyan 1982, closing Grochow–Qiao Part I Remark 3.4), so isomorphism witnesses have computably bounded height while rank and restriction witnesses do not. Informal, for review.
+<!-- fixed-format-rational-tensor-rank-undecidable-20261218:end -->
