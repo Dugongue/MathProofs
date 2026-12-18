@@ -1,0 +1,23 @@
+# ProofAtlas second round: Artin–Tits word problem, one-relation monoids, shifts of finite type, cap sets
+
+These four problems come from the ProofAtlas top 500 (edition v36, status-6-neon-1, https://www.proofatlas.ai/open-problems/). They were chosen to follow up recent work in this repository on braid and Artin groups (`CStarSimplicityUndecidableInFourStrandBraids`, `UnlinkClosuresOfBraidMonoids`, `ArtinSubgroupMembershipIsDecidableExactlyForCoherentGroups`), on matrix and tensor decision problems (`ConstantDegreeRefutationsForMatrixConjugacyAndCongruence`, `FixedFormatRationalTensorRankIsUndecidable`, and the earlier strong shift equivalence packages), and on tensor ranks over finite fields (`AnalyticRankOverFTwoIsSharpPHardAndPartitionRankIsNPHard`, `GeometricRankIsNPHard`).
+
+**Status: none of the four problems is solved.** Each note proves a new infinite case or a sharp obstruction. All proofs are written by hand and have not been independently audited. The C++ programs are sanity checks and searches only. Each program's file name starts with a prefix naming its note: `artin_`, `monoid_`, `sse_` or `capset_`.
+
+| ProofAtlas | Problem | Main new result | Note |
+|---|---|---|---|
+| #409 | Word problem for all Artin–Tits groups | A combination theorem: a non-positively curved triangle of groups with trivial face group, where Σ 1/girth ≤ 1/2, has a solvable word problem whenever its vertex groups have a solvable word problem and decidable bounded product membership. Corollary: the rank-4 tripod Artin groups with arm labels (3, 3, m), m ≥ 6, have a solvable word problem. These lie outside every previously solved class: spherical, affine, FC, 2-dimensional, 3-free, cyclic, sufficiently large and locally reducible. The proof needs a new girth-6 coset-graph lemma and product-membership decidability in B₄ | [ArtinTripodsWordProblem.md](ArtinTripodsWordProblem.md) |
+| #262 | Word problem for one-relation monoids | Cascade theorem: explicit finite complete rewriting systems for every left cycle-free one-relation monoid whose longer side has exactly one self-overlap, under explicit word conditions. It gives new infinite families in the hard forms bUa = a and bUa = aVa: ba(b²a²)^k bⁿa = a and ba(b²a²)^k ba = a^j. These are checked against every published criterion we know (Adian, Lallement, Watier, Oganesian, Jackson, Nyberg-Brodda, Cain–Maltcev, Cirpons–Mitchell–Smith) | [OneRelationMonoidCascadeTheorem.md](OneRelationMonoidCascadeTheorem.md) |
+| #383 | Conjugacy of shifts of finite type | For nonnegative 2×2 matrices with −2·tr − 2 ≤ det < 0 and det ≠ −2·tr − 1, similarity over ℤ implies strong shift equivalence over ℤ₊, with intermediate size ≤ 3. This removes Choe–Shin's "|det| not prime" hypothesis. Consequence: for prime |det| ≤ 2·tr, strong shift equivalence of 2×2 matrices is GL₂(ℤ)-similarity, which is decidable. The line det = −2·tr − 1 reduces to one family, which is covered by Jeandel's computer-assisted theorem (arXiv 2609.03567) | [StrongShiftEquivalenceTwoByTwoPrimeDeterminant.md](StrongShiftEquivalenceTwoByTwoPrimeDeterminant.md) |
+| #385 | Exact growth constant of cap sets | Barrier: the asymptotic (2,1)-symmetric subrank of the cap-set tensor is exactly the Ellenberg–Gijswijt constant 2.7551…. So no method that is monotone under (A, A, C) restrictions can prove c < 2.7551; an improvement must use all three legs being equal. Also: characteristic-3 failure of a symmetric-subrank comparison (Christandl–Fawzi–Ta–Zuiddam, k = 3), and the group-algebra form of the tensor | [CapSetPartialSymmetryBarrier.md](CapSetPartialSymmetryBarrier.md) |
+
+## Open questions (selected)
+
+- The tripods (3, p, m) with p even: the curvature condition holds, and only bounded product membership in A(2,3,p) is missing. Davidson's conjecture on Pride groups.
+- One-overlap relators outside the cascade hypotheses, such as baababa = a; relators with several self-overlaps.
+- Strong shift equivalence for 2×2 matrices with prime |det| > 2·tr + 2; a hand proof of the det = −2·tr − 1 family.
+- Does the fully symmetric subrank of the cap-set tensor equal r(n) for all n? The current lower-bound record is 2.2304 (Lu, arXiv 2611.30110v2).
+
+## Credits
+
+These results build on Godelle–Paris, van der Lek, Appel–Schupp, Gray–Nyberg-Brodda, Huang (K(π,1) for these tripods, arXiv 2602.17982), Stallings and Bridson–Haefliger; Adian, Guba, Nyberg-Brodda and the other monoid criteria cited; Williams, Baker, Choe–Shin, Jeandel and Grunewald; and Ellenberg–Gijswijt, Tao, Kleinberg–Sawin–Speyer, Norin, Pebody, Blasiak et al. and Christandl–Fawzi–Ta–Zuiddam. Each note cites them in full.
