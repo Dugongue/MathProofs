@@ -10856,3 +10856,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- sparse-kronecker-not-sharpp-hard-20261218:start -->
 [Sparse Kronecker families are not #P-hard unless P^{#P} = MA](SparseKroneckerFamiliesAreNotSharpPHard/) — a barrier for proving #P-hardness of Kronecker coefficients on Nwabuisi's density-one family (hexagon:2612.02414v2). Any family with polynomially many triples per size (squares (m^m)³, all rectangle triples including the Vieta family, stretching families, O(log n)-bit families) has g·1_F ∈ FP/poly, so its #P-hardness would give P^{#P} = MA and PH = MA. Hence any hardness proof on the density-one cube must use super-polynomially many triples per size, unlike every known construction (hexagon:2612.02507). Also reduces the root-in-law sampler question to two missing ingredients. Barrier only: root selection, hardness on the density-one family and the sampler remain open. Informal, for review.
 <!-- sparse-kronecker-not-sharpp-hard-20261218:end -->
+
+
+<!-- gaussian-mixture-threshold:start -->
+[When do s+1 positive Gaussian components suffice? Real third-moment mixtures](GaussianMixtureMomentThreshold/) — answers Peter Graham (Hexagon 2612.00466, Thm 3: s+1 or s+2 components): s+1 suffices exactly below a scale threshold λ*; for slice rank one λ* = ∞ iff the real zero set of T is a hyperplane; λ*(I,xyz) = 6, λ*(I,xy²) = 3√3; three components are necessary in two variables. Not independently audited.
+<!-- gaussian-mixture-threshold:end -->
