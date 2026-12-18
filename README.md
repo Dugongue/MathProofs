@@ -10714,3 +10714,8 @@ Four new theorems, each combining a Universal Engine method with a December top-
 <!-- arxiv-crossover-dec2026-iii:start -->
 [Crossover theorems with new arXiv preprints III, December 2026](ArxivCrossoverTheoremsDecemberIII/): four notes. (1) C*-simplicity, unique trace, trivial amenable radical and ICC are exactly Π⁰₁-complete for finitely generated subgroups of B_n, n ≥ 4, and decidable for n ≤ 3. Isomorphism of group von Neumann algebras is Π⁰₁-hard. (2) K₀(Var_k) contains Z[X₁..X_m]/(X_i²) for every field of characteristic 0 and every m, so it has nilpotents of every order. (3) A structure tensor has minimal cactus rank iff its algebra is Gorenstein, the cactus analogue of Bläser–Lysikov. (4) Flat-direction monotile constructions require odd prime dimension, and n ≡ 3 mod 4 for the required involution; this includes a list of gaps in arXiv 2612.27578. Informal and not audited.
 <!-- arxiv-crossover-dec2026-iii:end -->
+
+
+<!-- randomness-does-not-help-parity-trees-singularity:start -->
+[Randomness does not help parity trees for matrix singularity](RandomnessDoesNotHelpParityTreesForSingularity/) — every zero-error randomized (or nondeterministic) parity decision tree for singularity of an n×n matrix over F_2 makes at least n(n+1)/2 parity queries on every nonsingular input, so zero-error randomized, certificate and deterministic parity complexity all equal n(n+1)/2 (via the Quinlan / de Seguins Pazzis bound on affine spaces of nonsingular matrices). Bounded-error: Θ(n²) via Sun–Wang. Digraph F-freeness is Θ(n²) in every query model (folklore method). Corrects a remark in ExactQueryComplexityIII. Informal, for review.
+<!-- randomness-does-not-help-parity-trees-singularity:end -->
