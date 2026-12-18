@@ -1,0 +1,231 @@
+class1 AND-type q=0.25 rho=(0.5757,0.1743,0.2500)
+   s=0.000e+00 beta=0.000000 disagreement=0.000000 maxresid=1.1e-16
+   s=6.104e-05 beta=0.000094 disagreement=0.000309 maxresid=2.8e-17
+   s=1.221e-04 beta=0.000187 disagreement=0.000618 maxresid=1.1e-16
+   s=2.441e-04 beta=0.000374 disagreement=0.001236 maxresid=1.1e-16
+   s=4.883e-04 beta=0.000746 disagreement=0.002469 maxresid=2.2e-16
+   s=9.766e-04 beta=0.001485 disagreement=0.004923 maxresid=1.1e-16
+   s=1.953e-03 beta=0.002941 disagreement=0.009789 maxresid=2.2e-16
+   s=3.906e-03 beta=0.005774 disagreement=0.019361 maxresid=1.1e-16
+   s=7.812e-03 beta=0.011141 disagreement=0.037907 maxresid=1.1e-16
+   s=1.562e-02 beta=0.020840 disagreement=0.072930 maxresid=1.1e-16
+   s=3.125e-02 beta=0.037005 disagreement=0.136509 maxresid=5.6e-17
+   s=6.250e-02 beta=0.060598 disagreement=0.246195 maxresid=1.1e-16
+   s=1.250e-01 beta=0.087873 disagreement=0.425745 maxresid=2.2e-16
+   min nonzero disagreement found = 0.000309
+class1 AND-type q=0.50 rho=(0.3090,0.1910,0.5000)
+   s=0.000e+00 beta=0.000000 disagreement=0.000000 maxresid=2.8e-17
+   s=1.221e-04 beta=0.000393 disagreement=0.001029 maxresid=2.8e-17
+   s=2.441e-04 beta=0.000780 disagreement=0.002049 maxresid=5.6e-17
+   s=4.883e-04 beta=0.001542 disagreement=0.004061 maxresid=5.6e-17
+   s=9.766e-04 beta=0.003014 disagreement=0.007981 maxresid=4.3e-19
+   s=1.953e-03 beta=0.005772 disagreement=0.015450 maxresid=8.7e-19
+   s=3.906e-03 beta=0.010682 disagreement=0.029176 maxresid=1.1e-16
+   s=7.812e-03 beta=0.018764 disagreement=0.053153 maxresid=2.8e-17
+   s=1.562e-02 beta=0.030714 disagreement=0.092677 maxresid=5.6e-17
+   s=3.125e-02 beta=0.046038 disagreement=0.154576 maxresid=5.6e-17
+   s=6.250e-02 beta=0.061828 disagreement=0.248656 maxresid=4.2e-17
+   s=1.250e-01 beta=0.070919 disagreement=0.391837 maxresid=2.8e-17
+   s=2.500e-01 beta=0.059017 disagreement=0.618034 maxresid=2.8e-17
+   min nonzero disagreement found = 0.001029
+class1 AND-type q=0.75 rho=(0.1353,0.1147,0.7500)
+   s=0.000e+00 beta=0.000000 disagreement=0.000000 maxresid=1.4e-17
+   s=1.831e-04 beta=0.001513 disagreement=0.003393 maxresid=5.6e-17
+   s=3.662e-04 beta=0.002801 disagreement=0.006335 maxresid=2.7e-20
+   s=7.324e-04 beta=0.004951 disagreement=0.011367 maxresid=2.8e-17
+   s=1.465e-03 beta=0.008266 disagreement=0.019461 maxresid=4.2e-17
+   s=2.930e-03 beta=0.012967 disagreement=0.031793 maxresid=2.8e-17
+   s=5.859e-03 beta=0.019075 disagreement=0.049869 maxresid=2.8e-17
+   s=1.172e-02 beta=0.026202 disagreement=0.075842 maxresid=2.8e-17
+   s=2.344e-02 beta=0.033180 disagreement=0.113235 maxresid=2.8e-17
+   s=4.688e-02 beta=0.037468 disagreement=0.168687 maxresid=2.8e-17
+   s=9.375e-02 beta=0.034330 disagreement=0.256160 maxresid=2.1e-17
+   s=1.875e-01 beta=0.015518 disagreement=0.406036 maxresid=1.4e-17
+   s=3.750e-01 beta=-0.033557 disagreement=0.682887 maxresid=2.8e-17
+   min nonzero disagreement found = 0.003393
+class2 IMPL-type q=0.25 rho=(0.2500,0.5000,0.2500)
+   s=0.000e+00 beta=0.000000 disagreement=0.000000 maxresid=0.0e+00
+   s=6.104e-05 beta=0.006278 disagreement=0.012677 maxresid=5.6e-17
+   s=1.221e-04 beta=0.008819 disagreement=0.017883 maxresid=5.6e-17
+   s=2.441e-04 beta=0.012355 disagreement=0.025199 maxresid=5.6e-17
+   s=4.883e-04 beta=0.017241 disagreement=0.035458 maxresid=5.4e-20
+   s=9.766e-04 beta=0.023923 disagreement=0.049800 maxresid=5.6e-17
+   s=1.953e-03 beta=0.032929 disagreement=0.069764 maxresid=2.2e-19
+   s=3.906e-03 beta=0.044802 disagreement=0.097417 maxresid=4.3e-19
+   s=7.812e-03 beta=0.059942 disagreement=0.135510 maxresid=4.3e-19
+   s=1.562e-02 beta=0.078255 disagreement=0.187760 maxresid=5.6e-17
+   s=3.125e-02 beta=0.098509 disagreement=0.259517 maxresid=1.4e-17
+   s=6.250e-02 beta=0.117295 disagreement=0.359589 maxresid=1.4e-17
+   s=1.250e-01 beta=0.127594 disagreement=0.505188 maxresid=1.4e-17
+   min nonzero disagreement found = 0.012677
+class2 IMPL-type q=0.50 rho=(0.2071,0.2929,0.5000)
+   s=0.000e+00 beta=0.000000 disagreement=0.000000 maxresid=2.7e-51
+   s=1.221e-04 beta=0.006919 disagreement=0.014082 maxresid=8.7e-19
+   s=2.441e-04 beta=0.009674 disagreement=0.019836 maxresid=5.6e-17
+   s=4.883e-04 beta=0.013461 disagreement=0.027899 maxresid=5.6e-17
+   s=9.766e-04 beta=0.018604 disagreement=0.039160 maxresid=1.1e-16
+   s=1.953e-03 beta=0.025459 disagreement=0.054824 maxresid=5.6e-17
+   s=3.906e-03 beta=0.034349 disagreement=0.076510 maxresid=5.6e-17
+   s=7.812e-03 beta=0.045395 disagreement=0.106415 maxresid=5.6e-17
+   s=1.562e-02 beta=0.058191 disagreement=0.147631 maxresid=5.6e-17
+   s=3.125e-02 beta=0.071237 disagreement=0.204974 maxresid=1.4e-17
+   s=6.250e-02 beta=0.081098 disagreement=0.287195 maxresid=2.8e-17
+   s=1.250e-01 beta=0.081285 disagreement=0.412570 maxresid=2.8e-17
+   s=2.500e-01 beta=0.060660 disagreement=0.621320 maxresid=1.4e-17
+   min nonzero disagreement found = 0.014082
+class2 IMPL-type q=0.75 rho=(0.1160,0.1340,0.7500)
+   s=0.000e+00 beta=0.000000 disagreement=0.000000 maxresid=1.4e-17
+   s=1.831e-04 beta=0.005716 disagreement=0.011799 maxresid=2.8e-17
+   s=3.662e-04 beta=0.007925 disagreement=0.016583 maxresid=1.7e-18
+   s=7.324e-04 beta=0.010896 disagreement=0.023258 maxresid=1.4e-17
+   s=1.465e-03 beta=0.014800 disagreement=0.032530 maxresid=1.4e-17
+   s=2.930e-03 beta=0.019753 disagreement=0.045365 maxresid=1.4e-17
+   s=5.859e-03 beta=0.025690 disagreement=0.063100 maxresid=1.4e-17
+   s=1.172e-02 beta=0.032150 disagreement=0.087737 maxresid=4.2e-17
+   s=2.344e-02 beta=0.037909 disagreement=0.122693 maxresid=1.4e-17
+   s=4.688e-02 beta=0.040495 disagreement=0.174739 maxresid=1.4e-17
+   s=9.375e-02 beta=0.035527 disagreement=0.258554 maxresid=2.1e-17
+   s=1.875e-01 beta=0.015544 disagreement=0.406089 maxresid=2.8e-17
+   s=3.750e-01 beta=-0.032866 disagreement=0.684269 maxresid=5.6e-17
+   min nonzero disagreement found = 0.011799
+class3 notx&s q=0.25 rho=(0.5000,0.2500,0.2500)
+   s=0.000e+00 beta=0.000000 disagreement=0.000000 maxresid=1.1e-16
+   s=6.104e-05 beta=0.004470 disagreement=0.009062 maxresid=1.1e-16
+   s=1.221e-04 beta=0.006297 disagreement=0.012839 maxresid=1.1e-16
+   s=2.441e-04 beta=0.008858 disagreement=0.018205 maxresid=1.1e-16
+   s=4.883e-04 beta=0.012432 disagreement=0.025841 maxresid=1.1e-16
+   s=9.766e-04 beta=0.017391 disagreement=0.036735 maxresid=1.1e-16
+   s=1.953e-03 beta=0.024213 disagreement=0.052333 maxresid=1.1e-16
+   s=3.906e-03 beta=0.033480 disagreement=0.074773 maxresid=1.1e-16
+   s=7.812e-03 beta=0.045823 disagreement=0.107270 maxresid=1.1e-16
+   s=1.562e-02 beta=0.061752 disagreement=0.154754 maxresid=1.1e-16
+   s=3.125e-02 beta=0.081229 disagreement=0.224957 maxresid=1.7e-16
+   s=6.250e-02 beta=0.102671 disagreement=0.330342 maxresid=1.7e-16
+   s=1.250e-01 beta=0.120791 disagreement=0.491582 maxresid=9.7e-17
+   min nonzero disagreement found = 0.009062
+class3 notx&s q=0.50 rho=(0.2929,0.2071,0.5000)
+   s=0.000e+00 beta=0.000000 disagreement=0.000000 maxresid=5.6e-17
+   s=1.221e-04 beta=0.004505 disagreement=0.009254 maxresid=1.1e-16
+   s=2.441e-04 beta=0.006329 disagreement=0.013146 maxresid=1.1e-16
+   s=4.883e-04 beta=0.008867 disagreement=0.018710 maxresid=5.6e-17
+   s=9.766e-04 beta=0.012372 disagreement=0.026697 maxresid=1.1e-16
+   s=1.953e-03 beta=0.017162 disagreement=0.038230 maxresid=8.3e-17
+   s=3.906e-03 beta=0.023600 disagreement=0.055013 maxresid=1.1e-16
+   s=7.812e-03 beta=0.032035 disagreement=0.079695 maxresid=5.6e-17
+   s=1.562e-02 beta=0.042624 disagreement=0.116498 maxresid=5.6e-17
+   s=3.125e-02 beta=0.054917 disagreement=0.172335 maxresid=1.1e-16
+   s=6.250e-02 beta=0.066942 disagreement=0.258883 maxresid=8.3e-17
+   s=1.250e-01 beta=0.073223 disagreement=0.396447 maxresid=5.6e-17
+   s=2.500e-01 beta=0.060660 disagreement=0.621320 maxresid=4.2e-17
+   min nonzero disagreement found = 0.009254
+class3 notx&s q=0.75 rho=(0.1340,0.1160,0.7500)
+   s=0.000e+00 beta=0.000000 disagreement=0.000000 maxresid=1.4e-17
+   s=1.831e-04 beta=0.003528 disagreement=0.007422 maxresid=4.3e-19
+   s=3.662e-04 beta=0.004931 disagreement=0.010595 maxresid=2.8e-17
+   s=7.324e-04 beta=0.006859 disagreement=0.015183 maxresid=1.4e-17
+   s=1.465e-03 beta=0.009470 disagreement=0.021870 maxresid=1.4e-17
+   s=2.930e-03 beta=0.012933 disagreement=0.031726 maxresid=1.4e-17
+   s=5.859e-03 beta=0.017371 disagreement=0.046460 maxresid=1.4e-17
+   s=1.172e-02 beta=0.022726 disagreement=0.068890 maxresid=1.4e-17
+   s=2.344e-02 beta=0.028461 disagreement=0.103797 maxresid=1.4e-17
+   s=4.688e-02 beta=0.032892 disagreement=0.159535 maxresid=1.4e-17
+   s=9.375e-02 beta=0.031802 disagreement=0.251104 maxresid=1.4e-17
+   s=1.875e-01 beta=0.015544 disagreement=0.406089 maxresid=1.4e-17
+   s=3.750e-01 beta=-0.036877 disagreement=0.676246 maxresid=2.8e-17
+   min nonzero disagreement found = 0.007422
+class4 NAND q=0.25 rho=(0.3070,0.4430,0.2500)
+   s=0.000e+00 beta=0.000000 disagreement=0.000000 maxresid=4.1e-36
+   s=0.000e+00 beta=0.136001 disagreement=0.272002 maxresid=5.6e-17
+   s=6.104e-05 beta=0.136021 disagreement=0.272165 maxresid=5.6e-17
+   s=1.221e-04 beta=0.136042 disagreement=0.272327 maxresid=2.8e-17
+   s=2.441e-04 beta=0.136082 disagreement=0.272652 maxresid=5.6e-17
+   s=4.883e-04 beta=0.136163 disagreement=0.273302 maxresid=1.1e-16
+   s=9.766e-04 beta=0.136322 disagreement=0.274597 maxresid=5.6e-17
+   s=1.953e-03 beta=0.136633 disagreement=0.277173 maxresid=1.7e-16
+   s=3.906e-03 beta=0.137230 disagreement=0.282272 maxresid=5.6e-17
+   s=7.812e-03 beta=0.138324 disagreement=0.292272 maxresid=1.1e-16
+   s=1.562e-02 beta=0.140169 disagreement=0.311587 maxresid=5.6e-17
+   s=3.125e-02 beta=0.142784 disagreement=0.348069 maxresid=5.6e-17
+   s=6.250e-02 beta=0.145100 disagreement=0.415199 maxresid=5.6e-17
+   s=1.250e-01 beta=0.143048 disagreement=0.536096 maxresid=2.8e-17
+   min nonzero disagreement found = 0.272002
+class4 NAND q=0.50 rho=(0.2192,0.2808,0.5000)
+   s=0.000e+00 beta=0.000000 disagreement=0.000000 maxresid=1.3e-36
+   s=0.000e+00 beta=0.061553 disagreement=0.123106 maxresid=2.8e-17
+   s=1.221e-04 beta=0.061674 disagreement=0.123593 maxresid=6.9e-18
+   s=2.441e-04 beta=0.061795 disagreement=0.124078 maxresid=2.8e-17
+   s=4.883e-04 beta=0.062033 disagreement=0.125042 maxresid=2.8e-17
+   s=9.766e-04 beta=0.062496 disagreement=0.126945 maxresid=2.8e-17
+   s=1.953e-03 beta=0.063379 disagreement=0.130663 maxresid=2.8e-17
+   s=3.906e-03 beta=0.064988 disagreement=0.137789 maxresid=5.6e-17
+   s=7.812e-03 beta=0.067720 disagreement=0.151066 maxresid=2.8e-17
+   s=1.562e-02 beta=0.071859 disagreement=0.174969 maxresid=2.8e-17
+   s=3.125e-02 beta=0.077088 disagreement=0.216677 maxresid=2.8e-17
+   s=6.250e-02 beta=0.081579 disagreement=0.288157 maxresid=1.4e-17
+   s=1.250e-01 beta=0.080292 disagreement=0.410584 maxresid=2.8e-17
+   s=2.500e-01 beta=0.061553 disagreement=0.623106 maxresid=2.8e-17
+   min nonzero disagreement found = 0.123106
+class4 NAND q=0.75 rho=(0.1172,0.1328,0.7500)
+   s=0.000e+00 beta=0.000000 disagreement=0.000000 maxresid=1.4e-17
+   s=0.000e+00 beta=0.015564 disagreement=0.031129 maxresid=1.4e-17
+   s=1.831e-04 beta=0.016089 disagreement=0.032545 maxresid=0.0e+00
+   s=3.662e-04 beta=0.016572 disagreement=0.033876 maxresid=1.4e-17
+   s=7.324e-04 beta=0.017439 disagreement=0.036343 maxresid=4.2e-17
+   s=1.465e-03 beta=0.018897 disagreement=0.040724 maxresid=2.8e-17
+   s=2.930e-03 beta=0.021155 disagreement=0.048170 maxresid=2.8e-17
+   s=5.859e-03 beta=0.024341 disagreement=0.060400 maxresid=2.8e-17
+   s=1.172e-02 beta=0.028363 disagreement=0.080163 maxresid=1.4e-17
+   s=2.344e-02 beta=0.032640 disagreement=0.112156 maxresid=1.4e-17
+   s=4.688e-02 beta=0.035494 disagreement=0.164738 maxresid=1.4e-17
+   s=9.375e-02 beta=0.032853 disagreement=0.253206 maxresid=1.4e-17
+   s=1.875e-01 beta=0.015564 disagreement=0.406129 maxresid=6.9e-18
+   s=3.750e-01 beta=-0.036103 disagreement=0.677794 maxresid=2.8e-17
+   min nonzero disagreement found = 0.031129
+class5 NOR q=0.25 rho=(0.4635,0.2865,0.2500)
+   s=0.000e+00 beta=0.000000 disagreement=0.000000 maxresid=5.6e-17
+   s=0.000e+00 beta=0.177051 disagreement=0.354102 maxresid=1.1e-16
+   s=6.104e-05 beta=0.177037 disagreement=0.354195 maxresid=9.7e-17
+   s=1.221e-04 beta=0.177022 disagreement=0.354288 maxresid=5.6e-17
+   s=2.441e-04 beta=0.176993 disagreement=0.354475 maxresid=1.1e-16
+   s=4.883e-04 beta=0.176936 disagreement=0.354848 maxresid=1.1e-16
+   s=9.766e-04 beta=0.176820 disagreement=0.355594 maxresid=2.8e-17
+   s=1.953e-03 beta=0.176590 disagreement=0.357086 maxresid=1.1e-16
+   s=3.906e-03 beta=0.176129 disagreement=0.360070 maxresid=1.1e-16
+   s=7.812e-03 beta=0.175207 disagreement=0.366038 maxresid=1.7e-16
+   s=1.562e-02 beta=0.173362 disagreement=0.377975 maxresid=1.1e-16
+   s=3.125e-02 beta=0.169674 disagreement=0.401848 maxresid=6.9e-17
+   s=6.250e-02 beta=0.162297 disagreement=0.449593 maxresid=1.1e-16
+   s=1.250e-01 beta=0.147542 disagreement=0.545085 maxresid=8.3e-17
+   min nonzero disagreement found = 0.354102
+class5 NOR q=0.50 rho=(0.3090,0.1910,0.5000)
+   s=0.000e+00 beta=0.000000 disagreement=0.000000 maxresid=2.8e-17
+   s=0.000e+00 beta=0.118034 disagreement=0.236068 maxresid=2.8e-17
+   s=1.221e-04 beta=0.118005 disagreement=0.236254 maxresid=2.8e-17
+   s=2.441e-04 beta=0.117976 disagreement=0.236441 maxresid=2.8e-17
+   s=4.883e-04 beta=0.117919 disagreement=0.236814 maxresid=2.8e-17
+   s=9.766e-04 beta=0.117803 disagreement=0.237560 maxresid=5.6e-17
+   s=1.953e-03 beta=0.117573 disagreement=0.239052 maxresid=2.8e-17
+   s=3.906e-03 beta=0.117112 disagreement=0.242036 maxresid=1.4e-17
+   s=7.812e-03 beta=0.116190 disagreement=0.248004 maxresid=5.6e-17
+   s=1.562e-02 beta=0.114345 disagreement=0.259941 maxresid=2.8e-17
+   s=3.125e-02 beta=0.110657 disagreement=0.283814 maxresid=8.3e-17
+   s=6.250e-02 beta=0.103280 disagreement=0.331559 maxresid=5.6e-17
+   s=1.250e-01 beta=0.088525 disagreement=0.427051 maxresid=8.3e-17
+   s=2.500e-01 beta=0.059017 disagreement=0.618034 maxresid=2.8e-17
+   min nonzero disagreement found = 0.236068
+class5 NOR q=0.75 rho=(0.1545,0.0955,0.7500)
+   s=0.000e+00 beta=0.000000 disagreement=0.000000 maxresid=2.8e-17
+   s=0.000e+00 beta=0.059017 disagreement=0.118034 maxresid=2.8e-17
+   s=1.831e-04 beta=0.058974 disagreement=0.118314 maxresid=2.8e-17
+   s=3.662e-04 beta=0.058931 disagreement=0.118594 maxresid=4.2e-17
+   s=7.324e-04 beta=0.058844 disagreement=0.119153 maxresid=2.8e-17
+   s=1.465e-03 beta=0.058671 disagreement=0.120272 maxresid=2.8e-17
+   s=2.930e-03 beta=0.058325 disagreement=0.122510 maxresid=2.8e-17
+   s=5.859e-03 beta=0.057634 disagreement=0.126986 maxresid=2.8e-17
+   s=1.172e-02 beta=0.056251 disagreement=0.135939 maxresid=2.1e-17
+   s=2.344e-02 beta=0.053484 disagreement=0.153843 maxresid=1.4e-17
+   s=4.688e-02 beta=0.047951 disagreement=0.189653 maxresid=3.5e-17
+   s=9.375e-02 beta=0.036886 disagreement=0.261271 maxresid=2.1e-17
+   s=1.875e-01 beta=0.014754 disagreement=0.404508 maxresid=1.4e-17
+   s=3.750e-01 beta=-0.029508 disagreement=0.690983 maxresid=2.8e-17
+   min nonzero disagreement found = 0.118034
