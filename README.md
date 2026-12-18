@@ -10704,3 +10704,8 @@ Four new theorems, each combining a Universal Engine method with a December top-
 <!-- mapping-degrees-onto-cpn:start -->
 [Mapping degrees onto complex projective space](MappingDegreesOntoComplexProjectiveSpace/) — for every n ≥ 3 the mapping-degree sets D(M, CP^n), M closed simply connected 2n-manifolds, are exactly the value sets of integral symmetric n-linear forms. Existence of a degree-one map onto CP^n is decidable for n ≤ 2 (twelve explicit sets in dimension four) and c.e.-complete for every n ≥ 4; n = 3 is equivalent to representation of integers by integral cubic forms and stays open. For even n no manifold has degree set {±k^n}, so CP^n is not a universal target, in contrast with the aspherical nine-manifold. Informal, not independently audited.
 <!-- mapping-degrees-onto-cpn:end -->
+
+
+<!-- witt-frobenius-threshold-random-conics:start -->
+[Witt-vector Frobenius threshold and random conics](WittFrobeniusThresholdAndRandomConics/) — Hilbert's tenth problem for a single Frobenius operator F_m on Witt vectors, classified: Σ¹₁-complete over W(Z) for every m ≥ 2, decidable over W(Z_p) when m is a power of p (the operators may be replaced by the identity), Π⁰₁-complete over W(Z_p) otherwise, via Turing-machine immortality. This closes both open rows of FrobeniusAloneOverWittVectors. Degree 2 of IntegralZerosOfRandomPlaneCurves: a random conic with coefficients in [−H, H] has an integral zero with probability at least c·log H/H, so the 1/H law of degree ≥ 3 fails; exact order log H/H for zeros of size ≤ H^{1/2}. Over Q, quadratic systems in 3 unknowns are Turing-equivalent to rational points on genus-one quartics. Informal, not independently audited.
+<!-- witt-frobenius-threshold-random-conics:end -->
