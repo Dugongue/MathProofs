@@ -10504,3 +10504,17 @@ A [guide and worked example](OrientationTransfers/OrientationGuide.md) connect f
 - [Linear measurements](OrientationTransfers/OrientationMeasurements.md) transfers finite-field determinant bounds to a single ordinary tensor orbit.
 - [Modular profiles](OrientationTransfers/ModularTensorProfiles.md) characterizes prime-modulus linear homomorphism profiles and proves two congruences for tensors with a common symplectic action.
 <!-- orientation-transfers:end -->
+
+
+<!-- radical-depth-and-torsion:start -->
+### Radical cube zero and the limits of enforcing a determinant
+
+Four research notes with informal proofs over fixed finite fields.
+
+- [Radical cube zero](RadicalDepthAndTorsion/RadicalCubeZero.md) transfers ordinary and special-linear tensor decisions to the corresponding comparisons of associative algebras with radical cube zero and a bounded split quotient. It also gives an exact count formula and a polynomial algorithm at radical square zero.
+- [Arbitrary auxiliary kernels](RadicalDepthAndTorsion/ArbitraryKernelMarker.md) proves matching dimension bounds up to constant factors for fixed tensor systems that must extend every special-linear change of basis and exclude some general-linear change.
+- [Adaptive tests](RadicalDepthAndTorsion/AdaptiveDeterminantFilters.md) gives a query lower bound when each test asks whether the same hidden map extends to a small tensor system.
+- [Mode projections](RadicalDepthAndTorsion/ModeProjectionGap.md) proves a density gap for extendible mode maps and computes joint determinant counts when the projection is full.
+
+The map-extension bounds do not exclude decision reductions that preserve only the answer. The unrestricted reverse reduction remains open.
+<!-- radical-depth-and-torsion:end -->
