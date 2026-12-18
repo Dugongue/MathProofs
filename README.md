@@ -10791,3 +10791,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- proofatlas-second-round-20261218:start -->
 [ProofAtlas second round: Artin–Tits, one-relation monoids, shifts of finite type, cap sets](ProofAtlasSecondRoundArtinMonoidsShiftsCapSets/): four ProofAtlas top-500 problems (#409, #262, #383, #385). All four remain open. New: solvable word problem for the Artin tripods (3,3,m), m ≥ 6, via a triangle-of-groups combination theorem; a cascade theorem giving finite complete rewriting systems for one-overlap one-relation monoids, with new families in the hard forms; 2×2 similarity ⇒ strong shift equivalence for −2tr−2 ≤ det < 0 (det ≠ −2tr−1), removing the non-prime hypothesis; an (A,A,C)-restriction barrier at the Ellenberg–Gijswijt constant for cap sets. Not independently audited.
 <!-- proofatlas-second-round-20261218:end -->
+
+
+<!-- strong-inflexibility-finite-covers:start -->
+[Strong inflexibility under finite covers](StrongInflexibilityUnderFiniteCovers/) — a closed oriented manifold is strongly inflexible iff a finite cover is; for finite π₁, strongly inflexible ⇔ universal cover rationally inflexible ⇔ not dominated by a flexible manifold, decidable from a triangulation. Connected-sum subadditivity of the domination semi-norm v_T fails (T = A#A) and holds when π_{n−1}(T) = 0. Also an item-by-item assessment of fourteen claimed inflexibility results, with corrections (weight condition must allow all gradings; finite semi-norms vanish on flexible, not inflexible, classes). Informal, for review.
+<!-- strong-inflexibility-finite-covers:end -->
