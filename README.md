@@ -10452,3 +10452,14 @@ Two research notes with informal proofs over each fixed finite field.
 - [A common graph class](TensorGraphAndSpecialLinear/CommonGraphClass.md) proves many-one equivalence of graph isomorphism and both tensor decisions on a recognizable class of concise tensors with scalar centroid. The construction includes characteristic two.
 - [Fixing one mode](TensorGraphAndSpecialLinear/OneModeTransport.md) gives an adaptive reduction of joint determinant counts and witnesses to ordinary tensor isomorphism. It takes polynomial time when the largest field-weighted simple multiplicity in the radical layers of one mode is logarithmic. The unrestricted polynomial reverse reduction remains open.
 <!-- tensor-graph-and-special-linear:end -->
+
+
+<!-- tensor-transport-and-growth:start -->
+### Tensor transport, local growth and smoothed comparison
+
+Three research notes with informal proofs. The first two use the December 2026 preprint of Ye, Chu and Lin on graph isomorphism at bounded maximum degree.
+
+- [Dense records](TensorTransportAndGrowth/DenseRecordTransport.md) gives a transport algorithm when small subsets successively reach all vertices. This covers hidden graph tensors with arbitrary cores and bounded graph degree.
+- [Matrix factors](TensorTransportAndGrowth/MatrixFactorTransport.md) removes matrix actions from the three adjoint algebras, including in the presence of radicals, and recovers full automorphism groups and determinant counts from the reduced comparison.
+- [Smoothed ternary arrays](TensorTransportAndGrowth/SmoothedTernary.md) proves polynomial mean comparison time after independent entry resampling at a rate of order log(a)/a^2 with sufficiently large constant. It uses a quasipolynomial fallback independent of the bounded-degree preprint.
+<!-- tensor-transport-and-growth:end -->
