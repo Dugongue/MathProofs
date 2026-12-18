@@ -10724,3 +10724,8 @@ Four new theorems, each combining a Universal Engine method with a December top-
 <!-- integral-zeros-random-conics:start -->
 [Integral zeros of random conics exceed 1/H](IntegralZerosOfRandomConicsExceedOneOverH/) — for a random f(x,y) of degree ≤ 2 with integer coefficients uniform in [−H, H], the probability of an integral zero is at least (c₂/4 − o(1)) log H / H with an explicit integral c₂ ≈ 3.83, so the ≍ 1/H law of IntegralZerosOfRandomPlaneCurves genuinely needs degree ≥ 3; exact asymptotic (c₂ log B + O(1))/H for zeros of height ≤ B ≤ H^{1/4}; elliptic conics and square discriminants contribute only O(H^{−1+ε}), so the excess comes from Pell-type hyperbolas. Informal, for review.
 <!-- integral-zeros-random-conics:end -->
+
+
+<!-- joint-sandpile-laws-graph-pencils:start -->
+[Joint sandpile laws for graph pencils](JointSandpileLawsForGraphPencils/) — for k independent random multigraphs with multiplicities uniform mod p^e, the sandpile groups of all pairwise non-proportional combinations Σ v_i H_i are asymptotically independent, each with the Wood / Clancy–Leake–Payne law; engine: a joint cokernel law for spaces of iid Haar matrices over Z_p (general or symmetric), via a new subdirect span lemma, closing Open Question 3 of JointCohenLenstraLawForRandomMatrixSpaces. Special case: the 2-ranks of the sandpile groups of all 2^k−1 symmetric differences of k independent G(n,1/2) are asymptotically iid, and P(all spanning-tree counts odd) → 0.41942^{2^k−1}. Erdős–Rényi pencils at odd p stay open. Informal, for review.
+<!-- joint-sandpile-laws-graph-pencils:end -->
