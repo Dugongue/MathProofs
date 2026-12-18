@@ -10846,3 +10846,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- progression-slice-rank:start -->
 [Three-term progression tensors: minimum slice rank |2G| in characteristic 2 and for cyclic odd part](ProgressionTensorSliceRankMinimum/) — extends Mack Grenfell (Hexagon 2612.03422, cyclic G or |G| invertible only) via separating lexicographic orders on every finite abelian 2-group; settles e.g. (ℤ/4)² in characteristic 2; only odd l | |G| with noncyclic odd part remains. Not independently audited.
 <!-- progression-slice-rank:end -->
+
+
+<!-- vieta-rectangular-kronecker-20261218:start -->
+[Vieta evaluation of rectangular Kronecker coefficients and Lucas saturation holes](VietaEvaluationOfRectangularKroneckerCoefficients/) — crossover with the open problems of Nwabuisi (hexagon:2612.02414v2, §8). Writing rectangles λ = ((yt)^{xs}), ν = ((xt)^{ys}) with gcd(x,y) = 1 and μ = ((n/k)^k), whenever Q_k(x,y) = x² − kxy + y² > 0 the Kronecker coefficient g(λ,μ,ν) equals [Q_k(x,y) = 1] for all s, t (Vieta descent by rectangular complementation); for k = 2 this evaluates g(λ,(n/2,n/2),ν) for every pair of distinct rectangles and contains Nwabuisi's §8.5 identity. Complementation zeros always have side product > n²/2 (> 0.873 n² for k ≥ 3), so Nwabuisi's 1/2 is sharp for that mechanism; a Lucas-indexed family in Q_3 < 0 has stretching function g(mλ,mμ,mν) = [m even] (saturation failures with a three-row label); vanishing triples number at least p(n)^{1+√2−o(1)}; Nwabuisi's §8 computations recomputed and confirmed. Informal, for review.
+<!-- vieta-rectangular-kronecker-20261218:end -->
