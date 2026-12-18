@@ -10841,3 +10841,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- arithmeticity-sl4-sl5:start -->
 [Arithmeticity is undecidable for Zariski-dense subgroups of SL₄(ℤ) and SL₅(ℤ)](ArithmeticityUndecidableInSL4AndSL5/) — extends Xuyang Peng (Hexagon 2612.02544, d ≥ 6) on Detinko's question to every d ≥ 4 via a tensor-product control lemma; d = 4 is optimal for the Mihailova method, leaving only SL₃(ℤ). Not independently audited.
 <!-- arithmeticity-sl4-sl5:end -->
+
+
+<!-- progression-slice-rank:start -->
+[Three-term progression tensors: minimum slice rank |2G| in characteristic 2 and for cyclic odd part](ProgressionTensorSliceRankMinimum/) — extends Mack Grenfell (Hexagon 2612.03422, cyclic G or |G| invertible only) via separating lexicographic orders on every finite abelian 2-group; settles e.g. (ℤ/4)² in characteristic 2; only odd l | |G| with noncyclic odd part remains. Not independently audited.
+<!-- progression-slice-rank:end -->
