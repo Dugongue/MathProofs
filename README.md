@@ -10532,3 +10532,8 @@ Four research notes with informal proofs over fixed finite fields.
 
 The input tests are conditional. The unrestricted special-linear to ordinary decision reduction remains open.
 <!-- local-tensor-decisions:end -->
+
+
+<!-- graph-pebbling-counting:start -->
+- [Graph pebbling and counting](GraphPebbling/README.md). A reduction to one rooted pebble preserves witness counts through move multisets. Further results treat Cartesian squares, bounded pile representatives and simultaneous targets.
+<!-- graph-pebbling-counting:end -->
