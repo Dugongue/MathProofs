@@ -1,0 +1,8 @@
+K3 n=3 words=27 conflicts=81 result=FOUND nodes=38
+P3 n=2 words=9 conflicts=20 result=FOUND nodes=9
+P3 n=3 words=27 conflicts=150 result=FOUND nodes=27
+K2K1 n=3 words=27 conflicts=147 result=FOUND nodes=27
+C4 n=3 words=64 conflicts=768 result=FOUND nodes=64
+P4 n=3 words=64 conflicts=900 result=NONE nodes=7140
+C5 n=2 words=25 conflicts=150 result=NONE nodes=10
+C5 n=3 words=125 conflicts=3375 result=NONE nodes=1570
