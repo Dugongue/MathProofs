@@ -10811,3 +10811,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- subrank-feasibility-one-chart:start -->
 [Subrank is polynomial feasibility in one chart](SubrankIsPolynomialFeasibilityInOneChart/) — from any integer polynomial system Σ one computes an integer tensor T_Σ with symmetric slices such that over every field F the border subrank is n and the subrank is n if Σ is solvable in F and n − 1 otherwise. Hence subrank (and deciding Q = Q̲) over a field is decidable iff Hilbert's tenth problem over it is: undecidable over Q (via Bhargava–Burungale), number fields, global function fields, R(t), C(t₁,t₂); a fixed-format family T(e) over Q with one integer parameter has c.e.-complete subrank; Selmer's cubic gives a Hasse-principle failure for subrank. Also an assessment of eight claimed tensor-complexity results (all restating Hexagon papers 2612.00981–2612.03193), with scope corrections, and a correction: subrank NP-hardness predates SubrankIsNPHard. Informal, for review.
 <!-- subrank-feasibility-one-chart:end -->
+
+
+<!-- mutation-acyclic-gi:start -->
+[Mutation equivalence of acyclic exchange matrices is graph-isomorphism complete](MutationEquivalenceOfAcyclicQuiversIsGIComplete/) — answers the complexity question in Qiyue Tang's Hexagon papers 2611.00163 / 2611.00180 on Fomin's mutation-equivalence problem: comparing two acyclic (valued) quivers is polynomial-time equivalent to graph isomorphism, hence quasipolynomial, in NP ∩ coAM, and not NP-hard unless PH collapses. Not independently audited.
+<!-- mutation-acyclic-gi:end -->
