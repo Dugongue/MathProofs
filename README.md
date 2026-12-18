@@ -10582,3 +10582,8 @@ The input tests are conditional. The unrestricted special-linear to ordinary dec
 <!-- constant-degree-refutations-conjugacy-congruence-20261218:start -->
 [Constant-degree refutations for matrix conjugacy and congruence](ConstantDegreeRefutationsForMatrixConjugacyAndCongruence/) — answers the degree part of Open Question 7.3 of Galesi–Grochow–Pitassi–She (arXiv 2305.19320) in characteristic 0: non-isomorphic quiver representations (conjugacy, wild simultaneous conjugacy, pencils) have Nullstellensatz refutations of degree ≤ 4 (polynomial size for conjugacy), and matrix congruence has degree ≤ 6. Consequence: no o(n)-degree reduction from tensor isomorphism to any module isomorphism problem. Characteristic p: upper bound via p-adic valuations and an exact reduction from onto-FPHP. Informal, for review.
 <!-- constant-degree-refutations-conjugacy-congruence-20261218:end -->
+
+
+<!-- geometric-rank-np-hard-20261218:start -->
+[Geometric rank is NP-hard](GeometricRankIsNPHard/) — answers the first open problem of Section 9 of Kopparty–Moshkovitz–Zuiddam (arXiv 2002.09472): deciding geometric rank of a 0/1 3-tensor is NP-hard over every field and NP-hard to approximate within some 1 + ε₀. Graph tensors satisfy GR = SR = vertex cover number, giving a short proof that slice rank is NP-hard and NP-hardness of analytic rank within ±1/2. Also answers their fourth problem: for integer tensors lim sup_p AR − lim inf_p AR can be GR/3 and is never above GR. Informal, for review.
+<!-- geometric-rank-np-hard-20261218:end -->
