@@ -10463,3 +10463,8 @@ Three research notes with informal proofs. The first two use the December 2026 p
 - [Matrix factors](TensorTransportAndGrowth/MatrixFactorTransport.md) removes matrix actions from the three adjoint algebras, including in the presence of radicals, and recovers full automorphism groups and determinant counts from the reduced comparison.
 - [Smoothed ternary arrays](TensorTransportAndGrowth/SmoothedTernary.md) proves polynomial mean comparison time after independent entry resampling at a rate of order log(a)/a^2 with sufficiently large constant. It uses a quasipolynomial fallback independent of the bounded-degree preprint.
 <!-- tensor-transport-and-growth:end -->
+
+
+<!-- exact-query-complexity-iii:start -->
+[Exact query complexity III: evasiveness beyond graphs, parity trees for matrix rank, halfspace queries](ExactQueryComplexityIII/) — three files of written results extending recent Hexagon preprints (Shi 2612.02780; Werby 2612.02955 and 2612.03622; Luo 2612.02635; Song–Zhang 2612.01226; Xiu 2610.00308): F-freeness of digraphs is evasive for all large n, and monotone properties of k-way 0/1 arrays are evasive for every format with fewer than 900 cells; the parity decision tree depth of every function of the rank of an m x n matrix over F_2 is exactly mn - C(k+1,2) (singularity: n(n+1)/2), with exact values for alternating and symmetric singularity; k halfspace queries have correlation at most Pr[Bin(floor(rho/2),1/2) <= k] with a quadratic polynomial of cut-rank rho, and rho <= mr <= 3·rho for every graph. Not independently audited; compared with exhaustive enumeration on small cases.
+<!-- exact-query-complexity-iii:end -->
