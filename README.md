@@ -10821,3 +10821,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- orbit-hitting-kmin:start -->
 [Commuting unipotent orbit hitting: k_min equals the Hilbert-tenth unknown threshold](CommutingUnipotentOrbitHittingThreshold/) — answers the k_min question of Dave Goel (Hexagon 2612.00876, §7): orbit hitting under k commuting unipotent maps on G_a^d, G_m^d, E^d is equivalent to H10 over N in k unknowns, so k_min = δ_N; under effective Siegel (Alpöge, the paper's own input) k_min ≥ 3; unconditionally k = 2 is decidable in dimension ≤ 4. Not independently audited.
 <!-- orbit-hitting-kmin:end -->
+
+
+<!-- kronecker-law-random-multipartite-20261218:start -->
+[Random multipartite states and the Kronecker law are near Plancherel](KroneckerLawOfRandomMultipartiteStatesIsNearPlancherel/) — for n copies of a Haar-random k-partite pure state (k ≥ 3) under local weak Schur sampling, the k Young diagrams are independent Plancherel up to total variation (2^{k−2}π^{−k/2}+o(1))·n^{−(k−2)} (≈ 0.359/n for k = 3), with exact χ²-distance Σ_{ρ≠1^n}|C_ρ|^{2−k}. The same law governs the root shapes of a uniform random three-way table in any tiling of hexagon:2612.02507 Thm 3.1; for independent Plancherel λ, μ the rescaled distance of the conditional law tends to |G₁G₂|/√π; with Nwabuisi (hexagon:2612.02414v2) Thm 7.1 the law has an exact polynomial-expected-time sampler although its point probabilities are Kronecker coefficients; the optimal pure-vs-mixed likelihood ratio at typical triples tends to e^{6561/1000}. Informal, for review.
+<!-- kronecker-law-random-multipartite-20261218:end -->
