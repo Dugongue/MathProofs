@@ -10672,3 +10672,8 @@ The input tests are conditional. The unrestricted special-linear to ordinary dec
 <!-- selberg-class-counterexample-crossings-20261218:start -->
 [Crossing the December Selberg-class counterexamples with repository results](SelbergClassCounterexampleCrossings/) — four written reports built on Gu (orthogonality, Zenodo 25302608), Shaibat (real degrees, Hexagon 2612.03803) and Henriksson (GRH, Hexagon 2612.03876): GRH fails in the Selberg class in every real degree d > 9, with off-line zero real parts dense in (1/2, 1); the degrees of the extended Selberg class are exactly {0,1} ∪ [2,∞), and the real-degree threshold in S drops from 60/13 to 80/19; strong multiplicity one fails for exceptional prime sets with Σ1/p < ∞; a local GRH is Π⁰₁-complete for a fixed degree-25 functional equation. Not independently audited.
 <!-- selberg-class-counterexample-crossings-20261218:end -->
+
+
+<!-- hexagon-crossings-top-results-ii:start -->
+[Crossing recent Hexagon preprints with ranked repository results, II](HexagonCrossingsWithTopResultsII/) — four written reports: using resolution and weak factorization in characteristic p (Hexagon book 2612.02076), K₀(Var_F) is not reduced for every field F of characteristic p ∉ {2,3,5,7,11,13,17,29}, with Bittner's presentation and Larsen–Lunts over perfect fields of characteristic p; assuming Ju's c < rad(abc)^3 (2612.03879), the Erdős–Woods conjecture holds with k = 5; Ext-orthogonality over finite-dimensional algebras is Skolem-hard (Ext-support {p^k, p^k+1} over F_p(t)); the weight-monodromy conjecture reduces to schemes of lines of smooth hypersurfaces, with an orbit dichotomy in characteristic p. Not independently audited.
+<!-- hexagon-crossings-top-results-ii:end -->
