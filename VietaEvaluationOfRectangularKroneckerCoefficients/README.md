@@ -2,6 +2,8 @@
 
 Status: informal, for review. Crossover of V. Nwabuisi, hexagon:2612.02414v2 (§8 open problems), with D. Ganz, hexagon:2612.02507 (repository folder KroneckerTilings). Novelty checked against those two papers only; wider literature not searched.
 
+**Correction (prior work).** The Vieta moves (x, y) → (x, kx − y) used below are the classical Sato–Kimura castling transform, and Q_k + k² is its castling invariant. G_k(x, y; s, t) is the dimension of the degree-xyst SL×SL×SL invariants of ℂ^{xs}⊗ℂ^k⊗ℂ^{ys}. The existence (positive versus zero) parts of Theorem 1, the rank-inequality zeros behind Theorem 3, and Nwabuisi's §8.5 identity F(a, c) are already in M. Bryan, Z. Reichstein and M. Van Raamsdonk, arXiv:1708.01645 (Theorem 1.2, Corollary 7.1). What remains new here is the exact value of the coefficient in every degree (Theorem 1 as an evaluation, independent of s and t), the closed form [t even] of Theorem 2, the Lucas-period stretching function [m even] of Theorem 4, and Proposition 5. The follow-up package CastlingAndSaturationHolesForRectangularKroneckerCoefficients works this out and explains the Lucas holes as the castling orbit of the degree-12 invariant of 2×3×3 tensors.
+
 Sources: V. Nwabuisi, "All character-table row sums and almost all Kronecker coefficients are in #P", hexagon:2612.02414v2 (cited below as [N]). D. Ganz, "Relabeling three-way tables and counting Kronecker coefficients", hexagon:2612.02507 (cited as [G]). Repository folders: KroneckerTilings, AtlasCounting.
 
 ## Headline
@@ -125,6 +127,8 @@ The exponent 1 + √2 ≈ 2.414 is below 2 + 1/√2 ≈ 2.707, the omission expo
 - §8.8: the interchange obstruction is correct. If every g_+ − g_− were ≥ 0, then σ ↦ χ^λ(σ²) would be a character whose value at a transposition equals its degree. That makes it trivial, so every square, and hence every 3-cycle, acts trivially; A_n then acts trivially and f^λ = 1.
 
 ## What is new relative to the sources
+
+(See the correction at the top: existence statements, castling moves and the F(a, c) identity are in Bryan–Reichstein–Van Raamsdonk, arXiv:1708.01645. The lines below compare only against [N] and [G].)
 
 - **Theorem 1.** [N] evaluates the single family ν = λ′, μ = (n/2, n/2). [G] has no rectangle evaluation of this kind. New: the evaluation for all rectangle pairs and every equal-row middle label throughout Q_k > 0, through the invariant Q_k. For k = 2 this covers all distinct rectangle pairs.
 - **Theorem 2.** The first part is classical (Pak–Panova). The closed form [t even] for the 3 × 2t box is our computation.
