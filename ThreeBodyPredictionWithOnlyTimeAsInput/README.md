@@ -16,7 +16,7 @@ Doron-Arad and Mossel (arXiv:2612.22767) prove that approximating the distance �
 | 5 | Time-only universality elsewhere. There is a fixed Turing machine on blank tape whose state bit at binary time t is EXP-complete to predict. The same holds for a fixed polynomial ODE with fixed initial data. | PROVED (machine); PROVED MODULO Graça–Campagnolo–Buescu (ODE) |
 | 6 | Bounded mass ratio. Theorem 1 gives no barrier for bounded ratios, because positions and velocities still give exponentially many instances. Only families with polynomially many instances per length collapse. By Theorem 2 no symmetry bounds the ratio. | PROVED (barrier side); hardness OPEN |
 | C1 | There is fixed rational planar data with binary time for which the gap problem is PSPACE-hard. | CONJECTURE |
-| C2 | Theorem 3 holds in the full three-body problem with a small positive third mass. | CONJECTURE |
+| C2 | Theorem 3 holds in the full three-body problem with a small positive third mass. | Update: PROVED MODULO a timed form of Alekseev's theorem in the follow-up package FixedThreeBodyOrbitsRealisationSpectrum (Alekseev's classical setting; only the timed coding is unverified) |
 | C3 | Equal masses, with the small parameter supplied by a hierarchical scale separation, still give PSPACE-hardness when the data vary. | CONJECTURE |
 
 ---
@@ -177,7 +177,7 @@ Let S be rational, or polynomial-time computable real, and collision-free for al
 
 This is a fixed polynomial system Ẏ = p(Y) of fixed dimension, and along the solution ‖Y(s)‖ ≤ poly(Γ_S(s)).
 
-By Pouly–Graça (TCS 626, 2016), Y(t) can be computed to absolute error 2^{−μ} in time polynomial in t, μ and the curve length ∫₀ᵗ max(1, ‖Y‖)^{deg p} ds, for fixed p and dimension. Here that is poly(t, μ).
+By Pouly–Graça (TCS 626, 2016), Y(t) can be computed to absolute error 2^{−μ} in time polynomial in t, μ and the curve length ∫₀ᵗ max(1, ‖Y‖)^{deg p} ds, for fixed p and dimension. Here that is poly(t, μ). (Correction: that complexity theorem is stated for rational initial data; for polynomial-time computable real data, combine it with Pouly–Graça's initial-value dependency theorem (arXiv:1409.0451). The conclusion is unchanged.)
 
 Since D_S(t) ≥ 1/Γ_S(t), absolute error 2^{−μ} with μ = O(log Γ_S(t)) gives a factor-2 approximation. Unary t costs poly(t) = poly(|t|); binary t costs poly(2^{|t|}). ∎
 
@@ -234,7 +234,7 @@ So "only time as input" hardness is a property a fixed dynamical system *can* ha
 
 1. **(Main, refined.)** Is there fixed rational planar three-body data S such that FD(S, binary ℚ, 2^{ℓ^δ}) is PSPACE-hard? By Theorems 1, 3 and 4 such S must be read at dense times, must not be computably (quasi-)periodic, and must store unbounded information in the low-order behaviour of a rational initial point. If its growth is polynomial, the problem is in EXP.
 2. Exact comparison (ρ ≡ 1) with unary time: does PSPACE ≤ᵖₘ {(1ᵏ, r) : D(k) > r} imply P = PSPACE? This set combines a tally index with a threshold (P-selective) structure. Each alone collapses: Berman for tally sets, Selman for P-selective sets. Their combination is not covered by Lemma 1.
-3. Does Theorem 3 hold for the full three-body problem with positive third mass (C2)? Can the datum be a computable real when L is decidable, and a polynomial-time computable real when L ∈ EXP? If so, the remaining gap to rational data is exactly the question of rational points carrying computational content.
+3. Does Theorem 3 hold for the full three-body problem with positive third mass (C2)? Can the datum be a computable real when L is decidable, and a polynomial-time computable real when L ∈ EXP? If so, the remaining gap to rational data is exactly the question of rational points carrying computational content. (Update: answered in FixedThreeBodyOrbitsRealisationSpectrum — every decidable language is realised by a low-degree datum, and under an effective-horseshoe hypothesis by a computable datum, with EXP realised by polynomial-time computable data.)
 4. Bounded mass ratio (C3), and fixed masses with varying positions.
 5. Under the growth bound of Theorem 4, is FD(S, binary) ever EXP-hard for rational three-body S?
 
