@@ -10744,3 +10744,8 @@ Four new theorems, each combining a Universal Engine method with a December top-
 <!-- tisl-reduces-to-search-ti-20261218:start -->
 [Special-linear tensor isomorphism reduces to search](SpecialLinearTensorIsomorphismReducesToSearch/) — over every F_q, TI_SL reduces to search-TI by a randomised polynomial-time one-sided-error Turing reduction with 1 + O(log q) queries, on every input, with no rigidity, promise or average-case hypothesis (factorisation of part of q−1 needed only for large q). So Open Question 1.9 of Chen–Grochow–Qiao–Tang–Zhang (arXiv 2306.03135) follows from search-to-decision for TI, and TI_SL ≤_R TI in time q^{O(min n_i)}. In the repository's structure-query model the chain TI < TI_SL < search-TI is strict (conditional on unaudited notes). Does not settle 1.9. Informal, for review.
 <!-- tisl-reduces-to-search-ti-20261218:end -->
+
+
+<!-- pc-degree-bounded-rank-ti-20261218:start -->
+[Polynomial-calculus degree of bounded-rank tensor isomorphism](PolynomialCalculusDegreeOfBoundedRankTensorIsomorphism/) — isomorphism of tensors of rank (or border rank, or flattening rank) at most r has PC degree between c·r and 6(q−1)r²+12 over F_q with field equations: Galesi–Grochow–Pitassi–She (arXiv 2305.19320) Open Question 7.1 up to a quadratic gap, and 7.4 in full (bounded border-rank TI in polynomial time over F_q and Q̄). Also: onto-FPHP^m_n has PC degree ≤ n below NS degree n+1 for 2 ≤ n ≤ p−1. Informal, for review.
+<!-- pc-degree-bounded-rank-ti-20261218:end -->
