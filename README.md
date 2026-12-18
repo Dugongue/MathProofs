@@ -10699,3 +10699,8 @@ The input tests are conditional. The unrestricted special-linear to ordinary dec
 
 Four new theorems, each combining a Universal Engine method with a December top-50 entry. (1) On a Bernoulli shift, a forward rule with amenable or freely generated directions has a nonconstant solution exactly when the directions contain a positive cycle; this answers Wang's Question 5.2 negatively for amenable direction groups. (2) Rank and border rank of 0/1 tensors are APX-hard over every field, and rank over Q is undecidable while border rank over Q is decidable. (3) For forall-exists sentences over Z, two existential unknowns is the exact undecidability threshold, while one unknown gives a coNP-complete problem. (4) Computing all 2x2 minors of a 2 x m matrix costs exactly C(m,2)+m-1 multiplications. Informal, for review.
 <!-- universal-engine-top-fifty-crossings:end -->
+
+
+<!-- mapping-degrees-onto-cpn:start -->
+[Mapping degrees onto complex projective space](MappingDegreesOntoComplexProjectiveSpace/) — for every n ≥ 3 the mapping-degree sets D(M, CP^n), M closed simply connected 2n-manifolds, are exactly the value sets of integral symmetric n-linear forms. Existence of a degree-one map onto CP^n is decidable for n ≤ 2 (twelve explicit sets in dimension four) and c.e.-complete for every n ≥ 4; n = 3 is equivalent to representation of integers by integral cubic forms and stays open. For even n no manifold has degree set {±k^n}, so CP^n is not a universal target, in contrast with the aspherical nine-manifold. Informal, not independently audited.
+<!-- mapping-degrees-onto-cpn:end -->
