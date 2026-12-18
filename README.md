@@ -10719,3 +10719,8 @@ Four new theorems, each combining a Universal Engine method with a December top-
 <!-- randomness-does-not-help-parity-trees-singularity:start -->
 [Randomness does not help parity trees for matrix singularity](RandomnessDoesNotHelpParityTreesForSingularity/) — every zero-error randomized (or nondeterministic) parity decision tree for singularity of an n×n matrix over F_2 makes at least n(n+1)/2 parity queries on every nonsingular input, so zero-error randomized, certificate and deterministic parity complexity all equal n(n+1)/2 (via the Quinlan / de Seguins Pazzis bound on affine spaces of nonsingular matrices). Bounded-error: Θ(n²) via Sun–Wang. Digraph F-freeness is Θ(n²) in every query model (folklore method). Corrects a remark in ExactQueryComplexityIII. Informal, for review.
 <!-- randomness-does-not-help-parity-trees-singularity:end -->
+
+
+<!-- integral-zeros-random-conics:start -->
+[Integral zeros of random conics exceed 1/H](IntegralZerosOfRandomConicsExceedOneOverH/) — for a random f(x,y) of degree ≤ 2 with integer coefficients uniform in [−H, H], the probability of an integral zero is at least (c₂/4 − o(1)) log H / H with an explicit integral c₂ ≈ 3.83, so the ≍ 1/H law of IntegralZerosOfRandomPlaneCurves genuinely needs degree ≥ 3; exact asymptotic (c₂ log B + O(1))/H for zeros of height ≤ B ≤ H^{1/4}; elliptic conics and square discriminants contribute only O(H^{−1+ε}), so the excess comes from Pell-type hyperbolas. Informal, for review.
+<!-- integral-zeros-random-conics:end -->
