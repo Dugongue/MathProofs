@@ -10642,3 +10642,8 @@ The input tests are conditional. The unrestricted special-linear to ordinary dec
 <!-- proofatlas-closing-attempts-20261218:start -->
 [ProofAtlas closing attempts: Set Cover, H10 over C(t), Zilber quasiminimality, Evasiveness](ProofAtlasClosingAttemptsSetCoverH10ZilberEvasiveness/): four ProofAtlas top-500 problems (#154, #256, #332, #365) attacked with 2026 results (SETH false, Schanuel, ω = 9/4). All four remain open. New: SeCoCo is equivalent to its uniformly dense restriction; a degree-bounded Lefschetz transfer plus an explicit sentence that is false in C(t) and true in every F̄_p(t), p odd; unconditional quasiminimality for existential sets with one or two exponentiated variables; evasiveness of regular-uniform properties for n = 2u when u has a prime factor ≥ √u. Not independently audited.
 <!-- proofatlas-closing-attempts-20261218:end -->
+
+
+<!-- four-heap-invariant-game-undecidable-outcome:start -->
+[A four-heap invariant game whose outcome is undecidable](FourHeapInvariantGameWithUndecidableOutcome/) — one fixed finite move set M ⊂ Z^4 (moves may add matches) whose drawn positions are Π⁰₁-complete and P-positions Σ⁰₁-complete, answering negatively the third question of Larsson–Wästlund, "From heaps of matches to the limits of computability" (arXiv 1202.0664); the machine state is stored in two heaps of constant sum, so no control states are needed. One heap is always decidable, so the threshold is 2, 3 or 4. Also: for amenable groups, no measurable Sprague–Grundy function exists on Bernoulli shifts for one-directional move sets (companion to the free-group forward-rule theorem; likely folklore). Informal, for review.
+<!-- four-heap-invariant-game-undecidable-outcome:end -->
