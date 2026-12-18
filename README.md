@@ -10692,3 +10692,10 @@ The input tests are conditional. The unrestricted special-linear to ordinary dec
 <!-- arrow-theorems-on-trees-three-letter-forward-rules:start -->
 [Arrow-type impossibility on free-group trees](ArrowTheoremsOnTreesThreeLetterForwardRules/) — complete classification, by hand, of which forward rules F: A^2 → A with |A| = 3 admit nonconstant weak limits of factor-of-IID solutions on F_2 (16,719 rigid, 2,964 not; closes the 792 cases left open by ForwardRuleRigidityAndCapacityEntropy): non-rigid exactly for permutation dictators, "anti-dictator" letters, or a dictator letter with a resettable residual. General tools for every alphabet and arity: a cycle criterion (decidable, stronger than non-dictatorship), a pinning principle (tree analogue of Kalais noise-stability proof of Arrows theorem) and a contraction principle via endogeny (Aldous–Bandyopadhyay). Extends the free-group forward-rule theorem. Informal, for review.
 <!-- arrow-theorems-on-trees-three-letter-forward-rules:end -->
+
+
+<!-- universal-engine-top-fifty-crossings:start -->
+### [Universal Engine methods applied to top-50 results](UniversalEngineTopFiftyCrossings/README.md)
+
+Four new theorems, each combining a Universal Engine method with a December top-50 entry. (1) On a Bernoulli shift, a forward rule with amenable or freely generated directions has a nonconstant solution exactly when the directions contain a positive cycle; this answers Wang's Question 5.2 negatively for amenable direction groups. (2) Rank and border rank of 0/1 tensors are APX-hard over every field, and rank over Q is undecidable while border rank over Q is decidable. (3) For forall-exists sentences over Z, two existential unknowns is the exact undecidability threshold, while one unknown gives a coNP-complete problem. (4) Computing all 2x2 minors of a 2 x m matrix costs exactly C(m,2)+m-1 multiplications. Informal, for review.
+<!-- universal-engine-top-fifty-crossings:end -->
