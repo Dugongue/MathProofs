@@ -10413,3 +10413,15 @@ One binary tensor encodes polynomial feasibility over every field by simultaneou
 
 [Stabilizer transitions](TensorStabilizersAndSlices/StabilizerTransitions.md) gives the critical windows for uniform and nonzero tensors under independent base changes at every fixed order at least three, with consequences for complete listing. [Derived subspaces](TensorStabilizersAndSlices/DerivedSlices.md) gives deterministic polynomial comparison in the dimensions and field size on a recognizable class of trilinear forms over odd finite fields. Both notes contain informal proofs.
 <!-- tensor-stabilizer-transitions-and-derived-slices:end -->
+
+
+<!-- tensor-symmetries-and-widths:start -->
+### Symmetries of tensors and matrix spaces
+
+These informal proofs treat independent changes of basis over finite fields.
+
+- [Concise tensors](TensorSymmetriesAndWidths/ConciseSymmetries.md) gives the leading extra-symmetry probability and improves the range of bounded stabilizer moments by using commuting subgroups.
+- [Rectangular tensors](TensorSymmetriesAndWidths/RectangularTransitions.md) identifies the zero and rank-one transitions for bounded aspect ratios.
+- [Matrix spaces](TensorSymmetriesAndWidths/MatrixSpaceMoments.md) bounds stabilizer moments across widths and transfers complete listing bounds to uniform equivalence classes at growing widths.
+- [Extension fields](TensorSymmetriesAndWidths/ExtensionFields.md) compares a recognizable tensor family in deterministic polynomial bit time at fixed odd characteristic and relates witness generation to square-root extraction.
+<!-- tensor-symmetries-and-widths:end -->
