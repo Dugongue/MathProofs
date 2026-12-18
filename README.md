@@ -10739,3 +10739,8 @@ Four new theorems, each combining a Universal Engine method with a December top-
 <!-- stable-bundle-murphy-fixed-products:start -->
 [Murphy's law for stable bundles on fixed products, and rational curves on complete intersections](StableBundleMurphyLawOnFixedProductsAndRationalCurvesOnCompleteIntersections/) — on S × Y, with S the fixed polarized surface of OnePolarizedSurface and Y any smooth projective variety with H^i(O_Y) = 0 for i > 0, every connected projective scheme over Q̄ is a full connected component of the moduli of slope-stable bundles; so S × P^(n−2) is one simply connected n-fold over Q with this Murphy's law in every dimension n ≥ 2 (dimensions 3 and 4 new). Existence of a smooth rational curve on a smooth complete intersection over Q is c.e.-complete in every codimension for large N and degree, while Σ(d_j+1) ≤ 2N−2 forces a line. Conditional on the repository notes used; informal, not independently audited.
 <!-- stable-bundle-murphy-fixed-products:end -->
+
+
+<!-- tisl-reduces-to-search-ti-20261218:start -->
+[Special-linear tensor isomorphism reduces to search](SpecialLinearTensorIsomorphismReducesToSearch/) — over every F_q, TI_SL reduces to search-TI by a randomised polynomial-time one-sided-error Turing reduction with 1 + O(log q) queries, on every input, with no rigidity, promise or average-case hypothesis (factorisation of part of q−1 needed only for large q). So Open Question 1.9 of Chen–Grochow–Qiao–Tang–Zhang (arXiv 2306.03135) follows from search-to-decision for TI, and TI_SL ≤_R TI in time q^{O(min n_i)}. In the repository's structure-query model the chain TI < TI_SL < search-TI is strict (conditional on unaudited notes). Does not settle 1.9. Informal, for review.
+<!-- tisl-reduces-to-search-ti-20261218:end -->
