@@ -10425,3 +10425,15 @@ These informal proofs treat independent changes of basis over finite fields.
 - [Matrix spaces](TensorSymmetriesAndWidths/MatrixSpaceMoments.md) bounds stabilizer moments across widths and transfers complete listing bounds to uniform equivalence classes at growing widths.
 - [Extension fields](TensorSymmetriesAndWidths/ExtensionFields.md) compares a recognizable tensor family in deterministic polynomial bit time at fixed odd characteristic and relates witness generation to square-root extraction.
 <!-- tensor-symmetries-and-widths:end -->
+
+
+<!-- symmetry-moments-and-restrictions:start -->
+### Symmetry moments, hidden graphs and restricted counts
+
+Four informal proofs study how stabilizer size and observable symmetry labels interact.
+
+- [Dense matrix spaces](SymmetryMomentsAndRestrictions/DenseMatrixTransition.md) gives the leading moment threshold at every fixed positive width ratio, including one seventh of the ambient dimension at half width. It also describes the subspaces favored above the threshold and the cost of listing equivalences.
+- [Rectangular tensors](SymmetryMomentsAndRestrictions/DeterminantTransitions.md) treats coupled determinant and permutation constraints at both stabilizer transitions.
+- [Hidden graph tensors](SymmetryMomentsAndRestrictions/GraphDeterminants.md) reduces exact joint determinant counts on a recognizable family to graph isomorphism and proves a converse for determinant-one decision.
+- [Restricted observations](SymmetryMomentsAndRestrictions/SymmetryObservations.md) recovers the joint distribution of symmetry images and kernel orders from moment tables, with a finite calculation over the ternary field.
+<!-- symmetry-moments-and-restrictions:end -->
