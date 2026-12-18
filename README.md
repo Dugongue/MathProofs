@@ -10442,3 +10442,13 @@ Four informal proofs study how stabilizer size and observable symmetry labels in
 <!-- analytic-rank-of-bilinear-maps:start -->
 [Analytic rank of bilinear maps along finite-field extensions](AnalyticRankOfBilinearMaps/) — 11 written results extending Tanaka (Hexagon 2612.03043) to order 3: an explicit 4 x 4 x 4 tensor over every F_q whose analytic rank over F_{q^m} tends to 4 along odd m and 3 along even m, with exact point counts; convergence holds iff a top component of the zero set is defined over F_q, and always when GR <= 2 or a side is at most 3; 4/3 <= C_3 <= 2 for the constant in AR <= C·GR. Not independently audited; counts compared with enumeration over F_2 to F_64.
 <!-- analytic-rank-of-bilinear-maps:end -->
+
+
+<!-- tensor-graph-and-special-linear:start -->
+### Graph and special-linear tensor isomorphism
+
+Two research notes with informal proofs over each fixed finite field.
+
+- [A common graph class](TensorGraphAndSpecialLinear/CommonGraphClass.md) proves many-one equivalence of graph isomorphism and both tensor decisions on a recognizable class of concise tensors with scalar centroid. The construction includes characteristic two.
+- [Fixing one mode](TensorGraphAndSpecialLinear/OneModeTransport.md) gives an adaptive reduction of joint determinant counts and witnesses to ordinary tensor isomorphism. It takes polynomial time when the largest field-weighted simple multiplicity in the radical layers of one mode is logarithmic. The unrestricted polynomial reverse reduction remains open.
+<!-- tensor-graph-and-special-linear:end -->
