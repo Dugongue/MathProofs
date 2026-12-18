@@ -10876,3 +10876,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- alpha-permanent-inverse-m:start -->
 [Principal α-permanents of inverse M-matrices: answers to three open problems of Sra](AlphaPermanentsOfInverseMMatrices/) — for Suvrit Sra (Hexagon 2610.00727): Open problem (c) yes, log-supermodular for α ≥ 4(n−2) with optimal threshold Θ(n); order ≤ 4 always satisfies the permanental Koteljanskii inequality (his 5×5 counterexample is minimal); Open problem (d) no, his own 5×5 matrix is not Lorentzian. Not independently audited.
 <!-- alpha-permanent-inverse-m:end -->
+
+
+<!-- schur-sampling-transition-20261218:start -->
+[The weak Schur sampling transition for random pure states](SchurSamplingTransitionForRandomPureStates/) — for n copies of a Haar-random pure state on C^d⊗C^D with weak Schur sampling on the first factor, d → ∞, D = o(d³) and n/D → τ, the total variation distance from the maximally mixed outcome law tends to 2Φ(τ/(2√2)) − 1, with a lognormal likelihood ratio N(−τ²/4, τ²/2) driven by the content sum, the same shape as Nwabuisi's Thm 6.5 (hexagon:2612.02414v2). Tripartite threshold n ≍ d² per local diagram; fixed d gives 1 − TV ≤ C(log n/n)^{(d²−1)/2}; a CLT for Schur–Weyl measure at every d(n). Also KL(Kronecker law ‖ Pl^{⊗k}) = (2^{k−3}+o(1))n^{−2(k−2)}, KL/χ² limits along Nwabuisi Thm 6.5, and for balanced self-conjugate λ, n·TV(P_{λ,μ}, Pl) ⇒ |β||G|/√(2π) (E → 1/π for squares, 1/(2π) for staircases). Informal, for review.
+<!-- schur-sampling-transition-20261218:end -->
