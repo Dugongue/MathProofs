@@ -10479,3 +10479,16 @@ Three research notes with informal proofs over each fixed finite field.
 - [Local ranks and codes](TensorCancellationAndCodes/LocalRankCodes.md) relates ordinary tensor isomorphism at logarithmic local rank to permutation code equivalence. Two tests on the linear dependencies suffice for reduction to graph isomorphism even with unbounded piece dimensions and incidence.
 - [Graph symmetry barrier](TensorCancellationAndCodes/GraphSymmetryBarrier.md) gives an exponential lower bound for graphs required to recover the entire stabilizer as a quotient of a subgroup. It leaves decision reductions open.
 <!-- tensor-cancellation-and-codes:end -->
+
+
+<!-- decision-and-symmetry:start -->
+### Decision reductions and large tensor symmetries
+
+Three research notes with informal proofs over fixed finite fields.
+
+- [Seven positions](DecisionAndSymmetry/SevenPositionTransport.md) preserves the full set of determinant triples while adjoining a large symplectic action. On hidden copies the core comparison can be recovered without representing this group on graph vertices.
+- [One code comparison](DecisionAndSymmetry/DeterminantCodeDecision.md) compiles prescribed determinant constraints on small local spaces and kernels into permutation equivalence over a residue ring, or over a different finite field for prime-power multiplicative order.
+- [Dependency graphs](DecisionAndSymmetry/DependencyGraphs.md) gives two sufficient tests for graph comparison and exhibits many inequivalent binary self-dual examples indistinguishable by the specified local statistics.
+
+The unrestricted reductions from tensor isomorphism to graph isomorphism and from special-linear to ordinary tensor isomorphism remain open.
+<!-- decision-and-symmetry:end -->
