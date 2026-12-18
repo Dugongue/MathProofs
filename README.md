@@ -10437,3 +10437,8 @@ Four informal proofs study how stabilizer size and observable symmetry labels in
 - [Hidden graph tensors](SymmetryMomentsAndRestrictions/GraphDeterminants.md) reduces exact joint determinant counts on a recognizable family to graph isomorphism and proves a converse for determinant-one decision.
 - [Restricted observations](SymmetryMomentsAndRestrictions/SymmetryObservations.md) recovers the joint distribution of symmetry images and kernel orders from moment tables, with a finite calculation over the ternary field.
 <!-- symmetry-moments-and-restrictions:end -->
+
+
+<!-- analytic-rank-of-bilinear-maps:start -->
+[Analytic rank of bilinear maps along finite-field extensions](AnalyticRankOfBilinearMaps/) — 11 written results extending Tanaka (Hexagon 2612.03043) to order 3: an explicit 4 x 4 x 4 tensor over every F_q whose analytic rank over F_{q^m} tends to 4 along odd m and 3 along even m, with exact point counts; convergence holds iff a top component of the zero set is defined over F_q, and always when GR <= 2 or a side is at most 3; 4/3 <= C_3 <= 2 for the constant in AR <= C·GR. Not independently audited; counts compared with enumeration over F_2 to F_64.
+<!-- analytic-rank-of-bilinear-maps:end -->
