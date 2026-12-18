@@ -16,7 +16,7 @@ Throughout, **(J)** denotes Ju's Theorem 1.1: *every triple of coprime positive 
 | C | Packing criterion: under c ≤ K·rad(abc)^λ, every finite set of shifts I whose identity-packing value v(I) exceeds λ admits only finitely many pairs x < y with rad(x+i) = rad(y+i) for all i ∈ I, with an explicit bound. Window values: v(3) = 2, v(4) ≥ 5/2, v(5) ≥ 7/2, v(6) ≥ 4. So k = 3, 4, 5, 6 follow from any explicit abc with λ < 2, 5/2, 7/2, 4 respectively | PROVED |
 | D | (J) ⇒ the five-position pattern {0, 2, 3, 4, 6} is rigid: rad(x+i) = rad(y+i) for i ∈ {0,2,3,4,6} implies x = y (open question 2 of ErdosWoodsFromExplicitABC.md) | PROVED (from J) |
 | E | Barrier: for \|I\| ≤ 4, v(I) ≤ 3 (Mason–Stothers), and adding shifts of x as well as y gives nothing new (reduction lemma). So this method cannot obtain k = 4 from exponent 3 | PROVED (statement about the method) |
-| F | Baker's explicit abc conjecture ⇒ Erdős–Woods with k = 3, with no exceptional pairs | CONDITIONAL (Baker's explicit abc, via the Laishram–Shorey bound c < rad(abc)^{7/4}) |
+| F | Baker's explicit abc conjecture ⇒ Erdős–Woods with k = 3, with no exceptional pairs | CONDITIONAL (Baker's explicit abc); KNOWN: Shorey–Tijdeman, arXiv 1612.05438, Thm 9.1 |
 
 ---
 
@@ -131,7 +131,7 @@ Identities that use D = y − x as a factor do exist, for example (y+i)(x+j) −
 
 *Proof.* Suppose x < y and let P = rad(y(y+1)(y+2)). Lemma 0 gives P ≤ y − 1. Apply the hypothesis to y(y+2) + 1 = (y+1)^2: (y+1)^2 < P^{7/4} < y^{7/4}, which is false for every y ≥ 1. ∎
 
-Under the plain abc conjecture (exponent 1 + ε with an ineffective constant) the same identity gives k = 3 for all but finitely many pairs; this is Langevin's observation. The point of Proposition F is that Baker's explicit form leaves no exceptional pairs. We did not find this in the supplied sources, though it is a two-line remark and may well be known. The note ErdosWoodsFromExplicitABC.md (Remark (1) after Theorem 6) said only that Baker's form gives k = 7. With exponent 7/4 < 2 it gives k = 3 outright.
+Under the plain abc conjecture (exponent 1 + ε with an ineffective constant) the same identity gives k = 3 for all but finitely many pairs; this is Langevin's observation. The point of Proposition F is that Baker's explicit form leaves no exceptional pairs. This is already Theorem 9.1 of Shorey and Tijdeman, "Arithmetic properties of blocks of consecutive integers" (arXiv 1612.05438, Section 9), with essentially the same proof; it is included only for completeness and is not claimed as new. The note ErdosWoodsFromExplicitABC.md (Remark (1) after Theorem 6) said only that Baker's form gives k = 7. With exponent 7/4 < 2 it gives k = 3 outright.
 
 ---
 
@@ -142,7 +142,7 @@ Under the plain abc conjecture (exponent 1 + ε with an ineffective constant) th
 - C: the fractional-packing method (multiplying weighted abc inequalities across several identities) and its exponent thresholds λ < v(k), with v(4) ≥ 5/2, v(5) ≥ 7/2, v(6) ≥ 4. Previously a single identity of degree > λ was required, which needed window 7 at λ = 3.
 - D: closes open question 2 of ErdosWoodsFromExplicitABC.md, where emptiness of {0,2,3,4,6} was enumeration-only; the bound improves from y < 384 to y < 48.
 - E: answers open question 1 of ErdosWoodsFromExplicitABC.md for the identity method. Mason–Stothers makes the identity search finite, so "none at any degree" holds, and Lemmas E1 and E2 give the exact limit: 5 shifts at exponent 3.
-- F: corrects the remark in ErdosWoodsFromExplicitABC.md. Baker's explicit abc gives k = 3, not merely k = 7.
+- F: not new; Shorey–Tijdeman (arXiv 1612.05438, Thm 9.1). It corrects the remark in ErdosWoodsFromExplicitABC.md, which said only k = 7.
 
 Not reached (part (b) targets). Each of these needs an exponent below 3 in the standard deduction, and the packing method does not change that, because each problem supplies a single identity on at most three positions (Lemma E1):
 - three consecutive powerful numbers, or three powerful numbers in arithmetic progression: λ < 4/3;

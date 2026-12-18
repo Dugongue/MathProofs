@@ -13,7 +13,7 @@ Four written reports. They follow up [HexagonCrossingsWithTopResults](../Hexagon
 
 ## Credits
 
-Bhatt–Kollár (resolution and weak factorization in positive characteristic; Hexagon 2612.02076, 2612.03957); Ju (Hexagon 2612.03879); Gladden (Hexagon 2612.03907); Goel (Hexagon 2612.03664); Liang (Hexagon 2612.03852); the Auslander–Reiten counterexample preprint (Hexagon 2612.03868); Tang (Hexagon 2610.00143); Bittner; Larsen–Lunts; Annala–Satriano–Sundbo; Waterhouse; Derksen (Skolem–Mahler–Lech in positive characteristic); Størmer. Repository notes used: GrothendieckRingNotReduced, LinesOnCompleteIntersections, ManinGanzOrdinaryIsomorphism, HexagonCrossingsWithTopResults.
+Bhatt–Kollár (resolution and weak factorization in positive characteristic; Hexagon 2612.02076, 2612.03957); Ju (Hexagon 2612.03879); Gladden (Hexagon 2612.03907); Goel (Hexagon 2612.03664); Liang (Hexagon 2612.03852); the Auslander–Reiten counterexample preprint (Hexagon 2612.03868); Tang (Hexagon 2610.00143); Bittner; Larsen–Lunts; Annala–Satriano–Sundbo; Waterhouse; Derksen (Skolem–Mahler–Lech in positive characteristic); Størmer; Shorey–Tijdeman (arXiv 1612.05438, Thm 9.1: Erdős–Woods for k ≥ 3 under the explicit abc conjecture, which is Proposition F of ErdosWoodsFiveShifts.md). Repository notes used: GrothendieckRingNotReduced, LinesOnCompleteIntersections, ManinGanzOrdinaryIsomorphism, HexagonCrossingsWithTopResults.
 
 ## Open questions
 
