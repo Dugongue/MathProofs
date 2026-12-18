@@ -10906,3 +10906,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- quantum-iso-quasigroups-classical:start -->
 [Quantum isomorphism of quasigroups and tensors is classical](QuantumIsomorphismOfQuasigroupsAndTensorsIsClassical/) — for finite groups, quasigroups (Latin squares) and semifields every quantum homomorphism/isomorphism/isotopism is classical with no commutation assumed (C*(Γ→Λ) ≅ C(Hom(Γ,Λ))); same for bilinear maps over F_q (class-two exponent-p groups) and 3-tensors under the game definition, so quantum TI = TI and does not inherit the undecidability of quantum graph isomorphism; NPA level ⌊log₂ n⌋+7 decides quasigroup quantum isomorphism. General 3-tensor quantum isotopy OPEN. Informal, not independently audited.
 <!-- quantum-iso-quasigroups-classical:end -->
+
+
+<!-- av-nilpotency-index-char-p:start -->
+[Exact nilpotency index of abelian-variety classes in characteristic p](NilpotencyIndexOfAbelianVarietyClassesInCharacteristicP/) — in Poonen's ring Z[AV_k] every nilpotent satisfies z^{r(k)+1} = 0, r(k) = number of isogeny classes of simple abelian varieties with totally definite quaternion endomorphism algebra; exact index 2 over F̄_p and F_q (q non-square), 3 over F_q (q square; p = 2, q = 4^m, m odd PARTIAL); same in K₀(Var_k) for the abelian-variety subring given resolution + weak factorization. Corrects the F̄_p "every order" clause of GrothendieckRingNotReduced/Extensions.md Thm 4.3. Informal, not independently audited.
+<!-- av-nilpotency-index-char-p:end -->
