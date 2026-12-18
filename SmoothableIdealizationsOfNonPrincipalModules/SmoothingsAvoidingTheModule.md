@@ -4,7 +4,7 @@
 
 
 
-Field $\mathbb C$. Algebras are finite-dimensional, commutative, associative, unital. An algebra of dimension $N$ is *smoothable* if its structure constants lie in the Zariski closure of the $\mathrm{GL}_N$-orbit of $\mathbb C^N$. Smoothable pairs, principal modules and border rank are as in the brief.
+Field $\mathbb C$. Algebras are finite-dimensional, commutative, associative, unital. An algebra of dimension $N$ is *smoothable* if its structure constants lie in the Zariski closure of the $\mathrm{GL}_N$-orbit of $\mathbb C^N$. Smoothable pairs, principal modules and border rank are as in the README of this package and in ALG.
 
 **Setting.** $U$, $M_0$, $M_1$ have dimensions $r,a,b$; $\tau\in U^*\otimes M_0^*\otimes M_1$, written $\tau(u,\xi)\in M_1$, with slices $\tau_u=\tau(u,\cdot)\in\mathrm{Hom}(M_0,M_1)$ and slice space $U_0=\{\tau_u\}$. $\tau$ is *concise* if $u\mapsto\tau_u$ is injective, the $\tau_u$ have no common kernel, and their images span $M_1$; *minimal format* means $a+b=n=r+1$. The square-zero module is $M=M_0\oplus M_1$ over $\mathbb C[U]$. The idealization is
 $$A(\tau)=\mathbb C\oplus U\oplus M_0\oplus M_1,\qquad u\cdot\xi=\tau(u,\xi),\ \text{all other products of } U,M_0,M_1 \text{ zero},$$
