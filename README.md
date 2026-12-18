@@ -10518,3 +10518,17 @@ Four research notes with informal proofs over fixed finite fields.
 
 The map-extension bounds do not exclude decision reductions that preserve only the answer. The unrestricted reverse reduction remains open.
 <!-- radical-depth-and-torsion:end -->
+
+
+<!-- local-tensor-decisions:start -->
+### Local multiplication and tensor orientation
+
+Four research notes with informal proofs over fixed finite fields.
+
+- [One constrained mode](LocalTensorDecisions/LocalOrientation.md) transfers the full special-linear tensor problem to commutative local algebras with radical cube zero, or to determinant-one conjugacy of commuting regular radical spaces.
+- [Small sets defined by multiplication](LocalTensorDecisions/MultiplicationLoci.md) gives a polynomial test for inputs on which ordinary tensor decisions recover orientation. It includes graph-isomorphism-hard examples and an explicit failure case.
+- [Hidden local presentations](LocalTensorDecisions/HiddenLocalDecision.md) gives a recognizable class with scalar-adjoint cores on which one ordinary tensor comparison suffices for oriented decision.
+- [Quadratic relations](LocalTensorDecisions/QuadraticRelationOrientation.md) places the determinant constraint on a single space of relations of linear codimension and gives a separate sufficient test using squares.
+
+The input tests are conditional. The unrestricted special-linear to ordinary decision reduction remains open.
+<!-- local-tensor-decisions:end -->
