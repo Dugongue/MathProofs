@@ -10492,3 +10492,15 @@ Three research notes with informal proofs over fixed finite fields.
 
 The unrestricted reductions from tensor isomorphism to graph isomorphism and from special-linear to ordinary tensor isomorphism remain open.
 <!-- decision-and-symmetry:end -->
+
+
+<!-- orientation-transfers:start -->
+### Where tensor orientation information goes
+
+A [guide and worked example](OrientationTransfers/OrientationGuide.md) connect four research notes with informal proofs.
+
+- [Algebra volume](OrientationTransfers/AlgebraVolume.md) transfers the unrestricted special-linear question to determinant-one comparison of associative algebras of bounded radical depth over each fixed finite field.
+- [Characteristic](OrientationTransfers/TranslationCharacteristic.md) proves an exponential dimension bound for bounded-order systems enforcing a global sum while lifting the specified symmetries with a kernel of coprime order.
+- [Linear measurements](OrientationTransfers/OrientationMeasurements.md) transfers finite-field determinant bounds to a single ordinary tensor orbit.
+- [Modular profiles](OrientationTransfers/ModularTensorProfiles.md) characterizes prime-modulus linear homomorphism profiles and proves two congruences for tensors with a common symplectic action.
+<!-- orientation-transfers:end -->
