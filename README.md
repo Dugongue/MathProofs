@@ -10667,3 +10667,8 @@ The input tests are conditional. The unrestricted special-linear to ordinary dec
 <!-- tensor-rank-function-fields-char-p-20261218:start -->
 [Tensor rank over function fields of positive characteristic](TensorRankOverFunctionFieldsOfPositiveCharacteristic/) — for each prime p, one fixed tensor format, threshold and family over F_p[t] has the same Σ⁰₁-complete sublevel set of "rank over k(t) ≤ r" for every field k of characteristic p, algebraically closed included (via ArtinSchreierH10, priority Fehm arXiv 2612.11560, and Shitov). In characteristic 0: TI and every orbit problem decidable over Q̄(t) and C(t); rank over C(t) decidable iff H10(C(t)) is; rank ≤ 3 decidable over Q, number fields and F_q(t), q odd; algebraic Q-border rank differs from real border rank (Q(√2)). Informal, for review.
 <!-- tensor-rank-function-fields-char-p-20261218:end -->
+
+
+<!-- selberg-class-counterexample-crossings-20261218:start -->
+[Crossing the December Selberg-class counterexamples with repository results](SelbergClassCounterexampleCrossings/) — four written reports built on Gu (orthogonality, Zenodo 25302608), Shaibat (real degrees, Hexagon 2612.03803) and Henriksson (GRH, Hexagon 2612.03876): GRH fails in the Selberg class in every real degree d > 9, with off-line zero real parts dense in (1/2, 1); the degrees of the extended Selberg class are exactly {0,1} ∪ [2,∞), and the real-degree threshold in S drops from 60/13 to 80/19; strong multiplicity one fails for exceptional prime sets with Σ1/p < ∞; a local GRH is Π⁰₁-complete for a fixed degree-25 functional equation. Not independently audited.
+<!-- selberg-class-counterexample-crossings-20261218:end -->
