@@ -10866,3 +10866,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- cartographic-dim-five:start -->
 [Dimension five in Grothendieck's cartographic recognition problem](CartographicRecognitionInDimensionFive/) — for F. Alderliefste (Hexagon 2612.00478; decidable n ≤ 4, undecidable n ≥ 6): dimension-5 recognition is many-one equivalent to simple connectivity of polyhedral homology 4-spheres and at least as hard as S⁴-recognition and balanced-perfect-presentation triviality. Decidability in dimension 5 remains open. Not independently audited.
 <!-- cartographic-dim-five:end -->
+
+
+<!-- sign-rarest-conjugation-20261218:start -->
+[The sign is the rarest constituent of the conjugation representation](SignIsTheRarestConstituentOfTheConjugationRepresentation/) — for every λ ⊢ n, the character-table row sum R(λ) is at least R(1ⁿ), the number of partitions of n into distinct odd parts (from Sundaram's global conjugacy classes and Swanson's major-index theorem). Crossed with Nwabuisi (hexagon:2612.02414v2): a sign-multiplicative semigroup law for g^± = [S^μ : Sym²/Λ² S^λ]; refined Saxl for both signs on long-first-row staircase targets outside Nwabuisi's window; strict Foulkes inequality [s_λ]h_d[h_m] < [s_λ]h_m[h_d] for almost every λ (d ≥ 3); refined row sums in #P at multiplicity 3, conditional on outer-degree-3 plethysm in #P. Also a counterexample to Nwabuisi's inequality (73) for every m ≥ 4 (e.g. m = 4, μ = (9,1)). Informal, for review.
+<!-- sign-rarest-conjugation-20261218:end -->
