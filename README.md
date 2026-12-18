@@ -10836,3 +10836,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- binary-row-sums-specht-squares-20261218:start -->
 [Binary row sums, refined row sums and symmetric squares of Specht modules](BinaryRowSumsAndSymmetricSquaresOfSpechtModules/) — crossover with Nwabuisi (hexagon:2612.02414v2). In the binary model, character-table row sums are not in GapP, so Pak's Conjecture 8.3 holds there (elementary: R(λ) ≥ e^{c√n}); a polynomial-time binary domain carries a #P rule iff n is polynomially bounded on it. Refined row sums dim(S^λ)^{Z_μ} are in #P for every λ when each part j ≥ 3 of μ occurs at most twice. An exact Young-restriction identity for Sym²/Λ² of Specht modules puts cumulative two-row symmetric and exterior multiplicities in #P for all λ, gives closed depth-3 formulas (e.g. g^−(λ,(n−3,3)) = C(r,3), r = removable corners), and proves the Bessenrodt–Bowman staircase conjecture for all targets with first row ≥ n−3. Informal, for review.
 <!-- binary-row-sums-specht-squares-20261218:end -->
+
+
+<!-- arithmeticity-sl4-sl5:start -->
+[Arithmeticity is undecidable for Zariski-dense subgroups of SL₄(ℤ) and SL₅(ℤ)](ArithmeticityUndecidableInSL4AndSL5/) — extends Xuyang Peng (Hexagon 2612.02544, d ≥ 6) on Detinko's question to every d ≥ 4 via a tensor-product control lemma; d = 4 is optimal for the Mihailova method, leaving only SL₃(ℤ). Not independently audited.
+<!-- arithmeticity-sl4-sl5:end -->
