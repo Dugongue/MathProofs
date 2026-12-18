@@ -10632,3 +10632,8 @@ The input tests are conditional. The unrestricted special-linear to ordinary dec
 <!-- tensor-localglobal-padic-20261218:start -->
 [Local–global failures for tensors, p-adic closures, and analytic-rank oscillation](TensorLocalGlobalAndPadicClosures/) — four notes after the textbook Arithmetic Tensor Geometry Done Right. A 4×4×8 integer tensor from the Lind–Reichardt curve has rank and border rank 9 over Q but 8 over R, every Q_p and the adeles, and deciding rank ≤ 8 in this format computes Mordell–Weil ranks of elliptic curves. For every torus over Q the p-adic closure of a finitely generated subgroup has dimension at least half of Poonen's prediction, sharply (Question 3.3), with the prediction identified as a noncommutative rank (Questions 6.1–6.3). Every oscillation pattern of analytic rank along finite-field extensions occurs up to translation. 2×8×8 pencils locally isomorphic everywhere but not over Q. Informal, not independently audited.
 <!-- tensor-localglobal-padic-20261218:end -->
+
+
+<!-- analytic-rank-sharp-p-partition-rank-np-hard-20261218:start -->
+[Analytic rank over F_2 is #P-hard; partition rank is NP-hard](AnalyticRankOverFTwoIsSharpPHardAndPartitionRankIsNPHard/) — over every fixed finite field F_q, including F_2, computing the analytic rank (bias, kernel point count) of a 0/1 3-tensor is #P-complete; deciding AR ≤ t is NP-hard and so is approximation within c√n additively or a constant factor (via AR_{F_q}(Res T) = m·AR_{F_{q^m}}(T)). For every order k ≥ 3 and every field, partition rank, k-slice rank and k-geometric rank are NP-hard and APX-hard. Answers questions 2 and 4 of GeometricRankIsNPHard. Informal, for review.
+<!-- analytic-rank-sharp-p-partition-rank-np-hard-20261218:end -->
