@@ -10537,3 +10537,8 @@ The input tests are conditional. The unrestricted special-linear to ordinary dec
 <!-- graph-pebbling-counting:start -->
 - [Graph pebbling and counting](GraphPebbling/README.md). A reduction to one rooted pebble preserves witness counts through move multisets. Further results treat Cartesian squares, bounded pile representatives and simultaneous targets.
 <!-- graph-pebbling-counting:end -->
+
+
+<!-- recent-results-checked-and-extended:start -->
+[Recent results checked and extended: function fields, braid groups, inflexible manifolds](RecentResultsCheckedAndExtended/) — step-by-step checks of seven recent notes in this repository, with repairs and 17 new written results. Hilbert's tenth problem with coefficients in F_p[t] is undecidable over k(t) for every field k of characteristic p, including F̄_p(t), after replacing the power predicate of ArtinSchreierH10 by a new three-condition Artin–Schreier definition valid in every characteristic. Subgroup membership in the four-strand braid group is undecidable, conditional on Kazachkov (arXiv 2611.37215), with five explicit generating braids. Theorems 5.2 and 5.4 and Conjecture 1.1 of Costoya, Muñoz and Viruel are false, and simply connected strongly inflexible manifolds exist in every dimension 64i + 208j. Not independently audited.
+<!-- recent-results-checked-and-extended:end -->
