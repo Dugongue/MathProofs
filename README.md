@@ -10587,3 +10587,8 @@ The input tests are conditional. The unrestricted special-linear to ordinary dec
 <!-- geometric-rank-np-hard-20261218:start -->
 [Geometric rank is NP-hard](GeometricRankIsNPHard/) — answers the first open problem of Section 9 of Kopparty–Moshkovitz–Zuiddam (arXiv 2002.09472): deciding geometric rank of a 0/1 3-tensor is NP-hard over every field and NP-hard to approximate within some 1 + ε₀. Graph tensors satisfy GR = SR = vertex cover number, giving a short proof that slice rank is NP-hard and NP-hardness of analytic rank within ±1/2. Also answers their fourth problem: for integer tensors lim sup_p AR − lim inf_p AR can be GR/3 and is never above GR. Informal, for review.
 <!-- geometric-rank-np-hard-20261218:end -->
+
+
+<!-- unlink-closures-of-braid-monoids:start -->
+[Which braid monoids contain an unlink closure](UnlinkClosuresOfBraidMonoids/) — given finitely many n-strand braids, whether some nonempty product closes to the n-component unlink is decidable for n ≤ 3 and c.e.-complete for every n ≥ 4, already for pure generators (rigidity lemma: an n-braid closes to the n-component unlink only if it is trivial; hardness via the four-strand identity theorem, conditional on Kazachkov arXiv 2611.37215). For 3-braids the realisation question is decidable for every target link, uniformly for the unknot. The unknot at four strands stays open. Informal, for review.
+<!-- unlink-closures-of-braid-monoids:end -->
