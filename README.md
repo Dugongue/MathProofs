@@ -10637,3 +10637,8 @@ The input tests are conditional. The unrestricted special-linear to ordinary dec
 <!-- analytic-rank-sharp-p-partition-rank-np-hard-20261218:start -->
 [Analytic rank over F_2 is #P-hard; partition rank is NP-hard](AnalyticRankOverFTwoIsSharpPHardAndPartitionRankIsNPHard/) — over every fixed finite field F_q, including F_2, computing the analytic rank (bias, kernel point count) of a 0/1 3-tensor is #P-complete; deciding AR ≤ t is NP-hard and so is approximation within c√n additively or a constant factor (via AR_{F_q}(Res T) = m·AR_{F_{q^m}}(T)). For every order k ≥ 3 and every field, partition rank, k-slice rank and k-geometric rank are NP-hard and APX-hard. Answers questions 2 and 4 of GeometricRankIsNPHard. Informal, for review.
 <!-- analytic-rank-sharp-p-partition-rank-np-hard-20261218:end -->
+
+
+<!-- proofatlas-closing-attempts-20261218:start -->
+[ProofAtlas closing attempts: Set Cover, H10 over C(t), Zilber quasiminimality, Evasiveness](ProofAtlasClosingAttemptsSetCoverH10ZilberEvasiveness/): four ProofAtlas top-500 problems (#154, #256, #332, #365) attacked with 2026 results (SETH false, Schanuel, ω = 9/4). All four remain open. New: SeCoCo is equivalent to its uniformly dense restriction; a degree-bounded Lefschetz transfer plus an explicit sentence that is false in C(t) and true in every F̄_p(t), p odd; unconditional quasiminimality for existential sets with one or two exponentiated variables; evasiveness of regular-uniform properties for n = 2u when u has a prime factor ≥ √u. Not independently audited.
+<!-- proofatlas-closing-attempts-20261218:end -->
