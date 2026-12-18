@@ -10754,3 +10754,8 @@ Four new theorems, each combining a Universal Engine method with a December top-
 <!-- subrank-np-hard-20261218:start -->
 [Subrank is NP-hard](SubrankIsNPHard/) — over every field, deciding whether a 3-tensor has subrank at least r is NP-hard (NP-complete over finite fields), already for n×n×c tensors with entries in {0,±1} and symmetric slices, via multicoloured clique and a frame criterion (Q(T) ≥ n iff the slice span holds n rank-one matrices whose left and right vectors form bases). On the same instances border subrank, geometric rank and slice rank all equal n while Q ∈ {n−1, n}, so deciding Q = Q̲ is NP-hard too. A 3×3×3 example shows rank-one sections cannot decide border subrank, which stays open. Informal, for review.
 <!-- subrank-np-hard-20261218:end -->
+
+
+<!-- selberg-class-factorisation-low-degree-grh-20261218:start -->
+[Selberg class: non-unique factorisation, GRH failure above degree 80/19, and the logic of orthogonality](SelbergClassFactorisationAndLowDegreeGRH/) — four written reports following SelbergClassCounterexampleCrossings, built on Gu (Zenodo 25302608), Shaibat (Hexagon 2612.03803) and Henriksson (Hexagon 2612.03876): no element of the Selberg class of positive degree is prime, so factorisation into primitives is not unique (ζ²M₁M₂ = ζ·(ζM₁M₂) = (ζM₁)(ζM₂)); GRH fails in every real degree above 80/19, including degrees 5–9, and Lindelöf fails in the conductor aspect; Selberg's diagonal and mixed orthogonality are Σ⁰₂-complete on computable primitive members of degree ≥ 7; Ramanujan-bounded elements of the extended class in every degree above 1+√2. Not independently audited.
+<!-- selberg-class-factorisation-low-degree-grh-20261218:end -->
