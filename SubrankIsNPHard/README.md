@@ -6,7 +6,14 @@
 
 The proof turns subrank into a question about rank-one matrices. A tensor of format n × n × c has subrank n exactly when its slice span contains n rank-one matrices whose left vectors form a basis and whose right vectors form a basis (a "frame"). A linear section of symmetric matrices then encodes multicoloured cliques.
 
-Status: informal write-up for review, not independently audited. No prior hardness result was found in Kopparty–Moshkovitz–Zuiddam (arXiv 2002.09472), Derksen–Makam–Zuiddam (arXiv 2205.15168), Chen–Ye (arXiv 2506.16132) or Biaggi–Chang–Draisma–Rupniewski (arXiv 2402.10674). The upper bound on no instances is algebraic, not a covering number, which clears the barrier recorded in GeometricRankIsNPHard, item 6. Border subrank stays open.
+Status: informal write-up for review, not independently audited. The upper bound on no instances is algebraic, not a covering number, which clears the barrier recorded in GeometricRankIsNPHard, item 6.
+
+**Correction (priority).** An earlier version of this note said NP-hardness of subrank was new and that hardness of border subrank was open. Both statements were wrong, because earlier repository notes already prove them:
+- DiagonalTensorComplexity (Subrank.md, Theorem 1) reduces graph 3-colourability to binary n × n × M tensors with symmetric slices. On yes instances Q = n over every field. On no instances Q̲ < n over every algebraically closed field, in every characteristic. So border subrank is NP-hard over C and over the algebraic closure of each prime field, and ordinary subrank is NP-hard over every fixed field.
+- WitnessComplexity (Subrank.md) and TensorThresholdsAndRecovery (Adjacent.md) show more: the subrank threshold over a fixed field is polynomial-time equivalent to feasibility of integer polynomial systems over that field (Hexagon 2612.02495).
+- Theorem A below is therefore a new proof of a known result, by a different gadget (frames and multicoloured cliques). What remains new here is Theorem B (NP-hardness of deciding Q = Q̲ on instances with Q̲ = GR = SR = n), the initial-frame criterion and the example W₀, and Proposition 6.
+- The literature searched was Kopparty–Moshkovitz–Zuiddam (arXiv 2002.09472), Derksen–Makam–Zuiddam (arXiv 2205.15168), Chen–Ye (arXiv 2506.16132) and Biaggi–Chang–Draisma–Rupniewski (arXiv 2402.10674). None of them contains a hardness result.
+- A one-chart strengthening of the feasibility equivalence is in SubrankIsPolynomialFeasibilityInOneChart.
 
 ## Results
 
@@ -14,11 +21,11 @@ Status: informal write-up for review, not independently audited. No prior hardne
 |---|---|---|
 | 1 | Frame criterion: for T ∈ F^n⊗F^n⊗F^c, Q_F(T) ≥ n iff the span of the third slices contains rank-one matrices x_1y_1^T, …, x_ny_n^T with (x_k) and (y_k) both bases of F^n | PROVED |
 | 2 | For the section W(G) built from a multicoloured-clique instance G, the projective rank-one points are exactly e_0, the singletons e_0+e_i (i ≠ π) and the transversal cliques, over every field. They span F^n iff G has a multicoloured clique | PROVED |
-| 3 | **Theorem A.** For every field F, deciding Q_F(T) ≥ r is NP-hard, already for r = n on n × n × c tensors with entries in {0,±1} and symmetric third slices. It is NP-complete over every finite field. On the instances, Q = n on yes and Q = n − 1 on no | PROVED |
+| 3 | **Theorem A.** For every field F, deciding Q_F(T) ≥ r is NP-hard, already for r = n on n × n × c tensors with entries in {0,±1} and symmetric third slices. It is NP-complete over every finite field. On the instances, Q = n on yes and Q = n − 1 on no. (Known earlier: DiagonalTensorComplexity Subrank.md Theorem 1; this is a different proof) | PROVED |
 | 4 | **Theorem B.** On the same instances Q̲ = GR = SR = n always. Hence deciding Q(T) = Q̲(T) is NP-hard, and so is deciding Q(T) ≥ r under the promise Q̲(T) ≥ r | PROVED |
 | 5 | Initial-frame criterion: a sufficient condition for Q̲ = n. An explicit 3×3×3 tensor whose slice span contains no rank-one matrix over any field, yet Q̲ = 3 > Q. So rank-one sections cannot bound border subrank | PROVED |
 | 6 | For the 5-cycle graph tensor of GeometricRankIsNPHard, Q(T_{C₅}) = 2 = ν < τ = 3 | PROVED |
-| 7 | Is Q̲(T) ≥ r NP-hard? Is Q̲(T_G) = ν(G) for graph tensors? Is GR ≤ k in NP? | OPEN |
+| 7 | Is Q̲(T_G) = ν(G) for graph tensors? Is GR ≤ k in NP? (Q̲(T) ≥ r is already NP-hard over algebraically closed fields: DiagonalTensorComplexity Subrank.md Theorem 1) | OPEN |
 
 ---
 
@@ -159,7 +166,7 @@ The matching lower bound ν ≤ Q is GeometricRankIsNPHard, item 6. ∎
 
 1. The frame criterion (Proposition 1) is elementary. We did not find it stated as a criterion for full subrank.
 2. The rank-one section W(G) with block-sum constraints, valid in every characteristic, is new. It adapts the rank-one-section idea of the repository note GeometryForecasts/Border.md (border rank) to subrank, with a simpler gadget: a universal vertex replaces the two copies and the selector.
-3. NP-hardness and finite-field NP-completeness of subrank (Theorem A) are new as far as the sources show. KMZ, DMZ, Chen–Ye and Biaggi et al. give none, and GeometricRankIsNPHard lists it as open.
+3. NP-hardness of subrank (Theorem A) is NOT new. It was proved earlier in DiagonalTensorComplexity (Subrank.md, Theorem 1), and in the stronger form "equivalent to polynomial feasibility" in WitnessComplexity and TensorThresholdsAndRecovery. KMZ, DMZ, Chen–Ye and Biaggi et al. give no hardness result. GeometricRankIsNPHard listing it as open was itself an oversight. The frame/multicoloured-clique proof is new.
 4. NP-hardness of deciding Q = Q̲, with Q̲ = GR = SR on all instances (Theorem B), is new.
 5. The initial-frame criterion is a special case of standard one-parameter-subgroup degenerations. The rank-one-free example W₀ with Q̲ = 3 is new to our files and explains why the method of Theorem A stops at subrank.
 6. Q(T_{C₅}) = ν: a small new data point for the open question of GeometricRankIsNPHard.
@@ -173,7 +180,7 @@ The matching lower bound ν ≤ Q is GeometricRankIsNPHard, item 6. ∎
 
 ## Open questions
 
-1. **Border subrank.** Is deciding Q̲(T) ≥ r NP-hard? By Theorem B the instances must stop no instances from having initial frames (Proposition 5a), not just frames. Is there a section W(G) whose generic n-dimensional compressions lie in the SL_n³ null cone exactly on no instances?
+1. **Border subrank by frames.** Deciding Q̲(T) ≥ r is already NP-hard over algebraically closed fields (DiagonalTensorComplexity, Subrank.md, Theorem 1). The open question here is whether the frame method itself can prove it. By Theorem B, the instances must stop no instances from having initial frames (Proposition 5a), and not only frames. Is there a section W(G) whose generic n-dimensional compressions lie in the SL_n³ null cone exactly on no instances?
 2. **Full border subrank.** For T ∈ F^n⊗F^n⊗F^c, is "Q̲(T) = n" characterised by initial frames in some bases and weights, as in Proposition 5a? The generalised Hilbert–Mumford criterion of Biaggi–Chang–Draisma–Rupniewski (arXiv 2402.10674, Proposition 6) gives a common limit with a translate of ⟨n⟩, which is weaker. Is "Q̲(T) = n" decidable in polynomial time?
 3. **Graph tensors.** Is Q(T_G) = ν(G), and is Q̲(T_G) = ν(G), for every properly 3-coloured G? Proposition 6 settles C₅ for Q.
 4. **Approximation.** Is subrank NP-hard to approximate within a constant factor? Theorem A separates only n from n − 1. Block-diagonal sums of instances give an AND of instances, not a gap.

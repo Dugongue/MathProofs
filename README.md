@@ -10752,7 +10752,7 @@ Four new theorems, each combining a Universal Engine method with a December top-
 
 
 <!-- subrank-np-hard-20261218:start -->
-[Subrank is NP-hard](SubrankIsNPHard/) — over every field, deciding whether a 3-tensor has subrank at least r is NP-hard (NP-complete over finite fields), already for n×n×c tensors with entries in {0,±1} and symmetric slices, via multicoloured clique and a frame criterion (Q(T) ≥ n iff the slice span holds n rank-one matrices whose left and right vectors form bases). On the same instances border subrank, geometric rank and slice rank all equal n while Q ∈ {n−1, n}, so deciding Q = Q̲ is NP-hard too. A 3×3×3 example shows rank-one sections cannot decide border subrank, which stays open. Informal, for review.
+[Subrank is NP-hard](SubrankIsNPHard/) — over every field, deciding whether a 3-tensor has subrank at least r is NP-hard (NP-complete over finite fields), already for n×n×c tensors with entries in {0,±1} and symmetric slices, via multicoloured clique and a frame criterion (Q(T) ≥ n iff the slice span holds n rank-one matrices whose left and right vectors form bases). On the same instances border subrank, geometric rank and slice rank all equal n while Q ∈ {n−1, n}, so deciding Q = Q̲ is NP-hard too. A 3×3×3 example shows rank-one sections cannot decide border subrank. Correction: NP-hardness of subrank (and of border subrank over algebraically closed fields) was proved earlier in DiagonalTensorComplexity, WitnessComplexity and TensorThresholdsAndRecovery; Theorem A is a new proof of a known result. Informal, for review.
 <!-- subrank-np-hard-20261218:end -->
 
 
