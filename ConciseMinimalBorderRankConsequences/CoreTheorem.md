@@ -197,7 +197,7 @@ That needs cMBR $\le$ H2N, that is, deciding $U_0\in\overline{C_{r+1}}$ by proje
 
 ## 7. Prior art
 
-- **Read in full:** CU README, Hardness.md, Concise.md, Corner.md, SingleOrbit.md and OneEntry.md (statements and proofs); last round's R-W1 and R-W3 (= 2P).
+- **Read in full:** CU README, Hardness.md, Concise.md, Corner.md, SingleOrbit.md and OneEntry.md (statements and proofs); 2P and its companion note AffineVersusProjective.md.
 - **Read:** repo packages ConciseTensorDegenerationDepth/Proof.md (depth chains; unrelated to order), MinimalBorderRankPC/README.md (PC degree, cube-zero algebras; contains a padding lemma making algebras smoothable, relevant to AlgebrasAndHilbertSchemes.md), QuantitativeTensorDegenerationII/SplitConductor.md (statement and proof skimmed).
 - **READMEs only:** QuantitativeTensorDegeneration (sparse binary tensors needing $2^{\Omega(N)}$ poles for an orbit-pair degeneration, not border rank of our class), QuantitativeTensorDegenerationII, TensorDegenerationDistanceAndIsomorphism.
 - **Grep of the package list** for border, concise, degeneration, commuting, order and finite: no package states Theorems 1, 2, 4 or 5, degree-2 witnesses, or a finite-field border-rank hardness.
