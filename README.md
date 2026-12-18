@@ -10749,3 +10749,8 @@ Four new theorems, each combining a Universal Engine method with a December top-
 <!-- pc-degree-bounded-rank-ti-20261218:start -->
 [Polynomial-calculus degree of bounded-rank tensor isomorphism](PolynomialCalculusDegreeOfBoundedRankTensorIsomorphism/) — isomorphism of tensors of rank (or border rank, or flattening rank) at most r has PC degree between c·r and 6(q−1)r²+12 over F_q with field equations: Galesi–Grochow–Pitassi–She (arXiv 2305.19320) Open Question 7.1 up to a quadratic gap, and 7.4 in full (bounded border-rank TI in polynomial time over F_q and Q̄). Also: onto-FPHP^m_n has PC degree ≤ n below NS degree n+1 for 2 ≤ n ≤ p−1. Informal, for review.
 <!-- pc-degree-bounded-rank-ti-20261218:end -->
+
+
+<!-- subrank-np-hard-20261218:start -->
+[Subrank is NP-hard](SubrankIsNPHard/) — over every field, deciding whether a 3-tensor has subrank at least r is NP-hard (NP-complete over finite fields), already for n×n×c tensors with entries in {0,±1} and symmetric slices, via multicoloured clique and a frame criterion (Q(T) ≥ n iff the slice span holds n rank-one matrices whose left and right vectors form bases). On the same instances border subrank, geometric rank and slice rank all equal n while Q ∈ {n−1, n}, so deciding Q = Q̲ is NP-hard too. A 3×3×3 example shows rank-one sections cannot decide border subrank, which stays open. Informal, for review.
+<!-- subrank-np-hard-20261218:end -->
