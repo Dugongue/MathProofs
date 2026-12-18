@@ -10468,3 +10468,14 @@ Three research notes with informal proofs. The first two use the December 2026 p
 <!-- exact-query-complexity-iii:start -->
 [Exact query complexity III: evasiveness beyond graphs, parity trees for matrix rank, halfspace queries](ExactQueryComplexityIII/) — three files of written results extending recent Hexagon preprints (Shi 2612.02780; Werby 2612.02955 and 2612.03622; Luo 2612.02635; Song–Zhang 2612.01226; Xiu 2610.00308): F-freeness of digraphs is evasive for all large n, and monotone properties of k-way 0/1 arrays are evasive for every format with fewer than 900 cells; the parity decision tree depth of every function of the rank of an m x n matrix over F_2 is exactly mn - C(k+1,2) (singularity: n(n+1)/2), with exact values for alternating and symmetric singularity; k halfspace queries have correlation at most Pr[Bin(floor(rho/2),1/2) <= k] with a quadratic polynomial of cut-rank rho, and rho <= mr <= 3·rho for every graph. Not independently audited; compared with exhaustive enumeration on small cases.
 <!-- exact-query-complexity-iii:end -->
+
+
+<!-- tensor-cancellation-and-codes:start -->
+### Matrix cancellation, codes and the limits of graph symmetry recovery
+
+Three research notes with informal proofs over each fixed finite field.
+
+- [Matrix cancellation](TensorCancellationAndCodes/MatrixCancellation.md) recovers the determinant constraints after cancelling unequal matrix factors. On a recognizable class every automorphism has determinant one and both tensor decisions are many-one equivalent to unrestricted ordinary tensor isomorphism.
+- [Local ranks and codes](TensorCancellationAndCodes/LocalRankCodes.md) relates ordinary tensor isomorphism at logarithmic local rank to permutation code equivalence. Two tests on the linear dependencies suffice for reduction to graph isomorphism even with unbounded piece dimensions and incidence.
+- [Graph symmetry barrier](TensorCancellationAndCodes/GraphSymmetryBarrier.md) gives an exponential lower bound for graphs required to recover the entire stabilizer as a quotient of a subgroup. It leaves decision reductions open.
+<!-- tensor-cancellation-and-codes:end -->
