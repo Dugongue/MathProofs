@@ -10816,3 +10816,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- mutation-acyclic-gi:start -->
 [Mutation equivalence of acyclic exchange matrices is graph-isomorphism complete](MutationEquivalenceOfAcyclicQuiversIsGIComplete/) — answers the complexity question in Qiyue Tang's Hexagon papers 2611.00163 / 2611.00180 on Fomin's mutation-equivalence problem: comparing two acyclic (valued) quivers is polynomial-time equivalent to graph isomorphism, hence quasipolynomial, in NP ∩ coAM, and not NP-hard unless PH collapses. Not independently audited.
 <!-- mutation-acyclic-gi:end -->
+
+
+<!-- orbit-hitting-kmin:start -->
+[Commuting unipotent orbit hitting: k_min equals the Hilbert-tenth unknown threshold](CommutingUnipotentOrbitHittingThreshold/) — answers the k_min question of Dave Goel (Hexagon 2612.00876, §7): orbit hitting under k commuting unipotent maps on G_a^d, G_m^d, E^d is equivalent to H10 over N in k unknowns, so k_min = δ_N; under effective Siegel (Alpöge, the paper's own input) k_min ≥ 3; unconditionally k = 2 is decidable in dimension ≤ 4. Not independently audited.
+<!-- orbit-hitting-kmin:end -->
