@@ -10622,3 +10622,8 @@ The input tests are conditional. The unrestricted special-linear to ordinary dec
 <!-- forward-rule-rigidity-capacity-entropy:start -->
 [Rigidity of forward rules for every non-dictatorial rule](ForwardRuleRigidityAndCapacityEntropy/) — generalises the free-group forward-rule theorem: if no sub-alphabet carries a nonconstant dictatorial reduction of F: A^d → A, every weak limit of factor-of-IID solutions of z(h) = F(z(s_1h),…,z(s_dh)) on F_d is a constant fixed configuration, so measurable labellings of Bernoulli shifts violate F with uniformly positive probability or are close to a constant state (NAND, mex/Grundy, …). Converse for permutation dictators; exact binary dichotomy: rigid iff F ∉ {b_i, ¬b_i}. Also a capacity–entropy dictionary (log Θ left-c.e.; Θ is a Z^d SFT entropy iff computable; 13/2 is no 1-D sofic entropy) and asymptotic density of capacities. Informal, for review.
 <!-- forward-rule-rigidity-capacity-entropy:end -->
+
+
+<!-- individualization-barrier-ti-search-20261218:start -->
+[The individualization barrier for tensor isomorphism search](IndividualizationBarrierForTensorIsomorphismSearch/) — in the marking-query model behind every known search-to-decision and counting-to-decision reduction for tensor isomorphism (Grochow–Qiao, arXiv 2306.16317, 1907.00309), finding an isomorphism over F_q in format n1 ≤ n2 ≤ n3 takes Θ(q^(n1−1)) queries, governed by the minimal index of a proper subgroup of SL_n(F_q); random tensors are rigid. Subspace-constrained isomorphism, the natural escape route, is NP-complete over every F_q even for unit tensors, so not reducible to TI unless PH = Σ2. Bears on Arvind–Torán Problem 16; does not resolve it. Informal, for review.
+<!-- individualization-barrier-ti-search-20261218:end -->
