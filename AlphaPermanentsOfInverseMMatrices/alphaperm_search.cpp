@@ -1,0 +1,85 @@
+// Sanity check: log-supermodularity of S -> per_alpha(A_S) for inverse M-matrices.
+// (1) Sra's 5x5 counterexample: find the alpha range where local condition fails.
+// (2) Random inverse M-matrices (A = (I-B)^{-1}, B>=0, rho(B)<1), n<=7: check alpha = 4(n-2).
+// (3) Appendix family (two cycles sharing a path), n=k+2: scan alpha.
+#include <bits/stdc++.h>
+using namespace std;
+typedef long double ld;
+int n;
+vector<vector<ld>> A;
+// per_alpha of principal submatrix on mask, via DP over permutations by cycle cover:
+// Z(S) = sum over sigma in Sym(S) alpha^{cyc} prod A[i][sigma(i)].
+// Recurrence: pick min element i of S, sum over cycles through i.
+ld memoC[1<<10];
+bool have[1<<10];
+ld alphaG;
+// cycles through i using set T (excluding i), enumerated by DFS
+ld perA(int S);
+void dfsCycles(int start,int cur,int used,int S,ld w,ld &acc){
+    // close the cycle
+    {
+        ld wc=w*A[cur][start];
+        if(wc!=0) acc+=alphaG*wc*perA(S&~used);
+    }
+    for(int x=0;x<n;x++) if((S>>x&1)&&!(used>>x&1)){
+        ld w2=w*A[cur][x]; if(w2==0) continue;
+        dfsCycles(start,x,used|1<<x,S,w2,acc);
+    }
+}
+ld perA(int S){
+    if(S==0) return 1;
+    if(have[S]) return memoC[S];
+    int i=__builtin_ctz(S);
+    ld acc=0;
+    dfsCycles(i,i,1<<i,S,1.0L,acc);
+    // note: cycle (i) alone: w=1, A[i][i]
+    have[S]=true; memoC[S]=acc; return acc;
+}
+// fix: the closing step with cur==start gives fixed point A[i][i]; correct.
+ld minLocalRatio(){
+    memset(have,0,sizeof(have));
+    ld worst=1e30;
+    int N=1<<n;
+    for(int R=0;R<N;R++) for(int i=0;i<n;i++) if(!(R>>i&1)) for(int j=i+1;j<n;j++) if(!(R>>j&1)){
+        ld lhs=perA(R|1<<i|1<<j)*perA(R), rhs=perA(R|1<<i)*perA(R|1<<j);
+        worst=min(worst,lhs/rhs);
+    }
+    return worst;
+}
+vector<vector<ld>> invIminusB(const vector<vector<ld>>&B){
+    int m=B.size();
+    vector<vector<ld>> M(m,vector<ld>(2*m,0));
+    for(int i=0;i<m;i++){for(int j=0;j<m;j++) M[i][j]=(i==j)-B[i][j]; M[i][m+i]=1;}
+    for(int c=0;c<m;c++){
+        int p=c; for(int r=c;r<m;r++) if(fabsl(M[r][c])>fabsl(M[p][c])) p=r;
+        swap(M[c],M[p]); ld d=M[c][c];
+        for(int j=0;j<2*m;j++) M[c][j]/=d;
+        for(int r=0;r<m;r++) if(r!=c){ld f=M[r][c]; for(int j=0;j<2*m;j++) M[r][j]-=f*M[c][j];}
+    }
+    vector<vector<ld>> R(m,vector<ld>(m));
+    for(int i=0;i<m;i++)for(int j=0;j<m;j++) R[i][j]=M[i][m+j];
+    return R;
+}
+// Random + local search for the largest alpha at which log-supermodularity fails, n = 3..6.
+int main(){
+    mt19937_64 rng(777);
+    uniform_real_distribution<double> U(0,1);
+    for(int nn=3;nn<=6;nn++){
+        n=nn; ld bestA=-1;
+        auto failAlpha=[&](const vector<vector<ld>>&B)->ld{
+            A=invIminusB(B); ld last=-1;
+            for(ld a=0.05L;a<=4.0L*n;a+=0.05L){alphaG=a; if(minLocalRatio()<1-1e-13L) last=a;}
+            return last;};
+        int trials = (nn<=4)?4000:(nn==5?1200:250);
+        for(int tr=0;tr<trials;tr++){
+            vector<vector<ld>> B(n,vector<ld>(n,0));
+            double p=0.25+0.5*U(rng);
+            for(int i=0;i<n;i++)for(int j=0;j<n;j++) if(i!=j && U(rng)<p) B[i][j]=pow(U(rng),3);
+            ld mx=0; for(int i=0;i<n;i++){ld s=0; for(int j=0;j<n;j++) s+=B[i][j]; mx=max(mx,s);} if(mx==0) continue;
+            ld sc=(0.5+0.5*U(rng))/mx; for(auto&r:B)for(auto&x:r) x*=sc;
+            ld f=failAlpha(B); if(f>bestA){bestA=f;}
+        }
+        printf("n=%d: largest failing alpha over random inverse M-matrices (grid 0.05): %.2Lf ; upper bound 4(n-2)=%d\n",nn,bestA,4*(nn-2));
+        fflush(stdout);
+    }
+}

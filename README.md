@@ -10871,3 +10871,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- sign-rarest-conjugation-20261218:start -->
 [The sign is the rarest constituent of the conjugation representation](SignIsTheRarestConstituentOfTheConjugationRepresentation/) — for every λ ⊢ n, the character-table row sum R(λ) is at least R(1ⁿ), the number of partitions of n into distinct odd parts (from Sundaram's global conjugacy classes and Swanson's major-index theorem). Crossed with Nwabuisi (hexagon:2612.02414v2): a sign-multiplicative semigroup law for g^± = [S^μ : Sym²/Λ² S^λ]; refined Saxl for both signs on long-first-row staircase targets outside Nwabuisi's window; strict Foulkes inequality [s_λ]h_d[h_m] < [s_λ]h_m[h_d] for almost every λ (d ≥ 3); refined row sums in #P at multiplicity 3, conditional on outer-degree-3 plethysm in #P. Also a counterexample to Nwabuisi's inequality (73) for every m ≥ 4 (e.g. m = 4, μ = (9,1)). Informal, for review.
 <!-- sign-rarest-conjugation-20261218:end -->
+
+
+<!-- alpha-permanent-inverse-m:start -->
+[Principal α-permanents of inverse M-matrices: answers to three open problems of Sra](AlphaPermanentsOfInverseMMatrices/) — for Suvrit Sra (Hexagon 2610.00727): Open problem (c) yes, log-supermodular for α ≥ 4(n−2) with optimal threshold Θ(n); order ≤ 4 always satisfies the permanental Koteljanskii inequality (his 5×5 counterexample is minimal); Open problem (d) no, his own 5×5 matrix is not Lorentzian. Not independently audited.
+<!-- alpha-permanent-inverse-m:end -->
