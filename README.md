@@ -10662,3 +10662,8 @@ The input tests are conditional. The unrestricted special-linear to ordinary dec
 <!-- fourth-moments-never-identify-n-plus-two-gaussians:start -->
 [Moments through degree four never identify n+2 Gaussians](FourthMomentsNeverIdentifyNPlusTwoGaussians/) — an explicit covariance reflection Σ_j ↦ Σ_j − (2/τ) f_j Π preserves all moments of order ≤ 4 together with weights and means, so for every n and k ≥ n+2 a generic mixture of k Gaussians in R^n is not identified by its moments through degree 4 (settling the inhomogeneous degree-4 case of Blomenhofer, arXiv 2307.03850, Question 1.1 for k ≥ n+2). With the repository note on fourth-moment Gaussian mixtures: n − √(6n) + O(1) ≤ k₄(n) ≤ n+1. At k = n+2 the generic fibre is finite of even size (proved for 7 ≤ n ≤ 15 by exact Jacobian certificates and n ≥ 944 via Graham, arXiv 2612.00466 companion). Informal, for review.
 <!-- fourth-moments-never-identify-n-plus-two-gaussians:end -->
+
+
+<!-- tensor-rank-function-fields-char-p-20261218:start -->
+[Tensor rank over function fields of positive characteristic](TensorRankOverFunctionFieldsOfPositiveCharacteristic/) — for each prime p, one fixed tensor format, threshold and family over F_p[t] has the same Σ⁰₁-complete sublevel set of "rank over k(t) ≤ r" for every field k of characteristic p, algebraically closed included (via ArtinSchreierH10, priority Fehm arXiv 2612.11560, and Shitov). In characteristic 0: TI and every orbit problem decidable over Q̄(t) and C(t); rank over C(t) decidable iff H10(C(t)) is; rank ≤ 3 decidable over Q, number fields and F_q(t), q odd; algebraic Q-border rank differs from real border rank (Q(√2)). Informal, for review.
+<!-- tensor-rank-function-fields-char-p-20261218:end -->
