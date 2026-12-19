@@ -17,7 +17,7 @@ The negative side is a list of five precise obstructions:
 - unbounded part sizes (chromatic number);
 - counting.
 
-We also give a conjecture (Theorem 2.1⁺) that would settle the dense weighted fixed-arity case.
+We also give a conjecture (Theorem 2.1⁺) about mixed dense/sparse constraint systems. *Correction (2026-12-18):* the dense weighted fixed-arity case it was meant to settle is already settled without it. Sparsification preserves solution sets and commutes with minimisation (see [BitScalingWeightedCSPAuditAndCoveringBound](../BitScalingWeightedCSPAuditAndCoveringBound/), §5.4), so rows 20–22 and the consequences in §8 now hold modulo standard results. See O7.
 
 ---
 
@@ -70,9 +70,9 @@ Rates are written as e^{…} exponents divided by n, up to (log log n)^{O(1)} fa
 | 17 | Chromatic number with α(G) = o(√log n); bin packing with ≤ k items per bin, k = o(√log n) | PM-K | √log n/α | k-Set Cover over the feasible small sets |
 | 18 | Chromatic number (general); bin packing (general) | OPEN | — | O4: unbounded part size |
 | 19 | k-Colouring, fixed k, any graph | PM | √log n (decision) | Binary-encoded k-SAT; ETH refutation is polynomial in clause count |
-| 20 | Min-cost k-colouring, weighted Max-Cut, weighted Max-k-CSP with m = o(n σ) constraints | PM | n·σ-limited | Direct sparse CSP, N = n + m (§6) |
+| 20 | Min-cost k-colouring, weighted Max-Cut, weighted Max-k-CSP with m = o(n σ) constraints | PM | n·σ-limited | Direct sparse CSP, N = n + m (§6). *Correction:* min-cost k-colouring and weighted fixed-arity CSPs with linear objectives are PM at **any** density, by sparsifying first (O7); weighted Max-Cut is not, because its objective is not linear (O3) |
 | 21 | The same problems on dense instances (m ≫ n polylog n); QAP, linear arrangement, feedback arc set | OPEN | — | O3: objective needs Θ(m) variables; O7 for dense fixed-arity constraints |
-| 22 | Max-weight independent set / min-weight vertex cover, dense graphs | OPEN (CONJ: subexp) | — | O7: would follow from Theorem 2.1⁺ (§8) |
+| 22 | Max-weight independent set / min-weight vertex cover, dense graphs | PM (corrected; was OPEN) | 2^{O(n log log n/(log n)^{δ})} | Weighted 2-SAT; sparsification commutes with min (BitScalingWeightedCSPAuditAndCoveringBound §5.4); see O7 |
 | 23 | Subset Sum, Knapsack, Partition, P2 \|\| C_max with L-bit numbers | Subexponential classically for L = o(n); OPEN for L ≥ cn | — | O1 |
 | 24 | TSP with time windows / deadlines; sequential ordering (precedence); 1 \| prec \| Σ w_j C_j; 1 \|\| Σ w_j T_j | OPEN | — | O2: order-dependent feasibility breaks the exchange |
 | 25 | #Hamiltonian cycles, #optimal tours; dense graphs | OPEN | — | O5: containers keep one canonical solution, not all |
@@ -283,13 +283,17 @@ For L = Θ(n), both fail. Meanwhile the pseudo-polynomial DP already gives 2^{o(
 
 **O7 (dense fixed-arity constraints with weights).** The bit-scaling method calls (C1) on K copies of the instance plus group constraints. If the base instance is a fixed-width CNF with m ≫ n clauses, the total scope is not O(N), so (C1) does not apply. The ETH-refutation algorithms tolerate polynomially many clauses, but the group constraints are not of fixed width. See the conjecture below.
 
+*Correction (2026-12-18).* O7 is not a real obstruction for linear objectives over fixed-arity constraints. Sparsify first. A k-CNF φ on n variables satisfies sol(φ) = ∪_{i ≤ 2^{εn}} sol(ψ_i), where each ψ_i is a k-CNF with O_{k,ε}(n) clauses and the list takes 2^{εn}poly time (Impagliazzo–Paturi–Zane; Calabro–Impagliazzo–Paturi). So min_{sol(φ)} w = min_i min_{sol(ψ_i)} w. Each ψ_i is a sparse CSP, and Theorem 1.1 of arXiv:2612.27184 applies to it. Taking ε → 0 slowly gives 2^{o(n)} in total (BitScalingWeightedCSPAuditAndCoveringBound, §5.4). This covers max-weight independent set and min-weight vertex cover on dense graphs (weighted 2-SAT). It also covers min-cost k-colouring on dense graphs: use one-hot variables x_{v,c}, where every constraint is a clause of width ≤ k, so the instance is a k-CNF on kn variables. More generally it covers every weighted CSP with a linear objective over fixed-arity constraints and a fixed finite domain. Dense instances with *non-linear* objectives (Max-Cut, QAP, linear arrangement) remain blocked by O3.
+
 ---
 
 ## 8. Conjecture and open questions
 
 **Conjecture (Theorem 2.1⁺).** Consider instances consisting of a fixed-width CNF on N variables with N^{O(1)} clauses, together with additional constraints of arity ≤ N^{9/10} and total scope O(N). Their satisfiability is decidable in 2^{o(N)} time.
 
-*Consequence (PROVED MODULO the conjecture).* §2 of arXiv:2612.27184 applies verbatim, because it uses (C1) only on such instances. This gives subexponential algorithms for:
+*Correction (2026-12-18):* the three consequences listed below hold without the conjecture, by sparsification first (see O7). The conjecture remains open as a statement about mixed systems, but nothing in this package now depends on it.
+
+*Consequence (originally stated as PROVED MODULO the conjecture).* §2 of arXiv:2612.27184 applies verbatim, because it uses (C1) only on such instances. This gives subexponential algorithms for:
 - max-weight independent set and min-weight vertex cover in dense graphs;
 - min-cost k-colouring in dense graphs;
 - every weighted fixed-arity CSP with a linear objective on n variables.
