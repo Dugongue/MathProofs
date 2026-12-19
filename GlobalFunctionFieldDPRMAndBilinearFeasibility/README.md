@@ -21,6 +21,12 @@ Everything is CONDITIONAL on [PV] being correct (refereed-track, used as a cited
 3. $q\equiv1\pmod4$ / inseparable cases.
 4. Decidability of the existential theory of $\mathbb C(t)$ (the open middle).
 
+## Update (December 2026, after Goel, hexagon:2612.04094)
+
+- Results 1–2 now hold for **every** global function field $K$ (all $q$, including $q\equiv1\pmod4$), since Goel's Theorem C gives the DPRM property for every global function field; open question 3 is closed.
+- Row 3 is incomplete: the lever is the characteristic together with the parameter, not finite versus algebraically closed constants. With the parameter $t$, $\overline{\mathbb F}_p(C)$ is also $\Sigma^0_1$-complete (Goel, Theorem D); without parameters the existential theory of $\overline{\mathbb F}_p(C)$ is decidable. See *FunctionFieldHilbertTenthFrontierAfterGoel*.
+- Open question 4 should read: H10 of $\mathbb C(t)$ **with coefficients in $\mathbb Z[t]$** (the parameter-free existential theory of $\mathbb C(t)$ is decidable).
+
 See `Proof.md` for proofs and cited inputs.
 
 ## Credits
