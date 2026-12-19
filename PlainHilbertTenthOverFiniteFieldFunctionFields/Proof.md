@@ -11,7 +11,7 @@ Since a ≠ 0 is equivalent to ∃w (aw = 1), H10(K) is many-one equivalent to t
 ## 1. Literature status (used as cited)
 
 - **With a constant for t, rational function field.** Th∃(𝔽_q(t), t) is undecidable: Pheidas (Invent. Math. 103, 1991) for odd p, Videla (1994) for p = 2. Anscombe and Fehm, *Universal-existential theories of fields* (arXiv 2405.12771, Proc. Edinburgh Math. Soc.), Corollary 5.10: for finite k, Th∃(k(t), t) is many-one equivalent to the parameter-free ∀¹∃-theory of k(t). The device is that t ↦ s extends to a field endomorphism of k(t) for every s ∉ k, so the existential type of t is the smallest among the non-constants. Their Theorem 1.4 gives the Laurent-series analogue in the valued-field language. We had found the same endomorphism argument independently and do not claim it.
-- **Plain existential theory of 𝔽_q(t).** Its decidability is open. It is listed as open by Anscombe–Fehm (op. cit.) and in the background package on residue cores. By specialisation, H10(𝔽_q(t_1, …, t_n)) = H10(𝔽_q(t)) for n ≥ 1.
+- **Plain existential theory of 𝔽_q(t).** *Updated 2026-12-18:* undecidable, in fact c.e.-complete. See Fehm, arXiv 2612.11560, for 𝔽_q(t), and Goel, Hexagon 2612.04094v1, Corollary B, for every infinite finitely generated field. When this file was written it was listed as open by Anscombe–Fehm (op. cit.) and in the background package on residue cores. By specialisation, H10(𝔽_q(t_1, …, t_n)) = H10(𝔽_q(t)) for n ≥ 1.
 - **𝔽_q((t)) without t.** Th∃(𝔽_q((t))) is decidable: Anscombe–Fehm, Algebra & Number Theory 10 (2016).
 - **𝔽_q((t)) with t.** The existential theory is decidable assuming resolution of singularities (Denef–Schoutens 2003). Anscombe–Dittmann–Fehm (Algebra & Number Theory 17 (2023), arXiv 2205.05438) axiomatise it assuming the weaker hypothesis (R4). Anscombe–Fehm, *Existential fragments of theories of henselian valued fields* (arXiv 2601.17395), give an unconditional axiomatisation, and hence decidability, of the ∃₃-fragment (three existential quantifiers) in the valued-field language with t. The general unconditional case is open.
 
@@ -84,7 +84,7 @@ So the per-prime problem is the only open part. For a fixed p, the residual hard
 
 ## 6. Open questions
 
-1. Is plain H10(𝔽_p(t)) decidable? Equivalently, by 2.2 and 3.1, can one decide whether an affine 𝔽_p-variety of dimension ≥ 2 without 𝔽_p-points contains a geometrically integral curve of geometric genus 0?
+1. *(Answered 2026-12-18: no, it is undecidable; Fehm; Goel, Hexagon 2612.04094v1. Consequences in PlainHilbertTenthFixedUnknownsBrauerManinTestsAndCubicChains.)* Is plain H10(𝔽_p(t)) decidable? Equivalently, by 2.2 and 3.1, can one decide whether an affine 𝔽_p-variety of dimension ≥ 2 without 𝔽_p-points contains a geometrically integral curve of geometric genus 0?
 2. Same question for systems in three unknowns (surfaces in 𝔸³), the first case not settled by Section 3.
 3. Does H10(𝔽_p(t)) ≤_m H10(𝔽_{p^k}(t)) hold? The reverse reduction is Weil restriction. A direct transfer fails because 𝔽_p(t) is not invariant under the automorphisms t ↦ ωt of 𝔽_{p^k}(t) over 𝔽_{p^k}, so it is not definable in 𝔽_{p^k}(t) with constants from 𝔽_{p^k}.
 4. A polynomial threshold in Theorem 4.2. For a geometrically irreducible hypersurface Y* = X_q itself and q > 15 d^{13/3} suffices. In general each descent step multiplies degrees, and we expect the tower D(n, d) to collapse to a single exponential.

@@ -1,8 +1,17 @@
 # Plain Hilbert's tenth problem over 𝔽_q(t) and 𝔽_q((t))
 
-**Status: written proof, not independently audited.**
+**Status: written proof, not independently audited. Updated 2026-12-18: the main open question is now settled in the literature (see the status update below).**
 
-"Plain" means systems with integer coefficients and no constant for t. Whether plain H10(𝔽_p(t)) is decidable is open, and this package does not settle it. It isolates where the difficulty can lie and proves that, at bounded complexity and large characteristic, plain solvability in 𝔽_q(t), 𝔽_q((t)), or any field in which 𝔽_q is relatively algebraically closed is the same as solvability in 𝔽_q. Full statements and proofs are in [Proof.md](Proof.md).
+> **Status update (2026-12-18).** Plain H10(𝔽_p(t)) is **undecidable**, and in fact c.e.-complete. For rational function fields 𝔽_q(t) this is due to A. Fehm (arXiv 2612.11560: a parameter-free existential definition of 𝔽_q[u] in 𝔽_q(t) for every nonconstant u). D. Goel extended it to every infinite finitely generated field (Hexagon 2612.04094v1, Corollary B; Theorem C gives the DPRM property, with and without parameters, for every global function field). Consequences for this package are proved in [PlainHilbertTenthFixedUnknownsBrauerManinTestsAndCubicChains](../PlainHilbertTenthFixedUnknownsBrauerManinTestsAndCubicChains/):
+> - Open question 1 is answered: **undecidable**. By Proposition 2.2, it is undecidable whether an affine 𝔽_p-variety without 𝔽_p-points contains a geometrically integral curve of genus 0 over 𝔽_p, already in a fixed ambient 𝔸^N.
+> - A fixed number N of unknowns suffices, with only the degree growing. Since every fragment with bounded number of unknowns *and* bounded degree is finite in characteristic p, this matches Theorem 4.2: hard instances must have large degree relative to p.
+> - Open question 3 is answered: **yes**. H10(𝔽_p(t)) and H10(𝔽_{p^k}(t)) are both c.e.-complete, hence computably isomorphic.
+> - Section 5: H10(𝔽_p(t)) ≤_m Th∃(𝔽_p((t)), t) fails whenever the target is decidable. That is the case for the ∃₃-fragment unconditionally, and for the whole theory under (R4) or resolution. The reverse reduction exists iff Th∃(𝔽_p((t)), t) is c.e.
+> - Still open: the three-unknown case (Open question 2). Proposition 3.1 gives 3 ≤ N_p, where N_p is the least undecidable number of unknowns.
+>
+> The original text below is kept as written. Its statement that the problem is open is superseded by this update.
+
+"Plain" means systems with integer coefficients and no constant for t. When this package was written, whether plain H10(𝔽_p(t)) is decidable was open, and this package did not settle it. It isolates where the difficulty can lie and proves that, at bounded complexity and large characteristic, plain solvability in 𝔽_q(t), 𝔽_q((t)), or any field in which 𝔽_q is relatively algebraically closed is the same as solvability in 𝔽_q. Full statements and proofs are in [Proof.md](Proof.md).
 
 ## Results
 
@@ -15,7 +24,7 @@
 | 3.2 | One quadratic equation f = 0 is solvable in 𝔽_p(t) iff f is geometrically irreducible or has an 𝔽_p-zero. | Proved |
 | 4.2 | Collapse: for q > q_0(n, d), computable, a system in n unknowns of degree ≤ d is solvable in K iff it is solvable in 𝔽_q, for every field K ⊇ 𝔽_q in which 𝔽_q is algebraically closed (𝔽_q(t), 𝔽_q((t)), function fields, …). | Proved (explicit Lang–Weil + descent; non-effective form follows from PAC ultraproducts) |
 | 4.3 | For each system X, 𝔽_p(t)-solvability equals 𝔽_p-solvability for p ≥ p_0(X). "Solvable in 𝔽_p(t) for almost all p" and "for infinitely many p" are decidable (Ax). | Proved |
-| — | Plain H10(𝔽_p(t)) for a fixed p. | **Open.** The hard core is affine varieties of dimension ≥ 2 without 𝔽_p-points that are large compared with p. |
+| — | Plain H10(𝔽_p(t)) for a fixed p. | **Undecidable (c.e.-complete)**: Fehm, arXiv 2612.11560; Goel, Hexagon 2612.04094v1, Corollary B and Theorem C. A fixed number of unknowns suffices (see the status update). It was listed as open when this package was written. |
 | — | Th∃(𝔽_p((t)), t). | **Open** in general. Decidable under resolution (Denef–Schoutens) or (R4) (Anscombe–Dittmann–Fehm); the ∃₃-fragment is decidable unconditionally (Anscombe–Fehm 2026 preprint, used as cited). |
 
 ## What is known and what is new
@@ -28,12 +37,12 @@ No many-one reduction in either direction between plain H10(𝔽_p(t)) and Th∃
 
 ## Open questions
 
-1. Decide plain H10(𝔽_p(t)). Equivalently: decide whether an affine 𝔽_p-variety of dimension ≥ 2 without 𝔽_p-points contains an 𝔽_p-rational curve.
-2. The three-unknown case (surfaces in 𝔸³).
-3. Is H10(𝔽_p(t)) ≤_m H10(𝔽_{p^k}(t))? The other direction holds by Weil restriction.
+1. ~~Decide plain H10(𝔽_p(t)).~~ **Answered: undecidable** (Fehm; Goel, Hexagon 2612.04094, Corollary B). Equivalently, the existence of an 𝔽_p-rational curve on an affine 𝔽_p-variety without 𝔽_p-points is undecidable.
+2. The three-unknown case (surfaces in 𝔸³). Still open. More generally: find the least N_p with an undecidable N_p-unknown fragment (3 ≤ N_p < ∞).
+3. ~~Is H10(𝔽_p(t)) ≤_m H10(𝔽_{p^k}(t))?~~ **Answered: yes.** Both are c.e.-complete, hence computably isomorphic. The reduction is abstract, not a direct field transfer.
 4. A single-exponential (or polynomial) threshold in 4.2.
 5. Unconditional decidability of Th∃(𝔽_p((t)), t) beyond three quantifiers.
 
 ## Credits
 
-S. Anscombe and A. Fehm (existential and universal-existential theories, the ∃₃-fragment); S. Anscombe, P. Dittmann and A. Fehm (axiomatisation under (R4)); J. Denef and H. Schoutens; T. Pheidas; C. Videla; J. Ax; J. Heintz (Bézout inequality); A. Cafure and G. Matera (explicit Lang–Weil); M. Fried and M. Jarden (PAC fields); J. Lüroth; C. Chevalley and E. Warning.
+A. Fehm (arXiv 2612.11560: undecidability of the plain problem over 𝔽_q(t)); D. Goel (Hexagon 2612.04094v1: every infinite finitely generated field, DPRM for global function fields); S. Anscombe and A. Fehm (existential and universal-existential theories, the ∃₃-fragment); S. Anscombe, P. Dittmann and A. Fehm (axiomatisation under (R4)); J. Denef and H. Schoutens; T. Pheidas; C. Videla; J. Ax; J. Heintz (Bézout inequality); A. Cafure and G. Matera (explicit Lang–Weil); M. Fried and M. Jarden (PAC fields); J. Lüroth; C. Chevalley and E. Warning.
