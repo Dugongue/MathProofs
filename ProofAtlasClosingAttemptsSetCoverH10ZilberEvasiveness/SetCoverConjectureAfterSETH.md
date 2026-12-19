@@ -1,6 +1,8 @@
 # Set Cover Conjecture after the fall of SETH: reduction to dense instances
 
-**Status of ProofAtlas problem #154 (Set Cover Conjecture, SeCoCo): the problem remains open.** We prove that every k-Set Cover instance in which a constant fraction of the universe has element degree at most c_k·√(log n) can be solved in time O*(2^{(1−Ω(1))n}). The same holds for every instance with at most c_k·n·√(log n) sets. Consequently SeCoCo is equivalent to its restriction to instances in which all but an ε-fraction of the elements have degree above c_k·√(log n). We also show that the tensor-rank route (Björklund–Kaski, Pratt) gets no input from ω = 9/4.
+> **Update (2026-12-18): this note is superseded. SeCoCo is false.** T. Koana, S. Kumabe and J. Nederlof, *Subexponential-time algorithms for k-Set Cover and Hamiltonicity via containers* (arXiv:2612.05927), compute the minimum size of a k-Set Cover in 2^{O(kn log log n/√log n)} time, which is 2^{o(n)} for every fixed k (indeed whenever k = o(√log n)). That refutes the conjecture outright, so the reduction to uniformly dense instances below (Theorem 6.1) and the dense-regime obstructions (row 9, §7) are moot. The other results stay correct as stated: rows 2–5, the k-Hitting Set bound and the ω = 9/4 tensor-rank observations. They are kept as a record. For the weighted versions see `WhichProblemsBecomeSubexponentialAfterTSP`.
+
+**Status of ProofAtlas problem #154 (Set Cover Conjecture, SeCoCo), as originally written: the problem remains open.** We prove that every k-Set Cover instance in which a constant fraction of the universe has element degree at most c_k·√(log n) can be solved in time O*(2^{(1−Ω(1))n}). The same holds for every instance with at most c_k·n·√(log n) sets. Consequently SeCoCo is equivalent to its restriction to instances in which all but an ε-fraction of the elements have degree above c_k·√(log n). We also show that the tensor-rank route (Björklund–Kaski, Pratt) gets no input from ω = 9/4.
 
 ## Results
 
@@ -14,7 +16,7 @@
 | 6 | Equivalent form: SeCoCo holds iff for every ε some k has no O*(2^{(1−ε)n}) algorithm on the instances with fewer than εn elements of degree ≤ c_k√(log n) | PROVED | item 5 |
 | 7 | k-Hitting Set (sets of size ≤ k, parameter = universe size n) is solvable in (n+m)^{O(1)}·2^{O_k(n log log n/√log n)} | PROVED | the 2026 #k-SAT algorithm |
 | 8 | ω = 9/4 refutes Strassen's asymptotic rank conjecture, so the Björklund–Kaski/Pratt implication is vacuous. The Pratt tensor T_k satisfies C(3k,k) ≤ R̃(T_k) ≤ 8^k, and its matrix-multiplication restrictions give only R̃(T_k) ≥ Σ_m C(k,m)^ω, which for ω = 9/4 is below C(3k,k) | PROVED | ω = 9/4 (2026); Pratt, arXiv 2311.02774 |
-| 9 | Dense regime (m ≫ n√log n, and almost all degrees ≫ √log n): no black-box use of the subexponential #k-SAT algorithm is known; two concrete obstructions | OPEN | — |
+| 9 | Dense regime (m ≫ n√log n, and almost all degrees ≫ √log n): no black-box use of the subexponential #k-SAT algorithm is known; two concrete obstructions | OPEN as originally stated; moot, since SeCoCo is refuted by Koana–Kumabe–Nederlof (arXiv:2612.05927) via containers | — |
 
 Throughout, O* hides factors polynomial in the input length, log is natural unless stated, and k is fixed.
 
