@@ -12,7 +12,7 @@ Crossover with A. Jabal Ameli, N. Mohrin, J. Nederlof, S. Wang, *A Subexponentia
 
 | # | Statement | Status |
 |---|---|---|
-| B | TSP with integer weights, log W ≤ √n, in 2^{O(n (log log n)^2/√log n)} | PROVED MODULO [JMNW, Lemma 3.1], the [KKN, Lemma 5.5] encoding as recalled in [JMNW, §4] (structural reading flagged), and [JMNW, Theorem 2.1] |
+| B | TSP with integer weights, log W ≤ √n, in 2^{O(n (log log n)^2/√log n)} | PROVED MODULO [JMNW, Lemma 3.1], the [KKN, Lemma 5.5] encoding (structure verified against the [KKN] source), and [JMNW, Theorem 2.1]. Extends to log W ≤ c·n^{2/3} with an adder-tree threshold (Remark after the proof) |
 | B0 | Same weight range, in 2^{O(n log log n/(log n)^{1/4})}, using only lemmas stated in [JMNW] | PROVED MODULO [JMNW, Lemmas 3.1, 4.1, Theorem 2.1] |
 | P | Weighted sparse CSP with log W ≤ N^{2/5}/2 at the unweighted rate 2^{O(N/√log N)} | PROVED MODULO [JMNW, Theorem 2.1] |
 | R | [JMNW, Theorem 1.1] holds with (log N)^{1/8}, Theorem 1.2 with (log n)^{1/16} | PROVED MODULO the lemmas of [JMNW] (parameter rebalancing) |
@@ -63,7 +63,9 @@ Cited inputs, used as theorems:
 - (E2) The vertices are partitioned into groups Q_1,…,Q_z with |Q_h| ≤ ⌈n^{2/3}⌉, and each group has a visit constraint C′_h of scope O(n^{2/3} log² n).
 - (E3) From the variables in the scope of C′_h (plus the root block, O(log n) variables, for the group of the start vertex v₀) one can compute in polynomial time the set of tour edges whose head lies in Q_h. [JMNW] use exactly this in the proof of Lemma 4.1.
 
-We also use z = O(n^{1/3}), which we read off the block-count bound 2^{O(z² log² n)} = 2^{O(n^{2/3} log² n)}. *Flag: this count and (E3) should be checked against [KKN] directly. If only z ≤ n^{1/2} holds, the proof goes through for log W ≤ n^{2/5}/2.*
+We also use z = O(n^{1/3}). This is stated explicitly in [KKN] §5 ("Partition V(G) into z = O(n^{1/3}) groups"), and (E3) holds there as well. *(Both were flagged in the first version; both are now verified against the source. See "Doubtful or unverified steps".)*
+
+*Remark (relaxed hypothesis).* With z = O(n^{1/3}), the construction adds only zλ = O(n^{1/3} λ) auxiliary variables. If the single threshold constraint D_T is replaced by a binary adder tree over the z group sums (each node constraint of arity O(λ)), the hypothesis log W ≤ √n relaxes to log W ≤ c·n^{2/3} for a suitable constant c, with the same conclusion. This observation is from [BitScalingWeightedCSPAuditAndCoveringBound](../BitScalingWeightedCSPAuditAndCoveringBound/), §6.
 
 *Proof.* Shift the weights to w′ ≥ 0, w′ ≤ 2W. Apply [JMNW, Lemma 3.1] with r := ⌈log² n⌉. This gives q ≤ 2^{O(n log log n/log² n)} subgraphs with O(n log² n) edges, one containing a minimum-weight tour. In each subgraph perform the [KKN] out-degree branching: m = O(n log² n), so there are 2^{O(n/log n)} branches. In each branch take the [KKN] instances J (E1–E3).
 
@@ -236,8 +238,8 @@ We have no new statement. Theorem B and Theorem R are worst-case bounds and hold
 
 ## Doubtful or unverified steps (flagged)
 
-- Theorem B uses two facts about the [KKN] encoding taken from the account in [JMNW, §4]: (E3) and z = O(n^{1/3}). Both should be checked against [KKN, Lemma 5.5].
-- Theorem R relies on the running-time expressions inside the proofs of [JMNW, Lemmas 2.5, 2.6] before the substitution √log N = Θ(t^9). We found no other constraint on t, but the whole of [JMNW, §2] should be audited.
+- *Resolved (2026-12-18).* Theorem B used two facts about the [KKN] encoding, (E3) and z = O(n^{1/3}). Both are now checked against the [KKN] source (§5, encoding of a tour). The source partitions V(G) into z = O(n^{1/3}) groups Q_1, …, Q_z of size at most n^{2/3}. For (E3): the visit constraint C′_h has the level-(d−1) triple sets Y^{mid}_{d−1,h} and Y^{last}_{d−1,h} in its scope. A level-(d−1) triple (u, v, w) stands for the tour edges (u, v) and (v, w), so the tour edges with head in Q_h are exactly the first edges of triples in Y^{mid}_{d−1,h} and the second edges of triples in Y^{last}_{d−1,h}. The closing edge into v₀ is fixed separately, as in the proof of Theorem B.
+- *Resolved (2026-12-18).* The whole of [JMNW, §2] has been audited, and no gap was found ([BitScalingWeightedCSPAuditAndCoveringBound](../BitScalingWeightedCSPAuditAndCoveringBound/), result 1). That package also notes that the balance in Theorem R only needs t⁴ ≤ √log N.
 - Determinism claims rest on the cited components being deterministic as stated.
 
 ## Credits
