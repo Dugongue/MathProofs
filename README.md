@@ -11511,3 +11511,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- arithmetic-pigeonhole-applications:start -->
 [Arithmetic pigeonhole arguments for tensors and parallel queries](ArithmeticPigeonholeApplications/) — A rank-five split lattice with local simple bases needs at least 27 terms at its grouped square. Includes the minimum four-slice local failure, a reduction for nonconstant offsets, a parallel-query criterion for recursive chromatic numbers and subrank bounds for algebra products. Informal proofs.
 <!-- arithmetic-pigeonhole-applications:end -->
+
+
+<!-- proof-graphsubrank:start -->
+- [Matching and the subrank of three-coloured edge tensors](CrossoversDecember/GraphSubrank.md). Informal proof.
+<!-- proof-graphsubrank:end -->
