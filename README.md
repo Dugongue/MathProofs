@@ -11751,3 +11751,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- proof-steinhausstability:start -->
 - [Dimension-free comparison of Steinhaus and Gaussian Hanner deficits](CrossoversDecember/SteinhausStability.md). Informal proof.
 <!-- proof-steinhausstability:end -->
+
+
+<!-- proof-sevensigns:start -->
+- [Hanner inequality for seven signs and arbitrary additional unimodal coordinates](CrossoversDecember/SevenSigns.md). Informal proof.
+<!-- proof-sevensigns:end -->
