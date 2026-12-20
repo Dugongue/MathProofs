@@ -11356,3 +11356,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- geometric-tensor-signs:start -->
 - [Determinant signs from geometric subspaces over $\mathbb F_3$](GeometricTensorSigns/Proof.md). A deterministic reduction to ordinary tensor isomorphism when each simple factor acting with odd multiplicity is a field. Field degrees and even-multiplicity matrix sizes are unrestricted. Includes an intrinsic test and a written proof for the stated class. The general case remains open.
 <!-- geometric-tensor-signs:end -->
+
+
+<!-- manin-uniform-three-body-clocks:start -->
+[Bilinear equations and a uniform three-body clock](ManinAndUniformThreeBodyClocks/) presents a trichotomy for quantified bilinear systems over finitely generated abelian groups, a bounded spatial orbit with three positive masses and EXP-complete prediction at integer times, and analytically complete pair-sum queries on time lags. Informal proofs with one Lean-checked timing inequality.
+<!-- manin-uniform-three-body-clocks:end -->
