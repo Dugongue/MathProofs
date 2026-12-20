@@ -11976,3 +11976,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- short-proofs-universality:start -->
 [Short proofs and what they save](ComputationalUniversality/ShortProofs.md) covers the robust border rank gap, Manin’s bilinear problem with only differences, weighted automaton determinisation and reflexivity through convex selection. Informal proofs.
 <!-- short-proofs-universality:end -->
+
+
+<!-- ai-proof-comparisons:start -->
+[Short arguments for problems studied with AI assistance](ComputationalUniversality/AIProofs.md) covers Hamilton decompositions, Lindenstrauss’s problem, fixed-petal sunflowers, prime excess and conditional regulator and zeta formulas. Informal proofs with dependencies stated.
+<!-- ai-proof-comparisons:end -->
