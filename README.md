@@ -11956,3 +11956,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- computational-universality-foundations:start -->
 [Foundations of computational universality](ComputationalUniversality/README.md) gives exact arithmetic interaction ideals, minimal generator removal, recursive composition and transfer to retraction spaces. Informal proofs.
 <!-- computational-universality-foundations:end -->
+
+
+<!-- universal-engine-applications:start -->
+[Applications of computational universality](ComputationalUniversality/Applications.md) include an orbit criterion for polynomial grammars, constant-gap border rank on smooth hypersurfaces, group equations soluble in all finite quotients and Borel choice on retractions. Informal proofs.
+<!-- universal-engine-applications:end -->
