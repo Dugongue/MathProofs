@@ -11581,3 +11581,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- proof-criticalforwardrate:start -->
 - [Sharp local error rates for critical forward rules](CrossoversDecember/CriticalForwardRate.md). Informal proof.
 <!-- proof-criticalforwardrate:end -->
+
+
+<!-- proof-galoistowers:start -->
+- [Local equivalence counts along towers of Galois extensions](CrossoversDecember/GaloisTowers.md). Informal proof.
+<!-- proof-galoistowers:end -->
