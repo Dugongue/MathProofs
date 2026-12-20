@@ -11456,3 +11456,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- newtonian-atlas:start -->
 [Newtonian prediction and control](NewtonianAtlas/) gives quantitative encounter charts, an exponential time bound at nonzero angular momentum, a transport criterion for polynomial space, and an exact hierarchy for a single controlled launch. Includes affine scattering arithmetic and a Lean algebra lemma.
 <!-- newtonian-atlas:end -->
+
+
+<!-- internal-generators:start -->
+[Minimal internal computational generators](InternalGenerators/) classifies Boolean table and feedback deletions, applies the calculus to fixed three-body launches and proves a long-range instruction order result. Includes a typed arithmetic criterion, finite algorithms and a Lean intersection lemma.
+<!-- internal-generators:end -->
