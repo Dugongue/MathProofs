@@ -12006,3 +12006,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- bidual-prefixes:start -->
 [The third bidual quotient](ComputationalUniversality/ThirdQuotient.md) gives a proposed sharp dimension of eight using Liu and Shen’s upper bound. [Permutation prefixes](ComputationalUniversality/BidualPrefixes.md) gives a general lower bound of order k log k. Informal proofs for real spaces.
 <!-- bidual-prefixes:end -->
+
+
+<!-- sunflower-shadow-cores:start -->
+[Sunflower core sets and shadows](ComputationalUniversality/SunflowerCores.md) proves an exact equality cost for several groups and derives shadow bounds with local lists of core sizes using external sunflower column gates. Informal proof.
+<!-- sunflower-shadow-cores:end -->
