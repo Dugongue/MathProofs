@@ -11941,3 +11941,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- proof-qutritblockspaces:start -->
 - [Nonextendible minimizing subspaces at many ranks on products of qutrits](CrossoversDecember/QutritBlockSpaces.md). Informal proof.
 <!-- proof-qutritblockspaces:end -->
+
+
+<!-- affine-prime-spectra:start -->
+[One affine family of spheres](SphericalDegreeSets/PrimeDegrees.md) — Prime degrees encode arbitrary analytic relations and comparing spectra attains the jump of membership. [Closed witness spaces](SphericalDegreeSets/UniqueFibres.md) occur exactly as degree-one spherical classes, preserving individual Turing degrees. Informal proofs.
+<!-- affine-prime-spectra:end -->
