@@ -11551,3 +11551,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- proof-classtwofields:start -->
 - [Exact local equivalence counts for fields with class-two normal closure](CrossoversDecember/ClassTwoFields.md). Informal proof.
 <!-- proof-classtwofields:end -->
+
+
+<!-- prime-communication:start -->
+[Communication over subrings of the rationals](PrimeCommunication/) — Prescribed decreasing tables of communication rates at fixed tensor rank, compatible solutions at every finite modulus and a one-term integral bound at every power. Informal proofs.
+<!-- prime-communication:end -->
