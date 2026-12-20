@@ -180,3 +180,49 @@ For $\lambda\in p^{-1}(O)$ put $z=p(\lambda)$. Inequality (4) holds at $z$ for b
 
 For the undecidability assertion, [Adian–Rabin triviality](https://www.jstor.org/stable/1969933) gives no algorithm deciding whether a finite group presentation presents the trivial group. Form a connected finite two-dimensional simplicial complex from the presentation by using triangulated generator circles at one vertex, attaching the mapping cylinder of each nonempty relator path and coning off its free end. The circles can be subdivided so every relator edge maps to an edge, and each cylinder strip triangulated by a new center. The fundamental group is the presented group by van Kampen. Thus $j=2$ and the five fixed graphs suffice.
 
+
+## 6. How many auxiliary parameters are necessary?
+
+Here is a dimension refinement, separating the number of parameters from the size of an explicit realization. For $j\ge1$ let $m(j)$ be the least number of positive real parameters allowing the theorem for all finite complexes of dimension at most $j$, with fixed auxiliary graphs and effective construction, dropping the polynomial order requirement. Write $w(j)$ for the number of ones in the binary expansion of $j$. Then
+$$
+ 2j-w(j)+1\ \le\ m(j)\ \le\ 2j.
+$$
+In particular **$m(j)=2j$ whenever $j$ is a power of two**. Four fixed auxiliary graphs suffice for the undecidability above. The lower bound holds even for arbitrary open activation regions, without assumptions on the underlying channel construction.
+
+### Upper bound
+
+The only use of $2j+1$ in the realization proof is to embed a representative of the desired homotopy type in a rational box. The [Stallings embedding theorem, with a proof by Dranišnikov and Repovš](https://www.cambridge.org/core/journals/bulletin-of-the-australian-mathematical-society/article/embedding-up-to-homotopy-type-in-euclidean-space/3F82F7BCD77CD94F5C17F90A70BD9766), supplies a polyhedron in $\mathbb R^{2j}$ of that homotopy type. For clarity, the following version of the construction explains effectiveness.
+
+Start in dimension one by replacing each connected graph by a planar bouquet of circles with the same first Betti number. In the induction let the $(j-1)$-skeleton already have a polyhedral model in $\mathbb R^{2j-2}$. Thicken it to a compact polyhedral regular neighborhood $P$ in that space, preserving its homotopy type. Transport the attaching maps of the $j$-cells by the homotopy equivalence and approximate them, in the interior of $P$, by piecewise linear maps $q:S^{j-1}\to P$ in general position. This does not change their homotopy classes. Each $q$ has only finitely many preimages involved in coincidences since two disjoint $(j-1)$-simplices in that general position meet in at most a point, and incident simplices meet only along their common face.
+
+For each attaching map use a separate narrow sector in a new two-dimensional coordinate plane, the sectors disjoint except at zero. In coordinates centered along its sector send a point on the cone at parameter $t\in[0,1]$ from base to tip to
+$$
+ \big((1-t)q(x)+t v,\ t,\ h(x,t)\big),
+$$
+where $v$ is fixed. Subdivide the base with all exceptional preimages as vertices. Use also the intermediate layer $t=1/2$ and triangulate the resulting frusta compatibly without new vertices. Choose $h$ zero on the base and tip, with distinct sufficiently small heights at the exceptional middle vertices, and extend linearly. The heights can be bounded by a small constant times $\min(t,1-t)$ throughout. In particular the only pairs that could coincide at a common $0<t<1$ have different heights along their marked rays. This gives the desired embedded cell interior, meeting $P$ only by its attachment. The image of the entire adjunction is a polyhedron by piecewise linearity. Replacing an attaching map by a homotopic map and transporting the base by a homotopy equivalence preserve the homotopy type of cell attachment, for instance by inserting a mapping cylinder.
+
+A finite linear triangulation of the resulting embedded polyhedron may be perturbed to rational coordinates preserving the embedding, by openness of finite simplicial embeddings under vertex perturbation. One effective implementation simply enumerates finite rational linear complexes in the prescribed Euclidean space and certificates of homotopy equivalence to the given complex. Such certificates consist of simplicial maps after subdivisions in both directions and finite chains of contiguous simplicial maps witnessing the composite homotopies on common subdivisions, by simplicial approximation of maps and homotopies. The existence proof guarantees termination. Finally translate and rescale the rational model into the inner box. The remaining argument above works verbatim with $d=2j$. This construction supplies no polynomial bound on the search.
+
+### Lower bound
+
+Use mod-two cohomology and compact supports, denoted $H_c^*$. We recall the short Steenrod-square obstruction. For an open subset $U\subset\mathbb R^m$, let $\int$ denote evaluation of the degree-$m$ component of a compactly supported class on the orientation class. If $\mathrm{Sq}$ denotes the total Steenrod square, then
+$$
+ \int \mathrm{Sq}(b)=\int b,\qquad b\in H_c^*(U).
+$$
+Indeed extension by zero to $\mathbb R^m$ commutes with Steenrod operations by naturality for relative cohomology and excision. Compactly supported cohomology of $\mathbb R^m$ is concentrated in degree $m$. The Cartan formula therefore gives
+$$
+ \int (\mathrm{Sq}^{-1}a)b=\int a\,\mathrm{Sq}(b)
+ \qquad(a\in H^*(U),\ b\in H_c^*(U)).
+$$
+Here the inverse of the total square exists on the graded sum because the positive-degree part raises degree and cohomology is bounded. Also a positive-degree compactly supported class has zero image in ordinary cohomology of $U$, since forgetting supports factors through extension by zero and restriction from $\mathbb R^m$. Consequently the product of two positive-degree compactly supported classes vanishes, using the ordinary image of the first factor.
+
+Write $j=\sum_{\ell=1}^{w(j)}2^{a_\ell}$ and take the finite complex
+$$
+ K=\prod_{\ell=1}^{w(j)}\mathbb{RP}^{\,2^{a_\ell}}.
+$$
+Suppose $U\simeq K$. Necessarily $m>j$ since $H^j(K)\ne0$ and a nonempty connected open Euclidean domain has no ordinary cohomology in its top positive degree, by Poincaré duality. For the degree-one generators $x_\ell$, the truncated polynomial cohomology rings and $\mathrm{Sq}(x)=x+x^2$ give
+$$
+ \mathrm{Sq}^{-1}(x_\ell)=x_\ell+x_\ell^2+x_\ell^4+\cdots+x_\ell^{2^{a_\ell}}.
+$$
+Thus for $a=\prod_\ell x_\ell$ of degree $w(j)$ the degree-$j$ part of $\mathrm{Sq}^{-1}(a)$ is the nonzero top monomial. By duality it pairs nontrivially with some $b\in H_c^{m-j}(U)$. The integral identity implies $\mathrm{Sq}^{j-w(j)}b\ne0$. By instability the operation index cannot exceed $m-j$. Equality is impossible because the top square on $b$ is $b^2=0$ by the compact-support observation. Thus $m-j>j-w(j)$, proving the bound.
+

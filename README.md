@@ -11811,3 +11811,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- proof-exactstabilizer:start -->
 - [Deciding exact period groups of bounded integer lattice solutions](CrossoversDecember/ExactStabilizer.md). Informal proof.
 <!-- proof-exactstabilizer:end -->
+
+
+<!-- simultaneous-activation:start -->
+[Simultaneous edge tests](TopologyOfEdgeTests/SimultaneousEdgeTests.md) — Exact activation complexes in four parameter spaces. [Dimension bounds](TopologyOfEdgeTests/TopologyOfCapacityTests.md) give four fixed auxiliaries for undecidable simple connectivity. Informal proofs.
+<!-- simultaneous-activation:end -->
