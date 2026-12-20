@@ -11911,3 +11911,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- proof-uniformalphabet:start -->
 - [A fixed finite alphabet realizes the entire period spectrum of an integer lattice system](CrossoversDecember/UniformAlphabet.md). Informal proof.
 <!-- proof-uniformalphabet:end -->
+
+
+<!-- proof-fifthmodularcover:start -->
+- [Rigid coverings and eventual partition rank at order p plus five for large primes congruent to one modulo four](CrossoversDecember/FifthModularCover.md). Informal proof.
+<!-- proof-fifthmodularcover:end -->
