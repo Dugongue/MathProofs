@@ -11596,3 +11596,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- zero-error-walks:start -->
 [Short zero-error codes](ZeroErrorWalks/) — Three walks beat the optimal prefix return threshold. An auxiliary graph preserves the short optima despite violating an endpoint test. Informal proofs.
 <!-- zero-error-walks:end -->
+
+
+<!-- proof-sparsestability:start -->
+- [Linear stability for sparse tensors of large asymptotic subrank](CrossoversDecember/SparseStability.md). Informal proof.
+<!-- proof-sparsestability:end -->
