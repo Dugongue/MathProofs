@@ -11311,3 +11311,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- permutation-actions-and-tensor-restriction:start -->
 - [Permutation actions, tensor restriction and matrix proofs](PermutationActionsAndTensorRestriction/README.md) — Minimum actions for supersolvable groups, absorption of direct factors, integral restriction at geometric rank four, exact Cauchy permanental ranks, square-zero products and sparse proofs for matrix conjugacy.
 <!-- permutation-actions-and-tensor-restriction:end -->
+
+
+<!-- tensor-incidence-joint-law:start -->
+- [Common zeros and maximal zero boxes of two random trilinear forms](TensorIncidence/JointLaw.md). A written proof of Gaussian point fluctuations, a sharp threshold for the largest common zero box, and an independent Poisson count at criticality over fixed finite fields.
+<!-- tensor-incidence-joint-law:end -->
