@@ -11641,3 +11641,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- proof-specialsources:start -->
 - [Special source varieties and hypersurfaces with prescribed nonconstant maps](CrossoversDecember/SpecialSources.md). Informal proof.
 <!-- proof-specialsources:end -->
+
+
+<!-- proof-coupledperiodicity:start -->
+- [Uniform periodicity and decidability for coupled integer lattice equations](CrossoversDecember/CoupledPeriodicity.md). Informal proof.
+<!-- proof-coupledperiodicity:end -->
