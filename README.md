@@ -11281,3 +11281,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- atlas-tensor-returns:start -->
 [Four graph problems through tensor observations](AtlasTensorReturns/README.md) gives sufficient conditions for evasiveness, edge reconstruction and chromatic symmetric reconstruction, a graceful tree construction with prescribed component sizes, and exact query prices for independent graphs. Partial results with written proofs.
 <!-- atlas-tensor-returns:end -->
+
+
+<!-- rigid-sections-and-arithmetic-loci:start -->
+- [Rational-point closures on rigid sections and related results](RigidSectionsAndArithmeticLoci/README.md) — Isomorphism of rational-point closures, independent Galois specializations along elliptic orbits, solubility over specified fields, logic of algebraic roots and tensor networks on bounded-degree graphs. The guide identifies conditional results and the earlier companion proofs.
+<!-- rigid-sections-and-arithmetic-loci:end -->
