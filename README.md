@@ -11501,3 +11501,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- tensor-geometry-of-integral-sections:start -->
 [Tensor geometry of integral sections](TensorGeometryOfIntegralSections/) — A fixed tensor format encodes any computably enumerable set by rank $r^k$ versus $r^k+1$ over the integer polynomial ring at every grouped power, although every integral specialization and every prime inversion attains $r^k$. Includes smooth bilinear families, rank-three matrix completion and comparison of multiplication tensors under composition. Informal proofs.
 <!-- tensor-geometry-of-integral-sections:end -->
+
+
+<!-- arithmetic-communication-and-tensor-sections:start -->
+[One extra tensor term can eliminate communication](ArithmeticCommunicationAndTensorSections/) — At constant pointwise tensor rank, minimum integral slice certificates can require almost full two-way exchange. One additional term suffices with zero communication at every grouped power. Includes smooth bilinear families, rank amplification and exact linear message widths over division algebras. Informal proofs.
+<!-- arithmetic-communication-and-tensor-sections:end -->
