@@ -11736,3 +11736,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- proof-secondmodularpermanent:start -->
 - [The second modular order of the rectangular permanent](CrossoversDecember/SecondModularPermanent.md). Informal proof.
 <!-- proof-secondmodularpermanent:end -->
+
+
+<!-- topology-of-edge-tests:start -->
+[Topology of edge tests](TopologyOfEdgeTests/) — Arbitrary finite homotopy types for detection of one edge in two Shannon capacity tests and in the asymptotic spectrum. Simple connectivity is undecidable even with five fixed auxiliaries. Informal proofs.
+<!-- topology-of-edge-tests:end -->
