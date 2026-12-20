@@ -11436,3 +11436,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- activation-frontiers:start -->
 [Quantitative activation frontiers](ActivationFrontiers/) classifies copy inventories for grouped tensor supports, realizes arbitrary mixed activation patterns, and gives a runnable frontier calculator. Companion proofs give exact dimension and precision tradeoffs for section comparisons and pack quantified finite-set arithmetic into one quadratic equation. Lean checks two identities in the geometric construction.
 <!-- activation-frontiers:end -->
+
+
+<!-- frontier-calculus:start -->
+[Frontier calculus and multilevel activation](FrontierCalculus/) gives a construction of nested complexity regions in one integer game, including seven grades from three switches. It treats optimal observation banks, tensor transformations, topological costs, repeated capacity and nonlinear prices. The notes include a Python reference engine, an interactive example and Lean proofs of the gate identities.
+<!-- frontier-calculus:end -->
