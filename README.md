@@ -11541,3 +11541,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- proof-bordermatching:start -->
 - [Border subrank bounds from odd components in matching certificates](CrossoversDecember/BorderMatching.md). Informal proof.
 <!-- proof-bordermatching:end -->
+
+
+<!-- proof-forwardrulespectrum:start -->
+- [A spectral decision procedure for approximate forward rules on free groups](CrossoversDecember/ForwardRuleSpectrum.md). Informal proof.
+<!-- proof-forwardrulespectrum:end -->
