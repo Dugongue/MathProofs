@@ -11441,3 +11441,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- frontier-calculus:start -->
 [Frontier calculus and multilevel activation](FrontierCalculus/) gives a construction of nested complexity regions in one integer game, including seven grades from three switches. It treats optimal observation banks, tensor transformations, topological costs, repeated capacity and nonlinear prices. The notes include a Python reference engine, an interactive example and Lean proofs of the gate identities.
 <!-- frontier-calculus:end -->
+
+
+<!-- resource-profiles:start -->
+[Resource profiles and computational simulation](ResourceProfiles/) gives exact simulation criteria for graded oracle interfaces, a calculus of tensor activation and feedback, and canonical forms for uniform Boolean tensor maps. Includes optimal catalysts, finite algorithms and a Lean selection lemma.
+<!-- resource-profiles:end -->
