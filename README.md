@@ -11604,5 +11604,5 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 
 
 <!-- proof-universalhypersurfaces:start -->
-- [Hypersurfaces preserving stable maps of all genera and prescribed Hilbert schemes](CrossoversDecember/UniversalHypersurfaces.md). Informal proof.
+- [Prescribing Hilbert schemes and a second proof for bounded-degree stable maps](CrossoversDecember/UniversalHypersurfaces.md). Informal proof.
 <!-- proof-universalhypersurfaces:end -->
