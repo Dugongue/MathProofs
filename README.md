@@ -11701,3 +11701,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- proof-sixsigns:start -->
 - [Clipped comparison and Hanner inequality for six signs with exact certificates](CrossoversDecember/SixSigns.md). Informal proof.
 <!-- proof-sixsigns:end -->
+
+
+<!-- split-cubic-arithmetic:start -->
+[Arithmetic of binary cubics](CubicBorderGap/ArithmeticResults.md) — Equivalence to Hilbert’s tenth problem over each fixed number field for specified split degenerations, with uniform slack in all completions. Informal proofs.
+<!-- split-cubic-arithmetic:end -->
