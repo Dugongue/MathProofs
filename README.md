@@ -11711,3 +11711,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- proof-alternatingrectangles:start -->
 - [The full contraction law of rectangular alternating tensors](CrossoversDecember/AlternatingRectangles.md). Informal proof.
 <!-- proof-alternatingrectangles:end -->
+
+
+<!-- proof-firstmodularpermanent:start -->
+- [Exact partition ranks at the first modular order of the rectangular permanent](CrossoversDecember/FirstModularPermanent.md). Informal proof.
+<!-- proof-firstmodularpermanent:end -->
