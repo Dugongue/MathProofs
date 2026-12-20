@@ -11626,3 +11626,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- proof-integralperiodicity:start -->
 - [Periodic integer solutions of convolution systems in every dimension](CrossoversDecember/IntegralPeriodicity.md). Informal proof.
 <!-- proof-integralperiodicity:end -->
+
+
+<!-- capacity-by-edges:start -->
+[Shannon capacity under individual edge edits](CapacityByEdges/) — Algebraic tables with unit-bounded drops, distributed communication lower bounds with identical short code lists and linear tests for simple-pole graph polynomials. Informal proofs.
+<!-- capacity-by-edges:end -->
