@@ -11561,3 +11561,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- proof-matchingentropy:start -->
 - [A sharp matching bound for asymptotic tensor subrank](CrossoversDecember/MatchingEntropy.md). Informal proof.
 <!-- proof-matchingentropy:end -->
+
+
+<!-- proof-endogenousfactors:start -->
+- [Whole-group factors of random forward recursions are endogenous](CrossoversDecember/EndogenousFactors.md). Informal proof.
+<!-- proof-endogenousfactors:end -->
