@@ -11341,3 +11341,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- three-body-decision-dynamics:start -->
 [Decision problems on a bounded three-body orbit](ThreeBodyDecisionDynamics/) gives informal proofs of EXP-complete constant-gap distance prediction and enumerable-complete hitting on arithmetic progressions for one polynomial-time computable Sitnikov state. The clock uses equal time steps for a massless particle and radial returns for three positive masses. The companion proof classifies quantified conjunctions of Manin equations on ternary cubes for every nonzero integral pairing.
 <!-- three-body-decision-dynamics:end -->
+
+
+<!-- splay-three-keys:start -->
+[Splay with three requested keys](SplayCycles/README.md) proves a sharp ratio of 16/7 for that request class in the rooted hull model, with linear initialization for arbitrary tree size. Four requested keys force at least 5/2. Includes integer checks through seven keys and two reductions for the open general case.
+<!-- splay-three-keys:end -->
