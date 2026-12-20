@@ -11646,3 +11646,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- proof-coupledperiodicity:start -->
 - [Uniform periodicity and decidability for coupled integer lattice equations](CrossoversDecember/CoupledPeriodicity.md). Informal proof.
 <!-- proof-coupledperiodicity:end -->
+
+
+<!-- proof-periodgrowth:start -->
+- [Polynomial versus exponential periods in integer convolution](CrossoversDecember/PeriodGrowth.md). Informal proof.
+<!-- proof-periodgrowth:end -->
