@@ -11981,3 +11981,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- ai-proof-comparisons:start -->
 [Short arguments for problems studied with AI assistance](ComputationalUniversality/AIProofs.md) covers Hamilton decompositions, Lindenstrauss’s problem, fixed-petal sunflowers, prime excess and conditional regulator and zeta formulas. Informal proofs with dependencies stated.
 <!-- ai-proof-comparisons:end -->
+
+
+<!-- prime-band-spectral-formula:start -->
+[Prime bands and the zeta zero supremum](ComputationalUniversality/PrimeBands.md) gives a polynomial list of prime tests, sensor pressure estimates and sparse oscillation criteria. The RH deduction uses external tensor theorems. Informal proofs.
+<!-- prime-band-spectral-formula:end -->
