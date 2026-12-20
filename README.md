@@ -11926,3 +11926,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- proof-randomperiods:start -->
 - [Uniform rarity of extra periods in random bounded lattice solutions](CrossoversDecember/RandomPeriods.md). Informal proof.
 <!-- proof-randomperiods:end -->
+
+
+<!-- proof-projectivecomposition:start -->
+- [Prescribing composition on projective schemes of hypersurface morphisms](CrossoversDecember/ProjectiveComposition.md). Informal proof.
+<!-- proof-projectivecomposition:end -->
