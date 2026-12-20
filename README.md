@@ -11791,3 +11791,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- proof-thirdmodularpermanent:start -->
 - [Hafnians and the third modular order of the rectangular permanent](CrossoversDecember/ThirdModularPermanent.md). Informal proof.
 <!-- proof-thirdmodularpermanent:end -->
+
+
+<!-- six-variable-singular-vectors:start -->
+[Cubic singular vectors in six variables](SphericalDegreeSets/SixVariables.md) — Uniform decidability with nonzero prescribed degrees and residue restrictions. Using Ganz’s spherical class criterion, the least second Betti number for undecidable retraction is at least seven. Informal proof.
+<!-- six-variable-singular-vectors:end -->
