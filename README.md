@@ -11616,3 +11616,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- proof-fivesigns:start -->
 - [Hanner inequality for five Rademacher signs with an exact integer certificate](CrossoversDecember/FiveSigns.md). Informal proof.
 <!-- proof-fivesigns:end -->
+
+
+<!-- proof-permanentallwidths:start -->
+- [Rectangular permanent ranks and complete intersections at every width](CrossoversDecember/PermanentAllWidths.md). Informal proof.
+<!-- proof-permanentallwidths:end -->
