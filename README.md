@@ -11881,3 +11881,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- proof-projectedwindows:start -->
 - [A projected volume formula for lattice patterns with different observation windows](CrossoversDecember/ProjectedWindows.md). Informal proof.
 <!-- proof-projectedwindows:end -->
+
+
+<!-- proof-fifthmodularpermanent:start -->
+- [Eventual partition rank at order p plus five for primes congruent to three modulo four](CrossoversDecember/FifthModularPermanent.md). Informal proof.
+<!-- proof-fifthmodularpermanent:end -->
