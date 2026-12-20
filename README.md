@@ -11836,3 +11836,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- proof-latticeshattering:start -->
 - [Exact shattering and pattern growth for bounded integer lattice equations](CrossoversDecember/LatticeShattering.md). Informal proof.
 <!-- proof-latticeshattering:end -->
+
+
+<!-- spherical-ratios:start -->
+[Degree ratios and Diophantine definitions](SphericalDegreeSets/DegreeRatios.md) — Exact realization over the rationals. One two-mark spectrum on any finite complex is equivalent to defining the integers in the rationals and to full integral spectrum universality. Informal proof.
+<!-- spherical-ratios:end -->
