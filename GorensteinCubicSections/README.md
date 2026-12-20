@@ -1,0 +1,20 @@
+# Gorenstein algebras, cubic decompositions and Hessian sections
+
+**Scope.** These are proposed informal proofs for independent review. The two unrestricted questions remain open in this work: NP-hardness of ordinary smoothability for Gorenstein algebras and NP-hardness of ordinary symmetric border rank for fully specified cubics. The theorems below concern an intrinsic condition on a smoothing, a vanishing condition on summands, and intrinsic Hessian loci. The last results hold even inside families where every algebra is smoothable and every full multiplication cubic has minimum symmetric border rank.
+
+## Results
+
+1. [Transverse smoothings](Halves.md). For a polynomial family of graded local Gorenstein algebras with Hilbert function $(1,h,h,1)$, it is NP-hard to decide whether some smoothing has a half whose limit surjects onto an intrinsic quotient of the first graded piece. No plane is supplied in this test. A rank gap identifies the quotient.
+2. [Common limits](Limits.md). The transverse common limits of complementary halves are either absent or an explicit affine space. The corresponding marked incidence realizes every affine scheme of finite type over the complex numbers times this affine space, including its nilpotents.
+3. [Fully specified cubics with restricted summands](Cubes.md). For a cubic on $2L$ variables and a fixed $L$-plane it is NP-hard to decide membership in the closure of sums of $L$ arbitrary cubes and $L$ cubes of forms vanishing on that plane. On the constructed family, allowing any number of the vanishing terms gives the same decision. The reduced constrained locus admits arbitrary scheme-theoretic affine-linear sections.
+4. [Hessian directions](Hessians.md). A different family is always smoothable. Projective quadratic schemes occur alongside a known projective basis as the rank-one multiplication directions in its first graded piece. A fully specified cubic of minimum symmetric border rank recovers the same scheme from Hessian rank three modulo the rank-at-most-two space.
+5. [Tensor powers](Persistence.md). Every affine scheme of finite type occurs as an affine-linear section of a cubic Hessian rank locus. The additional-direction decision persists at all grouped powers through a count of linear spaces in vector coordinates. On lines of cubics in $l$ variables the separating degree for that decision can reach $2^{\Omega(\sqrt l)}$.
+6. [Decision problems](Decisions.md). One fixed family realizes every computably enumerable set by existential integer parameters. Arbitrary monotone circuits give field-extension frontiers. Only the stronger fixed-input rational undecidability statement uses the cited recent preprint on integer definability.
+
+## How to read the reductions
+
+The first route applies the auxiliary construction to the input quadrics and then takes a trivial extension. The second takes the space of lifted squares directly and builds a different trivial extension. The distinction matters. In the second route alternative directions carry the decision even though the ambient border rank is constant.
+
+All needed supporting arguments are included in this package. [Pencil](Pencil.md) and [Frame](Frame.md) give the linear family of matrix spaces. [Configurations](Configurations.md), [Recovery](Recovery.md), [Assembly](Assembly.md) and [Descent](Descent.md) prove the ordinary algebra reduction. [Sections](Sections.md) and [Powers](Powers.md) give the scheme and tensor statements used in the first route. [Arithmetic](Arithmetic.md) and [Frontiers](Frontiers.md) record the arithmetic inputs and resource constructions. The auxiliary notes use their own local notation. In particular the ordinary algebras in the auxiliary reduction need not be Gorenstein.
+
+The circuit and collision method draws on David Ganz, [Minimal border rank of concise tensors is NP-hard in every characteristic](https://hexagonmath.org/pdf/2612.04058v1). For related work on smoothability and commuting extensions see [Erman and Velasco](https://www.sciencedirect.com/science/article/pii/S0001870810000216) and [Koiran](https://arxiv.org/abs/2401.01302). No priority claim is intended.

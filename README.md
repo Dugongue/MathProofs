@@ -11486,3 +11486,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- universal-smoothability:start -->
 [Linear universality for smoothability](UniversalSmoothability/) — Proposed proofs for review. Projective quadratic systems as affine-linear families of local algebras, exact scheme sections, simultaneous powers of linear forms, field-extension costs and split formal smoothing. The fixed-pencil undecidability application assumes the cited integer definability preprint.
 <!-- universal-smoothability:end -->
+
+
+<!-- gorenstein-cubic-sections:start -->
+[Gorenstein algebras and cubic Hessian sections](GorensteinCubicSections/) — Proposed proofs for transverse smoothings, common limit planes, constrained sums of cubes, and scheme universality in Hessian rank loci with tensor-power persistence. Ordinary cubic border-rank hardness and unrestricted Gorenstein smoothability hardness remain open here.
+<!-- gorenstein-cubic-sections:end -->

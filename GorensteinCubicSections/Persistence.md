@@ -1,0 +1,33 @@
+# Tensor powers, exact sections and separating degrees
+
+Use the [smoothable graded Gorenstein family](Hessians.md) of length $l$, with $d$ distinguished projective directions. Write $Z$ for the input projective quadratic scheme. Work over characteristic zero, using the split constructions of the family over the ground field. All statements of complex smoothability in this note use the complexification.
+
+## Actual affine schemes in one Hessian locus
+
+Every affine scheme of finite type over $\mathbb C$ is an affine-linear section of the affine rank-at-most-one Hessian locus of a single concise cubic. It can also be realized by a principal open in the projective locus.
+
+Give each polynomial an arithmetic circuit. Introduce gate coordinates and their defining equations, homogenized to quadrics using $x_0$. On $x_0=1$ the graph projects isomorphically to the original scheme, since the gate values eliminate successively. Any linear equation can be multiplied by $x_0$ for this chart. Apply [Hessians](Hessians.md). The functional reading the $x_0,x_0$ entry in the original block cuts out the desired affine chart on the solution part. On the affine matrix cone impose that this entry equal one, and set every private block and the extra diagonal equal to zero. These affine-linear equations remove the known directions and hold on the normalized solution part, giving the asserted section.
+
+For a single projective open use a higher-degree homogeneous polynomial, since the known points span $W$. Let $R$ be the linear functional reading the original $x_0,x_0$ entry. For each known square $P_j$ choose a diagonal linear functional $L_j$ in its private block, or the extra diagonal for the extra point, with $L_j(P_j)=1$. Each vanishes identically on the solution part. Use the principal open of
+
+$$
+\prod_j\big(R-R(P_j)L_j\big).
+$$
+
+It omits all the known points and on the solution part equals the nonvanishing chart of $x_0^{2d}$. This is an affine principal open in projective space, equivalently a linear chart after a Veronese embedding. The argument works with nilpotents because the relative decomposition and elimination were scheme-theoretic. The corresponding chart also occurs in the rank-three quotient of a cubic of minimum symmetric border rank.
+
+## Grouped powers
+
+Let $A$ be the algebra from the Hessian construction and take $C=A^{\otimes b}$ for $b\ge1$. It is standard graded local Gorenstein of socle degree $D=3b$ by the tensor product of the perfect graded pairings. Its top functional is $\lambda^{\otimes b}$. The resulting cubic on $C$ polarizes to the grouped tensor power of the original trilinear form. It has symmetric border rank $l^b$, since tensoring split smoothings gives a split smoothing and the unit slice is invertible.
+
+Let $\mathfrak n$ be the radical of $C$. In any standard graded local Gorenstein algebra of socle degree $D$, an element with initial degree $j$ has multiplication rank at least $D-j+1$. Indeed a product of $D-j$ degree-one elements pairs nontrivially with its initial term by generation and duality. Multiplying by the successive partial products gives independent leading degrees. Thus rank at most two is precisely $\mathfrak n^{D-1}$, and rank at most three is contained in $\mathfrak n^{D-2}$. On $\mathfrak n^{D-2}/\mathfrak n^{D-1}$ the same two pivots as before reduce the nonzero rank-three condition to rank one for the pairing on $C_1$ induced by that class. The subspace $\mathfrak n^{D-2}$ is intrinsic from multiplication. If only the cubic is given one may reconstruct the product by any invertible slice. For a unit $u$ the resulting product is $x y/u$, isomorphic by $x\mapsto x/u$ to the original one. This preserves the radical filtration.
+
+The image of $C_{D-2}=C_2^*$ in $\operatorname{Sym}^2(C_1^*)$ consists of block symmetric matrices with the original polar spaces on the diagonal and unrestricted cross blocks. Indeed degree two consists of the individual degree-two pieces and all pairwise degree-one tensor products. A rank-one matrix in this image is a square up to scale. The vector of the square must have each block either zero or on the affine cone of the original rank-one scheme in vector coordinates. These equations also hold scheme-theoretically on a nonzero pivot chart by the Veronese parametrization.
+
+Thus the projective locus is the join in disjoint coordinate spaces of $b$ copies of the original vector-direction scheme. Here the vector-direction scheme is the inverse image under the quadratic Veronese map, isomorphic to the original rank-one section. In matrix coordinates one takes the Veronese image of that join. At zero blocks this description uses the affine equations of the cone given by the diagonal-block linear constraints on squares, without any assumption of reducedness at their vertices.
+
+If the original solution has $q$ geometric points, finitely many, the power locus in vector coordinates has exactly $(d+q)^b$ irreducible components, each a projective $(b-1)$-plane. More generally the number of **distinct** such planes contained in the locus is exactly $d^b$ when there is no solution and strictly greater when there is a solution. In the negative case a plane contained in a finite union must be contained in one member by irreducibility. In the positive case an additional point gives another plane by taking its span with one known point in each other block. This proves persistence of the decision without selecting the original factors in the test. The planes can be counted in the square-root vector coordinates intrinsically given by $C_1^*$.
+
+## The geometric parameter test
+
+For a family of the quadratic systems in [Sections](Sections.md), consider the relative rank-one section after removing the $d$ known sections. Its morphism to parameter space is precisely $\operatorname{Spec}(R/I)\to\operatorname{Spec} R$ by the pencil and the invertible minors in the Hessian argument. In particular its scheme-theoretic image ideal is $I$. The exponential contact examples of that note apply already at this stage. For the distinct signed sums with the sparse version, $d$ and $a$ are $O(k^2)$ and $l=2(1+a+d)=O(k^2)$. The sparse version uses a fixed pair for each retained check entry and at least one occurrence for every check, so the support argument is unchanged. On the affine line any polynomial in the cubic coefficients vanishing whenever an extra direction exists and nonzero at a negative instance has degree at least $2^k=2^{\Omega(\sqrt l)}$. This is a bound for the extra-direction test. It gives no lower bound on separating a cubic from the minimum border-rank locus, since the family lies entirely in that locus.
