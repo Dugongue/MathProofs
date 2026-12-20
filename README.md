@@ -11931,3 +11931,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- proof-projectivecomposition:start -->
 - [Prescribing composition on projective schemes of hypersurface morphisms](CrossoversDecember/ProjectiveComposition.md). Informal proof.
 <!-- proof-projectivecomposition:end -->
+
+
+<!-- proof-fixedoffsetpermanent:start -->
+- [Two asymptotic terms for partition rank at every fixed modular offset of at least five](CrossoversDecember/FixedOffsetPermanent.md). Informal proof.
+<!-- proof-fixedoffsetpermanent:end -->
