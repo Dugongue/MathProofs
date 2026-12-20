@@ -11891,3 +11891,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- proof-signentropyrank:start -->
 - [Exact rank of entropy minimizers for product sign measurements in all dimensions](CrossoversDecember/SignEntropyRank.md). Informal proof.
 <!-- proof-signentropyrank:end -->
+
+
+<!-- proof-rigidhypersurfacecategories:start -->
+- [Realizing finite direct categories of monomorphisms by rigid hyperbolic hypersurfaces](CrossoversDecember/RigidHypersurfaceCategories.md). Informal proof.
+<!-- proof-rigidhypersurfacecategories:end -->
