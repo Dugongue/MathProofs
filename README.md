@@ -11946,3 +11946,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- affine-prime-spectra:start -->
 [One affine family of spheres](SphericalDegreeSets/PrimeDegrees.md) — Prime degrees encode arbitrary analytic relations and comparing spectra attains the jump of membership. [Closed witness spaces](SphericalDegreeSets/UniqueFibres.md) occur exactly as degree-one spherical classes, preserving individual Turing degrees. Informal proofs.
 <!-- affine-prime-spectra:end -->
+
+
+<!-- geometric-comparison-witnesses:start -->
+[Exact comparison](SphericalDegreeSets/Comparison.md) and [retraction spaces](SphericalDegreeSets/Witness.md) realize inclusion of enumerable sets by degree reductions and effectively closed sets by path components. Informal proofs.
+<!-- geometric-comparison-witnesses:end -->
