@@ -11376,3 +11376,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- tensor-sign-compatibility:start -->
 - [Compatible determinant tests for three-tensors over the field of three elements](TensorSignCompatibility/Proof.md). Written reductions for triangles of nonsymmetric pairings, compatible singular maps and even-length centroid filtrations. The unrestricted containment remains open.
 <!-- tensor-sign-compatibility:end -->
+
+
+<!-- polynomial-topological-phase-transitions:start -->
+[Complexity transitions in equations, extension games and dynamics](PolynomialAndTopologicalPhaseTransitions/) gives informal proofs of an additive-defect trichotomy, a decision boundary for word equations in groups of polynomial growth and dimension thresholds for alternating extension games. One four-dimensional target gives polynomial time, PSPACE-completeness and true arithmetic at successive dimension bounds. A separate construction treats arbitrarily large fixed approximation factors for a spatial three-body orbit.
+<!-- polynomial-topological-phase-transitions:end -->
