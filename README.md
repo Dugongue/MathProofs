@@ -12046,3 +12046,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- extremal-signs-prefix-count:start -->
 [Extremal signs](ComputationalUniversality/ExtremalSigns.md) and [prefix shattering](ComputationalUniversality/CutCount.md) give a third asymptotic term for the combinatorial model and bounds on the corresponding Banach space deficit. Informal proofs.
 <!-- extremal-signs-prefix-count:end -->
+
+
+<!-- catalecticant-law:start -->
+[Murphy’s Law for one catalecticant](ComputationalUniversality/CatalecticantLaw.md) proposes smooth universality for the second or middle flattening, and for graded Gorenstein Hilbert function strata. Informal proof for review.
+<!-- catalecticant-law:end -->
