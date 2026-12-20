@@ -11296,3 +11296,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- finite-symmetries-and-congruence:start -->
 - [Finite symmetries, congruences and trace densities](FiniteSymmetriesAndCongruence/README.md) — Undecidable finite symmetries and real forms despite involutions at every good finite precision, exact lifting lengths, independent elliptic specializations, sharp Frobenius trace distances and an undecidable trace drop in a tower of number fields.
 <!-- finite-symmetries-and-congruence:end -->
+
+
+<!-- stanley-tree-methods:start -->
+[Tree reconstruction from two marks and central cuts](StanleyTreeMethods/README.md) recovers weighted trees from a forest polynomial with two indistinguishable marks. For the ordinary chromatic symmetric function, the proofs cover two exceptional attachment sites, pooled central branches and other restricted classes. Partial results on Stanley tree reconstruction.
+<!-- stanley-tree-methods:end -->
