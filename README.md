@@ -11871,3 +11871,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- critical-auxiliary-tests:start -->
 [Critical auxiliary channel values](ZeroErrorWalks/UniversalTests.md) — Exact single-use limits by partial codes and a constrained spectral minimum after repetition. Informal proofs.
 <!-- critical-auxiliary-tests:end -->
+
+
+<!-- proof-signmeasuremententropy:start -->
+- [Sharp entropy differences for product measurements from sign vectors](CrossoversDecember/SignMeasurementEntropy.md). Informal proof.
+<!-- proof-signmeasuremententropy:end -->
