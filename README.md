@@ -11961,3 +11961,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- universal-engine-applications:start -->
 [Applications of computational universality](ComputationalUniversality/Applications.md) include an orbit criterion for polynomial grammars, constant-gap border rank on smooth hypersurfaces, group equations soluble in all finite quotients and Borel choice on retractions. Informal proofs.
 <!-- universal-engine-applications:end -->
+
+
+<!-- witsenhausen-bounds-20261220:start -->
+[Witsenhausen bounds](WitsenhausenBounds/README.md) gives a feasible sender upper bound and a conditional shared receiver lower bound at the classical parameters, with a combined width below 9.06 × 10⁻³². Includes arithmetic checkers and a separate interpolation improvement. These extensions have not been verified in Lean.
+<!-- witsenhausen-bounds-20261220:end -->
