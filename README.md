@@ -11936,3 +11936,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- proof-fixedoffsetpermanent:start -->
 - [Two asymptotic terms for partition rank at every fixed modular offset of at least five](CrossoversDecember/FixedOffsetPermanent.md). Informal proof.
 <!-- proof-fixedoffsetpermanent:end -->
+
+
+<!-- proof-qutritblockspaces:start -->
+- [Nonextendible minimizing subspaces at many ranks on products of qutrits](CrossoversDecember/QutritBlockSpaces.md). Informal proof.
+<!-- proof-qutritblockspaces:end -->
