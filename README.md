@@ -11451,3 +11451,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- three-body-frontiers:start -->
 [Three-body prediction and control](ThreeBodyFrontiers/) studies a recognizable hierarchy of programmed launches, geometric time and space bounds, and collision-free affine control experiments. The inverse construction builds on the reduction of Doron-Arad and Mossel. Includes two discrete algorithms and a Lean arithmetic lemma.
 <!-- three-body-frontiers:end -->
+
+
+<!-- newtonian-atlas:start -->
+[Newtonian prediction and control](NewtonianAtlas/) gives quantitative encounter charts, an exponential time bound at nonzero angular momentum, a transport criterion for polynomial space, and an exact hierarchy for a single controlled launch. Includes affine scattering arithmetic and a Lean algebra lemma.
+<!-- newtonian-atlas:end -->
