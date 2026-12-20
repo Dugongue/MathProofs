@@ -11831,3 +11831,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- proof-hyperbolicembeddings:start -->
 - [An undecidable embedding problem with a fixed hyperbolic source](CrossoversDecember/HyperbolicEmbeddings.md). Informal proof.
 <!-- proof-hyperbolicembeddings:end -->
+
+
+<!-- proof-latticeshattering:start -->
+- [Exact shattering and pattern growth for bounded integer lattice equations](CrossoversDecember/LatticeShattering.md). Informal proof.
+<!-- proof-latticeshattering:end -->
