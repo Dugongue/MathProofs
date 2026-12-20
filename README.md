@@ -11826,3 +11826,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- proof-universalmomenttransfer:start -->
 - [Exact finite transfer for partition rank and border partition rank of moment tensors](CrossoversDecember/UniversalMomentTransfer.md). Informal proof.
 <!-- proof-universalmomenttransfer:end -->
+
+
+<!-- proof-hyperbolicembeddings:start -->
+- [An undecidable embedding problem with a fixed hyperbolic source](CrossoversDecember/HyperbolicEmbeddings.md). Informal proof.
+<!-- proof-hyperbolicembeddings:end -->
