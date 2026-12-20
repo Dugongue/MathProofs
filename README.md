@@ -11921,3 +11921,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- proof-twoqutritsubspaces:start -->
 - [The 192 maximal three-dimensional minimizing subspaces for two qutrits](CrossoversDecember/TwoQutritSubspaces.md). Informal proof.
 <!-- proof-twoqutritsubspaces:end -->
+
+
+<!-- proof-randomperiods:start -->
+- [Uniform rarity of extra periods in random bounded lattice solutions](CrossoversDecember/RandomPeriods.md). Informal proof.
+<!-- proof-randomperiods:end -->
