@@ -11846,3 +11846,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- open-analytic-spectra:start -->
 [One open five-manifold for all degree spectra](SphericalDegreeSets/AnalyticSpectra.md) — Exact realization of nonempty lightface analytic sets closed under integer multiples by changing blocks of sphere marks. Informal proof.
 <!-- open-analytic-spectra:end -->
+
+
+<!-- proof-fourthmodularpermanent:start -->
+- [Exact eventual partition rank at order p plus four in characteristic p](CrossoversDecember/FourthModularPermanent.md). Informal proof.
+<!-- proof-fourthmodularpermanent:end -->
