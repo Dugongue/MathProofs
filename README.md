@@ -11321,3 +11321,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- companion-counts-and-mapping-degrees:start -->
 - [Companion counts, local fields, mapping degrees and Cauchy permanents](CompanionCountsAndMappingDegrees/README.md) — Undecidable companion counts over the rationals, prescribed everywhere split Galois groups, finite counts of arbitrary computably enumerable degree, universal mapping degrees in dimension seven and the exact Cauchy permanental rank spectrum in positive characteristic.
 <!-- companion-counts-and-mapping-degrees:end -->
+
+
+<!-- field-extensions-and-answer-lists:start -->
+- [Field extensions and answer lists](FieldExtensionsAndAnswerLists/README.md) — Prescribed isomorphism patterns for fixed locally identical objects and an exact asymptotic list-size law for finite observation tasks.
+<!-- field-extensions-and-answer-lists:end -->
