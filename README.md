@@ -11796,3 +11796,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- six-variable-singular-vectors:start -->
 [Cubic singular vectors in six variables](SphericalDegreeSets/SixVariables.md) — Uniform decidability with nonzero prescribed degrees and residue restrictions. Using Ganz’s spherical class criterion, the least second Betti number for undecidable retraction is at least seven. Informal proof.
 <!-- six-variable-singular-vectors:end -->
+
+
+<!-- odd-actual-schemes:start -->
+[Finite schemes on odd-degree tensors](CubicBorderGap/OddCactus.md) — Exact ordinary and symmetric cactus rank, geometrically smoothable rank and minimum commutative algebra dimension on the specified family over every characteristic-zero field. Informal proof.
+<!-- odd-actual-schemes:end -->
