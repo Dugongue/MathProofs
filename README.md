@@ -11301,3 +11301,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- stanley-tree-methods:start -->
 [Tree reconstruction from two marks and central cuts](StanleyTreeMethods/README.md) recovers weighted trees from a forest polynomial with two indistinguishable marks. For the ordinary chromatic symmetric function, the proofs cover two exceptional attachment sites, pooled central branches and other restricted classes. Partial results on Stanley tree reconstruction.
 <!-- stanley-tree-methods:end -->
+
+
+<!-- stanley-unmarked:start -->
+[Recovering trees without supplied marks](StanleyUnmarked/README.md) proves sufficient conditions for chromatic symmetric reconstruction using induced subsets, leaf cuts, path intervals and partially known branch products. Six written arguments. The unrestricted conjecture remains open.
+<!-- stanley-unmarked:end -->
