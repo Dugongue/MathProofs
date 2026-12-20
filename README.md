@@ -11781,3 +11781,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- proof-periodicinterpolation:start -->
 - [Exact interpolation and decidability of finite patches for integer lattice systems](CrossoversDecember/PeriodicInterpolation.md). Informal proof.
 <!-- proof-periodicinterpolation:end -->
+
+
+<!-- proof-hyperbolicsources:start -->
+- [Hyperbolic covers preserving morphism schemes](CrossoversDecember/HyperbolicSources.md). Informal proof.
+<!-- proof-hyperbolicsources:end -->
