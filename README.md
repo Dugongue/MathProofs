@@ -11306,3 +11306,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- stanley-unmarked:start -->
 [Recovering trees without supplied marks](StanleyUnmarked/README.md) proves sufficient conditions for chromatic symmetric reconstruction using induced subsets, leaf cuts, path intervals and partially known branch products. Six written arguments. The unrestricted conjecture remains open.
 <!-- stanley-unmarked:end -->
+
+
+<!-- permutation-actions-and-tensor-restriction:start -->
+- [Permutation actions, tensor restriction and matrix proofs](PermutationActionsAndTensorRestriction/README.md) — Minimum actions for supersolvable groups, absorption of direct factors, integral restriction at geometric rank four, exact Cauchy permanental ranks, square-zero products and sparse proofs for matrix conjugacy.
+<!-- permutation-actions-and-tensor-restriction:end -->
