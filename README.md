@@ -11286,3 +11286,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- rigid-sections-and-arithmetic-loci:start -->
 - [Rational-point closures on rigid sections and related results](RigidSectionsAndArithmeticLoci/README.md) — Isomorphism of rational-point closures, independent Galois specializations along elliptic orbits, solubility over specified fields, logic of algebraic roots and tensor networks on bounded-degree graphs. The guide identifies conditional results and the earlier companion proofs.
 <!-- rigid-sections-and-arithmetic-loci:end -->
+
+
+<!-- atlas-cross-products:start -->
+[Four graph questions on the same tree](AtlasCrossProducts/README.md) constructs leaf extensions of every rooted tree that are graceful, reconstructible both from edge cards and from the chromatic symmetric function, and evasive as spanning patterns. Includes separate sufficient theorems. Written partial results.
+<!-- atlas-cross-products:end -->
