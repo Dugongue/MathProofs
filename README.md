@@ -11271,3 +11271,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- tensor-composition-laws:start -->
 [Tensor composition laws for the Universal Engine](TensorCompositionLaws/README.md) gives a sharp bound of twice the maximum bond budget for tree design obstructions, adaptive observation bounds, exact shared query prices and a uniqueness theorem for matrix moments. Written proofs.
 <!-- tensor-composition-laws:end -->
+
+
+<!-- tensor-collision-laws:start -->
+[Exact dimension of adaptive collision tests](TensorCollisionLaws/README.md) counts the independent tests for reaching a common leaf, gives a sharp one-question witness bound and applies it to programmable tensors. Written proofs.
+<!-- tensor-collision-laws:end -->
