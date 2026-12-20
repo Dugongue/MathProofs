@@ -11896,3 +11896,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- proof-rigidhypersurfacecategories:start -->
 - [Realizing finite direct categories of monomorphisms by rigid hyperbolic hypersurfaces](CrossoversDecember/RigidHypersurfaceCategories.md). Informal proof.
 <!-- proof-rigidhypersurfacecategories:end -->
+
+
+<!-- proof-signentropyrigidity:start -->
+- [Rigidity of largest minimizing subspaces for product sign measurements](CrossoversDecember/SignEntropyRigidity.md). Informal proof.
+<!-- proof-signentropyrigidity:end -->
