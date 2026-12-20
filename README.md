@@ -11656,3 +11656,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- proof-weightedpermanent:start -->
 - [Geometric rank of weighted rectangular permanents by merging columns](CrossoversDecember/WeightedPermanent.md). Informal proof.
 <!-- proof-weightedpermanent:end -->
+
+
+<!-- proof-permanentcomponents:start -->
+- [Geometric components of the rectangular permanent contraction scheme](CrossoversDecember/PermanentComponents.md). Informal proof.
+<!-- proof-permanentcomponents:end -->
