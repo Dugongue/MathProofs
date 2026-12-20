@@ -11996,3 +11996,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- fractional-eta-count:start -->
 [Fractional derivatives of Euler eta](ComputationalUniversality/FractionalEta.md) gives a proposed proof of Caparatta–Pauli–Saidak Conjecture 7.1, a periodic extension and the location of the far left zeros. Informal mathematics for review.
 <!-- fractional-eta-count:end -->
+
+
+<!-- small-tangent-cubic:start -->
+[Cubic small tangent spaces](ComputationalUniversality/CubicTangent.md) gives a proposed uniform proof for n = 6 and n ≥ 8, a length twenty non-smoothable Gorenstein algebra over every field and a reduction for symmetric tensors with an invertible slice. Informal mathematics for review.
+<!-- small-tangent-cubic:end -->
