@@ -11861,3 +11861,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- proof-eightsigns:start -->
 - [Hanner inequality for eight exceptional coordinates and arbitrary additional unimodal variables](CrossoversDecember/EightSigns.md). Informal proof.
 <!-- proof-eightsigns:end -->
+
+
+<!-- proof-momentranklaw:start -->
+- [Exact geometric rank and uniform analytic rank for squarefree moment tensors](CrossoversDecember/MomentRankLaw.md). Informal proof.
+<!-- proof-momentranklaw:end -->
