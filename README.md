@@ -11331,3 +11331,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- simultaneous-isomorphism-costs:start -->
 - [Simultaneous isomorphism costs, computable fields and adaptive observation](SimultaneousIsomorphismCosts/README.md) — Exact minimum degrees and abelian degree spectra for joint isomorphism requests, arbitrary factorization degrees on composita with identical completions, and a sharp comparison law for repeated observation tasks.
 <!-- simultaneous-isomorphism-costs:end -->
+
+
+<!-- majorities-and-reconstruction:start -->
+- [Strict majorities, tree reconstruction, invariant subspaces and derived equivalence](MajoritiesAndReconstruction/README.md) — Four informal proofs on large union-closed families of bounded average coheight, trees with repeated rooted branches, operators on vector-valued function spaces and marked blowups of K3 products.
+<!-- majorities-and-reconstruction:end -->
