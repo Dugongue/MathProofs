@@ -1,0 +1,6 @@
+# Which degree vectors occur for maps to a two-sphere?
+
+* [Closed sources and variable marks](RestrictionSpectra.md). The spectra are exactly the nonempty computably enumerable subsets of $\mathbb Z^d$ closed under all integer multiples. Stably parallelizable simply connected six-manifolds suffice. For one fixed source, a single additional mark prescribed degree zero is necessary and sufficient for universality in the stated model. The realization uses the Diophantine definition of the integers in the rationals from the cited Bhargava–Burungale preprint.
+* [Five-dimensional sources and the end obstruction](OpenFiveManifolds.md). A one-ended simply connected open five-manifold with $H_3=\mathbb Q$ realizes arbitrary countable systems of integral quadratic equations as cup-square tests invisible on every compact stage. This gives exact ranges of retraction sets for affine families of spheres, including the lightface analytic sets under an effective exhaustion. This construction is independent of the rational Diophantine input.
+
+The two papers address Questions 30.2 and 30.5 of [D. Ganz, *Arithmetic and universality in six-dimensional topology*](https://hexagonmath.org/pdf/2612.01531v1#page=132).

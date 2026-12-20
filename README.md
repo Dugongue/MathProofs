@@ -11741,3 +11741,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- topology-of-edge-tests:start -->
 [Topology of edge tests](TopologyOfEdgeTests/) — Arbitrary finite homotopy types for detection of one edge in two Shannon capacity tests and in the asymptotic spectrum. Simple connectivity is undecidable even with five fixed auxiliaries. Informal proofs.
 <!-- topology-of-edge-tests:end -->
+
+
+<!-- spherical-degree-sets:start -->
+[Spherical degree sets](SphericalDegreeSets/) — Classification on closed six-manifolds using a rational Diophantine preprint, and a separate realization of all lightface analytic retraction sets in open dimension five. Informal proofs.
+<!-- spherical-degree-sets:end -->
