@@ -11766,3 +11766,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- sparse-strips:start -->
 [Bounded bandwidth and binary cubics](CubicBorderGap/SparseStrips.md) — NP-hardness on triangle-free graphs of maximum degree six and bounded bandwidth. A repeated strip realizes a one-unit split-length test over number fields with a Diophantine definition of the integers. Informal proofs.
 <!-- sparse-strips:end -->
+
+
+<!-- proof-hafniancodimension:start -->
+- [Submaximal hafnians form a complete intersection in every odd size](CrossoversDecember/HafnianCodimension.md). Informal proof.
+<!-- proof-hafniancodimension:end -->
