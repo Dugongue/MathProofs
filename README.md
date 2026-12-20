@@ -12031,3 +12031,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- one-layer-murphy:start -->
 [Negative tangents](ComputationalUniversality/NegativeTangents.md) gives a proposed proof of Jelisiejew’s Conjecture 1.6. [Murphy’s Law for Hilbert schemes of points](ComputationalUniversality/MurphyLaw.md) uses the construction to propose full smooth equivalence with arbitrary singularity types over the integers, also for commuting schemes and algebra laws. Informal proofs for independent review.
 <!-- one-layer-murphy:end -->
+
+
+<!-- star-tangents:start -->
+[Odd-degree small tangents from star configurations](ComputationalUniversality/StarTangents.md) gives a proposed proof of the Iarrobino–Kanev range with at least six variables and odd degree at least five over every algebraically closed field. Informal proof for review.
+<!-- star-tangents:end -->
