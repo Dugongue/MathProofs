@@ -11276,3 +11276,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- tensor-collision-laws:start -->
 [Exact dimension of adaptive collision tests](TensorCollisionLaws/README.md) counts the independent tests for reaching a common leaf, gives a sharp one-question witness bound and applies it to programmable tensors. Written proofs.
 <!-- tensor-collision-laws:end -->
+
+
+<!-- atlas-tensor-returns:start -->
+[Four graph problems through tensor observations](AtlasTensorReturns/README.md) gives sufficient conditions for evasiveness, edge reconstruction and chromatic symmetric reconstruction, a graceful tree construction with prescribed component sizes, and exact query prices for independent graphs. Partial results with written proofs.
+<!-- atlas-tensor-returns:end -->
