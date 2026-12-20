@@ -12011,3 +12011,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- sunflower-shadow-cores:start -->
 [Sunflower core sets and shadows](ComputationalUniversality/SunflowerCores.md) proves an exact equality cost for several groups and derives shadow bounds with local lists of core sizes using external sunflower column gates. Informal proof.
 <!-- sunflower-shadow-cores:end -->
+
+
+<!-- monotone-equality-prices:start -->
+[Equality under monotone promises](ComputationalUniversality/MonotoneEquality.md) gives a partition formula for the asymptotic rate and a sufficient margin for bounded cost using the cited tensor broadcast lemma. Informal proof.
+<!-- monotone-equality-prices:end -->
