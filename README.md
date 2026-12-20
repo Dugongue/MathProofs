@@ -11346,3 +11346,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- splay-three-keys:start -->
 [Splay with three requested keys](SplayCycles/README.md) proves a sharp ratio of 16/7 for that request class in the rooted hull model, with linear initialization for arbitrary tree size. Four requested keys force at least 5/2. Includes integer checks through seven keys and two reductions for the open general case.
 <!-- splay-three-keys:end -->
+
+
+<!-- tensor-subspace-descent:start -->
+- [Determinant decisions by subspace descent over $\mathbb F_3$](TensorSubspaceDescent/Proof.md). A deterministic polynomial-time reduction to ordinary tensor isomorphism for one logarithmic-dimensional mode, and for unordered subspace arrangements with logarithmic simple-module dimensions. Written proof. The unrestricted reduction remains open.
+<!-- tensor-subspace-descent:end -->
