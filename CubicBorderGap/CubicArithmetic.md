@@ -209,15 +209,16 @@ The [field formula](CubicFields.md) is unchanged if the initial Fermat terms are
 Write $\ell=v^\top x$ and use two extra variables $u,y$. Consider the symmetric tensor of
 $$
  \sum_{i=1}^m x_i^3+n^2u^3+3u y^2
- +3z\left(x^\top Q(1)x+2u\ell+\tfrac12 u^2-\tfrac1{2d}y^2\right)+3z^2 w .
+ +3z\left(x^\top Q(1)x+2u\ell+\tfrac12 u^2+\tfrac1{2d}y^2\right)+3z^2 w .
 $$
-With $a=u+y/n$, $b=u-y/n$ the first binary part becomes $(n^2/2)(a^3+b^3)$. In the quadratic factor each of the two new variables couples to $x$ by $h=v/2$. Their mutual matrix entry is $\rho=(1-n^2/d)/8$, which is nonzero. Thus
+With $a=u+y/n$, $b=u-y/n$ the first binary part becomes $(n^2/2)(a^3+b^3)$. In the quadratic factor each of the two new variables couples to $x$ by $h=v/2$. Indeed the last two quadratic terms become $((a+b)^2+(n^2/d)(a-b)^2)/8$. Their mutual matrix entry is $\rho=(1-n^2/d)/8$, which is nonzero. Thus
 $$
  Q(1)-\rho^{-1}hh^\top=Q(1)+\frac{2d}{n^2-d}vv^\top=Q(t_n).
 $$
 Apply (2) and the weighted field formula. Both lengths are exactly $m+5+r+\mathbf1_{n\notin S}$.
 
-There is also a variant with coefficients tending to zero. Replace $n^2u^3$ by $n^{-2}u^3$, $Q(1)$ by $Q(-1)$, and the last two terms in the quadratic factor by $-u^2/2+d y^2/2$. Now use $a=u+n y$, $b=u-n y$. Then $\rho=(-1+d/n^2)/8$ and the correction adds $2n^2/(n^2-d)$ times $vv^\top$, again giving $Q(t_n)$. This yields the same two lengths along the sequence $1/n^2$.
+There is also a variant with coefficients tending to zero. Replace $n^2u^3$ by $n^{-2}u^3$, $Q(1)$ by $Q(-1)$, and the last two terms in the quadratic factor by $-u^2/2-d y^2/2$. Now use $a=u+n y$, $b=u-n y$. Then $\rho=(-1+d/n^2)/8$ and the correction adds $2n^2/(n^2-d)$ times $vv^\top$, again giving $Q(t_n)$. This yields the same two lengths along the sequence $1/n^2$.
 
 These fixed-dimensional results concern split formal degenerations in the specified arithmetic field. They do not give undecidability for geometric border rank over the complex numbers.
+
 
