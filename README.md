@@ -11756,3 +11756,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- proof-sevensigns:start -->
 - [Hanner inequality for seven signs and arbitrary additional unimodal coordinates](CrossoversDecember/SevenSigns.md). Informal proof.
 <!-- proof-sevensigns:end -->
+
+
+<!-- proof-copiesandarithmetic:start -->
+- [Integer arithmetic detected by copies of one variety in one smooth hypersurface](CrossoversDecember/CopiesAndArithmetic.md). Informal proof.
+<!-- proof-copiesandarithmetic:end -->
