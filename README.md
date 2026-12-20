@@ -11506,3 +11506,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- arithmetic-communication-and-tensor-sections:start -->
 [One extra tensor term can eliminate communication](ArithmeticCommunicationAndTensorSections/) — At constant pointwise tensor rank, minimum integral slice certificates can require almost full two-way exchange. One additional term suffices with zero communication at every grouped power. Includes smooth bilinear families, rank amplification and exact linear message widths over division algebras. Informal proofs.
 <!-- arithmetic-communication-and-tensor-sections:end -->
+
+
+<!-- arithmetic-pigeonhole-applications:start -->
+[Arithmetic pigeonhole arguments for tensors and parallel queries](ArithmeticPigeonholeApplications/) — A rank-five split lattice with local simple bases needs at least 27 terms at its grouped square. Includes the minimum four-slice local failure, a reduction for nonconstant offsets, a parallel-query criterion for recursive chromatic numbers and subrank bounds for algebra products. Informal proofs.
+<!-- arithmetic-pigeonhole-applications:end -->
