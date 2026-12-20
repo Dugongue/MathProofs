@@ -11906,3 +11906,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- proof-galoishypersurfacecategories:start -->
 - [Prescribing Galois action and composition on morphisms of hyperbolic hypersurfaces](CrossoversDecember/GaloisHypersurfaceCategories.md). Informal proof.
 <!-- proof-galoishypersurfacecategories:end -->
+
+
+<!-- proof-uniformalphabet:start -->
+- [A fixed finite alphabet realizes the entire period spectrum of an integer lattice system](CrossoversDecember/UniformAlphabet.md). Informal proof.
+<!-- proof-uniformalphabet:end -->
