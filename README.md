@@ -11336,3 +11336,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- majorities-and-reconstruction:start -->
 - [Strict majorities, tree reconstruction, invariant subspaces and derived equivalence](MajoritiesAndReconstruction/README.md) — Four informal proofs on large union-closed families of bounded average coheight, trees with repeated rooted branches, operators on vector-valued function spaces and marked blowups of K3 products.
 <!-- majorities-and-reconstruction:end -->
+
+
+<!-- three-body-decision-dynamics:start -->
+[Decision problems on a bounded three-body orbit](ThreeBodyDecisionDynamics/) gives informal proofs of EXP-complete constant-gap distance prediction and enumerable-complete hitting on arithmetic progressions for one polynomial-time computable Sitnikov state. The clock uses equal time steps for a massless particle and radial returns for three positive masses. The companion proof classifies quantified conjunctions of Manin equations on ternary cubes for every nonzero integral pairing.
+<!-- three-body-decision-dynamics:end -->
