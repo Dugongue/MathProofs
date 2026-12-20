@@ -11521,3 +11521,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- proof-exponentialorbits:start -->
 - [Arithmetic of simultaneous exponential orbits](CrossoversDecember/ExponentialOrbits.md). Informal proof.
 <!-- proof-exponentialorbits:end -->
+
+
+<!-- proof-sparsequantummemory:start -->
+- [Sharp correlation orders for controlled quantum memory](CrossoversDecember/SparseQuantumMemory.md). Informal proof.
+<!-- proof-sparsequantummemory:end -->
