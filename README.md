@@ -11806,3 +11806,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- auxiliary-spectral-computability:start -->
 [Minimal spectral points and channel tests](TopologyOfEdgeTests/AuxiliaryTestingAndComputability.md) — Equivalent computability questions for Shannon capacity, one-edge promise tests and dense minimal spectral points. Informal proofs.
 <!-- auxiliary-spectral-computability:end -->
+
+
+<!-- proof-exactstabilizer:start -->
+- [Deciding exact period groups of bounded integer lattice solutions](CrossoversDecember/ExactStabilizer.md). Informal proof.
+<!-- proof-exactstabilizer:end -->
