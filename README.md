@@ -11491,3 +11491,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- gorenstein-cubic-sections:start -->
 [Gorenstein algebras and cubic Hessian sections](GorensteinCubicSections/) — Proposed proofs for transverse smoothings, common limit planes, constrained sums of cubes, and scheme universality in Hessian rank loci with tensor-power persistence. Ordinary cubic border-rank hardness and unrestricted Gorenstein smoothability hardness remain open here.
 <!-- gorenstein-cubic-sections:end -->
+
+
+<!-- fixed-systems-without-constants:start -->
+[Fixed systems, visible fields and equations without constants](FixedSystemsWithoutConstants/) — For every nonzero integral bilinear map, a fixed affine line has real and compatible congruence solutions everywhere on natural inputs and computably enumerable complete integral solubility. Exact field tests for bilinear maps, tensor comparison and a one-inequation number-field reduction for finitely generated virtually nilpotent groups outside the virtually abelian case. With constants, fixed systems remain computably enumerable complete under a promise of profinite solubility. Coefficient-free completeness uses an additional field hypothesis.
+<!-- fixed-systems-without-constants:end -->
