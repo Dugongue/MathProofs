@@ -11706,3 +11706,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- split-cubic-arithmetic:start -->
 [Arithmetic of binary cubics](CubicBorderGap/ArithmeticResults.md) — Equivalence to Hilbert’s tenth problem over each fixed number field for specified split degenerations, with uniform slack in all completions. Informal proofs.
 <!-- split-cubic-arithmetic:end -->
+
+
+<!-- proof-alternatingrectangles:start -->
+- [The full contraction law of rectangular alternating tensors](CrossoversDecember/AlternatingRectangles.md). Informal proof.
+<!-- proof-alternatingrectangles:end -->
