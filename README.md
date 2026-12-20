@@ -12051,3 +12051,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- catalecticant-law:start -->
 [Murphy’s Law for one catalecticant](ComputationalUniversality/CatalecticantLaw.md) proposes smooth universality for the second or middle flattening, and for graded Gorenstein Hilbert function strata. Informal proof for review.
 <!-- catalecticant-law:end -->
+
+
+<!-- five-and-sparse-tangent:start -->
+[Five variables](ComputationalUniversality/FiveTangents.md) and [degree seven](ComputationalUniversality/SevenTangents.md) treat all odd degrees at least seven in five variables. [Sparse supports](ComputationalUniversality/SparseTangents.md) gives a polynomial dimension threshold for a common zero-one construction. Proposed proofs in all characteristics.
+<!-- five-and-sparse-tangent:end -->
