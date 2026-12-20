@@ -11816,3 +11816,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- simultaneous-activation:start -->
 [Simultaneous edge tests](TopologyOfEdgeTests/SimultaneousEdgeTests.md) — Exact activation complexes in four parameter spaces. [Dimension bounds](TopologyOfEdgeTests/TopologyOfCapacityTests.md) give four fixed auxiliaries for undecidable simple connectivity. Informal proofs.
 <!-- simultaneous-activation:end -->
+
+
+<!-- sextic-charts:start -->
+[Seven generators and a sextic del Pezzo surface](SphericalDegreeSets/SevenGenerators.md) — Integral points on all primitive anticanonical charts as sphere retractions, with unbounded least positive degree despite local degree one. Informal proof.
+<!-- sextic-charts:end -->
