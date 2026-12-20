@@ -11631,3 +11631,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- capacity-by-edges:start -->
 [Shannon capacity under individual edge edits](CapacityByEdges/) — Algebraic tables with unit-bounded drops, distributed communication lower bounds with identical short code lists and linear tests for simple-pole graph polynomials. Informal proofs.
 <!-- capacity-by-edges:end -->
+
+
+<!-- companion-diagrams:start -->
+[Companion sets and finite quotients](CompanionDiagrams/) — Integer presentations under field extension using a marked K3 surface, congruence rigidity and optimal finite quotient orders for odd moduli. Informal proofs.
+<!-- companion-diagrams:end -->
