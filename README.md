@@ -11691,3 +11691,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- proof-quadraticperiod:start -->
 - [Exact quadratic period growth for one fixed three-dimensional integer convolution](CrossoversDecember/QuadraticPeriod.md). Informal proof.
 <!-- proof-quadraticperiod:end -->
+
+
+<!-- proof-circuitperiods:start -->
+- [Exact period multipliers for a circuit of lattice differences](CrossoversDecember/CircuitPeriods.md). Informal proof.
+<!-- proof-circuitperiods:end -->
