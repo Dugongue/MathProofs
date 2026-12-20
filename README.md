@@ -11696,3 +11696,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- proof-circuitperiods:start -->
 - [Exact period multipliers for a circuit of lattice differences](CrossoversDecember/CircuitPeriods.md). Informal proof.
 <!-- proof-circuitperiods:end -->
+
+
+<!-- proof-sixsigns:start -->
+- [Clipped comparison and Hanner inequality for six signs with exact certificates](CrossoversDecember/SixSigns.md). Informal proof.
+<!-- proof-sixsigns:end -->
