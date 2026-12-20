@@ -11986,3 +11986,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- prime-band-spectral-formula:start -->
 [Prime bands and the zeta zero supremum](ComputationalUniversality/PrimeBands.md) gives a polynomial list of prime tests, sensor pressure estimates and sparse oscillation criteria. The RH deduction uses external tensor theorems. Informal proofs.
 <!-- prime-band-spectral-formula:end -->
+
+
+<!-- adaptive-liouville-prime-pairs:start -->
+[Adaptive Liouville sums and zeta zeros](ComputationalUniversality/AdaptiveLiouville.md) gives uniform bounds under changes at primes, a prime-pair sign test, an LCM distribution law and a local tensor estimate. Informal proofs. The small-budget cancellation bound needed for RH remains open here.
+<!-- adaptive-liouville-prime-pairs:end -->
