@@ -11671,3 +11671,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- sphere-extension-costs:start -->
 [Sphere extensions and six-manifolds](SphereExtensionCosts/) — Sharp extension exponents for even spheres, a finite congruence lemma and a third cohomotopy kernel formula. Informal proofs.
 <!-- sphere-extension-costs:end -->
+
+
+<!-- proof-polynomialperiods:start -->
+- [A cohomological proof of polynomial periods for integer convolution](CrossoversDecember/PolynomialPeriods.md). Informal proof.
+<!-- proof-polynomialperiods:end -->
