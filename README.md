@@ -11536,3 +11536,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- cubic-border-gap:start -->
 [Symmetric cubic border rank](CubicBorderGap/) — A proposed constant-factor hardness proof for fully specified symmetric zero-one tensors, separating real symmetric upper bounds from ordinary complex lower bounds. Informal proofs.
 <!-- cubic-border-gap:end -->
+
+
+<!-- proof-bordermatching:start -->
+- [Border subrank bounds from odd components in matching certificates](CrossoversDecember/BorderMatching.md). Informal proof.
+<!-- proof-bordermatching:end -->
