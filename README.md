@@ -11971,3 +11971,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- message-tensor-universality:start -->
 [Exchanging messages and tensors](ComputationalUniversality/Messages.md) gives exact interference exponents, rank tests from recovery codes, a grammar classification by image ideals, tensor erasure bounds and Borel communication thresholds. Informal proofs.
 <!-- message-tensor-universality:end -->
+
+
+<!-- short-proofs-universality:start -->
+[Short proofs and what they save](ComputationalUniversality/ShortProofs.md) covers the robust border rank gap, Manin’s bilinear problem with only differences, weighted automaton determinisation and reflexivity through convex selection. Informal proofs.
+<!-- short-proofs-universality:end -->
