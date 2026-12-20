@@ -11966,3 +11966,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- witsenhausen-bounds-20261220:start -->
 [Witsenhausen bounds](WitsenhausenBounds/README.md) gives a feasible sender upper bound and a conditional shared receiver lower bound at the classical parameters, with a combined width below 9.06 × 10⁻³². Includes arithmetic checkers and a separate interpolation improvement. These extensions have not been verified in Lean.
 <!-- witsenhausen-bounds-20261220:end -->
+
+
+<!-- message-tensor-universality:start -->
+[Exchanging messages and tensors](ComputationalUniversality/Messages.md) gives exact interference exponents, rank tests from recovery codes, a grammar classification by image ideals, tensor erasure bounds and Borel communication thresholds. Informal proofs.
+<!-- message-tensor-universality:end -->
