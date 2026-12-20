@@ -11621,3 +11621,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- proof-permanentallwidths:start -->
 - [Rectangular permanent ranks and complete intersections at every width](CrossoversDecember/PermanentAllWidths.md). Informal proof.
 <!-- proof-permanentallwidths:end -->
+
+
+<!-- proof-integralperiodicity:start -->
+- [Periodic integer solutions of convolution systems in every dimension](CrossoversDecember/IntegralPeriodicity.md). Informal proof.
+<!-- proof-integralperiodicity:end -->
