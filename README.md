@@ -11526,3 +11526,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- proof-sparsequantummemory:start -->
 - [Sharp correlation orders for controlled quantum memory](CrossoversDecember/SparseQuantumMemory.md). Informal proof.
 <!-- proof-sparsequantummemory:end -->
+
+
+<!-- proof-etalecompanions:start -->
+- [Sharp asymptotic counts for locally isomorphic finite étale schemes](CrossoversDecember/EtaleCompanions.md). Informal proof.
+<!-- proof-etalecompanions:end -->
