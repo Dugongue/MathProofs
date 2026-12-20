@@ -11991,3 +11991,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- adaptive-liouville-prime-pairs:start -->
 [Adaptive Liouville sums and zeta zeros](ComputationalUniversality/AdaptiveLiouville.md) gives uniform bounds under changes at primes, a prime-pair sign test, an LCM distribution law and a local tensor estimate. Informal proofs. The small-budget cancellation bound needed for RH remains open here.
 <!-- adaptive-liouville-prime-pairs:end -->
+
+
+<!-- fractional-eta-count:start -->
+[Fractional derivatives of Euler eta](ComputationalUniversality/FractionalEta.md) gives a proposed proof of Caparatta–Pauli–Saidak Conjecture 7.1, a periodic extension and the location of the far left zeros. Informal mathematics for review.
+<!-- fractional-eta-count:end -->
