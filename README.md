@@ -11391,3 +11391,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- cyclic-shift-collision-cost:start -->
 [How much rank error does a collision cost?](CyclicShiftCollisionCost/README.md) gives the exact weighted rank loss of transcript-based cyclic shift prediction at odd prime order and a common sparse test distribution for bounded-menu communication protocols. Written proofs.
 <!-- cyclic-shift-collision-cost:end -->
+
+
+<!-- placed-prices-integral-universality:start -->
+[Placed prices and arithmetic universality of integral tensors](PlacedPricesAndIntegralTensorUniversality/) proposes an exact single-copy classification for partial integral restriction by singleton and pair cut prices. The proof treats binary trilinear forms, gives a sharp comparison radius for two-entry observations, and applies to line-bundle intersections and planar network prices. Informal proofs with Lean-checked gate identities.
+<!-- placed-prices-integral-universality:end -->
