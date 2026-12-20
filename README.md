@@ -11666,3 +11666,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- proof-surfaceorderperiods:start -->
 - [A surface-order bound for periods of coupled integer equations](CrossoversDecember/SurfaceOrderPeriods.md). Informal proof.
 <!-- proof-surfaceorderperiods:end -->
+
+
+<!-- sphere-extension-costs:start -->
+[Sphere extensions and six-manifolds](SphereExtensionCosts/) — Sharp extension exponents for even spheres, a finite congruence lemma and a third cohomotopy kernel formula. Informal proofs.
+<!-- sphere-extension-costs:end -->
