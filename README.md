@@ -11591,3 +11591,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- proof-allordersmatching:start -->
 - [Chosen pairs bound ordinary subrank in every tensor order](CrossoversDecember/AllOrdersMatching.md). Informal proof.
 <!-- proof-allordersmatching:end -->
+
+
+<!-- zero-error-walks:start -->
+[Short zero-error codes](ZeroErrorWalks/) — Three walks beat the optimal prefix return threshold. An auxiliary graph preserves the short optima despite violating an endpoint test. Informal proofs.
+<!-- zero-error-walks:end -->
