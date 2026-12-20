@@ -11721,3 +11721,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- control-action-budgets:start -->
 [Action budgets in Witsenhausen’s problem](ControlActionBudgets/) — Joint high-resolution losses under finite action alphabets and average derivative bounds, with optimal allocation and no uniqueness assumption. Informal proofs.
 <!-- control-action-budgets:end -->
+
+
+<!-- proof-mixedhanner:start -->
+- [Hanner comparison with arbitrary unimodal lists and six exceptional coordinates](CrossoversDecember/MixedHanner.md). Informal proof.
+<!-- proof-mixedhanner:end -->
