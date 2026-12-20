@@ -11351,3 +11351,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- tensor-subspace-descent:start -->
 - [Determinant decisions by subspace descent over $\mathbb F_3$](TensorSubspaceDescent/Proof.md). A deterministic polynomial-time reduction to ordinary tensor isomorphism for one logarithmic-dimensional mode, and for unordered subspace arrangements with logarithmic simple-module dimensions. Written proof. The unrestricted reduction remains open.
 <!-- tensor-subspace-descent:end -->
+
+
+<!-- geometric-tensor-signs:start -->
+- [Determinant signs from geometric subspaces over $\mathbb F_3$](GeometricTensorSigns/Proof.md). A deterministic reduction to ordinary tensor isomorphism when each simple factor acting with odd multiplicity is a field. Field degrees and even-multiplicity matrix sizes are unrestricted. Includes an intrinsic test and a written proof for the stated class. The general case remains open.
+<!-- geometric-tensor-signs:end -->
