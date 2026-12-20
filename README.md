@@ -11586,3 +11586,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- proof-galoistowers:start -->
 - [Local equivalence counts along towers of Galois extensions](CrossoversDecember/GaloisTowers.md). Informal proof.
 <!-- proof-galoistowers:end -->
+
+
+<!-- proof-allordersmatching:start -->
+- [Chosen pairs bound ordinary subrank in every tensor order](CrossoversDecember/AllOrdersMatching.md). Informal proof.
+<!-- proof-allordersmatching:end -->
