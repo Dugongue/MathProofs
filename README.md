@@ -11371,3 +11371,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- tensor-sign-descent:start -->
 - [Determinant descent over the field of three elements](TensorSignDescent/Proof.md). Written polynomial-time reductions to ordinary tensor isomorphism for three unmarked families using simultaneous sign corrections, Frobenius descent and Hermitian hyperplanes. The examples allow unbounded dimensions in all modes. The unrestricted containment remains open.
 <!-- tensor-sign-descent:end -->
+
+
+<!-- tensor-sign-compatibility:start -->
+- [Compatible determinant tests for three-tensors over the field of three elements](TensorSignCompatibility/Proof.md). Written reductions for triangles of nonsymmetric pairings, compatible singular maps and even-length centroid filtrations. The unrestricted containment remains open.
+<!-- tensor-sign-compatibility:end -->
