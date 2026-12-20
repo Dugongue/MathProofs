@@ -11466,3 +11466,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- hidden-alternation:start -->
 [Hidden alternation and internal generators](HiddenAlternation/) characterizes projection and coverage by containment, classifies two-branch Boolean aggregation libraries and derives complexity boundaries for integer sumsets, signed graph cuts, continuous quadratic boxes and lattice-valued observations.
 <!-- hidden-alternation:end -->
+
+
+<!-- generator-spectra:start -->
+[Hidden generators in finite and robust continuous systems](GeneratorSpectra/) gives ordered pair and tensor criteria for succinct tree evaluation, a finite enclosure of the all-depth noise margin and a review of earlier local acceptance classifications.
+<!-- generator-spectra:end -->
