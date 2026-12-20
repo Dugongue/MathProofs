@@ -11636,3 +11636,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- companion-diagrams:start -->
 [Companion sets and finite quotients](CompanionDiagrams/) — Integer presentations under field extension using a marked K3 surface, congruence rigidity and optimal finite quotient orders for odd moduli. Informal proofs.
 <!-- companion-diagrams:end -->
+
+
+<!-- proof-specialsources:start -->
+- [Special source varieties and hypersurfaces with prescribed nonconstant maps](CrossoversDecember/SpecialSources.md). Informal proof.
+<!-- proof-specialsources:end -->
