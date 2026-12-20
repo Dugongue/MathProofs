@@ -11556,3 +11556,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- prime-communication:start -->
 [Communication over subrings of the rationals](PrimeCommunication/) — Prescribed decreasing tables of communication rates at fixed tensor rank, compatible solutions at every finite modulus and a one-term integral bound at every power. Informal proofs.
 <!-- prime-communication:end -->
+
+
+<!-- proof-matchingentropy:start -->
+- [A sharp matching bound for asymptotic tensor subrank](CrossoversDecember/MatchingEntropy.md). Informal proof.
+<!-- proof-matchingentropy:end -->
