@@ -11606,3 +11606,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- proof-universalhypersurfaces:start -->
 - [Prescribing Hilbert schemes and a second proof for bounded-degree stable maps](CrossoversDecember/UniversalHypersurfaces.md). Informal proof.
 <!-- proof-universalhypersurfaces:end -->
+
+
+<!-- proof-rectangularpermanent:start -->
+- [Exact border partition rank of wide rectangular permanents](CrossoversDecember/RectangularPermanent.md). Informal proof.
+<!-- proof-rectangularpermanent:end -->
