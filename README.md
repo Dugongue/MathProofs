@@ -11746,3 +11746,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- spherical-degree-sets:start -->
 [Spherical degree sets](SphericalDegreeSets/) — Classification on closed six-manifolds using a rational Diophantine preprint, and a separate realization of all lightface analytic retraction sets in open dimension five. Informal proofs.
 <!-- spherical-degree-sets:end -->
+
+
+<!-- proof-steinhausstability:start -->
+- [Dimension-free comparison of Steinhaus and Gaussian Hanner deficits](CrossoversDecember/SteinhausStability.md). Informal proof.
+<!-- proof-steinhausstability:end -->
