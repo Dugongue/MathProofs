@@ -11856,3 +11856,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- proof-universalhom:start -->
 - [Prescribing all nonconstant morphisms from fixed hyperbolic hypersurfaces](CrossoversDecember/UniversalHom.md). Informal proof.
 <!-- proof-universalhom:end -->
+
+
+<!-- proof-eightsigns:start -->
+- [Hanner inequality for eight exceptional coordinates and arbitrary additional unimodal variables](CrossoversDecember/EightSigns.md). Informal proof.
+<!-- proof-eightsigns:end -->
