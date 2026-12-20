@@ -11916,3 +11916,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- proof-fifthmodularcover:start -->
 - [Rigid coverings and eventual partition rank at order p plus five for large primes congruent to one modulo four](CrossoversDecember/FifthModularCover.md). Informal proof.
 <!-- proof-fifthmodularcover:end -->
+
+
+<!-- proof-twoqutritsubspaces:start -->
+- [The 192 maximal three-dimensional minimizing subspaces for two qutrits](CrossoversDecember/TwoQutritSubspaces.md). Informal proof.
+<!-- proof-twoqutritsubspaces:end -->
