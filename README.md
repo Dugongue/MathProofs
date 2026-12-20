@@ -12036,3 +12036,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- star-tangents:start -->
 [Odd-degree small tangents from star configurations](ComputationalUniversality/StarTangents.md) gives a proposed proof of the Iarrobino–Kanev range with at least six variables and odd degree at least five over every algebraically closed field. Informal proof for review.
 <!-- star-tangents:end -->
+
+
+<!-- large-derivative-zero-laws:start -->
+[High eta derivatives](ComputationalUniversality/HighEta.md), [zeta derivatives](ComputationalUniversality/ZetaCurve.md), [strip](ComputationalUniversality/ZetaStrip.md), [symmetry](ComputationalUniversality/ZetaSymmetry.md), [global distribution](ComputationalUniversality/PeriodicZeros.md) and [inverse results](ComputationalUniversality/InverseZeros.md). Proposed asymptotic proofs. The all-order conjectures remain open here.
+<!-- large-derivative-zero-laws:end -->
