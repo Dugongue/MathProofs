@@ -11461,3 +11461,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- internal-generators:start -->
 [Minimal internal computational generators](InternalGenerators/) classifies Boolean table and feedback deletions, applies the calculus to fixed three-body launches and proves a long-range instruction order result. Includes a typed arithmetic criterion, finite algorithms and a Lean intersection lemma.
 <!-- internal-generators:end -->
+
+
+<!-- hidden-alternation:start -->
+[Hidden alternation and internal generators](HiddenAlternation/) characterizes projection and coverage by containment, classifies two-branch Boolean aggregation libraries and derives complexity boundaries for integer sumsets, signed graph cuts, continuous quadratic boxes and lattice-valued observations.
+<!-- hidden-alternation:end -->
