@@ -11496,3 +11496,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- fixed-systems-without-constants:start -->
 [Fixed systems, visible fields and equations without constants](FixedSystemsWithoutConstants/) — For every nonzero integral bilinear map, a fixed affine line has real and compatible congruence solutions everywhere on natural inputs and computably enumerable complete integral solubility. Exact field tests for bilinear maps, tensor comparison and a one-inequation number-field reduction for finitely generated virtually nilpotent groups outside the virtually abelian case. With constants, fixed systems remain computably enumerable complete under a promise of profinite solubility. Coefficient-free completeness uses an additional field hypothesis.
 <!-- fixed-systems-without-constants:end -->
+
+
+<!-- tensor-geometry-of-integral-sections:start -->
+[Tensor geometry of integral sections](TensorGeometryOfIntegralSections/) — A fixed tensor format encodes any computably enumerable set by rank $r^k$ versus $r^k+1$ over the integer polynomial ring at every grouped power, although every integral specialization and every prime inversion attains $r^k$. Includes smooth bilinear families, rank-three matrix completion and comparison of multiplication tensors under composition. Informal proofs.
+<!-- tensor-geometry-of-integral-sections:end -->
