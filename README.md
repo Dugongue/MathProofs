@@ -11716,3 +11716,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- proof-firstmodularpermanent:start -->
 - [Exact partition ranks at the first modular order of the rectangular permanent](CrossoversDecember/FirstModularPermanent.md). Informal proof.
 <!-- proof-firstmodularpermanent:end -->
+
+
+<!-- control-action-budgets:start -->
+[Action budgets in Witsenhausen’s problem](ControlActionBudgets/) — Joint high-resolution losses under finite action alphabets and average derivative bounds, with optimal allocation and no uniqueness assumption. Informal proofs.
+<!-- control-action-budgets:end -->
