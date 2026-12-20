@@ -11476,3 +11476,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- degeneration-gadgets:start -->
 [Degeneration gadgets](DegenerationGadgets/) — Written reductions for smoothings with a split square-zero limit ideal containing the socle, robust border-rank gaps for symmetric slices and cubic completions, and nonuniqueness with a shortest tensor decomposition supplied. Unrestricted smoothability remains open here.
 <!-- degeneration-gadgets:end -->
+
+
+<!-- hardness-of-smoothability:start -->
+[NP-hardness of smoothability of finite algebras](HardnessOfSmoothability/) — Proposed proof for independent review. A reduction to ordinary complex smoothability of local algebras with radical cube zero via symmetric circuits and recovery of commuting extensions, with a consequence for minimal border rank of binding multiplication tensors.
+<!-- hardness-of-smoothability:end -->
