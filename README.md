@@ -11566,3 +11566,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- proof-endogenousfactors:start -->
 - [Whole-group factors of random forward recursions are endogenous](CrossoversDecember/EndogenousFactors.md). Informal proof.
 <!-- proof-endogenousfactors:end -->
+
+
+<!-- proof-sparsesubrank:start -->
+- [Sharp sparsity law for border and asymptotic subrank](CrossoversDecember/SparseSubrank.md). Informal proof.
+<!-- proof-sparsesubrank:end -->
