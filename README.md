@@ -11876,3 +11876,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- proof-signmeasuremententropy:start -->
 - [Sharp entropy differences for product measurements from sign vectors](CrossoversDecember/SignMeasurementEntropy.md). Informal proof.
 <!-- proof-signmeasuremententropy:end -->
+
+
+<!-- proof-projectedwindows:start -->
+- [A projected volume formula for lattice patterns with different observation windows](CrossoversDecember/ProjectedWindows.md). Informal proof.
+<!-- proof-projectedwindows:end -->
