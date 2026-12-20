@@ -1,0 +1,125 @@
+# First-order decisions and finite tests for infinite families of closed points
+
+## 1. The result
+
+Assume the two inputs of [the splitting-field paper, Theorem 2](Galois.md). They are finiteness of Tate–Shafarevich groups of abelian varieties over number fields and effective non-density for smooth projective varieties of general type, as proposed in the OpenAI finiteness and Vojta preprints. Only the non-density statement is needed for the structural conclusions without effectivity.
+
+Fix a number field $K$. The following sorts can be used together, with finitely many in any one input.
+
+* The rational points of any abelian variety over $K$.
+* The degree-$d$ closed points $x$ on any smooth projective geometrically integral curve $C/K$ satisfying $h^0(C,\mathcal O_C(x))=1$. This includes **every** degree-$d$ point if $d$ is strictly below the $K$-gonality. In particular one may quantify over all rational points of any curve of positive genus.
+
+View closed points as rational effective divisors on the symmetric power. Allow the following predicates on tuples.
+
+* Arbitrary algebraic constructible relations over $K$, including the graphs of group operations on the abelian sorts.
+* Whether a prescribed quasi-finite morphism of varieties over the tuple space has a rational point over the tuple, with arbitrary constructible restrictions on that point. Here quasi-finite means of finite type with finite geometric fibres. One may work on any indicated locally closed part of the tuple space.
+* The exact permutation group of absolute Galois acting simultaneously on the geometric points of the closed points in the tuple, up to separate relabelling in each coordinate. One may include prescribed auxiliary finite extensions and their embeddings in the same test.
+
+**Theorem 1.** The first-order theory with these predicates and rational parameters is decidable uniformly from the input data. Moreover one can compute a finite partition into charts with integer coordinates in which every definable relation is a Boolean combination of cosets of subgroups of integer lattices. This includes formulas with arbitrarily alternating quantifiers. The charts can be chosen independently of the formula.
+
+**Theorem 2.** Let $R(\mathbf z;x_1,\ldots,x_h)$ be any formula in this theory, where each $x_i$ has the same tuple of sorts and $h\ge1$. There is a computable integer $N_R$, independent of the parameter values $\mathbf z$, such that the following are equivalent for every $\mathbf z$.
+
+1. There are $N_R$ distinct objects for which $R$ holds on every ordered selection of $h$ different objects.
+2. There is an infinite set with that property.
+
+One can compute the exact finite maximum when there is no infinite set, and otherwise produce an infinite witness. In chart coordinates an infinite witness can be taken in the form
+$$
+ u+M^j v,\qquad j=1,2,\ldots,\qquad M\ge2,\quad v\ne0 .
+$$
+The predicate asserting existence of an infinite set again admits the same Boolean description, so these quantifiers may be nested. The same result holds for the ordered version in which only increasing subsequences of a sequence are tested.
+
+For example, choose a degree below gonality. Prescribe **any** list of allowed joint permutation groups for triples of distinct degree-$d$ points, and impose an additional first-order condition on each point. The algorithm decides existence of an infinite family satisfying all the tests and computes the largest possible size if finite. This works even for conditions lost when one enlarges the Galois group. It tests relations of a specified arity. It makes no assertion that testing disjointness on triples alone implies joint disjointness in arbitrary arity.
+
+The ingredients are finite-cover descent, the earlier method of describing rational lifts on a finitely generated group by cosets, and an elementary uniform Ramsey argument. For the broader subject of infinite clique quantifiers in linear arithmetic see [Bergsträßer, Ganardi, Lin and Zetzsche](https://arxiv.org/abs/2311.04031). Keeping inequalities out of the lattice description is important. In ordered integer arithmetic the finite intervals of length given by a parameter already prevent a uniform threshold as in Theorem 2.
+
+## 2. Coordinates and finite fibres
+
+We give the details needed beyond the arithmetic procedures proved in [the appendix and §6 of the splitting-field paper](Galois.md).
+
+**Generators.** We need generators of $A(K)$ for an abelian variety $A/K$. The descent in Appendix A.1 there supplies representatives $P$ modulo $2A(K)$. Here is a height argument to make the remaining finite-generation step explicit. Work with a symmetric very ample line bundle $L$ giving a projective embedding, obtained for example by tensoring a very ample bundle with its inverse-image under negation. For each representative put $f_P(Q)=2Q+P$. The bundle
+$$
+ f_P^*L\otimes L^{-2}
+$$
+is ample since its numerical class is $2[L]$. A positive power is generated by global sections. Find such a power and sections by enumeration and the base-locus test. The resulting morphism $g$ and a positive integer $m$ satisfy
+$$
+ (f_P^*L)^m\simeq L^{2m}\otimes g^*\mathcal O(1).
+$$
+Consequently for the absolute logarithmic projective height $h$ there is an effective $C$ common to the finite list with
+$$
+ h(2Q+P)\ge 2h(Q)-C .
+$$
+
+For clarity, the height comparison here uses two lists of generating sections of the same line bundle, the degree-$m$ monomials in $f_P$ and the degree-$2m$ monomials in the embedding times the coordinates of $g$. The two heights differ by a computably bounded amount. Indeed for a very ample bundle, if one list embeds the variety, every section in sufficiently high powers is the restriction of a homogeneous polynomial in that list by eventual surjectivity of the restriction maps. Apply this to powers of each section in the other list, searching for polynomial identities. The coefficient heights and numbers of terms give explicit upper bounds. In the reverse direction the embedding list is bounded by the other list by the homogeneous Nullstellensatz. In embedding coordinates take the just-found polynomials of a common degree representing powers of the other sections. They have no common zero on the variety, so powers of each embedding coordinate belong to their ideal modulo the variety ideal. Evaluate homogeneous identities locally with a largest coordinate normalized to one and sum the resulting logarithmic bounds. In this application the Segre list embeds since its first factor does. The height of $g(Q)$ is nonnegative, yielding the inequality.
+
+For $h(R)>C+2$ write $R=2Q+P$. The height drops by more than one on passing to $Q$. Thus the representatives and all points of height at most $C+2$ generate. One can enumerate a finite superset of the latter points by bounding coefficients of minimal polynomials of affine coordinates in $K$, using a rational upper estimate for the bound. The zero-dimensional case is immediate.
+
+Group relations among a finite list can be found by enumerating the relations and simultaneously certifying the rational rank. As in Appendix A.2, an independent sublist modulo torsion is certified by independence modulo some prime avoiding the torsion bound, tested by finite division fibres. An independent list passes for almost all primes, and dependence fails this test at every eligible prime. Once the ranks add up to the list length, saturate the known relation lattice and compute the finite torsion image on that saturation by the group law. Its kernel is the full relation lattice. Smith form gives unique integer coordinates with torsion coordinates in finite sets. We use separate charts for the finitely many torsion values. Coordinates of known rational points are found by enumeration.
+
+**Constructible subsets.** For any abelian variety $A$, the $K$-points of a constructible subset are a computable Boolean combination of lattice cosets. Indeed Appendix A.3 decomposes them into rational translates of open subsets of abelian subvarieties. In applying that argument to a closed subset, retain the full translates lying in the subset. Each gives one coset in $A(K)$, computable by the generator calculation for the subvariety and by expressing the generators in $A(K)$. Differences handle the deleted closed loci. These statements work on any product of abelian varieties.
+
+**Rational lift lemma.** For a quasi-finite map to a constructible part of $A$, the image of the rational points is likewise a computable Boolean combination of lattice cosets.
+
+To prove this, split the target into locally closed pieces and use dimension induction. By the previous paragraph and its geometric decomposition one may work on an open of a translated abelian subvariety with dense rational points. Translate to an abelian variety $B$. Zero-dimensional bases use ordinary finite fibres. After reduction and shrinking the open, a quasi-finite map is finite étale there in characteristic zero, possibly empty. Treat the omitted locus by induction. This shrinking follows by taking the generic finite algebras, spreading out their finite étale presentations and removing the closures of images of nondominant pieces. Apply the same procedure if the source is first restricted by constructible conditions.
+
+Consider a connected component and normalize $B$ in its function field. The normalization agrees with the cover on the open. A non-geometrically-connected component on that open contributes no rational points, because its geometric components are disjoint and conjugate. For a geometrically integral component the normalization either ramifies or is finite étale. In the ramified case the lemma in [§6](Galois.md) computes a proper closed subset of $B$ containing every rational image. Recurse on this subset. In the étale case a rational image, when one exists, is a coset of a finite-index subgroup. Here is a test avoiding any assumption of a given point on the cover. For a connected geometric cover of degree $e$ pull back by $[e]$ followed by translation by each representative of $B(K)/eB(K)$. Geometrically this splits into copies of $B$ because the fundamental group is abelian and the quotient of order $e$ is killed by $e$. A rational lift on a pullback exists exactly when some copy is individually Galois-stable, and then that copy maps isomorphically to $B$. Thus whole residue classes are selected, to be intersected with the original open. This proves the lemma.
+
+## 3. Closed-point sorts and Galois predicates
+
+Take the locus of geometrically reduced degree-$d$ effective divisors with $h^0=1$. The Abel map to $\operatorname{Pic}^d$ has singleton geometric fibres over its image there. In characteristic zero the assignment in the reverse direction is algebraic on a finite locally closed stratification, by successively taking a birational inverse on a dense open and treating its complement. Work only with actual line bundle classes over $K$. By Appendix A.4 these can be parameterized by finitely many maps
+$$
+ u\longmapsto L_0+[a]u,\qquad u\in J(K)
+$$
+where $J$ is the Jacobian. Repeated translates can be deleted by testing $a$-division of their differences, and within each map repetitions are exactly the kernel $J(K)[a]$. In the torsion charts choose one representative modulo this kernel. Hence the parameters are unique. The strata on which the inverse is applied are constructible, and the maps from the charts to effective divisors there are algebraic. Arbitrary constructible predicates and quasi-finite lifts therefore pull back to the cases of §2.
+
+Over the reduced locus the universal points form a finite étale cover of degree $d$. A rational divisor represents a single closed point exactly for transitive Galois action. More generally on a tuple use the product of the ordering covers of all the finite fibres. This is a torsor under the product of the symmetric groups. To test containment of the image in a conjugate of a subgroup $H$, test whether the quotient by $H$ has a rational point in the fibre. Indeed a fixed coset is precisely the required containment. Exclude containment in conjugates of all proper subgroups of $H$ to test equality up to conjugacy. A constant finite separable algebra incorporates auxiliary fields. If one needs a fixed identification of a Galois quotient, take its abstract Galois group as the structure group of its constant torsor, with the chosen embedding as geometric base point. Relabelling that factor then changes the quotient by inner conjugacy, which can also be achieved by absolute Galois acting on all the labels together. For several specified embeddings use one Galois closure of their compositum as the constant torsor and project to the required actions. This proves the asserted joint tests and the description of the sorts.
+
+In the non-effective versions, finite generation and the same geometric steps suffice. One can use Mordell–Lang for the constructible subsets and actual representatives of the finitely many cosets. The non-density assumption is needed here for rational images of ramified covers.
+
+## 4. Eliminating quantifiers without introducing order
+
+A coset in a free integer lattice is given by linear equations and congruences, by Smith form. Work on a finite product of the charts. Boolean operations are immediate. To project off a tuple $y$ in a formula with remaining variables $x$, put the formula into disjunctive normal form. Replace negated congruences by finite alternatives. In a conjunction, solve the positive equations and congruences together. Their projection onto $x$ is a coset or empty, and over any point in it the possible $y$ form a coset of a fixed lattice $D$.
+
+Each remaining forbidden equation either is constant on this fibre or cuts out a proper affine hyperplane there in rational coordinates. In the constant case exclude the projection of the positive system augmented by that equation. A finite union of the proper hyperplanes cannot cover the lattice coset, since the integer lattice is Zariski dense in its rational span. The same reasoning includes $D=0$. This gives exactly the projection as a Boolean combination of cosets by integer linear algebra. Universal quantification follows by complementation relative to the indicated sorts. Finite torsion charts are handled by finite disjunctions. This proves Theorem 1.
+
+## 5. From a finite configuration to an infinite one
+
+Include membership of each object in its chart domain, and distinctness, in the test for an $h$-tuple. For $h=1$ we retain distinctness as a separate requirement on the sequence. For the unordered version replace the relation by the conjunction over its permutations. By pigeonholing one can pass to a single chart and to one residue class of all its coordinates modulo the common multiple of all congruence moduli. The number of colors for this step is fixed by the formula.
+
+On increasing $h$-tuples color by the truth vector of the finitely many remaining scalar linear equations in the Boolean description. By the finite Ramsey theorem a sufficiently long finite sequence has a subsequence of length $3h+2$ with constant truth vector. There is a computable bound for the initial length depending only on the numbers of charts, residue classes and equations and on $h$. For example one may find the finite Ramsey bound by exhaustive search over colorings, terminating by that theorem. All these numbers are independent of the parameters. In the case of several charts take the maximum of the bounds.
+
+For a true equation write
+$$
+ a_1 x_1+\cdots+a_h x_h=c(\mathbf z)
+$$
+with row vectors $a_i$. For each slot $i$, vary just that slot among the middle two members of the subsequence, using the same $i-1$ earlier and $h-i$ later members. Their difference $v$ is nonzero and satisfies $a_i v=0$ for every true equation and every slot. It is also zero modulo the chosen modulus.
+
+For the false equations we must choose the base point carefully. Each $a_i$ of a true equation is constant on all the members occupying slot $i$ in increasing tuples. In particular it is constant on the entire middle interval of members that can occupy every slot. There are at least $h$ such members by our choice of length. Take $u$ to be any of these middle members. Then any choice of $x_i=u+M^{j_i}v$ satisfies every true equation and all congruence truth values.
+
+Choose **one** $v$ more specifically. Let $V$ be the rational intersection of the kernels of all true slot rows. For every false equation with a slot row nonzero on $V$, choose $v$ avoiding the kernel of at least one such row. Finitely many proper subspaces cannot cover $V$, which is nonzero by the middle difference. Clear denominators and multiply by the modulus. If every slot row of a false equation vanishes on $V$, its value at $(u,\ldots,u)$ is the value on an increasing tuple of $h$ middle members, since their differences lie in $V$. So it stays false.
+
+For each remaining false equation the expression
+$$
+ \left(\sum_i a_i u-c(\mathbf z)\right)+\sum_i(a_i v) M^{j_i}
+$$
+has at least one nonzero coefficient of positive degree. For distinct positive $j_i$ and integer $M$ larger than twice the sum of the absolute coefficients plus two, the term of highest nonzero degree dominates. A common $M$ works for all these equations. This proves Theorem 2, including the increasing-sequence version. In fact the resulting sequence passes the same truth vector for every permutation of distinct indices.
+
+The finite test is itself a first-order formula. In the finite case test each smaller length. In the infinite case find the finite witness by enumeration in the charts and carry out the construction. Every search used after the decision is then terminating. $\square$
+
+## 6. An infinite family with exact joint groups in every arity
+
+Here is a case where the finite tests decide an unbounded collection of Galois conditions. Prescribe a transitive subgroup $\Gamma\le S_d$ and a surjection $q: \Gamma\to Q$ to a finite group. Put
+$$
+ D_s(q)=\{(\gamma_1,\ldots,\gamma_s)\in\Gamma^s:
+             q(\gamma_1)=\cdots=q(\gamma_s)\}.
+$$
+The base field realizing $Q$ is **not given**. On a closed-point sort as in §1 one may also prescribe an arbitrary definable condition on the points and a fixed finite list of definable tests on all subtuples of specified arities.
+
+**Corollary 3.** Under the hypotheses of Theorem 1 one can decide whether there is an infinite family satisfying the extra conditions and admitting one choice of labelling per point such that every finite selection of $s$ points has joint permutation group exactly $D_s(q)$, simultaneously for every $s$. If so one can produce such a sequence. Otherwise one can compute the exact largest finite size. In particular this handles prescribed individual groups and joint linear disjointness of all the splitting fields by taking $Q=1$.
+
+**Proof.** First impose the specified joint groups only in arities one through three, allowing separate relabelling for each test tuple. Combine these and all the extra conditions into a single test of arity the maximum of three and the specified arities, by testing each smaller choice of slots. For infinite sets this is equivalent to imposing all these bounded-arity conditions. Apply Theorem 2. Failure already gives a finite bound on the size of a family with the full property. For each smaller size $s$ the single joint condition $D_s(q)$ is a predicate of Theorem 1 and implies all its subtuple conditions by projection. Testing those sizes gives the exact maximum, handling also sizes below the combined arity with only the tests that apply.
+
+Suppose instead that an infinite set passes the bounded tests. Write $T_i$ for the splitting fields. Each pair has intersection of degree $|Q|$ over $K$ by the order of $D_2(q)$. In each triple these three intersections agree. Indeed in a labelling realizing $D_3(q)$ the common quotient map cuts out a single degree-$|Q|$ subfield of all three fields. Thus there is a common finite Galois extension $F/K$ equal to every pairwise intersection.
+
+To make the labellings coherent, fix a first point. For each other point choose labellings witnessing the required pair group with the first. Only finitely many labellings of the first point occur, so an infinite subset uses one fixed choice. On this subset each map from absolute Galois through the labelled group to $Q$ is identical and cuts out $F$. This extraction can be made effective. For a proposed labelling type at the first point use its known finite Galois field $T_1$ as a constant torsor, keeping the first action fixed and allowing relabelling of the variable point. This is the fixed quotient test of §3. We need an infinite intersection with the particular sequence already produced. Intersect the test in chart coordinates with that sequence. On $u+M^jv$ any linear equation is constant or holds at most once, and every congruence is eventually periodic with computable preperiod and period. Therefore one can choose an infinite subsequence with the required labellings and find each matching labelling by finite search.
+
+Finally thin this sequence to obtain joint linear disjointness over $F$. A finite compositum of previously chosen fields has only finitely many intermediate fields. Each one strictly larger than $F$ lies in at most one remaining $T_i$ by the pairwise intersections. Thus all but finitely many choices have trivial intersection over $F$ with the compositum, giving disjointness since the fields are Galois. This can be tested directly at each step. The common quotient gives inclusion in $D_s(q)$ and the degree over $K$ is $|Q|\,|\ker q|^s$, giving equality. All the extra conditions persist on subsequences. $\square$

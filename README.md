@@ -11261,3 +11261,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- closed-points-and-elliptic-families:start -->
 - [Closed points, elliptic families and rank tests](ClosedPointsAndEllipticFamilies/README.md) — Six informal proofs on compositum growth, binary rank-two completions, nonthin orbits of rank at least 18, recovery from prime sums and average rank tests. Conditional applications identify their preprint hypotheses.
 <!-- closed-points-and-elliptic-families:end -->
+
+
+<!-- galois-groups-and-infinite-families:start -->
+- [Galois groups, infinite families and tensor products](GaloisGroupsAndInfiniteFamilies/README.md) — Six informal proofs on joint splitting fields, finite tests for infinite families, binary rank-two matrices, rank jumps with local conditions, symmetric-power statistics and approximation of invertible operators. The guide distinguishes unconditional conclusions from applications of preprints.
+<!-- galois-groups-and-infinite-families:end -->
