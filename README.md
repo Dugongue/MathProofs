@@ -11381,3 +11381,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- polynomial-topological-phase-transitions:start -->
 [Complexity transitions in equations, extension games and dynamics](PolynomialAndTopologicalPhaseTransitions/) gives informal proofs of an additive-defect trichotomy, a decision boundary for word equations in groups of polynomial growth and dimension thresholds for alternating extension games. One four-dimensional target gives polynomial time, PSPACE-completeness and true arithmetic at successive dimension bounds. A separate construction treats arbitrarily large fixed approximation factors for a spatial three-body orbit.
 <!-- polynomial-topological-phase-transitions:end -->
+
+
+<!-- tensor-powers-and-arithmetic-universality:start -->
+[Tensor powers and arithmetic universality](TensorPowersAndArithmeticUniversality/) gives informal proofs that every nonsimple integral tensor has enumerable-complete partial restriction from its second grouped power onward, with an exact hypergraph classification and a separate W-tensor construction. Companion proofs connect additive defects to placed tensor costs and recover arithmetic from section counts on squares of projective varieties.
+<!-- tensor-powers-and-arithmetic-universality:end -->
