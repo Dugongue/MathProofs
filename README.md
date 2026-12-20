@@ -11266,3 +11266,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- galois-groups-and-infinite-families:start -->
 - [Galois groups, infinite families and tensor products](GaloisGroupsAndInfiniteFamilies/README.md) — Six informal proofs on joint splitting fields, finite tests for infinite families, binary rank-two matrices, rank jumps with local conditions, symmetric-power statistics and approximation of invertible operators. The guide distinguishes unconditional conclusions from applications of preprints.
 <!-- galois-groups-and-infinite-families:end -->
+
+
+<!-- tensor-composition-laws:start -->
+[Tensor composition laws for the Universal Engine](TensorCompositionLaws/README.md) gives a sharp bound of twice the maximum bond budget for tree design obstructions, adaptive observation bounds, exact shared query prices and a uniqueness theorem for matrix moments. Written proofs.
+<!-- tensor-composition-laws:end -->
