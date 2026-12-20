@@ -12026,3 +12026,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- iterated-bidual-dimension:start -->
 [Sharp asymptotic dimension](ComputationalUniversality/BidualDimension.md) and [the exponential prediction](ComputationalUniversality/ExponentialPrediction.md) give matching leading terms for forced almost isometric ℓ₁ dimensions and counterexamples to a suggestion of Bernal and Sullivan for k ≥ 5. Informal proofs.
 <!-- iterated-bidual-dimension:end -->
+
+
+<!-- one-layer-murphy:start -->
+[Negative tangents](ComputationalUniversality/NegativeTangents.md) gives a proposed proof of Jelisiejew’s Conjecture 1.6. [Murphy’s Law for Hilbert schemes of points](ComputationalUniversality/MurphyLaw.md) uses the construction to propose full smooth equivalence with arbitrary singularity types over the integers, also for commuting schemes and algebra laws. Informal proofs for independent review.
+<!-- one-layer-murphy:end -->
