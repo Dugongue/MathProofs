@@ -11611,3 +11611,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- proof-rectangularpermanent:start -->
 - [Exact border partition rank of wide rectangular permanents](CrossoversDecember/RectangularPermanent.md). Informal proof.
 <!-- proof-rectangularpermanent:end -->
+
+
+<!-- proof-fivesigns:start -->
+- [Hanner inequality for five Rademacher signs with an exact integer certificate](CrossoversDecember/FiveSigns.md). Informal proof.
+<!-- proof-fivesigns:end -->
