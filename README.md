@@ -11686,3 +11686,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- proof-linearplanarperiods:start -->
 - [An effective linear period bound for planar integer convolution](CrossoversDecember/LinearPlanarPeriods.md). Informal proof.
 <!-- proof-linearplanarperiods:end -->
+
+
+<!-- proof-quadraticperiod:start -->
+- [Exact quadratic period growth for one fixed three-dimensional integer convolution](CrossoversDecember/QuadraticPeriod.md). Informal proof.
+<!-- proof-quadraticperiod:end -->
