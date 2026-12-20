@@ -11256,3 +11256,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- two-flag-tensor-isomorphism:start -->
 - [Special-linear tensor isomorphism from two source flags](TwoFlagTensorIsomorphism/README.md) — One ordinary TI test for prescribed determinants with invariant source flags and candidate block images on two modes. Includes adjoint correction, primary selection across extensions, representation covers and hidden-field recovery. Informal proofs for stated classes.
 <!-- two-flag-tensor-isomorphism:end -->
+
+
+<!-- closed-points-and-elliptic-families:start -->
+- [Closed points, elliptic families and rank tests](ClosedPointsAndEllipticFamilies/README.md) — Six informal proofs on compositum growth, binary rank-two completions, nonthin orbits of rank at least 18, recovery from prime sums and average rank tests. Conditional applications identify their preprint hypotheses.
+<!-- closed-points-and-elliptic-families:end -->
