@@ -11886,3 +11886,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- proof-fifthmodularpermanent:start -->
 - [Eventual partition rank at order p plus five for primes congruent to three modulo four](CrossoversDecember/FifthModularPermanent.md). Informal proof.
 <!-- proof-fifthmodularpermanent:end -->
+
+
+<!-- proof-signentropyrank:start -->
+- [Exact rank of entropy minimizers for product sign measurements in all dimensions](CrossoversDecember/SignEntropyRank.md). Informal proof.
+<!-- proof-signentropyrank:end -->
