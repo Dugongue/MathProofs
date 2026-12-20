@@ -11386,3 +11386,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- tensor-powers-and-arithmetic-universality:start -->
 [Tensor powers and arithmetic universality](TensorPowersAndArithmeticUniversality/) gives informal proofs that every nonsimple integral tensor has enumerable-complete partial restriction from its second grouped power onward, with an exact hypergraph classification and a separate W-tensor construction. Companion proofs connect additive defects to placed tensor costs and recover arithmetic from section counts on squares of projective varieties.
 <!-- tensor-powers-and-arithmetic-universality:end -->
+
+
+<!-- cyclic-shift-collision-cost:start -->
+[How much rank error does a collision cost?](CyclicShiftCollisionCost/README.md) gives the exact weighted rank loss of transcript-based cyclic shift prediction at odd prime order and a common sparse test distribution for bounded-menu communication protocols. Written proofs.
+<!-- cyclic-shift-collision-cost:end -->
