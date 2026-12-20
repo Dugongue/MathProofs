@@ -11821,3 +11821,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- sextic-charts:start -->
 [Seven generators and a sextic del Pezzo surface](SphericalDegreeSets/SevenGenerators.md) — Integral points on all primitive anticanonical charts as sphere retractions, with unbounded least positive degree despite local degree one. Informal proof.
 <!-- sextic-charts:end -->
+
+
+<!-- proof-universalmomenttransfer:start -->
+- [Exact finite transfer for partition rank and border partition rank of moment tensors](CrossoversDecember/UniversalMomentTransfer.md). Informal proof.
+<!-- proof-universalmomenttransfer:end -->
