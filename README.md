@@ -11416,3 +11416,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- decidability-questions-ganz:start -->
 [Decision boundaries for semirings and bilinear systems](DecidabilityQuestions/) gives proposed answers to Ganz’s Question 12.12(1–2) and Remark 3.31(3). Finite Boolean supports encode unary grammar nonemptiness, ordered multiplication with constants admits an existential decision procedure, and two-pair number-ring systems and inner-dimension-two integer completions are decidable. The finite-certificate equivalence includes a Lean proof.
 <!-- decidability-questions-ganz:end -->
+
+
+<!-- preserving-alternatives:start -->
+[Preserving alternatives](PreservingAlternatives/) gives proposed decision boundaries for tensor support comparisons, grouped powers and networks of Boolean matrices. It develops positive arithmetic on finite sets, a convex hull criterion for signed lattice supports and a classification by truncation and polynomial additive defect. The isolated endpoint construction includes a Lean proof.
+<!-- preserving-alternatives:end -->
