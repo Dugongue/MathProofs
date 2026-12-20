@@ -11571,3 +11571,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- proof-sparsesubrank:start -->
 - [Sharp sparsity law for border and asymptotic subrank](CrossoversDecember/SparseSubrank.md). Informal proof.
 <!-- proof-sparsesubrank:end -->
+
+
+<!-- lattice-walk-products:start -->
+[Two Euler products for the square-lattice connective constant](LatticeWalkProducts/) — Proposed proof for review. Paired nonnegative rational series for the constant and four times its reciprocal, with a truncation certificate and natural boundaries. No closed form or new numerical record is claimed.
+<!-- lattice-walk-products:end -->
