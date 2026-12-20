@@ -11251,3 +11251,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- determinant-spectra-and-universal-families:start -->
 - [Determinant spectra and universal families](DeterminantSpectraAndUniversalFamilies/README.md) — Six informal proofs on simultaneous determinant sets over finite extensions, mapping degrees with fixed group quotients, evaluation fibres, faithful representation dimension, Pauli phase moments and alphabet densities in index coding.
 <!-- determinant-spectra-and-universal-families:end -->
+
+
+<!-- two-flag-tensor-isomorphism:start -->
+- [Special-linear tensor isomorphism from two source flags](TwoFlagTensorIsomorphism/README.md) — One ordinary TI test for prescribed determinants with invariant source flags and candidate block images on two modes. Includes adjoint correction, primary selection across extensions, representation covers and hidden-field recovery. Informal proofs for stated classes.
+<!-- two-flag-tensor-isomorphism:end -->
