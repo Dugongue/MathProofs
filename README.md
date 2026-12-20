@@ -11786,3 +11786,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- proof-hyperbolicsources:start -->
 - [Hyperbolic covers preserving morphism schemes](CrossoversDecember/HyperbolicSources.md). Informal proof.
 <!-- proof-hyperbolicsources:end -->
+
+
+<!-- proof-thirdmodularpermanent:start -->
+- [Hafnians and the third modular order of the rectangular permanent](CrossoversDecember/ThirdModularPermanent.md). Informal proof.
+<!-- proof-thirdmodularpermanent:end -->
