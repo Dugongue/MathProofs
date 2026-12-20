@@ -11366,3 +11366,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- splay-four-keys:start -->
 [Four requested keys and a smaller Splay residual](SplayResidual/README.md) proves the sharp coefficient 5/2 with linear initialization for at most four requested keys in the rooted hull model. A finite computation characterizes the sharp coefficient for each fixed support size. The uniform conjecture remains open. Written proofs and integer checks.
 <!-- splay-four-keys:end -->
+
+
+<!-- tensor-sign-descent:start -->
+- [Determinant descent over the field of three elements](TensorSignDescent/Proof.md). Written polynomial-time reductions to ordinary tensor isomorphism for three unmarked families using simultaneous sign corrections, Frobenius descent and Hermitian hyperplanes. The examples allow unbounded dimensions in all modes. The unrestricted containment remains open.
+<!-- tensor-sign-descent:end -->
