@@ -11776,3 +11776,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- proof-quinarypermanent:start -->
 - [Exact ranks of the order-five rectangular permanent in characteristic three](CrossoversDecember/QuinaryPermanent.md). Informal proof.
 <!-- proof-quinarypermanent:end -->
+
+
+<!-- proof-periodicinterpolation:start -->
+- [Exact interpolation and decidability of finite patches for integer lattice systems](CrossoversDecember/PeriodicInterpolation.md). Informal proof.
+<!-- proof-periodicinterpolation:end -->
