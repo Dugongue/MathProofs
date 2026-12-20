@@ -11901,3 +11901,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- proof-signentropyrigidity:start -->
 - [Rigidity of largest minimizing subspaces for product sign measurements](CrossoversDecember/SignEntropyRigidity.md). Informal proof.
 <!-- proof-signentropyrigidity:end -->
+
+
+<!-- proof-galoishypersurfacecategories:start -->
+- [Prescribing Galois action and composition on morphisms of hyperbolic hypersurfaces](CrossoversDecember/GaloisHypersurfaceCategories.md). Informal proof.
+<!-- proof-galoishypersurfacecategories:end -->
