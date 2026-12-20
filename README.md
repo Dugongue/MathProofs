@@ -11661,3 +11661,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- proof-permanentcomponents:start -->
 - [Geometric components of the rectangular permanent contraction scheme](CrossoversDecember/PermanentComponents.md). Informal proof.
 <!-- proof-permanentcomponents:end -->
+
+
+<!-- proof-surfaceorderperiods:start -->
+- [A surface-order bound for periods of coupled integer equations](CrossoversDecember/SurfaceOrderPeriods.md). Informal proof.
+<!-- proof-surfaceorderperiods:end -->
