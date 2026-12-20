@@ -11481,3 +11481,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- hardness-of-smoothability:start -->
 [NP-hardness of smoothability of finite algebras](HardnessOfSmoothability/) — Proposed proof for independent review. A reduction to ordinary complex smoothability of local algebras with radical cube zero via symmetric circuits and recovery of commuting extensions, with a consequence for minimal border rank of binding multiplication tensors.
 <!-- hardness-of-smoothability:end -->
+
+
+<!-- universal-smoothability:start -->
+[Linear universality for smoothability](UniversalSmoothability/) — Proposed proofs for review. Projective quadratic systems as affine-linear families of local algebras, exact scheme sections, simultaneous powers of linear forms, field-extension costs and split formal smoothing. The fixed-pencil undecidability application assumes the cited integer definability preprint.
+<!-- universal-smoothability:end -->
