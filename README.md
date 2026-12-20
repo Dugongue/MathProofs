@@ -12041,3 +12041,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- large-derivative-zero-laws:start -->
 [High eta derivatives](ComputationalUniversality/HighEta.md), [zeta derivatives](ComputationalUniversality/ZetaCurve.md), [strip](ComputationalUniversality/ZetaStrip.md), [symmetry](ComputationalUniversality/ZetaSymmetry.md), [global distribution](ComputationalUniversality/PeriodicZeros.md) and [inverse results](ComputationalUniversality/InverseZeros.md). Proposed asymptotic proofs. The all-order conjectures remain open here.
 <!-- large-derivative-zero-laws:end -->
+
+
+<!-- extremal-signs-prefix-count:start -->
+[Extremal signs](ComputationalUniversality/ExtremalSigns.md) and [prefix shattering](ComputationalUniversality/CutCount.md) give a third asymptotic term for the combinatorial model and bounds on the corresponding Banach space deficit. Informal proofs.
+<!-- extremal-signs-prefix-count:end -->
