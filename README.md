@@ -12021,3 +12021,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- odd-small-tangent:start -->
 [Odd-degree small tangent spaces](ComputationalUniversality/OddTangent.md) gives a proposed proof of the large-variable range of the Iarrobino–Kanev conjecture for each fixed higher odd degree by a multiset packing in every characteristic. Informal proof for review.
 <!-- odd-small-tangent:end -->
+
+
+<!-- iterated-bidual-dimension:start -->
+[Sharp asymptotic dimension](ComputationalUniversality/BidualDimension.md) and [the exponential prediction](ComputationalUniversality/ExponentialPrediction.md) give matching leading terms for forced almost isometric ℓ₁ dimensions and counterexamples to a suggestion of Bernal and Sullivan for k ≥ 5. Informal proofs.
+<!-- iterated-bidual-dimension:end -->
