@@ -12001,3 +12001,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- small-tangent-cubic:start -->
 [Cubic small tangent spaces](ComputationalUniversality/CubicTangent.md) gives a proposed uniform proof for n = 6 and n ≥ 8, a length twenty non-smoothable Gorenstein algebra over every field and a reduction for symmetric tensors with an invertible slice. Informal mathematics for review.
 <!-- small-tangent-cubic:end -->
+
+
+<!-- bidual-prefixes:start -->
+[The third bidual quotient](ComputationalUniversality/ThirdQuotient.md) gives a proposed sharp dimension of eight using Liu and Shen’s upper bound. [Permutation prefixes](ComputationalUniversality/BidualPrefixes.md) gives a general lower bound of order k log k. Informal proofs for real spaces.
+<!-- bidual-prefixes:end -->
