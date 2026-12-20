@@ -11651,3 +11651,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- proof-periodgrowth:start -->
 - [Polynomial versus exponential periods in integer convolution](CrossoversDecember/PeriodGrowth.md). Informal proof.
 <!-- proof-periodgrowth:end -->
+
+
+<!-- proof-weightedpermanent:start -->
+- [Geometric rank of weighted rectangular permanents by merging columns](CrossoversDecember/WeightedPermanent.md). Informal proof.
+<!-- proof-weightedpermanent:end -->
