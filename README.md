@@ -11851,3 +11851,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- proof-fourthmodularpermanent:start -->
 - [Exact eventual partition rank at order p plus four in characteristic p](CrossoversDecember/FourthModularPermanent.md). Informal proof.
 <!-- proof-fourthmodularpermanent:end -->
+
+
+<!-- proof-universalhom:start -->
+- [Prescribing all nonconstant morphisms from fixed hyperbolic hypersurfaces](CrossoversDecember/UniversalHom.md). Informal proof.
+<!-- proof-universalhom:end -->
