@@ -11471,3 +11471,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- generator-spectra:start -->
 [Hidden generators in finite and robust continuous systems](GeneratorSpectra/) gives ordered pair and tensor criteria for succinct tree evaluation, a finite enclosure of the all-depth noise margin and a review of earlier local acceptance classifications.
 <!-- generator-spectra:end -->
+
+
+<!-- degeneration-gadgets:start -->
+[Degeneration gadgets](DegenerationGadgets/) — Written reductions for smoothings with a split square-zero limit ideal containing the socle, robust border-rank gaps for symmetric slices and cubic completions, and nonuniqueness with a shortest tensor decomposition supplied. Unrestricted smoothability remains open here.
+<!-- degeneration-gadgets:end -->
