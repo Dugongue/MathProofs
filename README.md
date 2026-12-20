@@ -11326,3 +11326,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- field-extensions-and-answer-lists:start -->
 - [Field extensions and answer lists](FieldExtensionsAndAnswerLists/README.md) — Prescribed isomorphism patterns for fixed locally identical objects and an exact asymptotic list-size law for finite observation tasks.
 <!-- field-extensions-and-answer-lists:end -->
+
+
+<!-- simultaneous-isomorphism-costs:start -->
+- [Simultaneous isomorphism costs, computable fields and adaptive observation](SimultaneousIsomorphismCosts/README.md) — Exact minimum degrees and abelian degree spectra for joint isomorphism requests, arbitrary factorization degrees on composita with identical completions, and a sharp comparison law for repeated observation tasks.
+<!-- simultaneous-isomorphism-costs:end -->
