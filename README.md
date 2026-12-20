@@ -11771,3 +11771,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- proof-hafniancodimension:start -->
 - [Submaximal hafnians form a complete intersection in every odd size](CrossoversDecember/HafnianCodimension.md). Informal proof.
 <!-- proof-hafniancodimension:end -->
+
+
+<!-- proof-quinarypermanent:start -->
+- [Exact ranks of the order-five rectangular permanent in characteristic three](CrossoversDecember/QuinaryPermanent.md). Informal proof.
+<!-- proof-quinarypermanent:end -->
