@@ -11396,3 +11396,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- placed-prices-integral-universality:start -->
 [Placed prices and arithmetic universality of integral tensors](PlacedPricesAndIntegralTensorUniversality/) proposes an exact single-copy classification for partial integral restriction by singleton and pair cut prices. The proof treats binary trilinear forms, gives a sharp comparison radius for two-entry observations, and applies to line-bundle intersections and planar network prices. Informal proofs with Lean-checked gate identities.
 <!-- placed-prices-integral-universality:end -->
+
+
+<!-- geometric-complexity-phases:start -->
+[Geometric phase diagrams for arithmetic constraints](GeometricComplexityPhases/) gives informal proofs of a two-comparison square construction for positive homogeneous polynomials and section counts, a rank threshold for quantified scalar pairings, a residue-wise classification of quasipolynomial systems and a single divisibility test for every finite modulus.
+<!-- geometric-complexity-phases:end -->
