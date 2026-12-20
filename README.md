@@ -11731,3 +11731,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- proof-undecidableembeddings:start -->
 - [Undecidable embeddings arbitrarily close to a fixed smooth hypersurface at every place](CrossoversDecember/UndecidableEmbeddings.md). Informal proof.
 <!-- proof-undecidableembeddings:end -->
+
+
+<!-- proof-secondmodularpermanent:start -->
+- [The second modular order of the rectangular permanent](CrossoversDecember/SecondModularPermanent.md). Informal proof.
+<!-- proof-secondmodularpermanent:end -->
