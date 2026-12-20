@@ -11546,3 +11546,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- proof-forwardrulespectrum:start -->
 - [A spectral decision procedure for approximate forward rules on free groups](CrossoversDecember/ForwardRuleSpectrum.md). Informal proof.
 <!-- proof-forwardrulespectrum:end -->
+
+
+<!-- proof-classtwofields:start -->
+- [Exact local equivalence counts for fields with class-two normal closure](CrossoversDecember/ClassTwoFields.md). Informal proof.
+<!-- proof-classtwofields:end -->
