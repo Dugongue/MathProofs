@@ -12016,3 +12016,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- monotone-equality-prices:start -->
 [Equality under monotone promises](ComputationalUniversality/MonotoneEquality.md) gives a partition formula for the asymptotic rate and a sufficient margin for bounded cost using the cited tensor broadcast lemma. Informal proof.
 <!-- monotone-equality-prices:end -->
+
+
+<!-- odd-small-tangent:start -->
+[Odd-degree small tangent spaces](ComputationalUniversality/OddTangent.md) gives a proposed proof of the large-variable range of the Iarrobino–Kanev conjecture for each fixed higher odd degree by a multiset packing in every characteristic. Informal proof for review.
+<!-- odd-small-tangent:end -->
