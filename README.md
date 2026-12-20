@@ -11841,3 +11841,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- spherical-ratios:start -->
 [Degree ratios and Diophantine definitions](SphericalDegreeSets/DegreeRatios.md) — Exact realization over the rationals. One two-mark spectrum on any finite complex is equivalent to defining the integers in the rationals and to full integral spectrum universality. Informal proof.
 <!-- spherical-ratios:end -->
+
+
+<!-- open-analytic-spectra:start -->
+[One open five-manifold for all degree spectra](SphericalDegreeSets/AnalyticSpectra.md) — Exact realization of nonempty lightface analytic sets closed under integer multiples by changing blocks of sphere marks. Informal proof.
+<!-- open-analytic-spectra:end -->
