@@ -11676,3 +11676,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- proof-polynomialperiods:start -->
 - [A cohomological proof of polynomial periods for integer convolution](CrossoversDecember/PolynomialPeriods.md). Informal proof.
 <!-- proof-polynomialperiods:end -->
+
+
+<!-- proof-permanenttransition:start -->
+- [A sharp analytic rank transition for rectangular permanents](CrossoversDecember/PermanentTransition.md). Informal proof.
+<!-- proof-permanenttransition:end -->
