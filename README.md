@@ -11866,3 +11866,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- proof-momentranklaw:start -->
 - [Exact geometric rank and uniform analytic rank for squarefree moment tensors](CrossoversDecember/MomentRankLaw.md). Informal proof.
 <!-- proof-momentranklaw:end -->
+
+
+<!-- critical-auxiliary-tests:start -->
+[Critical auxiliary channel values](ZeroErrorWalks/UniversalTests.md) — Exact single-use limits by partial codes and a constrained spectral minimum after repetition. Informal proofs.
+<!-- critical-auxiliary-tests:end -->
