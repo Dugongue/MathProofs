@@ -12056,3 +12056,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- five-and-sparse-tangent:start -->
 [Five variables](ComputationalUniversality/FiveTangents.md) and [degree seven](ComputationalUniversality/SevenTangents.md) treat all odd degrees at least seven in five variables. [Sparse supports](ComputationalUniversality/SparseTangents.md) gives a polynomial dimension threshold for a common zero-one construction. Proposed proofs in all characteristics.
 <!-- five-and-sparse-tangent:end -->
+
+
+<!-- quintic-rotation:start -->
+[Five-variable quintics](ComputationalUniversality/QuinticTangents.md) gives a proposed proof of the small tangent space condition in characteristic different from two by a cyclic grading and four rotation characters.
+<!-- quintic-rotation:end -->
