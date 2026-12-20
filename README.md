@@ -11401,3 +11401,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- geometric-complexity-phases:start -->
 [Geometric phase diagrams for arithmetic constraints](GeometricComplexityPhases/) gives informal proofs of a two-comparison square construction for positive homogeneous polynomials and section counts, a rank threshold for quantified scalar pairings, a residue-wise classification of quasipolynomial systems and a single divisibility test for every finite modulus.
 <!-- geometric-complexity-phases:end -->
+
+
+<!-- PartialObservationsAndArithmetic:start -->
+[Partial observations and arithmetic](PartialObservationsAndArithmetic/) gives written proofs on sparse rank-three completion, smooth families encoding integral extension to the two-sphere, marked lines on smooth quartics, split torus closures and zero-error codes at identical cut ranks. Lean checks two gate identities. The closed six-manifold and smooth hypersurface stable-map transfers use external realization theorems.
+<!-- PartialObservationsAndArithmetic:end -->
