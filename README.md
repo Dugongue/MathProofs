@@ -11951,3 +11951,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- geometric-comparison-witnesses:start -->
 [Exact comparison](SphericalDegreeSets/Comparison.md) and [retraction spaces](SphericalDegreeSets/Witness.md) realize inclusion of enumerable sets by degree reductions and effectively closed sets by path components. Informal proofs.
 <!-- geometric-comparison-witnesses:end -->
+
+
+<!-- computational-universality-foundations:start -->
+[Foundations of computational universality](ComputationalUniversality/README.md) gives exact arithmetic interaction ideals, minimal generator removal, recursive composition and transfer to retraction spaces. Informal proofs.
+<!-- computational-universality-foundations:end -->
