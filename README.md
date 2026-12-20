@@ -11534,7 +11534,7 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 
 
 <!-- cubic-border-gap:start -->
-[Symmetric cubic border rank](CubicBorderGap/) — A proposed constant-factor hardness proof for fully specified symmetric zero-one tensors, separating real symmetric upper bounds from ordinary complex lower bounds. Informal proofs.
+[Border ranks from graphs](CubicBorderGap/Results.md) — Real feasibility completeness on symmetric binary cubics, an exact diagonal formula, a stable constant-factor hardness gap, field dependence and odd orders. Informal proofs.
 <!-- cubic-border-gap:end -->
 
 
