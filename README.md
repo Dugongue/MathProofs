@@ -11291,3 +11291,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- atlas-cross-products:start -->
 [Four graph questions on the same tree](AtlasCrossProducts/README.md) constructs leaf extensions of every rooted tree that are graceful, reconstructible both from edge cards and from the chromatic symmetric function, and evasive as spanning patterns. Includes separate sufficient theorems. Written partial results.
 <!-- atlas-cross-products:end -->
+
+
+<!-- finite-symmetries-and-congruence:start -->
+- [Finite symmetries, congruences and trace densities](FiniteSymmetriesAndCongruence/README.md) — Undecidable finite symmetries and real forms despite involutions at every good finite precision, exact lifting lengths, independent elliptic specializations, sharp Frobenius trace distances and an undecidable trace drop in a tower of number fields.
+<!-- finite-symmetries-and-congruence:end -->
