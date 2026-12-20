@@ -11431,3 +11431,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- arithmetic-activation:start -->
 [Arithmetic activation in systems of finite alternatives](ArithmeticActivation/) proposes three finite tests equivalent to definability of multiplication in a coupled tensor, polynomial and measurement language. Companion proofs treat local obstructions in networks, sharp homology and torsion thresholds for nested matrices, and quantified monoid semirings. A Lean excerpt checks the gap-sum identity.
 <!-- arithmetic-activation:end -->
+
+
+<!-- activation-frontiers:start -->
+[Quantitative activation frontiers](ActivationFrontiers/) classifies copy inventories for grouped tensor supports, realizes arbitrary mixed activation patterns, and gives a runnable frontier calculator. Companion proofs give exact dimension and precision tradeoffs for section comparisons and pack quantified finite-set arithmetic into one quadratic equation. Lean checks two identities in the geometric construction.
+<!-- activation-frontiers:end -->
