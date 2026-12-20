@@ -11446,3 +11446,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- resource-profiles:start -->
 [Resource profiles and computational simulation](ResourceProfiles/) gives exact simulation criteria for graded oracle interfaces, a calculus of tensor activation and feedback, and canonical forms for uniform Boolean tensor maps. Includes optimal catalysts, finite algorithms and a Lean selection lemma.
 <!-- resource-profiles:end -->
+
+
+<!-- three-body-frontiers:start -->
+[Three-body prediction and control](ThreeBodyFrontiers/) studies a recognizable hierarchy of programmed launches, geometric time and space bounds, and collision-free affine control experiments. The inverse construction builds on the reduction of Doron-Arad and Mossel. Includes two discrete algorithms and a Lean arithmetic lemma.
+<!-- three-body-frontiers:end -->
