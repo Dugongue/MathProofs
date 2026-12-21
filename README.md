@@ -12312,3 +12312,8 @@ These are informal mathematical proofs.
 <!-- cubic-maximal-spaces:start -->
 - [Maximal linear spaces on sparse zero-one cubics over every field](CubicMaximalSpaces/CubicMaximalSpacesBinary.md), with [Hamming incidence](CubicMaximalSpaces/CubicIncidenceFallout.md) and a [smooth affine cubic corollary](CubicMaximalSpaces/SmoothAffineCubicCorollary.md). Self-contained informal proofs encode hypergraph 2-colorings in a split finite étale Fano scheme, yielding NP-hard existence and #P-complete counts even on a smooth affine cubic isomorphic to affine space. Not Lean formalized.
 <!-- cubic-maximal-spaces:end -->
+
+
+<!-- graph-cubic-cost-evasiveness:start -->
+- [Graph-cubic multiplication cost and adjacency evasiveness](GraphCubicCostEvasiveness/Proof.md), with the [tenth fixed threshold](GraphCubicCostEvasiveness/Threshold10.md), [fifth](GraphCubicCostEvasiveness/Deficit5.md) and [sixth](GraphCubicCostEvasiveness/Deficit6.md) deficits, and [apolar-profile hardness](GraphCubicCostEvasiveness/FixedHilbertHardness.md). Informal proofs give $M(F_G)=|E|+τ(G)$ and evasiveness at every nontrivial order for fixed thresholds $k≤10$ and deficits $j≤6$; cost approximation has a constant hardness gap among cubic graphs sharing an order-dependent Hilbert vector. Not Lean formalized.
+<!-- graph-cubic-cost-evasiveness:end -->
