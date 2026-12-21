@@ -12200,3 +12200,15 @@ Mathematical proofs on [information moments and catalysts](UniversalEngineTransf
 <!-- catalyst-transformation-laws:start -->
 - [Quantitative transformation laws for catalysts, networks and tensor restriction](CatalystTransformationLaws/README.md) — Sharp homogeneous matching costs, shared catalysts, resource frontiers, entangled networks and exact catalytic restriction of flagged matrix tensors.
 <!-- catalyst-transformation-laws:end -->
+
+
+<!-- four-proofs-tensors-topology:start -->
+### Four proofs on tensors and topology
+
+- [Hyperbolic Dehn fillings](FourProofsOnTensorsAndTopology/Fillings.md) realize arbitrary computably enumerable squarefree degree spectra along one five-cusp family. The unrestricted extension and the application to incomplete prime records state their additional arithmetic hypotheses.
+- [Deterministic graph-state recovery](FourProofsOnTensorsAndTopology/Recovery.md) covers finite rings with a perfect character pairing and adversarial deviations from a binary graph template.
+- [Polynomial height for integral diagonal tensor restrictions](FourProofsOnTensorsAndTopology/Height.md) addresses Alasmari's Problem 10.3 for fixed order and target size at and above the sharp size threshold.
+- [Exterior highest vectors](FourProofsOnTensorsAndTopology/Highest.md) gives support bounds in arbitrary local bases and an approximation bound for rectangles.
+
+These are informal mathematical proofs.
+<!-- four-proofs-tensors-topology:end -->
