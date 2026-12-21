@@ -12327,3 +12327,8 @@ These are informal mathematical proofs.
 <!-- qubit-border-gap:start -->
 - [Square-zero qubit-cycle border gaps in every matrix size](QubitBorderGap/SquareZeroQubitCycleFamily.md), with [reduced bonds for power-of-two sizes](QubitBorderGap/SquareZeroQubitReducedBonds.md) and a [seven-term six-qubit witness at alternating bonds $(3,2)$](QubitBorderGap/SevenTermBondThreeCycle.md). Self-contained informal all-field proofs give border realizations without exact realizations. Not Lean formalized.
 <!-- qubit-border-gap:end -->
+
+
+<!-- universal-reserve-representation:start -->
+- [Common finite reserves for priced observations](UniversalReserveRepresentation/README.md). One integral reserve serves all monotone tests passing scalar prices on a finite cost alphabet. Includes tensor substitutions, polynomial ideals, dimension-sensitive complexity bounds and sharp state costs. Informal proofs.
+<!-- universal-reserve-representation:end -->
