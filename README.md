@@ -12217,3 +12217,8 @@ These are informal mathematical proofs.
 <!-- catalytic-restriction-hardness:start -->
 - [Exact catalytic tensor restriction is NP-hard](CatalyticRestrictionHardness/README.md) — Binary inputs resisting arbitrary catalysts at every power, degeneration at each prescribed budget, positive probability tables, undecidable network rates and quartic rank loci.
 <!-- catalytic-restriction-hardness:end -->
+
+
+<!-- graphevasivenesstheorems:start -->
+- [Evasiveness of Hamiltonicity, connectivity and degree properties](GraphEvasivenessTheorems/README.md) — Deterministic adjacency-query lower bounds for all orders, and simultaneous path and cycle thresholds for sufficiently large orders.
+<!-- graphevasivenesstheorems:end -->
