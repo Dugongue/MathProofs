@@ -12170,3 +12170,8 @@ Mathematical proofs on [information moments and catalysts](UniversalEngineTransf
 <!-- projective-rank-threshold:start -->
 - [The sharp leading constant in characteristic-uniform graded injectivity](ProjectiveRankThreshold/README.md) — The optimal leading constant in Jafari’s Theorem C is one half with base-two logarithms. The same Boolean coefficient array has a linear avoidance bound in odd characteristic.
 <!-- projective-rank-threshold:end -->
+
+
+<!-- complexity-results-december-2026:start -->
+[Computational complexity results, December 2026](ComplexityResultsDecember2026/) — exact query-complexity results and matrix and local-algebra complexity theorems. Informal, for review.
+<!-- complexity-results-december-2026:end -->
