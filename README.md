@@ -12160,3 +12160,8 @@ Mathematical proofs on [information moments and catalysts](UniversalEngineTransf
 <!-- erdos-conditional-observations:start -->
 - [Erdős similarity, conditional cancellation and infinite observation trees](ErdosConditionalObservations/README.md) — One law controls all polynomial tests of log scale given a labeled observation. The resulting tree criterion is equivalent to universality. Further theorems treat random holes and periodic tests. The general conjecture remains open.
 <!-- erdos-conditional-observations:end -->
+
+
+<!-- hypoworlds-20261221:start -->
+- [HypoWorlds: refreshed conjectures and crossed worlds](HypoWorlds20261221/README.md). Informal mathematical results, current-status audit, and explicit true/false-world dependencies.
+<!-- hypoworlds-20261221:end -->

@@ -1,0 +1,11 @@
+# Rotation-defect orders as a field-extension invariant
+
+For a field $K$, an integer $l\ge2$, and nonzero weights $a,b\in K$, let $C_l(a)$ have natural basis $e_0,\ldots,e_{l-1}$ with $e_i^2=e_{i+1}$ for $i<l-1$, $e_{l-1}^2=a e_0$, and zero mixed products. Put $N=2^l-1$ and $G=K^\times/K^{\times N}$. The weighted-cycle isomorphism criterion is $C_l(a)\cong C_l(b)$ exactly when $[a]=[b]^{2^s}$ for some $0\le s<l$. For each rotation define its defect $\delta_s=[a][b]^{-2^s}\in G$ and its order $m_s=\operatorname{ord}(\delta_s)$, a divisor of $N$. The ordered list $(m_0,\ldots,m_{l-1})$ retains which rotation an extension could unlock.
+
+To prove the criterion, a product-preserving linear isomorphism sends pairwise orthogonal source basis vectors to pairwise orthogonal vectors. The target basis squares are independent, forcing at most one nonzero entry per row of the isomorphism matrix; invertibility makes it monomial. Its permutation preserves the directed cycle, hence is a rotation $s$. Writing $e_i\mapsto\lambda_i f_{i+s}$ and comparing squares gives the scalar recurrence $a_i\lambda_{i+1}=b_{i+s}\lambda_i^2$ for edge weights $a_i,b_i$. Eliminating the scalars gives $\lambda_0^N=a/b^{2^s}$; conversely a root of this equation recursively supplies all nonzero $\lambda_i$ and an isomorphism.
+
+**Degree exclusion theorem.** Let $E/K$ be a finite extension of degree $d$. If $m_s\nmid d$ for every $0\le s<l$, then $C_l(a)_E$ and $C_l(b)_E$ are nonisomorphic.
+
+**Proof.** An isomorphism over $E$ would make $\delta_s$ an $N$th power in $E$ for some rotation $s$. Write $\delta_s$ using a representative $u_s\in K^\times$, so $u_s=x^N$ for some $x\in E^\times$. Taking the field norm gives $u_s^d=N_{E/K}(x)^N$. Thus $[u_s]^d=1$ in $G$, forcing $m_s\mid d$, contrary to the hypothesis. $\square$
+
+For a 12-cycle pair with $a=\alpha\beta$ and $b=\alpha^2\beta$, suppose $[\alpha]$ and $[\beta]$ have orders $3$ and $13$. The defects are $\delta_s=[\alpha]^{1-2^{s+1}}[\beta]^{1-2^s}$. Their profile is $m_0=3$, $m_s=13$ for the six odd $s$, and $m_s=39$ for the five nonzero even $s$. The theorem therefore excludes isomorphism in every extension whose degree is divisible by neither $3$ nor $13$. This is a reusable sufficient nonisomorphism criterion; it does not assert that every defect of every pair can be killed in an extension of its order.

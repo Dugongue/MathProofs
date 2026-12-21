@@ -1,0 +1,21 @@
+# Conjecture-status audit for the revived HypoWorlds atlas
+
+Checked on 21 December 2026. The inherited atlas has 116 **propositions**, not 116 currently open conjectures. Its axes mix open questions, proved inclusions, algorithmic targets, source-labelled recent results, and deliberately hypothetical transformations. An old label is not treated as open merely because both Boolean signs can be entered into the atlas.
+
+| Axis or nearby question | Current use in these notes | Dated source |
+| --- | --- | --- |
+| `P = NP` | Open; both worlds remain hypothetical. | [Clay Mathematics Institute, P vs NP](https://www.claymath.org/millennium/p-vs-np/) |
+| `BQP = PP` | Open in the sources checked; new two-world axis. | [Hiroka–Hsieh–Morimae, Theorem 1.3](https://arxiv.org/abs/2507.01292), [Goldin–Lombardi–Morimae (2026)](https://arxiv.org/abs/2611.05303) |
+| General Hadamard conjecture | Open; new axis, distinct from the circulant variant. | [2026 survey](https://arxiv.org/abs/2610.27175), [December 2026 partial result](https://arxiv.org/abs/2612.12372) |
+| Four MUBs in `ℂ¹⁰` | Open in the November 2026 primary source; new axis. | [Dimension-ten MUB preprint](https://arxiv.org/abs/2611.21188) |
+| Maximum MUB count `μ(14)` | Listed as open; the catalog alone does not settle whether four bases exist. New count axis. | [Open Quantum Problem 13](https://google-deepmind.github.io/formal-conjectures/src/FormalConjectures/OpenQuantumProblems/%C2%AB13%C2%BB/) |
+| Odd-degree perfect-evolution-algebra idempotent conjecture | Survey's general statement remains a new axis; later work covers the characteristic-two sector. | [Kaygorodov–Martín González–Viruel survey](https://arxiv.org/abs/2610.22248), [characteristic-two proof record](https://the-omega-institute.github.io/trureturing-mdbook/Blueprint/D5/S3/QuadraticForms/EvolutionAlgebras/CharTwoOddExtension.html) |
+| PORC class count for perfect evolution algebras | Survey Conjecture 8 remains open in general; this package counts only the weighted-cycle stratum. | [Kaygorodov–Martín González–Viruel survey](https://arxiv.org/abs/2610.22248) |
+| `H10Q` (decidability over `ℚ`) and `ZDEF` | The older ledger leaves these as branches. A November 2026 preprint claims `ZDEF`, which would force `¬H10Q`; do not present `H10Q` as an untouched open problem. | [Bhargava–Burungale, v2](https://arxiv.org/abs/2611.16130) |
+| Rational perfect-evolution-algebra isomorphism Hasse counterexample | A local-global theorem rules out the proposed counterexample over number fields with a real place, including `ℚ`; the imaginary-quadratic extension analysis is a different question. | [Liu, The Hasse Principle for Perfect Evolution Algebras](https://zenodo.org/records/23631176) |
+| Four MUBs in `ℂ⁶` | Recent preprints claim a negative answer; the symmetry-sector bounds here are refinements, not a proposed solution to the unrestricted question. | [Cárdenes Wuttig–Tindall (2026)](https://arxiv.org/abs/2611.06917) |
+| `VP = VNP` over characteristic other than two | November 2026 preprints claim separation, with formal evidence reported; the old easy-permanent branch is not used here as an open target. | [OpenAI manuscript](https://github.com/openai/math/tree/main/preprints/VP-and-VNP-are-different-November-23-2026) |
+| Aaronson–Ambainis influence conjecture | A 2026 proof is reported; the inherited `AA` evidence pin is not an open branch in this run. | [Turturean (2026)](https://arxiv.org/abs/2611.09773) |
+| Fixed-width ETH | A 2026 preprint claims a deterministic subexponential algorithm; the inherited negative pin is not an open branch in this run. | [ETH preprint (2026)](https://github.com/openai/math/tree/main/preprints/The-Exponential-Time-Hypothesis-is-False-October-25-2026) |
+
+The labels above record what the cited sources claim and what remains open in the checked sources; they are not independent audits of those papers. In particular, a newly claimed result is not promoted to a theorem by a Boolean replay. The new worlds in this package are the source-checked Hadamard, dimension-ten MUB, dimension-fourteen maximum count, `BQP` versus `PP`, and evolution-algebra questions. All other old axes remain named propositions until individually checked against current primary literature before reuse as conjectures.
