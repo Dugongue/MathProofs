@@ -12189,6 +12189,8 @@ The [channel proof addendum](UniversalEngineTransfers/comparison-addendum.md) su
 [Repeated-state conversions](UniversalEngineTransfers/Staircase.md) have a staircase of optimal catalyst overlaps with Gaussian transition laws and a [separate uniform transition](UniversalEngineTransfers/UniformJump.md) computed by a weighted path.
 
 [One Boolean operation](UniversalEngineTransfers/Operation.md) suffices for compact polynomial solution spaces modulo null ties. [Optimal counts](UniversalEngineTransfers/count-dichotomy.md) and [regular tests](UniversalEngineTransfers/regular-optimal-counts.md) give exact counting reductions.
+
+[One connected observation](UniversalEngineTransfers/single-observation.md) gives [logarithmic degree reconstruction](UniversalEngineTransfers/logarithmic-degree.md), with a [coloring bound](UniversalEngineTransfers/BoundedDegree.md), [logarithmic girth counting](UniversalEngineTransfers/logarithmic-girth.md), [shared catalysts](UniversalEngineTransfers/SharedCatalysts.md) and [planar rules](UniversalEngineTransfers/Planar.md).
 <!-- universal-engine-transfers:end -->
 
 
