@@ -12222,3 +12222,8 @@ These are informal mathematical proofs.
 <!-- graphevasivenesstheorems:start -->
 - [Evasiveness of Hamiltonicity, connectivity and degree properties](GraphEvasivenessTheorems/README.md) — Deterministic adjacency-query lower bounds for all orders, and simultaneous path and cycle thresholds for sufficiently large orders.
 <!-- graphevasivenesstheorems:end -->
+
+
+<!-- determinantandmatrixmultiplicationclosures:start -->
+- [NP-hard membership in the determinant and matrix multiplication orbit closures](DeterminantAndMatrixMultiplicationClosures/README.md) — Includes fixed-degree border determinantal complexity and the exact and border complexity of tensor networks on every fixed graph.
+<!-- determinantandmatrixmultiplicationclosures:end -->
