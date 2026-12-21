@@ -12169,6 +12169,8 @@ The [channel proof addendum](UniversalEngineTransfers/comparison-addendum.md) su
 [Recovering unfinished walks](UniversalEngineTransfers/Timeouts.md) strictly beats the threshold optimized over all splits and exit heights of the two-case three-block rule. [Fano plane padding](UniversalEngineTransfers/order-ratio.md) gives linearly many common neighbors and common nonneighbors for every pair at near-unit order ratio.
 
 [Complete intersection classification](UniversalEngineTransfers/MultidegreeClassification.md) determines the multidegrees realizing every nonempty projective scheme as the full scheme of largest planes over an infinite field, including [three smooth quadrics](UniversalEngineTransfers/FullSmoothThreeQuadrics.md).
+
+[Rounding at many sites](UniversalEngineTransfers/ManySites.md) includes the equality cases. [Triangle inequalities](UniversalEngineTransfers/one-use-gap.md) sharpen the channel bound. [Cubic arithmetic](UniversalEngineTransfers/CubicArithmetic.md) controls heights and sufficient field size.
 <!-- universal-engine-transfers:end -->
 
 
