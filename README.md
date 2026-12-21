@@ -12359,3 +12359,8 @@ These are informal mathematical proofs.
 <!-- adaptive-query-hierarchy:start -->
 - [Adaptive query hierarchies and compact checkpoints](AdaptiveQueryHierarchy/README.md) Exact bounded query gaps between PSPACE-complete problems under time and advice limits, trace lower bounds and relativized PH versus PP diagrams. Informal proofs.
 <!-- adaptive-query-hierarchy:end -->
+
+
+<!-- erdos-reciprocal-grid-and-harmonic-bounds:start -->
+- Direct bounds for two open Erdős problems (informal proofs). [Problem 311, a grid of reciprocal subset sums](ErdosDirect/ReciprocalGrid.md) and [Problem 169, a square-root error in the van der Waerden lower bound](ErdosDirect/HarmonicProgressions.md). Both limiting questions remain open.
+<!-- erdos-reciprocal-grid-and-harmonic-bounds:end -->
