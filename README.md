@@ -12076,3 +12076,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- tensor-law-and-sharp-dimension:start -->
 [Tensor equation schemes](ComputationalUniversality/TensorSingularities.md), [four variables in high odd degree](ComputationalUniversality/FourTangents.md), [sharp bidual dimension deficit](ComputationalUniversality/AdaptiveDimension.md), [saturation of squares](ComputationalUniversality/SquareSaturation.md) and [the lowest nonreal left zero](ComputationalUniversality/LowestZero.md). Informal proofs for review.
 <!-- tensor-law-and-sharp-dimension:end -->
+
+
+<!-- universal-applications-guide:start -->
+[Guide to universality and its applications](ComputationalUniversality/ApplicationsGuide.md) connects the proposed proofs. Additional chapters cover [uniform saturation](ComputationalUniversality/UniformPowers.md), [characteristic two](ComputationalUniversality/BinaryCharacteristic.md), [integer counts](ComputationalUniversality/IntegerCount.md) and [zero velocities](ComputationalUniversality/VelocityLaw.md).
+<!-- universal-applications-guide:end -->
