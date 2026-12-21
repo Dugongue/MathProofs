@@ -12277,3 +12277,8 @@ These are informal mathematical proofs.
 <!-- orbitandsecantequations:start -->
 - [Degree, generator count and arithmetic complexity of orbit and secant equations](OrbitAndSecantEquations/README.md) — Exponential degree at exterior points, many independent hard ideal generators and exact arithmetic sections for determinant, matrix multiplication, cyclic networks and Segre secants.
 <!-- orbitandsecantequations:end -->
+
+
+<!-- sharpsegredefiningdegree:start -->
+- [Sharp defining degree of three-factor Segre secants](SharpSegreDefiningDegree/README.md) — A quadratic exponent in the rank threshold, explicit exterior points, local generator bounds and a multiplicity comparison near rectangular weights.
+<!-- sharpsegredefiningdegree:end -->
