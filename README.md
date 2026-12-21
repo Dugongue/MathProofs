@@ -12185,6 +12185,8 @@ The [channel proof addendum](UniversalEngineTransfers/comparison-addendum.md) su
 [Markov entropy](UniversalEngineTransfers/Markov.md) gives the leading witness cost. [Reciprocal evaluations](UniversalEngineTransfers/reciprocal-cube.md) provide independent countably many spectral coordinates. Counts on [connected](UniversalEngineTransfers/counting-reconstruction.md) or [regular](UniversalEngineTransfers/regular-counts.md) auxiliary graphs recover channel isomorphism.
 
 [The first unequal information moment](UniversalEngineTransfers/InformationMoments.md) gives the exact asymptotic catalyst loss for fixed probability vectors and a hierarchy of finite witness costs, including equal-entropy cases.
+
+[Repeated-state conversions](UniversalEngineTransfers/Staircase.md) have a staircase of optimal catalyst overlaps with Gaussian transition laws and a [separate uniform transition](UniversalEngineTransfers/UniformJump.md) computed by a weighted path.
 <!-- universal-engine-transfers:end -->
 
 
