@@ -12137,6 +12137,8 @@ Hand proofs of reductions and their limits. [Constraint energy](UniversalEngineT
 [Infinite towers](UniversalEngineTransfers/Towers.md) preserve compatible solution spaces. [Short codes](UniversalEngineTransfers/short-codes.md) and [single-edge changes](UniversalEngineTransfers/hidden-edge.md) show what bounded channel observations can miss even when every optimal observed code agrees.
 
 [Minimal spectrum substitution](UniversalEngineTransfers/MinimalJoin.md) supplies an independent join proof for capacity comparisons and a finite counterexample to a type-class inequality used in the literature. See also [minimal profiles](UniversalEngineTransfers/minimal-types.md), [homology change times](UniversalEngineTransfers/Times.md) and [counting optimal planes in odd characteristic](UniversalEngineTransfers/CountingOptimalPlanes.md).
+
+The [channel proof addendum](UniversalEngineTransfers/comparison-addendum.md) supplies independent proofs for the three earlier uses of the join identity. [Uniform edge responses](UniversalEngineTransfers/uniform-edge-losses.md) are proved on the join-respecting spectrum and conditional on the full spectrum. [Characteristic two](UniversalEngineTransfers/CountingPlanesCharacteristicTwo.md) completes the finite-field counting reduction.
 <!-- universal-engine-transfers:end -->
 
 
