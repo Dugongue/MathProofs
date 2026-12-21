@@ -12131,6 +12131,8 @@ Hand proofs of reductions and their limits. [Constraint energy](UniversalEngineT
 [Envy trees](UniversalEngineTransfers/EFXStars.md) reduce a sufficient local progress principle for additive EFX at fixed excess to finitely many populations with star-shaped comparisons. Unrestricted additive EFX remains open here.
 
 [Smoothable tests](UniversalEngineTransfers/SmoothableProbes.md) recover cube-zero local algebras. [Map spaces](UniversalEngineTransfers/SmoothableMapSchemes.md) and [optimal tensor subspaces](UniversalEngineTransfers/OptimalTensorPlanes.md) realize arbitrary affine schemes up to a smooth factor on an open set.
+
+[Retraction classes](UniversalEngineTransfers/Classes.md) preserve individual integer solutions and [diagrams](UniversalEngineTransfers/Diagrams.md) preserve their restriction maps. [Recovery](UniversalEngineTransfers/Recovery.md) and [degree costs](UniversalEngineTransfers/Cost.md) quantify distortion, while [filtered spectra](UniversalEngineTransfers/Filtered.md) characterize all possible degree sets as the cost limit varies.
 <!-- universal-engine-transfers:end -->
 
 
