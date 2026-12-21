@@ -12157,6 +12157,8 @@ The [channel proof addendum](UniversalEngineTransfers/comparison-addendum.md) su
 [Smooth intersections](UniversalEngineTransfers/SmoothThreeQuadrics.md) retain a prescribed projective scheme as an open and closed locus among the largest planes on a smooth complete intersection of three quadrics over any infinite field.
 
 [Algebraic optima](UniversalEngineTransfers/AlgebraicEdges.md) are attained with finite auxiliaries for a constructed family of channels. A single auxiliary realizes the entire vector of edge gains and detects simultaneous real feasibility.
+
+[Sparse cost matrices](UniversalEngineTransfers/Sparsity.md) give sharp column thresholds for marked sphere problems. [Two-sided bounds](UniversalEngineTransfers/TwoBounds.md) give an additional decision range. [Countable comparison](UniversalEngineTransfers/Countable.md) and [uniform recovery](UniversalEngineTransfers/SparseRecovery.md) control passage to infinite alphabets.
 <!-- universal-engine-transfers:end -->
 
 
