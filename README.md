@@ -12180,3 +12180,8 @@ Mathematical proofs on [information moments and catalysts](UniversalEngineTransf
 <!-- erdos-rank-compatibility:start -->
 - [Infinite rank allocation, projection laws and scale separation](ErdosRankCompatibility/README.md) — Mixed deadlines determine feasible observation schedules. For specified random hosts the rank surpluses control simultaneous configurations, projections and distances. For arbitrary measurable holes a fourth moment estimate controls competing rows at comparable depths. The general similarity conjecture remains open.
 <!-- erdos-rank-compatibility:end -->
+
+
+<!-- erdos-blocks-images:start -->
+- [Simultaneous block retention and polynomial images](ErdosBlocksAndImages/README.md) — For any positive finite measurable host and any positive lacunary sequence, almost every base in the host and dilation retains asymptotically all rows within prescribed blocks growing faster than the squared logarithm of their index. Separate results give polynomial image dimensions and interior criteria for random configuration spaces. Exact infinite retention remains open.
+<!-- erdos-blocks-images:end -->
