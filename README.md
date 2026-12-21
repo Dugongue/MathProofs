@@ -12394,3 +12394,8 @@ These are informal mathematical proofs.
 <!-- reversal-packing-stability:start -->
 - [Weighted stability for complementary rounding](ReversalPacking/ReversalPacking.lean). For a finite involution, one coordinatewise nearest rounding preserves complementary sums. After subtracting the fixed point contribution, the quadratic defect lies between half the cap and the full cap times the weighted absolute rounding error.
 <!-- reversal-packing-stability:end -->
+
+
+<!-- arithmetic-tensor-profiles:start -->
+- Arithmetic tensor profiles. [Finite rank](ArithmeticTensorProfiles/FiniteRank.md) attains the rounded determinant bound at sufficient precision in every integer base. [Tree precision](ArithmeticTensorProfiles/TreePrecision.md) gives simultaneous optimal truncations, sharp reciprocal-sum bounds and an entropy formula. [Matching recovery](ArithmeticTensorProfiles/Matching.md) certifies tensor products from cut prices. All three proofs are informal.
+<!-- arithmetic-tensor-profiles:end -->
