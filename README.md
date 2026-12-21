@@ -12399,3 +12399,13 @@ These are informal mathematical proofs.
 <!-- arithmetic-tensor-profiles:start -->
 - Arithmetic tensor profiles. [Finite rank](ArithmeticTensorProfiles/FiniteRank.md) attains the rounded determinant bound at sufficient precision in every integer base. [Tree precision](ArithmeticTensorProfiles/TreePrecision.md) gives simultaneous optimal truncations, sharp reciprocal-sum bounds and an entropy formula. [Matching recovery](ArithmeticTensorProfiles/Matching.md) certifies tensor products from cut prices. All three proofs are informal.
 <!-- arithmetic-tensor-profiles:end -->
+
+
+<!-- portfolio-extensions-four-proofs:start -->
+### Four mathematical proofs
+
+- [Gaussian mixtures](PortfolioExtensions/Gaussian.md). Four moments identify the minimum-length common-covariance representation for affinely independent means.
+- [Fair allocation](PortfolioExtensions/Allocation.md). A separating set of abundant goods and a class-size condition suffice for exact envy-freeness.
+- [Quantum memory](PortfolioExtensions/Memory.md). Stationary support ranks determine the sharp observation length, even for binary instruments with reset channels.
+- [Random graphs](PortfolioExtensions/Patterns.md). A Poisson limit governs failures of neighborhood coverage under a fixed budget of edge flips.
+<!-- portfolio-extensions-four-proofs:end -->
