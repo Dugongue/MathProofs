@@ -12201,6 +12201,8 @@ The [channel proof addendum](UniversalEngineTransfers/comparison-addendum.md) su
 [Projective descent using unlabelled graphs](UniversalEngineTransfers/DimensionTwoGraphs.md), [second-order interval constant](UniversalEngineTransfers/SecondInformation.md), [tensor powers](UniversalEngineTransfers/Powers.md), [Gaussian crossover](UniversalEngineTransfers/GaussianMoments.md) and [finite optimal mixtures](UniversalEngineTransfers/GaussianMixtures.md).
 
 [Polynomial auxiliary size](UniversalEngineTransfers/PolynomialAuxiliary.md) achieves the sharp higher-moment constant without a nonlattice assumption.
+
+[Polynomial necessity examples](UniversalEngineTransfers/LatticeAuxiliary.md), [sharp binary dimension](UniversalEngineTransfers/BinaryDimensionThreshold.md), [ternary plane intersections](UniversalEngineTransfers/TernaryDimensionThreshold.md) and [finite projective diagrams](UniversalEngineTransfers/ProjectiveDiagramGraphs.md).
 <!-- universal-engine-transfers:end -->
 
 
