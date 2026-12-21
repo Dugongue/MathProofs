@@ -12190,3 +12190,8 @@ Mathematical proofs on [information moments and catalysts](UniversalEngineTransf
 <!-- erdos-empty-blocks:start -->
 - [Small blocks can be missed entirely](ErdosEmptyBlocks/README.md) — For any injective real pattern, blocks of bounded multiplicity satisfying the divergence test can be missed infinitely often at almost every parameter in a compact host of arbitrarily large relative measure. Exceptional parameters remain possible.
 <!-- erdos-empty-blocks:end -->
+
+
+<!-- rank-gap-crossovers-20261221:start -->
+- [Rank-gap crossovers: two deductions and their limits](RankGapCrossovers/VerifiedConsequences.md). A matrix-space bound on Poonen's algebraic bound and an integral unimodularity consequence, with explicit scope limits.
+<!-- rank-gap-crossovers-20261221:end -->
