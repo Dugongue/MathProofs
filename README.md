@@ -12165,6 +12165,8 @@ The [channel proof addendum](UniversalEngineTransfers/comparison-addendum.md) su
 [Agreement and order](UniversalEngineTransfers/Agreement.md) give a linear short-code deficit even below any fixed order ratio greater than one. Both graph and complement can have linear vertex connectivity. A fractional clique bound limits the deficit fraction.
 
 [Independent changes of law](UniversalEngineTransfers/Independent.md) separate deterministic feasibility from continuous retraction, with an [exact rounding threshold](UniversalEngineTransfers/Rounding.md). [Smooth cubics](UniversalEngineTransfers/SmoothCubicUniversality.md) realize any nonempty projective scheme as the entire scheme of largest planes over infinite fields.
+
+[Recovering unfinished walks](UniversalEngineTransfers/Timeouts.md) strictly beats the threshold optimized over all splits and exit heights of the two-case three-block rule. [Fano plane padding](UniversalEngineTransfers/order-ratio.md) gives linearly many common neighbors and common nonneighbors for every pair at near-unit order ratio.
 <!-- universal-engine-transfers:end -->
 
 
