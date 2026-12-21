@@ -12101,3 +12101,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- finite-tests-and-extensions:start -->
 - [Matroid contractions, strategic excursions, term substitutions and ball packings](FiniteTestsAndExtensions/README.md) — Four partial results on Stanley’s conjecture, uniform equilibrium in stochastic games, Kreisel’s conjecture and Besicovitch’s density problem.
 <!-- finite-tests-and-extensions:end -->
+
+
+<!-- curvature-and-extension:start -->
+- [Curvature on the sphere, free coextensions and pure states](CurvatureAndExtension/README.md) — Two classification results for prescribed curvature on the sphere, eventual purity after free coextensions of arbitrary finite matroids, and two sufficient conditions for the pure-state Stone–Weierstrass problem.
+<!-- curvature-and-extension:end -->
