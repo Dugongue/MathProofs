@@ -12135,6 +12135,8 @@ Hand proofs of reductions and their limits. [Constraint energy](UniversalEngineT
 [Retraction classes](UniversalEngineTransfers/Classes.md) preserve individual integer solutions and [diagrams](UniversalEngineTransfers/Diagrams.md) preserve their restriction maps. [Recovery](UniversalEngineTransfers/Recovery.md) and [degree costs](UniversalEngineTransfers/Cost.md) quantify distortion, while [filtered spectra](UniversalEngineTransfers/Filtered.md) characterize all possible degree sets as the cost limit varies.
 
 [Infinite towers](UniversalEngineTransfers/Towers.md) preserve compatible solution spaces. [Short codes](UniversalEngineTransfers/short-codes.md) and [single-edge changes](UniversalEngineTransfers/hidden-edge.md) show what bounded channel observations can miss even when every optimal observed code agrees.
+
+[Minimal spectrum substitution](UniversalEngineTransfers/MinimalJoin.md) supplies an independent join proof for capacity comparisons and a finite counterexample to a type-class inequality used in the literature. See also [minimal profiles](UniversalEngineTransfers/minimal-types.md), [homology change times](UniversalEngineTransfers/Times.md) and [counting optimal planes in odd characteristic](UniversalEngineTransfers/CountingOptimalPlanes.md).
 <!-- universal-engine-transfers:end -->
 
 
