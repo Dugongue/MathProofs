@@ -12197,6 +12197,8 @@ The [channel proof addendum](UniversalEngineTransfers/comparison-addendum.md) su
 [Three occurrences](UniversalEngineTransfers/Cubic.md), [precision](UniversalEngineTransfers/Precision.md), [Boolean logic at ties](UniversalEngineTransfers/Ties.md) and [three named planes on one smooth cubic](UniversalEngineTransfers/OneCubicProjectiveLogic.md).
 
 [Exact reconstruction threshold](UniversalEngineTransfers/exact-order.md), [fixed centers for inclusive rules](UniversalEngineTransfers/Rigid.md) and [isometric representation of compact metric spaces](UniversalEngineTransfers/Isometry.md).
+
+[Projective descent using unlabelled graphs](UniversalEngineTransfers/DimensionTwoGraphs.md), [second-order interval constant](UniversalEngineTransfers/SecondInformation.md), [tensor powers](UniversalEngineTransfers/Powers.md), [Gaussian crossover](UniversalEngineTransfers/GaussianMoments.md) and [finite optimal mixtures](UniversalEngineTransfers/GaussianMixtures.md).
 <!-- universal-engine-transfers:end -->
 
 
