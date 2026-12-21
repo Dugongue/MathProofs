@@ -12146,3 +12146,8 @@ Hand proofs of reductions and their limits. [Constraint energy](UniversalEngineT
 <!-- tisl-fixed-slice:start -->
 - [Fixed-slice determinant-character method for TI_SL](TISLFixedSlice/TISLFixedSlice.md). Conditional finite-field algorithm with running time q^(b^2) poly(a+b+c, log q); no unrestricted TI_SL to TI reduction or Lean verification is claimed.
 <!-- tisl-fixed-slice:end -->
+
+
+<!-- erdos-similarity-hosts:start -->
+- [Erdős similarity and universal hosts for prescribed families](ErdosSimilarityHosts/README.md) — An exact criterion for compact translation hosts of arbitrarily small Hausdorff gauge measure, prescribed decay in every dimension, and full-dimensional simultaneous scale sets despite null projections. The general similarity conjecture remains unresolved.
+<!-- erdos-similarity-hosts:end -->
