@@ -65,7 +65,7 @@ Suppose $C$ is a smooth geometrically integral projective curve presented by suc
 
 Choose a root coordinate and adjoin the coordinate function fields in order along a spanning tree. Each step has degree at most $M$, by the correspondence to its parent. The compositum is the entire function field of $C$ since the coordinates give a closed embedding. Thus the degree of the morphism to the root curve has no prime factor larger than $M$. Above its chosen smooth closed point, the fiber has total degree equal to this degree times the degree of the point. Indeed the nonconstant proper map of integral curves is finite and is flat over the smooth point by torsion freeness over a discrete valuation ring. In particular for any prime $p>M$ this fiber contains a closed point of degree prime to $p$.
 
-To contradict this, take a rational function field $E$ over the prime field with $k'/E$ finite, allowing $E=\mathbb Q$ in transcendence degree zero. Take a discrete valuation of $E$ with uniformizer $\pi$, for example a variable in positive transcendence degree or an ordinary rational prime for $\mathbb Q$. Choose a prime $p>M$ different from the characteristic and not dividing $[k':E]$. The plane curve over $k$
+To contradict this, take a rational function field $E$ over the prime field with $k'/E$ finite, allowing $E=\mathbb Q$ in transcendence degree zero. Take a discrete valuation of $E$ with uniformizer $\pi$, for example a variable in positive transcendence degree or an ordinary rational prime for $\mathbb Q$. Choose a prime $p>\max(M,2)$ different from the characteristic and not dividing $[k':E]$. The plane curve over $k$
 $$
                          x^p+\pi y^p+\pi^2 z^p=0
 $$
