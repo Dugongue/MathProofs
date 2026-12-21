@@ -12133,3 +12133,8 @@ Hand proofs of reductions and their limits. [Constraint energy](UniversalEngineT
 <!-- erdos-similarity-fibres:start -->
 - [Erdős similarity, independent multipliers and surviving affine copies](ErdosSimilarityFibres/README.md) — A large compact host can have a null set of surviving scales and null translation fibres at every scale while retaining large common scale fibres at typical bases. Other results include analytic interpolation modulo excluded multipliers, tensor constructions and tests for removing copies. The general conjecture remains open.
 <!-- erdos-similarity-fibres:end -->
+
+
+<!-- tisl-fixed-slice:start -->
+- [Fixed-slice determinant-character method for TI_SL](TISLFixedSlice/TISLFixedSlice.md). Conditional finite-field algorithm with running time q^(b^2) poly(a+b+c, log q); no unrestricted TI_SL to TI reduction or Lean verification is claimed.
+<!-- tisl-fixed-slice:end -->
