@@ -12257,3 +12257,8 @@ These are informal mathematical proofs.
 <!-- diagonalentropyanddimension:start -->
 - [Dimension of diagonal self-affine measures with exact overlaps](DiagonalEntropyAndDimension/README.md) — A coordinate entropy formula with varying linear parts and distinct mean exponents, and effective bounds for planar attractors.
 <!-- diagonalentropyanddimension:end -->
+
+
+<!-- criticalcarpetdimension:start -->
+- [Computable Hausdorff dimension with undecidable equality](CriticalCarpetDimension/README.md) — A single rational planar family permits arbitrary additive accuracy while equality to two is undecidable.
+<!-- criticalcarpetdimension:end -->

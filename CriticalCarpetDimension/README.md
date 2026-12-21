@@ -1,0 +1,15 @@
+# Critical carpets admit approximation without an equality test
+
+Consider a planar diagonal system with $m\ge2$ horizontal columns $x\mapsto (x+i)/m$, $0\le i<m$. Within column $i$ let the vertical maps have absolute ratios $0<r_{ij}<1/m$ summing to one. All maps send the unit square into itself.
+
+**Proposition.** Full Hausdorff dimension is equivalent to absence of an exact coincidence of two distinct equal-length words as planar affine maps. This holds with arbitrary real vertical parameters.
+
+Take probabilities $p_{ij}=r_{ij}/m$. Write $\alpha=\log m$ and $\beta=\sum p_{ij}\log(1/r_{ij})>\alpha$. With no coincidences, the joint walk entropy is the entire letter entropy $\alpha+\beta$. The horizontal walk entropy is exactly $\alpha$, since columns are uniform and a base-$m$ integer identifies every horizontal word of a given length. Subadditivity of joint entropy across coordinates therefore gives vertical walk entropy at least $\beta$. All coordinate cuts are saturated in [the varying-ratio measure formula](../DiagonalEntropyAndDimension/AnaRandomCuts.md), so this measure has dimension two.
+
+Conversely a coincidence permits deleting a positive-area rectangle map at the corresponding depth without changing the attractor. The sum of absolute determinants of the remaining maps is strictly below one. If the absolute horizontal and vertical ratios of one of these maps are $a>b$, its iterated rectangles can be covered at cost governed by $a b^{s-1}$ at exponent $1<s\le2$. Indeed a rectangle with sides $u\ge v$ takes at most $2u/v$ squares of side $v$. Choose $s<2$ sufficiently close to two that the sum of $a b^{s-1}$ remains below one. These weights multiply, so the total cost for iterated covers tends to zero. This proves strict drop.
+
+**Corollary.** On the rational subclass where no prime occurs both in some reduced numerator and in some reduced denominator of the vertical ratios, Hausdorff dimension is uniformly computable to any prescribed additive accuracy, but equality to two is undecidable.
+
+The approximation follows from [the factorization bounds](../DiagonalEntropyAndDimension/AnaCarpets.md). For undecidability use the dictionary and modular completion of [the full-dimension reduction, Sections 1–2](../AffineFractalDecisions/AnaDimension.md). Its vertical ratios are powers of $p/q$ or $q^{-K}$ with $\gcd(p,q)=1$, and all control columns have vertical ratio sum one. The horizontal maps are precisely the columns above. Equality of horizontal words of the same length forces identical controls, so the decoding lemma gives a planar coincidence exactly for positive correspondence instances. Apply the proposition. The separate proof in the full-dimension reduction uses a projection theorem and is independent of the varying-ratio formula.
+
+In particular there is no computable positive lower bound on the nonzero deficit from dimension two as a function of the bit length of these rational presentations. Such a bound combined with approximation to one third of it would decide equality.
