@@ -12364,3 +12364,8 @@ These are informal mathematical proofs.
 <!-- erdos-reciprocal-grid-and-harmonic-bounds:start -->
 - Direct bounds for two open Erdős problems (informal proofs). [Problem 311, a grid of reciprocal subset sums](ErdosDirect/ReciprocalGrid.md) and [Problem 169, a square-root error in the van der Waerden lower bound](ErdosDirect/HarmonicProgressions.md). Both limiting questions remain open.
 <!-- erdos-reciprocal-grid-and-harmonic-bounds:end -->
+
+
+<!-- growing-query-gap:start -->
+- [Growing query gap and simultaneous lower bounds](GrowingQueryGap/README.md) A growing bounded-resource query hierarchy between PSPACE-complete languages, with local reconstruction, algebraic degree and proof reuse bounds. Informal proofs.
+<!-- growing-query-gap:end -->
