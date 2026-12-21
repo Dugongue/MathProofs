@@ -12242,3 +12242,8 @@ These are informal mathematical proofs.
 <!-- genericformsandpowerdecompositions:start -->
 - [Hilbert functions, identifiability and apolar algebras](GenericFormsAndPowerDecompositions/README.md) — Uniform ranges of Fröberg’s conjecture, uniqueness for subgeneric sums of powers at large degree and an induction for small tangent spaces.
 <!-- genericformsandpowerdecompositions:end -->
+
+
+<!-- randomizedgraphproperties:start -->
+- [Quadratic randomized query lower bounds](RandomizedGraphProperties/README.md) — Hidden matchings prove uniform bounds for degree-sequence properties and connectivity.
+<!-- randomizedgraphproperties:end -->
