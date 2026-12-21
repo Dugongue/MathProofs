@@ -12203,6 +12203,8 @@ The [channel proof addendum](UniversalEngineTransfers/comparison-addendum.md) su
 [Polynomial auxiliary size](UniversalEngineTransfers/PolynomialAuxiliary.md) achieves the sharp higher-moment constant without a nonlattice assumption.
 
 [Polynomial necessity examples](UniversalEngineTransfers/LatticeAuxiliary.md), [sharp binary dimension](UniversalEngineTransfers/BinaryDimensionThreshold.md), [ternary plane intersections](UniversalEngineTransfers/TernaryDimensionThreshold.md) and [finite projective diagrams](UniversalEngineTransfers/ProjectiveDiagramGraphs.md).
+
+[Group actions](UniversalEngineTransfers/Actions.md), [input fields](UniversalEngineTransfers/AlgebraicFields.md), [short subdivisions](UniversalEngineTransfers/parity-observations.md) and [Boolean count certificates](UniversalEngineTransfers/boolean-certificate.md).
 <!-- universal-engine-transfers:end -->
 
 
