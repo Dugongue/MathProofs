@@ -12267,3 +12267,8 @@ These are informal mathematical proofs.
 <!-- paddedmultiplicitycomparison:start -->
 - [Multiplicity comparison for the determinant and padded forms](PaddedMultiplicityComparison/README.md) — Full multiplicities at polynomial padding in all coefficient degrees, with a separate quartic bound for occurrence.
 <!-- paddedmultiplicitycomparison:end -->
+
+
+<!-- poweringanddeterminantmultiplicities:start -->
+- [Multiplicity domination for determinant, powering and sums of powers](PoweringAndDeterminantMultiplicities/README.md) — All-degree orbit-closure comparisons for padded and unpadded forms, with a Hilbert function criterion for families.
+<!-- poweringanddeterminantmultiplicities:end -->
