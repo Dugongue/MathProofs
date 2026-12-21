@@ -12292,3 +12292,8 @@ These are informal mathematical proofs.
 <!-- quantitativeorbitmultiplicities:start -->
 - [Quantitative bounds for full orbit multiplicities](QuantitativeOrbitMultiplicities/README.md) — Fifth-power determinant padding and eighth-power Waring and powering comparisons for individual forms in every coefficient degree.
 <!-- quantitativeorbitmultiplicities:end -->
+
+
+<!-- binaryquadraticsecants:start -->
+- [Block Hankel ranks and equations for binary systems of quadrics](BinaryQuadraticSecants/README.md) — Pointwise border ranks, singular loci, saturated and upper-rank minor ideals and a symmetric lift.
+<!-- binaryquadraticsecants:end -->
