@@ -12165,3 +12165,8 @@ Mathematical proofs on [information moments and catalysts](UniversalEngineTransf
 <!-- hypoworlds-20261221:start -->
 - [HypoWorlds: refreshed conjectures and crossed worlds](HypoWorlds20261221/README.md). Informal mathematical results, current-status audit, and explicit true/false-world dependencies.
 <!-- hypoworlds-20261221:end -->
+
+
+<!-- projective-rank-threshold:start -->
+- [The sharp leading constant in characteristic-uniform graded injectivity](ProjectiveRankThreshold/README.md) — The optimal leading constant in Jafari’s Theorem C is one half with base-two logarithms. The same Boolean coefficient array has a linear avoidance bound in odd characteristic.
+<!-- projective-rank-threshold:end -->
