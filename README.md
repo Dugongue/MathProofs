@@ -12175,3 +12175,8 @@ Mathematical proofs on [information moments and catalysts](UniversalEngineTransf
 <!-- complexity-results-december-2026:start -->
 [Computational complexity results, December 2026](ComplexityResultsDecember2026/) — exact query-complexity results and matrix and local-algebra complexity theorems. Informal, for review.
 <!-- complexity-results-december-2026:end -->
+
+
+<!-- erdos-rank-compatibility:start -->
+- [Infinite rank allocation, projection laws and scale separation](ErdosRankCompatibility/README.md) — Mixed deadlines determine feasible observation schedules. For specified random hosts the rank surpluses control simultaneous configurations, projections and distances. For arbitrary measurable holes a fourth moment estimate controls competing rows at comparable depths. The general similarity conjecture remains open.
+<!-- erdos-rank-compatibility:end -->
