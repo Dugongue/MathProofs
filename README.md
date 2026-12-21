@@ -12195,6 +12195,8 @@ The [channel proof addendum](UniversalEngineTransfers/comparison-addendum.md) su
 [Arithmetic plane spectra](UniversalEngineTransfers/ArithmeticPlaneSpectrum.md), [field degree costs](UniversalEngineTransfers/PlaneDegreeCosts.md) and [intrinsic incidence](UniversalEngineTransfers/IntrinsicIncidence.md) on smooth cubics. [Local coloring](UniversalEngineTransfers/LocalColoring.md) suffices for reconstruction. [Near-optimal entropy tradeoffs](UniversalEngineTransfers/EntropyTradeoff.md) have matching power bounds.
 
 [Three occurrences](UniversalEngineTransfers/Cubic.md), [precision](UniversalEngineTransfers/Precision.md), [Boolean logic at ties](UniversalEngineTransfers/Ties.md) and [three named planes on one smooth cubic](UniversalEngineTransfers/OneCubicProjectiveLogic.md).
+
+[Exact reconstruction threshold](UniversalEngineTransfers/exact-order.md), [fixed centers for inclusive rules](UniversalEngineTransfers/Rigid.md) and [isometric representation of compact metric spaces](UniversalEngineTransfers/Isometry.md).
 <!-- universal-engine-transfers:end -->
 
 
