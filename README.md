@@ -12081,3 +12081,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- universal-applications-guide:start -->
 [Guide to universality and its applications](ComputationalUniversality/ApplicationsGuide.md) connects the proposed proofs. Additional chapters cover [uniform saturation](ComputationalUniversality/UniformPowers.md), [characteristic two](ComputationalUniversality/BinaryCharacteristic.md), [integer counts](ComputationalUniversality/IntegerCount.md) and [zero velocities](ComputationalUniversality/VelocityLaw.md).
 <!-- universal-applications-guide:end -->
+
+
+<!-- piercing-and-exchange:start -->
+- [Piercing thresholds, matroid h-vectors, pure states and fair division](PiercingAndExchange/README.md) — Four partial results on problems in the ProofAtlas Top 500, including an asymptotic formula for the onset of the Hadwiger–Debrunner equality in terms of weak nets.
+<!-- piercing-and-exchange:end -->
