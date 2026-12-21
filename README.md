@@ -12121,4 +12121,6 @@ Hand proofs of reductions and their limits. [Constraint energy](UniversalEngineT
 [Symmetric witnesses](UniversalEngineTransfers/GluingAndMarks.md) gives sharp fiber sizes for reconstruction from simultaneous fixed-point counts. [Sparse tests](UniversalEngineTransfers/sparse-transfer.md) compare finite optimization templates, and [regular auxiliaries](UniversalEngineTransfers/regular-auxiliaries.md) suffice to approximate relative fractional independence at logarithmic girth.
 
 [Simultaneous orbits](UniversalEngineTransfers/Orbits.md) converts formal independence into a joint density criterion on separable complex Banach spaces. [Cost matrices](UniversalEngineTransfers/Matrix.md) encode sublevel filtrations, [face games](UniversalEngineTransfers/Games.md) recover their topology, and [marked blocks](UniversalEngineTransfers/Marked.md) give a sharp transition for sphere retraction.
+
+[Spectral profiles](UniversalEngineTransfers/spectral-profiles.md) identify the multiplicative limits of normalized code experiments. [Modular tests](UniversalEngineTransfers/HybridMarks.md) strengthen fixed-point reconstruction, and [transitive actions](UniversalEngineTransfers/TransitiveFixedPoints.md) transfer finite abelian interpolation to connected covers and separable fields.
 <!-- universal-engine-transfers:end -->
