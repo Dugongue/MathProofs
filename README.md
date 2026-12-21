@@ -12191,6 +12191,8 @@ The [channel proof addendum](UniversalEngineTransfers/comparison-addendum.md) su
 [One Boolean operation](UniversalEngineTransfers/Operation.md) suffices for compact polynomial solution spaces modulo null ties. [Optimal counts](UniversalEngineTransfers/count-dichotomy.md) and [regular tests](UniversalEngineTransfers/regular-optimal-counts.md) give exact counting reductions.
 
 [One connected observation](UniversalEngineTransfers/single-observation.md) gives [logarithmic degree reconstruction](UniversalEngineTransfers/logarithmic-degree.md), with a [coloring bound](UniversalEngineTransfers/BoundedDegree.md), [logarithmic girth counting](UniversalEngineTransfers/logarithmic-girth.md), [shared catalysts](UniversalEngineTransfers/SharedCatalysts.md) and [planar rules](UniversalEngineTransfers/Planar.md).
+
+[Arithmetic plane spectra](UniversalEngineTransfers/ArithmeticPlaneSpectrum.md), [field degree costs](UniversalEngineTransfers/PlaneDegreeCosts.md) and [intrinsic incidence](UniversalEngineTransfers/IntrinsicIncidence.md) on smooth cubics. [Local coloring](UniversalEngineTransfers/LocalColoring.md) suffices for reconstruction. [Near-optimal entropy tradeoffs](UniversalEngineTransfers/EntropyTradeoff.md) have matching power bounds.
 <!-- universal-engine-transfers:end -->
 
 
