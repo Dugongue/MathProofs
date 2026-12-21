@@ -12379,3 +12379,8 @@ These are informal mathematical proofs.
 <!-- prediction-and-tensor-certificates:start -->
 - [Prediction and tensor certificates](PredictionAndTensorCertificates/README.md) Bounded prediction excess, optimal tensor paths, exponential refutation degree, mixed proof bounds and adaptive reductions. Informal proofs.
 <!-- prediction-and-tensor-certificates:end -->
+
+
+<!-- tensor-certificate-circuits:start -->
+- [Circuit lower bounds for tensor certificates](TensorCertificateCircuits/README.md) Quadratic multiplication bounds with unrestricted sharing, component certificates and exterior points. Informal proofs.
+<!-- tensor-certificate-circuits:end -->
