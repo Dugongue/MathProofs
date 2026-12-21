@@ -1,0 +1,25 @@
+# Quantitative transformation laws for catalysts, networks and tensor restriction
+
+A catalyst is an auxiliary object supplied on both sides of a transformation. How large must it be? Three answers here depend on the first term that survives cancellation. For approximate matching this term belongs to an information expansion. In a network it can be measured across cuts. For certain exact tensor restrictions it appears at a zero of a polynomial on a spectral interval. The operations and return conditions differ, so each answer needs its own construction.
+
+## From an error tolerance to a resource budget
+
+For finite probability lists $p,q$ with different positive multisets, let $d$ be the first order at which the moments of $-\log p_i$ under $p$ and $-\log q_i$ under $q$ differ. Divide that difference by $d!$ to get $A$. Tensor both lists with the same probability list of support at most $N$ and compare by matching entries. For the homogeneous costs specified in [the cost theorem](Homogeneous.md), with $c(1,1+h)\sim\kappa |h|^r$, the minimum support for error at most $\epsilon$ satisfies
+$$
+ \log N_{\min}(\epsilon)
+ \sim (\kappa |A|^r J_{d,r}/\epsilon)^{1/(dr)}.
+$$
+Here $J_{d,r}$ is a one-dimensional variational constant independent of the two lists. This follows by inverting the sharp loss asymptotic. All logarithms here are natural. At linear contact the theorem includes a global minorant hypothesis.
+
+For example, take $p=(1)$ and $q=(1/2,1/2)$. Total variation requires $\log N\sim(\log 2)/\epsilon$. Loss of overlap $1-\sum\sqrt{a_i b_i}$ requires $\log N\sim\pi(\log 2)/\sqrt{2\epsilon}$. Even after the exponents are accounted for, a sequence attaining the sharp total variation constant must have unbounded normalized overlap loss. The optimal total variation profile has an atomic distributional derivative at the relevant order.
+
+## How the pieces fit
+
+1. **Extract and combine defects.** [Tensor bundles](Bundles.md) realizes every rational matrix as consecutive cancellation tests. One can prescribe exactly which integer combinations of tasks gain an order and which become exact. Selecting a subset to gain an order is NP-complete for the specified finite menus at every fixed initial order. This concerns selection in a factored description.
+2. **Realize prescribed transitions.** [Resource frontiers](Frontiers.md) builds any finite nested sequence of upward-closed switch families using one controlled generator per switch. Thus a single scalar error exponent can record an entire sequence of feasibility transitions as resources are enabled.
+3. **Keep competing orders.** [Moving transformations](Moving.md) treats pairs that vary with the budget, with positive entries bounded away from zero. The scaled moment differences give a differential operator $P(\partial)$. Every nonzero real polynomial with zero constant term occurs up to scale. The variational formula retains cancellations between its terms.
+4. **Share a catalyst.** [Tradeoffs](Tradeoffs.md) and [the joint price theorem](JointPrice.md) measure the extra logarithmic support needed to use one sequence across tasks. With equal weights the price up to absolute factors is the number of occupied dyadic ranges of $dr$. Covering all orders through $m$ and powers through $R$ costs $\Theta(1+\log m+\log R)$. Each task has its own matching and its own asymptotic limit before taking the supremum.
+5. **Impose geometry.** [Graph witnesses](Witnesses.md) transfers the sharp constant to paired ports on graphs with girth growing slower than $\log N$. [Entangled networks](Networks.md) instead prices local dimensions under arbitrary local unitaries and a shared auxiliary state. Cut and vertex bounds agree for entropy changes of one sign. On an equal-load star with $s$ leaves, sharing reduces leading overlap loss by a factor of $s$ compared with independent edge auxiliaries.
+6. **Change the operation to exact linear restriction.** [Flagged matrices](Spectra.md) classifies all pairs with power-of-two block sizes over the complex numbers. For the stated families $mH+G$ lifting interior zeros, the least catalyst size has logarithm $\Theta(m^{1/(2d_*)})$ under both restriction and degeneration, where $2d_*$ is the smallest zero multiplicity. [Arbitrary block sizes](Blocks.md) shows that any successful exact catalyst can be replaced by a block catalyst. At equal total size the criterion becomes a finite packing problem with an existentially quantified auxiliary list. No general search bound for that list is asserted.
+
+The common proof strategy is to find quantities compatible with composition, extract a lower bound that applies to every allowed catalyst, and construct a matching witness in a simpler family. The last step determines the scope. In particular the network bounds can differ for mixed signs, and the exact endpoint classification does not automatically pass to degeneration. These are mathematical proofs in manuscript form. No general classification of arbitrary tensors or claim of priority is intended.

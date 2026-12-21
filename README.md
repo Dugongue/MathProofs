@@ -12195,3 +12195,8 @@ Mathematical proofs on [information moments and catalysts](UniversalEngineTransf
 <!-- rank-gap-crossovers-20261221:start -->
 - [Rank-gap crossovers: two deductions and their limits](RankGapCrossovers/VerifiedConsequences.md). A matrix-space bound on Poonen's algebraic bound and an integral unimodularity consequence, with explicit scope limits.
 <!-- rank-gap-crossovers-20261221:end -->
+
+
+<!-- catalyst-transformation-laws:start -->
+- [Quantitative transformation laws for catalysts, networks and tensor restriction](CatalystTransformationLaws/README.md) — Sharp homogeneous matching costs, shared catalysts, resource frontiers, entangled networks and exact catalytic restriction of flagged matrix tensors.
+<!-- catalyst-transformation-laws:end -->
