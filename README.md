@@ -12106,3 +12106,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- curvature-and-extension:start -->
 - [Curvature on the sphere, free coextensions and pure states](CurvatureAndExtension/README.md) — Two classification results for prescribed curvature on the sphere, eventual purity after free coextensions of arbitrary finite matroids, and two sufficient conditions for the pure-state Stone–Weierstrass problem.
 <!-- curvature-and-extension:end -->
+
+
+<!-- finite-grids-and-similarity:start -->
+- [Finite grids and virtual observations in the Erdős similarity problem](FiniteGridsAndSimilarity/README.md) — Six informal proofs covering approximate sum grids, simultaneous avoidance on a full-dimensional space of dilations, observation costs, gaps in translation sets and analytic images. The full conjecture remains open.
+<!-- finite-grids-and-similarity:end -->
