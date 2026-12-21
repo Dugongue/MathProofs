@@ -12171,6 +12171,8 @@ The [channel proof addendum](UniversalEngineTransfers/comparison-addendum.md) su
 [Complete intersection classification](UniversalEngineTransfers/MultidegreeClassification.md) determines the multidegrees realizing every nonempty projective scheme as the full scheme of largest planes over an infinite field, including [three smooth quadrics](UniversalEngineTransfers/FullSmoothThreeQuadrics.md).
 
 [Rounding at many sites](UniversalEngineTransfers/ManySites.md) includes the equality cases. [Triangle inequalities](UniversalEngineTransfers/one-use-gap.md) sharpen the channel bound. [Cubic arithmetic](UniversalEngineTransfers/CubicArithmetic.md) controls heights and sufficient field size.
+
+[Incidence on one cubic](UniversalEngineTransfers/Incidence.md) expresses simultaneous constraints by symplectic orthogonality of planes. [A promised one-edge loss](UniversalEngineTransfers/capacity-promise.md) characterizes uniform Shannon capacity approximation.
 <!-- universal-engine-transfers:end -->
 
 
