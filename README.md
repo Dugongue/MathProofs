@@ -12071,3 +12071,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- quintic-gorenstein-law:start -->
 [Murphy’s Law on the Gorenstein locus](ComputationalUniversality/GorensteinLaw.md) proposes full smooth equivalence at homogeneous local algebras of socle degree five, allowing all deformations. Proofs of [quintic detection](ComputationalUniversality/QuinticDetection.md), [negative tangent control](ComputationalUniversality/QuinticKernel.md) and [flatness of squares](ComputationalUniversality/EmbeddingSquare.md) accompany the argument. Informal manuscripts for independent review.
 <!-- quintic-gorenstein-law:end -->
+
+
+<!-- tensor-law-and-sharp-dimension:start -->
+[Tensor equation schemes](ComputationalUniversality/TensorSingularities.md), [four variables in high odd degree](ComputationalUniversality/FourTangents.md), [sharp bidual dimension deficit](ComputationalUniversality/AdaptiveDimension.md), [saturation of squares](ComputationalUniversality/SquareSaturation.md) and [the lowest nonreal left zero](ComputationalUniversality/LowestZero.md). Informal proofs for review.
+<!-- tensor-law-and-sharp-dimension:end -->
