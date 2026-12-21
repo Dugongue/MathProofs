@@ -12124,3 +12124,8 @@ Hand proofs of reductions and their limits. [Constraint energy](UniversalEngineT
 
 [Spectral profiles](UniversalEngineTransfers/spectral-profiles.md) identify the multiplicative limits of normalized code experiments. [Modular tests](UniversalEngineTransfers/HybridMarks.md) strengthen fixed-point reconstruction, and [transitive actions](UniversalEngineTransfers/TransitiveFixedPoints.md) transfer finite abelian interpolation to connected covers and separable fields.
 <!-- universal-engine-transfers:end -->
+
+
+<!-- erdos-similarity-fibres:start -->
+- [Erdős similarity, independent multipliers and surviving affine copies](ErdosSimilarityFibres/README.md) — A large compact host can have a null set of surviving scales and null translation fibres at every scale while retaining large common scale fibres at typical bases. Other results include analytic interpolation modulo excluded multipliers, tensor constructions and tests for removing copies. The general conjecture remains open.
+<!-- erdos-similarity-fibres:end -->
