@@ -12155,6 +12155,8 @@ The [channel proof addendum](UniversalEngineTransfers/comparison-addendum.md) su
 [A Hilbert cube](UniversalEngineTransfers/minimal-cube.md) lies in the minimal graph spectrum with independent evaluation coordinates. [One channel edge](UniversalEngineTransfers/polynomial-edge.md) represents polynomial optimization exactly through additive Shannon capacity differences.
 
 [Smooth intersections](UniversalEngineTransfers/SmoothThreeQuadrics.md) retain a prescribed projective scheme as an open and closed locus among the largest planes on a smooth complete intersection of three quadrics over any infinite field.
+
+[Algebraic optima](UniversalEngineTransfers/AlgebraicEdges.md) are attained with finite auxiliaries for a constructed family of channels. A single auxiliary realizes the entire vector of edge gains and detects simultaneous real feasibility.
 <!-- universal-engine-transfers:end -->
 
 
