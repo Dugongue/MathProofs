@@ -12123,6 +12123,8 @@ Hand proofs of reductions and their limits. [Constraint energy](UniversalEngineT
 [Simultaneous orbits](UniversalEngineTransfers/Orbits.md) converts formal independence into a joint density criterion on separable complex Banach spaces. [Cost matrices](UniversalEngineTransfers/Matrix.md) encode sublevel filtrations, [face games](UniversalEngineTransfers/Games.md) recover their topology, and [marked blocks](UniversalEngineTransfers/Marked.md) give a sharp transition for sphere retraction.
 
 [Spectral profiles](UniversalEngineTransfers/spectral-profiles.md) identify the multiplicative limits of normalized code experiments. [Modular tests](UniversalEngineTransfers/HybridMarks.md) strengthen fixed-point reconstruction, and [transitive actions](UniversalEngineTransfers/TransitiveFixedPoints.md) transfer finite abelian interpolation to connected covers and separable fields.
+
+[Adaptive decisions](UniversalEngineTransfers/Adaptive.md) gives sharp leading witness sizes through depth three. [Local tables](UniversalEngineTransfers/Local.md) approximate smooth costs, [integral marks](UniversalEngineTransfers/Path.md) classify a family of determinant equations, and [Gorenstein tests](UniversalEngineTransfers/GorensteinProbes.md) recover short local algebras over finite fields.
 <!-- universal-engine-transfers:end -->
 
 
