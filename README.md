@@ -12199,6 +12199,8 @@ The [channel proof addendum](UniversalEngineTransfers/comparison-addendum.md) su
 [Exact reconstruction threshold](UniversalEngineTransfers/exact-order.md), [fixed centers for inclusive rules](UniversalEngineTransfers/Rigid.md) and [isometric representation of compact metric spaces](UniversalEngineTransfers/Isometry.md).
 
 [Projective descent using unlabelled graphs](UniversalEngineTransfers/DimensionTwoGraphs.md), [second-order interval constant](UniversalEngineTransfers/SecondInformation.md), [tensor powers](UniversalEngineTransfers/Powers.md), [Gaussian crossover](UniversalEngineTransfers/GaussianMoments.md) and [finite optimal mixtures](UniversalEngineTransfers/GaussianMixtures.md).
+
+[Polynomial auxiliary size](UniversalEngineTransfers/PolynomialAuxiliary.md) achieves the sharp higher-moment constant without a nonlattice assumption.
 <!-- universal-engine-transfers:end -->
 
 
