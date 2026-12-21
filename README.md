@@ -12247,3 +12247,8 @@ These are informal mathematical proofs.
 <!-- randomizedgraphproperties:start -->
 - [Quadratic randomized query lower bounds](RandomizedGraphProperties/README.md) — Hidden matchings prove uniform bounds for degree-sequence properties and connectivity.
 <!-- randomizedgraphproperties:end -->
+
+
+<!-- simultaneouspatternavoidance:start -->
+- [Simultaneous avoidance in Erdős similarity](SimultaneousPatternAvoidance/README.md) — One compact set excludes every geometric ratio with prescribed errors. A density argument treats sparse patterns.
+<!-- simultaneouspatternavoidance:end -->
