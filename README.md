@@ -12237,3 +12237,8 @@ These are informal mathematical proofs.
 <!-- affinefractaldecisions:start -->
 - [Undecidability for ordinary self-affine sets](AffineFractalDecisions/README.md) — Interior, Hausdorff dimension, connectedness and separation for rational affine contractions.
 <!-- affinefractaldecisions:end -->
+
+
+<!-- genericformsandpowerdecompositions:start -->
+- [Hilbert functions, identifiability and apolar algebras](GenericFormsAndPowerDecompositions/README.md) — Uniform ranges of Fröberg’s conjecture, uniqueness for subgeneric sums of powers at large degree and an induction for small tangent spaces.
+<!-- genericformsandpowerdecompositions:end -->
