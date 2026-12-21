@@ -12297,3 +12297,8 @@ These are informal mathematical proofs.
 <!-- binaryquadraticsecants:start -->
 - [Block Hankel ranks and equations for binary systems of quadrics](BinaryQuadraticSecants/README.md) — Pointwise border ranks, singular loci, saturated and upper-rank minor ideals and a symmetric lift.
 <!-- binaryquadraticsecants:end -->
+
+
+<!-- equationcomplexity:start -->
+- [Defining degree, circuit complexity and orbit multiplicities](EquationComplexity/README.md) — Guide to the proofs, stronger four-slice estimates and an explicit comparison for families of forms.
+<!-- equationcomplexity:end -->
