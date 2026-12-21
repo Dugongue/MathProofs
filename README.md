@@ -12096,3 +12096,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- polynomial-sum-avoidance:start -->
 - [Avoiding polynomial images of sums of infinite sets](PolynomialSumAvoidance/README.md) — For degree at most $d$, one compact subset of the unit interval of arbitrarily large measure avoids all nonconstant polynomial images of the weighted sum of $d+1$ prescribed infinite real sets, simultaneously for all nonzero weights.
 <!-- polynomial-sum-avoidance:end -->
+
+
+<!-- finite-tests-and-extensions:start -->
+- [Matroid contractions, strategic excursions, term substitutions and ball packings](FiniteTestsAndExtensions/README.md) — Four partial results on Stanley’s conjecture, uniform equilibrium in stochastic games, Kreisel’s conjecture and Besicovitch’s density problem.
+<!-- finite-tests-and-extensions:end -->
