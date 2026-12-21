@@ -12282,3 +12282,8 @@ These are informal mathematical proofs.
 <!-- sharpsegredefiningdegree:start -->
 - [Sharp defining degree of three-factor Segre secants](SharpSegreDefiningDegree/README.md) — A quadratic exponent in the rank threshold, explicit exterior points, local generator bounds and a multiplicity comparison near rectangular weights.
 <!-- sharpsegredefiningdegree:end -->
+
+
+<!-- fewsliceequations:start -->
+- [Defining equations in four and five matrix slices](FewSliceEquations/README.md) — Sharp quadratic degree exponent with five slices in every characteristic, affine scheme universality and superpolynomial degree with four slices.
+<!-- fewsliceequations:end -->
