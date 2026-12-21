@@ -12193,6 +12193,8 @@ The [channel proof addendum](UniversalEngineTransfers/comparison-addendum.md) su
 [One connected observation](UniversalEngineTransfers/single-observation.md) gives [logarithmic degree reconstruction](UniversalEngineTransfers/logarithmic-degree.md), with a [coloring bound](UniversalEngineTransfers/BoundedDegree.md), [logarithmic girth counting](UniversalEngineTransfers/logarithmic-girth.md), [shared catalysts](UniversalEngineTransfers/SharedCatalysts.md) and [planar rules](UniversalEngineTransfers/Planar.md).
 
 [Arithmetic plane spectra](UniversalEngineTransfers/ArithmeticPlaneSpectrum.md), [field degree costs](UniversalEngineTransfers/PlaneDegreeCosts.md) and [intrinsic incidence](UniversalEngineTransfers/IntrinsicIncidence.md) on smooth cubics. [Local coloring](UniversalEngineTransfers/LocalColoring.md) suffices for reconstruction. [Near-optimal entropy tradeoffs](UniversalEngineTransfers/EntropyTradeoff.md) have matching power bounds.
+
+[Three occurrences](UniversalEngineTransfers/Cubic.md), [precision](UniversalEngineTransfers/Precision.md), [Boolean logic at ties](UniversalEngineTransfers/Ties.md) and [three named planes on one smooth cubic](UniversalEngineTransfers/OneCubicProjectiveLogic.md).
 <!-- universal-engine-transfers:end -->
 
 
