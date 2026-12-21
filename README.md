@@ -12145,6 +12145,8 @@ The [channel proof addendum](UniversalEngineTransfers/comparison-addendum.md) su
 [Completion and infinite trees](UniversalEngineTransfers/AllFinite.md) separate finite, continuous and uniformly continuous solvability on one sparse countable matrix. [Bounded sequences](UniversalEngineTransfers/Uniform.md) characterize Lipschitz representatives for a separate family of marked spheres.
 
 [Four-port cost intervals](UniversalEngineTransfers/Intervals.md) lift a set union to graphical condensation. The proof recovers exact attainable costs by rational approximation with a coefficient gap.
+
+[Three smooth quadrics](UniversalEngineTransfers/ThreeQuadrics.md) realize arbitrary projective schemes among their largest common planes. [Every pencil](UniversalEngineTransfers/PairwisePencils.md) can stay equivalent while [one plane count](UniversalEngineTransfers/CountThreeQuadrics.md) recovers finite-field solution counts. [Balanced planes](UniversalEngineTransfers/BalancedCubicPlanes.md) give an affine chart with smooth auxiliary parameters.
 <!-- universal-engine-transfers:end -->
 
 
