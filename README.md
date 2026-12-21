@@ -12317,3 +12317,8 @@ These are informal mathematical proofs.
 <!-- graph-cubic-cost-evasiveness:start -->
 - [Graph-cubic multiplication cost and adjacency evasiveness](GraphCubicCostEvasiveness/Proof.md), with the [tenth fixed threshold](GraphCubicCostEvasiveness/Threshold10.md), [fifth](GraphCubicCostEvasiveness/Deficit5.md) and [sixth](GraphCubicCostEvasiveness/Deficit6.md) deficits, and [apolar-profile hardness](GraphCubicCostEvasiveness/FixedHilbertHardness.md). Informal proofs give $M(F_G)=|E|+τ(G)$ and evasiveness at every nontrivial order for fixed thresholds $k≤10$ and deficits $j≤6$; cost approximation has a constant hardness gap among cubic graphs sharing an order-dependent Hilbert vector. Not Lean formalized.
 <!-- graph-cubic-cost-evasiveness:end -->
+
+
+<!-- generic-lefschetz-range:start -->
+- [Generic Lefschetz range](GenericLefschetzRange/Lefschetz.md), [finite-field sampling](GenericLefschetzRange/FiniteField.md), and [critical generators in characteristic $0$ or $p>2d$](GenericLefschetzRange/CriticalLargeCharacteristic.md). Informal sufficient proofs give the characteristic-uniform range through $2d-n+1$ and, for fixed $n\ge5$ and large $d$, the critical $2^{n-1}$-generator case when $p>2d$. Fixed small characteristic at the critical count remains open. Not Lean formalized.
+<!-- generic-lefschetz-range:end -->
