@@ -12307,3 +12307,8 @@ These are informal mathematical proofs.
 <!-- explicitfiveslices:start -->
 - [Explicit integral five-slice exterior tensors](ExplicitFiveSlices/README.md) — A polynomial-bit witness requiring exponential separating degree with quadratic exponent in matrix side.
 <!-- explicitfiveslices:end -->
+
+
+<!-- cubic-maximal-spaces:start -->
+- [Maximal linear spaces on sparse zero-one cubics over every field](CubicMaximalSpaces/CubicMaximalSpacesBinary.md), with [Hamming incidence](CubicMaximalSpaces/CubicIncidenceFallout.md) and a [smooth affine cubic corollary](CubicMaximalSpaces/SmoothAffineCubicCorollary.md). Self-contained informal proofs encode hypergraph 2-colorings in a split finite étale Fano scheme, yielding NP-hard existence and #P-complete counts even on a smooth affine cubic isomorphic to affine space. Not Lean formalized.
+<!-- cubic-maximal-spaces:end -->
