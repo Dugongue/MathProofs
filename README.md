@@ -12262,3 +12262,8 @@ These are informal mathematical proofs.
 <!-- criticalcarpetdimension:start -->
 - [Computable Hausdorff dimension with undecidable equality](CriticalCarpetDimension/README.md) — A single rational planar family permits arbitrary additive accuracy while equality to two is undecidable.
 <!-- criticalcarpetdimension:end -->
+
+
+<!-- paddedmultiplicitycomparison:start -->
+- [Multiplicity comparison for the determinant and padded forms](PaddedMultiplicityComparison/README.md) — Full multiplicities at polynomial padding in all coefficient degrees, with a separate quartic bound for occurrence.
+<!-- paddedmultiplicitycomparison:end -->
