@@ -12149,6 +12149,8 @@ The [channel proof addendum](UniversalEngineTransfers/comparison-addendum.md) su
 [Three smooth quadrics](UniversalEngineTransfers/ThreeQuadrics.md) realize arbitrary projective schemes among their largest common planes. [Every pencil](UniversalEngineTransfers/PairwisePencils.md) can stay equivalent while [one plane count](UniversalEngineTransfers/CountThreeQuadrics.md) recovers finite-field solution counts. [Balanced planes](UniversalEngineTransfers/BalancedCubicPlanes.md) give an affine chart with smooth auxiliary parameters.
 
 [Exterior powers](UniversalEngineTransfers/Exterior.md) extend the equivalence to arbitrary observation dimensions. All lists of at most $n-1$ combinations agree up to simultaneous coordinate changes, while the $n+1$ quadrics recover the full invariant subspace scheme.
+
+[One-prime extensions](UniversalEngineTransfers/Prime.md) transfer tree survival to integral functionals. [Transfinite depth](UniversalEngineTransfers/Depth.md) is preserved on [actual finite submatrices](UniversalEngineTransfers/DepthMatrices.md) in every sphere dimension at least one.
 <!-- universal-engine-transfers:end -->
 
 
