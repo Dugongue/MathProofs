@@ -12252,3 +12252,8 @@ These are informal mathematical proofs.
 <!-- simultaneouspatternavoidance:start -->
 - [Simultaneous avoidance in Erdős similarity](SimultaneousPatternAvoidance/README.md) — One compact set excludes every geometric ratio with prescribed errors. A density argument treats sparse patterns.
 <!-- simultaneouspatternavoidance:end -->
+
+
+<!-- diagonalentropyanddimension:start -->
+- [Dimension of diagonal self-affine measures with exact overlaps](DiagonalEntropyAndDimension/README.md) — A coordinate entropy formula with varying linear parts and distinct mean exponents, and effective bounds for planar attractors.
+<!-- diagonalentropyanddimension:end -->
