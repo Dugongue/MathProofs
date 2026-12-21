@@ -12212,3 +12212,8 @@ Mathematical proofs on [information moments and catalysts](UniversalEngineTransf
 
 These are informal mathematical proofs.
 <!-- four-proofs-tensors-topology:end -->
+
+
+<!-- catalytic-restriction-hardness:start -->
+- [Exact catalytic tensor restriction is NP-hard](CatalyticRestrictionHardness/README.md) — Binary inputs resisting arbitrary catalysts at every power, degeneration at each prescribed budget, positive probability tables, undecidable network rates and quartic rank loci.
+<!-- catalytic-restriction-hardness:end -->

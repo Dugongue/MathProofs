@@ -1,0 +1,16 @@
+# Exact catalytic tensor restriction is NP-hard
+
+For fully specified binary tensors, deciding whether some nonzero finite auxiliary tensor permits an exact transformation and is returned unchanged is NP-hard. The affirmative instances need no auxiliary. On the negative instances **no positive grouped power works with any finite catalyst**. The transformation target has just two third-leg coordinates. Even the entire sequence of ordinary and border ranks of all powers is identical on the two sides.
+
+The proof uses a graph whose edge differences have to land on coordinate axes. An arbitrary catalyst might distribute the edges over many unrelated parts of a matrix representation. But its largest indecomposable summands cannot split. In a negative instance each such summand must put a large set of edges on the same axis. Reusing the same catalyst forces $m^k$ items into at most $M(m-1)^k$ slots, where $M$ is fixed before choosing $k$. This is impossible. The proof permits the initial catalyst to be arbitrarily large.
+
+## Results and dependencies
+
+* [Unrestricted exact restriction](Catalyst.md) gives the proof, including a sparse binary version. The inputs encode the known hardness of NAC-coloring. The obstruction to unrestricted catalysts is proved here using Krull–Schmidt and powers.
+* [Degeneration of flagged matrices](Asymptotic.md) replaces an arbitrary catalyst in a limiting conversion at equal total matrix size by an exact packing certificate of no greater cost. The proof uses semistability and the separated moduli space of quiver representations. Restriction and degeneration are strongly NP-complete in this class at **each prescribed positive catalyst budget**. The unbounded packing criterion does not give a decision bound.
+* [Positive probability tables](Distributions.md) proves the unrestricted hardness even when every pair of coordinates is uniform and independent. It also transfers existing border-rank gaps to algebraic latent class models. The succinct asymptotic-rank application retains the hypotheses of the graph-tensor result. No unconditional hardness for approximating the asymptotic rank of dense tensors follows.
+* [GHZ extraction](Undecidable.md) gives an undecidable zero-versus-full rate problem for one fixed square tensor network with a variable boundary word. In an operational version all finite outputs have the same rank data in both cases. The size parameter grows the square. Powers of one fixed tensor are a different problem.
+* [Quartic rank loci](Gorenstein.md) identifies a single catalecticant chart with Frobenius laws, proves recovery in families and equates smoothability with two minimum border-rank decisions there. The transfer of arbitrary singularities to quartics relies on a proposed Gorenstein Hilbert scheme theorem. NP-hardness of Gorenstein smoothability is not asserted.
+* [Exact affine copies](Similarity.md) gives full-dimensional sets of dilations for a doubly exponential pattern under specified adaptive deletion hypotheses. General positive-measure sets remain outside this argument. Compare [Kulkarni and Mora Cuéllar on exceptional parameters](https://arxiv.org/abs/2611.15734).
+
+These are informal mathematical manuscripts for review. The references identify antecedents and external inputs. No priority claim is made.
