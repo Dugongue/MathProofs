@@ -12332,3 +12332,8 @@ These are informal mathematical proofs.
 <!-- universal-reserve-representation:start -->
 - [Common finite reserves for priced observations](UniversalReserveRepresentation/README.md). One integral reserve serves all monotone tests passing scalar prices on a finite cost alphabet. Includes tensor substitutions, polynomial ideals, dimension-sensitive complexity bounds and sharp state costs. Informal proofs.
 <!-- universal-reserve-representation:end -->
+
+
+<!-- classification-thresholds:start -->
+- [When can families of problems be classified automatically?](ClassificationThresholds/README.md) Exact thresholds for stack schedules, hidden parses and polynomial observations, sharp interaction bounds, and iterated classification on resource grids. Informal proofs.
+<!-- classification-thresholds:end -->
