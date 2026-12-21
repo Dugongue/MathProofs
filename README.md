@@ -12141,6 +12141,8 @@ Hand proofs of reductions and their limits. [Constraint energy](UniversalEngineT
 The [channel proof addendum](UniversalEngineTransfers/comparison-addendum.md) supplies independent proofs for the three earlier uses of the join identity. [Uniform edge responses](UniversalEngineTransfers/uniform-edge-losses.md) are proved on the join-respecting spectrum and conditional on the full spectrum. [Characteristic two](UniversalEngineTransfers/CountingPlanesCharacteristicTwo.md) completes the finite-field counting reduction.
 
 [Matching exchanges](UniversalEngineTransfers/NormalMatchings.md) reduce sign corrections to minimum-weight representatives, and [minimal responses](UniversalEngineTransfers/minimal-response.md) specify unconditional channel comparisons. A [single count](UniversalEngineTransfers/SingleRectangleCount.md) suffices for finite-field solutions, even with [locality](UniversalEngineTransfers/OneLocalTensor.md) or [standard grading](UniversalEngineTransfers/StandardCubicCount.md).
+
+[Completion and infinite trees](UniversalEngineTransfers/AllFinite.md) separate finite, continuous and uniformly continuous solvability on one sparse countable matrix. [Bounded sequences](UniversalEngineTransfers/Uniform.md) characterize Lipschitz representatives for a separate family of marked spheres.
 <!-- universal-engine-transfers:end -->
 
 
