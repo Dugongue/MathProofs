@@ -12232,3 +12232,8 @@ These are informal mathematical proofs.
 <!-- cubicminimizationlaws:start -->
 - [Exact minimization laws for single cubic polynomials](CubicMinimizationLaws/README.md) — Vertex covers as multiplication costs, unsatisfied clauses as determinant costs, and a conditional number-field undecidability application.
 <!-- cubicminimizationlaws:end -->
+
+
+<!-- affinefractaldecisions:start -->
+- [Undecidability for ordinary self-affine sets](AffineFractalDecisions/README.md) — Interior, Hausdorff dimension, connectedness and separation for rational affine contractions.
+<!-- affinefractaldecisions:end -->
