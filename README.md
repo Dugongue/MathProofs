@@ -12384,3 +12384,8 @@ These are informal mathematical proofs.
 <!-- tensor-certificate-circuits:start -->
 - [Circuit lower bounds for tensor certificates](TensorCertificateCircuits/README.md) Quadratic multiplication bounds with unrestricted sharing, component certificates and exterior points. Informal proofs.
 <!-- tensor-certificate-circuits:end -->
+
+
+<!-- tensor-slice-circuit-bounds:start -->
+- [Universal slice bound for nonlinear tensor rank refutations](TensorSliceCircuitBounds/README.md) Residual directions modulo list directions at every infeasible rank threshold. Informal proofs.
+<!-- tensor-slice-circuit-bounds:end -->
