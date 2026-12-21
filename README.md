@@ -12179,6 +12179,8 @@ The [channel proof addendum](UniversalEngineTransfers/comparison-addendum.md) su
 [Simultaneous rounding](UniversalEngineTransfers/Endpoint.md) has a finite criterion including equality. [Three letters](UniversalEngineTransfers/Complexity.md) suffice for real feasibility, [binary sites](UniversalEngineTransfers/BinarySites.md) admit quadratic certificates and [tuple avoidance](UniversalEngineTransfers/EntropyRounding.md) admits entropy duality.
 
 [Spaces of rounding rules](UniversalEngineTransfers/RuleSpaces.md) realize compact semialgebraic sets with arbitrarily small metric distortion after scaling. The designated input rules recover distances exactly.
+
+[Weighted walks](UniversalEngineTransfers/Walks.md) and [hypergraph quotients](UniversalEngineTransfers/Hypergraphs.md) recover rounding thresholds. [Witness size and girth](UniversalEngineTransfers/GirthSize.md) have matching exponential orders for one fixed system.
 <!-- universal-engine-transfers:end -->
 
 
