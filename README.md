@@ -12177,6 +12177,8 @@ The [channel proof addendum](UniversalEngineTransfers/comparison-addendum.md) su
 [Favorite matchings](UniversalEngineTransfers/FavoriteCohorts.md) give complete EFX with $h$ omitted agents when each remaining bundle has at least $h-1$ maximizers after normalization.
 
 [Simultaneous rounding](UniversalEngineTransfers/Endpoint.md) has a finite criterion including equality. [Three letters](UniversalEngineTransfers/Complexity.md) suffice for real feasibility, [binary sites](UniversalEngineTransfers/BinarySites.md) admit quadratic certificates and [tuple avoidance](UniversalEngineTransfers/EntropyRounding.md) admits entropy duality.
+
+[Spaces of rounding rules](UniversalEngineTransfers/RuleSpaces.md) realize compact semialgebraic sets with arbitrarily small metric distortion after scaling. The designated input rules recover distances exactly.
 <!-- universal-engine-transfers:end -->
 
 
