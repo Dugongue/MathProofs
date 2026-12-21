@@ -12181,6 +12181,8 @@ The [channel proof addendum](UniversalEngineTransfers/comparison-addendum.md) su
 [Spaces of rounding rules](UniversalEngineTransfers/RuleSpaces.md) realize compact semialgebraic sets with arbitrarily small metric distortion after scaling. The designated input rules recover distances exactly.
 
 [Weighted walks](UniversalEngineTransfers/Walks.md) and [hypergraph quotients](UniversalEngineTransfers/Hypergraphs.md) recover rounding thresholds. [Witness size and girth](UniversalEngineTransfers/GirthSize.md) have matching exponential orders for one fixed system.
+
+[Markov entropy](UniversalEngineTransfers/Markov.md) gives the leading witness cost. [Reciprocal evaluations](UniversalEngineTransfers/reciprocal-cube.md) provide independent countably many spectral coordinates. Counts on [connected](UniversalEngineTransfers/counting-reconstruction.md) or [regular](UniversalEngineTransfers/regular-counts.md) auxiliary graphs recover channel isomorphism.
 <!-- universal-engine-transfers:end -->
 
 
