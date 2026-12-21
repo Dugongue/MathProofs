@@ -12129,6 +12129,8 @@ Hand proofs of reductions and their limits. [Constraint energy](UniversalEngineT
 [Degree spectra](UniversalEngineTransfers/Spectra.md) classify integer observations of marked matrix sublevels by sphere dimension. [Fractional packing](UniversalEngineTransfers/packing-cost.md) prices simultaneous tests, and [semidefinite bounds](UniversalEngineTransfers/sparse-semidefinite.md) survive sparse approximation alongside code sizes.
 
 [Envy trees](UniversalEngineTransfers/EFXStars.md) reduce a sufficient local progress principle for additive EFX at fixed excess to finitely many populations with star-shaped comparisons. Unrestricted additive EFX remains open here.
+
+[Smoothable tests](UniversalEngineTransfers/SmoothableProbes.md) recover cube-zero local algebras. [Map spaces](UniversalEngineTransfers/SmoothableMapSchemes.md) and [optimal tensor subspaces](UniversalEngineTransfers/OptimalTensorPlanes.md) realize arbitrary affine schemes up to a smooth factor on an open set.
 <!-- universal-engine-transfers:end -->
 
 
