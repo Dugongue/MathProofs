@@ -12091,3 +12091,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- two-infinite-summands:start -->
 - [The Erdős similarity problem for two infinite summands](TwoInfiniteSummands/README.md) — For any two infinite subsets of the real line, a compact subset of the unit interval of arbitrarily large measure avoids all translates of their sum under independent nonzero dilations.
 <!-- two-infinite-summands:end -->
+
+
+<!-- polynomial-sum-avoidance:start -->
+- [Avoiding polynomial images of sums of infinite sets](PolynomialSumAvoidance/README.md) — For degree at most $d$, one compact subset of the unit interval of arbitrarily large measure avoids all nonconstant polynomial images of the weighted sum of $d+1$ prescribed infinite real sets, simultaneously for all nonzero weights.
+<!-- polynomial-sum-avoidance:end -->
