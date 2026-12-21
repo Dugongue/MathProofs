@@ -12150,3 +12150,8 @@ Mathematical proofs on [information moments and catalysts](UniversalEngineTransf
 <!-- erdos-infinite-compatibility:start -->
 - [Infinite compatibility in the Erdős similarity problem](ErdosInfiniteCompatibility/README.md) — Simultaneous recurrence, ordered shifts, conditional digit tests and exact capacity bounds for random interval deletions. These results cover restricted models and leave the general conjecture open.
 <!-- erdos-infinite-compatibility:end -->
+
+
+<!-- projective-graded-injectivity:start -->
+- [A logarithmic obstruction to characteristic-uniform graded injectivity](ProjectiveGradedInjectivity/README.md) — A Moore determinant answers the uniformity question in §11 of Jafari’s Hexagon 2612.04439v1 in the negative. Further results give a complete-intersection criterion and sharp evaluation ranks for projective forms. The separate prime-field question is untouched.
+<!-- projective-graded-injectivity:end -->
