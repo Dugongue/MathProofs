@@ -12227,3 +12227,8 @@ These are informal mathematical proofs.
 <!-- determinantandmatrixmultiplicationclosures:start -->
 - [NP-hard membership in the determinant and matrix multiplication orbit closures](DeterminantAndMatrixMultiplicationClosures/README.md) — Includes fixed-degree border determinantal complexity and the exact and border complexity of tensor networks on every fixed graph.
 <!-- determinantandmatrixmultiplicationclosures:end -->
+
+
+<!-- cubicminimizationlaws:start -->
+- [Exact minimization laws for single cubic polynomials](CubicMinimizationLaws/README.md) — Vertex covers as multiplication costs, unsatisfied clauses as determinant costs, and a conditional number-field undecidability application.
+<!-- cubicminimizationlaws:end -->
