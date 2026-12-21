@@ -12133,6 +12133,8 @@ Hand proofs of reductions and their limits. [Constraint energy](UniversalEngineT
 [Smoothable tests](UniversalEngineTransfers/SmoothableProbes.md) recover cube-zero local algebras. [Map spaces](UniversalEngineTransfers/SmoothableMapSchemes.md) and [optimal tensor subspaces](UniversalEngineTransfers/OptimalTensorPlanes.md) realize arbitrary affine schemes up to a smooth factor on an open set.
 
 [Retraction classes](UniversalEngineTransfers/Classes.md) preserve individual integer solutions and [diagrams](UniversalEngineTransfers/Diagrams.md) preserve their restriction maps. [Recovery](UniversalEngineTransfers/Recovery.md) and [degree costs](UniversalEngineTransfers/Cost.md) quantify distortion, while [filtered spectra](UniversalEngineTransfers/Filtered.md) characterize all possible degree sets as the cost limit varies.
+
+[Infinite towers](UniversalEngineTransfers/Towers.md) preserve compatible solution spaces. [Short codes](UniversalEngineTransfers/short-codes.md) and [single-edge changes](UniversalEngineTransfers/hidden-edge.md) show what bounded channel observations can miss even when every optimal observed code agrees.
 <!-- universal-engine-transfers:end -->
 
 
