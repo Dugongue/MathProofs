@@ -12272,3 +12272,8 @@ These are informal mathematical proofs.
 <!-- poweringanddeterminantmultiplicities:start -->
 - [Multiplicity domination for determinant, powering and sums of powers](PoweringAndDeterminantMultiplicities/README.md) — All-degree orbit-closure comparisons for padded and unpadded forms, with a Hilbert function criterion for families.
 <!-- poweringanddeterminantmultiplicities:end -->
+
+
+<!-- orbitandsecantequations:start -->
+- [Degree, generator count and arithmetic complexity of orbit and secant equations](OrbitAndSecantEquations/README.md) — Exponential degree at exterior points, many independent hard ideal generators and exact arithmetic sections for determinant, matrix multiplication, cyclic networks and Segre secants.
+<!-- orbitandsecantequations:end -->
