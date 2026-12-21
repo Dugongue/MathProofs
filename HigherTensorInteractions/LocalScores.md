@@ -1,0 +1,56 @@
+# Bounded discrepancy for higher-order local tests
+
+For each fixed integer $d\ge2$ there is a deterministic $O(n^d)$-space language $A$ complete for PSPACE under two parallel queries combined by parity, with the following guarantee.
+
+Write answers in signs. For any fixed uniform $o(n^d)$-space test, sum local functions of the length-$n$ signs. Each function is integer valued of bounded magnitude, reads at most a constant number of distinct strings, and each string occurs in at most a constant number of functions. The test specifies these functions and their tables without access to the answers. Index them by a word of length $n$ and a slot from a fixed finite set, allowing empty slots. Then
+$$
+ \left|\text{score on }A-\mathbb E[\text{score on independent signs}]\right|=O_{\rm test}(1)
+$$
+**provided no local function reads two strings with the same tail after the first bit**. In general replace the expectation by that for independent random orientations of pairs with prescribed pair products, as specified below. The bound is additive at each length. It is independent of the number of terms.
+
+In particular, on any bounded-incidence system of distinct-tail parity predictions the number correct minus the number wrong stays bounded in absolute value. This permits arbitrary bounded arity and abstention. It gives no control on a star of predictions that all use the same auxiliary word.
+
+## 1. A finite signing lemma
+
+Consider an ordered finite sequence of rows on a common finite vertex set. A row is a sum of signed square-free monomials in vertex signs, each of positive degree. Allow repetitions. Suppose row $i$ has degree and maximum vertex incidence at most $i$ (insert empty rows to increase indices as needed). There is a signing making the absolute sum in row $i$ at most a constant depending only on $i$, independently of the number of vertices or subsequent rows.
+
+Here is an ordered recursive procedure. At the stage for row $j$ in a recursive call, the remaining rows have monomials on the current vertices. Each vertex represents at most $2^{j-1}$ original vertices, tied by sign changes, so its incidence in row $i$ is at most $2^{j-1}i$. Degrees never increase. Color the conflict graph for row $j$, joining vertices in the same monomial, with a number of colors bounded in terms of $j$ only. Use the local procedure in Section 2. Process its classes in order.
+
+Assign each monomial of **every** remaining row to the last class it meets. On reaching a class, signs of earlier classes are fixed, so replace their factors in its assigned monomials by those signs. All assigned row-$j$ terms are now linear. Group vertices in the class by their integer coefficient in that row, including coefficient zero. There are at most $2^j j+1$ groups. Within each group pair consecutive choices by the rule below, giving the two members opposite signs from one fresh variable. Set an unmatched last vertex to $+1$. The contribution to row $j$ is exactly the bounded sum of unmatched coefficients.
+
+For later rows, avoid pairing vertices occurring together. Specifically take the first remaining vertex and choose a partner avoiding conflicts through the longest possible prefix of the later rows, breaking ties by original order. For any $i>j$ the conflict degree through row $i$ is at most $2^j i^3$. While more than $2^j i^3+1$ vertices remain in a group a partner avoiding conflicts through $i$ exists. Thus only a bounded number depending on $i$ of pair choices or unmatched vertices per group may affect this guarantee.
+
+Substitute the pair variables in later rows of the class, reduce squares to one, and set aside resulting constant terms. Every new constant in row $i$ either touched an unmatched vertex or had two members of a conflicting pair. By the incidence bound their total absolute contribution is bounded solely in terms of $i$ per group. Recursively solve rows $j+1$ onward on this class's new variables before moving to the next class. When no rows remain use arbitrary signs. Nothing here obliges a later class to change an earlier sign.
+
+For fixed row $i$, the number of recursive calls at depths up to $i$ is bounded by the product of the preceding color counts, independent of later rows. The preceding constant losses and unmatched contributions are therefore bounded solely in terms of $i$. This proves the lemma.
+
+## 2. Computing the signing with small workspace
+
+Use $2^{n-1}$ initial vertices and install only the first
+$R=\lfloor\log_2\log_2\log_2(n+16)\rfloor$ rows, or zero for small lengths. The exact slow rate matters only for the workspace estimate. An original row can be accessed one potential term at a time by an interpreter using $O(n^d)$ shared scratch. We detail why recursion does not require a stack of such interpreters.
+
+Use distinct fixed-width $n$-bit vertex names, retaining the name of the first member for each pair. Starting with names as a proper coloring, for each vertex list the first differing bit position against each neighbor together with its own bit there. Sort the distinct pairs and pad to the degree bound $\Delta$ using a reserved symbol. Adjacent vertices have different lists since at their first difference each lists its own bit and cannot list the opposite bit there. Thus a color of length $b$ shrinks to at most $\max(1,\Delta)(\lceil\log_2(b+2)\rceil+1)$ bits. With a sufficiently large absolute constant $C$, this halves $b$ whenever $b>C(\Delta+1)^2$. Stop at that threshold using the prescribed degree bound for the current row alone. This gives $2^{2^{O(j)}}$ colors at stage $j$, in $O(\log(n+2))$ rounds. Isolated graphs may use a single color.
+
+The pairing rule can be streamed. Keep a queue of the first $2^jR^3+2$ remaining vertices in a coefficient group, or all of them if fewer. A full queue contains a partner avoiding every conflict, and with a shorter queue one sees every available choice. Scan rows to test conflicts. After a pair is removed replenish the queue in order.
+
+Each call can enumerate its current vertices by scanning original names and replaying the ancestor pair choices. To read an inherited monomial, scan its original index and replay its successive class assignments and substitutions. Membership, neighbors, coefficients and partner lookups use repeated scans without storing the whole row. In particular a coefficient uses only the already fixed classes and the parent rows, never the final signs of its own class.
+
+For an explicit bound on nesting, regard the scans as requests for entries of successive tables, with the tables recomputed rather than stored. At a node first define all coloring rounds from the inherited data. Then in class order define the coefficient and conflict tables, pairing, child data, child solution and recovered signs. Pairing streams from fixed preceding tables and uses no recursive lookup of its own output. Each scan uses a constant number of nested loops or streaming passes over preceding tables. Thus the dependency depth is bounded by the number of nodes times $O(\log(n+2)+R+1)$ table layers per node, up to a factor $2^{O(R)}$ for sequential substitutions. Even the looser bound $(2^{2^{O(R)}}\log(n+2))^{O(R)}=n^{o(1)}$ suffices. Each suspended frame uses $O(n2^{O(R)})$ bits for names, terms, queues and counters. This costs $n^{1+o(1)}$ space besides the shared bottom-level row interpreter. Only original row requests invoke that interpreter. This explains the condition $d\ge2$.
+
+## 3. Uniform rows and completeness
+
+Use a fixed linear-space complete source $U$ for PSPACE under logspace polynomial padding, for example acceptance with a unary work cap. Require
+$$
+ A(0z)=\eta_z,\qquad A(1z)=U(z)\eta_z
+$$
+in signs. The unknowns $\eta_z$ are the vertices. Any local test table can be expanded in Walsh characters by summing its values times the corresponding characters over its Boolean cube and dividing by its size. Clear the fixed denominator using the maximum arity. Replace paired signs by the expressions above and cancel squares. The constant part is exactly the expectation for independent fair orientations, after accounting for the denominator. If each term sees distinct tails this equals its expectation under fully independent signs. The remaining terms have signs as coefficients after repeating a term according to its bounded integer multiplicity. The incidence and arity increase by bounded factors only.
+
+Enumerate all row descriptions with fixed slot counts, allowing repeated descriptions at arbitrarily large indices. One can use binary indices encoding a program and its slot count in unary with arbitrary padding. Cap the interpreter at $n^d$ work cells in a fixed binary model and time out by counting configurations, with bounded output length for a single term. Ignore malformed or oversized terms. For row $i$ discard terms touching any vertex of incidence greater than $i$ among the valid proposals, checked by rescanning. Reject terms of degree outside $1,\ldots,i$. These operations need only a constant number of work buffers, since the incidence scan refers to proposals before filtering. Every fixed eligible test eventually has a faithful row at a sufficiently large fixed index. Indeed the Walsh expansion, even with pair products, uses $o(n^d)$ space for that test, and both its degree and its incidence have fixed bounds. Its index is eventually at most $R$.
+
+Evaluate the signing using Sections 1 and 2. This defines $A$ in $O(n^d)$ space. The two-query reduction is immediate from the pair product. The finite lemma proves the discrepancy claim. One may additionally change one orientation per length to meet the unadvised soundness requirements of [the sparse test construction](../JointStructuralCosts/Sparse.md), since a fixed row changes by at most twice its incidence. Explicitly, give each capped ordinary predictor infinitely many indices. At length $n$ take the first as yet unserved index at most $n$ answering somewhere and force an error at its first answer, then retire it. Replaying previous lengths with a retirement bitmap uses $O(n^d)$ bits. Every copy of a predictor answering infinitely often is eventually served since each earlier index can win only once. This gives infinitely many errors for that predictor.
+
+## 4. A sufficient separation criterion
+
+For time exponent $k$ define $\zeta(k)$ as the infimum of rational $a\ge1$ for which every deterministic $O(n^k)$-time language admits either a uniform $O(n^a)$-space partial predictor answering infinitely often with finitely many errors, or a uniform test of the same space with distinct tails per term and unbounded absolute deviation from its independent-sign expectation. Keep fixed arity, incidence and magnitude bounds per test. The second test can compare joint answers without predicting a single answer correctly.
+
+If unary bounded-space acceptance were in time $O(n^c)$ for fixed rational $c\ge1$, put $d=\lfloor k/c\rfloor$ for large $k$. The witness above would belong to time $O(n^{dc})$ by supplying the fixed program and unary bound. Neither option succeeds at any $a<d$, so $\zeta(k)\ge\lfloor k/c\rfloor$. Therefore $\liminf_{k\to\infty}\zeta(k)/k=0$ suffices for P different from PSPACE. The existence of these simulations is open here.

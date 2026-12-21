@@ -12409,3 +12409,8 @@ These are informal mathematical proofs.
 - [Quantum memory](PortfolioExtensions/Memory.md). Stationary support ranks determine the sharp observation length, even for binary instruments with reset channels.
 - [Random graphs](PortfolioExtensions/Patterns.md). A Poisson limit governs failures of neighborhood coverage under a fixed budget of edge flips.
 <!-- portfolio-extensions-four-proofs:end -->
+
+
+<!-- higher-tensor-interactions:start -->
+- [Higher derivatives and tensor projections](HigherTensorInteractions/README.md) Format-independent multiplication bounds for secant equations and nonlinear certificates, higher partials and local prediction. Informal proofs.
+<!-- higher-tensor-interactions:end -->
