@@ -12287,3 +12287,8 @@ These are informal mathematical proofs.
 <!-- fewsliceequations:start -->
 - [Defining equations in four and five matrix slices](FewSliceEquations/README.md) — Sharp quadratic degree exponent with five slices in every characteristic, affine scheme universality and superpolynomial degree with four slices.
 <!-- fewsliceequations:end -->
+
+
+<!-- quantitativeorbitmultiplicities:start -->
+- [Quantitative bounds for full orbit multiplicities](QuantitativeOrbitMultiplicities/README.md) — Fifth-power determinant padding and eighth-power Waring and powering comparisons for individual forms in every coefficient degree.
+<!-- quantitativeorbitmultiplicities:end -->
