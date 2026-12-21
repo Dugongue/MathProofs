@@ -12155,3 +12155,8 @@ The [channel proof addendum](UniversalEngineTransfers/comparison-addendum.md) su
 <!-- erdos-similarity-hosts:start -->
 - [Erdős similarity and universal hosts for prescribed families](ErdosSimilarityHosts/README.md) — An exact criterion for compact translation hosts of arbitrarily small Hausdorff gauge measure, prescribed decay in every dimension, and full-dimensional simultaneous scale sets despite null projections. The general similarity conjecture remains unresolved.
 <!-- erdos-similarity-hosts:end -->
+
+
+<!-- erdos-translation-series:start -->
+- [Covering series for translations of arbitrary bounded patterns](ErdosTranslationSeries/README.md) — One compact set tests convergence of a weighted covering series for every bounded pattern. Fourier estimates extend the exponent range under local sparsity. Null translation measure still allows exceptional copies.
+<!-- erdos-translation-series:end -->
