@@ -12155,3 +12155,8 @@ Mathematical proofs on [information moments and catalysts](UniversalEngineTransf
 <!-- projective-graded-injectivity:start -->
 - [A logarithmic obstruction to characteristic-uniform graded injectivity](ProjectiveGradedInjectivity/README.md) — A Moore determinant answers the uniformity question in §11 of Jafari’s Hexagon 2612.04439v1 in the negative. Further results give a complete-intersection criterion and sharp evaluation ranks for projective forms. The separate prime-field question is untouched.
 <!-- projective-graded-injectivity:end -->
+
+
+<!-- erdos-conditional-observations:start -->
+- [Erdős similarity, conditional cancellation and infinite observation trees](ErdosConditionalObservations/README.md) — One law controls all polynomial tests of log scale given a labeled observation. The resulting tree criterion is equivalent to universality. Further theorems treat random holes and periodic tests. The general conjecture remains open.
+<!-- erdos-conditional-observations:end -->
