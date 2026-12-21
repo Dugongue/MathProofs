@@ -12322,3 +12322,8 @@ These are informal mathematical proofs.
 <!-- generic-lefschetz-range:start -->
 - [Generic Lefschetz range](GenericLefschetzRange/Lefschetz.md), [finite-field sampling](GenericLefschetzRange/FiniteField.md), and [critical generators in characteristic $0$ or $p>2d$](GenericLefschetzRange/CriticalLargeCharacteristic.md). Informal sufficient proofs give the characteristic-uniform range through $2d-n+1$ and, for fixed $n\ge5$ and large $d$, the critical $2^{n-1}$-generator case when $p>2d$. Fixed small characteristic at the critical count remains open. Not Lean formalized.
 <!-- generic-lefschetz-range:end -->
+
+
+<!-- qubit-border-gap:start -->
+- [Square-zero qubit-cycle border gaps in every matrix size](QubitBorderGap/SquareZeroQubitCycleFamily.md), with [reduced bonds for power-of-two sizes](QubitBorderGap/SquareZeroQubitReducedBonds.md) and a [seven-term six-qubit witness at alternating bonds $(3,2)$](QubitBorderGap/SevenTermBondThreeCycle.md). Self-contained informal all-field proofs give border realizations without exact realizations. Not Lean formalized.
+<!-- qubit-border-gap:end -->
