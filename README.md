@@ -12369,3 +12369,8 @@ These are informal mathematical proofs.
 <!-- growing-query-gap:start -->
 - [Growing query gap and simultaneous lower bounds](GrowingQueryGap/README.md) A growing bounded-resource query hierarchy between PSPACE-complete languages, with local reconstruction, algebraic degree and proof reuse bounds. Informal proofs.
 <!-- growing-query-gap:end -->
+
+
+<!-- joint-structural-costs:start -->
+- [Joint structural costs and clock-free query gaps](JointStructuralCosts/README.md) Eventual hardness of every input for uniform sound tests, mixed branching and algebraic bounds, sparse simulation criteria and adaptive reductions. Informal proofs.
+<!-- joint-structural-costs:end -->
