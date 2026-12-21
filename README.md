@@ -12187,6 +12187,8 @@ The [channel proof addendum](UniversalEngineTransfers/comparison-addendum.md) su
 [The first unequal information moment](UniversalEngineTransfers/InformationMoments.md) gives the exact asymptotic catalyst loss for fixed probability vectors and a hierarchy of finite witness costs, including equal-entropy cases.
 
 [Repeated-state conversions](UniversalEngineTransfers/Staircase.md) have a staircase of optimal catalyst overlaps with Gaussian transition laws and a [separate uniform transition](UniversalEngineTransfers/UniformJump.md) computed by a weighted path.
+
+[One Boolean operation](UniversalEngineTransfers/Operation.md) suffices for compact polynomial solution spaces modulo null ties. [Optimal counts](UniversalEngineTransfers/count-dichotomy.md) and [regular tests](UniversalEngineTransfers/regular-optimal-counts.md) give exact counting reductions.
 <!-- universal-engine-transfers:end -->
 
 
