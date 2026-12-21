@@ -12209,6 +12209,8 @@ The [channel proof addendum](UniversalEngineTransfers/comparison-addendum.md) su
 [One sign on plane coordinates](UniversalEngineTransfers/SignedPlanes.md) captures field obstructions to [binary rounding](UniversalEngineTransfers/FieldTransfer.md). See also the [exact nullity threshold](UniversalEngineTransfers/exact-nullity.md), [affine intersection cost](UniversalEngineTransfers/AffineIntersectionCost.md) and [one relation for affine schemes](UniversalEngineTransfers/OneRelationAffine.md).
 
 [Simultaneous symmetries](UniversalEngineTransfers/GluingAndMarks.md) use the logarithmic outer automorphism bound.
+
+[Algebraic degree of finite obstructions](UniversalEngineTransfers/Degree.md), [minimum geometric plane count](UniversalEngineTransfers/PlaneCount.md) and [sharp edge threshold](UniversalEngineTransfers/exact-edges.md).
 <!-- universal-engine-transfers:end -->
 
 
