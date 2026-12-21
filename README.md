@@ -12349,3 +12349,8 @@ These are informal mathematical proofs.
 <!-- time-separation-oracle-grids:start -->
 - [Time separation and oracle grids](TimeSeparationAndOracleGrids/README.md) Direct proof of the classical P versus EXPTIME separation, adaptive query bounds, polynomial-space prediction and relativized equality diagrams. Informal proofs. P versus PSPACE remains open here.
 <!-- time-separation-oracle-grids:end -->
+
+
+<!-- erdos-extensions-counting-and-colouring:start -->
+- Erdős problem extensions (informal proofs). [Counting reciprocal-sum partitions at a minimum-part cutoff](ErdosExtensions/Partitions.md), [Sidon extensions in long arithmetic progressions](ErdosExtensions/Sidon.md) and [online colouring at adjacent progression lengths](ErdosExtensions/Progressions.md).
+<!-- erdos-extensions-counting-and-colouring:end -->
