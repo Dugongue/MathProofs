@@ -12143,6 +12143,8 @@ The [channel proof addendum](UniversalEngineTransfers/comparison-addendum.md) su
 [Matching exchanges](UniversalEngineTransfers/NormalMatchings.md) reduce sign corrections to minimum-weight representatives, and [minimal responses](UniversalEngineTransfers/minimal-response.md) specify unconditional channel comparisons. A [single count](UniversalEngineTransfers/SingleRectangleCount.md) suffices for finite-field solutions, even with [locality](UniversalEngineTransfers/OneLocalTensor.md) or [standard grading](UniversalEngineTransfers/StandardCubicCount.md).
 
 [Completion and infinite trees](UniversalEngineTransfers/AllFinite.md) separate finite, continuous and uniformly continuous solvability on one sparse countable matrix. [Bounded sequences](UniversalEngineTransfers/Uniform.md) characterize Lipschitz representatives for a separate family of marked spheres.
+
+[Four-port cost intervals](UniversalEngineTransfers/Intervals.md) lift a set union to graphical condensation. The proof recovers exact attainable costs by rational approximation with a coefficient gap.
 <!-- universal-engine-transfers:end -->
 
 
