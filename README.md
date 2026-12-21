@@ -12161,6 +12161,8 @@ The [channel proof addendum](UniversalEngineTransfers/comparison-addendum.md) su
 [Sparse cost matrices](UniversalEngineTransfers/Sparsity.md) give sharp column thresholds for marked sphere problems. [Two-sided bounds](UniversalEngineTransfers/TwoBounds.md) give an additional decision range. [Countable comparison](UniversalEngineTransfers/Countable.md) and [uniform recovery](UniversalEngineTransfers/SparseRecovery.md) control passage to infinite alphabets.
 
 [Sharp edge counts](UniversalEngineTransfers/sharp-edge-counts.md) realize decreasing algebraic Shannon capacity tables with the least possible number of edges in every operation and common near-optimal short codes.
+
+[Agreement and order](UniversalEngineTransfers/Agreement.md) give a linear short-code deficit even below any fixed order ratio greater than one. Both graph and complement can have linear vertex connectivity. A fractional clique bound limits the deficit fraction.
 <!-- universal-engine-transfers:end -->
 
 
