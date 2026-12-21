@@ -12215,3 +12215,8 @@ The [channel proof addendum](UniversalEngineTransfers/comparison-addendum.md) su
 
 [The first kernel moment that sees a short cycle](GraphKernelMoments/Cycles.md) gives a sharp moment threshold for graph restrictions of a bilinear map. [Recovering cycle lengths from two fields](GraphKernelMoments/Reconstruction.md) treats odd and even cycles together and recovers disjoint unions of cycles of length at least five from two rank distributions. Both are informal mathematical proofs.
 <!-- graph-kernel-moments:end -->
+
+
+<!-- erdos-infinite-compatibility:start -->
+- [Infinite compatibility in the Erdős similarity problem](ErdosInfiniteCompatibility/README.md) — Simultaneous recurrence, ordered shifts, conditional digit tests and exact capacity bounds for random interval deletions. These results cover restricted models and leave the general conjecture open.
+<!-- erdos-infinite-compatibility:end -->
