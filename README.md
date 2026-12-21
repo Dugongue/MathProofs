@@ -12061,3 +12061,8 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- quintic-rotation:start -->
 [Five-variable quintics](ComputationalUniversality/QuinticTangents.md) gives a proposed proof of the small tangent space condition in characteristic different from two by a cyclic grading and four rotation characters.
 <!-- quintic-rotation:end -->
+
+
+<!-- derivative-geometry-realization:start -->
+[Zero motion](ComputationalUniversality/DerivativeMotion.md), [gap threshold](ComputationalUniversality/DerivativeGap.md), [heights](ComputationalUniversality/DerivativeHeights.md), [polynomial limits](ComputationalUniversality/DerivativePackets.md), [braid groups](ComputationalUniversality/DerivativeBraids.md), [Gaussian heat limit](ComputationalUniversality/DerivativeHeat.md) and [zero paths](ComputationalUniversality/DerivativePaths.md). Informal arguments for review, with separate regimes for fixed and growing orders.
+<!-- derivative-geometry-realization:end -->
