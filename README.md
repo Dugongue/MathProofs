@@ -12337,3 +12337,10 @@ These are informal mathematical proofs.
 <!-- classification-thresholds:start -->
 - [When can families of problems be classified automatically?](ClassificationThresholds/README.md) Exact thresholds for stack schedules, hidden parses and polynomial observations, sharp interaction bounds, and iterated classification on resource grids. Informal proofs.
 <!-- classification-thresholds:end -->
+
+
+<!-- projector-stability-bounds:start -->
+- [Pair Cover](ProjectorStability/MUBPairCover.lean). Given an exact projector packet, up to t errors are uniquely correctable exactly when each pair of distinct bases contains more than 2 t selected entries in total. The general criterion allows arbitrary families of error supports.
+- [Moment Rounding](ProjectorStability/MUBMomentRounding.lean). For a finite nonnegative spectrum of sum 42, second moment at least 294 − e and third moment at most 2058 + d, exactly six entries are at least 7/2 if e, d ≥ 0 and 6 d + 77 e < 343.
+- [Overlap Error](ProjectorStability/MUBOverlapError.lean). For a real n × n matrix E with zero row and column sums, every entry satisfies n² Eᵢⱼ² ≤ (n − 1)² ‖E‖²_F.
+<!-- projector-stability-bounds:end -->
