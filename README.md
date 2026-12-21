@@ -12211,6 +12211,8 @@ The [channel proof addendum](UniversalEngineTransfers/comparison-addendum.md) su
 [Simultaneous symmetries](UniversalEngineTransfers/GluingAndMarks.md) use the logarithmic outer automorphism bound.
 
 [Algebraic degree of finite obstructions](UniversalEngineTransfers/Degree.md), [minimum geometric plane count](UniversalEngineTransfers/PlaneCount.md) and [sharp edge threshold](UniversalEngineTransfers/exact-edges.md).
+
+[One sparse incidence count](UniversalEngineTransfers/PlaneObservation.md) carries the exact bounded-degree graph reconstruction threshold over to a family of smooth cubics.
 <!-- universal-engine-transfers:end -->
 
 
