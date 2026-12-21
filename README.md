@@ -12389,3 +12389,8 @@ These are informal mathematical proofs.
 <!-- tensor-slice-circuit-bounds:start -->
 - [Universal slice bound for nonlinear tensor rank refutations](TensorSliceCircuitBounds/README.md) Residual directions modulo list directions at every infeasible rank threshold. Informal proofs.
 <!-- tensor-slice-circuit-bounds:end -->
+
+
+<!-- reversal-packing-stability:start -->
+- [Weighted stability for complementary rounding](ReversalPacking/ReversalPacking.lean). For a finite involution, one coordinatewise nearest rounding preserves complementary sums. After subtracting the fixed point contribution, the quadratic defect lies between half the cap and the full cap times the weighted absolute rounding error.
+<!-- reversal-packing-stability:end -->
