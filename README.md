@@ -12419,3 +12419,8 @@ These are informal mathematical proofs.
 <!-- geometric-ips-and-derivative-bits:start -->
 - [Geometric IPS and derivative bits](GeometricIPSAndDerivativeBits/README.md) Degree and circuit bounds across fields, PSPACE-complete bits of derivative dimensions and a succinct proof-degree residue. Informal proofs.
 <!-- geometric-ips-and-derivative-bits:end -->
+
+
+<!-- derivative-dimension-words:start -->
+- [Polynomial-space outputs in consecutive bits of a derivative dimension](DerivativeDimensionWords/Packing.md). One sparse form works over all fields. Related proofs cover [one middle matrix](DerivativeDimensionWords/Middle.md), [parity and characteristic dependence](DerivativeDimensionWords/Parity.md), [shifted partials](DerivativeDimensionWords/Shifted.md), [unique cactus schemes](DerivativeDimensionWords/GeoWord.md) and [geometric proof degree residues and secant equations](DerivativeDimensionWords/Residues.md).
+<!-- derivative-dimension-words:end -->
