@@ -12160,3 +12160,10 @@ The [channel proof addendum](UniversalEngineTransfers/comparison-addendum.md) su
 <!-- erdos-translation-series:start -->
 - [Covering series for translations of arbitrary bounded patterns](ErdosTranslationSeries/README.md) — One compact set tests convergence of a weighted covering series for every bounded pattern. Fourier estimates extend the exponent range under local sparsity. Null translation measure still allows exceptional copies.
 <!-- erdos-translation-series:end -->
+
+
+<!-- graph-kernel-moments:start -->
+### Kernel moments and cycle reconstruction
+
+[The first kernel moment that sees a short cycle](GraphKernelMoments/Cycles.md) gives a sharp moment threshold for graph restrictions of a bilinear map. [Recovering cycle lengths from two fields](GraphKernelMoments/Reconstruction.md) treats odd and even cycles together and recovers disjoint unions of cycles of length at least five from two rank distributions. Both are informal mathematical proofs.
+<!-- graph-kernel-moments:end -->
