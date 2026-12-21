@@ -12183,6 +12183,8 @@ The [channel proof addendum](UniversalEngineTransfers/comparison-addendum.md) su
 [Weighted walks](UniversalEngineTransfers/Walks.md) and [hypergraph quotients](UniversalEngineTransfers/Hypergraphs.md) recover rounding thresholds. [Witness size and girth](UniversalEngineTransfers/GirthSize.md) have matching exponential orders for one fixed system.
 
 [Markov entropy](UniversalEngineTransfers/Markov.md) gives the leading witness cost. [Reciprocal evaluations](UniversalEngineTransfers/reciprocal-cube.md) provide independent countably many spectral coordinates. Counts on [connected](UniversalEngineTransfers/counting-reconstruction.md) or [regular](UniversalEngineTransfers/regular-counts.md) auxiliary graphs recover channel isomorphism.
+
+[The first unequal information moment](UniversalEngineTransfers/InformationMoments.md) gives the exact asymptotic catalyst loss for fixed probability vectors and a hierarchy of finite witness costs, including equal-entropy cases.
 <!-- universal-engine-transfers:end -->
 
 
