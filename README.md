@@ -12185,3 +12185,8 @@ Mathematical proofs on [information moments and catalysts](UniversalEngineTransf
 <!-- erdos-blocks-images:start -->
 - [Simultaneous block retention and polynomial images](ErdosBlocksAndImages/README.md) — For any positive finite measurable host and any positive lacunary sequence, almost every base in the host and dilation retains asymptotically all rows within prescribed blocks growing faster than the squared logarithm of their index. Separate results give polynomial image dimensions and interior criteria for random configuration spaces. Exact infinite retention remains open.
 <!-- erdos-blocks-images:end -->
+
+
+<!-- erdos-empty-blocks:start -->
+- [Small blocks can be missed entirely](ErdosEmptyBlocks/README.md) — For any injective real pattern, blocks of bounded multiplicity satisfying the divergence test can be missed infinitely often at almost every parameter in a compact host of arbitrarily large relative measure. Exceptional parameters remain possible.
+<!-- erdos-empty-blocks:end -->
