@@ -12119,4 +12119,6 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 Hand proofs of reductions and their limits. [Constraint energy](UniversalEngineTransfers/Energy.md) gives a sharp threshold for preserving solution topology. [Binary selectors](UniversalEngineTransfers/Binary.md) realize every finite nonempty simplicial complex up to homotopy with binary constraints on at most three letters per variable and total violation below one.
 
 [Symmetric witnesses](UniversalEngineTransfers/GluingAndMarks.md) gives sharp fiber sizes for reconstruction from simultaneous fixed-point counts. [Sparse tests](UniversalEngineTransfers/sparse-transfer.md) compare finite optimization templates, and [regular auxiliaries](UniversalEngineTransfers/regular-auxiliaries.md) suffice to approximate relative fractional independence at logarithmic girth.
+
+[Simultaneous orbits](UniversalEngineTransfers/Orbits.md) converts formal independence into a joint density criterion on separable complex Banach spaces. [Cost matrices](UniversalEngineTransfers/Matrix.md) encode sublevel filtrations, [face games](UniversalEngineTransfers/Games.md) recover their topology, and [marked blocks](UniversalEngineTransfers/Marked.md) give a sharp transition for sphere retraction.
 <!-- universal-engine-transfers:end -->
