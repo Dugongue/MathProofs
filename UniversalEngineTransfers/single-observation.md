@@ -47,3 +47,30 @@ Indeed each internal site receives precisely its extension weight. At $l=1$ this
 For fixed $g$ multiply the differences of the new counts over all distinguishable pairs. An empty product is one. For positive $l$ the product is a finite linear combination of powers $\rho^l$ with nonzero bases by the spectral theorem, because sums and products preserve this form. The number of bases is bounded by a constant $b\ge1$ depending only on $H$ and the target family, independently of $g$. At $l=1$ this product is nonzero. Thus by the Vandermonde determinant at least one $l$ in $g,\ldots,g+b-1$ gives a nonzero product. That single graph distinguishes all distinguishable pairs. Indistinguishable pairs remain equal since the graph itself meets the degree bound.
 
 Its order is at most a fixed multiple of $(g+b)\exp(C_d g)$. For sufficiently large $g$, the fixed factor and polynomial factor are absorbed by $\exp(g)$, proving the logarithmic girth assertion. $\square$
+
+## Two adaptive observations for an unknown order
+
+There is no fixed finite list of simple tests whose total code counts distinguish all finite channels. For a channel of order $n$, a test on $m$ vertices gives an integer between one and $2^{mn}$. A fixed list thus has only $2^{O(n)}$ possible answer vectors, whereas there are at least $2^{\binom n2}/n!$ nonisomorphic channel graphs.
+
+In contrast **two adaptive observations suffice**, both connected and regular with arbitrarily high girth. The first may have degree four. Fix one such graph $X$, for example by the high-girth existence argument above. It contains an independent set of size at least $|V(X)|/5$ by greedy deletion. Above each of these sites take an arbitrary empty or singleton fiber and use empty fibers elsewhere. Thus the answer $R$ gives
+
+$$
+ n\le R^{5/|V(X)|}-1 .
+$$
+
+Take the finite catalogue of all channels up to this bound. Choose a degree $d\ge4$ with $2^d+d+1$ larger than the bound. By [the exact order theorem](exact-order.md) the bounded-degree observations distinguish the entire catalogue, so the compression theorem gives a single second observation distinguishing all its members. This proves the claim for the number of observations, allowing unbounded test size.
+
+## A difference of two star observations
+
+For $k\ge2$ take a $k$-partite graph with a specified partition. Add $d-1$ isolated vertices each in a fresh class, obtaining a core of $h=k+d-1$ classes. Adjoin one independent set of vertices indexed by all binary words of a specified parity on $h$ bits. Join a word to a core vertex exactly when its class bit is one. Write $G_+$ for the parity containing the all-ones word and $G_-$ for the other parity.
+
+Ordinary homomorphism counts from graphs of maximum degree at most $d$ agree for these targets. Indeed fix all sites mapped to core vertices and their images. Adjacent word sites are impossible, and each remaining word has an unused bit since $h>d$. Flipping such a bit bijects the extensions.
+
+But the total code counts for the complementary channels on the star with $d$ leaves satisfy
+
+$$
+ c_{\overline{G_+}}(K_{1,d})-c_{\overline{G_-}}(K_{1,d})
+ =d!\,\,\#\{\text{cliques using all }k\text{ original classes}\}.
+$$
+
+To verify this, a fiber is a clique in the corresponding $G$, possibly empty. Adjacent fibers must be disjoint with clique union. Fix the core parts of all fibers and the sites containing words. Each fiber contains at most one word and adjacent word sites are impossible. A word at a leaf is constrained only by the core vertices there and at the center. Their union must be a clique, so has size at most $k<h$ and leaves a free bit. If the center contains a word, its required bits come from all core parts. To cover every bit the $d-1$ isolated core vertices must each have their own site, and one remaining site must hold a colorful clique. The center cannot contain a core vertex in such a covering, since it would have to be compatible with every other core vertex present. Thus the leaves must carry precisely those $d$ groups in any order. Each such choice has exactly one extension on the plus side and none on the minus side. All other compatible prescriptions cancel by a free bit or by identical core data. This proves the formula.
