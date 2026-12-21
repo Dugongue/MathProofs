@@ -12167,6 +12167,8 @@ The [channel proof addendum](UniversalEngineTransfers/comparison-addendum.md) su
 [Independent changes of law](UniversalEngineTransfers/Independent.md) separate deterministic feasibility from continuous retraction, with an [exact rounding threshold](UniversalEngineTransfers/Rounding.md). [Smooth cubics](UniversalEngineTransfers/SmoothCubicUniversality.md) realize any nonempty projective scheme as the entire scheme of largest planes over infinite fields.
 
 [Recovering unfinished walks](UniversalEngineTransfers/Timeouts.md) strictly beats the threshold optimized over all splits and exit heights of the two-case three-block rule. [Fano plane padding](UniversalEngineTransfers/order-ratio.md) gives linearly many common neighbors and common nonneighbors for every pair at near-unit order ratio.
+
+[Complete intersection classification](UniversalEngineTransfers/MultidegreeClassification.md) determines the multidegrees realizing every nonempty projective scheme as the full scheme of largest planes over an infinite field, including [three smooth quadrics](UniversalEngineTransfers/FullSmoothThreeQuadrics.md).
 <!-- universal-engine-transfers:end -->
 
 
