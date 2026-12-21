@@ -12151,6 +12151,8 @@ The [channel proof addendum](UniversalEngineTransfers/comparison-addendum.md) su
 [Exterior powers](UniversalEngineTransfers/Exterior.md) extend the equivalence to arbitrary observation dimensions. All lists of at most $n-1$ combinations agree up to simultaneous coordinate changes, while the $n+1$ quadrics recover the full invariant subspace scheme.
 
 [One-prime extensions](UniversalEngineTransfers/Prime.md) transfer tree survival to integral functionals. [Transfinite depth](UniversalEngineTransfers/Depth.md) is preserved on [actual finite submatrices](UniversalEngineTransfers/DepthMatrices.md) in every sphere dimension at least one.
+
+[A Hilbert cube](UniversalEngineTransfers/minimal-cube.md) lies in the minimal graph spectrum with independent evaluation coordinates. [One channel edge](UniversalEngineTransfers/polynomial-edge.md) represents polynomial optimization exactly through additive Shannon capacity differences.
 <!-- universal-engine-transfers:end -->
 
 
