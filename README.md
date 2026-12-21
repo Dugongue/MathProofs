@@ -12302,3 +12302,8 @@ These are informal mathematical proofs.
 <!-- equationcomplexity:start -->
 - [Defining degree, circuit complexity and orbit multiplicities](EquationComplexity/README.md) — Guide to the proofs, stronger four-slice estimates and an explicit comparison for families of forms.
 <!-- equationcomplexity:end -->
+
+
+<!-- explicitfiveslices:start -->
+- [Explicit integral five-slice exterior tensors](ExplicitFiveSlices/README.md) — A polynomial-bit witness requiring exponential separating degree with quadratic exponent in matrix side.
+<!-- explicitfiveslices:end -->
