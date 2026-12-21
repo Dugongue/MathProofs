@@ -12344,3 +12344,8 @@ These are informal mathematical proofs.
 - [Moment Rounding](ProjectorStability/MUBMomentRounding.lean). For a finite nonnegative spectrum of sum 42, second moment at least 294 − e and third moment at most 2058 + d, exactly six entries are at least 7/2 if e, d ≥ 0 and 6 d + 77 e < 343.
 - [Overlap Error](ProjectorStability/MUBOverlapError.lean). For a real n × n matrix E with zero row and column sums, every entry satisfies n² Eᵢⱼ² ≤ (n − 1)² ‖E‖²_F.
 <!-- projector-stability-bounds:end -->
+
+
+<!-- time-separation-oracle-grids:start -->
+- [Time separation and oracle grids](TimeSeparationAndOracleGrids/README.md) Direct proof of the classical P versus EXPTIME separation, adaptive query bounds, polynomial-space prediction and relativized equality diagrams. Informal proofs. P versus PSPACE remains open here.
+<!-- time-separation-oracle-grids:end -->
