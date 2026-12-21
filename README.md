@@ -12111,3 +12111,10 @@ Four notes. (1) For every graph and every field, the bilinear rank of the edge d
 <!-- finite-grids-and-similarity:start -->
 - [Finite grids and virtual observations in the Erdős similarity problem](FiniteGridsAndSimilarity/README.md) — Six informal proofs covering approximate sum grids, simultaneous avoidance on a full-dimensional space of dilations, observation costs, gaps in translation sets and analytic images. The full conjecture remains open.
 <!-- finite-grids-and-similarity:end -->
+
+
+<!-- universal-engine-transfers:start -->
+### Universal Engine transfers
+
+Hand proofs of reductions and their limits. [Constraint energy](UniversalEngineTransfers/Energy.md) gives a sharp threshold for preserving solution topology. [Binary selectors](UniversalEngineTransfers/Binary.md) realize every finite nonempty simplicial complex up to homotopy with binary constraints on at most three letters per variable and total violation below one.
+<!-- universal-engine-transfers:end -->
