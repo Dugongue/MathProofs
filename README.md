@@ -12354,3 +12354,8 @@ These are informal mathematical proofs.
 <!-- erdos-extensions-counting-and-colouring:start -->
 - Erdős problem extensions (informal proofs). [Counting reciprocal-sum partitions at a minimum-part cutoff](ErdosExtensions/Partitions.md), [Sidon extensions in long arithmetic progressions](ErdosExtensions/Sidon.md) and [online colouring at adjacent progression lengths](ErdosExtensions/Progressions.md).
 <!-- erdos-extensions-counting-and-colouring:end -->
+
+
+<!-- adaptive-query-hierarchy:start -->
+- [Adaptive query hierarchies and compact checkpoints](AdaptiveQueryHierarchy/README.md) Exact bounded query gaps between PSPACE-complete problems under time and advice limits, trace lower bounds and relativized PH versus PP diagrams. Informal proofs.
+<!-- adaptive-query-hierarchy:end -->
