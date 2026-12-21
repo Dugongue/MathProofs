@@ -12213,6 +12213,8 @@ The [channel proof addendum](UniversalEngineTransfers/comparison-addendum.md) su
 [Algebraic degree of finite obstructions](UniversalEngineTransfers/Degree.md), [minimum geometric plane count](UniversalEngineTransfers/PlaneCount.md) and [sharp edge threshold](UniversalEngineTransfers/exact-edges.md).
 
 [One sparse incidence count](UniversalEngineTransfers/PlaneObservation.md) carries the exact bounded-degree graph reconstruction threshold over to a family of smooth cubics.
+
+[Moment crossover](UniversalEngineTransfers/Crossover.md) gives the limiting loss when several information moments approach equality together.
 <!-- universal-engine-transfers:end -->
 
 
