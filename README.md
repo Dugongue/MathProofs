@@ -12374,3 +12374,8 @@ These are informal mathematical proofs.
 <!-- joint-structural-costs:start -->
 - [Joint structural costs and clock-free query gaps](JointStructuralCosts/README.md) Eventual hardness of every input for uniform sound tests, mixed branching and algebraic bounds, sparse simulation criteria and adaptive reductions. Informal proofs.
 <!-- joint-structural-costs:end -->
+
+
+<!-- prediction-and-tensor-certificates:start -->
+- [Prediction and tensor certificates](PredictionAndTensorCertificates/README.md) Bounded prediction excess, optimal tensor paths, exponential refutation degree, mixed proof bounds and adaptive reductions. Informal proofs.
+<!-- prediction-and-tensor-certificates:end -->
