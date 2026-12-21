@@ -12127,6 +12127,8 @@ Hand proofs of reductions and their limits. [Constraint energy](UniversalEngineT
 [Adaptive decisions](UniversalEngineTransfers/Adaptive.md) gives sharp leading witness sizes through depth three. [Local tables](UniversalEngineTransfers/Local.md) approximate smooth costs, [integral marks](UniversalEngineTransfers/Path.md) classify a family of determinant equations, and [Gorenstein tests](UniversalEngineTransfers/GorensteinProbes.md) recover short local algebras over finite fields.
 
 [Degree spectra](UniversalEngineTransfers/Spectra.md) classify integer observations of marked matrix sublevels by sphere dimension. [Fractional packing](UniversalEngineTransfers/packing-cost.md) prices simultaneous tests, and [semidefinite bounds](UniversalEngineTransfers/sparse-semidefinite.md) survive sparse approximation alongside code sizes.
+
+[Envy trees](UniversalEngineTransfers/EFXStars.md) reduce a sufficient local progress principle for additive EFX at fixed excess to finitely many populations with star-shaped comparisons. Unrestricted additive EFX remains open here.
 <!-- universal-engine-transfers:end -->
 
 
