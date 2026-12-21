@@ -46,3 +46,9 @@ $$
 When $C$ is empty, $|Z_t|+|Z_{1-t}|\ge2d+2|S|$. The outside count at the two thresholds is exactly $2|S|$, so this case contributes no positive excess.
 
 In all cases the excess of the outside count over $|Z_t|+|Z_{1-t}|$ is at most $\max(0,m-2d-2)$. Integrate over $0<t<1/2$. All normalized outside weights lie in $[0,1]$. If some normalized $z_a$ exceed one the integral counts only their truncations, which only increases the estimated excess. Multiplication by $M\le1$ proves the bound. Finally a fractional clique cover of $G$ of cost $\kappa(G)$ gives a fractional clique cover of each strong power by product cliques with product weights. This bounds the code sizes from above. The pure product codes give the matching lower bound when $m\le2d+2$.
+
+## Limits of the packing test
+
+The coefficient two in this sufficient condition cannot be increased if the certificate is required to be $\kappa(G)=R$. Indeed triangle-free graphs $F$ of arbitrarily large order $m$ with $\alpha(F)=o(m)$ exist by a direct probabilistic argument. On $n$ vertices take edge probability $n^{-3/4}$. The expected number of triangles is $O(n^{3/4})$. For $k=\lceil n^{7/8}\rceil$, the expected number of independent $k$-sets is at most $\binom nk\exp(-n^{-3/4}k(k-1)/2)=o(1)$. Deleting one vertex from each triangle of a suitable realization gives the assertion with $m=n-o(n)$.
+
+Completely join such $F$ to an independent set of size $R=\lfloor(m-1)/2\rfloor$. Then $d=R-\alpha(F)$ is the exact one-use gap, $m/d\to2$, and assigning weight $1/2$ on $F$ and zero on the pure side gives $\kappa(G)\ge m/2>R$. This example makes no claim of a strict Shannon-capacity gain. It delineates the scope of the packing certificate.
