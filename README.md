@@ -12414,3 +12414,8 @@ These are informal mathematical proofs.
 <!-- higher-tensor-interactions:start -->
 - [Higher derivatives and tensor projections](HigherTensorInteractions/README.md) Format-independent multiplication bounds for secant equations and nonlinear certificates, higher partials and local prediction. Informal proofs.
 <!-- higher-tensor-interactions:end -->
+
+
+<!-- geometric-ips-and-derivative-bits:start -->
+- [Geometric IPS and derivative bits](GeometricIPSAndDerivativeBits/README.md) Degree and circuit bounds across fields, PSPACE-complete bits of derivative dimensions and a succinct proof-degree residue. Informal proofs.
+<!-- geometric-ips-and-derivative-bits:end -->
