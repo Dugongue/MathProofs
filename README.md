@@ -12681,3 +12681,11 @@ Twenty informal proofs connect [commuting subspaces and conjugacy classes](Commu
 <!-- simultaneous-tests-22:start -->
 - [Simultaneous orbit sums](SimultaneousTests/Graphs.md), [Multiple branch intersections](SimultaneousTests/Rank.md), [Determinantal schemes of derivatives](SimultaneousTests/Slices.md), [Split Laurent tails](SimultaneousTests/Tails.md), [Simultaneous template occurrence](SimultaneousTests/Families.md).
 <!-- simultaneous-tests-22:end -->
+
+
+<!-- critical-tensor-slopes:start -->
+### Critical tensor contractions and exceptional slopes in Erdős similarity
+
+- [Critical bilinear images](CriticalTensorSlopes/Proof.md). For every infinite real set, the exceptional slopes can be made null for all the stated independent Frostman inputs at the noninteger critical threshold. The proof bounds the number of resonant dyadic shells. Surviving parameter pairs meet every regular curve in zero length.
+- [Fields of tensor factors](CriticalTensorSlopes/Fields.md). For entrywise products, all proper selections of factors can generate fields of excluded slopes simultaneously. A shear matrix explains why the same extension for ordinary matrix multiplication would require unrestricted avoidance. The full conjecture remains open here.
+<!-- critical-tensor-slopes:end -->
