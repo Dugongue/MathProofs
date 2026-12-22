@@ -12543,3 +12543,10 @@ A single letter change in a squarefree term simultaneously selects integer matri
 
 - [Murphy's law for quartic Gorenstein algebras](QuarticMurphy/Proof.md). A proposed proof realizes every singularity type of finite type over the integers on the full Hilbert scheme of points at a graded local Gorenstein algebra of socle degree four. It also treats the exact-rank loci of middle quartic catalecticants. The appendix verifies the finite cubic calculations in all characteristics.
 <!-- quartic-murphy-law:end -->
+
+
+<!-- exact-observation-theorems:start -->
+- [Graph homomorphisms and evasiveness](ExactObservationTheorems/Graphs.md). Mod-two homology of rejected graph complexes and all-edge decision bounds.
+- [Adaptive recovery](ExactObservationTheorems/Adaptive.md) and [Gaussian fifth moments](ExactObservationTheorems/Gaussian.md). Exact error and erasure budgets, stability for linear probes, phase retrieval and simultaneous measurement of orthogonal fibres in the stated ranges.
+- [Four-slice equations](ExactObservationTheorems/Slices.md). A separating-degree lower bound with exponent two thirds for border rank and border cactus rank. These are informal mathematical arguments.
+<!-- exact-observation-theorems:end -->
