@@ -12460,3 +12460,8 @@ A single letter change in a squarefree term simultaneously selects integer matri
 <!-- hypergraph-border-rank:start -->
 - [Robust hardness of border Waring rank for simple 3-uniform hypergraphs](HypergraphBorderRank/Hypergraph.md). Companion proofs cover [smooth cubics under two coefficient conventions](HypergraphBorderRank/Smooth.md), [simultaneous Waring hardness in every fixed degree at least two](HypergraphBorderRank/Simultaneous.md) and [exact border ranks after multiplication by a distinguished variable](HypergraphBorderRank/Apex.md).
 <!-- hypergraph-border-rank:end -->
+
+
+<!-- resource-spectra:start -->
+- [Classifying Boolean games by information sets](ResourceSpectra/Games.md). Finite forbidden patterns determine the regime, with sharp oracle bounds for program presentations. Related proofs give [Boolean restrictions and relative reductions](ResourceSpectra/Masks.md), [simultaneous complexity diagrams](ResourceSpectra/Cuts.md) and [a sharp adaptive prediction threshold for polynomial space](ResourceSpectra/Prediction.md).
+<!-- resource-spectra:end -->
