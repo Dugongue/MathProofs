@@ -12512,3 +12512,10 @@ A single letter change in a squarefree term simultaneously selects integer matri
 <!-- transfer-theorems-gaussian:start -->
 [Gaussian mixtures](TransferTheorems/Moments.md) have an exact fourth-order generic finiteness threshold in dimensions at least seven. At the threshold, one fixed fifth moment suffices for generic recovery up to relabeling. [Pure braid subgroups](TransferTheorems/Braids.md) exhibit universal Nielsen equivalence despite identical finite images. [Tensor decompositions](TransferTheorems/Tensors.md) treat rigidity, local schemes and constrained cubics. [Geometry](TransferTheorems/Geometry.md) treats holomorphic selection, obstruction cones and companions. Informal arguments with dependencies stated in each note.
 <!-- transfer-theorems-gaussian:end -->
+
+
+<!-- sparse-arrays-similarity:start -->
+### Sparse arrays in the Erdős similarity problem
+
+- [Avoidance of sparse arrays](SparseSimilarity/Arrays.md). A compact set of measure arbitrarily near one excludes every affine copy under a bound on the number of distinct scale ratios. Geometric arrays also allow nonlinear images with nonvanishing derivative at a limit center and local Hölder control of the derivative. This is a sufficient condition for single sets.
+<!-- sparse-arrays-similarity:end -->
