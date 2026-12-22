@@ -12904,3 +12904,8 @@ Four sets of informal mathematical proofs build on questions of Ganz and Tomov.
 <!-- residual-spectra:start -->
 - [Residual spectra in positive characteristic](ResidualSpectra/Pure.md). Pure prime-power towers realize translated intervals and simultaneous limits. [Square-zero scalar convolutions](ResidualSpectra/Scalar.md), [joint laws of common refinements](ResidualSpectra/Laws.md), [Jordan multiplicities of one operator](ResidualSpectra/Jordan.md), [minimal quadrics and tensor bias](ResidualSpectra/Quadrics.md), and [integral torsion in eight-manifolds](ResidualSpectra/Manifold.md) give further realizations.
 <!-- residual-spectra:end -->
+
+
+<!-- universal-towers:start -->
+- [Universal residual towers](UniversalTowers/ZeroBase.md). Exact nullity intervals and scalar compression on finitely presented groups, with [free group orbits](UniversalTowers/FreeLift.md), [lamp embeddings](UniversalTowers/Lamp.md), [common refinement profiles](UniversalTowers/InfiniteJoint.md), [torsion and Betti gradients in universal covers](UniversalTowers/Covers.md), [Haar and topological sofic entropy](UniversalTowers/Entropy.md), and [binary cubic Smith and Jordan laws](UniversalTowers/Cubics.md).
+<!-- universal-towers:end -->
