@@ -12524,3 +12524,8 @@ A single letter change in a squarefree term simultaneously selects integer matri
 <!-- threshold-results-gaussian:start -->
 [Fourth moments of Gaussian mixtures](ThresholdResults/Gaussian.md) give generic identification up to permutation through n components for n ≤ 5 and n + 1 for n ≥ 6. At n + 2 components in dimensions n ≥ 7 the generic unordered fibre has size two. [Tensors](ThresholdResults/Tensors.md) covers exterior products, shared border-subrank constraints and fifth moments. [Analysis](ThresholdResults/Analysis.md) gives phase curvature and Hilbert-space estimates. [Topology](ThresholdResults/Geometry.md) studies mapping degrees and link extension. Informal proofs with stated dependencies.
 <!-- threshold-results-gaussian:end -->
+
+
+<!-- fibre-theorems-orthogonal:start -->
+[Gaussian fourth-moment fibres](FibreTheorems/Gaussian.md) are single orthogonal orbits in the stated ranges, with a sharp count of extra directional fifth moments. [Tensor products](FibreTheorems/Tensors.md) covers full-subrank cancellation, fractional matchings and field extensions. [Unbiased measurements](FibreTheorems/Analysis.md) gives robust rank constraints and a labelled classification. [Rings, fibrations and orbits](FibreTheorems/Geometry.md) treats uniform integer definitions, extension cutoffs and forward returns. Informal proofs with dependencies stated in each note.
+<!-- fibre-theorems-orthogonal:end -->
