@@ -12519,3 +12519,8 @@ A single letter change in a squarefree term simultaneously selects integer matri
 
 - [Avoidance of sparse arrays](SparseSimilarity/Arrays.md). A compact set of measure arbitrarily near one excludes every affine copy under a bound on the number of distinct scale ratios. Geometric arrays also allow nonlinear images with nonvanishing derivative at a limit center and local Hölder control of the derivative. This is a sufficient condition for single sets.
 <!-- sparse-arrays-similarity:end -->
+
+
+<!-- threshold-results-gaussian:start -->
+[Fourth moments of Gaussian mixtures](ThresholdResults/Gaussian.md) give generic identification up to permutation through n components for n ≤ 5 and n + 1 for n ≥ 6. At n + 2 components in dimensions n ≥ 7 the generic unordered fibre has size two. [Tensors](ThresholdResults/Tensors.md) covers exterior products, shared border-subrank constraints and fifth moments. [Analysis](ThresholdResults/Analysis.md) gives phase curvature and Hilbert-space estimates. [Topology](ThresholdResults/Geometry.md) studies mapping degrees and link extension. Informal proofs with stated dependencies.
+<!-- threshold-results-gaussian:end -->
