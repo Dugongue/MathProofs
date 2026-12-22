@@ -12877,3 +12877,8 @@ Four sets of informal mathematical proofs build on questions of Ganz and Tomov.
 <!-- branch-labels-jets:start -->
 - [Branch labels on curves with nonreduced sections](BranchLabels/BranchLabels.md). Informal proofs of the exact minimum number of residue equations excluding nonconstant label algebras on a geometrically connected curve over a finite field, a sharp multiplier bound for jets, and an integral homology formula for partial branch selections.
 <!-- branch-labels-jets:end -->
+
+
+<!-- three-discrete-theorems:start -->
+- [Multiple cube covers](ThreeDiscreteTheorems/Covers.md), [filtered Bell gluing](ThreeDiscreteTheorems/Gluing.md) and [simultaneous modular margins](ThreeDiscreteTheorems/Margins.md). Written proofs of the exact indexed cover minimum, a missing-basis formula and a relabeling criterion for bipartite graphs.
+<!-- three-discrete-theorems:end -->
