@@ -12500,3 +12500,10 @@ A single letter change in a squarefree term simultaneously selects integer matri
 <!-- structural-crossovers-witt:start -->
 [Witt operators](StructuralCrossovers/Witt.md) classify polynomial Frobenius combinations over the integers and distinguish p-adic shift directions. [Hanner inequalities](StructuralCrossovers/Analysis.md) give dimension-free stability and frame entropy bounds. [Analytic rank](StructuralCrossovers/Ranks.md) connects sparse tensors, counting and prime densities. [Curves on hypersurfaces](StructuralCrossovers/Moduli.md) treats isomorphism, decision problems and local agreement. Informal proofs with dependencies stated in each note.
 <!-- structural-crossovers-witt:end -->
+
+
+<!-- cycle-separator-exponential:start -->
+### Determinant orbit closure
+
+- [Exponential circuit size for every separator of a sparse form](CycleSeparators/Proof.md). For d = 102k, a sparse integral form of polynomial bit length forces at least 2^(2k) - 1 binary gates even in the border model with individual coefficient inputs. The proof uses disjoint cycle orientations and a singular scheme degree comparison.
+<!-- cycle-separator-exponential:end -->
