@@ -12699,3 +12699,10 @@ Twenty informal proofs connect [commuting subspaces and conjugacy classes](Commu
 <!-- tensor-determinant-reductions:start -->
 - Special-linear to ordinary tensor isomorphism on restricted families. [Complementary subspaces](TensorDeterminantReductions/Descent.md), [Intrinsic flags with small quotients](TensorDeterminantReductions/Filtration.md), [Nonvanishing Koszul determinants under power conditions](TensorDeterminantReductions/Koszul.md), [Split pencils including singular summands](TensorDeterminantReductions/Pencils.md).
 <!-- tensor-determinant-reductions:end -->
+
+
+<!-- similarity-independent-centers:start -->
+### Independent centers in the Erdős similarity problem
+
+- [Repeated intersections and similarity avoidance](SimilarityAmplification/Proof.md). A transfer theorem gives sufficient conditions for excluding every dilation by testing shared slopes at countably many independent centers, with a summability condition on translations. It also treats countable covers with different intersection orders. A separate estimate controls approximate center sections uniformly over slope bands. The unrestricted conjecture remains open here.
+<!-- similarity-independent-centers:end -->
