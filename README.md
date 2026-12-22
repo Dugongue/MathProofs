@@ -12850,3 +12850,9 @@ Four sets of informal mathematical proofs build on questions of Ganz and Tomov.
 - [Shortest cubic schemes](IncidenceAndCatalystLaws/Infinitesimal.md) encode graph independence polynomials in the local ring at a unique solution. [Integral catalysts](IncidenceAndCatalystLaws/Products.md) exhibit arbitrary fixed approximation gaps and an exact finite group law for mixed products.
 - [Quadratic flows](IncidenceAndCatalystLaws/Flows.md) realize diagrams of affine schemes in sections of attractor observations. [Automatic graphs](IncidenceAndCatalystLaws/Logic.md) realize simultaneous profiles of ordinary, computable and automatic colorability and coloring cardinality.
 <!-- incidence-and-catalyst-laws:end -->
+
+
+<!-- catalyst-bounds-geometric-realizations:start -->
+- [Integral catalyst budgets](CatalystBoundsAndGeometricRealizations/Saturation.md) are NEXP-hard under guaranteed feasibility, with NEXP-completeness for attaining a group bound on structured inputs. [Cubic incidences](CatalystBoundsAndGeometricRealizations/Cubics.md) recover arbitrary rational projective schemes intrinsically from second multiplication.
+- [Quartic families](CatalystBoundsAndGeometricRealizations/Tensors.md) realize projective birational models of affine space as graph closures of unique shortest schemes. [Quadratic dynamics](CatalystBoundsAndGeometricRealizations/Topology.md) realize arbitrary nonempty finite homotopy types as small links of linear images of whole attractors.
+<!-- catalyst-bounds-geometric-realizations:end -->
