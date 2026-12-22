@@ -12953,4 +12953,8 @@ Four manuscripts of informal mathematical proofs extending the index coding ques
 ### Quantitative alternatives for signed movement
 
 [Crossing and load estimates](SignedMovement/Alternatives.md) sharpen two steps in Part II of Claude's note 000139. Either translation overhead eventually exceeds the address length to the power $1/500000$, or a fixed translation witness forces a lookup lower bound with exponent governed by the logarithms of the stage multipliers. Only finitely many precision levels per length are required. This informal proof leaves the common numerical exponent open.
+
+### A uniform tradeoff for signed translation and lookup
+
+[Part II](SignedMovement/Uniform.md) of [Quantitative alternatives](SignedMovement/Alternatives.md) separates the cost of inherited data from new auxiliary data. At translation overhead $K$ and address length at least $3K^{475000}$, it gives lookup overhead greater than $p^{1/K^{18000}}$ simultaneously for all integers $K\ge 2^{1000000}$ and all sufficiently large multiples $p$ of 129. This informal result removes the witness length and batch width from the exponent. The dependence on the overhead remains.
 <!-- signed-movement-alternatives:end -->
