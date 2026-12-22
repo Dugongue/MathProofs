@@ -12441,3 +12441,10 @@ Attach a private two-edge path at each vertex of a finite hypergraph with nonemp
 <!-- sparse-border-waring:start -->
 - [PSPACE-hardness of complex border Waring rank for sparse forms](SparseBorderWaring/Border.md). The reduction uses variable degree, binary thresholds and a [smoothable algebra built from a configuration forest](SparseBorderWaring/Grid.md). Further results cover [single signs and tensor powers](SparseBorderWaring/Powers.md), [support rank defects](SparseBorderWaring/Support.md) and [generic Jordan block counts in all characteristics](SparseBorderWaring/Generic.md).
 <!-- sparse-border-waring:end -->
+
+
+<!-- apolar-switch-formal:start -->
+### [Integral elimination for catalecticants](ApolarSwitch/ApolarSwitch.lean)
+
+Three Lean proofs isolate the admissible cuts of an intersecting antichain, eliminate paired private pivots, and identify the integral Schur complement of an invertible internal block.
+<!-- apolar-switch-formal:end -->
