@@ -12768,3 +12768,8 @@ Informal proofs of undecidable equilibrium stability under global pointwise conv
 - [Multiplicities of products and reduction to group cores](GeneralTheorems/GeneralGroups.md)
 - [Distances in graph drawings and block constructions on the Boolean cube](GeneralTheorems/GeneralCombinatorics.md)
 <!-- general-theorems-four-families:end -->
+
+
+<!-- hexagon-density-bounds:start -->
+- [Sharp polynomial density bounds on compact homogeneous manifolds](HexagonDensityBounds/README.md). A direct proof of the quadratic upper rate in Conjecture 7.4 of Goel for unitary groups and exceptional flags, with a matching lower bound for squared distance.
+<!-- hexagon-density-bounds:end -->
