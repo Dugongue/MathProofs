@@ -12716,7 +12716,7 @@ Informal proofs extending Yuan and Sun. Attraction, minimal attraction and stabi
 
 
 <!-- reverse-math-reductions:start -->
-- [Witness ladders](ReverseMathReductions/RMWitnessLadder.lean), [observation compactness](ReverseMathReductions/RMBarDuality.lean) and [sparse Ramsey reductions](ReverseMathReductions/RMPairReductions.lean). Lean proofs identify the exact walk budget for existential tests, dualize directed observations and give simultaneous tail homogeneity with prescribed gaps. These statements are semantic. Their strength over weak subsystems is left open.
+- [Witness ladders, observation compactness and sparse Ramsey reductions](ReverseMathReductions/README.md). A guide to the Lean proofs of the exact walk budget, compactness under directed observations and simultaneous homogeneous tails with prescribed gaps. The statements are semantic.
 <!-- reverse-math-reductions:end -->
 
 
