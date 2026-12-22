@@ -12706,3 +12706,10 @@ Twenty informal proofs connect [commuting subspaces and conjugacy classes](Commu
 
 - [Repeated intersections and similarity avoidance](SimilarityAmplification/Proof.md). A transfer theorem gives sufficient conditions for excluding every dilation by testing shared slopes at countably many independent centers, with a summability condition on translations. It also treats countable covers with different intersection orders. A separate estimate controls approximate center sections uniformly over slope bands. The unrestricted conjecture remains open here.
 <!-- similarity-independent-centers:end -->
+
+
+<!-- fixed-replicator:start -->
+### [Fixed preferences and undecidable attraction](FixedReplicator/README.md)
+
+Informal proofs extending Yuan and Sun. Attraction, minimal attraction and stability are simultaneously undecidable with fixed action sets and strict preference orders. Further results cover catalytic copying, symmetric games and the computability of attractors.
+<!-- fixed-replicator:end -->
