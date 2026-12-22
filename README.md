@@ -12993,3 +12993,8 @@ Five manuscripts of informal mathematical proofs.
 <!-- four-extremal-completion-notes:start -->
 - [Four notes on extremal problems and matrix completion](FourExtremalAndCompletionNotes/README.md) — Rank-two universality with five observations per line, sharp Bernoulli parameter stability, two-sided rooted forest counts and parity in extremal trees. Informal proofs.
 <!-- four-extremal-completion-notes:end -->
+
+
+<!-- support-profiles:start -->
+- [One support condition in four mathematical settings](SupportProfiles/README.md). Every monotone Boolean function occurs as a packing equality test, a matching reserve test and a projected lifting test for sparse completions and marked representations. Includes proofs of a quadratic reserve bound for dense multipartite exchanges and an order-three counting separation. Informal mathematical proofs.
+<!-- support-profiles:end -->
