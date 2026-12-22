@@ -12743,3 +12743,10 @@ Informal proofs of undecidable equilibrium stability under global pointwise conv
 <!-- diffuse-flows-and-selections:start -->
 - [Reverse mathematics of width, agreement and diffuse flows](DiffuseFlowsAndSelections/README.md). Fourteen written results over RCA₀ include the width threshold between WWKL and WKL, sparse pair agreement with bounded errors, and a single nonroot quadratic supremum equivalent to coanalytic comprehension on countably branching trees.
 <!-- diffuse-flows-and-selections:end -->
+
+
+<!-- sparse-phase-avoidance:start -->
+### Sparse phase tests for Erdős similarity
+
+[Written proofs and five conjectures](SparsePhaseAvoidance/README.md). A sparse sequence with prescribed finite spacing forces omissions under nonlinear maps and excludes approximate three-by-three sum grids. Further results give sufficient tests for arbitrary bounded patterns and avoidance of unbounded linear images of planar sets. The general similarity problem remains open here.
+<!-- sparse-phase-avoidance:end -->
