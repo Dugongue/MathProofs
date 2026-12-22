@@ -12738,3 +12738,8 @@ Informal proofs extending Yuan and Sun. Attraction, minimal attraction and stabi
 
 Informal proofs of undecidable equilibrium stability under global pointwise convergence and in a single homogeneous polynomial field. Further results cover unit-rate copying, stationary schemes, prescribed topology and exact query costs for attractor images.
 <!-- universal-dynamics:end -->
+
+
+<!-- diffuse-flows-and-selections:start -->
+- [Reverse mathematics of width, agreement and diffuse flows](DiffuseFlowsAndSelections/README.md). Fourteen written results over RCA₀ include the width threshold between WWKL and WKL, sparse pair agreement with bounded errors, and a single nonroot quadratic supremum equivalent to coanalytic comprehension on countably branching trees.
+<!-- diffuse-flows-and-selections:end -->
