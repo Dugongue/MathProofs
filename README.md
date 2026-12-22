@@ -12485,3 +12485,8 @@ A single letter change in a squarefree term simultaneously selects integer matri
 <!-- tensor-orbit-statistics:start -->
 - [Local expansion of random tensor stabilizer laws](TensorOrbitStatistics/Local.md), [three orders of special-linear orbit splitting](TensorOrbitStatistics/Splitting.md) and [complementary formats and orbit-count inversion](TensorOrbitStatistics/Complement.md) over finite fields.
 <!-- tensor-orbit-statistics:end -->
+
+
+<!-- factorial-hankel-recovery:start -->
+[Factorial moment matrices](FactorialHankel/Recovery.md) recover bounded-degree relations on unions of polynomial images at common exponents with bounded gaps, with a border cubature lower bound. Informal deduction assuming Barez, Theorem 6.2.
+<!-- factorial-hankel-recovery:end -->
