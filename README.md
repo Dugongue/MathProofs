@@ -12958,3 +12958,10 @@ Four manuscripts of informal mathematical proofs extending the index coding ques
 
 [Part II](SignedMovement/Uniform.md) of [Quantitative alternatives](SignedMovement/Alternatives.md) separates the cost of inherited data from new auxiliary data. At translation overhead $K$ and address length at least $3K^{475000}$, it gives lookup overhead greater than $p^{1/K^{18000}}$ simultaneously for all integers $K\ge 2^{1000000}$ and all sufficiently large multiples $p$ of 129. This informal result removes the witness length and batch width from the exponent. The dependence on the overhead remains.
 <!-- signed-movement-alternatives:end -->
+
+
+<!-- coalitions-and-matchings-v1:start -->
+### [What perfect matchings reveal about cohomology](CoalitionsAndMatchings/README.md)
+
+A sharp erasure law for orthogonal arrays, bounded integral generation by local matching exchanges, and exact recovery of top cohomology from matching differences. Includes mathematical proofs and conditional public-key applications.
+<!-- coalitions-and-matchings-v1:end -->
