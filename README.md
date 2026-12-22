@@ -12536,3 +12536,10 @@ A single letter change in a squarefree term simultaneously selects integer matri
 
 - [High-degree determinant equations at forms with many essential variables](EssentialDeterminantEquations/Proof.md). For any fixed fraction below one, explicit forms using that fraction of the full variable count require separating equations of degree exponential in the square of the matrix size. Below one half the forms also have polynomial total sparse bit length. The full variable count remains open here.
 <!-- essential-determinant-equations:end -->
+
+
+<!-- quartic-murphy-law:start -->
+### Gorenstein points of socle degree four
+
+- [Murphy's law for quartic Gorenstein algebras](QuarticMurphy/Proof.md). A proposed proof realizes every singularity type of finite type over the integers on the full Hilbert scheme of points at a graded local Gorenstein algebra of socle degree four. It also treats the exact-rank loci of middle quartic catalecticants. The appendix verifies the finite cubic calculations in all characteristics.
+<!-- quartic-murphy-law:end -->
