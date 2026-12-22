@@ -12844,3 +12844,9 @@ Four sets of informal mathematical proofs build on questions of Ganz and Tomov.
 <!-- cubic-rank-shortest-schemes:start -->
 - [Counting shortest cubic spanning schemes](CubicRankAndShortestSchemes/Incidence.md) encodes accepting inputs bijectively, even with three independent slots. [Recovery identities](CubicRankAndShortestSchemes/Transfer.md) and [reduced Boolean completions](CubicRankAndShortestSchemes/Gorenstein.md) give the scheme-level classification. [Truncated local algebras](CubicRankAndShortestSchemes/Completion.md) give exact rank formulas and hardness at fixed singular set and Hessian determinant for each format.
 <!-- cubic-rank-shortest-schemes:end -->
+
+
+<!-- incidence-and-catalyst-laws:start -->
+- [Shortest cubic schemes](IncidenceAndCatalystLaws/Infinitesimal.md) encode graph independence polynomials in the local ring at a unique solution. [Integral catalysts](IncidenceAndCatalystLaws/Products.md) exhibit arbitrary fixed approximation gaps and an exact finite group law for mixed products.
+- [Quadratic flows](IncidenceAndCatalystLaws/Flows.md) realize diagrams of affine schemes in sections of attractor observations. [Automatic graphs](IncidenceAndCatalystLaws/Logic.md) realize simultaneous profiles of ordinary, computable and automatic colorability and coloring cardinality.
+<!-- incidence-and-catalyst-laws:end -->
