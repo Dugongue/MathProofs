@@ -12564,3 +12564,16 @@ A single letter change in a squarefree term simultaneously selects integer matri
 
 - [Dimension with exact overlaps](MarkovDiagonalDimension/Proof.md). A proposed proof for stationary irreducible finite-state Markov chains, including periodic chains, with nonzero diagonal contractions and distinct mean exponents. The formula uses entropy rates after merging coincident projected affine maps.
 <!-- markov-diagonal-dimension:end -->
+
+
+<!-- tensor-rank-transfers:start -->
+### Tensor rank and comparison inequalities
+
+These Lean proofs develop arguments from [Alman, Conner, Michałek and Vassilevska Williams](https://hexagonmath.org/2612.05793v1).
+
+- [Descent of tensor powers](TensorRankTransfers/HexDescent.lean) uses a degree d power basis and k(d − 1) + 1 distinct base-field nodes. A decomposition with R terms for a tensor of order k + 1 gives at most (k(d − 1) + 1)Rⁿ base-field terms for its nth power.
+- [One-coordinate padding](TensorRankTransfers/HexPadding.lean) embeds any cubic tensor of side n into one of side n + 1 with identity submatrices in every flattening. The correction uses 3n + 1 pure tensors. Padding preserves symmetry and binary entries when present.
+- [Weighted graph rounding](TensorRankTransfers/HexSum.lean) reduces the constraints xᵢxⱼ ≤ d² on edges, with 0 ≤ xᵢ ≤ 1 and 0 < d ≤ 1, to three levels without decreasing a nonnegative weighted sum. For p ≥ 1 mutually constrained values the sharp numerical sum bound is max(pd, 1 + (p − 1)d²).
+- [Curvature estimate](TensorRankTransfers/HexArc.lean) retains at least half the baseline under the radial budget and single-crossing hypotheses. A two-point law realizes equality for these moment constraints.
+- [Enclosing balls](TensorRankTransfers/HexDisk.lean) gives a cycle inequality in real inner product spaces, sharp duality under balanced boundary contacts, and stability of the center.
+<!-- tensor-rank-transfers:end -->
