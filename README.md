@@ -12470,3 +12470,8 @@ A single letter change in a squarefree term simultaneously selects integer matri
 <!-- machine-spectra:start -->
 - [Machine spectra under restrictions](MachineSpectra/Joint.md). Shared state budgets, [integral tensor machines over all moduli](MachineSpectra/Representation.md), [arithmetic in two-state samples](MachineSpectra/Arithmetic.md), [hereditary games without duplication](MachineSpectra/Games.md), [linear observations](MachineSpectra/Linear.md), [space-bounded prediction](MachineSpectra/Span.md) and [infinite wire systems](MachineSpectra/Wires.md).
 <!-- machine-spectra:end -->
+
+
+<!-- three-responses-automata-graph-copies:start -->
+- [Three existential responses in CNF dependency quantification](ThreeResponsesAndTreeConsistency/Triangle.md), [no private bits](ThreeResponsesAndTreeConsistency/BareTriangle.md) and [the join-tree boundary](ThreeResponsesAndTreeConsistency/JoinTree.md). Further proofs treat [tree automaton consistency](ThreeResponsesAndTreeConsistency/Consistency.md), [minimizing nonzero transitions](ThreeResponsesAndTreeConsistency/Transitions.md), [induced graph copies and limit Borel complexity](ThreeResponsesAndTreeConsistency/Copies.md), [finite-height trees](ThreeResponsesAndTreeConsistency/FiniteTrees.md) and [a copy problem of omega-jump degree](ThreeResponsesAndTreeConsistency/Omega.md).
+<!-- three-responses-automata-graph-copies:end -->
