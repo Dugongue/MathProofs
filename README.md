@@ -12557,3 +12557,10 @@ A single letter change in a squarefree term simultaneously selects integer matri
 
 - [Every affine scheme as a smoothability section](CubicSmoothabilitySections/Proof.md). A proposed proof realizes every affine scheme of finite type over the complex numbers as a scheme-theoretic linear section of the smoothable locus. All tables in the ambient family are associative local Gorenstein algebras of socle degree three, and the smoothable members are mutually isomorphic.
 <!-- cubic-smoothability-sections:end -->
+
+
+<!-- markov-diagonal-dimension:start -->
+### Dimension of Markov diagonal affine measures
+
+- [Dimension with exact overlaps](MarkovDiagonalDimension/Proof.md). A proposed proof for stationary irreducible finite-state Markov chains, including periodic chains, with nonzero diagonal contractions and distinct mean exponents. The formula uses entropy rates after merging coincident projected affine maps.
+<!-- markov-diagonal-dimension:end -->
