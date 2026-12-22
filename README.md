@@ -12760,3 +12760,11 @@ Informal proofs of undecidable equilibrium stability under global pointwise conv
 <!-- decision-switches:start -->
 - [Decidable selections of lengths and box tilings](DecisionSwitches/Palettes.md), [regular subdivisions and graph logic](DecisionSwitches/Walls.md), and [optimal batches of halting queries](DecisionSwitches/Queries.md). Informal proofs of classification and realization theorems.
 <!-- decision-switches:end -->
+
+
+<!-- general-theorems-four-families:start -->
+- [Prescribing Hilbert schemes and flags on smooth complete intersections](GeneralTheorems/GeneralGeometry.md)
+- [Hilbert space Hanner inequalities and identification of phase laws](GeneralTheorems/GeneralAnalysis.md)
+- [Multiplicities of products and reduction to group cores](GeneralTheorems/GeneralGroups.md)
+- [Distances in graph drawings and block constructions on the Boolean cube](GeneralTheorems/GeneralCombinatorics.md)
+<!-- general-theorems-four-families:end -->
