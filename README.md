@@ -12975,3 +12975,16 @@ A sharp erasure law for orthogonal arrays, bounded integral generation by local 
 <!-- finite-incidence-laws:start -->
 - [What a random zero count remembers](FiniteIncidenceLaws/README.md) gives signed corrections to the joint laws of binary triple hits and finite-group triangle hits, sharp additive-energy stability, and recovery of Smith type histograms from one count law. Informal proofs.
 <!-- finite-incidence-laws:end -->
+
+
+<!-- graph-states-and-dynamics:start -->
+### Recovery, mapping degrees and replicator dynamics
+
+Five manuscripts of informal mathematical proofs.
+
+- [Unknown graph states](GraphStatesAndDynamics/UnknownGraphs.md) gives sharp copy thresholds for heralded recovery, exact identification probabilities and a parity problem for cubic phases.
+- [Binary cubes](GraphStatesAndDynamics/Tensors.md) classifies optimal decompositions under a finite rank-two locus hypothesis and relates descent to analytic rank.
+- [Mapping degrees](GraphStatesAndDynamics/Maps.md) realizes computably enumerable degree sets under cohomology lattice constraints on a fixed hyperbolic three-manifold.
+- [Replicator dynamics](GraphStatesAndDynamics/Flows.md) studies the rotation set and stable invariant sets of one fixed game.
+- [Prime records](GraphStatesAndDynamics/PrimeRecords.md) gives error bounds for distinguishing prime-alphabet width records. The worst-case variant assumes the cited four-shift radical estimate.
+<!-- graph-states-and-dynamics:end -->
