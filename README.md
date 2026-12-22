@@ -12750,3 +12750,8 @@ Informal proofs of undecidable equilibrium stability under global pointwise conv
 
 [Written proofs and five conjectures](SparsePhaseAvoidance/README.md). A sparse sequence with prescribed finite spacing forces omissions under nonlinear maps and excludes approximate three-by-three sum grids. Further results give sufficient tests for arbitrary bounded patterns and avoidance of unbounded linear images of planar sets. The general similarity problem remains open here.
 <!-- sparse-phase-avoidance:end -->
+
+
+<!-- uniform-realization-theorems:start -->
+- [Locality of automatic constraints](UniformRealizationTheorems/Local.md) gives a sharp transition between effective selection and realization of arbitrary effectively closed classes. [Projective normalizations](UniformRealizationTheorems/Projective.md) prescribe conductor schemes and multiple loci. [Symmetric and ordinary tensors](UniformRealizationTheorems/Forms.md) realize schemes by minimal spanning incidences.
+<!-- uniform-realization-theorems:end -->
