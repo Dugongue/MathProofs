@@ -12790,3 +12790,8 @@ Informal proofs of undecidable equilibrium stability under global pointwise conv
 <!-- parity-lasserre-ranks:start -->
 - [Lasserre ranks on two parity relaxations](ParityLasserreRanks/README.md). The bisubmodular intersection rank falls short of k by order $\sqrt{k}$ and the linear matroid parity rank is asymptotic to d.
 <!-- parity-lasserre-ranks:end -->
+
+
+<!-- cantor-subgroup-order:start -->
+- [Third-order arithmetic in the Cantor subgroup order](CantorSubgroupOrder/Proof.md). Pointclass rigidity, elementary transfer under forcing, and a [sharp rank bound for simultaneous recovery](CantorSubgroupOrder/Recovery.md).
+<!-- cantor-subgroup-order:end -->
