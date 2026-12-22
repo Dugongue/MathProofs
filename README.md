@@ -12669,3 +12669,10 @@ Twenty informal proofs connect [commuting subspaces and conjugacy classes](Commu
 
 - [Sign tensors, tensor trains and simultaneous avoidance](TensorSimilarity/Proof.md). One compact set of measure arbitrarily close to one avoids all affine copies of a family of patterns with a bound on the sign rank of their digit tensors. Removing the bound in the full digit case makes every positive-measure set contain a translate of some member. The result also treats nonlinear images and gives entropy and flattening estimates for selection rules. The unrestricted similarity conjecture remains open here.
 <!-- sign-tensor-similarity:end -->
+
+
+<!-- similarity-rational-factorization:start -->
+### Arbitrary sequences, rational maps and tensor factorizations in Erdős similarity
+
+- [Avoidance for a vector space of multipliers](SimilarityFactorization/Proof.md). For every infinite real set, one compact set of measure arbitrarily near one excludes all copies at nonzero slopes in a null vector space. Rational maps meet this space in full parameter dimension under a no-constant-span hypothesis. Every invertible matrix factors with all proper subsets generating polynomial algebras in the space. Exceptional slopes can also be made Lebesgue null and of Fourier dimension zero. The unrestricted conjecture remains open here.
+<!-- similarity-rational-factorization:end -->
