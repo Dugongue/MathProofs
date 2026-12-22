@@ -12634,3 +12634,10 @@ Twenty informal proofs cover [a boundary classification and identity extraction]
 
 - [Nilpotents over every characteristic-zero field](CompletedMotivicNilpotents/Proof.md). A proposed proof constructs classes over the rationals whose pairwise products vanish in the Grothendieck ring of varieties. Every finite combination with some coefficient prime to three survives dimensional completion over every characteristic-zero field. This also gives nonreducedness after inverting the affine line and in the Grothendieck ring of algebraic stacks with affine stabilizers.
 <!-- completed-motivic-nilpotents:end -->
+
+
+<!-- orbit-degrees-and-cycles:start -->
+- [Degree of the determinant orbit closure](OrbitDegreesAndCycles/Degree.md). Order k has degree k^Θ(k⁴), with bounds through every Taylor order. [Universal quadratic sections](OrbitDegreesAndCycles/Quadratic.md) realize schemes on Θ(k⁴) variables without padding.
+- [Waring observations](OrbitDegreesAndCycles/Waring.md). Sharp d^Θ(r²) defining degree for selected coefficients at rank r on r variables, with recognition and counting applications.
+- [Evasiveness of exact cycle containment](OrbitDegreesAndCycles/Cycles.md) for all lengths and orders, including any set of odd lengths. These are informal proofs for review.
+<!-- orbit-degrees-and-cycles:end -->
