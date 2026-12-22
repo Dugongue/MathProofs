@@ -12584,3 +12584,10 @@ These Lean proofs develop arguments from [Alman, Conner, Michałek and Vassilevs
 <!-- evasiveness-beyond-homomorphisms:start -->
 - [Evasiveness beyond homomorphism preservation](EvasivenessBeyondHomomorphisms/Modules.md). A matching-layer splitting and comparison on graphs with large modules. Further sufficient conditions use [growing forbidden families](EvasivenessBeyondHomomorphisms/Growing.md), [linear forests](EvasivenessBeyondHomomorphisms/Forests.md) and [vertex-block influence](EvasivenessBeyondHomomorphisms/Influence.md). These informal proofs concern restricted classes of monotone properties. The unrestricted conjecture remains open here.
 <!-- evasiveness-beyond-homomorphisms:end -->
+
+
+<!-- tensor-rank-geometry:start -->
+### [Tensor rank, prescribed geometry and spectral separation](TensorRankGeometry/README.md)
+
+Twenty informal proofs cover [determinantal strata and class-two groups](TensorRankGeometry/Geometry.md), [sharp slice rank profiles of all powers](TensorRankGeometry/Slices.md), [spectral separation and product compatibility](TensorRankGeometry/Spectrum.md), and [symmetric tensors and Gorenstein algebras](TensorRankGeometry/Algebras.md). The extremal rank results use the rectangular theorem of Alman, Conner, Michałek and Vassilevska Williams.
+<!-- tensor-rank-geometry:end -->
