@@ -12814,3 +12814,10 @@ These informal proofs extend questions about Tomov's flag tensors and Ganz's ten
 - [Shifted primes](TomovTensorCrossings/Primes.md) constructs common divisor counts up to a polynomial cutoff with large complex border rank.
 - [Transfer to a single divisor record](TomovTensorCrossings/Transfer.md) realizes sparse tensors by split injections, preserving restrictions in both directions.
 <!-- tomov-tensor-crossings:end -->
+
+
+<!-- hardin-classification:start -->
+### Constant-stress classification
+
+[The theorem](HardinClassification/Classification.md) classifies common linear recurrences and square diagonals for ordinary and tilted arrays at every alphabet size and stress. [Proofs and exact checks](HardinClassification/Certificates.md) cover the diagonal predictions and parameter identities. [Coefficient tables](HardinClassification/Coefficients.md) give 248 fixed-width generating functions. The proof is informal with reproducible integer computations.
+<!-- hardin-classification:end -->
