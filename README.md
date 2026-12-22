@@ -12970,3 +12970,8 @@ A sharp erasure law for orthogonal arrays, bounded integral generation by local 
 <!-- critical-similarity:start -->
 - Partial results on Erdős similarity. [Translated finite slope sets](CriticalSimilarity/TranslatedMenus.md) admit arbitrarily slow exceptional growth for every infinite pattern. [Critical bilinear rigidity](CriticalSimilarity/Rigidity.md) gives [simultaneous avoidance for mixed phases](CriticalSimilarity/Mixed.md). A [logarithmic gap bound](CriticalSimilarity/CriticalGaps.md) quantifies the measure cost on prescribed slope sets. The unrestricted conjecture remains open.
 <!-- critical-similarity:end -->
+
+
+<!-- finite-incidence-laws:start -->
+- [What a random zero count remembers](FiniteIncidenceLaws/README.md) gives signed corrections to the joint laws of binary triple hits and finite-group triangle hits, sharp additive-energy stability, and recovery of Smith type histograms from one count law. Informal proofs.
+<!-- finite-incidence-laws:end -->
