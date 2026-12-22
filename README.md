@@ -12550,3 +12550,10 @@ A single letter change in a squarefree term simultaneously selects integer matri
 - [Adaptive recovery](ExactObservationTheorems/Adaptive.md) and [Gaussian fifth moments](ExactObservationTheorems/Gaussian.md). Exact error and erasure budgets, stability for linear probes, phase retrieval and simultaneous measurement of orthogonal fibres in the stated ranges.
 - [Four-slice equations](ExactObservationTheorems/Slices.md). A separating-degree lower bound with exponent two thirds for border rank and border cactus rank. These are informal mathematical arguments.
 <!-- exact-observation-theorems:end -->
+
+
+<!-- cubic-smoothability-sections:start -->
+### Smoothability of cubic Gorenstein algebras
+
+- [Every affine scheme as a smoothability section](CubicSmoothabilitySections/Proof.md). A proposed proof realizes every affine scheme of finite type over the complex numbers as a scheme-theoretic linear section of the smoothable locus. All tables in the ambient family are associative local Gorenstein algebras of socle degree three, and the smoothable members are mutually isomorphic.
+<!-- cubic-smoothability-sections:end -->
