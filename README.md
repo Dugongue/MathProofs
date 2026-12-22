@@ -12465,3 +12465,8 @@ A single letter change in a squarefree term simultaneously selects integer matri
 <!-- resource-spectra:start -->
 - [Classifying Boolean games by information sets](ResourceSpectra/Games.md). Finite forbidden patterns determine the regime, with sharp oracle bounds for program presentations. Related proofs give [Boolean restrictions and relative reductions](ResourceSpectra/Masks.md), [simultaneous complexity diagrams](ResourceSpectra/Cuts.md) and [a sharp adaptive prediction threshold for polynomial space](ResourceSpectra/Prediction.md).
 <!-- resource-spectra:end -->
+
+
+<!-- machine-spectra:start -->
+- [Machine spectra under restrictions](MachineSpectra/Joint.md). Shared state budgets, [integral tensor machines over all moduli](MachineSpectra/Representation.md), [arithmetic in two-state samples](MachineSpectra/Arithmetic.md), [hereditary games without duplication](MachineSpectra/Games.md), [linear observations](MachineSpectra/Linear.md), [space-bounded prediction](MachineSpectra/Span.md) and [infinite wire systems](MachineSpectra/Wires.md).
+<!-- machine-spectra:end -->
