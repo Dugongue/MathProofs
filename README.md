@@ -12429,3 +12429,10 @@ These are informal mathematical proofs.
 <!-- integral-derivative-geometry:start -->
 - [Exact thresholds for derivative dimensions](IntegralDerivativeGeometry/Threshold.md). A single sparse form encodes a polynomial-space output simultaneously in its middle and total dimensions. Companion proofs give [one-variable comparison and simultaneous calibration](IntegralDerivativeGeometry/Calibration.md), [integral universality and prescribed torsion](IntegralDerivativeGeometry/Smith.md), [generic Jordan types](IntegralDerivativeGeometry/LinearCI.md), [integral linear-form powers](IntegralDerivativeGeometry/IntegralCI.md) and [derivation dimensions](IntegralDerivativeGeometry/Derivations.md).
 <!-- integral-derivative-geometry:end -->
+
+
+<!-- pendant-exchange-components:start -->
+### [Maximal matching exchanges and core slides](PendantExchange/PendantExchange.lean)
+
+Attach a private two-edge path at each vertex of a finite hypergraph with nonempty edges. Two maximal matchings are connected by single-edge exchanges exactly when their core matchings are connected by swaps in which neither directional difference of covered vertex sets contains an edge. If no edge properly contains another, this condition reduces to the exchanged edges sharing a vertex. Thus the connected components correspond to matching slide components on the original hypergraph, including ordinary simple graphs.
+<!-- pendant-exchange-components:end -->
