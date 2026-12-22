@@ -12655,3 +12655,10 @@ Twenty informal proofs cover [a boundary classification and identity extraction]
 
 Twenty informal proofs connect [commuting subspaces and conjugacy classes](CommutingGeometry/Commuting.md), [smoothable cover growth](CommutingGeometry/Covers.md), [sharp identity extraction and spectral stability](CommutingGeometry/Extraction.md), and [metrics and probability laws](CommutingGeometry/Fluctuations.md). The [combined construction](CommutingGeometry/Synthesis.md) prescribes zero-product schemes at the sharp multiplication exponent with quadratic cover cost.
 <!-- commuting-geometry-powers:end -->
+
+
+<!-- similarity-phase-compression:start -->
+### Phase compression for the Erdős similarity problem
+
+- [A sufficient condition for measure nonuniversality](PhaseCompression/Proof.md) permits independent infinite digit strings on each point and covers sparse powers of a quadratic unit outside the rational grid criterion. The proof also gives simultaneous nonlinear avoidance under the stated regularity and scale assumptions. The unrestricted conjecture remains open here.
+<!-- similarity-phase-compression:end -->
