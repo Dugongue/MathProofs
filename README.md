@@ -12713,3 +12713,8 @@ Twenty informal proofs connect [commuting subspaces and conjugacy classes](Commu
 
 Informal proofs extending Yuan and Sun. Attraction, minimal attraction and stability are simultaneously undecidable with fixed action sets and strict preference orders. Further results cover catalytic copying, symmetric games and the computability of attractors.
 <!-- fixed-replicator:end -->
+
+
+<!-- reverse-math-reductions:start -->
+- [Witness ladders](ReverseMathReductions/RMWitnessLadder.lean), [observation compactness](ReverseMathReductions/RMBarDuality.lean) and [sparse Ramsey reductions](ReverseMathReductions/RMPairReductions.lean). Lean proofs identify the exact walk budget for existential tests, dualize directed observations and give simultaneous tail homogeneity with prescribed gaps. These statements are semantic. Their strength over weak subsystems is left open.
+<!-- reverse-math-reductions:end -->
