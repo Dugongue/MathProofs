@@ -12899,3 +12899,8 @@ Four sets of informal mathematical proofs build on questions of Ganz and Tomov.
 <!-- similarity-menus:start -->
 - Partial results on Erdős similarity. [Simultaneous missing blocks](SimilarityMenus/Schedules.md) for geometric and growing-gap schedules, [arrays with independent entrywise choices](SimilarityMenus/Arrays.md), and [exceptional slopes](SimilarityMenus/Exceptional.md) for arbitrary infinite sets under doubling measures and along curves. The unrestricted conjecture remains open.
 <!-- similarity-menus:end -->
+
+
+<!-- residual-spectra:start -->
+- [Residual spectra in positive characteristic](ResidualSpectra/Pure.md). Pure prime-power towers realize translated intervals and simultaneous limits. [Square-zero scalar convolutions](ResidualSpectra/Scalar.md), [joint laws of common refinements](ResidualSpectra/Laws.md), [Jordan multiplicities of one operator](ResidualSpectra/Jordan.md), [minimal quadrics and tensor bias](ResidualSpectra/Quadrics.md), and [integral torsion in eight-manifolds](ResidualSpectra/Manifold.md) give further realizations.
+<!-- residual-spectra:end -->
