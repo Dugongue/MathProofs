@@ -12627,3 +12627,10 @@ Twenty informal proofs include [prescribed Hessian schemes on smooth rational cu
 
 Twenty informal proofs cover [a boundary classification and identity extraction](TensorSpectralGeometry/Filtration.md), [projective geometry, finite-group characters and jets](TensorSpectralGeometry/Geometry.md), [network conversion](TensorSpectralGeometry/Networks.md), [smoothable covers of Gorenstein algebras](TensorSpectralGeometry/Covers.md), and [compact spectral sections and tensor walks](TensorSpectralGeometry/Sections.md).
 <!-- tensor-spectral-geometry:end -->
+
+
+<!-- completed-motivic-nilpotents:start -->
+### Square-zero classes surviving dimensional completion
+
+- [Nilpotents over every characteristic-zero field](CompletedMotivicNilpotents/Proof.md). A proposed proof constructs classes over the rationals whose pairwise products vanish in the Grothendieck ring of varieties. Every finite combination with some coefficient prime to three survives dimensional completion over every characteristic-zero field. This also gives nonreducedness after inverting the affine line and in the Grothendieck ring of algebraic stacks with affine stabilizers.
+<!-- completed-motivic-nilpotents:end -->
