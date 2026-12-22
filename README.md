@@ -12676,3 +12676,8 @@ Twenty informal proofs connect [commuting subspaces and conjugacy classes](Commu
 
 - [Avoidance for a vector space of multipliers](SimilarityFactorization/Proof.md). For every infinite real set, one compact set of measure arbitrarily near one excludes all copies at nonzero slopes in a null vector space. Rational maps meet this space in full parameter dimension under a no-constant-span hypothesis. Every invertible matrix factors with all proper subsets generating polynomial algebras in the space. Exceptional slopes can also be made Lebesgue null and of Fourier dimension zero. The unrestricted conjecture remains open here.
 <!-- similarity-rational-factorization:end -->
+
+
+<!-- simultaneous-tests-22:start -->
+- [Simultaneous orbit sums](SimultaneousTests/Graphs.md), [Multiple branch intersections](SimultaneousTests/Rank.md), [Determinantal schemes of derivatives](SimultaneousTests/Slices.md), [Split Laurent tails](SimultaneousTests/Tails.md), [Simultaneous template occurrence](SimultaneousTests/Families.md).
+<!-- simultaneous-tests-22:end -->
