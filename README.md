@@ -12894,3 +12894,8 @@ Four sets of informal mathematical proofs build on questions of Ganz and Tomov.
 - [An interval of normalized nullity limits for one matrix](LimitIntervals/Towers.md) and [joint limits for tensor rank and Hilbert growth](LimitIntervals/Pencils.md). One residual chain can prescribe countably many limits independently for a fixed family of matrices in positive characteristic.
 - [Bell agreement with prescribed diagonal](LimitIntervals/Bell.md), [small supports on the cube](LimitIntervals/Cube.md), [exact local independence on modular fibers](LimitIntervals/Margins.md) and [sparse slicing witnesses under modular constraints](LimitIntervals/SlicingDesigns.md).
 <!-- limit-intervals:end -->
+
+
+<!-- similarity-menus:start -->
+- Partial results on Erdős similarity. [Simultaneous missing blocks](SimilarityMenus/Schedules.md) for geometric and growing-gap schedules, [arrays with independent entrywise choices](SimilarityMenus/Arrays.md), and [exceptional slopes](SimilarityMenus/Exceptional.md) for arbitrary infinite sets under doubling measures and along curves. The unrestricted conjecture remains open.
+<!-- similarity-menus:end -->
