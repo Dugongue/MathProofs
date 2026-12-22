@@ -12856,3 +12856,9 @@ Four sets of informal mathematical proofs build on questions of Ganz and Tomov.
 - [Integral catalyst budgets](CatalystBoundsAndGeometricRealizations/Saturation.md) are NEXP-hard under guaranteed feasibility, with NEXP-completeness for attaining a group bound on structured inputs. [Cubic incidences](CatalystBoundsAndGeometricRealizations/Cubics.md) recover arbitrary rational projective schemes intrinsically from second multiplication.
 - [Quartic families](CatalystBoundsAndGeometricRealizations/Tensors.md) realize projective birational models of affine space as graph closures of unique shortest schemes. [Quadratic dynamics](CatalystBoundsAndGeometricRealizations/Topology.md) realize arbitrary nonempty finite homotopy types as small links of linear images of whole attractors.
 <!-- catalyst-bounds-geometric-realizations:end -->
+
+
+<!-- optimal-catalysts-geometric-maps:start -->
+- [Integral catalysts](OptimalCatalystsAndGeometricMaps/Counting.md) at a group bound encode #EXP-complete counts of primitive diagonal isomorphism classes. [Cubic incidence algebras](OptimalCatalystsAndGeometricMaps/Intrinsic.md) recover tensor transporters and stabilizer component groups.
+- [An isolated quartic rank drop](OptimalCatalystsAndGeometricMaps/Birational.md) realizes arbitrary projective schemes in a fixed locus of limiting shortest schemes. [Deleting one scalar observation](OptimalCatalystsAndGeometricMaps/Dynamics.md) realizes every map between connected finite polyhedra up to homotopy on punctured images of attractors.
+<!-- optimal-catalysts-geometric-maps:end -->
