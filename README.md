@@ -12795,3 +12795,9 @@ Informal proofs of undecidable equilibrium stability under global pointwise conv
 <!-- cantor-subgroup-order:start -->
 - [Third-order arithmetic in the Cantor subgroup order](CantorSubgroupOrder/Proof.md). Pointclass rigidity, elementary transfer under forcing, and a [sharp rank bound for simultaneous recovery](CantorSubgroupOrder/Recovery.md).
 <!-- cantor-subgroup-order:end -->
+
+
+<!-- cubic-sections-quadratic-flows:start -->
+- [Cubic Veronese sections](CubicSectionsAndQuadraticFlows/Sections.md) realize arbitrary affine schemes and sequences of ideal powers. [Quadratic flows](CubicSectionsAndQuadraticFlows/Stability.md) have undecidable stability even with pointwise convergence to zero and a fixed diagonal linear part.
+- [Cubic normalizations](CubicSectionsAndQuadraticFlows/Pinching.md) prescribe fundamental groups on the singular locus and recover their characters as Brauer torsion. [Automatic relations](CubicSectionsAndQuadraticFlows/Cuts.md) exhibit a logarithmic threshold for the number of different continuations across a cut.
+<!-- cubic-sections-quadratic-flows:end -->
