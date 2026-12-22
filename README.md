@@ -12529,3 +12529,10 @@ A single letter change in a squarefree term simultaneously selects integer matri
 <!-- fibre-theorems-orthogonal:start -->
 [Gaussian fourth-moment fibres](FibreTheorems/Gaussian.md) are single orthogonal orbits in the stated ranges, with a sharp count of extra directional fifth moments. [Tensor products](FibreTheorems/Tensors.md) covers full-subrank cancellation, fractional matchings and field extensions. [Unbiased measurements](FibreTheorems/Analysis.md) gives robust rank constraints and a labelled classification. [Rings, fibrations and orbits](FibreTheorems/Geometry.md) treats uniform integer definitions, extension cutoffs and forward returns. Informal proofs with dependencies stated in each note.
 <!-- fibre-theorems-orthogonal:end -->
+
+
+<!-- essential-determinant-equations:start -->
+### Essential variables in determinant equations
+
+- [High-degree determinant equations at forms with many essential variables](EssentialDeterminantEquations/Proof.md). For any fixed fraction below one, explicit forms using that fraction of the full variable count require separating equations of degree exponential in the square of the matrix size. Below one half the forms also have polynomial total sparse bit length. The full variable count remains open here.
+<!-- essential-determinant-equations:end -->
