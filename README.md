@@ -12490,3 +12490,8 @@ A single letter change in a squarefree term simultaneously selects integer matri
 <!-- factorial-hankel-recovery:start -->
 [Factorial moment matrices](FactorialHankel/Recovery.md) recover bounded-degree relations on unions of polynomial images at common exponents with bounded gaps, with a border cubature lower bound. Informal deduction assuming Barez, Theorem 6.2.
 <!-- factorial-hankel-recovery:end -->
+
+
+<!-- portfolio-crossovers-triangular:start -->
+**Tensor restrictions, geometry and quantum measurements.** [Triangular tensors](PortfolioCrossovers/Triangular.md) realize affine solution schemes and encode global holomorphic restrictions despite local solutions. [Border rank](PortfolioCrossovers/Border.md) connects one-edge increments, splitting fields and motivic classes. [Disjoint lines](PortfolioCrossovers/Geometry.md) realize decision problems via scrolls. [Measurement compatibility](PortfolioCrossovers/Quantum.md) treats asymmetric noise, losses and auxiliary refinements. These are informal proofs with manuscript dependencies specified in each note.
+<!-- portfolio-crossovers-triangular:end -->
