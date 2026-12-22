@@ -12827,3 +12827,15 @@ These informal proofs extend questions about Tomov's flag tensors and Ganz's ten
 - [Cubic rigidity](CubicIncidenceAndDecisionProblems/Cubics.md) realizes affine schemes by simultaneous ordinary and symmetric secant sections and their shortest spanning incidences. [Disk fillings](CubicIncidenceAndDecisionProblems/Fillings.md) give an undecidable one-unit rank choice in a fixed five-parameter family. [Shifted primes](CubicIncidenceAndDecisionProblems/PrimeRanks.md) encode an enumerable complete existence problem at fixed tensor format.
 - [Quadratic stability](CubicIncidenceAndDecisionProblems/Attraction.md) is undecidable with only constant forcing varying, even under global pointwise convergence. [Automatic graphs](CubicIncidenceAndDecisionProblems/Coloring.md) support universal three-coloring tests with one edge insertion.
 <!-- cubic-incidence-and-decision-problems:end -->
+
+
+<!-- arithmetic-tensor-products:start -->
+### Integral tensor powers, catalysts and surface factorization
+
+Four sets of informal mathematical proofs build on questions of Ganz and Tomov.
+
+- [Integral growth](ArithmeticTensorProducts/Arithmetic.md) proves a six-copy criterion for subrank greater than one, removes a starting diagonal hypothesis from localization over subrings of the rationals, and gives finite formulas for lists with rank-one slices.
+- [Arbitrary catalysts](ArithmeticTensorProducts/Catalysts.md) replaces arbitrary returned tensors by diagonals for compatible weighted graph and tetrahedron products, and gives examples of arbitrarily large exact minimum auxiliary rank.
+- [Surface factorization](ArithmeticTensorProducts/Rigidity.md) classifies sums of products under mutual restriction in the orientable or characteristic-two setting, including automorphisms on supports. A projective-plane example exhibits the characteristic obstruction.
+- [Prime divisor records](ArithmeticTensorProducts/Fibers.md) gives large families with matching records near the square-root scale, pairwise border rank bounds after linear projections and entry changes, and universal integral restrictions under a dimension bound.
+<!-- arithmetic-tensor-products:end -->
