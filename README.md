@@ -12620,3 +12620,10 @@ Twenty informal proofs include [prescribed Hessian schemes on smooth rational cu
 - [Fixed coefficient projections](RecognitionAndEquations/Projection.md), [circuit realization and permanent extraction](RecognitionAndEquations/Circuit.md), [counting on tangent cones](RecognitionAndEquations/Tangent.md) and [projected secants](RecognitionAndEquations/Secants.md). The permanent transfer for separators requires a degree bound.
 - [Unprojected determinant recognition](RecognitionAndEquations/Adaptive.md). An NP-complete Boolean family, pointwise separator bounds and a generic randomized arithmetic tree lower bound using the earlier free-linear projection theorem. Informal proofs for review.
 <!-- recognition-and-equations:end -->
+
+
+<!-- tensor-spectral-geometry:start -->
+### [Tensor spectra, two-rank matrix spaces and smoothable covers](TensorSpectralGeometry/README.md)
+
+Twenty informal proofs cover [a boundary classification and identity extraction](TensorSpectralGeometry/Filtration.md), [projective geometry, finite-group characters and jets](TensorSpectralGeometry/Geometry.md), [network conversion](TensorSpectralGeometry/Networks.md), [smoothable covers of Gorenstein algebras](TensorSpectralGeometry/Covers.md), and [compact spectral sections and tensor walks](TensorSpectralGeometry/Sections.md).
+<!-- tensor-spectral-geometry:end -->
