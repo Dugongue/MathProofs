@@ -12424,3 +12424,8 @@ These are informal mathematical proofs.
 <!-- derivative-dimension-words:start -->
 - [Polynomial-space outputs in consecutive bits of a derivative dimension](DerivativeDimensionWords/Packing.md). One sparse form works over all fields. Related proofs cover [one middle matrix](DerivativeDimensionWords/Middle.md), [parity and characteristic dependence](DerivativeDimensionWords/Parity.md), [shifted partials](DerivativeDimensionWords/Shifted.md), [unique cactus schemes](DerivativeDimensionWords/GeoWord.md) and [geometric proof degree residues and secant equations](DerivativeDimensionWords/Residues.md).
 <!-- derivative-dimension-words:end -->
+
+
+<!-- integral-derivative-geometry:start -->
+- [Exact thresholds for derivative dimensions](IntegralDerivativeGeometry/Threshold.md). A single sparse form encodes a polynomial-space output simultaneously in its middle and total dimensions. Companion proofs give [one-variable comparison and simultaneous calibration](IntegralDerivativeGeometry/Calibration.md), [integral universality and prescribed torsion](IntegralDerivativeGeometry/Smith.md), [generic Jordan types](IntegralDerivativeGeometry/LinearCI.md), [integral linear-form powers](IntegralDerivativeGeometry/IntegralCI.md) and [derivation dimensions](IntegralDerivativeGeometry/Derivations.md).
+<!-- integral-derivative-geometry:end -->
