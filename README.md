@@ -12821,3 +12821,9 @@ These informal proofs extend questions about Tomov's flag tensors and Ganz's ten
 
 [The theorem](HardinClassification/Classification.md) classifies common linear recurrences and square diagonals for ordinary and tilted arrays at every alphabet size and stress. [Proofs and exact checks](HardinClassification/Certificates.md) cover the diagonal predictions and parameter identities. [Coefficient tables](HardinClassification/Coefficients.md) give 248 fixed-width generating functions. The proof is informal with reproducible integer computations.
 <!-- hardin-classification:end -->
+
+
+<!-- cubic-incidence-and-decision-problems:start -->
+- [Cubic rigidity](CubicIncidenceAndDecisionProblems/Cubics.md) realizes affine schemes by simultaneous ordinary and symmetric secant sections and their shortest spanning incidences. [Disk fillings](CubicIncidenceAndDecisionProblems/Fillings.md) give an undecidable one-unit rank choice in a fixed five-parameter family. [Shifted primes](CubicIncidenceAndDecisionProblems/PrimeRanks.md) encode an enumerable complete existence problem at fixed tensor format.
+- [Quadratic stability](CubicIncidenceAndDecisionProblems/Attraction.md) is undecidable with only constant forcing varying, even under global pointwise convergence. [Automatic graphs](CubicIncidenceAndDecisionProblems/Coloring.md) support universal three-coloring tests with one edge insertion.
+<!-- cubic-incidence-and-decision-problems:end -->
