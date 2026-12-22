@@ -12724,3 +12724,10 @@ Informal proofs extending Yuan and Sun. Attraction, minimal attraction and stabi
 - [Quadratic normalizations](QuadraticFibresAndSecantSections/Branches.md) realize any finitely presented affine scheme as the highest multiple locus, with clean proper branch intersections. [Smoothable derivative families and octic sections](QuadraticFibresAndSecantSections/Geometry.md) and [successive secant thresholds](QuadraticFibresAndSecantSections/Powers.md) realize determinantal products and finite sequences of ideal powers on one affine slice.
 - [Automatic hereditary graph constraints](QuadraticFibresAndSecantSections/Logic.md) realize closed solution spaces and completeness transitions. [Uniform subgraph demands](QuadraticFibresAndSecantSections/Graphs.md) give deterministic evasiveness and full-depth counts for families of disjoint paths and even cycles of linear total order.
 <!-- quadratic-fibres-secants-and-graphs:end -->
+
+
+<!-- wowii-domination-pair:start -->
+### Domination bounds in Written on the Wall II
+
+[Two proofs](DiscreteGrowth/Domination.md) give a family with unbounded additive violation of 302 and a strengthened matching bound implying 392d. Both proofs are informal.
+<!-- wowii-domination-pair:end -->
