@@ -12689,3 +12689,8 @@ Twenty informal proofs connect [commuting subspaces and conjugacy classes](Commu
 - [Critical bilinear images](CriticalTensorSlopes/Proof.md). For every infinite real set, the exceptional slopes can be made null for all the stated independent Frostman inputs at the noninteger critical threshold. The proof bounds the number of resonant dyadic shells. Surviving parameter pairs meet every regular curve in zero length.
 - [Fields of tensor factors](CriticalTensorSlopes/Fields.md). For entrywise products, all proper selections of factors can generate fields of excluded slopes simultaneously. A shear matrix explains why the same extension for ordinary matrix multiplication would require unrestricted avoidance. The full conjecture remains open here.
 <!-- critical-tensor-slopes:end -->
+
+
+<!-- simultaneous-applications-22:start -->
+- [Sharp adjacency query counts](SimultaneousApplications/Adjacency.md), [Descent of Laurent retractions](SimultaneousApplications/Descent.md), [Sparse masks and smoothable apolar algebras](SimultaneousApplications/Masks.md), [Clean determinant branch intersections](SimultaneousApplications/Orbit.md), [Effective hereditary selection](SimultaneousApplications/Suppliers.md).
+<!-- simultaneous-applications-22:end -->
