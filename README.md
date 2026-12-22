@@ -12606,3 +12606,10 @@ Twenty informal proofs cover [determinantal strata and class-two groups](TensorR
 
 - [Simultaneous degree and multiplication bounds](FreeLinearSeparators/Proof.md). A proposed proof gives sparse integral forms outside the size-d determinant orbit closure at which every separator has degree at least exp(c d^2) and needs at least c d^(5/2) border products even with free affine-linear operations. A trilinear projection theorem gives the product bound.
 <!-- free-linear-separators:end -->
+
+
+<!-- cubic-rank-universality:start -->
+### [Smooth cubics, tensor inequalities and algebraic complexity](CubicRankUniversality/README.md)
+
+Twenty informal proofs include [prescribed Hessian schemes on smooth rational cubics](CubicRankUniversality/Cubics.md), [smoothable covers and finite groups](CubicRankUniversality/Algebras.md), [network conversion and catalyst cancellation](CubicRankUniversality/Networks.md), [finite tests for universal rank inequalities](CubicRankUniversality/Inequalities.md), and [the transfer of these tests to cubics with prescribed geometry](CubicRankUniversality/Completion.md).
+<!-- cubic-rank-universality:end -->
