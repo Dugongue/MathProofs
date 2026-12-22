@@ -12731,3 +12731,10 @@ Informal proofs extending Yuan and Sun. Attraction, minimal attraction and stabi
 
 [Two proofs](DiscreteGrowth/Domination.md) give a family with unbounded additive violation of 302 and a strengthened matching bound implying 392d. Both proofs are informal.
 <!-- wowii-domination-pair:end -->
+
+
+<!-- universal-dynamics:start -->
+### [Stability inside global convergence](UniversalDynamics/README.md)
+
+Informal proofs of undecidable equilibrium stability under global pointwise convergence and in a single homogeneous polynomial field. Further results cover unit-rate copying, stationary schemes, prescribed topology and exact query costs for attractor images.
+<!-- universal-dynamics:end -->
