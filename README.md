@@ -12694,3 +12694,8 @@ Twenty informal proofs connect [commuting subspaces and conjugacy classes](Commu
 <!-- simultaneous-applications-22:start -->
 - [Sharp adjacency query counts](SimultaneousApplications/Adjacency.md), [Descent of Laurent retractions](SimultaneousApplications/Descent.md), [Sparse masks and smoothable apolar algebras](SimultaneousApplications/Masks.md), [Clean determinant branch intersections](SimultaneousApplications/Orbit.md), [Effective hereditary selection](SimultaneousApplications/Suppliers.md).
 <!-- simultaneous-applications-22:end -->
+
+
+<!-- tensor-determinant-reductions:start -->
+- Special-linear to ordinary tensor isomorphism on restricted families. [Complementary subspaces](TensorDeterminantReductions/Descent.md), [Intrinsic flags with small quotients](TensorDeterminantReductions/Filtration.md), [Nonvanishing Koszul determinants under power conditions](TensorDeterminantReductions/Koszul.md), [Split pencils including singular summands](TensorDeterminantReductions/Pencils.md).
+<!-- tensor-determinant-reductions:end -->
