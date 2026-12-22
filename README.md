@@ -12448,3 +12448,10 @@ Attach a private two-edge path at each vertex of a finite hypergraph with nonemp
 
 Three Lean proofs isolate the admissible cuts of an intersecting antichain, eliminate paired private pivots, and identify the integral Schur complement of an invertible internal block.
 <!-- apolar-switch-formal:end -->
+
+
+<!-- apolar-switch-proof:start -->
+### [One letter selects a list of integral catalecticants](ApolarSwitch/Proof.md)
+
+A single letter change in a squarefree term simultaneously selects integer matrices in several derivative orders, up to explicit fixed identity and zero blocks. Complementary orders give transposes and the middle gets both blocks. The proof gives concise, absolutely irreducible forms with binary coefficients and prescribed characteristic-dependent rank differences under an address-size bound. The construction is proved in prose. Three supporting lemmas are formalized in Lean.
+<!-- apolar-switch-proof:end -->
