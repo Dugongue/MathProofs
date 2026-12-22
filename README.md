@@ -12785,3 +12785,8 @@ Informal proofs of undecidable equilibrium stability under global pointwise conv
 <!-- cubic-gonality-gaps:start -->
 - [Unbounded gonality gaps in simple cubic graphs](CubicGonalityGaps/README.md). The difference between multiplicity-free and divisorial gonality is unbounded. Infinitely many connected simple cubic graphs exhibit a strict gap at each divisorial gonality of at least five.
 <!-- cubic-gonality-gaps:end -->
+
+
+<!-- parity-lasserre-ranks:start -->
+- [Lasserre ranks on two parity relaxations](ParityLasserreRanks/README.md). The bisubmodular intersection rank falls short of k by order $\sqrt{k}$ and the linear matroid parity rank is asymptotic to d.
+<!-- parity-lasserre-ranks:end -->
