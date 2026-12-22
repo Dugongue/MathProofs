@@ -12475,3 +12475,8 @@ A single letter change in a squarefree term simultaneously selects integer matri
 <!-- three-responses-automata-graph-copies:start -->
 - [Three existential responses in CNF dependency quantification](ThreeResponsesAndTreeConsistency/Triangle.md), [no private bits](ThreeResponsesAndTreeConsistency/BareTriangle.md) and [the join-tree boundary](ThreeResponsesAndTreeConsistency/JoinTree.md). Further proofs treat [tree automaton consistency](ThreeResponsesAndTreeConsistency/Consistency.md), [minimizing nonzero transitions](ThreeResponsesAndTreeConsistency/Transitions.md), [induced graph copies and limit Borel complexity](ThreeResponsesAndTreeConsistency/Copies.md), [finite-height trees](ThreeResponsesAndTreeConsistency/FiniteTrees.md) and [a copy problem of omega-jump degree](ThreeResponsesAndTreeConsistency/Omega.md).
 <!-- three-responses-automata-graph-copies:end -->
+
+
+<!-- determinant-transport-charts:start -->
+- [Deterministic prescribed-determinant tensor isomorphism with a fixed slice bound](DeterminantTransportCharts/FixedSlices.md) over variable finite fields, with a quiver extension. Companion reductions use [transporter equations](DeterminantTransportCharts/Moments.md), [Frobenius multiplication](DeterminantTransportCharts/Frobenius.md) and [Pfaffian factors](DeterminantTransportCharts/Pfaffians.md).
+<!-- determinant-transport-charts:end -->
