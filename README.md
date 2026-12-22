@@ -12495,3 +12495,8 @@ A single letter change in a squarefree term simultaneously selects integer matri
 <!-- portfolio-crossovers-triangular:start -->
 **Tensor restrictions, geometry and quantum measurements.** [Triangular tensors](PortfolioCrossovers/Triangular.md) realize affine solution schemes and encode global holomorphic restrictions despite local solutions. [Border rank](PortfolioCrossovers/Border.md) connects one-edge increments, splitting fields and motivic classes. [Disjoint lines](PortfolioCrossovers/Geometry.md) realize decision problems via scrolls. [Measurement compatibility](PortfolioCrossovers/Quantum.md) treats asymmetric noise, losses and auxiliary refinements. These are informal proofs with manuscript dependencies specified in each note.
 <!-- portfolio-crossovers-triangular:end -->
+
+
+<!-- structural-crossovers-witt:start -->
+[Witt operators](StructuralCrossovers/Witt.md) classify polynomial Frobenius combinations over the integers and distinguish p-adic shift directions. [Hanner inequalities](StructuralCrossovers/Analysis.md) give dimension-free stability and frame entropy bounds. [Analytic rank](StructuralCrossovers/Ranks.md) connects sparse tensors, counting and prime densities. [Curves on hypersurfaces](StructuralCrossovers/Moduli.md) treats isomorphism, decision problems and local agreement. Informal proofs with dependencies stated in each note.
+<!-- structural-crossovers-witt:end -->
