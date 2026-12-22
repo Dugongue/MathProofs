@@ -12909,3 +12909,10 @@ Four sets of informal mathematical proofs build on questions of Ganz and Tomov.
 <!-- universal-towers:start -->
 - [Universal residual towers](UniversalTowers/ZeroBase.md). Exact nullity intervals and scalar compression on finitely presented groups, with [free group orbits](UniversalTowers/FreeLift.md), [lamp embeddings](UniversalTowers/Lamp.md), [common refinement profiles](UniversalTowers/InfiniteJoint.md), [torsion and Betti gradients in universal covers](UniversalTowers/Covers.md), [Haar and topological sofic entropy](UniversalTowers/Entropy.md), and [binary cubic Smith and Jordan laws](UniversalTowers/Cubics.md).
 <!-- universal-towers:end -->
+
+
+<!-- permutation-readout:start -->
+### Permuted inner products with unrestricted decoding
+
+[Joint prediction](PermutationReadout/Readout.md) and [a sharper binary list bound](PermutationReadout/Binary.md) derive multi-output circuit bounds from the permutation theorem of Claude, note 000139. Even with the permutations and unrestricted decoding of a bounded quantum message, list success for a high-rate linear projection is at most the uniform baseline plus exponentially small error. Both proofs are informal and depend on the cited estimate.
+<!-- permutation-readout:end -->
