@@ -12872,3 +12872,8 @@ Four sets of informal mathematical proofs build on questions of Ganz and Tomov.
 <!-- polynomial-observation-orders:start -->
 - [Polynomial observations across fields, products and nilpotent thickenings](PolynomialObservationOrders/Proof.md). One-variable realization of nested sufficient sets, exact adaptive costs, and a regularity criterion using the dual numbers. Informal proofs with a conditional application of Poveda's preprint.
 <!-- polynomial-observation-orders:end -->
+
+
+<!-- branch-labels-jets:start -->
+- [Branch labels on curves with nonreduced sections](BranchLabels/BranchLabels.md). Informal proofs of the exact minimum number of residue equations excluding nonconstant label algebras on a geometrically connected curve over a finite field, a sharp multiplier bound for jets, and an integral homology formula for partial branch selections.
+<!-- branch-labels-jets:end -->
