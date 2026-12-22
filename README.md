@@ -12882,3 +12882,9 @@ Four sets of informal mathematical proofs build on questions of Ganz and Tomov.
 <!-- three-discrete-theorems:start -->
 - [Multiple cube covers](ThreeDiscreteTheorems/Covers.md), [filtered Bell gluing](ThreeDiscreteTheorems/Gluing.md) and [simultaneous modular margins](ThreeDiscreteTheorems/Margins.md). Written proofs of the exact indexed cover minimum, a missing-basis formula and a relabeling criterion for bipartite graphs.
 <!-- three-discrete-theorems:end -->
+
+
+<!-- discrete-extensions-1222:start -->
+- [Subset-sum multiplicity gaps](DiscreteExtensions/Multiplicity.md), [spectral bounds for sliced cubes](DiscreteExtensions/Slicing.md) and [Hilbert functions from mean tensor bias](DiscreteExtensions/Pencils.md).
+- [Balanced arrays and local cuts](DiscreteExtensions/Balance.md), [narrow separators in layer families](DiscreteExtensions/Layers.md), [fixed-diagonal Bell gluing](DiscreteExtensions/GluingRange.md) and [iterated accumulation of tower nullities](DiscreteExtensions/Towers.md).
+<!-- discrete-extensions-1222:end -->
