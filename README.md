@@ -12755,3 +12755,8 @@ Informal proofs of undecidable equilibrium stability under global pointwise conv
 <!-- uniform-realization-theorems:start -->
 - [Locality of automatic constraints](UniformRealizationTheorems/Local.md) gives a sharp transition between effective selection and realization of arbitrary effectively closed classes. [Projective normalizations](UniformRealizationTheorems/Projective.md) prescribe conductor schemes and multiple loci. [Symmetric and ordinary tensors](UniformRealizationTheorems/Forms.md) realize schemes by minimal spanning incidences.
 <!-- uniform-realization-theorems:end -->
+
+
+<!-- decision-switches:start -->
+- [Decidable selections of lengths and box tilings](DecisionSwitches/Palettes.md), [regular subdivisions and graph logic](DecisionSwitches/Walls.md), and [optimal batches of halting queries](DecisionSwitches/Queries.md). Informal proofs of classification and realization theorems.
+<!-- decision-switches:end -->
