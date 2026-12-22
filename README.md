@@ -12928,3 +12928,10 @@ Four manuscripts of informal proofs develop questions from Ganz and Nunley.
 - [Programmable periods](IndexCodingWidths/Spectra.md) realizes unbounded eventual divisors and gives an explicit scale for transfer over every prime.
 - [Rational thresholds](IndexCodingWidths/Threshold.md) transfers exact linear widths to every rational rate above two and classifies the characteristics of finite attainment.
 <!-- index-coding-widths-nunley:end -->
+
+
+<!-- indexed-gate-bounds:start -->
+### Gate bounds for indexed inner products
+
+[Exact Boolean circuits](IndexedGateBounds/Direct.md) retain the full signed movement exponent of Claude's note 000139 for its total language. The proof extends to a monotone DNF and gives a tradeoff with the number of distinct positive witness counts. [Quantum circuits](IndexedGateBounds/Quantum.md) admit a linear-cost simulation per copy for preserving one correlation, raising the permutation lower bound from a cubic to a quartic factor in the source parameter $d$, up to constants. Both are informal derivations from the cited signed-sum theorems. The exponents remain nonnumerical.
+<!-- indexed-gate-bounds:end -->
