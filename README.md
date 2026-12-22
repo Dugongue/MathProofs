@@ -12579,3 +12579,8 @@ These Lean proofs develop arguments from [Alman, Conner, Michałek and Vassilevs
 - [Curvature estimate](TensorRankTransfers/HexArc.lean) retains at least half the baseline under the radial budget and single-crossing hypotheses. A two-point law realizes equality for these moment constraints.
 - [Enclosing balls](TensorRankTransfers/HexDisk.lean) gives a cycle inequality in real inner product spaces, sharp duality under balanced boundary contacts, and stability of the center.
 <!-- tensor-rank-transfers:end -->
+
+
+<!-- evasiveness-beyond-homomorphisms:start -->
+- [Evasiveness beyond homomorphism preservation](EvasivenessBeyondHomomorphisms/Modules.md). A matching-layer splitting and comparison on graphs with large modules. Further sufficient conditions use [growing forbidden families](EvasivenessBeyondHomomorphisms/Growing.md), [linear forests](EvasivenessBeyondHomomorphisms/Forests.md) and [vertex-block influence](EvasivenessBeyondHomomorphisms/Influence.md). These informal proofs concern restricted classes of monotone properties. The unrestricted conjecture remains open here.
+<!-- evasiveness-beyond-homomorphisms:end -->
