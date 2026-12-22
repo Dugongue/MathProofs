@@ -12436,3 +12436,8 @@ These are informal mathematical proofs.
 
 Attach a private two-edge path at each vertex of a finite hypergraph with nonempty edges. Two maximal matchings are connected by single-edge exchanges exactly when their core matchings are connected by swaps in which neither directional difference of covered vertex sets contains an edge. If no edge properly contains another, this condition reduces to the exchanged edges sharing a vertex. Thus the connected components correspond to matching slide components on the original hypergraph, including ordinary simple graphs.
 <!-- pendant-exchange-components:end -->
+
+
+<!-- sparse-border-waring:start -->
+- [PSPACE-hardness of complex border Waring rank for sparse forms](SparseBorderWaring/Border.md). The reduction uses variable degree, binary thresholds and a [smoothable algebra built from a configuration forest](SparseBorderWaring/Grid.md). Further results cover [single signs and tensor powers](SparseBorderWaring/Powers.md), [support rank defects](SparseBorderWaring/Support.md) and [generic Jordan block counts in all characteristics](SparseBorderWaring/Generic.md).
+<!-- sparse-border-waring:end -->
