@@ -12507,3 +12507,8 @@ A single letter change in a squarefree term simultaneously selects integer matri
 
 - [Exponential circuit size for every separator of a sparse form](CycleSeparators/Proof.md). For d = 102k, a sparse integral form of polynomial bit length forces at least 2^(2k) - 1 binary gates even in the border model with individual coefficient inputs. The proof uses disjoint cycle orientations and a singular scheme degree comparison.
 <!-- cycle-separator-exponential:end -->
+
+
+<!-- transfer-theorems-gaussian:start -->
+[Gaussian mixtures](TransferTheorems/Moments.md) have an exact fourth-order generic finiteness threshold in dimensions at least seven. At the threshold, one fixed fifth moment suffices for generic recovery up to relabeling. [Pure braid subgroups](TransferTheorems/Braids.md) exhibit universal Nielsen equivalence despite identical finite images. [Tensor decompositions](TransferTheorems/Tensors.md) treat rigidity, local schemes and constrained cubics. [Geometry](TransferTheorems/Geometry.md) treats holomorphic selection, obstruction cones and companions. Informal arguments with dependencies stated in each note.
+<!-- transfer-theorems-gaussian:end -->
