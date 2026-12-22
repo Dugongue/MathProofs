@@ -12862,3 +12862,8 @@ Four sets of informal mathematical proofs build on questions of Ganz and Tomov.
 - [Integral catalysts](OptimalCatalystsAndGeometricMaps/Counting.md) at a group bound encode #EXP-complete counts of primitive diagonal isomorphism classes. [Cubic incidence algebras](OptimalCatalystsAndGeometricMaps/Intrinsic.md) recover tensor transporters and stabilizer component groups.
 - [An isolated quartic rank drop](OptimalCatalystsAndGeometricMaps/Birational.md) realizes arbitrary projective schemes in a fixed locus of limiting shortest schemes. [Deleting one scalar observation](OptimalCatalystsAndGeometricMaps/Dynamics.md) realizes every map between connected finite polyhedra up to homotopy on punctured images of attractors.
 <!-- optimal-catalysts-geometric-maps:end -->
+
+
+<!-- exact-cubic-genera:start -->
+- [Exact genera of cubics and local algebras](CubicCompanions/README.md). For each positive integer $m$, three corresponding genera have exactly $2^m$ classes. Related proofs compare [minimal secant singularities](CubicCompanions/Slices.md) and realize [quadratic equations by degrees on closed seven-manifolds](CubicCompanions/Quadrics.md).
+<!-- exact-cubic-genera:end -->
