@@ -12591,3 +12591,11 @@ These Lean proofs develop arguments from [Alman, Conner, Michałek and Vassilevs
 
 Twenty informal proofs cover [determinantal strata and class-two groups](TensorRankGeometry/Geometry.md), [sharp slice rank profiles of all powers](TensorRankGeometry/Slices.md), [spectral separation and product compatibility](TensorRankGeometry/Spectrum.md), and [symmetric tensors and Gorenstein algebras](TensorRankGeometry/Algebras.md). The extremal rank results use the rectangular theorem of Alman, Conner, Michałek and Vassilevska Williams.
 <!-- tensor-rank-geometry:end -->
+
+
+<!-- observation-geometry:start -->
+- [Explicit determinant sections](ObservationGeometry/Determinant.md), [invariant forms in every degree from three onwards](ObservationGeometry/Powers.md) and [cubic sections](ObservationGeometry/Cubics.md). The determinant construction realizes schemes in up to k² − 3 variables at order k ≥ 5 with degree bound k.
+- [Constant-support determinant outsiders](ObservationGeometry/Separators.md). Exponential lower bounds for every separator with individual coefficient inputs.
+- [Adaptive tomography](ObservationGeometry/Tomography.md). A sharp transition in the measurement budget at square-root noise and an adaptive dimension bound with faults.
+- [Infinite-memory diagonal measures](ObservationGeometry/Dimension.md). An extension conditional on the finite-state entropy argument. These are informal mathematical proofs for review.
+<!-- observation-geometry:end -->
