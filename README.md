@@ -12567,7 +12567,9 @@ A single letter change in a squarefree term simultaneously selects integer matri
 
 
 <!-- tensor-rank-transfers:start -->
-### Tensor rank and comparison inequalities
+### [Tensor rank and comparison inequalities](TensorRankTransfers/README.md)
+
+The [theorem guide](TensorRankTransfers/README.md) explains the five Lean files. Two informal notes cover [sharp slice rank tradeoffs, binary tensors and symmetric padding](TensorRankTransfers/SliceRank.md) and [direct sums with unequal product bounds and optimal curvature estimates](TensorRankTransfers/Comparisons.md).
 
 These Lean proofs develop arguments from [Alman, Conner, Michałek and Vassilevska Williams](https://hexagonmath.org/2612.05793v1).
 
