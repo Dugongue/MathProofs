@@ -12613,3 +12613,10 @@ Twenty informal proofs cover [determinantal strata and class-two groups](TensorR
 
 Twenty informal proofs include [prescribed Hessian schemes on smooth rational cubics](CubicRankUniversality/Cubics.md), [smoothable covers and finite groups](CubicRankUniversality/Algebras.md), [network conversion and catalyst cancellation](CubicRankUniversality/Networks.md), [finite tests for universal rank inequalities](CubicRankUniversality/Inequalities.md), and [the transfer of these tests to cubics with prescribed geometry](CubicRankUniversality/Completion.md).
 <!-- cubic-rank-universality:end -->
+
+
+<!-- recognition-and-equations:start -->
+- [Sharp defining degree from fourth-order determinant observations](RecognitionAndEquations/Fourth.md). For order k on 2k² variables the worst set-theoretic degree is 2^Θ(k⁴).
+- [Fixed coefficient projections](RecognitionAndEquations/Projection.md), [circuit realization and permanent extraction](RecognitionAndEquations/Circuit.md), [counting on tangent cones](RecognitionAndEquations/Tangent.md) and [projected secants](RecognitionAndEquations/Secants.md). The permanent transfer for separators requires a degree bound.
+- [Unprojected determinant recognition](RecognitionAndEquations/Adaptive.md). An NP-complete Boolean family, pointwise separator bounds and a generic randomized arithmetic tree lower bound using the earlier free-linear projection theorem. Informal proofs for review.
+<!-- recognition-and-equations:end -->
