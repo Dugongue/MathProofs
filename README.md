@@ -12839,3 +12839,8 @@ Four sets of informal mathematical proofs build on questions of Ganz and Tomov.
 - [Surface factorization](ArithmeticTensorProducts/Rigidity.md) classifies sums of products under mutual restriction in the orientable or characteristic-two setting, including automorphisms on supports. A projective-plane example exhibits the characteristic obstruction.
 - [Prime divisor records](ArithmeticTensorProducts/Fibers.md) gives large families with matching records near the square-root scale, pairwise border rank bounds after linear projections and entry changes, and universal integral restrictions under a dimension bound.
 <!-- arithmetic-tensor-products:end -->
+
+
+<!-- cubic-rank-shortest-schemes:start -->
+- [Counting shortest cubic spanning schemes](CubicRankAndShortestSchemes/Incidence.md) encodes accepting inputs bijectively, even with three independent slots. [Recovery identities](CubicRankAndShortestSchemes/Transfer.md) and [reduced Boolean completions](CubicRankAndShortestSchemes/Gorenstein.md) give the scheme-level classification. [Truncated local algebras](CubicRankAndShortestSchemes/Completion.md) give exact rank formulas and hardness at fixed singular set and Hessian determinant for each format.
+<!-- cubic-rank-shortest-schemes:end -->
