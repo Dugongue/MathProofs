@@ -12718,3 +12718,9 @@ Informal proofs extending Yuan and Sun. Attraction, minimal attraction and stabi
 <!-- reverse-math-reductions:start -->
 - [Witness ladders](ReverseMathReductions/RMWitnessLadder.lean), [observation compactness](ReverseMathReductions/RMBarDuality.lean) and [sparse Ramsey reductions](ReverseMathReductions/RMPairReductions.lean). Lean proofs identify the exact walk budget for existential tests, dualize directed observations and give simultaneous tail homogeneity with prescribed gaps. These statements are semantic. Their strength over weak subsystems is left open.
 <!-- reverse-math-reductions:end -->
+
+
+<!-- quadratic-fibres-secants-and-graphs:start -->
+- [Quadratic normalizations](QuadraticFibresAndSecantSections/Branches.md) realize any finitely presented affine scheme as the highest multiple locus, with clean proper branch intersections. [Smoothable derivative families and octic sections](QuadraticFibresAndSecantSections/Geometry.md) and [successive secant thresholds](QuadraticFibresAndSecantSections/Powers.md) realize determinantal products and finite sequences of ideal powers on one affine slice.
+- [Automatic hereditary graph constraints](QuadraticFibresAndSecantSections/Logic.md) realize closed solution spaces and completeness transitions. [Uniform subgraph demands](QuadraticFibresAndSecantSections/Graphs.md) give deterministic evasiveness and full-depth counts for families of disjoint paths and even cycles of linear total order.
+<!-- quadratic-fibres-secants-and-graphs:end -->
