@@ -12599,3 +12599,10 @@ Twenty informal proofs cover [determinantal strata and class-two groups](TensorR
 - [Adaptive tomography](ObservationGeometry/Tomography.md). A sharp transition in the measurement budget at square-root noise and an adaptive dimension bound with faults.
 - [Infinite-memory diagonal measures](ObservationGeometry/Dimension.md). An extension conditional on the finite-state entropy argument. These are informal mathematical proofs for review.
 <!-- observation-geometry:end -->
+
+
+<!-- free-linear-separators:start -->
+### Determinant separators with free linear operations
+
+- [Simultaneous degree and multiplication bounds](FreeLinearSeparators/Proof.md). A proposed proof gives sparse integral forms outside the size-d determinant orbit closure at which every separator has degree at least exp(c d^2) and needs at least c d^(5/2) border products even with free affine-linear operations. A trilinear projection theorem gives the product bound.
+<!-- free-linear-separators:end -->
