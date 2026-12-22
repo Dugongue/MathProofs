@@ -12641,3 +12641,10 @@ Twenty informal proofs cover [a boundary classification and identity extraction]
 - [Waring observations](OrbitDegreesAndCycles/Waring.md). Sharp d^Θ(r²) defining degree for selected coefficients at rank r on r variables, with recognition and counting applications.
 - [Evasiveness of exact cycle containment](OrbitDegreesAndCycles/Cycles.md) for all lengths and orders, including any set of odd lengths. These are informal proofs for review.
 <!-- orbit-degrees-and-cycles:end -->
+
+
+<!-- socle-three-lifting:start -->
+### Lifting Gorenstein points of socle degree at most three
+
+- [Unramified lifting and the smooth locus](SocleThreeLifting/Proof.md). A proposed proof shows that every local Gorenstein point of socle degree at most three on the full Hilbert scheme of points in affine space over the integers lies in the closure of smooth characteristic-zero points. Unramified lifting also excludes ramified types. Murphy's law up to smooth equivalence therefore fails in this range.
+<!-- socle-three-lifting:end -->
