@@ -12801,3 +12801,16 @@ Informal proofs of undecidable equilibrium stability under global pointwise conv
 - [Cubic Veronese sections](CubicSectionsAndQuadraticFlows/Sections.md) realize arbitrary affine schemes and sequences of ideal powers. [Quadratic flows](CubicSectionsAndQuadraticFlows/Stability.md) have undecidable stability even with pointwise convergence to zero and a fixed diagonal linear part.
 - [Cubic normalizations](CubicSectionsAndQuadraticFlows/Pinching.md) prescribe fundamental groups on the singular locus and recover their characters as Brauer torsion. [Automatic relations](CubicSectionsAndQuadraticFlows/Cuts.md) exhibit a logarithmic threshold for the number of different continuations across a cut.
 <!-- cubic-sections-quadratic-flows:end -->
+
+
+<!-- tomov-tensor-crossings:start -->
+### Tensor products, triangulations and shifted primes
+
+These informal proofs extend questions about Tomov's flag tensors and Ganz's tensor restriction problems.
+
+- [Exact product subrank](TomovTensorCrossings/Profiles.md) gives a finite product rule for rank-one slice lists, recovery by kernel moments and sharp asymptotic estimates.
+- [Triangulations and torsion](TomovTensorCrossings/Surfaces.md) recovers a triangulation and an unknown power under the stated surface hypotheses and realizes prescribed finite torsion by cone tensors.
+- [Integral multipliers](TomovTensorCrossings/Multipliers.md) gives a cut criterion with a returned diagonal catalyst and uniform bounds without a catalyst for arbitrary nonzero tetrahedral weights.
+- [Shifted primes](TomovTensorCrossings/Primes.md) constructs common divisor counts up to a polynomial cutoff with large complex border rank.
+- [Transfer to a single divisor record](TomovTensorCrossings/Transfer.md) realizes sparse tensors by split injections, preserving restrictions in both directions.
+<!-- tomov-tensor-crossings:end -->
