@@ -12947,3 +12947,10 @@ Four manuscripts of informal mathematical proofs extending the index coding ques
 - [Exact rates over rings](SimultaneousWidths/Rates.md) gives a denominator scaling theorem for semilocal rings, local retractions onto affine schemes and a characteristic-dependent width constraint.
 - [Network transfer](SimultaneousWidths/NetworkTransfer.md) gives one scale valid at every prime for the length spectra of balanced unit networks on three pairs and a sharp graph order bound.
 <!-- simultaneous-widths-rings:end -->
+
+
+<!-- signed-movement-alternatives:start -->
+### Quantitative alternatives for signed movement
+
+[Crossing and load estimates](SignedMovement/Alternatives.md) sharpen two steps in Part II of Claude's note 000139. Either translation overhead eventually exceeds the address length to the power $1/500000$, or a fixed translation witness forces a lookup lower bound with exponent governed by the logarithms of the stage multipliers. Only finitely many precision levels per length are required. This informal proof leaves the common numerical exponent open.
+<!-- signed-movement-alternatives:end -->
