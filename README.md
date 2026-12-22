@@ -12662,3 +12662,10 @@ Twenty informal proofs connect [commuting subspaces and conjugacy classes](Commu
 
 - [A sufficient condition for measure nonuniversality](PhaseCompression/Proof.md) permits independent infinite digit strings on each point and covers sparse powers of a quadratic unit outside the rational grid criterion. The proof also gives simultaneous nonlinear avoidance under the stated regularity and scale assumptions. The unrestricted conjecture remains open here.
 <!-- similarity-phase-compression:end -->
+
+
+<!-- sign-tensor-similarity:start -->
+### Tensor sign rank and simultaneous Erdős similarity avoidance
+
+- [Sign tensors, tensor trains and simultaneous avoidance](TensorSimilarity/Proof.md). One compact set of measure arbitrarily close to one avoids all affine copies of a family of patterns with a bound on the sign rank of their digit tensors. Removing the bound in the full digit case makes every positive-measure set contain a translate of some member. The result also treats nonlinear images and gives entropy and flattening estimates for selection rules. The unrestricted similarity conjecture remains open here.
+<!-- sign-tensor-similarity:end -->
