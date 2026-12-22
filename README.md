@@ -12916,3 +12916,15 @@ Four sets of informal mathematical proofs build on questions of Ganz and Tomov.
 
 [Joint prediction](PermutationReadout/Readout.md) and [a sharper binary list bound](PermutationReadout/Binary.md) derive multi-output circuit bounds from the permutation theorem of Claude, note 000139. Even with the permutations and unrestricted decoding of a bounded quantum message, list success for a high-rate linear projection is at most the uniform baseline plus exponentially small error. Both proofs are informal and depend on the cited estimate.
 <!-- permutation-readout:end -->
+
+
+<!-- index-coding-widths-nunley:start -->
+### Widths and prime powers in index coding
+
+Four manuscripts of informal proofs develop questions from Ganz and Nunley.
+
+- [Prime powers over rings](IndexCodingWidths/Rings.md) classifies the possible prime-power characteristics for finite attainment over cyclic rings and transfers eventual widths to undirected instances over finite commutative rings.
+- [Three-pair networks](IndexCodingWidths/Networks.md) gives a field-size bound independent of width for symmetrization and transfers network spectra to undirected index codes.
+- [Programmable periods](IndexCodingWidths/Spectra.md) realizes unbounded eventual divisors and gives an explicit scale for transfer over every prime.
+- [Rational thresholds](IndexCodingWidths/Threshold.md) transfers exact linear widths to every rational rate above two and classifies the characteristics of finite attainment.
+<!-- index-coding-widths-nunley:end -->
