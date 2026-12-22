@@ -12780,3 +12780,8 @@ Informal proofs of undecidable equilibrium stability under global pointwise conv
 
 [Minimal common recurrences](ArrayRecurrences/Stress.md) proves 22 empirical order predictions by R. H. Hardin using one spectral argument with reproducible integer calculations. [Radial circles and independent domination](ArrayRecurrences/Graphs.md) refutes Written on the Wall II 154 and proves 418b. Both notes give informal proofs.
 <!-- hardin-recurrences-graph-inequalities:end -->
+
+
+<!-- cubic-gonality-gaps:start -->
+- [Unbounded gonality gaps in simple cubic graphs](CubicGonalityGaps/README.md). The difference between multiplicity-free and divisorial gonality is unbounded. Infinitely many connected simple cubic graphs exhibit a strict gap at each divisorial gonality of at least five.
+<!-- cubic-gonality-gaps:end -->
