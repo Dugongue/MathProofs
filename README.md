@@ -12988,3 +12988,8 @@ Five manuscripts of informal mathematical proofs.
 - [Replicator dynamics](GraphStatesAndDynamics/Flows.md) studies the rotation set and stable invariant sets of one fixed game.
 - [Prime records](GraphStatesAndDynamics/PrimeRecords.md) gives error bounds for distinguishing prime-alphabet width records. The worst-case variant assumes the cited four-shift radical estimate.
 <!-- graph-states-and-dynamics:end -->
+
+
+<!-- four-extremal-completion-notes:start -->
+- [Four notes on extremal problems and matrix completion](FourExtremalAndCompletionNotes/README.md) — Rank-two universality with five observations per line, sharp Bernoulli parameter stability, two-sided rooted forest counts and parity in extremal trees. Informal proofs.
+<!-- four-extremal-completion-notes:end -->
