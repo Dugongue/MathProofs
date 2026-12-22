@@ -12965,3 +12965,8 @@ Four manuscripts of informal mathematical proofs extending the index coding ques
 
 A sharp erasure law for orthogonal arrays, bounded integral generation by local matching exchanges, and exact recovery of top cohomology from matching differences. Includes mathematical proofs and conditional public-key applications.
 <!-- coalitions-and-matchings-v1:end -->
+
+
+<!-- critical-similarity:start -->
+- Partial results on Erdős similarity. [Translated finite slope sets](CriticalSimilarity/TranslatedMenus.md) admit arbitrarily slow exceptional growth for every infinite pattern. [Critical bilinear rigidity](CriticalSimilarity/Rigidity.md) gives [simultaneous avoidance for mixed phases](CriticalSimilarity/Mixed.md). A [logarithmic gap bound](CriticalSimilarity/CriticalGaps.md) quantifies the measure cost on prescribed slope sets. The unrestricted conjecture remains open.
+<!-- critical-similarity:end -->
