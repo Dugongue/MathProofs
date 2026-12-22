@@ -12773,3 +12773,10 @@ Informal proofs of undecidable equilibrium stability under global pointwise conv
 <!-- hexagon-density-bounds:start -->
 - [Sharp polynomial density bounds on compact homogeneous manifolds](HexagonDensityBounds/README.md). A direct proof of the quadratic upper rate in Conjecture 7.4 of Goel for unitary groups and exceptional flags, with a matching lower bound for squared distance.
 <!-- hexagon-density-bounds:end -->
+
+
+<!-- hardin-recurrences-graph-inequalities:start -->
+### Constant-stress arrays and graph inequalities
+
+[Minimal common recurrences](ArrayRecurrences/Stress.md) proves 22 empirical order predictions by R. H. Hardin using one spectral argument with reproducible integer calculations. [Radial circles and independent domination](ArrayRecurrences/Graphs.md) refutes Written on the Wall II 154 and proves 418b. Both notes give informal proofs.
+<!-- hardin-recurrences-graph-inequalities:end -->
