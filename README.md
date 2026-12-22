@@ -12648,3 +12648,10 @@ Twenty informal proofs cover [a boundary classification and identity extraction]
 
 - [Unramified lifting and the smooth locus](SocleThreeLifting/Proof.md). A proposed proof shows that every local Gorenstein point of socle degree at most three on the full Hilbert scheme of points in affine space over the integers lies in the closure of smooth characteristic-zero points. Unramified lifting also excludes ramified types. Murphy's law up to smooth equivalence therefore fails in this range.
 <!-- socle-three-lifting:end -->
+
+
+<!-- commuting-geometry-powers:start -->
+### [Commuting geometry, algebra powers and spectral fluctuations](CommutingGeometry/README.md)
+
+Twenty informal proofs connect [commuting subspaces and conjugacy classes](CommutingGeometry/Commuting.md), [smoothable cover growth](CommutingGeometry/Covers.md), [sharp identity extraction and spectral stability](CommutingGeometry/Extraction.md), and [metrics and probability laws](CommutingGeometry/Fluctuations.md). The [combined construction](CommutingGeometry/Synthesis.md) prescribes zero-product schemes at the sharp multiplication exponent with quadratic cover cost.
+<!-- commuting-geometry-powers:end -->
