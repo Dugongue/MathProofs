@@ -12480,3 +12480,8 @@ A single letter change in a squarefree term simultaneously selects integer matri
 <!-- determinant-transport-charts:start -->
 - [Deterministic prescribed-determinant tensor isomorphism with a fixed slice bound](DeterminantTransportCharts/FixedSlices.md) over variable finite fields, with a quiver extension. Companion reductions use [transporter equations](DeterminantTransportCharts/Moments.md), [Frobenius multiplication](DeterminantTransportCharts/Frobenius.md) and [Pfaffian factors](DeterminantTransportCharts/Pfaffians.md).
 <!-- determinant-transport-charts:end -->
+
+
+<!-- tensor-orbit-statistics:start -->
+- [Local expansion of random tensor stabilizer laws](TensorOrbitStatistics/Local.md), [three orders of special-linear orbit splitting](TensorOrbitStatistics/Splitting.md) and [complementary formats and orbit-count inversion](TensorOrbitStatistics/Complement.md) over finite fields.
+<!-- tensor-orbit-statistics:end -->
