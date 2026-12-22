@@ -12867,3 +12867,8 @@ Four sets of informal mathematical proofs build on questions of Ganz and Tomov.
 <!-- exact-cubic-genera:start -->
 - [Exact genera of cubics and local algebras](CubicCompanions/README.md). For each positive integer $m$, three corresponding genera have exactly $2^m$ classes. Related proofs compare [minimal secant singularities](CubicCompanions/Slices.md) and realize [quadratic equations by degrees on closed seven-manifolds](CubicCompanions/Quadrics.md).
 <!-- exact-cubic-genera:end -->
+
+
+<!-- polynomial-observation-orders:start -->
+- [Polynomial observations across fields, products and nilpotent thickenings](PolynomialObservationOrders/Proof.md). One-variable realization of nested sufficient sets, exact adaptive costs, and a regularity criterion using the dual numbers. Informal proofs with a conditional application of Poveda's preprint.
+<!-- polynomial-observation-orders:end -->
