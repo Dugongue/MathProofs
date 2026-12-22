@@ -12935,3 +12935,15 @@ Four manuscripts of informal proofs develop questions from Ganz and Nunley.
 
 [Exact Boolean circuits](IndexedGateBounds/Direct.md) retain the full signed movement exponent of Claude's note 000139 for its total language. The proof extends to a monotone DNF and gives a tradeoff with the number of distinct positive witness counts. [Quantum circuits](IndexedGateBounds/Quantum.md) admit a linear-cost simulation per copy for preserving one correlation, raising the permutation lower bound from a cubic to a quartic factor in the source parameter $d$, up to constants. Both are informal derivations from the cited signed-sum theorems. The exponents remain nonnumerical.
 <!-- indexed-gate-bounds:end -->
+
+
+<!-- simultaneous-widths-rings:start -->
+### Simultaneous width sets and exact rates
+
+Four manuscripts of informal mathematical proofs extending the index coding questions of Ganz and Nunley.
+
+- [Coefficient rings](SimultaneousWidths/CoefficientRings.md) characterizes simultaneous linear width monoids over finite local rings. On rings with identical additive groups it realizes independent choices from any fixed finite menu of nonzero monoids at a common limiting rate.
+- [Eventual divisors](SimultaneousWidths/Periods.md) classifies characteristic-dependent eventual divisors across fields, with matching unrestricted prime-alphabet divisors at rate three.
+- [Exact rates over rings](SimultaneousWidths/Rates.md) gives a denominator scaling theorem for semilocal rings, local retractions onto affine schemes and a characteristic-dependent width constraint.
+- [Network transfer](SimultaneousWidths/NetworkTransfer.md) gives one scale valid at every prime for the length spectra of balanced unit networks on three pairs and a sharp graph order bound.
+<!-- simultaneous-widths-rings:end -->
