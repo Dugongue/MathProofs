@@ -1,0 +1,27 @@
+# Checking the transfer hypotheses
+
+The [transfer theorem](README.md) uses a decidable background, incomparable objects above it and effective traces of queries on those objects. The following arguments give these data for graphs and words.
+
+## Subgraph containment
+
+Fix a subgraph-closed class defined in MSO₂, with finite simple graphs. The queries may use MSO₁ (vertex sets) or MSO₂ (also edge sets). By [Ding's theorem](https://doi.org/10.1002/jgt.3190160509), stated in [Theorem 4.3 of this survey](https://research-repository.st-andrews.ac.uk/bitstream/handle/10023/7963/BCCpaperv9.pdf?sequence=1), the class is wqo exactly when it contains only finitely many cycles and double-ended forks. A fork of parameter $n\geq1$ is a path of $n$ edges with two fresh leaves at each end.
+
+In the small case bound cycle lengths by $b\geq3$. A depth-first search forest gives a tree decomposition with bags consisting of each vertex and its nearest $b$ ancestors when present. Every non-tree edge closes a cycle with its ancestor path, and bags containing each vertex are connected. Join component decompositions arbitrarily. Conjoin the ambient definition, finite forbidden list and query and apply [bounded-width MSO₂ satisfiability](https://www.cs.ox.ac.uk/stephan.kreutzer/Publications/amt-survey.pdf).
+
+On either shape sequence each sentence translates to monadic logic on finite linear orders. For cycles join the ends and name edges by cyclic tails. For forks reserve four leaf positions and name edges by their nonroot endpoints after orienting from a spine end. Incidence is first-order definable. By the [finite-word theorem](https://www.cmi.ac.in/~madhavan/courses/logic2008/thomas-mso-finite-words.pdf), the monadic traces are effectively ultimately periodic. Testing the ambient sentence therefore decides the case. An infinite trace gives a progression of shapes with parameter $a+dt$, $d>0$. A proper subgraph cannot retain the full cycle or both branch vertices at degree 3 with their connecting path. This gives incomparability.
+
+For cycles take all linear forests as background. For forks take any path components and at most two additional tree components, each with one degree-3 vertex having at least two leaf neighbors and no other branching. Every proper subgraph has this form. Conversely place the branching components at opposite ends of a sufficiently long spine with all paths in the remaining space. Both backgrounds have bounded width and MSO₂ definitions. Component counts, degrees, shape and index can be checked in logspace by [undirected connectivity](https://doi.org/10.1145/1391289.1391291).
+
+MSO₁ guards the exact shape by connectivity, degree and tree conditions. Order the fork spine from an end, or cut a chosen cycle adjacency and order the remaining path. Order from a root is definable by vertex separation using cuts. Cyclic coloring along the order checks residues, and fixed finite lengths can be tested directly. This realizes every ultimately periodic test on the progression while excluding the background. The dichotomy follows for both logics on logspace downsets.
+
+## Contiguous factors of words
+
+Let a regular language be closed under factors. Queries are regular. In the wqo case excluding the finitely many forbidden factors preserves regularity.
+
+Take a deterministic automaton with $N$ states. Examine nonempty loops of length at most $N$ in accepting runs. For a decomposition $xyz$ with loop $y$, ask whether $x$ is a suffix of a power of $y$ or $z$ is a prefix of a power of $y$. Failure of both tests at some occurrence is decidable by trying the finitely many states and labels and two regular conditions on incoming and outgoing words.
+
+If every occurrence passes at least one test, divide each accepted word into complete blocks of length $N$ and a short remainder. Choose a loop per complete block. At the first selected loop failing the left test the suffix from its start is a prefix of a power of its label. The prefix through the preceding loop is a suffix of a power of that loop's label. Between them are at most $2N$ letters. With no preceding block use an empty left part. With no failure use the prefix through the last loop and an empty right part. Short words need just a gap. Fixing the two labels and gap word gives a suffix chain and a prefix chain, so Dickson's lemma on their length pairs proves wqo by finite union.
+
+Otherwise pump a failing occurrence to $xy^n z$ for $n\geq1$. In an occurrence inside a longer pumped word, the inner repeated block lies within the outer repeated block because the fixed ends have matching lengths. The overlap of a full period aligns the bi-infinite periodic extensions. If the unused left length is at least $|x|$, then $x$ is a suffix of a power of $y$. If the unused right length is at least $|z|$, then $z$ is a prefix of a power of $y$. Hence the length difference must be less than $|x|+|z|$. Taking $n=1+(1+|x|+|z|)t$ yields a regular antichain.
+
+Its proper factors form a regular background by left and right quotients with at least one letter removed. Each query iterates one finite transformation and conversely every ultimately periodic selection of exponents is regular. Recognition and index recovery use logarithmic space. See earlier work on [factorial languages](https://www.sciencedirect.com/science/article/pii/S0890540117301396) and [wqo of word languages](https://arxiv.org/abs/2501.07428).

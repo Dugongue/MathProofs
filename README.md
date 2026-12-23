@@ -13044,3 +13044,8 @@ Thirteen theorems with informal proofs, using external results from Truth Mines 
 <!-- subgraph-spectra:start -->
 - [Well-quasi-ordering and satisfiability spectra](SubgraphSpectra/README.md). Written proofs classify monadic satisfiability on logspace subideals of MSO-definable subgraph ideals and regular factor languages, realize arbitrary c.e. degree ideals with unrestricted ambient classes, and separate factor distance from first-order truth.
 <!-- subgraph-spectra:end -->
+
+
+<!-- antichain-spectra:start -->
+- [Query traces and degrees of downward closed families](AntichainSpectra/README.md). Written proofs give a Boolean algebra criterion for hit degrees, a dichotomy for well-founded tree-automatic orders and cycle families whose spectra omit lower degrees.
+<!-- antichain-spectra:end -->
