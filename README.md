@@ -13096,3 +13096,10 @@ Four informal proofs for review.
 <!-- seese-ancestor-trees:start -->
 - [Ancestor trees and parity ambiguity](SeeseAncestorTrees/README.md). Sufficient theorems for ordinary MSO universality via definable ancestor trees, edge-stable graphs with linear traces and sampling, plus an undecidability criterion via binary codes. The general Seese conjecture remains open here.
 <!-- seese-ancestor-trees:end -->
+
+
+<!-- geometry-and-additive-patterns:start -->
+- [Holonomy and flat tori](GeometryAndAdditivePatterns/FlatTori.md) gives a stabilizer-rank criterion for stationary rectifiable varifolds in spherical suspensions, extending the isolation question answered by Burago.
+- [Uniform Sidon triple extensions](GeometryAndAdditivePatterns/SingerTriples.md) treats triples of normalized diameter at most a constant times M^(1/8). [Repeated cube sums](GeometryAndAdditivePatterns/CubicReturns.md) gives a translate theorem and a stationary version. The general Sidon extension and positive-density cube problems remain open.
+- [Ribbon concordances from a common surface](GeometryAndAdditivePatterns/SeifertForms.md) gives a sufficient condition for prescribed Seifert forms when both metabolizer projections are saturated.
+<!-- geometry-and-additive-patterns:end -->
