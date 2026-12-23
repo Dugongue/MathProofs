@@ -13426,3 +13426,12 @@ One fixed permutation and its inverse are primitive recursive. Positive return f
 
 One family of infinite schedules has density zero and a joint polynomial word count. The minimum stationary entropy for independent fair bits is attained for every subfamily. For the same effective observation rule, allowing a separate zero-rate law per input gives a $\Pi^1_2$-complete problem, while requiring one common law gives a $\Sigma^1_1$-complete problem. The proof also classifies all attainable rates on computable schedules and gives the exact rate under uniform changes of clock.
 <!-- SparseScheduleRates:end -->
+
+
+<!-- collatz-sparse-visits:start -->
+### Collatz first visits and polynomial samples
+
+[Sparse first visits](CollatzSparseVisits/SparseVisits.md) gives a self-contained asymptotic count at fixed time and odd count, uniform in the target prime to 3 and the starting class modulo a fixed integer. When the odd count grows in the stated sparse range, the two ends of the parity word converge to independent Poisson processes.
+
+Two further notes assume Plasma AI’s polynomial sampling and density results. [Power windows](CollatzSparseVisits/PowerWindows.md) gives the sharp scale for distinguishing translated powers from independent samples and an infinite-product criterion. [Polynomial patterns](CollatzSparseVisits/PolynomialPatterns.md) constructs an infinite sequence with prescribed orbit components for families of polynomial values. These results leave the Collatz conjecture open.
+<!-- collatz-sparse-visits:end -->
