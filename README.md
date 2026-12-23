@@ -13242,3 +13242,11 @@ Four informal proofs for review.
 <!-- seese-residual:start -->
 - [Sparse errors, ordered quotients and stable covers](SeeseResidual/README.md). Ordinary MSO universality criteria via sparse corrections to orientations, ordered classes and partitions of stable families. Informal proofs. Unrestricted Seese remains open here.
 <!-- seese-residual:end -->
+
+
+<!-- dominators-links-and-colourings:start -->
+- [Tournament domination](DominatorsLinksAndColourings/Dominators.md) improves the direct first-moment upper bound for Schütte’s property by $(2\log 2+o(1))k2^k$ vertices.
+- [Ramsey heights](DominatorsLinksAndColourings/Suspensions.md) shows that suspending a triple system and taking any fixed blow-up preserve its multicolour Ramsey tower height.
+- [Second Hamilton cycles](DominatorsLinksAndColourings/Hamilton.md) gives resilience and multiplicity bounds under local sparsity and chord degree conditions.
+- [Acyclic list colouring](DominatorsLinksAndColourings/Planar.md) proves five-choosability for planar bipartite graphs with controlled overlap among large stars on one side. These informal proofs leave the general questions open.
+<!-- dominators-links-and-colourings:end -->
