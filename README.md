@@ -13349,3 +13349,10 @@ Four informal proofs for review.
 
 The formalization follows Theorem 2.1 of *Invariants versus Canonical Forms* (Hexagon 2612.00981, v2). [Build instructions](FortnowGrochowCanonization/lakefile.lean) specify Lean and Mathlib 4.33.0 and the pinned [CountingLib](https://github.com/liuchliuch/countinglib/tree/ca1db2cbcb3119cdfe7f50ff5aa7cc073cb34680) sources.
 <!-- fortnow-grochow-canonization-lean:end -->
+
+
+<!-- hyperbolic-tensor-actions:start -->
+### Hyperbolic embeddings and tensor isomorphism under classical groups
+
+[Proofs and statements](HyperbolicTensorActions/README.md) establish the equivalence of ordinary and symplectic tensor isomorphism over every field. They give a criterion for extending basis changes, exact transporter counts, preservation of Laurent depth for mixed tensors, and equations and singularity formulas for padded varieties. A single symplectic orbit closure inside the nullcone admits universal affine scheme sections and has exponential defining degree. The final sections treat algebraic certificates and the obstruction to continuous reductions to compact actions.
+<!-- hyperbolic-tensor-actions:end -->
