@@ -13149,3 +13149,8 @@ Four informal proofs for review.
 <!-- seese-branching:start -->
 - [Branching and recurrent matrices](SeeseBranching/README.md). An ordinary MSO dichotomy for paired tree patterns, local one-sided parity factorizations and laminar contact groups. The unrestricted Seese conjecture remains open here.
 <!-- seese-branching:end -->
+
+
+<!-- measurement-and-grid-bounds:start -->
+- [Sharp multiple covers of real grids](MeasurementAndGridBounds/Grids.md), [binary sums from packed bases](MeasurementAndGridBounds/Bases.md) and [shared entanglement from coincidence data](MeasurementAndGridBounds/Coincidences.md). Informal proofs include a sharp capacity bound for irredundant multiple covers, a quantitative rigidity gap and an equality criterion for incomplete mutually unbiased families at the sharing threshold.
+<!-- measurement-and-grid-bounds:end -->
