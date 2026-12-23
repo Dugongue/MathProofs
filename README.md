@@ -13039,3 +13039,8 @@ Thirteen theorems with informal proofs, using external results from Truth Mines 
 - [Delayed coding gains](TrilinearAndSwitching/Channels.md) separates computability of every finite block optimum from decidability of strict capacity gain and identifies the least auxiliary clique budget.
 - [Switching](TrilinearAndSwitching/Switching.md) proves undecidability of strict stability for a pair of matrices with vanishing cubes and transfers it to mixing rates and growth of mapping degrees.
 <!-- trilinear-and-switching:end -->
+
+
+<!-- subgraph-spectra:start -->
+- [Well-quasi-ordering and satisfiability spectra](SubgraphSpectra/README.md). Written proofs classify monadic satisfiability on logspace subideals of MSO-definable subgraph ideals and regular factor languages, realize arbitrary c.e. degree ideals with unrestricted ambient classes, and separate factor distance from first-order truth.
+<!-- subgraph-spectra:end -->
