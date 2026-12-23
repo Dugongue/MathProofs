@@ -13123,3 +13123,8 @@ Four informal proofs for review.
 - [Delayed congruences](PatternsAndCongruences/DelayedClasses.md) proves natural density under a uniform bound on the number of distinct gcd values among compatible earlier classes.
 - [Totient shifts](PatternsAndCongruences/TotientShifts.md) constructs many shifts in every fixed progression sharing a large family of solutions to φ(n) ∣ n + a. The shifts vary with the scale.
 <!-- patterns-and-congruences:end -->
+
+
+<!-- seese-minimal:start -->
+- [Minimal witnesses and a finite local test](SeeseMinimal/README.md). Ordinary MSO universality from bounded linear rank-width on bounded-size tests at unbounded clique-width, principal reductions, recurrent patterns and stable matrices. The general Seese conjecture remains open here.
+<!-- seese-minimal:end -->
