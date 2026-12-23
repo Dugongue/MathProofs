@@ -13015,3 +13015,15 @@ Thirteen theorems with informal proofs. The arithmetic input is the finite-fold 
 <!-- specialization-degrees:start -->
 - [Independent restrictions and the complexity of their coordinates](SpecializationDegrees/README.md). Written proofs give a four-versus-five threshold for computing factor distance, a degree-one versus degree-two threshold for graph satisfiability, and bounds on minimal descriptions of the empty state.
 <!-- specialization-degrees:end -->
+
+
+<!-- quartics-and-twists:start -->
+### Smooth quartics, symmetric slices and twist counts
+
+Thirteen theorems with informal proofs. The manuscripts state the external inputs from Truth Mines contributions 404, 410, 412, 417, 596, 694 and 750.
+
+- [Smooth quartics and symmetric slices](QuarticsAndTwists/Geometry.md) gives strong approximation off every single finite place with arbitrary enumerable integral image and realizes affine schemes by restrictions with symmetric matrix slices.
+- [Counting restriction parameters](QuarticsAndTwists/Twists.md) classifies normalized integral counts while the rational spectrum stays fixed and gives a cubic twist family with logarithmic factors.
+- [Degree-one flats](QuarticsAndTwists/Maps.md) realizes proper homotopy types of locally finite enumerable complexes of bounded dimension on one hyperbolic three-manifold for each dimension bound.
+- [Arithmetic alphabets](QuarticsAndTwists/Graphs.md) gives a uniform obstruction to catalytic channel simulation, exact three-use packing and complete tests for capacity sequences.
+<!-- quartics-and-twists:end -->
