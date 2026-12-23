@@ -13517,3 +13517,10 @@ These are written proofs. The unrestricted mixed-parity conjecture remains open 
 
 For subcomplexes in dimension $d$, compatible chain diagrams through intersections of size $d+1-j$ recover all intersection homology in degrees at least $j$. This gives a solvability test with sharp observation costs. The companion proofs classify [the shortest simultaneous loop obstructions](ShapeAndSolvability/Transport.md) and [adaptive depth at fixed static information](ShapeAndSolvability/Adaptivity.md).
 <!-- shape-and-solvability:end -->
+
+
+<!-- graph-isomorphism-by-local-actions:start -->
+### Graph isomorphism under structural hypotheses
+
+[Five written proofs](GraphIsomorphismByLocalActions/README.md) give deterministic polynomial-time tests using hidden low-rank perturbations, recursive spectral partitions, local permutation groups and modular centralizers. For binary rank $k$ plus fixed row error bound $d$, canonization takes $2^{O_d(k^2)}(n+2)^{O_d(1)}$ time with no minimum class size. The unrestricted problem remains open here.
+<!-- graph-isomorphism-by-local-actions:end -->

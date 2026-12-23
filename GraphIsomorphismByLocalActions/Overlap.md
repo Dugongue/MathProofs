@@ -1,0 +1,47 @@
+# Combining modular tests on overlapping neighborhoods
+
+Let $X$ be a finite simple graph. At each vertex $v$ form the induced graph $X[N(v)]$. Fix $k$ and suppose that for every nonempty neighborhood there is a prime $p\le n^c$ for which the following test succeeds, where $n=|V(X)|$ and $c$ is fixed. Take the algebra of matrices commuting with the neighborhood adjacency matrix over $\mathbb F_p$, and divide out its Jacobson radical. In the resulting product of full matrix algebras over finite fields, require every matrix size to be at most $k$. The prime can vary from vertex to vertex.
+
+**Theorem.** The condition is decidable in deterministic polynomial time. For graphs satisfying it, isomorphism, search, computation of automorphism generators and exact counting take deterministic polynomial time. Neighborhood size, overlap, field extension degrees and graph diameter are unrestricted.
+
+One can use canonically indexed tuples of matrices on the neighborhoods as in [the modular comparison theorem](Modules.md), provided local comparisons preserve them. For the adjacency test, it suffices to try the primes up to the stated bound. Empty neighborhoods cause no restriction.
+
+## A group bound independent of the prime
+
+A section of a group is a quotient of a subgroup. For a fixed $s\ge 5$, consider groups with no alternating group $A_s$ as a section. This class is closed under subgroups, quotients and extensions. Indeed, if a subgroup maps onto $A_s$, the image of its intersection with the normal kernel is either all of $A_s$ or trivial, by simplicity. Thus the section already occurs in the kernel or in the quotient. This also handles products.
+
+For each fixed $k$ there is such an $s$ excluding $A_s$ from all $\mathrm{GL}_t(K)$ for $t\le k$ and finite fields $K$. Choose $\ell=3$ or $5$ different from the characteristic. Every elementary abelian $\ell$-section lifts from a subgroup of $\ell$-power order by taking a Sylow subgroup of its preimage. Over the algebraic closure any such $\ell$-group acts by monomial matrices in a suitable basis.
+
+Here is a proof of the last assertion. By averaging projections the representation splits into irreducibles. Pass to the faithful image on each irreducible. An abelian image acts in dimension one. Otherwise choose a noncentral element central modulo the center, possible because the nontrivial quotient by the center is an $\ell$-group. This element and the center generate a normal abelian subgroup with more than one weight space, since the element is not scalar. Its weight spaces are permuted transitively by irreducibility. The stabilizer of one is a smaller group. By induction choose a monomial basis there and transport it to the other spaces by coset representatives. This gives a monomial basis of the full representation.
+
+The diagonal kernel in that basis is a subgroup of a product of $t$ cyclic groups. Its elementary abelian images have rank at most $t$. The permutation image has order at most $t!$. Thus elementary abelian $\ell$-sections have rank at most $t+\log_\ell(t!)$. But $A_s$ contains $\lfloor s/\ell\rfloor$ independent disjoint $\ell$-cycles. Taking $s$ sufficiently large works simultaneously for both primes.
+
+For the neighborhood centralizer $E$ the kernel of $E^\times\to(E/J)^\times$ is $1+J$, a group of prime-power order by its cardinality. The local graph automorphism group embeds via permutation matrices into $E^\times$. Thus all local groups exclude the same $A_s$ as a section.
+
+For clarity, this exclusion gives polynomial-time string comparison under any of these groups, including all their extensions and sections. Alternating composition factors have bounded degree. Classical simple factors have bounded natural dimension as well. In large dimension a linear group contains the even permutations of a basis, and the other classical families contain the even permutations of sufficiently many hyperbolic pairs, fixing the anisotropic remainder. The latter remainder has dimension at most two over finite fields in the usual nondegenerate models. The alternating subgroup on at least five letters is perfect, so stays in the derived isometry group, and survives the projective quotient since it is centerless. Thus dimensions tending to infinity would give $A_s$ sections. The [Babai–Cameron–Pálfy primitive order theorem](https://doi.org/10.1016/0021-8693(82)90323-4) gives a uniform polynomial bound on primitive images. Apply the orbit and block recursion in [the tree proof](Trees.md) directly to the string positions. With primitive bound $q^a$ in degree $q$, at most $t^{a+1}$ single-position calls suffice on $t$ positions. Keep the original permutation domain when the action on positions has a kernel.
+
+## Extending the comparison across a layer
+
+First consider connected graphs. Fix a root in the source and try every root in the target. Reject unequal distance layer sizes. Compute isomorphism cosets between all pairs of neighborhood graphs, including within each input, by [modular comparison](Modules.md). These give local types, generators and one map for each compatible pair.
+
+Start with the unique root match. At stage $i$ keep the entire coset of maps of the radius-$i$ balls preserving layers and the stars already processed at distances less than $i$. Processing a star means carrying its neighbor set onto the corresponding neighbor set by a local isomorphism. The source group excludes $A_s$ as a section, initially trivially.
+
+1. Restrict the current coset by the local types at distance $i$, using string comparison. Stop this branch if empty.
+2. To each frontier vertex attach a disjoint copy of its neighbor set. Lift every surviving ball map by allowing all local isomorphisms on the attached sets. A representative and each generator lift using stored local maps. Adjoin independent generators on the copies for the kernel. These generate all lifts, since two lifts of the same map differ by that kernel. This extension still excludes $A_s$ as a section.
+3. On old vertices and all copies color ordered pairs by equality of the underlying vertices. Compare these strings under the lifted coset. The prior step allowed independent choices, and this comparison forces all occurrences of a vertex to have the same image and distinct vertices to retain distinct images.
+4. Pass to the induced coset on equivalence classes. They are exactly the vertices of the next ball, including the old ball. The new group is a quotient of a subgroup of the lifted group.
+
+Any compatible next-ball map lifts by its actual restrictions to the neighbor sets. Conversely every surviving lift descends to such a map. This proves the invariant and the group bound. Process the last layer as well, even though the ball no longer grows. At that point all neighbor sets have been matched, exactly enforcing graph isomorphism.
+
+Each step uses polynomially many points and string positions. Reduce generator lists by permutation-group algorithms after each step. Only a single coset is passed to the next layer, so costs add over layers. Combine the successful root images using one witness, the root stabilizer and differences of representatives. For disconnected inputs group components by isomorphism type, compare multiplicities and match within types. Internal automorphisms and swaps of consecutive equal-type components via stored maps generate the full group. Group order gives the count whenever the graphs are isomorphic.
+
+The same proof permits an isomorphism-invariant connected auxiliary graph on the vertices for the layers, with locally comparable structures on its neighbor sets whose automorphism groups exclude a common $A_s$ as a section. Require every input isomorphism to preserve the auxiliary graph and all those structures. In each rooted branch impose the original adjacency as a final string on ordered pairs **before** combining root images. This last step permits arbitrary further edge data. The existence of such an auxiliary graph for every input is not assumed.
+
+## A second way to use overlaps
+
+Suppose instead that the auxiliary graph is connected and its local isomorphism cosets can be computed in polynomial time. Write $B_v$ for the closed auxiliary neighborhood of $v$, with $v$ distinguished. Include the induced auxiliary edges and any additional invariant local structure. Allow unrestricted local groups except for the following two conditions.
+
+* Some source center $v$ has at most $n^c$ local automorphisms for a fixed $c$.
+* Draw an arc from $x$ to an adjacent $y$ when the pointwise stabilizer of $B_x\cap B_y$ in the local automorphism group of $B_y$ is trivial. All centers are reachable from $v$ by these arcs.
+
+These conditions can be tested by group order and point stabilizers. For each possible image of $v$, enumerate all local maps there. Extend along a directed spanning tree from $v$. When passing from $x$ to $y$, the image of $y$ is known. Impose the prescribed images of the overlap on the local coset at $y$ successively by point transport. There is at most one surviving map, since two would differ by a pointwise stabilizer element. Reject conflicts anywhere on the assigned vertices. At the end check bijectivity and the entire original graph. Each genuine isomorphism follows its unique starting choice, so the survivors give an explicit list of all isomorphisms in polynomial time. This argument permits large local groups far from the starting center.
