@@ -13258,3 +13258,11 @@ Four informal proofs for review.
 - [Strong colouring](TreePackingColouringAndCycles/Strong.md) proves the $2\Delta$ bound for graphs with suitable vertex partitions, including blow-ups of paths and cycles.
 - [Planar cycle packing](TreePackingColouringAndCycles/Feedback.md) proves Jones’s inequality for plane quadrangulations satisfying a pseudoforest condition, including vertex-face incidence graphs of simple plane triangulations. The four proofs are informal and leave the general conjectures open.
 <!-- tree-packing-colouring-and-cycles:end -->
+
+
+<!-- path-removal-splitting-and-colouring:start -->
+- [Induced path removal](PathRemovalSplittingAndColouring/Removal.md) gives simultaneous paths for prescribed pairs in graphs with polynomially bounded maximum degree relative to minimum degree and sufficient matching expansion. Any subset of their vertices can be deleted while retaining the specified connectivity.
+- [Gallai path decompositions](PathRemovalSplittingAndColouring/Paths.md) proves the conjectured bound under an ordered forest condition on the even-degree vertices.
+- [Edge-connectivity splitting](PathRemovalSplittingAndColouring/Splitting.md) gives the $a+b+2$ threshold for comparable large demands in simple graphs under degree and large-cut assumptions.
+- [Planar acyclic sets](PathRemovalSplittingAndColouring/Planar.md) gives two sufficient conditions for Albertson’s half-order bound using face imbalance and alternating arcs. All four proofs are informal and leave the unrestricted questions open.
+<!-- path-removal-splitting-and-colouring:end -->
