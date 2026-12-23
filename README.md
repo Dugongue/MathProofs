@@ -13510,3 +13510,10 @@ On one finite complex, actions can agree up to simultaneous conjugacy on every t
 
 These are written proofs. The unrestricted mixed-parity conjecture remains open here.
 <!-- mixed-parity-edge-csp:end -->
+
+
+<!-- shape-and-solvability:start -->
+### [When does the shape of a problem determine its answer?](ShapeAndSolvability/README.md)
+
+For subcomplexes in dimension $d$, compatible chain diagrams through intersections of size $d+1-j$ recover all intersection homology in degrees at least $j$. This gives a solvability test with sharp observation costs. The companion proofs classify [the shortest simultaneous loop obstructions](ShapeAndSolvability/Transport.md) and [adaptive depth at fixed static information](ShapeAndSolvability/Adaptivity.md).
+<!-- shape-and-solvability:end -->
