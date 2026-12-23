@@ -13459,3 +13459,14 @@ These are written proofs. The sufficient conditions have not been proved to cove
 
 These are written proofs. The running times use graph and group algorithms of Xuda Ye and collaborators as preprint results. The reductions to ordinary TI require the stated hypotheses. Unrestricted TI_SL containment remains open here.
 <!-- filtered-tensor-comparison:end -->
+
+
+<!-- large-simple-tensor-factors:start -->
+### Large simple factors in tensor isomorphism
+
+- [Determinant powers on simple modules](LargeSimpleTensorFactors/SimpleProducts.md) give a single ordinary TI comparison under a computable test over any fixed finite field. The proof handles permuted factors over extension fields, including their permutation signs. In a [nonsplit family](LargeSimpleTensorFactors/Nonsplit.md) the actual stabilizer spans the full matrix algebra on all three modes and every projective orbit on each mode and its dual has superpolynomial size.
+- [Hidden shear flags](LargeSimpleTensorFactors/Shears.md) can be found on one mode with no supplied basis. At minimum width $w$ the deterministic reduction uses ordinary TI queries and $q^{O(w)}\operatorname{poly}(N)$ time. At constant width the comparison is polynomial even without an oracle.
+- [Successive radicals](LargeSimpleTensorFactors/Radicals.md) give determinant counts and witnesses for covered and filtered comparisons with dense relations. The bound uses the final radical dimension and the preprint group algorithms of Xuda Ye, Chu and Lin.
+
+These are written proofs with explicit hypotheses. The unrestricted TI_SL to TI reduction remains open here.
+<!-- large-simple-tensor-factors:end -->
