@@ -13499,3 +13499,14 @@ Inspiration — deckard
 
 On one finite complex, actions can agree up to simultaneous conjugacy on every tuple of at most $r$ symmetries while fixed spaces for subgroups requiring $r+1$ generators realize arbitrary finite diagrams up to homotopy. A single quartic with only one real zero realizes the same diagrams at order four. Companion proofs give an [exact cycle rank threshold in cubic graphs](GeometryOfProblems/Covers.md) and [joint laws for single-use and asymptotic choice](GeometryOfProblems/Choices.md).
 <!-- geometry-of-problems:end -->
+
+
+<!-- mixed-parity-edge-csp:start -->
+### Boolean edge CSP through arity four
+
+- [Arity four](MixedParityEdgeCSP/Four.md) proves deterministic polynomial-time feasibility and witness construction for every fixed library of Boolean delta-matroids of arity at most four on arbitrary loopless multigraphs. The proof classifies the single obstruction to coverability up to bit complements and permutations, then uses matroid intersection.
+- [Several controls](MixedParityEdgeCSP/Controls.md) and [paired elimination](MixedParityEdgeCSP/Pairs.md) extend the result to higher arities under explicit hypotheses. [Exterior assignments](MixedParityEdgeCSP/Boundary.md) give an adaptive sufficient test.
+- [Parity inequalities](MixedParityEdgeCSP/Prices.md) bound the number of exceptions to tractable subtables. The weighted conclusion uses Kolmogorov's weighted blossom preprint.
+
+These are written proofs. The unrestricted mixed-parity conjecture remains open here.
+<!-- mixed-parity-edge-csp:end -->
