@@ -13313,3 +13313,8 @@ Four informal proofs for review.
 
 [Algebraic shapes and their minimum certificate dimension](ComparisonGeometry/Forcing.md), [planar universality at midpoint depth five](ComparisonGeometry/Realization.md), [dimension spectra and exact gluing intervals](ComparisonGeometry/Gluing.md), and [unitary equivalence of Fourier phase bases without fixed anchors](ComparisonGeometry/Fourier.md). Proofs in prose.
 <!-- comparison-geometry-5419:end -->
+
+
+<!-- seese-balance:start -->
+- [Linear traces and balanced matchings in the Seese problem](SeeseBalance/README.md). Linear trace growth from pair bounds, relative rank approximation, generalized flow and a bijection criterion for bounded width. Informal proofs. Unrestricted Seese remains open here.
+<!-- seese-balance:end -->
