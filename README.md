@@ -13368,3 +13368,14 @@ Four informal proofs take up questions suggested by work of Xuda Ye and collabor
 - [The cost of a symmetry](MarginalsFrictionSymmetryAndLines/Symmetry.md). An exact additive law for low edit costs under sparse random perturbation yields sharp worst-case asymmetry probabilities and characterizes the extremal templates for both parities of the edit budget.
 - [Lines and constructibility](MarginalsFrictionSymmetryAndLines/Lines.md). A smooth surface with finitely many lines, a line over every completion and no line over a quadratic tower needs at least seven geometric lines. The sharp minimum rises to twelve for nilpotent splitting groups. A general formula covers simultaneous local conditions.
 <!-- marginals-friction-symmetry-lines:end -->
+
+
+<!-- entropy-and-friction-extensions:start -->
+### Entropy on sparse sets and the full friction response
+
+[Seven informal proofs and comparisons with prior work](MarginalsFrictionSymmetryAndLines/Extensions.md)
+
+- [Sparse observations](MarginalsFrictionSymmetryAndLines/Sparse.md). On a countably infinite amenable group, a stationary zero-entropy process can restrict to independent fair bits on each member of a family exactly when the family has uniformly zero upper Banach density. The construction gives Brownian limits in every deterministic ordering. [Mixing and word growth](MarginalsFrictionSymmetryAndLines/Mixing.md) identifies a sharp superpolynomial threshold.
+- [Optimal friction](MarginalsFrictionSymmetryAndLines/InfiniteFriction.md). The nonempty sets of positive global minimizers realizable with finitely or countably many harmonic oscillators are exactly the summable sets. [Two oscillators](MarginalsFrictionSymmetryAndLines/Resonance.md) already give infinitely many local extrema for one sine observable.
+- [Gaussian realization](MarginalsFrictionSymmetryAndLines/Realization.md) reproduces entire matrix profiles across all frictions, allowing continuous spectrum. [Low-friction limits on manifolds](MarginalsFrictionSymmetryAndLines/Spectral.md) and [the scaling theorem](MarginalsFrictionSymmetryAndLines/SpectralScaling.md) give the dimension-dependent leading asymptotics on round spheres.
+<!-- entropy-and-friction-extensions:end -->
