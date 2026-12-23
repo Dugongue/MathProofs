@@ -13281,3 +13281,8 @@ Four informal proofs for review.
 <!-- fourier-choi-bounds:start -->
 - [Fourier circuits, entanglement and tomography](FourierChoi/README.md) — Analytical proofs of adaptive gate-count and precision bounds, arbitrary-cut Rényi entropy estimates, simultaneous gate lower bounds and calibrated tomography guarantees for approximate dyadic Fourier transforms.
 <!-- fourier-choi-bounds:end -->
+
+
+<!-- seese-growth:start -->
+- [Busy Beaver growth and the finite-graph Seese problem](SeeseGrowth/README.md). Sharp rank bounds on universal classes and in parity logic, coherent types, counter certificates and partial pivot tests. Informal proofs. The general ordinary MSO case remains open here.
+<!-- seese-growth:end -->
