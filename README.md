@@ -13213,3 +13213,11 @@ Four informal proofs for review.
 <!-- seese-selection:start -->
 - [Simultaneous selection and forward neighborhoods](SeeseSelection/README.md). Ordinary MSO universality at unbounded clique-width given stable forward responses, allowing arbitrary menus and bounded errors. Unrestricted Seese remains open here.
 <!-- seese-selection:end -->
+
+
+<!-- orientations-paths-grids-and-cycles:start -->
+- [Merino–Welsh](OrientationsPathsGridsAndCycles/Orientations.md) proves the product inequality for all subdivisions of bridgeless loopless cubic graphs and more generally when at most two degree-two vertices are exceptional in the stated sense.
+- [Three longest paths](OrientationsPathsGridsAndCycles/Paths.md) proves a common intersection of size at least $k/100$ in a $k$-connected graph of order at most $k^{3/2}/10000$.
+- [Grid Ramsey numbers](OrientationsPathsGridsAndCycles/Grid.md) gives a lower bound of $2^{(1-o(1))(\log_2 n)^2}$ and matches the leading constant for balanced shared cuts.
+- [Directed cycle packings](OrientationsPathsGridsAndCycles/Packing.md) proves the sharp regular digraph bound under a cyclic order condition and gives exact packing numbers for sufficiently large circulants with fixed positive jumps including 1. These are informal proofs. All four unrestricted questions remain open here.
+<!-- orientations-paths-grids-and-cycles:end -->
