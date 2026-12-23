@@ -13266,3 +13266,8 @@ Four informal proofs for review.
 - [Edge-connectivity splitting](PathRemovalSplittingAndColouring/Splitting.md) gives the $a+b+2$ threshold for comparable large demands in simple graphs under degree and large-cut assumptions.
 - [Planar acyclic sets](PathRemovalSplittingAndColouring/Planar.md) gives two sufficient conditions for Albertson’s half-order bound using face imbalance and alternating arcs. All four proofs are informal and leave the unrestricted questions open.
 <!-- path-removal-splitting-and-colouring:end -->
+
+
+<!-- seese-covers:start -->
+- [Stable covers and ladders across partitions](SeeseCovers/README.md). Ordinary MSO universality via simultaneous ladder transversals, a sparse graph of exceptional blocks and amplification for stable covers. Informal proofs. Unrestricted Seese remains open here.
+<!-- seese-covers:end -->
