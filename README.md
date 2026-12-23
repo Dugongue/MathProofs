@@ -13103,3 +13103,8 @@ Four informal proofs for review.
 - [Uniform Sidon triple extensions](GeometryAndAdditivePatterns/SingerTriples.md) treats triples of normalized diameter at most a constant times M^(1/8). [Repeated cube sums](GeometryAndAdditivePatterns/CubicReturns.md) gives a translate theorem and a stationary version. The general Sidon extension and positive-density cube problems remain open.
 - [Ribbon concordances from a common surface](GeometryAndAdditivePatterns/SeifertForms.md) gives a sufficient condition for prescribed Seifert forms when both metabolizer projections are saturated.
 <!-- geometry-and-additive-patterns:end -->
+
+
+<!-- seese-one-sided:start -->
+- [One-sided parity and definable covers](SeeseOneSided/README.md). Common width for directed operators or ordinary MSO universality, bounded overlap naming, laminar interfaces and local reductions. Sufficient results for Seese, with the general case open.
+<!-- seese-one-sided:end -->

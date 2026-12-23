@@ -1,0 +1,50 @@
+# One direction of parity suffices
+
+We work on finite graphs with ordinary vertex-set MSO, finitely many unary parameters and fixed finite copying. A vertex domain $V$ may be selected inside these copies. All vector spaces are binary. Write $e_i$ for the unit at $i$.
+
+## Theorem
+
+Suppose fixed MSO formulas on a graph class give, on selected parameter assignments, the graph of a joint linear map
+$$
+ x\longmapsto(D_1x,\ldots,D_s x), \qquad x\in\mathbb F_2^V
+$$
+for fixed $s$. Thus one can test the entire tuple of subsets for membership in this relation. The matrices can vary freely between assignments. Form the directed structure on $V$ with binary relations $D_j(i,h)=1$, allowing any fixed finite list of unary colors.
+
+If a fixed MSO transduction of these structures gives graphs of unbounded clique-width, the original class MSO-transduces every nonempty finite graph. Extra parameters and copies in this last transduction are permitted. The selected assignments need not be logically recognizable.
+
+In particular, it suffices that the union of the directed relations after ignoring directions and loops has unbounded clique-width. No operation $x\mapsto D_j^\top x$ is required. In the single symmetric case the three columns below are those of the isotropic matroid, see [Brijder and Traldi](https://arxiv.org/abs/1602.03899). The argument here projects arbitrary cuts to the unit columns and works for several nonsymmetric maps at once.
+
+## A common cut tree
+
+On $1+2s$ tagged copies of $V$ take the column matroid $M$ of the following list of vectors, keeping zero and repeated columns as distinct elements.
+$$
+ e_i,\qquad d_{ji},\quad e_i+d_{ji}\quad (1\le j\le s),
+$$
+where $d_{ji}$ is row $i$ of $D_j$ viewed as a column. A set of columns is independent exactly when every assignment of bits to those positions extends to the evaluation of one linear functional on all columns. Indeed a functional on independent vectors extends by a basis, whereas a dependence forbids assigning a single one on its support. Every linear functional comes from dot product with some $x$. Its evaluations are precisely $x,D_jx,x+D_jx$ in the corresponding slots. Thus independence is MSO-definable by quantifying subsets, using one set per copy. This argument avoids testing parity on an arbitrary set of matroid elements.
+
+Write $b$ for the least possible maximum of $\dim(L\cap R)$ over the cuts of a subcubic tree on the column leaves, where $L,R$ span the columns on the two sides. This is matroid branch-width minus one, by the dimension formula. Restrict a minimizing tree to the unit leaves and suppress degree-two nodes. Each new split is the restriction of an old one. Write $A,B$ for its unit index sets and let $L$ contain the units of $A$.
+
+**Cut lemma.** For every $j$, both $D_j[A,B]$ and $D_j[B,A]$ have rank at most $\dim(L\cap R)$.
+
+Choose rows indexed by $i\in A$ independent upon restriction to $B$, of maximum possible number. Write $p_i$ for $d_{ji}$ restricted to $B$ and extended by zero. If either $d_{ji}$ or $e_i+d_{ji}$ lies in $L$, then $d_{ji}\in L$. Its part on $A$ lies in $L$ by the unit columns. Thus $p_i\in L\cap R$. In the other case both columns lie in $R$, so $e_i\in L\cap R$. The resulting witnesses are independent. Those of the first kind are a subset of the independent projected rows, and those of the second kind are distinct units on disjoint coordinates from the first kind. This proves the first bound. Exchange sides for the other.
+
+Suppose $b$ is uniformly bounded. For every side of every cut, vertices on that side have at most $2^{2sb}$ different lists of incoming and outgoing neighborhoods across it. We explain why this suffices even for the last MSO transduction. Root the restricted tree by subdividing an edge. At each node group vertices below it by these exterior lists and number the groups with a bounded palette. At the root use one group. A child's group maps to a unique parent group by restriction. For two children, each relation between their groups in either direction is constant, by the definition on both sides. Label the binary tree by the two group maps and the cross tables, distinguishing left and right children. Record leaf group numbers, loops and unary colors. All labels come from a fixed finite alphabet. The structures are recovered by MSO on these trees. Follow a leaf's group to a child of the least common ancestor by quantifying the sets of path nodes carrying each group number and checking the maps. Then consult the cross table. Singleton domains are immediate. By the [tree-transduction characterization of bounded clique-width](https://www.cambridge.org/core/books/graph-structure-and-monadic-secondorder-logic/64B5637C839631A748DA06DD5BFBE52F), the final graphs have bounded clique-width, a contradiction.
+
+## Reading the grid
+
+Thus $M$ has unbounded branch-width. By [Geelen, Gerards and Whittle, Theorem 1.1](https://www.math.uwaterloo.ca/~jfgeelen/Publications/grid.pdf), arbitrarily large square-grid cycle matroids occur as minors. For related interpretations see [Hliněný](https://www.fi.muni.cz/~hlineny/papers/matr-mso-decid3.pdf). Guess disjoint contraction and deletion sets. Choose a maximal independent subset of the contraction set. A set of remaining elements is independent in the minor exactly when its union with that basis is independent, by quotienting by the contracted span. Circuits are therefore definable by minimal dependence.
+
+Here are explicit formulas in words to avoid any need to represent arbitrary sets of grid vertices by sets of sets. In a grid with $a$ rows and $a$ columns, $a\ge 3$, mark the horizontal edges. They form an $a$ by $a-1$ array. Color each marked element by both indices modulo six. Four-element circuits are precisely unit squares.
+
+* Two different marked elements are vertically consecutive if they lie on a common square.
+* They are horizontally consecutive if their row parities agree and they belong respectively to two different squares sharing a vertical edge. In fact such squares occupy consecutive columns and the same pair of rows. The parity test selects the same row. Every horizontal adjacency has at least one available pair of squares.
+
+Orient each successor by its index increment modulo six. Mark the first column and the diagonal in the first $a-1$ rows. Horizontal and vertical connectivity, definable by closure under the respective edges, identify rows and columns. Use the first $a-1$ elements of column one as output vertices. For $i,j$ read a guessed bit in row $i$ and the column identified by the diagonal in row $j$. This realizes any adjacency matrix of order $a-1$, with further vertex restriction for smaller sizes. On all assignments enforce a nonempty output, symmetrize and discard loops. Unintended outputs are still finite graphs. This proves the theorem. Existential parameter quantification now reduces finite graph satisfiability to satisfiability on the original class, which is therefore undecidable by [Trakhtenbrot's theorem](https://arxiv.org/abs/2104.14445).
+
+## Applications without a definable tree
+
+1. **Locally ordered directions.** Suppose a definable directed graph has underlying graphs of unbounded clique-width. If each out-neighborhood admits an MSO order with independently chosen unary parameters from the ambient input, its row parity on $x$ is definable. For each row separately verify an order and alternate bits on its intersection with $x$, handling the empty case separately. All valid orders give the same answer. This proves the theorem's hypothesis even if in-neighborhoods have no order. For instance it suffices that vertices whose full neighborhoods admit such orders cover all edges. Orderability is itself tested by existential parameters, and one keeps every row passing the test, zeroing the other rows.
+2. **Differences of rows.** Let $D$ be definable. Join two indices when the symmetric difference of their row supports admits a local order by some fixed formula. If this auxiliary graph has boundedly many components, take a representative of each and store its entire row as a unary predicate. Within each component replace every row by its difference from that representative. The resulting operator is MSO-testable. Require output zero at the representatives and require that the two output bits across every auxiliary edge differ by the parity on the corresponding row difference intersected with $x$. The intended vector satisfies these equations, and two solutions differ by a constant on each component, necessarily zero. The original relation is recovered entrywise by the component colors and stored rows. Thus the theorem applies to the original directed structure, with no chosen spanning tree and no bound on the lengths of the chains of differences. The argument works separately for each of a fixed number of relations.
+3. **Orderable pasts.** Suppose edges join comparable elements of a definable partial order, and each principal ideal can be linearly ordered by one MSO formula with fresh parameters per ideal. Direct edges downwards and apply the first application. In particular bounded width of each individual ideal suffices, by [Dilworth's theorem](https://doi.org/10.2307/1969503) and naming a bounded chain partition locally. The poset need not be a forest. This also yields a shorter proof for a definable ancestor tree with orderable root paths, orienting edges within bags in both directions. The same argument permits any fixed finite union of such edge systems on a common domain, with independent orders.
+
+The general conjecture would follow if suitable operators always existed on classes of unbounded clique-width. The theorem does not establish their existence. In fact on a class already transducing all graphs one may transduce incidence graphs and take the rows of edge objects toward their two endpoints. These are orderable and the original graphs are recoverable. Thus with arbitrary preliminary MSO transductions the existence of the operators in the theorem is equivalent to universality.
