@@ -13183,3 +13183,8 @@ Four informal proofs for review.
 - [Ramsey gaps](RamseyCyclesAndMinors/Ramsey.md) brackets targets $N\ge qn$ with $\log N=o(\sqrt n)$ between the $q$-colour Ramsey numbers of two connected bipartite graphs differing by one edge, with relative gap tending to zero for fixed $q$.
 - [Graph differences](RamseyCyclesAndMinors/Differences.md) gives polynomial density bounds for avoiding even-decomposable and even-edge three-colourable differences. [Proper self-minors](RamseyCyclesAndMinors/SelfMinor.md) gives models fixing any finite set under hypotheses on the ends of a connected locally finite graph. These four informal proofs address restricted cases.
 <!-- ramsey-cycles-and-minors:end -->
+
+
+<!-- seese-orders:start -->
+- [Stable sets, local orders and linear systems in Seese's conjecture](SeeseOrders/README.md). Sufficient criteria for ordinary MSO universality and a linear characterization under nonuniversality. The unrestricted conjecture remains open here.
+<!-- seese-orders:end -->
