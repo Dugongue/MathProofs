@@ -13171,3 +13171,8 @@ Four informal proofs for review.
 <!-- seese-overlap:start -->
 - [Overlap decompositions and Seese for edge-stable classes](SeeseOverlap/README.md). Informal proof of ordinary MSO universality at unbounded clique-width under exclusion of a fixed semi-induced half-graph. The unrestricted conjecture remains open here.
 <!-- seese-overlap:end -->
+
+
+<!-- oriented-tensor-reduction:start -->
+- [Determinant correction and orientation in tensor isomorphism](OrientedTensorReduction/README.md). Informal proofs give a deterministic finite-field classification of geometric forms of the diagonal tensor, a same-field reduction using intrinsic flags, and exact determinant correction by pair adjoints. A conditional circuit bound applies within one ordinary orbit. The unrestricted special-linear to ordinary TI reduction remains open.
+<!-- oriented-tensor-reduction:end -->
