@@ -13524,3 +13524,10 @@ For subcomplexes in dimension $d$, compatible chain diagrams through intersectio
 
 [Five written proofs](GraphIsomorphismByLocalActions/README.md) give deterministic polynomial-time tests using hidden low-rank perturbations, recursive spectral partitions, local permutation groups and modular centralizers. For binary rank $k$ plus fixed row error bound $d$, canonization takes $2^{O_d(k^2)}(n+2)^{O_d(1)}$ time with no minimum class size. The unrestricted problem remains open here.
 <!-- graph-isomorphism-by-local-actions:end -->
+
+
+<!-- geometry-of-proof-and-complexity:start -->
+### [The geometry of proof and complexity](GeometryOfProofAndComplexity/README.md)
+
+One fixed two-dimensional complex has NP-complete, PSPACE-complete and EXPTIME-complete positive filling problems under different area and radius bounds. The companion arguments encode [polynomial space in an annulus](GeometryOfProofAndComplexity/Annulus.md), classify [joint consistency regions of true arithmetic sentences](GeometryOfProofAndComplexity/ProofSpaces.md) and recover [proof counts from balls in a planar graph](GeometryOfProofAndComplexity/ProofCounts.md).
+<!-- geometry-of-proof-and-complexity:end -->
