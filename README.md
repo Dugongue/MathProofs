@@ -13448,3 +13448,14 @@ Two further notes assume Plasma AI’s polynomial sampling and density results. 
 
 These are written proofs. The sufficient conditions have not been proved to cover all inputs to [Open Question 1.9](https://arxiv.org/abs/2306.03135).
 <!-- tensor-volume-reduction:end -->
+
+
+<!-- filtered-tensor-comparison:start -->
+### Tensor isomorphism with two filtered modes and movable blocks
+
+- [Two filtered modes](FilteredTensorComparison/Filtered.md). Over every fixed finite field the deterministic cost for TI, TI_SL, witnesses and simultaneous determinant counts is $2^{O(r^2)}\operatorname{poly}(N)$ when two ordered flags have quotient dimensions at most $r$. There is no bound on the third mode or the terms between layers. A test on the original input pair produces such flags.
+- [Repeated primitive summands](FilteredTensorComparison/Collapsed.md) and [dense relations](FilteredTensorComparison/DenseRelations.md) give two further algorithms. [Sharper bounds](FilteredTensorComparison/Refinements.md) remove the local subspace dimension from the first parameter and allow dense quotients with many short relations in the second.
+- [Local products](FilteredTensorComparison/LocalProducts.md) give a single ordinary TI comparison for prescribed determinants even with large local permutation groups. [Two idealizers](FilteredTensorComparison/RawIdeals.md) implement the construction directly on a class of raw matrix spaces.
+
+These are written proofs. The running times use graph and group algorithms of Xuda Ye and collaborators as preprint results. The reductions to ordinary TI require the stated hypotheses. Unrestricted TI_SL containment remains open here.
+<!-- filtered-tensor-comparison:end -->
