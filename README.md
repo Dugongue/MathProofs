@@ -13159,3 +13159,10 @@ Four informal proofs for review.
 <!-- orbit-circuit-bounds:start -->
 - [Circuit lower bounds for canonization and algebraic orbits](OrbitCircuitBounds/README.md). Assuming the cited circuit estimates, a total equivalence relation has a local linear-size complete invariant but requires superlinear circuits for canonization, even on a distribution supported on two-element classes. Further informal proofs treat square-zero conjugacy at exact proof degree three, alternating tensors, special 2-groups and isomorphism witnesses.
 <!-- orbit-circuit-bounds:end -->
+
+
+<!-- graph-separators-and-orientations:start -->
+- [Strongly sublinear separators](GraphSeparatorsAndOrientations/Separators.md) gives a counterexample to Dvořák and Wood’s Open Problem 6. A subgraph-closed class with separators of size at most $4n^{1/3}$ requires quotient treewidth $\Omega(\log\log n)$ along a sequence at every fixed cluster bound $Cn^{1/3}$.
+- [Adding paths](GraphSeparatorsAndOrientations/Threads.md) characterizes the endpoint budgets that preserve bounded twin-width or polynomial expansion. [Internal partitions](GraphSeparatorsAndOrientations/Partitions.md) proves a prescribed-degree partition theorem under short-cycle restrictions.
+- [Tournament orientations](GraphSeparatorsAndOrientations/Trees.md) establishes anti-Sidorenko orientations for all spiders and for trees obtained by replacing every edge of a tree by a path of length at least 18,005. These are informal mathematical proofs.
+<!-- graph-separators-and-orientations:end -->
