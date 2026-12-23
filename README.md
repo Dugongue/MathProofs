@@ -13027,3 +13027,15 @@ Thirteen theorems with informal proofs. The manuscripts state the external input
 - [Degree-one flats](QuarticsAndTwists/Maps.md) realizes proper homotopy types of locally finite enumerable complexes of bounded dimension on one hyperbolic three-manifold for each dimension bound.
 - [Arithmetic alphabets](QuarticsAndTwists/Graphs.md) gives a uniform obstruction to catalytic channel simulation, exact three-use packing and complete tests for capacity sequences.
 <!-- quartics-and-twists:end -->
+
+
+<!-- trilinear-and-switching:start -->
+### Trilinear pullbacks, integral sections and switching
+
+Thirteen theorems with informal proofs, using external results from Truth Mines contributions 404, 626, 704 and 728.
+
+- [Trilinear pullbacks](TrilinearAndSwitching/Tensors.md) realizes affine schemes using one common map for all arguments of a fully symmetric or alternating trilinear form, modulo target isometries and explicit source shears.
+- [Integral sections](TrilinearAndSwitching/Geometry.md) detects field signature by existence and density of polynomial sections of smooth quartics with prescribed integral image.
+- [Delayed coding gains](TrilinearAndSwitching/Channels.md) separates computability of every finite block optimum from decidability of strict capacity gain and identifies the least auxiliary clique budget.
+- [Switching](TrilinearAndSwitching/Switching.md) proves undecidability of strict stability for a pair of matrices with vanishing cubes and transfers it to mixing rates and growth of mapping degrees.
+<!-- trilinear-and-switching:end -->
