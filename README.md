@@ -13323,3 +13323,8 @@ Four informal proofs for review.
 <!-- seese-transport:start -->
 - [A power bound for terminal matching in Seese's problem](SeeseTransport/README.md). Acyclic matrix networks, nearly shortest linkages, simultaneous track recovery and adaptive parity tests. Informal proofs. Unrestricted Seese remains open here.
 <!-- seese-transport:end -->
+
+
+<!-- average-case-special-linear-tensor-isomorphism:start -->
+- [Average-case special-linear tensor isomorphism](AverageCaseSpecialLinearTensorIsomorphism/README.md). Informal arguments on determinant constraints, orbit counts and witness recovery over finite and infinite fields, with Python checks of selected cases. The arguments have not been independently audited and do not resolve the worst-case reduction in Open Question 1.9.
+<!-- average-case-special-linear-tensor-isomorphism:end -->
