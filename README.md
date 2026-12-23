@@ -13076,3 +13076,8 @@ Four informal proofs for review.
 <!-- simultaneous-spectra:start -->
 - [Simultaneous transfer of satisfiability spectra](SimultaneousSpectra/README.md). Written proofs give a common shifted-prime parameter for logical, algebraic and topological tests, a greatest-degree criterion, and a first-order dichotomy in bounded degree.
 <!-- simultaneous-spectra:end -->
+
+
+<!-- cycle-path-fibers:start -->
+[Cycle and path gaps with binary choices](CyclePathFibers/Proof.md) proves a joint induced-cycle versus unrestricted-path gap on subcubic bipartite hosts of girth at least N^α for every fixed 0 < α < 1, with applications to smooth fibers of quadratic systems and finite-field point counts. Informal proof.
+<!-- cycle-path-fibers:end -->
