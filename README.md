@@ -13531,3 +13531,10 @@ For subcomplexes in dimension $d$, compatible chain diagrams through intersectio
 
 One fixed two-dimensional complex has NP-complete, PSPACE-complete and EXPTIME-complete positive filling problems under different area and radius bounds. The companion arguments encode [polynomial space in an annulus](GeometryOfProofAndComplexity/Annulus.md), classify [joint consistency regions of true arithmetic sentences](GeometryOfProofAndComplexity/ProofSpaces.md) and recover [proof counts from balls in a planar graph](GeometryOfProofAndComplexity/ProofCounts.md).
 <!-- geometry-of-proof-and-complexity:end -->
+
+
+<!-- local-separation-geometry:start -->
+### [A sharp corruption threshold for local separation by Hamming distance](LocalSeparationGeometry/README.md)
+
+For polynomial budgets, fitting shifted distances on opposite samples with error at most $1/(r+n+1)$ characterizes polynomial-size Boolean circuits. Every larger fixed multiple admits all Boolean families. [Structured samples](LocalSeparationGeometry/Clouds.md) preserve the criterion while hiding the answer from local observations. A [clique restriction bound](LocalSeparationGeometry/Clique.md) separates deterministic circuits with a condition on negated edges in accepting proofs from existential verifiers. The unrestricted P versus NP question remains open.
+<!-- local-separation-geometry:end -->
