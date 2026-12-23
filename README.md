@@ -13200,3 +13200,11 @@ Four informal proofs for review.
 <!-- seese-elimination:start -->
 - [Acyclic orientations and linear elimination](SeeseElimination/README.md). An orientation theorem under MSO nonuniversality, triangular elimination, and independent half-graph extensions of recurrent patterns. Unrestricted Seese remains open here.
 <!-- seese-elimination:end -->
+
+
+<!-- feedback-cycles-stars-and-ramsey:start -->
+- [Feedback arc sets](FeedbackCyclesStarsAndRamsey/Feedback.md) proves the sharp half bound for oriented graphs without directed triangles when the missing graph has girth at least five, with extensions allowing four-cycles.
+- [Consecutive lengths](FeedbackCyclesStarsAndRamsey/CyclicLengths.md) gives binomial multiplicities of induced paths between common endpoints and a distance-layer condition yielding holes of consecutive lengths.
+- [Star edge colourings](FeedbackCyclesStarsAndRamsey/Stars.md) proves a superlinear colour bound when colours predict products of injective endpoint labels on a positive fraction of edges.
+- [Ramsey palettes](FeedbackCyclesStarsAndRamsey/Ramsey.md) classifies the avoiding palettes for a family of triple systems, giving uniform Turán density $1/27$ and exponential Ramsey growth under iterated palette constructions. All four proofs are informal and leave the unrestricted questions open.
+<!-- feedback-cycles-stars-and-ramsey:end -->
