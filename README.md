@@ -13286,3 +13286,8 @@ Four informal proofs for review.
 <!-- seese-growth:start -->
 - [Busy Beaver growth and the finite-graph Seese problem](SeeseGrowth/README.md). Sharp rank bounds on universal classes and in parity logic, coherent types, counter certificates and partial pivot tests. Informal proofs. The general ordinary MSO case remains open here.
 <!-- seese-growth:end -->
+
+
+<!-- tensor-volume-reductions:start -->
+- [Tensor isomorphism with determinant constraints](TensorVolume/README.md) — Analytical proofs of fixed-slice special-linear decision over finite, algebraically closed and real closed fields, and direct reductions to ordinary tensor isomorphism using filtered generators and exact coefficient cuts. The unrestricted reverse reduction remains open.
+<!-- tensor-volume-reductions:end -->
