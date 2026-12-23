@@ -13071,3 +13071,8 @@ Four informal proofs for review.
 <!-- cyclic-sphere-covers:start -->
 - [Prescribing the standard cyclic covers of a smooth 2-knot](CyclicSphereCovers/PrescribedDegrees.md). Informal proofs realize finite divisor-closed sets of standard degrees and give an arbitrarily large gap in universal-cover first L²-Betti numbers with identical finite-cover homology.
 <!-- cyclic-sphere-covers:end -->
+
+
+<!-- simultaneous-spectra:start -->
+- [Simultaneous transfer of satisfiability spectra](SimultaneousSpectra/README.md). Written proofs give a common shifted-prime parameter for logical, algebraic and topological tests, a greatest-degree criterion, and a first-order dichotomy in bounded degree.
+<!-- simultaneous-spectra:end -->

@@ -1,0 +1,41 @@
+# A common range with prime-field tests
+
+The common parameter in [the simultaneous theorem](Transfer.md) can be required to be one less than a prime. One can **add** all first-order ring sentences on the prime field of that size to the mixture, with every conclusion unchanged. Thus one may compare, for example, a query on the prime field $\mathbb F_{t+1}$ with a query on the extension field $\mathbb F_{2^t}$, or with the first Betti number of a $t$-sheeted cyclic cover. Only Boolean combinations sharing the parameter are intended. No maps between the structures are added to their languages.
+
+This strengthens the conclusion, not the particular congruences of the first proof. We construct a different injection. We use a sequence of distinct odd primes $\ell$ as coordinates, with bit
+$$
+             D_\ell(p)=[p\equiv1\bmod\ell].
+$$
+It is visible in the prime field because its multiplicative group is cyclic, so an element of exact order $\ell$ exists precisely in this case. On the other side the same bit is the divisibility test $\ell\mid t$ for $t=p-1$.
+
+## An effective splitting lemma
+
+On primes $p\ge5$ consider Boolean combinations of first-order prime-field sentences and ultimately periodic tests of $p-1$. Infinitude of any such cell is decidable. Given finitely many infinite cells one can effectively choose an arbitrarily large odd prime $\ell$ such that both values of $D_\ell$ occur infinitely often in every cell.
+
+By [Ax, Theorem 12](https://people.maths.ox.ac.uk/bays/mtpsf/Ax68.pdf), outside a finite set the field tests reduce effectively to Boolean combinations of polynomial root conditions. Take a finite Galois extension $L$ of $\mathbb Q$ splitting all these polynomials and containing a primitive $m$-th root of unity for a common period $m$. Ignore finitely many bad primes, including those dividing $m$, ramified primes and primes of collision or degree loss of roots after taking squarefree parts. Constants can be handled separately. For a good prime the Frobenius permutation fixes a root exactly when the corresponding polynomial has a root modulo $p$. Indeed distinct roots reduce distinctly, and the fixed points of the $p$-power map in the residue field are precisely the prime field. On the roots of unity the same automorphism acts by exponent $p\bmod m$. Thus each cell is specified up to finitely many exceptions by a union of conjugacy classes.
+
+By the [Chebotarev density theorem](https://math.mit.edu/classes/18.785/2021fa/LectureNotes28.pdf) infinitude is equivalent to having at least one such class. The finite computation does not need a bound on the least prime. For instance enumerate irreducible monic integer polynomials defining candidate number fields by a primitive integral element, together with complete factorizations into linear factors in that field of the defining polynomial itself, the given polynomials and $z^m-1$. Irreducibility over the rationals is decidable by Gauss's lemma and finite coefficient bounds from root bounds. Testing the proposed factorizations is rational arithmetic. A splitting field admits such a description by the primitive element theorem after scaling, and a larger Galois field works as well. The images of the primitive element give all automorphisms, so the finite tests on them can be evaluated.
+
+For every sufficiently large prime $\ell$ the extension $L$ is unramified at $\ell$. The field $\mathbb Q(\zeta_\ell)$ is totally ramified there, by the Eisenstein polynomial $\Phi_\ell(1+z)$. Every nontrivial subfield is still ramified, by multiplicativity of ramification indices and the degree bound on each index. The intersection is therefore trivial and the compositum has product Galois group. Pair a witnessing automorphism for each infinite cell with the identity and with a nonidentity cyclotomic automorphism. Chebotarev gives infinitely many primes on both sides. To choose $\ell$ effectively just search using the infinitude algorithm. This proves the lemma.
+
+## The construction
+
+List the source objects as $x_0,x_1,\ldots$, source tests as $A_i$, and joint target tests as $Q_i$. Use the splitting lemma's language as the target list. Every language of the simultaneous theorem compiles into it. Maintain one infinite prime cell for **every** binary string of length $i$ at the beginning of stage $i$, even strings that cannot occur on source objects. Initially the unique cell is all primes at least five.
+
+1. Choose a fresh coordinate prime $\ell_i$ splitting every current cell into two infinite cells. Use the two values of $D_{\ell_i}$ as bit $i$.
+2. For each resulting string $b$ of length $i+1$ keep an infinite side of the partition by $Q_i$, preferring the positive side when possible. Record the chosen value $v_i(b)$.
+3. Choose a fresh marker prime $q_i$ larger than every previously emitted prime and splitting all retained cells. In the cell specified by the bits $[x_i\in A_j]$ for $j\le i$, emit a prime $p_i$ on the side $D_{q_i}=1$. Use the side $D_{q_i}=0$ of **each** retained cell for the next stage.
+
+Take $t_i=p_i-1$. The emitted primes increase, by the marker condition. For $k\ge i$ the value of $Q_i$ on $p_k$ is exactly $v_i$ evaluated on the first $i+1$ source bits of $x_k$. Form the corresponding Boolean combination and correct the first $i$ exceptions by singleton tests. In reverse $D_{\ell_i}$ implements $A_i$ from stage $i$ onward. The marker $D_{q_j}$ picks out precisely $p_j$ on the range, since all earlier primes are smaller than $q_j$ and all later ones are on its negative side. Thus corrections require only Boolean divisibility tests. They are available separately in the prime-field language too. This proves pointwise equivalence in both directions for every selection.
+
+## Space
+
+The choice of the emitted prime must also preserve the space bound. Apply the delayed clock of [the unary representation](Equivalence.md), with tick $u$ testing $p=u+1$. Before a wait, compute a finite Boolean program for the requested cell including the marker, using Ax's effective exceptional lists and root tests, and store the specified selection bits through stage $i$. Freeze the ordinary machine while waiting. Test primality by trial division. Periodic predicates and exceptions use counters and comparisons. For a polynomial root predicate loop over residues and evaluate by Horner's rule modulo $p$, reading coefficients from the frozen program. Only a constant number of residues and position counters are needed. Boolean evaluation can use a postfix program with a stack of bits bounded by program length. Thus the whole waiting check fits in $O(\log(u+2))$ bits, including primality. Direct evaluation of an unbounded number of nested field quantifiers would not give this estimate.
+
+On success record the tick in a separate binary register and copy it to the ordinary tape as space becomes available, before computing the next marker. Each request is eventually met because its cell is infinite. Replaying through tick $t$ decides range membership, and the fixed finite initial exceptions for any designated column can be compiled separately. This gives the same unary logspace conclusions, also on the prime sizes themselves by shifting the input counter by one.
+
+Consequently [the simultaneous separation](Separation.md) holds also with the prime-field observer. Use this construction in place of the first injection on each of its two source domains. Both domains can be chosen among shifted primes and the very same abstract matching then works for all the indicated languages.
+
+## Comparison with prime spectra
+
+Lagarias, *Sets of primes determined by systems of polynomial congruences*, Illinois J. Math. 27 (1983), 224–239, and [Arratia and Ortiz](https://arxiv.org/abs/1511.02175) study how congruence conditions and the expressive power of logics constrain spectra over primes. Here the prime set itself is chosen as part of the representation. No assertion that arbitrary congruence classes are first-order definable on all prime fields is used. Independent coordinates are the special congruences $p\equiv1\bmod\ell$. What must also be controlled is the pullback of every other test, including Boolean mixtures, on the single selected range.

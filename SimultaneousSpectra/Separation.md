@@ -1,0 +1,17 @@
+# Simultaneous separation on two sets of integers
+
+**Theorem.** There are two infinite unary logspace domains $U_0,U_1$ on which all the languages in [the transfer theorem](Transfer.md), including their joint Boolean closure, have the following properties simultaneously.
+
+* On each domain, their families of definable subsets coincide, with computable translations. Ambient nonemptiness is decidable.
+* A single bijection between the domains carries every one of these families onto its counterpart. The common abstract algebra modulo finite sets on the two sides is the infinite finite–cofinite algebra.
+* On $U_0$ every computable selection has decidable hits. On $U_1$ every c.e. Turing degree occurs already on unary logspace selections. The same selection realizes its degree in all languages at once.
+
+Here the bijection matches sets abstractly. No compatibility with query names, field operations on the individual finite fields, or covering maps is required.
+
+**Proof.** Use the two domains of the [spectrum corollary](Spectrum.md) with their periodic test fields as sources. On the full side include as designated selections the factorial constructions there for every enumerator index. These are uniformly computable since membership only simulates a specified finite number of steps. Apply the transfer theorem separately to each side. Decidable ambient hits transfer by taking the entire domain. Arbitrary computable selections pull back to computable selections. On the full side the designated images are logspace and retain the prescribed degrees. No higher degree occurs since hits of computable selections are c.e. The fields of tests on each image agree as sets, since each consists precisely of images of source tests under the coding bijection. The same is therefore true of their quotients.
+
+For completeness the abstract lifting argument is as follows, following [Geschke, Theorem 4.1](https://wwwp2.math.uni-hamburg.de/forschung/bereiche/dm/personen/geschke-stefan/pdf/papers/shiftvsinversequotientsofsymgroup.pdf). Fix an isomorphism of the quotients. Keep matched finite partitions of the two domains by tests with corresponding quotient classes and with equal cardinalities in each matched pair. Start with the two whole domains. Refine alternately by successive tests on each side, including all singleton tests.
+
+When a cell is split, choose a representative for the corresponding quotient class of the first piece on the opposite side and intersect with its matched cell. Use its relative complement for the second piece. If both pieces are infinite this already works. In a finite cell assign the exact two sizes arbitrarily. If just one piece is finite choose exactly that many points inside the opposite cell and use the rest for the infinite piece. These changes preserve the classes because finite sets are tests and have zero class. Omit matched empty pieces. Every singleton eventually has a unique match and keeps it forever. Alternation ensures a bijection, and every test was made a union of cells at a finite stage. This proves the simultaneous assertion.
+
+In particular the bijection cannot supply computable translations of test names in both directions. With such translations one recovers images and preimages of points by translating singleton tests and searching for their unique members. This would preserve computability of selections and identify their hit degrees, contradicting the separation. Computability of a point map by itself would not justify an effective search for equivalent test names.

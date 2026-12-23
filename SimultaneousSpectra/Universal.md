@@ -1,0 +1,21 @@
+# Which test languages are universal?
+
+We characterize universal targets for pointwise transfer. The criterion requires one computable quotient map and has no quantifier over selections or source languages.
+
+Let $\mathcal B$ be a field on an infinite computable domain with effective Boolean operations, uniform membership and effective singleton names. Assume that finiteness is decidable and complete lists for finite tests are computable. Let $F$ be the algebra of Boolean formulas on countably many letters modulo propositional equivalence, with truth-table equality. Then the following statements are equivalent.
+
+1. Every field of tests satisfying the first sentence above admits an exact representation in $\mathcal B$ in the sense of [Equivalence](Equivalence.md). The sources need no decision of emptiness or finiteness.
+2. The single source of ultimately periodic tests on the natural numbers admits such a representation.
+3. There is a computable surjective Boolean homomorphism on names from $\mathcal B/\mathrm{Fin}$ onto $F$.
+
+Furthermore, given the homomorphism in (3), the translations can be obtained uniformly in source algorithms. For targets supporting the delayed clock of [Equivalence](Equivalence.md), the range and any given uniformly computable sequence of selected images can simultaneously be made unary logspace.
+
+**Proof.** The first implication is immediate. For the second, pull back to the periodic quotient by the representation. This is a computable surjection because inverse image respects all Boolean operations, the injection pulls finite sets back to finite sets, and every source test has a forward name.
+
+There is a computable surjection from the periodic quotient onto $F$. For a test of period $2^r d$ with $d$ odd, ignore the finite initial table and evaluate the periodic answer at the unique residue which is zero modulo $d$ and which has the prescribed $r$ binary digits modulo $2^r$. Use the first $r$ propositional letters as those digits, starting at the units position. Under refinement to a multiple of the period, the old residue is the reduction of every corresponding new one. Common multiples therefore prove preservation of Boolean operations and independence of names even modulo finite error, since two disagreeing periodic tails on a common residue would differ infinitely often. Testing the $i$-th binary digit gives the $i$-th letter. Composition proves (3).
+
+Conversely, write $g$ for the map in (3). For every target test $B_j$, evaluate the formula $g([B_j])$ in the source by substituting $A_i$ for the $i$-th letter. Use the resulting test as $A_{h(j)}$. If a target cell is finite its formula is identically false, so the corresponding source cell is **empty**, with the empty list as its complete finite description. Find $r(i)$ by searching for a name mapping to the $i$-th letter. Equality in $F$ is decidable and the map is onto. The evaluated formula then gives exactly $A_i$. Both finite-error lists in Theorem 1 of [Equivalence](Equivalence.md) are therefore empty. The lifting and resource conclusions follow. $\square$
+
+This criterion distinguishes universal representation from mere attainment of all computably enumerable hit degrees. For example the factorial-row domain of [Spectrum](Spectrum.md) with periodic tests has all those degrees, but its quotient is finite–cofinite. It has finite extraction because a finite test accepts only within the explicitly bounded initial region in the row calculation. In any surjection onto an atomless algebra a singleton atom maps to zero, since every element below its image has a preimage which can be intersected with the singleton. All finite elements therefore map to zero and all cofinite ones to one. The algebra $F$ is atomless since a fresh letter splits any satisfiable formula into two satisfiable formulas. Hence no such surjection onto $F$ exists.
+
+In particular equal degree spectra need not give mutual pointwise transfer. The full unary periodic language also has every c.e. degree. For example use the same factorial-row selections as in the preceding example, whose hit problems on the full unary domain agree with the restricted ones. Yet it is universal by this criterion.
