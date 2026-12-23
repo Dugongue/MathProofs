@@ -13390,3 +13390,14 @@ Four informal proofs take up questions suggested by work of Xuda Ye and collabor
 
 These are informal proofs.
 <!-- uniform-plane-quot:end -->
+
+
+<!-- strict-observation-laws:start -->
+### Independent observations in strictly ergodic systems
+
+[Theorems and guide to the proofs](MarginalsFrictionSymmetryAndLines/ObservationLaws.md)
+
+On a countably infinite amenable group, a uniformly sparse family can see exact iid laws of marginal $p$ simultaneously in a minimal uniquely ergodic subshift at every entropy from zero up to, but excluding, $H(p)$. The [zero-entropy construction](MarginalsFrictionSymmetryAndLines/Strict.md) gives mixing of all orders. At [positive entropy](MarginalsFrictionSymmetryAndLines/Positive.md) the name can generate a Bernoulli action.
+
+For observation sets with zero-entropy orbit closure, the [minimum stationary entropy](MarginalsFrictionSymmetryAndLines/Rates.md) is exactly the uniform density times $H(p)$. [Unique ergodicity](MarginalsFrictionSymmetryAndLines/Masks.md) forces zero density in this case. A [finitary recoding](MarginalsFrictionSymmetryAndLines/Finitary.md) shows that one sparse set can determine an entire positive-entropy stationary law even after arbitrary finite deletions.
+<!-- strict-observation-laws:end -->
