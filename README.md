@@ -13229,3 +13229,11 @@ Four informal proofs for review.
 - [Genus distributions](GenusColouringsAndTournaments/Genus.md) proves unimodality in bridgeless loopless graphs when deleting a vertex of sufficiently large degree $d$ leaves cycle rank at most $(2-\epsilon)\sqrt{\log d}$ for fixed $0<\epsilon<2$.
 - [Majority colouring](GenusColouringsAndTournaments/Majority.md) gives weighted sufficient conditions for three colours and a list-colouring result using reciprocal neighbours. All four proofs are informal and leave the general questions open.
 <!-- genus-colourings-and-tournaments:end -->
+
+
+<!-- rainbow-packings-cycles-and-critical-graphs:start -->
+- [Rainbow repacking](RainbowPackingsCyclesAndCriticalGraphs/Rainbow.md) gives a rainbow matching of size $n-O(n^{24/25})$ in any family of $n$ matchings of size $n$. The proof packs $n$ rainbow matchings covering all but $O(n^{49/25})$ edge occurrences.
+- [Double-critical graphs](RainbowPackingsCyclesAndCriticalGraphs/Critical.md) proves completeness when no two independent triples are disjoint, and gives a criterion using a maximal independent set.
+- [Strong spanning packings](RainbowPackingsCyclesAndCriticalGraphs/Arcs.md) gives $k$ arc-disjoint strong spanning subdigraphs in simple digraphs of arc-connectivity $\lambda$ when $\lambda^{3/2}\ge500kn\log n$.
+- [Long cycles in cubic graphs](RainbowPackingsCyclesAndCriticalGraphs/Cubic.md) gives linear circumference under conditions on the contraction of a spanning family of disjoint cycles. All four arguments are informal and leave the unrestricted questions open.
+<!-- rainbow-packings-cycles-and-critical-graphs:end -->
