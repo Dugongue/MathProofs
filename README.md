@@ -13401,3 +13401,14 @@ On a countably infinite amenable group, a uniformly sparse family can see exact 
 
 For observation sets with zero-entropy orbit closure, the [minimum stationary entropy](MarginalsFrictionSymmetryAndLines/Rates.md) is exactly the uniform density times $H(p)$. [Unique ergodicity](MarginalsFrictionSymmetryAndLines/Masks.md) forces zero density in this case. A [finitary recoding](MarginalsFrictionSymmetryAndLines/Finitary.md) shows that one sparse set can determine an entire positive-entropy stationary law even after arbitrary finite deletions.
 <!-- strict-observation-laws:end -->
+
+
+<!-- uniform-tensor-isomorphism:start -->
+### Tensor isomorphism with identical proper slice restrictions
+
+- [Four reflections preserve TI and TI_SL](UniformTensorIsomorphism/Reflections.md). On concise tensors with largest side at least three the construction preserves the whole transporter scheme, all three determinant constraints, and geometric orbit-closure comparisons. Every proper slice restriction of a given dimension and format matches by a determinant-one target change alone. Over each fixed finite field the corresponding decision reductions cover arbitrary inputs.
+- [Constant-rank alternating spaces](UniformTensorIsomorphism/Alternating.md). Ordinary TI reduces to both TI and TI_SL on the same recognizable family over the rationals and fixed finite fields. Every proper slice restriction has a common special-linear congruence form. A separate construction retains TI_SL by recording one additional volume.
+- [Prescribed determinants and exact counts](UniformTensorIsomorphism/GraphTransport.md). A recognizable family encodes graph isomorphism in both actions. The graph algorithm of Ye, Chu and Zhang gives fixed-parameter witness recovery for excluded topological cliques, including exact counts over fixed finite fields.
+
+These are written proofs. The unrestricted reduction from TI_SL to TI remains open here.
+<!-- uniform-tensor-isomorphism:end -->
