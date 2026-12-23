@@ -13061,3 +13061,8 @@ Four informal proofs for review.
 - [Least extension degree](TensorIsomorphismAndWitnesses/ExtensionDegree.md). Matching exponential approximation scales on a family of indecomposable tensors, including a determinant-one version.
 - [Complete invariants and witness recovery](TensorIsomorphismAndWitnesses/CompleteInvariants.md). A conditional extension of the unique-witness argument to exact quantum enumeration with polynomial ambiguity.
 <!-- tensor-isomorphism-and-witnesses:end -->
+
+
+<!-- trace-presentations:start -->
+- [Isomorphic test algebras with different satisfiability spectra](TracePresentations/README.md). Written proofs compare two logspace graph classes of degree at most two, separate finite-test contributions and handle repeated names in tree-automatic orders.
+<!-- trace-presentations:end -->

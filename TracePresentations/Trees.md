@@ -1,0 +1,25 @@
+# A tree representation and one fixed isomorphism type
+
+A completely branching binary tree is a prefix-closed set of finite binary strings where every node has either two children or none. A solution is an infinite antichain. This is the tree antichain problem (TAC) of [Conidis](https://www.math.csi.cuny.edu/~conidis/papers/TAC.pdf).
+
+**Proposition.** For every infinite computable Boolean algebra, the oracles computing an infinite disjoint sequence of nonzero elements are exactly those solving an associated c.e. completely branching tree. The converse translation also holds, with effective procedures on solutions.
+
+Start with the root labelled by 1. Process the Boolean elements in order, splitting each leaf $b$ into children labelled by $b\wedge a$ and $b\wedge\neg a$ when both are nonzero for the current element $a$. Leave other leaves unchanged. There are infinitely many splits since a final finite partition could represent only finitely many elements. Incomparable nodes have disjoint labels. Given a disjoint sequence choose for each element a leaf below it at a stage representing it. The chosen nodes must be incomparable.
+
+Conversely enumerate a tree in finite stages, adding siblings together after their parent. Take all unions of current leaves, interpreting old leaves as unions of descendants. Equality and Boolean operations are computable at a common stage. Choose canonical names by taking the first equivalent code in a computable enumeration. The same label argument proves both reductions. An enumerated infinite antichain yields a decidable infinite sub-antichain relative to the same oracle by selecting strictly increasing numerical codes. ∎
+
+## Avoidance with one infinite path
+
+We adapt [Cervelle, Gaudelier and Patey, Theorem 5.1 and Lemma 5.2](https://ludovicpatey.com/media/research/cac-for-trees.pdf). Their Corollary 5.3 already gives avoidance of a prescribed low oracle. We detail the path condition to control the isomorphism type.
+
+For low $P$ take a uniformly limit-computable list $A_e$ of infinite sets covering all infinite $P$-computable sets of strings. Indeed, the jump of $P$ can test whether program $e$ with oracle $P$ halts through input $x$ and outputs 1 on some input above $x$. If so use its bit at $x$, treating outputs other than 1 as zero. Otherwise use 1. This preserves total characteristic functions of infinite sets, and gives cofinite sets for partial functions or finite support. Lowness and the limit lemma give uniform computable approximations.
+
+Start with the root and retain all nodes added. At stage $s$, reset the current node to the root. For each $e=0,\ldots,s$ in order, with current node $v$, take the least coded string among the first $s$ codes in the stage approximation to $A_e$ which is absent from the current tree or extends $v$ (allow equality). If such a string exists and is present, replace $v$ by it. Otherwise leave $v$ unchanged. In either case give this node both children if needed and pass its left child to the next substage.
+
+For each fixed $e$, the incoming node eventually stabilizes and all but finitely many nodes of the final tree extend this stable input. For the root this is immediate. Under that induction hypothesis some element of $A_e$ is eligible in the limit. The least one stabilizes as the stage choice by convergence on finitely many codes and monotonicity of tree membership. The outgoing node thus stabilizes too. Earlier substages eventually add nothing, and later additions extend the outgoing node. This proves the induction. The forced child step increases depth, hence the stable nodes determine a unique infinite path.
+
+Each $A_e$ contains an absent node or a node extended by cofinitely many nodes of the tree. Neither permits an infinite antichain equal to $A_e$. Thus there is no $P$-computable solution.
+
+Every node off the unique path has only finitely many descendants by König's lemma. Each stage has just one leaf on the path. Every union of leaves is therefore a finite union of terminal atoms or the complement of one. Infinitely many terminal atoms exist since the sibling off the path at each depth has a terminal descendant. The algebra is abstractly the finite-cofinite algebra. ∎
+
+For an example of a noncomputable low c.e. set, interleave requirements to preserve the convergence of computation $e$ on $e$ with requirements to meet the $e$th infinite c.e. set. At stage $s$ visit the first $s$ requirements in order using $s$-step simulations with the current finite oracle. Upon observing convergence retain a restraint on its use until reset. Each positive requirement acts at most once, adding a member above $2e$ and all higher restraints unless already met. Reset lower protections upon enumeration. Each protection eventually stabilizes and correctly reports convergence, since higher positive actions are finite. Its flag gives a limit approximation to the jump. The size restraint leaves infinite complement and all infinite c.e. sets are met. This proves lowness and noncomputability.
