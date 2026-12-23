@@ -13195,3 +13195,8 @@ Four informal proofs for review.
 - [Hypergraph colouring](OrderedMatchingsAndColouring/Colouring.md) gives a counterexample to Rosenfeld’s conjecture. A 12-uniform hypergraph of maximum face codegree at most 1,345 requires at least 1,357 colours. [Polynomial codegrees](OrderedMatchingsAndColouring/Stronger.md) gives the tight order $\Theta_C(dr/\log d)$ for the worst case when $d\le r\le d^C$.
 - [Directed triangle trees](OrderedMatchingsAndColouring/Cycles.md) proves cases of Hoàng–Reed for oriented graphs of minimum outdegree near half their order. [Permutation growth](OrderedMatchingsAndColouring/Patterns.md) proves existence of growth rates under pseudoforest grid hypotheses on the class or its simple permutations. All proofs are informal.
 <!-- ordered-matchings-and-colouring:end -->
+
+
+<!-- seese-elimination:start -->
+- [Acyclic orientations and linear elimination](SeeseElimination/README.md). An orientation theorem under MSO nonuniversality, triangular elimination, and independent half-graph extensions of recurrent patterns. Unrestricted Seese remains open here.
+<!-- seese-elimination:end -->
