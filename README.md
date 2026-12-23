@@ -13221,3 +13221,11 @@ Four informal proofs for review.
 - [Grid Ramsey numbers](OrientationsPathsGridsAndCycles/Grid.md) gives a lower bound of $2^{(1-o(1))(\log_2 n)^2}$ and matches the leading constant for balanced shared cuts.
 - [Directed cycle packings](OrientationsPathsGridsAndCycles/Packing.md) proves the sharp regular digraph bound under a cyclic order condition and gives exact packing numbers for sufficiently large circulants with fixed positive jumps including 1. These are informal proofs. All four unrestricted questions remain open here.
 <!-- orientations-paths-grids-and-cycles:end -->
+
+
+<!-- genus-colourings-and-tournaments:start -->
+- [Strong decompositions](GenusColouringsAndTournaments/Tournaments.md) proves that every $k$-arc-strong tournament of order at least $10^8k^3$ has $k$ arc-disjoint strong spanning subdigraphs.
+- [Random subgraphs](GenusColouringsAndTournaments/Retention.md) gives a simultaneous coupling on induced subgraphs and the lower bound $\mathbb E\chi(G_{1/2})\ge\chi(G)/(2\lceil 2\log_2(64\Delta)\rceil)$ for maximum degree $\Delta\ge1$.
+- [Genus distributions](GenusColouringsAndTournaments/Genus.md) proves unimodality in bridgeless loopless graphs when deleting a vertex of sufficiently large degree $d$ leaves cycle rank at most $(2-\epsilon)\sqrt{\log d}$ for fixed $0<\epsilon<2$.
+- [Majority colouring](GenusColouringsAndTournaments/Majority.md) gives weighted sufficient conditions for three colours and a list-colouring result using reciprocal neighbours. All four proofs are informal and leave the general questions open.
+<!-- genus-colourings-and-tournaments:end -->
