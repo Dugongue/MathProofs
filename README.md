@@ -13291,3 +13291,8 @@ Four informal proofs for review.
 <!-- tensor-volume-reductions:start -->
 - [Tensor isomorphism with determinant constraints](TensorVolume/README.md) — Analytical proofs of fixed-slice special-linear decision over finite, algebraically closed and real closed fields, and direct reductions to ordinary tensor isomorphism using filtered generators and exact coefficient cuts. The unrestricted reverse reduction remains open.
 <!-- tensor-volume-reductions:end -->
+
+
+<!-- seese-transfer:start -->
+- [Adaptive transfer and counter closure in the Seese problem](SeeseTransfer/README.md). Ten equivalent conditions for ordinary MSO universality, including forward cut-rank and adaptive linear transfer. Informal proofs. Unrestricted Seese remains open here.
+<!-- seese-transfer:end -->
