@@ -13435,3 +13435,16 @@ One family of infinite schedules has density zero and a joint polynomial word co
 
 Two further notes assume Plasma AI’s polynomial sampling and density results. [Power windows](CollatzSparseVisits/PowerWindows.md) gives the sharp scale for distinguishing translated powers from independent samples and an infinite-product criterion. [Polynomial patterns](CollatzSparseVisits/PolynomialPatterns.md) constructs an infinite sequence with prescribed orbit components for families of polynomial values. These results leave the Collatz conjecture open.
 <!-- collatz-sparse-visits:end -->
+
+
+<!-- tensor-volume-reduction:start -->
+### Reducing special-linear tensor isomorphism to ordinary comparison
+
+- [One label determinant](TensorVolumeReduction/Label.md). Over each fixed finite field, unrestricted TI_SL reduces to a constant number of label-only special-linear tests on concise constant-rank alternating tensors of cubic matrix order. Every proper slice restriction matches, and every congruence already has determinant one on the underlying space. The label constraint remains.
+- [A single ordinary TI instance](TensorVolumeReduction/Projection.md). A computable test combines partial determinant information with corrections by actual self-comparisons. It can be repeated on the augmented system without an intermediate oracle decision.
+- [Exterior pairings on a tree](TensorVolumeReduction/Branch.md). Logarithmic branch-width and explicit bounds on the local spaces suffice for a many-one reduction to TI. The construction finds the tree and retains exactly the needed part of each exterior pairing.
+- [Adaptive linear tests](TensorVolumeReduction/Adaptive.md). Logarithmic adaptive width gives a polynomial-time Turing reduction for simultaneous determinants, witnesses, generators and counts over each fixed finite field.
+- [Indecomposable tensors](TensorVolumeReduction/Linked.md) separate quotient search from static spanning sets. [Coupled exterior multiplication](TensorVolumeReduction/Exterior.md) gives one ordinary TI comparison even with arbitrary perturbations satisfying the two vanishing conditions.
+
+These are written proofs. The sufficient conditions have not been proved to cover all inputs to [Open Question 1.9](https://arxiv.org/abs/2306.03135).
+<!-- tensor-volume-reduction:end -->
