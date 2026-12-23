@@ -13128,3 +13128,11 @@ Four informal proofs for review.
 <!-- seese-minimal:start -->
 - [Minimal witnesses and a finite local test](SeeseMinimal/README.md). Ordinary MSO universality from bounded linear rank-width on bounded-size tests at unbounded clique-width, principal reductions, recurrent patterns and stable matrices. The general Seese conjecture remains open here.
 <!-- seese-minimal:end -->
+
+
+<!-- four-studies-in-additive-number-theory:start -->
+- [Prime translates of real powers](FourStudies/PrimeTranslates.md) bounds the Hausdorff dimension of exceptional bases by 1 − α when the exponents can be any set of lower density at least α. In particular the exceptional set for all exponents has dimension zero.
+- [Square complements](FourStudies/SquareComplements.md) retains upper square-root density 9/2 while attaining the sharp normalized lower gap 1/5 in a coherent ternary family, with a characterization of equality.
+- [Subbasis sizes](FourStudies/Subbases.md) uses Vengrovski’s construction to give sharp counting orders for subbases with prescribed disjoint representation counts in one ambient basis of each order at least three.
+- [Divisor bounds on shifts](FourStudies/DivisorShifts.md) proves uniform bounds with every exponent above e α log 2 on shift sets of counting exponent α. This gives a sublinear bound on square shifts and a polynomial bound on all shifts.
+<!-- four-studies-in-additive-number-theory:end -->
