@@ -1,0 +1,31 @@
+# Exact traces for families with bounded intersections
+
+Work in a nonuniversal host with ordinary vertex-set MSO, fixed finite copying and unary parameters. Let $\mathcal F$ be a family of distinct subsets of a finite point universe given by an MSO predicate on individual sets. The point universe can itself come from a fixed transduction. Suppose any two distinct members meet in at most $M$ points, uniformly over all intended instances. Increase $M$ to at least one if necessary.
+
+**Lemma.** Fix any constant $k$ so large that
+$$
+ p=k-2M>M(M+1)^2.
+$$
+For any unary set $X$ of points consider the graph $J_X$ joining two different points of $X$ when they belong to a common trace $F\cap X$ of size exactly $k$, for $F\in\mathcal F$. These graphs exclude a fixed biclique. All such traces and their corresponding full members can be named simultaneously.
+
+**Proof.** Otherwise choose disjoint point lists $(a_i),(b_j)$ in $X$ of arbitrarily large equal size giving a complete rectangle of pairs. For each cell $(i,j)$ choose a witnessing trace $T_{ij}$ and list its $k$ points in any order with $a_i,b_j$ first.
+
+Thin to arbitrarily large square subarrays on which the equality pattern of these lists on any rectangle with one or two rows and one or two columns depends only on the ordered shape of the rectangle. This is finite product Ramsey, applied successively for the four shapes. For one shape, first allow sufficiently many row indices, then color column subsets of the specified size by the full table of colors over row subsets. Thin the columns by finite Ramsey and then thin the rows for their common table. Budget the sizes backwards.
+
+For fixed row, two different columns cannot give the same trace. Otherwise homogeneity makes the trace the same for every column in that row, impossible since it must contain every $b_j$. Use arrays with more than $k$ columns and rows. The symmetric assertion holds for fixed column. Therefore at most $M$ coordinate positions agree with themselves between different columns of a fixed row. The set of these positions is independent of the row and columns by homogeneity. The corresponding statement holds between different rows of a fixed column.
+
+Delete the first and last indices on both sides. In the remaining array every position outside the two exceptional sets gives a point occurring in no other cell, even at another position. Indeed suppose such a position at one cell equals a position at another cell. Choose an index on which the cells differ and vary that index of the first cell one step farther away from the second cell in the original array. The comparison pattern is unchanged, so the point at the first position agrees with itself between two cells in a common row or column. This contradicts the choice of position. It also follows that all remaining traces are distinct. Select $p$ such private positions, common to all cells. The two endpoint positions are exceptional.
+
+Write $n$ for the remaining side length. Choose an $s$ by $s$ subarray uniformly by independent choices of the two index sets, with $s$ arbitrary fixed and $n$ as large as needed. With probability tending to one, each chosen witness meets the selected endpoints just at its two prescribed endpoints. Indeed conditional on selection of one cell each extra endpoint in its trace has probability at most $(s-1)/(n-1)$ of selection. The expected number of failures is at most $s^2 k(s-1)/(n-1)$.
+
+Mark the selected private points separately by position. With probability tending to one, every trace of size $k$ meeting all $p$ marks is a selected witness. To see this, the private points of the whole array number $pn^2$, so at most $(pn^2)^{M+1}$ traces can meet $M+1$ of them by the intersection bound. A witness of an unselected cell cannot meet all marks, by privacy. Any trace different from every witness meets at most $M$ of the private points in each cell. To meet all $p$ marks it therefore needs points from at least $p/M$ cells. For a fixed trace, enumerate the possible subsets of its at most $k$ points supplying one point per mark. Each subset of private points determines its cells. If they occupy $u$ rows and $v$ columns then
+$$
+ uv\ge p/M,\qquad u+v\ge 2\sqrt{p/M}>2(M+1).
+$$
+The probability of selecting all those cells is at most $(s/n)^{u+v}$. A union bound over at most $2^k$ choices and the indicated number of traces tends to zero.
+
+Fix a choice with both properties. Use unary parameters for $X$, both endpoint lists as sets and the $p$ marks. By one more unary parameter select privately the first marked position in each desired cell. The incidence test for two endpoints asks for a size-$k$ trace containing both, meeting every mark and meeting the extra selection at the first mark. The preceding properties make this exactly the requested bipartite relation. Arbitrary finite simple graphs follow by using the second part for edge witnesses, one per desired edge, and joining two different vertices of the first part when they share a witness. This contradicts nonuniversality and proves the biclique bound.
+
+As $J_X$ is transduced, it has bounded degeneracy and admits an orientation of a degeneracy order encoded with unary advice by the [sparse contact argument](Foundations.md). Hence all size-$k$ traces on $X$ can be named at once. A trace is a clique in $J_X$. Its earliest point has every other point as an outneighbor. The orientation encoding distinguishes the bounded list of outneighbors by colors. Use the earliest point and a tag giving the subset of these colors, testing that the resulting set really is a size-$k$ trace. A clique has a unique source in this orientation. Require the tag to use only colors present among the outneighbors. This avoids redundant names. Quantifying the unique full member with that trace recovers its incidence, since $k>M$. Also the number of such traces is at most a constant times $|X|$ by the same clique count.
+
+In particular any subfamily in which each member has $k$ points belonging to no other member of the subfamily can be named. Mark $k$ such points per member and take their union as $X$. Extraneous traces from other members do no harm since an additional unary mark on the names selects the intended subfamily. Neither this subfamily nor its choices of private points have to be definable in advance.

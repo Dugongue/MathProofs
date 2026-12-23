@@ -13166,3 +13166,8 @@ Four informal proofs for review.
 - [Adding paths](GraphSeparatorsAndOrientations/Threads.md) characterizes the endpoint budgets that preserve bounded twin-width or polynomial expansion. [Internal partitions](GraphSeparatorsAndOrientations/Partitions.md) proves a prescribed-degree partition theorem under short-cycle restrictions.
 - [Tournament orientations](GraphSeparatorsAndOrientations/Trees.md) establishes anti-Sidorenko orientations for all spiders and for trees obtained by replacing every edge of a tree by a path of length at least 18,005. These are informal mathematical proofs.
 <!-- graph-separators-and-orientations:end -->
+
+
+<!-- seese-overlap:start -->
+- [Overlap decompositions and Seese for edge-stable classes](SeeseOverlap/README.md). Informal proof of ordinary MSO universality at unbounded clique-width under exclusion of a fixed semi-induced half-graph. The unrestricted conjecture remains open here.
+<!-- seese-overlap:end -->
