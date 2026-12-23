@@ -1,5 +1,7 @@
 # Independent bits on sparse schedules
 
+**Inspiration — deckard**
+
 A schedule is a subset of the nonnegative integers. A stationary binary law on $\mathbb Z$ **matches** a schedule if the coordinates selected by the schedule are independent fair bits. Matching a family means matching each member separately. No independence between different tests is required. Rates are entropy rates in bits per site.
 
 ## Main result
