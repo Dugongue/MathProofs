@@ -13208,3 +13208,8 @@ Four informal proofs for review.
 - [Star edge colourings](FeedbackCyclesStarsAndRamsey/Stars.md) proves a superlinear colour bound when colours predict products of injective endpoint labels on a positive fraction of edges.
 - [Ramsey palettes](FeedbackCyclesStarsAndRamsey/Ramsey.md) classifies the avoiding palettes for a family of triple systems, giving uniform Turán density $1/27$ and exponential Ramsey growth under iterated palette constructions. All four proofs are informal and leave the unrestricted questions open.
 <!-- feedback-cycles-stars-and-ramsey:end -->
+
+
+<!-- seese-selection:start -->
+- [Simultaneous selection and forward neighborhoods](SeeseSelection/README.md). Ordinary MSO universality at unbounded clique-width given stable forward responses, allowing arbitrary menus and bounded errors. Unrestricted Seese remains open here.
+<!-- seese-selection:end -->
