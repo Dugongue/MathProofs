@@ -13356,3 +13356,15 @@ The formalization follows Theorem 2.1 of *Invariants versus Canonical Forms* (He
 
 [Proofs and statements](HyperbolicTensorActions/README.md) establish the equivalence of ordinary and symplectic tensor isomorphism over every field. They give a criterion for extending basis changes, exact transporter counts, preservation of Laurent depth for mixed tensors, and equations and singularity formulas for padded varieties. A single symplectic orbit closure inside the nullcone admits universal affine scheme sections and has exponential defining degree. The final sections treat algebraic certificates and the obstruction to continuous reductions to compact actions.
 <!-- hyperbolic-tensor-actions:end -->
+
+
+<!-- marginals-friction-symmetry-lines:start -->
+### Entropy, optimal friction, graph symmetry and lines on surfaces
+
+Four informal proofs take up questions suggested by work of Xuda Ye and collaborators. Each note identifies its sources and proves the extensions it states.
+
+- [Every entropy at fixed finite-dimensional marginals](MarginalsFrictionSymmetryAndLines/Entropy.md). For any fixed number of observation times, ergodic processes can match all the corresponding laws of a finite-state hidden Markov model while attaining every entropy rate from zero to the model's rate. The zero endpoint admits polynomial word complexity. The construction also gives disk packings with identical joint patch laws.
+- [Prescribing every optimal friction](MarginalsFrictionSymmetryAndLines/Friction.md). A single quadratic observable in Gaussian Langevin dynamics can have any prescribed finite nonempty set of optimal positive frictions. The proof gives sharp atom counts, uniqueness at equality and a Stieltjes representation on complete manifolds.
+- [The cost of a symmetry](MarginalsFrictionSymmetryAndLines/Symmetry.md). An exact additive law for low edit costs under sparse random perturbation yields sharp worst-case asymmetry probabilities and characterizes the extremal templates for both parities of the edit budget.
+- [Lines and constructibility](MarginalsFrictionSymmetryAndLines/Lines.md). A smooth surface with finitely many lines, a line over every completion and no line over a quadratic tower needs at least seven geometric lines. The sharp minimum rises to twelve for nilpotent splitting groups. A general formula covers simultaneous local conditions.
+<!-- marginals-friction-symmetry-lines:end -->
