@@ -13154,3 +13154,8 @@ Four informal proofs for review.
 <!-- measurement-and-grid-bounds:start -->
 - [Sharp multiple covers of real grids](MeasurementAndGridBounds/Grids.md), [binary sums from packed bases](MeasurementAndGridBounds/Bases.md) and [shared entanglement from coincidence data](MeasurementAndGridBounds/Coincidences.md). Informal proofs include a sharp capacity bound for irredundant multiple covers, a quantitative rigidity gap and an equality criterion for incomplete mutually unbiased families at the sharing threshold.
 <!-- measurement-and-grid-bounds:end -->
+
+
+<!-- orbit-circuit-bounds:start -->
+- [Circuit lower bounds for canonization and algebraic orbits](OrbitCircuitBounds/README.md). Assuming the cited circuit estimates, a total equivalence relation has a local linear-size complete invariant but requires superlinear circuits for canonization, even on a distribution supported on two-element classes. Further informal proofs treat square-zero conjugacy at exact proof degree three, alternating tensors, special 2-groups and isomorphism witnesses.
+<!-- orbit-circuit-bounds:end -->
