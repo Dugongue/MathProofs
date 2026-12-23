@@ -13301,3 +13301,8 @@ Four informal proofs for review.
 <!-- seese-links:start -->
 - [Minimal linkages and recursive decomposition in the Seese problem](SeeseLinks/README.md). Exact chain deletion, two-color rank preservation, one sample per child and simultaneous reduction to distant bipartite linkages. Informal proofs. Unrestricted Seese remains open here.
 <!-- seese-links:end -->
+
+
+<!-- seese-crossings:start -->
+- [Crossing ladders and recursive linear descriptions in the Seese problem](SeeseCrossings/README.md). Three-point determinant characterization, crossings of external packings and recursive generation with rank errors. Informal proofs. The unrestricted conjecture remains open here.
+<!-- seese-crossings:end -->
