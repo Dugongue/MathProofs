@@ -13010,3 +13010,8 @@ Thirteen theorems with informal proofs. The arithmetic input is the finite-fold 
 - [Mapping degrees](FiniteFoldApplications/Maps.md) prescribes the square degrees attained on cohomology orbits on a fixed hyperbolic three-manifold and detects undecidability in finite multiplicities.
 - [Orthogonality graphs](FiniteFoldApplications/Orthogonality.md) encodes locally finite graphs on integral quartic zero sets and classifies quasi-isometry in a one-ended family.
 <!-- finite-fold-applications:end -->
+
+
+<!-- specialization-degrees:start -->
+- [Independent restrictions and the complexity of their coordinates](SpecializationDegrees/README.md). Written proofs give a four-versus-five threshold for computing factor distance, a degree-one versus degree-two threshold for graph satisfiability, and bounds on minimal descriptions of the empty state.
+<!-- specialization-degrees:end -->
