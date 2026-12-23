@@ -13250,3 +13250,11 @@ Four informal proofs for review.
 - [Second Hamilton cycles](DominatorsLinksAndColourings/Hamilton.md) gives resilience and multiplicity bounds under local sparsity and chord degree conditions.
 - [Acyclic list colouring](DominatorsLinksAndColourings/Planar.md) proves five-choosability for planar bipartite graphs with controlled overlap among large stars on one side. These informal proofs leave the general questions open.
 <!-- dominators-links-and-colourings:end -->
+
+
+<!-- tree-packing-colouring-and-cycles:start -->
+- [Tree packing](TreePackingColouringAndCycles/Trees.md) packs sequences with bounded branch sizes under explicit branch counts and an initial star condition. For two-spiders the permitted number of two-edge legs per edge can be any fixed proportion below $13/50$.
+- [Steiner trees](TreePackingColouringAndCycles/Steiner.md) gives Kriesell’s packing at connectivity $2k$ with at most $2k$ odd vertices outside the terminal connectivity class, and a version for overlapping terminal sets.
+- [Strong colouring](TreePackingColouringAndCycles/Strong.md) proves the $2\Delta$ bound for graphs with suitable vertex partitions, including blow-ups of paths and cycles.
+- [Planar cycle packing](TreePackingColouringAndCycles/Feedback.md) proves Jones’s inequality for plane quadrangulations satisfying a pseudoforest condition, including vertex-face incidence graphs of simple plane triangulations. The four proofs are informal and leave the general conjectures open.
+<!-- tree-packing-colouring-and-cycles:end -->
