@@ -13379,3 +13379,14 @@ Four informal proofs take up questions suggested by work of Xuda Ye and collabor
 - [Optimal friction](MarginalsFrictionSymmetryAndLines/InfiniteFriction.md). The nonempty sets of positive global minimizers realizable with finitely or countably many harmonic oscillators are exactly the summable sets. [Two oscillators](MarginalsFrictionSymmetryAndLines/Resonance.md) already give infinitely many local extrema for one sine observable.
 - [Gaussian realization](MarginalsFrictionSymmetryAndLines/Realization.md) reproduces entire matrix profiles across all frictions, allowing continuous spectrum. [Low-friction limits on manifolds](MarginalsFrictionSymmetryAndLines/Spectral.md) and [the scaling theorem](MarginalsFrictionSymmetryAndLines/SpectralScaling.md) give the dimension-dependent leading asymptotics on round spheres.
 <!-- entropy-and-friction-extensions:end -->
+
+
+<!-- uniform-plane-quot:start -->
+### Full Quot schemes on the plane and constant-rank alternating nets
+
+- [Universal Quot schemes of uniform bundles](UniformPlaneQuot/Plane.md). Any closed subscheme of projective space over a noetherian affine base is the full Quot scheme of a fibrewise simple uniform Steiner bundle on the relative projective plane. The bundle has natural cohomology in every characteristic. The construction preserves nilpotents and commutes with base change.
+- [Alternating nets with identical pencils](UniformPlaneQuot/Alternating.md). Every such scheme also occurs as the entire locus attaining an image dimension bound for three alternating matrices. Every two independent combinations give the same pencil up to congruence, and the three forms admit no common orthogonal splitting.
+- [Arithmetic and counting](UniformPlaneQuot/Consequences.md). Rank 48 already allows unbounded lifting thresholds. Other applications give simultaneous local quotients without a quotient over any quadratic tower and exact counts for Boolean predicates and dominating sets.
+
+These are informal proofs.
+<!-- uniform-plane-quot:end -->
