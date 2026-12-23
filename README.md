@@ -13108,3 +13108,10 @@ Four informal proofs for review.
 <!-- seese-one-sided:start -->
 - [One-sided parity and definable covers](SeeseOneSided/README.md). Common width for directed operators or ordinary MSO universality, bounded overlap naming, laminar interfaces and local reductions. Sufficient results for Seese, with the general case open.
 <!-- seese-one-sided:end -->
+
+
+<!-- divisors-graphs-and-sums:start -->
+- [Divisor equations and reciprocal covers](DivisorsGraphsAndSums/DivisorCovers.md) characterizes Behrend sequences by a quadratic norm, gives a divisor-cover criterion under a local gcd bound and constructs a counterexample to its unrestricted fractional version.
+- [Graph lifts](DivisorsGraphsAndSums/GraphLifts.md) preserves binary constraints with small domains while forcing small separators. [Sparse paths and cycles](DivisorsGraphsAndSums/SparsePaths.md) gives a uniform edge lower bound with a shrinking tolerance for extra induced edges.
+- [Odd-order Sidon profiles](DivisorsGraphsAndSums/OddSidonProfiles.md) proves a concentration theorem across scales and a sufficient condition for zero lower growth. The general lower-limit problem for B₃ sequences remains open.
+<!-- divisors-graphs-and-sums:end -->
