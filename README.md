@@ -13492,3 +13492,10 @@ A single finite table on two nonnegative counters makes the minimum entropy thre
 
 Inspiration — deckard
 <!-- CounterWalkRates:end -->
+
+
+<!-- geometry-of-problems:start -->
+### [The geometry of a problem under relaxation](GeometryOfProblems/README.md)
+
+On one finite complex, actions can agree up to simultaneous conjugacy on every tuple of at most $r$ symmetries while fixed spaces for subgroups requiring $r+1$ generators realize arbitrary finite diagrams up to homotopy. A single quartic with only one real zero realizes the same diagrams at order four. Companion proofs give an [exact cycle rank threshold in cubic graphs](GeometryOfProblems/Covers.md) and [joint laws for single-use and asymptotic choice](GeometryOfProblems/Choices.md).
+<!-- geometry-of-problems:end -->
