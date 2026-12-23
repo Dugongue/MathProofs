@@ -13333,3 +13333,8 @@ Four informal proofs for review.
 <!-- tensor-isomorphism-questions:start -->
 - [Tensor isomorphism questions](TensorIsomorphismQuestions/README.md). Four informal drafts on arithmetic witnesses, matrix-code conjugacy, classical group actions and orbit splitting. Several proposed density and running-time bounds remain unproved.
 <!-- tensor-isomorphism-questions:end -->
+
+
+<!-- tiwork-drafts:start -->
+- [Tensor isomorphism drafts](TIWork/README.md). Earlier versions of the average-case special-linear notes and the survey of 28 questions, with numerical checks and links to the revised arguments.
+<!-- tiwork-drafts:end -->
