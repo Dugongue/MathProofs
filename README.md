@@ -13237,3 +13237,8 @@ Four informal proofs for review.
 - [Strong spanning packings](RainbowPackingsCyclesAndCriticalGraphs/Arcs.md) gives $k$ arc-disjoint strong spanning subdigraphs in simple digraphs of arc-connectivity $\lambda$ when $\lambda^{3/2}\ge500kn\log n$.
 - [Long cycles in cubic graphs](RainbowPackingsCyclesAndCriticalGraphs/Cubic.md) gives linear circumference under conditions on the contraction of a spanning family of disjoint cycles. All four arguments are informal and leave the unrestricted questions open.
 <!-- rainbow-packings-cycles-and-critical-graphs:end -->
+
+
+<!-- seese-residual:start -->
+- [Sparse errors, ordered quotients and stable covers](SeeseResidual/README.md). Ordinary MSO universality criteria via sparse corrections to orientations, ordered classes and partitions of stable families. Informal proofs. Unrestricted Seese remains open here.
+<!-- seese-residual:end -->
