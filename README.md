@@ -13276,3 +13276,8 @@ Four informal proofs for review.
 <!-- seese-tensors:start -->
 - [Seese through tensor width, coloring and finite 3-SAT](SeeseTensors/README.md). Exact formulations via computable size bounds, binary Gram representations and colorings. Includes radius-two localization. Informal proofs. Unrestricted Seese remains open here.
 <!-- seese-tensors:end -->
+
+
+<!-- fourier-choi-bounds:start -->
+- [Fourier circuits, entanglement and tomography](FourierChoi/README.md) — Analytical proofs of adaptive gate-count and precision bounds, arbitrary-cut Rényi entropy estimates, simultaneous gate lower bounds and calibrated tomography guarantees for approximate dyadic Fourier transforms.
+<!-- fourier-choi-bounds:end -->
