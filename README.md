@@ -13176,3 +13176,10 @@ Four informal proofs for review.
 <!-- oriented-tensor-reduction:start -->
 - [Determinant correction and orientation in tensor isomorphism](OrientedTensorReduction/README.md). Informal proofs give a deterministic finite-field classification of geometric forms of the diagonal tensor, a same-field reduction using intrinsic flags, and exact determinant correction by pair adjoints. A conditional circuit bound applies within one ordinary orbit. The unrestricted special-linear to ordinary TI reduction remains open.
 <!-- oriented-tensor-reduction:end -->
+
+
+<!-- ramsey-cycles-and-minors:start -->
+- [Longest cycles](RamseyCyclesAndMinors/Extremal.md) proves Smith’s intersection bound in $k$-connected graphs of order $n\le k^{3/2}/5{,}000{,}000$, with a corresponding longest-path bound.
+- [Ramsey gaps](RamseyCyclesAndMinors/Ramsey.md) brackets targets $N\ge qn$ with $\log N=o(\sqrt n)$ between the $q$-colour Ramsey numbers of two connected bipartite graphs differing by one edge, with relative gap tending to zero for fixed $q$.
+- [Graph differences](RamseyCyclesAndMinors/Differences.md) gives polynomial density bounds for avoiding even-decomposable and even-edge three-colourable differences. [Proper self-minors](RamseyCyclesAndMinors/SelfMinor.md) gives models fixing any finite set under hypotheses on the ends of a connected locally finite graph. These four informal proofs address restricted cases.
+<!-- ramsey-cycles-and-minors:end -->
