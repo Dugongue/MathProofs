@@ -13318,3 +13318,8 @@ Four informal proofs for review.
 <!-- seese-balance:start -->
 - [Linear traces and balanced matchings in the Seese problem](SeeseBalance/README.md). Linear trace growth from pair bounds, relative rank approximation, generalized flow and a bijection criterion for bounded width. Informal proofs. Unrestricted Seese remains open here.
 <!-- seese-balance:end -->
+
+
+<!-- seese-transport:start -->
+- [A power bound for terminal matching in Seese's problem](SeeseTransport/README.md). Acyclic matrix networks, nearly shortest linkages, simultaneous track recovery and adaptive parity tests. Informal proofs. Unrestricted Seese remains open here.
+<!-- seese-transport:end -->
