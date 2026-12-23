@@ -13306,3 +13306,10 @@ Four informal proofs for review.
 <!-- seese-crossings:start -->
 - [Crossing ladders and recursive linear descriptions in the Seese problem](SeeseCrossings/README.md). Three-point determinant characterization, crossings of external packings and recursive generation with rank errors. Informal proofs. The unrestricted conjecture remains open here.
 <!-- seese-crossings:end -->
+
+
+<!-- comparison-geometry-5419:start -->
+### [Finite comparison geometry](ComparisonGeometry/README.md)
+
+[Algebraic shapes and their minimum certificate dimension](ComparisonGeometry/Forcing.md), [planar universality at midpoint depth five](ComparisonGeometry/Realization.md), [dimension spectra and exact gluing intervals](ComparisonGeometry/Gluing.md), and [unitary equivalence of Fourier phase bases without fixed anchors](ComparisonGeometry/Fourier.md). Proofs in prose.
+<!-- comparison-geometry-5419:end -->
