@@ -13115,3 +13115,11 @@ Four informal proofs for review.
 - [Graph lifts](DivisorsGraphsAndSums/GraphLifts.md) preserves binary constraints with small domains while forcing small separators. [Sparse paths and cycles](DivisorsGraphsAndSums/SparsePaths.md) gives a uniform edge lower bound with a shrinking tolerance for extra induced edges.
 - [Odd-order Sidon profiles](DivisorsGraphsAndSums/OddSidonProfiles.md) proves a concentration theorem across scales and a sufficient condition for zero lower growth. The general lower-limit problem for B₃ sequences remains open.
 <!-- divisors-graphs-and-sums:end -->
+
+
+<!-- patterns-and-congruences:start -->
+- [Path and odd-cycle spans](PatternsAndCongruences/PathGap.md) proves that the maximum additive chromatic gap on at most N vertices has order √N for both parameters. The lower bound persists for unions of a small constant times √N vertex-disjoint paths. The uniform boundedness question remains open.
+- [Pairwise averages](PatternsAndCongruences/PairAverages.md) gives a dense-host construction with a logarithmic gain over random deletion for complete pair-sum avoidance with at least seven summands.
+- [Delayed congruences](PatternsAndCongruences/DelayedClasses.md) proves natural density under a uniform bound on the number of distinct gcd values among compatible earlier classes.
+- [Totient shifts](PatternsAndCongruences/TotientShifts.md) constructs many shifts in every fixed progression sharing a large family of solutions to φ(n) ∣ n + a. The shifts vary with the scale.
+<!-- patterns-and-congruences:end -->
