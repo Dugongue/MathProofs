@@ -12998,3 +12998,15 @@ Five manuscripts of informal mathematical proofs.
 <!-- support-profiles:start -->
 - [One support condition in four mathematical settings](SupportProfiles/README.md). Every monotone Boolean function occurs as a packing equality test, a matching reserve test and a projected lifting test for sparse completions and marked representations. Includes proofs of a quadratic reserve bound for dense multipartite exchanges and an order-three counting separation. Informal mathematical proofs.
 <!-- support-profiles:end -->
+
+
+<!-- finite-fold-applications:start -->
+### Finite-fold representations and arithmetic geometry
+
+Thirteen theorems with informal proofs. The arithmetic input is the finite-fold representation theorem of Truth Mines, contribution 404, for rings of integers of totally real number fields.
+
+- [Tensor restrictions](FiniteFoldApplications/Tensors.md) realizes arbitrary affine schemes of finite presentation over the parameter line as restriction classes with just one source entry varying.
+- [Smooth integral models](FiniteFoldApplications/Geometry.md) constructs degree-six families with arbitrary computably enumerable integral images, finite integral fibers and no integral Brauer–Manin obstruction.
+- [Mapping degrees](FiniteFoldApplications/Maps.md) prescribes the square degrees attained on cohomology orbits on a fixed hyperbolic three-manifold and detects undecidability in finite multiplicities.
+- [Orthogonality graphs](FiniteFoldApplications/Orthogonality.md) encodes locally finite graphs on integral quartic zero sets and classifies quasi-isometry in a one-ended family.
+<!-- finite-fold-applications:end -->
