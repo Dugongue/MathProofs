@@ -13136,3 +13136,11 @@ Four informal proofs for review.
 - [Subbasis sizes](FourStudies/Subbases.md) uses Vengrovski’s construction to give sharp counting orders for subbases with prescribed disjoint representation counts in one ambient basis of each order at least three.
 - [Divisor bounds on shifts](FourStudies/DivisorShifts.md) proves uniform bounds with every exponent above e α log 2 on shift sets of counting exponent α. This gives a sublinear bound on square shifts and a polynomial bound on all shifts.
 <!-- four-studies-in-additive-number-theory:end -->
+
+
+<!-- prime-covers-and-ramsey-bounds:start -->
+- [Two-colour prime covers](NumberTheoryNotes/PrimeCovers.md) determines the leading constant in the minimum miss count when one colour has a common centre and satisfies an Euler product bound. The other colour has unrestricted residues.
+- [Ramsey bounds](NumberTheoryNotes/RamseyBounds.md) proves a sufficient condition for size-linearity using ordered target partitions and deletion to a forest in the fixed graph.
+- [Squarefree sums](NumberTheoryNotes/SquarefreeSums.md) extends Konyagin’s lower-bound construction to simultaneous admissible shifts and uniqueness of longer sums.
+- [Totient distribution](NumberTheoryNotes/TotientDerivative.md) gives a logarithmic covering bound for points of finite positive derivative and a pointwise exclusion criterion.
+<!-- prime-covers-and-ramsey-bounds:end -->
