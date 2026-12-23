@@ -13081,3 +13081,8 @@ Four informal proofs for review.
 <!-- cycle-path-fibers:start -->
 [Cycle and path gaps with binary choices](CyclePathFibers/Proof.md) proves a joint induced-cycle versus unrestricted-path gap on subcubic bipartite hosts of girth at least N^α for every fixed 0 < α < 1, with applications to smooth fibers of quadratic systems and finite-field point counts. Informal proof.
 <!-- cycle-path-fibers:end -->
+
+
+<!-- adaptive-share-routing:start -->
+- [Adaptive key exposure for encrypted graph shares](AdaptiveShareRouting/Proof.md). A mathematical proof gives a signed flow bound and the exact certificate cost for terminal cuts, conditional on ordinary public-key encryption.
+<!-- adaptive-share-routing:end -->
