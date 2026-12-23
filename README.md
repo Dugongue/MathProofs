@@ -13419,3 +13419,10 @@ These are written proofs. The unrestricted reduction from TI_SL to TI remains op
 
 One fixed permutation and its inverse are primitive recursive. Positive return from the designated section is undecidable, with least period $2(k+1)$ for first successful evaluation stage $k$. [Asynchronous observation](ReversibleObservation/OrbitSampling.lean) transfers finite range across cofinal matches with finite fibers in both directions and stable reachability across matching observations. [Radix queues](ReversibleObservation/RadixQueue.lean) have an injective integer coding that commutes with every iterate in every radix at least two.
 <!-- ReversibleObservation:end -->
+
+
+<!-- SparseScheduleRates:start -->
+### [Independent bits on sparse schedules](SparseScheduleRates/IndependentBits.md)
+
+One family of infinite schedules has density zero and a joint polynomial word count. The minimum stationary entropy for independent fair bits is attained for every subfamily. For the same effective observation rule, allowing a separate zero-rate law per input gives a $\Pi^1_2$-complete problem, while requiring one common law gives a $\Sigma^1_1$-complete problem. The proof also classifies all attainable rates on computable schedules and gives the exact rate under uniform changes of clock.
+<!-- SparseScheduleRates:end -->
