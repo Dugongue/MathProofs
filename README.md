@@ -13049,3 +13049,15 @@ Thirteen theorems with informal proofs, using external results from Truth Mines 
 <!-- antichain-spectra:start -->
 - [Query traces and degrees of downward closed families](AntichainSpectra/README.md). Written proofs give a Boolean algebra criterion for hit degrees, a dichotomy for well-founded tree-automatic orders and cycle families whose spectra omit lower degrees.
 <!-- antichain-spectra:end -->
+
+
+<!-- tensor-isomorphism-and-witnesses:start -->
+### Tensor isomorphism, epimorphisms and complete invariants
+
+Four informal proofs for review.
+
+- [Tensor isomorphism at bounded slice rank](TensorIsomorphismAndWitnesses/SliceRank.md). Over fixed odd finite fields, randomized fixed-parameter search without a supplied decomposition and Polynomial Calculus degree O(n + (s + 1)⁴) for slice rank at most s on one side.
+- [Extending a surjection](TensorIsomorphismAndWitnesses/Epimorphisms.md). A sharp index exponent for each finite target, with counting algorithms for bounded-generator targets under a socle multiplicity bound.
+- [Least extension degree](TensorIsomorphismAndWitnesses/ExtensionDegree.md). Matching exponential approximation scales on a family of indecomposable tensors, including a determinant-one version.
+- [Complete invariants and witness recovery](TensorIsomorphismAndWitnesses/CompleteInvariants.md). A conditional extension of the unique-witness argument to exact quantum enumeration with polynomial ambiguity.
+<!-- tensor-isomorphism-and-witnesses:end -->
