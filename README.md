@@ -13144,3 +13144,8 @@ Four informal proofs for review.
 - [Squarefree sums](NumberTheoryNotes/SquarefreeSums.md) extends Konyagin’s lower-bound construction to simultaneous admissible shifts and uniqueness of longer sums.
 - [Totient distribution](NumberTheoryNotes/TotientDerivative.md) gives a logarithmic covering bound for points of finite positive derivative and a pointwise exclusion criterion.
 <!-- prime-covers-and-ramsey-bounds:end -->
+
+
+<!-- seese-branching:start -->
+- [Branching and recurrent matrices](SeeseBranching/README.md). An ordinary MSO dichotomy for paired tree patterns, local one-sided parity factorizations and laminar contact groups. The unrestricted Seese conjecture remains open here.
+<!-- seese-branching:end -->
