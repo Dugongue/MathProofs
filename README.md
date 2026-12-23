@@ -13271,3 +13271,8 @@ Four informal proofs for review.
 <!-- seese-covers:start -->
 - [Stable covers and ladders across partitions](SeeseCovers/README.md). Ordinary MSO universality via simultaneous ladder transversals, a sparse graph of exceptional blocks and amplification for stable covers. Informal proofs. Unrestricted Seese remains open here.
 <!-- seese-covers:end -->
+
+
+<!-- seese-tensors:start -->
+- [Seese through tensor width, coloring and finite 3-SAT](SeeseTensors/README.md). Exact formulations via computable size bounds, binary Gram representations and colorings. Includes radius-two localization. Informal proofs. Unrestricted Seese remains open here.
+<!-- seese-tensors:end -->
