@@ -13066,3 +13066,8 @@ Four informal proofs for review.
 <!-- trace-presentations:start -->
 - [Isomorphic test algebras with different satisfiability spectra](TracePresentations/README.md). Written proofs compare two logspace graph classes of degree at most two, separate finite-test contributions and handle repeated names in tree-automatic orders.
 <!-- trace-presentations:end -->
+
+
+<!-- cyclic-sphere-covers:start -->
+- [Prescribing the standard cyclic covers of a smooth 2-knot](CyclicSphereCovers/PrescribedDegrees.md). Informal proofs realize finite divisor-closed sets of standard degrees and give an arbitrarily large gap in universal-cover first L²-Betti numbers with identical finite-cover homology.
+<!-- cyclic-sphere-covers:end -->
