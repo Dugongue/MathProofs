@@ -13091,3 +13091,8 @@ Four informal proofs for review.
 <!-- seese-boundaries:start -->
 - [Ordered boundaries and ordinary MSO undecidability](SeeseBoundaries/README.md). Sufficient conditions for the finite Seese conjecture via linear systems, vertex-minor probes, local cut-rank and neighborhood traces. The general conjecture remains open here.
 <!-- seese-boundaries:end -->
+
+
+<!-- seese-ancestor-trees:start -->
+- [Ancestor trees and parity ambiguity](SeeseAncestorTrees/README.md). Sufficient theorems for ordinary MSO universality via definable ancestor trees, edge-stable graphs with linear traces and sampling, plus an undecidability criterion via binary codes. The general Seese conjecture remains open here.
+<!-- seese-ancestor-trees:end -->
