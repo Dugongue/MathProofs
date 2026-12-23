@@ -1,0 +1,27 @@
+# Antichains as separators and removable edges
+
+Use the [minimal linkage](Critical.md) of order $k$ with its internal order on $I$.
+
+**Separator lemma.** For an antichain $T$ let $B$ be an ideal disjoint from $T$ containing all its strict predecessors. Write $L=X\cup B$ and $R=V(H)\setminus(L\cup T)$. Then
+$$
+ \operatorname{rk}A[L,R]=k-|T|.
+$$
+Indeed the corresponding inverse block in the deletion formula vanishes. In particular the order has width at most $k$. Both graphs on $L\cup T$ and $T\cup R$ have full separation rank $|T|$ from their respective terminal set to $T$. For any cut in the first graph separating $X$ from $T$, put $R$ opposite $X$. Its addition costs at most $k-|T|$ in rank. Use the reverse argument for the other graph.
+
+**Edge removal lemma.** Take pairwise disjoint antichains that are consecutive blocks of one linear extension, allowing gaps. Change any entries of the mixed matrix within each of these square blocks. Its determinant remains one. In particular arbitrary graph edges inside the blocks can be erased simultaneously while preserving full terminal rank.
+
+Indeed partition the extension into the blocks and singleton gaps. The internal inverse $N$ is strictly block lower triangular since no arc joins incomparable elements. For the perturbation $E$ on internal entries the determinant ratio is $\det(1+EN)=1$, by the determinant identity for products in reverse order. Nonsingularity gives full separation rank by stripping one coordinate per internal point. This last assertion does not require renewed minimality.
+
+**Ordering full antichains.** Any $t$ disjoint antichains of size $k$ can be repartitioned into $t$ such consecutive full blocks. For each point $v$ count the number $c(v)$ of given antichains having a point strictly above it. If $u<v$ then $c(u)\ge c(v)$, with strict inequality when $v$ was selected. Selected points of any one count are therefore incomparable. Their counts lie between zero and $t-1$, so each count occurs exactly $k$ times among them. Sort by decreasing count, selected points first at ties, and topologically sort remaining ties. This is the desired extension.
+
+For ordered full blocks the separator lemma forbids every edge jumping over an entire block. Mark block indices modulo three, leaving gaps unmarked. Erasing edges between points of equal marked residue therefore erases exactly the within-block edges. This graph is supplied with only three unary marks, regardless of the number of blocks.
+
+## A local width criterion
+
+Suppose $T_1,\dots,T_m$ are consecutive antichain blocks of sizes at least $k-c$ for a fixed $c$. Call the intervening lists gaps, including the initial and final ones containing $X$ and $Y$ respectively. Assume a nonuniversal host supplies the graph. If all intervals consisting of at most two successive blocks and their adjacent gaps, including single gaps, have uniformly bounded induced rank-width, then the whole linkage has bounded rank-width.
+
+Indeed remove in turn each index residue modulo three. In the remaining graph every cut at an omitted block has rank at most $c$ by the separator lemma. Between consecutive omitted blocks, or at either end, a remaining interval has exterior rank at most $2c$. Join rank trees of the intervals along a path in their order. The path cuts cost at most $c$, and internal cuts at most the local bound plus $2c$. This also works with empty intervals or no omitted blocks. Apply the joint width theorem to the three supplied restrictions padded by isolates. Every edge survives in one. For full blocks one may instead bound the local tests **after** the supplied edge removal above, obtaining bounded width for a graph still of full terminal rank.
+
+There is a further consequence specific to long lists of full blocks. In any supplied graph as above, suppose every interval from one full block to the next inclusive has bounded width after edge removal. Each such interval has separation rank $k$ between its ends. Extend a separating cut by putting the prefix on the left and the suffix on the right. The two end blocks prevent any added crossing edge. In particular each interval can furnish many matched pairs, but arbitrary pairwise extractions need not use compatible endpoints. To see what compatibility is available, use an expression tree for each interval and glue the trees at shared block leaves. A vertex separator of size $a$ between the outer blocks gives a cut of rank $O(a)$ in the union of the intervals. Indeed assign the components to sides and assign separator vertices arbitrarily, respecting the terminal sides. In each tree the cut-rank is bounded by a constant times the number of its separator nodes by the expression-tree separator estimate in [the routing argument](../SeeseTransfer/Trees.md). Each node is counted at most twice. Ranks add as an upper bound since the within-block edges were erased. The union has separation rank $k$ by the same extension argument. Thus there are $\Omega(k)$ disjoint routes.
+
+For clarity, to apply the routing argument with intermediate gap vertices, keep their leaves private to their interval. All marked route endpoints in a local tree are block leaves, so neither the local path checks nor the conservation argument changes. The interval and its two ends are chosen by fresh unary marks at each step. Under decidability, $k$ and the number of these intervals consequently cannot be jointly unbounded. This conclusion uses the counter theorem through the cited routing argument. It imposes no bound on the two exterior gaps.

@@ -13296,3 +13296,8 @@ Four informal proofs for review.
 <!-- seese-transfer:start -->
 - [Adaptive transfer and counter closure in the Seese problem](SeeseTransfer/README.md). Ten equivalent conditions for ordinary MSO universality, including forward cut-rank and adaptive linear transfer. Informal proofs. Unrestricted Seese remains open here.
 <!-- seese-transfer:end -->
+
+
+<!-- seese-links:start -->
+- [Minimal linkages and recursive decomposition in the Seese problem](SeeseLinks/README.md). Exact chain deletion, two-color rank preservation, one sample per child and simultaneous reduction to distant bipartite linkages. Informal proofs. Unrestricted Seese remains open here.
+<!-- seese-links:end -->
