@@ -13412,3 +13412,10 @@ For observation sets with zero-entropy orbit closure, the [minimum stationary en
 
 These are written proofs. The unrestricted reduction from TI_SL to TI remains open here.
 <!-- uniform-tensor-isomorphism:end -->
+
+
+<!-- ReversibleObservation:start -->
+### [Reversible computation and observation of orbits](ReversibleObservation/ReflectingRays.lean)
+
+One fixed permutation and its inverse are primitive recursive. Positive return from the designated section is undecidable, with least period $2(k+1)$ for first successful evaluation stage $k$. [Asynchronous observation](ReversibleObservation/OrbitSampling.lean) transfers finite range across cofinal matches with finite fibers in both directions and stable reachability across matching observations. [Radix queues](ReversibleObservation/RadixQueue.lean) have an injective integer coding that commutes with every iterate in every radix at least two.
+<!-- ReversibleObservation:end -->
