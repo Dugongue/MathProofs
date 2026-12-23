@@ -13338,3 +13338,14 @@ Four informal proofs for review.
 <!-- tiwork-drafts:start -->
 - [Tensor isomorphism drafts](TIWork/README.md). Earlier versions of the average-case special-linear notes and the survey of 28 questions, with numerical checks and links to the revised arguments.
 <!-- tiwork-drafts:end -->
+
+
+<!-- fortnow-grochow-canonization-lean:start -->
+### [Fortnow–Grochow canonization](FortnowGrochowCanonization)
+
+[MainTheorem.lean](FortnowGrochowCanonization/Mathproof/FortnowGrochow/MainTheorem.lean) formalizes the equivalence of `P = NP`, `PEq = LexEq`, `CF = Ker` and `LexEq = CF` relative to every decision oracle. Specializing to the empty oracle gives the ordinary equivalence. The file addresses all three parts of [Fortnow and Grochow’s Open Question 5.10](https://arxiv.org/abs/0907.4775). The equivalence leaves the truth of `P = NP` open.
+
+[FixedSATTheorem.lean](FortnowGrochowCanonization/Mathproof/FortnowGrochow/FixedSATTheorem.lean) gives a fixed relation with finite classes and a complete invariant in deterministic logspace and DLOGTIME-uniform AC⁰ under the formalized machine models. It admits a polynomial-time canonical form exactly when `P = NP`. Any such form yields a polynomial-time SAT witness extractor.
+
+The formalization follows Theorem 2.1 of *Invariants versus Canonical Forms* (Hexagon 2612.00981, v2). [Build instructions](FortnowGrochowCanonization/lakefile.lean) specify Lean and Mathlib 4.33.0 and the pinned [CountingLib](https://github.com/liuchliuch/countinglib/tree/ca1db2cbcb3119cdfe7f50ff5aa7cc073cb34680) sources.
+<!-- fortnow-grochow-canonization-lean:end -->
