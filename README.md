@@ -13328,3 +13328,8 @@ Four informal proofs for review.
 <!-- average-case-special-linear-tensor-isomorphism:start -->
 - [Average-case special-linear tensor isomorphism](AverageCaseSpecialLinearTensorIsomorphism/README.md). Informal arguments on determinant constraints, orbit counts and witness recovery over finite and infinite fields, with Python checks of selected cases. The arguments have not been independently audited and do not resolve the worst-case reduction in Open Question 1.9.
 <!-- average-case-special-linear-tensor-isomorphism:end -->
+
+
+<!-- tensor-isomorphism-questions:start -->
+- [Tensor isomorphism questions](TensorIsomorphismQuestions/README.md). Four informal drafts on arithmetic witnesses, matrix-code conjugacy, classical group actions and orbit splitting. Several proposed density and running-time bounds remain unproved.
+<!-- tensor-isomorphism-questions:end -->
