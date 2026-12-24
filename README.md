@@ -13630,3 +13630,10 @@ Informal proofs relating continuous tests, a single discontinuity and [arbitrary
 
 Informal proofs for hidden flips, independent Hamming covers on color pairs, unbounded boundaries and monomial tensor actions, using the proposed sharp canonization theorem. Independent constructions preserve clause symmetries, represent coloring defects by exact tensor rank, and realize branching-program ideals in three slices. The reductions preserve specified witnesses without giving a satisfiability algorithm.
 <!-- graph-canonization-extensions:end -->
+
+
+<!-- one-fixed-structure:start -->
+### [One structure for all finite types and a transfinite extension](OneFixedStructure/Hierarchy.md)
+
+A [downset order grown from three points](OneFixedStructure/ThreePoints.md), a [connected vertex-transitive graph](OneFixedStructure/Symmetry.md), a [commutation graph](OneFixedStructure/Commutation.md) and a [Hilbert ball disjointness graph](OneFixedStructure/Ball.md) each capture full second-order truth over the rank segment at the first beth fixed point. The proofs give translations in both directions and a strict separation from the joint truths of a cofinal sequence of smaller stages.
+<!-- one-fixed-structure:end -->
