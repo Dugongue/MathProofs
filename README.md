@@ -13693,3 +13693,12 @@ Five names compare set codes on unrelated edges, while four cannot define their 
 
 [Decoding](FiveVariableLaws/Base.md) · [Cayley graphs](FiveVariableLaws/Cayley.md) · [Satisfiability](FiveVariableLaws/Logic.md) · [Spectra](FiveVariableLaws/Spectra.md) · [Countable models](FiveVariableLaws/Models.md) · [Polynomials](FiveVariableLaws/Polynomials.md) · [Hosts](FiveVariableLaws/Hosts.md) · [Choices](FiveVariableLaws/Choices.md) · [Membership](FiveVariableLaws/Universe.md)
 <!-- five-variable-laws:end -->
+
+
+<!-- simultaneous-transfer-theorems:start -->
+### [Simultaneous observation and transfer theorems](TransferTheorems/Overview.md)
+
+One power per observer realizes arbitrary increasing diagrams of polynomial ideals and decreasing families of computably enumerable solvability sets, with the empty observation unrestricted. Quiver orbit equations survive in triples whose every fixed pencil stays equivalent. Separate results classify Presburger choice on two-dimensional polynomial domains and attain all Rényi rates of orders zero through one with a single stationary law.
+
+[Sparse powers](TransferTheorems/Powers.md) · [Joint similarity](TransferTheorems/Coalitions.md) · [Orbit ideals](TransferTheorems/OrbitIdeals.md) · [Quiver families](TransferTheorems/Triples.md) · [Congruence](TransferTheorems/Doubles.md) · [Selection](TransferTheorems/Selection.md) · [Domain dichotomy](TransferTheorems/Domains.md) · [Entropy](TransferTheorems/Entropy.md)
+<!-- simultaneous-transfer-theorems:end -->
