@@ -13595,3 +13595,10 @@ A [tree of finite torus tests](RankRepairAndJointErgodicity/Ergodicity.md) chara
 
 Informal proofs of deterministic canonization with the full labeling coset for graphs excluding a subdivision of $`K_h`$ in $`2^{O(h^3\log(h+2))}(n+2)^{O(1)}`$ time, using recent manuscript results. Includes the cubic closure argument and a $`2^{O(d\log(d+2))}N^{O(1)}`$ string bound for groups whose composition factors embed in $`S_d`$. The $`h^{O(\log h)}n^{O(1)}`$ target remains open.
 <!-- fixed-parameter-canonization:end -->
+
+
+<!-- prequadratic-systems:start -->
+### [Prequadratic Diophantine systems](PrequadraticSystems/Growth.md)
+
+Informal proofs extending Cantone's prequadratic satisfiability theorem. The [depth-one XML and path generator results](PrequadraticSystems/Repetition.md) distinguish single letters from repeated pairs. [Factor supports](PrequadraticSystems/Supports.md) and [growth bounds](PrequadraticSystems/Growth.md) locate polynomial and exponential witness scales. [Canonical tables](PrequadraticSystems/Tables.md) preserve accepting-path counts. [Geometry](PrequadraticSystems/Geometry.md) gives affine Zariski closures and semilinear scalar projections. [Shared binary images](PrequadraticSystems/Images.md) and [reuse bounds](PrequadraticSystems/Scales.md) classify finite satisfiability through nondeterministic double exponential time.
+<!-- prequadratic-systems:end -->
