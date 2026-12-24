@@ -160,7 +160,7 @@ If $`X=\prod_i X_i`$ then the local-maximizer condition of Theorem 2 is necessar
 
 By the separation argument after (7), it suffices to prove the following concentration assertion. For any law $`\mu`$ positive on this Cartesian set, any payoff $`u(x,a)\in[0,1]`$ with classical one-round value $`v`$, and any fixed $`\delta>0`$, the probability of mean payoff at least $`v+\delta`$ in $`n`$ independent rounds is exponentially small for all deterministic local strategies on words.
 
-Choose a positive product law $`\nu=\prod_i\nu_i`$ and a fixed $`\beta\in(0,1)`$ small enough to write $`\mu=\beta\nu+(1-\beta)\sigma`$ with $`\sigma`$ a probability law. Independently at each coordinate declare it active with probability $`\beta`$. Give active positions independent questions of law $`\nu`$, and draw the remaining joint questions independently from $`\sigma`$. Write $`w(x,a)=u(x,a)\mu(x)/\nu(x)`$, which is bounded by a constant $`L\ge1`$.
+Choose a positive product law $`\nu=\prod_i\nu_i`$ and a fixed $`\beta\in(0,1)`$ small enough to write $`\mu=\beta\nu+(1-\beta)\sigma`$ with $`\sigma`$ a probability law. Independently at each coordinate declare it active with probability $`\beta`$. Give active positions independent questions of law $`\nu`$, and draw the remaining joint questions independently from $`\sigma`$. Write $`w(x,a)=(u(x,a)-v-\delta/2)\mu(x)/\nu(x)+v+\delta/2`$, which is bounded in absolute value by a constant $`L\ge1`$.
 
 Fix all the original questions, so the answers are fixed as well. The active indicators are conditionally independent with probabilities $`\beta\nu(x)/\mu(x)`$ at their respective questions. Thus the conditional expectation of the sum over active positions of $`w-v-\delta/2`$ is
 
