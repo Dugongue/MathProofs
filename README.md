@@ -13742,3 +13742,12 @@ One affine-linear matrix family and one reference realize exactly the closed pas
 - [Separated coordinates](ObservationRealization/Coordinates.md), [solution diagrams](ObservationRealization/Diagrams.md) and [local to global extension](ObservationRealization/Gluing.md)
 - [Cokernel reconstruction](ObservationRealization/Cokernels.md) and [coherent sheaves](ObservationRealization/Sheaves.md)
 <!-- universal-observation-realization:end -->
+
+
+<!-- observation-applications:start -->
+### [Observation and realization in modular representations and contextuality](ObservationApplications/Overview.md)
+
+- [Splitting independence for all powers](ObservationApplications/Extrema.md) and [simultaneous realization of all radical and socle jump schemes](ObservationApplications/Profiles.md)
+- [Carlson's socle questions and noncrossing partitions](ObservationApplications/Quantum.md)
+- [The iterated joint cohomology test](ObservationApplications/Joint.md), [a projective quantum counterexample](ObservationApplications/Bell.md) and [complete measurement covers with sharp detection levels](ObservationApplications/Covers.md)
+<!-- observation-applications:end -->
