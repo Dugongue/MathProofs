@@ -13786,3 +13786,10 @@ One affine-linear matrix family and one reference realize exactly the closed pas
 
 [Two graphs with specified maximum codes](CapacityTransfers/Binary.md) suffice for uniform capacity approximation via [simultaneous activation](CapacityTransfers/Activation.md). [Symmetry constraints](CapacityTransfers/Symmetry.md) give exact reductions and bounds for small-index subgroups. On [one abelian Cayley graph](CapacityTransfers/Cayley.md) uniform geodesic multiplicity has growth rate of halting degree while ordinary capacity is an integer.
 <!-- binary-activation-symmetry:end -->
+
+
+<!-- fixed-capacity-transfer:start -->
+### [Fixed graphs, comparisons and Shannon capacity](FixedCapacity/Overview.md)
+
+[Binary comparisons](FixedCapacity/Orders.md) characterize the information shared by all optimal spectral points. [Relative packing](FixedCapacity/Ratios.md) realizes ordinary capacities in fixed graphs. [Paths of states](FixedCapacity/Paths.md) preserve any occurring degree with no finite attainment. [Whole-word choices](FixedCapacity/Trees.md) give exact removals of several coding constraints.
+<!-- fixed-capacity-transfer:end -->
