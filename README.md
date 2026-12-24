@@ -13802,3 +13802,12 @@ One affine-linear matrix family and one reference realize exactly the closed pas
 
 Ordinary Shannon capacity admits a stationary coupling formula with independent observations on sparse sets. On one 64-vertex graph all lower semicomputable values in the unit interval occur at computable ergodic sources of entropy one bit with uniform independent sparse observations. The unrestricted capacity of this graph is 16.
 <!-- stationary-capacity-observations:end -->
+
+
+<!-- capacity-suprema-attainment:start -->
+### Attainment and memory in Shannon capacity
+
+[Overview and combined theorem](CapacitySuprema/Overview.md) · [Effective attainment](CapacitySuprema/Attainment.md) · [Memory of maximizers](CapacitySuprema/Memory.md) · [Stationary limits](CapacitySuprema/Spectrum.md) · [Block substitutions](CapacitySuprema/Entropy.md) · [Random codebooks](CapacitySuprema/Codes.md)
+
+One connected graph has a computable mixing maximizer and no finite-state maximizer for the stationary formula for ordinary Shannon capacity. The optimal deficit with m hidden states has order 1 / (1 + log m)². Deciding attainment is Π₂⁰-complete on computable mixing inputs of the prescribed entropy. The graph’s ordinary capacity is computable.
+<!-- capacity-suprema-attainment:end -->
