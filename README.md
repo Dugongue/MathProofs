@@ -13684,3 +13684,12 @@ Thirteen results with informal proofs. The manuscripts use preprint results of L
 - [Stable domination](EntropyAndRationalCurves/Geometry.md) transfers rational point existence to stable domination and determines minimum extension degrees for a family of locally birational varieties.
 - [Fixed-order comparisons](EntropyAndRationalCurves/Partition.md) characterizes universal inequalities for partial sums and products in asymptotic slice rank.
 <!-- entropy-and-rational-curves:end -->
+
+
+<!-- five-variable-laws:start -->
+### [The fifth variable on vertex-transitive graphs](FiveVariableLaws/Overview.md)
+
+Five names compare set codes on unrelated edges, while four cannot define their equality. The same construction gives a finite satisfiability threshold on binary Cayley graphs. The twenty written results also include degree spectra, one decidable pseudofinite theory and exponential monotone circuit lower bounds for a weighted graph test.
+
+[Decoding](FiveVariableLaws/Base.md) · [Cayley graphs](FiveVariableLaws/Cayley.md) · [Satisfiability](FiveVariableLaws/Logic.md) · [Spectra](FiveVariableLaws/Spectra.md) · [Countable models](FiveVariableLaws/Models.md) · [Polynomials](FiveVariableLaws/Polynomials.md) · [Hosts](FiveVariableLaws/Hosts.md) · [Choices](FiveVariableLaws/Choices.md) · [Membership](FiveVariableLaws/Universe.md)
+<!-- five-variable-laws:end -->
