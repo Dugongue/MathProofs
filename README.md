@@ -13758,3 +13758,10 @@ One affine-linear matrix family and one reference realize exactly the closed pas
 
 [Generic kernels and Loewy length](FurtherObservation/Loewy.md) and [simultaneous rank defects](FurtherObservation/Simultaneous.md) give counterexamples and a realization theorem for prescribed projective schemes. Further proofs cover [persistence layers and zigzags](FurtherObservation/Persistence.md), [switching counts and point schemes](FurtherObservation/PointSchemes.md), and [bag semijoins and largest supports](FurtherObservation/Semijoins.md).
 <!-- further-observation-applications:end -->
+
+
+<!-- asymptotic-observation-coding:start -->
+### [Asymptotic realization in zero-error coding](AsymptoticObservation/Overview.md)
+
+[Regular graphs](AsymptoticObservation/Regular.md), [alternating-group Cayley graphs](AsymptoticObservation/Cayley.md), [coding and coloring](AsymptoticObservation/Coloring.md) and [context-free input constraints](AsymptoticObservation/Grammar.md) give reductions for ordinary capacity. [Closed codes](AsymptoticObservation/Closure.md), [finite-state channels](AsymptoticObservation/Channels.md), [two counters](AsymptoticObservation/Counters.md) and [simultaneous observer rates](AsymptoticObservation/Filters.md) give realization results with extra conditions. A single graph of noncomputable ordinary Shannon capacity remains an open target.
+<!-- asymptotic-observation-coding:end -->
