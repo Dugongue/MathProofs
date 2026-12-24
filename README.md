@@ -13549,3 +13549,10 @@ For polynomial budgets, fitting shifted distances on opposite samples with error
 
 These are written proofs. The unrestricted mixed-parity conjecture remains open here.
 <!-- delta-matroid-blocks:end -->
+
+
+<!-- local-distance-and-span:start -->
+### [Local distance fits with a specified differing bit](LocalDistanceAndSpan/README.md)
+
+Shifted distance fits with literal supports on polynomial samples characterize real span programs even with a fraction of erroneous cells. For [clique restrictions](LocalDistanceAndSpan/Clique.md), the worst monotone span program size is exponential in the number of vertices touched by the allowed variable edges. [Marked algebras](LocalDistanceAndSpan/Cocycle.md) realize the same vanishing test and have a complete invariant given by two cubic border ranks at fixed dimensions. Further proofs give an [information formula](LocalDistanceAndSpan/Selection.md) and a [sharp equation count](LocalDistanceAndSpan/Equations.md). The circuit lower bounds concern restricted models.
+<!-- local-distance-and-span:end -->
