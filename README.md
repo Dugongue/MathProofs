@@ -13581,3 +13581,10 @@ A [tree of finite torus tests](RankRepairAndJointErgodicity/Ergodicity.md) chara
 
 [Short lists and dictionary encoding](CompressionAndDiamondBounds/Labels.md) transfer arbitrary binary compression bounds for polynomial label counts and certain infinite alphabets. [Group projections](CompressionAndDiamondBounds/GroupLists.md) supply another family of short lists. For weak diamonds in the Boolean lattice, a [two-sided chain inequality](CompressionAndDiamondBounds/DiamondUpper.md) bounds the unrestricted limiting upper ratio to the middle layer strictly below 2.2035. [Optimization over size and rank rules](CompressionAndDiamondBounds/Diamond.md) gives the sharp coefficient for typical independent uniform finite-field labels. Both general questions remain open.
 <!-- compression-and-diamond-bounds:end -->
+
+
+<!-- canonization-with-local-symmetries:start -->
+### Canonization with local symmetries and excluded topological minors
+
+[The mathematical proofs](CanonizationWithLocalSymmetries/README.md) give deterministic canonization in $n^{O(\log h)}$ time for graphs excluding a subdivision of $K_h$. The argument canonizes multisets of injections modulo arbitrary local permutation groups in $N^{O(\log d)}$ time when the group on the target points has composition factors embeddable in $S_d$. It also applies to nested objects and explicit relational structures. The [string argument](CanonizationWithLocalSymmetries/Foundation.md) uses the classification of finite simple groups and structural results of Note 000178.
+<!-- canonization-with-local-symmetries:end -->
