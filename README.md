@@ -13720,3 +13720,12 @@ For ℓ − 1 ≤ k < ℓ², the [lower exponent](BoundedLaryPartitionGrowthExpo
 
 The general results have informal written proofs. The [table of upper exponents](BoundedLaryPartitionGrowthExponents/CertifiedLimsupExponents.md) gives 73 cases with k ≥ ℓ² in bases 2 through 5, each with an exact certificate checked by the [verifier](BoundedLaryPartitionGrowthExponents/certificates/verify.py).
 <!-- bounded-lary-partition-growth-exponents:end -->
+
+
+<!-- constant-rank-observation:start -->
+### [Simultaneous universal observation without exceptional matrix directions](ConstantRankObservation/Overview.md)
+
+Every nonzero matrix is onto. One construction recovers independent quiver data on arbitrary containing subspaces. Another keeps every stack at maximal rank while realizing prescribed ideals by coordinate observations. A third realizes every closed subscheme on a fixed Grassmannian by maximal minors and classifies compatible scheme supports across all dimensions.
+
+[Supports](ConstantRankObservation/Supports.md) · [Frames](ConstantRankObservation/Frames.md) · [Local products](ConstantRankObservation/Products.md) · [Grassmannians](ConstantRankObservation/Grassmann.md) · [Maximal stacks](ConstantRankObservation/Maximal.md) · [Auxiliary tuples](ConstantRankObservation/Rigid.md) · [Equations](ConstantRankObservation/Equations.md) · [Transfers](ConstantRankObservation/Transfers.md) · [Rank ideals](ConstantRankObservation/JumpIdeals.md) · [Bundles](ConstantRankObservation/Bundles.md) · [All dimensions](ConstantRankObservation/AllDimensions.md)
+<!-- constant-rank-observation:end -->
