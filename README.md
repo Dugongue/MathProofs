@@ -13711,3 +13711,12 @@ Every nonzero combination is onto and all proper coefficient restrictions of eac
 
 [Reflection](HiddenTensorObservations/Reflection.md) · [Observations](HiddenTensorObservations/Observations.md) · [Congruence](HiddenTensorObservations/Congruence.md) · [Forms](HiddenTensorObservations/Forms.md) · [Bundles](HiddenTensorObservations/Bundles.md) · [Algebras](HiddenTensorObservations/Algebras.md) · [Ideals](HiddenTensorObservations/Ideals.md) · [Two powers](HiddenTensorObservations/TwoPowers.md) · [Constant rank](HiddenTensorObservations/ConstantRank.md) · [Coordinate restrictions](HiddenTensorObservations/NoPublic.md) · [Fixed families](HiddenTensorObservations/Fixed.md)
 <!-- hidden-tensor-observations:end -->
+
+
+<!-- bounded-lary-partition-growth-exponents:start -->
+## [Growth exponents of bounded ℓ-ary partitions](BoundedLaryPartitionGrowthExponents/)
+
+For ℓ − 1 ≤ k < ℓ², the [lower exponent](BoundedLaryPartitionGrowthExponents/LiminfExponent.md) and the earlier upper exponent coincide exactly when k ≡ −1 modulo ℓ. For every k ≥ ℓ − 1, the lower exponent vanishes exactly when k ≤ 2ℓ − 2. An [exact summation identity and general bounds](BoundedLaryPartitionGrowthExponents/ResidueMinusOne.md) cover the residue class −1 at every size and bound both exponents elsewhere.
+
+The general results have informal written proofs. The [table of upper exponents](BoundedLaryPartitionGrowthExponents/CertifiedLimsupExponents.md) gives 73 cases with k ≥ ℓ² in bases 2 through 5, each with an exact certificate checked by the [verifier](BoundedLaryPartitionGrowthExponents/certificates/verify.py).
+<!-- bounded-lary-partition-growth-exponents:end -->
