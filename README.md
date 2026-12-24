@@ -13644,3 +13644,10 @@ A [downset order grown from three points](OneFixedStructure/ThreePoints.md), a [
 
 In ZF a single vertex-transitive class graph of diameter two interprets membership on the entire universe without parameters. The [geometry](UniverseOnEdges/Geometry.md) recovers labels and diagrams from adjacency. [Every unordered edge](UniverseOnEdges/Orbits.md) represents a set, with equality exactly automorphism equivalence. [Locality and set versions](UniverseOnEdges/Locality.md) give an obstruction for unbounded diameter and corresponding interpretations of hereditarily small sets.
 <!-- universe-on-edges:end -->
+
+
+<!-- triangle-free-universe:start -->
+### [Five variables and the universe in a triangle-free graph](TriangleFreeUniverse/Theorem.md)
+
+One vertex-transitive class graph of diameter two interprets all sets without parameters. The [matrix recovery](TriangleFreeUniverse/Switching.md) and [diagram interpretation](TriangleFreeUniverse/Diagrams.md) yield a [sharp jump from four variables to five](TriangleFreeUniverse/Variables.md). [Every edge orbit](TriangleFreeUniverse/Orbits.md) represents a set. [Bounded supports](TriangleFreeUniverse/Bounded.md) give the corresponding sentence threshold from arithmetic through transfinite rank segments.
+<!-- triangle-free-universe:end -->
