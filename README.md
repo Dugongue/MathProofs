@@ -13563,3 +13563,14 @@ Shifted distance fits with literal supports on polynomial samples characterize r
 
 For $k$-cliques on $v$ vertices with allowed variable edges touching $t$ vertices, [the worst monotone span size](CliqueAndApproximation/geometry.md) over subcubes has logarithm of order $\log(t+2)+\min\{v-k,k\log(1+t/k)\}$ over every field, counting one plus size. Explicit input laws give matching [information bounds](CliqueAndApproximation/entropy.md) in the growing parameter regime. Affine descent gives local characterizations of [Boolean circuits](CliqueAndApproximation/descent.md) and [real span programs](CliqueAndApproximation/support.md) at error $1/(r+1+\lceil\varepsilon n\rceil)$ for each fixed $\varepsilon>0$. A [tensor approximation theorem](CliqueAndApproximation/tensor.md) gives a unique nearest point in two border rank cones under a singular value gap.
 <!-- clique-and-approximation:end -->
+
+
+<!-- rank-repair-and-joint-ergodicity:start -->
+### [Rank stability of commuting pairs](RankRepairAndJointErgodicity/RankRepair.md)
+
+Almost commuting matrices in normalized rank admit commuting replacements of the same size over the original field. The tolerance is uniform over fields and dimensions, and either input's invertibility can be preserved. Examples give a square-root lower bound on the required change.
+
+### [The joint ergodicity classification](RankRepairAndJointErgodicity/README.md)
+
+A [tree of finite torus tests](RankRepairAndJointErgodicity/Ergodicity.md) characterizes the tuples for which joint ergodicity is equivalent on every commuting system to product and difference ergodicity. For each length at least two this class is [complete coanalytic](RankRepairAndJointErgodicity/Hardness.md). Under [diagonal translation invariance in the limit](RankRepairAndJointErgodicity/Diagonal.md) the classification reduces to a weak-to-strong convergence question for one difference sequence.
+<!-- rank-repair-and-joint-ergodicity:end -->
