@@ -13772,3 +13772,10 @@ One affine-linear matrix family and one reference realize exactly the closed pas
 
 [Schedules](OrdinaryCapacity/Schedules.md), [quotas](OrdinaryCapacity/Quotas.md), [finite actions](OrdinaryCapacity/Actions.md), [pair supports](OrdinaryCapacity/Pairs.md) and [column dependencies](OrdinaryCapacity/Columns.md) give exact removals or rate formulas under explicit hypotheses. [Single-edge laws](OrdinaryCapacity/Delay.md) and [auxiliary channels](OrdinaryCapacity/Auxiliary.md) treat unrestricted strong powers. The individual-degree transfer assumes the degree already occurs.
 <!-- ordinary-capacity-removal:end -->
+
+
+<!-- fixed-graph-geodesic-rates:start -->
+### [Geodesic multiplicity and ordinary zero-error rates](FixedGraphRates/Overview.md)
+
+[Uniform shortest-path counts](FixedGraphRates/Walks.md) on strong powers of a fixed diameter-three graph have a growth rate of halting degree using a fixed parallel repetition game. The graph's ordinary Shannon capacity is an integer. [Response dictionaries](FixedGraphRates/Dictionaries.md), [triangle-free factors](FixedGraphRates/Palette.md) and [incremental rates](FixedGraphRates/Windows.md) give separate results for ordinary capacity.
+<!-- fixed-graph-geodesic-rates:end -->
