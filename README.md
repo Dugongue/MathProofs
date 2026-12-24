@@ -13556,3 +13556,10 @@ These are written proofs. The unrestricted mixed-parity conjecture remains open 
 
 Shifted distance fits with literal supports on polynomial samples characterize real span programs even with a fraction of erroneous cells. For [clique restrictions](LocalDistanceAndSpan/Clique.md), the worst monotone span program size is exponential in the number of vertices touched by the allowed variable edges. [Marked algebras](LocalDistanceAndSpan/Cocycle.md) realize the same vanishing test and have a complete invariant given by two cubic border ranks at fixed dimensions. Further proofs give an [information formula](LocalDistanceAndSpan/Selection.md) and a [sharp equation count](LocalDistanceAndSpan/Equations.md). The circuit lower bounds concern restricted models.
 <!-- local-distance-and-span:end -->
+
+
+<!-- clique-and-approximation:start -->
+### [CLIQUE at every threshold and the cost of choosing a span program](CliqueAndApproximation/README.md)
+
+For $k$-cliques on $v$ vertices with allowed variable edges touching $t$ vertices, [the worst monotone span size](CliqueAndApproximation/geometry.md) over subcubes has logarithm of order $\log(t+2)+\min\{v-k,k\log(1+t/k)\}$ over every field, counting one plus size. Explicit input laws give matching [information bounds](CliqueAndApproximation/entropy.md) in the growing parameter regime. Affine descent gives local characterizations of [Boolean circuits](CliqueAndApproximation/descent.md) and [real span programs](CliqueAndApproximation/support.md) at error $1/(r+1+\lceil\varepsilon n\rceil)$ for each fixed $\varepsilon>0$. A [tensor approximation theorem](CliqueAndApproximation/tensor.md) gives a unique nearest point in two border rank cones under a singular value gap.
+<!-- clique-and-approximation:end -->
