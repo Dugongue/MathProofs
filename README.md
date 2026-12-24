@@ -13609,3 +13609,10 @@ Informal proofs extending Cantone's prequadratic satisfiability theorem. The [de
 
 Proposed informal proof of the bound left open in the earlier fixed-parameter proofs. For graphs excluding a subdivision of $`K_h`$ the time is $`2^{O(\log^2(h+2))}(n+2)^{O(1)}`$, including the full labeling coset. The key step is canonizing homogeneous vector entries under arbitrary subgroups of their location stabilizers. The argument uses the cited recent manuscripts and earlier reductions.
 <!-- sharp-graph-canonization:end -->
+
+
+<!-- positive-arithmetic:start -->
+### [Uniform witnesses for upper polynomial inequalities](PositiveArithmetic/Selection.md)
+
+Informal proofs of decidability and Presburger witness selection for universal-existential systems with positive upper bounds by polynomials with nonnegative coefficients. [One excluded square bound](PositiveArithmetic/Boundary.md) permits every computably enumerable relation. [Upper monomials](PositiveArithmetic/Monomials.md) admit an NP versus NEXPTIME classification. [Boolean constraints](PositiveArithmetic/Colorings.md), [independent responses](PositiveArithmetic/Responders.md) and [infinite colorings](PositiveArithmetic/Infinite.md) treat the effects of addressing, shared choices and the number of solutions.
+<!-- positive-arithmetic:end -->
