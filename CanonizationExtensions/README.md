@@ -1,0 +1,20 @@
+# Graph canonization, dense perturbations and three-slice tensor sections
+
+These are informal proofs. The algorithmic bounds use the proposed [sharp canonization theorem and corrections](../SharpGraphCanonization/Audit.md), including the cited manuscript inputs there. The algebraic identities, coloring construction and structural reductions are independent of the validity of that time bound. No priority or formal verification is claimed.
+
+## Graphs and structured data
+
+Write $`Q(t)=2^{O(\log^2(t+2))}`$, with absolute constants unless an additional fixed parameter is indicated. Canonization includes a labeling and generators for the group of allowed relabelings fixing the input. All named colors have a prescribed order.
+
+* [Records of unbounded arity](Records.md) gives three ways to avoid a cost depending on the whole boundary length. In particular the time is $`Q(d+a)N^{O(1)}`$ if point-group composition factors embed in $`S_d`$ and the local position group has orbits of size at most $`a`$, with arbitrary dependencies. Orbits with full symmetric or alternating actions can be arbitrarily large. A separate argument gives $`Q(d)N^{O(1)}`$ for arbitrary solvable local groups.
+* [Dense graphs](DenseGraphs.md) gives $`Q(h+k)n^{O(1)}`$ canonization for unknown $`k`$-part flips of a graph excluding a subdivision of $`K_h`$. It also gives $`Q(k+e)n^{O(1)}`$ when the rows of every ordered pair of named color classes are covered by $`k`$ Hamming balls of radius $`e`$. The covers can be unrelated across pairs. This includes generalized color valence. The first proof uses invariant sparse correction. The second uses records of unbounded arity.
+* [Common boundaries](Boundaries.md) permits an arbitrarily large distinguished set split into named classes of size at most $`a`$, with arbitrary internal and incident edges, over an excluded-topological-clique remainder. The time is $`Q(h+a)n^{O(1)}`$. A blockwise application permits different hidden flips on different pairs of large classes.
+* [Monomial tensor actions](Monomial.md) treats explicitly supported tensors of arbitrary order. It gives full reindexing transporters under real or complex scalings for rational entries and canonical images for finite abelian coefficients with cyclic orders charged by value. The rational canonical-image bound includes a height parameter unless valuations are supplied or short relations suffice. These results concern monomial changes in the stated permutation groups or support classes.
+
+## Coloring and tensor geometry
+
+* [Clauses and colorings](Colorings.md) preserves all formula isomorphisms and the action on satisfying assignments after dividing out the six palette permutations. Excluding a topological clique of order $`h`$ in the incidence graph gives exclusion of order $`\max(h,131)+3`$ in the uncolored graph.
+* [Coloring defects](ColorRank.md) encodes a connected graph by three symmetric matrix slices over characteristic three. With matrix size $`r=4|E|`$, ordinary rank and geometric border rank both equal $`r`$ plus twice the number of defective edges. The minimum-threshold section is reduced. For the clause construction, pinning the palette gives exactly the satisfying points, with their relabeling action.
+* [Three slices](ThreeSlices.md) realizes the output ideal of an algebraic branching program as a minimal border rank and cactus rank section on the original parameters. The matrix size is linear in program size. Ordinary and border ranks are $`r`$ on the zero fiber and $`r+1`$ everywhere else. The family lies in at most two simultaneous left-right orbits. Gate variables give every affine scheme up to isomorphism. The original-input conclusion for general circuits in [the five-slice theorem](https://hexagonmath.org/2612.05634v1) has different scope.
+
+The graph algorithm canonizes instances and specified witnesses. The exact rank identities describe where witnesses occur. None of the implications gives an algorithm to find an unspecified satisfying assignment, compute a maximum cut or minimize rank in an affine family within the canonization time bound.

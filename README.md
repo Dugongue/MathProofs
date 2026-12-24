@@ -13623,3 +13623,10 @@ Informal proofs of decidability and Presburger witness selection for universal-e
 
 Informal proofs relating continuous tests, a single discontinuity and [arbitrary choices at ties](OrdersAndRecurrence/Ties.md) to first-, second- and third-order arithmetic. [Hereditary sets](OrdersAndRecurrence/Hereditary.md) treats larger cardinalities. [One chain](OrdersAndRecurrence/OneChain.md) and [orders of colorings](OrdersAndRecurrence/Orders.md) give fixed finite implication systems. [Hamiltonian recurrence](OrdersAndRecurrence/Hamiltonian.md) realizes the finite projective levels under alternating real launches. [Controlled descent](OrdersAndRecurrence/Descent.md) gives exact finite time bounds through an Ackermann diagonal.
 <!-- orders-and-recurrence:end -->
+
+
+<!-- graph-canonization-extensions:start -->
+### [Graph canonization, dense perturbations and three-slice tensor sections](CanonizationExtensions/README.md)
+
+Informal proofs for hidden flips, independent Hamming covers on color pairs, unbounded boundaries and monomial tensor actions, using the proposed sharp canonization theorem. Independent constructions preserve clause symmetries, represent coloring defects by exact tensor rank, and realize branching-program ideals in three slices. The reductions preserve specified witnesses without giving a satisfiability algorithm.
+<!-- graph-canonization-extensions:end -->
