@@ -13820,3 +13820,12 @@ One connected graph has a computable mixing maximizer and no finite-state maximi
 
 For any m, not necessarily in the semigroup, the possible counts of gaps in the residue classes mod m are exactly the solutions of an extended Kunz system, and each is realized by a unique semigroup S with m in S or PF(S). A set A of classes holds at most the limiting fraction 2|A|/m of all gaps, with equality exactly when A lies in a coset r + H with r outside H. Informal proof with brute-force checks. The case m in S is the classical Kunz description.
 <!-- semigroup-gaps-modulo-any-integer:end -->
+
+
+<!-- free-actions-force-large-sandpile-groups:start -->
+### Free group actions force large sandpile groups
+
+[Proof](FreeActionsForceLargeSandpileGroups/README.md) · [checks](FreeActionsForceLargeSandpileGroups/verify.py)
+
+If G → H is a regular covering of finite connected graphs with deck group Γ, then |Γ| divides the exponent of the sandpile group K(G), and the Tate cohomology of K(G) depends only on Γ. Every p-subgroup of Γ forces a lower bound on the p-rank of K(G). In particular (Z/2)^r ≤ Γ forces at least 2^r − 1 even invariant factors, exactly that many when Γ = (Z/2)^r and H has an odd number of spanning trees. For a connected vertex-transitive graph on n vertices, n divides twice the exponent. Informal proof with exact checks.
+<!-- free-actions-force-large-sandpile-groups:end -->
