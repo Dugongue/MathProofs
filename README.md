@@ -13765,3 +13765,10 @@ One affine-linear matrix family and one reference realize exactly the closed pas
 
 [Regular graphs](AsymptoticObservation/Regular.md), [alternating-group Cayley graphs](AsymptoticObservation/Cayley.md), [coding and coloring](AsymptoticObservation/Coloring.md) and [context-free input constraints](AsymptoticObservation/Grammar.md) give reductions for ordinary capacity. [Closed codes](AsymptoticObservation/Closure.md), [finite-state channels](AsymptoticObservation/Channels.md), [two counters](AsymptoticObservation/Counters.md) and [simultaneous observer rates](AsymptoticObservation/Filters.md) give realization results with extra conditions. A single graph of noncomputable ordinary Shannon capacity remains an open target.
 <!-- asymptotic-observation-coding:end -->
+
+
+<!-- ordinary-capacity-removal:start -->
+### [Removing constraints on zero-error codes](OrdinaryCapacity/Overview.md)
+
+[Schedules](OrdinaryCapacity/Schedules.md), [quotas](OrdinaryCapacity/Quotas.md), [finite actions](OrdinaryCapacity/Actions.md), [pair supports](OrdinaryCapacity/Pairs.md) and [column dependencies](OrdinaryCapacity/Columns.md) give exact removals or rate formulas under explicit hypotheses. [Single-edge laws](OrdinaryCapacity/Delay.md) and [auxiliary channels](OrdinaryCapacity/Auxiliary.md) treat unrestricted strong powers. The individual-degree transfer assumes the degree already occurs.
+<!-- ordinary-capacity-removal:end -->
