@@ -13588,3 +13588,10 @@ A [tree of finite torus tests](RankRepairAndJointErgodicity/Ergodicity.md) chara
 
 [The mathematical proofs](CanonizationWithLocalSymmetries/README.md) give deterministic canonization in $n^{O(\log h)}$ time for graphs excluding a subdivision of $K_h$. The argument canonizes multisets of injections modulo arbitrary local permutation groups in $N^{O(\log d)}$ time when the group on the target points has composition factors embeddable in $S_d$. It also applies to nested objects and explicit relational structures. The [string argument](CanonizationWithLocalSymmetries/Foundation.md) uses the classification of finite simple groups and structural results of Note 000178.
 <!-- canonization-with-local-symmetries:end -->
+
+
+<!-- fixed-parameter-canonization:start -->
+### [Fixed-parameter graph canonization](FixedParameterCanonization/README.md)
+
+Informal proofs of deterministic canonization with the full labeling coset for graphs excluding a subdivision of $`K_h`$ in $`2^{O(h^3\log(h+2))}(n+2)^{O(1)}`$ time, using recent manuscript results. Includes the cubic closure argument and a $`2^{O(d\log(d+2))}N^{O(1)}`$ string bound for groups whose composition factors embed in $`S_d`$. The $`h^{O(\log h)}n^{O(1)}`$ target remains open.
+<!-- fixed-parameter-canonization:end -->
