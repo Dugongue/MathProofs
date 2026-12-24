@@ -13829,3 +13829,12 @@ For any m, not necessarily in the semigroup, the possible counts of gaps in the 
 
 If G → H is a regular covering of finite connected graphs with deck group Γ, then |Γ| divides the exponent of the sandpile group K(G), and the Tate cohomology of K(G) depends only on Γ. Every p-subgroup of Γ forces a lower bound on the p-rank of K(G). In particular (Z/2)^r ≤ Γ forces at least 2^r − 1 even invariant factors, exactly that many when Γ = (Z/2)^r and H has an odd number of spanning trees. For a connected vertex-transitive graph on n vertices, n divides twice the exponent. Informal proof with exact checks.
 <!-- free-actions-force-large-sandpile-groups:end -->
+
+
+<!-- coupon-collector-siblings-largest-at-uniform:start -->
+### Coupon collector siblings are stochastically largest at equal probabilities
+
+[Proof](CouponCollectorSiblingsAreLargestAtUniform/README.md) · [checks](CouponCollectorSiblingsAreLargestAtUniform/verify.py)
+
+When a coupon collection is completed, let U_r be the number of types drawn at most r times. For every r ≥ 1 and every probability vector p, U_r under p is stochastically dominated by U_r under equal probabilities, with strict tail inequalities for 2 ≤ k ≤ n unless p is uniform. For r = 1 the whole history of singleton counts is dominated in the multivariate stochastic order. This settles the comparison with uniform in an open problem of Long (arXiv:2606.31391, Remark 5.6). The order between two nonuniform points on a ray from uniform remains open. Informal proof with exact checks.
+<!-- coupon-collector-siblings-largest-at-uniform:end -->
