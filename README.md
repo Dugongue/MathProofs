@@ -13779,3 +13779,10 @@ One affine-linear matrix family and one reference realize exactly the closed pas
 
 [Uniform shortest-path counts](FixedGraphRates/Walks.md) on strong powers of a fixed diameter-three graph have a growth rate of halting degree using a fixed parallel repetition game. The graph's ordinary Shannon capacity is an integer. [Response dictionaries](FixedGraphRates/Dictionaries.md), [triangle-free factors](FixedGraphRates/Palette.md) and [incremental rates](FixedGraphRates/Windows.md) give separate results for ordinary capacity.
 <!-- fixed-graph-geodesic-rates:end -->
+
+
+<!-- binary-activation-symmetry:start -->
+### [Ordinary Shannon capacity, activation and symmetric graphs](CapacityTransfers/Overview.md)
+
+[Two graphs with specified maximum codes](CapacityTransfers/Binary.md) suffice for uniform capacity approximation via [simultaneous activation](CapacityTransfers/Activation.md). [Symmetry constraints](CapacityTransfers/Symmetry.md) give exact reductions and bounds for small-index subgroups. On [one abelian Cayley graph](CapacityTransfers/Cayley.md) uniform geodesic multiplicity has growth rate of halting degree while ordinary capacity is an integer.
+<!-- binary-activation-symmetry:end -->
