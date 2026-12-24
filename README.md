@@ -13538,3 +13538,14 @@ One fixed two-dimensional complex has NP-complete, PSPACE-complete and EXPTIME-c
 
 For polynomial budgets, fitting shifted distances on opposite samples with error at most $1/(r+n+1)$ characterizes polynomial-size Boolean circuits. Every larger fixed multiple admits all Boolean families. [Structured samples](LocalSeparationGeometry/Clouds.md) preserve the criterion while hiding the answer from local observations. A [clique restriction bound](LocalSeparationGeometry/Clique.md) separates deterministic circuits with a condition on negated edges in accepting proofs from existential verifiers. The unrestricted P versus NP question remains open.
 <!-- local-separation-geometry:end -->
+
+
+<!-- delta-matroid-blocks:start -->
+### Boolean edge CSP through arity five and extensions to arbitrary arity
+
+- [Arity five](DeltaMatroidBlocks/Five.md) proves deterministic polynomial-time feasibility and witness construction for every fixed library of Boolean delta-matroids of arity at most five on arbitrary loopless multigraphs, also in the presence of any fixed coverable library.
+- [The boundary lemma](DeltaMatroidBlocks/Contact.md) and [local replacements](DeltaMatroidBlocks/Components.md) give sufficient conditions at arbitrary arity. [Separated forbidden subcubes](DeltaMatroidBlocks/Cubes.md) form one tractable family.
+- [Block elimination](DeltaMatroidBlocks/Blocks.md) and its [matroid intersection proof](DeltaMatroidBlocks/Rank.md) handle control blocks of arbitrary size under a local condition on adjacent fibers. In particular the remaining cores may have up to five bits with no further restriction on their tables beyond delta exchange.
+
+These are written proofs. The unrestricted mixed-parity conjecture remains open here.
+<!-- delta-matroid-blocks:end -->
