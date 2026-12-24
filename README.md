@@ -13602,3 +13602,10 @@ Informal proofs of deterministic canonization with the full labeling coset for g
 
 Informal proofs extending Cantone's prequadratic satisfiability theorem. The [depth-one XML and path generator results](PrequadraticSystems/Repetition.md) distinguish single letters from repeated pairs. [Factor supports](PrequadraticSystems/Supports.md) and [growth bounds](PrequadraticSystems/Growth.md) locate polynomial and exponential witness scales. [Canonical tables](PrequadraticSystems/Tables.md) preserve accepting-path counts. [Geometry](PrequadraticSystems/Geometry.md) gives affine Zariski closures and semilinear scalar projections. [Shared binary images](PrequadraticSystems/Images.md) and [reuse bounds](PrequadraticSystems/Scales.md) classify finite satisfiability through nondeterministic double exponential time.
 <!-- prequadratic-systems:end -->
+
+
+<!-- sharp-graph-canonization:start -->
+### [Deterministic canonization for graphs excluding a topological clique](SharpGraphCanonization/README.md)
+
+Proposed informal proof of the bound left open in the earlier fixed-parameter proofs. For graphs excluding a subdivision of $`K_h`$ the time is $`2^{O(\log^2(h+2))}(n+2)^{O(1)}`$, including the full labeling coset. The key step is canonizing homogeneous vector entries under arbitrary subgroups of their location stabilizers. The argument uses the cited recent manuscripts and earlier reductions.
+<!-- sharp-graph-canonization:end -->
