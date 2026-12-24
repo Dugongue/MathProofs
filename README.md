@@ -13637,3 +13637,10 @@ Informal proofs for hidden flips, independent Hamming covers on color pairs, unb
 
 A [downset order grown from three points](OneFixedStructure/ThreePoints.md), a [connected vertex-transitive graph](OneFixedStructure/Symmetry.md), a [commutation graph](OneFixedStructure/Commutation.md) and a [Hilbert ball disjointness graph](OneFixedStructure/Ball.md) each capture full second-order truth over the rank segment at the first beth fixed point. The proofs give translations in both directions and a strict separation from the joint truths of a cofinal sequence of smaller stages.
 <!-- one-fixed-structure:end -->
+
+
+<!-- universe-on-edges:start -->
+### [The universe on the edges of one graph](UniverseOnEdges/Universe.md)
+
+In ZF a single vertex-transitive class graph of diameter two interprets membership on the entire universe without parameters. The [geometry](UniverseOnEdges/Geometry.md) recovers labels and diagrams from adjacency. [Every unordered edge](UniverseOnEdges/Orbits.md) represents a set, with equality exactly automorphism equivalence. [Locality and set versions](UniverseOnEdges/Locality.md) give an obstruction for unbounded diameter and corresponding interpretations of hereditarily small sets.
+<!-- universe-on-edges:end -->
