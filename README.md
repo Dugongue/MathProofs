@@ -13616,3 +13616,10 @@ Informal proofs extending Cantone's prequadratic satisfiability theorem. The [de
 
 Informal proofs of decidability and Presburger witness selection for universal-existential systems with positive upper bounds by polynomials with nonnegative coefficients. [One excluded square bound](PositiveArithmetic/Boundary.md) permits every computably enumerable relation. [Upper monomials](PositiveArithmetic/Monomials.md) admit an NP versus NEXPTIME classification. [Boolean constraints](PositiveArithmetic/Colorings.md), [independent responses](PositiveArithmetic/Responders.md) and [infinite colorings](PositiveArithmetic/Infinite.md) treat the effects of addressing, shared choices and the number of solutions.
 <!-- positive-arithmetic:end -->
+
+
+<!-- orders-and-recurrence:start -->
+### [Two-valued maps and the order of arithmetic](OrdersAndRecurrence/TwoValues.md)
+
+Informal proofs relating continuous tests, a single discontinuity and [arbitrary choices at ties](OrdersAndRecurrence/Ties.md) to first-, second- and third-order arithmetic. [Hereditary sets](OrdersAndRecurrence/Hereditary.md) treats larger cardinalities. [One chain](OrdersAndRecurrence/OneChain.md) and [orders of colorings](OrdersAndRecurrence/Orders.md) give fixed finite implication systems. [Hamiltonian recurrence](OrdersAndRecurrence/Hamiltonian.md) realizes the finite projective levels under alternating real launches. [Controlled descent](OrdersAndRecurrence/Descent.md) gives exact finite time bounds through an Ackermann diagonal.
+<!-- orders-and-recurrence:end -->
