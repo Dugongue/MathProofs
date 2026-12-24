@@ -13729,3 +13729,16 @@ Every nonzero matrix is onto. One construction recovers independent quiver data 
 
 [Supports](ConstantRankObservation/Supports.md) · [Frames](ConstantRankObservation/Frames.md) · [Local products](ConstantRankObservation/Products.md) · [Grassmannians](ConstantRankObservation/Grassmann.md) · [Maximal stacks](ConstantRankObservation/Maximal.md) · [Auxiliary tuples](ConstantRankObservation/Rigid.md) · [Equations](ConstantRankObservation/Equations.md) · [Transfers](ConstantRankObservation/Transfers.md) · [Rank ideals](ConstantRankObservation/JumpIdeals.md) · [Bundles](ConstantRankObservation/Bundles.md) · [All dimensions](ConstantRankObservation/AllDimensions.md)
 <!-- constant-rank-observation:end -->
+
+
+<!-- universal-observation-realization:start -->
+### [Universal observation and realization](ObservationRealization/Overview.md)
+
+One affine-linear matrix family and one reference realize exactly the closed passing diagrams on all coefficient subspaces that are unrestricted through dimension two and preserved under restriction along flags. The equivalence test works over all commutative algebras over an algebraically closed field, with maximal stack ranks everywhere.
+
+- [Moving subspaces](ObservationRealization/Incidence.md) and [existential realization](ObservationRealization/Existential.md)
+- [Rigid systems](ObservationRealization/Auxiliary.md), [fully faithful embedding](ObservationRealization/Envelope.md) and [quiver orbit ideals](ObservationRealization/Subspaces.md)
+- [Equational laws](ObservationRealization/Laws.md) and [natural witnesses](ObservationRealization/Witnesses.md)
+- [Separated coordinates](ObservationRealization/Coordinates.md), [solution diagrams](ObservationRealization/Diagrams.md) and [local to global extension](ObservationRealization/Gluing.md)
+- [Cokernel reconstruction](ObservationRealization/Cokernels.md) and [coherent sheaves](ObservationRealization/Sheaves.md)
+<!-- universal-observation-realization:end -->
