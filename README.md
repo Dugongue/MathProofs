@@ -13658,3 +13658,10 @@ One vertex-transitive class graph of diameter two interprets all sets without pa
 
 Informal proofs of an exact product formula for the complex fifth secant ideal restricted to symmetric triples of four by four matrices, nonreduced intersections in arbitrary characteristic, and simultaneous determinantal and ideal-power sections. Further results realize nested schemes with all proper pencils fixed and prescribed divisors on singular lines.
 <!-- three-slice-secant-ideals:end -->
+
+
+<!-- finite-twists:start -->
+### [Isomorphism, counting width and integral tensors in triangle-free graphs](FiniteTwists/Overview.md)
+
+A [linear reduction](FiniteTwists/Lift.md) preserves isomorphism and counting width from five variables onward. [Finite satisfiability](FiniteTwists/FiniteTruth.md) jumps from decidable to computably enumerable complete. An [integral tensor](FiniteTwists/Smith.md) classifies finite abelian twists on a common connected base, separating [families](FiniteTwists/Separation.md) that agree in linear counting width, all field flattening ranks and bounded-width contraction tests.
+<!-- finite-twists:end -->
