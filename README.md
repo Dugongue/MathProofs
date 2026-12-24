@@ -13811,3 +13811,12 @@ Ordinary Shannon capacity admits a stationary coupling formula with independent 
 
 One connected graph has a computable mixing maximizer and no finite-state maximizer for the stationary formula for ordinary Shannon capacity. The optimal deficit with m hidden states has order 1 / (1 + log m)². Deciding attainment is Π₂⁰-complete on computable mixing inputs of the prescribed entropy. The graph’s ordinary capacity is computable.
 <!-- capacity-suprema-attainment:end -->
+
+
+<!-- semigroup-gaps-modulo-any-integer:start -->
+### Gaps of numerical semigroups modulo an arbitrary integer
+
+[Proof](SemigroupGapsModuloAnyInteger/README.md) · [checks](SemigroupGapsModuloAnyInteger/verify.py)
+
+For any m, not necessarily in the semigroup, the possible counts of gaps in the residue classes mod m are exactly the solutions of an extended Kunz system, and each is realized by a unique semigroup S with m in S or PF(S). A set A of classes holds at most the limiting fraction 2|A|/m of all gaps, with equality exactly when A lies in a coset r + H with r outside H. Informal proof with brute-force checks. The case m in S is the classical Kunz description.
+<!-- semigroup-gaps-modulo-any-integer:end -->
