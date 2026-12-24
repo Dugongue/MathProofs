@@ -13651,3 +13651,10 @@ In ZF a single vertex-transitive class graph of diameter two interprets membersh
 
 One vertex-transitive class graph of diameter two interprets all sets without parameters. The [matrix recovery](TriangleFreeUniverse/Switching.md) and [diagram interpretation](TriangleFreeUniverse/Diagrams.md) yield a [sharp jump from four variables to five](TriangleFreeUniverse/Variables.md). [Every edge orbit](TriangleFreeUniverse/Orbits.md) represents a set. [Bounded supports](TriangleFreeUniverse/Bounded.md) give the corresponding sentence threshold from arithmetic through transfinite rank segments.
 <!-- triangle-free-universe:end -->
+
+
+<!-- three-slice-secant-ideals:start -->
+### [Three-slice secant ideals and universal matrix pencils](ThreeSliceSecantIdeals/README.md)
+
+Informal proofs of an exact product formula for the complex fifth secant ideal restricted to symmetric triples of four by four matrices, nonreduced intersections in arbitrary characteristic, and simultaneous determinantal and ideal-power sections. Further results realize nested schemes with all proper pencils fixed and prescribed divisors on singular lines.
+<!-- three-slice-secant-ideals:end -->
