@@ -13672,3 +13672,15 @@ A [linear reduction](FiniteTwists/Lift.md) preserves isomorphism and counting wi
 
 [Canonical images of sparse sets](IntegralCanon/Sparse.md) combine [low-rank primary coordinates](IntegralCanon/Coordinates.md) without factoring. Applications include [critical groups](IntegralCanon/Jacobian.md), [selected eigenspaces](IntegralCanon/Windows.md), and [residual symmetries](IntegralCanon/Residual.md). A [marked integral tensor](IntegralCanon/Defects.md) classifies simultaneous abelian constraints and yields polynomial-time canonization on a family of uncolored incidence graphs.
 <!-- integral-canon:end -->
+
+
+<!-- entropy-and-rational-curves:start -->
+### Entropy, partition rank and rational curves
+
+Thirteen results with informal proofs. The manuscripts use preprint results of Long and Barez as external inputs.
+
+- [Incidence tensors](EntropyAndRationalCurves/Incidence.md) realizes enumerable relations by two geometric tests and derives the conditional approximation threshold and success exponent for diagonal relations.
+- [Union-closed families](EntropyAndRationalCurves/Entropy.md) gives an exact variational formula, a quadratic entropy asymptotic equivalent to Frankl's conjecture, and a simultaneous cut entropy region.
+- [Stable domination](EntropyAndRationalCurves/Geometry.md) transfers rational point existence to stable domination and determines minimum extension degrees for a family of locally birational varieties.
+- [Fixed-order comparisons](EntropyAndRationalCurves/Partition.md) characterizes universal inequalities for partial sums and products in asymptotic slice rank.
+<!-- entropy-and-rational-curves:end -->
