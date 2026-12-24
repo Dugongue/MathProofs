@@ -13574,3 +13574,10 @@ Almost commuting matrices in normalized rank admit commuting replacements of the
 
 A [tree of finite torus tests](RankRepairAndJointErgodicity/Ergodicity.md) characterizes the tuples for which joint ergodicity is equivalent on every commuting system to product and difference ergodicity. For each length at least two this class is [complete coanalytic](RankRepairAndJointErgodicity/Hardness.md). Under [diagonal translation invariance in the limit](RankRepairAndJointErgodicity/Diagonal.md) the classification reduces to a weak-to-strong convergence question for one difference sequence.
 <!-- rank-repair-and-joint-ergodicity:end -->
+
+
+<!-- compression-and-diamond-bounds:start -->
+### [Multiclass compression and diamond-free families](CompressionAndDiamondBounds/README.md)
+
+[Short lists and dictionary encoding](CompressionAndDiamondBounds/Labels.md) transfer arbitrary binary compression bounds for polynomial label counts and certain infinite alphabets. [Group projections](CompressionAndDiamondBounds/GroupLists.md) supply another family of short lists. For weak diamonds in the Boolean lattice, a [two-sided chain inequality](CompressionAndDiamondBounds/DiamondUpper.md) bounds the unrestricted limiting upper ratio to the middle layer strictly below 2.2035. [Optimization over size and rank rules](CompressionAndDiamondBounds/Diamond.md) gives the sharp coefficient for typical independent uniform finite-field labels. Both general questions remain open.
+<!-- compression-and-diamond-bounds:end -->
