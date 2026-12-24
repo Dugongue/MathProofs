@@ -13793,3 +13793,12 @@ One affine-linear matrix family and one reference realize exactly the closed pas
 
 [Binary comparisons](FixedCapacity/Orders.md) characterize the information shared by all optimal spectral points. [Relative packing](FixedCapacity/Ratios.md) realizes ordinary capacities in fixed graphs. [Paths of states](FixedCapacity/Paths.md) preserve any occurring degree with no finite attainment. [Whole-word choices](FixedCapacity/Trees.md) give exact removals of several coding constraints.
 <!-- fixed-capacity-transfer:end -->
+
+
+<!-- stationary-capacity-observations:start -->
+### Stationary couplings and Shannon capacity
+
+[Overview](StationaryCapacity/Overview.md) · [Sparse observations](StationaryCapacity/Sparse.md) · [Degrees](StationaryCapacity/Degrees.md) · [Phase constraints](StationaryCapacity/Phases.md) · [Zero-entropy masks](StationaryCapacity/Masks.md) · [Equilibria](StationaryCapacity/Equilibria.md) · [Independent sources](StationaryCapacity/Grids.md) · [Entropy and flow](StationaryCapacity/Costs.md) · [Observation tests](StationaryCapacity/Tests.md)
+
+Ordinary Shannon capacity admits a stationary coupling formula with independent observations on sparse sets. On one 64-vertex graph all lower semicomputable values in the unit interval occur at computable ergodic sources of entropy one bit with uniform independent sparse observations. The unrestricted capacity of this graph is 16.
+<!-- stationary-capacity-observations:end -->
