@@ -13665,3 +13665,10 @@ Informal proofs of an exact product formula for the complex fifth secant ideal r
 
 A [linear reduction](FiniteTwists/Lift.md) preserves isomorphism and counting width from five variables onward. [Finite satisfiability](FiniteTwists/FiniteTruth.md) jumps from decidable to computably enumerable complete. An [integral tensor](FiniteTwists/Smith.md) classifies finite abelian twists on a common connected base, separating [families](FiniteTwists/Separation.md) that agree in linear counting width, all field flattening ranks and bounded-width contraction tests.
 <!-- finite-twists:end -->
+
+
+<!-- integral-canon:start -->
+### [Integral graph invariants and the cost of aligning their marks](IntegralCanon/Overview.md)
+
+[Canonical images of sparse sets](IntegralCanon/Sparse.md) combine [low-rank primary coordinates](IntegralCanon/Coordinates.md) without factoring. Applications include [critical groups](IntegralCanon/Jacobian.md), [selected eigenspaces](IntegralCanon/Windows.md), and [residual symmetries](IntegralCanon/Residual.md). A [marked integral tensor](IntegralCanon/Defects.md) classifies simultaneous abelian constraints and yields polynomial-time canonization on a family of uncolored incidence graphs.
+<!-- integral-canon:end -->
