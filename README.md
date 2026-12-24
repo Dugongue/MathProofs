@@ -13702,3 +13702,12 @@ One power per observer realizes arbitrary increasing diagrams of polynomial idea
 
 [Sparse powers](TransferTheorems/Powers.md) · [Joint similarity](TransferTheorems/Coalitions.md) · [Orbit ideals](TransferTheorems/OrbitIdeals.md) · [Quiver families](TransferTheorems/Triples.md) · [Congruence](TransferTheorems/Doubles.md) · [Selection](TransferTheorems/Selection.md) · [Domain dichotomy](TransferTheorems/Domains.md) · [Entropy](TransferTheorems/Entropy.md)
 <!-- simultaneous-transfer-theorems:end -->
+
+
+<!-- hidden-tensor-observations:start -->
+### [Universal observation in constant-rank matrix spaces and individual forms](HiddenTensorObservations/Overview.md)
+
+Every nonzero combination is onto and all proper coefficient restrictions of each dimension are equivalent, yet the whole matrix space retains quiver degenerations and their local singularities. Simultaneous versions realize increasing diagrams of ideals by a single family and reference. Other transfers give individual forms, central quotients, uniform bundles with prescribed deformations and an exact order for pairs of powers.
+
+[Reflection](HiddenTensorObservations/Reflection.md) · [Observations](HiddenTensorObservations/Observations.md) · [Congruence](HiddenTensorObservations/Congruence.md) · [Forms](HiddenTensorObservations/Forms.md) · [Bundles](HiddenTensorObservations/Bundles.md) · [Algebras](HiddenTensorObservations/Algebras.md) · [Ideals](HiddenTensorObservations/Ideals.md) · [Two powers](HiddenTensorObservations/TwoPowers.md) · [Constant rank](HiddenTensorObservations/ConstantRank.md) · [Coordinate restrictions](HiddenTensorObservations/NoPublic.md) · [Fixed families](HiddenTensorObservations/Fixed.md)
+<!-- hidden-tensor-observations:end -->
