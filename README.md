@@ -13605,9 +13605,9 @@ Informal proofs extending Cantone's prequadratic satisfiability theorem. The [de
 
 
 <!-- sharp-graph-canonization:start -->
-### [Deterministic canonization for graphs excluding a topological clique](SharpGraphCanonization/README.md)
+### [Deterministic canonization for graphs excluding a topological clique](SharpGraphCanonization/Audit.md)
 
-Proposed informal proof of the bound left open in the earlier fixed-parameter proofs. For graphs excluding a subdivision of $`K_h`$ the time is $`2^{O(\log^2(h+2))}(n+2)^{O(1)}`$, including the full labeling coset. The key step is canonizing homogeneous vector entries under arbitrary subgroups of their location stabilizers. The argument uses the cited recent manuscripts and earlier reductions.
+[Corrections and supplementary proofs](SharpGraphCanonization/Audit.md) to the [original argument](SharpGraphCanonization/README.md). Proposed deterministic bound $`2^{O(\log^2(h+2))}(n+2)^{O(1)}`$ for graphs excluding a subdivision of $`K_h`$, with the full labeling coset. The supplements address field and basis choices, the recursive costs and the scalar step, and give a second reduction from nonmodular vectors. These are informal proofs relying on the cited manuscript results.
 <!-- sharp-graph-canonization:end -->
 
 
