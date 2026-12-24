@@ -13751,3 +13751,10 @@ One affine-linear matrix family and one reference realize exactly the closed pas
 - [Carlson's socle questions and noncrossing partitions](ObservationApplications/Quantum.md)
 - [The iterated joint cohomology test](ObservationApplications/Joint.md), [a projective quantum counterexample](ObservationApplications/Bell.md) and [complete measurement covers with sharp detection levels](ObservationApplications/Covers.md)
 <!-- observation-applications:end -->
+
+
+<!-- further-observation-applications:start -->
+### [Observations of modules, point schemes and database relations](FurtherObservation/Overview.md)
+
+[Generic kernels and Loewy length](FurtherObservation/Loewy.md) and [simultaneous rank defects](FurtherObservation/Simultaneous.md) give counterexamples and a realization theorem for prescribed projective schemes. Further proofs cover [persistence layers and zigzags](FurtherObservation/Persistence.md), [switching counts and point schemes](FurtherObservation/PointSchemes.md), and [bag semijoins and largest supports](FurtherObservation/Semijoins.md).
+<!-- further-observation-applications:end -->

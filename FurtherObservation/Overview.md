@@ -1,0 +1,13 @@
+# Observations of modules, point schemes and database relations
+
+How much freedom can remain in an observation of an object with a global constraint? A module can have constant Jordan type in every direction and still encode unrelated projective schemes in its submodules. An indecomposable persistence module can exhibit an arbitrary prescribed decomposition on a slice. In both constructions extra spaces enforce the global condition while preserving the specified observation.
+
+## Results and scope
+
+- [Generic kernels, generic images and Loewy length three](Loewy.md) gives indecomposable counterexamples of every positive bundle rank to Baland and Chan's Conjecture 13.1, classifies the universal order identities in their Question 12.2 with the stated image convention, and answers Carlson, Friedlander and Suslin's Question 9.5 negatively.
+- [Independent rank defects](Simultaneous.md) proves a stronger realization theorem. At **every** pair of powers where variation is possible, choose two arbitrary proper projective subschemes independently. A single constant Jordan type module realizes them as the rank defects on generic kernels and image quotients. Each loss of rank is just one, even for nonreduced schemes. The proof includes the exceptional behavior of the first generic kernel in two variables.
+- [Two layers, real parameters and zigzags](Persistence.md) determines the minimum layer count for nonzero finite inputs in at least two parameters, realizes every finite zigzag on a unit-step path, and gives a finitely presented real hyperplane theorem. The real version uses finite presentations or finite grids. Minimizing the total number of occupied grades is a separate question.
+- [Switching and point schemes](PointSchemes.md) proves the orbit-count equality suggested by Higashitani and Ueyama for every modulus. Character duality compares the orbits, while integral homology controls which missing triangles can be detected at once. Any finite list of elements of any finite abelian group can occur as the marked torsion tests. The previously known six-vertex result is credited in the text.
+- [Semijoins and guarded descriptions](Semijoins.md) gives a closed formula for bags with chosen orders and proves the obstruction to a permutation-equivariant choice. Expressibility and logical equivalence use the explicit languages in the note. The largest-support criterion covers two classes of positive monoids and leaves the general classification open.
+
+Each note includes its definitions, proofs, and references to the original questions. These are written mathematical arguments. No assertion of publication priority is intended.
