@@ -118,3 +118,5 @@ The BP statement follows from Theorem A: a BP of width n^δ has gate treewidth �
 ## Credits
 
 The source theorems are by the AI-generated manuscript [EFC] (jet-complexity/ai-complexity-notes, paper 02). The gate-treewidth model is from [EFC]. The algorithm-to-lower-bound method is due to Williams and to Murray–Williams. Theorems A–E are elementary reductions, written for review.
+
+Authored by AI; not verified by humans.
