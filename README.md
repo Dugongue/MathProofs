@@ -14360,3 +14360,12 @@ We show that the standard graph tensor of a graph without a fractional perfect m
 
 Informal proofs. The three arithmetic applications use Barez's preprint criterion for rational chains.
 <!-- shattering-capacity-and-rational-chains:end -->
+
+
+<!-- symmetry-groups-of-honeycomb-arrays:start -->
+### Symmetry groups of honeycomb arrays
+
+[Overview](SymmetryGroupsOfHoneycombArrays/README.md) · [Proofs](SymmetryGroupsOfHoneycombArrays/Proof.md)
+
+We determine the possible symmetry groups of honeycomb arrays (hexagonal Costas arrays) of radius $r\ge1$: up to conjugacy, the trivial group, a corner-to-corner reflection, the rotations of order $3$, and the group of order $6$ they generate. We also prove arithmetic constraints, including $r\bmod 12\in\{0,1,3,4,7,10\}$ for arrays with the full order-$6$ symmetry. The conjecture that only twelve honeycomb arrays exist remains open. These are mathematical proofs in prose.
+<!-- symmetry-groups-of-honeycomb-arrays:end -->
