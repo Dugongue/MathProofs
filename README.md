@@ -14306,3 +14306,12 @@ We prove elementary restrictions on a real ruler shorter than the optimal Golomb
 
 We prove Rosenfeld's bound $r+d-1$ for colouring $d$-sets that share a $(d-1)$-set when $r\le2$, on at most $d+2$ points, on $d+3$ points for $d\ge4$ with $d\equiv0,3,4,5\pmod6$, and in list form for $3$-partite triple systems with $r\le3$ and other families peeled off along bipartite links; we also reduce the case $d=r=3$ to a list-edge-colouring property of subcubic graphs. The general cases $d=3,4,5$ remain open. These are mathematical proofs in prose.
 <!-- rosenfeld-face-colouring-small-supports-and-sliced-families:end -->
+
+
+<!-- scalar-commutant-tests-are-bounded-by-weisfeiler-leman:start -->
+### Scalar-commutant isomorphism tests are bounded by Weisfeiler–Leman
+
+[Overview](ScalarCommutantTestsAreBoundedByWeisfeilerLeman/README.md) · [Proof](ScalarCommutantTestsAreBoundedByWeisfeilerLeman/Proof.md)
+
+We prove that an isomorphism test that accepts a graph when the matrices built from it have only scalars in their commutant, with matrices definable in m-variable counting logic, accepts over any field of good characteristic only graphs whose vertices (m-1)-dimensional Weisfeiler–Leman already distinguishes. On CFI graphs such tests also need a linear number of individualized vertices; extending the barrier to constructions using kernels and images over finite fields remains open. These are mathematical proofs in prose.
+<!-- scalar-commutant-tests-are-bounded-by-weisfeiler-leman:end -->
