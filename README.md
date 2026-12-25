@@ -14369,3 +14369,12 @@ Informal proofs. The three arithmetic applications use Barez's preprint criterio
 
 We determine the possible symmetry groups of honeycomb arrays (hexagonal Costas arrays) of radius $r\ge1$: up to conjugacy, the trivial group, a corner-to-corner reflection, the rotations of order $3$, and the group of order $6$ they generate. We also prove arithmetic constraints, including $r\bmod 12\in\{0,1,3,4,7,10\}$ for arrays with the full order-$6$ symmetry. The conjecture that only twelve honeycomb arrays exist remains open. These are mathematical proofs in prose.
 <!-- symmetry-groups-of-honeycomb-arrays:end -->
+
+
+<!-- theta-of-generalized-mycielskians-near-two-elliptic-limit:start -->
+### The near-two limit for the Lovász theta number of generalized Mycielskians
+
+[Overview](ThetaOfGeneralizedMycielskiansNearTwoEllipticLimit/README.md) · [Proof](ThetaOfGeneralizedMycielskiansNearTwoEllipticLimit/Proof.md)
+
+We prove that $r^2(F_r(t)-t)$ along $t=2+\lambda/r^2$ converges to an explicit elliptic-integral function $\Phi(\lambda)$, answering a question of Traverso Gianini on the theta number of generalized Mycielskians, and we determine the second-order term $-\Phi(\lambda)K(k)/(E(k)\,r)$, which corresponds to an effective height $r+\frac12$. Uniformity in $\lambda$ and higher-order terms remain open. These are mathematical proofs in prose.
+<!-- theta-of-generalized-mycielskians-near-two-elliptic-limit:end -->
