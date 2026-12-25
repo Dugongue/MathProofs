@@ -14225,3 +14225,12 @@ Using the Kellner–Sondow digit-sum formula, a new counting lemma for primes ju
 
 Rotating $p$ vertex labels gives explicit congruences modulo every prime for the number of labelled graphs in any class closed under homomorphic equivalence: for example the number of labelled bipartite graphs is odd iff $n\not\equiv2\pmod3$ and is periodic modulo every odd prime $p$ with period dividing $p-1$, labelled 3-colourable graphs obey the Padovan recurrence modulo 3, and $210$ divides the number of triangle-free graphs with no homomorphism to $C_5$. The same method gives the exact degree over $\mathbb F_2$ and $\mathbb F_3$ of every graph property increasing under homomorphisms whose smallest accepted clique is a triangle, hence real degree $\binom n2$ unless $n\equiv2\pmod 6$; that residue class remains open. These are mathematical proofs in prose.
 <!-- label-rotation-congruences-for-homomorphism-closed-graph-classes:end -->
+
+
+<!-- negative-weight-derivations-need-three-generator-degrees:start -->
+### Negative-weight derivations of graded Artinian algebras: two generator degrees, characteristic p, equality cases and three variables
+
+[Overview](NegativeWeightDerivationsNeedThreeGeneratorDegrees/README.md) · [The descent inequality, and negative derivations in characteristic p](NegativeWeightDerivationsNeedThreeGeneratorDegrees/DescentAndPositiveCharacteristic.md) · [Two variables, and two generator degrees](NegativeWeightDerivationsNeedThreeGeneratorDegrees/TwoVariablesAndTwoGeneratorDegrees.md) · [Equality cases of the descent bound](NegativeWeightDerivationsNeedThreeGeneratorDegrees/EqualityCases.md) · [A refined bound in three variables](NegativeWeightDerivationsNeedThreeGeneratorDegrees/RefinedBoundInThreeVariables.md)
+
+We prove that a graded Artinian algebra whose ideal has minimal generators in only two distinct degrees has no negative-weight derivation in any number of variables, that in two variables a negative derivation forces a monomial ideal, and that in characteristic p the characteristic-zero bounds hold, sharply, once p exceeds the top generator degree. We also settle the equality question (yes for at most three variables, no from four on) and prove alpha <= (mu-2)(W-s) in three variables, while the refined bound in four or more variables and the two-degree case in characteristic p remain open. These are mathematical proofs in prose.
+<!-- negative-weight-derivations-need-three-generator-degrees:end -->
