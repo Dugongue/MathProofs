@@ -14144,3 +14144,12 @@ For tensors over a finite field built from a permutation and an invariant digrap
 
 We prove that the signed count $\sum(-1)^{e(G)}$ over labelled Hamiltonian graphs on $n$ vertices is congruent to $-(n-2)!$ modulo every odd prime $p$ with $n/2<p\le n$, so by Wilson's theorem it is $-1$ modulo $p$ when $n=p$ and $+1$ when $n=p+1$; we also give a short self-contained proof of the known value $-(n-2)!$ for 2-connected graphs. Consequently the signed count of 2-connected non-Hamiltonian graphs is divisible by every odd prime in $(n/2,n]$; its exact value for general $n$, and divisibility by smaller primes, remain open. These are mathematical proofs in prose.
 <!-- hamiltonicity-signed-count-wilson-congruence:end -->
+
+
+<!-- harmonic-sums-over-two-intervals-prime-gap-lower-bound:start -->
+### Two disjoint intervals with integral harmonic sum (Erdős Problem #288): a prime-spacing lower bound for the far interval
+
+[Overview](HarmonicSumsOverTwoIntervalsPrimeGapLowerBound/README.md) · [Two disjoint intervals with integral harmonic sum: where the far interval must lie](HarmonicSumsOverTwoIntervalsPrimeGapLowerBound/Proof.md)
+
+We prove that if $\sum_{x<n\le b}1/n + \sum_{c\le n\le d}1/n$ is an integer with $b<c$, then any two primes $b/2<p<q\le b$ force $d > (\pi(q)-\pi(p)-1/p)\,p^2q^2/(q^2-p^2)$, so $d > b^3/(17g)$ for a prime gap $g$ in $(b/2,b]$ and $d > (1/6+o(1))b^3/\log b$ in general, and consequently the far interval has length $O(b/\log b)$. Finiteness of solutions remains open. These are mathematical proofs in prose.
+<!-- harmonic-sums-over-two-intervals-prime-gap-lower-bound:end -->
