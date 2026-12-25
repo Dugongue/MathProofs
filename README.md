@@ -14333,3 +14333,12 @@ We prove that $F(n) = \sup_{k\ge 3}\omega(n+k)\log\log k/\log k$ is at least $6\
 
 We prove that a set in $[1,N]$ with at most one repeated pairwise sum and size close to $\sqrt{2N}$ contains a symmetric such set of almost the same size, and that symmetric sets correspond exactly to Sidon sets avoiding $b_1+b_2+b_3=b_4$ (or its shift by one); consequently the trivial bound $\sqrt2$ can be improved if and only if such Sidon sets have density below $1$, and we link the problem to cyclic packings of radius-2 Lee spheres. Erdős's conjectured constant $2/\sqrt3$ remains open. These are mathematical proofs in prose.
 <!-- sidon-sets-with-one-repeated-sum-stability-and-symmetric-reduction:end -->
+
+
+<!-- sigma-minus-k-collisions-and-goormaghtigh-equation:start -->
+### Collisions of $\sigma_k(n)/n^k$ and a generalised Goormaghtigh equation
+
+[Overview](SigmaMinusKCollisionsAndGoormaghtighEquation/README.md) · [Collisions of $\sigma_k(n)/n^k$: structural results](SigmaMinusKCollisionsAndGoormaghtighEquation/Proof.md)
+
+Sun's conjecture that the fractional parts of $\sigma_k(n)/n^k$ are distinct for $k\ge2$ is equivalent to injectivity of $\sigma_{-k}$; we prove it for pairs with unitary gcd (including coprime and squarefree pairs), for pairs of opposite parity or differing in small prime factors, give a solitude criterion, and reduce the two-prime case to a generalised Goormaghtigh equation containing an open special case of Goormaghtigh's conjecture. The general conjecture remains open. These are mathematical proofs in prose.
+<!-- sigma-minus-k-collisions-and-goormaghtigh-equation:end -->
