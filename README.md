@@ -14018,3 +14018,12 @@ We prove that any function of an $n\times n\times n$ tensor over $\mathbb F_q$ t
 
 When the trace form is nondegenerate on a matrix code, the orthogonal projection onto the code is conjugation-equivariant and produces canonical elements of the code. These give a deterministic polynomial-time conjugacy test that never errs, may only decline, and is proved to handle at least a $1/25$ fraction of uniformly random codes of every dimension $m$ with $\min(m,n^2-m)\ge12$, once $n\ge20$. Lowering the dimension threshold and sharpening the constant towards the limiting trivial-hull probability remain open. These are mathematical proofs in prose.
 <!-- deterministic-conjugacy-of-matrix-codes-with-trivial-trace-hull:end -->
+
+
+<!-- distinct-prime-factors-of-binomial-coefficients-for-almost-all-n:start -->
+### Distinct prime factors of binomial coefficients for almost all $n$ (Erdős Problems #685 and #1184)
+
+[Overview](DistinctPrimeFactorsOfBinomialCoefficientsForAlmostAllN/README.md) · [Distinct prime factors of binomial coefficients and shifted smooth numbers for almost all $n$](DistinctPrimeFactorsOfBinomialCoefficientsForAlmostAllN/Proof.md)
+
+We prove that $\omega\binom nk = (1+o(1))k\sum_{k<p<n}1/p$ holds for almost all $n$ when $k = \lfloor n^\theta\rfloor$ for any fixed $\theta\in(0,1)$, and more precisely for all but $\delta X$ integers $n\in(X,2X]$ for each fixed window length $X^\varepsilon\le K\le X^{1-\varepsilon}$; the same method (large sieve plus Matomäki–Radziwiłł) gives the almost-all form of the shifted smooth-number question #1184 for every $\alpha>1$. The statements for every $n$, and uniformly in $k$, remain open. These are mathematical proofs in prose.
+<!-- distinct-prime-factors-of-binomial-coefficients-for-almost-all-n:end -->
