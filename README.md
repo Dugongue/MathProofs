@@ -14315,3 +14315,12 @@ We prove Rosenfeld's bound $r+d-1$ for colouring $d$-sets that share a $(d-1)$-s
 
 We prove that an isomorphism test that accepts a graph when the matrices built from it have only scalars in their commutant, with matrices definable in m-variable counting logic, accepts over any field of good characteristic only graphs whose vertices (m-1)-dimensional Weisfeiler–Leman already distinguishes. On CFI graphs such tests also need a linear number of individualized vertices; extending the barrier to constructions using kernels and images over finite fields remains open. These are mathematical proofs in prose.
 <!-- scalar-commutant-tests-are-bounded-by-weisfeiler-leman:end -->
+
+
+<!-- shifted-prime-factor-maxima-outside-a-thin-smooth-set:start -->
+### Shifted prime-factor maxima (Erdős Problem #1203): a bound off a thin set, and the bounded-shift barrier
+
+[Overview](ShiftedPrimeFactorMaximaOutsideAThinSmoothSet/README.md) · [Shifted prime-factor maxima: a lower bound outside a thin set, and the bounded-shift barrier](ShiftedPrimeFactorMaximaOutsideAThinSmoothSet/Proof.md)
+
+We prove that $F(n) = \sup_{k\ge 3}\omega(n+k)\log\log k/\log k$ is at least $6\log\log 2314/\log 2314 = 1.58565\ldots$ for all $n$ outside an explicit set with $O((\log x)^5)$ elements up to $x$, and that for each fixed $K$ the maximum over shifts $3 \le k \le K$ stays bounded along infinitely many $n$, so bounded shifts alone cannot give $F(n)\to\infty$. Whether $F(n)\to\infty$ remains open. These are mathematical proofs in prose.
+<!-- shifted-prime-factor-maxima-outside-a-thin-smooth-set:end -->
