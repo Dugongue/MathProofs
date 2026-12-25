@@ -13991,3 +13991,12 @@ Extending the mask-and-phase method of the two-summand theorem for the Erdős si
 
 We prove that the conjecture "every term of A215926 is 3 or a power of 2" is equivalent to the classical open problem of whether every almost perfect number is a power of 2, and that it implies the conjecture on first occurrences of powers of 2, half of which we prove unconditionally. The remaining half is reduced to excluding almost perfect non-powers of 2 from explicit short intervals, which remains open. These are mathematical proofs in prose.
 <!-- deficient-multipliers-reduce-to-almost-perfect-numbers:end -->
+
+
+<!-- derangement-perfect-powers-have-density-zero:start -->
+### Derangement numbers are almost never perfect powers
+
+[Overview](DerangementPerfectPowersHaveDensityZero/README.md) · [Derangement numbers that are perfect powers](DerangementPerfectPowersHaveDensityZero/Proof.md)
+
+We prove that the derangement number $D(n)$ is a perfect power only for a set of $n$ of natural density zero, that $D(n)$ is never a square for odd $n$, and that square values with $n\ne4$ have a rigid arithmetic shape. Sun's conjecture that $n=4$ is the only case with $n>2$ remains open. These are mathematical proofs in prose.
+<!-- derangement-perfect-powers-have-density-zero:end -->
