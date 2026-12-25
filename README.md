@@ -14180,3 +14180,12 @@ We prove that after individualizing O(log log n) suitable points, colour refinem
 
 For connected graphs with $\operatorname{tree}(G)\le\kappa(G)+2$ we prove the Hamiltonian path conjecture when $\kappa\le 1$, exclude every scattering set of size at most $2\kappa+3$, show that a counterexample has at least $2\kappa+4$ vertices, settle several cases for split graphs, and show that the hypothesis does not bound $\alpha-\kappa$. The general conjecture remains open, in particular for scattering sets of size at least $2\kappa+4$. These are mathematical proofs in prose.
 <!-- induced-tree-connectivity-condition-excludes-small-scattering-sets:end -->
+
+
+<!-- induced-trees-versus-radius-and-minimum-degree:start -->
+### Graffiti.pc Conjecture 84: induced trees versus radius and minimum degree
+
+[Overview](InducedTreesVersusRadiusAndMinimumDegree/README.md) · [Induced trees versus radius and minimum degree](InducedTreesVersusRadiusAndMinimumDegree/Proof.md)
+
+We prove $\operatorname{tree}(G)\ge 2\operatorname{rad}(G)/\delta(G)$ for all graphs with $\delta\ge 2$, all graphs of radius at most 3, and all graphs with diameter at least $2\operatorname{rad}-1$, and we derive strong structural restrictions on counterexamples in the remaining case, partly using Fajtlowicz's theorem on ciliates. The case of a leaf, radius $r\ge 4$ and diameter between $r+1$ and $2r-2$ remains open. These are mathematical proofs in prose.
+<!-- induced-trees-versus-radius-and-minimum-degree:end -->
