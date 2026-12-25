@@ -13847,3 +13847,12 @@ When a coupon collection is completed, let U_r be the number of types drawn at m
 
 On one connected graph with no finite-state maximizer, reversible finite-window changes of one computable stationary maximizer realize all upper semicomputable losses in the unit interval after explicit rational rescaling. Preservation of optimality is Π₂⁰-complete. The ordinary capacity of this graph is computable.
 <!-- graph-memory-recodings:end -->
+
+
+<!-- capacity-forcing-after-reoptimization:start -->
+### Reoptimization and forced laws in zero-error coding
+
+[Overview](CapacityForcing/Overview.md) · [Second optimization](CapacityForcing/Reoptimization.md) · [Simultaneous codes](CapacityForcing/Simultaneous.md) · [Block couplings](CapacityForcing/Support.md) · [Disclosure](CapacityForcing/Laws.md) · [Bridge laws](CapacityForcing/Matching.md) · [Spectral prices](CapacityForcing/Prices.md)
+
+A reversible rule on a fixed ten-vertex graph realizes any computably enumerable Turing degree in the growth rate of invariant codes. Separate ordinary capacity results force bridge laws in maximum codes and recover simultaneous spectral prices. The degree realization requires the additional rule. These are mathematical proofs in prose.
+<!-- capacity-forcing-after-reoptimization:end -->
