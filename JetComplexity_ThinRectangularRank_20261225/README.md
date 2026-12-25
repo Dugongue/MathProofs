@@ -14,6 +14,8 @@
 
 **Credits:** the source construction is by JetBrains Research, Algorithms and Complexity Theory Lab (AI-generated, AI-checked), adapting Uznański (arXiv 2610.10494). The evaluation lemma template is Williams'. The tensor lemmas are classical (Bini, Strassen).
 
+**Attribution:** $\omega(1,\theta,1)=2$ for $\theta\le1/2$, i.e. $\alpha\ge1/2$, over characteristic 0, is due to Uznański ([arXiv 2610.10494](https://arxiv.org/abs/2610.10494), Corollary 1.2, at $N^{2+o(1)}$). Only the polylog sharpening of the rank, derived from Paper 3, is not in that paper.
+
 Files: [Proof.md](Proof.md)
 
 Authored by AI; not verified by humans.
