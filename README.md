@@ -14117,3 +14117,12 @@ For Erdős Problem #734 we prove that restrictions of Steiner systems with nK/v 
 
 We prove that for every prime power $q\ge3$ no $4$- or $6$-dimensional space of alternating $5\times5$ matrices over $\mathbb F_q$ has only scalar automorphisms, using the generic stabiliser $S_5$ of Guralnick and Lawther and the rational points of connected groups; with an elementary count this leaves $(n,m)=(5,5)$ as the only small case where rigid spaces can exist for $q\ge3$. The case $q=2$ and the case $(5,5)$ remain open. These are mathematical proofs in prose.
 <!-- four-dimensional-spaces-of-alternating-forms-in-five-variables-are-not-rigid:end -->
+
+
+<!-- graham-rearrangement-for-sets-missing-few-residues:start -->
+### Graham's rearrangement conjecture for sets missing at most three nonzero residues
+
+[Overview](GrahamRearrangementForSetsMissingFewResidues/README.md) · [Graham's rearrangement conjecture for sets missing at most three nonzero residues](GrahamRearrangementForSetsMissingFewResidues/Proof.md)
+
+For Erdős Problem #475 we prove, with explicit thresholds and complete hand proofs, that for every prime p ≥ 127 every set of at least p − 4 nonzero residues mod p has an ordering with distinct partial sums, and for p ≥ 199 the same for sets of size p − 5 whose complement contains a pair {x, −x} or its own sum. The remaining cases of size p − 5, and the small primes below the thresholds, remain open in this approach. These are mathematical proofs in prose.
+<!-- graham-rearrangement-for-sets-missing-few-residues:end -->
