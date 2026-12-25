@@ -14540,3 +14540,15 @@ Frankl's union-closed sets conjecture for dense families (the general conjecture
 
 Crossovers of the log-treewidth #SAT theorem of the AI-generated manuscript jet-complexity/ai-complexity-notes paper 02 (Hexagon 2612.07895): width-W deterministic BPs have gate treewidth <= 2ceil(log W)-1; AC0-on-top/bottom closure at unchanged treewidth; weighted Hamming histograms and counting of log-treewidth circuits intersected with poly many narrow BPs, affine F2-subspaces or integer linear systems in 2^{n-n^{1-o(1)}}; conditional (Murray-Williams) NQP lower bound against log-treewidth circuits and width-n^delta BPs, delta<1/2. Status: informal, conditional on the unverified source theorems.
 <!-- JetComplexity_LogTreewidthBranchingPrograms_20261225:end -->
+
+
+<!-- jetcomplexity-bpgenerator-20261225:start -->
+### A pseudorandom generator for multi-read branching programs from the E^NP branching-program correlation bound
+
+[Mathematical proof](JetComplexity_BranchingProgramGenerator_20261225/README.md) · Conditional on the branching-program correlation bound in Paper 1 of [ai-complexity-notes](https://github.com/jet-complexity/ai-complexity-notes/tree/main/papers/01-formula-branching-program-lower-bounds) (AI-generated, unverified). Results:
+- A Nisan–Wigderson generator over Reed–Solomon designs, with seed d <= 2N^2 and m = d^{omega(1)} outputs. It fools non-oblivious deterministic BPs of length m^k and width (d/2)^{1/2-eps}, and nondeterministic and parity BPs of width N^{1/2-2eps}, with error 2^{-N^{1-o(1)}}.
+- The splicing lemma substitutes functions of at most a bits into a BP and keeps its type. Width grows by a factor 2^a and length by a factor a+1. The next-bit step uses correlation alone, so it needs no negation and works for nondeterministic programs.
+- NP-oracle CAPP in time 2^{m^{o(1)}} for multi-read BPs of polynomial length and width 2^{Theta(log m logloglog m / loglog m)}.
+
+Written proof, not independently audited.
+<!-- jetcomplexity-bpgenerator-20261225:end -->
