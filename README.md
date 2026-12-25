@@ -13919,3 +13919,12 @@ We prove that the bias over $\mathbb F_q$ of the graph tensor of a properly $3$-
 
 We construct three explicit graphs with multiplicative Shannon capacities whose set of capacity-attaining schedules is the semilinear monoid $\{0\}\cup\{(x,0,1)\}\cup\{(0,y,1)\}\cup\{z\ge2\}\subseteq\mathbb{N}^3$, a monoid known to lie outside the intersection class $\mathcal{I}_3$; so the attaining sets in $\mathbb{N}^3$ form a strictly larger class. The proof combines a prime-divisibility obstruction for projections with a double count over cells of diagonal cliques, and all arithmetic hypotheses are checked by hand. Whether every semilinear monoid is an attaining set remains open. These are mathematical proofs in prose.
 <!-- attaining-schedule-monoid-outside-i-three-is-realizable:end -->
+
+
+<!-- binary-rank-two-completion-patterns-and-modular-curves:start -->
+### Three hexagons of ones: rank-two completions counted by modular curves
+
+[Overview](BinaryRankTwoCompletionPatternsAndModularCurves/README.md) · [Reduction](BinaryRankTwoCompletionPatternsAndModularCurves/ReductionToPointConfigurations.md) · [Pattern eleven](BinaryRankTwoCompletionPatternsAndModularCurves/PatternElevenAndElevenTorsion.md) · [Patterns fourteen and thirty-seven](BinaryRankTwoCompletionPatternsAndModularCurves/PatternsFourteenAndThirtySeven.md)
+
+We classify the rank-two completions of six $9\times8$ binary partial matrices with 29 observed entries: one has none over any field, two are rational, and three are the elliptic curves $11a3$, $14a4$ and $37a1$ minus explicit rational points, over every field. Consequences include completion counts $p-4-a_p$ given by the level-11 newform, an explicit bijection between completions over $\mathbb F_q$ and isomorphism classes of elliptic curves with a point of order 11 (up to five degenerate completions when $q\equiv\pm1\pmod{11}$), completions over $\mathbb R$ and every $\mathbb Q_p$ but not over $\mathbb Q$ for two patterns, and an infinite Somos-4 family of rational completions for the third; a moduli interpretation of the level-14 pattern remains open. These are mathematical proofs in prose.
+<!-- binary-rank-two-completion-patterns-and-modular-curves:end -->
