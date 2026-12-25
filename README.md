@@ -14635,3 +14635,10 @@ Frankl's union-closed sets conjecture (open). Proved: the conjecture is equivale
 
 [Mathematical proof](JetComplexity_RectangularLPAudit_20261225/README.md) · This is a line-by-line re-derivation of Lemma 3.2 (LP duality and coupled concavity) of the JetBrains Research manuscript on NOF lower bounds ([ai-complexity-notes, Paper 3](https://github.com/jet-complexity/ai-complexity-notes/tree/main/papers/03-nof-polynomially-many-players), AI-generated, unverified). It also re-derives the split identities, the sector-separation inequalities and the parameter chain of its Theorem 3.1, and finds no error. The exponent 1/2 comes from Uznański's framework (arXiv 2610.10494). Corollary, conditional on that theorem: ω(1,k,1) ≤ 2+(2k−1)(ω−2) for k in [1/2,1]. Written check, not independently audited.
 <!-- jetcomplexity-rectangular-lp-audit-20261225:end -->
+
+
+<!-- frankl-bounded-breadth-asymptotic-20261225:start -->
+## [FranklBoundedBreadthAsymptotic](FranklBoundedBreadthAsymptotic/README.md)
+
+Frankl's union-closed sets conjecture for families of bounded breadth (the conjecture itself is open). Proved by hand: a union-closed family of m sets with breadth (VC-dimension) at most d has an element of frequency greater than 1/2 - 11d/ln ln m, and more and more distinct elements of frequency above 1/2 - ζ as m grows. In general, if all frequencies are at most 1/2 - ζ, the family has more than (3+√5)ζ·log₂ m elements with pairwise far incidence columns. For each d the optimal breadth-d constant is 1/2 or is attained by a family of bounded size. Examples for odd d ≥ 3 have unbounded size and largest frequency tending to (3d+1)/(4d). Status: written proof, not independently audited.
+<!-- frankl-bounded-breadth-asymptotic-20261225:end -->
