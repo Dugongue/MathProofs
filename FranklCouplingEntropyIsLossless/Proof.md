@@ -1,6 +1,6 @@
 # The coupling entropy method for Frankl's conjecture is lossless
 
-**Status:** written proof, not independently audited. Frankl's conjecture itself remains **open**; this note is a structural result about the entropy method.
+**Status:** written proof, not independently audited. Frankl's conjecture itself remains **open**; this note is a structural result about the entropy method. **Priority:** Corollary 3 was already proved by X. Peng (Hexagon 2612.00255v1, Theorem 9.1), whose proof also contains the main content of Theorems 1 and 2 and Corollary 4. See "Relation to Peng's theorem" below.
 
 ## Setting and notation
 
@@ -10,7 +10,17 @@ A *self-coupling* of $\mu$ is a pair of random sets $(A,B)$ with $A\sim\mu$ and 
 
 The **Frankl constant** is
 $$c_{UC}=\inf\{\,p^*(\mathcal F): \mathcal F\subseteq 2^{[n]}\text{ finite, union-closed},\ \mathcal F\neq\{\emptyset\},\ \mathcal F\neq\emptyset\,\},$$
-where $p^*(\mathcal F)$ is the largest element frequency in $\mathcal F$. Frankl's conjecture is $c_{UC}\ge 1/2$. The best published lower bound is $c_{UC}\ge 0.38288525$ (Jiang; Costa–Sadhu, 2026).
+where $p^*(\mathcal F)$ is the largest element frequency in $\mathcal F$. Frankl's conjecture is $c_{UC}\ge 1/2$. The arXiv papers of Jiang and of Costa–Sadhu (2026) give $c_{UC}\ge 0.38288525$. Later Hexagon preprints claim more:
+
+| Claimed lower bound | Source |
+|---|---|
+| $0.384521$ | Peng, 2612.00255v1 |
+| $2/5$ | Yang–Zhang, 2612.01413v1 |
+| $0.4000110449$ | Qian, 2612.02008v1 |
+| $0.40168055558$ | Long, 2612.01607v1 |
+| $701604297/1735355000>0.4043$ | Dumitru, 2612.04815v2, improving a bound $0.40420\ldots$ it credits to Shao and Zhou |
+
+The last is the largest claim we found (December 2026). The proofs of the four bounds from $2/5$ upwards are computer-assisted. These are preprint claims, which we have not checked. Nothing below depends on them.
 
 **Gilmer's entropy method, coupled form.** If $\mathcal F$ is union-closed and $\mu=\mathrm{Unif}(\mathcal F)$, then every self-coupling has $A\cup B\in\mathcal F$, so $H(A\cup B)\le\log|\mathcal F|=H(\mu)$. Hence any statement of the form
 
@@ -37,7 +47,15 @@ be the best constant the method could give with **no** restriction on the coupli
 
 Corollary 4 is the case $\mu=w/\sum w$ of Theorem 2, since such $\mu$ is exactly a monotone measure.
 
-**Consequence for barriers.** Every known ceiling for entropy proofs, such as Cambie's 0.382345… for Sawin's question, Liu's protocols, and the Costa–Sadhu ceiling 0.3828852599… for the inequality used in their proof, is a ceiling for a *restricted* coupling class or for the single-letter chain-rule relaxation. By Corollary 3, no barrier below $c_{UC}$ can hold for the unrestricted coupling method. A proof of Frankl's conjecture by entropy alone exists in principle. What it needs is a lower bound on $\sup_{\text{couplings}}H(A\cup B)$ for **non-monotone** measures, and the obstruction lies only in monotone measures.
+**Relation to Peng's theorem.** Peng (Hexagon 2612.00255v1, 3 December 2026, Theorem 9.1; a Lean 4 formalization is reported there) proved the following for every $0<\alpha\le1/2$: all finite union-closed families with a nonempty member have maximum frequency at least $\alpha$ if and only if every nonconstant finite random set with all element frequencies below $\alpha$ has a coupling of two copies with $H(X_1\cup X_2)>H(X)$. The case $\alpha=1/2$ says that Sawin's question is equivalent to Frankl's conjecture. We learned of this paper after writing this note. Compared with it:
+
+- **Corollary 3** is already known. Since $c_{UC}\le1/2$, it is Peng's theorem in other words.
+- **Theorem 1, (1) ⇔ (3),** is contained in Peng's proof, which characterises the laws whose diagonal coupling is optimal by the same mass transfer and the same Gibbs bound. The near-diagonal form (2) is not stated there, but it follows from the same transfer.
+- **Theorem 2 and Corollary 4** follow from Peng's proof, which passes from increasing weights to ordinary counting at every threshold $\alpha\le1/2$. Peng uses upward closures of type classes. The proof below uses level sets of $\mu^k$ instead. Peng attributes the increasing-weight version of the conjecture to Gowers (weblog, 2016).
+
+What we did not find in that paper is the explicit near-diagonal statement, the entropy identity in the proof of Theorem 1, the level-set construction, and the iteration remark at the end. These are variants of presentation or proof, not a stronger theorem.
+
+**Consequence for barriers.** Cambie's 0.382345… for Sawin's question, Liu's protocols, and the Costa–Sadhu ceiling 0.3828852599… for the inequality used in their proof are ceilings for a *restricted* coupling class or for the single-letter chain-rule relaxation. They are not the current state of the art: the resampling preprints listed above claim constants beyond them. Those methods have limits of their own. Qian (2612.02008v1) reports a ceiling for averaged history transfer with the weights used there, and Long (2612.01607v1) cites an obstruction of Mira at 0.40162 for one coordinatewise comparison. By Corollary 3, no barrier below $c_{UC}$ can hold for the unrestricted coupling method. A proof of Frankl's conjecture by entropy alone exists in principle. What it needs is a lower bound on $\sup_{\text{couplings}}H(A\cup B)$ for **non-monotone** measures, and the obstruction lies only in monotone measures.
 
 ## Proof of Theorem 1
 
@@ -95,9 +113,9 @@ If $c\le c_{UC}$ and $\mu\ne\delta_\emptyset$ has $p^*(\mu)<c$, then $\mu$ is no
 ## What this does and does not say
 
 - It does **not** prove Frankl's conjecture. It shows the conjecture is *exactly* the statement that monotone measures, which are precisely the entropy-stationary points of self-coupling under union, have a marginal $\ge1/2$.
-- It locates the loss in current entropy proofs. Their constants (≈ 0.3829) fall short of $c_{UC}$ only because of the restricted coupling class and the chain-rule single-letterisation $H(A\cup B)\ge\sum_i H(Z_i\mid X^{i-1},Y^{i-1})$. They do not fall short because of the method itself.
+- It locates the loss in current entropy proofs. The constants of Jiang and Costa–Sadhu (≈ 0.3829) are limited by the restricted coupling class and the chain-rule single-letterisation $H(A\cup B)\ge\sum_i H(Z_i\mid X^{i-1},Y^{i-1})$. They are not limited by the coupling method itself. We have not analysed the later resampling proofs (constants above $2/5$) in these terms.
 - **Iteration reading.** Replace $\mu$ repeatedly by the union law of an entropy-*maximising* self-coupling. Entropy and every marginal are nondecreasing. The maximal gain $G(\mu)=\max H(A\cup B)-H(\mu)$ is continuous in $\mu$ and tends to $0$ along the iteration, so every limit point is monotone by Theorem 1. Hence Frankl's conjecture is equivalent to: from every $\mu\ne\delta_\emptyset$, the limiting largest marginal is at least $1/2$. (If the conjecture holds, apply Theorem 2 to the limit; conversely, start from $\mathrm{Unif}(\mathcal F)$, whose limit points are again $\mathrm{Unif}(\mathcal F)$ when the diagonal coupling is chosen at zero gain.) This is a reformulation, not a reduction in difficulty. For arbitrary gaining couplings the gains may be summable and the iteration may stall at a non-monotone measure, so no such claim is made there.
 
 ## Credits and literature
 
-The entropy method is due to Gilmer (2022). Its sharpenings, which this note builds on, are by Sawin, Alweiss–Huang–Sellke, Chase–Lovett, Yu, Cambie, Liu, Jiang (2609.08291) and Costa–Sadhu (2610.02295); the tilted variant is by Jahangiri (2612.17059). The type-class bounds are standard (Cover–Thomas). Weighted forms of the union-closed conjecture appear in the literature; see the Bruhn–Schaudt survey and Poonen's weight criterion. We have not checked whether Corollary 4 or Theorem 1 already appears in print, so **novelty is unverified**.
+The entropy method is due to Gilmer (2022). Its sharpenings, which this note builds on, are by Sawin, Alweiss–Huang–Sellke, Chase–Lovett, Yu, Cambie, Liu, Jiang (2609.08291) and Costa–Sadhu (2610.02295); the tilted variant is by Jahangiri (2612.17059). The type-class bounds are standard (Cover–Thomas). Weighted forms of the union-closed conjecture appear in the literature; see the Bruhn–Schaudt survey and Poonen's weight criterion. Peng (Hexagon 2612.00255v1, Section 9) has priority for Corollary 3 and for the main content of Theorems 1 and 2 and Corollary 4, as described above. **No novelty is claimed for those statements.** The increasing-weight version is credited there to T. Gowers, *FUNC4 – further variants* (weblog, 22 February 2016), which we have not consulted. Lower bounds quoted above: Yang–Zhang (Hexagon 2612.01413v1), Long (2612.01607v1), Qian (2612.02008v1), Dumitru (2612.04815v2).

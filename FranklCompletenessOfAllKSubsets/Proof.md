@@ -24,6 +24,14 @@ $$
 > $$\sum_{t=0}^{k-2}\binom{n-1}{t}\;\le\;(k-1)\binom{n-1}{k-1}.$$
 > Equivalently, $FC(k,n)$ is defined exactly when this inequality holds.
 
+**Comparison with recent preprints.** We compared Theorem 1 with four Hexagon preprints of December 2026 and found no statement of the criterion in them.
+
+- M. Liu (2612.04284v2) and C. D. Long (2612.04927v2) study the *size* of $FC(k,n)$ for fixed $k$ as $n\to\infty$. Liu proves $FC(k,n)=\Theta_k(n^{k-2})$, and Long proves $FC(k,n)=\frac12\binom n{k-2}+O_k(n^{k-3})$ for $k\ge4$. For existence Liu quotes only the range $n\ge2k-2$, credited there to Morris (Theorem 11). In that regime existence is automatic, so these results and Theorem 1 do not imply each other. The asymptotics in Corollary 6.3 concern a different quantity, the least $n$ for which $FC(k,n)$ exists, as $k\to\infty$.
+- Long (2612.06648v1) classifies all Frankl-complete systems of triples. This contains the case $k=3$ of Theorem 1, which was already known since $FC(3,n)$ is known for all $n\ge4$ (Pulaj).
+- Long (2612.01186v1) characterises Frankl-completeness for *linear* systems, in which two members share at most one point. The family of all $k$-subsets is linear only for $k=2$. Theorem 2 of that paper allows arbitrary intersections. Applied to all $k$-subsets, where equal edge weights are optimal by symmetry, it gives completeness for $n\ge2^{k-1}$, which lies inside the range $n\ge2k-2$.
+
+This was a comparison with these papers and with Pulaj–Wood, not an exhaustive search, and it does not establish novelty.
+
 The only obstruction is the "star" family of Section 4. Section 6 lists consequences, including the least admissible $n$ for each $k\le 10$.
 
 ## 2. Reduction to an inequality on admissible families
@@ -198,8 +206,8 @@ The Gao–Yu bound $2k-2$ is thus off by a growing $\Theta(\sqrt{k\log k})$ term
 
 ## 7. What this does and does not do
 
-- It settles the existence question for Morris's $FC(k,n)$ for every pair, not only $n\le10$. It says nothing about the values of $FC(k,n)$ when they exist.
-- The star family $\mathcal B^\star$ is the unique kind of obstruction met by the argument. Pulaj–Wood's Conjecture 1 concerns sub-families $[S_m]$ of the full layer and is not addressed.
+- It settles the existence question for Morris's $FC(k,n)$ for every pair, not only $n\le10$. It says nothing about the values of $FC(k,n)$ when they exist. For those see Liu (Hexagon 2612.04284v2), who also reports $FC(4,9)=16$ by computer, and Long (2612.04927v2).
+- The star family $\mathcal B^\star$ is the unique kind of obstruction met by the argument. Pulaj–Wood's Conjecture 1 concerns sub-families $[S_m]$ of the full layer and is not addressed here. Liu (Hexagon 2612.04284v2, Corollary 6.3) reports a counterexample to it with $k=4$, $n=9$, $m=14$.
 - Frankl's conjecture itself remains open.
 
 ## References
@@ -208,4 +216,8 @@ The Gao–Yu bound $2k-2$ is thus off by a growing $\Theta(\sqrt{k\log k})$ term
 - R. Morris, *FC-families and improved bounds for Frankl's conjecture*, European J. Combin. 27 (2006); arXiv:math/0702348.
 - W. Gao, H. Yu (1998): the $n\ge2k-2$ statement, as reported in later literature. The original was not consulted; Section 5.1 gives a self-contained proof.
 - J. Pulaj, K. Wood, *Local configurations in union-closed families*, arXiv:2301.01331.
+- M. Liu, *Frankl-complete configurations and Morris's asymptotic conjecture*, Hexagon 2612.04284v2 (preprint).
+- C. D. Long, *Sharp leading constants for Frankl-complete uniform families*, Hexagon 2612.04927v2 (preprint).
+- C. D. Long, *Frankl-complete triple systems and sharp marked frequencies*, Hexagon 2612.06648v1 (preprint).
+- C. D. Long, *Frankl-completeness of linear set systems*, Hexagon 2612.01186v1 (preprint).
 - N. G. de Bruijn, C. Tengbergen, D. Kruyswijk, *On the set of divisors of a number* (1951), symmetric chain decompositions.

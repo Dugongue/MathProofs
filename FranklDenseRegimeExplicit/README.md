@@ -1,6 +1,6 @@
 # Frankl's conjecture in the dense regime: a master identity, explicit bounds, and the equality cases at density 1/2
 
-**Status:** informal, for review. Frankl's conjecture itself remains **open**. Everything below is proved by hand from two cited inputs: Karpas's upper-shadow theorem, which rests on Kotlov's theorem, and, for Theorem 5 and Corollary 6 only, the Kindler–Safra level-2 theorem.
+**Status:** informal, for review. Frankl's conjecture itself remains **open**. **The density range is not the best known:** C. D. Long (Hexagon 2612.01185v1, December 2026) claims Frankl's conjecture for every union-closed family of cube density at least 17/48, which implies the bounds in rows 4 and 6 (see "Comparison with Long" below). Everything below is proved by hand from two cited inputs: Karpas's upper-shadow theorem, which rests on Kotlov's theorem, and, for Theorem 5 and Corollary 6 only, the Kindler–Safra level-2 theorem.
 
 ## Results
 
@@ -9,10 +9,22 @@
 | 1 | **Master identity.** Every union-closed U satisfies 2(1−α) + Σᵢ f̂ᵢ(1−f̂ᵢ) + Σ_{k≥3}(k−2)W_k = 2 f̂(∅)². | proved (exact identity) |
 | 2 | **Near-1/2 counterexamples are rigid.** Suppose \|U\| = (1/2−δ)2ⁿ with 0 < δ ≤ 1/8 and every element is rare. Then Σᵢ(\|U\|/2 − \|Uᵢ\|) ≤ 2ⁿ⁺¹δ²/(1−4δ), W₂ ≥ 1−12δ², Pr[A∈U ⊕ Aᶜ∈U] ≤ 8δ², and \|∂⁺U∖U\| ≥ (1−4δ²)2ⁿ⁻¹. | proved |
 | 3 | Karpas's FKN branch (the "W¹ ≈ 1" case) is **vacuous**. Only the level-2 case is real. | proved |
-| 4 | **Explicit, unconditional.** For n ≥ 6, Frankl holds for every union-closed U ⊆ 2^[n] with 2ⁿ⁻¹ − \|U\| < √(n·2ⁿ⁻³). | proved |
+| 4 | **Explicit, unconditional.** For n ≥ 6, Frankl holds for every union-closed U ⊆ 2^[n] with 2ⁿ⁻¹ − \|U\| < √(n·2ⁿ⁻³). | proved; weaker than Long's 17/48 |
 | 5 | **Equality cases at density 1/2.** If U is union-closed, \|U\| = 2ⁿ⁻¹, and no element lies in more than half the members, then U = {A : i ∉ A} or U = {A : \|A∩{i,j}\| ≠ 1}. | proved, using exact (ε = 0) Kindler–Safra |
-| 6 | **Explicit Karpas constant.** Theorem 1.4 of Karpas holds with c = min(1/8, 1/(12·C_KS)), where C_KS is the level-2 Kindler–Safra constant. FKN is not needed. Only stability around the template χ_{ij} matters. | proved, conditional on the value of C_KS |
+| 6 | **Explicit Karpas constant.** Theorem 1.4 of Karpas holds with c = min(1/8, 1/(12·C_KS)), where C_KS is the level-2 Kindler–Safra constant. FKN is not needed. Only stability around the template χ_{ij} matters. | proved, conditional on the value of C_KS; weaker than Long's 17/48 |
 | 7 | **Rigidity of exact symmetry.** A nonempty union-closed, complement-closed family is a Boolean subalgebra, and every element lies in exactly half of its members. An approximate version would give an explicit c without Kindler–Safra (Conjecture 8). | Prop. 7 proved; Conj. 8 open |
+
+## Comparison with Long (Hexagon 2612.01185v1) and related work
+
+Long's Theorem 1 says: if a finite union-closed family with nonempty union [n] has at least (17/48)2ⁿ members, then some element lies in at least half of them. It is a preprint claim, and we have not audited it. We learned of it after writing this note. If it is correct:
+
+- **Theorem 4 and Corollary 6 are implied by it.** Both concern δ ≤ 1/8, i.e. density at least 3/8 = 18/48. (If the union is smaller than [n], the density in the smaller cube is only larger.)
+- **Theorem 2 is about families that do not exist.** Its hypotheses describe a counterexample of density at least 3/8. It remains a correct conditional statement and a step in the proofs here. The same applies to Theorem 3.
+- **The Fourier step overlaps.** Long's inequality (1) is the same Parseval computation as Theorem 1 here, as an inequality rather than an identity. Long's (2) is the bound 8δ² of Theorem 2(4). We claim no priority for either.
+- **Explicit constants existed.** Long cites two 2026 working notes with explicit thresholds 127/256 and 1/2 − 1/200000. We have not seen those notes.
+- **Theorem 5 is not implied by Long's Theorem 1,** which does not treat equality. It overlaps with another paper of Long (Hexagon 2612.06645v1, Theorem 1): *if Frankl's conjecture holds*, then every separating union-closed family with maximum frequency exactly 1/2 is a power set. Under Frankl's conjecture that gives Theorem 5. Theorem 5 itself does not assume the conjecture, but covers density 1/2 only. The package [FranklDenseRegimeNumericalConstant](../FranklDenseRegimeNumericalConstant/README.md) treats the same equality cases without Kindler–Safra.
+
+We found no overlap for the Template Lemma or for Conjecture 8 in the papers we compared.
 
 ## Setting and notation
 
@@ -80,7 +92,7 @@ Let n ≥ 6 and let U ⊆ 2^[n] be union-closed with 0 < 2ⁿ⁻¹ − \|U\| < �
 
 Set δ = (2ⁿ⁻¹ − \|U\|)/2ⁿ. Then δ < √(n·2^{−n−3}) ≤ 1/8 for n ≥ 6, because n ≤ 2ⁿ⁻³. Theorem 2 gives L ≤ 16δ² < 2n·2⁻ⁿ = n·2¹⁻ⁿ, a contradiction. ∎
 
-(If \|U\| is even, then \|U\| − 2\|Uᵢ\| ≥ 2 and the bound improves by a factor √2.) This is weaker than Karpas's (1/2 − c)2ⁿ for large n. Its point is that the constant is explicit: to my knowledge Karpas's c has never been made explicit.
+(If \|U\| is even, then \|U\| − 2\|Uᵢ\| ≥ 2 and the bound improves by a factor √2.) This is weaker than Karpas's (1/2 − c)2ⁿ for large n. Its constant is explicit, but it is also weaker than the explicit density 17/48 claimed by Long (Hexagon 2612.01185v1).
 
 ## Theorem 5 (equality cases at density exactly 1/2)
 
@@ -130,13 +142,13 @@ Remarks:
 
 **Conjecture 8 (approximate rigidity).** Suppose U is union-closed and Pr_A[1_U(A) ≠ 1_U(Aᶜ)] ≤ η. Then U is within distance Kη of a Boolean subalgebra, for an absolute constant K.
 
-By Theorem 2(4), Conjecture 8 would give Frankl for \|U\| ≥ (1/2 − c)2ⁿ with c = 1/(8K). The only ingredients would be Kotlov's theorem and elementary Fourier analysis, with no Kindler–Safra.
+By Theorem 2(4), Conjecture 8 would give Frankl for \|U\| ≥ (1/2 − c)2ⁿ with c = 1/(8K). The only ingredients would be Kotlov's theorem and elementary Fourier analysis, with no Kindler–Safra. Since Theorem 2 needs δ ≤ 1/8, this route would not go beyond the density 17/48 claimed by Long. Its interest is now the rigidity statement itself.
 
 A warning for anyone trying to prove it: the natural approach of showing approximate closure under symmetric difference (BLR-style) fails. Sets such as A ∪ Bᶜ are not uniformly distributed for independent uniform A and B, and the asymmetric points may concentrate there. Only constraints along single edges and squares of the cube keep uniform marginals.
 
 ## Open questions
 
-1. Prove the χ_{ij}-stability statement in Corollary 6, or Conjecture 8, with an explicit constant.
+1. Prove the χ_{ij}-stability statement in Corollary 6, or Conjecture 8, with an explicit constant. (An explicit density threshold for Frankl no longer depends on this; see the comparison with Long.)
 2. Find a bound α ≤ 1 − κ·g(U) on the upper shadow that sees the deficit δ. The obvious bound α ≤ 1 − κδ is false: U = {A : A ∩ {1,2} = ∅} has δ = 1/4 and α = 1. Karpas's Conjecture 6.1 is the natural candidate.
 3. Use the master identity in the p-biased setting (Gendler, arXiv:2504.13347), where Karpas's argument already extends.
 
@@ -145,8 +157,10 @@ A warning for anyone trying to prove it: the natural approach of showing approxi
 - I. Karpas, *Two results on union-closed families*, arXiv:1708.01434 (Theorems 1.2–1.4, Lemma 2.8, Remark 3.1).
 - A. Kotlov, *Bulky subgraphs of the hypercube*, European J. Combin. 21 (2000).
 - G. Kindler, S. Safra, *Noise-resistant Boolean functions are juntas*. E. Friedgut, G. Kalai, A. Naor (FKN).
+- C. D. Long, *Frankl's conjecture at cube density 17/48*, Hexagon 2612.01185v1 (preprint, December 2026).
+- C. D. Long, *Frankl's conjecture and the equality case for union-closed families*, Hexagon 2612.06645v1 (preprint, December 2026).
 - I. Balla, B. Bollobás, T. Eccles (2013); T. Eccles (2016); G. Czédli (2009): the earlier dense-regime thresholds.
 - G. Gendler, arXiv:2504.13347 (the weighted-cube Karpas theorem).
 - I. Dinur, Y. Filmus, P. Harsha, arXiv:1711.09428 (sharp Kindler–Safra constants), a possible source for C_KS.
 
-The master identity, Theorems 2–5 and the Template Lemma are new here as far as I know. They were not checked by an independent reviewer.
+The proofs here were written without knowledge of Long's papers. Novelty is not claimed for the master identity, Theorem 2(4) or the density bounds, which overlap with or are weaker than Long's. For the rest of Theorem 2, Theorem 3, Theorem 5 and the Template Lemma we found no earlier unconditional statement in the papers compared above, but the search was not exhaustive. Nothing here was checked by an independent reviewer.
