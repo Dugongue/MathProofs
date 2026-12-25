@@ -14135,3 +14135,12 @@ For Erdős Problem #475 we prove, with explicit thresholds and complete hand pro
 
 For tensors over a finite field built from a permutation and an invariant digraph, we compute the zero count over every extension field, the geometric rank $2n-\alpha(G)$ and the analytic-rank oscillation pattern $\alpha(G)-\alpha_{\varphi^m}(G)$. This realises every admissible pattern in small formats, and a new inequality $2\alpha(G)-\alpha_\psi(G)\le n$ shows that the oscillation amplitude in this family never exceeds one third of the geometric rank, sharply. Minimal formats and exact finite-field versions remain open. These are mathematical proofs in prose.
 <!-- graph-gated-etale-tensors-and-the-oscillation-amplitude-barrier:end -->
+
+
+<!-- hamiltonicity-signed-count-wilson-congruence:start -->
+### The signed count of Hamiltonian graphs and Wilson's theorem
+
+[Overview](HamiltonicitySignedCountWilsonCongruence/README.md) · [Proof](HamiltonicitySignedCountWilsonCongruence/Proof.md)
+
+We prove that the signed count $\sum(-1)^{e(G)}$ over labelled Hamiltonian graphs on $n$ vertices is congruent to $-(n-2)!$ modulo every odd prime $p$ with $n/2<p\le n$, so by Wilson's theorem it is $-1$ modulo $p$ when $n=p$ and $+1$ when $n=p+1$; we also give a short self-contained proof of the known value $-(n-2)!$ for 2-connected graphs. Consequently the signed count of 2-connected non-Hamiltonian graphs is divisible by every odd prime in $(n/2,n]$; its exact value for general $n$, and divisibility by smaller primes, remain open. These are mathematical proofs in prose.
+<!-- hamiltonicity-signed-count-wilson-congruence:end -->
