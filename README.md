@@ -14579,3 +14579,10 @@ Two items from Paper 1's open-problem list in jet-complexity/ai-complexity-notes
 
 [Mathematical proof](FranklSparseSeparatingFamilies/Proof.md) · Frankl's union-closed sets conjecture is open. Proved here: if c is the best universal frequency constant, a separating union-closed family of m sets on n points has an element in at least cm + (1-c)n - O(m/√log m) members. So the conjecture holds for large separating families with m ≤ Cn for every C < 2(1-c)/(1-2c), in particular for every C < 3+√5, where only about 2n was known; this is the converse of a theorem of Hu, with matching constants. For all sizes it holds when m ≤ (10/3)n. Hand proofs, not independently audited.
 <!-- frankl-sparse-separating-families:end -->
+
+
+<!-- jetcomplexity-squareroot-barrier-20261225:start -->
+### [JetComplexity_SquareRootBalancingBarrier_20261225](JetComplexity_SquareRootBalancingBarrier_20261225/README.md)
+
+Where the square root in jet-complexity/ai-complexity-notes paper 04 comes from: for every parametrisation of its two-length template (any even length, chain parameter, threshold, odd length, any number of chain parameters) the certified depth ratio is at most 1+sqrt(23 alpha q b / log N_odd), so the sqrt(R) loss holds exactly when the odd length is 2^{Omega(b)}; conversely, under an unproved hypothesis that the Chen chain has length 2^{O(b/q)}, a reparametrised language in NTIME[2^{N^{R/Psi}}] is average-case hard for depth c R log N (linear in R), giving NTIME[2^N] hardness against N^{cF}-leaf formulas. Also confirms the paper's theorem numbering. Status: barrier proved (meta-statement), main improvement conditional; not independently audited.
+<!-- jetcomplexity-squareroot-barrier-20261225:end -->
