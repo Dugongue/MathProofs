@@ -13883,3 +13883,12 @@ A fixed finite graph forces arithmetic in every maximum code. A first-order coun
 
 We prove that a centrally symmetric finite set in $\mathbb{R}^k$, $k \ge 3$, with one point moved is never all-even, and that an all-even set with $n$ points in $\mathbb{R}^3$ would yield all-even $n$-point sets in $\mathbb{F}_p^3$ for infinitely many primes $p$, via the difference matroid. Whether any finite all-even set exists in $\mathbb{R}^3$ remains open. These are mathematical proofs in prose.
 <!-- all-even-sets-one-moved-point-and-finite-field-transfer:end -->
+
+
+<!-- alternating-matrix-spaces-rigid-as-field-grows-from-fourteen-variables:start -->
+### Random alternating matrix spaces in at least fourteen variables are rigid with probability tending to one as the field grows
+
+[Overview](AlternatingMatrixSpacesRigidAsFieldGrowsFromFourteenVariables/README.md) · [Proof of the rigidity theorem](AlternatingMatrixSpacesRigidAsFieldGrowsFromFourteenVariables/Proof.md)
+
+For $n\ge14$ and $3\le m\le\binom n2-3$, a uniformly random $m$-dimensional space of $n\times n$ alternating matrices over $\mathbb F_q$ has only scalar congruence automorphisms with probability $1-O_{n,m}(1/q)$, uniformly in $q$; the proof is a generic-stabiliser argument combined with explicit dimension estimates for prime-order elements of $PGL_n$ in every characteristic. The cases $7\le n\le13$ and $n=6$, $4\le m\le11$ (for $n=6$, $m=3$ the statement fails for $q\ge3$), and rigidity with positive probability over small fields, remain open. These are mathematical proofs in prose.
+<!-- alternating-matrix-spaces-rigid-as-field-grows-from-fourteen-variables:end -->
