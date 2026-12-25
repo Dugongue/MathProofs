@@ -13838,3 +13838,12 @@ If G → H is a regular covering of finite connected graphs with deck group Γ, 
 
 When a coupon collection is completed, let U_r be the number of types drawn at most r times. For every r ≥ 1 and every probability vector p, U_r under p is stochastically dominated by U_r under equal probabilities, with strict tail inequalities for 2 ≤ k ≤ n unless p is uniform. For r = 1 the whole history of singleton counts is dominated in the multivariate stochastic order. This settles the comparison with uniform in an open problem of Long (arXiv:2606.31391, Remark 5.6). The order between two nonuniform points on a ray from uniform remains open. Informal proof with exact checks.
 <!-- coupon-collector-siblings-largest-at-uniform:end -->
+
+
+<!-- graph-memory-recodings:start -->
+### Graph capacity and reversible changes of a maximizing source
+
+[Overview](GraphMemory/Overview.md) · [One fixed maximizer](GraphMemory/Orbit.md) · [One edge](GraphMemory/Edge.md) · [Pointer tails](GraphMemory/Tails.md) · [Cut information](GraphMemory/Coding.md) · [Leaf frequencies](GraphMemory/Processes.md) · [One-letter recovery](GraphMemory/Transfer.md) · [Bounded windows](GraphMemory/Windows.md)
+
+On one connected graph with no finite-state maximizer, reversible finite-window changes of one computable stationary maximizer realize all upper semicomputable losses in the unit interval after explicit rational rescaling. Preservation of optimality is Π₂⁰-complete. The ordinary capacity of this graph is computable.
+<!-- graph-memory-recodings:end -->
