@@ -122,3 +122,5 @@ Choosing `t` up to `cεF(N)·log N/8` then keeps the length within budget and ra
 ## Credits
 
 The underlying lower bound is from the AI-generated manuscripts in [jet-complexity/ai-complexity-notes](https://github.com/jet-complexity/ai-complexity-notes). The generator follows the Nisan–Wigderson construction with Reed–Solomon designs, and Remark 4 uses Barrington's theorem.
+
+Authored by AI; not verified by humans.

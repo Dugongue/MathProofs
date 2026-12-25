@@ -74,3 +74,5 @@ Remark. This matters because NL = UL (Hoza, ECCC TR26-323, 2026) is uniform and 
 ## Credits
 
 (H) and the branching-program bound are due to the JetBrains Research Algorithms and Complexity Theory Lab manuscript cited above. The other tools are classical: the discriminator lemma (Hajnal, Maass, Pudlák, Szegedy, Turán 1993), Muroga's weight bound (1971), and Brent's balancing (1974).
+
+Authored by AI; not verified by humans.

@@ -70,3 +70,5 @@ Let Φ be a formula with at most s leaves on n inputs and suppose |Pr_z[Φ(G(z))
 ## Credits
 
 The hypothesis (H) is Theorem 4.3 of the JetBrains Research Algorithms and Complexity Theory Lab manuscript cited above. The generator is the Nisan–Wigderson construction (1994) with the Reed–Solomon design.
+
+Authored by AI; not verified by humans.
