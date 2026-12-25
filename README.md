@@ -14243,3 +14243,12 @@ We prove that a graded Artinian algebra whose ideal has minimal generators in on
 
 We prove that for every prime power $q\ge3$ no $3$-dimensional (and no $12$-dimensional) space of $6\times6$ alternating matrices over $\mathbb F_q$ is rigid, because a general such net has an isotropic decomposition and hence a $2$-dimensional torus in its stabiliser, which has non-scalar rational points once $q\ge3$; we also give the counting criterion excluding all smaller cases below the dimension threshold. The case $q=2$ remains open, as does $(n,m)=(5,5)$ (the cases $(5,4)$ and $(5,6)$ with $q\ge3$ are settled in a separate entry on five variables). These are mathematical proofs in prose.
 <!-- nets-of-alternating-forms-in-six-variables-are-never-rigid:end -->
+
+
+<!-- oscillating-analytic-rank-in-every-order-needs-all-sides-four:start -->
+### Oscillating analytic rank in every order needs all sides at least four
+
+[Overview](OscillatingAnalyticRankInEveryOrderNeedsAllSidesFour/README.md) · [Proof](OscillatingAnalyticRankInEveryOrderNeedsAllSidesFour/Proof.md)
+
+We prove that a tensor of any order whose analytic rank over $\mathbb F_{q^m}$ fails to converge as $m\to\infty$ must have geometric rank at least $3$ and all sides at least $4$, and we construct for every $q$ and every order an oscillating tensor with all sides equal to $4$, whose analytic rank has limit points exactly $3$ and $4$. Whether every oscillating tensor of this minimal format has these two limit points remains open. These are mathematical proofs in prose.
+<!-- oscillating-analytic-rank-in-every-order-needs-all-sides-four:end -->
