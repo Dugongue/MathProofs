@@ -57,13 +57,11 @@ Let 𝒞_α be the class of circuits with n inputs, constant fan-in, poly(n) gat
 **Theorem E′.** Assume [EFC, Thm "Logarithmic gate treewidth"(ii)]. Then for every α < 1 and C₁, NEXP ⊄ 𝒞_α(C₁).
 
 **Two tools.**
-- *[JMV] local reduction.* For L ∈ NTIME[T] with T ≥ 2^N, every input x of length N maps to a 3-CNF φ_x with these properties:
-  - φ_x is satisfiable iff x ∈ L;
-  - |φ_x| = T·log^{O(1)} T;
-  - there is a circuit Cl_x, explicit given x, mapping a clause index i ∈ {0,1}^{ℓ′} to the i-th clause (three variable indices and three signs), where ℓ′ = log T + O(log log T);
-  - each output bit of Cl_x depends on O(1) bits of i.
+- *[JMV] local reduction ([JMV] Theorem 1, checked against arXiv 1311.3171v3).* Let M run in time T ≥ n on inputs (x, y) with |x| = n. Given x, one can output in time poly(n, log T) a circuit D_x : {0,1}^ℓ → {0,1}^{3v+3}. D_x maps an index to a clause (three v-bit variable indices and three signs) of a 3-CNF φ_x, and:
+  - φ_x is satisfiable iff some y ∈ {0,1}^T has M(x, y) = 1;
+  - for any r ≤ n, one can take ℓ = max(log T, n/r) + O(log n) + O(log log T), and then each output bit of D_x is a decision tree of depth O(log r) in the index.
 
-  We use only this "each output bit is an O(1)-junta of i" form, which is the one stated in [JMV]'s abstract.
+  So x is hardwired into D_x. The authors note that depth O(log r) is needed only to index the bits of x. For T = 2^N N² we take r = 1, which gives ℓ′ := ℓ = N + O(log N) and decision trees of depth O(1). So each output bit of D_x is an O(1)-junta of the index i, D_x is built in poly(N) time, and v ≤ ℓ′. The three-copies check below is the pattern of [JMV] Section 6, which carries it out for E^NP and ACC.
 - *Pendant gluing.* Two operations do not increase treewidth beyond max(tw, 1): attaching a new vertex by one edge, and joining disjoint graphs by a new vertex adjacent to one vertex of each.
 
 **Proof.** Suppose NEXP ⊆ 𝒞_α(C₁).
@@ -140,7 +138,7 @@ Width-5 BPs of polynomial length compute NC¹ (Barrington), so Theorem F(i) impl
 ## Open questions
 
 1. Can the [EFC] treewidth counter be extended to treewidth ℓ^{δ} and size 2^{ℓ^{δ}}? That would recover an NQP version.
-2. Can Theorem F(ii) reach nondeterministic BPs? The violated-clause test needs the negation of a witness BP. Nondeterministic BPs are not known to be closed under negation at small width.
+2. Can Theorem F(ii) reach nondeterministic BPs? The violated-clause test needs the negation of a witness BP. Nondeterministic BPs are not known to be closed under negation at small width. *Answered (conditionally on [EFC]) by Theorem G of JetComplexity_MonotoneDirectRoute_20261225, which avoids negation with a second, complementary witness.*
 3. Does Theorem E′ hold for treewidth (1 − o(1)) log n, or for treewidth log n?
 
 ## Credits
