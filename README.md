@@ -14642,3 +14642,9 @@ Frankl's union-closed sets conjecture (open). Proved: the conjecture is equivale
 
 Frankl's union-closed sets conjecture for families of bounded breadth (the conjecture itself is open). Proved by hand: a union-closed family of m sets with breadth (VC-dimension) at most d has an element of frequency greater than 1/2 - 11d/ln ln m, and more and more distinct elements of frequency above 1/2 - ζ as m grows. In general, if all frequencies are at most 1/2 - ζ, the family has more than (3+√5)ζ·log₂ m elements with pairwise far incidence columns. For each d the optimal breadth-d constant is 1/2 or is attained by a family of bounded size. Examples for odd d ≥ 3 have unbounded size and largest frequency tending to (3d+1)/(4d). Status: written proof, not independently audited.
 <!-- frankl-bounded-breadth-asymptotic-20261225:end -->
+
+
+<!-- JetComplexity_MonotoneDirectRoute_20261225:start -->
+### [JetComplexity_MonotoneDirectRoute_20261225](JetComplexity_MonotoneDirectRoute_20261225/README.md)
+Crossover of jet-complexity/ai-complexity-notes Paper 2 (exact counting) with the Jahanjou–Miles–Viola local reduction, IKW and Žák. A complementary-witness lemma removes the need for negation in the algorithm-to-lower-bound route. Conditional on Paper 2, it gives: NEXP ⊄ poly-length nondeterministic branching programs of width n^{1/2−ε}; NEXP ⊄ F_p-weighted branching programs of width n^{1/2−ε} for every prime p; NEXP ⊄ poly-size threshold/MOD/symmetric circuits of depth o(log log n / log log log n). Also quotes the exact JMV Theorem 1. Informal, unaudited.
+<!-- JetComplexity_MonotoneDirectRoute_20261225:end -->
