@@ -14494,3 +14494,16 @@ Frankl's union-closed sets conjecture (open). Proved: the conjecture is equivale
 
 [Mathematical proof](FormulaPRGFromENPCorrelation/README.md) · Conditional on Theorem 4.3 of the JetBrains Research manuscript on superpolynomial E^NP formula lower bounds ([ai-complexity-notes, Paper 1](https://github.com/jet-complexity/ai-complexity-notes/tree/main/papers/01-formula-branching-program-lower-bounds), AI-generated, unverified). A Nisan–Wigderson generator with a Reed–Solomon design gives seed (sn)^{o(1)}, fooling size-s formulas on n inputs to error (sn)^{-ω(1)}, computable with an NP oracle. Consequently, CAPP for formulas is solvable deterministically with an NP oracle in time 2^{s^{o(1)}}. Written proof, not independently audited.
 <!-- formula-prg-enp-20261225:end -->
+
+
+<!-- enp-formula-closure-20261225:start -->
+### Thresholds of formulas, Z- and F_q-arithmetic formulas, and unambiguous programs against the E^NP correlation bound
+
+[Mathematical proof](ENPFormulaBoundClosureCorollaries/README.md) · Conditional on Theorem 4.3 of the JetBrains Research manuscript on superpolynomial E^NP formula lower bounds ([ai-complexity-notes, Paper 1](https://github.com/jet-complexity/ai-complexity-notes/tree/main/papers/01-formula-branching-program-lower-bounds), AI-generated, unverified). Results:
+- Majority and integer-weight thresholds of fewer than 2^{N^{1-o(1)}} superpolynomial formulas fail, by the discriminator lemma.
+- Integer-constant arithmetic formulas with N^{F(N)/12} leaves fail, by reduction mod 2. So an E^NP-explicit integer multilinear polynomial has superpolynomial Z-formula size.
+- The same holds over every fixed F_q, by Brent balancing.
+- The parity-program bound covers unambiguous branching programs.
+
+Written proof, not independently audited.
+<!-- enp-formula-closure-20261225:end -->
