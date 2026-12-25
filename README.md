@@ -14552,3 +14552,10 @@ Crossovers of the log-treewidth #SAT theorem of the AI-generated manuscript jet-
 
 Written proof, not independently audited.
 <!-- jetcomplexity-bpgenerator-20261225:end -->
+
+
+<!-- jetcomplexity-twolengthdepthceiling-20261225:start -->
+### [JetComplexity_TwoLengthDepthCeiling_20261225](JetComplexity_TwoLengthDepthCeiling_20261225/README.md)
+
+Upper-bound analysis of the two-length NTIME language of the AI-generated manuscript jet-complexity/ai-complexity-notes paper 04 (Hexagon 2612.07902): on every hard length its slice has binary depth Theta(sqrt(R) log N) and formula exponent Theta(sqrt(R)), so the square-root loss against the E^NP depth F log N is intrinsic to the language; wide-gate level complexity Theta(Psi) at native fan-in on odd hard lengths; confirms the threshold-transfer package's depth (loglog N)^{1/2-o(1)} is exactly the slice depth. Status: informal, conditional on the unverified source theorems.
+<!-- jetcomplexity-twolengthdepthceiling-20261225:end -->
