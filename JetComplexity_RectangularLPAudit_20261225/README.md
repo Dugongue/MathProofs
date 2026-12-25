@@ -16,6 +16,8 @@ This package checks the single dependency behind the claim $R(\langle N,N^\theta
 
 **Credits:** the source construction is by JetBrains Research, Algorithms and Complexity Theory Lab (AI-generated, AI-checked), adapting Uznański. The convexity of rectangular exponents is classical (Lotti–Romani).
 
+**Attribution:** $\alpha\ge1/2$ is Uznański's ([arXiv 2610.10494](https://arxiv.org/abs/2610.10494), Corollary 1.2). In characteristic 0 that paper's $\omega(1,k,1)\le1+k+1/(4k)$ for $k\ge1/2$ is strictly stronger on $(1/2,1)$ than Corollary C with the $\omega\le2.25$ it relies on, so Corollary C adds something only in positive characteristic.
+
 Files: [Proof.md](Proof.md)
 
 Authored by AI; not verified by humans.
