@@ -14586,3 +14586,10 @@ Two items from Paper 1's open-problem list in jet-complexity/ai-complexity-notes
 
 Where the square root in jet-complexity/ai-complexity-notes paper 04 comes from: for every parametrisation of its two-length template (any even length, chain parameter, threshold, odd length, any number of chain parameters) the certified depth ratio is at most 1+sqrt(23 alpha q b / log N_odd), so the sqrt(R) loss holds exactly when the odd length is 2^{Omega(b)}; conversely, under an unproved hypothesis that the Chen chain has length 2^{O(b/q)}, a reparametrised language in NTIME[2^{N^{R/Psi}}] is average-case hard for depth c R log N (linear in R), giving NTIME[2^N] hardness against N^{cF}-leaf formulas. Also confirms the paper's theorem numbering. Status: barrier proved (meta-statement), main improvement conditional; not independently audited.
 <!-- jetcomplexity-squareroot-barrier-20261225:end -->
+
+
+<!-- jetcomplexity-mwaudit-20261225:start -->
+### [JetComplexity_MurrayWilliamsTransferAudit_20261225](JetComplexity_MurrayWilliamsTransferAudit_20261225/README.md)
+
+Audit of the Murray-Williams transfer applied to the log-treewidth #SAT theorem of the AI-generated manuscript jet-complexity/ai-complexity-notes paper 02 (Hexagon 2612.07895). The exact Murray-Williams hypotheses (typical class; GAP-UNSAT at size 2^{eps n} or 2^{n^eps}) are checked, and the earlier NQP consequence is withdrawn (three gaps). Replacement, conditional on paper 02: NEXP is not in poly-size circuits of gate treewidth alpha log n for any alpha<1, nor in poly-length deterministic BPs of width n^{1-eps} or parity BPs of width n^{1/2-eps} (Jahanjou-Miles-Viola local reductions + IKW + Williams). Status: informal, for review.
+<!-- jetcomplexity-mwaudit-20261225:end -->
