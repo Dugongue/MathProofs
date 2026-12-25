@@ -13874,3 +13874,12 @@ Exact comparison in every product context, joint spectral realization of convex 
 
 A fixed finite graph forces arithmetic in every maximum code. A first-order count has halting-degree growth even when exponentially many words may be missing. Separate results characterize finite expression replacement and local preservation of optimized prices. The question for ordinary Shannon capacity of a single finite graph remains open.
 <!-- capacity-compression-codes:end -->
+
+
+<!-- all-even-sets-one-moved-point-and-finite-field-transfer:start -->
+### All-even sets: symmetric sets with one point moved, and transfer to finite fields
+
+[Overview](AllEvenSetsOneMovedPointAndFiniteFieldTransfer/README.md) · [Proofs](AllEvenSetsOneMovedPointAndFiniteFieldTransfer/Proof.md)
+
+We prove that a centrally symmetric finite set in $\mathbb{R}^k$, $k \ge 3$, with one point moved is never all-even, and that an all-even set with $n$ points in $\mathbb{R}^3$ would yield all-even $n$-point sets in $\mathbb{F}_p^3$ for infinitely many primes $p$, via the difference matroid. Whether any finite all-even set exists in $\mathbb{R}^3$ remains open. These are mathematical proofs in prose.
+<!-- all-even-sets-one-moved-point-and-finite-field-transfer:end -->
