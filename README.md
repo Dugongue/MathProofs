@@ -14063,3 +14063,12 @@ We prove that a connected graph in which every vertex has at most $d_2+1$ vertic
 
 For every $n\ge3$, every monotone graph property lying between Hamiltonicity and 1-toughness is evasive: any adjacency-query algorithm deciding it must, on some input, ask about all $\binom n2$ pairs; in particular 1-toughness and Hamiltonicity are evasive at every order. The proof combines the Kahn–Saks–Sturtevant fixed-point method with a two-block translation action, for which every invariant graph is either Hamiltonian or not 1-tough, and an elementary sieve lemma with explicit constants; whether the interval can be extended down to 2-connectivity remains open. These are mathematical proofs in prose.
 <!-- every-property-between-hamiltonicity-and-one-toughness-is-evasive:end -->
+
+
+<!-- exact-hilbert-distortion-of-permutohedral-and-root-lattice-tori:start -->
+### Exact Hilbert distortion of the permutohedral tori and of root lattice tori
+
+[Overview](ExactHilbertDistortionOfPermutohedralAndRootLatticeTori/README.md) · [Fourier method](ExactHilbertDistortionOfPermutohedralAndRootLatticeTori/FourierMethod.md) · [Circle inequality](ExactHilbertDistortionOfPermutohedralAndRootLatticeTori/CircleInequality.md) · [Permutohedral tori](ExactHilbertDistortionOfPermutohedralAndRootLatticeTori/PermutohedralTori.md) · [Root lattice tori](ExactHilbertDistortionOfPermutohedralAndRootLatticeTori/RootLatticeTori.md)
+
+We prove a sharp inequality between the intrinsic variance and the mean resultant length of N points on a circle, and deduce the exact Hilbert distortion of the tori of the dual root lattices A_n^* in every dimension, confirming that uniform weights on the roots are optimal; we also show that the tori of the root lattices A_n have unbounded distortion, that the face-centred cubic torus has distortion pi over the square root of 3, and that the natural lower bound for D_n is exact for n = 3, 4 and fails for n at least 256. The exact distortion of the A_n tori, of D_n for intermediate n, and of E_6 and E_7 remains open. These are mathematical proofs in prose.
+<!-- exact-hilbert-distortion-of-permutohedral-and-root-lattice-tori:end -->
