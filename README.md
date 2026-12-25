@@ -13964,3 +13964,12 @@ From the finite-blocker characterisation of non-universality we prove that measu
 
 We prove in ZFC that the least number of slow sequences that one set of positive measure cannot avoid simultaneously is exactly the dominating number when copies may have arbitrarily small distortion, that for exact affine copies it lies between max(d, cov(N)) and cof(N), and that for exact dilates at a prescribed density-one centre it equals cof(N); a key tool is one random compact set that almost surely avoids each sequence with liminf a(n+1)/a(n) > 0. The exact value for affine copies remains open. These are mathematical proofs in prose.
 <!-- cardinal-thresholds-for-avoiding-slow-sequences:end -->
+
+
+<!-- clique-separators-and-signed-counts-of-one-tough-graphs:start -->
+### Clique separators and signed counts of 1-tough graphs
+
+[Overview](CliqueSeparatorsAndSignedCountsOfOneToughGraphs/README.md) · [Proof](CliqueSeparatorsAndSignedCountsOfOneToughGraphs/Proof.md)
+
+The signed count (by parity of the number of edges) of 2-connected spanning subgraphs vanishes for every graph with a clique separator; this reduces the signed count of 2-connected graphs that are not 1-tough to a sum over "atoms", which are shown to have at least nine vertices, so the 1-tough graphs on $n$ vertices have signed count $-(n-2)!$ for $3\le n\le8$, separately for each scattering number and each toughness value below $1$. A related count $I(m)$ of 1-tough graphs with a prescribed degree-two vertex satisfies $I(1)=I(2)=1$ and $I(p)\equiv-1 \pmod p$ for primes $p$; whether the 1-tough count equals $-(n-2)!$ for all $n$, and whether $I(m)=(m-1)!$, remain open. These are mathematical proofs in prose.
+<!-- clique-separators-and-signed-counts-of-one-tough-graphs:end -->
