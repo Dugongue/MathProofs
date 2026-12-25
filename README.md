@@ -14430,3 +14430,10 @@ For every odd prime $p$, every graph of minimum degree at least $p+2$ with integ
 
 For a family containing the empty set, k members with private elements imply a frequent element when the family has at most 3 times 2^(k - 1) rows (k at least 2). Disjoint members give the sharp entropy law in this range. Further proofs cover increasing activation patterns on arbitrary finite blocks satisfying the law, serial activation, and order ideals. These results do not settle the general conjecture.
 <!-- union-entropy-blocks:end -->
+
+
+<!-- entropy-intervals-transport:start -->
+### [Sharp entropy intervals and simultaneous activation](EntropyExtensions/README.md)
+
+For every finite union-closed family of size m, the sharp entropy bound holds up to a universal positive constant divided by the square root of log base two of m, and in intervals around the exact k-fold frequencies. Additional proofs cover disjoint members generating at least half the rows after including the empty set, and arbitrary overlapping increasing activation rules on qualifying blocks. The unrestricted conjecture remains open.
+<!-- entropy-intervals-transport:end -->
