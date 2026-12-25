@@ -14081,3 +14081,12 @@ We prove a sharp inequality between the intrinsic variance and the mean resultan
 
 For a uniformly random $m$-dimensional space of alternating $n\times n$ matrices over $\mathbb F_q$ with fixed $m\ge3$, the probability of a non-scalar automorphism is determined up to a factor $1+O(q^{-(m-2)n+m^2+5m+8})$; it equals the probability of a near-radical vector, whose transvections fix the space, and not that of the diagonal-type event suggested in the literature. Also proved: the second-order term of the enumeration of congruence classes, the typical automorphism group of a non-rigid space, and the $p$-group consequence; the range $(n-5)/4<m\le N/2$ and small $n$ remain open. These are mathematical proofs in prose.
 <!-- exact-non-rigidity-probability-of-random-alternating-spaces:end -->
+
+
+<!-- existential-theory-of-naturals-with-product-order-and-constants-is-decidable:start -->
+### The existential theory of $(\mathbb{N},\cdot,\le)$ with all constants is decidable
+
+[Overview](ExistentialTheoryOfNaturalsWithProductOrderAndConstantsIsDecidable/README.md) · [Proofs](ExistentialTheoryOfNaturalsWithProductOrderAndConstantsIsDecidable/Proof.md) · [Boolean-natural semiring](ExistentialTheoryOfNaturalsWithProductOrderAndConstantsIsDecidable/BooleanNaturalSemiring.md)
+
+Existential sentences about the natural numbers in multiplication, order and max, with every number named, are decidable; in particular polynomial systems over the max-times semiring with arbitrary constants are decidable, and the problem is NP-hard. For the semiring of finite sets of naturals under union and Minkowski sum we prove NP-hardness and decide the fragment without products of unknowns, which cannot define singletons; the full question for that semiring remains open. These are mathematical proofs in prose.
+<!-- existential-theory-of-naturals-with-product-order-and-constants-is-decidable:end -->
