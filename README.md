@@ -14531,7 +14531,7 @@ Frankl's union-closed sets conjecture (open). Proved for families that are dense
 <!-- frankl-dense-regime-numerical-constant:start -->
 ## [FranklDenseRegimeNumericalConstant](FranklDenseRegimeNumericalConstant/README.md)
 
-Frankl's union-closed sets conjecture for dense families (the general conjecture is open). Proved by hand: every union-closed U ⊆ 2^[n] with |U| ≥ (1/2 − 1/13)·2^n has an element in at least half its members. This puts a number on Karpas's absolute constant c. The Friedgut–Kalai–Naor and Kindler–Safra theorems are replaced by a short cosine-product rounding argument, so the only outside input is Kotlov's theorem on subgraphs of the cube. Also: a classification of the equality cases at density exactly 1/2 without Kindler–Safra. Status: written proof, not independently audited.
+Frankl's union-closed sets conjecture for dense families (the general conjecture is open). Proved by hand: a union-closed U ⊆ 2^[n] with 0.3857·2^n ≤ |U| < 2^(n-1) has an element in strictly more than half its members. Long's earlier theorem (Hexagon 2612.01185) reaches the lower density 17/48 with "at least half"; the point here is strictness and a shorter proof. Also: the equality cases at density exactly 1/2 without Kindler–Safra, and an explicit level-2 rounding theorem for ±1-valued functions. Status: written proof, not independently audited.
 <!-- frankl-dense-regime-numerical-constant:end -->
 
 
