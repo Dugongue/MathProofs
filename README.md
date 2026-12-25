@@ -14474,3 +14474,9 @@ Crossovers of the AI-generated deterministic formula #SAT manuscript (jet-comple
 ### [JetComplexity_ThinRectangularRank_20261225](JetComplexity_ThinRectangularRank_20261225/)
 Rank of <N,N^θ,N> is N^2 polylog N for every θ<1/2 (char 0), from the construction in ai-complexity-notes Paper 3 Thm 3.1; SYM∘AND all-inputs evaluation with 2^{(1/4-ε)n} ANDs. Status: informal, conditional on an AI-generated manuscript, for review.
 <!-- jetcx-thinrect-20261225:end -->
+
+
+<!-- jetcx-nofcons-20261225:start -->
+### [JetComplexity_NOFCircuitConsequences_20261225](JetComplexity_NOFCircuitConsequences_20261225/)
+Consequences of polynomially-many-player NOF hardness (ai-complexity-notes Paper 3): PTF / sparse-polynomial and ACC0 average-case bounds with correlation 2^{-N/polylog}, an NW generator for ACC0 with polylog seed, oracle-free NSUBEXP-type language vs ACC0 (i.o.), and one E^NP language with Paper 1 and Paper 3 hardness simultaneously. Status: informal, conditional, for review.
+<!-- jetcx-nofcons-20261225:end -->
