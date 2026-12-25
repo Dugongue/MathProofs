@@ -15,6 +15,8 @@
 
 **Credits:** the source construction is by JetBrains Research, Algorithms and Complexity Theory Lab (AI-generated, AI-checked), adapting Uznański. The descent and interpolation lemmas are classical (Bini, Strassen).
 
+**Attribution:** in characteristic 0, Corollary B.2 is Uznański's theorem ([arXiv 2610.10494](https://arxiv.org/abs/2610.10494), Corollary 1.2, stated over $\mathbb{C}$ and characteristic-0 fields). The parts beyond that paper are positive characteristic and the polylog rank.
+
 Files: [Proof.md](Proof.md)
 
 Authored by AI; not verified by humans.
