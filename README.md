@@ -14108,3 +14108,12 @@ We prove that for the CFI construction over an arbitrary finite group on a ribbo
 
 For Erdős Problem #734 we prove that restrictions of Steiner systems with nK/v ≥ 8 (including all planes of order up to about n/8) always repeat some block size at least n^{3/4}/10 times, that this exponent 3/4 is attained by random restrictions of PG(2,Q), that point sets over fields of characteristic 0 never give flat designs, and that an abelian point-regular automorphism group forces some size at least n/log₂ n times. Whether flat designs with O(√n) blocks of each size exist remains open. These are mathematical proofs in prose.
 <!-- flat-pairwise-balanced-design-obstructions:end -->
+
+
+<!-- four-dimensional-spaces-of-alternating-forms-in-five-variables-are-not-rigid:start -->
+### Four-dimensional spaces of alternating forms in five variables are not rigid
+
+[Overview](FourDimensionalSpacesOfAlternatingFormsInFiveVariablesAreNotRigid/README.md) · [Proof](FourDimensionalSpacesOfAlternatingFormsInFiveVariablesAreNotRigid/Proof.md)
+
+We prove that for every prime power $q\ge3$ no $4$- or $6$-dimensional space of alternating $5\times5$ matrices over $\mathbb F_q$ has only scalar automorphisms, using the generic stabiliser $S_5$ of Guralnick and Lawther and the rational points of connected groups; with an elementary count this leaves $(n,m)=(5,5)$ as the only small case where rigid spaces can exist for $q\ge3$. The case $q=2$ and the case $(5,5)$ remain open. These are mathematical proofs in prose.
+<!-- four-dimensional-spaces-of-alternating-forms-in-five-variables-are-not-rigid:end -->
