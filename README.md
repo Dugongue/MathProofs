@@ -14099,3 +14099,12 @@ Existential sentences about the natural numbers in multiplication, order and max
 
 We prove that for the CFI construction over an arbitrary finite group on a ribbon base graph, isomorphism is decided by the face holonomies up to one automorphism of the group, conjugation on each face, and central factors with trivial total product, and we compute the order of the automorphism group. Hence non-central twists cannot move between faces; whether these structures have bounded Weisfeiler–Leman dimension for centreless groups remains open. These are mathematical proofs in prose.
 <!-- face-holonomies-classify-non-abelian-cfi-structures:end -->
+
+
+<!-- flat-pairwise-balanced-design-obstructions:start -->
+### Obstructions to flat pairwise balanced designs
+
+[Overview](FlatPairwiseBalancedDesignObstructions/README.md) · [Obstructions to flat pairwise balanced designs](FlatPairwiseBalancedDesignObstructions/Proof.md)
+
+For Erdős Problem #734 we prove that restrictions of Steiner systems with nK/v ≥ 8 (including all planes of order up to about n/8) always repeat some block size at least n^{3/4}/10 times, that this exponent 3/4 is attained by random restrictions of PG(2,Q), that point sets over fields of characteristic 0 never give flat designs, and that an abelian point-regular automorphism group forces some size at least n/log₂ n times. Whether flat designs with O(√n) blocks of each size exist remains open. These are mathematical proofs in prose.
+<!-- flat-pairwise-balanced-design-obstructions:end -->
