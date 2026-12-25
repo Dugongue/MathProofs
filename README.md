@@ -13910,3 +13910,12 @@ If the zero set of a bilinear map over $\mathbb F_q$ contains a geometrically ir
 
 We prove that the bias over $\mathbb F_q$ of the graph tensor of a properly $3$-coloured graph equals $q^{-n}$ times the hard-core partition function of the graph at activity $q-1$, and derive colouring independence, a twin blow-up description of field extensions, hardness of approximating the analytic rank for every fixed field together with algorithms for small fields, and a period-two oscillation of the marginal analytic rank on deep trees beyond the Bethe threshold. The complexity at a few small pairs of field size and degree, including the critical case of $\mathbb F_5$ at degree $3$, remains open. These are mathematical proofs in prose.
 <!-- analytic-rank-of-graph-tensors-is-a-hard-core-free-energy:end -->
+
+
+<!-- attaining-schedule-monoid-outside-i-three-is-realizable:start -->
+### A semilinear attaining set outside the intersection class is realised by three graphs
+
+[Overview](AttainingScheduleMonoidOutsideIThreeIsRealizable/README.md) · [Proofs](AttainingScheduleMonoidOutsideIThreeIsRealizable/Proof.md)
+
+We construct three explicit graphs with multiplicative Shannon capacities whose set of capacity-attaining schedules is the semilinear monoid $\{0\}\cup\{(x,0,1)\}\cup\{(0,y,1)\}\cup\{z\ge2\}\subseteq\mathbb{N}^3$, a monoid known to lie outside the intersection class $\mathcal{I}_3$; so the attaining sets in $\mathbb{N}^3$ form a strictly larger class. The proof combines a prime-divisibility obstruction for projections with a double count over cells of diagonal cliques, and all arithmetic hypotheses are checked by hand. Whether every semilinear monoid is an attaining set remains open. These are mathematical proofs in prose.
+<!-- attaining-schedule-monoid-outside-i-three-is-realizable:end -->
