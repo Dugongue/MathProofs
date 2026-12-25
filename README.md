@@ -14572,3 +14572,10 @@ Upper-bound analysis of the two-length NTIME language of the AI-generated manusc
 ### [JetComplexity_InputHeadMachinesAndUnification_20261225](JetComplexity_InputHeadMachinesAndUnification_20261225/README.md)
 Two items from Paper 1's open-problem list in jet-complexity/ai-complexity-notes. (A) One E^NP language, an XOR of Paper 1's four languages on disjoint blocks, carries all of Paper 1's headline correlation bounds at once; this is conditional on Paper 1. (B) Unconditional: inner product (in P) has correlation 2^{-Ω(n)} with every deterministic read-only input-head machine of log n − log log n − 3 memory bits, with no time bound and position-aware transitions, and no nondeterministic such machine computes it. The bound is tight up to log log n. Informal, unaudited.
 <!-- jetcomplexity-inputhead-20261225:end -->
+
+
+<!-- frankl-sparse-separating-families:start -->
+### [Frankl's conjecture for sparse separating families](FranklSparseSeparatingFamilies/README.md)
+
+[Mathematical proof](FranklSparseSeparatingFamilies/Proof.md) · Frankl's union-closed sets conjecture is open. Proved here: if c is the best universal frequency constant, a separating union-closed family of m sets on n points has an element in at least cm + (1-c)n - O(m/√log m) members. So the conjecture holds for large separating families with m ≤ Cn for every C < 2(1-c)/(1-2c), in particular for every C < 3+√5, where only about 2n was known; this is the converse of a theorem of Hu, with matching constants. For all sizes it holds when m ≤ (10/3)n. Hand proofs, not independently audited.
+<!-- frankl-sparse-separating-families:end -->
