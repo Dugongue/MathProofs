@@ -1,6 +1,6 @@
 # Frankl's conjecture for families that are dense relative to their number of generators
 
-**Status:** written proof, by hand, not independently audited; novelty not checked against the full literature. Frankl's union-closed sets conjecture remains **open**.
+**Status:** written proof, by hand, not independently audited; no earlier version of Theorems 1 and 3 was found in the sources listed in Section 6, most of which were read only in part. Frankl's union-closed sets conjecture remains **open**.
 
 ## 1. Statements
 
@@ -15,7 +15,7 @@ The known dense results compare $m$ with $2^n$, where $n$ is the number of **ele
 
 > **Theorem 2.** Suppose $r$ of the $k$ generators are pairwise disjoint, and let $s=k-r$. If $s=0$, or if $s\ge1$ and $r\ge s^3\,4^{\,s-1}$, there is an abundant element.
 
-In particular (the case $s=1$), Frankl's conjecture holds whenever all generators but one are pairwise disjoint.
+In particular (the case $s=1$), Frankl's conjecture holds whenever all generators but one are pairwise disjoint. This case is not new: there the disjoint generators generate at least half of the members, and [UnionStability](../UnionStability/Structure.md) already covers disjoint members that generate at least two fifths of the family. For $s\ge2$ the disjoint generators may generate only a proportion $2^{-s}$ of the family, which that result does not cover.
 
 > **Theorem 3.** If $m\ \ge\ 2^{0.7}\,k^{-1/20}\cdot 2^k$, there is an abundant element.
 
@@ -118,6 +118,8 @@ The function $3\log_2(9.64L)-0.72L$ is maximal at $L=3/(0.72\ln2)\approx6.01$, w
    - Extend Theorem 1(b) to $m\ge2^{k-2}$ for all $k$. By Theorem 1(a) it suffices to treat families in which every element lies in at most two generators. These are described by a graph on $[k]$ (edges and loops are the sets $T_x$), and $\mathcal G$ is the family of vertex sets that induce no isolated loopless vertex. The question is whether some edge or loop is contained in at most half of these vertex sets. We do not know this.
    - Replace the exponential condition $r\ge s^34^{s-1}$ in Theorem 2 by a polynomial one. That would give Frankl's conjecture for $m\ge2^{k-k^{c}}$ with some $c>0$.
 
-## 6. Credits
+## 6. Credits and literature checked
 
 Entropy subadditivity in this setting is in the spirit of Gilmer's method. Lemma 6 is the standard total-influence bound for monotone Boolean functions. The survey of Bruhn and Schaudt (*The journey of the union-closed sets conjecture*, arXiv:1309.3297) was used for the known large-family results. Karpas, *Two results on union-closed families*, arXiv:1708.01434, and Long, *Frankl's conjecture at cube density 17/48*, Hexagon 2612.01185 (abstract only), are quoted for comparison and are not used in any proof.
+
+**Search for earlier versions.** The question was whether a bound on $m$ in terms of the number $k$ of generators was already known. The following were searched for statements about generators, basis sets, and join- or meet-irreducibles, and otherwise read only in their opening pages: the Bruhn–Schaudt survey; Bruhn–Charbit–Schaudt–Telle (arXiv:1212.4175) and Bruhn–Schaudt (arXiv:1302.7141) on the graph formulation; Bouchard (2503.00277, 2511.10608), Tian (2608.25147), Jafari (2609.11358), Das–Wu (2412.03862), Colbert (2412.18740), Carvalho–Machiavelo (2408.11213); and the Hexagon papers on the conjecture from September to December 2026, among them 2612.01184–01187, 2612.00255, 2612.04284, 2612.04927, 2612.06645, 2612.06648, 2612.06955–06957, 2612.07043 and 2610.00373. No such bound was found. Large families are measured there against $2^n$. The work of Lozin and Zamaraev on Horn functions (J. Combin. Theory Ser. A, 2024) was seen only through its abstract, and Abe's papers on the excess of a lattice were not consulted.
