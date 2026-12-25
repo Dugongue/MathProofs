@@ -14614,3 +14614,10 @@ Frankl's union-closed sets conjecture (open). Proved: it holds for a family gene
 
 Barrier for the short-chain route in jet-complexity/ai-complexity-notes paper 04. The hypothesis (Ch) is that the Chen chain has length 2^{O(b/q)}. It is the hypothesis that would remove the sqrt(R) loss (Theorem B of SquareRootBalancingBarrier). (Ch) already implies, with no use of the two-length machinery, that either PSPACE is not in NC^1/poly or E needs depth n/24 infinitely often. Hence it implies EXP not in NC^1/poly. The proof decomposes J_b = F_b o z, puts the chain length in a header so that F_b lies in polynomial space, and upgrades to average case with P4's own amplification lemma. If the encoder is NC^1 the PSPACE branch is forced. Status: barrier proved (meta-statement); no unconditional NTIME claim; not independently audited.
 <!-- jetcomplexity-shortchaincircularity-20261225:end -->
+
+
+<!-- frankl-positive-density:start -->
+## [FranklPositiveDensity](FranklPositiveDensity/README.md)
+
+Frankl's union-closed sets conjecture (open). Proved: the conjecture is equivalent to its restriction to families with at least ε_n·2ⁿ members, for any sequence ε_n → 0, because every counterexample extends to counterexamples of the same positive density on all larger ground sets. It is also equivalent to the statement that, for every s, a union-closed family containing all supersets of some s-point set has an element in at least half its members; this is proved here for s ≤ 3. Status: written hand proofs, not independently audited.
+<!-- frankl-positive-density:end -->
