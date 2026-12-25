@@ -14153,3 +14153,12 @@ We prove that the signed count $\sum(-1)^{e(G)}$ over labelled Hamiltonian graph
 
 We prove that if $\sum_{x<n\le b}1/n + \sum_{c\le n\le d}1/n$ is an integer with $b<c$, then any two primes $b/2<p<q\le b$ force $d > (\pi(q)-\pi(p)-1/p)\,p^2q^2/(q^2-p^2)$, so $d > b^3/(17g)$ for a prime gap $g$ in $(b/2,b]$ and $d > (1/6+o(1))b^3/\log b$ in general, and consequently the far interval has length $O(b/\log b)$. Finiteness of solutions remains open. These are mathematical proofs in prose.
 <!-- harmonic-sums-over-two-intervals-prime-gap-lower-bound:end -->
+
+
+<!-- hexagonal-torus-maximizes-hilbert-distortion-among-flat-two-tori:start -->
+### The hexagonal torus maximises the Hilbert distortion among flat 2-tori
+
+[Overview](HexagonalTorusMaximizesHilbertDistortionAmongFlatTwoTori/README.md) · [Proof](HexagonalTorusMaximizesHilbertDistortionAmongFlatTwoTori/Proof.md)
+
+We prove that every flat 2-torus has Hilbert distortion between pi over 2 and pi times the square root of 8 over 27, and that the upper bound is attained exactly by the hexagonal torus, so the hexagonal torus is the unique hardest flat 2-torus to embed in Hilbert space. Whether the value pi over 2 is attained only by rectangular tori, and which lattices maximise the distortion in dimension three, remain open. These are mathematical proofs in prose.
+<!-- hexagonal-torus-maximizes-hilbert-distortion-among-flat-two-tori:end -->
