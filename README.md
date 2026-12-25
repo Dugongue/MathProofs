@@ -14405,3 +14405,12 @@ We prove that for $r\ge4$, every $n\ge2$ and every field, a general hypersurface
 
 For $a(n)=\sum_k\binom nk^2\binom{n-k}k^2(-16)^k$ we prove Sun's conjectured congruences $\sum_{k<p}(-1)^ka(k)\equiv0\pmod{p^2}$ for $(\frac p7)=-1$ and $\sum_{k<p}(42k+37)(-1)^ka(k)\equiv p(21(\frac p7)+16)\pmod{p^2}$ for all primes, by termwise binomial reductions and, for the first, a theorem of Z.-H. Sun (with a self-contained proof via Deuring's criterion). Closed forms modulo $p^3$ remain open. These are mathematical proofs in prose.
 <!-- two-sun-congruences-for-alternating-sums-of-a179537:end -->
+
+
+<!-- union-closed-entropy-curve-via-sharp-k-fold-union-inequality:start -->
+### The union-closed entropy curve via a sharp k-fold union entropy inequality
+
+[Overview](UnionClosedEntropyCurveViaSharpKFoldUnionInequality/README.md) · [Sharp k-fold union inequality](UnionClosedEntropyCurveViaSharpKFoldUnionInequality/SharpKFoldUnionInequality.md) · [Entropy curve](UnionClosedEntropyCurveViaSharpKFoldUnionInequality/EntropyCurveOfUnionClosedFamilies.md)
+
+We prove the optimal constant in the entropy inequality for the union of k independent samples of a random set with bounded frequencies, for every k, extending Sawin's two-sample lemma. As a consequence the residual entropy curve of union-closed families equals the one-bit value h(u)/log 2 at every point u = 1 - 2^(-1/k), is within a factor 1 + O(u^2) of it as u tends to 0, and has small-frequency limit constant 1/log 2; whether the one-bit value is exact between these points remains open. These are mathematical proofs in prose.
+<!-- union-closed-entropy-curve-via-sharp-k-fold-union-inequality:end -->
