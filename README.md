@@ -14234,3 +14234,12 @@ Rotating $p$ vertex labels gives explicit congruences modulo every prime for the
 
 We prove that a graded Artinian algebra whose ideal has minimal generators in only two distinct degrees has no negative-weight derivation in any number of variables, that in two variables a negative derivation forces a monomial ideal, and that in characteristic p the characteristic-zero bounds hold, sharply, once p exceeds the top generator degree. We also settle the equality question (yes for at most three variables, no from four on) and prove alpha <= (mu-2)(W-s) in three variables, while the refined bound in four or more variables and the two-degree case in characteristic p remain open. These are mathematical proofs in prose.
 <!-- negative-weight-derivations-need-three-generator-degrees:end -->
+
+
+<!-- nets-of-alternating-forms-in-six-variables-are-never-rigid:start -->
+### Nets of alternating forms in six variables are never rigid
+
+[Overview](NetsOfAlternatingFormsInSixVariablesAreNeverRigid/README.md) · [Proofs](NetsOfAlternatingFormsInSixVariablesAreNeverRigid/Proof.md)
+
+We prove that for every prime power $q\ge3$ no $3$-dimensional (and no $12$-dimensional) space of $6\times6$ alternating matrices over $\mathbb F_q$ is rigid, because a general such net has an isotropic decomposition and hence a $2$-dimensional torus in its stabiliser, which has non-scalar rational points once $q\ge3$; we also give the counting criterion excluding all smaller cases below the dimension threshold. The case $q=2$ remains open, as does $(n,m)=(5,5)$ (the cases $(5,4)$ and $(5,6)$ with $q\ge3$ are settled in a separate entry on five variables). These are mathematical proofs in prose.
+<!-- nets-of-alternating-forms-in-six-variables-are-never-rigid:end -->
