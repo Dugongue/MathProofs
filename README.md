@@ -14090,3 +14090,12 @@ For a uniformly random $m$-dimensional space of alternating $n\times n$ matrices
 
 Existential sentences about the natural numbers in multiplication, order and max, with every number named, are decidable; in particular polynomial systems over the max-times semiring with arbitrary constants are decidable, and the problem is NP-hard. For the semiring of finite sets of naturals under union and Minkowski sum we prove NP-hardness and decide the fragment without products of unknowns, which cannot define singletons; the full question for that semiring remains open. These are mathematical proofs in prose.
 <!-- existential-theory-of-naturals-with-product-order-and-constants-is-decidable:end -->
+
+
+<!-- face-holonomies-classify-non-abelian-cfi-structures:start -->
+### Face holonomies classify non-abelian CFI structures
+
+[Overview](FaceHolonomiesClassifyNonAbelianCFIStructures/README.md) · [Proof](FaceHolonomiesClassifyNonAbelianCFIStructures/Proof.md)
+
+We prove that for the CFI construction over an arbitrary finite group on a ribbon base graph, isomorphism is decided by the face holonomies up to one automorphism of the group, conjugation on each face, and central factors with trivial total product, and we compute the order of the automorphism group. Hence non-central twists cannot move between faces; whether these structures have bounded Weisfeiler–Leman dimension for centreless groups remains open. These are mathematical proofs in prose.
+<!-- face-holonomies-classify-non-abelian-cfi-structures:end -->
