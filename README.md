@@ -14423,3 +14423,10 @@ We prove the optimal constant in the entropy inequality for the union of k indep
 
 For every odd prime $p$, every graph of minimum degree at least $p+2$ with integer vertex and edge weights has a cycle whose weight is divisible by $p$, improving Diwan's bound $2p-1$ for $p \ge 5$; a sharper orientation version allows degree $p+1$ when the zero-weight edges are suitably oriented, and a 2-connected counterexample at degree $p+1$ is shown to be saturated (all nonzero cycle weights through every edge, at least $p-1$ path weights between any two vertices). Diwan's conjecture that degree $p+1$ suffices, and all composite $k$, remain open. These are mathematical proofs in prose.
 <!-- zero-sum-cycles-mod-odd-prime-at-minimum-degree-p-plus-two:end -->
+
+
+<!-- union-entropy-blocks:start -->
+### [Sharp entropy bounds for union-closed families](UnionEntropy/README.md)
+
+For a family containing the empty set, k members with private elements imply a frequent element when the family has at most 3 times 2^(k - 1) rows (k at least 2). Disjoint members give the sharp entropy law in this range. Further proofs cover increasing activation patterns on arbitrary finite blocks satisfying the law, serial activation, and order ideals. These results do not settle the general conjecture.
+<!-- union-entropy-blocks:end -->
