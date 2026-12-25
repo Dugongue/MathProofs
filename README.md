@@ -14648,3 +14648,9 @@ Frankl's union-closed sets conjecture for families of bounded breadth (the conje
 ### [JetComplexity_MonotoneDirectRoute_20261225](JetComplexity_MonotoneDirectRoute_20261225/README.md)
 Crossover of jet-complexity/ai-complexity-notes Paper 2 (exact counting) with the Jahanjou–Miles–Viola local reduction, IKW and Žák. A complementary-witness lemma removes the need for negation in the algorithm-to-lower-bound route. Conditional on Paper 2, it gives: NEXP ⊄ poly-length nondeterministic branching programs of width n^{1/2−ε}; NEXP ⊄ F_p-weighted branching programs of width n^{1/2−ε} for every prime p; NEXP ⊄ poly-size threshold/MOD/symmetric circuits of depth o(log log n / log log log n). Also quotes the exact JMV Theorem 1. Informal, unaudited.
 <!-- JetComplexity_MonotoneDirectRoute_20261225:end -->
+
+
+<!-- JetComplexity_ProjectionEncoderEquivalence_20261225:start -->
+### [JetComplexity_ProjectionEncoderEquivalence_20261225](JetComplexity_ProjectionEncoderEquivalence_20261225/README.md)
+Paper 4 of jet-complexity/ai-complexity-notes, continued. (A) Classical TQBF arithmetization written out: every PSPACE language has a chain meeting Paper 4's whole Chen interface with a projection encoder and P-uniform TC0 field arithmetic (self-contained iterated-multiplication lemma). (B) Remark 3 of ShortChainCircularity made rigorous with its converse: short projection-encoder chains are equivalent, up to constants in the ratio, to worst-case and to average-case depth lambda*log m lower bounds for PSPACE. (C) Barrier: a chain-free template that evaluates its depth-hard object deterministically within budget already proves DTIME[2^{N^{o(1)}}] not in NC1/poly. Barrier statements only; informal, unaudited.
+<!-- JetComplexity_ProjectionEncoderEquivalence_20261225:end -->
