@@ -14207,3 +14207,12 @@ For a 3x3 integer matrix M with irreducible characteristic polynomial f, the ten
 
 We show that complete families of triples on $6$ points, or on $n\equiv4\pmod 6$ points, need exactly $r+d-1$ colours in Rosenfeld's face-colouring problem, so the conjectured bound would be best possible for $d=3$ and infinitely many $r$, and, through complements and line graphs, for $r=3,4$ along infinite sequences of $d$. We also prove that the first-moment criterion behind the known counterexamples for $d\ge6$ can never certify more than $r+d-1$ colours in uniformities $2$ to $5$, and in any uniformity $d$ once $r+d-1\ge e^d$, so for fixed $d$ it applies to at most finitely many $r$; whether the bound holds for $d=3,4,5$ remains open. These are mathematical proofs in prose.
 <!-- johnson-families-meet-rosenfeld-face-colouring-bound:end -->
+
+
+<!-- kellner-radical-equation-has-explicitly-bounded-solutions:start -->
+### Kellner's equation $a(n-1)=\mathrm{rad}(n+1)$ has explicitly bounded solutions
+
+[Overview](KellnerRadicalEquationHasExplicitlyBoundedSolutions/README.md) · [Denominators of Bernoulli polynomials and the equation $a(n-1)=\mathrm{rad}(n+1)$](KellnerRadicalEquationHasExplicitlyBoundedSolutions/Proof.md)
+
+Using the Kellner–Sondow digit-sum formula, a new counting lemma for primes just above $\sqrt m$, and Dusart's explicit estimate for $\theta(x)$, we prove that every solution of Kellner's equation $a(n-1)=\mathrm{rad}(n+1)$ (OEIS A195441) has $n+1<3\,594\,641^2$, that the nine conjectured values are solutions, and the same bound for Bernoulli polynomials with integral derivative. Showing that there are no further solutions below the bound remains open. These are mathematical proofs in prose.
+<!-- kellner-radical-equation-has-explicitly-bounded-solutions:end -->
