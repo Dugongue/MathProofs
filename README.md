@@ -14533,3 +14533,10 @@ Frankl's union-closed sets conjecture (open). Proved for families that are dense
 
 Frankl's union-closed sets conjecture for dense families (the general conjecture is open). Proved by hand: every union-closed U ⊆ 2^[n] with |U| ≥ (1/2 − 1/13)·2^n has an element in at least half its members. This puts a number on Karpas's absolute constant c. The Friedgut–Kalai–Naor and Kindler–Safra theorems are replaced by a short cosine-product rounding argument, so the only outside input is Kotlov's theorem on subgraphs of the cube. Also: a classification of the equality cases at density exactly 1/2 without Kindler–Safra. Status: written proof, not independently audited.
 <!-- frankl-dense-regime-numerical-constant:end -->
+
+
+<!-- JetComplexity_LogTreewidthBranchingPrograms_20261225:start -->
+### [JetComplexity_LogTreewidthBranchingPrograms_20261225](JetComplexity_LogTreewidthBranchingPrograms_20261225/README.md)
+
+Crossovers of the log-treewidth #SAT theorem of the AI-generated manuscript jet-complexity/ai-complexity-notes paper 02 (Hexagon 2612.07895): width-W deterministic BPs have gate treewidth <= 2ceil(log W)-1; AC0-on-top/bottom closure at unchanged treewidth; weighted Hamming histograms and counting of log-treewidth circuits intersected with poly many narrow BPs, affine F2-subspaces or integer linear systems in 2^{n-n^{1-o(1)}}; conditional (Murray-Williams) NQP lower bound against log-treewidth circuits and width-n^delta BPs, delta<1/2. Status: informal, conditional on the unverified source theorems.
+<!-- JetComplexity_LogTreewidthBranchingPrograms_20261225:end -->
