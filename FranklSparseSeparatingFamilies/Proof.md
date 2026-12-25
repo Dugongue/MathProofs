@@ -69,7 +69,7 @@ For the true constant $c$ we need a statement about the law on $R$, which is not
 
 > **Proposition 7.** Let $S$ be a union-closed family of $N\ge2$ sets, let $Y$ be a random member of $S$ with any law, let $\Delta=\log N-H(Y)$ and let $P$ be the largest frequency of an element under this law. Then $P\ge c-2\sqrt{\Delta/\log N}$.
 
-This is Lemma 3 of Long's Hexagon 2612.06955, there with constant $1$ in place of $2$. That paper is recent and unrefereed, so we give a complete proof. It uses Long's two ideas (permutation products and random omission) and a shorter ending.
+This is Lemma 3 of Long's Hexagon 2612.06955, there with constant $1$ in place of $2$. That paper is recent and unrefereed, so we give a complete proof. It uses Long's two ideas (permutation products and random omission) and a shorter ending. Sharper, longer entropy-loss bounds of this kind are in this repository under [UnionStability/Endpoint.md](../UnionStability/Endpoint.md); the simple form suffices here.
 
 > **Lemma 8 (Nistal, Long).** Let $\mathcal A$ be a random nonempty union-closed subfamily of $S$ and, given $\mathcal A$, let $Y$ be uniform on $\mathcal A$. If every element has frequency at most $1-z$ under the law of $Y$, then $z\,\mathbb E\log|\mathcal A|\le(1-c)\log N$.
 
