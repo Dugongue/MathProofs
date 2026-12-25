@@ -14054,3 +14054,12 @@ We prove that every equivariant affine reduction from d-tensor isomorphism over 
 
 We prove that a connected graph in which every vertex has at most $d_2+1$ vertices at even distance, $d_2$ the second smallest degree, has at most $(d_2+1)^2$ vertices (at most $(d_2+1)^2-1$ when $d_2\ge 2$), so the Hamiltonian path conjecture for such graphs is a finite problem for each fixed $d_2$; we also give local structural lemmas and settle $d_2=1$. The conjecture itself, and whether the order is linear in $d_2$, remain open. These are mathematical proofs in prose.
 <!-- even-distance-bounded-graphs-have-quadratic-order:end -->
+
+
+<!-- every-property-between-hamiltonicity-and-one-toughness-is-evasive:start -->
+### Every graph property between Hamiltonicity and 1-toughness is evasive
+
+[Overview](EveryPropertyBetweenHamiltonicityAndOneToughnessIsEvasive/README.md) · [Main proof](EveryPropertyBetweenHamiltonicityAndOneToughnessIsEvasive/Proof.md) · [Splittings with a Good product](EveryPropertyBetweenHamiltonicityAndOneToughnessIsEvasive/GoodSplittings.md)
+
+For every $n\ge3$, every monotone graph property lying between Hamiltonicity and 1-toughness is evasive: any adjacency-query algorithm deciding it must, on some input, ask about all $\binom n2$ pairs; in particular 1-toughness and Hamiltonicity are evasive at every order. The proof combines the Kahn–Saks–Sturtevant fixed-point method with a two-block translation action, for which every invariant graph is either Hamiltonian or not 1-tough, and an elementary sieve lemma with explicit constants; whether the interval can be extended down to 2-connectivity remains open. These are mathematical proofs in prose.
+<!-- every-property-between-hamiltonicity-and-one-toughness-is-evasive:end -->
