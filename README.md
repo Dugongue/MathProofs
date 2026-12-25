@@ -13856,3 +13856,12 @@ On one connected graph with no finite-state maximizer, reversible finite-window 
 
 A reversible rule on a fixed ten-vertex graph realizes any computably enumerable Turing degree in the growth rate of invariant codes. Separate ordinary capacity results force bridge laws in maximum codes and recover simultaneous spectral prices. The degree realization requires the additional rule. These are mathematical proofs in prose.
 <!-- capacity-forcing-after-reoptimization:end -->
+
+
+<!-- optimization-preservation-contexts:start -->
+### Optimization preservation, spectral realization and maximum codes
+
+[Overview](OptimizationPreservation/Overview.md) · [Context theorem](OptimizationPreservation/Contexts.md) · [Regularization](OptimizationPreservation/Regularization.md) · [Spectra](OptimizationPreservation/Spectra.md) · [Fluctuations](OptimizationPreservation/Fluctuations.md) · [Geometry](OptimizationPreservation/Geometry.md) · [Incidence](OptimizationPreservation/Incidence.md) · [Convex programs](OptimizationPreservation/Programs.md)
+
+Exact comparison in every product context, joint spectral realization of convex objectives, prescribed Gaussian fluctuations in ordinary maximum codes, and first-order observation of unordered path powers. The halting-degree construction uses a varying graph family. Proofs are in prose.
+<!-- optimization-preservation-contexts:end -->
