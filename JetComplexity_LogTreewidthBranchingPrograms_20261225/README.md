@@ -100,6 +100,8 @@ The case α = 0 (formulas, or treewidth O(1)) is covered by taking any small α 
 
 **Theorem E.** Assume (EFC-T) and (MW-T). For every fixed 0 ≤ α < 1, NQP is not contained in the class 𝒞_α of poly-size circuits of gate treewidth ≤ α log n + O(1) with constant fan-in. Consequently, for every fixed δ < 1/2, NQP is not contained in deterministic BPs of width n^δ and poly length.
 
+Erratum: Theorem E is withdrawn; see JetComplexity_MurrayWilliamsTransferAudit_20261225.
+
 *Proof.* Fix α′ ∈ (α, 1). Closure under projections is [the earlier package, Lemma B1]. Closure under AC⁰ ∘ 𝒞_α ∘ AC⁰ holds with treewidth unchanged up to O(1) and constant fan-in growth, by Theorem B. Satisfiability is a special case of counting.
 
 For n^k-size circuits, (EFC-T)(ii) with ξ = 1 − α gives deterministic time 2^{n − n·2^{−7(log n)^{2/3}(log log n)^{O(k)}}}. This is at most 2^{n − n^{ε}} for every ε < 1 and large n. So (MW-T) applies.
