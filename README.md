@@ -14027,3 +14027,12 @@ When the trace form is nondegenerate on a matrix code, the orthogonal projection
 
 We prove that $\omega\binom nk = (1+o(1))k\sum_{k<p<n}1/p$ holds for almost all $n$ when $k = \lfloor n^\theta\rfloor$ for any fixed $\theta\in(0,1)$, and more precisely for all but $\delta X$ integers $n\in(X,2X]$ for each fixed window length $X^\varepsilon\le K\le X^{1-\varepsilon}$; the same method (large sieve plus Matomäki–Radziwiłł) gives the almost-all form of the shifted smooth-number question #1184 for every $\alpha>1$. The statements for every $n$, and uniformly in $k$, remain open. These are mathematical proofs in prose.
 <!-- distinct-prime-factors-of-binomial-coefficients-for-almost-all-n:end -->
+
+
+<!-- equal-lcm-blocks-are-nearly-powersmooth:start -->
+### Disjoint blocks with equal least common multiple: separation, alignment and smoothness
+
+[Overview](EqualLcmBlocksAreNearlyPowersmooth/README.md) · [Separation, alignment and smoothness for equal-lcm blocks](EqualLcmBlocksAreNearlyPowersmooth/Proof.md)
+
+For Erdős Problem #677 we prove explicit constraints on any disjoint pair of blocks of k consecutive integers with equal lcm: the blocks are at distance at least about 0.35√(km), all large cross gcds share a single ratio so that all but ⌈k/2⌉ elements of each block are O(√(km))-powersmooth, the ratio interval contains no fraction of height below about (ln m)/2.08, and for huge m every element is (k−1)!√(2(m+k))-powersmooth. Whether such blocks exist for any k ≥ 3 remains open. These are mathematical proofs in prose.
+<!-- equal-lcm-blocks-are-nearly-powersmooth:end -->
