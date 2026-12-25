@@ -14593,3 +14593,10 @@ Where the square root in jet-complexity/ai-complexity-notes paper 04 comes from:
 
 Audit of the Murray-Williams transfer applied to the log-treewidth #SAT theorem of the AI-generated manuscript jet-complexity/ai-complexity-notes paper 02 (Hexagon 2612.07895). The exact Murray-Williams hypotheses (typical class; GAP-UNSAT at size 2^{eps n} or 2^{n^eps}) are checked, and the earlier NQP consequence is withdrawn (three gaps). Replacement, conditional on paper 02: NEXP is not in poly-size circuits of gate treewidth alpha log n for any alpha<1, nor in poly-length deterministic BPs of width n^{1-eps} or parity BPs of width n^{1/2-eps} (Jahanjou-Miles-Viola local reductions + IKW + Williams). Status: informal, for review.
 <!-- jetcomplexity-mwaudit-20261225:end -->
+
+
+<!-- jetcomplexity-rectangular-rank-all-fields-20261225:start -->
+### Thin rectangular matrix multiplication over every field: rank N²·polylog N below inner exponent 1/2
+
+[Mathematical proof](JetComplexity_RectangularRankAllFields_20261225/README.md) · Conditional on Theorem 3.1 of the JetBrains Research manuscript on NOF lower bounds for polynomially many players ([ai-complexity-notes, Paper 3](https://github.com/jet-complexity/ai-complexity-notes/tree/main/papers/03-nof-polynomially-many-players), AI-generated, unverified). A step-by-step audit confirms the structural hypothesis of JetComplexity_ThinRectangularRank_20261225. The result is extended from characteristic 0 to every field, using a base-3 vector test in characteristic 2: for θ<1/2, m≤N^θ and any field F, R_F(⟨N,m,N⟩) ≤ N²(log N)^{C_θ}. The root-of-unity filter it needs holds in an arbitrary commutative ring. Written proof, not independently audited.
+<!-- jetcomplexity-rectangular-rank-all-fields-20261225:end -->
