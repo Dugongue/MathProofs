@@ -13955,3 +13955,12 @@ We prove that the border subrank of the direct sum of k copies of the W-tensor i
 
 From the finite-blocker characterisation of non-universality we prove that measure-universal decreasing null sequences form a meagre F-sigma set (so the generic sequence, and the generic sequence with all ratios at most a fixed gamma < 1, is non-universal), that universal compact sets form a dense meagre F-sigma in the hyperspace of [0,1], and that the Erdős similarity conjecture is a lightface Pi-1-1 sentence, hence unchanged by forcing. Tail invariance of non-universality remains open. These are mathematical proofs in prose.
 <!-- borel-complexity-of-measure-universal-patterns:end -->
+
+
+<!-- cardinal-thresholds-for-avoiding-slow-sequences:start -->
+### Cardinal thresholds for avoiding slow sequences in the Erdős similarity problem
+
+[Overview](CardinalThresholdsForAvoidingSlowSequences/README.md) · [Near-affine copies](CardinalThresholdsForAvoidingSlowSequences/NearAffineCopies.md) · [A random avoiding set](CardinalThresholdsForAvoidingSlowSequences/RandomAvoidingSet.md) · [Exact copies and the cofinality of the null ideal](CardinalThresholdsForAvoidingSlowSequences/ExactCopies.md)
+
+We prove in ZFC that the least number of slow sequences that one set of positive measure cannot avoid simultaneously is exactly the dominating number when copies may have arbitrarily small distortion, that for exact affine copies it lies between max(d, cov(N)) and cof(N), and that for exact dilates at a prescribed density-one centre it equals cof(N); a key tool is one random compact set that almost surely avoids each sequence with liminf a(n+1)/a(n) > 0. The exact value for affine copies remains open. These are mathematical proofs in prose.
+<!-- cardinal-thresholds-for-avoiding-slow-sequences:end -->
