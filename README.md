@@ -14171,3 +14171,12 @@ We prove that every flat 2-torus has Hilbert distortion between pi over 2 and pi
 
 We prove that after individualizing O(log log n) suitable points, colour refinement becomes discrete on the collinearity graph of every finite thick generalized quadrangle, hexagon or octagon, so these graphs have canonical forms in time n^{O(log log n)}. The key step is a uniform growth bound for proper thick sub-polygons; whether a constant number of points always suffices remains open. These are mathematical proofs in prose.
 <!-- individualizing-generalized-polygons-with-log-log-many-points:end -->
+
+
+<!-- induced-tree-connectivity-condition-excludes-small-scattering-sets:start -->
+### Graffiti.pc Conjecture 199: induced trees, connectivity and scattering sets
+
+[Overview](InducedTreeConnectivityConditionExcludesSmallScatteringSets/README.md) · [Induced trees, connectivity and Hamiltonian paths](InducedTreeConnectivityConditionExcludesSmallScatteringSets/Proof.md)
+
+For connected graphs with $\operatorname{tree}(G)\le\kappa(G)+2$ we prove the Hamiltonian path conjecture when $\kappa\le 1$, exclude every scattering set of size at most $2\kappa+3$, show that a counterexample has at least $2\kappa+4$ vertices, settle several cases for split graphs, and show that the hypothesis does not bound $\alpha-\kappa$. The general conjecture remains open, in particular for scattering sets of size at least $2\kappa+4$. These are mathematical proofs in prose.
+<!-- induced-tree-connectivity-condition-excludes-small-scattering-sets:end -->
