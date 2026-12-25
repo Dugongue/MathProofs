@@ -14252,3 +14252,12 @@ We prove that for every prime power $q\ge3$ no $3$-dimensional (and no $12$-dime
 
 We prove that a tensor of any order whose analytic rank over $\mathbb F_{q^m}$ fails to converge as $m\to\infty$ must have geometric rank at least $3$ and all sides at least $4$, and we construct for every $q$ and every order an oscillating tensor with all sides equal to $4$, whose analytic rank has limit points exactly $3$ and $4$. Whether every oscillating tensor of this minimal format has these two limit points remains open. These are mathematical proofs in prose.
 <!-- oscillating-analytic-rank-in-every-order-needs-all-sides-four:end -->
+
+
+<!-- periodic-patch-extension-for-integer-flows-and-perfect-matchings:start -->
+### Periodic patch extension for integer flows and perfect matchings
+
+[Overview](PeriodicPatchExtensionForIntegerFlowsAndPerfectMatchings/README.md) · [Integer flows on periodic networks](PeriodicPatchExtensionForIntegerFlowsAndPerfectMatchings/IntegerFlowsOnPeriodicNetworks.md) · [Perfect matchings in non-bipartite periodic graphs](PeriodicPatchExtensionForIntegerFlowsAndPerfectMatchings/PerfectMatchingsInNonBipartitePeriodicGraphs.md) · [The conservation law: exact periods and the role of the norm](PeriodicPatchExtensionForIntegerFlowsAndPerfectMatchings/ConservationLawPeriodsAndNorms.md)
+
+For integer flows with integer bounds on graphs with a free cocompact group action, every finite patch of every flow occurs in a periodic flow, under a strictness condition, exactly when the group is residually finite (connected networks) or cyclic subgroup separable (all networks); over $\mathbb{Z}^d$ the period can be any integer linear in the radius, and for bounded integer divergence-free fields on $\mathbb{Z}^2$ every period $M\ge4R+2$ works with the same sup-norm while $4R+1$ is necessary. For non-bipartite perfect matchings the analogue fails because of tight odd cuts, holds under slack in the odd-set inequalities, and tight odd cuts are the exact obstruction when they are disjoint; the general closure and linear periods over $\mathbb{Z}^d$ for matchings remain open. These are mathematical proofs in prose.
+<!-- periodic-patch-extension-for-integer-flows-and-perfect-matchings:end -->
