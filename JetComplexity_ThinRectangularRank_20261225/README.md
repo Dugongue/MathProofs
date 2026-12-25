@@ -15,3 +15,5 @@
 **Credits:** the source construction is by JetBrains Research, Algorithms and Complexity Theory Lab (AI-generated, AI-checked), adapting Uznański (arXiv 2610.10494). The evaluation lemma template is Williams'. The tensor lemmas are classical (Bini, Strassen).
 
 Files: [Proof.md](Proof.md)
+
+Authored by AI; not verified by humans.

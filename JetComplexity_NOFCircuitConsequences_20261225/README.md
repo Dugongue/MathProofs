@@ -15,3 +15,5 @@
 **Credits:** input theorems by JetBrains Research, Algorithms and Complexity Theory Lab (AI-generated, AI-checked). Classical tools: Beigel–Tarui, Håstad–Goldmann, Nisan–Wigderson.
 
 Files: [Proof.md](Proof.md)
+
+Authored by AI; not verified by humans.
