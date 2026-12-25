@@ -14279,3 +14279,12 @@ For four-tensors over a finite field whose balanced flattening is singular, a pr
 
 For the Erdős similarity problem we show that deleting a null set from a host to kill all affine copies of a null sequence A is equivalent to non-universality, and is blocked by any measure on copies with absolutely continuous projections in the directions of A. For every A with a_(n+1) ≤ a_n/16 eventually, hosts obtained by independent random deletion of grid cells with summable weights almost surely carry such measures, of dimension 2, so they can never be repaired; their scale sets have positive measure, and independent thinning never removes all copies from a host whose scale set has positive dimension. These are mathematical proofs in prose.
 <!-- random-cell-hosts-carry-copy-measures-of-lacunary-sequences:end -->
+
+
+<!-- rank-two-three-fold-unbiased-triples-with-a-real-hadamard-pair:start -->
+### Rank-two three-fold unbiased triples with a real Hadamard pair
+
+[Overview](RankTwoThreeFoldUnbiasedTriplesWithARealHadamardPair/README.md) · [Proofs](RankTwoThreeFoldUnbiasedTriplesWithARealHadamardPair/Proof.md)
+
+We classify the rank-two three-fold unbiased triples of four-outcome measurements (the building blocks of maximally incompatible triples) that contain a real Hadamard pair: each is equivalent to a member of an explicit quaternionic family $\mathcal F_3(r)$ whose classes form a three-parameter set, and we give a second explicit family $\mathcal F_2(\alpha,\beta)$ with no real Hadamard pair. Whether these two families exhaust all rank-two triples remains open. These are mathematical proofs in prose.
+<!-- rank-two-three-fold-unbiased-triples-with-a-real-hadamard-pair:end -->
