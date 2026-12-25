@@ -14526,3 +14526,10 @@ Crossover of the AI-generated jet-complexity/ai-complexity-notes manuscripts (Pa
 
 Frankl's union-closed sets conjecture (open). Proved for families that are dense relative to the number k of generating sets: it holds when the family has at least 2^(k-1) members, and when it has at least 2^0.7 k^(-1/20) 2^k members, so any fixed proportion of 2^k suffices for large k. Also proved when all but s generators are pairwise disjoint and the number of disjoint ones is at least s^3 4^(s-1). Status: hand proof, not independently audited.
 <!-- frankl-generator-dense-families:end -->
+
+
+<!-- frankl-dense-regime-numerical-constant:start -->
+## [FranklDenseRegimeNumericalConstant](FranklDenseRegimeNumericalConstant/README.md)
+
+Frankl's union-closed sets conjecture for dense families (the general conjecture is open). Proved by hand: every union-closed U ⊆ 2^[n] with |U| ≥ (1/2 − 1/13)·2^n has an element in at least half its members. This puts a number on Karpas's absolute constant c. The Friedgut–Kalai–Naor and Kindler–Safra theorems are replaced by a short cosine-product rounding argument, so the only outside input is Kotlov's theorem on subgraphs of the cube. Also: a classification of the equality cases at density exactly 1/2 without Kindler–Safra. Status: written proof, not independently audited.
+<!-- frankl-dense-regime-numerical-constant:end -->
