@@ -13865,3 +13865,12 @@ A reversible rule on a fixed ten-vertex graph realizes any computably enumerable
 
 Exact comparison in every product context, joint spectral realization of convex objectives, prescribed Gaussian fluctuations in ordinary maximum codes, and first-order observation of unordered path powers. The halting-degree construction uses a varying graph family. Proofs are in prose.
 <!-- optimization-preservation-contexts:end -->
+
+
+<!-- capacity-compression-codes:start -->
+### Compression of zero-error coding problems
+
+[Overview](CapacityCompression/Overview.md) · [Arithmetic in every maximum code](CapacityCompression/Codes.md) · [Imperfect codes](CapacityCompression/Robust.md) · [Absorption](CapacityCompression/Absorption.md) · [Optimizer prices](CapacityCompression/Prices.md) · [Calibration](CapacityCompression/Calibration.md) · [Local representation](CapacityCompression/Local.md)
+
+A fixed finite graph forces arithmetic in every maximum code. A first-order count has halting-degree growth even when exponentially many words may be missing. Separate results characterize finite expression replacement and local preservation of optimized prices. The question for ordinary Shannon capacity of a single finite graph remains open.
+<!-- capacity-compression-codes:end -->
