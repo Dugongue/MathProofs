@@ -14198,3 +14198,12 @@ We prove $\operatorname{tree}(G)\ge 2\operatorname{rad}(G)/\delta(G)$ for all gr
 
 For a 3x3 integer matrix M with irreducible characteristic polynomial f, the tensor rank of the pencil sI+tM over the integers is 5 if f has no root modulo 2 and 4 if it has one (assuming odd index of Z[theta] in the maximal order and an invertible ideal class), independently of the ideal class; every optimal rational decomposition is a twisted interpolation decomposition, and over Z[1/(n-1)!] the rank equals the rational rank n+1 in every dimension. Whether the hypotheses for the value 4 can be dropped, and the integral rank for n at least 4, remain open. These are mathematical proofs in prose.
 <!-- integral-tensor-rank-of-the-cubic-matrix-pencil-is-decided-modulo-two:end -->
+
+
+<!-- johnson-families-meet-rosenfeld-face-colouring-bound:start -->
+### Johnson families meeting Rosenfeld's face-colouring bound, and a first-moment barrier
+
+[Overview](JohnsonFamiliesMeetRosenfeldFaceColouringBound/README.md) · [Proofs of the tight families and the barrier](JohnsonFamiliesMeetRosenfeldFaceColouringBound/Proof.md)
+
+We show that complete families of triples on $6$ points, or on $n\equiv4\pmod 6$ points, need exactly $r+d-1$ colours in Rosenfeld's face-colouring problem, so the conjectured bound would be best possible for $d=3$ and infinitely many $r$, and, through complements and line graphs, for $r=3,4$ along infinite sequences of $d$. We also prove that the first-moment criterion behind the known counterexamples for $d\ge6$ can never certify more than $r+d-1$ colours in uniformities $2$ to $5$, and in any uniformity $d$ once $r+d-1\ge e^d$, so for fixed $d$ it applies to at most finitely many $r$; whether the bound holds for $d=3,4,5$ remains open. These are mathematical proofs in prose.
+<!-- johnson-families-meet-rosenfeld-face-colouring-bound:end -->
