@@ -14378,3 +14378,12 @@ We determine the possible symmetry groups of honeycomb arrays (hexagonal Costas 
 
 We prove that $r^2(F_r(t)-t)$ along $t=2+\lambda/r^2$ converges to an explicit elliptic-integral function $\Phi(\lambda)$, answering a question of Traverso Gianini on the theta number of generalized Mycielskians, and we determine the second-order term $-\Phi(\lambda)K(k)/(E(k)\,r)$, which corresponds to an effective height $r+\frac12$. Uniformity in $\lambda$ and higher-order terms remain open. These are mathematical proofs in prose.
 <!-- theta-of-generalized-mycielskians-near-two-elliptic-limit:end -->
+
+
+<!-- triangle-free-spanning-subgraphs-and-clique-transversals:start -->
+### Triangle-free spanning subgraphs and the Erdős–Gallai clique-transversal problem
+
+[Overview](TriangleFreeSpanningSubgraphsAndCliqueTransversals/README.md) · [Triangle-free spanning subgraphs and clique transversals](TriangleFreeSpanningSubgraphsAndCliqueTransversals/Proof.md)
+
+We prove that a graph has a set of $H(n)$ vertices containing no maximal clique of size at least two whenever it has a triangle-free spanning subgraph meeting all such cliques in an edge; consequently every counterexample to the Erdős–Gallai question (Erdős problem 151) arrows $(3,3)^e$, the answer is yes for all $4$-colourable (in particular planar) graphs and for graphs with at most two triangles per edge, and minimal counterexamples satisfy explicit deletion constraints. The general problem remains open. These are mathematical proofs in prose.
+<!-- triangle-free-spanning-subgraphs-and-clique-transversals:end -->
