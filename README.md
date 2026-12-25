@@ -13928,3 +13928,12 @@ We construct three explicit graphs with multiplicative Shannon capacities whose 
 
 We classify the rank-two completions of six $9\times8$ binary partial matrices with 29 observed entries: one has none over any field, two are rational, and three are the elliptic curves $11a3$, $14a4$ and $37a1$ minus explicit rational points, over every field. Consequences include completion counts $p-4-a_p$ given by the level-11 newform, an explicit bijection between completions over $\mathbb F_q$ and isomorphism classes of elliptic curves with a point of order 11 (up to five degenerate completions when $q\equiv\pm1\pmod{11}$), completions over $\mathbb R$ and every $\mathbb Q_p$ but not over $\mathbb Q$ for two patterns, and an infinite Somos-4 family of rational completions for the third; a moduli interpretation of the level-14 pattern remains open. These are mathematical proofs in prose.
 <!-- binary-rank-two-completion-patterns-and-modular-curves:end -->
+
+
+<!-- binomial-gcd-index-three-counterexample-structure:start -->
+### Structure of counterexamples to the Erdős–Szekeres binomial gcd question for i = 3
+
+[Overview](BinomialGcdIndexThreeCounterexampleStructure/README.md) · [Proof of the structure theorem](BinomialGcdIndexThreeCounterexampleStructure/Proof.md)
+
+For Erdős Problem #699 with i = 3, we prove that any counterexample (n, j) has 4 | n, 2j < n, gcd(n, j) < n^{1/3}, odd part of n below 3n^{1/3}, and n/gcd(n, j) equal to 2^c or 3·2^c, and we give an explicit parametrisation of n. Whether a counterexample exists remains open. These are mathematical proofs in prose.
+<!-- binomial-gcd-index-three-counterexample-structure:end -->
