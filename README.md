@@ -14216,3 +14216,12 @@ We show that complete families of triples on $6$ points, or on $n\equiv4\pmod 6$
 
 Using the Kellner–Sondow digit-sum formula, a new counting lemma for primes just above $\sqrt m$, and Dusart's explicit estimate for $\theta(x)$, we prove that every solution of Kellner's equation $a(n-1)=\mathrm{rad}(n+1)$ (OEIS A195441) has $n+1<3\,594\,641^2$, that the nine conjectured values are solutions, and the same bound for Bernoulli polynomials with integral derivative. Showing that there are no further solutions below the bound remains open. These are mathematical proofs in prose.
 <!-- kellner-radical-equation-has-explicitly-bounded-solutions:end -->
+
+
+<!-- label-rotation-congruences-for-homomorphism-closed-graph-classes:start -->
+### Rotating labels: congruences for labelled graph classes closed under homomorphisms
+
+[Overview](LabelRotationCongruencesForHomomorphismClosedGraphClasses/README.md) · [Congruences](LabelRotationCongruencesForHomomorphismClosedGraphClasses/Congruences.md) · [Threshold-three degree](LabelRotationCongruencesForHomomorphismClosedGraphClasses/ThresholdThreeDegree.md)
+
+Rotating $p$ vertex labels gives explicit congruences modulo every prime for the number of labelled graphs in any class closed under homomorphic equivalence: for example the number of labelled bipartite graphs is odd iff $n\not\equiv2\pmod3$ and is periodic modulo every odd prime $p$ with period dividing $p-1$, labelled 3-colourable graphs obey the Padovan recurrence modulo 3, and $210$ divides the number of triangle-free graphs with no homomorphism to $C_5$. The same method gives the exact degree over $\mathbb F_2$ and $\mathbb F_3$ of every graph property increasing under homomorphisms whose smallest accepted clique is a triangle, hence real degree $\binom n2$ unless $n\equiv2\pmod 6$; that residue class remains open. These are mathematical proofs in prose.
+<!-- label-rotation-congruences-for-homomorphism-closed-graph-classes:end -->
