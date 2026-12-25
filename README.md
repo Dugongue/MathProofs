@@ -14621,3 +14621,10 @@ Barrier for the short-chain route in jet-complexity/ai-complexity-notes paper 04
 
 Frankl's union-closed sets conjecture (open). Proved: the conjecture is equivalent to its restriction to families with at least ε_n·2ⁿ members, for any sequence ε_n → 0, because every counterexample extends to counterexamples of the same positive density on all larger ground sets. It is also equivalent to the statement that, for every s, a union-closed family containing all supersets of some s-point set has an element in at least half its members; this is proved here for s ≤ 3. Status: written hand proofs, not independently audited.
 <!-- frankl-positive-density:end -->
+
+
+<!-- frankl-balanced-sets:start -->
+### [Balanced sets in union-closed families](FranklBalancedSets/README.md)
+
+[Mathematical proof](FranklBalancedSets/Proof.md) · Frankl's union-closed sets conjecture is open. Call a set of points good if at least as many members contain it as are disjoint from it. Proved: Frankl's conjecture is equivalent to the statement that the points of every union-closed family can be ordered so that every initial segment is good, and to the statement that some two frequencies always add up to at least the family size. Unconditionally, good sets exist for every size at least n/2 (previously about 2n/3). The proof uses a sharp lemma: among any u+1 subsets of a u-set, some nonempty subfamily J has an intersection of size exactly |J|-1. This answers two questions of Bouchard. Hand proofs, not independently audited.
+<!-- frankl-balanced-sets:end -->
