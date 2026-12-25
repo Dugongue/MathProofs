@@ -14324,3 +14324,12 @@ We prove that an isomorphism test that accepts a graph when the matrices built f
 
 We prove that $F(n) = \sup_{k\ge 3}\omega(n+k)\log\log k/\log k$ is at least $6\log\log 2314/\log 2314 = 1.58565\ldots$ for all $n$ outside an explicit set with $O((\log x)^5)$ elements up to $x$, and that for each fixed $K$ the maximum over shifts $3 \le k \le K$ stays bounded along infinitely many $n$, so bounded shifts alone cannot give $F(n)\to\infty$. Whether $F(n)\to\infty$ remains open. These are mathematical proofs in prose.
 <!-- shifted-prime-factor-maxima-outside-a-thin-smooth-set:end -->
+
+
+<!-- sidon-sets-with-one-repeated-sum-stability-and-symmetric-reduction:start -->
+### Sets with at most one repeated sum (Erdős Problem #864): stability near $\sqrt2$ and reduction to symmetric sets
+
+[Overview](SidonSetsWithOneRepeatedSumStabilityAndSymmetricReduction/README.md) · [Sets with at most one repeated sum: stability near $\sqrt2$, reduction to symmetric sets, and a modular transfer](SidonSetsWithOneRepeatedSumStabilityAndSymmetricReduction/Proof.md)
+
+We prove that a set in $[1,N]$ with at most one repeated pairwise sum and size close to $\sqrt{2N}$ contains a symmetric such set of almost the same size, and that symmetric sets correspond exactly to Sidon sets avoiding $b_1+b_2+b_3=b_4$ (or its shift by one); consequently the trivial bound $\sqrt2$ can be improved if and only if such Sidon sets have density below $1$, and we link the problem to cyclic packings of radius-2 Lee spheres. Erdős's conjectured constant $2/\sqrt3$ remains open. These are mathematical proofs in prose.
+<!-- sidon-sets-with-one-repeated-sum-stability-and-symmetric-reduction:end -->
