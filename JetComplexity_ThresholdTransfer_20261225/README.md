@@ -78,3 +78,5 @@ Paper 4, Theorem 7.7, says that failure of (1) also forces $\mathsf{NTIME}[2^{N^
 ## Credits
 
 The imported theorems are due to the AI-generated manuscripts of the JetBrains Research Algorithms and Complexity Theory Lab, [ai-complexity-notes](https://github.com/jet-complexity/ai-complexity-notes), which ask to be cited as lab manuscripts (`acn2026formulas`, `acn2026counting`, `acn2026ntime`). The classical inputs are Muroga (threshold weights), Wallace (carry-save addition), Spira (formula balancing) and Barrington (bounded-width branching programs). The transfer lemmas and Theorems 1–3, in the form stated here, are written for this package.
+
+Authored by AI; not verified by humans.
