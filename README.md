@@ -14045,3 +14045,12 @@ For Erdős Problem #677 we prove explicit constraints on any disjoint pair of bl
 
 We prove that every equivariant affine reduction from d-tensor isomorphism over a finite field to a problem built from tensor products of at most three modules uses a module of dimension at least n^{⌈d/3⌉}, so quartic tensors and quartic forms cannot be compressed below quadratic dimension this way. Whether non-functorial or higher-degree reductions can do better remains open. These are mathematical proofs in prose.
 <!-- equivariant-reductions-of-quartic-tensors-to-cubic-need-quadratic-dimension:end -->
+
+
+<!-- even-distance-bounded-graphs-have-quadratic-order:start -->
+### Graffiti.pc Conjecture 189: graphs with few vertices at even distance have quadratic order
+
+[Overview](EvenDistanceBoundedGraphsHaveQuadraticOrder/README.md) · [Graphs with few vertices at even distance: structural lemmas and an order bound](EvenDistanceBoundedGraphsHaveQuadraticOrder/Proof.md)
+
+We prove that a connected graph in which every vertex has at most $d_2+1$ vertices at even distance, $d_2$ the second smallest degree, has at most $(d_2+1)^2$ vertices (at most $(d_2+1)^2-1$ when $d_2\ge 2$), so the Hamiltonian path conjecture for such graphs is a finite problem for each fixed $d_2$; we also give local structural lemmas and settle $d_2=1$. The conjecture itself, and whether the order is linear in $d_2$, remain open. These are mathematical proofs in prose.
+<!-- even-distance-bounded-graphs-have-quadratic-order:end -->
