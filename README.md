@@ -14507,3 +14507,8 @@ Frankl's union-closed sets conjecture (open). Proved: the conjecture is equivale
 
 Written proof, not independently audited.
 <!-- enp-formula-closure-20261225:end -->
+
+
+<!-- frankl-three-point-transversals:start -->
+- [Frankl's conjecture is equivalent to its case with a three-point transversal](FranklThreePointTransversals/README.md). If two points meet every nonempty member of a union-closed family, one of them lies in at least half the members. With three points the restriction is empty: Frankl's conjecture holds if and only if it holds for families with a three-point transversal, and the best constants agree. Also: lattice breadth equals VC-dimension and bounds the transversal number, a short proof of the known breadth-two theorem, and minimum transversals containing no point of frequency one half. Frankl's conjecture and its breadth-three case remain open. Informal hand proofs, for review.
+<!-- frankl-three-point-transversals:end -->
