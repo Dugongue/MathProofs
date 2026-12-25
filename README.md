@@ -14036,3 +14036,12 @@ We prove that $\omega\binom nk = (1+o(1))k\sum_{k<p<n}1/p$ holds for almost all 
 
 For Erdős Problem #677 we prove explicit constraints on any disjoint pair of blocks of k consecutive integers with equal lcm: the blocks are at distance at least about 0.35√(km), all large cross gcds share a single ratio so that all but ⌈k/2⌉ elements of each block are O(√(km))-powersmooth, the ratio interval contains no fraction of height below about (ln m)/2.08, and for huge m every element is (k−1)!√(2(m+k))-powersmooth. Whether such blocks exist for any k ≥ 3 remains open. These are mathematical proofs in prose.
 <!-- equal-lcm-blocks-are-nearly-powersmooth:end -->
+
+
+<!-- equivariant-reductions-of-quartic-tensors-to-cubic-need-quadratic-dimension:start -->
+### Equivariant reductions from d-tensors to degree-three problems need dimension n^{⌈d/3⌉}
+
+[Overview](EquivariantReductionsOfQuarticTensorsToCubicNeedQuadraticDimension/README.md) · [Proof](EquivariantReductionsOfQuarticTensorsToCubicNeedQuadraticDimension/Proof.md)
+
+We prove that every equivariant affine reduction from d-tensor isomorphism over a finite field to a problem built from tensor products of at most three modules uses a module of dimension at least n^{⌈d/3⌉}, so quartic tensors and quartic forms cannot be compressed below quadratic dimension this way. Whether non-functorial or higher-degree reductions can do better remains open. These are mathematical proofs in prose.
+<!-- equivariant-reductions-of-quartic-tensors-to-cubic-need-quadratic-dimension:end -->
