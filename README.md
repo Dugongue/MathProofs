@@ -13901,3 +13901,12 @@ For $n\ge14$ and $3\le m\le\binom n2-3$, a uniformly random $m$-dimensional spac
 
 If the zero set of a bilinear map over $\mathbb F_q$ contains a geometrically irreducible $\mathbb F_q$-rational subvariety of codimension $h\le4$, then it has at least $q^{a+b-h}$ rational points; hence analytic rank is at most geometric rank for every tensor of geometric rank at most four with a rational top component, over every finite field. We also exclude quadric hypersurface projections up to codimension seven and reduce a hypothetical counterexample of geometric rank five to two explicit configurations, whose existence remains open. These are mathematical proofs in prose.
 <!-- analytic-rank-at-most-geometric-rank-four-with-rational-top-component:end -->
+
+
+<!-- analytic-rank-of-graph-tensors-is-a-hard-core-free-energy:start -->
+### The analytic rank of a graph tensor is a hard-core lattice-gas free energy
+
+[Overview](AnalyticRankOfGraphTensorsIsAHardCoreFreeEnergy/README.md) · [Proof](AnalyticRankOfGraphTensorsIsAHardCoreFreeEnergy/Proof.md)
+
+We prove that the bias over $\mathbb F_q$ of the graph tensor of a properly $3$-coloured graph equals $q^{-n}$ times the hard-core partition function of the graph at activity $q-1$, and derive colouring independence, a twin blow-up description of field extensions, hardness of approximating the analytic rank for every fixed field together with algorithms for small fields, and a period-two oscillation of the marginal analytic rank on deep trees beyond the Bethe threshold. The complexity at a few small pairs of field size and degree, including the critical case of $\mathbb F_5$ at degree $3$, remains open. These are mathematical proofs in prose.
+<!-- analytic-rank-of-graph-tensors-is-a-hard-core-free-energy:end -->
