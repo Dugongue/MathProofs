@@ -13973,3 +13973,12 @@ We prove in ZFC that the least number of slow sequences that one set of positive
 
 The signed count (by parity of the number of edges) of 2-connected spanning subgraphs vanishes for every graph with a clique separator; this reduces the signed count of 2-connected graphs that are not 1-tough to a sum over "atoms", which are shown to have at least nine vertices, so the 1-tough graphs on $n$ vertices have signed count $-(n-2)!$ for $3\le n\le8$, separately for each scattering number and each toughness value below $1$. A related count $I(m)$ of 1-tough graphs with a prescribed degree-two vertex satisfies $I(1)=I(2)=1$ and $I(p)\equiv-1 \pmod p$ for primes $p$; whether the 1-tough count equals $-(n-2)!$ for all $n$, and whether $I(m)=(m-1)!$, remain open. These are mathematical proofs in prose.
 <!-- clique-separators-and-signed-counts-of-one-tough-graphs:end -->
+
+
+<!-- curved-two-summand-avoidance-under-nested-depth-windows:start -->
+### Curved two-summand avoidance under nested depth windows
+
+[Overview](CurvedTwoSummandAvoidanceUnderNestedDepthWindows/README.md) · [The configuration lemma](CurvedTwoSummandAvoidanceUnderNestedDepthWindows/ConfigurationLemma.md) · [Smooth images of two sequences](CurvedTwoSummandAvoidanceUnderNestedDepthWindows/CurvedImages.md) · [Higher dimensions](CurvedTwoSummandAvoidanceUnderNestedDepthWindows/HigherDimensions.md)
+
+Extending the mask-and-phase method of the two-summand theorem for the Erdős similarity problem, we prove that one compact set of measure close to 1 avoids every nondegenerate C² image G(X×Y) of two convergent sequences whose depth sets satisfy a nested-window condition; for example {1+2^(-2^n)}·{1+e^(-m²)} is not universal, and so are polynomial images P(X+Y+Z) of every degree. We characterise the window condition exactly when one depth set is lacunary and log-syndetic, and show that the window condition fails for X = Y = {1+2^(-2^n)}, which remains open. These are mathematical proofs in prose.
+<!-- curved-two-summand-avoidance-under-nested-depth-windows:end -->
