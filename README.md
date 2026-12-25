@@ -14519,3 +14519,10 @@ Written proof, not independently audited.
 
 Crossover of the AI-generated jet-complexity/ai-complexity-notes manuscripts (Paper 4: NSUBEXP not in NC¹, with Papers 1 and 2). Conditional on those claims: NTIME[2^{N^{1/log* N}}] is not in non-uniform TC⁰, average-case on infinitely many lengths, for arbitrary real weights and depth (log log N)^{1/2-o(1)}. The same holds in (NTIME∩coNTIME)/1. An arbitrary-weight E^NP threshold bound, oracle-free bounded-width branching program bounds, and a Circuit-Value dichotomy (P not in NC¹ quantitatively, or nontrivial Circuit-#SAT with advice) are also included. Status: informal, for review.
 <!-- jetcomplexity-thresholdtransfer-20261225:end -->
+
+
+<!-- frankl-generator-dense-families:start -->
+## [FranklGeneratorDenseFamilies](FranklGeneratorDenseFamilies/README.md)
+
+Frankl's union-closed sets conjecture (open). Proved for families that are dense relative to the number k of generating sets: it holds when the family has at least 2^(k-1) members, and when it has at least 2^0.7 k^(-1/20) 2^k members, so any fixed proportion of 2^k suffices for large k. Also proved when all but s generators are pairwise disjoint and the number of disjoint ones is at least s^3 4^(s-1). Status: hand proof, not independently audited.
+<!-- frankl-generator-dense-families:end -->
