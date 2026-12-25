@@ -14126,3 +14126,12 @@ We prove that for every prime power $q\ge3$ no $4$- or $6$-dimensional space of 
 
 For Erdős Problem #475 we prove, with explicit thresholds and complete hand proofs, that for every prime p ≥ 127 every set of at least p − 4 nonzero residues mod p has an ordering with distinct partial sums, and for p ≥ 199 the same for sets of size p − 5 whose complement contains a pair {x, −x} or its own sum. The remaining cases of size p − 5, and the small primes below the thresholds, remain open in this approach. These are mathematical proofs in prose.
 <!-- graham-rearrangement-for-sets-missing-few-residues:end -->
+
+
+<!-- graph-gated-etale-tensors-and-the-oscillation-amplitude-barrier:start -->
+### Graph-gated étale tensors and the oscillation amplitude barrier
+
+[Overview](GraphGatedEtaleTensorsAndTheOscillationAmplitudeBarrier/README.md) · [Proofs](GraphGatedEtaleTensorsAndTheOscillationAmplitudeBarrier/Proof.md)
+
+For tensors over a finite field built from a permutation and an invariant digraph, we compute the zero count over every extension field, the geometric rank $2n-\alpha(G)$ and the analytic-rank oscillation pattern $\alpha(G)-\alpha_{\varphi^m}(G)$. This realises every admissible pattern in small formats, and a new inequality $2\alpha(G)-\alpha_\psi(G)\le n$ shows that the oscillation amplitude in this family never exceeds one third of the geometric rank, sharply. Minimal formats and exact finite-field versions remain open. These are mathematical proofs in prose.
+<!-- graph-gated-etale-tensors-and-the-oscillation-amplitude-barrier:end -->
