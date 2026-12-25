@@ -14288,3 +14288,12 @@ For the Erdős similarity problem we show that deleting a null set from a host t
 
 We classify the rank-two three-fold unbiased triples of four-outcome measurements (the building blocks of maximally incompatible triples) that contain a real Hadamard pair: each is equivalent to a member of an explicit quaternionic family $\mathcal F_3(r)$ whose classes form a three-parameter set, and we give a second explicit family $\mathcal F_2(\alpha,\beta)$ with no real Hadamard pair. Whether these two families exhaust all rank-two triples remains open. These are mathematical proofs in prose.
 <!-- rank-two-three-fold-unbiased-triples-with-a-real-hadamard-pair:end -->
+
+
+<!-- real-golomb-rulers-two-coset-and-rank-one-reductions:start -->
+### Real Golomb rulers: rank-one, two-coset and rounding reductions
+
+[Overview](RealGolombRulersTwoCosetAndRankOneReductions/README.md) · [Reductions](RealGolombRulersTwoCosetAndRankOneReductions/Proof.md)
+
+We prove elementary restrictions on a real ruler shorter than the optimal Golomb ruler: one-parameter families reduce to small denominators, marks in two cosets of the integers reduce to a strictly shorter half-integral example unless the offset is one half, and any Golomb rounding of such a ruler is an optimal Golomb ruler whose chamber contains it; half-integral rulers and their two roundings are characterised exactly. Whether real and integer optima agree for all numbers of marks remains open, as does the existence of half-integral counterexamples. These are mathematical proofs in prose.
+<!-- real-golomb-rulers-two-coset-and-rank-one-reductions:end -->
