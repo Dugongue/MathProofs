@@ -14351,3 +14351,12 @@ Sun's conjecture that the fractional parts of $\sigma_k(n)/n^k$ are distinct for
 
 We show that the standard graph tensor of a graph without a fractional perfect matching lies in the null cone for SL x SL x SL, and that its orbit is not closed whenever some edge lies in no perfect matching of the bipartite double cover. The vertex-edge incidence tensor of a regular graph has a closed orbit, which yields a polynomial-time reduction from graph isomorphism to orbit closure intersection for 3-tensors; polystability of the graph tensor for regular graphs remains open. These are mathematical proofs in prose.
 <!-- stability-of-graph-tensors-and-orbit-closure-hardness:end -->
+
+
+<!-- shattering-capacity-and-rational-chains:start -->
+### [Shattering, delayed capacity and rational chains](ShatteringCapacityAndRationalChains/Overview.md)
+
+[Affine and quadratic families of planes](ShatteringCapacityAndRationalChains/vc.md) · [Hidden Shannon capacity](ShatteringCapacityAndRationalChains/capacity.md) · [Minimal fields](ShatteringCapacityAndRationalChains/Spectra.md) · [Random field probabilities](ShatteringCapacityAndRationalChains/dynamics.md) · [Identical probabilities and different spectra](ShatteringCapacityAndRationalChains/Joint.md)
+
+Informal proofs. The three arithmetic applications use Barez's preprint criterion for rational chains.
+<!-- shattering-capacity-and-rational-chains:end -->
