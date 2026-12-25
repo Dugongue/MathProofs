@@ -13946,3 +13946,12 @@ For Erdős Problem #699 with i = 3, we prove that any counterexample (n, j) has 
 
 We prove that the border subrank of the direct sum of k copies of the W-tensor is exactly k for k = 2 and k = 3, over every algebraically closed field, using auxiliary corner functionals carried to the limit by compactness and a determinantal contraction that separates the unit tensor. As consequences, the border subrank of the graph tensor equals the matching number for every properly 3-coloured graph with matching number at most 2 and for every such graph on at most 7 vertices; the case of four copies of W and the general graph question remain open. These are mathematical proofs in prose.
 <!-- border-subrank-of-two-and-three-copies-of-the-w-tensor:end -->
+
+
+<!-- borel-complexity-of-measure-universal-patterns:start -->
+### Borel complexity and genericity of measure-universal patterns
+
+[Overview](BorelComplexityOfMeasureUniversalPatterns/README.md) · [Borel complexity and genericity of measure-universal patterns](BorelComplexityOfMeasureUniversalPatterns/Proof.md)
+
+From the finite-blocker characterisation of non-universality we prove that measure-universal decreasing null sequences form a meagre F-sigma set (so the generic sequence, and the generic sequence with all ratios at most a fixed gamma < 1, is non-universal), that universal compact sets form a dense meagre F-sigma in the hyperspace of [0,1], and that the Erdős similarity conjecture is a lightface Pi-1-1 sentence, hence unchanged by forcing. Tail invariance of non-universality remains open. These are mathematical proofs in prose.
+<!-- borel-complexity-of-measure-universal-patterns:end -->
