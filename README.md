@@ -14072,3 +14072,12 @@ For every $n\ge3$, every monotone graph property lying between Hamiltonicity and
 
 We prove a sharp inequality between the intrinsic variance and the mean resultant length of N points on a circle, and deduce the exact Hilbert distortion of the tori of the dual root lattices A_n^* in every dimension, confirming that uniform weights on the roots are optimal; we also show that the tori of the root lattices A_n have unbounded distortion, that the face-centred cubic torus has distortion pi over the square root of 3, and that the natural lower bound for D_n is exact for n = 3, 4 and fails for n at least 256. The exact distortion of the A_n tori, of D_n for intermediate n, and of E_6 and E_7 remains open. These are mathematical proofs in prose.
 <!-- exact-hilbert-distortion-of-permutohedral-and-root-lattice-tori:end -->
+
+
+<!-- exact-non-rigidity-probability-of-random-alternating-spaces:start -->
+### Transvections and the exact probability that a random alternating matrix space is non-rigid
+
+[Overview](ExactNonRigidityProbabilityOfRandomAlternatingSpaces/README.md) · [Exact non-rigidity probability](ExactNonRigidityProbabilityOfRandomAlternatingSpaces/Proof.md)
+
+For a uniformly random $m$-dimensional space of alternating $n\times n$ matrices over $\mathbb F_q$ with fixed $m\ge3$, the probability of a non-scalar automorphism is determined up to a factor $1+O(q^{-(m-2)n+m^2+5m+8})$; it equals the probability of a near-radical vector, whose transvections fix the space, and not that of the diagonal-type event suggested in the literature. Also proved: the second-order term of the enumeration of congruence classes, the typical automorphism group of a non-rigid space, and the $p$-group consequence; the range $(n-5)/4<m\le N/2$ and small $n$ remain open. These are mathematical proofs in prose.
+<!-- exact-non-rigidity-probability-of-random-alternating-spaces:end -->
