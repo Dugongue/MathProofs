@@ -126,3 +126,5 @@ When q−j = O(1), the treewidth increase is a constant and is absorbed into C�
 ## Credits
 
 All black-box theorems are from the JetBrains Research Algorithms and Complexity Theory Lab manuscripts in [ai-complexity-notes](https://github.com/jet-complexity/ai-complexity-notes), which were AI-generated and AI-audited. Santhanam–Williams (2015) is cited for comparison. The reductions in §§2–5 are new here and are informal.
+
+Authored by AI; not verified by humans.
