@@ -56,3 +56,5 @@ Here $\log(tB)\le 3\log(s+1)+\log(e+1)+11$. Paper 4's estimate (wide ratios, pro
 ## Credits
 
 The construction and every imported inequality are due to the AI-generated manuscripts of the JetBrains Research Algorithms and Complexity Theory Lab, [ai-complexity-notes](https://github.com/jet-complexity/ai-complexity-notes), cited as lab manuscripts (`acn2026ntime`, `acn2026formulas`, `acn2026counting`). The upper-bound analysis, the re-check of the threshold-transfer package, and Theorems 1–2 in the form stated here are written for this package.
+
+Authored by AI; not verified by humans.
