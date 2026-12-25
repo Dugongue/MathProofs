@@ -13982,3 +13982,12 @@ The signed count (by parity of the number of edges) of 2-connected spanning subg
 
 Extending the mask-and-phase method of the two-summand theorem for the Erdős similarity problem, we prove that one compact set of measure close to 1 avoids every nondegenerate C² image G(X×Y) of two convergent sequences whose depth sets satisfy a nested-window condition; for example {1+2^(-2^n)}·{1+e^(-m²)} is not universal, and so are polynomial images P(X+Y+Z) of every degree. We characterise the window condition exactly when one depth set is lacunary and log-syndetic, and show that the window condition fails for X = Y = {1+2^(-2^n)}, which remains open. These are mathematical proofs in prose.
 <!-- curved-two-summand-avoidance-under-nested-depth-windows:end -->
+
+
+<!-- deficient-multipliers-reduce-to-almost-perfect-numbers:start -->
+### The OEIS A215926 conjectures and almost perfect numbers
+
+[Overview](DeficientMultipliersReduceToAlmostPerfectNumbers/README.md) · [Smallest deficient multipliers and almost perfect numbers](DeficientMultipliersReduceToAlmostPerfectNumbers/Proof.md)
+
+We prove that the conjecture "every term of A215926 is 3 or a power of 2" is equivalent to the classical open problem of whether every almost perfect number is a power of 2, and that it implies the conjecture on first occurrences of powers of 2, half of which we prove unconditionally. The remaining half is reduced to excluding almost perfect non-powers of 2 from explicit short intervals, which remains open. These are mathematical proofs in prose.
+<!-- deficient-multipliers-reduce-to-almost-perfect-numbers:end -->
