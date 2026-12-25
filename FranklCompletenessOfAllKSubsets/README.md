@@ -27,7 +27,7 @@ Frankl-complete means that every finite union-closed family containing these set
 
 ## Relation to recent preprints
 
-We compared the theorem with four Hexagon preprints of December 2026 and found the criterion in none of them. The search was not exhaustive.
+We compared the theorem with five preprints of December 2026, four on Hexagon and one on Zenodo, and found the criterion in none of them. The search was not exhaustive.
 
 | Preprint | Relation |
 |---|---|
@@ -35,6 +35,7 @@ We compared the theorem with four Hexagon preprints of December 2026 and found t
 | Long, 2612.04927v2 | Leading constant of $FC(k,n)$ for fixed $k\ge4$. No overlap with the criterion. |
 | Long, 2612.06648v1 | Classifies all triple systems, so it contains our case $k=3$, which was already known. |
 | Long, 2612.01186v1 | Exact for linear systems, which meets our class only at $k=2$. Its general sufficient condition gives $n\ge2^{k-1}$ for all $k$-subsets, inside the Gao–Yu range. |
+| Bai, doi:10.5281/zenodo.25519906 | Its local theorem gives completeness when the generated family has more than $2^{n-2}$ members. This is part of the sufficiency direction, not the full criterion: it misses all 5-subsets of a 7-set. |
 
 ## Credits
 

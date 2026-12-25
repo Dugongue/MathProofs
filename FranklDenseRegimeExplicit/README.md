@@ -1,6 +1,6 @@
 # Frankl's conjecture in the dense regime: a master identity, explicit bounds, and the equality cases at density 1/2
 
-**Status:** informal, for review. Frankl's conjecture itself remains **open**. **The density range is not the best known:** C. D. Long (Hexagon 2612.01185v1, December 2026) claims Frankl's conjecture for every union-closed family of cube density at least 17/48, which implies the bounds in rows 4 and 6 (see "Comparison with Long" below). Everything below is proved by hand from two cited inputs: Karpas's upper-shadow theorem, which rests on Kotlov's theorem, and, for Theorem 5 and Corollary 6 only, the Kindler–Safra level-2 theorem.
+**Status:** informal, for review. Frankl's conjecture itself remains **open**. **The density range is not the best known:** C. D. Long (Hexagon 2612.01185v1, December 2026) claims Frankl's conjecture for every union-closed family of cube density at least 17/48, and X. Bai (Zenodo 25519906, 22 December 2026) claims it at density 83/384 ≈ 0.216, the lowest threshold we found. Either claim implies the bounds in rows 4 and 6 (see "Comparison with Long" below). Everything below is proved by hand from two cited inputs: Karpas's upper-shadow theorem, which rests on Kotlov's theorem, and, for Theorem 5 and Corollary 6 only, the Kindler–Safra level-2 theorem.
 
 ## Results
 
@@ -20,6 +20,7 @@ Long's Theorem 1 says: if a finite union-closed family with nonempty union [n] h
 
 - **Theorem 4 and Corollary 6 are implied by it.** Both concern δ ≤ 1/8, i.e. density at least 3/8 = 18/48. (If the union is smaller than [n], the density in the smaller cube is only larger.)
 - **Theorem 2 is about families that do not exist.** Its hypotheses describe a counterexample of density at least 3/8. It remains a correct conditional statement and a step in the proofs here. The same applies to Theorem 3.
+- **A later preprint goes further.** Theorem 1.1 of X. Bai, *The union-closed sets conjecture for dense families*, claims: if F ⊆ 2^[n] is union-closed with a nonempty member and \|F\| ≥ (83/384)2ⁿ, then some element lies in at least half of the members. The paper reports a Lean 4 verification. We have read its statements but have not checked its proofs or the formalization. Like Long's theorem it gives "at least half", so it does not imply Theorem 5 here.
 - **The Fourier step overlaps.** Long's inequality (1) is the same Parseval computation as Theorem 1 here, as an inequality rather than an identity. Long's (2) is the bound 8δ² of Theorem 2(4). We claim no priority for either.
 - **Explicit constants existed.** Long cites two 2026 working notes with explicit thresholds 127/256 and 1/2 − 1/200000. We have not seen those notes.
 - **Theorem 5 is not implied by Long's Theorem 1,** which does not treat equality. It overlaps with another paper of Long (Hexagon 2612.06645v1, Theorem 1): *if Frankl's conjecture holds*, then every separating union-closed family with maximum frequency exactly 1/2 is a power set. Under Frankl's conjecture that gives Theorem 5. Theorem 5 itself does not assume the conjecture, but covers density 1/2 only. The package [FranklDenseRegimeNumericalConstant](../FranklDenseRegimeNumericalConstant/README.md) treats the same equality cases without Kindler–Safra.
@@ -92,7 +93,7 @@ Let n ≥ 6 and let U ⊆ 2^[n] be union-closed with 0 < 2ⁿ⁻¹ − \|U\| < �
 
 Set δ = (2ⁿ⁻¹ − \|U\|)/2ⁿ. Then δ < √(n·2^{−n−3}) ≤ 1/8 for n ≥ 6, because n ≤ 2ⁿ⁻³. Theorem 2 gives L ≤ 16δ² < 2n·2⁻ⁿ = n·2¹⁻ⁿ, a contradiction. ∎
 
-(If \|U\| is even, then \|U\| − 2\|Uᵢ\| ≥ 2 and the bound improves by a factor √2.) This is weaker than Karpas's (1/2 − c)2ⁿ for large n. Its constant is explicit, but it is also weaker than the explicit density 17/48 claimed by Long (Hexagon 2612.01185v1).
+(If \|U\| is even, then \|U\| − 2\|Uᵢ\| ≥ 2 and the bound improves by a factor √2.) This is weaker than Karpas's (1/2 − c)2ⁿ for large n. Its constant is explicit, but it is also weaker than the explicit densities 17/48 claimed by Long (Hexagon 2612.01185v1) and 83/384 claimed by Bai (Zenodo 25519906).
 
 ## Theorem 5 (equality cases at density exactly 1/2)
 
@@ -142,7 +143,7 @@ Remarks:
 
 **Conjecture 8 (approximate rigidity).** Suppose U is union-closed and Pr_A[1_U(A) ≠ 1_U(Aᶜ)] ≤ η. Then U is within distance Kη of a Boolean subalgebra, for an absolute constant K.
 
-By Theorem 2(4), Conjecture 8 would give Frankl for \|U\| ≥ (1/2 − c)2ⁿ with c = 1/(8K). The only ingredients would be Kotlov's theorem and elementary Fourier analysis, with no Kindler–Safra. Since Theorem 2 needs δ ≤ 1/8, this route would not go beyond the density 17/48 claimed by Long. Its interest is now the rigidity statement itself.
+By Theorem 2(4), Conjecture 8 would give Frankl for \|U\| ≥ (1/2 − c)2ⁿ with c = 1/(8K). The only ingredients would be Kotlov's theorem and elementary Fourier analysis, with no Kindler–Safra. Since Theorem 2 needs δ ≤ 1/8, this route would not go beyond the densities claimed by Long (17/48) and Bai (83/384). Its interest is now the rigidity statement itself.
 
 A warning for anyone trying to prove it: the natural approach of showing approximate closure under symmetric difference (BLR-style) fails. Sets such as A ∪ Bᶜ are not uniformly distributed for independent uniform A and B, and the asymmetric points may concentrate there. Only constraints along single edges and squares of the cube keep uniform marginals.
 
@@ -157,6 +158,7 @@ A warning for anyone trying to prove it: the natural approach of showing approxi
 - I. Karpas, *Two results on union-closed families*, arXiv:1708.01434 (Theorems 1.2–1.4, Lemma 2.8, Remark 3.1).
 - A. Kotlov, *Bulky subgraphs of the hypercube*, European J. Combin. 21 (2000).
 - G. Kindler, S. Safra, *Noise-resistant Boolean functions are juntas*. E. Friedgut, G. Kalai, A. Naor (FKN).
+- X. Bai, *The union-closed sets conjecture for dense families*, preprint, 22 December 2026, doi:10.5281/zenodo.25519906.
 - C. D. Long, *Frankl's conjecture at cube density 17/48*, Hexagon 2612.01185v1 (preprint, December 2026).
 - C. D. Long, *Frankl's conjecture and the equality case for union-closed families*, Hexagon 2612.06645v1 (preprint, December 2026).
 - I. Balla, B. Bollobás, T. Eccles (2013); T. Eccles (2016); G. Czédli (2009): the earlier dense-regime thresholds.

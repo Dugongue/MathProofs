@@ -30,6 +30,8 @@ $$
 - Long (2612.06648v1) classifies all Frankl-complete systems of triples. This contains the case $k=3$ of Theorem 1, which was already known since $FC(3,n)$ is known for all $n\ge4$ (Pulaj).
 - Long (2612.01186v1) characterises Frankl-completeness for *linear* systems, in which two members share at most one point. The family of all $k$-subsets is linear only for $k=2$. Theorem 2 of that paper allows arbitrary intersections. Applied to all $k$-subsets, where equal edge weights are optimal by symmetry, it gives completeness for $n\ge2^{k-1}$, which lies inside the range $n\ge2k-2$.
 
+A further preprint gives part of the sufficiency direction. Theorem 1.3 of X. Bai (doi:10.5281/zenodo.25519906, 22 December 2026) claims that a family of more than $\frac14 2^{|Y|}$ subsets of a finite set $Y$, one of them nonempty, forces an element of $Y$ into at least half of the members of every finite union-closed family containing it. Applied to $\mathcal A_{n,k}$, this gives completeness whenever $1+\sum_{s\ge k}\binom ns>2^{n-2}$, which includes pairs below the range $n\ge2k-2$ when $k$ is large. It does not give the whole criterion: for $(k,n)=(5,7)$ the family has $30<32$ members, while Theorem 1 shows it is complete. We have not checked the proofs of that paper.
+
 This was a comparison with these papers and with Pulaj–Wood, not an exhaustive search, and it does not establish novelty.
 
 The only obstruction is the "star" family of Section 4. Section 6 lists consequences, including the least admissible $n$ for each $k\le 10$.
@@ -217,6 +219,7 @@ The Gao–Yu bound $2k-2$ is thus off by a growing $\Theta(\sqrt{k\log k})$ term
 - W. Gao, H. Yu (1998): the $n\ge2k-2$ statement, as reported in later literature. The original was not consulted; Section 5.1 gives a self-contained proof.
 - J. Pulaj, K. Wood, *Local configurations in union-closed families*, arXiv:2301.01331.
 - M. Liu, *Frankl-complete configurations and Morris's asymptotic conjecture*, Hexagon 2612.04284v2 (preprint).
+- X. Bai, *The union-closed sets conjecture for dense families*, preprint, 2026, doi:10.5281/zenodo.25519906.
 - C. D. Long, *Sharp leading constants for Frankl-complete uniform families*, Hexagon 2612.04927v2 (preprint).
 - C. D. Long, *Frankl-complete triple systems and sharp marked frequencies*, Hexagon 2612.06648v1 (preprint).
 - C. D. Long, *Frankl-completeness of linear set systems*, Hexagon 2612.01186v1 (preprint).
