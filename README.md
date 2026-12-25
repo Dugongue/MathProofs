@@ -14297,3 +14297,12 @@ We classify the rank-two three-fold unbiased triples of four-outcome measurement
 
 We prove elementary restrictions on a real ruler shorter than the optimal Golomb ruler: one-parameter families reduce to small denominators, marks in two cosets of the integers reduce to a strictly shorter half-integral example unless the offset is one half, and any Golomb rounding of such a ruler is an optimal Golomb ruler whose chamber contains it; half-integral rulers and their two roundings are characterised exactly. Whether real and integer optima agree for all numbers of marks remains open, as does the existence of half-integral counterexamples. These are mathematical proofs in prose.
 <!-- real-golomb-rulers-two-coset-and-rank-one-reductions:end -->
+
+
+<!-- rosenfeld-face-colouring-small-supports-and-sliced-families:start -->
+### Rosenfeld's face-colouring bound on small ground sets and for sliced families
+
+[Overview](RosenfeldFaceColouringSmallSupportsAndSlicedFamilies/README.md) · [Proofs](RosenfeldFaceColouringSmallSupportsAndSlicedFamilies/Proof.md)
+
+We prove Rosenfeld's bound $r+d-1$ for colouring $d$-sets that share a $(d-1)$-set when $r\le2$, on at most $d+2$ points, on $d+3$ points for $d\ge4$ with $d\equiv0,3,4,5\pmod6$, and in list form for $3$-partite triple systems with $r\le3$ and other families peeled off along bipartite links; we also reduce the case $d=r=3$ to a list-edge-colouring property of subcubic graphs. The general cases $d=3,4,5$ remain open. These are mathematical proofs in prose.
+<!-- rosenfeld-face-colouring-small-supports-and-sliced-families:end -->
