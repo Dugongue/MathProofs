@@ -14396,3 +14396,12 @@ We prove that a graph has a set of $H(n)$ vertices containing no maximal clique 
 
 We prove that for $r\ge4$, every $n\ge2$ and every field, a general hypersurface $\det(x_0A_0+\dots+x_rA_r)=0$ in $\mathbb P^r$ has exactly two linear determinantal representations up to equivalence, $M$ and $M^{\mathsf T}$, which answers for general tuples a question of Reichstein and Vistoli and shows that for $n\ge5$ the determinantal hypersurface of an $n\times n\times n$ tensor determines its $GL_n^3$-orbit up to transposition. Whether the two orbits $T$ and $T^\tau$ are generically distinct, and the behaviour of quartic surfaces over finite fields, remain open. These are mathematical proofs in prose.
 <!-- two-determinantal-representations-of-generic-linear-sections:end -->
+
+
+<!-- two-sun-congruences-for-alternating-sums-of-a179537:start -->
+### Two congruences of Sun for alternating sums of A179537
+
+[Overview](TwoSunCongruencesForAlternatingSumsOfA179537/README.md) · [Two congruences of Sun for alternating sums of A179537](TwoSunCongruencesForAlternatingSumsOfA179537/Proof.md)
+
+For $a(n)=\sum_k\binom nk^2\binom{n-k}k^2(-16)^k$ we prove Sun's conjectured congruences $\sum_{k<p}(-1)^ka(k)\equiv0\pmod{p^2}$ for $(\frac p7)=-1$ and $\sum_{k<p}(42k+37)(-1)^ka(k)\equiv p(21(\frac p7)+16)\pmod{p^2}$ for all primes, by termwise binomial reductions and, for the first, a theorem of Z.-H. Sun (with a self-contained proof via Deuring's criterion). Closed forms modulo $p^3$ remain open. These are mathematical proofs in prose.
+<!-- two-sun-congruences-for-alternating-sums-of-a179537:end -->
