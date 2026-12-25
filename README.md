@@ -14189,3 +14189,12 @@ For connected graphs with $\operatorname{tree}(G)\le\kappa(G)+2$ we prove the Ha
 
 We prove $\operatorname{tree}(G)\ge 2\operatorname{rad}(G)/\delta(G)$ for all graphs with $\delta\ge 2$, all graphs of radius at most 3, and all graphs with diameter at least $2\operatorname{rad}-1$, and we derive strong structural restrictions on counterexamples in the remaining case, partly using Fajtlowicz's theorem on ciliates. The case of a leaf, radius $r\ge 4$ and diameter between $r+1$ and $2r-2$ remains open. These are mathematical proofs in prose.
 <!-- induced-trees-versus-radius-and-minimum-degree:end -->
+
+
+<!-- integral-tensor-rank-of-the-cubic-matrix-pencil-is-decided-modulo-two:start -->
+### The integral tensor rank of the cubic matrix pencil is decided modulo 2
+
+[Overview](IntegralTensorRankOfTheCubicMatrixPencilIsDecidedModuloTwo/README.md) · [Proof](IntegralTensorRankOfTheCubicMatrixPencilIsDecidedModuloTwo/Proof.md)
+
+For a 3x3 integer matrix M with irreducible characteristic polynomial f, the tensor rank of the pencil sI+tM over the integers is 5 if f has no root modulo 2 and 4 if it has one (assuming odd index of Z[theta] in the maximal order and an invertible ideal class), independently of the ideal class; every optimal rational decomposition is a twisted interpolation decomposition, and over Z[1/(n-1)!] the rank equals the rational rank n+1 in every dimension. Whether the hypotheses for the value 4 can be dropped, and the integral rank for n at least 4, remain open. These are mathematical proofs in prose.
+<!-- integral-tensor-rank-of-the-cubic-matrix-pencil-is-decided-modulo-two:end -->
