@@ -14342,3 +14342,12 @@ We prove that a set in $[1,N]$ with at most one repeated pairwise sum and size c
 
 Sun's conjecture that the fractional parts of $\sigma_k(n)/n^k$ are distinct for $k\ge2$ is equivalent to injectivity of $\sigma_{-k}$; we prove it for pairs with unitary gcd (including coprime and squarefree pairs), for pairs of opposite parity or differing in small prime factors, give a solitude criterion, and reduce the two-prime case to a generalised Goormaghtigh equation containing an open special case of Goormaghtigh's conjecture. The general conjecture remains open. These are mathematical proofs in prose.
 <!-- sigma-minus-k-collisions-and-goormaghtigh-equation:end -->
+
+
+<!-- stability-of-graph-tensors-and-orbit-closure-hardness:start -->
+### Stability of graph tensors and orbit-closure hardness of graph isomorphism
+
+[Overview](StabilityOfGraphTensorsAndOrbitClosureHardness/README.md) · [Proof](StabilityOfGraphTensorsAndOrbitClosureHardness/Proof.md)
+
+We show that the standard graph tensor of a graph without a fractional perfect matching lies in the null cone for SL x SL x SL, and that its orbit is not closed whenever some edge lies in no perfect matching of the bipartite double cover. The vertex-edge incidence tensor of a regular graph has a closed orbit, which yields a polynomial-time reduction from graph isomorphism to orbit closure intersection for 3-tensors; polystability of the graph tensor for regular graphs remains open. These are mathematical proofs in prose.
+<!-- stability-of-graph-tensors-and-orbit-closure-hardness:end -->
