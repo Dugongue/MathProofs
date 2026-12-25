@@ -14468,3 +14468,9 @@ Frankl's union-closed sets conjecture, dense regime (the conjecture itself is op
 
 Crossovers of the AI-generated deterministic formula #SAT manuscript (jet-complexity/ai-complexity-notes, paper 02, Hexagon 2612.07895): QBF with any number of alternations and formula matrix in 2^{n-n^{1-o(1)}} when the innermost unexpanded block has >= s variables (resolves its open problem 3 in that regime); gate-treewidth closure under projection/combination; equivalence, Fourier, influence, search and QBF for log-treewidth circuits. Status: informal, conditional on the unverified source theorems.
 <!-- jetcomplexity-formulacounting-crossovers-20261225:end -->
+
+
+<!-- jetcx-thinrect-20261225:start -->
+### [JetComplexity_ThinRectangularRank_20261225](JetComplexity_ThinRectangularRank_20261225/)
+Rank of <N,N^θ,N> is N^2 polylog N for every θ<1/2 (char 0), from the construction in ai-complexity-notes Paper 3 Thm 3.1; SYM∘AND all-inputs evaluation with 2^{(1/4-ε)n} ANDs. Status: informal, conditional on an AI-generated manuscript, for review.
+<!-- jetcx-thinrect-20261225:end -->
