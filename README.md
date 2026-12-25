@@ -13892,3 +13892,12 @@ We prove that a centrally symmetric finite set in $\mathbb{R}^k$, $k \ge 3$, wit
 
 For $n\ge14$ and $3\le m\le\binom n2-3$, a uniformly random $m$-dimensional space of $n\times n$ alternating matrices over $\mathbb F_q$ has only scalar congruence automorphisms with probability $1-O_{n,m}(1/q)$, uniformly in $q$; the proof is a generic-stabiliser argument combined with explicit dimension estimates for prime-order elements of $PGL_n$ in every characteristic. The cases $7\le n\le13$ and $n=6$, $4\le m\le11$ (for $n=6$, $m=3$ the statement fails for $q\ge3$), and rigidity with positive probability over small fields, remain open. These are mathematical proofs in prose.
 <!-- alternating-matrix-spaces-rigid-as-field-grows-from-fourteen-variables:end -->
+
+
+<!-- analytic-rank-at-most-geometric-rank-four-with-rational-top-component:start -->
+### Analytic rank is at most geometric rank for tensors of geometric rank at most four with a rational top component
+
+[Overview](AnalyticRankAtMostGeometricRankFourWithRationalTopComponent/README.md) · [Proof of the codimension-four bound](AnalyticRankAtMostGeometricRankFourWithRationalTopComponent/Proof.md)
+
+If the zero set of a bilinear map over $\mathbb F_q$ contains a geometrically irreducible $\mathbb F_q$-rational subvariety of codimension $h\le4$, then it has at least $q^{a+b-h}$ rational points; hence analytic rank is at most geometric rank for every tensor of geometric rank at most four with a rational top component, over every finite field. We also exclude quadric hypersurface projections up to codimension seven and reduce a hypothetical counterexample of geometric rank five to two explicit configurations, whose existence remains open. These are mathematical proofs in prose.
+<!-- analytic-rank-at-most-geometric-rank-four-with-rational-top-component:end -->
