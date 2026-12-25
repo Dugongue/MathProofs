@@ -14261,3 +14261,12 @@ We prove that a tensor of any order whose analytic rank over $\mathbb F_{q^m}$ f
 
 For integer flows with integer bounds on graphs with a free cocompact group action, every finite patch of every flow occurs in a periodic flow, under a strictness condition, exactly when the group is residually finite (connected networks) or cyclic subgroup separable (all networks); over $\mathbb{Z}^d$ the period can be any integer linear in the radius, and for bounded integer divergence-free fields on $\mathbb{Z}^2$ every period $M\ge4R+2$ works with the same sup-norm while $4R+1$ is necessary. For non-bipartite perfect matchings the analogue fails because of tight odd cuts, holds under slack in the odd-set inequalities, and tight odd cuts are the exact obstruction when they are disjoint; the general closure and linear periods over $\mathbb{Z}^d$ for matchings remain open. These are mathematical proofs in prose.
 <!-- periodic-patch-extension-for-integer-flows-and-perfect-matchings:end -->
+
+
+<!-- polynomial-time-four-tensor-isomorphism-for-singular-balanced-flattenings:start -->
+### Polynomial-time isomorphism of four-tensors with singular balanced flattening
+
+[Overview](PolynomialTimeFourTensorIsomorphismForSingularBalancedFlattenings/README.md) · [The singular-cut projection](PolynomialTimeFourTensorIsomorphismForSingularBalancedFlattenings/SingularCutProjection.md) · [The cubic-anchor kernel](PolynomialTimeFourTensorIsomorphismForSingularBalancedFlattenings/CubicAnchorKernel.md) · [Joint mixing of the two anchors](PolynomialTimeFourTensorIsomorphismForSingularBalancedFlattenings/JointAnchorMixing.md) · [The isomorphism algorithm](PolynomialTimeFourTensorIsomorphismForSingularBalancedFlattenings/IsomorphismAlgorithm.md) · [Anchors of the invertible cut](PolynomialTimeFourTensorIsomorphismForSingularBalancedFlattenings/InvertibleCutAnchors.md)
+
+For four-tensors over a finite field whose balanced flattening is singular, a projection to the radical quotients of a kernel pair has an exactly uniform conditional law, and its quadratic and cubic anchors are jointly close to uniform; the proof rests on a pencil law for the operator $C\mapsto QCX+CQX+CXQ$. This gives a deterministic polynomial-time isomorphism algorithm, returning all transporters, on an invariant class of density $1-c_{n^2}(q)-O(n^{-2})$; the tensors with invertible flattening remain open, and for $n=2$ their anchors are shown to be scalar. These are mathematical proofs in prose.
+<!-- polynomial-time-four-tensor-isomorphism-for-singular-balanced-flattenings:end -->
