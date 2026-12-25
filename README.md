@@ -14162,3 +14162,12 @@ We prove that if $\sum_{x<n\le b}1/n + \sum_{c\le n\le d}1/n$ is an integer with
 
 We prove that every flat 2-torus has Hilbert distortion between pi over 2 and pi times the square root of 8 over 27, and that the upper bound is attained exactly by the hexagonal torus, so the hexagonal torus is the unique hardest flat 2-torus to embed in Hilbert space. Whether the value pi over 2 is attained only by rectangular tori, and which lattices maximise the distortion in dimension three, remain open. These are mathematical proofs in prose.
 <!-- hexagonal-torus-maximizes-hilbert-distortion-among-flat-two-tori:end -->
+
+
+<!-- individualizing-generalized-polygons-with-log-log-many-points:start -->
+### Individualizing generalized polygons with O(log log n) points
+
+[Overview](IndividualizingGeneralizedPolygonsWithLogLogManyPoints/README.md) · [Proof](IndividualizingGeneralizedPolygonsWithLogLogManyPoints/Proof.md)
+
+We prove that after individualizing O(log log n) suitable points, colour refinement becomes discrete on the collinearity graph of every finite thick generalized quadrangle, hexagon or octagon, so these graphs have canonical forms in time n^{O(log log n)}. The key step is a uniform growth bound for proper thick sub-polygons; whether a constant number of points always suffices remains open. These are mathematical proofs in prose.
+<!-- individualizing-generalized-polygons-with-log-log-many-points:end -->
