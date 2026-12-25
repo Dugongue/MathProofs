@@ -17,7 +17,7 @@ See [Proof.md](Proof.md).
 
 ## Open questions
 - Find a lower bound on sup over couplings of H(A∪B) − H(μ) for non-monotone μ that beats the single-letter chain rule.
-- Does iterating μ ↦ (union law of a gaining coupling) from p* < 1/2 always reach p* ≥ 1/2? This is equivalent to Frankl's conjecture by Thm 2.
+- Iterating μ ↦ (union law of an entropy-maximising coupling) has only monotone limit points. Can one show directly that the limiting largest marginal is at least 1/2? This is a reformulation of Frankl's conjecture, not a reduction.
 
 ## Credits
 The entropy method is Gilmer's. Sharpenings by Sawin, Alweiss–Huang–Sellke, Chase–Lovett, Yu, Cambie, Liu, Jiang and Costa–Sadhu; the tilted variant is Jahangiri's. Type bounds from Cover–Thomas.
