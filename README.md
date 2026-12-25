@@ -14387,3 +14387,12 @@ We prove that $r^2(F_r(t)-t)$ along $t=2+\lambda/r^2$ converges to an explicit e
 
 We prove that a graph has a set of $H(n)$ vertices containing no maximal clique of size at least two whenever it has a triangle-free spanning subgraph meeting all such cliques in an edge; consequently every counterexample to the Erdős–Gallai question (Erdős problem 151) arrows $(3,3)^e$, the answer is yes for all $4$-colourable (in particular planar) graphs and for graphs with at most two triangles per edge, and minimal counterexamples satisfy explicit deletion constraints. The general problem remains open. These are mathematical proofs in prose.
 <!-- triangle-free-spanning-subgraphs-and-clique-transversals:end -->
+
+
+<!-- two-determinantal-representations-of-generic-linear-sections:start -->
+### Generic linear determinantal hypersurfaces have exactly two determinantal representations
+
+[Overview](TwoDeterminantalRepresentationsOfGenericLinearSections/README.md) · [Main proof](TwoDeterminantalRepresentationsOfGenericLinearSections/Proof.md) · [Quartic surfaces](TwoDeterminantalRepresentationsOfGenericLinearSections/SmallCases.md)
+
+We prove that for $r\ge4$, every $n\ge2$ and every field, a general hypersurface $\det(x_0A_0+\dots+x_rA_r)=0$ in $\mathbb P^r$ has exactly two linear determinantal representations up to equivalence, $M$ and $M^{\mathsf T}$, which answers for general tuples a question of Reichstein and Vistoli and shows that for $n\ge5$ the determinantal hypersurface of an $n\times n\times n$ tensor determines its $GL_n^3$-orbit up to transposition. Whether the two orbits $T$ and $T^\tau$ are generically distinct, and the behaviour of quartic surfaces over finite fields, remain open. These are mathematical proofs in prose.
+<!-- two-determinantal-representations-of-generic-linear-sections:end -->
