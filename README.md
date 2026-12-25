@@ -14512,3 +14512,10 @@ Written proof, not independently audited.
 <!-- frankl-three-point-transversals:start -->
 - [Frankl's conjecture is equivalent to its case with a three-point transversal](FranklThreePointTransversals/README.md). If two points meet every nonempty member of a union-closed family, one of them lies in at least half the members. With three points the restriction is empty: Frankl's conjecture holds if and only if it holds for families with a three-point transversal, and the best constants agree. Also: lattice breadth equals VC-dimension and bounds the transversal number, a short proof of the known breadth-two theorem, and minimum transversals containing no point of frequency one half. Frankl's conjecture and its breadth-three case remain open. Informal hand proofs, for review.
 <!-- frankl-three-point-transversals:end -->
+
+
+<!-- jetcomplexity-thresholdtransfer-20261225:start -->
+### [JetComplexity_ThresholdTransfer_20261225](JetComplexity_ThresholdTransfer_20261225/README.md)
+
+Crossover of the AI-generated jet-complexity/ai-complexity-notes manuscripts (Paper 4: NSUBEXP not in NC¹, with Papers 1 and 2). Conditional on those claims: NTIME[2^{N^{1/log* N}}] is not in non-uniform TC⁰, average-case on infinitely many lengths, for arbitrary real weights and depth (log log N)^{1/2-o(1)}. The same holds in (NTIME∩coNTIME)/1. An arbitrary-weight E^NP threshold bound, oracle-free bounded-width branching program bounds, and a Circuit-Value dichotomy (P not in NC¹ quantitatively, or nontrivial Circuit-#SAT with advice) are also included. Status: informal, for review.
+<!-- jetcomplexity-thresholdtransfer-20261225:end -->
