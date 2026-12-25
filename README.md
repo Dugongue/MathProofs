@@ -14009,3 +14009,12 @@ We prove that the derangement number $D(n)$ is a perfect power only for a set of
 
 We prove that any function of an $n\times n\times n$ tensor over $\mathbb F_q$ transforming by $\prod_t(\det g_t)^{k_t}$ has slice degrees congruent to $k_t$ modulo $q-1$, so that functions sensitive to more than $\det g_1\det g_2\det g_3$ have degree at least $n(q-1)/\gcd(n,q-1)$ and covariant vectors cannot exist when $\gcd(n,q-1)>1$; we also show that substitution-invariant statistics of the slice determinant are blind to $\det g_1\det g_2\det g_3$ when $\gcd(n,q-1)=1$, and give Hessian and Pfaffian covariants that do transform by this product (squared in odd characteristic) and are generically nonzero. Sharpness of the degree bound and the existence of efficiently evaluable odd-weight covariants in odd characteristic remain open. These are mathematical proofs in prose.
 <!-- determinant-character-weights-of-tensor-functions:end -->
+
+
+<!-- deterministic-conjugacy-of-matrix-codes-with-trivial-trace-hull:start -->
+### Deterministic conjugacy of matrix codes with trivial trace hull
+
+[Overview](DeterministicConjugacyOfMatrixCodesWithTrivialTraceHull/README.md) · [Canonical trace projections and conjugacy of matrix codes](DeterministicConjugacyOfMatrixCodesWithTrivialTraceHull/TraceProjection.md)
+
+When the trace form is nondegenerate on a matrix code, the orthogonal projection onto the code is conjugation-equivariant and produces canonical elements of the code. These give a deterministic polynomial-time conjugacy test that never errs, may only decline, and is proved to handle at least a $1/25$ fraction of uniformly random codes of every dimension $m$ with $\min(m,n^2-m)\ge12$, once $n\ge20$. Lowering the dimension threshold and sharpening the constant towards the limiting trivial-hull probability remain open. These are mathematical proofs in prose.
+<!-- deterministic-conjugacy-of-matrix-codes-with-trivial-trace-hull:end -->
