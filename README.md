@@ -14414,3 +14414,12 @@ For $a(n)=\sum_k\binom nk^2\binom{n-k}k^2(-16)^k$ we prove Sun's conjectured con
 
 We prove the optimal constant in the entropy inequality for the union of k independent samples of a random set with bounded frequencies, for every k, extending Sawin's two-sample lemma. As a consequence the residual entropy curve of union-closed families equals the one-bit value h(u)/log 2 at every point u = 1 - 2^(-1/k), is within a factor 1 + O(u^2) of it as u tends to 0, and has small-frequency limit constant 1/log 2; whether the one-bit value is exact between these points remains open. These are mathematical proofs in prose.
 <!-- union-closed-entropy-curve-via-sharp-k-fold-union-inequality:end -->
+
+
+<!-- zero-sum-cycles-mod-odd-prime-at-minimum-degree-p-plus-two:start -->
+### Cycles of weight divisible by an odd prime $p$ at minimum degree $p+2$
+
+[Overview](ZeroSumCyclesModOddPrimeAtMinimumDegreePPlusTwo/README.md) · [Main proof](ZeroSumCyclesModOddPrimeAtMinimumDegreePPlusTwo/Proof.md) · [Structure at degree p+1](ZeroSumCyclesModOddPrimeAtMinimumDegreePPlusTwo/DegreePPlusOneStructure.md)
+
+For every odd prime $p$, every graph of minimum degree at least $p+2$ with integer vertex and edge weights has a cycle whose weight is divisible by $p$, improving Diwan's bound $2p-1$ for $p \ge 5$; a sharper orientation version allows degree $p+1$ when the zero-weight edges are suitably oriented, and a 2-connected counterexample at degree $p+1$ is shown to be saturated (all nonzero cycle weights through every edge, at least $p-1$ path weights between any two vertices). Diwan's conjecture that degree $p+1$ suffices, and all composite $k$, remain open. These are mathematical proofs in prose.
+<!-- zero-sum-cycles-mod-odd-prime-at-minimum-degree-p-plus-two:end -->
