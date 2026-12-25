@@ -14270,3 +14270,12 @@ For integer flows with integer bounds on graphs with a free cocompact group acti
 
 For four-tensors over a finite field whose balanced flattening is singular, a projection to the radical quotients of a kernel pair has an exactly uniform conditional law, and its quadratic and cubic anchors are jointly close to uniform; the proof rests on a pencil law for the operator $C\mapsto QCX+CQX+CXQ$. This gives a deterministic polynomial-time isomorphism algorithm, returning all transporters, on an invariant class of density $1-c_{n^2}(q)-O(n^{-2})$; the tensors with invertible flattening remain open, and for $n=2$ their anchors are shown to be scalar. These are mathematical proofs in prose.
 <!-- polynomial-time-four-tensor-isomorphism-for-singular-balanced-flattenings:end -->
+
+
+<!-- random-cell-hosts-carry-copy-measures-of-lacunary-sequences:start -->
+### Random cell hosts carry copy measures of lacunary sequences
+
+[Overview](RandomCellHostsCarryCopyMeasuresOfLacunarySequences/README.md) · [Null-projection repair: reformulation and obstructions](RandomCellHostsCarryCopyMeasuresOfLacunarySequences/NullProjectionRepair.md) · [Random cell hosts carry copy measures](RandomCellHostsCarryCopyMeasuresOfLacunarySequences/RandomCellHosts.md)
+
+For the Erdős similarity problem we show that deleting a null set from a host to kill all affine copies of a null sequence A is equivalent to non-universality, and is blocked by any measure on copies with absolutely continuous projections in the directions of A. For every A with a_(n+1) ≤ a_n/16 eventually, hosts obtained by independent random deletion of grid cells with summable weights almost surely carry such measures, of dimension 2, so they can never be repaired; their scale sets have positive measure, and independent thinning never removes all copies from a host whose scale set has positive dimension. These are mathematical proofs in prose.
+<!-- random-cell-hosts-carry-copy-measures-of-lacunary-sequences:end -->
