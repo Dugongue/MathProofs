@@ -13937,3 +13937,12 @@ We classify the rank-two completions of six $9\times8$ binary partial matrices w
 
 For Erdős Problem #699 with i = 3, we prove that any counterexample (n, j) has 4 | n, 2j < n, gcd(n, j) < n^{1/3}, odd part of n below 3n^{1/3}, and n/gcd(n, j) equal to 2^c or 3·2^c, and we give an explicit parametrisation of n. Whether a counterexample exists remains open. These are mathematical proofs in prose.
 <!-- binomial-gcd-index-three-counterexample-structure:end -->
+
+
+<!-- border-subrank-of-two-and-three-copies-of-the-w-tensor:start -->
+### Border subrank of two and three copies of the W-tensor
+
+[Overview](BorderSubrankOfTwoAndThreeCopiesOfTheWTensor/README.md) · [Border subrank of W⊕W and W⊕W⊕W](BorderSubrankOfTwoAndThreeCopiesOfTheWTensor/Proof.md) · [Slice removal, the fractional cover bound, and graph tensors](BorderSubrankOfTwoAndThreeCopiesOfTheWTensor/GraphTensors.md)
+
+We prove that the border subrank of the direct sum of k copies of the W-tensor is exactly k for k = 2 and k = 3, over every algebraically closed field, using auxiliary corner functionals carried to the limit by compactness and a determinantal contraction that separates the unit tensor. As consequences, the border subrank of the graph tensor equals the matching number for every properly 3-coloured graph with matching number at most 2 and for every such graph on at most 7 vertices; the case of four copies of W and the general graph question remain open. These are mathematical proofs in prose.
+<!-- border-subrank-of-two-and-three-copies-of-the-w-tensor:end -->
