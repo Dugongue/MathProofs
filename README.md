@@ -14487,3 +14487,10 @@ Consequences of polynomially-many-player NOF hardness (ai-complexity-notes Paper
 
 Frankl's union-closed sets conjecture (open). Proved: the conjecture is equivalent to a simultaneous form, in which one probability weight on the elements of a union-closed family gives average at least 1/2 over every filter of the family, with exact transfer of constants and a transport certificate. This form is proved by hand for families with a member of size at most 2, upper semimodular families, families with all nonempty members of size at least n-2, and all families on at most 5 points. It gives a trace criterion and Frankl's conjecture for filters of products with one such factor. Status: written proof, not independently audited.
 <!-- frankl-filter-duality:end -->
+
+
+<!-- formula-prg-enp-20261225:start -->
+### A pseudorandom generator for Boolean formulas from the E^NP correlation bound
+
+[Mathematical proof](FormulaPRGFromENPCorrelation/README.md) · Conditional on Theorem 4.3 of the JetBrains Research manuscript on superpolynomial E^NP formula lower bounds ([ai-complexity-notes, Paper 1](https://github.com/jet-complexity/ai-complexity-notes/tree/main/papers/01-formula-branching-program-lower-bounds), AI-generated, unverified). A Nisan–Wigderson generator with a Reed–Solomon design gives seed (sn)^{o(1)}, fooling size-s formulas on n inputs to error (sn)^{-ω(1)}, computable with an NP oracle. Consequently, CAPP for formulas is solvable deterministically with an NP oracle in time 2^{s^{o(1)}}. Written proof, not independently audited.
+<!-- formula-prg-enp-20261225:end -->
