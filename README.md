@@ -14480,3 +14480,10 @@ Rank of <N,N^θ,N> is N^2 polylog N for every θ<1/2 (char 0), from the construc
 ### [JetComplexity_NOFCircuitConsequences_20261225](JetComplexity_NOFCircuitConsequences_20261225/)
 Consequences of polynomially-many-player NOF hardness (ai-complexity-notes Paper 3): PTF / sparse-polynomial and ACC0 average-case bounds with correlation 2^{-N/polylog}, an NW generator for ACC0 with polylog seed, oracle-free NSUBEXP-type language vs ACC0 (i.o.), and one E^NP language with Paper 1 and Paper 3 hardness simultaneously. Status: informal, conditional, for review.
 <!-- jetcx-nofcons-20261225:end -->
+
+
+<!-- frankl-filter-duality:start -->
+## [FranklFilterDuality](FranklFilterDuality/README.md)
+
+Frankl's union-closed sets conjecture (open). Proved: the conjecture is equivalent to a simultaneous form, in which one probability weight on the elements of a union-closed family gives average at least 1/2 over every filter of the family, with exact transfer of constants and a transport certificate. This form is proved by hand for families with a member of size at most 2, upper semimodular families, families with all nonempty members of size at least n-2, and all families on at most 5 points. It gives a trace criterion and Frankl's conjecture for filters of products with one such factor. Status: written proof, not independently audited.
+<!-- frankl-filter-duality:end -->
