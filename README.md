@@ -14628,3 +14628,10 @@ Frankl's union-closed sets conjecture (open). Proved: the conjecture is equivale
 
 [Mathematical proof](FranklBalancedSets/Proof.md) · Frankl's union-closed sets conjecture is open. Call a set of points good if at least as many members contain it as are disjoint from it. Proved: Frankl's conjecture is equivalent to the statement that the points of every union-closed family can be ordered so that every initial segment is good, and to the statement that some two frequencies always add up to at least the family size. Unconditionally, good sets exist for every size at least n/2 (previously about 2n/3). The proof uses a sharp lemma: among any u+1 subsets of a u-set, some nonempty subfamily J has an intersection of size exactly |J|-1. This answers two questions of Bouchard. Hand proofs, not independently audited.
 <!-- frankl-balanced-sets:end -->
+
+
+<!-- jetcomplexity-rectangular-lp-audit-20261225:start -->
+### Thin rectangular matrix multiplication: independent check of the balanced-list lemma (inner exponent 1/2)
+
+[Mathematical proof](JetComplexity_RectangularLPAudit_20261225/README.md) · This is a line-by-line re-derivation of Lemma 3.2 (LP duality and coupled concavity) of the JetBrains Research manuscript on NOF lower bounds ([ai-complexity-notes, Paper 3](https://github.com/jet-complexity/ai-complexity-notes/tree/main/papers/03-nof-polynomially-many-players), AI-generated, unverified). It also re-derives the split identities, the sector-separation inequalities and the parameter chain of its Theorem 3.1, and finds no error. The exponent 1/2 comes from Uznański's framework (arXiv 2610.10494). Corollary, conditional on that theorem: ω(1,k,1) ≤ 2+(2k−1)(ω−2) for k in [1/2,1]. Written check, not independently audited.
+<!-- jetcomplexity-rectangular-lp-audit-20261225:end -->
