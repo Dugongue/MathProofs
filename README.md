@@ -15105,3 +15105,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- mixedcorruptionthreshold-28:start -->
 - [Exact mixed threshold for sparse block errors and whole-site corruption](MixedCorruptionThreshold/MixedThreshold35.md). Informal mathematical proofs.
 <!-- mixedcorruptionthreshold-28:end -->
+
+
+<!-- tensor-minor-37:start -->
+- [Canonization of noisy tensors](TensorMinorCanonization/README.md). Exact input canonization over the rationals and finite fields for hidden bounded singleton ranks and minor-free error co-occurrences, with unrestricted channels. Informal proof.
+<!-- tensor-minor-37:end -->
