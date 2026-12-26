@@ -15482,3 +15482,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- solvable-permutation-kernel-49:start -->
 - [Linear actions with solvable permutation kernel](SolvablePermutationKernel/README.md). Constructive membership and canonization with a solvable kernel, or from normal series with abelian and bounded simple product layers.
 <!-- solvable-permutation-kernel-49:end -->
+
+
+<!-- exactrankdistance-28:start -->
+- [Exact matrix rigidity and rank identification from minimum row and column supports](ExactRankDistance/RankDistance46.md). Informal mathematical proofs.
+<!-- exactrankdistance-28:end -->
