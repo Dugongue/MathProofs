@@ -16763,3 +16763,8 @@ A compact set of arbitrarily near-full measure simultaneously avoids a class of 
 <!-- proof-finite-factor-arithmetic:start -->
 - [Independent finite-factor relations on decidable languages](FiniteFactorArithmetic/Proof.md) shows that Grochow's Conjecture 4.9 implies a negative answer to Question 4.38. Under $\mathsf P\ne\mathsf{PSPACE}$ independent pairs realize every prescribed cancellation period $d\ge2$ simultaneously in deterministic time $2^{O(n^\epsilon)}$ for each chosen $\epsilon>0$.
 <!-- proof-finite-factor-arithmetic:end -->
+
+
+<!-- group-fibre-109:start -->
+- [Finite-group fibres and nonlinear broadcast](GroupFibreConverse/README.md). Nonabelian reduction, unequal alphabets, and exponential success bounds with one or two receivers per key. Informal proof.
+<!-- group-fibre-109:end -->
