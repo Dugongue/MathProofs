@@ -16286,3 +16286,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- proof-union-closed-projections:start -->
 - [Strict majorities from a projection with unequal fibre sizes](UnionClosedProjections/Proof.md) gives an entropy and fibre-size condition for polynomially many strict majorities on a bounded-height block inside a union-closed family of arbitrary height. A common weight vector works simultaneously for increasing laws above the entropy threshold. Written proofs.
 <!-- proof-union-closed-projections:end -->
+
+
+<!-- proof-union-closed-reflection:start -->
+- [Inclusion matchings at reflected thresholds in directed graphs](UnionClosedReflection/Proof.md) matches low-cost viable sets to high-cost supersets for each threshold and increasing vertex costs. A second matching forces the images to hit a prescribed set. Both allow further rules whose violations are confined to the lower half.
+<!-- proof-union-closed-reflection:end -->
