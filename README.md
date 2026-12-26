@@ -15547,3 +15547,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- mixed-critical-smith-sums-57:start -->
 - [Sharing a critical Smith rank defect across opposite orientations](MixedCriticalSmithSums/README.md). Informal exact formula for direct sums of two critical types in opposite orientations, using a common low-rank lift of their leading obstructions.
 <!-- mixed-critical-smith-sums-57:end -->
+
+
+<!-- rankonedistancelimit-28:start -->
+- [The high-rank limit of distance to rank one is 27/32](RankOneDistanceLimit/RankOneLimit49.md). Informal mathematical proofs.
+<!-- rankonedistancelimit-28:end -->
