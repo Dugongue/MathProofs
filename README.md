@@ -15522,3 +15522,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- positive-recovery-48:start -->
 - [Positivity and symmetry in Gram recovery](PositiveRecoveryFrontier/README.md). Sharp loss under simultaneous degree costs even at unlimited positive semidefinite output rank. Rational unit-diagonal lower examples. Informal proof.
 <!-- positive-recovery-48:end -->
+
+
+<!-- critical-smith-direct-sums-56:start -->
+- [Universal direct-sum law at the critical directional degree](CriticalSmithDirectSums/README.md). Informal exact rank formula for all repetitions of every matrix at the first exceptional total Smith order, independent of matrix size or characteristic.
+<!-- critical-smith-direct-sums-56:end -->
