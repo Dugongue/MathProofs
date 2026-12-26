@@ -15035,3 +15035,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- proof-random-degree-intervals:start -->
 - [One random language and all its intervals of length restrictions](RandomDegreeIntervals/Proof.md) shows that for a fixed base and every relatively Schnorr random language, every interval from two nested length masks with infinite difference realizes every nontrivial bounded lattice of size at most $\aleph_1$ with both endpoints prescribed. All these intervals share a decidable two-block order theory in three nonuniform models.
 <!-- proof-random-degree-intervals:end -->
+
+
+<!-- socle-corner-canonization-35:start -->
+- [Canonical quiver tables by separate socle corners](SocleCornerCanonization/README.md). Ungraded isomorphism with permutable vertices, nonsplit deformations, and unbounded combined arrow ranks. General split matrix quotients use a supplied quotient presentation.
+<!-- socle-corner-canonization-35:end -->
