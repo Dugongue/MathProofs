@@ -15782,3 +15782,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- effective-test-62:start -->
 - [Uniform test ideal intervals](EffectiveTestThreshold/README.md). A single Frobenius level controlled by factor graph coloring, with an irreducible family showing exponential decay of the gap. Informal proofs.
 <!-- effective-test-62:end -->
+
+
+<!-- proof-discrepancy-space-geometry:start -->
+- [Orthogonal actions and arbitrary rank filtrations](DiscrepancySpaceGeometry/Proof.md) classifies compact metrizable orthogonal group actions arising on framed minimum spaces by their stabilizers. A single nonnegative rational two-term matrix realizes any finite filtration of a compact metrizable space by closed subsets in consecutive dimensions. The construction also realizes diagrams of filtration-preserving maps.
+<!-- proof-discrepancy-space-geometry:end -->
