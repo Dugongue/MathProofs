@@ -15672,3 +15672,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- critical-attainment-semigroups-64:start -->
 - [Arbitrary two-generator attainment semigroups for inner rank](CriticalAttainmentSemigroups/README.md). Informal construction prescribing the entire sequence of zero and one-unit gaps above an integer asymptotic inner rank, over any infinite field.
 <!-- critical-attainment-semigroups-64:end -->
+
+
+<!-- divisorial-all-58:start -->
+- [Projection in every characteristic](ProjectionAllCharacteristics/README.md). Divisorial bounds through inseparable residue extensions and an exact multiplier ideal formula through the first fiber threshold. Informal proof.
+<!-- divisorial-all-58:end -->
