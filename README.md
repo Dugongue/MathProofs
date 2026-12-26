@@ -16057,3 +16057,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- proof-rank-diagram-extensions:start -->
 - [Exactly which module diagrams occur under the full homeomorphism groups?](RankDiagramExtensions/Proof.md) characterizes integral Čech cohomology with actions and restrictions at any fixed degree at least two. Every finite chain complex of countable abelian groups occurs by restriction across ranks of one matrix, with its full group of chain automorphisms.
 <!-- proof-rank-diagram-extensions:end -->
+
+
+<!-- known-capacity-haemers-sharpness-81:start -->
+- [Undecidable sharpness of all-field Haemers bounds at known capacity three](KnownCapacityHaemersSharpness/README.md). Exact independence numbers for every strong power and Lovasz number three. Nonsemidecidable equality of Shannon capacity with the best fractional Haemers bound across all fields. Informal proof.
+<!-- known-capacity-haemers-sharpness-81:end -->
