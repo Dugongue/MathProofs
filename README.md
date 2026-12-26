@@ -16853,3 +16853,8 @@ A compact set of arbitrarily near-full measure simultaneously avoids a class of 
 <!-- proof-infinite-splitting-choice:start -->
 - [Simultaneous splitting of polynomial-time cardinalities and infinite choice](InfiniteSplittingChoice/Proof.md) proves that failure of Grochow’s Conjecture 4.9 would allow every hereditary $\boldsymbol\Sigma^0_3$ pattern of finite joins to occur continuously with one word per length. On subsequences of one fixed sequence, the surjection order would be complete analytic and choosing an infinite subfamily with every finite join splitting would have the strong Weihrauch degree of closed choice on Baire space.
 <!-- proof-infinite-splitting-choice:end -->
+
+
+<!-- gro-division-complexity-117:start -->
+- [The complexity of dividing a finite multiple](DivisionComplexityProfiles/README.md). Uniform and advice criteria, a workspace gap, random-oracle thresholds, three additive regimes and prescribed infinite chains on unary P languages. Informal proofs.
+<!-- gro-division-complexity-117:end -->
