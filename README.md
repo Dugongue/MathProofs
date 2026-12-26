@@ -15432,3 +15432,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- proof-degree-realization-extensions:start -->
 - [Prescribed endpoints for partial orders in random circuit degrees](DegreeRealizationExtensions/Proof.md) embeds every nontrivial bounded poset of size at most $\aleph_1$ with both endpoints fixed. All existing nonempty finite joins and meets and all failures of finite meets are preserved. The existential and universal theories with both constants and partial meet predicates admit one finite test in all three models.
 <!-- proof-degree-realization-extensions:end -->
+
+
+<!-- free-compression-45:start -->
+- [Intrinsic dimension compression for sparse tensors](IntrinsicDimensionCompression/README.md). Sharp recovery at every rank allowance for unrestricted bilinear blocks over perfect fields, and simultaneous preservation of tensor cut rank bounds. Informal proof.
+<!-- free-compression-45:end -->
