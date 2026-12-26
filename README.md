@@ -16520,3 +16520,8 @@ A compact set of arbitrarily near-full measure simultaneously avoids a class of 
 <!-- proof-valuation-block-threshold:start -->
 - [The sharp block dimension for schemes of projected discrepancies](ValuationBlockThreshold/Proof.md) realizes every affine scheme of finite type using paired three-dimensional blocks in any characteristic. For plane blocks the exact scheme classification permits precisely quadratic monomial local models, including square relations. Each proper projection involves at most two blocks.
 <!-- proof-valuation-block-threshold:end -->
+
+
+<!-- proof-graph-choice-stability:start -->
+- [Uniform finite tests for optimal graph representations, with no computable test size](GraphChoiceStability/Proof.md) proves that approximate orthogonality on a sufficiently large finite restriction forces approximation on prescribed vertices by a global representation at the same multiplicity. One test works at every multiplicity. A fixed rational pin precludes any computable stage bound even for exact rank-one data. Written proof.
+<!-- proof-graph-choice-stability:end -->
