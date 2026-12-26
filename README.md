@@ -16470,3 +16470,8 @@ A compact set of arbitrarily near-full measure simultaneously avoids a class of 
 <!-- proof-slope-geometry:start -->
 - [Infinite adaptive sections of sets of slopes](SlopeGeometry/Proof.md) proves that a common slope solves countably many nonlinear section constraints almost surely from some step onward under sparse energy bounds. The sets may depend on previous observations and on the slope. This yields a sufficient condition for removing all affine copies of an infinite pattern.
 <!-- proof-slope-geometry:end -->
+
+
+<!-- proof-slope-arrays:start -->
+- [A null set separating thick and thin sections at the same magnifications](SlopeArrays/Proof.md) gives large sections of prescribed perfect sets at every shift in an interval and gauge-null sections of exceptional slopes at every shift, even with arbitrary offsets. Both conclusions use one compact null set and the same perfect set of magnifications of packing dimension one.
+<!-- proof-slope-arrays:end -->
