@@ -16042,3 +16042,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- subspace-newton-76:start -->
 - [Sharp subspace packing for Newton formulas](SubspaceNewtonPacking/README.md). Necessary and sufficient dimension inequalities for uniform mixed multiplier ideal equality over independently oriented exponent boxes. Informal proof.
 <!-- subspace-newton-76:end -->
+
+
+<!-- proof-rank-dynamics-extensions:start -->
+- [The sharp spatial dimension for universal Gram fibres](RankDynamicsExtensions/Proof.md) proves that two lattice dimensions suffice and are necessary for all compact metrizable spaces. On a line the pathless fibres are exactly the finite-dimensional ones, with sharp linear growth of the number of columns per site needed in the nearest-neighbor case at fixed vector dimension five.
+<!-- proof-rank-dynamics-extensions:end -->
