@@ -16137,3 +16137,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- proof-rank-diagram-geometry:start -->
 - [Symmetric pairings and their morphisms as cup products across Gram ranks](RankDiagramGeometry/Proof.md) realizes every symmetric pairing on a countable torsion-free abelian group with arbitrary countable target in integral Čech cohomology. Finite chains of pairing-preserving maps with finitely generated terms except possibly the last occur by restriction. A finite matrix suffices exactly for finitely generated data.
 <!-- proof-rank-diagram-geometry:end -->
+
+
+<!-- proof-rank-universality-geometry:start -->
+- [The sharp starting dimension for long rank filtrations](RankUniversalityGeometry/Proof.md) proves that for k ≥ 3 the least starting dimension for arbitrary closed filtrations with k rank increases is k + 1. Two-term matrices of column support at most seven attain it, also for diagrams and finite simplicial data. The construction gives the corresponding orthogonal action classification.
+<!-- proof-rank-universality-geometry:end -->
