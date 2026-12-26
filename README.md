@@ -15637,3 +15637,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- universal-critical-periods-62:start -->
 - [One integral family attaining the sharp rank period over every field](UniversalCriticalPeriods/README.md). Informal explicit integral construction, uniform even in characteristic two, with quadratic block count and exact first attainment of asymptotic rank.
 <!-- universal-critical-periods-62:end -->
+
+
+<!-- high-multiplicity-56:start -->
+- [High multiplicity forces separated factors](MultiplicityFactorization/README.md). Sharp codimension and product rigidity in arbitrary characteristic, with common divisors of maximal minors and connected diagonal completions. Informal proof.
+<!-- high-multiplicity-56:end -->
