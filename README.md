@@ -15220,3 +15220,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- optimal-factor-images-41:start -->
 - [Optimal factor images](OptimalFactorImages/README.md). A deterministic optimal flag construction and matching growth exponents for the logarithm of the largest simple image at every fixed nilpotency class.
 <!-- optimal-factor-images-41:end -->
+
+
+<!-- asymmetricranksiterecovery-28:start -->
+- [Asymmetric repair at the sharp threshold in rank and omission parameters alone](AsymmetricRankSiteRecovery/AsymFpt38.md). Informal mathematical proofs.
+<!-- asymmetricranksiterecovery-28:end -->
