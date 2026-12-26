@@ -16222,3 +16222,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- proof-compact-actions:start -->
 - [Weiss's question on covers of one finite graph](CompactActions/Proof.md) reduces Borel hyperfiniteness for all countable amenable group actions to binary Cantor covers of a fixed 4-regular bipartite graph of arbitrarily prescribed minimum girth. Edge maps are short words in two affine transformations of orders two and four. The general question remains open.
 <!-- proof-compact-actions:end -->
+
+
+<!-- proof-hyperfinite-unions:start -->
+- [Boundary distances and the union problem for hyperfinite equivalence relations](HyperfiniteUnions/Proof.md) proves hyperfiniteness when capped boundary distances miss interval residues at the stated scales, including a pointwise missing binary word criterion. It reduces the general question to a single marking problem on an invariant set in a compact space.
+<!-- proof-hyperfinite-unions:end -->
