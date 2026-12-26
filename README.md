@@ -16365,3 +16365,8 @@ A compact set of arbitrarily near-full measure simultaneously avoids a class of 
 <!-- local-word-95:start -->
 - [Local word counts and large individual gaps](LocalWordSimilarity/README.md). Simultaneous missing blocks under averaged gap control, including schedules with polynomial jumps and full global dictionaries. Informal proof.
 <!-- local-word-95:end -->
+
+
+<!-- product-process-96:start -->
+- [Products of positive-entropy slopes](ProductProcessSimilarity/README.md). One compact set for all finite lists of independent qualifying sources, allowing arbitrary measurable lower interactions varying at every index. Informal proof.
+<!-- product-process-96:end -->
