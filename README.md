@@ -16560,3 +16560,8 @@ A compact set of arbitrarily near-full measure simultaneously avoids a class of 
 <!-- proof-optimal-graph-universality:start -->
 - [Finite graphs realizing compact real algebraic sets, their infinitesimal equations and a cohomological stability test](OptimalGraphUniversality/Proof.md) realizes all symmetric powers of each compact nonempty rationally defined real algebraic set by optimal graph projections. The same graph retains the local equations, has dimension-independent normalized Hilbert–Schmidt stability and admits an exact topological test for complex operator-norm stability.
 <!-- proof-optimal-graph-universality:end -->
+
+
+<!-- proof-graph-realization-laws:start -->
+- [Undecidable stability with a unique optimal graph representation at every size](GraphRealizationLaws/Proof.md) gives finite graphs of bounded pathwidth and degree with a single exact orbit at every multiplicity. A linear stability bound for all normalized unitarily invariant norms and failure even for vanishing operator-norm errors are undecidable to distinguish, simultaneously over real and complex matrices.
+<!-- proof-graph-realization-laws:end -->
