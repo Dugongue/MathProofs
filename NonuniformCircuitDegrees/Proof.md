@@ -127,7 +127,7 @@ Finally for pure selection use the variable interval unpadded when the coordinat
 
 The quantifier over the profile family matters. The clock is chosen for a given uniformly computable list. There is no enumeration of all total computable functions implicit in the proof.
 
-## 4. One language realizes every arithmetical preorder
+## 4. One language realizes every $\Sigma^0_2$ preorder
 
 Let $\mathcal T$ be a class of decidable languages closed under polynomial-time selection of lengths. Examples are NEXP and NSUBEXP, the latter with a machine allowed to depend on each fixed positive exponent. Let $\mathcal C$ be one of the ordinary circuit classes above, with its corresponding reduction.
 
