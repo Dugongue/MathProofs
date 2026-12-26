@@ -15187,3 +15187,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- proof-choice-space-maps:start -->
 - [All countable diagrams in one planar discrepancy problem](ChoiceSpaceMaps/Proof.md) realizes countable families of compact metrizable spaces and continuous maps by single Gram pins and two subtree restrictions of one normalized incidence matrix. In dimension three the same restrictions act on embedded cones by the cone maps.
 <!-- proof-choice-space-maps:end -->
+
+
+<!-- proof-alignment-actions:start -->
+[Induced subgraphs and simultaneous alignment in symplectic parameters](AlignmentActions/Proof.md) extends every graph to a strongly regular graph in one fixed parameter set for its order. Every isomorphism and every optimal alignment allowed by a prescribed permutation subgroup extends uniquely, even under independent relabeling of design points and blocks. The entire region of simultaneous comparison budgets is preserved up to scale.
+<!-- proof-alignment-actions:end -->
