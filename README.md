@@ -16375,3 +16375,8 @@ A compact set of arbitrarily near-full measure simultaneously avoids a class of 
 <!-- proof-similarity-avoidance:start -->
 - [Many missed rows for independently rearranged copies](SimilarityAvoidance/Proof.md) gives near-logarithmic translate bounds with arbitrary offsets, row choices, and simultaneous positive-entropy slope laws.
 <!-- proof-similarity-avoidance:end -->
+
+
+<!-- tower-covers-97:start -->
+- [Translate covers at the iterated logarithm scale](TowerTranslateCovers/README.md). A tower of simultaneous deletions for diffuse differences with arbitrary offsets, including all positive map-entropy sources on a prescribed countable dictionary. Informal proofs.
+<!-- tower-covers-97:end -->
