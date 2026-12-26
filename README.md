@@ -15125,3 +15125,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- residue-ring-tree-realizations-39:start -->
 - [Simultaneous minimum free realizations over prime-power residue rings](ResidueRingTreeRealizations/README.md). Informal proofs of simultaneous state and bond minima and polynomial bit time canonization under external p-groups.
 <!-- residue-ring-tree-realizations-39:end -->
+
+
+<!-- series-minor-38:start -->
+- [Alphabet canonization of weighted series](SparseSeriesCanonization/README.md). All word lengths at once, with hidden bounded letter rank and minor-free error co-occurrences. The ideal need not be recognizable. Informal proof.
+<!-- series-minor-38:end -->
