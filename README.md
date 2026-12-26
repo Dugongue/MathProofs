@@ -15512,3 +15512,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- critical-smith-lifting-55:start -->
 - [The first obstruction to constant directional Smith rank](CriticalSmithLifting/README.md). Informal classification at the critical degree by one linear system, plus a finite general criterion and a quantitative bound with a constant leading space.
 <!-- critical-smith-lifting-55:end -->
+
+
+<!-- mixed-characteristic-tables-51:start -->
+- [Canonical finite rings via reduction modulo a prime](MixedCharacteristicTables/README.md). Arbitrary additive invariant factors and unbounded exponent index. Polynomial unmarked classification under bounded residue degree, quiver degree and filtered arrow width on the reduction.
+<!-- mixed-characteristic-tables-51:end -->
