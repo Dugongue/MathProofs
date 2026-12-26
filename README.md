@@ -15055,3 +15055,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- proof-vector-choice-geometry:start -->
 - [Uniformly persistent topology in sparse vector discrepancy](VectorChoiceGeometry/Proof.md) realizes every finite simplicial complex with a vertex as the rank-three optimum space modulo rotations and reflections for a normalized incidence matrix. A uniform retraction persists under row perturbations and positive slack. The same copy contracts in rank four.
 <!-- proof-vector-choice-geometry:end -->
+
+
+<!-- canonical-local-jets-36:start -->
+- [Canonical jets and formal singularities](CanonicalLocalJets/README.md). Two finite-field algorithms for changes of variables and contact equivalence, with a sufficient formal determinacy criterion and explicit witnesses at finite order.
+<!-- canonical-local-jets-36:end -->
