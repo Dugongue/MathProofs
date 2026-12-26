@@ -15737,3 +15737,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- indecomposable-images-58:start -->
 - [Isomorphism via indecomposable coefficient images](IndecomposableImages/README.md). Full group isomorphism cosets for abelian radicals over products of nonabelian simple groups, with factorial cost only for local repeated factors in active types and no exponent bound.
 <!-- indecomposable-images-58:end -->
+
+
+<!-- proof-symmetry-representation-extensions:start -->
+- [Prescribing almost the entire independent-set bound](SymmetryRepresentationExtensions/Proof.md) sets all induced adjacencies on $q-O(\log^2 q)$ common points in strongly regular graphs of symplectic parameters on $q^2-1$ vertices. Every vertex is definable with four variable names uniformly over the prescriptions at that order.
+<!-- proof-symmetry-representation-extensions:end -->
