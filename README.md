@@ -14726,3 +14726,10 @@ Audit of Theorem M in JetComplexity_MonoidProgramLowerBound_20261225 (follows up
 
 Composition closure for the near-linear-width branching program bound of jet-complexity/ai-complexity-notes Paper 1 (AI-generated, unverified). Formulas over branching-program leaves (De Morgan over deterministic, full basis over parity, monotone over nondeterministic) and branching programs that query branching programs or formulas are simulated by single layered programs with additive or multiplicative width and polynomial length blow-up. Conditional on Paper 1, these combined models of superpolynomial size have correlation 2^{-N^{1-o(1)}} with an E^NP language. Informal, conditional, not independently audited.
 <!-- jetcomplexity-bp-composition-closure-20261225:end -->
+
+
+<!-- frankl-missing-directions-notes:start -->
+## [FranklMissingDirectionsNotes](FranklMissingDirectionsNotes/README.md)
+
+Partial notes on Frankl's union-closed sets conjecture (open). For a union-closed family of m sets on n points, let U count the pairs (S, j) with S a member, j outside S and S∪j not a member. The inequality U ≤ m·log₂(2ⁿ/m), which would strengthen Reimer's average size theorem, is a conjecture and is not proved here. Proved: a reformulation, a monotonicity lemma, the failure of a stronger form, and an exact formula for one compression step. Also a hand check of Theorem 1.5 of X. Bai's preprint on dense families, given his weight criterion. Status: small written hand proofs, not independently audited, no new case of Frankl's conjecture.
+<!-- frankl-missing-directions-notes:end -->
