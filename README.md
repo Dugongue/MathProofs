@@ -15225,3 +15225,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- asymmetricranksiterecovery-28:start -->
 - [Asymmetric repair at the sharp threshold in rank and omission parameters alone](AsymmetricRankSiteRecovery/AsymFpt38.md). Informal mathematical proofs.
 <!-- asymmetricranksiterecovery-28:end -->
+
+
+<!-- proof-choice-space-extensions:start -->
+- [Persistent diagrams and their homotopy limits](ChoiceSpaceExtensions/Proof.md) realizes finite poset diagrams of flag complexes as planar minimum spaces of normalized incidence matrices and their restriction maps. Both homotopy limits and homotopy colimits split up to homotopy under uniform perturbations and slack. Every finitely generated integral homology diagram over a finite poset occurs in any prescribed positive degree.
+<!-- proof-choice-space-extensions:end -->
