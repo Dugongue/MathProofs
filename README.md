@@ -16593,3 +16593,8 @@ A compact set of arbitrarily near-full measure simultaneously avoids a class of 
 <!-- proof-redundant-edge-stability:start -->
 - [One redundant edge and the cost of repairing an orthogonal representation](RedundantEdgeStability/Proof.md) preserves every exact assignment and its fixed-frame infinitesimal equations. With the edge, the sharp relative repair constant grows linearly in graph order. Deciding stability after deleting it is c.e.-complete, even with prescribed compact real algebraic orbit spaces in normalized Hilbert–Schmidt norm.
 <!-- proof-redundant-edge-stability:end -->
+
+
+<!-- proof-representation-questions:start -->
+- [Finite rank tests for module hyperfiniteness and almost isomorphism](RepresentationQuestions/Proof.md) proves the finite-field rank-test conjecture in Elek’s preprint using a finite packing polytope. It gives an amenable rank algebra with a nonhyperfinite limit of finite-module ranks and shows that the proposed embedding characterization cannot hold in both directions.
+<!-- proof-representation-questions:end -->
