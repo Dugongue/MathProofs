@@ -14845,3 +14845,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- proof-graph-encoding-extensions:start -->
 [Edit balls, packings and coverings of Hadamard graphs](GraphEncodingExtensions/Proof.md) proves exact leading exponents for the family from recursive matching doubling. At order $N=4\cdot2^k$ and normalized edge-edit radius $0\le r\le 1/8$ under arbitrary relabeling, the base-two logarithms of optimal packing and covering sizes are both $((1-8r)/16+o(1))N(\log_2 N)^2$.
 <!-- proof-graph-encoding-extensions:end -->
+
+
+<!-- proof-sparse-choice-extensions:start -->
+- [Optimal vector colourings in adjacent ranks](SparseChoiceExtensions/Proof.md) realizes arbitrary closed subsets of Cantor space and shifts of finite type as rank-$r$ colourings attaining a universal lower bound, modulo orthogonal transformations, for every $r\ge 2$. Decoding tolerates a fixed error. Rank $r+1$ always has an explicit optimum.
+<!-- proof-sparse-choice-extensions:end -->
