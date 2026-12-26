@@ -16913,3 +16913,8 @@ A compact set of arbitrarily near-full measure simultaneously avoids a class of 
 <!-- zoo-cross-127:start -->
 - [Exact circuits over complex subrings](ExactCircuitSubrings/README.md). Integer unimodular circuits characterize SPP, with an affine analogue, subring classification and adaptive counting collapses. Informal proofs.
 <!-- zoo-cross-127:end -->
+
+
+<!-- zoo-cross-128:start -->
+- [Adaptive table queries and AM](AdaptiveQuestionsAM/README.md). An unconditional AM characterization from projection bounds on successful paths, with weak adaptive TFNP applications. Informal proofs.
+<!-- zoo-cross-128:end -->
