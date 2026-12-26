@@ -15592,3 +15592,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- concave-critical-ranks-60:start -->
 - [Exact ceiling and polynomial rank algorithms for critical mixtures](ConcaveCriticalRanks/README.md). Informal rounding theorem for a single orientation and polynomial exact optimization in both orientations with binary multiplicities, via simultaneous degree concavity and submodular cuts.
 <!-- concave-critical-ranks-60:end -->
+
+
+<!-- finite-threshold-53:start -->
+- [Finite-list threshold for Gram correction](FiniteGramThreshold/README.md). At one less than maximal rank drop there are at most three corrections on each endpoint set. One step further admits a continuum. Informal proof.
+<!-- finite-threshold-53:end -->
