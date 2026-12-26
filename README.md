@@ -15727,3 +15727,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- two-by-two-attainment-universality-66:start -->
 - [Every additive submonoid as the attainment set of a two-by-two matrix](TwoByTwoAttainmentUniversality/README.md). Informal uniform integral construction over commutative local algebras with radical cube zero. Every positive-member submonoid occurs over every field, at asymptotic inner rank one.
 <!-- two-by-two-attainment-universality-66:end -->
+
+
+<!-- proof-discrepancy-spaces:start -->
+- [Every free involution at row width two](DiscrepancySpaces/Proof.md) realizes all compact metrizable free involutions in each dimension at least six by minimizers modulo rotations. The unit-column matrices use a fixed finite set of rational nonnegative coefficients and are finite for finite free simplicial actions.
+<!-- proof-discrepancy-spaces:end -->
