@@ -15587,3 +15587,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- extreme-lists-52:start -->
 - [Extremal Gram completion lists](ExtremalGramLists/README.md). Sharp list size, equality and stability via the inverse pairing, plus a clique equivalence even for rational unit-diagonal observations. Informal proof.
 <!-- extreme-lists-52:end -->
+
+
+<!-- concave-critical-ranks-60:start -->
+- [Exact ceiling and polynomial rank algorithms for critical mixtures](ConcaveCriticalRanks/README.md). Informal rounding theorem for a single orientation and polynomial exact optimization in both orientations with binary multiplicities, via simultaneous degree concavity and submodular cuts.
+<!-- concave-critical-ranks-60:end -->
