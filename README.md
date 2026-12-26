@@ -16903,3 +16903,8 @@ A compact set of arbitrarily near-full measure simultaneously avoids a class of 
 <!-- zoo-class-125:start -->
 - [Two-sided parity counts and exact gaps](TwoSidedParityCounts/README.md). Gap recovery for printable lists and a recursive oracle separating SPP from simultaneous modular and length-scaled tests. Informal proofs.
 <!-- zoo-class-125:end -->
+
+
+<!-- zoo-cross-126:start -->
+- [A smaller amplification gap for quantum advice](AdviceAmplificationGap/README.md). At fixed constant error and exact advice budget m, a separation with additive gap of order log cubed m over m. Informal proof.
+<!-- zoo-cross-126:end -->
