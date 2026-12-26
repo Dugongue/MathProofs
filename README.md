@@ -15582,3 +15582,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- highrankrigidity-28:start -->
 - [High-rank rigidity and finite-field lower bounds independent of fixed target rank](HighRankRigidity/HighRankRigidity50.md). Informal mathematical proofs.
 <!-- highrankrigidity-28:end -->
+
+
+<!-- extreme-lists-52:start -->
+- [Extremal Gram completion lists](ExtremalGramLists/README.md). Sharp list size, equality and stability via the inverse pairing, plus a clique equivalence even for rational unit-diagonal observations. Informal proof.
+<!-- extreme-lists-52:end -->
