@@ -16167,3 +16167,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- simultaneous-rank-82:start -->
 - [Simultaneous discrepancy approximation](SimultaneousDiscrepancyApproximation/README.md). Convergence of ambient discrepancies forces convergence on every smooth dominant projection in characteristic zero, extending signed rank inequalities to real valuations. Informal proof.
 <!-- simultaneous-rank-82:end -->
+
+
+<!-- criticalheightdiscrepancy-28:start -->
+- [Critical local corruption forces twice the site height in paired discrepancy classes](CriticalHeightDiscrepancy/Critical64Plus67.md). Informal mathematical proofs.
+<!-- criticalheightdiscrepancy-28:end -->
