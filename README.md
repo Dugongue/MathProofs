@@ -16823,3 +16823,8 @@ A compact set of arbitrarily near-full measure simultaneously avoids a class of 
 <!-- proof-sparse-join-principles:start -->
 - [Exact length counts for splitting of polynomial-time cardinalities](SparseJoinPrinciples/Proof.md) gives a sufficient condition for every realization of prescribed length counts to split above a finite join. If Grochow’s Conjecture 4.9 fails, the condition is simultaneously sharp on every finite join, even with arbitrarily sparse exchanges from lexicographic initial segments.
 <!-- proof-sparse-join-principles:end -->
+
+
+<!-- proof-binary-join-oracle:start -->
+- [Opposite answers to the binary join question with NP different from coNP](BinaryJoinOracle/Proof.md) realizes both answers to Grochow’s Conjecture 4.9 while $\mathsf{NP}\ne\mathsf{coNP}$, using two oracles related by a fixed computable involution in each Turing degree.
+<!-- proof-binary-join-oracle:end -->
