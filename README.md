@@ -15372,3 +15372,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- two-chart-tree-canonization-50:start -->
 - [Canonical tree realizations from two polynomial charts](TwoChartTreeCanonization/README.md). Informal polynomial construction for two-variable truncations, with optimal weighted choice among closed mixtures of original and extended row modules.
 <!-- two-chart-tree-canonization-50:end -->
+
+
+<!-- rectangularrankrepair-28:start -->
+- [Rank-only asymmetric repair when opposite sides supply the two spread conditions](RectangularRankRepair/RectRank42.md). Informal mathematical proofs.
+<!-- rectangularrankrepair-28:end -->
