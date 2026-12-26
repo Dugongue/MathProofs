@@ -16062,3 +16062,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- known-capacity-haemers-sharpness-81:start -->
 - [Undecidable sharpness of all-field Haemers bounds at known capacity three](KnownCapacityHaemersSharpness/README.md). Exact independence numbers for every strong power and Lovasz number three. Nonsemidecidable equality of Shannon capacity with the best fractional Haemers bound across all fields. Informal proof.
 <!-- known-capacity-haemers-sharpness-81:end -->
+
+
+<!-- twolevelcorrection-28:start -->
+- [Sharp matrix correction with two levels of local error allowances](TwoLevelCorrection/TwoLevels64.md). Informal mathematical proofs.
+<!-- twolevelcorrection-28:end -->
