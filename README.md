@@ -15252,3 +15252,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- proof-lattice-degree-extensions:start -->
 - [Prescribing exactly which finite meets of joins exist](LatticeDegreeExtensions/Proof.md) realizes every prescription on countably many generators and every renaming-invariant $G_\delta$ failure pattern on distinct Cantor tuples in all nested length intervals of one random language with infinite length difference above a fixed base. Failed meets have no countable cofinal family of common lower bounds.
 <!-- proof-lattice-degree-extensions:end -->
+
+
+<!-- deterministichiddenspan-28:start -->
+- [Deterministic hidden spanning and principal repair with adversarial exceptional sites](DeterministicHiddenSpan/HiddenSpan39.md). Informal mathematical proofs.
+<!-- deterministichiddenspan-28:end -->
