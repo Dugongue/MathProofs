@@ -16888,3 +16888,8 @@ A compact set of arbitrarily near-full measure simultaneously avoids a class of 
 <!-- zoo-class-122:start -->
 - [Certifying high circuit size relative to a random oracle](RandomOracleCircuitCertificates/README.md). Advice and query bounds against interactive quantum proofs and adaptive total-search reductions. Informal relativized proofs.
 <!-- zoo-class-122:end -->
+
+
+<!-- zoo-class-123:start -->
+- [Correlated questions and a common answer table](CorrelatedQuestionsAndCommonAnswers/README.md). An AM collapse with logarithmic total correlation or smooth mixture domination and applications to weak TFNP reductions. Informal proofs.
+<!-- zoo-class-123:end -->
