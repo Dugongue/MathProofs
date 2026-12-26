@@ -15867,3 +15867,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- siteheightrank-28:start -->
 - [Deterministic recovery of unbounded rank at bounded height of site spans](SiteHeightRank/SiteHeight60.md). Informal mathematical proofs.
 <!-- siteheightrank-28:end -->
+
+
+<!-- sharp-lct-66:start -->
+- [Sharp second log canonical threshold in a box](SharpLogCanonicalBox/README.md). Exact extremal value n/(bn-1), refinement by factor supports, and an ordered log canonicity criterion for weighted divisors. Informal proofs.
+<!-- sharp-lct-66:end -->
