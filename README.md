@@ -15792,3 +15792,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- growingmatroidboxes-28:start -->
 - [Sharp growing-target box thresholds and uniform realizations in every characteristic](GrowingMatroidBoxes/GrowingBoxes58.md). Informal mathematical proofs.
 <!-- growingmatroidboxes-28:end -->
+
+
+<!-- proof-flag-complex-geometry:start -->
+- [Local degree of faithful graph diagrams](FlagComplexGeometry/Proof.md) proves the exact degree $2^{n-1}$ for faithful contravariant actions of all transformations on $n\ge3$ letters by graph maps allowing edge collapse, even with unrestricted graph size. For finite categories with invertible endomorphisms, chains between arrow stabilizers determine the degree within one above the small-degree range. Both statements yield incidence costs for persistent planar diagrams.
+<!-- proof-flag-complex-geometry:end -->
