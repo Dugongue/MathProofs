@@ -15692,3 +15692,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- prescribedrankrectangles-28:start -->
 - [Clean rectangles of prescribed rank in any higher-rank matrix](PrescribedRankRectangles/PartialMinor55.md). Informal mathematical proofs.
 <!-- prescribedrankrectangles-28:end -->
+
+
+<!-- test-ideal-59:start -->
+- [Test ideals at the individual-degree threshold](FrobeniusBoxThreshold/README.md). Exact compatible primes, a uniform Frobenius gap and a sharp obstruction when the characteristic divides the degree cap. Informal proof.
+<!-- test-ideal-59:end -->
