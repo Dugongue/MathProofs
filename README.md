@@ -15040,3 +15040,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- socle-corner-canonization-35:start -->
 - [Canonical quiver tables by separate socle corners](SocleCornerCanonization/README.md). Ungraded isomorphism with permutable vertices, nonsplit deformations, and unbounded combined arrow ranks. General split matrix quotients use a supplied quotient presentation.
 <!-- socle-corner-canonization-35:end -->
+
+
+<!-- simultaneous-readings:start -->
+- [Independent readings at minimum entropy](SimultaneousReadings/Proof.md). Written proofs give the full entropy interval for balanced observations and prescribe the Kronecker factor for linear readings below full entropy.
+<!-- simultaneous-readings:end -->
