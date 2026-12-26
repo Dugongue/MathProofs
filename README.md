@@ -15602,3 +15602,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- solvable-group-multiplicities-54:start -->
 - [Solvable groups by simple multiplicity](SolvableGroupMultiplicities/README.md). Canonical tables and full automorphism groups in time polynomial per system of multiplicity flags. Bounded simple multiplicity outside successive Frattini subgroups suffices for polynomial time.
 <!-- solvable-group-multiplicities-54:end -->
+
+
+<!-- growingtargetrigidity-28:start -->
+- [Finite-field rigidity with a growing target rank](GrowingTargetRigidity/GrowingTarget51.md). Informal mathematical proofs.
+<!-- growingtargetrigidity-28:end -->
