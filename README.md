@@ -16415,3 +16415,8 @@ A compact set of arbitrarily near-full measure simultaneously avoids a class of 
 <!-- proof-affine-recurrence:start -->
 - [Uniform logarithmic bounds for all sets of translating centers](AffineRecurrence/Proof.md) constructs a large compact set in which the translating centers for each nonzero dilation of any fixed infinite real pattern have upper box dimension zero. A logarithmic covering bound allows finite menus varying at every probe. A separate recurrence hypothesis suffices for complete avoidance. Written proof.
 <!-- proof-affine-recurrence:end -->
+
+
+<!-- proof-affine-probes:start -->
+- [Radial gaps among affine and polynomial copies](AffineProbes/Proof.md) gives annuli at every surviving parameter where all other copies nearly fix the image of a prescribed accumulation point. It yields radial gaps on differentiable curves of polynomial parameters with nonzero velocity at an accumulation point.
+<!-- proof-affine-probes:end -->
