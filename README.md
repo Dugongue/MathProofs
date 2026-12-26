@@ -16087,3 +16087,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- divisorial-bl-78:start -->
 - [Divisorial nonlinear Brascamp-Lieb inequality](DivisorialBrascampLieb/README.md). Pointwise cotangent conditions control all restricted log discrepancies, with a quantitative correction, sharp linear converse and stable equality classification in characteristic zero. Informal proof.
 <!-- divisorial-bl-78:end -->
+
+
+<!-- proof-rank-symmetry-extensions:start -->
+- [A metric criterion for realizing topological categories by all homomorphisms](RankSymmetryExtensions/Proof.md) characterizes closed actions on compact zero-dimensional spaces with prescribed embeddings. It realizes the arrow spaces as all nonconstant continuous maps between compact curves, simultaneously on fibres of a single periodic matrix on a line.
+<!-- proof-rank-symmetry-extensions:end -->
