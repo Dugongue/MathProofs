@@ -14702,3 +14702,9 @@ Frankl's union-closed sets conjecture (open). Proved: a finite configuration of 
 
 Frankl's union-closed sets conjecture (open). Proved: a union-closed family of m sets has average member size at least ½log₂ m + ¼log₂3 · D̄, where D̄ is the average number of elements of a member whose removal leaves the family (Reimer's theorem is the first term). Consequences: a family on n points with average member size below n/2 has an element of influence bounded below in terms of the density m/2ⁿ only; a family with a transitive symmetry group and m ≥ n^(−0.37)·2ⁿ has every element in at least half its members, for n large. Status: written hand proofs, not independently audited.
 <!-- frankl-reimer-boundary-and-symmetry:end -->
+
+
+<!-- JetComplexity_ChenInterfaceAudit_20261225:start -->
+### [JetComplexity_ChenInterfaceAudit_20261225](JetComplexity_ChenInterfaceAudit_20261225/README.md)
+Paper 4 of jet-complexity/ai-complexity-notes, continued. (1) Site-by-site audit: Paper 4 uses the Chen interface only through polynomial-time evaluability and nonuniform O(log s)-depth circuits, so the classical projection-encoder chain replaces Chen (2025) with no uniformity caveat. (2) Conditional: a PSPACE language average-case hard against depth lambda*log m at every length gives NTIME[2^{N^{R/Psi}}] hardness min(lambda,R)*log N via Paper 4's template; the literal diagonal J_b is not needed, but alignment with the good parameters is; at the largest rate padding already gives this deterministically. (3) Bootstrapping Paper 4 on its own single-valued output contracts the proven ratio H to O(sqrt H). Informal, unaudited.
+<!-- JetComplexity_ChenInterfaceAudit_20261225:end -->
