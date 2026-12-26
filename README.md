@@ -15622,3 +15622,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- critical-rank-periods-61:start -->
 - [Sharp repetition period for asymptotic inner rank](CriticalRankPeriods/README.md). Informal maximum formula and exact worst first attainment at 2(h+1)(h+2) repetitions over every infinite field for a common orientation.
 <!-- critical-rank-periods-61:end -->
+
+
+<!-- kernel-cover-55:start -->
+- [Kernel covering for affine rank loci](PencilKernelCover/README.md). Every tangent supplement covers the effective kernel of a positive semidefinite stratum. Includes direction-sensitive dimension bounds, affine equality rigidity and a sharp signed extension. Informal proof.
+<!-- kernel-cover-55:end -->
