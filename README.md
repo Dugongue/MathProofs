@@ -15677,3 +15677,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- divisorial-all-58:start -->
 - [Projection in every characteristic](ProjectionAllCharacteristics/README.md). Divisorial bounds through inseparable residue extensions and an exact multiplier ideal formula through the first fiber threshold. Informal proof.
 <!-- divisorial-all-58:end -->
+
+
+<!-- arbitrary-center-tables-57:start -->
+- [Arbitrary centers below products of nonabelian simple groups](ArbitraryCenterTables/README.md). Polynomial canonical tables with unbounded central exponents and ranks. A bound on successive pivot choices also allows simultaneous completely reducible noncentral summands.
+<!-- arbitrary-center-tables-57:end -->
