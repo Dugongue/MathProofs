@@ -16613,3 +16613,8 @@ A compact set of arbitrarily near-full measure simultaneously avoids a class of 
 <!-- proof-irrational-projective-rank:start -->
 - [Projective rank and fractional Haemers bounds of every algebraic degree](IrrationalProjectiveRank/Proof.md) constructs finite graphs with irrational projective rank of every degree at least two. The complementary graphs have the same fractional Haemers bound over every field of characteristic different from two and after taking the infimum over all fields.
 <!-- proof-irrational-projective-rank:end -->
+
+
+<!-- proof-transcendental-graph-ranks:start -->
+- [Algebraically independent projective ranks and fractional Haemers bounds](TranscendentalGraphRanks/Proof.md) proves infinite transcendence degree for each of these graph parameters and for projective packing. The same graph family realizes the projective ranks as fractional Haemers bounds on complements over every field of characteristic different from two.
+<!-- proof-transcendental-graph-ranks:end -->
