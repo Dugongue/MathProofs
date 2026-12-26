@@ -16608,3 +16608,8 @@ A compact set of arbitrarily near-full measure simultaneously avoids a class of 
 <!-- proof-stability-questions:start -->
 - [Nineteen directions force finite witnesses for quantum coloring of complex spheres](StabilityQuestions/Proof.md) proves Lalonde's conjecture for the joins of the nineteen-vertex graph with cliques. The obstruction holds for projections on any nonzero Hilbert space. For real spheres a finite set of directions suffices to extend every operator coloring at the ambient number of colors.
 <!-- proof-stability-questions:end -->
+
+
+<!-- proof-irrational-projective-rank:start -->
+- [Projective rank and fractional Haemers bounds of every algebraic degree](IrrationalProjectiveRank/Proof.md) constructs finite graphs with irrational projective rank of every degree at least two. The complementary graphs have the same fractional Haemers bound over every field of characteristic different from two and after taking the infimum over all fields.
+<!-- proof-irrational-projective-rank:end -->
