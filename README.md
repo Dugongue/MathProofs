@@ -15697,3 +15697,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- test-ideal-59:start -->
 - [Test ideals at the individual-degree threshold](FrobeniusBoxThreshold/README.md). Exact compatible primes, a uniform Frobenius gap and a sharp obstruction when the characteristic divides the degree cap. Informal proof.
 <!-- test-ideal-59:end -->
+
+
+<!-- critical-attainment-classification-65:start -->
+- [Classification of repetitions attaining asymptotic inner rank](CriticalAttainmentClassification/README.md). Informal exact characterization by dilates of adjacent rational intervals. Integral realizations over every field using only three-by-three blocks and their transposes.
+<!-- critical-attainment-classification-65:end -->
