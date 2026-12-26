@@ -15952,3 +15952,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- pencil-threshold-72:start -->
 - [Extremal multiaffine pencils](MultiaffinePencilExtremizer/README.md). Exact characteristic zero threshold 1+1/n without a common divisor and a sharp carry-free formula at every Frobenius level in every positive characteristic. Informal proof.
 <!-- pencil-threshold-72:end -->
+
+
+<!-- asymmetricheightrank-28:start -->
+- [Exact asymmetric rank identification and simultaneous unbounded rank repair near the strong threshold](AsymmetricHeightRank/StrongRank62.md). Informal mathematical proofs.
+<!-- asymmetricheightrank-28:end -->
