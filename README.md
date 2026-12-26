@@ -15802,3 +15802,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- simultaneous-code-tables-60:start -->
 - [Simultaneous code canonization by shared levels](SimultaneousCodeTables/README.md). Deterministic single exponential in position count plus total dimension for a family of linear codes under a common coordinate permutation. Additive alphabets pay logarithmic cost per cyclic length, with applications to group extension isomorphism.
 <!-- simultaneous-code-tables-60:end -->
+
+
+<!-- universal-unattained-rank-68:start -->
+- [One integral matrix with unattained asymptotic inner rank over every field](UniversalUnattainedRank/README.md). Informal construction giving exactly l + 1 on l copies, even over a fixed finite local ring. Includes a general translation of matrix equations to equality in a free factorization bound.
+<!-- universal-unattained-rank-68:end -->
