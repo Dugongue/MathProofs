@@ -16658,3 +16658,8 @@ A compact set of arbitrarily near-full measure simultaneously avoids a class of 
 <!-- proof-polynomial-cardinalities:start -->
 - [Arithmetic truth in polynomial-time cardinalities](PolynomialCardinalities/Proof.md) interprets full second-order arithmetic in both semirings of polynomial-time cardinalities, and first-order arithmetic in their restrictions to P. All four interpretations work without order. Prime divisibility spectra in P are exactly the $\Sigma^0_2$ sets, already on Dedekind p-finite representatives.
 <!-- proof-polynomial-cardinalities:end -->
+
+
+<!-- proof-combinatorial-questions:start -->
+- [Sharp recovery of occurrence obstructions for connected graphs](CombinatorialQuestions/Proof.md) determines the exact padding threshold for symmetric-group occurrence sets at every order $k\ge58$. A single connected graph pair at each order witnesses every failure. At each sufficiently large order $n$, a family of $2^{\Omega(\sqrt n)}$ connected graphs has full occurrence support and pairwise different multiplicities.
+<!-- proof-combinatorial-questions:end -->
