@@ -15502,3 +15502,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- bounded-factor-generators-50:start -->
 - [Matrix groups from generators alone](BoundedFactorGenerators/README.md). Selector words and normal series construction give deterministic recognition and canonization with bounded nonabelian composition factors and a polynomial bound on the common exponent away from the characteristic.
 <!-- bounded-factor-generators-50:end -->
+
+
+<!-- rankdistanceextremizers-28:start -->
+- [Classification of the extremizers for support-constrained matrix rigidity](RankDistanceExtremizers/RankExtremes47.md). Informal mathematical proofs.
+<!-- rankdistanceextremizers-28:end -->
