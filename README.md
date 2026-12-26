@@ -15687,3 +15687,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- proof-symmetry-representations:start -->
 - [A sharp four-variable threshold in strongly regular graphs](SymmetryRepresentations/Proof.md) proves a jump from three-variable uniformity to four-variable undecidability even with any prescribed finite automorphism group and on any infinite set of symplectic exponents. A four-variable interpretation also gives exact finite spectra with all isomorphisms preserved.
 <!-- proof-symmetry-representations:end -->
+
+
+<!-- prescribedrankrectangles-28:start -->
+- [Clean rectangles of prescribed rank in any higher-rank matrix](PrescribedRankRectangles/PartialMinor55.md). Informal mathematical proofs.
+<!-- prescribedrankrectangles-28:end -->
