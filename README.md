@@ -14900,3 +14900,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- globalerrorthreshold-28:start -->
 - [Sharp order of the global error threshold for principal recovery](GlobalErrorThreshold/GlobalSpread30.md). Informal mathematical proofs.
 <!-- globalerrorthreshold-28:end -->
+
+
+<!-- radical-corner-canon-31:start -->
+- [Algebra canonization by ranks of radical products](RadicalCornerCanonization/README.md). A finite-field argument with unbounded corner dimensions and radical length, assuming quotient presentation in general and requiring only structure constants in the split basic case.
+<!-- radical-corner-canon-31:end -->
