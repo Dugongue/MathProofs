@@ -14661,3 +14661,10 @@ Paper 4 of jet-complexity/ai-complexity-notes, continued. (A) Classical TQBF ari
 
 Frankl's union-closed sets conjecture (open). A family K on a finite set Y is Frankl-complete if every union-closed family containing it has an element of Y in at least half of its members. Bai (December 2026) proved that this holds when, for every i, a random subset of Y containing i has probability at least 1/3 of containing a member of K through i. Proved here: 1/3 cannot be replaced by 1/4, nor by any number below 0.303 (the rows and columns of a 3 × 5 grid already refute 1/4), but it can be replaced by 1/3 − 1/40000. Status: hand proof, not independently audited; uses Bai's weight criterion.
 <!-- frankl-local-frequency-criterion:end -->
+
+
+<!-- JetComplexity_MonoidProgramLowerBound_20261225:start -->
+### [JetComplexity_MonoidProgramLowerBound_20261225](JetComplexity_MonoidProgramLowerBound_20261225/README.md)
+
+Lower bounds for NEXP against monoid programs, conditional on the stated wide-gate counting theorem of the AI-generated manuscript jet-complexity/ai-complexity-notes paper 02 (Hexagon 2612.07895). Theorem M: for every delta>0, NEXP is not computed by poly-length monoid programs of encoding length n^{1-delta}, with arbitrary poly-size product and output circuits; the soundness argument needs neither associativity nor closure properties (junta leaves go into an extra tree level). Corollaries: Z_m-weighted BPs of width n^{1/2-eps} for every modulus m, composite included (any acceptance predicate); BPs over finite semirings, including truncated max-plus; Pred(Phi(x)) for poly-size arithmetic formulas over rings with n^{1-delta}-bit elements (via Brent and Ben-Or-Cleve). These recover the earlier deterministic, parity, nondeterministic and F_p cases using only stated results. Proposition B (unconditional): any layer-wise encoding of width-W nondeterministic BPs needs W^2 bits (F_q: (W^2-1) log q; deterministic: W log W), so the monoid route cannot pass nondeterministic width n^{1/2}. Status: informal, conditional, not independently audited.
+<!-- JetComplexity_MonoidProgramLowerBound_20261225:end -->
