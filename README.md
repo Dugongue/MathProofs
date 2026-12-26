@@ -15897,3 +15897,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- heightmixedrepair-28:start -->
 - [Sharp deterministic simultaneous correction of unbounded rank bilinear forms at bounded site height](HeightMixedRepair/HeightRepair61.md). Informal mathematical proofs.
 <!-- heightmixedrepair-28:end -->
+
+
+<!-- proof-discrepancy-space-symmetries:start -->
+- [Full symmetry groups across consecutive Gram ranks](DiscrepancySpaceSymmetries/Proof.md) characterizes the restriction diagrams of closed permutation groups for finite matrices. Countable two-term matrices realize every such diagram on a countable poset times a finite rank chain, with exact rank preservation and simultaneous inverse limits on subcurves of a single ambient space.
+<!-- proof-discrepancy-space-symmetries:end -->
