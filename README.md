@@ -15337,3 +15337,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- sharp-degree-42:start -->
 - [Sharp equivariant recovery under bounded-degree errors](SharpDegreeRecovery/README.md). Optimal order r(d+1) + p + r p/(k+1) at rank r+k, even for unrestricted blocks and arbitrary fields. Informal proof.
 <!-- sharp-degree-42:end -->
+
+
+<!-- two-variable-hankel-lattices-49:start -->
+- [Simultaneous Hankel realization by a two-variable lattice](TwoVariableHankelLattices/README.md). Informal proof for arbitrary answers over two-variable truncations. A bordered determinant yields simultaneous bounds at all ranks and sharp branching examples at rank one.
+<!-- two-variable-hankel-lattices-49:end -->
