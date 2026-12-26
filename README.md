@@ -14815,3 +14815,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- proof-colored-matching-homology:start -->
 - [Colored matching complexes](ColoredMatchingHomology/Proof.md) gives vertex decompositions and integral homology bases of cross-polytope boundaries for compatible matroid bases. For disjoint blocks of total size $R$ in $j$ colors, the $p$th FI-homology of the top cycles vanishes above $R+j+p$ ground elements. Ordinary chessboards attain the bound in every degree.
 <!-- proof-colored-matching-homology:end -->
+
+
+<!-- proof-sparse-prefix-choices:start -->
+- [Sparse prefix choices](SparsePrefixChoices/Proof.md) realizes arbitrary closed sets and shifts of finite type as signings up to global reversal. Three phases attain the optimum in every order. For this class the sharp computable signing factors are 2 in fixed order and 72/49 for a single signing across all orders.
+<!-- proof-sparse-prefix-choices:end -->
