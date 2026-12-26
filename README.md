@@ -15617,3 +15617,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- group-table-multiplicities-55:start -->
 - [Canonical group tables by simple multiplicities](GroupTableMultiplicities/README.md). Polynomial time for bounded multiplicities of simple modules outside Frattini subgroups and repeated decorated factor orbits. Final centerless layers have no repetition charge.
 <!-- group-table-multiplicities-55:end -->
+
+
+<!-- critical-rank-periods-61:start -->
+- [Sharp repetition period for asymptotic inner rank](CriticalRankPeriods/README.md). Informal maximum formula and exact worst first attainment at 2(h+1)(h+2) repetitions over every infinite field for a common orientation.
+<!-- critical-rank-periods-61:end -->
