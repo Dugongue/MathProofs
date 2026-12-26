@@ -16037,3 +16037,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- exact-projective-fibers-68:start -->
 - [Exact extremizers for nonspanning projective fibers](ExactProjectiveFibers/README.md). Exact maximum in unequal dimensions, classification by semilinear projections with kernel choices, a global form for equal large dimensions and completion below an explicit finite gap.
 <!-- exact-projective-fibers-68:end -->
+
+
+<!-- subspace-newton-76:start -->
+- [Sharp subspace packing for Newton formulas](SubspaceNewtonPacking/README.md). Necessary and sufficient dimension inequalities for uniform mixed multiplier ideal equality over independently oriented exponent boxes. Informal proof.
+<!-- subspace-newton-76:end -->
