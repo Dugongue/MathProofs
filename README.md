@@ -14785,3 +14785,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- markovperiodiclines-proof:start -->
 - [Finite dependence forces periodic lines](MarkovPeriodicLines/Lines.md). The support of a stationary finitely dependent finite-range Markov field on a finite alphabet on $\mathbb Z^d$ contains a point fixed by each prescribed nonzero shift, separately. This rules out proper colorings. A [reflection theorem](MarkovPeriodicLines/Reflection.md) gives independent layers under symmetric boundary hypotheses. Written proofs.
 <!-- markovperiodiclines-proof:end -->
+
+
+<!-- recursive-tensor-realizations-28:start -->
+- [Canonical minimum realizations of recursive tensor systems](RecursiveTensorRealizations/README.md). Informal proofs on simultaneous state and bond minimization, compressed tensor canonization and shared basis changes on infinite tree behaviors.
+<!-- recursive-tensor-realizations-28:end -->
