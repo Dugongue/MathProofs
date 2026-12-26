@@ -15927,3 +15927,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- blocks-nadel-70:start -->
 - [Dimension independent multiplier ideals on products](MultiprojectiveMultiplierIdeals/README.md). One variable per block in the squarefree initial ideal, detection on general lines, and a sharp jump bound independent of all block dimensions. Informal proofs.
 <!-- blocks-nadel-70:end -->
+
+
+<!-- haemers-three-attainment-75:start -->
+- [Sharp integer threshold for unattained fractional Haemers bounds](HaemersThreeAttainment/README.md). Undecidable simultaneous attainment at value three on undirected graphs for every field of characteristic different from two and for complex projective rank of the complement. Informal proof.
+<!-- haemers-three-attainment-75:end -->
