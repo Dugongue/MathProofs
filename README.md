@@ -16122,3 +16122,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- proof-rank-symmetry-geometry:start -->
 - [When can every nonconstant map be an embedding?](RankSymmetryGeometry/Proof.md) shows that a closed permutation group can occur as the full homeomorphism group of such a compact space precisely when it admits a complete right-invariant metric. For entire restriction diagrams the nonconstant maps can consist exactly of prescribed embeddings followed or preceded as appropriate by the forced uniform limits.
 <!-- proof-rank-symmetry-geometry:end -->
+
+
+<!-- real-bl-80:start -->
+- [Sharp stability for real valuations](SharpValuationBrascampLieb/README.md). An exact two-parameter inequality for fixed nonlinear maps, with all facets forced by divisorial valuations of weights one and two. Informal proof.
+<!-- real-bl-80:end -->
