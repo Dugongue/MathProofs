@@ -15015,3 +15015,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- local-algebras-without-index-34:start -->
 - [Ungraded local algebras without a global index](LocalAlgebrasWithoutIndex/README.md). Canonical tables and automorphism generators from the multiplication table alone, measured by the largest separate socle support cost. Includes a small-image matrix group argument and nonsplit examples.
 <!-- local-algebras-without-index-34:end -->
+
+
+<!-- proof-graph-alignment-geometry:start -->
+[The geometry of simultaneous graph alignment](GraphAlignmentGeometry/Proof.md) identifies the smallest achievable budget region for each rational pairwise edit metric by tree distances. Strongly regular Cayley graphs attain the extremum. The sharp worst simultaneous distortion for m graphs is m − 1 deterministically and of order log m in expectation. A cut and gluing criterion describes finite rational Pareto frontiers after arbitrarily small positive offsets.
+<!-- proof-graph-alignment-geometry:end -->
