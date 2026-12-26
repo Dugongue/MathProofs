@@ -26,6 +26,8 @@ On adjoining an anchor to those edges the retraction also works for projected lo
 
 The lower bound for validity uses [Ruiyang Chen, Corollary 7](https://arxiv.org/abs/2612.24918). The retractions are independent of that result. Their main difficulty is that a sum of intersections generally differs from the intersection of a sum. We use a linear shift with separate chains meeting at a common endpoint, and measure the failure of independence away from that endpoint.
 
+**Correction.** The terminal copy in Section 3 is the image of the longest shift. The kernel alone cannot select it because different chains may cancel just before arrival. The backward computation in Sections 3–6 accounts for those cancellations.
+
 ## 1. The four-variable calculation
 
 Work first over an algebraically closed field. Regard the four inclusions as a representation $V$ of the quiver with four arrows into a central vertex. Use the indecomposable classification and Hom formulas of [Mróz, *The dimensions of the homomorphism spaces to indecomposable modules over the four subspace algebra*, Sections 1 and 2](https://arxiv.org/abs/1207.2081). We give details of the uniform bound extracted from these tables.
@@ -83,24 +85,28 @@ Fix $n\ge1$. The five variables are $A,X,Y,B,C$. Introduce the operation
 $$
  T(V)=X\cap\big(C+(Y\cap(B+V))\big).
 $$
-For each nonempty $Q\subseteq[n]$, start $R=A$. For $i=\max Q-1,\ldots,1$ replace $R$ by $T(R)$, then add $A$ if $i\in Q$. Denote the final space by $R_Q$. Record the numbers
+For each nonempty $Q\subseteq[n]$, start $R=A$. For $i=\max Q-1,\ldots,1$ replace $R$ by $T(R)$, then add $A$ if $i\in Q$. Denote the final space by $R_Q$. To read the result use the reverse operation
 $$
- z_Q=\dim(R_Q\cap B),\qquad w_Q=\dim R_Q-z_Q .
+ U(V)=X\cap\big(B+(Y\cap(C+V))\big).
+$$
+Put $m=n-1$, $O=X\cap Y$, and record the numbers
+$$
+ z_Q=\dim U^m(R_Q)-\dim U^m(O),\qquad w_Q=\dim R_Q-z_Q .
 $$
 We first show how arbitrary ranks are encoded, then ensure that the output is always a rank vector even for five arbitrary inputs.
 
-Take $U_1,\ldots,U_n$ spanning $W$, with rank vector $h$. Make $X$ the direct sum of one terminal copy of $W$ and, for every $j\ge2$, a private chain of $j-1$ copies of $W$. Let $S$ shift the copies on each chain one step toward the terminal copy, send the closest one there, and kill the terminal copy. Let $Y$ be another copy of $X$, working in $X\oplus Y$. Use as $B$ the graph of $S$ into $Y$ and as $C$ the graph of the identification. Place $U_1$ at the terminal and each $U_j$ at the farthest position of its chain, taking their direct sum as $A$. Then $T(V)=SV$ on subspaces of $X$, with signs immaterial for images of subspaces. In particular
+Take $U_1,\ldots,U_n$ spanning $W$, with rank vector $h$. Make $X$ the direct sum of one terminal copy of $W$ and, for every $j\ge2$, a private chain of $j-1$ copies of $W$. Let $S$ shift the copies on each chain one step toward the terminal copy, send the closest one there, and kill the terminal copy. Let $Y$ be another copy of $X$, working in $X\oplus Y$. Use as $B$ the graph of $S$ into $Y$ and as $C$ the graph of the identification. Place $U_1$ at the terminal and each $U_j$ at the farthest position of its chain, taking their direct sum as $A$. On subspaces of $X$, $T(V)=SV$ and $U(V)=S^{-1}(V)$, where the latter denotes the full inverse image. In particular
 $$
  R_Q=\sum_{i\in Q}S^{i-1} A,\qquad
  z_Q=h(Q),\qquad
  w_Q=\sum_{i\in Q}\sum_{j>i}h(\{j\}).
  \tag{2}
 $$
-Indeed $B\cap X$ is the terminal copy. In the $i$-th summand only $U_i$ arrives there, and all nonterminal contributions across all $i$ occupy distinct private positions.
+Indeed $O=0$ and $\operatorname{im} S^m$ is precisely the terminal copy, also for $n=1$. The inverse image dimension drops by $\dim\ker S^m$ on subtracting the baseline, leaving $\dim(R_Q\cap\operatorname{im} S^m)$. In the $i$-th summand only $U_i$ arrives there, and all nonterminal contributions across all $i$ occupy distinct private positions.
 
 ## 4. Controlling arbitrary inputs
 
-Use the additional terms
+Use the additional quantities
 $$
  D=X\cap\big(B+(Y\cap(C+X))\big),\qquad
  a=\dim(A+X)-\dim X,\qquad b=\dim X-\dim D .
@@ -116,40 +122,48 @@ Use $A^*=A\cap X$ and $T^*$ in the same computation, giving
 $$
  Z_i=(T^*)^{i-1}(A^*),\qquad R_Q^*=\sum_{i\in Q} Z_i .
 $$
-The actual operations $T$ and addition of $A$ are nonexpansive on all inputs. Since $d(A,A^*)=a$, comparison one step at a time yields $d(R_Q,R_Q^*)\le n(a+b)$. Both intersection dimension with $B$ and image dimension modulo $B$ vary by at most this bound. The latter follows by taking sums with $B$ and subtracting $\dim B$.
+The actual operations $T$ and addition of $A$ are nonexpansive on all inputs. Since $d(A,A^*)=a$, comparison one step at a time yields $d(R_Q,R_Q^*)\le n(a+b)$.
 
-More generally, suppose we have reported linear readings $\widehat z_Q,\widehat w_Q$ and a nonnegative integer linear quantity $M$ such that the readings differ by at most $M$ from the intersection and quotient dimensions of $R_Q^*$, respectively. For terms simply use the exact $z_Q,w_Q$ and $M=n(a+b)$. Put
+Let $I$ and $K_m$ be the image and multivalued part of the $m$-fold composite of the original relation on $X$ (the identity for $m=0$). Thus $I=T^m(X)$ and $K_m=T^m(0)$. On subspaces of $X$, $U$ is the action of the converse relation, by eliminating the intermediate $y$. For $V\subseteq X$,
+$$
+ \dim U^m(V)-\dim U^m(0)=\dim(V\cap I)-\dim(V\cap K_m).
+$$
+Indeed the space of pairs in the composite with second entry in $V$ projects onto $V\cap I$ with kernel dimension $\dim U^m(0)$, and onto $U^m(V)$ with kernel dimension $\dim(V\cap K_m)$.
+
+Set $e=\dim O+\dim T^m(O)$. This bounds the sum of $\dim K_m$ and the change in the baseline from $U^m(0)$ to $U^m(O)$, by monotonicity and nonexpansion. Apply the displayed identity to $V=R_Q^*$. Although $R_Q$ need not lie in $X$, every operation defining $U$ is nonexpansive on the entire ambient space. Hence $z_Q$ differs from $\dim(R_Q^*\cap I)$ by at most $n(a+b)+e$. Subtracting from the dimension of $R_Q$ gives an error at most $2n(a+b)+e$ for $w_Q$ relative to the image dimension of $R_Q^*$ modulo $I$.
+
+More generally, suppose we have reported linear readings $\widehat z_Q,\widehat w_Q$ and a nonnegative integral linear quantity $M$ with these errors bounded by $M$. For terms use the exact $z_Q,w_Q$ and $M=2n(a+b)+e$. Put
 $$
  H=M+\sum_i \widehat w_{\{i\}}-\widehat w_{[n]}+(n+1)M .
  \tag{3}
 $$
-Write $\overline Z_i$ for the image modulo $B$. The kernel dimension of addition from $\bigoplus_i\overline Z_i$ is at most $H-M$. This also bounds the kernel on any sublist. That latter kernel maps onto
+Write $\overline Z_i$ for the image modulo $I$. The kernel dimension of addition from $\bigoplus_i\overline Z_i$ is at most $H-M$. This also bounds the kernel on any sublist. That latter kernel maps onto
 $$
- \frac{(\sum_{i\in Q} Z_i)\cap B}{\sum_{i\in Q}(Z_i\cap B)}
+ \frac{(\sum_{i\in Q} Z_i)\cap I}{\sum_{i\in Q}(Z_i\cap I)}
 $$
-by lifting each entry and adding, since the ambiguity in each lift is precisely the corresponding intersection. Hence for the genuine rank vector $r$ of the spaces $Z_i\cap B$ we have
+by lifting each entry and adding, since the ambiguity in each lift is precisely the corresponding intersection. Hence for the genuine rank vector $r$ of the spaces $Z_i\cap I$ we have
 $$
  |\widehat z_Q-r(Q)|\le H .
 $$
 
-For nonempty $J\subseteq[n]$ let $v_J(Q)$ be one if $Q\cap J\ne\varnothing$ and zero otherwise. It is the rank vector of one line shared by exactly the labels of $J$. These vectors form an integral basis. Indeed the coordinates of $e=\sum_J c_J v_J$ satisfy
+For nonempty $J\subseteq[n]$ let $v_J(Q)$ be one if $Q\cap J\ne\varnothing$ and zero otherwise. It is the rank vector of one line shared by exactly the labels of $J$. These vectors form an integral basis. Indeed the coordinates of $u=\sum_J c_J v_J$ satisfy
 $$
- \sum_{\varnothing\ne J\subseteq I}c_J=e([n])-e([n]\setminus I),
+ \sum_{\varnothing\ne J\subseteq I}c_J=u([n])-u([n]\setminus I),
 $$
-taking $e(\varnothing)=0$. Boolean inversion gives uniqueness and existence and bounds $|c_J|\le 2^{n+1}H$ if $|e(Q)|\le H$. Apply this to $e=\widehat z-r$. Then
+taking $u(\varnothing)=0$. Boolean inversion gives uniqueness and existence and bounds $|c_J|\le 2^{n+1}H$ if $|u(Q)|\le H$. Apply this to $u=\widehat z-r$. Then
 $$
  L=\widehat z+2^{n+1}H\sum_J v_J
  \tag{4}
 $$
 is always an actual rank vector by adding nonnegative integer multiples of the one-line arrangements to $r$.
 
-For the inputs of (2) both $a,b$ vanish and $\sum_i w_{\{i\}}=w_{[n]}$, so $H=0$. Take as terms $R_Q$, $R_Q\cap B$, $X$, $A+X$ and $D$. All their dimensions in (2) are integral linear in $h$ since $\dim X=(1+\binom n2)h([n])$. This gives $J$ and proves part 2 on individual profiles. By continuity and the section the maps also retract the cones, and $LJ=I$ as a linear identity since the $v_J$ span.
+For the inputs of (2) $a,b,e$ vanish and $\sum_i w_{\{i\}}=w_{[n]}$, so $H=0$. Take as terms $R_Q$, $U^m(R_Q)$, $U^m(O)$, $O$, $T^m(O)$, $X$, $A+X$ and $D$. All their dimensions in (2) are integral linear in $h$ since $\dim X=(1+\binom n2)h([n])$ and $\dim\ker S^m=\dim X-h([n])$. This gives $J$ and proves part 2 on individual profiles. By continuity and the section the maps also retract the cones, and $LJ=I$ as a linear identity since the $v_J$ span.
 
 For the complexity conclusion, apply Chen's fixed-variable rank inequality theorem to (4). Conversely a violation of a term inequality is enumerable over each fixed field. Extension to the algebraic closure preserves dimensions. Existence in given dimensions is described by finite polynomial rank conditions using the tree equations. Thus any violation over an algebraically closed field descends to the algebraic closure of the prime field and uses only a finite extension of the prime field. Restricting scalars multiplies all dimensions by a positive integer, after which one may extend to the given field. Enumeration over algebraic numbers or finite fields of the fixed characteristic therefore suffices. This also applies to the pair rank tests below.
 
 ## 5. Keeping the graph narrow
 
-We implement the same computation by pair observations. First retain five permanent names for the inputs. Each sum or intersection gate makes a fresh name $Z$ from two inputs $U,V$ and queries the three pairs between them. Use this for computing $D$ from $X$, and for each computation of $R_Q$ from $A$, expanding one operation at a time. Also query $(A,X)$ and the final $(R_Q,B)$ for each $Q$. The other dimension readings require only single names.
+We implement the same computation by pair observations. First retain five permanent names for the inputs. Each sum or intersection gate makes a fresh name $Z$ from two inputs $U,V$ and queries the three pairs between them. Use this for computing $D$ from $X$, computing $T^m(O)$ and $U^m(O)$ each from a fresh computation of $O$, and computing each $R_Q$ from $A$ followed immediately by $U^m(R_Q)$. Expand one operation at a time. Retain dimension readings in the linear formulas without retaining the temporary names for any further operations. Also query $(A,X)$. If $m=0$ the zeroth powers use the source name directly.
 
 Order the queries chronologically. When a gate replaces a temporary $U$, first query $(U,V)$, then $(U,Z)$, then $(V,Z)$. Here $V$ is permanent. Initial gates use two permanent inputs. There are no simultaneously needed temporaries from different computations.
 
@@ -190,22 +204,31 @@ This bounds the distance to the intended result. For the first formula remove ha
 $\dim(U+V+Z)\le s(U,Z)+s(V,Z)-\dim Z$.
 For the second apply the first exact inequality to annihilators. The five units of absolute query coefficients cost at most $15E$.
 
-Let $G$ be the sum of all gate charges. With permanent representatives fixed, any final representative differs from its exact computed space by distance at most $G$, by nonexpansion and the single chain of dependencies in each computation. Write $D'$ for the representative computed for $D$, and put
+Let $G$ be the sum of all gate charges. With permanent representatives fixed, any intermediate or final representative differs from its exact computed space by distance at most $G$, by nonexpansion and the single chain of dependencies in each computation. Use primes on entire computed expressions for these representatives, taking $O'$ from the computation of $T^m(O)$. Put
 $$
  a'=\widehat s(A,X)-\dim X+3E,\qquad
- b'=\dim X-\dim D'+G .
+ b'=\dim X-\dim D'+G,\qquad
+ e'=\dim O'+\dim(T^m(O))'+2G .
 $$
-These dominate $a,b$ respectively. Use the terminal query to report $\widehat z_Q$ by its intersection estimate and $\widehat w_Q$ by subtracting that estimate from the dimension of the terminal representative for $R_Q$. Then
+These dominate $a,b,e$ respectively. Read $\widehat z_Q$ as $\dim(U^m(R_Q))'-\dim(U^m(O))'$ and $\widehat w_Q$ as $\dim R_Q'-\widehat z_Q$. The additional error over the exact computation is at most $2G$ and $3G$ respectively. Thus
 $$
- M=3E+G+n(a'+b')
+ M=3G+2n(a'+b')+e'
 $$
 suffices in Section 4. Equations (3) and (4) now give an integral rank-valued linear map on the observed data, balanced in the anchored version.
 
-For the section use (2), giving every occurrence of a name the same exact subspace, including along links. In the anchored case use $P=X\oplus Y$. Every charge and $M,H$ vanish. To see linearity of the entire section, every partial computation between complete shifts or additions is a sum of distinct powers of $S$ applied to $A$. Formula (2) applies with the corresponding set of exponents incremented by one, also after a shift. For such an input $R$ to a shift put $w=\dim R-\dim(R\cap B)$. The dimensions of the four successive results
+For the section use (2), giving every occurrence of a name the same exact subspace, including along links. In the anchored case use $P=X\oplus Y$. Every charge and $M,H$ vanish. To see linearity of the entire section, every partial computation between complete shifts or additions is a sum of distinct powers of $S$ applied to $A$. Formula (2) applies with the corresponding set of exponents incremented by one, also after a shift. For such an input $R$ to a shift put $w=\dim SR$, read by the same rule for the incremented exponents. The dimensions of the four successive results
 $$
  B+R,\quad Y\cap(B+R),\quad C+(Y\cap(B+R)),\quad T(R)
 $$
-are $\dim X+w,w,\dim X+w,w$. The computation of $D$ gives in succession the whole space, $Y$, the whole space and $X$. For an exact gate the three queried sums follow from the input and output dimensions by containment and the dimension formula. The other queries are covered by (2) and $A\subseteq X$. This gives integral linear sections on profiles and cones, just as in Section 4.
+are $\dim X+w,w,\dim X+w,w$. The computation of $D$ gives in succession the whole space, $Y$, the whole space and $X$. The computation of $T^m(O)$ starts at zero and each forward shift returns zero.
+
+For a reverse step on $V\subseteq X$ the four successive results have dimensions $\dim X+\dim V,\dim V,\dim X+\dim V,\dim S^{-1}(V)$ because both graphs meet $Y$ trivially and $C$ is the graph of the identification. For $0\le a\le m$ and initial input $R$ equal to $R_Q$ or zero,
+$$
+ \dim (S^a)^{-1}(R)=\dim\ker S^a+\dim(R\cap\operatorname{im} S^a).
+$$
+Each $\operatorname{im} S^a$ is a coordinate sum of copies of $W$, containing the terminal one. In $R_Q$ that slot contributes $h(Q)$ and every retained private position contributes just one singleton rank. Thus all these dimensions are integral linear in $h$.
+
+For an exact gate the three queried sums follow from the input and output dimensions by containment and the dimension formula. The extra query is covered by $A\subseteq X$. This gives integral linear sections on profiles and cones, just as in Section 4.
 
 ## 7. Projected discrepancies
 
