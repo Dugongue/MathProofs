@@ -15161,3 +15161,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- proof-segre-product-maps:start -->
 - [Integral homology of simplicial Segre products](SegreProductMaps/Proof.md) classifies balanced Buchsbaum factors under all integral homology tests by flag counts and homology, including prime-power torsion. For simultaneous disjoint blocks with one exceptional board it identifies the extra homology canonically by vertex links.
 <!-- proof-segre-product-maps:end -->
+
+
+<!-- asymmetricrepairthreshold-28:start -->
+- [Necessary and sufficient support conditions for asymmetric simultaneous repair](AsymmetricRepairThreshold/RectangularThreshold37.md). Informal mathematical proofs.
+<!-- asymmetricrepairthreshold-28:end -->
