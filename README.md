@@ -16668,3 +16668,8 @@ A compact set of arbitrarily near-full measure simultaneously avoids a class of 
 <!-- proof-finite-factor-cancellation:start -->
 - [Finite-factor cancellation on sparse languages and a space bound for arbitrary languages](FiniteFactorCancellation/Proof.md) cancels any common finite nonzero factor for sparse languages. Unrestricted polynomial-time cancellation is equivalent to cancellation on languages decidable in the halting set and follows from $\mathsf P=\mathsf{PSPACE}$.
 <!-- proof-finite-factor-cancellation:end -->
+
+
+<!-- proof-standard-monomial-enumeration:start -->
+- [Polynomial-delay enumeration of least common standard multiples](StandardMonomialEnumeration/Proof.md) answers the bideterminant enumeration question of Grochow and Natarajan for the generic leading algebra. The algorithm handles a whole list of inputs with polynomial space and polynomial delay, even for binary row multiplicities.
+<!-- proof-standard-monomial-enumeration:end -->
