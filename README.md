@@ -15912,3 +15912,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- integral-flags-69:start -->
 - [Universal filtrations on integral hypersurfaces](IntegralMultiplierFiltrations/README.md). Arbitrary simplicial filtrations after adding unused coordinates and asymptotically sharp jump counts even with singular loci of prescribed minimum codimension. Informal proof.
 <!-- integral-flags-69:end -->
+
+
+<!-- projective-spanning-rectangles-63:start -->
+- [Spanning rectangles in finite projective spaces](ProjectiveSpanningRectangles/README.md). For any fixed opposite target rank, the sharp limiting allowed density is one over the field size. An exceptional rank bound and uniform discrepancy at two-sided equality follow from projective incidence and Ramsey selection.
+<!-- projective-spanning-rectangles-63:end -->
