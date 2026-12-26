@@ -15457,3 +15457,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- weightedrectangulardeletion-28:start -->
 - [Sharp two-sided deletion bounds for weighted rectangular repair](WeightedRectangularDeletion/WeightedRectangle45.md). Informal mathematical proofs.
 <!-- weightedrectangulardeletion-28:end -->
+
+
+<!-- proof-compact-symmetry-diagrams:start -->
+- [Full homeomorphism groups of curves and planar minimum spaces](CompactSymmetryDiagrams/Proof.md) realizes diagrams of closed permutation groups by restriction between entire path-connected curves of planar minima. A single Gram pin continuously parametrizes closed families over compact zero-dimensional spaces, including all graphs on the natural numbers with exact recovery of all isomorphisms.
+<!-- proof-compact-symmetry-diagrams:end -->
