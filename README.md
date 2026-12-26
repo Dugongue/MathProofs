@@ -15957,3 +15957,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- asymmetricheightrank-28:start -->
 - [Exact asymmetric rank identification and simultaneous unbounded rank repair near the strong threshold](AsymmetricHeightRank/StrongRank62.md). Informal mathematical proofs.
 <!-- asymmetricheightrank-28:end -->
+
+
+<!-- projective-test-dichotomy-65:start -->
+- [A product test dichotomy for projective boxes](ProjectiveTestDichotomy/README.md). Extremal relations mix each single variable against all others. For targets at least two, universal cancellation for products of tests holds exactly when the graph of variables tested together has an isolated vertex.
+<!-- projective-test-dichotomy-65:end -->
