@@ -16077,3 +16077,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- projective-completion-gap-69:start -->
 - [Sharp completion gap for nonspanning projective fibers](ProjectiveCompletionGap/README.md). In equal large dimensions the second extremum is exactly the maximum minus d times q to the power s minus two, plus one. In three or more parts all noncompletable equality cases come from changing the fibers through one tuple.
 <!-- projective-completion-gap-69:end -->
+
+
+<!-- rational-sharp-capacity-82:start -->
+- [Rational Shannon capacities with matching projective and Haemers certificates](RationalSharpCapacity/README.md). All sufficiently large values of each denominator admit matching Lovasz, projective and rational fractional Haemers witnesses. Includes capacity 19/2 on 42 vertices. Informal proof.
+<!-- rational-sharp-capacity-82:end -->
