@@ -15095,3 +15095,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- rational-sparse-36:start -->
 - [Rational array canonization](RationalSparseCanonization/README.md). Fixed-parameter bit complexity in joint rank, corrupted sites and excluded minor size, with unbounded ordered channels and no given decomposition. Informal proof.
 <!-- rational-sparse-36:end -->
+
+
+<!-- reading-factors:start -->
+- [Prescribing the Pinsker factor](ReadingFactors/Pinsker.md) and [a rank transition in relative powers](ReadingFactors/Powers.md). Written proofs realize ergodic zero-entropy systems with an infinite odometer factor as the entire Pinsker factor behind independent readings, and compute the extra zero-entropy information when copies share a linear reading.
+<!-- reading-factors:end -->
