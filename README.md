@@ -15010,3 +15010,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- intrinsic-sparse-34:start -->
 - [Intrinsic sparse recovery](IntrinsicSparseRecovery/README.md). Permutation-equivariant principal recovery over arbitrary fields with a polynomial operation bound and a large parameter-dependent deletion cost. Informal proof.
 <!-- intrinsic-sparse-34:end -->
+
+
+<!-- local-algebras-without-index-34:start -->
+- [Ungraded local algebras without a global index](LocalAlgebrasWithoutIndex/README.md). Canonical tables and automorphism generators from the multiplication table alone, measured by the largest separate socle support cost. Includes a small-image matrix group argument and nonsplit examples.
+<!-- local-algebras-without-index-34:end -->
