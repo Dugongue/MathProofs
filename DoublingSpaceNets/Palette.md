@@ -1,0 +1,11 @@
+# Polynomial dependence on the doubling constant
+
+**Theorem.** The [doubling space construction](Proof.md) admits dependence range $O(D^4 m)$ with an absolute implied constant.
+
+Use Linial's polynomial color reduction and the additive method of [Barenboim, Elkin and Goldenberg](https://arxiv.org/abs/1712.00285). Let $\Delta=\max(2,\lfloor D\rfloor^4)$ bound the proximity graph degrees. The path marking gives at most $4^{\Delta^2}$ colors.
+
+Assign colors distinct polynomials of degree at most $2\Delta^2$ over the field of order $q$, the smallest power of two exceeding $2\Delta^3$. Binary coefficients suffice. A vertex takes the first pair on its polynomial graph outside all neighbors' polynomial graphs, in fixed field order. At most $2\Delta^3$ arguments are excluded by the root bound. Adjacent vertices choose different pairs. This takes one round and gives at most $16\Delta^6$ colors. Repeat with degree six or less and field order $Q$ the smallest power of two exceeding $6\Delta$. There are $Q^7>16\Delta^6$ polynomials and at most $6\Delta$ excluded arguments. At most $144\Delta^2$ colors remain.
+
+Take the field of order $p$, the smallest power of two above $16\Delta$. Assign these colors distinct affine functions of nonzero slope since $p(p-1)>144\Delta^2$. Process $2\Delta+1$ distinct arguments in fixed order. Each active vertex proposes its function value and freezes there permanently if no active neighbor proposes it and no frozen neighbor has it. A neighbor blocks at most once while active by distinctness of the functions and at most once after freezing by the nonzero slope. Thus all vertices freeze, and the result is proper even for vertices freezing together.
+
+Apply these deterministic rules after each path marking, then run the original greedy selection or filling in the new color order. All field choices are fixed independently of the geometry. For proximity radius $L$ the marking adds $2L$ to the dependence range. The recoloring and sweep use $O(\Delta)$ rounds reading distance $L$ each, plus the final filling ball radius $3m$. Since the doubling radii sum to less than $2m$ and the last proximity radius is $7m$, the overall dependence range is $O(\Delta m)$. This bound is uniform in the starting scale and passes through the same weak limit.

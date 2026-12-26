@@ -14778,7 +14778,7 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 
 
 <!-- doublingspacenets-proof:start -->
-- [Random maximal packings in complete doubling spaces](DoublingSpaceNets/Proof.md). Every complete doubling metric space has isometry-invariant random nets whose dependence range is bounded by a constant times the scale, with the constant depending only on the doubling constant. Written proof.
+- [Random maximal packings in complete doubling spaces](DoublingSpaceNets/Proof.md). Every complete doubling metric space has isometry-invariant random nets whose dependence range is bounded by a constant times the scale, with the constant depending only on the doubling constant. Written proof. [Local recoloring](DoublingSpaceNets/Palette.md) gives range $O(D^4m)$ at scale $m$ and doubling constant $D$.
 <!-- doublingspacenets-proof:end -->
 
 
