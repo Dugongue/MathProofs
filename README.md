@@ -15532,3 +15532,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- rankdistancestability-28:start -->
 - [Linear stability and uniform field gaps for sharp rank distance](RankDistanceStability/LinearStability48.md). Informal mathematical proofs.
 <!-- rankdistancestability-28:end -->
+
+
+<!-- diagonal-trust-49:start -->
+- [The price of uncertain diagonal measurements](DiagonalTrustGramFrontier/README.md). Sharp positive semidefinite recovery with partial diagonal trust, including a quadratic loss for arbitrarily small diagonal errors alone. Informal proof.
+<!-- diagonal-trust-49:end -->
