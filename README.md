@@ -16515,3 +16515,8 @@ A compact set of arbitrarily near-full measure simultaneously avoids a class of 
 <!-- proof-rank-profile-diagrams:start -->
 - [All linear rank cones from undirected index coding with three unknown neighbors](RankProfileDiagrams/Proof.md) proves a sharp threshold over fields of characteristic different from two. Two unknown neighbors give a rational polytope. Three suffice for undecidable positive-weight comparisons on a fixed graph, even with prescribed odd girth in the graph of unknown pairs. An integer map recovers each linear rank cone on the full broadcast cone.
 <!-- proof-rank-profile-diagrams:end -->
+
+
+<!-- proof-valuation-block-threshold:start -->
+- [The sharp block dimension for schemes of projected discrepancies](ValuationBlockThreshold/Proof.md) realizes every affine scheme of finite type using paired three-dimensional blocks in any characteristic. For plane blocks the exact scheme classification permits precisely quadratic monomial local models, including square relations. Each proper projection involves at most two blocks.
+<!-- proof-valuation-block-threshold:end -->
