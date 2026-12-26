@@ -15987,3 +15987,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- exactasymmetricheight-28:start -->
 - [Simultaneous rectangular correction at the full asymmetric threshold in the height parameter alone](ExactAsymmetricHeight/ExactHeight63.md). Informal mathematical proofs.
 <!-- exactasymmetricheight-28:end -->
+
+
+<!-- haemers-threshold-three-79:start -->
+- [The fractional Haemers threshold three is not semidecidable](HaemersThresholdThree/README.md). Undirected graphs distinguishing value three from strict excess for projective rank and all fractional Haemers bounds outside characteristic two. No computable positive gap by graph order. Informal proof.
+<!-- haemers-threshold-three-79:end -->
