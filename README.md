@@ -16002,3 +16002,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- fixed-support-74:start -->
 - [Fixed supports for arbitrary jump filtrations](CharacteristicFreeFiltrations/README.md). Every prescribed chain with rational times near the cutoff, independent of nonzero coefficients and characteristic, with a normal hypersurface version. Informal proof.
 <!-- fixed-support-74:end -->
+
+
+<!-- proof-rank-universality:start -->
+- [Three is the least universal dimension for two-term Gram minima](RankUniversality/Proof.md) realizes every compact metrizable space and countable diagram in dimension three, with normalized nonnegative rational columns of support at most seven. Finite simplicial diagrams admit finite matrices. The connected planar spaces reduce up to homotopy to products of circles or their inversion quotients.
+<!-- proof-rank-universality:end -->
