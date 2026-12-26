@@ -16633,3 +16633,8 @@ A compact set of arbitrarily near-full measure simultaneously avoids a class of 
 <!-- proof-four-colour-spectra:start -->
 - [Every additive submonoid occurs as the ranks of quantum four-colourings](FourColourSpectra/Proof.md) realizes any additive submonoid $M$ of the nonnegative integers as the uniform rank set and $4M$ as the full dimension set on the same graph. Degree and pathwidth are bounded by absolute constants, with size linear in the total bit length of the generators.
 <!-- proof-four-colour-spectra:end -->
+
+
+<!-- proof-prime-rank-algebra:start -->
+- [Hyperfinite module limits have prime amenable regular models](PrimeRankAlgebra/Proof.md) proves the converse proposed after Elek’s Conjecture 2 over finite fields. The target can be prime with extreme faithful rank and simple nonamenable completion. The forward implication fails even with these restrictions.
+<!-- proof-prime-rank-algebra:end -->
