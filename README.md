@@ -15307,3 +15307,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- rankonlymixedrepair-28:start -->
 - [Rank alone suffices for deterministic simultaneous mixed repair near the sharp threshold](RankOnlyMixedRepair/RankOnly40.md). Informal mathematical proofs.
 <!-- rankonlymixedrepair-28:end -->
+
+
+<!-- normal-cone-hankel-extrema-47:start -->
+- [Exact state cost of rank-one Hankel matrices on truncated normal cones](NormalConeHankelExtrema/README.md). Informal homogeneous denominator criterion and sharp formulas for polynomial and Veronese truncations in every characteristic.
+<!-- normal-cone-hankel-extrema-47:end -->
