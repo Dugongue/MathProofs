@@ -16728,3 +16728,8 @@ A compact set of arbitrarily near-full measure simultaneously avoids a class of 
 <!-- proof-sparse-cardinal-arithmetic:start -->
 - [Rational cuts for Dedekind p-finiteness and polynomial-time well-orders](SparseCardinalArithmetic/Proof.md) realizes exactly the $\Sigma^0_2$ lower cuts containing zero on P languages and gives exact scaling and translation laws. On sparse domains the zero cut, Dedekind p-finiteness and the order version of Schröder–Bernstein at type $\omega+\omega$ are equivalent.
 <!-- proof-sparse-cardinal-arithmetic:end -->
+
+
+<!-- network-transfer-106:start -->
+- [One bit per block in noiseless network coding](NetworkIndexTransfer/README.md). Exact weighted index transfer, a reliability converse and nearly linear loss for vector linear coding over any single field. Informal proof.
+<!-- network-transfer-106:end -->
