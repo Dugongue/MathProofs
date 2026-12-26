@@ -16565,3 +16565,8 @@ A compact set of arbitrarily near-full measure simultaneously avoids a class of 
 <!-- proof-graph-realization-laws:start -->
 - [Undecidable stability with a unique optimal graph representation at every size](GraphRealizationLaws/Proof.md) gives finite graphs of bounded pathwidth and degree with a single exact orbit at every multiplicity. A linear stability bound for all normalized unitarily invariant norms and failure even for vanishing operator-norm errors are undecidable to distinguish, simultaneously over real and complex matrices.
 <!-- proof-graph-realization-laws:end -->
+
+
+<!-- proof-optimal-rate-geometry:start -->
+- [One coordinate of the extreme points of a convex body](OptimalRateGeometry/Proof.md) characterizes all one-dimensional projections of extreme points and prescribes their rational dilation monoids. In dimension three a single computable convex body has analytic-complete coordinate membership and Π¹₂-complete dilation preservation. The same occurs at one receiver on one finite undirected graph and in three-coordinate regions from five subspaces.
+<!-- proof-optimal-rate-geometry:end -->
