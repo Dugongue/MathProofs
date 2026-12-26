@@ -15682,3 +15682,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- arbitrary-center-tables-57:start -->
 - [Arbitrary centers below products of nonabelian simple groups](ArbitraryCenterTables/README.md). Polynomial canonical tables with unbounded central exponents and ranks. A bound on successive pivot choices also allows simultaneous completely reducible noncentral summands.
 <!-- arbitrary-center-tables-57:end -->
+
+
+<!-- proof-symmetry-representations:start -->
+- [A sharp four-variable threshold in strongly regular graphs](SymmetryRepresentations/Proof.md) proves a jump from three-variable uniformity to four-variable undecidability even with any prescribed finite automorphism group and on any infinite set of symplectic exponents. A four-variable interpretation also gives exact finite spectra with all isomorphisms preserved.
+<!-- proof-symmetry-representations:end -->
