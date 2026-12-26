@@ -16430,3 +16430,8 @@ A compact set of arbitrarily near-full measure simultaneously avoids a class of 
 <!-- proof-affine-sections:start -->
 - [Simultaneous exceptional-slope estimates for nonstationary random series](AffineSections/Proof.md) makes the exceptional slopes of an arbitrary infinite pattern null for all nontrivial self-similar laws at once, with quantitative results for changing systems and nonlinear images.
 <!-- proof-affine-sections:end -->
+
+
+<!-- proof-affine-windows:start -->
+- [Affine avoidance from sparse incidence graphs with few column ratios](AffineWindows/Proof.md) excludes every nonzero dilation for incomplete sum arrays in reverse-ordered groups of scales. Geometric columns allow arbitrarily slowly growing minimum row degree, even with girth tending to infinity. The examples have no approximate three-by-three sum grid.
+<!-- proof-affine-windows:end -->
