@@ -16505,3 +16505,8 @@ A compact set of arbitrarily near-full measure simultaneously avoids a class of 
 <!-- proof-discrepancy-thresholds:start -->
 - [Three-block projections of divisorial discrepancy encode every linear rank cone](DiscrepancyThresholds/Proof.md) gives an integral linear retraction, a fixed three-form halting test in characteristic zero and a polynomial cut algorithm for unrestricted divisors in positive characteristic. Two balanced forms recover fractional Haemers bounds, preserving finite attainment.
 <!-- proof-discrepancy-thresholds:end -->
+
+
+<!-- proof-graph-choice-diagrams:start -->
+- [Optimal graph representations at ratio three realize groups, compact diagrams and probability measures](GraphChoiceDiagrams/Proof.md) realizes all finite-dimensional unitary and orthogonal representation spaces of each finitely presented group modulo conjugacy on a single finite graph. Even with a unique multiplicity-one class, universal splitting into copies of it is not semidecidable. One countable bounded-degree graph realizes all symmetric powers of countable compact diagrams by pinned restrictions and probability measures by trace limits. Written proof.
+<!-- proof-graph-choice-diagrams:end -->
