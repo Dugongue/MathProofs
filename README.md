@@ -15552,3 +15552,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- rankonedistancelimit-28:start -->
 - [The high-rank limit of distance to rank one is 27/32](RankOneDistanceLimit/RankOneLimit49.md). Informal mathematical proofs.
 <!-- rankonedistancelimit-28:end -->
+
+
+<!-- inertia-tradeoff-50:start -->
+- [Two allowances in Gram recovery](RecoveryInertiaFrontier/README.md). Sharp minimax loss for simultaneous rank and negative inertia caps, including edge counts smaller than the spectral allowances. Informal proof.
+<!-- inertia-tradeoff-50:end -->
