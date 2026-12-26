@@ -16460,3 +16460,8 @@ A compact set of arbitrarily near-full measure simultaneously avoids a class of 
 <!-- quadratic-spectrum-103:start -->
 - [Quadratic degree spectrum](QuadraticDegreeSpectrum/README.md). Simultaneous prescribed conjunction and disjunction degrees for fixed norm forms and everywhere locally soluble smooth surfaces. Informal proof.
 <!-- quadratic-spectrum-103:end -->
+
+
+<!-- proof-similarity-scale-sums:start -->
+- [Additive independence across centers of similar copies](SimilarityScaleSums/Proof.md) proves near-maximal sumset growth for scale selections across separated centers. For the doubly exponential sequence, almost every surviving center still has infinite Hausdorff measure of scales for every positive logarithmic correction to length. Includes translate bounds for dependent symbolic slopes. Written proof. The unrestricted similarity problem remains open.
+<!-- proof-similarity-scale-sums:end -->
