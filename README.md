@@ -16405,3 +16405,8 @@ A compact set of arbitrarily near-full measure simultaneously avoids a class of 
 <!-- repeated-motion-101:start -->
 - [Repeated indices and vector sources](RepeatedMotionCovers/README.md). Polynomial repetition in independently arranged columns and positive entropy after controlling collisions on projection fibers. Informal proof.
 <!-- repeated-motion-101:end -->
+
+
+<!-- proof-affine-scales:start -->
+- [Growing menus of nonlinear images under an average logarithmic gap bound](AffineScales/Proof.md) extends Kovač’s scalar criterion to simultaneous counts of missed points for growing families of nonlinear maps. The bounds hold for every common translation and allow independent radial multipliers from a perfect compact set of packing dimension one.
+<!-- proof-affine-scales:end -->
