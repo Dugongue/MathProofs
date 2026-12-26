@@ -15070,3 +15070,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- intrinsic-block-35:start -->
 - [Intrinsic block recovery](IntrinsicBlockRecovery/README.md). Polynomial-time equivariant recovery for unbounded site dimensions over arbitrary fields. The deletion bound is linear in the corruption and degeneracy budgets for fixed rank. Informal proof.
 <!-- intrinsic-block-35:end -->
+
+
+<!-- trustedmatrixgluing-28:start -->
+- [Optimal double and triple support thresholds for gluing all trusted squares](TrustedMatrixGluing/TrustedGluing34.md). Informal mathematical proofs.
+<!-- trustedmatrixgluing-28:end -->
