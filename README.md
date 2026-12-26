@@ -15437,3 +15437,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- free-compression-45:start -->
 - [Intrinsic dimension compression for sparse tensors](IntrinsicDimensionCompression/README.md). Sharp recovery at every rank allowance for unrestricted bilinear blocks over perfect fields, and simultaneous preservation of tensor cut rank bounds. Informal proof.
 <!-- free-compression-45:end -->
+
+
+<!-- quadraticdeletionlaw-28:start -->
+- [A sharp quadratic deletion law for equivariant principal repair](QuadraticDeletionLaw/DeletionLaw44.md). Informal mathematical proofs.
+<!-- quadraticdeletionlaw-28:end -->
