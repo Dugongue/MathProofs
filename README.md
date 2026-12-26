@@ -16197,3 +16197,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- sunflower-projection-stability-73:start -->
 - [A sharp constant and stability for sunflower projections](SunflowerProjectionStability/README.md). The number of missing tuples admitted by projected constraints on a common core is bounded sharply by a power of the mean projection excess. Near equality forces a single core and a matching covering almost all petal labels.
 <!-- sunflower-projection-stability-73:end -->
+
+
+<!-- openintervalcorrection-28:start -->
+- [Exact correction across an open range of local error profiles](OpenIntervalCorrection/OpenRigidity68.md). Informal mathematical proofs.
+<!-- openintervalcorrection-28:end -->
