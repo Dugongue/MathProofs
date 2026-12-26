@@ -14990,3 +14990,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- intrinsic-initial-algebra-33:start -->
 - [Intrinsic initial products of ungraded local algebras](IntrinsicInitialAlgebras/README.md). A splitting criterion, deformation algorithm and polynomial case for unmarked local algebra tables over finite fields, including nonsplit examples with large tangent layers.
 <!-- intrinsic-initial-algebra-33:end -->
+
+
+<!-- proof-planar-vector-universality:start -->
+- [Planar vector discrepancy and all countable group actions](PlanarVectorUniversality/Proof.md) realizes every compact metrizable space as planar threshold colourings modulo orthogonal transformations. One fixed local matrix on a free group of rank two times the integers realizes every countable group action by varying a single inner product and restricting translations to a fixed subgroup acting through the given group. Rank three admits a constant placement by type.
+<!-- proof-planar-vector-universality:end -->
