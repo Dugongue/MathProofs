@@ -15632,3 +15632,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- matroidbasisblocking-28:start -->
 - [The sharp product-of-bases blocking theorem and full-rank minor survival](MatroidBasisBlocking/MatroidProduct52.md). Informal mathematical proofs.
 <!-- matroidbasisblocking-28:end -->
+
+
+<!-- universal-critical-periods-62:start -->
+- [One integral family attaining the sharp rank period over every field](UniversalCriticalPeriods/README.md). Informal explicit integral construction, uniform even in characteristic two, with quadratic block count and exact first attainment of asymptotic rank.
+<!-- universal-critical-periods-62:end -->
