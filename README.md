@@ -15181,3 +15181,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- square-zero-tree-ranks-40:start -->
 - [Simultaneous minimum tree bonds over local rings with square-zero radical](SquareZeroTreeRanks/README.md). Informal proof that every flattening factorization minimum is attained simultaneously, via compatible optimal subspaces across disjoint and nested cuts.
 <!-- square-zero-tree-ranks-40:end -->
+
+
+<!-- proof-choice-space-maps:start -->
+- [All countable diagrams in one planar discrepancy problem](ChoiceSpaceMaps/Proof.md) realizes countable families of compact metrizable spaces and continuous maps by single Gram pins and two subtree restrictions of one normalized incidence matrix. In dimension three the same restrictions act on embedded cones by the cone maps.
+<!-- proof-choice-space-maps:end -->
