@@ -16440,3 +16440,8 @@ A compact set of arbitrarily near-full measure simultaneously avoids a class of 
 <!-- proof-affine-directions:start -->
 - [Synchronized gaps in the parameters of polynomial copies](AffineDirections/Proof.md) gives empty annuli around selected surviving polynomials against all competitors when the pattern has at least one more accumulation point than the degree bound. The selection has full Hausdorff dimension under countably many bi-Lipschitz preimages. Examples retain a full-dimensional family of actual copies.
 <!-- proof-affine-directions:end -->
+
+
+<!-- proof-affine-slicing:start -->
+- [Removing all affine copies by slicing the set of slopes](AffineSlicing/Proof.md) gives a section theorem at arbitrarily separated resolutions and an all-dilation criterion allowing singular distributions of magnifications.
+<!-- proof-affine-slicing:end -->
