@@ -14758,7 +14758,7 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 
 
 <!-- constrainedfinitedependence-proof:start -->
-- [Finite dependence at prescribed entropy and continuous moments](ConstrainedFiniteDependence/Proof.md). A written proof of the exact closure theorem for finite-extension shifts on countably infinite locally virtually nilpotent groups at relative-interior moment vectors and strictly intermediate entropies.
+- [Finite dependence at prescribed entropy and continuous moments](ConstrainedFiniteDependence/Proof.md). A written proof of the exact closure theorem for finite-extension shifts on countably infinite locally virtually nilpotent groups at relative-interior moment vectors and strictly intermediate entropies. The [amenable group extension](ConstrainedFiniteDependence/Amenable.md) covers strongly irreducible shifts of finite type admitting one full-support finitely dependent invariant law, including shifts with topological strong spatial mixing.
 <!-- constrainedfinitedependence-proof:end -->
 
 
