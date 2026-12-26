@@ -16177,3 +16177,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- partial-join-exponents-72:start -->
 - [Sharp exponents for partial joins near a projection minimum](PartialJoinExponents/README.md). For exact fractional covers, linear programs give matching exponents for the number of missing tuples satisfying a subfamily of projection tests. Constructions use projections of a single set throughout.
 <!-- partial-join-exponents-72:end -->
+
+
+<!-- cyclotomic-basis-incidence-85:start -->
+- [Modular incidence of complex bases for every modulus](CyclotomicBasisIncidence/README.md). Linear dimension for basis multisets of any prescribed modular defect. Matching rational Shannon, Lovasz, projective and fitting values above a cubic logarithmic threshold. Informal proofs.
+<!-- cyclotomic-basis-incidence-85:end -->
