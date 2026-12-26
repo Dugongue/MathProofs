@@ -15412,3 +15412,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- proof-design-symmetry-extensions:start -->
 - [Which diagrams of groups are restriction diagrams?](DesignSymmetryExtensions/Proof.md) characterizes the countable categories admitting every diagram of closed permutation groups by restriction along invariant induced embeddings. An exact test for individual diagrams also applies to suborders of circuit degrees closed under joins and all existing finite meets.
 <!-- proof-design-symmetry-extensions:end -->
+
+
+<!-- degenerate-slack-44:start -->
+- [Full rank tradeoff for degenerate errors](SharpDegenerateTradeoff/README.md). Matching upper and lower bounds at all rank allowances over perfect fields. The algorithm includes the site dimension bound as a parameter. Informal proof.
+<!-- degenerate-slack-44:end -->
