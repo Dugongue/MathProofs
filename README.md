@@ -16276,3 +16276,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 
 [A free seven among thirteen points](FranklDisjointMinima/FreeSeven.md) · Through 656 members, if every seven of some thirteen points contain a nonempty member, an abundant point exists. Includes an integer certificate. Both proofs are informal. The general conjecture remains open.
 <!-- frankl-disjoint-minima:end -->
+
+
+<!-- coupling-prices-89:start -->
+- [Coupling and prices for union entropy](UnionCouplingPrices/README.md). Sharp law through cap 1/48 for all families, and through 1/2 at cube density at least 4/5 or under a mixed pricing and transport test. Informal proofs.
+<!-- coupling-prices-89:end -->
