@@ -16550,3 +16550,8 @@ A compact set of arbitrarily near-full measure simultaneously avoids a class of 
 <!-- proof-rank-observation-thresholds:start -->
 - [Four subspaces admit finite dimension tests, five encode every linear rank cone](RankObservationThresholds/Proof.md) proves polynomial-time validity for dimension inequalities on four subspaces and co-r.e. completeness on five. Integral retractions also work on pair observations of subcubic bipartite graphs of pathwidth at most six and on anchored projected discrepancies.
 <!-- proof-rank-observation-thresholds:end -->
+
+
+<!-- proof-discrepancy-universality:start -->
+- [Polish diagrams and the cohomology of projected discrepancy spaces](DiscrepancyUniversality/Proof.md) realizes every countable diagram of Polish spaces using two fixed restrictions and one real pin in a planar bipartite system of arbitrarily high girth and maximum degree three. With plane blocks the compact spaces instead admit a binary clause classification and a componentwise integral cohomology formula.
+<!-- proof-discrepancy-universality:end -->
