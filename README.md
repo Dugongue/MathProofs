@@ -16788,3 +16788,8 @@ A compact set of arbitrarily near-full measure simultaneously avoids a class of 
 <!-- mixed-division-112:start -->
 - [Mixed division descent](MixedDivisionDescent/README.md). Uniform outside translates with nonzero semiabelian image. Includes a finite-rank curve theorem under projection injectivity. Informal proof.
 <!-- mixed-division-112:end -->
+
+
+<!-- proof-component-splitting-laws:start -->
+- [Finite factors that survive sparse additions and the splitting patterns of their sums](ComponentSplittingLaws/Proof.md) classifies finite-factor equalities that persist against arbitrary sparse summands. Under $\mathsf P\ne\mathsf{PSPACE}$ these families realize every hereditary $\Sigma^0_3$ splitting pattern containing the empty set if Grochow’s Conjecture 4.9 fails. A binary join test within these families characterizes the conjecture together with their existence.
+<!-- proof-component-splitting-laws:end -->
