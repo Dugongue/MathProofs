@@ -16653,3 +16653,8 @@ A compact set of arbitrarily near-full measure simultaneously avoids a class of 
 <!-- proof-algebraic-complexity-questions:start -->
 - [A single bideterminant straightening coefficient is GapP-complete](AlgebraicComplexityQuestions/Proof.md) answers the hardness question of Grochow and Natarajan. The exact count, support and sign classifications already hold for maximal minors of a three-row matrix.
 <!-- proof-algebraic-complexity-questions:end -->
+
+
+<!-- proof-polynomial-cardinalities:start -->
+- [Arithmetic truth in polynomial-time cardinalities](PolynomialCardinalities/Proof.md) interprets full second-order arithmetic in both semirings of polynomial-time cardinalities, and first-order arithmetic in their restrictions to P. All four interpretations work without order. Prime divisibility spectra in P are exactly the $\Sigma^0_2$ sets, already on Dedekind p-finite representatives.
+<!-- proof-polynomial-cardinalities:end -->
