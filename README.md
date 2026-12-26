@@ -15787,3 +15787,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- proof-discrepancy-space-geometry:start -->
 - [Orthogonal actions and arbitrary rank filtrations](DiscrepancySpaceGeometry/Proof.md) classifies compact metrizable orthogonal group actions arising on framed minimum spaces by their stabilizers. A single nonnegative rational two-term matrix realizes any finite filtration of a compact metrizable space by closed subsets in consecutive dimensions. The construction also realizes diagrams of filtration-preserving maps.
 <!-- proof-discrepancy-space-geometry:end -->
+
+
+<!-- growingmatroidboxes-28:start -->
+- [Sharp growing-target box thresholds and uniform realizations in every characteristic](GrowingMatroidBoxes/GrowingBoxes58.md). Informal mathematical proofs.
+<!-- growingmatroidboxes-28:end -->
