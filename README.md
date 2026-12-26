@@ -15362,3 +15362,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- proof-planar-discrepancy-width:start -->
 - [The cohomology of sign cuts and a linear index at row width four](PlanarDiscrepancyWidth/Proof.md) identifies the mod-two algebra of cut classes on torus complements and realizes the complexes by nonnegative rational unit-column matrices. At width four the free reflection on connected planar minimum spaces can have covering height linear in the number of columns.
 <!-- proof-planar-discrepancy-width:end -->
+
+
+<!-- degenerate-stars-43:start -->
+- [A quadratic symmetry gap for forest errors](DegeneracySymmetryGap/README.md). Optimal exact-rank loss of order r p + r^2 d + r over every field, even with arbitrary editing. Includes a lower bound for rank slack. Informal proof.
+<!-- degenerate-stars-43:end -->
