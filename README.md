@@ -15997,3 +15997,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- global-projective-tensor-67:start -->
 - [Global tensor rigidity for nearly maximal projective relations](GlobalProjectiveTensor/README.md). Every relation with nonspanning coordinate fibers near density one over the field size lies within linear error of a unique projective twisted multilinear form. Includes a converse by deletion and a stronger face discrepancy bound.
 <!-- global-projective-tensor-67:end -->
+
+
+<!-- fixed-support-74:start -->
+- [Fixed supports for arbitrary jump filtrations](CharacteristicFreeFiltrations/README.md). Every prescribed chain with rational times near the cutoff, independent of nonzero coefficients and characteristic, with a normal hypersurface version. Informal proof.
+<!-- fixed-support-74:end -->
