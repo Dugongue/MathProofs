@@ -16232,3 +16232,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- uniform-union-85:start -->
 - [Uniform sharp union entropy interval](UniformUnionEntropy/README.md). A two-path coupling plus independent copies gives the sharp entropy bound and equality classification up to 2^(-20) at every family size. Larger caps and general Frankl remain open. Informal proof.
 <!-- uniform-union-85:end -->
+
+
+<!-- game-union-86:start -->
+- [Sharp union entropy from restricted row counts](DiscrepancyUnionEntropy/README.md). A fractional partition criterion, transfers from discrepancy cones and an averaged extension for the full cap range. Informal proof.
+<!-- game-union-86:end -->
