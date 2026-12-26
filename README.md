@@ -16828,3 +16828,8 @@ A compact set of arbitrarily near-full measure simultaneously avoids a class of 
 <!-- proof-binary-join-oracle:start -->
 - [Opposite answers to the binary join question with NP different from coNP](BinaryJoinOracle/Proof.md) realizes both answers to Grochow’s Conjecture 4.9 while $\mathsf{NP}\ne\mathsf{coNP}$, using two oracles related by a fixed computable involution in each Turing degree.
 <!-- proof-binary-join-oracle:end -->
+
+
+<!-- gro-cardinal-universality-116:start -->
+- [Additive universality of polynomial cardinals](PolynomialCardinalUniversality/README.md). Exact classification for countable cancellative monoids, with a sharp effective presentation criterion. Torsion-free conical examples are unconditional. Universality is equivalent to P differing from PSPACE. Informal proof.
+<!-- gro-cardinal-universality-116:end -->
