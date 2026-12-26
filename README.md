@@ -16147,3 +16147,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- proof-rank-dynamics-distances:start -->
 - [A fixed periodic matrix preserving distances, topologies and compositions](RankDynamicsDistances/Proof.md) realizes every countable diagram of nonexpansive continuous maps of compact metrizable spaces equipped with lower semicontinuous metrics of diameter at most one. One Gram entry selects the object, all distances have one common scale, and column selections compose exactly.
 <!-- proof-rank-dynamics-distances:end -->
+
+
+<!-- sparse-modular-bases-84:start -->
+- [Sparse modular relations among orthogonal bases](SparseModularBases/README.md). Polynomial-size rational Shannon capacities with simultaneous matching Lovasz, projective and rational fitting certificates. A sparse basis-exchange proof works for every odd modulus. Informal proofs.
+<!-- sparse-modular-bases-84:end -->
