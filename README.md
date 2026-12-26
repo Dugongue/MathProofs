@@ -16545,3 +16545,8 @@ A compact set of arbitrarily near-full measure simultaneously avoids a class of 
 <!-- proof-unweighted-rank-universality:start -->
 - [Every effectively closed convex set as the whole optimal rate set of an undirected graph](UnweightedRankUniversality/Proof.md) realizes every nonempty co-c.e. closed convex subset of a cube up to rational affine isomorphism by all sum-optimal vector-linear rates, simultaneously over fields of characteristic different from two. Three unknown neighbors suffice. Countability of the extreme points is Π¹₁-complete even in dimension two.
 <!-- proof-unweighted-rank-universality:end -->
+
+
+<!-- proof-rank-observation-thresholds:start -->
+- [Four subspaces admit finite dimension tests, five encode every linear rank cone](RankObservationThresholds/Proof.md) proves polynomial-time validity for dimension inequalities on four subspaces and co-r.e. completeness on five. Integral retractions also work on pair observations of subcubic bipartite graphs of pathwidth at most six and on anchored projected discrepancies.
+<!-- proof-rank-observation-thresholds:end -->
