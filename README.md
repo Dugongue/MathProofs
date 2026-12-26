@@ -14980,3 +14980,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- polynomial-principal-repair-33:start -->
 - [Polynomial-time simultaneous recovery](PolynomialSiteRecovery/README.md). Deterministic recovery over arbitrary fields for growing rank and error budgets, with a polynomial loss in deleted sites. Includes bilinear blocks. Informal proofs.
 <!-- polynomial-principal-repair-33:end -->
+
+
+<!-- projectivepivotrecovery-28:start -->
+- [Synthetic projective pivots for deterministic recovery with large outlier sets](ProjectivePivotRecovery/ProjectivePivot32.md). Informal mathematical proofs.
+<!-- projectivepivotrecovery-28:end -->
