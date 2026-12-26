@@ -16683,3 +16683,8 @@ A compact set of arbitrarily near-full measure simultaneously avoids a class of 
 <!-- proof-section-profiles:start -->
 - [Joint maximum-section scores for finite group actions](SectionProfiles/Proof.md) gives a finite semialgebraic description of the closed region of joint optima on graph covers. For points and any transitive action of the symmetric group, it determines all attainable finite score pairs, including the strict boundary conditions, even on connected graphs of arbitrarily large girth.
 <!-- proof-section-profiles:end -->
+
+
+<!-- proof-isomorphism-cones:start -->
+- [A single sparse test for cofinal splitting of polynomial-time cardinalities](IsomorphismCones/Proof.md) reduces Grochow's Conjecture 4.9 to one split above one fixed sparse language in deterministic exponential time. In the positive case every countable partial order occurs on complements inside one p-cardinality above each language.
+<!-- proof-isomorphism-cones:end -->
