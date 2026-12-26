@@ -16803,3 +16803,8 @@ A compact set of arbitrarily near-full measure simultaneously avoids a class of 
 <!-- proof-sparse-splitting-tests:start -->
 - [Prescribing joint answers to two polynomial cardinality questions](SparseSplittingTests/Proof.md) realizes any computable two-sided schedule of the three possible relativized answer pairs to Grochow 4.9 and 4.38 by iterating one fixed computable permutation on a recursive oracle. The construction works in every Turing degree for schedules computable in that degree.
 <!-- proof-sparse-splitting-tests:end -->
+
+
+<!-- helper-support-115:start -->
+- [Support rank and entanglement budgets](HelperSupportRank/README.md). Exact noiseless network regions with quantum assistance at one encoder and exponential support rank for a rare flag over every field. Informal proof.
+<!-- helper-support-115:end -->
