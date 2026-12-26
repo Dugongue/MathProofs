@@ -16475,3 +16475,8 @@ A compact set of arbitrarily near-full measure simultaneously avoids a class of 
 <!-- proof-slope-arrays:start -->
 - [A null set separating thick and thin sections at the same magnifications](SlopeArrays/Proof.md) gives large sections of prescribed perfect sets at every shift in an interval and gauge-null sections of exceptional slopes at every shift, even with arbitrary offsets. Both conclusions use one compact null set and the same perfect set of magnifications of packing dimension one.
 <!-- proof-slope-arrays:end -->
+
+
+<!-- proof-slope-slicing:start -->
+- [One null set for simultaneous sections at every magnification](SlopeSlicing/Proof.md) constructs a null countable union of closed sets preserving slope concentration up to any prescribed slow loss in countably many simultaneous polynomial sections. It gives an all-dilation removal test using a single translation family.
+<!-- proof-slope-slicing:end -->
