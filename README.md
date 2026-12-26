@@ -15612,3 +15612,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- gram-dimension-54:start -->
 - [Rank drop and Gram correction dimension](GramDimensionRigidity/README.md). Sharp dimension bound for arbitrary supports and a matching rigidity theorem for even equality. Informal proof.
 <!-- gram-dimension-54:end -->
+
+
+<!-- group-table-multiplicities-55:start -->
+- [Canonical group tables by simple multiplicities](GroupTableMultiplicities/README.md). Polynomial time for bounded multiplicities of simple modules outside Frattini subgroups and repeated decorated factor orbits. Final centerless layers have no repetition charge.
+<!-- group-table-multiplicities-55:end -->
