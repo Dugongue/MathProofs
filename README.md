@@ -16833,3 +16833,8 @@ A compact set of arbitrarily near-full measure simultaneously avoids a class of 
 <!-- gro-cardinal-universality-116:start -->
 - [Additive universality of polynomial cardinals](PolynomialCardinalUniversality/README.md). Exact classification for countable cancellative monoids, with a sharp effective presentation criterion. Torsion-free conical examples are unconditional. Universality is equivalent to P differing from PSPACE. Informal proof.
 <!-- gro-cardinal-universality-116:end -->
+
+
+<!-- proof-bounded-displacement:start -->
+- [A sharp distance threshold for cancellation on sparse regular bipartite graphs](BoundedDisplacement/Proof.md) constructs a polynomial-time graph with polynomial-time pairings at every constant saving from twice the shorter vertex length. Every unbounded computable monotone saving yields the exact uniform degree of three-valued diagonal avoidance at multiplicities indivisible by the graph degree.
+<!-- proof-bounded-displacement:end -->
