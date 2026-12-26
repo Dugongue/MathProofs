@@ -14895,3 +14895,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- proof-graph-metric-crossings:start -->
 [Every finite rational metric in strongly regular Cayley graphs](GraphMetricCrossings/Proof.md) realizes all distances up to one scale by edge edits under arbitrary relabeling. The graphs share a group, parameters and automorphisms. For a shortest-path presentation the optimal alignments modulo automorphisms correspond to shortest paths, and simultaneous optimal labeling is equivalent to a distance-preserving spanning tree.
 <!-- proof-graph-metric-crossings:end -->
+
+
+<!-- globalerrorthreshold-28:start -->
+- [Sharp order of the global error threshold for principal recovery](GlobalErrorThreshold/GlobalSpread30.md). Informal mathematical proofs.
+<!-- globalerrorthreshold-28:end -->
