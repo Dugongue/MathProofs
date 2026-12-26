@@ -14965,3 +14965,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- proof-matching-homology-continuations:start -->
 - [Cohomology detected on lines](MatchingHomologyContinuations/Proof.md) identifies first cohomology of mixed evaluation kernels with sections over the Grassmannian of lines in every characteristic. Two families of integral homology groups of colored matchings are torsion-free at their last nonzero sizes, with explicit Specht filtrations over every field.
 <!-- proof-matching-homology-continuations:end -->
+
+
+<!-- socle-support-tables-32:start -->
+- [Artinian algebras by local socle supports](SocleSupportCanonization/README.md). Informal arguments for canonical multiplication tables and automorphism groups, including ungraded equivalence when the supplied grading realizes the intrinsic tangent flag.
+<!-- socle-support-tables-32:end -->
