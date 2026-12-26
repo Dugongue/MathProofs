@@ -15297,3 +15297,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- generic-scalar-realizations-45:start -->
 - [Exact free Hankel realization by generic scalar observations](GenericScalarRealizations/README.md). Informal theorem for top-degree answers over truncated polynomial rings. Exact for all unary sequences and multiplicity-free context socles, with a multiplicity bound in general.
 <!-- generic-scalar-realizations-45:end -->
+
+
+<!-- thin-arrows-44:start -->
+- [Thin arrow algebras over every finite field](ThinArrowAlgebras/README.md). Polynomial in the field size and table length for split basic algebras of underlying degree at most three. Includes linear groups with abelian scalar weights and nilpotent permutation quotients.
+<!-- thin-arrows-44:end -->
