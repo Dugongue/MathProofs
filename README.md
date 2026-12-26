@@ -14880,3 +14880,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- unipotent-tensor-behaviors-31:start -->
 - [Canonization of compressed tensor spaces and recursive behaviors under a common p-group](UnipotentTensorBehaviors/README.md). An informal bit-polynomial argument for unitriangular movements and their conjugates, with no rank bound. It uses earliest discrepancies on compressed trees and a triangular order within normalized tensor bases.
 <!-- unipotent-tensor-behaviors-31:end -->
+
+
+<!-- corrupt-tensor-sites-30:start -->
+- [Corrupted tensor sites](CorruptedTensorSites/README.md). Deterministic recovery from sparse tuple errors and whole corrupted sites on both sides of a cut, by overlapping restrictions and a finite comparison game. Informal proof.
+<!-- corrupt-tensor-sites-30:end -->
