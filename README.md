@@ -16485,3 +16485,8 @@ A compact set of arbitrarily near-full measure simultaneously avoids a class of 
 <!-- proof-slope-recurrence:start -->
 - [Sparse binary words and simultaneous recurrence in the slopes of affine copies](SlopeRecurrence/Proof.md) proves that after arbitrarily small deletion, every surviving copy has nearly maximal binary word counts in its original log-slope fibre under simultaneous open phase conditions on the actual slope. Digit positions may be arbitrarily sparse. One subsequence serves all retained copies and all prescribed countably many tests. Written proof.
 <!-- proof-slope-recurrence:end -->
+
+
+<!-- conic-dichotomy-104:start -->
+- [Geometric conic dichotomy](GeometricConicDichotomy/README.md). Rational parameter families, a genus-one jump with constant Jacobian, integral double covers, and stable birational classification of locally soluble surface twists. Informal proofs.
+<!-- conic-dichotomy-104:end -->
