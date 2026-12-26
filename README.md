@@ -15627,3 +15627,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- kernel-cover-55:start -->
 - [Kernel covering for affine rank loci](PencilKernelCover/README.md). Every tangent supplement covers the effective kernel of a positive semidefinite stratum. Includes direction-sensitive dimension bounds, affine equality rigidity and a sharp signed extension. Informal proof.
 <!-- kernel-cover-55:end -->
+
+
+<!-- matroidbasisblocking-28:start -->
+- [The sharp product-of-bases blocking theorem and full-rank minor survival](MatroidBasisBlocking/MatroidProduct52.md). Informal mathematical proofs.
+<!-- matroidbasisblocking-28:end -->
