@@ -15382,3 +15382,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- proof-degree-realizations:start -->
 - [Preserving both the values and the absence of meets in circuit degrees](DegreeRealizations/Proof.md) embeds every poset of size at most $\aleph_1$ into random length intervals preserving all existing nonempty finite joins and meets. Missing meets remain missing with no countable cofinal family of lower bounds. A finite test decides the common existential and universal theories with bottom, joins, meet graphs and meet-existence predicates.
 <!-- proof-degree-realizations:end -->
+
+
+<!-- filtered-arrow-species-47:start -->
+- [Filtered arrows over residue fields](FilteredArrowSpecies/README.md). Canonical algebras from structure constants alone with bounded residue degrees, quiver degree and layer width. Arbitrary matrix sizes and total arrow multiplicities are allowed.
+<!-- filtered-arrow-species-47:end -->
