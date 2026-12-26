@@ -14995,3 +14995,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- proof-planar-vector-universality:start -->
 - [Planar vector discrepancy and all countable group actions](PlanarVectorUniversality/Proof.md) realizes every compact metrizable space as planar threshold colourings modulo orthogonal transformations. One fixed local matrix on a free group of rank two times the integers realizes every countable group action by varying a single inner product and restricting translations to a fixed subgroup acting through the given group. Rank three admits a constant placement by type.
 <!-- proof-planar-vector-universality:end -->
+
+
+<!-- surviving-word-canonization-35:start -->
+- [Canonization from generator sorts in a single surviving word](SurvivingWordCanonization/README.md). An informal bound for nilpotent bilinear systems and ordered split basic algebras. Only distinct multidimensional generator sorts within one nonzero associated graded product enter the parameter.
+<!-- surviving-word-canonization-35:end -->
