@@ -16793,3 +16793,8 @@ A compact set of arbitrarily near-full measure simultaneously avoids a class of 
 <!-- proof-component-splitting-laws:start -->
 - [Finite factors that survive sparse additions and the splitting patterns of their sums](ComponentSplittingLaws/Proof.md) classifies finite-factor equalities that persist against arbitrary sparse summands. Under $\mathsf P\ne\mathsf{PSPACE}$ these families realize every hereditary $\Sigma^0_3$ splitting pattern containing the empty set if Grochow’s Conjecture 4.9 fails. A binary join test within these families characterizes the conjecture together with their existence.
 <!-- proof-component-splitting-laws:end -->
+
+
+<!-- moving-division-113:start -->
+- [Uniform division intersections](UniformDivisionIntersections/README.md). A moving subgroup and a moving family in nonsplit vector extensions of simple abelian varieties, up to the dimension threshold. Informal proof.
+<!-- moving-division-113:end -->
