@@ -15090,3 +15090,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- local-tree-response-actions-38:start -->
 - [Local graded actions on infinite tree behavior](LocalTreeResponseActions/README.md). Informal proofs of canonization by the group image on one active response at a time and a finite list of compressed basis terms testing every simultaneous external movement.
 <!-- local-tree-response-actions-38:end -->
+
+
+<!-- rational-sparse-36:start -->
+- [Rational array canonization](RationalSparseCanonization/README.md). Fixed-parameter bit complexity in joint rank, corrupted sites and excluded minor size, with unbounded ordered channels and no given decomposition. Informal proof.
+<!-- rational-sparse-36:end -->

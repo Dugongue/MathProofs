@@ -1,0 +1,54 @@
+# Canonization of rational arrays with hidden low rank and minor-free errors
+
+**Theorem.** Consider an ordered list of rational square matrices $A_1,\ldots,A_m$ on the same $n$ sites, under simultaneous permutation of the sites. Vertex colors are allowed. Suppose there exist matrices $L_j$ such that
+
+- the horizontal concatenation $[L_1\ \cdots\ L_m]$ has rank at most $r$,
+- after ignoring at most $p$ sites, the graph of pairs of **distinct** sites where any entry in either direction differs from its ideal value has no $K_h$ minor.
+
+Given only the observations and bounds, there is deterministic canonization in $f(r,p,h)N^{O(1)}$ bit time for total explicit input length $N$. Neither the number of channels nor the alphabet size is a parameter. No symmetry, diagonal condition, degree bound or decomposition is required. Isomorphism witnesses and generators for the permutation automorphism group are available within the same bound.
+
+In particular the theorem covers arbitrary rational rectangular matrices of rank at most $r$ perturbed on a minor-free bipartite graph with $p$ additional arbitrary rows or columns in total, under independent row and column permutations. Use a square array on the disjoint union with colors for the two parts and zero outside the directed rectangle.
+
+The proof needs two separate invariance properties. A sparse-error decoder can recover a low-rank part intrinsically even when the actual explanation is ambiguous. A rational lattice then replaces the potentially unbounded choice of frames for this part by a list bounded in terms of rank alone.
+
+## 1. A rational frame list
+
+Let $V$ be a rational matrix of full column rank $s$ with rows $v_i$. We can list at most $3^{s(s+1)/2}$ ordered bases of the row lattice $\Lambda=\sum_i\mathbb Z v_i$, obtaining a nonempty list equivariant under simultaneous right multiplication by any rational invertible matrix and invariant under reordering the rows. The cost is fixed-parameter tractable in $s$. At rank zero use the empty basis.
+
+Give row space the positive definite metric with matrix $(V^{\mathsf T} V)^{-1}$. The indicated movements preserve this metric in the sense of transport. Use every shortest nonzero lattice vector $u$ as first vector. It is primitive, and distinct choices are incongruent modulo $3\Lambda$, since otherwise a third of their difference is shorter. Project the lattice orthogonally along $u$. Completing $u$ to an integral basis shows that the projection is a lattice with kernel $\mathbb Z u$ on $\Lambda$. Recurse with its induced metric. Lift each returned vector uniquely so that its inner product with $u$ divided by the squared length of $u$ belongs to $[-1/2,1/2)$. These lifts together with $u$ form a basis. This proves equivariance and the list bound.
+
+Here are bit details for the list algorithm. Use polynomial-time Hermite normal form after clearing denominators for the initial lattice (Kannan and Bachem, 1979). In a lattice basis clear a common positive denominator of the metric Gram matrix. Apply the classical Lenstra–Lenstra–Lovász basis reduction theorem with parameter $3/4$ to this positive definite integral Gram matrix. The usual proof uses only inner products and integrality of leading Gram determinants. In dimension $k$, the squared Gram–Schmidt lengths are at least $2^{1-k}$ times the squared length of the first reduced vector. Enumerate combinations no longer than that vector backwards through the Gram–Schmidt coordinates. At each step the next integer is within $2^{(k-1)/2}$ of a known rational center. Exact squared length comparisons therefore recover all shortest vectors in $2^{O(k^2)}$ trials.
+
+To see why recursion keeps an absolute polynomial exponent, let the current integral Gram entries have at most $B$ bits. The product of the leading determinants during reduction is bounded by its initial value $2^{O(k^2(B+\log(k+1)))}$, by the Lovász swap inequality. Each determinant is a positive integer. Their consecutive ratios bound the squared orthogonal lengths from above, and size reduction then bounds the final basis lengths. The least eigenvalue of the initial Gram matrix is at least the reciprocal of $(k2^B)^{k-1}$ by its determinant. Thus the reduced basis and the chosen shortest vectors in the old coordinates have bit length at most $f_1(k)(B+1)$. Complete a primitive vector by successive two-coordinate extended gcd operations, using Bezout coefficients bounded by the input magnitudes, skipping zero pairs. The completion and inverse have the same type of linear bound in $B+1$ by products and minors. The next Gram matrix is a Schur complement at one pivot in this basis, again with this type of bound after clearing. There are at most $s$ levels. Lifts involve one rational dot product and rounding per vector per level, also with at most dimension-dependent linear growth in bit length. This suffices for the claimed cost. For related lattice canonization see [A Canonical Form for Positive Definite Matrices](https://arxiv.org/abs/2004.14022).
+
+## 2. Intrinsic separation and bit bounds
+
+At each site introduce a distinguished coordinate and one further coordinate for each channel. Pair the distinguished coordinate of $i$ with channel $a$ of $j$ by $A_a(i,j)$, reflect symmetrically, and make all other entries zero. The ideal symmetric form has rank at most $2r$ by grouping the distinguished coordinates together. Its block errors have exactly the promised off-diagonal support.
+
+Use [intrinsic block recovery](../IntrinsicBlockRecovery/README.md) with rank bound $\max(1,2r)$ and any degeneracy bound $d(h)$ for graphs excluding $K_h$ as a minor. For completeness one can take $d(h)=2^h$ for $h\ge2$. A graph with at least $2^{h-2}$ times as many edges as vertices on a nonempty vertex set contains a $K_h$ minor. Induct from $h=2$ and take a smallest counterexample. Every edge has at least $2^{h-2}$ common neighbors by contraction. A nonempty neighborhood then meets the density bound for $h-1$, and adjoining its center finishes the induction.
+
+The output $P$ commutes with site permutations and has rank $s\le\max(1,2r)$. The residual $E$ obtained by subtracting it from the observed form has off-diagonal support excluding $K_{h+p+B}$ as a minor, where $B$ is the recovery deletion bound. Indeed deleting the recovery exceptions and corruptions leaves a subgraph of the promised graph. Each deleted site can meet at most one branch set of a clique minor.
+
+For clarity the field-operation result used here admits polynomial bit cost over the rationals. Use exact reduced fractions and solve consistent systems by independent minors with free variables zero. Each such linear algebra layer on polynomial-size data increases bit lengths by at most a polynomial factor by determinants. The depth of the layers producing field values is bounded independently of the number of searches, as follows.
+
+- In [scalar lifting](../TensorFieldRecovery/README.md) use ordinary small positive integer evaluation points. The powers have polynomial bit size. The evaluations call [nested-span recovery](../PolynomialSiteRecovery/README.md). Its inserted vectors are selected from fits against original observed pivot rows on restricted domains. Neither earlier inserted vectors nor earlier fits enter these pivot systems. The nested basis tests select an existing vector unchanged. Peeling fits use only these inserted vectors and observations, never other peeling fits.
+- Interpolation uses one linear system followed by univariate polynomial division of polynomial degree. For the quotient one may equally use a triangular coefficient system after fixing the divisor and dividend. Reflection and deletion just select entries or zeros.
+- The minor removals in intrinsic recovery retain submatrices. Factor with independent columns and a left inverse. All weighted fits solve subsystems against this single factorization at a given trial. The fixed point changes weights only, using fixed disagreement sets. Its rational bit bound is proved in Section 4 of the intrinsic recovery argument. The final pairing of fitted coefficients uses one more matrix product. Rank queries, consistency tests and linear programs do not feed new field coefficients back into the pivot systems.
+
+This establishes the required bit bound without assuming that an arbitrary polynomial number of rational operations has polynomial bit cost.
+
+## 3. Canonization
+
+Write $P=VJV^{\mathsf T}$ with $V$ of full column rank and $J$ nonsingular symmetric. Take the frame list of Section 1 on **all** rows, including all positions within the sites. For a listed basis with row matrix $U$ record
+$$
+C=VU^{-1},\qquad D=UJU^{\mathsf T}.
+$$
+A different full factor changes $V$ by right multiplication and changes $J$ by inverse congruence, since the column space equals that of $P$. Thus the set of pairs $(C,D)$ transports exactly under any site relabeling.
+
+Color each vertex by its initial color, its ordered rows in $C$ and its diagonal block of $E$. Replace each support edge $ij$ by a path $i,x,y,j$ with internal colors of a separate type giving respectively $E_{ij}$ and $E_{ji}$. Reversing the path preserves the interpretation. Use [fixed-parameter canonization for excluded minors](https://arxiv.org/abs/2210.14638) on this graph. Indeed subdivision preserves exclusion of a clique of order at least four already excluded before subdivision. A branch set entirely inside a subdivided edge has at most two neighbors, and otherwise suppressing the internal vertices recovers connected disjoint sets on original vertices with all required adjacencies. If colors need encoding, record the sorted dictionary of exact colors and attach two plus the dictionary index many new leaves per vertex. The original colored graph is recoverable by stripping degree-one vertices once. Pendant vertices cannot create such a minor either.
+
+Keep $D$, dimensions and the dictionary with the canonical graph. Take the least full record over the frame list using any fixed encoding. Its canonical site order recovers the original array in that order by $CDC^{\mathsf T}+E$ and extraction. Isomorphic inputs have identical candidate sets, and equal records yield equivalent inputs by this reconstruction. Parameters are supplied in common when comparing instances.
+
+For witnesses, individualize corresponding sites with fresh colors, extending one site at a time while preserving equality of records. For the automorphism group do this for each possible next image while fixing an increasing prefix pointwise. The resulting representatives for successive stabilizer cosets generate the group. The number of calls is polynomial and individualization leaves every promise unchanged. $\square$
+
+The action here respects the internal order of channels. The argument does not canonize arbitrary changes of local bases.
