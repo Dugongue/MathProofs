@@ -14970,3 +14970,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- socle-support-tables-32:start -->
 - [Artinian algebras by local socle supports](SocleSupportCanonization/README.md). Informal arguments for canonical multiplication tables and automorphism groups, including ungraded equivalence when the supplied grading realizes the intrinsic tangent flag.
 <!-- socle-support-tables-32:end -->
+
+
+<!-- nilpotent-word-canonization-34:start -->
+- [Nilpotent multilinear algebras from flags on indecomposables](NilpotentWordCanonization/README.md). Informal deterministic canonization with complete-flag enumeration confined to the generator quotients. Includes compressed operations and polynomial bit complexity for prescribed quotient p-groups in defining characteristic.
+<!-- nilpotent-word-canonization-34:end -->
