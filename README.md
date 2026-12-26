@@ -15452,3 +15452,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- smith-rank-completion-53:start -->
 - [Constant directional rank with a nonadditive free rank gap](SmithRankCompletion/README.md). Informal exact formula for every direct sum of a three-by-three example and a reduction to homogeneous matrix completion. The directional lifting threshold is sharp.
 <!-- smith-rank-completion-53:end -->
+
+
+<!-- weightedrectangulardeletion-28:start -->
+- [Sharp two-sided deletion bounds for weighted rectangular repair](WeightedRectangularDeletion/WeightedRectangle45.md). Informal mathematical proofs.
+<!-- weightedrectangulardeletion-28:end -->
