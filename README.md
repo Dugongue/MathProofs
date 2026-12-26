@@ -15872,3 +15872,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- sharp-lct-66:start -->
 - [Sharp second log canonical threshold in a box](SharpLogCanonicalBox/README.md). Exact extremal value n/(bn-1), refinement by factor supports, and an ordered log canonicity criterion for weighted divisors. Informal proofs.
 <!-- sharp-lct-66:end -->
+
+
+<!-- index-coding-optimal-lengths-73:start -->
+- [Vector linear index coding at rate three with arbitrary optimal block lengths](IndexCodingOptimalLengths/README.md). Digraphs realizing every additive attainment set simultaneously over all fields, with one extra symbol sufficient at every other length. Informal proof.
+<!-- index-coding-optimal-lengths-73:end -->
