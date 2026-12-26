@@ -14930,3 +14930,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- unordered-supports-32:start -->
 - [Unordered tensor systems with small local relations](UnorderedTensorSupports/README.md). Arguments for unbounded color classes using intrinsic pieces of the leaf kernels, with a treewidth theorem and a conditional rank-width theorem for tensor systems and finite algebras.
 <!-- unordered-supports-32:end -->
+
+
+<!-- proof-vector-choice-continuations:start -->
+- [All compact homeomorphisms in one vector discrepancy problem](VectorChoiceContinuations/Proof.md) fixes a finite-range matrix on $\mathbb Z^3$. Varying one inner product realizes every compact metrizable homeomorphism on a rank-three optimum fibre modulo orthogonal transformations. Homeomorphism of the fibres has complete Polish orbit complexity. Rank four admits a translation invariant optimum.
+<!-- proof-vector-choice-continuations:end -->
