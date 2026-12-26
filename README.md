@@ -16773,3 +16773,8 @@ A compact set of arbitrarily near-full measure simultaneously avoids a class of 
 <!-- proof-cardinal-splitting-orders:start -->
 - [Local splitting of polynomial-time cardinalities and the exact patterns on finite joins](CardinalSplittingOrders/Proof.md) shows that one split above a c.e. language suffices to realize every $\Sigma^0_2$ preorder on complements in one p-cardinality. If Grochow’s Conjecture 4.9 fails, the splitting patterns on finite joins of uniformly c.e. languages are precisely the hereditary $\Sigma^0_3$ families containing the empty set, even with disjoint exponential-time languages meeting any prescribed nondecreasing unbounded sparsity bound computable in polynomial time on unary inputs.
 <!-- proof-cardinal-splitting-orders:end -->
+
+
+<!-- uniform-division-111:start -->
+- [Uniform descent of division points](UniformDivisionDescent/README.md). One multiple for finite-type families in a fixed vector extension over fields of bounded degree, with a curve finiteness consequence. Informal proof using classical inputs.
+<!-- uniform-division-111:end -->
