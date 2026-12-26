@@ -16893,3 +16893,8 @@ A compact set of arbitrarily near-full measure simultaneously avoids a class of 
 <!-- zoo-class-123:start -->
 - [Correlated questions and a common answer table](CorrelatedQuestionsAndCommonAnswers/README.md). An AM collapse with logarithmic total correlation or smooth mixture domination and applications to weak TFNP reductions. Informal proofs.
 <!-- zoo-class-123:end -->
+
+
+<!-- zoo-class-124:start -->
+- [Exact values of nonlocal games under local simulations](ExactNonlocalValueRegimes/README.md). Decidable game families separating tensor and commuting gap problems and a classification of finite mind changes. Informal proofs.
+<!-- zoo-class-124:end -->
