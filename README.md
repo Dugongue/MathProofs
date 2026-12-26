@@ -16933,3 +16933,8 @@ A compact set of arbitrarily near-full measure simultaneously avoids a class of 
 <!-- zoo-next-132:start -->
 - [Hierarchical adaptive proof queries collapse to AM](HierarchicalProofQueries/README.md). Fixed depth and projection bounds on successful transcripts also give AM intersect coAM for a restricted family of weak search reductions. Informal proof.
 <!-- zoo-next-132:end -->
+
+
+<!-- zoo-next-131:start -->
+- [Exact circuit classes over commutative rings](ExactCircuitsCommutativeRings/README.md). An unconditional model equality and counting characterization, with simultaneous comparison separations relative to one recursive oracle. Informal proof.
+<!-- zoo-next-131:end -->
