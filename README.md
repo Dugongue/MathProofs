@@ -15197,3 +15197,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- commutator-images-40:start -->
 - [Small images from commutators](CommutatorImageFlags/README.md). Quadratic image bounds on explicit tensor subquotients when the third lower central subgroup has order a power of the field characteristic, with algebra canonization independent of radical length.
 <!-- commutator-images-40:end -->
+
+
+<!-- square-zero-hankel-realizations-41:start -->
+- [Exact free Hankel ranks with square-zero radical](SquareZeroHankelRealizations/README.md). Informal proof that finite submatrix inner ranks give simultaneous minimum state ranks and prescribed transition bonds for recursive tree behaviors.
+<!-- square-zero-hankel-realizations-41:end -->
