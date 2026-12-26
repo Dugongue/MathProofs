@@ -15154,3 +15154,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- nilpotent-extensions-39:start -->
 - [Canonical nilpotent extensions](NilpotentExtensionTables/README.md). Only new arrows contribute an independent multiplicity. For radical powers of square zero inside the radical square, the quotient parameters alone suffice.
 <!-- nilpotent-extensions-39:end -->
+
+
+<!-- proof-segre-product-maps:start -->
+- [Integral homology of simplicial Segre products](SegreProductMaps/Proof.md) classifies balanced Buchsbaum factors under all integral homology tests by flag counts and homology, including prime-power torsion. For simultaneous disjoint blocks with one exceptional board it identifies the extra homology canonically by vertex links.
+<!-- proof-segre-product-maps:end -->
