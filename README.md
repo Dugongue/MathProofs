@@ -14748,7 +14748,7 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 
 
 <!-- genericformscritical-proof:start -->
-- [Generic forms in every characteristic](GenericFormsCritical/Proof.md). For $n\ge3$ and $d\ge 4(n-1)^3+\lfloor(n-1)/2\rfloor$, the Fröberg series holds for $r\ge 2^{n-1}$ general degree $d$ forms over infinite fields. See also the [sharp growth test for powers of subspaces](GenericFormsCritical/Powers.md). Written proofs.
+- [Generic forms in every degree and characteristic](GenericFormsCritical/AllDegrees.md). For $n\ge2$, $d\ge1$ and $r\ge2^{n-1}$ general degree $d$ forms over any infinite field, the quotient has the full predicted Fröberg series. Written proofs include [mixed degrees and the incidence argument](GenericFormsCritical/Proof.md) and a [sharp growth test for powers of subspaces](GenericFormsCritical/Powers.md).
 <!-- genericformscritical-proof:end -->
 
 
