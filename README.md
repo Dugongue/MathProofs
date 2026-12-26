@@ -16838,3 +16838,8 @@ A compact set of arbitrarily near-full measure simultaneously avoids a class of 
 <!-- proof-bounded-displacement:start -->
 - [A sharp distance threshold for cancellation on sparse regular bipartite graphs](BoundedDisplacement/Proof.md) constructs a polynomial-time graph with polynomial-time pairings at every constant saving from twice the shorter vertex length. Every unbounded computable monotone saving yields the exact uniform degree of three-valued diagonal avoidance at multiplicities indivisible by the graph degree.
 <!-- proof-bounded-displacement:end -->
+
+
+<!-- proof-counting-random-splits:start -->
+- [Sharp round-trip bounds and polynomial cardinalities over counting random oracles](CountingRandomSplits/Proof.md) proves Grochow’s Conjecture 4.9 relative to every exact $\#\mathsf P$-random oracle. One p-cardinality above any language realizes all countable preorders on complements even with quasipolynomial advice and time under polynomial length bounds.
+<!-- proof-counting-random-splits:end -->
