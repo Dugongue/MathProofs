@@ -16868,3 +16868,8 @@ A compact set of arbitrarily near-full measure simultaneously avoids a class of 
 <!-- parallel-php-cat-118:start -->
 - [Parallel parity halving with limited cat advice](ParallelParityCatHierarchy/README.md). A direct product bound and strict hierarchy of fixed cat counts for bounded-error quantum relations. Informal proof.
 <!-- parallel-php-cat-118:end -->
+
+
+<!-- classes-branch-119:start -->
+- [Monotone 2-CNF and partially blind counters](MonotoneTwoCNFReadBounds/README.md). Exponential syntactic read bounds and incomparabilities for one-counter languages. Informal proof.
+<!-- classes-branch-119:end -->
