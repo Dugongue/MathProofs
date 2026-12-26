@@ -15822,3 +15822,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- proof-symmetry-representation-geometry:start -->
 - [Ordered induced universality at the counting threshold](SymmetryRepresentationGeometry/Proof.md) constructs rigid strongly regular graphs containing every ordered graph up to a vanishing error inside the counting-bound floor. All vertices are individually definable with five variable names. A further packing bound makes universality resilient to edge changes.
 <!-- proof-symmetry-representation-geometry:end -->
+
+
+<!-- sharp-odd-63:start -->
+- [Sharp second thresholds in individual degree two](SharpQuadraticGap/README.md). The exact minimum above one half in every dimension in characteristics three and five and in ranges of dimensions in each odd characteristic. Informal proof.
+<!-- sharp-odd-63:end -->
