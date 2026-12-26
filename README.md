@@ -15497,3 +15497,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- proof-degree-order-invariants:start -->
 - [One copy of a countable lattice supporting all its extensions](DegreeOrderInvariants/Proof.md) fixes the lattice and both endpoints in three nonuniform degree orders. It realizes up to continuum many extensions of size at most $\aleph_1$ disjointly off the lattice, proves compactness for constraints over these parameters, and characterizes infinite joins and meets of the copy.
 <!-- proof-degree-order-invariants:end -->
+
+
+<!-- bounded-factor-generators-50:start -->
+- [Matrix groups from generators alone](BoundedFactorGenerators/README.md). Selector words and normal series construction give deterministic recognition and canonization with bounded nonabelian composition factors and a polynomial bound on the common exponent away from the characteristic.
+<!-- bounded-factor-generators-50:end -->
