@@ -15797,3 +15797,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- proof-flag-complex-geometry:start -->
 - [Local degree of faithful graph diagrams](FlagComplexGeometry/Proof.md) proves the exact degree $2^{n-1}$ for faithful contravariant actions of all transformations on $n\ge3$ letters by graph maps allowing edge collapse, even with unrestricted graph size. For finite categories with invertible endomorphisms, chains between arrow stabilizers determine the degree within one above the small-degree range. Both statements yield incidence costs for persistent planar diagrams.
 <!-- proof-flag-complex-geometry:end -->
+
+
+<!-- simultaneous-code-tables-60:start -->
+- [Simultaneous code canonization by shared levels](SimultaneousCodeTables/README.md). Deterministic single exponential in position count plus total dimension for a family of linear codes under a common coordinate permutation. Additive alphabets pay logarithmic cost per cyclic length, with applications to group extension isomorphism.
+<!-- simultaneous-code-tables-60:end -->
