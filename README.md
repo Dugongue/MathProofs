@@ -16818,3 +16818,8 @@ A compact set of arbitrarily near-full measure simultaneously avoids a class of 
 <!-- proof-isomorphism-class-dynamics:start -->
 - [The complexity of one fixed binary join for polynomial-time cardinal splitting](IsomorphismClassDynamics/Proof.md) gives a fixed sparse exponential-time language for which splitting above its tagged join with a variable language is either universal or Borel $\boldsymbol\Sigma^0_3$-complete according as Grochow’s Conjecture 4.9 holds or fails. Both sides separately admit splitting throughout a compact Cantor family realizing the dichotomy.
 <!-- proof-isomorphism-class-dynamics:end -->
+
+
+<!-- proof-sparse-join-principles:start -->
+- [Exact length counts for splitting of polynomial-time cardinalities](SparseJoinPrinciples/Proof.md) gives a sufficient condition for every realization of prescribed length counts to split above a finite join. If Grochow’s Conjecture 4.9 fails, the condition is simultaneously sharp on every finite join, even with arbitrarily sparse exchanges from lexicographic initial segments.
+<!-- proof-sparse-join-principles:end -->
