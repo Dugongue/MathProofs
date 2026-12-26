@@ -15537,3 +15537,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- diagonal-trust-49:start -->
 - [The price of uncertain diagonal measurements](DiagonalTrustGramFrontier/README.md). Sharp positive semidefinite recovery with partial diagonal trust, including a quadratic loss for arbitrarily small diagonal errors alone. Informal proof.
 <!-- diagonal-trust-49:end -->
+
+
+<!-- finite-module-behaviors-52:start -->
+- [Canonical recursive behaviors over finite rings](FiniteModuleBehaviors/README.md). Simultaneous minimum state and bond modules over commutative rings of prime-power characteristic, with bounded-factor external actions. All free ranks also attain their minima over chain rings with free inputs.
+<!-- finite-module-behaviors-52:end -->
