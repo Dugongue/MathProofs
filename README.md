@@ -16385,3 +16385,8 @@ A compact set of arbitrarily near-full measure simultaneously avoids a class of 
 <!-- dependent-process-98:start -->
 - [Dependent process covers](DependentProcessCovers/README.md). Mixed differences for jointly ergodic sources under an entropy inequality, with varying corrections missing one coordinate. Informal proof.
 <!-- dependent-process-98:end -->
+
+
+<!-- sliding-99:start -->
+- [Sliding trees and aggregate gaps](SlidingSimilarity/README.md). Many disjoint missing blocks for whole menus with prescribed perturbations, without a local average gap requirement. Informal proof.
+<!-- sliding-99:end -->
