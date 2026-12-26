@@ -15917,3 +15917,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- projective-spanning-rectangles-63:start -->
 - [Spanning rectangles in finite projective spaces](ProjectiveSpanningRectangles/README.md). For any fixed opposite target rank, the sharp limiting allowed density is one over the field size. An exceptional rank bound and uniform discrepancy at two-sided equality follow from projective incidence and Ramsey selection.
 <!-- projective-spanning-rectangles-63:end -->
+
+
+<!-- undecidable-fractional-haemers-74:start -->
+- [Undecidable attainment of fractional Haemers bound four](UndecidableFractionalHaemers/README.md). Undirected graphs with independence number and Shannon capacity four. Simultaneous attainment or nonattainment for projective rank of the complement and fractional Haemers bounds in every characteristic except two. Informal proof.
+<!-- undecidable-fractional-haemers-74:end -->
