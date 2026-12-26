@@ -16500,3 +16500,8 @@ A compact set of arbitrarily near-full measure simultaneously avoids a class of 
 <!-- proof-valuation-diagrams:start -->
 - [Projective schemes and compact diagrams from projected log discrepancies](ValuationDiagrams/Proof.md) realizes every projective scheme as a determinantal space of exact discrepancy tests in any characteristic. A fixed countable system with a real parameter realizes every countable diagram of compact metrizable spaces by restricting compatible divisors to binary subtrees. The topology comes from the first blowup centres.
 <!-- proof-valuation-diagrams:end -->
+
+
+<!-- proof-discrepancy-thresholds:start -->
+- [Three-block projections of divisorial discrepancy encode every linear rank cone](DiscrepancyThresholds/Proof.md) gives an integral linear retraction, a fixed three-form halting test in characteristic zero and a polynomial cut algorithm for unrestricted divisors in positive characteristic. Two balanced forms recover fractional Haemers bounds, preserving finite attainment.
+<!-- proof-discrepancy-thresholds:end -->
