@@ -15752,3 +15752,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- proof-flag-complex-extensions:start -->
 - [A single finite test for persistent realization of diagrams](FlagComplexExtensions/Proof.md) shows that the least incidence cost for one explicit discrete diagram controls all finite flag diagrams with uniform persistence. Up to absolute factors both costs equal one plus the smallest degree of connected graphs faithfully representing the opposite category.
 <!-- proof-flag-complex-extensions:end -->
+
+
+<!-- proof-discrepancy-space-extensions:start -->
+- [Arbitrary involutions and rank strata](DiscrepancySpaceExtensions/Proof.md) realizes every countable diagram of nonempty compact metrizable spaces with involutions in each dimension at least six by two-term vector discrepancy. The lower-rank stratum is exactly the fixed set, and all maps act by reindexing columns. Finite simplicial diagrams have finite realizations.
+<!-- proof-discrepancy-space-extensions:end -->
