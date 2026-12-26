@@ -16092,3 +16092,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- proof-rank-symmetry-extensions:start -->
 - [A metric criterion for realizing topological categories by all homomorphisms](RankSymmetryExtensions/Proof.md) characterizes closed actions on compact zero-dimensional spaces with prescribed embeddings. It realizes the arrow spaces as all nonconstant continuous maps between compact curves, simultaneously on fibres of a single periodic matrix on a line.
 <!-- proof-rank-symmetry-extensions:end -->
+
+
+<!-- errorprofilecorrection-28:start -->
+- [Exact simultaneous correction from local error profiles by a two-variable iteration](ErrorProfileCorrection/Profile65.md). Informal mathematical proofs.
+<!-- errorprofilecorrection-28:end -->
