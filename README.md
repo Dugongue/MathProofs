@@ -16490,3 +16490,8 @@ A compact set of arbitrarily near-full measure simultaneously avoids a class of 
 <!-- conic-dichotomy-104:start -->
 - [Geometric conic dichotomy](GeometricConicDichotomy/README.md). Rational parameter families, a genus-one jump with constant Jacobian, integral double covers, and stable birational classification of locally soluble surface twists. Informal proofs.
 <!-- conic-dichotomy-104:end -->
+
+
+<!-- proof-similarity-scale-fibers:start -->
+- [Rough scale choices and large fibers for a single infinite pattern](SimilarityScaleFibers/Proof.md) excludes Lipschitz selections on positive-measure domains and removes countably many families of finite upper one-dimensional Minkowski content at arbitrarily small cost. For bounded dyadic annulus counts, almost every surviving center still admits infinitely much Hausdorff measure of scales for any prescribed gauge growing relative to length, even after the stated additional deletions. Written proof. Unrestricted avoidance remains open.
+<!-- proof-similarity-scale-fibers:end -->
