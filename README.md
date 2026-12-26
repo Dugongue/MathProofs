@@ -16107,3 +16107,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- proof-rank-dynamics-geometry:start -->
 - [One periodic matrix for every countable diagram](RankDynamicsGeometry/Proof.md) realizes arbitrary countable diagrams of compact metrizable spaces on fibres of one Gram entry, with strict column maps, at the least spatial and vector dimensions two and three. An exact criterion extends this to uncountable arrow sets, including all continuous self-maps of the Cantor set.
 <!-- proof-rank-dynamics-geometry:end -->
+
+
+<!-- wild-bl-79:start -->
+- [Positive characteristic discrepancy rigidity](WildDiscrepancyRigidity/README.md). Semilinear descent on initial symbols proves uniqueness of the ordinary blowup for stable nonlinear Brascamp-Lieb data, including wild ramification. Informal proof.
+<!-- wild-bl-79:end -->
