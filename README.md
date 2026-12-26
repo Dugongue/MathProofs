@@ -14770,6 +14770,7 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
   - The [uniform bound for growing degrees](GenericFormsCritical/Growing.md) allows $c_d=c/(d^3\log(2d))$ for an absolute $c>0$ and includes a further rescaling estimate.
   - [Products of apolar kernels](GenericFormsCritical/Half.md) improve the mixed-degree threshold after $m$ quadrics to any fixed $B<B_0\approx0.30170$, with unrestricted counts.
   - [Critical powers](GenericFormsCritical/CriticalPowers.md) give the full Nicklasson comparison at $2^m$ generators in $m+1$ variables for common resulting degree above the stated cutoff, with base degrees at least $\max(1,\lfloor(m+1)/4\rfloor)$ in characteristic zero or the indicated large characteristics.
+  - [Secant dimensions and decompositions](GenericFormsCritical/SecantFibers.md) classify all expressions of each fixed type for a general sum of two-factor products in the indicated characteristic-zero range.
 <!-- genericformscritical-proof:end -->
 
 
