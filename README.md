@@ -14774,6 +14774,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
   - [Perfect-power counts](GenericFormsCritical/GridPowers.md) give the full powers comparison for $s^m$ generators under explicit thresholds. In characteristic zero, $s^3$ general points of $\mathbf P^3$ with common multiplicity $\mu\ge\max(1,\binom s3)$ have the expected Hilbert function in every degree.
   - [Mixed power decompositions](GenericFormsCritical/MixedPowers.md) recover all base lines from the first tangent space in the stated range.
   - [Homogeneous compositions](GenericFormsCritical/Composition.md) recover the span of inner forms from osculating spaces and classify all decompositions of a general output for the specified families and degree ranges.
+  - [Walsh characters](GenericFormsCritical/Walsh.md) give the full mixed series in characteristic zero after $m$ quadrics in $m+1$ variables for all additional degrees at least $(1/2+\varepsilon)m$ for each fixed $\varepsilon>0$ and sufficiently large $m$.
+  - The [explicit margin](GenericFormsCritical/Moving.md) permits any number of additional forms in degrees at least $m/2+3m^{3/4}/2$ for $m\ge2048$. For the interpolation comparison above, [Evain, Proposition 20 and Theorem 3](https://arxiv.org/abs/math/0407144) already treats eight points in projective three-space and vanishing through $s\mu$ for $s\ge3$.
 <!-- genericformscritical-proof:end -->
 
 
