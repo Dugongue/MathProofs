@@ -2,7 +2,7 @@
 
 **Status:** written proof by hand, not independently audited. Frankl's conjecture in general remains **open**.
 
-**Correction to the first version of this page.** The first version presented Frankl's conjecture at density 1/2 − 1/13 ≈ 0.423 and said that no earlier numerical constant was found. That was wrong. C. D. Long, *Frankl's conjecture at cube density 17/48* (Hexagon 2612.01185, 10 December 2026), had already proved it at density 17/48 ≈ 0.354, and he cites two earlier explicit constants. His threshold is better than any on this page. This version is reorganised around what his theorem does not state, namely strictness, and uses his idea of applying the Ellis–Leader inequality.
+**Correction to the first version of this page.** The first version presented Frankl's conjecture at density 1/2 − 1/13 ≈ 0.423 and said that no earlier numerical constant was found. That was wrong. C. D. Long, *Frankl's conjecture at cube density 17/48* (Hexagon 2612.01185, 10 December 2026), had already proved it at density 17/48 ≈ 0.354, and he cites two earlier explicit constants. Long's threshold is lower than any on this page, and a later preprint of X. Bai claims a lower one still, 83/384 ≈ 0.216 (see below). This version is reorganised around what his theorem does not state, namely strictness, and uses his idea of applying the Ellis–Leader inequality.
 
 ## Results
 
@@ -12,7 +12,7 @@
 | Thm 2 | **Density exactly 1/2.** A union-closed family with 2ⁿ⁻¹ members in which no element lies in more than half is, up to relabelling, {A : 1 ∉ A} or {A : \|A∩{1,2}\| ≠ 1}. | proved, from Kotlov's theorem only |
 | Thm 3 | **Explicit level-2 rounding.** A ±1-valued function whose Fourier weight outside level 2 is small in every coordinate direction is close to a half-integral quadratic form whose values are all congruent mod 2. | proved; not needed for Theorems 1 and 2 |
 
-How this relates to Long's theorem: his covers densities down to 17/48 and gives an element in *at least* half the members. As stated, it does not exclude a tie at densities below 1/2. Theorem 1 excludes ties for densities in [u₀, 1/2), and its proof is shorter because it needs no rounding step. The classification in Theorem 2 was already given in [FranklDenseRegimeExplicit](../FranklDenseRegimeExplicit/README.md) using the exact Kindler–Safra theorem; the proof here does not use that theorem. We have not found Theorem 1's strict form or Theorem 3 in the literature we checked (see the end), but we make no priority claim.
+How this relates to Long's theorem: his covers densities down to 17/48 and gives an element in *at least* half the members. As stated, it does not exclude a tie at densities below 1/2. The same holds for Theorem 1.1 of X. Bai, *The union-closed sets conjecture for dense families* (preprint, 22 December 2026, doi:10.5281/zenodo.25519906), which claims an element in *at least* half the members for every union-closed family with a nonempty member and density at least 83/384. That is the lowest density threshold we found. We have not checked its proof. Theorem 1 here is not implied by either theorem as stated: it excludes ties for densities in [u₀, 1/2). Its proof is shorter than Long's because it needs no rounding step. The classification in Theorem 2 was already given in [FranklDenseRegimeExplicit](../FranklDenseRegimeExplicit/README.md) using the exact Kindler–Safra theorem; the proof here does not use that theorem. We have not found Theorem 1's strict form or Theorem 3 in the literature we checked (see the end), but we make no priority claim.
 
 ## 1. Setting and the identity
 
@@ -95,17 +95,18 @@ For 0 ≤ ε < 1/(2π²) put φ(ε) = −ln(1 − 2π²ε)/(2π²). It is convex
 
 ## Open questions
 
-- Does strictness hold on [17/48, u₀) as well? Long's bound η ≤ 1/8 leaves several pairs (c, d) with g(c) + g(d) = 4 there, for example (11/32, 3/8). Excluding them needs the structure of the extremal sets in the Ellis–Leader inequality, or a further use of union-closedness.
+- Does strictness hold on (1/4, u₀) as well? In this range Bai's theorem, if correct, gives an element in at least half the members but does not exclude ties. The range cannot include density 1/4: for n ≥ 4 the unions of the blocks {1,2}, {3,4}, {5}, …, {n} form a family of density exactly 1/4 in which every element lies in exactly half the members (Bai, Section 11.2, notes such families at every density 2⁻ᵐ). If Frankl's conjecture holds, then by Long's 2612.06645 a tie forces the density to be a power of 1/2, so the answer would be yes. For the part [17/48, u₀), Long's bound η ≤ 1/8 leaves several pairs (c, d) with g(c) + g(d) = 4 there, for example (11/32, 3/8). Excluding them needs the structure of the extremal sets in the Ellis–Leader inequality, or a further use of union-closedness.
 - Below density 1/3 this comparison breaks down for general Boolean functions: g(x) < 2 is possible for x < 1/3. Any extension must use more about union-closed families than the bound α ≤ 1.
 
 ## Literature checked
 
-- arXiv and Hexagon search results for "union-closed", by title and abstract, and Hexagon search results for "Frankl", as of 25 December 2026. Read in full: Long's 2612.01185. Read in part: Karpas, Ellis–Leader, and Long's 2612.06645.
+- arXiv and Hexagon search results for "union-closed", by title and abstract, and Hexagon search results for "Frankl", as of 25 December 2026. Read in full: Long's 2612.01185. Read in part: Karpas, Ellis–Leader, Long's 2612.06645, and Bai's preprint (doi:10.5281/zenodo.25519906; statements, introduction and closing sections, not the main proofs). Bai's preprint did not appear in the Hexagon listing.
 - Long's 2612.06645 shows that Frankl's conjecture implies that every separating union-closed family with largest frequency exactly 1/2 is a power set. Theorem 1 gives the absence of ties unconditionally, but only for densities in [u₀, 1/2).
 
 ## Credits
 
-- C. D. Long, *Frankl's conjecture at cube density 17/48*, Hexagon 2612.01185: the better threshold, the passage to A ∩ (−A) and A ∪ (−A), and the use of the Ellis–Leader inequality with this recursion.
+- C. D. Long, *Frankl's conjecture at cube density 17/48*, Hexagon 2612.01185: a lower threshold than the one here, the passage to A ∩ (−A) and A ∪ (−A), and the use of the Ellis–Leader inequality with this recursion.
+- X. Bai, *The union-closed sets conjecture for dense families*, preprint, 22 December 2026, doi:10.5281/zenodo.25519906: the lowest claimed threshold, 83/384, and the tie examples at densities 2⁻ᵐ.
 - I. Karpas, *Two results on union-closed families*, arXiv:1708.01434: the upper-shadow bound and the Boolean-analysis approach.
 - A. Kotlov, *Bulky subgraphs of the hypercube*, European J. Combin. 21 (2000).
 - D. Ellis and I. Leader, *An isoperimetric inequality for antipodal subsets of the discrete cube*, European J. Combin. 70 (2018).

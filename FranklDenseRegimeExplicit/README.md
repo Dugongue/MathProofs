@@ -143,7 +143,7 @@ Remarks:
 
 **Conjecture 8 (approximate rigidity).** Suppose U is union-closed and Pr_A[1_U(A) ≠ 1_U(Aᶜ)] ≤ η. Then U is within distance Kη of a Boolean subalgebra, for an absolute constant K.
 
-By Theorem 2(4), Conjecture 8 would give Frankl for \|U\| ≥ (1/2 − c)2ⁿ with c = 1/(8K). The only ingredients would be Kotlov's theorem and elementary Fourier analysis, with no Kindler–Safra. Since Theorem 2 needs δ ≤ 1/8, this route would not go beyond the densities claimed by Long (17/48) and Bai (83/384). Its interest is now the rigidity statement itself.
+By Theorem 2(4), Conjecture 8 would give Frankl for \|U\| ≥ (1/2 − c)2ⁿ with c = min(1/8, 1/(8K)). The only ingredients would be Kotlov's theorem and elementary Fourier analysis, with no Kindler–Safra. Since Theorem 2 needs δ ≤ 1/8, this route would not go beyond the densities claimed by Long (17/48) and Bai (83/384). Its interest is now the rigidity statement itself.
 
 A warning for anyone trying to prove it: the natural approach of showing approximate closure under symmetric difference (BLR-style) fails. Sets such as A ∪ Bᶜ are not uniformly distributed for independent uniform A and B, and the asymmetric points may concentrate there. Only constraints along single edges and squares of the cube keep uniform marginals.
 

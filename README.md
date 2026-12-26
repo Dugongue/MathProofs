@@ -14531,7 +14531,7 @@ Frankl's union-closed sets conjecture (open). Proved for families that are dense
 <!-- frankl-dense-regime-numerical-constant:start -->
 ## [FranklDenseRegimeNumericalConstant](FranklDenseRegimeNumericalConstant/README.md)
 
-Frankl's union-closed sets conjecture for dense families (the general conjecture is open). Proved by hand: a union-closed U ⊆ 2^[n] with 0.3857·2^n ≤ |U| < 2^(n-1) has an element in strictly more than half its members. Long's earlier theorem (Hexagon 2612.01185) reaches the lower density 17/48 with "at least half"; the point here is strictness and a shorter proof. Also: the equality cases at density exactly 1/2 without Kindler–Safra, and an explicit level-2 rounding theorem for ±1-valued functions. Status: written proof, not independently audited.
+Frankl's union-closed sets conjecture for dense families (the general conjecture is open). Proved by hand: a union-closed U ⊆ 2^[n] with 0.3857·2^n ≤ |U| < 2^(n-1) has an element in strictly more than half its members. Long's earlier theorem (Hexagon 2612.01185) reaches the lower density 17/48, and a preprint of Bai (doi:10.5281/zenodo.25519906) claims 83/384, both with "at least half"; the point here is strictness, which neither theorem states, and a shorter proof than Long's. Also: the equality cases at density exactly 1/2 without Kindler–Safra, and an explicit level-2 rounding theorem for ±1-valued functions. Status: written proof, not independently audited.
 <!-- frankl-dense-regime-numerical-constant:end -->
 
 
@@ -14619,7 +14619,7 @@ Barrier for the short-chain route in jet-complexity/ai-complexity-notes paper 04
 <!-- frankl-positive-density:start -->
 ## [FranklPositiveDensity](FranklPositiveDensity/README.md)
 
-Frankl's union-closed sets conjecture (open). Proved: the conjecture is equivalent to its restriction to families with at least ε_n·2ⁿ members, for any sequence ε_n → 0, because every counterexample extends to counterexamples of the same positive density on all larger ground sets. It is also equivalent to the statement that, for every s, a union-closed family containing all supersets of some s-point set has an element in at least half its members; this is proved here for s ≤ 3. Status: written hand proofs, not independently audited.
+Frankl's union-closed sets conjecture (open). The conjecture is equivalent to its restriction to families with at least ε_n·2ⁿ members, for any sequence ε_n → 0, because every counterexample extends to counterexamples of the same positive density on all larger ground sets. This reduction, with the same construction, is already in a preprint of Bai (doi:10.5281/zenodo.25519906, Section 11.1). Added here: the conjecture is also equivalent to the statement that, for every s, a union-closed family containing all supersets of some s-point set has an element in at least half its members; this is proved here for s ≤ 3. Status: written hand proofs, not independently audited.
 <!-- frankl-positive-density:end -->
 
 

@@ -4,6 +4,8 @@ Families are finite, on the ground set V with |V| = n, and m = |𝓕|. A family 
 
 ## 1. The dense regime is the whole conjecture
 
+**Credit.** The family 𝓗 in Theorem 1 and its use to reduce the conjecture to families of density at least ε, for each ε > 0 and all n ≥ n₀(ε), are in Section 11.1 of X. Bai, *The union-closed sets conjecture for dense families* (preprint, 22 December 2026, DOI 10.5281/zenodo.25519906). Bai has priority for them. The remarks on supersets of V₀ and on separation, part (3) of Corollary 2 and Corollary 3 are not stated there.
+
 **Theorem 1.** Let 𝓖 be a counterexample on a ground set V₀ of n₀ points, with ∅ ∈ 𝓖 and |𝓖| = M. For every N ≥ 0 and every set W of N new points, the family
 
   𝓗 = {∅} ∪ {S ∪ T : S ∈ 𝓖, S ≠ ∅, T ⊆ W}
@@ -118,7 +120,7 @@ So (7) follows from ψ(b) := (1+2b) log₂(1/b) − 4 + 4b ≥ 0 on (0, 1/4]. No
 
 **The case |A| ≤ 2 directly.** For A = {x}, x lies in at least 2^(n−1) members, and T ↦ T∪x injects the others into them. For A = {x,y}, if x and y are both rare, adding the two inequalities gives 2f_{xy} < 2f_∅ with f_{xy} = 1, which is impossible.
 
-**A shorter route through a recent preprint.** Bai's local theorem says: if a union-closed family contains more than ¼·2^|Y| subsets of Y, one of them nonempty, then some element of Y is abundant. In Step 1 we get f_∅ > 3/4, so the local theorem with Y = W finishes the proof at once. We have not checked that preprint; the proof above does not use it. The constants differ in kind: we need the conclusion only when three quarters of the subsets of W are present, and we use the relations (2) between the fibres.
+**A shorter route through a recent preprint.** Bai's local theorem (Theorem 1.3 of the preprint cited in Section 1) says: if a union-closed family contains more than ¼·2^|Y| subsets of Y, one of them nonempty, then some element of Y is abundant. In Step 1 we get f_∅ > 3/4, so the local theorem with Y = W finishes the proof at once. We have not checked the proof of that theorem; the proof above does not use it. The constants differ in kind: we need the conclusion only when three quarters of the subsets of W are present, and we use the relations (2) between the fibres.
 
 ## 3. Remarks
 
