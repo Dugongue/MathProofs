@@ -14750,3 +14750,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- genericformscritical-proof:start -->
 - [Generic forms in every characteristic](GenericFormsCritical/Proof.md). For $n\ge3$ and $d\ge 4(n-1)^3+\lfloor(n-1)/2\rfloor$, the Fröberg series holds for $r\ge 2^{n-1}$ general degree $d$ forms over infinite fields. See also the [sharp growth test for powers of subspaces](GenericFormsCritical/Powers.md). Written proofs.
 <!-- genericformscritical-proof:end -->
+
+
+<!-- orbit-recovery-27:start -->
+- [Switching, tensor diagrams, recovery and cyclic presentations](OrbitAndRecovery/README.md). Informal proofs on canonical forms, minimization under shared names, and sparse recovery. The notes distinguish direct arguments from consequences of the proposed rank-width hierarchy theorem.
+<!-- orbit-recovery-27:end -->
