@@ -16162,3 +16162,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- discrepancy-rank-81:start -->
 - [Projected discrepancies and the linear rank cone](DiscrepancyRankCone/README.md). Exact representation after subtracting block sizes, converse by two weights, and equivalence of all homogeneous inequalities in characteristic zero. Informal proof.
 <!-- discrepancy-rank-81:end -->
+
+
+<!-- simultaneous-rank-82:start -->
+- [Simultaneous discrepancy approximation](SimultaneousDiscrepancyApproximation/README.md). Convergence of ambient discrepancies forces convergence on every smooth dominant projection in characteristic zero, extending signed rank inequalities to real valuations. Informal proof.
+<!-- simultaneous-rank-82:end -->
