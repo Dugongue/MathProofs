@@ -15992,3 +15992,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- haemers-threshold-three-79:start -->
 - [The fractional Haemers threshold three is not semidecidable](HaemersThresholdThree/README.md). Undirected graphs distinguishing value three from strict excess for projective rank and all fractional Haemers bounds outside characteristic two. No computable positive gap by graph order. Informal proof.
 <!-- haemers-threshold-three-79:end -->
+
+
+<!-- global-projective-tensor-67:start -->
+- [Global tensor rigidity for nearly maximal projective relations](GlobalProjectiveTensor/README.md). Every relation with nonspanning coordinate fibers near density one over the field size lies within linear error of a unique projective twisted multilinear form. Includes a converse by deletion and a stronger face discrepancy bound.
+<!-- global-projective-tensor-67:end -->
