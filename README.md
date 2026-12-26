@@ -15427,3 +15427,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- directional-smith-lifting-52:start -->
 - [Lifting constant directional Smith data to exact formal rank](DirectionalSmithLifting/README.md). Informal proof by compatible polynomial corrections on two charts, covering equal directional orders in arbitrary matrix rank and a bounded-degree section criterion.
 <!-- directional-smith-lifting-52:end -->
+
+
+<!-- proof-degree-realization-extensions:start -->
+- [Prescribed endpoints for partial orders in random circuit degrees](DegreeRealizationExtensions/Proof.md) embeds every nontrivial bounded poset of size at most $\aleph_1$ with both endpoints fixed. All existing nonempty finite joins and meets and all failures of finite meets are preserved. The existential and universal theories with both constants and partial meet predicates admit one finite test in all three models.
+<!-- proof-degree-realization-extensions:end -->
