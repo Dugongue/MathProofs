@@ -14760,3 +14760,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- constrainedfinitedependence-proof:start -->
 - [Finite dependence at prescribed entropy and continuous moments](ConstrainedFiniteDependence/Proof.md). A written proof of the exact closure theorem for finite-extension shifts on countably infinite locally virtually nilpotent groups at relative-interior moment vectors and strictly intermediate entropies.
 <!-- constrainedfinitedependence-proof:end -->
+
+
+<!-- finiterangenets-proof:start -->
+- [Finitely dependent nets](FiniteRangeNets/Proof.md). Written construction of isometry-invariant nets in every finite-dimensional normed space with dependence range bounded by a dimension-dependent multiple of the scale. Consecutive gaps on the line can be confined to any positive open interval.
+<!-- finiterangenets-proof:end -->
