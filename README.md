@@ -14773,7 +14773,7 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 
 
 <!-- narrowgaprange-proof:start -->
-- [Dependence range for prescribed gaps](NarrowGapRange/Proof.md). The optimal dependence range on the line for gaps in $(a,b)$ has order $ab/(b-a)$ with absolute constants. Written proof. The [limiting constant](NarrowGapRange/Phase.md) as $b/a$ decreases to one exists and strictly exceeds one.
+- [Dependence range for prescribed gaps](NarrowGapRange/Proof.md). The optimal dependence range on the line for gaps in $(a,b)$ has order $ab/(b-a)$ with absolute constants. Written proof. The [limiting constant](NarrowGapRange/Phase.md) as $b/a$ decreases to one exists and strictly exceeds one. A [quantitative bound](NarrowGapRange/Quantitative.md) puts that constant strictly above $1.00001$.
 <!-- narrowgaprange-proof:end -->
 
 
