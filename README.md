@@ -15647,3 +15647,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- globalrankidentification-28:start -->
 - [Deterministic rank identification near the exact global corruption threshold](GlobalRankIdentification/RankDecode53.md). Informal mathematical proofs.
 <!-- globalrankidentification-28:end -->
+
+
+<!-- completely-reducible-radical-56:start -->
+- [Completely reducible abelian radicals](CompletelyReducibleRadical/README.md). Polynomial canonical tables and full automorphism groups when the quotient is a product of nonabelian simple groups. Arbitrary prime overlap, nonsplit classes and repeated factors are allowed.
+<!-- completely-reducible-radical-56:end -->
