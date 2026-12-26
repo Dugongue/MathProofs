@@ -15257,3 +15257,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- deterministichiddenspan-28:start -->
 - [Deterministic hidden spanning and principal repair with adversarial exceptional sites](DeterministicHiddenSpan/HiddenSpan39.md). Informal mathematical proofs.
 <!-- deterministichiddenspan-28:end -->
+
+
+<!-- proof-segre-product-geometry:start -->
+- [Simultaneous stabilization of all color selections](SegreProductGeometry/Proof.md) uses contractible attachments of linear total size at fixed rank. Under the stated selection connectivity bounds, one stabilization realizes every homotopy equivalence naturally on all simplicial Segre products, with arbitrary fundamental group.
+<!-- proof-segre-product-geometry:end -->
