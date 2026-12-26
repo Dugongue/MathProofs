@@ -16673,3 +16673,8 @@ A compact set of arbitrarily near-full measure simultaneously avoids a class of 
 <!-- proof-standard-monomial-enumeration:start -->
 - [Polynomial-delay enumeration of least common standard multiples](StandardMonomialEnumeration/Proof.md) answers the bideterminant enumeration question of Grochow and Natarajan for the generic leading algebra. The algorithm handles a whole list of inputs with polynomial space and polynomial delay, even for binary row multiplicities.
 <!-- proof-standard-monomial-enumeration:end -->
+
+
+<!-- proof-eventual-coarse-graining:start -->
+- [All block lengths for exact cellular coarse-graining](EventualCoarseGraining/Proof.md) proves computably enumerable completeness of existence at any length, for supplied finite source alphabets and every fixed permutation target with a fixed point and at least two symbols. With a prescribed unary block length both decision problems are PSPACE-complete for each such target.
+<!-- proof-eventual-coarse-graining:end -->
