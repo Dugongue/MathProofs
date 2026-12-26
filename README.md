@@ -15527,3 +15527,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- critical-smith-direct-sums-56:start -->
 - [Universal direct-sum law at the critical directional degree](CriticalSmithDirectSums/README.md). Informal exact rank formula for all repetitions of every matrix at the first exceptional total Smith order, independent of matrix size or characteristic.
 <!-- critical-smith-direct-sums-56:end -->
+
+
+<!-- rankdistancestability-28:start -->
+- [Linear stability and uniform field gaps for sharp rank distance](RankDistanceStability/LinearStability48.md). Informal mathematical proofs.
+<!-- rankdistancestability-28:end -->
