@@ -15207,3 +15207,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- proof-segre-product-extensions:start -->
 - [Integral normal forms and homotopy classification](SegreProductExtensions/Proof.md) characterizes balanced Buchsbaum complexes by an integral decomposition for local coefficients. For simply connected color selections of rank at least three, flag counts and homotopy type classify all Segre products up to homotopy, naturally in the testing factor.
 <!-- proof-segre-product-extensions:end -->
+
+
+<!-- matrix-space-tree-canonization-42:start -->
+- [Canonical minimum tree realizations via matrix spaces](MatrixSpaceTreeCanonization/README.md). Informal polynomial bit time theorem for finite local rings with square-zero radical, including external p-groups and a reverse reduction from noncommutative rank.
+<!-- matrix-space-tree-canonization-42:end -->
