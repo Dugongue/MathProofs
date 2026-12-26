@@ -16898,3 +16898,8 @@ A compact set of arbitrarily near-full measure simultaneously avoids a class of 
 <!-- zoo-class-124:start -->
 - [Exact values of nonlocal games under local simulations](ExactNonlocalValueRegimes/README.md). Decidable game families separating tensor and commuting gap problems and a classification of finite mind changes. Informal proofs.
 <!-- zoo-class-124:end -->
+
+
+<!-- zoo-class-125:start -->
+- [Two-sided parity counts and exact gaps](TwoSidedParityCounts/README.md). Gap recovery for printable lists and a recursive oracle separating SPP from simultaneous modular and length-scaled tests. Informal proofs.
+<!-- zoo-class-125:end -->
