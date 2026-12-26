@@ -14885,3 +14885,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- corrupt-tensor-sites-30:start -->
 - [Corrupted tensor sites](CorruptedTensorSites/README.md). Deterministic recovery from sparse tuple errors and whole corrupted sites on both sides of a cut, by overlapping restrictions and a finite comparison game. Informal proof.
 <!-- corrupt-tensor-sites-30:end -->
+
+
+<!-- proof-vector-choice-crossings:start -->
+- [Compact spaces as optimal vector colourings](VectorChoiceCrossings/Proof.md) realizes every compact metric space modulo orthogonal transformations at rank $r\ge3$, with a finite matrix for every finite simplicial complex. The same rational alphabet and row and column bounds of 8 and 92 work in all ranks. Rank $r+1$ always attains the lower bound.
+<!-- proof-vector-choice-crossings:end -->
