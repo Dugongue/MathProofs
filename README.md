@@ -15982,3 +15982,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- projective-fiber-discrepancy-66:start -->
 - [Power-law face discrepancy for projective relations](ProjectiveFiberDiscrepancy/README.md). Near-maximal relations with every coordinate fiber nonspanning have exact semilinear lifts of their chosen hyperplanes on most random restrictions, strong face discrepancy bounds and asymptotically independent fixed arrays.
 <!-- projective-fiber-discrepancy-66:end -->
+
+
+<!-- exactasymmetricheight-28:start -->
+- [Simultaneous rectangular correction at the full asymmetric threshold in the height parameter alone](ExactAsymmetricHeight/ExactHeight63.md). Informal mathematical proofs.
+<!-- exactasymmetricheight-28:end -->
