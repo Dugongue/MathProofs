@@ -16112,3 +16112,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- wild-bl-79:start -->
 - [Positive characteristic discrepancy rigidity](WildDiscrepancyRigidity/README.md). Semilinear descent on initial symbols proves uniqueness of the ordinary blowup for stable nonlinear Brascamp-Lieb data, including wild ramification. Informal proof.
 <!-- wild-bl-79:end -->
+
+
+<!-- projective-deletion-hierarchy-70:start -->
+- [Exact deletion distances for projective relations](ProjectiveDeletionHierarchy/README.md). At distance t to the d from completion, the sharp deficit is d times q^(s-2) times t^(d-1) minus t^d throughout a growing range. All equality cases are disjoint box insertions with exact hyperplane intersections.
+<!-- projective-deletion-hierarchy-70:end -->
