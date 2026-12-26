@@ -15442,3 +15442,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- quadraticdeletionlaw-28:start -->
 - [A sharp quadratic deletion law for equivariant principal repair](QuadraticDeletionLaw/DeletionLaw44.md). Informal mathematical proofs.
 <!-- quadraticdeletionlaw-28:end -->
+
+
+<!-- proof-colored-complex-invariants:start -->
+- [All skeleta and finite products in one colored flag complex](ColoredComplexInvariants/Proof.md) sends finite posets to balanced flag complexes preserving finite limits and full color-preserving automorphism groups. Cartesian products become simplicial Segre products. Every selection on $k$ colors maps by natural simple homotopy equivalences to the $(k-1)$-skeleton of the order complex, including on all fixed-point spaces.
+<!-- proof-colored-complex-invariants:end -->
