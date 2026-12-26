@@ -16525,3 +16525,8 @@ A compact set of arbitrarily near-full measure simultaneously avoids a class of 
 <!-- proof-graph-choice-stability:start -->
 - [Uniform finite tests for optimal graph representations, with no computable test size](GraphChoiceStability/Proof.md) proves that approximate orthogonality on a sufficiently large finite restriction forces approximation on prescribed vertices by a global representation at the same multiplicity. One test works at every multiplicity. A fixed rational pin precludes any computable stage bound even for exact rank-one data. Written proof.
 <!-- proof-graph-choice-stability:end -->
+
+
+<!-- proof-discrepancy-cycles:start -->
+- [A sharp degree threshold for discrepancy inequalities on anchored triples](DiscrepancyCycles/Proof.md) gives an exact interval and matrix construction on cactus graphs and polynomial-time validity in characteristic zero. At degree three validity becomes co-r.e. complete even on fixed bipartite graphs of arbitrarily large girth.
+<!-- proof-discrepancy-cycles:end -->
