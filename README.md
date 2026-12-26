@@ -16465,3 +16465,8 @@ A compact set of arbitrarily near-full measure simultaneously avoids a class of 
 <!-- proof-similarity-scale-sums:start -->
 - [Additive independence across centers of similar copies](SimilarityScaleSums/Proof.md) proves near-maximal sumset growth for scale selections across separated centers. For the doubly exponential sequence, almost every surviving center still has infinite Hausdorff measure of scales for every positive logarithmic correction to length. Includes translate bounds for dependent symbolic slopes. Written proof. The unrestricted similarity problem remains open.
 <!-- proof-similarity-scale-sums:end -->
+
+
+<!-- proof-slope-geometry:start -->
+- [Infinite adaptive sections of sets of slopes](SlopeGeometry/Proof.md) proves that a common slope solves countably many nonlinear section constraints almost surely from some step onward under sparse energy bounds. The sets may depend on previous observations and on the slope. This yields a sufficient condition for removing all affine copies of an infinite pattern.
+<!-- proof-slope-geometry:end -->
