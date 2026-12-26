@@ -16808,3 +16808,8 @@ A compact set of arbitrarily near-full measure simultaneously avoids a class of 
 <!-- helper-support-115:start -->
 - [Support rank and entanglement budgets](HelperSupportRank/README.md). Exact noiseless network regions with quantum assistance at one encoder and exponential support rank for a rare flag over every field. Informal proof.
 <!-- helper-support-115:end -->
+
+
+<!-- prime-broadcast-114:start -->
+- [Many-prime broadcast separation](ManyPrimeBroadcast/README.md). Vertex-transitive interference graphs and one receiver per message give the optimal separation exponent against unrelated nonabelian coset pieces. Informal proof.
+<!-- prime-broadcast-114:end -->
