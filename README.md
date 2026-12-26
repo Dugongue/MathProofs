@@ -16242,3 +16242,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- covered-fiber-87:start -->
 - [Sharp entropy for covered fiber gains](CoveredFiberEntropy/README.md). Different fractional covers for each increasing event suffice without common menu weights. Includes population-monotonic exact log fiber sizes and a quantitative deficit. Informal proof.
 <!-- covered-fiber-87:end -->
+
+
+<!-- amplify-88:start -->
+- [Sharp union entropy through cap 1/128](SharpUnionAmplification/README.md). Dimension-independent amplification, stability and equality for arbitrary union-closed families in this interval. Informal proof.
+<!-- amplify-88:end -->
