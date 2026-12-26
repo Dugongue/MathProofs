@@ -16355,3 +16355,8 @@ A compact set of arbitrarily near-full measure simultaneously avoids a class of 
 <!-- analytic-windows-94:start -->
 - [Analytic avoidance on logarithmic windows](AnalyticSimilarityWindows/README.md). Two sequences for noncritical analytic images and a third arbitrary null sequence for all nonconstant analytic images, under asymmetric log-gap hypotheses. Informal proof.
 <!-- analytic-windows-94:end -->
+
+
+<!-- proof-similarity-estimates:start -->
+- [Independent compact choices in rows of the Erdős similarity problem](SimilarityEstimates/Proof.md) constructs a perfect alphabet of packing dimension one and a compact set of arbitrarily near-unit length avoiding arrays with an independent letter at every entry and polynomial phases varying by column. No positive-length alphabet can have this property.
+<!-- proof-similarity-estimates:end -->
