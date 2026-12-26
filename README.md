@@ -16530,3 +16530,8 @@ A compact set of arbitrarily near-full measure simultaneously avoids a class of 
 <!-- proof-discrepancy-cycles:start -->
 - [A sharp degree threshold for discrepancy inequalities on anchored triples](DiscrepancyCycles/Proof.md) gives an exact interval and matrix construction on cactus graphs and polynomial-time validity in characteristic zero. At degree three validity becomes co-r.e. complete even on fixed bipartite graphs of arbitrarily large girth.
 <!-- proof-discrepancy-cycles:end -->
+
+
+<!-- proof-undirected-sum-capacity:start -->
+- [Undecidable sum capacity with three unknown neighbors and prescribed odd girth](UndirectedSumCapacity/Proof.md) proves that equality with a supplied cycle bound is not semidecidable for unweighted vector-linear index coding over each field of characteristic different from two and for projective packing. Even with the optimum supplied, finite attainment is undecidable. The symmetric broadcast rate is known and attained throughout.
+<!-- proof-undirected-sum-capacity:end -->
