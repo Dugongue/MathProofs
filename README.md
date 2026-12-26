@@ -16798,3 +16798,8 @@ A compact set of arbitrarily near-full measure simultaneously avoids a class of 
 <!-- moving-division-113:start -->
 - [Uniform division intersections](UniformDivisionIntersections/README.md). A moving subgroup and a moving family in nonsplit vector extensions of simple abelian varieties, up to the dimension threshold. Informal proof.
 <!-- moving-division-113:end -->
+
+
+<!-- proof-sparse-splitting-tests:start -->
+- [Prescribing joint answers to two polynomial cardinality questions](SparseSplittingTests/Proof.md) realizes any computable two-sided schedule of the three possible relativized answer pairs to Grochow 4.9 and 4.38 by iterating one fixed computable permutation on a recursive oracle. The construction works in every Turing degree for schedules computable in that degree.
+<!-- proof-sparse-splitting-tests:end -->
