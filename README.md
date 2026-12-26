@@ -16648,3 +16648,8 @@ A compact set of arbitrarily near-full measure simultaneously avoids a class of 
 <!-- proof-logical-questions:start -->
 - [NEXP-completeness of exact cellular coarse-graining with a fixed eight-state target](LogicalQuestions/Proof.md) proves completeness for both nonconstant and onto block maps with a supplied finite source alphabet and unary block size. The source and target are one-dimensional nearest-neighbour automata.
 <!-- proof-logical-questions:end -->
+
+
+<!-- proof-algebraic-complexity-questions:start -->
+- [A single bideterminant straightening coefficient is GapP-complete](AlgebraicComplexityQuestions/Proof.md) answers the hardness question of Grochow and Natarajan. The exact count, support and sign classifications already hold for maximal minors of a three-row matrix.
+<!-- proof-algebraic-complexity-questions:end -->
