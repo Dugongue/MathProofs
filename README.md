@@ -16618,3 +16618,8 @@ A compact set of arbitrarily near-full measure simultaneously avoids a class of 
 <!-- proof-transcendental-graph-ranks:start -->
 - [Algebraically independent projective ranks and fractional Haemers bounds](TranscendentalGraphRanks/Proof.md) proves infinite transcendence degree for each of these graph parameters and for projective packing. The same graph family realizes the projective ranks as fractional Haemers bounds on complements over every field of characteristic different from two.
 <!-- proof-transcendental-graph-ranks:end -->
+
+
+<!-- proof-quantum-colour-dimensions:start -->
+- [Divisibility is the universal comparison law for rank-indexed quantum chromatic numbers](QuantumColourDimensions/Proof.md) proves that $\chi_q^{(s)}\le \chi_q^{(r)}$ holds on every graph exactly when $r$ divides $s$. It classifies the dimension sets of synchronous projection games and realizes them as both dimensions and uniform ranks of quantum three-colourings on graphs of bounded degree and pathwidth.
+<!-- proof-quantum-colour-dimensions:end -->
