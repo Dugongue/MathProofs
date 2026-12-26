@@ -15517,3 +15517,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- mixed-characteristic-tables-51:start -->
 - [Canonical finite rings via reduction modulo a prime](MixedCharacteristicTables/README.md). Arbitrary additive invariant factors and unbounded exponent index. Polynomial unmarked classification under bounded residue degree, quiver degree and filtered arrow width on the reduction.
 <!-- mixed-characteristic-tables-51:end -->
+
+
+<!-- positive-recovery-48:start -->
+- [Positivity and symmetry in Gram recovery](PositiveRecoveryFrontier/README.md). Sharp loss under simultaneous degree costs even at unlimited positive semidefinite output rank. Rational unit-diagonal lower examples. Informal proof.
+<!-- positive-recovery-48:end -->
