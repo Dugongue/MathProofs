@@ -15722,3 +15722,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- proof-circuit-degree-cuts:start -->
 - [A compact universal lattice for countable unions of closed comparisons](CircuitDegreeCuts/Proof.md) realizes all compatible $F_\sigma$ comparisons between finite meets and joins on compact zero-dimensional spaces in a single compact family of languages. Meets are greatest lower bounds in three ambient degree orders simultaneously. The family also represents every $K_\sigma$ quasi-order by Borel reduction.
 <!-- proof-circuit-degree-cuts:end -->
+
+
+<!-- two-by-two-attainment-universality-66:start -->
+- [Every additive submonoid as the attainment set of a two-by-two matrix](TwoByTwoAttainmentUniversality/README.md). Informal uniform integral construction over commutative local algebras with radical cube zero. Every positive-member submonoid occurs over every field, at asymptotic inner rank one.
+<!-- two-by-two-attainment-universality-66:end -->
