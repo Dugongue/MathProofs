@@ -15100,3 +15100,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- reading-factors:start -->
 - [Prescribing the Pinsker factor](ReadingFactors/Pinsker.md) and [a rank transition in relative powers](ReadingFactors/Powers.md). Written proofs realize ergodic zero-entropy systems with an infinite odometer factor as the entire Pinsker factor behind independent readings, and compute the extra zero-entropy information when copies share a linear reading.
 <!-- reading-factors:end -->
+
+
+<!-- mixedcorruptionthreshold-28:start -->
+- [Exact mixed threshold for sparse block errors and whole-site corruption](MixedCorruptionThreshold/MixedThreshold35.md). Informal mathematical proofs.
+<!-- mixedcorruptionthreshold-28:end -->
