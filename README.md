@@ -16435,3 +16435,8 @@ A compact set of arbitrarily near-full measure simultaneously avoids a class of 
 <!-- proof-affine-windows:start -->
 - [Affine avoidance from sparse incidence graphs with few column ratios](AffineWindows/Proof.md) excludes every nonzero dilation for incomplete sum arrays in reverse-ordered groups of scales. Geometric columns allow arbitrarily slowly growing minimum row degree, even with girth tending to infinity. The examples have no approximate three-by-three sum grid.
 <!-- proof-affine-windows:end -->
+
+
+<!-- proof-affine-directions:start -->
+- [Synchronized gaps in the parameters of polynomial copies](AffineDirections/Proof.md) gives empty annuli around selected surviving polynomials against all competitors when the pattern has at least one more accumulation point than the degree bound. The selection has full Hausdorff dimension under countably many bi-Lipschitz preimages. Examples retain a full-dimensional family of actual copies.
+<!-- proof-affine-directions:end -->
