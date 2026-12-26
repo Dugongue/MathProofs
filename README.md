@@ -16318,3 +16318,8 @@ Sufficient conditions for Frankl’s conjecture from log-submodular trace counts
 <!-- mixed-similarity-90:start -->
 - [Polynomial images of sums of d + 1 infinite sets](MixedSimilarity/README.md). Simultaneous compact and periodic avoidance, independent bi-Lipschitz changes and an analytic extension by Taylor supports. Informal proofs.
 <!-- mixed-similarity-90:end -->
+
+
+<!-- symbolic-similarity-91:start -->
+- [Simultaneous similarity avoidance from word complexity](SymbolicSimilarity/README.md). One large compact set excludes schedules with varying log gaps, unrelated dictionaries and prescribed vanishing errors, with simultaneous missing blocks. Informal proof.
+<!-- symbolic-similarity-91:end -->
