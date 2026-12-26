@@ -16345,3 +16345,8 @@ A compact set of arbitrarily near-full measure simultaneously avoids a class of 
 <!-- sparse-mixed-93:start -->
 - [Sparse mixed interactions](SparseMixedSimilarity/README.md). Exact projection threshold for phase forcing, polynomial row dependence and quadratic avoidance on independently relabeled incidence graphs without rectangles. Informal proofs.
 <!-- sparse-mixed-93:end -->
+
+
+<!-- proof-similarity-dynamics:start -->
+- [Translate covering numbers for slopes from positive-entropy processes](SimilarityDynamics/Proof.md) gives a lower bound of order log N divided by the triple logarithm for all large prefixes of arbitrary distinct real sequences, allowing arbitrary fixed offsets. A single large compact set works almost surely for all eligible symbolic slope laws and their translates. Written proof.
+<!-- proof-similarity-dynamics:end -->
