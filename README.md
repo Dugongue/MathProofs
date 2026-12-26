@@ -16227,3 +16227,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- proof-hyperfinite-unions:start -->
 - [Boundary distances and the union problem for hyperfinite equivalence relations](HyperfiniteUnions/Proof.md) proves hyperfiniteness when capped boundary distances miss interval residues at the stated scales, including a pointwise missing binary word criterion. It reduces the general question to a single marking problem on an invariant set in a compact space.
 <!-- proof-hyperfinite-unions:end -->
+
+
+<!-- uniform-union-85:start -->
+- [Uniform sharp union entropy interval](UniformUnionEntropy/README.md). A two-path coupling plus independent copies gives the sharp entropy bound and equality classification up to 2^(-20) at every family size. Larger caps and general Frankl remain open. Informal proof.
+<!-- uniform-union-85:end -->
