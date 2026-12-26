@@ -15877,3 +15877,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- index-coding-optimal-lengths-73:start -->
 - [Vector linear index coding at rate three with arbitrary optimal block lengths](IndexCodingOptimalLengths/README.md). Digraphs realizing every additive attainment set simultaneously over all fields, with one extra symbol sufficient at every other length. Informal proof.
 <!-- index-coding-optimal-lengths-73:end -->
+
+
+<!-- multiplier-complex-67:start -->
+- [Projection complexes of multiplier schemes](MultiplierIdealComplex/README.md). A universal Groebner basis, radicality, multigraded Hilbert function and a dimension-only jump bound below the anticanonical bound. Informal proofs.
+<!-- multiplier-complex-67:end -->
