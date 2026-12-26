@@ -14708,3 +14708,8 @@ Frankl's union-closed sets conjecture (open). Proved: a union-closed family of m
 ### [JetComplexity_ChenInterfaceAudit_20261225](JetComplexity_ChenInterfaceAudit_20261225/README.md)
 Paper 4 of jet-complexity/ai-complexity-notes, continued. (1) Site-by-site audit: Paper 4 uses the Chen interface only through polynomial-time evaluability and nonuniform O(log s)-depth circuits, so the classical projection-encoder chain replaces Chen (2025) with no uniformity caveat. (2) Conditional: a PSPACE language average-case hard against depth lambda*log m at every length gives NTIME[2^{N^{R/Psi}}] hardness min(lambda,R)*log N via Paper 4's template; the literal diagonal J_b is not needed, but alignment with the good parameters is; at the largest rate padding already gives this deterministically. (3) Bootstrapping Paper 4 on its own single-valued output contracts the proven ratio H to O(sqrt H). Informal, unaudited.
 <!-- JetComplexity_ChenInterfaceAudit_20261225:end -->
+
+
+<!-- jetcomplexity-dual14barrier-20261225:start -->
+- [JetComplexity_Dual14Barrier_20261225](JetComplexity_Dual14Barrier_20261225/): partial notes on whether Paper 3's rule LP reaches θ = 1/2 exactly. Spectral functionals give only θ ≤ 1, and the supply bound leaves a ln ln N slack. Main question open. Authored by AI; not verified by humans.
+<!-- jetcomplexity-dual14barrier-20261225:end -->
