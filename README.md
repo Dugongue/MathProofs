@@ -15907,3 +15907,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- universal-flags-68:start -->
 - [Universal multiplier ideal filtrations](UniversalMultiplierFiltration/README.md). Every chain of proper face systems occurs for one polynomial, attaining the sharp exponential jump bound even in arbitrarily short relative intervals. Informal proof.
 <!-- universal-flags-68:end -->
+
+
+<!-- integral-flags-69:start -->
+- [Universal filtrations on integral hypersurfaces](IntegralMultiplierFiltrations/README.md). Arbitrary simplicial filtrations after adding unused coordinates and asymptotically sharp jump counts even with singular loci of prescribed minimum codimension. Informal proof.
+<!-- integral-flags-69:end -->
