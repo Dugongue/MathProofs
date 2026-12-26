@@ -14674,3 +14674,10 @@ Lower bounds for NEXP against monoid programs, conditional on the stated wide-ga
 ### [JetComplexity_InputHeadExactStateBounds_20261225](JetComplexity_InputHeadExactStateBounds_20261225/README.md)
 Closes, up to a constant factor in states, the log log n gap left in JetComplexity_InputHeadMachinesAndUnification_20261225. Every nondeterministic position-aware read-only input-head machine computing inner product IP_n (or its complement) needs at least (n−1)/2 states, with no time bound, while 4n states suffice deterministically. Unconditional; a transfer of Kapoutsis's crossing-set (frontier) argument and the Klauck–Podder garden-hose bounds. It also covers one-sided randomized machines with online coins, and hybrids with state-addressed random-access reads, for which (n−1)/3 states are needed and correlation is 2^{-Ω(n)}. Informal, unaudited.
 <!-- jetcomplexity-inputhead-exact-20261225:end -->
+
+
+<!-- frankl-biased-weights:start -->
+### [Frankl's conjecture under biased weights](FranklBiasedWeights/README.md)
+
+[Mathematical proof](FranklBiasedWeights/Proof.md) · Frankl's union-closed sets conjecture is open. Give a member A the weight θ^|A| with θ = p/(1−p), p ≥ 1/2, and ask for an element of weighted frequency at least p. For p = 1/2 this is Frankl's conjecture, and for p = 1−2^(−t) it is the case of families whose elements come in interchangeable blocks of t. Proved: Bai's edge-boundary criterion holds for all p ≥ 1/2; a member of size s forces such an element inside it exactly when s·p^(s−1) ≥ 1; a local density threshold g(p) suffices, and it is asymptotically best possible, of order (1−p)/ln(1/(1−p)) as p → 1; every nonempty member has an element of weighted frequency at least 1−e(1−p)/p. Hand proofs, not independently audited.
+<!-- frankl-biased-weights:end -->
