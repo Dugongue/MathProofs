@@ -14688,3 +14688,10 @@ Closes, up to a constant factor in states, the log log n gap left in JetComplexi
 
 Works on the dual LP behind inner exponent 1/2 in jet-complexity/ai-complexity-notes paper 03, and on its table-summation exponent. Every dual solution has slope a(N) >= (1/4)ln N - O(1), which shortens the end of Lemma 3.2 and confines any eta=1/4 certificate to a ln ln N window. Dual solutions are the same thing as pseudo-characters of the rule list. Uznanski's angular constraint gives exactly his curve 1+k+1/(4k), so it can never pass 1/2. The table exponent is log2(2(1+2/alpha*)), and the recursion has a floor at log2 6. Status: eta=1/4 open; informal, not independently audited.
 <!-- jetcx-rect-dual-table:end -->
+
+
+<!-- frankl-local-configuration-dichotomy:start -->
+## [FranklLocalConfigurationDichotomy](FranklLocalConfigurationDichotomy/README.md)
+
+Frankl's union-closed sets conjecture (open). Proved: a finite configuration of sets either is Frankl-complete (it forces an abundant element among its own points), or the conjecture for families containing it is equivalent to the full conjecture. So assuming a member with three elements does not make the conjecture easier. The conjecture holds for fractional transversal number at most 2, and its case of fractional transversal number at most t is the full conjecture for every t > 2. Also a hand-made referee report on FranklThreePointTransversals, FranklSparseSeparatingFamilies and FranklPositiveDensity: all correct, with one priority correction. Status: written hand proofs; the new results are not independently audited.
+<!-- frankl-local-configuration-dichotomy:end -->
