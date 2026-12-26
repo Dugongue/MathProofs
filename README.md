@@ -15005,3 +15005,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- fixed-block-interpolation:start -->
 - [Common recovery for symmetric slices](FixedBlockInterpolation/Slices.md) and [fixed-block polynomial interpolation](FixedBlockInterpolation/Interpolation.md). Informal proofs give a common exceptional set for unrelated slice errors, an exact minimum rank for interpolation, a local-global principle over number fields and a degree bound for prescribed jets.
 <!-- fixed-block-interpolation:end -->
+
+
+<!-- intrinsic-sparse-34:start -->
+- [Intrinsic sparse recovery](IntrinsicSparseRecovery/README.md). Permutation-equivariant principal recovery over arbitrary fields with a polynomial operation bound and a large parameter-dependent deletion cost. Informal proof.
+<!-- intrinsic-sparse-34:end -->
