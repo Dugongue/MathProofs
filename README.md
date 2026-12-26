@@ -15020,3 +15020,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- proof-graph-alignment-geometry:start -->
 [The geometry of simultaneous graph alignment](GraphAlignmentGeometry/Proof.md) identifies the smallest achievable budget region for each rational pairwise edit metric by tree distances. Strongly regular Cayley graphs attain the extremum. The sharp worst simultaneous distortion for m graphs is m − 1 deterministically and of order log m in expectation. A cut and gluing criterion describes finite rational Pareto frontiers after arbitrarily small positive offsets.
 <!-- proof-graph-alignment-geometry:end -->
+
+
+<!-- sharpblockspread-28:start -->
+- [Sharp recovery thresholds for bilinear arrays with overlapping local supports](SharpBlockSpread/LocalThreshold33.md). Informal mathematical proofs.
+<!-- sharpblockspread-28:end -->
