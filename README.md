@@ -16022,3 +16022,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- proof-rank-diagrams:start -->
 - [Prescribing the action of every homeomorphism across Gram ranks](RankDiagrams/Proof.md) realizes compatible compact actions and restriction maps of closed permutation groups on a countable poset with finite principal lower sets. The full homeomorphism groups act as prescribed. The construction preserves Čech cohomology, including products, from degree two on.
 <!-- proof-rank-diagrams:end -->
+
+
+<!-- proof-rank-symmetry:start -->
+- [All nonconstant maps between compact curves at consecutive Gram ranks](RankSymmetry/Proof.md) realizes countable categories as all nonconstant continuous maps between one-dimensional continua of minimizers. Left cancellation is exactly the condition for prescribed inclusions. The construction detects monomorphisms and split epimorphisms and gives discrete map spaces.
+<!-- proof-rank-symmetry:end -->
