@@ -121,6 +121,8 @@ For the prescribed family write $\{X:J\in\mathcal H_X\}=\bigcup_u\bigcap_v O_{Ju
 
 ## 3. A single sequence
 
+We use the binary digit construction of the Rado simplicial complex of [Farber, Mead and Strauss, Definition 13 and Proposition 14](https://arxiv.org/pdf/1912.02515#page=6), with binary masks in place of their products of primes.
+
 Construct a computable hereditary family $\mathcal R$ on $\mathbb N$ as follows. For finite $S$ let $c(S)=\sum_{i\in S}2^i$. A finite $F$ belongs to $\mathcal R$ just when for every $m\in F$ and every nonempty $S\subseteq F\cap[0,m)$ the bit of $m$ at position $c(S)$ is one, counting from zero. The empty set and all singletons pass.
 
 Given any hereditary family $\mathcal H$ containing the empty set and all singletons, choose indices $i_0<i_1<\cdots$ recursively. When choosing $m=i_k$, prescribe for every nonempty $T\subseteq[0,k)$ the bit of $m$ at position $c(\{i_j:j\in T\})$ to be one exactly when $T\cup\{k\}\in\mathcal H$. There is no conflict, and an extra higher bit ensures strict increase. Heredity gives
@@ -132,6 +134,8 @@ Indeed the bit for the full predecessor set tests the new face whenever that set
 Use the array construction with $Z((J,u),t)$ equal to the indicator of $J\in\mathcal R$ for every $u,t$, giving $\mathbf D$. Computing this indicator on all queried masks fits the time bound. The mask is at most $n+1$ for the queries at length $n$, so one can scan its submasks and cap bit positions above the bit length of the tested vertex. All singleton joins split unconditionally. On failure of $\Gamma$, (3) gives exactly $\mathcal R$. Reindexing a finite tagged join by an injection preserves $L$ by reductions both ways. Thus the preceding choice of subsequence works, and taking a subsequence preserves (1).
 
 ## 4. Comparison and choice
+
+For full membership tables the restriction to subsequences of $\mathbf D$ is Borel. Each finite initial segment must match some finite increasing list of columns, a countable union of closed conditions. These tests suffice because taking each successive match at its earliest possible index leaves at least as much room as any other matching of that prefix.
 
 The comparison in Theorem 2 is a quasi-order by composition. It is analytic since the tests on finite joins are Borel and surjectivity is Borel in a function name. For hardness consider countably infinite pointed reflexive graphs, with point at vertex zero adjacent to every vertex. By [Gao, Li, Nies and Paolini, Definitions 2.3–2.5 and Proposition 3.4](https://arxiv.org/pdf/2511.06517#page=2), the relation of receiving an onto homomorphism preserving the point is a complete analytic quasi-order. The countably infinite case suffices by their construction on infinite graphs.
 
