@@ -14783,7 +14783,7 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 
 
 <!-- markovperiodiclines-proof:start -->
-- [Finite dependence forces periodic lines](MarkovPeriodicLines/Lines.md). The support of a stationary finitely dependent finite-range Markov field on a finite alphabet on $\mathbb Z^d$ contains a point fixed by each prescribed nonzero shift, separately. This rules out proper colorings. A [reflection theorem](MarkovPeriodicLines/Reflection.md) gives independent layers under symmetric boundary hypotheses. Written proofs.
+- [Finite dependence forces periodic lines](MarkovPeriodicLines/Lines.md). The support of a stationary finitely dependent finite-range Markov field on a finite alphabet on $\mathbb Z^d$ contains a point fixed by each prescribed nonzero shift, separately. This rules out proper colorings. A [reflection theorem](MarkovPeriodicLines/Reflection.md) gives independent layers under symmetric boundary hypotheses. Written proofs. In two dimensions [doubly periodic points are dense](MarkovPeriodicLines/Periodic.md), also after finite-window observations.
 <!-- markovperiodiclines-proof:end -->
 
 
