@@ -16693,3 +16693,8 @@ A compact set of arbitrarily near-full measure simultaneously avoids a class of 
 <!-- proof-standard-monomial-questions:start -->
 - [Finite affine weight tests for pseudo-ASL term orders](StandardMonomialQuestions/Proof.md) gives a finite branching description of every order, including in the presence of zero divisors. For monomial algebras over fields the compatibility conditions reduce to finitely many integer feasibility systems given finite product data.
 <!-- proof-standard-monomial-questions:end -->
+
+
+<!-- proof-discrete-systems-questions:start -->
+- [Unary targets for exact cellular coarse-graining](DiscreteSystemsQuestions/Proof.md) proves PSPACE membership at prescribed unary length for every fixed unary target. With at least two periodic letters, the onto problem is PSPACE-complete at prescribed length and computably enumerable complete over all lengths. Both classifications also hold for nonconstant maps to fixed-point-free targets.
+<!-- proof-discrete-systems-questions:end -->
