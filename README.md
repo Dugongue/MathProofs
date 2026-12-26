@@ -15857,3 +15857,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- fractional-rank-three-spectra-72:start -->
 - [Fractional minimal rank three with arbitrary attainment sets](FractionalRankThreeSpectra/README.md). Uniform partial zero-one matrices realizing every additive attainment set with one unit of excess rank and an undecidability theorem. Informal proofs.
 <!-- fractional-rank-three-spectra-72:end -->
+
+
+<!-- proof-flag-complex-bounds:start -->
+- [Sharp size and degree for graph actions](FlagComplexBounds/Proof.md) determines the exact joint frontier for a class of faithful right actions on connected graphs. For all transformations on $n\ge3$ letters, lowering degree below $2^n-1$ costs at least $2^{n-1}-1$ additional vertices. This cost suffices to attain degree $2^{n-1}$, with precisely six optimal actions up to equivariant graph isomorphism at that pair.
+<!-- proof-flag-complex-bounds:end -->
