@@ -16323,3 +16323,10 @@ Sufficient conditions for Frankl’s conjecture from log-submodular trace counts
 <!-- symbolic-similarity-91:start -->
 - [Simultaneous similarity avoidance from word complexity](SymbolicSimilarity/README.md). One large compact set excludes schedules with varying log gaps, unrelated dictionaries and prescribed vanishing errors, with simultaneous missing blocks. Informal proof.
 <!-- symbolic-similarity-91:end -->
+
+
+<!-- erdos-similarity-windows:start -->
+### [Polynomially sheared arrays in the Erdős similarity problem](ErdosSimilarityWindows/README.md)
+
+A compact set of arbitrarily near-full measure simultaneously avoids a class of arrays with column-dependent polynomial shears. Includes a sparse example without approximate three-by-three additive grids. Informal proof for a restricted class.
+<!-- erdos-similarity-windows:end -->
