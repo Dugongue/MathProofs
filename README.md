@@ -16425,3 +16425,8 @@ A compact set of arbitrarily near-full measure simultaneously avoids a class of 
 <!-- proof-affine-returns:start -->
 - [Frequent misses of nonlinear images outside small sets of translating centers](AffineReturns/Proof.md) gives sharp sublinear counts of missed rows on common windows for arbitrary lacunary sequences, including vector-valued analytic germs of mixed orders. The exceptional centers have Hausdorff dimension zero. Growing menus admit a logarithmic covering bound for eventual failure. Written proof.
 <!-- proof-affine-returns:end -->
+
+
+<!-- proof-affine-sections:start -->
+- [Simultaneous exceptional-slope estimates for nonstationary random series](AffineSections/Proof.md) makes the exceptional slopes of an arbitrary infinite pattern null for all nontrivial self-similar laws at once, with quantitative results for changing systems and nonlinear images.
+<!-- proof-affine-sections:end -->
