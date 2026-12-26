@@ -16848,3 +16848,8 @@ A compact set of arbitrarily near-full measure simultaneously avoids a class of 
 <!-- proof-hard-balanced-joins:start -->
 - [Splitting on Boolean combinations of languages with large circuits and exact joint counts](HardBalancedJoins/Proof.md) gives a fixed symmetric exponential-time array with uniform joint counts and almost-everywhere circuit size $\Omega(2^n/n)$ for every fixed nonconstant finite Boolean combination. If Grochow’s Conjecture 4.9 fails, arbitrarily sparse row transpositions realize every hereditary arithmetical $\Sigma^0_3$ splitting pattern containing the empty set, simultaneously on the essential supports of all finite lists of Boolean functions.
 <!-- proof-hard-balanced-joins:end -->
+
+
+<!-- proof-infinite-splitting-choice:start -->
+- [Simultaneous splitting of polynomial-time cardinalities and infinite choice](InfiniteSplittingChoice/Proof.md) proves that failure of Grochow’s Conjecture 4.9 would allow every hereditary $\boldsymbol\Sigma^0_3$ pattern of finite joins to occur continuously with one word per length. On subsequences of one fixed sequence, the surjection order would be complete analytic and choosing an infinite subfamily with every finite join splitting would have the strong Weihrauch degree of closed choice on Baire space.
+<!-- proof-infinite-splitting-choice:end -->
