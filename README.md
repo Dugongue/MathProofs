@@ -16007,3 +16007,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- proof-rank-universality:start -->
 - [Three is the least universal dimension for two-term Gram minima](RankUniversality/Proof.md) realizes every compact metrizable space and countable diagram in dimension three, with normalized nonnegative rational columns of support at most seven. Finite simplicial diagrams admit finite matrices. The connected planar spaces reduce up to homotopy to products of circles or their inversion quotients.
 <!-- proof-rank-universality:end -->
+
+
+<!-- every-rational-haemers-threshold-80:start -->
+- [Nonsemidecidable fractional Haemers thresholds at every rational value above two](EveryRationalHaemersThreshold/README.md). Quantitative uniform transfer of excesses, with a strict gap uniform over fields of characteristic different from two and no computable gap by graph order. Informal proof.
+<!-- every-rational-haemers-threshold-80:end -->
