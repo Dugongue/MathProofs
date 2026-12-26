@@ -16643,3 +16643,8 @@ A compact set of arbitrarily near-full measure simultaneously avoids a class of 
 <!-- proof-clause-graph-ranks:start -->
 - [Recovering parity equations from quantum three-colourings of clause graphs](ClauseGraphRanks/Proof.md) identifies model dimensions, colouring dimensions and uniform ranks for the six-vertex clause construction on ternary parity systems. The explicit 165-vertex expansion of the magic square has exactly the positive multiples of four as ranks.
 <!-- proof-clause-graph-ranks:end -->
+
+
+<!-- proof-logical-questions:start -->
+- [NEXP-completeness of exact cellular coarse-graining with a fixed eight-state target](LogicalQuestions/Proof.md) proves completeness for both nonconstant and onto block maps with a supplied finite source alphabet and unary block size. The source and target are one-dimensional nearest-neighbour automata.
+<!-- proof-logical-questions:end -->
