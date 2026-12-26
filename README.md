@@ -14925,3 +14925,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- field-independent-recovery-31:start -->
 - [Deterministic recovery over arbitrary fields](FieldIndependentRecovery/README.md). Simultaneous low-rank recovery in fixed-parameter time under sparse errors and corrupted sites, using a coarse repair and a small sample of hybrid rows. Informal proof in the field-operation model.
 <!-- field-independent-recovery-31:end -->
+
+
+<!-- unordered-supports-32:start -->
+- [Unordered tensor systems with small local relations](UnorderedTensorSupports/README.md). Arguments for unbounded color classes using intrinsic pieces of the leaf kernels, with a treewidth theorem and a conditional rank-width theorem for tensor systems and finite algebras.
+<!-- unordered-supports-32:end -->
