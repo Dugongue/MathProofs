@@ -16370,3 +16370,8 @@ A compact set of arbitrarily near-full measure simultaneously avoids a class of 
 <!-- product-process-96:start -->
 - [Products of positive-entropy slopes](ProductProcessSimilarity/README.md). One compact set for all finite lists of independent qualifying sources, allowing arbitrary measurable lower interactions varying at every index. Informal proof.
 <!-- product-process-96:end -->
+
+
+<!-- proof-similarity-avoidance:start -->
+- [Many missed rows for independently rearranged copies](SimilarityAvoidance/Proof.md) gives near-logarithmic translate bounds with arbitrary offsets, row choices, and simultaneous positive-entropy slope laws.
+<!-- proof-similarity-avoidance:end -->
