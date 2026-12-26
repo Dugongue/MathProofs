@@ -15025,3 +15025,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- sharpblockspread-28:start -->
 - [Sharp recovery thresholds for bilinear arrays with overlapping local supports](SharpBlockSpread/LocalThreshold33.md). Informal mathematical proofs.
 <!-- sharpblockspread-28:end -->
+
+
+<!-- binary-arrow-canonization-36:start -->
+- [Polynomial canonization for binary algebras with thin arrows](BinaryArrowCanonization/README.md). An informal proof for split basic algebras over F2 with at most one arrow per ordered pair and underlying maximum degree three, or a bounded tuple passing a local closure test. Includes full automorphism generators.
+<!-- binary-arrow-canonization-36:end -->
