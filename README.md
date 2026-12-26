@@ -15149,3 +15149,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- series-minor-38:start -->
 - [Alphabet canonization of weighted series](SparseSeriesCanonization/README.md). All word lengths at once, with hidden bounded letter rank and minor-free error co-occurrences. The ideal need not be recognizable. Informal proof.
 <!-- series-minor-38:end -->
+
+
+<!-- nilpotent-extensions-39:start -->
+- [Canonical nilpotent extensions](NilpotentExtensionTables/README.md). Only new arrows contribute an independent multiplicity. For radical powers of square zero inside the radical square, the quotient parameters alone suffice.
+<!-- nilpotent-extensions-39:end -->
