@@ -14775,3 +14775,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- narrowgaprange-proof:start -->
 - [Dependence range for prescribed gaps](NarrowGapRange/Proof.md). The optimal dependence range on the line for gaps in $(a,b)$ has order $ab/(b-a)$ with absolute constants. Written proof.
 <!-- narrowgaprange-proof:end -->
+
+
+<!-- doublingspacenets-proof:start -->
+- [Random maximal packings in complete doubling spaces](DoublingSpaceNets/Proof.md). Every complete doubling metric space has isometry-invariant random nets whose dependence range is bounded by a constant times the scale, with the constant depending only on the doubling constant. Written proof.
+<!-- doublingspacenets-proof:end -->
