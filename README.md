@@ -15115,3 +15115,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- minimal-complexes-38:start -->
 - [Canonical minimal complexes](MinimalComplexDiagrams/README.md). A basis criterion for cancelling invertible summands, with homotopy diagrams and an output-sensitive extension to perfect complexes.
 <!-- minimal-complexes-38:end -->
+
+
+<!-- rankandsiterecovery-28:start -->
+- [Rank and site parameters alone suffice at the sharp mixed threshold](RankAndSiteRecovery/RankSite36.md). Informal mathematical proofs.
+<!-- rankandsiterecovery-28:end -->
