@@ -14840,3 +14840,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- robust-width-29:start -->
 - [Equivariant repair of tensor width](RobustTensorWidth/README.md). Simultaneous rank bounds and a sharp deletion tradeoff, with hidden-tree recovery and canonical representatives of the repaired tensor. Informal proofs.
 <!-- robust-width-29:end -->
+
+
+<!-- proof-graph-encoding-extensions:start -->
+[Edit balls, packings and coverings of Hadamard graphs](GraphEncodingExtensions/Proof.md) proves exact leading exponents for the family from recursive matching doubling. At order $N=4\cdot2^k$ and normalized edge-edit radius $0\le r\le 1/8$ under arbitrary relabeling, the base-two logarithms of optimal packing and covering sizes are both $((1-8r)/16+o(1))N(\log_2 N)^2$.
+<!-- proof-graph-encoding-extensions:end -->
