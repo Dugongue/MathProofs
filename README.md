@@ -14950,3 +14950,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- graded-piece-canonization-33:start -->
 - [Graded images in partially cut tensor networks](GradedPieceCanonization/README.md). An informal canonization argument charging actual ranks only at selected bonds. It allows coupled filtered actions with independent unrestricted spaces and includes optimal cut selection for complete flags.
 <!-- graded-piece-canonization-33:end -->
+
+
+<!-- proof-degree-order-theory:start -->
+- [Simultaneous interpolation and the two-quantifier theory](DegreeOrderTheory/Proof.md) proves countable compactness for quantifier-free order constraints with countably many unknown nonuniform polynomial-size degrees. The polynomial-size, bounded-round NC¹ and TC⁰ oracle degrees have the same decidable two-block order theory. The finite criterion uses lattice universality.
+<!-- proof-degree-order-theory:end -->
