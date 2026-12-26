@@ -15702,3 +15702,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- critical-attainment-classification-65:start -->
 - [Classification of repetitions attaining asymptotic inner rank](CriticalAttainmentClassification/README.md). Informal exact characterization by dilates of adjacent rational intervals. Integral realizations over every field using only three-by-three blocks and their transposes.
 <!-- critical-attainment-classification-65:end -->
+
+
+<!-- proof-flag-complex-maps:start -->
+- [Persistent planar minima over finite categories](FlagComplexMaps/Proof.md) realizes arbitrary finite diagrams of finite flag complexes and simplicial maps by normalized incidence matrices and exact coordinate reindexings. Both homotopy limits and homotopy colimits split under uniform relative slack. The normalization is absolute when all arrows cancel on the left. Every diagram of finitely generated abelian groups occurs in any prescribed positive homology degree.
+<!-- proof-flag-complex-maps:end -->
