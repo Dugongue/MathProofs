@@ -15176,3 +15176,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- proof-lattice-degree-actions:start -->
 - [When do noisy observations have a greatest common circuit degree?](LatticeDegreeActions/Proof.md) gives an exact bottleneck criterion for finite lists of observations of independent random tables. Almost surely in three nonuniform circuit models, either a component label gives the ambient meet or no countable family of common lower degrees is cofinal. The result is simultaneous over all sequences of alphabet partitions.
 <!-- proof-lattice-degree-actions:end -->
+
+
+<!-- square-zero-tree-ranks-40:start -->
+- [Simultaneous minimum tree bonds over local rings with square-zero radical](SquareZeroTreeRanks/README.md). Informal proof that every flattening factorization minimum is attained simultaneously, via compatible optimal subspaces across disjoint and nested cuts.
+<!-- square-zero-tree-ranks-40:end -->
