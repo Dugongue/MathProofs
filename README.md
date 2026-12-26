@@ -15767,3 +15767,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- matroidboxthreshold-28:start -->
 - [The sharp high-rank threshold and face discrepancy for matroid boxes in any number of parts](MatroidBoxThreshold/MatroidBoxes57.md). Informal mathematical proofs.
 <!-- matroidboxthreshold-28:end -->
+
+
+<!-- local-extension-images-59:start -->
+- [Local cohomology tests and simultaneous codes](LocalExtensionImages/README.md). Polynomial isomorphism with bounded active supports and locally determined extension images, plus an exact realization of simultaneous binary code equivalences on quotient factors.
+<!-- local-extension-images-59:end -->
