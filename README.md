@@ -16873,3 +16873,8 @@ A compact set of arbitrarily near-full measure simultaneously avoids a class of 
 <!-- classes-branch-119:start -->
 - [Monotone 2-CNF and partially blind counters](MonotoneTwoCNFReadBounds/README.md). Exponential syntactic read bounds and incomparabilities for one-counter languages. Informal proof.
 <!-- classes-branch-119:end -->
+
+
+<!-- classes-advice-120:start -->
+- [Selectors and logarithmic advice](SelectorsAndLogAdvice/README.md). Incomparabilities and exact census thresholds for instance complexity, selectivity and advice classes. Informal proof.
+<!-- classes-advice-120:end -->
