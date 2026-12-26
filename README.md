@@ -16678,3 +16678,8 @@ A compact set of arbitrarily near-full measure simultaneously avoids a class of 
 <!-- proof-eventual-coarse-graining:start -->
 - [All block lengths for exact cellular coarse-graining](EventualCoarseGraining/Proof.md) proves computably enumerable completeness of existence at any length, for supplied finite source alphabets and every fixed permutation target with a fixed point and at least two symbols. With a prescribed unary block length both decision problems are PSPACE-complete for each such target.
 <!-- proof-eventual-coarse-graining:end -->
+
+
+<!-- proof-section-profiles:start -->
+- [Joint maximum-section scores for finite group actions](SectionProfiles/Proof.md) gives a finite semialgebraic description of the closed region of joint optima on graph covers. For points and any transitive action of the symmetric group, it determines all attainable finite score pairs, including the strict boundary conditions, even on connected graphs of arbitrarily large girth.
+<!-- proof-section-profiles:end -->
