@@ -15392,3 +15392,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- proof-planar-width-extensions:start -->
 - [A sharp three-term threshold for planar discrepancy](PlanarWidthExtensions/Proof.md) proves covering height zero at width two and linear height already at width three, with uniform persistence under small perturbations. For colored flag complexes it transfers a mod-two compatibility condition into covering height with additive error at most one.
 <!-- proof-planar-width-extensions:end -->
+
+
+<!-- generic-line-hankel-bounds-51:start -->
+- [Rank-sensitive bounds for truncated-plane sequences](GenericLineHankelBounds/README.md). Informal two-sided determinantal estimate at arbitrary Hankel rank, sharp at every retained generic rank for truncation lengths congruent to one modulo three.
+<!-- generic-line-hankel-bounds-51:end -->
