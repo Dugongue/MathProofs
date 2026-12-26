@@ -15277,3 +15277,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- proof-common-degree-geometry:start -->
 - [The finite laws of joins and existence of meets in nonuniform degrees](CommonDegreeGeometry/Proof.md) embeds every join-semilattice of size at most $\aleph_1$ with arbitrary ambient meet-existence flags on nonsingleton finite antichains. It gives a common decision procedure for the existential and universal theories with join and predicates for existence of finite meets in three degree orders and their random length intervals.
 <!-- proof-common-degree-geometry:end -->
+
+
+<!-- proof-choice-diagram-geometry:start -->
+- [Free involutions and minimum row width](ChoiceDiagramGeometry/Proof.md) realizes every compact metrizable free involution on the planar minimum space modulo rotations. For connected spaces with continuous arguments for all circle-valued maps and equivariant index $n\ge4$, the least possible row width is exactly $n+2$. This includes the antipodal spheres with finite matrices.
+<!-- proof-choice-diagram-geometry:end -->
