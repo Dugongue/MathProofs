@@ -14765,3 +14765,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- finiterangenets-proof:start -->
 - [Finitely dependent nets](FiniteRangeNets/Proof.md). Written construction of isometry-invariant nets in every finite-dimensional normed space with dependence range bounded by a dimension-dependent multiple of the scale. Consecutive gaps on the line can be confined to any positive open interval.
 <!-- finiterangenets-proof:end -->
+
+
+<!-- orderedramseyscales-proof:start -->
+- [Off-diagonal ordered Ramsey numbers and chromatic separation](OrderedRamseyScales/Proof.md). For typical ordered perfect matchings of sizes $n\le m$ with $\log m\le n^{0.03}$, the logarithm of the Ramsey number has order $\log n\log m$. The written proof also gives exponential fractional chromatic number while excluding a complete interval minor of order $k$, with exponent linear in $k$.
+<!-- orderedramseyscales-proof:end -->
