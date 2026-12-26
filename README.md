@@ -14820,3 +14820,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- proof-sparse-prefix-choices:start -->
 - [Sparse prefix choices](SparsePrefixChoices/Proof.md) realizes arbitrary closed sets and shifts of finite type as signings up to global reversal. Three phases attain the optimum in every order. For this class the sharp computable signing factors are 2 in fixed order and 72/49 for a single signing across all orders.
 <!-- proof-sparse-prefix-choices:end -->
+
+
+<!-- proof-nonuniform-circuit-degrees:start -->
+- [Universal intervals of nonuniform circuit degrees](NonuniformCircuitDegrees/Proof.md) proves that every strict interval supports a complete $K_\sigma$ preorder for the stated oracle models. One decidable language outside the ordinary class suffices to realize all $\Sigma^0_2$ preorders by polynomial-time length restrictions. The applications to NEXP and NSUBEXP are equivalences.
+<!-- proof-nonuniform-circuit-degrees:end -->
