@@ -16748,3 +16748,8 @@ A compact set of arbitrarily near-full measure simultaneously avoids a class of 
 <!-- one-encoder-108:start -->
 - [One joint bit versus linear communication](OneEncoderBit/README.md). On a noiseless network one binary symbol sent to one encoder restores the full zero-error region. Separate sites have an exact positive cost per use. Informal proof.
 <!-- one-encoder-108:end -->
+
+
+<!-- proof-finite-factor-graphs:start -->
+- [Division by a finite p-cardinal is equivalent to P = PSPACE](FiniteFactorGraphs/Proof.md) proves that for every fixed factor of size at least two, cancellation of polynomial-time equipollence on all languages is equivalent to $\mathsf P=\mathsf{PSPACE}$. A reversible graph construction makes integer counts on short portions of infinite paths exclude one of three possible outputs of a polynomial-space computation.
+<!-- proof-finite-factor-graphs:end -->
