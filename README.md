@@ -14748,7 +14748,7 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 
 
 <!-- genericformscritical-proof:start -->
-- [Generic forms in every degree and characteristic](GenericFormsCritical/AllDegrees.md). For $n\ge2$, $d\ge1$ and $r\ge2^{n-1}$ general degree $d$ forms over any infinite field, the quotient has the full predicted Fröberg series. Written proofs include [mixed degrees and the incidence argument](GenericFormsCritical/Proof.md) and a [sharp growth test for powers of subspaces](GenericFormsCritical/Powers.md).
+- [Generic forms in every degree and characteristic](GenericFormsCritical/AllDegrees.md). For $n\ge2$, $d\ge1$ and $r\ge2^{n-1}$ general degree $d$ forms over any infinite field, the quotient has the full predicted Fröberg series. Written proofs include [mixed degrees and the incidence argument](GenericFormsCritical/Proof.md) and a [sharp growth test for powers of subspaces](GenericFormsCritical/Powers.md). A [mixed-degree criterion and successive Lefschetz maps](GenericFormsCritical/Mixed.md) give maximal rank along fixed flags for equal degrees at $r\ge2^{n-2}$ in $n\ge3$ variables.
 <!-- genericformscritical-proof:end -->
 
 
