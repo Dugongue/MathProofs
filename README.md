@@ -16350,3 +16350,8 @@ A compact set of arbitrarily near-full measure simultaneously avoids a class of 
 <!-- proof-similarity-dynamics:start -->
 - [Translate covering numbers for slopes from positive-entropy processes](SimilarityDynamics/Proof.md) gives a lower bound of order log N divided by the triple logarithm for all large prefixes of arbitrary distinct real sequences, allowing arbitrary fixed offsets. A single large compact set works almost surely for all eligible symbolic slope laws and their translates. Written proof.
 <!-- proof-similarity-dynamics:end -->
+
+
+<!-- analytic-windows-94:start -->
+- [Analytic avoidance on logarithmic windows](AnalyticSimilarityWindows/README.md). Two sequences for noncritical analytic images and a third arbitrary null sequence for all nonconstant analytic images, under asymmetric log-gap hypotheses. Informal proof.
+<!-- analytic-windows-94:end -->
