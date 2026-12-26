@@ -16237,3 +16237,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- game-union-86:start -->
 - [Sharp union entropy from restricted row counts](DiscrepancyUnionEntropy/README.md). A fractional partition criterion, transfers from discrepancy cones and an averaged extension for the full cap range. Informal proof.
 <!-- game-union-86:end -->
+
+
+<!-- covered-fiber-87:start -->
+- [Sharp entropy for covered fiber gains](CoveredFiberEntropy/README.md). Different fractional covers for each increasing event suffice without common menu weights. Includes population-monotonic exact log fiber sizes and a quantitative deficit. Informal proof.
+<!-- covered-fiber-87:end -->
