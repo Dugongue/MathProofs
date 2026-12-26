@@ -14875,3 +14875,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- isotropic-tensor-realizations-30:start -->
 - [Isotropic flags and degenerate tensor supports](IsotropicTensorRealizations/README.md). Informal proofs for symplectic, odd-characteristic orthogonal and Hermitian actions, including stabilizer generators, coupled graded volumes and recursive systems.
 <!-- isotropic-tensor-realizations-30:end -->
+
+
+<!-- unipotent-tensor-behaviors-31:start -->
+- [Canonization of compressed tensor spaces and recursive behaviors under a common p-group](UnipotentTensorBehaviors/README.md). An informal bit-polynomial argument for unitriangular movements and their conjugates, with no rank bound. It uses earliest discrepancies on compressed trees and a triangular order within normalized tensor bases.
+<!-- unipotent-tensor-behaviors-31:end -->
