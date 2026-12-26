@@ -15642,3 +15642,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- high-multiplicity-56:start -->
 - [High multiplicity forces separated factors](MultiplicityFactorization/README.md). Sharp codimension and product rigidity in arbitrary characteristic, with common divisors of maximal minors and connected diagonal completions. Informal proof.
 <!-- high-multiplicity-56:end -->
+
+
+<!-- globalrankidentification-28:start -->
+- [Deterministic rank identification near the exact global corruption threshold](GlobalRankIdentification/RankDecode53.md). Informal mathematical proofs.
+<!-- globalrankidentification-28:end -->
