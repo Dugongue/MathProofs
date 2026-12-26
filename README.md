@@ -15272,3 +15272,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- proof-design-action-geometry:start -->
 [Restriction diagrams of automorphism groups in symplectic parameters](DesignActionGeometry/Proof.md) realizes diagrams of finite groups over countable posets with finite principal downsets by actual restriction along induced inclusions of strongly regular graphs and their incidence designs. The construction gives every metrizable profinite group on an unmarked countable union, with its quotient maps along a chosen exhaustion.
 <!-- proof-design-action-geometry:end -->
+
+
+<!-- proof-common-degree-geometry:start -->
+- [The finite laws of joins and existence of meets in nonuniform degrees](CommonDegreeGeometry/Proof.md) embeds every join-semilattice of size at most $\aleph_1$ with arbitrary ambient meet-existence flags on nonsingleton finite antichains. It gives a common decision procedure for the existential and universal theories with join and predicates for existence of finite meets in three degree orders and their random length intervals.
+<!-- proof-common-degree-geometry:end -->
