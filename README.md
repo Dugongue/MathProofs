@@ -15662,3 +15662,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- logarithmic-deficit-57:start -->
 - [Divisorial factor rigidity](ValuativeFactorRigidity/README.md). Weighted projection inequalities, high-power common factors and all threshold equality centers for ideals of bounded individual degree. Informal proof.
 <!-- logarithmic-deficit-57:end -->
+
+
+<!-- globalweightedrank-28:start -->
+- [Weighted rank identification near the global threshold with arbitrary outlier sites](GlobalWeightedRank/MixedRank54.md). Informal mathematical proofs.
+<!-- globalweightedrank-28:end -->
