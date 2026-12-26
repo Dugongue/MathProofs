@@ -14920,3 +14920,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- proof-simultaneous-degree-diagrams:start -->
 - [Lattice universality from agreement on random tables](SimultaneousDegreeDiagrams/Proof.md) realizes every lattice of size at most $\aleph_1$ above any fixed language, preserving binary meets and joins in the full degree orders for polynomial-size, bounded-round NC¹ and TC⁰ oracle circuits simultaneously. One continuous family represents a product of finite lattices modulo eventual equality.
 <!-- proof-simultaneous-degree-diagrams:end -->
+
+
+<!-- field-independent-recovery-31:start -->
+- [Deterministic recovery over arbitrary fields](FieldIndependentRecovery/README.md). Simultaneous low-rank recovery in fixed-parameter time under sparse errors and corrupted sites, using a coarse repair and a small sample of hybrid rows. Informal proof in the field-operation model.
+<!-- field-independent-recovery-31:end -->
