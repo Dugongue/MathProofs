@@ -16713,3 +16713,8 @@ A compact set of arbitrarily near-full measure simultaneously avoids a class of 
 <!-- proof-polynomial-ordinal-presentations:start -->
 - [Comparing polynomial-time presentations of a fixed ordinal](PolynomialOrdinalPresentations/Proof.md) realizes every $\Sigma^0_2$ preorder by polynomial-time embeddings on one unary domain at any fixed infinite computable ordinal. Equivalent indices give orders isomorphic by finite permutations.
 <!-- proof-polynomial-ordinal-presentations:end -->
+
+
+<!-- proof-section-curves:start -->
+- [A curved boundary for maximum sections on pairs and triples](SectionCurves/Proof.md) determines the full region of optimal section sizes for the two natural actions of the symmetric group on seven letters. It has a strictly convex arc with infinitely many exposed points and an irrational sharp constant at rational slope, even on connected graphs of arbitrarily large girth.
+<!-- proof-section-curves:end -->
