@@ -16172,3 +16172,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- criticalheightdiscrepancy-28:start -->
 - [Critical local corruption forces twice the site height in paired discrepancy classes](CriticalHeightDiscrepancy/Critical64Plus67.md). Informal mathematical proofs.
 <!-- criticalheightdiscrepancy-28:end -->
+
+
+<!-- partial-join-exponents-72:start -->
+- [Sharp exponents for partial joins near a projection minimum](PartialJoinExponents/README.md). For exact fractional covers, linear programs give matching exponents for the number of missing tuples satisfying a subfamily of projection tests. Constructions use projections of a single set throughout.
+<!-- partial-join-exponents-72:end -->
