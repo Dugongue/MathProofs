@@ -16733,3 +16733,8 @@ A compact set of arbitrarily near-full measure simultaneously avoids a class of 
 <!-- network-transfer-106:start -->
 - [One bit per block in noiseless network coding](NetworkIndexTransfer/README.md). Exact weighted index transfer, a reliability converse and nearly linear loss for vector linear coding over any single field. Informal proof.
 <!-- network-transfer-106:end -->
+
+
+<!-- logarithmic-incidence-105:start -->
+- [Logarithmic incidence at every prime](LogarithmicIncidence/README.md). Conditional on the He-Jian independence assertions. Algebraic Chabauty loci, Hilbert-Samuel functions and generic ranks for vector extensions. Informal proof.
+<!-- logarithmic-incidence-105:end -->
