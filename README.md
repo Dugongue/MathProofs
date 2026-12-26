@@ -15717,3 +15717,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- matroidblockerlimit-28:start -->
 - [Sharp high-rank limits and uniform density for matroid rectangle blockers](MatroidBlockerLimit/MatroidLimit56.md). Informal mathematical proofs.
 <!-- matroidblockerlimit-28:end -->
+
+
+<!-- proof-circuit-degree-cuts:start -->
+- [A compact universal lattice for countable unions of closed comparisons](CircuitDegreeCuts/Proof.md) realizes all compatible $F_\sigma$ comparisons between finite meets and joins on compact zero-dimensional spaces in a single compact family of languages. Meets are greatest lower bounds in three ambient degree orders simultaneously. The family also represents every $K_\sigma$ quasi-order by Borel reduction.
+<!-- proof-circuit-degree-cuts:end -->
