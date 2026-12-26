@@ -15562,3 +15562,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- heterogeneous-smith-ranks-58:start -->
 - [A transversal formula for heterogeneous critical direct sums](HeterogeneousSmithRanks/README.md). Informal exact integer covering formula, rational asymptotic rank attained at a finite repetition and sharp sharing among distinct critical types over any field.
 <!-- heterogeneous-smith-ranks-58:end -->
+
+
+<!-- block-jump-51:start -->
+- [Block-size threshold in Gram recovery](BlockSizePhaseTransition/README.md). Exact transition in the minimax rate when whole-site and pair errors share a spectral budget. One wrong scalar pair can cause an order-r jump. Informal proof.
+<!-- block-jump-51:end -->
