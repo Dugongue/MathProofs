@@ -16583,3 +16583,8 @@ A compact set of arbitrarily near-full measure simultaneously avoids a class of 
 <!-- proof-projection-diagram-laws:start -->
 - [Homotopy from finite cubical projections and a sharp boundary for null loops](ProjectionDiagramLaws/Proof.md) detects based homotopy from Peano continua by finite-stage fundamental group maps for inverse limits of nonpositively curved cube complexes with piecewise coordinatewise affine bonding maps. Compact projected discrepancy spaces pass from closed based homotopy with plane blocks to complete analytic null loops with three-dimensional blocks.
 <!-- proof-projection-diagram-laws:end -->
+
+
+<!-- proof-subspace-dimension-laws:start -->
+- [Hom order beyond every stabilized degeneration](SubspaceDimensionLaws/Proof.md) proves co-r.e. completeness on every wild acyclic quiver and on matrix pairs, even when no positive number of copies admits a degeneration after adding any common summand. One integral construction works in every characteristic. The paper also gives an integral retraction from Hom dimensions onto arbitrary linear rank profiles.
+<!-- proof-subspace-dimension-laws:end -->
