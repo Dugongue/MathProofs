@@ -14940,3 +14940,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- proof-graph-metric-continuations:start -->
 [Arbitrary thresholds for simultaneous graph alignment](GraphMetricContinuations/Proof.md) realizes every increasing rational profile on subfamilies that vanishes on pairs and smaller sets, up to one scale, in both worst and mean excess over optimal pairwise edit distance. Equidistant strongly regular Cayley graphs realize precisely the complexes with complete one-skeleton as their simultaneously optimal subfamilies.
 <!-- proof-graph-metric-continuations:end -->
+
+
+<!-- principalagreementcores-28:start -->
+- [Equivariant principal recovery by agreement cores at the sharp global error scale](PrincipalAgreementCores/AgreementCore31.md). Informal mathematical proofs.
+<!-- principalagreementcores-28:end -->
