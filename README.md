@@ -16588,3 +16588,8 @@ A compact set of arbitrarily near-full measure simultaneously avoids a class of 
 <!-- proof-subspace-dimension-laws:start -->
 - [Hom order beyond every stabilized degeneration](SubspaceDimensionLaws/Proof.md) proves co-r.e. completeness on every wild acyclic quiver and on matrix pairs, even when no positive number of copies admits a degeneration after adding any common summand. One integral construction works in every characteristic. The paper also gives an integral retraction from Hom dimensions onto arbitrary linear rank profiles.
 <!-- proof-subspace-dimension-laws:end -->
+
+
+<!-- proof-redundant-edge-stability:start -->
+- [One redundant edge and the cost of repairing an orthogonal representation](RedundantEdgeStability/Proof.md) preserves every exact assignment and its fixed-frame infinitesimal equations. With the edge, the sharp relative repair constant grows linearly in graph order. Deciding stability after deleting it is c.e.-complete, even with prescribed compact real algebraic orbit spaces in normalized Hilbert–Schmidt norm.
+<!-- proof-redundant-edge-stability:end -->
