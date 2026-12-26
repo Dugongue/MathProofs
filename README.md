@@ -16296,3 +16296,10 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- proof-union-closed-cycles:start -->
 - [Cyclic rules giving rank injections](UnionClosedCycles/Proof.md) proves a majority criterion for systems with multiple rules per root by matching each lower rank to the opposite rank within the same outside trace.
 <!-- proof-union-closed-cycles:end -->
+
+
+<!-- frankl-trace-entropy:start -->
+### [Trace entropy and complementary pairs in union-closed families](FranklTraceEntropy/README.md)
+
+Sufficient conditions for Frankl’s conjecture from log-submodular trace counts, generator incidence and Möbius parity. Includes an equality classification under the trace hypothesis and a weighted bound for triple supports. Informal proofs for restricted classes.
+<!-- frankl-trace-entropy:end -->
