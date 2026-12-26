@@ -15477,3 +15477,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- cyclic-coefficient-ranks-54:start -->
 - [Cyclic commutators and polynomial completion ranks](CyclicCoefficientRanks/README.md). Informal universal bound and exact completion costs for central coefficient intervals in the stated residue range, with exact free ranks for repeated truncated-plane matrices.
 <!-- cyclic-coefficient-ranks-54:end -->
+
+
+<!-- solvable-permutation-kernel-49:start -->
+- [Linear actions with solvable permutation kernel](SolvablePermutationKernel/README.md). Constructive membership and canonization with a solvable kernel, or from normal series with abelian and bounded simple product layers.
+<!-- solvable-permutation-kernel-49:end -->
