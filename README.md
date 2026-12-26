@@ -14795,3 +14795,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- filtered-orbit-canonization-28:start -->
 - [Filtered linear actions and finite-field cyclic presentations](FilteredOrbitCanonization/README.md). Informal arguments on unitriangular mixed tensors, nonsplit filtrations and finite-field cyclic minimization. The general graph bound assumes the equivariant hierarchy theorem.
 <!-- filtered-orbit-canonization-28:end -->
+
+
+<!-- sparserecoveryfields-28:start -->
+- [Low-rank recovery over arbitrary fields with corrupted sites](SparseRecoveryFields/SparsePlus28.md). Informal mathematical proofs.
+<!-- sparserecoveryfields-28:end -->
