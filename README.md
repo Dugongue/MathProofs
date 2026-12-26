@@ -14681,3 +14681,10 @@ Closes, up to a constant factor in states, the log log n gap left in JetComplexi
 
 [Mathematical proof](FranklBiasedWeights/Proof.md) · Frankl's union-closed sets conjecture is open. Give a member A the weight θ^|A| with θ = p/(1−p), p ≥ 1/2, and ask for an element of weighted frequency at least p. For p = 1/2 this is Frankl's conjecture, and for p = 1−2^(−t) it is the case of families whose elements come in interchangeable blocks of t. Proved: Bai's edge-boundary criterion holds for all p ≥ 1/2; a member of size s forces such an element inside it exactly when s·p^(s−1) ≥ 1; a local density threshold g(p) suffices, and it is asymptotically best possible, of order (1−p)/ln(1/(1−p)) as p → 1; every nonempty member has an element of weighted frequency at least 1−e(1−p)/p. Hand proofs, not independently audited.
 <!-- frankl-biased-weights:end -->
+
+
+<!-- jetcx-rect-dual-table:start -->
+### [JetComplexity_RectangularDualAndTableExponents_20261225](JetComplexity_RectangularDualAndTableExponents_20261225/README.md)
+
+Works on the dual LP behind inner exponent 1/2 in jet-complexity/ai-complexity-notes paper 03, and on its table-summation exponent. Every dual solution has slope a(N) >= (1/4)ln N - O(1), which shortens the end of Lemma 3.2 and confines any eta=1/4 certificate to a ln ln N window. Dual solutions are the same thing as pseudo-characters of the rule list. Uznanski's angular constraint gives exactly his curve 1+k+1/(4k), so it can never pass 1/2. The table exponent is log2(2(1+2/alpha*)), and the recursion has a floor at log2 6. Status: eta=1/4 open; informal, not independently audited.
+<!-- jetcx-rect-dual-table:end -->
