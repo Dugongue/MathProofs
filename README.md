@@ -16783,3 +16783,8 @@ A compact set of arbitrarily near-full measure simultaneously avoids a class of 
 <!-- universal-extension-110:start -->
 - [Universal extensions and rational observations](UniversalExtensionRanks/README.md). Conditional on He-Jian. Sharp twice-dimension threshold, algebraic curve finiteness and structural incidence for arbitrary vector extensions. Informal proof.
 <!-- universal-extension-110:end -->
+
+
+<!-- mixed-division-112:start -->
+- [Mixed division descent](MixedDivisionDescent/README.md). Uniform outside translates with nonzero semiabelian image. Includes a finite-rank curve theorem under projection injectivity. Informal proof.
+<!-- mixed-division-112:end -->
