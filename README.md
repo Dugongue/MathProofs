@@ -16883,3 +16883,8 @@ A compact set of arbitrarily near-full measure simultaneously avoids a class of 
 <!-- classes-count-121:start -->
 - [Intersecting counting oracles by common prime powers](CommonPrimeCounting/README.md). GapP and SPP intersection equalities, modular lowness, an exact all-oracle criterion and recursive oracle separations. Informal proof.
 <!-- classes-count-121:end -->
+
+
+<!-- zoo-class-122:start -->
+- [Certifying high circuit size relative to a random oracle](RandomOracleCircuitCertificates/README.md). Advice and query bounds against interactive quantum proofs and adaptive total-search reductions. Informal relativized proofs.
+<!-- zoo-class-122:end -->
