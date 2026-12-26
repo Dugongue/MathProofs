@@ -15282,3 +15282,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- proof-choice-diagram-geometry:start -->
 - [Free involutions and minimum row width](ChoiceDiagramGeometry/Proof.md) realizes every compact metrizable free involution on the planar minimum space modulo rotations. For connected spaces with continuous arguments for all circle-valued maps and equivariant index $n\ge4$, the least possible row width is exactly $n+2$. This includes the antipodal spheres with finite matrices.
 <!-- proof-choice-diagram-geometry:end -->
+
+
+<!-- polynomial-loss-40:start -->
+- [Equivariant recovery with polynomial loss](PolynomialLossEquivariantRecovery/README.md). Deterministic fixed-parameter recovery with O(r p + r^2 (d+1)) deletions, over arbitrary fields and unrestricted site dimensions. Informal proof.
+<!-- polynomial-loss-40:end -->
