@@ -16247,3 +16247,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- amplify-88:start -->
 - [Sharp union entropy through cap 1/128](SharpUnionAmplification/README.md). Dimension-independent amplification, stability and equality for arbitrary union-closed families in this interval. Informal proof.
 <!-- amplify-88:end -->
+
+
+<!-- proof-union-closed-criteria:start -->
+- [An antipodal Fourier estimate and abundant elements](UnionClosedCriteria/Proof.md) gives a strict majority criterion after two deletions and a density threshold of (37 + √19)/192 using Bai’s local theorem.
+<!-- proof-union-closed-criteria:end -->
