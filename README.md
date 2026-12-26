@@ -16908,3 +16908,8 @@ A compact set of arbitrarily near-full measure simultaneously avoids a class of 
 <!-- zoo-cross-126:start -->
 - [A smaller amplification gap for quantum advice](AdviceAmplificationGap/README.md). At fixed constant error and exact advice budget m, a separation with additive gap of order log cubed m over m. Informal proof.
 <!-- zoo-cross-126:end -->
+
+
+<!-- zoo-cross-127:start -->
+- [Exact circuits over complex subrings](ExactCircuitSubrings/README.md). Integer unimodular circuits characterize SPP, with an affine analogue, subring classification and adaptive counting collapses. Informal proofs.
+<!-- zoo-cross-127:end -->
