@@ -16570,3 +16570,11 @@ A compact set of arbitrarily near-full measure simultaneously avoids a class of 
 <!-- proof-optimal-rate-geometry:start -->
 - [One coordinate of the extreme points of a convex body](OptimalRateGeometry/Proof.md) characterizes all one-dimensional projections of extreme points and prescribes their rational dilation monoids. In dimension three a single computable convex body has analytic-complete coordinate membership and Π¹₂-complete dilation preservation. The same occurs at one receiver on one finite undirected graph and in three-coordinate regions from five subspaces.
 <!-- proof-optimal-rate-geometry:end -->
+
+
+<!-- geometry-extensions:start -->
+- [Tolerant Tverberg partitions](GeometryExtensions/Intervals.md) give exact thresholds for two and three colors on the line and uniform asymptotics for many colors.
+- [Persistence for equal short sides](GeometryExtensions/Rips.md) gives a sharp transition from exponential ranks to a maximum of four.
+- [Piercing by flats](GeometryExtensions/Flats.md) reduces the codimension-two (4,3) problem to planar piercing and proves an exact two-flat theorem outside the planar case.
+- [Integer-grid drawings](GeometryExtensions/Grid.md) bound the number of edge lengths in terms of tree-partition width and branching.
+<!-- geometry-extensions:end -->
