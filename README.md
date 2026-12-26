@@ -15922,3 +15922,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- undecidable-fractional-haemers-74:start -->
 - [Undecidable attainment of fractional Haemers bound four](UndecidableFractionalHaemers/README.md). Undirected graphs with independence number and Shannon capacity four. Simultaneous attainment or nonattainment for projective rank of the complement and fractional Haemers bounds in every characteristic except two. Informal proof.
 <!-- undecidable-fractional-haemers-74:end -->
+
+
+<!-- blocks-nadel-70:start -->
+- [Dimension independent multiplier ideals on products](MultiprojectiveMultiplierIdeals/README.md). One variable per block in the squarefree initial ideal, detection on general lines, and a sharp jump bound independent of all block dimensions. Informal proofs.
+<!-- blocks-nadel-70:end -->
