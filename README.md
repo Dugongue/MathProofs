@@ -15247,3 +15247,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- proof-alignment-action-extensions:start -->
 [Prescribing every polarity of a symmetric design](AlignmentActionExtensions/Proof.md) realizes every finite group with a specified index-two subgroup as the symmetries of an incidence graph with its part-preserving subgroup. Absolute-point counts can be prescribed by conjugacy class of polarities up to a common scale. Any finite nonempty list of graphs on a common vertex set extends to the complete list of loopless polarity graphs of one design.
 <!-- proof-alignment-action-extensions:end -->
+
+
+<!-- proof-lattice-degree-extensions:start -->
+- [Prescribing exactly which finite meets of joins exist](LatticeDegreeExtensions/Proof.md) realizes every prescription on countably many generators and every renaming-invariant $G_\delta$ failure pattern on distinct Cantor tuples in all nested length intervals of one random language with infinite length difference above a fixed base. Failed meets have no countable cofinal family of common lower bounds.
+<!-- proof-lattice-degree-extensions:end -->
