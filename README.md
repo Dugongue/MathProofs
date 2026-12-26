@@ -14654,3 +14654,10 @@ Crossover of jet-complexity/ai-complexity-notes Paper 2 (exact counting) with th
 ### [JetComplexity_ProjectionEncoderEquivalence_20261225](JetComplexity_ProjectionEncoderEquivalence_20261225/README.md)
 Paper 4 of jet-complexity/ai-complexity-notes, continued. (A) Classical TQBF arithmetization written out: every PSPACE language has a chain meeting Paper 4's whole Chen interface with a projection encoder and P-uniform TC0 field arithmetic (self-contained iterated-multiplication lemma). (B) Remark 3 of ShortChainCircularity made rigorous with its converse: short projection-encoder chains are equivalent, up to constants in the ratio, to worst-case and to average-case depth lambda*log m lower bounds for PSPACE. (C) Barrier: a chain-free template that evaluates its depth-hard object deterministically within budget already proves DTIME[2^{N^{o(1)}}] not in NC1/poly. Barrier statements only; informal, unaudited.
 <!-- JetComplexity_ProjectionEncoderEquivalence_20261225:end -->
+
+
+<!-- frankl-local-frequency-criterion:start -->
+## [FranklLocalFrequencyCriterion](FranklLocalFrequencyCriterion/README.md)
+
+Frankl's union-closed sets conjecture (open). A family K on a finite set Y is Frankl-complete if every union-closed family containing it has an element of Y in at least half of its members. Bai (December 2026) proved that this holds when, for every i, a random subset of Y containing i has probability at least 1/3 of containing a member of K through i. Proved here: 1/3 cannot be replaced by 1/4, nor by any number below 0.303 (the rows and columns of a 3 × 5 grid already refute 1/4), but it can be replaced by 1/3 − 1/40000. Status: hand proof, not independently audited; uses Bai's weight criterion.
+<!-- frankl-local-frequency-criterion:end -->
