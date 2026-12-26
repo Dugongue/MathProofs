@@ -16281,3 +16281,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- coupling-prices-89:start -->
 - [Coupling and prices for union entropy](UnionCouplingPrices/README.md). Sharp law through cap 1/48 for all families, and through 1/2 at cube density at least 4/5 or under a mixed pricing and transport test. Informal proofs.
 <!-- coupling-prices-89:end -->
+
+
+<!-- proof-union-closed-projections:start -->
+- [Strict majorities from a projection with unequal fibre sizes](UnionClosedProjections/Proof.md) gives an entropy and fibre-size condition for polynomially many strict majorities on a bounded-height block inside a union-closed family of arbitrary height. A common weight vector works simultaneously for increasing laws above the entropy threshold. Written proofs.
+<!-- proof-union-closed-projections:end -->
