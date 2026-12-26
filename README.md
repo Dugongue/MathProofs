@@ -16663,3 +16663,8 @@ A compact set of arbitrarily near-full measure simultaneously avoids a class of 
 <!-- proof-combinatorial-questions:start -->
 - [Sharp recovery of occurrence obstructions for connected graphs](CombinatorialQuestions/Proof.md) determines the exact padding threshold for symmetric-group occurrence sets at every order $k\ge58$. A single connected graph pair at each order witnesses every failure. At each sufficiently large order $n$, a family of $2^{\Omega(\sqrt n)}$ connected graphs has full occurrence support and pairwise different multiplicities.
 <!-- proof-combinatorial-questions:end -->
+
+
+<!-- proof-finite-factor-cancellation:start -->
+- [Finite-factor cancellation on sparse languages and a space bound for arbitrary languages](FiniteFactorCancellation/Proof.md) cancels any common finite nonzero factor for sparse languages. Unrestricted polynomial-time cancellation is equivalent to cancellation on languages decidable in the halting set and follows from $\mathsf P=\mathsf{PSPACE}$.
+<!-- proof-finite-factor-cancellation:end -->
