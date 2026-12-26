@@ -15962,3 +15962,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- projective-test-dichotomy-65:start -->
 - [A product test dichotomy for projective boxes](ProjectiveTestDichotomy/README.md). Extremal relations mix each single variable against all others. For targets at least two, universal cancellation for products of tests holds exactly when the graph of variables tested together has an isolated vertex.
 <!-- projective-test-dichotomy-65:end -->
+
+
+<!-- rational-haemers-rigidity-77:start -->
+- [Kneser rigidity and undecidable attainment at every rational value above two](RationalHaemersRigidity/README.md). Classification of all optimal Kneser representations over every field. Exact transfer to undecidable simultaneous attainment for projective rank and fractional Haemers bounds away from characteristic two. Informal proofs.
+<!-- rational-haemers-rigidity-77:end -->
