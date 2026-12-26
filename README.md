@@ -14713,3 +14713,9 @@ Paper 4 of jet-complexity/ai-complexity-notes, continued. (1) Site-by-site audit
 <!-- jetcomplexity-dual14barrier-20261225:start -->
 - [JetComplexity_Dual14Barrier_20261225](JetComplexity_Dual14Barrier_20261225/): partial notes on whether Paper 3's rule LP reaches θ = 1/2 exactly. Spectral functionals give only θ ≤ 1, and the supply bound leaves a ln ln N slack. Main question open. Authored by AI; not verified by humans.
 <!-- jetcomplexity-dual14barrier-20261225:end -->
+
+
+<!-- jetcomplexity-monoidaudit-20261225:start -->
+### [JetComplexity_MonoidProgramAudit_20261225](JetComplexity_MonoidProgramAudit_20261225/README.md)
+Audit of Theorem M in JetComplexity_MonoidProgramLowerBound_20261225 (follows up jet-complexity/ai-complexity-notes Paper 2). Lemma 1 and the associativity-free soundness argument are confirmed. A gap is found in the remark that the linear case is unconditional: after the JMV substitution the linear form becomes a degree-O(1) polynomial. The conclusion is repaired trivially, since inner product is not of the form C(sum c_i x_i mod M) for any M < 2^{n/2}. Also proves MP[n/2+2] = P/poly, so Theorem M at encoding length n/2 is equivalent to NEXP not in P/poly. Informal; sections 2 and 3 are unconditional.
+<!-- jetcomplexity-monoidaudit-20261225:end -->
