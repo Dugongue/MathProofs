@@ -15707,3 +15707,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- proof-flag-complex-maps:start -->
 - [Persistent planar minima over finite categories](FlagComplexMaps/Proof.md) realizes arbitrary finite diagrams of finite flag complexes and simplicial maps by normalized incidence matrices and exact coordinate reindexings. Both homotopy limits and homotopy colimits split under uniform relative slack. The normalization is absolute when all arrows cancel on the left. Every diagram of finitely generated abelian groups occurs in any prescribed positive homology degree.
 <!-- proof-flag-complex-maps:end -->
+
+
+<!-- test-universal-60:start -->
+- [Universality of the first test ideal](TestIdealUniversality/README.md). Arbitrary affine schemes with nilpotents, an exact staircase below one, a homogeneous version and finite stabilization bounds in every characteristic. Informal proof.
+<!-- test-universal-60:end -->
