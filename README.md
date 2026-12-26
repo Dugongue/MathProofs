@@ -15242,3 +15242,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- reachable-image-realizations-42:start -->
 - [Canonical recursive tensors through reachable images](ReachableImageRealizations/README.md). Polynomial time for bounded-exponent class-two external groups, without bounds on ranks, arities, state dimensions or recursion depth.
 <!-- reachable-image-realizations-42:end -->
+
+
+<!-- proof-alignment-action-extensions:start -->
+[Prescribing every polarity of a symmetric design](AlignmentActionExtensions/Proof.md) realizes every finite group with a specified index-two subgroup as the symmetries of an incidence graph with its part-preserving subgroup. Absolute-point counts can be prescribed by conjugacy class of polarities up to a common scale. Any finite nonempty list of graphs on a common vertex set extends to the complete list of loopless polarity graphs of one design.
+<!-- proof-alignment-action-extensions:end -->
