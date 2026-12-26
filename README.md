@@ -15060,3 +15060,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- canonical-local-jets-36:start -->
 - [Canonical jets and formal singularities](CanonicalLocalJets/README.md). Two finite-field algorithms for changes of variables and contact equivalence, with a sufficient formal determinacy criterion and explicit witnesses at finite order.
 <!-- canonical-local-jets-36:end -->
+
+
+<!-- local-quiver-path-actions-37:start -->
+- [Local path actions for algebras with permutable vertices](LocalQuiverPathActions/README.md). An informal canonization bound polynomial in the image order on a single surviving path orbit, in addition to quiver canonization. The proof handles ungraded lifts and splits off the scalar contribution.
+<!-- local-quiver-path-actions-37:end -->
