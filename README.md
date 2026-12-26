@@ -15317,3 +15317,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- diagonal-frontier-41:start -->
 - [Sharp rank versus deletion in diagonal completion](DiagonalRankFrontier/README.md). Optimal order r + p + r p/(k+1) with rank allowance r+k, arbitrary whole-site corruptions and unrestricted diagonal blocks. Informal proof.
 <!-- diagonal-frontier-41:end -->
+
+
+<!-- solvable-linear-45:start -->
+- [Solvable linear actions and quivers of degree five](SolvableLinearActions/README.md). A balanced decomposition for solvable affine and subspace actions. Polynomial canonical tables for split basic algebras over every finite field with thin arrows and underlying degree at most five.
+<!-- solvable-linear-45:end -->
