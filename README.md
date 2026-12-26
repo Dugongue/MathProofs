@@ -14915,3 +14915,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- proof-matching-homology-crossings:start -->
 - [Recovering block sizes from homology](MatchingHomologyCrossings/Proof.md) computes the complete complex symmetric-group representations at the last nonzero sizes for reduced homology one degree below the top and for FI-homology of top cycles in every degree. Either representation determines the multiset of block sizes.
 <!-- proof-matching-homology-crossings:end -->
+
+
+<!-- proof-simultaneous-degree-diagrams:start -->
+- [Lattice universality from agreement on random tables](SimultaneousDegreeDiagrams/Proof.md) realizes every lattice of size at most $\aleph_1$ above any fixed language, preserving binary meets and joins in the full degree orders for polynomial-size, bounded-round NC¹ and TC⁰ oracle circuits simultaneously. One continuous family represents a product of finite lattices modulo eventual equality.
+<!-- proof-simultaneous-degree-diagrams:end -->
