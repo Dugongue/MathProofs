@@ -15557,3 +15557,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- inertia-tradeoff-50:start -->
 - [Two allowances in Gram recovery](RecoveryInertiaFrontier/README.md). Sharp minimax loss for simultaneous rank and negative inertia caps, including edge counts smaller than the spectral allowances. Informal proof.
 <!-- inertia-tradeoff-50:end -->
+
+
+<!-- heterogeneous-smith-ranks-58:start -->
+- [A transversal formula for heterogeneous critical direct sums](HeterogeneousSmithRanks/README.md). Informal exact integer covering formula, rational asymptotic rank attained at a finite repetition and sharp sharing among distinct critical types over any field.
+<!-- heterogeneous-smith-ranks-58:end -->
