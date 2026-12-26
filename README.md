@@ -16450,3 +16450,8 @@ A compact set of arbitrarily near-full measure simultaneously avoids a class of 
 <!-- proof-affine-domains:start -->
 - [How many real maps can carry a common domain into a large compact set?](AffineDomains/Proof.md) gives arbitrarily slow covering growth for all admissible slopes on each common domain of positive measure. One target controls all polynomial degrees and prescribed compact Sobolev families, even with small errors. Every positive compact target still admits simultaneous Cantor sets of translations and dilations. Written proof.
 <!-- proof-affine-domains:end -->
+
+
+<!-- conic-parameter-102:start -->
+- [Conic parameter threshold](ConicParameterThreshold/README.md). Quadratic solubility on every fixed curve versus two-parameter completeness, with simultaneous integral reductions for locally soluble quartics and a projective conic bundle version. Informal proof.
+<!-- conic-parameter-102:end -->
