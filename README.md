@@ -16400,3 +16400,8 @@ A compact set of arbitrarily near-full measure simultaneously avoids a class of 
 <!-- proof-affine-dilation:start -->
 - [Large sets of dilations with small exceptional sections under every translation](AffineDilation/Proof.md) constructs a null set of excluded slopes with full-dimensional simultaneous intersections under countably many bi-Lipschitz maps and arbitrarily small Hausdorff gauges for translated exceptions.
 <!-- proof-affine-dilation:end -->
+
+
+<!-- repeated-motion-101:start -->
+- [Repeated indices and vector sources](RepeatedMotionCovers/README.md). Polynomial repetition in independently arranged columns and positive entropy after controlling collisions on projection fibers. Informal proof.
+<!-- repeated-motion-101:end -->
