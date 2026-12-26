@@ -15202,3 +15202,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- square-zero-hankel-realizations-41:start -->
 - [Exact free Hankel ranks with square-zero radical](SquareZeroHankelRealizations/README.md). Informal proof that finite submatrix inner ranks give simultaneous minimum state ranks and prescribed transition bonds for recursive tree behaviors.
 <!-- square-zero-hankel-realizations-41:end -->
+
+
+<!-- proof-segre-product-extensions:start -->
+- [Integral normal forms and homotopy classification](SegreProductExtensions/Proof.md) characterizes balanced Buchsbaum complexes by an integral decomposition for local coefficients. For simply connected color selections of rank at least three, flag counts and homotopy type classify all Segre products up to homotopy, naturally in the testing factor.
+<!-- proof-segre-product-extensions:end -->
