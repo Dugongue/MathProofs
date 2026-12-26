@@ -15302,3 +15302,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- thin-arrows-44:start -->
 - [Thin arrow algebras over every finite field](ThinArrowAlgebras/README.md). Polynomial in the field size and table length for split basic algebras of underlying degree at most three. Includes linear groups with abelian scalar weights and nilpotent permutation quotients.
 <!-- thin-arrows-44:end -->
+
+
+<!-- rankonlymixedrepair-28:start -->
+- [Rank alone suffices for deterministic simultaneous mixed repair near the sharp threshold](RankOnlyMixedRepair/RankOnly40.md). Informal mathematical proofs.
+<!-- rankonlymixedrepair-28:end -->
