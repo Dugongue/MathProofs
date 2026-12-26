@@ -14790,3 +14790,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- recursive-tensor-realizations-28:start -->
 - [Canonical minimum realizations of recursive tensor systems](RecursiveTensorRealizations/README.md). Informal proofs on simultaneous state and bond minimization, compressed tensor canonization and shared basis changes on infinite tree behaviors.
 <!-- recursive-tensor-realizations-28:end -->
+
+
+<!-- filtered-orbit-canonization-28:start -->
+- [Filtered linear actions and finite-field cyclic presentations](FilteredOrbitCanonization/README.md). Informal arguments on unitriangular mixed tensors, nonsplit filtrations and finite-field cyclic minimization. The general graph bound assumes the equivariant hierarchy theorem.
+<!-- filtered-orbit-canonization-28:end -->
