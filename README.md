@@ -14905,3 +14905,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- radical-corner-canon-31:start -->
 - [Algebra canonization by ranks of radical products](RadicalCornerCanonization/README.md). A finite-field argument with unbounded corner dimensions and radical length, assuming quotient presentation in general and requiring only structure constants in the split basic case.
 <!-- radical-corner-canon-31:end -->
+
+
+<!-- diagonal-exponent-canonization-32:start -->
+- [Compressed tensor canonization with bounded diagonal exponent](DiagonalExponentCanonization/README.md). A bit-polynomial argument in the value of the diagonal exponent and the compressed length for groups with derived subgroup of defining-characteristic power order. It covers tensor subspaces and all finite tree answers.
+<!-- diagonal-exponent-canonization-32:end -->
