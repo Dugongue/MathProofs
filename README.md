@@ -15567,3 +15567,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- block-jump-51:start -->
 - [Block-size threshold in Gram recovery](BlockSizePhaseTransition/README.md). Exact transition in the minimax rate when whole-site and pair errors share a spectral budget. One wrong scalar pair can cause an order-r jump. Informal proof.
 <!-- block-jump-51:end -->
+
+
+<!-- frattini-kernel-orbits-53:start -->
+- [Canonical finite groups through Frattini quotients](FrattiniKernelOrbits/README.md). One projective relation kernel encodes a full elementary abelian Frattini extension. Polynomial lifting under bounded-factor quotient actions, with an unbounded-generator-rank criterion for finite p-groups.
+<!-- frattini-kernel-orbits-53:end -->
