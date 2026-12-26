@@ -16938,3 +16938,8 @@ A compact set of arbitrarily near-full measure simultaneously avoids a class of 
 <!-- zoo-next-131:start -->
 - [Exact circuit classes over commutative rings](ExactCircuitsCommutativeRings/README.md). An unconditional model equality and counting characterization, with simultaneous comparison separations relative to one recursive oracle. Informal proof.
 <!-- zoo-next-131:end -->
+
+
+<!-- zoo-next-133:start -->
+- [Joint attainment and finite NPA convergence](JointNonlocalAttainment/README.md). Exact promise classifications for rational value grids, including a joint question outside both Sigma-2 and Pi-2 of the arithmetical hierarchy. Informal proof.
+<!-- zoo-next-133:end -->
