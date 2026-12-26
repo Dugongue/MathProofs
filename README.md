@@ -15352,3 +15352,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- proof-design-symmetries:start -->
 - [First-order recovery and finite spectra in strongly regular graphs](DesignSymmetries/Proof.md) recovers arbitrary finite-signature structures with their finite subsets and parity by parameter-free first-order formulas. A sentence with at most 32 variable names realizes the exact spectrum transformation $n\mapsto 4^{kn+r}-1$ while retaining all isomorphism types and automorphism groups.
 <!-- proof-design-symmetries:end -->
+
+
+<!-- proof-colored-topology:start -->
+- [A two-color criterion for all simplicial Segre products](ColoredTopology/Proof.md) characterizes natural homotopy equivalence for finite fundamental groups under selection connectivity bounds. The full obstruction beyond flag counts and a prescribed equivalence consists of Nielsen classes of two-color graphs. For finite solvable and finite simple groups the class condition is automatic.
+<!-- proof-colored-topology:end -->
