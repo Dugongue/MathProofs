@@ -15030,3 +15030,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- binary-arrow-canonization-36:start -->
 - [Polynomial canonization for binary algebras with thin arrows](BinaryArrowCanonization/README.md). An informal proof for split basic algebras over F2 with at most one arrow per ordered pair and underlying maximum degree three, or a bounded tuple passing a local closure test. Includes full automorphism generators.
 <!-- binary-arrow-canonization-36:end -->
+
+
+<!-- proof-random-degree-intervals:start -->
+- [One random language and all its intervals of length restrictions](RandomDegreeIntervals/Proof.md) shows that for a fixed base and every relatively Schnorr random language, every interval from two nested length masks with infinite difference realizes every nontrivial bounded lattice of size at most $\aleph_1$ with both endpoints prescribed. All these intervals share a decidable two-block order theory in three nonuniform models.
+<!-- proof-random-degree-intervals:end -->
