@@ -16072,3 +16072,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- stable-arrangement-77:start -->
 - [Stable box rigidity](StableBoxRigidity/README.md). Dimension stability forces a unique ordinary blowup at equality and an explicit threshold gap otherwise, allowing generator dependent bases. Informal proof.
 <!-- stable-arrangement-77:end -->
+
+
+<!-- projective-completion-gap-69:start -->
+- [Sharp completion gap for nonspanning projective fibers](ProjectiveCompletionGap/README.md). In equal large dimensions the second extremum is exactly the maximum minus d times q to the power s minus two, plus one. In three or more parts all noncompletable equality cases come from changing the fibers through one tuple.
+<!-- projective-completion-gap-69:end -->
