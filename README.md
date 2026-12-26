@@ -16598,3 +16598,8 @@ A compact set of arbitrarily near-full measure simultaneously avoids a class of 
 <!-- proof-representation-questions:start -->
 - [Finite rank tests for module hyperfiniteness and almost isomorphism](RepresentationQuestions/Proof.md) proves the finite-field rank-test conjecture in Elek’s preprint using a finite packing polytope. It gives an amenable rank algebra with a nonhyperfinite limit of finite-module ranks and shows that the proposed embedding characterization cannot hold in both directions.
 <!-- proof-representation-questions:end -->
+
+
+<!-- proof-topology-questions:start -->
+- [A Hawaiian Whitehead theorem and compactified telescopes invisible to all shrinking spheres](TopologyQuestions/Proof.md) answers Karimov and Repovš’s Problems 5.2 and 5.3. For connected finite-dimensional compactifications a finite range of Hawaiian groups detects homotopy equivalences. In unbounded dimension continuum many homotopy types have trivial infinite Hawaiian group and infinite homotopy dimension.
+<!-- proof-topology-questions:end -->
