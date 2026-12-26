@@ -15772,3 +15772,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- local-extension-images-59:start -->
 - [Local cohomology tests and simultaneous codes](LocalExtensionImages/README.md). Polynomial isomorphism with bounded active supports and locally determined extension images, plus an exact realization of simultaneous binary code equivalences on quotient factors.
 <!-- local-extension-images-59:end -->
+
+
+<!-- proof-circuit-degree-diagrams:start -->
+- [Universal families in every nontrivial interval of circuit degrees](CircuitDegreeDiagrams/Proof.md) embeds each of three entire degree orders preserving finite nonempty joins into every nontrivial interval in any of them, continuously on representatives. One compact distributive lattice there realizes every compatible $F_\sigma$ system of finite join comparisons, and separately the dual comparisons.
+<!-- proof-circuit-degree-diagrams:end -->
