@@ -15050,3 +15050,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- proof-homology-of-block-systems:start -->
 - [Simplicial Segre products and disjoint blocks](HomologyOfBlockSystems/Proof.md) compares the Segre product of balanced complexes with their Cartesian product under local link homology bounds. The sharp comparison yields relative cell counts, a wedge decomposition and exact Cohen–Macaulay thresholds for simultaneous disjoint block systems.
 <!-- proof-homology-of-block-systems:end -->
+
+
+<!-- proof-vector-choice-geometry:start -->
+- [Uniformly persistent topology in sparse vector discrepancy](VectorChoiceGeometry/Proof.md) realizes every finite simplicial complex with a vertex as the rank-three optimum space modulo rotations and reflections for a normalized incidence matrix. A uniform retraction persists under row perturbations and positive slack. The same copy contracts in rank four.
+<!-- proof-vector-choice-geometry:end -->
