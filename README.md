@@ -16540,3 +16540,8 @@ A compact set of arbitrarily near-full measure simultaneously avoids a class of 
 <!-- proof-discrepancy-treewidth:start -->
 - [Rank realization and discrepancy inequalities at treewidth two](DiscrepancyTreewidth/Proof.md) gives an integer realization criterion over every field, including the binary exception, and polynomial-time validity for arbitrary projected discrepancy inequalities on anchored graphs of treewidth at most two in characteristic zero.
 <!-- proof-discrepancy-treewidth:end -->
+
+
+<!-- proof-unweighted-rank-universality:start -->
+- [Every effectively closed convex set as the whole optimal rate set of an undirected graph](UnweightedRankUniversality/Proof.md) realizes every nonempty co-c.e. closed convex subset of a cube up to rational affine isomorphism by all sum-optimal vector-linear rates, simultaneously over fields of characteristic different from two. Three unknown neighbors suffice. Countability of the extreme points is Π¹₁-complete even in dimension two.
+<!-- proof-unweighted-rank-universality:end -->
