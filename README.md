@@ -16923,3 +16923,8 @@ A compact set of arbitrarily near-full measure simultaneously avoids a class of 
 <!-- zoo-cross-129:start -->
 - [Exact finite convergence in the NPA hierarchy](FiniteNPAConvergence/README.md). Computable enumerability completeness at a fixed common game value and sharp mind-change bounds on finite value promises. Informal proofs.
 <!-- zoo-cross-129:end -->
+
+
+<!-- zoo-next-130:start -->
+- [Quantum advice separation at vanishing relative bias loss](RelativeAdviceAmplification/README.md). Exact advice budgets and a locally decoded dense family, including exponentially small biases. Informal proof.
+<!-- zoo-next-130:end -->
