@@ -15947,3 +15947,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- haemers-near-two-76:start -->
 - [Undecidable Haemers attainment arbitrarily close to two](HaemersNearTwo/README.md). Rigid optimal Kneser representations over every field and exact transfer from ratio three to two plus one over m for every m at least three. Informal proof.
 <!-- haemers-near-two-76:end -->
+
+
+<!-- pencil-threshold-72:start -->
+- [Extremal multiaffine pencils](MultiaffinePencilExtremizer/README.md). Exact characteristic zero threshold 1+1/n without a common divisor and a sharp carry-free formula at every Frobenius level in every positive characteristic. Informal proof.
+<!-- pencil-threshold-72:end -->
