@@ -16207,3 +16207,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- discrepancy-game-cone-84:start -->
 - [Positive-characteristic discrepancy cone](DiscrepancyGameCone/README.md). The cone consists exactly of games admitting nonnegative population-monotonic allocations. Fixed block sizes suffice for all limits, and rational interior points occur up to scale for single divisors. Informal proof.
 <!-- discrepancy-game-cone-84:end -->
+
+
+<!-- proof-geometric-estimates:start -->
+- [An exact exponential-size formula for the Tammes separation](GeometricEstimates/Proof.md) gives the optimum squared chord and an attaining packing for every N by univariate roots and trace signatures in deterministic 2^O(N) bit operations. The cosine at any balanced configuration of distinct points has degree at most 2^(6N−2). The computational bound extends to each fixed sphere dimension.
+<!-- proof-geometric-estimates:end -->
