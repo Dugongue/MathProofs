@@ -14830,3 +14830,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- filtered-tensor-realizations-29:start -->
 - [Filtered tensor canonization with correlated volume constraints](FilteredTensorRealizations/README.md). Informal proofs on arbitrary flag lengths, independent primal and dual supports, constrained stabilizer generators and canonical recursive behavior.
 <!-- filtered-tensor-realizations-29:end -->
+
+
+<!-- local-orbit-subspaces-28:start -->
+- [Local permutation actions on subspaces and cyclic records](LocalOrbitSubspaces/README.md). Informal proofs reducing simultaneous subspace canonization to two local actions at a time. The cyclic application permits unrestricted name groups with controlled local stabilizers and assumes the hierarchy theorem for general graphs.
+<!-- local-orbit-subspaces-28:end -->
