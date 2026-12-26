@@ -16555,3 +16555,8 @@ A compact set of arbitrarily near-full measure simultaneously avoids a class of 
 <!-- proof-discrepancy-universality:start -->
 - [Polish diagrams and the cohomology of projected discrepancy spaces](DiscrepancyUniversality/Proof.md) realizes every countable diagram of Polish spaces using two fixed restrictions and one real pin in a planar bipartite system of arbitrarily high girth and maximum degree three. With plane blocks the compact spaces instead admit a binary clause classification and a componentwise integral cohomology formula.
 <!-- proof-discrepancy-universality:end -->
+
+
+<!-- proof-optimal-graph-universality:start -->
+- [Finite graphs realizing compact real algebraic sets, their infinitesimal equations and a cohomological stability test](OptimalGraphUniversality/Proof.md) realizes all symmetric powers of each compact nonempty rationally defined real algebraic set by optimal graph projections. The same graph retains the local equations, has dimension-independent normalized Hilbert–Schmidt stability and admits an exact topological test for complex operator-norm stability.
+<!-- proof-optimal-graph-universality:end -->
