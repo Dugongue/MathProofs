@@ -15237,3 +15237,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- dilworth-realization-factor-43:start -->
 - [Sharp Dilworth factor for simultaneous free realizations](DilworthRealizationFactor/README.md). Informal proof over Artinian Gorenstein local rings. The sharp factor already occurs for unary sequences of Hankel inner rank one and for stars with every flattening of inner rank one.
 <!-- dilworth-realization-factor-43:end -->
+
+
+<!-- reachable-image-realizations-42:start -->
+- [Canonical recursive tensors through reachable images](ReachableImageRealizations/README.md). Polynomial time for bounded-exponent class-two external groups, without bounds on ranks, arities, state dimensions or recursion depth.
+<!-- reachable-image-realizations-42:end -->
