@@ -15367,3 +15367,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- degenerate-stars-43:start -->
 - [A quadratic symmetry gap for forest errors](DegeneracySymmetryGap/README.md). Optimal exact-rank loss of order r p + r^2 d + r over every field, even with arbitrary editing. Includes a lower bound for rank slack. Informal proof.
 <!-- degenerate-stars-43:end -->
+
+
+<!-- two-chart-tree-canonization-50:start -->
+- [Canonical tree realizations from two polynomial charts](TwoChartTreeCanonization/README.md). Informal polynomial construction for two-variable truncations, with optimal weighted choice among closed mixtures of original and extended row modules.
+<!-- two-chart-tree-canonization-50:end -->
