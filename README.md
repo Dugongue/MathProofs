@@ -15045,3 +15045,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- simultaneous-readings:start -->
 - [Independent readings at minimum entropy](SimultaneousReadings/Proof.md). Written proofs give the full entropy interval for balanced observations and prescribe the Kronecker factor for linear readings below full entropy.
 <!-- simultaneous-readings:end -->
+
+
+<!-- proof-homology-of-block-systems:start -->
+- [Simplicial Segre products and disjoint blocks](HomologyOfBlockSystems/Proof.md) compares the Segre product of balanced complexes with their Cartesian product under local link homology bounds. The sharp comparison yields relative cell counts, a wedge decomposition and exact Cohen–Macaulay thresholds for simultaneous disjoint block systems.
+<!-- proof-homology-of-block-systems:end -->
