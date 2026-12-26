@@ -15447,3 +15447,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- proof-colored-complex-invariants:start -->
 - [All skeleta and finite products in one colored flag complex](ColoredComplexInvariants/Proof.md) sends finite posets to balanced flag complexes preserving finite limits and full color-preserving automorphism groups. Cartesian products become simplicial Segre products. Every selection on $k$ colors maps by natural simple homotopy equivalences to the $(k-1)$-skeleton of the order complex, including on all fixed-point spaces.
 <!-- proof-colored-complex-invariants:end -->
+
+
+<!-- smith-rank-completion-53:start -->
+- [Constant directional rank with a nonadditive free rank gap](SmithRankCompletion/README.md). Informal exact formula for every direct sum of a three-by-three example and a reduction to homogeneous matrix completion. The directional lifting threshold is sharp.
+<!-- smith-rank-completion-53:end -->
