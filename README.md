@@ -15657,3 +15657,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- mixed-critical-periods-63:start -->
 - [Sharp quartic rank period in mixed orientations](MixedCriticalPeriods/README.md). Informal exact worst-case attainment law for critical quotient mixtures, with one integral construction working over every field.
 <!-- mixed-critical-periods-63:end -->
+
+
+<!-- logarithmic-deficit-57:start -->
+- [Divisorial factor rigidity](ValuativeFactorRigidity/README.md). Weighted projection inequalities, high-power common factors and all threshold equality centers for ideals of bounded individual degree. Informal proof.
+<!-- logarithmic-deficit-57:end -->
