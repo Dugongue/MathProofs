@@ -16082,3 +16082,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- rational-sharp-capacity-82:start -->
 - [Rational Shannon capacities with matching projective and Haemers certificates](RationalSharpCapacity/README.md). All sufficiently large values of each denominator admit matching Lovasz, projective and rational fractional Haemers witnesses. Includes capacity 19/2 on 42 vertices. Informal proof.
 <!-- rational-sharp-capacity-82:end -->
+
+
+<!-- divisorial-bl-78:start -->
+- [Divisorial nonlinear Brascamp-Lieb inequality](DivisorialBrascampLieb/README.md). Pointwise cotangent conditions control all restricted log discrepancies, with a quantitative correction, sharp linear converse and stable equality classification in characteristic zero. Informal proof.
+<!-- divisorial-bl-78:end -->
