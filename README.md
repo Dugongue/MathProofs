@@ -15892,3 +15892,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- proof-circuit-degree-dynamics:start -->
 - [Universal dynamics and infinite paths at two consecutive ranks](CircuitDegreeDynamics/Proof.md) realizes every compact metrizable system of countably many maps preserving a closed set by words in two column reindexings of one two-term matrix. Eventual rank loss and infinite survival with infinitely many uses of the second map simultaneously realize arbitrary $F_\sigma$ and analytic sets.
 <!-- proof-circuit-degree-dynamics:end -->
+
+
+<!-- heightmixedrepair-28:start -->
+- [Sharp deterministic simultaneous correction of unbounded rank bilinear forms at bounded site height](HeightMixedRepair/HeightRepair61.md). Informal mathematical proofs.
+<!-- heightmixedrepair-28:end -->
