@@ -15397,3 +15397,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- generic-line-hankel-bounds-51:start -->
 - [Rank-sensitive bounds for truncated-plane sequences](GenericLineHankelBounds/README.md). Informal two-sided determinantal estimate at arbitrary Hankel rank, sharp at every retained generic rank for truncation lengths congruent to one modulo three.
 <!-- generic-line-hankel-bounds-51:end -->
+
+
+<!-- proof-colored-topology-extensions:start -->
+- [One-facet subdivisions for all color selections of manifolds](ColoredTopologyExtensions/Proof.md) equalizes all flag counts on finite families of closed balanced combinatorial manifolds of common dimension and Euler characteristic. New vertices lie inside one chosen facet. The same subdivisions lift every homotopy equivalence to all selections and all simplicial Segre tests, with no restriction on fundamental groups. A boundary version starts with barycentric subdivision.
+<!-- proof-colored-topology-extensions:end -->
