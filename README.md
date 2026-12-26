@@ -16603,3 +16603,8 @@ A compact set of arbitrarily near-full measure simultaneously avoids a class of 
 <!-- proof-topology-questions:start -->
 - [A Hawaiian Whitehead theorem and compactified telescopes invisible to all shrinking spheres](TopologyQuestions/Proof.md) answers Karimov and Repovš’s Problems 5.2 and 5.3. For connected finite-dimensional compactifications a finite range of Hawaiian groups detects homotopy equivalences. In unbounded dimension continuum many homotopy types have trivial infinite Hawaiian group and infinite homotopy dimension.
 <!-- proof-topology-questions:end -->
+
+
+<!-- proof-stability-questions:start -->
+- [Nineteen directions force finite witnesses for quantum coloring of complex spheres](StabilityQuestions/Proof.md) proves Lalonde's conjecture for the joins of the nineteen-vertex graph with cliques. The obstruction holds for projections on any nonzero Hilbert space. For real spheres a finite set of directions suffices to extend every operator coloring at the ambient number of colors.
+<!-- proof-stability-questions:end -->
