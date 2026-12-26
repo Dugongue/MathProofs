@@ -16878,3 +16878,8 @@ A compact set of arbitrarily near-full measure simultaneously avoids a class of 
 <!-- classes-advice-120:start -->
 - [Selectors and logarithmic advice](SelectorsAndLogAdvice/README.md). Incomparabilities and exact census thresholds for instance complexity, selectivity and advice classes. Informal proof.
 <!-- classes-advice-120:end -->
+
+
+<!-- classes-count-121:start -->
+- [Intersecting counting oracles by common prime powers](CommonPrimeCounting/README.md). GapP and SPP intersection equalities, modular lowness, an exact all-oracle criterion and recursive oracle separations. Informal proof.
+<!-- classes-count-121:end -->
