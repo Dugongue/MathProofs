@@ -15347,3 +15347,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- bounded-degree-algebras-46:start -->
 - [Canonical algebras of bounded quiver degree](BoundedDegreeAlgebras/README.md). Polynomial time at every fixed degree and arrow multiplicity over each fixed finite field. For thin arrows the dependence on field size is polynomial. Includes a decomposition for bounded nonabelian composition factors.
 <!-- bounded-degree-algebras-46:end -->
+
+
+<!-- proof-design-symmetries:start -->
+- [First-order recovery and finite spectra in strongly regular graphs](DesignSymmetries/Proof.md) recovers arbitrary finite-signature structures with their finite subsets and parity by parameter-free first-order formulas. A sentence with at most 32 variable names realizes the exact spectrum transformation $n\mapsto 4^{kn+r}-1$ while retaining all isomorphism types and automorphism groups.
+<!-- proof-design-symmetries:end -->
