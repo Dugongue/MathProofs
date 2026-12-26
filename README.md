@@ -16335,3 +16335,8 @@ A compact set of arbitrarily near-full measure simultaneously avoids a class of 
 <!-- mixed-difference-92:start -->
 - [Mixed differences and growing translate covers](MixedDifferenceAvoidance/README.md). Arbitrary distinct sequences, every sufficiently long prefix almost surely, and measurable perturbations missing one coordinate. Informal proof.
 <!-- mixed-difference-92:end -->
+
+
+<!-- proof-similarity-geometry:start -->
+- [Sharp counts of missing blocks for families of contracting trajectories](SimilarityGeometry/Proof.md) gives a compact set of arbitrarily near-full volume in the unit cube forcing any prescribed sublinear count of disjoint missing blocks in common late windows. It handles low-complexity symbolic products of contracting similarities and positive matrices, finite alternatives and prescribed vanishing errors.
+<!-- proof-similarity-geometry:end -->
