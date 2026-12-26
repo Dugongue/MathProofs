@@ -16360,3 +16360,8 @@ A compact set of arbitrarily near-full measure simultaneously avoids a class of 
 <!-- proof-similarity-estimates:start -->
 - [Independent compact choices in rows of the Erdős similarity problem](SimilarityEstimates/Proof.md) constructs a perfect alphabet of packing dimension one and a compact set of arbitrarily near-unit length avoiding arrays with an independent letter at every entry and polynomial phases varying by column. No positive-length alphabet can have this property.
 <!-- proof-similarity-estimates:end -->
+
+
+<!-- local-word-95:start -->
+- [Local word counts and large individual gaps](LocalWordSimilarity/README.md). Simultaneous missing blocks under averaged gap control, including schedules with polynomial jumps and full global dictionaries. Informal proof.
+<!-- local-word-95:end -->
