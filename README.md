@@ -16638,3 +16638,8 @@ A compact set of arbitrarily near-full measure simultaneously avoids a class of 
 <!-- proof-prime-rank-algebra:start -->
 - [Hyperfinite module limits have prime amenable regular models](PrimeRankAlgebra/Proof.md) proves the converse proposed after Elek’s Conjecture 2 over finite fields. The target can be prime with extreme faithful rank and simple nonamenable completion. The forward implication fails even with these restrictions.
 <!-- proof-prime-rank-algebra:end -->
+
+
+<!-- proof-clause-graph-ranks:start -->
+- [Recovering parity equations from quantum three-colourings of clause graphs](ClauseGraphRanks/Proof.md) identifies model dimensions, colouring dimensions and uniform ranks for the six-vertex clause construction on ternary parity systems. The explicit 165-vertex expansion of the magic square has exactly the positive multiples of four as ranks.
+<!-- proof-clause-graph-ranks:end -->
