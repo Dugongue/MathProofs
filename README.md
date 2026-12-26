@@ -16212,3 +16212,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- proof-geometric-estimates:start -->
 - [An exact exponential-size formula for the Tammes separation](GeometricEstimates/Proof.md) gives the optimum squared chord and an attaining packing for every N by univariate roots and trace signatures in deterministic 2^O(N) bit operations. The cosine at any balanced configuration of distinct points has degree at most 2^(6N−2). The computational bound extends to each fixed sphere dimension.
 <!-- proof-geometric-estimates:end -->
+
+
+<!-- proof-diagram-realizations:start -->
+- [Toral rank over a short cohomology range and a sharp asymptotic from canonical curves](DiagramRealizations/Proof.md) proves the rational toral rank bound when the homotopy quotient has no degree-one cohomology and none above degree five. If $q$ is the rational Chern rank and $r$ the torus rank, the minimum total Betti number in this class is $(2\sqrt{2q/\pi}+O(1))2^r$. The estimate also permits sparse cohomology outside this range.
+<!-- proof-diagram-realizations:end -->
