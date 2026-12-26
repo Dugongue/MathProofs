@@ -16202,3 +16202,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- openintervalcorrection-28:start -->
 - [Exact correction across an open range of local error profiles](OpenIntervalCorrection/OpenRigidity68.md). Informal mathematical proofs.
 <!-- openintervalcorrection-28:end -->
+
+
+<!-- discrepancy-game-cone-84:start -->
+- [Positive-characteristic discrepancy cone](DiscrepancyGameCone/README.md). The cone consists exactly of games admitting nonnegative population-monotonic allocations. Fixed block sizes suffice for all limits, and rational interior points occur up to scale for single divisors. Informal proof.
+<!-- discrepancy-game-cone-84:end -->
