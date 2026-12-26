@@ -14770,3 +14770,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- orderedramseyscales-proof:start -->
 - [Off-diagonal ordered Ramsey numbers and chromatic separation](OrderedRamseyScales/Proof.md). For typical ordered perfect matchings of sizes $n\le m$ with $\log m\le n^{0.03}$, the logarithm of the Ramsey number has order $\log n\log m$. The written proof also gives exponential fractional chromatic number while excluding a complete interval minor of order $k$, with exponent linear in $k$.
 <!-- orderedramseyscales-proof:end -->
+
+
+<!-- narrowgaprange-proof:start -->
+- [Dependence range for prescribed gaps](NarrowGapRange/Proof.md). The optimal dependence range on the line for gaps in $(a,b)$ has order $ab/(b-a)$ with absolute constants. Written proof.
+<!-- narrowgaprange-proof:end -->
