@@ -16313,3 +16313,8 @@ Sufficient conditions for Frankl’s conjecture from log-submodular trace counts
 <!-- proof-union-closed-rigidity:start -->
 - [From separate column estimates to simultaneous rigidity in union-closed families](UnionClosedRigidity/Proof.md) uses two decompositions of a random pattern to control all column errors at once. At fixed sparse bias, linear error bounds give a fraction of the prescribed cube with unique canonical lifts independently of its dimension.
 <!-- proof-union-closed-rigidity:end -->
+
+
+<!-- mixed-similarity-90:start -->
+- [Polynomial images of sums of d + 1 infinite sets](MixedSimilarity/README.md). Simultaneous compact and periodic avoidance, independent bi-Lipschitz changes and an analytic extension by Taylor supports. Informal proofs.
+<!-- mixed-similarity-90:end -->
