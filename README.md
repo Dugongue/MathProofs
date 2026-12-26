@@ -16455,3 +16455,8 @@ A compact set of arbitrarily near-full measure simultaneously avoids a class of 
 <!-- conic-parameter-102:start -->
 - [Conic parameter threshold](ConicParameterThreshold/README.md). Quadratic solubility on every fixed curve versus two-parameter completeness, with simultaneous integral reductions for locally soluble quartics and a projective conic bundle version. Informal proof.
 <!-- conic-parameter-102:end -->
+
+
+<!-- quadratic-spectrum-103:start -->
+- [Quadratic degree spectrum](QuadraticDegreeSpectrum/README.md). Simultaneous prescribed conjunction and disjunction degrees for fixed norm forms and everywhere locally soluble smooth surfaces. Informal proof.
+<!-- quadratic-spectrum-103:end -->
