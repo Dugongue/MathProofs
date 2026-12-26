@@ -14800,3 +14800,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- sparserecoveryfields-28:start -->
 - [Low-rank recovery over arbitrary fields with corrupted sites](SparseRecoveryFields/SparsePlus28.md). Informal mathematical proofs.
 <!-- sparserecoveryfields-28:end -->
+
+
+<!-- block-recovery-28:start -->
+- [Recovery in arbitrarily large local spaces](LocalTensorRecovery/BlockRecovery.md). Equivariant low-rank recovery for bilinear blocks and higher-order arrays, including arbitrary-field guarantees with corrupted sites. Informal proofs.
+<!-- block-recovery-28:end -->
