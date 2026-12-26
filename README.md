@@ -15467,3 +15467,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- proof-spherical-choice-invariants:start -->
 - [A two-term threshold in all dimensions above two](SphericalChoiceInvariants/Proof.md) gives nonnegative rational unit-column matrices with at most two nonzeros per row. In every fixed dimension at least three the reflection on minimizers modulo rotations can be free with covering height linear in the number of columns.
 <!-- proof-spherical-choice-invariants:end -->
+
+
+<!-- all-field-sharp-46:start -->
+- [Sharp recovery over every field](AllFieldSharpRecovery/README.md). Optimal loss at all rank allowances for degenerate errors, unrestricted site dimensions and imperfect fields, without root extraction. Informal proof.
+<!-- all-field-sharp-46:end -->
