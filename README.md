@@ -15327,3 +15327,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- homogeneous-tree-hankel-ranks-48:start -->
 - [Rank-one tree behaviors with varying homogeneous degrees](HomogeneousTreeHankelRanks/README.md). Informal simultaneous realization bounds via denominator chains. Sharp for one sort with one constant and arbitrary positive arities over polynomial truncations in at least two variables.
 <!-- homogeneous-tree-hankel-ranks-48:end -->
+
+
+<!-- exactrankmixedrepair-28:start -->
+- [Deterministic rank-only simultaneous repair at the exact mixed threshold](ExactRankMixedRepair/ExactRank41.md). Informal mathematical proofs.
+<!-- exactrankmixedrepair-28:end -->
