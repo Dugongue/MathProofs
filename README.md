@@ -16918,3 +16918,8 @@ A compact set of arbitrarily near-full measure simultaneously avoids a class of 
 <!-- zoo-cross-128:start -->
 - [Adaptive table queries and AM](AdaptiveQuestionsAM/README.md). An unconditional AM characterization from projection bounds on successful paths, with weak adaptive TFNP applications. Informal proofs.
 <!-- zoo-cross-128:end -->
+
+
+<!-- zoo-cross-129:start -->
+- [Exact finite convergence in the NPA hierarchy](FiniteNPAConvergence/README.md). Computable enumerability completeness at a fixed common game value and sharp mind-change bounds on finite value promises. Informal proofs.
+<!-- zoo-cross-129:end -->
