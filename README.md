@@ -15232,3 +15232,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- proof-choice-space-extensions:start -->
 - [Persistent diagrams and their homotopy limits](ChoiceSpaceExtensions/Proof.md) realizes finite poset diagrams of flag complexes as planar minimum spaces of normalized incidence matrices and their restriction maps. Both homotopy limits and homotopy colimits split up to homotopy under uniform perturbations and slack. Every finitely generated integral homology diagram over a finite poset occurs in any prescribed positive degree.
 <!-- proof-choice-space-extensions:end -->
+
+
+<!-- dilworth-realization-factor-43:start -->
+- [Sharp Dilworth factor for simultaneous free realizations](DilworthRealizationFactor/README.md). Informal proof over Artinian Gorenstein local rings. The sharp factor already occurs for unary sequences of Hankel inner rank one and for stars with every flattening of inner rank one.
+<!-- dilworth-realization-factor-43:end -->
