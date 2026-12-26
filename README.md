@@ -16623,3 +16623,8 @@ A compact set of arbitrarily near-full measure simultaneously avoids a class of 
 <!-- proof-quantum-colour-dimensions:start -->
 - [Divisibility is the universal comparison law for rank-indexed quantum chromatic numbers](QuantumColourDimensions/Proof.md) proves that $\chi_q^{(s)}\le \chi_q^{(r)}$ holds on every graph exactly when $r$ divides $s$. It classifies the dimension sets of synchronous projection games and realizes them as both dimensions and uniform ranks of quantum three-colourings on graphs of bounded degree and pathwidth.
 <!-- proof-quantum-colour-dimensions:end -->
+
+
+<!-- proof-cayley-haemers-gap:start -->
+- [A simultaneous gap for fractional Haemers bounds on connected Cayley graphs](CayleyHaemersGap/Proof.md) gives arbitrarily large factors against both Lovász theta and bounded-block Haemers bounds simultaneously over all fields. The block limit can grow as any fixed positive power below one of the logarithm of the graph order.
+<!-- proof-cayley-haemers-gap:end -->
