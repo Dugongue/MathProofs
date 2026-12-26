@@ -16410,3 +16410,8 @@ A compact set of arbitrarily near-full measure simultaneously avoids a class of 
 <!-- proof-affine-scales:start -->
 - [Growing menus of nonlinear images under an average logarithmic gap bound](AffineScales/Proof.md) extends Kovač’s scalar criterion to simultaneous counts of missed points for growing families of nonlinear maps. The bounds hold for every common translation and allow independent radial multipliers from a perfect compact set of packing dimension one.
 <!-- proof-affine-scales:end -->
+
+
+<!-- proof-affine-recurrence:start -->
+- [Uniform logarithmic bounds for all sets of translating centers](AffineRecurrence/Proof.md) constructs a large compact set in which the translating centers for each nonzero dilation of any fixed infinite real pattern have upper box dimension zero. A logarithmic covering bound allows finite menus varying at every probe. A separate recurrence hypothesis suffices for complete avoidance. Written proof.
+<!-- proof-affine-recurrence:end -->
