@@ -15120,3 +15120,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- rankandsiterecovery-28:start -->
 - [Rank and site parameters alone suffice at the sharp mixed threshold](RankAndSiteRecovery/RankSite36.md). Informal mathematical proofs.
 <!-- rankandsiterecovery-28:end -->
+
+
+<!-- residue-ring-tree-realizations-39:start -->
+- [Simultaneous minimum free realizations over prime-power residue rings](ResidueRingTreeRealizations/README.md). Informal proofs of simultaneous state and bond minima and polynomial bit time canonization under external p-groups.
+<!-- residue-ring-tree-realizations-39:end -->
