@@ -16708,3 +16708,8 @@ A compact set of arbitrarily near-full measure simultaneously avoids a class of 
 <!-- proof-bipermanent-orders:start -->
 - [Exactly which rectangles admit standard bipermanent orders?](BipermanentOrders/Proof.md) classifies the matrix sizes in Grochow and Natarajan’s Question 9.6 over every field. In characteristic different from two the largest nontrivial case is two by three, and every order there has a six-variable Laurent description.
 <!-- proof-bipermanent-orders:end -->
+
+
+<!-- proof-polynomial-ordinal-presentations:start -->
+- [Comparing polynomial-time presentations of a fixed ordinal](PolynomialOrdinalPresentations/Proof.md) realizes every $\Sigma^0_2$ preorder by polynomial-time embeddings on one unary domain at any fixed infinite computable ordinal. Equivalent indices give orders isomorphic by finite permutations.
+<!-- proof-polynomial-ordinal-presentations:end -->
