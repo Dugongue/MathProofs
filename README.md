@@ -15357,3 +15357,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- proof-colored-topology:start -->
 - [A two-color criterion for all simplicial Segre products](ColoredTopology/Proof.md) characterizes natural homotopy equivalence for finite fundamental groups under selection connectivity bounds. The full obstruction beyond flag counts and a prescribed equivalence consists of Nielsen classes of two-color graphs. For finite solvable and finite simple groups the class condition is automatic.
 <!-- proof-colored-topology:end -->
+
+
+<!-- proof-planar-discrepancy-width:start -->
+- [The cohomology of sign cuts and a linear index at row width four](PlanarDiscrepancyWidth/Proof.md) identifies the mod-two algebra of cut classes on torus complements and realizes the complexes by nonnegative rational unit-column matrices. At width four the free reflection on connected planar minimum spaces can have covering height linear in the number of columns.
+<!-- proof-planar-discrepancy-width:end -->
