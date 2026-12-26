@@ -16102,3 +16102,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- fixed-theta-haemers-equality-83:start -->
 - [Nonsemidecidable equality with a prescribed rational Lovasz number above two](FixedThetaHaemersEquality/README.md). A strict all-field gap for fractional Haemers bounds. Shannon capacity can also be prescribed at each integer above two and all sufficiently large rationals of each denominator. Informal proofs.
 <!-- fixed-theta-haemers-equality-83:end -->
+
+
+<!-- proof-rank-dynamics-geometry:start -->
+- [One periodic matrix for every countable diagram](RankDynamicsGeometry/Proof.md) realizes arbitrary countable diagrams of compact metrizable spaces on fibres of one Gram entry, with strict column maps, at the least spatial and vector dimensions two and three. An exact criterion extends this to uncountable arrow sets, including all continuous self-maps of the Cantor set.
+<!-- proof-rank-dynamics-geometry:end -->
