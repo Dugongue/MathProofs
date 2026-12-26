@@ -14935,3 +14935,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- proof-vector-choice-continuations:start -->
 - [All compact homeomorphisms in one vector discrepancy problem](VectorChoiceContinuations/Proof.md) fixes a finite-range matrix on $\mathbb Z^3$. Varying one inner product realizes every compact metrizable homeomorphism on a rank-three optimum fibre modulo orthogonal transformations. Homeomorphism of the fibres has complete Polish orbit complexity. Rank four admits a translation invariant optimum.
 <!-- proof-vector-choice-continuations:end -->
+
+
+<!-- proof-graph-metric-continuations:start -->
+[Arbitrary thresholds for simultaneous graph alignment](GraphMetricContinuations/Proof.md) realizes every increasing rational profile on subfamilies that vanishes on pairs and smaller sets, up to one scale, in both worst and mean excess over optimal pairwise edit distance. Equidistant strongly regular Cayley graphs realize precisely the complexes with complete one-skeleton as their simultaneously optimal subfamilies.
+<!-- proof-graph-metric-continuations:end -->
