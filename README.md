@@ -16117,3 +16117,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- projective-deletion-hierarchy-70:start -->
 - [Exact deletion distances for projective relations](ProjectiveDeletionHierarchy/README.md). At distance t to the d from completion, the sharp deficit is d times q^(s-2) times t^(d-1) minus t^d throughout a growing range. All equality cases are disjoint box insertions with exact hyperplane intersections.
 <!-- projective-deletion-hierarchy-70:end -->
+
+
+<!-- proof-rank-symmetry-geometry:start -->
+- [When can every nonconstant map be an embedding?](RankSymmetryGeometry/Proof.md) shows that a closed permutation group can occur as the full homeomorphism group of such a compact space precisely when it admits a complete right-invariant metric. For entire restriction diagrams the nonconstant maps can consist exactly of prescribed embeddings followed or preceded as appropriate by the forced uniform limits.
+<!-- proof-rank-symmetry-geometry:end -->
