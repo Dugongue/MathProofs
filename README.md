@@ -16308,3 +16308,8 @@ Sufficient conditions for Frankl’s conjecture from log-submodular trace counts
 <!-- proof-union-closed-density:start -->
 - [Frankl's conjecture at density 17/80](UnionClosedDensity/Proof.md) proves the half-frequency conclusion at density at least 17/80 using a Fourier estimate from integrality, the antipodal boundary argument and Bai's local theorem. Written proof.
 <!-- proof-union-closed-density:end -->
+
+
+<!-- proof-union-closed-rigidity:start -->
+- [From separate column estimates to simultaneous rigidity in union-closed families](UnionClosedRigidity/Proof.md) uses two decompositions of a random pattern to control all column errors at once. At fixed sparse bias, linear error bounds give a fraction of the prescribed cube with unique canonical lifts independently of its dimension.
+<!-- proof-union-closed-rigidity:end -->
