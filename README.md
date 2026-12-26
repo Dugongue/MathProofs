@@ -15192,3 +15192,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- proof-alignment-actions:start -->
 [Induced subgraphs and simultaneous alignment in symplectic parameters](AlignmentActions/Proof.md) extends every graph to a strongly regular graph in one fixed parameter set for its order. Every isomorphism and every optimal alignment allowed by a prescribed permutation subgroup extends uniquely, even under independent relabeling of design points and blocks. The entire region of simultaneous comparison budgets is preserved up to scale.
 <!-- proof-alignment-actions:end -->
+
+
+<!-- commutator-images-40:start -->
+- [Small images from commutators](CommutatorImageFlags/README.md). Quadratic image bounds on explicit tensor subquotients when the third lower central subgroup has order a power of the field characteristic, with algebra canonization independent of radical length.
+<!-- commutator-images-40:end -->
