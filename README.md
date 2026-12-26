@@ -16718,3 +16718,8 @@ A compact set of arbitrarily near-full measure simultaneously avoids a class of 
 <!-- proof-section-curves:start -->
 - [A curved boundary for maximum sections on pairs and triples](SectionCurves/Proof.md) determines the full region of optimal section sizes for the two natural actions of the symmetric group on seven letters. It has a strictly convex arc with infinitely many exposed points and an irrational sharp constant at rational slope, even on connected graphs of arbitrarily large girth.
 <!-- proof-section-curves:end -->
+
+
+<!-- proof-reversible-coarse-graining:start -->
+- [Reversible cellular sources, local rewrites and exact block factors](ReversibleCoarseGraining/Proof.md) proves PSPACE-completeness at prescribed unary length and computably enumerable completeness over all lengths for nonconstant maps to any pointwise law with a fixed point and at least two periodic letters. Negative instances in the reductions are topologically mixing.
+<!-- proof-reversible-coarse-graining:end -->
