@@ -16152,3 +16152,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- sparse-modular-bases-84:start -->
 - [Sparse modular relations among orthogonal bases](SparseModularBases/README.md). Polynomial-size rational Shannon capacities with simultaneous matching Lovasz, projective and rational fitting certificates. A sparse basis-exchange proof works for every odd modulus. Informal proofs.
 <!-- sparse-modular-bases-84:end -->
+
+
+<!-- coordinate-shadow-intersections-71:start -->
+- [Intersections of coordinate shadows near Loomis-Whitney equality](CoordinateShadowIntersections/README.md). A sharp two-term bound on missing tuples admitted by pairs of shadows. This improves the projective deletion hierarchy to a linear range in the number of affected fibers relative to the hyperplane difference.
+<!-- coordinate-shadow-intersections-71:end -->
