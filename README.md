@@ -15847,3 +15847,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- stable-exterior-length-71:start -->
 - [Alternating forms with undecidable stable exterior length](StableExteriorLength/README.md). Bounded row support and degree-two entries over one fixed standard graded Gorenstein algebra of socle degree three. Informal proof.
 <!-- stable-exterior-length-71:end -->
+
+
+<!-- quadratic-extremizer-64:start -->
+- [One hypersurface minimizing every Frobenius level](QuadraticThresholdExtremizer/README.md). Sharp second threshold in every dimension and odd characteristic for ideals generated in individual degree two, via a carry-free digit criterion. Informal proof.
+<!-- quadratic-extremizer-64:end -->
