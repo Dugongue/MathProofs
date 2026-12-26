@@ -15080,3 +15080,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- fixed-block-jets:start -->
 - [Sharp local-global gap for jets](FixedBlockInterpolation/Jets.md), [constant-rank paths](FixedBlockInterpolation/ConstantRank.md) and [recovery in a supplied space](FixedBlockInterpolation/SuppliedSpace.md). Informal proofs include a sharp 5/4 bound for rational nodes with split cross maps, a constant geometric rank criterion and a common exceptional set of optimal order for a supplied row space.
 <!-- fixed-block-jets:end -->
+
+
+<!-- joint-module-lifts-37:start -->
+- [Module diagrams over a moving coefficient algebra](MovingAlgebraModules/README.md). A simultaneous lifting argument using small head or socle multiplicities, arbitrary submodules and spaces of maps, including nonsplit multiplication deformations.
+<!-- joint-module-lifts-37:end -->
