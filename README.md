@@ -14733,3 +14733,8 @@ Composition closure for the near-linear-width branching program bound of jet-com
 
 Partial notes on Frankl's union-closed sets conjecture (open). For a union-closed family of m sets on n points, let U count the pairs (S, j) with S a member, j outside S and S∪j not a member. The inequality U ≤ m·log₂(2ⁿ/m), which would strengthen Reimer's average size theorem, is a conjecture and is not proved here. Proved: a reformulation, a monotonicity lemma, the failure of a stronger form, and an exact formula for one compression step. Also a hand check of Theorem 1.5 of X. Bai's preprint on dense families, given his weight criterion. Status: small written hand proofs, not independently audited, no new case of Frankl's conjecture.
 <!-- frankl-missing-directions-notes:end -->
+
+
+<!-- rank-width-local-names-26:start -->
+- [Canonization with local names and the rank-width parameter](RankWidthCanonization/README.md). Informal proofs of a fixed-parameter canonization transfer assuming the equivariant hierarchy theorem, sharp hidden-flip recovery bounds, cyclic transport, switching and bilinear-system applications.
+<!-- rank-width-local-names-26:end -->
