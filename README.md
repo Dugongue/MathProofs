@@ -14695,3 +14695,10 @@ Works on the dual LP behind inner exponent 1/2 in jet-complexity/ai-complexity-n
 
 Frankl's union-closed sets conjecture (open). Proved: a finite configuration of sets either is Frankl-complete (it forces an abundant element among its own points), or the conjecture for families containing it is equivalent to the full conjecture. So assuming a member with three elements does not make the conjecture easier. The conjecture holds for fractional transversal number at most 2, and its case of fractional transversal number at most t is the full conjecture for every t > 2. Also a hand-made referee report on FranklThreePointTransversals, FranklSparseSeparatingFamilies and FranklPositiveDensity: all correct, with one priority correction. Status: written hand proofs; the new results are not independently audited.
 <!-- frankl-local-configuration-dichotomy:end -->
+
+
+<!-- frankl-reimer-boundary-and-symmetry:start -->
+## [FranklReimerBoundaryAndSymmetry](FranklReimerBoundaryAndSymmetry/README.md)
+
+Frankl's union-closed sets conjecture (open). Proved: a union-closed family of m sets has average member size at least ½log₂ m + ¼log₂3 · D̄, where D̄ is the average number of elements of a member whose removal leaves the family (Reimer's theorem is the first term). Consequences: a family on n points with average member size below n/2 has an element of influence bounded below in terms of the density m/2ⁿ only; a family with a transitive symmetry group and m ≥ n^(−0.37)·2ⁿ has every element in at least half its members, for n large. Status: written hand proofs, not independently audited.
+<!-- frankl-reimer-boundary-and-symmetry:end -->
