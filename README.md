@@ -15262,3 +15262,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- proof-segre-product-geometry:start -->
 - [Simultaneous stabilization of all color selections](SegreProductGeometry/Proof.md) uses contractible attachments of linear total size at fixed rank. Under the stated selection connectivity bounds, one stabilization realizes every homotopy equivalence naturally on all simplicial Segre products, with arbitrary fundamental group.
 <!-- proof-segre-product-geometry:end -->
+
+
+<!-- nilpotent-linear-43:start -->
+- [Polynomial canonization under nilpotent linear groups](NilpotentLinearCanonization/README.md). Balanced subgroup decompositions remove the nilpotency class bound for affine vectors, linear subspaces, recursive tensor systems and radical lifting over fixed fields with bounded exponent.
+<!-- nilpotent-linear-43:end -->
