@@ -15287,3 +15287,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- polynomial-loss-40:start -->
 - [Equivariant recovery with polynomial loss](PolynomialLossEquivariantRecovery/README.md). Deterministic fixed-parameter recovery with O(r p + r^2 (d+1)) deletions, over arbitrary fields and unrestricted site dimensions. Informal proof.
 <!-- polynomial-loss-40:end -->
+
+
+<!-- fiber-product-realizations-44:start -->
+- [Gluing recursive realizations over local fiber products](FiberProductRealizations/README.md). Informal proof sharing the full residual Hankel rank, with sharp additive branch costs for Gorenstein branches of Loewy length at least three.
+<!-- fiber-product-realizations-44:end -->
