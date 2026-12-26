@@ -15852,3 +15852,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- quadratic-extremizer-64:start -->
 - [One hypersurface minimizing every Frobenius level](QuadraticThresholdExtremizer/README.md). Sharp second threshold in every dimension and odd characteristic for ideals generated in individual degree two, via a carry-free digit criterion. Informal proof.
 <!-- quadratic-extremizer-64:end -->
+
+
+<!-- fractional-rank-three-spectra-72:start -->
+- [Fractional minimal rank three with arbitrary attainment sets](FractionalRankThreeSpectra/README.md). Uniform partial zero-one matrices realizing every additive attainment set with one unit of excess rank and an undecidability theorem. Informal proofs.
+<!-- fractional-rank-three-spectra-72:end -->
