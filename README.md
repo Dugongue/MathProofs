@@ -14719,3 +14719,10 @@ Paper 4 of jet-complexity/ai-complexity-notes, continued. (1) Site-by-site audit
 ### [JetComplexity_MonoidProgramAudit_20261225](JetComplexity_MonoidProgramAudit_20261225/README.md)
 Audit of Theorem M in JetComplexity_MonoidProgramLowerBound_20261225 (follows up jet-complexity/ai-complexity-notes Paper 2). Lemma 1 and the associativity-free soundness argument are confirmed. A gap is found in the remark that the linear case is unconditional: after the JMV substitution the linear form becomes a degree-O(1) polynomial. The conclusion is repaired trivially, since inner product is not of the form C(sum c_i x_i mod M) for any M < 2^{n/2}. Also proves MP[n/2+2] = P/poly, so Theorem M at encoding length n/2 is equivalent to NEXP not in P/poly. Informal; sections 2 and 3 are unconditional.
 <!-- jetcomplexity-monoidaudit-20261225:end -->
+
+
+<!-- jetcomplexity-bp-composition-closure-20261225:start -->
+### [JetComplexity_BranchingProgramCompositionClosure_20261225](JetComplexity_BranchingProgramCompositionClosure_20261225/README.md)
+
+Composition closure for the near-linear-width branching program bound of jet-complexity/ai-complexity-notes Paper 1 (AI-generated, unverified). Formulas over branching-program leaves (De Morgan over deterministic, full basis over parity, monotone over nondeterministic) and branching programs that query branching programs or formulas are simulated by single layered programs with additive or multiplicative width and polynomial length blow-up. Conditional on Paper 1, these combined models of superpolynomial size have correlation 2^{-N^{1-o(1)}} with an E^NP language. Informal, conditional, not independently audited.
+<!-- jetcomplexity-bp-composition-closure-20261225:end -->
