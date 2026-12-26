@@ -16012,3 +16012,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- every-rational-haemers-threshold-80:start -->
 - [Nonsemidecidable fractional Haemers thresholds at every rational value above two](EveryRationalHaemersThreshold/README.md). Quantitative uniform transfer of excesses, with a strict gap uniform over fields of characteristic different from two and no computable gap by graph order. Informal proof.
 <!-- every-rational-haemers-threshold-80:end -->
+
+
+<!-- proof-rank-dynamics:start -->
+- [A single periodic square lattice for all compact orthogonal actions of the permitted types](RankDynamics/Proof.md) realizes all compact metrizable closed filtrations of any fixed length by varying one Gram entry in a single translation invariant nearest-neighbor two-term matrix on the square lattice. The same matrix encodes every admissible compact orthogonal action.
+<!-- proof-rank-dynamics:end -->
