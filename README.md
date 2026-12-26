@@ -16097,3 +16097,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- errorprofilecorrection-28:start -->
 - [Exact simultaneous correction from local error profiles by a two-variable iteration](ErrorProfileCorrection/Profile65.md). Informal mathematical proofs.
 <!-- errorprofilecorrection-28:end -->
+
+
+<!-- fixed-theta-haemers-equality-83:start -->
+- [Nonsemidecidable equality with a prescribed rational Lovasz number above two](FixedThetaHaemersEquality/README.md). A strict all-field gap for fractional Haemers bounds. Shannon capacity can also be prescribed at each integer above two and all sufficiently large rationals of each denominator. Informal proofs.
+<!-- fixed-theta-haemers-equality-83:end -->
