@@ -15942,3 +15942,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- projective-spanning-boxes-64:start -->
 - [The exact density of spanning boxes in projective spaces](ProjectiveSpanningBoxes/README.md). A maximal mixed difference of hyperplane witnesses and an ordered cube completion argument give the sharp density one over the field size in every fixed number of parts and for all fixed opposite rank targets.
 <!-- projective-spanning-boxes-64:end -->
+
+
+<!-- haemers-near-two-76:start -->
+- [Undecidable Haemers attainment arbitrarily close to two](HaemersNearTwo/README.md). Rigid optimal Kneser representations over every field and exact transfer from ratio three to two plus one over m for every m at least three. Informal proof.
+<!-- haemers-near-two-76:end -->
