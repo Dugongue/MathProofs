@@ -15827,3 +15827,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- sharp-odd-63:start -->
 - [Sharp second thresholds in individual degree two](SharpQuadraticGap/README.md). The exact minimum above one half in every dimension in characteristics three and five and in ranges of dimensions in each odd characteristic. Informal proof.
 <!-- sharp-odd-63:end -->
+
+
+<!-- fixed-ring-undecidable-attainment-70:start -->
+- [Undecidable attainment over one fixed finite commutative local ring](FixedRingUndecidableAttainment/README.md). Empty versus cofinite attainment sets with rank uncertainty at most one, using one algebra with radical cube zero. Informal proofs.
+<!-- fixed-ring-undecidable-attainment-70:end -->
