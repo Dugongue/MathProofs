@@ -15487,3 +15487,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- exactrankdistance-28:start -->
 - [Exact matrix rigidity and rank identification from minimum row and column supports](ExactRankDistance/RankDistance46.md). Informal mathematical proofs.
 <!-- exactrankdistance-28:end -->
+
+
+<!-- degree-cost-47:start -->
+- [Sharp recovery with simultaneous degree costs](DegreeCostFrontier/README.md). A single minimax formula for edge counts, maximum degree, degeneracy and arbitrary lists of degree moments at every rank allowance. Informal proof.
+<!-- degree-cost-47:end -->
