@@ -16738,3 +16738,8 @@ A compact set of arbitrarily near-full measure simultaneously avoids a class of 
 <!-- logarithmic-incidence-105:start -->
 - [Logarithmic incidence at every prime](LogarithmicIncidence/README.md). Conditional on the He-Jian independence assertions. Algebraic Chabauty loci, Hilbert-Samuel functions and generic ranks for vector extensions. Informal proof.
 <!-- logarithmic-incidence-105:end -->
+
+
+<!-- abelian-gap-107:start -->
+- [Coset fibres at one link](AbelianBroadcastGap/README.md). Near-linear separation for arbitrary identical finite abelian key groups and nonlinear decoders, with conditional all-prime arithmetic precision formulas. Informal proof.
+<!-- abelian-gap-107:end -->
