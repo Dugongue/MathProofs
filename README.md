@@ -15492,3 +15492,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- degree-cost-47:start -->
 - [Sharp recovery with simultaneous degree costs](DegreeCostFrontier/README.md). A single minimax formula for edge counts, maximum degree, degeneracy and arbitrary lists of degree moments at every rank allowance. Informal proof.
 <!-- degree-cost-47:end -->
+
+
+<!-- proof-degree-order-invariants:start -->
+- [One copy of a countable lattice supporting all its extensions](DegreeOrderInvariants/Proof.md) fixes the lattice and both endpoints in three nonuniform degree orders. It realizes up to continuum many extensions of size at most $\aleph_1$ disjointly off the lattice, proves compactness for constraints over these parameters, and characterizes infinite joins and meets of the copy.
+<!-- proof-degree-order-invariants:end -->
