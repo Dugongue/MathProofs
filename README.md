@@ -14771,6 +14771,9 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
   - [Products of apolar kernels](GenericFormsCritical/Half.md) improve the mixed-degree threshold after $m$ quadrics to any fixed $B<B_0\approx0.30170$, with unrestricted counts.
   - [Critical powers](GenericFormsCritical/CriticalPowers.md) give the full Nicklasson comparison at $2^m$ generators in $m+1$ variables for common resulting degree above the stated cutoff, with base degrees at least $\max(1,\lfloor(m+1)/4\rfloor)$ in characteristic zero or the indicated large characteristics.
   - [Secant dimensions and decompositions](GenericFormsCritical/SecantFibers.md) classify all expressions of each fixed type for a general sum of two-factor products in the indicated characteristic-zero range.
+  - [Perfect-power counts](GenericFormsCritical/GridPowers.md) give the full powers comparison for $s^m$ generators under explicit thresholds. In characteristic zero, $s^3$ general points of $\mathbf P^3$ with common multiplicity $\mu\ge\max(1,\binom s3)$ have the expected Hilbert function in every degree.
+  - [Mixed power decompositions](GenericFormsCritical/MixedPowers.md) recover all base lines from the first tangent space in the stated range.
+  - [Homogeneous compositions](GenericFormsCritical/Composition.md) recover the span of inner forms from osculating spaces and classify all decompositions of a general output for the specified families and degree ranges.
 <!-- genericformscritical-proof:end -->
 
 
