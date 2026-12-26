@@ -15972,3 +15972,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- pencil-staircase-73:start -->
 - [Extremal multiplier and test ideal staircase](ExtremalMultiplierStaircase/README.md). Simultaneous sharp bounds on every box Hilbert function for coprime multiaffine systems, attained by one pencil across all characteristics. Informal proof.
 <!-- pencil-staircase-73:end -->
+
+
+<!-- stable-kneser-splitting-78:start -->
+- [Stable splitting of Kneser representations over arbitrary fields](StableKneserSplitting/README.md). An exact coordinate summand outside dimension linear in the numerical defect. Every sufficiently large optimal block representation splits off a coordinate copy. Informal proof.
+<!-- stable-kneser-splitting-78:end -->
