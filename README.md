@@ -15542,3 +15542,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- finite-module-behaviors-52:start -->
 - [Canonical recursive behaviors over finite rings](FiniteModuleBehaviors/README.md). Simultaneous minimum state and bond modules over commutative rings of prime-power characteristic, with bounded-factor external actions. All free ranks also attain their minima over chain rings with free inputs.
 <!-- finite-module-behaviors-52:end -->
+
+
+<!-- mixed-critical-smith-sums-57:start -->
+- [Sharing a critical Smith rank defect across opposite orientations](MixedCriticalSmithSums/README.md). Informal exact formula for direct sums of two critical types in opposite orientations, using a common low-rank lift of their leading obstructions.
+<!-- mixed-critical-smith-sums-57:end -->
