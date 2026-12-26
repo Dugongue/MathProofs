@@ -14810,3 +14810,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- proof-hadamard-graph-encodings:start -->
 [Robust Hadamard graphs and circuit separations](HadamardGraphEncodings/Proof.md) constructs $2^{\Omega(N\log N)}$ cospectral distance-regular graphs at orders $N=4^{d+1}$ for large $d$, pairwise $\Omega(N^2)$ edge edits apart under arbitrary relabeling. It gives equivalent graph formulations of $\mathrm{NEXP}\not\subseteq\mathrm{TC}^0_{\rm nu}$ and $\mathrm{NSUBEXP}\not\subseteq\mathrm{NC}^1_{\rm nu}$. The corresponding circuit lower bounds are conditional on those separations.
 <!-- proof-hadamard-graph-encodings:end -->
+
+
+<!-- proof-colored-matching-homology:start -->
+- [Colored matching complexes](ColoredMatchingHomology/Proof.md) gives vertex decompositions and integral homology bases of cross-polytope boundaries for compatible matroid bases. For disjoint blocks of total size $R$ in $j$ colors, the $p$th FI-homology of the top cycles vanishes above $R+j+p$ ground elements. Ordinary chessboards attain the bound in every degree.
+<!-- proof-colored-matching-homology:end -->
