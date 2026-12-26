@@ -15597,3 +15597,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- finite-threshold-53:start -->
 - [Finite-list threshold for Gram correction](FiniteGramThreshold/README.md). At one less than maximal rank drop there are at most three corrections on each endpoint set. One step further admits a continuum. Informal proof.
 <!-- finite-threshold-53:end -->
+
+
+<!-- solvable-group-multiplicities-54:start -->
+- [Solvable groups by simple multiplicity](SolvableGroupMultiplicities/README.md). Canonical tables and full automorphism groups in time polynomial per system of multiplicity flags. Bounded simple multiplicity outside successive Frattini subgroups suffices for polynomial time.
+<!-- solvable-group-multiplicities-54:end -->
