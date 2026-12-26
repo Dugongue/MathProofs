@@ -16032,3 +16032,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- toric-width-75:start -->
 - [Toric cancellation and exact Newton ranges](ToricCancellationBound/README.md). A valuation inequality in all characteristics and a mixed multiplier ideal formula with independently chosen lattice directions and no nondegeneracy hypothesis. Informal proof.
 <!-- toric-width-75:end -->
+
+
+<!-- exact-projective-fibers-68:start -->
+- [Exact extremizers for nonspanning projective fibers](ExactProjectiveFibers/README.md). Exact maximum in unequal dimensions, classification by semilinear projections with kernel choices, a global form for equal large dimensions and completion below an explicit finite gap.
+<!-- exact-projective-fibers-68:end -->
