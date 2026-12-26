@@ -16067,3 +16067,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- twolevelcorrection-28:start -->
 - [Sharp matrix correction with two levels of local error allowances](TwoLevelCorrection/TwoLevels64.md). Informal mathematical proofs.
 <!-- twolevelcorrection-28:end -->
+
+
+<!-- stable-arrangement-77:start -->
+- [Stable box rigidity](StableBoxRigidity/README.md). Dimension stability forces a unique ordinary blowup at equality and an explicit threshold gap otherwise, allowing generator dependent bases. Informal proof.
+<!-- stable-arrangement-77:end -->
