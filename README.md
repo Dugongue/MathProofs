@@ -15977,3 +15977,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- stable-kneser-splitting-78:start -->
 - [Stable splitting of Kneser representations over arbitrary fields](StableKneserSplitting/README.md). An exact coordinate summand outside dimension linear in the numerical defect. Every sufficiently large optimal block representation splits off a coordinate copy. Informal proof.
 <!-- stable-kneser-splitting-78:end -->
+
+
+<!-- projective-fiber-discrepancy-66:start -->
+- [Power-law face discrepancy for projective relations](ProjectiveFiberDiscrepancy/README.md). Near-maximal relations with every coordinate fiber nonspanning have exact semilinear lifts of their chosen hyperplanes on most random restrictions, strong face discrepancy bounds and asymptotically independent fixed arrays.
+<!-- projective-fiber-discrepancy-66:end -->
