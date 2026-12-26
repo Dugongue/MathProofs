@@ -14825,3 +14825,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- proof-nonuniform-circuit-degrees:start -->
 - [Universal intervals of nonuniform circuit degrees](NonuniformCircuitDegrees/Proof.md) proves that every strict interval supports a complete $K_\sigma$ preorder for the stated oracle models. One decidable language outside the ordinary class suffices to realize all $\Sigma^0_2$ preorders by polynomial-time length restrictions. The applications to NEXP and NSUBEXP are equivalences.
 <!-- proof-nonuniform-circuit-degrees:end -->
+
+
+<!-- filtered-tensor-realizations-29:start -->
+- [Filtered tensor canonization with correlated volume constraints](FilteredTensorRealizations/README.md). Informal proofs on arbitrary flag lengths, independent primal and dual supports, constrained stabilizer generators and canonical recursive behavior.
+<!-- filtered-tensor-realizations-29:end -->
