@@ -15065,3 +15065,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- local-quiver-path-actions-37:start -->
 - [Local path actions for algebras with permutable vertices](LocalQuiverPathActions/README.md). An informal canonization bound polynomial in the image order on a single surviving path orbit, in addition to quiver canonization. The proof handles ungraded lifts and splits off the scalar contribution.
 <!-- local-quiver-path-actions-37:end -->
+
+
+<!-- intrinsic-block-35:start -->
+- [Intrinsic block recovery](IntrinsicBlockRecovery/README.md). Polynomial-time equivariant recovery for unbounded site dimensions over arbitrary fields. The deletion bound is linear in the corruption and degeneracy budgets for fixed rank. Informal proof.
+<!-- intrinsic-block-35:end -->
