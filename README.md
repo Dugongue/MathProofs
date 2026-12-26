@@ -16127,3 +16127,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- real-bl-80:start -->
 - [Sharp stability for real valuations](SharpValuationBrascampLieb/README.md). An exact two-parameter inequality for fixed nonlinear maps, with all facets forced by divisorial valuations of weights one and two. Informal proof.
 <!-- real-bl-80:end -->
+
+
+<!-- heightoneprofiles-28:start -->
+- [Unrestricted error profiles at height one via support quantiles](HeightOneProfiles/Quantiles66.md). Informal mathematical proofs.
+<!-- heightoneprofiles-28:end -->
