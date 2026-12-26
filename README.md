@@ -14850,3 +14850,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- proof-sparse-choice-extensions:start -->
 - [Optimal vector colourings in adjacent ranks](SparseChoiceExtensions/Proof.md) realizes arbitrary closed subsets of Cantor space and shifts of finite type as rank-$r$ colourings attaining a universal lower bound, modulo orthogonal transformations, for every $r\ge 2$. Decoding tolerates a fixed error. Rank $r+1$ always has an explicit optimum.
 <!-- proof-sparse-choice-extensions:end -->
+
+
+<!-- robustprincipalrecovery-28:start -->
+- [Exact and robust low-rank recovery by disjoint pivot trials](RobustPrincipalRecovery/RobustPivot28.md). Informal mathematical proofs.
+<!-- robustprincipalrecovery-28:end -->
