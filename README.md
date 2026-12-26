@@ -14890,3 +14890,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- proof-vector-choice-crossings:start -->
 - [Compact spaces as optimal vector colourings](VectorChoiceCrossings/Proof.md) realizes every compact metric space modulo orthogonal transformations at rank $r\ge3$, with a finite matrix for every finite simplicial complex. The same rational alphabet and row and column bounds of 8 and 92 work in all ranks. Rank $r+1$ always attains the lower bound.
 <!-- proof-vector-choice-crossings:end -->
+
+
+<!-- proof-graph-metric-crossings:start -->
+[Every finite rational metric in strongly regular Cayley graphs](GraphMetricCrossings/Proof.md) realizes all distances up to one scale by edge edits under arbitrary relabeling. The graphs share a group, parameters and automorphisms. For a shortest-path presentation the optimal alignments modulo automorphisms correspond to shortest paths, and simultaneous optimal labeling is equivalent to a distance-preserving spanning tree.
+<!-- proof-graph-metric-crossings:end -->
