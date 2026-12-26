@@ -15747,3 +15747,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- unattained-inner-rank-67:start -->
 - [A fixed two-by-two matrix with unattained asymptotic inner rank](UnattainedInnerRank/README.md). Informal exact formula for every direct sum in every characteristic over one integral algebra of rank 43. No finite repetition attains the limit in characteristic zero.
 <!-- unattained-inner-rank-67:end -->
+
+
+<!-- proof-flag-complex-extensions:start -->
+- [A single finite test for persistent realization of diagrams](FlagComplexExtensions/Proof.md) shows that the least incidence cost for one explicit discrete diagram controls all finite flag diagrams with uniform persistence. Up to absolute factors both costs equal one plus the smallest degree of connected graphs faithfully representing the opposite category.
+<!-- proof-flag-complex-extensions:end -->
