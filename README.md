@@ -15577,3 +15577,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- critical-quotient-mixtures-59:start -->
 - [Exact mixed direct sums with critical one-dimensional quotients](CriticalQuotientMixtures/README.md). Informal integer covering formula for arbitrary critical types and their transposes with one-dimensional quotient on the exceptional side. The asymptotic rank is attained at a finite repetition.
 <!-- critical-quotient-mixtures-59:end -->
+
+
+<!-- highrankrigidity-28:start -->
+- [High-rank rigidity and finite-field lower bounds independent of fixed target rank](HighRankRigidity/HighRankRigidity50.md). Informal mathematical proofs.
+<!-- highrankrigidity-28:end -->
