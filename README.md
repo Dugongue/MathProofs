@@ -14945,3 +14945,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- principalagreementcores-28:start -->
 - [Equivariant principal recovery by agreement cores at the sharp global error scale](PrincipalAgreementCores/AgreementCore31.md). Informal mathematical proofs.
 <!-- principalagreementcores-28:end -->
+
+
+<!-- graded-piece-canonization-33:start -->
+- [Graded images in partially cut tensor networks](GradedPieceCanonization/README.md). An informal canonization argument charging actual ranks only at selected bonds. It allows coupled filtered actions with independent unrestricted spaces and includes optimal cut selection for complete flags.
+<!-- graded-piece-canonization-33:end -->
