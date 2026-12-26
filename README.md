@@ -16052,3 +16052,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- proof-rank-universality-extensions:start -->
 - [Exact distances on spaces of rank-three Gram minima](RankUniversalityExtensions/Proof.md) simultaneously prescribes the compact topology and the supremum distance up to one absolute rational factor. The exact conditions are lower semicontinuity of the metric and continuity and nonexpansiveness of the maps. Every compact metric space of diameter at most one occurs.
 <!-- proof-rank-universality-extensions:end -->
+
+
+<!-- proof-rank-diagram-extensions:start -->
+- [Exactly which module diagrams occur under the full homeomorphism groups?](RankDiagramExtensions/Proof.md) characterizes integral Čech cohomology with actions and restrictions at any fixed degree at least two. Every finite chain complex of countable abelian groups occurs by restriction across ranks of one matrix, with its full group of chain automorphisms.
+<!-- proof-rank-diagram-extensions:end -->
