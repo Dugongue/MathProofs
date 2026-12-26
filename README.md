@@ -15085,3 +15085,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- joint-module-lifts-37:start -->
 - [Module diagrams over a moving coefficient algebra](MovingAlgebraModules/README.md). A simultaneous lifting argument using small head or socle multiplicities, arbitrary submodules and spaces of maps, including nonsplit multiplication deformations.
 <!-- joint-module-lifts-37:end -->
+
+
+<!-- local-tree-response-actions-38:start -->
+- [Local graded actions on infinite tree behavior](LocalTreeResponseActions/README.md). Informal proofs of canonization by the group image on one active response at a time and a finite list of compressed basis terms testing every simultaneous external movement.
+<!-- local-tree-response-actions-38:end -->

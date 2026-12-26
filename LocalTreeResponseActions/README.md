@@ -1,0 +1,92 @@
+# Local graded actions on infinite tree behavior
+
+We study equivalence of multilinear recursive systems by a single external change of coordinates. The parameter concerns the external spaces visible in **one tree response**. Internal state dimensions, tensor ranks, recursion depth, and the total number of external spaces need no bound. We also extract a polynomial list of concrete basis terms that detects the entire set of successful movements. A term in the list may itself have exponentially many leaves, represented by an acyclic description.
+
+The proof combines [compressed tree discrepancies](../UnipotentTensorBehaviors/README.md) and [local graded images](../GradedPieceCanonization/README.md). The new step is to search first among **blocks of terms** by spans and then inside one block by a second span search. The second search works for sums of discrepancies chosen during group elimination.
+
+## 1. Model and parameters
+
+Fix a coordinatized finite field $F$ of order $q$ and characteristic $p$. States belong to finitely many vector spaces. Each labeled operation is multilinear with one state output and ordered inputs, each a child of specified state sort or an independent external argument in a specified $V_i$ or $V_i^*$. Constants are allowed. Observations are scalar linear functionals on individual sorts. Ground terms are all finite trees with compatible labels, sorts and external choices. A system's behavior $X$ is the collection of answers on all admissible observed terms.
+
+Operation tensors may be given by local arrays on prescribed binary trees of their slots, including the output. Corresponding operations have common layouts. All arrays, bases, group generators and field data count toward the explicit bit length $N$. Input terms have no sharing restriction. When we use acyclic descriptions of witnesses, sharing just abbreviates repeated subtrees.
+
+A fixed generator-given subgroup $G\le\prod_i\mathrm{GL}(V_i)$ preserves a fixed flag at each space. Use adapted bases and the reversed annihilator flag on each dual. A movement acts on behavior by $(gX)(t)=X(g^{-1}t)$, applying the shared movement at all occurrences and the inverse transpose convention on covectors. Let $M$ bound the order of the image on each individual flag quotient, taking all order bounds at least one.
+
+Reduce each system by reachability and context observability. Let $m_X$ be the sum of its reduced state dimensions. A **block** $B$ specifies an observation, the entire operation tree, and a grade index at every external leaf. Its coordinates are all choices of one adapted basis element of the specified grade at every leaf. In addition to this coordinate array, consider the full restriction obtained by allowing the whole initial flag subspace through the specified grade at each position.
+
+Call $B$ active for $X$ if this full restriction is nonzero. Activity is invariant under $G$, and the block can be active even when its particular array is zero. Let $D_B$ be the tensor product action on arrays induced by the indicated successive quotients, with the duality appropriate to input evaluation. Define
+$$
+L_h(X)=\max\big(\{1\}\cup\{|D_B(G)|: B\text{ active for }X,\ \operatorname{height}(B)\le h\}\big).
+$$
+A root operation without child states has height one. No value of this parameter is required by the procedure.
+
+**Theorem 1.** A canonical minimum realization, a witnessing movement and generators of the external stabilizer are computable deterministically in bit time
+$$
+\big(N M L_{2m_X}(X)\big)^{O(1)}.
+$$
+The polynomial exponent is absolute. The output has minimum state dimensions and minimum bond dimensions on the prescribed layouts.
+
+**Theorem 2.** For two systems put $h=m_X+m_Y$ and $L=\max(L_h(X),L_h(Y))$. In time $(NML)^{O(1)}$ one can find the full coset of $g$ with $gX=Y$, or determine emptiness. In the same bound one obtains a list of at most
+$$
+(1+\lfloor\log_2|G|\rfloor)
+(1+L+\lfloor\log_p|G|\rfloor)
+$$
+basis terms with observations, of height at most $h$, such that for **every** $g\in G$, agreement of $gX$ with $Y$ on just this list is equivalent to agreement everywhere. Each listed term has a polynomial-size acyclic description.
+
+These parameters can be small in large products of unrelated groups. If every active tree uses at most $d$ distinct nonscalar grade actions, each of image order at most $M$, then $L_h\le(q-1)M^d$ for the relevant height. Repeated occurrences of the same action, even in dual form, need only its single image. All scalar contributions multiply to one scalar. In particular separate recursive subsystems may each involve different large numbers of repetitions without paying the order of their simultaneous product.
+
+## 2. Reduction and ordered span lists
+
+For reduction, form the reachable spans by forward closure under operations and the spans of one-hole context functionals on those spaces by backward closure from observations. Quotient each reachable span by the common annihilator of its context functionals. All operations descend by multilinearity and the closure of contexts. The quotient is the span of formal terms modulo combinations on which every context vanishes. This proves minimality and uniqueness up to the isomorphisms sending term values to their counterparts. Restrictions and quotient sections on individual slots show that every reduced cut rank is minimal. These arguments and their compressed implementation are given in [canonical minimum realizations](../RecursiveTensorRealizations/README.md), Theorem 1. For classical background see [Minimisation of Multiplicity Tree Automata](https://arxiv.org/abs/1410.5352).
+
+For several systems, evaluate on a common term by their direct sum. An operation on a tuple of child states applies each system's operation to its projections of the child states, with shared external arguments, then returns all the outputs. On a given layout the tensor is a sum of the corresponding operations with projections and inclusions on the state slots. Sums of networks of one layout use direct sums on bonds with local arrays supported on matching summands. Thus a polynomial number of systems costs polynomial size. Terminal linear combinations of answers use one combined observation. For two systems the paired reachable spans stabilize by height $h$, since a round of no growth is permanent. Hence checking all basis terms through this cap suffices for each proposed movement. The statement holds simultaneously for every movement since none changes the reduced dimensions.
+
+Order blocks at each sort and height cap by root operation label and lexicographically by the argument tuple. A child label in that tuple is a block without observation at cap one lower. External labels use increasing grade order. At the outside use the observation order first. Within a fixed block order basis assignments lexicographically by the same recursive slot order.
+
+We will use two searches.
+
+**Outer search.** For a linear combination of answers, find the earliest block with a nonzero array. Retain, at each sort and height cap, the first independent evaluation vectors from the list of all blocks, using all their coordinates in block order. Within one label retain any basis for the additional directions, with pointers to assignments that realize the vectors.
+
+To justify compression, if a child value is omitted it is a linear combination of retained values with earlier or equal block labels. Substitution in any parent uses no later label. A tuple using several omitted values is dealt with separately in each slot. Consequently for every block prefix the span of the retained evaluations through that prefix is exactly its full span.
+
+At operations of high arity do the same inside the local network. Direct it toward the output. Each incoming candidate carries its partial tuple of labels in the original slot order. Combine candidates at a node by contraction, sort by merged partial tuple and retain independent vectors. Replacing a discarded local vector by a combination of no later partial tuples keeps the total tuple no later for fixed exterior choices, even when the slots interleave. The rest of a tree acts linearly on that edge. This proves preservation of every prefix span, with only as many retained vectors per edge as its dimension. Merge the final lists over operations in order. A first nonzero terminal observation therefore occurs in the first detected block. Only one vector with nonzero observation there is needed to locate the block.
+
+**Inner search.** For a prescribed block find the first nonzero scalar entry of a linear combination of answer arrays. Use the same construction on the acyclic description of the block with operations and grades fixed. Now the ordered labels are basis assignments within grades. Each occurrence of a shared child may independently choose from its retained list. Retaining earlier evaluations is exact by the same substitution argument. A first nonzero entry is realized by a retained assignment. For an $F$-valued entry one may subsequently inspect the first nonzero prime-field coordinate.
+
+There are polynomially many retained labels and vectors in both constructions. In the outer search they point to retained labels at smaller height caps. In the inner search they point to retained assignments at children of the prescribed description. A shared node is processed once. In either search, lexicographic comparison of descriptions from different runs uses memoized comparisons of pairs of nodes. A chosen term can be evaluated on a translated system without expansion. The inner search does not require writing arbitrary linear functionals on a huge tensor product.
+
+## 3. One block under a remaining group
+
+For a movement $g$ evaluation on an argument of grade $j$ expands the inverse transformation into its grade-$j$ part and lower grades. Thus a block transforms by its diagonal tensor action plus a linear function of earlier blocks. Suppose a current subgroup $K$ fixes those earlier blocks of the current behavior $X'$ throughout its orbit. At the selected block, with current value $x$, the remaining action is affine
+$$
+x\longmapsto D_B(g)x+c_g\qquad (g\in K),
+$$
+where the translation depends on the fixed prefix. The same formula applies at every point in this orbit. We only process a block when a generator changes it or when it differs from the prescribed target. Such a block is active on at least one side. For a changed block, either its original or moved array is nonzero and the whole restriction is invariantly nonzero.
+
+Here are the necessary group operations. The filtered matrix subgroup procedure in [graded piece canonization, Section 2](../GradedPieceCanonization/README.md) works in polynomial time in $MN$. Briefly, use successive identity tests of the diagonal blocks and then prime-field coordinates of strict upper blocks by increasing distance from the diagonal. On the kernel of prior tests each is a homomorphism into a group of size at most $M$ or into the prime additive group. Sift by storing one lift per encountered diagonal image and one normalized pivot per additive test. Close under products at diagonal tests, pivot powers at additive tests and conjugation of later lifts by earlier ones. Backward induction on the tests gives membership and generator reduction. At an additive test binary powering avoids enumeration of the prime field.
+
+Enumerate $D_B(K)$ with lifts and obtain generators of its kernel $K_0$ by Schreier's lemma. There is no need to write the long Kronecker product. Normalize each invertible leaf matrix by its first nonzero entry and record the product of the removed scalars. Two such products are equal exactly when all corresponding normalized matrices and the total scalar agree, by uniqueness of nonzero pure tensor factors up to scalars. Check the individual equalities once per occurring type and grade, and compute the scalar product recursively on the block description, counting every occurrence. For a block with no external arguments the image is trivial. This enumeration costs polynomial time in $N,M$ and the image order.
+
+On $K_0$, displacement of $x$ is an additive homomorphism. Its generator values are differences of answer arrays on this same block. Any prime-field linear combination of those differences is tested by the inner search on a direct sum. Keep coefficient lists relative to a fixed set of generators throughout elimination. Select the first nonzero prime-field position across the current list, normalize there and clear it from the other elements. Repetition yields an echelon basis of the translation space $W$, with explicit pivot terms. Its dimension is at most $\lfloor\log_p|G|\rfloor$. Every image vector has a lift by products of generator powers. To generate the displacement kernel, take the normal closure in $K_0$ of the quotients of original generators by their chosen basis-lift expressions, together with commutators and $p$th powers of basis lifts. The quotient by this closure is elementary abelian of rank at most $\dim_{\mathbb F_p}W$ and maps onto $W$, proving exactness. Normal closure by conjugation and membership uses at most $\log_2|G|$ strict enlargements.
+
+For canonization take each linear-image lift, move $X'$ by it, and use a translation to make the block zero at the pivots of $W$. This selects a unique value in each additive coset. The pivot positions are intrinsic to $W$ in the fixed coordinate order. Compare the resulting block candidates by the inner search on their differences and evaluation at the first differing position. Keep the least candidate. All winning movements are the union of the corresponding translates of the displacement kernel. Translate this union to contain identity and retain the representatives and component generators. This is the full block stabilizer since the translated union is already a group.
+
+For comparison with a target $y$ take the same linear trials and test whether the necessary difference to $y$ lies in $W$. Pivot elimination followed by the inner zero test decides this exactly. All successes give the entire coset for this block or the empty set.
+
+## 4. Full canonization
+
+Begin from $X$ with $G$ and height cap $2m_X$. Use the outer search on each current generator versus the current behavior. Take the earliest differing block over all these tests. Its prefix is fixed by the current subgroup by triangularity. It is the earliest block that varies anywhere in the orbit. Normalize it by Section 3, move the system by a winner and retain the target stabilizer. The normalized block depends only on the orbit because the action on the block is affine with a common prefix and the translation space is independent of the starting point in that orbit. Choices of witness leave the remaining data in a single orbit of the retained subgroup.
+
+Each step strictly shrinks the group, so at most $\lfloor\log_2|G|\rfloor$ steps occur. Use the accumulated movement on the original arrays rather than iterating direct sums. At termination every generator fixes every tested-height answer, hence the entire behavior by the cutoff. The group is its exact stabilizer, since every previously fixed block is part of the final answer. Conjugate by the witness to return source generators.
+
+For a canonical realization choose, in each reduced sort, the first independent term evaluations in the fixed original coordinate convention at height cap $m_X$. They span by reachability and their choices are intrinsic under the unique reduced state isomorphism. For this step order individual basis choices directly at external input positions, using the inner style of ordered lists without fixing a block. Each retained term again has a polynomial description. Change to these state bases. For an intrinsic serialization on each operation layout use the first independent complementary coordinate contractions at each edge as support basis. The test for independence uses the bond space modulo the kernel of the subtree map, found by taking the annihilator of the spanned subtree rows. Read the internal arrays by evaluating parent bases on independent evaluation rows of the two child bases. This procedure and its bit bound are detailed in [compressed tree discrepancies, Section 3](../UnipotentTensorBehaviors/README.md). It attains all cut ranks. This proves Theorem 1.
+
+## 5. A finite test suite for all movements
+
+Start comparison with the entire group and cap $h=m_X+m_Y$. Maintain a coset $K g_0$ of candidates, so the current behavior is $X'=g_0X$. Find the earliest block where either $X'$ differs from $Y$ or a generator of $K$ changes $X'$. If there is none, all the remaining candidates succeed. Otherwise Section 3 applies.
+
+For this block form a prime-field list consisting of a basis of $W$ and the differences to $y$ of all linear-image lift values. Every candidate difference belongs to the span of this list. Use the inner echelon procedure to select pivot positions for that span. Testing the whole scalar answer at each indicated position tests all those prime-field entries and therefore detects zero difference exactly on this candidate coset. Store these basis terms with their observations. There are at most $L+\lfloor\log_p|G|\rfloor$ of them in this step.
+
+Impose the block equality by the transporter calculation of Section 3. If impossible, the accumulated list rejects every movement. Otherwise retain the successful coset. Inductively this is exactly the set satisfying all terms stored so far, **including** for movements that ceased to be candidates earlier. A successful imposition strictly shrinks the subgroup because either the identity trial on $X'$ failed or a generator moved the block. There can be at most one final failed imposition. This proves the list bound and all claims of Theorem 2. $\square$
+
+**Why an image-size term can be necessary.** Let a cyclic group of order $l$ permute the standard basis of $F^l$ regularly, with the one-step flag. Use a single operation on an external vector returning its first coordinate in a scalar state and observe that scalar. The target returns zero. There are no operations using child states. Every basis query rejects exactly one movement, so any suite of basis terms deciding all movements needs at least $l$ terms. Here the diagonal image order is $l$. The example concerns basis terms specifically. An arbitrary vector query can carry more information.
