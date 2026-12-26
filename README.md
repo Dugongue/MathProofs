@@ -15887,3 +15887,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- proof-symmetry-representation-bounds:start -->
 - [The exact induced extension bound in four-variable rigid strongly regular graphs](SymmetryRepresentationBounds/Proof.md) attains the maximum list size of q − 1 at order q² − 1 for all sufficiently large powers of two q. Every graph on that list extends, with common four-variable formulas naming every vertex. Four variables also suffice for ordered universal hosts at the counting threshold.
 <!-- proof-symmetry-representation-bounds:end -->
+
+
+<!-- proof-circuit-degree-dynamics:start -->
+- [Universal dynamics and infinite paths at two consecutive ranks](CircuitDegreeDynamics/Proof.md) realizes every compact metrizable system of countably many maps preserving a closed set by words in two column reindexings of one two-term matrix. Eventual rank loss and infinite survival with infinitely many uses of the second map simultaneously realize arbitrary $F_\sigma$ and analytic sets.
+<!-- proof-circuit-degree-dynamics:end -->
