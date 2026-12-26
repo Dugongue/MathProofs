@@ -16303,3 +16303,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 
 Sufficient conditions for Frankl’s conjecture from log-submodular trace counts, generator incidence and Möbius parity. Includes an equality classification under the trace hypothesis and a weighted bound for triple supports. Informal proofs for restricted classes.
 <!-- frankl-trace-entropy:end -->
+
+
+<!-- proof-union-closed-density:start -->
+- [Frankl's conjecture at density 17/80](UnionClosedDensity/Proof.md) proves the half-frequency conclusion at density at least 17/80 using a Fourier estimate from integrality, the antipodal boundary argument and Bai's local theorem. Written proof.
+<!-- proof-union-closed-density:end -->
