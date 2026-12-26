@@ -16753,3 +16753,8 @@ A compact set of arbitrarily near-full measure simultaneously avoids a class of 
 <!-- proof-finite-factor-graphs:start -->
 - [Division by a finite p-cardinal is equivalent to P = PSPACE](FiniteFactorGraphs/Proof.md) proves that for every fixed factor of size at least two, cancellation of polynomial-time equipollence on all languages is equivalent to $\mathsf P=\mathsf{PSPACE}$. A reversible graph construction makes integer counts on short portions of infinite paths exclude one of three possible outputs of a polynomial-space computation.
 <!-- proof-finite-factor-graphs:end -->
+
+
+<!-- proof-polynomial-cancellation-dynamics:start -->
+- [Polynomial-time cardinal cancellation by half-turns, interval parity and prefix refinement](PolynomialCancellationDynamics/Proof.md) proves cancellation for two copies via fast jumps on finite cycles with known period multiples or size-constrained jumps on double rays. It includes polynomial-activity automata and gives an independent prefix criterion for every finite number of copies.
+<!-- proof-polynomial-cancellation-dynamics:end -->
