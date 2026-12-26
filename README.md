@@ -15757,3 +15757,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- proof-discrepancy-space-extensions:start -->
 - [Arbitrary involutions and rank strata](DiscrepancySpaceExtensions/Proof.md) realizes every countable diagram of nonempty compact metrizable spaces with involutions in each dimension at least six by two-term vector discrepancy. The lower-rank stratum is exactly the fixed set, and all maps act by reindexing columns. Finite simplicial diagrams have finite realizations.
 <!-- proof-discrepancy-space-extensions:end -->
+
+
+<!-- mixed-degree-endpoint-61:start -->
+- [Endpoint test ideals in every characteristic](MixedDegreeTestIdeals/README.md). When the degree cap has nontrivial prime-to-characteristic part, the entire endpoint test ideal depends only on the gcd of the generators. Informal proof.
+<!-- mixed-degree-endpoint-61:end -->
