@@ -15807,3 +15807,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- universal-unattained-rank-68:start -->
 - [One integral matrix with unattained asymptotic inner rank over every field](UniversalUnattainedRank/README.md). Informal construction giving exactly l + 1 on l copies, even over a fixed finite local ring. Includes a general translation of matrix equations to equality in a free factorization bound.
 <!-- universal-unattained-rank-68:end -->
+
+
+<!-- undecidable-inner-rank-attainment-69:start -->
+- [Undecidable attainment with one unit of rank uncertainty](UndecidableInnerRankAttainment/README.md). Two-by-two matrices of asymptotic inner rank one over local commutative algebras with radical cube zero. Informal proof over every field.
+<!-- undecidable-inner-rank-attainment-69:end -->
