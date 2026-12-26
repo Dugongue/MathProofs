@@ -16257,3 +16257,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- proof-union-closed-structure:start -->
 - [Many strict majorities in large union-closed families of bounded height](UnionClosedStructure/Proof.md) proves a polynomial lower bound on the number of strict majorities at each fixed height for sufficiently large families. It gives quantitative bounds for breadth and Littlestone dimension. The unrestricted conjecture remains open in this work. Written proofs.
 <!-- proof-union-closed-structure:end -->
+
+
+<!-- proof-union-closed-lattices:start -->
+- [Average rarity with one rooted set per element](UnionClosedLattices/Proof.md) proves the mean-size bound of Hachimori and Kashiwabara for a single rule per root and classifies equality. The estimate holds on all downward subfamilies and includes a quantitative hitting inequality after complementation.
+<!-- proof-union-closed-lattices:end -->
