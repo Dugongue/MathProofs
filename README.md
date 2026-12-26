@@ -15332,3 +15332,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- exactrankmixedrepair-28:start -->
 - [Deterministic rank-only simultaneous repair at the exact mixed threshold](ExactRankMixedRepair/ExactRank41.md). Informal mathematical proofs.
 <!-- exactrankmixedrepair-28:end -->
+
+
+<!-- sharp-degree-42:start -->
+- [Sharp equivariant recovery under bounded-degree errors](SharpDegreeRecovery/README.md). Optimal order r(d+1) + p + r p/(k+1) at rank r+k, even for unrestricted blocks and arbitrary fields. Informal proof.
+<!-- sharp-degree-42:end -->
