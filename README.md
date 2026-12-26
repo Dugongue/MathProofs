@@ -14865,3 +14865,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- proof-matching-complex-extensions:start -->
 - [Exact thresholds for colored disjoint blocks](MatchingComplexExtensions/Proof.md) determines when a board with total demand $R$ in $j$ colors is Cohen–Macaulay for $N\ge R$. The threshold is $R+j-1$. For every demand vector, explicit cycles split off a free summand of tableau rank in FI-homology at $N=R+j+p$ in every degree $p$.
 <!-- proof-matching-complex-extensions:end -->
+
+
+<!-- sharpspreadthreshold-28:start -->
+- [Sharp deterministic recovery from bounded row and column errors](SharpSpreadThreshold/SpreadThreshold29.md). Informal mathematical proofs.
+<!-- sharpspreadthreshold-28:end -->
