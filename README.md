@@ -15407,3 +15407,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- robustbasisgame-28:start -->
 - [Singly exponential rank bounds for sharp simultaneous repair via a robust basis game](RobustBasisGame/RobustGame43.md). Informal mathematical proofs.
 <!-- robustbasisgame-28:end -->
+
+
+<!-- proof-design-symmetry-extensions:start -->
+- [Which diagrams of groups are restriction diagrams?](DesignSymmetryExtensions/Proof.md) characterizes the countable categories admitting every diagram of closed permutation groups by restriction along invariant induced embeddings. An exact test for individual diagrams also applies to suborders of circuit degrees closed under joins and all existing finite meets.
+<!-- proof-design-symmetry-extensions:end -->
