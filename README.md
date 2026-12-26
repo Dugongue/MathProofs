@@ -15462,3 +15462,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- proof-compact-symmetry-diagrams:start -->
 - [Full homeomorphism groups of curves and planar minimum spaces](CompactSymmetryDiagrams/Proof.md) realizes diagrams of closed permutation groups by restriction between entire path-connected curves of planar minima. A single Gram pin continuously parametrizes closed families over compact zero-dimensional spaces, including all graphs on the natural numbers with exact recovery of all isomorphisms.
 <!-- proof-compact-symmetry-diagrams:end -->
+
+
+<!-- proof-spherical-choice-invariants:start -->
+- [A two-term threshold in all dimensions above two](SphericalChoiceInvariants/Proof.md) gives nonnegative rational unit-column matrices with at most two nonzeros per row. In every fixed dimension at least three the reflection on minimizers modulo rotations can be free with covering height linear in the number of columns.
+<!-- proof-spherical-choice-invariants:end -->
