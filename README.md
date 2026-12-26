@@ -15402,3 +15402,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- proof-colored-topology-extensions:start -->
 - [One-facet subdivisions for all color selections of manifolds](ColoredTopologyExtensions/Proof.md) equalizes all flag counts on finite families of closed balanced combinatorial manifolds of common dimension and Euler characteristic. New vertices lie inside one chosen facet. The same subdivisions lift every homotopy equivalence to all selections and all simplicial Segre tests, with no restriction on fundamental groups. A boundary version starts with barycentric subdivision.
 <!-- proof-colored-topology-extensions:end -->
+
+
+<!-- robustbasisgame-28:start -->
+- [Singly exponential rank bounds for sharp simultaneous repair via a robust basis game](RobustBasisGame/RobustGame43.md). Informal mathematical proofs.
+<!-- robustbasisgame-28:end -->
