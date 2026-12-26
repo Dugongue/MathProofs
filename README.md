@@ -16723,3 +16723,8 @@ A compact set of arbitrarily near-full measure simultaneously avoids a class of 
 <!-- proof-reversible-coarse-graining:start -->
 - [Reversible cellular sources, local rewrites and exact block factors](ReversibleCoarseGraining/Proof.md) proves PSPACE-completeness at prescribed unary length and computably enumerable completeness over all lengths for nonconstant maps to any pointwise law with a fixed point and at least two periodic letters. Negative instances in the reductions are topologically mixing.
 <!-- proof-reversible-coarse-graining:end -->
+
+
+<!-- proof-sparse-cardinal-arithmetic:start -->
+- [Rational cuts for Dedekind p-finiteness and polynomial-time well-orders](SparseCardinalArithmetic/Proof.md) realizes exactly the $\Sigma^0_2$ lower cuts containing zero on P languages and gives exact scaling and translation laws. On sparse domains the zero cut, Dedekind p-finiteness and the order version of Schröder–Bernstein at type $\omega+\omega$ are equivalent.
+<!-- proof-sparse-cardinal-arithmetic:end -->
