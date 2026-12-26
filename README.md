@@ -16420,3 +16420,8 @@ A compact set of arbitrarily near-full measure simultaneously avoids a class of 
 <!-- proof-affine-probes:start -->
 - [Radial gaps among affine and polynomial copies](AffineProbes/Proof.md) gives annuli at every surviving parameter where all other copies nearly fix the image of a prescribed accumulation point. It yields radial gaps on differentiable curves of polynomial parameters with nonzero velocity at an accumulation point.
 <!-- proof-affine-probes:end -->
+
+
+<!-- proof-affine-returns:start -->
+- [Frequent misses of nonlinear images outside small sets of translating centers](AffineReturns/Proof.md) gives sharp sublinear counts of missed rows on common windows for arbitrary lacunary sequences, including vector-valued analytic germs of mixed orders. The exceptional centers have Hausdorff dimension zero. Growing menus admit a logarithmic covering bound for eventual failure. Written proof.
+<!-- proof-affine-returns:end -->
