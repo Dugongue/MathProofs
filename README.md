@@ -15762,3 +15762,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- mixed-degree-endpoint-61:start -->
 - [Endpoint test ideals in every characteristic](MixedDegreeTestIdeals/README.md). When the degree cap has nontrivial prime-to-characteristic part, the entire endpoint test ideal depends only on the gcd of the generators. Informal proof.
 <!-- mixed-degree-endpoint-61:end -->
+
+
+<!-- matroidboxthreshold-28:start -->
+- [The sharp high-rank threshold and face discrepancy for matroid boxes in any number of parts](MatroidBoxThreshold/MatroidBoxes57.md). Informal mathematical proofs.
+<!-- matroidboxthreshold-28:end -->
