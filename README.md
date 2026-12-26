@@ -14985,3 +14985,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- projectivepivotrecovery-28:start -->
 - [Synthetic projective pivots for deterministic recovery with large outlier sets](ProjectivePivotRecovery/ProjectivePivot32.md). Informal mathematical proofs.
 <!-- projectivepivotrecovery-28:end -->
+
+
+<!-- intrinsic-initial-algebra-33:start -->
+- [Intrinsic initial products of ungraded local algebras](IntrinsicInitialAlgebras/README.md). A splitting criterion, deformation algorithm and polynomial case for unmarked local algebra tables over finite fields, including nonsplit examples with large tangent layers.
+<!-- intrinsic-initial-algebra-33:end -->
