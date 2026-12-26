@@ -16480,3 +16480,8 @@ A compact set of arbitrarily near-full measure simultaneously avoids a class of 
 <!-- proof-slope-slicing:start -->
 - [One null set for simultaneous sections at every magnification](SlopeSlicing/Proof.md) constructs a null countable union of closed sets preserving slope concentration up to any prescribed slow loss in countably many simultaneous polynomial sections. It gives an all-dilation removal test using a single translation family.
 <!-- proof-slope-slicing:end -->
+
+
+<!-- proof-slope-recurrence:start -->
+- [Sparse binary words and simultaneous recurrence in the slopes of affine copies](SlopeRecurrence/Proof.md) proves that after arbitrarily small deletion, every surviving copy has nearly maximal binary word counts in its original log-slope fibre under simultaneous open phase conditions on the actual slope. Digit positions may be arbitrarily sparse. One subsequence serves all retained copies and all prescribed countably many tests. Written proof.
+<!-- proof-slope-recurrence:end -->
