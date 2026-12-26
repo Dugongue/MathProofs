@@ -16142,3 +16142,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- proof-rank-universality-geometry:start -->
 - [The sharp starting dimension for long rank filtrations](RankUniversalityGeometry/Proof.md) proves that for k ≥ 3 the least starting dimension for arbitrary closed filtrations with k rank increases is k + 1. Two-term matrices of column support at most seven attain it, also for diagrams and finite simplicial data. The construction gives the corresponding orthogonal action classification.
 <!-- proof-rank-universality-geometry:end -->
+
+
+<!-- proof-rank-dynamics-distances:start -->
+- [A fixed periodic matrix preserving distances, topologies and compositions](RankDynamicsDistances/Proof.md) realizes every countable diagram of nonexpansive continuous maps of compact metrizable spaces equipped with lower semicontinuous metrics of diameter at most one. One Gram entry selects the object, all distances have one common scale, and column selections compose exactly.
+<!-- proof-rank-dynamics-distances:end -->
