@@ -4,7 +4,7 @@ Consider $a\ge 1$ observed symmetric matrices of order $n$ over any field. An ex
 
 **Theorem.** Put $b=p+r(4d+1)$. There is a deterministic algorithm using $f(b)(an+1)^{O(1)}$ operations for positive $n$, independent of field size. It returns symmetric slices of joint rank at most $r$. For every explanation, deleting at most $5rz=O(rb)$ sites makes every returned slice equal to its ideal principal restriction. Here $z$ is the single-slice bound $Z(4d+1)$ in the [scalar proof](Scalar.md). The common set may depend on the explanation. It need not contain all declared corruption sites. Field arithmetic and equality have unit cost.
 
-**Why a factor of $r$ can be necessary.** Take $r$ zero observations on $r$ disjoint groups of $p$ sites each. One explanation is zero. Another has in slice $j$ the all-ones square on group $j$ and zeros elsewhere. Its joint rank is $r$, and corrupting the corresponding group in each slice suffices with $d=0$. The union of the two common deletion sets for any simultaneous answer must contain every site, by the diagonals. One set therefore has size at least $rp/2$. For $pge r$ this matches the stated order up to constants.
+**Why a factor of $r$ can be necessary.** Take $r$ zero observations on $r$ disjoint groups of $p$ sites each. One explanation is zero. Another has in slice $j$ the all-ones square on group $j$ and zeros elsewhere. Its joint rank is $r$, and corrupting the corresponding group in each slice suffices with $d=0$. The union of the two common deletion sets for any simultaneous answer must contain every site, by the diagonals. One set therefore has size at least $rp/2$. For $p\ge r$ this matches the stated order up to constants.
 
 ## A support bound
 

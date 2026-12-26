@@ -15075,3 +15075,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- trustedmatrixgluing-28:start -->
 - [Optimal double and triple support thresholds for gluing all trusted squares](TrustedMatrixGluing/TrustedGluing34.md). Informal mathematical proofs.
 <!-- trustedmatrixgluing-28:end -->
+
+
+<!-- fixed-block-jets:start -->
+- [Sharp local-global gap for jets](FixedBlockInterpolation/Jets.md), [constant-rank paths](FixedBlockInterpolation/ConstantRank.md) and [recovery in a supplied space](FixedBlockInterpolation/SuppliedSpace.md). Informal proofs include a sharp 5/4 bound for rational nodes with split cross maps, a constant geometric rank criterion and a common exceptional set of optimal order for a supplied row space.
+<!-- fixed-block-jets:end -->
