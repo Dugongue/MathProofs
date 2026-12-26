@@ -14768,7 +14768,7 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 
 
 <!-- orderedramseyscales-proof:start -->
-- [Off-diagonal ordered Ramsey numbers and chromatic separation](OrderedRamseyScales/Proof.md). For typical ordered perfect matchings of sizes $n\le m$ with $\log m\le n^{0.03}$, the logarithm of the Ramsey number has order $\log n\log m$. The written proof also gives exponential fractional chromatic number while excluding a complete interval minor of order $k$, with exponent linear in $k$.
+- [Off-diagonal ordered Ramsey numbers](OrderedRamseyScales/Range.md). For typical ordered perfect matchings on $n\le m$ vertices with $\log m\le n^{1/2-\epsilon}$ for fixed $0<\epsilon<1/2$, the logarithm of the Ramsey number has order $\log n\log m$. The [chromatic separation proof](OrderedRamseyScales/Proof.md) gives exponential fractional chromatic number while excluding complete interval minors. Written proofs.
 <!-- orderedramseyscales-proof:end -->
 
 
