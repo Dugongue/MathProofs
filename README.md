@@ -15342,3 +15342,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- two-variable-hankel-lattices-49:start -->
 - [Simultaneous Hankel realization by a two-variable lattice](TwoVariableHankelLattices/README.md). Informal proof for arbitrary answers over two-variable truncations. A bordered determinant yields simultaneous bounds at all ranks and sharp branching examples at rank one.
 <!-- two-variable-hankel-lattices-49:end -->
+
+
+<!-- bounded-degree-algebras-46:start -->
+- [Canonical algebras of bounded quiver degree](BoundedDegreeAlgebras/README.md). Polynomial time at every fixed degree and arrow multiplicity over each fixed finite field. For thin arrows the dependence on field size is polynomial. Includes a decomposition for bounded nonabelian composition factors.
+<!-- bounded-degree-algebras-46:end -->
