@@ -15171,3 +15171,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- tree-alphabet-39:start -->
 - [Hidden letter types in tree behavior](SparseTreeAlphabet/README.md). Canonical minimum free realization up to alphabet permutations with minor-free interaction errors, parameterized by type count and excluded minor size. Informal proof.
 <!-- tree-alphabet-39:end -->
+
+
+<!-- proof-lattice-degree-actions:start -->
+- [When do noisy observations have a greatest common circuit degree?](LatticeDegreeActions/Proof.md) gives an exact bottleneck criterion for finite lists of observations of independent random tables. Almost surely in three nonuniform circuit models, either a component label gives the ambient meet or no countable family of common lower degrees is cofinal. The result is simultaneous over all sequences of alphabet partitions.
+<!-- proof-lattice-degree-actions:end -->
