@@ -15472,3 +15472,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- all-field-sharp-46:start -->
 - [Sharp recovery over every field](AllFieldSharpRecovery/README.md). Optimal loss at all rank allowances for degenerate errors, unrestricted site dimensions and imperfect fields, without root extraction. Informal proof.
 <!-- all-field-sharp-46:end -->
+
+
+<!-- cyclic-coefficient-ranks-54:start -->
+- [Cyclic commutators and polynomial completion ranks](CyclicCoefficientRanks/README.md). Informal universal bound and exact completion costs for central coefficient intervals in the stated residue range, with exact free ranks for repeated truncated-plane matrices.
+<!-- cyclic-coefficient-ranks-54:end -->
