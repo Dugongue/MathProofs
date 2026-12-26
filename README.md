@@ -16267,3 +16267,12 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- proof-union-closed-estimates:start -->
 - [Sharp entropy for union-closed families on an absolute interval](UnionClosedEstimates/Proof.md) proves the Bernoulli entropy bound for all marginal caps up to 1/100, independently of family size. It characterizes equality and controls near equality through conditional entropies in every coordinate order and uniform distances between incidence columns.
 <!-- proof-union-closed-estimates:end -->
+
+
+<!-- frankl-disjoint-minima:start -->
+### Frankl's conjecture with disjoint minimal members
+
+[Classification by number and size](FranklDisjointMinima/Proof.md) · Three disjoint minimal nonempty members of size at most six, or four of size at most three, force an abundant point when these are all the minimal nonempty members. Three disjoint 7-sets, four disjoint 4-sets and five disjoint triples as the only minimal nonempty members each give a problem equivalent to the full conjecture.
+
+[A free seven among thirteen points](FranklDisjointMinima/FreeSeven.md) · Through 656 members, if every seven of some thirteen points contain a nonempty member, an abundant point exists. Includes an integer certificate. Both proofs are informal. The general conjecture remains open.
+<!-- frankl-disjoint-minima:end -->
