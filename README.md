@@ -15507,3 +15507,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- rankdistanceextremizers-28:start -->
 - [Classification of the extremizers for support-constrained matrix rigidity](RankDistanceExtremizers/RankExtremes47.md). Informal mathematical proofs.
 <!-- rankdistanceextremizers-28:end -->
+
+
+<!-- critical-smith-lifting-55:start -->
+- [The first obstruction to constant directional Smith rank](CriticalSmithLifting/README.md). Informal classification at the critical degree by one linear system, plus a finite general criterion and a quantitative bound with a constant leading space.
+<!-- critical-smith-lifting-55:end -->
