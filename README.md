@@ -16330,3 +16330,8 @@ Sufficient conditions for Frankl’s conjecture from log-submodular trace counts
 
 A compact set of arbitrarily near-full measure simultaneously avoids a class of arrays with column-dependent polynomial shears. Includes a sparse example without approximate three-by-three additive grids. Informal proof for a restricted class.
 <!-- erdos-similarity-windows:end -->
+
+
+<!-- mixed-difference-92:start -->
+- [Mixed differences and growing translate covers](MixedDifferenceAvoidance/README.md). Arbitrary distinct sequences, every sufficiently long prefix almost surely, and measurable perturbations missing one coordinate. Informal proof.
+<!-- mixed-difference-92:end -->
