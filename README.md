@@ -14738,3 +14738,10 @@ Partial notes on Frankl's union-closed sets conjecture (open). For a union-close
 <!-- rank-width-local-names-26:start -->
 - [Canonization with local names and the rank-width parameter](RankWidthCanonization/README.md). Informal proofs of a fixed-parameter canonization transfer assuming the equivariant hierarchy theorem, sharp hidden-flip recovery bounds, cyclic transport, switching and bilinear-system applications.
 <!-- rank-width-local-names-26:end -->
+
+
+<!-- extension-and-extremal-bounds:start -->
+### [Four-point extensions and extremal bounds](ExtensionAndExtremalBounds/README.md)
+
+Written proofs on nonexpansive extension, fixed sets in median graphs, prefix vector discrepancy, affine subspaces of Boolean model sets, equilibria of spherical charges and balanced walks.
+<!-- extension-and-extremal-bounds:end -->
