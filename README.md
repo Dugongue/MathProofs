@@ -16157,3 +16157,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- coordinate-shadow-intersections-71:start -->
 - [Intersections of coordinate shadows near Loomis-Whitney equality](CoordinateShadowIntersections/README.md). A sharp two-term bound on missing tuples admitted by pairs of shadows. This improves the projective deletion hierarchy to a linear range in the number of affected fibers relative to the hyperplane difference.
 <!-- coordinate-shadow-intersections-71:end -->
+
+
+<!-- discrepancy-rank-81:start -->
+- [Projected discrepancies and the linear rank cone](DiscrepancyRankCone/README.md). Exact representation after subtracting block sizes, converse by two weights, and equivalence of all homogeneous inequalities in characteristic zero. Informal proof.
+<!-- discrepancy-rank-81:end -->
