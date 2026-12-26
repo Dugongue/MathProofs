@@ -16445,3 +16445,8 @@ A compact set of arbitrarily near-full measure simultaneously avoids a class of 
 <!-- proof-affine-slicing:start -->
 - [Removing all affine copies by slicing the set of slopes](AffineSlicing/Proof.md) gives a section theorem at arbitrarily separated resolutions and an all-dilation criterion allowing singular distributions of magnifications.
 <!-- proof-affine-slicing:end -->
+
+
+<!-- proof-affine-domains:start -->
+- [How many real maps can carry a common domain into a large compact set?](AffineDomains/Proof.md) gives arbitrarily slow covering growth for all admissible slopes on each common domain of positive measure. One target controls all polynomial degrees and prescribed compact Sobolev families, even with small errors. Every positive compact target still admits simultaneous Cantor sets of translations and dilations. Written proof.
+<!-- proof-affine-domains:end -->
