@@ -16628,3 +16628,8 @@ A compact set of arbitrarily near-full measure simultaneously avoids a class of 
 <!-- proof-cayley-haemers-gap:start -->
 - [A simultaneous gap for fractional Haemers bounds on connected Cayley graphs](CayleyHaemersGap/Proof.md) gives arbitrarily large factors against both Lovász theta and bounded-block Haemers bounds simultaneously over all fields. The block limit can grow as any fixed positive power below one of the logarithm of the graph order.
 <!-- proof-cayley-haemers-gap:end -->
+
+
+<!-- proof-four-colour-spectra:start -->
+- [Every additive submonoid occurs as the ranks of quantum four-colourings](FourColourSpectra/Proof.md) realizes any additive submonoid $M$ of the nonnegative integers as the uniform rank set and $4M$ as the full dimension set on the same graph. Degree and pathwidth are bounded by absolute constants, with size linear in the total bit length of the generators.
+<!-- proof-four-colour-spectra:end -->
