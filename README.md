@@ -15732,3 +15732,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- proof-discrepancy-spaces:start -->
 - [Every free involution at row width two](DiscrepancySpaces/Proof.md) realizes all compact metrizable free involutions in each dimension at least six by minimizers modulo rotations. The unit-column matrices use a fixed finite set of rational nonnegative coefficients and are finite for finite free simplicial actions.
 <!-- proof-discrepancy-spaces:end -->
+
+
+<!-- indecomposable-images-58:start -->
+- [Isomorphism via indecomposable coefficient images](IndecomposableImages/README.md). Full group isomorphism cosets for abelian radicals over products of nonabelian simple groups, with factorial cost only for local repeated factors in active types and no exponent bound.
+<!-- indecomposable-images-58:end -->
