@@ -16863,3 +16863,8 @@ A compact set of arbitrarily near-full measure simultaneously avoids a class of 
 <!-- proof-sparse-cut-coloring:start -->
 - [A census criterion for extending finite edge prescriptions](SparseCutColoring/Proof.md) classifies when every computable regular bipartite graph with adjacent lengths differing by at most one has decidable extension problems under a length census bound. A divergent bound permits tests of halting degree even when every successful prescription has an individually computable extension.
 <!-- proof-sparse-cut-coloring:end -->
+
+
+<!-- parallel-php-cat-118:start -->
+- [Parallel parity halving with limited cat advice](ParallelParityCatHierarchy/README.md). A direct product bound and strict hierarchy of fixed cat counts for bounded-error quantum relations. Informal proof.
+<!-- parallel-php-cat-118:end -->
