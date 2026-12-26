@@ -15422,3 +15422,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- solvable-matrix-generators-48:start -->
 - [Solvable matrix actions from generators alone](SolvableMatrixGenerators/README.md). Deterministic construction of normal series and permutation actions modulo a triangular kernel, with polynomial canonization for each fixed set of possible prime divisors.
 <!-- solvable-matrix-generators-48:end -->
+
+
+<!-- directional-smith-lifting-52:start -->
+- [Lifting constant directional Smith data to exact formal rank](DirectionalSmithLifting/README.md). Informal proof by compatible polynomial corrections on two charts, covering equal directional orders in arbitrary matrix rank and a bounded-degree section criterion.
+<!-- directional-smith-lifting-52:end -->
