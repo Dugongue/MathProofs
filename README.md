@@ -16017,3 +16017,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- proof-rank-dynamics:start -->
 - [A single periodic square lattice for all compact orthogonal actions of the permitted types](RankDynamics/Proof.md) realizes all compact metrizable closed filtrations of any fixed length by varying one Gram entry in a single translation invariant nearest-neighbor two-term matrix on the square lattice. The same matrix encodes every admissible compact orthogonal action.
 <!-- proof-rank-dynamics:end -->
+
+
+<!-- proof-rank-diagrams:start -->
+- [Prescribing the action of every homeomorphism across Gram ranks](RankDiagrams/Proof.md) realizes compatible compact actions and restriction maps of closed permutation groups on a countable poset with finite principal lower sets. The full homeomorphism groups act as prescribed. The construction preserves Čech cohomology, including products, from degree two on.
+<!-- proof-rank-diagrams:end -->
