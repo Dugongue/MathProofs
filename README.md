@@ -16262,3 +16262,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- proof-union-closed-lattices:start -->
 - [Average rarity with one rooted set per element](UnionClosedLattices/Proof.md) proves the mean-size bound of Hachimori and Kashiwabara for a single rule per root and classifies equality. The estimate holds on all downward subfamilies and includes a quantitative hitting inequality after complementation.
 <!-- proof-union-closed-lattices:end -->
+
+
+<!-- proof-union-closed-estimates:start -->
+- [Sharp entropy for union-closed families on an absolute interval](UnionClosedEstimates/Proof.md) proves the Bernoulli entropy bound for all marginal caps up to 1/100, independently of family size. It characterizes equality and controls near equality through conditional entropies in every coordinate order and uniform distances between incidence columns.
+<!-- proof-union-closed-estimates:end -->
