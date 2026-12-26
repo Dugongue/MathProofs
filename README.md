@@ -16182,3 +16182,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- cyclotomic-basis-incidence-85:start -->
 - [Modular incidence of complex bases for every modulus](CyclotomicBasisIncidence/README.md). Linear dimension for basis multisets of any prescribed modular defect. Matching rational Shannon, Lovasz, projective and fitting values above a cubic logarithmic threshold. Informal proofs.
 <!-- cyclotomic-basis-incidence-85:end -->
+
+
+<!-- inseparable-defect-83:start -->
+- [Inseparable projection defects](InseparableProjectionDefect/README.md). Three-coordinate failure of supermodularity and an exact closed cone theorem for one-block increments via Frobenius and linear forms. Informal proof.
+<!-- inseparable-defect-83:end -->
