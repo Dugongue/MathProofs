@@ -16688,3 +16688,8 @@ A compact set of arbitrarily near-full measure simultaneously avoids a class of 
 <!-- proof-isomorphism-cones:start -->
 - [A single sparse test for cofinal splitting of polynomial-time cardinalities](IsomorphismCones/Proof.md) reduces Grochow's Conjecture 4.9 to one split above one fixed sparse language in deterministic exponential time. In the positive case every countable partial order occurs on complements inside one p-cardinality above each language.
 <!-- proof-isomorphism-cones:end -->
+
+
+<!-- proof-standard-monomial-questions:start -->
+- [Finite affine weight tests for pseudo-ASL term orders](StandardMonomialQuestions/Proof.md) gives a finite branching description of every order, including in the presence of zero divisors. For monomial algebras over fields the compatibility conditions reduce to finitely many integer feasibility systems given finite product data.
+<!-- proof-standard-monomial-questions:end -->
