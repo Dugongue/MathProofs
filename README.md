@@ -16578,3 +16578,8 @@ A compact set of arbitrarily near-full measure simultaneously avoids a class of 
 - [Piercing by flats](GeometryExtensions/Flats.md) reduces the codimension-two (4,3) problem to planar piercing and proves an exact two-flat theorem outside the planar case.
 - [Integer-grid drawings](GeometryExtensions/Grid.md) bound the number of edge lengths in terms of tree-partition width and branching.
 <!-- geometry-extensions:end -->
+
+
+<!-- proof-projection-diagram-laws:start -->
+- [Homotopy from finite cubical projections and a sharp boundary for null loops](ProjectionDiagramLaws/Proof.md) detects based homotopy from Peano continua by finite-stage fundamental group maps for inverse limits of nonpositively curved cube complexes with piecewise coordinatewise affine bonding maps. Compact projected discrepancy spaces pass from closed based homotopy with plane blocks to complete analytic null loops with three-dimensional blocks.
+<!-- proof-projection-diagram-laws:end -->
