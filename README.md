@@ -14855,3 +14855,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- robustprincipalrecovery-28:start -->
 - [Exact and robust low-rank recovery by disjoint pivot trials](RobustPrincipalRecovery/RobustPivot28.md). Informal mathematical proofs.
 <!-- robustprincipalrecovery-28:end -->
+
+
+<!-- proof-nonuniform-interpolation:start -->
+- [Countable interpolation and uncountable gaps](NonuniformInterpolation/Proof.md) proves that each strict interval of the nonuniform polynomial-size oracle degrees has interpolation threshold $\aleph_1$ for one unknown with order comparisons and their negations. Continuous profile retractions transfer uncountable gaps to two depth-restricted models as well.
+<!-- proof-nonuniform-interpolation:end -->
