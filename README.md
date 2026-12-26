@@ -15312,3 +15312,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- normal-cone-hankel-extrema-47:start -->
 - [Exact state cost of rank-one Hankel matrices on truncated normal cones](NormalConeHankelExtrema/README.md). Informal homogeneous denominator criterion and sharp formulas for polynomial and Veronese truncations in every characteristic.
 <!-- normal-cone-hankel-extrema-47:end -->
+
+
+<!-- diagonal-frontier-41:start -->
+- [Sharp rank versus deletion in diagonal completion](DiagonalRankFrontier/README.md). Optimal order r + p + r p/(k+1) with rank allowance r+k, arbitrary whole-site corruptions and unrestricted diagonal blocks. Informal proof.
+<!-- diagonal-frontier-41:end -->
