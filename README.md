@@ -15110,3 +15110,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- tensor-minor-37:start -->
 - [Canonization of noisy tensors](TensorMinorCanonization/README.md). Exact input canonization over the rationals and finite fields for hidden bounded singleton ranks and minor-free error co-occurrences, with unrestricted channels. Informal proof.
 <!-- tensor-minor-37:end -->
+
+
+<!-- minimal-complexes-38:start -->
+- [Canonical minimal complexes](MinimalComplexDiagrams/README.md). A basis criterion for cancelling invertible summands, with homotopy diagrams and an output-sensitive extension to perfect complexes.
+<!-- minimal-complexes-38:end -->
