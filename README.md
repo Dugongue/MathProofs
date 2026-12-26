@@ -14755,3 +14755,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- orbit-recovery-27:start -->
 - [Switching, tensor diagrams, recovery and cyclic presentations](OrbitAndRecovery/README.md). Informal proofs on canonical forms, minimization under shared names, and sparse recovery. The notes distinguish direct arguments from consequences of the proposed rank-width hierarchy theorem.
 <!-- orbit-recovery-27:end -->
+
+
+<!-- constrainedfinitedependence-proof:start -->
+- [Finite dependence at prescribed entropy and continuous moments](ConstrainedFiniteDependence/Proof.md). A written proof of the exact closure theorem for finite-extension shifts on countably infinite locally virtually nilpotent groups at relative-interior moment vectors and strictly intermediate entropies.
+<!-- constrainedfinitedependence-proof:end -->
