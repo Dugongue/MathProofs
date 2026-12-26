@@ -16187,3 +16187,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- inseparable-defect-83:start -->
 - [Inseparable projection defects](InseparableProjectionDefect/README.md). Three-coordinate failure of supermodularity and an exact closed cone theorem for one-block increments via Frobenius and linear forms. Informal proof.
 <!-- inseparable-defect-83:end -->
+
+
+<!-- prescribed-haemers-characteristics-86:start -->
+- [Prescribing the bad characteristics at Shannon capacity three](PrescribedHaemersCharacteristics/README.md). Every finite set of primes occurs as precisely the characteristics with a strict fractional Haemers gap. Simultaneous finite witnesses elsewhere and polynomial order. Informal proof.
+<!-- prescribed-haemers-characteristics-86:end -->
