@@ -16395,3 +16395,8 @@ A compact set of arbitrarily near-full measure simultaneously avoids a class of 
 <!-- perfect-sparse-100:start -->
 - [Perfect choices on sparse incidences](PerfectSparseSimilarity/README.md). Independent letter choices from one perfect set of packing dimension one, including quadratic arrays on incidence graphs without rectangles. Informal proof.
 <!-- perfect-sparse-100:end -->
+
+
+<!-- proof-affine-dilation:start -->
+- [Large sets of dilations with small exceptional sections under every translation](AffineDilation/Proof.md) constructs a null set of excluded slopes with full-dimensional simultaneous intersections under countably many bi-Lipschitz maps and arbitrarily small Hausdorff gauges for translated exceptions.
+<!-- proof-affine-dilation:end -->
