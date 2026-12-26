@@ -16858,3 +16858,8 @@ A compact set of arbitrarily near-full measure simultaneously avoids a class of 
 <!-- gro-division-complexity-117:start -->
 - [The complexity of dividing a finite multiple](DivisionComplexityProfiles/README.md). Uniform and advice criteria, a workspace gap, random-oracle thresholds, three additive regimes and prescribed infinite chains on unary P languages. Informal proofs.
 <!-- gro-division-complexity-117:end -->
+
+
+<!-- proof-sparse-cut-coloring:start -->
+- [A census criterion for extending finite edge prescriptions](SparseCutColoring/Proof.md) classifies when every computable regular bipartite graph with adjacent lengths differing by at most one has decidable extension problems under a length census bound. A divergent bound permits tests of halting degree even when every successful prescription has an individually computable extension.
+<!-- proof-sparse-cut-coloring:end -->
