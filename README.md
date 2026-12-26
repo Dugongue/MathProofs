@@ -14870,3 +14870,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- sharpspreadthreshold-28:start -->
 - [Sharp deterministic recovery from bounded row and column errors](SharpSpreadThreshold/SpreadThreshold29.md). Informal mathematical proofs.
 <!-- sharpspreadthreshold-28:end -->
+
+
+<!-- isotropic-tensor-realizations-30:start -->
+- [Isotropic flags and degenerate tensor supports](IsotropicTensorRealizations/README.md). Informal proofs for symplectic, odd-characteristic orthogonal and Hermitian actions, including stabilizer generators, coupled graded volumes and recursive systems.
+<!-- isotropic-tensor-realizations-30:end -->
