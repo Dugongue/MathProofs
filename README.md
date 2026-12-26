@@ -15267,3 +15267,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- nilpotent-linear-43:start -->
 - [Polynomial canonization under nilpotent linear groups](NilpotentLinearCanonization/README.md). Balanced subgroup decompositions remove the nilpotency class bound for affine vectors, linear subspaces, recursive tensor systems and radical lifting over fixed fields with bounded exponent.
 <!-- nilpotent-linear-43:end -->
+
+
+<!-- proof-design-action-geometry:start -->
+[Restriction diagrams of automorphism groups in symplectic parameters](DesignActionGeometry/Proof.md) realizes diagrams of finite groups over countable posets with finite principal downsets by actual restriction along induced inclusions of strongly regular graphs and their incidence designs. The construction gives every metrizable profinite group on an unmarked countable union, with its quotient maps along a chosen exhaustion.
+<!-- proof-design-action-geometry:end -->
