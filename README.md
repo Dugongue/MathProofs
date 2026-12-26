@@ -16778,3 +16778,8 @@ A compact set of arbitrarily near-full measure simultaneously avoids a class of 
 <!-- uniform-division-111:start -->
 - [Uniform descent of division points](UniformDivisionDescent/README.md). One multiple for finite-type families in a fixed vector extension over fields of bounded degree, with a curve finiteness consequence. Informal proof using classical inputs.
 <!-- uniform-division-111:end -->
+
+
+<!-- universal-extension-110:start -->
+- [Universal extensions and rational observations](UniversalExtensionRanks/README.md). Conditional on He-Jian. Sharp twice-dimension threshold, algebraic curve finiteness and structural incidence for arbitrary vector extensions. Informal proof.
+<!-- universal-extension-110:end -->
