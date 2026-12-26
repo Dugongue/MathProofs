@@ -16192,3 +16192,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- prescribed-haemers-characteristics-86:start -->
 - [Prescribing the bad characteristics at Shannon capacity three](PrescribedHaemersCharacteristics/README.md). Every finite set of primes occurs as precisely the characteristics with a strict fractional Haemers gap. Simultaneous finite witnesses elsewhere and polynomial order. Informal proof.
 <!-- prescribed-haemers-characteristics-86:end -->
+
+
+<!-- sunflower-projection-stability-73:start -->
+- [A sharp constant and stability for sunflower projections](SunflowerProjectionStability/README.md). The number of missing tuples admitted by projected constraints on a common core is bounded sharply by a power of the mean projection excess. Near equality forces a single core and a matching covering almost all petal labels.
+<!-- sunflower-projection-stability-73:end -->
