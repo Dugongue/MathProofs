@@ -16535,3 +16535,8 @@ A compact set of arbitrarily near-full measure simultaneously avoids a class of 
 <!-- proof-undirected-sum-capacity:start -->
 - [Undecidable sum capacity with three unknown neighbors and prescribed odd girth](UndirectedSumCapacity/Proof.md) proves that equality with a supplied cycle bound is not semidecidable for unweighted vector-linear index coding over each field of characteristic different from two and for projective packing. Even with the optimum supplied, finite attainment is undecidable. The symmetric broadcast rate is known and attained throughout.
 <!-- proof-undirected-sum-capacity:end -->
+
+
+<!-- proof-discrepancy-treewidth:start -->
+- [Rank realization and discrepancy inequalities at treewidth two](DiscrepancyTreewidth/Proof.md) gives an integer realization criterion over every field, including the binary exception, and polynomial-time validity for arbitrary projected discrepancy inequalities on anchored graphs of treewidth at most two in characteristic zero.
+<!-- proof-discrepancy-treewidth:end -->
