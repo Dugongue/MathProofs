@@ -16252,3 +16252,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- proof-union-closed-criteria:start -->
 - [An antipodal Fourier estimate and abundant elements](UnionClosedCriteria/Proof.md) gives a strict majority criterion after two deletions and a density threshold of (37 + √19)/192 using Bai’s local theorem.
 <!-- proof-union-closed-criteria:end -->
+
+
+<!-- proof-union-closed-structure:start -->
+- [Many strict majorities in large union-closed families of bounded height](UnionClosedStructure/Proof.md) proves a polynomial lower bound on the number of strict majorities at each fixed height for sufficiently large families. It gives quantitative bounds for breadth and Littlestone dimension. The unrestricted conjecture remains open in this work. Written proofs.
+<!-- proof-union-closed-structure:end -->
