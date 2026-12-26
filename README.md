@@ -14768,6 +14768,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
   - [Unequal powers of general forms](GenericFormsCritical/ArbitraryPowers.md) give the predicted series past twice the smallest resulting degree under a large base degree bound independent of the exponents for $r<2^{n-1}$.
   - For each $d\ge2$, the [centered Gaussian comparison](GenericFormsCritical/TensorInterval.md) proves Koszul exactness through $c_d(n^d/\max(n,r))^{1/(d-1)}$ for arbitrary counts and degrees at least $d$ in characteristic zero. The order is sharp for fixed $d$ and $r>n$ in common degree.
   - The [uniform bound for growing degrees](GenericFormsCritical/Growing.md) allows $c_d=c/(d^3\log(2d))$ for an absolute $c>0$ and includes a further rescaling estimate.
+  - [Products of apolar kernels](GenericFormsCritical/Half.md) improve the mixed-degree threshold after $m$ quadrics to any fixed $B<B_0\approx0.30170$, with unrestricted counts.
+  - [Critical powers](GenericFormsCritical/CriticalPowers.md) give the full Nicklasson comparison at $2^m$ generators in $m+1$ variables for common resulting degree above the stated cutoff, with base degrees at least $\max(1,\lfloor(m+1)/4\rfloor)$ in characteristic zero or the indicated large characteristics.
 <!-- genericformscritical-proof:end -->
 
 
