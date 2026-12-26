@@ -16217,3 +16217,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- proof-diagram-realizations:start -->
 - [Toral rank over a short cohomology range and a sharp asymptotic from canonical curves](DiagramRealizations/Proof.md) proves the rational toral rank bound when the homotopy quotient has no degree-one cohomology and none above degree five. If $q$ is the rational Chern rank and $r$ the torus rank, the minimum total Betti number in this class is $(2\sqrt{2q/\pi}+O(1))2^r$. The estimate also permits sparse cohomology outside this range.
 <!-- proof-diagram-realizations:end -->
+
+
+<!-- proof-compact-actions:start -->
+- [Weiss's question on covers of one finite graph](CompactActions/Proof.md) reduces Borel hyperfiniteness for all countable amenable group actions to binary Cantor covers of a fixed 4-regular bipartite graph of arbitrarily prescribed minimum girth. Edge maps are short words in two affine transformations of orders two and four. The general question remains open.
+<!-- proof-compact-actions:end -->
