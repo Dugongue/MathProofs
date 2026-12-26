@@ -16758,3 +16758,8 @@ A compact set of arbitrarily near-full measure simultaneously avoids a class of 
 <!-- proof-polynomial-cancellation-dynamics:start -->
 - [Polynomial-time cardinal cancellation by half-turns, interval parity and prefix refinement](PolynomialCancellationDynamics/Proof.md) proves cancellation for two copies via fast jumps on finite cycles with known period multiples or size-constrained jumps on double rays. It includes polynomial-activity automata and gives an independent prefix criterion for every finite number of copies.
 <!-- proof-polynomial-cancellation-dynamics:end -->
+
+
+<!-- proof-finite-factor-arithmetic:start -->
+- [Independent finite-factor relations on decidable languages](FiniteFactorArithmetic/Proof.md) shows that Grochow's Conjecture 4.9 implies a negative answer to Question 4.38. Under $\mathsf P\ne\mathsf{PSPACE}$ independent pairs realize every prescribed cancellation period $d\ge2$ simultaneously in deterministic time $2^{O(n^\epsilon)}$ for each chosen $\epsilon>0$.
+<!-- proof-finite-factor-arithmetic:end -->
