@@ -15652,3 +15652,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- completely-reducible-radical-56:start -->
 - [Completely reducible abelian radicals](CompletelyReducibleRadical/README.md). Polynomial canonical tables and full automorphism groups when the quotient is a product of nonabelian simple groups. Arbitrary prime overlap, nonsplit classes and repeated factors are allowed.
 <!-- completely-reducible-radical-56:end -->
+
+
+<!-- mixed-critical-periods-63:start -->
+- [Sharp quartic rank period in mixed orientations](MixedCriticalPeriods/README.md). Informal exact worst-case attainment law for critical quotient mixtures, with one integral construction working over every field.
+<!-- mixed-critical-periods-63:end -->
