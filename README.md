@@ -14835,3 +14835,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- local-orbit-subspaces-28:start -->
 - [Local permutation actions on subspaces and cyclic records](LocalOrbitSubspaces/README.md). Informal proofs reducing simultaneous subspace canonization to two local actions at a time. The cyclic application permits unrestricted name groups with controlled local stabilizers and assumes the hierarchy theorem for general graphs.
 <!-- local-orbit-subspaces-28:end -->
+
+
+<!-- robust-width-29:start -->
+- [Equivariant repair of tensor width](RobustTensorWidth/README.md). Simultaneous rank bounds and a sharp deletion tradeoff, with hidden-tree recovery and canonical representatives of the repaired tensor. Informal proofs.
+<!-- robust-width-29:end -->
