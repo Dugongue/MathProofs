@@ -15212,3 +15212,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- matrix-space-tree-canonization-42:start -->
 - [Canonical minimum tree realizations via matrix spaces](MatrixSpaceTreeCanonization/README.md). Informal polynomial bit time theorem for finite local rings with square-zero radical, including external p-groups and a reverse reduction from noncommutative rank.
 <!-- matrix-space-tree-canonization-42:end -->
+
+
+<!-- optimal-factor-images-41:start -->
+- [Optimal factor images](OptimalFactorImages/README.md). A deterministic optimal flag construction and matching growth exponents for the logarithm of the largest simple image at every fixed nilpotency class.
+<!-- optimal-factor-images-41:end -->
