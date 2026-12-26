@@ -15607,3 +15607,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- growingtargetrigidity-28:start -->
 - [Finite-field rigidity with a growing target rank](GrowingTargetRigidity/GrowingTarget51.md). Informal mathematical proofs.
 <!-- growingtargetrigidity-28:end -->
+
+
+<!-- gram-dimension-54:start -->
+- [Rank drop and Gram correction dimension](GramDimensionRigidity/README.md). Sharp dimension bound for arbitrary supports and a matching rigidity theorem for even equality. Informal proof.
+<!-- gram-dimension-54:end -->
