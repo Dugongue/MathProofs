@@ -15292,3 +15292,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- fiber-product-realizations-44:start -->
 - [Gluing recursive realizations over local fiber products](FiberProductRealizations/README.md). Informal proof sharing the full residual Hankel rank, with sharp additive branch costs for Gorenstein branches of Loewy length at least three.
 <!-- fiber-product-realizations-44:end -->
+
+
+<!-- generic-scalar-realizations-45:start -->
+- [Exact free Hankel realization by generic scalar observations](GenericScalarRealizations/README.md). Informal theorem for top-degree answers over truncated polynomial rings. Exact for all unary sequences and multiplicity-free context socles, with a multiplicity bound in general.
+<!-- generic-scalar-realizations-45:end -->
