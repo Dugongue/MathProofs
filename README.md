@@ -15837,3 +15837,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- trivial-transfer-quotients-61:start -->
 - [Removing transfers through trivial modules](TrivialTransferQuotients/README.md). Polynomial group isomorphism for abelian radicals over products of simple groups with arbitrary trivial summands, unbounded multiplicities and bounded active indecomposables on individual factors or bounded type incidence.
 <!-- trivial-transfer-quotients-61:end -->
+
+
+<!-- integralblockrigidity-28:start -->
+- [Sharp divisible block rank rigidity with simultaneous symmetric integer extremizers](IntegralBlockRigidity/BlockRigidity59.md). Informal mathematical proofs.
+<!-- integralblockrigidity-28:end -->
