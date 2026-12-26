@@ -16380,3 +16380,8 @@ A compact set of arbitrarily near-full measure simultaneously avoids a class of 
 <!-- tower-covers-97:start -->
 - [Translate covers at the iterated logarithm scale](TowerTranslateCovers/README.md). A tower of simultaneous deletions for diffuse differences with arbitrary offsets, including all positive map-entropy sources on a prescribed countable dictionary. Informal proofs.
 <!-- tower-covers-97:end -->
+
+
+<!-- dependent-process-98:start -->
+- [Dependent process covers](DependentProcessCovers/README.md). Mixed differences for jointly ergodic sources under an entropy inequality, with varying corrections missing one coordinate. Informal proof.
+<!-- dependent-process-98:end -->
