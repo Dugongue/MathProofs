@@ -16928,3 +16928,8 @@ A compact set of arbitrarily near-full measure simultaneously avoids a class of 
 <!-- zoo-next-130:start -->
 - [Quantum advice separation at vanishing relative bias loss](RelativeAdviceAmplification/README.md). Exact advice budgets and a locally decoded dense family, including exponentially small biases. Informal proof.
 <!-- zoo-next-130:end -->
+
+
+<!-- zoo-next-132:start -->
+- [Hierarchical adaptive proof queries collapse to AM](HierarchicalProofQueries/README.md). Fixed depth and projection bounds on successful transcripts also give AM intersect coAM for a restricted family of weak search reductions. Informal proof.
+<!-- zoo-next-132:end -->
