@@ -15387,3 +15387,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- filtered-arrow-species-47:start -->
 - [Filtered arrows over residue fields](FilteredArrowSpecies/README.md). Canonical algebras from structure constants alone with bounded residue degrees, quiver degree and layer width. Arbitrary matrix sizes and total arrow multiplicities are allowed.
 <!-- filtered-arrow-species-47:end -->
+
+
+<!-- proof-planar-width-extensions:start -->
+- [A sharp three-term threshold for planar discrepancy](PlanarWidthExtensions/Proof.md) proves covering height zero at width two and linear height already at width three, with uniform persistence under small perturbations. For colored flag complexes it transfers a mod-two compatibility condition into covering height with additive error at most one.
+<!-- proof-planar-width-extensions:end -->
