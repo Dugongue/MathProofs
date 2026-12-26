@@ -15832,3 +15832,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- fixed-ring-undecidable-attainment-70:start -->
 - [Undecidable attainment over one fixed finite commutative local ring](FixedRingUndecidableAttainment/README.md). Empty versus cofinite attainment sets with rank uncertainty at most one, using one algebra with radical cube zero. Informal proofs.
 <!-- fixed-ring-undecidable-attainment-70:end -->
+
+
+<!-- trivial-transfer-quotients-61:start -->
+- [Removing transfers through trivial modules](TrivialTransferQuotients/README.md). Polynomial group isomorphism for abelian radicals over products of simple groups with arbitrary trivial summands, unbounded multiplicities and bounded active indecomposables on individual factors or bounded type incidence.
+<!-- trivial-transfer-quotients-61:end -->
