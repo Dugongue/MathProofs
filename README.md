@@ -16495,3 +16495,8 @@ A compact set of arbitrarily near-full measure simultaneously avoids a class of 
 <!-- proof-similarity-scale-fibers:start -->
 - [Rough scale choices and large fibers for a single infinite pattern](SimilarityScaleFibers/Proof.md) excludes Lipschitz selections on positive-measure domains and removes countably many families of finite upper one-dimensional Minkowski content at arbitrarily small cost. For bounded dyadic annulus counts, almost every surviving center still admits infinitely much Hausdorff measure of scales for any prescribed gauge growing relative to length, even after the stated additional deletions. Written proof. Unrestricted avoidance remains open.
 <!-- proof-similarity-scale-fibers:end -->
+
+
+<!-- proof-valuation-diagrams:start -->
+- [Projective schemes and compact diagrams from projected log discrepancies](ValuationDiagrams/Proof.md) realizes every projective scheme as a determinantal space of exact discrepancy tests in any characteristic. A fixed countable system with a real parameter realizes every countable diagram of compact metrizable spaces by restricting compatible divisors to binary subtrees. The topology comes from the first blowup centres.
+<!-- proof-valuation-diagrams:end -->
