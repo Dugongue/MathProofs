@@ -14975,3 +14975,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- nilpotent-word-canonization-34:start -->
 - [Nilpotent multilinear algebras from flags on indecomposables](NilpotentWordCanonization/README.md). Informal deterministic canonization with complete-flag enumeration confined to the generator quotients. Includes compressed operations and polynomial bit complexity for prescribed quotient p-groups in defining characteristic.
 <!-- nilpotent-word-canonization-34:end -->
+
+
+<!-- polynomial-principal-repair-33:start -->
+- [Polynomial-time simultaneous recovery](PolynomialSiteRecovery/README.md). Deterministic recovery over arbitrary fields for growing rank and error budgets, with a polynomial loss in deleted sites. Includes bilinear blocks. Informal proofs.
+<!-- polynomial-principal-repair-33:end -->
