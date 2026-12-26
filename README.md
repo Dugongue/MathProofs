@@ -16510,3 +16510,8 @@ A compact set of arbitrarily near-full measure simultaneously avoids a class of 
 <!-- proof-graph-choice-diagrams:start -->
 - [Optimal graph representations at ratio three realize groups, compact diagrams and probability measures](GraphChoiceDiagrams/Proof.md) realizes all finite-dimensional unitary and orthogonal representation spaces of each finitely presented group modulo conjugacy on a single finite graph. Even with a unique multiplicity-one class, universal splitting into copies of it is not semidecidable. One countable bounded-degree graph realizes all symmetric powers of countable compact diagrams by pinned restrictions and probability measures by trace limits. Written proof.
 <!-- proof-graph-choice-diagrams:end -->
+
+
+<!-- proof-rank-profile-diagrams:start -->
+- [All linear rank cones from undirected index coding with three unknown neighbors](RankProfileDiagrams/Proof.md) proves a sharp threshold over fields of characteristic different from two. Two unknown neighbors give a rational polytope. Three suffice for undecidable positive-weight comparisons on a fixed graph, even with prescribed odd girth in the graph of unknown pairs. An integer map recovers each linear rank cone on the full broadcast cone.
+<!-- proof-rank-profile-diagrams:end -->
