@@ -15166,3 +15166,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- asymmetricrepairthreshold-28:start -->
 - [Necessary and sufficient support conditions for asymmetric simultaneous repair](AsymmetricRepairThreshold/RectangularThreshold37.md). Informal mathematical proofs.
 <!-- asymmetricrepairthreshold-28:end -->
+
+
+<!-- tree-alphabet-39:start -->
+- [Hidden letter types in tree behavior](SparseTreeAlphabet/README.md). Canonical minimum free realization up to alphabet permutations with minor-free interaction errors, parameterized by type count and excluded minor size. Informal proof.
+<!-- tree-alphabet-39:end -->
