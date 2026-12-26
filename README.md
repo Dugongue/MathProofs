@@ -14780,3 +14780,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- doublingspacenets-proof:start -->
 - [Random maximal packings in complete doubling spaces](DoublingSpaceNets/Proof.md). Every complete doubling metric space has isometry-invariant random nets whose dependence range is bounded by a constant times the scale, with the constant depending only on the doubling constant. Written proof.
 <!-- doublingspacenets-proof:end -->
+
+
+<!-- markovperiodiclines-proof:start -->
+- [Finite dependence forces periodic lines](MarkovPeriodicLines/Lines.md). The support of a stationary finitely dependent finite-range Markov field on a finite alphabet on $\mathbb Z^d$ contains a point fixed by each prescribed nonzero shift, separately. This rules out proper colorings. A [reflection theorem](MarkovPeriodicLines/Reflection.md) gives independent layers under symmetric boundary hypotheses. Written proofs.
+<!-- markovperiodiclines-proof:end -->
