@@ -15882,3 +15882,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- multiplier-complex-67:start -->
 - [Projection complexes of multiplier schemes](MultiplierIdealComplex/README.md). A universal Groebner basis, radicality, multigraded Hilbert function and a dimension-only jump bound below the anticanonical bound. Informal proofs.
 <!-- multiplier-complex-67:end -->
+
+
+<!-- proof-symmetry-representation-bounds:start -->
+- [The exact induced extension bound in four-variable rigid strongly regular graphs](SymmetryRepresentationBounds/Proof.md) attains the maximum list size of q − 1 at order q² − 1 for all sufficiently large powers of two q. Every graph on that list extends, with common four-variable formulas naming every vertex. Four variables also suffice for ordered universal hosts at the counting threshold.
+<!-- proof-symmetry-representation-bounds:end -->
