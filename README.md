@@ -15417,3 +15417,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- degenerate-slack-44:start -->
 - [Full rank tradeoff for degenerate errors](SharpDegenerateTradeoff/README.md). Matching upper and lower bounds at all rank allowances over perfect fields. The algorithm includes the site dimension bound as a parameter. Informal proof.
 <!-- degenerate-slack-44:end -->
+
+
+<!-- solvable-matrix-generators-48:start -->
+- [Solvable matrix actions from generators alone](SolvableMatrixGenerators/README.md). Deterministic construction of normal series and permutation actions modulo a triangular kernel, with polynomial canonization for each fixed set of possible prime divisors.
+<!-- solvable-matrix-generators-48:end -->
