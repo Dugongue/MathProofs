@@ -15932,3 +15932,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- haemers-three-attainment-75:start -->
 - [Sharp integer threshold for unattained fractional Haemers bounds](HaemersThreeAttainment/README.md). Undecidable simultaneous attainment at value three on undirected graphs for every field of characteristic different from two and for complex projective rank of the complement. Informal proof.
 <!-- haemers-three-attainment-75:end -->
+
+
+<!-- betti-slicing-71:start -->
+- [Resolution stability for multiplier ideals](MultiplierResolutionStability/README.md). Simultaneous preservation of multigraded Betti tables including difference modules, converse lifting, and dimension independent bounds for larger exponent ranges. Informal proof.
+<!-- betti-slicing-71:end -->
