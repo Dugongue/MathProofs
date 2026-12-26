@@ -15000,3 +15000,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- surviving-word-canonization-35:start -->
 - [Canonization from generator sorts in a single surviving word](SurvivingWordCanonization/README.md). An informal bound for nilpotent bilinear systems and ordered split basic algebras. Only distinct multidimensional generator sorts within one nonzero associated graded product enter the parameter.
 <!-- surviving-word-canonization-35:end -->
+
+
+<!-- fixed-block-interpolation:start -->
+- [Common recovery for symmetric slices](FixedBlockInterpolation/Slices.md) and [fixed-block polynomial interpolation](FixedBlockInterpolation/Interpolation.md). Informal proofs give a common exceptional set for unrelated slice errors, an exact minimum rank for interpolation, a local-global principle over number fields and a degree bound for prescribed jets.
+<!-- fixed-block-interpolation:end -->
