@@ -15967,3 +15967,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- rational-haemers-rigidity-77:start -->
 - [Kneser rigidity and undecidable attainment at every rational value above two](RationalHaemersRigidity/README.md). Classification of all optimal Kneser representations over every field. Exact transfer to undecidable simultaneous attainment for projective rank and fractional Haemers bounds away from characteristic two. Informal proofs.
 <!-- rational-haemers-rigidity-77:end -->
+
+
+<!-- pencil-staircase-73:start -->
+- [Extremal multiplier and test ideal staircase](ExtremalMultiplierStaircase/README.md). Simultaneous sharp bounds on every box Hilbert function for coprime multiaffine systems, attained by one pencil across all characteristics. Informal proof.
+<!-- pencil-staircase-73:end -->
