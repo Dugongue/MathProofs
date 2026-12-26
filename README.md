@@ -15572,3 +15572,8 @@ Written proofs on nonexpansive extension, fixed sets in median graphs, prefix ve
 <!-- frattini-kernel-orbits-53:start -->
 - [Canonical finite groups through Frattini quotients](FrattiniKernelOrbits/README.md). One projective relation kernel encodes a full elementary abelian Frattini extension. Polynomial lifting under bounded-factor quotient actions, with an unbounded-generator-rank criterion for finite p-groups.
 <!-- frattini-kernel-orbits-53:end -->
+
+
+<!-- critical-quotient-mixtures-59:start -->
+- [Exact mixed direct sums with critical one-dimensional quotients](CriticalQuotientMixtures/README.md). Informal integer covering formula for arbitrary critical types and their transposes with one-dimensional quotient on the exceptional side. The asymptotic rank is attained at a finite repetition.
+<!-- critical-quotient-mixtures-59:end -->
