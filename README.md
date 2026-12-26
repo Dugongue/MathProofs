@@ -16743,3 +16743,8 @@ A compact set of arbitrarily near-full measure simultaneously avoids a class of 
 <!-- abelian-gap-107:start -->
 - [Coset fibres at one link](AbelianBroadcastGap/README.md). Near-linear separation for arbitrary identical finite abelian key groups and nonlinear decoders, with conditional all-prime arithmetic precision formulas. Informal proof.
 <!-- abelian-gap-107:end -->
+
+
+<!-- one-encoder-108:start -->
+- [One joint bit versus linear communication](OneEncoderBit/README.md). On a noiseless network one binary symbol sent to one encoder restores the full zero-error region. Separate sites have an exact positive cost per use. Informal proof.
+<!-- one-encoder-108:end -->
