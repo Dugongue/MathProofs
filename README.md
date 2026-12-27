@@ -17443,3 +17443,16 @@ For rank 490, [Werby](https://hexagonmath.org/pdf/2612.07651v1) reports gate-cou
 <!-- cyclic-comparison-six:start -->
 [Cyclic comparison](CyclicComparison/Tetrahedral.md) treats six-polytopes with tetrahedral three-faces and a class of Eulerian lattices. The unrestricted polytope conjecture remains open.
 <!-- cyclic-comparison-six:end -->
+
+
+<!-- atlas-rows-20261227:start -->
+### Circuit size, polar scaling, spectral windows, hierarchical identification and quantum orders
+
+Informal proofs and scope checks for ProofAtlas version 36 status 12.
+
+* [490. Partial circuit minimization](AtlasRows/Rows.md) gives randomized gate hardness from depth four and a joint predictor criterion. Deterministic hardness remains open here.
+* [487. Polar scaling](AtlasRows/Polar.md) gives a variational formula for worst-channel logarithmic scaling at sufficiently small fixed successive cancellation error. Evaluation and universality remain open here.
+* [486. Spectral windows](AtlasRows/Cluster.md) gives a local law on shrinking low-energy windows and a transport bound for the bond cluster Laplacian. Pure point classification remains open here.
+* [485. Hierarchical identification](AtlasRows/Regimes.md) examines [Sun's proposed completeness result](https://aixiv.online/html/2612.10717v1) and extends the comparison to countably many regimes. The criterion is infinitary.
+* [484. Quantum orders](AtlasRows/AMU.md) transfers one infinite level to all sufficiently large odd levels for planar decompositions. The unrestricted conjecture remains open here.
+<!-- atlas-rows-20261227:end -->
