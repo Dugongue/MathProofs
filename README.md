@@ -17299,3 +17299,8 @@ Five informal mathematical notes on ProofAtlas 45. The general conjecture remain
 <!-- reflected-packing-scales:start -->
 [Sharp stability for reflected packing scales](ReflectedPackingScales/Proof.md) proves a uniform linear bound in the density deficit plus reciprocal diameter for both squared scales, allowing arbitrary reflection choices. The order is sharp for general dense pairs. The Erdős 99 minimizer question remains open.
 <!-- reflected-packing-scales:end -->
+
+
+<!-- rounded-orbit-rank:start -->
+[Uniform rank of rounded torus orbits](RoundedOrbitRank/Proof.md) proves the rank hypothesis needed for the rich-cover barrier in the cyclic van der Waerden construction. For c > b/4 the weighted certificate sum is at least one. This limits the cover argument and leaves the van der Waerden numbers themselves undetermined.
+<!-- rounded-orbit-rank:end -->
