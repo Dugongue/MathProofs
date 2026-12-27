@@ -17037,3 +17037,8 @@ Four informal proofs cover the [classification and minimum ranks of measure-tree
 <!-- four-constant-local-rules:start -->
 **[Can a finite local rule give the exact constant?](FourConstantLocalRules/README.md)** — Restrictions on Gaussian rounding, percolation windows and lattice walk replacements. Partial results.
 <!-- four-constant-local-rules:end -->
+
+
+<!-- walk-matrix-overlap:start -->
+**[Exponentially small overlap with simple walks for fixed matrix width](WalkMatrixOverlap/README.md)** — A rank obstruction for position-dependent complex products with support or absolute-power observations.
+<!-- walk-matrix-overlap:end -->
