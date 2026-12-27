@@ -17456,3 +17456,8 @@ Informal proofs and scope checks for ProofAtlas version 36 status 12.
 * [485. Hierarchical identification](AtlasRows/Regimes.md) examines [Sun's proposed completeness result](https://aixiv.online/html/2612.10717v1) and extends the comparison to countably many regimes. The criterion is infinitary.
 * [484. Quantum orders](AtlasRows/AMU.md) transfers one infinite level to all sufficiently large odd levels for planar decompositions. The unrestricted conjecture remains open here.
 <!-- atlas-rows-20261227:end -->
+
+
+<!-- vertex-spine-logarithm:start -->
+[Vertex spines](TorusSpines/LowerBound.md) gives a negative answer to Alon’s constant bound question. For each sufficiently large fixed dimension d the limiting lower ratio is at least c log d as the side length tends to infinity.
+<!-- vertex-spine-logarithm:end -->
