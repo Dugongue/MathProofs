@@ -17168,3 +17168,8 @@ Nested series select an optimal moment triple. Strict dilation curvature holds a
 <!-- uniform-gas-nonperiodic:start -->
 - [Local counts](UniformGasComparison/LocalCounts.md), [exterior determination](UniformGasComparison/ExteriorRigidity.md), [screening](UniformGasComparison/Screening.md), [a Fourier gap criterion](UniformGasComparison/FrequencyGap.md), and [periodic intensities](UniformGasComparison/PeriodicIntensity.md) for Lieb–Oxford limits without assuming periodic configurations. Informal proofs. The unrestricted conjecture remains open.
 <!-- uniform-gas-nonperiodic:end -->
+
+
+<!-- uniform-gas-tail:start -->
+- [Atomless conditional tails](UniformGasComparison/DiffuseTail.md) in microscopic Lieb–Oxford limits. Informal proof excluding finite range of dependence without a fourth-power divergence assumption.
+<!-- uniform-gas-tail:end -->
