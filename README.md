@@ -16987,3 +16987,8 @@ Three informal proofs give a [ZFC commutation criterion for well-founded trees o
 
 Four informal proofs cover the [classification and minimum ranks of measure-tree spectra](UltrafilterSpectra/TreeSpectra.md), [Ramsey degrees of tensor powers and gluing of marginals](UltrafilterSpectra/RamseyPowers.md), [five bilinear equations for arbitrary finite-subset colorings](UltrafilterSpectra/FiveEquations.md), and [open families detected by a single shifted sum](UltrafilterSpectra/OpenFamilies.md).
 <!-- ultrafilter-spectra-additive:end -->
+
+
+<!-- local-genera:start -->
+[Local genera of cubic forms, tensors and rational homotopy types](LocalGenera/README.md) — Informal proofs of the ordinary tensor boundary, unbounded special-linear genera, six-cell minimality and sharp growth for abelian trace cubics.
+<!-- local-genera:end -->
