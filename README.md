@@ -16948,3 +16948,8 @@ A compact set of arbitrarily near-full measure simultaneously avoids a class of 
 <!-- extremal-crossings-26:start -->
 - Four informal proofs on [transcendence-degree gaps at fixed Shannon capacity](ExtremalCrossings/Capacity.md), [Boolean factors and exact traces of circuit degrees](ExtremalCrossings/Degrees.md), [repair and decoding of five subspaces](ExtremalCrossings/Subspaces.md), and [entire path spaces at one rational receiver rate](ExtremalCrossings/Witnesses.md). The two graph applications use earlier realization and comparison results.
 <!-- extremal-crossings-26:end -->
+
+
+<!-- universal-spectra-26:start -->
+- [Full second-order arithmetic in exposed edges](UniversalSpectra/Edges.md), [universal flags on five subspaces](UniversalSpectra/Arrangements.md), [exact pairs separating nonuniform degree orders](UniversalSpectra/Intervals.md), and [integer sharpness versus transcendence at fixed Shannon capacity](UniversalSpectra/Graphs.md). Informal proofs with dependencies stated in each manuscript.
+<!-- universal-spectra-26:end -->
