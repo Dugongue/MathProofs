@@ -17531,3 +17531,15 @@ Research notes for ProofAtlas 467, 465, 464 and 463, version 36 status 12. No ge
 * [464. Hofer diameter](AtlasEntropy/Hofer.md) gives sufficient conditions using joint Seidel slopes or unbounded local spectral widths.
 * [463. Parallel waiting times](AtlasEntropy/Agreement.md) gives a sharp asymptotic for an abstract model of common success events. The general round problem remains open.
 <!-- atlas-entropy-20261227:end -->
+
+
+<!-- atlas-orbits-20261227:start -->
+### Chang collapses, fusion categories, cyclic codes and trees
+
+Research notes for ProofAtlas 462, 460, 459 and 458, version 36 status 12. No general closure is claimed. [Liu's preprint](https://cvgmt.sns.it/paper/8396/) gives four-dimensional counterexamples to the doubling conjecture at 461.
+
+* [462. Chang collapses](AtlasOrbits/Woodin.md) characterizes countable realization of relation diagrams and proves a transfer criterion under covering assumptions.
+* [460. Fusion categories](AtlasOrbits/Fusion.md) derives simultaneous twist constraints and proves pointedness for at most two twist-one Galois orbits in the center.
+* [459. Cyclic codes](AtlasOrbits/Cyclic.md) reduces all frequency layers to a common shorter length over the same field and bounds weight cancellation.
+* [458. Chromatic symmetric functions](AtlasOrbits/Trees.md) proves reconstruction under a bound on the number of distinct largest rooted branch types.
+<!-- atlas-orbits-20261227:end -->
