@@ -17148,3 +17148,8 @@ A global entropy formula from the two best responses, with finite-dimensional ap
 
 Nested series select an optimal moment triple. Strict dilation curvature holds at every optimum, while finitely many stationarity tests still allow an open set of near-optimal triples.
 <!-- witsenhausen-moments:end -->
+
+
+<!-- uniform-gas-limits:start -->
+- [Microscopic Lieb–Oxford limits](UniformGasComparison/MicroscopicLimits.md), [gradient moments](UniformGasComparison/GradientMoments.md), [conditional insertions](UniformGasComparison/ConditionalInsertion.md), [limiting fields](UniformGasComparison/LimitingFields.md), [expanding windows](UniformGasComparison/ExpandingWindows.md), [Bravais rigidity](UniformGasComparison/BravaisRigidity.md), [deterministic statistics](UniformGasComparison/DeterministicStatistics.md), and [conditional matrix tests](UniformGasComparison/ConditionalMatrices.md). Informal proofs. The general uniform gas conjecture remains open.
+<!-- uniform-gas-limits:end -->
