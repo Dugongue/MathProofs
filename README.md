@@ -17042,3 +17042,8 @@ Four informal proofs cover the [classification and minimum ranks of measure-tree
 <!-- walk-matrix-overlap:start -->
 **[Exponentially small overlap with simple walks for fixed matrix width](WalkMatrixOverlap/README.md)** — A rank obstruction for position-dependent complex products with support or absolute-power observations.
 <!-- walk-matrix-overlap:end -->
+
+
+<!-- rosser-reductions-sigma-four-counting:start -->
+[Rosser reductions close the consistency/reflection gap, and the Σ₄ rung of solution counting](RosserReductionsAndTheSigmaFourCountingRung/) — a sound S ⊇ EA proves some many-one reduction from "U proves F solvable" to "T proves G solvable" correct iff S ⊢ Con(U) → Con(T); the least cost of S-provably reducing H10 to H10_T is Con(T), not RFN_Σ₁(T), via an unfaithful Rosser reduction; "only finitely many infinite fibres" is Σ₄-complete over every D[T] (over ℕ, ℤ under finite-fold), with Π₄/Π₂/Σ₃ companions; Ω(H10) ≤_tt H10 for every computable-measure code and H10 ≡₁ Ω(H10) for one complete code. Informal, for review.
+<!-- rosser-reductions-sigma-four-counting:end -->
