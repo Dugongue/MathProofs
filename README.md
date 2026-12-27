@@ -17097,3 +17097,8 @@ Four informal proofs cover the [classification and minimum ranks of measure-tree
 <!-- locally-faithful-forall-exists-plane-quartics:start -->
 [Locally faithful ∀∃ sentences over Z: disjunctions of linear systems, Tung's quadratic-form question, and the plane-quartic residue](LocallyFaithfulForallExistsSentencesAndPlaneQuartics/) — ∀∃ sentences over Z (and O_K) whose matrix is any positive combination of equations linear in the existential unknowns are decidable (profinite closure plus a Hall-type matching over primes, Ax–Kochen–Ershov); the same holds for every locally faithful atom, which answers Tung's 1985 question for rank-1 forms, binary forms with one class per genus and indefinite forms of rank ≥ 4, while a ray criterion gives Π⁰₁-completeness for three squares and definite forms of rank ≥ 4; Tung's bilinear gadget makes the existential-degree threshold sharp in the multilinear sense; degree 4 in two unknowns is reduced to quartics of genus 2–3 with all places at infinity conjugate, with an explicit subfamily beyond current effective methods. Informal, for review.
 <!-- locally-faithful-forall-exists-plane-quartics:end -->
+
+
+<!-- uniform-gas-variations:start -->
+- [Row Hessians and gradient bounds](UniformGasComparison/RowHessians.md), [averaged deformation tests](UniformGasComparison/AveragedVariations.md), and [stability of BCC layers under longitudinal strain](UniformGasComparison/LayerStrain.md). Informal proofs with an integer check of the strain estimates. The general Lieb–Oxford comparison remains open.
+<!-- uniform-gas-variations:end -->
