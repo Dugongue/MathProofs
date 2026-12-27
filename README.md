@@ -17483,3 +17483,15 @@ Informal partial results for ProofAtlas 483 through 480, version 36 status 12. T
 <!-- connected-eulerian-cone:start -->
 [The face-number cone](EulerianCone/Fatness.md) proves the sharp lower bound 11/5 for fatness of connected Eulerian lattices of length five and separates their closed cone from that of strongly regular three-spheres.
 <!-- connected-eulerian-cone:end -->
+
+
+<!-- atlas-partitions-20261227:start -->
+### Tihany partitions, hyperfinite unions, thrackles and covering radii
+
+Informal partial results for ProofAtlas 479 through 476, version 36 status 12. The four general problems remain unresolved here.
+
+* [479. Tihany partitions](AtlasPartitions/Tihany.md) proves every split when no two stable triples are disjoint, with a further bound for larger packings in critical graphs with connected complement.
+* [478. Hyperfinite unions](AtlasPartitions/Escape.md) gives a majority criterion and a perfect-set obstruction for approximately invariant probability comparisons.
+* [477. Thrackles](AtlasPartitions/Thrackle.md) derives a conditional 55/46 density bound and a packing condition near 6/5, using Filković's preprint exclusions.
+* [476. First-order covering radius](AtlasPartitions/Radius.md) proves divisibility by sixteen at the candidate distance 1000 in eleven variables and gives reconstruction tests for the remaining cases.
+<!-- atlas-partitions-20261227:end -->
