@@ -17304,3 +17304,8 @@ Five informal mathematical notes on ProofAtlas 45. The general conjecture remain
 <!-- rounded-orbit-rank:start -->
 [Uniform rank of rounded torus orbits](RoundedOrbitRank/Proof.md) proves the rank hypothesis needed for the rich-cover barrier in the cyclic van der Waerden construction. For c > b/4 the weighted certificate sum is at least one. This limits the cover argument and leaves the van der Waerden numbers themselves undetermined.
 <!-- rounded-orbit-rank:end -->
+
+
+<!-- matrix-roots-counting-symmetry:start -->
+[Matrix roots, counting and symmetry](MatrixRootsCountingAndSymmetry/README.md) includes integral matrix power recognition, two counting results over discrete valuation rings, a stabilizer refinement of A052281 and asymmetric graphs with one Weisfeiler–Leman fibre.
+<!-- matrix-roots-counting-symmetry:end -->
