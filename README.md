@@ -17548,3 +17548,15 @@ Research notes for ProofAtlas 462, 460, 459 and 458, version 36 status 12. No ge
 <!-- rank-metric-extension-and-tensor-observations:start -->
 [Rank-metric extension and tensor observations](RankMetricExtensionAndTensorObservations/README.md) determines the maximum number of inequivalent support-preserving maps on rank-one generated matrix codes and classifies the extremizers, with related results on semistability, delayed subrank growth, denominators and MaxCut. Written proofs with reproducible examples.
 <!-- rank-metric-extension-and-tensor-observations:end -->
+
+
+<!-- atlas-layers-20261227:start -->
+### Piercing, packing, compact spaces and interval exchanges
+
+Proof arguments for ProofAtlas 457 through 454, version 36 status 12. All four general questions remain unresolved here.
+
+* [457. Piercing](AtlasLayers/Piercing.md) proves an explicit finite range of exact planar values using a packing and two sizes of low-depth blocks.
+* [456. Packing density](AtlasLayers/Ulam.md) gives a local sufficient condition beyond central symmetry, including smooth near-spherical bodies of constant width.
+* [455. Efimov spaces](AtlasLayers/Efimov.md) characterizes exclusion of the Stone–Čech compactification using simultaneous neighborhood hits.
+* [454. Interval exchanges](AtlasLayers/Interval.md) proves amenability for Baire-generic parameter extensions and constructs examples with a Cantor set of independent rotations.
+<!-- atlas-layers-20261227:end -->
