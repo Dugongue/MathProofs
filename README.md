@@ -17800,3 +17800,8 @@ Four partial results for review. We passed over 426 and 423 on the strength of f
 <!-- cross-27-quartic-cubic:start -->
 - [Cubic Lyapunov stability with convergence of every orbit](Cross27/Cubic.md), [exact quartic lifts](Cross27/Smooth.md), [infinite multiplicative rank in quartic images](Cross27/Chains.md), [one-witness multiplicative containment](Cross27/Fold.md), [adaptive versus simultaneous quadratic queries](Cross27/Fields.md), [component tests for integral tensor catalysis](Cross27/Components.md) and [rank repair along flags](Cross27/Flags.md). Informal proofs using the cited preprints. The cubic reduction increases dimension, and the component test permits larger integer catalysts.
 <!-- cross-27-quartic-cubic:end -->
+
+
+<!-- frobenius-sums-and-transporter-signs:start -->
+- [Frobenius sums and transporter signs](FrobeniusSumsAndTransporterSigns/) — Modular counting bounds for tensor comparison over fixed finite fields, parity recovery of determinant signs, and a global polynomial formula over the ternary field. Research notes for review.
+<!-- frobenius-sums-and-transporter-signs:end -->
