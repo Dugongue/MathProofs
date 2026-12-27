@@ -1,0 +1,21 @@
+# From even graph isomorphism to one concise oriented tensor
+
+Over $k=\mathbb F_3$ consider simple graphs with ordered vertices. Even GI asks for a graph isomorphism of positive permutation sign. Monomial special-linear GI permits a determinant-one monomial matrix acting by conjugation or congruence on adjacency matrices. We use either convention.
+
+**Proposition.** Each problem reduces by one polynomial-time many-one transformation to special-linear tensor isomorphism of concise tensors of format $(N,N,N+1)$ with $N=n+O(1)$ even. In the resulting matrix space the rank-one lines are the coordinate diagonal lines. The first two determinant signs of every ordinary comparison both equal the sign of the associated graph permutation.
+
+First reduce the monomial problem to even GI. Every edge forces equality of the two incident scalars under either convention since each nonzero ternary scalar is its own inverse. Thus if all components have even sizes, only the permutation contributes. If a component has odd size each permutation has both signs available. Test that condition on the source. In the latter case append two isolated vertices to each graph so either permutation parity is possible in an ordinary isomorphism. Cancellation of isolated vertices gives the converse.
+
+For even GI make the inputs connected, noncomplete and nonbipartite by the following extension from *Parity and simultaneous determinant constraints in graph isomorphism*. For $n\ge1$ add a root adjacent to all old vertices. At the root attach three paths on $2,3,L$ new vertices via their first vertices, adding an edge from the first to the third in the last path. Choose $L=4$ or $5$ to make $N=n+6+L$ even. The root uniquely has greatest degree. Upon deletion, the attached components are exactly those containing a nonneighbor of the root. They are distinguished by size and rigid with their attachment points fixed. Thus every graph isomorphism extends uniquely without changing its sign. Empty inputs are handled directly.
+
+For the resulting adjacency matrix $A$ take as slices the $N$ diagonal units followed by $A$. These are independent and the diagonal units ensure conciseness. Write $\mathcal S_A$ for their span. A matrix with nonzero coefficient of $A$ has all rows and columns nonzero by connectedness. A rank-one matrix with that property has no zero entry, contradicting a missing off-diagonal edge. The only rank-one lines are consequently the diagonal units.
+
+If $P\mathcal S_A Q^t=\mathcal S_{A'}$, then $Pe_i=p_i e_{\pi(i)}$ and $Qe_i=q_i e_{\pi(i)}$ for the same permutation. The matrix $PAQ^t$ has zero diagonal, hence equals $cA'$ for a nonzero scalar. Thus $\pi$ is a graph isomorphism and $p_i q_j=c$ on all directed edges. Along even walks the $p_i$ agree, as do the $q_i$. Connectedness and an odd cycle connect every pair by an even walk. Therefore $P=p\pi$ and $Q=q\pi$. Conversely these choices always work over an isomorphism. The induced label action on the diagonal units is $pq$ times the permutation and on the last slice it is $pq$. The physical third map is inverse transpose, giving the same ternary sign. The sign triples are exactly
+$$
+(\operatorname{sgn}\pi,\operatorname{sgn}\pi,pq\operatorname{sgn}\pi).
+$$
+This proves the proposition.
+
+Ordinary GI reduces to even GI by adding two isolated vertices. For the reverse Turing reduction a graph oracle supplies one isomorphism and generators by testing successive vertex images with earlier images pinned, on both the original comparison and self-comparisons. The feasible representatives at each prefix generate by the stabilizer chain. Pinned vertices can use distinct colors, encoded by distinct large leaf counts at every old vertex, separating old vertices from leaves. Thus one can test parity on the resulting coset. The rigid extension above also reduces even GI to either monomial version.
+
+In the other direction, a Turing reduction of special-linear tensor isomorphism to any of these graph problems would imply ordinary tensor isomorphism reduces to GI, since one unused coordinate per tensor mode absorbs arbitrary determinants. Restriction to the minimal supports gives the converse for that padding. It would also settle the special-linear to ordinary tensor reduction. The present construction proves only the graph-to-tensor direction.

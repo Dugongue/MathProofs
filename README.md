@@ -17760,3 +17760,8 @@ Four partial results for review. We passed over 426 and 423 on the strength of f
 <!-- moment-algebras-and-symmetric-substitutions:start -->
 - [Moment algebras and symmetric substitutions](MomentAlgebrasAndSymmetricSubstitutions/) — Odd symmetric invertibility, geometric descent, nilpotent lines and determinant recovery. Research notes for review.
 <!-- moment-algebras-and-symmetric-substitutions:end -->
+
+
+<!-- intermediate-problems-in-tensor-orientation:start -->
+- [Intermediate problems in tensor orientation](IntermediateProblemsInTensorOrientation/) — Reversal, fixed signs, orthogonal comparison, subgroup query bounds and large tensor actions. Research notes for review.
+<!-- intermediate-problems-in-tensor-orientation:end -->
