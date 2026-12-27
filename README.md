@@ -17419,3 +17419,17 @@ Four informal partial results on ProofAtlas ranks 496 through 493, version 36 st
 <!-- gap-series-deficiencies:start -->
 [Murai’s question](GapDeficiency/Murai.md) is answered affirmatively by a uniform logarithmic integral bound for gap polynomials with arbitrary constant shifts.
 <!-- gap-series-deficiencies:end -->
+
+
+<!-- atlas-traces-20261227:start -->
+### Generic limits, Alexander coefficients, clique subdivisions and flux
+
+Four informal partial results on ProofAtlas version 36 status 12. The unrestricted problems remain unresolved in these notes.
+
+* [492. Generic limits](AtlasTraces/Hod.md) identifies the least uniform height bound with the least winning tree rank in an observation game.
+* [491. Alexander coefficients](AtlasTraces/Fox.md) proves strict growth to the middle for powers of certain alternating three-braids from exponent two onward.
+* [489. Clique subdivisions](AtlasTraces/Hajos.md) gives sufficient girths of 23 and 22 at minimum degrees four and five respectively.
+* [488. Symplectic flux](AtlasTraces/Flux.md) gives a closure criterion using the alternating deck character of the universal cover and the evaluation images.
+
+For rank 490, [Werby](https://hexagonmath.org/pdf/2612.07651v1) reports gate-count hardness for fixed depths at least five under one-sided randomized reductions. This does not settle deterministic hardness.
+<!-- atlas-traces-20261227:end -->
