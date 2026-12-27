@@ -17153,3 +17153,8 @@ Nested series select an optimal moment triple. Strict dilation curvature holds a
 <!-- uniform-gas-limits:start -->
 - [Microscopic Lieb–Oxford limits](UniformGasComparison/MicroscopicLimits.md), [gradient moments](UniformGasComparison/GradientMoments.md), [conditional insertions](UniformGasComparison/ConditionalInsertion.md), [limiting fields](UniformGasComparison/LimitingFields.md), [expanding windows](UniformGasComparison/ExpandingWindows.md), [Bravais rigidity](UniformGasComparison/BravaisRigidity.md), [deterministic statistics](UniformGasComparison/DeterministicStatistics.md), and [conditional matrix tests](UniformGasComparison/ConditionalMatrices.md). Informal proofs. The general uniform gas conjecture remains open.
 <!-- uniform-gas-limits:end -->
+
+
+<!-- scalar-optimizer-conditions:start -->
+**[Necessary conditions for the scalar Grothendieck optimum](ScalarOptimizerConditions/README.md)** — A sphere obstruction, noise sensitivity, alternating averages, fixed vector dimension and an exact cubic game through five eighths.
+<!-- scalar-optimizer-conditions:end -->
