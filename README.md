@@ -17810,3 +17810,8 @@ Four partial results for review. We passed over 426 and 423 on the strength of f
 <!-- quadratic-stability-cross28:start -->
 - [Third-level completeness of quadratic Lyapunov stability](Cross28/Third.md) and [a resonance construction](Cross28/Resonance.md), [exact catalysis over characteristic-zero domains](Cross28/Invariant.md) and [undecidable prime denominators for one binary tensor pair](Cross28/Tensor.md), [Diophantine traces in locally isomorphic rings](Cross28/Branch.md) and [round bounds for quadratic queries](Cross28/Queries.md). Six informal proofs with the earlier [quartic lift](Cross28/Smooth.md) reproduced. The homogeneous quadratic results test nonzero equilibria. External preprint inputs are identified in the proofs.
 <!-- quadratic-stability-cross28:end -->
+
+
+<!-- stability-catalysis-cross29:start -->
+- [Existence of a stable equilibrium in homogeneous quadratic fields](Cross29/Existence.md), [exact escape profiles and finite forward length](Cross29/Escape.md), [stability at the origin for homogeneous quartics](Cross29/Quadratic.md), [one universal tensor pencil](Cross29/Catalysis.md), [quartic traces in completely split towers](Cross29/Orders.md) and [a common two-dimensional catalyst](Cross29/Two.md). Six informal proofs with six earlier supporting texts reproduced. The homogeneous quadratic origin problem remains open. The arithmetic tower results use the cited preprint construction.
+<!-- stability-catalysis-cross29:end -->
