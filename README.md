@@ -17627,3 +17627,15 @@ ProofAtlas 443 through 440, version 36 status 12. These are partial results. The
 <!-- rank-gap-27:start -->
 - [Exact planar rank images and fractional Haemers offsets](RankGap/Offsets.md), [closedness tests and degree consequences](RankGap/Cuts.md), [growing approximation gaps with known Shannon capacity](RankGap/Isolation.md), [rank optimization for the modular group](RankGap/Models.md), and [square-zero versus cube-zero matrix substitutions](RankGap/Bodies.md). Informal proofs with two supporting appendices. These reductions leave uniform undecidability and individual noncomputability open.
 <!-- rank-gap-27:end -->
+
+
+<!-- atlas-transversals-439-20261227:start -->
+### Odd Latin squares, Hall flow, erased paths and plethysm
+
+ProofAtlas 439 through 436, version 36 status 12. Four partial results and proposals. The full questions remain unresolved here.
+
+* [439. Odd Latin squares](AtlasTransversals/OddTables.md) treats global changes to abelian tables under an exponent bound, using a written local deletion theorem.
+* [438. Hall flow](AtlasTransversals/HallFlow.md) gives a sufficient joint derivative determinant condition for global regularity in two and a half dimensions.
+* [437. Loop-erased random walk](AtlasTransversals/ErasedWalk.md) proposes a strict upper bound below five thirds in dimension three. The conditional separation argument needs independent review.
+* [436. Foulkes multiplicities](AtlasTransversals/Plethysm.md) separates determinant constructions by orders of vanishing for a family of partitions.
+<!-- atlas-transversals-439-20261227:end -->
