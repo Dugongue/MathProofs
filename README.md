@@ -17735,3 +17735,8 @@ Four partial results for review. We passed over 426 and 423 on the strength of f
 <!-- determinant-recovery-beyond-spanning-loci:start -->
 - [Determinant recovery beyond spanning loci](DeterminantRecoveryBeyondSpanningLoci/) — Contraction images, Frobenius orbits, determinant factors, lifting and absolute simplicity over the ternary field. Research notes for review.
 <!-- determinant-recovery-beyond-spanning-loci:end -->
+
+
+<!-- four-routes-to-ternary-determinant-recovery:start -->
+- [Four routes to ternary determinant recovery](FourRoutesToTernaryDeterminantRecovery/) — Degree-six transfer, adaptive normalizers, quadratic descent and irreducible contraction determinants. Research notes for review.
+<!-- four-routes-to-ternary-determinant-recovery:end -->
