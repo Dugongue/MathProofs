@@ -16992,3 +16992,8 @@ Four informal proofs cover the [classification and minimum ranks of measure-tree
 <!-- local-genera:start -->
 [Local genera of cubic forms, tensors and rational homotopy types](LocalGenera/README.md) — Informal proofs of the ordinary tensor boundary, unbounded special-linear genera, six-cell minimality and sharp growth for abelian trace cubics.
 <!-- local-genera:end -->
+
+
+<!-- atlas-local-methods:start -->
+[Local arithmetic and combinatorial methods for five ProofAtlas problems](AtlasLocalMethods/README.md) — Restricted results on prescribed torsors, multinorm equations, curves, singular cubics and Latin transversals. Informal proofs for review.
+<!-- atlas-local-methods:end -->
