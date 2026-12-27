@@ -1,0 +1,66 @@
+# Optimal two-mode compression and ordinary decision queries
+
+Fix a finite field $k=\mathbb F_q$, in particular $\mathbb F_3$. Consider the full determinant triple set for ordinary transporters of bilinear maps $T:U\times V\to W$ and $T'$ of matching format. Write $N$ for the input length including dimensions. Let
+$$
+c=\min_{T(P,Q)=0}(\operatorname{codim} P+\operatorname{codim} Q).
+$$
+
+**Theorem.** The full determinant coset, including detection of emptiness, is computable deterministically in $q^{c^2}\operatorname{poly}(N)$ time. With ordinary three-tensor isomorphism decision, at most $q^c\operatorname{poly}(N)$ queries of polynomial size and the same bound on time outside the oracle suffice. In fact the latter exponent may be replaced by the larger of the two codimensions of the canonical optimal pair below. The claims use a fixed field and do not assume any given compression. The minimum over any of the three choices of distinguished output may be used.
+
+This improves the elementary bound in *Recovering all three determinants from a two-mode compression*. It uses the linear category from that note, combined with a weighted noncommutative rank construction. In particular logarithmic compression suffices for polynomial-time reduction to ordinary decisions, and square-root logarithmic compression suffices without an oracle.
+
+## Canonical optimal spaces
+
+Let $\mathcal B\subseteq\operatorname{Hom}(U,V^*)$ be the space of contractions by $W^*$. For $X\subseteq U$ put $Y_X=\sum_{B\in\mathcal B}B(X)$. The best second space for $X$ is $Y_X^\perp$, so
+$$
+c=\dim U-\max_X(\dim X-\dim Y_X).
+$$
+The expression being maximized is supermodular by the dimension formula, $Y_{X+X'}=Y_X+Y_{X'}$ and $Y_{X\cap X'}\subseteq Y_X\cap Y_{X'}$. Maximizers are closed under sum. Hence the one of largest dimension is unique. Call it $P$ and set $Q=Y_P^\perp$. This choice is respected by every transporter, including those that mix all the output coordinates.
+
+To find it, take $M=1+\dim U$ and the space of rectangular block matrices with $M$ block rows and $M+1$ block columns, each block independently in $\mathcal B$. For a subspace $Z$ of the domain let $X$ be the sum of its coordinate projections. Its total image span is $Y_X^{\oplus M}$, because the blocks are independent. Replacing $Z$ by $X^{\oplus(M+1)}$ preserves this span and increases dimension unless equality holds already. The maximum deficiency is therefore attained precisely at the full product for the maximizer of
+$$
+M(\dim X-\dim Y_X)+\dim X.
+$$
+The last term breaks ties and is strictly smaller than $M$. Thus the optimal subspace is unique. Pad to square matrices with zero rows or columns. Extra domain coordinates belong fully to every maximizer and can be discarded afterward, while zero rows change no image dimension. Apply [Ivanyos, Qiao and Subrahmanyam, Corollary 1.7](https://arxiv.org/pdf/1512.03531) on constructing a maximum shrunk subspace over a fixed finite field, with the zero matrix space immediate. This takes polynomial time. Coordinate projection recovers $P$.
+
+If the two canonical pairs have different dimensions reject. Otherwise write $a=\operatorname{codim}P$, $b=\operatorname{codim}Q$. Enumeration of quotient maps has at most $q^{a^2+b^2}$ choices. For each choice the linear category in the companion note computes a lift or rejects, and computes the determinant image of the kernel on the two quotients. This proves the first bound.
+
+## Individualizing only the two quotients
+
+Ordinary decision suffices to prescribe images of any list of quotient vectors. Include the two quotient spaces and surjections as named linear maps alongside the original bilinear map. A surjection forces its induced map uniquely. To keep the number of relations constant, collect an ordered list of prescribed vectors as columns of one linear map from an auxiliary space. Fix that space pointwise by marking its first basis vector and the shift of each basis vector to the next, with last sent to zero. Use separate lists on the two quotients. Empty lists may be omitted. By [Chen, Grochow, Qiao, Tang and Zhang, Theorem 4.1](https://arxiv.org/pdf/2306.03135) this constant signature of tensors of order at most three reduces to one ordinary tensor pair of polynomial size.
+
+Get a first projected transporter by choosing the images of two ordered bases successively, testing at most $q^{\max(a,b)}$ choices at each step. Test ordinary equivalence first, including when both quotients vanish. The linear category produces an actual transporter for this quotient choice.
+
+Let $G$ be the projection of the source automorphism group to the two quotient spaces. Use the point stabilizer chain of the concatenated bases. Process it backwards, starting with the trivial pointwise stabilizer of both bases. At one step we have generators for the group fixing the first $i$ points and want the group fixing just the first $i-1$. Keep a subgroup initially generated by the former generators. Compute the orbit of point $i$ under this subgroup by traversal. Test possible images outside that orbit while fixing the earlier points by the marked queries. On success complete the images of both bases greedily, lift the resulting projected automorphism by the linear category, and enlarge the subgroup. If none succeeds the subgroup is the entire desired stabilizer, because it has the full orbit and contains the point stabilizer. Every success at least doubles subgroup order, so across the whole chain there are at most $(a^2+b^2)\log_2 q$ successes. Orbit traversal, unsuccessful scans and completion searches all fit the asserted bound.
+
+The determinants of the lifted generators together with the kernel image generate the full automorphism determinant image. Indeed every automorphism is a word in the lifts times an element acting identically on the two quotients. Multiply this subgroup by the first transporter's determinants to recover the answer. This step avoids an assumption that the ordinary decision procedure supplies generators or witnesses.
+
+## Scope
+
+The method works with three unbounded mode dimensions. For example, take
+$$
+T((s,x),(t,y))=(s\otimes y,t\otimes x)
+$$
+with $s,t$ in $k^l$ and $x,y$ in $k^n$, $1\le l\le n$. Then $c=2l$. The upper bound uses $s=t=0$ on the two spaces. For the lower bound, if the first space contains a vector with $s\ne0$, the second must have $y=0$ identically, and otherwise the first already has codimension at least $l$ from $s$. The second output similarly forces either $t=0$ on the second space or $x=0$ on the first. These coordinate restrictions add. All modes are concise.
+
+In general $c$ can equal the smaller input dimension, for instance if a contraction is an invertible square matrix. Nothing here bounds $c$ logarithmically on unrestricted inputs.
+
+## A stronger bound by the largest jump of canonical flags
+
+The exponent in the ordinary-decision result can be reduced further. For all positive rational $\lambda$ let $P_\lambda$ be the largest maximizer of
+$$
+\lambda\dim X-\dim Y_X.
+$$
+These are intrinsic and nested. Indeed for $\lambda<\mu$ compare $X=P_\lambda$ and $X'=P_\mu$ to their intersection at $\lambda$ and sum at $\mu$. Submodularity of image dimension gives an improvement of at least $(\mu-\lambda)(\dim X-\dim(X\cap X'))$, forcing containment. Only polynomially many weights are needed: breakpoints occur at ratios of positive dimension differences bounded by the two mode dimensions. Take the breakpoints and a rational interior point of polynomially bounded numerator and denominator in each interval, including the outer intervals. The preceding block construction applies to $\lambda=A/B$ with $MA+1$ domain copies and $MB$ output copies. For large weights the maximizer is $U$, and for sufficiently small positive weights it is the common kernel, with image zero.
+
+Choose any one of these weights as a cut. Put $P=P_\lambda$, $Q=Y_P^\perp$. The product still vanishes on $P\times Q$, so the linear category still applies. Use the later $P_\mu$ modulo $P$ as a flag of $U/P$, and the annihilators of the earlier $Y_{P_\mu}$ modulo $Q$ as a flag of $V/Q$. Let $j$ be the largest dimension jump in either flag, allowing zero for a zero quotient. Then the entire determinant coset is recoverable with
+$$
+q^j\operatorname{poly}(N)
+$$
+ordinary queries and the same bound on outside time. Minimize over cuts and ordered mode choices. Equivalently at a cut one pays the largest domain jump still above it or image jump already below it, whichever is larger.
+
+Here is the needed refinement to the basis search. Choose flag-adapted bases from the bottom. After pinning the previous vectors exactly, the next image lies in the corresponding target flag step. Enumerate only its classes modulo the span of the previous images in that quotient, at most $q^j$ possibilities. Use an additional named quotient surjection and pin as before to test each. For a successful class, recover the coefficients along the previous images one at a time. To test a coefficient, quotient out all previous basis vectors except the one whose coefficient is being tested and pin the resulting class. Use a fixed representative for the already chosen leading class. The tested source and target subspaces correspond because of the previous exact pins. All previously determined coefficients must be retained in the transcript. This can be done by a single quotient at the next test killing only the **still unknown** previous directions other than the one being tested. The extra quotient can be discarded when the vector is fully known.
+
+For generator recovery the full orbit of a vector can now be exponentially large, so do not traverse it. Refine the stabilizer chain itself by the same tests. For each new vector first stabilize its class modulo the whole previous span, then stabilize its class modulo successively smaller coordinate spans of the previous vectors, ending with the exact vector. These are genuine subgroup steps because the previous vectors are already fixed pointwise. The first index is at most $q^j$, each subsequent index at most $q$. In reverse traversal compute only the orbit of the current **class** under the subgroup generated so far. The earlier conditions for this vector reduce to the strongest previous class condition, and a candidate next class is required to project to that one. Thus testing, completion, lifting and the doubling argument all apply, with only polynomially many additional chain levels. This proves the improved bound even when both quotients are large.
+
+For example take a direct sum of full outer products of formats $(i,i+1,i(i+1))$ for $1\le i\le l$, and one further full outer product of format $(1,3^l,3^l)$, with independent output spaces. Use the first two modes. Each active domain projection contributes the whole corresponding dual output block of the contracted matrix space, independently, because all block matrices occur. A largest maximizer therefore includes entire domain blocks according to the distinct thresholds $(i+1)/i$ and $3^l$. At cut one the domain jumps are at most $l$ and the other quotient vanishes. The compression cost is $1+l(l+1)/2$, superlogarithmic in the table length, but the jump bound is logarithmic. The flag method accordingly gives polynomial recovery. Equal-slope blocks may still produce arbitrarily large jumps.

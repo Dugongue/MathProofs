@@ -17715,3 +17715,8 @@ Four partial results for review. We passed over 426 and 423 on the strength of f
 <!-- graph-parity-and-tensor-transporter-characters:start -->
 - [From graph parity to tensor transporter characters](GraphParityAndTensorTransporterCharacters/) — Simultaneous graph characters, determinant recovery for square-zero radicals, unrestricted special-linear hardness at radical cube zero, and tight adaptive costs for hidden twists. Research notes for review.
 <!-- graph-parity-and-tensor-transporter-characters:end -->
+
+
+<!-- one-residue-field-and-tensor-characters:start -->
+- [One residue field, determinant characters and ordinary tensor tests](OneResidueFieldAndTensorCharacters/) — Seven single-sign tests on commutative local algebras, group parity, determinant recovery by optimal compression and canonical flags, and a quadratic invariant-degree bound. Research notes for review.
+<!-- one-residue-field-and-tensor-characters:end -->
