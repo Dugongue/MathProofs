@@ -17360,3 +17360,8 @@ Five informal notes on ProofAtlas 45. The general conjecture remains open. The A
 <!-- smooth-product-illumination:start -->
 [Multiple illumination of smooth products](SmoothProductIllumination/MultipleIllumination.md) determines the multiple X-ray number of two smooth factors and the multiple illumination number of one smooth factor times a smooth planar body. The latter formula extends to any positive number of planar factors when the first dimension is even.
 <!-- smooth-product-illumination:end -->
+
+
+<!-- girth-and-tridisc:start -->
+[Analytic rank at high girth](GirthAndTridisc/HighGirth.md) characterizes a common normalized limit for graph tensors after double subdivision by the derivative at the tree fixed point. [Nine lines for the tridisc](GirthAndTridisc/Tridisc.md) proves the exact X-ray number for every product of three smooth planar bodies.
+<!-- girth-and-tridisc:end -->
