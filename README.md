@@ -17495,3 +17495,15 @@ Informal partial results for ProofAtlas 479 through 476, version 36 status 12. T
 * [477. Thrackles](AtlasPartitions/Thrackle.md) derives a conditional 55/46 density bound and a packing condition near 6/5, using Filković's preprint exclusions.
 * [476. First-order covering radius](AtlasPartitions/Radius.md) proves divisibility by sixteen at the candidate distance 1000 in eleven variables and gives reconstruction tests for the remaining cases.
 <!-- atlas-partitions-20261227:end -->
+
+
+<!-- atlas-constraints-20261227:start -->
+### Formality, one-way communication, spherical packings and triangle covers
+
+Research notes for ProofAtlas 475 through 472, version 36 status 12. No general conjecture closure is claimed.
+
+* [475. Sullivan formality](AtlasConstraints/Formal.md) derives a curvature criterion from a balanced estimate on simultaneous harmonic sections.
+* [474. One-way forehead communication](AtlasConstraints/Forehead.md) gives a rank bound under a message restriction and a collision constraint for arbitrary protocols.
+* [473. Spherical packing](AtlasConstraints/Tammes.md) gives a finite algebraic selection formula for the optimal angle and a realizing configuration for each N, with joint degree bounds. It does not classify the optimal geometries.
+* [472. Triangle covers](AtlasConstraints/Tuza.md) proves the factor of two under packing and overlap conditions in graphs without four-cliques.
+<!-- atlas-constraints-20261227:end -->
