@@ -17845,3 +17845,8 @@ Four partial results for review. We passed over 426 and 423 on the strength of f
 <!-- tensor-isomorphism-spp-audit:start -->
 - [Adversarial audit of the uniform SPP proof for tensor isomorphism](TensorIsomorphismSPPAudit/) — Revised proof with normal chains and smaller witness weights, independent internal checks, explicit finite-field algorithms and a review of priority.
 <!-- tensor-isomorphism-spp-audit:end -->
+
+
+<!-- four-problems-on-finite-group-actions:start -->
+- [Four problems on finite group actions and counting](FourProblemsOnFiniteGroupActions/) — Partial results on orders of abelian planar difference sets, Higman’s PORC conjecture, vertex reconstruction and Dade’s projective character sums.
+<!-- four-problems-on-finite-group-actions:end -->
