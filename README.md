@@ -16943,3 +16943,8 @@ A compact set of arbitrarily near-full measure simultaneously avoids a class of 
 <!-- zoo-next-133:start -->
 - [Joint attainment and finite NPA convergence](JointNonlocalAttainment/README.md). Exact promise classifications for rational value grids, including a joint question outside both Sigma-2 and Pi-2 of the arithmetical hierarchy. Informal proof.
 <!-- zoo-next-133:end -->
+
+
+<!-- extremal-crossings-26:start -->
+- Four informal proofs on [transcendence-degree gaps at fixed Shannon capacity](ExtremalCrossings/Capacity.md), [Boolean factors and exact traces of circuit degrees](ExtremalCrossings/Degrees.md), [repair and decoding of five subspaces](ExtremalCrossings/Subspaces.md), and [entire path spaces at one rational receiver rate](ExtremalCrossings/Witnesses.md). The two graph applications use earlier realization and comparison results.
+<!-- extremal-crossings-26:end -->
