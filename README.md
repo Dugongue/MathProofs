@@ -17543,3 +17543,8 @@ Research notes for ProofAtlas 462, 460, 459 and 458, version 36 status 12. No ge
 * [459. Cyclic codes](AtlasOrbits/Cyclic.md) reduces all frequency layers to a common shorter length over the same field and bounds weight cancellation.
 * [458. Chromatic symmetric functions](AtlasOrbits/Trees.md) proves reconstruction under a bound on the number of distinct largest rooted branch types.
 <!-- atlas-orbits-20261227:end -->
+
+
+<!-- rank-metric-extension-and-tensor-observations:start -->
+[Rank-metric extension and tensor observations](RankMetricExtensionAndTensorObservations/README.md) determines the maximum number of inequivalent support-preserving maps on rank-one generated matrix codes and classifies the extremizers, with related results on semistability, delayed subrank growth, denominators and MaxCut. Written proofs with reproducible examples.
+<!-- rank-metric-extension-and-tensor-observations:end -->
