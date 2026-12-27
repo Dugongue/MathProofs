@@ -17047,3 +17047,8 @@ Four informal proofs cover the [classification and minimum ranks of measure-tree
 <!-- rosser-reductions-sigma-four-counting:start -->
 [Rosser reductions close the consistency/reflection gap, and the Σ₄ rung of solution counting](RosserReductionsAndTheSigmaFourCountingRung/) — a sound S ⊇ EA proves some many-one reduction from "U proves F solvable" to "T proves G solvable" correct iff S ⊢ Con(U) → Con(T); the least cost of S-provably reducing H10 to H10_T is Con(T), not RFN_Σ₁(T), via an unfaithful Rosser reduction; "only finitely many infinite fibres" is Σ₄-complete over every D[T] (over ℕ, ℤ under finite-fold), with Π₄/Π₂/Σ₃ companions; Ω(H10) ≤_tt H10 for every computable-measure code and H10 ≡₁ Ω(H10) for one complete code. Informal, for review.
 <!-- rosser-reductions-sigma-four-counting:end -->
+
+
+<!-- pseudo-finite-fields-every-degree-pac-collapse:start -->
+[Pseudo-finite fields of every c.e. degree, the PAC collapse, and exact query depth](PseudoFiniteFieldsOfEveryDegreeAndPACCollapse/) — computable pseudo-finite fields K_A ⊇ Q̄ of characteristic 0 with H10 ≡_1 PB(A) for every c.e. A (1-complete with coefficients, decidable with integer coefficients, supersimple, fragments decidable), built without Jarden–Shlapentokh; parameter-free H10 ≡_ptt Root for every PAC field of characteristic 0; exact uniform query depth r(d) ~ 2√(d/log d) of the one-unknown fragment; no-intermediate-degrees conjecture settled with coefficients for all finitely generated rings and fields. Informal, for review.
+<!-- pseudo-finite-fields-every-degree-pac-collapse:end -->
