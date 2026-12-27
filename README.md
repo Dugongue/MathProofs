@@ -17119,3 +17119,8 @@ Sharp denominator and coefficient thresholds for the refined comparison interval
 <!-- one-scalar-linear-fragments-and-fixed-shape-counting-collapse:start -->
 [One-scalar linear fragments are decidable, and solution counting collapses at two unknowns](OneScalarLinearFragmentsAndFixedShapeCountingCollapse/) — systems linear in all unknowns but one (coefficients polynomial in that one) are decidable over Z (elementary, eventually periodic parameter sets) and over N (modulo effective Bogart–Goodrick–Woods), so the two-variable commuting gadgets of the letter-count word-equation theorem cannot give undecidability (free-group case unconditional) and the scalar threshold lies in [2,9]; exact integer-point counts for degree ≤ 3 in two unknowns are computable; "infinitely many integer points" is decidable in two unknowns at every degree (modulo Siegel, Poulakis–Voskos), so the Σ₄/Σ₃ counting rungs need at least three unknowns. Informal, for review.
 <!-- one-scalar-linear-fragments-and-fixed-shape-counting-collapse:end -->
+
+
+<!-- linear-shift-systems-over-the-integers-are-decidable:start -->
+[Linear shift systems over the integers are decidable, and exact positions for discovery problems](LinearShiftSystemsOverTheIntegersAreDecidable/) — integer solvability of constant-coefficient linear shift systems L(σ)x=b is decidable (Fatou + primitivity), local–global fails (4x_{k+1}−x_k=1); a field with Z Diophantine and H10 ≤_T Root; Engine discovery D₂-complete, Π¹₁-complete over ω-models. Informal, for review.
+<!-- linear-shift-systems-over-the-integers-are-decidable:end -->
