@@ -17466,3 +17466,15 @@ Informal proofs and scope checks for ProofAtlas version 36 status 12.
 <!-- unbranched-infinite-curves:start -->
 [Two arcs](InfiniteLevelCurves/TwoArcs.md) answers Barth and Clunie’s question with two regular level components of infinite length, each joining the same two distinct boundary points.
 <!-- unbranched-infinite-curves:end -->
+
+
+<!-- atlas-boundary-20261227:start -->
+### Surface images, ball coverings, Hénon dynamics and binary sumsets
+
+Informal partial results for ProofAtlas 483 through 480, version 36 status 12. The four general problems remain unresolved here.
+
+* [483. Simple loops](AtlasBoundary/SimpleLoop.md) derives a boundary partition and a compression test when the image has full first homology rank modulo two in the orientable hyperbolic case.
+* [482. Covering three-space](AtlasBoundary/Covering.md) proves the BCC density bound under incidence conditions on tetrahedra and gives a shared edge weight test.
+* [481. Classical Hénon map](AtlasBoundary/Henon.md) localizes ergodic probabilities and relates SRB existence to a limiting moment slope. Its sign is undetermined.
+* [480. Binary sumsets](AtlasBoundary/Dyadic.md) gives an equivalent two-weight test preserving the prefactor two and proves a quadratic bound in a dense sumset regime.
+<!-- atlas-boundary-20261227:end -->
