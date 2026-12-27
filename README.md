@@ -16958,3 +16958,8 @@ A compact set of arbitrarily near-full measure simultaneously avoids a class of 
 <!-- intrinsic-universality-26:start -->
 - [Discounted counter machines and simultaneous algebraic independence in graph ranks](IntrinsicUniversality/Ranks.md), [exact simplicial face realizations and rational spectrahedra](IntrinsicUniversality/Faces.md), [arithmetic in four-dimensional face lattices](IntrinsicUniversality/Lattices.md), [sharp nested subspace observations](IntrinsicUniversality/Flags.md), and [fourth-level completeness for bounded circuit meets](IntrinsicUniversality/Degrees.md). Informal proofs with dependencies stated in each manuscript.
 <!-- intrinsic-universality-26:end -->
+
+
+<!-- rank-geometry-26:start -->
+- [Real algebraic closure and polynomial identities in graph ranks](RankGeometry/Streams.md), [a single face-order orbit beyond the projective hierarchy](RankGeometry/Orbits.md), [universal face selection at one varying price](RankGeometry/Observations.md), and [countable circuit meets and hyperdegrees](RankGeometry/Orders.md). Informal proofs with dependencies stated in each manuscript.
+<!-- rank-geometry-26:end -->
