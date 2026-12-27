@@ -16953,3 +16953,8 @@ A compact set of arbitrarily near-full measure simultaneously avoids a class of 
 <!-- universal-spectra-26:start -->
 - [Full second-order arithmetic in exposed edges](UniversalSpectra/Edges.md), [universal flags on five subspaces](UniversalSpectra/Arrangements.md), [exact pairs separating nonuniform degree orders](UniversalSpectra/Intervals.md), and [integer sharpness versus transcendence at fixed Shannon capacity](UniversalSpectra/Graphs.md). Informal proofs with dependencies stated in each manuscript.
 <!-- universal-spectra-26:end -->
+
+
+<!-- intrinsic-universality-26:start -->
+- [Discounted counter machines and simultaneous algebraic independence in graph ranks](IntrinsicUniversality/Ranks.md), [exact simplicial face realizations and rational spectrahedra](IntrinsicUniversality/Faces.md), [arithmetic in four-dimensional face lattices](IntrinsicUniversality/Lattices.md), [sharp nested subspace observations](IntrinsicUniversality/Flags.md), and [fourth-level completeness for bounded circuit meets](IntrinsicUniversality/Degrees.md). Informal proofs with dependencies stated in each manuscript.
+<!-- intrinsic-universality-26:end -->
