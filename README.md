@@ -17218,3 +17218,8 @@ Nested series select an optimal moment triple. Strict dilation curvature holds a
 <!-- uniform-gas-first-shell:start -->
 - [Strain and translation tests](UniformGasComparison/MatrixForces.md), [four wave directions](UniformGasComparison/DirectionalStrain.md), [stationary frequency analysis](UniformGasComparison/StationarySpectrum.md), [first shell exclusion](UniformGasComparison/FirstShellExclusion.md), and [negative directions at infinity](UniformGasComparison/InfiniteVariations.md) for Lieb–Oxford limits. Informal proofs. The general comparison remains open.
 <!-- uniform-gas-first-shell:end -->
+
+
+<!-- uniform-gas-active-frequencies:start -->
+- [Phase and strain](UniformGasComparison/PhaseStrain.md), [reciprocal spacing](UniformGasComparison/ReciprocalSpacing.md), [active frequencies](UniformGasComparison/ActiveFrequencies.md), [period volumes](UniformGasComparison/PeriodVolumes.md), [long wavelengths](UniformGasComparison/StationaryBounds.md), [local negative index](UniformGasComparison/TailIndex.md), and [force fluctuations](UniformGasComparison/GeneralStrain.md) for Lieb–Oxford optimizers and limits. Informal proofs. The general comparison remains open.
+<!-- uniform-gas-active-frequencies:end -->
