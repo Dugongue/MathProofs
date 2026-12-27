@@ -17461,3 +17461,8 @@ Informal proofs and scope checks for ProofAtlas version 36 status 12.
 <!-- vertex-spine-logarithm:start -->
 [Vertex spines](TorusSpines/LowerBound.md) gives a negative answer to Alon’s constant bound question. For each sufficiently large fixed dimension d the limiting lower ratio is at least c log d as the side length tends to infinity.
 <!-- vertex-spine-logarithm:end -->
+
+
+<!-- unbranched-infinite-curves:start -->
+[Two arcs](InfiniteLevelCurves/TwoArcs.md) answers Barth and Clunie’s question with two regular level components of infinite length, each joining the same two distinct boundary points.
+<!-- unbranched-infinite-curves:end -->
