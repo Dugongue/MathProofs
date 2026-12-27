@@ -17622,3 +17622,8 @@ ProofAtlas 443 through 440, version 36 status 12. These are partial results. The
 <!-- stable-tensor-comparisons:start -->
 [Stable tensor comparisons](StableTensorComparisons/README.md). Proofs for review on weighted cancellation under arbitrary catalysts, prescribed localization costs, independent obstructions on integral tensors and elliptic rank. Includes a review of six earlier tensor notes.
 <!-- stable-tensor-comparisons:end -->
+
+
+<!-- rank-gap-27:start -->
+- [Exact planar rank images and fractional Haemers offsets](RankGap/Offsets.md), [closedness tests and degree consequences](RankGap/Cuts.md), [growing approximation gaps with known Shannon capacity](RankGap/Isolation.md), [rank optimization for the modular group](RankGap/Models.md), and [square-zero versus cube-zero matrix substitutions](RankGap/Bodies.md). Informal proofs with two supporting appendices. These reductions leave uniform undecidability and individual noncomputability open.
+<!-- rank-gap-27:end -->
