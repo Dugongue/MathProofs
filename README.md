@@ -17173,3 +17173,8 @@ Nested series select an optimal moment triple. Strict dilation curvature holds a
 <!-- uniform-gas-tail:start -->
 - [Atomless conditional tails](UniformGasComparison/DiffuseTail.md) in microscopic Lieb–Oxford limits. Informal proof excluding finite range of dependence without a fourth-power divergence assumption.
 <!-- uniform-gas-tail:end -->
+
+
+<!-- universal-engine-walls-beyond-pi-one-one:start -->
+[Walls beyond Π¹₁ for the Universal Engine](UniversalEngineWallsBeyondPiOneOne/) — a Turing ideal decides the ω-model Engine iff it contains Kleene's O; every sound Σ¹₁(X) certifier with ω₁^X = ω₁^CK is rank-bounded, even in a Gandy ideal holding every certificate; finite lower witnesses survive over ω-models while finite-axiom upper witnesses fail; the Engine's Σ¹₁ side is witness-equivalent to analytic H10, whose HYP-unreachable gap is Σ¹₁-complete; over β_k-models the Engine is Π¹_{k+1}-complete, Shoenfield-absolute at k = 1 with Δ¹₂ lower witnesses, universe-dependent at k = 2 (outside L if 0# exists); full second-order semantics is Π₂ (Lévy)-complete and encodes CH; a hierarchy table gives each Engine's exact cost and first failure. Informal, for review.
+<!-- universal-engine-walls-beyond-pi-one-one:end -->
