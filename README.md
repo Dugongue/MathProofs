@@ -17765,3 +17765,8 @@ Four partial results for review. We passed over 426 and 423 on the strength of f
 <!-- intermediate-problems-in-tensor-orientation:start -->
 - [Intermediate problems in tensor orientation](IntermediateProblemsInTensorOrientation/) — Reversal, fixed signs, orthogonal comparison, subgroup query bounds and large tensor actions. Research notes for review.
 <!-- intermediate-problems-in-tensor-orientation:end -->
+
+
+<!-- fixed-signs-and-descent-in-tensor-comparison:start -->
+- [Fixed signs and descent in tensor comparison](FixedSignsAndDescentInTensorComparison/) — Orientation double covers, prime extensions, index bounds, scalar relations and coupled hidden comparisons. Research notes for review.
+<!-- fixed-signs-and-descent-in-tensor-comparison:end -->
