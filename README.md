@@ -17052,3 +17052,8 @@ Four informal proofs cover the [classification and minimum ranks of measure-tree
 <!-- pseudo-finite-fields-every-degree-pac-collapse:start -->
 [Pseudo-finite fields of every c.e. degree, the PAC collapse, and exact query depth](PseudoFiniteFieldsOfEveryDegreeAndPACCollapse/) — computable pseudo-finite fields K_A ⊇ Q̄ of characteristic 0 with H10 ≡_1 PB(A) for every c.e. A (1-complete with coefficients, decidable with integer coefficients, supersimple, fragments decidable), built without Jarden–Shlapentokh; parameter-free H10 ≡_ptt Root for every PAC field of characteristic 0; exact uniform query depth r(d) ~ 2√(d/log d) of the one-unknown fragment; no-intermediate-degrees conjecture settled with coefficients for all finitely generated rings and fields. Informal, for review.
 <!-- pseudo-finite-fields-every-degree-pac-collapse:end -->
+
+
+<!-- four-constant-methods:start -->
+**[Four open constants and the limits of candidate formulas](FourConstantMethods/README.md)** — An exact restricted rounding tradeoff, graded Gaussian tests, percolation on cylinders and non-D-finite compressed walk counts.
+<!-- four-constant-methods:end -->
