@@ -17370,3 +17370,15 @@ Five informal notes on ProofAtlas 45. The general conjecture remains open. The A
 <!-- prime-ratios-and-counting:start -->
 [Prime ratios and counting problems](PrimeRatiosAndCounting/README.md) covers simultaneous approximation by prime ratios, quasi-fixed points over finite fields, sparse rectangular arrays and the growth of distinct words.
 <!-- prime-ratios-and-counting:end -->
+
+
+<!-- atlas-final-four-20261227:start -->
+### Degree and diameter, lattice walks, generic ideals and Frobenius kernels
+
+Four informal partial results on ProofAtlas ranks 500 through 497, version 36 status 12. The unrestricted problems remain open here.
+
+* [500. Fixed-radius Moore gaps](AtlasFinalFour/Diameter.md) gives an explicit inverse-polynomial exponent in the radius using simultaneous traces and Schmidt’s Subspace Theorem for undirected graphs.
+* [499. Cubic lattice walks](AtlasFinalFour/CubicTube.md) bounds the tube approximation error by a boundary transfer matrix and gives an algebraic series with an explicit tail.
+* [498. Generic forms](AtlasFinalFour/Froberg.md) proves the predicted series after m quadrics in m + 1 variables and arbitrary additional degrees at least 0.70m for sufficiently large m over infinite fields.
+* [497. Projective lifting](AtlasFinalFour/Lifting.md) gives an explicit finite positive Frobenius kernel test and uniqueness for a prescribed finite action.
+<!-- atlas-final-four-20261227:end -->
