@@ -17661,3 +17661,8 @@ ProofAtlas 435 through 432, version 36 status 12. Four partial results. All full
 * [433. Line graphs](AtlasJoins/CycleJoins.md) uses compatible joins of cycles to construct and count Hamilton cycles under cut conditions.
 * [432. Bounded proofs](AtlasJoins/Kreisel.md) gives a sufficient condition using simultaneous successor lengths and the periods of their integral projections.
 <!-- atlas-joins-435-20261227:end -->
+
+
+<!-- arithmetic-obstructions-and-determinant-constraints:start -->
+- [Arithmetic obstructions and determinant constraints](ArithmeticObstructionsAndDeterminantConstraints/) — Exact finite abelian local-global fibers, chromatic denominator thresholds, norm towers and sharp finite-field width for fixed auxiliary tensors. Research notes for review.
+<!-- arithmetic-obstructions-and-determinant-constraints:end -->
