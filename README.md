@@ -16968,3 +16968,8 @@ A compact set of arbitrarily near-full measure simultaneously avoids a class of 
 <!-- universal-profiles-26:start -->
 - [One graph distinguishing all field characteristics](UniversalProfiles/Fields.md), [universal optimal rate sets by changing one receiver price](UniversalProfiles/Prices.md), [face-order symmetries and infinite games on reals](UniversalProfiles/Symmetries.md), and [coanalytic-complete circuit meets with arithmetic selection](UniversalProfiles/Bounds.md). Informal proofs with dependencies stated in each manuscript.
 <!-- universal-profiles-26:end -->
+
+
+<!-- diameter-transfers:start -->
+- [Diameter bounds for products, local rings and permutation groups](DiameterTransfers/README.md). Informal proofs give linear worst diameter for powers of fixed perfect nilpotent-by-simple groups with nonabelian simple quotient, a uniform residue-field transfer for special linear groups over finite local rings, and explicit small-support bounds.
+<!-- diameter-transfers:end -->
