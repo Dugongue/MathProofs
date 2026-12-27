@@ -17022,3 +17022,8 @@ Four informal proofs cover the [classification and minimum ranks of measure-tree
 <!-- endomorphism-stable-subrings-and-full-layer-minus-one:start -->
 [Endomorphism-stable subrings of global function fields, and the full layer minus one set in Frankl's problem](EndomorphismStableSubringsAndFullLayerMinusOne/) — every global function field, in every genus, has infinite proper parameter-free existentially definable subrings that are not fields (poles restricted to degrees in a multiple-closed set, via Goel's Theorem C); classification of their integral closures in F_q(t); the integer-coefficient existential theory of the Witt ring is decidable; the k-layer of [n] minus one set is Frankl-complete when n ≥ 2k or σ ≥ 2k − n, so FC(k,n) ≤ C(n,k) − 1 for all defined pairs with k ≤ 10 except FC(4,5) = 5. Informal, for review.
 <!-- endomorphism-stable-subrings-and-full-layer-minus-one:end -->
+
+
+<!-- four-constant-tests:start -->
+**[Four constants and the information lost in finite tests](FourConstantTests/README.md)** — Partial results on Grothendieck games, face influences, finite automata and exact counting of walks.
+<!-- four-constant-tests:end -->
