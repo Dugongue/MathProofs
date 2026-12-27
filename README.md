@@ -17600,3 +17600,8 @@ ProofAtlas version 36 status 12. These are partial results. The strict simulatio
 * [446. Regular tetrahedra](AtlasRestrictions/Tetra.md) derives an explicit density deficit by four analytic tests.
 * [444. Latin squares](AtlasRestrictions/Latin.md) counts near-transversals in two binary extensions above a connected union of two disjoint transversals.
 <!-- atlas-restrictions-20261227:end -->
+
+
+<!-- rank-seed-27:start -->
+- [One graph carrying the fractional Haemers function](RankSeed/Algebra.md), [equivalence with a fixed normalized rank body](RankSeed/Degrees.md), [universal demand derivatives](RankSeed/Directions.md), [noncomputable limiting rank data in optimal matrices](RankSeed/Faces.md), [a universal spectral point near the rational field bound](RankSeed/Spectrum.md), and a [shared algebraic appendix](RankSeed/Compiler.md). Informal proofs. Noncomputability of the ordinary fractional Haemers bound of one finite graph remains unresolved.
+<!-- rank-seed-27:end -->
