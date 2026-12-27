@@ -17438,3 +17438,8 @@ For rank 490, [Werby](https://hexagonmath.org/pdf/2612.07651v1) reports gate-cou
 <!-- radial-gap-small-values:start -->
 [Radial small values](RadialGapSeries/SmallValues.md) proves the almost-everywhere zero lower limit in the Gnuschke and Pommerenke question without a doubling assumption.
 <!-- radial-gap-small-values:end -->
+
+
+<!-- cyclic-comparison-six:start -->
+[Cyclic comparison](CyclicComparison/Tetrahedral.md) treats six-polytopes with tetrahedral three-faces and a class of Eulerian lattices. The unrestricted polytope conjecture remains open.
+<!-- cyclic-comparison-six:end -->
