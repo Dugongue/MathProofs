@@ -16973,3 +16973,10 @@ A compact set of arbitrarily near-full measure simultaneously avoids a class of 
 <!-- diameter-transfers:start -->
 - [Diameter bounds for products, local rings and permutation groups](DiameterTransfers/README.md). Informal proofs give linear worst diameter for powers of fixed perfect nilpotent-by-simple groups with nonabelian simple quotient, a uniform residue-field transfer for special linear groups over finite local rings, and explicit small-support bounds.
 <!-- diameter-transfers:end -->
+
+
+<!-- ultrafilter-products-bilinear:start -->
+### Ultrafilter products and integral bilinear tests
+
+Three informal proofs give a [ZFC commutation criterion for well-founded trees of measures](UltrafilterProducts/MeasureTrees.md), [sharp coupling bounds and Ramsey degree formulas](UltrafilterProducts/Couplings.md), and [a universal projected integral bilinear test for countable relations](UltrafilterProducts/BilinearTests.md). The tree criterion concerns a restricted class.
+<!-- ultrafilter-products-bilinear:end -->
