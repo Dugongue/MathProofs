@@ -17198,3 +17198,8 @@ Nested series select an optimal moment triple. Strict dilation curvature holds a
 <!-- uniform-gas-field-equality:start -->
 - [Field energy equality](UniformGasComparison/FieldEquality.md), [reciprocal trace bounds](UniformGasComparison/MatrixLimits.md), [finite energy and deletion costs](UniformGasComparison/TailForces.md), and [low frequencies](UniformGasComparison/LowModes.md) for microscopic Lieb–Oxford limits. Informal proofs. The unrestricted comparison remains open.
 <!-- uniform-gas-field-equality:end -->
+
+
+<!-- ordinal-certificates-proof-strength-universal-engine:start -->
+[Ordinal certificates and proof strength for the Universal Engine](OrdinalCertificatesAndProofStrengthForTheUniversalEngine/) — over ω-models, V ≤ b iff some tree has recursive cut-free ω-proofs of its leaves (rank < ω₁^CK); rank strata are exactly ∅^(n) at finite levels and within a constant shift of ∅^(γ) beyond; Spector boundedness puts every Σ¹₁ sound discovery procedure inside one stratum and leaves the optimum's rank with no hyperarithmetical bound; ACA₀/ATR₀/Π¹₁-CA₀ certify only instances below ε₀/Γ₀/ψ₀(Ω_ω), cofinally, yet miss rank-1 instances (no ordinal threshold); reverse mathematics places the Engine theorems at WKL₀, ACA₀, Σ¹₁-AC₀ and Π¹₁-CA₀; ordinal two-certificate optimum with Gandy-low, necessarily non-hyperarithmetical lower worlds; transfinite strategies add only the value ω. Informal, for review.
+<!-- ordinal-certificates-proof-strength-universal-engine:end -->
