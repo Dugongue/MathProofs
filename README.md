@@ -17223,3 +17223,8 @@ Nested series select an optimal moment triple. Strict dilation curvature holds a
 <!-- uniform-gas-active-frequencies:start -->
 - [Phase and strain](UniformGasComparison/PhaseStrain.md), [reciprocal spacing](UniformGasComparison/ReciprocalSpacing.md), [active frequencies](UniformGasComparison/ActiveFrequencies.md), [period volumes](UniformGasComparison/PeriodVolumes.md), [long wavelengths](UniformGasComparison/StationaryBounds.md), [local negative index](UniformGasComparison/TailIndex.md), and [force fluctuations](UniformGasComparison/GeneralStrain.md) for Lieb–Oxford optimizers and limits. Informal proofs. The general comparison remains open.
 <!-- uniform-gas-active-frequencies:end -->
+
+
+<!-- whole-genera-over-field-lattices:start -->
+- [Whole genera over field lattices](WholeGeneraOverFieldLattices/) — Prescribing the full local–global genus over composita, splitting rules for locally trivial torsors, dominant maps between surfaces and integral homotopy fibres of six-manifolds. Informal research proofs for review.
+<!-- whole-genera-over-field-lattices:end -->
