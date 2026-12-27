@@ -17281,3 +17281,16 @@ Four informal partial results on the December 23, 2026 ProofAtlas list. The unre
 * [458. Tree reconstruction](AtlasReducedPeriods/StanleyNext.md) gives degree and subtree criteria using star quotients and marked derivatives.
 * [478. Hyperfinite unions](AtlasReducedPeriods/UnionsNext.md) gives binary comparison tests and computes a cohomological obstruction to hyperfiniteness.
 <!-- atlas-reduced-periods-20261227:end -->
+
+
+<!-- deligne-comparisons-20261227:start -->
+### Deligne critical values and simultaneous coefficient comparisons
+
+Five informal mathematical notes on ProofAtlas 45. The general conjecture remains open here. The arithmetic results assume the cited BSD and Artin comparison results and functional equations with local constants.
+
+* [Individual quartic twists](DeligneComparisons/Arithmetic45.md) treats principally polarized abelian varieties over number fields with semistability at ramified primes.
+* [Gaussian descent](DeligneComparisons/Induction45.md) gives the leading-term comparison for nilpotent Galois groups over Gaussian coefficients and a power bound for general finite groups under the stated hypotheses.
+* [Cubic twists](DeligneComparisons/Descent45.md) treats common semistable ramification over the rationals.
+* [Symplectic tensors](DeligneComparisons/Tensors45.md) classifies criticality for equivariant constructions, proves the even-weight case without elliptic factors and computes odd periods.
+* [Coefficient restrictions](DeligneComparisons/Tests45.md) gives a sharp converse for product tests, including vanishing.
+<!-- deligne-comparisons-20261227:end -->
