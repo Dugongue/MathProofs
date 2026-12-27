@@ -17017,3 +17017,8 @@ Four informal proofs cover the [classification and minimum ranks of measure-tree
 <!-- one-variable-logspace-ten-variable-letter-count:start -->
 [One-variable word equations in logspace; letter-count undecidability with ten variables; tensor ladder over global function fields](OneVariableWordEquationsInLogspaceAndTenVariableLetterCountUndecidability/) — stabilisation lemma puts one-variable word equations (and one DFA constraint) in L, NFA in NL; word equations with letter-count constraints (and free-group equations with exponent-sum constraints) undecidable with 10 variables, threshold now in {2,…,10}; tensor-prenex level n Σ⁰_n-complete over every global function field. Informal, for review.
 <!-- one-variable-logspace-ten-variable-letter-count:end -->
+
+
+<!-- endomorphism-stable-subrings-and-full-layer-minus-one:start -->
+[Endomorphism-stable subrings of global function fields, and the full layer minus one set in Frankl's problem](EndomorphismStableSubringsAndFullLayerMinusOne/) — every global function field, in every genus, has infinite proper parameter-free existentially definable subrings that are not fields (poles restricted to degrees in a multiple-closed set, via Goel's Theorem C); classification of their integral closures in F_q(t); the integer-coefficient existential theory of the Witt ring is decidable; the k-layer of [n] minus one set is Frankl-complete when n ≥ 2k or σ ≥ 2k − n, so FC(k,n) ≤ C(n,k) − 1 for all defined pairs with k ≤ 10 except FC(4,5) = 5. Informal, for review.
+<!-- endomorphism-stable-subrings-and-full-layer-minus-one:end -->
