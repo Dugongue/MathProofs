@@ -17825,3 +17825,8 @@ Four partial results for review. We passed over 426 and 423 on the strength of f
 <!-- quadratic-origin-cross30:start -->
 - [Lyapunov stability at the origin in homogeneous degree two](Cross30/Reversal.md), [stable nonzero equilibria under energy conservation](Cross30/Energy.md), [quartic traces under finite base change](Cross30/Arithmetic.md) and [tensor restrictions, matching and catalyst width](Cross30/Algebra.md). Four informal manuscripts with seven earlier supporting texts reproduced. The first proposes a resolution of the quadratic origin question left open in the earlier quartic entry. The arithmetic arguments build on the cited preprints.
 <!-- quadratic-origin-cross30:end -->
+
+
+<!-- periodic-catalyst-cross31:start -->
+- [Exact catalyst ranks and matching without a width cutoff](Cross31/Tensor.md), [universal escape profiles with periodic motion](Cross31/Dynamics.md), [full second-order arithmetic in tensor conversions and equidistance](Cross31/Graph.md), [quadratic flows with rectifiable entire orbits](Cross31/Length.md) and [undecidable integral points on plane quartics smooth at infinity](Cross31/Towers.md). Five informal manuscripts and six earlier supporting texts. The quartic construction uses a computable infinite algebraic field. The equidistance interpretation uses stable equilibria on a designated arc.
+<!-- periodic-catalyst-cross31:end -->
