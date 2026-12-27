@@ -17102,3 +17102,8 @@ Four informal proofs cover the [classification and minimum ranks of measure-tree
 <!-- uniform-gas-variations:start -->
 - [Row Hessians and gradient bounds](UniformGasComparison/RowHessians.md), [averaged deformation tests](UniformGasComparison/AveragedVariations.md), and [stability of BCC layers under longitudinal strain](UniformGasComparison/LayerStrain.md). Informal proofs with an integer check of the strain estimates. The general Lieb–Oxford comparison remains open.
 <!-- uniform-gas-variations:end -->
+
+
+<!-- conic-ring-witnesses-efree-pac-extension-invariance:start -->
+[Integer witnesses for the pointless conic ring, e-free PAC fields of every c.e. degree, and finite-extension invariance of H10](ConicRingWitnessesEFreePACFieldsAndExtensionInvariance/) — parameter-free H10 of Z[x,y]/(x²+y²+1), and of every ring mapping to the integers of an imaginary quadratic field, is 1-complete (Sun's definition of Z has integer witnesses; 16 unknowns); for every e ≥ 1 and e = ω, computable PAC fields with Galois group F̂_e and H10 ≡_ptt A for every c.e. A (bounded, simple, 1-complete for the halting set), coded through the non-normal free subgroup ⟨x_1^u, x_2, …⟩; for PAC fields of characteristic 0 the Turing degree of H10 is invariant under finite extensions, and PRC fields reduce to two extensions, so no PAC, PRC, real closed or algebraically closed field has undecidable H10 with all proper finite extensions decidable. Informal, for review.
+<!-- conic-ring-witnesses-efree-pac-extension-invariance:end -->
