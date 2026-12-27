@@ -17327,3 +17327,8 @@ Five informal notes on ProofAtlas 45. The general conjecture remains open. The A
 <!-- packing-boundary:start -->
 [Directed paths in minimum-diameter packings](PackingBoundary/Proof.md) proves that if no unit contact joins an extreme point to a nonextreme point, large minimizers have six disjoint almost equilateral triangles on the hull and long paths with total length excess bounded by the local turn. Erdős 99 remains open.
 <!-- packing-boundary:end -->
+
+
+<!-- fifteen-grids:start -->
+[Fifteen grids through a point](FifteenGrids/Proof.md) proves that at such a point in a hypothetical Conway graph, the missing pairs form K(2,3) plus two isolated axes, and at least one missing cell has nonconstant internal degree. Graph existence remains open.
+<!-- fifteen-grids:end -->
