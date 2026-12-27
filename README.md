@@ -17414,3 +17414,8 @@ Four informal partial results on ProofAtlas ranks 496 through 493, version 36 st
 <!-- absolute-taylor-centres:start -->
 [All but one centre](TaylorCentres/AllButOne.md) and [one centre for a univalent function](TaylorCentres/Univalent.md) give negative answers to both parts of Hayman and Lingham Problem 5.21.
 <!-- absolute-taylor-centres:end -->
+
+
+<!-- gap-series-deficiencies:start -->
+[Murai’s question](GapDeficiency/Murai.md) is answered affirmatively by a uniform logarithmic integral bound for gap polynomials with arbitrary constant shifts.
+<!-- gap-series-deficiencies:end -->
