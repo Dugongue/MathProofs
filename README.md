@@ -17695,3 +17695,8 @@ Four partial results for review. We passed over 426 and 423 on the strength of f
 * [422. Borsuk in four dimensions](AtlasExteriors/Borsuk.md) bounds simultaneous neighbor projections and gives a conditional five-part theorem.
 * [421. Semistability at infinity](AtlasExteriors/Ends.md) derives two possible horofunction obstructions from shortest nonreplaceable paths.
 <!-- atlas-exteriors-426-20261227:end -->
+
+
+<!-- tensor-powers-local-roots-and-determinant-constraints:start -->
+- [Tensor powers, local roots and determinant constraints](TensorPowersLocalRootsAndDeterminantConstraints/) — Persistence of full arithmetic fibers, failure of local-global tensor roots, integral factorization, a one-query root test and linear degree bounds for composable lifts. Research notes for review.
+<!-- tensor-powers-local-roots-and-determinant-constraints:end -->
