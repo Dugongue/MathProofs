@@ -17835,3 +17835,8 @@ Four partial results for review. We passed over 426 and 423 on the strength of f
 <!-- tensor-isomorphism-modular-counting-audit:start -->
 - [Modular counting for tensor isomorphism and matrix cosets](TensorIsomorphismModularCountingAudit/) — Proof audit, literature assessment, matrix cosets given by membership tests, and a uniform count coprime to any prescribed binary modulus on positive tensor instances.
 <!-- tensor-isomorphism-modular-counting-audit:end -->
+
+
+<!-- tensor-isomorphism-exact-signed-counts:start -->
+- [Exact signed counts for tensor isomorphism over finite fields](TensorIsomorphismExactSignedCounts/) — Proposed uniform SPP proof for ordinary and special-linear tensor isomorphism using subgroup flags, normalizer orders and an integer correction.
+<!-- tensor-isomorphism-exact-signed-counts:end -->
