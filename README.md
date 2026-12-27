@@ -17478,3 +17478,8 @@ Informal partial results for ProofAtlas 483 through 480, version 36 status 12. T
 * [481. Classical Hénon map](AtlasBoundary/Henon.md) localizes ergodic probabilities and relates SRB existence to a limiting moment slope. Its sign is undetermined.
 * [480. Binary sumsets](AtlasBoundary/Dyadic.md) gives an equivalent two-weight test preserving the prefactor two and proves a quadratic bound in a dense sumset regime.
 <!-- atlas-boundary-20261227:end -->
+
+
+<!-- connected-eulerian-cone:start -->
+[The face-number cone](EulerianCone/Fatness.md) proves the sharp lower bound 11/5 for fatness of connected Eulerian lattices of length five and separates their closed cone from that of strongly regular three-spheres.
+<!-- connected-eulerian-cone:end -->
