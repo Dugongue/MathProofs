@@ -17124,3 +17124,8 @@ Sharp denominator and coefficient thresholds for the refined comparison interval
 <!-- linear-shift-systems-over-the-integers-are-decidable:start -->
 [Linear shift systems over the integers are decidable, and exact positions for discovery problems](LinearShiftSystemsOverTheIntegersAreDecidable/) — integer solvability of constant-coefficient linear shift systems L(σ)x=b is decidable (Fatou + primitivity), local–global fails (4x_{k+1}−x_k=1); a field with Z Diophantine and H10 ≤_T Root; Engine discovery D₂-complete, Π¹₁-complete over ω-models. Informal, for review.
 <!-- linear-shift-systems-over-the-integers-are-decidable:end -->
+
+
+<!-- scalar-grothendieck:start -->
+**[Scalar optimization for the real Grothendieck constant](ScalarGrothendieck/README.md)** — Nonattainment by finite matrices, a uniform gap for bounded degree, an exact cubic game and a restriction on sharp Gaussian laws.
+<!-- scalar-grothendieck:end -->
