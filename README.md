@@ -17705,3 +17705,8 @@ Four partial results for review. We passed over 426 and 423 on the strength of f
 <!-- regular-product-factors:start -->
 [Regular pencil products and catalyst budgets](RegularProductFactors/README.md). Four proof notes and an audit on factorization with arbitrary Jordan blocks, exact localization costs by slot, and a gap between ordinary and border subrank on four-party cycles.
 <!-- regular-product-factors:end -->
+
+
+<!-- rank-high-27:start -->
+- [One finite graph with projective rank of halting degree](RankHigh/Positive.md), [two-row closedness with a fixed orthogonality matching](RankHigh/Orthogonal.md), [exposed faces and successive maximization](RankHigh/Geometry.md), [growth tests for highness](RankHigh/High.md), and [linear recurrences and zeta values as fractional Haemers offsets](RankHigh/Branches.md). Informal proofs with eight supporting texts reproduced for reference. Unrestricted two-row hardness and noncomputability of an ordinary rational fractional Haemers bound remain open.
+<!-- rank-high-27:end -->
