@@ -17785,3 +17785,8 @@ Four partial results for review. We passed over 426 and 423 on the strength of f
 <!-- flag-quotients-and-orthogonal-tensor-comparison:start -->
 - [Flag quotients and orthogonal tensor comparison](FlagQuotientsAndOrthogonalTensorComparison/) — Orthogonal equivalences, graded comparison sets, order-three quotients and sign tests. Research notes for review.
 <!-- flag-quotients-and-orthogonal-tensor-comparison:end -->
+
+
+<!-- determinant-recovery-in-tensor-comparison:start -->
+- [Determinant recovery in tensor comparison](DeterminantRecoveryInTensorComparison/) — Congruence subgroups, split torus weights, sparse quadratic recovery and limits of two sign tests over the ternary field. Research notes for review.
+<!-- determinant-recovery-in-tensor-comparison:end -->
