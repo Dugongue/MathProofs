@@ -17671,3 +17671,15 @@ ProofAtlas 435 through 432, version 36 status 12. Four partial results. All full
 <!-- rank-front-27:start -->
 - [Two-row closedness relative to rational fractional Haemers approximation](RankFront/Planar.md), [one varying coefficient in three rows](RankFront/ThreeRows.md), [optimal block-rank profiles](RankFront/Blocks.md), [modular group profiles and rank cones](RankFront/Modular.md), and [elliptic integrals and π as fractional Haemers offsets](RankFront/Rays.md). Informal proofs with five supporting texts reproduced for reference. Highness of the universal degree and the existence of a noncomputable individual graph bound remain open.
 <!-- rank-front-27:end -->
+
+
+<!-- atlas-fibres-431-20261227:start -->
+### Lawson surfaces, density, class groups and braid images
+
+ProofAtlas version 36 status 12. Four partial results for review. We passed over 430 because [Sun's preprint](https://aixiv.online/abs/2612.08211) claims the unrestricted result. Its proof has not been independently verified here.
+
+* [431. Lawson surfaces](AtlasFibres/Lawson.md) derives a local constrained energy profile from stability and spectral rigidity. The global comparison remains.
+* [429. Half-density](AtlasFibres/Density.md) gives a two-point criterion for rectifiability. Strict lower density alone remains unresolved.
+* [428. Generalized Greenberg conjecture](AtlasFibres/Greenberg.md) gives a finite-layer criterion and recovers height-one elementary divisors. Universal existence of a qualifying layer remains open.
+* [427. Property F](AtlasFibres/BraidLayers.md) isolates the kernel of simultaneous deletions and bounds witnesses at each arity. The link to weak integrality remains incomplete.
+<!-- atlas-fibres-431-20261227:end -->
