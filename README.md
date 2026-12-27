@@ -17188,3 +17188,8 @@ Nested series select an optimal moment triple. Strict dilation curvature holds a
 <!-- collapse-classes-below-the-analytic-wall:start -->
 [Collapse classes below the analytic wall for Engine discovery](CollapseClassesBelowTheAnalyticWallForEngineDiscovery/) — Engine over algebraic fields with root questions is Σ⁰₁-complete (V<∞ iff the system has a point over the field of definition of every stratum; Hilbert irreducibility); topological finite-witness theorem (compact worlds, continuous bits, open validity); sharp Borel line: Π⁰₂ validities and Δ⁰₂ bits keep Engine questions at ≤Σ⁰₃ with exact levels, one Σ⁰₂ validity or bit, or a non-σ-compact world space, gives Π¹₁-completeness; growth, Cantor–Bendixson rank and countable-class collapses; the arithmetical rungs of the analytic H10 ladder are exactly the σ-compact witness classes (Montel). Informal, for review.
 <!-- collapse-classes-below-the-analytic-wall:end -->
+
+
+<!-- arithmetic-genera-and-splitting-degrees:start -->
+- [Arithmetic genera and splitting degrees](ArithmeticGeneraAndSplittingDegrees/) — Finite abelian twisting kernels for curves, Jacobians and complete intersections, large genera of abelian varieties and tori, and exact profinite fibre counts for higher-rank lattices. Informal proofs for review.
+<!-- arithmetic-genera-and-splitting-degrees:end -->

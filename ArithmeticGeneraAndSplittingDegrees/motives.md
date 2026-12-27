@@ -1,0 +1,158 @@
+# Prescribing the full local–global genus of a curve and the least point degrees of its twists
+
+## Main theorem
+
+Let $A=\bigoplus_{i=1}^k\mathbb Z/n_i$ be any nontrivial finite abelian group, with $n_i>1$ and exponent $n$. Fix any integer $B\ge n$. There are infinitely many geometrically distinct smooth projective geometrically integral curves $C/\mathbb Q$ of one common genus, each with the following properties.
+
+For $a=(a_i)$ write $d_i=\operatorname{ord}(a_i)$ and define $m(a)\mid n$ by
+$$
+v_p(m(a))=\max\bigl(\{0\}\cup\{v_p(n/n_i)+v_p(d_i):p\mid d_i\}\bigr).
+$$
+
+1. The group of geometric automorphisms is abelian. Its Galois module $M$ satisfies
+$$
+\mathrm{III}^1(\mathbb Q,M)\simeq A.
+$$
+Here the kernel is taken over all completions. Consequently the **full** set of curves locally isomorphic to $C$ is indexed by $A$, with $C_0=C$.
+2. The least degree of a number field over which $C_a$ and $C_b$ become isomorphic is $m(a-b)$. A single field of degree $n$ identifies all the curves, and no smaller field does so.
+3. The least degree of a closed point of $C_a$ is exactly $m(a)$. All points of degree at most $B$ on every twist lie over a single rational base point of the same geometric covering. Thus **every nonzero class fails the Hasse principle for points**, although its curve is locally isomorphic everywhere to a curve with a rational point. No assertion about the gcd of all point degrees is required.
+4. The principally polarized Jacobian has the same full genus, with the same pairwise isomorphism degrees. All these Jacobians are mutually isogenous over $\mathbb Q$.
+5. Choosing countably many of the geometric families, all their individual curve classes are algebraically independent over $\mathbb Z$ in the Grothendieck ring of varieties modulo the affine line. The differences $[C_a]-[C_0]$ for $a\ne0$ are algebraically independent in that quotient and in the original ring, and vanish at every completion.
+
+Section 6 gives a second construction with $m(a)=\operatorname{ord}(a)$ for every group, and a further version allowing prescribed intermediate splitting indices.
+
+The trivial group is allowed as well, using $n=2$, $k=0$, $B\ge2$ and ignoring the simultaneous minimum $n$, which is then one. The proof is existential. The use of finiteness for bounded-degree points does not give an effective search bound.
+
+The construction uses a generalized Fermat group, but the action on the branch set is important. Three coordinate hyperplanes control the upper bound on cohomology. Additional cyclic stabilizers give the desired invariant factors. Repeated hyperplane orbits control rational points without changing that cohomology.
+
+## 1. A finite Galois action
+
+Set $R=\mathbb Z/n$ and $r=3+\lceil\log_2\max(1,k)\rceil$. Put $G=R^r$, $\Delta=R^\times$, and $\Gamma=G\rtimes\Delta$ with scalar action. Choose distinct rational primes $p_1,\dots,p_r$ all congruent to $1$ modulo $n^3$, each completely split in the fields obtained so far by adjoining $\mu_n$ and the earlier $n$th roots, and each congruent to $1$ modulo all earlier primes. This is possible by Chebotarev in the compositum with the indicated cyclotomic fields.
+
+With positive real roots fixed, put
+$$
+E=\mathbb Q(\mu_n,p_1^{1/n},\dots,p_r^{1/n}).
+$$
+Its group is $\Gamma$, with $(g,u)$ multiplying each chosen radical by $\zeta_n^{g_j}$ and acting on $\zeta_n$ by exponent $u$. Indeed the valuations above the distinct $p_j$ prove Kummer independence over the cyclotomic field, and the maps on the basis of radical monomials fixing the radicals give a section. Above $p_j$ all other generators split by construction and Hensel lifting, and the cyclotomic field splits there. Above primes dividing $n$ all radicals lie locally in the ground field for an appropriate choice of roots, by Hensel at $1$ since $v(p_j-1)>2v(n)$ for these valuations. Thus those decomposition groups are conjugate into $\Delta$. This holds also at infinity. All other unramified decomposition groups are cyclic.
+
+Use the following subgroups $H$ of $G$ to form a disjoint union $X$ of orbits $G/H$, with $(g,u)$ acting by $x\mapsto g+ux$.
+
+* Take each of $H_j=\{g:g_j=0\}$ for $j=1,2,3$ at least once. Extra copies of $H_1$ are allowed.
+* For each $i$ take $L_i=R(n/n_i)v_i$, where $v_i=(1,1,1,w_i)$ and the $w_i$ are distinct binary strings of length $r-3$.
+
+Write $s=|X|$. Our module is
+$$
+M=R(1)^X/R(1)
+$$
+with diagonal denominator, where $R(1)=\mu_n$ in additive notation. On functions the action is $(g,u)f(x)=u f(u^{-1}(x-g))$ on each orbit.
+
+## 2. The exact kernel
+
+For $a=(a_i)\in A$ choose arbitrary integral lifts $\tilde a_i$. Define a cocycle $c_a$ on $\Gamma$ with values in $R(1)^X$ by a constant on each orbit. Its value at $(g,u)$ is zero on hyperplane orbits and $\tilde a_i g_1$ on the $L_i$ orbit. The multiplication law of $\Gamma$ proves the cocycle identity. We also write $c_a$ for its image in $M$.
+
+**Local vanishing.** It vanishes on $\Delta$. For a cyclic subgroup generated by $\sigma=(g,u)$, on orbit $G/H$ define an ideal
+$$
+J_H=(u-1,\ \ell(g)\ \text{for all }R\text{-linear }\ell:G\to R\text{ killing }H).
+$$
+Every constant in $J_H$ is in the image of $\sigma-1$ on that function module, by applying $\sigma-1$ to constants and functions $-\ell(x)$. It suffices to find one $t\in R$ congruent to the prescribed orbit constants modulo their respective $J_H$. The generalized Chinese remainder theorem requires just pairwise compatibility modulo the sums of the two ideals.
+
+The hyperplane constants agree. For $H_j,L_i$, the sum contains $g_j$ and $g_1-g_j$, hence $g_1$. For $L_i,L_h$ with distinct indices, a tail position $d$ where their bits differ gives the two elements $g_d-(v_i)_d g_1$ and $g_d-(v_h)_d g_1$ in the sum, hence again $g_1$. This proves compatibility. Subtracting the diagonal constant $t$ proves cyclic triviality in $M$ and therefore local triviality at every place by Section 1.
+
+**Upper bound by restriction to $G$.** Every locally trivial class factors through $\Gamma$. On the absolute Galois group of $E$ it is a homomorphism to a finite constant group vanishing on all local groups, hence zero by Chebotarev. Its restriction to $G$ is trivial on every cyclic subgroup, also by Chebotarev. Consider the connecting class in $H^2(G,R)$ from the diagonal quotient, with trivial $G$-action on $R$. It restricts to zero on each $H_j$ because the diagonal inclusion has a retraction there by evaluation at the zero coset of that orbit. The central extension representing this class therefore splits on each coordinate hyperplane. Every two standard generators belong to some common one of the three hyperplanes, so arbitrary lifts commute, as commutators are independent of lift. Each generator separately has a lift of order $n$. These choices give a splitting on $G$.
+
+Thus the restriction comes from $H^1(G,R^X)$, identified by Shapiro with the list of characters $H\to R$, modulo restrictions of one global character of $G$. If $g$ belongs to two stabilizers, cyclic triviality in $M$ gives equality of the two characters on $g$. Indeed a coboundary upstairs has zero evaluation on fixed cosets and the diagonal ambiguity is common. The hyperplane characters thus agree on overlaps and glue to one linear form on $G$, by assigning its values on the standard generators. Subtract it. The remaining characters on $L_i$ have arbitrary values in $(n/n_i)R$ on the indicated generators, so give at most $\prod_i n_i$ classes. The cocycles above realize every list since $g_1$ on the generator of $L_i$ equals $n/n_i$. The normalization on the hyperplanes is unique since they generate $G$.
+
+**No extra classes from the cyclotomic quotient.** By inflation–restriction the remaining kernel of restriction to $G$ comes from $H^1(\Delta,M^G)$. Here $M^G$ is the space of orbit constants modulo a common constant. In fact a lift of an invariant changes by diagonal constants giving a character of $G$ vanishing on every stabilizer and hence zero. As a $\Delta$-module $M^G$ is a direct sum of copies of $R(1)$, and its inclusion into $M$ splits over $\Delta$ by evaluating at the zero cosets.
+
+Suppose an inflated class is locally trivial. On every cyclic subgroup of $\Delta$ its components vanish in cohomology by Chebotarev and this splitting. The same holds on decomposition groups at primes dividing $n$ and at infinity, using conjugacy into $\Delta$. At every other prime the cyclotomic decomposition group is cyclic. Therefore each component inflated to $\mathbb Q$ is locally trivial in $H^1(\mathbb Q,\mu_n)$. Such a rational power class is trivial by prime valuations and the real sign. Inflation from $\Delta$ for these coefficients is injective. This proves the exact kernel and shows that the classes $c_a$ are independent of the chosen lifts and additive in $a$.
+
+
+## 3. Exact splitting and arbitrary period–index gaps
+
+For any number field $T$, let $J$ be the intersection of $G$ with the image of the absolute Galois group of $T$ in $\Gamma$. The index $[G:J]$ divides $[T : \mathbb Q]$, by the subgroup index formula and the degree of the compositum. If the class dies over $T$, its restriction to $J$ vanishes by injectivity of inflation for the image group. Evaluating a coboundary at fixed cosets as before gives a single character of $J$ agreeing with the orbit constants on the respective intersections with stabilizers.
+
+Fix $p\mid n$, write $e=v_p(n)$, $e_i=v_p(n_i)$ and $t=v_p([G:J])$. The subgroup $p^tG_p$ of the $p$-primary part is contained in $J$. Our common character vanishes there since each scaled coordinate generator belongs to a hyperplane. Hence $\tilde a_i g_1$ vanishes on $p^tG_p\cap L_i$. In the $\mathbb Z/p^e$ coordinates the first entries in that intersection comprise the ideal generated by $p^{\max(t,e-e_i)}$, since the first entry of $v_i$ is one. If $p\mid d_i$, then $v_p(\tilde a_i)=e_i-v_p(d_i)$, forcing
+$$
+t\ge e-e_i+v_p(d_i).
+$$
+Thus $m(a)$ divides every splitting degree.
+
+Conversely set $m=m(a)$, and let $J$ be the subgroup where $g_1$ is divisible by $m$. The same valuation calculation shows $\tilde a_i g_1=0$ on $J\cap L_i$ for all $i$. Hence the character $\tilde a_i g_1$ on $J$ extends by zero on $L_i$ to their sum, and then to a linear form $\ell_i:G\to R$. For this last extension embed $R$ as the $n$-torsion in $\mathbb Q/\mathbb Z$ and use divisibility of that group. The function $-\ell_i(x)$ on $G/L_i$ gives the desired coboundary for $J\rtimes\Delta$, by the same affine action calculation as in Section 2. This subgroup fixes the degree-$m$ field $\mathbb Q(p_1^{1/m})$ and is its full stabilizer by the action on the radical. In particular the least splitting degree is also the gcd of splitting degrees. The simultaneous minimum is $n$, since the lcm of the $m(a)$ is $n$ and the same radical tower suffices for all.
+
+For homocyclic $A=(\mathbb Z/n)^k$ one gets $m(a)=\operatorname{ord}(a)$ for every class. In contrast, for $A=\mathbb Z/p\oplus\mathbb Z/p^e$ the generator of the first summand has period $p$ and **splitting index $p^e$**, for arbitrary $e$. This concerns the isomorphism torsor. It will also control the least point degree on a curve, without equating the index of the curve with that of its isomorphism torsor.
+
+## 4. Curves with this full automorphism module
+
+Realize $X$ as distinct finite branch points $b_x$ of the projective line. For orbit $G/H$ choose one generator of the separable field $E^{H\rtimes\Delta}$ and use its conjugates. Denote $s=|X|$. In projective coordinates indexed by $X$ take the curve defined by requiring
+$$
+(z_x^n)_{x\in X}\in\operatorname{span}\{(1)_x,(b_x)_x\}.
+$$
+The permutation action on coordinates gives descent to $\mathbb Q$ by the vector space of the product of the orbit fields. Write $z_x^n=t-b_x$ on the finite base chart, after common geometric rescaling. The point with all coordinates one lies over infinity.
+
+No two coordinates vanish simultaneously, and the $s-2$ linear relations on the powers retain full Jacobian rank even when one coordinate vanishes, since no relation is supported at one coordinate. The ratios $(t-b_x)/(t-b_{x_0})$ for $x\ne x_0$ are Kummer independent by valuations, so the cover is geometrically integral with deck group $M$, degree $n^{s-1}$, and inertia of order $n$ at each branch point. Riemann–Hurwitz gives
+$$
+g=1+\tfrac12 n^{s-2}\bigl((s-2)n-s\bigr).
+$$
+
+We arrange $s\ge6$ and trivial geometric Möbius stabilizer of the branch set. By [Hidalgo, Kontogeorgis, Leyton-Álvarez and Paramantzoglou, Theorem 3](https://arxiv.org/abs/1409.3063), the generalized Fermat group of type $(n,s-1)$ is unique in characteristic zero in this hyperbolic range. Every geometric automorphism therefore descends to the base preserving the branch set, so the full automorphism group is exactly $M$. The Galois action on it is the one computed above. Standard Galois descent identifies the full local genus with the computed kernel, since local isomorphism implies geometric isomorphism. Concretely $C_a$ has the same equations with $z_x^n$ replaced by $p_1^{\tilde a_i}z_x^n$ on each $L_i$ orbit. The coordinate change to the original equations uses the chosen radicals, giving $c_a$ up to the common sign convention for twists. Ratios of two such changes give their difference cocycle. Thus Section 3 applies to pairwise isomorphism degrees.
+
+## 5. Controlling all points up to a prescribed degree
+
+Choose $h\ge3$ with $n^{hn-2}>4B$. Start with only $h$ hyperplane orbits, including all three types, and choose distinct branch points as above. Denote the resulting untwisted curve by $D$ and set $s_0=hn$. Its geometric gonality is at least $n^{s_0-2}/2$. Indeed a nonconstant function invariant by every coordinate scaling factors through the base. Otherwise some coordinate generator acts nontrivially on the function. That generator fixes every point above its branch value, numbering $n^{s_0-2}$. Postcompose the function with a Möbius map avoiding poles at these points. The difference from its transform then has that many zeros and pole degree at most twice the original degree.
+
+Consequently $D$ has only finitely many points of degree at most $B$ by Frey's criterion. To recall the argument, infinitely many points of some degree $b\le B$ give infinitely many rational effective divisors of degree $b$. The Abel map on such divisors is geometrically injective by gonality. By Mordell–Lang for abelian varieties their images have closure containing a translate of a positive-dimensional abelian subvariety in the degree-$b$ locus. Opposite translates about its center then give varying pairs of effective divisors with fixed sum class of degree $2b$, contradicting gonality. Here one uses the rational point at infinity to identify the Picard torsor with the Jacobian.
+
+Let $T$ be the finite set of all **finite** geometric base values of these points. Choose $l\ge1$ with $n^l>B$. Add $l$ further copies of the $H_1$ orbit, all untwisted. For each $t\in T$ select an old coordinate $x(t)$ with $t-b_{x(t)}\ne0$. We can choose a distinguished entry $b'_j$ of each new orbit so that over $K_t=E(t)$ the $l$ ratios
+$$
+(t-b'_j)/(t-b_{x(t)})
+$$
+are Kummer independent of exponent $n$ simultaneously for every $t$.
+
+Indeed for each pair $(t,j)$ choose a different rational prime split completely in a common normal closure of the fields $K_t$, away from all denominators and the zeros of the selected denominators. Fix a place over it. Require $t-b'_j$ to have valuation one there and the other $t-b'_i$ to have valuation zero. These are nonempty open conditions since the chosen completion of every entry field is the ground local field. Weak approximation imposes all of them at once. The resulting classes are independent by the identity valuation matrix.
+
+The congruence conditions leave a Zariski dense subset of the rational parameter space of the moving entries, viewed by restriction of scalars. Over the algebraic closure these entries and their conjugates are independent variables by separability. For any one moving variable, cross ratios of four distinct entries excluding it are independent of it, so a stabilizing permutation must fix that variable. Cross ratios using one such variable and three fixed entries then force the three fixed entries to stay fixed individually by their zero, pole and value one. Thus distinctness and trivial stabilizer hold on a nonempty open set. Likewise one can exclude any finite list of earlier geometric configurations by varying such a cross ratio. This gives infinitely many geometrically distinct curves since the generalized Fermat group is unique.
+
+All twists map to $D$ by forgetting the extra coordinates. A point of degree at most $B$ over a finite value would therefore give some $t\in T$. After compositing its field of definition with $K_t$, its coordinate ratios yield the indicated $n$th roots, requiring degree at least $n^l$ over $K_t$ by Kummer theory. This is impossible. The final branch count is
+$$
+s=(h+l)n+\sum_i n^r/n_i,
+$$
+independent of the choice of parameters.
+
+The infinity fiber of the original curve is a trivial $M$-torsor with the all-ones base point. On $C_a$ it is the torsor of class $c_a$ up to sign. Section 3 supplies a point over a field of degree $m(a)$ and excludes every smaller degree there. Since $m(a)\le n\le B$, the point-degree assertion follows. Local points follow from the original rational point and local isomorphisms.
+
+## 6. Prescribing intermediate splitting indices
+
+One can independently adjust the sizes of the period–index gaps. For each $i$ choose any $N_i$ with $n_i\mid N_i\mid n$. In the whole theorem replace $m(a)$ by $m_N(a)$ given by
+$$
+v_p(m_N(a))=\max\bigl(\{0\}\cup\{v_p(N_i/n_i)+v_p(d_i):p\mid d_i\}\bigr).
+$$
+In particular taking all $N_i=n_i$ realizes the order function on **every** finite abelian group. Here is a version with a larger branch count.
+
+Use $G=R^3\oplus\bigoplus_i\mathbb Z/N_i$, writing $y_i$ for the new coordinates. Adjoin the same cyclotomic field, three independent $n$th roots and one independent $N_i$th root for each new coordinate, with the same prime choices. This is a quotient of the earlier radical construction with $3+k$ full radicals, so all decomposition group conditions persist. Keep the three hyperplanes. Replace $L_i$ by the cyclic group generated by
+$$
+(n/n_i,n/n_i,n/n_i,\ (N_i/n_i)e_i)
+$$
+where $e_i$ is the corresponding tail basis vector. Keep the same cocycles. Local compatibility holds because the annihilator of $L_i$ contains $g_1-(n/N_i)y_i$ and $g_1-g_j$ for $1\le j\le3$, while that of $L_h$ for $h\ne i$ contains $(n/N_i)y_i$. The splitting argument for central extensions uses coordinate lifts of the respective orders, and is otherwise identical. All other steps of Section 2 use only the hyperplane overlaps and the value of the first coordinate on each generator.
+
+For the lower bound in Section 3 the intersection $p^tG_p\cap L_i$ on the $p$-primary part consists of multiples of the primary generator by coefficients divisible by
+$$
+p^{\max(0,t-v_p(N_i/n_i))}
+$$
+with the exponent capped at $v_p(n_i)$. Indeed divisibility in the tail coordinate imposes the strongest condition since $N_i\mid n$. Vanishing of the normalized character on this intersection gives exactly $m_N(a)\mid [T : \mathbb Q]$.
+
+For the matching upper bound set $m=m_N(a)$ and $m_i=\prod_{p\mid d_i}p^{v_p(N_i/n_i)+v_p(d_i)}$. Map $G$ onto $\mathbb Z/m$ by sending the $i$th tail basis vector to $m/m_i$ and the first three generators to zero. This is well-defined since $m_i\mid N_i$, and surjective since $m$ is the lcm of the $m_i$. The generator of $L_i$ maps to an element of order $d_i$. Hence $\tilde a_i g_1$ vanishes on the intersection of $L_i$ with the kernel $J$. The linear extension argument gives splitting over the field fixed by $J\rtimes\Delta$, of degree $m$. For simultaneous splitting use instead the first coordinate quotient $G\to R$, giving degree $n$. Sections 4 and 5 apply with the new branch count $(h+l)n+\sum_i |G|/n_i$.
+
+## 7. Principally polarized Jacobians and the motivic kernel
+
+The fixed-point argument for gonality applies also to the full curve, proving it nonhyperelliptic. By strong Torelli the geometric automorphism group of its Jacobian as a principally polarized abelian variety is the direct product of $M$ and the order-two group generated by inversion. This decomposition respects Galois action by functoriality. As the constant order-two group has trivial local kernel by Chebotarev, descent gives exactly the same genus. The inclusion of $M$ splits over every extension, so the splitting degrees also agree. Local isomorphism gives equal Frobenius characteristic polynomials at almost all primes. Chebotarev, semisimplicity and the isogeny theorem of Faltings give isogeny over $\mathbb Q$.
+
+Choose countably many geometric configurations, retaining every rational twist in each. The resulting curves are mutually nonisomorphic over $\mathbb Q$ and have equal genus greater than one. Finite products with repetitions determine their multisets of factors even under stable birational equivalence. Indeed rational maps from a smooth projective variety to one of these curves extend to morphisms by elimination of indeterminacies, since a morphism to a positive-genus curve is constant on the projective fibers of a smooth blowup and hence descends. In a stable birational equivalence the projections to curve factors ignore the projective spaces for the same reason. The induced morphisms on the base products are inverse by density. A nonconstant projection of such an isomorphism to an output curve is nonconstant on some geometric coordinate slice. It has the same degree on every parallel slice, so all restrictions are isomorphisms by Riemann–Hurwitz. They coincide because the isomorphism scheme is finite and the parameter space connected. The factorization through that coordinate descends by uniqueness, and invertibility forces a permutation.
+
+By [Bittner's presentation, Theorem 3.1](https://arxiv.org/abs/math/0111062), sending each connected smooth projective generator to its basis vector in the free abelian group of stable birational classes gives an additive measure. The blowup relation is respected because the exceptional bundle is stably birational to its center componentwise. The measure kills the ideal generated by the affine line, since on smooth projective generators multiplication by that class gives $[X\times\mathbb P^1]-[X]$. Distinct monomials in our curves therefore have linearly independent images, including the empty product. Subtracting the untwisted variable within each family is an invertible triangular change of polynomial variables. The asserted algebraic independence and local vanishing follow.
+
+### Further references
+
+* G. Frey, *Curves with infinitely many points of fixed degree*, Israel Journal of Mathematics **85** (1994), 79–83.
+* G. Faltings, *The general case of S. Lang's conjecture*, in *Barsotti Symposium in Algebraic Geometry* (1994), 175–182.
+* G. Faltings, *Endlichkeitssätze für abelsche Varietäten über Zahlkörpern*, Inventiones Mathematicae **73** (1983), 349–366, with correction in **75** (1984).
+* J. S. Milne, *Jacobian Varieties*, in *Arithmetic Geometry* (1986), §12, Torelli's theorem.
