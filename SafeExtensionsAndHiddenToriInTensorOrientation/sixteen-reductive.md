@@ -1,0 +1,37 @@
+# Fixed signs by matching rational maximal tori of the same type
+
+Work over the ternary field. A pair of diagrams has a designated vertex $X$ on which every rational source automorphism has positive determinant. Tensor products of sign characters may be represented by direct sums of vertices. Assume the source stabilizer scheme is smooth with reductive identity component $H$. Let $b$ be the largest multiplicity on $X$ for a geometric maximal torus. Let $a$ be the number of Frobenius orbits of irreducible components of the geometric root system. The central torus is unrestricted.
+
+**Theorem.** With ordinary ternary tensor isomorphism decisions the fixed-sign problem has an expected $2^{O(b)}N^{O(a+1)}$ algorithm, where $N$ is diagram length. In particular one absolutely simple derived group of arbitrary rank and logarithmic weight multiplicities suffices. Forms twisted by Frobenius are allowed, as is a disconnected full stabilizer. Neither a root datum nor the torus is supplied.
+
+Use [one safe extension](sixteen-arithmetic.md) $E$ of order $q$, choosing its prime degree larger than the sum of squares $M$ of vertex dimensions and $q>20(M+1)^2$. The Frobenius orbits of root components do not split, since their lengths are at most $M$. Write $F$ for the new Frobenius. An ordinary positive comparison already exists over the base after the initial test. Every attainable extension comparison has the same determinant norm on $X$.
+
+Compute the Lie algebra by linearizing the diagram and sample independent uniform $A,A'$ on the two sides. Mark the subspaces $\ker\operatorname{ad} A$ and $\ker\operatorname{ad} A'$ setwise under conjugation, discarding the individual samples. Attempt the pointwise centralizer and weight-space procedure of [Finding hidden torus weight spaces by successive scalar quotients](sixteen-cartans.md) on each side. Try matching the resulting unordered decompositions by ordinary TI. Use a feasible permutation to read one determinant norm by small exterior powers. If every block is within budget and the marked comparison succeeds, that sign is correct even for a sample outside the favorable event. Discard attempts that fail the required structural steps. One can enforce polynomial cutoffs on the linear algebra and field routines, using twice the expected good-case cost for randomized subroutines. This loses at most a constant in success probability. A budget $b$ can be supplied or tried by dovetailing resource bounds.
+
+We prove a lower bound on the probability of obtaining mutually conjugate rational maximal tori. We use the usual [root decomposition and coroot identities](https://math.stanford.edu/~conrad/249BW16Page/handouts/rootdatum.pdf), the big cell, and [Lang's theorem](https://math.stanford.edu/~conrad/249CS13Page/handouts/langunirat.pdf). The counting details follow.
+
+## Mass of one rational type
+
+Choose a rational Borel and maximal torus $T_0$ in it. They exist by Lang applied to the conjugacy of geometric Borel-torus pairs. Write $W$ for the Weyl group, $\sigma$ for the permutation action of Frobenius on it, $r$ for the torus rank, $h=\dim H$, and $R=h-r$ for the root count. For any $w\in W$ lift it to the torus normalizer and use Lang to write the lift as $g^{-1}F(g)$. Then $T=gT_0g^{-1}$ is rational, with
+$$
+|N_H(T)(E)|\le |T(E)|\,|C_W(w\sigma)|
+$$
+since the rational normalizer quotient maps into the fixed Weyl elements for the twisted action. Here $C_W(w\sigma)$ denotes the elements of $W$ commuting with the indicated coset element.
+
+For any rational $r$-torus the group order lies between $(q-1)^r$ and $(q+1)^r$. Indeed the fixed point equations in split coordinates have exponent matrix $qP-I$ with $P$ of finite order, so Smith form gives the absolute determinant (prime to three) and all eigenvalues of $P$ have modulus one. The big cell around $T_0$ gives $|H(E)|\ge q^{h-r}(q-1)^r$ by multiplying the two opposite unipotent radicals and the torus. Each radical has $q^{R/2}$ points by a split additive filtration over the perfect field.
+
+In $\operatorname{Lie}(T)$ discard all root differential kernels. Each differential is nonzero by pairing with its coroot to get two. Thus at least $q^r(1-R/q)$ rational vectors remain, even when individual hyperplanes are not rational. For such $A$ the Lie centralizer is exactly $\operatorname{Lie}(T)$ by the root decomposition. The group centralizer contains $T$ and has this tangent space, so is smooth at identity with identity component $T$. The same holds for the pointwise centralizer of the Lie centralizer. Distinct rational tori give disjoint sets of such vectors since $A$ determines the connected centralizer. Therefore one draw hits this rational conjugacy class with probability at least
+$$
+\frac{|H(E)|\,q^r(1-R/q)}{|T(E)|\,|C_W(w\sigma)|\,q^h}
+\ \ge\ \frac{1}{2|C_W(w\sigma)|}.
+$$
+
+## A type of polynomial mass for each simple orbit
+
+There exists $w$ with $|C_W(w\sigma)|\le(C(M+1))^a$ for an absolute constant $C$. To see this, separate the orbits of factors of the Weyl group. On a cyclic orbit, an element centralizing $w\sigma$ is determined by one coordinate since the fixed equations recursively determine the remaining ones. On going around the cycle the first coordinate must centralize a single twisted element in that factor. By varying one coordinate of $w$ we can choose any element of the coset for the return diagram automorphism.
+
+Here are the choices by the classification of irreducible root systems. Bounded ranks cost an absolute constant, including triality and the exceptional types. For type $A_l$ the Weyl group is symmetric on $l+1$ letters and even the diagram reversal acts by inner conjugation by the reversing permutation. Choose the resulting inner action to be conjugation by a full cycle. Its centralizer has order $l+1$. For $B_l,C_l$ use a full cycle in the signed permutation group. Its centralizer has order $2l$: the underlying permutation is a power of the cycle and a commuting diagonal sign is constant. For $D_l$, $l\ge5$, the even-sign subgroup is the Weyl group and the diagram switch is induced by one coordinate sign change, interchanging the last two simple roots. In either required coset choose a full cycle with the prescribed total sign. In the signed permutation group the centralizer still has size at most $2l$ by projection to the cycle and its constant-sign kernel. Multiplication over the orbits proves the bound.
+
+Fix any base comparison only for the analysis. It identifies the two Lie spaces and their uniform distributions. With probability at least $1/(4(C(M+1))^{2a})$ both draws land in the indicated class after this identification. Conjugate by a rational element of the target identity component to match the two Lie centralizers. The torus calculation now succeeds and recovers the geometric weights, which this corrected comparison matches. The fixed-sign promise and the safe extension ensure that any successful comparison suffices. Repeating proves the theorem. When $b$ and $a$ are unknown, run the procedures with budgets $1,2,4,\ldots$ for the block sizes up to $\dim X$, interleaving equal shares of work. The first verified success gives the result.
+
+This proof uses the input Lie algebra and does not require a small orbit of a block or knowledge of any nonidentity automorphism. In the finite stabilizer case the torus is trivial and $b=\dim X$. The theorem gives no polynomial conclusion there for a large designated vertex. A large zero-weight space can cause the same difficulty even for a simple group.

@@ -1,0 +1,72 @@
+# Finding hidden torus weight spaces by successive scalar quotients
+
+Let $k=\mathbb F_3$. Use based linear and bilinear diagrams with named pins. A sign is a product of determinants on designated vertices. We give a reduction for a class with large simple actions, without a supplied group identification, transporter, torus or bound on character degrees.
+
+**Theorem.** Assume the stabilizer scheme of the source equations is smooth and its identity component over $k$ is isomorphic to
+$$
+H=T_0\times\prod_i H_i,\qquad H_i=\mathrm{SL}_{d_i}\text{ or }\mathrm{GL}_{d_i},\quad d_i\ge2,\quad 3\nmid d_i,
+$$
+with $T_0$ any torus. The displayed matrix groups are split. Neither the isomorphism nor any factor data are needed as input. Let $b$ be the largest multiplicity of a geometric maximal torus weight on any designated vertex. The entire sign set for a constant number of requested products is recoverable with ordinary ternary TI queries in expected $2^{O(b)}\operatorname{poly}(N)$ cost for diagram length $N$. This includes fixed-sign comparison and reversal. There is no restriction on the number of factors beyond diagram size. Smoothness and group type are hypotheses, not conclusions of the algorithm.
+
+The torus step below also works by itself for any smooth stabilizer with torus identity component. It separates weights which agree to arbitrarily high Frobenius order. Merely diagonalizing Lie operators can miss these weights.
+
+## Sampling a common type without a recognition algorithm
+
+Test ordinary equivalence first. Use [one safe extension](sixteen-arithmetic.md) $E$ of size $q$ large compared with the total diagram dimensions. Take the degree polynomial and coprime to the ground-field ambient general linear group orders. Recover signs by norms to $k$. Work with the **scheme** equations over $E$, without any finite-field equations on entries.
+
+Compute the Lie algebra of the stabilizer by linearizing the arrows at identity. For a bilinear arrow this gives $D_3B(x,y)=B(D_1x,y)+B(x,D_2y)$. Lie tuples are matrices on all vertices and are transported by conjugation. The span of brackets is a direct sum of split $\mathfrak{sl}_{d_i}$, each absolutely simple. Indeed the off-diagonal units have distinct nonzero weights on traceless diagonals since $3\nmid d_i$, by comparing differences modulo the all-ones vector. Any ideal over the closure splits under these diagonal operators. A nonzero traceless diagonal is nonscalar and yields a root vector by bracketing. A root vector gives its diagonal difference by bracketing with the opposite, then all units by bracketing with incident units and taking commutators. This proves simplicity and perfectness.
+
+Solve for the operators on the derived Lie algebra commuting with every adjoint operator. Distinct ideals have no cross maps since each is perfect and acts trivially on the others. On each ideal commuting endomorphisms are scalar by absolute simplicity. Thus simultaneous eigenspaces of a basis of this commuting algebra recover the individual ideals. No basis revealing their matrix models is necessary.
+
+In each ideal of dimension $d^2-1$ sample uniform $A$. Require generalized zero eigenspace dimension $d-1$ for $\operatorname{ad} A$ on this ideal. In the hidden matrix model this is equivalent to $d$ distinct eigenvalues, by counting equal ordered pairs of eigenvalues on the full matrix space and removing the scalar direction. Take the kernel $C_i$ of this adjoint map. Require that $D\mapsto D^q$ on $C_i$ has no nonzero fixed vector, taking matrix powers **on the original vertices**. This is a linear test over $E$ since the matrices commute. The identification with the hidden Lie algebra respects cubing as it comes from an algebraic group isomorphism. Indeed the cube of a left-invariant derivation is again a derivation in characteristic three, and on matrix coordinates the cube gives ordinary matrix cubing by differentiating the translation action.
+
+In the hidden model the full commuting algebra of a simple-spectrum matrix is the product of the fields of its irreducible factors, and $C_i$ is the trace-zero part. The fixed space of $q$th powering on the product has dimension the number of factors. Removing the trace removes one dimension since $3\nmid d$. Thus this second test selects precisely an irreducible characteristic polynomial.
+
+Success has probability at least $1/(2d)$ for sufficiently large $q$. A uniform full matrix made traceless by subtracting the average trace stays uniform on the traceless subspace and the property is translation invariant. There are at least $(q^d-\sum_{j\le d/2}q^j)/d$ monic irreducibles of degree $d$ by counting elements of full field degree. Each contributes $|\mathrm{GL}_d(E)|/(q^d-1)$ matrices by the field centralizer. This proves the bound. Sample separately until success in each ideal, avoiding multiplication of probabilities.
+
+Let $C$ be the sum of these kernels and the Lie center. Mark only this subspace of Lie tuples setwise, by inclusion and evaluation. Repeat independently on the target. **Every attainable sign vector survives this marking.** To see it, transport the chosen subspace by any actual comparison. Ideals are permuted by simplicity, and both tests are preserved. All the selected kernels in one factor are rationally conjugate by $\mathrm{SL}_d(E)$: identify the two degree-$d$ fields and match their regular modules, then correct the determinant by a field unit using surjectivity of the norm. Conjugation takes their trace-zero parts to each other. Thus the required simultaneous correction belongs to a product of special linear groups inside the target stabilizer. Every determinant character kills that product by perfectness. No such correcting matrix needs to be computed.
+
+The pointwise centralizer of $C$ in the stabilizer has smooth torus identity component $T$. In the connected product this is $T_0$ times the field tori or their determinant-one parts. Over the closure one is centralizing traceless diagonals, which separate all coordinates. The statement holds schematically since commuting with the diagonals kills every off-diagonal entry by a nonzero scalar. This is a maximal torus. For the internal calculation on each side add commutation with an $E$-basis of $C$ as separate fixed linear arrows. These individual arrows are **not** imposed on comparisons. Setwise matching of $C$ already transports the pointwise centralizer and its identity component.
+
+## Recovering all weights of a hidden torus
+
+Here the internal system has stabilizer $K$ smooth with torus identity component $T$. Start with each vertex as a single block. Maintain a Frobenius-stable decomposition into $T$-stable geometric blocks. At each step take the subgroup preserving each block separately. Its identity component is still $T$ and it is smooth, since it contains $T$ and is contained in $K$.
+
+Let $P$ be the product of general linear groups on these blocks over the closure and $Z$ its group of independent block scalars. Write every internal equation as preservation of a tensor, using dual positions on inputs. Project each tensor to all block tuples and retain the nonzero components $t_j$. Their scalar weights are the rows of an integer matrix $A$, with one column per block and signed occurrence counts in a row.
+
+We compute the Lie algebra of the image of the block-preserving stabilizer in $P/Z$. It is **not sufficient** to project the ordinary Lie algebra, since the quotient on the torus may be inseparable. Instead compute the preimage of this image in $P$. Its equations are preservation of each line $\langle t_j\rangle$, with line multipliers $c_j$ satisfying
+$$
+\prod_j c_j^{u_j}=1\qquad(u\in\ker_{\mathbb Z} A^t).
+$$
+Indeed the multipliers must be realizable by block scalars. Smith normal form shows that the image of the scalar torus is defined by exactly these relations, including schematically: the diagonal nonzero powers are surjective after adjoining roots by faithfully flat extensions even in characteristic three. Hence locally a scalar correction takes such a map to the stabilizer, proving the preimage assertion. This preimage is smooth with torus identity component $ZT$. To see this directly, over the closure the original smooth block stabilizer is a finite union of translates of $T$. Multiplying by $Z$ gives translates of the subtorus $ZT$ (diagonalize $T$ within blocks). Each translate is covered faithfully flatly by the corresponding scalar product map by the same Smith argument. Thus the equations describe that reduced union.
+
+Compute a basis of the tangent space to this preimage by the linear equations
+$$
+D\cdot t_j=\mu_j t_j,\qquad
+\sum_j u_j\mu_j=0
+$$
+for a lattice basis of the indicated integer kernel, reducing **after** taking that basis. Use block-preserving $D$. These operators commute and are simultaneously diagonalizable because they are the Lie algebra of $ZT$. Refine every block by simultaneous eigenspaces. They are $T$-stable.
+
+If no refinement occurs, the tangent algebra consists only of block scalars. Its dimension is then $\dim Z$, implying $ZT=Z$ by smoothness and connectedness. Thus $T$ acts by scalars on every block. Conversely no refinement has ever separated equal $T$-weights: within any one old block the enlarged torus acts through $T$ and scalars. Hence the final blocks are exactly the weight spaces. The number of strict refinements is bounded by the sum of vertex dimensions.
+
+For example the smooth one-parameter action with weights $1$ and $1+3^a$ has identical differentials for $a>0$. In an ambient system that includes other vertices realizing power relations, splitting those vertices and recomputing the scalar quotient can expose such a difference. The proof uses dimension rather than a bound on the order of the first separating derivative.
+
+## Keeping field degrees polynomial
+
+Here are details for the preceding geometric calculation. Let $M$ be the total vertex dimension. Each block orbit has length at most $M$. Store its projectors over the field of that degree over $E$. Use compatible field models: for each prime use a tower for its prime-power degrees, and form composite degrees by tensoring the coprime parts. Such tensor products are fields by the finite field intersection formula. Only the required levels and products are constructed. Finite field construction and univariate factorization here can use ordinary Las Vegas algorithms.
+
+Block preservation and proportionality equations use at most three blocks at once and can be expanded over $E$ since their composite degrees are at most $M^3$. Solve for $E$-rational tuples $D$ and record $\mu_j$ by dividing one nonzero coordinate. The lattice relations may involve many different fields. To test a sum of elements of fields $E_d$ of degrees $d$ over $E$, use the direct sum of the distinct fields modulo the linear span of the differences of their pairwise copies of $E_{\gcd(d,e)}$. This quotient embeds by summation into the conceptual common field.
+
+Indeed in that common field of degree $l$ the $E$-linear $q$-power operator makes the space a cyclic $E[x]$-module. Its minimal polynomial has degree $l$, since a shorter nonzero linear combination of Frobenius powers has polynomial degree less than $q^l$ and cannot vanish everywhere. Submodules of a cyclic torsion module over this polynomial ring have distributive lattice, by the divisor description. Thus each new subfield intersects the sum of earlier ones in the sum of the pairwise intersections. Induction proves the assertion about the quotient. No field of degree $l$ is built.
+
+These rational solutions span the required geometric tangent space after extension, since the block list and relation space are Frobenius stable, and a stable linear space has Frobenius-fixed reduced row basis. To refine simultaneously, one can separate blocks successively by the individual basis operators. A new eigenvalue on a block of orbit length $d$ has degree $f$ over its own field with $df\le M$, since that block has dimension at most $M/d$. Projectors on refined blocks follow by interpolation on the semisimple operator within the block. Descend a projector to the field of its actual orbit length by linear algebra. All integer lattice bases above can be found with polynomial bit size by integer normal forms.
+
+## Reading the signs
+
+Setwise matching of $C$ forces matching of the recovered block lists, including Frobenius. For one feasible permutation, pin the idempotent images over their orbit fields, keeping $C$ and the original diagram. Use the rational sum of each source orbit and its target mate. Extend that sum to the orbit field and use top exterior maps on the individual blocks, forced by successive exterior multiplications over that field. Multiply their determinants by field-line arrows with the adapted frame corrections. Return the determinant of the sum by inclusion from $E$ since it already lies in $E$. Taking an orbit-field norm here could erase signs. Multiply over orbits with the rational frame corrections and norm from $E$ to $k$ by Frobenius twists.
+
+For fixed sign, greedily match each projector by trying candidate images and keeping one feasible prefix. One complete matching suffices. For all signs repeat on the source self-comparison. Fix consecutive prefixes of projectors and complete one representative for each possible next image. The resulting permutations generate the projected group by the stabilizer chain. Test the constant number of sign vectors above the identity permutation, every generator and one comparison permutation. The identity fiber gives the kernel signs. Any lift signs above the generators together with this kernel generate the source image. Translate by a comparison vector. This is exact since all signs survived the Cartan marking.
+
+Extension linearity is imposed by field multiplication operators. Scalar extension of a vertex is forced by tensor product with a pointwise fixed field space. Pack linear lists by fixed index spaces with a shift and first vector, and bilinear maps by direct sums with separate ports tied by identities. Apply [Chen et al., Theorem 4.1](https://arxiv.org/pdf/2306.03135) to the fixed signature. All queries are ordinary ternary TI.
+
+The method can fail to help even for a trivial geometric stabilizer. Then every vector has weight zero and the entire designated space survives. Arbitrary large weight multiplicities and general nonsmooth stabilizers remain outside the guarantee.

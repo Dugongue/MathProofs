@@ -17770,3 +17770,8 @@ Four partial results for review. We passed over 426 and 423 on the strength of f
 <!-- fixed-signs-and-descent-in-tensor-comparison:start -->
 - [Fixed signs and descent in tensor comparison](FixedSignsAndDescentInTensorComparison/) — Orientation double covers, prime extensions, index bounds, scalar relations and coupled hidden comparisons. Research notes for review.
 <!-- fixed-signs-and-descent-in-tensor-comparison:end -->
+
+
+<!-- safe-extensions-and-hidden-tori-in-tensor-orientation:start -->
+- [Safe extensions and hidden tori in tensor orientation](SafeExtensionsAndHiddenToriInTensorOrientation/) — Exact prime descent, open-orbit sign equations and recovery through sampled Lie centralizers. Research notes for review.
+<!-- safe-extensions-and-hidden-tori-in-tensor-orientation:end -->
