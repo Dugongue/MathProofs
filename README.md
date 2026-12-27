@@ -17238,3 +17238,10 @@ Nested series select an optimal moment triple. Strict dilation curvature holds a
 <!-- universal-engine-top-twenty-open-questions:start -->
 [Universal Engine: attacks on twenty open questions](UniversalEngineTopTwentyOpenQuestions/) — nontrivial monotone regular-uniform graph properties are evasive for every n < 1.3·10^16 (all n unless a Wieferich prime ≡ 1 mod 4 other than 1093 exists); log-rank with D ≤ 16(d+1)(log₂ r + 8)² for VC dimension ≤ d; Turán sensitivity for n ≤ 8; border subrank of W ⊕ W is 2 (char ≠ 3); rank ≤ 4 over Q on 3×3×3 is at least as hard as Mordell–Weil positivity; elliptic rank-one locus at r = 6, none of positive genus at r = 5; four plane vectors' six dot products cost exactly 9 (char ≠ 2); kernels on Z for every finite direction set ({2,−3}: none); G-EFX for m ≤ n + α(G); stable compression from intersection-closed hulls; Conjecture A with divisions for K₄−e, C₅, bowtie, W₄. Informal, for review.
 <!-- universal-engine-top-twenty-open-questions:end -->
+
+
+<!-- marked-cohomology-20261227:start -->
+### Marked cohomology and integral comparisons
+
+Five informal proofs. [Seam recovery](MarkedCohomology/Seams.md) uses the synthetic unary difference formula and a known graph bound. [Equivariant Selmer descent](MarkedCohomology/Selmer.md) and [integral point subgroups](MarkedCohomology/Points.md) give finite rigidity criteria at a fixed Galois level. [Equation graphs](MarkedCohomology/Graphs.md) classifies simultaneous defects under explicit base hypotheses. [Tree tensors](MarkedCohomology/Trees.md) realizes arbitrary simplicial complexes of tight edges over one quadratic ring.
+<!-- marked-cohomology-20261227:end -->
