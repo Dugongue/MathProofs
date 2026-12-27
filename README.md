@@ -17355,3 +17355,8 @@ Five informal notes on ProofAtlas 45. The general conjecture remains open. The A
 <!-- forms-and-stabilizers:start -->
 [Random forms](FormsAndStabilizers/RandomForms.md) gives a sharp symmetry probability uniformly over finite fields for each fixed degree at least three. [Boolean image equations](FormsAndStabilizers/BooleanImage.md) determines the logarithmic growth of the monomial count at minimum degree in characteristic two. [Determinant components](FormsAndStabilizers/DeterminantComponents.md) bounds the component group of a complex tensor stabilizer under the determinant map with optimal exponent for a fixed number of slices.
 <!-- forms-and-stabilizers:end -->
+
+
+<!-- smooth-product-illumination:start -->
+[Multiple illumination of smooth products](SmoothProductIllumination/MultipleIllumination.md) determines the multiple X-ray number of two smooth factors and the multiple illumination number of one smooth factor times a smooth planar body. The latter formula extends to any positive number of planar factors when the first dimension is even.
+<!-- smooth-product-illumination:end -->
