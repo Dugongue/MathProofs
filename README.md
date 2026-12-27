@@ -17409,3 +17409,8 @@ Four informal partial results on ProofAtlas ranks 496 through 493, version 36 st
 <!-- main-spectrum-saving:start -->
 [Switching](MainEigenvalues/Switching.md) bounds the total missed multiplicity by O(d^(6/7)) for d distinct eigenvalues and O(d^(3/5)) on forests. The zero-error conjecture remains open.
 <!-- main-spectrum-saving:end -->
+
+
+<!-- absolute-taylor-centres:start -->
+[All but one centre](TaylorCentres/AllButOne.md) and [one centre for a univalent function](TaylorCentres/Univalent.md) give negative answers to both parts of Hayman and Lingham Problem 5.21.
+<!-- absolute-taylor-centres:end -->
