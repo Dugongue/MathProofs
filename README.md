@@ -17245,3 +17245,10 @@ Nested series select an optimal moment triple. Strict dilation curvature holds a
 
 Five informal proofs. [Seam recovery](MarkedCohomology/Seams.md) uses the synthetic unary difference formula and a known graph bound. [Equivariant Selmer descent](MarkedCohomology/Selmer.md) and [integral point subgroups](MarkedCohomology/Points.md) give finite rigidity criteria at a fixed Galois level. [Equation graphs](MarkedCohomology/Graphs.md) classifies simultaneous defects under explicit base hypotheses. [Tree tensors](MarkedCohomology/Trees.md) realizes arbitrary simplicial complexes of tight edges over one quadratic ring.
 <!-- marked-cohomology-20261227:end -->
+
+
+<!-- joint-obstructions-20261227:start -->
+### Joint obstructions and finite precision
+
+Five informal proofs. [Joint comparison](JointObstructions/Joint.md) realizes arbitrary patterns of failure for marked point subgroups beyond any specified truncation and gives sharp additive rank bounds. [Euler coefficients](JointObstructions/Cycles.md) bounds the possible support at zero width under synthetic frame hypotheses. [Flags](JointObstructions/Flags.md) treats equivariant integral descent, [transport](JointObstructions/Transport.md) treats finite diagram orbits and uncolored equation graphs, and [binary trees](JointObstructions/Branching.md) separates varying quadratic rings from rings of class number two.
+<!-- joint-obstructions-20261227:end -->
