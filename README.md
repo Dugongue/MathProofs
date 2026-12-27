@@ -17007,3 +17007,8 @@ Four informal proofs cover the [classification and minimum ranks of measure-tree
 <!-- modular-windows-3cnf-covering-numbers:start -->
 [Modular windows in 3-CNF with linear size, and tight covering numbers for K-sum representations](ModularWindowsInThreeCNFAndTightCoveringNumbers/) — modular windows and threshold gates with ℓ-bit weights have 3-CNF encodings of size O(N(1+ℓ/log N)+ℓ²), tight by counting, so O(N) for polynomial moduli and the bit-scaling closure axioms hold for 3-CNF; the worst-case K-sum covering number of sparse-CSP solution sets is 2^{Θ(N log k/k)}, sharpening the method ceiling to 2^{Ω(N (log log N)^{1/2}/(log N)^{1/4})}. Informal, for review.
 <!-- modular-windows-3cnf-covering-numbers:end -->
+
+
+<!-- four-constant-observations:start -->
+**[What finite observations determine about four constants](FourConstantObservations/README.md)** — Spherical rank bounds, analytic integration, square-lattice cancellation and spectral tests for walk growth. Partial results.
+<!-- four-constant-observations:end -->
