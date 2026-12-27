@@ -17587,3 +17587,16 @@ ProofAtlas 453 through 450, version 36 status 12. These four research notes give
 <!-- tensor-separation-laws:start -->
 [Tensor separation laws](TensorSeparationLaws/README.md). Six informal proofs on balanced tensors with identical cut spectra and arbitrary catalysts, binary division laws, exact simultaneous localization costs, determinant constraints, sharp hypergraph bounds and finite tree powers.
 <!-- tensor-separation-laws:end -->
+
+
+<!-- atlas-restrictions-20261227:start -->
+### Exact simulation, Einstein metrics, strong coloring, tetrahedra and Latin squares
+
+ProofAtlas version 36 status 12. These are partial results. The strict simulation question is distinguished from the expected-time theorem. The arbitrary-center claim for 445 remains under review and is outside this collection.
+
+* [449. Perfect simulation](AtlasRestrictions/StrictViews.md) gives a sufficient terminal score condition for strict simulation.
+* [448. Goldberg conjecture](AtlasRestrictions/Einstein.md) proves preservation of parallel Kähler summands in nonzero Einstein metrics and rigidity for compact quotients of products of hyperbolic planes.
+* [447. Strong edge coloring](AtlasRestrictions/StrongEdge.md) extends exterior colorings across a five-cycle blowup with bounded deletions.
+* [446. Regular tetrahedra](AtlasRestrictions/Tetra.md) derives an explicit density deficit by four analytic tests.
+* [444. Latin squares](AtlasRestrictions/Latin.md) counts near-transversals in two binary extensions above a connected union of two disjoint transversals.
+<!-- atlas-restrictions-20261227:end -->
