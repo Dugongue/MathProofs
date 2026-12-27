@@ -16997,3 +16997,8 @@ Four informal proofs cover the [classification and minimum ranks of measure-tree
 <!-- atlas-local-methods:start -->
 [Local arithmetic and combinatorial methods for five ProofAtlas problems](AtlasLocalMethods/README.md) — Restricted results on prescribed torsors, multinorm equations, curves, singular cubics and Latin transversals. Informal proofs for review.
 <!-- atlas-local-methods:end -->
+
+
+<!-- four-constant-certificates:start -->
+**[Four constants from finite observations](FourConstantCertificates/README.md)** — A heat cutoff for the real Grothendieck constant, a crossing-median certificate for site percolation and bridge bounds for square and cubic walks. Partial results with finite checks.
+<!-- four-constant-certificates:end -->
