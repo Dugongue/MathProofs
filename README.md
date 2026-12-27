@@ -17647,7 +17647,7 @@ ProofAtlas 439 through 436, version 36 status 12. Four partial results and propo
 
 
 <!-- tensor-product-rigidity:start -->
-[Tensor product rigidity](TensorProductRigidity/README.md). Seven proof notes on catalytic factorization of simple pencils and Hadamard products, localization costs, torsion and finite subrank on cycles, with a scope review.
+[Tensor product rigidity](TensorProductRigidity/README.md). Corrected cycle and joint examples distinguish ordinary and border subrank. Further proofs treat Jordan blocks, projective configurations, finite hypergraph bounds and exact catalyst budgets.
 <!-- tensor-product-rigidity:end -->
 
 

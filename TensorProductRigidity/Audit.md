@@ -1,6 +1,6 @@
 # Proof audit and comparison with related work
 
-This is a further internal review of *Tensor separation laws* (6f7b9d109b01b83c0d849b58662112ddc8c56430) and *Stable tensor comparisons* (0c7687a33fa2e795ef1cd32b64da518f4311476f). No withdrawal or change to a main theorem was identified. The scope checks below distinguish the new arguments from their inputs. Searches of primary papers and preprints are selective and do not establish priority.
+This is a further internal review of *Tensor separation laws* (6f7b9d109b01b83c0d849b58662112ddc8c56430) and *Stable tensor comparisons* (0c7687a33fa2e795ef1cd32b64da518f4311476f). The subsequent cycle and joint notes in this package have been corrected. Their former ordinary-subrank equality was false. See [the correction](Cycles.md). The scope checks below distinguish the new arguments from their inputs. Searches of primary papers and preprints are selective and do not establish priority.
 
 ## Six original arguments
 
@@ -9,7 +9,7 @@ This is a further internal review of *Tensor separation laws* (6f7b9d109b01b83c0
 3. **Companions.** The local norm argument uses the second coefficient at the selected prime and the first at all other odd bad primes. Passing to maximal orders before projecting powers avoids assuming a tensor order is maximal. The rational coordinate is used to recover one original ideal in a power. Compare [ideal composition over Dedekind domains](https://arxiv.org/abs/1508.02777).
 4. **Determinants.** Lifting the relevant two-primary generators to halves may enlarge the subgroup without increasing its generator number. The signed determinant correction in the new cyclic-field construction uses a rational coordinate. The comparison is for independent changes on the slots.
 5. **Cuts.** The single-product min-cut input is [Vrana and Christandl](https://arxiv.org/abs/1603.03964). The upper bound on word sums uses [Naslund's partition rank](https://arxiv.org/abs/1701.04475). Related direct sums and separations occur in [On quantum functionals for higher-order tensors](https://arxiv.org/abs/2604.18283). In the sharp joint inequality the projection of triples to half-weight triangles preserves split cost, and the union of violations of the residual cover is controlled by its expected cost. No independence of cuts is required.
-6. **Trees.** The propagation argument needs a cut isolating each edge. In the smallest-face estimate a bounded rounding error suffices even for irrational subspaces. The power loss is a two-sided order estimate. [The cyclic construction](Cycles.md) distinguishes finite from asymptotic equality and uses the exact matrix multiplication subrank of Kopparty, Moshkovitz and Zuiddam.
+6. **Trees.** The propagation argument needs a cut isolating each edge. In the smallest-face estimate a bounded rounding error suffices even for irrational subspaces. The power loss is a two-sided order estimate. [The cyclic construction](Cycles.md) distinguishes finite from asymptotic equality and uses the exact matrix multiplication border subrank of Kopparty, Moshkovitz and Zuiddam.
 
 ## Subsequent extensions
 
