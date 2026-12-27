@@ -16963,3 +16963,8 @@ A compact set of arbitrarily near-full measure simultaneously avoids a class of 
 <!-- rank-geometry-26:start -->
 - [Real algebraic closure and polynomial identities in graph ranks](RankGeometry/Streams.md), [a single face-order orbit beyond the projective hierarchy](RankGeometry/Orbits.md), [universal face selection at one varying price](RankGeometry/Observations.md), and [countable circuit meets and hyperdegrees](RankGeometry/Orders.md). Informal proofs with dependencies stated in each manuscript.
 <!-- rank-geometry-26:end -->
+
+
+<!-- universal-profiles-26:start -->
+- [One graph distinguishing all field characteristics](UniversalProfiles/Fields.md), [universal optimal rate sets by changing one receiver price](UniversalProfiles/Prices.md), [face-order symmetries and infinite games on reals](UniversalProfiles/Symmetries.md), and [coanalytic-complete circuit meets with arithmetic selection](UniversalProfiles/Bounds.md). Informal proofs with dependencies stated in each manuscript.
+<!-- universal-profiles-26:end -->
