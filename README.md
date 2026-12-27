@@ -17582,3 +17582,8 @@ ProofAtlas 453 through 450, version 36 status 12. These four research notes give
 <!-- rank-limits-27:start -->
 - [Increasing algebraic functions of fractional Haemers bounds](RankLimits/Control.md), [universal equality cutoffs](RankLimits/Cone.md), [noncomputable constant terms with convergence slower than every computable schedule](RankLimits/Streams.md), and [simultaneous spectral minimizers and mixed Shannon capacity limits](RankLimits/Products.md). Informal proofs. The noncomputable limits do not establish a noncomputable bound for an individual finite graph.
 <!-- rank-limits-27:end -->
+
+
+<!-- tensor-separation-laws:start -->
+[Tensor separation laws](TensorSeparationLaws/README.md). Six informal proofs on balanced tensors with identical cut spectra and arbitrary catalysts, binary division laws, exact simultaneous localization costs, determinant constraints, sharp hypergraph bounds and finite tree powers.
+<!-- tensor-separation-laws:end -->
