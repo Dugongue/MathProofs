@@ -17350,3 +17350,8 @@ Five informal notes on ProofAtlas 45. The general conjecture remains open. The A
 <!-- band-obstructions:start -->
 [Frozen bands](BandObstructions/FrozenBands.md) proves that hitting every constant-label block forces three selected bands in arithmetic progression in a single box. [Simultaneous frequencies](BandObstructions/SimultaneousFrequencies.md) gives a uniform quadratic approximation with a linear target and excludes the stated multiple-frequency colouring rules. These restrict constructions for van der Waerden numbers.
 <!-- band-obstructions:end -->
+
+
+<!-- forms-and-stabilizers:start -->
+[Random forms](FormsAndStabilizers/RandomForms.md) gives a sharp symmetry probability uniformly over finite fields for each fixed degree at least three. [Boolean image equations](FormsAndStabilizers/BooleanImage.md) determines the logarithmic growth of the monomial count at minimum degree in characteristic two. [Determinant components](FormsAndStabilizers/DeterminantComponents.md) bounds the component group of a complex tensor stabilizer under the determinant map with optimal exponent for a fixed number of slices.
+<!-- forms-and-stabilizers:end -->
