@@ -17114,3 +17114,8 @@ Four informal proofs cover the [classification and minimum ranks of measure-tree
 
 Sharp denominator and coefficient thresholds for the refined comparison interval, with an exact arithmetic checker. Application to the optimum assumes the refined comparison.
 <!-- witsenhausen-constant-interval:end -->
+
+
+<!-- one-scalar-linear-fragments-and-fixed-shape-counting-collapse:start -->
+[One-scalar linear fragments are decidable, and solution counting collapses at two unknowns](OneScalarLinearFragmentsAndFixedShapeCountingCollapse/) — systems linear in all unknowns but one (coefficients polynomial in that one) are decidable over Z (elementary, eventually periodic parameter sets) and over N (modulo effective Bogart–Goodrick–Woods), so the two-variable commuting gadgets of the letter-count word-equation theorem cannot give undecidability (free-group case unconditional) and the scalar threshold lies in [2,9]; exact integer-point counts for degree ≤ 3 in two unknowns are computable; "infinitely many integer points" is decidable in two unknowns at every degree (modulo Siegel, Poulakis–Voskos), so the Σ₄/Σ₃ counting rungs need at least three unknowns. Informal, for review.
+<!-- one-scalar-linear-fragments-and-fixed-shape-counting-collapse:end -->
