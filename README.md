@@ -17639,3 +17639,8 @@ ProofAtlas 439 through 436, version 36 status 12. Four partial results and propo
 * [437. Loop-erased random walk](AtlasTransversals/ErasedWalk.md) proposes a strict upper bound below five thirds in dimension three. The conditional separation argument needs independent review.
 * [436. Foulkes multiplicities](AtlasTransversals/Plethysm.md) separates determinant constructions by orders of vanishing for a family of partitions.
 <!-- atlas-transversals-439-20261227:end -->
+
+
+<!-- determinant-constraints-on-tensor-orbits:start -->
+- [Determinant constraints on tensor orbits](DeterminantConstraintsOnTensorOrbits/) — Three copies of a Hasse norm kernel, optimal denominator support for trace forms, maximal orientation loss at positive capacity and a smallest concise summand prescribing determinants. Research notes for review.
+<!-- determinant-constraints-on-tensor-orbits:end -->
