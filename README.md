@@ -17666,3 +17666,8 @@ ProofAtlas 435 through 432, version 36 status 12. Four partial results. All full
 <!-- arithmetic-obstructions-and-determinant-constraints:start -->
 - [Arithmetic obstructions and determinant constraints](ArithmeticObstructionsAndDeterminantConstraints/) — Exact finite abelian local-global fibers, chromatic denominator thresholds, norm towers and sharp finite-field width for fixed auxiliary tensors. Research notes for review.
 <!-- arithmetic-obstructions-and-determinant-constraints:end -->
+
+
+<!-- rank-front-27:start -->
+- [Two-row closedness relative to rational fractional Haemers approximation](RankFront/Planar.md), [one varying coefficient in three rows](RankFront/ThreeRows.md), [optimal block-rank profiles](RankFront/Blocks.md), [modular group profiles and rank cones](RankFront/Modular.md), and [elliptic integrals and π as fractional Haemers offsets](RankFront/Rays.md). Informal proofs with five supporting texts reproduced for reference. Highness of the universal degree and the existence of a noncomputable individual graph bound remain open.
+<!-- rank-front-27:end -->
