@@ -17519,3 +17519,15 @@ Research notes for ProofAtlas 471 through 468, version 36 status 12. No general 
 * [469. Danzer sets](AtlasMarginals/Danzer.md) derives correlation constraints on a minimizing stationary law.
 * [468. Approximate EFX](AtlasMarginals/Efx.md) gives sufficient conditions for completion above the known general guarantee, including a simultaneous test for multiple returns.
 <!-- atlas-marginals-20261227:end -->
+
+
+<!-- atlas-entropy-20261227:start -->
+### Random subsequences, totient multiplicity, Hofer diameter and parallel timing
+
+Research notes for ProofAtlas 467, 465, 464 and 463, version 36 status 12. No general closure is claimed. [Li's preprint](https://hexagonmath.org/pdf/2612.09233v1) states the full Borel equidecomposition result at 466.
+
+* [467. Random subsequences](AtlasEntropy/Subsequence.md) gives a stationary entropy formula with finite two-sided tests and an explicit error for the upper-tail rate function.
+* [465. Totient multiplicity](AtlasEntropy/Valence.md) derives quantitative prime-square conditions at every fixed polynomial scale. The density corollaries use the prime-predecessor preprint.
+* [464. Hofer diameter](AtlasEntropy/Hofer.md) gives sufficient conditions using joint Seidel slopes or unbounded local spectral widths.
+* [463. Parallel waiting times](AtlasEntropy/Agreement.md) gives a sharp asymptotic for an abstract model of common success events. The general round problem remains open.
+<!-- atlas-entropy-20261227:end -->
