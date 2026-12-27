@@ -17203,3 +17203,8 @@ Nested series select an optimal moment triple. Strict dilation curvature holds a
 <!-- ordinal-certificates-proof-strength-universal-engine:start -->
 [Ordinal certificates and proof strength for the Universal Engine](OrdinalCertificatesAndProofStrengthForTheUniversalEngine/) — over ω-models, V ≤ b iff some tree has recursive cut-free ω-proofs of its leaves (rank < ω₁^CK); rank strata are exactly ∅^(n) at finite levels and within a constant shift of ∅^(γ) beyond; Spector boundedness puts every Σ¹₁ sound discovery procedure inside one stratum and leaves the optimum's rank with no hyperarithmetical bound; ACA₀/ATR₀/Π¹₁-CA₀ certify only instances below ε₀/Γ₀/ψ₀(Ω_ω), cofinally, yet miss rank-1 instances (no ordinal threshold); reverse mathematics places the Engine theorems at WKL₀, ACA₀, Σ¹₁-AC₀ and Π¹₁-CA₀; ordinal two-certificate optimum with Gandy-low, necessarily non-hyperarithmetical lower worlds; transfinite strategies add only the value ω. Informal, for review.
 <!-- ordinal-certificates-proof-strength-universal-engine:end -->
+
+
+<!-- cubic-optimizer-obstructions:start -->
+**[Cubic optimization and obstructions for real Grothendieck games](CubicOptimizerObstructions/README.md)** — The transverse cubic optimum, strict endpoint separation and restrictions on real noise mixtures, periodic profiles and rotational games.
+<!-- cubic-optimizer-obstructions:end -->
