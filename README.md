@@ -17309,3 +17309,16 @@ Five informal mathematical notes on ProofAtlas 45. The general conjecture remain
 <!-- matrix-roots-counting-symmetry:start -->
 [Matrix roots, counting and symmetry](MatrixRootsCountingAndSymmetry/README.md) includes integral matrix power recognition, two counting results over discrete valuation rings, a stabilizer refinement of A052281 and asymmetric graphs with one Weisfeiler–Leman fibre.
 <!-- matrix-roots-counting-symmetry:end -->
+
+
+<!-- individual-periods-20261227:start -->
+### Individual critical values and conjugate comparisons
+
+Five informal notes on ProofAtlas 45. The general conjecture remains open. The Artin-twist arguments assume the cited BSD and projected order theorems and the specified functional equations with local constants.
+
+* [Imaginary quadratic coefficients](IndividualPeriods/Quadratic.md) treats abelian extensions for principally polarized abelian varieties with semistable reduction at ramified primes.
+* [Duality and induction](IndividualPeriods/Duality.md) compares dual twists over all coefficient fields. For imaginary quadratic coefficients it bounds the obstruction by two, removes it for odd-order groups and other specified groups, and isolates single prime-power twists under a symmetry hypothesis.
+* [Cubic comparison](IndividualPeriods/Eisenstein.md) gives a direct calculation over arbitrary number fields with semistability at ramification.
+* [Polarization degree](IndividualPeriods/Polarized.md) treats quartic twists with odd-degree polarization and good reduction at ramification.
+* [Modular values](IndividualPeriods/Modular.md) translates Chen’s triple-product theorem into individual period coordinates and computes an explicit nonzero twisted modular value.
+<!-- individual-periods-20261227:end -->
