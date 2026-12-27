@@ -17740,3 +17740,8 @@ Four partial results for review. We passed over 426 and 423 on the strength of f
 <!-- four-routes-to-ternary-determinant-recovery:start -->
 - [Four routes to ternary determinant recovery](FourRoutesToTernaryDeterminantRecovery/) — Degree-six transfer, adaptive normalizers, quadratic descent and irreducible contraction determinants. Research notes for review.
 <!-- four-routes-to-ternary-determinant-recovery:end -->
+
+
+<!-- joint-determinant-recovery-and-a-single-cubic-kernel:start -->
+- [Joint determinant recovery and a single cubic kernel](JointDeterminantRecoveryAndASingleCubicKernel/) — Cubic and quartic transfers, transporter equations, adaptive marking and a linear-span obstruction. Research notes for review.
+<!-- joint-determinant-recovery-and-a-single-cubic-kernel:end -->
