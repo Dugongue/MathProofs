@@ -17649,3 +17649,15 @@ ProofAtlas 439 through 436, version 36 status 12. Four partial results and propo
 <!-- tensor-product-rigidity:start -->
 [Tensor product rigidity](TensorProductRigidity/README.md). Seven proof notes on catalytic factorization of simple pencils and Hadamard products, localization costs, torsion and finite subrank on cycles, with a scope review.
 <!-- tensor-product-rigidity:end -->
+
+
+<!-- atlas-joins-435-20261227:start -->
+### Saturation, graceful trees, line graphs and bounded proofs
+
+ProofAtlas 435 through 432, version 36 status 12. Four partial results. All full questions remain unresolved here.
+
+* [435. Saturation](AtlasJoins/Saturation.md) studies simultaneous splitting under the joint hypotheses of CH and saturation of the full nonstationary ideal.
+* [434. Graceful trees](AtlasJoins/Graceful.md) gives an exact parity test for interval transfers above a local threshold and applies it at arbitrary height.
+* [433. Line graphs](AtlasJoins/CycleJoins.md) uses compatible joins of cycles to construct and count Hamilton cycles under cut conditions.
+* [432. Bounded proofs](AtlasJoins/Kreisel.md) gives a sufficient condition using simultaneous successor lengths and the periods of their integral projections.
+<!-- atlas-joins-435-20261227:end -->
