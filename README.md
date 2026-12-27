@@ -17228,3 +17228,8 @@ Nested series select an optimal moment triple. Strict dilation curvature holds a
 <!-- whole-genera-over-field-lattices:start -->
 - [Whole genera over field lattices](WholeGeneraOverFieldLattices/) — Prescribing the full local–global genus over composita, splitting rules for locally trivial torsors, dominant maps between surfaces and integral homotopy fibres of six-manifolds. Informal research proofs for review.
 <!-- whole-genera-over-field-lattices:end -->
+
+
+<!-- coupled-hermite-games:start -->
+**[Coupled Hermite games for the real Grothendieck constant](CoupledHermiteGames/README.md)** — Exact optimization with restricted third and fifth grades, local cubic stability and a resonance obstruction for periodic profiles.
+<!-- coupled-hermite-games:end -->
