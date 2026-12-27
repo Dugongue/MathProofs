@@ -17087,3 +17087,8 @@ Four informal proofs cover the [classification and minimum ranks of measure-tree
 <!-- gaussian-vector-games:start -->
 **[Gaussian games for the real Grothendieck constant](GaussianVectorGames/README.md)** — Exact vector projection regimes, restrictions on nonlinear best responses and a finite sign game. The scalar value remains open.
 <!-- gaussian-vector-games:end -->
+
+
+<!-- growth-rungs-generic-ideals-computable-growth:start -->
+[Growth Rungs, Generic Ideals and Computable Growth for Analytic Hilbert Tenth](GrowthRungsGenericIdealsAndComputableGrowthForAnalyticHilbertTenth/) — for entire functions on C² with z_j, e^{2πiz_j}: polynomial closures of H_a-computable growth bounds give Σ⁰₂(H_a)-complete H10, realizing every rung ∅^{(α+2)} including ∅^{(λ+2)} for limit λ; computable-growth (and tt-witness) rings are Σ⁰₃-complete for every oracle; generic reals leave path problems unchanged, so every ladder value (Σ⁰₃(H_a), Σ⁰₁(H_λ), Π¹₁, Σ¹₁) is attained by Turing ideals neither containing O nor inside HYP. Informal, for review.
+<!-- growth-rungs-generic-ideals-computable-growth:end -->
