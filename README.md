@@ -17233,3 +17233,8 @@ Nested series select an optimal moment triple. Strict dilation curvature holds a
 <!-- coupled-hermite-games:start -->
 **[Coupled Hermite games for the real Grothendieck constant](CoupledHermiteGames/README.md)** — Exact optimization with restricted third and fifth grades, local cubic stability and a resonance obstruction for periodic profiles.
 <!-- coupled-hermite-games:end -->
+
+
+<!-- universal-engine-top-twenty-open-questions:start -->
+[Universal Engine: attacks on twenty open questions](UniversalEngineTopTwentyOpenQuestions/) — nontrivial monotone regular-uniform graph properties are evasive for every n < 1.3·10^16 (all n unless a Wieferich prime ≡ 1 mod 4 other than 1093 exists); log-rank with D ≤ 16(d+1)(log₂ r + 8)² for VC dimension ≤ d; Turán sensitivity for n ≤ 8; border subrank of W ⊕ W is 2 (char ≠ 3); rank ≤ 4 over Q on 3×3×3 is at least as hard as Mordell–Weil positivity; elliptic rank-one locus at r = 6, none of positive genus at r = 5; four plane vectors' six dot products cost exactly 9 (char ≠ 2); kernels on Z for every finite direction set ({2,−3}: none); G-EFX for m ≤ n + α(G); stable compression from intersection-closed hulls; Conjecture A with divisions for K₄−e, C₅, bowtie, W₄. Informal, for review.
+<!-- universal-engine-top-twenty-open-questions:end -->

@@ -1,0 +1,4 @@
+p=2 vars=8 dimY=5 forms=255 group=384
+products=32640
+first-product orbit reps=1666, solutions found=0 => k=2 IMPOSSIBLE
+EXIT=0

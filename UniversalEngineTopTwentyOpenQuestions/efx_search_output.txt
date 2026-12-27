@@ -1,0 +1,7 @@
+mode=0 n=4 m=11 trials=20000 no_EFX=0 construction_failures=0 exhaustive_fallbacks=0
+mode=0 n=5 m=10 trials=20000 no_EFX=0 construction_failures=0 exhaustive_fallbacks=0
+mode=1 n=5 m=7 trials=20000 no_EFX=0 construction_failures=0 exhaustive_fallbacks=0
+mode=1 n=6 m=9 trials=20000 no_EFX=0 construction_failures=0 exhaustive_fallbacks=0
+mode=1 n=7 m=10 trials=20000 no_EFX=0 construction_failures=0 exhaustive_fallbacks=0
+mode=1 n=5 m=15 trials=5000 no_EFX=0 construction_failures=0 exhaustive_fallbacks=0
+mode=1 n=6 m=16 trials=5000 no_EFX=0 construction_failures=0 exhaustive_fallbacks=0
