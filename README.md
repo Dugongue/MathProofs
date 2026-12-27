@@ -17365,3 +17365,8 @@ Five informal notes on ProofAtlas 45. The general conjecture remains open. The A
 <!-- girth-and-tridisc:start -->
 [Analytic rank at high girth](GirthAndTridisc/HighGirth.md) characterizes a common normalized limit for graph tensors after double subdivision by the derivative at the tree fixed point. [Nine lines for the tridisc](GirthAndTridisc/Tridisc.md) proves the exact X-ray number for every product of three smooth planar bodies.
 <!-- girth-and-tridisc:end -->
+
+
+<!-- prime-ratios-and-counting:start -->
+[Prime ratios and counting problems](PrimeRatiosAndCounting/README.md) covers simultaneous approximation by prime ratios, quasi-fixed points over finite fields, sparse rectangular arrays and the growth of distinct words.
+<!-- prime-ratios-and-counting:end -->
