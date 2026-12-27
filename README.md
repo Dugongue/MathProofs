@@ -17387,3 +17387,15 @@ Four informal partial results on ProofAtlas ranks 500 through 497, version 36 st
 <!-- last-reliable-size:start -->
 [The last size admitting a uniformly most reliable graph of excess four](LastReliableSize/README.md) proves the sharp cutoff of 144 vertices and uniqueness at that size for every interior survival probability. An exact verifier is included.
 <!-- last-reliable-size:end -->
+
+
+<!-- atlas-symmetries-20261227:start -->
+### Binary transversals, linear forests, word correspondence and sums of radicals
+
+Four informal partial results on ProofAtlas ranks 496 through 493, version 36 status 12. The unrestricted problems remain open here.
+
+* [496. Binary Sidon transversals](AtlasSymmetries/Sidon.md) restricts affine symmetries and gives an exact projective criterion for order five in dimension eight.
+* [495. Linear forests](AtlasSymmetries/LinearForests.md) proves the conjectured bound for odd maximum degree d at least five and girth at least 3d − 1.
+* [494. Finite word correspondence](AtlasSymmetries/ThreeWords.md) gives a sharp boundary in a three-pair family and a sufficient bounded-delay criterion for general inputs.
+* [493. Sums of square roots](AtlasSymmetries/RadicalSum.md) bounds joint cancellation and real zeros and gives polynomial-time comparison tests under explicit restrictions.
+<!-- atlas-symmetries-20261227:end -->
