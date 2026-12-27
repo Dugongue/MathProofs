@@ -17294,3 +17294,8 @@ Five informal mathematical notes on ProofAtlas 45. The general conjecture remain
 * [Symplectic tensors](DeligneComparisons/Tensors45.md) classifies criticality for equivariant constructions, proves the even-weight case without elliptic factors and computes odd periods.
 * [Coefficient restrictions](DeligneComparisons/Tests45.md) gives a sharp converse for product tests, including vanishing.
 <!-- deligne-comparisons-20261227:end -->
+
+
+<!-- reflected-packing-scales:start -->
+[Sharp stability for reflected packing scales](ReflectedPackingScales/Proof.md) proves a uniform linear bound in the density deficit plus reciprocal diameter for both squared scales, allowing arbitrary reflection choices. The order is sharp for general dense pairs. The Erdős 99 minimizer question remains open.
+<!-- reflected-packing-scales:end -->
