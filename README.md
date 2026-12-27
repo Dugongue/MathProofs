@@ -17745,3 +17745,8 @@ Four partial results for review. We passed over 426 and 423 on the strength of f
 <!-- joint-determinant-recovery-and-a-single-cubic-kernel:start -->
 - [Joint determinant recovery and a single cubic kernel](JointDeterminantRecoveryAndASingleCubicKernel/) — Cubic and quartic transfers, transporter equations, adaptive marking and a linear-span obstruction. Research notes for review.
 <!-- joint-determinant-recovery-and-a-single-cubic-kernel:end -->
+
+
+<!-- adaptive-recovery-beyond-small-permutation-orbits:start -->
+- [Adaptive recovery beyond small permutation orbits](AdaptiveRecoveryBeyondSmallPermutationOrbits/) — Cubic syzygies, projected classical groups, positive triangular corrections and a marking obstruction. Research notes for review.
+<!-- adaptive-recovery-beyond-small-permutation-orbits:end -->
