@@ -17560,3 +17560,8 @@ Proof arguments for ProofAtlas 457 through 454, version 36 status 12. All four g
 * [455. Efimov spaces](AtlasLayers/Efimov.md) characterizes exclusion of the Stone–Čech compactification using simultaneous neighborhood hits.
 * [454. Interval exchanges](AtlasLayers/Interval.md) proves amenability for Baire-generic parameter extensions and constructs examples with a Cantor set of independent rotations.
 <!-- atlas-layers-20261227:end -->
+
+
+<!-- eleventh-subrank-and-finite-powers:start -->
+[The eleventh asymptotic subrank and finite tensor powers](EleventhSubrankAndFinitePowers/README.md) determines the eleventh asymptotic slice rank of three-tensors over every field and the eleventh asymptotic subrank in characteristic zero, and gives finite-power results on delayed extraction, matrix spaces and support-preserving isometries. Written proofs with four checks.
+<!-- eleventh-subrank-and-finite-powers:end -->
