@@ -17683,3 +17683,15 @@ ProofAtlas version 36 status 12. Four partial results for review. We passed over
 * [428. Generalized Greenberg conjecture](AtlasFibres/Greenberg.md) gives a finite-layer criterion and recovers height-one elementary divisors. Universal existence of a qualifying layer remains open.
 * [427. Property F](AtlasFibres/BraidLayers.md) isolates the kernel of simultaneous deletions and bounds witnesses at each arity. The link to weak integrality remains incomplete.
 <!-- atlas-fibres-431-20261227:end -->
+
+
+<!-- atlas-exteriors-426-20261227:start -->
+### Markov uniqueness, backscattering, diameter partitions and ends
+
+Four partial results for review. We passed over 426 and 423 on the strength of full-scope claims by [Li](https://hexagonmath.org/pdf/2612.07733v1) and [Chen, Folz and Shan](https://arxiv.org/abs/2612.22466). Neither proof was independently certified here.
+
+* [425. Markov uniqueness](AtlasExteriors/Markov.md) couples the factorization of the maximum to both companion congruences.
+* [424. Inverse backscattering](AtlasExteriors/Scattering.md) gives a necessary frequency concentration condition for nonuniqueness.
+* [422. Borsuk in four dimensions](AtlasExteriors/Borsuk.md) bounds simultaneous neighbor projections and gives a conditional five-part theorem.
+* [421. Semistability at infinity](AtlasExteriors/Ends.md) derives two possible horofunction obstructions from shortest nonreplaceable paths.
+<!-- atlas-exteriors-426-20261227:end -->
