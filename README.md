@@ -17032,3 +17032,8 @@ Four informal proofs cover the [classification and minimum ranks of measure-tree
 <!-- positive-succinct-words-exact-thresholds-one-counter:start -->
 [Positive succinct words, exact time-only thresholds, powered permanents and one-counter ceilings](PositiveSuccinctWordsExactThresholdsAndOneCounterCeilings/) — positive succinct word problem for linear semigroups is PSPACE-complete iff the group of letters on positive relations is non-solvable ((U⁶L⁶)⁶ = I for the deflection pair); exact unary-time thresholds PSPACE-hard ⇒ P = PSPACE; perm(x_ij^k) VNP-complete; succinct one-counter ℤ-VASS reachability PSPACE-complete; relative-noise recurrence decidable; lamplighter SWP ⊕P-hard. Informal, for review.
 <!-- positive-succinct-words-exact-thresholds-one-counter:end -->
+
+
+<!-- four-constant-local-rules:start -->
+**[Can a finite local rule give the exact constant?](FourConstantLocalRules/README.md)** — Restrictions on Gaussian rounding, percolation windows and lattice walk replacements. Partial results.
+<!-- four-constant-local-rules:end -->
