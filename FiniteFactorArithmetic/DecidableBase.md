@@ -1,0 +1,31 @@
+# A decidable base for polynomial-time isomorphism above a many-one degree
+
+Let $U=\{0,1\}^*$, $T_0=2$, $T_{k+1}=2^{T_k}$, and $\ell(n)=\min\{k:n\le T_k\}$. A p-equipollence is a bijection with a polynomial-time inverse and forward map on its designated domains. A p-isomorphism is a p-equipollence of $U$ with itself taking the first language onto the second.
+
+**Theorem.** If $\mathsf P=\mathsf{PSPACE}$, for each $\epsilon>0$ there is a language $S$ decidable simultaneously in deterministic time $2^{O(N^\epsilon)}$ and space $(N+2)^{O(1+\ell(N+2))}$ such that whenever $S\le_m^p B$ and $B$ is p-equipollent to $B'$, the languages $B,B'$ are p-isomorphic. Thus even the version of [Grochow's Conjecture 4.9](https://arxiv.org/pdf/2301.07123v1) restricted to bases within these bounds and asking for two distinct isomorphism classes implies $\mathsf P\ne\mathsf{PSPACE}$.
+
+**Proof.** Enumerate triples $(r_e,g_e,h_e)$ of polynomially clocked total programs by the binary representations of positive integers $e$, with unary clock degrees, default outputs on timeout and a default triple for invalid descriptions. Use clocks $(m+2)^k$ on input length $m$. Any polynomial-time program on a designated domain admits such an extension. The three successive simulations on inputs of length at most $N$, for $N\ge e$, take at most $(N+2)^{(e+2)^a}$ steps for a fixed integer $a\ge1$. Indeed the degrees are at most $e+2$, and simulating by scanning tapes and description each step has polynomial overhead.
+
+Choose a positive integer $K$ with $1/K<\epsilon$. Define disjoint images by
+
+$$
+P_e(x)=1^e0\,0^{T_{(e+2)^a}}\,1\,1^{|x|}0\,x\,0^{(|x|+1)^K}.
+$$
+
+For fixed $e$ this is a polynomial-time injection. Uniform parsing on input length $N$ uses capped tower evaluation up to $N+1$. Within each image, use length-lexicographic order and mark $v$ if either $h_e(g_e(r_e(v)))\ne r_e(v)$ or some earlier word $u$ in the same image satisfies $r_e(u)=r_e(v)$. Put just the first marked word of each image into $S$ if any exists.
+
+Membership of $v$ only needs the tests up to $v$ because a collision marks its later endpoint. There are at most $2^{O(N^{1/K})}$ candidate pairs, enumerated from strings of length at most $N^{1/K}$. On valid inputs $(e+2)^a\le\ell(N+2)$, so each test costs $(N+2)^{O(1+\ell(N+2))}$ time and space. Since $\ell(N+2)=O(\log(N+2))$, sequential enumeration and workspace reuse give both asserted bounds.
+
+Suppose $r$ reduces $S$ to $B$ and $g,h$ witness a p-equipollence of $B$ with $B'$. Use an index $e$ of their clocked extensions. No word is marked in the corresponding image. A first marked word would be positive, so its reduction image would be in $B$ and pass the round trip. All earlier words are negative, excluding a collision. Thus $rP_e$ injects $U$ into $D\setminus B$ where $D=\{y:h(g(y))=y\}$. The maps $g,h$ are inverse on the polynomial-time sets $D$ and $E=\{y:g(h(y))=y\}$, respectively.
+
+Under the collapse every polynomial-time injection $f$ on $U$ has a range containing a copy of $U$, meaning a p-equipollent subset. For each $n$ use the first $2^n$ outputs in length-lexicographic order on inputs of length $n+2$ after discarding outputs shorter than $n+1$. At most $2^{n+1}-1$ are lost. Assign length-$n$ words to these outputs by rank. The lists are disjoint. Ranking, selection and inversion use polynomial space by recomputation, since the inverse only tries $n$ below the output length. The output lengths in both directions are polynomially bounded, so the length and bit decision queries give polynomial-time routines under the collapse.
+
+Choose such a copy $R\subseteq D\setminus B$ from the injection $rP_e$. Both $R$ and $g(R)$ are polynomial-time sets by testing the inverse followed by the forward map of the respective copies. Keep $g$ on $D\setminus R$ and pair $(U\setminus D)\cup R$ with $(U\setminus E)\cup g(R)$. Both sets are polynomial-time sets containing copies of $U$ and consist entirely of negative words on their respective sides.
+
+To justify this last pairing, any polynomial-time set containing a copy is itself a copy. Pad each input $x$ of the embedding of $U$ to $1^{|x|}0x0^{p(|x|)+1}$ where $p$ is a nondecreasing integer polynomial inverse length bound. The resulting embedding strictly increases length. Embed back by prefixing one bit. Both images have polynomial-time tests by round trips and domain tests. In the graph of these alternating injections, trace predecessors to the start of a ray and pair alternate edges from the start. Strict length decrease bounds the backward steps by the input length. This gives polynomial-time partner maps in both directions, as in the length-increasing Cantor–Bernstein argument of [Berman and Hartmanis](https://doi.org/10.1137/0206023). The resulting extension is a p-isomorphism. $\square$
+
+## Simultaneous space bound for independent finite factors
+
+In [Section 5 of the effective selection proof](Proof.md) for independent finite-factor relations, the same space bound can be imposed as follows. Let $q\ge1$ be the fixed exponent bounding the graph enumeration time by $2^{O(n^q)}$ for input parameter $n$. Impose simultaneous layer budgets $2^{n^{q+1}}$ steps and $(n+2)^{q+2+\ell(n+2)}$ work symbols on the tentative computation. Discard the tentative decision on either overflow. Count steps with $n^{q+1}+1$ bits. Keep only the task counter, reservations and identifiers of selected components, never an explicit component.
+
+For any fixed task with fixed prior history, the entire search uses polynomial space. Generate each arm one configuration at a time. Verify a proposed interior vertex by re-enumerating runs and comparing, and use only syntactic identifiers for replies in later layers. The number of nested enumeration loops is fixed. Polynomial program clocks, padding and unary tails use polynomial space with task-dependent degree. The increasing space exponent eventually dominates this degree. Thus a persistent first unfinished task is still ruled out by infinitely many failure lengths under separation. Records through layer $n$ require at most $n$ times the last space budget up to polynomial overhead, by retaining at most one bounded record per successful layer. The same polynomial padding $n^L$ with $L\epsilon>q+1$ yields the simultaneous bounds above on final word length $N$.
