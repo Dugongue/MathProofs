@@ -17605,3 +17605,15 @@ ProofAtlas version 36 status 12. These are partial results. The strict simulatio
 <!-- rank-seed-27:start -->
 - [One graph carrying the fractional Haemers function](RankSeed/Algebra.md), [equivalence with a fixed normalized rank body](RankSeed/Degrees.md), [universal demand derivatives](RankSeed/Directions.md), [noncomputable limiting rank data in optimal matrices](RankSeed/Faces.md), [a universal spectral point near the rational field bound](RankSeed/Spectrum.md), and a [shared algebraic appendix](RankSeed/Compiler.md). Informal proofs. Noncomputability of the ordinary fractional Haemers bound of one finite graph remains unresolved.
 <!-- rank-seed-27:end -->
+
+
+<!-- atlas-comparisons-443-20261227:start -->
+### Exponent five, weak ordinarity, planar difference sets and matroid ideals
+
+ProofAtlas 443 through 440, version 36 status 12. These are partial results. The four full questions remain unresolved here.
+
+* [443. Burnside groups](AtlasComparisons/Burnside.md) bounds diagonal subgroups from a local class assumption and the whole group under two class assumptions.
+* [442. Weak ordinarity](AtlasComparisons/Ordinary.md) transfers Frobenius defect bounds from separate degenerations and treats families of multiquadratic covers.
+* [441. Planar difference sets](AtlasComparisons/Planar.md) restricts rank-two multiplier actions in square order.
+* [440. Matroid ideals](AtlasComparisons/PavingLift.md) constructs pure order ideals across suitable flats with paving contractions that admit a representable lift.
+<!-- atlas-comparisons-443-20261227:end -->
