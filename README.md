@@ -17565,3 +17565,15 @@ Proof arguments for ProofAtlas 457 through 454, version 36 status 12. All four g
 <!-- eleventh-subrank-and-finite-powers:start -->
 [The eleventh asymptotic subrank and finite tensor powers](EleventhSubrankAndFinitePowers/README.md) determines the eleventh asymptotic slice rank of three-tensors over every field and the eleventh asymptotic subrank in characteristic zero, and gives finite-power results on delayed extraction, matrix spaces and support-preserving isometries. Written proofs with four checks.
 <!-- eleventh-subrank-and-finite-powers:end -->
+
+
+<!-- atlas-shifts-20261227:start -->
+### Similarity, random arrivals, Ramsey cuts and Oldroyd flows
+
+ProofAtlas 453 through 450, version 36 status 12. These four research notes give partial results. All four general questions remain unresolved here.
+
+* [453. Similarity](AtlasShifts/InternalSlopes.md) derives simultaneous interpolation of analytic phases over a common set of bases from hypothetical universality.
+* [452. Random arrivals](AtlasShifts/Arrival.md) proves finite support at a minimum for a hidden-subset family of matching bounds.
+* [451. Ramsey numbers](AtlasShifts/RamseyFive.md) rules out full nonzero label sets on both sides of a balanced binary rank-three cut.
+* [450. Oldroyd flows](AtlasShifts/Oldroyd.md) gives a signed trajectory criterion and global regularity for a rotational class in the corotational case.
+<!-- atlas-shifts-20261227:end -->
