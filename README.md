@@ -17700,3 +17700,8 @@ Four partial results for review. We passed over 426 and 423 on the strength of f
 <!-- tensor-powers-local-roots-and-determinant-constraints:start -->
 - [Tensor powers, local roots and determinant constraints](TensorPowersLocalRootsAndDeterminantConstraints/) — Persistence of full arithmetic fibers, failure of local-global tensor roots, integral factorization, a one-query root test and linear degree bounds for composable lifts. Research notes for review.
 <!-- tensor-powers-local-roots-and-determinant-constraints:end -->
+
+
+<!-- regular-product-factors:start -->
+[Regular pencil products and catalyst budgets](RegularProductFactors/README.md). Four proof notes and an audit on factorization with arbitrary Jordan blocks, exact localization costs by slot, and a gap between ordinary and border subrank on four-party cycles.
+<!-- regular-product-factors:end -->

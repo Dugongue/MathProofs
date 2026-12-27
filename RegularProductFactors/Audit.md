@@ -1,0 +1,26 @@
+# Further audit and literature comparison
+
+This internal review concerns the six original notes in *Tensor separation laws*, revision 6f7b9d109b01b83c0d849b58662112ddc8c56430, the extensions in *Stable tensor comparisons*, revision 0c7687a33fa2e795ef1cd32b64da518f4311476f, and the corrected *Tensor product rigidity* notes at 040ab120592f1fff95e4796c08921491b5fb4877. The arguments are informal and the literature search is selective. No priority claim is made.
+
+## Original six
+
+* **Catalysts.** The full diagonal pair image and the opposite multiplication on the paired algebra are used before extracting the block relation. Cancellation uses all finite tests. The separate stabilizer calculation is needed for the strict orbit-boundary conclusion. Compare [multipartite stochastic catalysis](https://arxiv.org/abs/1003.3059) and [reported failure of cancellation for stabilizer states](https://hexagonmath.org/2612.01744v1).
+* **Wires.** The Frobenius expansion uses independent powers below the extension degree. The triangular capacity bound requires opposite triangular conventions on each pair. The balanced-limit argument separates the Latin components before averaging. Equal contraction ranks over the binary field and equal complex cut spectra are different claims.
+* **Companions.** The prime congruences give local solutions of the norm conics, including the ramified places. Extending lattices to the maximal order in a tensor power avoids assuming maximality of the product order. Rational padding recovers a selected class in isolation.
+* **Determinants.** The halving argument enlarges the realizing subgroup without charging extra generators. The norm-one ideal argument applies without padding. The correction by a rational unit uses padding. Compare [O'Dorney's ideal parametrizations](https://arxiv.org/abs/1508.02777).
+* **Cuts.** The entropy mixture uses the minimum over cuts separately for each word. The fractional projection of triples preserves split cost and the estimate for residual components is a union bound by the expected cover cost. [Higher-order quantum functionals](https://arxiv.org/abs/2604.18283) provide related direct-sum comparisons.
+* **Trees.** A smallest edge can be isolated by a cut. This permits ordinary restrictions and a matching [partition-rank upper bound](https://arxiv.org/abs/1701.04475). The minimal-face estimate uses a tube of bounded thickness, hence no lattice orientation condition.
+
+## Downstream checks
+
+The ordinary equality for the earlier cyclic examples remains withdrawn. [Kopparty, Moshkovitz and Zuiddam, Theorem 6.1 and Remark 6.2](https://sites.math.rutgers.edu/~sk1233/GR-tensor.pdf) distinguish border equality from an ordinary upper bound. The corrected rectangular stacking estimate uses [Vengrovski's recovery-time lemma](https://hexagonmath.org/pdf/2612.04515v1). For the finite hypergraph estimate, if deleting full-party wires leaves a disconnected graph, take a size-one restriction on the remainder and tensor back the full-party diagonals. The cone rounding argument charges only a fixed set of ray constants. None of this transfers the border lower bound to ordinary subrank.
+
+The weighted tests lose torsion in general. The exact rectangle method removes that ambiguity for the particular Hadamard family. In the pencil arguments the intrinsic socle spaces replace the full diagonal pair image. A projective tuple test must record its order and all decorations jointly. The later arithmetic proofs distinguish the generator bound for auxiliary tensors from total support dimension. The punctured-curve comparison counts removed points, not rational primes. The external analytic interpretation of an earlier rank statement is unnecessary here.
+
+## What the present proofs add
+
+1. [All regular pencils](AllRegular.md) uses a directed test to see two-point nilpotent data, isolated directions in a graded center for one-point nilpotents, and a separate subset-product argument for semisimple pairs. It extends the earlier product argument, which required at least three spectral points per factor. [Individual elementary-divisor classification](https://arxiv.org/abs/0911.1803) is an input. The result concerns factorizations into regular pencils under equivalence, with the explicit identity multiplicity ambiguity.
+2. [Slot costs](SlotCosts.md) removes the small-generator hypothesis when support dimensions on individual slots are prescribed, using a nonvanishing character sum after projection to the primary group. [Lemmermeyer's strongly ambiguous class formula](https://arxiv.org/abs/1309.1071) supplies the fixed classes. [Elliptic slots](EllipticSlots.md) instead uses translation invariance of a finite distribution. The elliptic setting is classical, see [Clark](https://arxiv.org/abs/0805.1082).
+3. [Cycle bound](CycleBound.md) uses two independent measurement bases and rectangle recovery with at least one untouched party. Its four-party consequence combines the resulting ordinary estimate with the published preprint bound for border subrank in [Chang, Gesmundo and Zuiddam](https://arxiv.org/abs/2604.19872). The argument cannot be applied to a triangle by omitting the untouched party.
+
+No additional failure requiring withdrawal was found in the reviewed versions. Independent external review is still needed.
