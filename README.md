@@ -17141,3 +17141,10 @@ A global entropy formula from the two best responses, with finite-dimensional ap
 <!-- infinite-scalar-games:start -->
 **[Infinite-dimensional scalar Grothendieck games](InfiniteScalarGames/README.md)** — Stability of higher coefficients, a sharp cubic game through three fifths, small-ball bounds and a necessary endpoint condition for spherical games.
 <!-- infinite-scalar-games:end -->
+
+
+<!-- witsenhausen-moments:start -->
+### [Moment recovery and scaling curvature at the Witsenhausen benchmark](WitsenhausenMoments/README.md)
+
+Nested series select an optimal moment triple. Strict dilation curvature holds at every optimum, while finitely many stationarity tests still allow an open set of near-optimal triples.
+<!-- witsenhausen-moments:end -->
