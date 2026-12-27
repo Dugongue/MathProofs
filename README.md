@@ -17830,3 +17830,8 @@ Four partial results for review. We passed over 426 and 423 on the strength of f
 <!-- periodic-catalyst-cross31:start -->
 - [Exact catalyst ranks and matching without a width cutoff](Cross31/Tensor.md), [universal escape profiles with periodic motion](Cross31/Dynamics.md), [full second-order arithmetic in tensor conversions and equidistance](Cross31/Graph.md), [quadratic flows with rectifiable entire orbits](Cross31/Length.md) and [undecidable integral points on plane quartics smooth at infinity](Cross31/Towers.md). Five informal manuscripts and six earlier supporting texts. The quartic construction uses a computable infinite algebraic field. The equidistance interpretation uses stable equilibria on a designated arc.
 <!-- periodic-catalyst-cross31:end -->
+
+
+<!-- tensor-isomorphism-modular-counting-audit:start -->
+- [Modular counting for tensor isomorphism and matrix cosets](TensorIsomorphismModularCountingAudit/) — Proof audit, literature assessment, matrix cosets given by membership tests, and a uniform count coprime to any prescribed binary modulus on positive tensor instances.
+<!-- tensor-isomorphism-modular-counting-audit:end -->
