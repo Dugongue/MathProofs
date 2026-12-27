@@ -17158,3 +17158,8 @@ Nested series select an optimal moment triple. Strict dilation curvature holds a
 <!-- scalar-optimizer-conditions:start -->
 **[Necessary conditions for the scalar Grothendieck optimum](ScalarOptimizerConditions/README.md)** — A sphere obstruction, noise sensitivity, alternating averages, fixed vector dimension and an exact cubic game through five eighths.
 <!-- scalar-optimizer-conditions:end -->
+
+
+<!-- complete-mapping-genera:start -->
+- [Complete mappings and local-global genera](CompleteMappingGenera/) — Sharp multiquadratic genus growth for smooth forms, exact simultaneous splitting degrees, tensor ranks, profinite lattices and motivic classes. Research notes for review, including a proposed smooth six-manifold transfer.
+<!-- complete-mapping-genera:end -->
