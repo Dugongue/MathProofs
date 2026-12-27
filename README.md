@@ -17507,3 +17507,15 @@ Research notes for ProofAtlas 475 through 472, version 36 status 12. No general 
 * [473. Spherical packing](AtlasConstraints/Tammes.md) gives a finite algebraic selection formula for the optimal angle and a realizing configuration for each N, with joint degree bounds. It does not classify the optimal geometries.
 * [472. Triangle covers](AtlasConstraints/Tuza.md) proves the factor of two under packing and overlap conditions in graphs without four-cliques.
 <!-- atlas-constraints-20261227:end -->
+
+
+<!-- atlas-marginals-20261227:start -->
+### Spectral sets, source algebras, Danzer sets and fair division
+
+Research notes for ProofAtlas 471 through 468, version 36 status 12. No general closure is claimed.
+
+* [471. Fuglede on the line](AtlasMarginals/Fuglede.md) derives a common complement from the parity of a spectral marginal and treats periodic rational witnesses.
+* [470. Puig finiteness](AtlasMarginals/Puig.md) reduces the problem to uniform first cohomology bounds on maximal elementary abelian subgroups using the integral Donovan preprint.
+* [469. Danzer sets](AtlasMarginals/Danzer.md) derives correlation constraints on a minimizing stationary law.
+* [468. Approximate EFX](AtlasMarginals/Efx.md) gives sufficient conditions for completion above the known general guarantee, including a simultaneous test for multiple returns.
+<!-- atlas-marginals-20261227:end -->
