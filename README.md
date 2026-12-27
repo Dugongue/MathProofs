@@ -17129,3 +17129,10 @@ Sharp denominator and coefficient thresholds for the refined comparison interval
 <!-- scalar-grothendieck:start -->
 **[Scalar optimization for the real Grothendieck constant](ScalarGrothendieck/README.md)** — Nonattainment by finite matrices, a uniform gap for bounded degree, an exact cubic game and a restriction on sharp Gaussian laws.
 <!-- scalar-grothendieck:end -->
+
+
+<!-- witsenhausen-entropy-integral:start -->
+### [An exact integral for the Witsenhausen benchmark](WitsenhausenIntegral/README.md)
+
+A global entropy formula from the two best responses, with finite-dimensional approximations and an explicit truncation bound.
+<!-- witsenhausen-entropy-integral:end -->
