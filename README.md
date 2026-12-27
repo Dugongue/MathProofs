@@ -17725,3 +17725,8 @@ Four partial results for review. We passed over 426 and 423 on the strength of f
 <!-- determinant-recovery-inside-large-tensor-flags:start -->
 - [Determinant recovery inside large tensor flags](DeterminantRecoveryInsideLargeTensorFlags/) — Three-sided slice rank, recursive simple factors, Frobenius flags and a one-residue-field reduction with an invertible radical contraction. Research notes for review.
 <!-- determinant-recovery-inside-large-tensor-flags:end -->
+
+
+<!-- large-simple-factors-and-tensor-transport:start -->
+- [Large simple factors and tensor transport](LargeSimpleFactorsAndTensorTransport/) — Absolute simplicity in every pair, split dimensions, determinantal equations and semisimple lifting over the ternary field. Research notes for review.
+<!-- large-simple-factors-and-tensor-transport:end -->
