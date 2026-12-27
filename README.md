@@ -17404,3 +17404,8 @@ Four informal partial results on ProofAtlas ranks 496 through 493, version 36 st
 <!-- singular-set-convergence:start -->
 [Boundary convergence](BoundaryConvergence/Ransford.md) gives an affirmative proof for Ransford’s Problem 5.72, including pointwise bounds on the singular set.
 <!-- singular-set-convergence:end -->
+
+
+<!-- main-spectrum-saving:start -->
+[Switching](MainEigenvalues/Switching.md) bounds the total missed multiplicity by O(d^(6/7)) for d distinct eigenvalues and O(d^(3/5)) on forests. The zero-error conjecture remains open.
+<!-- main-spectrum-saving:end -->
