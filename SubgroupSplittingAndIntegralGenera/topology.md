@@ -1,0 +1,132 @@
+# Prescribed integral profinite fibres in dimension four and nilpotency class two
+
+## Theorem
+
+Let $A=\bigoplus_i\mathbb Z/n_i$ be a finite abelian group, $n_i>1$, with exponent $n$. Choose $n_i\mid N_i\mid n$. For $a=(a_i)$ set $d_i=\operatorname{ord}(a_i)$ and define
+$$
+v_p(m(a))=\max\bigl(\{0\}\cup\{v_p(N_i/n_i)+v_p(d_i):p\mid d_i\}\bigr).
+$$
+
+There are two simultaneous realizations over the integers.
+
+1. There exist simply connected finite four-complexes $X_a$, one per $a\in A$, built from a wedge of two-spheres by attaching four-cells. They have equivalent homotopy $p$-completions at every prime. **Among all simply connected finite CW complexes with these completions, the list is exhaustive up to integral homotopy equivalence and has no repetitions even up to rational homotopy equivalence.** Their integral cohomology is torsion-free and generated in degree two. Between distinct members every map is singular on both second and fourth rational cohomology.
+2. There exist torsion-free finitely generated groups $\Pi_a$ of nilpotency class two with isomorphic profinite completions. **Among all finitely generated residually finite groups with this completion, the list is exhaustive up to isomorphism and has no repetitions even up to abstract commensurability.** Their centers equal their commutator groups.
+
+Over any extension of $\mathbb Q$ the two lists give the same equivalence relation on $A$, using cohomology algebras in the first case and scalar extension of the rational commutator pairings in the second. For $a,b$ the least number field degree yielding equivalence is $m(a-b)$, also the gcd of all such degrees. The least degree simultaneously identifying the whole list is $n$. Thus one may realize the order function by choosing $N_i=n_i$, or arrange an order-$p$ difference requiring degree $p^e$ in $\mathbb Z/p\oplus\mathbb Z/p^e$ by taking $N_1=p^e$. This is a statement about coefficient extension, not a finite covering degree.
+
+The labels are obtained from an abelian Galois cohomology kernel, with the zero object fixed. No natural addition on arbitrary homotopy types or abstract groups is required. For the trivial group take the empty list of cyclic factors and use auxiliary exponent two in the construction, with simultaneous least degree one.
+
+The idea is to embed an arithmetic complete intersection by a sufficiently divisible linear system. This splits the scalar ambiguity in its linear stabilizer. An invariant local lattice then eliminates all extra integral classes. The same embedding makes the adjoint algebra of an alternating pairing recover the original symmetric pairing, even for integral companions.
+
+## 1. Arithmetic input
+
+We recall the needed construction from *Prescribing the full local–global genus of a curve and the least point degrees of its twists* and *One obstruction group across the three canonical regimes*, including a proof for the finite places alone.
+
+Put $R=\mathbb Z/n$, $\Delta=R^\times$, $G=R^3\oplus\bigoplus_i\mathbb Z/N_i$ and $\Gamma=G\rtimes\Delta$ with scalar action. Write $g=(g_1,g_2,g_3,y_1,\ldots,y_k)$. Realize $\Gamma$ by adjoining $\mu_n$ and independent radicals, one for each coordinate of the indicated order, of distinct primes. Take the primes successively congruent to one modulo $n^3$ and every earlier prime, and split completely in the previously constructed fields including $\mathbb Q(\mu_n)$, by Chebotarev. Over the cyclotomic field, valuations give independence of the prime classes modulo $n$th powers. Taking full $n$th roots first and then passing to the indicated orders gives the asserted group by Kummer theory, with a section fixing the positive radicals. At each chosen prime all other radicals and roots of unity split by construction and Hensel lifting, so decomposition is cyclic. At primes dividing $n$ all radicals admit local choices in the ground field by Hensel at one, since the valuations of prime minus one exceed twice the corresponding valuations of $n$. The decomposition groups there and at infinity are conjugate into $\Delta$. Elsewhere decomposition is cyclic.
+
+Use the disjoint union $S$ of the orbits $G/H$, with affine action $(g,u)x=g+ux$, for the three hyperplanes $H_j=\ker(g_j)$ and for
+$$
+L_i=\left\langle(n/n_i,n/n_i,n/n_i,(N_i/n_i)e_i)\right\rangle
+$$
+with $e_i$ in the tail. Repeat the first hyperplane if necessary so $s=|S|\ge 7$. Put $M=\mu_n^S/\mu_n$ with diagonal denominator. In additive notation the action on functions is $(g,u)f(x)=u f(u^{-1}(x-g))$.
+
+The kernel of restriction of $H^1(\mathbb Q,M)$ to all finite places is $A$. Its representatives lift to function-valued cocycles constant on each orbit, zero on the hyperplane orbits and $\tilde a_i g_1$ on the $L_i$ orbit, for integer lifts of the entries. The scalar semidirect law gives the cocycle identity.
+
+To see local vanishing, the cocycles are zero on $\Delta$. For a generator $(g,u)$, on the orbit of $H$ every constant in the ideal generated by $u-1$ and $\ell(g)$ for linear forms $\ell:G\to R$ annihilating $H$ is a coboundary value. Use constant functions and $-\ell(x)$. The specified constants agree modulo pairwise sums of these ideals. For $H_j,L_i$ the sum contains $g_j$ and $g_1-g_j$. For $L_i,L_h$ with $h\ne i$ it contains $g_1-(n/N_i)y_i$ and $(n/N_i)y_i$. By the generalized Chinese remainder theorem one common diagonal shift makes every constant a coboundary.
+
+Conversely any locally trivial class factors through $\Gamma$ since on the absolute Galois group of the splitting field it is a homomorphism vanishing by Chebotarev. It is trivial on every cyclic subgroup by the same theorem. Restrict to $G$. The connecting class in $H^2(G,R)$ for $R\to R^S\to M$ vanishes on every $H_j$ by the retraction evaluating at its fixed zero coset. Hence it vanishes on $G$. Indeed the central extension splits on each hyperplane, every two standard generators share such a hyperplane, and their commutators are independent of lifts. Choosing commuting lifts of the respective orders gives a section.
+
+Shapiro's lemma now identifies the possible restrictions with lists of characters on the stabilizers modulo one common character of $G$. On any overlap they agree by cyclic triviality, evaluating on the two fixed zero cosets. The hyperplane characters therefore glue by their values on generators. Subtract the resulting unique common character. Each $L_i$ allows at most $n_i$ choices and the displayed cocycles realize them all.
+
+There are no further classes from $\Delta$. By inflation–restriction the ambiguity comes from $H^1(\Delta,M^G)$. Here $M^G$ consists of orbit constants modulo diagonal constants, since the changes of an invariant lift define a character zero on all stabilizers and hence zero. The inclusion splits over $\Delta$ by evaluation at zero cosets. A locally trivial inflated class thus has components in $H^1(\Delta,\mu_n)$ trivial on every cyclic subgroup and on cyclotomic decomposition groups at primes dividing $n$. Inflated to $\mathbb Q$, they are power classes locally trivial at every finite place and at infinity too, since complex conjugation generates a cyclic subgroup. Prime valuations and real sign give triviality, and inflation for these coefficients is injective. This proves the kernel assertion and additivity of the labels.
+
+For a number field $T$ let $J$ be the intersection of $G$ with the image of its absolute Galois group in $\Gamma$. Then $[G:J]$ divides $[T : \mathbb Q]$. If the class vanishes over $T$, a single character on $J$ agrees with all the prescribed constants on the intersections with their stabilizers, by evaluating a lifted coboundary at fixed cosets. For $t=v_p([G:J])$ the group $p^t G_p$ in the primary part lies in $J$ and this character vanishes there by the hyperplanes. In $L_i$ the intersection with $p^tG_p$ consists of multiples of the primary generator by coefficients divisible by $p^{\max(0,t-v_p(N_i/n_i))}$, since the tail coordinate imposes the strongest condition. For $p\mid d_i$ vanishing forces $t\ge v_p(N_i/n_i)+v_p(d_i)$. Thus $m(a)$ divides every splitting degree.
+
+For the converse put $m=m(a)$ and $m_i=\prod_{p\mid d_i}p^{v_p(N_i/n_i)+v_p(d_i)}$. Map $G$ onto $\mathbb Z/m$ by sending each tail generator to $m/m_i$ and the first three to zero. This works since $m_i\mid N_i$ and their lcm is $m$. The generator of $L_i$ maps to an element of order $d_i$. Thus for the kernel $J$ the prescribed character on $J$ vanishes on $J\cap L_i$. Extend it by zero on $L_i$, then to a linear form on $G$ using divisibility of $\mathbb Q/\mathbb Z$ and its $n$-torsion. The negative of that form on the orbit gives the required coboundary on $J\rtimes\Delta$. Its fixed field has degree $m$. The first-coordinate kernel similarly splits every class over one field of degree $n$, minimal by the lcm of the class orders.
+
+## 2. A rigid space of quadrics
+
+Realize $S$ as distinct finite points $b_i$ on the projective line with the given Galois action and trivial geometric projective stabilizer. Indeed the product of orbit fields has, after splitting, independent coordinates, and its rational points are Zariski dense. The generic set has trivial stabilizer since preserving all ordered cross ratios preserves every four-subset by independence of the variables, hence every label. In the coordinate space with permutation descent take
+$$
+Y : \qquad \sum_i z_i^n=\sum_i b_i z_i^n=0.
+$$
+The coordinate power map is finite surjective, and every point on $Y$ has at least three nonzero coordinates. The Jacobian has rank two. This is a smooth geometrically integral complete intersection with geometric Picard group generated by $\mathcal O(1)$, by connectedness and Grothendieck–Lefschetz. Every geometric automorphism is projective linear by completeness of the hyperplane series. It preserves the pencil of degree-$n$ equations, whose singular members have the coordinate vertices as their unique singular points and parameter set projectively equivalent to the given branch set. Thus it acts trivially on the pencil projectively and fixes the vertices individually. The full automorphism group is precisely $M$ by diagonal scaling.
+
+Embed $Y$ by the complete system $\mathcal O(2n)$ in $\mathbb P(V)$, so $V^*=H^0(Y,\mathcal O(2n))$. The homogeneous ideal in this embedding is generated by its quadrics $Q\subset\operatorname{Sym}^2 V^*$. Indeed the $2n$-Veronese ring of the polynomial ring is presented by quadratic exchanges of variables between monomials of degree $2n$. Any two groupings of a fixed monomial are connected by such exchanges. The ideal of the two original equations in this Veronese ring is generated by its degree-one component, by splitting each multiplier into monomials of degree $n$ times monomials of degree divisible by $2n$. The complete intersection resolution gives surjectivity of restriction of sections in the indicated degrees. Quotienting by the linear relations proves the claim.
+
+The linear stabilizer of $Q$ on $V$ is precisely $\mathbb G_m\times M$. Projectively this follows from recovery of $Y$, its nondegenerate embedding and the action of its full automorphism group. More explicitly a projectivity fixing $Y$ pointwise must be scalar because the irreducible spanning cone cannot lie in a union of proper eigenspaces. The diagonal action on degree $2n$ kills the common $\mu_n$, giving a Galois-compatible linear section, which proves the product formula.
+
+Write $\mu : \operatorname{Sym}^2 V\to Q^*$ for evaluation, viewing quadrics as symmetric bilinear forms by polarization. It is onto and has zero radical, since a common radical vector would be a singular point of the intersection cut out by the quadrics. For every field of characteristic zero extending $\mathbb Q$ its adjoint pairs satisfy
+$$
+\mu(Tx,y)=\mu(x,Sy)\ \text{for all }x,y
+\quad\Longrightarrow\quad T=S=cI .
+$$
+Indeed transposing shows $T-S$ skew-adjoint for every quadric. It lies in the infinitesimal stabilizer, which consists of scalars by smoothness of algebraic groups in characteristic zero and the stabilizer calculation. A skew-adjoint scalar is zero.
+
+For the remaining self-adjoint operator, $T^*$ preserves the image in $V^*$ of each quadric as a linear map. Work over an algebraic closure. For each nonzero section $u$ of $\mathcal O(n)$ choose sections $v,w$ with $v/u,w/u$ algebraically independent. Such a pair exists since the ratios generate the function field by very ampleness. The quadric
+$$
+(u^2)(v^2)-(uv)^2
+$$
+in the linear coordinates on $V$ belongs to $Q$, with image the span of $u^2,uv,v^2$. Replacing $v$ by $w$ yields an image meeting it in exactly the line $u^2$. Thus every such square is an eigenvector. The squares form an irreducible family spanning $V^*$ by polarization and multiplication of sections, so $T^*$ is scalar.
+
+The rational genus of $\mu$ under independent source and target basis changes, imposing all finite places, is exactly $A$. The target map is forced by surjectivity, so the stabilizer is as above. A locally equivalent rational pairing is geometrically equivalent by the matrix equations and the Nullstellensatz. Descent classifies rational forms via the stabilizer because general linear groups have trivial first cohomology by Hilbert 90. The scalar factor contributes nothing, leaving exactly Section 1. The same argument over extensions identifies the isomorphism criterion with vanishing of the difference of the two classes. Each twist still has the same stabilizer over the ground field since conjugation in the stabilizer is trivial.
+
+## 3. Exactly one integral class over each rational label
+
+Choose a full lattice $L$ in $V$ whose completion $L_p$ is stable under the finite group $M(\mathbb Q_p)$ for every prime. Indeed start with any lattice. Almost everywhere the finitely many geometric matrices and their inverses are integral at all places of a splitting field. At the remaining primes sum the translates of the lattice under the local finite group. Glue these choices by intersection with the rational space. Such gluing follows by sandwiching between a common integer multiple of the initial lattice and its reciprocal multiple, then applying the Chinese remainder theorem. Put $W=\mu(\operatorname{Sym}^2 L)$.
+
+In each rational companion transport $L_p$ by local isomorphisms and glue. These transports can be taken integral almost everywhere relative to any preliminary lattices. The local isomorphisms projectively belong to a finite geometric set, so choose one matrix representative over a finite splitting field for each projectivity. Outside finitely many primes all these matrices are integral with unit determinant. For a locally rational projectivity divide by a unit entry to get a rational local matrix with the same property. The target lattice is obtained by taking the image as before.
+
+Conversely, any integral bilinear pairing locally isomorphic at all primes has one of these rational labels. Identify the rational pairings. Then the lattices on the source differ locally by a scalar times a local element of $M$, hence only by homothety by construction and commutativity of the stabilizer. The finitely supported list of scalar valuations comes from a rational number. This identifies the lattices globally, and on the target surjectivity forces exactly their images. This argument applies also in twisting since the transported finite subgroup is the same canonical section by commutativity. Hence the integral genus has exactly one isomorphism class over each label.
+
+## 4. Spaces and their completions
+
+For free lattices $L,W$ use the pairing as multiplication from degree two into degree four, with cohomology $\mathbb Z,L,W$ in degrees $0,2,4$ and zero otherwise. This is realized by a wedge $B$ of $\operatorname{rank}L$ two-spheres with one four-cell per basis vector of $W^*$. Indeed $B$ is the two-skeleton of $K=K(L^*,2)$ in the product projective-space model. Relative Hurewicz gives natural identifications
+$$
+\pi_3 B=\pi_4(K,B)=H_4(K,B)=H_4(K)=(\operatorname{Sym}^2 L)^* .
+$$
+Attach by the dual pairing $\mu^*:W^*\to(\operatorname{Sym}^2 L)^*$. Extension of the map to $K$ gives the asserted cup products by the same relative calculation. This integral dual convention uses no division by two.
+
+Conversely every simply connected finite complex with those free homology groups admits this cell model. Map $B$ to it inducing an isomorphism on second homology. The mapping cylinder pair is three-connected by relative Hurewicz, and relative fourth homotopy identifies with fourth homology. Representatives of a basis give the cells and a homology equivalence, hence a homotopy equivalence. Isomorphism of integral rings gives homotopy equivalence by naturality of the attaching description. Explicitly realize the degree-two change on wedges and the dual degree-four matrix by sums of target relative cell classes. Their boundaries agree with the transformed attaching vectors, permitting extension. Rational isomorphisms similarly give rational equivalences by clearing denominators with a scalar on degree two and its square on degree four.
+
+A $\mathbb Z_p$-ring isomorphism likewise gives equivalence on homotopy $p$-completions. Map the source wedge into the completed target by the dual map on second homotopy. All attaching vectors die there. Indeed third homotopy of the target is the cokernel of its attaching map by relative Hurewicz, and completion tensors these homotopy groups with $\mathbb Z_p$ by the simply connected finite-type completion theorem. The wedge action on third homotopy is the integral quadratic formula above extended to $p$-adic coefficients. For detail, the generating Hopf composites and Whitehead products satisfy the Hopf sum formula with cross term the Whitehead product. Products are bilinear and continuous for the $p$-adic topology by additivity, and Hopf composition on multiples by an integer $m$ scales by $m^2$ by the Hopf invariant. Thus changing a second homotopy vector by a multiple of $p^a$ changes its Hopf composite by a multiple of $p^a$. Approximation by integral matrices proves the claim including $p=2$. The ring compatibility now kills the attaching vectors in the completed cokernel. Extend over the cells. The map is an isomorphism on mod-$p$ cohomology because it is so in degree two and products span degree four. Completing gives an equivalence by the mod-$p$ completion theorem.
+
+Conversely the completions determine all finite prime-power cohomology rings and hence the $\mathbb Z_p$ rings by inverse limit. For any simply connected finite competitor the ranks and torsion of integral homology are therefore forced, by finite generation and universal coefficients. The cell description and Section 3 finish the integral classification. Distinct labels have different rational cohomology rings. A full-rank pullback in degree two would force one in degree four by generation. A full-rank pullback in degree four would force injectivity in degree two by zero radical. Either would identify the rational rings, proving the singularity assertion.
+
+## 5. Alternating transfer over the integers
+
+Use the alternating map on $L\oplus L$ with values in $W$ given by
+$$
+\beta((x,y),(u,v))=\mu(x,v)-\mu(y,u).
+$$
+Its radical vanishes and its values span $W$. Define its adjoint ring by operators $T$ with $\beta(Tz,w)=\beta(z,T^\dagger w)$ for some operator $T^\dagger$. This adjoint is unique and defines an involution. The paired equations are linear, so the description commutes with flat extension. Over characteristic zero, testing on the two input summands separately shows that each block of $T$ has a partner for the symmetric pairing (up to sign), hence is scalar by Section 2. All scalar blocks work. Thus the ring is the two-by-two matrix algebra with symplectic involution
+$$
+\begin{pmatrix}a&b\\c&d\end{pmatrix}^\dagger
+=\begin{pmatrix}d&-b\\-c&a\end{pmatrix}.
+$$
+Integrally it is exactly $M_2(\mathbb Z)$ by preservation of the two identical lattices.
+
+Let a competing integral alternating map be isomorphic at each prime. Its rational adjoint algebra is central simple of degree two, as seen by base change to one completion. It splits at every finite prime, hence at infinity too by Brauer reciprocity, and globally by Brauer–Hasse–Noether. The integral adjoint order in $M_2(\mathbb Q)$ is a full matrix ring after conjugation. Indeed take a stable lattice in $\mathbb Q^2$ by applying the order to $\mathbb Z^2$. Its endomorphism order contains the given order, with equality at every prime since $M_2(\mathbb Z_p)$ is maximal. For the latter assertion, matrix units isolate each entry of any larger order on the diagonal, and powers exclude negative valuations. Global equality follows. The involution is $T\mapsto\operatorname{tr}(T)I-T$ since this holds locally and matrix trace is intrinsic.
+
+The two diagonal matrix units split the competing lattice into isotropic summands, identified by the off-diagonal units. With $U$ the first summand the form on it defined by $\beta'(x,e_{21}y)$ is symmetric by the adjoint identity $e_{21}^\dagger=-e_{21}$ and alternation. The whole map now has the displayed alternating form for this symmetric pairing. Changing the matrix units makes no difference to its equivalence class. Indeed any automorphism of a full two-by-two matrix ring over $\mathbb Z$, $\mathbb Z_p$ or a field is inner, by applying the new units to a basis vector of the first rank-one summand to obtain an adapted basis. Conjugation by the resulting invertible scalar-block matrix acts on the alternating map by its unit determinant, absorbed on the target. Consequently the recovered symmetric pairing is locally equivalent to the prescribed one. These constructions are inverse on isomorphism classes, also over fields of characteristic zero.
+
+## 6. Groups and profinite exhaustion
+
+Take the group on $L\oplus L\oplus W$ with multiplication
+$$
+(x,y,z)(u,v,w)=(x+u,y+v,z+w+\mu(x,v)).
+$$
+Bilinearity gives associativity. The commutator is $\beta$, so the center equals the derived group. The central extension by free abelian groups gives finite generation and torsion-freeness.
+
+For any torsion-free finitely generated group of class two, its center and central quotient are free abelian of finite rank. Indeed a central power forces the element central by the commutator law and torsion-freeness, the commutator group is generated by the finitely many basic commutators, and the center modulo that subgroup lies in the abelianization. Choose ordered lifts of a quotient basis and a basis of the center. Every element has unique ordered integer coordinates and collecting products gives a bilinear central correction determined entirely by the commutator pairing. Thus isomorphism of pairings suffices for group isomorphism.
+
+Reduction of these ordered coordinates modulo integers computes the full profinite completion. Every finite quotient of exponent $m$ kills the individual generators to powers divisible by $m$, hence kills the kernel of reduction modulo $m$. The completion is therefore the product of the groups on the completed lattices. At each prime the center remains precisely the completed center, since the injective map given by pairing against a basis stays injective by flatness. Isomorphisms of completed pairings give isomorphisms of pro-$p$ groups by the same ordered basis construction. In detail one chooses lifts of a $\mathbb Z_p$ basis and takes continuous powers in their procyclic subgroups. Collection for integral powers extends by density, and projection to the quotient followed by central correction gives existence and uniqueness of the coordinates. Conversely an isomorphism of completions identifies the unique Sylow pro-$p$ factors and their commutator pairings by continuity.
+
+Any finitely generated residually finite competitor embeds in this completion. It is therefore torsion-free and nilpotent of class at most two, and cannot be abelian by its completion. Its integral pairing is locally equivalent everywhere at finite primes by the preceding paragraph. Sections 3 and 5 now give exhaustion. Passing to finite-index subgroups preserves the rational pairing, since elements commuting with a finite-index subgroup commute with the whole group by taking powers and using torsion-freeness. Thus different labels are pairwise noncommensurable. This completes the proof.
+
+## Background
+
+* J. H. C. Whitehead, *A certain exact sequence*, Annals of Mathematics **52** (1950), 51–110, for quadratic homotopy operations.
+* A. K. Bousfield and D. M. Kan, *Homotopy Limits, Completions and Localizations*, Lecture Notes in Mathematics 304, Chapter VI, for completion of simply connected finite complexes.
+* J. S. Milne, *Class Field Theory*, on reciprocity for the Brauer group.
+* The arguments use ordinary integral cell attachments and bilinear commutators. No assertion about smooth realization or surgery is needed.

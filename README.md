@@ -17208,3 +17208,8 @@ Nested series select an optimal moment triple. Strict dilation curvature holds a
 <!-- cubic-optimizer-obstructions:start -->
 **[Cubic optimization and obstructions for real Grothendieck games](CubicOptimizerObstructions/README.md)** — The transverse cubic optimum, strict endpoint separation and restrictions on real noise mixtures, periodic profiles and rotational games.
 <!-- cubic-optimizer-obstructions:end -->
+
+
+<!-- subgroup-splitting-and-integral-genera:start -->
+- [Subgroup splitting and integral genera](SubgroupSplittingAndIntegralGenera/) — Prescribed simultaneous splitting degrees, point profiles on index-one curves, integral Chow motives of rational varieties and exhaustive profinite fibres for four-complexes and class-two groups. Research proofs for review.
+<!-- subgroup-splitting-and-integral-genera:end -->
