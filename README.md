@@ -17136,3 +17136,8 @@ Sharp denominator and coefficient thresholds for the refined comparison interval
 
 A global entropy formula from the two best responses, with finite-dimensional approximations and an explicit truncation bound.
 <!-- witsenhausen-entropy-integral:end -->
+
+
+<!-- infinite-scalar-games:start -->
+**[Infinite-dimensional scalar Grothendieck games](InfiniteScalarGames/README.md)** — Stability of higher coefficients, a sharp cubic game through three fifths, small-ball bounds and a necessary endpoint condition for spherical games.
+<!-- infinite-scalar-games:end -->
