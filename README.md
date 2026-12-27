@@ -17815,3 +17815,8 @@ Four partial results for review. We passed over 426 and 423 on the strength of f
 <!-- stability-catalysis-cross29:start -->
 - [Existence of a stable equilibrium in homogeneous quadratic fields](Cross29/Existence.md), [exact escape profiles and finite forward length](Cross29/Escape.md), [stability at the origin for homogeneous quartics](Cross29/Quadratic.md), [one universal tensor pencil](Cross29/Catalysis.md), [quartic traces in completely split towers](Cross29/Orders.md) and [a common two-dimensional catalyst](Cross29/Two.md). Six informal proofs with six earlier supporting texts reproduced. The homogeneous quadratic origin problem remains open. The arithmetic tower results use the cited preprint construction.
 <!-- stability-catalysis-cross29:end -->
+
+
+<!-- tensor-isomorphism-parity-and-sylow-subgroups:start -->
+- [Tensor isomorphism, parity and Sylow subgroups](TensorIsomorphismParityAndSylowSubgroups/) — Modular counting with the finite field in the input, exact signed counts under a group promise, and ordinary tensor reductions from visible two-subgroups. Research notes for review.
+<!-- tensor-isomorphism-parity-and-sylow-subgroups:end -->
