@@ -17433,3 +17433,8 @@ Four informal partial results on ProofAtlas version 36 status 12. The unrestrict
 
 For rank 490, [Werby](https://hexagonmath.org/pdf/2612.07651v1) reports gate-count hardness for fixed depths at least five under one-sided randomized reductions. This does not settle deterministic hardness.
 <!-- atlas-traces-20261227:end -->
+
+
+<!-- radial-gap-small-values:start -->
+[Radial small values](RadialGapSeries/SmallValues.md) proves the almost-everywhere zero lower limit in the Gnuschke and Pommerenke question without a doubling assumption.
+<!-- radial-gap-small-values:end -->
