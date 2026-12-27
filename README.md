@@ -17322,3 +17322,8 @@ Five informal notes on ProofAtlas 45. The general conjecture remains open. The A
 * [Polarization degree](IndividualPeriods/Polarized.md) treats quartic twists with odd-degree polarization and good reduction at ramification.
 * [Modular values](IndividualPeriods/Modular.md) translates Chen’s triple-product theorem into individual period coordinates and computes an explicit nonzero twisted modular value.
 <!-- individual-periods-20261227:end -->
+
+
+<!-- packing-boundary:start -->
+[Directed paths in minimum-diameter packings](PackingBoundary/Proof.md) proves that if no unit contact joins an extreme point to a nonextreme point, large minimizers have six disjoint almost equilateral triangles on the hull and long paths with total length excess bounded by the local turn. Erdős 99 remains open.
+<!-- packing-boundary:end -->
