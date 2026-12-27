@@ -17213,3 +17213,8 @@ Nested series select an optimal moment triple. Strict dilation curvature holds a
 <!-- subgroup-splitting-and-integral-genera:start -->
 - [Subgroup splitting and integral genera](SubgroupSplittingAndIntegralGenera/) — Prescribed simultaneous splitting degrees, point profiles on index-one curves, integral Chow motives of rational varieties and exhaustive profinite fibres for four-complexes and class-two groups. Research proofs for review.
 <!-- subgroup-splitting-and-integral-genera:end -->
+
+
+<!-- uniform-gas-first-shell:start -->
+- [Strain and translation tests](UniformGasComparison/MatrixForces.md), [four wave directions](UniformGasComparison/DirectionalStrain.md), [stationary frequency analysis](UniformGasComparison/StationarySpectrum.md), [first shell exclusion](UniformGasComparison/FirstShellExclusion.md), and [negative directions at infinity](UniformGasComparison/InfiniteVariations.md) for Lieb–Oxford limits. Informal proofs. The general comparison remains open.
+<!-- uniform-gas-first-shell:end -->
