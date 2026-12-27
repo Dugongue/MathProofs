@@ -17780,3 +17780,8 @@ Four partial results for review. We passed over 426 and 423 on the strength of f
 <!-- rigid-comparison-and-exact-scalar-ambiguity:start -->
 - [Rigid comparison and exact scalar ambiguity](RigidComparisonAndExactScalarAmbiguity/) — Concise tensor encoding, central quotients, split Lie factors and odd-degree orbit parameters. Research notes for review.
 <!-- rigid-comparison-and-exact-scalar-ambiguity:end -->
+
+
+<!-- flag-quotients-and-orthogonal-tensor-comparison:start -->
+- [Flag quotients and orthogonal tensor comparison](FlagQuotientsAndOrthogonalTensorComparison/) — Orthogonal equivalences, graded comparison sets, order-three quotients and sign tests. Research notes for review.
+<!-- flag-quotients-and-orthogonal-tensor-comparison:end -->
