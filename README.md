@@ -17252,3 +17252,8 @@ Five informal proofs. [Seam recovery](MarkedCohomology/Seams.md) uses the synthe
 
 Five informal proofs. [Joint comparison](JointObstructions/Joint.md) realizes arbitrary patterns of failure for marked point subgroups beyond any specified truncation and gives sharp additive rank bounds. [Euler coefficients](JointObstructions/Cycles.md) bounds the possible support at zero width under synthetic frame hypotheses. [Flags](JointObstructions/Flags.md) treats equivariant integral descent, [transport](JointObstructions/Transport.md) treats finite diagram orbits and uncolored equation graphs, and [binary trees](JointObstructions/Branching.md) separates varying quadratic rings from rings of class number two.
 <!-- joint-obstructions-20261227:end -->
+
+
+<!-- universal-engine-top-twenty-open-questions-ii:start -->
+[Universal Engine: the twenty open questions, second round](UniversalEngineTopTwentyOpenQuestionsII/) — the C(m,2) dot products of m plane vectors cost exactly C(m,2)+m for every m ≥ 5 when −1 is not a square (K_5 breaks |E|+|V|−c(G)); exact subrank of every graph tensor equals the matching number over every field (Q(W^{⊕k}) = k), and border subrank of W ⊕ W is 2 in characteristic 3 too; Item 8 of regular-uniform evasiveness fails only at doubly exceptional primes (Wieferich and O_p ≡ 0 mod p²); norm graphs give cross-removal exponent α_k ≥ 1/3 for k ≥ 6, liminf ≥ 1/2; Turán sensitivity for monotone properties; C_n-EFX at ⌊3n/2⌋+1 goods reduced to one three-agent lemma; the intersection-closed-hull method cannot give d-only compression bounds; rank_Q ≤ 4 decidable on the smooth 3×3×3 stratum given finite Ш. Informal, for review.
+<!-- universal-engine-top-twenty-open-questions-ii:end -->
