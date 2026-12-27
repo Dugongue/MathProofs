@@ -17193,3 +17193,8 @@ Nested series select an optimal moment triple. Strict dilation curvature holds a
 <!-- arithmetic-genera-and-splitting-degrees:start -->
 - [Arithmetic genera and splitting degrees](ArithmeticGeneraAndSplittingDegrees/) — Finite abelian twisting kernels for curves, Jacobians and complete intersections, large genera of abelian varieties and tori, and exact profinite fibre counts for higher-rank lattices. Informal proofs for review.
 <!-- arithmetic-genera-and-splitting-degrees:end -->
+
+
+<!-- uniform-gas-field-equality:start -->
+- [Field energy equality](UniformGasComparison/FieldEquality.md), [reciprocal trace bounds](UniformGasComparison/MatrixLimits.md), [finite energy and deletion costs](UniformGasComparison/TailForces.md), and [low frequencies](UniformGasComparison/LowModes.md) for microscopic Lieb–Oxford limits. Informal proofs. The unrestricted comparison remains open.
+<!-- uniform-gas-field-equality:end -->
