@@ -17750,3 +17750,8 @@ Four partial results for review. We passed over 426 and 423 on the strength of f
 <!-- adaptive-recovery-beyond-small-permutation-orbits:start -->
 - [Adaptive recovery beyond small permutation orbits](AdaptiveRecoveryBeyondSmallPermutationOrbits/) — Cubic syzygies, projected classical groups, positive triangular corrections and a marking obstruction. Research notes for review.
 <!-- adaptive-recovery-beyond-small-permutation-orbits:end -->
+
+
+<!-- determinant-information-from-classical-tensor-comparisons:start -->
+- [Determinant information from classical tensor comparisons](DeterminantInformationFromClassicalTensorComparisons/) — Hyperbolic lifts, spinor classes, coupled factors, Pfaffian ratios and adjoint layers. Research notes for review.
+<!-- determinant-information-from-classical-tensor-comparisons:end -->
