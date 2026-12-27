@@ -17027,3 +17027,8 @@ Four informal proofs cover the [classification and minimum ranks of measure-tree
 <!-- four-constant-tests:start -->
 **[Four constants and the information lost in finite tests](FourConstantTests/README.md)** — Partial results on Grothendieck games, face influences, finite automata and exact counting of walks.
 <!-- four-constant-tests:end -->
+
+
+<!-- positive-succinct-words-exact-thresholds-one-counter:start -->
+[Positive succinct words, exact time-only thresholds, powered permanents and one-counter ceilings](PositiveSuccinctWordsExactThresholdsAndOneCounterCeilings/) — positive succinct word problem for linear semigroups is PSPACE-complete iff the group of letters on positive relations is non-solvable ((U⁶L⁶)⁶ = I for the deflection pair); exact unary-time thresholds PSPACE-hard ⇒ P = PSPACE; perm(x_ij^k) VNP-complete; succinct one-counter ℤ-VASS reachability PSPACE-complete; relative-noise recurrence decidable; lamplighter SWP ⊕P-hard. Informal, for review.
+<!-- positive-succinct-words-exact-thresholds-one-counter:end -->
