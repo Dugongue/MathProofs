@@ -17399,3 +17399,8 @@ Four informal partial results on ProofAtlas ranks 496 through 493, version 36 st
 * [494. Finite word correspondence](AtlasSymmetries/ThreeWords.md) gives a sharp boundary in a three-pair family and a sufficient bounded-delay criterion for general inputs.
 * [493. Sums of square roots](AtlasSymmetries/RadicalSum.md) bounds joint cancellation and real zeros and gives polynomial-time comparison tests under explicit restrictions.
 <!-- atlas-symmetries-20261227:end -->
+
+
+<!-- singular-set-convergence:start -->
+[Boundary convergence](BoundaryConvergence/Ransford.md) gives an affirmative proof for Ransford’s Problem 5.72, including pointwise bounds on the singular set.
+<!-- singular-set-convergence:end -->
