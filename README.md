@@ -17755,3 +17755,8 @@ Four partial results for review. We passed over 426 and 423 on the strength of f
 <!-- determinant-information-from-classical-tensor-comparisons:start -->
 - [Determinant information from classical tensor comparisons](DeterminantInformationFromClassicalTensorComparisons/) — Hyperbolic lifts, spinor classes, coupled factors, Pfaffian ratios and adjoint layers. Research notes for review.
 <!-- determinant-information-from-classical-tensor-comparisons:end -->
+
+
+<!-- moment-algebras-and-symmetric-substitutions:start -->
+- [Moment algebras and symmetric substitutions](MomentAlgebrasAndSymmetricSubstitutions/) — Odd symmetric invertibility, geometric descent, nilpotent lines and determinant recovery. Research notes for review.
+<!-- moment-algebras-and-symmetric-substitutions:end -->
