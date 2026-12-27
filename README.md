@@ -17072,3 +17072,8 @@ Four informal proofs cover the [classification and minimum ranks of measure-tree
 <!-- general-position-product-systems-and-linear-forall-exists:start -->
 [Fixed shape: generic product systems up to k ≤ n+3, cubics in two unknowns, linear ∀∃ sentences](GeneralPositionProductSystemsAndLinearForallExists/) — generic product systems H_n are decidable for k ≤ n+3, which shrinks the open band to n+4..2n (n = 4: only k = 8, partly covered by an explicit criterion); Hilbert's tenth problem over Z is decidable in degree ≤ 3 with two unknowns; ∀∃ sentences over Z that are linear in the existential unknowns are decidable (p-adic compactness, Ax–Kochen–Ershov), so existential degree 2 is the exact threshold; product × binary-form systems are decided except in the Pell case, which is reduced to norm equations with moving congruences; the one-existential threshold is credited to Tung. Informal, for review.
 <!-- general-position-product-systems-and-linear-forall-exists:end -->
+
+
+<!-- uniform-gas-optimizers:start -->
+- [Periodic Lieb–Oxford optimizers](UniformGasComparison/PeriodicOptimizers.md), [connected support and insertion](UniformGasComparison/ConnectedSupport.md), [a scale-invariant gradient estimate](UniformGasComparison/GradientComparison.md), and [bounds from folded densities](UniformGasComparison/FoldedDensities.md). Informal proofs. The unrestricted comparison with the uniform gas remains open.
+<!-- uniform-gas-optimizers:end -->
