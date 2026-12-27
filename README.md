@@ -17617,3 +17617,8 @@ ProofAtlas 443 through 440, version 36 status 12. These are partial results. The
 * [441. Planar difference sets](AtlasComparisons/Planar.md) restricts rank-two multiplier actions in square order.
 * [440. Matroid ideals](AtlasComparisons/PavingLift.md) constructs pure order ideals across suitable flats with paving contractions that admit a representable lift.
 <!-- atlas-comparisons-443-20261227:end -->
+
+
+<!-- stable-tensor-comparisons:start -->
+[Stable tensor comparisons](StableTensorComparisons/README.md). Proofs for review on weighted cancellation under arbitrary catalysts, prescribed localization costs, independent obstructions on integral tensors and elliptic rank. Includes a review of six earlier tensor notes.
+<!-- stable-tensor-comparisons:end -->
