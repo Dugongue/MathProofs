@@ -17820,3 +17820,8 @@ Four partial results for review. We passed over 426 and 423 on the strength of f
 <!-- tensor-isomorphism-parity-and-sylow-subgroups:start -->
 - [Tensor isomorphism, parity and Sylow subgroups](TensorIsomorphismParityAndSylowSubgroups/) — Modular counting with the finite field in the input, exact signed counts under a group promise, and ordinary tensor reductions from visible two-subgroups. Research notes for review.
 <!-- tensor-isomorphism-parity-and-sylow-subgroups:end -->
+
+
+<!-- quadratic-origin-cross30:start -->
+- [Lyapunov stability at the origin in homogeneous degree two](Cross30/Reversal.md), [stable nonzero equilibria under energy conservation](Cross30/Energy.md), [quartic traces under finite base change](Cross30/Arithmetic.md) and [tensor restrictions, matching and catalyst width](Cross30/Algebra.md). Four informal manuscripts with seven earlier supporting texts reproduced. The first proposes a resolution of the quadratic origin question left open in the earlier quartic entry. The arithmetic arguments build on the cited preprints.
+<!-- quadratic-origin-cross30:end -->
