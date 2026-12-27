@@ -17057,3 +17057,8 @@ Four informal proofs cover the [classification and minimum ranks of measure-tree
 <!-- four-constant-methods:start -->
 **[Four open constants and the limits of candidate formulas](FourConstantMethods/README.md)** — An exact restricted rounding tradeoff, graded Gaussian tests, percolation on cylinders and non-D-finite compressed walk counts.
 <!-- four-constant-methods:end -->
+
+
+<!-- uniform-gas-comparison:start -->
+- [Finite tests for a strict Lieb–Oxford gap](UniformGasComparison/FiniteTests.md), [sufficient density conditions](UniformGasComparison/DensityBounds.md), and [periodic BCC translations](UniformGasComparison/BCCTranslations.md). Informal proofs of rational uniform gas bounds and a restricted comparison. The general equality remains open.
+<!-- uniform-gas-comparison:end -->
