@@ -17805,3 +17805,8 @@ Four partial results for review. We passed over 426 and 423 on the strength of f
 <!-- frobenius-sums-and-transporter-signs:start -->
 - [Frobenius sums and transporter signs](FrobeniusSumsAndTransporterSigns/) — Modular counting bounds for tensor comparison over fixed finite fields, parity recovery of determinant signs, and a global polynomial formula over the ternary field. Research notes for review.
 <!-- frobenius-sums-and-transporter-signs:end -->
+
+
+<!-- quadratic-stability-cross28:start -->
+- [Third-level completeness of quadratic Lyapunov stability](Cross28/Third.md) and [a resonance construction](Cross28/Resonance.md), [exact catalysis over characteristic-zero domains](Cross28/Invariant.md) and [undecidable prime denominators for one binary tensor pair](Cross28/Tensor.md), [Diophantine traces in locally isomorphic rings](Cross28/Branch.md) and [round bounds for quadratic queries](Cross28/Queries.md). Six informal proofs with the earlier [quartic lift](Cross28/Smooth.md) reproduced. The homogeneous quadratic results test nonzero equilibria. External preprint inputs are identified in the proofs.
+<!-- quadratic-stability-cross28:end -->
