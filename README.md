@@ -17062,3 +17062,8 @@ Four informal proofs cover the [classification and minimum ranks of measure-tree
 <!-- uniform-gas-comparison:start -->
 - [Finite tests for a strict Lieb–Oxford gap](UniformGasComparison/FiniteTests.md), [sufficient density conditions](UniformGasComparison/DensityBounds.md), and [periodic BCC translations](UniformGasComparison/BCCTranslations.md). Informal proofs of rational uniform gas bounds and a restricted comparison. The general equality remains open.
 <!-- uniform-gas-comparison:end -->
+
+
+<!-- coefficient-witnesses-zero-sets-real-shapes:start -->
+[Coefficient witnesses, zero sets and real shapes for analytic Hilbert tenth problems](CoefficientWitnessesZeroSetsAndRealShapesForAnalyticHilbertTenth/) — H10 over entire functions on C² with computable Taylor coefficients is Σ⁰₄-complete, and no witness restriction containing the computable functions reaches ∅′ or ∅″; given Bhargava–Burungale, H10 with z_j, e^{z_j} (no π), sin z_j, e^{βz_j}−a, prime or (with Schanuel) {log n} zero sets is Σ¹₁-complete; with real coefficients two integer unknowns and one real coefficient reach LPO′, one unknown never does, and c₁y+c₀=0 lies strictly between LPO and LPO′; the analytic Σ¹₁ and ladder sets are projection-complete and, modulo Agrawal, first-order isomorphic. Informal, for review.
+<!-- coefficient-witnesses-zero-sets-real-shapes:end -->
