@@ -17775,3 +17775,8 @@ Four partial results for review. We passed over 426 and 423 on the strength of f
 <!-- safe-extensions-and-hidden-tori-in-tensor-orientation:start -->
 - [Safe extensions and hidden tori in tensor orientation](SafeExtensionsAndHiddenToriInTensorOrientation/) — Exact prime descent, open-orbit sign equations and recovery through sampled Lie centralizers. Research notes for review.
 <!-- safe-extensions-and-hidden-tori-in-tensor-orientation:end -->
+
+
+<!-- rigid-comparison-and-exact-scalar-ambiguity:start -->
+- [Rigid comparison and exact scalar ambiguity](RigidComparisonAndExactScalarAmbiguity/) — Concise tensor encoding, central quotients, split Lie factors and odd-degree orbit parameters. Research notes for review.
+<!-- rigid-comparison-and-exact-scalar-ambiguity:end -->
