@@ -17840,3 +17840,8 @@ Four partial results for review. We passed over 426 and 423 on the strength of f
 <!-- tensor-isomorphism-exact-signed-counts:start -->
 - [Exact signed counts for tensor isomorphism over finite fields](TensorIsomorphismExactSignedCounts/) — Proposed uniform SPP proof for ordinary and special-linear tensor isomorphism using subgroup flags, normalizer orders and an integer correction.
 <!-- tensor-isomorphism-exact-signed-counts:end -->
+
+
+<!-- tensor-isomorphism-spp-audit:start -->
+- [Adversarial audit of the uniform SPP proof for tensor isomorphism](TensorIsomorphismSPPAudit/) — Revised proof with normal chains and smaller witness weights, independent internal checks, explicit finite-field algorithms and a review of priority.
+<!-- tensor-isomorphism-spp-audit:end -->
