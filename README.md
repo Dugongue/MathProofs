@@ -16980,3 +16980,10 @@ A compact set of arbitrarily near-full measure simultaneously avoids a class of 
 
 Three informal proofs give a [ZFC commutation criterion for well-founded trees of measures](UltrafilterProducts/MeasureTrees.md), [sharp coupling bounds and Ramsey degree formulas](UltrafilterProducts/Couplings.md), and [a universal projected integral bilinear test for countable relations](UltrafilterProducts/BilinearTests.md). The tree criterion concerns a restricted class.
 <!-- ultrafilter-products-bilinear:end -->
+
+
+<!-- ultrafilter-spectra-additive:start -->
+### Ultrafilter spectra and additive representations
+
+Four informal proofs cover the [classification and minimum ranks of measure-tree spectra](UltrafilterSpectra/TreeSpectra.md), [Ramsey degrees of tensor powers and gluing of marginals](UltrafilterSpectra/RamseyPowers.md), [five bilinear equations for arbitrary finite-subset colorings](UltrafilterSpectra/FiveEquations.md), and [open families detected by a single shifted sum](UltrafilterSpectra/OpenFamilies.md).
+<!-- ultrafilter-spectra-additive:end -->
