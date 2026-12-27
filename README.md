@@ -17269,3 +17269,15 @@ These informal proofs concern the December 23, 2026 ranking. None claims a full 
 * [458. Stanley tree reconstruction](AtlasComparisonCriteria/AtlasTrees.md) gives sufficient centroid branch tests by joint moments.
 * [478. Hyperfinite unions](AtlasComparisonCriteria/AtlasTransport.md) gives a cohomological reformulation and a vanishing criterion using pointwise growth.
 <!-- atlas-comparison-20261227:end -->
+
+
+<!-- atlas-reduced-periods-20261227:start -->
+### Reduced periods, adelic orders, tree reconstruction and Borel cocycles
+
+Four informal partial results on the December 23, 2026 ProofAtlas list. The unrestricted problems remain open in these arguments.
+
+* [45. Reduced periods](AtlasReducedPeriods/PeriodsNext.md) proves coefficient-equivariant critical values for degree-one abelian summands with rational Frobenius traces under the cited BSD and continuation inputs, including all rational-character Artin twists.
+* [141. Adelic orders](AtlasReducedPeriods/CurvesNext.md) bounds reduction orders from below on a positive-density set for a hypothetical nondiagonal Brauer–Manin point under the stated descent assumption. Additional hypotheses govern the prime-divisor alternative.
+* [458. Tree reconstruction](AtlasReducedPeriods/StanleyNext.md) gives degree and subtree criteria using star quotients and marked derivatives.
+* [478. Hyperfinite unions](AtlasReducedPeriods/UnionsNext.md) gives binary comparison tests and computes a cohomological obstruction to hyperfiniteness.
+<!-- atlas-reduced-periods-20261227:end -->
