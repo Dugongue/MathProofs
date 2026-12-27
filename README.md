@@ -17790,3 +17790,8 @@ Four partial results for review. We passed over 426 and 423 on the strength of f
 <!-- determinant-recovery-in-tensor-comparison:start -->
 - [Determinant recovery in tensor comparison](DeterminantRecoveryInTensorComparison/) — Congruence subgroups, split torus weights, sparse quadratic recovery and limits of two sign tests over the ternary field. Research notes for review.
 <!-- determinant-recovery-in-tensor-comparison:end -->
+
+
+<!-- frobenius-marking-and-exact-tensor-comparison:start -->
+- [Frobenius marking and exact tensor comparison](FrobeniusMarkingAndExactTensorComparison/) — A degree bound for fixed signs, exact comparison with mixed matrix and field factors, and rigid examples over the ternary field. Research notes for review.
+<!-- frobenius-marking-and-exact-tensor-comparison:end -->
