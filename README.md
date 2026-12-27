@@ -17077,3 +17077,8 @@ Four informal proofs cover the [classification and minimum ranks of measure-tree
 <!-- uniform-gas-optimizers:start -->
 - [Periodic Lieb–Oxford optimizers](UniformGasComparison/PeriodicOptimizers.md), [connected support and insertion](UniformGasComparison/ConnectedSupport.md), [a scale-invariant gradient estimate](UniformGasComparison/GradientComparison.md), and [bounds from folded densities](UniformGasComparison/FoldedDensities.md). Informal proofs. The unrestricted comparison with the uniform gas remains open.
 <!-- uniform-gas-optimizers:end -->
+
+
+<!-- infinite-fibre-sets-computability-cofinite-fibres:start -->
+[When is the set of infinite fibres computable? Σ₄-completeness and cofinite fibres over every order](InfiniteFibreSetsComputabilityAndCofiniteFibresOverOrders/) — "the set of parameters with infinite fibre, intersected with ℕ, is computable" is Σ₄-complete over every D[T] (over ℕ, ℤ under finite-fold), via one reduction separating finite from immune non-Δ₂ sets, so c.e., co-c.e. and Δ₂ are Σ₄-complete too and immunity is Π₄-complete; "all but finitely many fibres infinite" with parameters in all of D[T] is Σ₃-complete for every order in a number field and every number field, using a Pell block that counts nonconstancy; obstructions recorded for FD_fg, size-based tt for Ω(H10), and Inf(ℤ)/Ex_k without finite-fold. Informal, for review.
+<!-- infinite-fibre-sets-computability-cofinite-fibres:end -->
