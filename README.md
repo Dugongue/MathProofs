@@ -17720,3 +17720,8 @@ Four partial results for review. We passed over 426 and 423 on the strength of f
 <!-- one-residue-field-and-tensor-characters:start -->
 - [One residue field, determinant characters and ordinary tensor tests](OneResidueFieldAndTensorCharacters/) — Seven single-sign tests on commutative local algebras, group parity, determinant recovery by optimal compression and canonical flags, and a quadratic invariant-degree bound. Research notes for review.
 <!-- one-residue-field-and-tensor-characters:end -->
+
+
+<!-- determinant-recovery-inside-large-tensor-flags:start -->
+- [Determinant recovery inside large tensor flags](DeterminantRecoveryInsideLargeTensorFlags/) — Three-sided slice rank, recursive simple factors, Frobenius flags and a one-residue-field reduction with an invertible radical contraction. Research notes for review.
+<!-- determinant-recovery-inside-large-tensor-flags:end -->
