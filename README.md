@@ -17012,3 +17012,8 @@ Four informal proofs cover the [classification and minimum ranks of measure-tree
 <!-- four-constant-observations:start -->
 **[What finite observations determine about four constants](FourConstantObservations/README.md)** — Spherical rank bounds, analytic integration, square-lattice cancellation and spectral tests for walk growth. Partial results.
 <!-- four-constant-observations:end -->
+
+
+<!-- one-variable-logspace-ten-variable-letter-count:start -->
+[One-variable word equations in logspace; letter-count undecidability with ten variables; tensor ladder over global function fields](OneVariableWordEquationsInLogspaceAndTenVariableLetterCountUndecidability/) — stabilisation lemma puts one-variable word equations (and one DFA constraint) in L, NFA in NL; word equations with letter-count constraints (and free-group equations with exponent-sum constraints) undecidable with 10 variables, threshold now in {2,…,10}; tensor-prenex level n Σ⁰_n-complete over every global function field. Informal, for review.
+<!-- one-variable-logspace-ten-variable-letter-count:end -->
