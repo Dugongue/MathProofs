@@ -17257,3 +17257,15 @@ Five informal proofs. [Joint comparison](JointObstructions/Joint.md) realizes ar
 <!-- universal-engine-top-twenty-open-questions-ii:start -->
 [Universal Engine: the twenty open questions, second round](UniversalEngineTopTwentyOpenQuestionsII/) — the C(m,2) dot products of m plane vectors cost exactly C(m,2)+m for every m ≥ 5 when −1 is not a square (K_5 breaks |E|+|V|−c(G)); exact subrank of every graph tensor equals the matching number over every field (Q(W^{⊕k}) = k), and border subrank of W ⊕ W is 2 in characteristic 3 too; Item 8 of regular-uniform evasiveness fails only at doubly exceptional primes (Wieferich and O_p ≡ 0 mod p²); norm graphs give cross-removal exponent α_k ≥ 1/3 for k ≥ 6, liminf ≥ 1/2; Turán sensitivity for monotone properties; C_n-EFX at ⌊3n/2⌋+1 goods reduced to one three-agent lemma; the intersection-closed-hull method cannot give d-only compression bounds; rank_Q ≤ 4 decidable on the smooth 3×3×3 stratum given finite Ш. Informal, for review.
 <!-- universal-engine-top-twenty-open-questions-ii:end -->
+
+
+<!-- atlas-comparison-20261227:start -->
+### Four partial results on ProofAtlas problems
+
+These informal proofs concern the December 23, 2026 ranking. None claims a full solution.
+
+* [45. Deligne critical values](AtlasComparisonCriteria/AtlasPeriods.md) treats quaternionic twists under polarization and local hypotheses, conditional on the cited BSD preprints.
+* [141. Brauer–Manin for curves](AtlasComparisonCriteria/AtlasFlags.md) gives conjugate-image and gonality criteria assuming the Jacobian Tate–Shafarevich group has trivial divisible subgroup.
+* [458. Stanley tree reconstruction](AtlasComparisonCriteria/AtlasTrees.md) gives sufficient centroid branch tests by joint moments.
+* [478. Hyperfinite unions](AtlasComparisonCriteria/AtlasTransport.md) gives a cohomological reformulation and a vanishing criterion using pointwise growth.
+<!-- atlas-comparison-20261227:end -->
