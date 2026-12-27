@@ -17382,3 +17382,8 @@ Four informal partial results on ProofAtlas ranks 500 through 497, version 36 st
 * [498. Generic forms](AtlasFinalFour/Froberg.md) proves the predicted series after m quadrics in m + 1 variables and arbitrary additional degrees at least 0.70m for sufficiently large m over infinite fields.
 * [497. Projective lifting](AtlasFinalFour/Lifting.md) gives an explicit finite positive Frobenius kernel test and uniqueness for a prescribed finite action.
 <!-- atlas-final-four-20261227:end -->
+
+
+<!-- last-reliable-size:start -->
+[The last size admitting a uniformly most reliable graph of excess four](LastReliableSize/README.md) proves the sharp cutoff of 144 vertices and uniqueness at that size for every interior survival probability. An exact verifier is included.
+<!-- last-reliable-size:end -->
