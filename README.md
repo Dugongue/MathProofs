@@ -17163,3 +17163,8 @@ Nested series select an optimal moment triple. Strict dilation curvature holds a
 <!-- complete-mapping-genera:start -->
 - [Complete mappings and local-global genera](CompleteMappingGenera/) — Sharp multiquadratic genus growth for smooth forms, exact simultaneous splitting degrees, tensor ranks, profinite lattices and motivic classes. Research notes for review, including a proposed smooth six-manifold transfer.
 <!-- complete-mapping-genera:end -->
+
+
+<!-- uniform-gas-nonperiodic:start -->
+- [Local counts](UniformGasComparison/LocalCounts.md), [exterior determination](UniformGasComparison/ExteriorRigidity.md), [screening](UniformGasComparison/Screening.md), [a Fourier gap criterion](UniformGasComparison/FrequencyGap.md), and [periodic intensities](UniformGasComparison/PeriodicIntensity.md) for Lieb–Oxford limits without assuming periodic configurations. Informal proofs. The unrestricted conjecture remains open.
+<!-- uniform-gas-nonperiodic:end -->
