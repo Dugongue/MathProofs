@@ -18060,3 +18060,8 @@ Four partial results for review. We passed over 426 and 423 on the strength of f
 <!-- plane-extensions-motives-and-arithmetic-of-smooth-hypersurfaces:start -->
 - [Plane extensions, motives and arithmetic of smooth hypersurfaces](PlaneExtensionsMotivesAndArithmeticOfSmoothHypersurfaces/) — Sharp degree growth and exact Boolean counts for extending planes, Chow motives and derivative complexity, and terminal Fano varieties of lines with local points.
 <!-- plane-extensions-motives-and-arithmetic-of-smooth-hypersurfaces:end -->
+
+
+<!-- planes-on-smooth-hypersurfaces-over-finite-and-ordered-fields:start -->
+- [Planes on smooth hypersurfaces over finite and ordered fields](PlanesOnSmoothHypersurfacesOverFiniteAndOrderedFields/) — Full plane schemes over small fields, unmarked lines on smooth quartics, rational closures, analytic sections, maximal plane counts and cubic companions.
+<!-- planes-on-smooth-hypersurfaces-over-finite-and-ordered-fields:end -->
