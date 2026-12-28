@@ -18040,3 +18040,8 @@ Four partial results for review. We passed over 426 and 423 on the strength of f
 <!-- graph-reductions-for-binary-flags:start -->
 [Graph reductions for tensors with unordered complete flags](GraphReductionsForBinaryFlags/README.md) — A general reduction to binary string isomorphism, GI reductions for restricted block permutations and bounded-class groups, and a sharp obstruction to local encodings. Written proofs for review. Unrestricted reduction to GI remains open.
 <!-- graph-reductions-for-binary-flags:end -->
+
+
+<!-- permuting-long-binary-flags:start -->
+[Permuting long binary flags](PermutingLongBinaryFlags/README.md) — A single graph reduction under local quotient conditions, GI oracle reductions for solvable block actions and new criteria for symmetry breaking. Written proofs for review. The general reduction to GI remains open.
+<!-- permuting-long-binary-flags:end -->
