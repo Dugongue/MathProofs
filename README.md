@@ -18035,3 +18035,8 @@ Four partial results for review. We passed over 426 and 423 on the strength of f
 <!-- exterior-squares-and-tensor-orientation:start -->
 - [Exterior squares and the three tensor orientation problems](ExteriorSquaresAndTensorOrientation/) — Determinant characters from composition factors, simultaneous signs via Sylow alignment, unipotent quotients and a classification for automatic isometries. The unrestricted reduction remains open.
 <!-- exterior-squares-and-tensor-orientation:end -->
+
+
+<!-- graph-reductions-for-binary-flags:start -->
+[Graph reductions for tensors with unordered complete flags](GraphReductionsForBinaryFlags/README.md) — A general reduction to binary string isomorphism, GI reductions for restricted block permutations and bounded-class groups, and a sharp obstruction to local encodings. Written proofs for review. Unrestricted reduction to GI remains open.
+<!-- graph-reductions-for-binary-flags:end -->
