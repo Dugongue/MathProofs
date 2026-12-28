@@ -18005,3 +18005,8 @@ Four partial results for review. We passed over 426 and 423 on the strength of f
 <!-- finite-field-tensor-ep-audit:start -->
 - [An audit of power-of-two witnesses for finite-field tensor isomorphism](FiniteFieldTensorEPAudit/) — Corrections and a revised proof of the proposed unrestricted EP theorem, with one Lie-type verification, signed source order and a supported decision count from the prime rows.
 <!-- finite-field-tensor-ep-audit:end -->
+
+
+<!-- graph-isomorphism-whole-maps-and-rank:start -->
+[Graph isomorphism and the cost of local extension](GraphIsomorphismWholeMapsAndRank/README.md) — Simultaneous whole maps under normality, generator compression in bounded degree, thin displacement spaces, and a sharp exponential rank threshold in a graph realization. Written proofs for review. No change to the unrestricted running-time exponent.
+<!-- graph-isomorphism-whole-maps-and-rank:end -->
