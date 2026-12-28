@@ -18010,3 +18010,8 @@ Four partial results for review. We passed over 426 and 423 on the strength of f
 <!-- graph-isomorphism-whole-maps-and-rank:start -->
 [Graph isomorphism and the cost of local extension](GraphIsomorphismWholeMapsAndRank/README.md) — Simultaneous whole maps under normality, generator compression in bounded degree, thin displacement spaces, and a sharp exponential rank threshold in a graph realization. Written proofs for review. No change to the unrestricted running-time exponent.
 <!-- graph-isomorphism-whole-maps-and-rank:end -->
+
+
+<!-- unambiguous-tensor-comparison:start -->
+- [Unambiguous tensor comparison and the stabilizer order](UnambiguousTensorComparison/) — A unique certificate at full order, UP for smooth connected stabilizers, Sylow flags, and a sharp bound for hidden affine cosets. Unrestricted UP remains open.
+<!-- unambiguous-tensor-comparison:end -->
