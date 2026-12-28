@@ -18000,3 +18000,8 @@ Four partial results for review. We passed over 426 and 423 on the strength of f
 <!-- power-of-two-witnesses-for-finite-field-tensor-isomorphism:start -->
 - [Power-of-two witnesses for finite-field tensor isomorphism](PowerOfTwoWitnessesForFiniteFieldTensorIsomorphism/) — Proposed unrestricted EP bound for ordinary and determinant-constrained tensor comparison via signed order recovery, elementary abelian subgroups and representation certificates. Research notes for review.
 <!-- power-of-two-witnesses-for-finite-field-tensor-isomorphism:end -->
+
+
+<!-- finite-field-tensor-ep-audit:start -->
+- [An audit of power-of-two witnesses for finite-field tensor isomorphism](FiniteFieldTensorEPAudit/) — Corrections and a revised proof of the proposed unrestricted EP theorem, with one Lie-type verification, signed source order and a supported decision count from the prime rows.
+<!-- finite-field-tensor-ep-audit:end -->
