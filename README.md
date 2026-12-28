@@ -17960,3 +17960,8 @@ Four partial results for review. We passed over 426 and 423 on the strength of f
 <!-- stabilizer-orders-sparse-tensors-and-forms:start -->
 - [Stabilizer orders, sparse tensors and forms](StabilizerOrdersSparseTensorsAndForms/) — EP for tensor stabilizers with fixed prime support, three-entry tensor rank, nilpotent structures and diagrams of locally trivial forms. Research notes for review.
 <!-- stabilizer-orders-sparse-tensors-and-forms:end -->
+
+
+<!-- hidden-flags-and-tensor-orientation:start -->
+- [Hidden flags and tensor orientation](HiddenFlagsAndTensorOrientation/) — Exact counts and indexing by determinant sign from one tensor mode, descent of hidden flags and limits of auxiliary tests over the ternary field. Research notes for review.
+<!-- hidden-flags-and-tensor-orientation:end -->
