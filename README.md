@@ -17980,3 +17980,8 @@ Four partial results for review. We passed over 426 and 423 on the strength of f
 <!-- frobenius-multiplication-and-special-orthogonal-comparison:start -->
 - [Frobenius multiplication and special orthogonal comparison](FrobeniusMultiplicationAndSpecialOrthogonalComparison/) — Special-linear comparison of Frobenius multiplication tensors, the Gorenstein socle degree boundary, and special orthogonal comparison on one matrix algebra and a line. Research notes for review.
 <!-- frobenius-multiplication-and-special-orthogonal-comparison:end -->
+
+
+<!-- self-injective-algebras-and-spinor-comparison:start -->
+- [Self-injective algebras and spinor comparison](SelfInjectiveAlgebrasAndSpinorComparison/) — Determinants on self-injective algebras, the partition rank threshold on a matrix algebra and a line, and exact counting with spinor constraints. Research notes for review.
+<!-- self-injective-algebras-and-spinor-comparison:end -->
