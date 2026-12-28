@@ -18030,3 +18030,8 @@ Four partial results for review. We passed over 426 and 423 on the strength of f
 <!-- graph-isomorphism-joint-readings:start -->
 [Graph isomorphism and joint map readings](GraphIsomorphismJointReadings/README.md) — A pairwise depth criterion on actual address paths, simultaneous restoration for subnormal stabilizers, a global equation lost by every shallow individual quotient, and bounds for relative corrections. Written proofs for review. The unrestricted exponent remains unchanged.
 <!-- graph-isomorphism-joint-readings:end -->
+
+
+<!-- exterior-squares-and-tensor-orientation:start -->
+- [Exterior squares and the three tensor orientation problems](ExteriorSquaresAndTensorOrientation/) — Determinant characters from composition factors, simultaneous signs via Sylow alignment, unipotent quotients and a classification for automatic isometries. The unrestricted reduction remains open.
+<!-- exterior-squares-and-tensor-orientation:end -->
