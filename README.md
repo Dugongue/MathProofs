@@ -17850,3 +17850,8 @@ Four partial results for review. We passed over 426 and 423 on the strength of f
 <!-- four-problems-on-finite-group-actions:start -->
 - [Four problems on finite group actions and counting](FourProblemsOnFiniteGroupActions/) — Partial results on orders of abelian planar difference sets, Higman’s PORC conjecture, vertex reconstruction and Dade’s projective character sums.
 <!-- four-problems-on-finite-group-actions:end -->
+
+
+<!-- tensor-isomorphism-signed-counts-and-extensions:start -->
+- [Exact signed counting for tensor and solvable group isomorphism](TensorIsomorphismSignedCountsAndExtensions/) — Uniform SPP proofs for finite-field tensors with determinant constraints, finite-ring extensions and solvable group isomorphism, with results on cosets, witness structure and modular canonization.
+<!-- tensor-isomorphism-signed-counts-and-extensions:end -->
