@@ -18015,3 +18015,8 @@ Four partial results for review. We passed over 426 and 423 on the strength of f
 <!-- unambiguous-tensor-comparison:start -->
 - [Unambiguous tensor comparison and the stabilizer order](UnambiguousTensorComparison/) — A unique certificate at full order, UP for smooth connected stabilizers, Sylow flags, and a sharp bound for hidden affine cosets. Unrestricted UP remains open.
 <!-- unambiguous-tensor-comparison:end -->
+
+
+<!-- graph-isomorphism-coset-trees:start -->
+[Graph isomorphism with nonnormal map kernels](GraphIsomorphismCosetTrees/README.md) — Coset trees for simultaneous comparison, a sharp bound on abelian steps, joint restoration of shortened maps and a four-point obstruction to independent correction. Written proofs for review. The unrestricted graph exponent remains unchanged.
+<!-- graph-isomorphism-coset-trees:end -->
