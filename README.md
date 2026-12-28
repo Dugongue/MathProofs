@@ -17855,3 +17855,8 @@ Four partial results for review. We passed over 426 and 423 on the strength of f
 <!-- tensor-isomorphism-signed-counts-and-extensions:start -->
 - [Exact signed counting for tensor and solvable group isomorphism](TensorIsomorphismSignedCountsAndExtensions/) — Uniform SPP proofs for finite-field tensors with determinant constraints, finite-ring extensions and solvable group isomorphism, with results on cosets, witness structure and modular canonization.
 <!-- tensor-isomorphism-signed-counts-and-extensions:end -->
+
+
+<!-- solvable-group-isomorphism-spp-audit:start -->
+- [Solvable group isomorphism in SPP](SolvableGroupIsomorphismSPPAudit/) — Proof audit, derived-factor counterexamples, signed verification of solvability, compatible lifts, a sharp Hall threshold and a review of the earlier literature.
+<!-- solvable-group-isomorphism-spp-audit:end -->
