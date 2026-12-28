@@ -17865,3 +17865,8 @@ Four partial results for review. We passed over 426 and 423 on the strength of f
 <!-- signed-counting-groups-tensors-strategies:start -->
 - [Signed counting for abstract groups, compressed tensors and distributed isomorphisms](SignedCountingGroupsTensorsAndStrategies/) — Proposed SPP proofs for abstract permutation-group and quotient isomorphism, tree tensor comparison, orbit counts and local strategies.
 <!-- signed-counting-groups-tensors-strategies:end -->
+
+
+<!-- tensor-order-and-group-extensions:start -->
+- [Tensor order, group extensions and structured witnesses](TensorOrderAndGroupExtensions/) — Research proofs on central radicals, scalar actions on abelian radicals, linear-size tensor reductions, simple matrix Lie algebras and oracle versions of groupy witnesses.
+<!-- tensor-order-and-group-extensions:end -->
