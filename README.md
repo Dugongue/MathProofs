@@ -18055,3 +18055,8 @@ Four partial results for review. We passed over 426 and 423 on the strength of f
 <!-- universal-incidence-on-smooth-fano-hypersurfaces:start -->
 - [Universal incidence on smooth Fano hypersurfaces](UniversalIncidenceOnSmoothFanoHypersurfaces/) — Whole schemes of large planes on cubics, all ordered-field lines on sextics, arithmetic comparison of cubic tenfolds and counting curves at fixed zeta function.
 <!-- universal-incidence-on-smooth-fano-hypersurfaces:end -->
+
+
+<!-- plane-extensions-motives-and-arithmetic-of-smooth-hypersurfaces:start -->
+- [Plane extensions, motives and arithmetic of smooth hypersurfaces](PlaneExtensionsMotivesAndArithmeticOfSmoothHypersurfaces/) — Sharp degree growth and exact Boolean counts for extending planes, Chow motives and derivative complexity, and terminal Fano varieties of lines with local points.
+<!-- plane-extensions-motives-and-arithmetic-of-smooth-hypersurfaces:end -->
