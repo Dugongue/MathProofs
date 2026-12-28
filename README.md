@@ -17915,3 +17915,8 @@ Four partial results for review. We passed over 426 and 423 on the strength of f
 <!-- signed-isomorphism-proof-audit:start -->
 - [Signed isomorphism proof audit](SignedIsomorphismProofAudit/) — Hypotheses and proof dependencies for tensor comparison, Sylow weights, permutation sections, solvable extensions and semisymmetric graphs.
 <!-- signed-isomorphism-proof-audit:end -->
+
+
+<!-- similarity-mixtures-and-conditional-scales:start -->
+- [The Erdős similarity problem through mixtures and finite tests](SimilarityMixturesAndConditionalScales/) — Exact affine mixtures, conditional prediction of scales, periodic grids and growing runs of misses.
+<!-- similarity-mixtures-and-conditional-scales:end -->
