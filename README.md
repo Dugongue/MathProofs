@@ -17900,3 +17900,8 @@ Four partial results for review. We passed over 426 and 423 on the strength of f
 <!-- frankl-traces-designs-and-generator-entropy:start -->
 - [Four sufficient conditions for the union-closed sets conjecture](FranklTracesDesignsAndGeneratorEntropy/) — Generator entropy, incidence designs, implication boundaries and five-point traces.
 <!-- frankl-traces-designs-and-generator-entropy:end -->
+
+
+<!-- oriented-circuits-and-permanent:start -->
+- [Oriented circuits and the permanent](OrientedCircuitsAndPermanent/) — Sharp orbit and depth bounds under even row permutations, partial symmetry and directed permanent witnesses.
+<!-- oriented-circuits-and-permanent:end -->
