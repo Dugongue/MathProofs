@@ -17890,3 +17890,8 @@ Four partial results for review. We passed over 426 and 423 on the strength of f
 <!-- graph-isomorphism-and-alternating-quotients:start -->
 - [Graph isomorphism and alternating quotients](GraphIsomorphismAndAlternatingQuotients/) — A proposed proof of Conjecture 16.2 of Babai with matching asymptotic bounds, graph canonization, smooth hypersurfaces and cospectral graphs.
 <!-- graph-isomorphism-and-alternating-quotients:end -->
+
+
+<!-- alternating-signs-and-persistence-of-forms:start -->
+- [Alternating symmetry and persistence of forms](AlternatingSignsAndPersistenceOfForms/) — Even-row determinant lower bounds, alternating chief factors, finite étale automorphism schemes, arithmetic of twists and semisymmetric graphs.
+<!-- alternating-signs-and-persistence-of-forms:end -->

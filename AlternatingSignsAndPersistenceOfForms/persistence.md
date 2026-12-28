@@ -1,0 +1,50 @@
+# Prescribed local-global fibres and exact persistence on Calabi–Yau hypersurfaces
+
+**Theorem.** Fix any global field $K$ and finite abelian group $B$ of exponent $m$. There is a smooth geometrically integral hypersurface $X$ of degree equal to the number of homogeneous coordinates, with trivial canonical bundle and vanishing intermediate structure-sheaf cohomology, satisfying the following assertions.
+
+* Its forms locally isomorphic to it everywhere, up to isomorphism over $K$, constitute a group identified with $B$ with origin $X$. All have equations in split projective space. Distinct classes are birationally distinct.
+* There is a Galois extension $L/K$ of group $C_m^2$, split at any prescribed finite set of places. For every finite extension $E/K$ put $D=\operatorname{Gal}(LE/E)$ viewed inside $C_m^2$ and $d=|D|/\exp D$, taking trivial exponent one. The entire corresponding locally trivial fibre over $E$ and the base change map are
+$$
+                         B\longrightarrow B/dB
+$$
+with the ordinary quotient map.
+* The minimum extension degree making all classes trivial is $m$. For a single class $x$ it is the least divisor $c$ of $m$ satisfying $x\in(m/c)B$, and divides every killing degree.
+
+Forms here become isomorphic over a separable closure. All geometric automorphisms may be required to preserve the top form. Characteristic-primary torsion is allowed. We make no small dimension claim.
+
+## 1. A bicyclic extension
+
+For $m=1$ use $L=K$. Otherwise recall the cyclic construction in *Prescribing the full local-global obstruction in a multiplication orbit*. Enlarge the prescribed set $S$ to contain all infinite places and enough finite places to have class number one for the ring of $S$-integers. We can make a cyclic degree $m$ extension split at $S$, totally ramified at one new prime, unramified elsewhere, with the new prime split in any given finite Galois extension.
+
+Indeed write $m=m'p^e$ in characteristic $p$ with $p\nmid m'$, using only $m'=m$ in characteristic zero. By Chebotarev choose the prime split in the compositum of the given extension with the field adjoining the $m'$-th roots of unity and $m'$-th roots of generators of the $S$-units. Avoid residue characteristics dividing $m'$. Residue units then have a cyclic quotient of order $m'$ killing those generators.
+
+For $e>0$ take principal units modulo $1+\mathfrak m^h$ there. For residue cardinality $q$ the image of powering by $p^i$ has size $q^{\lfloor(h-1)/p^i\rfloor}$ by power series expansion. The base $p$ logarithm of the ratio at $e-1,e$ counts the cyclic factors of order at least $p^e$, hence is unbounded. Project onto more copies of $C_{p^e}$ than there are generators of the $S$-units, killing residue constants. By Smith normal form some surjective linear functional kills the images of these generators.
+
+Combine the local characters. Every idele class has a representative a unit off $S$ by the class number condition. Evaluating at the chosen prime is well-defined on such representatives since the ambiguity is multiplication by an $S$-unit. This gives a continuous idele class character trivial at $S$. Global reciprocity and existence give the required extension with the local unit image as inertia.
+
+Repeat with the first ramified prime added to $S$, requiring the second prime to split in the first extension. Total ramification at the second prime ensures disjointness. In the compositum all decomposition groups are cyclic by mutual splitting at the ramified primes and unramifiedness elsewhere.
+
+## 2. Realizing the fibre
+
+Write $Q=\operatorname{Gal}(L/K)$ and $W=\coprod_{C\le Q\ {\rm cyclic}}Q/C$, including the trivial subgroup. Give $B$ trivial action and take the finite étale group $A$ defined by the kernel in the sequence of Galois modules
+$$
+           0\longrightarrow A\longrightarrow B^W
+                  \xrightarrow{\mathrm{sum}} B\longrightarrow0.
+$$
+Apply the [hypersurface realization](geometry.md) to $A$ with trivial sign. Descent identifies all forms with $H^1(E,A)$, an abelian group since $A$ is commutative. The realization supplies the equations and extends birational comparisons between twists to isomorphisms.
+
+The everywhere locally trivial first cohomology of $B^W$ vanishes over $E$. By Shapiro each orbit contributes continuous homomorphisms to $B$ over the finite separable extension corresponding to its stabilizer. Local restriction gives restrictions at all places of that extension by the orbit decomposition over each completion. A homomorphism vanishing there is zero by Chebotarev.
+
+Thus all locally trivial classes for $A$ come from $B$ by the connecting map. Conversely every such boundary is locally zero. The local image in $Q$ lies in a cyclic decomposition group, so fixes a point of $W$. A single coordinate there provides an invariant lift of any element of $B$. This applies also after inseparable extension.
+
+The global image of the sum on invariants is generated by $[D:D\cap C]B$ over the cyclic $C$, since $Q$ is abelian. The gcd of the indices equals $|D|/\exp D$ because the lcm of the denominators is the exponent. Hence the fibre is precisely $B/dB$. Over $K$ we have $d=m$. Naturality proves the base change formula.
+
+## 3. Degrees
+
+The two-generator structure of $D$ gives $d\mid m$. If $x$ is killed then $x\in dB$, and
+$$
+              [Q:D]=m^2/(d\exp D)
+$$
+is divisible by $m/d$ and divides $[E:K]$ by the tower formula. Conversely for any $c\mid m$ take the fixed field of $C_m\times C_{m/c}\le Q$, of degree $c$. Here $d=m/c$, giving exactly the kernel $(m/c)B$. By primary decomposition the least admissible divisor divides every admissible divisor, since the condition is monotone separately at each prime. Killing all classes requires $dB=0$, hence $d=m$.
+
+For $B=C_p\oplus C_{p^2}$ a generator of the first summand and $p$ times a generator of the second have the same order but minimum killing degrees $p^2$ and $p$ respectively. The law detects divisibility inside the group.
