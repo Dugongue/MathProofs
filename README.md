@@ -17985,3 +17985,8 @@ Four partial results for review. We passed over 426 and 423 on the strength of f
 <!-- self-injective-algebras-and-spinor-comparison:start -->
 - [Self-injective algebras and spinor comparison](SelfInjectiveAlgebrasAndSpinorComparison/) — Determinants on self-injective algebras, the partition rank threshold on a matrix algebra and a line, and exact counting with spinor constraints. Research notes for review.
 <!-- self-injective-algebras-and-spinor-comparison:end -->
+
+
+<!-- power-of-two-counts-for-tensor-stabilizers:start -->
+- [Power-of-two counts for tensor stabilizers](PowerOfTwoCountsForTensorStabilizers/) — EP criteria for tensor comparison via the generalized Fitting subgroup, small conjugacy classes, local prime tests and adaptive markings. Research notes for review.
+<!-- power-of-two-counts-for-tensor-stabilizers:end -->
