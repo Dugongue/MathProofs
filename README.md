@@ -17940,3 +17940,8 @@ Four partial results for review. We passed over 426 and 423 on the strength of f
 <!-- one-bit-prediction-and-paired-orders:start -->
 - [One-bit prediction and paired orders](OneBitPredictionAndPairedOrders/) — A 2-CNF occurrence threshold, matchings with acyclic contraction, exact signed counting classifications, circuit prefixes and multilinear projections. Research notes for review. P versus NP remains open.
 <!-- one-bit-prediction-and-paired-orders:end -->
+
+
+<!-- height-three-matchings-and-prediction:start -->
+- [Height-three matchings and prediction](HeightThreeMatchingsAndPrediction/) — Constant-gap first-negation prediction, proof lower bounds for orders, sparse tensor charts, unambiguous prediction and robust queries. Research notes for review. P versus NP remains open.
+<!-- height-three-matchings-and-prediction:end -->
