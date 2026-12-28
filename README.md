@@ -17895,3 +17895,8 @@ Four partial results for review. We passed over 426 and 423 on the strength of f
 <!-- alternating-signs-and-persistence-of-forms:start -->
 - [Alternating symmetry and persistence of forms](AlternatingSignsAndPersistenceOfForms/) — Even-row determinant lower bounds, alternating chief factors, finite étale automorphism schemes, arithmetic of twists and semisymmetric graphs.
 <!-- alternating-signs-and-persistence-of-forms:end -->
+
+
+<!-- frankl-traces-designs-and-generator-entropy:start -->
+- [Four sufficient conditions for the union-closed sets conjecture](FranklTracesDesignsAndGeneratorEntropy/) — Generator entropy, incidence designs, implication boundaries and five-point traces.
+<!-- frankl-traces-designs-and-generator-entropy:end -->
