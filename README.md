@@ -17885,3 +17885,8 @@ Four partial results for review. We passed over 426 and 423 on the strength of f
 <!-- group-isomorphism-and-outer-comparisons:start -->
 - [Group isomorphism, solvable extensions and outer comparisons](GroupIsomorphismAndOuterComparisons/) — Lifting quotient maps, testing generation, canonical tables for nonsplit extensions and linear log-order realizations of tensor symmetries.
 <!-- group-isomorphism-and-outer-comparisons:end -->
+
+
+<!-- graph-isomorphism-and-alternating-quotients:start -->
+- [Graph isomorphism and alternating quotients](GraphIsomorphismAndAlternatingQuotients/) — A proposed proof of Conjecture 16.2 of Babai with matching asymptotic bounds, graph canonization, smooth hypersurfaces and cospectral graphs.
+<!-- graph-isomorphism-and-alternating-quotients:end -->
