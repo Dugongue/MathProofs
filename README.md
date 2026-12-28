@@ -17925,3 +17925,8 @@ Four partial results for review. We passed over 426 and 423 on the strength of f
 <!-- boolean-complexity-and-symmetry:start -->
 - [Boolean complexity, sparse tensor ranks and symmetry](BooleanComplexityAndSymmetry/) — Witness-preserving rank sections, circuit lower bounds under symmetry, signed recovery for noisy unions of cosets and oracle separations for canonization. Research notes for review. P versus NP remains open.
 <!-- boolean-complexity-and-symmetry:end -->
+
+
+<!-- optimal-slice-subspaces-and-witness-complexity:start -->
+- [Optimal slice subspaces and witness complexity](OptimalSliceSubspacesAndWitnessComplexity/) — Local rings at optimal slice tuples, exact witness counts at fixed rank, nonparallel affine recovery, circuit rank distributions and local certificates for equivalence. Research notes for review. P versus NP remains open.
+<!-- optimal-slice-subspaces-and-witness-complexity:end -->
