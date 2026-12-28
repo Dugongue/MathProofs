@@ -17860,3 +17860,8 @@ Four partial results for review. We passed over 426 and 423 on the strength of f
 <!-- solvable-group-isomorphism-spp-audit:start -->
 - [Solvable group isomorphism in SPP](SolvableGroupIsomorphismSPPAudit/) — Proof audit, derived-factor counterexamples, signed verification of solvability, compatible lifts, a sharp Hall threshold and a review of the earlier literature.
 <!-- solvable-group-isomorphism-spp-audit:end -->
+
+
+<!-- signed-counting-groups-tensors-strategies:start -->
+- [Signed counting for abstract groups, compressed tensors and distributed isomorphisms](SignedCountingGroupsTensorsAndStrategies/) — Proposed SPP proofs for abstract permutation-group and quotient isomorphism, tree tensor comparison, orbit counts and local strategies.
+<!-- signed-counting-groups-tensors-strategies:end -->
