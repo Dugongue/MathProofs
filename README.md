@@ -17935,3 +17935,8 @@ Four partial results for review. We passed over 426 and 423 on the strength of f
 <!-- sparse-slice-charts-and-negation-complexity:start -->
 - [Sparse slice charts and negation complexity](SparseSliceChartsAndNegationComplexity/) — Universal equations on optimal slice charts, local coordinate complexity, circuit synthesis, hypergraph clique bounds and signed search. Research notes for review. P versus NP remains open.
 <!-- sparse-slice-charts-and-negation-complexity:end -->
+
+
+<!-- one-bit-prediction-and-paired-orders:start -->
+- [One-bit prediction and paired orders](OneBitPredictionAndPairedOrders/) — A 2-CNF occurrence threshold, matchings with acyclic contraction, exact signed counting classifications, circuit prefixes and multilinear projections. Research notes for review. P versus NP remains open.
+<!-- one-bit-prediction-and-paired-orders:end -->
