@@ -17965,3 +17965,8 @@ Four partial results for review. We passed over 426 and 423 on the strength of f
 <!-- hidden-flags-and-tensor-orientation:start -->
 - [Hidden flags and tensor orientation](HiddenFlagsAndTensorOrientation/) — Exact counts and indexing by determinant sign from one tensor mode, descent of hidden flags and limits of auxiliary tests over the ternary field. Research notes for review.
 <!-- hidden-flags-and-tensor-orientation:end -->
+
+
+<!-- special-orthogonal-comparison-and-alternating-forms:start -->
+- [Special orthogonal comparison and alternating forms](SpecialOrthogonalComparisonAndAlternatingForms/) — Isotropic flag recovery, exact width of orientation constraints, two and three alternating forms, and the limits of auxiliary reversal queries over the ternary field. Research notes for review.
+<!-- special-orthogonal-comparison-and-alternating-forms:end -->
