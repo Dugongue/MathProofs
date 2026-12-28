@@ -17995,3 +17995,8 @@ Four partial results for review. We passed over 426 and 423 on the strength of f
 <!-- graph-isomorphism-locality-and-johnson-layers:start -->
 [Graph isomorphism, local constraints and Johnson layers](GraphIsomorphismLocalityAndJohnsonLayers/README.md) — Polynomial-time canonization under successive restrictions across cuts and for several families of Johnson layers. A single defect per row and column can already encode arbitrary graphs. A tensor construction forces exponential rank growth in an abstract locality step. Written proofs for review. The unrestricted time bound remains open.
 <!-- graph-isomorphism-locality-and-johnson-layers:end -->
+
+
+<!-- power-of-two-witnesses-for-finite-field-tensor-isomorphism:start -->
+- [Power-of-two witnesses for finite-field tensor isomorphism](PowerOfTwoWitnessesForFiniteFieldTensorIsomorphism/) — Proposed unrestricted EP bound for ordinary and determinant-constrained tensor comparison via signed order recovery, elementary abelian subgroups and representation certificates. Research notes for review.
+<!-- power-of-two-witnesses-for-finite-field-tensor-isomorphism:end -->
