@@ -17970,3 +17970,8 @@ Four partial results for review. We passed over 426 and 423 on the strength of f
 <!-- special-orthogonal-comparison-and-alternating-forms:start -->
 - [Special orthogonal comparison and alternating forms](SpecialOrthogonalComparisonAndAlternatingForms/) — Isotropic flag recovery, exact width of orientation constraints, two and three alternating forms, and the limits of auxiliary reversal queries over the ternary field. Research notes for review.
 <!-- special-orthogonal-comparison-and-alternating-forms:end -->
+
+
+<!-- coupled-classical-actions-and-moving-alternating-forms:start -->
+- [Coupled classical actions and moving alternating forms](CoupledClassicalActionsAndMovingAlternatingForms/) — One special orthogonal mode for arbitrary diagrams, linked classical actions, moving alternating families and sharp bounds for odd lifts. Research notes for review.
+<!-- coupled-classical-actions-and-moving-alternating-forms:end -->
