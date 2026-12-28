@@ -18050,3 +18050,8 @@ Four partial results for review. We passed over 426 and 423 on the strength of f
 <!-- tensor-isomorphism-and-smooth-fano-hypersurfaces:start -->
 - [Tensor isomorphism, smooth Fano hypersurfaces and stabilizer quotients](TensorIsomorphismAndSmoothFanoHypersurfaces/) — TI among smooth hypersurfaces with naturally matched points over all finite algebras, polynomial permutations with a common square, exact subgroup quotients and Sylow sign reductions.
 <!-- tensor-isomorphism-and-smooth-fano-hypersurfaces:end -->
+
+
+<!-- universal-incidence-on-smooth-fano-hypersurfaces:start -->
+- [Universal incidence on smooth Fano hypersurfaces](UniversalIncidenceOnSmoothFanoHypersurfaces/) — Whole schemes of large planes on cubics, all ordered-field lines on sextics, arithmetic comparison of cubic tenfolds and counting curves at fixed zeta function.
+<!-- universal-incidence-on-smooth-fano-hypersurfaces:end -->
