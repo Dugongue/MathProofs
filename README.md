@@ -17920,3 +17920,8 @@ Four partial results for review. We passed over 426 and 423 on the strength of f
 <!-- similarity-mixtures-and-conditional-scales:start -->
 - [The Erdős similarity problem through mixtures and finite tests](SimilarityMixturesAndConditionalScales/) — Exact affine mixtures, conditional prediction of scales, periodic grids and growing runs of misses.
 <!-- similarity-mixtures-and-conditional-scales:end -->
+
+
+<!-- boolean-complexity-and-symmetry:start -->
+- [Boolean complexity, sparse tensor ranks and symmetry](BooleanComplexityAndSymmetry/) — Witness-preserving rank sections, circuit lower bounds under symmetry, signed recovery for noisy unions of cosets and oracle separations for canonization. Research notes for review. P versus NP remains open.
+<!-- boolean-complexity-and-symmetry:end -->
