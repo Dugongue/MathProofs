@@ -17955,3 +17955,8 @@ Four partial results for review. We passed over 426 and 423 on the strength of f
 <!-- power-counts-and-witness-separation:start -->
 - [Power counts and witness separation](PowerCountsAndWitnessSeparation/) — EP closure under positive truth tables, tensor isomorphism in ListP, and a strict oracle hierarchy from P to NP. Research notes for review. P versus NP remains open.
 <!-- power-counts-and-witness-separation:end -->
+
+
+<!-- stabilizer-orders-sparse-tensors-and-forms:start -->
+- [Stabilizer orders, sparse tensors and forms](StabilizerOrdersSparseTensorsAndForms/) — EP for tensor stabilizers with fixed prime support, three-entry tensor rank, nilpotent structures and diagrams of locally trivial forms. Research notes for review.
+<!-- stabilizer-orders-sparse-tensors-and-forms:end -->
