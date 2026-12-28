@@ -17910,3 +17910,8 @@ Four partial results for review. We passed over 426 and 423 on the strength of f
 <!-- isomorphism-fibres-over-towers:start -->
 - [Isomorphism fibres over towers of fields](IsomorphismFibresOverTowers/) — Nonabelian local fibres, Calabi–Yau twists, multiplication norms and tensor comparison schemes.
 <!-- isomorphism-fibres-over-towers:end -->
+
+
+<!-- signed-isomorphism-proof-audit:start -->
+- [Signed isomorphism proof audit](SignedIsomorphismProofAudit/) — Hypotheses and proof dependencies for tensor comparison, Sylow weights, permutation sections, solvable extensions and semisymmetric graphs.
+<!-- signed-isomorphism-proof-audit:end -->
