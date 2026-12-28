@@ -17870,3 +17870,8 @@ Four partial results for review. We passed over 426 and 423 on the strength of f
 <!-- tensor-order-and-group-extensions:start -->
 - [Tensor order, group extensions and structured witnesses](TensorOrderAndGroupExtensions/) — Research proofs on central radicals, scalar actions on abelian radicals, linear-size tensor reductions, simple matrix Lie algebras and oracle versions of groupy witnesses.
 <!-- tensor-order-and-group-extensions:end -->
+
+
+<!-- black-box-group-isomorphism-beyond-solvability:start -->
+- [Black-box group isomorphism beyond solvability](BlackBoxGroupIsomorphismBeyondSolvability/) — Exact signed counting for abstract permutation group sections, arbitrary solvable radicals with small-index quotient components, and extensions with large projective linear factors.
+<!-- black-box-group-isomorphism-beyond-solvability:end -->
