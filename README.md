@@ -17950,3 +17950,8 @@ Four partial results for review. We passed over 426 and 423 on the strength of f
 <!-- unique-scores-and-isomorphism:start -->
 - [Unique scores and isomorphism](UniqueScoresAndIsomorphism/) — Graph Automorphism and Graph Isomorphism in EP via a unique highest score, prefix selection, affine witnesses and oracle separations. Research notes for review. P versus NP remains open.
 <!-- unique-scores-and-isomorphism:end -->
+
+
+<!-- power-counts-and-witness-separation:start -->
+- [Power counts and witness separation](PowerCountsAndWitnessSeparation/) — EP closure under positive truth tables, tensor isomorphism in ListP, and a strict oracle hierarchy from P to NP. Research notes for review. P versus NP remains open.
+<!-- power-counts-and-witness-separation:end -->
