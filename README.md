@@ -17930,3 +17930,8 @@ Four partial results for review. We passed over 426 and 423 on the strength of f
 <!-- optimal-slice-subspaces-and-witness-complexity:start -->
 - [Optimal slice subspaces and witness complexity](OptimalSliceSubspacesAndWitnessComplexity/) — Local rings at optimal slice tuples, exact witness counts at fixed rank, nonparallel affine recovery, circuit rank distributions and local certificates for equivalence. Research notes for review. P versus NP remains open.
 <!-- optimal-slice-subspaces-and-witness-complexity:end -->
+
+
+<!-- sparse-slice-charts-and-negation-complexity:start -->
+- [Sparse slice charts and negation complexity](SparseSliceChartsAndNegationComplexity/) — Universal equations on optimal slice charts, local coordinate complexity, circuit synthesis, hypergraph clique bounds and signed search. Research notes for review. P versus NP remains open.
+<!-- sparse-slice-charts-and-negation-complexity:end -->
