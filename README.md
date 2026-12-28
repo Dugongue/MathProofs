@@ -18045,3 +18045,8 @@ Four partial results for review. We passed over 426 and 423 on the strength of f
 <!-- permuting-long-binary-flags:start -->
 [Permuting long binary flags](PermutingLongBinaryFlags/README.md) — A single graph reduction under local quotient conditions, GI oracle reductions for solvable block actions and new criteria for symmetry breaking. Written proofs for review. The general reduction to GI remains open.
 <!-- permuting-long-binary-flags:end -->
+
+
+<!-- tensor-isomorphism-and-smooth-fano-hypersurfaces:start -->
+- [Tensor isomorphism, smooth Fano hypersurfaces and stabilizer quotients](TensorIsomorphismAndSmoothFanoHypersurfaces/) — TI among smooth hypersurfaces with naturally matched points over all finite algebras, polynomial permutations with a common square, exact subgroup quotients and Sylow sign reductions.
+<!-- tensor-isomorphism-and-smooth-fano-hypersurfaces:end -->
