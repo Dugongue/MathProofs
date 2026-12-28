@@ -1,0 +1,52 @@
+# A quadratic-dimensional realization of tensor comparisons
+
+Let $A,B,C$ have positive finite dimensions $a,b,c$ over any field $k$. Write $D=C^\vee$ and regard $T\in A\otimes B\otimes C$ as a map $D\to A\otimes B$. Put $G=\mathrm{GL}(A)\times\mathrm{GL}(B)\times\mathrm{GL}(C)$.
+
+**Theorem.** For each $T$ there is a smooth projective geometrically integral rational variety $X_T$ of dimension $\binom{a+b+c+11}{2}-1$. For every pair in this format the natural map
+
+$$
+\{g\in G\mid gT=T'\}\longrightarrow\operatorname{Isom}_k(X_T,X_{T'})
+$$
+
+is an isomorphism of schemes compatible with composition and base extension. The left side uses the full scheme of solutions. No conciseness, separability or smoothness assumption on stabilizers is required.
+
+We adapt the Veronese and blowup method of [Mathieu Florence, *Realisation of linear algebraic groups as automorphism groups*](https://arxiv.org/pdf/2311.04118), especially Propositions 5.1, 6.2 and 7.2 and Remark 6.3. His Theorem 2.1 realizes a prescribed automorphism group scheme. Here a single configuration compares varying tensors, including pairs in distinct geometric orbits.
+
+## The centers
+
+Set $W=Z\oplus A\oplus B\oplus D$, where $Z$ has basis $e_1,\ldots,e_{10}$. Use lines for projectivization. In $V=\Gamma^2W=(W\otimes W)^{\mathfrak S_2}$ write $uv=u\otimes v+v\otimes u$. This identifies the cross term of two distinct summands with their tensor product. The Veronese uses $u\otimes u$, also in characteristic two.
+
+Let $F$ be the complement of the tree with center 10 and successive arms $(1),(2,3),(4,5,6,7,8,9)$. Its vertices have degree at least six. It has trivial automorphism group since the three arm lengths distinguish every vertex of the tree.
+
+Blow up $\mathbf P(V)$ along the disjoint union of the quadratic Veronese of $\mathbf P(W)$ and the projectivizations of the following subspaces.
+
+* Take $k e_i e_j$ for each edge of $F$.
+* Take $k e_i(\sum_{j\ne i}e_j)$ for $i=1,2$, and $e_{10}\langle e_1,e_2\rangle$.
+* Take $e_3A,e_4A,e_5B,e_6B,e_7D,e_8D$.
+* Take the graph $\{e_9d+T(d)\mid d\in D\}$ using the cross term $A\otimes B$.
+
+All these linear spaces have zero diagonal in an adapted basis, excluding every geometric Veronese point. The edge points exclude the two tree edges used in the line at 10. Each sum point has several nonzero coordinates and is distinct from the other and outside that line. The remaining spaces are separated by their distinct $Z$ cross terms. All centers are smooth of codimension at least three. This proves the geometric assertions about the blowup. The block action fixing $Z$ and acting contragrediently on $D$ gives the claimed map by functoriality.
+
+## Recovering the ambient comparison
+
+First work over an algebraically closed field. Under an isomorphism the exceptional divisors become pairwise disjoint primes. At most one image can be nonexceptional. Indeed two such images would descend to hypersurfaces of positive degrees whose intersection has codimension two and hence meets the complement of the centers. At least two target exceptional divisors lie over positive-dimensional centers, from the Veronese and the line at 10. Thus if one image were nonexceptional, another would be an exceptional divisor $E$ over a positive-dimensional center $Y$. The former has class $aH+\sum b_i E_i$ for $a>0$ and $H$ the pulled-back hyperplane. Disjointness makes its restriction to $E$ trivial. Restricting to a projective fibre forces $b_E=0$ by the normal bundle $\mathcal O(-1)$. The remaining restriction pulls back $\mathcal O_Y(a)$, impossible by injectivity of pullback for a projective bundle. Hence the entire exceptional union is preserved.
+
+The isomorphism on complements extends projectively. Removing codimension at least two preserves the Picard group and sections of line bundles on projective space, so the hyperplane generator is preserved by existence of sections and its complete system extends the map. The resulting transformation carries the reduced centers onto each other and its lift agrees everywhere by density. The nonlinear Veronese is distinguished. Its projective stabilizer is $\mathrm{PGL}(W)$ by Florence, Proposition 7.2.
+
+For a local Artin algebra over the algebraically closed field with that residue field, first divide by the lifted geometric comparison just found. The remaining automorphism reduces to the identity. Florence, Proposition 5.1, identifies such automorphisms with ambient ones preserving the smooth center, including disconnected centers. Each component is now fixed topologically and hence as an open and closed subscheme of the center. Proposition 7.2 applies scheme-theoretically. It remains to identify the linear configuration transporter.
+
+## Recovering the blocks
+
+Over the geometric field define the support of a linear center to be the span in $W$ of first contractions of its vector subspace by $W^\vee$. Supports are equivariant. The edge supports are coordinate planes. Sum supports are the planes generated by the two displayed factors. The line at 10 has support $\langle e_{10},e_1,e_2\rangle$. Each block support is its block plus its indicated coordinate line. The graph support contains $D$ and $e_9$ by contraction and lies in $ke_9+A+B+D$.
+
+The lines occurring in at least six supports are exactly the ten coordinate lines in $Z$. Indeed a noncoordinate line in $Z$ occurs in at most one edge plane, two sum planes and the space at 10. A line outside $Z$ occurs in at most two block supports and the graph support. Thus $Z$ and the edge planes, exactly the supports spanned by two distinguished lines, are intrinsic. Rigidity of $F$ fixes every label. Each sum plane is recognized by its unique distinguished line among the remaining planes inside $Z$. Each block center and the graph are recognized by their unique distinguished line among supports outside $Z$.
+
+These component identifications persist over local Artin rings by reduction. Lift the projectivity to an invertible matrix, possible over a local ring. The constant edge supports are still the exact contraction images, so intersections recover the coordinate lines as free summands. The sum planes force the diagonal units on all indices other than 1 to agree and likewise on all indices other than 2. Normalize their common value to one. Paired block supports intersect in exactly $A,B,D$, respectively, also over the ring. Consequently the matrix is block diagonal. For block maps $p,q,r$ the graph condition reads
+
+$$
+(p\otimes q)T=T'r,
+$$
+
+precisely the tensor comparison with third map $(r^{-1})^\vee$. This recovers every comparison uniquely, even over nilpotent thickenings.
+
+Finally the projective Isom scheme is locally of finite type by the graph construction in the Hilbert scheme. After algebraic closure the Artin bijections give isomorphic completed local rings at all closed points, hence étaleness there and everywhere by openness and the Jacobson property. Geometric bijectivity over all algebraically closed extensions makes this étale map a surjective open immersion. Descent proves the theorem. The varieties are birational to projective space, so birational comparison alone would lose the tensor information.

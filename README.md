@@ -17905,3 +17905,8 @@ Four partial results for review. We passed over 426 and 423 on the strength of f
 <!-- oriented-circuits-and-permanent:start -->
 - [Oriented circuits and the permanent](OrientedCircuitsAndPermanent/) — Sharp orbit and depth bounds under even row permutations, partial symmetry and directed permanent witnesses.
 <!-- oriented-circuits-and-permanent:end -->
+
+
+<!-- isomorphism-fibres-over-towers:start -->
+- [Isomorphism fibres over towers of fields](IsomorphismFibresOverTowers/) — Nonabelian local fibres, Calabi–Yau twists, multiplication norms and tensor comparison schemes.
+<!-- isomorphism-fibres-over-towers:end -->
