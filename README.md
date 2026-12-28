@@ -17880,3 +17880,8 @@ Four partial results for review. We passed over 426 and 423 on the strength of f
 <!-- grochow-cartan-symmetries-and-canonical-groups:start -->
 - [Split Cartans, determinant search and finite symmetries](GrochowCartanSymmetriesAndCanonicalGroups/) — Field-model lower bounds, incomparable search problems, finite full symmetry groups and canonical multiplication tables for classes with abelian radical.
 <!-- grochow-cartan-symmetries-and-canonical-groups:end -->
+
+
+<!-- group-isomorphism-and-outer-comparisons:start -->
+- [Group isomorphism, solvable extensions and outer comparisons](GroupIsomorphismAndOuterComparisons/) — Lifting quotient maps, testing generation, canonical tables for nonsplit extensions and linear log-order realizations of tensor symmetries.
+<!-- group-isomorphism-and-outer-comparisons:end -->
