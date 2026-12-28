@@ -17975,3 +17975,8 @@ Four partial results for review. We passed over 426 and 423 on the strength of f
 <!-- coupled-classical-actions-and-moving-alternating-forms:start -->
 - [Coupled classical actions and moving alternating forms](CoupledClassicalActionsAndMovingAlternatingForms/) — One special orthogonal mode for arbitrary diagrams, linked classical actions, moving alternating families and sharp bounds for odd lifts. Research notes for review.
 <!-- coupled-classical-actions-and-moving-alternating-forms:end -->
+
+
+<!-- frobenius-multiplication-and-special-orthogonal-comparison:start -->
+- [Frobenius multiplication and special orthogonal comparison](FrobeniusMultiplicationAndSpecialOrthogonalComparison/) — Special-linear comparison of Frobenius multiplication tensors, the Gorenstein socle degree boundary, and special orthogonal comparison on one matrix algebra and a line. Research notes for review.
+<!-- frobenius-multiplication-and-special-orthogonal-comparison:end -->
