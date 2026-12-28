@@ -17875,3 +17875,8 @@ Four partial results for review. We passed over 426 and 423 on the strength of f
 <!-- black-box-group-isomorphism-beyond-solvability:start -->
 - [Black-box group isomorphism beyond solvability](BlackBoxGroupIsomorphismBeyondSolvability/) — Exact signed counting for abstract permutation group sections, arbitrary solvable radicals with small-index quotient components, and extensions with large projective linear factors.
 <!-- black-box-group-isomorphism-beyond-solvability:end -->
+
+
+<!-- grochow-cartan-symmetries-and-canonical-groups:start -->
+- [Split Cartans, determinant search and finite symmetries](GrochowCartanSymmetriesAndCanonicalGroups/) — Field-model lower bounds, incomparable search problems, finite full symmetry groups and canonical multiplication tables for classes with abelian radical.
+<!-- grochow-cartan-symmetries-and-canonical-groups:end -->
