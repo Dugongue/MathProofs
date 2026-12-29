@@ -18113,3 +18113,10 @@ Four partial results for review. We passed over 426 and 423 on the strength of f
 
 [Results and proofs](IntegralRelationsAndTwoDiagonalExtraction/README.md). Universal bound on the exact copy exponent under arithmetic comparison, interpolation and contractibility of the modular tensor spectrum, high-multiplicity polynomial tests, a stable lower bound for reusing lists, and arbitrary projective schemes on the same examples. The unrestricted two-diagonal implication remains open.
 <!-- integral-relations-and-two-diagonal-extraction:end -->
+
+
+<!-- unambiguous-tensor-isomorphism-and-stabilizer-certificates:start -->
+### Unambiguous tensor isomorphism and stabilizer certificates (research proofs)
+
+[Results and proofs](UnambiguousTensorIsomorphismAndStabilizerCertificates/README.md). Maximal tori from tensor equations, a second-order solvability test, a graph equivalence using Frobenius on weight lines, UP criteria for normal subgroups and simple factors, and reductions of both comparison answers to one square-order predicate. Unrestricted TI in UP remains open.
+<!-- unambiguous-tensor-isomorphism-and-stabilizer-certificates:end -->
