@@ -18622,3 +18622,8 @@ An intrinsic flag, full noncommutative rank and a determinant correction conditi
 <!-- QuantumBoxHeights-QuantumBoxHeights:start -->
 [Exponential-height tests for marginal quantum functionals](QuantumBoxHeights/QuantumBoxHeights.md) — For characteristic-zero domains with any ring seminorm, balanced images give separating tests of exponential height in the weighted box comparison with trivial absolute value. Informal proof.
 <!-- QuantumBoxHeights-QuantumBoxHeights:end -->
+
+
+<!-- VaryingDivision-VaryingDivision:start -->
+[Uniform division descent in varying commutative groups](VaryingDivision/VaryingDivision.md) — Outside positive-dimensional translates modulo the vector part, bounded-degree fibres admit uniform descent for CM abelian quotients. The general case assumes two uniform arithmetic inputs. Informal proof.
+<!-- VaryingDivision-VaryingDivision:end -->
