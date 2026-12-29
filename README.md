@@ -18899,3 +18899,8 @@ An intrinsic quotient carries the determinant condition for a family of unmarked
 <!-- ui-filteredmoments:start -->
 [Bounded-degree equations for orbits of finite p-groups and filtered subspaces](UnambiguousIsomorphism/FilteredMoments.md)
 <!-- ui-filteredmoments:end -->
+
+
+<!-- proof-RayClassValues:start -->
+[Ray class projections](RayClassValues/Projections.md) constructs ordinary Dirichlet values with all conjugate minors nonzero after every intermediate trace. Informal proof in the special-value formulation, following earlier work of Tang.
+<!-- proof-RayClassValues:end -->
