@@ -18582,3 +18582,8 @@ An intrinsic flag, full noncommutative rank and a determinant correction conditi
 <!-- proof-EigenfunctionValues:start -->
 [Eigenfunction value distributions](EigenfunctionValues/EigenfunctionValues.md) proves a total variation limit formula, sparse Fourier criteria and estimates for random eigenbases. Informal proof.
 <!-- proof-EigenfunctionValues:end -->
+
+
+<!-- EulerSystemUniversality-EulerJets:start -->
+[Arbitrary affine schemes in two-pole differential systems](EulerSystemUniversality/EulerJets.md) — The same independent-entry patterns realize all finitely presented affine schemes over the integers as idempotent loci and all their reductions as zero p-curvature loci. A divisibility criterion counts normalized jets. Informal proof.
+<!-- EulerSystemUniversality-EulerJets:end -->
