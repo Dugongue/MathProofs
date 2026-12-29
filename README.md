@@ -19304,3 +19304,8 @@ An intrinsic quotient carries the determinant condition for a family of unmarked
 <!-- proof-SphericalStressDegree:start -->
 [Stress and algebraic degree](SphericalStressDegree/Degree.md) gives an informal proof that the cosine of the Tammes angle has degree below 15^N by contracting stress chains and bounding multidegrees. The bound concerns the value alone.
 <!-- proof-SphericalStressDegree:end -->
+
+
+<!-- proof-HorizontalContacts:start -->
+[Boundary contacts](HorizontalContacts/Contacts.md) applies the Betts and Dogra comparison to recover intersection with each puncture at depth two in positive genus away from the coefficient prime. Informal local theorem with consequences for rational points using their own global torsors.
+<!-- proof-HorizontalContacts:end -->
