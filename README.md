@@ -18999,3 +18999,8 @@ An intrinsic quotient carries the determinant condition for a family of unmarked
 <!-- ui-oppositeradicals:start -->
 [Opposite radicals and simple factors of linear groups](UnambiguousIsomorphism/OppositeRadicals.md)
 <!-- ui-oppositeradicals:end -->
+
+
+<!-- proof-SplitGaps:start -->
+[Waiting time to a split](SplitGaps/SplitGaps.md) deduces a finite-index or frequent-splitting alternative under the degree-uniform frame inequality. Informal conditional proof.
+<!-- proof-SplitGaps:end -->
