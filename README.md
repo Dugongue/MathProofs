@@ -18712,3 +18712,8 @@ An intrinsic flag, full noncommutative rank and a determinant correction conditi
 <!-- ui-arrowlifting:start -->
 [Tensor comparison from generators of a basic algebra](UnambiguousIsomorphism/ArrowLifting.md)
 <!-- ui-arrowlifting:end -->
+
+
+<!-- proof-InverseImageGenus:start -->
+[Genus in independent inverse images](InverseImageGenus/InverseGenus.md) proves a genus growth dichotomy and bounds periods for split maps with a wandering critical point. Informal proof.
+<!-- proof-InverseImageGenus:end -->
