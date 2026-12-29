@@ -18934,3 +18934,8 @@ An intrinsic quotient carries the determinant condition for a family of unmarked
 <!-- proof-FaithfulPrimeReduction:start -->
 [A prime detecting all numerical multipliers](FaithfulPrimeReduction/ScalarDescent.md) gives descent for orders divisible by 2, 3 or 5 and faithful reduction at one prime for any minimal counterexample with that divisibility. Informal partial result.
 <!-- proof-FaithfulPrimeReduction:end -->
+
+
+<!-- VaryingDivision-CompactExcess:start -->
+[Local dimension and excess in maximal compact intersections](VaryingDivision/CompactExcess.md) — Each real dimension threshold forces an algebraic excess of at least half that threshold rounded up, within a finite family of lifted cosets. Informal proof.
+<!-- VaryingDivision-CompactExcess:end -->
