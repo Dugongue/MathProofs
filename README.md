@@ -19374,3 +19374,8 @@ An intrinsic quotient carries the determinant condition for a family of unmarked
 <!-- proof-AlgebraicExponentialLifts:start -->
 [Algebraic extensions before exponentiation over a curve](AlgebraicExponentialLifts/Lifts.md) gives dense transverse exponential points after algebraic lifts when the additive curve has aligned real principal parts at an active pole. Partial result on ProofAtlas 269.
 <!-- proof-AlgebraicExponentialLifts:end -->
+
+
+<!-- proof-FixedRadiusMooreGaps:start -->
+[Fixed-radius Moore gaps](FixedRadiusMooreGaps/Traces.md) proves at least linear diameter defect and superlinear girth excess at every fixed radius at least six. Partial bounds for the undirected case of ProofAtlas 500.
+<!-- proof-FixedRadiusMooreGaps:end -->
