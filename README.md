@@ -19184,3 +19184,8 @@ An intrinsic quotient carries the determinant condition for a family of unmarked
 <!-- VaryingDivision-CompactDegrees:start -->
 [Degrees of maximal compact intersection closures](VaryingDivision/CompactDegrees.md) — Polynomial bounds hold for closures of the intersections, their connected components and the associated conjugation graphs in families of vector extensions. Informal proof.
 <!-- VaryingDivision-CompactDegrees:end -->
+
+
+<!-- FrobeniusRankProfiles-PrimeGaps:start -->
+[Recovering cyclic Frobenius data from analytic ranks](FrobeniusRankProfiles/PrimeGaps.md) — Using the Frobenian classification of Tomar, exact analytic rank recovers the permutation cycle type in the complete graph construction and the leading coefficient distinguishes cyclic classes even at zero gap. Informal proof.
+<!-- FrobeniusRankProfiles-PrimeGaps:end -->
