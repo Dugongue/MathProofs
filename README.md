@@ -18515,3 +18515,8 @@ Five written proofs. External review and priority checks remain open.
 <!-- SharpProjectorLevels-SharpProjectors:start -->
 [Sharp congruence levels for common orthogonal projections](SharpProjectorLevels/SharpProjectors.md) — The uniform threshold in terms of the projector denominator is exact, with rank-two witnesses. A spectral inequality extends to number fields and tensor diagrams. Informal proof.
 <!-- SharpProjectorLevels-SharpProjectors:end -->
+
+
+<!-- ui-corenormalizer:start -->
+[Short chains in the defining-characteristic core](UnambiguousIsomorphism/CoreNormalizer.md)
+<!-- ui-corenormalizer:end -->
