@@ -19164,3 +19164,8 @@ An intrinsic quotient carries the determinant condition for a family of unmarked
 <!-- ui-weightedanchors:start -->
 [Matrix tuples with upper triangular changes of labels](UnambiguousIsomorphism/WeightedAnchors.md)
 <!-- ui-weightedanchors:end -->
+
+
+<!-- QuantumBoxHeights-MatrixCuts:start -->
+[Graph tensors under arbitrary local maps into matrices](QuantumBoxHeights/MatrixCuts.md) — Over the complex numbers a cut formula controls matrix-space rank tests and proves a sharp linear ceiling for crossing bounds from positive sums of those tests. Informal proof.
+<!-- QuantumBoxHeights-MatrixCuts:end -->
