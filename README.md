@@ -18485,3 +18485,8 @@ Five written proofs. External review and priority checks remain open.
 <!-- ScalarAuxiliaryCompression-ScalarCompression:start -->
 [Replacing auxiliary tensors by full scalar tables](ScalarAuxiliaryCompression/ScalarCompression.md) — For duplicated full tables over any field, simultaneous compression preserves comparisons without increasing any leg. Positive tables admit exact prime formulas. Informal proof.
 <!-- ScalarAuxiliaryCompression-ScalarCompression:end -->
+
+
+<!-- BinaryFlatSums-RobustFlatSums:start -->
+[Robust local tests for binary affine flat sums](BinaryFlatSums/RobustFlatSums.md) — For arbitrary abelian coefficients the failure rate on small flats controls distance to realizability linearly, uniformly in the ambient dimension and the coefficient group. Informal proof.
+<!-- BinaryFlatSums-RobustFlatSums:end -->
