@@ -19209,3 +19209,8 @@ An intrinsic quotient carries the determinant condition for a family of unmarked
 <!-- ui-linearsupports:start -->
 [Linear supports and unambiguous certification for projective special linear quotients](UnambiguousIsomorphism/LinearSupports.md)
 <!-- ui-linearsupports:end -->
+
+
+<!-- AnchoredTensorCancellation-DeterminantProducts:start -->
+[Determinant restrictions under tensor products](AnchoredTensorCancellation/DeterminantProducts.md) — In characteristic zero a linear trace condition identifies determinant obstructions to special linear comparison after adjoining a common auxiliary. Informal proof.
+<!-- AnchoredTensorCancellation-DeterminantProducts:end -->
