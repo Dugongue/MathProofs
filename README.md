@@ -19264,3 +19264,8 @@ An intrinsic quotient carries the determinant condition for a family of unmarked
 <!-- proof-IntegralKummerImages:start -->
 [A counterexample to eventual Chabauty–Kim equality](IntegralKummerImages/Counterexample.md) answers ProofAtlas 187 in the negative for the stated projective-line models. It determines every depth and gives arbitrarily many extra rational classes. Informal proof. The proper case remains open.
 <!-- proof-IntegralKummerImages:end -->
+
+
+<!-- proof-SharpIntegralHeights:start -->
+[Integral equation exceptions](SharpIntegralHeights/Equations.md) obtains sharp square-root order for partner height up to X^(877/100), extended to all heights assuming rational abc. Informal partial result on Frey–Mazur.
+<!-- proof-SharpIntegralHeights:end -->
