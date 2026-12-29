@@ -18208,3 +18208,10 @@ These are informal research proofs for review.
 
 Four written research proofs for review.
 <!-- four-slice-schemes-spectral-continuity-nets-and-descent:end -->
+
+
+<!-- companion-diagrams-immanants-paving-dependence:start -->
+### Companion diagrams, immanants, paving and finite dependence
+
+[Four research proofs](CompanionDiagramsImmanantsPavingAndDependence/README.md). A classification of curve companions over all intermediate fields of Galois p-extensions, a sharp asymptotic Hadamard threshold for immanants, the two smallest paving arrangement counts with separate column matroids, and exact criteria for finite dependence approximation. External review pending.
+<!-- companion-diagrams-immanants-paving-dependence:end -->
