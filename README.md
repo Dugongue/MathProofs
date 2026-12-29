@@ -18904,3 +18904,8 @@ An intrinsic quotient carries the determinant condition for a family of unmarked
 <!-- proof-RayClassValues:start -->
 [Ray class projections](RayClassValues/Projections.md) constructs ordinary Dirichlet values with all conjugate minors nonzero after every intermediate trace. Informal proof in the special-value formulation, following earlier work of Tang.
 <!-- proof-RayClassValues:end -->
+
+
+<!-- VaryingDivision-CompactIntersections:start -->
+[Maximal compact intersections in universal vector extensions](VaryingDivision/CompactIntersections.md) — Paired logarithms and the common quotient yield a uniform finite coset cover in families of complex abelian varieties, with a strict dimension bound and no effective constants. Informal proof.
+<!-- VaryingDivision-CompactIntersections:end -->
