@@ -18540,3 +18540,8 @@ Five written proofs. External review and priority checks remain open.
 <!-- ui-abelianedges:start -->
 [Rigid graph comparisons from abelian quotients of edge actions](UnambiguousIsomorphism/AbelianEdges.md)
 <!-- ui-abelianedges:end -->
+
+
+<!-- proof-CurvatureDirections:start -->
+[Directional tests for p-curvature](CurvatureDirections/Directions.md) proves an exact interpolation criterion at unrestricted rank, improved bounds at small rank and a finite test for each geometric reduction. The arithmetic application assumes the external p-curvature result. Informal proof.
+<!-- proof-CurvatureDirections:end -->
