@@ -18380,3 +18380,8 @@ Five written proofs. External review and priority checks remain open.
 <!-- BipartiteInteractionCancellation-Proof:start -->
 [Bipartiteness and cancellation of pair interactions](BipartiteInteractionCancellation/Proof.md) — Bipartite graphs allow arbitrary nonzero catalysts to cancel after duplication of full pairwise tables. Every odd cycle admits a sign counterexample. Informal proof.
 <!-- BipartiteInteractionCancellation-Proof:end -->
+
+
+<!-- proof-CongruenceCuspAverages:start -->
+[Simultaneous cusp averages and the Selberg bound](CongruenceCuspAverages/Selberg.md) gives a level-independent inverse for the cusp coefficients and derives the full congruence quotient statement from the cited rank-two Casimir estimate. This informal proof assumes the external estimate.
+<!-- proof-CongruenceCuspAverages:end -->
