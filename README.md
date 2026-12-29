@@ -18290,3 +18290,8 @@ Five written proofs. External review and priority checks remain open.
 <!-- BoxExperimentCancellation-BoxCancellation:start -->
 [Cancellation of complex catalysts in box experiments](BoxExperimentCancellation/BoxCancellation.md) — Mutual simulation at equal powers recovers nonnegative tables up to parallel slice compression. Equal shapes and full singleton ranks suffice for one-way recovery. Informal proof.
 <!-- BoxExperimentCancellation-BoxCancellation:end -->
+
+
+<!-- CyclotomicInduction-RestrictedInduction:start -->
+[Integral induction with restricted roots of unity](CyclotomicInduction/RestrictedInduction.md) — A decomposition for split groups with abelian normal factor of Hall order or exponent dividing the allowed order gives a Gaussian induction criterion and perfect examples. Informal proof.
+<!-- CyclotomicInduction-RestrictedInduction:end -->
