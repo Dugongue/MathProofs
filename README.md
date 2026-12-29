@@ -18365,3 +18365,8 @@ Five written proofs. External review and priority checks remain open.
 <!-- ui-hiddenkernel:start -->
 [Unambiguous isomorphism from a small point stabilizer in a hidden kernel](UnambiguousIsomorphism/HiddenKernel.md)
 <!-- ui-hiddenkernel:end -->
+
+
+<!-- AnchoredTensorCancellation-Subexponential:start -->
+[Subexponential auxiliary tensors cannot hide a duplicated matrix](AnchoredTensorCancellation/Subexponential.md) — Over every field, equivalence along an unbounded sequence of equal powers with possibly different subexponential auxiliaries forces monomial equivalence of arbitrary rectangular matrices. Informal proof.
+<!-- AnchoredTensorCancellation-Subexponential:end -->
