@@ -18577,3 +18577,8 @@ An intrinsic flag, full noncommutative rank and a determinant correction conditi
 <!-- ui-affineresidual:start -->
 [From graph comparisons with given groups to tensors with only inner symmetries](UnambiguousIsomorphism/AffineResidual.md)
 <!-- ui-affineresidual:end -->
+
+
+<!-- proof-EigenfunctionValues:start -->
+[Eigenfunction value distributions](EigenfunctionValues/EigenfunctionValues.md) proves a total variation limit formula, sparse Fourier criteria and estimates for random eigenbases. Informal proof.
+<!-- proof-EigenfunctionValues:end -->
