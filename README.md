@@ -18707,3 +18707,8 @@ An intrinsic flag, full noncommutative rank and a determinant correction conditi
 <!-- VaryingDivision-IsogenyTransfer:start -->
 [From small isogenies to uniform division by transfer](VaryingDivision/IsogenyTransfer.md) — A determinant argument on commutative quotients of local orders reduces the uniform division assertion for varying families to a bounded isogeny hypothesis. Informal proof.
 <!-- VaryingDivision-IsogenyTransfer:end -->
+
+
+<!-- ui-arrowlifting:start -->
+[Tensor comparison from generators of a basic algebra](UnambiguousIsomorphism/ArrowLifting.md)
+<!-- ui-arrowlifting:end -->
