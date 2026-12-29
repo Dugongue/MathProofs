@@ -18141,3 +18141,10 @@ Four partial results for review. We passed over 426 and 423 on the strength of f
 
 [Three research proofs](CompanionDiagramsMotivicSummandsAndGraphCapacity/README.md). Prescribed companion diagrams over a fixed abelian splitting field, square-zero direct summands for unbounded odd prime powers, and a range of exact entanglement-assisted capacities with identical optimal classical codes and three common theta bounds. Independent review pending.
 <!-- curve-companions-motivic-summands-and-graph-capacity:end -->
+
+
+<!-- depth-three-minimization-tiling-degrees-spherical-packings-and-dynamics:start -->
+### Depth-three minimization, tiling degrees, spherical packings and dynamics
+
+[Research proofs](ProofAtlasCircuitsTilingsPackingAndDynamics/README.md). One-sided randomized hardness for partial circuits and formulas at depth three. Word and domino degrees for groups on which every nonempty shift of finite type has a periodic point. Further results on optimal spherical packings and a weight-two dynamical counterexample on a rational Fano threefold. Independent review pending.
+<!-- depth-three-minimization-tiling-degrees-spherical-packings-and-dynamics:end -->
