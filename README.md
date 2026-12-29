@@ -18772,3 +18772,8 @@ An intrinsic flag, full noncommutative rank and a determinant correction conditi
 <!-- proof-SquareOrderMultipliers:start -->
 [Numerical multipliers of abelian planes of square order](SquareOrderMultipliers/Cyclicity.md) proves cyclicity for arbitrary abelian point groups at square order and a coprime-prime extension for nonscalar actions. Informal proof.
 <!-- proof-SquareOrderMultipliers:end -->
+
+
+<!-- EulerSystemUniversality-FourChains:start -->
+[Four is the first full Jordan block length encoding arbitrary matrix tuples](EulerSystemUniversality/FourChains.md) — Over every commutative ring two coupled chains give constant full pencils preserving all intertwiners and invariant submodules. The multiplier eight for pairs and triples is optimal at length four. Informal proof.
+<!-- EulerSystemUniversality-FourChains:end -->
