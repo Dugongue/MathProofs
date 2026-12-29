@@ -18742,3 +18742,8 @@ An intrinsic flag, full noncommutative rank and a determinant correction conditi
 <!-- QuantumBoxHeights-ValuedMarginals:start -->
 [Geometric marginal costs for nonarchimedean tensors](QuantumBoxHeights/ValuedMarginals.md) — Over arbitrary nonarchimedean fields, a residue criterion gives extension invariance, multiplicativity and normalized additivity for all marginal weights using geometric bases. Informal proof.
 <!-- QuantumBoxHeights-ValuedMarginals:end -->
+
+
+<!-- ui-tupleanchors:start -->
+[Rigid graph comparison from tuple orbits without invariant direct factors](UnambiguousIsomorphism/TupleAnchors.md)
+<!-- ui-tupleanchors:end -->
