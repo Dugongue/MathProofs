@@ -18182,3 +18182,10 @@ These are informal research proofs for review.
 
 [Proof](PrescribedCompanionTowers/Towers.md). Arbitrary maps of finite pointed sets occur as extension maps on the full sets of locally isomorphic forms of one curve along any prescribed chain of intermediate Galois fields in a Galois extension of degree a power of two. This also covers products of independent chains. Ramification is unrestricted and the uniform relative splitting degree four is sharp. Informal research proof for review.
 <!-- nonlinear-companions-prescribed-towers:end -->
+
+
+<!-- paving-arrangements-power-sums-and-jacobians:start -->
+### Paving arrangements, sums of powers and Jacobian companions
+
+[Three research proofs](PavingArrangementsPowerSumsAndJacobians/README.md). The least and second least counts of Rota arrangements in large-rank paving matroids, a uniform positive-characteristic power-sum bound, and prescribed diagrams of companion sets for curves and polarized Jacobians with prime avoidance for isogeny degrees. Independent review pending.
+<!-- paving-arrangements-power-sums-and-jacobians:end -->
