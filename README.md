@@ -18080,3 +18080,8 @@ Four partial results for review. We passed over 426 and 423 on the strength of f
 <!-- observer-budgets-and-common-restrictions:start -->
 [Observer budgets and common restrictions](ObserverBudgetsAndCommonRestrictions/README.md) gives a dense chain of intermediate degrees, a smooth quartic with intermediate sections, exact graph and tensor models, finite product profiles, sharp simultaneous tensor restrictions and a conditional graph reduction for binary flags.
 <!-- observer-budgets-and-common-restrictions:end -->
+
+
+<!-- stanley-tree-reconstruction-from-marks-and-branches:start -->
+- [Stanley tree reconstruction from marks and branches](StanleyTreeReconstructionFromMarksAndBranches/) — Two missing leaves at arbitrary distance, repeated largest centroid branches, reconstruction from indistinguishable marks and extraction through leaf-count collisions.
+<!-- stanley-tree-reconstruction-from-marks-and-branches:end -->
