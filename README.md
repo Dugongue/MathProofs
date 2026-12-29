@@ -18964,3 +18964,8 @@ An intrinsic quotient carries the determinant condition for a family of unmarked
 <!-- FiniteTwistSeparation-SeparatedPowers:start -->
 [Finite separation of powers of commuting twists](FiniteTwistSeparation/SeparatedPowers.md) — Sparse observations at arbitrary distinct exponents force simultaneous finite transported decompositions, with a bound polynomial in the sparsity for fixed twists and coefficient degrees. Informal proof.
 <!-- FiniteTwistSeparation-SeparatedPowers:end -->
+
+
+<!-- FiniteTwistSeparation-TwoTwists:start -->
+[Sharp observation counts for two twists](FiniteTwistSeparation/TwoTwists.md) — The optimal counts for arbitrary observation times are twice the support bound plus two, or the multiset mass bound plus two. Informal proof.
+<!-- FiniteTwistSeparation-TwoTwists:end -->
