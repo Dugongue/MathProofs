@@ -19538,3 +19538,23 @@ These proofs establish joint character encodings up to central scalars, a finite
 - [Hidden sums over finite fields with arbitrary cubic parts](DeterminantTransportAndParity/Descended.md)
 - [A cross-characteristic obstruction to tensor markers for affine orientation](DeterminantTransportAndParity/CrossCharacteristic-v2.md)
 <!-- proof-DeterminantTransportAndParity:end -->
+
+
+<!-- proof-TensorDeterminantComparisons:start -->
+### Intermediate tensor determinant problems and their reduction orders
+
+A catalogue and eleven proofs compare simultaneous determinant tests, automorphism coverage, oriented flags, and marked code and slice equivalence. They give unconditional many-one reductions and exact comparison criteria under specified restrictions on profile processing or witness preservation. Unrestricted degree separation remains open.
+
+- [A catalogue of intermediate determinant problems and their reductions](TensorDeterminantComparisons/Catalogue.md)
+- [A classification of two determinant conditions by matrix pencils](TensorDeterminantComparisons/TwoConditions.md)
+- [Four subspaces and arbitrarily large intervals of determinant comparisons](TensorDeterminantComparisons/FourSubspaces.md)
+- [Comparing the four-subspace family with every plain arrangement](TensorDeterminantComparisons/BetweenPlanes.md)
+- [When a prescribed automorphism value fits into a correction problem](TensorDeterminantComparisons/AutomorphismValues.md)
+- [Two independent widths for oriented flags over the ternary field](TensorDeterminantComparisons/FlagWidths.md)
+- [Removing coherent lifts from the order on oriented flags](TensorDeterminantComparisons/ArbitraryLifts.md)
+- [Demanding determinant values and determinant motion together](TensorDeterminantComparisons/Coverage.md)
+- [Subspace coverage in determinant profiles](TensorDeterminantComparisons/CoveragePlanes.md)
+- [Affine determinant probes at prime powers](TensorDeterminantComparisons/AffineProbes.md)
+- [Signed code equivalence from high-rank movable slices](TensorDeterminantComparisons/MovingCodes.md)
+- [A signed code comparison for matrix lists with a small residual span](TensorDeterminantComparisons/ResidualFrames.md)
+<!-- proof-TensorDeterminantComparisons:end -->
