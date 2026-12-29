@@ -19299,3 +19299,8 @@ An intrinsic quotient carries the determinant condition for a family of unmarked
 <!-- proof-TammesDeterminant:start -->
 [Spherical separation](TammesDeterminant/Distance.md) gives the optimal angle and one packing at every size using determinants and univariate roots. Informal exact formula of singly exponential size, with no claim of priority or efficient evaluation.
 <!-- proof-TammesDeterminant:end -->
+
+
+<!-- proof-SphericalStressDegree:start -->
+[Stress and algebraic degree](SphericalStressDegree/Degree.md) gives an informal proof that the cosine of the Tammes angle has degree below 15^N by contracting stress chains and bounding multidegrees. The bound concerns the value alone.
+<!-- proof-SphericalStressDegree:end -->
