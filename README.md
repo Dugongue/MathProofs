@@ -18874,3 +18874,8 @@ An intrinsic flag, full noncommutative rank and a determinant correction conditi
 
 An intrinsic quotient carries the determinant condition for a family of unmarked cubes. One ordinary tensor comparison suffices for logarithmic quotient dimension or an intrinsic filtration with logarithmic jumps. A related construction preserves every determinant character over each fixed finite field, even with scalar paired endomorphism algebras. The unrestricted reduction remains open.
 <!-- special-linear-comparison-on-odd-cubes:end -->
+
+
+<!-- ui-sylowmodes:start -->
+[Unambiguous tensor isomorphism from large Sylow subgroups in two modes](UnambiguousIsomorphism/SylowModes.md)
+<!-- ui-sylowmodes:end -->
