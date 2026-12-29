@@ -18852,3 +18852,8 @@ An intrinsic flag, full noncommutative rank and a determinant correction conditi
 <!-- EulerSystemUniversality-CubicCenter:start -->
 [The center of the cubic three-matrix algebra](EulerSystemUniversality/CubicCenter.md) — Integral central equation for the additive and multiplicative family, split matrix charts and the Azumaya locus in every characteristic. Informal proof.
 <!-- EulerSystemUniversality-CubicCenter:end -->
+
+
+<!-- QuantumBoxHeights-GaloisCatalysts2:start -->
+[Optimal integral catalysts for weighted trace tensors](QuantumBoxHeights/GaloisCatalysts2.md) — Subgroups of the Galois group determine the sharp common catalyst dimensions, with examples of factorial cost. Informal proof.
+<!-- QuantumBoxHeights-GaloisCatalysts2:end -->
