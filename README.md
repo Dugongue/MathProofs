@@ -18495,3 +18495,8 @@ Five written proofs. External review and priority checks remain open.
 <!-- AnchoredTensorCancellation-ScalarAuxiliaries:start -->
 [Reducing arbitrary auxiliary tensors to matrices](AnchoredTensorCancellation/ScalarAuxiliaries.md) — Duplicated matrices admit simultaneous auxiliary compression even for disconnected supports. Integer polynomial multipliers characterize all eight dimension bounds. Informal proof.
 <!-- AnchoredTensorCancellation-ScalarAuxiliaries:end -->
+
+
+<!-- ui-smallmotion:start -->
+[Unambiguous recognition and canonization from primitive actions of small motion](UnambiguousIsomorphism/SmallMotion.md)
+<!-- ui-smallmotion:end -->
