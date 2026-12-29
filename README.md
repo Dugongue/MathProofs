@@ -18345,3 +18345,8 @@ Five written proofs. External review and priority checks remain open.
 <!-- AnchoredTensorCancellation-AllMatrices:start -->
 [Catalytic cancellation for all duplicated matrices](AnchoredTensorCancellation/AllMatrices.md) — For arbitrary rectangular matrices over any field, local equivalence of duplicated tensors at equal positive powers with a common nonzero catalyst is equivalent to monomial equivalence of the matrices. Informal proof.
 <!-- AnchoredTensorCancellation-AllMatrices:end -->
+
+
+<!-- MixedRatioCancellation-Proof:start -->
+[Mixed ratios and cancellation of duplicated arrays](MixedRatioCancellation/Proof.md) — For full arrays of order at least three with separating mixed ratios, duplicated arrays cancel arbitrary nonzero catalysts. Over the complex numbers the corresponding box experiments recover the array up to local roots of unity and relabelling. Informal proof.
+<!-- MixedRatioCancellation-Proof:end -->
