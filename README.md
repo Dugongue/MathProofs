@@ -19429,3 +19429,8 @@ An intrinsic quotient carries the determinant condition for a family of unmarked
 <!-- ExponentialCylinderDensity-PoleOrders:start -->
 [Exponential points on cylinders with unequal pole orders](ExponentialCylinderDensity/PoleOrders.md) — Transverse density on cylinders with a dominant surface projection and a rational leading direction, using a sector estimate for integer values. Informal proof.
 <!-- ExponentialCylinderDensity-PoleOrders:end -->
+
+
+<!-- SymmetricIntegralLoci-RegularConfigurations:start -->
+[Prescribed Chabauty–Kim loci with regular irreducible boundary](SymmetricIntegralLoci/RegularConfigurations.md) — Realizes a prescribed finite rational configuration up to dilation, together with infinity, at every depth and every odd good prime. Only infinity is integral. Informal proof.
+<!-- SymmetricIntegralLoci-RegularConfigurations:end -->
