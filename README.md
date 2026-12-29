@@ -19294,3 +19294,8 @@ An intrinsic quotient carries the determinant condition for a family of unmarked
 <!-- proof-UniformIntegralCandidates:start -->
 [Uniform candidates](UniformIntegralCandidates/Candidates.md) proves simultaneous bounds and equality for most coefficients when there are at least three rational blocks of punctures. Informal proof.
 <!-- proof-UniformIntegralCandidates:end -->
+
+
+<!-- proof-TammesDeterminant:start -->
+[Spherical separation](TammesDeterminant/Distance.md) gives the optimal angle and one packing at every size using determinants and univariate roots. Informal exact formula of singly exponential size, with no claim of priority or efficient evaluation.
+<!-- proof-TammesDeterminant:end -->
