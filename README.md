@@ -19364,3 +19364,8 @@ An intrinsic quotient carries the determinant condition for a family of unmarked
 <!-- proof-ExponentialCodimensionThree:start -->
 [Exponential-algebraic closedness through codimension three](ExponentialCodimensionThree/Existence.md) proves existence for free rotund varieties of codimension at most three in any dimension and hence all cases of ProofAtlas 269 with n at most three. The unrestricted question remains open in this argument.
 <!-- proof-ExponentialCodimensionThree:end -->
+
+
+<!-- proof-OddSpectralPairs:start -->
+[Removing a factor of two from odd spectral pairs](OddSpectralPairs/Reduction.md) proves a reduction for odd cardinalities on certain cyclic groups of order twice a product of two odd prime powers, with common tiling complements and a real-line application. Partial result on ProofAtlas 471.
+<!-- proof-OddSpectralPairs:end -->
