@@ -18510,3 +18510,8 @@ Five written proofs. External review and priority checks remain open.
 <!-- ui-subdirectlifting:start -->
 [Lifting comparisons from tuple orbits by subdirect products](UnambiguousIsomorphism/SubdirectLifting.md)
 <!-- ui-subdirectlifting:end -->
+
+
+<!-- SharpProjectorLevels-SharpProjectors:start -->
+[Sharp congruence levels for common orthogonal projections](SharpProjectorLevels/SharpProjectors.md) — The uniform threshold in terms of the projector denominator is exact, with rank-two witnesses. A spectral inequality extends to number fields and tensor diagrams. Informal proof.
+<!-- SharpProjectorLevels-SharpProjectors:end -->
