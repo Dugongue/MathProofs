@@ -18325,3 +18325,8 @@ Five written proofs. External review and priority checks remain open.
 <!-- AnchoredTensorCancellation-ThinSupports:start -->
 [Thin supports and subexponential auxiliary dimensions](AnchoredTensorCancellation/ThinSupports.md) — For matrices with distinct row and column neighborhoods, duplicated tensor powers recover the matrix up to monomial equivalence even with different subexponential auxiliaries. Informal proof.
 <!-- AnchoredTensorCancellation-ThinSupports:end -->
+
+
+<!-- ui-idealizerorbits:start -->
+[Idealizer units in unambiguous tensor comparison](UnambiguousIsomorphism/IdealizerOrbits.md)
+<!-- ui-idealizerorbits:end -->
