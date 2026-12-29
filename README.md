@@ -18360,3 +18360,8 @@ Five written proofs. External review and priority checks remain open.
 <!-- ui-partialisomorphismtables:start -->
 [Unambiguous orbit tables for partially specified isomorphisms](UnambiguousIsomorphism/PartialIsomorphismTables.md)
 <!-- ui-partialisomorphismtables:end -->
+
+
+<!-- ui-hiddenkernel:start -->
+[Unambiguous isomorphism from a small point stabilizer in a hidden kernel](UnambiguousIsomorphism/HiddenKernel.md)
+<!-- ui-hiddenkernel:end -->
