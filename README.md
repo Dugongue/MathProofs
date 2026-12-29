@@ -19284,3 +19284,8 @@ An intrinsic quotient carries the determinant condition for a family of unmarked
 <!-- proof-FiniteIdentification:start -->
 [Finite global identification](FiniteIdentification/Identification.md) proves a finite support bound and stability test for the finite-alphabet hierarchical case with the stated observability and positivity assumptions. Informal partial result.
 <!-- proof-FiniteIdentification:end -->
+
+
+<!-- proof-MinimalCubicBoundary:start -->
+[Regular cubic boundary](MinimalCubicBoundary/Cubic.md) gives a counterexample to ProofAtlas 187 with irreducible regular boundary, determines all depths at three and proves that a coordinate change cannot restore simultaneous integrality. Informal proof.
+<!-- proof-MinimalCubicBoundary:end -->
