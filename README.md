@@ -18562,3 +18562,8 @@ Five written proofs. External review and priority checks remain open.
 
 An intrinsic flag, full noncommutative rank and a determinant correction condition give a reduction from special-linear to ordinary three-tensor decision over varying finite fields. Further proofs give the single-copy and positive-power criteria for duplicated matrices and an exponential size bound for algebraically equivariant encodings. These informal results leave the unrestricted reduction open.
 <!-- determinants-and-tensor-cancellation:end -->
+
+
+<!-- SparseCompletionCounts-FlatProbes:start -->
+[A prescribed first detecting size for flat sparse completions](SparseCompletionCounts/FlatProbes.md) — For any prime, finite free integral algebras of fixed rank give sparse patterns agreeing over every chain ring, with arbitrarily large minimal distinguishing rings at that prime alone. Informal proof.
+<!-- SparseCompletionCounts-FlatProbes:end -->
