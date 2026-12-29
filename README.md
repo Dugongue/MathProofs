@@ -18430,3 +18430,8 @@ Five written proofs. External review and priority checks remain open.
 <!-- proof-LocalOperatorBounds:start -->
 [Local operator bounds from cuspidal coefficients](LocalOperatorBounds/LocalOperators.md) derives temperedness at all places and norm domination for matrices on finite products from the cited spectral estimate. Informal proof conditional on that estimate.
 <!-- proof-LocalOperatorBounds:end -->
+
+
+<!-- CocycleCorrection-CocycleCorrection:start -->
+[Correcting finite cocycles and almost associative group extensions](CocycleCorrection/CocycleCorrection.md) — Normalized mean estimates in all cochain degrees give a linear correction bound for quasigroups with a specified kernel and quotient. Informal proof.
+<!-- CocycleCorrection-CocycleCorrection:end -->
