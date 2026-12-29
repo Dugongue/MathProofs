@@ -18070,3 +18070,8 @@ Four partial results for review. We passed over 426 and 423 on the strength of f
 <!-- graph-evasiveness-through-orbits-and-block-restrictions:start -->
 - [Graph evasiveness through orbits and block restrictions](GraphEvasivenessThroughOrbitsAndBlockRestrictions/) — Sufficient conditions from matchings, spanning cycles, linear forests and circulant layers, with lower bounds from equal cells and vertex attachments.
 <!-- graph-evasiveness-through-orbits-and-block-restrictions:end -->
+
+
+<!-- exact-bipartite-matching-expansion-and-neutral-switches:start -->
+- [Exact bipartite matching from expansion and neutral switches](ExactBipartiteMatchingExpansionAndNeutralSwitches/) — Logarithmic proximity and sharp periodic interiors, exact algorithms on expanding unions of sparse colors, balanced optimal cuts, terminal compression and simultaneous quotas.
+<!-- exact-bipartite-matching-expansion-and-neutral-switches:end -->
