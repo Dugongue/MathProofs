@@ -19124,3 +19124,8 @@ An intrinsic quotient carries the determinant condition for a family of unmarked
 <!-- ui-alternatingquotients:start -->
 [Certifying large alternating quotients without a splitting assumption](UnambiguousIsomorphism/AlternatingQuotients.md)
 <!-- ui-alternatingquotients:end -->
+
+
+<!-- proof-FourSeventhsPlanar:start -->
+[Four sevenths for noncyclic multipliers](FourSeventhsPlanar/FourSevenths.md) isolates exactly five factors and applies reciprocal spacing to their angles. Informal partial result on abelian planar orders.
+<!-- proof-FourSeventhsPlanar:end -->
