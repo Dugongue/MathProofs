@@ -18127,3 +18127,10 @@ Four partial results for review. We passed over 426 and 423 on the strength of f
 
 [Results and proofs](FunctorialityAndUniversalFanoSchemes/README.md). A fixed smooth cubic for finite covers and exceptional parameters, an exact excursion threshold, conductor and degree bounds, and arbitrary extension patterns for isomorphism of Fano forms with prescribed plane schemes. The exceptional and simultaneous cuspidal realizations are conditional on the cited preprint assertions.
 <!-- functoriality-and-universal-fano-incidence:end -->
+
+
+<!-- mapping-degrees-integral-lines-fields-and-gram-ranks:start -->
+### Mapping degrees, integral lines, fields of isomorphism and Gram ranks
+
+[Research proofs](FieldsOfIsomorphismLinesGramRanksAndDegrees/README.md). Fixed aspherical mapping degree targets from dimension six and simultaneous realization against a prescribed family. Further results concern integral lines avoiding a smooth divisor, exact isomorphism fields of curves, spaces of planes over the integers, Hilbert functors over finite fields and strictly positive Gram instances. Independent review pending.
+<!-- mapping-degrees-integral-lines-fields-and-gram-ranks:end -->
