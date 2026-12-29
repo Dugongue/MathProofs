@@ -18275,3 +18275,8 @@ Five written proofs. External review and priority checks remain open.
 
 [Research proofs](ExactMatchingInterfaces/README.md). Polynomial-time rounding of very short fractional cycles and construction of an approximate reference matching under a small-cut hypothesis. Exact algorithms for restricted spectra, decompositions and cut certificates. The unrestricted deterministic polynomial-time problem remains open here. Independent review pending.
 <!-- exact-bipartite-matching-short-cycles-and-sparse-cuts:end -->
+
+
+<!-- AnchoredTensorCancellation-AnchoredColumns:start -->
+[Catalytic cancellation for duplicated matrices with a full column](AnchoredTensorCancellation/AnchoredColumns.md) — Over any field, a nonzero four-leg catalyst cancels at equal positive powers when the matrices have no zero rows or columns and one has a full row or column. Informal proof.
+<!-- AnchoredTensorCancellation-AnchoredColumns:end -->
