@@ -19439,3 +19439,8 @@ An intrinsic quotient carries the determinant condition for a family of unmarked
 <!-- ExponentialCylinderDensity-IrrationalPoles:start -->
 [Phase restrictions at irrational poles of exponential cylinders](ExponentialCylinderDensity/IrrationalPoles.md) — Derives transverse density criteria from subleading directions and the shape of the Newton polygon. Informal proof.
 <!-- ExponentialCylinderDensity-IrrationalPoles:end -->
+
+
+<!-- ExactAlternatingQuotients-CyclicFour:start -->
+[Alternating quotient minima with cyclic kernel of order four](ExactAlternatingQuotients/CyclicFour.md) — Gives exact eventual orders for binary structures and simple graphs, with an extra layer forced for graphs in odd degree. Informal proof.
+<!-- ExactAlternatingQuotients-CyclicFour:end -->
