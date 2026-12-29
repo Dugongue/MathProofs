@@ -19314,3 +19314,8 @@ An intrinsic quotient carries the determinant condition for a family of unmarked
 <!-- proof-RankOneSpectra:start -->
 [Spectral rationality](RankOneSpectra/Finiteness.md) proves rank-one finiteness for normalized spectra of primitive integer sets of prime cardinality and a consequence for measurable sets with prime period. Informal partial result on the one-dimensional Fuglede conjecture.
 <!-- proof-RankOneSpectra:end -->
+
+
+<!-- proof-ExponentialCurveIntersections:start -->
+[Exponential intersections](ExponentialCurveIntersections/Curves.md) proves a sharp growth law on a product of a free hypersurface and torus curve with algebraic exclusions, and density for free rotund varieties with one-dimensional multiplicative projection. Informal partial result.
+<!-- proof-ExponentialCurveIntersections:end -->
