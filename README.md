@@ -18919,3 +18919,8 @@ An intrinsic quotient carries the determinant condition for a family of unmarked
 <!-- ui-oddsylow:start -->
 [Recovering a permutation group from a Sylow subgroup at a fixed odd prime](UnambiguousIsomorphism/OddSylow.md)
 <!-- ui-oddsylow:end -->
+
+
+<!-- ui-normalcore:start -->
+[Removing the normal p-core of bounded exponent-p class from graph comparisons](UnambiguousIsomorphism/NormalCore.md)
+<!-- ui-normalcore:end -->
