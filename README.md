@@ -18827,3 +18827,8 @@ An intrinsic flag, full noncommutative rank and a determinant correction conditi
 <!-- VaryingDivision-LocalCosets:start -->
 [A finite coset bound for moving division groups in vector extensions](VaryingDivision/LocalCosets.md) — A uniform local logarithm bound yields uniform intersection counts for nondegenerate curves in fixed universal vector extensions with the specified rank and degree restrictions. Informal proof.
 <!-- VaryingDivision-LocalCosets:end -->
+
+
+<!-- ui-sylowintersections:start -->
+[Sylow intersections and unambiguous comparison with odd-index projections](UnambiguousIsomorphism/SylowIntersections.md)
+<!-- ui-sylowintersections:end -->
