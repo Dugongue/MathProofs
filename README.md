@@ -19059,3 +19059,8 @@ An intrinsic quotient carries the determinant condition for a family of unmarked
 <!-- ui-twohomogeneous:start -->
 [Detecting proper overgroups of two-homogeneous groups](UnambiguousIsomorphism/TwoHomogeneous.md)
 <!-- ui-twohomogeneous:end -->
+
+
+<!-- proof-FreyDensity:start -->
+[Almost all rational invariants in the Frey–Mazur problem](FreyDensity/FreyDensity.md) gives a conditional density-one bound with unrestricted partner height and an unconditional estimate on varying modular surfaces in polynomial height ranges. Informal proof.
+<!-- proof-FreyDensity:end -->
