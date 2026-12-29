@@ -18120,3 +18120,10 @@ Four partial results for review. We passed over 426 and 423 on the strength of f
 
 [Results and proofs](UnambiguousTensorIsomorphismAndStabilizerCertificates/README.md). Maximal tori from tensor equations, a second-order solvability test, a graph equivalence using Frobenius on weight lines, UP criteria for normal subgroups and simple factors, and reductions of both comparison answers to one square-order predicate. Unrestricted TI in UP remains open.
 <!-- unambiguous-tensor-isomorphism-and-stabilizer-certificates:end -->
+
+
+<!-- functoriality-and-universal-fano-incidence:start -->
+### Functoriality and universal Fano incidence (research proofs)
+
+[Results and proofs](FunctorialityAndUniversalFanoSchemes/README.md). A fixed smooth cubic for finite covers and exceptional parameters, an exact excursion threshold, conductor and degree bounds, and arbitrary extension patterns for isomorphism of Fano forms with prescribed plane schemes. The exceptional and simultaneous cuspidal realizations are conditional on the cited preprint assertions.
+<!-- functoriality-and-universal-fano-incidence:end -->
