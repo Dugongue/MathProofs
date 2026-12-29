@@ -18470,3 +18470,8 @@ Five written proofs. External review and priority checks remain open.
 <!-- proof-FiveEisensteinAngles:start -->
 [Five Eisenstein angles](FiveEisensteinAngles/PlanarAngles.md) bounds the count of abelian planar orders with noncyclic numerical multiplier group by $O_\epsilon(X^{74/125+\epsilon})$. The argument is informal and the prime-power conjecture remains open.
 <!-- proof-FiveEisensteinAngles:end -->
+
+
+<!-- SparseCompletionCounts-UnitDegrees:start -->
+[Exact degrees for integral isomorphism of sparse completions](SparseCompletionCounts/UnitDegrees.md) — Rank-two patterns agree over every field and finite ring. The least extension degree giving an integral isomorphism can be exponential in the side lengths. Informal proof.
+<!-- SparseCompletionCounts-UnitDegrees:end -->
