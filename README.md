@@ -18550,3 +18550,8 @@ Five written proofs. External review and priority checks remain open.
 <!-- SparseCompletionCounts-FiniteProbes:start -->
 [Sharp sizes of finite rings detecting unequal completion counts](SparseCompletionCounts/FiniteProbes.md) — Sparse rank-two patterns agree on all chain rings while two minimal local rings give opposite count inequalities. Image subtraction also gives a general finite test. Informal proof.
 <!-- SparseCompletionCounts-FiniteProbes:end -->
+
+
+<!-- WeightedBoxSpectra-IntegralBoxSpectra:start -->
+[Weighted box experiments and tensor spectral points](WeightedBoxSpectra/IntegralBoxSpectra.md) — For trivial comparison absolute value, bounded or shrinkable height gives the ordinary spectrum after normalization. Matrix-space slopes work for arbitrary seminorm heights. Face exhaustion assumes a rectangular rank bound. Informal proof.
+<!-- WeightedBoxSpectra-IntegralBoxSpectra:end -->
