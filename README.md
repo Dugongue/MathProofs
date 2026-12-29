@@ -18607,3 +18607,8 @@ An intrinsic flag, full noncommutative rank and a determinant correction conditi
 <!-- proof-ConductorPaths:start -->
 [Conditioning on CM coordinates by Hecke paths](ConductorPaths/ConductorPaths.md) proves unconditional joint equidistribution for separated conductor depths, including repeated CM fields. Informal proof.
 <!-- proof-ConductorPaths:end -->
+
+
+<!-- ui-nestedmotion:start -->
+[Product actions on nested objects and graphs with a distinguished vertex set](UnambiguousIsomorphism/NestedMotion.md)
+<!-- ui-nestedmotion:end -->
