@@ -18994,3 +18994,8 @@ An intrinsic quotient carries the determinant condition for a family of unmarked
 <!-- ui-alternatingproducts:start -->
 [Testing alternating product actions by localized overgroups](UnambiguousIsomorphism/AlternatingProducts.md)
 <!-- ui-alternatingproducts:end -->
+
+
+<!-- ui-oppositeradicals:start -->
+[Opposite radicals and simple factors of linear groups](UnambiguousIsomorphism/OppositeRadicals.md)
+<!-- ui-oppositeradicals:end -->
