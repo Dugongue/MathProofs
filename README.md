@@ -19404,3 +19404,8 @@ An intrinsic quotient carries the determinant condition for a family of unmarked
 <!-- proof-ExponentialConeComponent:start -->
 [Exponential points from a component at infinity](ExponentialConeComponent/Component.md) gives transverse points with a lower counting bound in arbitrary dimensions when an additive cone component meets each complementary rational plane trivially. Partial result on ProofAtlas 269.
 <!-- proof-ExponentialConeComponent:end -->
+
+
+<!-- proof-PrimaryDigitDeterminant:start -->
+[Simultaneous spectral determinant and digit compression](PrimaryDigitDeterminant/Compression.md) bounds active levels of each odd primary coordinate and proves a tiling lift. Application to three distinct primes with arbitrary exponents when the cardinality is below the square of the largest prime. Partial result for ProofAtlas 471.
+<!-- proof-PrimaryDigitDeterminant:end -->
