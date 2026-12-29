@@ -18400,3 +18400,8 @@ Five written proofs. External review and priority checks remain open.
 <!-- AnchoredTensorCancellation-ConnectedFactorization:start -->
 [Unique Kronecker factorization of connected weighted bipartite graphs](AnchoredTensorCancellation/ConnectedFactorization.md) — Connected matrices over any field have unique indecomposable factors up to permutations and row and column scalings. This includes real and complex Hadamard matrices. Informal proof.
 <!-- AnchoredTensorCancellation-ConnectedFactorization:end -->
+
+
+<!-- proof-JointColourCutoff:start -->
+[Cutoff with commuting edge colours](JointColourCutoff/CommutingColours.md) proves a joint Gaussian profile under a spectral density criterion. The component entropies include the loss from linked quotient actions. This informal proof covers a special case of the transitive expander question.
+<!-- proof-JointColourCutoff:end -->
