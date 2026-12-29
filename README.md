@@ -18782,3 +18782,8 @@ An intrinsic flag, full noncommutative rank and a determinant correction conditi
 <!-- QuantumBoxHeights-IntegralDescent:start -->
 [Exact integral descent with a shared diagonal](QuantumBoxHeights/IntegralDescent.md) — Integral tensor restrictions over isometric field extensions descend with a fixed shared diagonal for all products of a finite menu. Ground-field costs recover the geometric limit. Informal proof.
 <!-- QuantumBoxHeights-IntegralDescent:end -->
+
+
+<!-- proof-ArborealIndex:start -->
+[Simple primes and the quadratic arboreal index](ArborealIndex/ArborealIndex.md) proves a conditional reduction to eventual stability, with the surface hypothesis removed in three cases. Informal proof.
+<!-- proof-ArborealIndex:end -->
