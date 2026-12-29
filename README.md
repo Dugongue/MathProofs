@@ -18395,3 +18395,8 @@ Five written proofs. External review and priority checks remain open.
 <!-- ui-commutingunits:start -->
 [Canonical cosets for two commuting unit groups and tensor comparisons](UnambiguousIsomorphism/CommutingUnits.md)
 <!-- ui-commutingunits:end -->
+
+
+<!-- AnchoredTensorCancellation-ConnectedFactorization:start -->
+[Unique Kronecker factorization of connected weighted bipartite graphs](AnchoredTensorCancellation/ConnectedFactorization.md) — Connected matrices over any field have unique indecomposable factors up to permutations and row and column scalings. This includes real and complex Hadamard matrices. Informal proof.
+<!-- AnchoredTensorCancellation-ConnectedFactorization:end -->
