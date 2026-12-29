@@ -19289,3 +19289,8 @@ An intrinsic quotient carries the determinant condition for a family of unmarked
 <!-- proof-MinimalCubicBoundary:start -->
 [Regular cubic boundary](MinimalCubicBoundary/Cubic.md) gives a counterexample to ProofAtlas 187 with irreducible regular boundary, determines all depths at three and proves that a coordinate change cannot restore simultaneous integrality. Informal proof.
 <!-- proof-MinimalCubicBoundary:end -->
+
+
+<!-- proof-UniformIntegralCandidates:start -->
+[Uniform candidates](UniformIntegralCandidates/Candidates.md) proves simultaneous bounds and equality for most coefficients when there are at least three rational blocks of punctures. Informal proof.
+<!-- proof-UniformIntegralCandidates:end -->
