@@ -1,0 +1,2222 @@
+\documentclass[11pt,oneside]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[letterpaper,margin=1.22in]{geometry}
+\usepackage{microtype}
+\usepackage[hidelinks,pdfauthor={},pdftitle={Canonical multiplication tables for groups with central solvable radical},pdfcreator={},pdfproducer={}]{hyperref}
+\ifdefined\pdfinfoomitdate\pdfinfoomitdate=1\fi
+\ifdefined\pdftrailerid\pdftrailerid{}\fi
+\ifdefined\pdfsuppressptexinfo\pdfsuppressptexinfo=15\fi
+\setlength{\emergencystretch}{3em}
+\setlength{\parskip}{.17em}
+\linespread{1.08}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{proposition}[theorem]{Proposition}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+\newtheorem{remark}[theorem]{Remark}
+\DeclareMathOperator{\Aut}{Aut}
+\DeclareMathOperator{\End}{End}
+\DeclareMathOperator{\Hom}{Hom}
+\DeclareMathOperator{\Out}{Out}
+\DeclareMathOperator{\Inn}{Inn}
+\DeclareMathOperator{\Iso}{Iso}
+\DeclareMathOperator{\Rad}{Rad}
+\DeclareMathOperator{\Soc}{Soc}
+\DeclareMathOperator{\Sym}{Sym}
+\DeclareMathOperator{\GL}{GL}
+\DeclareMathOperator{\im}{im}
+\DeclareMathOperator{\ord}{ord}
+\DeclareMathOperator{\Mat}{Mat}
+\DeclareMathOperator{\Stab}{Stab}
+\newcommand{\FF}{\mathbb F}
+\newcommand{\ZZ}{\mathbb Z}
+\newcommand{\QQ}{\mathbb Q}
+\newcommand{\arx}[1]{\href{https://arxiv.org/abs/#1}{arXiv\kern.12em#1}}
+\newcommand{\doi}[1]{\href{https://doi.org/#1}{doi\kern.12em#1}}
+\setcounter{tocdepth}{1}
+\title{\bfseries Canonical multiplication tables for groups\\ with central solvable radical}
+\author{}
+\date{}
+\begin{document}
+\maketitle
+\vspace{-3.5em}
+\begin{abstract}
+We give a deterministic polynomial-time algorithm that takes a finite
+group with central solvable radical in the multiplication-table model
+and returns a canonical multiplication table, an isomorphism to that
+table, and generators of the automorphism group. There is no bound on
+the lengths of the permutation orbits on the simple factors of the
+socle of the quotient. We encode the extension by its images in
+cyclic coefficient groups. Restriction to Sylow preimages and a
+family of generators with polynomially bounded product of orders
+give an encoding on logarithmically many points. We then recover a
+single canonical extension by choosing bases in quotients of the
+coefficient images. The construction extends to abelian radicals
+whose indecomposable summands have bounded additive generator
+number, and allows additional summands of unbounded additive rank
+under a splitting condition. We explain the relation to the general
+isomorphism coset algorithm proposed by Qiao and Zhang. Our
+canonization algorithm does not invoke that result.
+\end{abstract}
+\begingroup\small\tableofcontents\endgroup
+
+\section{Introduction}
+
+Consider two tasks for finite groups. In the first, one receives
+two multiplication tables and asks for all bijections preserving
+the products. In the second, one receives a single table, with no
+reference table, and must choose the same output table for every
+copy of the group. This paper studies the second task. We retain
+enough information to solve the first as well.
+
+A table of order $n$ has underlying set $[n]=\{1,\ldots,n\}$.
+We denote the solvable radical of $G$ by $\Rad(G)$, its center by
+$Z(G)$ and its socle by $\Soc(G)$. All complexity bounds are
+deterministic bit bounds. Logarithms have base two.
+
+\begin{definition}
+A canonical table algorithm on an isomorphism-closed class returns a
+table $K(G)$ on $[|G|]$ isomorphic to $G$, such that
+\[
+           K(G)=K(H)\quad\Longleftrightarrow\quad G\simeq H.
+\]
+Equality on the left is entrywise. A witnessing labeling is any
+isomorphism $G\longrightarrow K(G)$. The labeling coset consists
+of all witnesses.
+\end{definition}
+
+\begin{theorem}[Central radicals]\label{thm:main}
+For a group $G$ of order $n$ given by its multiplication table, the
+condition $\Rad(G)=Z(G)$ can be recognized in polynomial time.
+On this class one can compute a canonical table, a witnessing
+labeling and a generating set for $\Aut(G)$ in polynomial time.
+\end{theorem}
+
+For equal canonical tables, the inverse of a target labeling composed
+with a source labeling gives one isomorphism. Composing on the right
+with the source automorphism group describes the entire isomorphism
+coset. For unequal tables the answer is empty. Theorem~\ref{thm:main}
+also gives an algorithm to count the isomorphisms using standard
+permutation group order algorithms \cite{Seress}.
+
+Let $A=\Rad(G)$ and $Q=G/A$. When $A$ is abelian, conjugation makes
+$A$ a $Q$-module. Write $d_+(M)$ for the minimum number of generators
+of the underlying additive group of a finite module $M$.
+
+\begin{theorem}[Bounded ranks of summands]\label{thm:rank}
+Fix a positive integer $r$. The conclusions of
+Theorem~\ref{thm:main} hold on the class of groups with abelian
+solvable radical $A$ for which every indecomposable summand $M$ of
+$A$ as a $Q$-module satisfies $d_+(M)\le r$. The algorithms run in
+time $n^{O_r(1)}$, including recognition of the class.
+\end{theorem}
+
+The bound is per summand. An arbitrary number of summands can have
+different actions, different additive exponents, or both. In the
+central case the indecomposables are cyclic groups of prime-power
+order with trivial action. We give the central argument first,
+since it already accounts for the full difficulty coming from
+permutations of the socle factors. Section~\ref{sec:large} gives an
+extension with additional summands generated by a bounded number of
+elements as modules, of possibly unbounded additive rank.
+
+\subsection{Position among earlier results}
+
+Babai, Codenotti, Grochow and Qiao \cite{BCGQ} used the action
+on simple factors and its connection to code equivalence in the
+isomorphism problem for groups without nontrivial solvable normal
+subgroups. Babai, Codenotti and Qiao \cite{BCQ} obtained a
+polynomial-time isomorphism test for this class. Grochow, Johnson
+and Levet \cite{GJL} give a parallel test. These results explain
+the importance of the small permutation degree of the socle action.
+
+Grochow and Qiao \cite{GQ} developed the extension and cohomology
+approach to this problem. Their Theorem~7.1 treats certain products
+of perfect groups over an elementary abelian central radical. In
+their Open Problem~8.3 they ask about extending the algorithm to
+central radicals with $G=\mathrm{Pker}(G)$, where conjugation fixes
+each factor of the socle of $Q$ setwise. Our construction allows
+the factors to be permuted. Levet \cite{Levet} obtains, among
+other results, a parallel isomorphism test of size
+$n^{O(\log\log n)}$ for general central radicals. We make no claim
+on parallel depth.
+
+The comparison with recent work on general groups is essential.
+Qiao and Zhang \cite[Theorem~9.1]{QZ} propose an algorithm computing
+the isomorphism coset of \emph{arbitrary} multiplication-table groups
+in polynomial time. In particular their stated theorem already
+implies the pairwise isomorphism coset conclusion for all the
+families in this paper. Zhang, Wang and Zhuang \cite{ZWW} study
+applications of their algorithm. We claim no priority for the
+decision or isomorphism coset bound. The general coset statement
+by itself does not specify a reference table to compare with.
+Our method constructs such a table directly on the indicated
+classes. Its ingredients include the general canonization theorem
+of Schweitzer and Wiebking \cite{SW}, applied to a carefully bounded
+set of points.
+
+The fixed quotient problem is useful independently of canonization.
+Skresanov \cite[Theorem~1.1]{Sk} gives an algorithm with running
+time polynomial in $n^k$ for abelian kernels and a prescribed
+quotient isomorphism when the quotient is $k$-generated. We include
+a fixed-map construction without this parameter in
+Section~\ref{sec:fixed}. It combines the finite module isomorphism
+algorithm of Cioc\u{a}nea-Teodorescu \cite{CT} with Skresanov's
+finite ring unit algorithm \cite[Theorem~1.6]{Sk}. We also give an
+elementary alternative for the bounded-rank coefficient system.
+The fixed-map problem and the choice of canonical coordinates
+for a moving quotient play different roles throughout.
+
+Another related question concerns the separation of extensions by
+a fixed finite list of homomorphism counts. Blanchi
+\cite[Theorem~1]{Blanchi} studies such tests for a fixed quotient
+and bounded abelian kernel exponent. In our setting the collection
+of probes varies with the input. We retain the actual cohomology
+images, including their action under quotient relabeling. In
+Section~\ref{sec:tuple} we also give a simultaneous construction
+for an ordered list of extensions sharing one quotient comparison
+and one coefficient comparison.
+
+\subsection{Two sources of large search spaces}
+
+Suppose first that $A$ is central. Let
+$S=\Soc(Q)=\prod_{i\in V}T_i$ and $Y=Q/S$. There are at most
+$\log_{60} n$ simple factors. Permuting these positions by brute
+force can already exceed the desired running time. Moreover,
+the action on the quotient does not in general specify a lift
+through $A$. For a given extension class $b\in H^2(Q,A)$, a change
+of basis of $A$ may replace $b$ by a different class.
+
+Here is how we address both sources of ambiguity.
+\begin{enumerate}
+\item We retain the full set of images of $b$ under homomorphisms
+to each cyclic summand type. There are polynomially many images.
+After the quotient is ordered, linear algebra on these sets recovers
+a canonical representative up to coefficient automorphisms.
+\item Before the quotient is ordered we need an encoding of those
+images compatible with permutations of $V$. We take all Sylow
+restrictions at the coefficient prime. Each restriction remains
+faithful to the individual global class.
+\item For a Sylow subgroup $P$ of $Y$ we produce a small family of
+generating sets $X$ satisfying
+\[
+                       \prod_{x\in X}\ord(x)\le n^{O(1)} .
+\]
+The family respects relabeling of the simple factors. Over a cyclic
+coefficient group this bounds the total number of choices for
+normalized lifts, even for nonsplit extensions.
+\item We record each resulting extension using sets and tuples
+built from the positions $V$. Names of extension elements are
+constructed recursively and shared. The total description is
+polynomial, even though expanding the recursion as a tree could
+give exponential size.
+\end{enumerate}
+
+A short list of generators chosen using an arbitrary order of $V$
+would break invariance. Taking every ordering of $V$ would lose the
+complexity bound. The tree construction in
+Section~\ref{sec:generators} keeps precisely the local choices
+needed for the proof.
+
+\section{Extensions, coordinates and polynomial size}\label{sec:setup}
+
+\subsection{Conventions on tables and linear systems}
+
+We use the following elementary operations freely. Given a list in
+a group of order at most $n$, one can find its generated subgroup
+by closure and its normal closure by adding conjugates. Commutators
+and successive derived subgroups give a solvability test. Every
+strict step of a descending chain has index at least two. An element
+lies in $\Rad(G)$ exactly when its normal closure is solvable, by
+the defining maximality of the radical. Scanning the table gives
+$A$. We can test commutativity of $A$, centrality and equality
+with $Z(G)$ directly. The quotient $Q$ is obtained by listing the
+cosets. It has trivial solvable radical since a solvable normal
+subgroup would have solvable preimage.
+
+An abelian group in the table model has the additive presentation
+on its elements with relations $[a]+[b]=[a+b]$. These relations
+identify the presented group with the given one by inverse maps.
+Smith form gives cyclic coordinates, with coordinate maps in both
+directions. We can factor each of its invariant factors by trial
+division since those numbers are at most $n$. We use the elementary
+divisor convention throughout, ordering cyclic primary types by
+prime and then exponent.
+
+We also use finite abelian groups whose orders may be much larger
+than $n$. They are given by polynomial-size integer presentations.
+The polynomial bit bounds for Smith and Hermite reduction, including
+the requisite change-of-coordinate operations, are standard
+\cite{KB}. To specify how they apply here, consider the simultaneous
+congruences
+\[
+                   Mx=b\pmod{D\ZZ^s}
+\]
+where $D$ is diagonal with positive diagonal entries. Adjoin
+variables $y$ and solve $Mx-Dy=b$ over the integers. Reduce the
+solution and the projected kernel generators modulo the coordinate
+relations on $x$. Subgroup membership, a preimage, an intersection
+of subgroups and a quotient presentation reduce to such operations.
+To choose a representative of a coset on a fixed ordered system of
+coordinates, use the Hermite basis for the lattice generated by
+the subgroup lifts and the coordinate relations. Reduction in its
+fundamental parallelepiped with a fixed half-open convention
+depends only on the coset and the ordered system.
+
+In our uses there are polynomially many scalar variables and scalar
+relations per system, with entries initially of polynomial bit
+length. After each operation on a subgroup of a fixed product we
+can reduce its generators in that product and discard redundant
+generators. At most the binary logarithm of the order of the product
+are retained, since each nonredundant addition at least doubles
+the subgroup. This convention also avoids growth in iterated
+subgroup products used later.
+
+\subsection{Cocycles}
+
+Let $A$ be an abelian normal subgroup. A normalized section
+$\sigma:Q\to G$ takes $1$ to $1$. Write each element uniquely as
+$a\sigma(x)$ and put
+\[
+  \sigma(x)\sigma(y)= f(x,y)\sigma(xy),\qquad
+  x a=\sigma(x)a\sigma(x)^{-1}.
+\]
+Using additive notation in $A$, we have
+\begin{equation}\label{eq:mult}
+        (a,x)(b,y)=(a+x b+f(x,y),xy).
+\end{equation}
+Associativity is exactly the identity
+\[
+           f(x,y)+f(xy,z)=x f(y,z)+f(x,yz).
+\]
+Write $Z^2(Q,A)$ for the solutions vanishing whenever either
+argument is $1$. A change of section adds a coboundary
+\[
+ \delta t(x,y)=t(x)+x t(y)-t(xy),\qquad t(1)=0 .
+\]
+We write $B^2(Q,A)$ for these coboundaries and $H^2(Q,A)$ for
+$Z^2/B^2$. These formulas prove the extension classification
+needed here. In particular all the cochains in degrees at most
+three have polynomial descriptions. We use normalized representatives
+even for restrictions. Standard background is in \cite{Brown,GQ}.
+
+For a fixed identification of two quotients, a map of extensions
+over their common $Q$ takes the form
+\begin{equation}\label{eq:lift}
+       (a,x)\longmapsto (u a+t(x),x),\qquad
+                    u f_1-f_2=\delta t ,
+\end{equation}
+where $u$ is a $Q$-module homomorphism. Indeed restriction to $A_1$
+gives $u$, conjugation gives equivariance, and the values on the
+section give $t$. Substitution in \eqref{eq:mult} proves the
+equation and its converse. The map is an isomorphism precisely
+when $u$ is invertible. When the quotient identification varies,
+we transport the target action and both arguments of $f_2$ along
+the chosen comparison before using this formula.
+
+\section{Coefficient images and canonical rows}\label{sec:images}
+
+For a fixed quotient the class $[f]$ generally depends on the
+coordinates chosen in $A$. To encode its orbit we use images with
+a single indecomposable target at a time. We give the construction
+for modules, so it can be reused after the central case.
+
+\subsection{The invariant}
+
+Fix $Q$ and write
+\[
+                A=\bigoplus_{i=1}^s M_i^{m_i}.
+\]
+The $M_i$ are nonzero pairwise nonisomorphic indecomposable
+$Q$-modules. Such decompositions exist by splitting finite modules,
+and the Krull--Schmidt theorem gives uniqueness of the multiset of
+isomorphism types. We recall the argument below. For
+$b=[f]\in H^2(Q,A)$ put
+\begin{equation}\label{eq:images}
+    U_i(b)=\{\lambda_*b: \lambda\in\Hom_Q(A,M_i)\}
+                              \subseteq H^2(Q,M_i).
+\end{equation}
+The subscript on a coefficient map denotes application to the
+values of a cochain, which commutes with $\delta$. Each $U_i$ is
+an additive subgroup and an $\End_Q(M_i)$-module. A morphism from
+$M_j$ to $M_i$ takes $U_j$ into $U_i$. Since cochains, cocycles and
+boundaries split in direct sums, $b$ has components
+$b_{i1},\ldots,b_{i m_i}$. In particular
+\begin{equation}\label{eq:rows}
+     U_i(b)=\sum_{j=1}^s\sum_{\ell=1}^{m_j}
+                   \Hom_Q(M_j,M_i)_* b_{j\ell}.
+\end{equation}
+
+In the central case, take $M_i$ to be the cyclic groups
+$C_{p^a}=\ZZ/p^a\ZZ$ occurring in $A$. The cardinality of
+$\Hom(A,C_{p^a})$ is at most $|A|$, as is seen by choosing the
+images of the cyclic generators of $A$ independently. More generally
+if $d_+(M_i)\le r$ then
+\[
+          |\Hom(A,M_i)|\le |A|^r,\qquad
+          |\End(M_i)|\le |M_i|^r .
+\]
+For the first inequality write the target as a sum of at most $r$
+cyclic groups. A generator of order $d$ has at most $d$ possible
+images in each cyclic target. The second bound follows by choosing
+generator images directly. These lists are obtained by enumeration
+of eligible images and a check of equivariance on the table.
+Repeated classes in \eqref{eq:images} can be identified by solving
+the coboundary equations. There is no enumeration of $H^2(Q,M_i)$.
+
+\subsection{The diagonal quotient of the endomorphism ring}
+
+Write $E_i=\End_Q(M_i)$. Denote its set of nonunits by $J_i$.
+We shall use the following facts, including their constructive
+content.
+
+\begin{lemma}\label{lem:local}
+The set $J_i$ is a two-sided ideal and $D_i=E_i/J_i$ is a division
+ring. A composite $M_i\to M_j\to M_i$ for $j\ne i$ lies in $J_i$.
+The map
+\[
+ \pi:E=\End_Q(A)\longrightarrow \prod_i\Mat_{m_i}(D_i)
+\]
+that keeps the equal-type diagonal blocks modulo $J_i$ is a
+surjective ring homomorphism. An element of $E$ is invertible if
+and only if its image is invertible. The kernel $J$ is nilpotent.
+\end{lemma}
+
+\begin{proof}
+For any endomorphism $h$ of a finite module, once powers have
+stabilized the image and kernel, the restriction of $h$ to its
+stable image is bijective. Thus the image and kernel of a large
+power intersect trivially and sum to the module by counting.
+On an indecomposable module this implies that each nonunit is
+nilpotent. Composing a nonunit with an endomorphism on either side
+cannot yield a unit, by finiteness. If two nonunits summed to a
+unit, multiplying by its inverse would give a nonunit $a$ with
+$1-a$ also a nonunit. The finite geometric series for nilpotent
+$a$ contradicts this. This proves the assertion about $J_i$.
+An invertible composite through $M_j$ would make $M_i$ a direct
+summand of $M_j$, contrary to the choice of types. This also proves
+multiplicativity of $\pi$. Its surjectivity follows by lifting entries.
+
+Every $1-z$ with $z\in J$ is invertible. Eliminate one individual
+indecomposable copy at a time. Its diagonal pivot is a unit since
+it is $1$ modulo the corresponding $J_i$. In the Schur complement
+the corrections between copies of one type are nonunits, either
+because they factor through a different type or because they
+include a map in $J_i$. Thus the smaller matrix again has identity
+image. Induction proves invertibility. For any element with
+invertible image, lift an inverse of the image and apply this fact
+to the product. This gives the stated unit criterion.
+
+Finally take $l$ such that $J^l=J^{l+1}$, possible by finiteness.
+A nonzero finite left $E$-module $L$ with $L=JL$ would have a
+minimal generating list $v_1,\ldots,v_a$ with
+$v_1=\sum_h z_h v_h$, $z_h\in J$. The unit $1-z_1$ eliminates $v_1$,
+a contradiction. Apply this to $L=J^l$. In particular at most
+$1+\log |E|$ powers are needed to reach zero.
+\end{proof}
+
+For completeness, given two indecomposable decompositions, project
+one summand $M$ through all the summands of the other decomposition
+and back to $M$. These composites sum to its identity. At least
+one is a unit by the local property just proved. The projection
+from $M$ to that summand is therefore an isomorphism by
+indecomposability. Replacing the summand by $M$ still gives a
+direct sum, since this projection is an isomorphism. Passing to the
+quotient by $M$ proves the claimed uniqueness by induction.
+
+\subsection{Removing the dependence on a chosen class}
+
+The sets $U_i=U_i(b)$ determine subgroups
+\begin{equation}\label{eq:W}
+ W_i=J_i U_i+\sum_{j\ne i}\Hom_Q(M_j,M_i)_*U_j,\qquad
+                         L_i=U_i/W_i .
+\end{equation}
+Here products of sets of maps and subgroups denote additive spans.
+Composition shows that $W_i$ is $E_i$-stable. Thus $L_i$ is a left
+vector space over $D_i$. The images of the $m_i$ components of
+type $i$ span it by \eqref{eq:rows}. The point of taking this
+quotient is that a row may be corrected by an arbitrary element of
+$W_i$ without affecting invertibility of the resulting matrix.
+
+\begin{lemma}[Row correction]\label{lem:correction}
+For $z\in J$ the possible vectors $z_*b$ form exactly
+$\bigoplus_i W_i^{m_i}$. If for each $i$ one chooses $m_i$
+elements of $U_i$ whose images span $L_i$, the resulting vector
+$b'$ is a translate of $b$ by an element of $\Aut_Q(A)$.
+\end{lemma}
+
+\begin{proof}
+The possible entries of a row of $z$ have no restrictions on
+off-type columns and belong to $J_i$ on columns of the same type.
+Consequently the row values lie in $W_i$. Conversely each term
+in \eqref{eq:W} is obtained by composing an arbitrary row from
+$A$ to one of the $M_j$ with the indicated map to $M_i$.
+The entries from copies of $M_i$ are in $J_i$ by
+Lemma~\ref{lem:local}. We may sum such rows and choose them
+independently in every output position.
+
+Two ordered spanning lists of length $m_i$ in $L_i$ are related
+by invertible row operations over $D_i$. This follows by reducing
+each list to the same basis followed by zeros. Lift the resulting
+matrices entrywise to a block diagonal element $u$ of $E$. The
+difference $b'-u_*b$ belongs to $\bigoplus_i W_i^{m_i}$. Choose
+$z\in J$ correcting it. Then $u+z$ takes $b$ to $b'$ and is
+invertible since its image under $\pi$ is invertible.
+\end{proof}
+
+\begin{corollary}\label{cor:complete}
+On an ordered model of $A$ over an ordered $Q$, the sets $U_i$
+determine the $\Aut_Q(A)$-orbit of $b$. If $d_+(M_i)\le r$ for
+all $i$, one can construct a canonical member of that orbit and
+a witnessing automorphism in polynomial time for fixed $r$.
+\end{corollary}
+
+\begin{proof}
+An automorphism of $A$ merely permutes the available rows in
+\eqref{eq:images}. In the reverse direction, if $b$ and $b'$
+give the same sets then the components of $b'$ span the same
+$L_i$ and the lemma applies.
+
+Use fixed ordered cocycle coordinates and reduce modulo boundaries
+as in Section~\ref{sec:setup}. Enumerate the elements of each $U_i$
+once, sorted by the resulting representatives. Traverse this list,
+keeping the first element outside the span of the preceding selections
+modulo $W_i$, until a basis of $L_i$ is obtained. Append zeroes to
+reach length $m_i$. This is the prescribed list for $b'$.
+All necessary maps between indecomposables can be listed by the
+additive rank bound. All spans can be obtained by taking additive
+spans after applying the listed scalars. Equivalently one may
+work directly within the polynomial-size lists $U_i$. Recover the
+row operations by elimination and the row corrections by solving
+the additive congruences or keeping preimages of span generators.
+The final cocycle representatives are chosen on the ordered models.
+Sorting a particular input list of generators of $U_i$ alone would
+not have given this invariance.
+\end{proof}
+
+\begin{example}
+Suppose $A=C_p^a\oplus C_{p^2}^b$ is central with $a,b>0$. Write
+$U_1,U_2$ for the two image groups, $\iota:C_p\to C_{p^2}$ for
+multiplication by $p$ on representatives, and $\rho$ for reduction
+in the other direction. Then $W_1=\rho_*U_2$ and
+$W_2=pU_2+\iota_*U_1$. The two choices of basis are coupled by
+these cross terms. No injectivity of $\iota_*$ on second cohomology
+is needed. This illustrates why the actual images of coefficient
+maps appear in \eqref{eq:W}.
+\end{example}
+
+\section{Lifting a specified quotient isomorphism}\label{sec:fixed}
+
+The next result separates the recovery of actual group maps from
+the still unresolved task, at this stage of the proof, of choosing
+an ordering of the quotient.
+
+\begin{proposition}\label{prop:fixed}
+Given abelian normal subgroups $A_i\triangleleft G_i$ by lists and
+a specified isomorphism $G_1/A_1\to G_2/A_2$, one can compute in
+polynomial time the coset of isomorphisms of $G_1$ to $G_2$ carrying
+$A_1$ to $A_2$ and inducing the specified map. There are no
+restrictions on the actions or the minimum numbers of generators.
+\end{proposition}
+
+\begin{proof}
+Identify the quotients with $Q$ by the supplied isomorphism. Let $m$
+be the least common multiple of the exponents of the kernels and
+put $D=\ZZ/m\ZZ$. If both kernels are trivial, the prescribed map
+is already the answer. In all other cases form additive groups
+of triples from object $i$ to object $j$ given by
+\[
+ L_{ji}=\{(u,s,t): u\in\Hom_Q(A_i,A_j),\ s\in D,\
+   t:Q\to A_j,\ t(1)=0,\ u f_i-s f_j=\delta t\}.
+\]
+The rightmost triple acts first in the following bilinear
+composition:
+\[
+         (v,a,w)(u,s,t)=(vu,as,vt+s w).
+\]
+Applying $v$ to the first defining equation and adding $s$ times
+the second proves closure. In a triple product with further left
+factor $(h,b,z)$ the third entry is $hvt+s hw+as z$ for either
+bracketing. The identity in each diagonal group is $(1,1,0)$.
+Thus two-by-two matrices with these entries and the indicated
+source and target indices form an associative unital finite ring
+$B$. Write $e_1,e_2$ for its two diagonal identity idempotents.
+
+An invertible arrow between the two objects has both its map $u$
+and its scalar $s$ invertible, by the first two entries of the
+inverse identities. Conversely, if these entries are invertible
+then the inverse arrow is
+\[
+        (u^{-1},s^{-1},-s^{-1}u^{-1}t).
+\]
+Membership follows by applying $-s^{-1}u^{-1}$ to the original
+cocycle equation. Multiplying all three entries of an invertible
+arrow by $s^{-1}$ gives a scalar-one arrow. This normalization
+respects composition, and scalar-one isomorphisms correspond
+exactly to the desired lifts by \eqref{eq:lift}.
+
+To find an invertible arrow use the two right $B$-modules $e_1B$
+and $e_2B$. A right module map $e_iB\to e_jB$ is left multiplication
+by the image of $e_i$, which belongs to $e_jBe_i=L_{ji}$. The
+inverse identities of module maps are precisely the two arrow
+inverse identities. Use the deterministic constructive module
+isomorphism algorithm of \cite[Corollary~1.2]{CT}, over the opposite
+ring for left-module conventions. This gives a witness or detects
+failure. On success, generators of $(e_1Be_1)^\times$, with
+identity $e_1$, normalize to generators for the automorphisms
+above the identity of $Q$. Indeed all those automorphisms are
+already represented by scalar-one units. We compute the generators
+using \cite[Theorem~1.6]{Sk}.
+
+For the complexity check, describe each $u$ by the images of the
+additive generators of $A_i$. Add the order relations on the images,
+the equivariance equations for the elements of $Q$, and the displayed
+cocycle equation in cyclic coordinates. The $L_{ji}$ are kernels
+of systems of polynomial size. The matrix multiplication table
+on additive generators is obtained by the bilinear formula.
+The module action tables are restrictions of that multiplication.
+The additive orders of all rings and modules have polynomial
+bit length. Their prime divisors divide $m$ and hence are at most
+$\max_i |G_i|$. The unit algorithm costs polynomial time in the
+presentation size and the largest prime divisor of the ring order.
+These are exactly the parameters needed here. At no point is it
+necessary to divide by a scalar of a noninvertible arrow.
+\end{proof}
+
+\begin{remark}
+This argument addresses the generator restriction discussed after
+Corollary~1.5 in \cite{Sk} and the nonunit scalar issue raised in
+\cite[Section~8]{GQ}. The prime bound comes from the table model.
+The argument gives no unrestricted bit-polynomial unit group
+algorithm for a general compact ring. The use of the two idempotents
+retains the scalar as part of the isomorphism problem throughout.
+\end{remark}
+
+\subsection{An elementary alternative for bounded summands}
+
+For the first two theorems of this paper the ring algorithms in
+Proposition~\ref{prop:fixed} can be dispensed with. We record this
+alternative both to identify the dependencies of the central case
+and to verify the automorphism part of the output.
+
+Assume the kernels are given as sums of modules of bounded additive
+rank per indecomposable summand. Section~\ref{sec:rank} explains
+how to find these sums. With a quotient identification fixed,
+enumeration of the additive isomorphisms between two individual
+summands tests whether they are isomorphic as modules. Pair equal
+types. If this succeeds, identify the kernels. Equality of the
+$U_i$ decides existence and gives a map $u$ by
+Corollary~\ref{cor:complete}. Solving \eqref{eq:lift} gives $t$.
+
+For generators it remains to compute
+\[
+           H=\{u\in E^\times:u_*b=b\}.
+\]
+Modulo $J$, the image $\pi(H)$ is exactly the product over $i$
+of the stabilizers of the ordered lists of components of $b$
+in $L_i$. Necessity follows by reduction. For sufficiency lift any
+such matrix and apply Lemma~\ref{lem:correction}. In a basis
+reducing the list to a basis followed by zeros, the stabilizer
+consists of the matrices
+\[
+                \begin{pmatrix}1&B\\0&D\end{pmatrix},
+                    \qquad D\text{ invertible}.
+\]
+Indeed the first columns must equal the corresponding columns of
+the identity. Elementary row additions, swaps and nonzero row
+scalings generate the lower diagonal group by elimination. The
+upper unipotent group is generated by single-entry additions.
+All scalars may be listed since $|D_i|\le |E_i|\le n^r$.
+Conjugate back and lift these generators by row correction.
+
+Put $I=\{z\in J:z_*b=0\}$. This is an additive subgroup closed under
+multiplication, with $I^l=0$ whenever $J^l=0$. The kernel of
+$\pi$ on $H$ is $1+I$. For $h\ge1$ the map
+\[
+       1+I^h\longrightarrow I^h/I^{h+1},\qquad
+                       1+x\longmapsto x+I^{h+1}
+\]
+is an additive quotient homomorphism with kernel $1+I^{h+1}$.
+Here the group operation on the domain is multiplication. The
+claim follows from $I^{2h}\subseteq I^{h+1}$ and the finite
+geometric inverse. Compute $I$ by additive congruences with
+coboundary variables. Generate $I^{h+1}$ additively by pairwise
+products of additive generators of $I^h$ and $I$, reducing the lists
+after each step. The power bound in Lemma~\ref{lem:local} and
+$\log |E|\le (\log |A|)^2$ give polynomial cost for nontrivial
+$A$. Taking $1+x$ for the additive generators at every stage
+generates the kernel by descending induction.
+
+Lift the resulting generators of $H$ to automorphisms of the
+extension by solving for $t$. Finally include additive generators
+of the solutions of $\delta t=0$ with $u=1$. They generate all
+remaining choices over the identity map of both $Q$ and $A$,
+by \eqref{eq:lift}. This proves the required elementary alternative.
+
+\section{The moving quotient and its small ground set}\label{sec:quot}
+
+\subsection{Finding simple coordinates}
+
+If $Q=1$ the group is abelian. The ordered elementary divisor
+model is a canonical table and a witnessing labeling comes from
+Smith form. The preceding results also give the automorphism
+generators. We assume $Q\ne1$ henceforth.
+
+Since $Q$ has trivial radical, its socle is a direct product of
+nonabelian simple groups. We recall why these groups and their
+individual positions can be recovered. Distinct minimal normal
+subgroups have trivial intersection and commute. Each is
+characteristically simple, as any characteristic subgroup of it
+would be normal in $Q$. A finite nonabelian characteristically
+simple group is a direct product of isomorphic nonabelian simple
+groups. Indeed the images of one minimal normal subgroup under
+automorphisms generate the whole group. Distinct images commute,
+and their centers are trivial since the center of the whole group
+is characteristic and proper. Their product is therefore direct.
+In that product each factor has to be simple by minimal normality.
+An abelian minimal normal subgroup of $Q$ would be solvable,
+which excludes the remaining case.
+
+A minimal normal subgroup of a table group is the normal closure
+of any of its nonidentity elements. Find all by taking the minimal
+nontrivial subgroups among these closures. Apply this first in $Q$
+and then inside the resulting socle $S$ to recover its individual
+simple factors, including their positions in a repeated product.
+Write
+\[
+      S=\prod_{i\in V}T_i,\qquad k=|V|,\qquad Y=Q/S.
+\]
+Here $k\le\log_{60}n$ since every nonabelian finite simple group
+has order at least $60$. The centralizer $C_Q(S)$ is normal. If it
+were nontrivial it would contain a minimal normal subgroup of $Q$
+and hence meet $S$ nontrivially, contradicting $Z(S)=1$.
+
+Conjugation thus realizes $Q$ faithfully inside $\Aut(S)$, with
+$S$ identified with $\Inn(S)$. Under the map
+$\Aut(S)\to\Out(S)$ the group $Q$ is the full preimage of its
+image $Y$, since it contains the kernel. Every isomorphism of
+two such quotients restricts to an isomorphism of their socles,
+and under these faithful representations it acts by conjugation
+by that restriction. Conversely an isomorphism of the socles
+transporting the two subgroups $Y$ gives a quotient isomorphism by
+conjugation. No independent isomorphism search over $Y$ is needed.
+
+Use the two-generation theorem for nonabelian finite simple groups
+\cite{Burness,BCGQ} to construct a fixed model for each factor
+type. Enumerate all ordered generating pairs, number the elements by
+the first positive words that reach them in increasing length and
+lexicographic order, including the empty word, and take the least
+table. Breadth-first search performs each trial in polynomial time.
+An isomorphism carries the set of generating pairs to its counterpart
+and preserves equality of words. The selected table consequently
+depends only on the type. A fixed generating pair of the model
+also permits enumeration of every isomorphism to the model by
+trying its possible inverse images and checking all products.
+
+Every isomorphism of the socles permutes isomorphic simple factors
+and acts by an internal identification on each. We use \emph{all}
+choices of identifications with the fixed models. The number
+of trials on one input is bounded by
+\begin{equation}\label{eq:internal}
+           \prod_{i\in V} |T_i|^2=|S|^2\le n^2 .
+\end{equation}
+In one trial the remaining coordinate changes are pure permutations
+of the positions preserving the model types. When two groups are
+isomorphic, the restriction of an isomorphism pairs up the trials
+on either side by transport of the identifications.
+
+\subsection{Representing the action}
+
+For a model $T$ use the ordered tables of $\Aut(T)$ and
+$K_T=\Out(T)$, obtained by sorting the automorphisms as permutations
+and ordering the cosets of $\Inn(T)$ by first representatives.
+An element in $\Aut(S)$ is a permutation of the positions together
+with a local automorphism attached to each source position. Its
+outer image is described by replacing these automorphisms by their
+classes in $K_T$. We compose the rightmost map first. In particular,
+if $g$ has permutation $\tau$ and labels $g_i$ and $v$ has
+permutation $\nu$ and labels $v_i$, the label of $gv$ at $i$ is
+$g_{\nu(i)}v_i$. The same rule holds in the outer group.
+
+We call the set
+\[
+                      \{(i,\tau(i),g_i):i\in V\}
+\]
+the coordinate word of $g$. Type tags distinguish local groups
+and the full and outer conventions. Elements of $S$ can also be
+recorded as tuples indexed by the positions, encoded as sets
+of pairs with a position and a fixed model element. For each
+$y\in Y$, taking the first representative in each local outer
+coset gives $q(y)\in Q$. Choose the identity as representative of
+the trivial coset, so $q(1)=1$. This section commutes with every
+pure permutation carrying one quotient to another. It need not
+preserve multiplication.
+
+\subsection{The canonization result used here}
+
+Our objects have atoms $V$ and are built recursively by forming
+finite unordered sets and ordered tuples. Fixed tags and integers
+can be represented by binary strings using the empty set and
+its singleton as bits, with distinct tuple conventions for each
+type of record. They require no additional movable atoms. In
+particular every model table is fixed data. For a bijection of the
+atoms we act on all occurrences simultaneously. We refer to this
+action as transport. A construction is equivariant if constructing
+after transport gives exactly the transport of the constructed
+object. This includes the case of an unordered family of choices
+that are individually noncanonical.
+
+We use the following consequence of Schweitzer and Wiebking
+\cite[Theorem~17 and Corollary~18]{SW}.
+
+\begin{theorem}[Object canonization]\label{thm:sw}
+For a nested object $X$ as above, one can compute a canonical
+labeling coset on the $k$ atoms in time $2^{O(k)}L^{O(1)}$,
+where $L$ bounds the size of the description by distinct
+subobjects with their child lists. The coset gives a labeling
+and generators of the automorphism group. The labeled image is
+independent of the member of the coset chosen, and isomorphic
+inputs have identical labeled images.
+\end{theorem}
+
+Here are representation details relevant to the size parameter.
+One can identify equal subobjects by height, comparing ordered
+child lists for tuples and sorted distinct child names for sets.
+The proof of Theorem~17 in \cite{SW} stores a canonical labeling
+at each member of the transitive closure for a fixed ambient
+labeling coset. The ambient coset in those recursive calls remains
+the same. Thus the shared description suffices. Equivalently,
+invoke the set and tuple steps of that proof once per distinct
+subobject, in increasing height. If comparisons of labeled children
+are required, memoize the comparison of pairs of subobjects of
+the two labeled descriptions. This evaluates recursive comparisons
+in polynomial time in the two description sizes, including tuple
+lengths. All children and their incidences are charged explicitly
+in $L$. We only need the ambient group $\Sym(V)$, with model
+types included in the object.
+
+
+\paragraph{Keeping child types distinct.}
+For precision we describe how we implement the unordered-set
+step of this theorem. A child's canonical labeling coset \emph{alone}
+need not determine its isomorphism type. Different children may
+even have identical labeling cosets while their labeled images
+are different. To preclude any ambiguity we group the children
+\emph{before} replacing them by their cosets. Work with the full
+ambient labeling coset throughout the recursion. For every child
+$U$ let $\Lambda_U$ be its computed canonical labeling coset and
+let $\widehat U$ be the labeled object obtained with a member of
+$\Lambda_U$. Partition the children by equality of $\widehat U$,
+ordering the classes by the labeled serializations described below.
+The classes are transported in this order under isomorphisms.
+
+Inside one class use the set of $\Lambda_U$ and apply the
+$\mathrm{CLSet}$ construction of \cite[Lemma~15]{SW} to that set.
+Distinct children here have distinct cosets. In fact, a labeling
+belonging to both cosets would take both children to the same
+labeled object and hence the children would be equal. Moreover,
+a permutation carrying one of the cosets to another within this
+class carries the corresponding children to each other. To see
+this, transport the first child by the permutation and use a
+labeling of the second child belonging to the transported coset.
+The labeled images agree. The converse follows from equivariance
+of the child labeling function. Consequently the set of cosets
+has exactly the same stabilizer as the corresponding class of
+children. The set labeling returned for this class is thus a
+canonical labeling of the class itself.
+
+Finally apply the ordered-tuple version of $\mathrm{CLInt}$
+from \cite[Lemma~8]{SW} to the ordered list of class labeling
+cosets. The stabilizer of this tuple is the intersection of the
+stabilizers of all the classes, which is exactly the stabilizer of
+the original set. Equivariance gives the other canonical labeling
+axiom. For an ordered tuple of children, apply the ordered-tuple
+procedure directly to their labeling cosets, retaining all
+positions. Empty sets and tuples have the full ambient labeling
+coset. This implements object replacement without ever collapsing
+equal cosets across different child types. It introduces at most
+one set invocation per nonempty class per distinct subobject and
+one tuple invocation per distinct subobject. The number of these
+invocations is polynomial in $L$.
+
+
+For a labeled object we will need an ordinary string on which to
+take a minimum over \eqref{eq:internal}. Process distinct subobjects
+in increasing height, ordering their descriptions within each height
+by tag and child-name list and assigning successive integer names.
+For atoms use the labels. Sort and deduplicate set children before
+assigning names. Include the full list of descriptions and the
+root name in the string, with length prefixes. Identical labeled
+objects yield the same serialization. Equality of strings implies
+equality of the labeled objects by decoding in the indicated order.
+No arbitrary naming from a storage implementation is used in this
+comparison.
+
+\section{Faithful restrictions of the coefficient classes}\label{sec:sylow}
+
+Fix one indecomposable coefficient module $C$. It is a $p$-group
+for some $p$, since primary parts are invariant summands. For now
+the action may be arbitrary. Write $Q_P$ for the full preimage of
+a Sylow $p$-subgroup $P$ of $Y$ under $Q\to Y$.
+
+\begin{lemma}\label{lem:transfer}
+Restriction $H^2(Q,C)\to H^2(Q_P,C)$ is injective.
+\end{lemma}
+\begin{proof}
+This is the restriction and transfer identity \cite[Chapter~III]{Brown}.
+We give the calculation to specify the action conventions. Put
+$H=Q_P$. Suppose the extension given by $f$ splits on $H$, with
+a homomorphic section $s$. Choose representatives $t$ of the
+right cosets $Ht$ and write $t x=h(t,x)t_x$. With the chosen lifts
+$\widehat x$ defining $f$, set
+\[
+ \widehat t\,\widehat x=a(t,x)s(h(t,x))\widehat{t_x},\qquad a(t,x)\in C.
+\]
+Expanding $\widehat t\,\widehat x\,\widehat y$ in two ways gives
+\[
+ a(t,x)+h(t,x)a(t_x,y)-a(t,xy)=t f(x,y).
+\]
+Apply $t^{-1}$ and sum over $t$. The identity
+$t^{-1}h(t,x)=x t_x^{-1}$ and the permutation $t\mapsto t_x$
+give
+\[
+        \delta\bigg(x\mapsto\sum_t t^{-1}a(t,x)\bigg)
+                         =[Q:H]f.
+\]
+The index is prime to $p$, while $H^2(Q,C)$ is killed by the
+exponent of $C$. Thus $[f]=0$, proving injectivity.
+\end{proof}
+
+To find a Sylow subgroup in the table $Y$, start with the trivial
+$p$-subgroup $D$. Scan $N_Y(D)/D$ for an element of order $p$ and
+adjoin a lift. This enlarges $D$ by a factor $p$. If $D$ is proper
+in a Sylow subgroup, the normalizer condition in finite $p$-groups
+and Cauchy's theorem guarantee success. At termination take all
+conjugates, removing repetitions. There are at most $|Y|$.
+For $p\nmid |Y|$ the single subgroup is trivial.
+
+For every global class $b$ retain one set of pairs
+\begin{equation}\label{eq:restriction}
+ \left\{\big(P,\ \mathcal R(Q_P,C,b|_{Q_P})\big):
+                          P\in\mathrm{Syl}_p(Y)\right\}.
+\end{equation}
+The subgroup is itself named by its set of outer coordinate words.
+The object $\mathcal R$ will encode the restricted class under
+position permutations fixing the ordered coefficient model.
+Equality for one matching pair in \eqref{eq:restriction} implies
+equality of the transported global classes by Lemma~\ref{lem:transfer}.
+Conversely a comparison of global classes matches every restriction.
+We form this set separately \emph{for each class} before collecting
+the sets for all coefficient images. There is no need to make a
+distinguished choice of Sylow subgroup.
+
+\section{Equivariant generators of outer \texorpdfstring{$p$}{p}-subgroups}
+\label{sec:generators}
+
+The difficulty in encoding a restricted extension is the possible
+number of different lifts of the same element. For example, choosing
+one arbitrary lift of each member of a minimal generating set of a
+$p$-group could involve $|C|^{\log_p |P|}$ trials. We will normalize
+lifts by powers. To keep the number of normalized choices small,
+we need control of the orders of the generators simultaneously.
+
+\begin{theorem}\label{thm:gen}
+Let $P\le Y$ be a $p$-subgroup in the coordinates of
+Section~\ref{sec:quot}. There is a polynomial-time construction of a
+nonempty polynomial-size family of generating sets $X$ of $P$
+equivariant under all pure permutations carrying $P$ to another such
+subgroup. Each member comes with a descending chain
+\[
+        P=H_1\ge H_2\ge\cdots\ge H_{a+1}=1
+\]
+and with rounds $X_\nu\subseteq H_\nu$ whose union is $X$. A round
+has an integer priority $j_\nu\ge1$. Each $H_\nu$ has exponent
+dividing $p^{j_\nu}$, and
+\begin{equation}\label{eq:budget}
+            \sum_{\nu=1}^a |X_\nu|j_\nu\log p=O(\log n).
+\end{equation}
+In particular $\prod_{x\in X}\ord(x)\le n^{O(1)}$. The constants
+are uniform in the coefficient prime, the simple types and the
+orbit lengths.
+\end{theorem}
+
+The empty generating set covers $P=1$. We prove the statement in
+four steps. The first step organizes a possibly large permutation
+orbit. The second builds a chain with elementary abelian quotients.
+The third selects actual elements in those quotients without a
+choice of ordering of the positions. The fourth bounds their orders.
+
+\subsection{Compatible trees on one orbit}
+
+Let $I$ be an orbit of the permutation image of $P$ and put
+$d=|I|=p^b$. All its positions have the same model type. Use a
+regular rooted tree with leaves $I$, height $b$, and $p$ children
+at each internal node. A node can be specified by its descendant
+leaf set. At each internal node give its children labels in
+$\FF_p$, each used once. Require $P$ to act on the tree and to
+carry the children of any node to those of its image by a
+translation of their labels. Labelings are part of a trial, so the
+translation attached to an element and a node is well defined
+even if the element moves that node.
+
+Such a tree exists. On a model tree the permutations acting by
+child translations have order
+\[
+                   p^{1+p+\cdots+p^{b-1}}=p^{(d-1)/(p-1)}.
+\]
+Indeed one independently specifies a translation at every internal
+source node and this determines a unique permutation. The exponent
+equals $\sum_{h\ge1}\lfloor d/p^h\rfloor=v_p(d!)$. Thus this is
+a Sylow subgroup of $\Sym(I)$. Conjugating the permutation image of
+$P$ into it gives a compatible tree.
+
+We now list all possibilities without enumerating $\Sym(I)$. At
+a node with $u=p^h$ leaves, its setwise stabilizer $D$ in $P$ is
+transitive on them. This holds at the root and persists for a child
+that is a block of its parent stabilizer. Indeed an element taking
+one of its leaves to another must preserve the block. The partition
+into children is a $D$-invariant partition into $p$ blocks. After
+fixing one leaf $w$ for enumeration, such partitions correspond to
+subgroups of $D$ of index $p$ containing $D_w$. They are normal,
+as any index-$p$ subgroup of a finite $p$-group is normal.
+Consequently they are kernels of nonzero homomorphisms
+$D\to\FF_p$ killing $D_w$.
+
+The space of these homomorphisms, including zero, has cardinality
+at most $u$. Indeed all factor through
+$D/([D,D]D^p\langle D_w^D\rangle)$, an elementary abelian quotient
+of order at most $[D:D_w]=u$. Its dual has the same cardinality.
+Computing the homomorphisms is linear algebra over $\FF_p$ using
+a variable for each element of $D$ and the multiplication relations.
+For each partition the action induced on its children is cyclic
+regular of order $p$. An admissible labeling is determined by the
+child labeled zero and an isomorphism from this cyclic action to
+the translations of $\FF_p$. There are at most $p(p-1)$ choices.
+
+Recurse on all children using their stabilizers. At the end discard
+trials that fail the compatibility requirement for elements moving
+between nodes, checking the entire group $P$. Every compatible tree
+occurs because the choices at each node exhaust the compatible
+labelings there. The arbitrary leaf $w$ was used only to enumerate
+the full partition set.
+
+At height $h$ measured from the leaves there are $d/p^h$ nodes.
+An upper bound for the number of complete local trials, even when
+cross-node compatibility is ignored, is
+\[
+               \prod_{h=1}^b \left(p^h p(p-1)\right)^{d/p^h}.
+\]
+The same bound times the number of nodes controls intermediate
+enumeration by a search processing one node at a time. Its binary
+logarithm, apart from the last polynomial factor, is at most
+\[
+           d\log p\sum_{h\ge1}\frac{h+2}{p^h}=O(d).
+\]
+The constant is uniform since $\sum h/p^h=p/(p-1)^2$.
+A singleton orbit contributes one trivial tree. Over all orbits
+the number of trials is at most $2^{O(k)}$, polynomial in $n$.
+
+\subsection{The chain}
+
+Fix one choice of compatible trees. Put
+$\alpha_T=v_p(|K_T|)$ for each model type $T$.
+Use the outer automorphism bound
+\begin{equation}\label{eq:kohl}
+                       |K_T|=O(\log |T|)
+\end{equation}
+of Kohl \cite[Theorem~1]{Kohl}. We only need this order estimate.
+Assign priority $h+\alpha_T$ to the nodes of height $h\ge1$ on
+orbits of type $T$, and priority $\alpha_T$ to the local labels of
+type $T$. Process priorities in decreasing order. Resolve ties
+between types and tasks by the fixed order of the models and tasks.
+Process \emph{all} nodes of a given type and height simultaneously.
+
+At each round we have a current subgroup $H$, initially $P$.
+We give a homomorphism $H\to\FF_p^D$ for a set of coordinates $D$,
+and replace $H$ by its kernel $H^+$. Discard vacuous rounds.
+
+\paragraph{Tree round.}
+When nodes of height $h$ are reached, every ancestor translation
+of this type has vanished on $H$. Thus $H$ fixes these nodes
+individually. The translation on the children of each such node
+is an additive coordinate on $H$. Use all those coordinates.
+
+\paragraph{Local round.}
+When the local labels of a type are reached, every position of
+this type is fixed by $H$. Let $B_i$ be the projection of $H$
+to the local label group $K_T$ at position $i$. It is a $p$-group.
+For each nontrivial $B_i$ choose a surjection
+$\theta_i:B_i\to\FF_p$, using the same homomorphism on identical
+ordered subgroups. Existence follows from the existence of an
+index-$p$ normal subgroup. We may take the lexicographically first
+nonzero solution of the homomorphism equations, in the fixed model
+order, by successive feasibility tests. Use these projections
+followed by $\theta_i$ simultaneously. Replace $H$ by the kernel
+and repeat the local task at the same priority until the projections
+for this type all vanish.
+
+Each nontrivial local projection shrinks by a factor at least $p$
+in its round, so a position participates in at most $\alpha_T$
+local rounds. If $\alpha_T=0$ there are no such rounds. At the end
+the permutation and all local labels are trivial, and hence $H=1$.
+The total number of coordinate occurrences is at most
+\begin{equation}\label{eq:digits}
+         \sum_I\frac{|I|-1}{p-1}+\sum_{i\in V}\alpha_{T_i}
+                                  =O(\log n).
+\end{equation}
+For the last bound use \eqref{eq:kohl} and
+$\sum_i\log |T_i|=\log |S|$. The chain depends on the trees
+and fixed model conventions, and is independent of the choices
+in the next step.
+
+\subsection{Selecting representatives equivariantly}
+
+In a round with coordinate map $c:H\to\FF_p^D$, take any subset
+$D'\subseteq D$ on which projection identifies the image
+isomorphically with $\FF_p^{D'}$. Such a subset exists by matrix
+rank. Try every such subset in every round. Equation~\eqref{eq:digits}
+bounds the number of joint choices by $2^{O(\log n)}$. A selection
+of independent coordinates specifies a basis of a quotient, and
+we still need a way of specifying lifts in the group.
+
+For each selected coordinate extend its value to a function
+$d:P\to\FF_p$. For a tree coordinate this is the child translation
+from the node to its image under $g\in P$. For a local coordinate at
+$i$, take the source label of $g$ at $i$, even if $g$ moves this
+position, and decompose it as $a u$ with $u\in B_i$ and $a$ a
+fixed representative of its coset $aB_i$. Choose identity for
+the coset $B_i$ and otherwise use the model order. Put
+$d(g)=\theta_i(u)$. These definitions have the common property
+\begin{equation}\label{eq:digitadd}
+             d(gv)=d(g)+c_d(v)\qquad(g\in P,\ v\in H),
+\end{equation}
+where $c_d$ is the coordinate of the round. For a node this follows
+because $v$ fixes it, so the two translations add. For a local
+coordinate, $v$ fixes $i$ and the local label is multiplied on
+the right by an element of $B_i$. The coset representative remains
+unchanged. In particular all these functions have value zero at
+the identity.
+
+The joint values from earlier rounds are constant on any $gH$.
+Inductively they distinguish exactly those cosets. At the next
+round \eqref{eq:digitadd} shows that each vector of selected values
+occurs on exactly one coset $gvH^+$ inside $gH$. This proves by
+induction that taking all selected values is a bijection of sets
+from $P$ onto a product of copies of $\FF_p$.
+
+For each selected coordinate choose the unique element having
+value one there and zero at all other selected coordinates.
+These elements can be found by a scan of $P$. Those selected for
+a round lie in its $H$, since earlier coordinates vanish, and
+span $H/H^+$ by their current coordinates. Induction starting at
+the last round proves that their union generates $P$.
+
+All choices distinguishing positions were included as full
+families. All unenumerated choices in this construction are on
+fixed model tables. A pure permutation of the positions carrying
+$P$ to another subgroup therefore transports the whole resulting
+family, including its round structure.
+
+\subsection{The order bound}
+
+At the start of a round of priority $j$, each element of the
+current $H$ has order dividing $p^j$. To prove this, consider one
+orbit of type $T$. If $\alpha_T>j$ then all tree and local actions
+on it have already vanished. Otherwise put $l=j-\alpha_T$.
+The permutation action preserves each subtree of height $l$
+individually when the tree has that height available. All ancestors
+of those subtrees have already been dealt with. For a shorter
+tree the entire orbit has size at most $p^l$. In either case
+permutation cycles have $p$-power lengths at most $p^l$. Raising
+to $p^l$ therefore leaves a tuple of local labels on this orbit.
+The element being raised belongs to a $p$-group, so each of the
+remaining labels has order dividing $p^{\alpha_T}$. This proves
+the assertion simultaneously on all orbits.
+
+Charge each selected element to the orbit containing its selected
+coordinate. The contribution of an orbit of size $d$ and type $T$
+to the left side of \eqref{eq:budget} is bounded by
+\begin{align*}
+ d\log p\left(\sum_{h\ge1}\frac{h+\alpha_T}{p^h}
+                              +\alpha_T^2\right)
+  &=d\log p\left(\frac{p}{(p-1)^2}
+               +\frac{\alpha_T}{p-1}+\alpha_T^2\right)\\
+  &=O(d\log |T|).
+\end{align*}
+Indeed $\alpha_T\log p\le\log |K_T|$ and
+$\alpha_T^2\log p\le(\log |K_T|)^2=O(\log |T|)$ by
+\eqref{eq:kohl}. The first term times $\log p$ is bounded
+absolutely. Summing over the orbits proves \eqref{eq:budget}.
+All table operations, including verification of every trial, are
+polynomial by the bounds above. This completes the proof of
+Theorem~\ref{thm:gen}.
+
+\begin{remark}
+A bound on the number of generators alone loses information. Even
+if each of logarithmically many generators has order bounded by a
+polynomial in $n$, its contribution to the logarithm of the joint
+cost might be of order $\log n$. The priority schedule charges
+large exponents to sparse levels of the tree. It also prevents
+a generator selected late on a small orbit from having high order
+coming from an unrelated larger orbit.
+\end{remark}
+
+\section{Encoding the restricted extensions}\label{sec:record}
+
+We now construct $\mathcal R$ in \eqref{eq:restriction} for a
+trivial $Q$-action on a cyclic coefficient group $C=C_{p^a}$.
+Fix a class on $Q_P$ and form the extension
+\[
+                   1\to C\to E\to Q_P\to1
+\]
+from any representative via \eqref{eq:mult}. In our applications
+$|E|=|C||Q_P|\le |A||Q|=n$. We regard $C$ as a labeled subgroup
+and $Q_P$ as labeled by coordinate words. Elements in the fibers
+of $E\to Q_P$ initially have no invariant names.
+
+\subsection{Local sections on the product of simple groups}
+
+For each position $i$ restrict the extension to $T_i$.
+In its ordered simple model choose a fixed cocycle representing that
+local class. For example reduce an arbitrary representing cocycle
+modulo the boundary lattice on the ordered table. The arithmetic
+here never compares the indices $i$ to each other. Both the simple
+group and the coefficient group have fixed orders as labeled sets.
+There is a unique normalized section $s_i:T_i\to E$ with this
+cocycle. A correction by a one-cochain realizes the chosen
+representative. Two corrections differ by a homomorphism
+$T_i\to C$, necessarily trivial since $T_i$ is perfect.
+
+The full preimages of any two different $T_i,T_j$ commute.
+Their commutators lie in $C$, which is central. The commutator
+with a fixed lift on one side therefore induces a homomorphism
+from the other simple factor to $C$ and vanishes by perfectness.
+It follows that
+\begin{equation}\label{eq:section}
+               s(t)=\prod_{i\in V}s_i(t_i),\qquad t\in S,
+\end{equation}
+is well defined without choosing an order on $V$. Any isomorphism
+of extensions over a pure permutation fixing the elements of $C$
+carries $s$ to the corresponding section by uniqueness and
+commutation. This argument does not require the extensions over the
+simple factors to split.
+
+\subsection{Power normalization}
+
+Choose a generating set $X$ from Theorem~\ref{thm:gen}. For
+$x\in X$ put $m_x=\ord(x)$ and take the common representative
+$q(x)$ of Section~\ref{sec:quot}. We have $q(x)^{m_x}\in S$.
+A lift $v$ of $q(x)$ satisfies
+\begin{equation}\label{eq:power}
+            v^{m_x}=a(v)\,s(q(x)^{m_x}),\qquad a(v)\in C.
+\end{equation}
+Replacing $v$ by $c v$ changes $a(v)$ by $m_x c$.
+Use the least attainable value in the fixed order of $C$, keeping
+\emph{all} lifts attaining it. The set is nonempty and has size
+\[
+                   |C[m_x]|=\gcd(p^a,m_x)\le m_x .
+\]
+It is equivariant since every term of \eqref{eq:power} other than
+the choice of lift is transported by the prescribed map. In
+particular the exponent used here is the order in $P$. Using the
+order of $q(x)$ in $Q_P$ could invalidate the estimate.
+
+Try all the surviving choices jointly. The total number per
+generating set is at most $\prod_{x\in X}m_x$, polynomial by
+Theorem~\ref{thm:gen}. We never take a joint product over the
+various coefficient classes or Sylow subgroups. Each family is
+stored separately in the containing object.
+
+\subsection{A dictionary without new atoms}
+
+The following general device encodes a small group through a
+named generating alphabet. It applies equally to noncentral
+extensions. A name is itself an object on the original positions.
+It must encode the intended quotient element, and in the case
+of a kernel element it specifies that element exactly.
+
+\begin{lemma}\label{lem:dictionary}
+Let $E$ be a group of order $N$ and let $Z$ be a finite set of
+names with values $g_z\in E$, generating $E$ and including a
+distinguished identity symbol. There is an object built on the atoms
+of the names, of size polynomial in $N$ and the total size of
+the names, with the following property. A bijection of the atoms
+transports the object to a second such object if and only if it
+transports the name set and there exists a group isomorphism
+carrying every value to the value of the corresponding name.
+\end{lemma}
+
+\begin{proof}
+Set $D_0(e)$ equal to the bit indicating $e=1$ and recursively put
+\begin{equation}\label{eq:dictionary}
+            D_{j+1}(e)=
+               \{(z,D_j(e g_z^{-1})):z\in Z\}.
+\end{equation}
+Starting at $D_j(e)$ and following the names of a word of length
+$j$ in reverse order returns the true bit exactly when the word
+has value $e$. A generating alphabet for a finite group generates
+it as a monoid, since an inverse is a positive power or the
+identity. A shortest path to any element has length at most $N-1$.
+Pad by identity symbols to get length $N$. Thus the objects
+$D(e)=D_N(e)$ are distinct as $e$ runs over $E$.
+
+Take the ordered pair of sets
+\[
+ \left(\{(z,D(g_z)):z\in Z\},\
+       \{(D(e),D(e'),D(ee')):e,e'\in E\}\right)
+\]
+together with $N$. If the object is transported, distinctness of
+the names $D(e)$ forces a bijection on the group elements, and
+the second set makes it multiplicative. The first set enforces
+the stated correspondence of the $g_z$. Conversely the required
+isomorphism transports the $D_j$ by induction on $j$, and thus
+transports the object.
+
+There are $N(N+1)$ pairs $(j,e)$ for which an object is formed.
+Each step uses at most $|Z|$ references to the preceding level,
+with the subobjects shared. Thus the recursion requires
+$O(N^2(1+|Z|))$ entries in addition to the shared names. The table
+and dictionary satisfy the same bound. No set of all words is
+expanded.
+\end{proof}
+
+Apply the lemma using disjoint tags for the following names:
+\begin{enumerate}
+\item a fixed label for every $c\in C$, with value $c$,
+\item a coordinate word for each $t\in S$, with value $s(t)$,
+\item the full quotient word of each selected representative
+$q(x)$, with value the chosen lift of $q(x)$,
+\item the identity symbol.
+\end{enumerate}
+The symbols generate because their values contain $C$, project
+onto $S$ in its preimage, and generate modulo that preimage.
+Distinct names may have identical values. The construction uses
+no extra atoms for $E$ even when its order is close to $n$.
+
+\begin{proposition}\label{prop:restricted}
+Take the set of dictionary objects over every generating set and
+every allowed joint lift. The resulting object $\mathcal R$
+has polynomial size. Under a pure permutation matching the quotient
+and $P$, transport of $\mathcal R$ is equivalent to equality of
+the transported restricted extension classes with $C$ fixed
+pointwise.
+\end{proposition}
+
+\begin{proof}
+The choice family is nonempty. If the two sets match, any record
+and its mate give an extension isomorphism by
+Lemma~\ref{lem:dictionary}. It fixes $C$ pointwise and acts on
+$Q_P$ as prescribed, since it has the prescribed effect on $S$
+and the $q(x)$, which together generate $Q_P$. Hence the classes
+agree by \eqref{eq:lift}. Conversely equality of the transported
+classes gives such an extension isomorphism. It preserves the
+local sections, carries all generating choices to allowed choices
+and preserves the values in \eqref{eq:power}. Applying the same
+reasoning to the inverse proves equality of the sets. All lists
+used in constructing a record are polynomial by the preceding
+bounds.
+\end{proof}
+
+The proposition also shows independence of the chosen representing
+cocycle on $Q_P$. A change by a boundary gives an extension
+isomorphism acting identically on the quotient and the kernel.
+This is useful because we have no preferred ordering of $Q_P$
+until after canonization.
+
+\section{Constructing a canonical group}\label{sec:central}
+
+We assemble the preceding constructions into a proof of
+Theorem~\ref{thm:main}. We distinguish the canonical object on a
+small set of atoms from the much larger multiplication table
+that it determines.
+
+\subsection{The object in one choice of simple coordinates}
+
+For a trial of \eqref{eq:internal}, form the following data on $V$.
+\begin{enumerate}
+\item Record the type of each position by its ordered model and
+record $Q$ and $Y$ by their sets of coordinate words. Include the
+ordered elementary divisor data of $A$ with multiplicities.
+\item For each cyclic summand type $C$ make the set of records
+\eqref{eq:restriction} for all distinct classes of $U_C([f])$ in
+\eqref{eq:images}. Use the appropriate prime and identify $C$ with
+its standard ordered model. Tag the set by the coefficient type.
+\end{enumerate}
+All tags are constants or objects over the same ground set $V$.
+If $A=1$, the second part is empty. In that case the first part
+alone describes a group with trivial solvable radical.
+
+\begin{lemma}\label{lem:object}
+A bijection of the position sets between two trials transports the
+displayed object if and only if it is a type-preserving permutation
+transporting the quotients and the induced quotient isomorphism
+lifts to the two groups.
+\end{lemma}
+
+\begin{proof}
+After transport of the first data we can identify the two quotients
+and the abstract coefficient groups. Any lift carries the two
+cohomology classes to one another up to a coefficient automorphism.
+The sets $U_C$ therefore match, with each target $C$ fixed pointwise.
+The restriction records match by Proposition~\ref{prop:restricted}.
+In the other direction, transport of the second data gives equality
+of each set of global classes by Proposition~\ref{prop:restricted}
+and Lemma~\ref{lem:transfer}. Corollary~\ref{cor:complete} and
+\eqref{eq:lift} imply existence of a lift.
+\end{proof}
+
+\subsection{Ordering the quotient}
+
+Apply Theorem~\ref{thm:sw} to the object of each trial. For a
+member of its canonical labeling coset, serialize the labeled object
+as described in Section~\ref{sec:quot}. Choose the least serialization
+across the trials. Isomorphic groups have the same set of
+serializations, since an isomorphism pairs the internal choices and
+transports the objects by Lemma~\ref{lem:object}. Thus any minimizing
+trial with any of its canonical labelings gives the same labeled
+object. The labelings themselves may differ.
+
+Order the elements of $Q$ by their labeled coordinate words, sorting
+source positions by their atom labels. Put the identity first.
+The products are computed by the rule in Section~\ref{sec:quot}.
+This gives the same ordered group $Q_0$ whenever the labeled objects
+are equal, and supplies a map $\beta:Q\to Q_0$. Order $A$ by
+the standard elementary divisor model $A_0$, and choose any
+isomorphism $\eta:A\to A_0$. Transport the extension by
+$\beta,\eta$, obtaining a cocycle $f_0$ over $Q_0$.
+
+\subsection{Recovering a table from the object}
+
+The chosen $f_0$ need not be canonical. Its coefficient image sets
+in the ordered cohomology groups \emph{are} canonical. Indeed two
+minimizing choices with identical labeled objects give a pure
+permutation between the two coordinate trials by composing their
+labelings. Lemma~\ref{lem:object} makes this a liftable quotient
+map. Consequently the coefficient image sets agree over the
+common ordered quotient. This applies across different input
+tables as well as within one input.
+
+Recompute $U_C([f_0])$ on the ordered tables. This avoids having
+to invert the encoding of the Sylow restrictions. By
+Corollary~\ref{cor:complete} choose the prescribed class $b_*$
+from these sets. Let $f_*$ be its reduced normalized cochain
+representative in the common ordered coordinates. The multiplication
+table we output is
+\[
+          (a,x)(a',y)=(a+a'+f_*(x,y),xy)
+                       \quad\text{on } A_0\times Q_0,
+\]
+numbered in a fixed lexicographic order. Every choice entering
+this formula is now a function of the labeled object. To witness
+the isomorphism, recover $u$ with $u_*[f_0]=b_*$ by row correction
+and solve $u f_0-f_*=\delta t$. For an input element written with
+the original section as $a\sigma(x)$ a witnessing labeling is
+\[
+                 a\sigma(x)\longmapsto
+                     (u\eta(a)+t(\beta(x)),\beta(x)).
+\]
+Equation~\eqref{eq:lift} proves that it preserves multiplication.
+This completes the construction of the canonical table. In
+particular equal outputs imply isomorphic inputs without any
+completeness assumption on a string comparison heuristic.
+
+\subsection{All automorphisms}
+
+For clarity we describe the full coset construction on two inputs.
+It suffices to run it on two copies of the same input to compute
+the automorphism group. Fix a target trial and enumerate the
+source trials. Any isomorphism is realized by some such branch,
+because the target model identifications can be pulled back on
+the simple factors. In one branch, compare the labeled images from
+Theorem~\ref{thm:sw}. For equal images, composing the labelings
+gives a position bijection and the source labeling coset gives
+generators of the object automorphism group. We thus obtain an
+entire coset of position bijections.
+
+The induced maps on $Q$ are obtained by direct transport of
+coordinate words. By Lemma~\ref{lem:object}, all these maps lift.
+Lift one representative between the two groups and each source
+generator from the source to itself using Section~\ref{sec:fixed}.
+Include generators of the kernel on the quotient, obtained by
+lifting its identity. These generate every possible difference
+from the chosen branch representative. Indeed an arbitrary
+allowed quotient automorphism is a product of generator images,
+and after removing the corresponding product of lifts only an
+element of the kernel remains. No homomorphic choice of lifts
+is needed.
+
+If all branches are empty, the comparison fails. Otherwise let
+$\phi_0$ be one successful group isomorphism. For every other
+successful branch representative $\phi_i$ add $\phi_0^{-1}\phi_i$
+to the accumulated source generators. Every difference from
+$\phi_0$ is a product of one of these elements with a source
+automorphism from its branch. Conversely all included generators
+are actual automorphisms. This gives the full coset.
+
+\subsection{Size check}
+
+There are at most $n^2$ trials of local identifications. In each
+trial the coefficient record involves at most $\log n$ types,
+at most $|A|$ images per type and at most $|Y|$ Sylow subgroups
+per image. For one Sylow subgroup there are
+$2^{O(k)}2^{O(\log n)}$ tree and coordinate trials and at most
+$n^{O(1)}$ joint lift choices in each. Each dictionary is built
+from a table of order at most $n$ and an alphabet of polynomial
+size. These factors are multiplied once, because the enclosing
+operation is formation of a set of records. In particular the
+number of types does not occur as a multiplier of the exponent
+of $n$.
+
+The object has polynomial description size and $k\le\log_{60}n$
+atoms. Theorem~\ref{thm:sw} costs $2^{O(k)}n^{O(1)}=n^{O(1)}$
+in each trial. All subsequent operations on a labeled image,
+all group lifts and all combinations of generator lists are
+polynomial. This proves Theorem~\ref{thm:main}.
+
+\begin{remark}
+The canonical table is not asserted to be lexicographically
+least among all relabelings of the input. Choosing a minimum over
+the small family of canonical object images is the only
+minimization across the simple coordinates. The actual table is
+synthesized from the ordered quotient and coefficient data.
+\end{remark}
+
+\section{Noncentral actions of bounded additive rank}\label{sec:rank}
+
+We prove Theorem~\ref{thm:rank}. The coefficient images and the
+canonization procedure still apply. Two difficulties arise. A
+simple factor acting on the coefficients need not have a unique
+section for a given local cocycle. Furthermore, the norm operator
+for a lift of a generator can have a large kernel. We address them
+in turn.
+
+\subsection{Recognizing the module condition}
+
+For the current module $A'$ in a direct decomposition, enumerate
+all tuples of at most $r$ elements and take their additive spans.
+Retain the nonzero invariant spans $M$ admitting a $Q$-equivariant
+retraction from $A'$. Invariance is tested on the tables. To test
+retraction, enumerate the additive maps $A'\to M$ and check
+equivariance and restriction to $M$. The number of maps is at most
+$|A'|^r$. Equivalently solve the linear congruences for these
+conditions.
+
+Take a successful span of minimum order. It is indecomposable,
+since a nonzero proper direct summand would inherit a retraction
+by composition and be generated by the projections of the same
+tuple. Replace $A'$ by the kernel of the retraction and continue.
+Each step at least halves the order. Failure on a nonzero remainder
+disproves the condition by uniqueness of the indecomposable
+multiset. Conversely completing the process proves the condition.
+The procedure uses $n^{O_r(1)}$ time.
+
+\subsection{Encoding the module and its coefficient images}
+
+For a summand $M$, use the ordered model $C$ of its additive
+group. Take the set of all action tables
+\[
+                          \rho:Q\to\Aut(C)
+\]
+arising under all additive identifications of $M$ with $C$.
+Represent each table by a set of pairs consisting of a quotient
+word and a fixed model automorphism. There are at most $|C|^r$
+tables. Two summands of the same additive type give either equal
+sets or disjoint sets of tables, according as they are isomorphic
+or nonisomorphic as modules. Tag each distinct such set by the
+multiplicity of the module type. Include the additive type itself.
+
+For each table in a set, include with that individual table the
+set of coefficient classes
+\[
+            U_{C,\rho}([f])=\{\lambda_*[f]:
+                       \lambda\in\Hom_Q(A,C_\rho)\}.
+\]
+They are listed by the bounds in Section~\ref{sec:images}. The
+records must match for the same quotient permutation that matches
+the actions. After matching the module types, one may identify
+the two full kernels by an arbitrary compatible module isomorphism.
+The resulting equality of the $U_i$ is precisely the criterion of
+Corollary~\ref{cor:complete}. Conversely an extension comparison
+carries all tables and their coefficient sets to their partners.
+
+We need only encode a class for a single fixed action table $\rho$,
+with the coefficient group $C$ fixed pointwise. The transfer
+calculation of Lemma~\ref{lem:transfer} applies. As before fix a
+Sylow subgroup $P\le Y$ at the prime of $C$ and take the extension
+$E$ of $Q_P$ by $C$ for the restricted class.
+
+\subsection{The active factors}
+
+Call a factor $T_i$ active if it acts nontrivially on $C$.
+Write $S_1$ for the product of the active factors and $S_0$ for
+the product of the remaining ones.
+
+\begin{lemma}\label{lem:active}
+At most $r^2$ factors are active.
+\end{lemma}
+\begin{proof}
+The kernel of the map $\Aut(C)\to\GL(C/pC)$ is a $p$-group.
+Indeed filter it by the subgroups acting trivially on $C/p^jC$
+for $j\ge1$. The displacement $g-1$ of an element of the $j$th
+subgroup gives a map into $p^jC/p^{j+1}C$. The displacement of
+a product is the sum of the displacements modulo $p^{j+1}C$.
+The kernel at this level is the next subgroup, proving the claim.
+An active nonabelian simple group therefore acts faithfully on
+$C/pC$ by simplicity and the impossibility of injecting it into
+a $p$-group.
+
+Now adjoin the images of the active factors one at a time and
+consider their simultaneous centralizer in the full matrix algebra
+on $C/pC$. Before a given factor is adjoined its image belongs to
+the centralizer of the preceding images, by commutation. Since
+its own image is nonabelian, some element of it fails to centralize
+that image. Thus the dimension of the centralizer decreases
+strictly at every step. The ambient dimension is at most $r^2$.
+\end{proof}
+
+Try every ordering of the active factors. In each active factor
+take a fixed generating pair in the model and try every lift of
+that pair to $E$. The joint cost is at most $|C|^{2r^2}$ times
+the bounded number of orderings. For each model element take a
+fixed word in the pair giving it, using the empty word for the
+identity. Evaluating these words on the lifts yields a normalized
+section over each active factor. Over the inactive factors use the
+unique local sections of Section~\ref{sec:record}. Their preimages
+centralize $C$ and commute with one another by the same argument
+as before. Multiply the sections in the chosen active order and
+then the inactive sections, obtaining $s:S\to E$. We make no
+assumption about commutation of the active lifts. The full family
+of these choices is equivariant under permutations matching the
+action table. Within a trial the chosen active order also orders
+$S_1$ by the model coordinates.
+
+\subsection{A bound for kernels of norm operators}
+
+For $x\in P$ and a representative $q_x\in Q_P$ of $x$ let
+$m=\ord(x)$ and $U=\rho(q_x)$. For any lift $v$ of $q_x$ the
+offset of $v^m$ is defined by \eqref{eq:power}, with $q_x$ in
+place of $q(x)$. In this case replacing $v$ by $c v$ changes the
+offset by
+\[
+                   N_m(U)c,\qquad
+                   N_m(U)=1+U+\cdots+U^{m-1}.
+\]
+The identity follows by moving the factors $c$ successively to the
+left, using conjugation by $v$. Normalizing to the least possible
+offset leaves exactly $|\ker N_m(U)|$ choices.
+
+\begin{lemma}\label{lem:norm}
+Let $C$ be a finite abelian $p$-group with $d_+(C)\le r$ and let
+$m=p^e$. Then $|\ker N_m(U)|\le m^r$ if either of the following
+conditions holds.
+\begin{enumerate}
+\item $p>2r+1$ and $U$ acts on $C/pC$ with $p$-power order.
+\item $U$ acts trivially on $C/p^2C$.
+\end{enumerate}
+\end{lemma}
+\begin{proof}
+Write $C$ as a quotient of $\ZZ^l$, $l=d_+(C)$, with the diagonal
+relations of the cyclic decomposition. Lift the images of the
+generators to an integral matrix $M$. In the first case $M$ modulo
+$p$ is unipotent, so $(M-1)^r$ vanishes modulo $p$. In the second
+case we may choose $M\equiv1\bmod p^2$, since the displacement of
+each generator has a lift in $p^2\ZZ^l$. This works also in the
+coordinates of exponent $p$.
+
+For $B=M^{p^i}$ the respective properties persist. Put $D=B-1$.
+The integral identity
+\[
+ N_p(B)=p\,1+\sum_{t=1}^{p-2}\binom p{t+1}D^t+D^{p-1}
+\]
+shows that the last term vanishes modulo $p^2$ in both cases.
+For the first case use $p-1\ge 2r$ and $D^r\equiv0\bmod p$.
+For the second case use $D\equiv0\bmod p^2$, including $p=2$.
+After division by $p$ the matrix reduces to the identity plus a
+nilpotent modulo $p$. Consequently $v_p(\det N_p(B))=l$.
+The geometric sum factorization
+\[
+                N_{p^e}(M)=\prod_{i=0}^{e-1} N_p(M^{p^i})
+\]
+gives determinant valuation $el$. The finite cokernel on $\ZZ^l$
+has that $p$-part in its order and surjects onto the cokernel on
+$C$. The latter is a $p$-group and has the same size as the kernel
+on $C$. Thus its order is at most $p^{el}\le m^r$.
+The divided matrix above was needed only for its determinant on
+the free group.
+\end{proof}
+
+\subsection{Choosing representatives at large primes}
+
+If $p>2r+1$ each $x\in P$ has a representative in $Q_P$ of
+$p$-power order. Indeed take a power of any representative whose
+exponent is divisible by its prime-to-$p$ order part and congruent
+to $1$ modulo $\ord(x)$. The two congruences are compatible.
+Consequently a representative whose action on $C/pC$ has
+$p$-power order exists. Every representative is a left translate
+of the common $q(x)$ by $S$. The inactive product $S_0$ acts
+trivially, so we can take the first left adjustment by an element
+of $S_1$ with the required action, using the tried active order.
+The resulting choice is equivariant within the trial.
+Lemma~\ref{lem:norm} and Theorem~\ref{thm:gen} bound the joint number
+of normalized lifts by $\prod_x\ord(x)^r=n^{O_r(1)}$.
+
+\subsection{Small primes and the direction of elimination}
+
+For $p\le 2r+1$ consider the image $B$ of $Q_P$ in the automorphism
+group of $C/p^2C$, and the image $B_0$ of $S$. We have $B_0\lhd B$
+and an induced map
+\[
+                  \xi:P\longrightarrow B/B_0.
+\]
+Its image has size bounded in terms of $r$ alone, because
+$|C/p^2C|\le p^{2r}$. We shall allow unrestricted lifts for a
+bounded set of exceptional generators. Every other generator will
+be modified to lie in $\ker \xi$.
+
+Take a generating family with its rounds as in
+Theorem~\ref{thm:gen}. Read the rounds from \emph{last to first}.
+At a round add an inclusion-minimal subset of its generators whose
+images, with those already selected, generate all images from that
+round and later rounds. Try all choices and orderings of the selected
+generators. Their total number in any trial is at most
+$\log |B/B_0|$. Indeed an inclusion-minimal choice at a given
+round increases the subgroup order by a factor at least two for
+each newly adjoined generator in any order. If some addition did
+not enlarge the subgroup, that generator could be omitted. Thus
+one may enumerate all ordered subsets of the original list up to
+this bounded size and test the selection rule.
+
+Keep the selected generators unchanged, use the common
+representatives $q(x)$, and allow all their lifts. For an
+unselected $x\in X_\nu$ let $w$ be a word in selected generators
+from its own or later rounds with $\xi(w)=\xi(x)$. Use the shortest
+positive word with ties resolved by the tried ordering, allowing
+the empty word. Here $w$ also denotes its value in $P$. Replace
+$x$ by $y=xw^{-1}$. This maintains generation since the selected
+generators are retained. Crucially $w\in H_\nu$, so
+\[
+              y\in H_\nu,\qquad \ord(y)\mid p^{j_\nu}.
+\]
+An elimination in the opposite direction could involve earlier
+rounds for which that exponent bound is unavailable.
+
+Since $\xi(y)=1$, some left adjustment of $q(y)$ by $S$ acts
+trivially on $C/p^2 C$. As $S_0$ acts trivially, take the first
+such adjustment by $S_1$. Apply the second case of
+Lemma~\ref{lem:norm} to this representative. Omit identities and
+merge duplicates, retaining the unrestricted convention for a
+selected generator in the event of a coincidence. All choices
+can be made in the tables. The joint number of lift choices is
+bounded by
+\[
+          |C|^{O_r(1)}
+          \,2^{\,r\sum_\nu |X_\nu|j_\nu\log p}=n^{O_r(1)}.
+\]
+The budget survived because the estimate of
+Theorem~\ref{thm:gen} was established for whole round subgroups.
+
+\subsection{The resulting comparison and canonical model}
+
+Use Lemma~\ref{lem:dictionary} with $C$ named pointwise,
+the chosen section values $s(t)$ named by their positions in $S$,
+and the generator lifts named by their \emph{actual} quotient
+representatives after adjustment. Include the chosen active order
+and the set of those representatives. Use the set of records over
+all allowed trials. Equality of a pair of dictionary records gives
+a group isomorphism fixing the kernel pointwise with the prescribed
+action on the quotient, since the named quotient elements together
+with $S$ generate $Q_P$. Conversely such an isomorphism carries
+each permitted choice of data to a permitted choice in the other
+family. This includes the word sections on active factors, because
+the generating pair and the words are fixed in the simple model,
+and the choices of $w$ since they use only tried orders and the
+action table. Thus Proposition~\ref{prop:restricted} holds for the
+new records. Transfer again recovers the global classes.
+
+Canonize the combined object of module types, tables and coefficient
+records along with the quotient, exactly as in
+Section~\ref{sec:central}. After the quotient is ordered, take the
+first action table in each type according to the resulting quotient
+order and the ordered additive model. Sort types and take the
+required number of copies. Additive identifications realizing these
+tables were among the enumerated choices, so we can transport the
+input module to this ordered model $A_0$. The sets $U_i$ in the
+ordered coordinates are canonical by the same argument as for
+central radicals, using the matched tables for their actions.
+Apply Corollary~\ref{cor:complete} and use the multiplication
+\eqref{eq:mult} with this action and the canonical class
+representative. The witness and the full coset are obtained as
+before. The bounds on $|C|^r$ tables, $|A|^r$ images and the
+normalized lift counts give polynomial time for fixed $r$.
+This proves Theorem~\ref{thm:rank}.
+
+\section{Adding large summands with split projection}\label{sec:large}
+
+The additive rank hypothesis has two functions. It allows a short
+list of all additive identifications with a fixed model, and it
+bounds the number of joint choices in the extension record. When
+the extension class has zero projection on a collection of summands
+the second difficulty disappears there. Character groups provide
+another solution to the first.
+
+\begin{theorem}\label{thm:large}
+Fix positive integers $r,d$. Suppose the solvable radical $A$ is
+abelian and $A=B\oplus C$ as a $Q$-module, with the following
+properties.
+\begin{enumerate}
+\item The indecomposable summands of $B$ have additive generator
+number at most $r$. Every indecomposable summand of $C$ has
+additive generator number greater than $r$ and is generated by at
+most $d$ elements as a $Q$-module.
+\item For some such decomposition, the projection of the extension
+class to $H^2(Q,C)$ is zero.
+\end{enumerate}
+These conditions can be recognized in polynomial time. There is
+a deterministic $n^{O_{r,d}(1)}$-time algorithm returning a
+canonical table, a witnessing labeling and generators of the
+automorphism group.
+\end{theorem}
+
+The chosen copies $B,C$ in $A$ need not be characteristic.
+Their module isomorphism types and the distinction between their
+indecomposable types are intrinsic. In particular this includes
+split extensions by direct sums of cyclic modules of unbounded
+additive rank. A nonzero class may remain on the small summands.
+
+\subsection{Recognition and changes of splitting}
+
+Set $l=\max(r,d)$. On a current remainder enumerate tuples of
+length at most $l$ and close each tuple under addition and the
+action of $Q$. This finds the candidate module spans in polynomial
+time with $l$ fixed. Test whether each admits an equivariant
+retraction by solving the linear congruences on images of additive
+generators, including the requirement that the map fix the span.
+Choose a smallest nonzero successful span and continue with the
+kernel. Each chosen span is indecomposable since the projection
+onto a direct summand carries module generators to module
+generators. The uniqueness argument of Section~\ref{sec:images}
+justifies rejection if this fails. Check the two bounds of the
+first condition on the resulting summands. Each check is elementary
+by enumeration of bounded tuples and calculation of the respective
+spans.
+
+For the decomposition just constructed, write the class as $(b,c)$.
+The second condition is equivalent to existence of
+\begin{equation}\label{eq:shear}
+            u\in\Hom_Q(B,C)\qquad\text{with}\qquad u_* b=c .
+\end{equation}
+Indeed such a map permits the shear $(x,y)\mapsto(x,y-u(x))$.
+Conversely changing to a splitting with the required property and
+identifying the two abstract summands with their original models
+yields an automorphism of $B\oplus C$. Its lower right block
+$v:C\to C$ is invertible by Lemma~\ref{lem:local}, since no
+indecomposable type is shared by $B$ and $C$. If $w$ is the
+lower left block, the transformed lower component is
+$w_*b+v_*c=0$. This proves \eqref{eq:shear} with $u=-v^{-1}w$.
+Testing \eqref{eq:shear} only requires linear congruences after
+adjoining variables for the correcting cochain. Apply the shear
+and a section change to obtain a representing cocycle $(f_B,0)$.
+
+For two such normalized extensions, a fixed quotient comparison
+lifts if and only if it admits both a module isomorphism on $B$
+matching its class and a module isomorphism on $C$. For necessity,
+in any compatible isomorphism the two diagonal blocks are
+isomorphisms by the same disjoint-type argument, after identifying
+corresponding modules. The first component of the transformed
+class uses only the upper left block. For sufficiency take the
+direct sum of the two isomorphisms and use \eqref{eq:lift}.
+In particular the criterion is independent of the shear chosen.
+Off-diagonal automorphisms still have to be included when computing
+the full coset.
+
+\subsection{Character lists for unmarked modules}
+
+Let $M$ be an indecomposable summand of $C$. For each ordered
+generating $d$-tuple $v=(v_1,\ldots,v_d)$, with zeros allowed for
+padding, form
+\[
+  \mathcal C(M,v)=
+     \left\{(\chi(qv_j))_{q\in Q,\ 1\le j\le d}:
+                    \chi\in\Hom_{\ZZ}(M,\QQ/\ZZ)\right\}.
+\]
+Values are exact fractions modulo one in the interval $[0,1)$.
+A row consists of triples of a quotient word, a slot $j$ and a
+fraction. Use sets of triples so that no unchosen ordering of $Q$
+enters the object. These lists have polynomial size. There are at
+most $|M|^d$ tuples and exactly $|M|$ characters per tuple, obtained
+from cyclic coordinates. The evaluation maps are injective on
+characters because the $qv_j$ generate additively.
+
+\begin{lemma}
+A quotient isomorphism matches the sets of character lists over all
+tuples precisely when the two modules correspond under that
+isomorphism. After the quotient has been ordered, such a set
+determines a canonical module table and a witnessing module
+isomorphism in polynomial time.
+\end{lemma}
+
+\begin{proof}
+After identifying quotients let $F$ be free abelian on
+$Q\times[d]$, with $Q$ acting by left translation. Send $(q,j)$
+to $qv_j$ to obtain a surjection $F\to M$. Its kernel is the
+intersection of the kernels of the rows in $\mathcal C(M,v)$,
+viewed as functions extended linearly to $F$. This follows since
+characters separate points, as can be seen on each cyclic
+coordinate. Matching even one pair of lists therefore realizes
+both modules as the same quotient of $F$ with its action.
+Conversely a module isomorphism carries tuples to tuples and pulls
+back all characters, proving the equality of the whole sets.
+
+For the constructive assertion, sort the rows of each list in the
+common order of $Q\times[d]$ and take the least sorted list.
+Regard its columns as vectors in a product of copies of $\QQ/\ZZ$.
+Their additive span is isomorphic to $M$ by the kernel argument.
+It can be enumerated by closure since its order is $|M|$.
+The action sends the column $(q,j)$ to $(xq,j)$ for $x\in Q$,
+well defined on the span because the relations are $Q$-invariant.
+Sort the vectors by their fraction coordinates. Retaining one
+generating tuple that gave the least list provides a witness,
+either by evaluation of the sorted characters or by matching the
+chosen generators. All denominators divide the exponent of $M$.
+\end{proof}
+
+\subsection{Assembly with the small summands}
+
+Use a single nested object on the same $V$ as before. In the
+small-summand part include the module and class records of
+Section~\ref{sec:rank} for $(B,f_B)$. Its extension has order
+$|B||Q|\le n$. In the large-summand part include the multiset,
+over indecomposable copies, of the sets of character lists. Encode
+multiplicities by fixed integer tags. Both parts must use the same
+atom labeling, which forces a single quotient comparison. By the
+preceding two subsections this is exactly the comparison needed for
+the whole normalized extension.
+
+After canonization construct the ordered models $Q_0$ and $B_0$
+and the canonical cocycle $f_*$ on $B_0$ as before. Order the
+large models obtained from the character lists and repeat each
+according to multiplicity to obtain $C_0$. The table given by
+\eqref{eq:mult} for the direct sum action and cocycle $(f_*,0)$
+is canonical. Compose the initial normalization, the collected
+witnesses of the module reconstructions and the final section
+correction to obtain a labeling. Alternatively, use
+Proposition~\ref{prop:fixed} on the induced quotient map.
+For automorphism generators use that proposition on the
+\emph{whole} radical for each branch, including the identity
+on the quotient. Thus no off-diagonal maps are dropped. Repeating
+the assembly of Section~\ref{sec:central} proves
+Theorem~\ref{thm:large}.
+
+\begin{example}
+Let $Q=A_5^m$ and let $M$ be the external tensor product over
+$\FF_7$ of the deleted permutation modules from its $m$ factors
+on five letters. Each four-dimensional deleted permutation module
+is absolutely irreducible. Indeed over an algebraic closure the
+permutation module is semisimple since $7$ does not divide $60$,
+and its commuting algebra has dimension two by double transitivity.
+The constant submodule splits off once, leaving an irreducible
+complement. The commuting algebra of the external tensor product
+over the algebraic closure is the tensor product of the commuting
+algebras, as is seen by imposing the commutation equations for
+one factor at a time. It is one-dimensional. Since the product
+group also has order prime to $7$, the same semisimplicity argument
+proves absolute irreducibility of $M$. It is generated by any
+nonzero vector as a module but has additive rank $4^m$.
+
+The split group $M\rtimes Q$ has solvable radical $M$. Taking
+its direct product with the perfect double cover $\mathrm{SL}_2(5)$
+of $A_5$ adds a central summand of order two carrying a nonzero
+extension class. Indeed a split central double cover would have
+a nontrivial abelian quotient. The new radical quotient is
+$Q\times A_5$, which has trivial solvable radical. Thus for fixed
+$r=d=1$ one obtains both an unbounded additive rank on an
+indecomposable summand and a nonsplit component.
+\end{example}
+
+
+\section{Simultaneous canonization over a common quotient}\label{sec:tuple}
+
+A feature of the coefficient construction is that it permits the
+same change of kernel coordinates to be imposed on many extensions.
+Here the distinctions between the fixed indexing of the extensions,
+the common coefficient group and the movable quotient all matter.
+We describe an application in which the number of extensions is
+part of the input.
+
+\begin{definition}
+A marked list consists of table groups $A,Q,G_1,\ldots,G_t$ and
+exact sequences
+\[
+              1\longrightarrow A\xrightarrow{\iota_h}G_h
+                \xrightarrow{\beta_h}Q\longrightarrow1
+                \qquad(1\le h\le t),
+\]
+with $t\ge1$, where $A$ is abelian and all the actions on $A$
+induced by the identifications are the same. The sequences are
+ordered. A comparison with another list consists of isomorphisms
+$u:A\to A'$, $\gamma:Q\to Q'$ and $\phi_h:G_h\to G'_h$ satisfying
+\[
+          \phi_h\iota_h=\iota'_h u,\qquad
+          \beta'_h\phi_h=\gamma\beta_h
+                   \quad\text{for every }h .
+\]
+A canonical list gives ordered tables and the maps of all the
+sequences, identical on equivalent inputs and equivalent to
+the input.
+\end{definition}
+
+The action condition is imposed within each list. Equivariance
+between actions is required under the same $u,\gamma$ in every
+slot. The corrections of the sections in different slots are
+independent. The output coset, when requested, can be represented
+on the disjoint union of the underlying sets, keeping each slot
+distinguished.
+
+\begin{theorem}\label{thm:tuple}
+Suppose $\Rad(Q)=1$ and the common $Q$-module $A$ satisfies the
+bounded additive rank condition of Theorem~\ref{thm:rank}, for fixed
+$r$. A canonical marked list, a witness and automorphism generators
+can be obtained in time polynomial in the total input size, with
+no restriction on $t$.
+\end{theorem}
+
+\begin{proof}
+Use $n=|A||Q|$. The structural operations on $Q$, including all
+simple identifications, are carried out once. Choose sections
+in the separate sequences and let
+\[
+                b=(b_1,\ldots,b_t)\in H^2(Q,A)^t
+\]
+be the tuple of classes. For each model summand $M_i$ with a
+particular action table take the subgroup
+\[
+ U_i^{(t)}(b)=
+   \left\{(\lambda_*b_1,\ldots,\lambda_*b_t):
+                           \lambda\in\Hom_Q(A,M_i)\right\}.
+\]
+A \emph{single} map $\lambda$ is used across the tuple. Consequently
+there are at most $|A|^r$ distinct vectors, including the zero
+vector. We do not form the product of independent image sets.
+Use an ordered tuple of the earlier global class objects for an
+element of $U_i^{(t)}$. The different slots use the same simple
+positions and may choose their own Sylow and section data within
+their own objects. Their position permutations are shared when
+the full object is compared.
+
+The functor $M\mapsto H^2(Q,M)^t$ remains additive and maps
+a coefficient homomorphism to its coordinatewise action.
+Equations~\eqref{eq:rows} and \eqref{eq:W} hold with component
+vectors in place of component classes. The proof of
+Lemma~\ref{lem:correction} uses exactly this additivity and the
+independence of the rows into the indecomposable copies. In
+particular a correction in $W_i$ for the new functor is realized
+by one row across \emph{all} $t$ slots. Thus the joint image sets
+characterize the orbit of $b$ under one coefficient automorphism.
+The basis selection in Corollary~\ref{cor:complete} chooses a
+canonical tuple after the common quotient and coefficient models
+are ordered.
+
+Use the resulting cocycles in \eqref{eq:mult} on separate copies
+of $A_0\times Q_0$. The canonical maps are $a\mapsto(a,1)$ and
+$(a,x)\mapsto x$. Choose one witnessing coefficient automorphism
+using the tuple row correction, and take the section corrections
+from \eqref{eq:lift} in each slot. The automorphism generators
+over a fixed quotient map are obtained by the elementary procedure
+of Section~\ref{sec:fixed}, now imposing $u_*b_h=b_h$ for every
+$h$. The additive correction variables are separate for each
+$h$. Over the identity on the two endpoints one takes the product
+of the groups of one-cocycles, generated by their individual
+slot generators. The construction of the quotient cosets and
+their lifts in Section~\ref{sec:central} applies unchanged.
+
+All systems have polynomial size in $t,n$. The number of atoms
+is still $k$. For each of the polynomially many image vectors,
+the size of its record is the sum of the sizes for its ordered
+components plus their list of references. No enumeration of joint
+lift choices across slots is made. The bit bound is therefore
+$(tn)^{O_r(1)}$.
+\end{proof}
+
+\subsection{An example in which the joint images matter}
+
+Here is a family giving a direct check on the last theorem and on
+the role of the outer action. Fix a prime $p$, a positive integer
+$b$, and a nonabelian finite simple group $T$. Put
+\[
+      P=(C_p)^b,\qquad S=T^{P},\qquad Q=S\rtimes P,
+\]
+where $P$ translates the positions of the direct power in its
+regular action. The centralizer of $S$ in $Q$ is trivial. Indeed
+an element centralizing $S$ must fix each position and hence
+lie in $S$, which is centerless. The intersection of any solvable
+normal subgroup with $S$ is trivial by the simple projections.
+Such a subgroup then centralizes $S$ by the commutator inclusion,
+so $\Rad(Q)=1$. The subgroup $S$ is minimal normal in $Q$ by
+transitivity, and any other minimal normal subgroup would
+centralize it. Consequently the outer action of $Q/\Soc(Q)$ has
+a single orbit of length $p^b$ and this quotient requires $b$
+generators.
+
+The nonsplit central extension
+$C_{p^2}\times(C_p)^{b-1}\to P$ obtained by reduction on the first
+coordinate has kernel $C_p$. Its class pulls back along $Q\to P$
+to a nonzero element $z\in H^2(Q,C_p)$ since the copy of $P$
+in $Q$ is a section. Nonsplitting over $P$ follows already on
+the first cyclic factor, whose generator has no lift of order $p$.
+Use the trivial $Q$-module $A=C_p^2$. Denote by $e_1z$ and $e_2z$
+the classes obtained by inclusion in the two coordinates. Compare
+the two marked lists with pairs of classes
+\[
+                   (e_1z,e_1z)\qquad\text{and}\qquad(e_1z,e_2z).
+\]
+In each individual slot the extensions are isomorphic after
+changing kernel coordinates, even over the identity of $Q$.
+The two image sets for the single target $C_p$, if computed
+separately in the two slots, are both the line spanned by $z$.
+The joint image in the first list is the diagonal in that line
+squared, of dimension one. In the second list it has dimension
+two. Even a change of quotient cannot match these dimensions.
+Thus the two lists are inequivalent. This example uses central
+radicals and unbounded permutation orbit lengths simultaneously.
+
+
+\section{Scope and further questions}
+
+Three features of the proof deserve emphasis. First, multiplicity
+of an indecomposable module does not require a list of bases for
+its entire isotypic component. The rows in \eqref{eq:images}
+are chosen independently into one target. The local endomorphism
+quotients in \eqref{eq:W} determine exactly which choices remain
+essential to invertibility. Second, the potentially large family
+of words attached to a group element enters through a recursion
+with at most a quadratic number of states per extension table.
+Third, the use of a Sylow subgroup depends on the individual
+coefficient prime. Trying to choose one list of outer generators
+for all primes simultaneously is unnecessary.
+
+For general abelian radicals two obstacles remain for this
+canonization method. First, an indecomposable with large additive
+rank need not have a short tuple of module generators. Second,
+even a cyclic module of large additive rank can have a nonzero
+extension class which cannot be removed by \eqref{eq:shear}.
+The character list then captures the module but omits the marked
+cohomology class. A useful further question is whether the
+restriction encoding can incorporate such a class while preserving
+the logarithmic number of atoms. The calculation in
+Lemma~\ref{lem:norm} explains one difficulty. Its exponent depends
+on the additive rank, which reappears in the total number of
+choices for lifts.
+
+The distinction between the input table and a short presentation
+is also material. Several steps use the full list of elements,
+and in particular a cost polynomial in a coefficient prime is
+allowed here. No corresponding bound for permutation generators,
+black-box groups or groups given by presentations follows from
+these arguments.
+
+\begin{thebibliography}{99}
+
+\bibitem{BCGQ}
+L. Babai, P. Codenotti, J. A. Grochow and Y. Qiao.
+Code equivalence and group isomorphism.
+\emph{Proceedings of SODA}, 2011.
+\doi{10.1137/1.9781611973082.107}.
+
+\bibitem{BCQ}
+L. Babai, P. Codenotti and Y. Qiao.
+Polynomial-time isomorphism test for groups with no abelian
+normal subgroups.
+\emph{ICALP}, pp.~51--62, 2012.
+\href{https://people.cs.uchicago.edu/~laci/papers/icalp12.pdf}{Conference version}.
+
+\bibitem{Blanchi}
+L. Blanchi.
+Finite homomorphism tests for group extensions and subgroup profiles
+of $p$-groups.
+\href{https://hexagonmath.org/2612.03179v1}{Hexagon 2612.03179v1},
+2026.
+
+\bibitem{Brown}
+K. S. Brown.
+\emph{Cohomology of Groups}.
+Graduate Texts in Mathematics 87, Springer, 1982.
+
+\bibitem{Burness}
+T. C. Burness and S. Harper.
+Finite groups, 2-generation and the uniform domination number.
+\arx{1810.12076}. See the discussion of two-generation in the
+introduction.
+
+\bibitem{CT}
+I. Cioc\u{a}nea-Teodorescu.
+The module isomorphism problem for finite rings and related results.
+\arx{1512.08365}, Theorem~1.1 and Corollary~1.2.
+
+\bibitem{GJL}
+J. A. Grochow, D. Johnson and M. Levet.
+On the complexity of identifying groups without abelian normal
+subgroups: parallel, first order, and GI-hardness.
+\arx{2504.19777}.
+
+\bibitem{GQ}
+J. A. Grochow and Y. Qiao.
+Algorithms for group isomorphism via group extensions and cohomology.
+\emph{SIAM Journal on Computing} 46, 2017.
+\doi{10.1137/15M1009767}. Section and problem references are to
+\arx{1309.1776v2}.
+
+\bibitem{KB}
+R. Kannan and A. Bachem.
+Polynomial algorithms for computing the Smith and Hermite normal
+forms of an integer matrix.
+\emph{SIAM Journal on Computing} 8, 1979.
+\doi{10.1137/0208040}.
+
+\bibitem{Kohl}
+S. Kohl.
+A bound on the order of the outer automorphism group of a finite
+simple group of given order.
+Preprint, Theorem~1.
+
+\bibitem{Levet}
+M. Levet.
+Parallel algorithms for group isomorphism via code equivalence.
+\emph{SWAT}, 2026.
+\doi{10.4230/LIPIcs.SWAT.2026.30}.
+See also \arx{2604.13953}.
+
+\bibitem{QZ}
+Y. Qiao and C. Zhang.
+Testing isomorphism of finite groups in time polynomial in the
+group order.
+\arx{2612.33273}, Theorem~9.1.
+
+\bibitem{SW}
+P. Schweitzer and D. Wiebking.
+A unifying method for the design of algorithms canonizing
+combinatorial objects.
+\arx{1806.07466}, Sections~3 and~8, Theorem~17 and Corollary~18.
+
+\bibitem{Seress}
+\'A. Seress.
+\emph{Permutation Group Algorithms}.
+Cambridge Tracts in Mathematics 152, Cambridge University Press, 2003.
+
+\bibitem{Sk}
+S. V. Skresanov.
+Polynomial-time isomorphism test for $k$-generated extensions of
+abelian groups.
+\arx{2602.15497}, Theorems~1.1 and~1.6.
+
+\bibitem{ZWW}
+W. Zhang, Z. Wang and J. Zhuang.
+On applications of polynomial-time group isomorphism algorithm.
+\arx{2611.18084v2}.
+
+\end{thebibliography}
+\end{document}
