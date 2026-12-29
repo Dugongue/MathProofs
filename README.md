@@ -18300,3 +18300,8 @@ Five written proofs. External review and priority checks remain open.
 <!-- ui-localactions:start -->
 [Unambiguous graph isomorphism from local permutation actions](UnambiguousIsomorphism/LocalActions.md)
 <!-- ui-localactions:end -->
+
+
+<!-- ui-conditionalorbits:start -->
+[Unambiguous tensor comparison from conditional orbits](UnambiguousIsomorphism/ConditionalOrbits.md)
+<!-- ui-conditionalorbits:end -->
