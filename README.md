@@ -18812,3 +18812,8 @@ An intrinsic flag, full noncommutative rank and a determinant correction conditi
 <!-- proof-ThreeMarks:start -->
 [Three indistinguishable marks](ThreeMarks/ThreeMarks.md) reconstructs the central paths from two cuts and gives a criterion for full reconstruction with applications to unmarked trees. Informal partial result.
 <!-- proof-ThreeMarks:end -->
+
+
+<!-- proof-BranchCommutators:start -->
+[Independent commutators in a quadratic preimage tree](BranchCommutators/Branch.md) derives a branch inclusion and an index bound from line abc and eventual stability, with finite index for unequal critical heights. Informal conditional result.
+<!-- proof-BranchCommutators:end -->
