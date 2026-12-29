@@ -18099,3 +18099,10 @@ Four partial results for review. We passed over 426 and 423 on the strength of f
 
 [Results and proofs](TensorProductsArithmeticAndFrobeniusOnPlaneSchemes/README.md). Exact and two-error copy costs for stars of wires, a crossed-rank criterion for disjoint stars, rank-three transport incidence and bounded poles on one-leg shtukas, and smooth hypersurfaces with prescribed internal geometry in a common motivic class after inverting the characteristic.
 <!-- tensor-products-and-frobenius-on-incidence-schemes:end -->
+
+
+<!-- two-diagonals-integral-relations-and-exact-restrictions:start -->
+### Two diagonals, integral relations and exact restrictions (research proofs)
+
+[Results and proofs](TwoDiagonalRestrictionsAndNetworkSupplies/README.md). Exclusions for the three-copy controlled-sign tensor, a dual criterion for arithmetic comparison, extraction from contraction loci, universal incidence schemes, network supplies and sharp two-cut budgets with two arithmetic errors. The unrestricted two-diagonal implication remains open.
+<!-- two-diagonals-integral-relations-and-exact-restrictions:end -->
