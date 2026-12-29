@@ -19114,3 +19114,8 @@ An intrinsic quotient carries the determinant condition for a family of unmarked
 <!-- proof-TorsionInvolutions:start -->
 [Projective involutions](TorsionInvolutions/Involutions.md) gives an unconditional subpolynomial count of exceptional non-CM invariants for primes above 37 and a large-prime Frey–Mazur lifting theorem for polynomially bounded partners. Informal proof. The full conjecture remains open.
 <!-- proof-TorsionInvolutions:end -->
+
+
+<!-- QuantumBoxHeights-CrossingScales:start -->
+[Rank bounds across scales for a crossing of two wires](QuantumBoxHeights/CrossingScales.md) — Projection inequalities give a linear lower bound with leading coefficient 51/49 for crossing sums over arbitrary fields and at least five terms at the third power. Informal proof.
+<!-- QuantumBoxHeights-CrossingScales:end -->
