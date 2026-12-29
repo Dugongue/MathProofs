@@ -18767,3 +18767,8 @@ An intrinsic flag, full noncommutative rank and a determinant correction conditi
 <!-- ui-severalorbits:start -->
 [Minimal overgroups of permutation groups with several orbits](UnambiguousIsomorphism/SeveralOrbits.md)
 <!-- ui-severalorbits:end -->
+
+
+<!-- proof-SquareOrderMultipliers:start -->
+[Numerical multipliers of abelian planes of square order](SquareOrderMultipliers/Cyclicity.md) proves cyclicity for arbitrary abelian point groups at square order and a coprime-prime extension for nonscalar actions. Informal proof.
+<!-- proof-SquareOrderMultipliers:end -->
