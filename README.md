@@ -19334,3 +19334,8 @@ An intrinsic quotient carries the determinant condition for a family of unmarked
 <!-- proof-PrimeSpectralRationality:start -->
 [Prime cardinality and rational spectra](PrimeSpectralRationality/Prime.md) proves rationality for every spectrum of a sufficiently large prime-sized integer set, with a consequence for periodic spectra on the line and a divisor obstruction in higher rank. Informal proof. The general tiling question remains open.
 <!-- proof-PrimeSpectralRationality:end -->
+
+
+<!-- proof-IncompletePhaseFamilies:start -->
+[Attribution and incomplete families](IncompletePhaseFamilies/Fibres.md) records that Fu and Song, Theorem 1.2 (July 2026), already imply the complete-spectrum conclusions in RankOneSpectra and PrimeSpectralRationality for every cardinality. A separate informal argument controls the residue fibres of incomplete orthogonal families of rank at least two.
+<!-- proof-IncompletePhaseFamilies:end -->
