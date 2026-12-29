@@ -18268,3 +18268,10 @@ Five written proofs. External review and priority checks remain open.
 <!-- graph-isomorphism-structure-and-noise:start -->
 - [Graph isomorphism under random perturbations and algebraic structure](GraphIsomorphismStructure/README.md). Proofs of polynomial expected time at independent flip rates from $100/n$ to $1/2$ for arbitrary starting graphs and below $1/n$ under neighborhood separation. Further results give canonical forms for specified binary pair strings, generator bounds for loops and polynomial cases for Latin squares and anti-Pasch Steiner systems. Unrestricted worst-case GI remains open here.
 <!-- graph-isomorphism-structure-and-noise:end -->
+
+
+<!-- exact-bipartite-matching-short-cycles-and-sparse-cuts:start -->
+### Exact bipartite matching, short cycles and sparse cuts
+
+[Research proofs](ExactMatchingInterfaces/README.md). Polynomial-time rounding of very short fractional cycles and construction of an approximate reference matching under a small-cut hypothesis. Exact algorithms for restricted spectra, decompositions and cut certificates. The unrestricted deterministic polynomial-time problem remains open here. Independent review pending.
+<!-- exact-bipartite-matching-short-cycles-and-sparse-cuts:end -->
