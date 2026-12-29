@@ -19409,3 +19409,8 @@ An intrinsic quotient carries the determinant condition for a family of unmarked
 <!-- proof-PrimaryDigitDeterminant:start -->
 [Simultaneous spectral determinant and digit compression](PrimaryDigitDeterminant/Compression.md) bounds active levels of each odd primary coordinate and proves a tiling lift. Application to three distinct primes with arbitrary exponents when the cardinality is below the square of the largest prime. Partial result for ProofAtlas 471.
 <!-- proof-PrimaryDigitDeterminant:end -->
+
+
+<!-- SymmetricIntegralLoci-MinimalSurplus:start -->
+[Unbounded discrepancies on discriminant-minimal symmetric boundaries](SymmetricIntegralLoci/MinimalSurplus.md) — For every prime degree at least five, a single totally real symmetric orbit of punctures gives that many persistent extra paths at every odd good prime. Informal proof.
+<!-- SymmetricIntegralLoci-MinimalSurplus:end -->
