@@ -18092,3 +18092,10 @@ Four partial results for review. We passed over 426 and 423 on the strength of f
 
 [Proofs and scope](SimultaneousPlaneSchemesAndTensorIsomorphism/README.md). Smooth hypersurfaces can realize an arbitrary entire scheme of large planes and independent finite-field tensor comparisons on the same fiber. In degree p+1 the construction also fixes the zeta function within each format. A separate polynomial-size construction uses one-step extensions of an intrinsic plane. The entire-plane result has a larger label cost.
 <!-- simultaneous-plane-schemes-and-tensor-isomorphism:end -->
+
+
+<!-- tensor-products-and-frobenius-on-incidence-schemes:start -->
+### Tensor products, arithmetic comparison and Frobenius on incidence schemes (research proofs)
+
+[Results and proofs](TensorProductsArithmeticAndFrobeniusOnPlaneSchemes/README.md). Exact and two-error copy costs for stars of wires, a crossed-rank criterion for disjoint stars, rank-three transport incidence and bounded poles on one-leg shtukas, and smooth hypersurfaces with prescribed internal geometry in a common motivic class after inverting the characteristic.
+<!-- tensor-products-and-frobenius-on-incidence-schemes:end -->
