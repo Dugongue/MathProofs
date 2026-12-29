@@ -18944,3 +18944,8 @@ An intrinsic quotient carries the determinant condition for a family of unmarked
 <!-- proof-OrdinaryPrimes:start -->
 [An extremal line for ordinary primes](OrdinaryPrimes/OrdinaryPrimes.md) gives an exact trace criterion and derives simultaneous ordinarity in every degree from a Hodge–Tate range hypothesis. Informal conditional result.
 <!-- proof-OrdinaryPrimes:end -->
+
+
+<!-- ui-linearsections:start -->
+[Simple layers in the presence of simultaneous linear constraints](UnambiguousIsomorphism/LinearSections.md)
+<!-- ui-linearsections:end -->
