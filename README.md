@@ -19520,3 +19520,21 @@ Three prescribed determinant characters can be retained together in one three-te
 - [Exact largest dimension for finite-field determinant attachments](DeterminantCharacterReductions/PeakSize.md)
 - [A degree-free obstruction to equivariant reductions of special-linear tensor isomorphism](DeterminantCharacterReductions/DegreeFree.md)
 <!-- proof-DeterminantCharacterReductions:end -->
+
+
+<!-- proof-DeterminantTransportAndParity:start -->
+### Determinant transport, local products and permutation parity
+
+These proofs establish joint character encodings up to central scalars, a finite-field criterion via simultaneous comparisons, reductions for stated local and permutation actions, and lower bounds for fixed orientation markers. The unrestricted special-linear to ordinary tensor isomorphism reduction remains open.
+
+- [Three simultaneous determinant characters up to the scalar actions](DeterminantTransportAndParity/ScalarProfiles.md)
+- [From simultaneous determinant comparisons to ordinary tensor isomorphism](DeterminantTransportAndParity/Amplification.md)
+- [Determinant products on permuted labels from equations on bounded tuples](DeterminantTransportAndParity/LocalProductsFI.md)
+- [Bounded witnesses for transport by local groups](DeterminantTransportAndParity/GroupWitnesses-v3.md)
+- [Character products on tuples of arbitrary fixed arity](DeterminantTransportAndParity/TupleProducts.md)
+- [Signed graph comparison by sums of pointed matches](DeterminantTransportAndParity/SignedMatches.md)
+- [Prescribed signs with bounded central series](DeterminantTransportAndParity/TriangularSigns-v2.md)
+- [Permutation parity needs exponentially large fixed tensor markers in odd finite characteristic](DeterminantTransportAndParity/PermutationParity.md)
+- [Hidden sums over finite fields with arbitrary cubic parts](DeterminantTransportAndParity/Descended.md)
+- [A cross-characteristic obstruction to tensor markers for affine orientation](DeterminantTransportAndParity/CrossCharacteristic-v2.md)
+<!-- proof-DeterminantTransportAndParity:end -->
