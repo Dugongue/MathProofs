@@ -18857,3 +18857,8 @@ An intrinsic flag, full noncommutative rank and a determinant correction conditi
 <!-- QuantumBoxHeights-GaloisCatalysts2:start -->
 [Optimal integral catalysts for weighted trace tensors](QuantumBoxHeights/GaloisCatalysts2.md) — Subgroups of the Galois group determine the sharp common catalyst dimensions, with examples of factorial cost. Informal proof.
 <!-- QuantumBoxHeights-GaloisCatalysts2:end -->
+
+
+<!-- QuantumBoxHeights-StableRates:start -->
+[Exact integral conversion with a diagonal](QuantumBoxHeights/StableRates.md) — Rank, subrank and diagonal-assisted asymptotic costs are unchanged under isometric field extension, with a sufficient criterion for unassisted rates. Informal proof.
+<!-- QuantumBoxHeights-StableRates:end -->
