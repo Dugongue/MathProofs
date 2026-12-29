@@ -19229,3 +19229,8 @@ An intrinsic quotient carries the determinant condition for a family of unmarked
 <!-- proof-PrimitiveAngularProducts:start -->
 [Primitive angular products](PrimitiveAngularProducts/Products.md) improves the count of noncyclic planar multiplier orders to exponent 55/97 plus epsilon. Informal partial result.
 <!-- proof-PrimitiveAngularProducts:end -->
+
+
+<!-- ui-affinesections:start -->
+[Iterated abelian quotients using orbit labels and affine sections](UnambiguousIsomorphism/AffineSections.md)
+<!-- ui-affinesections:end -->
