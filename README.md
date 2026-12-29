@@ -18692,3 +18692,8 @@ An intrinsic flag, full noncommutative rank and a determinant correction conditi
 <!-- QuantumBoxHeights-TernaryProductTests:start -->
 [Product tests with three coefficients detect marginal entropy costs](QuantumBoxHeights/TernaryProductTests.md) — Over any field, ternary product tests detect marginal support costs up to polynomial loss, using the cited spectral theorem for multiplicativity. Informal proof.
 <!-- QuantumBoxHeights-TernaryProductTests:end -->
+
+
+<!-- QuantumBoxHeights-UltrametricTests:start -->
+[Ternary product tests for ultrametric weighted boxes](QuantumBoxHeights/UltrametricTests.md) — Over arbitrary nonarchimedean fields, nested ternary bases give a finite comparison for weighted support costs, with polynomial loss across tensor powers. Informal proof.
+<!-- QuantumBoxHeights-UltrametricTests:end -->
