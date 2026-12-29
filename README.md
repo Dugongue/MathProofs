@@ -19039,3 +19039,8 @@ An intrinsic quotient carries the determinant condition for a family of unmarked
 <!-- ui-radicalcharts:start -->
 [Replacing affine constraints by relations using the radicals of invariant summands](UnambiguousIsomorphism/RadicalCharts.md)
 <!-- ui-radicalcharts:end -->
+
+
+<!-- ExactPointLifts-UniformLifts:start -->
+[Uniform families at the sharp projection degree](ExactPointLifts/UniformLifts.md) — A finite stratification gives smooth families of general type with fixed full symmetric monodromy and uniform volume bounds, preserving every test point and label in each fibre. Informal proof.
+<!-- ExactPointLifts-UniformLifts:end -->
