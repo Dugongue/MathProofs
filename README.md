@@ -19254,3 +19254,8 @@ An intrinsic quotient carries the determinant condition for a family of unmarked
 <!-- MotivicTorsion-ExactTorsion:start -->
 [Exact additive torsion in the Grothendieck ring of varieties](MotivicTorsion/ExactTorsion.md) — The construction gives independent additive classes of all finite orders over characteristic-zero fields, with pairwise zero products, surviving localization and dimension completion. Informal proof.
 <!-- MotivicTorsion-ExactTorsion:end -->
+
+
+<!-- WeightedBoxSpectra-PolynomialLines:start -->
+[Polynomial loss for extraction along a normalized line](WeightedBoxSpectra/PolynomialLines.md) — Intersecting minimizing subspaces and propagating a single class of pivots gives endpoint extraction with polynomial loss over every field. Informal proof.
+<!-- WeightedBoxSpectra-PolynomialLines:end -->
