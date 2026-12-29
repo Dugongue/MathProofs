@@ -18612,3 +18612,8 @@ An intrinsic flag, full noncommutative rank and a determinant correction conditi
 <!-- ui-nestedmotion:start -->
 [Product actions on nested objects and graphs with a distinguished vertex set](UnambiguousIsomorphism/NestedMotion.md)
 <!-- ui-nestedmotion:end -->
+
+
+<!-- ui-scalartensors:start -->
+[Exact tensor comparisons from graphs with affine constraints](UnambiguousIsomorphism/ScalarTensors.md)
+<!-- ui-scalartensors:end -->
