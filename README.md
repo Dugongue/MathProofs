@@ -18310,3 +18310,8 @@ Five written proofs. External review and priority checks remain open.
 <!-- ui-twosubgroups:start -->
 [Unambiguous verification using two different subgroups of a table action](UnambiguousIsomorphism/TwoSubgroups.md)
 <!-- ui-twosubgroups:end -->
+
+
+<!-- PositiveWireNetworks-SharedWires:start -->
+[Shared labels for positive wire networks](PositiveWireNetworks/SharedWires.md) — For planar supplies with terminals on one face, the asymptotic common label cost equals total demand minus maximum capped multiflow. Includes an exponential overlap bound and an exact crossing formula. Informal proof.
+<!-- PositiveWireNetworks-SharedWires:end -->
