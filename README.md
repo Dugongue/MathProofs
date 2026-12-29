@@ -18837,3 +18837,8 @@ An intrinsic flag, full noncommutative rank and a determinant correction conditi
 <!-- EulerSystemUniversality-MultiplicativeCubic:start -->
 [Product-one triples of cubic unipotents](EulerSystemUniversality/MultiplicativeCubic.md) — Simple modules of product-one triples have dimension one or three, with an explicit description on the nontrivial chart in all characteristics. Informal proof.
 <!-- EulerSystemUniversality-MultiplicativeCubic:end -->
+
+
+<!-- QuantumBoxHeights-ResidueGap2:start -->
+[A residue obstruction invisible to weighted box functionals](QuantumBoxHeights/ResidueGap2.md) — Exact integral conversion rates for tensors with matching weighted box functionals over Laurent series fields. Informal proof.
+<!-- QuantumBoxHeights-ResidueGap2:end -->
