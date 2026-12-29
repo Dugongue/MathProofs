@@ -19492,3 +19492,17 @@ Affine incidence graphs force large automorphism-invariant lists of binary decom
 - [Counting invariant families of rank-decomposition cuts](InvariantCutsAndIntegralGraphs/AffineCuts.md)
 - [Exponential families of unimodularly similar asymmetric expanders](InvariantCutsAndIntegralGraphs/IntegralSwitches.md)
 <!-- proof-InvariantCutsAndIntegralGraphs:end -->
+
+
+<!-- proof-OrbitDropsAndAuxiliaries:start -->
+### Tensor orbit drops, auxiliary states and graph refinement
+
+The tensor notes give a strict orbit dimension inequality, spectral constraints on minimal auxiliaries, local unitary cancellation for overlapping factors on at most three parties each, and a stabilizer classification under a local spanning hypothesis. The graph notes give a Weisfeiler–Leman dimension bound of 3k for rank-width k at least two and four-regular asymmetric expanders with integral similarities and sharp distinguishing radii.
+
+- [Strict orbit drops and semistable cancellation](OrbitDropsAndAuxiliaries/Strict.md)
+- [Minimal auxiliary states and the spectra of their cuts](OrbitDropsAndAuxiliaries/Minimal.md)
+- [Local unitary cancellation for overlapping auxiliary factors](OrbitDropsAndAuxiliaries/Networks.md)
+- [Which stabilizer powers can become equivalent with a catalyst?](OrbitDropsAndAuxiliaries/Labels-v4.md)
+- [One simultaneous flip for the three cuts at a rank-decomposition fork](OrbitDropsAndAuxiliaries/SimultaneousFlip.md)
+- [A unimodular switch in degree four and a sharp radius threshold](OrbitDropsAndAuxiliaries/DegreeFour.md)
+<!-- proof-OrbitDropsAndAuxiliaries:end -->
