@@ -19319,3 +19319,8 @@ An intrinsic quotient carries the determinant condition for a family of unmarked
 <!-- proof-ExponentialCurveIntersections:start -->
 [Exponential intersections](ExponentialCurveIntersections/Curves.md) proves a sharp growth law on a product of a free hypersurface and torus curve with algebraic exclusions, and density for free rotund varieties with one-dimensional multiplicative projection. Informal partial result.
 <!-- proof-ExponentialCurveIntersections:end -->
+
+
+<!-- proof-EntropyProfileCurvature:start -->
+[Curvature and cutoff](EntropyProfileCurvature/Curvature.md) proves a necessary lower bound on the continuous part of entropy curvature for failure of cutoff and gives a power bound on limiting mixing odds. Informal partial result.
+<!-- proof-EntropyProfileCurvature:end -->
