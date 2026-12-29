@@ -18914,3 +18914,8 @@ An intrinsic quotient carries the determinant condition for a family of unmarked
 <!-- ExactPointLifts-MarkedFibres:start -->
 [Marked fibres preserving equations and contact orders](ExactPointLifts/MarkedFibres.md) — On a smooth projective ambient variety the lift preserves the scheme of equations on an open containing all test points, and every individual contact ideal at those points. Informal proof.
 <!-- ExactPointLifts-MarkedFibres:end -->
+
+
+<!-- ui-oddsylow:start -->
+[Recovering a permutation group from a Sylow subgroup at a fixed odd prime](UnambiguousIsomorphism/OddSylow.md)
+<!-- ui-oddsylow:end -->
