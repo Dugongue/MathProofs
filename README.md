@@ -18617,3 +18617,8 @@ An intrinsic flag, full noncommutative rank and a determinant correction conditi
 <!-- ui-scalartensors:start -->
 [Exact tensor comparisons from graphs with affine constraints](UnambiguousIsomorphism/ScalarTensors.md)
 <!-- ui-scalartensors:end -->
+
+
+<!-- QuantumBoxHeights-QuantumBoxHeights:start -->
+[Exponential-height tests for marginal quantum functionals](QuantumBoxHeights/QuantumBoxHeights.md) — For characteristic-zero domains with any ring seminorm, balanced images give separating tests of exponential height in the weighted box comparison with trivial absolute value. Informal proof.
+<!-- QuantumBoxHeights-QuantumBoxHeights:end -->
