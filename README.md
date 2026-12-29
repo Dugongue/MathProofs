@@ -18842,3 +18842,8 @@ An intrinsic flag, full noncommutative rank and a determinant correction conditi
 <!-- QuantumBoxHeights-ResidueGap2:start -->
 [A residue obstruction invisible to weighted box functionals](QuantumBoxHeights/ResidueGap2.md) — Exact integral conversion rates for tensors with matching weighted box functionals over Laurent series fields. Informal proof.
 <!-- QuantumBoxHeights-ResidueGap2:end -->
+
+
+<!-- ui-simplelayers:start -->
+[Removing successive nonabelian socles from graph comparisons](UnambiguousIsomorphism/SimpleLayers.md)
+<!-- ui-simplelayers:end -->
