@@ -18175,3 +18175,10 @@ These are informal research proofs for review.
 
 [Research proof](ExactAlternatingQuotients/README.md). For all sufficiently large $n$, the proposed minimum order of a graph whose full automorphism group surjects onto $A_n$ is twice the central binomial coefficient, or four times it when $n$ is congruent to three modulo four. With odd-order kernel the minimum has order $2^n$. Independent review pending.
 <!-- exact-alternating-quotients:end -->
+
+
+<!-- nonlinear-companions-prescribed-towers:start -->
+### Nonlinear companion diagrams on prescribed towers
+
+[Proof](PrescribedCompanionTowers/Towers.md). Arbitrary maps of finite pointed sets occur as extension maps on the full sets of locally isomorphic forms of one curve along any prescribed chain of intermediate Galois fields in a Galois extension of degree a power of two. This also covers products of independent chains. Ramification is unrestricted and the uniform relative splitting degree four is sharp. Informal research proof for review.
+<!-- nonlinear-companions-prescribed-towers:end -->
