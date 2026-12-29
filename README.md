@@ -18687,3 +18687,8 @@ An intrinsic flag, full noncommutative rank and a determinant correction conditi
 <!-- EulerSystemUniversality-ConstantPencils:start -->
 [Integral nilpotent pencils of one Jordan type encode arbitrary matrix tuples](EulerSystemUniversality/ConstantPencils.md) — A fully faithful encoding preserves invariant submodules over every commutative ring. All unimodular pencil values have blocks of size five, also in the associated unipotent family. Informal proof.
 <!-- EulerSystemUniversality-ConstantPencils:end -->
+
+
+<!-- QuantumBoxHeights-TernaryProductTests:start -->
+[Product tests with three coefficients detect marginal entropy costs](QuantumBoxHeights/TernaryProductTests.md) — Over any field, ternary product tests detect marginal support costs up to polynomial loss, using the cited spectral theorem for multiplicativity. Informal proof.
+<!-- QuantumBoxHeights-TernaryProductTests:end -->
