@@ -19069,3 +19069,8 @@ An intrinsic quotient carries the determinant condition for a family of unmarked
 <!-- QuantumBoxHeights-RelativePrices:start -->
 [Simultaneous relative tensor prices and four-point gaps](QuantumBoxHeights/RelativePrices.md) — A finite certificate criterion gives a formula for the optimal simultaneous spectral ratio and the first two crossing numbers. Informal proof.
 <!-- QuantumBoxHeights-RelativePrices:end -->
+
+
+<!-- proof-OrdinaryFlags:start -->
+[Simultaneous ordinary filtrations](OrdinaryFlags/OrdinaryFlags.md) treats pure compatible systems, tensor subquotients and prescribed splitting in a totally real or CM Galois field under a weight range hypothesis. Informal conditional proof.
+<!-- proof-OrdinaryFlags:end -->
