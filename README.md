@@ -18465,3 +18465,8 @@ Five written proofs. External review and priority checks remain open.
 <!-- proof-TwistSeparation:start -->
 [Recovering bad Euler factors](TwistSeparation/BadFactors.md) shows how a strict majority with a fixed positive margin in a short list of twist functional equations recovers every bad factor from good-prime modularity. The application to elliptic curves over totally real fields uses two cited inputs. Informal proof.
 <!-- proof-TwistSeparation:end -->
+
+
+<!-- proof-FiveEisensteinAngles:start -->
+[Five Eisenstein angles](FiveEisensteinAngles/PlanarAngles.md) bounds the count of abelian planar orders with noncyclic numerical multiplier group by $O_\epsilon(X^{74/125+\epsilon})$. The argument is informal and the prime-power conjecture remains open.
+<!-- proof-FiveEisensteinAngles:end -->
