@@ -18627,3 +18627,8 @@ An intrinsic flag, full noncommutative rank and a determinant correction conditi
 <!-- VaryingDivision-VaryingDivision:start -->
 [Uniform division descent in varying commutative groups](VaryingDivision/VaryingDivision.md) — Outside positive-dimensional translates modulo the vector part, bounded-degree fibres admit uniform descent for CM abelian quotients. The general case assumes two uniform arithmetic inputs. Informal proof.
 <!-- VaryingDivision-VaryingDivision:end -->
+
+
+<!-- EulerSystemUniversality-InvariantPlanes:start -->
+[Every projective scheme inside a single three-puncture system](EulerSystemUniversality/InvariantPlanes.md) — Two sparse zero-one matrices with cube and square zero realize arbitrary projective schemes over the integers as common invariant planes of one rank. Logarithmic p-curvature recovers them at every prime. Informal proof.
+<!-- EulerSystemUniversality-InvariantPlanes:end -->
