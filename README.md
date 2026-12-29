@@ -19064,3 +19064,8 @@ An intrinsic quotient carries the determinant condition for a family of unmarked
 <!-- proof-FreyDensity:start -->
 [Almost all rational invariants in the Frey–Mazur problem](FreyDensity/FreyDensity.md) gives a conditional density-one bound with unrestricted partner height and an unconditional estimate on varying modular surfaces in polynomial height ranges. Informal proof.
 <!-- proof-FreyDensity:end -->
+
+
+<!-- QuantumBoxHeights-RelativePrices:start -->
+[Simultaneous relative tensor prices and four-point gaps](QuantumBoxHeights/RelativePrices.md) — A finite certificate criterion gives a formula for the optimal simultaneous spectral ratio and the first two crossing numbers. Informal proof.
+<!-- QuantumBoxHeights-RelativePrices:end -->
