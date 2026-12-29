@@ -18435,3 +18435,8 @@ Five written proofs. External review and priority checks remain open.
 <!-- CocycleCorrection-CocycleCorrection:start -->
 [Correcting finite cocycles and almost associative group extensions](CocycleCorrection/CocycleCorrection.md) — Normalized mean estimates in all cochain degrees give a linear correction bound for quasigroups with a specified kernel and quotient. Informal proof.
 <!-- CocycleCorrection-CocycleCorrection:end -->
+
+
+<!-- ui-primerotations:start -->
+[Prime rotations and unambiguous comparison](UnambiguousIsomorphism/PrimeRotations.md)
+<!-- ui-primerotations:end -->
