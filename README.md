@@ -18555,3 +18555,10 @@ Five written proofs. External review and priority checks remain open.
 <!-- WeightedBoxSpectra-IntegralBoxSpectra:start -->
 [Weighted box experiments and tensor spectral points](WeightedBoxSpectra/IntegralBoxSpectra.md) — For trivial comparison absolute value, bounded or shrinkable height gives the ordinary spectrum after normalization. Matrix-space slopes work for arbitrary seminorm heights. Face exhaustion assumes a rectangular rank bound. Informal proof.
 <!-- WeightedBoxSpectra-IntegralBoxSpectra:end -->
+
+
+<!-- determinants-and-tensor-cancellation:start -->
+### [Determinants and tensor cancellation](DeterminantsAndTensorCancellation/README.md)
+
+An intrinsic flag, full noncommutative rank and a determinant correction condition give a reduction from special-linear to ordinary three-tensor decision over varying finite fields. Further proofs give the single-copy and positive-power criteria for duplicated matrices and an exponential size bound for algebraically equivariant encodings. These informal results leave the unrestricted reduction open.
+<!-- determinants-and-tensor-cancellation:end -->
