@@ -18256,3 +18256,10 @@ Five written proofs. External review and priority checks remain open.
 
 [Research proofs](AtlasBridges/README.md). A fifth-power permanent capacity inequality, absolute dominance for abelian and large primitive actions outside the alternating and symmetric cases, a finite-alphabet obstruction to deciding a causal independence query, a decidable family of three-pair word equations and explicit planar piercing bounds. Independent review pending.
 <!-- permanent-dominance-causal-identification-word-equations-and-planar-piercing:end -->
+
+
+<!-- permanent-dominance-for-large-primitive-actions-and-large-blocks:start -->
+### Permanent dominance for large primitive actions and large blocks
+
+[Research proofs](LiebSubgroups/README.md). A mixed permanent and determinant bound for arbitrary block counts at block size at least one million. Character gaps for sufficiently large alternating groups, coupled primitive actions and block transfers. The unrestricted subgroup problem remains open. Independent review pending.
+<!-- permanent-dominance-for-large-primitive-actions-and-large-blocks:end -->
