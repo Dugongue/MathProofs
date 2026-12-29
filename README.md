@@ -19224,3 +19224,8 @@ An intrinsic quotient carries the determinant condition for a family of unmarked
 <!-- ui-singlemode:start -->
 [One projected Sylow subgroup for tensor comparison](UnambiguousIsomorphism/SingleMode.md)
 <!-- ui-singlemode:end -->
+
+
+<!-- proof-PrimitiveAngularProducts:start -->
+[Primitive angular products](PrimitiveAngularProducts/Products.md) improves the count of noncyclic planar multiplier orders to exponent 55/97 plus epsilon. Informal partial result.
+<!-- proof-PrimitiveAngularProducts:end -->
