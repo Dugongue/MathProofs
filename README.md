@@ -18410,3 +18410,8 @@ Five written proofs. External review and priority checks remain open.
 <!-- proof-InertiaDimension:start -->
 [An inertia dimension criterion for weight-monodromy](InertiaDimension/Inertia.md) gives unconditional graded, integral and information moment criteria. The geometric application in mixed characteristic depends on a cited external result. Informal proof.
 <!-- proof-InertiaDimension:end -->
+
+
+<!-- ui-cyclictensors:start -->
+[Cyclic tensor symmetry and exact outer automorphism groups](UnambiguousIsomorphism/CyclicTensors.md)
+<!-- ui-cyclictensors:end -->
