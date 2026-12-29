@@ -18862,3 +18862,8 @@ An intrinsic flag, full noncommutative rank and a determinant correction conditi
 <!-- QuantumBoxHeights-StableRates:start -->
 [Exact integral conversion with a diagonal](QuantumBoxHeights/StableRates.md) — Rank, subrank and diagonal-assisted asymptotic costs are unchanged under isometric field extension, with a sufficient criterion for unassisted rates. Informal proof.
 <!-- QuantumBoxHeights-StableRates:end -->
+
+
+<!-- proof-AbelianKernel:start -->
+[A criterion for abelian realizations](AbelianKernel/Criterion.md) gives an unconditional necessity and a converse assuming geometric weight symmetry and weight zero and one realization. Informal conditional result.
+<!-- proof-AbelianKernel:end -->
