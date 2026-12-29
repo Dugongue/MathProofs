@@ -18330,3 +18330,8 @@ Five written proofs. External review and priority checks remain open.
 <!-- ui-idealizerorbits:start -->
 [Idealizer units in unambiguous tensor comparison](UnambiguousIsomorphism/IdealizerOrbits.md)
 <!-- ui-idealizerorbits:end -->
+
+
+<!-- ui-affineforests:start -->
+[Unambiguous comparison from affine actions in Frattini forests](UnambiguousIsomorphism/AffineForests.md)
+<!-- ui-affineforests:end -->
