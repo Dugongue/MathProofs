@@ -19144,3 +19144,8 @@ An intrinsic quotient carries the determinant condition for a family of unmarked
 <!-- WeightedBoxSpectra-SchattenBoxes:start -->
 [A Schatten formula for archimedean box functionals](WeightedBoxSpectra/SchattenBoxes.md) — Hilbert ball maximization and diagonal scaling minimization give the same multiplicative matrix functional, monotone under exact box simulation. Informal proof.
 <!-- WeightedBoxSpectra-SchattenBoxes:end -->
+
+
+<!-- proof-LongRangeCongruences:start -->
+[Long second height ranges](LongRangeCongruences/SecondHeight.md) proves unconditional simultaneous bounds for almost all rational invariants and integral short equations for every prime above 17. Informal partial result on Frey–Mazur.
+<!-- proof-LongRangeCongruences:end -->
