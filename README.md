@@ -18305,3 +18305,8 @@ Five written proofs. External review and priority checks remain open.
 <!-- ui-conditionalorbits:start -->
 [Unambiguous tensor comparison from conditional orbits](UnambiguousIsomorphism/ConditionalOrbits.md)
 <!-- ui-conditionalorbits:end -->
+
+
+<!-- ui-twosubgroups:start -->
+[Unambiguous verification using two different subgroups of a table action](UnambiguousIsomorphism/TwoSubgroups.md)
+<!-- ui-twosubgroups:end -->
