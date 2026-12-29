@@ -18657,3 +18657,8 @@ An intrinsic flag, full noncommutative rank and a determinant correction conditi
 <!-- proof-SmallerCurvatureRanks:start -->
 [Smaller flat realizations](SmallerCurvatureRanks/Realizations.md) gives a rank bound with characteristic exponent independent of the coefficient degree for sufficiently large primes. Informal proof at one prime.
 <!-- proof-SmallerCurvatureRanks:end -->
+
+
+<!-- ui-girthframes:start -->
+[Tensor isomorphism on supports of girth at least five and graph isomorphism in UP](UnambiguousIsomorphism/GirthFrames.md)
+<!-- ui-girthframes:end -->
