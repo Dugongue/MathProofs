@@ -18505,3 +18505,8 @@ Five written proofs. External review and priority checks remain open.
 <!-- proof-ProductQuantumLimits:start -->
 [Joint quantum limits on products](ProductQuantumLimits/ProductLimits.md) describes an obstruction when only total energy diverges and classifies the limits under factorwise equidistribution. The irreducible and nondegenerate higher-rank questions remain separate. Informal proof.
 <!-- proof-ProductQuantumLimits:end -->
+
+
+<!-- ui-subdirectlifting:start -->
+[Lifting comparisons from tuple orbits by subdirect products](UnambiguousIsomorphism/SubdirectLifting.md)
+<!-- ui-subdirectlifting:end -->
