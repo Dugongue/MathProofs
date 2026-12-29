@@ -19324,3 +19324,8 @@ An intrinsic quotient carries the determinant condition for a family of unmarked
 <!-- proof-EntropyProfileCurvature:start -->
 [Curvature and cutoff](EntropyProfileCurvature/Curvature.md) proves a necessary lower bound on the continuous part of entropy curvature for failure of cutoff and gives a power bound on limiting mixing odds. Informal partial result.
 <!-- proof-EntropyProfileCurvature:end -->
+
+
+<!-- proof-ProjectedPhaseOrbits:start -->
+[Spectral ratios](ProjectedPhaseOrbits/Orbits.md) bounds the union of conjugates modulo torsion in rank at least two and proves a general bound for multiplicatively independent triples of roots. Informal proof.
+<!-- proof-ProjectedPhaseOrbits:end -->
