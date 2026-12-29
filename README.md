@@ -19444,3 +19444,8 @@ An intrinsic quotient carries the determinant condition for a family of unmarked
 <!-- ExactAlternatingQuotients-CyclicFour:start -->
 [Alternating quotient minima with cyclic kernel of order four](ExactAlternatingQuotients/CyclicFour.md) — Gives exact eventual orders for binary structures and simple graphs, with an extra layer forced for graphs in odd degree. Informal proof.
 <!-- ExactAlternatingQuotients-CyclicFour:end -->
+
+
+<!-- TightExponentialFrames-MeanDimension:start -->
+[Exact mean dimension of tight exponential frames on an interval](TightExponentialFrames/MeanDimension.md) — Classifies all configurations through an entire function and gives mean dimension max(0,A−2) for frame bound A on the unit interval. Informal proof.
+<!-- TightExponentialFrames-MeanDimension:end -->
