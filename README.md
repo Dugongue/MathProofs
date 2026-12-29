@@ -18475,3 +18475,8 @@ Five written proofs. External review and priority checks remain open.
 <!-- SparseCompletionCounts-UnitDegrees:start -->
 [Exact degrees for integral isomorphism of sparse completions](SparseCompletionCounts/UnitDegrees.md) — Rank-two patterns agree over every field and finite ring. The least extension degree giving an integral isomorphism can be exponential in the side lengths. Informal proof.
 <!-- SparseCompletionCounts-UnitDegrees:end -->
+
+
+<!-- ui-maximumorbits:start -->
+[Maximum orbits and graph isomorphism with both automorphism groups given](UnambiguousIsomorphism/MaximumOrbits.md)
+<!-- ui-maximumorbits:end -->
