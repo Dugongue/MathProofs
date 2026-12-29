@@ -18632,3 +18632,8 @@ An intrinsic flag, full noncommutative rank and a determinant correction conditi
 <!-- EulerSystemUniversality-InvariantPlanes:start -->
 [Every projective scheme inside a single three-puncture system](EulerSystemUniversality/InvariantPlanes.md) — Two sparse zero-one matrices with cube and square zero realize arbitrary projective schemes over the integers as common invariant planes of one rank. Logarithmic p-curvature recovers them at every prime. Informal proof.
 <!-- EulerSystemUniversality-InvariantPlanes:end -->
+
+
+<!-- proof-ScalarCurvatureRanks:start -->
+[Scalar p-curvature ranks](ScalarCurvatureRanks/ScalarRanks.md) gives exact affine-linear and low-degree planar minima, a sharp closedness threshold and divisibility after finite separable pullback. Informal proof.
+<!-- proof-ScalarCurvatureRanks:end -->
