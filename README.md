@@ -19399,3 +19399,8 @@ An intrinsic quotient carries the determinant condition for a family of unmarked
 <!-- proof-BalancedContact:start -->
 [Real parts and balanced polyhedra](BalancedContact/Contact.md) proves Zariski density of a nonempty contact locus under finite projections, with a local quantitative stability theorem. A geometric tool for exponential intersections.
 <!-- proof-BalancedContact:end -->
+
+
+<!-- proof-ExponentialConeComponent:start -->
+[Exponential points from a component at infinity](ExponentialConeComponent/Component.md) gives transverse points with a lower counting bound in arbitrary dimensions when an additive cone component meets each complementary rational plane trivially. Partial result on ProofAtlas 269.
+<!-- proof-ExponentialConeComponent:end -->
