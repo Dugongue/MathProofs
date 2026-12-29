@@ -18637,3 +18637,8 @@ An intrinsic flag, full noncommutative rank and a determinant correction conditi
 <!-- proof-ScalarCurvatureRanks:start -->
 [Scalar p-curvature ranks](ScalarCurvatureRanks/ScalarRanks.md) gives exact affine-linear and low-degree planar minima, a sharp closedness threshold and divisibility after finite separable pullback. Informal proof.
 <!-- proof-ScalarCurvatureRanks:end -->
+
+
+<!-- proof-CMArbitraryOrders:start -->
+[Independent CM coordinates for arbitrary quadratic orders](CMArbitraryOrders/AllOrders.md) gives an unconditional equidistribution argument on products of compact quaternionic Shimura curves for pairwise distinct CM fields, with conditional improvements to the rate. Informal proof.
+<!-- proof-CMArbitraryOrders:end -->
