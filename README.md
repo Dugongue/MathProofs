@@ -18390,3 +18390,8 @@ Five written proofs. External review and priority checks remain open.
 <!-- SparseCompletionCounts-PrimeIntervals:start -->
 [Recovering polynomial identities of point counts from one prime interval](SparseCompletionCounts/PrimeIntervals.md) — A short interval with deletions determines bounded-degree identities on all good residue extensions. A stronger window near the square root scale and uniform norm bounds are conditional on a trace estimate. Informal proof.
 <!-- SparseCompletionCounts-PrimeIntervals:end -->
+
+
+<!-- ui-commutingunits:start -->
+[Canonical cosets for two commuting unit groups and tensor comparisons](UnambiguousIsomorphism/CommutingUnits.md)
+<!-- ui-commutingunits:end -->
