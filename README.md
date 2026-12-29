@@ -18747,3 +18747,8 @@ An intrinsic flag, full noncommutative rank and a determinant correction conditi
 <!-- ui-tupleanchors:start -->
 [Rigid graph comparison from tuple orbits without invariant direct factors](UnambiguousIsomorphism/TupleAnchors.md)
 <!-- ui-tupleanchors:end -->
+
+
+<!-- proof-MixedConductors:start -->
+[Mixed CM conductors](MixedConductors/MixedConductors.md) gives unconditional discrepancy bounds in two ranges and a conditional uniform estimate for products of compact Shimura curves. Informal proof.
+<!-- proof-MixedConductors:end -->
