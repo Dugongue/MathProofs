@@ -18350,3 +18350,8 @@ Five written proofs. External review and priority checks remain open.
 <!-- MixedRatioCancellation-Proof:start -->
 [Mixed ratios and cancellation of duplicated arrays](MixedRatioCancellation/Proof.md) — For full arrays of order at least three with separating mixed ratios, duplicated arrays cancel arbitrary nonzero catalysts. Over the complex numbers the corresponding box experiments recover the array up to local roots of unity and relabelling. Informal proof.
 <!-- MixedRatioCancellation-Proof:end -->
+
+
+<!-- SparseCompletionCounts-SparseJets:start -->
+[Sparse rank-two completions over finite rings](SparseCompletionCounts/SparseJets.md) — Degree-four binary patterns realize nilpotent thickenings over the integers, including at two. Identical counts through a prescribed length can be followed by arbitrary projective point counts. Informal proof.
+<!-- SparseCompletionCounts-SparseJets:end -->
