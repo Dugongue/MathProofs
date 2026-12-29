@@ -19239,3 +19239,8 @@ An intrinsic quotient carries the determinant condition for a family of unmarked
 <!-- FrobeniusRankProfiles-InvariantCovers:start -->
 [Generic tensor support and invariant vertex covers](FrobeniusRankProfiles/InvariantCovers.md) — For a general tensor with prescribed invariant support, slice rank over every extension is the minimum size of a vertex cover invariant under the induced Galois group. Informal proof.
 <!-- FrobeniusRankProfiles-InvariantCovers:end -->
+
+
+<!-- ui-results:start -->
+[Unambiguous graph and tensor isomorphism - results and open questions](UnambiguousIsomorphism/Results.md)
+<!-- ui-results:end -->
