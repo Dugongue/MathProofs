@@ -18817,3 +18817,8 @@ An intrinsic flag, full noncommutative rank and a determinant correction conditi
 <!-- proof-BranchCommutators:start -->
 [Independent commutators in a quadratic preimage tree](BranchCommutators/Branch.md) derives a branch inclusion and an index bound from line abc and eventual stability, with finite index for unequal critical heights. Informal conditional result.
 <!-- proof-BranchCommutators:end -->
+
+
+<!-- EulerSystemUniversality-MonodromyReduction:start -->
+[Recovering logarithmic monodromy from one reduction at a time](EulerSystemUniversality/MonodromyReduction.md) — For trivial bundles with logarithmic forms in the span of their nilpotent residues, curvature values in each good reduction span the reduced monodromy Lie algebra. Informal proof.
+<!-- EulerSystemUniversality-MonodromyReduction:end -->
