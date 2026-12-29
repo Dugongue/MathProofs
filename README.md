@@ -18263,3 +18263,8 @@ Five written proofs. External review and priority checks remain open.
 
 [Research proofs](LiebSubgroups/README.md). A mixed permanent and determinant bound for arbitrary block counts at block size at least one million. Character gaps for sufficiently large alternating groups, coupled primitive actions and block transfers. The unrestricted subgroup problem remains open. Independent review pending.
 <!-- permanent-dominance-for-large-primitive-actions-and-large-blocks:end -->
+
+
+<!-- graph-isomorphism-structure-and-noise:start -->
+- [Graph isomorphism under random perturbations and algebraic structure](GraphIsomorphismStructure/README.md). Proofs of polynomial expected time at independent flip rates from $100/n$ to $1/2$ for arbitrary starting graphs and below $1/n$ under neighborhood separation. Further results give canonical forms for specified binary pair strings, generator bounds for loops and polynomial cases for Latin squares and anti-Pasch Steiner systems. Unrestricted worst-case GI remains open here.
+<!-- graph-isomorphism-structure-and-noise:end -->
