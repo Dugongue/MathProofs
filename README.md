@@ -19094,3 +19094,8 @@ An intrinsic quotient carries the determinant condition for a family of unmarked
 <!-- FrobeniusRankProfiles-LocalProfiles:start -->
 [One rank for all local order profiles and residue degrees](FrobeniusRankProfiles/LocalProfiles.md) — One prime-field tensor rank determines all specified local order sets across all residue degrees and ramification indices outside finitely many primes. The square-root error version is equivalent to the prime root-count estimate. Informal proof.
 <!-- FrobeniusRankProfiles-LocalProfiles:end -->
+
+
+<!-- ui-sylowdescent:start -->
+[Reducing graph comparison with supplied groups to nilpotent automorphism groups](UnambiguousIsomorphism/SylowDescent.md)
+<!-- ui-sylowdescent:end -->
