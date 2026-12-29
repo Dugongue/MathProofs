@@ -18106,3 +18106,10 @@ Four partial results for review. We passed over 426 and 423 on the strength of f
 
 [Results and proofs](TwoDiagonalRestrictionsAndNetworkSupplies/README.md). Exclusions for the three-copy controlled-sign tensor, a dual criterion for arithmetic comparison, extraction from contraction loci, universal incidence schemes, network supplies and sharp two-cut budgets with two arithmetic errors. The unrestricted two-diagonal implication remains open.
 <!-- two-diagonals-integral-relations-and-exact-restrictions:end -->
+
+
+<!-- integral-relations-and-two-diagonal-extraction:start -->
+### Integral relations and two-diagonal extraction (research proofs)
+
+[Results and proofs](IntegralRelationsAndTwoDiagonalExtraction/README.md). Universal bound on the exact copy exponent under arithmetic comparison, interpolation and contractibility of the modular tensor spectrum, high-multiplicity polynomial tests, a stable lower bound for reusing lists, and arbitrary projective schemes on the same examples. The unrestricted two-diagonal implication remains open.
+<!-- integral-relations-and-two-diagonal-extraction:end -->
