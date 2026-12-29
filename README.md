@@ -18445,3 +18445,8 @@ Five written proofs. External review and priority checks remain open.
 <!-- SparseCompletionCounts-FieldExtensions:start -->
 [Prescribing isomorphism after field extension for sparse rank-two completions](SparseCompletionCounts/FieldExtensions.md) — Families isomorphic at every completion and on all finite ring functors realize compatible equivalence relations on subgroups of a fixed Galois group, including multiplicities under products. Informal proof.
 <!-- SparseCompletionCounts-FieldExtensions:end -->
+
+
+<!-- AnchoredTensorCancellation-ExactDimensions:start -->
+[Exact auxiliary dimensions for connected duplicated matrices](AnchoredTensorCancellation/ExactDimensions.md) — After removing common Kronecker primes, the opposite residual matrix gives all four sharp lower bounds on the dimensions of each arbitrary auxiliary tensor over every field. Informal proof.
+<!-- AnchoredTensorCancellation-ExactDimensions:end -->
