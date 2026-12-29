@@ -19259,3 +19259,8 @@ An intrinsic quotient carries the determinant condition for a family of unmarked
 <!-- WeightedBoxSpectra-PolynomialLines:start -->
 [Polynomial loss for extraction along a normalized line](WeightedBoxSpectra/PolynomialLines.md) — Intersecting minimizing subspaces and propagating a single class of pivots gives endpoint extraction with polynomial loss over every field. Informal proof.
 <!-- WeightedBoxSpectra-PolynomialLines:end -->
+
+
+<!-- proof-IntegralKummerImages:start -->
+[A counterexample to eventual Chabauty–Kim equality](IntegralKummerImages/Counterexample.md) answers ProofAtlas 187 in the negative for the stated projective-line models. It determines every depth and gives arbitrarily many extra rational classes. Informal proof. The proper case remains open.
+<!-- proof-IntegralKummerImages:end -->
