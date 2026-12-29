@@ -18280,3 +18280,8 @@ Five written proofs. External review and priority checks remain open.
 <!-- AnchoredTensorCancellation-AnchoredColumns:start -->
 [Catalytic cancellation for duplicated matrices with a full column](AnchoredTensorCancellation/AnchoredColumns.md) — Over any field, a nonzero four-leg catalyst cancels at equal positive powers when the matrices have no zero rows or columns and one has a full row or column. Informal proof.
 <!-- AnchoredTensorCancellation-AnchoredColumns:end -->
+
+
+<!-- ui-unambiguousdoublecosettables:start -->
+[Unambiguous double coset tables and graph isomorphism](UnambiguousIsomorphism/UnambiguousDoubleCosetTables.md)
+<!-- ui-unambiguousdoublecosettables:end -->
