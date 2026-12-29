@@ -19482,3 +19482,13 @@ Proofs for complex tensors with labelled factors. The three-party degeneration s
 - [Failure of local unitary cancellation at four parties](TensorCancellationAndWidth/Four-v2.md)
 - [An exact contraction threshold that survives tensor products](TensorCancellationAndWidth/Width.md)
 <!-- proof-TensorCancellationAndWidth:end -->
+
+
+<!-- proof-InvariantCutsAndIntegralGraphs:start -->
+### Invariant cut families and unimodular similarity of asymmetric graphs
+
+Affine incidence graphs force large automorphism-invariant lists of binary decomposition cuts. A separate construction gives exponential families of asymmetric regular expanders with integrally conjugate adjacency matrices and logarithmic distinguishing thresholds.
+
+- [Counting invariant families of rank-decomposition cuts](InvariantCutsAndIntegralGraphs/AffineCuts.md)
+- [Exponential families of unimodularly similar asymmetric expanders](InvariantCutsAndIntegralGraphs/IntegralSwitches.md)
+<!-- proof-InvariantCutsAndIntegralGraphs:end -->
