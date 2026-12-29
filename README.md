@@ -18440,3 +18440,8 @@ Five written proofs. External review and priority checks remain open.
 <!-- ui-primerotations:start -->
 [Prime rotations and unambiguous comparison](UnambiguousIsomorphism/PrimeRotations.md)
 <!-- ui-primerotations:end -->
+
+
+<!-- SparseCompletionCounts-FieldExtensions:start -->
+[Prescribing isomorphism after field extension for sparse rank-two completions](SparseCompletionCounts/FieldExtensions.md) — Families isomorphic at every completion and on all finite ring functors realize compatible equivalence relations on subgroups of a fixed Galois group, including multiplicities under products. Informal proof.
+<!-- SparseCompletionCounts-FieldExtensions:end -->
