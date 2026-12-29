@@ -18979,3 +18979,8 @@ An intrinsic quotient carries the determinant condition for a family of unmarked
 <!-- FiniteTwistSeparation-LiftedTerms:start -->
 [Finite separation for lifted terms](FiniteTwistSeparation/LiftedTerms.md) — Given the independent term functions, lift identities and a separating place, finitely many powers recover one multiset working simultaneously at all places satisfying the repetition bound. Informal proof.
 <!-- FiniteTwistSeparation-LiftedTerms:end -->
+
+
+<!-- ExactPointLifts-SharpDegree:start -->
+[The sharp universal degree for lifting bounded-degree points](ExactPointLifts/SharpDegree.md) — Degree d+2 always suffices and is minimal with a rational point and étale lifting. For an empty set the optimal degree is d+1. Canonical volumes are unbounded. Informal proof.
+<!-- ExactPointLifts-SharpDegree:end -->
