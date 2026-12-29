@@ -18959,3 +18959,8 @@ An intrinsic quotient carries the determinant condition for a family of unmarked
 <!-- proof-ProjectiveFibres:start -->
 [Uniform fibres from projective ramification](ProjectiveFibres/ProjectiveFibres.md) derives a uniform bound from one height inequality for seven coordinates. The result is weaker than the Frey–Mazur conjecture. Informal conditional proof.
 <!-- proof-ProjectiveFibres:end -->
+
+
+<!-- FiniteTwistSeparation-SeparatedPowers:start -->
+[Finite separation of powers of commuting twists](FiniteTwistSeparation/SeparatedPowers.md) — Sparse observations at arbitrary distinct exponents force simultaneous finite transported decompositions, with a bound polynomial in the sparsity for fixed twists and coefficient degrees. Informal proof.
+<!-- FiniteTwistSeparation-SeparatedPowers:end -->
