@@ -18909,3 +18909,8 @@ An intrinsic quotient carries the determinant condition for a family of unmarked
 <!-- VaryingDivision-CompactIntersections:start -->
 [Maximal compact intersections in universal vector extensions](VaryingDivision/CompactIntersections.md) — Paired logarithms and the common quotient yield a uniform finite coset cover in families of complex abelian varieties, with a strict dimension bound and no effective constants. Informal proof.
 <!-- VaryingDivision-CompactIntersections:end -->
+
+
+<!-- ExactPointLifts-MarkedFibres:start -->
+[Marked fibres preserving equations and contact orders](ExactPointLifts/MarkedFibres.md) — On a smooth projective ambient variety the lift preserves the scheme of equations on an open containing all test points, and every individual contact ideal at those points. Informal proof.
+<!-- ExactPointLifts-MarkedFibres:end -->
