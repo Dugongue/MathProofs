@@ -19214,3 +19214,8 @@ An intrinsic quotient carries the determinant condition for a family of unmarked
 <!-- AnchoredTensorCancellation-DeterminantProducts:start -->
 [Determinant restrictions under tensor products](AnchoredTensorCancellation/DeterminantProducts.md) — In characteristic zero a linear trace condition identifies determinant obstructions to special linear comparison after adjoining a common auxiliary. Informal proof.
 <!-- AnchoredTensorCancellation-DeterminantProducts:end -->
+
+
+<!-- AnchoredTensorCancellation-PairedDeterminants:start -->
+[Determinant characters of duplicated arrays over arbitrary fields](AnchoredTensorCancellation/PairedDeterminants.md) — Returning the labelled projections gives a determinant criterion for duplicated matrices over arbitrary fields, including positive characteristic. Informal proof.
+<!-- AnchoredTensorCancellation-PairedDeterminants:end -->
