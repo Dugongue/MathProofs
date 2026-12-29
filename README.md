@@ -19004,3 +19004,8 @@ An intrinsic quotient carries the determinant condition for a family of unmarked
 <!-- proof-SplitGaps:start -->
 [Waiting time to a split](SplitGaps/SplitGaps.md) deduces a finite-index or frequent-splitting alternative under the degree-uniform frame inequality. Informal conditional proof.
 <!-- proof-SplitGaps:end -->
+
+
+<!-- ExactPointLifts-DegreeSpectrum:start -->
+[All projection degrees with prescribed finite labels](ExactPointLifts/DegreeSpectrum.md) — Exact gaps for étale lifting with multiple labels, with full symmetric geometric monodromy and unbounded volume over a smooth projective ambient variety. Informal proof.
+<!-- ExactPointLifts-DegreeSpectrum:end -->
