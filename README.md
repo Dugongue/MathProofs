@@ -19189,3 +19189,8 @@ An intrinsic quotient carries the determinant condition for a family of unmarked
 <!-- FrobeniusRankProfiles-PrimeGaps:start -->
 [Recovering cyclic Frobenius data from analytic ranks](FrobeniusRankProfiles/PrimeGaps.md) — Using the Frobenian classification of Tomar, exact analytic rank recovers the permutation cycle type in the complete graph construction and the leading coefficient distinguishes cyclic classes even at zero gap. Informal proof.
 <!-- FrobeniusRankProfiles-PrimeGaps:end -->
+
+
+<!-- FrobeniusRankProfiles-SmallPatterns:start -->
+[Analytic rank patterns in smaller multiplication tables](FrobeniusRankProfiles/SmallPatterns.md) — A unital multiplication of dimension twice the label count realizes each level of the pattern with an exact product count retaining all permutation cycle lengths. Informal proof.
+<!-- FrobeniusRankProfiles-SmallPatterns:end -->
