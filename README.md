@@ -19459,3 +19459,15 @@ An intrinsic quotient carries the determinant condition for a family of unmarked
 <!-- PrescribedIntegralLoci-OneClosedPoint:start -->
 [Prescribing integral Chabauty–Kim loci by one closed point](PrescribedIntegralLoci/OneClosedPoint.md) — On regular projective models of arbitrary genus, one additional Galois orbit of punctures gives the prescribed finite nonempty sections at every positive depth and odd good prime. Informal proof.
 <!-- PrescribedIntegralLoci-OneClosedPoint:end -->
+
+
+<!-- proof-GraphProfilesAndTensorSums:start -->
+### Graph decomposition profiles, cubic covers and tensor direct sums
+
+Proofs of the attainable rank-width and fork-load profiles, a construction of cubic expanders with locally equivalent permutation modules, and direct-sum cancellation and local branching results for complex tensors. The profile bound concerns a specific refinement method.
+
+- [Exact possibilities for rank-width and minimum fork load](GraphProfilesAndTensorSums/ForkLoad.md)
+- [When the optimized Weisfeiler–Leman bound costs one more dimension](GraphProfilesAndTensorSums/ForkTradeoff.md)
+- [A logarithmic distinguishing threshold for locally integrally equivalent cubic expanders](GraphProfilesAndTensorSums/CubicCovers.md)
+- [Direct-sum cancellation and local branches of tensor degenerations](GraphProfilesAndTensorSums/Centroid.md)
+<!-- proof-GraphProfilesAndTensorSums:end -->
