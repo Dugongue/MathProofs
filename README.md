@@ -18752,3 +18752,8 @@ An intrinsic flag, full noncommutative rank and a determinant correction conditi
 <!-- proof-MixedConductors:start -->
 [Mixed CM conductors](MixedConductors/MixedConductors.md) gives unconditional discrepancy bounds in two ranges and a conditional uniform estimate for products of compact Shimura curves. Informal proof.
 <!-- proof-MixedConductors:end -->
+
+
+<!-- EulerSystemUniversality-CurvatureDegrees:start -->
+[Degrees of relations among logarithmic p-curvature coordinates](EulerSystemUniversality/CurvatureDegrees.md) — For three punctures and nilpotent residues the relation bundle has consecutive degree gaps at most one. The least relation degree has a sharp leading term in the characteristic. Informal proof.
+<!-- EulerSystemUniversality-CurvatureDegrees:end -->
