@@ -18065,3 +18065,8 @@ Four partial results for review. We passed over 426 and 423 on the strength of f
 <!-- planes-on-smooth-hypersurfaces-over-finite-and-ordered-fields:start -->
 - [Planes on smooth hypersurfaces over finite and ordered fields](PlanesOnSmoothHypersurfacesOverFiniteAndOrderedFields/) — Full plane schemes over small fields, unmarked lines on smooth quartics, rational closures, analytic sections, maximal plane counts and cubic companions.
 <!-- planes-on-smooth-hypersurfaces-over-finite-and-ordered-fields:end -->
+
+
+<!-- graph-evasiveness-through-orbits-and-block-restrictions:start -->
+- [Graph evasiveness through orbits and block restrictions](GraphEvasivenessThroughOrbitsAndBlockRestrictions/) — Sufficient conditions from matchings, spanning cycles, linear forests and circulant layers, with lower bounds from equal cells and vertex attachments.
+<!-- graph-evasiveness-through-orbits-and-block-restrictions:end -->
