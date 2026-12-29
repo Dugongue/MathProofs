@@ -18189,3 +18189,10 @@ These are informal research proofs for review.
 
 [Three research proofs](PavingArrangementsPowerSumsAndJacobians/README.md). The least and second least counts of Rota arrangements in large-rank paving matroids, a uniform positive-characteristic power-sum bound, and prescribed diagrams of companion sets for curves and polarized Jacobians with prime avoidance for isogeny degrees. Independent review pending.
 <!-- paving-arrangements-power-sums-and-jacobians:end -->
+
+
+<!-- alternating-kernels-patterns-planar:start -->
+### Alternating quotients, invariant tensor rank and planar tests
+
+[Research proofs](HexagonExtremalProblems/README.md). Proposed exact graph orders for odd-order kernels, a central involution criterion for fixed kernels, a rank classification for alternating-invariant tensors and a sparse planar sequence retaining undecidability along every infinite subsequence. The graph note flags a numerical discrepancy with the bound quoted in the literature. Independent review pending.
+<!-- alternating-kernels-patterns-planar:end -->
