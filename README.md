@@ -19139,3 +19139,8 @@ An intrinsic quotient carries the determinant condition for a family of unmarked
 <!-- VaryingDivision-CompactBetti:start -->
 [Sharp Betti growth for intersections with real maximal compact groups](VaryingDivision/CompactBetti.md) — A Khovanskii–Rolle argument bounds the total Betti number by a constant times the degree parameter to the ambient dimension, sharply when the compact group is Zariski dense. Informal proof.
 <!-- VaryingDivision-CompactBetti:end -->
+
+
+<!-- WeightedBoxSpectra-SchattenBoxes:start -->
+[A Schatten formula for archimedean box functionals](WeightedBoxSpectra/SchattenBoxes.md) — Hilbert ball maximization and diagonal scaling minimization give the same multiplicative matrix functional, monotone under exact box simulation. Informal proof.
+<!-- WeightedBoxSpectra-SchattenBoxes:end -->
