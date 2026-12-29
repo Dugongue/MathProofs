@@ -18134,3 +18134,10 @@ Four partial results for review. We passed over 426 and 423 on the strength of f
 
 [Research proofs](FieldsOfIsomorphismLinesGramRanksAndDegrees/README.md). Fixed aspherical mapping degree targets from dimension six and simultaneous realization against a prescribed family. Further results concern integral lines avoiding a smooth divisor, exact isomorphism fields of curves, spaces of planes over the integers, Hilbert functors over finite fields and strictly positive Gram instances. Independent review pending.
 <!-- mapping-degrees-integral-lines-fields-and-gram-ranks:end -->
+
+
+<!-- curve-companions-motivic-summands-and-graph-capacity:start -->
+### Curve companions, motivic summands and graph capacity
+
+[Three research proofs](CompanionDiagramsMotivicSummandsAndGraphCapacity/README.md). Prescribed companion diagrams over a fixed abelian splitting field, square-zero direct summands for unbounded odd prime powers, and a range of exact entanglement-assisted capacities with identical optimal classical codes and three common theta bounds. Independent review pending.
+<!-- curve-companions-motivic-summands-and-graph-capacity:end -->
