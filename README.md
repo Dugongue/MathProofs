@@ -18455,3 +18455,8 @@ Five written proofs. External review and priority checks remain open.
 <!-- proof-WeightedDiscCriterion:start -->
 [Uniform subconvexity from weighted zero counts](WeightedDiscCriterion/Subconvexity.md) proves a disc estimate allowing exceptional zeros and deduces a uniform Lindelöf bound from three external assertions. Informal conditional application including imaginary twists.
 <!-- proof-WeightedDiscCriterion:end -->
+
+
+<!-- proof-SectionMajority:start -->
+[Majority tests for sections of curves](SectionMajority/Sections.md) proves a finiteness bound, a compactness criterion and the abelian case for Brauer–Manin tuples. Diagonality uses the section conjecture and successful joint tests. The general nonabelian existence step remains open. Informal proof.
+<!-- proof-SectionMajority:end -->
