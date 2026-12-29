@@ -18085,3 +18085,10 @@ Four partial results for review. We passed over 426 and 423 on the strength of f
 <!-- stanley-tree-reconstruction-from-marks-and-branches:start -->
 - [Stanley tree reconstruction from marks and branches](StanleyTreeReconstructionFromMarksAndBranches/) — Two missing leaves at arbitrary distance, repeated largest centroid branches, reconstruction from indistinguishable marks and extraction through leaf-count collisions.
 <!-- stanley-tree-reconstruction-from-marks-and-branches:end -->
+
+
+<!-- simultaneous-plane-schemes-and-tensor-isomorphism:start -->
+### Simultaneous plane schemes and tensor isomorphism (research proofs)
+
+[Proofs and scope](SimultaneousPlaneSchemesAndTensorIsomorphism/README.md). Smooth hypersurfaces can realize an arbitrary entire scheme of large planes and independent finite-field tensor comparisons on the same fiber. In degree p+1 the construction also fixes the zeta function within each format. A separate polynomial-size construction uses one-step extensions of an intrinsic plane. The entire-plane result has a larger label cost.
+<!-- simultaneous-plane-schemes-and-tensor-isomorphism:end -->
