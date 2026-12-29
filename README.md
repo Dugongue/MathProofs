@@ -18520,3 +18520,8 @@ Five written proofs. External review and priority checks remain open.
 <!-- ui-corenormalizer:start -->
 [Short chains in the defining-characteristic core](UnambiguousIsomorphism/CoreNormalizer.md)
 <!-- ui-corenormalizer:end -->
+
+
+<!-- CocycleCorrection-TowerCorrection:start -->
+[Simultaneous correction of cocycles along a profinite tower](CocycleCorrection/TowerCorrection.md) — One compatible correction controls the error at every finite level by its own failure rate, with a continuous version for profinite groups. Informal proof.
+<!-- CocycleCorrection-TowerCorrection:end -->
