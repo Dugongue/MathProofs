@@ -18894,3 +18894,8 @@ An intrinsic quotient carries the determinant condition for a family of unmarked
 <!-- EulerSystemUniversality-WildCubicPencils:start -->
 [Classification of full cubic pencils contains arbitrary pairs](EulerSystemUniversality/WildCubicPencils.md) — An integral construction preserves and reflects indecomposability and simultaneous similarity, giving different sharp thresholds for simple and indecomposable pencils. Informal proof.
 <!-- EulerSystemUniversality-WildCubicPencils:end -->
+
+
+<!-- ui-filteredmoments:start -->
+[Bounded-degree equations for orbits of finite p-groups and filtered subspaces](UnambiguousIsomorphism/FilteredMoments.md)
+<!-- ui-filteredmoments:end -->
