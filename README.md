@@ -19109,3 +19109,8 @@ An intrinsic quotient carries the determinant condition for a family of unmarked
 <!-- VaryingDivision-OptimalDegrees:start -->
 [Degrees of weakly optimal subvarieties and their smallest cosets](VaryingDivision/OptimalDegrees.md) — A Gauss map argument bounds individual degrees polynomially in ambient degree with explicit exponents depending on dimension gap and defect. Informal proof.
 <!-- VaryingDivision-OptimalDegrees:end -->
+
+
+<!-- proof-TorsionInvolutions:start -->
+[Projective involutions](TorsionInvolutions/Involutions.md) gives an unconditional subpolynomial count of exceptional non-CM invariants for primes above 37 and a large-prime Frey–Mazur lifting theorem for polynomially bounded partners. Informal proof. The full conjecture remains open.
+<!-- proof-TorsionInvolutions:end -->
