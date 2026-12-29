@@ -18405,3 +18405,8 @@ Five written proofs. External review and priority checks remain open.
 <!-- proof-JointColourCutoff:start -->
 [Cutoff with commuting edge colours](JointColourCutoff/CommutingColours.md) proves a joint Gaussian profile under a spectral density criterion. The component entropies include the loss from linked quotient actions. This informal proof covers a special case of the transitive expander question.
 <!-- proof-JointColourCutoff:end -->
+
+
+<!-- proof-InertiaDimension:start -->
+[An inertia dimension criterion for weight-monodromy](InertiaDimension/Inertia.md) gives unconditional graded, integral and information moment criteria. The geometric application in mixed characteristic depends on a cited external result. Informal proof.
+<!-- proof-InertiaDimension:end -->
