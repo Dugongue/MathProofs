@@ -18500,3 +18500,8 @@ Five written proofs. External review and priority checks remain open.
 <!-- ui-smallmotion:start -->
 [Unambiguous recognition and canonization from primitive actions of small motion](UnambiguousIsomorphism/SmallMotion.md)
 <!-- ui-smallmotion:end -->
+
+
+<!-- proof-ProductQuantumLimits:start -->
+[Joint quantum limits on products](ProductQuantumLimits/ProductLimits.md) describes an obstruction when only total energy diverges and classifies the limits under factorwise equidistribution. The irreducible and nondegenerate higher-rank questions remain separate. Informal proof.
+<!-- proof-ProductQuantumLimits:end -->
