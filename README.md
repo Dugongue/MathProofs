@@ -18375,3 +18375,8 @@ Five written proofs. External review and priority checks remain open.
 <!-- BinaryFlatSums-BinaryFlatSums:start -->
 [Local tests for sums on binary affine flats](BinaryFlatSums/BinaryFlatSums.md) — An integral presentation gives sharp test sizes and affine test dimensions for point labels in arbitrary nonzero abelian groups. Informal proof.
 <!-- BinaryFlatSums-BinaryFlatSums:end -->
+
+
+<!-- BipartiteInteractionCancellation-Proof:start -->
+[Bipartiteness and cancellation of pair interactions](BipartiteInteractionCancellation/Proof.md) — Bipartite graphs allow arbitrary nonzero catalysts to cancel after duplication of full pairwise tables. Every odd cycle admits a sign counterexample. Informal proof.
+<!-- BipartiteInteractionCancellation-Proof:end -->
