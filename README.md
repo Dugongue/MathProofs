@@ -18832,3 +18832,8 @@ An intrinsic flag, full noncommutative rank and a determinant correction conditi
 <!-- ui-sylowintersections:start -->
 [Sylow intersections and unambiguous comparison with odd-index projections](UnambiguousIsomorphism/SylowIntersections.md)
 <!-- ui-sylowintersections:end -->
+
+
+<!-- EulerSystemUniversality-MultiplicativeCubic:start -->
+[Product-one triples of cubic unipotents](EulerSystemUniversality/MultiplicativeCubic.md) — Simple modules of product-one triples have dimension one or three, with an explicit description on the nontrivial chart in all characteristics. Informal proof.
+<!-- EulerSystemUniversality-MultiplicativeCubic:end -->
