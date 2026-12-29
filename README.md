@@ -19219,3 +19219,8 @@ An intrinsic quotient carries the determinant condition for a family of unmarked
 <!-- AnchoredTensorCancellation-PairedDeterminants:start -->
 [Determinant characters of duplicated arrays over arbitrary fields](AnchoredTensorCancellation/PairedDeterminants.md) — Returning the labelled projections gives a determinant criterion for duplicated matrices over arbitrary fields, including positive characteristic. Informal proof.
 <!-- AnchoredTensorCancellation-PairedDeterminants:end -->
+
+
+<!-- ui-singlemode:start -->
+[One projected Sylow subgroup for tensor comparison](UnambiguousIsomorphism/SingleMode.md)
+<!-- ui-singlemode:end -->
