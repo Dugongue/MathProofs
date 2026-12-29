@@ -18340,3 +18340,8 @@ Five written proofs. External review and priority checks remain open.
 <!-- ui-growingcore:start -->
 [Unambiguous tensor comparison with a growing defining-characteristic core](UnambiguousIsomorphism/GrowingCore.md)
 <!-- ui-growingcore:end -->
+
+
+<!-- AnchoredTensorCancellation-AllMatrices:start -->
+[Catalytic cancellation for all duplicated matrices](AnchoredTensorCancellation/AllMatrices.md) — For arbitrary rectangular matrices over any field, local equivalence of duplicated tensors at equal positive powers with a common nonzero catalyst is equivalent to monomial equivalence of the matrices. Informal proof.
+<!-- AnchoredTensorCancellation-AllMatrices:end -->
