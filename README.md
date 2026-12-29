@@ -18370,3 +18370,8 @@ Five written proofs. External review and priority checks remain open.
 <!-- AnchoredTensorCancellation-Subexponential:start -->
 [Subexponential auxiliary tensors cannot hide a duplicated matrix](AnchoredTensorCancellation/Subexponential.md) — Over every field, equivalence along an unbounded sequence of equal powers with possibly different subexponential auxiliaries forces monomial equivalence of arbitrary rectangular matrices. Informal proof.
 <!-- AnchoredTensorCancellation-Subexponential:end -->
+
+
+<!-- BinaryFlatSums-BinaryFlatSums:start -->
+[Local tests for sums on binary affine flats](BinaryFlatSums/BinaryFlatSums.md) — An integral presentation gives sharp test sizes and affine test dimensions for point labels in arbitrary nonzero abelian groups. Informal proof.
+<!-- BinaryFlatSums-BinaryFlatSums:end -->
