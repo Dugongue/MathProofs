@@ -19471,3 +19471,14 @@ Proofs of the attainable rank-width and fork-load profiles, a construction of cu
 - [A logarithmic distinguishing threshold for locally integrally equivalent cubic expanders](GraphProfilesAndTensorSums/CubicCovers.md)
 - [Direct-sum cancellation and local branches of tensor degenerations](GraphProfilesAndTensorSums/Centroid.md)
 <!-- proof-GraphProfilesAndTensorSums:end -->
+
+
+<!-- proof-TensorCancellationAndWidth:start -->
+### Local unitary cancellation in three parties, a four-party obstruction and exact permutation test width
+
+Proofs for complex tensors with labelled factors. The three-party degeneration statement assumes balanced endpoints and allows any nonzero auxiliary tensor. The four-party construction uses finite abelian stabilizer results of Diao. The graph application fixes the least separating pattern treewidth through arbitrary powers and common tensor factors.
+
+- [Cancellation with an arbitrary third-order tensor](TensorCancellationAndWidth/Tripartite.md)
+- [Failure of local unitary cancellation at four parties](TensorCancellationAndWidth/Four-v2.md)
+- [An exact contraction threshold that survives tensor products](TensorCancellationAndWidth/Width.md)
+<!-- proof-TensorCancellationAndWidth:end -->
