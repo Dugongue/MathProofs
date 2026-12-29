@@ -19119,3 +19119,8 @@ An intrinsic quotient carries the determinant condition for a family of unmarked
 <!-- QuantumBoxHeights-CrossingScales:start -->
 [Rank bounds across scales for a crossing of two wires](QuantumBoxHeights/CrossingScales.md) — Projection inequalities give a linear lower bound with leading coefficient 51/49 for crossing sums over arbitrary fields and at least five terms at the third power. Informal proof.
 <!-- QuantumBoxHeights-CrossingScales:end -->
+
+
+<!-- ui-alternatingquotients:start -->
+[Certifying large alternating quotients without a splitting assumption](UnambiguousIsomorphism/AlternatingQuotients.md)
+<!-- ui-alternatingquotients:end -->
