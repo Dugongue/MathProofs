@@ -18249,3 +18249,10 @@ Four written research proofs for review.
 
 Five written proofs. External review and priority checks remain open.
 <!-- interpolation-coding-polarizations-four-slice-cubic:end -->
+
+
+<!-- permanent-dominance-causal-identification-word-equations-and-planar-piercing:start -->
+### Permanent dominance, causal identification, word equations and planar piercing
+
+[Research proofs](AtlasBridges/README.md). A fifth-power permanent capacity inequality, absolute dominance for abelian and large primitive actions outside the alternating and symmetric cases, a finite-alphabet obstruction to deciding a causal independence query, a decidable family of three-pair word equations and explicit planar piercing bounds. Independent review pending.
+<!-- permanent-dominance-causal-identification-word-equations-and-planar-piercing:end -->
