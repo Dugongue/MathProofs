@@ -18954,3 +18954,8 @@ An intrinsic quotient carries the determinant condition for a family of unmarked
 <!-- ExactPointLifts-LabelledPoints:start -->
 [Several labelled point sets on one variety of general type](ExactPointLifts/LabelledPoints.md) — Modular curves make the construction effective and preserve disjoint labels, residue fields and points over fields admitting bounded-degree specialization. Informal proof.
 <!-- ExactPointLifts-LabelledPoints:end -->
+
+
+<!-- proof-ProjectiveFibres:start -->
+[Uniform fibres from projective ramification](ProjectiveFibres/ProjectiveFibres.md) derives a uniform bound from one height inequality for seven coordinates. The result is weaker than the Frey–Mazur conjecture. Informal conditional proof.
+<!-- proof-ProjectiveFibres:end -->
