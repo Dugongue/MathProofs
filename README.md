@@ -18545,3 +18545,8 @@ Five written proofs. External review and priority checks remain open.
 <!-- proof-CurvatureDirections:start -->
 [Directional tests for p-curvature](CurvatureDirections/Directions.md) proves an exact interpolation criterion at unrestricted rank, improved bounds at small rank and a finite test for each geometric reduction. The arithmetic application assumes the external p-curvature result. Informal proof.
 <!-- proof-CurvatureDirections:end -->
+
+
+<!-- SparseCompletionCounts-FiniteProbes:start -->
+[Sharp sizes of finite rings detecting unequal completion counts](SparseCompletionCounts/FiniteProbes.md) — Sparse rank-two patterns agree on all chain rings while two minimal local rings give opposite count inequalities. Image subtraction also gives a general finite test. Informal proof.
+<!-- SparseCompletionCounts-FiniteProbes:end -->
