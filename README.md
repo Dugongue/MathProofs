@@ -18085,8 +18085,3 @@ Four partial results for review. We passed over 426 and 423 on the strength of f
 <!-- stanley-tree-reconstruction-from-marks-and-branches:start -->
 - [Stanley tree reconstruction from marks and branches](StanleyTreeReconstructionFromMarksAndBranches/) — Two missing leaves at arbitrary distance, repeated largest centroid branches, reconstruction from indistinguishable marks and extraction through leaf-count collisions.
 <!-- stanley-tree-reconstruction-from-marks-and-branches:end -->
-
-
-<!-- cyclic-diameter-plane-schemes-canonization-and-tensor-comparison:start -->
-* [Four research manuscripts](CyclicDiameterPlaneSchemesCanonizationAndTensorComparison/README.md) on directed diameters and reset thresholds, full schemes of planes on smooth hypersurfaces, canonical multiplication tables for central radicals, and tensor comparison within a common zeta function.
-<!-- cyclic-diameter-plane-schemes-canonization-and-tensor-comparison:end -->
