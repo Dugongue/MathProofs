@@ -19044,3 +19044,8 @@ An intrinsic quotient carries the determinant condition for a family of unmarked
 <!-- ExactPointLifts-UniformLifts:start -->
 [Uniform families at the sharp projection degree](ExactPointLifts/UniformLifts.md) — A finite stratification gives smooth families of general type with fixed full symmetric monodromy and uniform volume bounds, preserving every test point and label in each fibre. Informal proof.
 <!-- ExactPointLifts-UniformLifts:end -->
+
+
+<!-- ui-alternatingcentralizers:start -->
+[Testing normality of large alternating factors by centralizing all but boundedly many letters](UnambiguousIsomorphism/AlternatingCentralizers.md)
+<!-- ui-alternatingcentralizers:end -->
