@@ -18822,3 +18822,8 @@ An intrinsic flag, full noncommutative rank and a determinant correction conditi
 <!-- EulerSystemUniversality-MonodromyReduction:start -->
 [Recovering logarithmic monodromy from one reduction at a time](EulerSystemUniversality/MonodromyReduction.md) — For trivial bundles with logarithmic forms in the span of their nilpotent residues, curvature values in each good reduction span the reduced monodromy Lie algebra. Informal proof.
 <!-- EulerSystemUniversality-MonodromyReduction:end -->
+
+
+<!-- VaryingDivision-LocalCosets:start -->
+[A finite coset bound for moving division groups in vector extensions](VaryingDivision/LocalCosets.md) — A uniform local logarithm bound yields uniform intersection counts for nondegenerate curves in fixed universal vector extensions with the specified rank and degree restrictions. Informal proof.
+<!-- VaryingDivision-LocalCosets:end -->
