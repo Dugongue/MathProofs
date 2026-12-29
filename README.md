@@ -19129,3 +19129,8 @@ An intrinsic quotient carries the determinant condition for a family of unmarked
 <!-- proof-FourSeventhsPlanar:start -->
 [Four sevenths for noncyclic multipliers](FourSeventhsPlanar/FourSevenths.md) isolates exactly five factors and applies reciprocal spacing to their angles. Informal partial result on abelian planar orders.
 <!-- proof-FourSeventhsPlanar:end -->
+
+
+<!-- FrobeniusRankProfiles-HenselianTowers:start -->
+[Tensor ranks up arbitrary towers of Henselian lifts](FrobeniusRankProfiles/HenselianTowers.md) — For fixed integral tensors and all sufficiently large bottom primes, ordinary and Laurent-series border ranks each stay constant at every height of every Henselian tower. Informal proof.
+<!-- FrobeniusRankProfiles-HenselianTowers:end -->
