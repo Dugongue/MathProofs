@@ -18385,3 +18385,8 @@ Five written proofs. External review and priority checks remain open.
 <!-- proof-CongruenceCuspAverages:start -->
 [Simultaneous cusp averages and the Selberg bound](CongruenceCuspAverages/Selberg.md) gives a level-independent inverse for the cusp coefficients and derives the full congruence quotient statement from the cited rank-two Casimir estimate. This informal proof assumes the external estimate.
 <!-- proof-CongruenceCuspAverages:end -->
+
+
+<!-- SparseCompletionCounts-PrimeIntervals:start -->
+[Recovering polynomial identities of point counts from one prime interval](SparseCompletionCounts/PrimeIntervals.md) — A short interval with deletions determines bounded-degree identities on all good residue extensions. A stronger window near the square root scale and uniform norm bounds are conditional on a trace estimate. Informal proof.
+<!-- SparseCompletionCounts-PrimeIntervals:end -->
