@@ -18567,3 +18567,8 @@ An intrinsic flag, full noncommutative rank and a determinant correction conditi
 <!-- SparseCompletionCounts-FlatProbes:start -->
 [A prescribed first detecting size for flat sparse completions](SparseCompletionCounts/FlatProbes.md) — For any prime, finite free integral algebras of fixed rank give sparse patterns agreeing over every chain ring, with arbitrarily large minimal distinguishing rings at that prime alone. Informal proof.
 <!-- SparseCompletionCounts-FlatProbes:end -->
+
+
+<!-- proof-CMConditioning:start -->
+[Conditioning on other CM points](CMConditioning/CMConditioning.md) gives an unconditional group projection and a conditional equidistribution estimate on products of compact Shimura curves. Informal proof.
+<!-- proof-CMConditioning:end -->
