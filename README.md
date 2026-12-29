@@ -18969,3 +18969,8 @@ An intrinsic quotient carries the determinant condition for a family of unmarked
 <!-- FiniteTwistSeparation-TwoTwists:start -->
 [Sharp observation counts for two twists](FiniteTwistSeparation/TwoTwists.md) — The optimal counts for arbitrary observation times are twice the support bound plus two, or the multiset mass bound plus two. Informal proof.
 <!-- FiniteTwistSeparation-TwoTwists:end -->
+
+
+<!-- QuantumBoxHeights-ExtendingBoxFunctionals:start -->
+[Extending weighted box functionals across valued domains](QuantumBoxHeights/ExtendingBoxFunctionals.md) — Polynomial control of the new height on the old domain suffices to lift every functional, with an extremal formula at any chosen new tensor. Informal proof.
+<!-- QuantumBoxHeights-ExtendingBoxFunctionals:end -->
