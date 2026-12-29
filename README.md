@@ -18777,3 +18777,8 @@ An intrinsic flag, full noncommutative rank and a determinant correction conditi
 <!-- EulerSystemUniversality-FourChains:start -->
 [Four is the first full Jordan block length encoding arbitrary matrix tuples](EulerSystemUniversality/FourChains.md) — Over every commutative ring two coupled chains give constant full pencils preserving all intertwiners and invariant submodules. The multiplier eight for pairs and triples is optimal at length four. Informal proof.
 <!-- EulerSystemUniversality-FourChains:end -->
+
+
+<!-- QuantumBoxHeights-IntegralDescent:start -->
+[Exact integral descent with a shared diagonal](QuantumBoxHeights/IntegralDescent.md) — Integral tensor restrictions over isometric field extensions descend with a fixed shared diagonal for all products of a finite menu. Ground-field costs recover the geometric limit. Informal proof.
+<!-- QuantumBoxHeights-IntegralDescent:end -->
