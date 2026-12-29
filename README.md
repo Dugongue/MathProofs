@@ -18974,3 +18974,8 @@ An intrinsic quotient carries the determinant condition for a family of unmarked
 <!-- QuantumBoxHeights-ExtendingBoxFunctionals:start -->
 [Extending weighted box functionals across valued domains](QuantumBoxHeights/ExtendingBoxFunctionals.md) — Polynomial control of the new height on the old domain suffices to lift every functional, with an extremal formula at any chosen new tensor. Informal proof.
 <!-- QuantumBoxHeights-ExtendingBoxFunctionals:end -->
+
+
+<!-- FiniteTwistSeparation-LiftedTerms:start -->
+[Finite separation for lifted terms](FiniteTwistSeparation/LiftedTerms.md) — Given the independent term functions, lift identities and a separating place, finitely many powers recover one multiset working simultaneously at all places satisfying the repetition bound. Informal proof.
+<!-- FiniteTwistSeparation-LiftedTerms:end -->
