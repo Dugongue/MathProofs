@@ -18732,3 +18732,8 @@ An intrinsic flag, full noncommutative rank and a determinant correction conditi
 <!-- VaryingDivision-UniformCounting:start -->
 [Uniform counting for division of varying lists](VaryingDivision/UniformCounting.md) — A subpolynomial bound counts distinct semiabelian projections outside translates for arbitrary complex fibres and varying lists of fixed length. Informal proof.
 <!-- VaryingDivision-UniformCounting:end -->
+
+
+<!-- ui-compatiblefactors:start -->
+[Finding the smallest possible base bound in a compatible direct decomposition](UnambiguousIsomorphism/CompatibleFactors.md)
+<!-- ui-compatiblefactors:end -->
