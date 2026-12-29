@@ -19414,3 +19414,8 @@ An intrinsic quotient carries the determinant condition for a family of unmarked
 <!-- SymmetricIntegralLoci-MinimalSurplus:start -->
 [Unbounded discrepancies on discriminant-minimal symmetric boundaries](SymmetricIntegralLoci/MinimalSurplus.md) — For every prime degree at least five, a single totally real symmetric orbit of punctures gives that many persistent extra paths at every odd good prime. Informal proof.
 <!-- SymmetricIntegralLoci-MinimalSurplus:end -->
+
+
+<!-- ExactAlternatingQuotients-BinaryCore:start -->
+[Canonical cores of small binary structures with alternating quotients](ExactAlternatingQuotients/BinaryCore.md) — Classifies extremal permutation actions and splits off a central involution throughout a range above the minimum. Informal proof.
+<!-- ExactAlternatingQuotients-BinaryCore:end -->
