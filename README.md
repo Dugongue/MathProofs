@@ -19159,3 +19159,8 @@ An intrinsic quotient carries the determinant condition for a family of unmarked
 <!-- proof-SpecialnessBound:start -->
 [Campana specialness from a frame inequality](SpecialnessBound/Campana.md) proves conditional necessity over finitely generated fields and an orbit consequence. The converse is open.
 <!-- proof-SpecialnessBound:end -->
+
+
+<!-- ui-weightedanchors:start -->
+[Matrix tuples with upper triangular changes of labels](UnambiguousIsomorphism/WeightedAnchors.md)
+<!-- ui-weightedanchors:end -->
