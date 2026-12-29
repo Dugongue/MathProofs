@@ -19149,3 +19149,8 @@ An intrinsic quotient carries the determinant condition for a family of unmarked
 <!-- proof-LongRangeCongruences:start -->
 [Long second height ranges](LongRangeCongruences/SecondHeight.md) proves unconditional simultaneous bounds for almost all rational invariants and integral short equations for every prime above 17. Informal partial result on Frey–Mazur.
 <!-- proof-LongRangeCongruences:end -->
+
+
+<!-- FrobeniusRankProfiles-MinimumRank:start -->
+[Dedekind zero-free regions from minimum border rank at primes](FrobeniusRankProfiles/MinimumRank.md) — For a Galois field the Riemann hypothesis for its zeta function is equivalent to the weighted square-root estimate for the minimum-rank event, unchanged by any positive tensor powers at the primes. Informal proof.
+<!-- FrobeniusRankProfiles-MinimumRank:end -->
