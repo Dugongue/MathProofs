@@ -19454,3 +19454,8 @@ An intrinsic quotient carries the determinant condition for a family of unmarked
 <!-- TightExponentialFrames-LocalCoding:start -->
 [Sharp intensity of locally determined frequencies](TightExponentialFrames/LocalCoding.md) — Bounds finitary submultisets in nonconstant independent-input tight frames on the interval and attains the supremum in the limit. Informal proof.
 <!-- TightExponentialFrames-LocalCoding:end -->
+
+
+<!-- PrescribedIntegralLoci-OneClosedPoint:start -->
+[Prescribing integral Chabauty–Kim loci by one closed point](PrescribedIntegralLoci/OneClosedPoint.md) — On regular projective models of arbitrary genus, one additional Galois orbit of punctures gives the prescribed finite nonempty sections at every positive depth and odd good prime. Informal proof.
+<!-- PrescribedIntegralLoci-OneClosedPoint:end -->
