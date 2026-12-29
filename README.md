@@ -18939,3 +18939,8 @@ An intrinsic quotient carries the determinant condition for a family of unmarked
 <!-- VaryingDivision-CompactExcess:start -->
 [Local dimension and excess in maximal compact intersections](VaryingDivision/CompactExcess.md) — Each real dimension threshold forces an algebraic excess of at least half that threshold rounded up, within a finite family of lifted cosets. Informal proof.
 <!-- VaryingDivision-CompactExcess:end -->
+
+
+<!-- proof-OrdinaryPrimes:start -->
+[An extremal line for ordinary primes](OrdinaryPrimes/OrdinaryPrimes.md) gives an exact trace criterion and derives simultaneous ordinarity in every degree from a Hodge–Tate range hypothesis. Informal conditional result.
+<!-- proof-OrdinaryPrimes:end -->
