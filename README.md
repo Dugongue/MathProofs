@@ -19449,3 +19449,8 @@ An intrinsic quotient carries the determinant condition for a family of unmarked
 <!-- TightExponentialFrames-MeanDimension:start -->
 [Exact mean dimension of tight exponential frames on an interval](TightExponentialFrames/MeanDimension.md) — Classifies all configurations through an entire function and gives mean dimension max(0,A−2) for frame bound A on the unit interval. Informal proof.
 <!-- TightExponentialFrames-MeanDimension:end -->
+
+
+<!-- TightExponentialFrames-LocalCoding:start -->
+[Sharp intensity of locally determined frequencies](TightExponentialFrames/LocalCoding.md) — Bounds finitary submultisets in nonconstant independent-input tight frames on the interval and attains the supremum in the limit. Informal proof.
+<!-- TightExponentialFrames-LocalCoding:end -->
