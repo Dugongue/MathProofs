@@ -18722,3 +18722,8 @@ An intrinsic flag, full noncommutative rank and a determinant correction conditi
 <!-- EulerSystemUniversality-CompactPencils:start -->
 [A fifteen-copy pencil for pairs over commutative rings](EulerSystemUniversality/CompactPencils.md) — Companion matrices reduce the dimension multiplier for encoding matrix pairs to fifteen, optimal within the stated five-block shift construction. Informal proof.
 <!-- EulerSystemUniversality-CompactPencils:end -->
+
+
+<!-- QuantumBoxHeights-FlagProducts:start -->
+[Products of prescribed marginals under triangular basis changes](QuantumBoxHeights/FlagProducts.md) — A filtration argument and determinant contraction give tensorization of marginal constraints under triangular changes, including positive characteristic. Informal proof.
+<!-- QuantumBoxHeights-FlagProducts:end -->
