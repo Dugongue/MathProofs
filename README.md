@@ -19274,3 +19274,8 @@ An intrinsic quotient carries the determinant condition for a family of unmarked
 <!-- proof-ScaledRootsOfUnity:start -->
 [Scaled roots of unity](ScaledRootsOfUnity/Loci.md) gives an elementary family of counterexamples to ProofAtlas 187 under the stated integral model convention. Two unit functions determine the entire locus at every depth and every odd good prime. Informal proof.
 <!-- proof-ScaledRootsOfUnity:end -->
+
+
+<!-- proof-BelyiCuspPairs:start -->
+[Cusp pair fields](BelyiCuspPairs/CuspPairs.md) gives a finite orbit criterion, exhausts real algebraic numbers, and checks the conditional transfer from the stated GLn induction result. Informal proof.
+<!-- proof-BelyiCuspPairs:end -->
