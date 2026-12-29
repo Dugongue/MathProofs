@@ -18236,3 +18236,16 @@ Four written research proofs for review.
 
 [Four research proofs](MinimalGraphBoundsTreeColouringsAndBinaryForms/README.md). A Hilbert cube of globally minimal optimizers for one graph, a degree-thirteen obstruction to finitely dependent three-colourings of regular trees, weighted polynomial interpolation in positive characteristic, and convex sets of optimal graph bounds with simultaneous mixed product estimates. External review pending.
 <!-- minimal-graph-bounds-tree-colourings-and-binary-forms:end -->
+
+
+<!-- interpolation-coding-polarizations-four-slice-cubic:start -->
+### Interpolation, coding tails, polarized isogenies and tensor sections
+
+- [Entanglement-assisted interpolation](EquivariantConstructions/Graph.md). A Hilbert cube of pairwise incomparable spectral points and a magic-square test separating every interior Rényi order from the endpoint segment.
+- [Finitely dependent colorings and nets](EquivariantConstructions/Geometry.md). Coding radii with tails of any fixed exponential tower height, and a sharp spatial tail for Euclidean nets from one unmarked Poisson process.
+- [Polarized comparisons of companions](EquivariantConstructions/Polarizations.md). Equivariant permutation isometries give polarized isogenies with prescribed prime avoidance for Jacobians in odd prime-power descent and their squares for the prime two.
+- [Cubic cost in four slices](EquivariantConstructions/Tensor.md). Simultaneous interpolation lowers the size bound from quartic to cubic for realizing circuit ideals on both border-rank and border-cactus-rank loci.
+- [Exact three-slice ideals](EquivariantConstructions/Thresholds.md). Affine sections of symmetric slice families realize the reduced set of optimal assignments and its prescribed infinitesimal neighborhoods over every field.
+
+Five written proofs. External review and priority checks remain open.
+<!-- interpolation-coding-polarizations-four-slice-cubic:end -->
