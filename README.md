@@ -19029,3 +19029,8 @@ An intrinsic quotient carries the determinant condition for a family of unmarked
 <!-- FiniteTwistSeparation-FixedTerms:start -->
 [Simultaneous recovery of fixed terms](FiniteTwistSeparation/FixedTerms.md) — Positive spanning gives a sharp linear bound on the number of observations failing to recover the fixed terms simultaneously across places. Informal proof.
 <!-- FiniteTwistSeparation-FixedTerms:end -->
+
+
+<!-- VaryingDivision-CosetDefect:start -->
+[Finite jets for coset defect in commutative algebraic groups](VaryingDivision/CosetDefect.md) — A finite truncation detects closed defect strata and the exact directions of weakly optimal subvarieties throughout an algebraic family. Informal proof.
+<!-- VaryingDivision-CosetDefect:end -->
