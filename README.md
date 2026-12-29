@@ -19084,3 +19084,8 @@ An intrinsic quotient carries the determinant condition for a family of unmarked
 <!-- WeightedBoxSpectra-LocalHeights:start -->
 [Arbitrary heights at nonarchimedean local fields](WeightedBoxSpectra/LocalHeights.md) — Weighted box functionals equal normalized spectral powers for arbitrary heights when finite coefficient lists admit subfields with local field completions. Informal proof.
 <!-- WeightedBoxSpectra-LocalHeights:end -->
+
+
+<!-- FrobeniusRankProfiles-CyclicRanks:start -->
+[One symmetric tensor rank distinguishes cyclic Frobenius data](FrobeniusRankProfiles/CyclicRanks.md) — Rank over the prime field determines the cyclic subgroup up to conjugacy. Weighted square-root errors for first moments of field trace tensor ranks are equivalent to the prime root-count estimate. Informal proof.
+<!-- FrobeniusRankProfiles-CyclicRanks:end -->
