@@ -19244,3 +19244,8 @@ An intrinsic quotient carries the determinant condition for a family of unmarked
 <!-- ui-results:start -->
 [Unambiguous graph and tensor isomorphism - results and open questions](UnambiguousIsomorphism/Results.md)
 <!-- ui-results:end -->
+
+
+<!-- QuantumBoxHeights-LineSpectra:start -->
+[A unique tensor spectral point along each normalized line](QuantumBoxHeights/LineSpectra.md) — A normalized line metric on tensor sites determines a unique spectral point over every field, with a path entropy formula and endpoint extraction. Informal proof.
+<!-- QuantumBoxHeights-LineSpectra:end -->
