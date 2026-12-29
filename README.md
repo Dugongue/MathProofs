@@ -19074,3 +19074,8 @@ An intrinsic quotient carries the determinant condition for a family of unmarked
 <!-- proof-OrdinaryFlags:start -->
 [Simultaneous ordinary filtrations](OrdinaryFlags/OrdinaryFlags.md) treats pure compatible systems, tensor subquotients and prescribed splitting in a totally real or CM Galois field under a weight range hypothesis. Informal conditional proof.
 <!-- proof-OrdinaryFlags:end -->
+
+
+<!-- VaryingDivision-DirectionCount:start -->
+[Counting weakly optimal directions by secant cones](VaryingDivision/DirectionCount.md) — A bounded sequence of algebraic operations gives polynomial bounds on the number of directions in semiabelian varieties and on the degrees of defect loci. Informal proof.
+<!-- VaryingDivision-DirectionCount:end -->
