@@ -19199,3 +19199,8 @@ An intrinsic quotient carries the determinant condition for a family of unmarked
 <!-- ui-colorgrowth:start -->
 [Recovering two-homogeneous projections from bounded-arity constraints](UnambiguousIsomorphism/ColorGrowth.md)
 <!-- ui-colorgrowth:end -->
+
+
+<!-- proof-QuadraticProjections:start -->
+[Quadratic projections](QuadraticProjections/Projections.md) proves degree-two rigidity over the rational function field and sharp order X^(2/3) exceptions to rigidity over the rationals for partner height up to X^57. The unrestricted height estimate assumes rational abc. Informal partial result on Frey–Mazur.
+<!-- proof-QuadraticProjections:end -->
