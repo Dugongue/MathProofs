@@ -19419,3 +19419,8 @@ An intrinsic quotient carries the determinant condition for a family of unmarked
 <!-- ExactAlternatingQuotients-BinaryCore:start -->
 [Canonical cores of small binary structures with alternating quotients](ExactAlternatingQuotients/BinaryCore.md) — Classifies extremal permutation actions and splits off a central involution throughout a range above the minimum. Informal proof.
 <!-- ExactAlternatingQuotients-BinaryCore:end -->
+
+
+<!-- TightExponentialFrames-Rigidity:start -->
+[Local finiteness of tight exponential frames below redundancy two](TightExponentialFrames/Rigidity.md) — Uniform periodicity and finiteness of normalized patterns under changes of domain, with algebraic phase rigidity above half the columns. Informal proof.
+<!-- TightExponentialFrames-Rigidity:end -->
