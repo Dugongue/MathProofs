@@ -18415,3 +18415,8 @@ Five written proofs. External review and priority checks remain open.
 <!-- ui-cyclictensors:start -->
 [Cyclic tensor symmetry and exact outer automorphism groups](UnambiguousIsomorphism/CyclicTensors.md)
 <!-- ui-cyclictensors:end -->
+
+
+<!-- proof-UniformFrobeniusTests:start -->
+[Uniform Frobenius tests](UniformFrobeniusTests/Congruences.md) proves a uniform Chebotarev bound for simultaneous linear congruences with bounded witness dimension, shows failure without that bound and deduces a joint law from ordinary Sato–Tate. The general Sato–Tate application uses an external hypothesis. Informal proof.
+<!-- proof-UniformFrobeniusTests:end -->
