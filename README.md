@@ -19379,3 +19379,8 @@ An intrinsic quotient carries the determinant condition for a family of unmarked
 <!-- proof-FixedRadiusMooreGaps:start -->
 [Fixed-radius Moore gaps](FixedRadiusMooreGaps/Traces.md) proves at least linear diameter defect and superlinear girth excess at every fixed radius at least six. Partial bounds for the undirected case of ProofAtlas 500.
 <!-- proof-FixedRadiusMooreGaps:end -->
+
+
+<!-- proof-PeriodicConfigurations:start -->
+[Periodicity of translation sets and spectra](PeriodicConfigurations/Periodicity.md) gives a proof of periodicity on the line for arbitrary positive finite measure, including the level-one indicator question of Kolountzakis and Lev. This is a reduction for ProofAtlas 471. The full equivalence remains to be shown.
+<!-- proof-PeriodicConfigurations:end -->
