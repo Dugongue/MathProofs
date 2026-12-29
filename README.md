@@ -19134,3 +19134,8 @@ An intrinsic quotient carries the determinant condition for a family of unmarked
 <!-- FrobeniusRankProfiles-HenselianTowers:start -->
 [Tensor ranks up arbitrary towers of Henselian lifts](FrobeniusRankProfiles/HenselianTowers.md) — For fixed integral tensors and all sufficiently large bottom primes, ordinary and Laurent-series border ranks each stay constant at every height of every Henselian tower. Informal proof.
 <!-- FrobeniusRankProfiles-HenselianTowers:end -->
+
+
+<!-- VaryingDivision-CompactBetti:start -->
+[Sharp Betti growth for intersections with real maximal compact groups](VaryingDivision/CompactBetti.md) — A Khovanskii–Rolle argument bounds the total Betti number by a constant times the degree parameter to the ambient dimension, sharply when the compact group is Zariski dense. Informal proof.
+<!-- VaryingDivision-CompactBetti:end -->
