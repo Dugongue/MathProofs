@@ -18672,3 +18672,8 @@ An intrinsic flag, full noncommutative rank and a determinant correction conditi
 <!-- proof-PeriodicOrbitTests:start -->
 [Periodic doubling and tripling orbits](PeriodicOrbitTests/PeriodicOrbits.md) gives equidistribution from separate congruence conditions and an exact Fourier support criterion. Informal partial results.
 <!-- proof-PeriodicOrbitTests:end -->
+
+
+<!-- ui-cartesian:start -->
+[Canonical direct factors of a permutation action and rigid graph comparison](UnambiguousIsomorphism/Cartesian.md)
+<!-- ui-cartesian:end -->
