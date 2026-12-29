@@ -19194,3 +19194,8 @@ An intrinsic quotient carries the determinant condition for a family of unmarked
 <!-- FrobeniusRankProfiles-SmallPatterns:start -->
 [Analytic rank patterns in smaller multiplication tables](FrobeniusRankProfiles/SmallPatterns.md) — A unital multiplication of dimension twice the label count realizes each level of the pattern with an exact product count retaining all permutation cycle lengths. Informal proof.
 <!-- FrobeniusRankProfiles-SmallPatterns:end -->
+
+
+<!-- ui-colorgrowth:start -->
+[Recovering two-homogeneous projections from bounded-arity constraints](UnambiguousIsomorphism/ColorGrowth.md)
+<!-- ui-colorgrowth:end -->
