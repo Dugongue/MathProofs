@@ -19309,3 +19309,8 @@ An intrinsic quotient carries the determinant condition for a family of unmarked
 <!-- proof-HorizontalContacts:start -->
 [Boundary contacts](HorizontalContacts/Contacts.md) applies the Betts and Dogra comparison to recover intersection with each puncture at depth two in positive genus away from the coefficient prime. Informal local theorem with consequences for rational points using their own global torsors.
 <!-- proof-HorizontalContacts:end -->
+
+
+<!-- proof-RankOneSpectra:start -->
+[Spectral rationality](RankOneSpectra/Finiteness.md) proves rank-one finiteness for normalized spectra of primitive integer sets of prime cardinality and a consequence for measurable sets with prime period. Informal partial result on the one-dimensional Fuglede conjecture.
+<!-- proof-RankOneSpectra:end -->
