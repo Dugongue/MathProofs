@@ -19269,3 +19269,8 @@ An intrinsic quotient carries the determinant condition for a family of unmarked
 <!-- proof-SharpIntegralHeights:start -->
 [Integral equation exceptions](SharpIntegralHeights/Equations.md) obtains sharp square-root order for partner height up to X^(877/100), extended to all heights assuming rational abc. Informal partial result on Frey–Mazur.
 <!-- proof-SharpIntegralHeights:end -->
+
+
+<!-- proof-ScaledRootsOfUnity:start -->
+[Scaled roots of unity](ScaledRootsOfUnity/Loci.md) gives an elementary family of counterexamples to ProofAtlas 187 under the stated integral model convention. Two unit functions determine the entire locus at every depth and every odd good prime. Informal proof.
+<!-- proof-ScaledRootsOfUnity:end -->
