@@ -19049,3 +19049,8 @@ An intrinsic quotient carries the determinant condition for a family of unmarked
 <!-- ui-alternatingcentralizers:start -->
 [Testing normality of large alternating factors by centralizing all but boundedly many letters](UnambiguousIsomorphism/AlternatingCentralizers.md)
 <!-- ui-alternatingcentralizers:end -->
+
+
+<!-- ExactPointLifts-LaurentCentres:start -->
+[Simultaneous Laurent orders and coefficients on families of general type](ExactPointLifts/LaurentCentres.md) — Smooth families of the input dimension describe all joint pole and leading error profiles for polynomial approximation, with a linear Laurent support bound and tensor applications. Informal proof.
+<!-- ExactPointLifts-LaurentCentres:end -->
