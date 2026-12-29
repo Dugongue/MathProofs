@@ -18879,3 +18879,8 @@ An intrinsic quotient carries the determinant condition for a family of unmarked
 <!-- ui-sylowmodes:start -->
 [Unambiguous tensor isomorphism from large Sylow subgroups in two modes](UnambiguousIsomorphism/SylowModes.md)
 <!-- ui-sylowmodes:end -->
+
+
+<!-- ExactPointLifts-BoundedDegreeLift:start -->
+[Exact bounded-degree points on varieties of general type](ExactPointLifts/BoundedDegreeLift.md) — One smooth projective variety preserves the points of any proper closed subscheme of projective space over all bounded-degree extensions of rational function fields over a number field, with unbounded canonical volume at fixed generic degree. Informal proof.
+<!-- ExactPointLifts-BoundedDegreeLift:end -->
