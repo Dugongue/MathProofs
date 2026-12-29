@@ -18802,3 +18802,8 @@ An intrinsic flag, full noncommutative rank and a determinant correction conditi
 <!-- EulerSystemUniversality-CubicTriples:start -->
 [Cubic additive triples reduce to a plane curve](EulerSystemUniversality/CubicTriples.md) — Over arbitrary fields simple pairs with cube-zero entries and sum admit explicit normal forms. Over algebraically closed fields their only dimensions are one and three. Informal proof.
 <!-- EulerSystemUniversality-CubicTriples:end -->
+
+
+<!-- proof-EllipticComparison:start -->
+[Classical comparison for elliptic modularity](EllipticComparison/ClassicalComparison.md) derives the cohomological injection from two explicit GLn inputs, including a local comparison at ramified places. Informal conditional proof.
+<!-- proof-EllipticComparison:end -->
