@@ -18285,3 +18285,8 @@ Five written proofs. External review and priority checks remain open.
 <!-- ui-unambiguousdoublecosettables:start -->
 [Unambiguous double coset tables and graph isomorphism](UnambiguousIsomorphism/UnambiguousDoubleCosetTables.md)
 <!-- ui-unambiguousdoublecosettables:end -->
+
+
+<!-- BoxExperimentCancellation-BoxCancellation:start -->
+[Cancellation of complex catalysts in box experiments](BoxExperimentCancellation/BoxCancellation.md) — Mutual simulation at equal powers recovers nonnegative tables up to parallel slice compression. Equal shapes and full singleton ranks suffice for one-way recovery. Informal proof.
+<!-- BoxExperimentCancellation-BoxCancellation:end -->
