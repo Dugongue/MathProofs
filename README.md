@@ -18929,3 +18929,8 @@ An intrinsic quotient carries the determinant condition for a family of unmarked
 <!-- proof-RayGroupAverages:start -->
 [One function on all ray groups](RayGroupAverages/Averages.md) constructs a uniformly convergent arithmetic series with algebraically independent point values, compatible completely normal averages and simultaneous minor bounds. Informal proof.
 <!-- proof-RayGroupAverages:end -->
+
+
+<!-- proof-FaithfulPrimeReduction:start -->
+[A prime detecting all numerical multipliers](FaithfulPrimeReduction/ScalarDescent.md) gives descent for orders divisible by 2, 3 or 5 and faithful reduction at one prime for any minimal counterexample with that divisibility. Informal partial result.
+<!-- proof-FaithfulPrimeReduction:end -->
