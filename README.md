@@ -18425,3 +18425,8 @@ Five written proofs. External review and priority checks remain open.
 <!-- FlatSpectrumAuxiliaryDimensions-AuxiliaryDimensions:start -->
 [Exact auxiliary dimensions for flat-spectrum four-party tensors](FlatSpectrumAuxiliaryDimensions/AuxiliaryDimensions.md) — A family with identical spectra at every cut exhibits sharp multiplicative costs on each auxiliary leg under local equivalence and on each alphabet in box experiments. Informal proof.
 <!-- FlatSpectrumAuxiliaryDimensions-AuxiliaryDimensions:end -->
+
+
+<!-- proof-LocalOperatorBounds:start -->
+[Local operator bounds from cuspidal coefficients](LocalOperatorBounds/LocalOperators.md) derives temperedness at all places and norm domination for matrices on finite products from the cited spectral estimate. Informal proof conditional on that estimate.
+<!-- proof-LocalOperatorBounds:end -->
