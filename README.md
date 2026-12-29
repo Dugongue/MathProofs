@@ -18989,3 +18989,8 @@ An intrinsic quotient carries the determinant condition for a family of unmarked
 <!-- VaryingDivision-CompactClosures:start -->
 [Algebraic closures of maximal compact intersections](VaryingDivision/CompactClosures.md) — The Zariski closures of intersections with maximal compact translates and their conjugation graphs have uniformly bounded degree in finite-type families of vector extensions. Informal proof.
 <!-- VaryingDivision-CompactClosures:end -->
+
+
+<!-- ui-alternatingproducts:start -->
+[Testing alternating product actions by localized overgroups](UnambiguousIsomorphism/AlternatingProducts.md)
+<!-- ui-alternatingproducts:end -->
