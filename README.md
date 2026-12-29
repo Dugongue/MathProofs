@@ -18597,3 +18597,8 @@ An intrinsic flag, full noncommutative rank and a determinant correction conditi
 <!-- proof-CurvatureJumps:start -->
 [Jump schemes of p-curvature](CurvatureJumps/Jumps.md) classifies simultaneous scheme structures at one prime, allowing arbitrary finite rank and degree. Informal proof.
 <!-- proof-CurvatureJumps:end -->
+
+
+<!-- ui-slicelists:start -->
+[Unambiguous tensor comparison from partial lists of slices](UnambiguousIsomorphism/SliceLists.md)
+<!-- ui-slicelists:end -->
