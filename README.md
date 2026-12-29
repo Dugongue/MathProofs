@@ -19009,3 +19009,8 @@ An intrinsic quotient carries the determinant condition for a family of unmarked
 <!-- ExactPointLifts-DegreeSpectrum:start -->
 [All projection degrees with prescribed finite labels](ExactPointLifts/DegreeSpectrum.md) — Exact gaps for étale lifting with multiple labels, with full symmetric geometric monodromy and unbounded volume over a smooth projective ambient variety. Informal proof.
 <!-- ExactPointLifts-DegreeSpectrum:end -->
+
+
+<!-- QuantumBoxHeights-ValuedInterpolation:start -->
+[Interpolation of tensor spectral values over valued fields](QuantumBoxHeights/ValuedInterpolation.md) — Finite mixed tensor identities characterize simultaneous exact prescriptions and upper bounds, giving field invariance for joint wire values. Informal proof.
+<!-- QuantumBoxHeights-ValuedInterpolation:end -->
