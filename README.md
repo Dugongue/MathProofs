@@ -18530,3 +18530,8 @@ Five written proofs. External review and priority checks remain open.
 <!-- IntegralTensorWeightSpaces-WeightSpaces:start -->
 [Integral operators separating tensor weight spaces](IntegralTensorWeightSpaces/WeightSpaces.md) — A finite difference criterion gives sharp linear separating widths, while families of projections require exponential denominators. Informal proof.
 <!-- IntegralTensorWeightSpaces-WeightSpaces:end -->
+
+
+<!-- proof-CommonHeckeTests:start -->
+[Common Hecke tests for quadratic twists](CommonHeckeTests/Twists.md) gives an exact minimum via simultaneous spanning conditions, including a paired construction over fields with a real place. The graded cohomological application uses an external automorphy input. Informal proofs.
+<!-- proof-CommonHeckeTests:end -->
