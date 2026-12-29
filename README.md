@@ -19174,3 +19174,8 @@ An intrinsic quotient carries the determinant condition for a family of unmarked
 <!-- ui-linkedcolors:start -->
 [Comparing linked two-homogeneous actions on many named sets](UnambiguousIsomorphism/LinkedColors.md)
 <!-- ui-linkedcolors:end -->
+
+
+<!-- WeightedBoxSpectra-ArchimedeanRatios:start -->
+[Finite ratio certificates and the real fibres of the archimedean spectrum](WeightedBoxSpectra/ArchimedeanRatios.md) — Simultaneous bounds have a finite simulation criterion. Real points extend to the complex numbers and the fibres are exactly conjugation orbits. Informal proof.
+<!-- WeightedBoxSpectra-ArchimedeanRatios:end -->
