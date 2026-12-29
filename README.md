@@ -18587,3 +18587,8 @@ An intrinsic flag, full noncommutative rank and a determinant correction conditi
 <!-- EulerSystemUniversality-EulerJets:start -->
 [Arbitrary affine schemes in two-pole differential systems](EulerSystemUniversality/EulerJets.md) — The same independent-entry patterns realize all finitely presented affine schemes over the integers as idempotent loci and all their reductions as zero p-curvature loci. A divisibility criterion counts normalized jets. Informal proof.
 <!-- EulerSystemUniversality-EulerJets:end -->
+
+
+<!-- VaryingDivision-PolynomialOrbits:start -->
+[Polynomial progressions in commutative algebraic groups](VaryingDivision/PolynomialOrbits.md) — A marked orbit closure theorem gives a uniform progression test in families and primewise restrictions on Galois actions on torsion differences. Informal proof.
+<!-- VaryingDivision-PolynomialOrbits:end -->
