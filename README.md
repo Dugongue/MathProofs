@@ -19154,3 +19154,8 @@ An intrinsic quotient carries the determinant condition for a family of unmarked
 <!-- FrobeniusRankProfiles-MinimumRank:start -->
 [Dedekind zero-free regions from minimum border rank at primes](FrobeniusRankProfiles/MinimumRank.md) — For a Galois field the Riemann hypothesis for its zeta function is equivalent to the weighted square-root estimate for the minimum-rank event, unchanged by any positive tensor powers at the primes. Informal proof.
 <!-- FrobeniusRankProfiles-MinimumRank:end -->
+
+
+<!-- proof-SpecialnessBound:start -->
+[Campana specialness from a frame inequality](SpecialnessBound/Campana.md) proves conditional necessity over finitely generated fields and an orbit consequence. The converse is open.
+<!-- proof-SpecialnessBound:end -->
