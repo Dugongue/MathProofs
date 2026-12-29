@@ -19424,3 +19424,8 @@ An intrinsic quotient carries the determinant condition for a family of unmarked
 <!-- TightExponentialFrames-Rigidity:start -->
 [Local finiteness of tight exponential frames below redundancy two](TightExponentialFrames/Rigidity.md) — Uniform periodicity and finiteness of normalized patterns under changes of domain, with algebraic phase rigidity above half the columns. Informal proof.
 <!-- TightExponentialFrames-Rigidity:end -->
+
+
+<!-- ExponentialCylinderDensity-PoleOrders:start -->
+[Exponential points on cylinders with unequal pole orders](ExponentialCylinderDensity/PoleOrders.md) — Transverse density on cylinders with a dominant surface projection and a rational leading direction, using a sector estimate for integer values. Informal proof.
+<!-- ExponentialCylinderDensity-PoleOrders:end -->
