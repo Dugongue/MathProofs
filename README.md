@@ -18984,3 +18984,8 @@ An intrinsic quotient carries the determinant condition for a family of unmarked
 <!-- ExactPointLifts-SharpDegree:start -->
 [The sharp universal degree for lifting bounded-degree points](ExactPointLifts/SharpDegree.md) — Degree d+2 always suffices and is minimal with a rational point and étale lifting. For an empty set the optimal degree is d+1. Canonical volumes are unbounded. Informal proof.
 <!-- ExactPointLifts-SharpDegree:end -->
+
+
+<!-- VaryingDivision-CompactClosures:start -->
+[Algebraic closures of maximal compact intersections](VaryingDivision/CompactClosures.md) — The Zariski closures of intersections with maximal compact translates and their conjugation graphs have uniformly bounded degree in finite-type families of vector extensions. Informal proof.
+<!-- VaryingDivision-CompactClosures:end -->
