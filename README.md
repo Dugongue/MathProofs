@@ -19104,3 +19104,8 @@ An intrinsic quotient carries the determinant condition for a family of unmarked
 <!-- WeightedBoxSpectra-ArchimedeanHeights:start -->
 [Archimedean box spectra and exact simulations](WeightedBoxSpectra/ArchimedeanHeights.md) — An archimedean variant of the box comparison admits a height-independent description by exact finite simulations and a small multilinear rank correction. Informal proof.
 <!-- WeightedBoxSpectra-ArchimedeanHeights:end -->
+
+
+<!-- VaryingDivision-OptimalDegrees:start -->
+[Degrees of weakly optimal subvarieties and their smallest cosets](VaryingDivision/OptimalDegrees.md) — A Gauss map argument bounds individual degrees polynomially in ambient degree with explicit exponents depending on dimension gap and defect. Informal proof.
+<!-- VaryingDivision-OptimalDegrees:end -->
