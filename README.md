@@ -18572,3 +18572,8 @@ An intrinsic flag, full noncommutative rank and a determinant correction conditi
 <!-- proof-CMConditioning:start -->
 [Conditioning on other CM points](CMConditioning/CMConditioning.md) gives an unconditional group projection and a conditional equidistribution estimate on products of compact Shimura curves. Informal proof.
 <!-- proof-CMConditioning:end -->
+
+
+<!-- ui-affineresidual:start -->
+[From graph comparisons with given groups to tensors with only inner symmetries](UnambiguousIsomorphism/AffineResidual.md)
+<!-- ui-affineresidual:end -->
