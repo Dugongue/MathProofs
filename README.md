@@ -18884,3 +18884,8 @@ An intrinsic quotient carries the determinant condition for a family of unmarked
 <!-- ExactPointLifts-BoundedDegreeLift:start -->
 [Exact bounded-degree points on varieties of general type](ExactPointLifts/BoundedDegreeLift.md) — One smooth projective variety preserves the points of any proper closed subscheme of projective space over all bounded-degree extensions of rational function fields over a number field, with unbounded canonical volume at fixed generic degree. Informal proof.
 <!-- ExactPointLifts-BoundedDegreeLift:end -->
+
+
+<!-- EulerSystemUniversality-CubicFiber:start -->
+[The singular fibre of the cubic algebra](EulerSystemUniversality/CubicFiber.md) — The central fibre has dimension seventeen outside characteristic three and eighteen in characteristic three. The matrix charts glue to the endomorphism algebra of an indecomposable bundle. Informal proof.
+<!-- EulerSystemUniversality-CubicFiber:end -->
