@@ -18757,3 +18757,8 @@ An intrinsic flag, full noncommutative rank and a determinant correction conditi
 <!-- EulerSystemUniversality-CurvatureDegrees:start -->
 [Degrees of relations among logarithmic p-curvature coordinates](EulerSystemUniversality/CurvatureDegrees.md) — For three punctures and nilpotent residues the relation bundle has consecutive degree gaps at most one. The least relation degree has a sharp leading term in the characteristic. Informal proof.
 <!-- EulerSystemUniversality-CurvatureDegrees:end -->
+
+
+<!-- VaryingDivision-PolynomialDivision:start -->
+[Polynomial torsion growth and least denominators of division points](VaryingDivision/PolynomialDivision.md) — Rational torsion order bounds control nonspecial division with arbitrarily small exponent loss. A converse uses two-section families and quadratic twists. Informal proof.
+<!-- VaryingDivision-PolynomialDivision:end -->
