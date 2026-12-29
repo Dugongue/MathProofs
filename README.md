@@ -18762,3 +18762,8 @@ An intrinsic flag, full noncommutative rank and a determinant correction conditi
 <!-- VaryingDivision-PolynomialDivision:start -->
 [Polynomial torsion growth and least denominators of division points](VaryingDivision/PolynomialDivision.md) — Rational torsion order bounds control nonspecial division with arbitrarily small exponent loss. A converse uses two-section families and quadratic twists. Informal proof.
 <!-- VaryingDivision-PolynomialDivision:end -->
+
+
+<!-- ui-severalorbits:start -->
+[Minimal overgroups of permutation groups with several orbits](UnambiguousIsomorphism/SeveralOrbits.md)
+<!-- ui-severalorbits:end -->
