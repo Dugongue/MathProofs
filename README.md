@@ -18702,3 +18702,8 @@ An intrinsic flag, full noncommutative rank and a determinant correction conditi
 <!-- WeightedBoxSpectra-DenseValuations:start -->
 [A finite-power formula for nonarchimedean matrix-space prices](WeightedBoxSpectra/DenseValuations.md) — Polynomial-loss identity extraction gives the operational formula and extension invariance without a discrete value group, and extends the triangle classification. Informal proof.
 <!-- WeightedBoxSpectra-DenseValuations:end -->
+
+
+<!-- VaryingDivision-IsogenyTransfer:start -->
+[From small isogenies to uniform division by transfer](VaryingDivision/IsogenyTransfer.md) — A determinant argument on commutative quotients of local orders reduces the uniform division assertion for varying families to a bounded isogeny hypothesis. Informal proof.
+<!-- VaryingDivision-IsogenyTransfer:end -->
