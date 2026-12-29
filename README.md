@@ -18155,3 +18155,16 @@ Four partial results for review. We passed over 426 and 423 on the strength of f
 
 [Proofs and guide](TightPencilGeometry/README.md). Three Hermitian coefficients of density exponent $1/3$ realize arbitrary finite poset diagrams of projective schemes with matching labelled binary restrictions. Further proofs give tensor product laws, finite tight lattices, a rank-two arithmetic variation and width-three quotient universality with unbounded local-to-global gaps for formal degenerations. Informal proofs for independent review.
 <!-- tight-pencil-geometry:end -->
+
+
+<!-- companion-curves-slices-nets-and-codes:start -->
+### Curves and their forms, tensor equations, random nets and zero-error codes
+
+- [Companions of curves](ArithmeticAndGeometry/Companions.md) and [polarized Jacobians](ArithmeticAndGeometry/Jacobians.md). Arbitrary finite pointed-set diagrams on quadratic composita, with an optimal uniform splitting degree. The Jacobians admit isogenies of degree prime to any prescribed odd integer.
+- [Cubic forms and duality algebras](ArithmeticAndGeometry/Cubics.md). The same diagrams occur for complete local genera of single absolutely irreducible cubics over number fields.
+- [Four matrix slices](ArithmeticAndGeometry/Slices.md). Exponential separating degree in the matrix size for border rank and border cactus rank over every algebraically closed field.
+- [Finitely dependent nets](ArithmeticAndGeometry/Nets.md). Nearly quadratic dependence on the logarithm of the doubling constant, and a summability criterion beyond doubling.
+- [Zero-error gains](ArithmeticAndGeometry/Gains.md). Simultaneous finite profiles with and without entanglement, with exact agreement at baseline and polynomial separation after a prescribed prefix.
+
+These are informal research proofs for review.
+<!-- companion-curves-slices-nets-and-codes:end -->
