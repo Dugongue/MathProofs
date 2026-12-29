@@ -18320,3 +18320,8 @@ Five written proofs. External review and priority checks remain open.
 <!-- CyclotomicInduction-InductionMultipliers:start -->
 [Exact multiplicities for cyclotomic induction](CyclotomicInduction/InductionMultipliers.md) — For conductors divisible by four, local character orbits determine the least induction multiplier. Metacyclic examples separate it from the Schur index. Informal proof.
 <!-- CyclotomicInduction-InductionMultipliers:end -->
+
+
+<!-- AnchoredTensorCancellation-ThinSupports:start -->
+[Thin supports and subexponential auxiliary dimensions](AnchoredTensorCancellation/ThinSupports.md) — For matrices with distinct row and column neighborhoods, duplicated tensor powers recover the matrix up to monomial equivalence even with different subexponential auxiliaries. Informal proof.
+<!-- AnchoredTensorCancellation-ThinSupports:end -->
