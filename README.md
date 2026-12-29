@@ -19099,3 +19099,8 @@ An intrinsic quotient carries the determinant condition for a family of unmarked
 <!-- ui-sylowdescent:start -->
 [Reducing graph comparison with supplied groups to nilpotent automorphism groups](UnambiguousIsomorphism/SylowDescent.md)
 <!-- ui-sylowdescent:end -->
+
+
+<!-- WeightedBoxSpectra-ArchimedeanHeights:start -->
+[Archimedean box spectra and exact simulations](WeightedBoxSpectra/ArchimedeanHeights.md) — An archimedean variant of the box comparison admits a height-independent description by exact finite simulations and a small multilinear rank correction. Informal proof.
+<!-- WeightedBoxSpectra-ArchimedeanHeights:end -->
