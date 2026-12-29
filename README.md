@@ -18697,3 +18697,8 @@ An intrinsic flag, full noncommutative rank and a determinant correction conditi
 <!-- QuantumBoxHeights-UltrametricTests:start -->
 [Ternary product tests for ultrametric weighted boxes](QuantumBoxHeights/UltrametricTests.md) — Over arbitrary nonarchimedean fields, nested ternary bases give a finite comparison for weighted support costs, with polynomial loss across tensor powers. Informal proof.
 <!-- QuantumBoxHeights-UltrametricTests:end -->
+
+
+<!-- WeightedBoxSpectra-DenseValuations:start -->
+[A finite-power formula for nonarchimedean matrix-space prices](WeightedBoxSpectra/DenseValuations.md) — Polynomial-loss identity extraction gives the operational formula and extension invariance without a discrete value group, and extends the triangle classification. Informal proof.
+<!-- WeightedBoxSpectra-DenseValuations:end -->
