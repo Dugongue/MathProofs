@@ -19079,3 +19079,8 @@ An intrinsic quotient carries the determinant condition for a family of unmarked
 <!-- VaryingDivision-DirectionCount:start -->
 [Counting weakly optimal directions by secant cones](VaryingDivision/DirectionCount.md) — A bounded sequence of algebraic operations gives polynomial bounds on the number of directions in semiabelian varieties and on the degrees of defect loci. Informal proof.
 <!-- VaryingDivision-DirectionCount:end -->
+
+
+<!-- WeightedBoxSpectra-LocalHeights:start -->
+[Arbitrary heights at nonarchimedean local fields](WeightedBoxSpectra/LocalHeights.md) — Weighted box functionals equal normalized spectral powers for arbitrary heights when finite coefficient lists admit subfields with local field completions. Informal proof.
+<!-- WeightedBoxSpectra-LocalHeights:end -->
