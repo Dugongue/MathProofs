@@ -18075,3 +18075,8 @@ Four partial results for review. We passed over 426 and 423 on the strength of f
 <!-- exact-bipartite-matching-expansion-and-neutral-switches:start -->
 - [Exact bipartite matching from expansion and neutral switches](ExactBipartiteMatchingExpansionAndNeutralSwitches/) — Logarithmic proximity and sharp periodic interiors, exact algorithms on expanding unions of sparse colors, balanced optimal cuts, terminal compression and simultaneous quotas.
 <!-- exact-bipartite-matching-expansion-and-neutral-switches:end -->
+
+
+<!-- observer-budgets-and-common-restrictions:start -->
+[Observer budgets and common restrictions](ObserverBudgetsAndCommonRestrictions/README.md) gives a dense chain of intermediate degrees, a smooth quartic with intermediate sections, exact graph and tensor models, finite product profiles, sharp simultaneous tensor restrictions and a conditional graph reduction for binary flags.
+<!-- observer-budgets-and-common-restrictions:end -->
