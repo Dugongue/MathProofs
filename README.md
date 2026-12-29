@@ -18480,3 +18480,8 @@ Five written proofs. External review and priority checks remain open.
 <!-- ui-maximumorbits:start -->
 [Maximum orbits and graph isomorphism with both automorphism groups given](UnambiguousIsomorphism/MaximumOrbits.md)
 <!-- ui-maximumorbits:end -->
+
+
+<!-- ScalarAuxiliaryCompression-ScalarCompression:start -->
+[Replacing auxiliary tensors by full scalar tables](ScalarAuxiliaryCompression/ScalarCompression.md) — For duplicated full tables over any field, simultaneous compression preserves comparisons without increasing any leg. Positive tables admit exact prime formulas. Informal proof.
+<!-- ScalarAuxiliaryCompression-ScalarCompression:end -->
