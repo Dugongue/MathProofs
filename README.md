@@ -18807,3 +18807,8 @@ An intrinsic flag, full noncommutative rank and a determinant correction conditi
 <!-- proof-EllipticComparison:start -->
 [Classical comparison for elliptic modularity](EllipticComparison/ClassicalComparison.md) derives the cohomological injection from two explicit GLn inputs, including a local comparison at ramified places. Informal conditional proof.
 <!-- proof-EllipticComparison:end -->
+
+
+<!-- proof-ThreeMarks:start -->
+[Three indistinguishable marks](ThreeMarks/ThreeMarks.md) reconstructs the central paths from two cuts and gives a criterion for full reconstruction with applications to unmarked trees. Informal partial result.
+<!-- proof-ThreeMarks:end -->
