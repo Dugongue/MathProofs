@@ -18460,3 +18460,8 @@ Five written proofs. External review and priority checks remain open.
 <!-- proof-SectionMajority:start -->
 [Majority tests for sections of curves](SectionMajority/Sections.md) proves a finiteness bound, a compactness criterion and the abelian case for Brauer–Manin tuples. Diagonality uses the section conjecture and successful joint tests. The general nonabelian existence step remains open. Informal proof.
 <!-- proof-SectionMajority:end -->
+
+
+<!-- proof-TwistSeparation:start -->
+[Recovering bad Euler factors](TwistSeparation/BadFactors.md) shows how a strict majority with a fixed positive margin in a short list of twist functional equations recovers every bad factor from good-prime modularity. The application to elliptic curves over totally real fields uses two cited inputs. Informal proof.
+<!-- proof-TwistSeparation:end -->
