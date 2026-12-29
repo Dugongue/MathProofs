@@ -18420,3 +18420,8 @@ Five written proofs. External review and priority checks remain open.
 <!-- proof-UniformFrobeniusTests:start -->
 [Uniform Frobenius tests](UniformFrobeniusTests/Congruences.md) proves a uniform Chebotarev bound for simultaneous linear congruences with bounded witness dimension, shows failure without that bound and deduces a joint law from ordinary Sato–Tate. The general Sato–Tate application uses an external hypothesis. Informal proof.
 <!-- proof-UniformFrobeniusTests:end -->
+
+
+<!-- FlatSpectrumAuxiliaryDimensions-AuxiliaryDimensions:start -->
+[Exact auxiliary dimensions for flat-spectrum four-party tensors](FlatSpectrumAuxiliaryDimensions/AuxiliaryDimensions.md) — A family with identical spectra at every cut exhibits sharp multiplicative costs on each auxiliary leg under local equivalence and on each alphabet in box experiments. Informal proof.
+<!-- FlatSpectrumAuxiliaryDimensions-AuxiliaryDimensions:end -->
