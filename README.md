@@ -18148,3 +18148,10 @@ Four partial results for review. We passed over 426 and 423 on the strength of f
 
 [Research proofs](ProofAtlasCircuitsTilingsPackingAndDynamics/README.md). One-sided randomized hardness for partial circuits and formulas at depth three. Word and domino degrees for groups on which every nonempty shift of finite type has a periodic point. Further results on optimal spherical packings and a weight-two dynamical counterexample on a rational Fano threefold. Independent review pending.
 <!-- depth-three-minimization-tiling-degrees-spherical-packings-and-dynamics:end -->
+
+
+<!-- tight-pencil-geometry:start -->
+### Tight planes and sparse tensor quotients
+
+[Proofs and guide](TightPencilGeometry/README.md). Three Hermitian coefficients of density exponent $1/3$ realize arbitrary finite poset diagrams of projective schemes with matching labelled binary restrictions. Further proofs give tensor product laws, finite tight lattices, a rank-two arithmetic variation and width-three quotient universality with unbounded local-to-global gaps for formal degenerations. Informal proofs for independent review.
+<!-- tight-pencil-geometry:end -->
