@@ -18889,3 +18889,8 @@ An intrinsic quotient carries the determinant condition for a family of unmarked
 <!-- EulerSystemUniversality-CubicFiber:start -->
 [The singular fibre of the cubic algebra](EulerSystemUniversality/CubicFiber.md) — The central fibre has dimension seventeen outside characteristic three and eighteen in characteristic three. The matrix charts glue to the endomorphism algebra of an indecomposable bundle. Informal proof.
 <!-- EulerSystemUniversality-CubicFiber:end -->
+
+
+<!-- EulerSystemUniversality-WildCubicPencils:start -->
+[Classification of full cubic pencils contains arbitrary pairs](EulerSystemUniversality/WildCubicPencils.md) — An integral construction preserves and reflects indecomposability and simultaneous similarity, giving different sharp thresholds for simple and indecomposable pencils. Informal proof.
+<!-- EulerSystemUniversality-WildCubicPencils:end -->
