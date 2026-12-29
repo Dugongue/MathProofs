@@ -18647,3 +18647,8 @@ An intrinsic flag, full noncommutative rank and a determinant correction conditi
 <!-- WeightedBoxSpectra-NonarchimedeanSlopes:start -->
 [Matrix-space prices for nonarchimedean weighted box experiments](WeightedBoxSpectra/NonarchimedeanSlopes.md) — Weighted expansion over the residue field yields multiplicative functionals for discrete valuations and arbitrary height. Informal proof.
 <!-- WeightedBoxSpectra-NonarchimedeanSlopes:end -->
+
+
+<!-- WeightedBoxSpectra-TriangleEquality:start -->
+[Weighted box functionals on a sharp triangle equality](WeightedBoxSpectra/TriangleEquality.md) — A triangle equality classifies discrete nonarchimedean functionals for arbitrary heights. A separate full-edge consequence assumes a rectangular rank estimate and trivial valuation on the prime field. Informal proof.
+<!-- WeightedBoxSpectra-TriangleEquality:end -->
