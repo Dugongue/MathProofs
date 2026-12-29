@@ -19506,3 +19506,17 @@ The tensor notes give a strict orbit dimension inequality, spectral constraints 
 - [One simultaneous flip for the three cuts at a rank-decomposition fork](OrbitDropsAndAuxiliaries/SimultaneousFlip.md)
 - [A unimodular switch in degree four and a sharp radius threshold](OrbitDropsAndAuxiliaries/DegreeFour.md)
 <!-- proof-OrbitDropsAndAuxiliaries:end -->
+
+
+<!-- proof-DeterminantCharacterReductions:start -->
+### Determinant characters in tensor isomorphism and obstructions to fixed markers
+
+Three prescribed determinant characters can be retained together in one three-tensor over each fixed finite field. The notes give a quotient criterion, profile query bounds, cubic and balanced encodings, ordinary reductions for alternating corners under explicit hypotheses, and dimension lower bounds for two restricted models. They leave unrestricted reduction from special-linear to ordinary tensor isomorphism open.
+
+- [One three-tensor carrying three arbitrary determinant characters](DeterminantCharacterReductions/ThreeCharacters.md)
+- [The determinant interval over every fixed finite field](DeterminantCharacterReductions/Profiles.md)
+- [A determinant character in a cubic and in a balanced three-tensor](DeterminantCharacterReductions/Markers-v2.md)
+- [Intrinsic pivots for three alternating corners and a cubic](DeterminantCharacterReductions/Wedge-v2.md)
+- [Exact largest dimension for finite-field determinant attachments](DeterminantCharacterReductions/PeakSize.md)
+- [A degree-free obstruction to equivariant reductions of special-linear tensor isomorphism](DeterminantCharacterReductions/DegreeFree.md)
+<!-- proof-DeterminantCharacterReductions:end -->
