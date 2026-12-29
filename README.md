@@ -19279,3 +19279,8 @@ An intrinsic quotient carries the determinant condition for a family of unmarked
 <!-- proof-BelyiCuspPairs:start -->
 [Cusp pair fields](BelyiCuspPairs/CuspPairs.md) gives a finite orbit criterion, exhausts real algebraic numbers, and checks the conditional transfer from the stated GLn induction result. Informal proof.
 <!-- proof-BelyiCuspPairs:end -->
+
+
+<!-- proof-FiniteIdentification:start -->
+[Finite global identification](FiniteIdentification/Identification.md) proves a finite support bound and stability test for the finite-alphabet hierarchical case with the stated observability and positivity assumptions. Informal partial result.
+<!-- proof-FiniteIdentification:end -->
