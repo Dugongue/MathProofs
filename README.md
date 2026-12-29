@@ -19389,3 +19389,8 @@ An intrinsic quotient carries the determinant condition for a family of unmarked
 <!-- proof-AsplundStateSeparation:start -->
 [Asplund quotients and pure states](AsplundStateSeparation/Reduction.md) proves a separable reduction and derives equality under the Asplund hypothesis using Zhang’s separable theorem. Kennedy already gives a counterexample to unrestricted ProofAtlas 398.
 <!-- proof-AsplundStateSeparation:end -->
+
+
+<!-- proof-UniversalTileSpectra:start -->
+[Common spectrum for real-line tiles](UniversalTileSpectra/Spectrum.md) proves the tiling-to-spectral direction of ProofAtlas 471 for arbitrary measurable sets of positive finite measure. This includes unbounded sets and uses the recent finite tiling arguments of Hu et al. and Prajapati. The converse remains open here.
+<!-- proof-UniversalTileSpectra:end -->
