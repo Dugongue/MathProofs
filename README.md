@@ -19558,3 +19558,29 @@ A catalogue and eleven proofs compare simultaneous determinant tests, automorphi
 - [Signed code equivalence from high-rank movable slices](TensorDeterminantComparisons/MovingCodes.md)
 - [A signed code comparison for matrix lists with a small residual span](TensorDeterminantComparisons/ResidualFrames.md)
 <!-- proof-TensorDeterminantComparisons:end -->
+
+
+<!-- proof-TensorDeterminantDescent:start -->
+### Simultaneous tensor determinants with hidden classical and permutation actions
+
+A quadratic dimension range gives a normal form and the exact joint determinant profile. Further reductions treat a hidden classical action, products of local Frobenius algebras, projective lists and permutation groups with bounded nilpotence class or specified normal subgroups. The graph, word length and counting notes separate transfer arguments from conditional estimates. The unrestricted polynomial reduction remains open.
+
+- [Combining one hidden classical action with simultaneous determinant constraints](TensorDeterminantDescent/JointCriterion.md)
+- [A quadratic range for three simultaneous determinants](TensorDeterminantDescent/QuadraticRange.md)
+- [A large classical projection on a largest tensor mode](TensorDeterminantDescent/Largest.md)
+- [Classical projections of tensor stabilizers without supplied forms](TensorDeterminantDescent/ClassicalOvergroups.md)
+- [Determinant comparison with a hidden classical form](TensorDeterminantDescent/Classical.md)
+- [Hidden products of local Frobenius multiplication tensors](TensorDeterminantDescent/ProductAlgebras.md)
+- [Odd primitive multiplicities in twisted Frobenius algebras](TensorDeterminantDescent/Twisted.md)
+- [Two projective frames with bounded point stabilizers on the lists](TensorDeterminantDescent/ProjectiveAnchors.md)
+- [Determinants on filtered spaces with separate local anchors](TensorDeterminantDescent/LocalQuotients.md)
+- [Reading intrinsic determinants by weighted pair reversals](TensorDeterminantDescent/IntrinsicSigns.md)
+- [Prescribed character sums by local words of nilpotence class two](TensorDeterminantDescent/WordTransfers.md)
+- [Local words for permutation actions of bounded nilpotence class](TensorDeterminantDescent/BoundedWords.md)
+- [Stripping coprime actions from local determinant tests](TensorDeterminantDescent/CoprimeTowers.md)
+- [Passing local determinant tests through perfect normal subgroups](TensorDeterminantDescent/PerfectOrbits.md)
+- [Removing inner actions from local determinant tests](TensorDeterminantDescent/InnerActions.md)
+- [Short words for simultaneous diagonal lifts](TensorDeterminantDescent/Diagonal.md)
+- [Determinant transport from graph isomorphisms of polynomial index](TensorDeterminantDescent/GITransport.md)
+- [Counting determinant-constrained comparisons with an extra Boolean condition](TensorDeterminantDescent/FilteredCounting.md)
+<!-- proof-TensorDeterminantDescent:end -->
