@@ -18682,3 +18682,8 @@ An intrinsic flag, full noncommutative rank and a determinant correction conditi
 <!-- EulerSystemUniversality-UnipotentTriples:start -->
 [Arbitrary projective schemes from three unipotent monodromies](EulerSystemUniversality/UnipotentTriples.md) — All three local monodromies have blocks of size five. An explicit integral system recovers the prescribed invariant-plane scheme and equality of the residue and monodromy algebras over the complex numbers. Informal proof.
 <!-- EulerSystemUniversality-UnipotentTriples:end -->
+
+
+<!-- EulerSystemUniversality-ConstantPencils:start -->
+[Integral nilpotent pencils of one Jordan type encode arbitrary matrix tuples](EulerSystemUniversality/ConstantPencils.md) — A fully faithful encoding preserves invariant submodules over every commutative ring. All unimodular pencil values have blocks of size five, also in the associated unipotent family. Informal proof.
+<!-- EulerSystemUniversality-ConstantPencils:end -->
