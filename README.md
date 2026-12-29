@@ -18717,3 +18717,8 @@ An intrinsic flag, full noncommutative rank and a determinant correction conditi
 <!-- proof-InverseImageGenus:start -->
 [Genus in independent inverse images](InverseImageGenus/InverseGenus.md) proves a genus growth dichotomy and bounds periods for split maps with a wandering critical point. Informal proof.
 <!-- proof-InverseImageGenus:end -->
+
+
+<!-- EulerSystemUniversality-CompactPencils:start -->
+[A fifteen-copy pencil for pairs over commutative rings](EulerSystemUniversality/CompactPencils.md) — Companion matrices reduce the dimension multiplier for encoding matrix pairs to fifteen, optimal within the stated five-block shift construction. Informal proof.
+<!-- EulerSystemUniversality-CompactPencils:end -->
