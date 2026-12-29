@@ -18667,3 +18667,8 @@ An intrinsic flag, full noncommutative rank and a determinant correction conditi
 <!-- ui-transitiveovergroups:start -->
 [Finding minimal transitive overgroups and certifying hidden permutation groups](UnambiguousIsomorphism/TransitiveOvergroups.md)
 <!-- ui-transitiveovergroups:end -->
+
+
+<!-- proof-PeriodicOrbitTests:start -->
+[Periodic doubling and tripling orbits](PeriodicOrbitTests/PeriodicOrbits.md) gives equidistribution from separate congruence conditions and an exact Fourier support criterion. Informal partial results.
+<!-- proof-PeriodicOrbitTests:end -->
