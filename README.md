@@ -18642,3 +18642,8 @@ An intrinsic flag, full noncommutative rank and a determinant correction conditi
 <!-- proof-CMArbitraryOrders:start -->
 [Independent CM coordinates for arbitrary quadratic orders](CMArbitraryOrders/AllOrders.md) gives an unconditional equidistribution argument on products of compact quaternionic Shimura curves for pairwise distinct CM fields, with conditional improvements to the rate. Informal proof.
 <!-- proof-CMArbitraryOrders:end -->
+
+
+<!-- WeightedBoxSpectra-NonarchimedeanSlopes:start -->
+[Matrix-space prices for nonarchimedean weighted box experiments](WeightedBoxSpectra/NonarchimedeanSlopes.md) — Weighted expansion over the residue field yields multiplicative functionals for discrete valuations and arbitrary height. Informal proof.
+<!-- WeightedBoxSpectra-NonarchimedeanSlopes:end -->
