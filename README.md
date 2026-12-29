@@ -18229,3 +18229,10 @@ Four written research proofs for review.
 
 [Six research notes](GraphAndArithmeticTransfers/README.md). Near-central binomial expansions for prescribed alternating kernels, bounded-variable identification of random Latin square and Steiner graphs, recovery under hidden edge changes, independent specialization fields and sharp Galois detection by tensor powers. Uniform arithmetic estimates are relative to the cited inputs. Independent review pending.
 <!-- fixed-kernels-design-graphs-arithmetic-rank:end -->
+
+
+<!-- minimal-graph-bounds-tree-colourings-and-binary-forms:start -->
+### Minimal graph bounds, tree colourings and binary forms
+
+[Four research proofs](MinimalGraphBoundsTreeColouringsAndBinaryForms/README.md). A Hilbert cube of globally minimal optimizers for one graph, a degree-thirteen obstruction to finitely dependent three-colourings of regular trees, weighted polynomial interpolation in positive characteristic, and convex sets of optimal graph bounds with simultaneous mixed product estimates. External review pending.
+<!-- minimal-graph-bounds-tree-colourings-and-binary-forms:end -->
