@@ -18355,3 +18355,8 @@ Five written proofs. External review and priority checks remain open.
 <!-- SparseCompletionCounts-SparseJets:start -->
 [Sparse rank-two completions over finite rings](SparseCompletionCounts/SparseJets.md) — Degree-four binary patterns realize nilpotent thickenings over the integers, including at two. Identical counts through a prescribed length can be followed by arbitrary projective point counts. Informal proof.
 <!-- SparseCompletionCounts-SparseJets:end -->
+
+
+<!-- ui-partialisomorphismtables:start -->
+[Unambiguous orbit tables for partially specified isomorphisms](UnambiguousIsomorphism/PartialIsomorphismTables.md)
+<!-- ui-partialisomorphismtables:end -->
