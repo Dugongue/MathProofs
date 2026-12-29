@@ -19329,3 +19329,8 @@ An intrinsic quotient carries the determinant condition for a family of unmarked
 <!-- proof-ProjectedPhaseOrbits:start -->
 [Spectral ratios](ProjectedPhaseOrbits/Orbits.md) bounds the union of conjugates modulo torsion in rank at least two and proves a general bound for multiplicatively independent triples of roots. Informal proof.
 <!-- proof-ProjectedPhaseOrbits:end -->
+
+
+<!-- proof-PrimeSpectralRationality:start -->
+[Prime cardinality and rational spectra](PrimeSpectralRationality/Prime.md) proves rationality for every spectrum of a sufficiently large prime-sized integer set, with a consequence for periodic spectra on the line and a divisor obstruction in higher rank. Informal proof. The general tiling question remains open.
+<!-- proof-PrimeSpectralRationality:end -->
