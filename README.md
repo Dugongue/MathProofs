@@ -18525,3 +18525,8 @@ Five written proofs. External review and priority checks remain open.
 <!-- CocycleCorrection-TowerCorrection:start -->
 [Simultaneous correction of cocycles along a profinite tower](CocycleCorrection/TowerCorrection.md) — One compatible correction controls the error at every finite level by its own failure rate, with a continuous version for profinite groups. Informal proof.
 <!-- CocycleCorrection-TowerCorrection:end -->
+
+
+<!-- IntegralTensorWeightSpaces-WeightSpaces:start -->
+[Integral operators separating tensor weight spaces](IntegralTensorWeightSpaces/WeightSpaces.md) — A finite difference criterion gives sharp linear separating widths, while families of projections require exponential denominators. Informal proof.
+<!-- IntegralTensorWeightSpaces-WeightSpaces:end -->
