@@ -19339,3 +19339,8 @@ An intrinsic quotient carries the determinant condition for a family of unmarked
 <!-- proof-IncompletePhaseFamilies:start -->
 [Attribution and incomplete families](IncompletePhaseFamilies/Fibres.md) records that Fu and Song, Theorem 1.2 (July 2026), already imply the complete-spectrum conclusions in RankOneSpectra and PrimeSpectralRationality for every cardinality. A separate informal argument controls the residue fibres of incomplete orthogonal families of rank at least two.
 <!-- proof-IncompletePhaseFamilies:end -->
+
+
+<!-- proof-SignDeterminantFormula:start -->
+[Maximal sign determinant](SignDeterminantFormula/Volume.md) gives a uniform exact enumeration formula and a bound subexponential in the number of entries for the total work and list of all labelled optimizers. The size analysis uses the preprints of Blackthorn and Kolpakov. No new individual value or structural classification is asserted.
+<!-- proof-SignDeterminantFormula:end -->
