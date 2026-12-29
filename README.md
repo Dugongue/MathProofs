@@ -19179,3 +19179,8 @@ An intrinsic quotient carries the determinant condition for a family of unmarked
 <!-- WeightedBoxSpectra-ArchimedeanRatios:start -->
 [Finite ratio certificates and the real fibres of the archimedean spectrum](WeightedBoxSpectra/ArchimedeanRatios.md) — Simultaneous bounds have a finite simulation criterion. Real points extend to the complex numbers and the fibres are exactly conjugation orbits. Informal proof.
 <!-- WeightedBoxSpectra-ArchimedeanRatios:end -->
+
+
+<!-- VaryingDivision-CompactDegrees:start -->
+[Degrees of maximal compact intersection closures](VaryingDivision/CompactDegrees.md) — Polynomial bounds hold for closures of the intersections, their connected components and the associated conjugation graphs in families of vector extensions. Informal proof.
+<!-- VaryingDivision-CompactDegrees:end -->
