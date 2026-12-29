@@ -19349,3 +19349,8 @@ An intrinsic quotient carries the determinant condition for a family of unmarked
 <!-- proof-MovingExponentialHypersurfaces:start -->
 [Exponential points above a moving hypersurface](MovingExponentialHypersurfaces/Points.md) proves transverse density under a condition on the supporting subtorus of the geometric generic fibre. Informal partial result on exponential-algebraic closedness.
 <!-- proof-MovingExponentialHypersurfaces:end -->
+
+
+<!-- proof-AdditiveExponentialCurves:start -->
+[Exponential points over additive curves](AdditiveExponentialCurves/Counting.md) gives a transverse asymptotic and an exceptional-set estimate near each active pole. Informal partial result with a comparison to prior work on common zeros.
+<!-- proof-AdditiveExponentialCurves:end -->
