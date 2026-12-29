@@ -18490,3 +18490,8 @@ Five written proofs. External review and priority checks remain open.
 <!-- BinaryFlatSums-RobustFlatSums:start -->
 [Robust local tests for binary affine flat sums](BinaryFlatSums/RobustFlatSums.md) — For arbitrary abelian coefficients the failure rate on small flats controls distance to realizability linearly, uniformly in the ambient dimension and the coefficient group. Informal proof.
 <!-- BinaryFlatSums-RobustFlatSums:end -->
+
+
+<!-- AnchoredTensorCancellation-ScalarAuxiliaries:start -->
+[Reducing arbitrary auxiliary tensors to matrices](AnchoredTensorCancellation/ScalarAuxiliaries.md) — Duplicated matrices admit simultaneous auxiliary compression even for disconnected supports. Integer polynomial multipliers characterize all eight dimension bounds. Informal proof.
+<!-- AnchoredTensorCancellation-ScalarAuxiliaries:end -->
