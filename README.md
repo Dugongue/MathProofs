@@ -19249,3 +19249,8 @@ An intrinsic quotient carries the determinant condition for a family of unmarked
 <!-- QuantumBoxHeights-LineSpectra:start -->
 [A unique tensor spectral point along each normalized line](QuantumBoxHeights/LineSpectra.md) — A normalized line metric on tensor sites determines a unique spectral point over every field, with a path entropy formula and endpoint extraction. Informal proof.
 <!-- QuantumBoxHeights-LineSpectra:end -->
+
+
+<!-- MotivicTorsion-ExactTorsion:start -->
+[Exact additive torsion in the Grothendieck ring of varieties](MotivicTorsion/ExactTorsion.md) — The construction gives independent additive classes of all finite orders over characteristic-zero fields, with pairwise zero products, surviving localization and dimension completion. Informal proof.
+<!-- MotivicTorsion-ExactTorsion:end -->
