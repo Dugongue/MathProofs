@@ -19034,3 +19034,8 @@ An intrinsic quotient carries the determinant condition for a family of unmarked
 <!-- VaryingDivision-CosetDefect:start -->
 [Finite jets for coset defect in commutative algebraic groups](VaryingDivision/CosetDefect.md) — A finite truncation detects closed defect strata and the exact directions of weakly optimal subvarieties throughout an algebraic family. Informal proof.
 <!-- VaryingDivision-CosetDefect:end -->
+
+
+<!-- ui-radicalcharts:start -->
+[Replacing affine constraints by relations using the radicals of invariant summands](UnambiguousIsomorphism/RadicalCharts.md)
+<!-- ui-radicalcharts:end -->
