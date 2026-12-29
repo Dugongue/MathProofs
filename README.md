@@ -18295,3 +18295,8 @@ Five written proofs. External review and priority checks remain open.
 <!-- CyclotomicInduction-RestrictedInduction:start -->
 [Integral induction with restricted roots of unity](CyclotomicInduction/RestrictedInduction.md) — A decomposition for split groups with abelian normal factor of Hall order or exponent dividing the allowed order gives a Gaussian induction criterion and perfect examples. Informal proof.
 <!-- CyclotomicInduction-RestrictedInduction:end -->
+
+
+<!-- ui-localactions:start -->
+[Unambiguous graph isomorphism from local permutation actions](UnambiguousIsomorphism/LocalActions.md)
+<!-- ui-localactions:end -->
