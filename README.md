@@ -19024,3 +19024,8 @@ An intrinsic quotient carries the determinant condition for a family of unmarked
 <!-- proof-JointTrees:start -->
 [Joint quadratic inverse trees](JointTrees/JointTrees.md) proves a joint finite-index criterion under a simultaneous height bound and identifies the twists that link tree actions. Informal conditional proof.
 <!-- proof-JointTrees:end -->
+
+
+<!-- FiniteTwistSeparation-FixedTerms:start -->
+[Simultaneous recovery of fixed terms](FiniteTwistSeparation/FixedTerms.md) — Positive spanning gives a sharp linear bound on the number of observations failing to recover the fixed terms simultaneously across places. Informal proof.
+<!-- FiniteTwistSeparation-FixedTerms:end -->
