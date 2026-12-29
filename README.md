@@ -18792,3 +18792,8 @@ An intrinsic flag, full noncommutative rank and a determinant correction conditi
 <!-- VaryingDivision-FormalDirections:start -->
 [Finite lists of subgroup directions in formal logarithmic intersections](VaryingDivision/FormalDirections.md) — Uniformly in the group fibre, translating point and linear subspace, finitely many subgroup families control formal intersections with a strict dimension test and uniform ideal exponent. Informal proof.
 <!-- VaryingDivision-FormalDirections:end -->
+
+
+<!-- EulerSystemUniversality-CurvatureHeights:start -->
+[Simultaneous relation heights for logarithmic curvature on curves](EulerSystemUniversality/CurvatureHeights.md) — For nilpotent residues generating the indicated Lie algebra, a slope bound controls the Plucker heights of rational relation spaces of every rank. Informal proof.
+<!-- EulerSystemUniversality-CurvatureHeights:end -->
