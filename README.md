@@ -19354,3 +19354,8 @@ An intrinsic quotient carries the determinant condition for a family of unmarked
 <!-- proof-AdditiveExponentialCurves:start -->
 [Exponential points over additive curves](AdditiveExponentialCurves/Counting.md) gives a transverse asymptotic and an exceptional-set estimate near each active pole. Informal partial result with a comparison to prior work on common zeros.
 <!-- proof-AdditiveExponentialCurves:end -->
+
+
+<!-- proof-LinearMooreGaps:start -->
+[Linear Moore gaps](LinearMooreGaps/Radius.md) proves linear lower bounds for defect at diameter five and excess at girth eleven. Informal asymptotic result for undirected graphs.
+<!-- proof-LinearMooreGaps:end -->
