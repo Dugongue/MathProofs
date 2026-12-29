@@ -19384,3 +19384,8 @@ An intrinsic quotient carries the determinant condition for a family of unmarked
 <!-- proof-PeriodicConfigurations:start -->
 [Periodicity of translation sets and spectra](PeriodicConfigurations/Periodicity.md) gives a proof of periodicity on the line for arbitrary positive finite measure, including the level-one indicator question of Kolountzakis and Lev. This is a reduction for ProofAtlas 471. The full equivalence remains to be shown.
 <!-- proof-PeriodicConfigurations:end -->
+
+
+<!-- proof-AsplundStateSeparation:start -->
+[Asplund quotients and pure states](AsplundStateSeparation/Reduction.md) proves a separable reduction and derives equality under the Asplund hypothesis using Zhang’s separable theorem. Kennedy already gives a counterexample to unrestricted ProofAtlas 398.
+<!-- proof-AsplundStateSeparation:end -->
