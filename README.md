@@ -18949,3 +18949,8 @@ An intrinsic quotient carries the determinant condition for a family of unmarked
 <!-- ui-linearsections:start -->
 [Simple layers in the presence of simultaneous linear constraints](UnambiguousIsomorphism/LinearSections.md)
 <!-- ui-linearsections:end -->
+
+
+<!-- ExactPointLifts-LabelledPoints:start -->
+[Several labelled point sets on one variety of general type](ExactPointLifts/LabelledPoints.md) — Modular curves make the construction effective and preserve disjoint labels, residue fields and points over fields admitting bounded-degree specialization. Informal proof.
+<!-- ExactPointLifts-LabelledPoints:end -->
