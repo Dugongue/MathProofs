@@ -18535,3 +18535,8 @@ Five written proofs. External review and priority checks remain open.
 <!-- proof-CommonHeckeTests:start -->
 [Common Hecke tests for quadratic twists](CommonHeckeTests/Twists.md) gives an exact minimum via simultaneous spanning conditions, including a paired construction over fields with a real place. The graded cohomological application uses an external automorphy input. Informal proofs.
 <!-- proof-CommonHeckeTests:end -->
+
+
+<!-- ui-abelianedges:start -->
+[Rigid graph comparisons from abelian quotients of edge actions](UnambiguousIsomorphism/AbelianEdges.md)
+<!-- ui-abelianedges:end -->
