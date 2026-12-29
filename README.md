@@ -18222,3 +18222,10 @@ Four written research proofs for review.
 
 [Research proofs](AtlasExactQuestions/README.md). Exact planar piercing on the first boundary line from fourteen sets onward, a weak-net comparison with a leading constant, fixed-event hardness and a finite test for hierarchical causal models, and a category obstruction to extending prescribed hyperfinite exhaustions. Independent review pending.
 <!-- piercing-thresholds-hierarchical-identification-and-hyperfinite-exhaustions:end -->
+
+
+<!-- fixed-kernels-design-graphs-arithmetic-rank:start -->
+### Fixed kernels, design graphs and arithmetic tensor rank
+
+[Six research notes](GraphAndArithmeticTransfers/README.md). Near-central binomial expansions for prescribed alternating kernels, bounded-variable identification of random Latin square and Steiner graphs, recovery under hidden edge changes, independent specialization fields and sharp Galois detection by tensor powers. Uniform arithmetic estimates are relative to the cited inputs. Independent review pending.
+<!-- fixed-kernels-design-graphs-arithmetic-rank:end -->
