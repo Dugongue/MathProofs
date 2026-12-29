@@ -18847,3 +18847,8 @@ An intrinsic flag, full noncommutative rank and a determinant correction conditi
 <!-- ui-simplelayers:start -->
 [Removing successive nonabelian socles from graph comparisons](UnambiguousIsomorphism/SimpleLayers.md)
 <!-- ui-simplelayers:end -->
+
+
+<!-- EulerSystemUniversality-CubicCenter:start -->
+[The center of the cubic three-matrix algebra](EulerSystemUniversality/CubicCenter.md) — Integral central equation for the additive and multiplicative family, split matrix charts and the Azumaya locus in every characteristic. Informal proof.
+<!-- EulerSystemUniversality-CubicCenter:end -->
