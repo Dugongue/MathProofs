@@ -18335,3 +18335,8 @@ Five written proofs. External review and priority checks remain open.
 <!-- ui-affineforests:start -->
 [Unambiguous comparison from affine actions in Frattini forests](UnambiguousIsomorphism/AffineForests.md)
 <!-- ui-affineforests:end -->
+
+
+<!-- ui-growingcore:start -->
+[Unambiguous tensor comparison with a growing defining-characteristic core](UnambiguousIsomorphism/GrowingCore.md)
+<!-- ui-growingcore:end -->
