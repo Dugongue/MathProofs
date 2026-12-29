@@ -18924,3 +18924,8 @@ An intrinsic quotient carries the determinant condition for a family of unmarked
 <!-- ui-normalcore:start -->
 [Removing the normal p-core of bounded exponent-p class from graph comparisons](UnambiguousIsomorphism/NormalCore.md)
 <!-- ui-normalcore:end -->
+
+
+<!-- proof-RayGroupAverages:start -->
+[One function on all ray groups](RayGroupAverages/Averages.md) constructs a uniformly convergent arithmetic series with algebraically independent point values, compatible completely normal averages and simultaneous minor bounds. Informal proof.
+<!-- proof-RayGroupAverages:end -->
