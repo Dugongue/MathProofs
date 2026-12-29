@@ -18450,3 +18450,8 @@ Five written proofs. External review and priority checks remain open.
 <!-- AnchoredTensorCancellation-ExactDimensions:start -->
 [Exact auxiliary dimensions for connected duplicated matrices](AnchoredTensorCancellation/ExactDimensions.md) — After removing common Kronecker primes, the opposite residual matrix gives all four sharp lower bounds on the dimensions of each arbitrary auxiliary tensor over every field. Informal proof.
 <!-- AnchoredTensorCancellation-ExactDimensions:end -->
+
+
+<!-- proof-WeightedDiscCriterion:start -->
+[Uniform subconvexity from weighted zero counts](WeightedDiscCriterion/Subconvexity.md) proves a disc estimate allowing exceptional zeros and deduces a uniform Lindelöf bound from three external assertions. Informal conditional application including imaginary twists.
+<!-- proof-WeightedDiscCriterion:end -->
