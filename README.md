@@ -19344,3 +19344,8 @@ An intrinsic quotient carries the determinant condition for a family of unmarked
 <!-- proof-SignDeterminantFormula:start -->
 [Maximal sign determinant](SignDeterminantFormula/Volume.md) gives a uniform exact enumeration formula and a bound subexponential in the number of entries for the total work and list of all labelled optimizers. The size analysis uses the preprints of Blackthorn and Kolpakov. No new individual value or structural classification is asserted.
 <!-- proof-SignDeterminantFormula:end -->
+
+
+<!-- proof-MovingExponentialHypersurfaces:start -->
+[Exponential points above a moving hypersurface](MovingExponentialHypersurfaces/Points.md) proves transverse density under a condition on the supporting subtorus of the geometric generic fibre. Informal partial result on exponential-algebraic closedness.
+<!-- proof-MovingExponentialHypersurfaces:end -->
