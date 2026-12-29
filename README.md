@@ -19089,3 +19089,8 @@ An intrinsic quotient carries the determinant condition for a family of unmarked
 <!-- FrobeniusRankProfiles-CyclicRanks:start -->
 [One symmetric tensor rank distinguishes cyclic Frobenius data](FrobeniusRankProfiles/CyclicRanks.md) — Rank over the prime field determines the cyclic subgroup up to conjugacy. Weighted square-root errors for first moments of field trace tensor ranks are equivalent to the prime root-count estimate. Informal proof.
 <!-- FrobeniusRankProfiles-CyclicRanks:end -->
+
+
+<!-- FrobeniusRankProfiles-LocalProfiles:start -->
+[One rank for all local order profiles and residue degrees](FrobeniusRankProfiles/LocalProfiles.md) — One prime-field tensor rank determines all specified local order sets across all residue degrees and ramification indices outside finitely many primes. The square-root error version is equivalent to the prime root-count estimate. Informal proof.
+<!-- FrobeniusRankProfiles-LocalProfiles:end -->
