@@ -18652,3 +18652,8 @@ An intrinsic flag, full noncommutative rank and a determinant correction conditi
 <!-- WeightedBoxSpectra-TriangleEquality:start -->
 [Weighted box functionals on a sharp triangle equality](WeightedBoxSpectra/TriangleEquality.md) — A triangle equality classifies discrete nonarchimedean functionals for arbitrary heights. A separate full-edge consequence assumes a rectangular rank estimate and trivial valuation on the prime field. Informal proof.
 <!-- WeightedBoxSpectra-TriangleEquality:end -->
+
+
+<!-- proof-SmallerCurvatureRanks:start -->
+[Smaller flat realizations](SmallerCurvatureRanks/Realizations.md) gives a rank bound with characteristic exponent independent of the coefficient degree for sufficiently large primes. Informal proof at one prime.
+<!-- proof-SmallerCurvatureRanks:end -->
