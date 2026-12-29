@@ -18797,3 +18797,8 @@ An intrinsic flag, full noncommutative rank and a determinant correction conditi
 <!-- EulerSystemUniversality-CurvatureHeights:start -->
 [Simultaneous relation heights for logarithmic curvature on curves](EulerSystemUniversality/CurvatureHeights.md) — For nilpotent residues generating the indicated Lie algebra, a slope bound controls the Plucker heights of rational relation spaces of every rank. Informal proof.
 <!-- EulerSystemUniversality-CurvatureHeights:end -->
+
+
+<!-- EulerSystemUniversality-CubicTriples:start -->
+[Cubic additive triples reduce to a plane curve](EulerSystemUniversality/CubicTriples.md) — Over arbitrary fields simple pairs with cube-zero entries and sum admit explicit normal forms. Over algebraically closed fields their only dimensions are one and three. Informal proof.
+<!-- EulerSystemUniversality-CubicTriples:end -->
