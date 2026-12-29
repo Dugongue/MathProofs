@@ -19359,3 +19359,8 @@ An intrinsic quotient carries the determinant condition for a family of unmarked
 <!-- proof-LinearMooreGaps:start -->
 [Linear Moore gaps](LinearMooreGaps/Radius.md) proves linear lower bounds for defect at diameter five and excess at girth eleven. Informal asymptotic result for undirected graphs.
 <!-- proof-LinearMooreGaps:end -->
+
+
+<!-- proof-ExponentialCodimensionThree:start -->
+[Exponential-algebraic closedness through codimension three](ExponentialCodimensionThree/Existence.md) proves existence for free rotund varieties of codimension at most three in any dimension and hence all cases of ProofAtlas 269 with n at most three. The unrestricted question remains open in this argument.
+<!-- proof-ExponentialCodimensionThree:end -->
