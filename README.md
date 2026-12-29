@@ -19369,3 +19369,8 @@ An intrinsic quotient carries the determinant condition for a family of unmarked
 <!-- proof-OddSpectralPairs:start -->
 [Removing a factor of two from odd spectral pairs](OddSpectralPairs/Reduction.md) proves a reduction for odd cardinalities on certain cyclic groups of order twice a product of two odd prime powers, with common tiling complements and a real-line application. Partial result on ProofAtlas 471.
 <!-- proof-OddSpectralPairs:end -->
+
+
+<!-- proof-AlgebraicExponentialLifts:start -->
+[Algebraic extensions before exponentiation over a curve](AlgebraicExponentialLifts/Lifts.md) gives dense transverse exponential points after algebraic lifts when the additive curve has aligned real principal parts at an active pole. Partial result on ProofAtlas 269.
+<!-- proof-AlgebraicExponentialLifts:end -->
