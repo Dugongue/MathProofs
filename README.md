@@ -18727,3 +18727,8 @@ An intrinsic flag, full noncommutative rank and a determinant correction conditi
 <!-- QuantumBoxHeights-FlagProducts:start -->
 [Products of prescribed marginals under triangular basis changes](QuantumBoxHeights/FlagProducts.md) — A filtration argument and determinant contraction give tensorization of marginal constraints under triangular changes, including positive characteristic. Informal proof.
 <!-- QuantumBoxHeights-FlagProducts:end -->
+
+
+<!-- VaryingDivision-UniformCounting:start -->
+[Uniform counting for division of varying lists](VaryingDivision/UniformCounting.md) — A subpolynomial bound counts distinct semiabelian projections outside translates for arbitrary complex fibres and varying lists of fixed length. Informal proof.
+<!-- VaryingDivision-UniformCounting:end -->
