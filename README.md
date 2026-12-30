@@ -20133,3 +20133,10 @@ Over every fixed finite field the entire determinant problem persists on concise
 
 [Guide and proof notes](IntermediateTensorClasses/ClassGuide.md). Over the ternary field, the local multiplication comparisons are classified for every fixed socle dimension and last radical power, including all simultaneous three-sign predicates. The one-dimensional socle problem at degree four is equivalent to an orthogonal determinant with linked data. Further results classify affine comparison methods, introduce five-subspace families and treat ordered filtrations, moving summands and correlated permutation signs. The unrestricted special-linear reduction remains open.
 <!-- proof-IntermediateTensorClasses:end -->
+
+
+<!-- uniformcubicdomains-proof:start -->
+### An exact criterion for uniform cubic bounds on smooth curves
+
+[Proof](UniformCubicDomains/README.md) gives terminal coefficient schemes for every smooth curve of positive genus g and every line bundle of degree at least 3g in at least 5256 variables. [Degree gap](UniformCubicDomains/DegreeGap.md) proves that over any collection with e greater than 2g, a uniform variable threshold exists exactly when g divided by the gap e minus 2g is bounded.
+<!-- uniformcubicdomains-proof:end -->
