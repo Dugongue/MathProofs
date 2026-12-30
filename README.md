@@ -19840,3 +19840,10 @@ Over every fixed finite field the entire determinant problem persists on concise
 
 [Proof](SymmetricPowerBounds/README.md) counts collisions using inertia and bounds canonical divisors via differential forms. Under weak Bombieri–Lang the resulting bounded-degree nondensity criterion replaces factorial dependence by a quadratic bound.
 <!-- symmetricpowerbounds-proof:end -->
+
+
+<!-- picardonecompanions-proof:start -->
+### Equivariant complete intersections of Picard rank one under weak Bombieri–Lang
+
+[Proof](PicardOneCompanions/README.md) realizes independent projective schemes as linear sections capturing all bounded-degree points on locally isomorphic simply connected varieties with isomorphic integral Chow motives and constant Brauer groups.
+<!-- picardonecompanions-proof:end -->
