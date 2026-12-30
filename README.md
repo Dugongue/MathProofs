@@ -20568,3 +20568,8 @@ Over every fixed finite field the entire determinant problem persists on concise
 <!-- square-zero-slice-actions:start -->
 [Ordered and mixed square-zero tuples](SquareZeroSliceActions/README.md) — AI-assisted informal proofs distinguishing ordered module isomorphism from tensor slice mixing, with exact stabilizers and conditional unambiguous transport through a large shear group.
 <!-- square-zero-slice-actions:end -->
+
+
+<!-- reciprocal-transport:start -->
+[Reciprocal transport and symbolic exclusion](ReciprocalTransport/README.md) — AI-assisted informal proofs of rank-sensitive transport and subgroup verification with alternative failure and divisibility tests.
+<!-- reciprocal-transport:end -->
