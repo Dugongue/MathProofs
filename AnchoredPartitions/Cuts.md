@@ -6,7 +6,7 @@ $$
 D_S=A-A[:,C_S]M^{-1}A[R_S,:].
 $$
 
-At rank zero use zero prediction. On a target tuple reject a singular pivot matrix. This is a necessary test. Use the strongly connected components of the directed support as parts. The outgoing rectangle from $S$ to its exterior is zero, so $S$ is a union of parts. Mark each vertex $x$ by original color, pin names, $A[x,C_S]$, $A[R_S,x]$ and the height of its part in the condensation, measured by longest incoming path length.
+At rank zero use zero prediction. On a target tuple require the ordered pivot matrix to equal the source matrix $M$ entry by entry. Every genuine map passes this test. Include $M$ in every mark so the same prediction function applies on both sides, even on parts containing no anchors. Use the strongly connected components of the directed support as parts. The outgoing rectangle from $S$ to its exterior is zero, so $S$ is a union of parts. Mark each vertex $x$ by original color, pin names, $A[x,C_S]$, $A[R_S,x]$ and the height of its part in the condensation, measured by longest incoming path length.
 
 If $x,y$ lie in different parts and the height of $x$ is at least that of $y$, then $D_S[x,y]=0$. Thus the marks give $A[x,y]$ by the prediction formula. In the opposite order use symmetry. For equal heights either prediction works.
 
