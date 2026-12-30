@@ -20573,3 +20573,8 @@ Over every fixed finite field the entire determinant problem persists on concise
 <!-- reciprocal-transport:start -->
 [Reciprocal transport and symbolic exclusion](ReciprocalTransport/README.md) — AI-assisted informal proofs of rank-sensitive transport and subgroup verification with alternative failure and divisibility tests.
 <!-- reciprocal-transport:end -->
+
+
+<!-- prime-shift-roots:start -->
+[Recovering prime shifts from rational links](PrimeShiftRoots/README.md) — AI-assisted informal proofs of rational root uniqueness, partial shift recovery and a graded center criterion.
+<!-- prime-shift-roots:end -->
