@@ -19623,3 +19623,16 @@ Over the four-element field the ordinary reduction question is equivalent to one
 - [Arbitrarily many linked unitary roles over the four-element field](SpecialUnitaryTensorDescent/LinkedUnitary.md)
 - [Separating field twists on linked linear and unitary roles](SpecialUnitaryTensorDescent/TwistSeparation.md)
 <!-- proof-SpecialUnitaryTensorDescent:end -->
+
+
+<!-- proof-BalancedCubeDeterminants:start -->
+### Determinant tests and an invariant obstruction for balanced unitary cubes
+
+Over the four-element field, the remaining determinant reduces to ordinary tensor isomorphism under several sufficient conditions. These include flags on two modes with covered images and an abelian Sylow three-subgroup, and transported lines with large alternating blocks. Other tests use slice polynomials or algebras on a mode. A common degeneration shows why polynomial invariants of the algebraic vector and covector action cannot decide the general test. The unrestricted reduction remains open.
+
+- [Determinants with an abelian Sylow three-subgroup and hidden composition factors](BalancedCubeDeterminants/Sylow.md)
+- [One determinant from lists of candidate subspaces](BalancedCubeDeterminants/Implicit.md)
+- [A common degeneration and a determinant test on balanced cubes](BalancedCubeDeterminants/Networks.md)
+- [A determinant test from compressed alternating forms in characteristic two](BalancedCubeDeterminants/Alternating.md)
+- [One-cube phases with hidden alternating blocks](BalancedCubeDeterminants/Monomial.md)
+<!-- proof-BalancedCubeDeterminants:end -->
