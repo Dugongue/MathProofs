@@ -19721,3 +19721,10 @@ Over every fixed finite field the entire determinant problem persists on concise
 
 [The perfect group construction](PerfectExtensions/README.md) retains the arithmetic tests while killing integral first homology, all solvable geometric monodromy and all connected geometric étale covers up to any prescribed finite degree greater than one. The geometric fundamental group remains infinite.
 <!-- perfectextensions-proof:end -->
+
+
+<!-- universaltwistimages-proof:start -->
+### Universal rational images in a single geometric family
+
+[Quadratic twists](UniversalTwistImages/README.md) of a fixed geometric diagram realize all nested computably enumerable rational images on one cubic. [The generic fibre](UniversalTwistImages/Sections.md) can have index one and no rational point even when every rational parameter lifts.
+<!-- universaltwistimages-proof:end -->
