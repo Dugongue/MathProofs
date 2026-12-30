@@ -20820,3 +20820,14 @@ For an $n$ by $n$ matrix of linear forms on $\mathbf P^{n-1}$, smoothness is imp
 
 For polynomially bounded witness counts, uniform PV proofs of all cardinality thresholds give polynomial-time inverse translations from one supplied witness. The proofs extend to cancellation, integer points on affine planes, and connected components of minimal stable-map loci. [Three-slice affine families](WitnessTransport/Gap.md) realize the same witness counts with exactly determined ordinary and border ranks at every parameter and a constant relative gap for minimization.
 <!-- witness-transport:end -->
+
+
+<!-- arithmetic-rank-local-dimension:start -->
+### Arithmetic rank spectra and local dimension
+
+- [Tensor pencils](ArithmeticRankAndLocalDimension/Pencil38.md) encode arbitrary computably enumerable upward-closed bounded-degree field spectra in a one-entry variation, with exact local and specialization ranks.
+- [Sections](ArithmeticRankAndLocalDimension/Sections38.md) give an index-one family with an explicit criterion over all number fields. [Sparse matroids](ArithmeticRankAndLocalDimension/Fields38.md) transfer section spectra and height obstructions to rank-three representations.
+- [Grothendieck matrices](ArithmeticRankAndLocalDimension/Groth38.md) give a local dimension obstruction for near-optimal ratios, stable under small sign-norm errors.
+
+Informal mathematical arguments using the cited preprint results of Li and Singh as inputs.
+<!-- arithmetic-rank-local-dimension:end -->
