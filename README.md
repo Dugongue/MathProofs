@@ -20226,3 +20226,10 @@ Over every fixed finite field the entire determinant problem persists on concise
 <!-- proof-PrescribedArtinTorsion:start -->
 [Every motivic order from locally isomorphic number fields](PrescribedArtinTorsion/Proof.md) realizes each finite order by a square-zero difference of two connected étale schemes in the stack ring and completion, and by locally isomorphic smooth rational varieties in the ordinary ring.
 <!-- proof-PrescribedArtinTorsion:end -->
+
+
+<!-- chainfano-proof:start -->
+### Conics through two points and terminal trees on cubics
+
+[Proof](ChainFano/README.md) identifies the full degree-two fibre for distinct nonjoined points with the lines through the residual third point. On the universal example the fibre always has a rational point, while rational solubility of its nodal boundary is conditionally c.e.-complete. Includes terminality for arbitrary trees under a uniform rank bound.
+<!-- chainfano-proof:end -->
