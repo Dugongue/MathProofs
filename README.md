@@ -20202,3 +20202,10 @@ Over every fixed finite field the entire determinant problem persists on concise
 <!-- proof-LocalFieldsMotivicTorsion:start -->
 [Locally isomorphic number fields with motivic torsion](LocalFieldsMotivicTorsion/Proof.md) gives degree-280 fields with exact order-two difference in the stack ring and dimension completion, and smooth rational varieties with such a difference already in the ordinary Grothendieck ring.
 <!-- proof-LocalFieldsMotivicTorsion:end -->
+
+
+<!-- junctionfano-proof:start -->
+### Terminal Fano junctions with undecidable rational solubility
+
+[Proof](JunctionFano/README.md) gives arbitrarily high discrepancies along the singular loci of two-line junctions on a fixed rational cubic. Under the integer-definition hypothesis, deciding rational solubility remains complete among computably enumerable problems for designated pairs soluble at every completion. All their real junctions are singular.
+<!-- junctionfano-proof:end -->
