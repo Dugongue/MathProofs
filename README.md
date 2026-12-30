@@ -19854,3 +19854,10 @@ Over every fixed finite field the entire determinant problem persists on concise
 
 [Proof](CyclicPowers/README.md) recovers cyclic factors from canonical divisors on singular strata. Resolutions give algebraically independent differences modulo the affine line, all killed by one finite extension, every completion and the integral Chow motivic measure.
 <!-- cyclicpowers-proof:end -->
+
+
+<!-- kapranovseries-proof:start -->
+### Differential independence of Kapranov series with identical local and Chow comparisons
+
+[Proof](KapranovSeries/README.md) recovers symmetric factors from canonical models. All positive symmetric-power coefficients for the constructed varieties are jointly algebraically independent modulo the affine line. The resulting series are differentially algebraically independent over their joint coefficient field with the series variable adjoined.
+<!-- kapranovseries-proof:end -->
