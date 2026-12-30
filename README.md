@@ -20608,3 +20608,8 @@ Over every fixed finite field the entire determinant problem persists on concise
 <!-- orbital-gluing:start -->
 [Measuring the obstruction to gluing orbital maps](OrbitalGluing/README.md) — AI-assisted informal cohomology bound, rigid reductions and a parity obstruction for supplied nilpotent groups.
 <!-- orbital-gluing:end -->
+
+
+<!-- prime-shift-cohomology:start -->
+[Lifting diagram shifts by multiplicative orders](PrimeShiftCohomology/README.md) — AI-assisted informal proof that separate cohomology dimension bounds suffice for lifting prime-power diagram translations.
+<!-- prime-shift-cohomology:end -->
