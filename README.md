@@ -20691,3 +20691,14 @@ Over every fixed finite field the entire determinant problem persists on concise
 <!-- isomorphism-thresholds:start -->
 [Binary thresholds for isomorphisms and tuple orbits](IsomorphismThresholds/README.md) — AI-assisted informal proofs that both binary threshold problems are GI-equivalent under polynomial-time many-one reductions. Includes a monotone comparison for products of row counts.
 <!-- isomorphism-thresholds:end -->
+
+
+<!-- arithmetic-schedules:start -->
+### Arithmetic of exact Shannon schedules
+
+- [Algebraic forms](ArithmeticSchedules/Substitution32.md) gives exact realization for arbitrary real algebraic linear inequalities, including strict tests and hidden counts.
+- [Single-use multiplication](ArithmeticSchedules/Simul32.md) and [hidden marks](ArithmeticSchedules/HiddenMarks.md) realize polynomially bounded existential arithmetic on a single-use section or an algebraic boundary band.
+- [Semilinearity](ArithmeticSchedules/Semilinearity.md) proves completeness at the second existential level of the arithmetical hierarchy. [Integral lifts](ArithmeticSchedules/Period32.md) recover eventual periods under valuation bounds and on prescribed exposed rays.
+
+These are informal proofs. The unrestricted exact-schedule classification remains open.
+<!-- arithmetic-schedules:end -->
