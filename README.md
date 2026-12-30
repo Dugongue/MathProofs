@@ -19847,3 +19847,10 @@ Over every fixed finite field the entire determinant problem persists on concise
 
 [Proof](PicardOneCompanions/README.md) realizes independent projective schemes as linear sections capturing all bounded-degree points on locally isomorphic simply connected varieties with isomorphic integral Chow motives and constant Brauer groups.
 <!-- picardonecompanions-proof:end -->
+
+
+<!-- cyclicpowers-proof:start -->
+### Infinitely many independent cyclic powers from a single pair of local companions
+
+[Proof](CyclicPowers/README.md) recovers cyclic factors from canonical divisors on singular strata. Resolutions give algebraically independent differences modulo the affine line, all killed by one finite extension, every completion and the integral Chow motivic measure.
+<!-- cyclicpowers-proof:end -->
