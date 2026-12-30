@@ -19966,3 +19966,10 @@ Over every fixed finite field the entire determinant problem persists on concise
 
 [Proof](TorsionSurfaceOperations/README.md) treats K3, Enriques, abelian and bielliptic surfaces via Hilbert schemes, finite covers and tangent projectors. It gives freeness modulo the affine line for all integral quasi-projective models in these birational classes.
 <!-- torsionsurfaceoperations-proof:end -->
+
+
+<!-- manincomparisonkernel-proof:start -->
+### Manin bilinear systems in every power of a common local and motivic kernel
+
+[Proof](ManinComparisonKernel/README.md) transfers Ganz's bilinear theorem using one fixed difference of extension schemes on a smooth rational cubic. Every local and integral Chow comparison admits the zero solution while global solvability retains the original integral problem. Component measures on the kernel give arbitrary simultaneous values at finitely many number fields.
+<!-- manincomparisonkernel-proof:end -->
