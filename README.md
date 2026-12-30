@@ -20656,3 +20656,10 @@ Over every fixed finite field the entire determinant problem persists on concise
 <!-- rigid-modular-obstruction:start -->
 [Rigid graphs with many indistinguishable root images](RigidModularObstruction/README.md) — AI-assisted informal proof of a simultaneous obstruction to pair refinement and modular multiplicity tests in every characteristic.
 <!-- rigid-modular-obstruction:end -->
+
+
+<!-- atlas-geometry-and-dynamics:start -->
+### Arithmetic quantum limits, component dynamics and magnetic flows
+
+[Written proofs](AtlasGeometryAndDynamics/README.md) classify quantum limits on compact products, generic centralizers on disconnected manifolds and the times of locally unbounded energy for two magnetic systems with Schwartz spatial slices. The examples leave the irreducible, connected higher-regularity and energy-bounded problems open. Two further notes extend Liu's work on positive scalar curvature and Li's theorem on Borel equidecomposition.
+<!-- atlas-geometry-and-dynamics:end -->
