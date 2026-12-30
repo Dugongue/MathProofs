@@ -19645,3 +19645,10 @@ Over the four-element field, the remaining determinant reduces to ordinary tenso
 
 [Joint fields](LinesAndFieldsOnCubics/JointFields.md) gives a common degree-$3^s$ field with full symmetric group for any $s$ smooth projective cubic hypersurfaces of dimension at least two. [Adelic descent](LinesAndFieldsOnCubics/Nine.md) gives a degree-nine result independent of the number of factors. These two constructions are unconditional.
 <!-- lines-fields-cubics:end -->
+
+
+<!-- quadraticconfinement-proof:start -->
+### Smooth complete intersections preserving bounded-degree maps in every genus
+
+[Quadratic confinement](QuadraticConfinement/README.md) preserves the classical stable-map stacks up to any fixed positive degree and all schemes of positive-dimensional linear spaces, including nonreduced tests. The ambient family is smooth at every real parameter. No height conjecture is required.
+<!-- quadraticconfinement-proof:end -->
