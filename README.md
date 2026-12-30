@@ -20022,3 +20022,10 @@ Over every fixed finite field the entire determinant problem persists on concise
 
 [Proof](StableCubicTrees/README.md) treats genus zero in at least nine variables. It covers every degree on a general smooth cubic and all domains with at most n minus three core leaves on any smooth cubic, by fixed-endpoint estimates and inversion of adjunction along smoothing parameters.
 <!-- stablecubictrees-proof:end -->
+
+
+<!-- centredcubicfibres-proof:start -->
+### Normal centred cubic fibres and the limits of flatness on plane ideals
+
+[Proof](CentredCubicFibres/README.md) gives normal geometrically integral fibres on the maximal ideal with sharp singular codimension and faithful flatness on products of aligned curvilinear ideals. [Counterexamples](CentredCubicFibres/IdealFailures.md) include a dominant nonflat map even for the image of a complete monomial ideal.
+<!-- centredcubicfibres-proof:end -->
