@@ -20392,3 +20392,10 @@ Over every fixed finite field the entire determinant problem persists on concise
 <!-- proof-TowerPeriodicity:start -->
 [One horizontal period across a profinite tower](TowerPeriodicity/Proof.md) proves simultaneous periodicity across all conductors for tight frames of bound below two and for tilings, under the respective visibility hypotheses.
 <!-- proof-TowerPeriodicity:end -->
+
+
+<!-- markedsquares-proof:start -->
+### Hilbert squares and signed freeness for all bielliptic surfaces
+
+[Proof](MarkedSquares/README.md) recovers the pointed Albanese and the marked elliptic fibre of order-two surfaces in the ordered birational comparison. Includes integral third-cohomology arguments for [type one](MarkedSquares/Fibre.md) and [type two](MarkedSquares/Translation.md).
+<!-- markedsquares-proof:end -->
