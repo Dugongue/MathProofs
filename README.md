@@ -20538,3 +20538,8 @@ Over every fixed finite field the entire determinant problem persists on concise
 <!-- isomorphism-on-overlaps:start -->
 [Isomorphism certificates on overlapping pieces](IsomorphismOnOverlaps/README.md) — AI-assisted informal proofs of restricted transport and prime exclusion criteria, a reduction to agreement of two star forests and a bounded-base reduction to rigid GI. General GI membership in UP and coUP remains open here.
 <!-- isomorphism-on-overlaps:end -->
+
+
+<!-- rigid-prefix-width:start -->
+[Exponential partial-map lists even with adaptive ordering](RigidPrefixWidth/README.md) — AI-assisted informal lower bounds for explicit searches on rigid graphs and negative prime translations under specified counting, fractional and algebraic tests. General unambiguous certificates remain open.
+<!-- rigid-prefix-width:end -->
