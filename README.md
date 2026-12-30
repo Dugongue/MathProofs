@@ -20623,3 +20623,8 @@ Over every fixed finite field the entire determinant problem persists on concise
 <!-- anchored-partitions:start -->
 [Graph transport through overlapping anchored partitions](AnchoredPartitions/README.md) — AI-assisted informal proof using directed residuals, simultaneous child partitions and a tuple orbit bound for automorphism groups.
 <!-- anchored-partitions:end -->
+
+
+<!-- weighted-orbital-flows:start -->
+[Rigid orbital flows with variable overlap dimensions](WeightedOrbitalFlows/README.md) — AI-assisted informal proof of a polynomial support bound and a checkable spanning criterion for rigid comparison.
+<!-- weighted-orbital-flows:end -->
