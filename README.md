@@ -19819,3 +19819,10 @@ Over every fixed finite field the entire determinant problem persists on concise
 
 [Proof](PicardOneConfinement/README.md) preserves bounded-degree arithmetic and bounded-degree stable maps of every genus. Under weak Bombieri–Lang two adjacent extension schemes can both have geometric Picard group of rank one and trivial geometric fundamental and Brauer groups. The decision application also uses the stated cubic and integer-definition inputs.
 <!-- picardoneconfinement-proof:end -->
+
+
+<!-- exactcompanions-proof:start -->
+### Prescribe exact point counts independently on integral Chow companions
+
+[Proof](ExactCompanions/README.md) removes the common multiplier for all number fields through a prescribed degree. The function-field version realizes independent finite residue-field lists and the forced lower-level infinities while retaining local isomorphisms and integral correspondences.
+<!-- exactcompanions-proof:end -->
