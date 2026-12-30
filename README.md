@@ -19659,3 +19659,10 @@ Over the four-element field, the remaining determinant reduces to ordinary tenso
 
 [The incidence theorem](IntegralExtensions/README.md) realizes ordered-field tests on one smooth rational cubic. Every level is normal, geometrically integral and étale simply connected with singularities of arbitrarily high codimension. The full étale Brauer–Manin set may be nonempty even though every resolution lacks real points. [The smooth first stage](IntegralExtensions/Boundary.md) combines this with quadratic confinement.
 <!-- integralextensions-proof:end -->
+
+
+<!-- smoothextensions-proof:start -->
+### Smooth schemes of linear extensions at every dimension
+
+[The smooth hierarchy theorem](SmoothExtensions/README.md) transfers arbitrary nested projective point tests to actual linear extensions on a single rational cubic. Every level can be smooth and geometrically integral with ample canonical class, index one and a nonempty étale Brauer–Manin set. No conjectural height bound enters. The decision application states its arithmetic inputs separately.
+<!-- smoothextensions-proof:end -->
