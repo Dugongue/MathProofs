@@ -20528,3 +20528,8 @@ Over every fixed finite field the entire determinant problem persists on concise
 <!-- square-automorphism-orders:start -->
 [When can a square automorphism order be verified uniquely?](SquareAutomorphismOrders/README.md) — AI-assisted informal proofs. A graph quotient bounded by prime exponents of the group index, unambiguous subgroup certificates, and a reduction to one possible odd exponent on highly connected prime graphs. The results cover specified classes. General SquareAut membership in UP remains open.
 <!-- square-automorphism-orders:end -->
+
+
+<!-- prime-shift-certificates:start -->
+[Excluding one prime-order translation](PrimeShiftCertificates/README.md) — AI-assisted informal proofs. A fixed-point-free reduction with known point stabilizers, restricted unambiguous exclusion certificates and an all-field polynomial calculus lower bound for explicit cyclic action equations. General GI membership in UP and coUP remains open here.
+<!-- prime-shift-certificates:end -->
