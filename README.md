@@ -20496,3 +20496,8 @@ Over every fixed finite field the entire determinant problem persists on concise
 <!-- proof-QuaternionicBound:start -->
 [A uniform bound of eight via a quaternionic fourfold](QuaternionicBound/Proof.md) bounds the least dimension for a non-Hermite endomorphism ring over every characteristic-zero field, proves equality over real closed fields and gives an obstruction for torsors.
 <!-- proof-QuaternionicBound:end -->
+
+
+<!-- proof-SharpEtaleDegree:start -->
+[The sharp degree for finite étale rigidity](SharpEtaleDegree/Proof.md) proves rigidity through degree 23 in the stack ring and dimension completion, with locally isomorphic degree-24 counterexamples over the rationals and a classification at the first differing subgroup.
+<!-- proof-SharpEtaleDegree:end -->
