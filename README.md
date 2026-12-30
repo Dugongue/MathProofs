@@ -20370,3 +20370,8 @@ Over every fixed finite field the entire determinant problem persists on concise
 
 [Proof](OddRotation/README.md) realizes any finite list of projective schemes on one orbit of a smooth quartic with connected rotation group. Gives an exact index formula and distinguishes index one from the existence of a rational point.
 <!-- oddrotation-proof:end -->
+
+
+<!-- proof-UnstableIntegralMotives:start -->
+[Integral noncommutative motives without stabilization](UnstableIntegralMotives/Proof.md) proves that an abelian product isomorphism with a common power yields an actual isomorphism of integral additive noncommutative motives in characteristic zero, with a partial extension in positive characteristic.
+<!-- proof-UnstableIntegralMotives:end -->
