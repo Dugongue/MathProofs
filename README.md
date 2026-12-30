@@ -19973,3 +19973,10 @@ Over every fixed finite field the entire determinant problem persists on concise
 
 [Proof](ManinComparisonKernel/README.md) transfers Ganz's bilinear theorem using one fixed difference of extension schemes on a smooth rational cubic. Every local and integral Chow comparison admits the zero solution while global solvability retains the original integral problem. Component measures on the kernel give arbitrary simultaneous values at finitely many number fields.
 <!-- manincomparisonkernel-proof:end -->
+
+
+<!-- cubicpathjets-proof:start -->
+### Two-parameter cubic jets at the square threshold and exact discrepancies
+
+[Path proof](CubicPathJets/README.md) addresses the cubic two-parameter case of Mustaţă's Question 5.10 at nine variables by a chain of polar constraints. [Sharp counts](CubicPathJets/SharpJetCounts.md) gives the exact singular-locus codimension for every local test algebra of embedding dimension at most two, flat equation maps and the minimal log discrepancies of ordinary jets.
+<!-- cubicpathjets-proof:end -->
