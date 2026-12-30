@@ -20306,3 +20306,10 @@ Over every fixed finite field the entire determinant problem persists on concise
 
 [Proof](FixedEndpoint/README.md) proves the full expected jet dimension at any prescribed nonzero endpoint in degree at least two for smooth cubics in at least thirteen variables. Includes a tree bound counting degree-one components alone.
 <!-- fixedendpoint-proof:end -->
+
+
+<!-- signedtorsionoperations-proof:start -->
+### Signed symmetric operations on surfaces of Kodaira dimension zero
+
+[Proof](SignedTorsionOperations/README.md) treats K3, Enriques and abelian terms. Further arguments use [canonical characters](SignedTorsionOperations/BiellipticSums.md), [marked elliptic fibres](SignedTorsionOperations/OrderTwo.md) and [CM determinants](SignedTorsionOperations/LastCM.md) for bielliptic sums. Includes an example where the marked product alone loses information.
+<!-- signedtorsionoperations-proof:end -->
