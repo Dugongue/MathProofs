@@ -20437,3 +20437,10 @@ Over every fixed finite field the entire determinant problem persists on concise
 
 [Proof](AbelianTails/README.md) shows that all symmetric powers from order two onwards jointly generate freely for nonzero homogeneous signed sums of complex abelian varieties of dimension at least three. Includes square-zero differences of abelian fourfolds.
 <!-- abeliantails-proof:end -->
+
+
+<!-- fourteentrees-proof:start -->
+### Terminality for every stable tree on smooth cubics in fourteen variables
+
+[Proof](FourteenTrees/README.md) handles an odd number of outgoing lines by keeping the omitted diagonal multiplier under a rank-preserving rescaling. This lowers the sufficient bound to fourteen variables in every degree.
+<!-- fourteentrees-proof:end -->
