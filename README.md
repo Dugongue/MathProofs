@@ -20292,3 +20292,10 @@ Over every fixed finite field the entire determinant problem persists on concise
 <!-- proof-IntegralSolvableEquivalence:start -->
 [Integral and solvable equivalence of stabilizers](IntegralSolvableEquivalence/Proof.md) answers Prasad’s Question 1 and Sutherland’s Questions 3.6 and 4.1, including core-free nonisomorphic stabilizers with both equivalences.
 <!-- proof-IntegralSolvableEquivalence:end -->
+
+
+<!-- twoendpoints-proof:start -->
+### Interpolation at several points on a smooth cubic
+
+[Proof](TwoEndpoints/README.md) gives terminal evaluation fibres on smooth domains for m prescribed values, including repetitions, in degree at least 2m−1 with tangent rank at least six and n at least 254+52m. Includes an open of nodal two-point maps and the obstruction on the full compactification.
+<!-- twoendpoints-proof:end -->
