@@ -20707,3 +20707,8 @@ These are informal proofs. The unrestricted exact-schedule classification remain
 <!-- parallel-unique-queries:start -->
 [Recovering all witnesses by parallel unambiguous queries](ParallelUniqueQueries/README.md) — AI-assisted informal proofs of a square-root batch bound with polynomial advice for adaptive GI transcripts and polynomially bounded witness lists. Includes a matching oracle lower bound for arbitrary witness tables.
 <!-- parallel-unique-queries:end -->
+
+
+<!-- unambiguous-group-chains:start -->
+[Unambiguous games on automorphism subgroups](UnambiguousGroupChains/README.md) — AI-assisted informal proofs of a uniform game bounded by subgroup chain length, short signed records, and a conditional one-proof criterion using translation rank over arbitrary fields.
+<!-- unambiguous-group-chains:end -->
