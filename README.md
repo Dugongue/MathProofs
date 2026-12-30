@@ -20686,3 +20686,8 @@ Over every fixed finite field the entire determinant problem persists on concise
 - [Integer balance filters](ExactScheduleRealization/BalanceFilters.md) and [inner realization](ExactScheduleRealization/ShahExactAlgebra31.md) give exact agreement on prescribed sectors and eventual agreement on every ray of any enumerable two-channel monoid.
 - [Localization](ExactScheduleRealization/ShahExactPhase31.md) classifies schedule monoids after inverting one fixed integer. These are informal proofs. The unrestricted one-shot classification remains open.
 <!-- exact-schedule-realization:end -->
+
+
+<!-- isomorphism-thresholds:start -->
+[Binary thresholds for isomorphisms and tuple orbits](IsomorphismThresholds/README.md) — AI-assisted informal proofs that both binary threshold problems are GI-equivalent under polynomial-time many-one reductions. Includes a monotone comparison for products of row counts.
+<!-- isomorphism-thresholds:end -->
