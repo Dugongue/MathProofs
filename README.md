@@ -20717,3 +20717,14 @@ These are informal proofs. The unrestricted exact-schedule classification remain
 <!-- graph-activated-spans:start -->
 [Graph isomorphism tests for spans and ranks](GraphActivatedSpans/README.md) — AI-assisted informal proofs of closure under monotone span programs, rank thresholds and a further comparison at equality. Includes an exact rank criterion for unambiguous verification.
 <!-- graph-activated-spans:end -->
+
+
+<!-- exact-schedule-criteria:start -->
+### Exact schedule criteria and constructions
+
+- [Packing criterion](ExactScheduleCriteria/Packing.md) removes the capacity promise on the presenting families. [Index complexity](ExactScheduleCriteria/Indices.md) gives completeness at the third existential level for enumerable descriptions and the second for primitive recursive ones.
+- [Continued fractions](ExactScheduleCriteria/Cones33.md) and [expanding substitutions](ExactScheduleCriteria/Morphism.md) realize transcendental sectors including the Thue–Morse digits 1 and 2.
+- [Matrix inequalities](ExactScheduleCriteria/Arithmetic33.md) realizes rational positive semidefinite tests and arithmetic choices on Pell boundaries. [Three-channel boundary containment](ExactScheduleCriteria/Integral33.md) recovers eventual periods under a bound on the number of bases per supporting line.
+
+These are informal proofs. The equivalent packing test still quantifies over all schedules.
+<!-- exact-schedule-criteria:end -->
