@@ -19938,3 +19938,10 @@ Over every fixed finite field the entire determinant problem persists on concise
 
 [Proof](CycleIndexForests/README.md) proves freeness in dimension at least three for smooth projective models of nonnegative Kodaira dimension. Differential algebraic independence of a finite family of symmetric series is equivalent to additive independence of their inputs modulo integers.
 <!-- cycleindexforests-proof:end -->
+
+
+<!-- proof-FieldModuleSelection:start -->
+### Selecting fields for determinant-constrained tensor isomorphism
+
+[Research guide and proofs](FieldModuleSelection/SelectionGuide.md). Over the four-element field, the notes construct field modules from minors and linear constraints on comparisons. They recover a determinant on balanced cubes whose ordinary pair adjoints are scalar and whose two-index equivariant outputs coincide. Further results handle hidden partitions of arbitrary depth and joint determinant cancellation on matrix factors. The unrestricted reduction remains open.
+<!-- proof-FieldModuleSelection:end -->
