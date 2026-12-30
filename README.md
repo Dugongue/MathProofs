@@ -20902,3 +20902,15 @@ Informal proofs. The arithmetic and analytic notes specify their preprint inputs
 
 [Seven informal proofs](ParityAndSymmetryBounds/README.md) cover a lattice counting algorithm controlled by normalized maximal minors, parity completeness with one exceptional simplex weight, polynomial-time Sylow tests near the maximum and on small invariant classes, and unique certificates under an explicit connectivity promise. The logic results give interpolation for a pair of NP-complete classes and exponential lower bounds for restricted SAT-oracle circuits on linear projections. AI-assisted. The three unrestricted questions remain open.
 <!-- parity-and-symmetry-bounds:end -->
+
+
+<!-- components-and-arithmetic:start -->
+### Components, local rings and arithmetic of optimal decompositions
+
+- [Local rings and Hilbert series](ComponentsAndArithmetic/Collisions43.md) describe collisions in shortest tensor lists. [Components and connectedness](ComponentsAndArithmetic/Components43.md) classifies their birational types for the stated slice families under every termwise slot symmetry.
+- [Galois actions on shortest Waring decompositions](ComponentsAndArithmetic/Geometry43.md) realizes arbitrary stable birational types on components of varieties of sums of powers and characterizes finite étale summand types.
+- [Shortest unital multiplication algorithms](ComponentsAndArithmetic/Algebra43.md) realize arbitrary affine singularities up to smooth factors simultaneously in the unrestricted and symmetric schemes.
+- [One Diophantine definition of constants](ComponentsAndArithmetic/Tower43.md) covers Campana-special varieties with bounded constant degree and specified towers. [One-coefficient rank tests](ComponentsAndArithmetic/Constants43.md) detect algebraicity in this setting even though all completions give the lower rank.
+
+Informal proofs. Arithmetic applications specify their dependencies on preprints of Jaswal and Ryan and of Li.
+<!-- components-and-arithmetic:end -->
