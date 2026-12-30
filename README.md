@@ -20831,3 +20831,15 @@ For polynomially bounded witness counts, uniform PV proofs of all cardinality th
 
 Informal mathematical arguments using the cited preprint results of Li and Singh as inputs.
 <!-- arithmetic-rank-local-dimension:end -->
+
+
+<!-- exact-rank-field-tests:start -->
+### Exact rank and field tests
+
+- [Local algebras and cubics](ExactRankAndFieldTests/Algebra39.md) transfer arbitrary tensor rank to unital multiplication with an exact additive offset and polynomial feasibility to two consecutive cubic ranks.
+- [Regular surfaces](ExactRankAndFieldTests/Matroid39.md) realize enumerable sets by fixed sparse matroids and tensors. [Directed unions](ExactRankAndFieldTests/Tower39.md) give a classification by enumerable families of finite subsets, with no size bound.
+- [Primitive multisections](ExactRankAndFieldTests/Arithmetic39.md) prescribe independent bounded-degree tests with index one and local points.
+- [Grothendieck matrices](ExactRankAndFieldTests/Analytic39.md) give odd moment rigidity and local trace bounds under a bounded variation assumption.
+
+Informal proofs. The field and multisection applications use results of Li, and the analytic argument uses results of Singh. The exact multiplication identity is independent of those preprints.
+<!-- exact-rank-field-tests:end -->
