@@ -20086,3 +20086,10 @@ Over every fixed finite field the entire determinant problem persists on concise
 
 [Proof](ConnectedBilinearSystems/README.md) recovers disjoint centres from unmarked blowups. Using two operations on those centres, bilinear undecidability persists with smooth projective rational unknowns, automatic global birational equivalence and local isomorphism in the restricted family.
 <!-- connectedbilinearsystems-proof:end -->
+
+
+<!-- signedsurfaceoperations-proof:start -->
+### Recovering ordered covers to prevent cancellation in signed surface sums
+
+[Proof](SignedSurfaceOperations/README.md) establishes freeness for every signed sum of base classes of dimension at most two containing a nonzero general-type surface term. Unique product refinement of canonical models distinguishes the remaining labels.
+<!-- signedsurfaceoperations-proof:end -->
