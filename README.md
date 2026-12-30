@@ -20805,3 +20805,11 @@ For odd $n$, generically invertible square $\mathrm{SL}_n^3$-equivariant linear 
 
 Cook’s PV witnessing theorem gives polynomial-time translations between the accepting witnesses of two provably equivalent verifiers. For unambiguous verifiers a single involution exchanges the witnesses and supplies every requested bit. The proofs also characterize equivalences written with unique existence, give nonadaptive reductions between witness-bit languages, and show that universal extraction from the instance and index alone is equivalent to $\mathsf P=\mathsf{UP}$ under semantic unambiguity.
 <!-- pv-witness-bits:end -->
+
+
+<!-- determinantal-lines-and-pencil-compression:start -->
+### Lines through points of a general linear determinant
+
+[Singular pencil criterion and geometric proof](DeterminantalLines/SingularPencilCompression.lean).
+For an $n$ by $n$ matrix of linear forms on $\mathbf P^{n-1}$, smoothness is impossible for $n\ge5$, and a general member for $2\le n\le4$ contains no lines. On the smooth locus of a general member, a finite number of lines through a point is at most $\lfloor(n-2)/2\rfloor$. The proof gives the dimension of the loci with each possible finite count. The singular-pencil equivalence over infinite fields is formalized in Lean. The geometric arguments are given in prose.
+<!-- determinantal-lines-and-pencil-compression:end -->
