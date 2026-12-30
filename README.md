@@ -20166,3 +20166,10 @@ Over every fixed finite field the entire determinant problem persists on concise
 
 [Proof](HighRankUniversalCubic/README.md) realizes arbitrary projective incidence with arbitrarily high minimum tangent rank and terminal genus-zero stable-map stacks in every degree. Under the integer-definition hypothesis the same cubic supports universal rational distances and exact arithmetic images on extension schemes.
 <!-- highrankuniversalcubic-proof:end -->
+
+
+<!-- taggedisomorphismsystems-proof:start -->
+### One fixed existential isomorphism comparison for every computably enumerable set
+
+[Proof](TaggedIsomorphismSystems/README.md) combines the two-parameter theorem of Ganz with tagged blowup centres in fixed dimension. One unmarked isomorphism under existential quantification realizes the universal relation with automatic local comparisons. A second version uses only ordinary products and unions on disconnected schemes.
+<!-- taggedisomorphismsystems-proof:end -->
