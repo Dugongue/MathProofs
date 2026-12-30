@@ -19714,3 +19714,10 @@ Over every fixed finite field the entire determinant problem persists on concise
 
 [The jet theorem](TerminalQuartics/README.md) gives a fixed family of terminal Fano quartics with undecidable rational point existence under the cited integer definition. Every ordinary jet scheme is terminal. On the smooth locus and on resolutions, [unordered configurations](TerminalQuartics/EvenFields.md) admit rational points exactly in even degrees, with weak approximation and the Hilbert property in those degrees.
 <!-- terminalquartics-proof:end -->
+
+
+<!-- perfectextensions-proof:start -->
+### Vanishing first homology for smooth extension schemes
+
+[The perfect group construction](PerfectExtensions/README.md) retains the arithmetic tests while killing integral first homology, all solvable geometric monodromy and all connected geometric étale covers up to any prescribed finite degree greater than one. The geometric fundamental group remains infinite.
+<!-- perfectextensions-proof:end -->
