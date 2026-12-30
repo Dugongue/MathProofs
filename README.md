@@ -20261,3 +20261,10 @@ Over every fixed finite field the entire determinant problem persists on concise
 
 [Proof](QuarticLevel/README.md) realizes prescribed projective point tests by intersecting a fixed smooth quartic with its transform under an involution. The fixed subspace alone gives the same points over ordered fields. Both sections are terminal Fano with smooth points at all finite places.
 <!-- quarticlevel-proof:end -->
+
+
+<!-- rotation-proof:start -->
+### Rational contact along powers of one rotation
+
+[Proof](Rotation/README.md) conditionally prescribes any computably enumerable return set using a fixed smooth affine cubic and one rotating ellipsoid. Real contacts have positive definite transverse equations. Projective intersections survive étale Brauer–Manin descent although smooth proper models have no real points.
+<!-- rotation-proof:end -->
