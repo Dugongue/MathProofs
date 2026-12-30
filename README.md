@@ -20486,3 +20486,8 @@ Over every fixed finite field the entire determinant problem persists on concise
 
 [Proof](IntegralLambda/README.md) gives a finite membership test with integral witnesses, decidable inclusion and equality, and finite presentations for finitely generated subrings of a free normalized pre-lambda ring, including dependent lists.
 <!-- integrallambda-proof:end -->
+
+
+<!-- proof-RecurrentDoubleTilings:start -->
+[Uniformly recurrent double tilings on the line](RecurrentDoubleTilings/Proof.md) proves periodicity for uniformly recurrent double tilings with separated distinct sites, allowing unbounded tiles and coincident pairs.
+<!-- proof-RecurrentDoubleTilings:end -->
