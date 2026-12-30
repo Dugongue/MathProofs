@@ -20749,3 +20749,8 @@ These are informal proofs. The unrestricted classification remains open.
 <!-- orbit-advice-ambiguity:start -->
 [Linear ambiguity for disjoint regular orbits with advice](OrbitAdviceAmbiguity/README.md) — AI-assisted informal proof of matching linear upper and lower bounds for the worst-case number of accepting strings in an oracle model, including nonuniform circuits.
 <!-- orbit-advice-ambiguity:end -->
+
+
+<!-- translation-rank-obstruction:start -->
+[Exponential translation rank for certificates excluding a swap](TranslationRankObstruction/README.md) — AI-assisted informal lower bounds on rigid graph pairs for discrepancy identities, real squares and restricted semantic derivations over arbitrary fields.
+<!-- translation-rank-obstruction:end -->
