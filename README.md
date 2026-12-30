@@ -20399,3 +20399,10 @@ Over every fixed finite field the entire determinant problem persists on concise
 
 [Proof](MarkedSquares/README.md) recovers the pointed Albanese and the marked elliptic fibre of order-two surfaces in the ordered birational comparison. Includes integral third-cohomology arguments for [type one](MarkedSquares/Fibre.md) and [type two](MarkedSquares/Translation.md).
 <!-- markedsquares-proof:end -->
+
+
+<!-- surfacecriterion-proof:start -->
+### An exact symmetric-power criterion for virtual surfaces
+
+[Proof](SurfaceCriterion/README.md) characterizes freeness, algebraic independence, differential transcendence and irrationality of the symmetric series of signed complex surface classes by surviving non-uniruled birational coefficients. The criterion works in the full Grothendieck ring and the indicated quotients.
+<!-- surfacecriterion-proof:end -->
