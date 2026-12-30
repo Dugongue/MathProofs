@@ -20813,3 +20813,10 @@ Cook’s PV witnessing theorem gives polynomial-time translations between the ac
 [Singular pencil criterion and geometric proof](DeterminantalLines/SingularPencilCompression.lean).
 For an $n$ by $n$ matrix of linear forms on $\mathbf P^{n-1}$, smoothness is impossible for $n\ge5$, and a general member for $2\le n\le4$ contains no lines. On the smooth locus of a general member, a finite number of lines through a point is at most $\lfloor(n-2)/2\rfloor$. The proof gives the dimension of the loci with each possible finite count. The singular-pencil equivalence over infinite fields is formalized in Lean. The geometric arguments are given in prose.
 <!-- determinantal-lines-and-pencil-compression:end -->
+
+
+<!-- witness-transport:start -->
+### [Witness matching, integer points and geometric transport](WitnessTransport/README.md)
+
+For polynomially bounded witness counts, uniform PV proofs of all cardinality thresholds give polynomial-time inverse translations from one supplied witness. The proofs extend to cancellation, integer points on affine planes, and connected components of minimal stable-map loci. [Three-slice affine families](WitnessTransport/Gap.md) realize the same witness counts with exactly determined ordinary and border ranks at every parameter and a constant relative gap for minimization.
+<!-- witness-transport:end -->
