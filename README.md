@@ -20878,3 +20878,15 @@ Informal proofs. The curve constructions and analytic estimates specify their in
 
 [Results and proofs](ParitySymmetryAndInterpolation/README.md) include parity completeness for integral axis simplices, a graph isomorphism characterization of Sylow thresholds on biregular line graphs, and a sharp bound on integer sections that excludes the proposed plane construction for the complete graph on five vertices. The interpolation and circuit results include a joint class equivalence and four oracle models. AI-assisted informal proofs. The unrestricted complexity questions remain open.
 <!-- parity-symmetry-and-interpolation:end -->
+
+
+<!-- shortest-lists-smooth-points:start -->
+### Shortest tensor lists and the arithmetic of their smooth points
+
+- [Normal form](ShortestListsAndSmoothPoints/Frames42.md) gives equations for every lower-bound list of a symmetric slice tensor, including unrestricted decompositions. It characterizes smooth-point existence for every termwise slot symmetry.
+- [Smooth optimal lists](ShortestListsAndSmoothPoints/Smooth42.md) can have an undecidable existence problem over a fixed elliptic function field even with the rank and an optimum given. The version over the rationals assumes a further Diophantine input.
+- [Uniform Diophantine constants](ShortestListsAndSmoothPoints/Arithmetic42.md) treats towers of unbounded height and dimension. [Prescribed primitive degrees](ShortestListsAndSmoothPoints/Geometry42.md) treats all composita of quadratic covers with the same branch pair and gives applications to optimal lists.
+- [Signed polynomial bounds](ShortestListsAndSmoothPoints/AnalyticStrong42.md) give a common polynomial with arbitrarily small dimension-dependent corrections for near-extremal real Grothendieck matrices.
+
+Informal proofs. The arithmetic and analytic notes specify their preprint inputs from Jaswal and Ryan, Li, and Singh.
+<!-- shortest-lists-smooth-points:end -->
