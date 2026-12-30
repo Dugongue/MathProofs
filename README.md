@@ -19777,3 +19777,10 @@ Over every fixed finite field the entire determinant problem persists on concise
 
 [The all-place construction](AllPlaceSections/README.md) removes the horizontal degree bound. Every closed point on the line lifts over its residue field. The generic fibre can lack a rational point despite having points over all nontrivial completions and henselizations. The undecidability application states its separate arithmetic input.
 <!-- allplacesections-proof:end -->
+
+
+<!-- constantbrauerextensions-proof:start -->
+### Simply connected extension schemes with constant Brauer group
+
+[The fifth-order quotient](ConstantBrauerExtensions/README.md) strengthens the conditional smooth hierarchy to geometric Brauer vanishing. [The section application](ConstantBrauerExtensions/GenericBrauer.md) gives a conditional example over the rational function field with points at every completion, index one, only constant Brauer classes after every extension, and no point over the original field. The uniform point hypothesis is explicit.
+<!-- constantbrauerextensions-proof:end -->
