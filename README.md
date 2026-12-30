@@ -20766,3 +20766,15 @@ These are informal proofs. The unrestricted classification remains open.
 
 These informal proofs extend results from Cinna Davis's collection. Each note identifies its sources and scope.
 <!-- polynomial-uniformity-combinatorics:end -->
+
+
+<!-- jet-thresholds-applications:start -->
+### Jet thresholds, cactus rank, symmetric powers and entropy
+
+- [Iterated jets](JetThresholdsAndApplications/SharpJets.md) gives the sharp threshold for very general homogeneous complete intersections and all nondegenerate quadrics, addressing part of Mustaţă’s Question 5.10.
+- [Punctual Gorenstein schemes](JetThresholdsAndApplications/Geometry36.md) establishes a sharp leading dimension constant. [Cactus rank](JetThresholdsAndApplications/Cactus.md) gives asymptotic generic ranks and cactus dimensions for high powers of a polarization, and maximum ranks in dimension at least three.
+- [Symmetric powers](JetThresholdsAndApplications/Motives36.md) treats signed classes of free finite quotients of abelian varieties under the stated dimension hypotheses.
+- [Stationary entropy](JetThresholdsAndApplications/Entropy36.md) characterizes the oracle degrees of minimizers for schedules with effective subexponential envelopes and computable minima below one.
+
+These proofs are informal. The sharp threshold for all higher-degree isolated hypersurface cones remains open here.
+<!-- jet-thresholds-applications:end -->
