@@ -20859,3 +20859,15 @@ Informal proofs. The arithmetic applications use Li’s preprints and the analyt
 <!-- isomorphism-with-few-witnesses:start -->
 [Isomorphism with few witnesses](IsomorphismWithFewWitnesses/README.md) gives equivalent conditions for $\mathsf P^{\mathrm{GI}}\subseteq\mathsf{FewP}\cap\mathsf{coFewP}$, including graph nonisomorphism in FewP and recognition of graphs with nilpotent full automorphism group in FewP. The general inclusion remains open. The notes give restricted graph algorithms, tensor comparison certificates bounded by the number of Frobenius-fixed components under stated hypotheses, and an advice bound using the earlier full-order argument. Informal proofs for review.
 <!-- isomorphism-with-few-witnesses:end -->
+
+
+<!-- waring-curve-arithmetic:start -->
+### Singularities of shortest Waring decompositions and arithmetic over curves
+
+- [Shortest Waring lists](WaringAndCurveArithmetic/Waring41.md) realize arbitrary affine singularities up to smooth factors in every degree at least three, including nonreduced schemes. A single varying coefficient combines these local models with an undecidable rank test.
+- [Constant-coefficient equations](WaringAndCurveArithmetic/Constants41.md) give existential undecidability for higher genus and a real rank-zero genus-one case. [Curves with one Jacobian](WaringAndCurveArithmetic/Fields41.md) realize arbitrary computably enumerable rank spectra.
+- [Covers with fixed branch pair](WaringAndCurveArithmetic/Geo41.md) encode arbitrary computably enumerable point tests by quadratic substitutions on the rational line.
+- [Angular escape](WaringAndCurveArithmetic/Groth41.md) gives a dimension-independent lower bound on weighted leakage for near-extremal real Grothendieck matrices with fixed local dimension along each sequence.
+
+Informal proofs. The curve constructions and analytic estimates specify their inputs from preprints of Li and Singh.
+<!-- waring-curve-arithmetic:end -->
