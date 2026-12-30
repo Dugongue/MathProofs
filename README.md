@@ -19875,3 +19875,10 @@ Over every fixed finite field the entire determinant problem persists on concise
 
 [Proof](PermutationQuotients/README.md) recovers transitive permutation actions and canonically polarized varieties from products of resolutions. For the local companions it gives algebraic independence modulo the affine line for all nontrivial indecomposable actions, including a separate result for the singular quotient classes.
 <!-- permutationquotients-proof:end -->
+
+
+<!-- cubicjetclusters-proof:start -->
+### Infinitely near points and two-parameter jets of nine-variable cubics
+
+[Proof](CubicJetClusters/README.md) treats all two-parameter local tests killed by the twenty-ninth power of the maximal ideal and excludes low orders and pure chains of multiplicity seven at arbitrary depth. The unrestricted case remains open here.
+<!-- cubicjetclusters-proof:end -->
