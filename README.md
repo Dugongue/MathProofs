@@ -20479,3 +20479,10 @@ Over every fixed finite field the entire determinant problem persists on concise
 
 [Proof](DegreeContact/README.md) gives decidability and polynomial bit length of positive witnesses through degree two. Under the integer-definition hypothesis, a single fixed smooth rational affine cubic already gives a computably enumerable complete nearest-point problem.
 <!-- degreecontact-proof:end -->
+
+
+<!-- integrallambda-proof:start -->
+### Integral membership and finite presentations under symmetric operations
+
+[Proof](IntegralLambda/README.md) gives a finite membership test with integral witnesses, decidable inclusion and equality, and finite presentations for finitely generated subrings of a free normalized pre-lambda ring, including dependent lists.
+<!-- integrallambda-proof:end -->
