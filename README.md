@@ -20140,3 +20140,10 @@ Over every fixed finite field the entire determinant problem persists on concise
 
 [Proof](UniformCubicDomains/README.md) gives terminal coefficient schemes for every smooth curve of positive genus g and every line bundle of degree at least 3g in at least 5256 variables. [Degree gap](UniformCubicDomains/DegreeGap.md) proves that over any collection with e greater than 2g, a uniform variable threshold exists exactly when g divided by the gap e minus 2g is bounded.
 <!-- uniformcubicdomains-proof:end -->
+
+
+<!-- cubicleafbound-proof:start -->
+### A sharp leaf bound and an additional stable-map degree on smooth cubics
+
+[Proof](CubicLeafBound/README.md) gives the sharp fixed-source bound of n minus two leaves and proves terminality on the stack through degree n minus one for every smooth cubic in at least nine variables by keeping a smoothing direction.
+<!-- cubicleafbound-proof:end -->
