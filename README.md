@@ -20744,3 +20744,8 @@ These are informal proofs. The equivalent packing test still quantifies over all
 
 These are informal proofs. The unrestricted classification remains open.
 <!-- schedule-arithmetic-sectors:end -->
+
+
+<!-- orbit-advice-ambiguity:start -->
+[Linear ambiguity for disjoint regular orbits with advice](OrbitAdviceAmbiguity/README.md) — AI-assisted informal proof of matching linear upper and lower bounds for the worst-case number of accepting strings in an oracle model, including nonuniform circuits.
+<!-- orbit-advice-ambiguity:end -->
