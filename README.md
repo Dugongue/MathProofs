@@ -20970,3 +20970,10 @@ Informal proofs. The main geometric and rank identities are independent of the a
 <!-- hidden-orbit-certificates:start -->
 [Hidden orbit certificates](HiddenOrbitCertificates/README.md) gives exact witness counts for minimal cycle partitions, positive certificates using transporter relations and rigid comparisons, and a normalizer theorem for recovering a graph group under explicit hypotheses. AI-assisted informal proofs for review. The general graph isomorphism question in UP remains open here.
 <!-- hidden-orbit-certificates:end -->
+
+
+<!-- isomorphism-orders-and-orbit-characters:start -->
+### [Isomorphism, stabilizer orders and orbit characters](IsomorphismOrdersAndOrbitCharacters/README.md)
+
+Mathematical proofs of unambiguous tensor decomposition, conditional amplification from coarse stabilizer estimates, graph order equivalences, total-path encodings and two-sided entropy bounds under a swap-order promise. Explicit tensors over every finite field have nonisomorphic stabilizers with identical permutation characters for both GL and SL.
+<!-- isomorphism-orders-and-orbit-characters:end -->
