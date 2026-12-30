@@ -19763,3 +19763,10 @@ Over every fixed finite field the entire determinant problem persists on concise
 
 [The integral comparison](IntegralChowCompanions/README.md) produces arbitrarily many smooth projective varieties on one rational cubic, isomorphic at every completion with isomorphic integral Chow motives, but with different finite rational point counts. The enumerable-image and section variants use the indicated integer definition.
 <!-- integralchowcompanions-proof:end -->
+
+
+<!-- jetdimensionlimits-proof:start -->
+### Limits of normalized generalized jet dimensions
+
+[The limit theorem](JetDimensionLimits/README.md) addresses both parts of Mustaţă's Question 5.2. Total-degree truncations attain the supremum asymptotically, even allowing arbitrary local test algebras of the same embedding dimension bound. Rectangular truncations can give a strictly smaller limit on a normal surface.
+<!-- jetdimensionlimits-proof:end -->
