@@ -20043,3 +20043,10 @@ Over every fixed finite field the entire determinant problem persists on concise
 
 [Proof](ActualBilinearIsomorphisms/README.md) translates Ganz's systems for every nonzero integral bilinear map into existential isomorphism constraints. Two fixed component types suffice, with unbounded multiplicities and automatic local and integral motivic agreement for all restricted assignments.
 <!-- actualbilinearisomorphisms-proof:end -->
+
+
+<!-- mrcsums-proof:start -->
+### Symmetric operations on effective sums and signed inputs
+
+[Proof](MRCSums/README.md) extends the rationality cutoff after the maximal rationally connected base measure to effective sums. In dimension at least three it proves freeness even for signed sums when the leading mixed tensor labels survive cancellation.
+<!-- mrcsums-proof:end -->
