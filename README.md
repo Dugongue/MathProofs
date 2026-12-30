@@ -19994,3 +19994,10 @@ Over every fixed finite field the entire determinant problem persists on concise
 
 [Proof](GeneralTypeOperations/README.md) recovers the cycle index of any permutation quotient of powers of a fixed general-type complex variety of dimension at least two from its stable birational class. This extends the free symmetric operations result to general-type surfaces with singular canonical models.
 <!-- generaltypeoperations-proof:end -->
+
+
+<!-- nonuniruledoperations-proof:start -->
+### Permutation cycle indices without pluricanonical nonvanishing
+
+[Proof](NonUniruledOperations/README.md) uses mixed tensors with bounded poles on the negative part of the canonical divisor. It recovers permutation cycle indices and proves freeness for non-uniruled complex varieties of dimension at least three, including the case of unknown Kodaira dimension.
+<!-- nonuniruledoperations-proof:end -->
