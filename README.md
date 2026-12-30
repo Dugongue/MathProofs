@@ -20702,3 +20702,8 @@ Over every fixed finite field the entire determinant problem persists on concise
 
 These are informal proofs. The unrestricted exact-schedule classification remains open.
 <!-- arithmetic-schedules:end -->
+
+
+<!-- parallel-unique-queries:start -->
+[Recovering all witnesses by parallel unambiguous queries](ParallelUniqueQueries/README.md) — AI-assisted informal proofs of a square-root batch bound with polynomial advice for adaptive GI transcripts and polynomially bounded witness lists. Includes a matching oracle lower bound for arbitrary witness tables.
+<!-- parallel-unique-queries:end -->
