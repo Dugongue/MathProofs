@@ -20938,3 +20938,10 @@ Informal proofs. The main geometric and rank identities are independent of the a
 <!-- one-vertex-kernels:start -->
 [One-vertex tests for nilpotent automorphism groups](OneVertexKernels/README.md) gives a fullness criterion for arbitrary nontrivial nilpotent subgroups using the normalizer, fusion modulo Frattini subgroups and point centralizers. For abelian groups the cyclic kernel list has at most as many entries as vertices. The proofs give UP recognition under explicit structural hypotheses. The unrestricted FewP inclusion remains open. Informal proofs for review.
 <!-- one-vertex-kernels:end -->
+
+
+<!-- lattice-parity-and-automatic-counts:start -->
+### Unambiguous lattice parity and functions of witness counts
+
+[Seven informal proofs](LatticeParityAndAutomaticCounts/README.md) give exact criteria for unambiguous lattice parity using floor division, first-order digit tests and linear advice with errors. They classify finite automata acting on multiple counts, extend the classification to matrix products of polynomial growth in the digit length, and relate weak average prediction to randomized worst-case verification. AI-assisted. The unrestricted membership question remains open.
+<!-- lattice-parity-and-automatic-counts:end -->
