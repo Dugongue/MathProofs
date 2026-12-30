@@ -20672,3 +20672,8 @@ Over every fixed finite field the entire determinant problem persists on concise
 - [Mapping-degree sequences](AttainmentDirectionsAndRealization/MappingTables30.md). Universality under a specified linear compatibility rule, using the aspherical universal-target theorem.
 - [Cyclotomic annihilators](AttainmentDirectionsAndRealization/GrothCyclotomic30.md). Integral permutation relations and reduced Artin–Tate subrings for finite Galois extensions in characteristic zero.
 <!-- attainment-directions-realization:end -->
+
+
+<!-- selector-sign-rank:start -->
+[Uniform isolation by sign rank and spectral variation](SelectorSignRank/README.md) — AI-assisted informal proofs of equivalent conditions for GI in UP and coUP using expander lists and sign changes on disjoint swaps. Includes a bound on singleton success for a fixed hash threshold. The required verifier remains open.
+<!-- selector-sign-rank:end -->
