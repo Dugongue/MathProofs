@@ -20843,3 +20843,14 @@ Informal mathematical arguments using the cited preprint results of Li and Singh
 
 Informal proofs. The field and multisection applications use results of Li, and the analytic argument uses results of Singh. The exact multiplication identity is independent of those preprints.
 <!-- exact-rank-field-tests:end -->
+
+
+<!-- curve-tests-optimal-lists:start -->
+### Curve fields, optimal decompositions and trace defects
+
+- [Genus-zero tests](CurveTestsAndOptimalLists/GenusZero40.md) give a fixed variety with a complete computably enumerable point problem on quadratic conic covers, with index one and points over all completions. The proof uses [projective varieties over conic products](CurveTestsAndOptimalLists/Geometry40.md) and [descent in towers of curves](CurveTestsAndOptimalLists/Fields40.md).
+- [Symmetric rank transfer](CurveTestsAndOptimalLists/Transfer40.md) treats arbitrary orders, local rings, retractions of list schemes and growth of optimal decomposition mass at constant rank.
+- [Signed trace defects](CurveTestsAndOptimalLists/Groth40.md) remove the bounded variation condition at fixed local dimension for near-extremal Grothendieck matrices.
+
+Informal proofs. The arithmetic applications use Li’s preprints and the analytic proof uses Singh’s preprint.
+<!-- curve-tests-optimal-lists:end -->
