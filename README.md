@@ -20287,3 +20287,8 @@ Over every fixed finite field the entire determinant problem persists on concise
 
 [Proof](UnitOrbit/README.md) gives unit spheres centred on one fixed circle. The distance is always one. Approximate rational minimizers have a uniform polynomial height bound, while the rational centres admitting exact rational minimizers can conditionally form any computably enumerable subset.
 <!-- unitorbit-proof:end -->
+
+
+<!-- proof-IntegralSolvableEquivalence:start -->
+[Integral and solvable equivalence of stabilizers](IntegralSolvableEquivalence/Proof.md) answers Prasad’s Question 1 and Sutherland’s Questions 3.6 and 4.1, including core-free nonisomorphic stabilizers with both equivalences.
+<!-- proof-IntegralSolvableEquivalence:end -->
