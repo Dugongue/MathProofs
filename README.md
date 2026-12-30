@@ -20965,3 +20965,8 @@ Informal proofs. The main geometric and rank identities are independent of the a
 <!-- two-step-returns-and-orbit-certificates:start -->
 [Two-step returns and orbit certificates](TwoStepReturnsAndOrbitCertificates/README.md) shows that a length-two return and a signed Poisson observation each have unique evaluation exactly when PP = UP. Point stabilizers and Sylow trees give unambiguous graph certificates under structural promises. AI-assisted informal proofs for review. Unrestricted GI in UP remains open here.
 <!-- two-step-returns-and-orbit-certificates:end -->
+
+
+<!-- hidden-orbit-certificates:start -->
+[Hidden orbit certificates](HiddenOrbitCertificates/README.md) gives exact witness counts for minimal cycle partitions, positive certificates using transporter relations and rigid comparisons, and a normalizer theorem for recovering a graph group under explicit hypotheses. AI-assisted informal proofs for review. The general graph isomorphism question in UP remains open here.
+<!-- hidden-orbit-certificates:end -->
