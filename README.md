@@ -20126,3 +20126,10 @@ Over every fixed finite field the entire determinant problem persists on concise
 
 [Proof](SignedEllipticOperations/README.md) treats signed surface sums with maximal Kodaira dimension one. Recovering the ordered Iitaka base separates the forests, and a determinant argument on consecutive powers handles cancellation for constant untwisted Jacobians.
 <!-- signedellipticoperations-proof:end -->
+
+
+<!-- proof-IntermediateTensorClasses:start -->
+### Intermediate tensor isomorphism problems with determinant conditions
+
+[Guide and proof notes](IntermediateTensorClasses/ClassGuide.md). Over the ternary field, the local multiplication comparisons are classified for every fixed socle dimension and last radical power, including all simultaneous three-sign predicates. The one-dimensional socle problem at degree four is equivalent to an orthogonal determinant with linked data. Further results classify affine comparison methods, introduce five-subspace families and treat ordered filtrations, moving summands and correlated permutation signs. The unrestricted special-linear reduction remains open.
+<!-- proof-IntermediateTensorClasses:end -->
