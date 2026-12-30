@@ -20233,3 +20233,10 @@ Over every fixed finite field the entire determinant problem persists on concise
 
 [Proof](ChainFano/README.md) identifies the full degree-two fibre for distinct nonjoined points with the lines through the residual third point. On the universal example the fibre always has a rational point, while rational solubility of its nodal boundary is conditionally c.e.-complete. Includes terminality for arbitrary trees under a uniform rank bound.
 <!-- chainfano-proof:end -->
+
+
+<!-- degreencubicmaps-proof:start -->
+### Terminal stable maps through degree n for smooth cubics in n variables
+
+[Proof](DegreeNCubicMaps/README.md) handles the last two leaf configurations in degree n by varying attachments and smoothing two selected paths. The result holds on stack charts for n at least nine in characteristic zero, with arbitrary markings.
+<!-- degreencubicmaps-proof:end -->
