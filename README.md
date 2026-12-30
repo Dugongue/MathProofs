@@ -20945,3 +20945,8 @@ Informal proofs. The main geometric and rank identities are independent of the a
 
 [Seven informal proofs](LatticeParityAndAutomaticCounts/README.md) give exact criteria for unambiguous lattice parity using floor division, first-order digit tests and linear advice with errors. They classify finite automata acting on multiple counts, extend the classification to matrix products of polynomial growth in the digit length, and relate weak average prediction to randomized worst-case verification. AI-assisted. The unrestricted membership question remains open.
 <!-- lattice-parity-and-automatic-counts:end -->
+
+
+<!-- nilpotent-certificates:start -->
+[Certificates for nilpotent graph automorphism groups](NilpotentCertificates/README.md) gives a direct polynomial test of fullness and UP recognition under bounds on local normal elementary abelian ranks and components of orbits linked by divisibility. It also gives a transfer criterion using normalizers and reduces unrestricted FewP recognition to one conjugacy test with the Fitting subgroup supplied. The unrestricted inclusion remains open. Informal proofs for review.
+<!-- nilpotent-certificates:end -->
