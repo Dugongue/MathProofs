@@ -19607,3 +19607,19 @@ The fixed finite field comparison separates TI-complete classical actions from t
 
 The [configuration theorem](CubicArithmetic/Configurations.md) proves Hilbert irreducibility with prescribed degrees on smooth cubics under a point criterion. [Approximation](CubicArithmetic/Approximation.md) treats neighborhoods of rational configurations on surfaces. Decision and Brauer–Manin consequences specify their external arithmetic hypotheses.
 <!-- cubic-arithmetic-configurations:end -->
+
+
+<!-- proof-SpecialUnitaryTensorDescent:start -->
+### Special-linear comparison on balanced unitary cubes and descent to the binary field
+
+Over the four-element field the ordinary reduction question is equivalent to one determinant test on a balanced cube promised to have a binary unitary presentation. A cyclic construction treats descent to subfields. Further notes separate determinant tests in field towers and prove ordinary reductions under projective frame or linked group hypotheses. The unrestricted reduction remains open.
+
+- [One determinant on a balanced cube with a binary presentation](SpecialUnitaryTensorDescent/OneCube.md)
+- [Special-linear tensor comparison and descent of a single array](SpecialUnitaryTensorDescent/CyclicDescent.md)
+- [Which larger fields inherit the four-element determinant problem?](SpecialUnitaryTensorDescent/SubfieldFactors.md)
+- [Balanced special unitary comparison over the four-element field](SpecialUnitaryTensorDescent/Balanced.md)
+- [A balanced embedding commuting with conjugation](SpecialUnitaryTensorDescent/BalancedConjugate.md)
+- [Reading one moving projective frame for all three tensor determinants](SpecialUnitaryTensorDescent/MovingFrame.md)
+- [Arbitrarily many linked unitary roles over the four-element field](SpecialUnitaryTensorDescent/LinkedUnitary.md)
+- [Separating field twists on linked linear and unitary roles](SpecialUnitaryTensorDescent/TwistSeparation.md)
+<!-- proof-SpecialUnitaryTensorDescent:end -->
