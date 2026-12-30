@@ -20663,3 +20663,12 @@ Over every fixed finite field the entire determinant problem persists on concise
 
 [Written proofs](AtlasGeometryAndDynamics/README.md) classify quantum limits on compact products, generic centralizers on disconnected manifolds and the times of locally unbounded energy for two magnetic systems with Schwartz spatial slices. The examples leave the irreducible, connected higher-regularity and energy-bounded problems open. Two further notes extend Liu's work on positive scalar curvature and Li's theorem on Borel equidecomposition.
 <!-- atlas-geometry-and-dynamics:end -->
+
+
+<!-- attainment-directions-realization:start -->
+### Attainment directions, mapping degrees and permutation relations
+
+- [Finite-channel directions](AttainmentDirectionsAndRealization/ShahCone30.md), [minimal universal families](AttainmentDirectionsAndRealization/UniversalChannels.md) and [exact periods](AttainmentDirectionsAndRealization/Periods.md). Informal proofs characterize finite attainment after repetition and study exact schedule monoids. The general exact monoid classification remains open.
+- [Mapping-degree sequences](AttainmentDirectionsAndRealization/MappingTables30.md). Universality under a specified linear compatibility rule, using the aspherical universal-target theorem.
+- [Cyclotomic annihilators](AttainmentDirectionsAndRealization/GrothCyclotomic30.md). Integral permutation relations and reduced Artin–Tate subrings for finite Galois extensions in characteristic zero.
+<!-- attainment-directions-realization:end -->
