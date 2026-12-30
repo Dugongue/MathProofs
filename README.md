@@ -20430,3 +20430,10 @@ Over every fixed finite field the entire determinant problem persists on concise
 
 [Proof](FifteenTrees/README.md) uses a directed graph of nearest neighbours for small groups of line components. Counting Hessian minors with multiplicity lowers the sufficient number of variables to fifteen for arbitrary smooth cubics in characteristic zero.
 <!-- fifteentrees-proof:end -->
+
+
+<!-- abeliantails-proof:start -->
+### Free symmetric powers of nilpotent classes
+
+[Proof](AbelianTails/README.md) shows that all symmetric powers from order two onwards jointly generate freely for nonzero homogeneous signed sums of complex abelian varieties of dimension at least three. Includes square-zero differences of abelian fourfolds.
+<!-- abeliantails-proof:end -->
