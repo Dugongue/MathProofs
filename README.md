@@ -19636,3 +19636,12 @@ Over the four-element field, the remaining determinant reduces to ordinary tenso
 - [A determinant test from compressed alternating forms in characteristic two](BalancedCubeDeterminants/Alternating.md)
 - [One-cube phases with hidden alternating blocks](BalancedCubeDeterminants/Monomial.md)
 <!-- proof-BalancedCubeDeterminants:end -->
+
+
+<!-- lines-fields-cubics:start -->
+### Linear extensions and common fields on cubic hypersurfaces
+
+[The extension theorem](LinesAndFieldsOnCubics/README.md) realizes a full sequence of linear extension schemes on one smooth rational cubic. With the cited arithmetic inputs, extending a marked plane by one dimension is decidable on the constructed family while extending it by two can be undecidable. [Smooth towers](LinesAndFieldsOnCubics/Towers.md) with primitive polarizations use an additional truncated height conjecture.
+
+[Joint fields](LinesAndFieldsOnCubics/JointFields.md) gives a common degree-$3^s$ field with full symmetric group for any $s$ smooth projective cubic hypersurfaces of dimension at least two. [Adelic descent](LinesAndFieldsOnCubics/Nine.md) gives a degree-nine result independent of the number of factors. These two constructions are unconditional.
+<!-- lines-fields-cubics:end -->
