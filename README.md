@@ -20914,3 +20914,15 @@ Informal proofs. The arithmetic and analytic notes specify their preprint inputs
 
 Informal proofs. Arithmetic applications specify their dependencies on preprints of Jaswal and Ryan and of Li.
 <!-- components-and-arithmetic:end -->
+
+
+<!-- whole-decomposition-spaces:start -->
+### Entire spaces of shortest decompositions
+
+- [Three-way tensors](WholeDecompositionSpaces/Matrix44.md) and [Waring decompositions in every degree at least three](WholeDecompositionSpaces/Powers44.md) realize a prescribed geometrically nonempty affine scheme of finite type times a smooth rational factor as the entire unordered minimum-list scheme in characteristic zero. The projective consequence gives arbitrary stable birational types for geometrically integral varieties of sums of powers.
+- [One-coefficient families](WholeDecompositionSpaces/Families44.md) preserve the product over the parameter line and give arithmetic applications to unordered decompositions.
+- [Gorenstein multiplication](WholeDecompositionSpaces/Algebra44.md) transfers arbitrary tensor rank with an exact additive offset to local graded algebras of socle degree three.
+- [Diophantine constants on branched covers](WholeDecompositionSpaces/Arithmetic44.md) treats bounded covering degree under explicit Albanese hypotheses. [Signed Grothendieck estimates](WholeDecompositionSpaces/Analytic44.md) remove the polynomial correction under covering or block bounds.
+
+Informal proofs. The main geometric and rank identities are independent of the arithmetic and analytic preprint inputs. The applications specify dependencies on Jaswal and Ryan, Li, and Singh.
+<!-- whole-decomposition-spaces:end -->
