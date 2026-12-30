@@ -19987,3 +19987,10 @@ Over every fixed finite field the entire determinant problem persists on concise
 
 [Proof](BinaryCubicMaps/README.md) gives integral complete intersections with rational singularities in every degree for smooth cubics in at least nine variables in characteristic zero, including the full affine schemes with common zeros. The uniform ambient bound is sharp for those affine schemes.
 <!-- binarycubicmaps-proof:end -->
+
+
+<!-- generaltypeoperations-proof:start -->
+### Permutation cycles from tangent endomorphisms of canonical models
+
+[Proof](GeneralTypeOperations/README.md) recovers the cycle index of any permutation quotient of powers of a fixed general-type complex variety of dimension at least two from its stable birational class. This extends the free symmetric operations result to general-type surfaces with singular canonical models.
+<!-- generaltypeoperations-proof:end -->
