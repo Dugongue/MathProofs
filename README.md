@@ -20192,3 +20192,8 @@ Over every fixed finite field the entire determinant problem persists on concise
 
 [Proof](PointedCubicFibres/README.md) treats arbitrary genus-zero trees in every degree on smooth cubics in at least eleven variables with tangent quadratic rank at least six everywhere. The one-point evaluation is flat and every geometric fibre is integral and terminal in smooth stack charts.
 <!-- pointedcubicfibres-proof:end -->
+
+
+<!-- proof-PositiveCharacteristicTorsion:start -->
+[Unbounded motivic torsion in positive characteristic](PositiveCharacteristicTorsion/Proof.md) constructs finite additive torsion of unbounded orders over every field of positive characteristic and a square-zero family of continuum rank in the dimension completion, still independent after tensoring with the rationals.
+<!-- proof-PositiveCharacteristicTorsion:end -->
