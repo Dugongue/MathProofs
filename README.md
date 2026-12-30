@@ -20029,3 +20029,10 @@ Over every fixed finite field the entire determinant problem persists on concise
 
 [Proof](CentredCubicFibres/README.md) gives normal geometrically integral fibres on the maximal ideal with sharp singular codimension and faithful flatness on products of aligned curvilinear ideals. [Counterexamples](CentredCubicFibres/IdealFailures.md) include a dominant nonflat map even for the image of a complete monomial ideal.
 <!-- centredcubicfibres-proof:end -->
+
+
+<!-- curvebrauerindices-proof:start -->
+### Independent symmetric powers over a curve via minimum Brauer indices
+
+[Proof](CurveBrauerIndices/README.md) extends Ershov's very general Fano examples to products with arbitrary smooth projective complex curves. Minimizing index modulo divisible Brauer classes separates the monomials even when the rationally connected quotient base is a curve.
+<!-- curvebrauerindices-proof:end -->
