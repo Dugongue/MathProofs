@@ -20950,3 +20950,8 @@ Informal proofs. The main geometric and rank identities are independent of the a
 <!-- nilpotent-certificates:start -->
 [Certificates for nilpotent graph automorphism groups](NilpotentCertificates/README.md) gives a direct polynomial test of fullness and UP recognition under bounds on local normal elementary abelian ranks and components of orbits linked by divisibility. It also gives a transfer criterion using normalizers and reduces unrestricted FewP recognition to one conjugacy test with the Fitting subgroup supplied. The unrestricted inclusion remains open. Informal proofs for review.
 <!-- nilpotent-certificates:end -->
+
+
+<!-- orbit-rotations-and-sylow-intersections:start -->
+[Cycle rotations and Sylow intersections](OrbitRotationsAndSylowIntersections/README.md) gives exact witness counts and unambiguous certificates for common vertex orbit membership and for the parity of the exponent of two in graph automorphism orders under distinct structural hypotheses. The unrestricted questions remain open. AI-assisted informal proofs for review.
+<!-- orbit-rotations-and-sylow-intersections:end -->
