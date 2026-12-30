@@ -20173,3 +20173,8 @@ Over every fixed finite field the entire determinant problem persists on concise
 
 [Proof](TaggedIsomorphismSystems/README.md) combines the two-parameter theorem of Ganz with tagged blowup centres in fixed dimension. One unmarked isomorphism under existential quantification realizes the universal relation with automatic local comparisons. A second version uses only ordinary products and unions on disconnected schemes.
 <!-- taggedisomorphismsystems-proof:end -->
+
+
+<!-- proof-EtaleNilradical:start -->
+[The finite étale nilradical](EtaleNilradical/Proof.md) identifies the nilradical and torsion of the finite étale subring in the stack ring and dimension completion and exhibits two degree-96 schemes over the rationals whose difference has exact order two.
+<!-- proof-EtaleNilradical:end -->
