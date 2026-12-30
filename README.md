@@ -20074,3 +20074,8 @@ Over every fixed finite field the entire determinant problem persists on concise
 <!-- proof-LocalTwistKernel:start -->
 [Local kernels of abelian twists](LocalTwistKernel/Proof.md) determines all relations over completions and sharp nilpotence indices in fixed geometric dimension using the persistent pair of Ganz.
 <!-- proof-LocalTwistKernel:end -->
+
+
+<!-- proof-PrimeTwistHanner:start -->
+[Hanner stability for prime twists](PrimeTwistHanner/Proof.md) gives a parity-specific character inequality with a dimension-free approximation error and sharp dimension dependence in the stability term.
+<!-- proof-PrimeTwistHanner:end -->
