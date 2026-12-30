@@ -19833,3 +19833,10 @@ Over every fixed finite field the entire determinant problem persists on concise
 
 [Proof](GrothendieckCompanions/README.md) gives countably many algebraically independent differences killed by every completion, algebraic closure and the integral Chow motivic measure. Their independence persists modulo the affine line over all number fields of bounded degree.
 <!-- grothendieckcompanions-proof:end -->
+
+
+<!-- symmetricpowerbounds-proof:start -->
+### Polynomial canonical bounds on subvarieties of symmetric powers
+
+[Proof](SymmetricPowerBounds/README.md) counts collisions using inertia and bounds canonical divisors via differential forms. Under weak Bombieri–Lang the resulting bounded-degree nondensity criterion replaces factorial dependence by a quadratic bound.
+<!-- symmetricpowerbounds-proof:end -->
