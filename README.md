@@ -20444,3 +20444,10 @@ Over every fixed finite field the entire determinant problem persists on concise
 
 [Proof](FourteenTrees/README.md) handles an odd number of outgoing lines by keeping the omitted diagonal multiplier under a rank-preserving rescaling. This lowers the sufficient bound to fourteen variables in every degree.
 <!-- fourteentrees-proof:end -->
+
+
+<!-- pellcontact-proof:start -->
+### Sharp approximation at undecidable rational nearest points
+
+[Proof](PellContact/README.md) uses conjugate contact points and the negative Pell equation to achieve the optimal exponent two for strict approximation at each rational centre. Exact attainment can still conditionally encode any computably enumerable set.
+<!-- pellcontact-proof:end -->
