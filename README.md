@@ -20728,3 +20728,8 @@ These are informal proofs. The unrestricted exact-schedule classification remain
 
 These are informal proofs. The equivalent packing test still quantifies over all schedules.
 <!-- exact-schedule-criteria:end -->
+
+
+<!-- automorphism-matrix-rank:start -->
+[Automorphism matrix rank and the dimension of permutation polytopes](AutomorphismMatrixRank/README.md) — AI-assisted informal proofs of GI-completeness in characteristic zero, a near-quadratic promise gap in every field, and large fractional spans on rigid graphs.
+<!-- automorphism-matrix-rank:end -->
