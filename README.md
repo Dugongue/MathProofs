@@ -20598,3 +20598,8 @@ Over every fixed finite field the entire determinant problem persists on concise
 <!-- sparse-module-transport:start -->
 [Sparse transport across modular quotients](SparseModuleTransport/README.md) — AI-assisted informal proofs of a sparse word algorithm and separate bounds on the simple factors visible in each quotient.
 <!-- sparse-module-transport:end -->
+
+
+<!-- rigid-orbital-diagrams:start -->
+[Rigid orbital diagrams from local extension](RigidOrbitalDiagrams/README.md) — AI-assisted informal reduction to rigid graph comparison via a polynomial Helly elimination test on supplied groups.
+<!-- rigid-orbital-diagrams:end -->
