@@ -20543,3 +20543,8 @@ Over every fixed finite field the entire determinant problem persists on concise
 <!-- rigid-prefix-width:start -->
 [Exponential partial-map lists even with adaptive ordering](RigidPrefixWidth/README.md) — AI-assisted informal lower bounds for explicit searches on rigid graphs and negative prime translations under specified counting, fractional and algebraic tests. General unambiguous certificates remain open.
 <!-- rigid-prefix-width:end -->
+
+
+<!-- orbit-spectra-crossovers:start -->
+- [Catalyst spectra and sharp factor counts](OrbitSpectra/Spectra.md), [individual periodic averages in volume-preserving flows](OrbitSpectra/Periods.md) and [equidistance on a compact stable set](OrbitSpectra/Cantor.md). Informal deductions from Cross31. The complete intersection refinement and the comparison with Cantor minimal conjugacy use the cited preprint statements.
+<!-- orbit-spectra-crossovers:end -->
