@@ -19812,3 +19812,10 @@ Over every fixed finite field the entire determinant problem persists on concise
 
 [Proof](FieldProfiles/README.md) shows that a degree at a higher level forces infinitely many curves at every multiple at each lower level. This is the only restriction on degree sets through a fixed bound. Arbitrary finite lists of function fields with multiplicities are realized together with the forced contributions.
 <!-- fieldprofiles-proof:end -->
+
+
+<!-- picardoneconfinement-proof:start -->
+### Confinement by smooth complete intersections of quadrics under weak Bombieri–Lang
+
+[Proof](PicardOneConfinement/README.md) preserves bounded-degree arithmetic and bounded-degree stable maps of every genus. Under weak Bombieri–Lang two adjacent extension schemes can both have geometric Picard group of rank one and trivial geometric fundamental and Brauer groups. The decision application also uses the stated cubic and integer-definition inputs.
+<!-- picardoneconfinement-proof:end -->
