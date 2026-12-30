@@ -20411,3 +20411,10 @@ Over every fixed finite field the entire determinant problem persists on concise
 <!-- proof-RealQuaternionic:start -->
 [Dimension four over every number field](RealQuaternionic/Proof.md) constructs nonisomorphic abelian fourfolds whose pairwise products are all isomorphic, attaining the lower bound over number fields with a real embedding.
 <!-- proof-RealQuaternionic:end -->
+
+
+<!-- zetaorbits-proof:start -->
+### All differential relations between symmetric series at different arguments
+
+[Proof](ZetaOrbits/README.md) computes the differential transcendence degree for arbitrary rational substitutions in a free normalized pre-lambda ring by additive ranks at each argument. Includes a finite relation test and an application to virtual surfaces.
+<!-- zetaorbits-proof:end -->
