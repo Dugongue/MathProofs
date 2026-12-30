@@ -19959,3 +19959,10 @@ Over every fixed finite field the entire determinant problem persists on concise
 
 [Proof](EllipticSurfaceOperations/README.md) recovers cycle indices from the Albanese variety of the generic Iitaka fibre, including for constant elliptic modulus. This gives a free normalized pre-lambda generator for every integral quasi-projective model of such a surface.
 <!-- ellipticsurfaceoperations-proof:end -->
+
+
+<!-- torsionsurfaceoperations-proof:start -->
+### Recovering symmetric operations on surfaces of Kodaira dimension zero
+
+[Proof](TorsionSurfaceOperations/README.md) treats K3, Enriques, abelian and bielliptic surfaces via Hilbert schemes, finite covers and tangent projectors. It gives freeness modulo the affine line for all integral quasi-projective models in these birational classes.
+<!-- torsionsurfaceoperations-proof:end -->
