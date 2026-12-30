@@ -19791,3 +19791,10 @@ Over every fixed finite field the entire determinant problem persists on concise
 
 [Proof](FiniteCorrespondences/README.md) constructs locally isomorphic companions whose systems of covers are naturally isomorphic via integral finite correspondences. Over every number field of bounded degree their finite point counts are arbitrary prescribed nonnegative integers times a common positive factor. The count theorem is unconditional.
 <!-- finitecorrespondences-proof:end -->
+
+
+<!-- multisectiondegrees-proof:start -->
+### Prescribe least multisection degrees despite lifts at every closed point
+
+[Proof](MultisectionDegrees/README.md) realizes arbitrary nested sets of degrees closed under multiples through a chosen bound. The generic fibres have index one and points over all completions. Smooth compactification and transfer of reduced norms handle composite degrees unconditionally.
+<!-- multisectiondegrees-proof:end -->
