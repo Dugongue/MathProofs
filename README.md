@@ -20356,3 +20356,10 @@ Over every fixed finite field the entire determinant problem persists on concise
 
 [Guide and proof notes](JointTensorDescent/DescentGuide.md). A fixed source with bilinear data over an odd finite field admits arithmetic branching programs for its joint determinant profile. With spanning projective lists and a bounded base on their label action, one integer about the scalar image suffices for a single ordinary comparison under the residual hypotheses. Restrictions to smaller diagrams can recover that integer even for some indecomposables with exponentially many twists. Additional results handle correlated classical actions, flags and moving blocks. The unrestricted orthogonal sign and special-linear reductions remain open.
 <!-- proof-JointTensorDescent:end -->
+
+
+<!-- connectedrotation-proof:start -->
+### A sharp return arc and an index jump under identical planar rotations
+
+[Proof](ConnectedRotation/README.md) gives a smooth quartic with rational returns exactly in an arbitrarily small projective arc. Outside the arc the intersection has index two despite real points, smooth points at all finite places and nonempty étale Brauer–Manin set. This construction is unconditional.
+<!-- connectedrotation-proof:end -->
