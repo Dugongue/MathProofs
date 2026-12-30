@@ -20325,3 +20325,10 @@ Over every fixed finite field the entire determinant problem persists on concise
 <!-- proof-MaximalMotivicFamilies:start -->
 [Maximal motivic torsion families in positive characteristic](MaximalMotivicFamilies/Proof.md) realizes every order by smooth rational differences with maximal multiplicity in every positive affine-line layer and gives maximal families in the integral dimension completion.
 <!-- proof-MaximalMotivicFamilies:end -->
+
+
+<!-- generaltrees-proof:start -->
+### Terminality for every degree and every tree on smooth cubics in at least 208 variables
+
+[Proof](GeneralTrees/README.md) treats the entire genus-zero stable-map stack with arbitrary markings. The [low tangent rank lemma](GeneralTrees/LowTangents.md) excludes rational curves in the rank-at-most-one locus and classifies its genus-one curves by plane cubic summands.
+<!-- generaltrees-proof:end -->
