@@ -19931,3 +19931,10 @@ Over every fixed finite field the entire determinant problem persists on concise
 
 [Proof](PrimitiveSections/README.md) assumes the integer definition over the rationals. Primitive multisections with full symmetric geometric monodromy can encode independent enumerable tests in all degrees from two through any bound. Ordinary symmetric sections admit a separate additive rule.
 <!-- primitivesections-proof:end -->
+
+
+<!-- cycleindexforests-proof:start -->
+### Cycle indices distinguish arbitrary forests of symmetric powers and products
+
+[Proof](CycleIndexForests/README.md) proves freeness in dimension at least three for smooth projective models of nonnegative Kodaira dimension. Differential algebraic independence of a finite family of symmetric series is equivalent to additive independence of their inputs modulo integers.
+<!-- cycleindexforests-proof:end -->
