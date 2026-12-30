@@ -20093,3 +20093,10 @@ Over every fixed finite field the entire determinant problem persists on concise
 
 [Proof](SignedSurfaceOperations/README.md) establishes freeness for every signed sum of base classes of dimension at most two containing a nonzero general-type surface term. Unique product refinement of canonical models distinguishes the remaining labels.
 <!-- signedsurfaceoperations-proof:end -->
+
+
+<!-- highergenusmaps-proof:start -->
+### Rational and terminal singularities of hypersurface maps on higher-genus curves
+
+[Graph degeneration](HigherGenusMaps/README.md) gives genus-uniform sufficient bounds for general pairs on smooth cubics. [Arbitrary domains](HigherGenusMaps/ArbitraryDomain.md) treats every smooth curve and every line bundle of degree at least twice the genus plus one for hypersurfaces of degree at least three, with explicit sufficient bounds independent of the line bundle degree.
+<!-- highergenusmaps-proof:end -->
