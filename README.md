@@ -20273,3 +20273,10 @@ Over every fixed finite field the entire determinant problem persists on concise
 <!-- proof-EveryPositiveCharacteristicOrder:start -->
 [Every finite motivic order over every field of positive characteristic](EveryPositiveCharacteristicOrder/Proof.md) gives a single prime-field family of pairwise annihilating classes retaining exact orders and independence over all extensions, in the dimension completion and in every positive affine-line layer.
 <!-- proof-EveryPositiveCharacteristicOrder:end -->
+
+
+<!-- quarticrotation-proof:start -->
+### Prescribing odd return times for one smooth quartic under a rational rotation
+
+[Proof](QuarticRotation/README.md) gives conditional realization of any computably enumerable set of positive odd times. Every even power admits a common rational point. All nonzero intersections are terminal Fano with index one and nonempty étale Brauer–Manin sets.
+<!-- quarticrotation-proof:end -->
