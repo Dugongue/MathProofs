@@ -20418,3 +20418,8 @@ Over every fixed finite field the entire determinant problem persists on concise
 
 [Proof](ZetaOrbits/README.md) computes the differential transcendence degree for arbitrary rational substitutions in a free normalized pre-lambda ring by additive ranks at each argument. Includes a finite relation test and an application to virtual surfaces.
 <!-- zetaorbits-proof:end -->
+
+
+<!-- proof-MixedOrdinary:start -->
+[Square-zero families in the monoid ring of abelian varieties](MixedOrdinary/Proof.md) uses mixed ordinary and supersingular surfaces to answer Ganz Question 9.17(2), including minimality in the five exceptional characteristics.
+<!-- proof-MixedOrdinary:end -->
