@@ -20960,3 +20960,8 @@ Informal proofs. The main geometric and rank identities are independent of the a
 <!-- counting-and-unique-certificates:start -->
 [Counting and unique certificates for graph comparisons](CountingAndUniqueCertificates/README.md) gives reductions for alignment, involution and isomorphism problems. For three explicit Laurent families the constant term counts isomorphisms or restricted automorphisms, while richer measurements have unique evaluation exactly when PP = UP. AI-assisted informal proofs for review. The unrestricted complexity questions remain open.
 <!-- counting-and-unique-certificates:end -->
+
+
+<!-- two-step-returns-and-orbit-certificates:start -->
+[Two-step returns and orbit certificates](TwoStepReturnsAndOrbitCertificates/README.md) shows that a length-two return and a signed Poisson observation each have unique evaluation exactly when PP = UP. Point stabilizers and Sylow trees give unambiguous graph certificates under structural promises. AI-assisted informal proofs for review. Unrestricted GI in UP remains open here.
+<!-- two-step-returns-and-orbit-certificates:end -->
