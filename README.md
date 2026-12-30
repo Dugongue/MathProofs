@@ -20387,3 +20387,8 @@ Over every fixed finite field the entire determinant problem persists on concise
 <!-- proof-FiniteCylinderRigidity:start -->
 [Periodicity on finite cylinders up to changes of labels](FiniteCylinderRigidity/Proof.md) proves a common period for all tiling masks and spectral projections of a measurable set on a finite abelian cylinder, and rational spacings for tiling sites that share a vertical layer.
 <!-- proof-FiniteCylinderRigidity:end -->
+
+
+<!-- proof-TowerPeriodicity:start -->
+[One horizontal period across a profinite tower](TowerPeriodicity/Proof.md) proves simultaneous periodicity across all conductors for tight frames of bound below two and for tilings, under the respective visibility hypotheses.
+<!-- proof-TowerPeriodicity:end -->
