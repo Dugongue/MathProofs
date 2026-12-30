@@ -20955,3 +20955,8 @@ Informal proofs. The main geometric and rank identities are independent of the a
 <!-- orbit-rotations-and-sylow-intersections:start -->
 [Cycle rotations and Sylow intersections](OrbitRotationsAndSylowIntersections/README.md) gives exact witness counts and unambiguous certificates for common vertex orbit membership and for the parity of the exponent of two in graph automorphism orders under distinct structural hypotheses. The unrestricted questions remain open. AI-assisted informal proofs for review.
 <!-- orbit-rotations-and-sylow-intersections:end -->
+
+
+<!-- counting-and-unique-certificates:start -->
+[Counting and unique certificates for graph comparisons](CountingAndUniqueCertificates/README.md) gives reductions for alignment, involution and isomorphism problems. For three explicit Laurent families the constant term counts isomorphisms or restricted automorphisms, while richer measurements have unique evaluation exactly when PP = UP. AI-assisted informal proofs for review. The unrestricted complexity questions remain open.
+<!-- counting-and-unique-certificates:end -->
