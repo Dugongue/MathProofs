@@ -20209,3 +20209,10 @@ Over every fixed finite field the entire determinant problem persists on concise
 
 [Proof](JunctionFano/README.md) gives arbitrarily high discrepancies along the singular loci of two-line junctions on a fixed rational cubic. Under the integer-definition hypothesis, deciding rational solubility remains complete among computably enumerable problems for designated pairs soluble at every completion. All their real junctions are singular.
 <!-- junctionfano-proof:end -->
+
+
+<!-- sphereterminal-proof:start -->
+### Universal projective point tests on a fixed sphere with terminal Fano intersections
+
+[Proof](SphereTerminal/README.md) uses a trace maximum and a rational reflection. One smooth affine cubic level with varying ellipsoids suffices, or one fixed sphere with varying cubic levels. The intersections admit arbitrarily high discrepancy bounds and smooth local points at all finite places. Real points are singular. The undecidability application assumes an integer definition.
+<!-- sphereterminal-proof:end -->
