@@ -20778,3 +20778,14 @@ These informal proofs extend results from Cinna Davis's collection. Each note id
 
 These proofs are informal. The sharp threshold for all higher-degree isolated hypersurface cones remains open here.
 <!-- jet-thresholds-applications:end -->
+
+
+<!-- uniform-jet-bounds:start -->
+### Uniform bounds for generalized jets and linear sections
+
+- [Balanced coefficients](UniformJetBounds/Cube37.md) give an exponential bound in the number of iterations for arbitrary smooth equal-degree projective complete intersections. [Multiplication pairings](UniformJetBounds/Radical37.md) give a separate all-fibres bound allowing nonisolated singularities.
+- [Plane test algebras](UniformJetBounds/Arc37.md) give the bound n ≥ 2(d − 1)² + 2 for two iterations and a finite-length result for cubics in nine variables.
+- [Linear sections](UniformJetBounds/Goren37.md) give a simultaneous dominance theorem for mixed degrees. [Diagonal forms and arithmetic specialization](UniformJetBounds/Polar37.md) give a diagonal bound and rational families at the sharp threshold.
+
+These informal proofs address parts of Mustaţă’s Question 5.10. The sharp unrestricted case remains open here.
+<!-- uniform-jet-bounds:end -->
