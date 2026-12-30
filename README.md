@@ -20375,3 +20375,10 @@ Over every fixed finite field the entire determinant problem persists on concise
 <!-- proof-UnstableIntegralMotives:start -->
 [Integral noncommutative motives without stabilization](UnstableIntegralMotives/Proof.md) proves that an abelian product isomorphism with a common power yields an actual isomorphism of integral additive noncommutative motives in characteristic zero, with a partial extension in positive characteristic.
 <!-- proof-UnstableIntegralMotives:end -->
+
+
+<!-- genusgap-proof:start -->
+### A genus gap for curves of tangent rank at most one on smooth cubics
+
+[Proof](GenusGap/README.md) shows that every such integral curve is either a plane cubic from a direct summand or has normalization of genus at least seven. The argument treats repeated kernels separately.
+<!-- genusgap-proof:end -->
