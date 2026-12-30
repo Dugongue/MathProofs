@@ -20511,3 +20511,8 @@ Over every fixed finite field the entire determinant problem persists on concise
 <!-- proof-EndpointPeriodicity:start -->
 [Periodicity at frame bound two](EndpointPeriodicity/Proof.md) proves periodicity under finite low-frequency support or diameter below seven quarters, and gives separated nonperiodic examples for every larger frame bound.
 <!-- proof-EndpointPeriodicity:end -->
+
+
+<!-- graph-isomorphism-and-order-bits:start -->
+[Graph isomorphism and bits of the automorphism order](GraphIsomorphismAndOrderBits/README.md) — AI-assisted informal proofs. Perfect-power and prime-exponent tests are complete for polynomial time with logarithmically many GI queries. A unique certificate criterion for GI in UP and coUP, a reduction to rigid comparisons for cyclic orbit actions, and an algebra embedding with one-dimensional associator span. Unrestricted membership remains open.
+<!-- graph-isomorphism-and-order-bits:end -->
