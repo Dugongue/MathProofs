@@ -20320,3 +20320,8 @@ Over every fixed finite field the entire determinant problem persists on concise
 
 [Proof](RotationObstruction/README.md) prescribes the symmetric pattern outside any subgroup of finite index at least two under the integer-definition hypothesis. A volume argument forces smooth real intersections near the identity, giving bounded gaps for rational returns under rank and local hypotheses.
 <!-- rotationobstruction-proof:end -->
+
+
+<!-- proof-MaximalMotivicFamilies:start -->
+[Maximal motivic torsion families in positive characteristic](MaximalMotivicFamilies/Proof.md) realizes every order by smooth rational differences with maximal multiplicity in every positive affine-line layer and gives maximal families in the integral dimension completion.
+<!-- proof-MaximalMotivicFamilies:end -->
