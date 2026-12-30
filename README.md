@@ -20069,3 +20069,8 @@ Over every fixed finite field the entire determinant problem persists on concise
 
 [Binary parametrizations](TerminalCubicMaps/README.md) have terminal singularities in every degree for smooth cubics in at least nine variables. [Stable maps](TerminalCubicMaps/TerminalTrees.md) gives terminality in smooth stack charts throughout the previous leaf range, including every degree on a general cubic.
 <!-- terminalcubicmaps-proof:end -->
+
+
+<!-- proof-LocalTwistKernel:start -->
+[Local kernels of abelian twists](LocalTwistKernel/Proof.md) determines all relations over completions and sharp nilpotence indices in fixed geometric dimension using the persistent pair of Ganz.
+<!-- proof-LocalTwistKernel:end -->
