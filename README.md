@@ -20646,3 +20646,8 @@ Over every fixed finite field the entire determinant problem persists on concise
 - [Real border rank with a rank-two commutator](ProfilesAndObstructions/RealPencils.md)
 - [Generic and random joint grammar complexity](ProfilesAndObstructions/SharedGrammars.md)
 <!-- profiles-and-obstructions:end -->
+
+
+<!-- index-two-isolation:start -->
+[Isolation thresholds at subgroup index two](IndexTwoIsolation/README.md) — AI-assisted informal proofs of a randomized filter threshold, an auxiliary-witness circuit equivalence and a uniform matching criterion for GI in UP and coUP.
+<!-- index-two-isolation:end -->
