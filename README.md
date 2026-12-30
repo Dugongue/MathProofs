@@ -20677,3 +20677,12 @@ Over every fixed finite field the entire determinant problem persists on concise
 <!-- selector-sign-rank:start -->
 [Uniform isolation by sign rank and spectral variation](SelectorSignRank/README.md) — AI-assisted informal proofs of equivalent conditions for GI in UP and coUP using expander lists and sign changes on disjoint swaps. Includes a bound on singleton success for a fixed hash threshold. The required verifier remains open.
 <!-- selector-sign-rank:end -->
+
+
+<!-- exact-schedule-realization:start -->
+### Exact schedules for finite zero-error channels
+
+- [Simultaneous label reading](ExactScheduleRealization/SimultaneousReading.md) gives semilinear realization in every finite dimension, projected quadratic constraints and exact thresholds with limiting slopes of unbounded algebraic degree. It uses the [permutation transfer and quadratic sectors](ExactScheduleRealization/ShahExactTiles31.md).
+- [Integer balance filters](ExactScheduleRealization/BalanceFilters.md) and [inner realization](ExactScheduleRealization/ShahExactAlgebra31.md) give exact agreement on prescribed sectors and eventual agreement on every ray of any enumerable two-channel monoid.
+- [Localization](ExactScheduleRealization/ShahExactPhase31.md) classifies schedule monoids after inverting one fixed integer. These are informal proofs. The unrestricted one-shot classification remains open.
+<!-- exact-schedule-realization:end -->
