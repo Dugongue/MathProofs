@@ -20633,3 +20633,8 @@ Over every fixed finite field the entire determinant problem persists on concise
 <!-- rigid-action-oracles:start -->
 [Ambiguity in black-box orbit exclusion](RigidActionOracles/README.md) — AI-assisted informal oracle bound for public-coin verification with bounded ambiguity on the different-orbit side.
 <!-- rigid-action-oracles:end -->
+
+
+<!-- orbit-hit-transcripts:start -->
+[Linear witness bounds for adaptive graph isomorphism queries](OrbitHitTranscripts/README.md) — AI-assisted informal proofs of a simultaneous random-string guarantee, polynomial-size circuits of linear ambiguity, and a membership-query obstruction to uniqueness.
+<!-- orbit-hit-transcripts:end -->
