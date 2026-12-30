@@ -20062,3 +20062,10 @@ Over every fixed finite field the entire determinant problem persists on concise
 
 [Proof](EffectiveSurfaceSums/README.md) proves that an effective sum in the maximal rationally connected base ring freely generates a normalized pre-lambda subring exactly when some term has dimension at least two. It treats ties at nested symmetric operations across all surface types.
 <!-- effectivesurfacesums-proof:end -->
+
+
+<!-- terminalcubicmaps-proof:start -->
+### Terminal singularities of cubic parametrizations and genus-zero stable maps
+
+[Binary parametrizations](TerminalCubicMaps/README.md) have terminal singularities in every degree for smooth cubics in at least nine variables. [Stable maps](TerminalCubicMaps/TerminalTrees.md) gives terminality in smooth stack charts throughout the previous leaf range, including every degree on a general cubic.
+<!-- terminalcubicmaps-proof:end -->
