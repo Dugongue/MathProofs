@@ -20185,3 +20185,10 @@ Over every fixed finite field the entire determinant problem persists on concise
 
 [Balancing](WeightedCubicBound/README.md) and [fractional covers](WeightedCubicBound/WeightedGap.md) lower the sufficient threshold to 287 variables for degrees at least three times the genus, including arbitrary lower-degree perturbations.
 <!-- weightedcubicbound-proof:end -->
+
+
+<!-- pointedcubicfibres-proof:start -->
+### Terminal evaluation fibres at every point of a cubic
+
+[Proof](PointedCubicFibres/README.md) treats arbitrary genus-zero trees in every degree on smooth cubics in at least eleven variables with tangent quadratic rank at least six everywhere. The one-point evaluation is flat and every geometric fibre is integral and terminal in smooth stack charts.
+<!-- pointedcubicfibres-proof:end -->
