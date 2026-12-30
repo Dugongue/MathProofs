@@ -19889,3 +19889,10 @@ Over every fixed finite field the entire determinant problem persists on concise
 
 [Proof](EquivariantQuadrics/README.md) under weak Bombieri–Lang gives Picard rank one companions in their actual quadratic embeddings. The comparison preserves all bounded-degree stable maps of every genus on the entire twisted input and controls which components are accessible over small fields.
 <!-- equivariantquadrics-proof:end -->
+
+
+<!-- iteratedsymmetricpowers-proof:start -->
+### Independence of iterated symmetric powers and formal substitutions
+
+[Cycle indices and iteration](IteratedSymmetricPowers/README.md) distinguishes every word in symmetric powers of orders at least two for models of dimension at least three and nonnegative Kodaira dimension. [Formal substitutions](IteratedSymmetricPowers/FormalSubstitutions.md) gives a continuum of jointly differentially independent series throughout the stated range of the single-power theorem.
+<!-- iteratedsymmetricpowers-proof:end -->
