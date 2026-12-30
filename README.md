@@ -19861,3 +19861,10 @@ Over every fixed finite field the entire determinant problem persists on concise
 
 [Proof](KapranovSeries/README.md) recovers symmetric factors from canonical models. All positive symmetric-power coefficients for the constructed varieties are jointly algebraically independent modulo the affine line. The resulting series are differentially algebraically independent over their joint coefficient field with the series variable adjoined.
 <!-- kapranovseries-proof:end -->
+
+
+<!-- independentsymmetricpowers-proof:start -->
+### Algebraic independence of symmetric powers throughout the hypotheses of Shein's irrationality theorem
+
+[Proof](IndependentSymmetricPowers/README.md) distinguishes all products of symmetric powers modulo the affine line for smooth connected complex projective varieties of dimension at least two with nonnegative Kodaira dimension or a nonzero positive even form. The Kapranov series is differentially transcendental over its coefficient field with the series variable adjoined. [Surface argument](IndependentSymmetricPowers/SurfacePowers.md) treats the remaining Kodaira dimension zero surfaces.
+<!-- independentsymmetricpowers-proof:end -->
