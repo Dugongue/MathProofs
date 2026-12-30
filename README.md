@@ -20458,3 +20458,10 @@ Over every fixed finite field the entire determinant problem persists on concise
 
 [Proof](LambdaDecision/README.md) reduces joint freeness of finite lists in a free normalized pre-lambda ring to finite polynomial tests. Includes rational subalgebra membership, finite presentations and invertibility of substitutions.
 <!-- lambdadecision-proof:end -->
+
+
+<!-- vectorfree-proof:start -->
+### Signed higher-dimensional classes and vanishing on finite covers
+
+[Proof](VectorFree/README.md) gives a sufficient freeness criterion using the absence of vector fields or one-forms on the finite covers of a canonical open. Includes a birational product refinement and a simultaneous criterion.
+<!-- vectorfree-proof:end -->
