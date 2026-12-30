@@ -20871,3 +20871,10 @@ Informal proofs. The arithmetic applications use Li’s preprints and the analyt
 
 Informal proofs. The curve constructions and analytic estimates specify their inputs from preprints of Li and Singh.
 <!-- waring-curve-arithmetic:end -->
+
+
+<!-- parity-symmetry-and-interpolation:start -->
+### Lattice parity, graph symmetries and ordered interpolation
+
+[Results and proofs](ParitySymmetryAndInterpolation/README.md) include parity completeness for integral axis simplices, a graph isomorphism characterization of Sylow thresholds on biregular line graphs, and a sharp bound on integer sections that excludes the proposed plane construction for the complete graph on five vertices. The interpolation and circuit results include a joint class equivalence and four oracle models. AI-assisted informal proofs. The unrestricted complexity questions remain open.
+<!-- parity-symmetry-and-interpolation:end -->
