@@ -20506,3 +20506,8 @@ Over every fixed finite field the entire determinant problem persists on concise
 <!-- proof-EisensteinSupersingular:start -->
 [An Eisenstein bound for supersingular curve differences](EisensteinSupersingular/Proof.md) bounds the subgroup of supersingular differences in the stack localization and dimension completion, including vanishing for Frobenius pairs.
 <!-- proof-EisensteinSupersingular:end -->
+
+
+<!-- proof-EndpointPeriodicity:start -->
+[Periodicity at frame bound two](EndpointPeriodicity/Proof.md) proves periodicity under finite low-frequency support or diameter below seven quarters, and gives separated nonperiodic examples for every larger frame bound.
+<!-- proof-EndpointPeriodicity:end -->
