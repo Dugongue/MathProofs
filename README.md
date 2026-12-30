@@ -19924,3 +19924,10 @@ Over every fixed finite field the entire determinant problem persists on concise
 
 [Proof](MaximalFreeRank/README.md) realizes a free normalized pre-lambda subring of maximal cardinal rank over every subfield of the complex numbers. The same cubic and pencil work over all the fields, and independence persists modulo the affine line and over the complex numbers.
 <!-- maximalfreerank-proof:end -->
+
+
+<!-- primitivesections-proof:start -->
+### Independent primitive multisections and additive symmetric section tests
+
+[Proof](PrimitiveSections/README.md) assumes the integer definition over the rationals. Primitive multisections with full symmetric geometric monodromy can encode independent enumerable tests in all degrees from two through any bound. Ordinary symmetric sections admit a separate additive rule.
+<!-- primitivesections-proof:end -->
