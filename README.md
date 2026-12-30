@@ -20268,3 +20268,8 @@ Over every fixed finite field the entire determinant problem persists on concise
 
 [Proof](Rotation/README.md) conditionally prescribes any computably enumerable return set using a fixed smooth affine cubic and one rotating ellipsoid. Real contacts have positive definite transverse equations. Projective intersections survive étale Brauer–Manin descent although smooth proper models have no real points.
 <!-- rotation-proof:end -->
+
+
+<!-- proof-EveryPositiveCharacteristicOrder:start -->
+[Every finite motivic order over every field of positive characteristic](EveryPositiveCharacteristicOrder/Proof.md) gives a single prime-field family of pairwise annihilating classes retaining exact orders and independence over all extensions, in the dimension completion and in every positive affine-line layer.
+<!-- proof-EveryPositiveCharacteristicOrder:end -->
