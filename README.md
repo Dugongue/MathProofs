@@ -20733,3 +20733,14 @@ These are informal proofs. The equivalent packing test still quantifies over all
 <!-- automorphism-matrix-rank:start -->
 [Automorphism matrix rank and the dimension of permutation polytopes](AutomorphismMatrixRank/README.md) — AI-assisted informal proofs of GI-completeness in characteristic zero, a near-quadratic promise gap in every field, and large fractional spans on rigid graphs.
 <!-- automorphism-matrix-rank:end -->
+
+
+<!-- schedule-arithmetic-sectors:start -->
+### Exact schedule tests on atoms and sectors
+
+- [Universal count tests and arithmetic ideals](ScheduleArithmeticAndSectors/Character34.md) and [nondeterministic machines on counts](ScheduleArithmeticAndSectors/Machine.md) allow selection among indecomposable schedules in the stated presentation classes.
+- [Linear-space prefix decisions](ScheduleArithmeticAndSectors/Prefix34.md) and [consecutive small digits](ScheduleArithmeticAndSectors/DenseDigits.md) give exact continued-fraction sectors, with distinct time and digit hypotheses.
+- [Integer convex costs](ScheduleArithmeticAndSectors/Matrix34.md) realizes balanced integer sums with digit recurrences.
+
+These are informal proofs. The unrestricted classification remains open.
+<!-- schedule-arithmetic-sectors:end -->
