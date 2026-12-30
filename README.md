@@ -20553,3 +20553,8 @@ Over every fixed finite field the entire determinant problem persists on concise
 <!-- universal-radii-matching:start -->
 - [Perfect matchings at every even modulus above two and sharp deletion bounds at powers of two](UniversalRadii/Matchings.md), [all compact stars as local period means on one arc](UniversalRadii/Radii.md), [homeomorphism beyond countable structures](UniversalRadii/Classification.md) and [exact transporters for permutation group actions inside one stable Cantor set](UniversalRadii/Symmetries.md). Informal proofs. The graph arguments stand alone. Tensor and flow results build on Cross31 and OrbitSpectra. The boundary approximation and minimal conjugacy comparisons use the indicated preprints.
 <!-- universal-radii-matching:end -->
+
+
+<!-- canonical-seed-orbits:start -->
+[Recognizable representatives and canonical seed orbits](CanonicalSeedOrbits/README.md) — AI-assisted informal proofs. Removing transporter multiplicity by two pins, optimal generator length for graph algebras and a reduction using orbits of irredundant bases. The general representative selector remains open.
+<!-- canonical-seed-orbits:end -->
