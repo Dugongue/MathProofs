@@ -20100,3 +20100,10 @@ Over every fixed finite field the entire determinant problem persists on concise
 
 [Graph degeneration](HigherGenusMaps/README.md) gives genus-uniform sufficient bounds for general pairs on smooth cubics. [Arbitrary domains](HigherGenusMaps/ArbitraryDomain.md) treats every smooth curve and every line bundle of degree at least twice the genus plus one for hypersurfaces of degree at least three, with explicit sufficient bounds independent of the line bundle degree.
 <!-- highergenusmaps-proof:end -->
+
+
+<!-- fixeddimensionsystems-proof:start -->
+### Undecidable isomorphism systems in fixed dimension via reflection of blowup centres
+
+[Proof](FixedDimensionSystems/README.md) keeps the smooth projective rational varieties in one dimension independent of the input and of the bilinear map. A reflection gives local isomorphisms for every allowed assignment. The templates use products and placement of centres with unbounded Picard ranks.
+<!-- fixeddimensionsystems-proof:end -->
