@@ -19693,3 +19693,10 @@ Over every fixed finite field the entire determinant problem persists on concise
 
 [The tower theorem](InfiniteFieldTests/README.md) retains the point tests over prescribed cyclotomic towers and continuum many other algebraic extensions, along with subfields of bounded-degree extensions of their rational function fields. Each equivalence compares points over the same field.
 <!-- infinitefieldtests-proof:end -->
+
+
+<!-- geometriccoverdegrees-proof:start -->
+### Exact first degrees of geometric covers
+
+[The cover theorem](GeometricCoverDegrees/README.md) prescribes any prime at least five as the first nontrivial connected geometric étale cover degree throughout the smooth hierarchy. All these schemes have trivial Albanese variety and retain the nested point tests over subfields of a fixed finitely generated field.
+<!-- geometriccoverdegrees-proof:end -->
