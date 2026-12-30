@@ -20533,3 +20533,8 @@ Over every fixed finite field the entire determinant problem persists on concise
 <!-- prime-shift-certificates:start -->
 [Excluding one prime-order translation](PrimeShiftCertificates/README.md) — AI-assisted informal proofs. A fixed-point-free reduction with known point stabilizers, restricted unambiguous exclusion certificates and an all-field polynomial calculus lower bound for explicit cyclic action equations. General GI membership in UP and coUP remains open here.
 <!-- prime-shift-certificates:end -->
+
+
+<!-- isomorphism-on-overlaps:start -->
+[Isomorphism certificates on overlapping pieces](IsomorphismOnOverlaps/README.md) — AI-assisted informal proofs of restricted transport and prime exclusion criteria, a reduction to agreement of two star forests and a bounded-base reduction to rigid GI. General GI membership in UP and coUP remains open here.
+<!-- isomorphism-on-overlaps:end -->
