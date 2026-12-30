@@ -20001,3 +20001,10 @@ Over every fixed finite field the entire determinant problem persists on concise
 
 [Proof](NonUniruledOperations/README.md) uses mixed tensors with bounded poles on the negative part of the canonical divisor. It recovers permutation cycle indices and proves freeness for non-uniruled complex varieties of dimension at least three, including the case of unknown Kodaira dimension.
 <!-- nonuniruledoperations-proof:end -->
+
+
+<!-- mrcoperations-proof:start -->
+### A dimension criterion for symmetric operations on rationally connected bases
+
+[Proof](MRCOperations/README.md) constructs a split measure taking a smooth projective complex variety to its maximal rationally connected base. After this measure, base dimension at least two is equivalent to freeness, algebraic independence of positive symmetric powers, differential transcendence and irrationality.
+<!-- mrcoperations-proof:end -->
