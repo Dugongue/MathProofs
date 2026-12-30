@@ -19826,3 +19826,10 @@ Over every fixed finite field the entire determinant problem persists on concise
 
 [Proof](ExactCompanions/README.md) removes the common multiplier for all number fields through a prescribed degree. The function-field version realizes independent finite residue-field lists and the forced lower-level infinities while retaining local isomorphisms and integral correspondences.
 <!-- exactcompanions-proof:end -->
+
+
+<!-- grothendieckcompanions-proof:start -->
+### Polynomial subrings in the Grothendieck ring and exact comparison kernels
+
+[Proof](GrothendieckCompanions/README.md) gives countably many algebraically independent differences killed by every completion, algebraic closure and the integral Chow motivic measure. Their independence persists modulo the affine line over all number fields of bounded degree.
+<!-- grothendieckcompanions-proof:end -->
