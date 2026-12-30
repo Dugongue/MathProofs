@@ -20221,3 +20221,8 @@ Over every fixed finite field the entire determinant problem persists on concise
 <!-- proof-EveryRayMinor:start -->
 [Every minor in a trace-compatible tower](EveryRayMinor/Proof.md) removes the size cutoff on all square minors in the ray group construction and gives totally nonsingular compatible conjugate matrices in arbitrary abelian Galois extensions of characteristic zero.
 <!-- proof-EveryRayMinor:end -->
+
+
+<!-- proof-PrescribedArtinTorsion:start -->
+[Every motivic order from locally isomorphic number fields](PrescribedArtinTorsion/Proof.md) realizes each finite order by a square-zero difference of two connected étale schemes in the stack ring and completion, and by locally isomorphic smooth rational varieties in the ordinary ring.
+<!-- proof-PrescribedArtinTorsion:end -->
