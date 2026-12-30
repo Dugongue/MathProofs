@@ -20332,3 +20332,8 @@ Over every fixed finite field the entire determinant problem persists on concise
 
 [Proof](GeneralTrees/README.md) treats the entire genus-zero stable-map stack with arbitrary markings. The [low tangent rank lemma](GeneralTrees/LowTangents.md) excludes rational curves in the rank-at-most-one locus and classifies its genus-one curves by plane cubic summands.
 <!-- generaltrees-proof:end -->
+
+
+<!-- proof-IndependentPrimeOrders:start -->
+[Exact orders of split prime ideals](IndependentPrimeOrders/Proof.md) prescribes every sufficiently large order of a fixed split prime together with a second independent ideal class of arbitrary fixed order, with a quantitative lower bound on the number of imaginary quadratic fields.
+<!-- proof-IndependentPrimeOrders:end -->
