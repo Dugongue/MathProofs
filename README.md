@@ -20593,3 +20593,8 @@ Over every fixed finite field the entire determinant problem persists on concise
 <!-- nilpotent-shift-kernels:start -->
 [Prime-shift exclusion with nilpotent kernels](NilpotentShiftKernels/README.md) — AI-assisted informal equivalence between GI in UP and coUP and unambiguous recognition of nilpotent full graph automorphism groups.
 <!-- nilpotent-shift-kernels:end -->
+
+
+<!-- sparse-module-transport:start -->
+[Sparse transport across modular quotients](SparseModuleTransport/README.md) — AI-assisted informal proofs of a sparse word algorithm and separate bounds on the simple factors visible in each quotient.
+<!-- sparse-module-transport:end -->
