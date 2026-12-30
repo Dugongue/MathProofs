@@ -19882,3 +19882,10 @@ Over every fixed finite field the entire determinant problem persists on concise
 
 [Proof](CubicJetClusters/README.md) treats all two-parameter local tests killed by the twenty-ninth power of the maximal ideal and excludes low orders and pure chains of multiplicity seven at arbitrary depth. The unrestricted case remains open here.
 <!-- cubicjetclusters-proof:end -->
+
+
+<!-- equivariantquadrics-proof:start -->
+### Equivariant confinement of points and bounded curves by quadrics
+
+[Proof](EquivariantQuadrics/README.md) under weak Bombieri–Lang gives Picard rank one companions in their actual quadratic embeddings. The comparison preserves all bounded-degree stable maps of every genus on the entire twisted input and controls which components are accessible over small fields.
+<!-- equivariantquadrics-proof:end -->
