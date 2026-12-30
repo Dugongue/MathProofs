@@ -19798,3 +19798,10 @@ Over every fixed finite field the entire determinant problem persists on concise
 
 [Proof](MultisectionDegrees/README.md) realizes arbitrary nested sets of degrees closed under multiples through a chosen bound. The generic fibres have index one and points over all completions. Smooth compactification and transfer of reduced norms handle composite degrees unconditionally.
 <!-- multisectiondegrees-proof:end -->
+
+
+<!-- twoparametercones-proof:start -->
+### Sharper irreducibility bounds for two-parameter jets of cones
+
+[Proof](TwoParameterCones/README.md) gives the sufficient bound $n\ge 2(d-1)^2+2$ for degree $d$ cones over smooth hypersurfaces. For cubics in nine variables it treats tests killed by the twenty-third power of the maximal ideal.
+<!-- twoparametercones-proof:end -->
