@@ -20613,3 +20613,8 @@ Over every fixed finite field the entire determinant problem persists on concise
 <!-- prime-shift-cohomology:start -->
 [Lifting diagram shifts by multiplicative orders](PrimeShiftCohomology/README.md) — AI-assisted informal proof that separate cohomology dimension bounds suffice for lifting prime-power diagram translations.
 <!-- prime-shift-cohomology:end -->
+
+
+<!-- rigid-flow-diagrams:start -->
+[Rigid comparison by orbital flows and matroid circuits](RigidFlowDiagrams/README.md) — AI-assisted informal reduction for binary elementary abelian actions with one-dimensional pair overlaps, including unbounded parity supports.
+<!-- rigid-flow-diagrams:end -->
