@@ -20152,3 +20152,10 @@ Over every fixed finite field the entire determinant problem persists on concise
 <!-- proof-PositiveCharacteristicNilpotents:start -->
 [Nonreducedness in every positive characteristic](PositiveCharacteristicNilpotents/Proof.md) constructs nilpotents over each prime field that remain nonzero over every extension, even in the dimension completion, using ordinary elliptic curves and the two-prime relation of Ganz.
 <!-- proof-PositiveCharacteristicNilpotents:end -->
+
+
+<!-- linearcubicbound-proof:start -->
+### A linear threshold in the degree gap for maps to arbitrary smooth cubics
+
+[Proof](LinearCubicBound/README.md) gives terminal complete intersections even with arbitrary quadratic and lower perturbations. The sufficient number of variables grows linearly in one plus the ratio of genus to the gap above twice the genus. The argument also controls finite local tests of bounded embedding dimension.
+<!-- linearcubicbound-proof:end -->
