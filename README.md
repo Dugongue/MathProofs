@@ -20313,3 +20313,10 @@ Over every fixed finite field the entire determinant problem persists on concise
 
 [Proof](SignedTorsionOperations/README.md) treats K3, Enriques and abelian terms. Further arguments use [canonical characters](SignedTorsionOperations/BiellipticSums.md), [marked elliptic fibres](SignedTorsionOperations/OrderTwo.md) and [CM determinants](SignedTorsionOperations/LastCM.md) for bielliptic sums. Includes an example where the marked product alone loses information.
 <!-- signedtorsionoperations-proof:end -->
+
+
+<!-- rotationobstruction-proof:start -->
+### Quartic return times outside any chosen period and forced returns near the identity
+
+[Proof](RotationObstruction/README.md) prescribes the symmetric pattern outside any subgroup of finite index at least two under the integer-definition hypothesis. A volume argument forces smooth real intersections near the identity, giving bounded gaps for rational returns under rank and local hypotheses.
+<!-- rotationobstruction-proof:end -->
