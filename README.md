@@ -20451,3 +20451,10 @@ Over every fixed finite field the entire determinant problem persists on concise
 
 [Proof](PellContact/README.md) uses conjugate contact points and the negative Pell equation to achieve the optimal exponent two for strict approximation at each rational centre. Exact attainment can still conditionally encode any computably enumerable set.
 <!-- pellcontact-proof:end -->
+
+
+<!-- lambdadecision-proof:start -->
+### Deciding joint freeness for arbitrary nested symmetric operations
+
+[Proof](LambdaDecision/README.md) reduces joint freeness of finite lists in a free normalized pre-lambda ring to finite polynomial tests. Includes rational subalgebra membership, finite presentations and invertibility of substitutions.
+<!-- lambdadecision-proof:end -->
