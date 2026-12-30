@@ -20638,3 +20638,11 @@ Over every fixed finite field the entire determinant problem persists on concise
 <!-- orbit-hit-transcripts:start -->
 [Linear witness bounds for adaptive graph isomorphism queries](OrbitHitTranscripts/README.md) — AI-assisted informal proofs of a simultaneous random-string guarantee, polynomial-size circuits of linear ambiguity, and a membership-query obstruction to uniqueness.
 <!-- orbit-hit-transcripts:end -->
+
+
+<!-- profiles-and-obstructions:start -->
+- [Integral cosine and sine jets in an exponential basis](ProfilesAndObstructions/IntegralJets.md)
+- [Sharp shortlists for simultaneous positive semidefinite tests](ProfilesAndObstructions/PositiveTests.md)
+- [Real border rank with a rank-two commutator](ProfilesAndObstructions/RealPencils.md)
+- [Generic and random joint grammar complexity](ProfilesAndObstructions/SharedGrammars.md)
+<!-- profiles-and-obstructions:end -->
