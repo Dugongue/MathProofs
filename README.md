@@ -20337,3 +20337,8 @@ Over every fixed finite field the entire determinant problem persists on concise
 <!-- proof-IndependentPrimeOrders:start -->
 [Exact orders of split prime ideals](IndependentPrimeOrders/Proof.md) prescribes every sufficiently large order of a fixed split prime together with a second independent ideal class of arbitrary fixed order, with a quantitative lower bound on the number of imaginary quadratic fields.
 <!-- proof-IndependentPrimeOrders:end -->
+
+
+<!-- proof-FiniteArtinGroups:start -->
+[Finite abelian groups of locally isomorphic number fields](FiniteArtinGroups/Proof.md) realizes all addition laws of a prescribed finite abelian group by classes of number fields, rational Fano varieties and smooth rational blowups, with a common solvable Galois closure for the fields.
+<!-- proof-FiniteArtinGroups:end -->
