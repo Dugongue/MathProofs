@@ -20197,3 +20197,8 @@ Over every fixed finite field the entire determinant problem persists on concise
 <!-- proof-PositiveCharacteristicTorsion:start -->
 [Unbounded motivic torsion in positive characteristic](PositiveCharacteristicTorsion/Proof.md) constructs finite additive torsion of unbounded orders over every field of positive characteristic and a square-zero family of continuum rank in the dimension completion, still independent after tensoring with the rationals.
 <!-- proof-PositiveCharacteristicTorsion:end -->
+
+
+<!-- proof-LocalFieldsMotivicTorsion:start -->
+[Locally isomorphic number fields with motivic torsion](LocalFieldsMotivicTorsion/Proof.md) gives degree-280 fields with exact order-two difference in the stack ring and dimension completion, and smooth rational varieties with such a difference already in the ordinary Grothendieck ring.
+<!-- proof-LocalFieldsMotivicTorsion:end -->
