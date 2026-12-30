@@ -19749,3 +19749,10 @@ Over every fixed finite field the entire determinant problem persists on concise
 
 [The conditional hierarchy](SimplyConnectedExtensions/README.md) uses a uniform bound for points of one genus-two curve over number fields of bounded degree. Under this hypothesis all levels can be simply connected. [Local companions](SimplyConnectedExtensions/SimplePairs.md) combines this with independently prescribed rational images and matching rational Chow motives.
 <!-- simplyconnectedextensions-proof:end -->
+
+
+<!-- horizontalplaces-proof:start -->
+### Rational sections with prescribed local solubility
+
+[The function field construction](HorizontalPlaces/README.md) preserves independent section tests despite local points at every nonarchimedean rank-one completion nontrivial on the constants and all horizontal places up to any prescribed degree bound.
+<!-- horizontalplaces-proof:end -->
