@@ -20147,3 +20147,8 @@ Over every fixed finite field the entire determinant problem persists on concise
 
 [Proof](CubicLeafBound/README.md) gives the sharp fixed-source bound of n minus two leaves and proves terminality on the stack through degree n minus one for every smooth cubic in at least nine variables by keeping a smoothing direction.
 <!-- cubicleafbound-proof:end -->
+
+
+<!-- proof-PositiveCharacteristicNilpotents:start -->
+[Nonreducedness in every positive characteristic](PositiveCharacteristicNilpotents/Proof.md) constructs nilpotents over each prime field that remain nonzero over every extension, even in the dimension completion, using ordinary elliptic curves and the two-prime relation of Ganz.
+<!-- proof-PositiveCharacteristicNilpotents:end -->
