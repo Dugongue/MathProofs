@@ -19868,3 +19868,10 @@ Over every fixed finite field the entire determinant problem persists on concise
 
 [Proof](IndependentSymmetricPowers/README.md) distinguishes all products of symmetric powers modulo the affine line for smooth connected complex projective varieties of dimension at least two with nonnegative Kodaira dimension or a nonzero positive even form. The Kapranov series is differentially transcendental over its coefficient field with the series variable adjoined. [Surface argument](IndependentSymmetricPowers/SurfacePowers.md) treats the remaining Kodaira dimension zero surfaces.
 <!-- independentsymmetricpowers-proof:end -->
+
+
+<!-- permutationquotients-proof:start -->
+### Recover permutation actions from stable birational classes and distinguish quotient monomials
+
+[Proof](PermutationQuotients/README.md) recovers transitive permutation actions and canonically polarized varieties from products of resolutions. For the local companions it gives algebraic independence modulo the affine line for all nontrivial indecomposable actions, including a separate result for the singular quotient classes.
+<!-- permutationquotients-proof:end -->
