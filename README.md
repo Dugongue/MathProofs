@@ -20254,3 +20254,10 @@ Over every fixed finite field the entire determinant problem persists on concise
 
 [Proof](ArbitraryCore/README.md) handles every smooth cubic in at least eighteen variables near maps whose core has contracted interior and degree-one leaves, with no bound on the number of leaves. The argument uses simultaneous smoothing and a determinant formula on trees.
 <!-- arbitrarycore-proof:end -->
+
+
+<!-- quarticlevel-proof:start -->
+### Two copies of a single smooth projective quartic
+
+[Proof](QuarticLevel/README.md) realizes prescribed projective point tests by intersecting a fixed smooth quartic with its transform under an involution. The fixed subspace alone gives the same points over ordered fields. Both sections are terminal Fano with smooth points at all finite places.
+<!-- quarticlevel-proof:end -->
