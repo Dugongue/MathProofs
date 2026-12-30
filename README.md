@@ -19952,3 +19952,10 @@ Over every fixed finite field the entire determinant problem persists on concise
 
 [Proof](PrimitiveNumberFields/README.md) assumes Diophantine integer definitions over the specified fields. It realizes independent images over primitive fields of every degree through a bound and exactly the embedding-compatible images on a finite Galois field lattice.
 <!-- primitivenumberfields-proof:end -->
+
+
+<!-- ellipticsurfaceoperations-proof:start -->
+### Symmetric operations on surfaces of Kodaira dimension one
+
+[Proof](EllipticSurfaceOperations/README.md) recovers cycle indices from the Albanese variety of the generic Iitaka fibre, including for constant elliptic modulus. This gives a free normalized pre-lambda generator for every integral quasi-projective model of such a surface.
+<!-- ellipticsurfaceoperations-proof:end -->
