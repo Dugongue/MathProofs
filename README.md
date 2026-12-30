@@ -19896,3 +19896,10 @@ Over every fixed finite field the entire determinant problem persists on concise
 
 [Cycle indices and iteration](IteratedSymmetricPowers/README.md) distinguishes every word in symmetric powers of orders at least two for models of dimension at least three and nonnegative Kodaira dimension. [Formal substitutions](IteratedSymmetricPowers/FormalSubstitutions.md) gives a continuum of jointly differentially independent series throughout the stated range of the single-power theorem.
 <!-- iteratedsymmetricpowers-proof:end -->
+
+
+<!-- rationalquotientseries-proof:start -->
+### Independent symmetric powers over rationally connected fibrations
+
+[Proof](RationalQuotientSeries/README.md) transfers algebraic independence to smooth projective total spaces over bases of dimension at least two and nonnegative Kodaira dimension, including uniruled examples with no positive holomorphic forms. A single field-valued motivic measure retains differential independence.
+<!-- rationalquotientseries-proof:end -->
