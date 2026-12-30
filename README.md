@@ -20933,3 +20933,8 @@ Informal proofs. The main geometric and rank identities are independent of the a
 
 [Seven informal proofs](CountingOrbitsAndInterpolation/README.md) relate unrestricted lattice parity to the cost of making degrees even in a succinct graph, and Sylow thresholds to #P membership of the number of distinct vertex-deletion cards. Ordered interpolation together with exponential SAT-oracle hardness is equivalent to a sampling property of precolored graphs. Further results give a joint complexity collapse and two oracle constructions. AI-assisted, with all three original questions still open.
 <!-- counting-orbits-and-interpolation:end -->
+
+
+<!-- one-vertex-kernels:start -->
+[One-vertex tests for nilpotent automorphism groups](OneVertexKernels/README.md) gives a fullness criterion for arbitrary nontrivial nilpotent subgroups using the normalizer, fusion modulo Frattini subgroups and point centralizers. For abelian groups the cyclic kernel list has at most as many entries as vertices. The proofs give UP recognition under explicit structural hypotheses. The unrestricted FewP inclusion remains open. Informal proofs for review.
+<!-- one-vertex-kernels:end -->
