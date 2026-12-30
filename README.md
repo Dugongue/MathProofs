@@ -20036,3 +20036,10 @@ Over every fixed finite field the entire determinant problem persists on concise
 
 [Proof](CurveBrauerIndices/README.md) extends Ershov's very general Fano examples to products with arbitrary smooth projective complex curves. Minimizing index modulo divisible Brauer classes separates the monomials even when the rationally connected quotient base is a curve.
 <!-- curvebrauerindices-proof:end -->
+
+
+<!-- actualbilinearisomorphisms-proof:start -->
+### Bilinear undecidability for actual isomorphisms of smooth projective schemes
+
+[Proof](ActualBilinearIsomorphisms/README.md) translates Ganz's systems for every nonzero integral bilinear map into existential isomorphism constraints. Two fixed component types suffice, with unbounded multiplicities and automatic local and integral motivic agreement for all restricted assignments.
+<!-- actualbilinearisomorphisms-proof:end -->
