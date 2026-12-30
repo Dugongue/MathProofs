@@ -20523,3 +20523,8 @@ Over every fixed finite field the entire determinant problem persists on concise
 
 [Guide and proofs](SubdiagramMethods/RestrictionGuide.md). Successive subspace restrictions recover all compatible scalar twists of linear diagrams without orbit bounds. A triangular extension recovers all three determinants of a bilinear map with a transported complete flag on one mode, and treats orthogonal residual spaces in odd characteristic. Further criteria apply to unmarked tensors via one-sided kernel algebras and local refinements. The two unrestricted determinant reductions remain open.
 <!-- proof-SubdiagramMethods:end -->
+
+
+<!-- square-automorphism-orders:start -->
+[When can a square automorphism order be verified uniquely?](SquareAutomorphismOrders/README.md) — AI-assisted informal proofs. A graph quotient bounded by prime exponents of the group index, unambiguous subgroup certificates, and a reduction to one possible odd exponent on highly connected prime graphs. The results cover specified classes. General SquareAut membership in UP remains open.
+<!-- square-automorphism-orders:end -->
