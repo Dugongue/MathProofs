@@ -20789,3 +20789,10 @@ These proofs are informal. The sharp threshold for all higher-degree isolated hy
 
 These informal proofs address parts of Mustaţă’s Question 5.10. The sharp unrestricted case remains open here.
 <!-- uniform-jet-bounds:end -->
+
+
+<!-- equivariant-displacement:start -->
+### [Displacement rank of equivariant tensor flattenings](EquivariantDisplacement/README.md)
+
+For odd $n$, generically invertible square $\mathrm{SL}_n^3$-equivariant linear pencils on triple tensors have minimum displacement rank $2^{\Theta(n)}$ for irreducible source and target, even with freely chosen invertible Sylvester or Stein displacement. Exponential matrix size and the exponential lower bound for the ordered Gelfand–Tsetlin shift also hold with multiplicities. The unrestricted basis-free growth for coupled reducible pencils remains unsettled. The linked notes give mathematical proofs.
+<!-- equivariant-displacement:end -->
