@@ -19584,3 +19584,17 @@ A quadratic dimension range gives a normal form and the exact joint determinant 
 - [Determinant transport from graph isomorphisms of polynomial index](TensorDeterminantDescent/GITransport.md)
 - [Counting determinant-constrained comparisons with an extra Boolean condition](TensorDeterminantDescent/FilteredCounting.md)
 <!-- proof-TensorDeterminantDescent:end -->
+
+
+<!-- proof-ClassicalTensorDeterminants:start -->
+### Classical tensor actions and simultaneous determinants in arbitrary relative dimensions
+
+The fixed finite field comparison separates TI-complete classical actions from their determinant restrictions. A sharp dimension threshold governs one normal form. With a large classical group in an actual stabilizer projection, two arguments treat arbitrary relative dimensions. Further results cover variable quiver targets and correlated projections. Unrestricted special-linear containment remains open.
+
+- [Classical tensor actions and the remaining determinant question](ClassicalTensorDeterminants/ClassicalActions.md)
+- [The sharp exterior threshold for large classical projections](ClassicalTensorDeterminants/Sharp.md)
+- [Recovering a hidden classical action by small changes of the labels](ClassicalTensorDeterminants/ClassicalRecovery.md)
+- [Variable targets in quiver isomorphism by arithmetic branching programs](ClassicalTensorDeterminants/VariableQuiver.md)
+- [Three simultaneous determinants with one hidden classical projection of arbitrary relative dimension](ClassicalTensorDeterminants/HiddenWidths.md)
+- [Simultaneous determinants with hidden classical actions](ClassicalTensorDeterminants/Correlated.md)
+<!-- proof-ClassicalTensorDeterminants:end -->
