@@ -20008,3 +20008,10 @@ Over every fixed finite field the entire determinant problem persists on concise
 
 [Proof](MRCOperations/README.md) constructs a split measure taking a smooth projective complex variety to its maximal rationally connected base. After this measure, base dimension at least two is equivalent to freeness, algebraic independence of positive symmetric powers, differential transcendence and irrationality.
 <!-- mrcoperations-proof:end -->
+
+
+<!-- cantorcharacters-proof:start -->
+### A Cantor family of field characters on every power of the comparison kernel
+
+[Proof](CantorCharacters/README.md) realizes all locally constant integer-valued functions on a Cantor set of algebraic fields via the Grothendieck ring over the rationals. Every power of the common comparison kernel still maps onto this function ring, without an integer-definition hypothesis.
+<!-- cantorcharacters-proof:end -->
