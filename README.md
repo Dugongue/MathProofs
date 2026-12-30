@@ -19652,3 +19652,10 @@ Over the four-element field, the remaining determinant reduces to ordinary tenso
 
 [Quadratic confinement](QuadraticConfinement/README.md) preserves the classical stable-map stacks up to any fixed positive degree and all schemes of positive-dimensional linear spaces, including nonreduced tests. The ambient family is smooth at every real parameter. No height conjecture is required.
 <!-- quadraticconfinement-proof:end -->
+
+
+<!-- integralextensions-proof:start -->
+### Integral extension schemes with prescribed arithmetic at every dimension
+
+[The incidence theorem](IntegralExtensions/README.md) realizes ordered-field tests on one smooth rational cubic. Every level is normal, geometrically integral and étale simply connected with singularities of arbitrarily high codimension. The full étale Brauer–Manin set may be nonempty even though every resolution lacks real points. [The smooth first stage](IntegralExtensions/Boundary.md) combines this with quadratic confinement.
+<!-- integralextensions-proof:end -->
