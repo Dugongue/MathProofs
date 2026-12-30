@@ -20628,3 +20628,8 @@ Over every fixed finite field the entire determinant problem persists on concise
 <!-- weighted-orbital-flows:start -->
 [Rigid orbital flows with variable overlap dimensions](WeightedOrbitalFlows/README.md) — AI-assisted informal proof of a polynomial support bound and a checkable spanning criterion for rigid comparison.
 <!-- weighted-orbital-flows:end -->
+
+
+<!-- rigid-action-oracles:start -->
+[Ambiguity in black-box orbit exclusion](RigidActionOracles/README.md) — AI-assisted informal oracle bound for public-coin verification with bounded ambiguity on the different-orbit side.
+<!-- rigid-action-oracles:end -->
