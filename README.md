@@ -20578,3 +20578,8 @@ Over every fixed finite field the entire determinant problem persists on concise
 <!-- prime-shift-roots:start -->
 [Recovering prime shifts from rational links](PrimeShiftRoots/README.md) — AI-assisted informal proofs of rational root uniqueness, partial shift recovery and a graded center criterion.
 <!-- prime-shift-roots:end -->
+
+
+<!-- phase-support-modules:start -->
+[Prime shifts from phase supports and local generators](PhaseSupportModules/README.md) — AI-assisted informal proofs of a full-support recovery theorem and local module transport with a trilinear permutation test.
+<!-- phase-support-modules:end -->
