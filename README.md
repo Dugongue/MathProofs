@@ -19756,3 +19756,10 @@ Over every fixed finite field the entire determinant problem persists on concise
 
 [The function field construction](HorizontalPlaces/README.md) preserves independent section tests despite local points at every nonarchimedean rank-one completion nontrivial on the constants and all horizontal places up to any prescribed degree bound.
 <!-- horizontalplaces-proof:end -->
+
+
+<!-- integralchowcompanions-proof:start -->
+### Integral Chow motives and independent rational images
+
+[The integral comparison](IntegralChowCompanions/README.md) produces arbitrarily many smooth projective varieties on one rational cubic, isomorphic at every completion with isomorphic integral Chow motives, but with different finite rational point counts. The enumerable-image and section variants use the indicated integer definition.
+<!-- integralchowcompanions-proof:end -->
