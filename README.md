@@ -20558,3 +20558,8 @@ Over every fixed finite field the entire determinant problem persists on concise
 <!-- canonical-seed-orbits:start -->
 [Recognizable representatives and canonical seed orbits](CanonicalSeedOrbits/README.md) — AI-assisted informal proofs. Removing transporter multiplicity by two pins, optimal generator length for graph algebras and a reduction using orbits of irredundant bases. The general representative selector remains open.
 <!-- canonical-seed-orbits:end -->
+
+
+<!-- local-coset-transport:start -->
+[Local transport without multiplying the numbers of branches](LocalCosetTransport/README.md) — AI-assisted informal proofs of symbolic gluing under local group or rational block bounds, and a canonical code recognition transfer with a factorial kernel. General unambiguous exclusion remains open.
+<!-- local-coset-transport:end -->
