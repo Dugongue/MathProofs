@@ -20516,3 +20516,10 @@ Over every fixed finite field the entire determinant problem persists on concise
 <!-- graph-isomorphism-and-order-bits:start -->
 [Graph isomorphism and bits of the automorphism order](GraphIsomorphismAndOrderBits/README.md) — AI-assisted informal proofs. Perfect-power and prime-exponent tests are complete for polynomial time with logarithmically many GI queries. A unique certificate criterion for GI in UP and coUP, a reduction to rigid comparisons for cyclic orbit actions, and an algebra embedding with one-dimensional associator span. Unrestricted membership remains open.
 <!-- graph-isomorphism-and-order-bits:end -->
+
+
+<!-- proof-SubdiagramMethods:start -->
+### Subdiagram restrictions and triangular tensor comparison
+
+[Guide and proofs](SubdiagramMethods/RestrictionGuide.md). Successive subspace restrictions recover all compatible scalar twists of linear diagrams without orbit bounds. A triangular extension recovers all three determinants of a bilinear map with a transported complete flag on one mode, and treats orthogonal residual spaces in odd characteristic. Further criteria apply to unmarked tensors via one-sided kernel algebras and local refinements. The two unrestricted determinant reductions remain open.
+<!-- proof-SubdiagramMethods:end -->
