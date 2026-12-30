@@ -20754,3 +20754,15 @@ These are informal proofs. The unrestricted classification remains open.
 <!-- translation-rank-obstruction:start -->
 [Exponential translation rank for certificates excluding a swap](TranslationRankObstruction/README.md) — AI-assisted informal lower bounds on rigid graph pairs for discrepancy identities, real squares and restricted semantic derivations over arbitrary fields.
 <!-- translation-rank-obstruction:end -->
+
+
+<!-- polynomial-uniformity-combinatorics:start -->
+### Polynomial uniformity and combinatorial extensions
+
+- [Polynomial progressions](PolynomialUniformityAndCombinatorics/Polynomial.md) gives one signing with small Gowers norms of prescribed order on bounded-degree polynomial grids of arbitrary dimension in a superexponential range.
+- [Lassalle quotients](PolynomialUniformityAndCombinatorics/Gamma35.md) proves eventual Lorentzianity uniformly in the number of intervals.
+- [Transversal witnesses](PolynomialUniformityAndCombinatorics/Graph35.md) obtains a sharp asymptotic for the fixed three-point threshold under common-core hypotheses.
+- [Multiplayer War](PolynomialUniformityAndCombinatorics/War35.md) classifies cycles for a prescribed winner word and proves sharp period growth for a six-turn word.
+
+These informal proofs extend results from Cinna Davis's collection. Each note identifies its sources and scope.
+<!-- polynomial-uniformity-combinatorics:end -->
