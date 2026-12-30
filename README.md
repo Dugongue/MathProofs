@@ -20501,3 +20501,8 @@ Over every fixed finite field the entire determinant problem persists on concise
 <!-- proof-SharpEtaleDegree:start -->
 [The sharp degree for finite étale rigidity](SharpEtaleDegree/Proof.md) proves rigidity through degree 23 in the stack ring and dimension completion, with locally isomorphic degree-24 counterexamples over the rationals and a classification at the first differing subgroup.
 <!-- proof-SharpEtaleDegree:end -->
+
+
+<!-- proof-EisensteinSupersingular:start -->
+[An Eisenstein bound for supersingular curve differences](EisensteinSupersingular/Proof.md) bounds the subgroup of supersingular differences in the stack localization and dimension completion, including vanishing for Frobenius pairs.
+<!-- proof-EisensteinSupersingular:end -->
