@@ -20406,3 +20406,8 @@ Over every fixed finite field the entire determinant problem persists on concise
 
 [Proof](SurfaceCriterion/README.md) characterizes freeness, algebraic independence, differential transcendence and irrationality of the symmetric series of signed complex surface classes by surviving non-uniruled birational coefficients. The criterion works in the full Grothendieck ring and the indicated quotients.
 <!-- surfacecriterion-proof:end -->
+
+
+<!-- proof-RealQuaternionic:start -->
+[Dimension four over every number field](RealQuaternionic/Proof.md) constructs nonisomorphic abelian fourfolds whose pairwise products are all isomorphic, attaining the lower bound over number fields with a real embedding.
+<!-- proof-RealQuaternionic:end -->
