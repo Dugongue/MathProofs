@@ -20050,3 +20050,8 @@ Over every fixed finite field the entire determinant problem persists on concise
 
 [Proof](MRCSums/README.md) extends the rationality cutoff after the maximal rationally connected base measure to effective sums. In dimension at least three it proves freeness even for signed sums when the leading mixed tensor labels survive cancellation.
 <!-- mrcsums-proof:end -->
+
+
+<!-- proof-ModularArtinMarks:start -->
+[Modular Artin marks](ModularArtinMarks/Proof.md) separates the schemes and cubic surfaces of Lin, Shinder and Zimmermann, Example 2.14, and constructs locally isomorphic rational varieties independent even in the dimension completion.
+<!-- proof-ModularArtinMarks:end -->
