@@ -20712,3 +20712,8 @@ These are informal proofs. The unrestricted exact-schedule classification remain
 <!-- unambiguous-group-chains:start -->
 [Unambiguous games on automorphism subgroups](UnambiguousGroupChains/README.md) — AI-assisted informal proofs of a uniform game bounded by subgroup chain length, short signed records, and a conditional one-proof criterion using translation rank over arbitrary fields.
 <!-- unambiguous-group-chains:end -->
+
+
+<!-- graph-activated-spans:start -->
+[Graph isomorphism tests for spans and ranks](GraphActivatedSpans/README.md) — AI-assisted informal proofs of closure under monotone span programs, rank thresholds and a further comparison at equality. Includes an exact rank criterion for unambiguous verification.
+<!-- graph-activated-spans:end -->
