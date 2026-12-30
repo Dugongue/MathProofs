@@ -20548,3 +20548,8 @@ Over every fixed finite field the entire determinant problem persists on concise
 <!-- orbit-spectra-crossovers:start -->
 - [Catalyst spectra and sharp factor counts](OrbitSpectra/Spectra.md), [individual periodic averages in volume-preserving flows](OrbitSpectra/Periods.md) and [equidistance on a compact stable set](OrbitSpectra/Cantor.md). Informal deductions from Cross31. The complete intersection refinement and the comparison with Cantor minimal conjugacy use the cited preprint statements.
 <!-- orbit-spectra-crossovers:end -->
+
+
+<!-- universal-radii-matching:start -->
+- [Perfect matchings at every even modulus above two and sharp deletion bounds at powers of two](UniversalRadii/Matchings.md), [all compact stars as local period means on one arc](UniversalRadii/Radii.md), [homeomorphism beyond countable structures](UniversalRadii/Classification.md) and [exact transporters for permutation group actions inside one stable Cantor set](UniversalRadii/Symmetries.md). Informal proofs. The graph arguments stand alone. Tensor and flow results build on Cross31 and OrbitSpectra. The boundary approximation and minimal conjugacy comparisons use the indicated preprints.
+<!-- universal-radii-matching:end -->
