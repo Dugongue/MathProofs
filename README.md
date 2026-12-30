@@ -20472,3 +20472,10 @@ Over every fixed finite field the entire determinant problem persists on concise
 
 [Proof](MixedAbelian/README.md) characterizes joint freeness of symmetric powers from order two on by independence of the input rows for abelian varieties of dimensions at least three. Also determines differential relations after rational substitutions.
 <!-- mixedabelian-proof:end -->
+
+
+<!-- degreecontact-proof:start -->
+### The degree threshold for rational nearest points and sphere tangencies
+
+[Proof](DegreeContact/README.md) gives decidability and polynomial bit length of positive witnesses through degree two. Under the integer-definition hypothesis, a single fixed smooth rational affine cubic already gives a computably enumerable complete nearest-point problem.
+<!-- degreecontact-proof:end -->
