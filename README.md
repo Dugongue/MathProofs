@@ -20651,3 +20651,8 @@ Over every fixed finite field the entire determinant problem persists on concise
 <!-- index-two-isolation:start -->
 [Isolation thresholds at subgroup index two](IndexTwoIsolation/README.md) — AI-assisted informal proofs of a randomized filter threshold, an auxiliary-witness circuit equivalence and a uniform matching criterion for GI in UP and coUP.
 <!-- index-two-isolation:end -->
+
+
+<!-- rigid-modular-obstruction:start -->
+[Rigid graphs with many indistinguishable root images](RigidModularObstruction/README.md) — AI-assisted informal proof of a simultaneous obstruction to pair refinement and modular multiplicity tests in every characteristic.
+<!-- rigid-modular-obstruction:end -->
