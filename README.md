@@ -19686,3 +19686,10 @@ Over every fixed finite field the entire determinant problem persists on concise
 - [How many Hermitian markings are needed?](SquareZeroDeterminants/Counting.md)
 - [Arbitrary square-zero marks and the cost of fixing a subspace](SquareZeroDeterminants/Arbitrary.md)
 <!-- proof-SquareZeroDeterminants:end -->
+
+
+<!-- infinitefieldtests-proof:start -->
+### Smooth linear extensions over infinite fields
+
+[The tower theorem](InfiniteFieldTests/README.md) retains the point tests over prescribed cyclotomic towers and continuum many other algebraic extensions, along with subfields of bounded-degree extensions of their rational function fields. Each equivalence compares points over the same field.
+<!-- infinitefieldtests-proof:end -->
