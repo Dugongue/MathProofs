@@ -20247,3 +20247,10 @@ Over every fixed finite field the entire determinant problem persists on concise
 
 [Proof](FixedLevel/README.md) realizes arbitrary projective point tests over ordered fields by sections of a fixed smooth intersection of quadrics. It also shows why two smooth projective hypersurfaces of different degrees cannot share a curve of tangencies.
 <!-- fixedlevel-proof:end -->
+
+
+<!-- arbitrarycore-proof:start -->
+### Terminal stable maps at contracted trees with arbitrarily many lines
+
+[Proof](ArbitraryCore/README.md) handles every smooth cubic in at least eighteen variables near maps whose core has contracted interior and degree-one leaves, with no bound on the number of leaves. The argument uses simultaneous smoothing and a determinant formula on trees.
+<!-- arbitrarycore-proof:end -->
