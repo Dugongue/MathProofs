@@ -19945,3 +19945,10 @@ Over every fixed finite field the entire determinant problem persists on concise
 
 [Research guide and proofs](FieldModuleSelection/SelectionGuide.md). Over the four-element field, the notes construct field modules from minors and linear constraints on comparisons. They recover a determinant on balanced cubes whose ordinary pair adjoints are scalar and whose two-index equivariant outputs coincide. Further results handle hidden partitions of arbitrary depth and joint determinant cancellation on matrix factors. The unrestricted reduction remains open.
 <!-- proof-FieldModuleSelection:end -->
+
+
+<!-- primitivenumberfields-proof:start -->
+### Independent images over primitive number fields on fixed extension schemes
+
+[Proof](PrimitiveNumberFields/README.md) assumes Diophantine integer definitions over the specified fields. It realizes independent images over primitive fields of every degree through a bound and exactly the embedding-compatible images on a finite Galois field lattice.
+<!-- primitivenumberfields-proof:end -->
