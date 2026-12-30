@@ -20895,3 +20895,10 @@ Informal proofs. The arithmetic and analytic notes specify their preprint inputs
 <!-- nilpotent-group-recognition:start -->
 [Recognizing graphs with nilpotent automorphism groups](NilpotentGroupRecognition/README.md) gives unambiguous certificates on restricted classes, including abelian prime-power actions with at most two vertex orbits and bounded generator rank per orbit. The proofs use pinned comparisons, Sylow normalizers, centralizers of kernels visible on vertex pairs, and sparse determinants. Recognition in FewP for arbitrary graphs remains open. Informal proofs for review.
 <!-- nilpotent-group-recognition:end -->
+
+
+<!-- parity-and-symmetry-bounds:start -->
+### Lattice counts, large Sylow subgroups and ordered interpolation
+
+[Seven informal proofs](ParityAndSymmetryBounds/README.md) cover a lattice counting algorithm controlled by normalized maximal minors, parity completeness with one exceptional simplex weight, polynomial-time Sylow tests near the maximum and on small invariant classes, and unique certificates under an explicit connectivity promise. The logic results give interpolation for a pair of NP-complete classes and exponential lower bounds for restricted SAT-oracle circuits on linear projections. AI-assisted. The three unrestricted questions remain open.
+<!-- parity-and-symmetry-bounds:end -->
