@@ -20854,3 +20854,8 @@ Informal proofs. The field and multisection applications use results of Li, and 
 
 Informal proofs. The arithmetic applications use Li’s preprints and the analytic proof uses Singh’s preprint.
 <!-- curve-tests-optimal-lists:end -->
+
+
+<!-- isomorphism-with-few-witnesses:start -->
+[Isomorphism with few witnesses](IsomorphismWithFewWitnesses/README.md) gives equivalent conditions for $\mathsf P^{\mathrm{GI}}\subseteq\mathsf{FewP}\cap\mathsf{coFewP}$, including graph nonisomorphism in FewP and recognition of graphs with nilpotent full automorphism group in FewP. The general inclusion remains open. The notes give restricted graph algorithms, tensor comparison certificates bounded by the number of Frobenius-fixed components under stated hypotheses, and an advice bound using the earlier full-order argument. Informal proofs for review.
+<!-- isomorphism-with-few-witnesses:end -->
