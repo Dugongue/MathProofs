@@ -19784,3 +19784,10 @@ Over every fixed finite field the entire determinant problem persists on concise
 
 [The fifth-order quotient](ConstantBrauerExtensions/README.md) strengthens the conditional smooth hierarchy to geometric Brauer vanishing. [The section application](ConstantBrauerExtensions/GenericBrauer.md) gives a conditional example over the rational function field with points at every completion, index one, only constant Brauer classes after every extension, and no point over the original field. The uniform point hypothesis is explicit.
 <!-- constantbrauerextensions-proof:end -->
+
+
+<!-- finitecorrespondences-proof:start -->
+### Integral transfers on every finite étale cover with distinct bounded-degree point counts
+
+[Proof](FiniteCorrespondences/README.md) constructs locally isomorphic companions whose systems of covers are naturally isomorphic via integral finite correspondences. Over every number field of bounded degree their finite point counts are arbitrary prescribed nonnegative integers times a common positive factor. The count theorem is unconditional.
+<!-- finitecorrespondences-proof:end -->
