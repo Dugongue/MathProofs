@@ -20563,3 +20563,8 @@ Over every fixed finite field the entire determinant problem persists on concise
 <!-- local-coset-transport:start -->
 [Local transport without multiplying the numbers of branches](LocalCosetTransport/README.md) — AI-assisted informal proofs of symbolic gluing under local group or rational block bounds, and a canonical code recognition transfer with a factorial kernel. General unambiguous exclusion remains open.
 <!-- local-coset-transport:end -->
+
+
+<!-- square-zero-slice-actions:start -->
+[Ordered and mixed square-zero tuples](SquareZeroSliceActions/README.md) — AI-assisted informal proofs distinguishing ordered module isomorphism from tensor slice mixing, with exact stabilizers and conditional unambiguous transport through a large shear group.
+<!-- square-zero-slice-actions:end -->
