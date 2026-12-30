@@ -20342,3 +20342,10 @@ Over every fixed finite field the entire determinant problem persists on concise
 <!-- proof-FiniteArtinGroups:start -->
 [Finite abelian groups of locally isomorphic number fields](FiniteArtinGroups/Proof.md) realizes all addition laws of a prescribed finite abelian group by classes of number fields, rational Fano varieties and smooth rational blowups, with a common solvable Galois closure for the fields.
 <!-- proof-FiniteArtinGroups:end -->
+
+
+<!-- sharpertrees-proof:start -->
+### Terminality for all stable trees in eighteen cubic variables
+
+[Proof](SharperTrees/README.md) lowers the sufficient bound from 208 to 18 variables by degenerating several evaluation constraints simultaneously and keeping the prescribed orders in the mixed polar estimate. Applies to every smooth cubic in this range and every positive degree.
+<!-- sharpertrees-proof:end -->
