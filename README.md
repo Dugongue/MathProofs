@@ -20216,3 +20216,8 @@ Over every fixed finite field the entire determinant problem persists on concise
 
 [Proof](SphereTerminal/README.md) uses a trace maximum and a rational reflection. One smooth affine cubic level with varying ellipsoids suffices, or one fixed sphere with varying cubic levels. The intersections admit arbitrarily high discrepancy bounds and smooth local points at all finite places. Real points are singular. The undecidability application assumes an integer definition.
 <!-- sphereterminal-proof:end -->
+
+
+<!-- proof-EveryRayMinor:start -->
+[Every minor in a trace-compatible tower](EveryRayMinor/Proof.md) removes the size cutoff on all square minors in the ray group construction and gives totally nonsingular compatible conjugate matrices in arbitrary abelian Galois extensions of characteristic zero.
+<!-- proof-EveryRayMinor:end -->
