@@ -20603,3 +20603,8 @@ Over every fixed finite field the entire determinant problem persists on concise
 <!-- rigid-orbital-diagrams:start -->
 [Rigid orbital diagrams from local extension](RigidOrbitalDiagrams/README.md) — AI-assisted informal reduction to rigid graph comparison via a polynomial Helly elimination test on supplied groups.
 <!-- rigid-orbital-diagrams:end -->
+
+
+<!-- orbital-gluing:start -->
+[Measuring the obstruction to gluing orbital maps](OrbitalGluing/README.md) — AI-assisted informal cohomology bound, rigid reductions and a parity obstruction for supplied nilpotent groups.
+<!-- orbital-gluing:end -->
