@@ -20588,3 +20588,8 @@ Over every fixed finite field the entire determinant problem persists on concise
 <!-- modular-vertex-flags:start -->
 [Graph isomorphism via commutator ideals and vertex flags](ModularVertexFlags/README.md) — AI-assisted informal proof of polynomial transport under bounded modular indecomposable multiplicity, with a characteristic comparison.
 <!-- modular-vertex-flags:end -->
+
+
+<!-- nilpotent-shift-kernels:start -->
+[Prime-shift exclusion with nilpotent kernels](NilpotentShiftKernels/README.md) — AI-assisted informal equivalence between GI in UP and coUP and unambiguous recognition of nilpotent full graph automorphism groups.
+<!-- nilpotent-shift-kernels:end -->
