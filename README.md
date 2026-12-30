@@ -19742,3 +19742,10 @@ Over every fixed finite field the entire determinant problem persists on concise
 
 [Companion diagrams](LocalCompanions/README.md) on a single rational cubic are isomorphic at every completion and have isomorphic rational Chow motives, while their rational images can be prescribed independently among computably enumerable sets. A second construction separates rational section problems even when every rational fibre has a point.
 <!-- localcompanions-proof:end -->
+
+
+<!-- simplyconnectedextensions-proof:start -->
+### Simply connected schemes at every extension dimension
+
+[The conditional hierarchy](SimplyConnectedExtensions/README.md) uses a uniform bound for points of one genus-two curve over number fields of bounded degree. Under this hypothesis all levels can be simply connected. [Local companions](SimplyConnectedExtensions/SimplePairs.md) combines this with independently prescribed rational images and matching rational Chow motives.
+<!-- simplyconnectedextensions-proof:end -->
