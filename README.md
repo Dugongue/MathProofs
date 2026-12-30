@@ -20015,3 +20015,10 @@ Over every fixed finite field the entire determinant problem persists on concise
 
 [Proof](CantorCharacters/README.md) realizes all locally constant integer-valued functions on a Cantor set of algebraic fields via the Grothendieck ring over the rationals. Every power of the common comparison kernel still maps onto this function ring, without an integer-definition hypothesis.
 <!-- cantorcharacters-proof:end -->
+
+
+<!-- stablecubictrees-proof:start -->
+### Rational singularities for stable maps to smooth cubic hypersurfaces
+
+[Proof](StableCubicTrees/README.md) treats genus zero in at least nine variables. It covers every degree on a general smooth cubic and all domains with at most n minus three core leaves on any smooth cubic, by fixed-endpoint estimates and inversion of adjunction along smoothing parameters.
+<!-- stablecubictrees-proof:end -->
