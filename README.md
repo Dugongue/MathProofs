@@ -19666,3 +19666,23 @@ Over the four-element field, the remaining determinant reduces to ordinary tenso
 
 [The smooth hierarchy theorem](SmoothExtensions/README.md) transfers arbitrary nested projective point tests to actual linear extensions on a single rational cubic. Every level can be smooth and geometrically integral with ample canonical class, index one and a nonempty étale Brauer–Manin set. No conjectural height bound enters. The decision application states its arithmetic inputs separately.
 <!-- smoothextensions-proof:end -->
+
+
+<!-- proof-SquareZeroDeterminants:start -->
+### Square-zero descent and scalar pair adjoints in tensor isomorphism
+
+Over every fixed finite field the entire determinant problem persists on concise tensors whose three pair adjoint algebras consist only of scalars. Over the four-element field the same holds on balanced cubes with a binary presentation. The notes give ordinary reductions using small flag layers without group restrictions, algebraic families of marks and radical filtrations. They also bound the cost of lists chosen from the dimension alone. The unrestricted reduction to ordinary tensor isomorphism remains open.
+
+- [The determinant problem persists with only scalar pair adjoints](SquareZeroDeterminants/ScalarPairs.md)
+- [Reading the last determinant through a nilpotent matrix of index three](SquareZeroDeterminants/ThreeStepOrientation.md)
+- [Passing from a square-zero recursion to ordinary flags](SquareZeroDeterminants/Recursion.md)
+- [Selecting square-zero markings from a whole orbit](SquareZeroDeterminants/Selection.md)
+- [Determinants from small flag layers with arbitrary stabilizers](SquareZeroDeterminants/Decompositions.md)
+- [Large flag layers carried by lists of vectors](SquareZeroDeterminants/Labels.md)
+- [Extracting nilpotent marks by deflating three adjoint algebras](SquareZeroDeterminants/Algebra.md)
+- [Nilpotent marks from the first radical quotient](SquareZeroDeterminants/AlgebraGraded.md)
+- [A square-zero comparison from an isotropic subspace](SquareZeroDeterminants/Isotropic.md)
+- [Even one subspace requires an input-dependent choice](SquareZeroDeterminants/Subspaces.md)
+- [How many Hermitian markings are needed?](SquareZeroDeterminants/Counting.md)
+- [Arbitrary square-zero marks and the cost of fixing a subspace](SquareZeroDeterminants/Arbitrary.md)
+<!-- proof-SquareZeroDeterminants:end -->
