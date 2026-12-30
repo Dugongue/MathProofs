@@ -20798,3 +20798,10 @@ For odd $n$, generically invertible square $\mathrm{SL}_n^3$-equivariant linear 
 
 [A restriction to one defining factor](EquivariantDisplacement/Restriction.md) gives a basis-free exponential lower bound for coupled pencils with a maximal pair of highest weights having two suitable adjacent constant intervals.
 <!-- equivariant-displacement:end -->
+
+
+<!-- pv-witness-bits:start -->
+### [Bit extraction from PV proofs of UP equivalences](PVWitnessBits/README.md)
+
+Cook’s PV witnessing theorem gives polynomial-time translations between the accepting witnesses of two provably equivalent verifiers. For unambiguous verifiers a single involution exchanges the witnesses and supplies every requested bit. The proofs also characterize equivalences written with unique existence, give nonadaptive reductions between witness-bit languages, and show that universal extraction from the instance and index alone is equivalent to $\mathsf P=\mathsf{UP}$ under semantic unambiguity.
+<!-- pv-witness-bits:end -->
