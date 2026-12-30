@@ -19770,3 +19770,10 @@ Over every fixed finite field the entire determinant problem persists on concise
 
 [The limit theorem](JetDimensionLimits/README.md) addresses both parts of Mustaţă's Question 5.2. Total-degree truncations attain the supremum asymptotically, even allowing arbitrary local test algebras of the same embedding dimension bound. Rectangular truncations can give a strictly smaller limit on a normal surface.
 <!-- jetdimensionlimits-proof:end -->
+
+
+<!-- allplacesections-proof:start -->
+### Section problems with points over every completion
+
+[The all-place construction](AllPlaceSections/README.md) removes the horizontal degree bound. Every closed point on the line lifts over its residue field. The generic fibre can lack a rational point despite having points over all nontrivial completions and henselizations. The undecidability application states its separate arithmetic input.
+<!-- allplacesections-proof:end -->
