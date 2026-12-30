@@ -20583,3 +20583,8 @@ Over every fixed finite field the entire determinant problem persists on concise
 <!-- phase-support-modules:start -->
 [Prime shifts from phase supports and local generators](PhaseSupportModules/README.md) — AI-assisted informal proofs of a full-support recovery theorem and local module transport with a trilinear permutation test.
 <!-- phase-support-modules:end -->
+
+
+<!-- modular-vertex-flags:start -->
+[Graph isomorphism via commutator ideals and vertex flags](ModularVertexFlags/README.md) — AI-assisted informal proof of polynomial transport under bounded modular indecomposable multiplicity, with a characteristic comparison.
+<!-- modular-vertex-flags:end -->
