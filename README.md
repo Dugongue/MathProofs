@@ -20280,3 +20280,10 @@ Over every fixed finite field the entire determinant problem persists on concise
 
 [Proof](QuarticRotation/README.md) gives conditional realization of any computably enumerable set of positive odd times. Every even power admits a common rational point. All nonzero intersections are terminal Fano with index one and nonempty étale Brauer–Manin sets.
 <!-- quarticrotation-proof:end -->
+
+
+<!-- unitorbit-proof:start -->
+### Exact and approximate rational nearest points on one smooth rational affine cubic
+
+[Proof](UnitOrbit/README.md) gives unit spheres centred on one fixed circle. The distance is always one. Approximate rational minimizers have a uniform polynomial height bound, while the rational centres admitting exact rational minimizers can conditionally form any computably enumerable subset.
+<!-- unitorbit-proof:end -->
