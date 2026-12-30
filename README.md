@@ -20618,3 +20618,8 @@ Over every fixed finite field the entire determinant problem persists on concise
 <!-- rigid-flow-diagrams:start -->
 [Rigid comparison by orbital flows and matroid circuits](RigidFlowDiagrams/README.md) — AI-assisted informal reduction for binary elementary abelian actions with one-dimensional pair overlaps, including unbounded parity supports.
 <!-- rigid-flow-diagrams:end -->
+
+
+<!-- anchored-partitions:start -->
+[Graph transport through overlapping anchored partitions](AnchoredPartitions/README.md) — AI-assisted informal proof using directed residuals, simultaneous child partitions and a tuple orbit bound for automorphism groups.
+<!-- anchored-partitions:end -->
