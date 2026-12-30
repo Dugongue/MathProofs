@@ -20107,3 +20107,10 @@ Over every fixed finite field the entire determinant problem persists on concise
 
 [Proof](FixedDimensionSystems/README.md) keeps the smooth projective rational varieties in one dimension independent of the input and of the bilinear map. A reflection gives local isomorphisms for every allowed assignment. The templates use products and placement of centres with unbounded Picard ranks.
 <!-- fixeddimensionsystems-proof:end -->
+
+
+<!-- signedgeneraltype-proof:start -->
+### Simultaneous freeness of signed general-type inputs via intrinsic ordered covers
+
+[Proof](SignedGeneralType/README.md) treats any signed sum with a general-type term among its highest-dimensional terms in dimension at least two. It gives a simultaneous criterion by recovering the colored permutation action from the ordered product.
+<!-- signedgeneraltype-proof:end -->
