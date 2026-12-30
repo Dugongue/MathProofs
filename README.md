@@ -20349,3 +20349,10 @@ Over every fixed finite field the entire determinant problem persists on concise
 
 [Proof](SharperTrees/README.md) lowers the sufficient bound from 208 to 18 variables by degenerating several evaluation constraints simultaneously and keeping the prescribed orders in the mixed polar estimate. Applies to every smooth cubic in this range and every positive degree.
 <!-- sharpertrees-proof:end -->
+
+
+<!-- proof-JointTensorDescent:start -->
+### Joint determinant tests for tensor isomorphism
+
+[Guide and proof notes](JointTensorDescent/DescentGuide.md). A fixed source with bilinear data over an odd finite field admits arithmetic branching programs for its joint determinant profile. With spanning projective lists and a bounded base on their label action, one integer about the scalar image suffices for a single ordinary comparison under the residual hypotheses. Restrictions to smaller diagrams can recover that integer even for some indecomposables with exponentially many twists. Additional results handle correlated classical actions, flags and moving blocks. The unrestricted orthogonal sign and special-linear reductions remain open.
+<!-- proof-JointTensorDescent:end -->
