@@ -19805,3 +19805,10 @@ Over every fixed finite field the entire determinant problem persists on concise
 
 [Proof](TwoParameterCones/README.md) gives the sufficient bound $n\ge 2(d-1)^2+2$ for degree $d$ cones over smooth hypersurfaces. For cubics in nine variables it treats tests killed by the twenty-third power of the maximal ideal.
 <!-- twoparametercones-proof:end -->
+
+
+<!-- fieldprofiles-proof:start -->
+### Classify bounded multisection degrees and prescribe exact residue fields
+
+[Proof](FieldProfiles/README.md) shows that a degree at a higher level forces infinitely many curves at every multiple at each lower level. This is the only restriction on degree sets through a fixed bound. Arbitrary finite lists of function fields with multiplicities are realized together with the forced contributions.
+<!-- fieldprofiles-proof:end -->
