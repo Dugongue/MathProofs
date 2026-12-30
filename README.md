@@ -20423,3 +20423,10 @@ Over every fixed finite field the entire determinant problem persists on concise
 <!-- proof-MixedOrdinary:start -->
 [Square-zero families in the monoid ring of abelian varieties](MixedOrdinary/Proof.md) uses mixed ordinary and supersingular surfaces to answer Ganz Question 9.17(2), including minimality in the five exceptional characteristics.
 <!-- proof-MixedOrdinary:end -->
+
+
+<!-- fifteentrees-proof:start -->
+### Terminality for every stable tree in fifteen cubic variables
+
+[Proof](FifteenTrees/README.md) uses a directed graph of nearest neighbours for small groups of line components. Counting Hessian minors with multiplicity lowers the sufficient number of variables to fifteen for arbitrary smooth cubics in characteristic zero.
+<!-- fifteentrees-proof:end -->
