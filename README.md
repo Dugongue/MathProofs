@@ -20363,3 +20363,10 @@ Over every fixed finite field the entire determinant problem persists on concise
 
 [Proof](ConnectedRotation/README.md) gives a smooth quartic with rational returns exactly in an arbitrarily small projective arc. Outside the arc the intersection has index two despite real points, smooth points at all finite places and nonempty étale Brauer–Manin set. This construction is unconditional.
 <!-- connectedrotation-proof:end -->
+
+
+<!-- oddrotation-proof:start -->
+### Prescribing all odd-degree point tests at finitely many rotation times
+
+[Proof](OddRotation/README.md) realizes any finite list of projective schemes on one orbit of a smooth quartic with connected rotation group. Gives an exact index formula and distinguishes index one from the existence of a rational point.
+<!-- oddrotation-proof:end -->
