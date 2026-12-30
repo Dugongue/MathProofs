@@ -19980,3 +19980,10 @@ Over every fixed finite field the entire determinant problem persists on concise
 
 [Path proof](CubicPathJets/README.md) addresses the cubic two-parameter case of Mustaţă's Question 5.10 at nine variables by a chain of polar constraints. [Sharp counts](CubicPathJets/SharpJetCounts.md) gives the exact singular-locus codimension for every local test algebra of embedding dimension at most two, flat equation maps and the minimal log discrepancies of ordinary jets.
 <!-- cubicpathjets-proof:end -->
+
+
+<!-- binarycubicmaps-proof:start -->
+### Rational singularities of binary parametrizations of smooth cubics
+
+[Proof](BinaryCubicMaps/README.md) gives integral complete intersections with rational singularities in every degree for smooth cubics in at least nine variables in characteristic zero, including the full affine schemes with common zeros. The uniform ambient bound is sharp for those affine schemes.
+<!-- binarycubicmaps-proof:end -->
