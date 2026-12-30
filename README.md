@@ -20055,3 +20055,10 @@ Over every fixed finite field the entire determinant problem persists on concise
 <!-- proof-ModularArtinMarks:start -->
 [Modular Artin marks](ModularArtinMarks/Proof.md) separates the schemes and cubic surfaces of Lin, Shinder and Zimmermann, Example 2.14, and constructs locally isomorphic rational varieties independent even in the dimension completion.
 <!-- proof-ModularArtinMarks:end -->
+
+
+<!-- effectivesurfacesums-proof:start -->
+### Freeness for effective sums including all non-uniruled surfaces
+
+[Proof](EffectiveSurfaceSums/README.md) proves that an effective sum in the maximal rationally connected base ring freely generates a normalized pre-lambda subring exactly when some term has dimension at least two. It treats ties at nested symmetric operations across all surface types.
+<!-- effectivesurfacesums-proof:end -->
