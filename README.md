@@ -20491,3 +20491,8 @@ Over every fixed finite field the entire determinant problem persists on concise
 <!-- proof-RecurrentDoubleTilings:start -->
 [Uniformly recurrent double tilings on the line](RecurrentDoubleTilings/Proof.md) proves periodicity for uniformly recurrent double tilings with separated distinct sites, allowing unbounded tiles and coincident pairs.
 <!-- proof-RecurrentDoubleTilings:end -->
+
+
+<!-- proof-QuaternionicBound:start -->
+[A uniform bound of eight via a quaternionic fourfold](QuaternionicBound/Proof.md) bounds the least dimension for a non-Hermite endomorphism ring over every characteristic-zero field, proves equality over real closed fields and gives an obstruction for torsors.
+<!-- proof-QuaternionicBound:end -->
