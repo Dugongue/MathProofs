@@ -20079,3 +20079,10 @@ Over every fixed finite field the entire determinant problem persists on concise
 <!-- proof-PrimeTwistHanner:start -->
 [Hanner stability for prime twists](PrimeTwistHanner/Proof.md) gives a parity-specific character inequality with a dimension-free approximation error and sharp dimension dependence in the stability term.
 <!-- proof-PrimeTwistHanner:end -->
+
+
+<!-- connectedbilinearsystems-proof:start -->
+### Existential isomorphism systems on connected rational varieties
+
+[Proof](ConnectedBilinearSystems/README.md) recovers disjoint centres from unmarked blowups. Using two operations on those centres, bilinear undecidability persists with smooth projective rational unknowns, automatic global birational equivalence and local isomorphism in the restricted family.
+<!-- connectedbilinearsystems-proof:end -->
