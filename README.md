@@ -19735,3 +19735,10 @@ Over every fixed finite field the entire determinant problem persists on concise
 
 [The filtration comparison](GeneralizedJetDimensions/README.md) removes the grading restriction in Mustaţă's dimension invariant and gives a tangent iteration limit. [The cone theorem](GeneralizedJetDimensions/ConeJets.md) gives a sufficient irreducibility range in Question 5.10 and covers the full necessary range for two iterations on quadrics.
 <!-- generalizedjetdimensions-proof:end -->
+
+
+<!-- localcompanions-proof:start -->
+### Everywhere locally isomorphic morphisms with independent rational images
+
+[Companion diagrams](LocalCompanions/README.md) on a single rational cubic are isomorphic at every completion and have isomorphic rational Chow motives, while their rational images can be prescribed independently among computably enumerable sets. A second construction separates rational section problems even when every rational fibre has a point.
+<!-- localcompanions-proof:end -->
