@@ -20299,3 +20299,10 @@ Over every fixed finite field the entire determinant problem persists on concise
 
 [Proof](TwoEndpoints/README.md) gives terminal evaluation fibres on smooth domains for m prescribed values, including repetitions, in degree at least 2m−1 with tangent rank at least six and n at least 254+52m. Includes an open of nodal two-point maps and the obstruction on the full compactification.
 <!-- twoendpoints-proof:end -->
+
+
+<!-- fixedendpoint-proof:start -->
+### Flat evaluation at one point on arbitrary smooth cubics
+
+[Proof](FixedEndpoint/README.md) proves the full expected jet dimension at any prescribed nonzero endpoint in degree at least two for smooth cubics in at least thirteen variables. Includes a tree bound counting degree-one components alone.
+<!-- fixedendpoint-proof:end -->
