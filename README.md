@@ -20159,3 +20159,10 @@ Over every fixed finite field the entire determinant problem persists on concise
 
 [Proof](LinearCubicBound/README.md) gives terminal complete intersections even with arbitrary quadratic and lower perturbations. The sufficient number of variables grows linearly in one plus the ratio of genus to the gap above twice the genus. The argument also controls finite local tests of bounded embedding dimension.
 <!-- linearcubicbound-proof:end -->
+
+
+<!-- highrankuniversalcubic-proof:start -->
+### Universal incidence and high tangent rank on the same rational cubic
+
+[Proof](HighRankUniversalCubic/README.md) realizes arbitrary projective incidence with arbitrarily high minimum tangent rank and terminal genus-zero stable-map stacks in every degree. Under the integer-definition hypothesis the same cubic supports universal rational distances and exact arithmetic images on extension schemes.
+<!-- highrankuniversalcubic-proof:end -->
