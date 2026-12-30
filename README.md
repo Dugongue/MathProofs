@@ -20926,3 +20926,10 @@ Informal proofs. Arithmetic applications specify their dependencies on preprints
 
 Informal proofs. The main geometric and rank identities are independent of the arithmetic and analytic preprint inputs. The applications specify dependencies on Jaswal and Ryan, Li, and Singh.
 <!-- whole-decomposition-spaces:end -->
+
+
+<!-- counting-orbits-and-interpolation:start -->
+### Counting, graph orbits and ordered interpolation
+
+[Seven informal proofs](CountingOrbitsAndInterpolation/README.md) relate unrestricted lattice parity to the cost of making degrees even in a succinct graph, and Sylow thresholds to #P membership of the number of distinct vertex-deletion cards. Ordered interpolation together with exponential SAT-oracle hardness is equivalent to a sampling property of precolored graphs. Further results give a joint complexity collapse and two oracle constructions. AI-assisted, with all three original questions still open.
+<!-- counting-orbits-and-interpolation:end -->
