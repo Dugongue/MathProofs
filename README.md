@@ -20178,3 +20178,10 @@ Over every fixed finite field the entire determinant problem persists on concise
 <!-- proof-EtaleNilradical:start -->
 [The finite étale nilradical](EtaleNilradical/Proof.md) identifies the nilradical and torsion of the finite étale subring in the stack ring and dimension completion and exhibits two degree-96 schemes over the rationals whose difference has exact order two.
 <!-- proof-EtaleNilradical:end -->
+
+
+<!-- weightedcubicbound-proof:start -->
+### Weighted tensor ranks for terminal cubic coefficient schemes
+
+[Balancing](WeightedCubicBound/README.md) and [fractional covers](WeightedCubicBound/WeightedGap.md) lower the sufficient threshold to 287 variables for degrees at least three times the genus, including arbitrary lower-degree perturbations.
+<!-- weightedcubicbound-proof:end -->
