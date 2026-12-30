@@ -20977,3 +20977,10 @@ Informal proofs. The main geometric and rank identities are independent of the a
 
 Mathematical proofs of unambiguous tensor decomposition, conditional amplification from coarse stabilizer estimates, graph order equivalences, total-path encodings and two-sided entropy bounds under a swap-order promise. Explicit tensors over every finite field have nonisomorphic stabilizers with identical permutation characters for both GL and SL.
 <!-- isomorphism-orders-and-orbit-characters:end -->
+
+
+<!-- graph-and-tensor-isomorphism-recovery:start -->
+### [Graph and tensor isomorphism recovery](GraphAndTensorIsomorphismRecovery/README.md)
+
+Mathematical proofs of optimal subgroup score ranges, recovery with one final GI query, and graph encoding by absolutely indecomposable tensors of side $n+2$. Comparing sufficiently separated stabilizer orders in promise UP even for encoded tensors differing in one coefficient is equivalent to two-sided unambiguous GI. The comparison remains open. Separate results give asymptotic symmetry probabilities and unambiguous witnesses on a high-density family of finite-field tensors.
+<!-- graph-and-tensor-isomorphism-recovery:end -->
