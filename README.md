@@ -19728,3 +19728,10 @@ Over every fixed finite field the entire determinant problem persists on concise
 
 [Quadratic twists](UniversalTwistImages/README.md) of a fixed geometric diagram realize all nested computably enumerable rational images on one cubic. [The generic fibre](UniversalTwistImages/Sections.md) can have index one and no rational point even when every rational parameter lifts.
 <!-- universaltwistimages-proof:end -->
+
+
+<!-- generalizedjetdimensions-proof:start -->
+### Generalized jet dimensions and iterated jets of cones
+
+[The filtration comparison](GeneralizedJetDimensions/README.md) removes the grading restriction in Mustaţă's dimension invariant and gives a tangent iteration limit. [The cone theorem](GeneralizedJetDimensions/ConeJets.md) gives a sufficient irreducibility range in Question 5.10 and covers the full necessary range for two iterations on quadrics.
+<!-- generalizedjetdimensions-proof:end -->
