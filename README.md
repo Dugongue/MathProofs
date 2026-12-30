@@ -19700,3 +19700,10 @@ Over every fixed finite field the entire determinant problem persists on concise
 
 [The cover theorem](GeometricCoverDegrees/README.md) prescribes any prime at least five as the first nontrivial connected geometric étale cover degree throughout the smooth hierarchy. All these schemes have trivial Albanese variety and retain the nested point tests over subfields of a fixed finitely generated field.
 <!-- geometriccoverdegrees-proof:end -->
+
+
+<!-- fixedplaneimages-proof:start -->
+### Exact rational images from one fixed linear space
+
+[Compatible morphisms](FixedPlaneImages/README.md) on the smooth extension schemes of one marked space realize arbitrary nested computably enumerable rational images. All adelic parameters lift through étale Brauer–Manin descent. The [rational chain formula](FixedPlaneImages/Flags.md) identifies rationally parametrized families on the associated flag schemes.
+<!-- fixedplaneimages-proof:end -->
