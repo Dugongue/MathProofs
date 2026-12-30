@@ -19598,3 +19598,12 @@ The fixed finite field comparison separates TI-complete classical actions from t
 - [Three simultaneous determinants with one hidden classical projection of arbitrary relative dimension](ClassicalTensorDeterminants/HiddenWidths.md)
 - [Simultaneous determinants with hidden classical actions](ClassicalTensorDeterminants/Correlated.md)
 <!-- proof-ClassicalTensorDeterminants:end -->
+
+
+<!-- cubic-arithmetic-configurations:start -->
+### Cubic equations, tensor ranks and rational configurations
+
+[Three biaffine equations](CubicArithmetic/ThreeEquations.md) have sharp finite image bounds of 18 for rational maps and 16 for polynomial maps. The joint closure reduces to determinantal plane cubics. The [image theorem](CubicArithmetic/CubicImages.md) treats single cubics and denominators. The [tensor construction](CubicArithmetic/TensorSections.md) separates point and tangent questions in two tensor orbits.
+
+The [configuration theorem](CubicArithmetic/Configurations.md) proves Hilbert irreducibility with prescribed degrees on smooth cubics under a point criterion. [Approximation](CubicArithmetic/Approximation.md) treats neighborhoods of rational configurations on surfaces. Decision and Brauer–Manin consequences specify their external arithmetic hypotheses.
+<!-- cubic-arithmetic-configurations:end -->
