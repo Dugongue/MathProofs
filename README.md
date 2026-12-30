@@ -19707,3 +19707,10 @@ Over every fixed finite field the entire determinant problem persists on concise
 
 [Compatible morphisms](FixedPlaneImages/README.md) on the smooth extension schemes of one marked space realize arbitrary nested computably enumerable rational images. All adelic parameters lift through étale Brauer–Manin descent. The [rational chain formula](FixedPlaneImages/Flags.md) identifies rationally parametrized families on the associated flag schemes.
 <!-- fixedplaneimages-proof:end -->
+
+
+<!-- terminalquartics-proof:start -->
+### Terminal Fano quartics and parity of rational configurations
+
+[The jet theorem](TerminalQuartics/README.md) gives a fixed family of terminal Fano quartics with undecidable rational point existence under the cited integer definition. Every ordinary jet scheme is terminal. On the smooth locus and on resolutions, [unordered configurations](TerminalQuartics/EvenFields.md) admit rational points exactly in even degrees, with weak approximation and the Hilbert property in those degrees.
+<!-- terminalquartics-proof:end -->
