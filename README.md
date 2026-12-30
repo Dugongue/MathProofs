@@ -20382,3 +20382,8 @@ Over every fixed finite field the entire determinant problem persists on concise
 
 [Proof](GenusGap/README.md) shows that every such integral curve is either a plane cubic from a direct summand or has normalization of genus at least seven. The argument treats repeated kernels separately.
 <!-- genusgap-proof:end -->
+
+
+<!-- proof-FiniteCylinderRigidity:start -->
+[Periodicity on finite cylinders up to changes of labels](FiniteCylinderRigidity/Proof.md) proves a common period for all tiling masks and spectral projections of a measurable set on a finite abelian cylinder, and rational spacings for tiling sites that share a vertical layer.
+<!-- proof-FiniteCylinderRigidity:end -->
