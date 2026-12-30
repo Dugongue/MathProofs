@@ -20465,3 +20465,10 @@ Over every fixed finite field the entire determinant problem persists on concise
 
 [Proof](VectorFree/README.md) gives a sufficient freeness criterion using the absence of vector fields or one-forms on the finite covers of a canonical open. Includes a birational product refinement and a simultaneous criterion.
 <!-- vectorfree-proof:end -->
+
+
+<!-- mixedabelian-proof:start -->
+### Simultaneous free tails for signed abelian classes of different dimensions
+
+[Proof](MixedAbelian/README.md) characterizes joint freeness of symmetric powers from order two on by independence of the input rows for abelian varieties of dimensions at least three. Also determines differential relations after rational substitutions.
+<!-- mixedabelian-proof:end -->
