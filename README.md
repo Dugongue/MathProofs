@@ -19917,3 +19917,10 @@ Over every fixed finite field the entire determinant problem persists on concise
 
 [Proof](FreeSymmetricOperations/README.md) recovers nested products and symmetric powers, including repeated factors. One smooth projective geometrically integral variety with ample canonical bundle of dimension at least two gives a free generator. Arbitrary finite ranks occur on locally isomorphic extension schemes of one cubic.
 <!-- freesymmetricoperations-proof:end -->
+
+
+<!-- maximalfreerank-proof:start -->
+### Maximal free rank along a rational curve of marks on one cubic
+
+[Proof](MaximalFreeRank/README.md) realizes a free normalized pre-lambda subring of maximal cardinal rank over every subfield of the complex numbers. The same cubic and pencil work over all the fields, and independence persists modulo the affine line and over the complex numbers.
+<!-- maximalfreerank-proof:end -->
