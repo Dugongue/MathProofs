@@ -19903,3 +19903,10 @@ Over every fixed finite field the entire determinant problem persists on concise
 
 [Proof](RationalQuotientSeries/README.md) transfers algebraic independence to smooth projective total spaces over bases of dimension at least two and nonnegative Kodaira dimension, including uniruled examples with no positive holomorphic forms. A single field-valued motivic measure retains differential independence.
 <!-- rationalquotientseries-proof:end -->
+
+
+<!-- symmetricsections-proof:start -->
+### Independent decision problems for symmetric sections on a single rational cubic
+
+[Proof](SymmetricSections/README.md) assumes the integer definition over the rationals. It prescribes the upper half of a bounded interval of symmetric section tests, including the normalization of each multisection. Existence of a rationally parametrized multisection can be undecidable even when a symmetric section always exists.
+<!-- symmetricsections-proof:end -->
