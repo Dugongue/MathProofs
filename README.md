@@ -21085,3 +21085,10 @@ Informal proofs for review give deterministic polynomial-time special-linear com
 
 Informal proofs for review give exact unambiguous polynomial-time GL and SL comparison counts on a domain containing every three-tensor of bounded slice rank in odd characteristic. A separate deterministic decision theorem covers bounded matrix ranks in one contraction space over every finite field. Further results concern projective marks, noncentral scalar symmetries and short lists of possible stabilizer orders. Unrestricted two-sided unambiguity remains open.
 <!-- tensor-comparison-by-slice-rank-and-symmetry:end -->
+
+
+<!-- prime-fields-and-tensor-stabilizer-orders:start -->
+### [Prime fields and tensor stabilizer orders](PrimeFieldsAndTensorStabilizerOrders/README.md)
+
+Informal proofs for review give single-extension order recovery, a parsimonious reduction from ordinary tensor comparison to special-linear comparison on consecutive prime-field formats, and a characterization of unambiguous order computation by one-sided recognition of proper powers. Further results concern connected point counts, jet dimensions and determinant tests on hidden systems of lines. The unrestricted two-sided unambiguity question remains open.
+<!-- prime-fields-and-tensor-stabilizer-orders:end -->
