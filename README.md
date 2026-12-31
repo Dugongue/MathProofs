@@ -21282,3 +21282,16 @@ The first inequality is the [earlier uniform guarantee](PhysicalTernary/Dual.md)
 * [Rotated inputs](TernaryPhaseOptimum/Rotation.md). Balanced mixing is forced at the joint minimum. The unbiased subfamily at the sharp selected-sum bound classifies the quaternionic spectral minimizers.
 * [Incidence factorization](TernaryPhaseOptimum/Incidence.md). For arbitrary outcome counts, visibility equals a reciprocal squared factorization norm after taking the worst labeling. The ternary comparison becomes a trace norm inequality on 81 incidences with unrestricted block sizes.
 <!-- ternary-phase-optimum-20261231:end -->
+
+
+<!-- symmetric-subrank-graph-symmetry-forests:start -->
+### Symmetric subrank, graph multiplicities and graphical groups
+
+- [Generic symmetric subrank](TensorSubrankAndGraphSymmetry/GenericSymmetric.md) gives the exact codimension of the subrank loci for homogeneous forms over algebraically closed fields when the degree is at least three and is not a pure power of the characteristic. The cubic upper bound of Biaggi, Draisma, de Nooij and van Santen is attained except for the characteristic-two exception in seven variables under their degree hypothesis.
+- [Symmetric subrank gaps](TensorSubrankAndGraphSymmetry/SymmetricGaps.md) shows that ordinary subrank and symmetric border subrank can both grow linearly while exact symmetric subrank grows only as the square root, already for complex cubics. Matching quadratic upper bounds include direct sums.
+- [Multiplicities and graph symmetry](TensorSubrankAndGraphSymmetry/GraphSymmetry.md) treats Grochow and Urisman’s Question 1.8 up to complementation at all sufficiently large prime-power orders, against arbitrary rival graphs. The general question remains open.
+- [Rooted forests and class numbers](TensorSubrankAndGraphSymmetry/Forests.md) answers Rossmann and Voll’s Questions 1.7 and 1.8 for simple graphs. The formulas give coefficient positivity, local and global pole orders, and connected counterexamples to the proposed integrality properties with unbounded denominators.
+- [Finite special linear groups](TensorSubrankAndGraphSymmetry/FiniteTriples.md) gives an optimal third factor of size $s^3-1$ over the field of size $s^2$ in dimension two with the two opposite unitriangular groups fixed. A recursive construction gives a pseudo-exponent bound tending to $12/5$ in an iterated limit. It gives no new bound on the matrix multiplication exponent.
+
+These are written proofs for independent review, without formal verification or a claim of priority.
+<!-- symmetric-subrank-graph-symmetry-forests:end -->
