@@ -21123,3 +21123,15 @@ Under the preliminary Cheraghchi–Lyu compression bounds, a network of bit widt
 
 Informal mathematical proofs. The notes specify their dependencies on recent preprints and distinguish the results from formal verification.
 <!-- joint-tests-and-rank-profiles:end -->
+
+
+<!-- spectral-rates-and-rank-tables:start -->
+### Spectral rates and rank tables
+
+* [Quantum graph colourings](SpectralRatesAndRankTables/Spectrum.md). Projective rank is the exact OR-power colouring rate for both quantum and entanglement-assisted strategies. Its complement gives the greatest element of both graph spectra. The commuting analogue uses tracial rank.
+* [Strong-product amplification](SpectralRatesAndRankTables/Activation.md). An auxiliary-graph formula for the same spectral maximum, and complementary graphs with independently prescribed computability degrees despite identical transmission rates.
+* [Matroid periods](SpectralRatesAndRankTables/Periods.md). Simultaneous control of multilinear widths and entropy exponents for one 3-connected rank-three matroid, with arbitrary fixed powers of the characteristic in the period bound.
+* [Rank over function fields](SpectralRatesAndRankTables/FunctionFields.md). A single pencil with a computably enumerable complete minimum-rank problem over one curve function field, even with geometrically isomorphic minimum decomposition schemes.
+
+Informal proofs. Each note specifies the results it uses from preprints.
+<!-- spectral-rates-and-rank-tables:end -->
