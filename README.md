@@ -21215,3 +21215,10 @@ The dimension-free convergence question in [Designolle, Section VI.B](https://ar
 * [Finite separation](TernaryMeasurementGap/Finite.md). Allowing all nine projections gives a strictly better universal guarantee by level 100.
 * [Operator-algebra proof](TernaryMeasurementGap/Gap.md). A second proof via tracial states and five moments also gives a uniform gap for the maximum selected-sum norm.
 <!-- ternary-measurement-gap-20261231:end -->
+
+
+<!-- fluid-observations-and-composition:start -->
+### [One velocity sensor, composition of germs and singular dynamics](FluidObservations/README.md)
+
+Informal proofs. Regular Navier–Stokes measurements realize arbitrary finite jets with zero constant terms, all finite local real algebras with real residue field, and a free group of continuum rank whose nonidentity words are differentially algebraically independent. A separate tensor theorem gives sharp extraction bounds from matching measurements. Applications to blowup, zeta germs, Newtonian evolution and collapse clocks identify their preprint dependencies.
+<!-- fluid-observations-and-composition:end -->
