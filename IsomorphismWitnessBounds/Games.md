@@ -1,0 +1,35 @@
+# Globally unambiguous alternation from one source group
+
+GI belongs to unambiguous alternating polynomial time by [Crasmaru, Glaßer, Regan and Sengupta, Corollary 3](https://cse.buffalo.edu/~regan/papers/pdf/CGRS04.pdf#page=9). We give a quantitative game using only the source group, with short games on structural promises.
+
+Use the global uniqueness convention. At every winning position for the player about to move there must be exactly one winning next choice. This includes positions following incorrect guesses. Each move below is a polynomial-length string, or a block of binary moves by the same player. If at most one whole string wins, then after any partial prefix at most one bit can lead to a winning completion. Write $\mathrm{AU}\Sigma^p_k$ for the convention with at most $k$ blocks starting existentially. When $k$ depends on the input length we state the block bound directly.
+
+**Theorem 1.** Suppose a polynomial-time procedure supplies a list of $l$ possible values of the subgroup score $\rho$ of $\operatorname{Aut}(X)$ from [Queries, Section 2](Queries.md). Given a second graph $Y$, **either** isomorphism or nonisomorphism has a globally unambiguous game starting existentially with at most $l+1$ blocks. The same holds for any polynomial-time predicate of the full source table and the least transporter, with a distinct symbol for absence. Only $X$ needs the list promise.
+
+In particular, writing $v\ge1$ for the source vertex count and $b(v)$ for binary digit sum, the following bounds hold.
+
+* Both answers have at most $\lfloor(3v-1)/2\rfloor-b(v)+2$ blocks in general.
+* A primitive source group gives $O(\log^2(v+2))$ blocks by [Queries, Theorem 4](Queries.md). A transitive source group admitting a polylogarithmic number of blocks with primitive induced action of a block stabilizer has a polylogarithmic bound.
+* If a polynomial-time upper bound $U$ satisfies $|\operatorname{Aut}(X)|\le U\le 2^h|\operatorname{Aut}(X)|$ for a known nonnegative integer $h$, the bound is $h+2$ blocks, using the log-order score instead. For constant $h$ this gives both answers in $\mathrm{AU}\Sigma^p_{h+2}$ on the promise.
+
+**Proof.** For a general relation with a nonempty set of candidates, assume a unique highest-scoring candidate with scores in $[1,k]$. To test a predicate on this maximum, the first player must propose a candidate satisfying the predicate. Subsequently the players must propose valid candidates of strictly increasing score, without any further predicate test. An invalid move loses. At score $k$ the last valid player wins immediately. From any previous score below the actual maximum, the unique winning continuation is to play the maximum itself. Any other legal choice allows the opponent to play it. At or above the maximum there is no legal continuation. This proves global uniqueness including the first move. There are at most $k$ blocks even counting an invalid last move.
+
+For graphs take a canonical table of a subgroup $H\le\operatorname{Aut}(X)$, with the checks in [Queries](Queries.md). Include a bit $f$. For $f=0$ attach no other data. For $f=1$ require an isomorphism $g:X\to Y$ least in $gH$. This condition is polynomial-time checkable by greedy minimization on permutation cosets. Order the distinct list entries increasingly. Let $j(H)$ be the number at most $\rho(H)$. Use score
+$$
+j(H)+f.
+$$
+Exclude the zero score. At the full group the first term is positive and strictly higher than at any proper subgroup, since the true score is listed. The bit cannot exceed the true answer. The full table with that bit uniquely wins, since all transporters are a single coset of the full source group. Its score lies in $[1,l+1]$. No information about the target group has been used.
+
+For unrestricted graphs list the integers from zero to $\rho(S_v)$ by [the subgroup score theorem](../GraphAndTensorIsomorphismRecovery/Recovery.md). For the last assertion replace $\rho(H)$ by $\lfloor\log_2|H|\rfloor$, using the $h+1$ integers ending at $\lfloor\log_2 U\rfloor$. Every proper subgroup has index at least two, as required. Deterministic cases, including different vertex counts, need no game. $\square$
+
+The same proof with all candidates restricted to $f=1$ gives the positive decision in at most $l$ blocks, by scoring with $j(H)$ alone. On a negative input no legal initial choice exists. More generally, for a polynomial-time membership test for the source permutation image and a polynomial-time feasibility test for a proposed label bijection whose feasible set is a coset of that image, the entire theorem applies to those labels. In particular it applies to both line-arrangement tensor comparisons in [Tensors, Section 2](Tensors.md), with deterministic ordered codes and a list for the relevant permutation image. With unambiguously certified preliminary frame data, include the unique frame certificates in every candidate. In the full-range bound one needs only the label count, irrespective of field size.
+
+## Adaptive computations
+
+**Theorem 2.** A polynomial-time unambiguous GI-oracle machine has a globally unambiguous simulation starting existentially. After one initial block, the number of further blocks is at most the sum of $\rho(S_{v_i})+1$ over the queries on the guessed path, where $v_i$ is the source size. The bound includes globally incorrect paths, subject to the original polynomial clocks. The same works with the shorter $l_i$ in place of $\rho(S_{v_i})+1$ if the list guarantees hold on every possible guessed query.
+
+**Proof.** In the first block guess the padded original choices and a valid positive-score record of Theorem 1 for each question as it arises. Use its bit as the oracle answer. Require the simulated path to accept. Freeze the entire list of questions now, including those off the true path. The opponent can replace the vector of records by any feasible vector for **these fixed questions** of strictly greater total score. Subsequent players do the same. They need not maintain transcript consistency or the simulated acceptance condition.
+
+The product has a unique maximum vector, with all full source groups and correct answers for the frozen questions. Hence after any first block the continuation game is globally unambiguous by the preceding argument. The initial block wins precisely if no improvement is possible. Then induction on the queries forces the true adaptive transcript, and unambiguity of the original machine forces uniqueness of the winning initial block. Each coordinate has score from $1$ through $l_i+1$, so the total remaining increase is at most $\sum_i l_i$. End immediately at the upper bound, allowing for a last invalid move as in Theorem 1. The empty list is immediate. $\square$
+
+In particular this gives a direct proof of $\mathsf{UP}^{\rm GI}\subseteq\mathsf{UAP}$ with an explicit alternation count. The qualitative containment also follows from the cited self-lowness theorem and GI membership. The game permits alternate challenges, so it does not establish ordinary unambiguous nondeterministic polynomial time.

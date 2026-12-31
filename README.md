@@ -20998,3 +20998,10 @@ Ordinary tensor isomorphism reduces to comparison of associative multiplication 
 
 Exponentially many rigid cubic graphs agree through linear Weisfeiler–Leman dimension. Simultaneous fixed-point tests separate at every arity for graph and tensor stabilizers, with a linear threshold for special-linear cubes. Further proofs give determinant-image reconstruction, two-instance amplification, graph canonization and tensor certificates with polynomial advice under a blockwise kernel bound. Informal proofs for review.
 <!-- refinement-and-tensor-stabilizers:end -->
+
+
+<!-- isomorphism-witness-bounds:start -->
+### [Witness counts for graph and tensor isomorphism](IsomorphismWitnessBounds/README.md)
+
+Both answers to graph and dense finite-field tensor isomorphism admit linear ambiguity with near-linear advice, including special-linear comparison. Adaptive comparisons and exact orders have public-coin Poisson laws and an accepting-path bijection using two final parallel questions in NP intersect coAM. Further results cover unambiguous alternating games and recovery from one individualization path. Informal proofs for review.
+<!-- isomorphism-witness-bounds:end -->
