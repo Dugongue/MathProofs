@@ -21163,3 +21163,10 @@ Informal proofs for review. Exact unambiguous GL and SL transporter counts under
 
 Informal proofs for review. Nine tensor profiles, their graph and automorphism refinements, a determinant image criterion and compact group transfers. Separate proposed dichotomies for deciding and counting epimorphisms onto fixed finite groups. The unrestricted tensor placements in UP and coUP remain open here.
 <!-- tensor-unambiguity-worlds:end -->
+
+
+<!-- proofatlas-32-review-v36:start -->
+### [ProofAtlas · 32 mathematical questions](ProofAtlas-32-Review/README.md)
+
+A counterexample to eventual integral Chabauty–Kim equality with reduced horizontal boundary, a characteristic-three symmetric subrank theorem, a uniform deletion-channel lower bound and further partial results. The review distinguishes the exact questions from auxiliary statements and records which computations remain unverified.
+<!-- proofatlas-32-review-v36:end -->
