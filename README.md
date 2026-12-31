@@ -21182,3 +21182,17 @@ Four informal mathematical proofs.
 * [Graph colouring](VisibilityAndSubrank/Graph.md). Exact projective and commuting colourings cost at most $40\log(2N)$ times the corresponding projective or tracial rank on any nonempty graph with $N$ vertices.
 * [Truncated free algebras](VisibilityAndSubrank/Tensor.md). The geometric border subrank of ordered multiplication is determined in every characteristic for at least two generators and truncation length below the number of inputs. This includes the exceptional binary case and a product theorem off that exception. The saturated construction in higher tangent dimension uses An Ju's theorem.
 <!-- visibility-and-subrank-20261231:end -->
+
+
+<!-- measurement-limits-subrank-20261231:start -->
+### Measurement limits, tensor subrank and graph colouring with memory
+
+Informal proofs.
+
+* [Ordinary subrank](MeasurementLimitsAndSubrank/Ordinary.md). An exact formula over every field for ordered multiplication in a free algebra on at least two generators truncated below the number of inputs. Together with the [geometric formula](VisibilityAndSubrank/Tensor.md) this determines when the two values differ.
+* [Universal parent rules](MeasurementLimitsAndSubrank/Selected.md). For every fixed complex dimension $d\ge2$, the generalized visibility of kernels using only the selected rays tends to $2/(d+1)$ as the number of settings grows. This gives a strict gap at all degrees for the fixed-dimension rank-one prescription discussed by [Designolle](https://arxiv.org/abs/2509.10381v4). The dimension-free fixed-outcome question remains separate.
+* [Effective rank and steering](MeasurementLimitsAndSubrank/Ranks.md). Sharp asymptotics through the constant term over the real and complex fields for fixed $r$ with $r\|E\|\le\operatorname{tr}E$. Section 8 computes the visibility ratios for growing dimension and number of settings. A [rank-one argument](MeasurementLimitsAndSubrank/White.md) gives a quantitative error estimate.
+* [Graph colouring with memory](MeasurementLimitsAndSubrank/Memory.md). Dispersion, a criterion for its vanishing, both interior error exponents and moderate deviations for exact colouring on retained words of OR powers, including hidden Markov sources with positive hidden transitions.
+
+**Prior work on the [harmonic asymptote](VisibilityAndSubrank/Harmonic.md).** Xiapeng Huang's [exact steering threshold](https://doi.org/10.5281/zenodo.25527029) implies the stronger exact generalized value $H_d/d$ in all sufficiently large complex dimensions by marginal domination and the basis upper bound.
+<!-- measurement-limits-subrank-20261231:end -->
