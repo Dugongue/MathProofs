@@ -21239,3 +21239,16 @@ The exact infimum over all finite dimensions is open in these notes.
 * [Sharp selected-sum theorem](PhysicalTernary/Angles.md). Among pairwise unbiased ternary triples of arbitrary rank, the smallest possible maximum norm of a selected sum is the ordinary qutrit value. Two minimizers with the same ranks in dimension six have different physical visibilities.
 * [Orientation and splitting](PhysicalTernary/Unbiased.md). If the orientation spaces of a pair reduce the third measurement, a pairwise unbiased triple splits into qutrit triples and has explicit generalized and white-noise thresholds.
 <!-- physical-ternary-visibility-20261231:end -->
+
+
+<!-- lie-exponents-and-ramsey-problems:start -->
+### Lie exponents, graph multiplicities and Ramsey problems
+
+- [Lie exponents](LieExponentsAndRamseyProblems/LieExponents.md) tend to 2 in a family of centerless solvable groups. For split real semisimple groups the exponent is finite in ranks at least two, with exact values through rank three. This concerns the Lie invariant alone.
+- [Graph multiplicities](LieExponentsAndRamseyProblems/Paley.md) determine Paley and cubic Paley graphs up to isomorphism and complementation, as well as every graph admitting a one-dimensional affine rank-three action of degree at least $2^{20}$. The general multiplicity question remains open.
+- [Group varieties](LieExponentsAndRamseyProblems/GroupVarieties.md) give a negative answer to Qiao’s Question 4.3 and a classification of the varieties satisfying the alternative on finite members, with rank measured by the minimum number of generators.
+- [Multilinear Ramsey bounds](LieExponentsAndRamseyProblems/MultilinearRamsey.md) of order $s^{d-1}t^d$ hold uniformly over arbitrary fields for alternating spaces and general multilinear boxes, for fixed $d$ as $s,t$ grow.
+- [Isotropic decompositions](LieExponentsAndRamseyProblems/Chromatic.md) give a chromatic polynomial with an explicit first correction to the ordinary graphical specialization.
+
+These are written mathematical proofs without formal verification. No priority claim is made.
+<!-- lie-exponents-and-ramsey-problems:end -->
