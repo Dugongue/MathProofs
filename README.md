@@ -21092,3 +21092,8 @@ Informal proofs for review give exact unambiguous polynomial-time GL and SL comp
 
 Informal proofs for review give single-extension order recovery, a parsimonious reduction from ordinary tensor comparison to special-linear comparison on consecutive prime-field formats, and a characterization of unambiguous order computation by one-sided recognition of proper powers. Further results concern connected point counts, jet dimensions and determinant tests on hidden systems of lines. The unrestricted two-sided unambiguity question remains open.
 <!-- prime-fields-and-tensor-stabilizer-orders:end -->
+
+
+<!-- path-counts-signed-quartics:start -->
+- [Accepting paths, signed quartics and tensor powers](PathCounts/README.md). Informal proofs transfer path counts to one smooth quartic in a symmetric integer box and to rank-one matrices with known optimal rank. They give an all-degree Hilbert product formula, exact integer tensor comparisons and a conditional space saving for networks of slow average growth. The signed result assumes Ganz’s natural-box theorem. The space transfers cite Cheraghchi and Lyu.
+<!-- path-counts-signed-quartics:end -->
