@@ -21222,3 +21222,20 @@ The dimension-free convergence question in [Designolle, Section VI.B](https://ar
 
 Informal proofs. Regular Navier–Stokes measurements realize arbitrary finite jets with zero constant terms, all finite local real algebras with real residue field, and a free group of continuum rank whose nonidentity words are differentially algebraically independent. A separate tensor theorem gives sharp extraction bounds from matching measurements. Applications to blowup, zeta germs, Newtonian evolution and collapse clocks identify their preprint dependencies.
 <!-- fluid-observations-and-composition:end -->
+
+
+<!-- physical-ternary-visibility-20261231:start -->
+### Physical visibility of three ternary measurements
+
+Let $h>1$ satisfy $h^3-h=2/9$. These informal proofs give
+$$
+ (1+h)/3+10^{-32}\ \le\ \chi^g_3(3)\ <\ 12/17 .
+$$
+The exact infimum over all finite dimensions is open in these notes.
+
+* [Quantitative lower bound](PhysicalTernary/Dual.md). Full-context sums of squares at level 50 give an explicit uniform improvement over the selected-projection value.
+* [Six-dimensional upper bound](PhysicalTernary/Examples.md). Weighted tests on three rank-two projective measurements beat the usual qutrit mutually unbiased triple.
+* [Symmetry reduction](PhysicalTernary/Symmetry.md). Three real variables suffice for the exact dual optimum of a family on complex dimension six. The strict upper bound also holds for a pairwise unbiased member.
+* [Sharp selected-sum theorem](PhysicalTernary/Angles.md). Among pairwise unbiased ternary triples of arbitrary rank, the smallest possible maximum norm of a selected sum is the ordinary qutrit value. Two minimizers with the same ranks in dimension six have different physical visibilities.
+* [Orientation and splitting](PhysicalTernary/Unbiased.md). If the orientation spaces of a pair reduce the third measurement, a pairwise unbiased triple splits into qutrit triples and has explicit generalized and white-noise thresholds.
+<!-- physical-ternary-visibility-20261231:end -->
