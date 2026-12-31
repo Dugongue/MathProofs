@@ -21314,3 +21314,10 @@ These four informal proofs concern the [81-edge inequality](TernaryPhaseOptimum/
 * [Finite groups](TernaryIncidenceBounds/Covers.md). Inverse visibilities of a fixed sequence of finite regular actions increase to the unrestricted supremum, with a quantitative approximation for each fixed label size.
 * [Decomposition at the selected-sum threshold](TernaryIncidenceBounds/Splitting.md). For two mutually unbiased ternary projective measurements and one fixed unbiased third projection at the sharp threshold, all summands can be taken in complex dimension three or six.
 <!-- ternary-incidence-bounds-20261231:end -->
+
+
+<!-- few-witnesses-and-small-supports:start -->
+### [Small-support graph symmetries and tensor comparison certificates](FewWitnessesAndSmallSupports/README.md)
+
+Informal proofs for review. A uniform verifier has at most singly exponential ambiguity in the number of graph vertices, with a subexponential bound for primitive vertex orbit actions. Tensor comparison has an exact witness count under a local nilpotence bound and polynomial residual index. Separate results give parallel total UP queries and smart query bounds on specified families. Unrestricted FewP remains open here.
+<!-- few-witnesses-and-small-supports:end -->
