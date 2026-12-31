@@ -21097,3 +21097,10 @@ Informal proofs for review give single-extension order recovery, a parsimonious 
 <!-- path-counts-signed-quartics:start -->
 - [Accepting paths, signed quartics and tensor powers](PathCounts/README.md). Informal proofs transfer path counts to one smooth quartic in a symmetric integer box and to rank-one matrices with known optimal rank. They give an all-degree Hilbert product formula, exact integer tensor comparisons and a conditional space saving for networks of slow average growth. The signed result assumes Ganz’s natural-box theorem. The space transfers cite Cheraghchi and Lyu.
 <!-- path-counts-signed-quartics:end -->
+
+
+<!-- tensor-comparison-by-contraction-and-orbits:start -->
+### [Tensor comparison by contraction and orbits](TensorComparisonByContractionAndOrbits/README.md)
+
+Informal proofs for review give deterministic exact counts at polynomial successive orbit sizes and unambiguous counts for projective block actions with determinant conditions. A one-sided test of a format-dependent digit characterizes exact unambiguous counting using stabilizers for GL and an allowed set of at most two images for SL. Separate weighted-network bounds rely on the preliminary Cheraghchi–Lyu compression lemmas. Unrestricted membership in UP and coUP is unresolved.
+<!-- tensor-comparison-by-contraction-and-orbits:end -->
