@@ -21142,3 +21142,10 @@ Informal proofs. Each note specifies the results it uses from preprints.
 
 Informal proofs for review give unambiguous comparison counts for hidden Singer, orthogonal and symplectic actions. An ordinary TI decision oracle suffices for exact counting on the Singer family with polynomial intrinsic field size. Separate results encode unique maxima in two binary rank-one counts and give sufficient tests for selecting full stabilizer records. The unrestricted reductions and membership in UP and coUP remain open.
 <!-- unique-maxima-and-tensor-symmetries:end -->
+
+
+<!-- rank-one-populations-and-unique-maxima:start -->
+### [Rank-one populations and unique maxima](RankOnePopulationsAndUniqueMaxima/README.md)
+
+Informal proofs for review. A deterministic polynomial-time algorithm finds affine solution flats attaining the noncommutative rank bound for quadratic systems over finite fields of characteristic two. Applications include restricted tensor transporters, exact rank-one population gaps and sufficient tests for unambiguous optimization. The two tensor applications using unique maxima assume the corresponding M placements. Unrestricted UP and coUP membership remains open here.
+<!-- rank-one-populations-and-unique-maxima:end -->
