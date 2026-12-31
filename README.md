@@ -21259,3 +21259,10 @@ These are written mathematical proofs without formal verification. No priority c
 
 Informal proofs for review. A polynomial bound on the defining-characteristic part of the index in one mode gives exact unambiguous GL and SL counts on qualifying pairs over arbitrary finite fields. A fixed-field variant permits exponential index. Either polarity of the middle binary digit suffices for full order recovery. Unrestricted two-sided unambiguity remains open.
 <!-- tensor-stabilizer-orders-hidden-flags:end -->
+
+
+<!-- projective-schemes-and-limits:start -->
+### [Projective schemes, local observations and scaling limits](ProjectiveSchemesAndLimits/README.md)
+
+Informal proofs realizing arbitrary projective schemes as spaces of 3-planes on smooth Fano intersections of quadrics and, over the rationals after coefficient extension, as invariant Grassmannians of smooth rational affine cubics. Further results give a local-to-global failure of arbitrary index and a sharp sampling theorem for regular Navier–Stokes solutions. The vacuum and Newtonian applications specify their preprint assumptions.
+<!-- projective-schemes-and-limits:end -->
