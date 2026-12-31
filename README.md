@@ -21385,3 +21385,10 @@ Informal proofs for review. A short list of pinned vertices gives sublinear nond
 
 These are written proofs for independent review, without formal verification or a claim of priority.
 <!-- tensor-graph-invariants-lie-exponents:end -->
+
+
+<!-- cubic-chains-fluid-traces:start -->
+### [Cubic chains and fluid traces](CubicChainsAndFluidTraces/README.md)
+
+One Navier–Stokes observation gives two classifications on the same fields. At time zero, polynomial-time canonization of finite excitations is equivalent to $\mathsf P=\mathsf{NP}$, with a uniform oracle version. At infinity, existence of a real direction with decay $o(t^{-3/2})$ under one linear constraint is complete analytic in its slope. At designated primes the passing directions encode exactly the infinite chains of pairings on one cubic. Six informal proofs also give a sharp exceptional dimension for the initial trace and a classification of strong approximation for a family with undecidable integral solubility.
+<!-- cubic-chains-fluid-traces:end -->
