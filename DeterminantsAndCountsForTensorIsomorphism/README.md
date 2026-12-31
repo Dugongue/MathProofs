@@ -1,0 +1,21 @@
+# Determinants and exact counts for finite-field tensor isomorphism
+
+Informal, AI-assisted proofs for review. No priority or formal verification claim is made. The general linear (GL) and special-linear (SL) actions have independent changes of basis in the three named spaces. Fields are explicitly presented. Complexity bounds use the dense input length, including the bit length of field elements. **Unrestricted membership in $\mathsf{UP}\cap\mathsf{coUP}$ remains open here for both actions.**
+
+## Fixed slice count, arbitrary matrix sizes and arbitrary finite fields
+
+1. [Deterministic special-linear comparison](Determinants.md) gives a polynomial-time decision algorithm for every fixed number of rectangular matrix slices. It permits any three prescribed nonzero determinant values and gives the extension degrees admitting comparison by Frobenius cycle lengths. It does not require finite-field factorization. A more general theorem treats varying diagrams with a bounded number of external parameters and determinant equations.
+2. [Rational determinant images](Images.md) recovers the entire coset of determinant triples, with total unambiguous polynomial time for the function. The proof separates a finite character image from a full-dimensional geometric image. In the latter case the number of components of the special-linear stabilizer bounds the powers needed to cover all rational possibilities.
+3. [Counting comparisons](Counts.md) computes the ordinary count from the projected algebraic group on the slice space and restores arbitrary simultaneous determinant conditions. The count including zero belongs to total $\mathsf{FUP}$. This gives both decisions in $\mathsf{UP}\cap\mathsf{coUP}$.
+
+The last two results extend to an intrinsic recursive family with **all three dimensions unbounded**. Its reductions are support restriction, primitive centroid summands with their intrinsic fields, and replacement of a large slice space by its annihilator. The test must terminate successfully on every branch. No decomposition, preferred bases or field maps need be supplied. The image and counting algorithms are deterministic polynomial time at polynomially bounded characteristic.
+
+The main fixed-dimensional ingredients are the [ordinary rank test](../DeterministicSliceComparisonAndGeometricComponents/OrdinaryComparison.md) and [component algebra](../DeterministicSliceComparisonAndGeometricComponents/Components.md). For the SL step, strict lifts may be disconnected. A family of isomorphisms meeting every geometric fiber and an integer lattice of determinant characters together retain the components needed for rational descent.
+
+## Further comparisons when dimensions grow
+
+* [Permuting adjoint factors](Moving.md) gives total $\mathsf{FUP}$ counts on a recognizable family where each simple module occurs at most once per input radical grade. A flag test on common relations or on the shared output replaces a bound on factor permutations. The test beyond multiplicity is automatic when one of those spaces has dimension at most one. Arbitrarily many indistinguishable factors are allowed.
+* [Recovering a hidden fixed space of slices](Hidden.md) gives promise $\mathsf{FUP}$ counts by certifying the slice space fixed by the largest normal $p$-subgroup of the ordinary stabilizer. It requires explicit bounds on this space and the simple modules of its ordered-slice endomorphism algebra, with alternative extra promises. It includes examples with large first augmentation grades on both matrix modes.
+* [Nonabelian socles and commutator coordinates](Socles.md) gives promise $\mathsf{FUP}$ counts for relational structures and tensor families with specified transitive group properties. The direct tensor application requires recoverable lines, a scalar kernel condition and surjective projections of a coupled subgroup. No permutation generators are supplied. A further transfer treats hidden three-tensor encodings.
+
+In each case an exact count on the stated domain gives unambiguous decisions on both sides by checking the unique completed count for positivity or zero. For promises this assertion is only on promised inputs. The results for recognizable families use an explicit convention on failed tests.

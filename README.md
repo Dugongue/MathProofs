@@ -21071,3 +21071,10 @@ Informal proofs for review give GI equivalence for geometric three-tensors over 
 
 Informal proofs for review give total $\mathsf{FUP}$ counts for ordinary and special-linear comparison on recognizable families. These include semisimple slice algebras with recoverable projective generators and adjoint algebras with arbitrary matrix sizes and thin radical grades. Separate promise results cover hidden subgroups on two modes and coupled primitive affine actions. Unrestricted two-sided unambiguity remains open.
 <!-- unambiguous-tensor-comparison-by-slice-algebras:end -->
+
+
+<!-- determinants-and-counts-for-tensor-isomorphism:start -->
+### [Determinants and exact counts for finite-field tensor isomorphism](DeterminantsAndCountsForTensorIsomorphism/README.md)
+
+Informal proofs for review give deterministic polynomial-time special-linear comparison and all extension degrees for any fixed number of rectangular slices over arbitrary finite fields. Exact ordinary and determinant-constrained counts are in total $\mathsf{FUP}$ on a recursive family allowing all three dimensions to grow. Further results treat permutations of adjoint factors, hidden fixed spaces and nonabelian socles. Unrestricted two-sided unambiguity remains open.
+<!-- determinants-and-counts-for-tensor-isomorphism:end -->
