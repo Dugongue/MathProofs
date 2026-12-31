@@ -21005,3 +21005,10 @@ Exponentially many rigid cubic graphs agree through linear Weisfeiler–Leman di
 
 Both answers to graph and dense finite-field tensor isomorphism admit linear ambiguity with near-linear advice, including special-linear comparison. Adaptive comparisons and exact orders have public-coin Poisson laws and an accepting-path bijection using two final parallel questions in NP intersect coAM. Further results cover unambiguous alternating games and recovery from one individualization path. Informal proofs for review.
 <!-- isomorphism-witness-bounds:end -->
+
+
+<!-- isomorphism-orbit-gaps:start -->
+### [Orbit gaps and certificates for graph and tensor isomorphism](IsomorphismOrbitGaps/README.md)
+
+GI is many-one equivalent to distinguishing at most $N^\eta$ vertex orbits from at least $N-N^\eta$ for fixed rational $0<\eta<1/2$. Tensor systems with a polynomial-index abelian subgroup in the stabilizer quotient by its $p$-core have unique maximum certificates. Two-message honest-verifier quantum protocols for GI and finite-field TI achieve perfect completeness and zero soundness error. Informal proofs for review.
+<!-- isomorphism-orbit-gaps:end -->
