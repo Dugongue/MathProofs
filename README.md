@@ -21038,3 +21038,10 @@ Informal proofs for review give exact unambiguous GL and SL counts for smooth st
 <!-- liston-graph-isomorphism:start -->
 [Logarithmic Weisfeiler–Leman dimension under matching edits](ListonGraphIsomorphism/README.md) — A fixed uncoloured graph encodes every graph by a unique minimum-rank matching correction. A transfer from Liston’s group pairs gives tight logarithmic counting width, with explicit stabilizer bounds and a canonical form from commuting tuples. Informal proofs.
 <!-- liston-graph-isomorphism:end -->
+
+
+<!-- tensor-comparison-beyond-bounded-incidence:start -->
+### [Tensor comparison beyond bounded incidence](TensorComparisonBeyondBoundedIncidence/README.md)
+
+Informal proofs for review give unambiguous quasipolynomial-time counts at arbitrary incidence for smooth tensor stabilizers with one-dimensional torus weights, a GI equivalence under a torsion bound, and two-sided unambiguous polynomial-time results under separate structural hypotheses. A finite-group argument also handles nonsmooth equations given suitable lines. [The earlier curve argument](TensorStabilizersByFlagsAndWeights/Descent.md) is corrected to include higher coefficients in positive characteristic. Unrestricted GI, TI and TI under special-linear actions remain open for these polynomial-time placements.
+<!-- tensor-comparison-beyond-bounded-incidence:end -->
