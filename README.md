@@ -20991,3 +20991,10 @@ Mathematical proofs of optimal subgroup score ranges, recovery with one final GI
 
 Ordinary tensor isomorphism reduces to comparison of associative multiplication tables differing in one coefficient, even with equal stabilizer orders. A separate large-gap comparison on such pairs suffices for two-sided unambiguous isomorphism across five domains. Given an ordinary transporter, two exact special-linear order queries decide determinant-one equivalence. Further proofs cover graph canonization, triangular normalization and orbit characters.
 <!-- tensor-isomorphism-one-coefficient:end -->
+
+
+<!-- refinement-and-tensor-stabilizers:start -->
+### [Refinement, tensor stabilizers and simultaneous fixed points](RefinementAndTensorStabilizers/README.md)
+
+Exponentially many rigid cubic graphs agree through linear Weisfeiler–Leman dimension. Simultaneous fixed-point tests separate at every arity for graph and tensor stabilizers, with a linear threshold for special-linear cubes. Further proofs give determinant-image reconstruction, two-instance amplification, graph canonization and tensor certificates with polynomial advice under a blockwise kernel bound. Informal proofs for review.
+<!-- refinement-and-tensor-stabilizers:end -->

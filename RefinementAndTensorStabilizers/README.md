@@ -1,0 +1,31 @@
+# Refinement, tensor stabilizers and simultaneous fixed points
+
+These are informal mathematical proofs for review. The graph and tensor results use several different notions of indistinguishability. The statements below specify which data are retained. All tensor modes are ordered. All polynomial-time guarantees use explicit inputs and fields, and tensor order is fixed unless indicated otherwise.
+
+## Three unconditional constructions
+
+* [Refinement and canonization](Refinement.md) gives, for infinitely many $N$, exponentially many pairwise nonisomorphic uncolored rigid 3-connected cubic graphs in **one** Weisfeiler–Leman class through dimension $cN$ for an absolute $c>0$. Every complete individualization tower has exponential product of class sizes. This family is existential. A separate explicit construction gives a bound at fixed dimension. Conversely a deterministic canonization algorithm has time $N^{O(k)}$ times the **mean** tower defect for an equivariant choice of classes.
+* [Simultaneous fixed points](Marks.md) proves strict separation at **every** arity $t\ge2$ for graph automorphism groups and for ordinary and special-linear stabilizers of concise absolutely indecomposable cubes over every finite field. [Field pencils](Pencils.md) give families of size $N^{1/2-o(1)}$ on $N$ graph vertices whose first distinguishing arity is $(1/2-o(1))\log_2 N$. These tests count points of a coset space fixed by every member of a tuple.
+* [Shears and determinants](Shears.md) give a linear threshold even inside a single ordinary orbit. Over each fixed $q>2$ there are arbitrarily large sides $N$ for which two scalar-centroid cubes have nonconjugate special-linear stabilizers agreeing through arity $N/2-2$ and first distinguished at $N/2-1$. In rectangular format $(n,n,2n)$ the threshold is $n-1$ with $\gcd(n,q-1)$ determinant classes.
+
+## Algorithms and reductions
+
+* [Higher tensors](Higher.md) reconstructs the determinant image in quotient coordinates with a polynomial nonadaptive list of special-linear orders. **Given an ordinary transporter**, two orders suffice for a single special-linear decision. An independent reduction recovers ordinary comparison from one valuation-parity bit at any fixed prime on a concise absolutely indecomposable tensor with full determinant image. The chapter also estimates symmetry probabilities separately for deficient supports and concise tensors.
+* [Two matched instances](Iteration.md) gives an exact order ratio of $1$ or $216$ for graphs and tensors. Further repetitions amplify this gap. The sufficient error criterion concerns only the difference between two logarithmic errors, allowing unrestricted common bias. A control pair converts the gap to opposite strict inequalities, so a promise verifier for one direction suffices. The same construction applied to different graphs of a common refinement type preserves equality of the two refinement bounds despite the growing order ratio.
+* [Scores, advice and queries](Scores.md) compresses $m$ parallel decision queries to $\lceil\log_2(m+1)\rceil$ adaptive queries in the polynomially bounded score class. It gives matching relativized bounds, including advice separations for score levels. Two stages of hashing control the multiplicity of every simulated computation path. For deterministic adaptive graph isomorphism computations this gives $O(n+1)$ witnesses of the correct output with polynomial advice on $n$ input bits.
+* [Tensor certificates](Kernels.md) applies this last method when automorphisms permute a small set of labels. The permutation image can have unrestricted order. On each concise indecomposable block only the prime-to-characteristic part of the label kernel modulo scalars has to be polynomially bounded. The resulting linear ambiguity with polynomial advice covers both determinant conventions, exact orders, transporters and negative answers, with arbitrary repeated summands.
+* [Quadratic forms](Quadratic.md) proves orthogonal degree bounds by characters of a translation subgroup. A symmetric matrix hyperplane realizes the full quadratic similitude group times a scalar factor, even in characteristic two.
+
+## Scope and corrections
+
+| Proposed claim | What the proof establishes |
+|---|---|
+| 1.1 | Mixed tower products use factorials of refinement types, while exact orders use factorials of isomorphism types. Spectral divisibility uses rational invariant spaces. Forest products require equivariance and compatibility with copies. Efficient minimization of tower cost is not assumed. |
+| 1.2 | The explicit port argument uses edges on short cycles and a separate extension for each possible next site. The rigid linear-dimension theorem uses a different construction. |
+| 1.3–1.4 | Constant fan-out and fixed positive savings suffice under the stated estimate hypothesis. For $\rho=m^{-\eta}$, $m=\lceil\log n\rceil$ still requires order $\log n/\log\log n$ rounds for the worst-case guarantee. The side $2mn+1$ construction works after proving the missing shear restrictions from common radicals. |
+| 2.1–2.4 | The scalar quotient and the cyclic criterion hold. A determinant criterion presupposes the relevant order data and a transporter. The generic statement is a promise result. A vanishing exterior power requires separate treatment. The primitive decomposition uses total unambiguous computation with fixed basis conventions. |
+| 3.1–3.2 | The degree bounds concern faithful actions, or nontrivial representations of simple projective groups. The compact polar-form construction in even characteristic admits extra translations. |
+| 3.3–3.4 | The minimal orders refer to abstract nonisomorphic $p$-groups with matching element orders. Graph realizations with nontrivial automorphism groups are not rigid. A projected trace differs from preserving the diagonal subspace as structure. |
+| 4.1–4.4 | The separations are relative to an oracle. Threshold recovery and decision queries are distinguished. Polynomial advice and a linear number of witnesses do not give uniform unambiguity. |
+
+No claim of priority or formal verification is made. In particular these arguments leave unrestricted graph and finite-field tensor isomorphism in $\mathsf{UP}\cap\mathsf{coUP}$ open.
