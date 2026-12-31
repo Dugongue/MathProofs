@@ -21353,3 +21353,15 @@ These are written proofs for independent review, without formal verification or 
 
 A single vertical velocity observation on small global Navier–Stokes solutions realizes arbitrary quadratic equations at late times. Removing one field from a fixed orthogonal sequence gives an undecidable existence problem for real directions. A finite-dimensional version shares its integral pairing spectra with one smooth rational affine cubic. Further informal proofs extend relative heat approximation to all derivatives and classify dynamics invisible to limiting correlations.
 <!-- one-cubic-and-one-sensor:end -->
+
+
+<!-- ternary-completions-20261231:start -->
+### Positive matrix completions and the ternary comparison
+
+Four informal proofs address the [three-matrix inequality](TernaryCube/Three.md). The sharp comparison over all finite sizes with the [six-dimensional phase optimum](TernaryPhaseOptimum/Root.md) remains open.
+
+* [Positive completions](TernaryCompletion/Completion.md). The inverse visibility supremum equals the supremum of $(p+q)/(t+q)$ for three trace minima on a single Hermitian block matrix. The quotient is strictly below $17/12$ when $q/p\ge3/5$. Additional tests use paths around coordinate squares and weighted commutation errors.
+* [Commutation phases](TernaryCompletion/Phases.md). Optimal transfer between scalar commutation phases gives a strict comparison within $1/24$ radian of the cube-root phases. For central commutators a finite list approximates the optimum with uniform relative error $O(1/p)$ at prime order $p$. Label size $r$ has a physical realization in dimension $3r$.
+* [Quaternionic labels](TernaryCompletion/Quaternion.md). The exact minimum visibility for equilateral unit quaternion labels is $(1+1/\sqrt3)/2$. The comparison also holds in a specified neighborhood.
+* [Dimension-free stability](TernaryCompletion/Stability.md). The pairwise unbiased selected-sum minimum admits an infinite-dimensional decomposition and a sharp limiting visibility. At each positive tolerance one polynomial parent works throughout a dimension-independent neighborhood.
+<!-- ternary-completions-20261231:end -->
