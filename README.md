@@ -21321,3 +21321,15 @@ These four informal proofs concern the [81-edge inequality](TernaryPhaseOptimum/
 
 Informal proofs for review. A uniform verifier has at most singly exponential ambiguity in the number of graph vertices, with a subexponential bound for primitive vertex orbit actions. Tensor comparison has an exact witness count under a local nilpotence bound and polynomial residual index. Separate results give parallel total UP queries and smart query bounds on specified families. Unrestricted FewP remains open here.
 <!-- few-witnesses-and-small-supports:end -->
+
+
+<!-- ternary-cube-three-20261231:start -->
+### Three coefficients for the ternary cube problem
+
+These four informal proofs concern the [twelve-edge inequality](TernaryIncidenceBounds/Cubes.md) for generalized visibility. The unrestricted comparison with the [six-dimensional minimum](TernaryPhaseOptimum/Root.md) is open.
+
+* [Three coefficients and eleven tests](TernaryCube/Three.md). The unrestricted problem is equivalent to controlling $A\otimes I+B\otimes U+C\otimes V$ by nine scalar and two three-dimensional evaluations. The exact factor for $VU=\omega^d UV$ at each cube root of unity is $2\sqrt3\sin(\pi/9)$. A uniform estimate covers nearby pairs.
+* [Simultaneous splitting](TernaryCube/Splitting.md). At the minimum selected-sum norm among pairwise unbiased ternary projective triples, all three measurements split together into complex dimensions three and six. The balanced quaternionic triple at $w=\omega$ attains the exact visibility minimum in this class.
+* [Prescribed spectra](TernaryCube/Spectra.md). A fixed family with $N$ spectral levels and a free common multiplicity approximates the cube supremum with error $O(1/N)$ independent of rank. The same estimate transfers to the three-coefficient trace norm formulation.
+* [Compatible subfamilies and noncommuting pairs](TernaryCube/Parent.md). A single Fourier example determines the universal visibility region of compatible settings against one arbitrary measurement. A compression inequality gives visibility above $12/17$ for another class of ternary pairs against any third POVM. Cube witnesses of vertex size $m$ lift to dimension at most $27m$ for three settings.
+<!-- ternary-cube-three-20261231:end -->
