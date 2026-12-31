@@ -21295,3 +21295,10 @@ The first inequality is the [earlier uniform guarantee](PhysicalTernary/Dual.md)
 
 These are written proofs for independent review, without formal verification or a claim of priority.
 <!-- symmetric-subrank-graph-symmetry-forests:end -->
+
+
+<!-- everywhere-local-cubic:start -->
+### [Local agreement and global subspaces](EverywhereLocal/README.md)
+
+On a fixed smooth rational affine cubic, a primitive pairing test on rational Hodge substructures can be undecidable even with global witnesses giving coprime values 4 and 9 for every input. Other informal proofs prescribe invariant schemes in everywhere locally isomorphic cohomology, realize plane schemes over prime-power rings and give a sharp relative heat approximation for finite-energy Leray–Hopf flows. The Newtonian and vacuum applications state their preprint assumptions.
+<!-- everywhere-local-cubic:end -->
