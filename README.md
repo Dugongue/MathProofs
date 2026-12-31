@@ -21057,3 +21057,10 @@ Informal proofs for review give unambiguous quasipolynomial-time counts at arbit
 
 Informal proofs for review remove the coefficient Smith bound on several geometric tensor families, including arbitrary incidence over fixed fields with logarithmic corrected Frobenius cycle lengths. Separate group arguments give promise $\mathsf{UP}\cap\mathsf{coUP}$ comparisons with unknown transitive groups under explicit quotient tests. Hidden concise three-tensors inherit both ordinary and special-linear counts, including a recognizable family from group tables. The unrestricted placements remain open.
 <!-- tensor-comparison-with-large-smith-factors:end -->
+
+
+<!-- frobenius-actions-and-tensor-comparison:start -->
+### [Frobenius actions and finite-field tensor comparison](FrobeniusActionsAndTensorComparison/README.md)
+
+Informal proofs for review give GI equivalence for geometric three-tensors over fixed fields with the long-cycle multiplicity test in just one mode. A uniform density theorem covers every cycle pattern for most prime characteristics in specified growing ranges. Contraction minors and centroid fields yield two recognizable families with total $\mathsf{FUP}$ counts and ordinary and special-linear decisions in $\mathsf{UP}\cap\mathsf{coUP}$. The unrestricted placements remain open.
+<!-- frobenius-actions-and-tensor-comparison:end -->
