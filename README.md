@@ -21064,3 +21064,10 @@ Informal proofs for review remove the coefficient Smith bound on several geometr
 
 Informal proofs for review give GI equivalence for geometric three-tensors over fixed fields with the long-cycle multiplicity test in just one mode. A uniform density theorem covers every cycle pattern for most prime characteristics in specified growing ranges. Contraction minors and centroid fields yield two recognizable families with total $\mathsf{FUP}$ counts and ordinary and special-linear decisions in $\mathsf{UP}\cap\mathsf{coUP}$. The unrestricted placements remain open.
 <!-- frobenius-actions-and-tensor-comparison:end -->
+
+
+<!-- unambiguous-tensor-comparison-by-slice-algebras:start -->
+### [Unambiguous tensor comparison by slice algebras and filtrations](UnambiguousTensorComparisonBySliceAlgebras/README.md)
+
+Informal proofs for review give total $\mathsf{FUP}$ counts for ordinary and special-linear comparison on recognizable families. These include semisimple slice algebras with recoverable projective generators and adjoint algebras with arbitrary matrix sizes and thin radical grades. Separate promise results cover hidden subgroups on two modes and coupled primitive affine actions. Unrestricted two-sided unambiguity remains open.
+<!-- unambiguous-tensor-comparison-by-slice-algebras:end -->
