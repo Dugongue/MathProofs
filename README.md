@@ -21078,3 +21078,10 @@ Informal proofs for review give total $\mathsf{FUP}$ counts for ordinary and spe
 
 Informal proofs for review give deterministic polynomial-time special-linear comparison and all extension degrees for any fixed number of rectangular slices over arbitrary finite fields. Exact ordinary and determinant-constrained counts are in total $\mathsf{FUP}$ on a recursive family allowing all three dimensions to grow. Further results treat permutations of adjoint factors, hidden fixed spaces and nonabelian socles. Unrestricted two-sided unambiguity remains open.
 <!-- determinants-and-counts-for-tensor-isomorphism:end -->
+
+
+<!-- tensor-comparison-by-slice-rank-and-symmetry:start -->
+### [Tensor comparison by slice rank and symmetry](TensorComparisonBySliceRankAndSymmetry/README.md)
+
+Informal proofs for review give exact unambiguous polynomial-time GL and SL comparison counts on a domain containing every three-tensor of bounded slice rank in odd characteristic. A separate deterministic decision theorem covers bounded matrix ranks in one contraction space over every finite field. Further results concern projective marks, noncentral scalar symmetries and short lists of possible stabilizer orders. Unrestricted two-sided unambiguity remains open.
+<!-- tensor-comparison-by-slice-rank-and-symmetry:end -->
