@@ -21170,3 +21170,15 @@ Informal proofs for review. Nine tensor profiles, their graph and automorphism r
 
 A counterexample to eventual integral Chabauty–Kim equality with reduced horizontal boundary, a characteristic-three symmetric subrank theorem, a uniform deletion-channel lower bound and further partial results. The review distinguishes the exact questions from auxiliary statements and records which computations remain unverified.
 <!-- proofatlas-32-review-v36:end -->
+
+
+<!-- visibility-and-subrank-20261231:start -->
+### Generalized visibility, graph colouring and tensor subrank
+
+Four informal mathematical proofs.
+
+* [Harmonic asymptote](VisibilityAndSubrank/Harmonic.md). In dimension $d$, the worst generalized compatibility visibility over arbitrary finite measurement families, multiplied by $d$, differs from the harmonic number by at most $O(\log\log d/\log d)$. One Haar parent gives the lower bound.
+* [Qutrit equality and stability](VisibilityAndSubrank/Quantum.md). For four settings the gap above $(3+\sqrt5)/8$ is comparable to the optimal decoding loss for a complete set of mutually unbiased bases. The proof uses the strict sum-of-squares certificate of Abylkairov as an external computer-assisted input.
+* [Graph colouring](VisibilityAndSubrank/Graph.md). Exact projective and commuting colourings cost at most $40\log(2N)$ times the corresponding projective or tracial rank on any nonempty graph with $N$ vertices.
+* [Truncated free algebras](VisibilityAndSubrank/Tensor.md). The geometric border subrank of ordered multiplication is determined in every characteristic for at least two generators and truncation length below the number of inputs. This includes the exceptional binary case and a product theorem off that exception. The saturated construction in higher tangent dimension uses An Ju's theorem.
+<!-- visibility-and-subrank-20261231:end -->
