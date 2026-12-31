@@ -21302,3 +21302,15 @@ These are written proofs for independent review, without formal verification or 
 
 On a fixed smooth rational affine cubic, a primitive pairing test on rational Hodge substructures can be undecidable even with global witnesses giving coprime values 4 and 9 for every input. Other informal proofs prescribe invariant schemes in everywhere locally isomorphic cohomology, realize plane schemes over prime-power rings and give a sharp relative heat approximation for finite-energy Leray–Hopf flows. The Newtonian and vacuum applications state their preprint assumptions.
 <!-- everywhere-local-cubic:end -->
+
+
+<!-- ternary-incidence-bounds-20261231:start -->
+### Ternary visibility at arbitrary matrix sizes
+
+These four informal proofs concern the [81-edge inequality](TernaryPhaseOptimum/Incidence.md). The comparison value is the [algebraic six-dimensional minimum](TernaryPhaseOptimum/Root.md) $1/(1+s_*)$. Its optimality over all physical inputs remains open.
+
+* [Cyclic tests and a sharp physical class](TernaryIncidenceBounds/Cyclic.md). A noncommutative block estimate proves the sharp bound for cyclic column pairs at every multiplicity. Section 5 allows arbitrary third tests on one side of the phase tie. Section 6 gives input symmetries for which the minimum over the class equals the comparison value with unrestricted parents.
+* [Binary reduction](TernaryIncidenceBounds/Cubes.md). The unrestricted problem is equivalent to a bound on one cube with twelve positive edge matrices and binary effects subject to reflection symmetries.
+* [Finite groups](TernaryIncidenceBounds/Covers.md). Inverse visibilities of a fixed sequence of finite regular actions increase to the unrestricted supremum, with a quantitative approximation for each fixed label size.
+* [Decomposition at the selected-sum threshold](TernaryIncidenceBounds/Splitting.md). For two mutually unbiased ternary projective measurements and one fixed unbiased third projection at the sharp threshold, all summands can be taken in complex dimension three or six.
+<!-- ternary-incidence-bounds-20261231:end -->
