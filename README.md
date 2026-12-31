@@ -21372,3 +21372,16 @@ Four informal proofs address the [three-matrix inequality](TernaryCube/Three.md)
 
 Informal proofs for review. A short list of pinned vertices gives sublinear nondeterministic bit and smart query bounds on all graphs. Related ambiguity and query bounds apply to finite-field tensor comparisons with smooth ordinary stabilizers and one-dimensional weight spaces. Separate results concern presentation randomness, cubic point counts and quadratic conjugacies. Arithmetic and physical applications state their preprint dependencies.
 <!-- isomorphism-and-arithmetic-tests:end -->
+
+
+<!-- tensor-graph-invariants-lie-exponents:start -->
+### Tensor degenerations, graph recognition and Lie exponents
+
+- [Strict separation of subranks](TensorAndGraphInvariants/StrictBorder.md) answers Biaggi, Chang, Draisma and Rupniewski’s §7(3) affirmatively. Border subrank can exceed Hilbert–Mumford subrank over every algebraically closed field. The constructions include a tensor of order eight with values two and one, and a separation in order six.
+- [Graph recognition](TensorAndGraphInvariants/GraphRecognition.md) gives a deterministic polynomial-time isomorphism test under the two-sided promise in Grochow and Urisman’s Question 1.9. With just one graph promised to be characterized by its symmetries, the remaining case reduces to recognizing Peisert graphs.
+- The Lie exponent for nonabelian real reductive Lie algebras is exactly $3r/(r-1)$ in [Cartan rank four](TensorAndGraphInvariants/AlgebraEvenPacking.md), [rank five](TensorAndGraphInvariants/AlgebraOddPacking.md) and [ranks six and seven](TensorAndGraphInvariants/AlgebraHigherPacking.md). The bounds allow arbitrary smooth triple product sets. They give no bound on the ordinary matrix multiplication exponent.
+- [Graphical group characters](TensorAndGraphInvariants/ZetaCharacters.md) answers Rossmann’s Question 1.10 by locating the onset of signed-sum universality at degree $q^2$ for general graphs and $q^3$ for bipartite graphs. At each such or higher degree, individual examples fail polynomiality on prime residue classes.
+- [Staircase hypergraphs](TensorAndGraphInvariants/ZetaStaircase.md) characterizes binomial factorization of the incidence ask zeta function. It also proves Falciatore’s two-pole implication for sufficiently large residue sizes and under a two-size hypothesis. The unrestricted single-size conjecture remains open here.
+
+These are written proofs for independent review, without formal verification or a claim of priority.
+<!-- tensor-graph-invariants-lie-exponents:end -->
