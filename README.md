@@ -21196,3 +21196,10 @@ Informal proofs.
 
 **Prior work on the [harmonic asymptote](VisibilityAndSubrank/Harmonic.md).** Xiapeng Huang's [exact steering threshold](https://doi.org/10.5281/zenodo.25527029) implies the stronger exact generalized value $H_d/d$ in all sufficiently large complex dimensions by marginal domination and the basis upper bound.
 <!-- measurement-limits-subrank-20261231:end -->
+
+
+<!-- central-involutions-and-unambiguity:start -->
+### [Central involutions, index-24 kernels and unambiguous isomorphism](CentralInvolutionsAndUnambiguity/README.md)
+
+Informal proofs for review. A marked central test for promise-SPP, a translation pairing for unique maxima, and a rank distribution for Boolean moment matrices. Linear restriction and translation tests give explicit sufficient conditions for graphs and finite-field tensors. Unrestricted two-sided unambiguity remains open.
+<!-- central-involutions-and-unambiguity:end -->
