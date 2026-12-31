@@ -21252,3 +21252,10 @@ The exact infimum over all finite dimensions is open in these notes.
 
 These are written mathematical proofs without formal verification. No priority claim is made.
 <!-- lie-exponents-and-ramsey-problems:end -->
+
+
+<!-- tensor-stabilizer-orders-hidden-flags:start -->
+### [Full stabilizer orders for tensor comparison](HiddenFlagsAndOrderDigits/README.md)
+
+Informal proofs for review. A polynomial bound on the defining-characteristic part of the index in one mode gives exact unambiguous GL and SL counts on qualifying pairs over arbitrary finite fields. A fixed-field variant permits exponential index. Either polarity of the middle binary digit suffices for full order recovery. Unrestricted two-sided unambiguity remains open.
+<!-- tensor-stabilizer-orders-hidden-flags:end -->
