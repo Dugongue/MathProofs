@@ -21012,3 +21012,10 @@ Both answers to graph and dense finite-field tensor isomorphism admit linear amb
 
 GI is many-one equivalent to distinguishing at most $N^\eta$ vertex orbits from at least $N-N^\eta$ for fixed rational $0<\eta<1/2$. Tensor systems with a polynomial-index abelian subgroup in the stabilizer quotient by its $p$-core have unique maximum certificates. Two-message honest-verifier quantum protocols for GI and finite-field TI achieve perfect completeness and zero soundness error. Informal proofs for review.
 <!-- isomorphism-orbit-gaps:end -->
+
+
+<!-- isomorphism-oracle-certificates:start -->
+### [Isomorphism certificates and short permutation group orders](IsomorphismOracleCertificates/README.md)
+
+Informal proofs of two-query path preservation and one-query quantum witness bounds for graph and finite-field tensor comparisons, one-question simulations for nonsplit tensor line systems, short permutation group order descriptions, signed reconstruction of tensor stabilizer data, low-depth transporter reductions and entropy bounds for orbit samples.
+<!-- isomorphism-oracle-certificates:end -->
