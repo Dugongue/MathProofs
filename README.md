@@ -20984,3 +20984,10 @@ Mathematical proofs of unambiguous tensor decomposition, conditional amplificati
 
 Mathematical proofs of optimal subgroup score ranges, recovery with one final GI query, and graph encoding by absolutely indecomposable tensors of side $n+2$. Comparing sufficiently separated stabilizer orders in promise UP even for encoded tensors differing in one coefficient is equivalent to two-sided unambiguous GI. The comparison remains open. Separate results give asymptotic symmetry probabilities and unambiguous witnesses on a high-density family of finite-field tensors.
 <!-- graph-and-tensor-isomorphism-recovery:end -->
+
+
+<!-- tensor-isomorphism-one-coefficient:start -->
+### [Tensor isomorphism with one changed coefficient](TensorIsomorphismOneCoefficient/README.md)
+
+Ordinary tensor isomorphism reduces to comparison of associative multiplication tables differing in one coefficient, even with equal stabilizer orders. A separate large-gap comparison on such pairs suffices for two-sided unambiguous isomorphism across five domains. Given an ordinary transporter, two exact special-linear order queries decide determinant-one equivalence. Further proofs cover graph canonization, triangular normalization and orbit characters.
+<!-- tensor-isomorphism-one-coefficient:end -->
