@@ -21026,3 +21026,10 @@ Informal proofs of two-query path preservation and one-query quantum witness bou
 
 An informal proof for review gives a unique certificate at the full stabilizer order for dense finite-field tensor systems, using the structural results of *Power-of-two witnesses for graph and tensor isomorphism*. Consequences include smart Unique-SAT reductions, globally unambiguous alternating computation and a path-preserving simulation using one negative oracle answer. Separate bounds cover vertex-transitive graphs of order $pq$, short advice and tensors with block multiplicities.
 <!-- tensor-unique-maxima:end -->
+
+
+<!-- tensor-stabilizers-by-flags-and-weights:start -->
+### [Finite-field tensor comparison by flags, weight spaces and stabilizer orders](TensorStabilizersByFlagsAndWeights/README.md)
+
+Informal proofs for review give exact unambiguous GL and SL counts for smooth stabilizers with one-dimensional torus weight spaces and bounded support incidence, and under separate hypotheses on flags of the normal $p$-core. The same graph reduction works for both actions when incidence is unrestricted. Two multiplication tables differing in one coefficient encode an entire ordinary stabilizer order relative to a known solvable group. Unrestricted membership in $\mathsf{UP}\cap\mathsf{coUP}$ remains open.
+<!-- tensor-stabilizers-by-flags-and-weights:end -->
