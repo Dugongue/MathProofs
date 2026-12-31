@@ -21266,3 +21266,19 @@ Informal proofs for review. A polynomial bound on the defining-characteristic pa
 
 Informal proofs realizing arbitrary projective schemes as spaces of 3-planes on smooth Fano intersections of quadrics and, over the rationals after coefficient extension, as invariant Grassmannians of smooth rational affine cubics. Further results give a local-to-global failure of arbitrary index and a sharp sampling theorem for regular Navier–Stokes solutions. The vacuum and Newtonian applications specify their preprint assumptions.
 <!-- projective-schemes-and-limits:end -->
+
+
+<!-- ternary-phase-optimum-20261231:start -->
+### Exact optimization of a six-dimensional ternary family
+
+Four informal proofs concern generalized visibility for three ternary measurements. The six-dimensional family admits arbitrary complex parents. The input restrictions still matter. With $h>1$ satisfying $h^3-h=2/9$, $L$ the matrix in [the previous witness](PhysicalTernary/Examples.md) and $s_*$ the root specified below, the resulting bounds are
+$$
+ (1+h)/3+10^{-32}\le\chi^g_3(3)\le (1+s_*)^{-1}<\lambda_{\max}(L)^{-1}<12/17 .
+$$
+The first inequality is the [earlier uniform guarantee](PhysicalTernary/Dual.md). Equality in the second is open here.
+
+* [Phase elimination](TernaryPhaseOptimum/Phase.md). Two simultaneous tight constraints reduce the phase optimization to a cubic determinant test.
+* [Algebraic optimum](TernaryPhaseOptimum/Root.md). An exact real-root prescription gives the family minimum and all minimizing phases. It strictly improves the previous upper bound.
+* [Rotated inputs](TernaryPhaseOptimum/Rotation.md). Balanced mixing is forced at the joint minimum. The unbiased subfamily at the sharp selected-sum bound classifies the quaternionic spectral minimizers.
+* [Incidence factorization](TernaryPhaseOptimum/Incidence.md). For arbitrary outcome counts, visibility equals a reciprocal squared factorization norm after taking the worst labeling. The ternary comparison becomes a trace norm inequality on 81 incidences with unrestricted block sizes.
+<!-- ternary-phase-optimum-20261231:end -->
