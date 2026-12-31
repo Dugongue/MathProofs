@@ -21045,3 +21045,8 @@ Informal proofs for review give exact unambiguous GL and SL counts for smooth st
 
 Informal proofs for review give unambiguous quasipolynomial-time counts at arbitrary incidence for smooth tensor stabilizers with one-dimensional torus weights, a GI equivalence under a torsion bound, and two-sided unambiguous polynomial-time results under separate structural hypotheses. A finite-group argument also handles nonsmooth equations given suitable lines. [The earlier curve argument](TensorStabilizersByFlagsAndWeights/Descent.md) is corrected to include higher coefficients in positive characteristic. Unrestricted GI, TI and TI under special-linear actions remain open for these polynomial-time placements.
 <!-- tensor-comparison-beyond-bounded-incidence:end -->
+
+
+<!-- polynomial-isomorphism-with-coset-constraints:start -->
+[Polynomial-time graph isomorphism with coset constraints](PolynomialIsomorphismWithCosetConstraints/README.md) — Polynomial GI for the matching family from class-two groups with small derived subgroups, simultaneous coset constraints, and conditional extensions to hidden partitions. Informal proofs.
+<!-- polynomial-isomorphism-with-coset-constraints:end -->
