@@ -1,0 +1,59 @@
+# From singleton proofs to unique optimization
+
+## 1. Exactly which promise is used
+
+Assume a polynomial-time relation on canonical polynomial-length words with polynomially many consecutive integer score levels, and exactly one highest-scoring word on any nonempty instance. Add a distinct dummy at level zero, shifting real scores up one. A predetermined bit of the optimizer gives the desired decision. For a language in $M$ take one for every real word and zero for the dummy. Write $\mathsf{FUP}$ here for function evaluation by one accepting polynomial-time computation on each input in the specified domain.
+
+For each real score form the [tagged chart](../RankOnePopulationsAndUniqueMaxima/Singleton.md) for the row circuit. Recall the details. Use one tag $e$, a word and its evaluation wires $y$, and $d\ge1$ free bits $z$. Impose $(1+e)y_i=(1+e)z_j=0$. Check gates with constant one replaced by $e$, NOT of $x$ written $e+x$, AND as multiplication and output required to equal $e$. At tag zero there is exactly the origin. At tag one every valid word and its unique evaluation give one affine $d$-flat. These are rank-one tests by homogenizing with $v_0$, adjoining $v_i^2=v_0v_i$ and replacing $v_i v_j$ by symmetric matrix entries. Any nonzero symmetric binary rank-one matrix is $vv^t$ for a unique nonzero $v$. The diagonal equations force $v_0=1$. Each solution gives exactly one point of that chart.
+
+**Proposition 1.** It suffices to have a polynomial verifier accepting with exactly one proof on all singleton charts above the true optimum, and with no proof on the single-extra-flat chart of the real optimum if it exists. No condition whatsoever is needed on tied rows below the optimum.
+
+Guess a valid word including the dummy possibility and check the proofs on all higher rows in order. At the true optimum exactly one transcript passes. At a wrong valid word, the true top row rules out every transcript. Keeping the unique computation only for the prescribed answer gives both $\mathsf{UP}$ and $\mathsf{coUP}$. The same argument applies to other row encodings with the required two cases.
+
+The specific test domains proved here are as follows.
+
+* [Parity](Parity.md) and [support recovery](Support.md) can recover the actual winner by scanning for verified solutions. Only the winning presentation has to meet their bounds.
+* [Inverse learning](Inverses.md) permits either an upper bound on a completion at the winning row or upper bounds on inverses at all higher empty rows.
+* [Weighted offset recovery](Offset.md) and [independent pairs](Pairs.md) are sound searches for extra points. For the true top row one needs a successful search guarantee. On every higher row an extra point is impossible. A deterministic search can always be cut off at the fixed polynomial budget, interpreting failure to find a point as a passing singleton test in Proposition 1.
+
+**Scope of the generic test.** For arbitrary circuits, a verifier for singleton against a single extra affine flat would give an unambiguous verifier for the zero side of zero-versus-one circuit satisfiability by applying the construction directly. Conversely, given the promised dimension, existence of the extra flat has just one normalized description. Use a reduced row echelon basis and the offset with zero pivot entries. Verify all restricted quadratic coefficients vanish after Boolean reduction and that the flat avoids the anchor. Every such description must cover all the nonanchor points, hence is unique. This maps the general singleton question back to the zero side of a zero-versus-one circuit. In the tagged construction one can simply set $e=1,z=0$. The conditions in the preceding list address specific presentations of this promise. Padding the flat with free bits alone does not shrink the parity excess measured after those bits are removed.
+
+## 2. Combining partially successful local certificates
+
+Here is an alternative sufficient condition under which local ambiguity is harmless. Fix a row and use $m$ uniformly constructed affine restrictions, indexed by distinct $t$ in an explicit finite field $K$. Each restriction excludes the anchor. Suppose on a top row the extra flat meets at least $\alpha m$ restrictions. A local polynomial-time check $R_t(w)$ on $w\in K^b$ may accept arbitrary certificates of emptiness of that restricted chart, provided it never accepts when there is a point.
+
+On each required singleton row suppose at most $\beta m$ restrictions admit more than one passing word. Assume there exists a vector of univariate polynomials $F$ over $K$ of degree at most $s$ such that at least $(1-\eta)m$ evaluations pass the corresponding checks. Take polynomially bounded parameters with
+$$
+                     \alpha>\eta,\qquad s<(1-2\eta-\beta)m .
+$$
+Then Proposition 1 applies. Guess just the coefficient array, with fixed padding, and deterministically count its successful evaluations. Two passing arrays agree at more than $s$ indices, since their two success sets intersect in at least $(1-2\eta)m$ positions and at most $\beta m$ of these permit ambiguity. Thus they are identical. On an occupied top row at most $(1-\alpha)m$ evaluations can pass any check. No set of successful indices is guessed.
+
+For the tagged chart one may take every restriction to have $e=1$ and a different fixed value of a designated slack block. Every extra flat meets every restriction. The polynomial agreement condition on certificates is additional. This observation alone does not construct those certificates.
+
+## 3. Local orders instead of score-row emptiness
+
+This section uses the stronger [full-order record condition](../TensorUniqueMaxima/FullOrder.md), separately for systems with marked vectors. Every accepted source record reports a divisor of the true stabilizer order, and exactly one reports the full order. On that record there is exactly one comparison certificate for each equivalent target and none for an inequivalent one. This information is additional to abstract $M$.
+
+Fix a list of basis vectors over all slots. Let $H_j$ be the source stabilizer fixing the first $j$ vectors, let $h_j=|H_j|$ and let $b_j=h_j/h_{j+1}$, the size of the next orbit. The last group is trivial.
+
+**Proposition 2.** If each $b_j$ lies in a polynomial-time recognizable divisibility antichain of positive integers specified by the marked input, the entire list of orders is in total $\mathsf{FUP}$ on this domain. The antichains need not be listed. In particular it suffices to have upper bounds $c_j$ with $b_j\le c_j<2b_j$ individually. No bound on the product of the ratios is required.
+
+Work backwards from one. Given the exact next order, guess a record reporting $m_j$, require divisibility by $h_{j+1}$ and test $m_j/h_{j+1}$ in the antichain. It divides $b_j$ and both lie in the antichain, so it equals $b_j$. Induction gives exactly one transcript. Integers in $(c_j/2,c_j]$ form such an antichain. The full initial record then supplies an unambiguous positive test. By itself this last observation supplies no negative test.
+
+The same backward argument can certify the index promise of [one-slot comparison](Projection.md). Compute the unmarked order by Proposition 2 and the kernel size by the matrix-pair algorithm. Then $[U_X:H_X]=|U_X|\cdot |K_X|/h_0$ in the notation of that chapter, so the index can be checked before selecting among several relaxations. A small index on a listed slot already suffices without using the record condition.
+
+## 4. A direct two-sided test along a marked chain
+
+Here is one way to complete Proposition 2 without a small unit-group index. For a source prefix and a proposed target prefix, suppose one can compute a candidate set of next target vectors in polynomial time, represented with its size and the ability to list the first polynomially many distinct elements. Assume it is invariant under the target prefix stabilizer. Whenever a prefix comparison $g$ exists, require the set to be the image by $g$ of the corresponding source set, which contains the true next orbit. For instance affine solution spaces from an equivariant linear relaxation with prefix pins give candidate sets, and vectors in the previous span may be excluded. The latter exclusion is preserved under a genuine comparison. Its size and ordered enumeration follow by counting linear solutions with additional coordinate pins and taking differences.
+
+Assume $c_j/2<b_j\le c_j$ for those source sets. Require the local antichain condition also for the initial target chain, allowing recovery of its unmarked order. Fix a polynomial $P\ge1$. For each $j$ with $c_j>3P+1$ suppose every divisor of $h_j$ at most $c_j$ lies in
+$$
+                         [1,P]\ \cup\ [c_j-P,c_j].
+$$
+The divisor hypothesis can also be replaced by the weaker promise of this same size dichotomy for all target orbits encountered at the indicated levels, including on negative inputs. Neither version needs a divisor enumeration. Then both answers and a selected transporter, or an empty result, have total unambiguous polynomial-time computations. The true number of transporters is zero or $h_0$ accordingly.
+
+Compare the unmarked orders first, returning an empty result on inequality. All rejections of a comparison below likewise return the empty result on the uniquely verified path. An invalid certificate simply discards its own branch. Inductively the current target prefix has stabilizer of order $h_j$, even if the original pair was negative. Reject an incorrect candidate size. For $c_j\le3P+1$ list and certify all target orbits. For an orbit of proposed size $s$, list its points in increasing order, use its least member as representative and give a record of the target stabilizer additionally fixing this representative, of reported order $m$. Give comparison certificates from that marked representative to every listed point and require $sm=h_j$. If the true orbit size is $s'$, the list has $s\le s'$ and $m\le h_j/s'$. Equality forces the complete orbit and the unique full record. Order all orbit lists by least member and require a partition. Thus even the absence of an orbit of a given size can be certified unambiguously.
+
+For $c_j>3P+1$ sample the first $2P+1$ candidates. At most one orbit is large, of size at least $c_j-P$. If it exists at least $P+1$ sampled points lie in it. For each sampled point designated small certify its entire orbit by the preceding rule with $s\le P$, using a fixed order of tests. Either designate no points large or at least $P+1$. In the latter case take the first designated large point as representative. Give a stabilizer record of order $m$ there and certificates to all designated large points, requiring $m\mid h_j$ and $c_j-P\le h_j/m\le c_j$. The actual orbit has more than $P$ points, hence size $s'\ge c_j-P>c_j/2$. Since $m$ divides $h_j/s'$, $h_j/m$ is a multiple of $s'$ at most $c_j$, necessarily $s'$ itself. This forces the unique record and the sampled classification. A true large orbit could not have gone entirely unsampled.
+
+If no orbit of size $b_j$ is found, return the empty result. In the large case $b_j$ is itself large by the divisor hypothesis. Such an orbit is unique if present since $b_j>c_j/2$. Use the first sampled member of that orbit, or the first member in the fully enumerated case, as next target image. The new stabilizer order is exactly $h_{j+1}$. If a prefix comparison exists, its possible next images constitute precisely an orbit of size $b_j$, so the choice preserves feasibility. At the end verify the actual linear maps and all tensor and determinant equations. Early negative decisions and this final decision each have one complete transcript on their respective inputs. In particular the order induction never presupposes that an originally negative pair had a transporter.

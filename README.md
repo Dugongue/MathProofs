@@ -21149,3 +21149,10 @@ Informal proofs for review give unambiguous comparison counts for hidden Singer,
 
 Informal proofs for review. A deterministic polynomial-time algorithm finds affine solution flats attaining the noncommutative rank bound for quadratic systems over finite fields of characteristic two. Applications include restricted tensor transporters, exact rank-one population gaps and sufficient tests for unambiguous optimization. The two tensor applications using unique maxima assume the corresponding M placements. Unrestricted UP and coUP membership remains open here.
 <!-- rank-one-populations-and-unique-maxima:end -->
+
+
+<!-- singleton-tests-and-tensor-comparison:start -->
+### [Singleton tests and tensor comparison](SingletonTestsAndTensorComparison/README.md)
+
+Informal proofs for review. Exact unambiguous GL and SL transporter counts under a polynomial index condition on one source slot, with deterministic ordinary decision on that domain. Parity with logarithmic excess, inverse learning and affine-flat search give sufficient tests for unique maxima. Unrestricted membership in UP and coUP remains open here.
+<!-- singleton-tests-and-tensor-comparison:end -->
