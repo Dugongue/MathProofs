@@ -21135,3 +21135,10 @@ Informal mathematical proofs. The notes specify their dependencies on recent pre
 
 Informal proofs. Each note specifies the results it uses from preprints.
 <!-- spectral-rates-and-rank-tables:end -->
+
+
+<!-- unique-maxima-and-tensor-symmetries:start -->
+### [Unique maxima and hidden symmetries in tensor comparison](UniqueMaximaAndTensorSymmetries/README.md)
+
+Informal proofs for review give unambiguous comparison counts for hidden Singer, orthogonal and symplectic actions. An ordinary TI decision oracle suffices for exact counting on the Singer family with polynomial intrinsic field size. Separate results encode unique maxima in two binary rank-one counts and give sufficient tests for selecting full stabilizer records. The unrestricted reductions and membership in UP and coUP remain open.
+<!-- unique-maxima-and-tensor-symmetries:end -->
