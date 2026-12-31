@@ -21104,3 +21104,10 @@ Informal proofs for review give single-extension order recovery, a parsimonious 
 
 Informal proofs for review give deterministic exact counts at polynomial successive orbit sizes and unambiguous counts for projective block actions with determinant conditions. A one-sided test of a format-dependent digit characterizes exact unambiguous counting using stabilizers for GL and an allowed set of at most two images for SL. Separate weighted-network bounds rely on the preliminary Cheraghchi–Lyu compression lemmas. Unrestricted membership in UP and coUP is unresolved.
 <!-- tensor-comparison-by-contraction-and-orbits:end -->
+
+
+<!-- tensor-contraction-with-exceptional-wires:start -->
+### [Tensor contraction with exceptional wires](TensorContractionWithExceptionalWires/README.md)
+
+Under the preliminary Cheraghchi–Lyu compression bounds, a network of bit width $H$ with exceptional width $E$ admits an exact contraction with time exponent $O(H/\log H+E/\sqrt{\log H})$ under the stated site and incidence bounds. The order and active support can be optimized within the bound. This extends the test for exact tensor comparison counts.
+<!-- tensor-contraction-with-exceptional-wires:end -->
