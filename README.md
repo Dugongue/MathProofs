@@ -21111,3 +21111,15 @@ Informal proofs for review give deterministic exact counts at polynomial success
 
 Under the preliminary Cheraghchi–Lyu compression bounds, a network of bit width $H$ with exceptional width $E$ admits an exact contraction with time exponent $O(H/\log H+E/\sqrt{\log H})$ under the stated site and incidence bounds. The order and active support can be optimized within the bound. This extends the test for exact tensor comparison counts.
 <!-- tensor-contraction-with-exceptional-wires:end -->
+
+
+<!-- joint-tests-and-rank-profiles:start -->
+### Joint parity tests, matroid spectra, rank pencils and quantum graph rates
+
+* [Tensor rank versus border cactus rank](JointTestsAndRankProfiles/Parity.md). Binary tensors over all fields, with deterministic hardness for fixed factors below 11/10 and a separate one-sided randomized reduction below 10/9.
+* [Frobenius flocks](JointTestsAndRankProfiles/Flocks.md). Prescribed admissible flock and finite linear characteristic sets with multilinear representations at every width above one over every infinite field.
+* [Waring rank pencils](JointTestsAndRankProfiles/RankPencils.md). Two pure-power pencils realize arbitrary computably enumerable agreement profiles over quadratic base fields, with prescribed first separating transcendence degree.
+* [Quantum codes and colourings](JointTestsAndRankProfiles/QuantumRates.md). Projective packing and rank as exact lexicographic growth rates, a strong-power packing formula for quantum Shannon capacity, independent computability degrees on one connected graph, and dimension lower bounds beyond every computable function even with fixed multiplicative slack.
+
+Informal mathematical proofs. The notes specify their dependencies on recent preprints and distinguish the results from formal verification.
+<!-- joint-tests-and-rank-profiles:end -->
