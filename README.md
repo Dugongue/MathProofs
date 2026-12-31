@@ -21033,3 +21033,8 @@ An informal proof for review gives a unique certificate at the full stabilizer o
 
 Informal proofs for review give exact unambiguous GL and SL counts for smooth stabilizers with one-dimensional torus weight spaces and bounded support incidence, and under separate hypotheses on flags of the normal $p$-core. The same graph reduction works for both actions when incidence is unrestricted. Two multiplication tables differing in one coefficient encode an entire ordinary stabilizer order relative to a known solvable group. Unrestricted membership in $\mathsf{UP}\cap\mathsf{coUP}$ remains open.
 <!-- tensor-stabilizers-by-flags-and-weights:end -->
+
+
+<!-- liston-graph-isomorphism:start -->
+[Logarithmic Weisfeiler–Leman dimension under matching edits](ListonGraphIsomorphism/README.md) — A fixed uncoloured graph encodes every graph by a unique minimum-rank matching correction. A transfer from Liston’s group pairs gives tight logarithmic counting width, with explicit stabilizer bounds and a canonical form from commuting tuples. Informal proofs.
+<!-- liston-graph-isomorphism:end -->
