@@ -21156,3 +21156,10 @@ Informal proofs for review. A deterministic polynomial-time algorithm finds affi
 
 Informal proofs for review. Exact unambiguous GL and SL transporter counts under a polynomial index condition on one source slot, with deterministic ordinary decision on that domain. Parity with logarithmic excess, inverse learning and affine-flat search give sufficient tests for unique maxima. Unrestricted membership in UP and coUP remains open here.
 <!-- singleton-tests-and-tensor-comparison:end -->
+
+
+<!-- tensor-unambiguity-worlds:start -->
+### [Unambiguous comparison of tensors, graphs and groups](TensorUnambiguityWorlds/README.md)
+
+Informal proofs for review. Nine tensor profiles, their graph and automorphism refinements, a determinant image criterion and compact group transfers. Separate proposed dichotomies for deciding and counting epimorphisms onto fixed finite groups. The unrestricted tensor placements in UP and coUP remain open here.
+<!-- tensor-unambiguity-worlds:end -->
