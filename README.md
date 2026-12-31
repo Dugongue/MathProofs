@@ -21346,3 +21346,10 @@ These four informal proofs concern the [twelve-edge inequality](TernaryIncidence
 
 These are written proofs for independent review, without formal verification or a claim of priority.
 <!-- border-subrank-and-group-actions:end -->
+
+
+<!-- one-cubic-and-one-sensor:start -->
+### [One cubic and one velocity observation](OneCubicAndOneSensor/README.md)
+
+A single vertical velocity observation on small global Navier–Stokes solutions realizes arbitrary quadratic equations at late times. Removing one field from a fixed orthogonal sequence gives an undecidable existence problem for real directions. A finite-dimensional version shares its integral pairing spectra with one smooth rational affine cubic. Further informal proofs extend relative heat approximation to all derivatives and classify dynamics invisible to limiting correlations.
+<!-- one-cubic-and-one-sensor:end -->
