@@ -21019,3 +21019,10 @@ GI is many-one equivalent to distinguishing at most $N^\eta$ vertex orbits from 
 
 Informal proofs of two-query path preservation and one-query quantum witness bounds for graph and finite-field tensor comparisons, one-question simulations for nonsplit tensor line systems, short permutation group order descriptions, signed reconstruction of tensor stabilizer data, low-depth transporter reductions and entropy bounds for orbit samples.
 <!-- isomorphism-oracle-certificates:end -->
+
+
+<!-- tensor-unique-maxima:start -->
+### [Unique maximum certificates for graph and tensor isomorphism](TensorUniqueMaxima/README.md)
+
+An informal proof for review gives a unique certificate at the full stabilizer order for dense finite-field tensor systems, using the structural results of *Power-of-two witnesses for graph and tensor isomorphism*. Consequences include smart Unique-SAT reductions, globally unambiguous alternating computation and a path-preserving simulation using one negative oracle answer. Separate bounds cover vertex-transitive graphs of order $pq$, short advice and tensors with block multiplicities.
+<!-- tensor-unique-maxima:end -->
