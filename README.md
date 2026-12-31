@@ -21365,3 +21365,10 @@ Four informal proofs address the [three-matrix inequality](TernaryCube/Three.md)
 * [Quaternionic labels](TernaryCompletion/Quaternion.md). The exact minimum visibility for equilateral unit quaternion labels is $(1+1/\sqrt3)/2$. The comparison also holds in a specified neighborhood.
 * [Dimension-free stability](TernaryCompletion/Stability.md). The pairwise unbiased selected-sum minimum admits an infinite-dimensional decomposition and a sharp limiting visibility. At each positive tolerance one polynomial parent works throughout a dimension-independent neighborhood.
 <!-- ternary-completions-20261231:end -->
+
+
+<!-- isomorphism-and-arithmetic-tests:start -->
+### [Sublinear nondeterminism for graph isomorphism and comparisons on tensor weight lines](IsomorphismAndArithmeticTests/README.md)
+
+Informal proofs for review. A short list of pinned vertices gives sublinear nondeterministic bit and smart query bounds on all graphs. Related ambiguity and query bounds apply to finite-field tensor comparisons with smooth ordinary stabilizers and one-dimensional weight spaces. Separate results concern presentation randomness, cubic point counts and quadratic conjugacies. Arithmetic and physical applications state their preprint dependencies.
+<!-- isomorphism-and-arithmetic-tests:end -->
