@@ -21050,3 +21050,10 @@ Informal proofs for review give unambiguous quasipolynomial-time counts at arbit
 <!-- polynomial-isomorphism-with-coset-constraints:start -->
 [Polynomial-time graph isomorphism with coset constraints](PolynomialIsomorphismWithCosetConstraints/README.md) — Polynomial GI for the matching family from class-two groups with small derived subgroups, simultaneous coset constraints, and conditional extensions to hidden partitions. Informal proofs.
 <!-- polynomial-isomorphism-with-coset-constraints:end -->
+
+
+<!-- tensor-comparison-with-large-smith-factors:start -->
+### [Tensor comparison with large Smith factors and transitive symmetry groups](TensorComparisonWithLargeSmithFactors/README.md)
+
+Informal proofs for review remove the coefficient Smith bound on several geometric tensor families, including arbitrary incidence over fixed fields with logarithmic corrected Frobenius cycle lengths. Separate group arguments give promise $\mathsf{UP}\cap\mathsf{coUP}$ comparisons with unknown transitive groups under explicit quotient tests. Hidden concise three-tensors inherit both ordinary and special-linear counts, including a recognizable family from group tables. The unrestricted placements remain open.
+<!-- tensor-comparison-with-large-smith-factors:end -->
