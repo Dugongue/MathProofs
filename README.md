@@ -21333,3 +21333,16 @@ These four informal proofs concern the [twelve-edge inequality](TernaryIncidence
 * [Prescribed spectra](TernaryCube/Spectra.md). A fixed family with $N$ spectral levels and a free common multiplicity approximates the cube supremum with error $O(1/N)$ independent of rank. The same estimate transfers to the three-coefficient trace norm formulation.
 * [Compatible subfamilies and noncommuting pairs](TernaryCube/Parent.md). A single Fourier example determines the universal visibility region of compatible settings against one arbitrary measurement. A compression inequality gives visibility above $12/17$ for another class of ternary pairs against any third POVM. Cube witnesses of vertex size $m$ lift to dimension at most $27m$ for three settings.
 <!-- ternary-cube-three-20261231:end -->
+
+
+<!-- border-subrank-and-group-actions:start -->
+### Border subrank, graph symmetry and group actions
+
+- [Ordinary tensors](BorderSubrankAndGroupActions/OrdinaryBorder.md) answers Biaggi, Chang, Draisma and Rupniewski’s §7(1) with leading coefficient $2/3$ in order three. In order $d$ the coefficient is $1-1/d$. Generic border and Hilbert–Mumford subrank have the same variational leading term with logarithmic additive error.
+- [Homogeneous forms](BorderSubrankAndGroupActions/SymmetricBorder.md) gives the leading constant of generic symmetric border subrank with bounded additive error. It proves a strict generic gap from symmetric subrank for each fixed degree at least three over algebraically closed fields, excluding pure powers of the positive characteristic.
+- [Graph multiplicities](BorderSubrankAndGroupActions/RankThree.md) extends the prime-power result on Grochow and Urisman’s Question 1.8 to every sufficiently large order against arbitrary rival graphs, up to complementation. The proof gives no numerical cutoff.
+- [Contact geometry](BorderSubrankAndGroupActions/Contact.md) constructs triple product sets in Lie groups, determines the Lie exponent for nonabelian real reductive groups through rank three and gives a compact family with pseudo-exponent tending to two. The ordinary matrix multiplication exponent is unaffected.
+- Three notes answer Rossmann and Voll’s Questions 10.2, 10.4(c) and 10.5. They give [connected cographs distinguished after complementation](BorderSubrankAndGroupActions/Complement.md), [a signed descent formula for incidence hypergraphs](BorderSubrankAndGroupActions/Hypergraphs.md) and [a characterization of threshold graphs by binomial factorization](BorderSubrankAndGroupActions/Threshold.md).
+
+These are written proofs for independent review, without formal verification or a claim of priority.
+<!-- border-subrank-and-group-actions:end -->
