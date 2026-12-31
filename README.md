@@ -21203,3 +21203,15 @@ Informal proofs.
 
 Informal proofs for review. A marked central test for promise-SPP, a translation pairing for unique maxima, and a rank distribution for Boolean moment matrices. Linear restriction and translation tests give explicit sufficient conditions for graphs and finite-field tensors. Unrestricted two-sided unambiguity remains open.
 <!-- central-involutions-and-unambiguity:end -->
+
+
+<!-- ternary-measurement-gap-20261231:start -->
+### A strict gap for three ternary measurements
+
+The dimension-free convergence question in [Designolle, Section VI.B](https://arxiv.org/abs/2509.10381v4) has a negative answer. For three settings with three outcomes each, write $h$ for the largest root of $h^3-h-2/9=0$. The best selected-projection hierarchy value is $(1+h)/3$, strictly below the worst-case generalized visibility when a parent can use the entire measurement family. The exact physical optimum is not determined here. The [Omega Institute](https://the-omega-institute.github.io/trureturing-mdbook/Blueprint/D5/S3/Quantum/Measurement/HigherUnbiased/ContextualCore.html) previously reported the hierarchy value and strict physical gap. These informal proofs use no computational certificates.
+
+* [Symbolic parent](TernaryMeasurementGap/Parent.md). Level three is the first sharp level at these parameters. Level two misses the proposed triple value for every outcome count at least three.
+* [Upper tests](TernaryMeasurementGap/Tests.md). Even arbitrary Borel functions of the three selected projections cannot improve the value in dimension 18 with rank-six blocks. The bound extends to prescribed ranks for larger dimensions and outcome counts.
+* [Finite separation](TernaryMeasurementGap/Finite.md). Allowing all nine projections gives a strictly better universal guarantee by level 100.
+* [Operator-algebra proof](TernaryMeasurementGap/Gap.md). A second proof via tracial states and five moments also gives a uniform gap for the maximum selected-sum norm.
+<!-- ternary-measurement-gap-20261231:end -->
