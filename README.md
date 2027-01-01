@@ -21535,3 +21535,10 @@ These are written proofs for independent review, without formal verification or 
 
 These are written proofs for independent review, without formal verification or a claim of priority.
 <!-- proof-degree-deflation-foulkes-hit-numbers:end -->
+
+
+<!-- contrast-thresholds:start -->
+### [One observation time and arbitrarily many matching moments](ContrastThresholds/README.md)
+
+For a small horizontal Navier–Stokes family with identical radial energy spectra on its unit sphere, the mean vertical velocity at one point on any positive time window determines the entire input law. For finite algebraic mixtures, even one exact reading suffices at every time in a prescribed countable set. With arbitrary real probabilities on at most $s$ atoms from a countably infinite alphabet, the sharp number of fixed samples is $2s-1$. At any prescribed order of first moment disagreement, the same family realizes sharp counting thresholds and algebraically independent graph optima that survive vanishing errors in the distance tests. Five informal proofs also give an exact summability exponent and a shared-randomness law for reciprocal transport.
+<!-- contrast-thresholds:end -->
