@@ -21927,3 +21927,15 @@ These are informal mathematical proofs using no computational evidence.
 - [Graph isolation in products, cubes and Sierpiński graphs](RaysAndExtensions/Isolation.md), [Fibonacci residues and abelian complexity](RaysAndExtensions/Fibonacci.md), [Rota–Baxter operators on free class-two nilpotent groups](RaysAndExtensions/RotaBaxter.md) and [integral lifting in class three](RaysAndExtensions/Lifting.md). The class-two classification is unrestricted in rank. The lifting result includes every rank-two case in class three and an integral criterion for general rank in that class.
 - [Typical Zagreb counterexamples at degrees two through five](RaysAndExtensions/ZagrebCounts.md) and [a Zagreb inequality for centralizers](RaysAndExtensions/ZagrebCentralizers.md). Asymptotic counts distinguish parity and connectedness. The inequality holds for every equality super commuting graph of a finite group with at least two elements. All six notes give informal proofs.
 <!-- isolation-fibonacci-zagreb-and-extensions:end -->
+
+
+<!-- extremal-structures:start -->
+### Four theorems on convex bodies, minimizing cycles and waves
+
+* [Mixed-unitary channels and adjoint representations](ExtremalStructures/AdjointChannels.md). The mixed-unitary channel body has a finite semidefinite lift exactly in dimensions one and two. For a compact connected Lie group, the convex hull of its adjoint operators has a lift exactly when every simple ideal has rank one. For tensor powers of order at least two, a lift exists exactly for abelian groups.
+* [Moment bodies of Jordan algebra orbits](ExtremalStructures/JordanOrbits.md). A classification at every order on every fixed-spectrum orbit of a simple Euclidean Jordan algebra, including the Albert algebra. In this family finite semidefinite liftability and spectrahedrality coincide.
+* [Spaces of mass-minimizing cycles](ExtremalStructures/Minimizers.md). Every nonempty finite-dimensional compact metric space occurs up to homeomorphism as the full family of primitive integral mass minimizers on a compact simple Lie group with positive Ricci curvature. Every member is a totally geodesic round three-sphere. The corresponding real minimizers form the space of probability measures, with flat distance comparable to Wasserstein distance for the chosen embedding.
+* [Simultaneous transfer by trace-free forces](ExtremalStructures/Waves.md). A fixed layout of thick quadrupoles with variable strengths realizes arbitrary uncoupled transfers, even simultaneously for finitely many distinct positive couplings. The proof also treats coupled transfers, prescribed profile moments, sharp strength bounds and complete vacuum plane waves.
+
+Informal mathematical proofs. Peer review and priority are unconfirmed.
+<!-- extremal-structures:end -->
