@@ -22341,3 +22341,10 @@ An informal proof packs graph comparisons into the square class of one connected
 
 [Proof and construction](DegreeDiameterMoments/README.md) giving the maximum order and one extremal graph or digraph for every degree and diameter by a single univariate coefficient. Walk multiplicities are matched using $2d+1$ moments per row, sharp for linear tests of unrestricted nonnegative multiplicities. Includes exact equality conventions. The integers can be exponentially large and the formula does not promise an advantage over enumeration. Informal proof pending external review.
 <!-- degree-diameter-moments-20270101:end -->
+
+
+<!-- hemisphere-coefficient-20270101:start -->
+### A sharp integral inequality in the injective hull of the circle
+
+[Proof](HemisphereCoefficient/README.md) answering Züst’s Question 2. The deficit from $\pi^2/2$ in the coefficient integral equals a squared holomorphic norm times $\pi^2/8$, and equality holds precisely on the open hemisphere. The unrestricted filling area conjecture remains open. Informal proof pending external review.
+<!-- hemisphere-coefficient-20270101:end -->
