@@ -21392,3 +21392,21 @@ These are written proofs for independent review, without formal verification or 
 
 One Navier–Stokes observation gives two classifications on the same fields. At time zero, polynomial-time canonization of finite excitations is equivalent to $\mathsf P=\mathsf{NP}$, with a uniform oracle version. At infinity, existence of a real direction with decay $o(t^{-3/2})$ under one linear constraint is complete analytic in its slope. At designated primes the passing directions encode exactly the infinite chains of pairings on one cubic. Six informal proofs also give a sharp exceptional dimension for the initial trace and a classification of strong approximation for a family with undecidable integral solubility.
 <!-- cubic-chains-fluid-traces:end -->
+
+
+<!-- ternary-skew-20270101:start -->
+### Ternary visibility near the minimum completion ratio
+
+Let $b>1$ solve $b^3-b=2/9$. These six informal proofs give the uniform bound
+$$
+ \frac{1+b}{3}+10^{-15}\le\chi^g_3(3)\le\frac1{1+s_*}
+$$
+for generalized visibility in arbitrary finite dimension. Equality at the [six-dimensional upper bound](TernaryPhaseOptimum/Root.md) is open. In the [completion formulation](TernaryCompletion/Completion.md) the sharp comparison holds for $q/p\ge14/25$, leaving part of $1/2\le q/p<14/25$.
+
+* [Uniform gain](TernarySkew/Gain.md). Approximate right multiplication on the dual square root gives a quantitative obstruction to three-fold unbiasedness and improves the earlier additive gain of $10^{-32}$.
+* [Simultaneous marginal bound](TernarySkew/Marginal.md). The completion ratio and transport around coordinate squares contribute together. Either $q/p\ge14/25$ or $z\ge-39/100$ suffices.
+* [Leakage and the endpoint](TernarySkew/Leakage.md). At $q/p=1/2$ the problem is exactly visibility with the marginal inequalities compressed to the target ranges. A quantitative bound relates the two problems near this endpoint.
+* [Sharp variance](TernarySkew/Variance.md). An identity using three reflections bounds the variance of three-fold overlaps on each outcome of a pairwise unbiased triple, with both endpoints attained.
+* [Longer paths](TernarySkew/Paths.md). Paths of length five give an additional trace norm test even for low completion ratios.
+* [Skew-adjoint transports](TernarySkew/Skew.md). The sharp comparison holds near the endpoint for skew-adjoint optimizing transports. A weighted family spanning the remaining interval satisfies the stronger quotient bound $4/3$.
+<!-- ternary-skew-20270101:end -->
