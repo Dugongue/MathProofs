@@ -21908,3 +21908,16 @@ Informal proofs. The results have not been peer reviewed and priority is unconfi
 
 These are written mathematical proofs.
 <!-- box-domination-digit-extrema-coheight-sixth-secant:end -->
+
+
+<!-- graph-limits-further:start -->
+### Johnson tripods, girth thresholds and normalization
+
+These are informal mathematical proofs using no computational evidence.
+
+- [Eight points](GraphLimitsFurther/EightPoints.md) gives $L(J(8,4))=1728/5$ and classifies all 1680 labeled maximizing tripod distances in one orbit. It separates invariant moments from invariant metrics at every relaxation degree. [Seven points](GraphLimitsFurther/Tripod.md) proves the required seven-point bound and its equality structure by a character argument.
+- [Hadamard powers](GraphLimitsFurther/Girth.md) identifies degree 75 as the exact transition above one for both girth limits. Equality of the two limits in every degree above the transition remains a separate question.
+- [Graph normalization](GraphLimitsFurther/Convergence.md) proves vector convergence for definable activations, including permitted jumps, and for the identity. It gives a sharp exceptional dimension under additional hypotheses and a smooth strictly convex example with an open basin of non-normalizable limits.
+- [Two cliques](GraphLimitsFurther/Metric.md) proves the exact cone optimum for $K_4\sqcup K_3$ when all twelve cross distances lie in $[13/28,15/28]$. No internal symmetry is assumed.
+- [Five-site wires](GraphLimitsFurther/WireExcess.md) proves a diverging additive excess above the linear bound for nonnegative terms by triangle removal. Off-support cancellation remains outside this lower bound.
+<!-- graph-limits-further:end -->
