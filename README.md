@@ -22161,3 +22161,10 @@ Informal proofs for independent review. These notes prove odd-uniform CAT incomp
 
 [Faithful coordinate restrictions](SparseFactorTests/Compression.md) and [line recombination](SparseFactorTests/Squares.md) give deterministic circuit-output factorization fixed-parameter tractable in total degree over the rationals and each fixed prime field. Extensions cover bounded Hamming covers and [bounded overlap across a tree](SparseFactorTests/Determinants.md). A [sharp support threshold](SparseFactorTests/Threshold.md) forces a single absolute prime up to monomial and Frobenius powers. Informal proofs. The conjecture for individual degree alone remains open.
 <!-- sparse-factor-tests:end -->
+
+
+<!-- restriction-laws:start -->
+### [Factor representations, integral paths and finite group actions](RestrictionLaws/README.md)
+
+A single mixed-state fibre contains a copy of the full qubit-chain state space despite preservation of all factor representations. A separate proof gives the exact extension degree for making rational points integral together. Further results concern hyperfinite graph unions, monochromatic right triangles, Coulomb transport, optimal colourings and Frobenius moments. The proofs distinguish unconditional arguments from consequences of cited preprints.
+<!-- restriction-laws:end -->
