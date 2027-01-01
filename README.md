@@ -21830,3 +21830,15 @@ Informal proofs for review. A permutation group with sufficiently small projecte
 <!-- four-questions-diameter-coloring-convolution-roots:start -->
 - [The sharp constant for worst Cayley diameter](FourQuestions/Diameter.md), [weak local deficiency and bandwidth](FourQuestions/EdgeColoring.md), [higher Turán inequalities under convolution](FourQuestions/Convolution.md) and [positive real roots for polygon face-lattice order polytopes](FourQuestions/PolygonRoots.md). Four informal proofs. The diameter constant is 1. Weak local deficiency has linear extremal growth and is at most 1 for complete multipartite graphs. The convolution theorem covers rational generating functions of equal growth and gives a counterexample without that assumption. The polygon result concerns the number of positive roots and the location of the largest, building on an already answered coefficient question.
 <!-- four-questions-diameter-coloring-convolution-roots:end -->
+
+
+<!-- four-realization-theorems:start -->
+### Four realization theorems
+
+* [Maximal planes on smooth cubics](UnexpectedRealizations/CubicPlanes.md). Over every infinite field, every nonempty projective scheme is the full scheme of largest planes on a smooth cubic. The ambient dimension can be twice the plane dimension plus a fixed constant. The construction preserves nilpotents and also realizes the empty scheme.
+* [Loops as periodic trajectories](UnexpectedRealizations/PeriodicFlows.md). For each sphere dimension at least two and each finite differentiability order, one homogeneous integer polynomial field approximates every loop on a stationary great sphere at every sufficiently large prescribed least period. All moving trajectories are periodic. The field preserves norm and volume.
+* [Mutual orthogonality in dimension three](UnexpectedRealizations/Orthogonality.md). For every closed subset of the unit interval, a positively curved smooth norm arbitrarily close to Euclidean has a mutual orthogonality graph that interprets the real field with that predicate, and conversely. One such graph interprets full second-order arithmetic.
+* [Tensor catalysts and vector bundles](UnexpectedRealizations/Catalysts.md). For every $n\ge1$ and $r\ge2$, examples over finitely generated domains have minimum projector width $n+r$ and minimum identity width $r^{n+1}$ at every positive tensor power. The local minimum identity width is $r$.
+
+These are informal proofs. Priority and peer review are unconfirmed.
+<!-- four-realization-theorems:end -->
