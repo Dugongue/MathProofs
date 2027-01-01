@@ -21450,3 +21450,8 @@ For $k\to\infty$ with $k=o(\log n)$, [resolution width for asserted cliques](Boo
 
 These are written mathematical arguments for restricted cases and sufficient tests. The general rational Hodge conjecture remains open.
 <!-- hodge-classes-powers-and-covers:end -->
+
+
+<!-- generalized-periods-horizontal:start -->
+- [Horizontal derivations and the generalized period conjecture](GeneralizedPeriods/README.md). Informal proofs reduce the numerical inequality for mixed Nori motives to countably many isolated cases, give a sharp bound on losses across weight widths, and establish algebraic independence for nested elliptic periods and logarithms. The full conjecture remains open here.
+<!-- generalized-periods-horizontal:end -->
