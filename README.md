@@ -21597,3 +21597,18 @@ For a family of horizontal Navier–Stokes inputs the sharp count $2s(d+1)-1$ su
 
 Informal proofs for review. With boundedly many vertex orbits and linear permutation rank on each, a constant-index subgroup certificate gives promise FewP and tolerates arbitrary extra colors. Other results give deterministic compression of hidden alternating actions, estimates along successive projections and unambiguous recovery for selected central extensions. The arguments do not settle unrestricted GI in FewP.
 <!-- graph-orbit-certificates:end -->
+
+
+<!-- permanent-counts-oracles-ordered-fields:start -->
+### Monotone counting, certificate degrees and algebraic combinatorics
+
+- [Counting by monotone projections](AlgebraicComplexityFrontiers/CountingProjections.md) proves exponential lower bounds for perfect matchings and Hamiltonian cycles on bit inputs in Grochow’s Question 5.2.
+- [Permanent gates in formal circuits](AlgebraicComplexityFrontiers/PermanentOracles.md) answers Question 5.6 at arbitrary depth for Hamiltonian cycles, perfect matchings and cuts.
+- [Counting with nested permanent gates](AlgebraicComplexityFrontiers/CountingOracles.md) extends the counting bounds to general monotone real circuits with permanent oracles, including directed cuts. Boolean existence remains separate.
+- [Ordered IPS certificates](AlgebraicComplexityFrontiers/OrderedFields.md) realizes VNP-completeness under p-projections exactly over fields of more than two elements and separates two clause orders on one minimally unsatisfiable family over every field.
+- [Natural matrix multiplication algorithms](AlgebraicComplexityFrontiers/AlgebraExactDimension.md) determines the real and complex local dimension of the Brent equations at the natural solution as $mnp(m+n)+p(p-1)$ for $m\ge n\ge p\ge1$.
+- [Level rook hits](AlgebraicComplexityFrontiers/FormsLevelHits.md) gives a statistic-preserving bijection on equivalent boards and proves hit-number positivity at $p=1$ for every Ferrers board in the prescribed rectangle.
+- [Equivariant log-concavity](AlgebraicComplexityFrontiers/GraphLogConcavity.md) proves the $J(n)$ assertion of Zhu’s Conjecture 4.2 and a range of the $I(n)$ assertion.
+
+These are written proofs for independent review, without formal verification or a claim of priority.
+<!-- permanent-counts-oracles-ordered-fields:end -->
