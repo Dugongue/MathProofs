@@ -21478,3 +21478,10 @@ These are written mathematical proofs of partial results. Binary Goldbach remain
 
 [Proofs](YangMillsSpectralBounds/Proof.md). A linkwise perturbation bound gives volume-uniform control of the SU(2) Hamiltonian gap and first band at fixed spatial spacing, including the infinite spatial lattice limit. Further results cover static sources and Wilson loop overlaps. A separate [thermal criterion](YangMillsSpectralBounds/Thermal.md) is sufficient for a relativistic gap. Its hypotheses remain unproved for the four-dimensional Yang–Mills continuum limit.
 <!-- yang-mills-spectral-bounds:end -->
+
+
+<!-- weak-agreement:start -->
+### [Weak agreement and averaged observations](WeakAgreement/README.md)
+
+Averaging Navier–Stokes records before comparing them changes the sharp fidelity and agreement boundary from $f+g=1$ to $\sqrt{1-f}+\sqrt{1-g^2}=1$. One vertical record recovers the trace norm for signed mixtures. A balanced prediction problem on singleton inputs is solvable with inverse polynomial advantage exactly when $\mathsf{BPP}=\mathsf{PSPACE}$, relative to any decision oracle. Six informal proofs also give strict versus quantitative approximation thresholds, a sharp shared-randomness law for cancellation, and the cost of synchronizing paths encoded by cubic chains.
+<!-- weak-agreement:end -->
