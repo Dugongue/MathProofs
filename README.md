@@ -21756,3 +21756,10 @@ These are informal proofs for specific cases of five ProofAtlas problems. The fi
 
 These written proofs are offered for independent review without a claim of formal verification or priority.
 <!-- polynomial-family-orders-real-path-extensions-complete-invariants:end -->
+
+
+<!-- common-knowledge:start -->
+### [Every gap, every common observation](CommonKnowledge/README.md)
+
+The possible gaps between projective rank and complementary Shannon capacity are exactly the nonnegative upper semicomputable reals, even for a fixed three-entry basis pattern. One finite graph can have Martin-Löf random fractional rank. The rank also gives the optimal cost in a nonlinear fluid observation problem with definable decoding. Seven informal proofs include an exact intersection theorem for observations, recovery of random trajectories with a continuum of decay rates and a sharp oracle tradeoff between shared entropy and agreement.
+<!-- common-knowledge:end -->
