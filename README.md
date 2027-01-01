@@ -21590,3 +21590,10 @@ These are written proofs for independent review, without formal verification or 
 
 For a family of horizontal Navier–Stokes inputs the sharp count $2s(d+1)-1$ survives loss of all time and site labels on prescribed countable sets. A single mean trace also determines the joint law of a random input and a dependent sensor anywhere in space, except for locations at zero input. Five informal proofs include recovery after moment cancellation, sharp relativized circuit bounds for canonization and a graph radius problem realizing arbitrary nested enumerable and $\Pi^0_2$ predicates for attainment and sharpness.
 <!-- unlabelled-sampling:end -->
+
+
+<!-- graph-orbit-certificates:start -->
+### [Graph isomorphism from orbit structure and subgroup certificates](GraphOrbitCertificates/README.md)
+
+Informal proofs for review. With boundedly many vertex orbits and linear permutation rank on each, a constant-index subgroup certificate gives promise FewP and tolerates arbitrary extra colors. Other results give deterministic compression of hidden alternating actions, estimates along successive projections and unambiguous recovery for selected central extensions. The arguments do not settle unrestricted GI in FewP.
+<!-- graph-orbit-certificates:end -->
