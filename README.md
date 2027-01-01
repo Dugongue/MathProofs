@@ -21455,3 +21455,8 @@ These are written mathematical arguments for restricted cases and sufficient tes
 <!-- generalized-periods-horizontal:start -->
 - [Horizontal derivations and the generalized period conjecture](GeneralizedPeriods/README.md). Informal proofs reduce the numerical inequality for mixed Nori motives to countably many isolated cases, give a sharp bound on losses across weight widths, and establish algebraic independence for nested elliptic periods and logarithms. The full conjecture remains open here.
 <!-- generalized-periods-horizontal:end -->
+
+
+<!-- mandelbrot-satellite-geometry:start -->
+- [Mandelbrot local connectivity, satellite geometry and dimension](MandelbrotSatelliteGeometry/README.md) gives shrinking criteria for mixed towers, a conditional deduction of uniform shrinking and MLC from Jaswal’s preprint estimates, and results on component shapes, separation and Hausdorff dimension with their dependencies stated. Written proofs.
+<!-- mandelbrot-satellite-geometry:end -->
