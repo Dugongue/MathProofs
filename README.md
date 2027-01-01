@@ -21417,3 +21417,18 @@ for generalized visibility in arbitrary finite dimension. Equality at the [six-d
 
 For one family of Navier–Stokes inputs, approximate canonical forms have a sharp threshold at $f+g=1$ for fidelity and agreement. Above it, using the whole observation fiber gives an equivalence with $\mathsf P=\mathsf{NP}$ and using the path component gives one with $\mathsf P=\mathsf{PSPACE}$, relative to every decision oracle. The six informal proofs include randomized thresholds, finite cancellation, connected curves encoding infinite chains on one cubic, isomorphic local towers with no Borel choice, and an exact Hausdorff measure criterion for unbounded initial traces.
 <!-- observation-fibers:end -->
+
+
+<!-- peisert-symmetric-circuits-lie-groups:start -->
+### Graph recognition, symmetric circuits, Lie exponents and matrix counts
+
+- [Recognizing Peisert graphs](GraphAndTensorQuestions/GraphPeisert.md) completes the earlier reduction for Grochow and Urisman’s Question 1.9. It gives deterministic polynomial-time recognition of graphs characterized by their symmetries and an isomorphism test when at least one input belongs to that class.
+- [Symmetric subgraph circuits](GraphAndTensorQuestions/SymmetricCircuits.md) answers the symmetric version of Grochow and Urisman’s Question 1.11 negatively, already for paths and matchings. The unrestricted circuit question remains open here.
+- [Logical vertex cover](GraphAndTensorQuestions/Neighborhoods.md) gives connected counterexamples to Dawar, Pago and Seppelt’s Conjecture 7.7 and a replacement criterion for bounded numbers of distinct neighborhoods.
+- [Matching polynomials](GraphAndTensorQuestions/Rectangular.md) determines symmetric circuit size up to constants in the exponent for all matching sizes and rectangular dimensions. It separates polynomial size from bounded counting width for unrestricted aspect ratios.
+- [Smooth triple products](GraphAndTensorQuestions/AlgebraLieExponent.md) determines the maximum dimension sum in every positive-dimensional real Lie group. For nonabelian real reductive Lie algebras the Lie exponent is infinite in Cartan rank one and $3r/(r-1)$ for every rank $r\ge2$. This gives no bound on the ordinary matrix multiplication exponent.
+- [Matching diagrams at arbitrary rank](GraphAndTensorQuestions/ZetaMatching.md) disproves OPAC-011 as written, with negative coefficients for every fixed positive rank on sufficiently large diagrams.
+- [Full-rank positivity](GraphAndTensorQuestions/ZetaRook.md) gives an alternative proof of Lewis and Morales’s Conjecture 6.8 and a sparse-board extension. Their full-rank Conjecture 6.9 remains open here in general.
+
+These are written proofs for independent review, without formal verification or a claim of priority.
+<!-- peisert-symmetric-circuits-lie-groups:end -->
