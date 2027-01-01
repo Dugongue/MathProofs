@@ -21717,3 +21717,16 @@ Informal proofs for review. Ordinary and special-linear comparison of finite-fie
 
 Finite graphs with equal order, clique number, coloring numbers and complementary Shannon capacity can have algebraically independent projective ranks of any prescribed finite list of computably enumerable Turing degrees, even with a fixed three-entry pattern. One linear Navier–Stokes preparation allows linear recovery of joint clock, input and current-position laws off zero input from clusters of exact mean samples. Its finite-support traces generate an o-minimal structure in which differential algebraicity over observed jets reduces to algebraicity. Six informal proofs also give sharp shared-randomness bounds for canonical choice from local lists.
 <!-- independent-traces:end -->
+
+
+<!-- magnetic-singularities-stark-units-and-causal-communication:start -->
+### Magnetic singularities, Stark units and causal communication
+
+These are written proofs. The applications of the December 31 OpenAI preprints are conditional on the specific results cited in each note.
+
+- [Magnetic singularities](DecemberTransfers/Magnetic.md) transfer a returning velocity profile to three-dimensional MHD and Hall-MHD with a nonzero initial magnetic force, arbitrarily large energy and a Hölder continuous magnetic trace. [Long planar fields](DecemberTransfers/LongFields.md) give an unconditional family of global 2.5-dimensional Hall flows with stable neighborhoods.
+- [Rank-one abelian Stark](DecemberTransfers/Stark.md) derives the unit and abelian radical assertions from the integral Artin orientation. [Class field generators](DecemberTransfers/Signatures.md) use absolute Stark values over totally real fields and fields with one complex place and a real place.
+- [Regulator support](DecemberTransfers/Regulators.md) recovers cyclic class fields in every signature from Hecke products and algebraic operations under the logarithmic case of Schanuel’s conjecture. This gives an arithmetic construction with a finite interpolation step.
+- [Elliptic curve congruences](DecemberTransfers/Congruences.md) give a simultaneous quadratic twist invariant isogeny range under the critical-line hypothesis.
+- [Vacuum collapse](DecemberTransfers/Observers.md) rules out all-points causal silence in the stated basins and gives an exact acceleration criterion for escape through an optical collar. The general BKL question remains open here.
+<!-- magnetic-singularities-stark-units-and-causal-communication:end -->
