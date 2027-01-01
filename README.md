@@ -21432,3 +21432,10 @@ For one family of Navier–Stokes inputs, approximate canonical forms have a sha
 
 These are written proofs for independent review, without formal verification or a claim of priority.
 <!-- peisert-symmetric-circuits-lie-groups:end -->
+
+
+<!-- boolean-witnesses:start -->
+### [Counting, prediction and proofs for Boolean problems](BooleanWitnesses/README.md)
+
+For $k\to\infty$ with $k=o(\log n)$, [resolution width for asserted cliques](BooleanWitnesses/Resolution.md) has optimal leading term $k/b$ among colorability encodings with $n^{b+o(1)}$ variables for fixed integers $b\ge2$. Further proofs cover [negated edges and adaptive splits](BooleanWitnesses/Clique.md), [exact SAT counting with few distinct violation costs](BooleanWitnesses/Counting.md) and [prediction on signed Walsh blocks](BooleanWitnesses/Prediction.md). These informal results leave P versus NP open.
+<!-- boolean-witnesses:end -->
