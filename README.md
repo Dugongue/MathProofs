@@ -21867,3 +21867,10 @@ Four written proofs answering questions in the cited Hexagon papers.
 - [Cubic degenerations](HexagonQuestions/Cubics.md) recovers the limiting scheme and isolated weights in the four-power construction without a pole bound. Everywhere-smooth affine families of complex cubics of hypersurface dimension at least three have only trivial border-rank sections.
 - [Union-closed entropy](HexagonQuestions/Entropy.md) proves $E(u)=h(u)/\log 2$ for all sufficiently small positive $u$ and at $u=1-2^{-1/j}$ for integers $j\ge2$. The full interval remains open here.
 <!-- grid-partition-cubic-entropy-questions:end -->
+
+
+<!-- graph-symmetry-closure:start -->
+### [Multi-prime recovery and witness counts for graph isomorphism](GraphSymmetryClosure/README.md)
+
+Informal proofs for review. A weighted count of intermediate subgroups applies to all finite groups. Subgroup transport and tests along a point stabilizer chain give polynomial or quasipolynomial ambiguity under explicit conditions, and exact recovery in several cases. The graph algorithms specify their manuscript dependencies. Unrestricted quasipolynomial ambiguity and FewP remain open here.
+<!-- graph-symmetry-closure:end -->
