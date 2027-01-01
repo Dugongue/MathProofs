@@ -22348,3 +22348,10 @@ An informal proof packs graph comparisons into the square class of one connected
 
 [Proof](HemisphereCoefficient/README.md) answering Züst’s Question 2. The deficit from $\pi^2/2$ in the coefficient integral equals a squared holomorphic norm times $\pi^2/8$, and equality holds precisely on the open hemisphere. The unrestricted filling area conjecture remains open. Informal proof pending external review.
 <!-- hemisphere-coefficient-20270101:end -->
+
+
+<!-- steklov-genus-two-20270101:start -->
+### Existence of first Steklov maximizers in genus two
+
+[Proof](SteklovGenusTwo/README.md) of strict increase when two boundary components of a genus-one maximizer are joined by a strip. It gives attainment of the first normalized Steklov supremum in genus two for every positive number of boundary components. The argument proves simultaneous separation for conformal first eigenmaps whose coordinate functions together span at most six dimensions. Informal proof pending external review. The general existence and classification problem remains open.
+<!-- steklov-genus-two-20270101:end -->
