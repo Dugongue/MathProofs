@@ -22098,3 +22098,10 @@ Informal proofs for independent review. These give unambiguous group recovery an
 
 One five-body probability has the degree of full third-order arithmetic truth under an indexed family of tests of a single smooth function. The proofs give ordinal thresholds for iterated hyperjumps and exact changes in logical strength as the permitted functions range from continuous to Borel to arbitrary.
 <!-- ordinal-observations:end -->
+
+
+<!-- diameter-truth:start -->
+### [Beyond third-order truth in a graph of entire functions](DiameterTruth/README.md)
+
+One distance relation realizes each finite order of arithmetic in succession. At the first infinite stage a single five-body probability computes the halting jump of their combined truth. The proofs give a dimension-independent separation bound, exact returns of whole blocks of theories, and intermediate degrees from games of probability measurements.
+<!-- diameter-truth:end -->
