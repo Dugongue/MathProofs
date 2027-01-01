@@ -22208,3 +22208,10 @@ Informal proofs for independent review. Over represented finite fields, an opera
 
 A single class on an explicitly bounded power of an abelian variety tests the Hodge or Tate assertion for all its powers. A separate argument determines field degrees for simultaneous integral models. Further proofs concern factor extensions, a quantum state space at distance two, monochromatic parts of multiplicative bases, topology in optimal colourings, uniform rigid transport and Borel hyperfiniteness. The proofs identify the results conditional on recent preprints.
 <!-- single-tests-powers:end -->
+
+
+<!-- sharp-vector-riesz-series-20270101:start -->
+### The sharp vector Riesz constant as a convergent series
+
+[Proof and explicit series](SharpVectorRieszSeries/README.md) for the least dimension-independent constant $A_p$ in Stein's inequality, for every $1<p<\infty$. The finite expressions satisfy $L_j\le A_p\le(1+2^{-j-2})L_j$. The proof averages grid operators to recover the multiplier, then bounds the loss from truncating the number of scales. The same series with fixed dimension gives the corresponding fixed-dimensional norm. The terms involve extremely large finite sums. Informal proof, pending external review.
+<!-- sharp-vector-riesz-series-20270101:end -->
