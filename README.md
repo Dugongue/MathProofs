@@ -22112,3 +22112,10 @@ One distance relation realizes each finite order of arithmetic in succession. At
 
 Informal proofs for independent review. These give unambiguous recovery under vertex-orbit and Sylow generator bounds, comparison from tuple refinement with movable individualizations, and reductions to rigid graphs. String transport permits arbitrary normal kernels with bounded local Fitting indices and suitable quotients. Rational subset-family transport permits nilpotent kernels of unrestricted derived length. The notes specify the hypotheses and preprint inputs. Unrestricted GI remains open.
 <!-- graph-orbit-extensions:end -->
+
+
+<!-- rank-games:start -->
+### [Transfinite games, analytic graphs and the information in a probability](RankGames/README.md)
+
+At every ordinal stage, a five-body probability lies strictly between successive graph truth degrees. Every positive rank remainder retains the full degree in arbitrarily small calibrated windows. Further proofs give maximum separation under abstract graph automorphisms and a terminal graph test for ordinal games that recovers set-theoretic truth sentence by sentence.
+<!-- rank-games:end -->
