@@ -21629,3 +21629,17 @@ Unordered pairs of mean vertical velocity and its derivative identify a random i
 
 Both proofs are informal. Neither gives an unrestricted polynomial-time isomorphism algorithm.
 <!-- intrinsic-comparison-subspaces:end -->
+
+
+<!-- grochow-cut-path-projections-monotone-completeness:start -->
+### Grochow’s questions on polytope projections, monotone completeness and certificate degrees
+
+- [Cut polytopes](GrochowQuestions/Cuts.md) answers Question 5.4 negatively. An affine map from the full cut polytope onto the traveling salesman polytope requires exponentially many source vertices in the underlying graph.
+- [Directed paths](GrochowQuestions/Paths.md) answers the cycle-cover alternative of Question 5.3 affirmatively with $2n+1$ vertices. The traveling salesman alternative remains open here.
+- [Minimum-degree terms](GrochowQuestions/MinimumCuts.md) gives exponential monotone lower bounds for tours and perfect matchings even with nested cut, permanent and monotone witness gates.
+- [Monotone witness sums](GrochowQuestions/Positive.md) constructs a set-multilinear family complete for mVNP under monotone projections. For Question 5.5, Hamiltonian cycle universality for nonnegative VNP would collapse the polynomial hierarchy to its third level. The existence of an arbitrary complete family for nonnegative VNP remains open here.
+- [Three enumerators](GrochowQuestions/Enumerators.md) strengthens the formal monotone circuit bounds in Corollary 6.1 to $2^{\Omega(n)}$ with permanent gates.
+- [Greedy IPS certificates](GrochowQuestions/Certificates.md) embeds inclusion modulo finite differences into the projection degrees obtained by reordering a single minimally unsatisfiable 2-CNF family, over every field. All orders of all minimally unsatisfiable 2-CNFs have polynomial-size syntactically multilinear formulas.
+
+These are written proofs for independent review, without formal verification or a claim of priority.
+<!-- grochow-cut-path-projections-monotone-completeness:end -->
