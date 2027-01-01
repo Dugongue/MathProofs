@@ -22327,3 +22327,10 @@ A fixed infinite algebraic field separates decidable binary tensor isomorphism f
 
 Informal proofs of an all-field linear-size reduction to symmetric cubes with scalar centroid and exact finite-field stabilizer factors, a classification of successful field extensions, and sharp undecidability thresholds over a constructed ordered field. Further results concern comparison preorders, one-bit advice and shallow Boolean reductions to graph isomorphism. The unambiguous approximation implication is conditional.
 <!-- tensor-isomorphism-field-spectra:end -->
+
+
+<!-- simultaneous-order-parities:start -->
+### [Simultaneous prime valuations of one automorphism order](SimultaneousOrderParities/README.md)
+
+An informal proof packs graph comparisons into the square class of one connected graph automorphism order. Ordinary tensor comparisons over a common finite field can be read at separate prime valuations of one symmetric cube stabilizer, including the simultaneous special linear group. No algorithm to decide those parities is assumed for the construction.
+<!-- simultaneous-order-parities:end -->
