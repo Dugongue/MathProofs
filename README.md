@@ -22091,3 +22091,10 @@ One lower growth exponent supports exact probability spectra along computable we
 
 Informal proofs for independent review. These give unambiguous group recovery and both comparison predicates for specified orbit-color bounds, including growing bounds for nilpotent groups. Further results include string transport through normal nilpotent kernels, polynomial-time 2-closure under a condition on the output, and reductions to rigid comparison. The scope and preprint dependencies are detailed in the notes. Unrestricted GI remains open.
 <!-- graph-orbit-lifting:end -->
+
+
+<!-- ordinal-observations:start -->
+### [From iterated hyperjumps to third-order truth](OrdinalObservations/README.md)
+
+One five-body probability has the degree of full third-order arithmetic truth under an indexed family of tests of a single smooth function. The proofs give ordinal thresholds for iterated hyperjumps and exact changes in logical strength as the permitted functions range from continuous to Borel to arbitrary.
+<!-- ordinal-observations:end -->

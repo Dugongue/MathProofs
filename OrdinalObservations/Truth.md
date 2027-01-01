@@ -1,0 +1,31 @@
+# Uniform access and individual probabilities
+
+Use the [compact power space](Basis.md). Call a test projective here if membership is defined by some parameter-free formula of second-order arithmetic with the power tape as input. For probabilities require measurability in the completion of the indicated law. No blanket measurability hypothesis is made. Write $T$ for full second-order arithmetic truth on the integers, and $\mathcal I$ for the class of projectively definable subsets of the integers.
+
+**Theorem.**
+
+1. The individual Turing degrees of the probabilities are exactly the degrees in $\mathcal I$, already for cuts on the calibrated power space. The same holds without conditioning in the five-body Gaussian experiment.
+2. One procedure giving arbitrary-precision approximations from descriptions of measurable tests has least oracle degree $T$. This remains true for descriptions promised to define ordinary relatively open cuts.
+3. There is **no** least Turing degree computing every individual probability if a different reduction may be used for each test. Two oracles strictly below $T$ each suffice in this sense, have join $T$, and compute in common exactly the sets in $\mathcal I$.
+
+The third statement follows from the more general construction in [Joint access](Joint.md). In contrast, the first two statements require no degree construction.
+
+## Upper bounds from compact approximation
+
+On compact binary tape space, a measurable set $E$ has mass greater than a rational $q$ exactly when it contains a compact subset of mass greater than $q$. This holds for Borel sets by approximation on both sides. Open sets are increasing unions of finite cylinder unions. The family with open outer and closed inner approximations of arbitrarily small loss is closed under complements and countable unions, using summable losses for outer approximations and a sufficiently large finite subunion for inner ones. Passing to the completion preserves the assertion by first taking a Borel subset of full relative mass.
+
+A compact subset is coded by a binary subtree. Containment of its paths in $E$ is a universal real quantifier followed by the formula for $E$. Its mass is the limit of the masses at finite depths. The latter are arithmetic by [Basis](Basis.md). Thus the strict rational lower cut of the probability is projective, uniformly by a syntactic transformation. Apply this also to the complement for upper bounds. For the unconditioned Gaussian experiment one can use the same argument on fair tapes. Split the bits into finitely many independent streams and apply inverse Gaussian distribution functions, ignoring null endpoints. These maps are arithmetic by rational integration and bisection. The domain and lower-power interval relations have finite-rank representatives by [OpenAI, IV, Section 17.1](https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/preprints/Universal-computation-and-algorithmic-randomness-in-Newtonian-gravity-December-29-2026/paper.pdf), sufficient to give an arithmetic name almost everywhere by taking the countable rational comparisons together.
+
+An individual probability is therefore computable in a projective set. This class is closed under Turing reduction, finite joins and the ordinary jump, by substituting the finitely specified defining formulas into arithmetic computation records. Conversely $p_A$ and its fixed positive dyadic multiple in [Basis](Basis.md) give the degree of every $A\in\mathcal I$ by cut tests. In particular there is no greatest individual degree. The set $T$ cannot be projective, since then its jump would be projective and hence reducible to $T$ by evaluating its defining formula.
+
+## Uniformity
+
+An oracle for $T$ decides the sentences in the upper-bound proof and thus supplies a common approximation procedure on the stated promise. Conversely, given a sentence, form a power test that takes the cut at $3/4$ if the sentence holds and at $1/4$ otherwise. This is a syntactic construction using the sentence and its negation. Fixed precision distinguishes the answers. The raw version uses the same cuts scaled as in [Basis](Basis.md). Thus even the promise of just two possible threshold values does not decrease the uniform cost.
+
+## One fixed list of cuts
+
+There is a uniformly describable sequence of cuts whose degrees are cofinal in $\mathcal I$ and whose numerical join has degree $T$. To see this, let $D_n$ consist of the codes of true second-order sentences with at most $n$ individual set quantifiers in a specified prenex syntax, rejecting malformed codes. Use a prenex convention with set quantifiers before the arithmetic matrix. Arbitrary sentences translate effectively into such form. One way to move number quantifiers past a real block is to encode a countable list of witnesses in one real and use the dual rule for complements. For example $\forall k\exists X$ becomes existence of a sequence with the condition at every $k$. Iterating from the inner formula outward, padding a real block when needed, yields the translation.
+
+For clarity about uniform bounds on the arithmetic matrix, truth of arbitrary arithmetic formulas in a tuple of real parameters is itself projectively definable. Guess a set of true subformula and number-assignment pairs, require the elementary compositional clauses for all assignments and read the root. Induction on the finite formula gives both existence and uniqueness. Thus each $D_n$ is projective, with a formula effectively obtained from $n$. The join is equivalent to $T$ and each individual projective set reduces to some $D_n$ by substituting numerals. Apply the digit construction of [Basis](Basis.md) to these $D_n$. The forward and reverse precision estimates are uniform in $n$.
+
+There is even one relatively open test of degree $T$ from a computable list of finite formulas of unbounded depth. Use disjoint open subintervals of lengths $2\,4^{-e-1}$ in the uniform coordinate, with endpoints given by partial sums. In the interval indexed by $e$, require that the sentence with that code hold. This is an externally indexed disjunction with no fixed projective bound. Its probability is $p_T$. The distinction is necessary by the individual upper bound. The [open-game construction](Games.md) goes strictly further.
