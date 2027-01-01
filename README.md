@@ -22140,3 +22140,10 @@ Informal proofs for independent review. The notes give unambiguous comparison un
 
 Informal proofs for review. For a fixed spectral band centered at zero, simple adjacency eigenvalues outside the band suffice for deterministic polynomial-time graph comparison and automorphism group recovery. Inside the band multiplicities are unrestricted. A separate sufficient test uses paired observations and individual adjacency blocks. Growing-parameter extensions specify their preprint inputs. Unrestricted rigid graph nonisomorphism in promise UP remains unresolved here.
 <!-- rigid-graph-structure:end -->
+
+
+<!-- sparse-factor-profiles:start -->
+### [Sparse factors, determinant tests and products of irreducibles](SparseFactorProfiles/README.md)
+
+[Deterministic rational factorization](SparseFactorProfiles/Sections.md) with parameters individual degree and rank of short additive relations, together with bounds for small doubling and recovery of geometric factors. [Every proper divisor](SparseFactorProfiles/Divisors.md) can be large in expanded form even with exactly two absolute factors over the rationals. [Products and powers](SparseFactorProfiles/Powers.md) classifies the saturated sparsity profiles over any field. Informal proofs building on Ye and on Bhargava, Hu and Shaaban.
+<!-- sparse-factor-profiles:end -->
