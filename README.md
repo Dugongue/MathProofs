@@ -22168,3 +22168,15 @@ Informal proofs for independent review. These notes prove odd-uniform CAT incomp
 
 A single mixed-state fibre contains a copy of the full qubit-chain state space despite preservation of all factor representations. A separate proof gives the exact extension degree for making rational points integral together. Further results concern hyperfinite graph unions, monochromatic right triangles, Coulomb transport, optimal colourings and Frobenius moments. The proofs distinguish unconditional arguments from consequences of cited preprints.
 <!-- restriction-laws:end -->
+
+
+<!-- four-restricted-theorems-20270101:start -->
+### Four restricted results on faces, matchings, cycles and Lefschetz maps
+
+These are informal proofs of special cases. The four general conjectures remain open in these notes.
+
+- [Kalai's face bound](FaceBoundsMatchingsCyclesAndLefschetz/Faces.md). Coordinate deletions in $m$ directions and simultaneous inversion on a complementary $k$-space give at least $3^m c_k$ nonempty faces, where $c_k$ is the centrally symmetric minimum. This gives the conjectured bound for $k\le5$.
+- [Aharoni–Berger rainbow matchings](FaceBoundsMatchingsCyclesAndLefschetz/Matchings.md). A Hall condition on reference pairs permits $m$ arbitrary exceptional colours when $\lfloor(m+1)^2/4\rfloor\le n$. Applications include matchings with prescribed multiplicities.
+- [Rational quadratic cycles](FaceBoundsMatchingsCyclesAndLefschetz/Cycles.md). Two congruence criteria imply period at most three for $x^2+c$, allowing arbitrarily many primes in the denominator.
+- [Strong Lefschetz](FaceBoundsMatchingsCyclesAndLefschetz/Lefschetz.md). A uniform degree bound for forms of bounded Waring rank gives a theorem for reduced projective complete intersections cut by one more equation. When $a=\sum_i(d_i-1)\le4$, every final equation of degree at least $a$ avoiding the points suffices.
+<!-- four-restricted-theorems-20270101:end -->
