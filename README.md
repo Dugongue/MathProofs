@@ -22105,3 +22105,10 @@ One five-body probability has the degree of full third-order arithmetic truth un
 
 One distance relation realizes each finite order of arithmetic in succession. At the first infinite stage a single five-body probability computes the halting jump of their combined truth. The proofs give a dimension-independent separation bound, exact returns of whole blocks of theories, and intermediate degrees from games of probability measurements.
 <!-- diameter-truth:end -->
+
+
+<!-- graph-orbit-extensions:start -->
+### [Graph comparison with large local groups](GraphOrbitExtensions/README.md)
+
+Informal proofs for independent review. These give unambiguous recovery under vertex-orbit and Sylow generator bounds, comparison from tuple refinement with movable individualizations, and reductions to rigid graphs. String transport permits arbitrary normal kernels with bounded local Fitting indices and suitable quotients. Rational subset-family transport permits nilpotent kernels of unrestricted derived length. The notes specify the hypotheses and preprint inputs. Unrestricted GI remains open.
+<!-- graph-orbit-extensions:end -->
