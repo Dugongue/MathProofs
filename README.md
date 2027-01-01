@@ -22028,3 +22028,10 @@ Informal proof for independent review. The argument removes the bound on permute
 
 Informal proofs for review. Hidden chains of normal subgroups and transport through Frattini quotients give sufficient conditions for promise UP intersect coUP with unbounded central ranks. In degree $p^k$ the generator bound $d(O_p(G))^3=O(k)$ suffices when the radical is transitive. Further results cover mixed primes and coupled fibers. The separate primitive affine input retains its summand bound. Exact recognition gives ordinary UP languages for a specified fiber class. The unrestricted case remains open.
 <!-- graph-imprimitive-radicals:end -->
+
+
+<!-- graph-coupled-radical:start -->
+### [Graph isomorphism with a coupled solvable radical](GraphCoupledRadical/README.md)
+
+Informal proofs for review. In prime-power degree, suppose the radical orbits form the unique nontrivial invariant partition and the radical acts primitively on each orbit. A nonconstant cross rectangle forces a signed product of projective lines with one global flip. Recognition and both in-domain comparison languages belong to UP. The radical pairs are recoverable deterministically. Separate promise results give unambiguous comparison and explicit FewP bounds under other hypotheses. The full intransitive-radical promise remains open.
+<!-- graph-coupled-radical:end -->
