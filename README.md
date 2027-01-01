@@ -21794,3 +21794,15 @@ Four informal results cover special cases of ProofAtlas questions. The large-dri
 
 These are written proofs for independent review. Formal verification and priority are unclaimed.
 <!-- directed-tour-extension-size-graph-polynomials-and-algebraic-proofs:end -->
+
+
+<!-- almost-prime-orders-tate-classes-cutoff-and-inviscid-limits:start -->
+### Almost prime orders, Tate classes, cutoff and inviscid limits
+
+Four informal proofs address six ProofAtlas questions. The arithmetic conclusions assume the cited December preprint results. The graph and inviscid limit criteria hold independently of those preprints.
+
+- [Almost prime orders](OrdersAndReductions/Orders.md) gives a lower bound for cyclic reductions of a non-CM elliptic curve whose orders have at most five prime factors counted with multiplicity, even in short intervals with a moving Frobenius sector. The corrected Koblitz constant must be positive.
+- [Tate classes and positivity](OrdersAndReductions/Geometry.md) gives one exceptional set of places for all powers of a variety under the stated Hodge or monodromy hypothesis. Numerical and adic homological equivalence agree at the remaining reductions, and primitive positivity holds for every ample class.
+- [Cutoff profiles](OrdersAndReductions/Dynamics.md) gives a Gaussian formula for continuous-time walks with commuting Ramanujan edge colors and a more general criterion using the joint spectrum.
+- [The inviscid limit](OrdersAndReductions/Analysis.md) can be tested using a band of tangential frequencies away from the viscous sublayer. A bound on the tangential half derivative yields a logarithmic rate.
+<!-- almost-prime-orders-tate-classes-cutoff-and-inviscid-limits:end -->
