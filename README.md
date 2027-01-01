@@ -21993,3 +21993,10 @@ Informal proofs for review. A polynomial family of centralizer tests characteriz
 
 Informal proofs for review. A transitive solvable radical and a quadratic bound on the prime exponents of the vertex count suffice for unique recovery of the full automorphism group. Isomorphism on promised pairs belongs to UP and coUP. The structural version removes the earlier extra cubic condition at regular levels. The numerical test covers a density-one set of vertex counts, still subject to the group hypothesis. A composition theorem handles unbounded invariant hierarchies and coupled cells. A separate result on hidden narrow levels uses external manuscript assumptions.
 <!-- graph-translation-recovery:end -->
+
+
+<!-- graph-centralizer-tests:start -->
+### [Centralizer tests without color refinement](GraphCentralizerTests/README.md)
+
+Informal proofs for review. For radical-free graph groups, bounded simple orders and a bounded number of socle orbits per input color suffice for promise UP intersect coUP. With bounded simple orders and unique recovery the exact positive count can be reduced to the order of the action on socle orbits. A separate spectral criterion handles unbounded simple orders and repeated orbits. The full centralizer characterization excludes false proposals in arbitrary ambient groups, giving total UP recognition of the tested domain. The general radical-free case remains open.
+<!-- graph-centralizer-tests:end -->

@@ -1,0 +1,24 @@
+# Centralizer tests without color refinement
+
+Let $X$ be a finite simple graph, possibly vertex colored, with full group $G=\operatorname{Aut}X$. Under the promise $\operatorname{Rad}G=1$ its socle $N$ is a product of nonabelian simple groups. The input contains no generators, factor names or orbit table. The results below give two ways to remove the refinement hypothesis of [GraphSimpleFactors](../GraphSimpleFactors/README.md). They are sufficient conditions. The unrestricted radical-free case, which includes rigid graphs, remains open here.
+
+## Main consequences
+
+* **Bounded simple orders.** Fix $M,m$. Suppose each factor of $N$ has order at most $M$ and each input color contains at most $m$ socle orbits. On two such radical-free inputs GI is in promise $\mathsf{UP}\cap\mathsf{coUP}$. In particular an uncolored graph with transitive socle needs only the bound on simple orders in addition to the radical promise. There is no bound on the number of factors or the orders of the induced groups on factor names. No hypotheses on the spectra, refinement, point stabilizers or the quotient $G/N$ are needed.
+* **Unnamed orbits.** With bounded simple orders, suppose the socle and the full group have identical orbits, each of size in $[b_X(v),2b_X(v))$ at a vertex $v$ for a fixed polynomial-time invariant rule $b_X$. There can be arbitrarily many orbits of the same size and action. One promised source suffices for exactly one positive word on isomorphic pairs with arbitrary targets. More generally, with unique source recovery and bounded simple orders the exact positive count is $|G^{\operatorname{Orb}N}|$, the order of the image on the orbit set. A polynomial bound gives promise FewP.
+* **Unbounded simple orders.** A test using small eigenspaces of colored tables suffices for unique recovery. Adding the corresponding incidence test gives promise $\mathsf{UP}\cap\mathsf{coUP}$. The domain and its two restricted answer predicates are total UP languages. An explicit family passes although every fixed choice of parameters in the earlier refinement test eventually fails.
+
+## Proofs
+
+1. [Bounded deletions](Deletions.md) shows that under a local orbit count bound every true factor centralizes all but a constant number of proposed factors. Even a false proposal can have mixed types and move the true factor names. The proof handles diagonal blocks and full projections determined by proper projections.
+2. [Orbit transport](OrbitTransport.md) uses hypergraphs on logarithmically many table points to compare local actions and edge rectangles while retaining global constraints. It allows arbitrary factor permutations for a prescribed orbit matching and gives the witness counts.
+3. [False proposals and orbit tables](AllInputs.md) proves the cost-five centralizer characterization for arbitrary ambient groups, including rejection in the presence of an abelian normal subgroup. It gives an exact sum of indices and a polynomial bound for an alternative verifier allowing several orbit tables.
+4. [Repeated orbit types](Spectral.md) constructs the small-eigenspace test, computes centralizers, compares recovered socles, and gives the separating family.
+
+## Verification conventions
+
+All constants and choices of verifier are fixed in advance. A recovery word consists of the sorted canonical tables of the factors. For each successive pointwise prefix stabilizer store the orbit of the next point and the lexicographically least representative giving each possible image. Such representatives are found by successive point minimization. They generate by successive coset decomposition. Recompute the tables from their entries, check the graph generators, nonabelian simplicity, distinctness, pairwise commutation and the product order. See [group facts and certificates](../GraphSimpleFactors/README.md#group-facts-and-certificates) for the underlying permutation group algorithms. The empty list is permitted. Use unique encodings with fixed padding and a fixed order of the input vertices. Empty graphs can be handled directly.
+
+All further searches within a word are deterministic. On the two-sided promises there is exactly one accepting joint word for the correct answer and none for the other. For positive-only counts a word also contains a comparison minimized in a specified coset. The count is zero on nonisomorphic pairs. A promise bound carries no assertion about other inputs. For total languages reject malformed encodings and require successful verification of domain membership.
+
+These informal proofs use the distinction between an induced action and its lift in [GraphRadicalOrbits](../GraphRadicalOrbits/README.md), and the method of retaining the current comparison subgroup while imposing local constraints in [GraphTranslationRecovery](../GraphTranslationRecovery/Hierarchy.md). The arguments here concern nonabelian socles. There is no claim of formal verification or priority.
