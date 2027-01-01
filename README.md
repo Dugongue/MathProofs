@@ -22390,3 +22390,10 @@ Informal proofs give a computable bijection preserving equivalence over every ex
 
 Informal proofs preserve all three determinant coordinates on one cube over any field. In fixed characteristic the general finite-field reduction question is equivalent to removing one product condition on prime-sided cubes. Endomorphism flags and certain alternating and symmetric forms admit ordinary tensor comparison reductions.
 <!-- tensor-determinants-on-cubes:end -->
+
+
+<!-- prime-cube-determinant-tests:start -->
+### [Determinant tests on prime-sided tensor cubes](PrimeCubeDeterminantTests/README.md)
+
+Informal proofs impose tensor determinant constraints by one ordinary comparison for moving slice families and filtered actions, including unmarked examples at every sufficiently large prime side. Other results cover alternating restrictions, hidden symmetric tensors in characteristic two and parallel recovery on specified permutation actions.
+<!-- prime-cube-determinant-tests:end -->
