@@ -22229,3 +22229,10 @@ A single class on an explicitly bounded power of an abelian variety tests the Ho
 
 Informal proofs for independent review. A wedge projector gives a same-field reduction to ordinary tensor isomorphism on dense open subsets of growing formats in every characteristic. A separate reduction covers balanced cubes with hidden full-spark decompositions of fixed excess at least two in the stated dimension range. The proofs include deterministic polynomial-time decision over represented finite fields and examples with full pair commutants. The unrestricted reduction remains open.
 <!-- rigid-tensor-comparison:end -->
+
+
+<!-- joint-tests-tate-extensions:start -->
+### [Tate classes over extensions and simultaneous realizations](JointTests/README.md)
+
+If the fixed-field Tate assertion holds on every power at one prime, a single Galois interval classifies the finite extensions where it holds at every prime. The proofs also reduce the tensor bound, determine eventual degrees of integral models at wild primes and give simultaneous realizations by right triangles, graph colourings and state restrictions. Two further results treat Coulomb laws and Borel hyperfiniteness. Dependencies on recent preprints are stated separately.
+<!-- joint-tests-tate-extensions:end -->
