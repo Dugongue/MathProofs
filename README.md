@@ -21643,3 +21643,10 @@ Both proofs are informal. Neither gives an unrestricted polynomial-time isomorph
 
 These are written proofs for independent review, without formal verification or a claim of priority.
 <!-- grochow-cut-path-projections-monotone-completeness:end -->
+
+
+<!-- three-coordinates-three-readings:start -->
+### [Three coordinates, three readings](Instant/README.md)
+
+Two-coordinate projective rank equals fractional chromatic number. With exactly three nonzero entries, one fixed four-by-four orthogonal matrix already gives $\Pi^0_2$-complete equality at each rational complementary Lovász number above two. On the same menu of vectors, three unlabelled derivatives at one unknown instant recover the second moment of every finite rational mixture for a common Navier–Stokes family. Five informal proofs include the two-channel obstruction, unrestricted directions of sensor motion and exact counting and polynomial-space criteria for agreement on unverified lists.
+<!-- three-coordinates-three-readings:end -->
