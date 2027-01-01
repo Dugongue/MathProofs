@@ -21939,3 +21939,10 @@ These are informal mathematical proofs using no computational evidence.
 
 Informal mathematical proofs. Peer review and priority are unconfirmed.
 <!-- extremal-structures:end -->
+
+
+<!-- graph-sylow-transport:start -->
+### [Graph isomorphism from local Sylow actions](GraphSylowTransport/README.md)
+
+Informal proofs for review. A local bound on the powers of a prime missing from child actions gives unambiguous automorphism recovery and comparison on the stated domain. One qualifying tree in an invariant polynomial family suffices. Further results concern abelian Sylow subgroups, comparison on orbit sets and a chain of small-index certificates. The graph applications identify the manuscripts used. Unrestricted GI in FewP remains open here.
+<!-- graph-sylow-transport:end -->
