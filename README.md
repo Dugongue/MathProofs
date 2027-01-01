@@ -21946,3 +21946,15 @@ Informal mathematical proofs. Peer review and priority are unconfirmed.
 
 Informal proofs for review. A local bound on the powers of a prime missing from child actions gives unambiguous automorphism recovery and comparison on the stated domain. One qualifying tree in an invariant polynomial family suffices. Further results concern abelian Sylow subgroups, comparison on orbit sets and a chain of small-index certificates. The graph applications identify the manuscripts used. Unrestricted GI in FewP remains open here.
 <!-- graph-sylow-transport:end -->
+
+
+<!-- uniform-partition-growth-marked-trees-secant-generators-deletion-exponent:start -->
+### Partition growth, Euclidean distance sets, tensor equations and deletion codes
+
+- [Uniform growth formulas](HexagonClosures/UniformGrowth.md) proves Conjecture 8.9 for every base $\ell\ge3$. The proof gives the joint spectral radius and a maximizing word for every digit cap from $\ell^2$ through $\ell^2+2\ell$.
+- [Extremal strictly reverse-ultrametric sets](HexagonClosures/Ultrametric.md) answers Problem 5. Marked binary trees classify the connected components of the space of $d+3$ points in $\mathbb R^d$ up to similarity, with $d-2$ continuous parameters for each type.
+- [Local equations of three-slice secants](HexagonClosures/Generators.md) gives counterexamples for every gap $h\ge1$. At a general point of $B_n$ in format $3\times n\times n$, degree $2h+1$ misses part of the tangent-cone ideal of $B_{n+h}$ even set-theoretically for $n\ge5h+1$. It also misses minimal local generator classes for $n\ge7h+1$.
+- [Exceptional statistics under binary deletions](HexagonClosures/DeletionExponent.md) determines the optimal exponential rate of the probability of simultaneous correct decoding and an exceptional word frequency. The exponent is attainable at capacity with vanishing average error.
+
+These are written mathematical proofs.
+<!-- uniform-partition-growth-marked-trees-secant-generators-deletion-exponent:end -->
