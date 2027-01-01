@@ -22306,3 +22306,10 @@ Informal proofs of coordinate recovery for a quadratic family of strongly regula
 
 A fixed infinite algebraic field separates decidable binary tensor isomorphism from graph isomorphism under polynomial-time reductions. A computable ordered field with effective polynomial factorization has a minimum-side threshold for undecidability at three, even for binary pairs differing in one entry. Other results give universal comparison preorders, real order-test bounds and restrictions on local reductions over the binary field. Unrestricted polynomial-time separation over a fixed finite field remains open here.
 <!-- ordinary-isomorphism-computable-fields:end -->
+
+
+<!-- cubic-walk-determinants-20270101:start -->
+### The simple cubic connective constant and enumeration by local determinants
+
+[Proof](CubicWalkDeterminants/README.md) giving an infinite product and a nonnegative rational series for the cubic connective constant with tail at most $193\cdot 2^{-J}$. A signed determinant expansion and recursive choice of cuts give exact enumeration of walks and polygons by axis counts in $\exp(O_d(m^{1-1/d}))$ bit operations and polynomial space in each fixed dimension $d\ge2$. Includes uniform estimates for axis weights and prescribed frequencies. Informal proof pending external review.
+<!-- cubic-walk-determinants-20270101:end -->
