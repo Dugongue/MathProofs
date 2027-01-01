@@ -21703,3 +21703,10 @@ Three unlabelled derivatives at one unknown positive time recover the whole join
 
 These are written proofs for independent review, without formal verification or a priority claim.
 <!-- designs-matchings-graph-multiplicities-algebraic-proofs:end -->
+
+
+<!-- tensor-ambiguity-and-widths:start -->
+### [Stabilizer projections and the ambiguity of tensor isomorphism](TensorAmbiguityAndWidths/README.md)
+
+Informal proofs for review. Ordinary and special-linear comparison of finite-field three-tensors admit exact counts with unique transcripts when the product of the defining-characteristic parts of two projected stabilizer indices is polynomial. There are no mode-dimension or complete reducibility requirements. A separate all-input verifier bounds ambiguity by the index of the product of three projection kernels. Unrestricted FewP remains open here.
+<!-- tensor-ambiguity-and-widths:end -->
