@@ -21460,3 +21460,14 @@ These are written mathematical arguments for restricted cases and sufficient tes
 <!-- mandelbrot-satellite-geometry:start -->
 - [Mandelbrot local connectivity, satellite geometry and dimension](MandelbrotSatelliteGeometry/README.md) gives shrinking criteria for mixed towers, a conditional deduction of uniform shrinking and MLC from Jaswal’s preprint estimates, and results on component shapes, separation and Hausdorff dimension with their dependencies stated. Written proofs.
 <!-- mandelbrot-satellite-geometry:end -->
+
+
+<!-- binary-goldbach-cubes-spheres-bias:start -->
+### Binary Goldbach — results around a prescribed even integer
+
+* [Punctured cubes](BinaryGoldbach/PuncturedCubes.md) gives many tuples of short even directions around every sufficiently large even center. A common set of primes represents every noncentral ternary shift with specified multiplicities.
+* [Binary Hamming spheres](BinaryGoldbach/BinarySpheres.md) bounds the exceptional fraction at an exact bit distance and gives a bounded number of bit changes for simultaneous prime sums and differences. It uses the Li–Liu and uniform zero-free half-plane preprints.
+* [Möbius signs in progressions](BinaryGoldbach/ParityBias.md) gives a sufficient condition for every sufficiently large even integer using squarefree moduli below a fixed power strictly less than one half. The distribution estimate remains a hypothesis.
+
+These are written mathematical proofs of partial results. Binary Goldbach remains open.
+<!-- binary-goldbach-cubes-spheres-bias:end -->
