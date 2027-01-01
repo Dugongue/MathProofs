@@ -21879,3 +21879,17 @@ Informal proofs for review. A weighted count of intermediate subgroups applies t
 <!-- centralizers-and-orders-isolation-ranks-rays-energy:start -->
 - [Isolation and packing in maximal outerplanar graphs](CentralizersAndOrders/Outerplanar.md), [a rank-selection counterexample for UMEL-shellability](CentralizersAndOrders/RankSelection.md), [congruence conditions for shifted binomial rays](CentralizersAndOrders/BinomialRays.md) and [minimum second neighborhood energy of commuting graphs](CentralizersAndOrders/RingEnergy.md). Four informal proofs. The isolation number is at most the packing number. Rank selection can fail already in rank four. The binomial criterion allows composite upper slopes coprime to the characteristic. The ring result gives algebraic criteria in general and a sharp dimension threshold for symplectic quotients.
 <!-- centralizers-and-orders-isolation-ranks-rays-energy:end -->
+
+
+<!-- realization-and-rigidity:start -->
+### Realization and rigidity in geometry, dynamics and operator algebras
+
+* [Grassmannian faces](RealizationAndRigidity/CalibrationFaces.md). Every nonempty compact convex semialgebraic set is a linear image of an exposed face of a three-plane mass ball. The construction also prescribes the full contact set of a calibration and forces calibrated integral cycles to be locally flat sums.
+* [Norm completion](RealizationAndRigidity/NoCompletion.md). An explicit rational three-form in dimension 30 has comass one and a unique maximizing plane. Its deficit has no smooth sum-of-squares representation even locally at that plane.
+* [Separable states with separate symmetric powers](RealizationAndRigidity/EightDimensions.md) and [moments of round spheres](RealizationAndRigidity/SphereMoments.md). Exact classifications of finite semidefinite liftability for both families. The three-plane mass ball already has no such lift in dimension eight.
+* [Vacuum chronology](RealizationAndRigidity/Chronology.md). Chronology alone can interpret full second-order arithmetic with any prescribed subset of the natural numbers in a complete analytic Ricci-flat spacetime of dimension four.
+* [Circle foliations](RealizationAndRigidity/CircleFoliations.md). A nonsingular analytic volume-preserving flow on a closed manifold has only circular orbits. Their joint Hausdorff and time-measure limits are classified along every sequence of least periods tending to infinity.
+* [Index-six subfactors](RealizationAndRigidity/Subfactors.md). Continuum many principal graph norms each admit continuum many higher relative commutant dimension sequences. For every constructed standard invariant there are continuum many nonisomorphic inclusions.
+
+Informal proofs. The results have not been peer reviewed and priority is unconfirmed.
+<!-- realization-and-rigidity:end -->
