@@ -21806,3 +21806,15 @@ Four informal proofs address six ProofAtlas questions. The arithmetic conclusion
 - [Cutoff profiles](OrdersAndReductions/Dynamics.md) gives a Gaussian formula for continuous-time walks with commuting Ramanujan edge colors and a more general criterion using the joint spectrum.
 - [The inviscid limit](OrdersAndReductions/Analysis.md) can be tested using a band of tangential frequencies away from the viscous sublayer. A bound on the tangential half derivative yields a logarithmic rate.
 <!-- almost-prime-orders-tate-classes-cutoff-and-inviscid-limits:end -->
+
+
+<!-- graph-module-bounds-sparse-matrices-geometric-ips-three-invariant-extensions:start -->
+### Graph modules, matrix equations, geometric certificates and complete invariants
+
+- [Filtered graph modules](GrochowGraphAndProofBounds/Modules.md) gives deterministic bounds for multiplicities and compact separators using adjacency rank or the number of twin classes. Both yield sublinear exponents in the degree in specified growth regimes.
+- [Sparse Polynomial Calculus](GrochowGraphAndProofBounds/Sparse.md) proves a worst-case size exponent of four for both conjugacy and congruence in characteristic zero with linearly many nonzero input entries. The quartic conjugacy lower bound holds over every field and permits arbitrary proof degree.
+- [Geometric IPS](GrochowGraphAndProofBounds/Certificates.md) gives polynomial simulations in fixed positive characteristic at bounded degree in the original variables and without that restriction for multiplicative Boolean equations in characteristic two. A separate family has linear IPS proofs and minimum geometric degree $3\cdot 2^{n-1}$.
+- [Three extensions by complete invariants](GrochowGraphAndProofBounds/Invariants.md) preserves a unary oracle separation and a failure of canonization through three successive rounds for equivalences with unrestricted class lengths.
+
+These written proofs give partial results on Grochow–Urisman 1.10, Galesi–Grochow–Pitassi–She 7.3, Grochow–Pitassi B.4 and Fortnow–Grochow 5.11. They are offered for independent review without a claim of formal verification or priority.
+<!-- graph-module-bounds-sparse-matrices-geometric-ips-three-invariant-extensions:end -->
