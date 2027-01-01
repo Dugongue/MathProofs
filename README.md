@@ -21439,3 +21439,14 @@ These are written proofs for independent review, without formal verification or 
 
 For $k\to\infty$ with $k=o(\log n)$, [resolution width for asserted cliques](BooleanWitnesses/Resolution.md) has optimal leading term $k/b$ among colorability encodings with $n^{b+o(1)}$ variables for fixed integers $b\ge2$. Further proofs cover [negated edges and adaptive splits](BooleanWitnesses/Clique.md), [exact SAT counting with few distinct violation costs](BooleanWitnesses/Counting.md) and [prediction on signed Walsh blocks](BooleanWitnesses/Prediction.md). These informal results leave P versus NP open.
 <!-- boolean-witnesses:end -->
+
+
+<!-- hodge-classes-powers-and-covers:start -->
+### Rational Hodge classes on products and branched covers
+
+* [Finite tests for powers](HodgeClassesAndPowers/Powers.md) use contractions. For semisimple Hodge group, length $25b$ suffices, where $b$ is the sum of total Betti numbers. The general bound is $\exp(O(b\log(b+1)))$. A separate bound controls the number of distinct varieties.
+* [Branched base change](HodgeClassesAndPowers/BranchedCovers.md) preserves the codimension-two rational Hodge defect for specified very general families over curves, including finite-group covers and cyclic covers with one moving branch point.
+* [Curve correspondences](HodgeClassesAndPowers/AbelianProducts.md) give the generalized Hodge conjecture for specified mixed products of abelian varieties, using the stated preprint inputs. [Explicit determinant cycles](HodgeClassesAndPowers/TripleCovers.md) give an independent route for the indicated very general triple-cover Jacobians of genus at least four.
+
+These are written mathematical arguments for restricted cases and sufficient tests. The general rational Hodge conjecture remains open.
+<!-- hodge-classes-powers-and-covers:end -->
