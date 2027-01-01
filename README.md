@@ -22334,3 +22334,10 @@ Informal proofs of an all-field linear-size reduction to symmetric cubes with sc
 
 An informal proof packs graph comparisons into the square class of one connected graph automorphism order. Ordinary tensor comparisons over a common finite field can be read at separate prime valuations of one symmetric cube stabilizer, including the simultaneous special linear group. No algorithm to decide those parities is assumed for the construction.
 <!-- simultaneous-order-parities:end -->
+
+
+<!-- degree-diameter-moments-20270101:start -->
+### A coefficient formula for the degree–diameter problem
+
+[Proof and construction](DegreeDiameterMoments/README.md) giving the maximum order and one extremal graph or digraph for every degree and diameter by a single univariate coefficient. Walk multiplicities are matched using $2d+1$ moments per row, sharp for linear tests of unrestricted nonnegative multiplicities. Includes exact equality conventions. The integers can be exponentially large and the formula does not promise an advantage over enumeration. Informal proof pending external review.
+<!-- degree-diameter-moments-20270101:end -->
