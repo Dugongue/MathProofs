@@ -21657,3 +21657,14 @@ Two-coordinate projective rank equals fractional chromatic number. With exactly 
 
 Informal proofs for review. A classification of normal subgroup counting modulo prime powers at every fixed index, with residue-preserving constructions and sparse decoding. Both finite-field tensor comparisons admit promise FewP under complete reducibility of one projected stabilizer and an explicit dimension bound. A separate embedding preserves all graph isomorphisms in binary matroids of high vertical connectivity. Unrestricted FewP remains open here.
 <!-- graph-certificate-transport:end -->
+
+
+<!-- tensor-rank-matching-uniformity:start -->
+### Tensor rank, monotone projections and uniform group actions
+
+Three informal proofs with source attribution.
+
+* [Rank at the flattening threshold](TensorRankMonotoneProjectionsAndGroupActions/Rank.md) reduces polynomial feasibility over any field to rank $r$ versus $r+1$, rank-one spanning and restriction with one invertible mode. A one-entry change gives nonisomorphic tensors whose ranks first differ over an extension of degree $2^k$. The rational undecidability corollary uses the cited Bhargava–Burungale preprint.
+* [A linear-size matching face](TensorRankMonotoneProjectionsAndGroupActions/Matching.md) gives tight $2^{\Theta(n)}$ monotone affine permanent projection order for VC, CIS and 3DM, with a lower bound for nested permanent gates.
+* [Exact uniformity on the original support](TensorRankMonotoneProjectionsAndGroupActions/Uniformity.md) corrects pair-event errors below $1/(2n^3)$ for finite actions on $n$ points while preserving the support exactly.
+<!-- tensor-rank-matching-uniformity:end -->
