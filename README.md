@@ -22194,3 +22194,10 @@ Informal proofs for independent review. Over represented finite fields of variab
 
 [Two large factors force many terms](SparseFactorGeometry/Faces.md) and [one small coefficient slice](SparseFactorGeometry/Slices.md) give deterministic rational factorization fixed-parameter tractable in individual degree for nearly linear term counts in the affine support dimension. [Popular differences](SparseFactorGeometry/Directions.md) extract all low-dimensional factors over the rationals and fixed prime fields. [Local additive relations](SparseFactorGeometry/Collisions.md) give a separate factorization criterion. Informal proofs. The unrestricted conjecture remains open.
 <!-- sparse-factor-geometry:end -->
+
+
+<!-- tensor-component-profiles:start -->
+### [Determinant comparison on unbounded tensor formats](TensorIsomorphismByComponentProfiles/README.md)
+
+Informal proofs for independent review. Over represented finite fields, an operator-space criterion and a method for combining hidden summands give polynomial-time prescribed-determinant comparison on families with unbounded mode sizes and unbounded pair commutants. The proof allows arbitrary field degrees, repeated blocks and decreasing complementary-space chains. In characteristic zero a related split-quotient criterion gives one ordinary TI comparison. The local tests are sufficient conditions. Unrestricted special-linear TI versus TI remains open.
+<!-- tensor-component-profiles:end -->
