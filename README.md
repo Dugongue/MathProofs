@@ -22035,3 +22035,10 @@ Informal proofs for review. Hidden chains of normal subgroups and transport thro
 
 Informal proofs for review. In prime-power degree, suppose the radical orbits form the unique nontrivial invariant partition and the radical acts primitively on each orbit. A nonconstant cross rectangle forces a signed product of projective lines with one global flip. Recognition and both in-domain comparison languages belong to UP. The radical pairs are recoverable deterministically. Separate promise results give unambiguous comparison and explicit FewP bounds under other hypotheses. The full intransitive-radical promise remains open.
 <!-- graph-coupled-radical:end -->
+
+
+<!-- graph-primitive-actions:start -->
+### [Unambiguous comparison of vertex-primitive graphs at arbitrary degrees](GraphPrimitiveActions/README.md)
+
+Informal proof for independent review. Combining the non-affine overgroup argument with the earlier affine result gives UP recognition and both comparison outcomes in UP on the vertex-primitive domain. A supplied primitive subgroup suffices for deterministic polynomial-time recovery of the full group. The fixed-arity extension gives polynomial-time k-closure for primitive permutation groups at each fixed k. Unrestricted GI remains open.
+<!-- graph-primitive-actions:end -->
