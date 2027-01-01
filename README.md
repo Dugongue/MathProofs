@@ -21710,3 +21710,10 @@ These are written proofs for independent review, without formal verification or 
 
 Informal proofs for review. Ordinary and special-linear comparison of finite-field three-tensors admit exact counts with unique transcripts when the product of the defining-characteristic parts of two projected stabilizer indices is polynomial. There are no mode-dimension or complete reducibility requirements. A separate all-input verifier bounds ambiguity by the index of the product of three projection kernels. Unrestricted FewP remains open here.
 <!-- tensor-ambiguity-and-widths:end -->
+
+
+<!-- independent-traces:start -->
+### [Independent ranks and a single fluid trace](IndependentTraces/README.md)
+
+Finite graphs with equal order, clique number, coloring numbers and complementary Shannon capacity can have algebraically independent projective ranks of any prescribed finite list of computably enumerable Turing degrees, even with a fixed three-entry pattern. One linear Navier–Stokes preparation allows linear recovery of joint clock, input and current-position laws off zero input from clusters of exact mean samples. Its finite-support traces generate an o-minimal structure in which differential algebraicity over observed jets reduces to algebraicity. Six informal proofs also give sharp shared-randomness bounds for canonical choice from local lists.
+<!-- independent-traces:end -->
