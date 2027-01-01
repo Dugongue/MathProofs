@@ -21504,3 +21504,18 @@ Four informal proofs for the shortcut map. The Collatz conjecture remains open.
 
 Informal proofs for review. The pinning bound applies to all graphs. A primitive source action gives quasipolynomial ambiguity. Other structural conditions give polynomial ambiguity or unambiguous comparison. Full automorphism group recovery on graphs with prime orbit sizes is unambiguously computable exactly when unrestricted Graph Automorphism belongs to UP intersect coUP. The notes include a quantitative result on fusions of Johnson schemes and identify the separate preprint dependency of the sharper bit bound.
 <!-- graph-pins-and-ambiguity:end -->
+
+
+<!-- ips-graph-multiplicities-integral-cycles:start -->
+### IPS certificates, graph multiplicities and restricted tensor decompositions
+
+- [Clause order and VNP-completeness](SymmetryAndCounting/ClauseOrder.md) answers the completeness part of Grochow and Pitassi’s Question 7.8 over fields with more than two elements. A minimally unsatisfiable family of width three has an order giving a VNP-complete certificate and another giving a polynomial-size constant-depth formula. Some VNP projection degrees can never occur.
+- [Least and saturated degrees](SymmetryAndCounting/CertificateDegrees.md) treats Questions 7.3–7.5. Unrestricted IPS certificates have no least p-projection degree. A single family of certificate cosets can have infinitely many incomparable minimal degrees. For nonempty, nontautological clauses of bounded width no represented p-degree is saturated among p-families. The c-reduction result assumes a polynomial-size, polynomial-degree certificate and sufficient variables.
+- [Symmetric VNP witnesses](SymmetryAndCounting/SymmetricVNP.md) answers the final question of Dawar, Grädel, Kullmann and Pago with polynomial-size symmetric formula summands over every field, using one witness bit per variable.
+- [Optimal placeholder degree](SymmetryAndCounting/PlaceholderDegree.md) characterizes the minimum degree in the axiom variables of a symmetric IPS certificate by fixed points of prime-power subgroups. With one excess pigeon in characteristic $p$, the degree is the largest power of $p$ at most the number of pigeons.
+- [Graph multiplicities](SymmetryAndCounting/GraphMultiplicity.md) proves a tight output bound for explicit separation in Grochow and Urisman’s Question 1.10, reduces multiplicities to small homomorphism counts and sharpens the support bound in Proposition 3.8. The general sublinear-exponent numerical question remains open here.
+- [Integral simplex formulas](SymmetryAndCounting/AlgebraIntegralCycles.md) gives an arbitrary-ring proof for Grochow and Moore’s Question 4.2, odd-cycle rank formulas and a rigidity theorem. The sharp count of 25 terms for $3\times3$ multiplication requires all but at most two summands to have only rank-one matrix factors.
+- [Ferrers components](SymmetryAndCounting/ZetaFerrers.md) establishes cases of Lewis and Morales’s 6.3, 6.5, 6.7 and 6.9. These include a coefficient criterion for disjoint Ferrers boards in separate square blocks and full-rank positivity for two such components.
+
+These are written proofs for independent review, without formal verification or a claim of priority.
+<!-- ips-graph-multiplicities-integral-cycles:end -->
