@@ -22236,3 +22236,10 @@ Informal proofs for independent review. A wedge projector gives a same-field red
 
 If the fixed-field Tate assertion holds on every power at one prime, a single Galois interval classifies the finite extensions where it holds at every prime. The proofs also reduce the tensor bound, determine eventual degrees of integral models at wild primes and give simultaneous realizations by right triangles, graph colourings and state restrictions. Two further results treat Coulomb laws and Borel hyperfiniteness. Dependencies on recent preprints are stated separately.
 <!-- joint-tests-tate-extensions:end -->
+
+
+<!-- planar-steinhaus-20270101:start -->
+### The measurable Steinhaus problem for the planar square lattice
+
+[Proof](PlanarSteinhaus/README.md) that no Lebesgue measurable subset of the plane meets every translated and rotated square lattice of unit spacing in exactly one point. The argument also rules out tiling almost everywhere for each rotation. It combines the Kolountzakis–Wolff moment theorem with estimates for the rotation average of the lattice. Informal proof pending external review.
+<!-- planar-steinhaus-20270101:end -->
