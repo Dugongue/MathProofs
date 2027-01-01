@@ -21668,3 +21668,18 @@ Three informal proofs with source attribution.
 * [A linear-size matching face](TensorRankMonotoneProjectionsAndGroupActions/Matching.md) gives tight $2^{\Theta(n)}$ monotone affine permanent projection order for VC, CIS and 3DM, with a lower bound for nested permanent gates.
 * [Exact uniformity on the original support](TensorRankMonotoneProjectionsAndGroupActions/Uniformity.md) corrects pair-event errors below $1/(2n^3)$ for finite actions on $n$ points while preserving the support exactly.
 <!-- tensor-rank-matching-uniformity:end -->
+
+
+<!-- counting-simple-paths-necklace-harmonics-rooks:start -->
+### Counting simple paths, orbit harmonics, level rook weights and Brent equations
+
+- [Counting simple paths](PolynomialAndGraphQuestions/CountingPaths.md) gives a direct $2^{\Omega(n)}$ lower bound for Jukna’s Problem 2, covering both directed and undirected edges.
+- [Permanent projections for paths](PolynomialAndGraphQuestions/PermanentPaths.md) proves that counting simple directed paths on bit inputs requires exponential permanent order under nonnegative affine substitutions. All Hamiltonian paths must occur, but shorter paths may be omitted.
+- [Colored involutions](PolynomialAndGraphQuestions/Graphs.md) describes the graded module of the full colored involution locus for Liu, Ma, Rhoades and Zhu’s Problem 6.3, and treats classes with uniform fixed-point signs.
+- [Necklace patterns](PolynomialAndGraphQuestions/Necklaces.md) gives a finite monomial expansion for arbitrary ordinary and colored permutation classes in Problems 6.1 and 6.4. The statistic uses bounded multiset relations among pattern counts.
+- [Tableau chains and monomial bases](PolynomialAndGraphQuestions/InvolutionStatistic.md) gives a statistic for fixed-point counts in equation (5.98) and a signed enumeration rule for standard monomials in Zhu’s Problems 6.1 and 6.2. The proposed insertion basis remains separate.
+- [Level hit numbers and file placements](PolynomialAndGraphQuestions/Forms.md) characterizes positivity in the original two-variable normalization by the singleton condition, and gives a signed factorization and a cancellation involution.
+- [Natural matrix multiplication algorithms](PolynomialAndGraphQuestions/Algebra.md) proves stabilization after two generic deflations at the natural Brent solution when the sizes can be arranged with $m\ge3$, $n\ge4$ and $p\ge2$.
+
+These are written proofs for independent review, without formal verification or a claim of priority.
+<!-- counting-simple-paths-necklace-harmonics-rooks:end -->
