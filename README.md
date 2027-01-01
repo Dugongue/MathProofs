@@ -21972,3 +21972,10 @@ Informal proofs for review. A primitive solvable input group permits polynomial-
 
 Informal proofs for review. Bounded Sylow generation, separated prime-power steps and bounded multiplicities in primitive affine actions give separate sufficient conditions for unambiguous graph comparison in both directions. Combined bounds on hidden partitions and translation recovery extend the promise FewP and UP results. The general multiplicity theorem identifies its external string algorithm. Unrestricted GI in FewP remains open here.
 <!-- graph-radical-actions:end -->
+
+
+<!-- graph-radical-orbits:start -->
+### [Graph isomorphism with unnamed orbits of the solvable radical](GraphRadicalOrbits/README.md)
+
+Informal proofs for review. Two ways to recover hidden radical orbits use restricted supports and primitive actions on proposed cells. Quotient comparison and lifting through coupled kernels give sufficient conditions for promise FewP and promise UP intersect coUP, allowing arbitrarily many unnamed cells. Separate total UP languages include explicit domain tests. Unrestricted GI remains open here.
+<!-- graph-radical-orbits:end -->
