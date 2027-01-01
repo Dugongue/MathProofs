@@ -22313,3 +22313,10 @@ A fixed infinite algebraic field separates decidable binary tensor isomorphism f
 
 [Proof](CubicWalkDeterminants/README.md) giving an infinite product and a nonnegative rational series for the cubic connective constant with tail at most $193\cdot 2^{-J}$. A signed determinant expansion and recursive choice of cuts give exact enumeration of walks and polygons by axis counts in $\exp(O_d(m^{1-1/d}))$ bit operations and polynomial space in each fixed dimension $d\ge2$. Includes uniform estimates for axis weights and prescribed frequencies. Informal proof pending external review.
 <!-- cubic-walk-determinants-20270101:end -->
+
+
+<!-- loop-erasure-recovery-20270101:start -->
+### Effective recovery of three-dimensional loop erasure
+
+[Proof](LoopErasureRecovery/README.md) giving a rational series for the growth exponent of three-dimensional loop-erased random walk, with error at most $2^{-j}$ after level $j$. A quantitative hitting estimate makes the Brownian loop decoration characterization effective. Two events on compact traces bound the exponent from opposite sides without requiring a lattice convergence threshold. Informal proof pending external review.
+<!-- loop-erasure-recovery-20270101:end -->
