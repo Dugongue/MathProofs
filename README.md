@@ -22007,3 +22007,10 @@ Informal proofs for review. For radical-free graph groups, bounded simple orders
 
 Informal proofs for review. Vertex-primitive graphs of prime-power order admit UP recognition and unique full-group recovery with a fixed bound on permuted linear summands in the affine case and no extra condition in the non-affine case. Both isomorphic and nonisomorphic pairs in this class have UP verifiers. This includes all vertex-primitive graphs on 2^ℓ vertices for prime ℓ. A modular decomposition extension allows arbitrary vertex counts. Unrestricted GI remains open.
 <!-- graph-prime-power-actions:end -->
+
+
+<!-- graph-hidden-orbits:start -->
+### [Hidden orbits and repeated simple factors in graph isomorphism](GraphHiddenOrbits/README.md)
+
+For graphs with trivial solvable radical and multiple vertex orbits, these informal proofs give sufficient conditions for promise FewP and promise UP intersect coUP, and three ordinary UP predicates on a centralizer-test domain. Comparison with prescribed socle-orbit matches allows unbounded simple orders and arbitrary permutations of repeated factors. Separate results recover hidden orbits and impose coupled adjacency rectangles with polynomial local indices. The full radical-free promise contains a reduction from general graph isomorphism.
+<!-- graph-hidden-orbits:end -->
