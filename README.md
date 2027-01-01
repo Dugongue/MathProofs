@@ -21410,3 +21410,10 @@ for generalized visibility in arbitrary finite dimension. Equality at the [six-d
 * [Longer paths](TernarySkew/Paths.md). Paths of length five give an additional trace norm test even for low completion ratios.
 * [Skew-adjoint transports](TernarySkew/Skew.md). The sharp comparison holds near the endpoint for skew-adjoint optimizing transports. A weighted family spanning the remaining interval satisfies the stronger quotient bound $4/3$.
 <!-- ternary-skew-20270101:end -->
+
+
+<!-- observation-fibers:start -->
+### [What can one velocity observation distinguish?](ObservationFibers/README.md)
+
+For one family of Navier–Stokes inputs, approximate canonical forms have a sharp threshold at $f+g=1$ for fidelity and agreement. Above it, using the whole observation fiber gives an equivalence with $\mathsf P=\mathsf{NP}$ and using the path component gives one with $\mathsf P=\mathsf{PSPACE}$, relative to every decision oracle. The six informal proofs include randomized thresholds, finite cancellation, connected curves encoding infinite chains on one cubic, isomorphic local towers with no Borel choice, and an exact Hausdorff measure criterion for unbounded initial traces.
+<!-- observation-fibers:end -->
