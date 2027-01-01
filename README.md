@@ -21874,3 +21874,8 @@ Four written proofs answering questions in the cited Hexagon papers.
 
 Informal proofs for review. A weighted count of intermediate subgroups applies to all finite groups. Subgroup transport and tests along a point stabilizer chain give polynomial or quasipolynomial ambiguity under explicit conditions, and exact recovery in several cases. The graph algorithms specify their manuscript dependencies. Unrestricted quasipolynomial ambiguity and FewP remain open here.
 <!-- graph-symmetry-closure:end -->
+
+
+<!-- centralizers-and-orders-isolation-ranks-rays-energy:start -->
+- [Isolation and packing in maximal outerplanar graphs](CentralizersAndOrders/Outerplanar.md), [a rank-selection counterexample for UMEL-shellability](CentralizersAndOrders/RankSelection.md), [congruence conditions for shifted binomial rays](CentralizersAndOrders/BinomialRays.md) and [minimum second neighborhood energy of commuting graphs](CentralizersAndOrders/RingEnergy.md). Four informal proofs. The isolation number is at most the packing number. Rank selection can fail already in rank four. The binomial criterion allows composite upper slopes coprime to the characteristic. The ring result gives algebraic criteria in general and a sharp dimension threshold for symplectic quotients.
+<!-- centralizers-and-orders-isolation-ranks-rays-energy:end -->
