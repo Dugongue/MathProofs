@@ -22147,3 +22147,10 @@ Informal proofs for review. For a fixed spectral band centered at zero, simple a
 
 [Deterministic rational factorization](SparseFactorProfiles/Sections.md) with parameters individual degree and rank of short additive relations, together with bounds for small doubling and recovery of geometric factors. [Every proper divisor](SparseFactorProfiles/Divisors.md) can be large in expanded form even with exactly two absolute factors over the rationals. [Products and powers](SparseFactorProfiles/Powers.md) classifies the saturated sparsity profiles over any field. Informal proofs building on Ye and on Bhargava, Hu and Shaaban.
 <!-- sparse-factor-profiles:end -->
+
+
+<!-- ghz-tensor-rigidity:start -->
+### [Hypergraph tensors, cancellation and isomorphism](GHZ-Tensor-Rigidity/README.md)
+
+Informal proofs for independent review. These notes prove odd-uniform CAT incomparability with exact catalyst return, rigidity under catalytic degeneration, and GL cancellation for common hypergraph factors. They characterize universal SL cancellation over finite fields, encode GI in simple four-group designs with identical ranks, and reduce ordered concise equal-dimensional three-tensor equivalence to seven interchangeable sites with fixed cut ranks (one GL comparison or two SL comparisons).
+<!-- ghz-tensor-rigidity:end -->
