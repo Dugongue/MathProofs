@@ -22299,3 +22299,10 @@ Weighted graph automorphism sums change at orbit size four, even on bipartite gr
 
 Informal proofs of coordinate recovery for a quadratic family of strongly regular graphs, a Cartesian criterion for permutation group closure, and exact tensor comparison counts under characteristic-two residue tests or a unipotent restriction on one slot. A recursive theorem combines source tests and determinant images. The labeling and closure bounds use the specified earlier group algorithms. A separate component approximation implication is conditional.
 <!-- graph-coordinates-tensor-counts:end -->
+
+
+<!-- ordinary-isomorphism-computable-fields:start -->
+### [Ordinary graph and tensor isomorphism over computable fields](TensorFieldDegrees/README.md)
+
+A fixed infinite algebraic field separates decidable binary tensor isomorphism from graph isomorphism under polynomial-time reductions. A computable ordered field with effective polynomial factorization has a minimum-side threshold for undecidability at three, even for binary pairs differing in one entry. Other results give universal comparison preorders, real order-test bounds and restrictions on local reductions over the binary field. Unrestricted polynomial-time separation over a fixed finite field remains open here.
+<!-- ordinary-isomorphism-computable-fields:end -->
