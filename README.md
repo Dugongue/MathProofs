@@ -21497,3 +21497,10 @@ Four informal proofs for the shortcut map. The Collatz conjecture remains open.
 * [Polynomial starts](Collatz/PolynomialWalks.md) couples centered parity counts to a fair walk for $\lfloor cL\rfloor$ steps with an absolute $c>4/3$ and an exponential tail for the maximum discrepancy. It gives a normal approximation for first passage on dyadic samples.
 * [Entropy and descent](Collatz/Entropy.md) gives sufficient conditions for descent by a prescribed deadline or at the first coefficient crossing in terms of empirical parity entropy and geometric means.
 <!-- collatz-first-visits-parity:end -->
+
+
+<!-- graph-pins-and-ambiguity:start -->
+### [Graph isomorphism, short guesses and ambiguity](GraphPinsAndAmbiguity/README.md)
+
+Informal proofs for review. The pinning bound applies to all graphs. A primitive source action gives quasipolynomial ambiguity. Other structural conditions give polynomial ambiguity or unambiguous comparison. Full automorphism group recovery on graphs with prime orbit sizes is unambiguously computable exactly when unrestricted Graph Automorphism belongs to UP intersect coUP. The notes include a quantitative result on fusions of Johnson schemes and identify the separate preprint dependency of the sharper bit bound.
+<!-- graph-pins-and-ambiguity:end -->
