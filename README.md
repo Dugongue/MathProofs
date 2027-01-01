@@ -22264,3 +22264,10 @@ Full determinant images and exact rational comparison counts extend to a recursi
 
 An intrinsic test yields deterministic polynomial-time canonization and automorphism recovery. The test covers a quadratic family of strongly regular graphs under an affine generation condition, including almost all independent row transpositions in that model. Informal proofs.
 <!-- graph-canonical-affine-fibers:end -->
+
+
+<!-- surface-spectrum-20270101:start -->
+### The first Laplace eigenvalue on orientable surfaces of genus at least three
+
+[Proof](SurfaceSpectrum/README.md) giving the supremum of the first positive eigenvalue times area as a rational series with error at most $2^{-n}$ after $n$ terms. Finite-dimensional equations and an isometry criterion parametrize the maximizing metrics up to scale, allowing isolated conical singularities. A positivity condition selects the smooth subfamily. Whether this subfamily is nonempty in every genus is left open. Informal proof pending external review.
+<!-- surface-spectrum-20270101:end -->
