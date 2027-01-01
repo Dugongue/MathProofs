@@ -22250,3 +22250,10 @@ If the fixed-field Tate assertion holds on every power at one prime, a single Ga
 
 Informal proofs for review. Fixed exterior eigenvalue multiplicity suffices for polynomial-time graph comparison with arbitrary algebraic degrees. A separate algorithm treats strongly regular graphs with sparse changes in affine fibers and a specified cubic phase. The tensor results include exact counts for full-spark cubes with repeated frame weights and a connected-order formula for the bounded operator criterion. The latter algorithmic application uses earlier chart and counting results.
 <!-- spectral-bands-tensor-frames:end -->
+
+
+<!-- recursive-tensor-comparison-counts:start -->
+### [Exact tensor comparison with repeated hidden frames and operator spaces](TensorCountsByRecursiveComparison/README.md)
+
+Full determinant images and exact rational comparison counts extend to a recursive family mixing bounded modes, operator spaces and hidden full-spark frames. The informal proof uses earlier geometric inputs. Counts with simultaneous determinant equations have total unambiguous polynomial-time procedures on the stated domain, deterministic at polynomially bounded characteristic.
+<!-- recursive-tensor-comparison-counts:end -->
