@@ -22063,3 +22063,10 @@ Informal proofs for review. A uniform polynomial-time GI verifier has zero words
 
 Informal proofs for imprimitive graphs with transitive solvable radical. Structural conditions on the layers give promise UP intersect coUP, with no bound on the number of generators or on the prime factorization of the degree. The proofs recover the full group, enforce coupled lifts and count both answers. Separately, logarithmically many invariant prime quotients selected by an intrinsic test suffice when they jointly separate vertices. The unrestricted case remains open.
 <!-- graph-radical-layers:end -->
+
+
+<!-- gravity-and-decision:start -->
+### [Gravity, computation and decidability](GravityAndDecision/README.md)
+
+Six mathematical arguments connect Newtonian escape to tests beyond all finite Turing jumps, the rank needed to reproduce two position readings, reversible detectors with prescribed degrees of tail control, lattice counts and smooth return times. The gravity applications use OpenAI’s Newtonian results. The lattice construction uses OpenAI’s single-fold representation theorem.
+<!-- gravity-and-decision:end -->
