@@ -22042,3 +22042,10 @@ Informal proofs for review. In prime-power degree, suppose the radical orbits fo
 
 Informal proof for independent review. Combining the non-affine overgroup argument with the earlier affine result gives UP recognition and both comparison outcomes in UP on the vertex-primitive domain. A supplied primitive subgroup suffices for deterministic polynomial-time recovery of the full group. The fixed-arity extension gives polynomial-time k-closure for primitive permutation groups at each fixed k. Unrestricted GI remains open.
 <!-- graph-primitive-actions:end -->
+
+
+<!-- graph-transitive-orbits:start -->
+### [Imprimitive vertex-transitive graph isomorphism with trivial solvable radical](GraphTransitiveOrbits/README.md)
+
+On this promise, a prime number of socle orbits of power-of-two size greater than one suffices for UP intersect coUP. The proofs recover the full comparison coset without supplied groups or orbit labels. Further sufficient families allow composite orbit counts, linked alternating actions and partial words with distinct supports. These are informal mathematical proofs for restricted promises.
+<!-- graph-transitive-orbits:end -->
