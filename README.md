@@ -21763,3 +21763,10 @@ These written proofs are offered for independent review without a claim of forma
 
 The possible gaps between projective rank and complementary Shannon capacity are exactly the nonnegative upper semicomputable reals, even for a fixed three-entry basis pattern. One finite graph can have Martin-Löf random fractional rank. The rank also gives the optimal cost in a nonlinear fluid observation problem with definable decoding. Seven informal proofs include an exact intersection theorem for observations, recovery of random trajectories with a continuum of decay rates and a sharp oracle tradeoff between shared entropy and agreement.
 <!-- common-knowledge:end -->
+
+
+<!-- tensor-witness-orbits:start -->
+### [Reducing the number of witnesses for tensor isomorphism](TensorWitnessOrbits/README.md)
+
+Informal proofs for review. Both tensor comparisons admit a refinement removing successive permutation groups from the adjoint certificate count. The original kernel quotient realizes every graph automorphism group even on absolutely indecomposable tensors. Separate results address linked linear groups, arbitrary repetitions, one-mode filtrations and Dynkin diagrams. Ordinary comparison with semisimple adjoints and polynomial-size multiplicity spaces is equivalent to GI over each fixed field. Unrestricted FewP remains open here.
+<!-- tensor-witness-orbits:end -->
