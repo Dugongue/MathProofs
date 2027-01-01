@@ -21683,3 +21683,10 @@ Three informal proofs with source attribution.
 
 These are written proofs for independent review, without formal verification or a claim of priority.
 <!-- counting-simple-paths-necklace-harmonics-rooks:end -->
+
+
+<!-- every-time-every-order:start -->
+### [Every time, every order](AllOrders/README.md)
+
+Three unlabelled derivatives at one unknown positive time recover the whole joint input and clock law from any prescribed countable menu for a suitable Navier–Stokes family. The time germs at all positive centers, normalized to have linear term equal to the identity, freely generate with differential algebraic independence of all nonidentity words. Six informal proofs include o-minimality through time zero, algebraically independent graph ranks from one three-entry pattern and an exact nonuniform canonization criterion testing only two-element classes.
+<!-- every-time-every-order:end -->
