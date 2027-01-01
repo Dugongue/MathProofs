@@ -22292,3 +22292,10 @@ Weighted graph automorphism sums change at orbit size four, even on bipartite gr
 
 [Proof](SteklovSpectrum/README.md) giving the supremum of the first positive Steklov eigenvalue times boundary length for every genus and positive boundary count as a rational series with error at most $2^{-n}$. It parametrizes all equality metrics, gives an isometry criterion and characterizes attainment by integer quantifiers over finite algebraic tests. Whether every topology admits an equality metric remains open. Informal proof pending external review.
 <!-- steklov-spectrum-20270101:end -->
+
+
+<!-- graph-coordinates-tensor-counts:start -->
+### [Affine graph coordinates and exact tensor counts](GraphCoordinatesAndTensorCounts/README.md)
+
+Informal proofs of coordinate recovery for a quadratic family of strongly regular graphs, a Cartesian criterion for permutation group closure, and exact tensor comparison counts under characteristic-two residue tests or a unipotent restriction on one slot. A recursive theorem combines source tests and determinant images. The labeling and closure bounds use the specified earlier group algorithms. A separate component approximation implication is conditional.
+<!-- graph-coordinates-tensor-counts:end -->
