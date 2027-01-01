@@ -1,0 +1,123 @@
+# Primitive affine actions with bounded multiplicities
+
+## 1. Statement
+
+Use explicit fixed-arity relation tables, including graphs. Let the full automorphism group be primitive affine on $n=p^d$ points, with translation group $V$ and linear point stabilizer $K\le\mathrm{GL}_d(p)$. Write $B$ for the solvable radical of $K$. Fix a positive integer $k$.
+
+**Theorem 1.** Suppose that in the restriction of $V$ to $B$ every simple constituent has multiplicity at most $k$ over $\mathbb F_p$. Then a polynomial-time transducer with exactly one successful word recovers the full group. On pairs satisfying this promise it recovers the entire comparison coset, including emptiness. In particular comparison is in promise $\mathsf{UP}\cap\mathsf{coUP}$.
+
+No translations, group generators or decompositions are given. There is no bound on the number of *different* simple constituents, or on $d$ or $p$. The solvable radical of the affine group is $V\rtimes B$ by passage to the quotient. In particular it acts transitively. It can be imprimitive even when $k=1$.
+
+The restriction to $B$ is completely reducible. Indeed the translates by $K$ of a simple $B$-submodule span $V$ by irreducibility. Here and below a linear group is called primitive if it is irreducible and has no permuted direct sum decomposition with more than one nonzero summand.
+
+We use [Envelopes](../GraphLocalActions/Envelopes.md) for small linear model enumeration and conjugator lists. The large permutation groups on sets of summands use the prescribed-target string theorem of [Ye, Chu and Lin, Corollary 24.12](https://xuda-ye-math.github.io/Graph-Isomorphism/Paper/main.pdf), as in [Ye, Chapter 2](https://xuda-ye-math.github.io/Graph-Canonical-Labeling/Paper/main.pdf). This is an external manuscript input. We isolate its use in the last part of the proof. The group covering arguments below do not require it.
+
+## 2. Permuted sums and restrictions
+
+We record two elementary enumeration facts. All algorithms in dimension $s$ here have time bound $p^{O_k(s)}$. The input is a solvable completely reducible group $A$ with constituent multiplicities at most $k$. Its order has the same bound by taking the product of the irreducible image bounds in Envelopes, Section 3. We may enumerate by closure. The module hypotheses are testable, for example using the finite algebra procedure cited there on the span of the group. Complete reducibility is equivalent to vanishing radical of this faithful image algebra. For a split product of full matrix algebras over finite extensions, each central factor idempotent projects to the corresponding isotypic component, whose dimension divided by the simple module dimension gives multiplicity.
+
+First, every submodule is generated as a module by at most $k$ vectors. Within each simple type take a nonzero vector in each copy and combine the vectors from different types in corresponding slots. Central idempotents separate the types. In particular at most $p^{ks}$ endomorphisms intertwine the given module with any specified module of the same dimension, as the generator images determine the map.
+
+Second, suppose $A$ permutes a direct sum. At a summand $W$ the induced action of its stabilizer is completely reducible, with all multiplicities still at most $k$. Indeed the sum of its orbit is induced from the stabilizer module $W$. If a submodule of $W$ did not split, induce the inclusion, take a retraction in the semisimple orbit sum and project its restriction at $W$ back to the original summand. This gives a stabilizer-equivariant retraction, a contradiction. A repeated simple summand of $W$ induces the same number of copies of a nonzero module, proving the bound.
+
+We can list all possible **individual summands** of $A$-permuted direct sums. First enumerate submodules by taking spans of orbits of at most $k$ vectors. On the orbit sum $Y$ of a desired summand the action permutes the orbit transitively. Seek transitive systems of summands on each trial $Y$, including the trivial system. If the system is nontrivial, take a maximal proper subgroup of the induced action containing the stabilizer of the summand. Its orbit of summands is a block, and their sum $Z$ and its translates form a transitive coarsening. The subgroup is the stabilizer of $Z$, which has dimension at most half the dimension of $Y$. Enumerate maximal subgroups by Envelopes, Section 5. For each try the span of the subgroup orbit of each tuple of at most $k$ vectors for $Z$. This suffices by the second fact applied to the coarsening. Check the stabilizer, directness and total span. Recurse on just one $Z$ for its induced stabilizer and transport the refinements. Include only verified systems. The proof of coverage follows the chosen block and then the original summands in it. The cost is $p^{O_k(s)}$ because recursive dimensions at least halve. No enumeration of combinations across distinct orbit sums is required.
+
+Consequently if a given irreducible group $J$ contains $A$, every $J$-permuted decomposition can be listed within the same cost, using one summand and its full $J$-orbit. Terminate an orbit search as soon as its size exceeds $s$. This uses only generators of $J$ since every valid decomposition is transitive. The input length of generator lists is included as polynomial overhead.
+
+## 3. A small quotient for homogeneous normal groups
+
+In dimension $s$ let $K_1$ be linearly primitive and $B_1\triangleleft K_1$ solvable. The module for $B_1$ is $W^m$, with $W$ irreducible, by the normal-subgroup argument and permutation of isotypic components. Suppose $m\le k$. The action on $W$ is faithful since the copies are identical. Put
+$$
+ E=\operatorname{End}_{B_1}(W)=\mathbb F_{p^f},\quad
+ h=\dim_E W,\quad s=mfh,\quad
+ F(v)=v^{\lceil\log_2 v\rceil},\quad w=h^2F(h^2).
+$$
+The field assertion uses Schur's lemma and the finite division ring theorem. The center of the commuting algebra of $B_1$ on $W^m$ identifies with $E$, hence is normalized by $K_1$.
+
+Take $U$ maximal among abelian subgroups of $B_1$ normal in $K_1$. The commutative algebra $E[U]$ is a field. Its radical times the module is invariant and proper by nilpotence, hence zero. Faithfulness gives zero radical. More than one field factor would give a permuted direct sum of the images of the primitive idempotents. This field acts already on $W$, so has degree at most $h$ over $E$. Hence $U$ is cyclic, conjugation by $K_1$ acts by Frobenius powers, and $X=C_{B_1}(U)$ has index at most $h$ in $B_1$ since $B_1$ centralizes $E$.
+
+We refine [Local radicals, Lemma 2](../GraphLocalActions/LocalRadicals.md) to obtain
+$$
+                    |X/U|\le w,\qquad |B_1/U|\le hw.
+$$
+Start with $D=U$ and while $C_X(D)>U$ adjoin to $D$ the preimage of a minimal nontrivial normal subgroup of $K_1/U$ inside $C_X(D)/U$. That minimal subgroup is elementary abelian by solvability. The new factor commutes with the old ones. Inductively $D$ is normal in $K_1$, has commutators in $U$ and has center exactly $U$ by maximality of $U$. Each step strictly increases $D$. At termination $C_X(D)=U$. On $W$, representatives of $D/U$ are simultaneous eigenvectors under conjugation by $D$ on the space of $E[U]$-linear endomorphisms. Their eigenvalue functions are distinct by $Z(D)=U$. Hence they are independent and $|D/U|\le h^2$. The image of $X$ on $D/U$ has order at most $F(h^2)$ by the generator bound. The kernel acts on $D$ by central offsets in $\operatorname{Hom}(D/U,U)$, numbering at most $|D/U|$ by cyclicity of $U$. Dividing by $C_X(D)=U$ proves both inequalities.
+
+Take the full common normalizer $N$ of $B_1,U$ in $\mathrm{GL}_s(p)$. Put $L=C_N(U)$ and $C=C_N(B_1)$. Then $K_1\le N$ and $C=\mathrm{GL}_m(E)$ in copy coordinates. The quotient $N/L$ is cyclic of order at most $fh$, by its field action on $\mathbb F_p[U]$. Put $g=h w F(w)$. We claim
+$$
+                         [L:UC]\le g.
+$$
+Indeed $X$ is normalized by $N$. Acting on $X/U$ and then counting central offsets as before gives $[L:C_L(X)]\le F(w)w$. Write $Y=C_L(X)$. For $y$ lifting a generator of the cyclic group $B_1/X$ of order $a\le h$, the map $c\mapsto cyc^{-1}y^{-1}$ on $Y$ takes values in $U$. The commutator lies in $X$ since $N$ normalizes $B_1$ and $N/L$ is abelian, and centralizes $X$ since $y$ normalizes $X$. Also $Z(X)=U$ by maximality. The map is a homomorphism with kernel $C$. Writing $\sigma$ for conjugation by $y$ in additive notation on $U$, its image lies in the kernel of $1+\sigma+\cdots+\sigma^{a-1}$ since $y^a\in X$. The image of $U$ is $(1-\sigma)U$. The quotient of the two images is cyclic killed by $a$, so $[Y:UC]\le a$. This proves the claim. In particular
+$$
+                      |N/U|\le fhg\,p^{fm^2}.
+$$
+The exponential factor here depends on $f$ and the multiplicity. The factors depending only on $h$ have logarithm $O(\log^4(h+2))$.
+
+## 4. Placing these normalizers
+
+Suppose a completely reducible solvable $A_1\le K_1$ is given with all multiplicities at most $k$. The group need not be irreducible. We construct a list of small groups covering every such $K_1$ in $p^{O_k(s)}$ time.
+
+**A generator bound.** Any completely reducible solvable group in dimension at most $k$ over any finite field has a generating set of size bounded in terms of $k$ alone. Here are details including a choice of bound. Extend scalars to the algebraic closure. Complete reducibility persists by the decomposition of finite semisimple algebras into matrix rings over finite separable extensions. On an irreducible summand take a finest permuted direct sum. A stabilizer induces a primitive solvable linear group on one part by transport. In such a group normal abelian subgroups are scalar by homogeneity and algebraic closure. The argument bounding $X/U$ in Section 3 applies verbatim with the primitive group itself for $B_1$, a maximal normal abelian subgroup for $U$, $X=B_1$, and matrix dimension at most $k$. Thus the scalar subgroup has index at most $w_k=k^2F(k^2)$.
+
+Intersect the kernels of the summand permutations and of the local actions modulo scalars on all these parts. This leaves an abelian group of diagonal matrices of rank at most $k$, by cyclicity of finite scalar groups. Its index is at most $(k!)^k w_k^k$ by the product of the wreath product bounds. Hence
+$$
+                  b_k=k+\lceil\log_2((k!)^k w_k^k)\rceil
+$$
+generators suffice.
+
+Now $A_0=A_1\cap UC$ is normal in $A_1$ and acts completely reducibly by restriction to a normal subgroup on each simple constituent. Its elements act as the same $m$ by $m$ matrix over $E[U]$ on each of the copies arising from an $E[U]$-basis of $W$. Indeed $U$ acts by scalars over this field and $C$ by matrices on the copy index with entries in $E$. Thus it has a faithful completely reducible action of dimension $m$ over $E[U]$. For the last assertion, an invariant $E[U]$-subspace has an equivariant retraction over $\mathbb F_p$ by semisimplicity. Averaging the retraction by conjugation by $E[U]^\times$ makes it field-linear since the averaging order is prime to $p$. By the preceding bound $A_0$ needs at most $b_k$ generators. Since $N/L$ is cyclic and $[L:UC]\le g$, we obtain
+$$
+                d(A_1)\le b_k+1+\lceil\log_2 g\rceil=:r,
+$$
+where $d$ denotes minimum generator number.
+
+**Finding generators without a tuple search.** Given a solvable multiplication table, find $r$ generators or certify impossibility as follows. Quotient by a minimal nontrivial normal subgroup $P$, found by normal closures, and recurse with the same $r$. This $P$ is elementary abelian. For a generating tuple downstairs try arbitrary lifts. Failure means that the generated subgroup is a complement, since its intersection with $P$ is invariant under the lifts and $P$, hence normal. If there are complements, the number of failing tuples above any generating tuple is the number of complements, each providing exactly one. Consequently success is possible above one generating tuple if and only if it is possible above every such tuple. The failing lifts form an affine subspace of $P^r$ when nonempty. Indeed after choosing one complement, all others are sections with offsets given by crossed homomorphisms from the quotient to $P$, and their generator evaluations are a linear image. Test one lift and its shifts by the individual basis vectors of $P^r$. If all fail the entire space fails. This takes polynomial time in the table size and $r$, including recursion.
+
+**Models and maps.** Try $s=mfh$ with $m\le k$. List the possible irreducible actions on $W$ up to conjugacy, with the cyclic subgroup $U$ recorded, by [Envelopes, Section 3](../GraphLocalActions/Envelopes.md). Use order bound $p^{fh}-1$ on $U$ and $hw$ on the solvable quotient. The construction there uses only the cyclic extension with Frobenius action and the quotient order bound. Check the endomorphism field size. Repeat the representation $m$ times. Compute $N$ by listing the linear normalizer on one irreducible copy by Envelopes, Section 6, retaining maps normalizing $U$, repeating each map diagonally and multiplying by $\mathrm{GL}_m(E)$. This is exhaustive because an automorphism of $B_1$ implemented on the repeated representation preserves its sole simple type and can thus be implemented already on one copy. Two implementations differ by the centralizer. Discard trials failing the bounds on the normalizer and its quotient or cyclicity of the action on $U$.
+
+For each model list all placements of $A_1$ inside $N$ up to change of basis, explicitly listing the changes of basis themselves. First find $r$ generators, skipping the trial on failure. The number of image trials modulo $U$ is at most
+$$
+               (fhg\,p^{fm^2})^r=p^{O_k(s)}.
+$$
+Indeed $r=O_k(1+\log^4(h+2))$, every fixed power of $\log(h+2)$ is $O(h)$, and $\log(f+1)=O(f)$. This is why the exponent in the generator bound was kept independent of $f$. Check each projected homomorphism by the table.
+
+For each projection solve the linear congruences for offsets in $U$ as in Envelopes, Section 4. Any two lifts differ by a crossed homomorphism into $U$. Its restriction to the kernel of the cyclic action is an ordinary homomorphism to $U$, giving at most $|A_1|$ choices by abelianization. One further value suffices on a lift of a cyclic generator. Hence at most $|A_1||U|$ solutions need listing. For each homomorphism solve the intertwiner equations. Section 2 bounds the entire solution space in cardinality by $p^{ks}$. Keep the invertible maps $z$ and return $z^{-1}Nz$. On the correct model the change of basis identifying the actual homogeneous representation with the model occurs. Consequently one returned group contains $K_1$. The list length, order per entry and time are all $p^{O_k(s)}$.
+
+## 5. The affine cover and verification
+
+Let $H$ be a proposed primitive affine subgroup of the true group $G$ on $p^d$ points. The group $H$ is specified by its canonical table in [Verification, Section 1](../GraphLocalActions/Verification.md). Check transitivity, primitivity, and preservation of the input by its generators. Guess the canonical table of a regular elementary abelian normal subgroup of $H$ and check all these properties. This choice is unique if it exists, since a regular abelian group is its own permutation centralizer and every nontrivial normal subgroup of a primitive action is transitive. It must equal the translation group of $G$. Indeed it acts on that group by conjugation and fixes a nonidentity element by orbit counting. This element belongs to both groups by self-centralization. Their intersection is normal in $H$ and therefore transitive, so the regular groups agree. These coordinates recover the irreducible linear point stabilizers $J\le K$ of $H\le G$, with $J$ explicitly given.
+
+**Getting the auxiliary solvable group.** Take $A$ to be the solvable radical of $J$. We give a direct polynomial procedure with rejection allowed on unsuitable proposals. On the true table each Sylow subgroup of $J=K$ has order polynomial in $p^d$. Indeed $K$ permutes transitively the $t$ isotypic components of $B$, of common dimension $s=d/t$. The kernel on components embeds in a product of linear normalizers of the induced $B$ actions there. Each has order $p^{O_k(s)}$ by the irreducible normalizer bound of Envelopes, Section 6, and the repeated-copy argument of Section 4. The order of a Sylow subgroup in $S_t$ is at most $2^t$ by the factorial valuation formula.
+
+Use [Kantor's algorithm](https://www.sciencedirect.com/science/article/pii/0022000085900522) for Sylow subgroups in the permutation action, considering primes at most $p^d$. Enumerate one Sylow subgroup per prime up to a fixed polynomial cap from this bound, rejecting overflow. For each element test solvability of its normal closure in $J$. The elements passing this test belong to the radical, and their normal closures generate it. Indeed all prime-power order elements of the radical are conjugate into the enumerated Sylow groups, and the radical is generated by such elements. Use [standard permutation group operations](https://ecommons.cornell.edu/entities/publication/f360d936-ad6c-47ab-8ceb-105c662e23d0) throughout. Test the module condition of Section 2 on $A$, rejecting failure. This imposes no assumption that $A\le B$.
+
+**The trials.** List $J$-permuted decompositions by Section 2 using $A$, including the trivial one. In particular this gives a finest $K$-permuted decomposition because $J\le K$. On a trial with $t$ parts of dimension $s$, identify the parts by transports in $J$. At the first part take $A_1$ induced by its stabilizer in $A$. Its module satisfies Section 2 even if $A$ has many orbits of parts. On the desired trial $K_1$, the induced stabilizer in $K$, is linearly primitive by fineness. Its normal subgroup $B_1$ induced by the corresponding stabilizer in $B$ has a homogeneous module of multiplicity at most $k$ by Section 2 applied to $B$. We therefore have all the hypotheses of Section 4 with $A_1\le K_1$.
+
+For each group returned by Section 4 use its independent copies on the $t$ parts extended by the full $S_t$ on parts. Include all translations. On some trial this contains $G$. The groups are constructed by generators and the number of trials is polynomial. We require all automorphisms obtained inside each trial to lie in $H$.
+
+**String step.** When $t!\le p^d$ we can enumerate the whole trial group, of order at most $p^d p^{O_k(st)}t!$. Otherwise $p^s<t$ follows from $p^{st}<t!\le t^t$. In this case every local linear group is a permutation group on at most $t$ points, and $p\le t$. Thus every composition factor of the trial group embeds in $S_t$, including the cyclic translation factors. For clarity, a simple section of a subgroup of $S_t$ embeds in $S_t$ by taking a smallest subgroup surjecting onto the simple group and a proper point stabilizer there. Its image is proper, of index at most $t$, giving a faithful coset action. The property then passes through products, subgroups and extensions by normal series.
+
+Encode the table as a string on the tagged tuple domains. Use the prescribed-target string result cited in Section 1 to find the subgroup preserving that string. Its cost is polynomial in the explicit input size and $2^{O(\log^2(t+2))}$, hence polynomial here since $t\le d\le\log_2 n$. Thus every trial is checked. On the promise a passing table equals $G$ because one trial contains it, and the full table passes. The only guessed words were the canonical tables of the group and its translations. This proves unique recovery.
+
+## 6. Comparison
+
+Recover both full groups and the radicals of the linear point stabilizers by Section 5. Any comparison carries translations to translations and, up to a target translation, induces a linear comparison of the point stabilizers. This conjugates their solvable radicals and matches the two isotypic decompositions. Reject incompatible component counts, multiplicities or dimensions.
+
+Identify components on each side by full point stabilizer transports. For one source and target component list all linear bijections conjugating the local radical images, meaning the images of the two linear radicals on these components. To do so take the irreducible conjugator list for the simple types, repeat each map on all copies and multiply by the full source centralizer $\mathrm{GL}_m(E)$, as in Section 4. These operations take polynomial time in $p^s$. If the list is empty return the empty answer. Otherwise it is one coset of the source normalizer. Every necessary map is present because a conjugacy on repeated copies induces an equivalence of the twisted simple types. Independent use of this coset on the components, together with arbitrary component matching and translations, gives one affine coset containing all comparisons. Use the same factorial split and string step as in Section 5, pulling back the target string by one coset representative. This gives the whole comparison coset and in particular settles emptiness. The isomorphism count is the recovered group order or zero. This proves Theorem 1.
+
+If $t!\le p^d$ for the true finest decomposition and for the isotypic decomposition used in comparison, the proof can omit the string theorem by skipping trials exceeding that cutoff. For instance one may promise a bound of this form for the maximum number of $K$-permuted summands. The isotypic decomposition is itself $K$-permuted. In the general theorem the string algorithm is used only for the many-small-summands case.
+
+The proof gives no unrestricted GI bound. In particular when $B$ is trivial its sole simple type is repeated $d$ times, which is outside the fixed-multiplicity range for unbounded dimension.
+
+## 7. Examples separating the hypotheses
+
+Take the Cartesian product of $t\ge5$ cycles of length five as a simple graph on $\mathbb F_5^t$. Its full group is
+$$
+                V\rtimes (C_2^t\rtimes S_t)
+$$
+with independent signs and permutations of positions. Indeed a simple four-cycle uses two directions and has opposite edges parallel, by the signed unit steps around it. At a vertex, two distinct incident edges are not together on a square precisely when they are opposite edges along one coordinate line. These pairs and opposite sides of squares generate the partition of edges into coordinate directions. One can move along a coordinate line and across all other directions by these rules. After undoing the coordinate permutation, each output coordinate therefore depends only on its own input coordinate and preserves a cycle. This gives exactly the group displayed.
+
+The group is primitive since the linear stabilizer is irreducible. An invariant subspace is a sum of coordinate lines by subtracting sign changes, and the positions are transitive. Since $S_t$ has trivial solvable radical for $t\ge5$, the linear radical consists of the independent signs. Its module is multiplicity-free. The affine radical is imprimitive and has at least $t!$ maximal chains of invariant partitions, by adjoining the coordinate directions in any order. Its Sylow subgroup at five is the regular elementary abelian group of rank $t$. Even the square-sum degree condition fails as $t$ increases. Theorem 1 applies with $k=1$.
+
+For an example with actual repetitions use $t$ coordinates in $\mathbb F_5^m$, $m\ge2$ fixed. Use the Hamming adjacency relation of differing in one position and the ternary relation $z=2x-y$. Preserving the latter forces an affine map, since after subtracting the image of zero it implies doubling and then additivity by the midpoint identity. An invertible linear map preserving adjacency must permute the coordinate spaces. They are exactly the maximal subspaces all of whose nonzero vectors are neighbors of zero, since a sum with distinct nonzero positions cannot be such a neighbor. Thus the full linear group is $\mathrm{GL}_m(5)\wr S_t$ in its direct sum action, irreducible by the same sign argument and the local general linear groups.
+
+Its radical is the product of the scalar groups. Indeed a solvable normal subgroup projects trivially to $S_t$, and each local projection is solvable normal in $\mathrm{GL}_m(5)$, hence scalar by simplicity of $\mathrm{PSL}_m(5)$ and triviality of its centralizer in $\mathrm{PGL}_m(5)$. For the centralizer assertion, a lift centralizes each elementary transvection up to a scalar, necessarily one by eigenvalues. Commuting with all elementary transvections forces a scalar. Conversely the scalar product is abelian normal. The $t$ distinct simple types each occur $m$ times. These families illustrate the scope of the theorem, without any assertion of computational difficulty.

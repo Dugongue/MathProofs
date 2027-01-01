@@ -21965,3 +21965,10 @@ These are written mathematical proofs.
 
 Informal proofs for review. A primitive solvable input group permits polynomial-time listing of its maximal solvable overgroups. Graph isomorphism and nonisomorphism have unambiguous certificates when the solvable radical acts primitively, also locally on a preserved tree. No local Sylow loss bound is needed there. Transitive radicals under the stated degree or chain conditions give promise FewP. Other chapters treat overlapping subsets, hidden partitions and paired moves. Unrestricted GI in FewP remains open here.
 <!-- graph-local-actions:end -->
+
+
+<!-- graph-radical-actions:start -->
+### [Unambiguous graph comparison with a transitive solvable radical](GraphRadicalActions/README.md)
+
+Informal proofs for review. Bounded Sylow generation, separated prime-power steps and bounded multiplicities in primitive affine actions give separate sufficient conditions for unambiguous graph comparison in both directions. Combined bounds on hidden partitions and translation recovery extend the promise FewP and UP results. The general multiplicity theorem identifies its external string algorithm. Unrestricted GI in FewP remains open here.
+<!-- graph-radical-actions:end -->
