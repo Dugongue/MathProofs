@@ -21519,3 +21519,19 @@ Informal proofs for review. The pinning bound applies to all graphs. A primitive
 
 These are written proofs for independent review, without formal verification or a claim of priority.
 <!-- ips-graph-multiplicities-integral-cycles:end -->
+
+
+<!-- proof-degree-deflation-foulkes-hit-numbers:start -->
+### Algebraic proof complexity, matrix multiplication and counting
+
+- [IPS size versus degree](AlgebraicProofQuestions/SizeDegree.md) gives a separation at degree $n$ for three indispensable polynomial equations over any field.
+- [Bounded-width CNFs](AlgebraicProofQuestions/BoundedWidth.md) give arbitrarily large fixed polynomial gaps in variable count at a cutoff $cn<n$ in characteristic different from two.
+- [IPS and regularity](AlgebraicProofQuestions/Regularity.md) identifies the maximum weighted certificate degree over affine charts in characteristic zero for finite-length homogeneous quotients.
+- [Generic deflation](AlgebraicProofQuestions/AlgebraDeflation.md) proves termination, dense-open regularity and orbit invariance for the full Jacobian recursion.
+- [Long deflation sequences](AlgebraicProofQuestions/LongDeflation.md) disprove a proposed three-step bound. Redundant length-$r$ decompositions for $2\times 2$ matrix multiplication can require exactly $2r-12$ steps for every $r\ge 30$.
+- [Seven-term matrix multiplication](AlgebraicProofQuestions/AlgebraBrent.md) describes the ordered scheme over the integers and gives a separate minimum-rank dimension gap in format $(2,2,3)$.
+- [Graded Foulkes inequalities and clique unions](AlgebraicProofQuestions/GraphFoulkes.md) prove the ideal inclusion in specified degree and shape ranges and bound the first distinguishing degree for multiplicities.
+- [Hit numbers](AlgebraicProofQuestions/ZetaHitNumbers.md) gives a single dense board in each sufficiently large square size on which every hit number fails to satisfy any algebraic relation with field size.
+
+These are written proofs for independent review, without formal verification or a claim of priority.
+<!-- proof-degree-deflation-foulkes-hit-numbers:end -->
