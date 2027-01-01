@@ -21690,3 +21690,16 @@ These are written proofs for independent review, without formal verification or 
 
 Three unlabelled derivatives at one unknown positive time recover the whole joint input and clock law from any prescribed countable menu for a suitable Navier–Stokes family. The time germs at all positive centers, normalized to have linear term equal to the identity, freely generate with differential algebraic independence of all nonidentity words. Six informal proofs include o-minimality through time zero, algebraically independent graph ranks from one three-entry pattern and an exact nonuniform canonization criterion testing only two-element classes.
 <!-- every-time-every-order:end -->
+
+
+<!-- designs-matchings-graph-multiplicities-algebraic-proofs:start -->
+### Spherical designs, perfect matchings, graph multiplicities and algebraic proofs
+
+- [Fourth moments and matrix multiplication](DesignsMatchingsAndMultiplicities/Multilinear.md) gives a 49-product construction in side four and classifies equality in the 36-term mixed sum.
+- [Perfect matching witnesses](DesignsMatchingsAndMultiplicities/MatchingDensity.md) proves an exponential lower bound for Boolean monotone permanent circuits when a small fraction of matchings have witnesses repeating few distinct labels.
+- [Graph multiplicity comparisons](DesignsMatchingsAndMultiplicities/GraphModules.md) relates separator existence and standard multiplicity comparison to colorful clique count comparison by fixed-parameter reductions in both directions.
+- [Projection degrees of ideal cosets](DesignsMatchingsAndMultiplicities/ProofSystems.md) characterizes saturation for polynomial ideals and for cosets under stated field hypotheses, including IPS over every field.
+- [Geometric IPS](DesignsMatchingsAndMultiplicities/Geometric.md) reduces polynomial simulation to Boolean systems with one extra equation and gives an equivalent criterion using multiples of norms.
+
+These are written proofs for independent review, without formal verification or a priority claim.
+<!-- designs-matchings-graph-multiplicities-algebraic-proofs:end -->
