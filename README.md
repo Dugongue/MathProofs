@@ -21730,3 +21730,15 @@ These are written proofs. The applications of the December 31 OpenAI preprints a
 - [Elliptic curve congruences](DecemberTransfers/Congruences.md) give a simultaneous quadratic twist invariant isogeny range under the critical-line hypothesis.
 - [Vacuum collapse](DecemberTransfers/Observers.md) rules out all-points causal silence in the stated basins and gives an exact acceleration criterion for escape through an optical collar. The general BKL question remains open here.
 <!-- magnetic-singularities-stark-units-and-causal-communication:end -->
+
+
+<!-- central-configurations-stationary-flow-and-geometric-galois-representations:start -->
+### Central configurations, stationary flow and geometric Galois representations
+
+These are informal proofs for specific cases of five ProofAtlas problems. The first two arguments are independent of the December 31 preprints. The arithmetic results assume the preprint theorems cited in each note.
+
+- [Aligned central configurations](GeometryAndFlow/Dynamics.md) give existence and uniqueness up to scale for ordered spiderweb and Platonic shells with constant mass on each shell. For regular polygons with at least four rays, the central equations force that mass symmetry.
+- [Stationary Navier–Stokes flow](GeometryAndFlow/Fluids.md) vanishes under three growth conditions on the weak Lebesgue norm of the velocity Laplacian, including a logarithmic bound on balls.
+- [Geometric origin](GeometryAndFlow/Origin.md) follows for certain totally real Galois representations, including connected monodromy over the rationals with all simple derived factors of type A₁.
+- [Critical values and orders](GeometryAndFlow/Arithmetic.md) give Deligne’s period law for rational-character Artin twists of abelian varieties and criteria for the order formula in the equivariant Tamagawa number conjecture.
+<!-- central-configurations-stationary-flow-and-geometric-galois-representations:end -->
