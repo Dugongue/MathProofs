@@ -21855,3 +21855,15 @@ Six informal mathematical proofs. The proofs use no computational evidence.
 - [Johnson distances](GraphLimitsAndRigidity/Johnson.md) determines the $S_8$-invariant Ptolemaic constant of $J(8,4)$ as $8400/(16+6\sqrt2)$.
 - [Five-site wires](GraphLimitsAndRigidity/Wires.md) gives a price bound as a function of the number of terms. The nonnegative and support-preserving two-term prices have limiting slope $101.995$. The same upper bound holds for the signed limsup.
 <!-- graph-limits-and-rigidity:end -->
+
+
+<!-- grid-partition-cubic-entropy-questions:start -->
+### Grid domination, bounded partitions, cubic limits and union-closed entropy
+
+Four written proofs answering questions in the cited Hexagon papers.
+
+- [Grid domination](HexagonQuestions/Grids.md) has sharp order $k^{d^2/(2d-1)}n^{d(d-1)/(2d-1)}$ in every fixed dimension $d\ge3$ for $2\le k\le n$. In dimension three the exponent of $k$ is $9/5$. The proof also gives the order for ordinary domination in full-dimensional lattice polytopes.
+- [Bounded partitions](HexagonQuestions/Partitions.md) proves Conjecture 8.8 and identifies every minimizer on the whole tail starting at each power $\ell^m$ for $m\ge2$ in the stated digit range.
+- [Cubic degenerations](HexagonQuestions/Cubics.md) recovers the limiting scheme and isolated weights in the four-power construction without a pole bound. Everywhere-smooth affine families of complex cubics of hypersurface dimension at least three have only trivial border-rank sections.
+- [Union-closed entropy](HexagonQuestions/Entropy.md) proves $E(u)=h(u)/\log 2$ for all sufficiently small positive $u$ and at $u=1-2^{-1/j}$ for integers $j\ge2$. The full interval remains open here.
+<!-- grid-partition-cubic-entropy-questions:end -->
