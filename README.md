@@ -21612,3 +21612,10 @@ Informal proofs for review. With boundedly many vertex orbits and linear permuta
 
 These are written proofs for independent review, without formal verification or a claim of priority.
 <!-- permanent-counts-oracles-ordered-fields:end -->
+
+
+<!-- clockless:start -->
+### [Clockless observations](Clockless/README.md)
+
+Unordered pairs of mean vertical velocity and its derivative identify a random input, location, scalar drift and clock speed for one Navier–Stokes family, away from zero input. Any infinite bounded set of distinct positive times works with bounded drift and speeds in an unknown compact nowhere dense positive set. Five informal proofs also give $\Pi^0_2$-complete equality of projective rank at each fixed rational complementary Lovász number above two even with four-coordinate Hadamard bases, and a uniform exact counting criterion for randomized agreement on pairs.
+<!-- clockless:end -->
