@@ -22376,3 +22376,10 @@ Informal proofs give a computable bijection preserving equivalence over every ex
 
 [Proof](PositiveMatrixIntersection/README.md) that intersection of two finitely generated semigroups of strictly positive integral $2\times 2$ matrices of positive determinant is undecidable even with just one varying generator and a fixed free second semigroup. The argument also covers proportional intersection and existence of a product with equal column sums or equal row sums. Single-alphabet freeness remains open. Informal proof pending external review.
 <!-- positive-matrix-intersection-20270101:end -->
+
+
+<!-- sharp-transport-support-20270101:start -->
+### Sharp support order for six points in Wasserstein space
+
+[Proof](SharpTransportSupport/README.md) that the six-point example needs and admits order $\log(1/\varepsilon)$ sites for distortion $1+\varepsilon$ in the planar 1-Wasserstein metric. The lower bound holds for power-type uniform convexity. The upper bound applies to all finite subsets of the three-dimensional maximum norm space over any normed target of dimension at least two. Informal proof pending external review.
+<!-- sharp-transport-support-20270101:end -->
