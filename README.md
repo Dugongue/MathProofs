@@ -22222,3 +22222,10 @@ A single class on an explicitly bounded power of an abelian variety tests the Ho
 
 [Same-side relations](SparseFactorRelations/Classes.md) allow unboundedly many opposing terms in a deterministic sparse factorization criterion over the rationals and fixed prime fields. [Small slices](SparseFactorRelations/Slices.md) extend the dimension range under stated hypotheses. [Additive polynomials](SparseFactorRelations/Additive.md) admit complete factorization over fixed prime fields with arbitrary sparse right-hand side and bounded coefficient sparsity on the additive side. Informal proofs toward Ye's individual-degree conjecture. The general case remains open.
 <!-- sparse-factor-relations:end -->
+
+
+<!-- rigid-tensor-comparison:start -->
+### [Prescribed determinants for rigid tensors](RigidTensorComparison/README.md)
+
+Informal proofs for independent review. A wedge projector gives a same-field reduction to ordinary tensor isomorphism on dense open subsets of growing formats in every characteristic. A separate reduction covers balanced cubes with hidden full-spark decompositions of fixed excess at least two in the stated dimension range. The proofs include deterministic polynomial-time decision over represented finite fields and examples with full pair commutants. The unrestricted reduction remains open.
+<!-- rigid-tensor-comparison:end -->
