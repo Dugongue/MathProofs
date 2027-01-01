@@ -21555,3 +21555,10 @@ For a small horizontal Navier–Stokes family with identical radial energy spect
 
 These are written proofs for independent review, without formal verification or a claim of priority.
 <!-- oracle-degrees-clique-thresholds-matrix-flags:end -->
+
+
+<!-- universal-sampling:start -->
+### [Universal sampling by one velocity component](UniversalSampling/README.md)
+
+The sharp worst-case sample count for probability laws on at most $s$ unknown atoms in a compact metric space of dimension at most $d$ is $2s(d+1)-1$. A single family of spatially entire horizontal Navier–Stokes inputs realizes the bound by mean vertical readings and identifies arbitrary input laws from every sequence of positive times tending to zero. Four informal proofs also give an exact average bound for adaptive polynomial zero tests, a relativized separation between naming and canonization, and $\Pi^0_2$-complete graph thresholds at every rational $q>2$.
+<!-- universal-sampling:end -->
