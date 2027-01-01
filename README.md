@@ -22257,3 +22257,10 @@ Informal proofs for review. Fixed exterior eigenvalue multiplicity suffices for 
 
 Full determinant images and exact rational comparison counts extend to a recursive family mixing bounded modes, operator spaces and hidden full-spark frames. The informal proof uses earlier geometric inputs. Counts with simultaneous determinant equations have total unambiguous polynomial-time procedures on the stated domain, deterministic at polynomially bounded characteristic.
 <!-- recursive-tensor-comparison-counts:end -->
+
+
+<!-- graph-canonical-affine-fibers:start -->
+### [Canonical forms from sparse changes in binary affine fibers](GraphCanonicalAffineFibers/README.md)
+
+An intrinsic test yields deterministic polynomial-time canonization and automorphism recovery. The test covers a quadratic family of strongly regular graphs under an affine generation condition, including almost all independent row transpositions in that model. Informal proofs.
+<!-- graph-canonical-affine-fibers:end -->
