@@ -1,0 +1,39 @@
+# Graph comparison after movable individualization
+
+The additional freedom over [Comparison, Section 2](Comparison.md) is that small classes can be split simultaneously even when a large prime acts on their names. The number of rounds may also be unbounded under the test below.
+
+Fix integers $k,r,h\ge0$ and a polynomial-time computable integer $t=t(n)\ge5$ with $\log^2(t+2)=O(\log(n+2))$. Allow named colors on vertices and ordered pairs of an $n$-vertex graph. A fixed polynomial-time invariant rule lists a nonempty polynomial-size family of retained sets $R$ of vertices. For all induced structures on these sets require full group recovery and complete comparison, including emptiness, in unambiguous polynomial time. Their groups must belong to $\mathcal C_h(t)$.
+
+A trial chooses one $R$ and an ordered tuple of at most $k$ further vertices. Start with individual names for the vertices of $R$, acted on by the full group of the induced structure. Give the further vertices distinct fixed names. Use the original colors outside these seeds. Keep roles and class sizes.
+
+Keep all old names through the following operations. At every stage $U$ denotes the exact group on the names preserving the data imposed so far.
+
+1. Run ordinary color refinement to stability. A new class is named by its old class and its colored neighbor counts to the old classes. Also record its size.
+2. If discrete, the trial succeeds. Otherwise, if there are no nonsingleton classes of size at most $t$, the trial fails. Subject to the test below, split **all** such small classes into singletons, with all bijections within matched classes, and return to step 1.
+
+Test at each nondiscrete stable stage where another split is to be made. Number previous split rounds $1,\ldots,j$. Put $K_i\trianglelefteq U$ equal to the kernel on the original seeds and on all singleton names introduced by the first $i$ split rounds. Thus
+$$
+                        1=K_j\le K_{j-1}\le\cdots\le K_0 .
+$$
+Indeed every other new name is determined by older names and its description. The image modulo $K_0$ belongs to $\mathcal C_h(t)$ by restriction to the seeds. Each $K_{i-1}/K_i$ embeds in a product of symmetric groups of degrees at most $t$ by its action on the $i$th splits. Hence all factors between any two terms belong to $\widehat\Gamma_t$.
+
+The test asks whether one can shorten this series to at most $r$ intervals by omitting terms, keeping both end groups, so that on each resulting factor the conjugation image of **that factor** on each of its own chief factors has order at most $2^{t^2}$. Trivial groups need no intervals. Empty history passes automatically. If the test fails, the trial fails. For fixed $r$ try all choices of cuts, using chief series and conjugation images in permutation quotients. This is invariant by Jordan–Hölder with operators and polynomial by [Kantor and Luks](https://pages.uoregon.edu/kantor/PAPERS/quotient.pdf). By [Index, Section 1](Index.md) the test is automatic before each of the first $r+1$ split rounds. The last split may be followed by arbitrarily many ordinary refinements before discreteness.
+
+**Theorem 1.** On graphs for which some trial succeeds, the full group and complete comparison coset can be recovered in unambiguous polynomial time. In particular both answers to the isomorphism question admit unambiguous verification on this promise.
+
+**Proof.** At the first stable stage the group belongs to $\mathcal C_h(t)$. Each successful test gives a series for $\mathcal D_{r,h}(t)$ as defined in [Tower](Tower.md). A split then gives a group in $\mathcal D_{r+1,h}(t)$. Indeed lift the old maps by preserving arbitrary coordinates inside matched classes, and adjoin independent symmetric groups inside those classes. The kernel is a direct product on the new classes, and the quotient retains the old series. Keeping the old names makes this exact even on classes that have since split further.
+
+As in Comparison encode count descriptions by subsets of positions for old names, bit numbers, directions, colors and sizes. By Tower, Theorem 1 the family of descriptions can be matched as a whole, with the full transporter. Each old map then induces a unique new name map by lookup. This restricts the group to a subgroup, with the same series bound by intersection. The next stable stage can be reached in polynomial time regardless of whether the next test succeeds. At discreteness the string algorithm of Tower imposes all original colors and adjacencies on the vertices and ordered pairs. Project the answer to vertices.
+
+Use the unique retained-set transcripts in deterministic order. Fix the first successful source trial and try every corresponding target choice, also for self-comparison. Isomorphisms preserve all data in matched trials, including the series test since full name groups are conjugate. Every isomorphism therefore survives in at least one target trial, and each returned map preserves the entire graph. As usual the union is represented by one representative, the constituent stabilizers and differences of representatives. No choice of a successful trial is guessed. There are polynomially many trials, names and stages, since each proper split increases the number of classes. This proves the theorem. $\square$
+
+**An ordinary language version.** On uncolored simple graphs use the primitive retained graphs and the stronger order test of [Comparison, Section 2](Comparison.md). That is, require at least two vertices in each listed set, a vertex-primitive induced graph and composition factors of order at most $t$ modulo the $h$th upper Fitting term of its group. By [primitive recognition and recovery](../GraphPrimitiveActions/README.md) there is a unique successful transcript on valid retained structures. Reject if any required recognition or group test fails. The remaining successful-trial test is deterministic on the recovered data. Thus recognition of this domain, isomorphic pairs within it and nonisomorphic pairs within it are all ordinary $\mathsf{UP}$ languages. This does not require any accepting transcript for failure of a primitive recognition test.
+
+## A rigid example with moving classes
+
+Use $d$ directed cycles of prime length $p>t$ with distinct colors for the cycles as the single retained set. Take $t=5$ for instance. The induced group is $C_p^d$, and following the cycles gives all retained comparisons. At every seed $v$ attach four triples $A_v,B_v,C_v,D_v$, with one global color per letter and all their vertices adjacent to $v$. Between the triples at $v$ put perfect matchings in coordinates $1,2,3$. The three matchings from $A_v$ are identities. Those from $B_v$ to $C_v,D_v$ are $(12),(123)$ respectively. The matching from $C_v$ to $D_v$ is the identity except at one special seed on each cycle where it is $(12)$. Take no further edges.
+
+A local comparison preserving the four colors must use the same coordinate permutation at all four triples by the first three matchings. It centralizes $(12)$ and $(123)$ and hence is the identity. Special seeds must match, so every cycle rotation is trivial in an automorphism. The graph is rigid.
+
+Refinement after naming the retained set leaves each triple intact since all pairings are perfect matchings. The single split round succeeds. In contrast, in the test of Comparison with $h=1$ and $d>k$, some cycle has no additional pin in its attached vertices. Rotation of that cycle preserves every unsplit count description. No triple there can undergo a split requiring its name to be fixed by the Fitting subgroup, since the available rotation lies in that subgroup. Indeed on the untouched component it is a commuting direct factor of the name group, and any splits elsewhere preserve it. Thus the new test strictly enlarges that criterion for this retained-set rule. This example makes no assertion about other comparison algorithms.
+

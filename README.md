@@ -22119,3 +22119,10 @@ Informal proofs for independent review. These give unambiguous recovery under ve
 
 At every ordinal stage, a five-body probability lies strictly between successive graph truth degrees. Every positive rank remainder retains the full degree in arbitrarily small calibrated windows. Further proofs give maximum separation under abstract graph automorphisms and a terminal graph test for ordinal games that recovers set-theoretic truth sentence by sentence.
 <!-- rank-games:end -->
+
+
+<!-- graph-orbit-descent:start -->
+### [Graph comparison through nilpotent layers and chief factors](GraphOrbitDescent/README.md)
+
+Informal proofs for independent review. Deterministic transport in permutation quotients with a fixed number of normal layers under explicit composition and chief factor conditions. Applications include graph comparison with movable individualizations and repeated small splits, unambiguous group recovery with a normal nilpotent Hall subgroup, and sufficient reductions to rigid comparison. The notes identify preprint inputs and the exact graph hypotheses. Unrestricted GI remains open.
+<!-- graph-orbit-descent:end -->
