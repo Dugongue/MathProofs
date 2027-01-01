@@ -22187,3 +22187,10 @@ These are informal proofs of special cases. The four general conjectures remain 
 
 Informal proofs for independent review. Over represented finite fields of variable size, prescribed-determinant comparison admits deterministic polynomial-time decision for each fixed bound on one flattening rank, and for certain unbounded-rank families detected by pair algebras. In characteristic zero a bounded mode and split semisimple quotient of the slice endomorphism algebra give a single ordinary TI comparison in the field-operation model. Unrestricted TI versus special-linear TI remains open.
 <!-- tensor-small-commutants:end -->
+
+
+<!-- sparse-factor-geometry:start -->
+### [Sparse factorization from affine dimension and local additive relations](SparseFactorGeometry/README.md)
+
+[Two large factors force many terms](SparseFactorGeometry/Faces.md) and [one small coefficient slice](SparseFactorGeometry/Slices.md) give deterministic rational factorization fixed-parameter tractable in individual degree for nearly linear term counts in the affine support dimension. [Popular differences](SparseFactorGeometry/Directions.md) extract all low-dimensional factors over the rationals and fixed prime fields. [Local additive relations](SparseFactorGeometry/Collisions.md) give a separate factorization criterion. Informal proofs. The unrestricted conjecture remains open.
+<!-- sparse-factor-geometry:end -->
