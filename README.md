@@ -22056,3 +22056,10 @@ On this promise, a prime number of socle orbits of power-of-two size greater tha
 
 Informal proofs for review. A uniform polynomial-time GI verifier has zero words on negatives and an explicit bound on positives in terms of a joint subgroup index. Recursive cuts retain cross-block constraints, and shared transports eliminate repeated choices around cycles. A quasipolynomial second moment suffices for quasipolynomial ambiguity and a polynomial second moment for polynomial ambiguity. A separate rank test gives ordinary FewP on a recognizable invariant class. The unrestricted quasipolynomial ambiguity and FewP conclusions remain open here.
 <!-- graph-global-witnesses:end -->
+
+
+<!-- graph-radical-layers:start -->
+### [Graph comparison through mixed solvable radical layers](GraphRadicalLayers/README.md)
+
+Informal proofs for imprimitive graphs with transitive solvable radical. Structural conditions on the layers give promise UP intersect coUP, with no bound on the number of generators or on the prime factorization of the degree. The proofs recover the full group, enforce coupled lifts and count both answers. Separately, logarithmically many invariant prime quotients selected by an intrinsic test suffice when they jointly separate vertices. The unrestricted case remains open.
+<!-- graph-radical-layers:end -->
