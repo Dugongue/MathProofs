@@ -22070,3 +22070,10 @@ Informal proofs for imprimitive graphs with transitive solvable radical. Structu
 
 Six mathematical arguments connect Newtonian escape to tests beyond all finite Turing jumps, the rank needed to reproduce two position readings, reversible detectors with prescribed degrees of tail control, lattice counts and smooth return times. The gravity applications use OpenAI’s Newtonian results. The lattice construction uses OpenAI’s single-fold representation theorem.
 <!-- gravity-and-decision:end -->
+
+
+<!-- graph-primitive-lifting:start -->
+### [Primitive quotients and hidden partitions in graph isomorphism](GraphPrimitiveLifting/README.md)
+
+Informal proofs for independent review. The hidden partition theorem gives promise UP and coUP when the block action and the actions of the block kernel inside each block are primitive. A separate theorem treats nilpotent full groups with boundedly many ordered-pair orbits per invariant color. Other results include comparison via rigid graphs, listing maximal systems of transitive groups and transport for solvable actions with variable tuple-orbit correspondences. Unrestricted GI remains open.
+<!-- graph-primitive-lifting:end -->
