@@ -22355,3 +22355,10 @@ An informal proof packs graph comparisons into the square class of one connected
 
 [Proof](SteklovGenusTwo/README.md) of strict increase when two boundary components of a genus-one maximizer are joined by a strip. It gives attainment of the first normalized Steklov supremum in genus two for every positive number of boundary components. The argument proves simultaneous separation for conformal first eigenmaps whose coordinate functions together span at most six dimensions. Informal proof pending external review. The general existence and classification problem remains open.
 <!-- steklov-genus-two-20270101:end -->
+
+
+<!-- ordinary-special-linear-comparison:start -->
+### [Ordinary and special-linear tensor comparison](OrdinaryAndSpecialLinearTensorComparison/README.md)
+
+Informal proofs give a computable bijection preserving equivalence over every extension field, a strict hierarchy of fixed formats on an ordered algebraic field, and an alternating form that encodes ordinary TI in comparison with its own scalar multiple. Polynomial-time results over growing finite fields cover specific tensor families.
+<!-- ordinary-special-linear-comparison:end -->
