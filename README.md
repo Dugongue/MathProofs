@@ -22320,3 +22320,10 @@ A fixed infinite algebraic field separates decidable binary tensor isomorphism f
 
 [Proof](LoopErasureRecovery/README.md) giving a rational series for the growth exponent of three-dimensional loop-erased random walk, with error at most $2^{-j}$ after level $j$. A quantitative hitting estimate makes the Brownian loop decoration characterization effective. Two events on compact traces bound the exponent from opposite sides without requiring a lattice convergence threshold. Informal proof pending external review.
 <!-- loop-erasure-recovery-20270101:end -->
+
+
+<!-- tensor-isomorphism-field-spectra:start -->
+### [Tensor isomorphism across fields and symmetric reductions](TensorIsomorphismAndFieldSpectra/README.md)
+
+Informal proofs of an all-field linear-size reduction to symmetric cubes with scalar centroid and exact finite-field stabilizer factors, a classification of successful field extensions, and sharp undecidability thresholds over a constructed ordered field. Further results concern comparison preorders, one-bit advice and shallow Boolean reductions to graph isomorphism. The unambiguous approximation implication is conditional.
+<!-- tensor-isomorphism-field-spectra:end -->
