@@ -22271,3 +22271,10 @@ An intrinsic test yields deterministic polynomial-time canonization and automorp
 
 [Proof](SurfaceSpectrum/README.md) giving the supremum of the first positive eigenvalue times area as a rational series with error at most $2^{-n}$ after $n$ terms. Finite-dimensional equations and an isometry criterion parametrize the maximizing metrics up to scale, allowing isolated conical singularities. A positivity condition selects the smooth subfamily. Whether this subfamily is nonempty in every genus is left open. Informal proof pending external review.
 <!-- surface-spectrum-20270101:end -->
+
+
+<!-- real-certificates-weighted-symmetries:start -->
+### [Real certificates, weighted symmetries and undecidable comparisons](RealCertificates/README.md)
+
+Weighted graph automorphism sums change at orbit size four, even on bipartite graphs of maximum degree three. The same sums occur on full tensor stabilizers modulo scalars. A transfer theorem allows unrestricted real quantifiers and arbitrary definable gates in a common o-minimal structure. Applications to approximation and universal arithmetical preorders depend on cited circuit lower bounds. The finite-cut criterion includes a Lean proof.
+<!-- real-certificates-weighted-symmetries:end -->

@@ -1,0 +1,21 @@
+# Real certificates, weighted symmetries and undecidable comparisons
+
+Fix the same connected bipartite graph at each size, and the same real tensor built from it. All the automorphisms are known. A single integer parameter changes how rank-two weights are assigned. Under the arithmetic lower bound below, deciding whether one parameter's exact weighted sum admits efficient verification using another parameter's membership oracle is $\Sigma^0_2$-complete. In fact **every** $\Sigma^0_2$ preorder embeds by a computable map, simultaneously for multiple notions of efficient verification. Ordinary graph and real tensor isomorphism oracles can be available throughout.
+
+## Proofs
+
+1. [The transition from three to four](Orbits.md). With the true orbits given, sums of arbitrary vertex weights over graph automorphisms are easy up to orbit size three. At four the real permanent reduces to evaluation even on subcubic graphs of arbitrarily large girth, with positive semidefinite stochastic weights exponentially close to uniform. The full tensor stabilizer gives the same sum modulo scalars.
+2. [Real quantifiers with arbitrary definable gates](Quantifiers.md). If a polynomial graph or threshold has a test with $r$ real quantifier blocks and arbitrary scalar gates and predicates of arity at most $b$ in a common o-minimal structure, its border circuit size is at most $(2+n+d+k+r+t+b)^{O(r+b+1)}$. Here $n,d,k,t$ are input dimension, degree bound, total quantified dimension and terminal tree depth. This permits discontinuous gates and unrestricted quantification. Under the arithmetic lower bound, polynomial resources for the permanent or directed Hamiltonian cycle require $r+b=\Omega(\log m/(\log\log m)^2)$.
+3. [Approximation and finite lists](Approximation.md). In the ordinary arithmetic model, success volume at each sufficiently large fixed size decays by a power of the tolerance even when arbitrarily many isolated false answers are allowed. One computable sequence of finite rational grids gives success probability at most $2^{-m}$ eventually for every fixed-block polynomial budget. Its bit lengths can be enormous.
+4. [One family of smooth polynomial graphs](Comparison.md). With monomial support unchanged, integer specializations realize every arithmetical second-level preorder under adaptive real verification. [The finite-cut criterion](Cuts.md) gives the combinatorial step separately.
+5. [Universal comparison for graphs and tensors](WeightedComparison.md). This combines the preceding reductions. The full fixed-block result permits additional adaptive queries to any fixed finite menu of real polynomial hierarchy languages.
+
+All reductions concern exact real arithmetic unless specified otherwise. The graph and tensor results concern sums over witnesses. They do not settle the complexity of ordinary isomorphism decisions or separate classical Boolean classes.
+
+## Sources and status
+
+The starting point is [Samuel Everett's account on Prove2Me](https://prove2.me/blog/np-neq-par-over-the-reals) and the [original manuscript and proofs](https://github.com/samueleverett01/NP_R-neq-PAR_R/tree/0dbcbbdf59adf6654c0d6611792e5c18ed4878a0), which credit Samuel Everett, Claude Fable 5.2 and Astra 6.2. We use the manuscript's specified verification lower bounds for the corresponding models. Its Lean development takes explicit external hypotheses, including the [permanent lower bound](https://hexagonmath.org/2611.00954v1).
+
+The ordinary real hierarchy transfer and block bound were already proposed in [Sayed Barez's preprint](https://hexagonmath.org/pdf/2612.01477v1). The proof here adapts the margin method and Everett's envelope to arbitrary definable gates. The quantitative applications use [OpenAI's degree-component lower bound, Theorem 1.1](https://github.com/openai/math/blob/main/preprints/Circuit-lower-bounds-for-Hamiltonian-cycle-and-the-permanent-November-24-2026/paper.pdf). The graph construction, permanent extraction, cut construction, analytic transfer and approximation dichotomy require no arithmetic lower bound. Hardness and undecidability conclusions use the external inputs identified in the proofs.
+
+These are written mathematical arguments. Only the finite-cut criterion has a Lean proof here. No claim of priority or independent verification of the external manuscripts is made.
