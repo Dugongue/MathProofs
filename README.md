@@ -21742,3 +21742,17 @@ These are informal proofs for specific cases of five ProofAtlas problems. The fi
 - [Geometric origin](GeometryAndFlow/Origin.md) follows for certain totally real Galois representations, including connected monodromy over the rationals with all simple derived factors of type A₁.
 - [Critical values and orders](GeometryAndFlow/Arithmetic.md) give Deligne’s period law for rational-character Artin twists of abelian varieties and criteria for the order formula in the equivariant Tamagawa number conjecture.
 <!-- central-configurations-stationary-flow-and-geometric-galois-representations:end -->
+
+
+<!-- polynomial-family-orders-real-path-extensions-complete-invariants:start -->
+### Polynomial degrees, finite symmetry groups and path projections
+
+- [Saturation and missing degrees](FurtherGrochowProblems/ProofDegrees.md) gives criteria for polynomial families in ideal and module cosets under projections and single-index circuit reductions over arbitrary fields.
+- [Ordered IPS certificates](FurtherGrochowProblems/Ordered.md) gives a criterion for realizing all VNP circuit degrees and conditional families of intermediate degrees obtained by clause order alone.
+- [Finite symmetry groups](FurtherGrochowProblems/FiniteSymmetries.md) classifies conjugacy of explicitly listed finite complements and proves graph isomorphism hardness for Lie algebras of forms characterized by their connected symmetries.
+- [Directed path extensions over the reals](FurtherGrochowProblems/RealPaths.md) proves that a projection onto the directed tour polytope requires $\Omega(n^{3/2})$ source vertices.
+- [Precision bounds](FurtherGrochowProblems/GraphPolytopes.md) gives stronger bounds at bounded denominator and exact minimum sizes for integral short-path images.
+- [Oracle extensions](FurtherGrochowProblems/OracleExtensions.md) preserves a unary language separation through two successive extensions by complete invariants for unrestricted equivalence relations.
+
+These written proofs are offered for independent review without a claim of formal verification or priority.
+<!-- polynomial-family-orders-real-path-extensions-complete-invariants:end -->
