@@ -22215,3 +22215,10 @@ A single class on an explicitly bounded power of an abelian variety tests the Ho
 
 [Proof and explicit series](SharpVectorRieszSeries/README.md) for the least dimension-independent constant $A_p$ in Stein's inequality, for every $1<p<\infty$. The finite expressions satisfy $L_j\le A_p\le(1+2^{-j-2})L_j$. The proof averages grid operators to recover the multiplier, then bounds the loss from truncating the number of scales. The same series with fixed dimension gives the corresponding fixed-dimensional norm. The terms involve extremely large finite sums. Informal proof, pending external review.
 <!-- sharp-vector-riesz-series-20270101:end -->
+
+
+<!-- sparse-factor-relations:start -->
+### [Repeated sums, small slices and additive polynomials](SparseFactorRelations/README.md)
+
+[Same-side relations](SparseFactorRelations/Classes.md) allow unboundedly many opposing terms in a deterministic sparse factorization criterion over the rationals and fixed prime fields. [Small slices](SparseFactorRelations/Slices.md) extend the dimension range under stated hypotheses. [Additive polynomials](SparseFactorRelations/Additive.md) admit complete factorization over fixed prime fields with arbitrary sparse right-hand side and bounded coefficient sparsity on the additive side. Informal proofs toward Ye's individual-degree conjecture. The general case remains open.
+<!-- sparse-factor-relations:end -->

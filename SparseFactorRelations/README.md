@@ -1,0 +1,18 @@
+# Sparse factorization with repeated sums, small slices and additive polynomials
+
+These are informal proofs toward [Xuda Ye's Conjecture 1, §6](https://github.com/xuda-ye-math/Polynomial-Sparse-Factor/tree/0aa8eaab2d8acda96fafc57511b7500fae45cd25/Paper). For a nonzero sparse polynomial of individual degree $d$ and input bit length $\ell$, the target is complete deterministic factorization in $g_K(d)\ell^C$ bit operations over $\mathbb Q$ or a fixed prime field. Output consists of division-free circuits for the irreducibles, their multiplicities and the scalar. The unrestricted conjecture remains open.
+
+## Arbitrarily many opposing terms
+
+Remove the monomial factor and consider the projections deleting one or two variables from the exponent vectors. In each projection merge equal points and include zero. In an equality between disjoint multisets of the same size and sum, call the equality primitive if no smaller nonempty equality pairs submultisets across the two sides. Join distinct points occurring together **on one side**. Use all such equalities through the maximum outer degree $r_K(d)$ in [the square recombination proof](../SparseFactorTests/Squares.md). Let $\delta_*$ be the largest graph degree across these projections.
+
+**Complete factorization takes $f_K(d,\delta_*)\ell^C$ bit operations.** Indeed square recombination reduces factorization to bounded polynomial identity tests with nonzero point search on those lists. The tuple lengths and outer degrees are computably bounded in $d$ for fixed $K$. The theorem below provides all the tests, using the same interpolation extensions enlarged as needed. No graph is required as input. The proof has polynomial dependence on $1+\delta_*$ for fixed $d$. Thus even $\delta_*\le(\log_2(2+\ell))^{b(d)}$ for computable $b$ suffices for individual-degree fixed-parameter time by absorbing powers of the logarithm.
+
+* [Sums with many representations](Classes.md) proves that a sufficiently large minimal class of equal sums occurs as an actual subword wherever its symbol divides. Complementary pairs give examples with exponentially many terms in the affine dimension and degree one on the same side.
+* [Learning the replacements](Learning.md) constructs normal forms without listing all equalities. It checks locality, confluence and the partition of words reducing entirely to auxiliary letters.
+* [Extracting and optimizing coefficients](Optimization.md) accounts for cancellations by a product of local series and an ordered basis over a rational function field. A maximal surviving coefficient either gives a witness or forces discovery of a new equality. The last section permits a separate sparse coordinate block after a rational change of exponent coordinates.
+
+## Two further results
+
+* [Small slices](Slices.md) tests the prime factors of a small polynomial against an arbitrary sparse input without expanding those factors. For affine dimension $N>0$ and $s$ terms, this extends the complete factorization range to $s/N\le 2^{(\log_2(2s))^{1-\epsilon}}$ for fixed rational $0<\epsilon<1$ under the stated rational separation or prime-field geometric conditions. In every fixed prime characteristic the small-factor extraction itself requires no residue hypothesis.
+* [Additive polynomials](Additive.md) gives complete factorization of $A(Z^{p^a})-G(Y)$ over fixed $\mathbb F_p$ with arbitrary sparse $G$, monic separable additive $A$ and parameter-bounded term count in each coefficient of $A$. It uses linear equations with Frobenius over a rational function field and descent from the splitting field of $A$. Neither a term-to-dimension ratio nor a local relation bound is assumed here.

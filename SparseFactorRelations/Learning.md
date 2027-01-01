@@ -1,0 +1,37 @@
+# Learning the replacements
+
+Use the notation of [the structural lemmas](Classes.md). We need a partition into classes of equal symbol. Different classes may still share a symbol. Only particular ties returned by [optimization](Optimization.md) need resolution.
+
+## The rules
+
+Try $D=0,1,\ldots$ until successful. Within a trial keep a growing list of actual primitive pairs, initially empty. All words considered have grade at most $r$. Reject the trial if the learned same-side degree exceeds $D$. For each symbol $B$ of grade $t$ occurring in learned pairs count the distinct sides with symbol $B$. When the count exceeds $M_t$, use an auxiliary letter $y_B$ of that grade and sum. Call this symbol active. Rewrite every known side for it into $y_B$. For every other pair rewrite the lexicographically larger raw multiplicity vector into the smaller. Rules act inside words. The auxiliary letters are inert. Every step decreases the pair (raw size, raw multiplicity vector) lexicographically.
+
+Let $H$ contain learned same-side edges, together with all edges across each inactive pair. Put $h=\Delta(H)$. A raw letter belongs to at most $r(D+1)^r$ distinct known sides, since each has clique support in the learned same-side graph. Each inactive side has at most $M_r$ known partners. Thus $h$ is bounded by a function of $r,D$ polynomial in $1+D$ for fixed $r$. At most $(sr(D+1)^r)^2$ pairs can be learned before success or rejection, apart from a final pair causing rejection. Restart all checks after learning a new pair, retaining the list and rebuilding the rules.
+
+Whenever $D\ge\delta$, every active symbol is marked. Indeed either it has no proper marked divisor and qualifies by count, or its occurrence in a primitive pair contradicts the divisibility lemma. In what follows a failure to make a required choice or obtain a required new pair rejects the trial. We show this never happens for $D\ge\delta$. The algorithm checks all properties used to return an answer even for a smaller guess.
+
+## Resolving equal terminal words
+
+Given two distinct irreducible words with equal symbol, cancel common auxiliary letters. If none remain, cancel common raw letters and split into primitive pairs. If all were known, the lexicographically larger side would have an applicable rule. Indeed at least one pair is larger on that side by additivity of lexicographic order, and an active pair reduces on either side. Learn a missing pair.
+
+Otherwise take an unmatched $y_B$ on the left, interchanging sides as necessary. Expand the other left auxiliary letters by arbitrary known representatives. On the right expand each auxiliary letter by a known side avoiding the raw right letters, the previously chosen right expansions and all their learned same-side neighbors. Finally expand $y_B$ by a known side $I$ avoiding the rest of the left and its learned same-side neighbors and the entire expanded right, with no proper nonempty subword matching a subword of the expanded right. Scan the known lists and test by subword enumeration. The choice lemma ensures success under the correct bound.
+
+Decompose the expanded equality. If all primitive pairs were known, no letter of $I$ could cancel, mix with the rest of the left in a primitive side, or match in a proper part. The opposite side matching $I$ would therefore be a known side for $B$. Its support is a learned same-side clique, so it lies wholly in one right expansion or wholly in the right raw part. The former would make $B$ a divisor of a different marked symbol, impossible. The latter contradicts terminality. Thus again a pair can be learned.
+
+## Computing normal forms
+
+In a reduction give priority to emitting auxiliary letters until no emission applies. At each such stage check that the raw remainder lies in the closed $H$-neighborhood of the initial raw support. If it escapes, compare the initial raw word with the remainder plus newly emitted letters, expanding each emitted letter by a known side avoiding the remainder and its learned same-side neighbors. The choice lemma applies. In a primitive decomposition an escaped letter cannot cancel. A known inactive pair containing it would connect it to an initial letter. A known active pair containing it would use a side entirely in the remainder by separation, allowing another emission. Hence the escape supplies a new pair.
+
+This bounds the cost even before confluence is known. At checked stages there are at most $(1+r(1+h))^r$ raw possibilities, strictly decreasing, and at most $r$ emissions altogether. Check confluence by taking each pair of rules and their least common multiple of left sides (coordinatewise maximum) whenever of size at most $r$. Reduce once each way and then to terminal words. Different answers yield a new pair as above. Equal answers join the two branches also in every larger context of allowed grade. This gives local confluence, hence confluence by induction on the decreasing order. Write $N(I)$ for the unique normal form. In particular normalizing a subword first has no effect on the answer.
+
+## Locality and pure classes
+
+Write $H^j$ for the graph joining distinct vertices of $H$ at distance at most $j$. Enumerate every nonempty raw word through grade $r$ connected in $H^4$ on its support. Start anywhere and append repetitions or neighbors of previously chosen vertices, removing duplicates. This costs $s$ times a function of $r,D$ polynomial in $1+D$ for fixed $r$. Normalize them with the preceding distance check.
+
+The normal form of any word is the ordinary sum of the normal forms of its $H^4$ components. Each component reduces within its own terminal distance bound, and no left side can meet two of the resulting raw supports because each left side is a clique. Thus the sum is terminal. The same product property holds whenever two raw supports have mutual distance greater than four. In particular every raw letter surviving normalization is within distance one of the input.
+
+Call a word pure if its normal form has only auxiliary letters. For each connected pure word check by enumerating partitions that it splits into subwords each reducing to one auxiliary letter, with exactly the prescribed multiplicities. Under the correct bound, repeatedly apply the divisibility lemma to the desired list of symbols and subtract the subwords found. If no partition passes, one of these actual representatives reduces differently from its prescribed single letter. To find a discrepancy enumerate partitions matching the prescribed **symbols** and compare the normal forms. Resolve the distinct equal terminals and restart.
+
+For each $B$ let $T_B$ be the union of supports of words reducing to $y_B$ alone. Such words are connected by the product property and positivity of grades. Check that $T_B,T_{B'}$ are disjoint for distinct active symbols whose grades sum to at most $r$. This holds under the correct bound by the disjointness lemma. Reject on failure.
+
+Now a pure word decomposes uniquely into groups by auxiliary **type**. Existence follows by splitting components and applying the partition check. Each group's normal form is the corresponding power of a single letter by confluence. Uniqueness of the groups follows from disjointness of the relevant $T_B$. Internal partitions into individual occurrences need not be unique. Conversely any combination of these groups through total grade $r$ is pure, by confluence. This is the exact multiplicative property needed for [coefficient extraction](Optimization.md).
