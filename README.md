@@ -22084,3 +22084,10 @@ Informal proofs for independent review. The hidden partition theorem gives promi
 
 One lower growth exponent supports exact probability spectra along computable well-orders. The proofs give a sequence of halting probabilities random for countable product measure, a smooth realization by level sets and a sharp change in approximation rank under local noise. The Newtonian input is OpenAI’s volume estimate for prescribed powers.
 <!-- transfinite-observations:end -->
+
+
+<!-- graph-orbit-lifting:start -->
+### [Orbit transport, 2-closures and unambiguous graph comparison](GraphOrbitLifting/README.md)
+
+Informal proofs for independent review. These give unambiguous group recovery and both comparison predicates for specified orbit-color bounds, including growing bounds for nilpotent groups. Further results include string transport through normal nilpotent kernels, polynomial-time 2-closure under a condition on the output, and reductions to rigid comparison. The scope and preprint dependencies are detailed in the notes. Unrestricted GI remains open.
+<!-- graph-orbit-lifting:end -->
