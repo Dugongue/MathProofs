@@ -21893,3 +21893,18 @@ Informal proofs for review. A weighted count of intermediate subgroups applies t
 
 Informal proofs. The results have not been peer reviewed and priority is unconfirmed.
 <!-- realization-and-rigidity:end -->
+
+
+<!-- box-domination-digit-extrema-coheight-sixth-secant:start -->
+### Extremal questions on grids, digit expansions, union-closed families and tensor sections
+
+- [Arbitrary lattice boxes](HexagonExtrema/Boxes.md) gives matching bounds for every shape in fixed dimension. For $[n]^2\times[n^2]$ the order is $n^{5/3}$, disproving the proposed formula in Problem 15.9.
+- [Parallelograms and Sidon sets](HexagonExtrema/Parallelograms.md) proves both limits in Problem 15.12 are one in every fixed dimension at least three.
+- [Collinear subsets](HexagonExtrema/Supersaturation.md) gives sharp orders for Problem 15.14 when $k\ge3$, $2\le d\le\binom{k}{2}$ and $m/n^{d-1}\ge k-1+\varepsilon$, including linear growth for planar triples at any fixed density above two points per row.
+- [Maximal order of bounded partitions](HexagonExtrema/MaximalOrder.md) answers Question 4.19 for every digit cap from $\ell$ to $\ell^2-1$ and disproves Conjecture 4.18 in infinitely many bases.
+- [General digit sets](HexagonExtrema/DigitSets.md) gives a finite criterion for a growth exponent over all integers, geometric criteria for monotonicity and linear maximal growth, and sufficient conditions for window recurrences in Problems 9.4 and 9.5.
+- [Bounded mean coheight](HexagonExtrema/Coheight.md) gives conditional entropy of order $\log m$ even at a fixed threshold above one half, with polynomially many distinct frequent columns.
+- [The sixth secant for triples of five by five matrices](HexagonExtrema/Ideals.md) determines the ordinary ideal, the symmetric restriction and its nilradical annihilator over the complex numbers. At a general point of the fifth secant the ordinary initial ideal has 100 minimal cubic generators.
+
+These are written mathematical proofs.
+<!-- box-domination-digit-extrema-coheight-sixth-secant:end -->
