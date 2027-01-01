@@ -21583,3 +21583,10 @@ Informal proofs for review. Vertex-transitive graphs of semiprime order admit un
 
 These are written proofs for independent review, without formal verification or a claim of priority.
 <!-- noncommutative-ips-odd-loci-brent-three-zeros:end -->
+
+
+<!-- unlabelled-sampling:start -->
+### [Unlabelled sampling and the random sensor](UnlabelledSampling/README.md)
+
+For a family of horizontal Navier–Stokes inputs the sharp count $2s(d+1)-1$ survives loss of all time and site labels on prescribed countable sets. A single mean trace also determines the joint law of a random input and a dependent sensor anywhere in space, except for locations at zero input. Five informal proofs include recovery after moment cancellation, sharp relativized circuit bounds for canonization and a graph radius problem realizing arbitrary nested enumerable and $\Pi^0_2$ predicates for attainment and sharpness.
+<!-- unlabelled-sampling:end -->
