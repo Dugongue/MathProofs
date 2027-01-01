@@ -22049,3 +22049,10 @@ Informal proof for independent review. Combining the non-affine overgroup argume
 
 On this promise, a prime number of socle orbits of power-of-two size greater than one suffices for UP intersect coUP. The proofs recover the full comparison coset without supplied groups or orbit labels. Further sufficient families allow composite orbit counts, linked alternating actions and partial words with distinct supports. These are informal mathematical proofs for restricted promises.
 <!-- graph-transitive-orbits:end -->
+
+
+<!-- graph-global-witnesses:start -->
+### [Global witness counts for graph isomorphism](GraphGlobalWitnesses/README.md)
+
+Informal proofs for review. A uniform polynomial-time GI verifier has zero words on negatives and an explicit bound on positives in terms of a joint subgroup index. Recursive cuts retain cross-block constraints, and shared transports eliminate repeated choices around cycles. A quasipolynomial second moment suffices for quasipolynomial ambiguity and a polynomial second moment for polynomial ambiguity. A separate rank test gives ordinary FewP on a recognizable invariant class. The unrestricted quasipolynomial ambiguity and FewP conclusions remain open here.
+<!-- graph-global-witnesses:end -->
