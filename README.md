@@ -21986,3 +21986,10 @@ Informal proofs for review. Two ways to recover hidden radical orbits use restri
 
 Informal proofs for review. A polynomial family of centralizer tests characterizes the nonabelian socle. A refinement condition makes the tests effective on the hidden graph group. Matching simple factors across orbits and lifting through product and diagonal actions give sufficient conditions for promise FewP and promise UP intersect coUP, with no bound on the number of factors. Separate recognition results give total UP languages. The full radical-free case remains open.
 <!-- graph-simple-factors:end -->
+
+
+<!-- graph-translation-recovery:start -->
+### [Recovering graph automorphisms at quadratic cost](GraphTranslationRecovery/README.md)
+
+Informal proofs for review. A transitive solvable radical and a quadratic bound on the prime exponents of the vertex count suffice for unique recovery of the full automorphism group. Isomorphism on promised pairs belongs to UP and coUP. The structural version removes the earlier extra cubic condition at regular levels. The numerical test covers a density-one set of vertex counts, still subject to the group hypothesis. A composition theorem handles unbounded invariant hierarchies and coupled cells. A separate result on hidden narrow levels uses external manuscript assumptions.
+<!-- graph-translation-recovery:end -->
