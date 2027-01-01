@@ -56,7 +56,7 @@ $$
 P(x,z,U)=C(x,0,z\,;\,1-x,1-(1-x)U,-1+(1-x)U)-1.
 $$
 
-Here $U$ is a fresh indeterminate. Substituting $U=G$ differs from the true substitution only by $x^M$ in the last placeholder. Thus $P(x,z,G)$ is divisible by $x^M$ and has $x$-degree at most $n<M$, so it vanishes. Over the rational function field in $x,z$, the polynomial $P$ in $U$ is nonzero because at $U=1/(1-x)$ it equals $-1$. Consequently a fixed certificate works for at most $n$ choices of $G$.
+Here $U$ is a fresh indeterminate. Substituting $U=G$ differs from the true substitution only by $x^M$ in the last placeholder. Thus $P(x,z,G)$ is divisible by $x^M$ and has $x$-degree at most $n<M$, so it vanishes. Over the rational function field in $x,z$, the polynomial $P$ in $U$ is nonzero because at $U=1/(1-x)$ it becomes $C(x,0,z;1-x,0,0)-1$, a polynomial taking the value $-1$ at $x=1$ by the zero-placeholder identity. Consequently a fixed certificate works for at most $n$ choices of $G$.
 
 If the field has fewer than $n^2$ elements take the binary alphabet. There are at most $\exp(O((s+1)\log(n+s)))$ circuits of size at most $s$ by listing the two inputs of each gate, the operation and any constants. Hence covering all $2^L-1$ systems requires $s=\Omega_k(L/\log n)$.
 

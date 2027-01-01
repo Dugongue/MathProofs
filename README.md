@@ -21542,3 +21542,16 @@ These are written proofs for independent review, without formal verification or 
 
 For a small horizontal Navier–Stokes family with identical radial energy spectra on its unit sphere, the mean vertical velocity at one point on any positive time window determines the entire input law. For finite algebraic mixtures, even one exact reading suffices at every time in a prescribed countable set. With arbitrary real probabilities on at most $s$ atoms from a countably infinite alphabet, the sharp number of fixed samples is $2s-1$. At any prescribed order of first moment disagreement, the same family realizes sharp counting thresholds and algebraically independent graph optima that survive vanishing errors in the distance tests. Five informal proofs also give an exact summability exponent and a shared-randomness law for reciprocal transport.
 <!-- contrast-thresholds:end -->
+
+
+<!-- oracle-degrees-clique-thresholds-matrix-flags:start -->
+### Certificate degrees, clique unions, hit numbers and natural matrix multiplication
+
+- [Oracle degrees of IPS certificates](DeflationAndProofComplexity/OracleDegrees.md) answers parts of Grochow and Pitassi's Question 7.4 under single-index c-reductions. A family of three-equation systems has no saturated degree over any field and continuum many incomparable minimal degrees in characteristic zero. The equations can have exponentially many coefficients.
+- [Exact clique-union thresholds](DeflationAndProofComplexity/GraphCliqueThreshold.md) proves that the first distinguishing multiplicity occurs at the smallest of the four factors. The proof gives explicit witnessing shapes, graded ideal generators in specified ranges and a range of Zhu's graded Foulkes inclusion.
+- [Flags and hit numbers](DeflationAndProofComplexity/FormsHitFlags.md) gives a matrix partition, nonnegativity on every board and shifted coefficient positivity for permutation diagrams, addressing Lewis and Morales 6.1, 6.3 and 6.7.
+- [Cubic terms on arbitrary boards](DeflationAndProofComplexity/CubicHitNumbers.md) proves Chen and Selover's Conjecture 4.1 through the coefficient of $(q-1)^3$.
+- [Natural matrix multiplication](DeflationAndProofComplexity/AlgebraNatural.md) proves singularity for every format with all dimensions at least two. It determines the full generic deflation sequence when all dimensions are at least three and in format $(2,2,2)$.
+
+These are written proofs for independent review, without formal verification or a claim of priority.
+<!-- oracle-degrees-clique-thresholds-matrix-flags:end -->
