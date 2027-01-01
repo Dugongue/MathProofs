@@ -21485,3 +21485,15 @@ These are written mathematical proofs of partial results. Binary Goldbach remain
 
 Averaging Navier–Stokes records before comparing them changes the sharp fidelity and agreement boundary from $f+g=1$ to $\sqrt{1-f}+\sqrt{1-g^2}=1$. One vertical record recovers the trace norm for signed mixtures. A balanced prediction problem on singleton inputs is solvable with inverse polynomial advantage exactly when $\mathsf{BPP}=\mathsf{PSPACE}$, relative to any decision oracle. Six informal proofs also give strict versus quantitative approximation thresholds, a sharp shared-randomness law for cancellation, and the cost of synchronizing paths encoded by cubic chains.
 <!-- weak-agreement:end -->
+
+
+<!-- collatz-first-visits-parity:start -->
+### Collatz first visits, polynomial starts and descent
+
+Four informal proofs for the shortcut map. The Collatz conjecture remains open.
+
+* [Prescribed first visits](Collatz/Progressions.md) constructs starts in every class modulo $2^n3^m b$, with $b$ coprime to 6, reaching any fixed positive target prime to 3 for the first time at every sufficiently large prescribed step. The number of odd steps can be chosen at most $n+2\lceil\log_3 b\rceil+2$.
+* [Short times](Collatz/ShortTimes.md) uses Bourgain’s exponential sum bounds to give a threshold $O_{\varepsilon,m,n}(b^\varepsilon)$ for each $\varepsilon>0$. One interval of length $2^{H^\lambda}$, for any fixed $0<\lambda<1$, contains first visitors at time $H$ covering all classes for every such $b$ up to any fixed power of $H$, once $H$ is sufficiently large.
+* [Polynomial starts](Collatz/PolynomialWalks.md) couples centered parity counts to a fair walk for $\lfloor cL\rfloor$ steps with an absolute $c>4/3$ and an exponential tail for the maximum discrepancy. It gives a normal approximation for first passage on dyadic samples.
+* [Entropy and descent](Collatz/Entropy.md) gives sufficient conditions for descent by a prescribed deadline or at the first coefficient crossing in terms of empirical parity entropy and geometric means.
+<!-- collatz-first-visits-parity:end -->
