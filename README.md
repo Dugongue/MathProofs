@@ -22278,3 +22278,10 @@ An intrinsic test yields deterministic polynomial-time canonization and automorp
 
 Weighted graph automorphism sums change at orbit size four, even on bipartite graphs of maximum degree three. The same sums occur on full tensor stabilizers modulo scalars. A transfer theorem allows unrestricted real quantifiers and arbitrary definable gates in a common o-minimal structure. Applications to approximation and universal arithmetical preorders depend on cited circuit lower bounds. The finite-cut criterion includes a Lean proof.
 <!-- real-certificates-weighted-symmetries:end -->
+
+
+<!-- cyclic-match-ranks-20270101:start -->
+### A graphic-rank series for the Chvátal–Sankoff constant
+
+[Proof](CyclicMatchRanks/README.md) giving an absolutely convergent series of rational polynomials in the reciprocal alphabet size, with coefficients from directed cycles and bipartite graph ranks. The error after the initial term and $J$ differences is at most $7\cdot 2^{-J}$ uniformly in the alphabet size. A collision-moment version applies to any common iid law on a countable alphabet. Informal proof pending external review.
+<!-- cyclic-match-ranks-20270101:end -->
