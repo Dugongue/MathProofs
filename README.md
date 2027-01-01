@@ -22133,3 +22133,10 @@ Informal proofs for independent review. Deterministic transport in permutation q
 
 Informal proofs for independent review. The notes give unambiguous comparison under refinement or approximate matching hypotheses, a spectral criterion using only negative adjacency eigenvalues, and transport through fixed normal series of nilpotent and restricted-composition layers. They specify the preprint inputs. Unrestricted rigid nonisomorphism in promise UP remains open.
 <!-- rigid-graph-comparison:end -->
+
+
+<!-- rigid-graph-structure:start -->
+### [Rigid graphs, spectral bands and paired observations](RigidGraphStructure/README.md)
+
+Informal proofs for review. For a fixed spectral band centered at zero, simple adjacency eigenvalues outside the band suffice for deterministic polynomial-time graph comparison and automorphism group recovery. Inside the band multiplicities are unrestricted. A separate sufficient test uses paired observations and individual adjacency blocks. Growing-parameter extensions specify their preprint inputs. Unrestricted rigid graph nonisomorphism in promise UP remains unresolved here.
+<!-- rigid-graph-structure:end -->
