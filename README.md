@@ -21569,3 +21569,17 @@ The sharp worst-case sample count for probability laws on at most $s$ unknown at
 
 Informal proofs for review. Vertex-transitive graphs of semiprime order admit unambiguous canonization, including prime squares. Recognition is in UP. The proofs also cover solvable actions, hidden block systems with nonsolvable kernels, sparse invariant relations and repeated components. Two colors on a prime-square rook graph already encode unrestricted GI. The bounds give quasipolynomial or polynomial ambiguity under specified conditions. Unrestricted FewP membership remains open here.
 <!-- graph-actions-beyond-primitivity:end -->
+
+
+<!-- noncommutative-ips-odd-loci-brent-three-zeros:start -->
+### Noncommutative IPS, standard monomials and matrix varieties
+
+- [Noncommutative zero certificates](AlgebraicCombinatoricsQuestions/FreeCertificates.md) answers Grochow and Pitassi's Question 8.1. A refuted CNF on $n$ variables with $m$ equations including Boolean and commutation axioms has $m+n$ explicit ideal generators. A general criterion characterizes finite generation for arbitrary systems.
+- [Two sums with extension variables](AlgebraicCombinatoricsQuestions/TwoSums.md) treats Question 8.2 with Boolean axioms for both lists. It proves exponential bounds for sparse and symmetric powering expressions, with a degree qualification outside the prime field in positive characteristic.
+- [Matching tableaux](AlgebraicCombinatoricsQuestions/MatchingTableaux.md) and [two-row tableaux](AlgebraicCombinatoricsQuestions/GraphTwoRow.md) give standard monomials for both ideals in Zhu's Problem 4.4 with a common monomial order.
+- [Finite point sets for odd sizes](AlgebraicCombinatoricsQuestions/GraphOddLoci.md) classifies all positive odd sizes in Zhu's Problem 4.5, separately for arbitrary sets and sets stable under relabeling.
+- [Local dimension of the natural Brent solution](AlgebraicCombinatoricsQuestions/AlgebraLocalDimension.md) determines the dimension and unique largest local component for a unique smallest dimension at least two, and gives asymptotic bounds for square formats.
+- [Rank counts with three forbidden cells per row](AlgebraicCombinatoricsQuestions/FormsThreeZeros.md) expresses arbitrary affine point counts using rank-three counts with bounded incidence degrees and arbitrarily large girth. A related family of square boards has simultaneous nonalgebraicity at all ranks from three upward and all hit indices.
+
+These are written proofs for independent review, without formal verification or a claim of priority.
+<!-- noncommutative-ips-odd-loci-brent-three-zeros:end -->
