@@ -21562,3 +21562,10 @@ These are written proofs for independent review, without formal verification or 
 
 The sharp worst-case sample count for probability laws on at most $s$ unknown atoms in a compact metric space of dimension at most $d$ is $2s(d+1)-1$. A single family of spatially entire horizontal Navier–Stokes inputs realizes the bound by mean vertical readings and identifies arbitrary input laws from every sequence of positive times tending to zero. Four informal proofs also give an exact average bound for adaptive polynomial zero tests, a relativized separation between naming and canonization, and $\Pi^0_2$-complete graph thresholds at every rational $q>2$.
 <!-- universal-sampling:end -->
+
+
+<!-- graph-actions-beyond-primitivity:start -->
+### [Graph isomorphism beyond primitive actions](GraphActionsBeyondPrimitivity/README.md)
+
+Informal proofs for review. Vertex-transitive graphs of semiprime order admit unambiguous canonization, including prime squares. Recognition is in UP. The proofs also cover solvable actions, hidden block systems with nonsolvable kernels, sparse invariant relations and repeated components. Two colors on a prime-square rook graph already encode unrestricted GI. The bounds give quasipolynomial or polynomial ambiguity under specified conditions. Unrestricted FewP membership remains open here.
+<!-- graph-actions-beyond-primitivity:end -->
