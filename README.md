@@ -22021,3 +22021,10 @@ For graphs with trivial solvable radical and multiple vertex orbits, these infor
 
 Informal proof for independent review. The argument removes the bound on permuted linear summands in the affine case. It gives UP recognition and unique full group recovery for vertex-primitive graphs of prime-power order, with both comparison outcomes in UP on that domain. A deterministic completion theorem starts from any irreducible subgroup preserving an explicit Boolean table. Unrestricted graph isomorphism remains open.
 <!-- graph-affine-summands:end -->
+
+
+<!-- graph-imprimitive-radicals:start -->
+### [Imprimitive graphs with a transitive solvable radical](GraphImprimitiveRadicals/README.md)
+
+Informal proofs for review. Hidden chains of normal subgroups and transport through Frattini quotients give sufficient conditions for promise UP intersect coUP with unbounded central ranks. In degree $p^k$ the generator bound $d(O_p(G))^3=O(k)$ suffices when the radical is transitive. Further results cover mixed primes and coupled fibers. The separate primitive affine input retains its summand bound. Exact recognition gives ordinary UP languages for a specified fiber class. The unrestricted case remains open.
+<!-- graph-imprimitive-radicals:end -->
