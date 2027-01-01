@@ -22285,3 +22285,10 @@ Weighted graph automorphism sums change at orbit size four, even on bipartite gr
 
 [Proof](CyclicMatchRanks/README.md) giving an absolutely convergent series of rational polynomials in the reciprocal alphabet size, with coefficients from directed cycles and bipartite graph ranks. The error after the initial term and $J$ differences is at most $7\cdot 2^{-J}$ uniformly in the alphabet size. A collision-moment version applies to any common iid law on a countable alphabet. Informal proof pending external review.
 <!-- cyclic-match-ranks-20270101:end -->
+
+
+<!-- steklov-spectrum-20270101:start -->
+### Sharp first Steklov bounds on compact orientable surfaces with boundary
+
+[Proof](SteklovSpectrum/README.md) giving the supremum of the first positive Steklov eigenvalue times boundary length for every genus and positive boundary count as a rational series with error at most $2^{-n}$. It parametrizes all equality metrics, gives an isometry criterion and characterizes attainment by integer quantifiers over finite algebraic tests. Whether every topology admits an equality metric remains open. Informal proof pending external review.
+<!-- steklov-spectrum-20270101:end -->
