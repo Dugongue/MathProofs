@@ -21619,3 +21619,13 @@ These are written proofs for independent review, without formal verification or 
 
 Unordered pairs of mean vertical velocity and its derivative identify a random input, location, scalar drift and clock speed for one Navier–Stokes family, away from zero input. Any infinite bounded set of distinct positive times works with bounded drift and speeds in an unknown compact nowhere dense positive set. Five informal proofs also give $\Pi^0_2$-complete equality of projective rank at each fixed rational complementary Lovász number above two even with four-coordinate Hadamard bases, and a uniform exact counting criterion for randomized agreement on pairs.
 <!-- clockless:end -->
+
+
+<!-- intrinsic-comparison-subspaces:start -->
+### Intrinsic subspaces for tensors and exact graph comparison
+
+- [Tensor label flags](IntrinsicComparisonSubspaces/LabelFlags.md). A row-augmentation test computes the span of generic-rank kernels by symbolic rank queries. Bounded parameter count or bounded generic rank gives deterministic polynomial time for each selected family. Two contractions recover a flag when the refinement reaches one-dimensional steps.
+- [Graph comparison](IntrinsicComparisonSubspaces/GraphResiduals.md). A covering fractional isomorphism reduces exact pinned counting to a colored graph on at most twice the total number of minority pairs in the support blocks, with an explicit factorial multiplier.
+
+Both proofs are informal. Neither gives an unrestricted polynomial-time isomorphism algorithm.
+<!-- intrinsic-comparison-subspaces:end -->
