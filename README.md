@@ -21921,3 +21921,9 @@ These are informal mathematical proofs using no computational evidence.
 - [Two cliques](GraphLimitsFurther/Metric.md) proves the exact cone optimum for $K_4\sqcup K_3$ when all twelve cross distances lie in $[13/28,15/28]$. No internal symmetry is assumed.
 - [Five-site wires](GraphLimitsFurther/WireExcess.md) proves a diverging additive excess above the linear bound for nonnegative terms by triangle removal. Off-support cancellation remains outside this lower bound.
 <!-- graph-limits-further:end -->
+
+
+<!-- isolation-fibonacci-zagreb-and-extensions:start -->
+- [Graph isolation in products, cubes and Sierpiński graphs](RaysAndExtensions/Isolation.md), [Fibonacci residues and abelian complexity](RaysAndExtensions/Fibonacci.md), [Rota–Baxter operators on free class-two nilpotent groups](RaysAndExtensions/RotaBaxter.md) and [integral lifting in class three](RaysAndExtensions/Lifting.md). The class-two classification is unrestricted in rank. The lifting result includes every rank-two case in class three and an integral criterion for general rank in that class.
+- [Typical Zagreb counterexamples at degrees two through five](RaysAndExtensions/ZagrebCounts.md) and [a Zagreb inequality for centralizers](RaysAndExtensions/ZagrebCentralizers.md). Asymptotic counts distinguish parity and connectedness. The inequality holds for every equality super commuting graph of a finite group with at least two elements. All six notes give informal proofs.
+<!-- isolation-fibonacci-zagreb-and-extensions:end -->
