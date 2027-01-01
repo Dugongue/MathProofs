@@ -22014,3 +22014,10 @@ Informal proofs for review. Vertex-primitive graphs of prime-power order admit U
 
 For graphs with trivial solvable radical and multiple vertex orbits, these informal proofs give sufficient conditions for promise FewP and promise UP intersect coUP, and three ordinary UP predicates on a centralizer-test domain. Comparison with prescribed socle-orbit matches allows unbounded simple orders and arbitrary permutations of repeated factors. Separate results recover hidden orbits and impose coupled adjacency rectangles with polynomial local indices. The full radical-free promise contains a reduction from general graph isomorphism.
 <!-- graph-hidden-orbits:end -->
+
+
+<!-- graph-affine-summands:start -->
+### [Unambiguous comparison of vertex-primitive graphs of prime-power order](GraphAffineSummands/README.md)
+
+Informal proof for independent review. The argument removes the bound on permuted linear summands in the affine case. It gives UP recognition and unique full group recovery for vertex-primitive graphs of prime-power order, with both comparison outcomes in UP on that domain. A deterministic completion theorem starts from any irreducible subgroup preserving an explicit Boolean table. Unrestricted graph isomorphism remains open.
+<!-- graph-affine-summands:end -->
