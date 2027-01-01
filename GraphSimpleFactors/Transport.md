@@ -1,0 +1,58 @@
+# Matching the factors and lifting through all the orbits
+
+Assume that on each graph a subgroup $H=\prod U_i$ of its automorphism group is given by generators for the nonabelian simple direct factors. The products need not yet be known to be normal. We compute graph comparisons carrying one product to the other by conjugation. This includes the full GI problem on two inputs with recovered socles, since isomorphisms transport socles.
+
+## 1. The incidence structure
+
+Make a colored structure with two sorts of points, the factors and the $H$-orbits. On factors record abstract simple type. On orbits record size, vertex color histogram and internal edge count. Record cross-edge counts between distinct orbits. On a factor and orbit record activity from [Lemma 1](Activity.md), and the number of ordered adjacent pairs inside the orbit belonging to a common orbit of this factor alone. Use distinct pair types and record both directions. All entries are invariant under the comparisons sought.
+
+**Theorem 5.** If these structures meet the [refinement condition](Centralizers.md#1-the-refinement-condition), all such comparisons, including the empty case, can be computed in deterministic polynomial time. The test may use its own fixed constants. For a prescribed matching of all factors and all orbits, no refinement condition is needed. In either version point stabilizers in the products can be arbitrary, including diagonal or other subdirect couplings.
+
+Work first in a single incidence comparison coset with source group in $\mathcal C_D$ as in [Centralizers](Centralizers.md), or use a single prescribed matching after checking its data. The whole answer will be the union over the polynomial list of incidence branches. The incidence test alone need not determine which maps lift.
+
+## 2. Simple group data
+
+Use a common abstract model for each simple type appearing on either side, with isomorphisms on generators. Use the multiplication table of its outer automorphism group and one actual automorphism per outer class. We detail the standard algorithmic inputs to distinguish this from enumerating all inner automorphisms.
+
+* For simple permutation groups, identify isomorphic factors using the constructive natural actions of [Kantor, Luks and Mark, Theorem 6.2 and Section 6](https://darkwing.uoregon.edu/~kantor/PAPERS/klmFINAL.pdf#page=35). Here are details of the reduction. Compare orders first. At polynomial order one can enumerate the group, find a generating pair by [two-generation for finite nonabelian simple groups](https://pages.uoregon.edu/kantor/PAPERS/gkfinal.pdf), and try its images, propagating and checking the resulting map. One may use a fixed large cutoff such as $n^{100}$, with $n$ the larger input degree. Above it take a nontrivial orbit and pass to a primitive action by a maximal proper invariant equivalence. The map is faithful by simplicity and the order still exceeds the eighth power of this degree.
+* The quoted theorem gives alternating letters or a natural projective classical action in vector space coordinates with the relevant form. Identify alternating letters arbitrarily. In the classical case use the same field coordinates and put the forms in standard bases, allowing similarity of forms. The field and vector lists here have polynomial size since the natural set of lines does. One can identify fields by trying images of a generating element and use ordinary basis reduction for the forms. Use the usual classification of isomorphisms between simple group types. Bounded low-dimensional coincidences can be handled by enumeration, since in bounded dimension the order is polynomial in the field size. In even characteristic use the symplectic model also for odd orthogonal type, by quotienting by the polar radical. This gives the symplectic action since each symplectic map has a unique lift preserving the quadratic form, correcting the value of the form by a unique square root along the radical. Transfer generator images back along the faithful actions by stabilizer chains. Only one identification per factor is needed.
+* [Luks and Miyazaki, Proposition 3.18 through Corollary 3.19](https://ix.cs.uoregon.edu/~luks/polytimenormalizers.pdf#page=16) give the outer data, including representatives and the test for inner differences. Evaluate maps specified on generators by straight-line programs. The choice of representatives need not be multiplicative.
+
+These classification-based inputs are unnecessary for a fixed finite list of allowed simple types given by tables, where all the local data are of bounded size.
+
+## 3. Consistent outer classes
+
+Attach to every factor a copy of the set of elements of its model outer group. Over any incidence matching allow all left translations between corresponding copies in model coordinates. This describes one outer label per source factor. Generators lift by identity in these coordinates, together with independent translations. Use the same convention for a comparison representative. Composition of labels is exactly composition modulo inner automorphisms.
+
+At each orbit $B$, require a bijection to its matched orbit intertwining all active factors under the proposed factor matching and outer labels. Pick actual representatives $\alpha_i$ of the assigned isomorphisms and require
+$$
+          f_B(t x)=\alpha_i(t) f_B(x)
+          \qquad(t\in U_i,\ i\in A(B),\ x\in B).
+$$
+It suffices to test generators. Try each image of one vertex and propagate, since the active product acts transitively. A change by inner automorphisms only postcomposes the map by an element of the target product. Thus feasibility depends only on the labels and is closed under composition and inverse in the sense of local transport. In particular the solution in any branch on an invariant set of orbits is empty or a coset.
+
+Use the recursion of [Section 2](Centralizers.md#2-the-recursion-used-for-lifting) on orbit positions. At a fixed orbit, enumerate the current group's image on its active factors and their outer copies. This has polynomial order. Indeed an action in $\mathcal C_D$ on $k$ points has order at most $2^{e(k-1)}$ for $k\ge1$, enlarging $e$ if needed. Use the primitive bound $q^e\le 2^{e(q-1)}$ and induction, multiplying over orbits or using the kernel on $q$ blocks of size $b$ with exponent at most $e q(b-1)$ in addition to $e(q-1)$. With no points the image is trivial. Here $k\le\log |B|$, and the kernel on these factor names acts on their copies by translations of total order at most $\prod_{i\in A(B)}|\operatorname{Out}(U_i)|$. Both bounds come from Lemma 1. Only the action on the names needs the bounded composition factor property.
+
+Check each image in the current coset by the point propagation just described. Restore the projection kernel and generators for all successful images. This completes the orbit tests. One global choice of representatives now works simultaneously, since the orbits are disjoint and alternative inner choices do not change feasibility.
+
+## 4. Lifting to vertices and imposing the graph
+
+Lift the surviving representative and source generators using the simultaneous representatives and the propagation above. For the kernel of the map to incidence and outer data adjoin $H$ and, independently on each $B$, the centralizer of the induced $H$-action there. The latter has at most $|B|$ members by propagation. These groups generate the entire kernel. Indeed any element in it induces only inner automorphisms, which one cancels by a **single** element of $H$ with the specified factor components. What remains centralizes $H$ and fixes the orbits setwise. This argument does not split the outer extension.
+
+We have now imposed the action data, but the chosen lifts need not yet preserve edges. Use ordered pairs of orbits $(B,C)$ as positions, including repeated orbits. The action on positions remains in $\mathcal C_D$. At a fixed position take the orbits of $H$ on $B\times C$, called orbitals here. They can be found by generator traversal. Color them by adjacency, with vertex colors on diagonal entries, distinguishing diagonal from off-diagonal. These colors are well defined because $H$ consists of graph automorphisms. Every current map transports orbitals to orbitals.
+
+The image of the current source subgroup on these orbitals has polynomial order. On the union of active factors the name permutations and outer labels have polynomially many possibilities as in Section 3, using the two bounds together for $B,C$. For the kernel of those local data cancel the common inner action on the union by one product element. This cancellation need not belong to the current subgroup, but acts trivially on the orbitals. After cancellation the action on each of $B,C$ centralizes the transitive induced action there. There are at most $|B||C|$ possible pairs of restrictions. This proves the order bound.
+
+Enumerate the image with lifts, compare the orbital colors and restore the kernel inside the current subgroup. This handles a leaf of the recursion, including the case $B=C$. All previously imposed constraints are retained. Combine the initial incidence branches to obtain exactly the graph comparisons conjugating the products. This proves Theorem 5. In particular the projected answer on factors and orbits consists precisely of liftable permutations. $\square$
+
+## 5. Ambiguity and unique certificates
+
+**Theorem 6.** On inputs with radical-free full automorphism groups and the recovery hypothesis of [Theorem 4](Centralizers.md), add the incidence refinement condition of Theorem 5 on the recovered socles. With both inputs promised there is a unique successful word returning the full graph comparison coset, including emptiness. Thus GI on this promise lies in $\mathsf{UP}\cap\mathsf{coUP}$. The same implication works with any of the other unique socle recoveries in this package.
+
+For each graph recover its unique list and use Theorem 5 deterministically. All comparisons transport the lists since the socle is characteristic and conjugation respects its simple direct decomposition. On each answer side accept the joint word exactly when the computed outcome has that sign. Self-comparison yields the full automorphism group. Only the source needs the promise for positive UP with an arbitrary target, by guessing the least comparison modulo that group.
+
+**Theorem 7.** With just unique source socle recovery there is a polynomial verifier giving exactly the order of the actual joint action of $G$ on its simple factors and socle orbits as the number of positive words on an isomorphic pair. In particular polynomial order of that action suffices for promise FewP. No bound on the automorphism group of the incidence structure is required.
+
+Apply Theorem 5 to the source with both matchings fixed to the identity. It computes the joint kernel $K$. Guess a graph comparison $f$ to the arbitrary target and require it to be lexicographically least in $fK$. At position $i$ the possible images consistent with the prefix are the $f(j)$ for $j$ in the orbit of $i$ under the subgroup of $K$ fixing preceding vertices. Check the minimum at each position by stabilizer chains. This gives $[G:K]$ words and none on a negative pair.
+
+More generally, use any extra coloring of factors and orbits chosen deterministically from the ordered source. If the resulting incidence structure passes the refinement condition, compute the subgroup preserving this coloring by the same self-comparison. Minimization modulo that subgroup gives exactly the size of the coloring orbit under the actual induced action. A polynomial coloring orbit suffices even if the induced group has larger order.

@@ -21979,3 +21979,10 @@ Informal proofs for review. Bounded Sylow generation, separated prime-power step
 
 Informal proofs for review. Two ways to recover hidden radical orbits use restricted supports and primitive actions on proposed cells. Quotient comparison and lifting through coupled kernels give sufficient conditions for promise FewP and promise UP intersect coUP, allowing arbitrarily many unnamed cells. Separate total UP languages include explicit domain tests. Unrestricted GI remains open here.
 <!-- graph-radical-orbits:end -->
+
+
+<!-- graph-simple-factors:start -->
+### [Graph isomorphism with trivial solvable radical](GraphSimpleFactors/README.md)
+
+Informal proofs for review. A polynomial family of centralizer tests characterizes the nonabelian socle. A refinement condition makes the tests effective on the hidden graph group. Matching simple factors across orbits and lifting through product and diagonal actions give sufficient conditions for promise FewP and promise UP intersect coUP, with no bound on the number of factors. Separate recognition results give total UP languages. The full radical-free case remains open.
+<!-- graph-simple-factors:end -->
