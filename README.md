@@ -21471,3 +21471,10 @@ These are written mathematical arguments for restricted cases and sufficient tes
 
 These are written mathematical proofs of partial results. Binary Goldbach remains open.
 <!-- binary-goldbach-cubes-spheres-bias:end -->
+
+
+<!-- yang-mills-spectral-bounds:start -->
+### Yang–Mills spectral bounds at strong coupling (informal)
+
+[Proofs](YangMillsSpectralBounds/Proof.md). A linkwise perturbation bound gives volume-uniform control of the SU(2) Hamiltonian gap and first band at fixed spatial spacing, including the infinite spatial lattice limit. Further results cover static sources and Wilson loop overlaps. A separate [thermal criterion](YangMillsSpectralBounds/Thermal.md) is sufficient for a relativistic gap. Its hypotheses remain unproved for the four-dimensional Yang–Mills continuum limit.
+<!-- yang-mills-spectral-bounds:end -->
