@@ -21650,3 +21650,10 @@ These are written proofs for independent review, without formal verification or 
 
 Two-coordinate projective rank equals fractional chromatic number. With exactly three nonzero entries, one fixed four-by-four orthogonal matrix already gives $\Pi^0_2$-complete equality at each rational complementary Lovász number above two. On the same menu of vectors, three unlabelled derivatives at one unknown instant recover the second moment of every finite rational mixture for a common Navier–Stokes family. Five informal proofs include the two-channel obstruction, unrestricted directions of sensor motion and exact counting and polynomial-space criteria for agreement on unverified lists.
 <!-- three-coordinates-three-readings:end -->
+
+
+<!-- graph-certificate-transport:start -->
+### [Counting kernels modulo fixed integers and reducing isomorphism ambiguity](GraphCertificateTransport/README.md)
+
+Informal proofs for review. A classification of normal subgroup counting modulo prime powers at every fixed index, with residue-preserving constructions and sparse decoding. Both finite-field tensor comparisons admit promise FewP under complete reducibility of one projected stabilizer and an explicit dimension bound. A separate embedding preserves all graph isomorphisms in binary matroids of high vertical connectivity. Unrestricted FewP remains open here.
+<!-- graph-certificate-transport:end -->
