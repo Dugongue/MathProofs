@@ -22000,3 +22000,10 @@ Informal proofs for review. A transitive solvable radical and a quadratic bound 
 
 Informal proofs for review. For radical-free graph groups, bounded simple orders and a bounded number of socle orbits per input color suffice for promise UP intersect coUP. With bounded simple orders and unique recovery the exact positive count can be reduced to the order of the action on socle orbits. A separate spectral criterion handles unbounded simple orders and repeated orbits. The full centralizer characterization excludes false proposals in arbitrary ambient groups, giving total UP recognition of the tested domain. The general radical-free case remains open.
 <!-- graph-centralizer-tests:end -->
+
+
+<!-- graph-prime-power-actions:start -->
+### [Unambiguous graph isomorphism in prime-power degree](GraphPrimePowerActions/README.md)
+
+Informal proofs for review. Vertex-primitive graphs of prime-power order admit UP recognition and unique full-group recovery with a fixed bound on permuted linear summands in the affine case and no extra condition in the non-affine case. Both isomorphic and nonisomorphic pairs in this class have UP verifiers. This includes all vertex-primitive graphs on 2^ℓ vertices for prime ℓ. A modular decomposition extension allows arbitrary vertex counts. Unrestricted GI remains open.
+<!-- graph-prime-power-actions:end -->
