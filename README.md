@@ -21842,3 +21842,16 @@ Informal proofs for review. A permutation group with sufficiently small projecte
 
 These are informal proofs. Priority and peer review are unconfirmed.
 <!-- four-realization-theorems:end -->
+
+
+<!-- graph-limits-and-rigidity:start -->
+### Hadamard powers, metric rigidity, graph normalization and wire costs
+
+Six informal mathematical proofs. The proofs use no computational evidence.
+
+- [Large degrees](GraphLimitsAndRigidity/LargeDegrees.md) answers Fang's limit question with $\log(4\log 2)-1$, gives a scalar approximation with error $O(1/D)$ and proves equality of the ordinary and odd girth limits for sufficiently large fixed degrees. [Small degrees](GraphLimitsAndRigidity/SmallDegrees.md) proves equality through degree 40. The intervening range is unresolved here.
+- [Fractional attractors](GraphLimitsAndRigidity/Normalization.md) answers the measure-zero question negatively. One continuously differentiable activation gives an open exceptional basin on every graph with a noncomplete component.
+- [Two cliques](GraphLimitsAndRigidity/Cliques.md) proves uniqueness of the Ptolemaic maximizer and a strict unrestricted CAT(0) gap below $25/4$ for $K_4\sqcup K_3$.
+- [Johnson distances](GraphLimitsAndRigidity/Johnson.md) determines the $S_8$-invariant Ptolemaic constant of $J(8,4)$ as $8400/(16+6\sqrt2)$.
+- [Five-site wires](GraphLimitsAndRigidity/Wires.md) gives a price bound as a function of the number of terms. The nonnegative and support-preserving two-term prices have limiting slope $101.995$. The same upper bound holds for the signed limsup.
+<!-- graph-limits-and-rigidity:end -->
