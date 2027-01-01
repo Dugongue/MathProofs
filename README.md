@@ -22383,3 +22383,10 @@ Informal proofs give a computable bijection preserving equivalence over every ex
 
 [Proof](SharpTransportSupport/README.md) that the six-point example needs and admits order $\log(1/\varepsilon)$ sites for distortion $1+\varepsilon$ in the planar 1-Wasserstein metric. The lower bound holds for power-type uniform convexity. The upper bound applies to all finite subsets of the three-dimensional maximum norm space over any normed target of dimension at least two. Informal proof pending external review.
 <!-- sharp-transport-support-20270101:end -->
+
+
+<!-- tensor-determinants-on-cubes:start -->
+### [Tensor determinants on cubes and under changes of basis](TensorDeterminantsOnCubes/README.md)
+
+Informal proofs preserve all three determinant coordinates on one cube over any field. In fixed characteristic the general finite-field reduction question is equivalent to removing one product condition on prime-sided cubes. Endomorphism flags and certain alternating and symmetric forms admit ordinary tensor comparison reductions.
+<!-- tensor-determinants-on-cubes:end -->
