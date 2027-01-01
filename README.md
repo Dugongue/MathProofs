@@ -22154,3 +22154,10 @@ Informal proofs for review. For a fixed spectral band centered at zero, simple a
 
 Informal proofs for independent review. These notes prove odd-uniform CAT incomparability with exact catalyst return, rigidity under catalytic degeneration, and GL cancellation for common hypergraph factors. They characterize universal SL cancellation over finite fields, encode GI in simple four-group designs with identical ranks, and reduce ordered concise equal-dimensional three-tensor equivalence to seven interchangeable sites with fixed cut ranks (one GL comparison or two SL comparisons).
 <!-- ghz-tensor-rigidity:end -->
+
+
+<!-- sparse-factor-tests:start -->
+### [Determinant tests and sparse factorization](SparseFactorTests/README.md)
+
+[Faithful coordinate restrictions](SparseFactorTests/Compression.md) and [line recombination](SparseFactorTests/Squares.md) give deterministic circuit-output factorization fixed-parameter tractable in total degree over the rationals and each fixed prime field. Extensions cover bounded Hamming covers and [bounded overlap across a tree](SparseFactorTests/Determinants.md). A [sharp support threshold](SparseFactorTests/Threshold.md) forces a single absolute prime up to monomial and Frobenius powers. Informal proofs. The conjecture for individual degree alone remains open.
+<!-- sparse-factor-tests:end -->
