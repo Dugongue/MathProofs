@@ -22180,3 +22180,10 @@ These are informal proofs of special cases. The four general conjectures remain 
 - [Rational quadratic cycles](FaceBoundsMatchingsCyclesAndLefschetz/Cycles.md). Two congruence criteria imply period at most three for $x^2+c$, allowing arbitrarily many primes in the denominator.
 - [Strong Lefschetz](FaceBoundsMatchingsCyclesAndLefschetz/Lefschetz.md). A uniform degree bound for forms of bounded Waring rank gives a theorem for reduced projective complete intersections cut by one more equation. When $a=\sum_i(d_i-1)\le4$, every final equation of degree at least $a$ avoiding the points suffices.
 <!-- four-restricted-theorems-20270101:end -->
+
+
+<!-- tensor-small-commutants:start -->
+### [Special-linear tensor isomorphism with a bounded mode or commutant](TensorIsomorphismBySmallCommutants/README.md)
+
+Informal proofs for independent review. Over represented finite fields of variable size, prescribed-determinant comparison admits deterministic polynomial-time decision for each fixed bound on one flattening rank, and for certain unbounded-rank families detected by pair algebras. In characteristic zero a bounded mode and split semisimple quotient of the slice endomorphism algebra give a single ordinary TI comparison in the field-operation model. Unrestricted TI versus special-linear TI remains open.
+<!-- tensor-small-commutants:end -->
