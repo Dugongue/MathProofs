@@ -22369,3 +22369,10 @@ Informal proofs give a computable bijection preserving equivalence over every ex
 
 [Proof](CircleTransportSix/README.md) exhibiting six points with infimal distortion one in the 1-Wasserstein space of the Euclidean circle, but no exact isometry at any scale into the 1-Wasserstein space of a separable strictly convex Banach space. Includes a lower bound for finite supports and a contractively complemented isometric copy of the three-dimensional maximum norm space in the completed Lipschitz-free space of the circle. The uniform finite distortion question for the plane remains open. Informal proof pending external review.
 <!-- circle-transport-six-20270101:end -->
+
+
+<!-- positive-matrix-intersection-20270101:start -->
+### Undecidable intersection for positive two-by-two matrices
+
+[Proof](PositiveMatrixIntersection/README.md) that intersection of two finitely generated semigroups of strictly positive integral $2\times 2$ matrices of positive determinant is undecidable even with just one varying generator and a fixed free second semigroup. The argument also covers proportional intersection and existence of a product with equal column sums or equal row sums. Single-alphabet freeness remains open. Informal proof pending external review.
+<!-- positive-matrix-intersection-20270101:end -->
