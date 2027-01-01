@@ -22243,3 +22243,10 @@ If the fixed-field Tate assertion holds on every power at one prime, a single Ga
 
 [Proof](PlanarSteinhaus/README.md) that no Lebesgue measurable subset of the plane meets every translated and rotated square lattice of unit spacing in exactly one point. The argument also rules out tiling almost everywhere for each rotation. It combines the Kolountzakis–Wolff moment theorem with estimates for the rotation average of the lattice. Informal proof pending external review.
 <!-- planar-steinhaus-20270101:end -->
+
+
+<!-- spectral-bands-tensor-frames:start -->
+### [Spectral bands, affine fibers and finite-field tensor comparison](SpectralBandsAndTensorFrames/README.md)
+
+Informal proofs for review. Fixed exterior eigenvalue multiplicity suffices for polynomial-time graph comparison with arbitrary algebraic degrees. A separate algorithm treats strongly regular graphs with sparse changes in affine fibers and a specified cubic phase. The tensor results include exact counts for full-spark cubes with repeated frame weights and a connected-order formula for the bounded operator criterion. The latter algorithmic application uses earlier chart and counting results.
+<!-- spectral-bands-tensor-frames:end -->

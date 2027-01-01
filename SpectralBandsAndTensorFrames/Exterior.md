@@ -1,0 +1,63 @@
+# Bounded multiplicities outside a spectral band
+
+**Theorem 1.** Fix a nonnegative rational $R$ and a positive integer $d$. For simple graphs whose adjacency eigenvalues outside $[-R,R]$ have multiplicity at most $d$, there is a deterministic polynomial-time algorithm for complete isomorphism comparison. It returns emptiness or one map and generators of the source automorphism group. The domain is recognizable in polynomial time. There is **no restriction on algebraic degrees**, and there are no multiplicity restrictions inside the band.
+
+The proof extends the classical case in [Spectral bands](../RigidGraphStructure/Examples.md) by replacing bounded coordinate orders by polynomial orders and bounding just the nonabelian composition factors. It uses no recent graph isomorphism preprints. Constants in the polynomial may depend on both parameters.
+
+We first detail the group argument to make clear why unbounded primes and repeated group restrictions are allowed. All groups are given by permutation generators. We use ordinary polynomial-time permutation group operations, including generator reduction, membership, stabilizer chains and lifting through explicit actions with the kernel retained.
+
+## 1. Two different group bounds
+
+Use the Luks string algorithm in the form recorded by [Luks and Miyazaki, Theorem 3.7 and Corollary 3.10](https://ix.cs.uoregon.edu/~luks/polytimenormalizers.pdf#page=10). For any fixed bound on the orders of the **nonabelian** composition factors, transporting a subset in the given group is polynomial time. Bounded factor order implies the required bounded permutation degree by the regular representation. To match strings, impose the color classes one at a time, retaining a coset, or use tagged pairs. When an action has a kernel, apply the algorithm to the image and lift through the action. The version allowing unbounded cyclic factors matters here.
+
+Suppose $K\le\prod_i G_i$ acts on the disjoint union of polynomially many explicit coordinate sets. Suppose each $G_i$ has polynomial order and contains an abelian normal subgroup of bounded index. For every subgroup of $K$ the intersections with successive coordinate kernels, fixing all earlier coordinates, give a series normal in that subgroup. Each step embeds in one $G_i$, so has polynomial order and an abelian normal subgroup of bounded index. Each nonabelian composition factor therefore has bounded order. Passing to images preserves this bound. The abelian normal subgroups need never be found.
+
+Here is the other use of the series. Allow points $(i,H_i x)$ in tagged right coset spaces of $K$, with $H_i\le K$ given by generators. We may match unordered lists of these points with multiplicities under a **single** right translation in $K$. To see this, let $K=N_0\ge\cdots\ge N_l=1$ be the series above. Project to $(i,H_iN_j x)$ and add multiplicities. At level zero compare the totals by tag. Given a full matching coset at one level, pull the target back by a representative. The current group acts on the common occupied parents. Over each such parent list all children
+$$
+ (i,H_iN_{j+1}a x),\qquad a\in N_j/N_{j+1}
+$$
+using representatives and removing duplicate cosets by membership tests. These form an explicit action, by normality. Match the weights as a string, including zeros. Lift back and restore the representative. At every stage the number of parents is bounded by the input list size, and each step index is polynomial. This proves the assertion, including recovery of the whole matching coset. See also [Cosets, Theorem 1](../RigidGraphStructure/Cosets.md).
+
+The same argument matches lists of abstract objects whenever every specified pair can be compared under $K$ with its full transporter. Include all pairs within and between lists. Group the objects into action orbits, choose one reference per orbit, and use its stabilizer and one transporter to each object for the coset encoding. No entire orbit need be enumerated.
+
+## 2. The geometric coordinates
+
+Compare characteristic polynomials and order the distinct eigenvalues. For each $|\lambda|>R$ take the points $P_\lambda e_x$ indexed by vertices, with $P_\lambda$ the orthogonal spectral projector. Keep distinct points only in the coordinate set, retaining a vertex's entire list of point names as its code. The Gram matrix is $P_\lambda$. With $f$ the square-free part of the characteristic polynomial and $g=f/(z-\lambda)$, the formula $P_\lambda=g(A)/g(\lambda)$ follows by spectral evaluation. Rational polynomial operations, real-root isolation and sign tests at one algebraic number at a time give exact joint distance comparisons. Polynomial degree and coefficient length bounds follow by synthetic division and the polynomial bit size of the first $n$ powers of the integral adjacency matrix. See [Geometry, Section 4](../RigidGraphComparison/Geometry.md). Multiplicities and the band test use the same root data.
+
+For each coordinate find all isometries by choosing an affine basis and trying its images. Affine independence is tested by Gram matrices of differences. Distances to an affine basis determine a point of the span. Check the resulting bijections on all distances, rejecting dimension or cardinality mismatches. There are at most $n^{d+1}$ trials and at most that many self-isometries. A self-isometry fixes the centroid and acts faithfully on the centered span of dimension at most $d$. By [Jordan's theorem for finite complex linear groups](https://www.degruyterbrill.com/journal/key/jgth/10/4/html) this group has an abelian normal subgroup of index bounded solely by $d$. Thus both group bounds in Section 1 hold even if some coordinates involve rotations of large prime order. Singletons and the empty list of coordinates cause no difficulty.
+
+Start with the product of all coordinate comparisons. Every graph isomorphism acts by such comparisons since its permutation matrix intertwines the projectors. Match the unordered lists of vertex codes with multiplicity by Section 1. Comparing one specified pair of codes requires only matching its entries in their named coordinates. Now refine by recording the old name and the vector of neighbor counts to old names. Comparing two specified records is string transport under the current group on the names. Thus the list operation applies again, giving the induced action on the new names by permuting the records. Keep the entire group on the original coordinates. It only shrinks. Iterate until the partition is equitable, after at most $n$ proper refinements.
+
+## 3. Complementation and lifting
+
+If two vertices have the same initial code then $w=e_x-e_z$ lies in the omitted spectral space. Hence
+$$
+ |N(x)\mathbin{\triangle}N(z)|=\|Aw\|^2\le 2R^2.
+$$
+For a final cell $C$ and $x\in C$, write $p_D$ for the edge density on $C\times D$, with zeros on the diagonal. Equitability in both directions gives
+$$
+ \frac{1}{|C|}\sum_{z\in C}|N(x)\mathbin{\triangle}N(z)|
+ =2\sum_D |D|p_D(1-p_D).
+$$
+Indeed each column in $D$ contains a fraction $p_D$ of ones on $C$, and row $x$ contains a fraction $p_D$ on $D$. Match the density table by string transport and flip blocks with density above one half. The residual relation has degree at most $\lceil 2R^2\rceil$, counting a loop once, since $\min(p,1-p)\le2p(1-p)$. Its vertex labels are still allowed to move.
+
+For clarity, compare two specified connected components under the common name group. Fix a root and try its possible images. Match root names and loops, then grow breadth-first layers. At each step match the number of next-layer neighbors at each current frontier vertex. Introduce occurrences of these neighbors independently at each vertex, permitting every permutation in the matched slots. Impose the equivalence of occurrences representing the same new vertex as a binary string and pass to the classes. Match all edges and vertex names on the enlarged prefix by strings. The kernel over the initial parameters has bounded composition factors by induction, since only symmetric groups of bounded degree, subgroups and images are added. The quotient has bounded nonabelian factors by Section 1. The same string algorithm therefore applies through arbitrarily many layers. Every actual comparison lifts. The final tests ensure the converse. Unite the successful root trials using their stabilizers and differences of representatives.
+
+Project these specified-pair comparisons to the common name group. Section 1 matches the entire list of component types modulo fixed-name isomorphism under that one group. For each matching name permutation, lift by pairing equal types and lifting the maps for the specified pairs. Lift a representative and the generators. With names fixed, use internal automorphisms and exchanges of identical copies via fixed-name isomorphisms for the kernel. This gives the full group even if arbitrary permutations of repeated components occur. Project to the vertices and undo the block flips. The original adjacency is recovered, and every graph comparison was retained. The empty graph is immediate. This proves Theorem 1.
+
+## 4. Rectangular and mixed versions
+
+For a polynomial-time invariant coloring with common names, consider each ordered pair $C,D$ of colors. It suffices that all singular values greater than $R$ of $M=A[C,D]$ have multiplicity at most $d$. Indeed use separately named left projectors of $MM^{\mathsf T}$ above $R^2$. For equal codes inside $C$, the squared norm of $(e_x-e_z)^{\mathsf T}M$ is at most $2R^2$. This bounds disagreement separately on each refined column cell contained in $D$. The same average identity gives bounded exceptional degree **per name**. In the layer construction use slots indexed by a frontier vertex and a destination name, so the added symmetric groups still have bounded degree. A vertex can have unbounded total degree.
+
+One may also use the Hamming alternative from [Joint](../RigidGraphStructure/Joint.md) on selected ordered pairs with fixed parameters. Their bounded part counts add only bounded symmetric groups. On the other pairs the algebraic-degree restriction is again unnecessary.
+
+**Prior work.** Compare [Babai, Grigoryev and Mount](https://logic.pdmi.ras.ru/~grigorev/pub/eigen.pdf) for bounded spectral multiplicity. The list and neighborhood-cover parts have significant overlap with [Graph isomorphism parameterized by rank-width, treewidth and leafage, Sections 3 and 16](https://hexagonmath.org/pdf/2612.07401v1#page=46). In particular, that manuscript already treats unknown Hamming covers on fixed color pairs. The assertion here of interest is the spectral condition and its combination with movable coordinates. No priority claim is made.
+
+
+## 5. A separate growing-parameter observation
+
+With the preprint assumptions of the growing version of [Joint](../RigidGraphStructure/Joint.md) and the sharp list bound in [Theorem 3.1 of the rank-width manuscript](https://hexagonmath.org/pdf/2612.07401v1#page=6), its parameter $k$ can grow to $2^{O(\sqrt{\log(n+2)})}$. Use the same bounds there on $d,S,r$. This is a combination of the list algorithm with geometric coordinates. The pure Hamming-cover case is already treated in Section 16 of that manuscript.
+
+Indeed let $U\le D\times B$ be any current name group. Here $D$ is the product of the symmetric groups on the new component names, each coordinate of degree at most $k$, and $B$ the product of the individual cloud groups. Let $N$ be the kernel of projection to $D$. For tagged cosets $H_i x$ in $U$, first match the projected list of $H_i N x$ modulo $N$. This is a tagged coset problem under the image in $D$, exactly the product setting of the cited Theorem 3.1, with inversion to switch action convention if needed. Equal entries are combined and weights can be attached as tags after projection. Use the sharp $2^{O(\log^2(k+2))}$ times polynomial bound there, including its ordinary string input. Lift through the projection, keeping $N$.
+
+Now descend from $N$ to the identity by intersecting with the successive coordinate kernels and the Fitting refinements in [Cosets, Corollary 3](../RigidGraphStructure/Cosets.md) on the $B$ coordinates alone. All terms are normal in $U$ as they come from normal coordinate subgroups. Their indices or conjugation images on the elementary abelian steps have the needed polynomial bounds from the geometric coordinates alone. The explicit string and subset-family calls still have the fixed transport series because the extra product $D$ has composition factors embeddable in $S_{\max(5,k)}$. This recovers the full list transporter. The per-slot bound $\max(2S^2,12rk)$ stays in the same growth regime. Thus no enumeration of $k!$ elements is needed in this version.
