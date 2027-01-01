@@ -22362,3 +22362,10 @@ An informal proof packs graph comparisons into the square class of one connected
 
 Informal proofs give a computable bijection preserving equivalence over every extension field, a strict hierarchy of fixed formats on an ordered algebraic field, and an alternating form that encodes ordinary TI in comparison with its own scalar multiple. Polynomial-time results over growing finite fields cover specific tensor families.
 <!-- ordinary-special-linear-comparison:end -->
+
+
+<!-- circle-transport-six-20270101:start -->
+### Six points and transport on the circle
+
+[Proof](CircleTransportSix/README.md) exhibiting six points with infimal distortion one in the 1-Wasserstein space of the Euclidean circle, but no exact isometry at any scale into the 1-Wasserstein space of a separable strictly convex Banach space. Includes a lower bound for finite supports and a contractively complemented isometric copy of the three-dimensional maximum norm space in the completed Lipschitz-free space of the circle. The uniform finite distortion question for the plane remains open. Informal proof pending external review.
+<!-- circle-transport-six-20270101:end -->
