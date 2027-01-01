@@ -22077,3 +22077,10 @@ Six mathematical arguments connect Newtonian escape to tests beyond all finite T
 
 Informal proofs for independent review. The hidden partition theorem gives promise UP and coUP when the block action and the actions of the block kernel inside each block are primitive. A separate theorem treats nilpotent full groups with boundedly many ordered-pair orbits per invariant color. Other results include comparison via rigid graphs, listing maximal systems of transitive groups and transport for solvable actions with variable tuple-orbit correspondences. Unrestricted GI remains open.
 <!-- graph-primitive-lifting:end -->
+
+
+<!-- transfinite-observations:start -->
+### [Transfinite observations of Newtonian escape](TransfiniteObservations/README.md)
+
+One lower growth exponent supports exact probability spectra along computable well-orders. The proofs give a sequence of halting probabilities random for countable product measure, a smooth realization by level sets and a sharp change in approximation rank under local noise. The Newtonian input is OpenAI’s volume estimate for prescribed powers.
+<!-- transfinite-observations:end -->
