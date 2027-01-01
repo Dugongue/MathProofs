@@ -22126,3 +22126,10 @@ At every ordinal stage, a five-body probability lies strictly between successive
 
 Informal proofs for independent review. Deterministic transport in permutation quotients with a fixed number of normal layers under explicit composition and chief factor conditions. Applications include graph comparison with movable individualizations and repeated small splits, unambiguous group recovery with a normal nilpotent Hall subgroup, and sufficient reductions to rigid comparison. The notes identify preprint inputs and the exact graph hypotheses. Unrestricted GI remains open.
 <!-- graph-orbit-descent:end -->
+
+
+<!-- rigid-graph-comparison:start -->
+### [Rigid graph nonisomorphism, normalizers and geometric comparison](RigidGraphComparison/README.md)
+
+Informal proofs for independent review. The notes give unambiguous comparison under refinement or approximate matching hypotheses, a spectral criterion using only negative adjacency eigenvalues, and transport through fixed normal series of nilpotent and restricted-composition layers. They specify the preprint inputs. Unrestricted rigid nonisomorphism in promise UP remains open.
+<!-- rigid-graph-comparison:end -->
