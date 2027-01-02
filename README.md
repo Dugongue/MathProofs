@@ -22702,3 +22702,17 @@ These are mathematical realizations without a general polynomial size claim. The
 
 GI and ordinary and special-linear dense finite-field TI admit MNP verifiers with prime exponents, as well as factorial and other prescribed counts. The tensor counting application uses the earlier stabilizer-order and prime-record proofs. Further results give a polynomial finite-layer reduction for an infinite field tower, one entropy test for adaptive transcripts, and a graph encoding preserving every site witness at identical integral cut data. Written proofs for independent review.
 <!-- isomorphism-restricted-counts:end -->
+
+
+<!-- curvature-complexity-sections:start -->
+### Complexity of geometric comparisons
+
+[Four densities and finite point sets](CurvatureComplexity/Completion.md) defines classes by homeomorphism of weighted scalar curvature loci specified by projective point lists. Under polynomial-time many-one reductions, degree one is in P and degree two is complete for ordinary finite-field tensor isomorphism (TI). With the basis included, support at most two gives graph isomorphism (GI) completeness and support at most four suffices for TI completeness.
+
+- [Scalar curvature tests](CurvatureComplexity/Sections.md) give GI-complete defect comparisons with a constant gap and a sharp bound on how many densities a test must mix.
+- [Projective equivalence](CurvatureComplexity/Rays.md) gives GI-completeness for rational polytopes in either vertex or facet presentation.
+- [Triangulated six-manifolds](CurvatureComplexity/Cohomology.md) give two-way polynomial comparisons with integral and finite-field TI under specified manifold promises.
+- [Euler characteristics of admissible loci](CurvatureComplexity/Euler.md) characterize SPP and realize two counting functions as adjacent Betti numbers. The finite-field TI application assumes the cited signed counting theorem.
+
+These results classify finite presentations. They leave open a polynomial-time algorithm for unrestricted GI or TI and a general reduction of TI to GI.
+<!-- curvature-complexity-sections:end -->
