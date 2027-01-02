@@ -22662,3 +22662,16 @@ Four written proofs building on Stephen McCormick’s work.
 * [Angular data](MassAndCurvature/Angular.md) prescribes the mass aspect tensor and volume-renormalised mass together under dimension-dependent positivity conditions.
 * [Weighted mixtures](MassAndCurvature/Mixtures.md) classifies all admissible loci at fixed mass and horizon area. At equality a second enclosure of the same area changes the classification.
 <!-- mass-and-curvature-penrose-and-mixtures:end -->
+
+
+<!-- comparison-and-gluing-mass:start -->
+### Scalar curvature, gluing and sharp mass bounds
+
+These mathematical arguments use the comparison theorem stated in [Stephen McCormick's Hexagon preprint](https://hexagonmath.org/pdf/2701.01610v1). Conclusions using that theorem are conditional on it.
+
+- [Point identifications and simultaneous degrees](ComparisonAndGluing/Wedges.md) give the exact Yamabe invariant for mixed hyperbolic connected sums.
+- [Gluing along totally geodesic submanifolds](ComparisonAndGluing/Circles.md) gives additivity of the normalized volume cost under tube, bundle and holonomy hypotheses in codimension at least three.
+- [Hyperbolic volume mass](ComparisonAndGluing/Mass.md) gives a topological term, scalar and boundary remainders, drift corrections and simultaneous ranges with prescribed end tensors.
+- [Hypersurface mass and splitting](ComparisonAndGluing/Splitting.md) gives product rigidity for the hyperbolic slice in dimensions 3 through 10 using generic regularity, and in every dimension from 3 for circle-invariant metrics.
+- [Conformal drift](ComparisonAndGluing/Drift.md) gives a charged horizon inequality, a dual variational formula and a strict volume contraction criterion.
+<!-- comparison-and-gluing-mass:end -->
