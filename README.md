@@ -22448,3 +22448,10 @@ These four informal proofs await independent review.
 
 Informal proofs for review. A classification of Boolean tests on attainable determinant signs, semilinear norm comparison over extension towers, removal of determinants along transported decompositions, and reductions for general determinant rows. Among fifty earlier definitions, 43 have the one-sign representative under bounded conjunctions. Unrestricted polynomial equivalence with ordinary TI remains open.
 <!-- tensor-orientation-interval-revisited:end -->
+
+
+<!-- ternary-tensor-orientation-tests:start -->
+### [One determinant over the ternary field](TernaryTensorOrientationTests/README.md)
+
+Informal proofs of single-instance reductions using transported labels, one-sided flags and two incident adjoint algebras. A criterion for invertible odd symmetric substitutions gives an additional Pfaffian test even for everywhere singular alternating pencils. The unrestricted reduction remains open.
+<!-- ternary-tensor-orientation-tests:end -->
