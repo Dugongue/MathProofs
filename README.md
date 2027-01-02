@@ -22475,3 +22475,15 @@ These are informal mathematical arguments. The individual notes identify the pre
 
 Informal proofs of an exact determinant coset on structured odd cubes, graph-isomorphism equivalence on an unmarked family including prime sides over the ternary field, and a separate filtered Pfaffian test using lists of quotient images. The unrestricted special-linear reduction remains open.
 <!-- tensor-determinants-from-trace-iterations:end -->
+
+
+<!-- exact-spectra-and-tensor-products:start -->
+### Exact spectra and tensor products
+
+- [Eight independent graph degrees](ExactSpectraAndTensorProducts/EightGraphDegrees.md). One graph and its complement realize eight independently prescribed computably enumerable Turing degrees through four ranks and packings. All eight values can be algebraically independent Liouville numbers.
+- [One extra term](ExactSpectraAndTensorProducts/OneExtraTerm.md). A modified single-entry universal tensor pencil has rank exactly one above the flattening bound on every failed mixed product, preserving the independent full-subrank test and the mixed scalar law.
+- [Spherical degrees](ExactSpectraAndTensorProducts/SphericalDegrees.md). For computably exhausted one-ended simply connected open five-manifolds with third homology equal to the integers localized at two primes, exactly the hyperarithmetic degrees occur on a single marked sphere, even for queries at prime degrees.
+- [Smooth images of finite sums](ExactSpectraAndTensorProducts/SmoothSums.md). Two geometric tests characterize universal embeddings of all finite real linear sums under a prescribed concave derivative modulus. There are sharp topological and smoothness thresholds.
+
+Informal proofs with references and scope in the individual notes.
+<!-- exact-spectra-and-tensor-products:end -->
