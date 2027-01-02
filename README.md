@@ -22553,3 +22553,18 @@ Informal proofs for ordinary and special-linear three-tensors over varying finit
 
 Informal mathematical proofs. The selected-sum bound leaves the general physical visibility minimum open.
 <!-- measurement-extrema-and-rank-profiles:end -->
+
+
+<!-- boundary-profiles-and-queries:start -->
+### Boundary profiles, local geometry and quantum queries
+
+* [A graph reading a computation](BoundaryProfilesAndQueries/Clock.md) — exact rank deficits with a supplied integer optimum. Eventual periodicity is Σ₂⁰-complete even for connected cubic graphs of arbitrary prescribed girth.
+* [One missing edge](BoundaryProfilesAndQueries/Edge.md) — the finite-order signal in the rank of a single compression with bounded numerator.
+* [Distributions of dimension costs](BoundaryProfilesAndQueries/Distribution.md) — prescribed limit-computable mixing weights and Π₃⁰-completeness of convergence for logarithmic means, also in networks of extremal triples.
+* [Three packing scores](BoundaryProfilesAndQueries/Limits.md) — prescribed left-c.e. triples up to integer translation and exact gap spectra using the indexed tests of CommonKnowledge and the Boundary Domains compilation results.
+* [Local Euclidean dimensions](BoundaryProfilesAndQueries/Frames.md) — bounded-aspect bounds at degree three, exact realization near the equilateral metric and variable-degree frame estimates.
+* [Coherent threshold queries](BoundaryProfilesAndQueries/Chains.md) — a square-root transition with matching leading terms in two regimes.
+* [Pooled quantum queries](BoundaryProfilesAndQueries/ChainsRates.md) — an exact success exponent for any fixed number of batches with a prescribed error fraction.
+
+Informal mathematical proofs building on NuShen's Alternation Rank, Boundary Domains I–III and One Missing Dimension.
+<!-- boundary-profiles-and-queries:end -->
