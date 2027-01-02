@@ -22640,3 +22640,14 @@ Four written proofs building on Stephen McCormick’s work.
 * [Charged exteriors](GeometricInequalities/Charge.md) gives sharp mass ranges for convex source costs under explicit flow hypotheses, counterexamples to the unrestricted quadratic bound, and a reduction of the general subcritical inequality to compact sources.
 * [Weighted mixtures](GeometricInequalities/Weighted.md) realizes every closed subset of a parameter simplex up to the sharp dimension threshold, even with common mass and horizon data.
 <!-- geometric-inequalities-volume-and-penrose:end -->
+
+
+<!-- extremal-values-and-transfers:start -->
+### Quantitative reductions for extremal values
+
+* [Random-order matching](ExtremalValuesAndTransfers/Arrivals.md) gives an absolutely convergent series and a finite horizon with error at most $49m/(16H)$ for $m$ offline vertices and $H$ arrivals, both at least two. The universal limit has no error bound here.
+* [Absolute Lipschitz extension](ExtremalValuesAndTransfers/Extension.md) gives a single finite grid with relative loss $1+O(1/\log n)$, integer colouring sums and two-sided approximations at fixed cardinality. The elementary growth rate remains open.
+* [Metric Steiner tree](ExtremalValuesAndTransfers/Steiner.md) reduces the bidirected cut gap at bounded terminal count to one finite metric at each precision. [Cubic expanders](ExtremalValuesAndTransfers/Expanders.md) of growing girth realize the full unrestricted gap in the limit, with arbitrarily separated terminals. Its numerical value is left open.
+* [Sign determinants](ExtremalValuesAndTransfers/Determinants.md) and [graph orbits](ExtremalValuesAndTransfers/Orbits.md) recover extremizers via binary valuations with very large integers. [Degree and diameter](ExtremalValuesAndTransfers/Diameter.md) gives separate size bounds by compressing graphs near the Moore bound.
+* [Steklov eigenvalues](ExtremalValuesAndTransfers/Steklov.md) gives finiteness of stationary values above $2\pi+\varepsilon$ on compact conformal boxes and a semianalytic description. General attainment is left open.
+<!-- extremal-values-and-transfers:end -->
