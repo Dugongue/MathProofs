@@ -22397,3 +22397,16 @@ Informal proofs preserve all three determinant coordinates on one cube over any 
 
 Informal proofs impose tensor determinant constraints by one ordinary comparison for moving slice families and filtered actions, including unmarked examples at every sufficiently large prime side. Other results cover alternating restrictions, hidden symmetric tensors in characteristic two and parallel recovery on specified permutation actions.
 <!-- prime-cube-determinant-tests:end -->
+
+
+<!-- orbits-and-incidence:start -->
+### Semidefinite lifts, complementary graphs, smooth cubics and grid tilings
+
+The following are informal proofs, pending independent verification.
+
+* [Quadratic moments of compact orbits](OrbitsAndIncidence/Moments.md). For every connected compact linear group orbit of real dimension at least three, a moment body of order at least two admits a finite semidefinite lift exactly at order two on an ellipsoid surface. A local curvature argument also treats compact analytic semialgebraic submanifolds in codimension at least two.
+* [Mixed conjugations](OrbitsAndIncidence/Channels.md). For unitary representations of connected compact Lie groups with scalar connected center, the only finite minimum lift orders are 1, 4, 5 and 8. The classification includes reducible representations and simultaneous tensor powers.
+* [Complementary graph rates](OrbitsAndIncidence/Graph.md). The ratios of finite quantum to synchronous commuting colouring rates of a graph and its complement realize every pair of right-c.e. reals at least one. All mixed strong products have prescribed integer capacities. This uses the earlier informal arithmetic rank theorem.
+* [Prescribed incidence on a smooth cubic](OrbitsAndIncidence/Schemes.md). Over any infinite field a single smooth cubic realizes arbitrary projective schemes and pairwise closed relations on its largest linear spaces. A sharp range up to a bounded additive term controls smaller spaces and flags.
+* [Square grids at varying angles](OrbitsAndIncidence/Analysis.md). A finite positive area tile admits only a meager set of grid orientations, even with varying spacing and occupied sites. The proof also corrects the moment argument in the [planar Steinhaus proof](PlanarSteinhaus/README.md) by deriving finite moments below order two from avoidance.
+<!-- orbits-and-incidence:end -->

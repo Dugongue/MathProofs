@@ -6,7 +6,7 @@ This gives a negative answer to [ProofAtlas problem 498, January 1, 2027](https:
 
 The lattice here has full rank. For comparison, [Kolountzakis and Pfander](https://arxiv.org/abs/2608.24128) treat $\mathbb Z^k\times\{0\}^{d-k}$ with $k<d$, and [Kolountzakis and Papadimitrakis](https://arxiv.org/abs/math/0009207) treat the full lattice in dimensions above two.
 
-The proof uses two facts about a hypothetical tile. It has infinite first moment by the theorem of Kolountzakis and Wolff cited below. Distant parts of the tile must avoid the tile itself after convolution with the rotation average of the nonzero lattice points. We show that such avoidance is incompatible with the required mass at infinity. Section 1 controls the cost of smoothing one factor in a correlation. Sections 2 and 3 bound the resulting kernel, including nearly tangent pairs of circles. Section 4 combines the estimates. The appendix supplies proofs of the classical bounds used in (2), (4), (7) and (8).
+**Correction to the moment step.** The earlier version invoked first-moment divergence. The linked preprint gives a different exponent. The [two-stage argument for grid tilings](../OrbitsAndIncidence/Analysis.md) uses the estimates in Sections 1–3 here and proves the needed stronger tail bound directly. Section 4 below records the first-moment case separately. The appendix supplies proofs of the classical bounds used in (2), (4), (7) and (8).
 
 Write $r(n)=\#\{z\in\mathbb Z^2:|z|^2=n\}$. Put
 
@@ -22,7 +22,7 @@ $$
  f+B*f=1\quad\text{a.e.}
 $$
 
-By [Kolountzakis and Wolff, *On the Steinhaus tiling problem*, Theorem 1.2](https://eigen-space.org/ps/kw.pdf), $\int |x|f(x)\,dx=\infty$. Theorem 1.2 actually gives divergence with the smaller weight $|x|/\sqrt{\log |x|}$ at infinity. We will use the first moment only to select occupied annuli.
+By [Kolountzakis and Wolff, Theorem 2 on page 2 and the remark on page 3](https://eigen-space.org/ps/kw.pdf), the moment of order $7/4>46/27$ diverges. On the other hand (2) below and the avoidance theorem in [Sections 1–2 of the grid argument](../OrbitsAndIncidence/Analysis.md), with $P=B$ and $d=1$, give finite moments of all orders below two. This is the contradiction. The proof of that avoidance theorem uses estimates (3), (4), (10) and the interval bound below, independently of any divergent moment assumption.
 
 Fix a nonnegative smooth compactly supported function $\phi$ with $\int\phi f>0$. If $f_T$ is the restriction of $f$ to the annulus of radius $T$, then $B*f_T\le B*f$ vanishes almost everywhere on $S$. Thus
 
@@ -384,7 +384,9 @@ $$
 
 This is summable. Taking for example $p=3/2$ proves (10).
 
-## 4. Conclusion
+## 4. The special case of infinite first moment
+
+In this section alone assume in addition that $\int |x| f(x)\,dx=\infty$. For the unrestricted conclusion use the two-stage argument linked above.
 
 Set $s_T=\int f_T$. For any fixed $0<\varepsilon<c$ there are arbitrarily large dyadic $T$ with $s_T>0$ and
 
