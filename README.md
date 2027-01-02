@@ -22628,3 +22628,15 @@ Informal mathematical proofs. The equal-characteristic shtuka results and the in
 
 Informal proofs. The graph statement imposes no optimality or self-adjointness condition.
 <!-- integral-geometric-loci:end -->
+
+
+<!-- geometric-inequalities-volume-and-penrose:start -->
+### Scalar curvature, volume mass and Penrose inequalities
+
+Four written proofs building on Stephen McCormick’s work.
+
+* [Volume mass](GeometricInequalities/Volume.md) gives the exact compact and complete mass ranges on each punctured closed oriented three-manifold and recovers the negative part of the Yamabe invariant from shrinking round boundaries.
+* [Polar comparison](GeometricInequalities/Polar.md) proves quantitative dual-volume comparison for a class of balls under an averaged scalar curvature bound.
+* [Charged exteriors](GeometricInequalities/Charge.md) gives sharp mass ranges for convex source costs under explicit flow hypotheses, counterexamples to the unrestricted quadratic bound, and a reduction of the general subcritical inequality to compact sources.
+* [Weighted mixtures](GeometricInequalities/Weighted.md) realizes every closed subset of a parameter simplex up to the sharp dimension threshold, even with common mass and horizon data.
+<!-- geometric-inequalities-volume-and-penrose:end -->
