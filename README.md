@@ -22468,3 +22468,10 @@ Informal proofs of single-instance reductions using transported labels, one-side
 
 These are informal mathematical arguments. The individual notes identify the preprint results they use and the precise scope of the conclusions.
 <!-- graph-ranks-and-universality:end -->
+
+
+<!-- tensor-determinants-from-trace-iterations:start -->
+### [Tensor determinants from iterated trace contractions](TensorDeterminantsFromTraceIterations/README.md)
+
+Informal proofs of an exact determinant coset on structured odd cubes, graph-isomorphism equivalence on an unmarked family including prime sides over the ternary field, and a separate filtered Pfaffian test using lists of quotient images. The unrestricted special-linear reduction remains open.
+<!-- tensor-determinants-from-trace-iterations:end -->
