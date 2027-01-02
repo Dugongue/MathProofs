@@ -22797,3 +22797,17 @@ For partial functions, WAPP and UWAPP communication coincide at every fixed erro
 
 [Partial graph maps](ReciprocalComparison/Graphs.md), [reciprocal orbit tests](ReciprocalComparison/Isolation.md), [order bounds by prime](ReciprocalComparison/Orders.md) and [adjoint actions](ReciprocalComparison/Tensors.md) establish UP on specified domains. The proofs are informal and retain the indicated earlier dependencies. Unrestricted UP remains open.
 <!-- reciprocal-comparison:end -->
+
+
+<!-- polar-and-geometry:start -->
+### Polar scaling, grid domination and tensor restrictions
+
+* [Causal lists](PolarAndGeometry/Lists.md) — For the original binary polar transform, standard successive cancellation and symmetric causal list decoding have identical logarithmic scaling rates on each nontrivial BMS channel at every fixed error target when the logarithm of list size grows subpolynomially.
+* [Variable kernels](PolarAndGeometry/Trees.md) — The leading Gaussian correction survives variable orders and matrices under the specified wiring. The matching upper bound uses Peng and Wu's achievability theorem.
+* [Grid domination](PolarAndGeometry/Grids.md) — Plane domination in the three-dimensional grid has exponent 3/7. Full coverage has a logarithmic gap. General flat dimensions and affine grid witnesses admit sharp fixed-fraction bounds.
+* [Tracial measurement scores](PolarAndGeometry/Visibility.md) — A sharp weighted bound for triples with dimension-free stability and simultaneous repair of noise regions. The physical visibility question is separate.
+* [Tensor cancellation](PolarAndGeometry/Tensors.md) — Exact direct-sum cancellation over infinite fields, a sharp square-root approximation factor for contractions, and arithmetic cancellation under determinant hypotheses.
+* [Two rank spectra](PolarAndGeometry/Rays.md) — Conditional on Yan's arithmetic theorem, the two rays of one integral tensor line encode independent computably enumerable degrees while local ranks are constant.
+
+These are informal mathematical proofs for review.
+<!-- polar-and-geometry:end -->
