@@ -22774,3 +22774,10 @@ The [membership tables](IsomorphismClassMap/README.md) separate graph isomorphis
 
 [Program checking](IsomorphismClassMap/Checks.md) treats graph counts, tensor search and advice. [Resource bounds](IsomorphismClassMap/Resources.md) give projections, parallel tests and space bounds. [Counting](IsomorphismClassMap/Counts.md) and [coherent queries](IsomorphismClassMap/Quantum.md) combine earlier results with prescribed totals and quantum postselection. The tensor counting applications depend on the earlier report proofs. These informal arguments leave unrestricted UP open.
 <!-- isomorphism-class-map:end -->
+
+
+<!-- negative-isomorphism-certificates:start -->
+### [Unique negative certificates for graph and tensor isomorphism](NegativeIsomorphismCertificates/README.md)
+
+The three coUP questions have equivalent tests for trivial actions on components of individual objects. For graphs there is also an equivalence with recognizing completeness of certain permutation groups. Sufficient orbit and projective criteria give unique certificates for zero comparisons, and one tensor criterion determines both comparison spectra over all finite extensions. Informal proofs for review. Unrestricted coUP membership remains open.
+<!-- negative-isomorphism-certificates:end -->
