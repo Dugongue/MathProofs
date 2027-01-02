@@ -22739,3 +22739,10 @@ These are mathematical proofs. The classifications leave open whether unrestrict
 
 The restricted counts, including powers of two and Mersenne numbers with prime exponents, refer to auxiliary accepting words. The tensor placements use the earlier signed stabilizer-order and positive prime-record proofs. These are informal mathematical arguments for independent review.
 <!-- triple-counts-orders-feedback:end -->
+
+
+<!-- isomorphism-exact-postselection:start -->
+### [Exact postselection and uniform isomorphisms](IsomorphismAndExactPostselection/README.md)
+
+Graph and dense finite-field tensor comparisons admit exact conditional output laws with power-of-two and odd surviving totals, including fixed adaptive batches of answers and stabilizer orders. The two classes defined here have an intersection characterized using SPP. Further proofs give sparse projection closure and exact criteria for representing all genuine isomorphisms equally often with factorial, power or Mersenne totals. Written arguments for review using the earlier tensor counting results.
+<!-- isomorphism-exact-postselection:end -->
