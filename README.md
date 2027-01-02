@@ -22614,3 +22614,17 @@ Informal mathematical proofs building on NuShen’s Boundary Domains, One Missin
 
 Informal mathematical proofs. The equal-characteristic shtuka results and the integral power-map model have separate hypotheses.
 <!-- cubic-tensor-transfers:end -->
+
+
+<!-- integral-geometric-loci:start -->
+### Integral tensors, graph packings and geometric realizations
+
+* [Integral multiplication tensors](IntegralGeometricLoci/Faces.md) give a free commutative monoid under grouped products. Distinct classes can agree locally and on all proper faces yet stay distinct through every positive power.
+* [Idempotent packings](IntegralGeometricLoci/Graph.md) of one connected cubic graph of prescribed minimum girth realize all finitely presented affine schemes over the integers up to an explicit smooth factor, on open sets with prescribed rank proportions.
+* [Full Hessian rank schemes](IntegralGeometricLoci/Cubic.md) admit a single integral pivot calculation in all characteristics. The affine cubic is smooth over the integers. The projective model is smooth along the marked plane and over the rationals.
+* [Shtuka modifications](IntegralGeometricLoci/Slope.md) realize finite diagrams of projective schemes over any finite field at every interior rational slope using fixed lattice bounds and two unipotents.
+* [Strong approximation and integral attainment](IntegralGeometricLoci/Local.md) combine arbitrarily high connectivity and undecidable integral solvability in normalized full-subrank witnesses with a single varying tensor entry.
+* [Point counts and suspensions](IntegralGeometricLoci/Zeta.md) recover the input zeta functions at every prime in a smooth rational family and identify the complex homotopy type as an iterated suspension.
+
+Informal proofs. The graph statement imposes no optimality or self-adjointness condition.
+<!-- integral-geometric-loci:end -->
