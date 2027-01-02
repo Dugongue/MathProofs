@@ -22781,3 +22781,10 @@ The [membership tables](IsomorphismClassMap/README.md) separate graph isomorphis
 
 The three coUP questions have equivalent tests for trivial actions on components of individual objects. For graphs there is also an equivalence with recognizing completeness of certain permutation groups. Sufficient orbit and projective criteria give unique certificates for zero comparisons, and one tensor criterion determines both comparison spectra over all finite extensions. Informal proofs for review. Unrestricted coUP membership remains open.
 <!-- negative-isomorphism-certificates:end -->
+
+
+<!-- communication-and-quantum-automata:start -->
+### [Communication complexity and quantum automata](ComplexityZooSeparations/README.md)
+
+For partial functions, WAPP and UWAPP communication coincide at every fixed error strictly between zero and one half. The notes classify length-dependent errors, give the sharp cost of combining label tests, and characterize universal completeness and soundness conversions for unambiguous Arthur–Merlin protocols. The automata proofs characterize group co-word problems in QRL and exclusive stochastic languages and give exact state minima of $2p$ and $p^2$ with unrestricted and one-dimensional rejection. Informal mathematical proofs for review.
+<!-- communication-and-quantum-automata:end -->
