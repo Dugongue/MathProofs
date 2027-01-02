@@ -22682,3 +22682,16 @@ These mathematical arguments use the comparison theorem stated in [Stephen McCor
 
 For an arbitrary complex source degenerating to a product of shared labels in the same natural format, any common finite nonzero auxiliary tensor cancels. Further proofs give sharp local recovery of Gaussian cut prices, simultaneous rank amplification by centered residues, and the exact rank threshold for recovering Smith factors from one aggregate adelic measurement. Large families remain pairwise incomparable despite identical Smith lists on every cut before and after reduction. Written proofs for independent review.
 <!-- shared-labels-arithmetic-geometry:end -->
+
+
+<!-- geometric-isomorphism-tensors:start -->
+### Graph and tensor isomorphism in geometry
+
+- [A graph and an integral tensor on one six-manifold](GeometricIsomorphism/Joint.md) recovers both from homotopy type, even after products with tori. The tensor survives arbitrary connected finite covers without knowing the format or covering degree.
+- [Triple cup products](GeometricIsomorphism/Tensors.md) recover ordered trilinear forms via cubics and ungraded algebras over commutative rings. The integral manifold comparison survives connected sum with any common oriented six-manifold.
+- [Geodesic gluing](GeometricIsomorphism/Gluing.md) realizes graph isomorphisms as isometries and recovers them from abstract fundamental groups in every fixed dimension at least four.
+- [Weighted scalar curvature](GeometricIsomorphism/Mixtures.md) recovers graph and finite-field tensor witnesses from pure and pairwise mixtures at the Penrose mass.
+- [Optimized drift](GeometricIsomorphism/Responses.md) prescribes second and fourth variations, representing real tensor isomorphism by fourth-term differences and graph and orthogonal tensor isomorphism by full responses.
+
+These are mathematical realizations without a general polynomial size claim. The sharp hyperbolic volume, mass and slice conclusions use [McCormick's comparison preprint](https://hexagonmath.org/pdf/2701.01610v1) as stated. The isomorphism results are independent of that input.
+<!-- geometric-isomorphism-tensors:end -->
