@@ -22811,3 +22811,12 @@ For partial functions, WAPP and UWAPP communication coincide at every fixed erro
 
 These are informal mathematical proofs for review.
 <!-- polar-and-geometry:end -->
+
+
+<!-- iso-common-verifier:start -->
+### Power and Mersenne counts on one witness space
+
+[Results and hypotheses](CommonVerifier/README.md) for GI and ordinary and special-linear finite-field tensor comparison. [Translation](CommonVerifier/Translation.md) matches the two accepting sets exactly after one point is removed and bounds the overlap of every wrong shift. [Upper bounds](CommonVerifier/Bounds.md) and [rank tests](CommonVerifier/Pairing.md) give sufficient conditions for a common verifier.
+
+[Graph stabilizers](CommonVerifier/Graphs.md), [mixed tensor pins](CommonVerifier/Tensors.md) and [unit cosets](CommonVerifier/Cosets.md) give unambiguous verification on specified domains. [Combining proofs](CommonVerifier/Union.md) uses true counts to prevent competing successes. Informal proofs with the indicated dependencies. Unrestricted UP membership remains open.
+<!-- iso-common-verifier:end -->
