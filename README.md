@@ -22441,3 +22441,10 @@ These four informal proofs await independent review.
 * [Projective packing faces](RotationsAndUniversality/Graphs.md). In each dimension one finite graph realizes all nonempty compact convex subsets of the cube effectively closed relative to the halting oracle as projections of optimal faces of the closed packing region, by varying one rational weight.
 * [Analytic norms of Navier–Stokes flow](RotationsAndUniversality/Analysis.md). For three-dimensional Leray–Hopf flow the exact window for Gaussian-normalized analytic norms gives a second-order logarithmic lower bound for the analyticity radius, with a criterion for general doubling decay bounds.
 <!-- rotations-and-universality:end -->
+
+
+<!-- tensor-orientation-interval-revisited:start -->
+### [Intermediate degrees of tensor isomorphism revisited](TensorOrientationIntervalRevisited/README.md)
+
+Informal proofs for review. A classification of Boolean tests on attainable determinant signs, semilinear norm comparison over extension towers, removal of determinants along transported decompositions, and reductions for general determinant rows. Among fifty earlier definitions, 43 have the one-sign representative under bounded conjunctions. Unrestricted polynomial equivalence with ordinary TI remains open.
+<!-- tensor-orientation-interval-revisited:end -->
