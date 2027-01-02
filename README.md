@@ -22746,3 +22746,15 @@ The restricted counts, including powers of two and Mersenne numbers with prime e
 
 Graph and dense finite-field tensor comparisons admit exact conditional output laws with power-of-two and odd surviving totals, including fixed adaptive batches of answers and stabilizer orders. The two classes defined here have an intersection characterized using SPP. Further proofs give sparse projection closure and exact criteria for representing all genuine isomorphisms equally often with factorial, power or Mersenne totals. Written arguments for review using the earlier tensor counting results.
 <!-- isomorphism-exact-postselection:end -->
+
+
+<!-- unique-comparison-flag-coverage:start -->
+### Unambiguous comparison, flag tables and exact postselection
+
+* [Complete flag tables](UniqueComparison/Coverage.md) give total languages in UP for graph and fixed-field tensor comparison. The criteria use bounded-degree exclusion of missing images and, for tensors, bounds on flag jumps and successive orbit sizes. They can hold with exponentially many Sylow flags. With both tensor inputs in the certified domain, one verified transcript determines the actual comparison count, including zero.
+* [Graph normalizers](UniqueComparison/Graphs.md) and [the algebra on a Sylow flag](UniqueComparison/Algebra.md) give further sufficient conditions. [Local groups](UniqueComparison/Components.md) reduce the number of certificates to one per connected component of a Sylow orbit under explicit moves. Connectivity here is a promise.
+* [Weighted triples](UniqueComparison/Weights.md) give unambiguous count and indexing results for quadratic completions under componentwise graph and coefficient-orbit bounds, including binary-encoded fields. [Optimal rounding](UniqueComparison/Isolation.md) extends the equal-multiplicity problem to actual tensor maps under the earlier full-order and frame inputs. The uniform version has the characteristic or prime-factor restrictions stated there.
+* [Chains of transcripts](UniqueComparison/Chains.md) yield exact conditional output laws and modular control for adaptive lowered reports with a polynomial-height order. Polynomially many longest chains also suffice for the restricted totals of the two exact postselection classes.
+
+These are informal arguments for independent review. The results leave unrestricted GI and finite-field TI in UP open. A unique optimum or a prescribed conditional output law alone does not certify one accepting word.
+<!-- unique-comparison-flag-coverage:end -->
