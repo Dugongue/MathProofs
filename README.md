@@ -22568,3 +22568,18 @@ Informal mathematical proofs. The selected-sum bound leaves the general physical
 
 Informal mathematical proofs building on NuShen's Alternation Rank, Boundary Domains I–III and One Missing Dimension.
 <!-- boundary-profiles-and-queries:end -->
+
+
+<!-- fixed-graph-spectra:start -->
+### Fixed graph spectra, local dimension and selective quantum queries
+
+* [Grid rigidity](FixedGraphSpectra/Grid.md) forces a Cartesian grid and classical witness tables from rank loss one, including for nonsymmetric idempotents in odd characteristic.
+* [Binary dimensions](FixedGraphSpectra/Spectra.md) gives an NEXP-complete rank decision on a fixed cubic graph of arbitrarily prescribed minimum girth, with bounded numerator error and a known integer supremum.
+* [Succinct real feasibility](FixedGraphSpectra/Real.md) gives a succ∃ℝ-complete complex packing test and a one-unit decision for equal-rank projections.
+* [Logarithmic laws](FixedGraphSpectra/Laws.md) characterizes the limiting budget distributions of the grid construction, each compatible with NEXP-completeness.
+* [Sixteen degrees](FixedGraphSpectra/Arithmetic.md) prescribes c.e. degrees of packing and rank values on a graph and its complement in four models. This uses the three-score and finite register constructions and Lin’s synchronous game reduction.
+* [Local geometry](FixedGraphSpectra/Geometry.md) gives sharp additive frame and bounded-aspect distance bounds in the stated parameter ranges.
+* [Selective direct products](FixedGraphSpectra/Query.md) gives a strong bound and an exact success exponent for finite relations with unrestricted adaptive quantum queries.
+
+Informal mathematical proofs building on NuShen’s Boundary Domains I–III, One Missing Dimension and Alternation Rank. The cited research inputs are used as stated.
+<!-- fixed-graph-spectra:end -->
