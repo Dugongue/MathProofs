@@ -22758,3 +22758,10 @@ Graph and dense finite-field tensor comparisons admit exact conditional output l
 
 These are informal arguments for independent review. The results leave unrestricted GI and finite-field TI in UP open. A unique optimum or a prescribed conditional output law alone does not certify one accepting word.
 <!-- unique-comparison-flag-coverage:end -->
+
+
+<!-- isomorphism-worlds:start -->
+### [Joint complexity profiles for graph and tensor isomorphism](IsomorphismWorlds/README.md)
+
+Seven tests at each of three comparisons give 531 joint profiles under the stated transfer rules. A single oracle realizes them for abstract equivalence problems. A separate classification gives 158 signed reduction diagrams with parallel and adaptive access. Further proofs characterize one-sided postselection, coherent query removal and propagation of determinant constraints across fields. Written arguments for review, with earlier tensor counting and field constructions as indicated.
+<!-- isomorphism-worlds:end -->
