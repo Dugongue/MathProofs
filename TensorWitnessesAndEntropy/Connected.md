@@ -1,0 +1,47 @@
+# Computing the connected stabilizer order from a torus in any chamber
+
+Let $H$ be the stabilizer of an explicit dense tensor system over $k=\mathbb F_q$, allowing shared spaces, duals and determinant-one conditions. Write $C=(H_{\rm red})^\circ$ over the algebraic closure, and $n$ for the sum of the named dimensions. Assume a fixed polynomial bound $L$ such that every nilpotent $x$ in the local ring at the geometric identity satisfies $x^L=0$. In particular $L=1$ works in the smooth case.
+
+**Result.** The integer $|C(k)|$ can be computed in polynomial time with one uniquely verified transcript, and deterministically in time polynomial also in the characteristic. In particular one can compute a positive integer whose binary logarithm differs from $\log_2|C(k)|$ by at most a specified inverse polynomial $\epsilon$ in deterministic polynomial time for **all** explicit fields. There is no hypothesis on the number of components, solvability or the chamber of the torus returned by the construction.
+
+The new step relative to [the connected order interval](../UnambiguousTensorComparison/counting.md) is to obtain the exact flag count from the linear data below. We use the earlier [maximal torus theorem](../UnambiguousTensorIsomorphismAndStabilizerCertificates/Tori.md) and [reflection test, Section 4](../UnambiguousTensorIsomorphismAndStabilizerCertificates/Reflections.md) under their local bound. These are informal mathematical inputs. For determinant one include a one-dimensional determinant representation with value one. Jets evaluate its character by the determinant polynomial. In the scalar equations on blocks append the row of dimensions on the relevant axis. The blockwise ambient general linear groups and their coefficient lifts are unchanged. All polynomial degree bounds remain polynomial. The fixed-subtorus tests still commute with imposing these equations because conjugation preserves the character.
+
+## 1. The chamber adjustment
+
+These procedures give $d=\dim C$, a rational maximal torus, its integral character lattice of rank $r$, a finite-order Galois action $F$, the weights, and the root directions and reflections of the connected reductive quotient $R=C/R_u(C)$. The maximal torus maps isomorphically to its image in $R$. Root lengths will not be needed. The weights span the rational character space by faithfulness, and the reflections and $F$ permute the weights. Use these permutations for products, or recover matrices using one fixed weight basis. Thus even products of many reflections have polynomial bit length.
+
+Work on the dual real vector space of the lattice. Choose a chamber by any integral point $v$ outside the root hyperplanes, for instance from the moment curve by testing more parameters than the sum of the degrees of the nonzero linear forms on that curve. With no roots take the whole space. Orient each root ray positively on $v$. Determine the simple walls by linear feasibility, testing for equality on that wall and values at least one on all other positive rays. Strict positivity is equivalent by rescaling, using one representative per ray.
+
+Starting at $Fv$ with the dual action, reflect across any simple wall evaluating negatively until reaching the chosen chamber. A simple reflection permutes the positive rays other than its own, so this takes at most the number of positive rays. On the lattice use the resulting adjusted action $\theta=wF$ with $w$ in the Weyl group $W$, using dual actions consistently. It preserves the chamber. It gives the action for a rational Borel and torus pair. Indeed in $R$ lift $w$ to the torus normalizer and apply [Lang's theorem](https://wstein.org/papers/bib/Lang-Algebraic_Groups_Over_Finite_Fields.pdf) to conjugate the chosen pair to one fixed by Frobenius. In the convention $x^{-1}F(x)=\dot w$ the transported Frobenius is conjugation by $\dot w$ followed by $F$. The calculation needs only $w$, not the conjugating element.
+
+## 2. An exact formula
+
+Let $\ell$ be absolute Coxeter length for this chamber. Then
+$$
+ |C(k)|=q^{d-r}|\det(qI-\theta)|
+                  \sum_{\substack{u\in W\\ \theta u\theta^{-1}=u}}q^{-\ell(u)} .
+$$
+To justify the formula, the split unipotent radical contributes exactly the field size to its dimension and Lang gives surjectivity to the reductive quotient. On a rational maximal torus use the character lattice determinant. In the flag variety the Bruhat cells are permuted by $\theta$. Only a fixed cell can have rational points. Each such cell supplies $q^{\ell(u)}$ points, since its Weyl element has a rational lift by Lang on the torus and its cell is a connected unipotent orbit with connected stabilizer. The Borel unipotent radical has dimension equal to the number of positive roots. Multiplication by the fixed longest element replaces length by its complement in that number, giving the displayed formula. See [Milne, Algebraic Groups](https://www.jmilne.org/math/Books/iAG2017.pdf) and [Michel, Finite groups of Lie type](https://www.math.uni-bielefeld.de/~baumeist/sommerschule/michel2.pdf).
+
+## 3. Polynomial enumeration of the required cosets
+
+We detail the calculation since enumeration of all Weyl elements would be exponential. Let $P_\theta(z)$ denote the polynomial summing $z^{\ell(u)}$ over the indicated fixed elements.
+
+Decompose the simple system into irreducible components using the graph of noncommuting simple reflections. On a cycle of $h$ components a fixed element is determined by one component fixed by $\theta^h$ with the others transported successively. Length adds, so use the single-component polynomial at $z^h$. Multiply over cycles.
+
+In one irreducible component of rank $m>8$ take a nonempty orbit of simple nodes under the chamber action whose deletion leaves a parabolic subgroup $W_J$ of polynomial index. Such an orbit exists by the classification of finite crystallographic root systems. In type $A_m$ delete an endpoint or the two endpoints together, with index at most $m(m+1)$. In types $B_m,C_m,D_m$ the vector endpoint on the long chain is fixed, with index $2m$. Ranks at most eight have an absolute size bound and can be enumerated. Equivalently try the orbits in order and stop exploring each candidate above $m(m+1)+2m$ cosets.
+
+Represent each left coset $u W_J$ by its unique shortest element. Compute it by shortening with right descents in $J$, using inversion counts on the positive rays. Left multiplication by simple generators and subsequent shortening traverses the coset graph. By the Coxeter parabolic factorization theorem each $u$ factors uniquely into this representative and an element of $W_J$ with lengths adding. The action permutes the shortest representatives. Thus the fixed polynomial is the product of the fixed representative polynomial, obtained by the traversal, and the recursively calculated fixed polynomial on $W_J$. This uses the usual minimal coset representative theorem, for example Björner and Brenti, *Combinatorics of Coxeter Groups*, Proposition 2.4.4.
+
+Every deletion strictly reduces rank, and after splitting into components the sum of the remaining ranks is smaller. All polynomial degrees are bounded by the number of positive roots. Coefficient bit lengths are polynomial since $W$ acts faithfully on the weights. Field operations in the preliminary torus and reflection steps use individually polynomial degree extensions and the [unique arithmetic conventions](../FiniteFieldTensorEPAudit/circuits.md). For polynomially bounded characteristic deterministic polynomial factorization by Berlekamp and [Shoup's field construction](https://www.shoup.net/papers/detirred.pdf#page=8) suffice. No selection of a group element by a nondeterministic guess is used in the Weyl calculation.
+
+Finally if $q>1+4(n+1)/\epsilon$, use $q^d$. By [the connected order formula](../PrimeFieldsAndTensorStabilizerOrders/Polynomial.md), the normalized order is a product of at most $n$ factors $1-\zeta q^{-j}$ with $j\ge1$ and $|\zeta|=1$. The absolute binary log error is at most $2n/(q-1)$. The dimension is supplied deterministically by the jet calculation. Otherwise the characteristic is polynomially bounded, so compute the exact answer. In the [entropy applications](Entropy.md) choose $\epsilon$ below a fixed fraction of the required inverse-polynomial gap, allowing a two-sided error. The output need not divide the actual order in this approximation step.
+
+
+## 4. Binary extension degrees
+
+In the same model let $b\ge1$ and a positive modulus $m$ be given in binary. The order $|C(\mathbb F_{q^b})|$ modulo $m$ can be computed under the same hypotheses in time polynomial also in the bit lengths of $b,m$, without extension order data. Indeed the adjusted rational pair remains rational over the extension. Put $l$ equal to the number of positive roots. The formula before reversing lengths is
+$$
+        (q^b)^{d-r-l}\det(q^b I-\theta^b)\,P_{\theta^b}(q^b).
+$$
+Here $d-r-l\ge0$ and the determinant is positive since all eigenvalues of the finite-order matrix are roots of unity. Power the weight permutation to obtain $\theta^b$ exactly. Compute the fixed length polynomial as above, and evaluate the expression by modular powering and a division-free determinant or an integer determinant on reduced entries. No inversion modulo $m$ is needed, including when $p\mid m$. This concerns the connected group only. Additional components that become rational over the extension can change the full order.

@@ -22507,3 +22507,10 @@ Informal proofs for subquotients of permutation modules in characteristic three,
 
 These are informal arguments. The individual notes identify the preprint inputs and restrictions of each result.
 <!-- rank-cone-closedness-and-universality:end -->
+
+
+<!-- tensor-witnesses-and-entropy:start -->
+### [Tensor comparison with few witnesses, entropy tests and short query lists](TensorWitnessesAndEntropy/README.md)
+
+Informal proofs for both ordinary and special-linear comparison. A component estimate gives quasipolynomial ambiguity for polylogarithmic minimum flattening rank over prime fields using the earlier component verifier. The smart query bound extends to arbitrary finite fields at these ranks. Separate results give noninteractive residual index thresholds on all inputs, connected orders, marked stabilizer criteria and hidden field recovery.
+<!-- tensor-witnesses-and-entropy:end -->
