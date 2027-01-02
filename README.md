@@ -22410,3 +22410,10 @@ The following are informal proofs, pending independent verification.
 * [Prescribed incidence on a smooth cubic](OrbitsAndIncidence/Schemes.md). Over any infinite field a single smooth cubic realizes arbitrary projective schemes and pairwise closed relations on its largest linear spaces. A sharp range up to a bounded additive term controls smaller spaces and flags.
 * [Square grids at varying angles](OrbitsAndIncidence/Analysis.md). A finite positive area tile admits only a meager set of grid orientations, even with varying spacing and occupied sites. The proof also corrects the moment argument in the [planar Steinhaus proof](PlanarSteinhaus/README.md) by deriving finite moments below order two from avoidance.
 <!-- orbits-and-incidence:end -->
+
+
+<!-- orbit-indices-and-bounded-ambiguity:start -->
+### [Orbit indices and bounded ambiguity](OrbitIndicesAndBoundedAmbiguity/README.md)
+
+Informal proofs for review. Index thresholds for lists of objects with hidden isomorphism classes, aggregate entropy tests for rank and connectivity, adaptive query compression, an exact finite query bound and a simultaneous separation for bounded ambiguity and coNP with canonical multilinear oracle access. The oracle witness is a constructed unary language.
+<!-- orbit-indices-and-bounded-ambiguity:end -->
