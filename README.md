@@ -22675,3 +22675,10 @@ These mathematical arguments use the comparison theorem stated in [Stephen McCor
 - [Hypersurface mass and splitting](ComparisonAndGluing/Splitting.md) gives product rigidity for the hyperbolic slice in dimensions 3 through 10 using generic regularity, and in every dimension from 3 for circle-invariant metrics.
 - [Conformal drift](ComparisonAndGluing/Drift.md) gives a charged horizon inequality, a dual variational formula and a strict volume contraction criterion.
 <!-- comparison-and-gluing-mass:end -->
+
+
+<!-- shared-labels-arithmetic-geometry:start -->
+### [Shared labels, Gaussian prices and integral tensor measurements](SharedLabelsAndArithmetic/README.md)
+
+For an arbitrary complex source degenerating to a product of shared labels in the same natural format, any common finite nonzero auxiliary tensor cancels. Further proofs give sharp local recovery of Gaussian cut prices, simultaneous rank amplification by centered residues, and the exact rank threshold for recovering Smith factors from one aggregate adelic measurement. Large families remain pairwise incomparable despite identical Smith lists on every cut before and after reduction. Written proofs for independent review.
+<!-- shared-labels-arithmetic-geometry:end -->
