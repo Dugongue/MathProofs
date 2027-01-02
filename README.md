@@ -22487,3 +22487,10 @@ Informal proofs of an exact determinant coset on structured odd cubes, graph-iso
 
 Informal proofs with references and scope in the individual notes.
 <!-- exact-spectra-and-tensor-products:end -->
+
+
+<!-- tensor-determinants-without-image-lists:start -->
+### [Tensor determinants without quotient-image lists](TensorDeterminantsWithoutImageLists/README.md)
+
+Informal proofs for subquotients of permutation modules in characteristic three, filtered alternating forms, and projective covers. Randomized isolation removes a dimension bound for transported flags. Matrix substitutions give special-linear comparison on a graph-isomorphism equivalent family of ternary cubes with every contraction singular, including prime sides. The unrestricted reduction remains open.
+<!-- tensor-determinants-without-image-lists:end -->
