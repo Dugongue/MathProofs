@@ -22651,3 +22651,14 @@ Four written proofs building on Stephen McCormick’s work.
 * [Sign determinants](ExtremalValuesAndTransfers/Determinants.md) and [graph orbits](ExtremalValuesAndTransfers/Orbits.md) recover extremizers via binary valuations with very large integers. [Degree and diameter](ExtremalValuesAndTransfers/Diameter.md) gives separate size bounds by compressing graphs near the Moore bound.
 * [Steklov eigenvalues](ExtremalValuesAndTransfers/Steklov.md) gives finiteness of stationary values above $2\pi+\varepsilon$ on compact conformal boxes and a semianalytic description. General attainment is left open.
 <!-- extremal-values-and-transfers:end -->
+
+
+<!-- mass-and-curvature-penrose-and-mixtures:start -->
+### Sharp Penrose bounds, mass at infinity and weighted mixtures
+
+* [Charged Penrose inequality](MassAndCurvature/Penrose.md) proves the sharp mass bound for signed exterior sources and convex costs in dimensions 3 through 7, including disconnected outer minimizing minimal horizons. A capacity estimate gives a strict mass–charge gap. The proof uses the uncharged inequality and requires neither a flow nor compactly supported sources.
+* [Rigidity](MassAndCurvature/Rigidity.md) identifies the equality models under strict outer minimization, with a spin assumption above dimension three.
+* [Volume-renormalised Penrose inequality](MassAndCurvature/Hyperbolic.md) treats three-dimensional exteriors with connected horizon under explicit separation and decay hypotheses. It bounds the excess volume at each finite flow time. The higher-dimensional comparison uses an adapted foliation.
+* [Angular data](MassAndCurvature/Angular.md) prescribes the mass aspect tensor and volume-renormalised mass together under dimension-dependent positivity conditions.
+* [Weighted mixtures](MassAndCurvature/Mixtures.md) classifies all admissible loci at fixed mass and horizon area. At equality a second enclosure of the same area changes the classification.
+<!-- mass-and-curvature-penrose-and-mixtures:end -->
