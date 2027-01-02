@@ -22532,3 +22532,10 @@ Informal proofs for both ordinary and special-linear comparison. A component est
 
 Informal proofs for ordinary and special-linear three-tensors. A fixed-field verifier uses at most $q^{2h}$ accepting words for label codimension $h$. At $h=0$ exact counts extend to arbitrary explicit fields. Other results give short lists for arbitrary radicals with multiplicity one, exact counts with small residual cells, and noninteractive entropy tests for projective marks. The stated parameters and promises matter.
 <!-- tensor-comparison-by-blocks-and-marks:end -->
+
+
+<!-- tensor-counts-from-projections:start -->
+### [Tensor comparison by projected groups and determinant characters](TensorCountsFromProjections/README.md)
+
+Informal proofs for ordinary and special-linear three-tensors over varying finite fields. Exact counts have unique polynomial-time transcripts under separate hypotheses on individual or joint Sylow projections. The individual criterion allows exponentially large joint index. Other results bound ambiguity by projected symmetry, handle linear shifts on graphs excluding subdivisions, and test determinant conditions by entropy given ordinary orbit information. The stated restrictions and research dependencies apply.
+<!-- tensor-counts-from-projections:end -->
