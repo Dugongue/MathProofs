@@ -22728,3 +22728,14 @@ Take the coordinate axes and triples of ones, complete the list by the span of i
 
 These are mathematical proofs. The classifications leave open whether unrestricted finite-field tensor isomorphism reduces to graph isomorphism.
 <!-- support-three-matching-paths:end -->
+
+
+<!-- triple-counts-orders-feedback:start -->
+### Counting isomorphisms and projective comparisons of triples
+
+* [Order tests](TripleCounts/Orders.md) extend the proposed restricted-count placement of GI and ordinary and special-linear finite-field TI to increasing predicates of the **actual numbers of comparisons**, ordered by divisibility with zero at the bottom. This includes binary lower thresholds. A single batch of nonadaptive membership queries recovers the counts and their prime factorizations.
+* [Competing choices](TripleCounts/Choices.md) gives closure of EP intersect MNP under existential choice with polynomially many highest-scoring eligible words and unrestricted lower ambiguity. [Simultaneous constraints](TripleCounts/Feedback.md) applies the stronger prescribed-count construction to monotone systems of witness counts with cyclic dependencies.
+* [Linear triples](TripleCounts/Symmetries.md) gives a product formula for exchanges of axes with triple points and count-preserving reductions to and from graph isomorphism for fixed or unary field sizes. [Tensor fibers](TripleCounts/Fibers.md) gives the exact factors in both directions for counting tensor isomorphisms and projective equivalences, including the support-three path restriction. These factors transfer to isotopy classes of homeomorphisms in the four-density presentation of McCormick's weighted setting.
+
+The restricted counts, including powers of two and Mersenne numbers with prime exponents, refer to auxiliary accepting words. The tensor placements use the earlier signed stabilizer-order and positive prime-record proofs. These are informal mathematical arguments for independent review.
+<!-- triple-counts-orders-feedback:end -->
