@@ -22455,3 +22455,16 @@ Informal proofs for review. A classification of Boolean tests on attainable dete
 
 Informal proofs of single-instance reductions using transported labels, one-sided flags and two incident adjoint algebras. A criterion for invertible odd symmetric substitutions gives an additional Pfaffian test even for everywhere singular alternating pencils. The unrestricted reduction remains open.
 <!-- ternary-tensor-orientation-tests:end -->
+
+
+<!-- graph-ranks-and-universality:start -->
+### Graph ranks, tensor gaps and universality
+
+- [Fractional Haemers bounds](GraphRanksAndUniversality/Haemers.md) realize every computably enumerable Turing degree in characteristic zero. Two quotient spaces classify algebraic dependence. [Sparse idempotent packings](GraphRanksAndUniversality/SparsePackings.md) preserve the optimum up to an integer shift in every dimension, with maximum degree 7 or with degree at most 14 and prescribed girth.
+- [Integral tensor products](GraphRanksAndUniversality/TensorGaps.md) have exponential additive rank and subrank gaps on failed powers of the indicated pencil.
+- [Lie law schemes](GraphRanksAndUniversality/LieLaws.md) realize universal singularities at class-three nilpotent and complete solvable laws.
+- [Degree spectra on open five-manifolds](GraphRanksAndUniversality/TwoPrimes.md) realize every hyperarithmetic degree with two primes inverted in third homology.
+- [Repeated Cantor sums](GraphRanksAndUniversality/CantorSums.md) embed in every positive-measure set by a single nearly affine change of coordinates when consecutive ratios tend to zero.
+
+These are informal mathematical arguments. The individual notes identify the preprint results they use and the precise scope of the conclusions.
+<!-- graph-ranks-and-universality:end -->
