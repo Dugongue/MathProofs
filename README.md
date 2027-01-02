@@ -22788,3 +22788,12 @@ The three coUP questions have equivalent tests for trivial actions on components
 
 For partial functions, WAPP and UWAPP communication coincide at every fixed error strictly between zero and one half. The notes classify length-dependent errors, give the sharp cost of combining label tests, and characterize universal completeness and soundness conversions for unambiguous Arthur–Merlin protocols. The automata proofs characterize group co-word problems in QRL and exclusive stochastic languages and give exact state minima of $2p$ and $p^2$ with unrestricted and one-dimensional rejection. Informal mathematical proofs for review.
 <!-- communication-and-quantum-automata:end -->
+
+
+<!-- reciprocal-comparison:start -->
+### Reciprocal witnesses and unique comparison
+
+[Results and scope](ReciprocalComparison/README.md) for GI, ordinary finite-field TI and determinant-one TI. [Mutual first choices](ReciprocalComparison/Matching.md) relate SelfNP and PermUP to unique maxima and recognizable matchings. [Graph encoding](ReciprocalComparison/Bridge.md) gives one special-linear tensor map per graph isomorphism over any explicit finite field. [Determinant profiles](ReciprocalComparison/Determinants.md) give exact counts for coupled determinant prescriptions from one ordinary certification condition.
+
+[Partial graph maps](ReciprocalComparison/Graphs.md), [reciprocal orbit tests](ReciprocalComparison/Isolation.md), [order bounds by prime](ReciprocalComparison/Orders.md) and [adjoint actions](ReciprocalComparison/Tensors.md) establish UP on specified domains. The proofs are informal and retain the indicated earlier dependencies. Unrestricted UP remains open.
+<!-- reciprocal-comparison:end -->
