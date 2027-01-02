@@ -22695,3 +22695,10 @@ For an arbitrary complex source degenerating to a product of shared labels in th
 
 These are mathematical realizations without a general polynomial size claim. The sharp hyperbolic volume, mass and slice conclusions use [McCormick's comparison preprint](https://hexagonmath.org/pdf/2701.01610v1) as stated. The isomorphism results are independent of that input.
 <!-- geometric-isomorphism-tensors:end -->
+
+
+<!-- isomorphism-restricted-counts:start -->
+### [Graph and tensor isomorphism with restricted accepting counts](IsomorphismAndRestrictedCounts/README.md)
+
+GI and ordinary and special-linear dense finite-field TI admit MNP verifiers with prime exponents, as well as factorial and other prescribed counts. The tensor counting application uses the earlier stabilizer-order and prime-record proofs. Further results give a polynomial finite-layer reduction for an infinite field tower, one entropy test for adaptive transcripts, and a graph encoding preserving every site witness at identical integral cut data. Written proofs for independent review.
+<!-- isomorphism-restricted-counts:end -->
