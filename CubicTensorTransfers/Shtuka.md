@@ -1,0 +1,156 @@
+# Two conjugate unipotents on minuscule shtuka modifications
+
+Let $q$ be any prime power and $k=\mathbf F_{q^3}$. We give a simultaneous realization of projective geometry over $k$ in three forms. The ambient local shtuka is a direct sum of copies of one cyclic block. The degrees of the nilpotent operators specifying the two symmetries are bounded independently of the scheme. All isomorphisms below are isomorphisms of schemes, **before perfection**, including over nonreduced test algebras.
+
+## Theorem 1
+
+For every projective $k$-scheme $X$ there are integers $0<r<N$, with $3\mid N$, and two unipotents $A,B$ of $V=k^N$, **each with all Jordan blocks of size three**, with the following properties.
+
+1. The entire scheme of rank-$r$ subbundles $W$ of $V$ invariant under $A,B$ is $X$.
+2. In the trilinear hypersurface
+   $$
+   y((aI+bA+cB)x)=0
+   \quad\text{in}\quad
+   \mathbf P^2\times\mathbf P(V)\times\mathbf P(V^\vee)
+   $$
+   the scheme of products $\mathbf P^2\times\mathbf P(W)\times\mathbf P(L)$ with $\dim W=r$, $\dim L=N-r$ is $X$.
+3. There is a smooth scheme $\mathcal H_{N,r}$ of minuscule modifications of a fixed effective local shtuka of rank $3N$, pure of slope $1/3$, with a natural action of $\mathrm{GL}_N(k)$. Its simultaneous fixed scheme under $A,B$ is $X$. The modified shtuka has minuscule Hodge type. The finite quotient has Frobenius blocks of length two. The same fixed scheme is obtained by modifying a global two-leg shtuka on $\mathbf P^1$ at zero.
+4. For **any finite list of projective schemes and morphisms** these choices can be made once per object. For each arrow $f:X\to Y$ there is a single linear map $C_f:V_X\to V_Y$ with
+   $$
+   C_f W_X\subset W_Y
+   \quad\Longleftrightarrow\quad
+   y=f(x)
+   $$
+   for the corresponding points over every test scheme. Equivalently the graph is given by $\widehat C_f\Lambda_X\subset\Lambda_Y$ for a homomorphism of the ambient shtukas. These maps need not intertwine the chosen pairs of symmetries. All the graph relations hold simultaneously, including on infinitesimal points.
+
+The construction also tracks the polarizations. For a chosen embedding of $X$ with very ample bundle $\mathcal O_X(1)$, the Grassmannian Plücker bundle pulls back to $\mathcal O_X(c_X)$ for an explicit integer $c_X$. The modification Plücker bundle pulls back to $\mathcal O_X((q+1)c_X)$.
+
+The imposed symmetries and quotient type are part of the result. We make no universality claim for unrestricted affine Deligne–Lusztig varieties or for a conjectural arithmetic analogue over the integers. In particular the fixed-locus operation is essential in this proof.
+
+### Context
+
+Projective realization by quiver Grassmannians is classical. See [Reineke](https://arxiv.org/abs/1204.5730), [Hille](https://arxiv.org/abs/1505.06008) and [Lorscheid–Weist](https://doi.org/10.1112/blms.12272). For related reductions see [Three arrows suffice](../LatticeProofTransfers/ThreeArrowQuivers.md) and [Projective scheme universality near diagonal pairs](../InvariantSubspaceCrossovers/ProjectiveSchemeUniversality.md). Here the constraints on the two conjugacy classes, the Frobenius and Hodge conditions, and the realization of morphisms by single incidences must all hold together. For background on local shtukas see [Hartl–Viehmann](https://arxiv.org/abs/1002.2387) and [Hartl–Kim](https://arxiv.org/abs/1512.05893).
+
+## 1. Lines, their powers and the graph of a morphism
+
+Projectivizations parameterize lines. All subbundles have locally free quotients. We work locally over arbitrary commutative $k$-algebras. An inclusion of two subbundles of equal rank in a common ambient bundle is an equality, by reduction at each residue field and Nakayama.
+
+Embed $X$ in $\mathbf P(E)$, taking $\dim E\ge2$. Choose $D\ge2$ at least the degrees of a finite list of homogeneous defining equations. Larger choices will be used for the arrows. Write
+$$
+ P=\operatorname{Sym}^D(E^\vee)^\vee .
+$$
+The dual on this side avoids factorials in small characteristic. Use lines $Z\subset P$ and $J\subset E$. In monomial coordinates require
+$$
+ (z_{\beta+e_i})_i\in J\quad (|\beta|=D-1,\ z\in Z).
+$$
+Also require each defining equation multiplied by every monomial taking its degree up to $D$ to annihilate $Z$.
+
+On the chart where a generator $x$ of $J$ has $x_j=1$, these first conditions read $z_{\beta+e_i}=x_i z_{\beta+e_j}$. Moving one index at a time shows $z_{\gamma}=x^\gamma z_{D e_j}$. For a local generator $z$ the factor $z_{D e_j}$ is a unit because its coordinates generate the unit ideal. Thus $Z$ is uniquely the line of the degree-$D$ evaluation vector. Among the multipliers of any defining equation is the required power of the chart variable, proving precisely the equations of $X$. The converse follows by evaluation. This describes $X$ with its given scheme structure.
+
+For an arrow $f:X\to Y\subset\mathbf P(E_Y)$ choose $D=D_X$ large enough that $\mathcal O_X(D)\otimes f^*\mathcal O_Y(-1)$ is generated by finitely many sections $s_\nu$ and that degree-$D$ forms on $\mathbf P(E_X)$ surject onto sections of $\mathcal O_X(D)$. Existence follows from Serre generation and vanishing for the ideal sheaf. One $D_X$ works for all outgoing arrows. Multiply the sections by the pullbacks of the projective coordinates of $Y$, and lift to degree-$D$ forms. They give linear maps $C_\nu:P_X\to E_Y$ whose values on $Z_X$ generate exactly the line of $f(x)$, since the $s_\nu$ generate everywhere. Hence all inclusions $C_\nu Z_X\subset J_Y$ together give the graph, over arbitrary bases.
+
+## 2. Two matrices with the same fixed block size
+
+First replace the two lines by one invariant subspace of prescribed rank. On
+$$
+ H=P^{\oplus2}\oplus E^{\oplus3}\oplus k^{\oplus6}
+$$
+use as operators all matrix units among the copies within each of the three groups, acting by identity on the underlying space and zero on the other groups. A stable subbundle splits into repeated subbundles by the diagonal projections and the off-diagonal units. The restricted images are themselves subbundles, as is seen by applying the same projections on the quotient. In rank five the only possibility is
+$$
+ Z^{\oplus2}\oplus J^{\oplus3}\oplus0
+$$
+with both $Z,J$ lines, since $2a+3b+6c=5$ has just the one nonnegative solution. Include the contraction maps from a $P$ copy to an $E$ copy and the testing linear forms from a $P$ copy to a $k$ copy as single off-diagonal blocks. This gives exactly the conditions of §1.
+
+Add to this list the scalar $\alpha I_H$ for some $\alpha\in k\setminus\mathbf F_q$. It does not affect the invariant subspaces but will remove an entire vector-bundle direction in §4. Write the list as $C_1,\ldots,C_s$.
+
+On $H^{\oplus m}$ take $m\ge s+3$ and define
+$$
+ S=\sum_{i=1}^{m-1}e_{i+1,i}\otimes I_H,\qquad
+ T=e_{1m}\otimes I_H+\sum_{i=1}^s e_{2,i+2}\otimes C_i .
+$$
+Thus $S$ is nilpotent and $T^2=0$. The algebra over $\mathbf F_q$ generated by $S,T$ contains the matrix units tensored with $I_H$. Indeed $TS^{m-1}=e_{11}\otimes I_H$ and $S^{m-1}T=e_{mm}\otimes I_H$. Sandwiching $T$ isolates $e_{1m}\otimes I_H$, from which the shifts give all the units. Taking blocks now recovers $I_m\otimes C_i$. It follows that invariant subbundles of rank $5m$ are exactly the $m$ copies of those just described. Put $A_0=I+S$, $B_0=I+T$, both invertible.
+
+On $V=(H^{\oplus m})^{\oplus3}$ put
+$$
+ U=\begin{pmatrix}0&0&0\\ I&0&0\\0&I&0\end{pmatrix},\qquad
+ D'=\begin{pmatrix}0&A_0&0\\0&0&B_0\\0&0&0\end{pmatrix},\qquad
+ A=I+U,\quad B=I+D'.
+$$
+Each nilpotent has all blocks of size three by invertibility of the displayed successive maps. The $\mathbf F_q$-algebra generated by $A,B$ contains all outer matrix units. Indeed $(D')^2U^2$ has only block $(1,1)$, equal to $A_0B_0$. A positive power gives the first diagonal projector since this matrix belongs to a finite general linear group. Likewise $U^2(D')^2$ gives the third projector by taking a power. Subtraction gives the middle one. The blocks of $U$ give the two lower units. Multiplying the isolated upper blocks by the lower units gives diagonal copies of $A_0,B_0$ on the first and second blocks respectively. Their inverses on those blocks are also positive powers. This recovers the upper units and then all matrix units. In particular the algebra contains the repeated $A_0,B_0$ and hence the repeated $\alpha I_H$, namely $\alpha I_V$. All recovery uses coefficients in $\mathbf F_q$.
+
+Thus for $N=3m\dim H$ and $r=15m$ the entire common invariant scheme is $X$. Its tautological bundle is
+$$
+ W=(Z^{\oplus2}\oplus J^{\oplus3})^{\oplus 3m},
+ \qquad c_X=3m(2D+3).
+$$
+This proves the first polarization formula. For each arrow use one chosen copy of $P_X$ as input, and put the $C_\nu$ of §1 in separate target copies of $E_Y$, zero elsewhere. Increase each $m$ beforehand as needed for the finitely many maps. The resulting single $C_f$ has the required incidence property.
+
+In the trilinear hypersurface, the coefficient of $a$ forces $L\subseteq W^\perp$, hence equality by rank. This uses the annihilator in the linear dual, with no bilinear form chosen. The coefficients of $b,c$ now say precisely $AW,BW\subseteq W$. Vanishing on the universal product is coefficientwise vanishing on the three subbundles, so the argument holds as a scheme identity.
+
+## 3. The modification space before taking fixed points
+
+Set $h=N-r$. For a $k$-algebra $R$ write $\sigma$ for the $q$-power map of $R$, fixing the local parameter $z$. Choose coordinates on $V$ and use three copies $V_0,V_1,V_2$. On
+$$
+ M=(V_0\oplus V_1\oplus V_2)\otimes_k R[[z]]
+$$
+take the linearized Frobenius $\tau:\sigma^*M\to M$ with
+$$
+ \tau(v_0,v_1,v_2)=(zv_2,v_0,v_1).
+$$
+Its third iterate is $zI$ on the corresponding pullback in these coordinates. Hence all geometric slopes are $1/3$ in the convention giving multiplication by $z$ slope one. It is effective and minuscule, with cokernel killed by $z$ and free of rank $N$ over $R$.
+
+Define $\mathcal H_{N,r}$ by the following requirements on a lattice $\Lambda$.
+* $zM\subseteq\Lambda\subseteq M$, with $C=M/\Lambda$ locally free of rank $2h$ over $R$.
+* $\tau(\sigma^*\Lambda)\subseteq\Lambda$ and the restricted linearized Frobenius is minuscule, with cokernel locally free of rank $N$ over $R$ and killed by $z$.
+* On $C$ the induced map $t: \sigma^*C\to C$ has locally direct summand image of rank $h$ and satisfies $t\,\sigma^*t=0$.
+
+All the subbundles and quotients here commute with base change. For instance a lattice between $zM$ and $M$ is the inverse image of a subbundle modulo $z$, and after adapting bases the lattice generators are basis vectors and $z$ times the remaining basis vectors. This also justifies pullback of the inclusion even for nonflat Frobenius, using completed base change for the power series modules.
+
+Let $\mathcal U,\mathcal Q$ denote the tautological bundle and quotient on $\operatorname{Gr}(r,N)$ and let $F$ denote the map raising Grassmannian coordinates to the $q$th power, defined using its $\mathbf F_q$-model. We claim
+$$
+ \mathcal H_{N,r}\ \simeq\
+ \operatorname{Tot}\operatorname{Hom}(\mathcal U,F^*\mathcal Q). \tag{1}
+$$
+In particular this scheme is smooth of dimension $2rh$.
+
+To prove this, reduce modulo $z$ and write $D=\Lambda/zM$. The image of the second Frobenius iterate on the ambient reduction is the whole third block. Since the quotient has square zero, $D$ contains $V_{2,R}$. The image of $t$ is the image of the second block in $C$. Its rank and direct summand condition give a subbundle $J=D\cap V_{1,R}$ of rank $r$ and a subbundle $W=\operatorname{pr}_0 D$ of rank $r$ in the first block. Indeed the quotients by these subbundles are respectively $\operatorname{im}t$ and $C/\operatorname{im}t$. Frobenius stability says $\sigma^*W\subseteq J$ in the chosen coordinates, so $J=\sigma^*W$. The remaining datum is precisely a map $W\to V_{1,R}/J$, recording the second coordinate modulo $J$ of a lift into $D$.
+
+Conversely any such map gives the inverse image of its graph together with the full third block. This gives exactly the finite quotient condition. Locally choose a complement to $\operatorname{im}t$ in $C$. The Frobenius pullback of this complement maps isomorphically onto $\operatorname{im}t$, since $t$ kills the pullback of its image and the ranks agree. Thus the quotient really has $h$ strings of length two.
+
+For the modified Hodge bound, $z\tau^{-1}$ sends $(v_0,v_1,v_2)$ to $(zv_1,zv_2,v_0)$ in $\sigma^*M$. Modulo $z$ its image is in the third block, so $z\Lambda\subseteq\tau(\sigma^*\Lambda)$. To see the locally free cokernel directly, set $P=\tau(\sigma^*M)$. The quotient $P/\tau(\sigma^*\Lambda)$ is $\sigma^*C$ and maps onto $\operatorname{im}t$, with kernel $(P\cap\Lambda)/\tau(\sigma^*\Lambda)$ locally free of rank $h$. The quotient $\Lambda/(P\cap\Lambda)$ is $W$, by projection to the first block modulo $z$. Consequently the cokernel has rank $h+r=N$ and is locally free. This proves (1).
+
+## 4. Fixed schemes and global modifications
+
+For a matrix $G$ over $k$ write
+$$
+ \widehat G=\operatorname{diag}(G,G^{[q]},G^{[q^2]}),
+$$
+where powers in square brackets act on entries. This intertwines the two ambient Frobenius maps even for rectangular $G$, since $G^{[q^3]}=G$. For invertible $G$ this defines the claimed action on (1). In particular the two automorphisms $\widehat A,\widehat B$ are conjugate already by this action.
+
+If $\Lambda$ is stable under both automorphisms, the algebra recovery of §2 over $\mathbf F_q$ shows that it is stable under
+$$
+ \operatorname{diag}(\alpha I,\alpha^q I,\alpha^{q^2}I).
+$$
+The three eigenvalues are distinct over $k$. Polynomial interpolation gives all three projectors, also over any $R$. Thus the vector-bundle coordinate in (1) is zero and
+$$
+ \Lambda/zM=W\oplus\sigma^*W\oplus V_{2,R}. \tag{2}
+$$
+The remaining conditions are exactly stability of $W$ under $A,B$. Indeed that stability pulls back to the second block, and the third block is full. Inclusions under automorphisms give equalities by equal rank on the reduction. This proves the fixed-scheme assertion with no passage to geometric points. In particular a nilpotent deformation of $W$ killed in the second block by Frobenius is still visible in the first block. Taking determinants in (2) proves the second polarization formula for the Plücker bundle of $D$, because $F$ pulls the Grassmannian Plücker bundle back to its $q$th power.
+
+For a morphism in §1 use $\widehat C_f$. Inclusion of lattices is tested modulo $z$, and in (2) it is exactly the inclusion on the first block. The second follows by pullback. Thus simultaneous incidences describe the required graphs scheme-theoretically.
+
+For the global assertion take the trivial bundle on $\mathbf P^1_R$ and the same matrix $\tau$ over the complement of zero and infinity, with Frobenius on the base and the identity on the curve. At zero the modification is the kernel of the bundle map to the skyscraper quotient $C$ of its fibre. This is locally free by the lattice basis description. The regular injection at zero and its cokernel are those verified in §3. At infinity the inverse Frobenius matrix is regular, with one block multiplied by $1/z$ and the others carried isomorphically, giving the opposite minuscule modification. These are two disjoint legs. Every such one-step modification at zero **with its inclusion into the fixed bundle** is recovered from its fibre quotient, so no quotient by changes of framing is taken. The automorphisms and incidence maps are constant on the curve and the fixed scheme is unchanged.
+
+## 5. Consequences
+
+**Common testing of whole diagrams.** For any finite diagram the scheme of tuples of fixed modifications satisfying the indicated inclusions is its limit, by the functor of points. A closed relation on a finite product is included by taking that relation itself as one more projective object with its projections. Its witness over a tuple, when present, is unique over every base. In particular one can impose multiple closed relations without changing any scheme-theoretic fibre. This applies to incidence among linear spaces in a hypersurface, using the ordinary Fano schemes and their closed rank conditions.
+
+**Local rings and counting.** Every affine scheme of finite type over $k$ is an open subscheme of such a fixed scheme by taking its scheme-theoretic projective closure. Thus the completed local rings, jets at its points and maps from local Artin algebras based there agree with those in the fixed scheme. For projective $X$ the counts on every finite extension of $k$ agree exactly. The series
+$$
+ \exp\left(\sum_{j\ge1}\#X(\mathbf F_{q^{3j}})\,T^j/j\right)
+$$
+therefore equals the zeta function of the simultaneous fixed scheme as well as that of the product-linear-space scheme in the tensor hypersurface.
+
+**Uniformity at finite places.** If $X$ is specified by homogeneous integral equations, the same $D,m,N,r$ work after reduction in every characteristic and every choice of $q$, for the single-object construction. Indeed all monomial tests are integral and we never take a basis of the span of the reduced equations. Keep redundant or vanishing tests. The matrices of §2 are specializations of integral polynomial matrices in one parameter $\alpha$, chosen outside $\mathbf F_q$ at each use. The proof only uses powers in finite groups for recovery, with no division by their orders.
+
+**Single graph test.** Suppose the characteristic $p$ is odd. Even if $X$ does not descend to the prime field, existence over all extensions of $k$ can be read in a *single dimension*, independent of the extension, of the [universal cubic graph](../FieldProfilesAndQuantumLists/Universal.md) in its idempotent model. Choose a primitive element $\theta$ of $k/\mathbf F_p$ and express all coefficients as polynomials in it. Use a variable for $\theta$, impose its minimal polynomial, and add $\sum_i u_i x_i=1$ to the homogeneous system to exclude the zero vector. Any root of the minimal polynomial in an extension of $k$ is a Frobenius conjugate of $\theta$. Applying a suitable forward power of the $p$-power map to a solution restores the chosen coefficients, even over imperfect extensions. Conversely a projective point gives a solution using $\theta$ itself. Lift the prime-field coefficients to integers. The encoded instance gives a dimension at which deficit one over an extension field is equivalent to existence of a fixed modification over that field by Theorem 1. This last test records existence only. The preceding geometric identifications retain the schemes.

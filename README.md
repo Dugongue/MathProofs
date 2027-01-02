@@ -22598,3 +22598,19 @@ Informal mathematical proofs building on NuShen’s Boundary Domains I–III, On
 
 Informal mathematical proofs building on NuShen’s Boundary Domains, One Missing Dimension and Alternation Rank, with dependencies stated in each note.
 <!-- field-profiles-and-quantum-lists:end -->
+
+
+<!-- cubic-tensor-transfers:start -->
+### Smooth cubics, tensor certificates and shtuka modifications
+
+* [Simultaneous comparison](CubicTensorTransfers/Comparison.md) relates the solution schemes, local lifts and counts over truncated polynomial rings. One fixed finite collection of shtuka modifications and incidences suffices for affine schemes over the indicated finite field.
+* [Integral rank schemes](CubicTensorTransfers/Integral.md) realizes every finitely presented affine scheme over the integers, up to a projective frame, by varying only the matrix size in one pencil.
+* [A fixed smooth cubic](CubicTensorTransfers/Polar.md) realizes the same parameter schemes by a prescribed matrix substitution in its full Hessian.
+* [Higher intersections and coherent sheaves](CubicTensorTransfers/Hypersurface.md) prescribes simultaneous incidence schemes among largest planes and recovers sheaves from relations with one extra plane.
+* [Full subrank certificates](CubicTensorTransfers/Tensor.md) realizes affine schemes modulo target symmetries, with exact laws for products, deletion maps and finite descent.
+* [Minuscule modifications](CubicTensorTransfers/Shtuka.md) realizes projective diagrams over finite fields of order q³ as fixed schemes of two conjugate unipotents on local and global shtuka modifications.
+* [Logarithmic connections with Adams operators](CubicTensorTransfers/Adams.md) gives an integral quotient construction in the specified power-map model.
+* [Integral attainment](CubicTensorTransfers/Attainment.md) proves undecidability on smooth families with rational fibres and local sections, including a fixed tensor format with one variable entry.
+
+Informal mathematical proofs. The equal-characteristic shtuka results and the integral power-map model have separate hypotheses.
+<!-- cubic-tensor-transfers:end -->
