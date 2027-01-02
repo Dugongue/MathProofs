@@ -22525,3 +22525,10 @@ Informal proofs for both ordinary and special-linear comparison. A component est
 - [Singular quadratic pencils in characteristic two](TensorRanksAndPencilSymmetries/Pencils.md) counts shear orbits for mixed Kronecker chains using common projective roots and a rational matrix rank.
 - [Exterior powers of permutation hearts](TensorRanksAndPencilSymmetries/Modules.md) recovers the symmetric group up to scalars as the simultaneous stabilizer of two tensor subspaces over any field.
 <!-- tensor-ranks-and-pencil-symmetries:end -->
+
+
+<!-- tensor-comparison-by-blocks-and-marks:start -->
+### [Tensor comparison by label algebras, invariant translations and marked orbits](TensorComparisonByBlocksAndMarks/README.md)
+
+Informal proofs for ordinary and special-linear three-tensors. A fixed-field verifier uses at most $q^{2h}$ accepting words for label codimension $h$. At $h=0$ exact counts extend to arbitrary explicit fields. Other results give short lists for arbitrary radicals with multiplicity one, exact counts with small residual cells, and noninteractive entropy tests for projective marks. The stated parameters and promises matter.
+<!-- tensor-comparison-by-blocks-and-marks:end -->
