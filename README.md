@@ -22494,3 +22494,16 @@ Informal proofs with references and scope in the individual notes.
 
 Informal proofs for subquotients of permutation modules in characteristic three, filtered alternating forms, and projective covers. Randomized isolation removes a dimension bound for transported flags. Matrix substitutions give special-linear comparison on a graph-isomorphism equivalent family of ternary cubes with every contraction singular, including prime sides. The unrestricted reduction remains open.
 <!-- tensor-determinants-without-image-lists:end -->
+
+
+<!-- rank-cone-closedness-and-universality:start -->
+### Two-row closedness, graph rank optimization and universality
+
+- [Two-row closedness](RankConeClosednessAndUniversality/TwoRowClosedness.md) is Sigma-3 complete in the arithmetical hierarchy for a fixed characteristic-zero linear rank cone, with the first row fixed and the second quadratic in one integer.
+- [Graph rank optimization](RankConeClosednessAndUniversality/RankBodies.md) realizes normalized noncommutative polynomial matrix ranks on sparse graph packing faces. A single fractional Haemers bound determines each sharp linear rank constant in characteristic other than two.
+- [Spherical spectra](RankConeClosednessAndUniversality/SphericalSpectra.md) classifies the possible sets of degree vectors by the third homology of computably exhausted simply connected one-ended open five-manifolds.
+- [Analytic sums](RankConeClosednessAndUniversality/AnalyticSums.md) characterizes compact metric spaces admitting universal copies under real analytic diffeomorphisms. It also gives a sharp obstruction from mixed analytic variables.
+- [Bounded tensor errors](RankConeClosednessAndUniversality/BoundedTensorErrors.md) gives a single-entry pencil with independent undecidable tests, rank excess at most one and subrank deficit at most two on every mixed product.
+
+These are informal arguments. The individual notes identify the preprint inputs and restrictions of each result.
+<!-- rank-cone-closedness-and-universality:end -->
