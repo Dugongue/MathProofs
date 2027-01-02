@@ -22716,3 +22716,15 @@ GI and ordinary and special-linear dense finite-field TI admit MNP verifiers wit
 
 These results classify finite presentations. They leave open a polynomial-time algorithm for unrestricted GI or TI and a general reduction of TI to GI.
 <!-- curvature-complexity-sections:end -->
+
+
+<!-- support-three-matching-paths:start -->
+### Support three, graph isomorphism and tensor isomorphism
+
+Take the coordinate axes and triples of ones, complete the list by the span of its ordered squares, then forget the list. Over each prime field, and uniformly in the prime, the resulting projective comparison has the following polynomial-time many-one degrees. The same statements apply to the corresponding four-density admissible loci in McCormick's weighted scalar curvature setting, with the lists as finite presentations.
+
+* **Graph isomorphism** when each coordinate pair occurs at most once. [Intrinsic recovery](SupportThree/Matching.md) and [monomial equivalence](SupportThree/Equivalence.md) recover the hypergraph and classify all projective witnesses, including exchanges of axes with triples. [Graph constructions](SupportThree/Graphs.md) give a connected tripartite hardness family with bijective witnesses. [Partitions in odd characteristic](SupportThree/Odd.md) give an independent proof for odd primes.
+* **Tensor isomorphism** for general triples, even when pairs used at least four times form a disjoint union of paths and isolated vertices. See [triples of ones](SupportThree/Cycle.md) and [the path construction](SupportThree/Paths.md). [Distributed subspaces](SupportThree/Triangles.md) give a second reduction with linear ambient dimension in the dense tensor entry count when coefficients and pairs are allowed. [Linear witnesses](SupportThree/Forms.md) give exact fibers and infinitesimal lifts for the signed construction.
+
+These are mathematical proofs. The classifications leave open whether unrestricted finite-field tensor isomorphism reduces to graph isomorphism.
+<!-- support-three-matching-paths:end -->
