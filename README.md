@@ -22539,3 +22539,17 @@ Informal proofs for ordinary and special-linear three-tensors. A fixed-field ver
 
 Informal proofs for ordinary and special-linear three-tensors over varying finite fields. Exact counts have unique polynomial-time transcripts under separate hypotheses on individual or joint Sylow projections. The individual criterion allows exponentially large joint index. Other results bound ambiguity by projected symmetry, handle linear shifts on graphs excluding subdivisions, and test determinant conditions by entropy given ordinary orbit information. The stated restrictions and research dependencies apply.
 <!-- tensor-counts-from-projections:end -->
+
+
+<!-- measurement-extrema-and-rank-profiles:start -->
+### Measurement extrema and finite rank profiles
+
+* [Weighted selected sums](MeasurementExtremaAndRankProfiles/Minimax.md) — the arbitrary-rank question after Designolle and Farkas, Theorem 9, including equality for one positive weight vector.
+* [Stability and noise tradeoffs](MeasurementExtremaAndRankProfiles/measure.md) — tracial stability and the generalized and white-noise visibility regions for unbiased tuples.
+* [Finite rank corrections](MeasurementExtremaAndRankProfiles/rank.md) — undecidable eventual periodicity for projective and fitting ranks with a supplied rational unattained limit and error below 2/r.
+* [Extremal triples](MeasurementExtremaAndRankProfiles/bridge.md) — exact dimension transfer for quantum three-colourings with shared settings. The constant-gap strengthening uses Xu's linear system game theorem.
+* [Oscillating dimension costs](MeasurementExtremaAndRankProfiles/Oscillations.md) — an undecidable choice between convergence and an interval of subsequential limits for the scaled error.
+* [Quantum colouring budgets](MeasurementExtremaAndRankProfiles/Rates.md) — eventual failure of every computable dimension budget at effective precision, using the calibrated projective rank series. The additional fitting version uses Grenfell's theorem.
+
+Informal mathematical proofs. The selected-sum bound leaves the general physical visibility minimum open.
+<!-- measurement-extrema-and-rank-profiles:end -->
