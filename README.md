@@ -22514,3 +22514,14 @@ These are informal arguments. The individual notes identify the preprint inputs 
 
 Informal proofs for both ordinary and special-linear comparison. A component estimate gives quasipolynomial ambiguity for polylogarithmic minimum flattening rank over prime fields using the earlier component verifier. The smart query bound extends to arbitrary finite fields at these ranks. Separate results give noninteractive residual index thresholds on all inputs, connected orders, marked stabilizer criteria and hidden field recovery.
 <!-- tensor-witnesses-and-entropy:end -->
+
+
+<!-- tensor-ranks-and-pencil-symmetries:start -->
+### Tensor ranks and pencil symmetries
+
+- [Witt index and slice rank](TensorRanksAndPencilSymmetries/Witt.md) constructs a trilinear form whose slice rank measures the Witt index and drops by $sl$ after complexification for positive definite forms of dimension $2s$ and $l\ge 2s$.
+- [Graph tensors over truncated polynomial rings](TensorRanksAndPencilSymmetries/Jets.md) gives exact geometric and slice ranks, component polynomials and the logarithmic correction to analytic rank. Includes the Lean proof of the weighted cover formula.
+- [Powers in branched local algebras](TensorRanksAndPencilSymmetries/Sparse.md) gives exact ordinary and symmetric ranks with unequal branch lengths and identifies the unique shortest spanning scheme.
+- [Singular quadratic pencils in characteristic two](TensorRanksAndPencilSymmetries/Pencils.md) counts shear orbits for mixed Kronecker chains using common projective roots and a rational matrix rank.
+- [Exterior powers of permutation hearts](TensorRanksAndPencilSymmetries/Modules.md) recovers the symmetric group up to scalars as the simultaneous stabilizer of two tensor subspaces over any field.
+<!-- tensor-ranks-and-pencil-symmetries:end -->
