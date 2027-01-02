@@ -22583,3 +22583,18 @@ Informal mathematical proofs building on NuShen's Alternation Rank, Boundary Dom
 
 Informal mathematical proofs building on NuShen’s Boundary Domains I–III, One Missing Dimension and Alternation Rank. The cited research inputs are used as stated.
 <!-- fixed-graph-spectra:end -->
+
+
+<!-- field-profiles-and-quantum-lists:start -->
+### Field theories in fixed graphs, local geometry and quantum lists
+
+* [Cubic conversion](FieldProfilesAndQuantumLists/Cubic.md) preserves every idempotent packing order over every field up to a known integer shift in the normalized score, at any prescribed minimum girth.
+* [A universal cubic graph](FieldProfilesAndQuantumLists/Universal.md) encodes polynomial feasibility in a single unit of rank, with one graph and a common integer supremum.
+* [Field order and complexity](FieldProfilesAndQuantumLists/Fields.md) recovers the existential theory of the coefficient field. In the rational orthogonal model the test is equivalent to Hilbert’s tenth problem over the rationals.
+* [One limiting mean](FieldProfilesAndQuantumLists/Mean.md) encodes the entire theory in a two-point limiting distribution of dimension costs.
+* [Prescribed graph values](FieldProfilesAndQuantumLists/Arithmetic3.md) assigns twelve packing and rank values modulo separate integers using the three-score theorem. The sixteen-value extension is conditional on the stated uniform communication hypothesis.
+* [Local Johnson–Lindenstrauss bounds](FieldProfilesAndQuantumLists/Geometry3.md) gives the unrestricted-aspect dimension law and bounds for varying aspect ratio.
+* [Quantum lists](FieldProfilesAndQuantumLists/Query3.md) gives a sharp universal list-size threshold and an exact success exponent for finite relations allowing selection and distortion.
+
+Informal mathematical proofs building on NuShen’s Boundary Domains, One Missing Dimension and Alternation Rank, with dependencies stated in each note.
+<!-- field-profiles-and-quantum-lists:end -->
