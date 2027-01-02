@@ -22417,3 +22417,15 @@ The following are informal proofs, pending independent verification.
 
 Informal proofs for review. Index thresholds for lists of objects with hidden isomorphism classes, aggregate entropy tests for rank and connectivity, adaptive query compression, an exact finite query bound and a simultaneous separation for bounded ambiguity and coNP with canonical multilinear oracle access. The oracle witness is a constructed unary language.
 <!-- orbit-indices-and-bounded-ambiguity:end -->
+
+
+<!-- angles-and-limits:start -->
+### Grid tilings, heat profiles, tensor subrank and spacetime chronology
+
+These are informal mathematical proofs pending independent review.
+
+* [Grid tilings](AnglesAndLimits/Angles.md). For any finite list of measurable planar tiles of positive finite area, the orientations of square grids admitting a tiling have measure zero, even with variable spacing and arbitrary assignments to occupied sites.
+* [Relative heat profiles](AnglesAndLimits/Flows.md). For three-dimensional Leray–Hopf flow on the regular tail, the sharp nondecreasing window of mixed derivative orders for universal relative heat approximation is bounded above by $(\log t+6\log\log t)/(4\log 2)+O(1)$. Arbitrarily small smooth examples give sharpness.
+* [Tensor subrank](AnglesAndLimits/Tensors.md). A family of integral tensors simultaneously exhibits large gaps between border and ordinary subrank and large gains in ordinary subrank under self-sum over every field.
+* [Spacetime chronology](AnglesAndLimits/Logic.md). A single sentence detects infinite linear holonomy in connected time-oriented complete globally hyperbolic flat four-dimensional spacetimes. In the infinite case chronology and the ordered real field with the natural numbers and a twist parameter uniformly interpret each other.
+<!-- angles-and-limits:end -->
