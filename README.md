@@ -22429,3 +22429,15 @@ These are informal mathematical proofs pending independent review.
 * [Tensor subrank](AnglesAndLimits/Tensors.md). A family of integral tensors simultaneously exhibits large gaps between border and ordinary subrank and large gains in ordinary subrank under self-sum over every field.
 * [Spacetime chronology](AnglesAndLimits/Logic.md). A single sentence detects infinite linear holonomy in connected time-oriented complete globally hyperbolic flat four-dimensional spacetimes. In the infinite case chronology and the ordered real field with the natural numbers and a twist parameter uniformly interpret each other.
 <!-- angles-and-limits:end -->
+
+
+<!-- rotations-and-universality:start -->
+### Rotated lattices, Fermat sections, projective packings and analytic heat profiles
+
+These four informal proofs await independent review.
+
+* [Multiple tilings](RotationsAndUniversality/Tilings.md). In every dimension at least two, for a lattice rational up to scale, the rotations admitting a constant covering using finitely many fixed measurable tiles of positive finite volume have Haar measure zero, even allowing arbitrary nonnegative site weights and variable spacing.
+* [Fermat sections](RotationsAndUniversality/Geometry.md). Over infinite fields of characteristic zero or prime to $d(d-1)$, every affine scheme of finite type occurs as the scheme of size-$m$ Fermat sections of a smooth degree-$d$ hypersurface in $m+O(1)$ variables, for fixed $d\ge3$ and all large $m$. Its points determine the symmetric subrank over each extension.
+* [Projective packing faces](RotationsAndUniversality/Graphs.md). In each dimension one finite graph realizes all nonempty compact convex subsets of the cube effectively closed relative to the halting oracle as projections of optimal faces of the closed packing region, by varying one rational weight.
+* [Analytic norms of Navier–Stokes flow](RotationsAndUniversality/Analysis.md). For three-dimensional Leray–Hopf flow the exact window for Gaussian-normalized analytic norms gives a second-order logarithmic lower bound for the analyticity radius, with a criterion for general doubling decay bounds.
+<!-- rotations-and-universality:end -->
