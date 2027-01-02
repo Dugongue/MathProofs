@@ -22765,3 +22765,12 @@ These are informal arguments for independent review. The results leave unrestric
 
 Seven tests at each of three comparisons give 531 joint profiles under the stated transfer rules. A single oracle realizes them for abstract equivalence problems. A separate classification gives 158 signed reduction diagrams with parallel and adaptive access. Further proofs characterize one-sided postselection, coherent query removal and propagation of determinant constraints across fields. Written arguments for review, with earlier tensor counting and field constructions as indicated.
 <!-- isomorphism-worlds:end -->
+
+
+<!-- isomorphism-class-map:start -->
+### Graph and tensor isomorphism in the Complexity Zoo
+
+The [membership tables](IsomorphismClassMap/README.md) separate graph isomorphism, ordinary dense finite-field tensor isomorphism and determinant-one tensor isomorphism from their polynomial-time Turing closures. [Reciprocal witnesses](IsomorphismClassMap/Witnesses.md) give SelfNP with one neighbor per actual map. [Perfect simulation and lowness](IsomorphismClassMap/Protocols.md) cover monotone span tests and give AM and coAM for adaptive access to factored map counts. [Statistical zero knowledge](IsomorphismClassMap/Span.md) extends to signed span tests, directed reachability and determinant bits over lists of answers, including bits of factored graph isomorphism counts.
+
+[Program checking](IsomorphismClassMap/Checks.md) treats graph counts, tensor search and advice. [Resource bounds](IsomorphismClassMap/Resources.md) give projections, parallel tests and space bounds. [Counting](IsomorphismClassMap/Counts.md) and [coherent queries](IsomorphismClassMap/Quantum.md) combine earlier results with prescribed totals and quantum postselection. The tensor counting applications depend on the earlier report proofs. These informal arguments leave unrestricted UP open.
+<!-- isomorphism-class-map:end -->
